@@ -11,7 +11,12 @@ None so far.
 | 2026-12-02 ~16:50 | `spawn_task` (queue the tooling-PR suggestion) | timed out after 60 s; not retried. The suggestion is recorded in the ledger (OD-132, correction 2026-12-02 item 5), not as a queued task. |
 
 ## Writer refusals
-None so far in this session. (Dry-run and live `set-pair-scope` and `log-search` calls all returned rc 0, see `events-scope.log` and `events-r1.log`.)
+| When (UTC) | Call | Refusal | Rule it enforces | Disposition |
+|---|---|---|---|---|
+| 2026-12-02 ~20:30 | `log-search` R2-ISO-std (`--absence-class wrong_index`, `--results-found 10`) | "only a search that found nothing can be classed as an absence (R14). Nothing was written." | R14: an absence class describes a zero-yield search | Rule-enforcing refusal: corrected at the call. Re-run without `--absence-class` (exec 225); the wrong-index diagnosis stays in `findings_note`, since the search did return results, none of them the standard. |
+| 2026-12-02 ~20:30 | `log-search` R2-EU-std (same flag, `--results-found 18`) | same | same | Same; re-run as exec 226. |
+
+Neither is a failed write in OD-129's sense (the content broke the rule); no gap, no migration-header note.
 
 ## Nulls (kept, not deleted)
 - exec 210 (P2): PubMed returned 0 on a four-way AND-chain; diagnosed query-shape failure by the split query exec 211 (3 results). Both kept.

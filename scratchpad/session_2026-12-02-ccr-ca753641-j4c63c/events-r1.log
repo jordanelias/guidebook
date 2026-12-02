@@ -9,3 +9,20 @@ rc=0 old_exec=210 {   "exec_id": 210,   "slug": null,   "forms": 0,   "in_resear
 rc=0 old_exec=211 {   "exec_id": 211,   "slug": null,   "forms": 0,   "in_research_scope": false,   "admitted": 0,   "linked_artefacts": 0
 rc=0 old_exec=212 {   "exec_id": 212,   "slug": null,   "forms": 0,   "in_research_scope": false,   "admitted": 0,   "linked_artefacts": 0
 rc=0 old_exec=213 {   "exec_id": 213,   "slug": null,   "forms": 0,   "in_research_scope": false,   "admitted": 0,   "linked_artefacts": 0
+# Round 2 (2026-12-02, after priors d4dbfac): 13 web queries run in standard mode, none fetched; logged in scratch s.db
+rc=0 exec=214 R2-DE-co1 found=10 screened=0 admitted=0
+rc=0 exec=215 R2-DE-code found=15 screened=0 admitted=0
+rc=0 exec=216 R2-FR-co1 found=15 screened=0 admitted=0
+rc=0 exec=217 R2-FR-code found=16 screened=0 admitted=0
+rc=0 exec=218 R2-IT-co1 found=16 screened=0 admitted=0
+rc=0 exec=219 R2-IT-code found=18 screened=0 admitted=0
+rc=0 exec=220 R2-DA-co1 found=13 screened=0 admitted=0
+rc=0 exec=221 R2-DA-code found=17 screened=0 admitted=0
+rc=0 exec=222 R2-ZH-co1 found=9 screened=0 admitted=0
+rc=0 exec=223 R2-ZH-code found=9 screened=0 admitted=0
+rc=0 exec=224 R2-AU-code found=16 screened=0 admitted=0
+rc=1 R2-ISO-std REFUSED (absence-class with results>0); nothing written
+rc=1 R2-EU-std REFUSED (absence-class with results>0); nothing written
+rc=0 exec=225 R2-ISO-std found=10 screened=0 admitted=0 (re-run without absence-class)
+rc=0 exec=226 R2-EU-std found=18 screened=0 admitted=0 (re-run without absence-class)
+# found = links returned by the tool, counted by hand from the result block; the Co-1 pass for DE, FR, IT, DK, CN returned no Co-1 source on this parameter
