@@ -9118,7 +9118,7 @@ Delegated by the owner's statement of 2026-12-02 above ("Just log decisions for 
 - **Status: RESOLVED UNDER DELEGATION.**
 
 **OD-117 (`lang_jur_map.scope_status`).**
-- **Decision.** Run T-101 (`workplan/2026-11-12-bidirectional-pipeline/tasks/T-101-scope-fill.md`) in this batch: `set-pair-scope` once per pair; `--approval-ref` is the heading "## Owner answers 2026-11-12 — OD-04 (research scope)"; pairs whose jurisdiction is in OD-04's set are 'in-scope' and every other pair 'scoped-out'; ISO has no pair, so none is written; check with T-101 section 6's AT-57 command, which must print `0 0`.
+- **Decision.** Run T-101 (`workplan/2026-11-12-bidirectional-pipeline/tasks/T-101-scope-fill.md`) in this batch: `set-pair-scope` once per pair; `--approval-ref` names the ledger heading of the 2026-11-12 owner answers that begin with OD-04 (the one `## ` heading that contains "OD-04 (research scope)", which must stay unique: `dbcore.ledger_entry_names` reads a heading found other than once as naming nothing); pairs whose jurisdiction is in OD-04's set are 'in-scope' and every other pair 'scoped-out'; ISO has no pair, so none is written; check with T-101 section 6's AT-57 command, which must print `0 0`.
 - **Warrant.** The writer exists (`grep -n '"set-pair-scope"' scripts/db.py`; T-025); GAP-331 files the problem; the scoped-out half is the owner's words: "do not include countries outside of the major identified countries for now" (`grep -n "outside of the major identified" references/project-standards.md`) and "UN out".
 - **RECORDER CHECK.** The OD-04 heading occurs exactly once, and `set-pair-scope` exists in `scripts/db.py`. The pair list and AT-57 were not run.
 - **Status: RESOLVED UNDER DELEGATION.** This applies an answered jurisdiction question; it does not decide doctrine. Correction: the orient report called this a possible doctrine question, and it is not.
@@ -9283,3 +9283,47 @@ OD-125 to OD-128, OD-130 to OD-135 CHECK: confirmed with corrections applied (th
 10. A separate tooling PR for the CLAUDE.md sentences in OD-132, `run-pipeline_SKILL.md` line 489, and GAP-383, GAP-044, GAP-371, GAP-384, GAP-089 and the T-123 gap. Owner side: the deny names and the stop-hook patch.
 
 DATE: 2026-12-02 — delegated resolutions after a second Opus adjudication by a different instance and a partial recorder spot-check; not an owner statement; awaiting the owner's vetting.
+
+## Owner answer 2026-12-02 — OD-129 (the line between a failed write and a refusal)
+"OD-129: follow adjudicator recommendation."
+The recommendation is option (a) of OD-129 in the entry "Delegated resolutions 2026-12-02 (second pass)".
+ACTION: (1) A failed write is correct content that a writer cannot take for a reason other than the rule it enforces (no field, no verb, the wrong key grain: GAP-383, GAP-371, GAP-044, T-123). It may be fixed by hand, and logged in three places: a gap in the `FAILED / WORKAROUND / PROPOSED` form, the data migration's header, and the refused call in the session's `refusals.jsonl`. (2) A refusal of content that breaks a rule is corrected at the call and is never hand-written. (3) Never hand-written in either case: a vocabulary value outside a CHECK, an identifier, a computed column, an `adversarial_passes` or findings row, an owner-approval reference. (4) A bibliographic or verification value is hand-written only from a logged payload, with `retrieval_log.py --verify-authors` re-run. (5) This supersedes ACTION (3) of the OD-123 answer entry above, whose two examples the review found wrong.
+SUPERSEDES: OD-54 ("into the register, replayed through the writer"), as to a failed write only; ACTION (3) of the entry "Owner answer 2026-12-02 — OD-123 (how far "fixed by hand" reaches)".
+OD-123 STATUS: ANSWERED BY THE OWNER
+OD-129 STATUS: ANSWERED BY THE OWNER
+DATE: 2026-12-02 — owner answer, relayed in session and recorded on contact per CLAUDE.md rule 0. The OD-123 status line is appended here because the OD-123 answer entry did not carry it (convention of 2026-11-12, ACTION (3); the convention's ACTION (4) allows only an appended line).
+
+## Correction 2026-12-02 — the recorder's own corrections to the delegated resolutions OD-114 to OD-135
+Written by the recording session after re-running the claims it could and running the 2026-11-12 gate over OD-114 to OD-135. **Not an owner statement.**
+1. **Status and check lines.** The entries of 2026-12-02 carried a shared status line (OD-114 to OD-123) and a range check line (OD-125 to OD-135), and the gate read OD-124 to OD-135 as "no status line". Worse, the range check line said "confirmed with corrections applied (the adjudicator's own ...)", which is a self-check; the 2026-11-25 (sixth) ACTION (1) requires a check by a different instance, and the 2026-11-26 entry of the T-148 batch sets the precedent of `pending` until one has run. The per-id lines below supersede both. OD-114 to OD-122 keep the check line of the second pass, which a different instance wrote about the first.
+2. **OD-117's text.** It quoted the OD-04 owner-answers heading literally, so `grep -c -F` on that heading counted two, where T-101 and `--approval-ref` rely on one. The sentence was rewritten in place (the only in-place edit in this session's ledger text, made to the recorder's own entry of earlier the same day); the count is one again, and `dbcore.ledger_entry_names` was never affected because it reads whole `## ` headings.
+3. **F12 of the second pass is itself wrong in detail.** `select ref_id, verification_method, verification_closure_reason from evidence_sources where verification_status <> 'VERIFIED'` shows `verification_method` NULL on REF-01013, REF-01014, REF-01016, REF-01019 and REF-01026 (five), and REF-00997 with method `direct-render` and no closure reason (the other cause, a closure reason no verb writes). So the tool-gap sources are those five (REF-01019 is a mirror of REF-01031 and is skipped), not the list in OD-130's wording. OD-130's decision stands with that list.
+4. **Re-run and held:** F10's REF-01008 (source US, one extraction row UK); F15's 33 live `claimed_unit` cells over 25 characters; F4's jurisdictions with no live `code` source (AU, DE, ISO, EU, FR, CH, DK, IT, CN, taking OD-04's set and removing those listed by `select jurisdiction, group_concat(ref_id) from evidence_sources where evidence_type='code' and superseded_by_ref_id is null group by 1`); exec 207 (9 found, 0 screened) and exec 208 (18 found, 0 screened, an attempted Co-1 pass). Not re-run: F16's list of `_rule_tables()`, the HTTP 468, and the `author_models` of pass 11.
+5. **Owed to the tooling PR, not this session (rule 10):** the sentences of CLAUDE.md (section 4, rule 10, rule 9's "PARTLY ENFORCED", section 7's SessionStart line), `skills/run-pipeline_SKILL.md` line 489, and the gaps of OD-132. The owner-side settings edits (deny names, the stop-hook patch) are named in OD-132 and are not made by an agent.
+
+OD-124 STATUS: RESOLVED UNDER DELEGATION
+OD-124 CHECK: pending
+OD-125 STATUS: RESOLVED UNDER DELEGATION
+OD-125 CHECK: pending
+OD-126 STATUS: RESOLVED UNDER DELEGATION
+OD-126 CHECK: pending
+OD-127 STATUS: RESOLVED UNDER DELEGATION
+OD-127 CHECK: pending
+OD-128 STATUS: RESOLVED UNDER DELEGATION
+OD-128 CHECK: pending
+OD-130 STATUS: RESOLVED UNDER DELEGATION
+OD-130 CHECK: pending
+OD-131 STATUS: RESOLVED UNDER DELEGATION
+OD-131 CHECK: pending
+OD-132 STATUS: RESOLVED UNDER DELEGATION
+OD-132 CHECK: pending
+OD-133 STATUS: RESOLVED UNDER DELEGATION
+OD-133 CHECK: pending
+OD-134 STATUS: RESOLVED UNDER DELEGATION
+OD-134 CHECK: pending
+OD-135 STATUS: RESOLVED UNDER DELEGATION
+OD-135 CHECK: pending
+
+CONDITION: any session acting on OD-124 to OD-135.
+ACTION: (1) Run the gate of the 2026-11-12 convention for each id before acting; OD-129 is answered by the owner and OD-124 to OD-128 and OD-130 to OD-135 stay closed until a different instance has checked them. (2) Do not put owner-supplied meaning into any of them. (3) OD-114 to OD-122 read open under the second pass's check lines, with their corrections.
+DATE: 2026-12-02 — corrections by the recording session, not an owner statement.
