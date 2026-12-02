@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "started": "2026-12-02T15:41:24",
+    "role": "other",
+    "bytes": 1259085,
+    "agent_id_prefix": "a4cb3ccd",
+    "file": "2026-12-02T15-41-24_other_a4cb3ccd.jsonl"
+  },
+  {
+    "started": "2026-12-02T15:41:24",
+    "role": "other",
+    "bytes": 948421,
+    "agent_id_prefix": "a77c7cf4",
+    "file": "2026-12-02T15-41-24_other_a77c7cf4.jsonl"
+  }
+]

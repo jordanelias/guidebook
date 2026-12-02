@@ -1,0 +1,55 @@
+[
+ {
+  "value_min": null,
+  "value_max": null,
+  "value_unit": null,
+  "value_note": null,
+  "value_notations": null,
+  "accessibility_direction": "lower_is_better",
+  "direction_ref_id": null,
+  "parameter_id": 12,
+  "lens": {
+   "identity_code": null,
+   "icf_code": null,
+   "needs_code": "A-EFFORT"
+  },
+  "lens_key": "A-EFFORT",
+  "slug": "accessible-circulation-geometry",
+  "note": "pilot exercise: provisional engine copy, scratch only",
+  "state": "pending",
+  "design_scale": "universal",
+  "tier_basis": null,
+  "governing_refs": [],
+  "supporting_refs": [],
+  "code_floor_only": 0,
+  "regulatory_stratum_only": 0,
+  "rests_on_proxy_inference": 0,
+  "marker": null,
+  "excluded_not_publishable": [],
+  "skimmed_findings": [
+   167
+  ],
+  "skimmed_finding_refs": [
+   "REF-01033"
+  ],
+  "n_findings_left_out": 1,
+  "has_unverified_sources": 0,
+  "all_sources_disqualified": 0,
+  "derivation_sha": "9bc399392cbb461279782c91602f647e5515f38d79a7da42c47950add535a65a",
+  "n_sources": 0,
+  "n_extractions_in_lens": 1,
+  "n_extractions_outside_lens": 20,
+  "unkeyed_models": [],
+  "non_anchoring_on_tier": [],
+  "needs_population_assessment": [],
+  "tier_inconsistent": [],
+  "falsification": null,
+  "gates": [],
+  "convergence": null,
+  "confidence": null,
+  "gap_register_id": "GAP-389",
+  "specification_id": 14,
+  "convergence_id": null,
+  "source_records": []
+ }
+]

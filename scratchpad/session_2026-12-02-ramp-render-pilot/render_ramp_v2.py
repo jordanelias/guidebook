@@ -192,7 +192,7 @@ for p, sec in secs.items():
     spec1.append(f'<h3 id="s{p}">{E(sec["canonical_en"]).capitalize()}</h3><p class="note">{E(sec["definition"])}</p>' + "".join(rows))
     top = next((s for s in live if s["identity_code"] == "MOB"), live[0] if live else None)
     hero.append(f'<div class="hero-i"><p class="note">{E(sec["canonical_en"])}</p>' + (
-        f'<p class="big">{spec_figure(top)}</p><p><span class="mk">{E(top["marker"] or "unmarked")}</span> for {E(lens_name(top))}</p>' if top else
+        f'<p class="big">{spec_figure(top)}</p><p><span class="mk">{E(top["marker"] or "unmarked")}</span> {E(MARK.get(top["marker"], ""))}, for {E(lens_name(top))}</p><p class="note">{"Rests on proxy inference. " if top["rests_on_proxy_inference"] else ""}{"Regulatory stratum alone. " if top["regulatory_stratum_only"] else ""}Provisional.</p>' if top else
         '<p class="big">None yet</p><p class="note">No determination is held. See section 1.</p>') + "</div>")
 
 # ---- section 2: master table by jurisdiction, then details ---------------------------------------------------
