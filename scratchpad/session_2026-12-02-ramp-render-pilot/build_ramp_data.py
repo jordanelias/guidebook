@@ -274,10 +274,23 @@ for w in q("E13", "SELECT audience, use_pattern, tier_weights, notes FROM weight
     except Exception as e: ev("refuse", "E13", why=f"tier_weights unreadable: {e}"); tw = {}
     WEIGHTS.append(dict(audience=w["audience"], use=w["use_pattern"], foreground=tw.get("foreground", []), delta=tw.get("delta"), notes=w["notes"]))
 ev("output", "E13", weighting_profiles=len(WEIGHTS))
+# synthesis stage: connections that name one of the page's parameters (read as filed; head = first sentence, not_est = the filer's own "Not established" tail)
+import re as _re
+CONNS = []
+for c_ in q("E14", f"SELECT c.con_id, c.connection_type, c.confidence, c.status, c.opus_reviewed, c.description FROM connections c WHERE c.retired_at IS NULL AND c.con_id IN (SELECT con_id FROM connection_targets WHERE parameter_id IN ({PIDS})) ORDER BY c.con_id"):
+    tg = q("E14", "SELECT parameter_id, identity_code, extraction_id FROM connection_targets WHERE con_id=?", (c_["con_id"],))
+    d_ = c_["description"] or ""; m_ = _re.search(r"(?<=[a-z\)\]'\"])\.\s+(?=[A-Z])", d_); head = d_[:m_.start() + 1] if m_ else d_
+    body = d_[len(head):].strip(); ne = ""
+    if "Not established:" in body: body, ne = body.split("Not established:", 1); body = body.strip(); ne = ne.strip()
+    CONNS.append(dict(id=c_["con_id"], type=c_["connection_type"], conf=c_["confidence"], status=c_["status"], reviewed=bool(c_["opus_reviewed"]), head=head, body=body, not_est=ne,
+                      params=sorted({t["parameter_id"] for t in tg if t["parameter_id"] is not None}), pops=sorted({t["identity_code"] for t in tg if t["identity_code"]}), ext=sorted({t["extraction_id"] for t in tg if t["extraction_id"] is not None})))
+ev("output", "E14", connections=len(CONNS))
+ECON = [dict(id=e_["entry_id"], pillar=e_["pillar"], kind=e_["entry_type"], jur=e_["jurisdiction"], finding=e_["finding"], status=e_["status"]) for e_ in q("E15", "SELECT entry_id, pillar, entry_type, jurisdiction, finding, status FROM economics_entries WHERE (finding LIKE '%ramp%' OR source LIKE '%ramp%') AND status IS NOT NULL")]
+ev("output", "E15", economics=len(ECON))
 units = {u: dict(kind=r.kind, num=r.factor.numerator, den=r.factor.denominator, form=r.figure_form, system=r.system) for u, r in UNITS.items()}
 data = dict(meta=dict(n_countries=sum(1 for v in JKIND.values() if v == "country"), schema=UV, sha=DBSHA, canonical=CANON, baseline_sha=sha(A.baseline), session=A.session, generated=datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d"), changed=CHANGED),
             page=dict(term=A.page_term, name=page[0]["canonical_en"], definition=page[0]["definition"]), params=list(P.values()), specs=SPECS, old=OLD, readings=READ, sources=SOURCES,
-            gaps=GAPS, stages=STAGES, weights=WEIGHTS, units=units, lens=dict(identity=IDN, icf=ICF, need=NEED), co1=co1)
+            gaps=GAPS, stages=STAGES, weights=WEIGHTS, conns=CONNS, econ=ECON, units=units, lens=dict(identity=IDN, icf=ICF, need=NEED), co1=co1)
 out = os.path.join(A.out, "data.json")
 _k = {}
 for _l in open(A.events, encoding="utf-8"): _x = json.loads(_l)["kind"]; _k[_x] = _k.get(_x, 0) + 1
