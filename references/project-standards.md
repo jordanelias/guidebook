@@ -9079,3 +9079,11 @@ ACTION: TERM-095 (`rise`, from REF-00992 Table 1's column 'Maximum rise') and pa
 DATE: 2026-11-28 — owner statement and option selection, relayed in session; the first sentence alone was tentative and the selection is what is recorded as the ruling.
 
 CORRECTION 2026-11-28 to the entry above (adversarial pass 12, finding 1): the option the owner selected was labelled "(b) Mint a per-flight rise term (Recommended)", and the prompt that offered it opened with "'could work' is not yet a ruling" and the stored warning against TERM-090. The words after the owner's first sentence are the owner's selection of that labelled option, not typed words; "a per-flight rise term" in the heading is the option's label, not a coined name. Record the answer as that selection only.
+
+## Owner statements 2026-12-02 — base jurisdictions carry the country name; the in-scope set is confirmed, and ISO, UN and EU are in it
+"wtf base jurisdictions needs to have actual country name"
+"in-scope is correct, and we include ISO UN and EU"
+Said of the list of 23 in-scope jurisdictions on `lang_jur_map.scope_status` (AU BE CA CH CN DE DK ES EU FI FR IE IT JP KR NL NO NZ PT SE SG UK US) set by `data_20261202203622_2026-12-02-governance-audit.sql`, and of `base_jurisdictions`, which holds codes only.
+SUPERSEDES: OD-04's "UN: out" ("Owner answers 2026-11-12", OD-04), as to `UN` only. `ISO` and `EU` were already in the P1 set OD-04 recorded; the 2026-12-02 statement confirms them.
+ACTION (pending, not yet done): (1) a name column on `base_jurisdictions`, written by `db.py add-jurisdiction` and filled for the 36 held codes; (2) `lang_jur_map` rows for `ISO` and `UN`, which hold none today, so neither owes any coverage — the languages and roles are the owner's to name; (3) the 17 codes `lang_jur_map` holds that `base_jurisdictions` lacks (AR AT CL CO CR CY EC ET GH GT MA MX PE PH TH TZ UY, all scoped-out) are not in the table.
+DATE: 2026-12-02 — owner statements, relayed in session and recorded on contact per CLAUDE.md rule 0.
