@@ -213,7 +213,7 @@ mrows = []
 for j in sorted(jur_rows, key=lambda x: (x == "Jurisdiction not recorded", x)):
     refs = sorted({r["ref_id"] for p in jur_rows[j] for r in jur_rows[j][p]})
     under = "; ".join(f'{short(ref)} <i>{E(source(ref)["standard_number"] or source(ref)["pub_title"] or "")}{" " + E(source(ref)["edition"]) if source(ref)["edition"] else ""}</i> ({E(source(ref)["verification_status"])})' for ref in refs if source(ref))
-    mrows.append(f'<tr><th scope="row" data-label="Jurisdiction">{E(j)}</th>' + "".join(f'<td data-label="{E(secs[p]["canonical_en"])}">{cellhtml(jur_rows[j].get(p))}</td>' for p in secs) +
+    mrows.append(f'<tr><th scope="row" data-label="Jurisdiction">{E(j)}</th>' + "".join(f'<td data-label="{E(secs[p]["canonical_en"])}"{"" if jur_rows[j].get(p) else " class=empty"}>{cellhtml(jur_rows[j].get(p))}</td>' for p in secs) +
                  f'</tr><tr class="under"><td colspan="{1 + len(secs)}">{under}</td></tr>')
 master_html = (f'<table class="m"><caption>One row per jurisdiction holding a figure. Each figure is as stated in its source, in the source\'s unit; the row beneath names the standard, its edition and its verification. '
                f'A figure leads to its reading below. Jurisdiction scope has no data home yet, so every jurisdiction held is shown.</caption><thead><tr><th scope="col">Jurisdiction</th>'
@@ -283,8 +283,9 @@ ch_html = ("<ul>" + "".join(f"<li>{E(t)}: {n:+d} rows against the committed data
 NAV = [("s1", "1 Specification"), ("s2", "2 By jurisdiction"), ("s3", "3 Why it matters"), ("s4", "4 Evidence"), ("s5", "5 Gaps"), ("s6", "6 About")]
 CSS = """*{box-sizing:border-box}body{margin:0;background:#fff;color:#000;font:16px/1.5 Helvetica,Arial,sans-serif}
 a{color:#000;text-decoration:underline}a:focus,summary:focus,button:focus{outline:3px solid #0b57d0;outline-offset:2px}
-nav{position:sticky;top:0;background:#fff;border-bottom:1px solid #bbb;padding:.5rem 1rem;z-index:2;display:flex;flex-wrap:wrap;gap:.25rem 1rem}
-nav a{font-size:13px;min-height:44px;display:inline-flex;align-items:center}
+nav{position:sticky;top:0;background:#fff;border-bottom:1px solid #bbb;padding:0 1rem;z-index:2;display:flex;flex-wrap:nowrap;gap:0 1.25rem;overflow-x:auto;white-space:nowrap}
+nav a{font-size:13px;min-height:44px;display:inline-flex;align-items:center;flex:none}
+section,.rd,h3[id]{scroll-margin-top:3.25rem}table.m td a{display:inline-block;padding:.15rem 0}
 main{max-width:76rem;margin:0 auto;padding:0 1rem 4rem}
 h1{font-size:36px;line-height:1.1;margin:1.5rem 0 .5rem;font-weight:700}h2{font-size:24px;font-weight:700;margin:0}h3{font-size:16px;font-weight:700;margin:1.5rem 0 .25rem}
 .note,.tag,caption,summary+*.note{font-size:13px;color:#555}.tag{font-weight:700;margin-right:.4rem;color:#555}
@@ -301,7 +302,7 @@ details{margin:.5rem 0}summary{cursor:pointer;min-height:44px;display:flex;align
 .rd{border-top:1px solid #bbb;padding:.5rem 0}.rd p,li p{margin:.2rem 0}.orig,.en{margin:.3rem 0}
 li,p{overflow-wrap:anywhere}ol,ul{padding-left:1.25rem}
 @media (max-width:760px){section{grid-template-columns:1fr}section>h2,section>.c{grid-column:1}.row{grid-template-columns:1fr}
-table.m thead{position:absolute;left:-9999px}table.m tr{display:block}table.m th,table.m td{display:block;border:0;padding:.15rem 0}
+table.m td.empty{display:none}table.m thead{position:absolute;left:-9999px}.box{padding:.6rem .75rem}h1{font-size:32px}table.m tr{display:block}table.m th,table.m td{display:block;border:0;padding:.15rem 0}
 table.m th[scope=row]{border-top:1px solid #000;padding-top:.5rem;font-size:16px}table.m td[data-label]::before{content:attr(data-label) ": ";font-size:13px;color:#555}}"""
 sec = lambda i, title, inner: f'<section id="{i}" aria-labelledby="{i}h"><h2 id="{i}h">{title}</h2><div class="c">{inner}</div></section>'
 out = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ramp, draft pilot</title><style>{CSS}</style></head><body>
