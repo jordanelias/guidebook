@@ -79,21 +79,21 @@
   {
     "started": "2026-12-02T21:06:48",
     "role": "other",
-    "bytes": 170443,
+    "bytes": 898286,
     "agent_id_prefix": "a2f9e487",
     "file": "2026-12-02T21-06-48_other_a2f9e487.jsonl"
   },
   {
     "started": "2026-12-02T21:06:48",
     "role": "other",
-    "bytes": 175064,
+    "bytes": 772757,
     "agent_id_prefix": "a32e2c87",
     "file": "2026-12-02T21-06-48_other_a32e2c87.jsonl"
   },
   {
     "started": "2026-12-02T21:06:48",
     "role": "other",
-    "bytes": 242101,
+    "bytes": 780449,
     "agent_id_prefix": "a69fdb17",
     "file": "2026-12-02T21-06-48_other_a69fdb17.jsonl"
   }
