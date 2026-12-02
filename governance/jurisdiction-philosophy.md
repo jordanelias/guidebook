@@ -10,13 +10,13 @@
 
 ### 1.1 The scope is the owner's ruling, not a list kept here
 
-The scope of research, base and page is owner answer OD-04 (2026-11-12, `references/project-standards.md`, "Owner answers 2026-11-12"; find it with `grep -n -F 'OD-04: scope' references/project-standards.md`): *"P1+P2+P3 as recorded; UN out; sub-national counts toward its country"*. The set recorded (`workplan/2026-10-30-ramp-spec-pages/HANDOFF.md` §3) is, by priority tier:
+The scope of research, base and page is owner answer OD-04 (2026-11-12, `references/project-standards.md`, "Owner answers 2026-11-12"; find it with `grep -n -F 'OD-04: scope' references/project-standards.md`): *"P1+P2+P3 as recorded; UN out; sub-national counts toward its country"*. The scope is held in `base`, on `lang_jur_map.scope_status` (`in-scope` / `scoped-out`; owner-ruled home, OD-112, `grep -n -F 'OD-112 (the in-scope filter)' references/project-standards.md`). No list of codes is typed here (CLAUDE.md rule 8). Derive the jurisdictions in scope with:
 
-| Tier | Codes |
-|---|---|
-| P1 | US UK AU CA DE NO SE, with the meta-codes ISO and EU |
-| P2 | FR CH NL DK FI BE IE ES IT PT |
-| P3 | JP SG NZ KR CN |
+```
+SELECT DISTINCT jurisdiction FROM lang_jur_map WHERE scope_status = 'in-scope' ORDER BY 1
+```
+
+The priority tiers the ruling refers to (P1, P2, P3) are in `workplan/2026-10-30-ramp-spec-pages/HANDOFF.md` §3. The meta-code ISO has no language pair and so no row there; it is in scope by the same ruling. A pair whose `scope_status` is NULL is owed a scope (`db.py set-pair-scope`).
 
 `UN` is outside the scope: cited, owing no coverage. A sub-national instrument counts toward its country and owes no coverage alone; it carries its own code with the country as `parent_code`.
 
