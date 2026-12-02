@@ -17,3 +17,8 @@ Expect: OT guidance (AOTA, CAOT, RCOT or a national equivalent) giving a gradien
 ## P4 T2 named-organisation standard, EN, web
 Query: disability organisation accessible design guidance ramp maximum run between landings wheelchair users best practice
 Expect: access-guide pages repeating a code value (ADA, BS 8300, AS 1428.1) for landing spacing, with the code as the underlying source; a few DPO-authored guides. Medium (0.5) of at least one landing figure, all derivative of codes already held.
+
+## P2b T2 systematic review, EN, pubmed, split of P2 (written 19:54 UTC, after P2 returned 0 and before this query ran)
+Query: (wheelchair[tiab]) AND (ramp[tiab] OR ramps[tiab]) AND (systematic review[pt] OR meta-analysis[pt])
+Expect: 0 to 4 results, general wheelchair or accessibility reviews; if any, none states a landing interval or a per-flight rise. P2's zero is expected to be query-shape failure (the gradient or slope clause), so a non-zero here would confirm that diagnosis.
+Note on P2: the prior's PubMed query carried a truncation wildcard (ramp*) that the PubMed tool refuses; P2 was run as ramp OR ramps with the other terms unchanged, and that is the text logged.
