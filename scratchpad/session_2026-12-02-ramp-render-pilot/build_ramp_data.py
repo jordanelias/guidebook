@@ -161,7 +161,7 @@ for p in P:
         READ.append(dict(id=k, p=p, jur=r["jurisdiction"], role=r["figure_role"], ctype=r["claim_type"], comp=r["comparator"], val=r["claimed_value"], unit=r["claimed_unit"], vaw=r["value_as_written"],
                          kind=c[0], canon=c[1], unit_base=(c[3] if c[0] else None), unit_note=(c[2] if c[0] and c[2] != "stored" else None), text=r["claim_text"], tr=tt, tr_note=why if not tt else None,
                          loc="; ".join(loc) or None, status=r["extraction_status"], method=r["extraction_method"], ref=r["ref_id"], branch=k in CONDS, cond_on=CONDS.get(k, []),
-                         excl=EXCL.get(k), lens=LENS.get(k, []), headline=why_not is None, why_not=why_not, mark=(s or {}).get("mark"), etype=(s or {}).get("etype"), setting=(r["setting"] or None), plain=bool(why_not is None and (r["setting"] or "").strip().lower() not in ("", page[0]["canonical_en"].lower(), page[0]["canonical_en"].lower() + "s"))))
+                         excl=EXCL.get(k), lens=LENS.get(k, []), headline=why_not is None, why_not=why_not, mark=(s or {}).get("mark"), etype=(s or {}).get("etype"), setting=(r["setting"] or None), plain=bool(why_not is None and (r["setting"] or "").strip().lower() in ("", page[0]["canonical_en"].lower(), page[0]["canonical_en"].lower() + "s"))))
 ev("output", "E2", readings=len(READ), headline=sum(1 for r in READ if r["headline"]))
 
 # ---- specifications ---------------------------------------------------------------------------------------------
