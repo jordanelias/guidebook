@@ -1,0 +1,58 @@
+[
+ {
+  "value_min": null,
+  "value_max": null,
+  "value_unit": null,
+  "value_note": null,
+  "value_notations": null,
+  "accessibility_direction": "lower_is_better",
+  "direction_ref_id": null,
+  "parameter_id": 3,
+  "lens": {
+   "identity_code": "SCI",
+   "icf_code": null,
+   "needs_code": null
+  },
+  "lens_key": "SCI",
+  "slug": "accessible-circulation-geometry",
+  "note": "pilot exercise: provisional engine copy, scratch only",
+  "state": "pending",
+  "design_scale": "population",
+  "tier_basis": null,
+  "governing_refs": [],
+  "supporting_refs": [],
+  "code_floor_only": 0,
+  "regulatory_stratum_only": 0,
+  "rests_on_proxy_inference": 0,
+  "marker": null,
+  "excluded_not_publishable": [],
+  "skimmed_findings": [
+   15,
+   159,
+   160
+  ],
+  "skimmed_finding_refs": [
+   "REF-00985",
+   "REF-01033"
+  ],
+  "n_findings_left_out": 3,
+  "has_unverified_sources": 0,
+  "all_sources_disqualified": 0,
+  "derivation_sha": "b3da206ddba354dcad5dd5f23771771b44f2e67cfe6990c8e5f4168380b4a7f5",
+  "n_sources": 0,
+  "n_extractions_in_lens": 5,
+  "n_extractions_outside_lens": 175,
+  "unkeyed_models": [],
+  "non_anchoring_on_tier": [],
+  "needs_population_assessment": [],
+  "tier_inconsistent": [],
+  "falsification": null,
+  "gates": [],
+  "convergence": null,
+  "confidence": null,
+  "gap_register_id": "GAP-398",
+  "specification_id": 38,
+  "convergence_id": null,
+  "source_records": []
+ }
+]

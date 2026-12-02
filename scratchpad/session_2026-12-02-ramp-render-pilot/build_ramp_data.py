@@ -153,13 +153,15 @@ for p in P:
         elif r["comparator"] not in (None, "<=", "<", "="): why_not = f"comparator {r['comparator']} is not a maximum"
         elif r["extraction_method"] == "skim": why_not = "skim-graded: not publishable (owner 2026-10-09)"
         elif k in CONDS: why_not = "a branch: it carries a condition edge (not the headline)"
+        elif r["echo_of"]: why_not = "an echo of a held figure (adds no independent value)"
+        elif s and s["superseded_by"]: why_not = "its source is superseded (C10)"
         elif c[0] is None: why_not = "no figure the base's units can place (unit or value not convertible)"
         if r["figure_role"] == "claim" and why_not: ev("skip", "E1", key=k, field="headline", why=why_not)
         if c[0] and c[2] != "stored": ev("output", "E5", key=k, note=f"unit read from the start of the stored unit text: {c[3]!r} from {r['claimed_unit'][:60]!r}")
         READ.append(dict(id=k, p=p, jur=r["jurisdiction"], role=r["figure_role"], ctype=r["claim_type"], comp=r["comparator"], val=r["claimed_value"], unit=r["claimed_unit"], vaw=r["value_as_written"],
                          kind=c[0], canon=c[1], unit_base=(c[3] if c[0] else None), unit_note=(c[2] if c[0] and c[2] != "stored" else None), text=r["claim_text"], tr=tt, tr_note=why if not tt else None,
                          loc="; ".join(loc) or None, status=r["extraction_status"], method=r["extraction_method"], ref=r["ref_id"], branch=k in CONDS, cond_on=CONDS.get(k, []),
-                         excl=EXCL.get(k), lens=LENS.get(k, []), headline=why_not is None, why_not=why_not, mark=(s or {}).get("mark"), etype=(s or {}).get("etype"), setting=(r["setting"] or None), plain=bool(why_not is None and not (r["setting"] or "").strip())))
+                         excl=EXCL.get(k), lens=LENS.get(k, []), headline=why_not is None, why_not=why_not, mark=(s or {}).get("mark"), etype=(s or {}).get("etype"), setting=(r["setting"] or None), plain=bool(why_not is None and (r["setting"] or "").strip().lower() not in ("", page[0]["canonical_en"].lower(), page[0]["canonical_en"].lower() + "s"))))
 ev("output", "E2", readings=len(READ), headline=sum(1 for r in READ if r["headline"]))
 
 # ---- specifications ---------------------------------------------------------------------------------------------
