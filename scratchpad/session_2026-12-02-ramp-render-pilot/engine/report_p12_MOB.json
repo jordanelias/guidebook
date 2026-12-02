@@ -1,0 +1,247 @@
+[
+ {
+  "value_min": null,
+  "value_max": 6000.0,
+  "value_unit": "mm",
+  "value_note": "value presented in 3 notations of one quantity (owner ruling 2026-09-17: present both, never choose); the headline is in mm, the canonical unit of its kind, converted from the stated 'cm', 'm', 'mm'; 17 conditioned claim(s) are branches, not the headline",
+  "value_notations": [
+   {
+    "notation": "mm",
+    "min": null,
+    "max": "6000",
+    "min_mark": null,
+    "max_mark": "converted",
+    "stated": false,
+    "exact": true
+   },
+   {
+    "notation": "cm",
+    "min": null,
+    "max": "600",
+    "min_mark": null,
+    "max_mark": "stated",
+    "stated": true,
+    "exact": true
+   },
+   {
+    "notation": "m",
+    "min": null,
+    "max": "6",
+    "min_mark": null,
+    "max_mark": "converted",
+    "stated": false,
+    "exact": true
+   }
+  ],
+  "accessibility_direction": "lower_is_better",
+  "direction_ref_id": null,
+  "parameter_id": 12,
+  "lens": {
+   "identity_code": "MOB",
+   "icf_code": null,
+   "needs_code": null
+  },
+  "lens_key": "MOB",
+  "slug": "accessible-circulation-geometry",
+  "note": "pilot render: engine run on scratch copy, not committed",
+  "state": "provisional",
+  "design_scale": "population",
+  "tier_basis": "T4-6-only(regulatory_stratum_only)",
+  "governing_refs": [
+   "REF-00139",
+   "REF-00988",
+   "REF-00992",
+   "REF-00995",
+   "REF-01016",
+   "REF-01018",
+   "REF-01027",
+   "REF-01028",
+   "REF-01030",
+   "REF-01032"
+  ],
+  "supporting_refs": [],
+  "code_floor_only": 0,
+  "regulatory_stratum_only": 1,
+  "rests_on_proxy_inference": 0,
+  "marker": "\u25cb",
+  "excluded_not_publishable": [],
+  "skimmed_findings": [],
+  "skimmed_finding_refs": [],
+  "n_findings_left_out": 0,
+  "has_unverified_sources": 1,
+  "all_sources_disqualified": 0,
+  "derivation_sha": "68c97bc0293bcd959abf2cb19c8eff5daeb54a1fc20bddd2927ab1575fbcb656",
+  "n_sources": 10,
+  "n_extractions_in_lens": 20,
+  "n_extractions_outside_lens": 1,
+  "unkeyed_models": [],
+  "non_anchoring_on_tier": [],
+  "needs_population_assessment": [
+   "REF-00988",
+   "REF-00992"
+  ],
+  "tier_inconsistent": [],
+  "falsification": "This is a floor claim: overturned if the cited editions are superseded. It never becomes a best-practice claim by more codes agreeing; only T1/Co-1/T2/Co-2 evidence can do that (\u00a72.7).",
+  "gates": [],
+  "convergence": {
+   "status": "single_axis",
+   "clinical": [],
+   "co1": [],
+   "co2": [],
+   "downw": [],
+   "disc": [
+    "REF-00139",
+    "REF-00988",
+    "REF-00992",
+    "REF-00995",
+    "REF-01016",
+    "REF-01018",
+    "REF-01027",
+    "REF-01028",
+    "REF-01030",
+    "REF-01032"
+   ],
+   "rationale": "regulatory stratum only (T4-6): convergence-not-evidence (tier-system.md \u00a73). Universal-Mode regulatory determination; richness: >=2 T4-5 sources, distinct jurisdictions (\u00a72.3)",
+   "synth": null
+  },
+  "confidence": {
+   "present": [
+    "Tier 4-5 standards (2)",
+    "Tier 6 statutory codes (8)"
+   ],
+   "absent": [
+    "No Tier 1 clinical",
+    "No Co-1",
+    "No Tier 2 synthesis",
+    "No Co-2 CPG",
+    "No Tier 3 clinical"
+   ],
+   "basis": "Regulatory-stratum floor synthesis (>=2 T4-5 sources, distinct jurisdictions (\u00a72.3)). NOT an evidence-anchored best practice: no anchoring dimension exists."
+  },
+  "gap_register_id": null,
+  "specification_id": 9,
+  "convergence_id": 9,
+  "source_records": [
+   {
+    "ref_id": "REF-00139",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "PROXY",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-00988",
+    "tier": 5,
+    "evidence_type": "national_fw",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-00992",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-00995",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "PROXY",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01016",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "PARTIAL",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01018",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "PROXY",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01027",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "PROXY",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01028",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "PROXY",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01030",
+    "tier": 5,
+    "evidence_type": "national_fw",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "PROXY",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01032",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "PROXY",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   }
+  ]
+ }
+]
