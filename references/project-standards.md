@@ -9079,3 +9079,8 @@ ACTION: TERM-095 (`rise`, from REF-00992 Table 1's column 'Maximum rise') and pa
 DATE: 2026-11-28 — owner statement and option selection, relayed in session; the first sentence alone was tentative and the selection is what is recorded as the ruling.
 
 CORRECTION 2026-11-28 to the entry above (adversarial pass 12, finding 1): the option the owner selected was labelled "(b) Mint a per-flight rise term (Recommended)", and the prompt that offered it opened with "'could work' is not yet a ruling" and the stored warning against TERM-090. The words after the owner's first sentence are the owner's selection of that labelled option, not typed words; "a per-flight rise term" in the heading is the option's label, not a coined name. Record the answer as that selection only.
+
+## Owner statement 2026-12-02 — Opus adjudicates the orient issues; decisions are logged for the owner's vetting
+"Opus to adjudicate resolve ratify all issues identified for me. Just log decisions for my future vetting."
+ACTION: the nine issues the orient report of 2026-12-02 raised (GAP-070, parameter 13's direction, the one-pass rule, `lang_jur_map.scope_status`, the UNVERIFIED sources, the unclassified gaps, the unwritable table, the batch's route and first searches, and conflicts among the instruments) go to an Opus-class adjudicator. What it decides is logged below as a delegated resolution for the owner to vet; it is not an owner statement, and anything that is doctrine or content (CLAUDE.md section 8; RULE 582, ACTION (4)) is logged as referred back, not resolved.
+DATE: 2026-12-02 — owner statement, relayed in session and recorded on contact per CLAUDE.md rule 0.
