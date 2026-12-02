@@ -9084,3 +9084,90 @@ CORRECTION 2026-11-28 to the entry above (adversarial pass 12, finding 1): the o
 "Opus to adjudicate resolve ratify all issues identified for me. Just log decisions for my future vetting."
 ACTION: the nine issues the orient report of 2026-12-02 raised (GAP-070, parameter 13's direction, the one-pass rule, `lang_jur_map.scope_status`, the UNVERIFIED sources, the unclassified gaps, the unwritable table, the batch's route and first searches, and conflicts among the instruments) go to an Opus-class adjudicator. What it decides is logged below as a delegated resolution for the owner to vet; it is not an owner statement, and anything that is doctrine or content (CLAUDE.md section 8; RULE 582, ACTION (4)) is logged as referred back, not resolved.
 DATE: 2026-12-02 — owner statement, relayed in session and recorded on contact per CLAUDE.md rule 0.
+
+## Delegated resolutions 2026-12-02 — OD-114 to OD-123 (Opus adjudication of the orient issues; not an owner statement)
+Delegated by the owner's statement of 2026-12-02 above ("Just log decisions for my future vetting"). One Opus-class adjudicator, read-only. Each entry is a delegated resolution for the owner to vet; none is an owner answer. The recorder spot-checked only the items named under RECORDER CHECK; every other warrant is the adjudicator's and is not independently reviewed. Re-derive every figure by its command.
+
+**OD-114 (GAP-070: which held sources go under parameter 13, and in what order).**
+- **Decision.** The ledger's typed list of 2026-11-28 is not used. The set to file is the output of the query below, and filing it is this batch's first research act. REF-00987 (ADA 405.6) belongs in it.
+  ```
+  select distinct e.ref_id from source_value_extractions e join evidence_sources s using(ref_id)
+  where e.parameter_id in (3,12) and e.retired_at is null and s.tier >= 4
+    and (e.root_ref_id is null or e.root_ref_id = e.ref_id)
+    and s.jurisdiction in (select jurisdiction from lang_jur_map where scope_status='in-scope')
+    and e.ref_id not in (select ref_id from source_scans where target_parameter_id = 13)
+    and e.ref_id not in (select ref_id from source_value_extractions where parameter_id = 13 and retired_at is null)
+  ```
+  The `scope_status` clause needs OD-117's rows; until they exist, filter on OD-04's set.
+- **Each source ends one of two ways:** `add-extraction --parameter-id 13` read from its logged payload, or `record-scan --mode targeted --target-parameter 13` with a note that it states no per-flight rise. GAP-070 closes (`close-gap`) when the query returns nothing; otherwise `amend-gap` it with the query. T1 to T3 sources stay owed, and the same query without `tier >= 4` is their record: no `defer-reading` rows (rule 5).
+- **Order.** (1) REF-00992, the re-read under OD-115, then Table 1's two remaining rise rows, each with `condition_on` to its gradient row (the shape of extractions 130 and 131). (2) Rise wording already in a stored claim or scan: REF-01024, REF-00990 (scan 19), REF-01018 (Table 2), REF-00987, REF-01012, REF-01017, REF-01031. (3) Per-flight versus total contested: REF-00995, REF-01032, REF-01020, REF-01021. (4) The rest of the query's output.
+- **Never filed under parameter 13:** REF-01019 and REF-01026 (mirrors rooted at REF-01031 and REF-01032), REF-00996 (restates REF-00995), REF-01014 (a draft; fails "current editions only"), REF-01015 (the 2010 IE edition beside REF-01018 of 2022; record why it is skipped).
+- **Corrections to the orient wording.** The typed list omits REF-00987, REF-01017 (FI) and REF-01031 (KR). "REF-01023/24" joins two sources, and only REF-01024 has rise wording in hand. REF-00995 is contested inside the database: TERM-095's scope note reads Art. 19 as a use of the total, parameter 12's `direction_rationale` reads it as "per 50 cm". The pass-12 note's re-derivation (`where parameter_id = 12`) misses NO, JP, SE, US, FI and KR, which have no parameter 12 rows.
+- **RECORDER CHECK.** The query without the `scope_status` clause or the never-file exclusions returns 27 sources, and the 27 include REF-00996, REF-01014 and REF-01015, so the exclusions above are applied by hand after the query. Extraction 113 (REF-01024) states a rise:run ratio with landings at least 2 m long, and extraction 80 (REF-01017) carries the Finnish figure; the adjudicator's quoted wording was not re-read.
+- **Status: RESOLVED UNDER DELEGATION.** Meanwhile GAP-070 stays OPEN; if the batch ends early, the query is what is owed.
+
+**OD-115 (parameter 13's direction rationale).**
+- **Decision.** Before any other parameter 13 row, re-read REF-00992's ramped-access block (paras 1.22 to 1.26 and Table 1) from the logged full text, and record it as a new targeted scan for parameter 13 with honest `pages_read` (GAP-089). Correct the qualitative `direction_rationale` cell by hand in the data migration (owner, 2026-11-21 and 2026-11-28): drop "NOT contested" unless the re-read supports it; cite para 1.22 as the need statement; name para 1.25 as bearing on total rise (TERM-090), not on which way the per-flight rise goes; stop citing Table 1's rise-at-gradient pairing as independent support (rise is going times gradient, one constraint). The migration header records old value, new value, reason and session. File a gap: `set-parameter-direction` refuses a second direction (T-123), and no gap holds it now.
+- `accessibility_direction` is not hand-edited. If the re-read contradicts `lower_is_better`, stop, file a P1 gap, and write no parameter 13 synthesis.
+- **Warrant.** The logged text (`retrieval-log/session_2026-10-30-ramp-spec-pages-rebuild/0e5d4dee25b341f4-full-text.txt`, from line 2163) shows para 1.25 is about the total rise "even if a number of rest landings are provided", and points to BS 8300 (a research lead). The 2026-11-06 schema ruling puts a correction in the cell that names it, so the existing `annotate-parameter` note does not suffice.
+- **Status: RESOLVED UNDER DELEGATION.** Meanwhile the direction is relied on only for filing extractions, which do not read it; no parameter 13 convergence or specification this batch. Para 1.25 argues that a per-flight limit does not by itself settle fatigue; it does not argue the opposite direction.
+
+**OD-116 (the one-pass rule; the batch's shape).**
+- **Decision.** This session is one batch: OD-117's scope rows plus the OD-114 and OD-115 filing slice. Its single adversarial pass runs after the last row is written and before emit; sustained findings are repaired in the same batch by migration. The searches (OD-121) are a separate batch with its own session stem and pass, opened after this PR merges. A second review's findings are filed as gaps (`add-gap`; CRITICAL and HIGH to P1, MEDIUM to P2, LOW to P3) and not recorded as a pass.
+- **Warrant.** The refusal keys on `subject_session` (`grep -n "a pass already exists" scripts/db.py`). `select pass_id, subject_session, closed_at from adversarial_passes` shows pass 11 closed at 2026-11-28 01:39, before the parameter 13 rows were written. The pass covers research-table rows only; `lang_jur_map` is not on the subject list.
+- **Status: RESOLVED UNDER DELEGATION.**
+
+**OD-117 (`lang_jur_map.scope_status`).**
+- **Decision.** Run T-101 (`workplan/2026-11-12-bidirectional-pipeline/tasks/T-101-scope-fill.md`) in this batch: `set-pair-scope` once per pair; `--approval-ref` is the heading "## Owner answers 2026-11-12 — OD-04 (research scope)"; pairs whose jurisdiction is in OD-04's set are 'in-scope' and every other pair 'scoped-out'; ISO has no pair, so none is written; check with T-101 section 6's AT-57 command, which must print `0 0`.
+- **Warrant.** The writer exists (`grep -n '"set-pair-scope"' scripts/db.py`; T-025); GAP-331 files the problem; the scoped-out half is the owner's words: "do not include countries outside of the major identified countries for now" (`grep -n "outside of the major identified" references/project-standards.md`) and "UN out".
+- **RECORDER CHECK.** The OD-04 heading occurs exactly once, and `set-pair-scope` exists in `scripts/db.py`. The pair list and AT-57 were not run.
+- **Status: RESOLVED UNDER DELEGATION.** This applies an answered jurisdiction question; it does not decide doctrine. Correction: the orient report called this a possible doctrine question, and it is not.
+
+**OD-118 (the UNVERIFIED sources).**
+- **Decision.** Leave all of them UNVERIFIED in this batch; nothing on its path needs them. GAP-383, GAP-044 and GAP-371 stay for the tooling PR. REF-01026 is filed via its root, REF-01032. REF-01016 and REF-01013 may be read for parameter 13 and carry the flag downstream. No verification field is hand-written (OD-123).
+- **Warrant.** `select ref_id, verification_method, substr(verification_note,1,120) from evidence_sources where verification_status <> 'VERIFIED'`. Causes: the tool for REF-01014, REF-01016 and REF-01026 (`verification_method` NULL, GAP-383); `verification_closure_reason`, which no verb writes, for REF-00997; edition contradicting the stored record for REF-01013; a wrong title for REF-00994 (GAP-371); exhausted under the 2026-09-25 ruling for REF-01002; a mirror of REF-01031 for REF-01019.
+- **Correction.** "Eight because amend-source cannot write" is wrong: the tool is the cause for four of the eight.
+- **Status: RESOLVED UNDER DELEGATION.**
+
+**OD-119 (open gaps with no `mining_addressability`).** Triage none in this batch. DR-2026-05-26 "Addressability classification" sends it to a separate session with a rationale per gap in a data migration; `update-gap-addressability` has no warrant field, so under rule 8 the migration header is the warrant's home until a column exists. Read, and leave unclassified, the gaps on the path: GAP-067, 070, 071, 072, 094, 119 and 384. RECORDER CHECK: `select count(*) from gaps where status='OPEN' and mining_addressability is null` returns 363 today. **Status: RESOLVED UNDER DELEGATION.**
+
+**OD-120 (the unwritable table and the empty tables).** None bears on this batch. The CLAUDE.md section 4 derivation prints only `connection_targets.con_id`; the tables this batch writes (`source_value_extractions`, `extraction_relations`, `source_scans`, `gaps`, `lang_jur_map`, `adversarial_*`) are populated or writable; the rise, going and gradient relation is held by `extraction_relations` `condition_on`, not `connections`. `defer-reading` and `raise-follow-up` write empty tables and remain available. **Status: RESOLVED UNDER DELEGATION.**
+
+**OD-121 (route and first searches).**
+- **Decision.** This batch uses `run-pipeline from-evidence` for parameter 13 (sources held; discovery searching skipped). The next batch, `run-pipeline full` for parameters 12 and 13 together, targets the in-scope jurisdictions that hold no ramp source at all, which the adjudicator reads today as EU, CH, DK, IT and CN: derive by taking OD-04's set and removing `select distinct coalesce(e.jurisdiction, s.jurisdiction) from source_value_extractions e join evidence_sources s using(ref_id) where e.parameter_id in (3,12,13) and e.retired_at is null`; once OD-117 lands read the set from `scope_status`. Languages come from those jurisdictions' `lang_jur_map` pairs. In each language run a Co-1 and T1 query on rest landings and fatigue first, then the code query; one query serves both parameters. CN has one empty search already (exec 207): change the engine or terms and keep the empty result (R8).
+- **Meanwhile (R8, GAP-384).** `log-search` cannot take a prior before results exist, so write each prior to `scratchpad/<CURRENT>/priors.md`, commit it before the query, then log it verbatim (the 2026-11-28 precedent).
+- **Correction.** "run-pipeline versus R1 to R17" is a false choice: the skill orders the work and the contract is the law within it.
+- **Status: RESOLVED UNDER DELEGATION.** The EU, CH, DK, IT, CN list is not re-derived by the recorder.
+
+**OD-122 (conflicts and contamination).**
+- **(a) A conflict among instruments.** CLAUDE.md section 4 ("Do not hand-write SQL against a table the CLI can reach"), rule 10 ("left unwritten or written through verbs the CLI already has") and `run-pipeline` SKILL.md line 489 ("Never write the row by hand ... refuse-and-park") conflict with the owner's statements of 2026-11-21 and 2026-11-28 ("fixed by hand ... recorded as a tooling issue"). Rule 0 applies: the owner's words win, for the qualitative cells the 2026-11-21 ruling named (OD-123). CLAUDE.md and the skill are owed correction in a tooling PR, not this batch. This batch hand-fixes openly, in the migration header plus a gap, which is not the "disguised" hand SQL rule 10 bans.
+- **(b)** Pass 12's findings that still stand (2, 6 and 7) exist only in `scratchpad/session_2026-11-28-research-lang-jur-first-run/adversarial-pass-12-not-recorded.md`; finding 3 is held by GAP-089. File the rest as gaps after checking `gaps.description` for an existing holder.
+- **(c)** REF-00995's reading is contested (OD-114).
+- **(d)** GAP-072 and GAP-094 look overtaken by `base_units` (migration 149, T-030). Verify and `close-gap` only if the batch composes mixed units, which it does not plan to; otherwise leave them.
+- **(e)** GAP-119 is about condition edges from parameter 12 rows to parameter 3 rows. Give parameter 13 rows the same `condition_on` shape, so one ruling covers both.
+- **(f)** HEAD is ahead of the local `origin/main` (f0a144d, PR #252) by only governance commits (`git log --oneline origin/main..HEAD`); whether `main` has moved cannot be known without a fetch. Copy the scratch DB from this HEAD, and regenerate from the new `main` if `emit_batch_sql` refuses on a differing base.
+- Apart from (a), the adjudicator found no conflict among CLAUDE.md, the DR and the ledger tail on these issues.
+- **Status: RESOLVED UNDER DELEGATION.**
+
+**OD-123 (how far "fixed by hand" reaches).**
+- **Question.** Does the owner's "whatever doesn't work in a session just gets fixed by hand" (2026-11-28) reach the verification columns (`verification_status`, `verification_method`, `verification_closure_reason`) and bibliographic fields? The 2026-11-21 ACTION (2) says "Do not extend this to a column outside the owner's meaning of 'qualitative'; ask."
+- **Options.** (a) Qualitative wording cells only. (b) Any column, with the fix recorded openly.
+- **Recommended:** (a). Verification is the guard against the 2026-08-19 fabricated-citation failure.
+- **Meanwhile:** (a).
+
+OD-123 STATUS: REFERRED BACK TO THE OWNER
+OD-114 to OD-122 STATUS: RESOLVED UNDER DELEGATION (spot-checked as above; not independently reviewed)
+
+**Batch order of work (the adjudicator's, for this session).**
+1. Copy the scratch DB from `data/guidebook.db` at HEAD; set `GUIDEBOOK_DB_PATH` inline on every call; `--session` is the content of `scratchpad/CURRENT`.
+2. OD-117: T-101 scope rows, then the AT-57 check.
+3. OD-115: re-read REF-00992, record the scan, hand-correct `direction_rationale` (header record plus gap), file Table 1's rise rows with `condition_on`.
+4. OD-114: file or scan the rest of the query's set in the order given.
+5. Close or amend GAP-070.
+6. OD-122b: file pass 12's standing findings, and any writer refusals met, as gaps.
+7. Run the single adversarial pass, `record-adversarial-pass`, repair sustained findings by migration.
+8. Emit, migrate, rebuild; `scripts/preflight.sh` once; session record and attestation; `preserve_transcripts`; open the PR, then `unsubscribe_pr_activity` immediately.
+9. After the merge, a new stem runs the OD-121 search batch, priors written before each query.
+10. Separate tooling PR: correct CLAUDE.md section 4, rule 10 and `run-pipeline` line 489 per OD-122(a), and address GAP-383, GAP-044, GAP-371 and the T-123 gap.
+
+DATE: 2026-12-02 — delegated resolutions after one Opus adjudication and a partial recorder spot-check; not an owner statement; awaiting the owner's vetting.
