@@ -16,7 +16,7 @@
   {
     "started": "2026-12-02T16:04:15",
     "role": "other",
-    "bytes": 869058,
+    "bytes": 2830216,
     "agent_id_prefix": "a01f5761",
     "file": "2026-12-02T16-04-15_other_a01f5761.jsonl"
   },
@@ -30,14 +30,14 @@
   {
     "started": "2026-12-02T16:04:15",
     "role": "other",
-    "bytes": 983497,
+    "bytes": 2024095,
     "agent_id_prefix": "abb418a9",
     "file": "2026-12-02T16-04-15_other_abb418a9.jsonl"
   },
   {
     "started": "2026-12-02T16:04:15",
     "role": "other",
-    "bytes": 989875,
+    "bytes": 2146300,
     "agent_id_prefix": "aecb2393",
     "file": "2026-12-02T16-04-15_other_aecb2393.jsonl"
   }
