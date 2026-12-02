@@ -253,7 +253,10 @@ STAGES = [
    item("Retired determinations kept as history", f"SELECT count(*) FROM specifications WHERE parameter_id IN ({PIDS}) AND retired_at IS NOT NULL")]),
  dict(id="render", name="Render", what="This page: read from the database when built, with nothing committed. It selects and formats; the best-practice figure and the four code-body figures are selections from the stored figures, in the recorded direction.", items=[
    item("Figures the page can place on a unit scale (headline-eligible)", "-- derived by this build from the flags in data.json")])]
-STAGES[-1]["items"][0]["n"] = sum(1 for r in READ if r["headline"]); ev("output", "E16", stages=len(STAGES))
+STAGES[-1]["items"][0]["n"] = sum(1 for r in READ if r["headline"])
+STAGES.append(dict(id="audit", name="Adversarial audit", what="A separate read-only critic attacks the run before it is shown. Two critics ran: the first sustained a critical finding (a statute echo given Co-1 strength in the gradient cell) and several high ones, all repaired or the determination retired; the second sustained a bug in this page's own headline selection and six determinations resting on conditions the engine does not read, which were retired. The pipeline allows one recorded pass per batch, so the second is in the session record, not in the table counted below.", items=[
+   item("Adversarial passes recorded against this session", f"SELECT count(*) FROM adversarial_passes WHERE subject_session LIKE '%{A.session}%'"),
+   item("Determinations retired in this exercise, by reason given (first words)", f"SELECT substr(retirement_reason, 1, 90), count(*) FROM specifications WHERE parameter_id IN ({PIDS}) AND retired_at IS NOT NULL AND created_by_session='{A.session}' GROUP BY 1", True)])); ev("output", "E16", stages=len(STAGES))
 units = {u: dict(kind=r.kind, num=r.factor.numerator, den=r.factor.denominator, form=r.figure_form, system=r.system) for u, r in UNITS.items()}
 data = dict(meta=dict(schema=UV, sha=DBSHA, canonical=CANON, baseline_sha=sha(A.baseline), session=A.session, generated=datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d"), changed=CHANGED),
             page=dict(term=A.page_term, name=page[0]["canonical_en"], definition=page[0]["definition"]), params=list(P.values()), specs=SPECS, old=OLD, readings=READ, sources=SOURCES,
