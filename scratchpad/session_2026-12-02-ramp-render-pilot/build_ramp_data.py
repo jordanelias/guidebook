@@ -182,13 +182,13 @@ for p in P:
         g = q("E8", "SELECT gap_id, description FROM gaps WHERE gap_id=?", (s["gap_register_id"],)) if s["gap_register_id"] else []
         cv = q("E1", "SELECT status, rationale FROM convergence_assessment WHERE convergence_id=?", (s["convergence_id"],)) if s["convergence_id"] else []
         if not cv: ev("null", "E1", key=f"spec {s['specification_id']}", field="convergence", why="no convergence assessment row: a pending cell has none, and the page says so")
-        SPECS.append(dict(id=s["specification_id"], p=p, who=lens_name(s), state=s["state"], marker=s["marker"], max=s["value_max"], min=s["value_min"], unit=s["value_unit"], notations=json.loads(s["value_notations"] or "[]"),
+        SPECS.append(dict(id=s["specification_id"], p=p, scale=s["design_scale"], ident=s["identity_code"], icf=s["icf_code"], need=s["needs_code"], who=lens_name(s), state=s["state"], marker=s["marker"], max=s["value_max"], min=s["value_min"], unit=s["value_unit"], notations=json.loads(s["value_notations"] or "[]"),
                           tier_basis=s["tier_basis"], stratum_only=bool(s["regulatory_stratum_only"]), unverified=bool(s["has_unverified_sources"]), proxy=bool(s["rests_on_proxy_inference"]), floor_only=bool(s["code_floor_only"]),
                           present=json.loads(s["confidence_dimensions_present"] or "[]"), absent=json.loads(s["confidence_dimensions_absent"] or "[]"), basis=s["confidence_synthesis_basis"], overturned=s["falsification_condition"],
                           rationale=s["derivation_rationale"], rule=s["rule_version"], sha=s["derivation_sha"][:12], conv=(dict(status=cv[0]["status"], rationale=cv[0]["rationale"]) if cv else None), gap=(g[0]["gap_id"] if g else None), gap_text=(g[0]["description"] if g else None)))
         if s["state"] == "pending": ev("null", "E1", key=f"spec {s['specification_id']}", field="value", why="state is pending: no figure sent (C4)")
-    for o in q("E1", "SELECT specification_id, state, value_max, value_unit, retired_at, retirement_reason FROM specifications WHERE parameter_id=? AND retired_at IS NOT NULL ORDER BY specification_id", (p,), nullable=False):
-        OLD.append(dict(p=p, id=o["specification_id"], state=o["state"], max=o["value_max"], unit=o["value_unit"], at=o["retired_at"], reason=o["retirement_reason"]))
+    for o in q("E1", "SELECT specification_id, identity_code, icf_code, needs_code, state, value_max, value_unit, retired_at, retirement_reason FROM specifications WHERE parameter_id=? AND retired_at IS NOT NULL ORDER BY specification_id", (p,), nullable=False):
+        OLD.append(dict(p=p, ident=o["identity_code"], icf=o["icf_code"], need=o["needs_code"], id=o["specification_id"], state=o["state"], max=o["value_max"], unit=o["value_unit"], at=o["retired_at"], reason=o["retirement_reason"]))
 
 # ---- gaps, changes, sources by citation ------------------------------------------------------------------------
 GAPS = []
@@ -268,10 +268,16 @@ for p_ in P:
     ks = [r["kind"] for r in READ if r["p"] == p_ and r["kind"]]
     P[p_]["kind"] = max(set(ks), key=ks.count) if ks else None
     if not ks: ev("null", "E0", key=f"parameter {p_}", field="quantity kind", why="no reading of this parameter could be placed on a unit scale")
+WEIGHTS = []
+for w in q("E13", "SELECT audience, use_pattern, tier_weights, notes FROM weighting_profile ORDER BY rowid", nullable=False):
+    try: tw = json.loads(w["tier_weights"] or "{}")
+    except Exception as e: ev("refuse", "E13", why=f"tier_weights unreadable: {e}"); tw = {}
+    WEIGHTS.append(dict(audience=w["audience"], use=w["use_pattern"], foreground=tw.get("foreground", []), delta=tw.get("delta"), notes=w["notes"]))
+ev("output", "E13", weighting_profiles=len(WEIGHTS))
 units = {u: dict(kind=r.kind, num=r.factor.numerator, den=r.factor.denominator, form=r.figure_form, system=r.system) for u, r in UNITS.items()}
-data = dict(meta=dict(schema=UV, sha=DBSHA, canonical=CANON, baseline_sha=sha(A.baseline), session=A.session, generated=datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d"), changed=CHANGED),
+data = dict(meta=dict(n_countries=sum(1 for v in JKIND.values() if v == "country"), schema=UV, sha=DBSHA, canonical=CANON, baseline_sha=sha(A.baseline), session=A.session, generated=datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d"), changed=CHANGED),
             page=dict(term=A.page_term, name=page[0]["canonical_en"], definition=page[0]["definition"]), params=list(P.values()), specs=SPECS, old=OLD, readings=READ, sources=SOURCES,
-            gaps=GAPS, stages=STAGES, units=units, lens=dict(identity=IDN, icf=ICF, need=NEED), co1=co1)
+            gaps=GAPS, stages=STAGES, weights=WEIGHTS, units=units, lens=dict(identity=IDN, icf=ICF, need=NEED), co1=co1)
 out = os.path.join(A.out, "data.json")
 _k = {}
 for _l in open(A.events, encoding="utf-8"): _x = json.loads(_l)["kind"]; _k[_x] = _k.get(_x, 0) + 1
