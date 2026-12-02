@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ramp Build Report</title>
+<style>
+:root{--bg:#fff;--fg:#000;--g1:#595959;--rule:#bdbdbd;--acc:#0b57d0;color-scheme:light}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:400 16px/1.5 Helvetica,Arial,sans-serif;padding-block:1rem 4rem;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+main{max-width:56rem;margin:0 auto}a{color:var(--fg)}:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+h1{font-size:36px;line-height:1.1;margin:.5rem 0}h2{font-size:24px;border-top:4px solid var(--fg);padding-top:.5rem;margin:2rem 0 .5rem}h3{font-size:16px;margin:1rem 0 .25rem}
+.sm{font-size:13px;color:var(--g1)}li,p{overflow-wrap:anywhere}details{border-top:1px solid var(--rule);margin:.4rem 0}summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700}
+code{font:inherit;color:var(--g1);font-size:13px}.st{border-top:1px solid var(--rule);padding:.5rem 0}
+</style></head><body>
+<main>
+<p><a href="index.html">Back to the ramp page</a></p>
+<h1>Ramp: build report</h1>
+<p class="sm">For the project, not for readers of the ramp page. It records how the page was built from a scratch copy of the database: the pipeline stage by stage, the determinations and their retirements, the gaps that concern tooling and decisions, and the provenance. Every number is derived; each shows the query that counts it.</p>
+<div id="root"></div>
+</main>
+<script>
+(async function(){
+const $=s=>document.querySelector(s),esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let D;try{const r=await fetch("data.json");if(!r.ok)throw new Error(r.status);D=await r.json();}catch(e){$("#root").textContent="The data file could not be loaded ("+e.message+").";return;}
+const P={};D.params.forEach(p=>P[p.id]=p);const m=D.meta;
+let h=`<h2>Provenance</h2><p>Schema version ${esc(m.schema)}. Database: ${m.canonical?"the committed file":"a scratch copy, not committed"}, sha256 <span class="sm">${esc(m.sha)}</span>. Committed database sha256 <span class="sm">${esc(m.baseline_sha)}</span>. Built ${esc(m.generated)}. Session ${esc(m.session)}.</p>`;
+h+=`<h3>What this exercise changed on the scratch copy</h3><ul>${m.changed.map(c=>`<li>${esc(c[0])}: ${c[1]>=0?"+":""}${c[1]} rows against the committed database; ${c[2]} row(s) stamped by this session</li>`).join("")}</ul>`;
+h+=`<h3>Event log of the build</h3><p class="sm">${Object.keys(D.events||{}).map(k=>esc(k)+" "+D.events[k]).join("; ")} (counts when the data file was written; the full log is a JSON file in the session record).</p>`;
+h+=`<h2>Pipeline, stage by stage</h2>`+D.stages.map(g=>`<div class="st"><h3>${esc(g.name)}</h3><p>${esc(g.what)}</p><ul>${g.items.map(i=>`<li>${esc(i.label)}: ${i.rows?(i.rows.length?i.rows.map(r=>esc(r[0])+" "+r[1]).join("; "):"none"):esc(i.n==null?"not countable":i.n)}<details><summary class="sm">Query</summary><code>${esc(i.sql)}</code></details></li>`).join("")}</ul></div>`).join("");
+h+=`<h2>Determinations</h2><h3>Live</h3><ul>${D.specs.map(s=>`<li>${esc(P[s.p].name)}, ${esc(s.who)}: ${esc(s.state)}${s.state!=="pending"?", "+esc(s.marker||"unmarked")+", up to "+esc(s.max!=null?s.max:s.min)+" "+esc(s.unit||""):""}; rule ${esc(s.rule)}, derivation ${esc(s.sha)}</li>`).join("")}</ul>`;
+h+=`<h3>Retired, with the reason recorded</h3>${D.old.map(o=>`<details><summary class="sm">#${o.id} ${esc(P[o.p].name)}: ${esc(o.state)}${o.max!=null?", up to "+esc(o.max)+" "+esc(o.unit||""):""}; retired ${esc(o.at)}</summary><p>${esc(o.reason||"no reason recorded")}</p></details>`).join("")}`;
+const other=D.gaps.filter(g=>g.cat!=="EG");
+h+=`<h2>Gaps that concern tooling, decisions and method</h2><p class="sm">${other.length} unresolved gaps that name a ramp and are not evidence gaps, each with the provisional disposition this exercise gave it.</p>${other.map(g=>`<details><summary>${esc(g.id)} [${esc(g.cat)}] (${esc(g.status)}): ${esc(g.text.slice(0,90))}${g.text.length>90?"…":""}</summary><p>${esc(g.text)}</p><p><strong>Provisional disposition.</strong> ${esc(g.prov||"None recorded.")}</p></details>`).join("")}`;
+$("#root").innerHTML=h;
+})();
+</script>
+</body></html>

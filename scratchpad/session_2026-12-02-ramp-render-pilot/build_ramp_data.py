@@ -92,7 +92,8 @@ for p in PARAMS:
     if r and not r[0]["direction_ref_id"]: ev("null", "E1", key=f"parameter {p}", field="direction_ref_id", why="direction recorded without a source (history); said on the page")
 IDN = {r["identity_code"]: r["display_name"] for r in q("E4", "SELECT identity_code, display_name FROM base_taxonomy_identity")}
 ICF = {r["icf_code"]: r["title"] for r in q("E4", "SELECT icf_code, title FROM base_icf")}
-NEED = {r["need_code"]: r["family"] for r in q("E4", "SELECT need_code, family FROM access_needs")}
+NEED = {r["need_code"]: (r["family"] + ": " + re.split(r"[;,]", r["design_obligation"] or "")[0].strip()[:80]) for r in q("E4", "SELECT need_code, family, design_obligation FROM access_needs")}
+JKIND = {r["jurisdiction_code"]: r["kind"] for r in q("E4", "SELECT jurisdiction_code, kind FROM base_jurisdictions")}
 
 # ---- sources ---------------------------------------------------------------------------------------------------
 TYPE = {"co1": "Co-1, co-primary with T1", "clinical": "Clinical research", "sr_meta": "T2 synthesis", "code": "T6 code", "national_fw": "T5 national framework", "standard_eb": "T4 standard", "grey": "T3 grey"}
@@ -126,7 +127,7 @@ def source(ref):
     m = [dict(study=x["study_population"], served=x["target_population"], grade=x["match_grade"], note=x["mismatch_note"]) for x in q("E10", "SELECT study_population,target_population,match_grade,mismatch_note FROM evidence_population_match WHERE ref_id=? OR source_ref=?", (ref, ref), nullable=False)]
     SRC[ref] = dict(ref=ref, authors=authors, first=first, year=s["pub_year"], title=s["pub_title"], title_tr=t, venue=where, edition=s["edition"], doi=s["doi"], url=s["url"],
                     etype=s["evidence_type"], type_label=TYPE.get(s["evidence_type"], s["evidence_type"]), tier=s["tier"], verification=s["verification_status"], superseded_by=s["superseded_by_ref_id"],
-                    standard=s["standard_number"], scans=sc, match=m, mark=mark_of(s), jurisdiction=s["jurisdiction"])
+                    standard=s["standard_number"], scans=sc, match=m, mark=mark_of(s), jurisdiction=s["jurisdiction"], lang=(s["lang_detected"] or "").lower() or None)
     return SRC[ref]
 
 # ---- readings --------------------------------------------------------------------------------------------------
@@ -136,6 +137,9 @@ for p in P:
     # an exclusion belongs to the determination it was made for: only a determination that shows a figure (not a pending cell, whose exclusions are every row outside its lens) is reported
     for l in q("E1", "SELECT l.extraction_id, l.exclusion_reason, sp.identity_code i, sp.icf_code f, sp.needs_code n FROM specification_extraction_links l JOIN specifications sp USING(specification_id) WHERE sp.parameter_id=? AND sp.retired_at IS NULL AND sp.state<>'pending' AND l.exclusion_reason IS NOT NULL", (p,), nullable=False):
         EXCL[l["extraction_id"]] = f'for the {l["i"] or l["f"] or l["n"]} determination: {l["exclusion_reason"]}'
+BEARS = {}
+for e in q("E12", "SELECT r.from_extraction_id f, r.relation, r.to_extraction_id t, r.to_label, r.quote FROM extraction_relations r JOIN source_value_extractions e ON e.extraction_id=r.from_extraction_id WHERE e.parameter_id IN (%s) AND r.relation IN ('insufficient','confirms','exceeds')" % ",".join("?" * len(P)), list(P), nullable=False):
+    BEARS.setdefault(e["f"], []).append(dict(rel=e["relation"], to=e["t"], label=e["to_label"], quote=e["quote"]))
 LENS = {}
 for l in q("E4", "SELECT l.extraction_id, l.identity_code i, l.icf_code f, l.needs_code n FROM extraction_lens_links l JOIN source_value_extractions e USING(extraction_id) WHERE e.parameter_id IN (%s) AND l.retired_at IS NULL" % ",".join("?" * len(P)), list(P)): LENS.setdefault(l["extraction_id"], []).append([l["i"], l["f"], l["n"]])
 for p in P:
@@ -158,10 +162,11 @@ for p in P:
         elif c[0] is None: why_not = "no figure the base's units can place (unit or value not convertible)"
         if r["figure_role"] == "claim" and why_not: ev("skip", "E1", key=k, field="headline", why=why_not)
         if c[0] and c[2] != "stored": ev("output", "E5", key=k, note=f"unit read from the start of the stored unit text: {c[3]!r} from {r['claimed_unit'][:60]!r}")
-        READ.append(dict(id=k, p=p, jur=r["jurisdiction"], role=r["figure_role"], ctype=r["claim_type"], comp=r["comparator"], val=r["claimed_value"], unit=r["claimed_unit"], vaw=r["value_as_written"],
+        jur_src = r["jurisdiction"] or (s["jurisdiction"] if s else None)
+        READ.append(dict(id=k, p=p, jur=jur_src, jur_kind=JKIND.get(jur_src), tier=(s["tier"] if s else None), lang=(((s["lang"] if s else None) if (s and s["lang"] != "en") else None) or ("und" if tt else None)), role=r["figure_role"], ctype=r["claim_type"], comp=r["comparator"], val=r["claimed_value"], unit=r["claimed_unit"], vaw=r["value_as_written"],
                          kind=c[0], canon=c[1], unit_base=(c[3] if c[0] else None), unit_note=(c[2] if c[0] and c[2] != "stored" else None), text=r["claim_text"], tr=tt, tr_note=why if not tt else None,
                          loc="; ".join(loc) or None, status=r["extraction_status"], method=r["extraction_method"], ref=r["ref_id"], branch=k in CONDS, cond_on=CONDS.get(k, []),
-                         excl=EXCL.get(k), lens=LENS.get(k, []), headline=why_not is None, why_not=why_not, mark=(s or {}).get("mark"), etype=(s or {}).get("etype"), setting=(r["setting"] or None), plain=bool(why_not is None and (r["setting"] or "").strip().lower() in ("", page[0]["canonical_en"].lower(), page[0]["canonical_en"].lower() + "s"))))
+                         excl=EXCL.get(k), lens=LENS.get(k, []), headline=why_not is None, why_not=why_not, mark=(s or {}).get("mark"), etype=(s or {}).get("etype"), setting=(r["setting"] or None), bears=BEARS.get(k, []), plain=bool(why_not is None and (r["setting"] or "").strip().lower() in ("", page[0]["canonical_en"].lower(), page[0]["canonical_en"].lower() + "s"))))
 ev("output", "E2", readings=len(READ), headline=sum(1 for r in READ if r["headline"]))
 
 # ---- specifications ---------------------------------------------------------------------------------------------
@@ -175,19 +180,21 @@ SPECS, OLD = [], []
 for p in P:
     for s in q("E1", "SELECT * FROM specifications WHERE parameter_id=? AND retired_at IS NULL ORDER BY specification_id", (p,)):
         g = q("E8", "SELECT gap_id, description FROM gaps WHERE gap_id=?", (s["gap_register_id"],)) if s["gap_register_id"] else []
+        cv = q("E1", "SELECT status, rationale FROM convergence_assessment WHERE convergence_id=?", (s["convergence_id"],)) if s["convergence_id"] else []
+        if not cv: ev("null", "E1", key=f"spec {s['specification_id']}", field="convergence", why="no convergence assessment row: a pending cell has none, and the page says so")
         SPECS.append(dict(id=s["specification_id"], p=p, who=lens_name(s), state=s["state"], marker=s["marker"], max=s["value_max"], min=s["value_min"], unit=s["value_unit"], notations=json.loads(s["value_notations"] or "[]"),
                           tier_basis=s["tier_basis"], stratum_only=bool(s["regulatory_stratum_only"]), unverified=bool(s["has_unverified_sources"]), proxy=bool(s["rests_on_proxy_inference"]), floor_only=bool(s["code_floor_only"]),
                           present=json.loads(s["confidence_dimensions_present"] or "[]"), absent=json.loads(s["confidence_dimensions_absent"] or "[]"), basis=s["confidence_synthesis_basis"], overturned=s["falsification_condition"],
-                          rationale=s["derivation_rationale"], rule=s["rule_version"], sha=s["derivation_sha"][:12], gap=(g[0]["gap_id"] if g else None), gap_text=(g[0]["description"] if g else None)))
+                          rationale=s["derivation_rationale"], rule=s["rule_version"], sha=s["derivation_sha"][:12], conv=(dict(status=cv[0]["status"], rationale=cv[0]["rationale"]) if cv else None), gap=(g[0]["gap_id"] if g else None), gap_text=(g[0]["description"] if g else None)))
         if s["state"] == "pending": ev("null", "E1", key=f"spec {s['specification_id']}", field="value", why="state is pending: no figure sent (C4)")
     for o in q("E1", "SELECT specification_id, state, value_max, value_unit, retired_at, retirement_reason FROM specifications WHERE parameter_id=? AND retired_at IS NOT NULL ORDER BY specification_id", (p,), nullable=False):
         OLD.append(dict(p=p, id=o["specification_id"], state=o["state"], max=o["value_max"], unit=o["value_unit"], at=o["retired_at"], reason=o["retirement_reason"]))
 
 # ---- gaps, changes, sources by citation ------------------------------------------------------------------------
 GAPS = []
-for g in q("E8", "SELECT gap_id, status, description, parameter_id FROM gaps WHERE resolved_at IS NULL AND (parameter_id IN (%s) OR lower(description) LIKE '%%ramp%%') ORDER BY gap_id" % ",".join("?" * len(P)), list(P)):
+for g in q("E8", "SELECT gap_id, category, status, description, parameter_id FROM gaps WHERE resolved_at IS NULL AND (parameter_id IN (%s) OR lower(description) LIKE '%%ramp%%') ORDER BY gap_id" % ",".join("?" * len(P)), list(P)):
     d = g["description"]; i = d.find("PROVISIONAL (pilot exercise")
-    GAPS.append(dict(id=g["gap_id"], status=g["status"], text=(d[:i] if i >= 0 else d), prov=(d[i:] if i >= 0 else None), p=g["parameter_id"]))
+    GAPS.append(dict(id=g["gap_id"], cat=g["category"], status=g["status"], text=(d[:i] if i >= 0 else d), prov=(d[i:] if i >= 0 else None), p=g["parameter_id"]))
     if i < 0: ev("null", "E8", key=g["gap_id"], field="provisional disposition", why="no provisional disposition recorded")
 CHANGED = []
 for (t,) in base.execute("SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%' ORDER BY 1").fetchall():
@@ -257,13 +264,21 @@ STAGES[-1]["items"][0]["n"] = sum(1 for r in READ if r["headline"])
 STAGES.append(dict(id="audit", name="Adversarial audit", what="A separate read-only critic attacks the run before it is shown. Two critics ran: the first sustained a critical finding (a statute echo given Co-1 strength in the gradient cell) and several high ones, all repaired or the determination retired; the second sustained a bug in this page's own headline selection and six determinations resting on conditions the engine does not read, which were retired. The pipeline allows one recorded pass per batch, so the second is in the session record, not in the table counted below.", items=[
    item("Adversarial passes recorded against this session", f"SELECT count(*) FROM adversarial_passes WHERE subject_session LIKE '%{A.session}%'"),
    item("Determinations retired in this exercise, by reason given (first words)", f"SELECT substr(retirement_reason, 1, 90), count(*) FROM specifications WHERE parameter_id IN ({PIDS}) AND retired_at IS NOT NULL AND created_by_session='{A.session}' GROUP BY 1", True)])); ev("output", "E16", stages=len(STAGES))
+for p_ in P:
+    ks = [r["kind"] for r in READ if r["p"] == p_ and r["kind"]]
+    P[p_]["kind"] = max(set(ks), key=ks.count) if ks else None
+    if not ks: ev("null", "E0", key=f"parameter {p_}", field="quantity kind", why="no reading of this parameter could be placed on a unit scale")
 units = {u: dict(kind=r.kind, num=r.factor.numerator, den=r.factor.denominator, form=r.figure_form, system=r.system) for u, r in UNITS.items()}
 data = dict(meta=dict(schema=UV, sha=DBSHA, canonical=CANON, baseline_sha=sha(A.baseline), session=A.session, generated=datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d"), changed=CHANGED),
             page=dict(term=A.page_term, name=page[0]["canonical_en"], definition=page[0]["definition"]), params=list(P.values()), specs=SPECS, old=OLD, readings=READ, sources=SOURCES,
             gaps=GAPS, stages=STAGES, units=units, lens=dict(identity=IDN, icf=ICF, need=NEED), co1=co1)
 out = os.path.join(A.out, "data.json")
+_k = {}
+for _l in open(A.events, encoding="utf-8"): _x = json.loads(_l)["kind"]; _k[_x] = _k.get(_x, 0) + 1
+data["events"] = _k
 with open(out, "w", encoding="utf-8") as f: json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
 shutil.copy(os.path.join(HERE, "ramp_page_template.html"), os.path.join(A.out, "index.html"))
+shutil.copy(os.path.join(HERE, "ramp_report_template.html"), os.path.join(A.out, "build-report.html"))
 ev("output", "data", path=out, bytes=os.path.getsize(out), sha256=sha(out), readings=len(READ), sources=len(SOURCES))
 ev("output", "page", path=os.path.join(A.out, "index.html"), bytes=os.path.getsize(os.path.join(A.out, "index.html")), sha256=sha(os.path.join(A.out, "index.html")))
 kinds = {}
