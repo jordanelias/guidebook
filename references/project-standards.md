@@ -9087,3 +9087,9 @@ Said of the list of 23 in-scope jurisdictions on `lang_jur_map.scope_status` (AU
 SUPERSEDES: OD-04's "UN: out" ("Owner answers 2026-11-12", OD-04), as to `UN` only. `ISO` and `EU` were already in the P1 set OD-04 recorded; the 2026-12-02 statement confirms them.
 ACTION (pending, not yet done): (1) a name column on `base_jurisdictions`, written by `db.py add-jurisdiction` and filled for the 36 held codes; (2) `lang_jur_map` rows for `ISO` and `UN`, which hold none today, so neither owes any coverage — the languages and roles are the owner's to name; (3) the 17 codes `lang_jur_map` holds that `base_jurisdictions` lacks (AR AT CL CO CR CY EC ET GH GT MA MX PE PH TH TZ UY, all scoped-out) are not in the table.
 DATE: 2026-12-02 — owner statements, relayed in session and recorded on contact per CLAUDE.md rule 0.
+
+## Owner statement 2026-12-02 — Taiwan (TW) is added to the base jurisdictions
+"add Taiwan"
+Said in the session that was fixing `base_jurisdictions`; read as admitting `TW`, Taiwan (ISO 3166-1 alpha-2 `TW`), as a `country` code. Whether `TW` is in research scope was not said; no `lang_jur_map` pair is written by this entry.
+ACTION: `TW` admitted through `db.py add-jurisdiction --code TW --kind country` with this entry's heading as `--approval-ref`, in a data migration. Scope is a separate owner answer.
+DATE: 2026-12-02 — owner statement, relayed in session and recorded on contact per CLAUDE.md rule 0.
