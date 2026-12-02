@@ -127,10 +127,11 @@ const hasLens=r=>!st.lens||r.lens.some(l=>l[LK.find(x=>x[0]===st.lens)[2]]===st.
 const vis=()=>D.readings.filter(hasLens);
 // ---- derived selections (flags set at build; selection ruled 2026-10-30 item 1 and OD-63) ---------------------
 function stats(pid){
-  const par=P[pid],el=vis().filter(r=>r.p===pid&&r.headline&&r.kind);
-  const out={pid,n:el.length,par};
+  const par=P[pid],all=vis().filter(r=>r.p===pid&&r.headline&&r.kind),el=all.filter(r=>r.plain),cond=all.filter(r=>!r.plain);
+  const out={pid,n:el.length,par,ncond:cond.length};
   const rejected=D.readings.filter(r=>r.p===pid&&r.role==="claim"&&!r.headline);
   out.rej={};rejected.forEach(r=>{const k=(r.why_not||"").split(":")[0];out.rej[k]=(out.rej[k]||0)+1;});
+  if(cond.length){const k=cond[0].kind,dd=par.direction==="higher_is_better"?Math.max:Math.min;out.cbest=dd(...cond.map(r=>r.canon));out.ckind=k;out.cat=cond.filter(r=>Math.abs(r.canon-out.cbest)<=1e-9*Math.max(1,Math.abs(out.cbest)));}
   if(!el.length)return out;
   out.kind=el[0].kind;const dir=par.direction;
   const best=dir==="higher_is_better"?Math.max(...el.map(r=>r.canon)):Math.min(...el.map(r=>r.canon));
@@ -142,7 +143,7 @@ function stats(pid){
   out.weak=at.every(r=>REG.has(r.etype));
   const code=el.filter(r=>REG.has(r.etype)).sort((a,b)=>a.canon-b.canon);
   out.code=code;
-  if(code.length){
+  if(code.length){out.nplain=code.length;
     const v=code.map(r=>r.canon),cnt={};v.forEach(x=>{const k=x.toFixed(6);cnt[k]=(cnt[k]||0)+1;});
     const mx=Math.max(...Object.values(cnt));
     out.mode=Object.keys(cnt).filter(k=>cnt[k]===mx).map(Number);out.modeN=mx;
@@ -210,17 +211,19 @@ function hero(){
   const h=D.params.map(par=>{
     const s=SP[par.id]=stats(par.id);
     let x=`<div><p class="pn">${esc(par.name)}</p>`;
-    if(!s.n){x+=`<p class="big">No publishable figure</p><p class="sm">${Object.keys(s.rej).length?"Figures held but not counted: "+Object.entries(s.rej).map(([k,v])=>v+" "+k).join("; ")+".":"None held."}</p>`;}
+    if(!s.n){x+=`<p class="big">${s.ncond?"No unconditioned figure":"No publishable figure"}</p><p class="sm">${Object.keys(s.rej).length?"Figures held but not counted: "+Object.entries(s.rej).map(([k,v])=>v+" "+k).join("; ")+".":"None held."}</p>`;}
     else{
       const r0=s.at[0];
       x+=`<p class="sm">Best practice: the most accommodating figure found</p><button class="big" data-read="${r0.id}">${esc(cmp(r0))}${esc(canonOut(s.kind,s.best))}</button>`;
       x+=`<p><span class="mk">${esc(s.mark)}</span> ${esc(MARK[s.mark])}${s.weak?`. Resting on code and standard values alone (T4 to T6): a weak, code-derived figure.`:""}</p>`;
       const refs=[...new Set(s.at.map(r=>r.ref))];
-      x+=`<p class="sm">Stated by ${refs.length} source${refs.length>1?"s":""}; ${s.n} figures counted; direction ${esc((s.dir||"not recorded").replace(/_/g," "))}${par.direction_ref?"":" (recorded without a source)"}. With several sources the marker is the weakest of theirs (an assumed rule: OD-92 is the owner's).</p><details><summary class="sm">The ${refs.length} source${refs.length>1?"s":""} and their markers</summary><ul>${refs.map(ref=>`<li>${citeHTML(ref)} <span class="mk">${esc(S[ref].mark)}</span> <span class="sm">${esc(S[ref].type_label)}; ${esc(S[ref].verification)}</span></li>`).join("")}</ul></details>`;
-      if(s.code){
+      x+=`<p class="sm">Stated by ${refs.length} source${refs.length>1?"s":""}; ${s.n} unconditioned figure${s.n>1?"s":""} counted; direction ${esc((s.dir||"not recorded").replace(/_/g," "))}${par.direction_ref?"":" (recorded without a source)"}. ${refs.length>1?"With several sources the marker is the weakest of theirs (an assumed rule: OD-92 is the owner's).":""}</p><details><summary class="sm">${refs.length>1?"The "+refs.length+" sources and their markers":"The source and its marker"}</summary><ul>${refs.map(ref=>`<li>${citeHTML(ref)} <span class="mk">${esc(S[ref].mark)}</span> <span class="sm">${esc(S[ref].type_label)}; ${esc(S[ref].verification)}</span></li>`).join("")}</ul></details>`;
+      if(s.code&&s.code.length<3)x+=`<p class="sm">Only ${s.code.length} unconditioned code figure${s.code.length>1?"s are":" is"} held, so no spread is shown.</p>`;
+      if(s.code&&s.code.length>=3){
         const f=c=>esc(canonOut(s.kind,c));
-        x+=`<div class="four"><div><b>${f(s.cmin)}</b>most accommodating code</div><div><b>${s.mode.map(f).join(" or ")}</b>most common (${s.modeN} of ${s.code.length})</div><div><b>${f(s.med)}</b>median</div><div><b>${f(s.cmax)}</b>least accommodating code</div></div><p class="sm">Across ${s.code.length} code and standard figures from ${s.juris} jurisdictions. Even counts take the lower middle figure.</p>`;
+        x+=`<div class="four"><div><b>${f(s.cmin)}</b>most accommodating code</div><div><b>${s.mode.map(f).join(" or ")}</b>most common (${s.modeN} of ${s.code.length})</div><div><b>${f(s.med)}</b>median</div><div><b>${f(s.cmax)}</b>least accommodating code</div></div><p class="sm">Across ${s.code.length} unconditioned code and standard figures from ${s.juris} jurisdiction${s.juris>1?"s":""}. Even counts take the lower middle figure.</p>`;
       }
+      if(s.ncond)x+=`<p class="sm">${s.ncond} more figures are stated for a setting (a rise band, a kerb ramp, existing buildings) and are listed in section 2 but not counted above. The most accommodating of them: <button class="lnk" data-read="${s.cat[0].id}">${esc(cmp(s.cat[0]))}${esc(canonOut(s.ckind,s.cbest))}</button>, for ${esc(s.cat[0].setting)}.</p>`;
     }
     const sp=D.specs.find(q=>q.p===par.id&&q.state!=="pending"&&(q.who.startsWith("MOB")||true));
     x+=sp?`<p class="sm">Computed determination (provisional): up to ${esc(sp.max!=null?sp.max:sp.min)} ${esc(sp.unit||"")}, ${esc(sp.marker)} for ${esc(sp.who)}. See section 1.</p>`:`<p class="sm">No computed determination is held. See section 1.</p>`;

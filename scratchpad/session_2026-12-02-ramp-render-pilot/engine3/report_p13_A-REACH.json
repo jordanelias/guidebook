@@ -1,0 +1,79 @@
+[
+ {
+  "value_min": null,
+  "value_max": null,
+  "value_unit": null,
+  "value_note": null,
+  "value_notations": null,
+  "accessibility_direction": "lower_is_better",
+  "direction_ref_id": "REF-00992",
+  "parameter_id": 13,
+  "lens": {
+   "identity_code": null,
+   "icf_code": null,
+   "needs_code": "A-REACH"
+  },
+  "lens_key": "A-REACH",
+  "slug": "accessible-circulation-geometry",
+  "note": "pilot exercise: provisional engine copy, scratch only",
+  "state": "pending",
+  "design_scale": "universal",
+  "tier_basis": null,
+  "governing_refs": [],
+  "supporting_refs": [],
+  "code_floor_only": 1,
+  "regulatory_stratum_only": 1,
+  "rests_on_proxy_inference": 0,
+  "marker": null,
+  "excluded_not_publishable": [],
+  "skimmed_findings": [],
+  "skimmed_finding_refs": [],
+  "n_findings_left_out": 0,
+  "has_unverified_sources": 0,
+  "all_sources_disqualified": 0,
+  "derivation_sha": "687f364439e48095f04bab4e40feeb5c1315535b5c6314b4f327a7e0d56c6624",
+  "n_sources": 2,
+  "n_extractions_in_lens": 3,
+  "n_extractions_outside_lens": 27,
+  "unkeyed_models": [],
+  "non_anchoring_on_tier": [],
+  "needs_population_assessment": [
+   "REF-00987",
+   "REF-01031"
+  ],
+  "tier_inconsistent": [],
+  "falsification": null,
+  "gates": [],
+  "convergence": null,
+  "confidence": null,
+  "gap_register_id": "GAP-395",
+  "specification_id": 29,
+  "convergence_id": null,
+  "source_records": [
+   {
+    "ref_id": "REF-00987",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01031",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   }
+  ]
+ }
+]
