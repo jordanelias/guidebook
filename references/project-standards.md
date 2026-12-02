@@ -9171,3 +9171,9 @@ OD-114 to OD-122 STATUS: RESOLVED UNDER DELEGATION (spot-checked as above; not i
 10. Separate tooling PR: correct CLAUDE.md section 4, rule 10 and `run-pipeline` line 489 per OD-122(a), and address GAP-383, GAP-044, GAP-371 and the T-123 gap.
 
 DATE: 2026-12-02 — delegated resolutions after one Opus adjudication and a partial recorder spot-check; not an owner statement; awaiting the owner's vetting.
+
+## Owner answer 2026-12-02 — OD-123 (how far "fixed by hand" reaches)
+"fixed by hand is qualitative or for failed writes, the latter of which needs logging for future correction to tool"
+ACTION: (1) OD-123 is answered, and its option (a) is widened by the owner to two classes: a qualitative cell, or a write that failed. (2) A hand fix of a failed write is logged for the tooling correction in three places: a gap in the `FAILED / WORKAROUND / PROPOSED` form (`workplan/2026-11-27-back-to-work-plan.md` section 4), the data migration's header, and the refused call in the session's `refusals.jsonl`. (3) The recorder's reading, for the owner to correct: a refusal that encodes a rule (the one-pass adversarial rule, the verification guard against a fabricated citation) is not a failed write, and a hand-written bibliographic or verification value is still checked against the logged payload (CLAUDE.md section 5 (c)).
+SUPERSEDES: OD-123's recommendation (a) and its MEANWHILE; OD-118's "No verification field is hand-written" and OD-122(a)'s "for the qualitative cells the 2026-11-21 ruling named", as to scope only.
+DATE: 2026-12-02 — owner answer, relayed in session and recorded on contact per CLAUDE.md rule 0.
