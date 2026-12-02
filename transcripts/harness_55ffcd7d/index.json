@@ -37,7 +37,7 @@
   {
     "started": "2026-12-02T20:42:32",
     "role": "adversarial",
-    "bytes": 212862,
+    "bytes": 572893,
     "agent_id_prefix": "a1aee0ba",
     "file": "2026-12-02T20-42-32_adversarial_a1aee0ba.jsonl"
   }
