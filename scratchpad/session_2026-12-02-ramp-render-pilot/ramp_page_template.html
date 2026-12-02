@@ -1,0 +1,317 @@
+<title>Ramp Specification Draft</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout concept: Swiss-style flush-left page, 12-column grid, section titles in a left rail, content right (precedent R10-R13).
+   Tokens: white ground, black text, two greys, hairline rules; the one accent (blue) marks state only. One sans family, four sizes, two weights. */
+:root{--bg:#fff;--fg:#000;--g1:#595959;--g2:#8c8c8c;--rule:#bdbdbd;--hit:#f0f0f0;--acc:#0b57d0;--s-title:56px;--s-h:24px;--s-b:16px;--s-s:13px;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 var(--s-b)/1.5 Helvetica,Arial,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg)}
+a{color:var(--fg)}button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--bg);padding:8px;z-index:40}
+nav.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--rule);display:flex;gap:0 1.25rem;overflow-x:auto;white-space:nowrap;padding-block:0;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+nav.top a{font-size:var(--s-s);min-height:44px;display:inline-flex;align-items:center;flex:none}
+nav.top a[aria-current=true]{font-weight:700;border-bottom:3px solid var(--acc)}
+main{max-width:78rem;margin:0 auto;padding-block:0 4rem;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1{font-size:var(--s-title);line-height:1.05;font-weight:700;margin:1.5rem 0 .5rem}
+h2{font-size:var(--s-h);font-weight:700;margin:0;line-height:1.2}h3{font-size:var(--s-b);font-weight:700;margin:1.25rem 0 .25rem}
+.sm,caption,.tag{font-size:var(--s-s);color:var(--g1)}.tag{font-weight:700}
+.box{border:2px solid var(--fg);padding:.75rem 1rem;margin:1rem 0}
+section{border-top:4px solid var(--fg);margin-top:2.5rem;padding-top:.75rem;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:0 1.5rem;scroll-margin-top:3.5rem}
+section>h2{grid-column:1}section>.c{grid-column:2;min-width:0}
+.hero{border-top:4px solid var(--fg);margin-top:1.25rem;padding-top:.75rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.25rem 2rem}
+.hero .pn{font-size:var(--s-s);color:var(--g1)}.big{font-size:var(--s-h);font-weight:700;line-height:1.2}.mk{font-weight:700;font-variant-emoji:text}
+.hero button.big{border:0;background:none;padding:0;text-align:left;cursor:pointer;text-decoration:underline}
+.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.25rem 1rem;margin:.5rem 0;font-size:var(--s-s)}.four b{display:block;font-size:var(--s-b)}
+.controls{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin-top:1.25rem;padding:.5rem 0;display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;align-items:center}
+.controls fieldset{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.25rem;align-items:center}.controls legend{float:left;font-size:var(--s-s);color:var(--g1);margin-right:.5rem;padding:0}
+.seg{min-height:44px;min-width:44px;padding:.25rem .75rem;border:1px solid var(--fg);background:var(--bg);cursor:pointer}
+.seg[aria-pressed=true]{background:var(--fg);color:var(--bg);font-weight:700}
+.pills{display:flex;flex-wrap:wrap;gap:.25rem;margin:.5rem 0}.pills[hidden]{display:none}
+.chips{display:flex;flex-wrap:wrap;gap:.25rem;align-items:center;font-size:var(--s-s)}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:top;padding:.4rem;border-top:1px solid var(--rule);overflow-wrap:anywhere}
+thead th{border-top:0;border-bottom:2px solid var(--fg);font-size:var(--s-s);color:var(--g1);font-weight:700}
+th[scope=row]{font-weight:700}tr.under td{border-top:0;padding-top:0;font-size:var(--s-s);color:var(--g1);font-style:italic}
+td .fig{display:block;border:0;background:none;padding:.25rem 0;min-height:44px;text-align:left;cursor:pointer;font-weight:700;text-decoration:underline}
+td .fig small{font-weight:400;font-size:var(--s-s);color:var(--g1);text-decoration:none;display:inline}
+.sortb{border:0;background:none;padding:0;min-height:44px;font:inherit;font-weight:700;cursor:pointer;text-align:left}
+.lnk{border:0;background:none;padding:0;text-decoration:underline;cursor:pointer;min-height:24px;text-align:left;display:inline}
+details{margin:.4rem 0;border-top:1px solid var(--rule)}summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700}
+details>*:not(summary){margin-top:.25rem}
+.row{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:0 1rem;border-top:1px solid var(--rule);padding:.5rem 0}.who{font-size:var(--s-s);color:var(--g1)}
+ol.ev,ul.pl{padding-left:1.25rem}ol.ev li{margin:0 0 .9rem}li,p{overflow-wrap:anywhere}
+.orig,.en{margin:.3rem 0}.stage{border-top:1px solid var(--rule);padding:.5rem 0}
+dialog{border:2px solid var(--fg);padding:0;width:min(44rem,calc(100vw - 24px));max-height:calc(100vh - 24px);background:var(--bg);color:var(--fg)}
+dialog::backdrop{background:rgba(0,0,0,.55)}
+.dh{display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;padding:.75rem 1rem;border-bottom:1px solid var(--rule);position:sticky;top:0;background:var(--bg)}
+.dh h2{font-size:var(--s-h)}.db{padding:.5rem 1rem 1rem;overflow:auto;max-height:calc(100vh - 110px)}
+.x{min-width:44px;min-height:44px;border:1px solid var(--fg);background:var(--bg);cursor:pointer;font-weight:700}
+.vh{position:absolute;left:-9999px}
+@media (max-width:760px){:root{--s-title:36px}
+ section{grid-template-columns:1fr}section>h2,section>.c{grid-column:1}.row{grid-template-columns:1fr}
+ table.m thead{position:absolute;left:-9999px}table.m tr{display:block}table.m th,table.m td{display:block;border:0;padding:.15rem 0}
+ table.m th[scope=row]{border-top:1px solid var(--fg);padding-top:.5rem}table.m td[data-label]::before{content:attr(data-label) ": ";font-size:var(--s-s);color:var(--g1)}table.m td.empty{display:none}
+ .four{grid-template-columns:1fr 1fr}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+<a class="skip" href="#s1">Skip to the specification</a>
+<nav class="top" aria-label="Sections"></nav>
+<main>
+<h1 id="ttl">Ramp</h1><p id="def"></p>
+<div class="box" role="note"><strong>DRAFT, PROVISIONAL.</strong> <span id="draftnote"></span> No accessibility test has been run on this page. This guidebook states what sources say and how well the evidence stands, to prompt the right questions; it is not an authority.</div>
+<div id="hero" class="hero" aria-label="Best practice and the code figures"></div>
+<div class="controls" id="controls" role="group" aria-label="Units and filters"></div>
+<div id="pillrow"></div><div id="applied" class="chips" aria-live="polite"></div>
+<section id="s1"><h2>1 Specification</h2><div class="c" id="c1"></div></section>
+<section id="s2"><h2>2 By jurisdiction</h2><div class="c" id="c2"></div></section>
+<section id="s3"><h2>3 Why it matters</h2><div class="c" id="c3"></div></section>
+<section id="s4"><h2>4 Evidence</h2><div class="c" id="c4"></div></section>
+<section id="s5"><h2>5 Pipeline</h2><div class="c" id="c5"></div></section>
+<section id="s6"><h2>6 Gaps</h2><div class="c" id="c6"></div></section>
+<section id="s7"><h2>7 About this page</h2><div class="c" id="c7"></div></section>
+</main>
+<dialog id="dlg" aria-labelledby="dt"><div class="dh"><h2 id="dt"></h2><button class="x" id="dx" aria-label="Close">×</button></div><div class="db" id="dbody"></div></dialog>
+<p class="vh" id="live" aria-live="polite"></p>
+<script>
+(async function(){
+"use strict";
+let D;
+try{const r=await fetch("data.json");if(!r.ok)throw new Error(r.status);D=await r.json();}
+catch(e){document.getElementById("def").textContent="The data file could not be loaded ("+e.message+").";return;}
+const $=(s,r=document)=>r.querySelector(s);
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const MARK={"●":"T1, T2, Co-1 or Co-2 evidence","◐":"T3 or T4 evidence","○":"T5 or T6, the regulatory stratum","⚠":"a grey, unverified or thin basis"};
+const ORD={"○":1,"◐":2,"●":3};
+const REG=new Set(["code","national_fw","standard_eb"]);
+const P={};D.params.forEach(p=>P[p.id]=p);
+const R={};D.readings.forEach(r=>R[r.id]=r);
+const S=D.sources;
+const U=D.units;
+const st={len:"as",slope:"as",lens:null,code:null,sort:null,dir:1};
+const trim=(x,d)=>{let s=x.toFixed(d);if(s.indexOf(".")>=0)s=s.replace(/0+$/,"").replace(/\.$/,"");return s;};
+const QF={0.25:"¼",0.5:"½",0.75:"¾"};
+function lenOut(mm,u){
+  if(u==="mm")return trim(Math.round(mm/5)*5,0)+" mm";
+  if(u==="cm")return trim(Math.round(mm/10*2)/2,1)+" cm";
+  if(u==="m")return trim(Math.round(mm/5)*5/1000,3)+" m";
+  if(u==="in"){const q=Math.round(mm/25.4*4)/4,w=Math.floor(q),f=q-w;return (w||!f?w:"")+(QF[f]||"")+" in";}
+  if(u==="ft")return trim(mm/304.8,2)+" ft";
+}
+function slopeOut(pct,m){
+  if(m==="pct")return trim(pct,2)+" %";
+  if(m==="ratio")return "1:"+trim(100/pct,1);
+  return trim(Math.atan(pct/100)*180/Math.PI,1)+"°";
+}
+const own={"mm":"mm","cm":"cm","m":"m","in":"in","ft":"ft"};
+function fig(r,short){
+  const as=(r.vaw||((r.val||"")+(r.unit?" "+r.unit:"")).trim());
+  const asS=short&&as.length>46?as.slice(0,46)+"…":as;
+  if(r.canon==null||r.kind==null)return {t:asS,conv:false,as:as};
+  if(r.kind==="length"){
+    if(st.len==="as"||own[st.len]===r.unit_base)return {t:asS,conv:false,as:as};
+    return {t:"≈ "+lenOut(r.canon,st.len),conv:true,as:as};
+  }
+  if(st.slope==="as"||(st.slope==="pct"&&r.unit_base==="%")||(st.slope==="ratio"&&(r.unit_base==="rise:run ratio"||r.unit_base==="ratio")))return {t:asS,conv:false,as:as};
+  return {t:"≈ "+slopeOut(r.canon,st.slope),conv:true,as:as};
+}
+function canonOut(kind,c){ // a derived figure (best practice, stats) in the chosen unit; null scale = as the kind's canonical
+  if(kind==="length"){return st.len==="as"?lenOut(c,"mm"):lenOut(c,st.len);}
+  return st.slope==="as"?slopeOut(c,"pct")+(slopeOut(c,"ratio")?" (≈ "+slopeOut(c,"ratio")+")":""):slopeOut(c,st.slope);
+}
+const cmp=r=>r.comp==="<="||r.comp==="<"?"≤ ":(r.comp&&r.comp!=="="?r.comp+" ":"");
+// ---- lens filter -------------------------------------------------------------------------------------------
+const LK=[["identity","Population group",0],["icf","ICF code",1],["need","Access need",2]];
+const lensName=(k,c)=>k==="identity"?c+" "+(D.lens.identity[c]||""):k==="icf"?c+" "+(D.lens.icf[c]||""):c+" ("+(D.lens.need[c]||"access need")+")";
+const hasLens=r=>!st.lens||r.lens.some(l=>l[LK.find(x=>x[0]===st.lens)[2]]===st.code);
+const vis=()=>D.readings.filter(hasLens);
+// ---- derived selections (flags set at build; selection ruled 2026-10-30 item 1 and OD-63) ---------------------
+function stats(pid){
+  const par=P[pid],el=vis().filter(r=>r.p===pid&&r.headline&&r.kind);
+  const out={pid,n:el.length,par};
+  const rejected=D.readings.filter(r=>r.p===pid&&r.role==="claim"&&!r.headline);
+  out.rej={};rejected.forEach(r=>{const k=(r.why_not||"").split(":")[0];out.rej[k]=(out.rej[k]||0)+1;});
+  if(!el.length)return out;
+  out.kind=el[0].kind;const dir=par.direction;
+  const best=dir==="higher_is_better"?Math.max(...el.map(r=>r.canon)):Math.min(...el.map(r=>r.canon));
+  out.dir=dir;out.best=best;
+  const at=el.filter(r=>Math.abs(r.canon-best)<=1e-9*Math.max(1,Math.abs(best)));
+  out.at=at;
+  const marks=at.map(r=>r.mark);
+  out.mark=marks.includes("⚠")?"⚠":marks.reduce((a,m)=>(ORD[m]<ORD[a]?m:a),"●");
+  out.weak=at.every(r=>REG.has(r.etype));
+  const code=el.filter(r=>REG.has(r.etype)).sort((a,b)=>a.canon-b.canon);
+  out.code=code;
+  if(code.length){
+    const v=code.map(r=>r.canon),cnt={};v.forEach(x=>{const k=x.toFixed(6);cnt[k]=(cnt[k]||0)+1;});
+    const mx=Math.max(...Object.values(cnt));
+    out.mode=Object.keys(cnt).filter(k=>cnt[k]===mx).map(Number);out.modeN=mx;
+    out.med=v[Math.floor((v.length-1)/2)];out.cmin=v[0];out.cmax=v[v.length-1];
+    out.juris=new Set(code.map(r=>r.jur||"?")).size;
+  }
+  return out;
+}
+const near=(a,b)=>a!=null&&b!=null&&Math.abs(a-b)<=1e-6*Math.max(1,Math.abs(b));
+const SP={};
+function tagsFor(r,s){
+  if(!s||!s.code||!r.headline||!REG.has(r.etype))return[];
+  const t=[];
+  if(near(r.canon,s.cmin))t.push(s.dir==="higher_is_better"?"least accommodating":"most accommodating code figure");
+  if(near(r.canon,s.cmax))t.push(s.dir==="higher_is_better"?"most accommodating":"least accommodating code figure");
+  if(s.mode.some(m=>near(r.canon,m)))t.push("most common");
+  if(near(r.canon,s.med))t.push("median");
+  return t;
+}
+// ---- popups -----------------------------------------------------------------------------------------------
+const dlg=$("#dlg");let opener=null;
+function openDlg(title,html,from){$("#dt").textContent=title;$("#dbody").innerHTML=html;opener=from||document.activeElement;dlg.showModal();$("#dx").focus();}
+$("#dx").onclick=()=>dlg.close();dlg.addEventListener("close",()=>{if(opener&&opener.focus)opener.focus();});
+dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close();});
+function citeHTML(ref){
+  const s=S[ref];if(!s)return esc(ref);
+  const first=s.authors.split(/,\s*&?\s*/)[0];
+  return `<button class="lnk" data-ref="${esc(ref)}">${esc(s.authors.length>70?first+" et al.":s.authors)} (${esc(s.year||"n.d.")})</button>`;
+}
+function transHTML(tr,note,orig){
+  if(orig==null)return "";
+  if(tr)return `<p class="orig"><span class="tag">Original</span> ${esc(orig)}</p><p class="en"><span class="tag">English: ${esc(tr.by)}; reviewed by ${esc(tr.rev)}, ${esc(tr.at)}</span> ${esc(tr.en)}</p>`;
+  return `<p class="orig"><span class="tag">As stated</span> ${esc(orig)}</p>`+(note&&note!=="no translation recorded"?`<p class="sm">${esc(note)}.</p>`:"");
+}
+function readingPop(id,from){
+  const r=R[id],f=fig(r),s=S[r.ref],pn=P[r.p].name;
+  const who=r.lens.length?r.lens.map(l=>l[0]?lensName("identity",l[0]):l[1]?lensName("icf",l[1]):lensName("need",l[2])).join("; "):"no lens recorded";
+  let h=`<p class="big">${esc(cmp(r))}${esc(f.t)}</p>`;
+  if(f.conv)h+=`<p class="sm">As stated: ${esc(f.as)}. The conversion is exact; the rounding follows the ruled steps (5 mm, quarter inch).</p>`;
+  h+=`<p class="sm">${esc(r.role)} (${esc(r.ctype||"")}); ${esc(pn)}; ${esc(r.jur||"jurisdiction not recorded")}. Reading #${r.id}: ${esc(r.status)}${r.status==="preliminary"?", a first reading, not confirmed":""}; method ${esc(r.method)}.</p>`;
+  h+=`<p>For: ${esc(who)}</p><p>Source: ${citeHTML(r.ref)}<br><span class="sm">${esc(S[r.ref]?S[r.ref].type_label+(S[r.ref].tier!=null?"; tier "+S[r.ref].tier:""):"")}; verification ${esc(S[r.ref]?S[r.ref].verification:"")}; ${esc(r.loc||"no locator recorded")}</span></p>`;
+  if(!r.headline&&r.role==="claim")h+=`<p class="sm">Not counted in the best-practice or code figures: ${esc(r.why_not)}.</p>`;
+  if(r.excl)h+=`<p class="sm">Not used in the determination: ${esc(r.excl)}</p>`;
+  if(r.cond_on.length)h+=`<p>Applies when: ${r.cond_on.map(c=>`<button class="lnk" data-read="${c}">reading #${c}</button>`).join(", ")}</p>`;
+  const inb=D.readings.filter(x=>x.cond_on.includes(r.id));
+  if(inb.length)h+=`<p>This reading is the condition for: ${inb.map(c=>`<button class="lnk" data-read="${c.id}">reading #${c.id}</button>`).join(", ")}</p>`;
+  h+=`<h3>The source's wording</h3>`+transHTML(r.tr,r.tr_note,r.text);
+  openDlg(pn+(r.jur?", "+r.jur:""),h,from);
+}
+function sourcePop(ref,from){
+  const s=S[ref];if(!s)return;
+  let h=`<p>${esc(s.authors)} (${esc(s.year||"n.d.")}). <i>${esc(s.title||"title not recorded")}</i>${s.venue?". "+esc(s.venue):""}${s.edition?". "+esc(s.edition):""}${s.doi?". https://doi.org/"+esc(s.doi):(s.url?". "+esc(s.url):"")}</p>`;
+  if(s.title&&s.title_tr)h+=`<p class="en"><span class="tag">English title: ${esc(s.title_tr.by)}; reviewed by ${esc(s.title_tr.rev)}</span> ${esc(s.title_tr.en)}</p>`;
+  h+=`<p class="sm">${esc(ref)}; ${esc(s.type_label)}${s.tier!=null?"; tier "+s.tier:""}; verification ${esc(s.verification)}${s.superseded_by?"; SUPERSEDED by "+esc(s.superseded_by):""}; marker ${esc(s.mark)} ${esc(MARK[s.mark]||"")}; scans: ${s.scans.length?esc(s.scans.join(", ")):"none recorded"}.</p>`;
+  s.match.forEach(m=>h+=`<p class="sm">Study population against population served: ${esc(m.study||"not recorded")} against ${esc(m.served||"not recorded")}, grade ${esc(m.grade)}${m.note?" ("+esc(m.note)+")":""}.</p>`);
+  h+="<h3>Cited on</h3><ul>"+Object.keys(s.cited).map(p=>{const rs=D.readings.filter(r=>r.ref===ref&&r.p==+p);return `<li>${esc(P[p].name)}: ${rs.map(r=>`<button class="lnk" data-read="${r.id}">#${r.id}</button>`).join(" ")}</li>`;}).join("")+"</ul>";
+  openDlg(s.authors.split(/[;,]/)[0]+" ("+(s.year||"n.d.")+")",h,from);
+}
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-read],[data-ref]");if(!b)return;
+  if(b.dataset.read)readingPop(+b.dataset.read,b);else sourcePop(b.dataset.ref,b);
+});
+// ---- render ------------------------------------------------------------------------------------------------
+function hero(){
+  const h=D.params.map(par=>{
+    const s=SP[par.id]=stats(par.id);
+    let x=`<div><p class="pn">${esc(par.name)}</p>`;
+    if(!s.n){x+=`<p class="big">No publishable figure</p><p class="sm">${Object.keys(s.rej).length?"Figures held but not counted: "+Object.entries(s.rej).map(([k,v])=>v+" "+k).join("; ")+".":"None held."}</p>`;}
+    else{
+      const r0=s.at[0];
+      x+=`<p class="sm">Best practice: the most accommodating figure found</p><button class="big" data-read="${r0.id}">${esc(cmp(r0))}${esc(canonOut(s.kind,s.best))}</button>`;
+      x+=`<p><span class="mk">${esc(s.mark)}</span> ${esc(MARK[s.mark])}${s.weak?`. Resting on code and standard values alone (T4 to T6): a weak, code-derived figure.`:""}</p>`;
+      const refs=[...new Set(s.at.map(r=>r.ref))];
+      x+=`<p class="sm">Stated by ${refs.length} source${refs.length>1?"s":""}; ${s.n} figures counted; direction ${esc((s.dir||"not recorded").replace(/_/g," "))}${par.direction_ref?"":" (recorded without a source)"}. With several sources the marker is the weakest of theirs (an assumed rule: OD-92 is the owner's).</p><details><summary class="sm">The ${refs.length} source${refs.length>1?"s":""} and their markers</summary><ul>${refs.map(ref=>`<li>${citeHTML(ref)} <span class="mk">${esc(S[ref].mark)}</span> <span class="sm">${esc(S[ref].type_label)}; ${esc(S[ref].verification)}</span></li>`).join("")}</ul></details>`;
+      if(s.code){
+        const f=c=>esc(canonOut(s.kind,c));
+        x+=`<div class="four"><div><b>${f(s.cmin)}</b>most accommodating code</div><div><b>${s.mode.map(f).join(" or ")}</b>most common (${s.modeN} of ${s.code.length})</div><div><b>${f(s.med)}</b>median</div><div><b>${f(s.cmax)}</b>least accommodating code</div></div><p class="sm">Across ${s.code.length} code and standard figures from ${s.juris} jurisdictions. Even counts take the lower middle figure.</p>`;
+      }
+    }
+    const sp=D.specs.find(q=>q.p===par.id&&q.state!=="pending"&&(q.who.startsWith("MOB")||true));
+    x+=sp?`<p class="sm">Computed determination (provisional): up to ${esc(sp.max!=null?sp.max:sp.min)} ${esc(sp.unit||"")}, ${esc(sp.marker)} for ${esc(sp.who)}. See section 1.</p>`:`<p class="sm">No computed determination is held. See section 1.</p>`;
+    return x+"</div>";
+  });
+  $("#hero").innerHTML=h.join("");
+}
+function controls(){
+  const seg=(id,label,opts,cur)=>`<fieldset><legend>${label}</legend>${opts.map(o=>`<button class="seg" data-${id}="${o[0]}" aria-pressed="${cur===o[0]}">${o[1]}</button>`).join("")}</fieldset>`;
+  $("#controls").innerHTML=seg("len","Length",[["as","As stated"],["mm","mm"],["cm","cm"],["m","m"],["in","in"],["ft","ft"]],st.len)+
+    seg("slope","Slope",[["as","As stated"],["pct","%"],["ratio","1:n"],["deg","degrees"]],st.slope)+
+    `<fieldset><legend>Filter by</legend>${LK.map(k=>`<button class="seg" data-lens="${k[0]}" aria-pressed="${st.lens===k[0]}" aria-expanded="${st.lens===k[0]}">${k[1]}</button>`).join("")}</fieldset>`;
+  const pr=$("#pillrow");
+  if(st.lens){
+    const idx=LK.find(k=>k[0]===st.lens)[2],cnt={};
+    D.readings.forEach(r=>{new Set(r.lens.map(l=>l[idx]).filter(Boolean)).forEach(c=>cnt[c]=(cnt[c]||0)+1);});
+    pr.innerHTML=`<div class="pills" role="group" aria-label="${LK[idx][1]} options">${Object.keys(cnt).sort().map(c=>`<button class="seg" data-code="${esc(c)}" aria-pressed="${st.code===c}">${esc(lensName(st.lens,c))} (${cnt[c]})</button>`).join("")}</div><p class="sm">A code applies to everyone; its lens is assigned by judgment where the code names none (OD-65), so counts describe how readings were tagged, not the world.</p>`;
+  }else pr.innerHTML="";
+  $("#applied").innerHTML=st.code?`Applied: <button class="seg" data-clear="1" aria-label="Remove filter ${esc(st.code)}">${esc(lensName(st.lens,st.code))} ×</button>`:"";
+}
+function spec1(){
+  $("#c1").innerHTML=`<p class="sm">Who the figure is for, the figure, and its basis. The rule is the guidebook's own choice and the adjudication is the author's judgment. A marker describes the evidence behind a figure; it is not an endorsement.</p>`+D.params.map((par,i)=>{
+    const sp=D.specs.filter(s=>s.p===par.id),old=D.old.filter(o=>o.p===par.id);
+    const rows=sp.map(s=>s.state==="pending"?`<div class="row"><div class="who">${esc(s.who)}</div><div><strong>Pending.</strong> No figure.${s.gap?`<p class="sm">${esc(s.gap)}: ${esc((s.gap_text||"").slice(0,330))}${(s.gap_text||"").length>330?"…":""}</p>`:""}</div></div>`:
+      `<div class="row"><div class="who">${esc(s.who)}</div><div><p class="big">up to ${esc(s.max!=null?s.max:s.min)} ${esc(s.unit||"")}</p><p><span class="mk">${esc(s.marker||"UNMARKED (error)")}</span> ${esc(MARK[s.marker]||"")}</p>${s.stratum_only?"<p>Rests on the regulatory stratum alone: a weak, code-derived figure, not best practice.</p>":""}${s.proxy?"<p>Rests on proxy inference.</p>":""}${s.unverified?"<p>Rests in part on sources not verified.</p>":""}${s.notations.length?`<p class="sm">Also stated as: ${s.notations.map(n=>esc(n.notation)+" "+esc(n.max!=null?n.max:n.min)+" ("+(n.stated?"as stated":"converted by the engine")+")").join("; ")}.</p>`:""}<details><summary>Derivation, what is absent, what would overturn it</summary><p>${esc(s.basis||"")}</p><p>Present: ${esc(s.present.join("; "))}. Absent: ${esc(s.absent.join("; "))}.</p><p>Overturned if: ${esc(s.overturned||"")}</p>${s.rationale&&s.rationale.includes("PROVISIONAL")?`<p>${esc(s.rationale)}</p>`:""}<p class="sm">Rule ${esc(s.rule)}; derivation ${esc(s.sha)}.</p></details></div></div>`).join("");
+    return `<details ${i===0?"open":""}><summary>${esc(par.name)} (${sp.length} cell${sp.length===1?"":"s"})</summary><p class="sm">${esc(par.definition)}</p>${rows||"<p>No cell is held.</p>"}${old.length?`<details><summary>Earlier determinations, retired and kept as history</summary>${old.map(o=>`<p class="sm">#${o.id} ${esc(o.state)}${o.max!=null?", up to "+esc(o.max)+" "+esc(o.unit||""):""}; retired ${esc(o.at)}: ${esc(o.reason||"no reason recorded")}</p>`).join("")}</details>`:""}</details>`;
+  }).join("");
+}
+function master(){
+  const rs=vis().filter(r=>(r.role==="claim"||r.role==="condition")&&r.val!=null);
+  const J={};rs.forEach(r=>{const j=r.jur||"Jurisdiction not recorded";(J[j]=J[j]||{})[r.p]=(J[j][r.p]||[]).concat(r);});
+  const key=j=>{const a=(J[j][st.sort]||[]).filter(r=>r.canon!=null).map(r=>r.canon);return a.length?Math.min(...a):Infinity;};
+  let names=Object.keys(J).sort((a,b)=>(a==="Jurisdiction not recorded")-(b==="Jurisdiction not recorded")||a.localeCompare(b));
+  if(st.sort)names=names.sort((a,b)=>(key(a)-key(b))*st.dir||a.localeCompare(b));
+  const heads=D.params.map(p=>`<th scope="col" aria-sort="${st.sort===p.id?(st.dir>0?"ascending":"descending"):"none"}"><button class="sortb" data-sort="${p.id}">${esc(p.name.charAt(0).toUpperCase()+p.name.slice(1))}${st.sort===p.id?(st.dir>0?" ▲":" ▼"):""}</button></th>`).join("");
+  const body=names.map(j=>{
+    const refs=[...new Set(D.params.flatMap(p=>(J[j][p.id]||[]).map(r=>r.ref)))];
+    return `<tr><th scope="row" data-label="Jurisdiction">${esc(j)}</th>${D.params.map(p=>{const a=J[j][p.id]||[];return `<td data-label="${esc(p.name)}"${a.length?"":" class=empty"}>${a.map(r=>{const f=fig(r,true),t=tagsFor(r,SP[p.id]);return `<button class="fig" data-read="${r.id}">${esc(cmp(r))}${esc(f.t)}<small> ${esc(r.role)}${r.status==="preliminary"?"; preliminary":""}${r.method==="skim"?"; skim":""}${t.length?"; "+esc(t.join(", ")):""}</small></button>`;}).join("")||"—"}</td>`;}).join("")}</tr><tr class="under"><td colspan="${1+D.params.length}">${refs.map(ref=>{const s=S[ref];return s?`${esc(s.standard||s.title||ref)}${s.edition?" "+esc(s.edition):""}, ${esc(s.verification)}`:esc(ref);}).join("; ")}</td></tr>`;
+  }).join("");
+  $("#c2").innerHTML=`<p class="sm">One row per jurisdiction holding a figure (${names.length} shown). Each figure is in the source's own unit unless a unit is chosen above; select a figure for its reading. Beneath each row: the standard, its edition and its verification. Tags (most common, median, most and least accommodating code figure) are text, not colour. Jurisdiction scope has no data home yet, so every jurisdiction held is shown.</p><div style="overflow-x:auto"><table class="m"><caption class="vh">Jurisdictions and their figures</caption><thead><tr><th scope="col">Jurisdiction</th>${heads}</tr></thead><tbody>${body||'<tr><td colspan="4">No reading matches this filter.</td></tr>'}</tbody></table></div>`;
+  $("#live").textContent=names.length+" jurisdictions shown";
+}
+function why(){
+  $("#c3").innerHTML=`<p class="sm">What the sources found, as excerpts of their own wording; open an item for the full wording and, where one exists, the reviewed English beside the original.</p>`+D.params.map(par=>{
+    const fs=vis().filter(r=>r.p===par.id&&r.role==="finding");
+    return `<details><summary>${esc(par.name.charAt(0).toUpperCase()+par.name.slice(1))} (${fs.length})</summary>${fs.length?"<ul>"+fs.map(r=>{const t=(r.tr?r.tr.en:r.text)||"";return `<li>${citeHTML(r.ref)}: ${esc(t.length>200?t.slice(0,200)+"…":t)} <button class="lnk" data-read="${r.id}">Full wording</button></li>`;}).join("")+"</ul>":"<p>No finding is recorded.</p>"}</details>`;
+  }).join("");
+}
+function evidence(){
+  const use=new Set(vis().map(r=>r.ref));
+  const list=Object.values(S).filter(s=>use.has(s.ref)).sort((a,b)=>(a.first||"~").toLowerCase().localeCompare((b.first||"~").toLowerCase())||a.ref.localeCompare(b.ref));
+  const co=list.filter(s=>s.etype==="co1");
+  $("#c4").innerHTML=`<p class="sm">Alphabetical by first author's last name (the body's name for corporate authors). Co-1 evidence is co-primary with T1. ${list.length} sources cite the readings shown. Select an entry for the full citation and where it is cited.</p><h3>Co-1 evidence</h3>${co.length?"<ul>"+co.map(s=>`<li>${citeHTML(s.ref)}: ${esc(s.title)}</li>`).join("")+"</ul>":"<p>No Co-1 source is recorded for these parameters.</p>"}<ol class="ev">${list.map(s=>`<li id="${esc(s.ref)}"><button class="lnk" data-ref="${esc(s.ref)}">${esc(s.authors)} (${esc(s.year||"n.d.")}). <i>${esc(s.title||"title not recorded")}</i>${s.venue?". "+esc(s.venue):""}${s.edition?". "+esc(s.edition):""}</button><br><span class="sm">${esc(s.ref)}; ${esc(s.type_label)}; verification ${esc(s.verification)}${s.superseded_by?"; SUPERSEDED by "+esc(s.superseded_by):""}. Cited on: ${Object.keys(s.cited).map(p=>esc(P[p].name)+" ("+s.cited[p]+")").join(", ")}.</span></li>`).join("")}</ol>`;
+}
+function pipeline(){
+  $("#c5").innerHTML=`<p class="sm">How each stage of the pipeline applied to ramp, as the database holds it on this scratch copy. Every number is derived: open an item to see the query that counts it.</p>`+D.stages.map(g=>`<div class="stage"><h3>${esc(g.name)}</h3><p>${esc(g.what)}</p><ul class="pl">${g.items.map(i=>`<li>${esc(i.label)}: ${i.rows?(i.rows.length?i.rows.map(r=>esc(r[0])+" "+r[1]).join("; "):"none"):esc(i.n==null?"not countable":i.n)}<details><summary class="sm">Query</summary><code class="sm">${esc(i.sql)}</code></details></li>`).join("")}</ul></div>`).join("");
+}
+function gaps(){
+  $("#c6").innerHTML=`<p class="sm">Unresolved gaps that name a ramp, each with the disposition this exercise gave it. A disposition is provisional and closes nothing.</p>`+D.gaps.map(g=>`<details><summary>${esc(g.id)} (${esc(g.status)}): ${esc(g.text.slice(0,90))}${g.text.length>90?"…":""}</summary><p>${esc(g.text)}</p><p><strong>Provisional disposition.</strong> ${esc(g.prov||"None recorded in this exercise.")}</p></details>`).join("");
+}
+function about(){
+  const m=D.meta;
+  $("#c7").innerHTML=`<h3>Precedent followed</h3><ul>
+<li><code>workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md</code>: tenets 1 to 10 and requirements R1 to R16 (order of sections, master table, value tiers, unit controls, lens filter, APA evidence with "cited on", one sans typeface in four sizes, white ground, numbered headings with heavy rules, sticky navigation, responsive reflow). Applied here; two items are not built (the audience lens, the jurisdiction scope list) and no accessibility test has been run (R15 must pass before the owner is shown a page).</li>
+<li><code>workplan/2026-10-30-ramp-spec-pages/RENDER-CONTRACT-parameters-3-and-12.md</code>: element table E0 to E16. Applied with one departure: its section 6 replaces "Preferred" and "Maximum" with a figure, its conditions and the source's own wording, because the schema marks no figure as preferred. The earlier "no selection by the renderer" rule is superseded here by the owner's ruling below.</li>
+<li><code>references/project-standards.md</code>, "Owner rulings 2026-10-30" items 1 to 9: best practice is the most accommodating figure found in the parameter's recorded direction, never the commonest; a T4 to T6 basis keeps the ○ band and the weak, code-derived flag; no row without a figure; gaps stated under Gaps. And "Owner answers 2026-11-14 (fifteenth set)", OD-63: the page shows the minimum, mode, median and maximum of the surveyed code bodies, here as text tags, not colour alone.</li>
+<li><code>_archived/site/specs/e-03.html</code>: the earlier ramp page, in the prior version's item layer; its content is not carried, its requirements are.</li></ul>
+<h3>Assumed answers</h3><p>The owner has not ruled on OD-92, OD-99 or OD-100. This build assumes: a value stated by a source that is not verified carries ⚠; where the sources that state a figure carry different marks, the figure carries ⚠ if any does, else the floor of the mean of their circles. The computed determinations used the same assumption and say so in their derivation. The committed engine refuses the gradient cell on these questions.</p>
+<h3>What this exercise changed on the scratch copy</h3><ul>${m.changed.map(c=>`<li>${esc(c[0])}: ${c[1]>=0?"+":""}${c[1]} rows against the committed database; ${c[2]} row(s) stamped by this session</li>`).join("")}</ul>
+<h3>Not built</h3><p>The audience lens; the jurisdiction scope list (no data home); jurisdiction names (the base holds codes only); any accessibility test. Degrees are a notation of gradient by ruling but are not in the base's units, so the page converts to them by arithmetic and marks the result ≈.</p>
+<h3>Provenance</h3><p class="sm">Schema version ${esc(m.schema)}; database sha256 ${esc(m.sha)}; ${m.canonical?"the committed file":"a scratch copy, not committed"}; compared with the committed database sha256 ${esc(m.baseline_sha)}; built ${esc(m.generated)}. Every input, query, null, skip, refusal and output of the build is a line of a JSON log kept with the session record.</p>`;
+}
+function head(){
+  $("#ttl").textContent=D.page.name.charAt(0).toUpperCase()+D.page.name.slice(1);$("#def").textContent=D.page.definition;
+  $("#draftnote").textContent=D.meta.canonical?"Built from the committed database.":"Built from a scratch copy of the database: the determinations were computed on that copy under assumed answers to questions the owner has not ruled on (section 7), and are not committed.";
+  $("nav.top").innerHTML=[["s1","1 Specification"],["s2","2 By jurisdiction"],["s3","3 Why it matters"],["s4","4 Evidence"],["s5","5 Pipeline"],["s6","6 Gaps"],["s7","7 About"]].map(x=>`<a href="#${x[0]}">${x[1]}</a>`).join("");
+}
+function all(){hero();controls();master();why();evidence();}
+head();hero();controls();spec1();master();why();evidence();pipeline();gaps();about();
+// ---- events ------------------------------------------------------------------------------------------------
+document.addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.len){st.len=b.dataset.len;all();}
+  else if(b.dataset.slope){st.slope=b.dataset.slope;all();}
+  else if(b.dataset.lens){st.lens=st.lens===b.dataset.lens?null:b.dataset.lens;st.code=null;all();}
+  else if(b.dataset.code){st.code=st.code===b.dataset.code?null:b.dataset.code;all();}
+  else if(b.dataset.clear){st.code=null;all();}
+  else if(b.dataset.sort){const p=+b.dataset.sort;if(st.sort===p)st.dir=-st.dir;else{st.sort=p;st.dir=1;}master();}
+});
+const links=[...document.querySelectorAll("nav.top a")],secs=links.map(a=>$(a.getAttribute("href")));
+const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.removeAttribute("aria-current")),links[secs.indexOf(en.target)].setAttribute("aria-current","true");});},{rootMargin:"-40% 0px -55% 0px"});
+secs.forEach(s=>s&&io.observe(s));
+})();
+</script>
