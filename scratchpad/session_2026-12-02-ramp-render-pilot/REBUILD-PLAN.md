@@ -42,3 +42,8 @@ adversarial passes on the data (X1–X6), and the 2026-10-29/30 precedent (R1–
 - Dark scheme: not built (owner tenet: white ground); noted in About.
 - Landings, handrails and width: no parameters exist; said in About.
 - Plain-language marker translations (armature §4.7): file not read; marker words stay as tier-system §5 states them.
+
+## Superseded by live owner statements (2026-12-02; CLAUDE.md rule 0)
+- Tenet "white ground, heavy rules, black text" (D8) is superseded: the owner said the page must not be "a harsh black and white thing" and that "this amount of visual contrast is painful". The page now uses a cool grey-blue ground, slate ink (about 9:1 against the ground, down from 21:1), 3 px slate-blue heavy rules and white-grey surfaces. Every text node measured at or above WCAG AA (4.5:1, 3:1 large); control borders at or above 3:1. No ochre or cream tokens.
+- Tier chips follow the `.tier` mechanism of `guidebook.css` with colours mapped to the current tier-system.md tiers (the old file's tier numbering is the prior version's).
+- Curation (owner: "we have to CURATE what we show"): the first screen is the drawing and three figures; every other section is a closed accordion with its explanatory prose removed.
