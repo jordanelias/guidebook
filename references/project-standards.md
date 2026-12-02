@@ -9093,3 +9093,9 @@ DATE: 2026-12-02 — owner statements, relayed in session and recorded on contac
 Said in the session that was fixing `base_jurisdictions`; read as admitting `TW`, Taiwan (ISO 3166-1 alpha-2 `TW`), as a `country` code. Whether `TW` is in research scope was not said; no `lang_jur_map` pair is written by this entry.
 ACTION: `TW` admitted through `db.py add-jurisdiction --code TW --kind country` with this entry's heading as `--approval-ref`, in a data migration. Scope is a separate owner answer.
 DATE: 2026-12-02 — owner statement, relayed in session and recorded on contact per CLAUDE.md rule 0.
+
+## Owner answers 2026-12-02 — ISO and UN language pairs are admitted and in scope; the jurisdiction name column goes ahead
+"yes and yes re ISO and UN"
+Asked (a) whether the languages and roles proposed for `ISO` and `UN` were right — `ISO`: EN primary, FR secondary; `UN`: EN primary, with AR, ES, FR, RU and ZH secondary — and (b) whether to start the name-column migration on `base_jurisdictions`. The owner said yes to both.
+ACTION: (a) `lang_jur_map` pairs ISO/EN, ISO/FR, UN/EN, UN/AR, UN/ES, UN/FR, UN/RU and UN/ZH admitted through `db.py add-lang-jur-pair` and set `in-scope` through `set-pair-scope`, with this entry's heading as `--approval-ref`. `RU` is a language `lang_jur_map` has not held before. The roles for ISO and UN were the proposer's; ISO's and the UN's official languages were not fetched from either body, so the notes on those rows say so. (b) A `name_en` column on `base_jurisdictions`, `add-jurisdiction` requiring it, and the held codes named — tooling in its own migration and commit, the names in a data migration after it (rule 10).
+DATE: 2026-12-02 — owner answer, relayed in session and recorded on contact per CLAUDE.md rule 0.
