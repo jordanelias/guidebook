@@ -47,6 +47,8 @@ dialog::backdrop{background:rgba(0,0,0,.55)}
 .legend{font-size:var(--s-s);color:var(--g1);margin:.25rem 0 .5rem}.legend span{margin-right:1rem;white-space:nowrap}
 th.k-min{box-shadow:inset 6px 0 0 var(--b1)}th.k-mode{box-shadow:inset 6px 0 0 var(--b2)}th.k-med{box-shadow:inset 6px 0 0 var(--b3)}th.k-max{box-shadow:inset 6px 0 0 var(--b4)}
 .mb.b-min{background:var(--b1)}.mb.b-mode{background:var(--b2)}.mb.b-med{background:var(--b3)}.mb.b-max{background:var(--b4)}
+.tier{display:inline-block;font-size:var(--s-s);font-weight:700;letter-spacing:.03em;padding:0 .4rem;border:1px solid currentColor;border-radius:3px;background:color-mix(in srgb,currentColor 8%,#fff);white-space:nowrap;line-height:1.5}
+.tier-co1{color:#6b4a8b}.tier-1{color:#143464}.tier-2{color:#1a4a4a}.tier-3{color:#2d5a3a}.tier-4{color:#4a4a8b}.tier-5,.tier-6{color:#5a5a5a}
 .tc{display:inline-block;border:1px solid var(--fg);padding:0 .35rem;font-size:var(--s-s);margin-right:.3rem;white-space:nowrap}.tc.hi{background:var(--fg);color:var(--bg)}.tc.mid{background:var(--b4)}.tc.co1{border-color:var(--co1);color:var(--co1);font-weight:700}
 .draw{margin:1rem 0 0}.draw svg{width:100%;max-height:240px;display:block}.draw figcaption{font-size:var(--s-s);color:var(--g1)}
 .ann{display:inline-block;min-width:1.5em;height:1.5em;border:2px solid var(--fg);border-radius:50%;text-align:center;font-weight:700;font-size:var(--s-s);line-height:1.3em;margin-right:.35rem}
@@ -177,6 +179,8 @@ function specCanon(sp){if(!sp)return null;const v=sp.max!=null?sp.max:sp.min;if(
 const dlg=$("#dlg");let opener=null;
 function openDlg(title,html,from){$("#dt").textContent=title;$("#dbody").innerHTML=html;opener=from||document.activeElement;dlg.showModal();$("#dx").focus();}
 $("#dx").onclick=()=>dlg.close();dlg.addEventListener("close",()=>{if(opener&&opener.focus)opener.focus();});dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close();});
+const TL={1:"T1",2:"T2",3:"T3",4:"T4",5:"T5",6:"T6"};
+function tierChip(s){if(!s)return "";const co=s.etype==="co1",k=co?"co1":s.tier;if(k==null)return "";return `<span class="tier tier-${k}" title="${esc(s.type_label)}">${co?"Co-1":TL[s.tier]} · ${esc(s.type_label.replace(/^(T\d|Co-1,?)\s*/i,"").replace(/^co-primary with T1$/,"co-primary with T1")||s.type_label)}</span>`;}
 function citeHTML(ref){const s=S[ref];if(!s)return esc(ref);const first=s.authors.split(/,\s*&?\s*/)[0];return `<button class="lnk" data-ref="${esc(ref)}">${esc(s.authors.length>70?first+" et al.":s.authors)} (${esc(s.year||"n.d.")})</button>`;}
 function langSpan(lang,txt){return lang?`<span lang="${esc(lang)}">${esc(txt)}</span>`:esc(txt);}
 function transHTML(tr,note,orig,lang){if(orig==null)return "";
@@ -191,7 +195,7 @@ function readingPop(id,from){
   if(f.conv)h+=`<p class="sm">As stated: ${esc(f.as)}. ${f.t.startsWith("≈")?"Rounded to the ruled steps (5 mm; quarter inch).":"The conversion is exact."}</p>`;
   h+=`<p class="sm">${esc(r.role)} (${esc(r.ctype||"")}); ${esc(pn)}; ${esc(jname(r.jur))}. Reading #${r.id}: ${esc(r.status)}${r.status==="preliminary"?", a first reading, not confirmed":""}; method ${esc(r.method)}.</p>`;
   if(r.setting)h+=`<p><strong>Applies to:</strong> ${esc(r.setting)}</p>`;
-  h+=`<p>For: ${esc(who)}</p><p>Source: ${citeHTML(r.ref)}<br><span class="sm">${esc(sc?sc.type_label+(sc.tier!=null?"; tier "+sc.tier:""):"")}; verification ${esc(sc?sc.verification:"")}; ${esc(r.loc||"no locator recorded")}</span></p>`;
+  h+=`<p>For: ${esc(who)}</p><p>Source: ${citeHTML(r.ref)}<br>${tierChip(sc)} <span class="sm">verification ${esc(sc?sc.verification:"")}; ${esc(r.loc||"no locator recorded")}</span></p>`;
   if(!r.headline&&r.role==="claim")h+=`<p class="sm">Not counted in the code spread: ${esc(r.why_not)}.</p>`;
   if(r.excl)h+=`<p class="sm">Not used in the determination: ${esc(r.excl)}</p>`;
   const own_=(r.bears||[]).map(b=>`<li>This finding reports as ${b.rel==="insufficient"?"insufficient":b.rel==="confirms"?"supported":"exceeded"}: “${esc(b.label)}”</li>`);
@@ -205,7 +209,7 @@ function readingPop(id,from){
 function sourcePop(ref,from){const s=S[ref];if(!s)return;
   let h=`<p>${esc(s.authors)} (${esc(s.year||"n.d.")}). <i>${langSpan(s.lang&&s.lang!=="en"?s.lang:null,s.title||"title not recorded")}</i>${s.venue?". "+esc(s.venue):""}${s.edition?". "+esc(s.edition):""}${s.doi?". https://doi.org/"+esc(s.doi):(s.url?". "+esc(s.url):"")}</p>`;
   if(s.title&&s.title_tr)h+=`<p class="en"><span class="tag">English title: ${esc(s.title_tr.by)}; reviewed by ${esc(s.title_tr.rev)}</span> ${esc(s.title_tr.en)}</p>`;
-  h+=`<p class="sm">${esc(ref)}; ${esc(s.type_label)}${s.tier!=null?"; tier "+s.tier:""}; verification ${esc(s.verification)}${s.superseded_by?"; SUPERSEDED by "+esc(s.superseded_by):""}; marker ${esc(s.mark)} ${esc(MARK[s.mark]||"")}; scans: ${s.scans.length?esc(s.scans.join(", ")):"none recorded"}.</p>`;
+  h+=`<p class="sm">${esc(ref)}; ${tierChip(s)} verification ${esc(s.verification)}${s.superseded_by?"; SUPERSEDED by "+esc(s.superseded_by):""}; marker ${esc(s.mark)} ${esc(MARK[s.mark]||"")}; scans: ${s.scans.length?esc(s.scans.join(", ")):"none recorded"}.</p>`;
   s.match.forEach(m=>h+=`<p class="sm">Study population against population served: ${esc(m.study||"not recorded")} against ${esc(m.served||"not recorded")}, grade ${esc(m.grade)}${m.note?" ("+esc(m.note)+")":""}.</p>`);
   h+="<h3>Cited on</h3><ul>"+Object.keys(s.cited).map(p=>{const rs=D.readings.filter(r=>r.ref===ref&&r.p==+p);return `<li>${esc(P[p].name)}: ${rs.map(r=>`<button class="lnk" data-read="${r.id}">#${r.id}</button>`).join(" ")}</li>`;}).join("")+"</ul>";
   openDlg(s.authors.split(/[;,]/)[0]+" ("+(s.year||"n.d.")+")",h,from);}
@@ -336,7 +340,7 @@ function evidence(){
   const use=new Set(vis().map(r=>r.ref));
   const list=Object.values(S).filter(s=>use.has(s.ref)).sort((a,b)=>(a.first||"~").toLowerCase().localeCompare((b.first||"~").toLowerCase())||a.ref.localeCompare(b.ref));
   const co=list.filter(s=>s.etype==="co1");
-  $("#c4").innerHTML=`<p class="sm">${co.length?co.length+" Co-1 source"+(co.length>1?"s":"")+": "+co.map(s=>citeHTML(s.ref)).join(", ")+".":"No Co-1 source is recorded for these parameters."}</p><details open><summary>All ${list.length}, by first author</summary><ol class="ev">${list.map(s=>`<li id="${esc(s.ref)}"><button class="lnk" data-ref="${esc(s.ref)}">${esc(s.authors)} (${esc(s.year||"n.d.")}). <i>${langSpan(s.lang&&s.lang!=="en"?s.lang:null,s.title||"title not recorded")}</i>${s.venue?". "+esc(s.venue):""}${s.edition?". "+esc(s.edition):""}</button><br><span class="sm">${esc(s.ref)}; ${esc(s.type_label)}; verification ${esc(s.verification)}${s.superseded_by?"; SUPERSEDED by "+esc(s.superseded_by):""}. Cited on: ${Object.keys(s.cited).map(p=>esc(P[p].name)+" ("+s.cited[p]+")").join(", ")}.</span></li>`).join("")}</ol></details>`;}
+  $("#c4").innerHTML=`<p class="sm">${co.length?co.length+" Co-1 source"+(co.length>1?"s":"")+": "+co.map(s=>citeHTML(s.ref)).join(", ")+".":"No Co-1 source is recorded for these parameters."}</p><details open><summary>All ${list.length}, by first author</summary><ol class="ev">${list.map(s=>`<li id="${esc(s.ref)}"><button class="lnk" data-ref="${esc(s.ref)}">${esc(s.authors)} (${esc(s.year||"n.d.")}). <i>${langSpan(s.lang&&s.lang!=="en"?s.lang:null,s.title||"title not recorded")}</i>${s.venue?". "+esc(s.venue):""}${s.edition?". "+esc(s.edition):""}</button><br>${tierChip(s)} <span class="sm">${esc(s.ref)}; verification ${esc(s.verification)}${s.superseded_by?"; SUPERSEDED by "+esc(s.superseded_by):""}. Cited on: ${Object.keys(s.cited).map(p=>esc(P[p].name)+" ("+s.cited[p]+")").join(", ")}.</span></li>`).join("")}</ol></details>`;}
 function gaps(){
   const eg=D.gaps.filter(g=>g.cat==="EG"),other=D.gaps.length-eg.length,pend=D.specs.filter(s=>s.state==="pending");
   $("#c5").innerHTML=`${eg.map(g=>`<details><summary>${esc(g.id)} (${esc(g.status)}): ${esc(g.text.slice(0,90))}${g.text.length>90?"…":""}</summary><p>${esc(g.text)}</p><p><strong>Provisional disposition.</strong> ${esc(g.prov||"None recorded in this exercise.")}</p></details>`).join("")}`;}
