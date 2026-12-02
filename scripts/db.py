@@ -2621,6 +2621,7 @@ def main():
     p_nj.add_argument("--code", required=True, help="a code base_jurisdictions holds")
     p_nj.add_argument("--name", required=True, help="the name in English, as the owner reads it")
     p_nj.add_argument("--session", required=True)
+    p_nj.add_argument("--dry-run", action="store_true")
     p_aj.add_argument("--dry-run", action="store_true")
 
     p_alp = sub.add_parser("add-lang-jur-pair",
