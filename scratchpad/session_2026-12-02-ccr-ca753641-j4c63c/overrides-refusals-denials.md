@@ -18,6 +18,29 @@ None so far.
 
 Neither is a failed write in OD-129's sense (the content broke the rule); no gap, no migration-header note.
 
+### Round 2 admissions (REF-01037 to REF-01042): refusals recorded by the hook
+`refusals.jsonl` in this folder is written by the hook, one line per refused call, dry runs included; derive the count with `wc -l scratchpad/session_2026-12-02-ccr-ca753641-j4c63c/refusals.jsonl`. By class, each corrected at the call because the content broke the rule the writer enforces:
+| Verb | Refusal | Correction |
+|---|---|---|
+| `add-source` (dry run) | needs `--author` | corporate author from the document's own issuing body (`corp|…`); the Danish PDF names no issuer, so its author is the regulation's own name BR18 |
+| `add-source` | `--live` is not a flag | typed from habit; dropped |
+| `link-admission` | no ADMITTED candidate row for the search | staged each lead with `add-candidate` (locator RESOLVED, surfaced in the preserved transcript with a verbatim quote), then `resolve-candidate` ADMITTED, then `link-admission` |
+| `add-candidate` | ADMITTED needs `locator_status` RESOLVED (R15) | staged PENDING-VERIFICATION, resolved after reading |
+| `record-scan` | no file saved for REF-01039 with that sha | the text was read from a university copy while the row cites Normattiva; re-retrieved the copy with `--ref-id REF-01039` so the log holds it for the source |
+| `add-extraction` | source is UNVERIFIED, so it cannot have been read | my error: I admitted REF-01037, 01038 and 01040 UNVERIFIED out of caution though each payload's own header matched the stored identity. No verb sets `verification_method` after `add-source` (the same gap as GAP-383), and a second `add-source` would mint a duplicate. Fixed by discarding the scratch copy (kept as `s_first_admit_attempt.db` outside the repo) and replaying every logged call on a clean copy of the canonical blob, adding the six sources VERIFIED, method direct-render, on the identity read from each payload. Currency of each text is not established (see the notes on the rows). |
+| `add-extraction` | claim text not found in any persisted artefact | the PDFs had no derived text; ran `full_text.py` for each ref_id, then the extractions took |
+| `amend-source` (two dry-run probes) | VERIFIED needs a method; `verification_method` is not amendable | probes only; nothing written. Confirms the gap GAP-383 names. |
+
+### Blocks of retrieval (denials)
+| When (UTC) | URL | Result |
+|---|---|---|
+| 2026-12-02 ~20:09 | Légifrance, three routes (loda id, ELI 2017, ELI 2014) | HTTP 403 each; artefacts kept in `retrieval-log/session_2026-12-02-ccr-ca753641-j4c63c/` |
+| 2026-12-02 ~20:09 | Wayback `if_` form of the Légifrance 2017 ELI and of Normattiva | connection reset (curl exit 35), zero bytes, kept as failed retrievals; CLAUDE.md §7 records this same limit |
+| 2026-12-02 ~20:09 | `bygningsreglementet.dk/Tekniske-bestemmelser/02/Krav/Kap-2` | 404: a URL I composed from the site's shape without having seen it; it was a guess, not a lead from a search, and no field takes its value |
+| 2026-12-02 ~20:09 | Normattiva decree page | 200, but the page is a shell: the title and number are present, the clause text is loaded by script and absent from the payload |
+
+Consequence: the French text is read from prefecture-hosted prints of the Légifrance JORF text, the Italian text from a university copy, and the German from the Bavarian ministry's reproduction of DIN 18040-1. Each row says so in its notes or extraction notes.
+
 ## Nulls (kept, not deleted)
 - exec 210 (P2): PubMed returned 0 on a four-way AND-chain; diagnosed query-shape failure by the split query exec 211 (3 results). Both kept.
 
@@ -33,3 +56,5 @@ No SQL was written by hand and `data/guidebook.db` was not written by this sessi
 | H5 | Declined the stop hook's "commit and push" five times when only `transcripts/` and `commands.jsonl` were dirty, following CLAUDE.md section 7 and rule 6, and committed them at natural breaks | the hook's instruction | the owner-side `scripts/fix_stop_hook_loop.sh` (OD-132) |
 | H6 | Ran `git stash` by mistake while probing the context map and restored it with `git stash pop` at once; nothing lost | a read-only probe | none |
 | H7 | Rebuilt the scratch copy on the merged base and replayed the scope rows and the five searches through the same verbs, reading the search fields from the old scratch copy | re-typing them | none |
+| H8 | Discarded the first scratch copy after the three UNVERIFIED admissions and replayed the logged commands (scope rows, the five first searches by the old rows, round 2 by script, then the admissions) on a clean copy of the canonical blob | patching the three rows | the no-verb gap for `verification_method` (GAP-383) |
+| H9 | Recorded the DIN walkway clause scan as "4.3.? walkway paragraph" in the first, discarded copy; the replay's scan note reads clause 4.2.1 | the discarded note | none; scans are immutable, so the wrong label lived only in the discarded copy |

@@ -26,3 +26,13 @@ rc=1 R2-EU-std REFUSED (absence-class with results>0); nothing written
 rc=0 exec=225 R2-ISO-std found=10 screened=0 admitted=0 (re-run without absence-class)
 rc=0 exec=226 R2-EU-std found=18 screened=0 admitted=0 (re-run without absence-class)
 # found = links returned by the tool, counted by hand from the result block; the Co-1 pass for DE, FR, IT, DK, CN returned no Co-1 source on this parameter
+# REPLAY on merged base
+rc=0 old_exec=209 {   "exec_id": 209,   "slug": null,   "forms": 0,   "in_research_scope": false,   "admitted": 0,   "linked_artefacts": 0
+rc=0 old_exec=210 {   "exec_id": 210,   "slug": null,   "forms": 0,   "in_research_scope": false,   "admitted": 0,   "linked_artefacts": 0
+rc=0 old_exec=211 {   "exec_id": 211,   "slug": null,   "forms": 0,   "in_research_scope": false,   "admitted": 0,   "linked_artefacts": 0
+rc=0 old_exec=212 {   "exec_id": 212,   "slug": null,   "forms": 0,   "in_research_scope": false,   "admitted": 0,   "linked_artefacts": 0
+rc=0 old_exec=213 {   "exec_id": 213,   "slug": null,   "forms": 0,   "in_research_scope": false,   "admitted": 0,   "linked_artefacts": 0
+# Round 2 fetches and admissions (2026-12-02 ~20:08-20:20), scratch replayed on a clean copy (see overrides H8)
+fetched (200): FR2017 FR2014 IT236 DEBY DEDGUV DKBR DKDS186 CNBJ AUNCC; Normattiva page 200 (shell); Légifrance x3 403; Wayback x2 reset
+admitted: REF-01037 (FR 2017 arrete, exec 217), REF-01038 (FR 2014 arrete, exec 217), REF-01039 (IT DM 236/89, exec 219), REF-01040 (DIN 18040-1 via Bayern, exec 215), REF-01041 (DK BR18, exec 221), REF-01042 (AU NCC 2022 Housing 11.2, exec 224); candidates 156-161
+extractions: derive with select extraction_id,ref_id,parameter_id,claimed_value,claimed_unit from source_value_extractions where ref_id between 'REF-01037' and 'REF-01042'
