@@ -3109,6 +3109,12 @@ try:
         MAP24 = sorted({j for (j,) in q("SELECT DISTINCT jurisdiction FROM lang_jur_map")})
         UNHELD = [j for j in MAP24 if j not in DECL0]
         ADM, OTHER = (UNHELD + [None, None])[:2]
+        # The two probe codes must be OWED (scope_status NULL) for coverage to list them unreachable. The live map
+        # scopes every unheld pair out (2026-12-02), so the fixture re-owes the two it uses, in its own copy only.
+        _fx = sqlite3.connect(DB)
+        _fx.execute("UPDATE lang_jur_map SET scope_status=NULL WHERE jurisdiction IN (?,?)", (ADM, OTHER))
+        _fx.commit()
+        _fx.close()
         HELD24 = sorted(DECL0)[0]
         META = next((c for (c,) in q("SELECT jurisdiction_code FROM base_jurisdictions "
                                      "WHERE kind='meta' ORDER BY 1")), None)
@@ -3139,17 +3145,21 @@ try:
         H_SESS = "Session note 2026-11-13 — TASK-FIXTURE T024 names a code"
         named = " ".join([ADM, OTHER, SUB24, DASHED, META + "-T024", ADM + "-T024", COUNTRY24])
         FIXL = pathlib.Path(TMP) / "ledger-t024.md"
+        # Every row the live table already holds with a pointer keeps its heading in the fixture ledger, naming
+        # its code, so a real admission never reads as an unanswered pointer (derived, never listed).
+        REAL_ADM = "".join(f"## {ref}\n{code}\n\n" for code, ref in q(
+            "SELECT jurisdiction_code, admission_ref FROM base_jurisdictions WHERE admission_ref IS NOT NULL"))
         FIXL.write_text(
             f"## {H_OK}\nThe owner admits {ADM}, {SUB24} and {HELD24}, and the fixture codes "
             f"{DASHED} {META}-T024 {ADM}-T024.\n\n## {H_NONAME}\nNothing about jurisdictions.\n\n"
-            f"## {H_DELEG}\n{named}\n\n## {H_DUP}\n{named}\n\n## {H_DUP}\n{named}\n\n## {H_SESS}\n{named}\n",
+            f"{REAL_ADM}## {H_DELEG}\n{named}\n\n## {H_DUP}\n{named}\n\n## {H_DUP}\n{named}\n\n## {H_SESS}\n{named}\n",
             encoding="utf-8")
         REAL_LEDGER, dbcore.LEDGER_PATH = dbcore.LEDGER_PATH, FIXL
         n_jur = lambda: q("SELECT COUNT(*) FROM base_jurisdictions")[0][0]      # noqa: E731
         N0 = n_jur()
 
-        def verb(code, kind, parent=None, ref=H_OK, session=S, dry=False):
-            return refusal(db.add_jurisdiction, code, kind, parent, ref, session, dry_run=dry)
+        def verb(code, kind, parent=None, ref=H_OK, session=S, dry=False, name="Fixture land"):
+            return refusal(db.add_jurisdiction, code, kind, parent, ref, session, dry_run=dry, name=name)
 
         def refused(msg, *needles):
             return msg is not None and n_jur() == N0 and all(n in msg for n in needles)
@@ -3197,18 +3207,20 @@ try:
                    refused(verb(ADM, "sub-national", COUNTRY24), f"{COUNTRY24}-"))
             record("T024-16", "refuses a blank --session",
                    refused(verb(ADM, "country", session=" "), "--session"))
+            record("T024-16b", "refuses a blank --name (migration 169: a code alone does not say which jurisdiction)",
+                   refused(verb(ADM, "country", name=" "), "--name"))
 
             # --dry-run writes nothing; the CLI is wired to the same function.
-            dry = db.add_jurisdiction(ADM, "country", None, H_OK, S, dry_run=True)
+            dry = db.add_jurisdiction(ADM, "country", None, H_OK, S, dry_run=True, name="Fixture land")
             record("T024-17", "--dry-run reports the row and leaves the table as it was",
                    dry.get("dry_run") is True and n_jur() == N0
                    and not q("SELECT 1 FROM base_jurisdictions WHERE jurisdiction_code=?", ADM),
                    f"{dry} {n_jur()} vs {N0}")
-            r = run_cli("add-jurisdiction", "--code", ADM, "--kind", "country", "--session", S)
+            r = run_cli("add-jurisdiction", "--code", ADM, "--kind", "country", "--name", "Fixture land", "--session", S)
             record("T024-18", "a missing --approval-ref is argparse's usage error (rc 2): the flag "
                    "is required, so it can never be a REFUSING line",
                    r.returncode == 2 and "--approval-ref" in r.stderr, f"rc={r.returncode} {r.stderr[-200:]!r}")
-            r = run_cli("add-jurisdiction", "--code", ADM, "--kind", "country",
+            r = run_cli("add-jurisdiction", "--code", ADM, "--kind", "country", "--name", "Fixture land",
                         "--approval-ref", REAL_H, "--session", S)
             record("T024-19", "the CLI reaches the verb: a real dated ledger entry that does not "
                    "name the code is REFUSING, and nothing is written",
@@ -3218,11 +3230,13 @@ try:
             # Admission: no file is edited, and every reader sees the code.
             cov0 = db.get_coverage_completeness(SLUG24)
             before_ok = refusal(dbcore.check_jurisdiction, ADM, "T024") is not None
-            out = db.add_jurisdiction(ADM, "country", None, H_OK, S)
+            out = db.add_jurisdiction(ADM, "country", None, H_OK, S, name="Fixture land")
             row = q("SELECT kind, parent_code, admission_ref, created_by_session "
                     "FROM base_jurisdictions WHERE jurisdiction_code=?", ADM)
             record("T024-20", "add-jurisdiction admits the probe as a country with the pointer "
-                   "stored and the session", row == [("country", None, H_OK, S)], f"{out} {row}")
+                   "stored and the session", row == [("country", None, H_OK, S)]
+                   and q("SELECT name_en FROM base_jurisdictions WHERE jurisdiction_code=?", ADM) == [("Fixture land",)],
+                   f"{out} {row}")
             ls = run_cli("log-search", "--results-found", "1", "--slug", SLUG24, "--language", LANG24, "--query-text",
                          "fixture T024: a search in an admitted code", "--engine", "manual",
                          "--depth-method", "scoping", "--session", S, "--prior-expectation",
@@ -3241,7 +3255,7 @@ try:
 
             # Roll-up (OD-04): a search under a sub-national code counts toward its country.
             pre = db.get_coverage_completeness(SLUG24)
-            db.add_jurisdiction(SUB24, "sub-national", COUNTRY24, H_OK, S)
+            db.add_jurisdiction(SUB24, "sub-national", COUNTRY24, H_OK, S, name="Fixture subdivision")
             ls = run_cli("log-search", "--results-found", "1", "--slug", SLUG24, "--language", LANG24, "--query-text",
                          "fixture T024: a search in a sub-national code", "--engine", "manual",
                          "--depth-method", "scoping", "--session", S, "--prior-expectation",

@@ -2606,10 +2606,21 @@ def main():
     p_aj.add_argument("--parent",
                       help="the held country a sub-national code counts toward; given for "
                            "that kind only")
+    p_aj.add_argument("--name", required=True,
+                      help="the jurisdiction's name in English, as the owner reads it "
+                           "(e.g. Bangladesh, European Union)")
     p_aj.add_argument("--approval-ref", dest="approval_ref", required=True,
                       help="the dated `## ` heading of the ledger entry that records the "
                            "approval, found exactly once in references/project-standards.md")
     p_aj.add_argument("--session", required=True)
+
+    p_nj = sub.add_parser("name-jurisdiction",
+                          help="Give a held jurisdiction that has no name its English name "
+                               "(base_jurisdictions.name_en); a named row is corrected by a "
+                               "compensating migration")
+    p_nj.add_argument("--code", required=True, help="a code base_jurisdictions holds")
+    p_nj.add_argument("--name", required=True, help="the name in English, as the owner reads it")
+    p_nj.add_argument("--session", required=True)
     p_aj.add_argument("--dry-run", action="store_true")
 
     p_alp = sub.add_parser("add-lang-jur-pair",
@@ -4133,7 +4144,10 @@ def main():
 
     elif args.command == "add-jurisdiction":
         _emit(add_jurisdiction(args.code, args.kind, args.parent, args.approval_ref,
-                               session=args.session, dry_run=args.dry_run))
+                               session=args.session, dry_run=args.dry_run, name=args.name))
+
+    elif args.command == "name-jurisdiction":
+        _emit(name_jurisdiction(args.code, args.name, session=args.session, dry_run=args.dry_run))
 
     elif args.command == "add-lang-jur-pair":
         _emit(add_lang_jur_pair(args.language, args.jurisdiction, args.role, args.notes, args.approval_ref,
@@ -9541,7 +9555,7 @@ def mint_term_from_catalogue(catalogue: str, entry_ref: str, canonical_en: str,
 
 
 def add_jurisdiction(code: str, kind: str, parent: str, approval_ref: str,
-                     session: str, dry_run: bool = False):
+                     session: str, dry_run: bool = False, name: str = ""):
     """Admit a jurisdiction code to `base_jurisdictions`, the vocabulary every writer of a
     `jurisdiction` column reads (dbcore.check_jurisdiction), on a recorded approval.
 
@@ -9561,8 +9575,12 @@ def add_jurisdiction(code: str, kind: str, parent: str, approval_ref: str,
     the table's CHECKs hold the same shapes for a row written any other way.
     """
     code = (code or "").strip()
+    name = (name or "").strip()
     if not (session or "").strip():
         raise Refusal("add-jurisdiction: --session is required and may not be blank.")
+    if not name:
+        raise Refusal("add-jurisdiction: --name is required and may not be blank; the owner reads "
+                      "English, and a code alone says nothing about which jurisdiction it is.")
     if code.startswith("GB"):
         raise Refusal(f"add-jurisdiction: --code {code!r} starts 'GB'; the project writes UK for "
                       f"the United Kingdom (governance/jurisdiction-philosophy.md section 3.3).")
@@ -9601,12 +9619,36 @@ def add_jurisdiction(code: str, kind: str, parent: str, approval_ref: str,
                 raise Refusal(f"add-jurisdiction: a dash belongs to a sub-national code only; "
                               f"{code!r} is kind {kind!r}.")
         row = {"jurisdiction_code": code, "kind": kind, "parent_code": parent or None,
-               "admission_ref": approval_ref}
+               "name_en": name, "admission_ref": approval_ref}
         row.update(dbcore.stamp_for(conn, "base_jurisdictions", session))
         conn.execute(f"INSERT INTO base_jurisdictions ({','.join(row)}) "
                      f"VALUES ({','.join('?' * len(row))})", list(row.values()))
         return {"jurisdiction_code": code, "kind": kind, "parent_code": parent or None,
-                "admission_ref": approval_ref, "dry_run": dry_run}
+                "name_en": name, "admission_ref": approval_ref, "dry_run": dry_run}
+
+
+def name_jurisdiction(code: str, name: str, session: str, dry_run: bool = False):
+    """Give a held `base_jurisdictions` row that has no name its English name (migration 169).
+
+    Fill-only: a row that already has a name is refused, because a name once recorded is a fact other
+    stages may have read, and a correction is a compensating migration. The name is the owner's to read,
+    not a vocabulary, so there is nothing to derive it from; the operator answers for it."""
+    code, name = (code or "").strip(), (name or "").strip()
+    if not (session or "").strip():
+        raise Refusal("name-jurisdiction: --session is required and may not be blank.")
+    if not name:
+        raise Refusal("name-jurisdiction: --name may not be blank. Nothing was written.")
+    with connect(dry_run) as conn:
+        row = conn.execute("SELECT name_en FROM base_jurisdictions WHERE jurisdiction_code=?",
+                           (code,)).fetchone()
+        if row is None:
+            raise Refusal(f"name-jurisdiction: {code!r} is not held. List the codes with SELECT "
+                          f"jurisdiction_code FROM base_jurisdictions. Nothing was written.")
+        if row[0] is not None:
+            raise Refusal(f"name-jurisdiction: {code!r} is already named {row[0]!r}. A correction is a "
+                          f"compensating migration. Nothing was written.")
+        conn.execute("UPDATE base_jurisdictions SET name_en=? WHERE jurisdiction_code=?", (name, code))
+    return {"jurisdiction_code": code, "name_en": name, "dry_run": dry_run}
 
 
 def _clauses_file(path: str):
