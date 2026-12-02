@@ -105,7 +105,7 @@ def validate_registry(path: str) -> tuple:
         if code is None and jur:
             warnings.append(
                 f"Block {i+1}: unrecognised jurisdiction '{jur}' "
-                f"(not in canonical 24 — Phase 3 expansion or data error)"
+                f"(not a declared jurisdiction — Phase 3 expansion or data error)"
             )
 
         # Check status

@@ -2,65 +2,33 @@
 **Status:** CANONICAL — A8 Session 1
 **Phase:** Stage A Phase 8 — Jurisdiction philosophy
 **Created:** 2026-04-29 19:30 UTC
-**Doctrinal basis:** project-standards Core Doctrine (L20–21) · jurisdiction-tracker SKILL.md · the `base_jurisdictions` table · project-standards L121
+**Doctrinal basis:** project-standards Core Doctrine (L20–21) · jurisdiction-tracker SKILL.md · the `base_jurisdictions` table · owner answer OD-04 (2026-11-12)
 
 ---
 
-## 1. The 24-jurisdiction approach
+## 1. The jurisdiction scope
 
-### 1.1 Canonical jurisdictions
+### 1.1 The scope is the owner's ruling, not a list kept here
 
-The guidebook's evidence base covers 24 countries plus 2 meta-jurisdictions. This list was confirmed at A3. The table `base_jurisdictions` declares a superset (codes admitted by later owner rulings, and further meta-codes); derive its members with `SELECT jurisdiction_code, kind, parent_code FROM base_jurisdictions`. A code is admitted with `db.py add-jurisdiction`, which records the ledger entry that approves it.
+The scope of research, base and page is owner answer OD-04 (2026-11-12, `references/project-standards.md`, "Owner answers 2026-11-12"; find it with `grep -n -F 'OD-04: scope' references/project-standards.md`): *"P1+P2+P3 as recorded; UN out; sub-national counts toward its country"*. The scope is held in `base`, on `lang_jur_map.scope_status` (`in-scope` / `scoped-out`; owner-ruled home, OD-112, `grep -n -F 'OD-112 (the in-scope filter)' references/project-standards.md`). No list of codes is typed here (CLAUDE.md rule 8). Derive the jurisdictions in scope with:
 
-| Code | Country | Region | Selection rationale |
-|---|---|---|---|
-| AU | Australia | Oceania | AS 1428 series; strong evidence base |
-| BD | Bangladesh | South Asia | Global South representation; CRPD early signatory |
-| BR | Brazil | South America | NBR 9050; largest LATAM market |
-| CA | Canada | North America | NBC/CSA B651; strong OT profession |
-| CH | Switzerland | Europe | SIA 500; multilingual context |
-| CN | China | East Asia | GB 50763; largest population |
-| DE | Germany | Europe | DIN 18040; aging population research |
-| DK | Denmark | Scandinavia | BR18; universal design tradition |
-| EG | Egypt | MENA | Egyptian Building Code; MENA representation |
-| FR | France | Europe | CEREMA; detailed prescriptive standards |
-| ID | Indonesia | Southeast Asia | Global South; largest SE Asian population |
-| IE | Ireland | Europe | Part M; small-market model |
-| IN | India | South Asia | Harmonised Guidelines; 1.4B population |
-| JP | Japan | East Asia | Barrier-Free Law; aging society leader |
-| KE | Kenya | East Africa | Sub-Saharan representation |
-| KR | South Korea | East Asia | Barrier-Free Certification |
-| NG | Nigeria | West Africa | Sub-Saharan representation |
-| NL | Netherlands | Europe | Bouwbesluit/NEN 9120; progressive policy |
-| NO | Norway | Scandinavia | TEK17/SINTEF; universal design policy |
-| NZ | New Zealand | Oceania | NZS 4121; Pacific model |
-| SE | Sweden | Scandinavia | BFS/ALM 2; Tier 5 evidence |
-| SG | Singapore | Southeast Asia | BCA Code; compact-city model |
-| UK | United Kingdom | Europe | BS 8300; Approved Document M |
-| US | United States | North America | ADA 2010/ICC A117.1; largest evidence base |
-| ZA | South Africa | Southern Africa | SANS 10400-S; middle-income model |
+```
+SELECT DISTINCT jurisdiction FROM lang_jur_map WHERE scope_status = 'in-scope' ORDER BY 1
+```
 
-Meta-codes:
+The priority tiers the ruling refers to (P1, P2, P3) are in `workplan/2026-10-30-ramp-spec-pages/HANDOFF.md` §3. The meta-code ISO has no language pair and so no row there; it is in scope by the same ruling. A pair whose `scope_status` is NULL is owed a scope (`db.py set-pair-scope`).
 
-| Code | Scope |
-|---|---|
-| ISO | ISO international standards (ISO 21542, ISO 23599, IEC 60118-4) |
-| EU | European Union directives and harmonized standards (EN 17210) |
+`UN` is outside the scope: cited, owing no coverage. A sub-national instrument counts toward its country and owes no coverage alone; it carries its own code with the country as `parent_code`.
 
-### 1.2 Selection criteria
+The table `base_jurisdictions` is the vocabulary of codes a row may carry and is a superset of the scope (it also holds codes admitted for sources the scope does not require, and further meta-codes). Derive its members with `SELECT jurisdiction_code, kind, parent_code FROM base_jurisdictions`. A code is admitted with `db.py add-jurisdiction`, which records the ledger entry that approves it. Membership of the vocabulary does not put a code in scope.
 
-The 24 jurisdictions were selected to satisfy four coverage criteria:
+*(Corrected 2026-12-02. This section previously listed 24 countries, "confirmed at A3", with selection criteria (Global South ≥8, population >5 billion) and the claim that the 24 were the scope. The owner's ruling of 2026-11-12 replaced that set: against the earlier 24 it adds BE, ES, FI, IT and PT and leaves BD, BR, EG, ID, IN, KE, NG and ZA out of scope. The retired list is in git history.)*
 
-1. **Geographic diversity** — all inhabited continents represented; Global South ≥8 jurisdictions
-2. **Regulatory model diversity** — prescriptive codes (FR, SG), performance-based codes (AU, NZ), hybrid (UK, US), minimal/emerging (BD, KE, NG)
-3. **Evidence-base strength** — jurisdictions with the strongest built-environment accessibility research (US, UK, AU, CA, JP, SE, NO, NL)
-4. **Population scale** — the 24 jurisdictions collectively represent >5 billion people
+### 1.2 What the scope does NOT do
 
-### 1.3 What the 24-jurisdiction approach does NOT do
-
-- **Does not claim these 24 are the "best" codes.** The selection is a coverage strategy, not a ranking.
-- **Does not exclude other jurisdictions' evidence.** If Tier 1–3 clinical evidence comes from a non-canonical jurisdiction (e.g., Finland, Austria, Turkey), it is cited. The 24-jurisdiction requirement applies to code/standards research (Tier 4–6), not to clinical evidence.
-- **Does not treat all 24 equally.** Per-jurisdiction tier coverage records track what evidence exists for each jurisdiction. Some jurisdictions will have rich standards evidence; others will have thin or no data for specific parameters.
+- **Does not claim these codes are the "best" ones.** The selection is a coverage strategy, not a ranking.
+- **Does not exclude other jurisdictions' evidence.** If Tier 1–3 clinical evidence comes from a jurisdiction outside the scope (e.g., Austria, Turkey), it is cited. The scope applies to code/standards research (Tier 4–6), not to clinical evidence.
+- **Does not treat every jurisdiction equally.** Per-jurisdiction tier coverage records track what evidence exists for each. Some will have rich standards evidence; others thin or none for specific parameters.
 
 ---
 
@@ -81,7 +49,7 @@ International standards (ISO, IEC, EN) with an evidence basis are Tier 4. Nation
 
 ### 2.3 Per-jurisdiction tier coverage
 
-Every BPC entry's jurisdiction-coverage section records the research status for each of the 24 jurisdictions:
+Every BPC entry's jurisdiction-coverage section records the research status for each in-scope jurisdiction (§1.1):
 
 | Field | Values | Meaning |
 |---|---|---|
@@ -131,7 +99,7 @@ The project uses `UK` instead of `GB` (ISO 3166-1 alpha-2) per project conventio
 | UK not GB | ERROR | `GB` appearing as a jurisdiction code is rejected; must be `UK` |
 | Standards-registry format | ERROR | Each entry in standards-registry.md has all required fields |
 | Standards-registry status | WARNING | SUPERSEDED entries flagged for author action |
-| BPC jurisdiction coverage | WARNING | BPC files with <24 jurisdiction records flagged |
+| BPC jurisdiction coverage | WARNING | BPC files with fewer jurisdiction records than the in-scope set (§1.1) flagged |
 | Source-jurisdiction consistency | WARNING | EvidenceSource.jurisdiction resolves to a `base_jurisdictions` row or is null |
 
 ### 4.2 convert_jurisdictions.py scope
