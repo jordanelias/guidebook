@@ -70,13 +70,12 @@ Triggers and protocols live in the skill file itself.
 ## All active skills
 
 ```
-adversarial-research              cross-reference-resolver          gap-driven-mining                 research-log-manager
-bibliography-compiler             doctrine-recheck                  github-io                         session-consolidator
-citation-miner                    economics-researcher              integrity-protocol                supersession-audit
-citation-verifier                 evidence-auditor                  jurisdiction-tracker              toc-editor
-connection-discovery              evidence-metadata-rehabilitation  multilingual-research             voice-style
-content-gap-analyzer              find-and-replace                  prose-style-checker               run-pipeline
-cross-population-conflict-mapper  functional-deficit-researcher
+adversarial-research   cross-population-conflict-mapper  functional-deficit-researcher  research-log-manager
+bibliography-compiler  cross-reference-resolver          gap-driven-mining              run-pipeline
+citation-miner         doctrine-recheck                  integrity-protocol             session-consolidator
+citation-verifier      economics-researcher              jurisdiction-tracker           supersession-audit
+connection-discovery   evidence-auditor                  multilingual-research          toc-editor
+content-gap-analyzer   find-and-replace                  prose-style-checker            voice-style
 ```
 
 ## Retired rule identifiers

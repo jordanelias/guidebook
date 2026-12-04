@@ -15,7 +15,7 @@ description: >
 <!-- Updated: 2026-05-04 — Phase 1-C verification pass -->
 
 **Model:** Sonnet-class
-**GitHub backend:** `jordanelias/guidebook` · `main` · All GitHub operations use `github-io` patterns.
+**GitHub backend:** `jordanelias/guidebook` · `main`.
 **All timestamps: `YYYY-MM-DD HH:MM`**
 
 ## Steps
