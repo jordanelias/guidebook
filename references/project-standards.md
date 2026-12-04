@@ -9108,3 +9108,10 @@ CORRECTION 2026-12-02 to "Owner statements 2026-12-02 — base jurisdictions car
 Answers the review's questions on whether ISO needs a Russian pair and whether the UN's Arabic and Russian pairs, which have no aliases and so cannot reach `complete`, were meant to owe coverage.
 ACTION: no `ISO`/`RU` pair is admitted; `ISO` keeps its EN and FR pairs. `UN` stays in scope for EN, ES, FR and ZH. "Ignore Arabic and Russian" is read as scope, not deletion (the proposer's reading): `UN`/`AR` and `UN`/`RU` set `scoped-out` through `db.py set-pair-scope`, their rows kept as the other scoped-out pairs are. If the owner meant the rows removed, that is a further ruling.
 DATE: 2026-12-02 — owner answers, relayed in session and recorded on contact per CLAUDE.md rule 0.
+
+## Owner statement 2026-12-02 — Taiwan is Chinese
+"Taiwan is Chinese."
+Said after `TW` was admitted to `base_jurisdictions` as a `country` ("Owner statement 2026-12-02 — Taiwan (TW) is added to the base jurisdictions"). Read as: Taiwan is not a separate country row; it counts toward `CN`, as a sub-national code does (OD-04: "sub-national counts toward its country").
+SUPERSEDES: the kind of the `TW` row (`country`) in "Owner statement 2026-12-02 — Taiwan (TW) is added to the base jurisdictions"; the owner's instruction to add Taiwan stands.
+ACTION (pending, not yet done): re-record Taiwan as a sub-national code with `CN` as parent. The code, and the way to retire the `country` row (no verb deletes a `base_jurisdictions` row), are open; the one `term_aliases` row that carries `TW` is read after that.
+DATE: 2026-12-02 — owner statement, relayed in session and recorded on contact per CLAUDE.md rule 0.

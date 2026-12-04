@@ -10,19 +10,21 @@
 
 ### 1.1 The scope is the owner's ruling, not a list kept here
 
-The scope of research, base and page is owner answer OD-04 (2026-11-12, `references/project-standards.md`, "Owner answers 2026-11-12"; find it with `grep -n -F 'OD-04: scope' references/project-standards.md`): *"P1+P2+P3 as recorded; UN out; sub-national counts toward its country"*. The scope is held in `base`, on `lang_jur_map.scope_status` (`in-scope` / `scoped-out`; owner-ruled home, OD-112, `grep -n -F 'OD-112 (the in-scope filter)' references/project-standards.md`). No list of codes is typed here (CLAUDE.md rule 8). Derive the jurisdictions in scope with:
+The scope of research, base and page is owner answer OD-04 (2026-11-12, `references/project-standards.md`, "Owner answers 2026-11-12"; find it with `grep -n -F 'OD-04: scope' references/project-standards.md`): *"P1+P2+P3 as recorded; UN out; sub-national counts toward its country"*, amended on 2026-12-02 as to `UN` only: *"in-scope is correct, and we include ISO UN and EU"* ("Owner statements 2026-12-02 — base jurisdictions carry the country name; the in-scope set is confirmed, and ISO, UN and EU are in it"). The scope is held in `base`, on `lang_jur_map.scope_status` (`in-scope` / `scoped-out`; owner-ruled home, OD-112, `grep -n -F 'OD-112 (the in-scope filter)' references/project-standards.md`). No list of codes is typed here (CLAUDE.md rule 8). Derive the jurisdictions in scope with:
 
 ```
 SELECT DISTINCT jurisdiction FROM lang_jur_map WHERE scope_status = 'in-scope' ORDER BY 1
 ```
 
-The priority tiers the ruling refers to (P1, P2, P3) are in `workplan/2026-10-30-ramp-spec-pages/HANDOFF.md` §3. The meta-code ISO has no language pair and so no row there; it is in scope by the same ruling. A pair whose `scope_status` is NULL is owed a scope (`db.py set-pair-scope`).
+The priority tiers the ruling refers to (P1, P2, P3) are in `workplan/2026-10-30-ramp-spec-pages/HANDOFF.md` §3. The meta-codes ISO, UN and EU hold language pairs like any country, and their scope is set the same way ("Owner answers 2026-12-02 — ISO and UN language pairs are admitted and in scope; the jurisdiction name column goes ahead", and "Owner answers 2026-12-02 — UN stays in scope, ISO is English and French only, Arabic and Russian are ignored"). A pair whose `scope_status` is NULL is owed a scope (`db.py set-pair-scope`).
 
-`UN` is outside the scope: cited, owing no coverage. A sub-national instrument counts toward its country and owes no coverage alone; it carries its own code with the country as `parent_code`.
+`UN` is in scope. Its Arabic and Russian pairs are scoped out by the owner ("ignore Arabic and Russian", 2026-12-02), so they owe no coverage; its other pairs do. A sub-national instrument counts toward its country and owes no coverage alone; it carries its own code with the country as `parent_code`.
 
-The table `base_jurisdictions` is the vocabulary of codes a row may carry and is a superset of the scope (it also holds codes admitted for sources the scope does not require, and further meta-codes). Derive its members with `SELECT jurisdiction_code, kind, parent_code FROM base_jurisdictions`. A code is admitted with `db.py add-jurisdiction`, which records the ledger entry that approves it. Membership of the vocabulary does not put a code in scope.
+The table `base_jurisdictions` is the vocabulary of codes a row may carry and is a superset of the scope (it also holds codes admitted for sources the scope does not require, and further meta-codes). Derive its members, with each one's English name, with `SELECT jurisdiction_code, name_en, kind, parent_code FROM base_jurisdictions`. A code is admitted with `db.py add-jurisdiction`, which records the ledger entry that approves it. Membership of the vocabulary does not put a code in scope.
 
 *(Corrected 2026-12-02. This section previously listed 24 countries, "confirmed at A3", with selection criteria (Global South ≥8, population >5 billion) and the claim that the 24 were the scope. The owner's ruling of 2026-11-12 replaced that set: against the earlier 24 it adds BE, ES, FI, IT and PT and leaves BD, BR, EG, ID, IN, KE, NG and ZA out of scope. The retired list is in git history.)*
+
+*(Corrected 2026-12-02, second pass. This section also said `UN` was outside the scope and that ISO had no language pair. Both stopped being true on 2026-12-02: the owner put `UN` in scope and gave `ISO` English and French pairs, recorded in the ledger entries named above. The names come from `base_jurisdictions.name_en`, not from this file.)*
 
 ### 1.2 What the scope does NOT do
 
