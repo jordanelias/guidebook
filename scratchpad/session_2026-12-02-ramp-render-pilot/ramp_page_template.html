@@ -45,10 +45,6 @@ dialog::backdrop{background:rgba(0,0,0,.55)}
 .dh{display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;padding:.75rem 1rem;border-bottom:1px solid var(--rule);position:sticky;top:0;background:var(--surf)}
 .dh h2{font-size:var(--s-h)}.db{padding:.5rem 1rem 1rem;overflow:auto;max-height:calc(100vh - 110px)}
 .x{min-width:44px;min-height:44px;border:1px solid var(--edge);background:var(--surf);border-radius:6px;cursor:pointer;font-weight:700}.vh{position:absolute;left:-9999px}
-.band{display:inline-block;width:.85em;height:.85em;border:1px solid var(--edge);vertical-align:-.1em;margin-right:.3em}.b-min{background:var(--b1)}.b-mode{background:var(--b2)}.b-med{background:var(--b3)}.b-max{background:var(--b4)}
-.legend{font-size:var(--s-s);color:var(--g1);margin:.25rem 0 .5rem}.legend span{margin-right:1rem;white-space:nowrap}
-th.k-min{box-shadow:inset 6px 0 0 var(--b1)}th.k-mode{box-shadow:inset 6px 0 0 var(--b2)}th.k-med{box-shadow:inset 6px 0 0 var(--b3)}th.k-max{box-shadow:inset 6px 0 0 var(--b4)}
-.mb.b-min{background:var(--b1)}.mb.b-mode{background:var(--b2)}.mb.b-med{background:var(--b3)}.mb.b-max{background:var(--b4)}
 .tier{display:inline-block;font-size:var(--s-s);font-weight:700;letter-spacing:.03em;padding:0 .4rem;border:1px solid currentColor;border-radius:3px;background:color-mix(in srgb,currentColor 8%,var(--surf));white-space:nowrap;line-height:1.5}
 .tier-co1{color:var(--t-co1)}.tier-1{color:var(--t1)}.tier-2{color:var(--t2)}.tier-3{color:var(--t3)}.tier-4{color:var(--t4)}.tier-5,.tier-6{color:var(--t5)}
 .draw{margin:0;background:var(--surf);border:1px solid var(--rule);border-radius:8px;padding:.5rem 1rem;color:var(--fg);grid-area:d;align-self:stretch;display:flex;flex-direction:column;justify-content:center}.tile p{margin:.25rem 0}.tile .big,.tile .num{margin:.1rem 0}.draw svg{width:100%;max-height:180px;display:block}.draw text{paint-order:stroke;stroke:var(--surf);stroke-width:4px;stroke-linejoin:round}:lang(ja),:lang(ko),:lang(zh){font-style:normal}.draw figcaption{font-size:var(--s-s);color:var(--g1)}
@@ -63,11 +59,7 @@ th.k-min{box-shadow:inset 6px 0 0 var(--b1)}th.k-mode{box-shadow:inset 6px 0 0 v
 .f2row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem 2rem;margin-top:1rem;border-top:1px solid var(--rule);padding-top:.75rem}.num2{font-size:var(--s-h);font-weight:700;margin:.1rem 0}
 .btn{min-height:44px;padding:.25rem .75rem;border:1px solid var(--edge);background:var(--surf);border-radius:6px;cursor:pointer;margin:.25rem .5rem .25rem 0}
 .inplain{font-size:var(--s-b);margin:1rem 0 .25rem;max-width:52rem}
-.fig{margin:1rem 0 0}.figrows{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--rule)}.frow{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,7fr);gap:.5rem 1rem;align-items:center;border-top:1px solid var(--rule);padding:.5rem 0}
-.frow .flab{font-size:var(--s-s);color:var(--g1)}.frow.strong .flab{color:var(--fg);font-weight:700}.ft{display:flex;align-items:center;gap:.75rem}.tri{height:22px;display:block}.fv{font-weight:700;white-space:nowrap}
-.cov{font-size:var(--s-s);color:var(--g1);margin:.75rem 0}
-.mb{display:block;height:6px;background:var(--head);margin:.25rem 0;box-shadow:0 0 0 1px var(--edge)}td .sm{display:block}
-td.num3,th.num3{white-space:nowrap}tr.best th,tr.best td{border-top:2px solid var(--head);font-weight:700}
+td .sm{display:block}td.num3,th.num3{white-space:nowrap}tr.best th,tr.best td{border-top:2px solid var(--head);font-weight:700}
 @media (max-width:1000px){.hero{grid-template-columns:repeat(3,minmax(0,1fr))}.hero figure{grid-column:1/-1}}
 @media (max-width:760px){:root{--s-title:36px}
  .tiles{grid-template-columns:1fr}.ctlrow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.bar nav{padding-right:28px;-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 32px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 32px),transparent)}.ctlrow label:nth-child(n+3){grid-column:1/-1}.ctlrow select{width:100%}
@@ -75,7 +67,7 @@ td.num3,th.num3{white-space:nowrap}tr.best th,tr.best td{border-top:2px solid va
  .hero{grid-template-columns:1fr}.row{grid-template-columns:1fr}
  table.m td[data-label]::before{content:attr(data-label);display:block;font-size:var(--s-s);color:var(--g1);font-weight:700}table.m thead{position:absolute;left:-9999px}table.m tr{display:block}table.m th,table.m td{display:block;border:0;padding:.15rem 0}table.m th[scope=row]{border-top:1px solid var(--edge);padding-top:.5rem}
  .four{grid-template-columns:1fr 1fr}}
-@media (forced-colors:active){.mb,.band{forced-color-adjust:none}.tier,.chip{border-color:CanvasText}details.sec{border-top-color:CanvasText}.bar nav a[aria-current=location]{border-bottom-color:Highlight}}
+@media (forced-colors:active){.tier,.chip{border-color:CanvasText}details.sec{border-top-color:CanvasText}.bar nav a[aria-current=location]{border-bottom-color:Highlight}}
 @media print{.bar,.skip{display:none}}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 </style>
@@ -161,16 +153,7 @@ const hasLens=r=>!st.lens||r.lens.some(l=>l[LK.find(x=>x[0]===st.lens)[2]]===st.
 const vis=()=>D.readings.filter(hasLens);
 const REGT=r=>r.tier!=null&&r.tier>=4;
 // ---- code spread (OD-63), tags, counter-evidence --------------------------------------------------------------
-function spread(pid){
-  const el=vis().filter(r=>r.p===pid&&r.plain&&r.kind&&r.kind===P[pid].kind&&REGT(r)).sort((a,b)=>a.canon-b.canon);
-  const o={pid,code:el,n:el.length};
-  if(el.length>=3){const v=el.map(r=>r.canon),cnt={};v.forEach(x=>{const k=x.toFixed(6);cnt[k]=(cnt[k]||0)+1;});const mx=Math.max(...Object.values(cnt));
-    o.kind=el[0].kind;o.mode=Object.keys(cnt).filter(k=>cnt[k]===mx).map(Number);o.modeN=mx;o.med=v[Math.floor((v.length-1)/2)];o.cmin=v[0];o.cmax=v[v.length-1];o.juris=new Set(el.map(r=>r.jur||"?")).size;}
-  return o;}
-const SPD={},CNT={};
-function tagsFor(r){const s=SPD[r.p];if(!s||!s.mode||!r.plain||!REGT(r)||r.kind!==P[r.p].kind)return[];const t=[];
-  if(near(r.canon,s.cmin))t.push("most accommodating");if(near(r.canon,s.cmax))t.push("least accommodating");
-  if(s.mode.some(m=>near(r.canon,m)))t.push("most common");if(near(r.canon,s.med))t.push("median");return t;}
+const CNT={};
 const labC=l=>{const m=/^\s*1\s*:\s*(\d+(?:\.\d+)?)\s*$/.exec(l||"");return m?100/parseFloat(m[1]):null;};
 const BEAR=[];D.readings.forEach(r=>(r.bears||[]).forEach(b=>BEAR.push({r,rel:b.rel,label:b.label,quote:b.quote,c:labC(b.label)})));
 const CONV={single_axis:"Only one kind of evidence states a figure here, so no convergence with clinical or lived-experience evidence can be assessed. Where that kind is the regulatory stratum (T4 to T6), agreement among codes is convergence, not evidence.",convergent:"Clinical and lived-experience evidence agree on the figure.",divergent:"Clinical and lived-experience evidence differ; both are shown and the synthesis approach is stated.",pending_assessment:"Several kinds of evidence are present; whether their figures converge has not yet been assessed."};
@@ -181,7 +164,6 @@ const PLAIN_NONE="A plain-words version for this kind of figure is not yet in th
 const specLens=q=>st.lens==="identity"?q.ident:st.lens==="icf"?q.icf:q.need;
 const liveAt=pid=>D.specs.filter(q=>q.p===pid&&q.state!=="pending"&&q.scale===st.scale);
 const liveSpec=pid=>{const c=liveAt(pid);return st.code?(c.find(q=>specLens(q)===st.code)||null):(c.find(q=>q.ident==="MOB")||c[0]||null);};
-const bandOf=t=>t.includes("most accommodating")?"b-min":t.includes("least accommodating")?"b-max":t.includes("most common")?"b-mode":t.includes("median")?"b-med":"";
 const lensNote=pid=>{if(!st.code)return "";const pend=D.specs.find(q=>q.p===pid&&q.state==="pending"&&specLens(q)===st.code);const wd=D.old.some(q=>q.p===pid&&specLens(q)===st.code);return pend?`No figure yet for ${lensName(st.lens,st.code)}.`:wd?`No figure yet for ${lensName(st.lens,st.code)}: the one computed earlier did not survive checking.`:`No cell is held for ${lensName(st.lens,st.code)}.`;};
 function specCanon(sp){if(!sp)return null;const v=sp.max!=null?sp.max:sp.min;if(v==null)return null;return sp.unit==="%"?{kind:"gradient",c:v}:sp.unit==="mm"?{kind:"length",c:v}:null;}
 // ---- popups ---------------------------------------------------------------------------------------------------
@@ -229,7 +211,7 @@ const RISE=500;
 const ratioOf=c=>"1:"+trim(100/c,1);
 function bigNum(c){if(st.slope==="pct")return [trim(c,2)+" %",ratioOf(c)];if(st.slope==="deg")return [slopeOut(c,"deg")[0],ratioOf(c)];return [ratioOf(c),trim(c,2)+" %"];}
 const limitStr=c=>{if(c.kind==='length')return 'up to '+canonOut('length',c.c);const t=bigNum(c.c)[0];return st.slope==='pct'||st.slope==='deg'?'up to '+t:t+' or gentler';};
-const bpLabel=sp=>sp.stratum_only?'most accommodating found (codes only)':'best practice found';
+const bpLabel=sp=>'best practice found';
 const figStr=(kind,c)=>kind==="length"?canonOut("length",c):bigNum(c)[0];
 const cap=n=>n.charAt(0).toUpperCase()+n.slice(1);
 function chip(sp){return `<span class="chip"><span class="mk">${esc(sp.marker||"UNMARKED")}</span> ${esc(MARK[sp.marker]||"")}</span>`;}
@@ -237,8 +219,7 @@ function basisLine(sp){
   if(st.words==="plain")return sp.stratum_only&&sp.marker==="○"?PLAIN_RSO:PLAIN_NONE;
   const t=[];if(sp.stratum_only)t.push("code-derived, weak: convergence is not evidence");else if(sp.proxy)t.push("proxy inference");if(sp.unverified)t.push("some sources unverified");return t.join("; ");}
 function dimVal(pid){
-  const par=P[pid],sd=SPD[pid]||(SPD[pid]=spread(pid));
-  if(st.scale==="individual")return {txt:"set by assessment",ind:true,floor:sd.mode?`${figStr(sd.kind,sd.cmin)} to ${figStr(sd.kind,sd.cmax)}`:null};
+  if(st.scale==="individual")return {txt:"set by assessment",ind:true};
   const sp=liveSpec(pid),c=specCanon(sp);
   if(sp&&c)return {txt:(c.kind==="length"?"up to ":"")+figStr(c.kind,c.c),sp,c:c.c,alt:c.kind==="gradient"?"= "+bigNum(c.c)[1]:null};
   const other=D.specs.find(q=>q.p===pid&&q.state!=="pending"&&q.scale!==st.scale&&(!st.code||specLens(q)===st.code));
@@ -258,7 +239,7 @@ function tile(n,pid){
   else if(v.ind)h+=`<p class="num2">Set by assessment</p>`;
   else{const m=/^(up to )(.*)$/.exec(v.txt);h+=`<p class="num">${m?`<span class="up">up to</span>${esc(m[2])}`:esc(v.txt)}</p>`;}
   if(v.sp){const b=basisLine(v.sp);h+=`<p class="sm"><strong>${esc(cap(bpLabel(v.sp)))} · ${v.sp.max!=null?"maximum":"minimum"}</strong></p>${v.alt?`<p class="sm">${esc(v.alt)}</p>`:""}<p>${chip(v.sp)}</p><p class="sm">${esc(v.sp.scale)} scale · provisional · for ${esc(whoShort(v.sp))}</p>${b?`<p class="sm">${esc(b)}</p>`:""}${st.words==="plain"&&pid===3&&v.c?`<p class="sm">For every 1 m of height, ${esc(trim(100/v.c,1))} m of ramp.</p>`:""}`;}
-  else if(v.ind)h+=`<p class="sm">individual scale</p>${v.floor?`<p class="sm">Codes range from ${esc(v.floor)}; a floor to start from.</p>`:""}`;
+  else if(v.ind)h+=`<p class="sm">individual scale</p>`;
   if(pid===3&&!v.ind){const vv=new Set(vis().map(r=>r.id)),ins=BEAR.filter(b=>b.rel==="insufficient"&&b.r.p===3&&vv.has(b.r.id));
     if(ins.length)h+=`<p class="sm"><strong>Counter-evidence:</strong> ${ins.length} finding${ins.length>1?"s":""} report a gradient standard as insufficient. <a href="#s3">See them</a></p>`;}
   h+=`<button class="btn" data-how="${pid}">${v.none||v.ind?"Why?":"How sure?"}</button></section>`;return h;}
@@ -266,36 +247,25 @@ function mineLine(){if(!st.mine)return "";const rs=tableReads().filter(r=>r.jur=
   const part=pid=>{const a=rs.filter(r=>r.p===pid);if(!a.length)return null;const pl=a.filter(r=>r.plain),b=(pl.length?pl:a).reduce((x,y)=>y.canon<x.canon?y:x);return cap(P[pid].name.replace("ramp ",""))+" "+cmp(b)+fig(b,true,true).t+(pl.length?"":" (conditions apply)");};
   return `<p class="sm mineline"><strong>Your jurisdiction, ${esc(jname(st.mine))}:</strong> ${[3,12,13].map(part).filter(Boolean).map(esc).join(" · ")}. <a href="#s2">Codes by jurisdiction</a></p>`;}
 function hero(){
-  D.params.forEach(p=>SPD[p.id]=spread(p.id));
   $("#hero").innerHTML=`<div class="ov"><div class="tiles">${tile("①",3)}${tile("②",12)}${tile("③",13)}</div>${drawing()}${mineLine()}</div>`;rolebox();}
-// the codes' spread (OD-63): true-scale triangles, colour-coded as the table is
-function compare(){
-  const sd=SPD[3],sp3=D.specs.find(q=>q.p===3&&q.state!=="pending"&&q.scale==="population"&&q.ident==="MOB"),c3=specCanon(sp3);
-  if(!sd||!sd.mode)return "";
-  const rows=[],same=c3&&near(c3.c,sd.cmin);if(c3)rows.push([cap(bpLabel(sp3))+(same?", equal to the gentlest code maximum":""),c3.c,"strong",same?"min":null]);
-  rows.push(["Most common code maximum",sd.mode[0],"","mode"]);if(!same)rows.push(["Gentlest code maximum",sd.cmin,"","min"]);rows.push(["Steepest code maximum",sd.cmax,"","max"]);
-  const runs=rows.map(r=>RISE/(r[1]/100)),mx=Math.max(...runs);
-  return `<figure class="fig"><ul class="figrows">${rows.map((r,i)=>{const [rt,ex]=lenOut(runs[i],st.len==="as"?"m":st.len);
-    return `<li class="frow${r[2]?" strong":""}"><span class="flab">${r[3]?`<span class="band b-${r[3]}"></span>`:""}${esc(r[0])} ${esc(bigNum(r[1])[0])}</span><span class="ft"><svg class="tri" aria-hidden="true" focusable="false" viewBox="0 0 100 20" preserveAspectRatio="none" style="width:${(runs[i]/mx*82).toFixed(1)}%"><path d="M0.5 19.5 L0.5 0.5 L99.5 19.5 Z" fill="${r[3]?`var(--b${{min:1,mode:2,max:4}[r[3]]})`:"none"}" stroke="currentColor" stroke-width="${r[2]?2.5:1.25}" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg><span class="fv">${ex?"":"≈ "}${esc(rt)}</span></span></li>`;}).join("")}</ul><figcaption class="sm">Run needed to climb ${esc(lenOut(RISE,st.len==="as"?"mm":st.len)[0])} at each gradient, to true horizontal scale.</figcaption></figure>`;}
 // role panel: two sentences at most, from the weighting_profile row's foreground
 function rolebox(){
-  const box=$("#rolebox"),sd=SPD[3],f=x=>esc(figStr(sd.kind,x));let h="";
+  const box=$("#rolebox");let h="";
   const anch=D.specs.some(q=>q.state!=="pending"&&q.marker==="●");
   if(st.role==="disabled"){const n=Object.values(S).filter(x=>x.etype==="co1").length;h=`${n} Co-1 (lived-experience) source${n===1?" is":"s are"} recorded here. This is a one-author synthesis of the published corpus; no Co-1 collaborators take part in it.`+(st.words!=="plain"?` <button class="btn" data-act="plain">Use plain words</button>`:"");}
-  else if(st.role==="advocate")h=`${sd&&sd.mode?`Floor: ${f(sd.mode[0])} is the most common code maximum (${sd.modeN} of ${sd.n} unconditioned code figures). `:""}${anch?"An anchored figure is held.":"No evidence-anchored figure is held, so no delta to the floor is asserted."} The counter-evidence you can cite is under What the sources found.`;
-  else if(st.role==="policy")h=sd&&sd.mode?`Codes run from ${f(sd.cmin)} to ${f(sd.cmax)} across ${sd.juris} jurisdictions with an unconditioned code figure; ${f(sd.mode[0])} is most common. ${anch?"":"No evidence-anchored figure exists to set against them."}`:"";
+  else if(st.role==="advocate")h=`${anch?"An anchored figure is held.":"No evidence-anchored figure is held, so no delta to the floor is asserted."} The counter-evidence you can cite is under What the sources found.`;
+  else if(st.role==="policy")h=`Each jurisdiction's own figures and instruments are under Codes by jurisdiction; choose yours under Filters and units.${anch?"":" No evidence-anchored figure exists to set against them."}`;
   else if(st.role==="ot"&&st.scale!=="individual")h=`The assessment handoff is held at the individual scale. <button class="btn" data-act="ind">Show the individual-scale handoff</button>`;
-  else if(st.scale==="individual")h="An occupational therapist's assessment with the person sets this. The codes range shown above is a floor to start from, not a limit. <details><summary>Questions for the assessment</summary><ul>"+D.params.map(par=>`<li>What ${esc(par.name)} can this person manage, over what distance, with what rest?</li>`).join("")+"</ul></details>";
+  else if(st.scale==="individual")h="An occupational therapist's assessment with the person sets this. Codes set a floor, not a limit. <details><summary>Questions for the assessment</summary><ul>"+D.params.map(par=>`<li>What ${esc(par.name)} can this person manage, over what distance, with what rest?</li>`).join("")+"</ul></details>";
   box.innerHTML=h?`<div class="rolebox"><p>${h}</p></div>`:"";}
 function howPop(pid,from){
-  const par=P[pid],sp=liveSpec(pid),sd=SPD[pid];let h="";
+  const par=P[pid],sp=liveSpec(pid);let h="";
   if(!sp){const old=D.old.filter(o=>o.p===pid).length,cl=D.readings.filter(r=>r.p===pid&&r.role==="claim"&&r.canon!=null),sk=cl.filter(r=>r.method==="skim").length;
     h=`<p>${old?"A determination was computed and then withdrawn after checking; the reason is in the <a href=\"build-report.html\">build report</a>. ":"None has been computed. "}${cl.length} figures are held; ${sk} of them are skim-graded first readings, which are not publishable. No figure is shown rather than one resting on a single reading.</p>${(()=>{const pg=D.specs.find(q=>q.p===pid&&q.state==="pending"&&(!st.code||specLens(q)===st.code));return pg&&pg.gap_text?`<details><summary class="sm">Record of the gap</summary><p class="sm">${esc(pg.gap_text)}</p></details>`:"";})()}`;
   }else{const c=specCanon(sp);
     h=`<p class="big">${esc(limitStr(c))}</p><p>${chip(sp)}</p><p class="sm">For ${esc(sp.who)}. ${sp.proxy?"Rests on proxy inference. ":""}${sp.unverified?"Rests in part on sources not verified. ":""}Provisional.</p><p>${esc(basisLine(sp))}</p><h3>Convergence and divergence</h3><p>${esc(convText(sp))}</p>`;
     const ins=BEAR.filter(b=>b.r.p===pid&&b.rel==="insufficient");
     if(ins.length)h+=`<h3>Counter-evidence held</h3><ul>${ins.map(b=>`<li>${citeHTML(b.r.ref)} reports “${esc(b.label)}” as insufficient (<button class="lnk" data-read="${b.r.id}">reading #${b.r.id}</button>)</li>`).join("")}</ul>`;
-    if(sd&&sd.mode){const f=x=>esc(canonOut(sd.kind,x));h+=`<h3>How the codes compare</h3><p>${f(sd.cmin)} gentlest; ${sd.mode.map(f).join(" or ")} most common (${sd.modeN} of ${sd.n}); ${f(sd.med)} median; ${f(sd.cmax)} steepest or longest. Unconditioned code and standard figures from ${sd.juris} jurisdictions. These are floors: what jurisdictions require, not what the evidence supports. Where codes agree, that is convergence, not evidence.</p>`;}
     h+=`<details><summary>Derivation, what is absent, what would overturn it</summary><p>${esc(sp.basis||"")}</p><p>Present: ${esc(sp.present.join("; "))}. Absent: ${esc(sp.absent.join("; "))}.</p><p>Overturned if: ${esc(sp.overturned||"")}</p>${sp.rationale&&sp.rationale.includes("PROVISIONAL")?`<p>${esc(sp.rationale)}</p>`:""}</details>`;}
   openDlg(par.name.charAt(0).toUpperCase()+par.name.slice(1)+": how sure is this?",h,from);}
 // ---- section 1: values by group (who, value, basis) -------------------------------------------------------------------
@@ -314,7 +284,7 @@ function groups(rs){const idx={};rs.forEach(r=>idx[r.id]=r);const par={};rs.forE
   const g={};rs.forEach(r=>(g[f(r.id)]=g[f(r.id)]||[]).push(r));return Object.values(g);}
 const okRead=r=>REGT(r)&&r.canon!=null&&r.kind===P[r.p].kind&&r.method!=="skim"&&!(S[r.ref]&&S[r.ref].superseded_by);
 function tableReads(){return vis().filter(r=>(r.role==="claim"||r.role==="condition")&&r.val!=null).filter(okRead);}
-function partBtn(r){const f=fig(r,true,true),t=tagsFor(r);return `<button class="fg" data-read="${r.id}">${esc(cmp(r))}${esc(f.t)}</button><small> ${esc(P[r.p].name.replace("ramp ",""))}${r.status==="preliminary"?"; first reading":""}${t.length?"; "+esc(t.join(", ")):""}</small>`;}
+function partBtn(r){const f=fig(r,true,true),t=[];return `<button class="fg" data-read="${r.id}">${esc(cmp(r))}${esc(f.t)}</button><small> ${esc(P[r.p].name.replace("ramp ",""))}${r.status==="preliminary"?"; first reading":""}${t.length?"; "+esc(t.join(", ")):""}</small>`;}
 function jurPop(j,from){
   const rs=tableReads().filter(r=>(r.jur||"?")===j),refs=[...new Set(rs.map(r=>r.ref))];
   const rl=groups(rs).map(g=>{const seen=new Set(),parts=[];g.sort((a,b)=>a.p-b.p).forEach(r=>{const k=r.p+"|"+r.canon.toFixed(6)+"|"+r.comp+"|"+(r.setting||"");if(!seen.has(k)){seen.add(k);parts.push(r);}});
@@ -331,21 +301,17 @@ function master(){
   if(st.sort)names=names.sort((a,b)=>(!!META[a]-!!META[b])||(key(a)-key(b))*st.dir||jname(a).localeCompare(jname(b)));
   if(st.mine&&names.includes(st.mine))names=[st.mine].concat(names.filter(x=>x!==st.mine));
   const inst=refs=>{const s0=refs.map(r=>S[r]).filter(Boolean)[0];return s0?`<br><span class="sm"><button class="lnk" data-ref="${esc(s0.ref)}"><i>${langSpan(s0.lang&&s0.lang!=="en"?s0.lang:null,cut(s0.standard||s0.title||"",70))}${s0.edition?" "+esc(s0.edition):""}</i></button></span> ${tierChip(s0)}${refs.length>1?` <span class="sm">+${refs.length-1}</span>`:""}`:"";};
-  const mx=Math.max(1,...names.map(j=>{const b=per(j,3).best;return b?b.canon:0;}));
   const cell=(j,pid)=>{const x=per(j,pid);if(!x.n)return '<span class="sm">—</span>';
     const bt=(r)=>`<button class="fg" data-read="${r.id}" style="border:0;background:none;padding:.1rem 0;cursor:pointer;font-weight:700;text-decoration:underline;font-size:inherit">${esc(cmp(r))}${esc(fig(r,true,true).t)}</button>`;
     const alt=x.best?null:J[j].filter(r=>r.p===pid).reduce((a,b)=>b.canon<a.canon?b:a);
     const fgb=x.best?bt(x.best):bt(alt)+`<span class="sm">${esc(alt.setting?cut("if "+alt.setting,48):"conditions apply")}</span>`;
-    const t=x.best?tagsFor(x.best):[],bc=bandOf(t);
-    const bar=x.best&&bc?`<span class="mb ${bc}" aria-hidden="true" style="width:${pid===3?(x.best.canon/mx*100).toFixed(1):40}%"></span>`:"";
-    const tg=t.concat(x.best&&x.best.status==="preliminary"?["first reading"]:[]);
-    return fgb+(x.more>0?` <button class="lnk sm" data-jur="${esc(j)}">+${x.more} more</button>`:"")+bar+(tg.length?`<span class="sm">${esc(tg.join(", "))}</span>`:"");};
+    const tg=x.best&&x.best.status==="preliminary"?["first reading"]:[];
+    return fgb+(x.more>0?` <button class="lnk sm" data-jur="${esc(j)}">+${x.more} more</button>`:"")+(tg.length?`<span class="sm">${esc(tg.join(", "))}</span>`:"");};
   const bp=pid=>{const sp=liveSpec(pid),c=specCanon(sp);return sp&&c?`<strong>${esc(limitStr(c))}</strong><br><span class="sm"><span class="mk">${esc(sp.marker)}</span> ${esc(bpLabel(sp))}</span>`:`<span class="sm">No determination</span>`;};
   const body=names.map(j=>{const refs=[...new Set(J[j].map(r=>r.ref))];
     return `<tr${j===st.mine?' class="mine"':""}><th scope="row"><button class="lnk" data-jur="${esc(j)}" style="font-weight:700">${esc(jname(j))}</button>${META[j]?"":` <span class="sm">${esc(j)}</span>`}${inst(refs)}</th><td data-label="Gradient">${cell(j,3)}</td><td data-label="Run between landings">${cell(j,12)}</td><td data-label="Rise per flight">${cell(j,13)}</td></tr>`;}).join("");
   CNT.s2=names.length;
-  $("#c2").innerHTML=`${compare()}<p class="legend"><span><span class="band b-min"></span>most accommodating</span><span><span class="band b-mode"></span>most common</span><span><span class="band b-med"></span>median</span><span><span class="band b-max"></span>least accommodating</span></p>
-<a class="skip" href="#afterT">Skip the table</a><div style="overflow-x:auto"><table class="m"><caption class="vh">Requirements by jurisdiction</caption><thead><tr><th scope="col">Jurisdiction</th><th scope="col" aria-sort="${st.sort===3?(st.dir>0?"ascending":"descending"):"none"}"><button class="sortb" data-sort="3">Gradient${st.sort===3?(st.dir>0?" ▲":" ▼"):" ↕"}</button></th><th scope="col">Run between landings</th><th scope="col">Rise per flight</th></tr></thead><tbody><tr class="best"><th scope="row">Best practice</th><td data-label="Gradient">${bp(3)}</td><td data-label="Run between landings">${bp(12)}</td><td data-label="Rise per flight">${bp(13)}</td></tr>${body||'<tr><td colspan="4">No reading matches this filter.</td></tr>'}</tbody></table></div><span id="afterT" tabindex="-1"></span>`;roles("#c2");}
+  $("#c2").innerHTML=`<a class="skip" href="#afterT">Skip the table</a><div style="overflow-x:auto"><table class="m"><caption class="vh">Requirements by jurisdiction</caption><thead><tr><th scope="col">Jurisdiction</th><th scope="col" aria-sort="${st.sort===3?(st.dir>0?"ascending":"descending"):"none"}"><button class="sortb" data-sort="3">Gradient${st.sort===3?(st.dir>0?" ▲":" ▼"):" ↕"}</button></th><th scope="col">Run between landings</th><th scope="col">Rise per flight</th></tr></thead><tbody><tr class="best"><th scope="row">Best practice</th><td data-label="Gradient">${bp(3)}</td><td data-label="Run between landings">${bp(12)}</td><td data-label="Rise per flight">${bp(13)}</td></tr>${body||'<tr><td colspan="4">No reading matches this filter.</td></tr>'}</tbody></table></div><span id="afterT" tabindex="-1"></span>`;roles("#c2");}
 // ---- sections 3 to 6 --------------------------------------------------------------------------------------------
 function why(){
   const v=new Set(vis().map(r=>r.id)),bs=BEAR.filter(b=>v.has(b.r.id));

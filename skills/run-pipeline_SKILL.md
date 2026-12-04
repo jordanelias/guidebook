@@ -248,7 +248,8 @@ with its own warrant on another basis retires the context link in the same call;
   figure's `claim_text`); the default stage is the translation rule's in `governance/pipeline-contract.yaml`, and a
   request may carry its own `--due-stage`. Record each with `record-translation`; a different model reviews it with
   `review-translation`. The English never goes into `claimed_value` or `claimed_unit`; read it through
-  `v_translations_current`, beside the original.
+  `v_translations_current`, beside the original. A judgment pass is not finished while `translations --due-at judgment`
+  lists a cell of its sources; an English rendering never goes into `notes`.
 - **A code value's lens, at recording** (guidance for your judgment, not a lookup any code consults: the owner's
   "typically"; OD-65, "use contextual judgment"). *When you record a value from a code (a tier 4 to 6 source), give it
   its lens in the same call, from the clause and its context, with its warrant: the ICF link, the access-need link, and
@@ -409,14 +410,17 @@ with its own warrant on another basis retires the context link in the same call;
 
 ## 7. render — read from the database at render time; commit nothing generated
 **Read first (merged PRs on the display of a specification item):** PR #205 (`workplan/2026-10-30-ramp-spec-pages/`:
-`owner-rules/spec-page-requirements.md`, `reports/spec-page-design-requirements-2026-10-29.md` R1–R16, the WCAG audit
-and defects reports); PRs #207 and #208 (`RENDER-DECISIONS-AND-PIPELINE.md` D1–D20 and the ledger entries "Owner
-rulings 2026-10-30" and "Owner statement 2026-10-30 — radical transparency", `references/project-standards.md`);
+`owner-rules/spec-page-requirements.md`, `reports/spec-page-design-requirements-2026-10-29.md` R1–R32 (R11 and R16's colour clauses are superseded; R17–R32 are the
+ramp pilot's), `reference-pages/README.md` for the rendered v3 pages, the WCAG audit and defects reports); PRs #207 and #208 (`RENDER-DECISIONS-AND-PIPELINE.md` D1–D20 and the ledger entries "Owner
+rulings 2026-10-30", "Owner statement 2026-10-30 — radical transparency" and "Owner statements 2026-12-02 and 2026-12-04", `references/project-standards.md`);
 PR #210 (`RENDER-CONTRACT-parameters-3-and-12.md`: elements E0–E16, rules C1–C11, invariants I1–I6). **No specification
 renderer exists** (derive: `ls scripts/generate/`); `scripts/generate/owner_browser_build.py` builds the owner's
 review page, not a specification page, and the page build (T-5 of `workplan/2026-10-23-pipeline-resolution-workplan.md`)
 is not built. Until it lands, this stage is walking the contract by hand against the database and writing the
 findings to the session record. The contract is a DRAFT; its section 8 positions are proposals. Apply, as ruled:
+- **Stage order and what a page computes (owner 2026-12-04: "Do not compute until specification stage.").** Run `assess_cell` only
+  after judgment and synthesis for the cell. The page shows each determination as specification computed it and lists readings; it
+  computes no minimum, mode, median, maximum or other summary of code figures (OD-63; T-124).
 - **No committed file and no static generator.** The renderer selects, groups, counts and formats; it never composes a
   value (C2). Write previews outside the repository (the harness scratch directory), never to `scratchpad/<STEM>/`,
   which rule 6 commits; publish only if asked.
