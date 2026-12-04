@@ -9124,3 +9124,34 @@ DATE: 2026-12-02 — owner correction, relayed in session and recorded on contac
 Answers the question whether `TW` should hold a `ZH` pair in `lang_jur_map`, and if so its scope and role, asked after the correction that Taiwan does not sit under China and "just uses Chinese for language". The question was put as one, and "yes" is read as yes to all of it: the pair, `PRIMARY` (Chinese being the language Taiwan uses), and `in-scope` (the proposer's reading; the owner named no scope or role of their own).
 ACTION: `TW`/`ZH` admitted through `db.py add-lang-jur-pair --role PRIMARY` and set `in-scope` through `set-pair-scope`, with this entry's heading as `--approval-ref`. No claim is made about script or variety; the owner said "Chinese".
 DATE: 2026-12-02 — owner answer, relayed in session and recorded on contact per CLAUDE.md rule 0.
+
+## Owner statements 2026-12-02 and 2026-12-04 — the ramp render pilot (a test case): softer contrast, curation, roles and scales as page organisers, precedent reuse, colour chips, nothing computed before specification
+Given in session https://claude.ai/code/session_01Ub36iNYpMoRFUoabuoVz59 (`transcripts/harness_bbaf83e0/main.jsonl`) and recorded on 2026-12-04, after the pilot, per CLAUDE.md rule 0. The lessons review that prompted the 2026-12-04 answers is `scratchpad/session_2026-12-02-ramp-render-pilot/LESSONS.md`. Quoted verbatim, 2026-12-02:
+"i don't think this webpage passes the computer accessibility stuff, and i definitely don't want it to be some harsh black and white thing"
+"this amount of visual contrast is painful"
+"i REALLY dislike the amount of text clutter"
+"we have to CURATE what we show"
+"If we are prioritizing things like "access needs versus functional codes versus population identity", "universal versus population versus individual", "advocate vs disabled user vs architect/designer vs therapist vs policymaker", shouldn't we be allowing for our pages to be filtered and organized by those accordingly?"
+"remember dimensions.com design precedent, and you need to use far more from previous attempts for this project re page rendering esp re accordions/popups/outlines/colour coding etc"
+"tbf i want it less bone/yellow"
+"What about our previous attempts at rendering pages that should be in the repository?"
+"It should take a pessimistic, adversarial stance with an emphasis on constructive output"
+Quoted verbatim, 2026-12-04: "Treat this ramp specification draft as provisional only, ie it was only a test case to help find more rules." Then, answering the lessons review's questions: "My rulings always override." · "Advocate is a reader role." · "Yes, use colour chips." · "Do not compute until specification stage." · "Manifest? Whatever works best." · "Yes, run this as a normal thing to do when applicable."
+Readings, each marked where it is the recorder's:
+1. A rendered page uses a soft ground and soft ink, not black on white. Every text node meets WCAG 2.2 AA and every non-text mark is at least 3:1; accessibility still wins (2026-10-30 item 6). [ASSUMPTION: the owner's 2026-12-02 words object to maximal contrast, not to AA; the pilot's body text at about 9:1 drew no further complaint, and "My rulings always override" is read as the answer that these statements overrule the colour clauses of R11 and R16.]
+2. Curation: the first screen holds the labelled figures and the reader's two main controls; everything else is disclosed on demand.
+3. A page is organised by the disability lens (identity, ICF, access need), the design scale (universal, population, individual) and the reader role. Advocate is a reader role, so the roles are designer or architect, disabled reader, advocate, therapist and policymaker. [ASSUMPTION: a role sets section order, which sections open, and register, never the values shown (2026-10-30 item 4; RENDER-DECISIONS D8); no change to `weighting_profile`, where advocate is a use of the disabled-person audience, is ruled.]
+4. Earlier renderings are the starting point: `workplan/2026-10-30-ramp-spec-pages/reference-pages/` and `_archived/specs/`. Their organisation is reused; their values are prior-version content (CLAUDE.md section 7).
+5. Colour chips are allowed. [ASSUMPTION: this means the tier and evidence-state chips the question named (`guidebook.css` `.tier`, colours mapped to the current tier-system); decorative pills stay as 2026-10-29 left them.]
+6. A page computes nothing before the specification stage: it shows each determination as specification computed it and lists readings; it computes no minimum, mode, median, maximum or other summary of code figures (OD-63; T-124). [OPEN: whether picking one reading to show in a jurisdiction's table cell counts as computing is not stated; the pilot page still does so and the owner is asked.]
+7. A re-fetched source whose bytes equal a copy already committed is recorded as a manifest line pointing at the earlier copy, not committed a second time. [DELEGATED RESOLUTION under "Whatever works best", not an owner statement; reversible; `retrieval_log.fetch()` is unchanged.]
+8. A session runs `scripts/fix_stop_hook_loop.sh` as a normal step whenever the stop hook is unpatched (`grep -c stophook.ignorePath ~/.claude/stop-hook-git-check.sh` prints 0) and the repository carries per-turn logs. The script's anchors were refreshed on 2026-12-04 to the harness's current hook text.
+9. A design critique is pessimistic and adversarial and pairs every defect with a fix.
+10. The pilot's scratch determinations, figures and page are not findings and are never emitted.
+SUPERSEDES: workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md :: "white ground, black text, two greys, hairline grey rules"
+  BY: references/project-standards.md :: "this amount of visual contrast is painful"
+SUPERSEDES: workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md :: "near-black on white"
+  BY: references/project-standards.md :: "this amount of visual contrast is painful"
+CONDITION: any session designing, critiquing, testing or rebuilding a rendered page, or asking whether the pilot's determinations stand.
+ACTION: (1) Apply readings 1 to 10; the render rules R17 to R32 are in `workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md` section 13. (2) Ask the owner the open question in reading 6. (3) Treat the pilot's scratch determinations as never to be emitted.
+DATE: 2026-12-04 — owner statements of 2026-12-02 and 2026-12-04, relayed in session and recorded after the fact per CLAUDE.md rule 0; reading 7 is a delegated resolution.

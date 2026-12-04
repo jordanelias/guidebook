@@ -38,7 +38,7 @@ import sys, pathlib
 p = pathlib.Path(sys.argv[1]); s = p.read_text()
 
 anchor = """# Check for uncommitted changes (both staged and unstaged)
-if ! git diff --quiet || ! git diff --cached --quiet; then"""
+if ! git diff --no-ext-diff --quiet || { ! git diff --no-ext-diff --cached --quiet && ! branch_moved_under_checkout; }; then"""
 patch = """# Paths this repo has opted out of the dirty check. The case this exists for is
 # an append-only session log that grows on EVERY turn — a transcript, a command
 # log. Such a file makes the tree dirty again the instant the agent writes its
@@ -56,7 +56,7 @@ if [[ ${#ignore_spec[@]} -gt 0 ]]; then
 fi
 
 # Check for uncommitted changes (both staged and unstaged)
-if ! git diff --quiet -- "${ignore_spec[@]}" || ! git diff --cached --quiet -- "${ignore_spec[@]}"; then"""
+if ! git diff --no-ext-diff --quiet -- "${ignore_spec[@]}" || { ! git diff --no-ext-diff --cached --quiet -- "${ignore_spec[@]}" && ! branch_moved_under_checkout; }; then"""
 assert anchor in s, "dirty-check anchor not found — hook has changed; patch by hand"
 s = s.replace(anchor, patch, 1)
 

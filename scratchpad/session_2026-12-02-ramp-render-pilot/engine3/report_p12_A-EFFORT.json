@@ -1,0 +1,132 @@
+[
+ {
+  "value_min": null,
+  "value_max": 7000.0,
+  "value_unit": "mm",
+  "value_note": "the headline is in mm, the canonical unit of its kind, converted from the stated 'm'; 2 conditioned claim(s) are branches, not the headline",
+  "value_notations": [
+   {
+    "notation": "m",
+    "min": null,
+    "max": "7",
+    "min_mark": null,
+    "max_mark": "stated",
+    "stated": true,
+    "exact": true
+   }
+  ],
+  "accessibility_direction": "lower_is_better",
+  "direction_ref_id": null,
+  "parameter_id": 12,
+  "lens": {
+   "identity_code": null,
+   "icf_code": null,
+   "needs_code": "A-EFFORT"
+  },
+  "lens_key": "A-EFFORT",
+  "slug": "accessible-circulation-geometry",
+  "note": "pilot exercise: provisional engine copy, scratch only",
+  "state": "provisional",
+  "design_scale": "universal",
+  "tier_basis": "T4-6-only(regulatory_stratum_only)",
+  "governing_refs": [
+   "REF-00994",
+   "REF-01032"
+  ],
+  "supporting_refs": [],
+  "code_floor_only": 0,
+  "regulatory_stratum_only": 1,
+  "rests_on_proxy_inference": 0,
+  "marker": "\u25d0",
+  "excluded_not_publishable": [
+   497,
+   499,
+   501,
+   506,
+   509,
+   512,
+   515
+  ],
+  "skimmed_findings": [
+   167
+  ],
+  "skimmed_finding_refs": [
+   "REF-01033"
+  ],
+  "n_findings_left_out": 1,
+  "has_unverified_sources": 0,
+  "all_sources_disqualified": 0,
+  "derivation_sha": "f4edfdb3b50cb38caae4a7a69be181c5a43b9370186029dc2a84686c3b9e3bd2",
+  "n_sources": 2,
+  "n_extractions_in_lens": 15,
+  "n_extractions_outside_lens": 33,
+  "unkeyed_models": [
+   "identity_code",
+   "icf_code"
+  ],
+  "non_anchoring_on_tier": [],
+  "needs_population_assessment": [
+   "REF-00994",
+   "REF-01032"
+  ],
+  "tier_inconsistent": [],
+  "falsification": "This is a floor claim: overturned if the cited editions are superseded. It never becomes a best-practice claim by more codes agreeing; only T1/Co-1/T2/Co-2 evidence can do that (\u00a72.7).",
+  "gates": [],
+  "convergence": {
+   "status": "single_axis",
+   "clinical": [],
+   "co1": [],
+   "co2": [],
+   "downw": [],
+   "disc": [
+    "REF-00994",
+    "REF-01032"
+   ],
+   "rationale": "regulatory stratum only (T4-6): convergence-not-evidence (tier-system.md \u00a73). Universal-Mode regulatory determination; richness: >=1 T4 international standard present (\u00a72.3; the clause's 'value directly addressing the parameter' is unverified \u2014 value extraction pending)",
+   "synth": null
+  },
+  "confidence": {
+   "present": [
+    "Tier 4-5 standards (1)",
+    "Tier 6 statutory codes (1)"
+   ],
+   "absent": [
+    "No Tier 1 clinical",
+    "No Co-1",
+    "No Tier 2 synthesis",
+    "No Co-2 CPG",
+    "No Tier 3 clinical"
+   ],
+   "basis": "Regulatory-stratum floor synthesis (>=1 T4 international standard present (\u00a72.3; the clause's 'value directly addressing the parameter' is unverified \u2014 value extraction pending)). NOT an evidence-anchored best practice: no anchoring dimension exists."
+  },
+  "gap_register_id": null,
+  "specification_id": 24,
+  "convergence_id": 24,
+  "source_records": [
+   {
+    "ref_id": "REF-00994",
+    "tier": 4,
+    "evidence_type": "standard_eb",
+    "grain": "code",
+    "grain_why": "G6:standard_eb@T4/5=regulatory (no re-graining claimed: G1)",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   },
+   {
+    "ref_id": "REF-01032",
+    "tier": 6,
+    "evidence_type": "code",
+    "grain": "code",
+    "grain_why": "default map",
+    "scale_directness": "NON-ANCHORING",
+    "population_directness": "NOT_ASSESSED",
+    "conditioning": "NON-ANCHORING",
+    "conditioning_before_tier_gate": "NON-ANCHORING",
+    "tier_consistent": true
+   }
+  ]
+ }
+]

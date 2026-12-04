@@ -56,7 +56,7 @@ nothing, tells you nothing about your diff.
 counts and the UNWRITABLE set, `antagonist` for the adversarial pass on a data diff. Commands in
 `.claude/commands/`: `/orient` to start, `/session-open` to open a batch, `/adversarial` after
 substantive work, `/batch-done` as the only definition of "finished". Before invoking a skill in
-`.claude/skills/`, check that it does not presuppose the deleted item layer (see §7).
+`.claude/skills/`, check that it does not presuppose the deleted item layer (see §7). Load a skill with the Skill tool, which reads it whole; a `sed` of its first lines is not a read.
 
 **A fresh container has no `pydantic`, and without it the whole governance battery fails on
 untouched `main`.** `ensure-deps.sh` exits 0 on failure by design, so check before you believe any
@@ -417,8 +417,7 @@ open. Do not read `slug × population` as any part of the answer: `base_taxonomy
   (batch 21). **Failed for a Canadian standards PDF (CSA B651) blocked by a 403** (batch 22): every
   attempt across multiple snapshots and both URL forms returned a proxy-level connection reset, not
   a Wayback-side 404 — confirmed session-level (a known-good control URL also failed) via
-  `/__agentproxy/status`'s `recentRelayFailures`. Recorded here as a genuine limit of this technique,
-  not a second success story — a prior version of this entry wrongly claimed both cases succeeded.
+  `/__agentproxy/status`'s `recentRelayFailures`. Recorded here as a genuine limit of this technique.
 - **`.ignore` hides frozen records from ripgrep and the Grep tool** — `_archived/`, `audits/`,
   `sessions/`, `references/search-log/`, `references/bpc/`, `versions/`, `workplan/_superseded/`, and the JSONL under
   `transcripts/`. **Owner rulings live overwhelmingly in `sessions/`.** A `glob` that names the directory
@@ -543,3 +542,4 @@ is barely started.** Query the DB for the real state.
 | Entity model, ICF frame | `governance/conceptual-model.md`, `governance/functional-taxonomy.md` |
 | Decision process | `governance/decision-protocol.md` + recent `decisions/DR-*` |
 | Architecture | `architecture/project-architecture-guidebook-v2.3.md` |
+| Rendering a topic page | `.claude/skills/run-pipeline/SKILL.md` §7, then `workplan/2026-10-30-ramp-spec-pages/reference-pages/README.md` |
