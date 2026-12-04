@@ -20,16 +20,13 @@ Two consequences made that worse than cosmetic:
   * A permanently-red `main` is how the F1 class of bug survives: once red is
     normal, a newly-red check carries no information.
 
-The two gates in this job must agree about what a checkable commit is, so they
-share one definition rather than two matching copies — commit_gate.py:
+Two things are exempt:
 
   E3  bot / automation author  -> exempt
   E4  merge commit (>1 parent) -> exempt
 
-(The first pass at this copied check_doctrine_token.py's regex into this file.
-Two gates that must agree, agreeing via two hand-maintained copies, is the same
-defect as the four drifted check lists this repo's registry exists to replace —
-just smaller. Corrected before merge.)
+E3 trusts an authorship string (`git -c user.email=x-bot@y` sets one): authorship trust, not authentication,
+which is acceptable in a single-author repo where the gate exists to catch mistakes rather than adversaries.
 
 Bot commits are exempt rather than fixed because the scheduled workflows compose
 their own subjects ("url-verification: V1 run ... verified +0 (757 total); ...")
@@ -51,8 +48,18 @@ import re
 import subprocess
 import sys
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from commit_gate import is_bot, is_merge  # noqa: E402
+BOT_RE = re.compile(r"dependabot|github-actions|-bot@")
+
+
+def is_bot(author: str) -> bool:
+    """E3 — the commit was authored by automation."""
+    return bool(BOT_RE.search(author or ""))
+
+
+def is_merge(parent_count: int) -> bool:
+    """E4 — a merge commit. Its subject is composed by GitHub, not by the author."""
+    return parent_count > 1
+
 
 PATTERN = re.compile(r"^[a-z][a-z0-9_-]+:\s+.+\s+\[\d{4}-\d{2}-\d{2}\s+\d{2}:\d{2}\]$")
 

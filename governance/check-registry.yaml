@@ -1488,10 +1488,4 @@ checks:
   cost: fast
   no_floor: selftest — subject is its own fixtures (a scratch copy of the database written through the translation
     verbs, a temporary copy of the contract); a floor would count the wrong thing
-quarantine:
-- id: validate_db
-  cmd:
-  - python3
-  - _archived/scripts/validate_db.py
-  status: retired
-  reason: 'RETIRED 2026-08-15 by owner approval; archived to _archived/scripts/validate_db.py. test_db_integrity.py supersedes it. Its unresolved finding (31 connections with zero targets) survives in DR-2026-08-14-tier-1-retirement-batch.md.'
+quarantine: []
