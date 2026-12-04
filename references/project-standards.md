@@ -9102,3 +9102,9 @@ ACTION: (a) `lang_jur_map` pairs ISO/EN, ISO/FR, UN/EN, UN/AR, UN/ES, UN/FR, UN/
 DATE: 2026-12-02 — owner answer, relayed in session and recorded on contact per CLAUDE.md rule 0.
 
 CORRECTION 2026-12-02 to "Owner statements 2026-12-02 — base jurisdictions carry the country name; the in-scope set is confirmed, and ISO, UN and EU are in it" (independent review): its `SUPERSEDES:` line is prose, not the audited `SUPERSEDES:`/`BY:` grammar (a ledger-internal target cannot carry it), so `supersession_backpointer_audit.py` does not examine it; the marker sits at OD-04's text instead. Its ACTION's "36 held codes" was 37 once TW was admitted the same day; derive with `SELECT COUNT(*) FROM base_jurisdictions`.
+
+## Owner answers 2026-12-02 — UN stays in scope, ISO is English and French only, Arabic and Russian are ignored
+"UN is IN scope. ISO has a language pair with English and French. Ignore Arabic and Russian."
+Answers the review's questions on whether ISO needs a Russian pair and whether the UN's Arabic and Russian pairs, which have no aliases and so cannot reach `complete`, were meant to owe coverage.
+ACTION: no `ISO`/`RU` pair is admitted; `ISO` keeps its EN and FR pairs. `UN` stays in scope for EN, ES, FR and ZH. "Ignore Arabic and Russian" is read as scope, not deletion (the proposer's reading): `UN`/`AR` and `UN`/`RU` set `scoped-out` through `db.py set-pair-scope`, their rows kept as the other scoped-out pairs are. If the owner meant the rows removed, that is a further ruling.
+DATE: 2026-12-02 — owner answers, relayed in session and recorded on contact per CLAUDE.md rule 0.
