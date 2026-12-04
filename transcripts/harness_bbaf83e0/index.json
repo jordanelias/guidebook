@@ -1,0 +1,93 @@
+[
+  {
+    "started": "2026-12-02T15:41:24",
+    "role": "other",
+    "bytes": 1259085,
+    "agent_id_prefix": "a4cb3ccd",
+    "file": "2026-12-02T15-41-24_other_a4cb3ccd.jsonl"
+  },
+  {
+    "started": "2026-12-02T15:41:24",
+    "role": "other",
+    "bytes": 948421,
+    "agent_id_prefix": "a77c7cf4",
+    "file": "2026-12-02T15-41-24_other_a77c7cf4.jsonl"
+  },
+  {
+    "started": "2026-12-02T16:04:15",
+    "role": "other",
+    "bytes": 2830216,
+    "agent_id_prefix": "a01f5761",
+    "file": "2026-12-02T16-04-15_other_a01f5761.jsonl"
+  },
+  {
+    "started": "2026-12-02T16:04:15",
+    "role": "other",
+    "bytes": 827397,
+    "agent_id_prefix": "a39f971a",
+    "file": "2026-12-02T16-04-15_other_a39f971a.jsonl"
+  },
+  {
+    "started": "2026-12-02T16:04:15",
+    "role": "other",
+    "bytes": 2024095,
+    "agent_id_prefix": "abb418a9",
+    "file": "2026-12-02T16-04-15_other_abb418a9.jsonl"
+  },
+  {
+    "started": "2026-12-02T16:04:15",
+    "role": "other",
+    "bytes": 2146300,
+    "agent_id_prefix": "aecb2393",
+    "file": "2026-12-02T16-04-15_other_aecb2393.jsonl"
+  },
+  {
+    "started": "2026-12-02T16:33:05",
+    "role": "other",
+    "bytes": 1266688,
+    "agent_id_prefix": "a162a351",
+    "file": "2026-12-02T16-33-05_other_a162a351.jsonl"
+  },
+  {
+    "started": "2026-12-02T16:33:05",
+    "role": "other",
+    "bytes": 853518,
+    "agent_id_prefix": "ae68dfa7",
+    "file": "2026-12-02T16-33-05_other_ae68dfa7.jsonl"
+  },
+  {
+    "started": "2026-12-02T16:43:49",
+    "role": "adversarial",
+    "bytes": 669683,
+    "agent_id_prefix": "a794b396",
+    "file": "2026-12-02T16-43-49_adversarial_a794b396.jsonl"
+  },
+  {
+    "started": "2026-12-02T16:52:37",
+    "role": "adversarial",
+    "bytes": 522211,
+    "agent_id_prefix": "afa6b7b5",
+    "file": "2026-12-02T16-52-37_adversarial_afa6b7b5.jsonl"
+  },
+  {
+    "started": "2026-12-02T19:54:52",
+    "role": "other",
+    "bytes": 2158607,
+    "agent_id_prefix": "ae88d29b",
+    "file": "2026-12-02T19-54-52_other_ae88d29b.jsonl"
+  },
+  {
+    "started": "2026-12-02T20:47:51",
+    "role": "adversarial",
+    "bytes": 3722516,
+    "agent_id_prefix": "a616d15c",
+    "file": "2026-12-02T20-47-51_adversarial_a616d15c.jsonl"
+  },
+  {
+    "started": "2026-12-04T16:12:28",
+    "role": "other",
+    "bytes": 1592304,
+    "agent_id_prefix": "a81bef7c",
+    "file": "2026-12-04T16-12-28_other_a81bef7c.jsonl"
+  }
+]

@@ -5946,6 +5946,7 @@ Given by the owner in answer to prompts put to them in the session that audited 
 **OD-04.** The owner selected: "P1+P2+P3 as recorded; UN out; sub-national counts toward its country".
 OD-04: scope = P1+P2+P3 as recorded; UN: out; sub-national: counts toward its country
 OD-04 STATUS: ANSWERED BY THE OWNER
+AMENDED 2026-12-02 as to `UN` only: UN is in scope. See "Owner statements 2026-12-02 — base jurisdictions carry the country name; the in-scope set is confirmed, and ISO, UN and EU are in it".
 *What it settles.* The set recorded in the ledger on 2026-10-30 and 2026-11-06 (US UK AU CA DE NO SE ISO EU · FR CH NL DK FI BE IE ES IT PT · JP SG NZ KR CN) is the scope for base, research and page; `UN` is outside it (cited, owing no coverage); a sub-national instrument counts toward its country and owes no coverage alone. This replaces buckets 1 and 2 of 2026-09-28 as the first floor of research (it adds BE, CH, CN, DK and IT, and drops UN). [The set itself had been recorded as the assistant's assumption; selecting this option confirms it.]
 
 **OD-23.** The owner said: "Clause inventory backed by retained text; clause NOT shown. However, we can still read a source more than once--we just want to minimize duplicate reads for efficiency and managing effort. We can flag a source to be read again for later parameters."
@@ -9424,3 +9425,77 @@ ACTION: (1) The owner has no fixed meaning for "ledger" in the message of 2026-1
 OD-134 STATUS: RESOLVED UNDER DELEGATION
 OD-134 CHECK: confirmed with corrections applied (the check of 2026-12-02 confirmed OD-134's mechanics and referred it back for one reason, the owner's meaning; the owner's answer removes that reason. Owed to the batch: a gap that `log_search` refuses the target-tier fields with any origin other than `planned`, so an owner-supplied query cannot count toward R1 coverage.)
 DATE: 2026-12-02 — owner answer, relayed in session and recorded on contact per CLAUDE.md rule 0; the resolution is delegated, not the owner's decision.
+## Owner statements 2026-12-02 — base jurisdictions carry the country name; the in-scope set is confirmed, and ISO, UN and EU are in it
+"wtf base jurisdictions needs to have actual country name"
+"in-scope is correct, and we include ISO UN and EU"
+Said of the list of 23 in-scope jurisdictions on `lang_jur_map.scope_status` (AU BE CA CH CN DE DK ES EU FI FR IE IT JP KR NL NO NZ PT SE SG UK US) set by `data_20261202203622_2026-12-02-governance-audit.sql`, and of `base_jurisdictions`, which holds codes only.
+SUPERSEDES: OD-04's "UN: out" ("Owner answers 2026-11-12", OD-04), as to `UN` only. `ISO` and `EU` were already in the P1 set OD-04 recorded; the 2026-12-02 statement confirms them.
+ACTION (pending, not yet done): (1) a name column on `base_jurisdictions`, written by `db.py add-jurisdiction` and filled for the 36 held codes; (2) `lang_jur_map` rows for `ISO` and `UN`, which hold none today, so neither owes any coverage — the languages and roles are the owner's to name; (3) the 17 codes `lang_jur_map` holds that `base_jurisdictions` lacks (AR AT CL CO CR CY EC ET GH GT MA MX PE PH TH TZ UY, all scoped-out) are not in the table.
+DATE: 2026-12-02 — owner statements, relayed in session and recorded on contact per CLAUDE.md rule 0.
+
+## Owner statement 2026-12-02 — Taiwan (TW) is added to the base jurisdictions
+"add Taiwan"
+Said in the session that was fixing `base_jurisdictions`; read as admitting `TW`, Taiwan (ISO 3166-1 alpha-2 `TW`), as a `country` code. Whether `TW` is in research scope was not said; no `lang_jur_map` pair is written by this entry.
+ACTION: `TW` admitted through `db.py add-jurisdiction --code TW --kind country` with this entry's heading as `--approval-ref`, in a data migration. Scope is a separate owner answer.
+DATE: 2026-12-02 — owner statement, relayed in session and recorded on contact per CLAUDE.md rule 0.
+
+## Owner answers 2026-12-02 — ISO and UN language pairs are admitted and in scope; the jurisdiction name column goes ahead
+"yes and yes re ISO and UN"
+Asked (a) whether the languages and roles proposed for `ISO` and `UN` were right — `ISO`: EN primary, FR secondary; `UN`: EN primary, with AR, ES, FR, RU and ZH secondary — and (b) whether to start the name-column migration on `base_jurisdictions`. The owner said yes to both.
+ACTION: (a) `lang_jur_map` pairs ISO/EN, ISO/FR, UN/EN, UN/AR, UN/ES, UN/FR, UN/RU and UN/ZH admitted through `db.py add-lang-jur-pair` and set `in-scope` through `set-pair-scope`, with this entry's heading as `--approval-ref`. `RU` is a language `lang_jur_map` has not held before. The roles for ISO and UN were the proposer's; ISO's and the UN's official languages were not fetched from either body, so the notes on those rows say so. (b) A `name_en` column on `base_jurisdictions`, `add-jurisdiction` requiring it, and the held codes named — tooling in its own migration and commit, the names in a data migration after it (rule 10).
+DATE: 2026-12-02 — owner answer, relayed in session and recorded on contact per CLAUDE.md rule 0.
+
+CORRECTION 2026-12-02 to "Owner statements 2026-12-02 — base jurisdictions carry the country name; the in-scope set is confirmed, and ISO, UN and EU are in it" (independent review): its `SUPERSEDES:` line is prose, not the audited `SUPERSEDES:`/`BY:` grammar (a ledger-internal target cannot carry it), so `supersession_backpointer_audit.py` does not examine it; the marker sits at OD-04's text instead. Its ACTION's "36 held codes" was 37 once TW was admitted the same day; derive with `SELECT COUNT(*) FROM base_jurisdictions`.
+
+## Owner answers 2026-12-02 — UN stays in scope, ISO is English and French only, Arabic and Russian are ignored
+"UN is IN scope. ISO has a language pair with English and French. Ignore Arabic and Russian."
+Answers the review's questions on whether ISO needs a Russian pair and whether the UN's Arabic and Russian pairs, which have no aliases and so cannot reach `complete`, were meant to owe coverage.
+ACTION: no `ISO`/`RU` pair is admitted; `ISO` keeps its EN and FR pairs. `UN` stays in scope for EN, ES, FR and ZH. "Ignore Arabic and Russian" is read as scope, not deletion (the proposer's reading): `UN`/`AR` and `UN`/`RU` set `scoped-out` through `db.py set-pair-scope`, their rows kept as the other scoped-out pairs are. If the owner meant the rows removed, that is a further ruling.
+DATE: 2026-12-02 — owner answers, relayed in session and recorded on contact per CLAUDE.md rule 0.
+
+## Owner statement 2026-12-02 — Taiwan is Chinese
+"Taiwan is Chinese."
+Said after `TW` was admitted to `base_jurisdictions` as a `country` ("Owner statement 2026-12-02 — Taiwan (TW) is added to the base jurisdictions"). Read as: Taiwan is not a separate country row; it counts toward `CN`, as a sub-national code does (OD-04: "sub-national counts toward its country").
+SUPERSEDES: the kind of the `TW` row (`country`) in "Owner statement 2026-12-02 — Taiwan (TW) is added to the base jurisdictions"; the owner's instruction to add Taiwan stands.
+ACTION (pending, not yet done): re-record Taiwan as a sub-national code with `CN` as parent. The code, and the way to retire the `country` row (no verb deletes a `base_jurisdictions` row), are open; the one `term_aliases` row that carries `TW` is read after that.
+DATE: 2026-12-02 — owner statement, relayed in session and recorded on contact per CLAUDE.md rule 0.
+
+CORRECTION 2026-12-02 to "Owner statement 2026-12-02 — Taiwan is Chinese": the owner said at once that the statement was misread. *"tw does NOT sit under china. it just uses Chinese for language."* Taiwan is not a sub-national code of `CN`; the `TW` row stays a `country`, as admitted by "Owner statement 2026-12-02 — Taiwan (TW) is added to the base jurisdictions". The entry's SUPERSEDES line and its pending ACTION are void: nothing was written under them. "Chinese" is the language, `ZH`. Whether `TW` holds a `lang_jur_map` pair (`ZH`) and whether it is in scope were not said and are open.
+DATE: 2026-12-02 — owner correction, relayed in session and recorded on contact per CLAUDE.md rule 0.
+
+## Owner answer 2026-12-02 — Taiwan (TW) gets a Chinese language pair
+"Yes, Taiwan gets a Chinese language pair."
+Answers the question whether `TW` should hold a `ZH` pair in `lang_jur_map`, and if so its scope and role, asked after the correction that Taiwan does not sit under China and "just uses Chinese for language". The question was put as one, and "yes" is read as yes to all of it: the pair, `PRIMARY` (Chinese being the language Taiwan uses), and `in-scope` (the proposer's reading; the owner named no scope or role of their own).
+ACTION: `TW`/`ZH` admitted through `db.py add-lang-jur-pair --role PRIMARY` and set `in-scope` through `set-pair-scope`, with this entry's heading as `--approval-ref`. No claim is made about script or variety; the owner said "Chinese".
+DATE: 2026-12-02 — owner answer, relayed in session and recorded on contact per CLAUDE.md rule 0.
+
+## Owner statements 2026-12-02 and 2026-12-04 — the ramp render pilot (a test case): softer contrast, curation, roles and scales as page organisers, precedent reuse, colour chips, nothing computed before specification
+Given in session https://claude.ai/code/session_01Ub36iNYpMoRFUoabuoVz59 (`transcripts/harness_bbaf83e0/main.jsonl`) and recorded on 2026-12-04, after the pilot, per CLAUDE.md rule 0. The lessons review that prompted the 2026-12-04 answers is `scratchpad/session_2026-12-02-ramp-render-pilot/LESSONS.md`. Quoted verbatim, 2026-12-02:
+"i don't think this webpage passes the computer accessibility stuff, and i definitely don't want it to be some harsh black and white thing"
+"this amount of visual contrast is painful"
+"i REALLY dislike the amount of text clutter"
+"we have to CURATE what we show"
+"If we are prioritizing things like "access needs versus functional codes versus population identity", "universal versus population versus individual", "advocate vs disabled user vs architect/designer vs therapist vs policymaker", shouldn't we be allowing for our pages to be filtered and organized by those accordingly?"
+"remember dimensions.com design precedent, and you need to use far more from previous attempts for this project re page rendering esp re accordions/popups/outlines/colour coding etc"
+"tbf i want it less bone/yellow"
+"What about our previous attempts at rendering pages that should be in the repository?"
+"It should take a pessimistic, adversarial stance with an emphasis on constructive output"
+Quoted verbatim, 2026-12-04: "Treat this ramp specification draft as provisional only, ie it was only a test case to help find more rules." Then, answering the lessons review's questions: "My rulings always override." · "Advocate is a reader role." · "Yes, use colour chips." · "Do not compute until specification stage." · "Manifest? Whatever works best." · "Yes, run this as a normal thing to do when applicable."
+Readings, each marked where it is the recorder's:
+1. A rendered page uses a soft ground and soft ink, not black on white. Every text node meets WCAG 2.2 AA and every non-text mark is at least 3:1; accessibility still wins (2026-10-30 item 6). [ASSUMPTION: the owner's 2026-12-02 words object to maximal contrast, not to AA; the pilot's body text at about 9:1 drew no further complaint, and "My rulings always override" is read as the answer that these statements overrule the colour clauses of R11 and R16.]
+2. Curation: the first screen holds the labelled figures and the reader's two main controls; everything else is disclosed on demand.
+3. A page is organised by the disability lens (identity, ICF, access need), the design scale (universal, population, individual) and the reader role. Advocate is a reader role, so the roles are designer or architect, disabled reader, advocate, therapist and policymaker. [ASSUMPTION: a role sets section order, which sections open, and register, never the values shown (2026-10-30 item 4; RENDER-DECISIONS D8); no change to `weighting_profile`, where advocate is a use of the disabled-person audience, is ruled.]
+4. Earlier renderings are the starting point: `workplan/2026-10-30-ramp-spec-pages/reference-pages/` and `_archived/specs/`. Their organisation is reused; their values are prior-version content (CLAUDE.md section 7).
+5. Colour chips are allowed. [ASSUMPTION: this means the tier and evidence-state chips the question named (`guidebook.css` `.tier`, colours mapped to the current tier-system); decorative pills stay as 2026-10-29 left them.]
+6. A page computes nothing before the specification stage: it shows each determination as specification computed it and lists readings; it computes no minimum, mode, median, maximum or other summary of code figures (OD-63; T-124). [OPEN: whether picking one reading to show in a jurisdiction's table cell counts as computing is not stated; the pilot page still does so and the owner is asked.]
+7. A re-fetched source whose bytes equal a copy already committed is recorded as a manifest line pointing at the earlier copy, not committed a second time. [DELEGATED RESOLUTION under "Whatever works best", not an owner statement; reversible; `retrieval_log.fetch()` is unchanged.]
+8. A session runs `scripts/fix_stop_hook_loop.sh` as a normal step whenever the stop hook is unpatched (`grep -c stophook.ignorePath ~/.claude/stop-hook-git-check.sh` prints 0) and the repository carries per-turn logs. The script's anchors were refreshed on 2026-12-04 to the harness's current hook text.
+9. A design critique is pessimistic and adversarial and pairs every defect with a fix.
+10. The pilot's scratch determinations, figures and page are not findings and are never emitted.
+SUPERSEDES: workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md :: "white ground, black text, two greys, hairline grey rules"
+  BY: references/project-standards.md :: "this amount of visual contrast is painful"
+SUPERSEDES: workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md :: "near-black on white"
+  BY: references/project-standards.md :: "this amount of visual contrast is painful"
+CONDITION: any session designing, critiquing, testing or rebuilding a rendered page, or asking whether the pilot's determinations stand.
+ACTION: (1) Apply readings 1 to 10; the render rules R17 to R32 are in `workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md` section 13. (2) Ask the owner the open question in reading 6. (3) Treat the pilot's scratch determinations as never to be emitted.
+DATE: 2026-12-04 — owner statements of 2026-12-02 and 2026-12-04, relayed in session and recorded after the fact per CLAUDE.md rule 0; reading 7 is a delegated resolution.

@@ -1,0 +1,44 @@
+[
+  {
+    "started": "2026-12-02T20:08:35",
+    "role": "other",
+    "bytes": 1462210,
+    "agent_id_prefix": "a0263a93",
+    "file": "2026-12-02T20-08-35_other_a0263a93.jsonl"
+  },
+  {
+    "started": "2026-12-02T20:08:35",
+    "role": "other",
+    "bytes": 1557775,
+    "agent_id_prefix": "a2512ef8",
+    "file": "2026-12-02T20-08-35_other_a2512ef8.jsonl"
+  },
+  {
+    "started": "2026-12-02T20:08:35",
+    "role": "other",
+    "bytes": 1438133,
+    "agent_id_prefix": "a5e4387a",
+    "file": "2026-12-02T20-08-35_other_a5e4387a.jsonl"
+  },
+  {
+    "started": "2026-12-02T20:08:35",
+    "role": "other",
+    "bytes": 1471287,
+    "agent_id_prefix": "aa37d2d5",
+    "file": "2026-12-02T20-08-35_other_aa37d2d5.jsonl"
+  },
+  {
+    "started": "2026-12-02T20:08:35",
+    "role": "other",
+    "bytes": 1183956,
+    "agent_id_prefix": "ab757aa1",
+    "file": "2026-12-02T20-08-35_other_ab757aa1.jsonl"
+  },
+  {
+    "started": "2026-12-02T20:19:55",
+    "role": "other",
+    "bytes": 1492143,
+    "agent_id_prefix": "a55da06c",
+    "file": "2026-12-02T20-19-55_other_a55da06c.jsonl"
+  }
+]

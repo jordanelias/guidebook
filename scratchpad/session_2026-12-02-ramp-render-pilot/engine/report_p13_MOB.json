@@ -1,0 +1,53 @@
+[
+ {
+  "value_min": null,
+  "value_max": null,
+  "value_unit": null,
+  "value_note": null,
+  "value_notations": null,
+  "accessibility_direction": "lower_is_better",
+  "direction_ref_id": "REF-00992",
+  "parameter_id": 13,
+  "lens": {
+   "identity_code": "MOB",
+   "icf_code": null,
+   "needs_code": null
+  },
+  "lens_key": "MOB",
+  "slug": "accessible-circulation-geometry",
+  "note": "pilot render: engine run on scratch copy, not committed",
+  "state": "pending",
+  "design_scale": "population",
+  "tier_basis": null,
+  "governing_refs": [],
+  "supporting_refs": [],
+  "code_floor_only": 0,
+  "regulatory_stratum_only": 0,
+  "rests_on_proxy_inference": 0,
+  "marker": null,
+  "excluded_not_publishable": [
+   228
+  ],
+  "skimmed_findings": [],
+  "skimmed_finding_refs": [],
+  "n_findings_left_out": 0,
+  "has_unverified_sources": 0,
+  "all_sources_disqualified": 0,
+  "derivation_sha": "3b5ce8c146a7d56934c50c925d6422493dee3c6ddae29f16caccd9617b55900d",
+  "n_sources": 0,
+  "n_extractions_in_lens": 1,
+  "n_extractions_outside_lens": 0,
+  "unkeyed_models": [],
+  "non_anchoring_on_tier": [],
+  "needs_population_assessment": [],
+  "tier_inconsistent": [],
+  "falsification": null,
+  "gates": [],
+  "convergence": null,
+  "confidence": null,
+  "gap_register_id": "GAP-385",
+  "specification_id": 10,
+  "convergence_id": null,
+  "source_records": []
+ }
+]

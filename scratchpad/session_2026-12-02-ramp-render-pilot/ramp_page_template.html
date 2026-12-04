@@ -1,0 +1,409 @@
+<title>Ramp Specification Draft</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout concept: Swiss-style flush-left page on a 12-column grid, section titles in a left rail (precedent R10-R13).
+   Tokens: white ground, black text, two greys, hairline rules; one accent (blue) for state only. One sans family, four sizes, two weights. */
+:root{--b1:#35569a;--b2:#5b86cc;--b3:#a9c1e8;--b4:#dbe5f5;--co1:#6b4a8b;--bg:#eef2f6;--surf:#f8fafc;--fg:#33414f;--g1:#56626f;--g2:#6b7784;--rule:#d3dbe4;--edge:#7d8da0;--head:#3f5f86;--acc:#0b57d0;--s-title:56px;--s-h:24px;--s-b:16px;--s-s:13px;--tint:#e3eaf2;--t-co1:#6b4a8b;--t1:#2b4a7a;--t2:#2c5a5a;--t3:#3a6a48;--t4:#4f4f8f;--t5:#5a6672;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--b1:#6f93d6;--b2:#4d74b8;--b3:#34527f;--b4:#2a3d5a;--co1:#c3a6e0;--bg:#1c2430;--surf:#243040;--fg:#d3dbe5;--g1:#a2afbf;--g2:#8794a4;--rule:#364454;--edge:#6f8196;--head:#8aa8d0;--acc:#8ab4f8;--tint:#26354a;--t-co1:#c3a6e0;--t1:#9db9ea;--t2:#7fc0c0;--t3:#8fcf9f;--t4:#aaaae6;--t5:#aab4c0;color-scheme:dark}}
+:root[data-theme="dark"]{--b1:#6f93d6;--b2:#4d74b8;--b3:#34527f;--b4:#2a3d5a;--co1:#c3a6e0;--bg:#1c2430;--surf:#243040;--fg:#d3dbe5;--g1:#a2afbf;--g2:#8794a4;--rule:#364454;--edge:#6f8196;--head:#8aa8d0;--acc:#8ab4f8;--tint:#26354a;--t-co1:#c3a6e0;--t1:#9db9ea;--t2:#7fc0c0;--t3:#8fcf9f;--t4:#aaaae6;--t5:#aab4c0;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:6.5rem}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 var(--s-b)/1.5 Helvetica,Arial,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg)}
+a{color:var(--fg)}table{background:transparent}button,select{font:inherit;color:inherit}code{font:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--bg);padding:8px;z-index:40}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--rule);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.bar nav{display:flex;gap:0 1.25rem;overflow-x:auto;white-space:nowrap}
+.bar nav a{font-size:var(--s-b);min-height:44px;display:inline-flex;align-items:center;flex:none}
+.bar nav a[aria-current=location]{font-weight:700;border-bottom:3px solid var(--acc)}
+main{max-width:78rem;margin:0 auto;padding-block:0 4rem;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1{font-size:var(--s-title);line-height:1.05;font-weight:700;margin:1.25rem 0 .4rem}h2{font-size:var(--s-h);font-weight:700;margin:0;line-height:1.2}.up{font-size:var(--s-s);color:var(--g1);font-weight:400;display:block}h3{font-size:var(--s-b);font-weight:700;margin:1.25rem 0 .25rem}
+.sm,caption,.tag{font-size:var(--s-s);color:var(--g1)}.tag{font-weight:700}
+.banner{border:1px solid var(--rule);border-left:4px solid var(--head);background:var(--tint);border-radius:4px;padding:.5rem .75rem;margin:.75rem 0;font-size:var(--s-s)}
+.hero{border-top:3px solid var(--head);margin-top:1rem;padding-top:.75rem;display:grid;grid-template-columns:minmax(0,5fr) repeat(3,minmax(0,4fr));gap:1rem 1.5rem}
+.hero figure{margin:0}.hero svg{width:100%;height:auto;display:block}.hero figcaption{font-size:var(--s-s);color:var(--g1)}
+.card h2{font-size:var(--s-b);color:var(--g1);font-weight:400}.big{font-size:var(--s-h);font-weight:700;line-height:1.2;margin:.1rem 0}.mk{font-weight:700;font-variant-emoji:text}
+.card p{margin:.2rem 0}.ud{text-decoration:underline}
+.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.25rem 1rem;margin:.5rem 0;font-size:var(--s-s)}.four b{display:block;font-size:var(--s-b)}
+.pills{display:flex;flex-wrap:wrap;gap:.25rem;margin:.5rem 0}.pills[hidden]{display:none}
+.seg{min-height:44px;padding:.25rem .75rem;border:1px solid var(--edge);background:var(--surf);border-radius:6px;cursor:pointer;text-align:left}.seg[aria-pressed=true]{background:var(--head);color:var(--surf);font-weight:700}
+details.sec{border-top:3px solid var(--head);margin:1.25rem 0 0}details.sec>summary{min-height:56px;list-style:none;gap:.75rem}details.sec>summary::-webkit-details-marker{display:none}
+details.sec>summary::before{content:"+";font-size:var(--s-h);font-weight:400;min-width:1.1em}details.sec[open]>summary::before{content:"\2212"}tr.mine th,tr.mine td{background:var(--tint)}
+details.sec>.c{padding:.25rem 0 1rem;min-width:0}details.sec summary .sm{font-weight:400}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:top;padding:.4rem;border-top:1px solid var(--rule);overflow-wrap:break-word}
+thead th{vertical-align:bottom;border-top:0;border-bottom:2px solid var(--head);font-size:var(--s-s);color:var(--g1);font-weight:700}th[scope=row]{font-weight:700}
+tr.under td{border-top:0;padding-top:0;font-size:var(--s-s);color:var(--g1);font-style:italic}
+.rule{margin:.1rem 0;line-height:1.3}.rule .fg{border:0;background:none;padding:.1rem 0;min-height:32px;cursor:pointer;font-weight:700;text-decoration:underline;text-align:left}.rule small{color:var(--g1);font-size:var(--s-s)}
+.sortb{border:0;background:none;padding:0;min-height:44px;font:inherit;font-weight:700;cursor:pointer;text-align:left}
+.lnk{border:0;background:none;padding:0;text-decoration:underline;cursor:pointer;min-height:24px;text-align:left;display:inline}
+details{margin:.4rem 0;border-top:1px solid var(--rule)}summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700}
+.row{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:0 1rem;border-top:1px solid var(--rule);padding:.5rem 0}.who{font-size:var(--s-s);color:var(--g1)}
+ol.ev,ul{padding-left:1.25rem}ol.ev li{margin:0 0 .9rem}li,p{overflow-wrap:anywhere}.orig,.en{margin:.3rem 0}
+dialog{border:1px solid var(--edge);border-radius:8px;padding:0;width:min(44rem,calc(100vw - 24px));max-height:calc(100vh - 24px);background:var(--surf);color:var(--fg);border-radius:8px}
+dialog::backdrop{background:rgba(0,0,0,.55)}
+.dh{display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;padding:.75rem 1rem;border-bottom:1px solid var(--rule);position:sticky;top:0;background:var(--surf)}
+.dh h2{font-size:var(--s-h)}.db{padding:.5rem 1rem 1rem;overflow:auto;max-height:calc(100vh - 110px)}
+.x{min-width:44px;min-height:44px;border:1px solid var(--edge);background:var(--surf);border-radius:6px;cursor:pointer;font-weight:700}.vh{position:absolute;left:-9999px}
+.tier{display:inline-block;font-size:var(--s-s);font-weight:700;letter-spacing:.03em;padding:0 .4rem;border:1px solid currentColor;border-radius:3px;background:color-mix(in srgb,currentColor 8%,var(--surf));white-space:nowrap;line-height:1.5}
+.tier-co1{color:var(--t-co1)}.tier-1{color:var(--t1)}.tier-2{color:var(--t2)}.tier-3{color:var(--t3)}.tier-4{color:var(--t4)}.tier-5,.tier-6{color:var(--t5)}
+.draw{margin:0;background:var(--surf);border:1px solid var(--rule);border-radius:8px;padding:.5rem 1rem;color:var(--fg);grid-area:d;align-self:stretch;display:flex;flex-direction:column;justify-content:center}.tile p{margin:.25rem 0}.tile .big,.tile .num{margin:.1rem 0}.draw svg{width:100%;max-height:180px;display:block}.draw text{paint-order:stroke;stroke:var(--surf);stroke-width:4px;stroke-linejoin:round}:lang(ja),:lang(ko),:lang(zh){font-style:normal}.draw figcaption{font-size:var(--s-s);color:var(--g1)}
+.ann{display:inline-block;min-width:1.5em;height:1.5em;border:2px solid var(--edge);border-radius:50%;text-align:center;font-weight:700;font-size:var(--s-s);line-height:1.3em;margin-right:.35rem}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;grid-area:t}.tile{background:var(--surf);border:1px solid var(--rule);border-radius:8px;padding:.75rem}
+.tile h2.lab{font-weight:400}.tile .lab{font-size:var(--s-s);color:var(--g1);margin:.1rem 0}
+.ctlrow{display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center;margin:.75rem 0 0;font-size:var(--s-s)}.ctlrow label{display:flex;flex-direction:column;gap:.15rem;color:var(--g1)}details.more>summary{min-height:44px;font-weight:400;font-size:var(--s-s);color:var(--g1);gap:.4rem;flex-wrap:wrap}details.more{border-top:0;margin:.25rem 0 0}details.more>summary::before{content:"+ ";margin-right:.35rem}details.more[open]>summary::before{content:"\2212 "}.ctlrow select{min-height:44px;border:1px solid var(--edge);background:var(--surf);border-radius:6px;padding:0 .5rem;color:var(--fg);max-width:100%}#secs{display:flex;flex-direction:column}.rolebox{background:var(--tint);border-radius:4px;border-left:4px solid var(--b2);padding:.25rem .75rem;margin:1rem 0}.rolebox p{margin:.25rem 0}
+.ov{border-top:3px solid var(--head);margin-top:1rem;padding-top:.75rem;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-areas:"d t" "c c";gap:.75rem 1.5rem;align-items:start}.mineline{grid-area:c;margin:0}@media (max-width:1180px){.ov{grid-template-columns:1fr;grid-template-areas:"t" "c" "d"}}
+.figs3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem 2rem}
+.f .lab{font-size:var(--s-s);color:var(--g1);margin:.15rem 0}.num{font-size:44px;line-height:1;font-weight:700;margin:.1rem 0}.f .sub{font-size:var(--s-b);margin:.15rem 0}
+.chip{display:inline-block;border:1px solid var(--edge);border-radius:4px;background:var(--surf);padding:.1rem .5rem;font-size:var(--s-s);margin:.2rem 0}.chip .mk{font-size:var(--s-b)}
+.f2row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem 2rem;margin-top:1rem;border-top:1px solid var(--rule);padding-top:.75rem}.num2{font-size:var(--s-h);font-weight:700;margin:.1rem 0}
+.btn{min-height:44px;padding:.25rem .75rem;border:1px solid var(--edge);background:var(--surf);border-radius:6px;cursor:pointer;margin:.25rem .5rem .25rem 0}
+.inplain{font-size:var(--s-b);margin:1rem 0 .25rem;max-width:52rem}
+td .sm{display:block}td.num3,th.num3{white-space:nowrap}tr.best th,tr.best td{border-top:2px solid var(--head);font-weight:700}
+@media (max-width:1000px){.hero{grid-template-columns:repeat(3,minmax(0,1fr))}.hero figure{grid-column:1/-1}}
+@media (max-width:760px){:root{--s-title:36px}
+ .tiles{grid-template-columns:1fr}.ctlrow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.bar nav{padding-right:28px;-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 32px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 32px),transparent)}.ctlrow label:nth-child(n+3){grid-column:1/-1}.ctlrow select{width:100%}
+ .figs3{grid-template-columns:1fr}.f2row{grid-template-columns:1fr}.num{font-size:36px}.frow{grid-template-columns:1fr}
+ .hero{grid-template-columns:1fr}.row{grid-template-columns:1fr}
+ table.m td[data-label]::before{content:attr(data-label);display:block;font-size:var(--s-s);color:var(--g1);font-weight:700}table.m thead{position:absolute;left:-9999px}table.m tr{display:block}table.m th,table.m td{display:block;border:0;padding:.15rem 0}table.m th[scope=row]{border-top:1px solid var(--edge);padding-top:.5rem}
+ .four{grid-template-columns:1fr 1fr}}
+@media (forced-colors:active){.tier,.chip{border-color:CanvasText}details.sec{border-top-color:CanvasText}.bar nav a[aria-current=location]{border-bottom-color:Highlight}}
+@media print{.bar,.skip{display:none}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+<a class="skip" href="#hero">Skip to the figures</a>
+<header class="bar">
+<nav aria-label="Sections"></nav>
+</header>
+<main id="top">
+<p class="banner" role="note"><strong>Draft, provisional.</strong> Not legal or professional advice; your jurisdiction's code governs. <a href="#notice">Notice</a> <span class="sm" id="built"></span></p>
+<h1 id="ttl">Ramp</h1>
+<div class="ctlrow" id="lensblock"></div>
+<details class="more" id="filt"><summary>Filters and units <span class="sm" id="fsum"></span></summary><div class="ctlrow in" id="filtrow"><label>Length <select id="selLen"><option value="as">As stated</option><option value="mm">mm</option><option value="cm">cm</option><option value="m">m</option><option value="in">in</option><option value="ft">ft-in</option></select></label><label>Slope <select id="selSlope"><option value="as">As stated</option><option value="pct">%</option><option value="ratio">1:n</option><option value="deg">degrees</option></select></label><label>Words<select id="selWords"><option value="tech">Technical</option><option value="plain">Plain</option></select></label></div></details><p class="sm" id="applied"></p>
+<div id="hero" role="region" aria-label="What the determinations say"></div>
+<div id="rolebox"></div>
+<div id="secs">
+<details class="sec" id="s1"><summary><h2 id="h1_">Values by group</h2></summary><div class="c" id="c1"></div></details>
+<details class="sec" id="s2"><summary><h2>Codes by jurisdiction</h2></summary><div class="c" id="c2"></div></details>
+<details class="sec" id="s7"><summary><h2>How it connects</h2></summary><div class="c" id="c7"></div></details>
+<details class="sec" id="s3"><summary><h2>What the sources found</h2></summary><div class="c" id="c3"></div></details>
+<details class="sec" id="s4"><summary><h2>Sources</h2></summary><div class="c" id="c4"></div></details>
+<details class="sec" id="s5"><summary><h2>Gaps</h2></summary><div class="c" id="c5"></div></details>
+<details class="sec" id="s6"><summary><h2>About</h2></summary><div class="c" id="c6"></div></details>
+</div>
+</main>
+<dialog id="dlg" aria-labelledby="dt"><div class="dh"><h2 id="dt"></h2><button class="x" id="dx" aria-label="Close">×</button></div><div class="db" id="dbody"></div></dialog>
+<p class="vh" id="live" aria-live="polite"></p>
+<script>
+(async function(){
+"use strict";
+document.documentElement.lang=document.documentElement.lang||"en";
+let D;
+try{const r=await fetch("data.json");if(!r.ok)throw new Error(r.status);D=await r.json();}
+catch(e){document.getElementById("hero").textContent="The data file could not be loaded ("+e.message+").";return;}
+const $=(s,r=document)=>r.querySelector(s);
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const MARK={"●":"T1, T2, Co-1 or Co-2 evidence","◐":"T3 or T4 evidence","○":"T5 or T6, the regulatory stratum","⚠":"a grey, unverified or thin basis"};
+const P={};D.params.forEach(p=>P[p.id]=p);
+const R={};D.readings.forEach(r=>R[r.id]=r);
+const S=D.sources;
+const st={mine:null,len:"as",slope:"as",words:"tech",scale:"population",role:"designer",lens:null,code:null,sort:null,dir:1};
+const ROLES=[["designer","Designer or architect","designer","decision-frame"],["disabled","Disabled reader","disabled_person","representation-checking"],["advocate","Advocate","disabled_person","advocacy-brief"],["ot","Therapist","ot","specialist-handoff"],["policy","Policymaker","policymaker","jurisdiction-comparison"]];
+const SCALES=[["universal","Universal","The code floor: population-agnostic, the compliance baseline"],["population","Population","Ranges: where the evidence hierarchy adjudicates the best-practice figure"],["individual","Individual","Set by assessment with the person; the guidebook stores a handoff, not a figure"]];
+const ORDERS={designer:["s1","s2","s7","s3","s4","s5","s6"],disabled:["s1","s3","s7","s4","s2","s5","s6"],advocate:["s3","s7","s5","s4","s2","s1","s6"],ot:["s7","s1","s3","s4","s2","s5","s6"],policy:["s2","s5","s4","s7","s3","s1","s6"]};
+const DEFOPEN={designer:["s1"],disabled:["s3"],advocate:["s3"],ot:["s7"],policy:["s2"]};
+const CT={"CROSS-PARAMETER":"Across parameters","COMPOUND-INTERACTION":"Interaction","CROSS-POPULATION":"Across groups","METHODOLOGY":"How to read the figures"};
+const SECN={s1:"Values by group",s2:"Codes by jurisdiction",s3:"What the sources found",s4:"Sources",s5:"Gaps",s6:"About",s7:"How it connects"};
+const FG={T1:"Tier 1 evidence",CO1:"Co-1 (lived-experience) evidence",conflict_notes:"conflict notes",code_refs:"code references",variability:"within-population variability",co1_limit:"the limit of the guidebook's engagement with Co-1",delta:"the code-versus-evidence delta",rights:"rights framing",evidence_strength:"evidence strength",gaps:"gaps",T4:"international standards",T5:"national frameworks",T6:"statutory codes",anti_laundering:"the convergence-is-not-evidence line",ranges:"ranges",person_mode_handoff:"the Person-Mode handoff"};
+const profile=()=>{const r=ROLES.find(x=>x[0]===st.role);return D.weights.find(w=>w.audience===r[2]&&w.use===r[3])||null;};
+const cut=(t,n)=>{if(t.length<=n)return t;const i=t.lastIndexOf(" ",n);return t.slice(0,i>n*.5?i:n).trimEnd()+"…";};
+const trim=(x,d)=>{let s=x.toFixed(d);if(s.indexOf(".")>=0)s=s.replace(/0+$/,"").replace(/\.$/,"");return s;};
+const QF={0.25:"¼",0.5:"½",0.75:"¾"};
+const near=(a,b)=>a!=null&&b!=null&&Math.abs(a-b)<=1e-6*Math.max(1,Math.abs(b));
+// conversions; the mark "≈" appears only where rounding changed the value
+function lenOut(mm,u){let v,t;
+  if(u==="mm"){v=Math.round(mm/5)*5;t=trim(v,0)+" mm";return [t,near(v,mm)];}
+  if(u==="cm"){v=Math.round(mm/10*2)/2;t=trim(v,1)+" cm";return [t,near(v*10,mm)];}
+  if(u==="m"){v=Math.round(mm/5)*5/1000;t=trim(v,3)+" m";return [t,near(v*1000,mm)];}
+  if(u==="in"){const q=Math.round(mm/25.4*4)/4,w=Math.floor(q),f=q-w;t=(w||!f?w:"")+(QF[f]||"")+" in";return [t,near(q*25.4,mm)];}
+  {const q=Math.round(mm/25.4*4)/4,ft=Math.floor(q/12),i=q-ft*12,w=Math.floor(i),f=i-w;t=ft+"′-"+(w||!f?w:"")+(QF[f]||"")+"″";return [t,near(q*25.4,mm)];}}
+function slopeOut(pct,m){let v;
+  if(m==="pct"){v=parseFloat(trim(pct,2));return [trim(pct,2)+" %",near(v,pct)];}
+  if(m==="ratio"){const n=100/pct;v=parseFloat(trim(n,1));return ["1:"+trim(n,1),near(v,n)];}
+  v=Math.atan(pct/100)*180/Math.PI;return [trim(v,1)+"°",false];}
+const own={mm:"mm",cm:"cm",m:"m","in":"in",ft:"ft"};
+function canonOut(kind,c){const [t,ex]=kind==="length"?lenOut(c,st.len==="as"?"mm":st.len):slopeOut(c,st.slope==="as"?"pct":st.slope);return (ex?"":"≈ ")+t;}
+function fig(r,short,norm){
+  const num=((r.val||"")+(r.unit?" "+r.unit:"")).trim(),as=(r.canon!=null&&r.kind!=null)?num:(r.vaw||num);
+  const asS=short&&as.length>40?as.slice(0,40)+"…":as;
+  if(r.canon==null||r.kind==null)return {t:asS,conv:false,as:as};
+  if(norm){if(r.kind==="length"){const [t,ex]=lenOut(r.canon,st.len==="as"?"m":st.len);return {t:(ex?"":"≈ ")+t,conv:true,as:as};}const [t,ex]=slopeOut(r.canon,st.slope==="as"?"ratio":st.slope);return {t:(ex?"":"≈ ")+t,conv:true,as:as};}
+  if(r.kind==="length"){if(st.len==="as"||own[st.len]===r.unit_base)return {t:asS,conv:false,as:as};const [t,ex]=lenOut(r.canon,st.len);return {t:(ex?"":"≈ ")+t,conv:true,as:as};}
+  if(st.slope==="as"||(st.slope==="pct"&&r.unit_base==="%")||(st.slope==="ratio"&&(r.unit_base==="rise:run ratio"||r.unit_base==="ratio")))return {t:asS,conv:false,as:as};
+  const [t,ex]=slopeOut(r.canon,st.slope);return {t:(ex?"":"≈ ")+t,conv:true,as:as};}
+const cmp=r=>r.comp==="<="||r.comp==="<"?"≤ ":(r.comp&&r.comp!=="="?r.comp+" ":"");
+// jurisdiction names are derived (ISO region names); UK is read as GB by the project's convention
+let DN=null;try{DN=new Intl.DisplayNames(["en"],{type:"region"});}catch(e){}
+const META={INT:"International",ISO:"ISO (international standards)",EU:"European Union"};
+const jname=c=>{if(!c)return "Jurisdiction not recorded";if(META[c])return META[c];try{const n=DN&&DN.of(c==="UK"?"GB":c);return n&&n!==c?n:c;}catch(e){return c;}};
+// lens
+const LK=[["identity","Who it's for",0],["icf","ICF code (function)",1],["need","Access need",2]];
+const lensName=(k,c)=>k==="identity"?(D.lens.identity[c]||c)+" ("+c+")":k==="icf"?(D.lens.icf[c]||c)+" ("+c+")":(D.lens.need[c]||c)+" ("+c+")";
+const hasLens=r=>!st.lens||r.lens.some(l=>l[LK.find(x=>x[0]===st.lens)[2]]===st.code);
+const vis=()=>D.readings.filter(hasLens);
+const REGT=r=>r.tier!=null&&r.tier>=4;
+// ---- code spread (OD-63), tags, counter-evidence --------------------------------------------------------------
+const CNT={};
+const labC=l=>{const m=/^\s*1\s*:\s*(\d+(?:\.\d+)?)\s*$/.exec(l||"");return m?100/parseFloat(m[1]):null;};
+const BEAR=[];D.readings.forEach(r=>(r.bears||[]).forEach(b=>BEAR.push({r,rel:b.rel,label:b.label,quote:b.quote,c:labC(b.label)})));
+const CONV={single_axis:"Only one kind of evidence states a figure here, so no convergence with clinical or lived-experience evidence can be assessed. Where that kind is the regulatory stratum (T4 to T6), agreement among codes is convergence, not evidence.",convergent:"Clinical and lived-experience evidence agree on the figure.",divergent:"Clinical and lived-experience evidence differ; both are shown and the synthesis approach is stated.",pending_assessment:"Several kinds of evidence are present; whether their figures converge has not yet been assessed."};
+const convText=sp=>sp&&sp.conv?("Convergence: "+sp.conv.status.replace(/_/g," ")+". "+(CONV[sp.conv.status]||"")):"No convergence assessment: the cell holds no figure.";
+const PLAIN_RSO="Building rules in several countries agree on this figure. That is a rules answer, not a research answer: no research and no lived-experience evidence yet shows what actually works best. This is just the most helpful value current rulebooks require, and it could change when real evidence arrives.";
+const PLAIN_PEND="We don't know yet. This is an open gap we are tracking, not a settled answer.";
+const PLAIN_NONE="A plain-words version for this kind of figure is not yet in the guidebook's register map, so the technical wording is shown.";
+const specLens=q=>st.lens==="identity"?q.ident:st.lens==="icf"?q.icf:q.need;
+const liveAt=pid=>D.specs.filter(q=>q.p===pid&&q.state!=="pending"&&q.scale===st.scale);
+const liveSpec=pid=>{const c=liveAt(pid);return st.code?(c.find(q=>specLens(q)===st.code)||null):(c.find(q=>q.ident==="MOB")||c[0]||null);};
+const lensNote=pid=>{if(!st.code)return "";const pend=D.specs.find(q=>q.p===pid&&q.state==="pending"&&specLens(q)===st.code);const wd=D.old.some(q=>q.p===pid&&specLens(q)===st.code);return pend?`No figure yet for ${lensName(st.lens,st.code)}.`:wd?`No figure yet for ${lensName(st.lens,st.code)}: the one computed earlier did not survive checking.`:`No cell is held for ${lensName(st.lens,st.code)}.`;};
+function specCanon(sp){if(!sp)return null;const v=sp.max!=null?sp.max:sp.min;if(v==null)return null;return sp.unit==="%"?{kind:"gradient",c:v}:sp.unit==="mm"?{kind:"length",c:v}:null;}
+// ---- popups ---------------------------------------------------------------------------------------------------
+const dlg=$("#dlg");let opener=null;
+function openDlg(title,html,from){$("#dt").textContent=title;$("#dbody").innerHTML=html;opener=from||document.activeElement;dlg.showModal();$("#dx").focus();}
+$("#dx").onclick=()=>dlg.close();dlg.addEventListener("close",()=>{if(opener&&opener.focus)opener.focus();});dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close();});
+const TL={1:"T1",2:"T2",3:"T3",4:"T4",5:"T5",6:"T6"};
+function tierChip(s){if(!s)return "";const co=s.etype==="co1",k=co?"co1":s.tier;if(k==null)return "";return `<span class="tier tier-${k}" title="${esc(s.type_label)}">${co?"Co-1":TL[s.tier]} · ${esc(s.type_label.replace(/^(T\d|Co-1,?)\s*/i,"").replace(/^co-primary with T1$/,"co-primary with T1")||s.type_label)}</span>`;}
+function citeHTML(ref){const s=S[ref];if(!s)return esc(ref);const first=s.authors.split(/,\s*&?\s*/)[0];return `<button class="lnk" data-ref="${esc(ref)}">${esc(s.authors.length>70?first+" et al.":s.authors)} (${esc(s.year||"n.d.")})</button>`;}
+function langSpan(lang,txt){return lang?`<span lang="${esc(lang)}">${esc(txt)}</span>`:esc(txt);}
+function transHTML(tr,note,orig,lang){if(orig==null)return "";
+  if(tr)return `<p class="orig"><span class="tag">Original</span> ${langSpan(lang,orig)}</p><p class="en"><span class="tag">English: ${esc(tr.by)}; reviewed by ${esc(tr.rev)}, ${esc(tr.at)}</span> ${esc(tr.en)}</p>`;
+  const nl=lang&&lang!=="en",nt=note&&note!=="no translation recorded";
+  return `<p class="orig"><span class="tag">${nl?"Original":"As stated"}</span> ${langSpan(lang,orig)}</p>`+(nt?`<p class="sm">${esc(note)}.</p>`:nl?`<p class="sm"><strong>No reviewed English rendering yet.</strong></p>`:"");}
+function readingPop(id,from){
+  const r=R[id],f=fig(r),pn=P[r.p].name;
+  const who=r.lens.length?r.lens.map(l=>l[0]?lensName("identity",l[0]):l[1]?lensName("icf",l[1]):lensName("need",l[2])).join("; "):"no lens recorded";
+  const sc=S[r.ref];
+  let h=`<p class="big">${esc(cmp(r))}${esc(f.t)}</p>`;
+  if(r.vaw&&r.vaw!==r.val)h+=`<p class="sm">As written in the source: ${langSpan(r.lang,r.vaw)}</p>`;
+  if(f.conv)h+=`<p class="sm">As stated: ${esc(f.as)}. ${f.t.startsWith("≈")?"Rounded to the ruled steps (5 mm; quarter inch).":"The conversion is exact."}</p>`;
+  h+=`${r.status==="preliminary"?'<p class="sm">A first reading, not confirmed.</p>':""}<details><summary class="sm">Record</summary><p class="sm">${esc(r.role)} (${esc(r.ctype||"")}); ${esc(pn)}; ${esc(jname(r.jur))}. Reading #${r.id}: ${esc(r.status)}; method ${esc(r.method)}.</p></details>`;
+  if(r.setting)h+=`<p><strong>Applies to:</strong> ${esc(r.setting)}</p>`;
+  h+=`<p>For: ${esc(who)}</p><p>Source: ${citeHTML(r.ref)}<br>${tierChip(sc)} <span class="sm">verification ${esc(sc?sc.verification:"")}; ${esc(r.loc||"no locator recorded")}</span></p>`;
+  if(!r.headline&&r.role==="claim")h+=`<p class="sm">Not counted in the code spread: ${esc(r.why_not)}.</p>`;
+  if(r.excl)h+=`<p class="sm">Not used in the determination: ${esc(r.excl)}</p>`;
+  const own_=(r.bears||[]).map(b=>`<li>This finding reports as ${b.rel==="insufficient"?"insufficient":b.rel==="confirms"?"supported":"exceeded"}: “${esc(b.label)}”</li>`);
+  const oth=BEAR.filter(b=>b.r.p===r.p&&b.r.id!==r.id&&b.c!=null&&r.canon!=null&&near(b.c,r.canon)).map(b=>`<li>${citeHTML(b.r.ref)} reports ${esc(b.label)} as ${b.rel==="insufficient"?"insufficient":b.rel==="confirms"?"supported":"exceeded"} (<button class="lnk" data-read="${b.r.id}">reading #${b.r.id}</button>)</li>`);
+  if(own_.length||oth.length)h+=`<h3>Findings that bear on this figure</h3><ul>${own_.join("")}${oth.join("")}</ul>`;
+  if(r.cond_on.length)h+=`<p>Applies when: ${r.cond_on.map(c=>`<button class="lnk" data-read="${c}">reading #${c}</button>`).join(", ")}</p>`;
+  const inb=D.readings.filter(x=>x.cond_on.includes(r.id));
+  if(inb.length)h+=`<p>This reading is the condition for: ${inb.map(c=>`<button class="lnk" data-read="${c.id}">reading #${c.id}</button>`).join(", ")}</p>`;
+  h+=`<h3>The source's wording</h3>`+transHTML(r.tr,r.tr_note,r.text,r.lang);
+  openDlg(cap(pn)+", "+jname(r.jur),h,from);}
+function sourcePop(ref,from){const s=S[ref];if(!s)return;
+  let h=`<p>${esc(s.authors)} (${esc(s.year||"n.d.")}). <i>${langSpan(s.lang&&s.lang!=="en"?s.lang:null,s.title||"title not recorded")}</i>${s.venue?". "+esc(s.venue):""}${s.edition?". "+esc(s.edition):""}${s.doi?". https://doi.org/"+esc(s.doi):(s.url?". "+esc(s.url):"")}</p>`;
+  if(s.title&&s.title_tr)h+=`<p class="en"><span class="tag">English title: ${esc(s.title_tr.by)}; reviewed by ${esc(s.title_tr.rev)}</span> ${esc(s.title_tr.en)}</p>`;
+  h+=`<p class="sm">${esc(ref)}; ${tierChip(s)} verification ${esc(s.verification)}${s.superseded_by?"; SUPERSEDED by "+esc(s.superseded_by):""}; marker ${esc(s.mark)} ${esc(MARK[s.mark]||"")}; scans: ${s.scans.length?esc(s.scans.join(", ")):"none recorded"}.</p>`;
+  s.match.forEach(m=>h+=`<p class="sm">Study population against population served: ${esc(m.study||"not recorded")} against ${esc(m.served||"not recorded")}, grade ${esc(m.grade)}${m.note?" ("+esc(m.note)+")":""}.</p>`);
+  h+="<h3>Cited on</h3><ul>"+Object.keys(s.cited).map(p=>{const rs=D.readings.filter(r=>r.ref===ref&&r.p==+p);return `<li>${esc(P[p].name)}: ${rs.map(r=>`<button class="lnk" data-read="${r.id}">#${r.id}</button>`).join(" ")}</li>`;}).join("")+"</ul>";
+  openDlg(s.authors.split(/[;,]/)[0]+" ("+(s.year||"n.d.")+")",h,from);}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-read],[data-ref]");if(!b)return;if(b.dataset.read)readingPop(+b.dataset.read,b);else sourcePop(b.dataset.ref,b);});
+// ---- hero: a dimensioned drawing, then three figures --------------------------------------------------------------------------
+const RISE=500;
+const ratioOf=c=>"1:"+trim(100/c,1);
+function bigNum(c){if(st.slope==="pct")return [trim(c,2)+" %",ratioOf(c)];if(st.slope==="deg")return [slopeOut(c,"deg")[0],ratioOf(c)];return [ratioOf(c),trim(c,2)+" %"];}
+const limitStr=c=>{if(c.kind==='length')return 'up to '+canonOut('length',c.c);const t=bigNum(c.c)[0];return st.slope==='pct'||st.slope==='deg'?'up to '+t:t+' or gentler';};
+const bpLabel=sp=>'best practice found';
+const figStr=(kind,c)=>kind==="length"?canonOut("length",c):bigNum(c)[0];
+const cap=n=>n.charAt(0).toUpperCase()+n.slice(1);
+function chip(sp){return `<span class="chip"><span class="mk">${esc(sp.marker||"UNMARKED")}</span> ${esc(MARK[sp.marker]||"")}</span>`;}
+function basisLine(sp){
+  if(st.words==="plain")return sp.stratum_only&&sp.marker==="○"?PLAIN_RSO:PLAIN_NONE;
+  const t=[];if(sp.stratum_only)t.push("code-derived, weak: convergence is not evidence");else if(sp.proxy)t.push("proxy inference");if(sp.unverified)t.push("some sources unverified");return t.join("; ");}
+function dimVal(pid){
+  if(st.scale==="individual")return {txt:"set by assessment",ind:true};
+  const sp=liveSpec(pid),c=specCanon(sp);
+  if(sp&&c)return {txt:(c.kind==="length"?"up to ":"")+figStr(c.kind,c.c),sp,c:c.c,alt:c.kind==="gradient"?"= "+bigNum(c.c)[1]:null};
+  const other=D.specs.find(q=>q.p===pid&&q.state!=="pending"&&q.scale!==st.scale&&(!st.code||specLens(q)===st.code));
+  const why=lensNote(pid)||(other?`A determination is held at the ${other.scale} scale.`:"No determination at this scale.");
+  return {txt:"—",none:true,sub:why};}
+function drawing(){
+  const L=[3,12,13].map(pid=>{const v=dimVal(pid);return v.none?"no figure":v.txt;});
+  return `<figure class="draw"><svg viewBox="0 95 640 140" role="img" aria-labelledby="dwt"><title id="dwt">Section of a ramp: 1 gradient ${esc(L[0])}; 2 run between landings ${esc(L[1])}; 3 rise ${esc(L[2])}</title>
+<g fill="none" stroke="currentColor" stroke-linejoin="round"><path d="M30 180 L400 130 L560 130" stroke-width="3"/><path d="M30 180 L560 180" stroke-width="1.5"/><path d="M400 130 L400 180" stroke-width="1" stroke-dasharray="4 3"/><path d="M30 200 L400 200 M30 194 L30 206 M400 194 L400 206" stroke-width="1"/><path d="M560 130 L606 130 M560 180 L606 180" stroke-width="1" stroke-dasharray="4 3"/><path d="M600 130 L600 180" stroke-width="1.5"/></g>
+<g font-size="22" fill="currentColor"><text x="215" y="228" text-anchor="middle"><tspan font-weight="700">② </tspan>${esc(L[1])}</text><text x="590" y="162" text-anchor="end"><tspan font-weight="700">③ </tspan>${esc(L[2])}</text><text x="40" y="134"><tspan font-weight="700">① </tspan>${esc(L[0])}</text><text x="480" y="118" text-anchor="middle">landing</text></g></svg>
+<figcaption>Schematic: slope exaggerated, not to scale.</figcaption></figure>`;}
+const whoShort=sp=>sp.need?lensName("need",sp.need):sp.icf?lensName("icf",sp.icf):sp.ident?lensName("identity",sp.ident):sp.who;
+function tile(n,pid){
+  const par=P[pid],v=dimVal(pid);
+  let h=`<section class="tile" aria-labelledby="th${pid}"><h2 class="lab" id="th${pid}"><span class="ann" aria-hidden="true">${n}</span>${esc(cap(par.name))}</h2>`;
+  if(v.none)h+=`<p class="num2">No figure</p><p class="sm">${esc(v.sub)}</p>`;
+  else if(v.ind)h+=`<p class="num2">Set by assessment</p>`;
+  else{const m=/^(up to )(.*)$/.exec(v.txt);h+=`<p class="num">${m?`<span class="up">up to</span>${esc(m[2])}`:esc(v.txt)}</p>`;}
+  if(v.sp){const b=basisLine(v.sp);h+=`<p class="sm"><strong>${esc(cap(bpLabel(v.sp)))} · ${v.sp.max!=null?"maximum":"minimum"}</strong></p>${v.alt?`<p class="sm">${esc(v.alt)}</p>`:""}<p>${chip(v.sp)}</p><p class="sm">${esc(v.sp.scale)} scale · provisional · for ${esc(whoShort(v.sp))}</p>${b?`<p class="sm">${esc(b)}</p>`:""}${st.words==="plain"&&pid===3&&v.c?`<p class="sm">For every 1 m of height, ${esc(trim(100/v.c,1))} m of ramp.</p>`:""}`;}
+  else if(v.ind)h+=`<p class="sm">individual scale</p>`;
+  if(pid===3&&!v.ind){const vv=new Set(vis().map(r=>r.id)),ins=BEAR.filter(b=>b.rel==="insufficient"&&b.r.p===3&&vv.has(b.r.id));
+    if(ins.length)h+=`<p class="sm"><strong>Counter-evidence:</strong> ${ins.length} finding${ins.length>1?"s":""} report a gradient standard as insufficient. <a href="#s3">See them</a></p>`;}
+  h+=`<button class="btn" data-how="${pid}">${v.none||v.ind?"Why?":"How sure?"}</button></section>`;return h;}
+function mineLine(){if(!st.mine)return "";const rs=tableReads().filter(r=>r.jur===st.mine);if(!rs.length)return "";
+  const part=pid=>{const a=rs.filter(r=>r.p===pid);if(!a.length)return null;const pl=a.filter(r=>r.plain),b=(pl.length?pl:a).reduce((x,y)=>y.canon<x.canon?y:x);return cap(P[pid].name.replace("ramp ",""))+" "+cmp(b)+fig(b,true,true).t+(pl.length?"":" (conditions apply)");};
+  return `<p class="sm mineline"><strong>Your jurisdiction, ${esc(jname(st.mine))}:</strong> ${[3,12,13].map(part).filter(Boolean).map(esc).join(" · ")}. <a href="#s2">Codes by jurisdiction</a></p>`;}
+function hero(){
+  $("#hero").innerHTML=`<div class="ov"><div class="tiles">${tile("①",3)}${tile("②",12)}${tile("③",13)}</div>${drawing()}${mineLine()}</div>`;rolebox();}
+// role panel: two sentences at most, from the weighting_profile row's foreground
+function rolebox(){
+  const box=$("#rolebox");let h="";
+  const anch=D.specs.some(q=>q.state!=="pending"&&q.marker==="●");
+  if(st.role==="disabled"){const n=Object.values(S).filter(x=>x.etype==="co1").length;h=`${n} Co-1 (lived-experience) source${n===1?" is":"s are"} recorded here. This is a one-author synthesis of the published corpus; no Co-1 collaborators take part in it.`+(st.words!=="plain"?` <button class="btn" data-act="plain">Use plain words</button>`:"");}
+  else if(st.role==="advocate")h=`${anch?"An anchored figure is held.":"No evidence-anchored figure is held, so no delta to the floor is asserted."} The counter-evidence you can cite is under What the sources found.`;
+  else if(st.role==="policy")h=`Each jurisdiction's own figures and instruments are under Codes by jurisdiction; choose yours under Filters and units.${anch?"":" No evidence-anchored figure exists to set against them."}`;
+  else if(st.role==="ot"&&st.scale!=="individual")h=`The assessment handoff is held at the individual scale. <button class="btn" data-act="ind">Show the individual-scale handoff</button>`;
+  else if(st.scale==="individual")h="An occupational therapist's assessment with the person sets this. Codes set a floor, not a limit. <details><summary>Questions for the assessment</summary><ul>"+D.params.map(par=>`<li>What ${esc(par.name)} can this person manage, over what distance, with what rest?</li>`).join("")+"</ul></details>";
+  box.innerHTML=h?`<div class="rolebox"><p>${h}</p></div>`:"";}
+function howPop(pid,from){
+  const par=P[pid],sp=liveSpec(pid);let h="";
+  if(!sp){const old=D.old.filter(o=>o.p===pid).length,cl=D.readings.filter(r=>r.p===pid&&r.role==="claim"&&r.canon!=null),sk=cl.filter(r=>r.method==="skim").length;
+    h=`<p>${old?"A determination was computed and then withdrawn after checking; the reason is in the <a href=\"build-report.html\">build report</a>. ":"None has been computed. "}${cl.length} figures are held; ${sk} of them are skim-graded first readings, which are not publishable. No figure is shown rather than one resting on a single reading.</p>${(()=>{const pg=D.specs.find(q=>q.p===pid&&q.state==="pending"&&(!st.code||specLens(q)===st.code));return pg&&pg.gap_text?`<details><summary class="sm">Record of the gap</summary><p class="sm">${esc(pg.gap_text)}</p></details>`:"";})()}`;
+  }else{const c=specCanon(sp);
+    h=`<p class="big">${esc(limitStr(c))}</p><p>${chip(sp)}</p><p class="sm">For ${esc(sp.who)}. ${sp.proxy?"Rests on proxy inference. ":""}${sp.unverified?"Rests in part on sources not verified. ":""}Provisional.</p><p>${esc(basisLine(sp))}</p><h3>Convergence and divergence</h3><p>${esc(convText(sp))}</p>`;
+    const ins=BEAR.filter(b=>b.r.p===pid&&b.rel==="insufficient");
+    if(ins.length)h+=`<h3>Counter-evidence held</h3><ul>${ins.map(b=>`<li>${citeHTML(b.r.ref)} reports “${esc(b.label)}” as insufficient (<button class="lnk" data-read="${b.r.id}">reading #${b.r.id}</button>)</li>`).join("")}</ul>`;
+    h+=`<details><summary>Derivation, what is absent, what would overturn it</summary><p>${esc(sp.basis||"")}</p><p>Present: ${esc(sp.present.join("; "))}. Absent: ${esc(sp.absent.join("; "))}.</p><p>Overturned if: ${esc(sp.overturned||"")}</p>${sp.rationale&&sp.rationale.includes("PROVISIONAL")?`<p>${esc(sp.rationale)}</p>`:""}</details>`;}
+  openDlg(par.name.charAt(0).toUpperCase()+par.name.slice(1)+": how sure is this?",h,from);}
+// ---- section 1: values by group (who, value, basis) -------------------------------------------------------------------
+function spec1(){
+  const row=s=>{const c=specCanon(s),b=basisLine(s);return `<tr><th scope="row">${esc(s.who)}</th><td class="num3" data-label="Value"><strong>${esc(c?limitStr(c):"")}</strong></td><td data-label="Basis">${chip(s)}${b?` <span class="sm">${esc(b)}</span>`:""} <button class="lnk" data-how="${s.p}">How sure?</button></td></tr>`;};
+  let body;
+  if(st.scale==="individual")body=`<tbody><tr><th scope="row">One person</th><td colspan="2">Set by individual assessment, not stored as a figure.</td></tr></tbody>`;
+  else body=D.params.map(par=>{const live=liveAtAll(par.id),pend=D.specs.filter(s=>s.p===par.id&&s.state==="pending"&&s.scale===st.scale&&(!st.code||specLens(s)===st.code));
+    return `<tbody><tr><th colspan="3" scope="colgroup">${esc(cap(par.name))}</th></tr>${live.map(row).join("")||'<tr><td colspan="3" class="sm">None at this scale.</td></tr>'}${pend.length?`<tr><td colspan="3" class="sm">Pending: ${esc(pend.map(s=>s.who).join("; "))}. ${esc(st.words==="plain"?PLAIN_PEND:"Pending in this synthesis, not in law.")}</td></tr>`:""}</tbody>`;}).join("");
+  $("#c1").innerHTML=`<div style="overflow-x:auto"><table class="m"><caption class="vh">Values by group</caption><thead><tr><th scope="col">For</th><th scope="col">Value</th><th scope="col">Basis</th></tr></thead>${body}</table></div>`;roles("#c1");}
+function roles(sel){const t=$(sel+" table");if(!t)return;t.setAttribute("role","table");t.querySelectorAll("thead,tbody").forEach(x=>x.setAttribute("role","rowgroup"));t.querySelectorAll("tr").forEach(x=>x.setAttribute("role","row"));t.querySelectorAll("th").forEach(x=>x.setAttribute("role",x.closest("thead")||x.getAttribute("scope")==="colgroup"?"columnheader":"rowheader"));t.querySelectorAll("td").forEach(x=>x.setAttribute("role","cell"));}
+const liveAtAll=pid=>liveAt(pid).filter(s=>!st.code||specLens(s)===st.code);
+// ---- section 2: requirements by jurisdiction (Gradient | Between landings | Rise), one popup per jurisdiction ----------------------
+function groups(rs){const idx={};rs.forEach(r=>idx[r.id]=r);const par={};rs.forEach(r=>par[r.id]=r.id);
+  const f=x=>par[x]===x?x:(par[x]=f(par[x]));rs.forEach(r=>r.cond_on.forEach(t=>{if(idx[t])par[f(r.id)]=f(t);}));
+  const g={};rs.forEach(r=>(g[f(r.id)]=g[f(r.id)]||[]).push(r));return Object.values(g);}
+const okRead=r=>REGT(r)&&r.canon!=null&&r.kind===P[r.p].kind&&r.method!=="skim"&&!(S[r.ref]&&S[r.ref].superseded_by);
+function tableReads(){return vis().filter(r=>(r.role==="claim"||r.role==="condition")&&r.val!=null).filter(okRead);}
+function partBtn(r){const f=fig(r,true,true),t=[];return `<button class="fg" data-read="${r.id}">${esc(cmp(r))}${esc(f.t)}</button><small> ${esc(P[r.p].name.replace("ramp ",""))}${r.status==="preliminary"?"; first reading":""}${t.length?"; "+esc(t.join(", ")):""}</small>`;}
+function jurPop(j,from){
+  const rs=tableReads().filter(r=>(r.jur||"?")===j),refs=[...new Set(rs.map(r=>r.ref))];
+  const rl=groups(rs).map(g=>{const seen=new Set(),parts=[];g.sort((a,b)=>a.p-b.p).forEach(r=>{const k=r.p+"|"+r.canon.toFixed(6)+"|"+r.comp+"|"+(r.setting||"");if(!seen.has(k)){seen.add(k);parts.push(r);}});
+    const gr=parts.filter(r=>r.p===3).map(r=>r.canon),sets=[...new Set(parts.map(r=>r.setting).filter(Boolean))];
+    return {k:gr.length?Math.min(...gr):Infinity,h:`<div class="rule" role="group">${parts.map(partBtn).join(" · ")}${sets.length?` <small>— ${esc(sets.join("; "))}</small>`:""}</div>`};}).sort((a,b)=>a.k-b.k);
+  let h=`<p class="sm">Rules this jurisdiction's codes and standards state, as the sources record them. These are floors, not what the evidence supports. Figures linked by the sources' own condition edges sit together as one rule.</p>${rl.slice(0,5).map(x=>x.h).join("")}${rl.length>5?`<details><summary>${rl.length-5} more rules</summary>${rl.slice(5).map(x=>x.h).join("")}</details>`:""}<h3>Instruments</h3><ul>${refs.map(ref=>{const s=S[ref];return `<li>${citeHTML(ref)}: ${esc(s?(s.standard||s.title||ref)+(s.edition?" "+s.edition:"")+", "+s.verification:ref)}</li>`;}).join("")}</ul>`;
+  openDlg(jname(j),h,from);}
+function master(){
+  const rs=tableReads(),J={};rs.forEach(r=>{(J[r.jur||"?"]=J[r.jur||"?"]||[]).push(r);});
+  const cntry=Object.keys(J).filter(j=>j!=="?"&&D.readings.some(x=>x.jur===j&&x.jur_kind==="country"));
+  const per=(j,pid)=>{const a=J[j].filter(r=>r.p===pid),pl=a.filter(r=>r.plain);return {best:pl.length?pl.reduce((x,y)=>y.canon<x.canon?y:x):null,more:a.length-(pl.length?1:0),n:a.length};};
+  let names=Object.keys(J).sort((a,b)=>(!!META[a]-!!META[b])||jname(a).localeCompare(jname(b)));
+  const key=j=>{const b=per(j,3).best;return b?b.canon:Infinity;};
+  if(st.sort)names=names.sort((a,b)=>(!!META[a]-!!META[b])||(key(a)-key(b))*st.dir||jname(a).localeCompare(jname(b)));
+  if(st.mine&&names.includes(st.mine))names=[st.mine].concat(names.filter(x=>x!==st.mine));
+  const inst=refs=>{const s0=refs.map(r=>S[r]).filter(Boolean)[0];return s0?`<br><span class="sm"><button class="lnk" data-ref="${esc(s0.ref)}"><i>${langSpan(s0.lang&&s0.lang!=="en"?s0.lang:null,cut(s0.standard||s0.title||"",70))}${s0.edition?" "+esc(s0.edition):""}</i></button></span> ${tierChip(s0)}${refs.length>1?` <span class="sm">+${refs.length-1}</span>`:""}`:"";};
+  const cell=(j,pid)=>{const x=per(j,pid);if(!x.n)return '<span class="sm">—</span>';
+    const bt=(r)=>`<button class="fg" data-read="${r.id}" style="border:0;background:none;padding:.1rem 0;cursor:pointer;font-weight:700;text-decoration:underline;font-size:inherit">${esc(cmp(r))}${esc(fig(r,true,true).t)}</button>`;
+    const alt=x.best?null:J[j].filter(r=>r.p===pid).reduce((a,b)=>b.canon<a.canon?b:a);
+    const fgb=x.best?bt(x.best):bt(alt)+`<span class="sm">${esc(alt.setting?cut("if "+alt.setting,48):"conditions apply")}</span>`;
+    const tg=x.best&&x.best.status==="preliminary"?["first reading"]:[];
+    return fgb+(x.more>0?` <button class="lnk sm" data-jur="${esc(j)}">+${x.more} more</button>`:"")+(tg.length?`<span class="sm">${esc(tg.join(", "))}</span>`:"");};
+  const bp=pid=>{const sp=liveSpec(pid),c=specCanon(sp);return sp&&c?`<strong>${esc(limitStr(c))}</strong><br><span class="sm"><span class="mk">${esc(sp.marker)}</span> ${esc(bpLabel(sp))}</span>`:`<span class="sm">No determination</span>`;};
+  const body=names.map(j=>{const refs=[...new Set(J[j].map(r=>r.ref))];
+    return `<tr${j===st.mine?' class="mine"':""}><th scope="row"><button class="lnk" data-jur="${esc(j)}" style="font-weight:700">${esc(jname(j))}</button>${META[j]?"":` <span class="sm">${esc(j)}</span>`}${inst(refs)}</th><td data-label="Gradient">${cell(j,3)}</td><td data-label="Run between landings">${cell(j,12)}</td><td data-label="Rise per flight">${cell(j,13)}</td></tr>`;}).join("");
+  CNT.s2=names.length;
+  $("#c2").innerHTML=`<a class="skip" href="#afterT">Skip the table</a><div style="overflow-x:auto"><table class="m"><caption class="vh">Requirements by jurisdiction</caption><thead><tr><th scope="col">Jurisdiction</th><th scope="col" aria-sort="${st.sort===3?(st.dir>0?"ascending":"descending"):"none"}"><button class="sortb" data-sort="3">Gradient${st.sort===3?(st.dir>0?" ▲":" ▼"):" ↕"}</button></th><th scope="col">Run between landings</th><th scope="col">Rise per flight</th></tr></thead><tbody><tr class="best"><th scope="row">Best practice</th><td data-label="Gradient">${bp(3)}</td><td data-label="Run between landings">${bp(12)}</td><td data-label="Rise per flight">${bp(13)}</td></tr>${body||'<tr><td colspan="4">No reading matches this filter.</td></tr>'}</tbody></table></div><span id="afterT" tabindex="-1"></span>`;roles("#c2");}
+// ---- sections 3 to 6 --------------------------------------------------------------------------------------------
+function why(){
+  const v=new Set(vis().map(r=>r.id)),bs=BEAR.filter(b=>v.has(b.r.id));
+  const blk=D.params.map(par=>{const xs=bs.filter(b=>b.r.p===par.id);return xs.length?`<h3>${esc(par.name.charAt(0).toUpperCase()+par.name.slice(1))}</h3><ul>${xs.map(b=>`<li>${citeHTML(b.r.ref)} reports “${esc(b.label)}” as ${b.rel==="insufficient"?"<strong>insufficient</strong>":b.rel==="confirms"?"supported":"exceeded"}: “${esc((b.quote||"").slice(0,200))}${(b.quote||"").length>200?"…":""}” <button class="lnk" data-read="${b.r.id}">Full wording</button></li>`).join("")}</ul>`:"";}).join("");
+  const fnd=D.params.map(par=>{const fs=vis().filter(r=>r.p===par.id&&r.role==="finding");return `<details><summary>${esc(par.name.charAt(0).toUpperCase()+par.name.slice(1))}: ${fs.length} findings</summary>${fs.length?"<ul>"+fs.map(r=>{const t=(r.tr?r.tr.en:r.text)||"",tt=esc(t.length>200?t.slice(0,200)+"…":t),nl=!r.tr&&r.lang&&r.lang!=="en";return `<li>${citeHTML(r.ref)}: ${nl?`<span lang="${esc(r.lang)}">${tt}</span> <span class="sm">(No reviewed English rendering yet.)</span>`:tt} <button class="lnk" data-read="${r.id}">Full wording</button></li>`;}).join("")+"</ul>":"<p>No finding is recorded.</p>"}</details>`;}).join("");
+  $("#c3").innerHTML=`${blk||"<p>No finding bearing on a figure is held for this filter.</p>"}<h3>All findings</h3>${fnd}`;}
+function evidence(){
+  const use=new Set(vis().map(r=>r.ref));
+  const list=Object.values(S).filter(s=>use.has(s.ref)).sort((a,b)=>(a.first||"~").toLowerCase().localeCompare((b.first||"~").toLowerCase())||a.ref.localeCompare(b.ref));
+  const co=list.filter(s=>s.etype==="co1");CNT.s4=list.length;
+  $("#c4").innerHTML=`<p class="sm">${co.length?co.length+" Co-1 source"+(co.length>1?"s":"")+": "+co.map(s=>citeHTML(s.ref)).join(", ")+".":"No Co-1 source is recorded for these parameters."}</p><details open><summary>All ${list.length}, by first author</summary><ol class="ev">${list.map(s=>`<li id="${esc(s.ref)}"><button class="lnk" data-ref="${esc(s.ref)}">${esc(s.authors)} (${esc(s.year||"n.d.")}). <i>${langSpan(s.lang&&s.lang!=="en"?s.lang:null,s.title||"title not recorded")}</i>${s.venue?". "+esc(s.venue):""}${s.edition?". "+esc(s.edition):""}</button><br>${tierChip(s)} <span class="sm">${esc(s.ref)}; verification ${esc(s.verification)}${s.superseded_by?"; SUPERSEDED by "+esc(s.superseded_by):""}. Cited on: ${Object.keys(s.cited).map(p=>esc(P[p].name)+" ("+s.cited[p]+")").join(", ")}.</span></li>`).join("")}</ol></details>`;}
+function gaps(){
+  const eg=D.gaps.filter(g=>g.cat==="EG"),other=D.gaps.length-eg.length,pend=D.specs.filter(s=>s.state==="pending");
+  $("#c5").innerHTML=`${eg.map(g=>`<details><summary>${esc(g.id)} (${esc(g.status)}): ${esc(g.text.slice(0,90))}${g.text.length>90?"…":""}</summary><p>${esc(g.text)}</p><p><strong>Provisional disposition.</strong> ${esc(g.prov||"None recorded in this exercise.")}</p></details>`).join("")}${(D.econ||[]).map(e=>`<p><strong>Cost</strong> (${esc(e.jur||"")}, ${esc(e.status.toLowerCase())}): ${esc(e.finding)}</p>`).join("")}`;}
+function about(){const m=D.meta;$("#built").textContent="Built "+m.generated+".";
+  $("#c6").innerHTML=`<p>${esc(D.page.definition)}</p><h3>Questions this page asks you</h3><ul><li><em>Is this number the best anyone has done, or the best anyone has shown, and what lives in the gap?</em></li><li><em>Who is the “everyone” this design claims, and who becomes the exception it manages?</em></li><li><em>Whose specific life is this general claim false of, and does the design let them override it?</em></li></ul>
+<h3 id="notice">Notice</h3>
+<p><strong>About this guidebook.</strong> This guidebook is a synthesis of accessibility evidence and best practice produced by an independent author. It is published as a teaching and reference work. It is not a legal authority and does not replace the building codes, accessibility standards, or disability-rights statutes that apply in your jurisdiction. Where the guidebook's recommendations exceed your jurisdiction's code, the code remains the regulatory minimum and the guidebook's value remains a recommendation. Where the guidebook's recommendations and your jurisdiction's code differ, the code is mandatory; the guidebook informs your judgment about how to design above that minimum.</p>
+<p>The guidebook does not provide professional design or accessibility-consultancy advice for any specific building or project. Population-level specifications are necessary but insufficient; person-specific design questions resolve through occupational-therapy assessment in the project context. The guidebook supports the practitioner's judgment; it does not replace it.</p>
+<p>Some specifications are marked as pending, provisional, or divergent. These markings reflect the state of the evidence synthesis as of the publication date. They do not say anything about disabled people's entitlements under any disability-rights framework. A specification marked pending is pending in the synthesis; it is not pending in law. A reader citing this guidebook in a legal or regulatory proceeding should engage qualified counsel; the guidebook is not designed for that use and should not be construed as authority for the rights or duties of any party.</p>
+<p>Building codes and accessibility standards change; the guidebook's currency at the reader's date of use is the reader's responsibility. The jurisdictions shown are those the evidence reached; application in any other jurisdiction requires the reader's judgment about comparability.</p>
+<p class="sm">Draft built ${esc(m.generated)}. This is the provisional front-matter wording of governance/legal-regulatory.md §3.3 (its last two sentences adapted to this page), pending counsel review (questions L-Q1, L-Q2, L-Q7).</p>
+<h3>Markers</h3><ul>${Object.keys(MARK).map(k=>`<li><span class="mk">${k}</span> ${esc(MARK[k])}</li>`).join("")}</ul><p class="sm">A value carries a circle or the warning marker, never both. A marker describes the evidence behind a figure; it is not an endorsement.</p>
+<h3>Status</h3><p>The gradient determinations were computed with assumed answers to owner questions OD-92, OD-99 and OD-100, which are not yet ruled. Landings, handrails, clear width and cross slope have no parameters. No accessibility test has been run on this page.</p>
+<p class="sm">Schema ${esc(m.schema)}; ${m.canonical?"committed database":"scratch copy, not committed"}; built ${esc(m.generated)}. Pipeline ledger, retired determinations and gaps about tooling: <a href="build-report.html">build report</a>.</p>`;}
+function head(){$("#ttl").textContent=cap(D.page.name);navBuild();}
+function navBuild(){const L=[["hero","Overview"]].concat(ORDERS[st.role].map(k=>[k,SECN[k]]));
+  $("nav").innerHTML=L.map(x=>`<a href="#${x[0]}">${x[1]}</a>`).join("");
+  ORDERS[st.role].forEach(k=>$("#secs").appendChild($("#"+k)));const a=$("nav a");if(a)a.setAttribute("aria-current","location");watch();}
+function setOpen(){["s1","s2","s3","s4","s5","s6","s7"].forEach(k=>{$("#"+k).open=DEFOPEN[st.role].includes(k);});}
+const rich=t=>esc(t).replace(/REF-\d{5}/g,m=>S[m]?citeHTML(m):m).replace(/extraction (\d+)/g,(m,n)=>R[n]?`<button class="lnk" data-read="${n}">reading #${n}</button>`:m);
+function conns(){$("#c7").innerHTML=D.conns.map(c=>`<div class="row"><div class="who">${esc(CT[c.type]||c.type)}<br>pending review</div><div><p>${rich(c.head)}</p><button class="lnk" data-conn="${c.id}">Detail and what is not established</button></div></div>`).join("")||"<p>No connection is filed for these parameters.</p>";}
+function connPop(id,from){const c=D.conns.find(x=>x.id===id);if(!c)return;
+  let h=`<p>${rich(c.head)}</p>`;
+  if(c.not_est)h+=`<h3>Not established</h3><p>${rich(c.not_est)}</p>`;
+  if(c.body)h+=`<details><summary>The sources and readings it draws on</summary><p class="sm">${rich(c.body)}</p></details>`;
+  h+=`<p class="sm">Filed by the synthesis stage; status ${esc(c.status.toLowerCase())}, confidence ${esc(c.conf.toLowerCase())}; ${c.reviewed?"reviewed":"not yet reviewed at the Opus level"}. Concerns ${esc(c.params.map(p=>P[p].name).join(", "))}${c.pops.length?"; "+esc(c.pops.map(x=>lensName("identity",x)).join(", ")):""}.</p>`;
+  openDlg(CT[c.type]||c.type,h,from);}
+function counts(){
+  const v=new Set(vis().map(r=>r.id)),n={s1:st.scale==="individual"?1:D.params.reduce((a,p)=>a+liveAtAll(p.id).length,0),s2:CNT.s2,s3:BEAR.filter(b=>v.has(b.r.id)).length,s7:D.conns.length,s4:CNT.s4,s5:D.gaps.filter(g=>g.cat==="EG").length};
+  ["s1","s2","s3","s4","s5","s7"].forEach(k=>{const h=$("#"+k+" summary");let c=h.querySelector(".sm");if(!c){c=document.createElement("span");c.className="sm";h.appendChild(c);}c.textContent="("+n[k]+")";});}
+function lensOpts(){
+  const cnt=[{},{},{}];D.readings.forEach(r=>r.lens.forEach(l=>l.forEach((c,i)=>{if(c)cnt[i][c]=(cnt[i][c]||0)+1;})));
+  const grp=(lab,k,i)=>`<optgroup label="${lab}">${Object.keys(cnt[i]).sort().map(c=>`<option value="${k}:${esc(c)}">${esc(lensName(k,c))}</option>`).join("")}</optgroup>`;
+  return `<option value="">All</option>${grp("Access need","need",2)}${grp("Function (ICF)","icf",1)}${grp("Identity","identity",0)}`;}
+const jurNames=()=>[...new Set(D.readings.filter(r=>REGT(r)&&r.jur_kind==="country"&&r.canon!=null).map(r=>r.jur))].sort((a,b)=>jname(a).localeCompare(jname(b)));
+function controls(){
+  const sel=(id,lab,opts)=>`<label>${lab}<select id="${id}">${opts}</select></label>`;
+  $("#lensblock").innerHTML=sel("selRole","Reading as",ROLES.map(r=>`<option value="${r[0]}">${esc(r[1])}</option>`).join(""))+sel("selScale","Scale",SCALES.map(r=>`<option value="${r[0]}" title="${esc(r[2])}">${r[1]}</option>`).join(""));
+  $("#filtrow").insertAdjacentHTML("afterbegin",sel("selLens","Lens",lensOpts())+sel("selJur","My jurisdiction",'<option value="">None chosen</option>'+jurNames().map(j=>`<option value="${esc(j)}">${esc(jname(j))}</option>`).join("")));
+  $("#selRole").value=st.role;$("#selScale").value=st.scale;$("#selLen").value=st.len;$("#selSlope").value=st.slope;$("#selWords").value=st.words;
+  $("#selLens").value=st.code?st.lens+":"+st.code:"";if(st.code&&$("#selLens").value!==st.lens+":"+st.code){st.lens=null;st.code=null;}
+  $("#selJur").value=st.mine||"";if(st.mine&&$("#selJur").value!==st.mine)st.mine=null;
+  $("#selRole").onchange=e=>{st.role=e.target.value;navBuild();setOpen();refilter();};
+  $("#selJur").onchange=e=>{st.mine=e.target.value||null;master();hero();if(st.mine)$("#s2").open=true;sync();};
+  $("#selScale").onchange=e=>{st.scale=e.target.value;refilter();};
+  $("#selWords").onchange=e=>{st.words=e.target.value;refilter();};
+  $("#selLens").onchange=e=>{const v=e.target.value;if(!v){st.lens=null;st.code=null;}else{const i=v.indexOf(":");st.lens=v.slice(0,i);st.code=v.slice(i+1);}refilter();};}
+function fsum(){$("#fsum").textContent="· "+(st.code?lensName(st.lens,st.code):"all groups")+" · "+(st.mine?jname(st.mine):"no jurisdiction")+" · "+(st.len==="as"&&st.slope==="as"?"units as stated":"units set")+(st.words==="plain"?" · plain words":"");}
+function save(){try{const q=new URLSearchParams();if(st.role!=="designer")q.set("role",st.role);if(st.scale!=="population")q.set("scale",st.scale);if(st.code)q.set("lens",st.lens+":"+st.code);if(st.mine)q.set("jur",st.mine);if(st.len!=="as")q.set("len",st.len);if(st.slope!=="as")q.set("slope",st.slope);if(st.words!=="tech")q.set("words",st.words);const t=q.toString();history.replaceState(history.state,"",location.pathname+(t?"?"+t:"")+location.hash);}catch(e){}}
+const sync=()=>{save();fsum();};
+function readState(){try{const q=new URLSearchParams(location.search),g=(k,ok)=>{const v=q.get(k);return v&&ok.includes(v)?v:null;};
+  st.role=g("role",ROLES.map(r=>r[0]))||st.role;st.scale=g("scale",SCALES.map(r=>r[0]))||st.scale;st.len=g("len",["as","mm","cm","m","in","ft"])||st.len;st.slope=g("slope",["as","pct","ratio","deg"])||st.slope;st.words=g("words",["tech","plain"])||st.words;
+  const l=q.get("lens");if(l&&l.indexOf(":")>0){st.lens=l.slice(0,l.indexOf(":"));st.code=l.slice(l.indexOf(":")+1);}const j=q.get("jur");if(j)st.mine=j;}catch(e){}}
+function announce(){const n=[...document.querySelectorAll("#hero .tile")].filter(x=>x.querySelector(".num")).length;
+  $("#live").textContent=ROLES.find(r=>r[0]===st.role)[1]+", "+st.scale+" scale"+(st.code?", "+lensName(st.lens,st.code):"")+": "+n+" of 3 figures shown.";}
+function applied(){announce();$("#applied").textContent=st.code?`Lens: ${lensName(st.lens,st.code)}. ${vis().length} of ${D.readings.length} readings. A lens is assigned by judgment where the code names none.`:"";}
+function refilter(){hero();spec1();master();why();evidence();applied();counts();sync();}
+readState();
+head();hero();spec1();master();why();evidence();gaps();about();conns();controls();hero();master();counts();setOpen();fsum();if(location.hash)go(location.hash.slice(1),false);
+// ---- events --------------------------------------------------------------------------------------------------------
+$("#selLen").onchange=e=>{st.len=e.target.value;hero();spec1();master();sync();};
+$("#selSlope").onchange=e=>{st.slope=e.target.value;hero();spec1();master();sync();};
+function go(id,push){const t=document.getElementById(id);if(!t)return;const d=t.matches("details")?t:t.closest("details");if(d)d.open=true;if(push){try{history.pushState(null,"",location.pathname+location.search+"#"+id);}catch(e){}}t.scrollIntoView();requestAnimationFrame(()=>t.scrollIntoView());}
+addEventListener("popstate",()=>{if(location.hash)go(location.hash.slice(1),false);else scrollTo(0,0);});
+let po=null;addEventListener("beforeprint",()=>{po=[...document.querySelectorAll("details")].map(d=>[d,d.open]);po.forEach(([d])=>{d.open=true;});});addEventListener("afterprint",()=>{if(po)po.forEach(([d,o])=>{d.open=o;});po=null;});
+document.addEventListener("click",e=>{
+  const cn=e.target.closest("[data-conn]");if(cn){connPop(cn.dataset.conn,cn);return;}
+  const hw=e.target.closest("[data-how]");if(hw){howPop(+hw.dataset.how,hw);return;}
+  const jb=e.target.closest("[data-jur]");if(jb){jurPop(jb.dataset.jur,jb);return;}
+  const ac=e.target.closest("[data-act]");if(ac){if(ac.dataset.act==="ind"){st.scale="individual";$("#selScale").value="individual";}else{st.words="plain";$("#selWords").value="plain";}refilter();const rb=$("#rolebox");rb.setAttribute("tabindex","-1");rb.focus();return;}
+  const sp=e.target.closest("[data-spec]");if(sp){e.preventDefault();const t=$("#spec"+sp.dataset.spec);if(t){const d=t.closest("details");if(d)d.open=true;t.setAttribute("tabindex","-1");t.scrollIntoView();t.focus();}return;}
+  const an=e.target.closest('a[href^="#"]');if(an){const id=an.getAttribute("href").slice(1);if(document.getElementById(id)){e.preventDefault();go(id,true);}return;}
+  const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.sort){const p=+b.dataset.sort;if(st.sort===p)st.dir=-st.dir;else{st.sort=p;st.dir=1;}master();const n=$(`[data-sort="${p}"]`);if(n)n.focus();}
+});
+function spy(){const links=[...document.querySelectorAll(".bar nav a")];if(!links.length)return;
+  const T=links.map(a=>document.getElementById(a.getAttribute("href").slice(1))),H=innerHeight,bottom=scrollY+H>=document.documentElement.scrollHeight-2;
+  let k=0;T.forEach((t,i)=>{if(t&&t.getBoundingClientRect().top<=140)k=i;});
+  if(bottom){const o=T.map((t,i)=>[t,i]).filter(([t])=>t&&t.matches("details")&&t.open&&t.getBoundingClientRect().top<H);if(o.length)k=o[o.length-1][1];}
+  links.forEach((a,i)=>{if(i===k){if(a.getAttribute("aria-current")!=="location"){a.setAttribute("aria-current","location");{const n=a.parentElement;if(a.offsetLeft<n.scrollLeft||a.offsetLeft+a.offsetWidth>n.scrollLeft+n.clientWidth)n.scrollLeft=a.offsetLeft-16;}}}else a.removeAttribute("aria-current");});}
+let raf=0;function watch(){spy();}
+addEventListener("scroll",()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;spy();});},{passive:true});addEventListener("resize",spy);document.addEventListener("toggle",spy,true);
+})();
+</script>

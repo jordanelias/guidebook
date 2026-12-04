@@ -114,7 +114,7 @@ another round of restyling.
 
 **Visual**
 - R10. Type: one sans-serif family (Helvetica/Arial class; no web fonts, no monospace), four sizes with one job each in every section: 56 (36 on phones) page title; 24 section headings, headline figures, the question and dialog titles; 16 all body text, table cells, list items and controls; 13 all secondary text (qualifiers, standard names, captions, labels, table column heads). Weights 400 and 700 only. In tables the value is 16 bold, the row label 16 regular, everything secondary 13 regular. Test: computed styles show one family, at most five sizes and two weights.
-- R11. Colour: white ground, black text, two greys, hairline grey rules; no yellow or cream tint anywhere; one accent for state only. Test: at most four text colours; no background tints except a light grey for hit rows.
+- R11. Colour: white ground, black text, two greys, hairline grey rules; no yellow or cream tint anywhere; one accent for state only. Test: at most four text colours; no background tints except a light grey for hit rows. **SUPERSEDED 2026-12-02 as to its colour clause (soft ground and ink, not black on white) BY: references/project-standards.md :: "this amount of visual contrast is painful".**
 - R12. Structure: numbered section headings with a heavy top rule and consistent spacing; a sticky nav that marks the current section; consistent hover and focus states.
 - R13. Grid: a 12-column grid, flush-left text, asymmetric layout (section titles in a left rail, content in the right nine columns), collapsing to one column below about 760 px.
 
@@ -223,7 +223,7 @@ Control order (owner, 2026-10-29): the Lens row comes first, then its pills when
 
 ## 11. Addendum: navigation legibility (owner, 2026-10-30)
 Owner: "ensure that minimalism does not come at the expense of readability/legibility especially as it pertains to accessibility practices for website navigation."
-- R16. Navigation (breadcrumb, section nav, skip links, disclosure and sort controls) is at least as large and as dark as body text (16 px or larger, near-black on white, or the dark-scheme equivalent); the current location is marked at page load; control state (open, closed, sorted, pressed) is visible without relying on small grey glyphs; targets are at least 44 px high on touch screens. Tenet: minimalism removes decoration, never legibility or state cues.
+- R16. Navigation (breadcrumb, section nav, skip links, disclosure and sort controls) is at least as large and as dark as body text (16 px or larger, near-black on white, or the dark-scheme equivalent); the current location is marked at page load; control state (open, closed, sorted, pressed) is visible without relying on small grey glyphs; targets are at least 44 px high on touch screens. Tenet: minimalism removes decoration, never legibility or state cues. **SUPERSEDED 2026-12-02 as to its colour clause (soft ground and ink, not black on white) BY: references/project-standards.md :: "this amount of visual contrast is painful".**
 - Pills are allowed if used judiciously (filter options, applied filters); decorative or status pills remain the trope to avoid.
 - Defects against these rules are listed in `audits/spec-page-design-defects-2026-10-30.md` section E.
 
@@ -235,3 +235,24 @@ Owner: "ensure that minimalism does not come at the expense of readability/legib
 - "Covered" means read, extracted and verified; the page now says "read, none yet verified" and lists uncovered jurisdictions as "not yet read".
 - Two lenses exist: audience and disability. The audience lens is not yet built on the v3 page.
 - All spec pages now live in `site/specs/` (the root `specs/` folder was removed; `index.html` links and the e-08 exemplar's relative paths were updated).
+
+## 13. Addendum: render acceptance rules from the ramp render pilot (2026-12-04)
+
+Source: the lessons review in `scratchpad/session_2026-12-02-ramp-render-pilot/LESSONS.md` (an Opus report on a test case; the ramp figures are provisional and are not findings). R17 to R31 are **proposals from that review**; they bind only where the ledger entry "Owner statements 2026-12-02 and 2026-12-04" (`references/project-standards.md`) or an earlier ruling already says so, and they supersede nothing but the colour clauses of R11 and R16 marked above.
+
+- R17. Changing the reader role changes only section order, which sections are open, and register. No value, count, marker or other control changes, and none persists after another role is chosen. The roles are designer or architect, disabled reader, advocate, therapist and policymaker (owner, 2026-12-04: "Advocate is a reader role."). Test: for each role, figures and markers equal the designer's and the other controls are unchanged.
+- R18. One tuple per cell: a determination renders with the same value, comparator, marker and unit mode in the hero, tables and dialogs. Test: group renderings by specification.
+- R19. Every headline number carries a line saying what it is ("Best practice found · maximum") and its basis (stratum, weak flag, convergence-is-not-evidence caveat) in every mode.
+- R20. Counts name their denominator and follow the active filter. Test: each "(n)" equals the rendered rows after each control change.
+- R21. Non-English text carries `lang`, and either the reviewed English beside it or the words "No reviewed English rendering yet". Non-Latin scripts are never italic.
+- R22. Reordering moves DOM nodes; CSS `order` never reorders content. Test: DOM order equals visual order.
+- R23. Stacked phone tables label every cell and keep table roles. Test: aria snapshot at 390 px; a person confirms with a screen reader.
+- R24. A drawing is dimensioned in the chosen units. A slope drawn steeper than its figure says so ("vertical exaggerated"); labels never cross lines; the rise sits outside the landing. Test: a person.
+- R25. No internal identifier on the reader surface (REF-, OD-, GAP-, extraction or specification ids, stage names, hashes, lens codes) outside a collapsed "Record" or the build report. Test: regex over visible text.
+- R26. State goes in the URL (`replaceState` for filters, `pushState` for sections); print expands every section.
+- R27. One polite live region, one short sentence per change.
+- R28. A page computes nothing before the specification stage (owner, 2026-12-04: "Do not compute until specification stage."). The hero is the determination as specification computed it; readings are listed, with no minimum, mode, median, maximum or other summary of code figures computed by the page. Test: the builder holds no eligibility rule and no aggregation.
+- R29. Counter-evidence that finds a shown figure insufficient sits beside that figure.
+- R30. Non-text comparison marks are at least 3:1 against their neighbours, or outlined, inside the softer palette.
+- R31. A jurisdiction's coupled limits render as one rule per row (gradient, going, rise), grouped by the source's condition edges, never as independent "bests".
+- R32. Tier and evidence-state chips may be coloured (owner, 2026-12-04: "Yes, use colour chips."); decorative pills are still avoided.
