@@ -9118,3 +9118,9 @@ DATE: 2026-12-02 — owner statement, relayed in session and recorded on contact
 
 CORRECTION 2026-12-02 to "Owner statement 2026-12-02 — Taiwan is Chinese": the owner said at once that the statement was misread. *"tw does NOT sit under china. it just uses Chinese for language."* Taiwan is not a sub-national code of `CN`; the `TW` row stays a `country`, as admitted by "Owner statement 2026-12-02 — Taiwan (TW) is added to the base jurisdictions". The entry's SUPERSEDES line and its pending ACTION are void: nothing was written under them. "Chinese" is the language, `ZH`. Whether `TW` holds a `lang_jur_map` pair (`ZH`) and whether it is in scope were not said and are open.
 DATE: 2026-12-02 — owner correction, relayed in session and recorded on contact per CLAUDE.md rule 0.
+
+## Owner answer 2026-12-02 — Taiwan (TW) gets a Chinese language pair
+"Yes, Taiwan gets a Chinese language pair."
+Answers the question whether `TW` should hold a `ZH` pair in `lang_jur_map`, and if so its scope and role, asked after the correction that Taiwan does not sit under China and "just uses Chinese for language". The question was put as one, and "yes" is read as yes to all of it: the pair, `PRIMARY` (Chinese being the language Taiwan uses), and `in-scope` (the proposer's reading; the owner named no scope or role of their own).
+ACTION: `TW`/`ZH` admitted through `db.py add-lang-jur-pair --role PRIMARY` and set `in-scope` through `set-pair-scope`, with this entry's heading as `--approval-ref`. No claim is made about script or variety; the owner said "Chinese".
+DATE: 2026-12-02 — owner answer, relayed in session and recorded on contact per CLAUDE.md rule 0.
