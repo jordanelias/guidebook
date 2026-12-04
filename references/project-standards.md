@@ -9115,3 +9115,6 @@ Said after `TW` was admitted to `base_jurisdictions` as a `country` ("Owner stat
 SUPERSEDES: the kind of the `TW` row (`country`) in "Owner statement 2026-12-02 — Taiwan (TW) is added to the base jurisdictions"; the owner's instruction to add Taiwan stands.
 ACTION (pending, not yet done): re-record Taiwan as a sub-national code with `CN` as parent. The code, and the way to retire the `country` row (no verb deletes a `base_jurisdictions` row), are open; the one `term_aliases` row that carries `TW` is read after that.
 DATE: 2026-12-02 — owner statement, relayed in session and recorded on contact per CLAUDE.md rule 0.
+
+CORRECTION 2026-12-02 to "Owner statement 2026-12-02 — Taiwan is Chinese": the owner said at once that the statement was misread. *"tw does NOT sit under china. it just uses Chinese for language."* Taiwan is not a sub-national code of `CN`; the `TW` row stays a `country`, as admitted by "Owner statement 2026-12-02 — Taiwan (TW) is added to the base jurisdictions". The entry's SUPERSEDES line and its pending ACTION are void: nothing was written under them. "Chinese" is the language, `ZH`. Whether `TW` holds a `lang_jur_map` pair (`ZH`) and whether it is in scope were not said and are open.
+DATE: 2026-12-02 — owner correction, relayed in session and recorded on contact per CLAUDE.md rule 0.
