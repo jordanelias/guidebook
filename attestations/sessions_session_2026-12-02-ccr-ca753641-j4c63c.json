@@ -1,0 +1,29 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-02-ccr-ca753641-j4c63c",
+ "artifact": "sessions/session_2026-12-02-ccr-ca753641-j4c63c.md",
+ "doctrine_sha": "0f2f525",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-02-ccr-ca753641-j4c63c.md",
+   "reason": "This attestation covers the record of a research batch on parameters 12 and 13 that read six code sources through the sanctioned writers, was attacked by a read-only critic from a different model (pass 13, twelve sustained findings, two repaired by a second migration, ten left PROVISIONAL-DISPUTED as uncorrectable by any verb), and whose gate reads NON-COMPLIANT on one rule, R16-scan, by deliberate waiver."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The catalogue-mode reading (R16-scan) was not done for any of the six admitted sources; only ramp, landing and rise clauses were read. Recording a catalogue scan would have claimed more than was read."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The author of the batch ran below the Opus floor, so the eight term observations are adjudicated DEFERRED and the contested figure readings were not extracted; REF-01041's title, two French author fields and five scans' pages_read are wrong in committed rows that no verb corrects."
+  }
+ ],
+ "bias_direction": "The author searched by keyword in languages it reads unevenly and chose clauses by keyword, which favours sources whose text was reachable (prefecture and ministry mirrors, a 2005 university copy) over the issuing bodies' own texts, and under-records Co-1 material, which no query returned.",
+ "independent_reviewer_counterclaim": "The strongest objection is that the repair by replay was chosen over patching so that the log looks clean: results_screened and several notes were written after the fetches were known, and the earlier replays' defects survive only in the overrides log; a reader of the database alone cannot see that two scratch copies were discarded.",
+ "verdict": "DEVIATION-LOGGED"
+}
