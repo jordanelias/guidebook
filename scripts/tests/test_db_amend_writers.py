@@ -3328,6 +3328,39 @@ try:
                    "sub-national one",
                    ctrl is None and not missed, f"control={ctrl!r} not refused: {missed}")
 
+            # name-jurisdiction (migration 169): fill-only; refuses a blank name, an unheld code and a named row.
+            w("UPDATE base_jurisdictions SET name_en=NULL WHERE jurisdiction_code=?", HELD24)
+            name_of = lambda c: q("SELECT name_en FROM base_jurisdictions WHERE jurisdiction_code=?", c)  # noqa: E731
+            m = refusal(db.name_jurisdiction, HELD24, " ", S)
+            record("T024-33", "name-jurisdiction refuses a blank --name and writes nothing",
+                   m is not None and "--name" in m and name_of(HELD24) == [(None,)], f"{m!r}")
+            m = refusal(db.name_jurisdiction, OTHER, "Fixture other", S)
+            record("T024-34", "...refuses a code base_jurisdictions does not hold",
+                   m is not None and "not held" in m and not name_of(OTHER), f"{m!r}")
+            m = refusal(db.name_jurisdiction, ADM, "Another land", S)
+            record("T024-35", "...refuses a row already named and leaves its name",
+                   m is not None and "already named" in m and name_of(ADM) == [("Fixture land",)], f"{m!r}")
+            d = db.name_jurisdiction(HELD24, "Fixture held", S, dry_run=True)
+            record("T024-36", "...--dry-run reports the name and writes nothing",
+                   d.get("dry_run") is True and name_of(HELD24) == [(None,)], f"{d}")
+            r = run_cli("name-jurisdiction", "--code", HELD24, "--name", " Fixture held ", "--session", S)
+            record("T024-37", "...the CLI fills a NULL name, trimmed",
+                   r.returncode == 0 and name_of(HELD24) == [("Fixture held",)],
+                   f"rc={r.returncode} {r.stderr[-200:]!r}")
+            bad = {}
+            for v in (" Lead", "Trail ", ""):
+                con = sqlite3.connect(DB)
+                try:
+                    con.execute("UPDATE base_jurisdictions SET name_en=? WHERE jurisdiction_code=?", (v, HELD24))
+                    bad[v] = None
+                except sqlite3.IntegrityError as exc:
+                    bad[v] = str(exc)
+                finally:
+                    con.rollback()
+                    con.close()
+            record("T024-38", "the name_en CHECK refuses a blank or untrimmed name written any other way",
+                   all(x and "CHECK constraint failed" in x for x in bad.values()), f"{bad}")
+
             # At rest: the blocking audit re-checks every pointer (it reads dbcore.LEDGER_PATH, the
             # fixture here) and flags a row that landed without one.
             def audit(*rows):

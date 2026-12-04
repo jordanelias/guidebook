@@ -2616,8 +2616,8 @@ def main():
 
     p_nj = sub.add_parser("name-jurisdiction",
                           help="Give a held jurisdiction that has no name its English name "
-                               "(base_jurisdictions.name_en); a named row is corrected by a "
-                               "compensating migration")
+                               "(base_jurisdictions.name_en); fill-only: a wrong name is filed "
+                               "as a GAP for a correcting verb, never hand SQL")
     p_nj.add_argument("--code", required=True, help="a code base_jurisdictions holds")
     p_nj.add_argument("--name", required=True, help="the name in English, as the owner reads it")
     p_nj.add_argument("--session", required=True)
@@ -9632,7 +9632,7 @@ def name_jurisdiction(code: str, name: str, session: str, dry_run: bool = False)
     """Give a held `base_jurisdictions` row that has no name its English name (migration 169).
 
     Fill-only: a row that already has a name is refused, because a name once recorded is a fact other
-    stages may have read, and a correction is a compensating migration. The name is the owner's to read,
+    stages may have read; a correction needs its own verb (file a GAP), never hand SQL. The name is the owner's to read,
     not a vocabulary, so there is nothing to derive it from; the operator answers for it."""
     code, name = (code or "").strip(), (name or "").strip()
     if not (session or "").strip():
@@ -9646,8 +9646,9 @@ def name_jurisdiction(code: str, name: str, session: str, dry_run: bool = False)
             raise Refusal(f"name-jurisdiction: {code!r} is not held. List the codes with SELECT "
                           f"jurisdiction_code FROM base_jurisdictions. Nothing was written.")
         if row[0] is not None:
-            raise Refusal(f"name-jurisdiction: {code!r} is already named {row[0]!r}. A correction is a "
-                          f"compensating migration. Nothing was written.")
+            raise Refusal(f"name-jurisdiction: {code!r} is already named {row[0]!r}. This verb only fills; "
+                          f"a correction needs a verb that does not exist yet (file a GAP; CLAUDE.md section 4 "
+                          f"forbids hand SQL against a table the CLI reaches). Nothing was written.")
         conn.execute("UPDATE base_jurisdictions SET name_en=? WHERE jurisdiction_code=?", (name, code))
     return {"jurisdiction_code": code, "name_en": name, "dry_run": dry_run}
 
