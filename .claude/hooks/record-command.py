@@ -59,6 +59,9 @@ def open_session(root, sid=None):
     actually have a surface to review") -- a surface filed under another session's
     name is not a review surface, and it corrupts that session's frozen record too.
 
+    [2026-12-05: the derivation below is no longer applied; see the end of open_session(). What still
+    decides is a stated scratchpad/CURRENT, then the sid anchor, then the harness sid itself.]
+
     So DERIVE it instead, from a fact already stated once, with no new pointer:
 
         A SESSION IS CLOSED EXACTLY WHEN ITS RECORD sessions/<stem>.md EXISTS.
@@ -147,8 +150,12 @@ def open_session(root, sid=None):
                     return n
             except (OSError, ValueError, IndexError):
                 continue
-    openp = [n for n in pads if not (root/"sessions"/f"{n}.md").exists()]
-    return openp[-1] if openp else ""
+    # No stated CURRENT and no line of ours: return '' and let the caller file under the harness sid.
+    # The newest-open-folder inference that stood here was deleted 2026-12-05: sessions stopped writing
+    # sessions/<stem>.md, so "open" matched every old folder and the guess filed a new session's log
+    # into a merged one (twice, 2026-12-02). A visibly foreign folder name is recoverable; a plausible
+    # wrong one is not noticed.
+    return ""
 
 
 def now_ts():
