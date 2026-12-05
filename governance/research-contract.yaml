@@ -76,8 +76,9 @@ rules:
     phase: while-searching
     title: "Citation mining on admitted anchors, backward AND forward"
     hook: >-
-      Mine every CONFIRMED T1-T2 anchor backward AND forward. Depth 2-3 via
-      citation-miner; gap-driven mode is depth-1 per pass and hands off.
+      Mine every CONFIRMED T1-T2 anchor backward AND forward, depth 1 per pass
+      (citation-miner and gap-driven mode alike); what a pass finds is handed to
+      the next pass, never mined inline.
     anchor: "references/project-standards.md RULE (2026-04) 'Forward + backward citation mining mandatory for every confirmed Tier 1-2 source'; skills/citation-miner_SKILL.md; skills/gap-driven-mining_SKILL.md"
     enforcer: R2
     resolution: >-
@@ -92,6 +93,8 @@ rules:
       gap-driven mode, where discovered sources are inserted but their networks
       are explicitly handed off rather than mined inline. Both are stated so the
       apparent contradiction cannot be rediscovered as a defect.
+      SUPERSEDED 2026-12-05 as to (b): the owner ruled "Depth 1 per pass" ("Owner answers 2026-12-05 --
+      repository cleanup decisions", references/project-standards.md); "depth 2-3" is no longer the target.
 
   - id: R3
     phase: when-filing

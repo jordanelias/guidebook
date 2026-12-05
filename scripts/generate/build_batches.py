@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Derive the remediation plan's dependency batches from the task files. Reads only; writes REMEDIATION-PLAN.md.
 
-    python3 -I scratchpad/session_2026-11-12-pipeline-bidirectional-audit/build_batches.py
+    python3 -I scripts/generate/build_batches.py
 
 Nothing here is typed in: ids, titles, kinds, executors, decisions and hard dependencies come from each task
 file's own text (section 1 table; section 2 bullets 'Tasks that must be merged', 'Owner decisions' and 'Delegated
@@ -26,7 +26,7 @@ SERIAL LANE (merge in the lane's order); different lanes may be worked in parall
 import re, subprocess, datetime, collections
 from pathlib import Path
 
-ROOT = Path("/home/user/guidebook")
+ROOT = Path(__file__).resolve().parents[2]
 W = ROOT / "workplan/2026-11-12-bidirectional-pipeline"
 OUT = W / "REMEDIATION-PLAN.md"
 TASKS = sorted(f for f in (W / "tasks").glob("T-[0-9]*-*.md") if not f.name.endswith("-design.md"))
@@ -231,8 +231,8 @@ now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"
 L = []
 A = L.append
 A("# Remediation plan, in batches by dependency\n")
-A(f"_Generated {now} from the {len(tasks) + len(done)} task files ({len(tasks)} open, {len(done)} merged) at commit {sha} by `scratchpad/session_2026-11-12-pipeline-bidirectional-audit/build_batches.py`. "
-  "Nothing below is typed in: re-run the generator (`python3 -I scratchpad/session_2026-11-12-pipeline-bidirectional-audit/build_batches.py`) after any task file changes, and trust the generator over this text (CLAUDE.md rule 7a)._\n")
+A(f"_Generated {now} from the {len(tasks) + len(done)} task files ({len(tasks)} open, {len(done)} merged) at commit {sha} by `scripts/generate/build_batches.py`. "
+  "Nothing below is typed in: re-run the generator (`python3 -I scripts/generate/build_batches.py`) after any task file changes, and trust the generator over this text (CLAUDE.md rule 7a)._\n")
 A("**What this is.** The entry document for a Sonnet executor. `REMEDIATION-WORKPLAN.md` is the index (why, owner decision register, Definition of Done); `tasks/T-<id>-*.md` is the one self-contained file per task; this file says **in what order, in what groups, and where to stop.** "
   "Evidence base: `01-handshake-ledger.md` and the audit in `scratchpad/session_2026-11-12-pipeline-bidirectional-audit/audit/`.\n")
 A("## 1. How to execute\n")
