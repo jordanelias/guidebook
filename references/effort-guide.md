@@ -75,10 +75,6 @@ Per-skill effort overrides for the `/effort` parameter. `/effort` sets Claude's 
 
 | Skill | Rationale |
 |---|---|
-| find-and-replace | Mechanical string substitution |
-| github-io | Pure I/O; no judgment |
-| toc-editor | Structural change recording; Change Order generation (frontmatter and codes only) |
-| research-log-manager | Log read/write; BPC retrieval |
 
 ---
 

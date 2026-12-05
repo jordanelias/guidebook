@@ -4511,7 +4511,8 @@ if feature("T088-01", "the capture exists", HAS88, "dbcore.record_refusal"):
 
 # T088-07..: the CLI. Every place a writer says no keeps its sentence, and none of them changes its exit or its words.
 if feature("T088-07", "the capture exists", HAS88, "dbcore.record_refusal"):
-    real = REPO / "scratchpad" / (REPO / "scratchpad" / "CURRENT").read_text(encoding="utf-8").strip() / "refusals.jsonl"
+    _cur = REPO / "scratchpad" / "CURRENT"   # untracked since 2026-12-05: absent on a fresh checkout
+    real = REPO / "scratchpad" / (_cur.read_text(encoding="utf-8").strip() if _cur.exists() else "no-current-session") / "refusals.jsonl"
     size_before = real.stat().st_size if real.exists() else None
     r = cli("add-gap", "--category", "SW", "--priority", "P1", "--description", "x", "--session", "session_fixture", "--parameter", _SUCH88)
     r2 = cli("add-gap", "--category", "NEW-CATEGORY", "--priority", "P1", "--description", "x", "--session", "session_fixture")

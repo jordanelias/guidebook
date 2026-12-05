@@ -424,7 +424,8 @@ open. Do not read `slug × population` as any part of the answer: `base_taxonomy
   (`references/**`, `sessions/**`) overrides `.ignore` and returns them. "No matches" ≠ absent:
   `grep -r` and `git grep` ignore `.ignore` and find them instantly. **Never report a ruling absent
   from a search that could not have seen it.**
-- **`scratchpad/CURRENT` is the anchor for the running session, and it moves at OPEN.**
+- **`scratchpad/CURRENT` is the anchor for the running session, and it moves at OPEN. It is untracked
+  (`.gitignore`), so a fresh clone or branch starts with none and no session inherits another's; `/session-open` is its only writer.**
   `sessions/LATEST` and `LATEST-RESEARCH` move at CLOSE, so **both name the PREVIOUS session for the
   whole life of the current one.** Anything needing "the session running now" reads `CURRENT`. Set it
   when you create the batch folder. **It also goes stale when your PR merges mid-session** — the
@@ -435,9 +436,9 @@ open. Do not read `slug × population` as any part of the answer: `base_taxonomy
   `adversarial_pass_recorded`, RC4) scopes to zero rows on the mismatch and reports green.
   **THE SCRATCHPAD FOLDER MUST BE NAMED IDENTICALLY TO `CURRENT`'S CONTENT, not just similarly** —
   `.claude/hooks/record-command.py`'s `open_session()` requires `(scratchpad/<CURRENT content>).is_dir()`
-  to be literally true, or it falls through to a same-harness-sid fallback that can (and did,
-  2026-09-27) misfile the command log into an unrelated PAST session's directory for as long as the
-  mismatch stands. Changing `CURRENT`'s content without renaming the folder to match breaks routing
+  to be literally true, or it falls through to the sid anchor and then to `scratchpad/<harness sid>/`: a
+  visibly foreign folder, never a guessed one (the newest-open-folder guess misfiled the log on 2026-09-27
+  and 2026-12-02, and was deleted). Changing `CURRENT`'s content without renaming the folder to match breaks routing
   immediately, silently, and the misrouted lines have to be found by `session_id` and moved by hand
   afterward — rename the folder in the SAME action that changes `CURRENT`.
 - **`git rebase` and `git checkout -B` are blocked in this harness** as history-rewriting. When a

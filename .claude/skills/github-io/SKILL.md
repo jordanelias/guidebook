@@ -1,1 +1,0 @@
-../../../skills/github-io_SKILL.md

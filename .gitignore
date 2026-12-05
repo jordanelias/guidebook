@@ -53,3 +53,10 @@ scratchpad/**/*.db*
 retrieval-log/session_2026-11-06-base-vocabulary-review/*
 !retrieval-log/session_2026-11-06-base-vocabulary-review/manifest.jsonl
 scratchpad/session_2026-11-06-base-vocabulary-review/terminology-pass/*/text/
+
+# SQLite sidecars of the archived read-only corpus (a read-only open recreates them; never work product).
+_archived/data/*.db-shm
+_archived/data/*.db-wal
+
+# One session's pointer, written by /session-open in the running container; tracked, every branch inherited the last one.
+scratchpad/CURRENT

@@ -80,8 +80,8 @@ try:
     # would pass without testing anything -- which is how it was first written.
     build(tmp, {"session_2026-08-24-mine": (None, OPEN),
                 "session_2026-08-25-closed": (None, CLOSED)})
-    record("S01", "a closed session is never written into, even when it is newest",
-           open_session(tmp, "SID-A") == "session_2026-08-24-mine",
+    record("S01", "no stated CURRENT and no line of ours: nothing is guessed, however many folders are open or closed",
+           open_session(tmp, "SID-A") == "",
            f"got {open_session(tmp, 'SID-A')!r}")
 
     build(tmp, {"session_2026-08-25-mine": ([{"session_id": "SID-A"}], OPEN)})
@@ -97,11 +97,11 @@ try:
     record("A01", "REGRESSION: a session survives writing its own close-out record",
            open_session(tmp, "SID-A") == "session_2026-08-25-mine",
            f"got {open_session(tmp, 'SID-A')!r} — fell back to a stale open session")
-    record("A02", "and without the anchor it demonstrably would not have",
-           open_session(tmp, None) == "session_2026-08-21-stale-neverclosed",
-           "the guess no longer reproduces the failure this test pins")
-    record("A03", "a NEW session does not inherit an anchored directory",
-           open_session(tmp, "SID-B") == "session_2026-08-21-stale-neverclosed",
+    record("A02", "and without the anchor nothing is guessed (the newest-open inference was deleted 2026-12-05)",
+           open_session(tmp, None) == "",
+           "a guess came back")
+    record("A03", "a NEW session inherits neither an anchored directory nor a guessed one",
+           open_session(tmp, "SID-B") == "",
            f"got {open_session(tmp, 'SID-B')!r}")
 
     # ── R: never raise. This runs on every Bash call; an exception here would be
