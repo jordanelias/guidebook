@@ -9499,3 +9499,19 @@ SUPERSEDES: workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-require
 CONDITION: any session designing, critiquing, testing or rebuilding a rendered page, or asking whether the pilot's determinations stand.
 ACTION: (1) Apply readings 1 to 10; the render rules R17 to R32 are in `workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md` section 13. (2) Ask the owner the open question in reading 6. (3) Treat the pilot's scratch determinations as never to be emitted.
 DATE: 2026-12-04 — owner statements of 2026-12-02 and 2026-12-04, relayed in session and recorded after the fact per CLAUDE.md rule 0; reading 7 is a delegated resolution.
+
+## Owner answers 2026-12-05 — repository cleanup decisions
+Eleven closed questions put to the owner after the repository audit; each answer is the option the proposer recommended. The owner's selections, verbatim from the prompt's option labels:
+1. Scratchpad folder naming: "Session stem". `scratchpad/<session_YYYY-MM-DD-slug>` identical to `CURRENT`; the `pr-<n>-<slug>` convention and "open the PR first" are superseded (rule 9 stands).
+2. Session records: "No, derive it". A `sessions/<stem>.md` is no longer required for every session; the session a gate examines is derived from the changeset's data migrations (rule 8), and `sessions/LATEST-RESEARCH` is retired.
+3. Live plan: "Yes, with the DR's rules". `workplan/2026-11-12-bidirectional-pipeline/REMEDIATION-PLAN.md` sets the order of work and `decisions/DR-2026-08-19-research-restart-operative-instrument.md` keeps governing the rules; its "no successor plan" clause is superseded as to that plan.
+4. Prior-version `references/` corpus: "Delete after the sweep". Delete each file with no live caller (toc.md, connections/, prior-version methodology files, duplicates); the three verified-sources JSON files the `terms.catalogue` CHECK names, and anything code reads, stay.
+5. The 17 codes in `lang_jur_map` that `base_jurisdictions` lacks (AR AT CL CO CR CY EC ET GH GT MA MX PE PH TH TZ UY): "Delete the map rows".
+6. CODEOWNERS: "Add both" (`/.claude/` and `/skills/`).
+7. The claude.ai chat surface: "Yes, retired". `scripts/bootstrap.sh` and the project-instructions paragraph that fetches it are removed, and the architecture file's surface description is rewritten or removed.
+8. Citation-mining depth (research contract R2): "Depth 1 per pass". R2's "depth 2-3" is superseded; deeper levels are separate passes.
+9. Old workplans and ACTIVE-labelled architecture files: "Delete those with no caller".
+10. Jurisdiction names in `base_jurisdictions.name_en`: "Right as they are".
+11. Repository weight (transcripts, retrieval-log): "Nothing now".
+SUPERSEDES: `scratchpad/README.md`'s `pr-<n>-<slug>` directive of 2026-09-02, as to naming and PR timing; the "UN"/"depth 2-3" wording of research contract R2; the DR-2026-08-19 "no successor" clause as to REMEDIATION-PLAN.
+DATE: 2026-12-05 — owner answers, relayed in session and recorded on contact per CLAUDE.md rule 0.
