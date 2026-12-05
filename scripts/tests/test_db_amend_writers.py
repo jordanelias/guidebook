@@ -3108,6 +3108,18 @@ try:
         DECL0 = dbcore.declared_jurisdictions()
         MAP24 = sorted({j for (j,) in q("SELECT DISTINCT jurisdiction FROM lang_jur_map")})
         UNHELD = [j for j in MAP24 if j not in DECL0]
+        # The live map holds no unheld jurisdiction once the owner's 2026-12-05 removal ran, so the fixture
+        # supplies the two probe pairs itself, in its own copy, rather than relying on live drift.
+        if len(UNHELD) < 2:
+            _fx = sqlite3.connect(DB)
+            for _c in ("ZQ", "ZR"):
+                if _c not in UNHELD:
+                    _fx.execute("INSERT INTO lang_jur_map (language, jurisdiction, role, notes, scope_status) "
+                                "VALUES ('EN', ?, 'PRIMARY', 'fixture T024 probe', NULL)", (_c,))
+            _fx.commit()
+            _fx.close()
+            MAP24 = sorted({j for (j,) in q("SELECT DISTINCT jurisdiction FROM lang_jur_map")})
+            UNHELD = [j for j in MAP24 if j not in DECL0]
         ADM, OTHER = (UNHELD + [None, None])[:2]
         # The two probe codes must be OWED (scope_status NULL) for coverage to list them unreachable. The live map
         # scopes every unheld pair out (2026-12-02), so the fixture re-owes the two it uses, in its own copy only.
