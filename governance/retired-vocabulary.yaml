@@ -415,7 +415,6 @@ entries:
       - "governance/evidence-methodology.md"      # carries the D-0157 amendment banner
       - "governance/co1-operational.md"           # ditto
       - "skills/integrity-protocol_SKILL.md"      # narrates the incident as a lesson
-      - "skills/evidence-metadata-rehabilitation_SKILL.md"
       - "skills/gap-driven-mining_SKILL.md"
       - "skills/reasoning-doc-citations_SKILL.md"
       # B — the token is still correct here
@@ -441,7 +440,6 @@ entries:
       - "governance/evidence-methodology.md"      # carries the D-0157 amendment banner
       - "governance/co1-operational.md"           # ditto
       - "skills/integrity-protocol_SKILL.md"      # narrates the incident as a lesson
-      - "skills/evidence-metadata-rehabilitation_SKILL.md"
       - "skills/gap-driven-mining_SKILL.md"
       - "skills/reasoning-doc-citations_SKILL.md"
       # B — the token is still correct here
@@ -470,7 +468,6 @@ entries:
       - "governance/evidence-methodology.md"      # carries the D-0157 amendment banner
       - "governance/co1-operational.md"           # ditto
       - "skills/integrity-protocol_SKILL.md"      # narrates the incident as a lesson
-      - "skills/evidence-metadata-rehabilitation_SKILL.md"
       - "skills/gap-driven-mining_SKILL.md"
       - "skills/reasoning-doc-citations_SKILL.md"
       # B — the token is still correct here
@@ -496,7 +493,6 @@ entries:
       - "governance/evidence-methodology.md"      # carries the D-0157 amendment banner
       - "governance/co1-operational.md"           # ditto
       - "skills/integrity-protocol_SKILL.md"      # narrates the incident as a lesson
-      - "skills/evidence-metadata-rehabilitation_SKILL.md"
       - "skills/gap-driven-mining_SKILL.md"
       - "skills/reasoning-doc-citations_SKILL.md"
       # B — the token is still correct here
@@ -526,7 +522,6 @@ entries:
       - "governance/evidence-methodology.md"      # carries the D-0157 amendment banner
       - "governance/co1-operational.md"           # ditto
       - "skills/integrity-protocol_SKILL.md"      # narrates the incident as a lesson
-      - "skills/evidence-metadata-rehabilitation_SKILL.md"
       - "skills/gap-driven-mining_SKILL.md"
       - "skills/reasoning-doc-citations_SKILL.md"
       # B — the token is still correct here
@@ -554,7 +549,6 @@ entries:
     exempt_paths:
       # A — the paper trail for this retirement
       - "decisions/DR-2026-08-04-verification-status-is-a-standing-not-a-history.md"
-      - "skills/evidence-metadata-rehabilitation_SKILL.md"   # names it to correct it
       # B — the token is still correct here
       - "references/tooling-register.md"   # cites DR-2026-05-19 admitting it, as
                                            # the worked example of the ratification

@@ -90,7 +90,7 @@ HARVEST mode resolves GAP-CR-01 (empty bibliography). Run on assembled document 
 
 ## ENRICH Mode (CO-0006 2026-04-08)
 
-When triggered with "ENRICH" or called by research-log-manager migration pass: take one or more BPC short-keys and return fully populated rows for the BPC Key sources metadata table.
+When triggered with "ENRICH": take one or more BPC short-keys and return fully populated rows for the BPC Key sources metadata table.
 
 **Trigger:** `citation-verifier ENRICH {short-key}` or `citation-verifier ENRICH BATCH [{key1}, {key2}, ...]`
 

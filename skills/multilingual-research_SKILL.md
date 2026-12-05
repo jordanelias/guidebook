@@ -43,7 +43,7 @@ A completed language pass does not satisfy jurisdiction coverage. EN covers USA,
 
 ## Pre-Run (mandatory — every run)
 
-1\. **`research-log-manager CHECK`** — normalise slug; if COMPLETE <90 days: load BPC inline and stop. If PARTIAL: identify unsearched languages AND unsearched jurisdictions; run both. If STALE/NOT FOUND: proceed.
+1\. **`python3 scripts/db.py coverage --slug <slug>`** — normalise slug; if COMPLETE <90 days: stop. If PARTIAL: identify unsearched languages AND unsearched jurisdictions; run both. If STALE/NOT FOUND: proceed.
 
 2\. **Load native terms** — `view` the Keyword Compendium (multilingual keyword reference document in project files), Part 3, for the target slug's concept group. Extract terms for all 14 compendium-backed languages (AR/HI/ID/SW/BN have no validated compendium yet — flag their terms `[UNVERIFIED-TERMS]` per A.11). Do not generate translated terms from memory.
 
@@ -321,7 +321,7 @@ For every confirmed Tier 1–2 source found in Steps 1–3: invoke `citation-min
 
 **Non-English sources found in Steps 1–3 are not DOI-gated for citation-mining purposes.** citation-miner §2's non-DOI sub-protocol (fetch the actual document — browsing the site if you land on an org homepage first — and read its own reference list) applies regardless of language; do not skip citation-mining a source just because it lacks a DOI or isn't in an international index. Conversely, do not expect citation-miner's CrossRef/Semantic-Scholar connector path to *discover* non-English sources on its own — that path is structurally English-dominant (see citation-miner §6a). This skill's native-language search (Step 1–3 above) remains the primary mechanism for genuine non-English discovery; citation-miner mines outward from what this skill already found.
 
-**Step 5 — `research-log-manager LOG`**  
+**Step 5 — `db.py log-search` (each query, as it is run; `research-log-manager` was retired 2026-12-05)**  
 
 Mandatory. Skipping is an error. LOG is blocked until pre-LOG completeness check passes (see below).
 
@@ -335,7 +335,7 @@ Set `disposition` field in search-log entry:
 
 ## Pre-LOG Completeness Check (mandatory — executes before every LOG write)
 
-`research-log-manager LOG` must verify all of the following before writing to GitHub. Any failure is a named BLOCKER — do not write; surface the specific failing condition; user must resolve or explicitly accept the gap.
+The log must verify all of the following before the batch is captured into a data migration. Any failure is a named BLOCKER — do not write; surface the specific failing condition; user must resolve or explicitly accept the gap.
 
 1\. **Jurisdiction coverage complete** — all 46 jurisdictions present in `jurisdiction_coverage` block with a recorded status (SEARCHED · THIN · NO-DATA · NOT-RUN · PROVISIONAL-NOT-SEARCHED). A jurisdiction with no recorded status = BLOCKER; PROVISIONAL-NOT-SEARCHED is acceptable for non-priority cells (D-4.3-G).
 

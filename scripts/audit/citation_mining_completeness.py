@@ -5,7 +5,7 @@ scripts/audit/citation_mining_completeness.py
 Audit citation_mining completeness. Surfaces the GAP-283 protocol-violation pattern:
 research sessions adding Tier 1-2 evidence_sources rows without corresponding
 citation_mining rows (per standards RULE 124, mandatory mining for confirmed Tier 1-2;
-per skill citation-miner §0 and research-log-manager LOG step 6+7).
+per skill citation-miner §0).
 
 Usage:
     python3 scripts/audit/citation_mining_completeness.py

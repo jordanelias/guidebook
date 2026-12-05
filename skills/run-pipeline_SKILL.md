@@ -119,7 +119,7 @@ The catalogue every source is read against: `base_parameters` + `terms`/`term_al
 ## 2. research — by topic, across languages and jurisdictions *(skipped by `from-evidence`)*
 - Coverage is slug × bucket member, bounded by Scope above. In-language terms come from `term_aliases` and the source's
   own words (R11); never from memory or back-translation. Co-1 / T2 / Co-2 first (R1). Skills: `multilingual-research`,
-  `functional-deficit-researcher`, `research-log-manager`.
+  `functional-deficit-researcher`.
 - **Log every query before screening:** `log-search --prior-expectation … --slug … --language … --jurisdiction …`
   (R8). A search names what it looked for (`--slug`, `--parameter` or `--mined-ref-id`); `--slug` must exist and
   `--parameter` must be active. `--language` is a two-letter code from `lang_jur_map` (derive: `SELECT DISTINCT
