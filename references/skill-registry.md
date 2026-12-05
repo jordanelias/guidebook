@@ -70,12 +70,11 @@ Triggers and protocols live in the skill file itself.
 ## All active skills
 
 ```
-adversarial-research   cross-population-conflict-mapper  functional-deficit-researcher  research-log-manager
-bibliography-compiler  cross-reference-resolver          gap-driven-mining              run-pipeline
+adversarial-research   content-gap-analyzer              functional-deficit-researcher  prose-style-checker
+bibliography-compiler  cross-population-conflict-mapper  gap-driven-mining              run-pipeline
 citation-miner         doctrine-recheck                  integrity-protocol             session-consolidator
 citation-verifier      economics-researcher              jurisdiction-tracker           supersession-audit
-connection-discovery   evidence-auditor                  multilingual-research          toc-editor
-content-gap-analyzer   find-and-replace                  prose-style-checker            voice-style
+connection-discovery   evidence-auditor                  multilingual-research          voice-style
 ```
 
 ## Retired rule identifiers
@@ -85,8 +84,10 @@ Names that were skills and are still cited as rule identifiers by committed atte
 ```
 audit-consolidator
 connection-auditor
+find-and-replace
 guidebook-auditor
 relational-integrity-checker
+research-log-manager
 structure-auditor
 ```
 

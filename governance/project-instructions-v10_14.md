@@ -59,8 +59,6 @@ Skill assignments are governed by `references/skill-registry.md`. Skills that PI
 
 - `run-pipeline` — runs a multi-stage pipeline (variant `from-evidence`); a session opens with `/session-open` then `/orient` (replaces `workplan-orchestrator`, retired 2026-11-06)
 - `session-consolidator` — runs at session close per `<session_close>` below
-- `research-log-manager` — per standing rule #4 (`CHECK` before research, `LOG` after)
-- `toc-editor` — per standing rule #3 for structural changes
 - `adversarial-research` — per standing rule #7 for any gap closure involving research
 - `progressive-measurement` — per standing rule #8 for any BPC item asserting a numerical specification value
 - `reasoning-doc-citations` — per standing rule #10 sub-rules 2/3 for jurisdiction-comparison cells, qualitative claims, and definitional claims in BPC reasoning documents
@@ -103,9 +101,9 @@ Project-specific rules. Preference-level rules (tone, logging, output format, et
 
 2. **Best-practice synthesis routing.** Sonnet does NOT write `best_practice_synthesis` — only Opus. Sonnet produces evidence inventories, reasoning-document drafts, and per-population logging; Sonnet queues for Opus synthesis per BPC rewrite workplan Phase E.2f. Existing BPCs with `opus_synthesis: false` carry a reduced-confidence warning.
 
-3. **Structural changes.** Anything affecting document structure (TOC, item codes, part/section nomenclature, cross-references) → invoke `toc-editor` skill first. Change Order required before structural commits.
+3. **Structural changes.** Anything affecting document structure (TOC, item codes, part/section nomenclature, cross-references) → record the owner's statement in `references/project-standards.md` first (CLAUDE.md rule 0). The `toc-editor` skill and its Change Order step were retired 2026-12-05.
 
-4. **Research log discipline.** `research-log-manager CHECK` before any slug-keyed research; `LOG` after. Project-meta research (e.g., methodology surveys for DRs) is logged inline in the session record.
+4. **Research log discipline.** `python3 scripts/db.py coverage --slug <slug>` before any slug-keyed research; `log-search` for every query, as it is run (`research-log-manager` was retired 2026-12-05). Project-meta research (e.g., methodology surveys for DRs) is logged inline in the session record.
 
 5. **Connector posture.** Connectors (PubMed, Consensus, Scholar Gateway) only when task explicitly requires research and web sources are insufficient. Default off (per preferences `<mcp_connectors>`).
 
@@ -210,7 +208,7 @@ Format: `{skill-name}: {action} [{YYYY-MM-DD HH:MM}]`
 Timestamp via `date -u`. Skill-name lowercase, hyphenated. Action concise, imperative. For governance work (PI revisions, architecture revisions, skill-registry builds) where no specific skill applies, use `governance` as the skill-name.
 
 Examples:
-- `toc-editor: add accessibility section to chapter 4 [2026-05-07 14:30]`
+- `governance: add accessibility section to chapter 4 [2026-05-07 14:30]`
 - `governance: adopt DR-2026-05-13 evidence verification methodology [2026-05-13 02:15]`
 
 CI workflow `commit-msg` (per `.github/workflows/ci.yml`) enforces this on push.

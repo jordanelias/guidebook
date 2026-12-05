@@ -153,7 +153,7 @@ rules:
     title: "Findings not smuggled into deferred_reason"
     hook: >-
       Findings go in findings_note. deferred_reason means DELIBERATELY NOT SEARCHED.
-    anchor: "search_executions schema; skills/research-log-manager_SKILL.md"
+    anchor: "search_executions schema; scripts/db.py log-search"
     enforcer: R6
 
   - id: R7
@@ -187,7 +187,7 @@ rules:
       BEFORE you run it - a prior recorded after seeing results is a rationalisation,
       not a prior (DR-2026-05-09). KEEP EMPTIES - a zero-yield search is a COMPLETED
       unit of work. Never delete or backfill them.
-    anchor: "references/project-standards.md; skills/research-log-manager_SKILL.md"
+    anchor: "references/project-standards.md; scripts/db.py log-search"
     enforcer: R8
     resolution: >-
       STATED HONESTLY 2026-10-02 (process-gap remediation plan WP12, I2). The hook's
