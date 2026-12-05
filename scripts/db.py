@@ -2649,6 +2649,15 @@ def main():
     p_sps.add_argument("--session", required=True)
     p_sps.add_argument("--dry-run", action="store_true")
 
+    p_rlp = sub.add_parser("remove-lang-jur-pair",
+                           help="Delete one scoped-out lang_jur_map pair that no search has used, after checking the ledger entry that records the owner's answer (checked and printed, not stored)")
+    p_rlp.add_argument("--language", required=True)
+    p_rlp.add_argument("--jurisdiction", required=True)
+    p_rlp.add_argument("--approval-ref", dest="approval_ref", required=True,
+                       help="the dated `## ` heading of the ledger entry that records the answer, found exactly once")
+    p_rlp.add_argument("--session", required=True)
+    p_rlp.add_argument("--dry-run", action="store_true")
+
     p_aid = sub.add_parser("add-identity",
                            help="Mint a base_taxonomy_identity code after checking the ledger entry that records the owner's approval (checked and printed, not stored: the table has no column for it)")
     p_aid.add_argument("--code", required=True, help="upper case, no space")
@@ -4157,6 +4166,10 @@ def main():
     elif args.command == "set-pair-scope":
         _emit(set_pair_scope(args.language, args.jurisdiction, args.scope_status, args.approval_ref,
                              session=args.session, dry_run=args.dry_run))
+
+    elif args.command == "remove-lang-jur-pair":
+        _emit(remove_lang_jur_pair(args.language, args.jurisdiction, args.approval_ref,
+                                   session=args.session, dry_run=args.dry_run))
 
     elif args.command == "add-identity":
         _emit(add_identity(args.code, args.display_name, args.category, args.description, args.parent,
@@ -10044,6 +10057,33 @@ def set_pair_scope(language: str, jurisdiction: str, scope_status: str, approval
                      (scope_status, language, jurisdiction))
     return {"language": language, "jurisdiction": jurisdiction, "scope_status": scope_status,
             "scope_status_was": row["scope_status"], "approval_ref": heading, "dry_run": dry_run}
+
+
+def remove_lang_jur_pair(language: str, jurisdiction: str, approval_ref: str, session: str,
+                         dry_run: bool = False):
+    """Delete one `lang_jur_map` pair, on the owner's recorded answer. Only a pair already `scoped-out` goes, and only
+    when no search names it: an in-scope or owed pair is research the project owes, and a pair a search used is
+    history. Nothing else reads a scoped-out pair, so nothing else changes."""
+    heading = _owner_approval(approval_ref, "remove-lang-jur-pair")
+    if not (session or "").strip():
+        raise Refusal("remove-lang-jur-pair: --session is required and may not be blank.")
+    with connect(dry_run) as conn:
+        row = conn.execute("SELECT scope_status FROM lang_jur_map WHERE language=? AND jurisdiction=?",
+                           (language, jurisdiction)).fetchone()
+        if row is None:
+            raise Refusal(f"remove-lang-jur-pair: the pair {language}/{jurisdiction} is not held. Nothing was written.")
+        if row["scope_status"] != "scoped-out":
+            raise Refusal(f"remove-lang-jur-pair: {language}/{jurisdiction} is {row['scope_status']!r}, not "
+                          f"'scoped-out'. Only a pair the owner scoped out is removed here (set-pair-scope first, "
+                          f"on a recorded answer). Nothing was written.")
+        used = conn.execute("SELECT COUNT(*) FROM search_executions WHERE language=? AND jurisdiction=?",
+                            (language, jurisdiction)).fetchone()[0]
+        if used:
+            raise Refusal(f"remove-lang-jur-pair: {used} search_executions row(s) name {language}/{jurisdiction}; "
+                          f"a pair a search used is history. Nothing was written.")
+        conn.execute("DELETE FROM lang_jur_map WHERE language=? AND jurisdiction=?", (language, jurisdiction))
+    return {"language": language, "jurisdiction": jurisdiction, "removed": True, "approval_ref": heading,
+            "dry_run": dry_run}
 
 
 def add_identity(code: str, display_name: str, category: str, description: str, parent: str,

@@ -3361,6 +3361,32 @@ try:
             record("T024-38", "the name_en CHECK refuses a blank or untrimmed name written any other way",
                    all(x and "CHECK constraint failed" in x for x in bad.values()), f"{bad}")
 
+            # remove-lang-jur-pair: only a scoped-out pair no search used, on an owner entry.
+            PAIR_RM = q("SELECT language, jurisdiction FROM lang_jur_map m WHERE jurisdiction NOT IN (?,?,?,?) "
+                        "AND NOT EXISTS (SELECT 1 FROM search_executions s WHERE s.language=m.language "
+                        "AND s.jurisdiction=m.jurisdiction) ORDER BY jurisdiction DESC, language LIMIT 1",
+                        ADM, OTHER, HELD24, COUNTRY24)[0]
+            w("UPDATE lang_jur_map SET scope_status='scoped-out' WHERE language=? AND jurisdiction=?", *PAIR_RM)
+            n_map = lambda: q("SELECT COUNT(*) FROM lang_jur_map")[0][0]      # noqa: E731
+            M0 = n_map()
+            m = refusal(db.remove_lang_jur_pair, "ZZ", "ZZ", H_OK, S)
+            record("T024-39", "remove-lang-jur-pair refuses a pair that is not held and writes nothing",
+                   m is not None and "not held" in m and n_map() == M0, f"{m!r}")
+            w("UPDATE lang_jur_map SET scope_status='in-scope' WHERE language=? AND jurisdiction=?", *PAIR_RM)
+            m = refusal(db.remove_lang_jur_pair, *PAIR_RM, H_OK, S)
+            record("T024-40", "...refuses a pair that is not scoped-out",
+                   m is not None and "scoped-out" in m and n_map() == M0, f"{m!r}")
+            w("UPDATE lang_jur_map SET scope_status='scoped-out' WHERE language=? AND jurisdiction=?", *PAIR_RM)
+            m = refusal(db.remove_lang_jur_pair, *PAIR_RM, H_DELEG, S)
+            record("T024-41", "...refuses a delegated resolution as the approval",
+                   m is not None and n_map() == M0, f"{m!r}")
+            d = db.remove_lang_jur_pair(*PAIR_RM, H_OK, S, dry_run=True)
+            record("T024-42", "...--dry-run reports it and writes nothing",
+                   d.get("dry_run") is True and n_map() == M0, f"{d}")
+            db.remove_lang_jur_pair(*PAIR_RM, H_OK, S)
+            record("T024-43", "...deletes exactly the one scoped-out, unused pair",
+                   n_map() == M0 - 1 and not q("SELECT 1 FROM lang_jur_map WHERE language=? AND jurisdiction=?", *PAIR_RM))
+
             # At rest: the blocking audit re-checks every pointer (it reads dbcore.LEDGER_PATH, the
             # fixture here) and flags a row that landed without one.
             def audit(*rows):
