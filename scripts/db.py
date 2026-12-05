@@ -307,7 +307,7 @@ def next_gap_id() -> str:
 
 # The open half of gaps.status. The column's CHECK is `status LIKE 'OPEN%' OR status LIKE 'CLOSED%'`, a
 # prefix pair with no IN list, so `dbcore.check_values` reads nothing from it; this is that CHECK's own
-# predicate, and it is the one `get_open_gaps` and `bootstrap.sh` already use.
+# predicate, and it is the one `get_open_gaps` already uses.
 _OPEN_GAP = "status LIKE 'OPEN%'"
 
 

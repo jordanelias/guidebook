@@ -466,7 +466,6 @@ open. Do not read `slug × population` as any part of the answer: `base_taxonomy
 - **PI versioning is intentional** — the numerically highest `governance/project-instructions-v*.md`
   (`ls governance/project-instructions-v*.md | sort -V | tail -1`; plain `sort` picks the wrong one) is live
   and legitimately lags doctrine. Prefer `references/project-standards.md` and recent DRs.
-- **Don't run `scripts/bootstrap.sh`** — PAT-gated, for the claude.ai surface.
 - **TWO TRACKED FILES APPEND ON EVERY TURN, so any "is the tree clean?" gate is
   unsatisfiable while a session is live.** `transcripts/harness_*/main.jsonl` grows
   whenever the agent writes anything and `scratchpad/<session>/commands.jsonl` grows

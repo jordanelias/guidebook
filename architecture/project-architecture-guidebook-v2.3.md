@@ -6,7 +6,7 @@ This file describes how the Guidebook project is structured, where things belong
 
 <identity>
 **Project:** Accessible Built Environments Guidebook — a reference document on architecture, accessibility, and built environment standards.
-**Surface:** claude.ai chat with Code Interpreter.
+**Surface:** Claude Code (cloud sessions). The claude.ai chat surface and its bootstrap block were retired by the owner on 2026-12-05.
 **Repository convention:** single primary author; main branch protected by CI; data layer is authoritative.
 </identity>
 
@@ -88,19 +88,6 @@ The SQLite database at `data/guidebook.db` is the single source of truth for pro
 **FK integrity.** `PRAGMA foreign_keys = ON` at session start; `PRAGMA foreign_key_check` returns empty on a healthy DB. Migrations that bulk-load may toggle FK enforcement off within their script body and back on at exit, but must leave the DB in a referentially-consistent state.
 </data_layer_pattern>
 
-<bootstrap_pattern>
-Each session loads project context via a bootstrap block at the start of the PI. The bootstrap pulls files from GitHub, queries `data/guidebook.db` for current state, and prints a status summary.
-
-**Constraints.**
-- Halt on critical fetch failure; log `[GAP: <filename> — not present]` on non-critical failure.
-- Total runtime budget: under 30 seconds. Total line count: under 100 lines.
-- Use `gh` CLI when available; fall back to `curl` with PAT.
-
-When bootstrap grows past these budgets, extract the heaviest portion (typically SQLite state queries) to a `bootstrap-status` skill and leave a thin caller in PI.
-
-**Bootstrap-exempt operations.** Pure governance work on PI / preferences / architecture themselves; tooling questions not touching repo state; workflow conversations that do not touch repo content.
-</bootstrap_pattern>
-
 <conflict_resolution>
 | # | Situation | Resolution |
 |---|---|---|
@@ -120,7 +107,6 @@ When bootstrap grows past these budgets, extract the heaviest portion (typically
 
 **PI growth.** PI standing rules describe rules, not state. State content — "current AUTHOR-TITLE-ONLY counts," retraction banners, session-specific commentary — belongs in DRs, audit scripts, or the DB. When PI exceeds its size budget, audit for state content that should move out. The budget is set in the PI itself, not here.
 
-**Bootstrap growth.** When bootstrap exceeds its budgets in `<bootstrap_pattern>`, extract to a skill.
 
 **Shipping a new audit script.** Place at `scripts/audit/<name>.py` following the style in `<enforcement_spectrum>`. Reference from the corresponding PI standing rule. If blocking-in-CI, add a job to the appropriate workflow.
 
@@ -134,5 +120,5 @@ When bootstrap grows past these budgets, extract the heaviest portion (typically
 </migration_and_growth>
 
 <scope_assumptions>
-The architecture currently assumes a single primary author, single deployment surface (claude.ai chat), and no concurrent contributors. Pre-commit hooks (level 5 enforcement), multi-surface PI specialization, and contributor-coordination mechanics are out of scope until those assumptions change.
+The architecture currently assumes a single primary author, single deployment surface (Claude Code), and no concurrent contributors. Pre-commit hooks (level 5 enforcement), multi-surface PI specialization, and contributor-coordination mechanics are out of scope until those assumptions change.
 </scope_assumptions>

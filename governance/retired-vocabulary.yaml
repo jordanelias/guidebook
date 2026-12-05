@@ -347,7 +347,6 @@ entries:
       - "CLAUDE.md"
       - "scripts/audit/db_path_env_audit.py"
       # Correct uses of a scratch path, which is what /tmp is for:
-      - "scripts/bootstrap.sh"            # downloads a COPY of the DB and reads it
       - "scripts/tests/**"                # fixture DBs
     note: >-
       This is stale context that ACTIVELY MISLEADS rather than merely ageing: a

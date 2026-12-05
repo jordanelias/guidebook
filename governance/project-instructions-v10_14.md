@@ -173,24 +173,7 @@ Project-specific rules. Preference-level rules (tone, logging, output format, et
 </standing_rules>
 
 <bootstrap>
-Run at session start, before project-specific work. PI declares the trigger; bootstrap mechanics live in `scripts/bootstrap.sh` in the repo and update via ordinary commits per architecture v2.3 `<bootstrap_pattern>` extraction guidance.
-
-```bash
-#!/usr/bin/env bash
-# Guidebook bootstrap thin caller — PI v10.14. Loads scripts/bootstrap.sh from main.
-set -uo pipefail
-PAT=$(sed -E 's/^`//; s/`$//' /mnt/project/GitHub_pat | tr -d '\n')
-export PAT REPO="jordanelias/guidebook"
-curl -fsSL -H "Authorization: Bearer $PAT" \
-  "https://raw.githubusercontent.com/${REPO}/main/scripts/bootstrap.sh" | bash
-```
-
-**Bootstrap-exempt** (proceed without bootstrap):
-- Review/fix of these instructions, preferences, or architecture spec themselves
-- Pure tooling questions not touching repo state
-- Workflow conversation that does not touch repo content
-
-If unsure, bootstrap.
+Retired 2026-12-05 ("Owner answers 2026-12-05 — repository cleanup decisions", `references/project-standards.md`): the claude.ai chat surface is gone, and with it the PAT-fetched `scripts/bootstrap.sh`. A session starts as CLAUDE.md §1 says: `bash .claude/hooks/ensure-deps.sh`, then `/orient`.
 </bootstrap>
 
 <session_close>
