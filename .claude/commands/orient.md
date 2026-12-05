@@ -30,8 +30,8 @@ Read, in this order, and only these:
 `_archived/`, `audits/` and `versions/` from ripgrep and the Grep
 tool, and owner rulings live overwhelmingly in `sessions/` — use `grep -r` or
 `git grep`, and never report a ruling absent from a search that could not have
-seen it. `sessions/LATEST` and `LATEST-RESEARCH` move at CLOSE, so both name the
-PREVIOUS session all session long.
+seen it. There are no `sessions/LATEST` or `LATEST-RESEARCH` pointers (deleted 2026-12-05); the research session a gate
+examines is derived from the newest `evidence_sources` row.
 
 Report: what state the pipeline is in, what the live blockers are, and the single
 next action. State assumptions inline. Do not produce a plan document unless I

@@ -888,10 +888,10 @@ checks:
 # the corpus-wide posture all pass as this lands — verify rather than trust that, it is the whole
 # precondition for the level.
 #
-# THE POINTER IS LATEST-RESEARCH AND ITS LAG IS A FEATURE HERE. It moves at CLOSE, so for the whole
-# life of a running session it names the PREVIOUS one (CLAUDE.md §7). A PR opened mid-batch is
-# therefore gated on the last CLOSED batch, and the new one is gated once its pointer moves — which
-# is exactly when a batch claims to be done.
+# THE POINTER IS LATEST-RESEARCH AND IT IS DERIVED (owner, 2026-12-05): the session that wrote the
+# newest evidence_sources row (scripts/run_checks.py latest_research_session). There is no
+# sessions/LATEST-RESEARCH file. A PR is gated on the newest admitting session, its own once it admits
+# a source, and a batch merged unfinished keeps the gate red until it is finished.
 #
 # THE '.md' TRAP THIS WOULD HAVE WALKED INTO. @SESSION@ is substituted from the pointer file, and
 # pointer files carry '.md' while the DB stores the bare stem. `--session` is interpolated into

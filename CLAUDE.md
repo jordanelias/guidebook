@@ -426,8 +426,8 @@ open. Do not read `slug × population` as any part of the answer: `base_taxonomy
   from a search that could not have seen it.**
 - **`scratchpad/CURRENT` is the anchor for the running session, and it moves at OPEN. It is untracked
   (`.gitignore`), so a fresh clone or branch starts with none and no session inherits another's; `/session-open` is its only writer.**
-  `sessions/LATEST` and `LATEST-RESEARCH` move at CLOSE, so **both name the PREVIOUS session for the
-  whole life of the current one.** Anything needing "the session running now" reads `CURRENT`. Set it
+  There are no `sessions/LATEST` or `LATEST-RESEARCH` pointers (deleted 2026-12-05); the research session a
+  gate examines is derived from the newest `evidence_sources` row. Anything needing "the session running now" reads `CURRENT`. Set it
   when you create the batch folder. **It also goes stale when your PR merges mid-session** — the
   folder it names is then a merged PR's, and your command log appends to someone else's record until
   you move it, with the folder, in one action. **`CURRENT` holds the DB SESSION STEM**

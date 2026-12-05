@@ -54,6 +54,7 @@ enforced by scripts/audit/db_path_env_audit.py.
 import argparse
 import os
 import re
+import sqlite3
 import subprocess
 import sys
 import time
@@ -185,8 +186,27 @@ def changed_paths(base):
     return [p for p in (result.stdout + untracked).splitlines() if p.strip()]
 
 
+def latest_research_session():
+    """The research session, DERIVED (owner, 2026-12-05, "No, derive it"): the session that wrote the newest
+    evidence_sources row, as a pointer-style name ('<stem>.md'). It replaces sessions/LATEST-RESEARCH, a file that
+    moved only at CLOSE and so stopped moving when sessions stopped closing. '' when the table holds no row."""
+    db = os.environ.get("GUIDEBOOK_DB_PATH") or os.path.join(REPO_ROOT, "data", "guidebook.db")
+    try:
+        con = sqlite3.connect(f"file:{db}?mode=ro", uri=True)
+        try:
+            row = con.execute("SELECT created_by_session FROM evidence_sources "
+                              "WHERE created_by_session LIKE 'session_%' ORDER BY ref_id DESC LIMIT 1").fetchone()
+        finally:
+            con.close()
+    except sqlite3.Error:
+        return ""
+    return (row[0][:-3] if row[0].endswith(".md") else row[0]) + ".md" if row else ""
+
+
 def read_pointer(name=DEFAULT_SESSION_POINTER):
     """Session named by one of the pointers, or '' when it is absent."""
+    if name == "LATEST-RESEARCH":
+        return latest_research_session()
     try:
         with open(SESSION_POINTERS[name], encoding="utf-8") as fh:
             return fh.read().strip()

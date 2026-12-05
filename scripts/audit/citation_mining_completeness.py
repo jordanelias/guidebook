@@ -45,20 +45,9 @@ import sys
 DEFAULT_DB = os.environ.get("GUIDEBOOK_DB_PATH", "data/guidebook.db")
 
 def _latest_hint():
-    """What the session pointers currently name — for the mis-scoped-session error.
-
-    Reports BOTH pointers since the W4 split. This gate is fed LATEST-RESEARCH;
-    quoting LATEST alone in its error would send the reader to the wrong file.
-    """
-    repo = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-    out = []
-    for name in ("LATEST-RESEARCH", "LATEST"):
-        try:
-            with open(os.path.join(repo, "sessions", name)) as f:
-                out.append(f"sessions/{name}={f.read().strip().splitlines()[0]!r}")
-        except Exception:
-            out.append(f"sessions/{name}=unreadable")
-    return "; ".join(out)
+    """Where the gate's session comes from — for the mis-scoped-session error. Derived since 2026-12-05."""
+    return ("the research session is derived from the newest evidence_sources row "
+            "(scripts/run_checks.py latest_research_session); there is no sessions/LATEST-RESEARCH file")
 
 
 def session_keys(session):
