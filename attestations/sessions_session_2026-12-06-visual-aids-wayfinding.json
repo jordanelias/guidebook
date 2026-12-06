@@ -29,9 +29,13 @@
     {
       "rule": "source-discipline",
       "reason": "Readings are recorded partial, not full; a reCAPTCHA page was registered as a derived text under REF-00522; one extraction (268) carries a lens basis text from the wrong clause; one Korean extraction (271) carried the wrong item number and was retired. All four are listed in the record."
+    },
+    {
+      "rule": "source-discipline",
+      "reason": "The first migration shipped with the five HIGH findings uncorrected; the repair is a second migration because the first was applied and migrations are immutable. Searches and scans cannot be rewritten, only annotated."
     }
   ],
   "bias_direction": "Toward reading a code's tactile and sign provisions as if they were the topic. The record states that nine of the in-scope languages were not searched and that R1's Co-1 query found no Co-1 source.",
-  "independent_reviewer_counterclaim": "That four parameters were minted from three codes and two of them (character height, mounting height) restate US ADA figures that one Singapore clause echoes; convergence of codes is not evidence. Sustained: no direction is set and no determination computed.",
+  "independent_reviewer_counterclaim": "Raised by an independent antagonist agent on commit b884402 (21 findings, 5 HIGH): scoping review filed as T2; 'no block dimensions' false of a held Korean annex; false account of the retired lead REF-00393; UK and IE named as searched but not searched; Co-1 query not aimed at blind people. Sustained; repaired where a writer allows in the second data migration, the rest stated in the record and in GAP-395 to GAP-399.",
   "verdict": "DEVIATION-LOGGED"
 }
