@@ -29,8 +29,8 @@ confirmed **Tier 1-2** (not T1-T3), both corrected at the contract on 2026-08-01
 
 CHECKS (each maps to a documented rule and to the observed violation that motivates it):
 
-  R1  Co-1 / Co-2 LIVED EXPERIENCE pass.  multilingual-research_SKILL Step 1 is "Co-1 / Tier 2 /
-      Co-2 pass (first; no exceptions)"; tier-system makes Co-1 CO-PRIMARY with T1 (CRPD Art 4.3).
+  R1  Co-1 / Co-2 LIVED EXPERIENCE pass.  research contract R1 is "Co-1 / T2 / Co-2 pass FIRST
+      - no exceptions" (governance/research-contract.yaml); tier-system makes Co-1 CO-PRIMARY with T1 (CRPD Art 4.3).
       Observed violation: 0 Co-1 searches, 0 Co-1 sources across an entire 9-batch run.
       Requires: >=1 search targeting co1/co2, OR an explicit logged reason none applies.
 
@@ -346,7 +346,7 @@ def audit(session=None, allmode=False, capture=None, use_baseline=True):
         fail("R1", f"NO Co-1/Co-2 pass: 0 searches targeted co1/co2 and 0 co1/co2 sources "
                    f"admitted ({co1_txt} query text merely MENTIONS lived experience — that is "
                    f"not a Co-1 pass). Co-1 is CO-PRIMARY with T1 (CRPD Art 4.3); "
-                   f"multilingual-research Step 1 is 'first; no exceptions'. Run a DPO/"
+                   f"research contract R1 is 'FIRST - no exceptions'. Run a DPO/"
                    f"lived-experience retrieval, or record 'CO1-NOT-APPLICABLE: <reason>' in "
                    f"findings_note.")
     else:

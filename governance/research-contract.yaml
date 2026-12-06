@@ -62,7 +62,7 @@ rules:
     title: "Co-1 / T2 / Co-2 pass FIRST"
     hook: >-
       Co-1 / T2 / Co-2 pass FIRST - no exceptions (Co-1 co-primary w/ T1, CRPD 4.3)
-    anchor: "skills/multilingual-research_SKILL.md Step 1; CRPD Art. 4.3; governance/tier-system.md"
+    anchor: "skills/run-pipeline_SKILL.md §2 (from the retired multilingual-research Step 1: git show 313169f:skills/multilingual-research_SKILL.md); CRPD Art. 4.3; governance/tier-system.md"
     enforcer: R1
     resolution: >-
       CORRECTED 2026-08-01. Both prior copies said "Co-1/Co-2". The cited source is
@@ -231,7 +231,7 @@ rules:
       phrase a source USES, in the source's own words. That is a fact about the
       document, not a claim it names one of our categories; judgment adjudicates it
       later (D-0173).
-    anchor: "CO-0005; DR-2026-05-09; skills/multilingual-research_SKILL.md"
+    anchor: "CO-0005; DR-2026-05-09; skills/run-pipeline_SKILL.md §1-§2"
     enforcer: R11
 
   - id: R12
@@ -282,7 +282,7 @@ rules:
       A zero-yield search is evidence of ABSENCE only if the query was well-formed.
       PubMed AND-chains every term: say query-shape failure vs wrong index vs
       genuine absence.
-    anchor: "skills/multilingual-research_SKILL.md; search_executions.findings_note"
+    anchor: "skills/run-pipeline_SKILL.md §2; search_executions.findings_note"
     enforcer: R14
 
   - id: R15

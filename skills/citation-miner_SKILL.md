@@ -52,7 +52,7 @@ Before any mining pass, probe connector availability:
 
 ### INLINE mode (called from research skills)
 
-When multilingual-research, functional-deficit-researcher, or economics-researcher
+When the research stage (`run-pipeline` §2) or economics-researcher
 confirms a Tier 1–3 source:
 
 1. Calling skill passes: `(slug, local_ref_id, doi)`
@@ -348,14 +348,14 @@ Depth-1 is the boundary where verification, relevance, and (where applicable) la
 
 ---
 
-## 6a. Citation-mining is not a substitute for multilingual-research (corrected 2026-07-20)
+## 6a. Citation-mining is not a substitute for native-language search (corrected 2026-07-20)
 
 The DOI-connector half of this skill (CrossRef backward, Semantic Scholar forward) is **structurally English-dominant**, independent of where you start: researchers worldwide disproportionately publish their DOI-indexed, internationally-discoverable work in English specifically so it gets picked up by these indexes. Running this skill's connector-based mining on a non-English-tagged anchor will mostly surface English discoveries — not because the technique is broken, but because that's what the index looks like.
 
 This does **not** mean citation-mining can't produce non-English discoveries — §2's non-DOI sub-protocol (fetch the actual document, read its own citations) is fully language-agnostic and works fine, demonstrated repeatedly 2026-07-20. But it means:
 - Don't expect the automated connector path to do non-English discovery for you.
-- For genuinely new non-English coverage (not just mining what's already in the DB), `multilingual-research`'s native-language search protocol — Keyword Compendium, direct Co-1/Tier-2/Co-2 publication-page retrieval in-language — is the primary tool, not this one.
-- Run citation-miner on non-English sources *after* multilingual-research (or another skill) has surfaced them, using the §2 non-DOI fetch-and-read path.
+- For genuinely new non-English coverage (not just mining what's already in the DB), the native-language search of the research stage (`run-pipeline` §2: in-language forms from `term_aliases`, direct Co-1/Tier-2/Co-2 publication-page retrieval in-language) is the primary tool, not this one.
+- Run citation-miner on non-English sources *after* the research stage (`run-pipeline` §2) or another skill has surfaced them, using the §2 non-DOI fetch-and-read path.
 
 ## 7. Integration with Research Skills
 

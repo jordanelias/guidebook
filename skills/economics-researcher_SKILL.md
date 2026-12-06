@@ -30,7 +30,7 @@ This skill covers economic evidence that architects, developers, and housing aut
 - Insurance or indemnity economics  
 - Academic health economics outside built environment outcomes
 
-For clinical economics of disability (healthcare cost modelling), hand off to multilingual-research.
+For clinical economics of disability (healthcare cost modelling), hand off to the research stage of `run-pipeline`.
 
 ---
 

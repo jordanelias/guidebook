@@ -295,7 +295,7 @@ The convergence assessment interacts with three entity types in the schema:
 
 1. **EvidenceSource** — provides the source records cited in `clinical_sources`, `co1_sources`, `co2_sources`. The convergence assessment does not modify EvidenceSource records; it references them.
 2. **Specification** — carries the convergence assessment as a property of the synthesized claim. Each Specification record's best-practice value is the output of the synthesis; the convergence assessment documents the input evidence profile.
-3. **BPCMetadata** — the best_practice_synthesis section of the BPC file is where the convergence assessment is first performed (during multilingual-research or Opus synthesis). The Specification entity inherits the assessment when the BPC finding is converted to a specification record via ISW.
+3. **BPCMetadata** — the best_practice_synthesis section of the BPC file is where the convergence assessment is first performed (during the research stage or Opus synthesis). The Specification entity inherits the assessment when the BPC finding is converted to a specification record via ISW.
 
 **Session 2 schema design** adds the convergence assessment fields to either the Specification entity directly or as a separate linked entity (ConvergenceAssessment). The governance specification here is agnostic to storage form — that is a B1 decision. The fields and their semantics are binding.
 
@@ -481,7 +481,7 @@ Delivered in A6 Session 2 (2026-04-29 18:05):
 
 ### Remaining forward items
 
-- **Multilingual-research output validator** — wrapper validator for Co-1 provenance on non-English literature review outputs. Deferred: may fold into C-stage multilingual-research skill rebuild. Not blocking A6 closure.
+- **Multilingual-research output validator** — wrapper validator for Co-1 provenance on non-English literature review outputs. Deferred: may fold into C-stage multilingual-research skill rebuild (that skill was retired 2026-12-06). Not blocking A6 closure.
 - **B1 schema design** — inherits convergence assessment specification (§3.2) and Co-1 field requirements (§1.3) as binding input.
 - **C2 skill builds** — epistemic-defense skill (§6.5 forward spec) and values-criteria integration into cross-population-conflict-mapper.
 - **C7 evidence migration** — 584 sources + 81 unverified residual disposition bound to A6 schema and validator.

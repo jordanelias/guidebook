@@ -36,9 +36,7 @@ Per-skill effort overrides for the `/effort` parameter. `/effort` sets Claude's 
 
 | Skill | Rationale |
 |---|---|
-| multilingual-research | Cross-jurisdictional synthesis, 19 languages × 46 jurisdictions per skill protocol |
 | evidence-auditor | Stratum determination; SelfCheck with divergent framing; contested-claim arbitration |
-| functional-deficit-researcher | Opus-assigned for synthesis/NOVEL/REFINES classification; ICF → spatial requirement reasoning |
 | cross-population-conflict-mapper | Opus-assigned for resolution synthesis and best-practice determination |
 | adversarial-research | Confidence intervals, dissenter search, falsification conditions; Opus required for genuine adversarial framing |
 

@@ -129,7 +129,7 @@ search for a superseding edition.
 
 **Primary:** Direct national framework publication catalog (BSI for BS 8300, NEN for Dutch standards, etc.).
 
-**Secondary:** multilingual-research skill if the framework is non-English.
+**Secondary:** native-language search (`run-pipeline` §2) if the framework is non-English.
 
 ### Tier 6 (statutory code)
 
@@ -223,4 +223,4 @@ For semiannual sweeps, the attestation must include the sweep_date and the numbe
 
 **Anchor source retracted between original verification and audit.** Outcome = `superseded_by`, superseding_ref_ids = [the retraction notice or the corrected article if one exists], notes = "retraction surfaced during supersession audit." The original verification_status remains VERIFIED (the source did exist) but the synthesis cell needs to drop the anchor.
 
-**Multilingual anchor where the audit can't read the language.** If a non-English-language anchor's parameter × population × outcome can't be expressed in English search terms, mark `pending` and queue for multilingual-research follow-up. Do not guess.
+**Multilingual anchor where the audit can't read the language.** If a non-English-language anchor's parameter × population × outcome can't be expressed in English search terms, mark `pending` and queue for native-language search (`run-pipeline` §2). Do not guess.

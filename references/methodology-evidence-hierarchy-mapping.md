@@ -187,7 +187,7 @@ The RecommendationStrength enum reconciles with the design scales (`schemas/dire
 
 ## 9. Operational implications
 
-- **multilingual-research / research-log-manager:** record the project tier AND nearest JBI equivalent (`Tier 2 [JBI Eff. 1.a]`, `Co-1 [JBI Mean. 2]`) so external reviewers can locate each source in a recognised framework.
+- **Research stage (`run-pipeline` §2, `db.py add-source`):** record the project tier AND nearest JBI equivalent (`Tier 2 [JBI Eff. 1.a]`, `Co-1 [JBI Mean. 2]`) so external reviewers can locate each source in a recognised framework.
 - **item-specification-writer / evidence-auditor:** marker assignment per §7.1; flag any ● resting only on T4–6 (that combination is no longer expressible — it is ◐/○ + `regulatory_stratum_only`).
 - **Synthesis passes:** classify confidence via the determination tuple; where T1 and Co-1 both anchor, record axis co-presence and treat value-level convergence as an assessment output (never an assumption; cf. `pending_assessment` status).
 

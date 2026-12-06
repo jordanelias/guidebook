@@ -118,8 +118,12 @@ The catalogue every source is read against: `base_parameters` + `terms`/`term_al
 
 ## 2. research — by topic, across languages and jurisdictions *(skipped by `from-evidence`)*
 - Coverage is slug × bucket member, bounded by Scope above. In-language terms come from `term_aliases` and the source's
-  own words (R11); never from memory or back-translation. Co-1 / T2 / Co-2 first (R1). Skills: `multilingual-research`,
-  `functional-deficit-researcher`.
+  own words (R11); never from memory or back-translation. Co-1 / T2 / Co-2 first (R1), then beyond-code frameworks
+  (T5), then statutory codes (T6), then academic and specialist databases; frame each search by the population's need
+  and functional outcome, never by a standard value sought to be confirmed (both from the retired `multilingual-research`
+  skill, Steps 1–3 and "PICO framing": `git show 313169f:skills/multilingual-research_SKILL.md`). No skill wraps this
+  stage (`multilingual-research` and `functional-deficit-researcher` were retired 2026-12-06): use the `db.py` verbs
+  below and `scripts/research/retrieval_log.py`.
 - **Log every query before screening:** `log-search --prior-expectation … --slug … --language … --jurisdiction …`
   (R8). A search names what it looked for (`--slug`, `--parameter` or `--mined-ref-id`); `--slug` must exist and
   `--parameter` must be active. `--language` is a two-letter code from `lang_jur_map` (derive: `SELECT DISTINCT
@@ -369,6 +373,9 @@ with its own warrant on another basis retires the context link in the same call;
   held in the session record alone: `add-locator` for the lead itself (omit `--ref-id`), and `log-search --origin
   incidental` for a query run to chase it (a non-planned origin takes no `--target-tier`, `--target-evidence-type` or
   `--target-scope`). It re-enters research (§2); say why in the session record.
+- **Disagreement across languages or jurisdictions** is named by its cause: a genuine empirical divergence, a mismatch
+  in what the concept covers, or a difference of regulatory context (from the retired `multilingual-research` skill,
+  "Concept boundary handling").
 - **Independence.** Sources sharing a root are one source. `v_value_independence` and `external_root_registry` hold few
   rows; where empty, trace shared roots from the citations by hand. `supersession-audit` → `add-supersession-check`.
 - CLAUDE.md §6 reserves best-practice synthesis to Opus-class models; no database object of that name exists, so apply

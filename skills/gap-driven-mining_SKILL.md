@@ -41,7 +41,7 @@ Before any gap-driven mining pass, probe connector availability. The matrix in �
 
 ### INLINE mode (called from another research skill)
 
-When `adversarial-research`, `functional-deficit-researcher`, `multilingual-research`, or `content-gap-analyzer` is operating in a gap's neighborhood:
+When `adversarial-research`, the research stage of `run-pipeline`, or `content-gap-analyzer` is operating in a gap's neighborhood:
 
 1. Calling skill passes: `(gap_id)` plus any candidate sources already surfaced during its own work.
 2. This skill checks:
@@ -162,9 +162,9 @@ Each entry below specifies primary / secondary / tertiary strategies. Mining run
 - For named standards in the gap description (e.g., "JGJ 450-2018", "DIN EN 54-2"): fetch the catalog page for the standard, verify it exists, harvest metadata (issuing body, edition year, jurisdiction, supersession history).
 - Statutory metadata (issuing body / edition year / jurisdiction / standard number) qualifies the candidate as `metadata_quality = COMPLETE-STATUTORY` (per PI rule #10 amended 2026-05-18).
 
-**Secondary:** Multilingual-research skill if the standard is non-English (e.g., JGJ is Chinese; standards-body publication is in Chinese).
+**Secondary:** native-language search (`run-pipeline` §2) if the standard is non-English (e.g., JGJ is Chinese; standards-body publication is in Chinese).
 
-**Required connectors:** web_fetch to the standards-body catalog; multilingual-research as needed.
+**Required connectors:** web_fetch to the standards-body catalog; native-language search (`run-pipeline` §2) as needed.
 
 ### 3.6 cross_population_invisibility
 
@@ -219,7 +219,7 @@ For each gap, after running the matrix:
 
 **`gap_recategorized`**: during the pass, the gap is discovered to not actually be mining-addressable (e.g., description revealed a content-authorship issue or a database correction need). Set `mining_addressability = 'NOT-ADDRESSABLE'` (separate `update-gap-addressability` call), and record `notes` (≥20 chars) explaining the re-categorization. The gap is then handled by its appropriate skill.
 
-**`deferred`**: a required connector for the gap's pattern is unavailable, or the candidates returned cannot be evaluated without a downstream skill (e.g., a non-English candidate where multilingual-research is offline). Record `notes` (≥10 chars) naming the blocker. The gap is re-eligible immediately when blockers clear.
+**`deferred`**: a required connector for the gap's pattern is unavailable, or the candidates returned cannot be evaluated without a downstream skill (e.g., a non-English candidate no native-language search (`run-pipeline` §2) can yet read). Record `notes` (≥10 chars) naming the blocker. The gap is re-eligible immediately when blockers clear.
 
 ### 4.2 Recording the attempt
 
@@ -339,7 +339,7 @@ Per-session attestation requirement: when this skill writes any `gap_mining` row
 
 ## 9. Edge cases
 
-**Gap's parameter / population / outcome can't be expressed in English search terms.** Mark `outcome = deferred`, `notes = "non-English search terms required; queued for multilingual-research handoff"`. Do not guess.
+**Gap's parameter / population / outcome can't be expressed in English search terms.** Mark `outcome = deferred`, `notes = "non-English search terms required; queued for native-language search (run-pipeline §2)"`. Do not guess.
 
 **Gap matches no pattern in §2.** Outcome = `gap_recategorized`. Set `mining_addressability = 'NOT-ADDRESSABLE'` and notes the shape (≥20 chars). The gap returns to triage.
 

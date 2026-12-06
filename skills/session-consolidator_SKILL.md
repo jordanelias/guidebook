@@ -27,7 +27,7 @@ Compile from conversation history:
 - Escalations triggered
 - Blockers encountered
 - Skill anomalies
-- `multilingual-research` LOG calls completed or missed
+- `db.py log-search` calls completed or missed
 
 ### 1b. Reconcile state files against session work
 Run immediately after Step 1 — before extracting patterns or writing rules.
@@ -47,7 +47,7 @@ For each file below that was modified or referenced this session: GET current co
 - Fix: append missing rule.
 
 **references/search-log/{topic}/{slug}.md** (per-slug files)
-- Every `multilingual-research` run described this session → per-slug search-log file present, `last_searched` matches session date.
+- Every research run described this session → per-slug search-log file present, `last_searched` matches session date.
 - Fix: cannot reconstruct search results post-hoc → flag as BLOCKER.
 
 **references/bpc/{topic}/{slug}.md** (per-slug files)
@@ -122,7 +122,7 @@ For each specific, actionable, recurring pattern identified in Steps 1–2:
 - PUT back. Commit: `session-consolidator: append rule [YYYY-MM-DD HH:MM:SS]`
 
 ### 4. Research log hygiene
-If `multilingual-research` ran and LOG was not called → flag as BLOCKER in session YAML.
+If research ran and `db.py log-search` was not called → flag as BLOCKER in session YAML.
 
 ### 5. Write session close to GitHub
 
@@ -219,6 +219,8 @@ Before writing the session YAML, validate the `blockers:` list against the gap r
 ---
 
 ## Quarterly Skill Performance Review (CO-0006 2026-04-08)
+
+> The skill this review updates, `multilingual-research`, was retired 2026-12-06, and its counter is not in `references/project-standards.md`; do not run this review.
 
 **Trigger:** After every 10 multilingual-research LOG calls (tracked in project-standards.md under `multilingual_research_run_count`). Invoke as part of session close when count reaches a multiple of 10.
 

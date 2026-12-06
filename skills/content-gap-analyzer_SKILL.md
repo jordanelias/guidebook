@@ -32,7 +32,7 @@ description: >
    - Priority gaps (HIGH): `[Section] | [Code] | [Gap] | [Suggested source]`
    - Secondary gaps (MED)
    - Thematic gaps
-   - Research tasks for multilingual-research: `Topic | Search terms | Languages | Source types`
+   - Research tasks for the research stage (`run-pipeline` §2): `Topic | Search terms | Languages | Source types`
    - Gap YAML per item → log to SQLite `gaps` table via db.py:
      ```bash
      python3 scripts/db.py add-gap \
