@@ -92,7 +92,7 @@ The following text is the provisional front-matter disclaimer. **This wording is
 >
 > Some specifications are marked as pending, provisional, or divergent. These markings reflect the state of the evidence synthesis as of the publication date. They do not say anything about disabled people's entitlements under any disability-rights framework. A specification marked pending is pending in the synthesis; it is not pending in law. A reader citing this guidebook in a legal or regulatory proceeding should engage qualified counsel; the guidebook is not designed for that use and should not be construed as authority for the rights or duties of any party.
 >
-> This guidebook covers 24 jurisdictions explicitly (see Part 1). Application of guidance in jurisdictions outside that set requires the reader's judgment about comparability. Building codes and accessibility standards change; the guidebook's currency at the reader's date of use is the reader's responsibility. The supersession tracker at `references/standards-supersession-tracker.md` records known changes since publication.
+> This guidebook covers 24 jurisdictions explicitly (see Part 1). Application of guidance in jurisdictions outside that set requires the reader's judgment about comparability. Building codes and accessibility standards change; the guidebook's currency at the reader's date of use is the reader's responsibility. The standards registry at `references/standards-registry.md` records the currency of the standards cited.
 >
 > Published [date]. Authored by [name], synthesising published Co-1 evidence and Tier 1–6 sources per the methodology in Part 1.
 
