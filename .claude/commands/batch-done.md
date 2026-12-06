@@ -2,7 +2,7 @@
 description: The gate that decides whether a research batch is actually finished
 ---
 
-A carry-only batch (it searches nothing and admits nothing; OD-84) may be red on R1, R9a and R9b and on no other rule: say so in its pull request body, and do not move `sessions/LATEST-RESEARCH`.
+A carry-only batch (it searches nothing and admits nothing; OD-84) may be red on R1, R9a and R9b and on no other rule: say so in its pull request body. It admits nothing, so it does not move the derived research session (`scripts/run_checks.py` `latest_research_session`).
 
 Never claim a batch is done from your own reading of it. Run the gate the
 SessionStart contract names:

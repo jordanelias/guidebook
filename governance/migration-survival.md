@@ -154,7 +154,7 @@ The 14 categories below cover every pre-pivot artifact class. Each row carries: 
 | Category | Disposition | Scope | Gating | Notes |
 |---|---|---|---|---|
 | sessions/session_*.md | SURVIVES_AS_IS | 64 session files | None | Project history; durable; auditable record of every session. |
-| sessions/LATEST | SURVIVES_AS_IS | 1 pointer file | None | Operational pointer. |
+| sessions/LATEST | RETIRED 2026-12-05 | 1 pointer file | None | Deleted on the owner's 2026-12-05 answer 2; the research session is derived (`scripts/run_checks.py` `latest_research_session`). |
 
 ### 4.10 Audits
 

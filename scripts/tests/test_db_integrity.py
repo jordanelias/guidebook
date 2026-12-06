@@ -1371,7 +1371,7 @@ def run_checks(db_path):
     # day removing. If the grids are ever repopulated, the reset decision has been
     # reversed and this check is not what should stop it.
 
-    # ── L04: sessions/LATEST-RESEARCH vs what the DB says research did ────────
+    # ── L04: the derived research session vs what the DB says research did ────────
     #
     # Folded in from a standalone audit on 2026-08-06 rather than kept as its own
     # file. It is the same species as L02/L03 — a file store checked against
@@ -1391,9 +1391,13 @@ def run_checks(db_path):
     # here instead, in a suite already carrying an owner-gated backlog, where it
     # is visible and costs no new blockage. It clears when the owner either
     # advances the pointer or demotes that gate to advisory.
-    _ptr_path = os.path.join(REPO, "sessions", "LATEST-RESEARCH")
-    if os.path.exists(_ptr_path):
-        _ptr = open(_ptr_path).read().strip().splitlines()[0]
+    # The pointer is DERIVED (owner, 2026-12-05): run_checks.latest_research_session, the session
+    # that wrote the newest evidence_sources row. The sessions/LATEST-RESEARCH file it replaced is
+    # deleted, and reading the file here skipped L04 silently.
+    sys.path.insert(0, os.path.join(REPO, "scripts"))
+    import run_checks as _rc_ptr
+    _ptr = _rc_ptr.latest_research_session()
+    if _ptr:
         _stem = _ptr[:-3] if _ptr.endswith(".md") else _ptr
         # THE TRIGGER IS THE SUBJECT COUNT, NOT A CALENDAR COMPARISON. Until
         # 2026-09-18 this fired only when the pointer's DATE differed from the
@@ -1459,7 +1463,7 @@ def run_checks(db_path):
                 f"real backlog), or demote the gate to advisory until it has work "
                 f"— that second remedy is read from governance/check-registry.yaml "
                 f"and does now clear this check.")
-        record("L04", "sessions/LATEST-RESEARCH gives citation_mining_session a subject",
+        record("L04", "the derived research session gives citation_mining_session a subject",
                not _vacuous, _detail,
                # L04 is the check that exists BECAUSE of vacuity: it asks whether
                # another gate has a subject. Its own subject is the pointer it read

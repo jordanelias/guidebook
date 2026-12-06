@@ -1,7 +1,7 @@
 """
 scripts/migrate_db.py — Run pending migrations against guidebook.db.
 
-Spec: architecture/sqlite-data-layer.md §7 (schema) + governance/concurrent-write-architecture-proposal-2026-05-11.md (data).
+Spec: `git show 313169f:architecture/sqlite-data-layer.md` §7 (schema) + governance/concurrent-write-architecture-proposal-2026-05-11.md (data).
 
 Handles BOTH migration types:
 
