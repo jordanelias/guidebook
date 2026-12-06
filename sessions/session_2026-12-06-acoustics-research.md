@@ -45,3 +45,7 @@ Sustained and **not repaired**, because no verb corrects them or the repair was 
 ## 4. Follow-up after the PR opened
 
 The Co-1 lead Rosas-Pérez et al. 2025 (Applied Acoustics, 10.1016/j.apacoust.2025.110581, CC-BY) was searched through Crossref with the result list persisted and linked (this session's last `search_executions` row), and registered as a candidate (`search_candidates` id 165, PENDING-VERIFICATION). It is not admitted: the publisher PDF returned 403, the Wayback Machine holds no snapshot, and the repository page is a JavaScript shell, so neither disabled authorship nor the method can be read from bytes held. This is the one search in the batch whose result list is persisted. The other findings in section 2 stand.
+
+## 5. Wave 3 (after the PR opened)
+
+Six OpenAlex searches in PT, NO, FI, ZH, KO and DE, each with its result list persisted and linked. They were run before they were logged, so each is a backfill and its prior is marked as written after the query. REF-01051 (Gaudiot and Martins 2022, a Brazilian open-access chapter on deaf pupils' classrooms) was admitted through the PT search: an ambient-noise range of 40 to 50 dB the chapter attributes to ABNT NBR 10152:2017 (extraction 265, not checked against the standard), and a reverberation-time "absent" finding (264) with no figure; English renderings are recorded unreviewed. The FI and KO searches returned nothing and are classed query-shape failures; the ZH search returned unrelated teaching papers and is not evidence of absence.
