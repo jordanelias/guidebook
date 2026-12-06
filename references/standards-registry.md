@@ -32,16 +32,6 @@ source_url: "https://www.iso.org/standard/71860.html"
 ```
 
 ```yaml
-jurisdiction: "EU"
-standard_cited: "EN 17210:2021"
-current_version: "EN 17210:2021 (current); prEN 17210 revision in development — M/587 mandate; close of voting Nov 2025"
-status: "UPDATED"
-key_changes: "2021 edition current and binding. A revised edition (prEN 17210) is under CEN ballot as of Nov 2025 — not yet published. NEN-EN 17210-4:2025 draft also noted (NL only). No change to cited 2021 version's validity."
-last_checked: "2026-03-18 23:30"
-source_url: "https://accessible-eu-centre.ec.europa.eu/content-corner/digital-library/en-172102021-accessibility-and-usability-built-environment-functional-requirements_en"
-```
-
-```yaml
 jurisdiction: "UK"
 standard_cited: "BS 8300-1:2018"
 current_version: "BS 8300-1:2018 (current)"
@@ -59,26 +49,6 @@ status: "CURRENT"
 key_changes: "No superseding edition identified. Still current as of March 2026. References BS EN 17210:2021."
 last_checked: "2026-03-18 23:30"
 source_url: "https://knowledge.bsigroup.com/products/design-of-an-accessible-and-inclusive-built-environment-buildings-code-of-practice"
-```
-
-```yaml
-jurisdiction: "UK"
-standard_cited: "PAS 6463:2022"
-current_version: "PAS 6463:2022 (current)"
-status: "CURRENT"
-key_changes: "Published October 2022. World's first national standard on neurodiversity and the built environment. No revision announced."
-last_checked: "2026-03-18 23:30"
-source_url: "https://knowledge.bsigroup.com"
-```
-
-```yaml
-jurisdiction: "UK"
-standard_cited: "Approved Document M (2015/2024 amendment)"
-current_version: "Approved Document M Volume 2 — 2024 amendment (effective 1 October 2024, integrating Approved Document T)"
-status: "UPDATED"
-key_changes: "Volume 2 (non-dwellings) received 2024 amendments integrating Approved Document T. M4(2) mandating as new baseline for dwellings proposed in 2020 consultation — not enacted as of early 2026."
-last_checked: "2026-03-18 23:30"
-source_url: "https://www.gov.uk/government/publications/access-to-and-use-of-buildings-approved-document-m"
 ```
 
 ```yaml
@@ -117,16 +87,6 @@ standard_cited: "NEN 1814:2001"
 current_version: "NEN 9120:2025 (supersedes NEN 1814:2001)"
 status: "SUPERSEDED"
 key_changes: "NEN 9120:2025 published February 2025; presented to Minister 3 February 2025. Dutch national application document for NEN-EN 17210. Replaces NEN 1814:2001 entirely. 7 'building blocks' for inclusive construction; freely available."
-last_checked: "2026-03-18 23:30"
-source_url: "https://www.nen.nl/en/nen-en-17210-2021-en-279091"
-```
-
-```yaml
-jurisdiction: "NL"
-standard_cited: "NEN 9120:2025"
-current_version: "NEN 9120:2025 (current — published February 2025)"
-status: "CURRENT"
-key_changes: "New standard. Scope: design, construction, refurbishment, maintenance. Founded on Design for All. From 1 January 2026, Bbl threshold requirement extends to private outdoor spaces."
 last_checked: "2026-03-18 23:30"
 source_url: "https://www.nen.nl/en/nen-en-17210-2021-en-279091"
 ```
@@ -172,16 +132,6 @@ source_url: "https://www.standard.no"
 ```
 
 ```yaml
-jurisdiction: "DK"
-standard_cited: "BR18"
-current_version: "BR18 (current — ongoing amendments; most recent accessibility-relevant update not identified in this search)"
-status: "CURRENT"
-key_changes: "BR18 remains Denmark's current building regulation. No accessibility-specific superseding document identified."
-last_checked: "2026-03-18 23:30"
-source_url: "https://bygningsreglementet.dk"
-```
-
-```yaml
 jurisdiction: "AU"
 standard_cited: "AS 1428.1:2021"
 current_version: "AS 1428.1:2021 (current — NCC 2022 Amendment 2 now references 2021 edition; Premises Standards amended 29 July 2025 to reference 2021 edition)"
@@ -192,16 +142,6 @@ source_url: "https://www.abcb.gov.au/news/2025/amended-premises-standards-and-nc
 ```
 
 ```yaml
-jurisdiction: "AU"
-standard_cited: "NCC 2022"
-current_version: "NCC 2022 (current; Amendment 2 issued July 2025). NCC 2025 released February 2026 — state adoption dates unconfirmed for most states."
-status: "UPDATED"
-key_changes: "NCC 2022 mandatory from 1 May 2025 (most states; WA excluded livable housing). NCC 2022 Amendment 2 adopts AS 1428.1:2021. NCC 2025 released February 2026 — focused on commercial sector; livable housing provisions unchanged. State adoption of NCC 2025 unconfirmed as of March 2026."
-last_checked: "2026-03-18 23:30"
-source_url: "https://hia.com.au/national-construction-code-2025"
-```
-
-```yaml
 jurisdiction: "CA"
 standard_cited: "CSA/ASC B651"
 current_version: "CSA/ASC B651:23 (sixth edition, published 27 January 2023; includes Errata 2023 and Errata 2025)"
@@ -209,16 +149,6 @@ status: "UPDATED"
 key_changes: "Supersedes B651:2018. Updated dimensions from anthropometric research; revised luminance contrast guidance; updated tactile indicator positioning; new platform lift guidance; water bottle filling stations. Referenced in NBC and transport legislation."
 last_checked: "2026-03-18 23:30"
 source_url: "https://www.csagroup.org/store/product/CSA-ASC%20B651:23/"
-```
-
-```yaml
-jurisdiction: "CA"
-standard_cited: "CAN/ASC 2.8:2025"
-current_version: "CAN/ASC 2.8:2025 (current — published May 2025)"
-status: "CURRENT"
-key_changes: "Canada's first equity-based national housing accessibility standard. DAR approach. New standard — no prior version."
-last_checked: "2026-03-18 23:30"
-source_url: "https://accessible.canada.ca"
 ```
 
 ```yaml
@@ -239,16 +169,6 @@ status: "CURRENT"
 key_changes: "No revision to the 2010 ADA Standards. Federal minimum remains unchanged. DOJ has not issued updated Standards as of March 2026."
 last_checked: "2026-03-18 23:30"
 source_url: "https://www.ada.gov/law-and-regs/design-standards/"
-```
-
-```yaml
-jurisdiction: "US"
-standard_cited: "ICC A117.1-2017"
-current_version: "ICC A117.1-2017 (current published edition); ICC A117.1-2025 in final ballot — public comment closed Nov 2025; publication expected 2026"
-status: "UPDATED"
-key_changes: "2017 edition remains current published standard. 2025 edition in final ballot: adds acoustic standards for classrooms, sign language interpreter provisions, EV charging access, gaming machine access, bottle filling stations, updated visual contrast (65% ratio), metric conversion. Final publication expected 2026."
-last_checked: "2026-03-18 23:30"
-source_url: "https://www.iccsafe.org/icc-asc-a117-1/"
 ```
 
 ```yaml
@@ -313,7 +233,6 @@ last_checked: "2026-03-26 16:30"
 source_url: "https://www.boverket.se/sv/lag--ratt/forfattningssamling/gallande/alm---bfs-20241/"
 ```
 
-<!-- Total entries: 29 -->
 
 
 
@@ -945,37 +864,7 @@ source_url: "https://sans10400.org.za/en/facilities-for-disabled-people/"
 
 
 ---
-<!-- Phase 1C continued — Tier A jurisdictions (MX, CL, CR, ID, BD, NG, PH, EG) — 2026-04-23 -->
-
-```yaml
-jurisdiction: "MX"
-standard_cited: "NMX-R-050-SCFI-2006"
-current_version: "NMX-R-050-SCFI-2006 (voluntary Mexican standard). NMX-R-050-SCFI-2016 update available via ONNCCE. Federal Acuerdo Jan 2022 mandates accessibility criteria for federal government buildings referencing NMX-R-050."
-status: "CURRENT"
-key_changes: "Voluntary standard (Norma Mexicana, not Norma Oficial Mexicana) for accessibility of persons with disabilities in public service spaces. Covers ramps, corridors, signage, accessible toilets. Jan 2022 federal decree (INDAABIN) mandates accessibility for federal public buildings. Also: NOM-008-SEGOB-2015 covers civil protection for PwD. Ley General para la Inclusión de las Personas con Discapacidad provides overarching framework."
-last_checked: "2026-04-23 06:15"
-source_url: "https://onncce.org.mx/?view=article&id=901&catid=84"
-```
-
-```yaml
-jurisdiction: "CL"
-standard_cited: "DS 50/2015 (OGUC modification)"
-current_version: "Decreto Supremo 50/2015 (published Diario Oficial 4 March 2016). Modified by DS 30/2023 (published May 2023). Implements Ley 20.422 (2010) accessibility requirements in Ordenanza General de Urbanismo y Construcciones (OGUC)."
-status: "UPDATED"
-key_changes: "Mandatory universal accessibility for public buildings and public space. DS 30/2023 is latest modification. Existing public buildings had until March 2019 to comply. Municipal building directorates may audit post-occupancy. Illustrated OGUC guide published by Corporación Ciudad Accesible."
-last_checked: "2026-04-23 06:15"
-source_url: "https://www.ciudadaccesible.cl/oguc-ilustrada-accesibilidad/"
-```
-
-```yaml
-jurisdiction: "CR"
-standard_cited: "Ley 7600 (1996) + Reglamento D 26831"
-current_version: "Ley 7600 Ley de Igualdad de Oportunidades para las Personas con Discapacidad (1996). Reglamento D 26831. Amended by Act 9207 (Feb 2014) aligning definitions with CRPD. INTECO technical standards complement."
-status: "CURRENT"
-key_changes: "Mandatory accessibility for public and private buildings serving the public. 10-year compliance deadline for existing buildings (from 1996). 2014 amendment aligned disability definition and accessibility concept with CRPD. CONAPDIS (national disability council) oversees implementation. Sanctions for non-compliance include fines and mandatory retrofitting at constructor's expense."
-last_checked: "2026-04-23 06:15"
-source_url: "https://conapdis.go.cr/download/ley-7600-y-su-reglamento/"
-```
+<!-- Phase 1C continued — Tier A jurisdictions (ID, BD, NG, EG) — 2026-04-23 -->
 
 ```yaml
 jurisdiction: "ID"
@@ -1008,16 +897,6 @@ source_url: "https://disabilityin.org/country/nigeria/"
 ```
 
 ```yaml
-jurisdiction: "PH"
-standard_cited: "Batas Pambansa Blg. 344 (BP 344)"
-current_version: "BP 344 Accessibility Law (1982). IRR revised 2024 (2024 Revised Implementing Rules and Regulations). Also: RA 7277 Magna Carta for Persons with Disability (as amended by RA 9442 and RA 10754). PD 1096 National Building Code integrates BP 344 compliance."
-status: "UPDATED"
-key_changes: "2024 Revised IRR is a major update: accessible routes min 100 lux illumination; tactile blocks; 1800×1800mm roll-in shower; strobe light alarms in accessible toilets; detectable tapping rail at 400-580mm; updated elevator requirements. IRR review cycle now every 2 years. Jointly promulgated by DPWH and DOTr. Enforcement via building permit and Certificate of Occupancy."
-last_checked: "2026-04-23 06:15"
-source_url: "https://ncda.gov.ph/revised-2024-rules-and-regulations-implementing-batas-pambansa-344/"
-```
-
-```yaml
 jurisdiction: "EG"
 standard_cited: "Egyptian Building Code (accessibility chapter)"
 current_version: "THIN — no standalone accessibility building standard identified. Egyptian Code for Architectural Works includes accessibility provisions but detailed scope not verified from available sources."
@@ -1029,67 +908,7 @@ source_url: ""
 
 
 ---
-<!-- Phase 1D — Tier B jurisdictions (12 entries) — 2026-04-23 -->
-
-```yaml
-jurisdiction: "CO"
-standard_cited: "NTC 6047:2013"
-current_version: "NTC 6047:2013 — Accesibilidad al medio físico. Espacios de servicio al ciudadano en la administración pública. Requisitos. Ratified by ICONTEC 2013-12-11. Also: NTC 4143 (ramps), NTC 4145 (stairs), NTC 4201 (handrails), NTC 4279 (external spaces), NTC 5610 (tactile signage), NTC 6304 (HE accessibility)."
-status: "CURRENT"
-key_changes: "Comprehensive 179-page standard for public administration spaces. Covers ramps, corridors, doors, signage, elevators, toilets, parking, evacuation. Developed by Comité Técnico 27 Accesibilidad. Legal basis: Ley 361/1997, Ley 762/2002, Decreto 1538/2005. NTC 6304 extends to higher education institutions."
-last_checked: "2026-04-23 06:30"
-source_url: "https://colaboracion.dnp.gov.co/CDT/Programa%20Nacional%20del%20Servicio%20al%20Ciudadano/NTC6047.pdf"
-```
-
-```yaml
-jurisdiction: "AR"
-standard_cited: "Ley 24.314 + Decreto 914/97"
-current_version: "Ley 24.314 (1994) modifying Ley 22.431 — Accesibilidad de personas con movilidad reducida. Decreto Reglamentario 914/97. Also: IRAM 111102 series (accessibility standards)."
-status: "CURRENT"
-key_changes: "Mandates accessibility in urban and architectural environments. Decreto 914/97 provides technical specifications. IRAM 111102 standards provide detailed technical requirements for accessible built environment. CRPD ratified 2008."
-last_checked: "2026-04-23 06:30"
-source_url: "https://www.argentina.gob.ar/normativa/nacional/ley-24314-713/texto"
-```
-
-```yaml
-jurisdiction: "PE"
-standard_cited: "Norma A.120 (RNE)"
-current_version: "Norma A.120 Accesibilidad Universal en Edificaciones del Reglamento Nacional de Edificaciones (RNE). Updated by DS 011-2006-VIVIENDA and subsequent modifications. Ley 29973 (2012) General Law on Persons with Disabilities."
-status: "CURRENT"
-key_changes: "Mandatory for all buildings. Covers accessible routes, ramps (max 1:12), doors (min 900mm), lifts, toilets, parking, signage. Ley 29973 reinforces accessibility obligations with sanctions. THIN — technical detail verification from full RNE text pending."
-last_checked: "2026-04-23 06:30"
-source_url: ""
-```
-
-```yaml
-jurisdiction: "GT"
-standard_cited: "Reglamento de Construcción (Guatemala City)"
-current_version: "THIN — no standalone national accessibility building standard identified. Decreto 135-96 Ley de Atención a las Personas con Discapacidad provides general framework. Guatemala City Reglamento de Construcción includes some accessibility provisions. CONADI oversees disability policy."
-status: "CURRENT"
-key_changes: "THIN BASE. CRPD ratified 2009. Implementation of built environment accessibility requirements limited. National building code accessibility provisions require verification."
-last_checked: "2026-04-23 06:30"
-source_url: ""
-```
-
-```yaml
-jurisdiction: "EC"
-standard_cited: "NEC + Ley Orgánica de Discapacidades"
-current_version: "Norma Ecuatoriana de Construcción (NEC). Ley Orgánica de Discapacidades (2012). NTE INEN 2239:2000 (accessibility) and NTE INEN 2247:2000 (ramps and walkways) — national technical standards."
-status: "CURRENT"
-key_changes: "NTE INEN accessibility standards provide technical requirements. Ley Orgánica de Discapacidades establishes legal obligations. CRPD ratified 2008. THIN — detailed technical scope verification pending."
-last_checked: "2026-04-23 06:30"
-source_url: ""
-```
-
-```yaml
-jurisdiction: "UY"
-standard_cited: "Ley 18.651 + UNIT 200"
-current_version: "Ley 18.651 (2010) Protección Integral de Personas con Discapacidad. UNIT 200:2019 — accessible built environment standard (Instituto Uruguayo de Normas Técnicas)."
-status: "CURRENT"
-key_changes: "UNIT 200:2019 provides technical accessibility specifications. Ley 18.651 mandates accessible public buildings. CRPD ratified 2011. THIN — detailed technical scope verification pending."
-last_checked: "2026-04-23 06:30"
-source_url: ""
-```
+<!-- Phase 1D — Tier B jurisdictions (KE) — 2026-04-23 -->
 
 ```yaml
 jurisdiction: "KE"
@@ -1101,52 +920,3 @@ last_checked: "2026-04-23 06:30"
 source_url: ""
 ```
 
-```yaml
-jurisdiction: "TH"
-standard_cited: "Ministerial Regulation on Facilities for Disabled Persons (2005)"
-current_version: "Ministerial Regulation B.E. 2548 (2005) issued under Building Control Act B.E. 2522 (1979). Persons with Disabilities Empowerment Act B.E. 2550 (2007)."
-status: "CURRENT"
-key_changes: "Mandates accessibility in public buildings: ramps, lifts, accessible toilets, signage. Building Control Act framework. CRPD ratified 2008. THIN — detailed technical specifications require verification from Thai-language source."
-last_checked: "2026-04-23 06:30"
-source_url: ""
-```
-
-```yaml
-jurisdiction: "MA"
-standard_cited: "Loi 10-03 relative à l'accessibilité (2003)"
-current_version: "Loi 10-03 relative à l'accessibilité des personnes à mobilité réduite. Implemented by regulatory decrees. Morocco ratified CRPD 2009."
-status: "CURRENT"
-key_changes: "THIN BASE. Law covers public buildings and urban spaces. Technical implementation details through regulatory decrees. Enforcement and compliance data limited."
-last_checked: "2026-04-23 06:30"
-source_url: ""
-```
-
-```yaml
-jurisdiction: "GH"
-standard_cited: "Ghana Building Code (accessibility provisions)"
-current_version: "THIN — Ghana Building Code (Ghana Standards Authority GS 1207:2018) includes accessibility provisions. Persons with Disability Act 715 (2006)."
-status: "CURRENT"
-key_changes: "THIN BASE. Act 715 mandates accessibility in public buildings. CRPD ratified 2012. GS 1207:2018 may include accessibility requirements — verification from full text pending."
-last_checked: "2026-04-23 06:30"
-source_url: ""
-```
-
-```yaml
-jurisdiction: "TZ"
-standard_cited: "No standalone standard identified"
-current_version: "NO-DATA — no standalone accessibility building standard identified. Persons with Disabilities Act 2010. Tanzania ratified CRPD 2009."
-status: "CURRENT"
-key_changes: "NO-DATA. Act 2010 provides general accessibility obligations but no technical building standard identified. Implementation in built environment limited."
-last_checked: "2026-04-23 06:30"
-source_url: ""
-```
-
-```yaml
-jurisdiction: "ET"
-standard_cited: "Ethiopian Building Proclamation (accessibility provisions)"
-current_version: "THIN — Building Proclamation No. 624/2009 includes general construction requirements. National Plan of Action of Persons with Disabilities 2012-2021. Ethiopia ratified CRPD 2010."
-status: "CURRENT"
-key_changes: "THIN BASE. No standalone accessibility building standard identified. Building Proclamation provides framework but detailed accessibility technical specifications require verification."
-last_checked: "2026-04-23 06:30"
-source_url: ""
-```
