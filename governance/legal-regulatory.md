@@ -54,7 +54,7 @@ The framework is designed to address four identifiable liability vectors:
 
 **Adversarial-citation risk** (`governance/adversarial-use-framework.md` V-08). A defendant in disability-discrimination litigation cites the guidebook's Tier 2 language to argue a contested provision is "discretionary." The framework's mitigation: front-matter disclaimer explicitly states that pending/provisional cells reflect synthesis status, not entitlement status; §3.3 below provides the operative wording; counsel review queue §6 includes confirmation that this language defends against adversarial use.
 
-**Currency risk.** The guidebook's standards register and code citations age; a reader relies on a citation that has been superseded between the guidebook's publication and the reader's use. The framework's mitigation: A9 time-model freshness windows (Tier 4–5 standards: 5 years; Tier 6 codes: 2 years; Co-1: 7 years; Tier 1–3 lit: 10 years) plus the standards-supersession-tracker. The disclaimer cross-references the publication date and the reader's responsibility to check current code in their jurisdiction.
+**Currency risk.** The guidebook's standards register and code citations age; a reader relies on a citation that has been superseded between the guidebook's publication and the reader's use. The framework's mitigation: A9 time-model freshness windows (Tier 4–5 standards: 5 years; Tier 6 codes: 2 years; Co-1: 7 years; Tier 1–3 lit: 10 years) plus `references/standards-registry.md`. The disclaimer cross-references the publication date and the reader's responsibility to check current code in their jurisdiction.
 
 **Mis-jurisdiction risk.** A reader applies a UK-specific specification in an Australian context, or an EU specification in a US context, without attending to jurisdictional divergence. The framework's mitigation: A8 jurisdiction-philosophy and the 24/46/49 jurisdiction structure surface jurisdictional differences explicitly per specification; the front-matter disclaimer notes that jurisdictional code-compliance remains the reader's responsibility.
 
@@ -79,7 +79,7 @@ The disclaimer carries five required elements. The exact wording is provisional 
 | 1. Not legal authority | States plainly that the guidebook is not a legal authority and does not replace jurisdictional code compliance. Mirrors mission L139. |
 | 2. Not professional advice | States that the guidebook does not provide professional design or accessibility-consultancy advice for any specific project. Mirrors mission L137. Cross-references Tier 2 (OT-resolved) for person-specific design. |
 | 3. Synthesis-state transparency | States that pending/provisional/divergent cells reflect synthesis status — what the evidence supports as of the publication date — not entitlement status under any disability-rights framework. Closes the V-08 adversarial-citation vector explicitly. |
-| 4. Currency notice | States the publication date, references the standards-supersession-tracker, and reminds the reader that code currency in the reader's jurisdiction is the reader's responsibility. |
+| 4. Currency notice | States the publication date, references `references/standards-registry.md`, and reminds the reader that code currency in the reader's jurisdiction is the reader's responsibility. |
 | 5. Jurisdictional scope | States that the guidebook covers 24 jurisdictions per A8 and that application in jurisdictions outside that set requires comparable judgment about applicability. |
 
 ### 3.3 Provisional disclaimer language
