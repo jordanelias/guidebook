@@ -731,7 +731,7 @@ TABLE question_specification (
 ### 3.5 FDR Scenario + Specialist Handoff (`schemas/failure_demand_recovery.py` — new module)
 
 *(Named `schemas/fdr_specialist.py` when this document was written; renamed 2026-08-15 per
-DR-2026-07-13 H6, to end the collision with Functional Deficit Research in `references/fdr/`.)*
+DR-2026-07-13 H6, to end the collision with Functional Deficit Research in `references/fdr/`, deleted 2026-12-06: `git show 313169f:references/fdr/`.)*
 
 A3 §1.9 FDR Scenarios — Failure-Demand-Recovery scenarios for resilience analysis. A3 §1.10 Specialist Handoffs — points where specialist consultation is required.
 

@@ -582,8 +582,9 @@ def derivation_handshake(conn, parameter_id, lens, sources):
 
     THE RULE (DR-2026-07-13, ratified; evidence-architecture.md section 5.5). The corpus
     derives values along two paths that have never been required to meet: TOP-DOWN from
-    population and community, BOTTOM-UP from function (the ICF-indexed references/fdr/
-    corpus, population-blind at collection). "No mechanism requires the paths to agree
+    population and community, BOTTOM-UP from function (the ICF-indexed corpus that was
+    references/fdr/, deleted 2026-12-06: git show 313169f:references/fdr/; population-blind
+    at collection). "No mechanism requires the paths to agree
     before a value ships, and dual derivation is undetectable by query."
 
     BOTH PATHS ARE DERIVED, NOT ASKED FOR (CLAUDE.md rule 8). The population path is present
