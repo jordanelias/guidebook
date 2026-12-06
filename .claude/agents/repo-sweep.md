@@ -14,10 +14,9 @@ model: haiku
 
 You run sweeps and return findings. You do not adjudicate them.
 
-**Search correctly or your answer is wrong.** `.ignore` hides `_archived/`,
-`audits/`, `sessions/`, `references/search-log/`, `references/bpc/`, `versions/`,
-`workplan/_superseded/` and the JSONL under `transcripts/` from
-ripgrep and from the Grep tool. Owner rulings live overwhelmingly in
+**Search correctly or your answer is wrong.** `.ignore` hides frozen records
+(read `.ignore` itself for the list, never a copy of it) from ripgrep and from
+the Grep tool. Owner rulings live overwhelmingly in
 `sessions/`. So:
 
 - Use `grep -r` or `git grep` via Bash for anything that must be complete. They

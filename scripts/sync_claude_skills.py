@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Make skills/ loadable by the harness, by POINTING rather than copying.
 
-WHAT IS BROKEN WITHOUT THIS. This repository carries 47 active skills as
-`skills/<name>_SKILL.md`. Claude Code discovers skills at
+WHAT IS BROKEN WITHOUT THIS. This repository carries its skills as
+`skills/<name>_SKILL.md` (count: `ls skills/*_SKILL.md | wc -l`). Claude Code discovers skills at
 `.claude/skills/<name>/SKILL.md` and nowhere else, so not one of them is
 loadable: they are found only when an agent chooses to read them. That is the
 exact failure `.claude/settings.json` blames for the 2026-07-24 research run --
 "the rules did not fail; PROSE failed -- an agent must choose to load it, and
-attention degrades as context fills" -- reproduced at the scale of 47 files.
+attention degrades as context fills" -- reproduced once per skill file.
 
 WHY SYMLINKS AND NOT GENERATED COPIES. CLAUDE.md rule 5, owner ruling
 2026-08-24: "It is better to have a table cell point to another table cell than

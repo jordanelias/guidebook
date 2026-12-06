@@ -22,13 +22,14 @@ Then establish live state with `db-census` (Haiku — do not spend Opus on count
 
 Read, in this order, and only these:
 
-1. `decisions/DR-2026-08-19-research-restart-operative-instrument.md` — what to do now
+1. what to do now: the rules in `decisions/DR-2026-08-19-research-restart-operative-instrument.md`, and the
+   order of work in `workplan/2026-11-12-bidirectional-pipeline/REMEDIATION-PLAN.md`
+   (regenerate: `python3 -I scripts/generate/build_batches.py`; owner, 2026-12-05)
 2. the tail of `references/project-standards.md` — the latest owner rulings, which
    supersede every ratified record they touch on contact (rule 0)
 
-**Two traps that make a confident answer wrong.** `.ignore` hides `sessions/`,
-`_archived/`, `audits/` and `versions/` from ripgrep and the Grep
-tool, and owner rulings live overwhelmingly in `sessions/` — use `grep -r` or
+**Two traps that make a confident answer wrong.** `.ignore` hides frozen records from ripgrep and the
+Grep tool (read `.ignore` itself for the list; `sessions/` is among them), and owner rulings live overwhelmingly in `sessions/` — use `grep -r` or
 `git grep`, and never report a ruling absent from a search that could not have
 seen it. There are no `sessions/LATEST` or `LATEST-RESEARCH` pointers (deleted 2026-12-05); the research session a gate
 examines is derived from the newest `evidence_sources` row.

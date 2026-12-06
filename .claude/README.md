@@ -41,9 +41,10 @@ python3 scripts/sync_claude_skills.py --check
 ## `skills/` is the source of truth; `.claude/skills/` only points at it
 
 The harness discovers skills at `.claude/skills/<name>/SKILL.md` and nowhere
-else. This repository's 47 skills live at `skills/<name>_SKILL.md`, so until
-2026-09-18 not one of them was loadable — they were found only when an agent
-chose to read them, which is the failure mode above, reproduced 47 times.
+else. This repository's skills live at `skills/<name>_SKILL.md` (count:
+`ls skills/*_SKILL.md | wc -l`), so until 2026-09-18 not one of them was
+loadable — they were found only when an agent chose to read them, which is the
+failure mode above, reproduced once per skill.
 
 `scripts/sync_claude_skills.py` links them. **Relative symlinks, never copies**:
 CLAUDE.md rule 5, owner ruling 2026-08-24 — *"It is better to have a table cell
@@ -83,8 +84,8 @@ existed only as prose. Re-derive before trusting those figures.
 - **Critique → a separate read-only definition.** `antagonist` runs on Fable with
   no write access and a prompt that attacks the claim. A model checking its own
   work is not a review.
-- **Judgment, synthesis, writing → Opus.** `best_practice_synthesis` has an
-  Opus floor that is doctrine, not preference.
+- **Judgment, synthesis, writing → Opus.** Judged synthesis text has an
+  Opus floor that is doctrine, not preference (CLAUDE.md §6).
 
 A critic that can also write will fix what it finds and stop finding things.
 Removing write access is the whole mechanism.
