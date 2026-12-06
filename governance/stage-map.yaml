@@ -31,10 +31,10 @@
 # `infrastructure` is not a stage. It marks tables recording the repository's own
 # operation — migration ledgers, run records — rather than pipeline content.
 #
-# STILL OWED: the 20 views. §8 specifies a `pointer:` list naming the stages each
+# STILL OWED: the views (count: select count(*) from sqlite_master where type='view'). §8 specifies a `pointer:` list naming the stages each
 # cross-stage view spans, because CLAUDE.md §3 calls a cross-stage view "the most
 # protected object in the schema" and tells you to ask what it spans before
-# deleting it. Five such views currently have no reader at all. Views are absent
+# deleting it. Views are absent
 # from this file and its consumer filters `type='table'`, so nothing yet checks
 # them — recorded here rather than left to be discovered.
 

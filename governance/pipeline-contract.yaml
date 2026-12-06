@@ -227,7 +227,8 @@ stages:
     kind: integrity
     criterion: Every source_value_extractions row created after migration 075 applied states
       what kind of number it is (figure_role IS NOT NULL) once a grading writer exists; the
-      eight rows that predate the migration are reported UNGRADED, not failed, until a
+      rows that predate the migration (derive the count with select count(*) from
+      source_value_extractions where figure_role is null) are reported UNGRADED, not failed, until a
       backfill lands. A row graded figure_role='derived' carries a derived_from edge with
       input_role='base' naming what it is computed from, and its stored value must agree with
       what v_derived_figure_check recomputes from that row's own linked base+delta inputs — a
@@ -355,7 +356,7 @@ cross_stage:
   references: DR-2026-07-13-integrity-protocol-three-modes (A7) P2/P3; integrity-protocol_SKILL.md
   check: scripts/audit/claims_docket.py
 - id: reproducibility-invariant
-  criterion: The committed DB reproduces the 7 core invariants from migration history, and no table is exempt.
+  criterion: The committed DB reproduces its core invariants (PRAGMA user_version and every table, derived in migration_reproducibility.py) from migration history, and no table is exempt.
   references: DR-2026-05-28 migration-ledger; GAP-290; ci.yml data battery
   check: scripts/audit/migration_reproducibility.py
 - id: doctrine-recheck

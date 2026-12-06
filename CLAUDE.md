@@ -146,7 +146,7 @@ its own proof: `no_floor` registry reasons asserted "examining 0" over subjects 
 several on BLOCKING gates. Count them with T2 in `workplan/2026-09-16-infrastructure-remediation-brief.md`
 §10.1, and cross the result against `level:` in the registry. (This sentence first said "eleven … three
 of them BLOCKING". The eleven traces; the three did not — it was carried over from an earlier nine-item
-probe and silently dropped `citation_mining_session`, which is blocking. The true figure was four. A
+probe and silently dropped `citation_mining_session`, which was then blocking. The true figure was four. A
 hand-typed count went stale inside the rule against hand-typed counts, within an hour of being written.)
 a verification test (since deleted) asserted a corpus of
 `≥50`/`≥30`/`≥100` that an owner ruling deliberately cleared, and was red on main until those three

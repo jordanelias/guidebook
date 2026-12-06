@@ -224,19 +224,8 @@ entries:
       - ".github/workflows/ci.yml"        # header states what it absorbed
       - "governance/check-registry.yaml"  # header states which four lists it replaced
       - "CLAUDE.md"                       # §0 and §7 narrate the fold
-      # Historical PI snapshots. CLAUDE.md §7 ("PI versioning is intentional"; pointer
-      # corrected 2026-08-22, was §10): the numbered files are snapshots and
-      # the HIGHEST-numbered one is the deployed copy — so v10_14 is deliberately NOT
-      # exempt. Its stale workflow names are what a claude.ai session actually loads,
-      # which makes them the highest-value occurrence in this whole register. When a
-      # v10_15 ships, add v10_14 to this list; do not exempt the live PI.
-      - "governance/project-instructions-v10_7.md"
-      - "governance/project-instructions-v10_8.md"
-      - "governance/project-instructions-v10_9.md"
-      - "governance/project-instructions-v10_10.md"
-      - "governance/project-instructions-v10_11.md"
-      - "governance/project-instructions-v10_12.md"
-      - "governance/project-instructions-v10_13.md"
+      # The archive stubs governance/project-instructions-v10_7 to v10_13 were exempt here
+      # and are deleted (2026-12-06); v10_14 is deliberately NOT exempt.
     note: >-
       The highest-volume wrong answer in the repo. A session asking "which workflow
       runs the audits" gets dozens of hits naming a file that has not existed since
@@ -270,19 +259,8 @@ entries:
       - ".github/workflows/ci.yml"
       - "governance/check-registry.yaml"
       - "CLAUDE.md"
-      # Historical PI snapshots. CLAUDE.md §7 ("PI versioning is intentional"; pointer
-      # corrected 2026-08-22, was §10): the numbered files are snapshots and
-      # the HIGHEST-numbered one is the deployed copy — so v10_14 is deliberately NOT
-      # exempt. Its stale workflow names are what a claude.ai session actually loads,
-      # which makes them the highest-value occurrence in this whole register. When a
-      # v10_15 ships, add v10_14 to this list; do not exempt the live PI.
-      - "governance/project-instructions-v10_7.md"
-      - "governance/project-instructions-v10_8.md"
-      - "governance/project-instructions-v10_9.md"
-      - "governance/project-instructions-v10_10.md"
-      - "governance/project-instructions-v10_11.md"
-      - "governance/project-instructions-v10_12.md"
-      - "governance/project-instructions-v10_13.md"
+      # The archive stubs governance/project-instructions-v10_7 to v10_13 were exempt here
+      # and are deleted (2026-12-06); v10_14 is deliberately NOT exempt.
     note: "Folded with RV-003. Measured 2026-08-05: 11 files repo-wide."
 
   - id: RV-005
@@ -545,7 +523,7 @@ entries:
     note: >-
       Same species as RV-001/RV-002: a column that does not exist, named in a
       query that therefore raises `no such column`. Authors are normalised into
-      `evidence_source_authors` (1,478 rows); the denormalised conveniences on
+      `evidence_source_authors` (count: select count(*) from evidence_source_authors); the denormalised conveniences on
       `evidence_sources` are `author_display` and `first_author_last`.
       Registered as the `es.`-QUALIFIED form on purpose. The bare word `authors`
       is ordinary English and appears legitimately across the corpus, so it fails
