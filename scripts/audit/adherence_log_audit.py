@@ -258,6 +258,11 @@ def check_1_schema(changed, issues):
     for f in files:
         fp = REPO / f
         if not fp.exists():
+            # A deleted attestation of a retired family (no references/<prefix>/ and no <prefix>/
+            # left, e.g. bpc-reasoning) is a removal, not a defect; any other deletion is flagged.
+            prefix = Path(f).name.split("_", 1)[0]
+            if not ((REPO / "references" / prefix).is_dir() or (REPO / prefix).is_dir()):
+                continue
             issues.append(f"CHECK 1: {f} listed as changed but missing on disk")
             continue
         data = _load_json(fp)
