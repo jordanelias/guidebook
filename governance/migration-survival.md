@@ -141,7 +141,7 @@ The 14 categories below cover every pre-pivot artifact class. Each row carries: 
 |---|---|---|---|---|
 | workplan/_superseded/workplan-co0007-v3.md + amendments | SURVIVES_AS_IS | 2 docs | Amendment 7 close | Operative plan post-2026-04-26. |
 | workplan/co0008-scope-infrastructure-overhaul.md | RETIRED 2026-12-05 | 1 doc | None | Deleted on the owner's 2026-12-05 answer; `git show 313169f:workplan/co0008-scope-infrastructure-overhaul.md`. |
-| workplan/roadmap-2026-04-27.md | SURVIVES_AS_IS | 1 doc | None | Stage A→B navigation document. |
+| workplan/roadmap-2026-04-27.md | RETIRED 2026-12-06 | 1 doc | None | Deleted on the owner's 2026-12-05 answer; `git show 313169f:workplan/roadmap-2026-04-27.md`. |
 | workplan/co0007-stage-0_*.md (Stage 0 deliverables) | SURVIVES_AS_IS | 6 docs (0.1 grounding, 0.2 quant, 0.3 skill, 0.4 contamination, 0.5 decisions, 0.7 synthesis re-issue) | None | Verification-gate audit trail; durable. |
 | workplan/co0007-synthesis-workplan-2.md (synthesis re-issue) | RETIRED 2026-12-05 | 1 doc | None | Deleted on the owner's 2026-12-05 answer; `git show 313169f:workplan/_superseded/co0007-synthesis-workplan-2.md`. |
 | workplan/co0007-synthesis-workplan-1.md (original synthesis) | SUPERSEDED | 1 doc | None | Superseded by v2; retain as audit trail per workplan v3 §Salvage matrix. |

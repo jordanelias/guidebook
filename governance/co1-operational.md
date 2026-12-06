@@ -129,7 +129,7 @@ The following are foreclosed pre-launch:
 
 ## 3. Resolution of substantive open questions
 
-The handoff document `workplan/a5-handoff.md` §4 surfaced five substantive judgments A5 must make. Sections 3.1–3.5 below resolve them. Each resolution carries a `[CONFIDENCE]` flag per `<logging>` standard, with rationale.
+The handoff document `git show 313169f:workplan/a5-handoff.md` §4 surfaced five substantive judgments A5 must make. Sections 3.1–3.5 below resolve them. Each resolution carries a `[CONFIDENCE]` flag per `<logging>` standard, with rationale.
 
 ### 3.1 Q1 — How does the guidebook represent Co-1 evidence honestly under solo authorship?
 

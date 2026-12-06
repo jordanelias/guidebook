@@ -2,7 +2,7 @@
 **Status:** CANONICAL — A12 Session 1
 **Phase:** Stage A Phase 12 — Decision proxy and capture protocol
 **Created:** 2026-04-30 03:00 UTC
-**Doctrinal basis:** `workplan/_superseded/workplan-co0007-v3.md` §A12 (decision proxy and capture protocol; resolves L-05 model-routing inconsistency) · `workplan/roadmap-2026-04-27.md` §A12 (Pattern: Governance + Code) · `references/project-standards.md` Architecture (Sonnet-class conversational; Opus-class best-practice synthesis) · `references/effort-guide.md` (effort levels 50–150) · CO-0008 Project Instructions update (Opus-class primary)
+**Doctrinal basis:** `workplan/_superseded/workplan-co0007-v3.md` §A12 (decision proxy and capture protocol; resolves L-05 model-routing inconsistency) · `git show 313169f:workplan/roadmap-2026-04-27.md` §A12 (Pattern: Governance + Code) · `references/project-standards.md` Architecture (Sonnet-class conversational; Opus-class best-practice synthesis) · `references/effort-guide.md` (effort levels 50–150) · CO-0008 Project Instructions update (Opus-class primary)
 
 ---
 

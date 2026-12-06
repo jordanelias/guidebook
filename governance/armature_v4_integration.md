@@ -2,7 +2,7 @@
 
 **Date:** 2026-04-28 07:45
 **Author:** Opus 4.6
-**References:** armature_v4.md, armature_v4_resolutions.md, workplan-orchestrator_SKILL.md, roadmap-2026-04-27.md, governance/conceptual-model.md, governance/pre-stage-a-decisions.md, governance/audience-priority.md, schemas/*.py
+**References:** armature_v4.md, armature_v4_resolutions.md, workplan-orchestrator_SKILL.md, roadmap-2026-04-27.md (`git show 313169f:workplan/roadmap-2026-04-27.md`), governance/conceptual-model.md, governance/pre-stage-a-decisions.md, governance/audience-priority.md, schemas/*.py
 
 ---
 
@@ -324,7 +324,7 @@ Create `workplan/a3-amendment-register.md` to track scoped schema extensions acr
 
 ### Roadmap amendment
 
-Amend `workplan/roadmap-2026-04-27.md` §4 phase descriptions with revised session estimates and armature input references for A6, A7, A8, A12. Note A3 amendment sequence. Note B3 scope narrowing.
+Amend `git show 313169f:workplan/roadmap-2026-04-27.md` §4 phase descriptions with revised session estimates and armature input references for A6, A7, A8, A12. Note A3 amendment sequence. Note B3 scope narrowing.
 
 ### Gap register
 

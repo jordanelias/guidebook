@@ -1,7 +1,7 @@
 # Audience Priority
 **Status:** CANONICAL — locked at iter 4 cross-test pass (2026-04-26 05:29)
 **Created:** 2026-04-26 03:55 UTC; iter 2 deltas 2026-04-26 04:05 UTC
-**Iteration plan:** `workplan/a1-a2-iteration-plan.md`
+**Iteration plan:** `git show 313169f:workplan/a1-a2-iteration-plan.md`
 **Operative frame:** Pre-launch solo authorship; partial CRPD Art. 4.3 honoring at evidence level
 **Companion deliverable:** `governance/mission-and-epistemics.md` (canonical-track iter 1; iter 4 acceptance produces canonical lock for both)
 
@@ -165,7 +165,7 @@ The following are deferred to subsequent A1-A2 iterations or to later phases:
 
 ## Cross-references
 
-- Iteration plan: `workplan/a1-a2-iteration-plan.md`
+- Iteration plan: `git show 313169f:workplan/a1-a2-iteration-plan.md`
 - Mission canonical-track: `governance/mission-and-epistemics.md` (iter 1; companion to this iter 2)
 - Mission operative governance: `governance/mission-PROVISIONAL.md` (revised 2026-04-26 03:45) — operative until iter 4 lock
 - D-03 revised: `governance/pre-stage-a-decisions.md` (Co-1 evidence engagement only pre-launch)

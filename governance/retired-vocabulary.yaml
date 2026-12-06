@@ -738,8 +738,6 @@ entries:
       Item V of RATIFICATION-PACKAGE-2026-07-12, ratified IN FULL by owner
       directive 2026-07-13 (RATIFICATION-RECORD-2026-07-13, A5)
     replacement: "Population Mode (and 'Population-Mode range' / 'Population-Mode default')"
-    exempt_paths:
-      - "workplan/ratification-execution-register-2026-07-13.md"  # the row that tracks the debt
     note: >-
       Registered 2026-08-15, and the gap it closes is the point. RV-023 already
       told the Item V story — a ratified decision that named its own single
@@ -767,8 +765,6 @@ entries:
     severity: doctrine
     retired_by: "as RV-025"
     replacement: "Person Mode (and 'Person-Mode handoff')"
-    exempt_paths:
-      - "workplan/ratification-execution-register-2026-07-13.md"
     note: >-
       The Person-Mode half of RV-025, registered separately so the two can be
       exempted independently — "Mode S" survives in more licensed places than
