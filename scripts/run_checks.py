@@ -62,7 +62,7 @@ import time
 try:
     import yaml
 except ImportError:
-    print("run_checks: PyYAML is required (pip install -r requirements.txt)", file=sys.stderr)
+    print("run_checks: PyYAML is required (bash .claude/hooks/ensure-deps.sh)", file=sys.stderr)
     sys.exit(2)
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

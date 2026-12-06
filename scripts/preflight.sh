@@ -18,11 +18,10 @@
 # --check, a validator, reproducibility, an independent audit) — none by re-reading
 # prose. Run this first; narrative confidence is not a gate.
 #
-# Read-only: it runs validators, it does NOT regenerate. To fix a staleness
-# failure, run python3 scripts/generate/context_map.py.
+# Read-only: it runs validators, it does NOT regenerate.
 #
-# Needs pydantic + PyYAML (+ jsonschema for the attestation checks):
-#     pip install -r requirements.txt jsonschema
+# Needs the packages governance/check-registry.yaml's `batteries:` declares:
+#     bash .claude/hooks/ensure-deps.sh     (never pip install -r requirements.txt; CLAUDE.md section 1)
 #
 # Honours GUIDEBOOK_DB_PATH. Prints [PASS]/[FAIL]/[SKIP] per check, runs them ALL
 # rather than stopping at the first failure, and exits non-zero if any BLOCKING
@@ -70,7 +69,7 @@ while [ $# -gt 0 ]; do
 done
 
 if ! python3 -c "import yaml" 2>/dev/null; then
-  echo "preflight: PyYAML is required — pip install -r requirements.txt" >&2
+  echo "preflight: PyYAML is required — bash .claude/hooks/ensure-deps.sh" >&2
   exit 2
 fi
 
@@ -111,6 +110,5 @@ elif [ "$status" -eq 2 ]; then
   echo "PREFLIGHT: NOT RUN — run_checks.py refused the selection (exit 2); read its message above."
 else
   echo "PREFLIGHT: FAIL — fix the blocking failures above before pushing."
-  echo "  (stale context map? run: python3 scripts/generate/context_map.py)"
 fi
 exit "$status"

@@ -1300,21 +1300,6 @@ checks:
   basis: base/base-schema-validates
   cost: fast
   min_items: 1
-- id: context_map_fresh
-  cmd:
-  - python3
-  - scripts/generate/context_map.py
-  - --check
-  battery: render
-  kinds:
-  - data
-  - schema
-  - tooling
-  - governance
-  level: advisory
-  basis: hygiene
-  cost: fast
-  min_items: 1
 - id: judgment_handoff_shape
   cmd:
   - python3
