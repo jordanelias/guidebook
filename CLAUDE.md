@@ -496,7 +496,7 @@ open. Do not read `slug × population` as any part of the answer: `base_taxonomy
 
 - **Code, checks, scripts, dead tables and views: delete them.** No owner gate. You need *evidence* —
   unreferenced, vacuous after a real batch, or superseded — not permission. Record it in the commit.
-- **Git history is the archive for CODE.** Do not copy scripts to `_archived/` to "preserve" them.
+- **Git history is the archive for CODE.** Do not copy scripts to `_archived/` to "preserve" them. The pre-cleanup snapshot is the tag `2026-12-04` (`git show 2026-12-04:<path>`).
   `_archived/` is the right home for retired reader-facing *content*, not executable surface.
 - **Owner sign-off is required for content and doctrine only** — mission, audience, CRPD posture,
   population taxonomy, evidence-tier definitions, jurisdiction, licensing, trajectory. Code is not.
@@ -535,7 +535,7 @@ is barely started.** Query the DB for the real state.
 
 | Question | Read |
 |---|---|
-| What to do now | the rules: `decisions/DR-2026-08-19-research-restart-operative-instrument.md`; the order of work: `workplan/2026-11-12-bidirectional-pipeline/REMEDIATION-PLAN.md` (regenerate: `python3 -I scripts/generate/build_batches.py`) |
+| What to do now | the rules: `decisions/DR-2026-08-19-research-restart-operative-instrument.md`; the order of work: `workplan/2026-12-06-fable-plan.md`; the backlog it draws from: `workplan/2026-11-12-bidirectional-pipeline/REMEDIATION-PLAN.md` (regenerate: `python3 -I scripts/generate/build_batches.py`) |
 | Latest rulings | the tail of `references/project-standards.md` |
 | Doctrine | `governance/mission-and-epistemics.md` |
 | Tiers, markers, weighting | `governance/tier-system.md`, `governance/evidence-architecture.md` |
