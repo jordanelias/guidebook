@@ -41,3 +41,7 @@ Sustained and **not repaired**, because no verb corrects them or the repair was 
 - Do the `sound_level` kind, the declinations and the `context` reasons stand, authored below the Opus floor?
 - Tardini is filed T3 clinical; its figures are code values.
 - Paywalled and unread: ISO 21542, ANSI/ASA S12.60, DIN 18041, UNI 11532-2, AS/NZS 2107, GB 50118.
+
+## 4. Follow-up after the PR opened
+
+The Co-1 lead Rosas-Pérez et al. 2025 (Applied Acoustics, 10.1016/j.apacoust.2025.110581, CC-BY) was searched through Crossref with the result list persisted and linked (this session's last `search_executions` row), and registered as a candidate (`search_candidates` id 165, PENDING-VERIFICATION). It is not admitted: the publisher PDF returned 403, the Wayback Machine holds no snapshot, and the repository page is a JavaScript shell, so neither disabled authorship nor the method can be read from bytes held. This is the one search in the batch whose result list is persisted. The other findings in section 2 stand.
