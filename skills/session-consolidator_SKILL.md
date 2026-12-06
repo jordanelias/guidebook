@@ -197,7 +197,7 @@ Before writing the session YAML, validate the `blockers:` list against the gap r
 
 ## Quarterly Skill Performance Review (CO-0006 2026-04-08)
 
-> The skill this review updates, `multilingual-research`, was retired 2026-12-06, and its counter is not in `references/project-standards.md`; do not run this review.
+> The skill this review updates, multilingual-research, was retired 2026-12-06, and its counter is not in `references/project-standards.md`; do not run this review.
 
 **Trigger:** After every 10 multilingual-research LOG calls (tracked in project-standards.md under `multilingual_research_run_count`). Invoke as part of session close when count reaches a multiple of 10.
 
