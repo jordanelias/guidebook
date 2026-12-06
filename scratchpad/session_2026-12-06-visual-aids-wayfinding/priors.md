@@ -20,3 +20,13 @@ P16 web EN-IE "Technical Guidance Document M 2010 tactile paving signage contras
 P17 web SV-SE "taktila ledstråk Boverket BBR tillgänglighet kontrast ledstråk": expect Boverket pages w/ advisory text, few numerics; tier T5.
 P18 web NO "ledelinjer taktile veiledning TEK17 kontrast utforming universell utforming": expect Statsbygg/Direktoratet guidance, some dims.
 P19 web ZH-TW "無障礙設施設計規範 導盲磚 規格 高度 尺寸": expect Taiwan 建築技術規則 設計施工編 第十章 text; tactile tile dims (30x30 cm, dome height ~5 mm).
+## fourth set (continuation), written 2026-12-06 23:42 UTC before running
+P20 web FR-FR "bandes d'éveil à la vigilance dimensions hauteur plots arrêté accessibilité contraste visuel": expect Légifrance arrêté 20 avril 2017 / 2007 text or CEREMA guide; BEV plot height ~4-5 mm, contrast 70% (luminance); good yield.
+P21 web ES-ES "pavimento táctil indicador botón acanalado Orden VIV/561/2010 dimensiones altura relieve": expect BOE text with relief heights (botón 4 mm? acanalado 3 mm?); good yield.
+P22 web IT-IT "percorsi tattili LOGES dimensioni rilievo altezza DM 236/1989 segnaletica contrasto": expect mixed; LOGES dims in UNI/ UNI 11248? commercial pages; moderate.
+P23 web SV-SE "taktila ledstråk Boverket ledstråk kontrast Boverkets föreskrifter ALM tillgänglighet": expect Boverket page; mostly qualitative; few numerics; T5.
+P24 web NO-NO "ledelinjer taktile veiledning universell utforming kontrast 0,4 TEK17 veiledning": expect Statens vegvesen or DiBK; luminance contrast 0.4 LK, dims for ledelinje; moderate.
+P25 web NL-NL "geleidelijnen geleidestrook waarschuwingsmarkering afmetingen hoogte CROW contrast Besluit bouwwerken leefomgeving": expect CROW and Platform; dims in NEN; moderate.
+P26 web EN Co-1 "World Blind Union RNIB National Federation of the Blind guidance signage tactile paving wayfinding position": expect organisation position papers; Co-1 yield 2-5.
+P27 web DE Co-1 "DBSV Blindenleitsystem Bodenindikatoren Empfehlungen Kontrast Sehbehinderte": expect DBSV or Kompetenzzentrum pages; Co-1 yield 1-3.
+P28 web JA Co-1 "日本盲人会連合 点字ブロック 要望 視覚障害当事者 敷設 ガイドライン": expect organisation page; Co-1 1-2.
