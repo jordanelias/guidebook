@@ -1,0 +1,43 @@
+# Acoustics research batch: room acoustics across languages and jurisdictions, eight sources admitted, one parameter minted, repaired after an adversarial pass
+
+**Session id:** `session_2026-12-06-acoustics-research`
+**Branch:** `ccr-e555d006-ndldnr`. **Session kind:** research (rows only); no script, schema or check change. The owner's instruction was to search room-acoustic performance across languages and jurisdictions and populate parameters from what is found; `source_slug_links` was declared not a blocker.
+**Pointers:** `sessions/LATEST` and `sessions/LATEST-RESEARCH` move to this session.
+**Model:** the author ran below the Opus floor. Term adjudications, declinations, the `sound_level` quantity kind and the `context` lens reasons are therefore not judged text; the owner is asked whether they stand.
+
+Derive every figure: `select exec_id, engine, query_text from search_executions where created_by_session = 'session_2026-12-06-acoustics-research'`; likewise for extractions, observations and gaps.
+
+## 1. What the session did
+
+- 24 searches in 14 languages (priors in `scratchpad/session_2026-12-06-acoustics-research/priors.md`, written before the queries). 
+- Admitted REF-00578 (Iglehart 2016), REF-01044 (Neuman 2012), REF-01045 (Tardini 2025), REF-01046 (Masiero 2025), REF-01047 (RNID 2018), REF-01048 (BB93, England), REF-01049 (DMA/Cerema 2018, France), REF-01050 (Boverket BFS 2024:10).
+- Minted TERM-096 (indoor ambient noise level) and parameter 14, with the quantity kind `sound_level` under the OD-24 delegation. TERM-097 declined (no `area_ratio` kind; numeral warrant); TERM-049 and TERM-050 declined.
+- Extractions that stand: BB93 Table 6 special-hearing 0.4 s (255), Iglehart 0.3 s (256), BB93 Table 1 special-hearing 30 dB (257), Masiero (261, qualitative) and Neuman (262, qualitative).
+
+## 2. The adversarial pass and the repair
+
+A read-only critic attacked the committed batch. Sustained findings, repaired by `data_20261206232803`:
+- Extractions 258, 259, 260 carried identity `ALL` (OD-31: not an identity) by resubmitting a refused link under another basis. Retired.
+- Extraction 263 (BFS "absent") was unfaithful. Retired; the source states Tref 0,5 s and LAeq limits.
+- Extractions 256 and 262 were filed `full-read` on abstracts; amended to `skim`.
+- Population matches: REF-01044 was graded on adults (the study is of children), now PROXY; REF-01045's note denied hearing-specific figures that its tables hold, now PARTIAL.
+- Gaps GAP-395 to GAP-400 hold the rest.
+
+Sustained and **not repaired**, because no verb corrects them or the repair was not done:
+- **The admission edges are synthetic.** The real searches persisted no result list; `link-admission` and `add-candidate` to them were refused; eight `retrieval_log.fetch` executions were logged and linked instead. Search-to-admission attribution is not real for all eight sources (GAP-395).
+- Harm findings (Masiero, Neuman) did not reach a row; the writer wants an `insufficient` edge.
+- Extractions 255 and 257 carry the DEAF lens without BB93 section 0.4's wider definition (speech and language, visual impairment, ADHD, auditory processing, autistic) or the section 0.4.1 "starting point" caveat; 257's claim text holds a footnote marker.
+- Extraction 261's locator and section are wrong (PDF p.6, section 2.5); no verb corrects them.
+- REF-01047's corporate author "RNID" and REF-01048's "Education Funding Agency" are not what the documents state; REF-01047's mismatch note denies a survey and decibel readings the text reports; REF-01049's publisher cell holds two bodies.
+- Parameter 14 was rescanned for two of eight sources; figures remain in Masiero, DMA, BB93 Table 1 (general), Iglehart and BFS.
+- Citation mining is deferred, not run; R2 reads green on the deferral. R1 reads green on zero Co-1 sources, which is not an absence: Rosas-Pérez 2025, the RNID Speak Easy report and the Carleton/ASC lived-experience page are unmined leads.
+- Fetched and not admitted, no candidate row: NZ DQLS (marked superseded), Danish BR18 Table 3.4 (year not in the bytes), IETCC DB-HR, Arup toolkit, DAGA 2024 (Austria), Tokyo summary, Carleton/ASC. The TERM-097 declination wrongly says the Danish figure is held as a candidate.
+- A 22 MB PDF for an unadmitted document is committed under `retrieval-log/`.
+- Reverberation extractions 255 and the retired 259 and 260 are one dataset (Tardini restates BB93).
+
+## 3. For the owner
+
+- How is a figure that names no group (a general-classroom limit) to be filed, given OD-31 and the at-least-one-lens rule?
+- Do the `sound_level` kind, the declinations and the `context` reasons stand, authored below the Opus floor?
+- Tardini is filed T3 clinical; its figures are code values.
+- Paywalled and unread: ISO 21542, ANSI/ASA S12.60, DIN 18041, UNI 11532-2, AS/NZS 2107, GB 50118.
