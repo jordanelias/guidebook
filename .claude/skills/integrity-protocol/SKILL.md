@@ -1,0 +1,1 @@
+../../../skills/integrity-protocol_SKILL.md

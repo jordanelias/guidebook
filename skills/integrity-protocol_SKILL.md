@@ -1,3 +1,8 @@
+---
+name: integrity-protocol
+description: Use when authoring or reviewing synthesis-path work (decisions/, governance/, references/ methodology, workplan commitments) or preparing anything for owner ratification; types every checkable claim (VERIFIED-BY, PREDICTED, REPORTED-BY, RECOUNTED) and runs the mechanical battery before the work is called done.
+---
+
 # SKILL: integrity-protocol — three-mode implementation of the adversarial-review lessons
 **Status:** ACTIVE — ratified by owner directive 2026-07-13 (`decisions/RATIFICATION-RECORD-2026-07-13.md`; DR ACCEPTED)
 **Derived from:** the two adversarial passes of 2026-07-12/13 (41 findings — RECOUNTED: 18 in `decisions/DR-2026-07-12-evidence-architecture-unification.md`'s revision history + 23 in `decisions/DR-2026-07-13-value-genealogy-and-derivation-handshake.md`'s — across work that had passed its authors' own checks; fix-by-fix records in those same revision histories). The empirical base: REPORTED-BY: the two DRs' own revision-history summaries — defects clustered at the seam between claims and artifacts, more often than in the artifacts themselves (this document has not independently re-tallied all 41 to confirm zero pure-artifact defects; treat "never" from the original phrasing as the source DRs' characterization, not a re-verified absolute).

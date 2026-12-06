@@ -1,0 +1,1 @@
+../../../skills/adversarial-research_SKILL.md

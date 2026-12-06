@@ -7,6 +7,7 @@ adopted: 2026-05-09
 decision_record: decisions/DR-2026-05-09-adversarial-research-protocol.md
 governs: All gap closures with category=RP or descriptions containing "research"/"FDR"/"THIN-BASE"
 enforcement: Level 2 (audit query at scripts/audit/research_protocol_audit.py)
+description: Use when closing a research gap (category RP, or a gap about research, FDR or THIN-BASE), when admitting a source as VERIFIED, or when a gap closure asserts a numerical specification value; forces specific, falsifiable artefacts against consensus-confirmation bias.
 ---
 
 # Skill: Adversarial Research Protocol

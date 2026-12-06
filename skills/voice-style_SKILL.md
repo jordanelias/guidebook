@@ -1,3 +1,8 @@
+---
+name: voice-style
+description: Use when drafting or reviewing guidebook prose for the owner's voice and framing (argument structure, register, social-model and CRPD alignment, tier-appropriate specification language, Co-1 voice patterns); not for checking evidence or citations.
+---
+
 # Writing & Framing Skill — Guidebook for Accessible Design
 *Built from: 500+ sent emails (2019–2026), thesis (UBC MArch 2022), undergraduate papers (2018–2019), professional regulatory correspondence (2026), Claude conversation history (2025–2026). Last updated: 2026-07-24 (added §13 authorial fingerprints from the regulatory-correspondence corpus; previously 2026-04-29 A5 close added §8.3 Co-1 voice patterns, A4 close added §8.2 patterns + §12 false-positive guards).*
 
