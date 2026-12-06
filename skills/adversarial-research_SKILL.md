@@ -18,7 +18,7 @@ Trigger this skill for ANY of:
 - Gap closure where description contains "research", "FDR", "THIN-BASE"
 - Adding evidence_sources entry with verification_status=VERIFIED
 - Closing a gap that asserts a numerical specification value
-- Multilingual remediation searches (multilingual-search-remediation.md)
+- Multilingual remediation searches
 
 Do NOT invoke for:
 - Gap closures with category=AUDT/MX/CD/EC (different work types)
@@ -362,5 +362,3 @@ Per 50 sessions: External domain expert review of 5 closed gaps; compare expert'
 ## See also
 
 - `decisions/DR-2026-05-09-adversarial-research-protocol.md`
-- `workplan/research-protocol-adversarial.md` (full protocol document)
-- `workplan/multilingual-search-remediation.md` (research execution plan that adopts this skill)

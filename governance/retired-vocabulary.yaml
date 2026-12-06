@@ -192,14 +192,12 @@ entries:
     exempt_paths:
       - "CLAUDE.md"                              # §7 names the crash it causes
       - "governance/check-registry.yaml"         # quarantine note quotes the error
-      - "references/tooling-register.md"         # ditto
       - "scripts/tests/test_db_integrity.py"     # comment explains why C5 lapsed
       - "scripts/db.py"                          # comment on the line that STRIPS the key
       # The 2026-05-05 pre-implementation DESIGN document. Its CREATE TABLE blocks
       # are what was specified, not what was built; a DDL banner at the head of the
       # file says so and points at the live schema. Preserved rather than corrected,
       # for the same reason as the proposal-of-record documents under RV-008.
-      - "architecture/sqlite-data-layer.md"
     note: >-
       Same class as RV-001 — the column is absent from every live table. This is
       the name that breaks scripts/validate_db.py (`no such column: doi_less_key`),
@@ -225,7 +223,6 @@ entries:
       - "_archived/workflows/README.md"   # the mapping doc; naming it is its job
       - ".github/workflows/ci.yml"        # header states what it absorbed
       - "governance/check-registry.yaml"  # header states which four lists it replaced
-      - "references/tooling-register.md"  # the four-list comparison table
       - "CLAUDE.md"                       # §0 and §7 narrate the fold
       # Historical PI snapshots. CLAUDE.md §7 ("PI versioning is intentional"; pointer
       # corrected 2026-08-22, was §10): the numbered files are snapshots and
@@ -272,7 +269,6 @@ entries:
       - "_archived/workflows/README.md"
       - ".github/workflows/ci.yml"
       - "governance/check-registry.yaml"
-      - "references/tooling-register.md"
       - "CLAUDE.md"
       # Historical PI snapshots. CLAUDE.md §7 ("PI versioning is intentional"; pointer
       # corrected 2026-08-22, was §10): the numbered files are snapshots and
@@ -403,7 +399,6 @@ entries:
       # A — the paper trail for this retirement
       - "CLAUDE.md"
       - "governance/check-registry.yaml"
-      - "references/tooling-register.md"
       - "governance/migration-survival.md"
       - "architecture/schema-spec.md"
       - "schemas/enums.py"
@@ -428,7 +423,6 @@ entries:
       # A — the paper trail for this retirement
       - "CLAUDE.md"
       - "governance/check-registry.yaml"
-      - "references/tooling-register.md"
       - "governance/migration-survival.md"
       - "architecture/schema-spec.md"
       - "schemas/enums.py"
@@ -456,7 +450,6 @@ entries:
       # A — the paper trail for this retirement
       - "CLAUDE.md"
       - "governance/check-registry.yaml"
-      - "references/tooling-register.md"
       - "governance/migration-survival.md"
       - "architecture/schema-spec.md"
       - "schemas/enums.py"
@@ -481,7 +474,6 @@ entries:
       # A — the paper trail for this retirement
       - "CLAUDE.md"
       - "governance/check-registry.yaml"
-      - "references/tooling-register.md"
       - "governance/migration-survival.md"
       - "architecture/schema-spec.md"
       - "schemas/enums.py"
@@ -510,7 +502,6 @@ entries:
       # A — the paper trail for this retirement
       - "CLAUDE.md"
       - "governance/check-registry.yaml"
-      - "references/tooling-register.md"
       - "governance/migration-survival.md"
       - "architecture/schema-spec.md"
       - "schemas/enums.py"
@@ -549,9 +540,6 @@ entries:
       # A — the paper trail for this retirement
       - "decisions/DR-2026-08-04-verification-status-is-a-standing-not-a-history.md"
       # B — the token is still correct here
-      - "references/tooling-register.md"   # cites DR-2026-05-19 admitting it, as
-                                           # the worked example of the ratification
-                                           # pattern; the history is accurate
 
   - id: RV-019
     token: es.authors
@@ -652,7 +640,6 @@ entries:
       # A — the paper trail for this retirement
       - "CLAUDE.md"                                        # §4 names the old name once, as a pointer
       - "governance/check-registry.yaml"                   # a check note quotes the pre-rename tamper trace
-      - "workplan/2026-08-12-step-R-rename-execution-record.md"
       # B — fixtures that must name it because they replay the rename onto an
       # immutable pre-055 migration's DDL. Renaming these WOULD BREAK THEM: the
       # selector must match the migration's own text. This is not a licensed
@@ -689,7 +676,6 @@ entries:
       new table and the old junction concludes the junction was dropped.
     exempt_paths:
       - "scripts/tests/test_validate_evidence_state_2_4.py"
-      - "workplan/2026-08-12-step-R-rename-execution-record.md"
 
   - id: RV-022
     token: RESOLUTION-PROPOSED

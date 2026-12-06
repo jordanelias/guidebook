@@ -84,6 +84,7 @@ DATE: 2026-03-28 18:25
 
 
 RULE: references/toc.md on GitHub is canonical structural record. Structural changes → toc-editor → Change Order → find-and-replace + cross-reference-resolver.
+AMENDED 2026-12-05: `references/toc.md` and the `toc-editor`, `find-and-replace` and `cross-reference-resolver` skills are deleted (owner, "Owner answers 2026-12-05 — repository cleanup decisions"); this RULE no longer holds.
 DATE: 2026-03-18 19:00
 
 ---

@@ -71,7 +71,7 @@ These apply to all drafted text, regardless of what source material says:
 Confirm: jurisdiction(s) · topic (cost / grant / ROI / retrofit / property value) · evidence tier floor required · publication risk level (high = requires E-1 or E-2 sources)
 
 ### Step 2 — Retrieve reference data
-GET `references/economics-sources.md` from GitHub before searching. Do not re-verify what is already confirmed.
+Check what the database already holds (`db.py coverage`, `economics_entries`) before searching. Do not re-verify what is already confirmed.
 
 ### Step 3 — Web search
 Search for current data. Funding programmes and cost indices change annually. Treat any data >2 years old as requiring recency verification.
@@ -114,10 +114,6 @@ citation_mining:
 Discovered sources at E-1/E-2 tier that pass the §Scope Boundary are added to the evidence brief and passed to citation-verifier (Step 6). E-7 tier discoveries are flagged `[PROVISIONAL]` per framing rules.
 
 ---
-
-## Reference File
-
-`references/economics-sources.md` on GitHub — verified funding data, cost benchmarks, ROI evidence. GET before any search. After verification: GET + SHA + append + PUT back.
 
 ---
 

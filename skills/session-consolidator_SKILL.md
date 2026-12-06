@@ -74,8 +74,6 @@ For each file below that was modified or referenced this session: GET current co
 - If new Part files were created: verify manifest includes them.
 - If file-splitter ran: verify manifest exists and is complete.
 
-**workplan/ directory** (v10.1 addition)
-- If Change Orders were issued: verify `references/change-orders/` contains the CO file.
 
 **Reconciliation output** — compact table, reported to user and included in session YAML:
 

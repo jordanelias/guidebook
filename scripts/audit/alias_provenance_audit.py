@@ -20,7 +20,7 @@ reported as UNKNOWN — the same backfill-on-touch convention the attestation
 system uses, so this lands as a forward commitment rather than a demand to
 retro-document 881 legacy rows before anything else can move.
 
-The verification markers come from references/native-alias-verification.md, so
+The verification markers are VERIFIED_MARKERS below (the 2026-07-25 ledger entry "An alias declares its provenance"), so
 there is a defined route out of MODEL-GENERATED rather than a permanent label:
 
     MODEL-GENERATED  -> VERIFIED-GLOSSARY  (national standards body glossary)
@@ -177,7 +177,7 @@ def main():
         print(f"\nREQUIRED BUT UNSEARCHABLE — no aliases at all: {', '.join(missing)}")
         print("  lang_jur_map requires these; a per-language query builder cannot emit a")
         print("  query without vocabulary, so their search coverage is structurally zero.")
-        print("  Build from published glossaries (references/native-alias-verification.md).")
+        print("  Build from published glossaries (markers: VERIFIED_MARKERS in this file).")
 
     print(f"\nZERO-RESULT SEARCHES AND THE FORMS THEY FIRED (read, not failed): {len(zero)} search(es)")
     print("  A zero-result search with no attested form is 'an empty search on an invented word'.")

@@ -33,7 +33,7 @@
 # main, not your change. Before assuming you broke it, confirm the delta — e.g.
 # run the same check in a throwaway `git worktree add /tmp/base origin/main` and
 # diff. test_db_integrity was red on main as of 2026-08-01 (see
-# references/tooling-register.md §4) but passes as of 2026-08-14 — re-verify
+# `git show 313169f:references/tooling-register.md` §4) but passes as of 2026-08-14 — re-verify
 # against the live repo rather than trusting either date.
 #
 # Usage:

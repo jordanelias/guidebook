@@ -207,9 +207,9 @@ Population codes are **not assigned during collection**. After FDR evidence is a
 
 ## 7. Post-Run (mandatory)
 
-1. **Write findings to BPC** — GET `references/best-practices-compendium.md` + SHA. Append to relevant slug(s) under `### Bottom-up findings`. PUT back. Commit: `functional-deficit-researcher: append bottom-up findings [{YYYY-MM-DD HH:MM}]`
+1. **Record findings** — through the `db.py` writers (`log-search` for each query, `add-source` and `add-extraction` for what it admits; CLAUDE.md §4). `references/best-practices-compendium.md` was deleted 2026-12-05.
 
-2. **Update search-log** — GET `references/search-log.md` + SHA. Update relevant slug entry `functional_deficit_pass` block. PUT back. Commit: `functional-deficit-researcher: update search-log [{YYYY-MM-DD HH:MM}]`
+2. **Search log** — `db.py log-search` is the log (R8); there is no `references/search-log.md` to update.
 
 3. **Feed downstream:**
    - REFINES + NOVEL → briefing list for `item-specification-writer`
