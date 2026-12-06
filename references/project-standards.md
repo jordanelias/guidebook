@@ -9516,3 +9516,15 @@ Eleven closed questions put to the owner after the repository audit; each answer
 11. Repository weight (transcripts, retrieval-log): "Nothing now".
 SUPERSEDES: `scratchpad/README.md`'s `pr-<n>-<slug>` directive of 2026-09-02, as to naming and PR timing; the "UN"/"depth 2-3" wording of research contract R2; the DR-2026-08-19 "no successor" clause as to REMEDIATION-PLAN.
 DATE: 2026-12-05 — owner answers, relayed in session and recorded on contact per CLAUDE.md rule 0.
+
+## Owner answers 2026-12-06 — leftover cleanup decisions
+Seven closed questions put to the owner after the Opus resolver's report; each answer is the option the proposer or the resolver recommended, except the first, where the owner took the resolver's recommendation over the proposer's lean.
+1. The `multilingual-research` and `functional-deficit-researcher` skills: "Retire both". Callers repointed to `run-pipeline` and the `db.py` verbs.
+2. `references/fdr/`: "Delete with the skill". `governance/evidence-architecture.md:135` becomes a past-tense pointer (`git show 313169f:references/fdr/`).
+3. `references/standards-supersession-tracker.md`: "Amend and delete". `governance/legal-regulatory.md:95` names `references/standards-registry.md` as the home of currency; the tracker is deleted.
+4. `references/standards-registry.md`: "Delete them". The blocks for scoped-out jurisdictions and the duplicate blocks go; SUPERSEDED-standard blocks stay.
+5. `skills/session-consolidator_SKILL.md`: "Strip the stale steps". The `sessions/LATEST` GET/PUT and the GitHub-API session-close write are removed; the rest stays.
+6. The `description:` lines for `adversarial-research`, `integrity-protocol` and `voice-style`: "Apply as drafted" (the three lines in the Opus resolver's `skill-descriptions.patch`).
+7. `decisions.decision_artifacts` pointers to files deleted on 2026-12-05: "No, they are records". They are not live callers; each file is recoverable with `git show 313169f:<path>`.
+SUPERSEDES: `skills/multilingual-research_SKILL.md` and `skills/functional-deficit-researcher_SKILL.md` as the research stage's named skills in `skills/run-pipeline_SKILL.md`; `governance/legal-regulatory.md:95` (the tracker as currency home); `governance/evidence-architecture.md:135` (`references/fdr/` as the live corpus).
+DATE: 2026-12-06 — owner answers, relayed in session and recorded on contact per CLAUDE.md rule 0.
