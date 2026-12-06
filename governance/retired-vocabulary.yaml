@@ -410,7 +410,6 @@ entries:
       - "governance/co1-operational.md"           # ditto
       - "skills/integrity-protocol_SKILL.md"      # narrates the incident as a lesson
       - "skills/gap-driven-mining_SKILL.md"
-      - "skills/reasoning-doc-citations_SKILL.md"
       # B — the token is still correct here
 
   - id: RV-013
@@ -434,7 +433,6 @@ entries:
       - "governance/co1-operational.md"           # ditto
       - "skills/integrity-protocol_SKILL.md"      # narrates the incident as a lesson
       - "skills/gap-driven-mining_SKILL.md"
-      - "skills/reasoning-doc-citations_SKILL.md"
       # B — the token is still correct here
 
   - id: RV-014
@@ -461,7 +459,6 @@ entries:
       - "governance/co1-operational.md"           # ditto
       - "skills/integrity-protocol_SKILL.md"      # narrates the incident as a lesson
       - "skills/gap-driven-mining_SKILL.md"
-      - "skills/reasoning-doc-citations_SKILL.md"
       # B — the token is still correct here
 
   - id: RV-015
@@ -485,7 +482,6 @@ entries:
       - "governance/co1-operational.md"           # ditto
       - "skills/integrity-protocol_SKILL.md"      # narrates the incident as a lesson
       - "skills/gap-driven-mining_SKILL.md"
-      - "skills/reasoning-doc-citations_SKILL.md"
       # B — the token is still correct here
 
   - id: RV-016
@@ -513,7 +509,6 @@ entries:
       - "governance/co1-operational.md"           # ditto
       - "skills/integrity-protocol_SKILL.md"      # narrates the incident as a lesson
       - "skills/gap-driven-mining_SKILL.md"
-      - "skills/reasoning-doc-citations_SKILL.md"
       # B — the token is still correct here
 
   - id: RV-018
