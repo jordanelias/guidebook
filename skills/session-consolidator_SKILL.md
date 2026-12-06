@@ -3,7 +3,7 @@ name: session-consolidator
 description: >
   End-of-session memory consolidation for the Accessible Built Environments Guidebook project.
   Reviews session events, reconciles state files against work performed, extracts recurring
-  patterns, writes YAML session-close block to GitHub sessions/ directory, and appends learned
+  patterns, optionally records a YAML session-close block (a session record is not required), and appends learned
   rules to references/project-standards.md. ALWAYS use this skill at session end. Trigger on:
   "end of session", "wrap up", "consolidate findings", "update project knowledge", "write
   session close", "save progress".
@@ -64,7 +64,7 @@ For each file below that was modified or referenced this session: GET current co
 - Compare session decisions (new rules, structural changes, skill updates, population code changes) against PI content.
 - If PI is stale → flag as BLOCKER with specific section(s) requiring update. Do not auto-edit PI — flag for author action.
 
-**sessions/ directory**
+**sessions/ directory** (only if a session record is written this session)
 - `next_action` is **OPTIONAL** (OD-10 item 4). It may be omitted, or set to "none — resume the operative instrument". A mandatory next_action makes every session close manufacture the next session's work, which is the recursion in miniature. If present and a prior one is being skipped, explain it; if absent, that is a valid close.
 - No duplicate filename for the current session timestamp.
 - Fix: add explanation to `next_action` field; suffix `-b` if collision.
@@ -124,32 +124,9 @@ For each specific, actionable, recurring pattern identified in Steps 1–2:
 ### 4. Research log hygiene
 If research ran and `db.py log-search` was not called → flag as BLOCKER in session YAML.
 
-### 5. Write session close to GitHub
+### 5. Session close record
 
-#### 5a. Concurrent session isolation (pre-write — always runs first)
-
-Each session is an independent record. Session files are never merged, shared, or overwritten.
-
-1. **Fresh read:** GET `sessions/LATEST` from GitHub now — do not use the value cached at session start.
-2. **Capture fresh `_head_oid`** from this read. Use it as `expectedHeadOid` for all subsequent commits. Discard the session-start OID.
-3. **If LATEST has changed since session start** (another session closed while this one ran):
-   a. Note the concurrent session filename — log it in this session's YAML under `concurrent_sessions`.
-   b. Do **not** attempt to read, merge, or reconcile the concurrent session's content.
-   c. Proceed to write this session's file unconditionally. Session records are independent.
-   d. **LATEST update:** attempt to update `sessions/LATEST` to this session's filename. If `expectedHeadOid` conflict on that commit (another session also updating LATEST): leave LATEST as-is. Log `latest_updated: false` in this session's YAML. Session file is still written and valid.
-4. **If LATEST is unchanged:** proceed normally. Update LATEST after writing session file.
-
-**At next session open:** Session Protocol Step 1b reads LATEST. If `latest_updated: false` appears in that session's YAML, or if the LATEST file predates the most recent session file by timestamp: read the last 3 session files to surface all active threads and report them to the user before task intake.
-
-**On `expectedHeadOid` conflict on the session file write itself:** re-fetch head OID and retry once. If second attempt fails: output session YAML as fenced code block with manual paste instructions — never drop state.
-
-- **Filename:** GET `sessions/LATEST`. Parse the number from the current value (e.g. `session_083.md` → 83). Next file = zero-padded three-digit increment: `session_084.md`. If LATEST contains a legacy timestamp filename, treat the count of all `session_` files in the directory as N; next = N+1.
-- Check for collision: GET the new filename. If 404: proceed. If exists: increment again.
-- Timestamps in the YAML `session_close:` field: use `date -u +"%Y-%m-%d %H:%M:%S"` as canonical source. This is the single timestamp authority for all session operations.
-- This is always a NEW file — never append to an existing session file.
-- PUT (no SHA required for new files).
-- Commit: `session-consolidator: session close [YYYY-MM-DD HH:MM:SS]`
-- **Update LATEST pointer:** After writing the session file, GET `sessions/LATEST`, PUT back with content = this session's filename (e.g. `session_084.md`, no trailing newline). Commit: `session-consolidator: update LATEST [session_NNN]`.
+A session record (`sessions/<stem>.md`) is not required: the session a gate examines is derived from the changeset ("Owner answers 2026-12-05 — repository cleanup decisions", answer 2, `references/project-standards.md`), and `sessions/LATEST` no longer exists. If a record is written, it is a NEW file in the repository (never an append to an existing one), committed with the rest of the work, and its YAML `session_close:` timestamp comes from `date -u +"%Y-%m-%d %H:%M:%S"`.
 
 **YAML schema:**
 ```yaml
