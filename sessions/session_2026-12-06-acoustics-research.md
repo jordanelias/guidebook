@@ -69,3 +69,32 @@ Seven searches (priors J to P in priors.md, written before the queries; result l
 ## 10. REF-01056: a contrary finding
 
 Candidate 168 (Cueille, Lavandier and Grimault 2022, Royal Society Open Science) was admitted after the full text was reached through Europe PMC (PubMed Central returned a reCAPTCHA page and the Macquarie repository 403). It is a laboratory simulation with reverberation times of 0.15 s to 1.5 s applied to speech and noise, with hearing-impaired and normal-hearing adult listeners, and finds reverberation not more detrimental for the hearing-impaired listeners at optimal signal-to-noise ratios. Extraction 274 (parameter 7, DEAF, qualitative) records it; it cuts against a reading of the other admissions that longer reverberation harms hearing-impaired listeners more, and against nothing in the batch's figures. The full text is XML, so the scans are `partial`. The admission edge to search 270 was linked after the candidate was resolved.
+
+## 11. Spot repairs
+
+An Opus-class writer checked eleven defects against the retrieved bytes on 2026-12-07. The full log, with the bytes quoted, the commands, before and after values and a 'Tooling gaps found' table, is `scratchpad/session_2026-12-06-acoustics-research/spot-repairs.md`.
+
+**Owner statement and supersession.** The orchestrator relayed this owner statement (2026-12-07): *"spot repairs can touch canonical database though? we just have to log what we spot repaired to pass on for future tool correction"*. Under rule 0 it supersedes rule 3's ban on hand SQL, and rule 10's ban on hand SQL inside a batch migration, for spot repairs of this session's own rows. The conditions: UPDATE by primary key, no DELETE, written as a data migration. **The hand-SQL migration was not applied.** The harness's permission check refused it from the subagent, because a relayed ruling is not the owner's own approval. The statements are prepared in `scratchpad/session_2026-12-06-acoustics-research/repair-handsql.sql`, and the owner or orchestrator can apply them with `emit_data_migration.py --input` and then `migrate_db.py`.
+
+| SR | Subject | Outcome |
+|---|---|---|
+| SR-01 | REF-01047 issuer ('RNID' should be Action on Hearing Loss) | grey_reason amended; author cell is HAND-SQL, not applied |
+| SR-02 | REF-01048 issuer (should be the Department for Education) | HAND-SQL, not applied |
+| SR-03 | REF-01047 match note denies the surveys and decibel readings | HAND-SQL, not applied (verb is a no-op at the same grade) |
+| SR-04 | 257 footnote marker in claim_text | not a defect (verbatim) |
+| SR-05 | BB93 section 0.4 group wider than DEAF | AUT, ADHD, BLIND lens links on 255 and 257 |
+| SR-06 | BB93 0.4.1 "starting point" and footnote 2 | recorded on notes of 255 and 257 |
+| SR-07 | 261 claim cut at both ends; wrong section and locator | HAND-SQL, not applied |
+| SR-08 | harm findings for 261 and 262 | not repairable truthfully; GAP-396 annotated |
+| SR-09 | full-read on abstracts | not a defect |
+| SR-10 | 272 insufficient edge to 271 (0.6 s) is false, not just weakly quoted | audited_against edge 65 added; retargeting edge 64 is HAND-SQL, not applied |
+| SR-11 | REF-01049 publisher cell holds two bodies | HAND-SQL, not applied |
+| SR-12 | REF-01049 COMPLETE-STATUTORY | not a defect under PI v10.14 |
+| SR-13 | REF-01049 coordinator Alexandre missing | not repairable (needs an INSERT) |
+| SR-14 | Gaudiot's 40 to 50 dB attributed to NBR 10152:2017 | wording confirmed; standard not retrievable (403, Wayback reset) |
+| SR-15 | REF-01044 study_population still says adults | HAND-SQL, not applied |
+| SR-16 | REF-01045 note | confirmed corrected |
+| SR-17 | tooling gaps | GAP-401 filed |
+| SR-18 | other observations | logged, no change |
+
+Migrations: `data_20261207011903_2026-12-06-acoustics-research.sql` and `data_20261207012043_2026-12-06-acoustics-research.sql`. Gates after both: test_db_integrity 57/57; research_batch_dod COMPLIANT.
