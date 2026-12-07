@@ -1,0 +1,37 @@
+[
+  {
+    "started": "2026-12-06T22:57:18",
+    "role": "other",
+    "bytes": 222095,
+    "agent_id_prefix": "a5578bd8",
+    "file": "2026-12-06T22-57-18_other_a5578bd8.jsonl"
+  },
+  {
+    "started": "2026-12-06T23:11:59",
+    "role": "adversarial",
+    "bytes": 1216649,
+    "agent_id_prefix": "aa0040a2",
+    "file": "2026-12-06T23-11-59_adversarial_aa0040a2.jsonl"
+  },
+  {
+    "started": "2026-12-06T23:40:50",
+    "role": "adversarial",
+    "bytes": 618041,
+    "agent_id_prefix": "a7a6fc52",
+    "file": "2026-12-06T23-40-50_adversarial_a7a6fc52.jsonl"
+  },
+  {
+    "started": "2026-12-07T01:12:02",
+    "role": "other",
+    "bytes": 1589561,
+    "agent_id_prefix": "a24882be",
+    "file": "2026-12-07T01-12-02_other_a24882be.jsonl"
+  },
+  {
+    "started": "2026-12-07T01:28:23",
+    "role": "other",
+    "bytes": 1562327,
+    "agent_id_prefix": "a0b3502d",
+    "file": "2026-12-07T01-28-23_other_a0b3502d.jsonl"
+  }
+]

@@ -98,3 +98,11 @@ An Opus-class writer checked eleven defects against the retrieved bytes on 2026-
 | SR-18 | other observations | logged, no change |
 
 Migrations: `data_20261207011903_2026-12-06-acoustics-research.sql` and `data_20261207012043_2026-12-06-acoustics-research.sql`. Gates after both: test_db_integrity 57/57; research_batch_dod COMPLIANT.
+
+## 12. Renumbering at merge
+
+PR #259 (session `session_2026-12-06-ccr-806a116d-ef0v1t`) merged to main while this branch was open, and both had allocated ids from the same base: REF-01044 to REF-01048, extraction, search, observation, adjudication, scan, candidate, gap, relation, translation, lens-link and author ids. Main's rows keep their ids. This session's rows were renumbered on top of main's database and the session's earlier data migrations were replaced by one (`data_20261207034057_2026-12-06-acoustics-research.sql`, regenerated from a remapped copy of main's database by `scratchpad/session_2026-12-06-acoustics-research/remap.py`; the 13 earlier files stay in git history on this branch before the merge commit).
+
+For ids above the shared base, add the shift to the figure written in sections 1 to 11, in `spot-repairs.md`, `priors.md` and the commit messages, all of which use the pre-merge ids: REF +5 (so the Neuman paper REF-01044 is now REF-01049 and the Cueille paper REF-01056 is now REF-01061; REF-00578, REF-00589 and REF-00570 are unchanged), search execution +19, extraction +97, observation +34, adjudication +34, scan +12, candidate +8, gap +13, relation +16, translation +97, lens link +322, author row +6. The values are in `id-shifts.json` beside the script. Prose inside database cells was rewritten for REF and GAP tokens and for the patterns "extraction N", "exec N", "candidate N", "observation N" and "scan N"; a bare number in a note that matches none of those still reads in the old numbering. The population-match primary keys embed the new REF ids.
+
+Main itself was red on `test_db_integrity` C04 before the merge: REF-01047 and REF-01048 (the other session's) are COMPLETE with no DOI and no NO-MATCH. Nothing in this session's rows causes it.
