@@ -1,0 +1,515 @@
+[PDF page 1 of 9]
+ 
+  
+ 
+  
+ 
+ 
+ 
+ 
+Constructions sans obstacles –  
+Interprétations relatives à la norme  
+SIA 500:2009  
+ 
+ 
+schweizerischer
+ingenieur- und
+architektenverein
+société suisse
+des ingénieurs et
+des architectes
+società svizzera
+degli ingegneri e
+degli architetti
+swiss society
+of engineers and
+architects
+selnaustrasse 16
+postfach
+ch-8027 zürich
+www.sia.ch
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Nombres de pages: 9 
+Octobre 2013
+
+[PDF page 2 of 9]
+Norme SIA 500 – Interprétations  
+Octobre 2013 
+ 
+Copyright © 2013 by SIA Zurich 
+2 
+Le présent document contient des interprétations relatives à certains articles de la norme SIA 500 Constructions sans 
+obstacles, édition 2009. Il se réfère également au correctifs SIA 500/C1:2011 et SIA 500/C2:2013. 
+ 
+En fonction des questions posées, le présent document explique certaines dispositions de de la norme. La mise en prati-
+que des exigences de celle-ci dans des cas concrets, en particulier lors de transformations avec des possibilités limitées, 
+n’est en revanche pas l’objet de ces interprétations générales. Dans ces cas de figure il est recommandé de s’adresser 
+aux bureaux-conseils régionaux de la construction sans obstacles dont les adresses se trouvent sur 
+www.construction-adaptee.ch et www.procap-construction.ch. 
+ 
+Ce document remplace les interprétations publiées en avril 2012. 
+ 
+Le présent document est disponible sous www.sia.ch/korrigenda > SIA 500. Il est actualisé périodiquement. 
+ 
+Groupe de travail SIA 500 
+
+[PDF page 3 of 9]
+Norme SIA 500 – Interprétations  
+Octobre 2013 
+ 
+Copyright © 2013 by SIA Zurich 
+3 
+ 
+Interpré-
+tation No. 
+Chapitre, 
+Chiffre 
+Question/Réponse 
+A01 
+3.3.1.1 
+Largeur des portes 
+Question: 
+Pour la catégorie I, constructions ouvertes au public, la largeur des portes est d’au moins 0,80m. 
+L’exigence vaut-elle aussi pour des installations comportant un grand nombre de WC, douches, 
+cabines de vestiares? Souvent des largeurs de portes moindres, de 0,60m, sont prévues dans ce 
+genre d’installations. 
+Réponse: 
+L’accès pour tous (personnes à mobilité réduite, se déplaçant avec des cannes, obèses, etc) exige 
+des portes d’une largeur minimale de 0,80m dans les espaces ouverts au public. 
+Selon le chiffre 0.2.1 des dérogations aux prescriptions de la norme sont admises pour autant que 
+l’on prouve que les mesures prescrites puissent être réalisées d’une autre manière. Pour des instal-
+lations comportant un grand nombre d’équipements semblables, il suffit qu’une partie d’entre eux 
+dispose de portes d’une largeur minimale de 0,80m. 
+En référence aux dispositions concernant les chambres d’hôtes de type II, adaptées aux personnes 
+à mobilité réduite (A.7.3), 20% des portes rempliront l’exigence d’une largeur minimale de 0.80m  
+A02 
+3.3.2.2 
+10.1.3 
+Question: 
+L’exigence d’une hauteur maximale de 25mm, formulée aux chiffres 3.3.2.2 et 10.1.3 ne contredit-
+elle pas les exigences de la norme SIA 271 l’étanchéité des bâtiments 
+Réponse: 
+Non. La norme SIA 271 décrit dans le chiffre 5.2 Raccordements de seuil dont la hauteur de relevé 
+au-dessus de la couche d’usure est inférieure à 60 mm, les mesures à prendre pour satisfaire aux 
+exigences de la norme SIA 500 
+A03 
+3.4.3.1 
+ 
+Rampes d’accès aux bâtiments 
+Question: 
+Etant donné une rampe d’accès extérieure à un bâtiment comportant un changement de direction de 
+plus de 45°, l’exigence d’un rayon extérieur de 1.90 m selon le chiffre 3.4.3.1 doit-elle être respec-
+tée?  
+Réponse:  
+En principe oui. Lorsque, dès leur entrée, les bâtiments ne se prêtent pas à l’usage de moyens de 
+tractions extérieurs (scooter et fauteuil roulant tracté) il n’est pas nécessaire d’appliquer le chiffre 
+3.4.3.1 
+A04 
+3.5.1, 
+9.4.1 
+Pente des rampes 
+Question: 
+Les prescriptions pour le traffic ferroviaire et les normes VSS admettent des pentes maximales de 
+10% pour des rampes non couvertes et de 12% pour des rampes couvertes. Ne devrait-on pas 
+adapter la norme SIA 500? 
+Réponse: 
+La norme SIA 500 exige: 
+– règle de base: la pente des rampes doit être la plus faible possible, au maximum 6% 
+– des pentes plus élevées jusqu’à 12% sont admises sous réserve (définition chiffre 1.2 norme SIA 
+500); dans chaque cas la preuve doit être apportée que respecter la règle est impossible ou dis-
+proportioné. 
+Différencier davantage les exigences de pentes des rampes, comme c’est la règle pour le traffic 
+ferroviaire ne serait pas légitime en regard du champ d’application de la norme SIA 500 et de la 
+multitude des situations d’exception dues à des circonstances données. 
+
+[PDF page 4 of 9]
+Norme SIA 500 – Interprétations  
+Octobre 2013 
+ 
+Copyright © 2013 by SIA Zurich 
+4 
+Interpré-
+tation No. 
+Chapitre, 
+Chiffre 
+Question/Réponse 
+A05 
+3.6.3, 
+3.6.4 
+Marquage des escaliers et mains courantes dans les escaliers de fuite 
+Question: 
+Les exigences du chiffre 3.6.3, concernant le marquage des escaliers et celles du chiffre 3.6.4 
+concernant les mains courantes, s’appliquent-elles aussi à des escaliers secondaires faisant office 
+de chemin de fuite? 
+Réponse: 
+Oui. Percevoir les marches, pouvoir s’appuyer et se laisser guider par une main courante est parti-
+culièrement important pour la sécurité des personnes. 
+A06 
+3.6.4.1 
+Disposition des mains courantes 
+Question: 
+Les mains courantes ne s’interrompront pas lors de changements de direction. Doivent-elle aussi, 
+dépasser les volées d’escalier de 0,30m comme exigé à leurs extrémités? Si oui, celà signifie que 
+respecter la largeur du chemin de fuite (exigence AEAI), implique l’élargissement des paliers. Le 
+texte du chiffre 3.6.4.1 s’interprète de deux façons. Il est nécessaire de préciser l’exigence ou de la 
+différencier selon l’affectation. 
+Réponse 
+Une main courante disposée à une distance normale du jour de l’escalier, se prolongeant sans 
+interruption sur le palier le long de la volée suivante correspond à l’exigence. L’important est que la 
+main courante, dans le sens de la marche, en général avec deux angles droits sur le palier, se 
+poursuive vers la prochaine volée. L’interruption de la main courante sur le palier n’est pas admise.  
+Prolonger une main courante de 0,30m n’est nécessaire qu’à la fin ou au début de celle-ci. Il n’est 
+pas nécessaire (et ne fait pas de sens) que la main courante se prolonge sur le palier; elle peut être 
+recourbée latéralement. Aucune porte ou élément de construction ne peut dans ce cas empiéter sur 
+son extrémité. Il en va de même pour les mains courantes disposées le long des parois latérales. 
+Cette interprétation vaut pour les constructions de la catégorie I. 
+A07 
+3.6.4.2 
+Question: 
+Est-ce qu’un profil plat, s’inscrivant dans le cercle exigé de 40 mm de diamètre,  est admissible en 
+guise de main courante? 
+Réponse: 
+Non. La main courante doit être facile à saisir. Des profils plats à l’ergonomie peu favorable ne sont 
+pas adaptés. 
+La main courante doit être de forme arrondie comme le recommande la norme ISO 21542:2011. 
+Son profil doit être compris entre un cercle de diamètre 45 mm, à l’extérieur, et un cercle concentri-
+que de diamètre 35 mm à l’intérieur. 
+A08 
+3.7 
+Espace libre devant des ascenseurs  
+Plusieurs discussions concernant l’espace libre devant les ascenseurs ont eu lieu ces derniers 
+temps. 
+Question 1: 
+De façon générale, un espace de 1.40 m x 1.40 m est-il nécessaire devant un ascenseur?  
+Réponse à la question 1: 
+Cette exigence vaut pour les constructions de la catégorie I, constructions ouvertes au public, et de 
+la catégorie III, constructions comprenant des places de travail (voir chiffre 3.7.2). 
+Pour les constructions de la catégorie II, la largeur minimum du couloir de 1,20 m est requise et 
+lorsque la marche d’arrivée d’un escalier se situe en face de l’ascenseur, au minimum 1,40 m. 
+
+[PDF page 5 of 9]
+Norme SIA 500 – Interprétations  
+Octobre 2013 
+ 
+Copyright © 2013 by SIA Zurich 
+5 
+Interpré-
+tation No. 
+Chapitre, 
+Chiffre 
+Question/Réponse 
+A08 
+(suite) 
+ 
+Question 2: 
+L’espace de 1.40 x 1.40 m est-il mesuré à partir de l’extérieur de la porte d’ascenseur (embrasure 
+incluse) ou à partir du nu extérieur de maçonnerie? 
+Réponse à la question 2: 
+La notion de porte d’ascenseur prête à confusion. On distingue entre la porte de la cabine faisant 
+partie de celle-ci, et la porte palière appartenant à l’étage desservi. 
+Devant l’ascenseur doit se trouver un espace libre de 1.40 x 1.40 m. 
+Lorsque le panneau de la porte palière a une largeur supérieure à 1.40 m, on mesure à partir de 
+celui-ci; dans le cas contraire, le nu extérieur de la maçonnerie est déterminant. 
+ 
+ 
+Question 3: 
+La distance latérale de min. 0.60 m (selon chiffres 3.7.2 et 9.5.1) entre porte palière et marche 
+d’arrivée, doit-elle aussi être respectée lorsque ces dernières sont alignées?  
+Réponse à la question 3: 
+Oui. Les portes palières et les arrivées des escaliers doivent être disposées de façon adéquate. 
+A09 
+6.1 
+Question: 
+Dans une zone de service automatique, combien d’appareils doivent êtres conformes à la SIA 500? 
+Quelles sont les exigences lorsqu’il n’y a qu’un appareil? 
+Réponse: 
+Par analogie avec d’autres équipements tels que cabines d’essayage, guichets, caisses, téléphones 
+publics (chiffres 7.3 à 7.6) l’exigence suivante s’applique: 
+Par emplacement, indépendamment du nombre total, au moins un appareil (offrant les mêmes 
+fonctions) doit répondre aux exigences de l’absence d’obstacles en particulier le chiffre 6.1 éléments 
+de commande, interphones. 
+ 
+A10 
+7.2.5 
+A.8.5 
+Exigences concernant les vestiaires 
+Question:  
+Les vestiaires peuvent-ils êtres combinés avec des douches et/ou des WC? 
+Réponse:  
+En principe, non. Pour de petits objets ou lors de transformations, l’autorité compétente peut toute-
+fois admettre des dérogations au sens du chiffre 0.2.2. 
+A11 
+7.7.2, 
+A.4.3, 
+A.5.2 
+und 
+A.8.2. 
+Places réservées aux fauteuils roulants dans les salles 
+Exigences concernant l’organisation et l’exploitation 
+Question 1: 
+Peut-on, dans une salle (annexe A.5.2) mettre à disposition du public les places adaptées aux fau-
+teuils roulants selon chiffre 7.7.2, lorsqu’elles ne sont pas utilisées ? Si oui, à quelles conditions ? 
+Réponse:  
+Dans les salles (chiffre A.5.2 premier alinéa), à partir du moment où toutes les autres places sont 
+attribuées, les places adaptées aux fauteuils roulants selon chiffre 7.7.2/7.7.3 peuvent aussi êtres 
+mises en vente. 
+Explicatif: 
+Les places adaptées aux fauteuils roulants requises n’offrent qu’un choix restreint aux personnes 
+astreintes au fauteuil roulant. Afin de compenser ce désavantage, il est indispensable que le nom-
+bre limité de ces places soit, réservé à leur intention, sans restrictions. 
+A partir du moment où, toutes catégories confondues, toutes les autres places ont été attribuées ce 
+désavantage disparaît puisque dès ce moment ce sont les seules places encore disponibles. Il est 
+par conséquent correct de les mettre à disposition de toutes les personnes intéressées. Il ne serait 
+utile à personne de laisser vide les places adaptées aux fauteuils roulants dans une salle par ail-
+leurs complètement occupée. 
+ 
+
+[PDF page 6 of 9]
+Norme SIA 500 – Interprétations  
+Octobre 2013 
+ 
+Copyright © 2013 by SIA Zurich 
+6 
+Interpré-
+tation No. 
+Chapitre, 
+Chiffre 
+Question/Réponse 
+A11 
+(suite) 
+ 
+Question 2: 
+Peut-on placer des sièges sur les places adaptées aux fauteuils-roulants ? A quelles conditions ? 
+Réponse:  
+Des sièges peuvent êtres placés sur une place adaptée au fauteuil roulant à la condition que le 
+principe 1 soit respecté et qu’ils puissent êtres démontés en tout temps jusque peu avant la repré-
+sentation afin de faire place à une personne en fauteuil roulant. 
+Explicatif: 
+Il est sans importance pour les personnes astreintes au fauteuil roulant si peu avant leur arrivée se 
+trouvait encore un siège sur leur place réservée. Ceci n’est admissible qu’à la condition qu’elles ne 
+soient pas discriminées au sens du chiffre 2.3 par ces circonstances. Ceci n’est le cas que si toutes 
+les conditions constructives et organisationnelles permettant le démontage immédiat des sièges 
+sont réunies, en particulier: 
+– démontage rapide des sièges et local disponible libre destiné à les recevoir 
+– les exigences concernant les places adaptées aux fauteuils roulants doivent êtres respectées en 
+tous points (géométrie de la place et de l’accès, pas de pièces d’ancrage dépassant le niveau du 
+sol) 
+– présence de personnel formé permettant le démontage en quelques minutes même en cas 
+d’affluence. 
+Les places adaptées aux fauteuils roulants doivent rester libres si toutes les conditions ne sont pas 
+remplies de façon permanente. 
+Le respect des conditions ci-dessus permet à l’exploitant de s’adapter à la demande de places 
+adaptées aux fauteuils roulants : par exemple si neuf fois sur dix la place adaptée est occupée par 
+une personne en fauteuil roulant, il la maintiendra libre en permanence pour ne monter un siège 
+que si elle reste inoccupée. A l’inverse il a la possibilité de laisser des sièges en permanence et de 
+ne les démonter que lorsque la place est requise par une personne en fauteuil roulant. 
+ 
+ 
+Question 3: 
+Qu’en est-il des places supplémentaires disponibles sur demande ? 
+Réponse:  
+Les places supplémentaires adaptées au fauteuils roulants (PSFR) disponibles sur demande reste-
+ront réservées aux personnes en fauteuil roulant pendant une période appropriée. 
+Explicatif: 
+Les PSFR disponibles sur réservation préalable permettent à des groupes en fauteuils roulants 
+d’assister à des représentations. Les PSFR n’offrant qu’un choix limité aux personnes en fauteuil 
+roulant, elles resteront réservées à leur intention pendant une période appropriée. Sans cette pos-
+sibilité les personnes astreintes au fauteuil roulant risquent, à l’inverse des autres spectateurs, de 
+perdre la possibilité d’utiliser ces places en cas d’attribution à des tiers, alors que d’autres sièges 
+sont libres, ce même pendant la représentation. Ceci équivaudrait à une discrimination au sens du 
+chiffre 2.3. 
+On admettra, en revanche, que l’on peut exiger d’une personne astreinte au fauteuil roulant qu’elle 
+procède à une réservation de bonne heure. C’est la raison pour laquelle, à l’inverse des PFR cou-
+rantes, ces places ne devront pas rester réservées jusqu’au début de la représentation. Un délai 
+approprié serait par exemple la demi-période de vente ou jusqu’à une semaine avant la représenta-
+tion. 
+
+[PDF page 7 of 9]
+Norme SIA 500 – Interprétations  
+Octobre 2013 
+ 
+Copyright © 2013 by SIA Zurich 
+7 
+Interpré-
+tation No. 
+Chapitre, 
+Chiffre 
+Question/Réponse 
+A11 
+(suite) 
+ 
+Question 4: 
+Comment disposer les sièges destinés aux accompagnants de personnes en fauteuil roulant ? En 
+alternance avec les places adaptées au fauteuil roulant ? Autre disposition ? 
+Réponse:  
+Les places adaptées au fauteuil roulant se situeront selon le chiffre 7.7.2 à côté de sièges utilisables 
+par des accompagnants. Lors de PFR disposées en rangées ces sièges, amovibles si possible, se 
+situeront entre ces derniers afin de combiner de différentes manières les spectateurs avec et sans 
+fauteuil roulant. Si ce n’est pas possible on préférera l’alternance de 2 PFR et 2 sièges courants à 
+l’alternance de 1 PFR et 1 siège courant. 
+Explicatif 
+On limitera le moins possible les personnes astreintes au fauteuil roulant dans le choix des person-
+nes les accompagnant. Intercaler de façon libre des sièges dans des rangées de places adaptées 
+aux fauteuils roulants est la meilleure solution. 
+Si pour des raisons techniques ou d’exploitation (vandalisme) les sièges pour accompagnants sont 
+fixes, on réduira le moins possible les possibilités d’utilisation. L’alternance de 2PFR et 2 sièges 
+donne le choix à une personne astreinte au fauteuil roulant de se trouver à côté d’une autre per-
+sonne en fauteuil roulant ou à côté d’une personne valide. 
+ 
+ 
+Question 5: 
+Y a t’il d’autres exigences pour les salles d’enseignement (A.4.3) et pour les espaces réservés aux 
+spectateurs des installations de sport (A.8.2) ? Si oui lesquelles ? 
+Réponse:  
+L’esprit des réponses aux questions 1 à 4 est à respecter pour les salles d’enseignement selon 
+chiffre A.4.3 et pour les espaces réservés aux spectateurs des installations de sport selon chiffre 
+A.8.2. 
+A12 
+9 
+Mains courantes dans les immeubles de logements 
+Question: 
+Quelles sont les exigences pour les mains courantes dans les immeubles de logements? 
+Réponse: 
+Selon le chiffre 2.2.1 de la norme SIA 358 les escaliers comportant plus de cinq marches doivent 
+être munis de mains courantes. 
+Afin d’améliorer l’absence d’obstacles de l’accès aux logements, selon le chiffre 9.1.5 de la norme 
+SIA 500, il est possible de s’inspirer des dispositions du chiffre 3.6.4 „mains courantes“. 
+Cette possibilté devient une évidence du fait de l’évolution démographique et du souhait que les 
+personnes âgées demeurent le plus longtemps possible dans leur logement. 
+A13 
+9 
+Exigences quant aux aménagements extérieurs 
+Question: 
+Les chapitres 9 et 10 de la norme ne contiennent pas d’exigences concernant les chemins exté-
+rieurs. 
+Réponse: 
+Dans le correctif SIA 500/C2:2013 la chiffre 9.1.1 a été complétée par la phrase suivante : 
+Les sols seront praticables à la marche ainsi qu’aux fauteuils roulants et aux déambulateurs et 
+devront posséder des propriétés antidérapantes au sens de l’annexe B. 
+La notion d’accès telle qu’elle est définie au chiffre 1.1, englobe „.... tous les endroits où la personne 
+doit pouvoir se rendre suivant la destination de la construction.“ Cela comprend aussi les fonctions 
+se déroulant à l’extérieur telles que: chemins, places, emplacement à grilller, piscines, installations 
+sportives, etc. 
+Les exigences énumérées au chapitre 9 pour l’accès aux logements, s’appliquent par conséquent 
+aussi aux espaces extérieurs utilisés en commun.  
+
+[PDF page 8 of 9]
+Norme SIA 500 – Interprétations  
+Octobre 2013 
+ 
+Copyright © 2013 by SIA Zurich 
+8 
+Interpré-
+tation No. 
+Chapitre, 
+Chiffre 
+Question/Réponse 
+A14 
+9.5 
+Portes d’ascenseur placées sur deux côtés adjacents 
+Question: 
+Un grand ensemble de plus de 100 logements et 8 noyaux de circulation verticale comporte à trois 
+endroits des ascenseurs dont les portes des cabines sont placées sur deux côtés adjacents, les 
+dimensions de la cabine étant 118x140cm, et le vide de passage des portes, 90cm. La norme ne 
+prévoit un tel cas de figure que dans la catégorie I, „constructions ouvertes au public“, et prescrit 
+une dimension de cabine de 140x140cm. La catégorie III traitant  des logements, ne renvoyant pas 
+aux dispositions de la catégorie I, que faut-il exiger? 
+Réponse: 
+En raison du changement de direction de 45°, et par analogie au chiffre 3.7.4 de la norme, ascen-
+seurs dans les constructions de la catégorie I, lorsque les portes de cabine sont placées sur deux 
+côtés adjacents de la cabine celle-ci doit avoir au minimum les dimensions 1,40 m x 1,40 m. 
+La distance entre les deux portes doit être la plus grande possible. 
+A15 
+9.6.1 
+Emplacement des sonneries et boites aux lettres d’immeubles de logements 
+Question: 
+Les sonneries et boites aux lettres d’immeubles de logements se trouveront-elles toutes à une 
+hauteur comprise entre 0.80 et 1.10 au-dessus du sol? 
+Réponse: 
+Disposer l’arrête supérieure de la rangée inférieure de boites aux lettres et la rangée inférieure des 
+sonneries à une hauteur inférieure à 1,10m est conforme à l’esprit de l’adaptabilité selon le chiffre 
+1.2. Le cas échéant, l’attribution des boites aux lettres et des sonneries peut être modifiée. 
+A16  
+10.1.3 
+Accès aux terrasses, balcons 
+Question 1:  
+Le chiffre 10.1.3 faisant partie du chapitre 10, „logements, locaux annexes“, les accès aux terrasses 
+et aux balcons sont-ils considérés comme faisant partie de l’intérieur du logement? 
+Réponse:  
+Oui. Le chiffre 10.1.3 concerne les espaces extérieurs, réservés à l’usage individuel, attenants au 
+logement tels que terrasses et balcons 
+Il en va autrement des accès aux espaces extérieurs collectifs à disposition des habitants d’un 
+immeuble ou d’un ensemble: conformément à leur caractère semi-public ils sont traités dans le 
+chapitre 9 „accès aux logements“. Les seuils doivent êtres conformes aux exigences du chiffre 
+9.2.2 
+ 
+ 
+Question 2:  
+Est-ce que le chiffre 10.1.3 concerne aussi l’accès aux terrasses en attique? 
+Réponse:  
+ 
+Oui. Le chiffre 10.1.3 ne fait pas de restrictions en fonction des niveaux ou d’autres critères. Il inclu 
+l’accès aux terrasses en attique. 
+ 
+ 
+Question 3  
+L’exigence du chiffre 10.1.3 est-elle aussi remplie lorsque le sol à l’extérieur est plus haut que le sol 
+à l’intérieur? 
+Réponse: 
+Non. Le seul cas de figure admissible est que le sol à l’extérieur soit plus bas dans la mesure ou on 
+peut adapter sa hauteur. Adaptable signifie selon la définition donnée au chiffre 1.2 qu’une adapta-
+tion future à des besoins individuels est possible sans engendrer de travaux de transformation 
+importants. Pour des raisons de construction, l’abaissement du sol extérieur ou la surélévation du 
+sol intérieur ne correspondent pas à cette exigence. 
+
+[PDF page 9 of 9]
+Norme SIA 500 – Interprétations  
+Octobre 2013 
+ 
+Copyright © 2013 by SIA Zurich 
+9 
+Interpré-
+tation No. 
+Chapitre, 
+Chiffre 
+Question/Réponse 
+A16 
+(suite) 
+ 
+Question 4: 
+Est-ce qu’en dérogation, au sens du chiffre 0.2.1, une rampe franchissant une différence de hau-
+teur de plus de 25mm de l’intérieur à l’extérieur est admise? 
+Réponse:  
+ 
+Non. À l’intérieur d’un logement les rampes ne sont pas admises.  
+Le principe est formulé au chiffre 9.1.2. Le chiffre 10.1.1 à été adapté en conséquence. Voir SIA 
+500/C1 Correctif à la norme SIA 500:2009. 
+ 
+ 
+Question 5:  
+La différence de niveau maximale de 25 mm exigée entre le sol intérieur et une terrasse peut-elle 
+être qualifiée de disproportionnée au sens du chiffre 0.2.2? 
+Réponse: 
+La norme ne règle pas comment appliquer le principe de proportionalité. Le chiffre 0.2.2 prescrit 
+que les instances compétentes appliquent ce dernier en fonction des circonstances données. 
+A17 
+10.4 
+Chambres 
+Question: 
+La plus grande chambre à coucher d’un logement mesure 3,14 x 4,12 m (12,94 m2). En y ajoutant 
+dans un angle l’extrémité du couloir (1,20 x 1,76 m = 2,11 m2), on obtient la surface exigée de 
+14,0m2. 
+Ce calcul est-il correct, ou doit-on ne tenir compte que de la surface du rectangle de base sans 
+l’appendice pris sur le couloir? 
+Réponse: 
+La surface minimale de 14,0 m2 s’inscrira dans un rectangle d’une largeur minmale de 3,0m. Déro-
+ger à cette disposition exige une justification au sens du chiffre 0.2 de la norme SIA 500. 
+ 
