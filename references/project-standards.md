@@ -9577,3 +9577,24 @@ Readings, each the recorder's and unratified:
 CONDITION: any session meeting a sentence that defines item, category, lens, approach, parameter, specification or code differently from the first four entries of this date.
 ACTION: (1) The first four entries of this date win. Do not weigh them against the older record. (2) Where a file is found stating the older sense, record it for the glossary; do not edit a frozen record. (3) The marked [OPEN] and [ASSUMPTION] items stay open. (4) The glossary names each superseded sense.
 DATE: 2026-12-07 — owner statement, in session.
+
+
+## Owner statement 2026-12-07 (sixth) — parameter is quantitative; provision is qualitative or spatial; an item page says how to execute the item
+
+Given in session `session_2026-12-07-glossary-conflicting-terms-sweep`, after the fifth entry of this date, recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim, in two messages sent together:
+
+> "each item just needs to discuss how to execute the item whether it be a quantitative method or a spatial strategy or whatever the hell"
+
+> "you can reserve the term parameter for quantitative so long as we ensure that the term provision is being used for qualitative/spatial?"
+
+Readings, each the recorder's and unratified:
+1. **An item page says how to execute the item**: by a quantitative method, a spatial strategy or any other. This is the owner's own statement of what an item page is for.
+2. **A parameter is quantitative.** This returns "parameter" to a measured quantity with a kind, as OD-24 read (the recorder's gloss in OD-56's answer), and **withdraws reading 6 of the first entry of this date** ("parameters are not limited to quantities"), which this entry supersedes.
+3. **A provision is the qualitative or spatial counterpart.** "Provision" now covers how to place, locate or install something, as well as whether it is present, which is all OD-56 gave it. [ASSUMPTION: the owner's "so long as we ensure" is read as a condition the owner sets, not an answer to a question put; the term "provision" is the one the project already uses for it (OD-56, `term_relations.kind = 'element has provision'`).]
+4. **The first [OPEN] of the first entry of this date is closed**: a presence-only provision stays a provision. The second [OPEN] of that entry stands, with "a parameter with no quantity" no longer in question.
+5. **OD-56's mechanism carries over and is widened, not replaced.** An item's page points at its parameters' determinations and at its provision terms, with the source statements that say so (`observed_terms.observation_id` or `source_value_extractions.extraction_id`), and holds no value column. `term_relations` already allows `element has parameter` and `element has provision`.
+[OPEN: where the content of a provision lives. An extraction needs a `parameter_id` (NOT NULL), so a source's statement of how to place a hearing loop cannot be an extraction without one, and today it can be held only as an observed phrase with its quotation. Whether a provision gets its own statement row, or the observation row stays the home, is not decided.]
+[OPEN: whether the item-code number is permanent and who assigns a category's letter (the second entry of this date): unchanged.]
+CONDITION: any session defining, minting, declining, extracting for or rendering a parameter, a provision or an item page.
+ACTION: (1) A parameter is a measured quantity; a practice, a placement or a spatial strategy is a provision, never a parameter and never declined for lacking a quantity. (2) Do not file a provision's guidance under a parameter to fit it into an extraction. (3) The glossary retires "practice" as a category noun in favour of "provision" and "qualitative claim". (4) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-07 — owner statements, in session.
