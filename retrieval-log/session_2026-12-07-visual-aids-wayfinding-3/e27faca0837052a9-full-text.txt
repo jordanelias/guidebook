@@ -1,0 +1,5317 @@
+[PDF page 1 of 108]
+ 
+ 
+ 
+ 
+ 
+HÅNDBOG 
+FÆRDSELSAREALER FOR ALLE –  
+UNIVERSELT DESIGN OG TILGÆNGELIGHED 
+ANLÆG OG PLANLÆGNING 
+DECEMBER 2017 
+ 
+ 
+
+[PDF page 2 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+2 
+December 2017 
+INDHOLDSFORTEGNELSE 
+ 
+ 
+0 
+FORORD 
+3 
+1 
+INDLEDNING OG LÆSEVEJLEDNING 
+5 
+1.1 
+Indledning 
+5 
+1.2 
+Håndbogens status og gyldighedsområde 
+6 
+1.3 
+Funktionsanbefalinger kontra målanbefalinger 
+7 
+1.4 
+Læsevejledning 
+8 
+1.5 
+Ændringer i forhold til udgaven fra 2013 
+9 
+2 
+UNIVERSELT DESIGN OG BRUGERBEHOV 
+10 
+2.1 
+Indledning 
+10 
+2.2 
+Universelt design og tilgængelighed 
+10 
+2.3 
+behov 
+12 
+3 
+ANVISNINGER OM UDFORMNING 
+20 
+3.1 
+Gangbaner og fortove 
+20 
+3.2 
+Ledelinjer, opmærksomheds- og retningsfelter 
+28 
+3.3 
+Kryds 
+35 
+3.4 
+Busstoppesteder 
+46 
+3.5 
+Ramper og trapper 
+50 
+3.6 
+Parkering 
+52 
+3.7 
+andre emner 
+55 
+3.8 
+Vejarbejde 
+59 
+4 
+TILGÆNGELIGHEDSREVISION 
+60 
+4.1 
+Introduktion 
+60 
+4.2 
+Principper og rollefordeling 
+63 
+4.3 
+De 5 Revisionstrin 
+66 
+4.4 
+Sådan foregår en tilgængelighedsrevision 
+72 
+4.5 
+Revisionsrapport 
+74 
+5 
+AFTALER 
+77 
+5.1 
+Aftale om tilgængelighedsrevision 
+77 
+5.2 
+Revisionsskema 
+78 
+6 
+ORDFORKLARING 
+79 
+7 
+LITTERATURHENVISNING 
+81 
+7.1 
+Vejregelhåndbøger 
+81 
+7.2 
+Øvrige publikationer og vejledninger 
+81 
+8 
+TJEKLISTER 
+82 
+8.1 
+Planer og idéoplæg 
+83 
+8.2 
+Skitseprojekter 
+84 
+8.3 
+Detailprojekter 
+87 
+8.4 
+Ibrugtagning 
+91 
+8.5 
+Overvågning 
+93 
+8.6 
+Veje og stier i Byområder 
+94 
+8.7 
+Fodgængerområder 
+97 
+8.8 
+Signalanlæg 
+99 
+8.9 
+Trafikterminaler 
+101 
+9 
+SKABELON FOR TILGÆNGELIGHEDSREVISION 
+103 
+Generelle problemer og bemærkninger 
+104 
+Specifikke problemer og bemærkninger 
+104 
+REVISIONSPÅTEGNING 
+106 
+
+[PDF page 3 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+3 
+ 
+ FORORD 
+0
+Denne håndbog handler om universelt design af gader, byrum og andre trafikarealer. Hvis vejmyn-
+dighederne og deres rådgivere arbejder bevidst med universelt design/tilgængelighed fra vejpro-
+jekternes start, kan det sikres, at alle mennesker får samme muligheder, når de færdes i byrumme-
+ne.  
+ 
+Den første udgave af vejreglen Færdselsarealer for alle – Håndbog i tilgængelighed udkom i 2003 
+og blev udarbejdet af Vejregelarbejdsgruppe 10, Tilgængelighed for alle, nedsat i 2000 på opfor-
+dring af Trafikministeriet. I 2013 udkom en ny udgave med omfattende ændringer bl.a. baseret på 
+den viden og erfaring, der var opnået inden for vejområdet siden 2003 med udviklingen inden for 
+tilgrænsende danske regler (herunder Bygningsreglementet 2010 og DSB's ledelinjekoncept for 
+perroner) og internationale standarder på området.  
+ 
+Nærværende udgave fra 2017 – nu betegnet Færdselsarealer for alle – Universelt design og tilgæn-
+gelighed - er baseret på erfaringerne med udgaven fra 2013. Anbefalingerne i håndbogen er princi-
+pielt er uændrede (med justeringer hvor det er nødvendigt), men tekst, figurer og billeder er opda-
+teret med henblik på at opnå en bedre formidling af anbefalingerne. Der er desuden lagt vægt på 
+en udvidet forklaring af sammenhængen mellem de enkelte brugergruppers behov og de konkrete 
+anbefalinger, der udspringer heraf. 
+ 
+Afsnittet om tilgængelighedsrevision er opdateret jf. anbefalingerne i rapporten: Evaluering af til-
+gængelighedsrevision, 2013. 
+ 
+Der er udarbejdet en separat eksempelsamling, bl.a. fordi der nu er et langs større antal gode ek-
+sempler i Danmark. 
+ 
+Med opdateringen af håndbogen er der skabt ensartede og koordinerede standarder, som - på 
+tværs af grænseflader og sektorer - sikrer bedst mulig tilgængelighed for alle brugergrupper. Sam-
+tidig tager vejledningerne højde for udførelsesmetoder og driftspraksis, så løsningerne så vidt mu-
+ligt kan implementeres i den løbende vedligeholdelse af gader, veje og pladser.  
+ 
+Håndbogen kan anvendes som opslagsbog for kommuner, konsulenter og projekterende.  
+Håndbogen bruges desuden som undervisningsmateriale til uddannelsen af tilgængelighedsreviso-
+rer.  
+ 
+ 
+ 
+
+[PDF page 4 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+4 
+December 2017 
+Vejregelgruppen Tilgængelighed havde i 2017 denne sammensætning: 
+ 
+• 
+Seniorkonsulent Jens Pedersen, Vejdirektoratet (formand)*) 
+• 
+Ingeniør Christina Merwald Feldthaus, Via Trafik (fagsekretær) 
+• 
+Cand. scient. soc. Anna Laurentzius, Vejdirektoratet (projektleder)*) 
+• 
+Civilingeniør Birgit Gerd Knudsholt, Rødovre Kommune  
+• 
+Civilingeniør Jesper Hoelgaard, Viborg Kommune 
+• 
+Arkitekt MAA Claus Bjarne Christensen, Danske Handicaporganisationer/Handiplan Plus*) 
+• 
+Cand. jur. Jørgen Bak, Danske Handicaporganisationer  
+• 
+Seniorkonsulent, cand. Mag. Mirjana Saabye, Ældre Sagen  
+• 
+Civilingeniør Søren Ginnerup, Statens Byggeforskningsinstitut (SBI) *) 
+• 
+Tekniker Malene Muchardt-Pind, Københavns Kommune*) 
+• 
+Teamleder Henrik Hjorth, Skive Kommune 
+• 
+Afdelingsleder Rasmus Peter Sønderfelt, Rødovre Kommune 
+• 
+Civilingeniør Rikke Hougaard Sørensen, Hougaard Trafik 
+ 
+*) Vejregelgruppemedlemmer markeret med stjerne har deltaget i en ad-hoc-arbejdsgruppe. 
+ 
+Denne udgave af håndbogen er udarbejdet med Rambøll Danmark A/S som rådgiver og Handiplan 
+Plus Aps som underrådgiver. 
+ 
+• 
+Projektleder: Jacob Deichmann, Rambøll Danmark A/S 
+• 
+Projektmedarbejdere: Claus Bjarne Christensen, Handiplan Plus Aps 
+• 
+Daniel Lund Sørensen, Rambøll Danmark A/S 
+ 
+• 
+Civilingeniør Søren Ginnerup, Statens Byggeforskningsinstitut har bidraget med illustrationer. 
+ 
+Alle fotos er taget af Rambøll og Handiplan Plus, med mindre andet er angivet. 
+ 
+ 
+ 
+
+[PDF page 5 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+5 
+ INDLEDNING OG LÆSEVEJLEDNING 
+1
+1.1 
+INDLEDNING 
+Universelt design gavner alle mennesker, uanset om de har en funktionsnedsættelse eller ikke. En 
+funktionsnedsættelse bliver først til et handicap, når man møder barrierer i det omgivende miljø. 
+Når barriererne fjernes ved brug af universelt design, kan handicappet formindskes eller elimine-
+res.  
+ 
+Derfor bør veje, gader, fortove og pladser designes universelt/tilgængeligt.  
+Håndbogen beskriver, hvordan vejprojekter kan projekteres og kvalitetssikres med henblik på at nå 
+dette mål. Det overordnede mål er at hindre, at der skabes unødige barrierer for mennesker med 
+funktionsnedsættelser på deres rejse fra A til B, uanset om det er mellem hjemmet og f.eks. ar-
+bejdspladser, studiepladser, institutioner, indkøb eller andre mål.  
+ 
+     
+Figur 1.1 Et samfunds tilgængelighed er en grundlæggende forudsætning for at skabe lige mulighe-
+der for alle.  
+ 
+Formålet med håndbogen er  
+• 
+at udbrede kendskabet til universelt design og tilgængelighed generelt  
+• 
+at udbrede kendskabet til tilgængelighedsrevision og gøre det muligt for alle i vejsektoren at 
+anvende revisionsmetoden.  
+ 
+Håndbogen er Vejdirektoratets bidrag til at opfylde FNs handicapkonventions krav om at: 
+Deltagerstaterne skal ligeledes træffe passende foranstaltninger til … at udvikle, udbrede kend-
+skabet til og overvåge gennemførelsen af minimumsstandarder og vejledninger for tilgængelig-
+heden af faciliteter og tilbud, der er åbne for eller gives til offentligheden. 
+Figur 1.2 FNs handicapkonvention, artikel 9, stk 2a (2006, ratificeret af Folketinget 2009) 
+
+[PDF page 6 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+6 
+December 2017 
+1.2 
+HÅNDBOGENS STATUS OG GYLDIGHEDSOMRÅDE 
+Håndbogen har status som en vejregel, der  
+• 
+anbefaler, hvordan veje og byrum kan udformes, så de er tilgængelige for flest mulige brugere 
+• 
+anviser, hvordan granskning af projekter i forhold til tilgængelighed gennemføres (tilgængelig-
+hedsrevision). 
+ 
+Håndbogens anbefalinger dækker vej-, sti-, gang- og pladsarealer, der er udlagt som vejareal – of-
+fentlige eller private.  
+ 
+Håndbogens anvisninger har generelt status som vejledninger. Enkelte anbefalinger i håndbogen 
+har karakter af krav, da de knytter sig til bestemmelser i Afmærkningsbekendtgørelserne. Det dre-
+jer sig om krav til parkeringspladser og til lydsignaler. 
+ 
+Håndbogen har grænseflader til en række andre vejledninger og lignende publikationer, der be-
+handler universelt design og tilgængelighed i andre dele af det byggede miljø. 
+ 
+De primære grænseflader er: 
+ 
+Anlægstype  
+Publikation 
+Status 
+Adgangsveje til bygninger, som er 
+beliggende på bygningens matrikel 
+Gældende Bygningsreglement 
+SBI-anvisning 230, 2012 
+SBIs tjeklister, opdateres løbende 
+Krav 
+Vejledning 
+Vejledning 
+Rekreative arealer 
+DS105:2012 Rekreative arealer for alle 
+Vejledning 
+Stationer 
+TSI-PRM (Tekniske specifikationer for Inter-
+operabilitet, Personer med Reduceret Mobi-
+litet), 2014 
+DSBs tilgængelighedsstandard, 2012 
+Krav 
+ 
+ 
+Krav 
+Figur 1.3 Oversigt over de primære grænseflader til Færdselsarealer for Alle 
+ 
+Det er i størst muligt omfang søgt at ensrette anvisningerne i håndbogen med de øvrige anvisnin-
+ger. Men de forskellige vejledninger opdateres løbende. I tvivlstilfælde bør det altid undersøges, 
+præcis hvilken vejledning der gælder, om der foreligger en opdateret udgave, og om der er tale om 
+krav eller vejledninger. Vejdirektoratet kan ikke garantere at hyperlinks i håndbogen er opdateret. 
+ 
+Inden for området foreligger to ISO-standarder, der også refereres til her i håndbogen: 
+• 
+ISO/DS-21542 Bygningskonstruktion - Tilgængelighed til og anvendelighed af det byggede miljø 
+• 
+ISO/DS-23599 Hjælpemidler til blinde og svagsynede personer – Taktile indikatorer på fodgæn-
+gerarealer 
+ 
+Den tidligere DS 3028 er ikke gældende vejledning længere. 
+ 
+For en uddybning af personer der er blinde og svagsynedes behov henvises til publikationen Til-
+gængelighed for blinde og svagsynede (TIBS), 2015. 
+ 
+ 
+
+[PDF page 7 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+7 
+1.3 
+FUNKTIONSANBEFALINGER KONTRA MÅLANBEFALINGER 
+Anbefalingerne i håndbogen har primært karakter af anbefalede mål, dvs at der angives specifikke 
+mål i f.eks. cm eller ‰. Imidlertid kan anvisningerne i håndbogen også anvendes som funktionsan-
+befalinger, dvs at der kan anvendes andre løsninger end beskrevet i håndbogen, f.eks. med henblik 
+på innovation eller imødekommelse af særlige krav. Hvis der anvendes en anden løsning, bør det 
+dokumenteres, at virkningen er lige så god som håndbogens anbefalede løsning, som dermed an-
+vendes som baseline, det vil sige den standard, som den nye løsning skal måles op i mod.  
+ 
+Dette bør ske ved – før etablering – at foretage en afprøvning i 1:1 af den nye løsning med et pas-
+sende antal testpersoner, der er repræsentative for brugergrupperne.  For at skabe et anvendeligt 
+grundlag for vurderingen, bør der mindst anvendes en gruppe på 10 og gerne 20-30 testpersoner, 
+og gruppen bør omfatte mennesker med forskellige funktionsnedsættelser. 
+ 
+Som eksempel på en test af denne type med metodebeskrivelse henvises til den metode der er 
+anvendt i rapporten Test af nye tilgængelighedsprincipper for fodgængerfelter, Evalueringsapport, 
+SBI 2013:2017. Anbefalingerne i denne rapport anvendes ikke som vejledning. 
+ 
+ 
+Figur 1.4 Svensk test af ledelinjer.(Vägverket). 
+ 
+Kommuner og myndigheder opfordres til at dele testresultater, afprøvninger og erfaringer, sådan 
+at andre kan få glæde af dem, uanset om der er tale om gode eller dårlige resultater.  
+ 
+Udenlandske løsninger og testresultater kan ikke ukritisk overføres til danske forhold. I en række 
+lande anvendes løsninger, der er tilpasset lokale forhold, herunder anderledes traditioner for brug 
+af hjælpemidler, et andet klima, adgang til andre materialer o.s.v.  Selvom der arbejdes på at udar-
+bejde internationale standarder inden for området, bør udenlandske løsninger derfor altid også 
+testes i Danmark inden de anvendes i større omfang. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+[PDF page 8 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+8 
+December 2017 
+1.4 
+LÆSEVEJLEDNING  
+Håndbogen består af 3 dele: 
+ 
+• 
+Færdselsarealer for alle – Håndbog i universelt design af veje og gader  
+• 
+Tilgængelighedsrevision og tjeklister 
+• 
+Eksempelsamling 
+ 
+Håndbogen har til formål at udbrede kendskabet til universelt design og tilgængelighed generelt og 
+inden for vejområdet. Håndbogen kan således benyttes som værktøj for de teknikere, der til dagligt 
+arbejder med projektering af veje, gader og byrum.  
+ 
+Håndbogen henvender sig til bygherrer, teknikere og arkitekter inden for vejsektoren, dvs. staten, 
+kommuner samt rådgivende virksomheder. Disse personer fastlægger udformningen af offentlige 
+færdselsarealer gennem beslutninger og valg i planlægnings- og projekteringsprocessen. Dermed 
+har de ansvar for at sikre den fornødne tilgængelighed, som giver alle mulighed for at deltage aktivt 
+i samfundet.  
+ 
+Vejledningerne for universelt designede veje og gader supplerer derved projekteringsreglerne som 
+blandt andet er beskrevet i "Trafikarealer i landområder" og "Trafikarealer, by", der indeholder 
+detaljerede anvisninger for udformning af veje og stier i henholdsvis åbent land og byområder. 
+Nogle anvisninger drejer sig om emner, der også er behandlet i "Færdselsregulering, projektering af 
+trafiksignaler" (p.t. høringsudgave), "Vejregler for kollektiv bustrafik og BRT", "Vejvisning for men-
+nesker med bevægehandicap" og "Bekendtgørelse om anvendelse af vejafmærkning". 
+ 
+Afsnit 2 Universelt design og brugerbehov indeholder en introduktion til begreberne universelt 
+design og tilgængelighed og en gennemgang af de primære brugerbehov. 
+ 
+Afsnit 3 Anvisninger om udformning indeholder de egentlige vejledninger, dvs. anbefalede dimen-
+sioner m.m. for udformning af en lang række elementer i gade- og byrum. 
+  
+I et særligt afsnit (afsnit 1.3) er det beskrevet hvordan og under hvilke forudsætninger man kan 
+afvige fra håndbogens vejledninger, ved at bruge disse som funktionsanbefalinger. 
+ 
+Tilgængelighedsrevision beskriver en metode til systematisk at sikre tilgængelighed for alle i vej- 
+og trafikprojekter, samt planer, forskrifter, retningslinjer for vejudformning m.m., der har indflydel-
+se på tilgængeligheden. Anvendelse af metoden bidrager til at forbedre forholdene for personer 
+med en funktionsnedsættelse. 
+ 
+Eksempelsamlingen omfatter en række eksempler, primært fra Danmark, som kan anvendes som 
+inspiration for bygherrer, rådgivere o.s.v. Det er ikke en målsætning kun at præsentere 100 % kor-
+rekte løsninger, også løsninger der afviger fra vejledningen præsenteres, hvis den i øvrigt vurderes 
+relevant. Det fremgår altid af den tilhørende tekst, hvilke dele af løsningen der overholder vejled-
+ningen og hvilke der afviger. 
+ 
+ 
+ 
+ 
+ 
+
+[PDF page 9 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+9 
+1.5 
+ÆNDRINGER I FORHOLD TIL UDGAVEN FRA 2013 
+Som nævnt i forordet er hovedformålet med revisionen at opdatere tekst- og illustrationsmateriale. 
+De tidligere afsnit 3 Definitioner og grundværdier og 4 Anvisninger om udformning er lagt sammen 
+til et samlet afsnit med vejledninger. 
+ 
+Det tidligere afsnit 5 med fiktive eksempler er erstattet med en separat eksempelsamling. 
+ 
+Imidlertid er det ved nogle forhold fundet nødvendigt at udbygge eller justere anbefalingerne fra 
+2013-udgaven. Det drejer sig om følgende forhold: 
+ 
+• 
+Anbefaling om fremgangsmåde ved anvendelse af andre løsninger end anbefalet (funktionsan-
+befalinger) er justeret, så der nu anbefales 1:1 test med mindst 10 og gerne 20-30 deltagere. 
+• 
+Anbefalede bredder af gangbaner er justeret. Det er specielt noteret at bredden af sammen-
+hængende jævn belægning mindst bør være 80 cm, hvilket har konsekvens for bl.a. udformning 
+af de såkaldte Københavnerfortove. 
+• 
+Dimensioner af ledelinjer er opdateret, og sinusformede ledelinjer vises som mulighed jf. ISO-
+standard. 
+• 
+Der er indarbejdet en anbefaling om placering af opmærksomhedsfelter ved bomanlæg. 
+• 
+Beskrivelsen af kantsten ved fodgængerfelt er justeret. Det præciseres, at der bør være mindst 
+6 cm opspring ved retningsfeltet, også i midterheller. 
+• 
+Der er indarbejdet et nyt afsnit om lydsignaler, som kort refererer opdaterede vejledninger i 
+Vejregelhåndbog for projektering af trafiksignaler (høringsudgave). 
+• 
+Anbefaling om udførelse af overkørsler er justeret. 
+• 
+Anbefaling om udførelse af sidevej med vigepligt er justeret, idet det anbefales at denne løs-
+ning undgås ved nyanlæg. 
+• 
+Der er udarbejdet nye løsninger for fodgængerfelter ved delt sti og på hævet flade. 
+• 
+Afsnittet om busstoppesteder er udbygget med løsninger med delt sti og med BRT- og letbane-
+stoppesteder. 
+• 
+Afsnittet om parkering er justeret, bl.a. med dimensioner for kantstensparkering.  
+• 
+Løsning med stibomme er ændret fra 3 til 2 bomme. 
+• 
+Der er mindre justeringer i afsnittet om tilgængelighedsrevision. 
+
+[PDF page 10 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+10 
+December 2017 
+  UNIVERSELT DESIGN OG BRUGERBEHOV 
+2
+2.1 
+INDLEDNING 
+• 
+Dette kapitel giver en generel introduktion til begreberne universelt design og tilgængelighed. 
+• 
+Brugerbehov præsenteres. Et separat afsnit introducerer personer der er blinde og svagsyne-
+des orientering, fordi der er et særligt stort behov for at forklare netop denne gruppes behov. 
+2.2 
+UNIVERSELT DESIGN OG TILGÆNGELIGHED 
+FN har i sin handicapkonvention – som Folketinget har ratificeret i 2009 - defineret Universelt De-
+sign sådan: 
+ 
+Universelt design betyder udformning af produkter, omgivelser, ordninger og tilbud, således at de 
+i videst muligt omfang kan anvendes af alle personer uden behov for tilpasning eller særlig ud-
+formning. "Universelt design" udelukker ikke hjælpemidler til særlige grupper af personer med 
+handicap, når der er behov for dette. 
+Figur 2.1 Begrebet "universelt design" som det er defineret i FNs handicapkonvention, artikel 2, 
+(2006, ratificeret af Folketinget 2009) 
+ 
+Historisk anvendes i dansk sammenhæng ordet tilgængelighed i omtrent samme betydning som 
+Universelt Design. Med denne håndbog fortsættes brugen af ordet tilgængelighed, bl.a. i sammen-
+sætningen tilgængelighedsrevisor. 
+ 
+Imidlertid er de 2 begreber ikke synonymer. Tilgængelighed betyder, at en bygning eller et færd-
+selsareal er udformet, så mennesker med funktionsnedsættelser kan få adgang og bruge bygnin-
+gen/arealet, mens Universelt Design herudover angiver, at løsningen er ligeværdig. 
+ 
+I artikel 4 i FNs handicapkonvention opfordres de enkelte deltagerstater til at:  
+ 
+Udarbejde standarder og retningslinjer vedr. tilgængelighed 
+ 
+Formidle viden om gode løsninger til projekterende og andre fagligt ansvarlige  
+ 
+Inddrage handicaporganisationerne i planlægningsfasen.  
+ 
+Denne vejregel er med til at sikre at offentlige færdselsarealer er universelt designet.   
+ 
+Formålet med universelt design er at sikre, at det byggede miljø i videst muligt omfang kan anven-
+des af alle. 
+ 
+Begrebet Universelt Design udfordrer den traditionelle opfattelse af befolkningen som bestående 
+af et flertal af ”normale” og et mindretal af ”handicappede”.  
+ 
+Universelt Design anerkender, at 
+• 
+Ingen mennesker har et handicap knyttet til deres krop. Man kan have en funktionsnedsættel-
+se, men handicappet opstår først i samspillet mellem en funktionsnedsættelse og omgivelser-
+nes barrierer. 
+• 
+Det at have en funktionsnedsættelse ikke er en stationær tilstand. Nogle mennesker fødes med 
+en funktionsnedsættelse og har den hele livet. Andre får en funktionsnedsættelse på grund af 
+
+[PDF page 11 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+11 
+f.eks. sygdom, ulykker eller alderdom. Man kan også have en funktionsnedsættelse i en kortere 
+periode, f.eks. hvis man brækker benet og ikke kan gå, før det er groet sammen. Mennesker 
+der kører en barnevogn, en indkøbsvogn eller en rullekuffert har en funktionsnedsættelse net-
+op på det tidspunkt, hvor de er i gang med den aktivitet. Barnet i barnevognen tæller med i an-
+tallet af mennesker, der har brug for hjælpemidler. 
+ 
+ 
+ 
+Figur 2.2 Figuren illustrerer, hvordan en funktionsnedsættelse samt omgivelsernes barrierer kan 
+resultere, i at personer får et handicap 
+ 
+Det anslås, at ca. 10 % af Danmarks befolkning har en vedvarende funktionsnedsættelse. Derud-
+over har ca. 40 % af befolkningen til hver en tid en funktionsnedsættelse, som i en vis udstrækning 
+giver dem fysiske begrænsninger. Samlet set vil næsten alle mennesker i Danmark på et eller andet 
+tidspunkt i deres liv have en funktionsnedsættelse i en sådan grad, at det vil have en indflydelse på 
+deres dagligdag.   
+ 
+ 
+ 
+
+[PDF page 12 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+12 
+December 2017 
+2.3 
+BEHOV 
+Dette afsnit præsenterer de brugerbehov, som er grundlaget for de efterfølgende konkrete anbefa-
+linger i afsnit 3.  
+ 
+Beskrivelsen af behovene er struktureret efter en opdeling i brugergrupper. I håndbogens sam-
+menhæng er der her fokuseret på at anvende en opdeling, der understreger tankerne i universelt 
+design om at tænke ud over de traditionelle ”handicapgrupper”.  
+2.3.1 
+Personer, der bruger hjælpemidler på hjul 
+Gruppen omfatter bl.a. 
+• 
+Kørestolsbrugere 
+• 
+Rollatorbrugere 
+• 
+Personer der skubber en barnevogn 
+• 
+Personer med rullekufferter 
+ 
+Behov: 
+• 
+Gangbane med jævn, men ikke glat, sammenhængende belægning i en bredde på mindst en 
+kørestolsbredde/80 cm + tilstrækkelig bredde til sandsynlige mødesituationer. 
+• 
+Ingen niveauspring, trapper, eller trin 
+• 
+Maksimalt tværfald 25 ‰ / 1:40 
+• 
+Maksimalt længdefald 40 ‰ /1:25, dog 50 ‰ / 1:20 ved kortere ramper og 100 ‰ / 1:10 ved 
+kantstensramper 
+• 
+Kort afstand til korrekt udformede parkeringspladser 
+• 
+Greb og kontakter placeres inden for rækkevidde 
+• 
+Rampe i bussen + kantsten ved busstoppested for lettere indstigning 
+ 
+        
+Figur 2.3 Centrale dimensioner for kørestolsbruger og minicrosser/elkørestol  
+ 
+ 
+
+[PDF page 13 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+13 
+ 
+ 
+Art 
+Længde (m) 
+Bredde (m) 
+Højde (m) 
+Sporvidde 
+(m) 
+Voksen fodgænger 
+0,40 
+0,65 
+1,60-2,00 
+ 
+Fodgænger med stok 
+0,70 
+1,10 
+1,60-2,00 
+ 
+Voksen cyklist 
+1,90-2,00 
+0,50-0,70 
+1,70-2,10 
+- 
+Cykel med anhænger 
+3,00 
+0,85 
+1,70-2,10 
+- 
+Cykel med lad 
+2,00 
+0,90 
+1,70-2,10 
+- 
+3-hjulet handicapcykel 
+3,00 
+1,25 
+1,70-2,10 
+1,25 
+Alm. barnevogn 
+1,20 
+0,75 
+1,25 
+0,50-0,65 
+Tvillingebarnevogn 
+1,20 
+0,95 
+1,25 
+0,70-0,80 
+Barnevogn med skubber 
+1,95 
+0,75 
+1,60-2,00 
+0,50-0,65 
+Kørestolsbruger 
+1,25 
+0,75 
+1,30 
+0,75 
+Kørestol (elektro) 
+1,35 
+0,80 
+1,30 
+0,80 
+Kørestol med hjælper 
+1,75 
+0,75 
+2,00 
+0,75 
+Fodgænger med rollator 
+1,00 
+0,65 
+1,6-2,0 
+0,6 
+El-scooter bruger m. 3 (4) hjul 
+1,5 
+0,8 
+1,3 
+0,8 
+Figur 2.4 Dimensioner for lette trafikanter. (Vejregelhåndbog Grundlag for udformning af trafikare-
+aler), 3-hjulet handicapcykel tilføjet. 
+ 
+I hht Bekendtgørelse om cyklers indretning og udstyr m.v. må en cykel med mere end 2 hjul være 
+op til 1,25 m bred. 
+ 
+
+[PDF page 14 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+14 
+December 2017 
+2.3.2 
+Personer med gang- arm- og hånd-handicap og nedsat ganghastighed 
+Gruppen omfatter personer, som kan gå - også på trapper - men som har brug for ekstra hjælp til 
+dette. 
+ 
+Behov: 
+• 
+Gangbane med jævn, sammenhængende belægning   
+• 
+Trapper udformes med acceptabel stigning 
+• 
+Håndlister ved trapper og ramper 
+• 
+Kort afstand til korrekt udformede parkeringspladser 
+• 
+Greb og kontakter placeres inden for rækkevidde 
+• 
+Kantsten ved busstoppested for lettere indstigning 
+2.3.3 
+Personer med nedsat hørelse 
+Gruppen omfatter døve, døvblevne og hørehæmmede 
+ 
+Behov: 
+• 
+Overskuelig og let forståelig indretning af vej- og byrum 
+• 
+Tydelig, velbelyst skiltning 
+• 
+Generelt god belysning, så kommunikation med tegnsprog er muligt 
+• 
+Information gives aldrig alene som lydinformation 
+2.3.4 
+Personer med nedsat orienterings- og reaktionsevne 
+Gruppen omfatter personer med en række forskellige funktionsnedsættelser som f.eks. kognitive 
+handicaps, udviklingshandicappede m.fl. Gruppen omfatter også f.eks. ordblinde, børn, der ikke har 
+lært at læse og ikke er sikre i trafikken, og turister, der ikke læser dansk. 
+ 
+Behov: 
+• 
+Overskuelig og let forståelig indretning af vej- og byrum 
+• 
+Ensartet og genkedelig udformning af trafikale løsninger 
+• 
+Sikre krydsningsmuligheder 
+• 
+Tydelig (visuel og taktil) adskillelse af fodgængere og kørende trafik 
+• 
+Letforståelig skiltning, bl.a med piktogrammer i stedet for tekst 
+• 
+Let adgang til kollektiv trafik 
+2.3.5 
+Allergikere 
+I byrums- og vejdesign er det primære behov for denne gruppe at undgå eller reducere brugen af 
+beplantning, der afgiver pollen. 
+2.3.6 
+Personer, der er blinde eller stærkt svagsynede 
+Gruppen omfatter personer der er født eller er blevet blinde eller stærkt svagsynede. 
+ 
+Behov: 
+• 
+Vej- og byrum designes, så de rummer nødvendig ikke-visuel information til at gruppen kan 
+orientere sig forsvarligt. Dette uddybes i det følgende. 
+• 
+Tydelig ikke-visuel adskillelse mellem fodgængere og kørende trafik  
+• 
+Lydsignaler ved signalkryds 
+ 
+Specielt for personer der har en synsrest: 
+• 
+Tydelig farvekontrast mellem forskellige trafikarealer 
+• 
+Tilstrækkelig belysning 
+• 
+Greb og kontakter udformes og placeres, så de kan bruges uden synssansen.  
+
+[PDF page 15 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+15 
+• 
+Let adgang til kollektiv trafik 
+Personer der er blinde og svagsynedes orientering 
+Formålet med dette afsnit er at give en lidt dybere indsigt i hvordan trafikanter med intet eller 
+nedsat syn orienterer sig. 
+ 
+Præmissen for personer der er blindes orientering i inde- og udemiljøer er, at de kan orientere sig 
+uden brug af synet. Svagsynede kan benytte sig af deres synsrest i kombination med ikke-visuelle 
+orienteringsstrategier. 
+ 
+I forhold til orientering på veje og i byrum er de primære sanser, der kan bruges som orientering 
+• 
+Følesansen: Taktile ændringer i belægning og omgivelser mærkes gennem stokken eller fød-
+derne.  Men også forskelle i vindpåvirkning kan bruges til orientering.  
+• 
+Høresansen: Lydsignaler og egentlig lydinformation. Lyd fra trafikanterne f.eks. motorstøj. 
+”Lydskygger”, hvor der eksempelvis registreres ophør i trafikstøj fordi man er ud for en barrie-
+re. 
+• 
+Den kinæstetiske sans (opfattelsen af kroppens bevægelser, position, vægt og kraft, i familie 
+med balancesansen) kan bruges til at registrere ændringer i belægningens hældning ved æn-
+dringer i terrænet eller på en rampe frem mod en kantsten. 
+• 
+Smags- og lugtesansen bruges, hvor f.eks. en bestemt butik eller plante kan kendes på sin lugt. 
+ 
+Personer der er blinde og svagsynede kan have meget forskellige evner for de andre sanser. F.eks. 
+kan diabetikere have nedsat følesans sammen med nedsat syn.  
+ 
+Det er hensigtsmæssigt at opdele beskrivelsen af orienteringsprincipper i detail- og områdeoriente-
+ring.  
+• 
+Detailorientering handler om det helt nære, at finde en ledelinje og følge den, at vide hvor man 
+er.  
+• 
+Områdeorientering handler om at kunne orientere sig i et større område, hvor man så benytter 
+detailorienteringsteknikkerne, efterhånden som man kommer frem. 
+Detailorientering (stokkebrugere)  
+En central teknik er pendulteknik, hvor brugeren bevæger stokken frem og tilbage over underlaget i 
+en pendulbevægelse foran sig. Stokkens spids eller kugle skal være et par centimeter længere ude 
+end skulderen i hver side. På den måde anvender brugeren stokken til at sikre at han/hun ikke går 
+ind i noget. Dernæst får brugeren oplysninger om underlaget og evt. lodrette elementer foran og til 
+siden. Disse oplysninger modtages i hænderne vha. følesansen. 
+ 
+Trailing er en metode til at færdes i en ønsket linje/retning og dermed bevare orienteringen. Denne 
+ledelinje kan være taktil, auditiv eller visuel, hvis brugeren har en synsrest. En taktil ledelinje som 
+f.eks. en væg, en kantsten eller en kunstig ledelinje, følges ved hjælp af pendulteknikken. 
+ 
+Nogle personer der er blinde orienterer sig ved en kombination af sanseindtryk fra føle-, høre-, 
+lugte- og den kinæstetiske sans. Men andre personer der er blinde – bl.a. personer som er blevet 
+blinde i sen alder – har ikke disse muligheder, f.eks. fordi de har nedsat hørelse eller følesans (f.eks. 
+på grund af diabetes). 
+ 
+Andre vigtige forhold er at kunne gå ligeud / holde en retning, f.eks. over et kryds. Fortove, der 
+forløber i en svag kurve er et problem. Det er lettere at færdes i helt rette linjer. 
+ 
+
+[PDF page 16 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+16 
+December 2017 
+Områdeorientering 
+Når en blind eller svagsynet person skal lære at følge en ny rute med hjælp fra en mobilityinstruk-
+tør, vil instruktøren først gå ruten selv og holde øje med hvilke elementer, der kan bruges under-
+vejs. Det kan være forskelligt fra person til person afhængig af vedkommendes kognitive og senso-
+riske muligheder. 
+ 
+Generelt er præmissen, at personer der er blinde eller stærkt svagsynede skal lære en rute af en 
+instruktør eller en anden ledsager, inden vedkommende kan gå den på egen hånd. Men der er også 
+enkelte blinde fodgængere, som bl.a. ved hjælp af GPS selv kan lære sig at følge en ny rute.  
+ 
+Instruktøren planlægger ruten som en kombination af strækninger og kendemærker. Herefter læ-
+rer den blinde fodgænger ruten lidt efter lidt, så man går et længere og længere stykke, indtil den 
+blinde fodgænger kan hele ruten. Selv en ganske kort rute skal ofte sammensættes af mange eta-
+per. For hver etape skal instruktøren og den blinde fodgænger vælge et fysisk element (en ledelin-
+je), som kan følges frem til næste kendemærke, man skal kunne erkende dette og så finde næste 
+ledelinje o.s.v. I nogle tilfælde, f.eks. ved krydsning af en vej, er der ingen fysiske ledelinjer. Her 
+orienterer man sig i stedet ved hjælp af lydsignaler – hvis disse findes - og ved at holde en given 
+retning fra det forrige kendemærke. 
+Ikke-visuelle orienteringselementer - generelt 
+Belægninger og andre fysiske elementer i gaderummet kan anvendes for at give personer der er 
+blinde og svagsynede muligheder og deres mobilityinstruktører/hjælpere mulighed for at tilrette-
+lægge en orienteringsstrategi. 
+ 
+I dansk sammenhæng arbejdes med 3 typer elementer, som primært, men ikke altid er taktile og 
+placeret i belægningsniveau: 
+• 
+Ledelinjer 
+• 
+Opmærksomhedsfelter 
+• 
+Retningsfelter 
+ 
+Ledelinjer og retningsfelter er opbygget af retningsgivende belægningselementer (ribber), mens 
+opmærksomhedsfelter består af punktformede elementer, der advarer brugeren om f.eks. en fare 
+eller en retningsændring. Elementerne, som felterne består af, er beregnet på at kunne mærkes 
+både under foden og med en mobilitystok.  
+ 
+Et retningsfelt er i princippet blot en ledelinje, hvor belægningen er gjort så bred, at den kan opda-
+ges, selv om man kommer gående skråt eller vinkelret på dens retning. Retningsfeltet får derved 
+funktion både som opmærksomhedsfelt og ledelinje, hvilket kan udnyttes f.eks. ved fodgænger-
+overgange.  
+ 
+ 
+
+[PDF page 17 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+17 
+Naturlige ledelinjer 
+ 
+ 
+ 
+Figur 2.5 Principskitser af funktionen af en naturlig (til venstre) og en særlig ledelinje (til højre).  På 
+et Københavnerfortov går mennesker der er blinde eller stærkt svagsynede dog midt for eller tæt 
+ved ledelinjen, selvom denne regnes som en naturlig ledelinje. 
+ 
+Ledelinjer kan være naturlige eller kan anlægges ved hjælp af særlige, anlagte ledelinjeelementer 
+(omtales i nogen sammenhænge som kunstige). Ved en naturlig ledelinje forstås et element, der 
+ikke er etableret af hensyn til personer der er blinde og svagsynedes orientering, men er ”naturligt” 
+forekommende i gaderummet. 
+ 
+Naturlige ledelinjer er oftest placeret i siden af gangbanen. I så fald er der ideelt naturlige ledelinjer 
+i begge sider af denne. Mennesket, der er blindt eller stærkt svagsynet, går ved siden af ledelinjen 
+og holder kontakt med denne ved hjælp af stokken. Dog går personen ovenpå ledelinjen i Køben-
+havnerfortovet (se nærmere i afsnit 3.1.5). 
+ 
+Ved planlægning af en ledelinjestrategi bør man først undersøge om der er mulighed for at arbejde 
+med naturlige ledelinjer. 
+ 
+ 
+ 
+ 
+
+[PDF page 18 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+18 
+December 2017 
+     
+ 
+    
+Figur 2.6 Eksempler på naturlige ledelinjer (Esbjerg – Gentofte – Roskildevej, Københavns Kommune 
+– Islands Brygge, Københavns Kommune) (foto nederst til højre ViaTrafik) 
+Særlige ledelinjer 
+Hvor der ikke forekommer naturlige ledelinjer, eller hvor de naturlige ledelinjer på stedet ikke kan 
+benyttes til orientering (f.eks. fordi de ikke fører hen til de væsentlige mål på stedet) etableres 
+særlige ledelinjer i form af taktile elementer. Dette kan f.eks. være nødvendigt på store åbne plad-
+ser, i gågader og i trafikterminaler. På perroner anbefales altid særlige ledelinjer. 
+ 
+Særlige ledelinjer placeres så vidt muligt midt i gangbanen. Der bør være en fri bredde på mindst 
+80 cm på den ene side af ledelinjen og 50 cm på den anden side med jævn belægning og fri for 
+inventar, skilte m.m. Den blinde fodgænger går direkte ovenpå ledelinjen og holder kontakten til 
+den med stokken eller fødderne.  
+ 
+Førerhunde trænes nu også til at kunne følge en anlagt ledelinje. 
+ 
+Der er detaljerede anvisninger for udformning af særlige ledelinjer. Se afsnit 3.2. 
+
+[PDF page 19 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+19 
+Naturlige og særlige ledelinjer kan kombineres til et sammenhængende system. Der bør dog ikke 
+være mange forskellige typer ledelinjer inden for et område.  
+Opmærksomhedsfelter 
+Opmærksomhedsfelter anvendes til markering af retningsskift, krydsninger mellem stier, fodgæn-
+gerfelter, busstoppesteder, ved trapper samt andre steder, hvor man ønsker opmærksomheden fra 
+personer som er blinde eller stærkt svagsynede - både til markering af, hvor man befinder sig, og til 
+advarsel om risiko i trafikken.  
+Der findes ikke naturlige opmærksomhedsfelter. 
+ 
+Opmærksomhedsfeltet virker i kraft af taktil og visuel kontrast mellem feltet og den omgivende 
+belægning. Erfaringsmæssigt opnås den bedste virkning ved anvendelse af knopper. 
+Retningsfelter 
+Retningsfelter er en særlig form for opmærksomhedsfelter, der udformes, så de angiver en retning, 
+brugeren skal orientere sig mod. 
+ 
+De 2 typer felter anvendes dels separat, dels i sammenhæng, afhængig af hvad der skal orienteres 
+om. 
+Opmærksomhedsfelter anvendes separat ved 
+• 
+Retningsskift og krydsende ledelinjer 
+• 
+Trapper og niveauspring 
+Opmærksomhedsfelter og retningsfelter anvendes i sammenhæng ved 
+• 
+Fodgængerfelter 
+• 
+Busstoppesteder 
+ 
+ 
+ 
+ 
+Figur 2.7 Principskitser af funktionen af et opmærksomhedsfelt placeret hhv i sammenhæng med en 
+naturlig (til venstre) og en særlig ledelinje (til højre). 
+ 
+Der er detaljerede anvisninger for udformning og placering af opmærksomheds- og retningsfelter. 
+Se afsnit 3.2. 
+ 
+ 
+ 
+
+[PDF page 20 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+20 
+December 2017 
+ ANVISNINGER OM UDFORMNING 
+3
+I dette kapitel gennemgås vejledninger til detaljeret udformning og dimensioner for de enkelte vej- 
+og stielementer i kortfattet form. Vejledningerne er udtryk for en ”oversættelse” af funktionsbeho-
+vene til praktisk anvendelige anbefalinger, der imødekommer de fleste behov. 
+ 
+Afsnittet er struktureret i disse hovedafsnit: 
+ 
+1. Gangbaner og fortove 
+2. Ledelinjer, opmærksomheds- og retningsfelter 
+3. Kryds 
+4. Busstoppesteder 
+5. Ramper og trapper 
+6. Parkering 
+7. Aptering 
+8. Beplantning 
+9. Vejarbejde 
+ 
+3.1 
+GANGBANER OG FORTOVE 
+Gangbanen udgør den del af fortovet, gågaden, stien eller byrummet, som effektivt er til rådighed 
+for fodgængere med og uden funktionsnedsættelser. Ofte er bredden af gangbanen således mindre 
+end den samlede bredde fra forkant kantsten til facade eller vejskel, og det er vigtigt at skille de 2 
+begreber ad. 
+ 
+Anvisningerne har fokus på at sikre: 
+• 
+At gangbanen er bred nok til at brugerne kan bruge den og passere hinanden 
+• 
+At den er jævn nok til at sikre passende komfort 
+• 
+At den ikke hælder for meget, hverken på langs eller på tværs 
+• 
+At den er tydeligt afgrænset i siderne. 
+3.1.1 
+Bredde 
+ 
+Bredde 
+Egenskaber 
+1,8 m 
+Alle mødesituationer mellem forskellige typer fodgængere er mulige. 
+1,5 m 
+Normal bredde af gangbane, der tillader de fleste almindelige mødesituati-
+oner 
+1,3 m  
+ 
+Smalleste anbefalede gangbane ved lav trafik. Der bør indlægges møde-
+pladser på 1,8 X 2,0 m pr. 25 m (ISO 21542) 
+1,0 m 
+Smalleste gangbane i punkter, dvs ud for f.eks. et skilt eller en trappesten 
+Smalleste gangbane i delt sti. 
+0,8 m 
+Smalleste jævne areal. Der bør altid være mindst 1,0 m fri bredde. 
+(Fri bredde = bredden mellem lodrette begrænsninger til begge sider) 
+Figur 3.1 Anbefalede dimensioner for gangbanens bredde 
+ 
+Ved meget store fodgængerstrømme bør gangbanens bredde dimensioneres efter trafikmængde. 
+ 
+
+[PDF page 21 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+21 
+Der bør i gangbanen være mindst ét sammenhængende jævnt belægningsbånd, ubrudt af chaussé-
+stensbånd eller andre ujævne belægninger, med en bredde på mindst 80 cm. 
+ 
+  
+Figur 3.2 Principtegning af gangbane, inventarzone og udligningszone. 
+ 
+Figur 3.3 Eksempler på gangbaner.  
+Til venstre: Tydeligt afgrænset gangbane (Lyngby Hovedgade). Gangbanen er 180 cm bred.  
+Til højre: 120 cm gangbane med tydelig taktil kant i begge sider (Christiansfeld) 
+
+[PDF page 22 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+22 
+December 2017 
+3.1.2 
+Længde- og tværhældning 
+ 
+• 
+Anbefalet maksimal længdehældning på almindelige fortove og gangbaner: 40‰ / 1:25. For 
+egentlige ramper se afsnit 3.5.1.  I eksisterende forhold i kuperet terræn er dette ikke muligt at 
+opnå alle steder. Ved meget store stigninger bør det overvejes at definere og skilte alternative 
+ruter, der overholder anbefalingen.  
+• 
+Maksimalt tværfald: 25‰ / 1:40 
+Tosidet tværfald er optimalt, men kan sjældent realiseres i almindelige gadeudformninger. 
+For stort tværfald er til stor gene for bla. kørestolsbrugere og personer med barnevogne. 
+ 
+3.1.3 
+Overflade 
+ 
+Gangbanen bør være jævn, uden at blive glat i regnvejr. 
+Jævnheden er et resultat af materialets egen overflade, afstand mellem fuger, fugernes bredde og 
+udformning af fugen. Jo flere fuger, jo mindre bør fugerne være. 
+ 
+Belægningen skal have en overflade, som tillader trafikanterne at færdes sikkert. Friktionskoeffici-
+enten målt med pendulruhedsmåler, i henhold til DS/CEN/TS 16165 
+(Udbudsbetingelser for brolægning) 
+ 
+Eksempler på egnet belægning til gangbaner: 
+• 
+Asfalt 
+• 
+Betonfliser 
+• 
+Beton- eller teglklinker med smalle fuger 
+• 
+Granitfliser 
+• 
+Bro- og chaussésten, der er stokhugget eller jetbrændt. Almindelige kløvede sten er for ujævne 
+• 
+Træbelægninger. Her skal der være fokus på skridsikkerhed 
+• 
+Leret grus eller stenmel til rekreative formål, anbefales ikke på fortove der skal bruges hele 
+året. 
+ 
+3.1.4 
+Afgrænsning 
+ 
+Gangbanen bør være afgrænset i begge sider med en kant med tydelig taktil og farvekontrast. 
+Se afsnit 3.2.1 om naturlige ledelinjer. 
+ 
+Hvis gangbanen går helt frem til en husfacade, er der risiko for, at cykler parkeres i gangbanen. 
+På mindre befærdede fortove kan gangbanen gå frem til kantsten mod cykelsti eller kørebane. 
+Kantstenen udgør dog ikke i sig selv en tryg naturlig ledelinje. 
+Kantstensopspring bør være mindst 6 cm.  
+ 
+ 
+ 
+
+[PDF page 23 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+23 
+3.1.5 
+Københavnerfortove 
+ 
+Det såkaldte Københavnerfortov består af 62,5 X 80 cm betonfliser lagt i rækker, adskilt af en ræk-
+ke chaussésten. Fortovet anvendes som standard i en række danske kommuner. 
+ 
+Københavnerfortovet er en god gangbane, som både indeholder sammenhængende bånd af jævn 
+belægning med få fuger, mens chausséstensbåndet/båndene udgør en eller flere gode, naturlige 
+ledelinjer. 
+ 
+Den udformning af Københavnerfortovet, hvor fliserne ligger på langs af gangretningen, og den 
+samlede gangbane er afgrænset af chaussésten på begge sider, kan imidlertid give udfordringer for 
+kørestols- og rollatorbrugere, da bredden af det sammenhængende jævne areal i fortovet kun er 
+62,5 cm mod de anbefalede 80 cm. 
+ 
+ 
+Figur 3.4 Figuren viser, hvorfor et sammenhængende jævnt belægningsbånd på 80 cm er nødven-
+digt for at sikre komfort for brugere på hjul (SBI) 
+ 
+Det anbefales derfor kun at anvende følgende udformninger af Københavnerfortovet: 
+• 
+Løsninger, hvor fliserækkerne adskilles af sammenhængende bånd af chaussésten, og hvor 
+fliserne i mindst 1 række er orienteret på den korte led, så der i denne række er 80 cm sam-
+menhængende jævn belægning. 
+• 
+Løsninger, hvor fliserækkerne adskilles af sammenhængende bånd af chaussésten, og hvor 
+fliserne i den ene eller begge sider støder op til en anden jævn belægning, f.eks. asfalt, andre 
+fliser eller savede og jetbrændte chaussésten. Der gøres opmærksom på, at den naturlige lede-
+linje i siderne af gangbanen er mindre tydelig i denne løsning, og der er derfor særligt behov 
+for at sikre, at chausséstensbåndet eller –båndene inde i gangbanen er sammenhængende og 
+afsluttet korrekt ved kryds, sideveje mm. 
+• 
+Ved brede fortove kan anvendes løsninger, hvor fliserækkerne adskilles af sammenhængende 
+bånd af chaussésten, men hvor der er 2 eller flere sammenhængende rækker fliser uden 
+chausséstensbånd, idet der altid skal være mindst 1 sammenhængende chausséstensbånd. 
+ 
+ 
+
+[PDF page 24 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+24 
+December 2017 
+ 
+Figur 3.5 Eksempler på Københavnerfortove.  
+ØTV: Jævn belægning på ydersiderne af fliserne. (Valby, Københavns Kommune) 
+ØTH: Flere bånd af fliser støder op til hinanden, så der er et sammenhængende jævnt bånd på 
+mindst 80 cm. (Vestebrogade, Københavns Kommune) 
+NTV: Fliser på den brede led, så der er 80 cm sammenhængende belægning (Islands Brygge, Køben-
+havns Kommunes) Foto ViaTrafik. 
+NTH: Fliser på den lange led og ujævnt til begge sider: Der er ikke 80 cm sammenhængende jævn 
+belægning.  
+ 
+ 
+ 
+ 
+ 
+ 
+
+[PDF page 25 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+25 
+3.1.6 
+Delte stier 
+ 
+På delte stier er gangareal og cykelareal placeret i samme niveau. 
+Løsningen bør kun anvendes ved lille trafik eller meget snævre pladsforhold. 
+Vejregel for tværprofiler tillader en bredde af fodgængerareal ned til 1 m. 
+ 
+Afgrænsningen mellem gang- og cykeldel bør være mindst 30 cm bred og bestå i et tydeligt taktilt 
+materiale som f.eks. 3 rækker kløvede chaussésten. 
+ 
+ 
+Figur 3.6 Eksempel på Til venstre: delt sti med tydelig afgrænsning mellem cykel- og gangområde. 
+(Den grønne sti, København/Frederiksberg) (Foto: ViaTrafik) 
+Til højre: Delt sti med utilstrækkelig taktil kontrast mellem cykel- og gangområde.  
+ 
+Fællesstier, hvor fodgængere og cyklister deler areal, bør undgås i byområder, da de er utrygge for 
+bl.a. personer, der er blinde og svagsynede, børn, og personer med nedsat orienteringsevne.  
+3.1.7 
+Shared space 
+ 
+Shared space er et koncept for indretning af vores byrum, hvor trafik, ophold og andre af byrum-
+mets funktioner er i indbyrdes balance. Brugerne deler færdselsarealerne i det offentlige rum med 
+hinanden uden der er nogen trafikantgruppe, der er dominerende eller har forrang. Det fordrer en 
+nogenlunde ligelig fordeling mellem ophold og trafik og mellem lette trafikanter og bilister. Shared 
+space byrum er indrettet, så vi ikke primært betragter eller opfatter dem som trafikale byrum, men 
+som steder, hvor opholdsfunktionerne er fremtrædende. 
+ 
+Vejdirektoratet har i 2013 udgivet en vejledning om anvendelse af shared space, som også omfat-
+ter erfaringer med personer med funktionsnedsættelser. Her anbefales en skiltning som gågade 
+med kørsel tilladt. 
+ 
+Personer med bevægehandicap kan opleve forbedret tilgængelighed og profiterer af shared space-
+byrummenes sammenhængende og niveaufrie overflader, mens de samme byrum kan give pro-
+blemer for personer som er blinde eller stærkt svagsynede samt for personer med nedsat oriente-
+rings- og reaktionsevne.  
+ 
+
+[PDF page 26 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+26 
+December 2017 
+Vælges en løsning med shared space, er det vigtigt at skabe en "kørebane", som også er en del af 
+gangarealet, mens "fortovet" eller ”safe space” er en del af gaderummet, hvor fodgængere kan føle 
+sig sikre på ikke at møde kørende trafik.  
+ 
+Dansk Blinde Samfund anbefaler en løsning, hvor en tydelig, eventuelt særlig ledelinje i safe space 
+kombineres med steler og andet inventar, der tydeliggør, hvor kørende trafik må være. 
+ 
+ 
+Figur 3.7 Principper for adskillelse af shared space og safe space (Vejledning om anvendelse af sha-
+red space). Dansk Blinde Samfund anbefaler løsningen til højre. Der bør være et jævnt areal i 80 cms 
+bredde i i hvert fald den ene side af ledelinjen. 
+3.1.8 
+Gågader 
+ 
+Også i egentlige gågader er det hensigtsmæssigt at arbejde med en opdeling i gangbane og inven-
+tarzoner, som butiksejerne kan avende til udstilling, udeservering mm.  
+Kanten mellem de 2 zoner kan udformes som naturlig ledelinje, eller der kan etableres en kunstig 
+ledelinje midt i gangbanen. Se i øvrigt afsnit 3.2 
+ 
+ 
+
+[PDF page 27 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+27 
+3.1.9 
+Inventar mm på fortove 
+ 
+   
+Figur 3.8 Uhensigtsmæssigt placeret inventar (Foto til venstre Københavns Kommune) 
+ 
+Inventar der opstilles af butiksejere og andre private interessenter, f.eks. tøjstativer, sandwichskilte 
+og stole og borde til udeservering, kan nedsætte tilgængeligheden på et fortov, som i øvrigt er 
+korrekt udført. Kommunerne kan sørge for information til butiksejerne og udarbejde regulativer, 
+der regulerer brugen af fortovene. Men en tydelig opdeling af fortovet i inventarzone og gangbane 
+gør det også lettere for butiksejere og andre at forstå, hvor de må stille deres udstyr. 
+Parkerede cykler kan udgøre et tilgængelighedsproblem, som også kan imødegås med information, 
+skiltning og fjernelse af ulovligt parkerede cykler. 
+ 
+
+[PDF page 28 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+28 
+December 2017 
+3.2 
+LEDELINJER, OPMÆRKSOMHEDS- OG RETNINGSFELTER 
+Afsnittet beskriver udformning og anvendelse af taktile belægninger. 
+ 
+Et ledelinjesystem er en taktil afmærkning, der anlægges for at skabe et sikkert og trygt miljø for 
+mennesker med synshandicap. Ledelinjesystemet består af ledelinjer, retnings- og opmærksom-
+hedsfelter, der anvendes som hjælp for personer der er blinde og svagsynede til at: orientere sig, 
+markere gangforløb, holde retningen mod et mål, forbinde vigtige knudepunkter, gøre opmærk-
+som på særlige interessepunkter, forhindringer eller farer. 
+ 
+Der skelnes mellem naturlige og anlagte ledelinjer. De to ledelinjetyper kan kombineres, og an-
+vendes denne kombination, skal det sikres, at der er en gennemgående og logisk forbindelse mel-
+lem disse. Personer der er blinde og svagsynede må ikke udsættes for fare, skal ledes korrekt og 
+må ikke miste orienteringen undervejs.  
+ 
+Når det byggede miljø planlægges, bør der tages højde for, at mennesker med synshandicap skal 
+kunne orientere sig. Der bør i planlægningen udarbejdes en orienteringsstrategi, der sikrer, at 
+personer der er blinde og svagsynede kan bevæge sig uhindret fra A til B. I en sådan strategi bør 
+man gennemgå mulige bevægelsesmønstre og sikre sig, at disse bevægelsesmønstre er omfattet 
+af naturlige eller anlagte ledelinjer, så personen med synshandicap ikke mister orienteringen un-
+dervejs. Det er ligeledes vigtigt, at ledelinjesystemet er så enkelt, ligetil og med så få sindrige ret-
+ningsskift som muligt.  
+ 
+Det anbefales altid at undersøges om behovet for taktil information i et byrum kan opnås ved 
+brug af naturlige ledelinjer. Særlige ledelinjer bør altid indtænkes, hvor naturlige ledelinjer ikke er 
+mulige dvs. ved planlægning af store åbne pladser, særligt torve, ved trafikale knudepunkter, luft-
+havne, færgehavne, togstationer, busterminaler og busholdepladser, og hvor orienteringskom-
+pleksiteten er stor.  
+Figur 3.9 Tekstuddrag fra Tilgængelighed for Blinde og Svagsynede /TIBS. 
+ 
+Naturlige ledelinjer anbefales heller ikke på stationer og togperroner. 
+ 
+3.2.1 
+Naturlige ledelinjer 
+ 
+Følgende elementer kan være naturlige ledelinjer: 
+• 
+Værn, rækværk, husmure (uden fremspring) og græskanter. Hvis husmure anvendes som lede-
+linje, skal det sikres, at der ikke parkeres cykler op ad dem. 
+• 
+Et lineært skift mellem 2 belægninger med tydelig taktil- og farveforskel. 
+• 
+Håndlister på trapper og ramper 
+• 
+En opadgående kantsten med et opspring på mindst 5 cm. (f.eks. mod et plantebed). En ned-
+adgående kantsten anbefales ikke som ledelinje, da brug af denne forudsætter, at stokken fø-
+res ud over kantstenen, med risiko for at ramme kørende trafikanter. Kantstenen kan dog give 
+en fornemmelse af fortovets begrænsning og retning i forhold til kørebanen. 
+• 
+Københavnerfortovet kan anvendes som naturlig ledelinje. For at Københavnerfortovet kan 
+fungere optimalt, er det vigtigt, at det planlægges med et sammenhængende chausséstensskif-
+te, der ikke ender blindt. Københavnerfortovet bør altid udføres, så der er mindst ét sammen-
+hængende langsgående bånd på 80 cm jævn belægning, se 3.1.1 
+• 
+1-2 rækker chaussésten alene kan ikke udgøre en naturlig ledelinje, men skal altid forekomme i 
+kombination med brede fliser og fortovsforløb 
+
+[PDF page 29 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+29 
+ 
+ 
+3.2.2 
+Farvekontrast 
+ 
+Taktilelementer bør være i kontrastfarve til den omgivende belægning. Dette er til stor hjælp for 
+bl.a. de svagsynede, der har en synsrest. 
+ 
+Nærværende vejledning fastlægger ikke en egentlig anbefaling til farvekontrast. Der henvises til 
+ISO/DS-21542, TSI-PRM og støttevejledningen DS/EN 16584. Se Figur 3.10. 
+ 
+Farvekontrast måles ved at måle lysrefleksionsværdien (LRV) for de 2 overflader og sammenligne 
+dem. LRV er udtryk for overfladens lysrefleksion målt i % sammenlignet med lysrefleksionen for en 
+helt hvid flade, som sættes til 100 %. Målingen kan foretages med en farvelæser. 
+ 
+Kontrasten kan beregnes med simpel subtraktion 
+LRV1 −LRV2 
+ 
+(hvor LRV1 og LRV2 er de 2 overfladers LRV). ISO 21542:2012 anbefaler denne metode, idet der 
+anbefales en forskel på mindst 30 point. 
+ 
+Imidlertid er metoden ikke særlig egnet til at måle kontrast mellem forskellige flader, der ligger i 
+den lave ende af skalaen, som udendørs belægninger typisk gør.  
+Her kan i stedet anvendes Michelsons metode, hvor tallene indsættes i flg. formel: 
+ 
+LRV1 −LRV2
+LRV1 + LRV2 X 100% 
+ 
+I begge tilfælde anbefales en kontrast på mindst 30 point. 
+Figur 3.10 Metoder til at måle og beregne farvekontrast. 
+ 
+I eksempelsamlingen vises en række eksempler på farvekontrast, målt efter den angivne metode. 
+Ved nyanlæg vil det være hensigtsmæssigt, at leverandøren oplyser de forskellige belægningsmate-
+rialers LRV. 
+3.2.3 
+Særlige taktilelementer, fælles anbefalinger 
+Materiale 
+ 
+Særlige taktilelementer kan i princippet udføres af flg. materialer: 
+• 
+Granit eller anden natursten 
+• 
+Tegl 
+• 
+Beton. Der anbefales anvendt beton af god kvalitet, da knopper og fingre er udsat for slid ved 
+bl.a. snerydning og fejning 
+• 
+Metal. Der findes pt produkter på markedet i Danmark enten som hele fliser eller som løse 
+elementer til nedboring eller pålimning. De løse elementer kan være en anvendelig løsning, 
+hvis der skal etableres et ledelinjesystem ovenpå en eksisterende belægning. Ved anvendelse 
+af metal bør der være stor opmærksom på flg.: 
+o 
+At elementerne er skridsikre, også i fugtigt vejr eller snevejr. 
+o 
+Hvis der anvendes løse elementer: At disse monteres, så de ikke falder af ved drift. 
+
+[PDF page 30 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+30 
+December 2017 
+• 
+Termoplast. Denne løsning kan bruges til midlertidige løsninger, samt til permanente løsninger, 
+hvor der er begrænset slid. 
+Generelt bør der ved valg af materiale være fokus på holdbarheden da de ophøjede elementer er 
+udsat for ekstra slid ved snerydning, fejning mm. 
+3.2.4 
+Særlige ledelinjer 
+Geometri 
+ 
+ 
+Figur 3.11 Ledelinjetyper i hht ISO/DS 21542. Til venstre med flad top. Til højre sinusprofil. 
+ 
+ 
+ 
+ 
+ 
+b: Bredde af  
+ribbe (mm) 
+S: Center- 
+afstand (mm) 
+17 
+57-78 
+20 
+60-80 
+25 
+65-83 
+30 
+70-85 
+ 
+Figur 3.12 Anbefalede dimensioner på særlig ledelinje med afrundet top. Mindstebredden på 26 cm 
+gælder ved 4 ribber.  
+ 
+Særlige ledelinjer anbefales udført efter denne vejledning: 
+• 
+3-4 aflange ribber i gangretningen. Der bør altid anvendes 4 ribber på steder med høj risiko for 
+personskade, som f.eks. togperroner. 
+• 
+Mindste bredde til yderside af ribberne 26 cm ved 4 ribber og 20 cm ved 3 ribber. 
+• 
+4-5 mm i højden 
+• 
+DS/ISO 21542 anbefaler en profil med flad top og 450 hældning eller et sinusformet profil (Figur 
+3.11) 
+• 
+Efter dansk praksis kan også anvendes en afrundet top (Figur 3.12) 
+ 
+De enkelte ribbers bredde og afstand (ribber med flad eller afrundet top) 
+• 
+Dimensoner i hht. tabellen på Figur 3.12 
+• 
+Mindst 27 cm lange ribber 
+• 
+Mindst 30 mm afstand mellem de enkelte ribber i længderetningen af hensyn til afvanding.  
+
+[PDF page 31 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+31 
+Placering 
+Særlige ledelinjer placeres generelt – i modsætning til naturlige ledelinjer - i midten af en gangba-
+ne. Der bør være jævn belægning på mindst 80 cm på den ene side og 50 cm på den anden side af 
+ledelinjen, så at 
+• 
+Der er tilstrækkeligt jævnt på begge sider, til at den blinde/svagsynede fodgænger kan holde 
+kontakt med ledelinjen uden at forvirres af andre belægninger 
+• 
+Kørestolsbrugere kan færdes langs ledelinjen uden at blive generet af denne. 
+Møde mellem særlige ledelinjer 
+Ledelinjer må mødes på disse måder: 
+• 
+A: Kurve med radius større end 9 m. 
+• 
+B: Knæk uden opmærksomhedsfelt hvis vinklen er mindre end 450. Elementerne skæres sam-
+men eller lægges med en afstand på max 30 cm. 
+• 
+C: Knæk med opmærksomhedsfelt hvis vinklen er større end 450. Elementerne skæres sammen 
+eller lægges med en afstand på max 30 cm. 
+ 
+ 
+ 
+Figur 3.13 Møde mellem særlige ledelinjer. A: Kurve med radius > 9 m. B. Knæk < 450. C Knæk > 450. 
+ 
+
+[PDF page 32 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+32 
+December 2017 
+ 
+Figur 3.14 Særlige ledelinjer kan lægges i kurver med en radius ned til 9 m. 
+ 
+3.2.5 
+Opmærksomhedsfelter 
+Geometri 
+Et opmærksomhedsfelt skal være så bredt i gangretningen, at personer, som er blinde eller stærkt 
+svagsynede ikke går hen over feltet uden at opdage det, dvs. en skridtlængde. Efter dansk praksis 
+svarer dette normalt til 90 cm. I praksis kan felter ned til 80 cm i gangretningen etableres.  
+ 
+Opmærksomhedsfelter udformes forskelligt i forhold til funktion og omgivelser: 
+Element  
+Anbefalet 
+Minimum  
+Ved krydsende ledelinjer (særlig ledelinje) 
+90 X 90 cm 
+80 X 80 cm 
+Ved krydsende ledelinjer (naturlig ledelin-
+je) 
+90 cm i gangretningen 
+80 cm i gangretningen 
+Foran fodgængerfelt, se også 3.3.1 
+90 cm X 150 cm 
+80 cm X 100 cm  
+Ved busstoppested, se også 3.4 
+90 X 90 cm 
+80 X 80 cm 
+Foran øverste trin af trappe 
+90 cm X trappens bred-
+de 
+80 cm X trappens bred-
+de 
+Foran bomanlæg ved f.eks. klapbro 
+90 cm X gangbanens 
+bredde 
+80 cm X gangbanens 
+bredde 
+Figur 3.15 Anvendelse og dimensioner på opmærksomhedsfelter 
+ 
+Opmærksomhedsfelt udføres med ophøjede, runde knopper. For at feltet kan mærkes af personer, 
+som er blinde eller stærkt svagsynedes mobilitystok eller med fødderne, udformes knopperne med 
+følgende dimensioner, som er illustreret på Figur 3.16 
+• 
+4-5 mm i højden 
+• 
+25-35 mm i diameter 
+• 
+45-61 mm indbyrdes afstand fra toppunkt til toppunkt.  
+ 
+
+[PDF page 33 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+33 
+Mønsteret kan være kvadratisk eller diagonalt. Et diagonalt mønster er at foretrække, da det mind-
+sker personer der er blindes og svagsynedes risiko for at passere feltet uden af opdage det. Men 
+det forudsætter, at knoppernes diameter er tilstrækkelig stor, og deres indbyrdes afstand ikke er 
+for stor. 
+ 
+Endvidere udføres opmærksomhedsfeltet med kontrastfarve til den omgivende belægning. 
+Se afsnit 3.2.2. 
+ 
+ 
+Figur 3.16 Principfigur med henholdsvis diagonalt (anbefales) og kvadratisk mønster. 
+ 
+3.2.6 
+Retningsfelter 
+ 
+Retningsfelter anvendes til at give personer, som er blinde eller stærkt svagsynede information om, 
+hvilken retning de skal bevæge sig, f.eks. ud for fodgængerfelter, busstoppesteder og andre steder, 
+hvor det er vanskeligt at markere gangretningen med knopfliser.  
+ 
+Retningsfeltet udformes ved hjælp af ribber, som peger på tværs af gangretningen, f.eks. mod et 
+fodgængerfelt eller busstoppested. 
+ 
+ 
+Figur 3.17 Retningsfelt og opmærksomhedsfelt i Odense. Retningsfeltet er korrekt ført til bagsiden 
+af gangbanen. 
+ 
+
+[PDF page 34 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+34 
+December 2017 
+Ribberne i et retningsfelt udformes principielt på samme måde som beskrevet for særlige ledelinje-
+elementer i afsnit 3.2.3, idet flere elementer lægges parallelt, sådan at den samlede bredde bliver 
+80-90 cm, mens længden afhænger af forholdene på stedet. 
+ 
+Retningsfelter anvendes: 
+• 
+Ved fodgængerfelter, se 3.3.1 
+• 
+Ved busstoppesteder, se 3.4 
+• 
+ 
+3.2.7 
+Bomanlæg ved klapbroer og jernbaneoverskæringer 
+Ved klapbroer og jernbaneoverskæringer bør der placeres et 90 (80) cm dybt opmærksomhedsfelt i 
+gangbanens fulde bredde og placeret så man kan standse før bommen. 
+ 
+Figur 3.18 Opmærksomhedsfelt ved klapbro (Sydhavnen, København). Opmærksomhedsfeltet burde 
+spænde i gangbanens fulde bredde (vist til højre). Broens værn udgør her den naturlige ledelinje.  
+ 
+ 
+
+[PDF page 35 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+35 
+3.3 
+KRYDS 
+3.3.1 
+Fodgængerfelt i signalreguleret kryds 
+ 
+ 
+Figur 3.19 Principskitse af de centrale elementer i et signalreguleret kryds 
+ 
+ 
+ 
+
+[PDF page 36 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+36 
+December 2017 
+ 
+Figur 3.20 Eksempel på signalreguleret fodgængerfelt. Løsningen omfatter en række af de elemen-
+ter, der er vist på Figur 3.19. Rampen er indvendig. (Odense) 
+ 
+Anbefalingerne for udformning af kantsten og fodgængerfelter i signalregulerede kryds er udtryk 
+for et kompromis mellem modstridende gruppers behov, i dette tilfælde kørestols- og rollatorbru-
+gere overfor personer der er blinde eller stærkt svagsynede. 
+ 
+Det anbefales at udføre fodgængerfelter 3,5 m brede. Ved smallere fodgængerfelter (3,0 m) kan 
+længden af 0-kantstenen nedsættes til 1,0 m.  
+ 
+Ved meget snævre kryds kan opmærksomhedsfelterne hænge sammen rundt om hjørnet. 
+ 
+Rampen mellem fortovs- og kørebaneniveau kan afhængig af forholdene udføres udvendigt, ind-
+vendigt eller som en kombination. En udvendig rampe er mest hensigtsmæssigt ved et smalt fortov, 
+så det undgås at rampen går ind i gangbanen og medfører et uhensigtsmæssigt stort tværfald. Men 
+en udvendig rampe kan give udfordringer i forhold til afvanding og f.eks. for cyklister, hvis der er 
+cykelsti. En indvendig rampe kan være hensigtsmæssig ved brede fortove. 
+En kombineret løsning vil i mange situationer være det mest hensigtsmæssige. 
+ 
+ 
+Figur 3.21 Retningsfeltet benyttes til at ”fange” personer der er blinde og svagsynede og vise ret-
+ning over fodgængerfeltet. (Figur SBI)  
+
+[PDF page 37 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+37 
+ 
+Figur 3.22 Trykknap i begge sider af fodgængerfeltet, så kørestolsbrugere ikke behøver at placere 
+sig ved den høje kantsten. Der savnes kontrastfarve på opmærksomheds- og retningsfelt. 
+(Aarhus) 
+3.3.2 
+Midterhelle i signalreguleret kryds 
+ 
+ 
+Figur 3.23 Eksempel på midterhelle, hvor der er niveauforskel mellem de 2 dele og asfaltrampe ud 
+for 0-kantstenen. Der er her ikke farvekontrast mellem de taktile elementer og omgivelserne. Der er 
+heller ikke 6 cm kantstensopspring ud for retningsfeltet, men 3-4 cm hvilket er i overensstemmelse 
+med tidligere vejledning. 
+(Frederikssundsvej, Københavns Kommune) 
+ 
+Midterhelle i signalreguleret kryds udføres i princippet som løsningen i krydsets hjørner. Det kan 
+dog her være muligt at etablere 0-kantstensdelen i niveau med kørebanen, således at der er en 
+rampe mellem område med 0-kantsten og område med retningsfelt og 6 cm eller højere kantsten. 
+Også i midterheller etableres 80-90 cm opmærksomhedsfelt fra begge sider. 
+ 
+ 
+
+[PDF page 38 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+38 
+December 2017 
+3.3.3 
+Fritliggende signalreguleret fodgængerfelt 
+ 
+Også fritliggende signalreguleret fodgængerfelt udføres som ved kryds. Her bestemmes lydsigna-
+lets placering af, hvad der er mest hensigtsmæssigt på stedet. 
+3.3.4 
+Signalreguleret fodgængerfelt over kørebane – ikke-reguleret over cykelsti 
+ 
+Undertiden etableres løsninger, hvor bilerne er signalreguleret, men cyklisterne ikke er. 
+I disse tilfælde skal der etableres helle mellem cykelsti og kørebane, og lydsignalet placeres på hel-
+len. Der bør altid være et ikke-reguleret fodgængerfelt, hvis der ikke er fodgængerfelt, kan perso-
+ner der er blinde eller svagtseende blive narret af lydsignalet til at krydse cykelstien. 
+ 
+ 
+Figur 3.24 Signalreguleret fodgængerfelt fortsætter i en cykelstikrydsning uden fodgængerfelt. Per-
+soner der er blinde og svagsynede vil kunne tro de må krydse cykelstien, når lydsignalet giver lyden 
+for ”gå”. Der mangler desuden de anbefalede taktile felter. 
+ 
+ 
+ 
+÷ 
+
+[PDF page 39 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+39 
+3.3.5 
+Lydsignaler 
+ 
+ 
+Figur 3.25 Til venstre: Eksempel på lydsignal med retningspil. Til højre: Eksempel på højt placeret 
+lydgiver kombineret med retningspil med pilottone. (Valby Langgade, København) 
+ 
+Lydsignaler er en central del af tilgængeligheden i et signalreguleret kryds og bør altid etableres, 
+med mindre antallet af brugere forventes at være helt ubetydeligt. 
+ 
+For en uddybende beskrivelse af anvisningerne for lydsignaler henvises til Vejregelhåndbog for 
+projektering af trafiksignaler. (Link og citat er fra høringsudgaven).  
+ 
+• 
+Lydsignaler kan placeres i et eller flere eller alle fodgængerfelter i et kryds. 
+• 
+Lydsignaler placeres i samme side af fodgængerfeltet og så vidt muligt i den side, der vender 
+væk fra krydset. 
+• 
+På samme master som lydsignalet etableres retningspile, der hjælper personer der er blinde og 
+svagsynede med at placere sig i den rigtige vinkel, især i skæve kryds. Retningspilen fortæller 
+endvidere, om der er heller undervejs. 
+• 
+Der anvises en række forskellige kombinationer af udstyr vist på Figur 3.26, hvor 1 er den bed-
+ste. I denne løsning er en højt placeret lydgiver kombineret med en lavt placeret pilotto-
+ne/orienteringslyd og ”trykknap for blinde”. Herved er kun pilottonen aktiv hele tiden, mens de 
+kraftigere grøn/rød toner aktiveres af brugerne. 
+• 
+Vejregelhåndbog for projektering af trafiksignaler åbner mulighed for anvendelse af de mindre 
+generende banke- og kliklyde til erstatning for de hidtil anvendte sinus- og firkanttoner. 
+• 
+Vejregelhåndbog for projektering af trafiksignaler åbner også mulighed for, at trykknappen kan 
+suppleres med et system for fjernaktivering til glæde for brugere, der ikke har tilstrækkelig 
+håndfunktion til at betjene trykknappen. 
+ 
+ 
+ 
+ 
+ 
+
+[PDF page 40 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+40 
+December 2017 
+ 
+Figur 3.26 Figur fra kommende udgave af vejregelhåndbog for projektering af trafiksignaler. 
+ 
+ 
+ 
+ 
+
+[PDF page 41 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+41 
+3.3.6 
+Overkørsel  
+ 
+Overkørsel er en udformning af et T- eller F-kryds, hvor kørende trafik fra sekundærretningen har 
+vigepligt, og dette markeres ved at fortovet på primærretningen føres hen over sidevejen. 
+ 
+Overkørsler er en god løsning på tilgængelighedsforholdene i vigepligtskryds, da bl.a. kørestolsbru-
+gere i primærretningen ikke skal passere niveauspring ned og op. 
+ 
+Der findes forskellige måder at udføre overkørslen på, enten trækkes fortovsbelægningen ubrudt 
+igennem, eller der er en særlig belægning ud for overkørslen. I begge tilfælde bør gangbanen over 
+overkørslen have samme bredde som på de tilstødende stykker fortov, og naturlige eller særlige 
+ledelinjer trækkes igennem overkørslen. 
+ 
+ 
+Figur 3.27 Eksempel på overkørsler. TV: Gangbanen er trukket forbi sidevejen i fuld bredde. (Frede-
+riksberg Kommune). TH: Der er etableret en særlig belægning ud for sidevejen. Her burde gangba-
+nen trækkes gennem overkørslen i fuld bredde. Der er ikke 80 cm sammenhængende jævn belæg-
+ning. (Gladsaxe Kommune). 
+ 
+ 
+Figur 3.28 Asfaltoverkørsel (Bernhard Jensens Boulevard, Aarhus Kommune). En lille forbedring 
+kunne her være at trække de 2 rækker chaussésten i venstre side igennem overkørslen.  
+ 
+ 
+
+[PDF page 42 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+42 
+December 2017 
+3.3.7 
+Sidevej med vigepligt 
+ 
+Denne type krydsløsninger er meget udbredt. Det er imidlertid svært at etablere en god tilgænge-
+lighed for specielt mennesker der er blinde eller stærkt svagsynede. Typen bør derfor undgås ved 
+nyanlæg, og eksisterende kryds bør ombygges til overkørsler, eller der bør etableres fodgængerfelt. 
+ 
+Hvis det ikke er muligt at etablere overkørsel, bør tilgængeligheden for kørestolsbrugere sikres ved 
+at etablere ramper mellem fortovs- og kørebane/cykelstiniveau. Rampens længdefald bør højst 
+være 100 ‰ og den kan etableres indvendigt, udvendigt eller som kombination. Der bør etableres 
+en taktil markering langs kantstenen, f.eks. 3 rækker chaussésten, ud for 0-kantstenen. Mennesker, 
+der er blinde eller stærkt svagsynede vi fortsat have svært ved at passere og erkende disse kryds. 
+ 
+ 
+Figur 3.29 Principskitse af sidevej med vigepligt. Mennesker, der er blinde eller stærkt svagsynede vil 
+typisk søge ned ad sidevejen og krydse den her. Men her har de vigepligt for bilerne. 
+ 
+ 
+Figur 3.30 Eksempler på sideveje med vigepligt. Til højre er der etableret udvendig rampe, som er 
+for stejl. (Islands Brygge, København hhv Aarhus). 
+
+[PDF page 43 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+43 
+3.3.8 
+Fodgængerfelt over vej ved delt sti. 
+ 
+        
+Figur 3.31 Principløsning for situation, hvor fodgængerfelt lander på delt sti.  
+ 
+Hvis et fodgængerfelt lander på en delt sti, er det ikke muligt at etablere kantstensopspring ud for 
+retningsfeltet. Her placeres opmærksomhedsfeltet i fodgængerfeltets fulde bredde, og retningsfel-
+tet bag dette. 
+ 
+Højdeforskellen mellem fortov og kørebane udføres ved at etablere rampe primært i cykelstiens 
+bredde, idet rampen dog kan strække sig ud på kørebanen og ind i fortovet. Rampens længdefald 
+bør højst være 100 ‰ / 1:10, men der skal også tages hensyn til cyklisternes komfort, hvilket bedst 
+kan opnås ved at fordele den samlede stigning på mindre ramper i de 2 sider af cykelstien. 
+ 
+ 
+Figur 3.32 Eksempel på fodgængerfelt i en indretning, der ligner delt sti.  
+ (Superkilen, Københavns Kommune) Retningsfeltet mangler, men det er muligt at tage retning fra 
+ledelinjen, der fører frem mod opmærksomhedsfeltet. 
+ 
+ 
+ 
+
+[PDF page 44 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+44 
+December 2017 
+3.3.9 
+Fodgængerfelt ved hævet flade 
+ 
+   
+Figur 3.33 Principløsning for fodgængerfelt, der lander på hævet flade. 
+ 
+ 
+ 
+Figur 3.34 Eksempel på fodgængerfelt på hævet flade (Ørslevvej, Vordingborg Kommune) (foto 
+Vordingborg Kommune) 
+ 
+Fodgængerfelter placeret på hævet flade er en god løsning for bl.a. kørestolsbrugere, der undgår 2 
+ramper ved krydsning af vejen. Kantstenen bør forbi den hævede flade erstattes eller suppleres 
+med en taktil kant på mindst 30 cm, f.eks. 3 rækker chaussésten. 
+ 
+Analogt til løsningen ved delt sti er det ikke muligt at etablere kantstensopspring ved retningsfeltet. 
+Opmærksomhedsfeltet placeres i fodgængerfeltets fulde bredde, og retningsfeltet bag dette. 
+ 
+ 
+ 
+
+[PDF page 45 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+45 
+3.3.10 
+Cykelshunt 
+ 
+Cykelshunts bruges til at give cyklisterne bedre fremkommelighed, når de skal foretage et højre-
+sving i et signalreguleret kryds. Imidlertid kan cykelshunts give tilgængelighedsproblemer, fordi de 
+typisk udføres, sådan at de højresvingende cyklister kører uden om signalreguleringen, og deres 
+krydsning med fodgængere således ikke er reguleret. 
+ 
+For at forbedre tilgængeligheden ved cykelshunte, udformes de med: 
+• 
+Fodgængerfelt på tværs af cykelstien 
+• 
+80-90 cm brede retningsfelter, placeret vinkelret på gangretningen på fortovet og parallelt med 
+fodgængerfelterne på øen. 
+• 
+1,5 m (1,0 ved smalle forhold) nedsænket kantsten til niveau med cykelsti ved 80-90 cm bredt 
+opmærksomhedsfelt. 
+• 
+6 cm eller mere kantstenskant ved retningsfelt  
+• 
+Min. 3 m bred helle 
+• 
+Lydfyr med retningsgiver placeret ved retningsfelterne i den signalregulerede del af anlægget. 
+• 
+Stander med aktivering af grøntid, ved signalanlæg med tvunget fodgængertryk 
+• 
+E17 tavler med fodgængerfelt uden signalregulering, på tværs af cykelsti/shunt. 
+ 
+ 
+ 
+Figur 3.35 Principskitse af cykelshunt 
+ 
+ 
+ 
+
+[PDF page 46 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+46 
+December 2017 
+ 
+Figur 3.36 Eksempel på cykelshunt.  Der mangler retningsfelt til venstre mod kørebane. (Foto Oden-
+se Kommune). 
+3.3.11 
+Ikke-reguleret krydsning 
+ 
+En ikke-reguleret krydsning er en krydsningsmulighed over en vej, hvor fodgængerne har vigepligt. 
+Denne løsning bør kun anvendes som supplement til krydsninger med fodgængerfelt, da den ikke 
+anbefales anvendt af personer der er blinde og svagsynede, som har svært ved at orientere sig om 
+de kørende, som de skal holde tilbage for. 
+ 
+Løsningen kan imidlertid målrettes kørestols- og rollatorbrugere og udføres med hele krydsningen i 
+kørebaneniveau. I siden etableres rampe og opmærksomhedsfelt men intet retningsfelt. 
+ 
+ 
+3.4 
+BUSSTOPPESTEDER 
+Mange personer med funktionsnedsættelser er afhængig af kollektiv trafik for at kunne rejse læn-
+gere afstande. Der bør ved planlægning altid tænkes i en sammenhængende rejse. Her udgør bus-
+stoppestedet et vigtigt sted, som bør designes universelt. 
+ 
+Formålet med den anbefalede løsning er at: 
+• 
+Der er tilstrækkelig plads og komfort til ind- og udstigning 
+• 
+Personer, der er blinde ellers stærkt svagsynede kan finde stoppestedet og placere sig rigtigt. 
+• 
+Der er ventefaciliteter, som kan bruges af alle 
+ 
+
+[PDF page 47 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+47 
+ 
+Figur 3.37 Principskitse af de centrale vejledninger for busstoppesteder 
+
+[PDF page 48 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+48 
+December 2017 
+3.4.1 
+Uddybning af de centrale vejledninger jvf. Figur 3.37. 
+ 
+De beskrevne løsninger gælder også for stoppesteder udformet til mere end én bus. 0-kantstenen i 
+løsning B og C etableres kun til den forreste bus. Der bør altid være opmærksomhed om, at der er 
+tilstrækkelig manøvreplads ved ind- og udstigning fra alle busser. 
+ 
+Kantsten med et opspring på 17 cm giver optimal mulig ind- og udstigningskomfort. 
+I Vejregelhåndbog for Kollektiv bustrafik og BRT anbefales det imidlertid, at 17 cm høje kantsten 
+kun anvendes på steder, hvor: 
+• 
+Busserne kan køre retlinjet ind til busholdepladsen og bushellen (således at karosseriet ikke 
+svinger ind over kantstenen) 
+• 
+Stoppestedet er placeret i busbaner og på trafikterminaler (eller på strækninger med planlæg-
+ningshastighed på maks. 40 km/t). 
+I alle øvrige situationer anbefales et kantstensopspring på 8 cm af hensyn til bussens indsving over 
+kantsten. Denne kanstenshøjde er således ikke udtryk for en specielt tilgængelig løsning. 
+ 
+Stoppestedsstander, retningsfelt og opmærksomhedsfelt placeres ved bussens indstigningspunkt, 
+typisk fordøren. I bl.a. København arbejdes pt med løsninger, hvor indstigning er tilladt igennem 
+flere eller alle busdøre. Det er dog stadig hensigtsmæssigt, at f.eks. personer der er blinde eller 
+stærkt svagsynede placerer sig tættest ved buschaufføren. 
+ 
+Standeren placeres ud mod kantstenen 30 cm/50 cm fra denne, afhængig af om der er cykelsti eller 
+ikke. Der bør mindst være 1,0 m passagebredde bag standeren. Ved meget snævre forhold kan 
+standeren sættes i bagkant af fortov. I bl.a. København arbejdes med at integrere standeren i læ-
+skærmen uanset fortovets bredde. 
+ 
+Læskærm placeres så vidt muligt ud for retningsfeltet. Anbefalinger til udformning af læskærm: 
+• 
+Bænk med ryg- og armlæn, jvf 3.7.1. 
+• 
+Friholdt areal på mindst 1,5 X 1,5 m, hvor en kørestol eller barnevogn kan stå i læ 
+• 
+Læskærmens gavl i retning mod bussens ankomst udføres af glas, der når til jorden 
+• 
+Glaspartier markeres med vandrette farvede bånd eller andre løsninger, der sikrer at svagsy-
+nede ikke går ind i læskærmen. 
+ 
+Hvis der er delt sti, anvendes løsning B eller C men uden opmærksomhedsfelter ud for midterdøren 
+(forudsætter, at der er tilstrækkelig taktil adskillelse mellem fortov og cykelsti jvf pkt. 3.1.6) 
+ 
+ 
+
+[PDF page 49 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+49 
+       
+Figur 3.38 Til venstre: 17 cm høj kantsten giver lettere ind- og udstigning for alle. Nørre Campus, 
+København. Bemærk taktil markering af sikkerhedszonen langs kantstenen, som anbefales ved BRT-
+stoppesteder. Farvekontrasten i ledelinjen er utilstrækkelig.  
+Til højre: Busstoppested i Odense, der viser en række af elementerne i vejledningen. 
+3.4.2 
+BRT- stoppesteder (Bus Rapid Transit) 
+ 
+Se vejregelhåndbog for Kollektiv Trafik og BRT.   afsnit 6.4.3. Udover hvad der anbefales ved almin-
+delige stoppesteder, anbefales en taktil markering af sikkerhedszonen nærmest kantstenen samt 
+en langsgående ledelinje på busperronen, hvis gangzonen er minimum 1,60 m bred, således at der 
+kan etableres et 80 cm bredt jævnt areal på den ene side af den og 50 cm på den anden 
+3.4.3 
+Stoppested for letbane 
+ 
+Se vejregelhåndbog for Standsningssteder for letbaner, afsnit 4. 
+Udover hvad der anbefales ved almindelige stoppesteder, anbefales et langsgående opmærksom-
+hedsfelt mod ind- og udstigningszonen (kantstenen) i en bredde på minimum 56 cm.  
+Der er retningsfelt både ved forreste og bagerste indgangsdør. (figur 4-4 i den nævnte håndbog) 
+ 
+ 
+Figur 3.39 Letbanestoppested i Aarhus. Der er en taktil markering langs sikkerhedszonen udformet 
+som et 30 cm bredt langsgående opmærksomhedsfelt, der erstatter ledelinjen. (Anbefalet bredde er 
+her 56 cm). Pladsen er snæver ud for teknikrum. 
+ 
+
+[PDF page 50 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+50 
+December 2017 
+3.5 
+RAMPER OG TRAPPER 
+Større højdeforskelle overvindes med ramper og trapper. Der bør altid være rampe, mens trapper 
+kan være et tilbud. I særlige situationer kan det overvejes at etablere elevator. 
+3.5.1 
+Ramper 
+ 
+Ramper bør udføres efter følgende anbefalinger: 
+ 
+Længdehældning 
+• 
+Anbefalet længdehældning 40‰ / 1:25 
+• 
+Maksimal længdehældning 50‰ / 1:20 
+• 
+Ved længdehældning over 40‰ / 1:25 anbefales håndlister og 1,5 m lange repos’er for hver 
+stigning på 50 cm. Værn anbefales desuden, hvis terrænfaldet til siden er stejlere end 1:5. Se 
+afsnit 3.5.3 
+ 
+Bredde 
+Anbefalet indvendig bredde (målt mellem håndlister): 1,5 m, i øvrigt afhængig af trafikmængden på 
+stedet. 
+ 
+ 
+Figur 3.40 Ramper og værn 
+3.5.2 
+Trapper 
+Trapper bør udføres efter følgende anbefalinger: 
+• 
+Anbefalet indvendig bredde (målt mellem håndlister): 1,5 m, i øvrigt afhængig af trafikmæng-
+den på stedet. 
+• 
+Max trinhøjde 15 cm 
+• 
+Min grund 30 cm. Trappen bør i øvrigt overholde ”trappereglen” for at sikre god komfort 
+• 
+Max. højde pr. løb 2 m. Ved trapper over 2 m indsættes reposer. 
+• 
+90 (80) cm dybt opmærksomhedsfelt ved toppen. Ved meget brede trapper, hvor en tydelig 
+ledelinje fører hen til trappen udføres opmærksomhedsfeltet i 90 cms bredde midt for ledelin-
+jen, ellers udføres opmærksomhedsfeltet i hele trappens bredde. 
+• 
+Markering af trinforkanter med kontrastfarve 
+
+[PDF page 51 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+51 
+ 
+ 
+Figur 3.41 Trappe  
+3.5.3 
+Håndlister og værn 
+ 
+Håndlister har til formål at hjælpe personer med nedsat fysisk styrke i at komme og ned ad ram-
+pen. De anvendes af personer der er blinde og svagsynede som naturlig ledelinje. 
+ 
+Værn har til formål at forhindre at personer kommer til skade ved at falde ned fra rampe, trappe, 
+eller f.eks. en terrasse. 
+ 
+De 2 elementer kombineres ofte i et gelænder. 
+ 
+Det anbefales, at der etableres 2 håndlister, hhv 80-90 og 60-70 cm over terræn. 
+Håndlister afsluttes før og efter en rampe/trappe med et vandret stykke på 30-40 cm. 
+Håndlister føres vandret over reposer. 
+Håndlister udføres med et cirkulært tværsnit på 40-50 mm (DS 105:2012) 
+ 
+Værn etableres, når der er risiko for at fald over 60 cm ned (DS 105:2012) 
+Værn anbefales udført 120 cm højt. 
+ 
+Værn udelades typisk på havnekajer og lignende steder, hvor fodgængerne må forvente, at der er 
+en faldrisiko, og hvor den direkte kontakt til vandet er vigtigt. Her anbefales i stedet hjulværn. 
+ 
+Hjulværn kan anvendes, når der er mindre end 60 cm ned eller ved havnekajer og lignende. 
+Anbefalet højde 15-20 cm. 
+ 
+Ledelinjer bør føre frem til håndlisten, ikke ramme midt på trappen, medmindre håndlisten er pla-
+ceret her. 
+ 
+
+[PDF page 52 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+52 
+December 2017 
+3.6 
+PARKERING 
+Tilgængelig parkering består af 2 komponenter: Antallet af handicapparkeringspladser og den fysi-
+ske udformning (størrelse og adgangsforhold) til disse. 
+ 
+I det følgende omtales 2 typer handicap-p-pladser: 
+• 
+”Almindelig bil” – dvs en standard personbil, hvor der er behov for større plads omkring bilen 
+• 
+Kassevogn 
+3.6.1 
+Antal  
+På parkeringsplads 
+På parkeringsanlæg udformes et passende antal parkeringspladser, så de kan anvendes af personer 
+med handicap, nærmest de primære rejsemål efter behov. Sådanne pladser skal være særligt af-
+mærkede og må kun benyttes til parkering af biler forsynet med parkeringskort for personer med 
+handicap (det tidligere invalidevognsskilt). Båse kan også i henhold til Færdselsloven, når særligt 
+tungtvejende hensyn taler for det, reserveres til en eller flere bestemte køretøjer, som anvendes af 
+personer med handicap.   
+Handicappladserne placeres så tæt på rejsemålet som muligt, om muligt max. 30 m til indgangs-
+dør/mål. 
+For at bestemme antallet af handicapparkeringspladser på en sammenhængende parkeringsplads 
+kan anvendes nedenstående tabel fra SBI-vejledning 230. 
+ 
+Parkeringsanlæggets størrelse 
+Handicappladser til alm. bil 
+[3,5x5,0 m] 
+Handicappladser til kassevogn 
+[4,5x8,0 m] 
+1-9 
+- 
+1 
+10-25 
+1 
+1 
+26-50 
+1 
+2 
+51-75 
+2 
+2 
+76-100 
+2 
+3 
+101-150 
+3 
+3 
+151-200 
+3 
+4 
+201-500 
+4 
+4 
+501-1000 
+4 
+5 
+Figur 3.42 Oversigt over antal handicappladser i forhold til parkeringsanlæggets størrelse, SBI an-
+visning 230. 
+ 
+Der bør dog altid tænkes på funktionen, ved f.eks. idrætshaller kan der være behov for parkering af 
+et større antal handicapbiler samtidig. 
+Gader 
+I f.eks. en butiksgade med længdeparkering kan det være svært at bruge tabellen.  
+Det anbefales også her, at der etableres et passende antal handicapparkeringspladser til kassevogn 
+pr. 20 P-pladser, og at pladserne søges placeret jævnt fordelt langs gaden. 
+ 
+ 
+
+[PDF page 53 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+53 
+3.6.2 
+Dimensionering 
+ 
+ 
+Figur 3.43 Dimensioner for handicapparkeringspladser på parkeringsplads (SBI) 
+ 
+Handicapparkeringspladser indrettes underhensyntagen til personer med bevægehandicaps plads-
+behov ved ind- og udstigning. 
+ 
+§ 193. Parkeringsbåse skal have dimensioner, så relevante køretøjer kan holde inden for båsen, jf. 
+bekendtgørelse om vejafmærkning. 
+Stk. 2. Bredden af parkeringsbåse for handicappede skal være mindst 3,5 m, Bredden kan dog 
+reduceres med op til 1 m, såfremt der findes tilstødende område af samme størrelse, der er an-
+vendeligt for udstigning. Parkeringsbåsen skal være så lang at relevante køretøjer kan holde inden 
+for båsen, jf. bekendtgørelse om vejafmærkning. 
+Stk. 3. Når der reserveres en handicapparkeringsplads til ét bestemt køretøj, kan vejmyndigheden 
+efter konkret vurdering fravige kravet om en min. bredde på 3,5 meter 
+Figur 3.44 Bekendtgørelse om anvendelse af Vejafmærkning §193.  
+ 
+På parkeringspladser 
+ 
+Handicapparkeringspladser udformes på følgende måde: 
+• 
+Pladser til kassevogn udformes med et brugsareal på 4,5 m x 8,0 m. Det ekstra areal anvendes 
+til manøvrering omkring lift, som kan være monteret på siden eller bagpå bilen. I kommende 
+ISO-standard øges denne længde til 9,0 m. 
+• 
+Pladser til almindelig bil udformes med et brugsareal på 3,5 m x 5,0 m. Den ekstra bredde på 1 
+m gør det muligt at flytte over i en kørestol eller bruge stokken ved siden af bilen. 
+• 
+Jævn fast belægning på parkeringspladsen, så det er muligt at køre med kørestol og rollator 
+• 
+Hvis handicapparkeringspladsen ved skiltning med registreringsnummer er reserveret en be-
+stemt bruger, kan pladsen være smallere, hvis den konkrete bruger ikke har behov for den eks-
+tra bredde. Pladsen kan i så fald ikke senere overgå til ordinær handicap-p-plads. 
+• 
+En frihøjde på 2,6 m på handicapparkeringspladser samt tilkørsler. I P-kældre kan dette typisk 
+ikke overholdes. Det bør her sikres, at der er tilstrækkeligt dimensionerede pladser uden for P-
+huset og tydelig skiltning til disse, evt med separate pladser for kassevogn uden for anlægget. 
+
+[PDF page 54 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+54 
+December 2017 
+• 
+Hvis der er niveauspring i adgangen fra parkeringsareal til andet areal, anlægges en rampe med 
+en hældning på max 100 ‰ / 1:10 og med en bredde på 1,5 m (min. 1,0 m), så den kan passe-
+res af personer i kørestol 
+• 
+Maks. hældning på parkeringspladser på 25 ‰ / 1:40 
+• 
+Afmærkning med tavle E 33 og E 23 er lette at få øje på og fortæller at pladsen er reserveret 
+• 
+Afmærkning med symbol V23 på kørebanen, jvf. Vejregler for afmærkning på kørebanen. 
+• 
+Undtagelsesvis kan handicapparkeringspladser udformes med en bredde på 2,5 m i tilfælde 
+hvor: 
+o 
+Båse placeres så de grænser op til arealer, der kan benyttes ved ind- og udstigning 
+(fodgænger- og opholdsarealer eller ganske svagt trafikerede kørearealer) 
+o 
+Hvor de fysiske forhold gør det hensigtsmæssigt, kan der etableres handicapparke-
+ringspladser med en bredde på 2,5 m plus 1 m, hvis disse placeres med direkte adgang 
+til et tilstødende fodgængerareal på mindst 1 m. det er en forudsætning, at det tilstø-
+dende areal friholdes for alle faste genstande og ligger i samme plan som handicap-
+parkeringspladsen uden lysning. 
+Parkering langs kantsten  
+En plads på 2,5 m x 8,0 m langs et fortov kan i hht Bekendtgørelse om anvendelse af Vejafmærk-
+ning §193 stk. 2 benyttes, hvis  
+• 
+Fortovet er tilstrækkelig bredt til en lift i siden, mindst 2 m. Der bør ikke være udstigning på 
+cykelsti.  
+• 
+Fortovskanten sænkes i en længde af 1,5 m ud for den bagerste del af pladsen. 
+ 
+ 
+Figur 3.45 Dimensioner for handicapparkeringspladser langs kantsten (SBI) 
+ 
+Ved parkeringsanlæg med betalingsparkering bør det sikres, at betalingsautomater ved indkørsel 
+eller på pladsen er udformet tilgængeligt. Det vil sige, at betjeningselementer er placeret mellem 
+80 og 110 cm over terræn (DS/ISO 21542 pkt. 6.9). 
+ 
+ 
+
+[PDF page 55 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+55 
+3.6.3 
+Cykelparkering 
+ 
+Ved større cykelparkeringsanlæg bør der sikres pladser reserveret til trehjulede cykler.  
+Disse markeres med skiltning. Der opstilles ikke stativer. Pladserne er vejledende dobbelt bredde af 
+en almindelig cykelparkering. 
+ 
+ 
+Figur 3.46 Eksempel på cykelparkering til ”handicap- og ladcykler” (foto Rambøll) 
+3.7 
+ANDRE EMNER 
+3.7.1 
+Bænke 
+ 
+Der anbefales etableret siddemuligheder for hver 100 m på mere befærdede fodgængerstrøg. Des-
+uden anbefales siddemuligheder ved pladser, legepladser og grønne områder, hvor ophold natur-
+ligt vil foregå. 
+ 
+ 
+Figur 3.47 Bænk med ryg- og armlæn(foto Rambøll) 
+ 
+Bænke anbefales udført med 
+• 
+Siddehøjde 40-45 cm 
+• 
+Armlæn 22-30 cm over sæde 
+• 
+Ryglæn 75-79 cm højt og med en hældning 105-1100 
+
+[PDF page 56 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+56 
+December 2017 
+ 
+Der bør være plads ved siden af bænken til kørestol eller barnevogn, så en gående og en kørestols-
+bruger kan sidde ned og holde hvil samtidig. Det anbefales, at mindst en tredjedel af siddemulighe-
+derne i et område udføres med ryg- og armlæn. 
+3.7.2 
+Stibomme 
+ 
+Stibomme bør placeres, så en kørestolsbruger uden problemer kan passere bommene, mens man 
+ikke bør kunne cykle igennem. 
+Se Figur 3.48 for dimensioner 
+Stibomme bør udføres med en vandret markering i 15-20 cms højde. 
+ 
+ 
+Figur 3.48 Stibomme, placering og dimensioner på en 3 m bred sti. Ved smallere stier skal afstande-
+ne justeres. 
+ 
+ 
+ 
+
+[PDF page 57 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+57 
+3.7.3 
+Beplantning 
+ 
+På strækninger friholdes en frihøjde på 2,5 m, og ved enkelte genstande f.eks. under trækroner, 
+grene m.m. friholdes en højde på mindst 2,2 m over gangarealet.  
+ 
+• 
+En græsrabat mod en jævn belægning som fliser og asfalt kan fungere som ledelinje. Hække er 
+mindre egnede pga. risikoen for grene i øjenhøjde, beskadigelse af øjnene og at blindestokke 
+sidder fast 
+• 
+Raslende løv kan fungere som lydgiver og hjælpe personer der er blinde og personer med ned-
+sat syn med at orienterer sig 
+• 
+Planter i højbede er lettere at komme tæt på for gangbesværede og personer i kørestol. En 
+egnet højde er 0,6 m.  
+• 
+Dufte fra planter og blomster kan være med til at understøtte orientering for personer der er 
+blinde og personer med nedsat syn, men være til gene for personer med allergi  
+• 
+Giftige eller meget tornede planter på legepladser undgås.  
+ 
+Inden for træer og buske er det især pollen fra hassel, el, elm og birk, der giver personer med 
+pollenallergi problemer i Danmark. Det er ikke ualmindeligt, at personer med allergi over for bir-
+kepollen også får høfebersymptomer pga. pollen fra andre vindbestøvede træer.  
+ 
+Generelt er det en god ide at vælge planter med insektbestøvning frem for vindbestøvning. Der 
+findes blandt andet forædlede insektbestøvede ask, men nogle af dem har meget stærkt lugtende 
+blomster – f.eks. Fraxinus ornus - som kan genere personer med astma eller følsomme luftveje. 
+Vælg i stedet en insektbestøvet ask uden stærkt lugtende blomster. 
+ 
+Alternativt kan det vælges at plante træer, der blomstrer sent i deres liv. F.eks. blomstrer ask og 
+bøg først, når de er 20-30 år gamle. Til den tid kan man så fælde træet og plante et nyt. 
+ 
+Mikrokløver tilhører ærteblomstfamilien og er ikke en græs, derfor giver den ikke problemer med 
+pollen for græspersoner med allergi. Mikrokløver er populært på golfbaner og fodboldbaner, men 
+kan også købes som f.eks. rullegræs. 
+ 
+Se endvidere astma -allergi-forbundets hjemmeside for mere detaljerede anbefalinger.  
+ 
+Kilde: Astma og Allergiforbundet 
+Figur 3.49 Vejledning omkring beplantning  
+ 
+ 
+
+[PDF page 58 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+58 
+December 2017 
+3.7.4 
+Belysning 
+ 
+Belysning udformes generelt jf. Håndbog om vejbelysning. Fodgængerområder belyses sådan, at 
+det er trygt at færdes i dem.  Langs strækninger etableres belysningen så den er jævn, med et blødt 
+lys. Stikrydsninger, trapper og ramper belyses stærkest, hvilket øger trygheden for alle. Særligt for 
+personer med nedsat syn er det en stor hjælp at gangbaner, trapper og ramper er tilstrækkelig 
+belyst.  
+ 
+Belysning kan være retningsgivende. Lygter og udendørs lamper kan anbringes i samme side af 
+stien, og placeret udenfor gangarealet, således at belysningen virker retningsorienterende. Belys-
+ningsarmaturer opstilles med en relativ lille afstand, f.eks. 10 m eller mindre.  
+ 
+Belysningen må ikke være blændende. Afskærmede lyskilder er med til at sikre, at lyset ikke blæn-
+der. Belysningen bør desuden tilrettelægges, så overgangen fra stærkt lys til mørke undgås.  
+ 
+Ved placering af lyskilden, skal der tages hensyn til mulige gener for beboere omkring fodgænger-
+området og utilsigtet skyggevirkning skal undgås. Specielt skal den indbyrdes placering af beplant-
+ning og belysning overvejes nøje, også med hensyntagen til en fuldt udvokset beplantning. Herud-
+over placeres: 
+ 
+• 
+Belysningsstandere uden for gangbaner. Ved fodgængerfelter og stikrydsninger kan belysnings-
+standere benyttes som markering af retningsændringer for personer der er blinde og personer 
+med nedsat syn 
+• 
+Vej- og stibelysning i samme side og afskærmes, så blænding undgås og således, at belysningen 
+leder trafikken i den rigtige retning.  
+3.7.5 
+Vandrende på tværs af gangbane 
+ 
+Vandrender på tværs af et fortov kan udgøre en betydelig gene for kørestols- og rollatorbrugere. 
+Optimalt etableres en rist over vandrenden. Hvis dette ikke er muligt, bør vandrenden være så flad 
+og afrundet som muligt.  
+ 
+             
+Figur 3.50 Eksempler på vandrender fra hhv Aarhus og Odense. 
+ 
+ 
+ 
+ 
+
+[PDF page 59 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+59 
+3.8 
+VEJARBEJDE 
+Vejarbejde markeres tydeligt både fysisk og visuelt ved hjælp af afmærkning og afspærring, som 
+opsættes i god afstand (mindst 1 m) fra udgravninger og således, at de forhindrer fodgængere i at 
+falde i udgravningerne. 
+ 
+  
+Figur 3.51 Afspærring under vejarbejde. Den viste løsning er ikke 100 % korrekt, da den nederste 
+vandrette bom sidder for højt. 
+ 
+Afspærringen udformes med vandrette bomme, forsynet med tværstriber i kontrastfarver, hen-
+holdsvis 10-20 cm og 70-80 cm over terræn. Diagonale afspærringer og afspærringer ved hjælp af 
+snore og bånd anvendes ikke. Der henvises i øvrigt til Vejregler for afmærkning af vejarbejder m.m.  
+ 
+Ved stilladsarbejde, der optager en del af gangbanen, omlægges en jævn erstatningsgangbane forbi 
+stilladsarbejdet. Der sikres en frihøjde på 2,2 m og stilladset forsynes med kontrastfarve. Erstat-
+ningsvejen må ikke forringe tilgængeligheden i forhold til forholdene før. Erstatningsvejen etable-
+res så den er tilgængelig. Graden af tilgængelighed kan dog tilpasses til projektets størrelse og va-
+righed. Ved anlægsarbejder kan der anlægges ledelinjer i termoplast. 
+ 
+ 
+
+[PDF page 60 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+60 
+December 2017 
+ TILGÆNGELIGHEDSREVISION 
+4
+Dette kapitel beskriver de grundlæggende principper for en tilgængelighedsrevision og er tænkt 
+som en lærebog for den uddannelse af tilgængelighedsrevisorer som Vejsektorens Efteruddannelse 
+har gennemført siden efteråret 2003. 
+ 
+Afsnittet erstatter det tilsvarende afsnit "Færdselsarealer for alle - Håndbog i tilgængelighed" fra 
+2013. 
+ 
+I denne udgave (2017) er beskrivelsen af tilgængelighedsrevision justeret i forhold til de erfaringer, 
+der er indsamlet siden introduktion af tilgængelighedsrevision i Danmark. Bl.a. indarbejdes en ræk-
+ke af anbefalingerne fra rapporten ”Evaluering af tilgængelighedsrevision”, marts 2013.  
+ 
+Desuden er den formelle beskrivelse af revisionsprocessen justeret, så en række afsnit og termer er 
+enslydende med de tilsvarende med Håndbog i Trafiksikkerhedsrevision, marts 2015. 
+ 
+Endelig er der udarbejdet en standardskabelon for tilgængelighedsrevision. Denne er indsat ba-
+gerst i håndbogen. 
+ 
+I dette afsnit anvendes begrebet tilgængelighed synonymt med begrebet universelt design. 
+ 
+4.1 
+INTRODUKTION 
+Tilgængelighedsrevision er en systematisk metode til granskning af projekter mht. tilgængelighed 
+efter samme principper som trafiksikkerhedsrevision. Formålet er at indarbejde tilgængelighed for 
+personer med funktionsnedsættelser i alle trafik- og anlægsprojekter, mens de er på tegnebrættet. 
+Det anbefales altid at udføre tilgængelighedsrevision tidligt i et projekt, og flere gange i løbet af 
+projektforløbet. En vejmyndighed kan beslutte, at der som standard skal udføres tilgængeligheds-
+revision på anlægsprojekter over en vis størrelse. 
+ 
+For at tage højde for at visse forhold bør vurderes på forskellige stadier af et projektforløb, er til-
+gængelighedsrevision opdelt i en række revisionstrin eller blot trin, der tager udgangspunkt i de 
+almindelige planlægnings-, projekterings- og udførelsesfaser. 
+ 
+Der er traditionelt en bygherre og en projekterende i et vej- eller trafikprojekt. Ved anvendelse af 
+tilgængelighedsrevision indføres to yderligere parter: Tilgængelighedsrevisoren/revisoren og bru-
+gerne.  
+ 
+4.1.1 
+Hvad er en tilgængelighedsrevision? 
+Ved en tilgængelighedsrevision kvalitetssikres projektet mht. tilgængelighed for personer med 
+funktionsnedsættelser. Der foretages en systematisk granskning af evt. barrierer og uhensigtsmæs-
+sige forhold, som kan medføre forringet tilgængelighed. Derudover foretages der en besigtigelse af 
+området. Projektet gennemgås ud fra behovet for alle grupper af personer med funktionsnedsæt-
+telser, den nyeste viden på området samt vejreglerne, og der udarbejdes forslag til løsninger, som 
+kan øge tilgængeligheden. 
+ 
+
+[PDF page 61 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+61 
+ 
+Figur 4.1 Måling af rampehældning (måling her i %, skal omregnes til ‰) og lysrefleksionsværdi på 
+en besigtigelse (fotos Rambøll). 
+ 
+Tilgængelighedsrevision er ikke ensbetydende med en godkendelse af projektets tekniske kvalitet 
+som sådan, men omfatter kun en vurdering af de tilgængelighedsmæssige konsekvenser. Øvrige 
+forhold i projektet, som f.eks. trafiksikkerhed, granskes ikke, men bør afdækkes på anden vis, f.eks. 
+gennem en trafiksikkerhedsrevision.  Selvom en tilgængelighedsrevision ikke specifikt omfatter 
+trafiksikkerhedsmæssige forhold, må den på ingen måde udmunde i løsningsforslag eller anbefalin-
+ger, der kan være til skade for trafiksikkerheden. 
+ 
+Såvel tilgængeligheds- som trafiksikkerhedsrevision skal ses som tilbud til vejsektorens parter. Revi-
+sionssystemerne kan sikre at projekter lever op til de krav og forventninger, som samfundet og 
+trafikanterne stiller til nyanlagte og renoverede vejanlæg. Beslutningen om hvorvidt der skal udfø-
+res tilgængelighedsrevision og/eller trafiksikkerhedsrevision, samt i hvilken rækkefølge 
+de i givet fald bør ske, påhviler vejprojektets bygherre. 
+ 
+4.1.2 
+Tilgængelighedsrevision og trafiksikkerhedsrevision 
+Trafiksikkerhedsrevision er det (hidtil) eneste tilsvarende revisionssystem på trafikområdet.  
+Procedure og metodik i de to systemer er så vidt muligt harmoniseret mht. roller, udførelsestrin og 
+begreber, men der er enkelte forskelle, bl.a. at brugerorganisationerne optræder som en part forud 
+for en tilgængelighedsrevision. 
+Der vil ofte ikke være væsentlige uoverensstemmelser mellem anbefalingerne fra trafiksikkerheds-
+revision og tilgængelighedsrevision, men de to revisioner udføres uafhængigt af hinanden. Bygher-
+ren kan i praksis vælge at udføre de to revisioner samtidig, hvis det er en fordel i det pågældende 
+projekt. Resultatet af revisionerne bør præsenteres i to separate rapporter. 
+Da der kan være forhold, som vægtes forskelligt i de to revisionstyper, anbefales det, at samme 
+person ikke gennemfører trafiksikkerhedsrevision og tilgængelighedsrevision på samme projekt og 
+på samme projektstadie. Det er bygherres afgørelse, hvorvidt denne anbefaling følges. 
+ 
+4.1.3 
+Hvem kan foretage en tilgængelighedsrevision? 
+En tilgængelighedsrevision skal gennemføres af en eller flere uddannede tilgængelighedsrevisorer. 
+Revisoren skal være uafhængig i forhold til projektet og uvildig i forhold til projekterende. 
+
+[PDF page 62 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+62 
+December 2017 
+ 
+Ved en tilgængelighedsrevision må revisoren derfor ikke deltage i projekteringen - eller på nogen 
+måde være tilknyttet den afdeling, som forestår udarbejdelsen af projektet. Desuden skal revisoren 
+ikke afveje tilgængeligheden i forhold til anlægsøkonomi, fremkommelighedshensyn, mv. - det er 
+en opgave for bygherren og den projekterende.  
+ 
+Revisorernes uafhængighed er et centralt princip i metoden. En tilgængelighedsrevisor 
+skal desuden ikke sætte spørgsmålstegn ved et projekts berettigelse, men alene belyse dets tilgæn-
+gelighedsmæssige konsekvenser og tilstræbe, at projektet med de givne forudsætninger bliver så 
+tilgængeligt som muligt. 
+ 
+Uafhængighed 
+ 
+En tilgængelighedsrevisor defineres som uafhængig i et projekt, når revisoren ikke har deltaget i 
+planlægningen, projekteringen eller driften eller på anden måde har været nærmere involveret i 
+det pågældende projekt. 
+ 
+Bygherren kan skærpe disse krav og eksempelvis opstille forudsætninger om, at revisor ikke må 
+komme fra samme organisation som projekterende og/eller bygherre. 
+ 
+Det er nødvendigt, at en tilgængelighedsrevisor er beskæftiget med og har erfaring med tilgænge-
+lighed i det udendørs miljø. Desuden bør en revisor have viden om projektering og anlæg af trafik-
+arealer. En tilgængelighedsrevisor er desuden forpligtiget til at holde sin viden ajour.  
+Herudover skal vedkommende have gennemført en uddannelse og bestået eksamen som tilgænge-
+lighedsrevisor. På Vejdirektoratets hjemmeside www.vejsektoren.dk findes en liste over uddanne-
+de tilgængelighedsrevisorer.  
+ 
+En vejbestyrelse kan fastlægge, at en tilgængelighedsrevision skal foretages på Trin 1 til Trin 5, af 
+lokale system- eller projekthensyn, skal foretages af den samme revisor.  
+ 
+4.1.4 
+Hvornår gennemføres en tilgængelighedsrevisionen? 
+Når projekter skal revideres er der som regel forhold, som bør påtales meget tidligt i projektforlø-
+bet, hvis de skal kunne indarbejdes. Det drejer sig f.eks. om forhold, der afhænger af principielle 
+beslutninger mht. hvilke løsninger, der lægges til grund for den videre projektering og som efterføl-
+gende er meget vanskelige at omgøre. Det kan f.eks. være valg mellem forskellige vej- eller kryds-
+udformninger, eller overordnede principper for indretning af trafikterminaler 
+o. lign. 
+ 
+Omvendt er der også forhold, der kræver, at projektet har en relativ stor detaljeringsgrad, før man 
+kan vurdere og tage stilling til dem, og som derfor først bør behandles sent i projektforløbet. Det 
+kan f.eks. være valg af materialer, kotemæssige forhold og den nøjagtige placering af inventar. 
+Derfor er det som regel en fordel, hvis tilgængelighedsrevision gennemføres flere gange i projekt-
+forløbet. For at tage højde for dette er tilgængelighedsrevision opdelt i en række revisionstrin, der 
+tager udgangspunkt i de almindelige projekterings- og udførelsesfaser. Man kan vælge at udføre 
+tilgængelighedsrevision på alle trin eller på enkelte af dem afhængig af projektets størrelse og 
+kompleksitet. Trin, faser og krav til baggrundsmateriale er beskrevet i afsnit 4.3. Terminologien er 
+den samme, som benyttes ved trafiksikkerhedsrevision. 
+ 
+
+[PDF page 63 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+63 
+4.2 
+PRINCIPPER OG ROLLEFORDELING 
+4.2.1 
+Hvilke parter er der i en revision 
+En tilgængelighedsrevision bør forløbe i et samspil mellem 4 adskilte parter, der har foruddefinere-
+de roller på faste stadier i forløbet. De parter, hvis roller og ansvarsområder som indgår i revisions-
+arbejdet er beskrevet i det følgende: 
+ 
+ 
+Bygherre/driftsherre 
+o 
+Bestiller og finansierer projektet.  
+o 
+Er ansvarlig for projektets forudsætninger og gennemførelse af brugerbehovsanalyser 
+o 
+Fastlægger at der foretages en tilgængelighedsrevision af projektet 
+o 
+Afgør uenigheder mellem den projekterende og revisor 
+o 
+Bygherre afgør, om der skal foretages en behovsanalyse, herunder inddragelse af bru-
+gergrupperne. 
+ 
+ 
+Projekterende 
+o 
+Udarbejder projektet i overensstemmelse med forudsætningerne 
+o 
+Er ansvarlig for bestilling og gennemførelse af revisionen, og for at ændre projektet i  
+   overensstemmelse med revisionens anbefalinger 
+o 
+Skal i tilfælde af uenighed forelægge sagen for bygherren til afgørelse 
+ 
+ 
+Tilgængelighedsrevisoren 
+o 
+Besigtiger lokalitet  
+o 
+Gransker projektet   
+o 
+Påpeger barrierer og problemer mht. tilgængelighed i projektet 
+o 
+Beskriver eventuelle løsningsforslag 
+o 
+Erklærer revisionen for afsluttet 
+ 
+ 
+Brugerorganisationer, f.eks. ældreråd og kommunale handicapråd 
+o 
+Medvirker til at afdække lokale behov og problemstiller som grundlag 
+o 
+Orienteres om revisionens resultat under afhandling 
+o 
+De skal ikke tage stilling til den konkrete projektudformning 
+ 
+ 
+Figur 4.2 De involverede parter i en tilgængelighedsrevision. 
+ 
+
+[PDF page 64 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+64 
+December 2017 
+Bygherres rolle og ansvar 
+Bygherren er den, som bestiller projektet hos den projekterende, og som betaler og ejer det bestil-
+te projekt. Det er bygherren, eller dennes repræsentant (f.eks. en bygherrerådgiver), der definerer 
+projektets forudsætninger og som herigennem fastlægger, at der skal gennemføres en ekstern 
+tilgængelighedsrevision af projektet. 
+ 
+Private bygherrer kan ikke tilsidesætte godkendende myndigheders vilkår for udførelse af et pro-
+jekt, herunder krav om gennemførelse af en tilgængelighedsrevision.  
+ 
+Bygherren har ansvaret for, om der i de indledende projektfaser gennemføres en brugerbehovs-
+analyse, hvor de lokale brugerorganisationer kan bidrage med at identificere lokale behov og pro-
+blemstillinger for personer med funktionsnedsættelser. I tilfælde af uenighed mellem den projekte-
+rende og tilgængelighedsrevisoren træffer bygherren afgørelsen. Bygherren får forelagt uenighe-
+den og meddeler skriftligt sin beslutning til den projekterende og revisoren. Ved revision på trin 5 
+(drift) varetages denne rolle af driftsherren. 
+ 
+Projekterendes rolle og ansvar 
+Den projekterende er den organisation, afdeling eller det firma, der forestår udarbejdelsen af pro-
+jektmaterialet i overensstemmelse med de forudsætninger, som er fastlagt af bygherren. Den pro-
+jekterende har ansvaret for at tilgængelighedsrevisionen bestilles og gennemføres samt, at de nød-
+vendige projektændringer gennemføres ud fra revisorens anbefalinger og/eller bygherrens 
+afgørelser. 
+ 
+Den projekterende har ansvaret for at revisionsgrundlaget, det vil sige det materiale, som ligger til 
+grund for tilgængelighedsrevisorens granskning, er fyldestgørende i forhold til forudsætningerne og 
+projektets stade. Udover projektmaterialet bør revisionsgrundlaget også omfatte resultatet af bru-
+gerbehovsanalysen. Se afsnit 4.3 for hvilket tegningsmateriale, der bør indgå i de forskellige revisi-
+onstrin. 
+ 
+Den projekterende skal desuden tage stilling til revisionskommentarerne, og skal forelægge evt. 
+uoverensstemmelser mellem projekterende og revisor for bygherren til afgørelse. I driftsfasen er 
+det den pågældende vejbestyrelses driftsorganisation, som har ansvaret for, at der gennemføres 
+revision på trin 5 af vedligeholdelses- og ombygningsarbejder, samt at revisionens resultat medde-
+les til driftsherren. 
+ 
+Revisors rolle og ansvar 
+Tilgængelighedsrevisoren er den uafhængige person der gransker projektmaterialet. Revisoren har 
+ansvaret for at gennemgå hele revisionsgrundlaget ud fra den bedste viden om tilgængelighed og 
+ud fra alle grupper af personer med funktionsnedsættelser. Dette gøres blandt andet ud fra en 
+besigtigelse af projektområdet. 
+ 
+Revisoren skal påpege alle forhold, som kan give anledning til forringet tilgængelighed i form af 
+beskrivelser, der omfatter begrundelse af problemet samt forslag til afhjælpning/forbedring. Til-
+gængelighedsrevisoren kontrollerer om de standarder og normer vedr. tilgængelighed, som blandt 
+andet er indeholdt i vejreglerne, er overholdt. At der er sammenhæng i mellem de enkelte løsnin-
+ger, således at alle brugere gives mulighed for at foretage en sammenhængende rejse mellem alle 
+relevante mål. Desuden skal revisoren kontrollere om de lokale brugerbehov, som er fastlagt i bru-
+gerbehovsanalysen, er tilgodeset. Herudover skal revisoren påpege evt. muligheder for at skabe 
+
+[PDF page 65 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+65 
+yderligere forbedringer, som kan etableres inden for projektets rammer, f.eks. ved en ændret ud-
+formning eller et alternativt materialevalg, også selv om disse ikke er fastsat i vejreglerne. 
+ 
+Brugernes rolle 
+Inden projektet udarbejdes bør brugerorganisationer og -råd, f.eks. lokale handicapråd og lokale 
+ældreråd samt den lokale afdeling af Danske Handicaporganisationer, medvirke til at afdække loka-
+le brugergruppers behov gennem en brugerbehovsanalyse. Behovsanalysen, som forestås af byg-
+herren, skal omfatte alle relevante brugergrupper. Ud over kontakt og interview med ældre- og 
+handicap-organisationerne samt de lovbefæstede ældreråd og handicapråd, som bør findes i en-
+hver kommune, kan også skoler, institutioner, ældrecentre og det lokale politi inddrages i analysen. 
+Resultatet af behovsanalysen bør indgå som en del af grundlaget for tilgængelighedsrevisionen.  
+ 
+Revisoren kan overvære et sådant møde, men må ikke deltage i mødet som en part. Revisoren må 
+ikke egenhændigt tage kontakt til de lokale brugerorganisationer, dette påhviler bygherren. 
+ 
+Hvis der ikke foreligger en brugerbehovsanalyse, skal revisoren gøre bygherren og den projekte-
+rende skriftligt opmærksom herpå, og opfordre til at brugerbehovsanalysen gennemføres inden 
+revisionen iværksættes. Det kan f.eks. ske gennem et møde mellem bygherren, den projekterende 
+og de lokale brugerorganisationer. Alternativt kan revisoren anbefale, at brugerbehovsanalyse 
+udføres i næste projektfase, så den foreligger til næste revisionstrin. 
+ 
+Hverken ved selve tilgængelighedsrevisionen eller ved projekteringen skal lokale brugerorganisati-
+oner tage stilling til den konkrete, fysiske udformning. Det skyldes, at lokale tillidsfolk og bruger-
+grupper ikke altid har den fornødne uddannelse eller baggrundsviden til at varetage alle bruger-
+gruppers behov. Revisorens anbefalinger bør derfor altid tage udgangspunkt i anvisninger, der byg-
+ger på velafprøvede og godkendte standardløsninger. Derved kan det sikres, at projektets udform-
+ning giver den fornødne tilgængelighed for alle berørte grupper. 
+ 
+I forbindelse med revisionens afhandling anbefales det, at brugerorganisationerne orienteres om 
+revisionens resultat. Dette kan f.eks. ske gennem kopi af revisionsrapport og øvrig dokumentation 
+under afhandlingen, eller på et orienterende møde mellem bygherre og brugerorganisationer, når 
+revisionen er afsluttet. Herved opnår brugerorganisationer indsigt i de løsninger som gennemføres, 
+og muligheden for fremtidig dialog fremmes. 
+ 
+ 
+Figur 4.3 Diagram over projektforløb forud for en tilgængelighedsrevision. 
+ 
+ 
+ 
+
+[PDF page 66 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+66 
+December 2017 
+4.3 
+DE 5 REVISIONSTRIN 
+Det vil næsten altid være en fordel at foretage tilgængelighedsrevision flere gange i et projektfor-
+løb. På små eller meget specielle vej- eller trafikprojekter kan det dog være tilstrækkeligt at revide-
+re projektet en enkelt gang. 
+ 
+Det vil ofte være fordelagtigt at Igangsætte tilgængelighedsrevision så tidligt som muligt i projekt-
+forløbet. Der vil ofte være forhold, som bør påtales meget tidligt i projektforløbet, hvis de skal kun-
+ne ændres. Ved anlæg af nye veje er det f.eks. oplagt at foretage en tilgængelighedsmæssig vurde-
+ring af den valgte linjeføring, krydstyper, -placering og -antal, inden de enkelte kryds projekteres og 
+revideres i detaljer. 
+ 
+Omvendt er der også forhold, der kræver, at projektet har en relativ stor detaljeringsgrad, før de 
+kan vurderes, og som derfor først kan behandles sent i projektforløbet. Det kan f.eks. være kote-
+mæssige forhold, nøjagtig placering af vejudstyr, kørebane- og tavleafmærkning, vejbelægning m.v. 
+ 
+For at tage højde for, at visse forhold bør vurderes på forskellige stadier af et projektforløb, er til-
+gængelighedsrevision opdelt i fem revisionstrin, der tager udgangspunkt i de almindelige projekt-
+faser for vej- og trafikprojekter. De tre første trin vedrører projektet, mens det endnu er på tegne-
+bordet. De to næste trin vedrører projektet, efter det er udført. Sammenhængen mellem projektfa-
+ser og de tilhørende projektaktiviteter er nærmere beskrevet i "Projekteringsvejledning for vejan-
+læg i byområder", som er tilgængelig på www.vejregler.dk. 
+ 
+ 
+Figur 4.4 Oversigt over revisionstrinene. 
+ 
+ 
+
+[PDF page 67 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+67 
+4.3.1 
+Trin 1 – Plan og idéoplæg 
+ 
+I planlægningsfasen gennemgås region-, kommune-, lokalplaner, trafikale handlingsplaner samt 
+idéoplæg for: Arealudlæg til og overordnet indretning af fodgængerområder, hvilemuligheder, 
+adgangsforhold, parkeringsmuligheder og kollektiv trafikbetjening. Herudover kontrolleres det,  
+om der er taget højde for alle aktuelle brugergrupper. 
+ 
+Granskningsmaterialet bør indeholde: 
+• 
+Brugererfaringer fra alle relevante brugerorganisationer  
+• 
+Handlingsplaner 
+• 
+Kommuneplan/regionsplan der viser relevante rejsemål i forhold til projektet 
+• 
+Situationsplan der viser indretningen af fodgængerområder, herunder belægning  
+• 
+Oversigtplaner der viser sammenhængen mellem projektområde og det omkring liggende. 
+ 
+Tilgængelighedsrevisoren skal ikke sætte spørgsmålstegn ved projekteringsgrundlaget eller revur-
+dere strategiske spørgsmål. Revisionen skal belyse tilgængeligheden i det projektgrundlag der fore-
+ligger.  
+ 
+ 
+Figur 4.5 Eksempel på problemer og løsninger på revisionstrin 1 
+ 
+
+[PDF page 68 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+68 
+December 2017 
+4.3.2 
+Trin 2 – Skitseprojekt 
+ 
+I forslagsfasen gennemgås skitseprojektet for f.eks.: Gangbanebredder, mulighed for at etablere 
+ledelinjer og opmærksomhedsfelter, krydsningsmuligheder, handicapparkering (antal, placering, 
+bredder og belægning), ramper og trapper (stigning, placering og bredder), principper for valg og 
+placering af inventar, skiltning, beplantning, belysning og belægning samt muligheder for trafikant-
+information. 
+ 
+Granskningsmaterialet bør indeholde: 
+ 
+ 
+Eventuelt tidligere tilgængelighedsrevisioner, med tilhørende svar 
+ 
+Brugerbehovsanalyse 
+ 
+Situationsplaner, inventar 
+ 
+Belægningsplan 
+ 
+Skilteplan 
+ 
+Beplantningsplan 
+ 
+Belysningsplan. 
+ 
+  
+Figur 4.6 Eksempel på problemer og løsninger på revisionstrin 2. 
+ 
+
+[PDF page 69 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+69 
+4.3.3 
+Trin 3 – Detailprojekt 
+ 
+I detailprojektfasen gennemgås detailprojekt og evt. udbudsmateriale, inden det færdiggøres, for:  
+Materialer (jævnhed og overflade), ledelinjer og opmærksomhedsfelter, længde- og tværfald, kant-
+stenslysning samt kantstensafgrænsning på strækninger, krydsningsmuligheder (hældninger, lys-
+ning og markering), belysningsniveau, afstand til inventar, skiltning og beplantning, samt foran-
+staltninger i forhold til personer med funktionsnedsættelser, mens anlægsarbejdet pågår. 
+ 
+Granskningsmaterialet bør indeholde: 
+ 
+ 
+Eventuelt tidligere tilgængelighedsrevisioner, med tilhørende svar 
+ 
+Brugerbehovsanalyse 
+ 
+Situationsplaner, inventar 
+ 
+Belægningsplan 
+ 
+Skilteplan 
+ 
+Beplantningsplan 
+ 
+Belysningsplan 
+ 
+Koteplan 
+ 
+Afmærkningsplan under ombygning/anlæg. 
+ 
+ 
+Figur 4.7 Eksempel på problemer og løsninger på revisionstrin 3. 
+ 
+
+[PDF page 70 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+70 
+December 2017 
+4.3.4 
+Trin 4 - Ibrugtagning  
+ 
+Når udførelsen af anlægget er delvist påbegyndt gennemgås det om fodgængerarealer omkring 
+udgravninger o. lign er tilstrækkeligt afmærket og afspærret samt om evt. anviste ruter for fod-
+gængere er fri for risikoelementer eller barrierer. 
+ 
+Herudover granskes udførelse af f.eks. ramper, nedsænkede kantsten, gangbanebelægninger o. 
+lign. Derved kan evt. fejl opfanges tidligt under udførelsen og udbedres i forbindelse med afslut-
+tende arbejder. Samtidig undgås gentagne fejltagelser ved den resterende entreprise og evt. efter-
+følgende etaper.  
+ 
+Efter anlægget er udført gennemgås det umiddelbart inden ibrugtagelsen mht. om: Fodgængerare-
+aler er fri for forhindringer og udformet med jævne belægninger. Om der er naturlige ledelinjer, 
+eller om særligt anlagte ledelinjer og opmærksomhedsfelter er anlagt konsekvent og ikke ender 
+”blindt”. Samtidig sikres det, at ramper og nedsænkede kantsten er udført korrekt og ved et til-
+strækkeligt antal krydsningspunkter samt om inventar og vejudstyr er placeret hensigtsmæssigt. 
+ 
+Orientering af personer med funktionsnedsættelser kan have stor betydning for deres brug af an-
+lægget. Især personer der er blinde og personer med nedsat syn har behov for information om og 
+evt. afprøvning af den nye udformning, da de skal lære betydningen af f.eks. særlige ledelinjer, 
+opmærksomhedsfelter og lydsignaler. Denne opgave påhviler bygherren, men revisoren bør i for-
+bindelse med ibrugtagning kontrollere, hvorvidt denne opgave er udført. Hvis ikke det er tilfældet, 
+bør revisoren påpege dette i revisionsrapporten. 
+ 
+ 
+Figur 4.8 Eksempel på problemer og løsninger på revisionstrin 3. 
+ 
+
+[PDF page 71 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+71 
+4.3.5 
+Trin 5 - Overvågning 
+ 
+I driftsfasen foretages en gennemgang af eksisterende anlægs funktionalitet i forbindelse med vej-
+arbejder, ombygninger og midlertidige omlægninger.  
+ 
+Blandt andet undersøges det om: 
+ 
+ 
+De nødvendige foranstaltninger, mens arbejdet pågår (afspærringer, 
+skiltning, mv.), ikke er til gene eller fare for personer med funktionsnedsættelser  
+(specielt personer der er blinde og personer med nedsat syn) 
+ 
+Anlægget opfylder de nødvendige krav i forhold til tilgængelighed, når 
+det retableres 
+ 
+Der kan opnås yderligere forbedringer gennem mindre ændringer af anlæggets ud-
+formning, når det retableres. 
+ 
+Herudover kan der foretages enkeltstående eller periodiske gennemsyn af eksisterende anlæg med 
+henblik på at kortlægge evt. barrierer. Et sådant gennemsyn kan efterfølgende benyttes som 
+grundlag for udarbejdelse af forslag til renovering eller forbedring af det eksisterende anlæg. 
+ 
+ 
+Figur 4.9 Eksempel på problemer og løsninger på revisionstrin 5. 
+ 
+ 
+
+[PDF page 72 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+72 
+December 2017 
+4.4 
+SÅDAN FOREGÅR EN TILGÆNGELIGHEDSREVISION 
+Tilgængelighedsrevision består af de tre delelementer: bestilling, granskning og afhandling.  
+ 
+Figur 4.10 viser i korte træk, hvad de tre delelementer omfatter. Som følge af procedurens enkle 
+form vil den kunne indpasses i enhver vejforvaltning og projekt - uanset projektets omfang og ka-
+rakter. 
+ 
+Fase 
+Aktiviteter 
+Bestilling 
+Den projekterende kontakter efter aftale med bygherren en revisor, bestiller en 
+revision og fremsender det nødvendige materiale. 
+Granskning 
+Revisoren gransker det udleverede materiale, udpeger eventuelle problematiske 
+dele af projektet og udarbejder løsningsforslag. Resultatet samles i en rapport, 
+der afleveres til den projekterende. Den projekterende fremsender til bygherren. 
+Afhandling 
+Den projekterende meddeler skriftligt revisoren sin stillingtagen. Den projekte-
+rende forelægger eventuelle tilbageværende uenigheder skriftligt for bygherren, 
+som tager stilling og meddeler sin afgørelse skriftligt til den projekterende med 
+kopi til revisor. Den projekterende beskriver herefter skriftligt ændringer i projek-
+tet for revisoren, som efterfølgende erklærer revisionen for afsluttet til den pro-
+jekterende. 
+Figur 4.10 Parternes aktiviteter i forbindelse med en tilgængelighedsrevision. 
+ 
+Figur 4.11 viser en tilgængelighedsrevisions fremdrift. Når et projekt har gennemgået en revision, 
+fortsætter den projekterende projektet, indtil det evt. skal gennemgå revision igen på næste revisi-
+onstrin - f.eks. fra skitse- til detailprojektering. Herefter starter processen forfra. 
+ 
+Tilgængelighedsrevision er en formel proces, der skal dokumenteres med afrapportering og even-
+tuelle mødereferater. Alle revisionens kommentarer og efterfølgende afgørelser bør således være 
+skriftlige. Dokumentationsansvaret ligger hos den projekterende, men bør være dækket af en revi-
+sionsrapport. 
+ 
+I praksis kan det anbefales at revisor og den projekterende er i dialog undervejs i processen. Denne 
+kontakt kan også inkludere en fælles besigtigelse. 
+ 
+Som hjælp til dokumentationen kan benyttes det revisionsskema, som er indsat i afsnit 5.2. Skema-
+et kan bruges som rekvisition ved bestillingen af revision og som dokumentation af selve revisions-
+processen. Den projekterende kan således bruge skemaet til at styre og sammenfatte sagsforløbet 
+på det pågældende revisionstrin og derved dokumentere den tilgængelighedsmæssige kvalitetssik-
+ring af projektet. Afgørelser fra projekterende og bygherre kan evt. skrives ind i revisionsrapporten 
+som en del af dokumentationen. 
+ 
+
+[PDF page 73 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+73 
+ 
+Figur 4.11 Diagram over revisionsprocessen med rollefordeling og ansvarsområder for hver af de 
+faser, som indgår på et vilkårligt revisionstrin. Pilene angiver, hvornår der kommunikeres mellem 
+parterne. 
+ 
+4.4.1 
+Bestilling 
+ 
+Inden projekteringen iværksættes, fastlægger bygherren eller dennes repræsentant forudsætnin-
+gerne for projektet, herunder om der skal gennemføres en tilgængelighedsrevision, og på hvilke 
+trin. Dernæst bestilles projektet hos den projekterende. Den projekterende udarbejder projektma-
+terialet på baggrund af de givne forudsætninger. 
+ 
+Den projekterende kontakter en tilgængelighedsrevisor, og der indgås en aftale om revision, hvori 
+det præcist angives, hvad der skal revideres. 
+ 
+Det er den projekterende, der har initiativet - uanset om revisoren er valgt af den projekterende 
+selv eller er udpeget af bygherren. Bestillingen kan eventuelt foretages ved hjælp af en rekvisition, 
+ligesom de nærmere omstændigheder for revisionen kan bekræftes i en skriftlig aftale. Afsnit 5.1 
+viser et eksempel på et aftaleskema. 
+
+[PDF page 74 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+74 
+December 2017 
+Inden granskningen af projektmaterialet påbegyndes, påhviler det revisoren hurtigst muligt at ori-
+entere sig i materialet og kontrollere, om alle relevante oplysninger er til rådighed. Hvis revisoren 
+har brug for supplerende oplysninger, indhentes disse hos den projekterende. 
+4.4.2 
+Granskning 
+ 
+Tilgængelighedsrevisor gransker projektmaterialet, og det anbefales at foretage en besigtigelse - 
+gerne sammen med den projekterende. Revisor kan desuden benytte sig af tilgængelige luftfotos, 
+gadevisningsprogrammer m.v. 
+4.4.3 
+Tjeklister 
+Som hjælp til granskningen kan benyttes relevante tjeklister for pågældende revisionstrin og pro-
+jekttype. Der er udarbejdet tjeklister for de fem revisionstrin og for forskellige vejudformninger. 
+tjeklisterne indeholder væsentlige problemstillinger, som kan påvirke tilgængeligheden i et projekt, 
+og kan findes som et separat bilag til håndbogen (kapitel 8). 
+ 
+Det skal bemærkes, at tjeklisterne ikke er fuldstændigt dækkende for alle forhold med tilgængelig-
+hedsmæssig relevans. Det er altid op til revisoren at sikre, at alle relevante forhold inddrages.  
+ 
+Tilgængelighedsrevision er ikke lig med en afkrydsning af tjeklisterne, men tjeklisterne kan f.eks. 
+anvendes i slutningen af granskningen som kontrol af, at vigtige sikkerhedsmæssige forhold ikke er 
+udeladt af vurderingen. Det anbefales at udfyldte tjeklister vedlægges revisionen som bilag. 
+ 
+4.5 
+REVISIONSRAPPORT 
+Revisionsrapporten bør indeholde følgende afsnit 
+ 
+ 
+Anledning - baggrund for revisionen, projektets titel, afgrænsning og revisionstrin, hvem 
+der er revisor, bygherre, projekterende samt om der tidligere har været gennemført til-
+gængelighedsrevision (og/eller trafiksikkerhedsrevision) 
+ 
+Revisionsgrundlag - tegningsmateriale og notater med titel og datering, resultat af bruger-
+inddragelse (henvisning til notat, referat eller lign.) samt dato for besigtigelse 
+ 
+Revisorens kommentarer - problemer med tilhørende løsningsforslag og bemærkninger 
+med tilhørende anbefalinger) 
+ 
+Bilag - fotos, markerede problemsteder på tegninger og principskitser 
+ 
+Revisionspåtegning - med revisorens underskrift, når revisionen er erklæret afsluttet. 
+ 
+Der henvises til forslag til skabelon, der er indsat efterfølgende i håndbogen (afsnit 9) 
+ 
+4.5.1 
+Opbygning af revisionskommentarerne 
+ 
+Problematiske dele af projektet identificeres og markeres på f.eks. tegninger. De fundne problemer 
+beskrives, struktureres og dokumenteres skriftligt.  
+ 
+Revisionen bør normalt ikke genoptage en diskussion, som allerede er afgjort - f.eks. ved bygher-
+rens mellemkomst - på et tidligere trin, med mindre der siden sidste revision er foretaget projekt-
+ændringer, der på ny gør diskussionen relevant, eller tilgængelighedsproblemer er af et sådant 
+omfang at ændringer nødvendigvis bør genovervejes.  
+ 
+
+[PDF page 75 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+75 
+Revisionskommentarerne bør struktureres i flere niveauer:  
+ 
+Generelle kommentarer, som omfatter forhold der gælder for projektet som helhed. 
+ 
+Specifikke kommentarer, som omfatter forhold, der er gældende for bestemte dele af projektet. 
+ 
+Hvert punkt under ovenstående afsnit er yderligere inddelt i problemer med forslag løsninger og 
+bemærkninger med anbefalinger. 
+ 
+Problemer 
+Er forhold i projektet som kan dokumenteres at: 
+ 
+Medføre egentlige barrierer eller væsentlige uhensigtsmæssigheder for personer med funkti-
+onsnedsættelser 
+ 
+Stride mod gældende normer og vejledninger i vejreglerne eller mod nyeste viden vedr. til-
+gængelighed for alle.  
+ 
+Problemer bør føre til ændringer af projektet, der kan eliminere eller mindske problemet.  
+ 
+Løsningsforslag 
+Til hvert problem skal der beskrives et forslag, som kan afhjælpe problemet eller alternativt mind-
+ske de tilgængelighedsmæssige konsekvenser heraf.  
+ 
+Bemærkninger 
+Vedrører forhold, som: 
+ 
+Vurderes at medføre uhensigtsmæssigheder eller forringet komfort for personer med funkti-
+onsnedsættelser  
+ 
+Kan forbedres yderligere mht. tilgængelighed i den videre projektering og anbefales gennem-
+ført i en efterfølgende projektfase eller udførelsesetape 
+ 
+Ligger udenfor entreprisegrænsen, men som ved udbedring kan øge tilgængeligheden til pro-
+jektet. 
+ 
+Anbefaling 
+Til hver bemærkning skal der beskrives en anbefaling, som kan hjælpe til at forbedre de konstate-
+rede problemer.  
+ 
+Løsningsforslagene kan illustreres ved hjælp af overordnede skitser, men det er ikke revisorens 
+opgave at projektere forbedringerne, det påhviler den projekterende.  
+4.5.2 
+Afhandling 
+På baggrund af revisionsrapport tager den projekterende stilling til hvert af de påpegede problemer 
+og hver bemærkning, herunder om revisorens løsningsforslag følges eller om problemet afhjælpes 
+på anden vis. I den forbindelse anbefales det at holde et møde med deltagelse af den projekteren-
+de og revisoren, hvor det kan afklares om der er uenighed om problemerne og hvilke ændringer 
+der skal gennemføres. 
+ 
+Ved eventuelt uenig påhviler det den projekterende skriftligt (med kopi til revisor) at gøre opmærk-
+som på uenigheden, og anmode bygherren om at træffe en afgørelse. Bygherren underretter skrift-
+ligt (med kopi til revisor) den projekterende om afgørelsen.  
+ 
+Når bygherrens afgørelse foreligger, beskriver den projekterende de vedtagne ændringer i projek-
+tet i et notat eller brev, som fremsendes til bygherren og tilgængelighedsrevisoren. Såfremt der er 
+
+[PDF page 76 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+76 
+December 2017 
+tale om væsentlige ændringer af projektet, kan det føre til at revisionen gentages for de ændrede 
+dele af projektet efter samme procedure.  
+ 
+Dette forløb kan også foregå ved at parterne en for en skriver deres kommentarer og afgørelse ind i 
+revisionsdokumentet, som vist i skabelonen indsat bagerst i revisionen. 
+ 
+Når revisionen er gennemført på de trin, som er aftalt ved bestillingen, og der foreligger den for-
+nødne, skriftlige dokumentation, erklærer tilgængelighedsrevisoren revisionen for afsluttet. Dette 
+sker i form af en revisionspåtegning. Det er således revisoren (og ikke den projekterende eller byg-
+herren) der formelt afslutter tilgængelighedsrevisionen.  
+ 
+4.5.3 
+Revision på næste trin 
+Når et projekt skal revideres på næste trin i projektforløbet, starter revisionen blot med en ny be-
+stilling, når den projekterende har bearbejdet og detaljeret projektmaterialet yderligere.  
+ 
+Når der foretages revisioner af projektet på forskellige trin, må det anbefales at benytte samme 
+revisor på alle trin. Derved har revisoren større indsigt i projektets forudsætninger, og tidligere 
+afgjorte forhold, hvorom hverken revisoren eller den projekterende bør genoptage diskussioner, 
+med mindre der siden sidste revisionstrin er foretaget ændringer, som på ny gør diskussionen rele-
+vant.  
+ 
+ 
+ 
+ 
+
+[PDF page 77 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+77 
+ 
+AFTALER 
+5
+5.1 
+AFTALE OM TILGÆNGELIGHEDSREVISION 
+Parter  
+ 
+ 
+ 
+ 
+ 
+ 
+        - udfyldes af projekterende 
+Bygherre 
+Projekterende 
+ 
+ 
+Tilgængelighedsrevisor 
+ 
+ 
+Brugerorganisation(er) 
+ 
+ 
+ 
+ 
+Aftalens omfang 
+ 
+ 
+ 
+ 
+ 
+        - udfyldes af projekterende 
+Projekt(er) 
+ 
+ 
+ 
+           Trin        1               2                3              4                5  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Eller se vedlagte liste: 
+ 
+ 
+Bemærkninger til afta-
+len 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Dato og underskrifter  
+ 
+ 
+ 
+ 
+        - udfyldes af projekterende 
+Bygherre 
+Projekterende 
+ 
+ 
+Tilgængelighedsrevisor 
+ 
+ 
+ 
+ 
+
+[PDF page 78 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+78 
+December 2017 
+5.2 
+REVISIONSSKEMA 
+ 
+Bestilling af tilgængelighedsrevision 
+ 
+ 
+ 
+        - udfyldes af projekterende 
+ 
+Projekt 
+ 
+Trin 
+        Jf. aftale 
+ 
+Dato for  
+aflevering 
+Projektmateriale  
+(se evt. vedlagte liste) 
+ 
+ 
+Bemærkninger 
+ 
+ 
+Dato og underskrift 
+ 
+Jour. nr. 
+ 
+ 
+Inddragelse af brugerorganisationer 
+ 
+ 
+ 
+        - udfyldes af projekterende 
+ 
+Dato for møde 
+ 
+Jour. nr. 
+Brugernes kommen-
+tarer 
+(se evt. vedlagte liste) 
+ 
+ 
+Dato og underskrift 
+ 
+ 
+ 
+ 
+Revisionens resultat 
+ 
+ 
+ 
+ 
+ 
+        - udfyldes af projekterende 
+ 
+Dato for modtagelse af 
+materiale 
+ 
+Jour. nr. 
+Revisionskommentarer 
+(se evt. vedlagte liste) 
+ 
+ 
+Dato og underskrift 
+ 
+ 
+ 
+ 
+Revisionens virkning 
+ 
+ 
+ 
+ 
+ 
+        - udfyldes af projekterende 
+ 
+Projektændringer 
+(se evt. vedlagte) 
+ 
+ 
+Dato og underskrift 
+ 
+ 
+ 
+ 
+Sluterklæring  
+ 
+ 
+ 
+ 
+ 
+        - udfyldes af projekterende 
+ 
+Dato og underskrift 
+ 
+ 
+ 
+ 
+
+[PDF page 79 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+79 
+ ORDFORKLARING  
+6
+Akustiske signaler / lydsignaler:  Signaler, der ved hjælp af lyd vejleder mennesker, der er blinde 
+eller stærkt svagsynede over vejen ved signalregulerede kryds. 
+ 
+Belægningsskift:  
+Belægning, der visuelt og ved overfladestruktur adskiller 
+ 
+ 
+ 
+sig fra den øvrige belægning. 
+ 
+Bordursten:  
+ 
+Aflange, jævne og skridsikre granitfliser, der ofte bliver brugt i 
+ 
+ 
+ 
+gangzoner og i overkørsler, typisk ca. 30 cm brede. 
+ 
+Chaussésten:  
+ 
+Lille kubisk granitbrosten i målene 75-120 mm. Ofte med 
+ 
+ 
+ 
+ujævn overflade. 
+ 
+Gangbane:  
+ 
+Sammenhængende belægningsbånd med en plan og skridsikker 
+ 
+ 
+ 
+belægning, den bør friholdes for forhindringer. 
+ 
+Inventar:  
+ 
+F.eks. skraldespande, belysning, cykelstativer, læskærme, postkasser 
+ 
+ 
+ 
+m.m. 
+ 
+Inventarzone: 
+  
+Et afgrænset område i gangarealet hvor skraldespande, skilte og 
+ 
+ 
+ 
+andet bør anbringes. 
+ 
+Jetbrændte:  
+ 
+En overfladebehandling, der giver granitsten en skridhæmmede  
+ 
+ 
+ 
+overflade. For at opnå en skridhæmmede overflade er det kun overflader, 
+ 
+ 
+ 
+der er savskårne, som jetbrændes. 
+ 
+Ledelinje:  
+ 
+Belægningsbånd med en taktil overflade, som markerer 
+ 
+ 
+ 
+gangretningen på fortove. Bør have en farve som står i kontrast til 
+ 
+ 
+ 
+omgivelserne. 
+ 
+Læskærm:  
+ 
+Bygning, der skaber læ for ventende passagerer ved et busstoppested. 
+ 
+0-kant:  
+ 
+Der er niveaufrit mellem cykelsti/kørebane eller kørebane/fortov, dette 
+ 
+ 
+ 
+gøres enten ved hjælp af kombiramper eller udvendige ramper, som 
+ 
+ 
+ 
+anlægges med en hældning på max. 1:10 / 100‰. 
+ 
+Opmærksomhedsfelt: 
+Et felt med taktil belægning i gangretningen, der kan lette 
+orienteringen for mennesker, som er personer der er blinde eller stærkt 
+svagsynede. 
+ 
+Overkørsel:  
+ 
+Et sted hvor en sidevej eller port krydser fortovet i en belægning, 
+ 
+ 
+ 
+som er i niveau med fortovet. 
+ 
+Reguleret overgang:  
+En overgang hvor den kørende trafik har vigepligt for den gående 
+ 
+ 
+ 
+trafik, f.eks. fodgængerfelt eller overkørsel. Kan være signalreguleret. 
+ 
+ 
+ 
+Markeres med opmærksomhedsfelt. 
+ 
+Retningsfelt: 
+ 
+Et felt med taktile ribber, der angiver retningen på tværs af et  
+ 
+ 
+ 
+fodgængerfelt eller til et busstoppested 
+ 
+
+[PDF page 80 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+80 
+December 2017 
+Savskårne:  
+ 
+Gennemskåret chaussésten med en helt jævn overflade, som dog ikke er 
+ 
+ 
+ 
+tilstrækkelige skridhæmmede, hvis ikke de bliver jetbrændte. 
+ 
+Stokhuggede granitfliser: Giver typisk en jævn overflade. Stokhuggede granitfliser må ikke  
+ 
+ 
+ 
+forveksles med stokhuggede chaussésten.  
+ 
+Taktil belægning:  
+Belægning med en markant overfladestruktur, som bruges til at hjælpe 
+ 
+ 
+ 
+mennesker der er blinde eller stærkt svagsynede med at orientere sig. 
+ 
+Ureguleret overgang:  
+En overgang, hvor fodgængertrafikken har vigepligt for den kørende tra-
+fik. Markeres ikke med opmærksomhedsfelt. 
+ 
+ 
+ 
+ 
+
+[PDF page 81 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+81 
+ LITTERATURHENVISNING 
+7
+7.1 
+VEJREGELHÅNDBØGER 
+Trafikarealer, By 
+ 
+Trafikarealer i landområder 
+ 
+Kollektiv Bustrafik 
+ 
+Trafikterminaler 
+ 
+Letbaner 
+ 
+Færdselstavler 
+ 
+Vejvisning 
+• 
+Herunder: Vejvisning for mennesker med bevægehandicap 
+ 
+Trafikledelsessystemer 
+• 
+Herunder: Projektering af trafiksignaler 
+ 
+Belysning 
+7.2 
+ØVRIGE PUBLIKATIONER OG VEJLEDNINGER 
+Bygningsnære Udearealer, tjeklister for tilgængelighed 
+Gangstier og adgangsveje, SBI, Maj 2011 
+ 
+Test af nye tilgængelighedsprincipper for fodgængerfelter 
+SBI, Evalueringsrapport, Oktober 2011 
+ 
+Nye tilgængelighedsløsninger 
+Vejdirektoratet - Vejregelrådet, Juni 2010, Vejregelforberedende rapport 
+ 
+SBi Anvisning 230 til Bygningsreglementet, udgave 2, www.anvisninger.dk 
+SBi, Oktober 2011 
+ 
+Tjeklister for tilgængelighed, sbi.dk/tilgaengelighed/tjeklister, SBI, December 2010 
+ 
+Bygningsreglementet 2017 
+ 
+Tilgængelighed for Blinde og Svagsynede 
+Dansk Blinde Samfund 1215 
+ 
+DS105:2014 Rekreative arealer for alle  
+Dansk Standard 
+ 
+TSI-PRM (Tekniske specifikationer for interoperabilitet – Personer med reduceret mobilitet) 
+EU-kommissionen 2014 
+
+[PDF page 82 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+82 
+December 2017 
+ TJEKLISTER  
+8
+Til hjælp for de projekterende, og som kontrolskema for i særlig grad de nye og uerfarne revisorer, 
+er vedlagt tjeklister.  
+ 
+Tjeklisterne beskriver forhold og problemstillinger, der er væsentlige for en vurdering af tilgænge-
+ligheden på de forskellige revisionstrin og i udvalgte projekttyper. Der er tjeklister, dels rettet mod 
+revisionstrinene 1-5, dels mod specifikke faciliteter og foranstaltninger.  
+ 
+ 
+ 
+Afsnit Overskrift 
+ 
+ 
+Sidetal 
+8.1 
+Planer og idéoplæg 
+ 
+83 
+8.2 
+Skitseprojekter  
+ 
+84 
+8.3 
+Detailprojekter  
+ 
+87 
+8.4 
+Ibrugtagning 
+ 
+ 
+91 
+8.5 
+Overvågning 
+ 
+ 
+93 
+8.6 
+Veje og stier i Byområder 
+93 
+8.7 
+Fodgængerområder 
+ 
+97 
+8.8 
+Signalanlæg 
+ 
+ 
+99 
+8.9 
+Trafikterminaler  
+ 
+101 
+ 
+ 
+
+[PDF page 83 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+83 
+ 
+8.1 
+PLANER OG IDÉOPLÆG 
+Sæt X 
+Vejledning 
+Uddybning 
+ 
+Belysning af lokale brugeres behov 
+Brugererfaringer fra alle relevante bru-
+gerorganisationer (lokale ældreråd, og 
+handicapråd), vil kunne bidrage til at 
+afdække lokale behov, som kan inddra-
+ges i projektet.   
+ 
+Vigtige rejsemål 
+Indeholder området boliger eller institu-
+tioner (f.eks. ældrecentre, hospitaler, 
+apoteker og lign.)  
+ 
+Sikre udlæg til vigtige mål: 
+ 
+fodgængerområder 
+ 
+hvilemulighed 
+ 
+adgangsvej 
+ 
+parkeringsforhold 
+ 
+kollektiv trafikbetjening 
+ 
+ 
+Klar adskillelse af trafikantgrupper: 
+ 
+fodgængere 
+ 
+cyklister 
+ 
+biltrafik og bustrafik 
+ 
+ 
+Sammenhængende trafiksystem 
+Et ukompliceret tilgængeligt trafiksy-
+stem for alle brugergrupper: 
+ 
+mennesker med bevægehandi-
+cap 
+ 
+personer der er blinde og per-
+soner med nedsat syn 
+ 
+nedsat orienteringsevne 
+ 
+mennesker med allergi 
+ 
+Unødvendige barrierer på veje, stier og rekreati-
+ve arealer 
+Enkelte brugergrupper bør ingen steder 
+udsættes for unødvendige barrierer 
+ 
+Placering af knudepunkter som sikrer, at der er 
+krydsningsmuligheder i naturlige ganglinjer 
+Understøtter knudepunkterne brugen af 
+de naturlige ledelinjer 
+ 
+Sikre at projektet ikke vil påvirke/ændre eksiste-
+rende ruter for personer med en funktionsned-
+sættelse 
+ 
+ 
+ 
+ 
+ 
+
+[PDF page 84 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+84 
+December 2017 
+8.2 
+SKITSEPROJEKTER 
+Sæt X 
+Vejledning 
+Uddybning 
+ 
+Sikre at alle anbefalingerne fra sidste revision er 
+blevet fulgt, og i givet fald hvorfor ikke.  
+ 
+ 
+Sikre at der ikke, siden en evt. tidligere revision 
+af projektet, er foretaget væsentlige projektæn-
+dringer, som medfører at projektet bør revide-
+res på det foregående trin 
+ 
+ 
+Fodgængerområder 
+ 
+ 
+Der bør være et sammenhængende net af gang-
+baner langs veje og på tværs af veje, stier og 
+rekreative arealer 
+ 
+ 
+Alle gangbaner bør friholdes for forhindringer 
+F.eks. gadeinventar, cykler, færdselstav-
+ler, belysning og udstillinger 
+ 
+Gangbanebredde bør dimensioneres efter for-
+ventede mødesituationer, se afsnit 3.1.1 
+Gangbanen bør min. være 1,5 m  på 
+kritiske steder dog punktvis 1,0 m.  
+ 
+Der bør være en frihøjde over fodgængerområ-
+der på min. 2,5 m.  
+Ved faste genstande af begrænset ud-
+strækning bør frihøjden være 2,2 m. 
+ 
+Alle fodgængerområder skal anlægges med et 
+længdefald på maks. 50 ‰  
+ 
+ 
+Niveauforskelle, der medfører et større længde-
+fald, skal udlignes ved hjælp af ramper, alterna-
+tivt elevatorer 
+ 
+ 
+Gangbaner skal tydeligt afgrænset fra øvrige 
+arealer  
+F.eks. cykelstier og inventarzoner 
+ 
+Fællesstier og delte stier bør så vidt muligt und-
+gås 
+Ellers bør det overvejes om der bør 
+være fartdæmpning af cyklister og knal-
+lertkørere 
+ 
+På delte stier bør der være en taktil og visuel 
+adskillelse af trafikantgrupper  
+Taktil adskillelse kan være 3 rækker 
+chaussésten. Kantsten mellem fortov og 
+cykelsti letter orienteringen for perso-
+ner der er blinde og personer med ned-
+sat syn og øger trygheden for blandt 
+andet ældre. 
+ 
+Orienteringsmuligheder 
+ 
+ 
+Der bør være naturlige ledelinjer i alle gangba-
+ner, som et alternativ kan der etableres ledelin-
+jer ved hjælp af særlige taktile elementer 
+Ledelinjer kan fører mennesker som er 
+personer der er blinde eller stærkt svag-
+synede fra en funktion til en anden 
+ 
+Gangbaner bør så vidt muligt anlægges vinkelret 
+på hinanden 
+ 
+ 
+
+[PDF page 85 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+85 
+8.2 
+SKITSEPROJEKTER 
+Sæt X 
+Vejledning 
+Uddybning 
+ 
+Fodgængerfelter og stikrydsninger bør så vidt 
+muligt anlægges vinkelret på kantstenen  
+Ellers kan der opsættes f.eks. hegn  til 
+ledning af personer der er blinde og 
+personer med nedsat syn? 
+ 
+ 
+Gangbaner bør indrettes enkelt og konsekvent 
+med jævn, fast og plan belægning 
+ 
+ 
+Regulerede overgange bør udformes jvf. Afsnit 
+3.3  
+ 
+ 
+Der bør være opmærksomhedsfelter ved alle 
+retningsskift, krydsninger mellem stier, fodgæn-
+gerfelter og indgange samt andre vigtige steder 
+Undtaget ved uregulerede krydsninger 
+mellem veje og stier 
+ 
+Alle brugergrupper (specielt mennesker som er 
+personer der er blinde, stærkt svagsynede eller 
+som har nedsat orienterings- og reaktionsevne) 
+bør kunne forudse, at de nærmer sig et konflikt-
+område 
+ 
+ 
+Der bør være en inventarzone, der har den for-
+nødne afstand og frihøjde mellem faste gen-
+stande og gangbaner 
+Kan alt gadeinventar, vejudstyr og ud-
+styr til butikker placeres inden for den-
+ne (alternativt uden for gangbanen)? 
+ 
+Der bør sikres at alt inventar eller dele af det 
+ikke rager ind over gangbane 
+ 
+ 
+Der bør være udligningszone mellem gangbaner 
+og facader 
+Udligningszone skal optage uregelmæs-
+sigheder og fremspring såsom trappe-
+sten, nedløbsrør og andre installationer 
+og samtidig give plads til eventuelle 
+ramper 
+ 
+Der bør være mulighed for at passere evt. kant-
+sten med passende mellemrum langs vejstræk-
+ningen 
+ 
+ 
+Krydsningsmulighederne bør være placeret ved 
+naturlige overgange, såsom: Kryds, sideveje og 
+rejsemål 
+ 
+ 
+Der bør være indarbejdet udligning af niveaufor-
+skelle ved evt. butiksindgange mv. ved at be-
+lægningen reguleres  
+ 
+ 
+Der bør være gode skiftemuligheder mellem de 
+enkelte trafikarter på stationer, busterminaler, 
+stoppesteder og parkeringspladser 
+ 
+ 
+Trapper og store stigninger bør så vidt muligt 
+undgås 
+Ved store stigninger bør der etableres 
+ramper eller elevatorer 
+
+[PDF page 86 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+86 
+December 2017 
+8.2 
+SKITSEPROJEKTER 
+Sæt X 
+Vejledning 
+Uddybning 
+ 
+Trapper og ramper bør overholde vejledninger-
+ne beskrevet i afsnit 3.5 
+ 
+ 
+Der bør være et tilpas antal handicapparke-
+ringspladser, som er placeret så tæt som muligt 
+ved det pågældende rejsemål, se afsnit 3.6 
+ 
+ 
+Udstigningsforholdene ved parkeringspladser 
+som er reserveret til handicapparkering, bør 
+udformes med fast, jævn og plan belægning 
+samt med fri adgang til tilstødende arealer 
+ 
+ 
+Der bør placeres et busstop ved vigtige rejsemål 
+ 
+ 
+Busstoppesteder bør ligge tilpas tæt ved fod-
+gængerfelter 
+ 
+ 
+Adgangsforholdene bør være tilgængelige for 
+personer med en funktionsnedsættelse 
+ 
+ 
+Der bør være hvilemulighed i form af f.eks. 
+bænke med regelmæssige mellemrum (100 m) 
+ 
+ 
+Opholdsarealer bør udformes, så støjgener så 
+vidt muligt minimeres 
+ 
+ 
+Gang- og opholdsarealer er så vidt muligt place-
+ret uden for områder med ringe luftfornyelse og 
+høj luftfugtighed 
+ 
+ 
+ 
+
+[PDF page 87 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+87 
+8.3 
+DETAILPROJEKTER 
+Sæt X 
+Vejledning 
+Uddybning 
+ 
+Sikre at alle anbefalingerne fra sidste revision er 
+blevet fulgt, og i givet fald hvorfor ikke.  
+ 
+ 
+Sikre at der ikke, siden en evt. tidligere revision 
+af projektet, er foretaget væsentlige projektæn-
+dringer, som medfører at projektet bør revide-
+res på det foregående trin 
+ 
+ 
+Der bør være et etableret et system af kontinu-
+erte gangbaner som overholder min. bredder 
+ 
+ 
+Alle gangbaner anlagt med jævne, faste, plane  
+og skridsikre belægninger 
+Maks. tværfald på 25 ‰ 
+ 
+Der bør være tilstrækkelige passage- og vende-
+muligheder for mennesker med bevægehandi-
+cap og barnevogne 
+ 
+ 
+Alle gangbaner bør indeholde enten naturlige 
+ledelinjer eller ledelinjer udført ved hjælp af 
+særlige ledelinjeelementer.   
+Midten af gangbanen er god orientering 
+for personer der er blinde og personer 
+med nedsat syn og friholdt for genstan-
+de i en afstand af mindst 0,5 m til hver 
+side 
+ 
+Er alle ledelinjer, naturlige såvel som særlige, 
+udført som belægningsbånd med afvigende 
+farve og overfladestruktur 
+Taktile ledelinjer bør kunne føles med 
+en stok og gennem skosålerne 
+ 
+Opmærksomhedsfelter og retningsfelter bør 
+udføres ud fra vejledende dimensioner beskre-
+vet i afsnit 3.2 
+ 
+ 
+Opmærksomhedsfelter bør min være 80-90 cm i 
+bredden, og udformes i forhold til funktionen 
+ 
+Opmærksomhedsfelter placeres ved 
+fodgængerfelter, busstoppesteder, 
+stikryds samt indgangspartier 
+ 
+Belægningen bør vælges med henblik på, at 
+hjælpe de svagsynedes orientering.  
+ 
+Især kontraster er nyttige, f.eks. på 
+forkant af trapper, på nedsænkede 
+kantsten ved fodgængerkrydsninger 
+m.v. 
+ 
+På strækninger uden for overgangsstederne bør 
+der være klar afgrænsning ved hjælp af kant-
+stenslysning på hhv. 5-9 cm mod 
+cykelsti og 7-12 cm mod kørebane 
+ 
+ 
+Der bør være tilstrækkelige passage- og vende-
+muligheder for mennesker med bevægehandi-
+cap og barnevogne 
+ 
+ 
+ 
+ 
+ 
+
+[PDF page 88 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+88 
+December 2017 
+8.3 
+DETAILPROJEKTER 
+Sæt X 
+Vejledning 
+Uddybning 
+Er gangbaner udført med fast belægning, som er 
+tilstrækkelig jævn og plan i overensstemmelse 
+med afsnit 3.1 
+ 
+Der bør være nedsænkede kantstene, hvor fod-
+gængere og mennesker med bevægehandicap 
+skal bevæge sig mellem et gangareal og et køre-
+areal  
+F.eks. vej- og stikryds, fodgængerover-
+gange, stoppesteder, parkeringspladser 
+ect. Eventuelle ramper bør have en 
+hældning på maks. 1:10 
+ 
+Overgangssteder mellem gang- og kørearealer 
+bør udformes efter anvisninger i afsnit 3.3 
+ 
+ 
+Eventuelle ramper bør udføres så de er brede 
+nok, og sikres for mennesker med bevægehan-
+dicap 
+Se afsnit 3.5.13.5.1 
+ 
+Ramper, hvis samlede længde overstiger 10 m, 
+bør forsynes med reposer af mindst 1,5 m´s 
+dybde, samt en taktil (følbar) belægning i kon-
+trastfarve ved rampens begyndelse og afslutning 
+ 
+ 
+Ramperne bør udformes med jævn, fast og 
+skridsikker belægning placeret uden for gangba-
+nen 
+ 
+ 
+Trapper bør mindst være 1,5 m brede, og mar-
+keret med opmærksomhedsfelter 30 cm før 
+øverste trin 
+ 
+ 
+Trapper bør så vidt muligt etableres uden for 
+gangbanen.  
+Hvis pladsforholdene ikke muliggør 
+dette, bør de markeres tydeligt og an-
+lægges vinkelret på gangretningen. 
+ 
+Trapper bør så vidt muligt udformes med lige 
+forløb 
+ 
+ 
+Der bør være et repos på trappeforløbet, hvis 
+trappen stiger mere end 2 m 
+Trinhøjden bør være maks. 15 cm, og 
+trinfladen mindst 30 cm 
+ 
+Forkanten af hvert trin bør markeres tydeligt 
+med afvigende farve, horisontalt og vertikalt 
+Der kan trinene ses både på vej op og 
+ned ad trappen 
+ 
+Handicapparkeringspladser bør dimensioneres 
+efter vejledningerne beskrevet i afsnit 3.6 
+I henhold til antal, anvendelse, niveau-
+forskelle samt skiltning 
+ 
+Busstoppesteder og læskærme bør udformes 
+efter vejledningerne i afsnit 3.4 
+I henhold til markering, ind- og udstig-
+ning, ventemuligheder, læskærm samt 
+information 
+ 
+Gadeinventar bør udformes og placeres som 
+foreskrevet afsnit 3.7.1 m.fl. 
+  
+I henhold til frihøjde, bredde samt an-
+vendelse 
+
+[PDF page 89 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+89 
+8.3 
+DETAILPROJEKTER 
+Sæt X 
+Vejledning 
+Uddybning 
+ 
+Informationstavler bør placeres i korrekt højde 
+og være tilstrækkeligt belyst 
+ 
+ 
+Informationstavler bør være taktile og evt. sup-
+pleret med punktskrift 
+ 
+ 
+Informationstavler og –skærme bør så vidt mu-
+ligt suppleres med lydinformationer 
+ 
+ 
+Skiltning bør være tydelig og visuelle informati-
+oner suppleres med billeder og symboler 
+ 
+ 
+Der bør være informationsskærme på steder 
+med mange skiftende informationer 
+F.eks.. bus- og togstationer 
+ 
+Midlertidig afspærring og afmærkning i 
+anlægsperioden bør placeres, så det ikke er til 
+gene for mennesker som er blinde eller stærkt 
+svagsynede 
+Der bør være spærrebomme i 10-20 cm 
+og 70-80 cm højde. Eventuelle omveje 
+bør forsynes med ramper med en hæld-
+ning på maks. 1:10 
+ 
+Er udformning og placering af belysning sket jf. 
+Vejregler for vejbelysning samt vejledningen 
+givet i afsnit 3.7.4 Giver belysningen mulighed 
+for:  
+− Passage? 
+− Supplerende retningsangivelse? 
+ 
+ 
+Er der overalt et korrekt belysningsniveau jf. 
+Vejregler for vejbelysning? 
+ 
+ 
+Er akustiske faresignaler suppleret med visuelle 
+signaler, og omvendt? 
+(Lyd suppleres med skilte, og skil-
+te/signalreguleringer suppleres med lyd) 
+ 
+ 
+Er signalregulerede overgange, som jævnligt 
+benyttes af mennesker som er blinde eller 
+stærkt svagsynede, suppleret med akustiske 
+signaler, udformet i henhold til Vejregler for 
+vejsignaler 
+ 
+ 
+Er der foreslået rimelig belysning, i henhold til 
+Vejregler for vejbelysning, som ikke blænder 
+specielt ved fodgængerkrydsninger, trapper og 
+ramper samt øvrige forhindringer? 
+ 
+ 
+Er det gennem valg og placering (og vedligehol-
+delse) af træer og buske sikret, at der ikke 
+kommer til at hænge grene over fortove og 
+gangbaner? 
+ 
+ 
+
+[PDF page 90 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+90 
+December 2017 
+8.3 
+DETAILPROJEKTER 
+Sæt X 
+Vejledning 
+Uddybning 
+ 
+Markerer beplantningen gangretninger og lan-
+demærker ved vigtige steder som f.eks. kryds-
+ninger mellem stier? 
+ 
+ 
+Har beplantning ved fodgængerområder lavt 
+pollental, ingen kogler, nødder, torne etc.? 
+ 
+ 
+ 
+ 
+ 
+ 
+
+[PDF page 91 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+91 
+8.4 
+IBRUGTAGNING 
+Sæt X 
+Vejledning 
+Uddybning 
+ 
+Sikre at alle anbefalingerne fra sidste revision er 
+blevet fulgt, og i givet fald hvorfor ikke.  
+ 
+ 
+Sikre at der ikke, siden en evt. tidligere revision 
+af projektet, er foretaget væsentlige projektæn-
+dringer, som medfører at projektet bør revide-
+res på det foregående trin 
+ 
+ 
+Afmærkning og afspærring 
+ 
+ 
+Eventuelle midlertidige afspærringer og af-
+mærkning ved heller (steder uden belægning, 
+forhindringer m.v.) bør placeres så det ikke ud-
+gør en fælde for mennesker som er blinde eller 
+stærkt svagsynede 
+Gangruter under anlæggets udførelse 
+bør tillade passage (min. 1,0 m), være 
+uden niveauspring og have maks. hæld-
+ning på 1:10 
+ 
+Afmærkning og afspærring bør markeres bådes 
+fysisk og visuelt  
+ 
+ 
+Afspærring bør udformes med vandrette bom-
+me hhv. 10-20 og 70-80 cm over terræn 
+Diagonale afspærringer ved hjælp af 
+snore og bånd må ikke anvendes 
+ 
+Afspærringer bør opstilles med god afstand, 
+min. 1 m. fra udgravninger og således, at de 
+forhindrer fodgængere i at falde i udgravninger-
+ne 
+Se i øvrigt Vejregler for afmærkning af 
+vejarbejder m.m.) 
+ 
+Projektudførelsen 
+ 
+ 
+Området bør anlægges korrekt i overensstem-
+melse med projektmateriale og de tidligere revi-
+sioner 
+ 
+ 
+Anlægget bør undersøges for fejl og mangler, 
+specielt ved tilslutning til eksisterende fodgæn-
+gerfelter 
+ 
+ 
+Alle ledelinjer og opmærksomhedsfelter bør 
+anlægges hensigtsmæssigt og konsekvent, og 
+det bør kontrolleres at der ikke er faste gen-
+stande eller andet inventar, der rager ind over 
+gangbanen 
+ 
+ 
+Det kontrolleres at ingen ledelinjer ender 
+"blindt" 
+ 
+ 
+Det kontrolleres at alle ramper og nedsænkede 
+kantstene er udført korrekt, med en hældning 
+på 1:10, specielt ved krydsningspunkter, jf. afsnit 
+3.3 
+ 
+ 
+ 
+ 
+
+[PDF page 92 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+92 
+December 2017 
+8.4 
+IBRUGTAGNING 
+Sæt X 
+Vejledning 
+Uddybning 
+Gennemprøvning og åbning 
+ 
+Projektet bør gennemprøves af relevante bru-
+gergrupper 
+ 
+ 
+Alle relevante brugerorganisationer bør oriente-
+res om projektet 
+ 
+ 
+ 
+ 
+ 
+
+[PDF page 93 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+93 
+8.5 
+OVERVÅGNING 
+Sæt X 
+Vejledning 
+Uddybning 
+ 
+Projektet besigtiges, og relevante tjeklister 
+medbringes 
+ 
+ 
+Projektet tjekkes for om det er færdiggjort kor-
+rekt 
+ 
+ 
+Det tjekkes om området er ryddet for midlerti-
+dig afmærkning, afspærring m.v. som har været 
+opsat i forbindelse med anlæg af projektet 
+ 
+ 
+Relevante brugergrupper kontaktes og deres 
+kommentarer indhentes. 
+Gennemgå eventuelt projektet med 
+hver enkel brugergruppe 
+ 
+Kontakt politi og vejmyndighed og undersøg om 
+de kender til tilgængelighedsrelaterede proble-
+mer på stedet 
+ 
+ 
+Det undersøges om en eller flere brugergrupper 
+har behov for en udvidelse/ændring af deres 
+bevægelsesmuligheder i projektet 
+ 
+ 
+Det undersøges om der er taget nødvendige 
+hensyn til alle relevante brugergrupper 
+ 
+ 
+Det undersøges om der er behov for flere eller 
+bedre faciliteter for én eller flere af de enkelte 
+brugergrupper 
+ 
+ 
+Det undersøges om der er kommet nye bruger-
+grupper til, og om disse fremkommelighed og 
+servicering er tilfredsstillende 
+ 
+ 
+Kontroller ved hjælp af tjekliste 3, om projektet 
+opfylder de krav og retningslinjer, der stilles til 
+en tilgængelig udformning 
+Hvis der eventuelt er behov for yderli-
+gere forbedringer, underrettes bygher-
+ren disse 
+ 
+ 
+ 
+
+[PDF page 94 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+94 
+December 2017 
+8.6 
+VEJE OG STIER I BYOMRÅDER 
+Sæt X 
+Vejledning 
+Uddybning 
+ 
+Fodgængerområder 
+ 
+ 
+Fodgængerområder adskilles tydeligt fra cykelsti 
+og kørebane, f.eks. ved hjælp af kantstenslys-
+ning eller mindst 30 cm taktil belægning 
+ 
+ 
+Fodgængerområder udformes med faste, jævne 
+og skridsikre belægninger samt ledelinjer, hvor 
+disse ikke findes naturligt 
+ 
+ 
+Gangbaner friholdes for inventar i højden og i 
+bredden 
+ 
+ 
+Der sikres tilstrækkelig areal til udligningszone 
+langs facader, hvor der vurderes at være et be-
+hov 
+ 
+ 
+Fodgængerområderne belyses tilstrækkeligt 
+ 
+ 
+Trin og trappesten til forretninger undgås ved 
+nyanlæg og omlægninger 
+ 
+ 
+Orienteringsmuligheder 
+ 
+ 
+Der anlægges naturlige eller særlige ledelinjer til 
+at lede mennesker som er blinde eller stærkt 
+svagsynede gennem f.eks. en gade,  til sidega-
+derne, eller til butiksindgange m.v. 
+ 
+ 
+Der placeres opmærksomhedsfelter ved vigtige 
+steder, krydsninger mellem stier, m.v. 
+(Men ikke ved uregulerede krydsninger mellem 
+veje og stier) 
+ 
+ 
+Overgangen mellem fodgængerareal og cykelsti 
+på delte stier markeres ved hjælp af taktil be-
+lægning med farvekontrast. 
+ 
+ 
+Kantstenslysningen mod kørebanen anlægges i 
+intervallet 7-12 cm 
+ 
+ 
+Krydsningsmuligheder 
+ 
+ 
+Ud for sideveje mm., og i øvrigt med passende 
+mellemrum samt ved alle mål, etableres kryds-
+ningsmuligheder af hensyn til mennesker med 
+bevægehandicap. 
+ 
+ 
+Fodgængerfelter og fodgænger-/stikrydsninger 
+etableres så vidt muligt vinkelret på kantstenen 
+ 
+ 
+Krydsninger bør så vidt muligt deles af en mid-
+terhelle, således at fodgængerne kun skal krydse 
+ 
+
+[PDF page 95 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+95 
+8.6 
+VEJE OG STIER I BYOMRÅDER 
+Sæt X 
+Vejledning 
+Uddybning 
+enkeltrettet trafik 
+ 
+Af hensyn til mennesker som er blinde eller 
+stærkt svagsynedes orientering i anlægges 
+krydsningspunkter jf. afsnit 3.3.2 
+ 
+ 
+Der bør være nedsænkede kantsten ved over-
+gangen mellem fodgænger og kørende, så der er 
+niveaufrit. Ramper anlægges med en hældning 
+på max. 1:10, jf. afsnit 3.3Fejl! Henvisningskilde 
+ikke fundet. 
+ 
+ 
+Krydsninger af midterheller markeres med en 
+farve, der står i kontrast til de tilstødende be-
+lægninger. Samt niveaufrit hhv med 6 cm kant-
+stenslysning mellem midterhellen og kørebane 
+ 
+ 
+Ved forsætninger i midterheller opsættes ræk-
+værker eller lignende til dirigering af personer 
+der er blinde og personer med nedsat syn 
+ 
+ 
+Rækværker i øvrigt opsættes, hvor det er nød-
+vendigt for at lede en fodgængerstrøm 
+ 
+ 
+Parkeringsarealer 
+ 
+ 
+Handicapparkeringspladser placeres så tæt på 
+relevante mål som muligt 
+ 
+ 
+Udstigningsforhold bør udformes med jævn, 
+plan og fast belægning og fri adgang til tilstø-
+dende fodgængerområder 
+ 
+ 
+På steder med vinkelret parkering ved fortovs-
+kant, etableres der steler eller en udligningszone 
+mellem fortovskant 
+og gangbane, så bilernes forende ikke kan rage 
+ind over gangbanen og blokere denne 
+ 
+ 
+Busstoppesteder 
+ 
+ 
+Busstoppesteder udformes med fri adgang til 
+læskærme, som placeres ud for stoppesteds-
+standeren 
+ 
+ 
+Stoppestedet markeres ved hjælp af en stoppe-
+stedsstander og et 80-90 cm bredt retningsfelt, 
+der fører ud mod kantstenen ved indstignings-
+punktet. 
+ 
+ 
+ 
+
+[PDF page 96 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+96 
+December 2017 
+8.6 
+VEJE OG STIER I BYOMRÅDER 
+Sæt X 
+Vejledning 
+Uddybning 
+ 
+Kantstenslysningen fra kørebanen ud for bus-
+stoppestedet bør være så stort som muligt for at 
+lette ind- og udstigning, jf. afsnit 3.4. 
+ 
+ 
+Lysningen ved overgangen mellem fortov, cykel-
+sti og eventuel bushelle udføres som niveaufrit 
+ 
+ 
+Bushellen bør have tilstrækkelig bredde 
+ 
+ 
+ 
+ 
+ 
+
+[PDF page 97 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+97 
+8.7 
+FODGÆNGEROMRÅDER 
+Sæt X 
+Vejledning 
+Uddybning 
+ 
+Fodgængerområder 
+ 
+ 
+Alle gangbaner anlægges med faste, jævne, 
+plane og skridsikre belægninger 
+ 
+ 
+Kløvede brosten og chaussésten bør ikke benyt-
+tes i gangbaner 
+ 
+ 
+På strækninger med stor fodgængertæthed, i 
+f.eks. bymidter samt på gågader og pladser, 
+anlægges flere parallelle eller ekstra brede 
+gangbaner 
+ 
+ 
+Orienteringsmuligheder 
+ 
+ 
+Der bør være tilstrækkeligt med naturlige lede-
+linjer til at lede mennesker som er blinde eller 
+stærkt svagsynede gennem f.eks. en gade, til 
+sidegaderne, eller til butiksindgange m.v.  
+Hvis der behov for at anlægge ledelinjer ved 
+hjælp af særlige taktile elementer, bør dette ske 
+ 
+ 
+Ledelinjerne bør placeres hensigtsmæssigt 
+ 
+ 
+Sideveje, indgange, retningsændringer og andre 
+vigtige punkter markeres ved hjælp af opmærk-
+somhedsfelter ved ledelinjerne 
+ 
+ 
+Fodgængerområdets afslutning markeres tyde-
+ligt 
+ 
+ 
+Grænsen mellem et ”køreareal” og det øvrige 
+fodgængerareal markeres med f.eks. taktil be-
+lægning 
+ 
+ 
+Opmærksomhedsfelter anlægges før og efter 
+ramper og trapper 
+ 
+ 
+Adgangsforhold 
+ 
+ 
+Ledelinjer (naturlige eller særlige) og 
+opmærksomhedsfelter bør danne et sammen-
+hængende net. 
+Særlige ledelinjer bør friholdes for faste gen-
+stande inden for 150 cm på hver side 
+ 
+ 
+Niveauforskelle ved f.eks. butiksindgange m.v. 
+bør så vidt muligt undgås 
+ 
+ 
+Ramper og trapper bør være min. 1,5 m. brede  
+ 
+ 
+ 
+ 
+ 
+
+[PDF page 98 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+98 
+December 2017 
+8.7 
+FODGÆNGEROMRÅDER 
+Sæt X 
+Vejledning 
+Uddybning 
+Hastighedsdæmpende foranstaltninger på gå- 
+og sivegader udformes, så personer med bevæ-
+gehandicap risikofrit og uden 
+væsentlige gener kan passere igennem eller 
+udenom 
+ 
+Information 
+ 
+ 
+Information og skiltning udformes så den er 
+anvendelig for både mennesker med bevæge-
+handicap og for mennesker som er blinde eller 
+stærkt svagsynede 
+ 
+ 
+Brugere af området bør informeres om særlige 
+tiltag som f.eks. ledelinjer, skiltning, betydning 
+af opmærksomhedsfelter m.v. 
+ 
+ 
+ 
+
+[PDF page 99 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+99 
+8.8 
+SIGNALANLÆG 
+Sæt X 
+Vejledning 
+Uddybning 
+ 
+Orienteringsmuligheder 
+ 
+ 
+Fodgængerfelterne suppleres med lydsignaler, 
+udformet i henhold til Vejregler for vejsignaler 
+ 
+ 
+Gangbaner i nærheden af signalet er så vidt 
+muligt anlagt vinkelret på hinanden 
+ 
+ 
+Fodgængerfelter er så vidt muligt anlagt vinkel-
+ret på kantstenen 
+ 
+ 
+Der bør være et 80-90 cm bredt retningsfelt og 
+opmærksomhedsfelt ved fodgængerfelternes 
+afslutning samt ved evt. midterheller i hele 
+fodgængerfeltets bredde. Derudover bør der 
+være et 80-90 cm bredt retningsfelt, der fører 
+synshandicappede på tværs af midterhellen, se 
+afsnit 3.3.1 
+ 
+ 
+Der bør etableres tilstrækkeligt brede midterhel-
+ler (jf. Vejregler hhv. for Byernes Trafikarealer og 
+Veje og stier i åbent land) på steder, hvor der 
+skal passeres flere kørespor 
+ 
+ 
+Fodgængerfelter markeres med en skilte- eller 
+signalstander, placeret ved fortovskanten i en 
+afstand af 30 cm fra cykelsti/ 50 cm fra køreba-
+ne, fra den del af tavlen, som er nærmest køre-
+banen 
+ 
+ 
+Evt. informationstavler bør være godt og jævnt 
+belyst, taktile og evt. suppleret med punktskrift 
+ 
+ 
+Adgangsforhold 
+ 
+ 
+Fodgængertryk placeres, så de er lette at aktive-
+re og tilgængelige for alle brugergrupper, der 
+skal benytte det pågældende fodgængerfelt 
+(hvor to fodgængertryk anbringes tæt ved hin-
+anden, skal det fremgå tydeligt, eventuelt ved 
+særlig markering, hvilket fodgængerfelt hvert af 
+trykkene gælder for jf. Vejregler for 
+vejsignaler) 
+ 
+ 
+Der bør være nedsænkede kantsten dvs. niveau-
+fri adgang ved gangbanens krydsning med 
+kørebane, cykelsti og midterhelle, jf. afsnit 3.3.2 
+ 
+ 
+Passagetiden for alle fodgængerstrømme bør 
+kontrolleres jf. Vejregler for vejsignaler 
+Hvis der er behov for at kunne forlænge fod-
+ 
+
+[PDF page 100 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+100 
+December 2017 
+8.8 
+SIGNALANLÆG 
+Sæt X 
+Vejledning 
+Uddybning 
+gængergrøntiden, kan det eventuelt gøres ved 
+hjælp af en særlig trykknapaktivering 
+  
+ 
+ 
+ 
+
+[PDF page 101 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+101 
+ 
+8.9 
+TRAFIKTERMINALER 
+Sæt X 
+Vejledning 
+Uddybning 
+ 
+Orienteringsmuligheder 
+ 
+ 
+Færdselshandicappede bør i videst muligt om-
+fang kunne færdes på arealerne på lige fod med 
+andre, og i projektet bør der skabes et 
+sammenhængende, egnet og ukompliceret tra-
+fiksystem for alle brugergrupper 
+ 
+ 
+Naturlige ledelinjer langs alle gangbaner, bør 
+kunne føre synshandicappede fra en funktion til 
+en anden. Hvis der er særlige behov, anlægges 
+særlige ledelinjer 
+ 
+ 
+Gangbaner anlægges så vidt muligt vinkelret på 
+hinanden samt på fodgængerfelter og stikryds-
+ninger 
+ 
+ 
+Der bør være opmærksomhedsfelter ved alle 
+retningsskift, stikrydsninger, fodgængerfelter og 
+indgange samt andre vigtige steder 
+ 
+ 
+Der bør være retningsfelter ved alle regulerede 
+overgange 
+ 
+ 
+Færdsels- og informationsskiltning 
+ 
+ 
+Informationstavler bør være godt og jævnt be-
+lyst, suppleret med informationer i kørestols-
+højde og evt. med reliefskrift 
+(ved større terminaler kan egentlig reliefkort 
+være en hjælp for synshandicappede). 
+ 
+ 
+Informationstavler og –skærme suppleres så vidt 
+muligt med lydinformationer samt teleslynge 
+ 
+ 
+Al øvrig skiltning tydeliggøres og bør have visuel-
+le informationer der suppleres med billeder og 
+symboler 
+ 
+ 
+Akustiske faresignaler suppleres med visuelle 
+signaler 
+ 
+ 
+Signalregulerede overgange suppleres med lyd-
+signaler, udformet i henhold til vejregler for 
+vejsignaler 
+ 
+ 
+Der bør være informationsskærme på steder 
+med mange skiftende informationer 
+ 
+ 
+ 
+ 
+ 
+
+[PDF page 102 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+102 
+December 2017 
+8.9 
+TRAFIKTERMINALER 
+Sæt X 
+Vejledning 
+Uddybning 
+Adgangsforhold 
+ 
+Alle gangbaner og –linjer bør indrettes enkelt og 
+konsekvent med brug af jævne, faste og plane 
+belægninger uden pludselige niveauspring 
+ 
+ 
+Der bør være niveaufrit ("0"-kant) i alle 
+krydsningspunkter mod kørebanearealer, cykel-
+stier og andre områder, der ikke er forbeholdt 
+gående.  
+ 
+ 
+Der bør indarbejdes udligning af niveauforskelle 
+til billetkontor, kiosk, toilet, mv. ved regulering 
+af belægningen eller vha. ramper 
+ 
+ 
+Der bør være gode udvekslingssteder mellem de 
+enkelte trafikarter med fast, jævn og plan be-
+lægning samt med fri adgang til 
+tilstødende arealer 
+ 
+ 
+Der bør så vidt muligt undgås trapper og større 
+stigninger  
+ 
+ 
+Ramper, trapper og elevatorer bør overholde de 
+præcise krav og grænseværdier 
+ 
+ 
+Ramper, trapper og elevatorer bør placeres i 
+forlængelse af de naturlige ganglinjer 
+ 
+ 
+Der bør være direkte adgang for mennesker 
+med bevægehandicap og personer med barne-
+vogne til hele det omgivende stinet 
+ 
+ 
+Parkeringsarealer 
+ 
+ 
+Handicapparkeringspladser bør markeres tyde-
+ligt udføres efter anbefalingerne 
+ 
+ 
+Handicapparkeringspladser placeres så tæt som 
+muligt på det pågældende trafikmål (maks. 30 
+m) i det fornødne antal  
+ 
+ 
+Der bør være praktisk anvendelige parkerings-
+pladser for trehjulede cykler, elscootere o. lign. 
+ 
+ 
+Udstigningsforholdene ved parkeringspladser 
+reserveret for handicapparkeringspladser bør 
+udformes med fast, jævn og plan 
+belægning samt med fri adgang til tilstødende 
+arealer 
+ 
+ 
+ 
+
+[PDF page 103 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+103 
+ SKABELON FOR TILGÆNGELIGHEDSREVISION 
+9
+TILGÆNGELIGHEDSREVISION TRIN X FOR PROJEKT Y 
+ 
+ANLEDNING 
+ 
+Rådgiver X har den xx.xxxxxxx 20xx på vegne af bygherre Y anmodet tilgængelighedsrevisor Z om at 
+udarbejde tilgængelighedsrevision på trin 1/2/3/4/5 for projektet zzzzzz zzzzzzzzzzz. 
+ 
+Der er tidligere udarbejdet tilgængelighedsrevision for projektet på trin 1/2/3/4 / 
+Der er ikke tidligere udarbejdet tilgængelighedsrevision for projektet. 
+ 
+Revisionen er udført efter principper og retningslinjer i vejreglen ”Færdselsarealer for alle, Univer-
+selt Design og Tilgængelighed, Vejdirektoratet, december 2017”. Herudover trækkes på best-
+practice, øvrige vejregler og andre relevante vejledninger (nævn hvilke: f.eks. Bygningsreglementet, 
+DS 105:2012 Udearealer for Alle eller TSI-PRM) 
+ 
+Tilgængelighedsrevisionen er gennemført på  
+ 
+Trin1: Plan- og idéoplægsniveau/ 
+Trin 2, Skitseprojektniveau/ 
+Trin 3, Detailprojektniveau/ 
+Trin 4, Ibrugtagningsniveau/ 
+Trin 5, Overvågningsniveau 
+ 
+Formålet med revisionen er, at identificere eventuelle tilgængelighedsmæssige problemer ved 
+projektforslaget, omfattende f.eks. materialer, ledelinjer, opmærksomhedsfelter, tværfald, kant-
+stensopspring samt krydsningsmuligheder. 
+ 
+En tilgængelighedsrevisor skal udelukkende vurdere tilgængeligheden, og ikke andre projektmæs-
+sige forhold og bindinger, som f. eks. økonomi, interessentaftaler, æstetik, etc. Det er op til bygher-
+ren i samarbejde med den projekterende at foretage en afvejning af problemstillinger, hvor der er 
+forskellige interesser med hensyn til udformningen. 
+ 
+GRUNDLAG 
+ 
+Projektområdet er besigtiget den xx. xxxxx 201xx/ 
+Projektområdet er ikke besigtiget (begrundes) 
+ 
+Projekterende har til revisor udleveret følgende materiale: 
+Tegningsliste 
+Dokumentliste 
+Andet relevant materiale 
+ 
+Revisor vurderer at materialet er egnet som revisionsgrundlag/ 
+Revisor påpeger at materialet er mangelfuldt vedr. forhold XXXXX. Projekterende opfordres til at 
+belyse dette forhold ved opstart af næste projektfase. 
+ 
+
+[PDF page 104 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+104 
+December 2017 
+Bygherre har udleveret brugerbehovsanalyse dateret xx. xxxxx 20xx/ 
+Der foreligger ikke brugerbehovsanalyse. Revisor anbefaler, at der snarest udarbejdes en bruger-
+behovsanalyse som anbefalet i Færdselsarealer for Alle. 
+ 
+Der er som led i revisionsprocessen afholdt flg. møder: 
+Møde med brugerrepræsentanter afholdt xx. xxxxx 20xx 
+Afhandlingsmøde med bygherre og projekterende afholdt xx. xxxxx 20xx 
+ 
+REVISIONSKOMMENTARER 
+GENERELLE PROBLEMER OG BEMÆRKNINGER 
+Problem 1: xxxx xxxxx 
+Xxx xxxxxxxxxxxxxxxxxxxxxxx 
+Løsningsforslag: xxxx xxxxx 
+ 
+Projekterendes svar:  
+Revisors svar:  
+Bygherres beslutning:  
+Problem 2: xxxx xxxxx 
+ 
+ 
+Bemærkning 1: xxxx xxxxx 
+Xxx xxxxxxxxxxxxxxxxxxxxxxx 
+Anbefaling: xxxx xxxxx 
+ 
+Projekterendes svar:  
+Revisors svar:  
+Bygherres beslutning:  
+ 
+Bemærkning 2 
+SPECIFIKKE PROBLEMER OG BEMÆRKNINGER 
+Problem 11: xxxx xxxxx 
+Xxx xxxxxxxxxxxxxxxxxxxxxxx 
+Løsningsforslag: xxxx xxxxx 
+ 
+Projekterendes svar:  
+Revisors svar:  
+Bygherres beslutning:  
+Problem 12: xxxx xxxxx 
+ 
+ 
+Bemærkning 11: xxxx xxxxx 
+
+[PDF page 105 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+105 
+Xxx xxxxxxxxxxxxxxxxxxxxxxx 
+Anbefaling: xxxx xxxxx 
+ 
+Projekterendes svar:  
+Revisors svar:  
+Bygherres beslutning:  
+ 
+Bemærkning 12 
+ 
+ 
+ 
+BILAG 
+ 
+Relevante tegninger, skitser og lignende, der ikke kan indsættes direkte i revisionsrapporten/ 
+Relevante mødereferater mm/ 
+Udfyldte tjeklister til det aktuelle revisionstrin 
+ 
+ 
+ 
+
+[PDF page 106 of 108]
+ANLÆG OG PLANLÆGNING 
+FÆRDSELSAREALER FOR ALLE  
+106 
+December 2017 
+REVISIONSPÅTEGNING 
+Projekt:                                XXX XXXXXX  
+ 
+Trin:                                      1/2/3/4/5 
+Bygherre: 
+ 
+YYYYYYYYYY 
+Projekterende:  
+ZZZZZZZZZZZZZZZ 
+Revisor:  
+ 
+QQQQQQQQQQ, firma QQQQQQQQQQQQQ 
+Dato for projektmodtagelse til revision:  xx. xxxxx 20xx 
+ 
+Virkning af revisionen (udfyldes af projekterende) 
+Evt. særskilt notat eller indskrivning i rapporten. Der opfordres til, at svar på revisionen skrives ind i 
+dokumentet.  
+…………………………………………………………………………………………………………………………………………………………
+…………………………………………………………………………………………………………………………………………………………
+…………………………………………………………………………………………………………………………………………………………
+…………………………………………………………………………………………………………………………………………………………
+…………………………………………………………………………………………………………………………………………………………
+………………………… 
+ 
+Forhold, hvor revisor ønsker bygherrebeslutning (bygherreerklæring): 
+…………………………………………………………………………………………………………………………………………………………
+…………………………………………………………………………………………………………………………………………………………
+…………………………………………………………………………………………………………………………………………………………
+…………………………………………………………………………………………………………………………………………………………
+…………………………………………………………………………………………………………………………………………………………
+………………………… 
+ 
+Evt. bygherreerklæring (konklusion, dato, stempel og underskrift): 
+…………………………………………………………………………………………………………………………………………………………
+…………………………………………………………………………………………………………………………………………………………
+…………………………………………………………………………………………………………………………………………………………
+…………………………………………………………………………………………………………………………………………………………
+…………………………………………………………………………………………………………………………………………………………
+………………………… 
+ 
+ 
+Sluterklæring 
+Dato og underskrift (revisor): ………………………………………………………………………………………………………… 
+ 
+ 
+
+[PDF page 107 of 108]
+ANLÆG OG PLANLÆGNING 
+ FÆRDSELSAREALER FOR ALLE  
+ 
+December 2017 
+107 
+ 
+ 
+ 
+ 
+
+[PDF page 108 of 108]
+ 
+ 
+Havnegade 27 
+1058 København K 
+Telefon 7244 3333 
+ 
+vd@vd.dk 
+vejdirektoratet.dk 
+ 
+vejregler@vd.dk 
+vejregler.dk 
+ 
+ 
+EAN: 9788793394889 
+ 
+ 
+ 
+ 

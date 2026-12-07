@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "session": "session_2026-12-07-visual-aids-wayfinding-3",
+  "artifact": "sessions/session_2026-12-07-visual-aids-wayfinding-3.md",
+  "doctrine_sha": "f468678",
+  "rules_in_scope": [
+    "integrity-protocol",
+    "source-discipline",
+    "adherence-logging-and-attestation"
+  ],
+  "per_rule_status": {
+    "integrity-protocol": {
+      "status": "FIRED",
+      "evidence_path": "sessions/session_2026-12-07-visual-aids-wayfinding-3.md",
+      "reason": "Every row was written through db.py on a scratch copy of the canonical database, captured by emit_batch_sql.py and applied by migrate_db.py; no hand SQL."
+    },
+    "source-discipline": {
+      "status": "FIRED",
+      "evidence_path": "retrieval-log/session_2026-12-07-visual-aids-wayfinding-3/manifest.jsonl",
+      "reason": "Every figure was read from a persisted derived text; the priors file was complete before the first query; the record names the readings as partial and the Co-1 coverage as not met."
+    },
+    "adherence-logging-and-attestation": {
+      "status": "FIRED",
+      "evidence_path": "attestations/sessions_session_2026-12-07-visual-aids-wayfinding-3.json",
+      "reason": "One attestation for this one record."
+    }
+  },
+  "deviations": [
+    {
+      "rule": "source-discipline",
+      "reason": "Readings are partial and extractions are skim; no Co-1 source was admitted although seven Co-1 queries ran; the Finnish query was malformed."
+    }
+  ],
+  "bias_direction": "Toward counting a search as covering a language because it ran. The record states which languages found nothing admissible.",
+  "independent_reviewer_counterclaim": "Pending: the adversarial pass for this batch is recorded after this attestation is committed.",
+  "verdict": "DEVIATION-LOGGED"
+}
