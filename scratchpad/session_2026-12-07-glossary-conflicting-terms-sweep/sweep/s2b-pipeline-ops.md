@@ -51,7 +51,7 @@ Reader: slice `s2b-pipeline-ops`, 2026-12-07. All paths are relative to the repo
 ### TOKEN: check   (variants: check id, `check:` field, C03/C07/C08, C5/C7/C9, CHECK 8, CHECK constraint, supersession_check)
 - type: homonym
 - senses:
-  1. registry entry run by run_checks.py | "Adding a check means editing `governance/check-registry.yaml` — never a workflow." | CLAUDE.md:534 (§8) | authority: CLAUDE.md §8 | live
+  1. registry entry run by run_checks.py | "Adding a check means editing `governance/check-registry.yaml` — never a workflow." | CLAUDE.md:521 (§8) | authority: CLAUDE.md §8 | live
   2. contract criterion field holding a script path, shared by several criteria | "check: scripts/audit/adherence_log_audit.py" | governance/pipeline-contract.yaml:345 and :351 | authority: contract | live
   3. numbered sub-check inside test_db_integrity | "Check `C07` now forbids the pattern." | governance/pipeline-operations.md:116 | authority: scripts/tests/test_db_integrity.py | live
   4. numbered selftest step of run_checks | "`run_checks.py --selftest` C7 for registry basis refs." | CLAUDE.md:110 | authority: scripts/run_checks.py | live
@@ -322,8 +322,6 @@ Reader: slice `s2b-pipeline-ops`, 2026-12-07. All paths are relative to the repo
 - confusion risk: medium | "Mode S" survives in `mode_s_trigger` while "Person Mode" replaces it in prose; "catalogue mode" is unrelated to design modes.
 - confidence: high
 
-### TOKEN: synthesis approach / divergent   — not reported (single sense in slice)
-
 ### TOKEN: migration   (variants: schema migration, data migration, migration-survival, parameter migration)
 - type: homonym
 - senses:
@@ -440,7 +438,7 @@ Reader: slice `s2b-pipeline-ops`, 2026-12-07. All paths are relative to the repo
 - type: homonym
 - senses:
   1. contract criterion (id + text) | "criteria:\n  - id: base-schema-validates\n    kind: integrity\n    criterion: Every base vocabulary validates" | governance/pipeline-contract.yaml:25-28 | authority: contract | live
-  2. registry ref to sense 1 | "The registry encodes stage-qualified `basis: <stage>/<criterion>` refs" | CLAUDE.md:76-77 | authority: selftest C7 | live
+  2. registry ref to sense 1 | "The registry encodes stage-qualified `basis: <stage>/<criterion>` refs" | CLAUDE.md:69 | authority: selftest C7 | live
   3. workplan done-criteria | "## Stage 0 done criteria — final" | governance/workplan-adoption.md:86 | authority: CO-0007 | superseded
 - self-flagged: no
 - confusion risk: low | `cross_stage:` entries carry `criterion:` with no `kind:`, so "a criterion" has two shapes in one file.
@@ -472,9 +470,6 @@ Reader: slice `s2b-pipeline-ops`, 2026-12-07. All paths are relative to the repo
 - self-flagged: yes (sense 1)
 - confusion risk: low | a search's `target_*` is not a claim about the source.
 - confidence: high
-
-### TOKEN: synonym pair grey / T3
-- not reported: single usage in slice.
 
 ---
 
