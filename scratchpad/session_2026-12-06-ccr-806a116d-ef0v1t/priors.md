@@ -9,3 +9,7 @@ Expect, per owed pair, a national/regional accessibility code or official guidan
 - ZH-SG: BCA Code on Accessibility in the Built Environment is English; expect Chinese material absent.
 - ZH-TW: Taiwan Building Technical Regulations Ch.10 & Barrier-free design code (無障礙設施設計規範); expect gradient 1/12 and landing spacing stated.
 - ES/FR/ZH-UN: UN has no ramp-gradient instrument (CRPD Art 9 general); expect genuine absence.
+
+# Third round, written 2026-12-07 BEFORE the searches below were run (R8). Parameter 3; DE has 1 extraction, IT none.
+- DE-DE: DIN 18040-1 states ramp 6 % maximum, 120 cm width, landings every 6 m (paywalled; expect snippets and official guidance such as a Landesbauordnung commentary or a Bundesfachstelle Barrierefreiheit page to carry the figures). Expect 6 % and a 6.00 m run.
+- IT-IT: DM 236/1989 art. 8.1.11 ramps: expect 8 % maximum, landing every 10 m of run, 90 cm width one-way; free on normattiva / gazzettaufficiale. Expect a code text retrievable.
