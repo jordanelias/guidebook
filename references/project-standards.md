@@ -9538,3 +9538,16 @@ Not superseded: `CLAUDE.md` section 7's instruction to treat every `[A-Z]-NN` co
 CONDITION: any session meeting a `[A-Z]-NN` code; any session designing item pages, page addresses, the render, or the glossary.
 ACTION: (1) Read an existing `[A-Z]-NN` code as prior-version content until the scheme is built. (2) Do not mint codes or file anything under one. (3) The glossary records the scheme as the owner's stated intent and the collision with the retired codes. (4) Ask the owner the first [OPEN] before any code is stored. (5) Treat every [ASSUMPTION] above as unratified.
 DATE: 2026-12-07 — owner statement, in session.
+
+
+## Owner statements 2026-12-07 (third) — the item-code scheme takes no letters from the prior version
+
+Given in session `session_2026-12-07-glossary-conflicting-terms-sweep`, in two messages directly after the statement above, recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim: "we don't need to have the old letters" and "I just want the scheme".
+
+Readings, each the recorder's and unratified:
+1. **The scheme (a category letter, an item number within the category, the two joined into a code) is wanted; the prior version's letters and numbers are not.** The new scheme assigns its own letters.
+2. This narrows the collision recorded in reading 3 of the statement above: new codes are not meant to coincide with prior-version ones by design. A prior-version code met in the corpus remains prior-version content, and a new code must not be read as one.
+[OPEN: who assigns a category's letter and how a clash between two categories that want one letter is settled. The first and second [OPEN] items of the statement above stand.]
+CONDITION: any session designing item codes or reading an `[A-Z]-NN` code.
+ACTION: (1) Do not carry any prior-version letter, number or category membership into the new scheme. (2) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-07 — owner statements, in session.
