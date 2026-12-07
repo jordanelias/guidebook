@@ -9623,3 +9623,16 @@ Readings, each the recorder's and unratified:
 CONDITION: any session writing or reading "cell" in a record, a script, a skill or a page.
 ACTION: (1) Read "cell" as a column of a row, in a table. (2) Do not use it for the parameter-by-lens key; say "specification" provisionally and ask the owner for the word. (3) The glossary lists each other use as stale, with where it lives; an edit of `CLAUDE.md` wording waits for the owner's word. (4) Treat every [ASSUMPTION] above as unratified.
 DATE: 2026-12-07 — owner statement, in session.
+
+
+## Owner statement 2026-12-07 (ninth) — a tier is a level in a hierarchy, typically the evidence tier
+
+Given in session `session_2026-12-07-glossary-conflicting-terms-sweep`, after the last of the sweep's slice reports arrived, recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim: "tier refers to a hierarchy, which is used in evidence tier typically"
+
+Readings, each the recorder's and unratified:
+1. **A tier is a level in a hierarchy.** The hierarchy the project means by default is the evidence ladder (T1 to T6, with Co-1 and Co-2 beside it, `governance/tier-system.md`), and "tier" with no qualifier names a level of it.
+2. **A level of any other ranking is named by that ranking's own noun, not "tier".** [ASSUMPTION: "typically" leaves room for another hierarchy to take the word, but the sweep shows the other uses (design-mode "Tier 0/1/2", an armature validation tier, a model capability tier, the retired ladder in which T2 meant NGO and DPO publications) each collide with the evidence ladder; the owner's words are read as fixing the default, not as retiring the others.]
+[OPEN: whether the design-mode "Tier 0/1/2" of database decision D-0003 and the skills that use it keep the word or are renamed to "mode" or "scale".]
+CONDITION: any session writing or reading "tier", "Tier N" or "TN" outside an evidence context.
+ACTION: (1) Read an unqualified "tier" or "T1" to "T6" as the evidence ladder. (2) Qualify any other use ("design-mode tier", "model tier"). (3) The glossary lists the retired ladder and the other uses as stale or qualified. (4) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-07 — owner statement, in session.
