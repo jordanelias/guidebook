@@ -9551,3 +9551,16 @@ Readings, each the recorder's and unratified:
 CONDITION: any session designing item codes or reading an `[A-Z]-NN` code.
 ACTION: (1) Do not carry any prior-version letter, number or category membership into the new scheme. (2) Treat every [ASSUMPTION] above as unratified.
 DATE: 2026-12-07 — owner statements, in session.
+
+
+## Owner statement 2026-12-07 (fourth) — the worked example is the standing usage
+
+Given in session `session_2026-12-07-glossary-conflicting-terms-sweep`, after the three entries of the same date above, recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim: "treat my example as what I want going forward."
+
+Readings, each the recorder's and unratified:
+1. **"My example" is the worked example of the first entry of this date** (the ramp page: item, category, the umbrella of specifications, reader lenses, the three approaches for processing, parameters that are quantities or practices), together with the code scheme of the second and third entries. It is the owner's own usage of those words, and where the corpus uses the same word differently, the example governs.
+2. **It is direction for what is built, not a finished design.** Everything the example does not state stays as the earlier entries left it, including every [OPEN] and [ASSUMPTION] mark above, until the owner answers it.
+3. **The glossary follows it.** For item, category, specifications (as the umbrella), lens, approach, parameter and code, the glossary states the example's sense as the preferred one and lists the others as retired or as the sense in a named place.
+CONDITION: any session defining, naming, building or rendering an item, a category, a lens, an approach, a parameter or a code.
+ACTION: (1) Apply the first entry of this date and the code scheme of the second and third entries as the standing usage. (2) Keep the marked [OPEN] questions open; do not answer one from this entry. (3) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-07 — owner statement, in session.
