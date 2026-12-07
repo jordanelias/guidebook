@@ -9610,3 +9610,16 @@ Readings, each the recorder's and unratified:
 CONDITION: any session meeting the word "session" in a record, a column, a script or a skill.
 ACTION: (1) Read "session" as a Claude chat session. (2) The glossary lists each other use of the word as stale, with where it lives. (3) Treat every [ASSUMPTION] above as unratified.
 DATE: 2026-12-07 — owner statement, in session.
+
+
+## Owner statement 2026-12-07 (eighth) — a cell is the intersection of a column and a row in a table
+
+Given in session `session_2026-12-07-glossary-conflicting-terms-sweep`, while the sweep's reports were arriving, recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim: "cell is supposed to be the intersection of a column and a row in a table"
+
+Readings, each the recorder's and unratified:
+1. **"Cell" means a table cell**: one column of one row. This is the sense the owner's ruling of 2026-08-24 already uses ("a table cell point to another table cell", `CLAUDE.md` rule 5) and the sense a rendered table uses.
+2. **The pipeline's other uses of "cell" are superseded**: a parameter crossed with the lens columns (the key of a determination, with its four states, in `CLAUDE.md` sections 2 and 6, `governance/mission-and-epistemics.md` and the run-pipeline skill), and the further keys the sweep found (parameter by population, parameter by population by outcome, language by jurisdiction, a coverage cell). The sweep's reports list them.
+[OPEN: what the parameter-by-lens unit is called instead. [ASSUMPTION: the recorder's recommendation, not a ruling: it is a specification, one row of `specifications` keyed on a parameter and at least one lens column, and its four states are the specification's states.] The owner has not named a word.]
+CONDITION: any session writing or reading "cell" in a record, a script, a skill or a page.
+ACTION: (1) Read "cell" as a column of a row, in a table. (2) Do not use it for the parameter-by-lens key; say "specification" provisionally and ask the owner for the word. (3) The glossary lists each other use as stale, with where it lives; an edit of `CLAUDE.md` wording waits for the owner's word. (4) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-07 — owner statement, in session.
