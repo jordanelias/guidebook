@@ -1,0 +1,9 @@
+# Priors for session_2026-12-07-visual-aids-wayfinding-4, written 2026-12-07 01:07 UTC. Each query is run only AFTER this file is on disk; the query text is final here.
+Q1 FI-FI | "opaslaatta huomiolaatta mitat korkeus Näkövammaisten liitto ohje esteettömyys" | expect Näkövammaisten liitto (Co-1) or Finnish Transport Infrastructure Agency guide with dimensions; yield 1-2; the correct terms should cure the earlier query-shape failure.
+Q2 PT-PT | "Decreto-Lei 163/2006 norma técnica anexo pavimento táctil relevo mm sinalética altura dos caracteres" | expect municipal PDFs reproducing the decree annex; relief heights and sign character heights stated; 1-3 usable.
+Q3 NZ-EN | "Acceptable Solution D1/AS1 tactile ground surface indicators luminance reflectance value access routes" | expect building.govt.nz PDF; TGSI per AS/NZS 1428.4.1; LRV 30 percent contrast; 0-1 usable; the earlier NZ query did not name D1/AS1 in the query shape.
+Q4 AU-EN | "ABCB NCC guide tactile indicators AS 1428.4.1 dimensions height of domes luminance contrast 30 per cent" | expect an ABCB guide page with dimensions and the 30 percent luminance contrast; free; 1-2 usable.
+Q5 JA-JP | "道路の移動等円滑化整備ガイドライン 視覚障害者誘導用ブロック 点状ブロック 突起高さ 5mm 設置" | expect MLIT guideline text with block placement and the JIS T 9251 dimensions; 1-2 usable.
+Q6 ZH-CN | "无障碍设计规范 盲道 提示盲道 行进盲道 触感圆点 触感条 高度 mm" | expect GB 50763 or JGJ 169 text mirrored; strip and dot heights; 0-2 usable; previous attempt returned no figures.
+## appended 2026-12-07 01:11 UTC, before the query below was run
+Q7 AU-EN | "NCC 2025 Volume One Specification 15 Braille and tactile signs" | expect abcb.gov.au NCC 2025 page; the 2022 text (fetched in error as the current edition, found through Q4) states tactile characters 15-55 mm, relief 1-1.5 mm, mounting 1200-1600 mm and 30 percent luminance contrast; 2025 expected to carry the same or amended figures; 1 usable page.

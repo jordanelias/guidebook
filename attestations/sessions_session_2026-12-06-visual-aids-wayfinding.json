@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "session": "session_2026-12-06-visual-aids-wayfinding",
+  "artifact": "sessions/session_2026-12-06-visual-aids-wayfinding.md",
+  "doctrine_sha": "f468678",
+  "rules_in_scope": [
+    "integrity-protocol",
+    "source-discipline",
+    "adherence-logging-and-attestation"
+  ],
+  "per_rule_status": {
+    "integrity-protocol": {
+      "status": "FIRED",
+      "evidence_path": "sessions/session_2026-12-06-visual-aids-wayfinding.md",
+      "reason": "Every row was written through db.py against a scratch copy of data/guidebook.db, captured with emit_batch_sql.py and applied by migrate_db.py; no hand SQL. The canonical database hash was unchanged until the migration."
+    },
+    "source-discipline": {
+      "status": "FIRED",
+      "evidence_path": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/manifest.jsonl",
+      "reason": "Bibliographic fields came from logged Crossref payloads and --verify-authors was run. One DOI was typed from memory into a staged lead (REF-01045), found false against Crossref in the same session and retired; the record states it."
+    },
+    "adherence-logging-and-attestation": {
+      "status": "FIRED",
+      "evidence_path": "attestations/sessions_session_2026-12-06-visual-aids-wayfinding.json",
+      "reason": "One attestation for this one record."
+    }
+  },
+  "deviations": [
+    {
+      "rule": "source-discipline",
+      "reason": "Readings are recorded partial, not full; a reCAPTCHA page was registered as a derived text under REF-00522; one extraction (268) carries a lens basis text from the wrong clause; one Korean extraction (271) carried the wrong item number and was retired. All four are listed in the record."
+    },
+    {
+      "rule": "source-discipline",
+      "reason": "The first migration shipped with the five HIGH findings uncorrected; the repair is a second migration because the first was applied and migrations are immutable. Searches and scans cannot be rewritten, only annotated."
+    },
+    {
+      "rule": "source-discipline",
+      "reason": "A second research round ran after the pass closed. Its independent review could not be recorded as a pass (one pass per batch), so its findings sit in the record and the transcript, not in adversarial_findings. Open: Co-1 tier of DPO-restated norm values (owner question), parameter grain, partial scans storing pages_read equal to pages_total."
+    }
+  ],
+  "bias_direction": "Toward reading a code's tactile and sign provisions as if they were the topic. The record states that nine of the in-scope languages were not searched and that R1's Co-1 query found no Co-1 source.",
+  "independent_reviewer_counterclaim": "Raised by an independent antagonist agent on commit b884402 (21 findings, 5 HIGH): scoping review filed as T2; 'no block dimensions' false of a held Korean annex; false account of the retired lead REF-00393; UK and IE named as searched but not searched; Co-1 query not aimed at blind people. Sustained; repaired where a writer allows in the second data migration, the rest stated in the record and in GAP-395 to GAP-399.",
+  "verdict": "DEVIATION-LOGGED"
+}
