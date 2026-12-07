@@ -1,0 +1,1789 @@
+[[p1]]
+ 
+Contents lists available at ScienceDirect
+Building and Environment
+journal homepage: www.elsevier.com/locate/buildenv
+ 
+Ten questions concerning autism and auditory accessibility in buildings$
+Bruno S. Masiero a
+,∗, Fernanda Caldas-Correia a, Samuel H. Underwood b, Carmen Rosas-Pérez c, 
+Alaa Algargoosh d,e, Federica Bettarello f, Marco Caniato g, William J. Davies h, David Manley i, 
+Anna Remington j, Anjana Sivakumar i, Wayne J. Wilson k, Luca Zaniboni l, Lily M. Wang b
+a School of Electrical and Computer Engineering, Universidade Estadual de Campinas, Av. Albert Einstein, 400, Campinas, SP, 13083-852, Brazil
+b Durham School of Architectural Engineering and Construction, University of Nebraska-Lincoln, Scott Campus, Omaha, NE, 68182-0816, United States
+c Heriot-Watt University Edinburgh Campus, Edinburgh, EH14 4AS, United Kingdom
+d College of Architecture, Arts, and Design, Virginia Polytechnic Institute and State University, 1325 Perry St, Blacksburg, VA, 24061, United States
+e MIT Media Lab, School of Architecture and Planning, Massachusetts Institute of Technology, Cambridge, MA, 02139, United States
+f Engineering and Architecture Department, University of Trieste, via Valerio 6/a, Trieste, 34127, Italy
+g Faculty of Civil Engineering, Building Physics and Business Management, University of Applied Science – Stuttgart, Stuttgart, Germany
+h Acoustics Research Centre, University of Salford, 43 Crescent, Salford, M5 4WT, United Kingdom
+i DLR Group, 6457 Frances St, Suite 200, Omaha, NE, 68106, United States
+j Department of Psychology and Human Development, Institute of Education, University College London, 20 Bedford Way, London, WC1H 0AL, United Kingdom
+k School of Health & Rehabilitation Sciences, The University of Queensland, Brisbane, Queensland, 4072, Australia
+l Department of Environmental and Resource Engineering, Danmarks Tekniske Universitet, Nils Koppels Allé 402, 231, Kongens Lyngby, Denmark
+A R T I C L E  I N F O
+Keywords:
+Indoor environmental quality
+Acoustics
+Autism
+Accessibility
+Hearing
+ 
+A B S T R A C T
+The ten questions in this paper discuss how the auditory experience of autistic individuals is related to the built 
+environment, integrating perspectives from practitioners and researchers in acoustical engineering, audiology, 
+soundscapes, psychology, architecture, and indoor environment. Autism is a neurodevelopmental disability 
+associated with, as one of its main characteristics, hypo- or hypersensitivity to sensory stimuli. In the built 
+environment, the sensory profile of autistic individuals is directly impacted by thermal, visual, and (the main 
+topic of this paper) acoustical design. However, research on creating more acoustically-inclusive equipment or 
+spaces for this population is still limited, leading to shortcomings in existing acoustic design standards, which 
+do not consider such sensory processing differences. The paper highlights the limitations of current acoustic 
+standards, which are based on neurotypical hearing models, and advocates for inclusive design practices 
+that prioritize the needs of autistic individuals. We also present the shift from a purely medical model to 
+a more nuanced approach that includes discussing ethical research practices, autism as a social concept, 
+appropriate language, and disability rights. Key recommendations include participatory research, flexible 
+acoustic environments, and the adoption of universal design principles to create spaces that accommodate 
+sensory diversity, ensuring both functionality and well-being.
+1. Introduction
+The design of buildings has profound implications for human well-
+being, influencing comfort, functionality, and accessibility. While ar-
+chitectural and acoustic considerations have historically centered on 
+the needs of the general population, emerging research highlights the 
+importance of inclusive design for neurodivergent individuals, particu-
+larly autistic persons.
+Autism is a neurodevelopmental disability that influences how a 
+person interacts with the world. For example, differences in interac-
+tion style may lead to issues when socializing and communicating, 
+$ This article is part of a Special issue entitled: ‘10 Questions-to be added as first item in regular issue’ published in Building and Environment.
+∗Corresponding author.
+E-mail address: masiero@unicamp.br (B.S. Masiero).
+especially in interactions with non-autistic (also referred to as allistic) 
+individuals. A second key aspect of the autistic experience is different 
+sensory processing compared to the general neurotypical population. 
+These differences span both hyper- and hyposensitivity: responses of 
+greater or lesser intensity to sensory stimuli such as lights, sounds, 
+tastes, textures/touch, and smells. Hypersensitivity can be linked to 
+increased anxiety and avoidance when the sensory experience is nega-
+tive [1] and prolonged seeking when the experience is positive [2]. At 
+the same time, hyposensitivity can cause the need for an exaggerated 
+sensory stimulus, e.g., loud sounds and bright lights.
+https://doi.org/10.1016/j.buildenv.2025.113634
+Received 7 April 2025; Received in revised form 5 August 2025; Accepted 8 August 2025
+Building and Environment 286 (2025) 113634 
+Available online 22 September 2025 
+0360-1323/© 2025 The Authors. Published by Elsevier Ltd. This is an open access article under the CC BY license ( http://creativecommons.org/licenses/by/4.0/ ). 
+
+[[p2]]
+B.S. Masiero et al.
+Fig. 1. Graphical abstract.
+These unique sensory processing differences can make certain en-
+vironments overwhelming or under-stimulating. This affects autistic 
+people’s interaction with indoor spaces and their overall quality of 
+life. Auditory processing, in particular, presents distinct challenges, 
+with many autistic individuals experiencing hypersensitivity to noise, 
+difficulty distinguishing speech from background noise, or discomfort 
+in acoustically reflective spaces. These factors underscore the need 
+to develop environments that accommodate various sensory needs, 
+ensuring both functionality and well-being. 
+This paper addresses key questions regarding the relationship be-
+tween autism and auditory accessibility in buildings, focusing on how 
+acoustic environments can be adapted to better support autistic indi-
+viduals. The contemporary understanding of autism and how it shapes 
+research methodologies is an open issue. As such, the present paper also 
+discusses the shift from a purely medical model to a more nuanced, 
+participatory approach that values autistic voices and lived experi-
+ences. The answers are based on a combination of general literature 
+review, expert opinions, and participatory research involving autistic 
+individuals.
+Given the increasing recognition of the importance of auditory 
+accessibility, we assert the need to revisit existing standards and design 
+guidelines. Such guidelines set the standard for the whole population, 
+but rarely include autistic needs.
+Alongside this call to action, we acknowledge the challenges to 
+implementing effective acoustic interventions and the barriers to long-
+term success. These barriers often include a lack of awareness, insuffi-
+cient policy frameworks, and economic constraints, all of which hinder 
+the widespread adoption of inclusive design principles.
+Furthermore, strategies to advance auditory accessibility in archi-
+tectural practice and policy are absent. This emphasizes the need to 
+incorporate universal design principles as a means to create envi-
+ronments that accommodate diverse sensory needs. Universal design 
+principles advocate for spaces that are inherently accessible to all indi-
+viduals, reducing the need for retroactive modifications, and fostering 
+inclusivity from the outset.
+The present paper addresses these issues by answering ten key 
+questions with the following topics:
+First, we consider how autism is viewed nowadays (Q1) and how 
+researchers can promote appropriate and ethical autism research prac-
+tices (Q2). Next, the relationship between autism and buildings is 
+introduced (Q3), with a subsequent focus on the hearing experiences 
+of autistic individuals and different aspects of buildings that might 
+positively or negatively impact such experiences (Q4 and Q5). Current 
+guidelines, metrics to account for autistic populations, and possible 
+long-term barriers are then discussed to lay the foundations for prac-
+tical solutions (Q6 to Q8). Lastly, we outline recommendations for 
+moving auditory accessibility forward (Q9) and the value of universal 
+design (Q10). An overview of the structure of this paper is presented 
+in the graphical abstract (Fig. 1).
+At the outset, we wish to note that while some of the terms in-
+cluded in this article are still used by some health professionals for 
+diagnostic purposes, the definition of autism and its characteristics 
+are being widely updated to avoid the use of ableist framings and 
+to match the preferences of autistic people and the considerations of 
+the autistic rights movement [3]. Most autistic individuals, including 
+autistic autism researchers, link the pathology model and its charac-
+terization of autism as a ‘deficit’ to dehumanizing research rooted in 
+denial of subjectivity, identity, and epistemic authority [4]. In their 
+study, Botha and Cage [4] found that medicalized narratives were 
+associated with higher ableist cues. They also found that the majority 
+of autism researchers personally preferred the use of identity-first 
+language (‘‘autistic person’’) versus person-first language (‘‘person with 
+autism’’).
+This interdisciplinary collaboration brings together expertise from 
+acoustical engineering, architecture, psychology, audiology, and autism 
+research across multiple countries. Each question was developed col-
+laboratively, with author pairs taking initial responsibility for drafting 
+responses based on their specialized knowledge, followed by iterative 
+group review to ensure consistency and coherence. The answers synthe-
+size current literature, expert knowledge, and emerging evidence from 
+participatory research with autistic individuals.
+Through this approach, we aim to bridge the gap between theory 
+and practice, advocating for an evidence-based approach to designing 
+environments that are inclusive, comfortable and accessible for all indi-
+viduals, regardless of their sensory processing differences. In doing so, 
+we seek to contribute to a broader movement toward designing spaces 
+Building and Environment 286 (2025) 113634 
+2 
+
+[[p3]]
+B.S. Masiero et al.
+that respect and accommodate human diversity, ultimately enhancing 
+the quality of life for autistic individuals and many others who benefit 
+from improved auditory environments.
+2. Questions
+2.1. What is autism today?
+Answer:
+Our collective understanding of autism is evolving. The key to this 
+evolution has been a shift in focus away from autism as a disorder 
+towards autism as a natural variation in human cognition.
+Medical models describe autism as Autism Spectrum Disorder (ASD). 
+The American Psychiatric Association’s Diagnostic and Statistical Man-
+ual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR) [5] 
+states that a diagnosis of ASD requires evidence of (1) persistent deficits 
+in social communication and interaction (e.g., challenges in social-
+emotional reciprocity, non-verbal communication, and relationship 
+building); and (2) restricted, repetitive patterns of behavior, inter-
+ests, or activities (e.g., repetitive movements or speech, insistence 
+on sameness, intense interests, and - as noted in our introduction - 
+unusual sensory responses). These symptoms must be present from 
+early development (early childhood); cause significant impairment in 
+social, occupational, or other important areas of functioning; and not 
+be better explained by intellectual disability or global developmental 
+delay [5]. Assessments for ASD vary by region but often involve a 
+range of tests and observations performed by a lead practitioner (such 
+as a pediatrician or psychiatrist) or a multidisciplinary team (such as a 
+pediatrician, psychiatrist, psychologist, speech pathologist, and other 
+healthcare professionals). In some cases, a diagnosis of ASD can be 
+offered as Level 1 (requiring support), Level 2 (requiring substantial 
+support), or Level 3 (requiring very substantial support) [5].
+Neurodiversity paradigms focus on the lived experiences of autistic 
+individuals to describe autism as a neurological difference within the 
+variation of human cognition [6,7]. These paradigms are underpinned 
+by the social models of disability, recognizing the status of disabil-
+ity, and relating the major disabling aspects of autism to societal 
+factors [8]. This has allowed the well-being and autonomy of autis-
+tic individuals to be prioritized by demanding societal adjustments 
+that ensure inclusion over therapeutic treatments that risk exclusivity 
+and psychological harm [9]. The neurodiversity movement has also 
+amplified autistic voices in research to better serve the interests and 
+well-being of autistic individuals without suppressing their traits or 
+characteristics [4].
+Both medical models and neurodiversity paradigms of autism high-
+light the wide range of strengths and challenges for autistic individu-
+als that need to be understood and accommodated on an individual 
+basis [10–18]. Some commonly identified characteristics in autistic 
+people are:
+1. heightened sensitivity to sensory input such as sound, light, or 
+textures;
+2. exceptional attention to detail and the ability to notice subtle 
+patterns and recall intricate information;
+3. strong visual and spatial abilities;
+4. an ability to focus intensely on areas of interest, leading to 
+extensive knowledge of specific topics; logical and analytical 
+thinking ideal for systematic problem-solving, data analysis, and 
+mathematical reasoning; and remarkable creative talent in areas 
+such as art and music;
+5. challenges with traditional verbal communication (sometimes 
+requiring alternative methods of communication) and with non-
+autistic social cues and societal norms that affect non-autistic 
+social interaction.
+In specific environments and situations, a higher capacity to per-
+ceive, analyze, and process information from the environment can lead 
+autistic people to feel highly overwhelmed, leading to ‘‘shutdowns’’ 
+(disconnection from the environment to protect from more external 
+inputs) and/or ‘‘meltdowns’’ (externalization of the state of sensory 
+overwhelm). Possessing such high capacity can also place higher long-
+term demands on energy levels, which can lead to burnout, difficulties 
+with unexpected events, and ongoing challenges to the autistic person’s 
+sensory needs and preferences.
+Our evolving understanding of autism underscores the need to 
+understand the lived experiences of autistic individuals in their words 
+and the words of those they trust [19]. Only by understanding these 
+experiences can we celebrate the unique strengths and perspectives 
+that autistic individuals bring to society and foster more inclusive and 
+accepting environments that are both acceptable and accessible to all.
+2.2. How can researchers promote appropriate and ethical autism research 
+practices?
+Answer:
+Promoting suitable practices in autism research and discourse re-
+quires a multi-dimensional, inclusive, and ethically grounded approach. 
+Building on Q1’s discussion of evolving autism understanding, appro-
+priate and ethical practices in autism research require addressing his-
+torical biases while implementing participatory methodologies. Studies 
+have disproportionately focused on autistic children [20], with gender 
+and racial biases remaining prevalent [21]. These disparities stem 
+from male-centric diagnostic criteria and underreporting in diverse 
+populations [22–26]. Given autism’s complexity beyond simplified di-
+agnostic levels [27,28], it would be essential that all the subgroups 
+(e.g., genders, ages, races, ethnicities, level of support, specific co-
+occurring conditions) are represented in research to have outcomes 
+fostering design solutions that target the needs of the whole autistic 
+population. Nevertheless, including an overall sample of the entire 
+autistic population in a single study is not possible due to: (1) the 
+necessity to design targeted experiments tailored to the specific needs 
+of each group; (2) results from different subgroups likely being non 
+comparable (due to the use of different methodologies); (3) practical 
+impossibility to reach such a diverse sample with sufficient statistical 
+power; (4) ethical barriers [29–32].
+To ensure a comprehensive understanding of autism and indoor 
+environments, multiple studies should be encouraged, targeting specific 
+and diverse participant groups with distinct characteristics, allowing 
+for meaningful comparisons across different samples or control groups. 
+Researchers should clearly describe the demographic composition of 
+the study samples acknowledging, in addition to gender and age of 
+participants, co-occurring conditions, sensory profiles, and functional 
+variability. The practical barriers to reaching a broader group should 
+be outlined in the limitations, discussing how this aspect limits the 
+generalization of results. In this way, dissemination and communica-
+tion activities could raise awareness about the intrinsic diversity of 
+the autism population, reducing the misconception that only certain 
+categories can be autistic and fostering research involving more autistic 
+groups.
+Most research on indoor environments and autism is based on 
+third-party observations or expert opinions from other fields, such 
+as neurology and psychology. Therefore, design guidelines often rely 
+on assumptions about sensory needs rather than empirical data from 
+autistic individuals [33]. Studies show that autistic participants report 
+more sensory challenges than informants recognize, highlighting the 
+need to include their direct perspectives in research [19]. Despite the 
+paradigm shift toward valuing autistic voices, practical barriers remain. 
+Ethical constraints from the Helsinki Declaration [34] and miscon-
+ceptions about self-awareness [35] may limit research participation 
+of autistic individuals who, for example, face communication barri-
+ers [32]. For such a group, which includes non-verbal and non-speaking 
+Building and Environment 286 (2025) 113634 
+3 
+
+[[p4]]
+B.S. Masiero et al.
+persons,1 Augmentative and Alternative Communication (AAC) may be 
+used [36]. AAC encompasses a variety of methods that go beyond the 
+traditional reliance on speaking, hearing, and even verbal communica-
+tion. A few examples of AAC techniques are: writing, sign language, 
+text-to-speech and speech-to-text tools, as well as graphic symbols and 
+pictograms. Specific simplified questionnaires (e.g., use of pictograms, 
+Boolean questions such as ‘‘Is the noise too loud?’’) can be feasible 
+solutions [37,38].
+It is worth mentioning that vulnerable groups already communicate 
+daily with individuals who are around them [31]. In some cases, the 
+researchers and the autistic participants could benefit from a multidis-
+ciplinary team formed by individuals who are in direct contact with 
+the them. These include other autistic persons, parents, professional 
+caregivers, psychologists, psychiatrists, speech therapists, educators, 
+and/or occupational therapists [39,40]. These individuals are essential 
+in providing the right tools for effective communication, instead of 
+being the single reference for the autistic person. The procedures could 
+be designed with the aid of multidisciplinary teams [41], providing 
+valuable insights for researchers in areas such as engineering and 
+architecture.
+In order to ensure relevance, effectiveness, and applicability, par-
+ticipatory and bottom-up approaches should be used for the design of 
+research activities [42]. Especially when direct involvement of autistic 
+researchers cannot be ensured [43], caregivers and/or autistic partici-
+pants should be involved while developing the protocol. This approach 
+involves clearly communicating the research objectives, outlining pro-
+cedures, and emphasizing the mutual benefits, such as enhancing sci-
+entific understanding and improving the quality of life for autistic 
+individuals. Participants should be informed of their rights (e.g., to 
+withdraw from the experiment at any point without consequences) 
+and allowed to visit the research facilities before the experiment [44]. 
+Their considerations and suggestions should be taken into account in 
+the experimental design. To operationalize these principles, strategies 
+developed by McDonald et al. [45] for research with the participation 
+of adults with intellectual disabilities (ID) could be adapted for autistic 
+individuals with or without ID. These strategies include ([45], page 6): 
+‘‘have team members with skills in communicating with adults with ID; 
+have multiple people explain the study; demonstrate study procedures; 
+provide time to think between sharing study information and asking 
+prospective participants to make a consent decision (this may include 
+multiple points of contact prior to making a decision); in-person meet-
+ings; provide individualized accommodations; conduct in a familiar 
+and comfortable setting and attend to sensory environment’’. Such 
+practices not only reduce potential distress but may also foster trust 
+and engagement, ultimately leading to more accurate and meaningful 
+data. Finally, to promote the engagement of the target population, 
+the research findings should be published in accessible formats [46] 
+and results should be shared with autistic communities, and not only 
+academic audiences.
+Future research about non-invasive methodologies should be en-
+couraged. One example is the use of wearable technologies capable 
+of detecting physiological indicators of stress, such as heart rate and 
+electrodermal activity (EDA) [47]. The galvanic skin response (GSR), 
+a widely recognized EDA measure, is considered a gold standard for 
+assessing sensory reactivity in autistic populations, as it quantifies 
+changes in skin conductance associated with emotional and sensory 
+stimuli [48]. Elevated GSR levels may reflect heightened sensory or 
+1 Verbal communication refers to any communication using structured 
+language, whether spoken, written, or signed. The term ’non-speaking’ de-
+scribes individuals who do not use oral speech but may communicate through 
+writing, typing, sign language, or communication devices. ’Non-verbal’ refers 
+to individuals who do not use structured language in any form. It is important 
+to note that many non-speaking autistic individuals are highly verbal through 
+alternative communication methods.
+emotional responses. In addition to physiological monitoring, improve-
+ments in subjective assessment tools are necessary prior to their appli-
+cation with autistic adults. Nicolaidis et al. [49] highlight that many 
+existing survey instruments contain complex vocabulary, ambiguous 
+phrasing, and figurative language, which can lead to confusion and 
+anxiety among participants. To address these issues, the authors rec-
+ommend providing contextual explanations, using simplified and direct 
+language, and incorporating visual aids to support comprehension. 
+Researchers should adopt the language preferences expressed by the 
+autistic community, as discussed in Q1, ensuring respectful and ethical 
+research practices [4].
+2.3. What aspects of the built environment might impact the experience of 
+autistic persons?
+Answer: Historically, buildings have been planned primarily to 
+cater to neurotypical populations, with little consideration given to 
+the needs of neurodivergent individuals, including those on the autism 
+spectrum [50]. In fact, autistic individuals exhibit different sensory 
+processing patterns [50–52], with a potentially strong impact on their 
+perception of Indoor Environmental Quality (IEQ). For this reason, 
+such environments can present significant challenges, either limiting 
+access or creating overwhelming experiences when accessed [53]. This 
+can contribute to feelings of marginalization due to unequal access to 
+resources [54].
+Hearing is often considered the most impactful sensory modal-
+ity in terms of autistic sensitivities [29,53]. Unexpected noises and 
+high-intensity or high-pitched sounds can be distressing, potentially 
+triggering misophonia or hyperacusis [55–57]. Additionally, difficulties 
+with sensory gating may cause background noise and reverberation to 
+interfere with speech intelligibility [33,50,58,59]. Despite the promi-
+nence of auditory sensitivity, which is indeed the main focus of this 
+paper, other IEQ and design factors may also have a heightened im-
+pact on the well-being of autistic individuals compared to the general 
+population. This is partly due to the multi-domain nature of IEQ, 
+where interactions among comfort domains collectively shape indoor 
+well-being [60,61]. For instance, synesthesia, where stimulation in one 
+sensory modality triggers perception in another, such as seeing numbers 
+as colors, has a reported prevalence of 18.6% in the autistic population, 
+nearly three times higher than in non-autistic individuals [62]. This 
+may intensify cross-modal interactions or amplify the influence of 
+non-auditory stimuli on acoustic perception.
+Moreover, the literature widely recognizes that autistic individ-
+uals often experience heightened sensitivities across multiple sen-
+sory modalities, which can significantly influence their perception of 
+IEQ [63–65]. Visual environments may be overstimulating (e.g., flick-
+ering lights, excessive brightness, glare, and complex patterns) or 
+understimulating (e.g., dim lighting, monotonous environments, and 
+shadowy areas) [33,50,59]. Furthermore, differences in melatonin pro-
+duction make daylight exposure a critical factor in regulating the 
+sleep-wake cycle in autistic individuals [66–68]. In addition to the 
+documented higher sensitivity in acoustic and visual domains, autistic 
+people commonly experience heightened thermal sensitivity, often 
+perceiving uncomfortable thermal conditions as more extreme [44], 
+and may be negatively affected by certain indoor odors, including 
+fragranced consumer products [69].
+Other design elements that may disproportionately affect autistic 
+individuals include spatial layout, as complex configurations can induce 
+anxiety and disorientation. Key considerations include zoning, spatial 
+sequencing, and differentiation through color or ceiling height [50,
+59,70]. While sensory interactions can sometimes cause discomfort, 
+they can also be harnessed to create engaging experiences. Cross-modal 
+sensory affordances, for example, can be intentionally used to design 
+environments where one sense stimulates another [71]. In this context, 
+interactions between senses can create discomfort but can also be 
+engaging. In relation to this aspect, a recent study conducted in a living 
+Building and Environment 286 (2025) 113634 
+4 
+
+[[p5]]
+B.S. Masiero et al.
+laboratory found that access to a view out may help mitigate thermal 
+discomfort in autistic adults [44]. Positive stimulation, including aes-
+thetics, such as engaging design elements such as natural materials, 
+indirect lighting, and curved surfaces, can aid restoration [50,72], 
+and natural elements can promote healing indoors. However, current 
+studies mainly focus on outdoor settings [50,73].
+For these reasons, whether acoustic is the most impactful factor, 
+proper IEQ design should address all comfort domains, as inadequate 
+environments can lead to significant challenges. Sánchez et al. suggest 
+that behaviors often seen as problematic may stem from environments 
+lacking adaptability. Well-designed spaces can support autistic indi-
+viduals by easing sensory processing and promoting autonomy [74]. 
+Despite growing evidence of diverse needs, IEQ requirements for autis-
+tic individuals remain underexplored, and current standards are still 
+based on data from the general population [33,75]. Although the 
+United Nations calls for inclusive public spaces by 2030 [76,77], cur-
+rent design practices continue to prioritize physical accessibility for 
+visible disabilities [50,74].
+Further, while autistic people are more sensitive to the IEQ elements 
+discussed above, the general population would likely benefit from 
+autism-targeted improvements in indoor design [72]. However, there 
+is also the potential for conflict between the needs of autistic and 
+non-autistic space occupants. Further data is needed to help identify 
+situations where accommodations might conflict, and allow exploration 
+of strategies to resolve those conflicts.
+2.4. How do autistic people experience hearing?
+Answer: Autistic people report several different kinds of hear-
+ing differences compared to non-autistic people. These can lead to 
+disadvantages or advantages, depending somewhat on context and 
+environment. Hyperacusis (decreased tolerance of loudness) is expe-
+rienced by 37%–45% of autistic people [57] compared to 0.2–17.2% 
+of the general population [78]. Khalfa et al. found an increase in 
+loudness growth curves of about 20 dB between small samples of 
+autistic and non-autistic participants [79]. This substantial difference 
+perhaps explains the frequent use of ear defenders by autistic people in 
+noisy spaces like classrooms [2]. But even quiet sounds can be harder 
+to habituate to for autistic people [80].
+Pitch is fundamental to hearing [81]. A meta-analysis by Chen 
+et al. concluded that autistic people exhibit enhanced pitch perception 
+compared to non-autistic people [82]. The superiority includes more 
+accurate relative pitch discrimination [83], better long-term melodic 
+memory [84], and higher prevalence of absolute (perfect) pitch recog-
+nition (5%–11% vs < 0.01% in the general population) [85]. At the 
+same time, perception of global structural features of music is pre-
+served [86]. Not surprisingly, autistic traits are over-represented in 
+professional musicians [87].
+Speech perception in the presence of background noise is one of 
+the most important functions of human hearing [88]. A systematic 
+review of speech-in-noise research found differences between autistic 
+and non-autistic participants when the background noise was speech 
+babble [89]. A typical laboratory result is provided by Schafer et al. 
+who reported that autistic children needed the speech level increased 
+by 2.4 dB to match the performance of non-autistic children. In com-
+parison, the performance gap for young adults was 0.7 dB [90]. These 
+slight differences in laboratory tests are accompanied by significant but 
+heterogeneous difficulties in everyday conversations [91].
+Researchers trying to explain why greater sensitivity to pitch and 
+level might coincide with difficulties in processing speech currently 
+focus on two areas. At the behavioral level, judgments of the temporal 
+order of auditory cues are worse in autistic people [92], and this 
+seems to impair the ‘dip listening’ strategy used to glimpse speech 
+when noise briefly dips [93]. At the neural level, researchers study 
+an electroencephalographic phenomenon called mismatch negativity 
+(MMN), an involuntary response to novelty in a series of sounds. 
+Autistic people exhibit smaller and slower MMN responses to changes 
+in speech [94] and tones, although effect sizes are small [95].
+Not suppressing background sounds may also confer advantages 
+in some situations. Remington and Fairnie found that autistic people 
+were better at detecting a target sound against several competing 
+sounds, and that the advantage increased with the complexity of the 
+task [96]. Davies found that some autistic people reported a capacity 
+for perceiving fine detail and structure in complex soundscapes and 
+music [97].
+No theory yet offers quantitative predictions of all the findings 
+above. Perhaps the most promising is the predictive coding frame-
+work [98] – which states that the brain seeks to minimize the error 
+between its sensory inputs and its prediction of the world [99]. It 
+has been suggested that autistic brains place more weight on sensory 
+input compared to previous experience [100]. More accurate autistic 
+perception of the world may come at a cost, as autistic individuals may 
+not automatically suppress large parts of the world – the background 
+– making processing more cognitively expensive [101]. More work is 
+needed to develop and apply this model.
+2.5. How do acoustic aspects of the built environment impact the experience 
+of autistic people?
+Answer: Autistic individuals often experience buildings differently 
+from their non-autistic peers. Recent interdisciplinary research indi-
+cates a common trend: acoustics emerge as one of the most significant 
+stressors within various environments [102–105]. This fact has a direct 
+impact on autistic people, where unsuitable daily life environments 
+can result in high levels of stress and significant adverse effects on 
+multiple aspects of personal, social, and professional life, health, and 
+well-being [106,107].
+The study of the acoustic aspects of buildings has traditionally 
+been approached from two different viewpoints: ‘‘noisy space’’ and 
+‘‘quiet space’’ according to the number and level of sound stimuli (see, 
+for example, [77,108]). In addition, acoustic environments are also 
+perceived not only based on intensity, but also on contextual meaning, 
+predictability, and emotional valence [109,110]. This is particularly 
+relevant for autistic individuals, as research shows that background 
+noise, particularly sudden, anthropogenic sounds and continuous, low-
+frequency noises, is a prominent source of distress for autistic peo-
+ple [29,30,53]. For example, Keith et al. [111] examined the effects 
+of noise on autistic and non-autistic adolescents by asking participants 
+to complete cognitive tasks of varying difficulty under different back-
+ground noise conditions. The noise level (75 dB) and type (noises of 
+children engaged in work and conversation) were selected to replicate 
+the average volume and the intermittent characteristics of noise typi-
+cally observed in a classroom. Findings indicated that the addition of 
+noise had a slight negative impact on the performance of both groups. 
+However, while heart rate for both groups increased with noise on 
+the easier task, only autistic adolescents’ heart rates continued rising 
+on the more difficult task. This suggests that the necessity to manage 
+background sounds was only a significant additional stressor for this 
+group. Spaces intended for high-focus activities would benefit from 
+enhanced acoustic control, providing an environment conducive to 
+concentration and reduced sensory overload [70].
+Block [112] conducted a study that emphasized optimizing visual 
+and acoustic comfort for autistic children in classroom settings. Re-
+sults from this study indicated that reduced-stimulus environments, 
+particularly those with minimal acoustic elements, can facilitate im-
+proved decision-making processes. The study identified background 
+noises, including traffic and heating, ventilation, and air conditioning 
+(HVAC) systems, which were found to particularly impair focus ca-
+pabilities and comfort for autistic individuals. These experiences are 
+also shared by autistic educators, whose perspectives have often been 
+overlooked in research but who can encounter significant challenges 
+Building and Environment 286 (2025) 113634 
+5 
+
+[[p6]]
+B.S. Masiero et al.
+due to inadequate acoustic conditions that can lead them to leave their 
+careers [113].
+The second aspect (quiet space) addresses the necessity of access to 
+a tranquil environment. In this regard, Gaudion [114] underscores the 
+importance of inclusive design approaches that specifically address sen-
+sory needs in autistic individuals, promoting sensory-friendly outdoor 
+environments tailored for neurodivergent users. Creating ‘‘quiet’’ spaces 
+does not necessarily require complete silence; the goal is to establish a 
+sensorially positive environment that fosters relaxation and minimizes 
+sensory stress. Sarrett [115] proposes that an adequate quiet space 
+should feature low lighting, minimal noise, and be free of strong odors. 
+In this view, high reverberation times (RT), low speech clarity (C50), 
+and inadequate definition (D50) are consistently identified as factors 
+that negatively impact autistic individuals in indoor environments, as 
+well as other people with auditory differences.
+Emerging evidence indicates that vibrant but positively perceived 
+environments — those characterized by meaningful, rhythmic, or nat-
+ural sounds — can be suitable, and even beneficial, for some autistic 
+individuals in some specific contexts [116]. For example, dynamic 
+acoustic settings may support engagement in educational or social 
+spaces, provided they are not overwhelming. Conversely, for indi-
+viduals with pronounced sensory sensitivities, calm and acoustically 
+neutral environments remain essential to avoid sensory overload and 
+foster a sense of control [117]. These contrasting needs underscore 
+the importance of designing for sensory diversity, offering a range 
+of acoustic scenarios, and allowing for user choice and modulation. 
+Rather than aiming for generic acoustic solutions, inclusive design 
+must adopt a pluralistic and flexible approach, accounting for the 
+heterogeneity of autistic sensory profiles and prioritizing subjective 
+experience alongside technical performance.
+To address all these challenges, acoustic design can play a vi-
+tal role in mitigating sensory overload by creating more auditory-
+accessible spaces as well as low-stimulus areas, such as designated 
+quiet spaces, within environments prone to high auditory stimuli [118]. 
+Experimental studies have shown that these improvements in acoustic 
+environments yield tangible benefits in both behavioral and academic 
+contexts [118]. Research with autistic children shows that the reduc-
+tion of reverberation and background noise can positively influence be-
+havior, mood, comfort, attention, academic performance, attendance, 
+and engagement among autistic students or students with dyspraxia [2,
+119].
+In conclusion, ongoing research should be more coordinated in 
+identifying specific thresholds tailored to acoustic and sensory needs 
+for autistic users. This will offer an opportunity to enhance inclusion 
+in buildings, addressing a vital aspect of well-being for all individuals.
+2.6. What are current standards or guidelines for building acoustics?
+Answer:
+The acoustical design of buildings includes the analysis and co-
+ordination of architectural and engineering (structural, mechanical, 
+electrical, plumbing, etc.) systems and components that make up a 
+modern building and their impact on building occupants. Acoustical 
+performance requirements in buildings vary significantly by region, 
+country, and building type. While some jurisdictions mandate acoustic 
+performance for specific building types such as multi-family housing, 
+schools, and hospitals, coverage and stringency differ considerably 
+across different regulatory frameworks.
+Recent international reviews of acoustic codes and standards reveal 
+this diversity [120,121]. Van Reenen and Manley, and Tardini et al. 
+found that among over 50 countries surveyed, approximately 90% have 
+building codes for schools, 85% have national standards, and 30% 
+provide guidelines, but only about 55% explicitly mandate acoustic 
+design and performance requirements.
+In the United States, the International Building Code includes manda-
+tory requirements for sound transmission in multifamily residential 
+buildings (IBC Section 1206) and Enhanced Classroom Acoustics (IBC 
+Section 1207) [122], though enforcement varies at state and local 
+levels. European countries typically have more comprehensive acoustic 
+requirements: the UK’s Building Regulations mandate compliance with 
+BB93 for schools [123], Germany applies DIN 18041 for classroom 
+acoustics [124], and Norway requires ‘‘Class C’’ acoustic performance 
+under TEK’10 [125]. Australia and New Zealand implement acous-
+tic performance through AS/NZS 2107 standards [126], while Asian 
+countries have developed region-specific criteria—Japan follows AIJ 
+standards for school acoustics [127], China applies GB/T 50356 for 
+auditoriums and GB 50118 for schools with NR-30 background noise 
+limits [128,129], and Russia uses SP 254 and SP 275 standards for 
+workplace and building acoustics [130,131]. Brazil follows NBR stan-
+dards for acoustic performance, including NBR 10152 specifying a limit 
+of 40 dBA ambient noise in classrooms [132].
+Acoustical performance is typically measured through standardized 
+metrics including reverberation time, background noise levels, sound 
+transmission class ratings, and speech intelligibility indices. These mea-
+surements form the foundation for compliance verification and provide 
+the quantitative basis for assessing whether built environments meet 
+established criteria, though the specific metrics and target values vary 
+significantly between jurisdictions.
+A fundamental challenge is that there is no international agreement 
+on acoustical performance criteria, and access to detailed standards 
+from various nations can be difficult due to quantity, cost, and lan-
+guage barriers. This review focuses primarily on standards and codes 
+accessible in English and those from countries where the authors have 
+direct access to building code documentation.
+The vast majority of acoustic standards currently in effect from 
+the American National Standards Institute (ANSI), the American So-
+ciety for Testing and Materials (ASTM), and the International Or-
+ganization for Standardization (ISO) focus on measurement proce-
+dures of acoustical materials, assemblies, equipment, and building 
+performance. Two notable exceptions include: ISO 23591:2021 Acous-
+tic quality criteria for music rehearsal rooms and spaces [133], and 
+ANSI/ASA S12.60/Part 1–2010 (R2020) Acoustical Performance Crite-
+ria, Design Requirements, and Guidelines for Schools, Part 1: Perma-
+nent Schools [134].
+These two standards illustrate the typical practice in the building 
+design field: guidelines and performance criteria for buildings are 
+separated by building use type. Unlike ISO 23591 and ANSI S12.60, 
+acoustical criteria are typically included within more comprehensive 
+building program documents instead of standalone acoustic guideline 
+documents.
+One example is the Facility Guidelines Institute (FGI) Guidelines 
+for the Design and Construction of Hospitals [135], which includes 
+a section on acoustic design requirements for hospitals, along with 
+sections for all the architectural and engineering disciplines, in addition 
+to specific healthcare-related specialty needs such as medical and labo-
+ratory equipment. Similar sector-specific guideline documents include 
+the US Courts Design Guide [136] for the design and construction 
+of federal courthouses in the United States and the US General Ser-
+vices Administration P100 Facilities Standards for the Public Buildings 
+Service for government office buildings [137].
+Sustainability programs and rating systems such as LEED (Leader-
+ship in Energy and Environmental Design), WELL, Green Globes, CHPS 
+(Collaborative for High Performance Schools), and International Green 
+Construction Code also include considerations for acoustical perfor-
+mance, typically within Indoor Environmental Quality sections. These 
+commonly include background noise limits (typically 35-45 dBA), re-
+verberation time requirements (usually 0.6–1.2 s depending on room 
+volume and use), and sound isolation criteria (often STC-45 to STC-55 
+for wall assemblies) aimed at supporting occupant health and produc-
+tivity.
+However, a rarely stated assumption underlies these various stan-
+dards and guidelines: they are largely based upon historically average 
+Building and Environment 286 (2025) 113634 
+6 
+
+[[p7]]
+B.S. Masiero et al.
+human occupants with ‘‘normal’’ auditory sensitivities. While ANSI 
+S12.60 includes some consideration for students with hearing differ-
+ences, and the Americans with Disabilities Act of 1990 (ADA) requires 
+assisted listening devices in assembly areas, explicit consideration for 
+autistic populations remains rare in current building acoustic standards 
+and codes, though some emerging guidelines are beginning to address 
+this gap (as discussed in Q9).
+2.7. To what extent do the acoustical metrics referenced in current research 
+and guidelines/standards account for autistic populations?
+Answer: Building on the research findings presented in Sections 2.4
+and 2.5, which demonstrate that autistic individuals often experience 
+hyperacusis, enhanced pitch perception, and difficulties with speech-in-
+noise processing, it becomes evident that current acoustic metrics may 
+inadequately address these specific needs. For example, research shows 
+that autistic individuals require quiet spaces with minimal noise [115] 
+and experience distress from sudden, anthropogenic sounds [29,30,53], 
+yet current NC curves and A-weighting systems may not adequately 
+define what constitutes acceptable noise levels for this population, 
+suggesting the need for more stringent criteria and metrics that account 
+for sudden sound events rather than only steady-state levels.
+Building on Q6’s analysis of current standards’ limitations, the 
+question remains: which design metrics can appropriately account for 
+autistic populations? Current acoustical metrics were developed using 
+conventional hearing models with specific demographic limitations 
+that become apparent when examining their methodological founda-
+tions [138].
+For example, the A-weighting filter for sound pressure levels (i.e. 
+dBA), intended to account for the sensitivity of the human ear to dif-
+ferent frequency bands, was developed using equal loudness contours 
+which account for only ‘‘otologically normal’’ persons in the age range 
+from 18 years to 25 years [138,139]. At the time of writing, this age 
+range is estimated only to describe 12% of the global population [76], 
+and the proportion of ‘‘otologically normal’’ persons within that de-
+mographic is likely lower than 12% considering other kinds of aural 
+diversity [140]. Moreover, despite being initially developed to model 
+loudness perception, A-weighting is now also used to model many other 
+types of human response to sound, including annoyance [141], risk of 
+hearing damage [142], and cardiovascular disease [143].
+Noise criterion (NC) curves are another metric commonly refer-
+enced in standards and design guides in the United States to assess 
+indoor noise from HVAC equipment. NC curves were developed from 
+the responses of participants who ‘‘felt that they were neither unusually 
+sensitive nor insensitive to noise’’ and who ‘‘the great majority assessed 
+their hearing as good’’ [144]. Further work is needed to determine if 
+the NC curve system is appropriate to describe the auditory experience 
+of autistic persons.
+Another rating method in the United States is the Room Criteria 
+(RC) methodology. Blazier [145] developed RC from HVAC noise level 
+measurements in unoccupied buildings. Like NC, the RC contours were 
+intended to evaluate spaces where HVAC systems were the primary 
+noise source. Later, Blazier [146] suggested improvements to the RC 
+methodology, which led to the development of the Room Criteria 
+Mark II (RC Mark II) methodology. In the Mark II method, a quality 
+assessment index (QAI) measures octave-band sound pressure level 
+deviations from a neutral-sounding reference spectrum. In the RC Mark 
+II system, a spectral identifier indicates whether a noise spectrum is 
+imbalanced (low frequency, mid-frequency, and high frequency) or 
+neutral. The inclusion criteria used to collect subjective responses from 
+occupants does not appear to have been reported in any of Blazier’s 
+published works [145,146], so it is unclear if the perspective of autistic 
+persons was represented.
+Common sources of environmental noise, such as traffic or aircraft 
+noise, concentrate their sound power emissions at low and very low 
+frequencies, which are not as heavily weighted by the dBA or NC 
+systems. This, combined with constructive solutions such as windows 
+and façades having lower sound insulation performance at these fre-
+quencies, can lead to great disturbance even when noise regulations 
+are fulfilled [147]. Music from modern sound systems and impact 
+noise from neighbors present similar issues, especially in lightweight 
+buildings [148,149].
+There is a historical call for changes in how low frequencies are 
+measured and accounted for, not only for people who may be more 
+sensitive to noise. The effects of low frequencies in the general popu-
+lation (e.g., annoyance, reduced concentration and sleep disturbances) 
+are likely to be underestimated [150–154]. In response to this, some 
+countries have proposed specific limits and ‘‘penalties’’ for certain 
+third-octave bands and the use of units such as dBCs [155–157]. 
+Reducing reverberation times at low frequencies has also been proposed 
+to increase intelligibility in classrooms with children with hearing 
+differences [158]. Considering that children do not belong to the 
+‘‘otologically typical’’ group, and, as mentioned in the UK’s Schools 
+acoustics guidance [159], many infections can affect adults’ and chil-
+dren’s hearing, these recommendations could be helpful if applied to 
+other indoor environments as well.
+An additional limitation of current metrics is their tendency to 
+assess acoustic parameters independently, without considering cumula-
+tive effects. Autistic individuals may experience compounded difficul-
+ties when multiple acoustic challenges co-occur—for instance, moder-
+ate background noise combined with high reverberation and occasional 
+sudden sounds may create far more overwhelming conditions than pre-
+dicted by evaluating each factor separately [107,108,160]. Addressing 
+these limitations will require further work to explore how existing 
+acoustical metrics can be successfully used or adjusted to account 
+for the auditory experience of autistic persons, including the devel-
+opment of composite assessment approaches that consider acoustic 
+environments as integrated systems.
+2.8. What are the barriers to long-term success in implementing auditory 
+environments that are accessible to autistic people?
+Answer:
+Despite growing recognition of the importance of making spaces 
+more accommodating for autistic people, stakeholders often face signif-
+icant barriers to achieving this goal. A primary obstacle is stakeholders’ 
+limited understanding of autistic individuals’ specific needs (as out-
+lined in Q3-Q5) [50], making it challenging to identify and prioritize 
+appropriate design strategies.
+Second, the regulatory gaps identified in Q6 create fundamental im-
+plementation barriers. Unlike other accessibility provisions mandated 
+by building codes, acoustic accommodations for autistic populations 
+remain largely optional. This lack of regulatory enforcement allows 
+design interventions to be deprioritized during budget constraints and 
+creates knowledge barriers among design professionals who have lim-
+ited exposure to these approaches since they are not required for 
+licensure.
+Third, it is important to point out that economic factors and bud-
+getary constraints also pose a significant barrier to accessibility. In-
+corporating additional acoustic treatments, sensory-friendly design ele-
+ments, or other accommodations can be costly, hindering implemen-
+tation, especially in resource-limited settings. Furthermore, potential 
+conflicts may arise between accommodations for autistic individuals 
+and other accessibility or design requirements. For instance, open-plan 
+office layouts intended to promote collaboration can create uncom-
+fortable acoustic environments for those with sensory sensitivities. 
+Balancing these competing needs presents a challenge that requires 
+careful consideration and creative solutions. Therefore, a shift toward 
+research-informed, human rights-based, and interdisciplinary design 
+approaches is essential to drive industry change, ensuring that acces-
+sibility is not treated as an afterthought but as a fundamental aspect of 
+the built environment [161].
+Building and Environment 286 (2025) 113634 
+7 
+
+[[p8]]
+B.S. Masiero et al.
+Fourth, even when autism-friendly spaces are created, there may be 
+a fear that they will remain underutilized due to a lack of awareness 
+or familiarity. Human behavior and social factors can also impede 
+progress. For example, concerns about feeling unequally treated or fear 
+of bullying may hinder the use of autism-friendly spaces, as well as 
+pressure individuals to continue using regular spaces or events that 
+can be highly disabling [106]. Also, resistance to change can deter 
+the implementation and acceptance of such spaces. This apprehension 
+can discourage further investment and commitment to such initiatives. 
+Conversely, the absence of such spaces can perpetuate a cycle of under-
+utilization, as autistic individuals may not have access to environments 
+that meet their needs. Addressing these perceptions and fostering an 
+inclusive mindset is crucial for the successful implementation and 
+adoption of these spaces.
+Lastly, non-comparable and non-inclusive data from post-occupancy 
+evaluation (POE) and feedback mechanisms predicated on neurotypical 
+respondents can also hamper long-term success. While an investigative 
+or diagnostic POE would effectively capture input from all end users, 
+triangulated against other methods such as observation or sensor data, 
+the self-report surveys used vary from firm to firm and cannot be 
+reliably compared or collated [162]. The self-report survey measures 
+used in such POEs cannot be assumed to effectively gather and reliably 
+measure input on the autistic experience [163]. There are design and 
+post-occupancy evaluation frameworks (e.g. Autism ASPECTSS Index) 
+that evaluate acoustic experience specifically with consideration of 
+autistic individuals [164]. Moreover, research and projects focusing on 
+built environments for autistic individuals may not always align with 
+the priorities and needs expressed by the autistic community [165]. 
+This misalignment can result in solutions that fail to address the most 
+pressing concerns effectively. The participatory approaches detailed 
+in Q2 are essential for ensuring autistic perspectives are accurately 
+represented in design and decision-making processes [166].
+Overall, by embracing a participatory approach and leveraging 
+the expertise of autistic individuals, stakeholders can gain a deeper 
+understanding of their unique sensory and environmental needs. This 
+will enable the development of comprehensive guidelines, cost-effective 
+solutions, and greater awareness and understanding.
+2.9. How can communities move auditory accessibility in buildings for-
+ward?
+Answer:
+To advance auditory accessibility, the participatory research prin-
+ciples outlined in Q2 must be applied to design practice. Gaudion’s 
+work exemplifies how involving autistic adults with communicative 
+differences in design processes leads to meaningful outcomes [114,167–
+171].
+Early research, such as ‘‘Designing for autism spectrum disorders’’ 
+by Gaines et al. [172] and the ASPECTSS© Autism Design Index devel-
+oped by M. Mostafa [70,173], laid the groundwork for the development 
+of better accessibility criteria for autistic individuals. Recent initiatives, 
+particularly those that integrate the perspectives of people with lived 
+experiences, continue to address key accessibility needs, including the 
+creation of quiet spaces [174], adapting healthcare environments [15,
+174], and addressing sensory needs in homes [175]. The inclusion of 
+appropriate, accessible multisensory spaces could be also helpful in 
+certain settings [176].
+Practical design adaptations include optimizing lighting, aesthetics, 
+and sound control. According to Black et al. [177], key recommen-
+dations include using simple spatial layouts, compartmentalizing and 
+zoning spaces into specific activity sections, and providing retreat 
+spaces.
+According to the papers cited in Black et al. [177], soundproofing 
+strategies are equally important. Acoustic paneling, sound-absorbing 
+materials, and cavity wall systems can minimize intrusive background 
+noise. Spatial sequencing, with buffer zones or transition areas, reduces 
+sound transmission between spaces.
+In addition to public spaces, work environments, and housing, 
+it is equally important to focus on hospitality and leisure venues, 
+which serve as key locations for socialization but can be acoustically-
+disabling for autistic individuals [106]. Initiatives like the Royal Al-
+bert Hall’s efforts [178] and the Aural Diversity Network’s inclusive 
+concerts [179] demonstrate growing recognition. Similar efforts have 
+improved accessibility in museums [180], academic conferences [181], 
+and airports [182]. The importance of these efforts has been reinforced 
+by a 2023 inquiry by the House of Lords Science and Technology 
+Committee, which emphasized the detrimental effects of artificial light 
+and noise on human health [183,184].
+While technological solutions and space diversification can enhance 
+accessibility in specific locations, they risk creating the segregated 
+approaches that Q8 identified as problematic and Q10’s universal de-
+sign principles seek to avoid. Individual measures like sound masking 
+technologies [185] or acoustic PECS [186] may be helpful for some 
+users in specific circumstances, but do not address systemic exclusion 
+from common areas like main halls, canteens, or offices [106,113,187].
+Moreover, autistic individuals often view personal accommoda-
+tions (earplugs, noise-canceling headphones) as coping strategies that 
+highlight inadequate environmental design rather than genuine so-
+lutions [107,108]. While personalized acoustic treatments can offer 
+localized benefits for users with different sensory profiles in shared 
+spaces [188], the reliance on individual coping tools reflects a broader 
+issue of environments requiring autistic individuals to adapt rather than 
+being designed inclusively. Importantly, lived experiences of autistic 
+people in this regard show that it is unfortunately common that 
+individual measures involve risks such as stigma, forced disclosure, 
+professional and personal repercussions, or social isolation, and are not 
+always effective, accessible, or granted  [106,107,189,190]. Universal 
+accessibility should remain a guiding principle, aiming to reduce re-
+liance on individual tools where possible. Universal design supports 
+personalization when beneficial, and coping tools, like wearable de-
+vices, should be allowed if and when desired, without substituting 
+thoughtful design strategies.
+Building on Q6’s analysis of current standards, emerging guidelines 
+like the UK’s PAS 6463 ‘‘Design for the mind – Neurodiversity and 
+the built environment’’ offer important recommendations for acoustic 
+inclusivity, though they remain non-mandatory [191]. Collaboration 
+between standardization committees, researchers, and professionals is 
+crucial to incorporate research and community-driven solutions into 
+building standards, ultimately benefiting autistic individuals.
+As noted in Q8, accommodating autistic needs must consider other 
+disabilities, with conflicting requirements (e.g., lighting for low vision 
+vs. light sensitivity [192]) highlighting the complexity of inclusive 
+design. Moving forward requires integrating these practical approaches 
+with the universal design principles discussed next to create truly 
+inclusive built environments.
+2.10. Why should we care about universal design in buildings?
+Answer:
+Ableism is a product of the belief in an ideal body. In the words of 
+Disability Studies scholar, Fiona Kumari Campbell, ‘‘Ableism refers to a 
+network of beliefs, processes, and practices that produces a particular 
+kind of self and body (the corporeal standard) that is projected as the 
+perfect, species-typical and therefore essential and fully human. Disabil-
+ity then is cast as a diminished state of being human’’ [193,194]. If a 
+person does not have an ideal body, they are denied trivial experiences 
+such as entering a building and managing to stay. In contrast to this 
+ableist framework, universal design sees persons with disability (PWDs) 
+as full participants of society, not a diminished type of human being, as 
+it embraces disabilities as part of human diversity [195]. Understanding 
+Building and Environment 286 (2025) 113634 
+8 
+
+[[p9]]
+B.S. Masiero et al.
+how pervasive ableism is in Western societies is the first step towards 
+more inclusive practices like universal design.
+Building on this inclusive philosophy, the concept of universal 
+design arises from the need for an accessibility model that considers the 
+different forms of human beings, ‘‘regardless of their age, size, ability 
+or disability’’ [196]. This accessibility would be integrated into the 
+structure of a space in an almost imperceptible way and would not need 
+to be demanded by its users [197]. It would also go beyond what is 
+required by law [198]. According to [197, pg. 8], the seven principles 
+of universal design are: equitable use; flexibility in use; simple and 
+intuitive use; perceptible information; tolerance for error; low physical 
+effort; and size and space for approach and use.
+Applying these principles to our specific context, acoustic envi-
+ronments can embody universal design through variable zones within 
+buildings — quiet areas for focused work, moderate zones for collabo-
+ration, and dynamic spaces for social interaction — allowing occupants 
+to choose environments matching their sensory needs without requiring 
+disclosure or special accommodations.
+This approach reflects the concept of universal design’s alignment 
+with the social model of disability: the environment creates disabling 
+experiences for individuals with certain conditions and should be re-
+sponsible for diminishing the barriers [199]. This opposes the idea that 
+the condition itself is the main problem and something to be corrected 
+at any cost (as stated by the medical model) [200]. Disabilities do not 
+have just one appearance, and many of them will not be evident to an 
+outsider. Individuals living with ‘‘invisible disabilities’’ (such as neu-
+rodivergence) are often misjudged and denied accommodations [201]. 
+However, no one should be forced to disclose their disability to gain 
+access. Genuine accessibility is accommodation without people having 
+to ask. Universal design makes this possible.
+The urgency of universal design becomes even more apparent when 
+considering that not every PWD is born with a disability. A significant 
+number of individuals have an acquired disability. Widespread phe-
+nomena such as pandemics, natural disasters, wars, and conflicts could 
+also be responsible for a considerable amount of acquired disabilities. 
+Long COVID, for example, is classified as a ‘‘mass disabling event’’ both 
+by health professionals and the disability community [202] as it can 
+cause, among other consequences, an average health loss of 21% of 
+a person [203]. In addition, if society aims at longevity, it must also 
+create accessible environments for older adults [204]. According to 
+the United Nations, it is expected that by 2025, 1 in 6 people in the 
+world will be over 65 years old [205]. Planning for universal design is 
+planning for everyone’s future.
+3. Conclusion
+Although participatory research and post-occupancy evaluations 
+are beginning to emerge, the experiences of autistic persons within 
+the built environment have not yet been widely adopted into design 
+practice. Acoustical design criteria appear in codes and standards, 
+but the metrics cited were developed within the conventional normal 
+hearing model. More work is needed to explore how current metrics 
+can be adjusted to consider a broader range of auditory experiences. In 
+addition to these gaps, lack of awareness, conflicting needs, and eco-
+nomic constraints are potential barriers to adopting universal acoustical 
+design measures.
+Despite the barriers, there are also signs of progress. Participatory 
+research efforts have helped to identify design considerations, such as 
+quiet spaces, which can reduce sensory overload and produce posi-
+tive occupant outcomes. Further work can help quantify the specific 
+design thresholds that achieve positive outcomes and examine their 
+application in spaces beyond the classroom, which was the focus of a 
+considerable number of studies that we found and presented in this 
+paper.
+Several interconnected themes emerge across the ten questions 
+addressed. The tension between standardization and personalization 
+highlights the need for flexible, adaptive environments rather than rigid 
+solutions. Current standards, based on neurotypical hearing models, 
+inadequately serve autistic populations who demonstrate enhanced 
+sensitivity to specific frequencies and greater difficulty with sensory 
+gating. The critical importance of authentic participation by autistic 
+individuals permeates every aspect of this field, from research method-
+ologies through design implementation to post-occupancy evaluation. 
+Environmental control emerges as a unifying principle, extending be-
+yond simple volume controls to encompass choices between acoustic 
+environments and the ability to modify overwhelming conditions.
+It is fundamental to consider that, as in the case of non-autistic 
+people, there exists a wide heterogeneity of sensory sensitivities and 
+needs in autistic people. What may be optimal for one person may be 
+disabling for another one or for the same person if certain elements of 
+the design are rigid and imposed in type, timing, and intensity (e.g., in 
+the case of background sounds). It is, therefore, important to provide an 
+adequate degree of control over certain designs based on the addition 
+of stimuli and the possibility for these designs to be reviewed through 
+specific evaluation processes and modified if needed. In other words, 
+universal acoustical design in buildings may not refer to some single 
+ideal soundscape, but rather the provision of a range of sensory envi-
+ronments and the freedom for occupants to choose which environment 
+suits their needs, or for the environment to adapt to their needs. This 
+approach recognizes autism as part of human neurodiversity rather 
+than a problem to be solved, emphasizing environmental responsibility 
+for accessibility. Ultimately, such an inclusive acoustical design would 
+promote well-being, comfort, and accessibility for all.
+CRediT authorship contribution statement
+Bruno S. Masiero: Writing – review & editing, Writing – origi-
+nal draft, Project administration, Funding acquisition, Conceptualiza-
+tion. Fernanda Caldas-Correia: Writing – review & editing, Writing – 
+original draft, Visualization, Project administration, Conceptualization. 
+Samuel H. Underwood: Writing – review & editing, Writing – original 
+draft, Project administration, Conceptualization. Carmen Rosas-Pérez: 
+Writing – review & editing, Writing – original draft, Project adminis-
+tration, Conceptualization. Alaa Algargoosh: Writing – original draft. 
+Federica Bettarello: Writing – original draft. Marco Caniato: Writing 
+– original draft. William J. Davies: Writing – original draft. David 
+Manley: Writing – original draft. Anna Remington: Writing – review 
+& editing. Anjana Sivakumar: Writing – original draft. Wayne J. Wil-
+son: Writing – original draft. Luca Zaniboni: Writing – original draft. 
+Lily M. Wang: Writing – review & editing, Project administration, 
+Funding acquisition, Conceptualization.
+Acknowledgments
+The authors would like to acknowledge the Workshop on ‘‘Audi-
+tory Accessibility and Autism,’’ which led to the first draft of these 
+10 questions, and was supported by The São Paulo Research Foun-
+dation (FAPESP), Brazil [grant number 2022/13570-9]. The authors 
+also acknowledge the University of NebraskaLincoln Durham School of 
+Architectural Engineering and Construction for covering the gold open 
+access fees for this paper.
+Declaration of competing interest
+The authors declare that they have no known competing finan-
+cial interests or personal relationships that could have appeared to 
+influence the work reported in this paper.
+Data availability
+No data was used for the research described in the article.
+Building and Environment 286 (2025) 113634 
+9 
+
+[[p10]]
+B.S. Masiero et al.
+References
+[1] S.A. Green, A. Ben-Sasson, Anxiety disorders and sensory over-responsivity in 
+children with autism spectrum disorders: Is there a causal relationship? J. 
+Autism Dev. Disord. 40 (12) (2010) 1495–1504, http://dx.doi.org/10.1007/
+s10803-010-1007-x.
+[2] S. Kanakri, M. Shepley, J. Varni, L. Tassinary, Noise and autism spectrum 
+disorder in children: An exploratory survey, Res. Dev. Disabil. 63 (2017) 85–94, 
+http://dx.doi.org/10.1016/j.ridd.2017.02.004.
+[3] M. Botha, J. Hanlon, G.L. Williams, Does language matter? Identity-first versus 
+person-first language use in autism research: A response to Vivanti, J. Autism 
+Dev. Disord. 53 (2) (2023) 870–878, http://dx.doi.org/10.1007/s10803-020-
+04858-w.
+[4] M. Botha, E. Cage, ‘‘Autism research is in crisis’’: A mixed method study of 
+researcher’s constructions of autistic people and autism research, Front. Psychol. 
+13 (2022) http://dx.doi.org/10.3389/fpsyg.2022.1050897.
+[5] E. Goodall, N. Dargue, E. Hinze, R. Sulek, K. Varcin, H. Waddington, A.J. 
+Whitehouse, R. Wicks, G. Allen, J. Best, et al., A National Guideline for the 
+Assessment and Diagnosis of Autism in Australia: 2023 Update, Autism CRC, 
+2023.
+[6] M. Anderson-Chavarria, The autism predicament: models of autism and their 
+impact on autistic identity, Disabil. Soc. 37 (8) (2022) 1321–1341, http://dx.
+doi.org/10.1080/09687599.2021.1877117.
+[7] R. Woods, Exploring how the social model of disability can be re-invigorated for 
+autism: In response to Jonathan Levitt, Disabil. Soc. 32 (7) (2017) 1090–1095, 
+http://dx.doi.org/10.1080/09687599.2017.1328157.
+[8] D.E. Milton, On the ontological status of autism: the ‘double empathy problem’, 
+Disabil. Soc. 27 (6) (2012) 883–887, http://dx.doi.org/10.1080/09687599.
+2012.710008.
+[9] A. Pearson, R. Woods, H. Morgan, M. Botha, Creating truly radical change in 
+autism research: A response to Frith and Mottron, Autism Res. 14 (10) (2021) 
+2243–2244, http://dx.doi.org/10.1002/aur.2605.
+[10] S. Baron-Cohen, E. Ashwin, C. Ashwin, T. Tavassoli, B. Chakrabarti, Talent in 
+autism: hyper-systemizing, hyper-attention to detail and sensory hypersensitiv-
+ity, Phil. Trans. R. Soc. B 364 (1522) (2009) 1377–1383, http://dx.doi.org/10.
+1098/RSTB.2008.0337.
+[11] L. Crane, L. Goddard, L. Pring, Sensory processing in adults with autism 
+spectrum disorders, Autism 13 (3) (2009) 215–228, http://dx.doi.org/10.1177/
+1362361309103794.
+[12] J. Davies, A.M. Romualdez, D. Malyan, B. Heasman, A. Livesey, A. Walker, E. 
+Pellicano, A. Remington, Autistic adults’ priorities for future autism employment 
+research: Perspectives from the united kingdom, Autism Adulthood (2023) 
+http://dx.doi.org/10.1089/aut.2022.0087.
+[13] I. Garcia-Molina, M. Cortés-Calvo, ‘‘Until I had my son, I did not realise 
+that these characteristics could be due to autism’’: Motherhood and family 
+experiences of spanish autistic mothers, Autism Adulthood (2024) http://dx.
+doi.org/10.1089/aut.2023.0013.
+[14] K. Korošec, W. Osika, E. Bojner-Horwitz, ‘‘It is more important than food 
+sometimes’’; meanings and functions of music in the lives of autistic adults 
+through a hermeneutic-phenomenological lense, J. Autism Dev. Disord. (2022) 
+http://dx.doi.org/10.1007/s10803-022-05799-2.
+[15] K. Newton, A. Memmott, J. Corbyn, G. Williams, ‘‘It’s Not Rocket Science’’: 
+Considering and Meeting the Sensory Needs of Autistic Children and Young 
+People in CAMHS Inpatient Services, National Development Team for Inclu-
+sion, 2021, URL https://www.ndti.org.uk/assets/files/Its-not-rocket-science-V6.
+pdf, (Accessed 12 February 2025).
+[16] L. Quadt, G. Williams, J. Mulcahy, D.E. Larsson, M. Silva, A.J. Arnold, H.D. 
+Critchley, S.N. Garfinkel, ‘‘I’m trying to reach out, I’m trying to find my people’’: 
+A mixed-methods investigation of the link between sensory differences, loneli-
+ness, and mental health in autistic and nonautistic adults, Autism Adulthood 
+(2023) http://dx.doi.org/10.1089/aut.2022.0062.
+[17] D. Thorpe, M. McKinlay, J. Richards, K. Sang, M.E. Stewart, The lived 
+experience of autistic adults in employment: A systematic search and synthesis, 
+Autism Adulthood (2024) http://dx.doi.org/10.1089/aut.2022.0114.
+[18] W.B. Lawson, Autism and being monotropic: What medical and other practi-
+tioners need to know, in: SpringerBriefs in Modern Perspectives on Disability 
+Research, Springer Nature, 2024, http://dx.doi.org/10.1007/978-981-96-2564-
+2.
+[19] J. Bradshaw, J. Pringle, D. Milton, J. Beadle-Brown, A comparison of the 
+sensory needs of autistic adults with and without intellectual disabilities: A 
+short report, J. Intellect. Dev. Disabil. 49 (1) (2023) 115–119, http://dx.doi.
+org/10.3109/13668250.2023.2231696.
+[20] P. Howlin, Adults with autism: Changes in understanding since DSM-III, J. 
+Autism Dev. Disord. 51 (12) (2021) 4291–4308, http://dx.doi.org/10.1007/
+s10803-020-04847-z.
+[21] M.E. Golson, C.R. Haverkamp, M.B. McClain, S.E. Schwartz, J. Ha, B. Harris, 
+K.J. Benallie, Influences of student race/ethnicity and gender on autism special 
+education classification considerations, Autism 26 (6) (2022) 1423–1435, http:
+//dx.doi.org/10.1177/13623613211050440.
+[22] R.M. Gourdine, T.D. Baffour, M. Teasley, Autism and the African American 
+community, Soc. Work. Public Heal. 26 (4) (2011) 454–470, http://dx.doi.org/
+10.1080/19371918.2011.579499.
+[23] G.R.A. Taha, H. Hussein, Autism spectrum disorders in developing countries: 
+Lessons from the Arab World, in: V.B. Patel, V.R. Preedy, C.R. Martin (Eds.), 
+Comprehensive Guide To Autism, Springer New York, New York, NY, 2014, pp. 
+2509–2531, http://dx.doi.org/10.1007/978-1-4614-4788-7_98.
+[24] O. Hamdoun, Autism spectrum disorders, is it under reported in third world 
+countries, Am. J. Biomed. Sci. Res. 4 (4) (2019) 292–293, http://dx.doi.org/
+10.34297/AJBSR.2019.04.000818.
+[25] S. Cruz, S.C.-P. Zubizarreta, A.D. Costa, R. Araújo, J. Martinho, M. Tubío-
+Fungueiriño, A. Sampaio, R. Cruz, A. Carracedo, M. Fernández-Prieto, Is there 
+a bias towards males in the diagnosis of autism? A systematic review and 
+meta-analysis, Neuropsychol. Rev. (2024) http://dx.doi.org/10.1007/s11065-
+023-09630-2.
+[26] World Health Organization, Autism, 2024, URL https://www.who.int/news-
+room/fact-sheets/detail/autism-spectrum-disorders, (Accessed 2 April 2025).
+[27] Autism Speaks, What is autism? - there is no one type of autism, but 
+many, 2024, URL https://www.autismspeaks.org/what-autism, (Accessed 2 
+April 2025).
+[28] A. Masi, M.M. DeMayo, N. Glozier, A.J. Guastella, An overview of autism 
+spectrum disorder, heterogeneity and treatment options, Neurosci. Bull. 33 (2) 
+(2017) 183–193, http://dx.doi.org/10.1007/s12264-017-0100-y.
+[29] M. Caniato, L. Zaniboni, A. Marzi, A. Gasparella, Evaluation of the main sensi-
+tivity drivers in relation to indoor comfort for individuals with autism spectrum 
+disorder. Part 1: Investigation methodology and general results, Energy Rep. 8 
+(2022) 1907–1920, http://dx.doi.org/10.1016/j.egyr.2022.01.009.
+[30] M. Caniato, L. Zaniboni, A. Marzi, A. Gasparella, Evaluation of the main 
+sensitivity drivers in relation to indoor comfort for individuals with autism 
+spectrum disorder. Part 2: Influence of age, co-morbidities, gender and type of 
+respondent on the stress caused by specific environmental stimuli, Energy Rep. 
+8 (2022) 2989–3001, http://dx.doi.org/10.1016/j.egyr.2022.01.011.
+[31] L. Wohofsky, A. Marzi, F. Bettarello, L. Zaniboni, S. Lattacher, P. Limoncin, 
+A. Dordolin, S. Dugaria, M. Caniato, G. Scavuzzo, A. Gasparella, D. Krainer, 
+Requirements of a supportive environment for people on the autism spectrum: 
+A human-centered design story, Appl. Sci. 13 (2023) http://dx.doi.org/10.3390/
+app13031899.
+[32] L. Zaniboni, M.S. Khanie, J. Toftum, Indoor thermal and visual well-being of 
+people with autism: preliminary results from a field study in Denmark, J. 
+Phys.: Conf. Ser. 2600 (11) (2023) 112011, http://dx.doi.org/10.1088/1742-
+6596/2600/11/112011.
+[33] L. Zaniboni, J. Toftum, Indoor environment perception of people with autism 
+spectrum condition: A scoping review, Build. Environ. (2023) 110545, http:
+//dx.doi.org/10.1016/j.buildenv.2023.110545.
+[34] World Medical Association, WMA declaration of Helsinki – ethical 
+principles for medical research involving human subjects, 1991, URL 
+https://www.wma.net/policies-post/wma-declaration-of-helsinki-ethical-
+principles-for-medical-research-involving-human-subjects/, (Accessed 2 April 
+2025).
+[35] H.B. Rosqvist, L. Hultman, J. Hallqvist, Knowing and accepting oneself: Explor-
+ing possibilities of self-awareness among working autistic young adults, Autism 
+27 (5) (2023) 1417–1425, http://dx.doi.org/10.1177/13623613221137428.
+[36] American Speech-Language-Hearing Association, Augmentative and alter-
+native communication (AAC), 2025, URL https://www.asha.org/Practice-
+Portal/Professional-Issues/Augmentative-and-Alternative-Communication/, (Ac-
+cessed 24 July 2025).
+[37] R. Paul, Interventions to improve communication in autism, Child Adolesc. 
+Psychiatr. Clin. North Am. 17 (4) (2008) 835–856, http://dx.doi.org/10.1016/
+j.chc.2008.06.011.
+[38] R. Hervás, S. Bautista, G. Méndez, P. Galván, P. Gervás, Predictive composition 
+of pictogram messages for users with autism, J. Ambient. Intell. Humaniz. 
+Comput. 11 (11) (2020) 5649–5664, http://dx.doi.org/10.1007/s12652-020-
+01925-z.
+[39] S. Pappas, Helping people with autism reach their full potential, Monit. Psychol. 
+51 (5) (2020) URL https://www.apa.org/monitor/2020/07/autism-potential.
+[40] J.B. Leaf, T.D. Cihon, J.L. Ferguson, P.F. Gerhardt, Handbook of quality of life 
+for individuals with autism spectrum disorder: An introduction, in: Handbook 
+of Quality of Life for Individuals with Autism Spectrum Disorder, Springer 
+Nature Switzerland AG, 2022, pp. 1–6, http://dx.doi.org/10.1007/978-3-030-
+98507-3_1.
+[41] M.S. LeMay, R.D. Rieske, S. Johnston, Interdisciplinary teams and autism 
+spectrum disorder, in: Handbook of Interdisciplinary Treatments for Autism 
+Spectrum Disorder, Springer, 2019, pp. 1–8, http://dx.doi.org/10.1007/978-3-
+030-13027-5_1.
+[42] J. Chen, D. Yao, S. Lin, S. Yuan, M. Wang, H. Wu, Q. Zhang, Application of the 
+community-based participatory research in autism spectrum disorder: A scoping 
+review, Rev. J. Autism Dev. Disord. (2024) 1–10, http://dx.doi.org/10.1007/
+s40489-024-00446-1.
+[43] A. Anderson, M. Carr, Applied behaviour analysis for autism: Evidence, issues, 
+and implementation barriers, Curr. Dev. Disord. Rep. (2021) 1–10, http://dx.
+doi.org/10.1007/s40474-021-00237-x.
+Building and Environment 286 (2025) 113634 
+10 
+
+[[p11]]
+B.S. Masiero et al.
+[44] L. Zaniboni, N.G. Hansen, F. Israelsen, J. Toftum, Thermal comfort of autistic 
+people with and without a view out, Build. Environ. 44 (2024) 112483, 
+http://dx.doi.org/10.1016/j.buildenv.2024.112483.
+[45] K.E. McDonald, A.E. Schwartz, R. Dinerstein, R. Olick, M. Sabatello, Responsible 
+inclusion: A systematic review of consent to social-behavioral research with 
+adults with intellectual disability in the US, Disabil. Heal. J. 17 (4) (2024) 
+101669, http://dx.doi.org/10.1016/j.dhjo.2024.101669.
+[46] Open Research Europe, 2025, https://open-research-europe.ec.europa.eu/, 
+(Accessed 28 May 2025).
+[47] R. Lima, D. Osório, H. Gamboa, Heart rate variability and electrodermal activity 
+biosignal processing: predicting the autonomous nervous system response in 
+mental stress, in: International Joint Conference on Biomedical Engineering 
+Systems and Technologies, Springer, 2019, pp. 328–351, http://dx.doi.org/10.
+1007/978-3-030-46970-2_16.
+[48] B.M. Schupak, R.K. Parasher, G.P. Zipp, Reliability of electrodermal activity: 
+Quantifying sensory processing in children with autism, Am. J. Occup. Ther. 
+70 (6) (2016) 7006220030p1–7006220030p6, http://dx.doi.org/10.5014/ajot.
+2016.018291.
+[49] C. Nicolaidis, D.M. Raymaker, K.E. McDonald, E.M. Lund, S. Leotti, S.K. Kapp, 
+M. Katz, L.M. Beers, C. Kripke, J. Maslak, M. Hunter, K.Y. Zhen, Creating 
+accessible survey instruments for use with autistic adults and people with 
+intellectual disability: Lessons learned and recommendations, Autism Adulthood 
+2 (1) (2020) 61–76, http://dx.doi.org/10.1089/aut.2019.0074.
+[50] M.H. Black, S. McGarry, L. Churchill, E. D’Arcy, J. Dalgleish, I. Nash, A. Jones, 
+T.Y. Tse, J. Gibson, S. Bölte, et al., Considerations of the built environment for 
+autistic individuals: A review of the literature, Autism 26 (8) (2022) 1904–1915, 
+http://dx.doi.org/10.1177/13623613221102753.
+[51] J.E. Crasta, E. Salzinger, M.-H. Lin, W.J. Gavin, P.L. Davies, Sensory processing 
+and attention profiles among children with sensory processing disorders and 
+autism spectrum disorders, Front. Integr. Neurosci. 14 (2020) 22, http://dx.
+doi.org/10.3389/fnint.2020.00022.
+[52] A.E. Lane, R.L. Young, A.E. Baker, M.T. Angley, Sensory processing subtypes in 
+autism: Association with adaptive behavior, J. Autism Dev. Disord. 40 (2010) 
+112–122, http://dx.doi.org/10.1007/s10803-009-0840-2.
+[53] N. Noble, N. Isaacs, S. Lamb, The impact of IEQ factors on people on 
+the autism spectrum, in: International Conference of the Architectural Sci-
+ence Association, 2018, pp. 27–33, URL https://www.usablebuildings.co.uk/
+UsableBuildings/Unprotected/AsPublishedAutismSpectrum.pdf.
+[54] World Health Organization, Social determinants of health, 2024, https://
+www.who.int/health-topics/social-determinants-of-health#tab=tab_1, (Accessed 
+21 May 2024).
+[55] Z.J. Williams, J.L. He, C.J. Cascio, T.G. Woynaroski, A review of decreased 
+sound tolerance in autism: Definitions, phenomenology, and potential mecha-
+nisms, Neurosci. Biobehav. Rev. 121 (2021) 1–17, http://dx.doi.org/10.1016/
+j.neubiorev.2020.11.030.
+[56] N.E. Scheerer, T.Q. Boucher, B. Bahmei, G. Iarocci, S. Arzanpour, E. Birming-
+ham, Family experiences of decreased sound tolerance in ASD, J. Autism Dev. 
+Disord. (2022) 1–15, http://dx.doi.org/10.1007/s10803-021-05282-4.
+[57] Z.J. Williams, E. Suzman, T.G. Woynaroski, Prevalence of decreased sound 
+tolerance (hyperacusis) in individuals with autism spectrum disorder: A meta-
+analysis, Ear Hear. 42 (5) (2021) 1137–1150, http://dx.doi.org/10.1097/AUD.
+0000000000001005.
+[58] S.M. Kanakri, M. Shepley, L.G. Tassinary, J.W. Varni, H.M. Fawaz, An ob-
+servational study of classroom acoustical design and repetitive behaviors in 
+children with autism, Environ. Behav. 49 (8) (2017) 847–873, http://dx.doi.
+org/10.1177/0013916516669389.
+[59] G. Tola, V. Talu, T. Congiu, P. Bain, J. Lindert, Built environment design 
+and people with autism spectrum disorder (ASD): A scoping review, Int. J. 
+Environ. Res. Public Heal. 18 (6) (2021) 3203, http://dx.doi.org/10.3390/
+ijerph18063203.
+[60] M. Schweiker, E. Ampatzi, M.S. Andargie, R.K. Andersen, E. Azar, V.M. 
+Barthelmes, C. Berger, L. Bourikas, S. Carlucci, G. Chinazzo, et al., Review 
+of multi-domain approaches to indoor environmental perception and behaviour, 
+Build. Environ. 176 (2020) 106804, http://dx.doi.org/10.1016/j.buildenv.2020.
+106804.
+[61] S. Torresin, G. Pernigotto, F. Cappelletti, A. Gasparella, Combined effects 
+of environmental factors on human perception and objective performance: a 
+review of experimental laboratory works, Indoor Air 28 (4) (2018) 525–538, 
+http://dx.doi.org/10.1111/ina.12457.
+[62] S. Baron-Cohen, D. Johnson, J. Asher, S. Wheelwright, S.E. Fisher, P.K. 
+Gregersen, C. Allison, Is synaesthesia more common in autism?, Mol. Autism 4 
+(1) (2013) 40, http://dx.doi.org/10.1186/2040-2392-4-40.
+[63] T. Tavassoli, L.J. Miller, S.A. Schoen, D.M. Nielsen, S. Baron-Cohen, Sensory 
+over-responsivity in adults with autism spectrum conditions, Autism 18 (4) 
+(2014) 428–432, http://dx.doi.org/10.1177/1362361313477246.
+[64] E.P. Hazen, J.L. Stornelli, J.A. O’Rourke, K. Koesterer, C.J. McDougle, Sensory 
+symptoms in autism spectrum disorders, Harvard Rev. Psychiatry. 22 (2) (2014) 
+112–124, http://dx.doi.org/10.1097/01.HRP.0000445143.08773.58.
+[65] A. Talay-Ongan, K. Wood, Unusual sensory sensitivities in autism: a possible 
+crossroads, Int. J. Disabil. Dev. Educ. 47 (2) (2000) 201–212, http://dx.doi.
+org/10.1080/713671112.
+[66] P. Ballester, M. Jose Martinez, A. Javaloyes, M.-d.-M. Inda, N. Fernandez, P. 
+Gazquez, V. Aguilar, A. Perez, L. Hernandez, A.L. Richdale, A.M. Peiro, Sleep 
+problems in adults with autism spectrum disorder and intellectual disability, 
+Autism Res. 12 (1) (2019) 66–79, http://dx.doi.org/10.1002/aur.2000.
+[67] P. Ballester-Navarro, M. Jose Martinez-Madrid, A. Javaloyes-Sanchis, C. Belda-
+Canto, V. Aguilar, M.-d.-M. Inda, A.L. Richdale, J. Muriel, D. Morales, 
+A.M. Peiro, Interplay of circadian clock and melatonin pathway gene vari-
+ants in adults with autism, intellectual disability and sleep problems, Res. 
+Autism Spectr. Disord. 81 (2021) 101715, http://dx.doi.org/10.1016/j.rasd.
+2020.101715.
+[68] E. Martinez-Cayuelas, B. Rodriguez-Morilla, L. Soriano-Guillen, M. Merino-
+Andreu, B. Moreno-Vinues, T. Gavela-Perez, Sleep problems and circadian 
+functioning in children and adolescents with autism spectrum disorder, Pediatric 
+Neurol. 126 (2022) 57–64, http://dx.doi.org/10.1016/j.pediatrneurol.2021.09.
+009.
+[69] A. Steinemann, Fragranced consumer products: effects on autistic adults in the 
+United States, Australia, and United Kingdom, Air Quality Atmos. Health 11 
+(10) (2018) 1137–1142, http://dx.doi.org/10.1007/s11869-018-0625-x.
+[70] M. Mostafa, Architecture for autism: Built environment performance in accor-
+dance to the autism ASPECTSS design index, in: Autism 360ř, Elsevier, 2020, 
+pp. 479–500, http://dx.doi.org/10.1016/B978-0-12-818466-0.00023-X.
+[71] G. Park, U. Nanda, L. Adams, J. Essary, M. Hoelting, Creating and testing a 
+sensory well-being hub for adolescents with developmental disabilities, J. Inter. 
+Des. 45 (1) (2020) 13–32, http://dx.doi.org/10.1111/joid.12164.
+[72] S. Shell, Why buildings for autistic people are better for everyone, 2019, 
+AIA, WELL AP, LEED BD+C, URL https://network.aia.org/HigherLogic/
+System/DownloadDocumentFile.ashx?DocumentFileKey=3fff74f0-6418-8e5f-
+00ed-4ebeb38eabd8&forceDialog=0, (Accessed 27 July 2025).
+[73] W. Nagib, A. Williams, Toward an autism-friendly home environment, 
+Hous. Stud. 32 (2) (2017) 140–167, http://dx.doi.org/10.1080/02673037.2016.
+1181719.
+[74] P.A. Sánchez, F.S. Vázquez, L.A. Serrano, Autism and the built environment, in: 
+Autism Spectrum Disorder – From Genes To Environment, InTech, 2011, pp. 
+363–380, http://dx.doi.org/10.5772/18112.
+[75] J. Van Hoof, Forty years of Fanger’s model of thermal comfort: comfort for 
+all?, Indoor Air 18 (3) (2008) 182–201, http://dx.doi.org/10.1111/j.1600-
+0668.2007.00516.x.
+[76] United Nations, The sustainable development goals report 2022, 2022, URL 
+https://unstats.un.org/sdgs/, (Accessed 27 July 2025).
+[77] C. Manning, G. Williams, K. MacLennan, Sensory-inclusive spaces for autistic 
+people: We need to build the evidence base, Autism 27 (6) (2023) 1511–1515, 
+http://dx.doi.org/10.1177/13623613231183541.
+[78] J. Ren, T. Xu, T. Xiang, J.-m. Pu, L. Liu, Y. Xiao, D. Lai, Prevalence of 
+hyperacusis in the general and special populations: a scoping review, Front. 
+Neurol. 12 (2021) 706555, http://dx.doi.org/10.3389/fneur.2021.706555.
+[79] S. Khalfa, N. Bruneau, B. Rogé, N. Georgieff, E. Veuillet, J.-L. Adrien, C. 
+Barthélémy, L. Collet, Increased perception of loudness in autism, Hear. Res. 
+198 (1–2) (2004) 87–92, http://dx.doi.org/10.1016/j.heares.2004.07.006.
+[80] R.P. Lawson, J. Aylward, S. White, G. Rees, A striking reduction of simple 
+loudness adaptation in autism, Sci. Rep. 5 (1) (2015) 16157, http://dx.doi.org/
+10.1038/srep16157.
+[81] H. Fastl, E. Zwicker, Psychoacoustics: Facts and Models, 3rd ed., Springer-
+Verlag, Berlin, 2006, http://dx.doi.org/10.1007/978-3-540-68888-4.
+[82] Y. Chen, E. Tang, H. Ding, Y. Zhang, Auditory pitch perception in autism 
+spectrum disorder: A systematic review and meta-analysis, J. Speech Lang. 
+Hear. Res. 65 (12) (2022) 4866–4886, http://dx.doi.org/10.1044/2022_JSLHR-
+22-00254.
+[83] J.L. Mayer, I. Hannent, P.F. Heaton, Mapping the developmental trajectory and 
+correlates of enhanced pitch perception on speech processing in adults with 
+ASD, J. Autism Dev. Disord. 46 (5) (2016) 1562–1573, http://dx.doi.org/10.
+1007/s10803-014-2207-6.
+[84] S. Stanutz, J. Wapnick, J.A. Burack, Pitch discrimination and melodic memory 
+in children with autism spectrum disorders, Autism 18 (2) (2014) 137–147, 
+http://dx.doi.org/10.1177/1362361312462905.
+[85] N. Masataka, Neurodiversity, giftedness, and aesthetic perceptual judgment of 
+music in children with autism, Front. Psychol. 8 (2017) 1595, http://dx.doi.
+org/10.3389/fpsyg.2017.01595.
+[86] L. Mottron, I. Peretz, E. Menard, Local and global processing of music in 
+high-functioning persons with autism: Beyond central coherence?, J. Child 
+Psychol. Psychiatry 41 (8) (2000) 1057–1065, http://dx.doi.org/10.1111/1469-
+7610.00693.
+[87] T. Wenhart, R.A. Bethlehem, S. Baron-Cohen, E. Altenmueller, Autistic traits, 
+resting-state connectivity, and absolute pitch in professional musicians: shared 
+and distinct neural features, Mol. Autism 10 (1) (2019) 20, http://dx.doi.org/
+10.1186/s13229-019-0272-6.
+[88] P.C.M. Wong, J.X. Jin, G.M. Gunasekera, R. Abel, E.R. Lee, S. Dhar, Aging and 
+cortical mechanisms of speech perception in noise, Neuropsychologia 47 (3) 
+(2009) 693–703, http://dx.doi.org/10.1016/j.neuropsychologia.2008.11.032.
+[89] D.R. Callejo, B. Boets, A systematic review on speech-in-noise perception in 
+autism, Neurosci. Biobehav. Rev. 152 (2023) 105406, http://dx.doi.org/10.
+1016/j.neubiorev.2023.105406.
+Building and Environment 286 (2025) 113634 
+11 
+
+[[p12]]
+B.S. Masiero et al.
+[90] E.C. Schafer, L. Mathews, K. Gopal, E. Canale, A. Creech, J. Manning, K. 
+Kaiser, Behavioral auditory processing in children and young adults with autism 
+spectrum disorder, J. Am. Acad. Audiol. 31 (9) (2020) 680–689, http://dx.doi.
+org/10.1055/s-0040-1717138.
+[91] G.J. Bendo, A. Sturrock, G. Hanks, C.J. Plack, E. Gowen, H. Guest, The 
+diversity of speech-perception difficulties among autistic individuals, Autism 
+Dev. Lang. Impair. 9 (2024) 23969415241227074, http://dx.doi.org/10.1177/
+23969415241227074.
+[92] A. Meilleur, N.E. Foster, S.-M. Coll, S.M. Brambati, K.L. Hyde, Unisensory 
+and multisensory temporal processing in autism and dyslexia: A systematic 
+review and meta-analysis, Neurosci. Biobehav. Rev. 116 (2020) 44–63, http:
+//dx.doi.org/10.1016/j.neubiorev.2020.06.013.
+[93] W.B. Groen, L. van Orsouw, N.t. Huurne, S. Swinkels, R.-J. van der Gaag, J.K. 
+Buitelaar, M.P. Zwiers, Intact spectral but abnormal temporal processing of 
+auditory stimuli in autism, J. Autism Dev. Disord. 39 (5) (2009) 742–750, 
+http://dx.doi.org/10.1007/s10803-008-0682-3.
+[94] T.-C. Chen, M.H. Hsieh, Y.-T. Lin, P.-Y.S. Chan, C.-H. Cheng, Mismatch 
+negativity to different deviant changes in autism spectrum disorders: A meta-
+analysis, Clin. Neurophysiol. 131 (3) (2020) 766–777, http://dx.doi.org/10.
+1016/j.clinph.2019.10.031.
+[95] S. Schwartz, B. Shinn-Cunningham, H. Tager-Flusberg, Meta-analysis and sys-
+tematic review of the literature characterizing auditory mismatch negativity 
+in individuals with autism, Neurosci. Biobehav. Rev. 87 (2018) 106–117, 
+http://dx.doi.org/10.1016/j.neubiorev.2018.01.008.
+[96] A. Remington, J. Fairnie, A sound advantage: Increased auditory capacity in 
+autism, Cognition 166 (2017) 459–465, http://dx.doi.org/10.1016/j.cognition.
+2017.04.002.
+[97] W.J. Davies, Autistic listening, in: J.L. Drever, A. Hugill (Eds.), Aural Di-
+versity, Routledge, Abingdon, 2023, pp. 90–100, http://dx.doi.org/10.4324/
+9781003183624-10.
+[98] K. Friston, Learning and inference in the brain, Neural Netw. 16 (9) (2003) 
+1325–1352, http://dx.doi.org/10.1016/j.neunet.2003.06.005.
+[99] B. Millidge, A. Seth, C.L. Buckley, Predictive coding: a theoretical and 
+experimental review, 2021, arXiv preprint arXiv:2107.12979.
+[100] E. Pellicano, D. Burr, When the world becomes ‘too real’: a Bayesian explanation 
+of autistic perception, Trends Cogn. Sci. 16 (10) (2012) 504–510, http://dx.doi.
+org/10.1016/j.tics.2012.08.009.
+[101] I.-F. Lin, A. Shirama, N. Kato, M. Kashino, The singular nature of auditory 
+and visual scene analysis in autism, Phil. Trans. R. Soc. B 372 (1714) (2017) 
+20160115, http://dx.doi.org/10.1098/rstb.2016.0115.
+[102] A.E. Robertson, D.R. Simmons, The sensory experiences of adults with autism 
+spectrum disorder: A qualitative analysis, Perception 44 (5) (2015) 569–586, 
+http://dx.doi.org/10.1068/p7833.
+[103] K. MacLennan, S. O’Brien, T. Tavassoli, In our own words: The complex sensory 
+experiences of autistic adults, J. Autism Dev. Disord. 51 (11) (2021) 3928–3945, 
+http://dx.doi.org/10.1007/s10803-021-05186-3.
+[104] M. Doherty, S. Neilson, J. O’Sullivan, L. Carravallah, M. Johnson, W. Cullen, 
+S.C.K. Shaw, Barriers to healthcare and self-reported adverse outcomes for 
+autistic adults: a cross-sectional study, BMJ Open 12 (2) (2022) e056904, 
+http://dx.doi.org/10.1136/bmjopen-2021-056904.
+[105] A. Marzi, M. Caniato, A. Gasparella, Inclusive indoor comfort of neurodivergent 
+individuals diagnosed before adulthood: a comprehensive study on thermal, 
+acoustic, visual and air quality domains, Build. Environ. 272 (2024) 112254, 
+http://dx.doi.org/10.1016/j.buildenv.2024.112254.
+[106] C. Rosas-Pérez, L. Galbrun, S.R. Payne, A. Dickson, M.E. Stewart, More than 
+noise: Lived experiences of autistic people in real-life acoustic environments, 
+Appl. Acoust. 233 (2025) 110581, http://dx.doi.org/10.1016/j.apacoust.2025.
+110581.
+[107] R. Poulsen, D.W. Tan, P.F. Sowman, D. McAlpine, E. Pellicano, Auditory 
+environments influence the link between autistic traits and quality of life, Sci. 
+Rep. 15 (1) (2025) 10612, http://dx.doi.org/10.1038/s41598-025-94585-y.
+[108] K. MacLennan, C. Woolley, E. @ 21andsensory, B. Heasman, J. Starns, B. 
+George, C. Manning, ‘‘It is a big spider web of things’’: Sensory experiences 
+of autistic adults in public spaces, Autism Adulthood 5 (4) (2023) 411–422, 
+http://dx.doi.org/10.1089/aut.2022.0024.
+[109] W.J. Davies, M.D. Adams, N.S. Bruce, R. Cain, A. Carlyle, P. Cusack, D.A. 
+Hall, K.I. Hume, A. Irwin, P. Jennings, M. Marselle, C.J. Plack, J. Poxon, 
+Perception of soundscapes: An interdisciplinary approach, Appl. Acoust. 74 (2) 
+(2013) 224–231, http://dx.doi.org/10.1016/j.apacoust.2012.05.010, Applied 
+Soundscapes: Recent Advances in Soundscape Research.
+[110] N.S. Bruce, W.J. Davies, The effects of expectation on the perception of sound-
+scapes, Appl. Acoust. 85 (2014) 1–11, http://dx.doi.org/10.1016/j.apacoust.
+2014.03.016.
+[111] J.M. Keith, J.P. Jamieson, L. Bennetto, The influence of noise on autonomic 
+arousal and cognitive performance in adolescents with autism spectrum disor-
+der, J. Autism Dev. Disord. 49 (1) (2019) 113–126, http://dx.doi.org/10.1007/
+s10803-018-3685-8.
+[112] S.M. Block, Classroom Design and its Influence on Students’ Performance 
+Within the Autism Spectrum Diagnosis, (Master’s thesis), St. Cloud State 
+University, 2018, URL https://repository.stcloudstate.edu/cgi/viewcontent.cgi?
+article=1073&context=sped_etds.
+[113] C. Rosas-Pérez, L. Galbrun, M.E. Stewart, S.R. Payne, How can anyone learn 
+or teach? Experiences of autistic people with sound in schools and universi-
+ties, Proc. Meet. Acoust. 51 (1) (2023) 015001, http://dx.doi.org/10.1121/2.
+0001741.
+[114] K.L. Gaudion, Designing Everyday Activities Living Environments for Adults 
+with Autism, The Helen Hamlyn Centre for Design, Royal College of 
+Art, 2013, URL https://rca-media2.rca.ac.uk/documents/Designing_Everyday_
+Activities_8y3ALbQ.pdf.
+[115] J.C. Sarrett, Autism and accommodations in higher education: Insights from 
+the autism community, J. Autism Dev. Disord. 48 (3) (2018) 679–693, http:
+//dx.doi.org/10.1007/s10803-017-3353-4.
+[116] Ö. Axelsson, M.E. Nilsson, B. Berglund, A principal components model of 
+soundscape perception, J. Acoust. Soc. Am. 128 (5) (2010) 2836–2846, http:
+//dx.doi.org/10.1121/1.3493436.
+[117] P. Nguyen, V. d’Auria, A. Heylighen, Detail matters: Exploring sensory pref-
+erences in housing design for autistic people, in: P. Langdon, J. Lazar, A. 
+Heylighen, H. Dong (Eds.), Designing for Inclusion, Springer International 
+Publishing, Cham, 2020, pp. 132–139, http://dx.doi.org/10.1007/978-3-030-
+43865-4_14.
+[118] M. Kinnaer, S. Baumers, A. Heylighen, Autism-friendly architecture from the 
+outside in and the inside out: An explorative study based on autobiographies 
+of autistic people, J. Hous. Built Environ. 31 (2) (2016) 179–195, http://dx.
+doi.org/10.1007/s10901-015-9451-8.
+[119] M. Kinnealey, B. Pfeiffer, J. Miller, C. Roan, R. Shoener, M.L. Ellner, Effect of 
+classroom modification on attention and engagement of students with autism 
+or dyspraxia, Am. J. Occup. Ther. 66 (5) (2012) 511–519, http://dx.doi.org/
+10.5014/ajot.2012.004010.
+[120] C. van Reenen, D. Manley, Classroom acoustics: Mainstreaming and application 
+of standards, in: Proceedings of Meetings on Acoustics, 51, Acoustical Society 
+of America, 2023, 015003, http://dx.doi.org/10.1121/2.0001745.
+[121] V. Tardini, G. Fratoni, D. D’Orazio, Summary of national standards on classroom 
+acoustics: The data collection, J. Acoust. Soc. Am. 155 (3_Supplement) (2024) 
+A211–A212, http://dx.doi.org/10.1121/10.0027338.
+[122] International Code Council, International building code, 2021, Sections 1206 
+and 1207.
+[123] U.K. Department for Education, Acoustic design of schools: Performance 
+standards (BB93), 2015.
+[124] Deutsches Institut für Normung, DIN 18041:2016-03 – Acoustical quality in 
+small to medium-sized rooms, 2016.
+[125] Norwegian Directorate for Building Quality, Regulation on technical require-
+ments for construction works (TEK10), 2010.
+[126] Standards Australia/Standards New Zealand, AS/NZS 2107:2016 – Acoustics—
+Recommended design sound levels and reverberation times for building 
+interiors, 2016.
+[127] Architectural Institute of Japan (AIJ), Academic standard and design guidelines 
+for sound environment in school buildings, 2008.
+[128] Ministry of Housing and Urban-Rural Development of the People’s Republic of 
+China, GB/T 50356-2005 – Code for architectural acoustical design of theater, 
+cinema and multi-use auditorium, 2005.
+[129] Ministry of Housing and Urban-Rural Development of the People’s Republic of 
+China, GB 50118-2010 – Code for design of sound insulation in civil buildings, 
+2010.
+[130] Ministry of Construction of the Russian Federation, SP 254.1325800.2016 – 
+Buildings and territories. rules for designing of industrial sound protection, 
+2016.
+[131] Ministry of Construction of the Russian Federation, SP 275.1325800.2016 
+– Enclosing structures of residential and public buildings. rules for sound 
+insulation design, 2016.
+[132] Associação Brasileira de Normas Técnicas (ABNT), NBR 10152:2017 – Acústica 
+— Níveis de ruído para conforto acústico, 2017.
+[133] International Organization for Standardization, ISO 23591:2021 — Acoustic 
+quality criteria for music rehearsal rooms and spaces, 2021.
+[134] American National Standards Institute, ANSI/ASA S12.60/part 1-2010 (r2020) 
+— Acoustical performance criteria, design requirements, and guidelines for 
+schools, part 1: Permanent schools, 2020.
+[135] Facility Guidelines Institute, Guidelines for the design and construction of 
+hospitals, ISBN: 978-0999135570, 2022.
+[136] Administrative Office of the U.S. Courts, US courts design guide, 2021.
+[137] US General Services Administration, P100 facilities standards for the public 
+buildings service, 2022.
+[138] J.L. Drever, M. Cobianchi, C.R. Pérez, Auraltypical acoustics? a critical review 
+of key standards and practices, in: Inter-Noise 2022: The 51st International 
+Congress and Exposition on Noise Control Engineering, Glasgow, United 
+Kingdom, 2022, pp. 6179–6187, http://dx.doi.org/10.3397/IN_2022_0918.
+[139] International Organization for Standardization, ISO 226:2023 — Acoustics — 
+Normal equal-loudness-level contours, 2023.
+[140] J.L. Drever, A. Hugill, Aural Diversity, 1st ed., Routledge, New York, 2022, 
+http://dx.doi.org/10.4324/9781003183624.
+Building and Environment 286 (2025) 113634 
+12 
+
+[[p13]]
+B.S. Masiero et al.
+[141] R. Guski, D. Schreckenberg, R. Schuemer, WHO environmental noise guidelines 
+for the European region: A systematic review on environmental noise and 
+annoyance, Int. J. Environ. Res. Public Heal. 14 (12) (2017) 1539, http:
+//dx.doi.org/10.3390/ijerph14121539.
+[142] J.P. Arenas, A.H. Suter, Comparison of occupational noise legislation in the 
+Americas: an overview and analysis, Noise & Health 16 (72) (2014) 306–319, 
+http://dx.doi.org/10.4103/1463-1741.140495.
+[143] M. Basner, W. Babisch, A. Davis, M. Brink, C. Clark, S. Janssen, S. Stansfeld, 
+Auditory and non-auditory effects of noise on health, Lancet 383 (9925) (2014) 
+1325–1332, http://dx.doi.org/10.1016/S0140-6736(13)61613-X.
+[144] L.L. Beranek, Criteria for office quieting based on questionnaire rating studies, J. 
+Acoust. Soc. Am. 28 (5) (1956) 833–852, http://dx.doi.org/10.1121/1.1908489.
+[145] W.E. Blazier Jr., Revised noise criteria for application in the acoustical design 
+and rating of HVAC systems, Noise Control Eng. 16 (2) (1981) 64, http:
+//dx.doi.org/10.3397/1.2832172.
+[146] W.E. Blazier Jr., RC Mark II: A refined procedure for rating the noise of heating, 
+ventilating, and air-conditioning (HVAC) systems in buildings, Noise Control 
+Eng. J. 45 (6) (1997) 243, http://dx.doi.org/10.3397/1.2828446.
+[147] J. Forssén, G. Zachos, C. Rosas Perez, W. Kropp, A model study of low-frequency 
+noise exposure indoors due to road traffic, Build. Acoust. 30 (1) (2023) 3–24, 
+http://dx.doi.org/10.1177/1351010X221143571.
+[148] A. Frescura, P.J. Lee, Emotions and physiological responses elicited by neigh-
+bours sounds in wooden residential buildings, Build. Environ. 210 (2022) 
+108729, http://dx.doi.org/10.1016/j.buildenv.2021.108729.
+[149] V.J.M.C. Vos, K. Temmink, R. Cuijpers, V. Korshunova, The influence of low 
+frequency sounds and affecting parameters in lightweight buildings on sound 
+perception, 2021, Unpublished, URL http://rgdoi.net/10.13140/RG.2.2.13785.
+44644.
+[150] S. Benton, H. Leventhall, The effect of auditory processing on the development 
+of low level low frequency noise criteria, J. Low Freq. Noise Vib. Act. Control. 
+1 (3) (1982) 97–108, http://dx.doi.org/10.1177/026309238200100301.
+[151] N. Broner, The effects of low frequency noise on people—A review, J. Sound 
+Vib. 58 (4) (1978) 483–500, http://dx.doi.org/10.1016/0022-460X(78)90354-1.
+[152] S.H. Park, P.J. Lee, Effects of floor impact noise on psychophysiological 
+responses, Build. Environ. 116 (2017) 173–181, http://dx.doi.org/10.1016/j.
+buildenv.2017.02.005.
+[153] K. Persson, M. Björkman, R. Rylander, Loudness, annoyance and dBA in 
+evaluating low frequency sounds, J. Low Freq. Noise Vib. Act. Control. 9 (1) 
+(1990) 32–45, http://dx.doi.org/10.1177/026309239000900104.
+[154] K. Persson, M. Björkman, Annoyance due to low frequency noise and the use 
+of the dB(A) scale, J. Sound Vib. 127 (3) (1988) 491–497, http://dx.doi.org/
+10.1016/0022-460X(88)90374-4.
+[155] Deutsches Institut für Normung, DIN 45680:1997 – Measurement and evaluation 
+of low-frequency environmental noise, 1997.
+[156] M. Mirowska, Evaluation of low-frequency noise in dwellings. new polish 
+recommendations, J. Low Freq. Noise Vib. Act. Control. 20 (2) (2001) 67–74, 
+http://dx.doi.org/10.1260/0263092011493163.
+[157] M. Vercammen, Low-frequency noise limits, J. Low Freq. Noise Vib. Act. 
+Control. 11 (1) (1992) 7–13, http://dx.doi.org/10.1177/026309239201100102.
+[158] British Association of Teachers of the Deaf, Classroom acoustics - recommended 
+standards, 2001, URL https://www.batod.org.uk/wp-content/uploads/2018/08/
+acoustic-standards.pdf, (Accessed 12 April 2025).
+[159] Institute of Acoustics and Association of Noise Consultants, Acoustics of 
+schools: a design guide, 2015, URL https://www.ioa.org.uk/sites/default/files/
+Acoustics%20of%20Schools%20-%20a%20design%20guide%20November%
+202015_1.pdf, (Accessed 12 April 2025).
+[160] C. Rosas-Pérez, L. Galbrun, S.R. Payne, M.E. Stewart, Diversity in sound 
+perception in survey to noise sensitive people and relevance for experimental 
+and field studies, in: 11th Convention of the European Acoustics Association 
+Málaga, Spain, Malaga, Spain, 2025.
+[161] N. Mechkaroff, S. Kaushik, M.A. Jackson, Re-framing built environment prac-
+tice: Towards an accessible city, J. Public Space 7 (2) (2022) 183–192, http:
+//dx.doi.org/10.32891/jps.v7i2.1491.
+[162] W.F.E. Preiser, The evolution of post-occupancy evaluation: Toward building 
+performance and universal design evaluation, in: Learning from Our Buildings: 
+A State-of-the-Practice Summary of Post-Occupancy Evaluation, National Re-
+search Council, National Academy Press, Washington, D.C., 2002, pp. 9 – 22, 
+http://dx.doi.org/10.17226/10288.
+[163] M. Mostafa, An architecture for autism: Concepts of design intervention for 
+the autistic user, ArchNet-IJAR: Int. J. Archit. Res. 2 (1) (2008) 189–211, URL 
+https://www.archnet.org/publications/5107.
+[164] M. Mostafa, Designing for autism: An ASPECTSS™ post-occupancy evaluation 
+of learning environments, ArchNet Int. J. Archit. Res. 12 (3) (2018) 162–177, 
+http://dx.doi.org/10.26687/archnet-ijar.v12i3.1589.
+[165] C.T. Keating, Participatory autism research: How consultation benefits every-
+one, Front. Psychol. 12 (2021) 713982, http://dx.doi.org/10.3389/fpsyg.2021.
+713982.
+[166] S. Fletcher-Watson, J. Adams, K. Brook, T. Charman, L. Crane, J. Cusack, 
+S. Leekam, D. Milton, J.R. Parr, E. Pellicano, Making the future together: 
+Shaping autism research through meaningful participation, Autism 23 (4) 
+(2019) 943–953, http://dx.doi.org/10.1177/1362361318786721.
+[167] A. Brand, K. Gaudion, Exploring Sensory Preferences: Living Environments 
+for Adults with Autism, Tech. Rep., Helen Hamlyn Centre for Design, Royal 
+College of Art, 2012, URL https://positiveaboutautism.co.uk/uploads/9/7/4/
+5/97454370/exploring_sensory_preferences_living_environments_for_adults_with_
+autism_.pdf.
+[168] K. Gaudion, C. McGinley, Green Spaces: Outdoor Environments for Adults with 
+Autism, Tech. Rep, Helen Hamlyn Centre for Design, Royal College of Art, 
+2012, URL https://www.kingwood.org.uk/wp-content/uploads/2022/11/green_
+spaces.pdf.
+[169] K. Gaudion, A. Hall, J. Myerson, L. Pellicano, A designer’s approach: How can 
+autistic adults with learning disabilities be involved in the design process?, 
+CoDesign 11 (1) (2015) 49–69, http://dx.doi.org/10.1080/15710882.2014.
+997829.
+[170] K. Gaudion, L. Pellicano, The triad of strengths: A strengths-based approach 
+for designing with autistic adults with additional learning disabilities, in: A. 
+Marcus (Ed.), Design, User Experience, and Usability: Design Thinking and 
+Methods, Springer International Publishing, 2016, pp. 266–280, http://dx.doi.
+org/10.1007/978-3-319-40409-7_26.
+[171] C. Lowe, K. Gaudion, C. McGinley, A. Kew, Designing living environments 
+with adults with autism, Tizard Learn. Disabil. Rev. 19 (2) (2014) 63–72, 
+http://dx.doi.org/10.1108/TLDR-01-2013-0002.
+[172] K. Gaines, A. Bourne, M. Pearson, M. Kleibrink, Designing for Autism Spectrum 
+Disorders, Routledge, 2016, http://dx.doi.org/10.4324/9781315856872.
+[173] M. Mostafa, Architecture for autism: Autism aspectssTM in school design, Int. 
+J. Archit. Res. ArchNet-IJAR 8 (2014) 143–158, http://dx.doi.org/10.26687/
+archnet-ijar.v8i1.314.
+[174] Autistica, Autistica inclusive spaces plan launch, 2024, URL https://www.
+autistica.org.uk/news/inclusive-spaces-plan, (Accessed 12 February 2025).
+[175] National Development Team for Inclusion, Considering and Meeting the Sensory 
+Needs of Autistic People in Housing, Tech. Rep, NDTI, 2020.
+[176] J. Grace, Multiple Multisensory Rooms: Myth Busting the Magic, Routledge, 
+2019-09-30, http://dx.doi.org/10.4324/9780429324369.
+[177] M.H. Black, S. McGarry, L. Churchill, E. D’Arcy, J. Dalgleish, I. Nash, A. 
+Jones, T.Y. Tse, J. Gibson, S. Bölte, S. Girdler, Considerations of the built 
+environment for autistic individuals: A review of the literature, Autism 26 (8) 
+(2022) 1904–1915, http://dx.doi.org/10.1177/13623613221102753.
+[178] K. MacLennan, H. Bosher, LIVEND: Live music inclusion at venues and events 
+for neurodivergent people, 2024, URL https://www.brunel.ac.uk/research/
+projects/livend-live-music-inclusion-at-venues-and-events-for-neurodivergent-
+people, (Accessed 12 February 2025).
+[179] A.D. Network, Aural diversity: Conventions for concerts, 2019, URL https:
+//auraldiversity.org/concert2.html#conventions, (Accessed 12 February 2025).
+[180] W. Renel, Sonic accessibility: Increasing social equity through the inclusive 
+design of sound in museums and heritage sites, Curator: Mus. J. 62 (3) (2019) 
+377–402, http://dx.doi.org/10.1111/cura.12311.
+[181] U.L. McClurg, A short guide to addressing accessibility at scientific conferences, 
+J. Cell Sci. 137 (10) (2024) jcs261858, http://dx.doi.org/10.1242/jcs.261858.
+[182] AENA, El aeropuerto de málaga-costa del sol estrena la ’sala del silencio’, 
+2022, URL https://www.aena.es/es/prensa/el-aeropuerto-de-malaga-costa-del-
+sol-estrena-la-sala-del-silencio.html, (Accessed 12 February 2025).
+[183] U.C.L. Centre for Research in Autism and Education (CRAE), Written evi-
+dence submitted to the house of lords science and technology committee’s 
+inquiry into the effects of artificial light and noise on human health, 
+2023, Reference number: ALN0033, URL https://committees.parliament.uk/
+writtenevidence/118880/pdf/, (Accessed 12 February 2025).
+[184] E. Haves, House of lords science and technology committee report: 
+Impact of noise and light pollution on human health, 2024-05-01, URL 
+https://lordslibrary.parliament.uk/house-of-lords-science-and-technology-
+committee-report-impact-of-noise-and-light-pollution-on-human-health/, 
+(Accessed 12 February 2025).
+[185] T. Renz, P. Leistner, A. Liebl, Effects of the location of sound masking loud-
+speakers on cognitive performance in open-plan offices: Local sound masking 
+is as efficient as conventional sound masking, Appl. Acoust. 139 (2018) 24–33, 
+http://dx.doi.org/10.1016/j.apacoust.2018.04.003.
+[186] S. Torresin, L.P. de Souza, S.Y. Dicle, D. Al-Assaad, F. Aletta, A. Balderrama, 
+M.P. Bivolarova, P.-J. Lee, J. Llorca-Bofí, H. Maula, A.L. Navarro, I. Pigliautile, 
+A.L. Pisello, Z. Wu, Definition and performance of acoustic personalised 
+environmental control systems (acoustic PECS): A systematic review, Build. 
+Environ. (2025) 113243, http://dx.doi.org/10.1016/j.buildenv.2025.113243.
+[187] E. Cage, J. Howes, Dropping out and moving on: A qualitative study of 
+autistic people’s experiences of university, Autism 24 (7) (2020) 1664–1675, 
+http://dx.doi.org/10.1177/1362361320918750.
+[188] S. Xie, F. Zhang, H. Yan, L. He, Design of an adjustable sound-absorbing 
+structure with low frequency advantages, Appl. Acoust. 223 (2024) 110083, 
+http://dx.doi.org/10.1016/j.apacoust.2024.110083.
+[189] A.M. Romualdez, Z. Walker, A. Remington, Autistic adults’ experiences of 
+diagnostic disclosure in the workplace: Decision-making and factors associated 
+with outcomes, Autism Dev. Lang. Impair. 6 (2021) 23969415211022955, 
+http://dx.doi.org/10.1177/23969415211022955.
+Building and Environment 286 (2025) 113634 
+13 
+
+[[p14]]
+B.S. Masiero et al.
+[190] J. Davies, B. Heasman, A. Livesey, A. Walker, E. Pellicano, A. Remington, 
+Autistic adults’ views and experiences of requesting and receiving workplace 
+adjustments in the UK, PLoS One 17 (8) (2022) e0272420, http://dx.doi.org/
+10.1371/journal.pone.0272420.
+[191] British Standards Institution, PAS 6463 Design for the Mind – Neurodiversity 
+and the Built Environment, Rep. Tech, British Standards Institution, 2022.
+[192] M.S. Perlmutter, A. Bhorade, M. Gordon, H. Hollingsworth, J.E. Engsberg, M.C. 
+Baum, Home lighting assessment for clients with low vision, Am. J. Occup. 
+Ther. 67 (6) (2013) 674–682, http://dx.doi.org/10.5014/ajot.2013.006692.
+[193] F. Campbell, Inciting legal fictions: ’disability’s’ date with ontology and 
+the ableist body of law, Griffith Law Rev. 10 (1) (2001) 42–62, URL 
+https://research-repository.griffith.edu.au/items/a8717f67-39a4-53e5-9fbd-
+67eb3432334d.
+[194] K.R. Bogart, D.S. Dunn, Ableism special issue introduction, J. Soc. Issues 75 (3) 
+(2019) 650–664, http://dx.doi.org/10.1111/josi.12354.
+[195] I.M. Lid, Universal design and disability: An interdisciplinary perspective, Dis-
+abil. Rehabil. 36 (16) (2014) 1344–1349, http://dx.doi.org/10.3109/09638288.
+2014.931472.
+[196] The National Disability Authority, About universal design, 2025, URL https:
+//universaldesign.ie/about-universal-design, (Accessed 27 July 2025).
+[197] M.F. Story, Maximizing usability: The principles of universal design, As-
+sist. Technol. 10 (1) (1998) 4–12, http://dx.doi.org/10.1080/10400435.1998.
+10131955.
+[198] M. Olodeoku, A. Alokun, O. Alagbe, J. Egwabor, J. Buseri, Exploring uni-
+versal design principles in the built environment: An empirical review, Afr. 
+J. Environ. Sci. Renew. Energy 16 (1) (2024) 84–98, http://dx.doi.org/
+10.62154/ajesre.2024.016.010352, URL https://afropolitanjournals.com/index.
+php/ajesre/article/view/352.
+[199] M. Oliver, Disability definitions: the politics of meaning, in: The Politics of 
+Disablement, Macmillan Education UK, London, 1990, pp. 1–11, http://dx.doi.
+org/10.1007/978-1-349-20895-1_1.
+[200] D. Marks, Models of disability, Disabil. Rehabil. 19 (3) (1997) 85–91, http:
+//dx.doi.org/10.3109/09638289709166831.
+[201] H.D. Evans, Un/covering: Making disability identity legible, Disabil. Stud. Q. 
+37 (1) (2017) http://dx.doi.org/10.18061/dsq.v37i1.5556, URL https://dsq-
+sds.org/index.php/dsq/article/view/5556.
+[202] K. Bonuck, Long COVID persists as a mass disabling event, 2023, URL 
+https://www.medpagetoday.com/opinion/second-opinions/105599?xid=nl_
+secondopinion_2023-07-25&eun=g1462072d0r.
+[203] J. Steenhuysen, J. Rigby, Insight: Long covid’s link to suicide: scientists warn 
+of hidden crisis, 2022, URL https://www.reuters.com/business/healthcare-
+pharmaceuticals/long-covids-link-suicide-scientists-warn-hidden-crisis-2022-09-
+08/.
+[204] K. Carr, P.L. Weir, D. Azar, N.R. Azar, Universal design: A step toward successful 
+aging, J. Aging Res. 2013 (1) (2013) 324624, http://dx.doi.org/10.1155/2013/
+324624.
+[205] United Nations, Our world is growing older: UN DESA releases new re-
+port on ageing, 2019, URL https://www.un.org/development/desa/en/news/
+population/our-world-is-growing-older.html, (Accessed 27 July 2025).
+Building and Environment 286 (2025) 113634 
+14 
