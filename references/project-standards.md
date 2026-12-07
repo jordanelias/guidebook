@@ -9499,3 +9499,42 @@ SUPERSEDES: workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-require
 CONDITION: any session designing, critiquing, testing or rebuilding a rendered page, or asking whether the pilot's determinations stand.
 ACTION: (1) Apply readings 1 to 10; the render rules R17 to R32 are in `workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md` section 13. (2) Ask the owner the open question in reading 6. (3) Treat the pilot's scratch determinations as never to be emitted.
 DATE: 2026-12-04 — owner statements of 2026-12-02 and 2026-12-04, relayed in session and recorded after the fact per CLAUDE.md rule 0; reading 7 is a delegated resolution.
+
+
+## Owner statement 2026-12-07 — how the owner uses page, item, category, specifications, lens, approach and parameter
+
+Given in session `session_2026-12-07-glossary-conflicting-terms-sweep` (https://claude.ai/code/session_01Ub36iPUGJTJCTwSfbDSC9w), while a sweep for terms with conflicting meanings was running, in answer to nothing asked: the owner gave a worked example "as the author/director/user of this project". Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> "As the author/director/user of this project, please refer to this example and how I would use terms for it: the website has a page on ramps. ramps are an item that can be found under the circulation category. the items and categories are under the umbrella of specifications. there are different lenses for navigating the page: person with disability, advocate, architect, etc. the different. there are different approaches for processing the information: access needs, disability identity, ICF/functional codes. each page will discuss how best to design for the item based upon its parameters, whether they be quantitative slope values for ramps or how to place and install hearing loops"
+
+Readings, each the recorder's and unratified except where the owner's words are quoted:
+1. **A page is about an item**, and a ramp is one. [ASSUMPTION: "item" is the render unit the conceptual model calls Item (the Part-4 organising unit) and the rulings OR-14 and OR-14b call an element, derived from specifications and never a container figures are filed into; the owner's statement says nothing about filing, so the deletion of the item layer (2026-09-01) is not touched.]
+2. **An item sits under a category**, and circulation is one. [ASSUMPTION: the category is the item term's `terms.domain` value; no table or column holds a category of an item, and no ruling names one.]
+3. **"the items and categories are under the umbrella of specifications."** [ASSUMPTION: "specifications" here names the section or body of the book that holds the item pages, which is a third sense beside the stage and the `specifications` table.]
+4. **The lenses for navigating the page are reader roles**: "person with disability, advocate, architect, etc." This agrees with the 2026-12-04 reading that advocate is a reader role.
+5. **The "approaches for processing the information" are the disability lens columns**: "access needs, disability identity, ICF/functional codes", as ruled 2026-08-28 and relaxed by D-0182. The owner uses "lenses" for the first and "approaches" for the second.
+6. **Parameters are not limited to quantities.** The owner's words: a page discusses how best to design for the item "based upon its parameters, whether they be quantitative slope values for ramps or how to place and install hearing loops". A parameter may therefore be a practice (how to place and install a loop), not only a measured quantity. The schema already allows it: `base_parameters.quantity_kind` is nullable.
+[OPEN: whether a provision whose question is only whether it is present ("a hearing loop is provided"), which OD-56 ruled is not a parameter, is now a parameter too. OD-56 stands on that point until the owner answers.]
+[OPEN: whether the determination engine (`assess_cell`) can compute a determination for a parameter with no quantity, and what such a determination states. Not verified.]
+SUPERSESSION, in prose (no SUPERSEDES line: `supersession_backpointer_audit` counts the target quote in this file and would find it twice, once in the superseded sentence and once in the line naming it): the owner's words above supersede the recorder's reading, in OD-56's answer of 2026-11-14 ("What the answer does" (1)), that OD-24 holds a parameter to be one measured quantity with a kind. OD-24's own text, the list of kinds, stands. The remainder of OD-56's answer stands until the first [OPEN] above is answered.
+CONDITION: any session defining, minting, declining or rendering a parameter, a provision or an item; any session writing the glossary or the render contract.
+ACTION: (1) Read "parameter" as covering a quantity or a practice; do not decline a practice as "not a quantity" (OD-53). (2) Keep OD-56 for presence-only provisions until the owner answers the first [OPEN]. (3) In the glossary, record the five uses above as the owner's own usage. (4) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-07 — owner statement, in session.
+
+
+## Owner statement 2026-12-07 (second) — each category carries a letter and each item a number within it, so that a ramp can be C-04
+
+Given in session `session_2026-12-07-glossary-conflicting-terms-sweep` (https://claude.ai/code/session_01Ub36iPUGJTJCTwSfbDSC9w), directly after the statement of the same date above, and recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> "each specification category can have a label, and each specification item within that category has a number assigned to it. so a ramp can have a code like C-04 if C is for circulation category and it is the fourth item in the category"
+
+Readings, each the recorder's and unratified:
+1. **A category has a one-letter label, an item has a number within its category, and the code joins them** (letter, hyphen, two digits in the example). [ASSUMPTION: the owner's "if C is for circulation" is an example of the scheme, not a ruling that C is circulation's letter, and "fourth" is an example, not the ramp's number.]
+2. **The code is a label for a page's item. It is not a container that findings are filed into.** [ASSUMPTION: the deletion of the item layer (2026-09-01) rested on the container biasing every finding, and the owner's statement does not ask for the container back; OR-14 and OR-14b ("never a container that figures are filed into") are read as standing.]
+3. **The new codes have the shape of the retired ones and collide with them.** Derive the collision with `grep -hE '^\| (C|E)-0[1-4] ' _archived/references/part04-item-index.md`: in the prior version C was the colour category (C-01 Colour Palette) and circulation was E (E-03 Ramp Gradient, E-08 Corridor Clear Width). A reader who meets `C-04` cannot tell a new code from a prior-version one without the glossary.
+[OPEN: whether a number is permanent once assigned (never reissued, as `base_parameters.parameter_id` is) or is the item's position in its category's order, which would change when an item is added or removed. The owner's words, "has a number assigned to it", read as permanent; position-in-order is the only other reading.]
+[OPEN: which letter each category takes, and who assigns it. No table or column holds an item, a category of an item, a letter or a number: `terms.domain` is a name with no letter. Under `CLAUDE.md` rule 8 the code is derived or its judge named, never a list maintained beside the thing it describes.]
+Not superseded: `CLAUDE.md` section 7's instruction to treat every `[A-Z]-NN` code met in the prior-version corpus as prior-version content. The corpus's existing codes remain prior-version content. A session that builds the scheme amends that paragraph and the `item_code` entries of `governance/retired-vocabulary.yaml` in the same change.
+CONDITION: any session meeting a `[A-Z]-NN` code; any session designing item pages, page addresses, the render, or the glossary.
+ACTION: (1) Read an existing `[A-Z]-NN` code as prior-version content until the scheme is built. (2) Do not mint codes or file anything under one. (3) The glossary records the scheme as the owner's stated intent and the collision with the retired codes. (4) Ask the owner the first [OPEN] before any code is stored. (5) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-07 — owner statement, in session.
