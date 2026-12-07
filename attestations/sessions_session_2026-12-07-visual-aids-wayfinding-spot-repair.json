@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "session": "session_2026-12-07-visual-aids-wayfinding-spot-repair",
+  "artifact": "sessions/session_2026-12-07-visual-aids-wayfinding-spot-repair.md",
+  "doctrine_sha": "f468678",
+  "rules_in_scope": [
+    "integrity-protocol",
+    "source-discipline",
+    "adherence-logging-and-attestation"
+  ],
+  "per_rule_status": {
+    "integrity-protocol": {
+      "status": "FIRED",
+      "evidence_path": "scratchpad/session_2026-12-07-visual-aids-wayfinding-spot-repair/spot-repairs.jsonl",
+      "reason": "Repairs were made by db.py verbs on a scratch copy, except SR-060, a hand SQL statement on the scratch copy under the owner statement of 2026-12-07; all reach the canonical database through emit_batch_sql.py and a data migration."
+    },
+    "source-discipline": {
+      "status": "FIRED",
+      "evidence_path": "scratchpad/session_2026-12-07-visual-aids-wayfinding-spot-repair/spot-repairs.jsonl",
+      "reason": "Every repair line carries its evidence path and exact command; the parent session's own error (a mistyped commit hash) is logged as SR-060."
+    },
+    "adherence-logging-and-attestation": {
+      "status": "FIRED",
+      "evidence_path": "attestations/sessions_session_2026-12-07-visual-aids-wayfinding-spot-repair.json",
+      "reason": "One attestation for this one record."
+    }
+  },
+  "deviations": [
+    {
+      "rule": "integrity-protocol",
+      "reason": "CLAUDE.md rule 3 says never write the database directly and migrations only; SR-060 is hand SQL, on the scratch copy, justified by the owner statement of 2026-12-07, whose back-pointer in CLAUDE.md is owed to the tooling PR (the supersession_backpointer_audit reports it)."
+    }
+  ],
+  "bias_direction": "Toward counting a repair as done because the writer accepted it. The ledger records refusals and parked repairs with the same weight.",
+  "independent_reviewer_counterclaim": "The reviewer and repairer were one Opus-class instance, so its repairs were not themselves reviewed by a further instance. Sustained: no pass is recorded on the repairs.",
+  "verdict": "DEVIATION-LOGGED"
+}

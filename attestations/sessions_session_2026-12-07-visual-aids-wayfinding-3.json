@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "session": "session_2026-12-07-visual-aids-wayfinding-3",
+  "artifact": "sessions/session_2026-12-07-visual-aids-wayfinding-3.md",
+  "doctrine_sha": "f468678",
+  "rules_in_scope": [
+    "integrity-protocol",
+    "source-discipline",
+    "adherence-logging-and-attestation"
+  ],
+  "per_rule_status": {
+    "integrity-protocol": {
+      "status": "FIRED",
+      "evidence_path": "sessions/session_2026-12-07-visual-aids-wayfinding-3.md",
+      "reason": "Every row was written through db.py on a scratch copy of the canonical database, captured by emit_batch_sql.py and applied by migrate_db.py; no hand SQL."
+    },
+    "source-discipline": {
+      "status": "FIRED",
+      "evidence_path": "retrieval-log/session_2026-12-07-visual-aids-wayfinding-3/manifest.jsonl",
+      "reason": "Figures were first read from a scratch pdftotext file and an in-memory HTML strip, and then confirmed against the persisted derived texts in which every stored quote occurs; the priors file was complete before the first query; the record names the readings as partial and Co-1 coverage as not met. One logged search (261) was written after the admission it records; the record says so."
+    },
+    "adherence-logging-and-attestation": {
+      "status": "FIRED",
+      "evidence_path": "attestations/sessions_session_2026-12-07-visual-aids-wayfinding-3.json",
+      "reason": "One attestation for this one record."
+    }
+  },
+  "deviations": [
+    {
+      "rule": "source-discipline",
+      "reason": "Readings are partial and extractions are skim; no Co-1 source was admitted although seven Co-1 queries ran; the Finnish query was malformed."
+    },
+    {
+      "rule": "source-discipline",
+      "reason": "Search 261 is a record of an acquisition from a lead, not a search; scans 88 and 89 are inaccurate in their notes and pages_read and cannot be edited."
+    }
+  ],
+  "bias_direction": "Toward counting a search as covering a language because it ran. The record states which languages found nothing admissible.",
+  "independent_reviewer_counterclaim": "An independent critic (30 findings, 5 HIGH) found a search row written to satisfy R17, a wrong section number and an overclaimed figure on the Danish contrast row, and a lens-basis text from the wrong clause. Sustained and repaired where a writer allows (second migration); the rest are stated in the record.",
+  "verdict": "DEVIATION-LOGGED"
+}
