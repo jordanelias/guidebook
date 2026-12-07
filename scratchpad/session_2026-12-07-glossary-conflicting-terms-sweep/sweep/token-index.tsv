@@ -1,0 +1,269 @@
+"/" and "+" in codes	s2a
+[a-z]-nn codes and other short identifiers	s1
+a-size	s4b
+access need	s2a
+adjudicate	s4b
+admit	s5
+alias	s3b
+all	s1,s3b,s5
+anchor	s1,s2a,s3a,s3b,s4b,s5
+approach	s3c
+attestation	s1,s3c,s5
+audience	s4a
+audience / role / chair / door / view	s2a
+audit.yml	s2b
+axis	s2a,s3a,s3b,s3c,s4b
+axis / axes	s1
+b-codes	s4b
+backfill	s5
+band	s1
+base	s3a,s3b,s3c,s4a
+base   (seed; new senses in slice)	s5
+base_taxonomy_ names	s3a
+basis	s2b,s3b
+batch	s1,s2b,s3c,s4b
+battery	s2b
+best practice	s1,s2a,s3b,s3c,s4b
+best practice synthesis	s3a
+bucket	s3b
+c-codes	s4a,s4b
+canonical	s2a
+catalogue	s1,s5
+category	s1,s3a,s3b,s3c,s4a,s4b
+cell	s1,s2a,s3a,s3b,s3c,s4a,s4b,s5
+check	s2b,s4b
+check / meta-script / verdict tokens	s4a
+check and rule ids r/c/t/g/d	s3a
+claim	s1,s3a,s3b
+claim   [seed]	s2a
+claim_type	s4b
+claude.md rule and section numbers	s3a
+closed-deleted / closed- gap statuses	s2b
+closure	s4b
+co / co-	s4a
+co-1	s2a
+co-1 / co-2 (as tier)	s1
+co-primary	s2a
+co-production	s2a
+code	s1,s3c
+collection	s4b
+condition	s3b
+confidence	s1
+confidence   (seed; new evidence)	s5
+conflict / domain	s4a
+connection	s4a
+contract	s4b
+convergence	s2a,s4b
+convergent	s3c
+convergent / divergent / convergence	s3b
+coverage / covered	s3b
+covered	s1
+criterion	s2b,s4a
+cross-population	s2b,s3a
+cross-stage	s2b
+crossing	s3a,s5
+current session	s5
+d- / r- / ent- / a- prefixes	s2a
+d-codes / decision vs decision record	s4a
+d-n	s3b
+decision	s4b
+deferred	s3b,s4b
+deferred / deferred	s1
+delta	s2a
+derived	s5
+design mode / design scale	s4a
+design scale	s2a,s3c
+determination	s3a,s3c
+determination   [seed]	s2a
+determination / specification	s1
+dimension	s2a
+divergent	s3c
+doctrine sha	s4b
+doctrine_sha / [doctrine: sha]	s1
+domain	s3c,s5
+e-##	s4b
+e-n	s3b
+element	s3a,s3b,s3c
+enforcer	s2b
+entity	s4a
+entry	s2b
+evidence	s2a
+evidence / judgment (stage boundary)	s3c
+evidence item	s3a
+evidence marker glyphs ● ◐ ○ (and ◌)	s4a
+exact	s2a
+exhausted	s3b
+extraction	s3a
+f-codes	s4b
+facet vs section (spec page)	s4a
+fda	s5
+fdr	s4a,s4b
+fixed by hand	s3c
+floor	s2a,s2b,s4b,s5
+form	s3b
+freshness window	s2a
+functional demand	s2a
+gap	s4b
+gate	s2b,s3b,s3c,s5
+grade	s3c
+grain	s3a
+grey	s2a
+handoff	s2a
+handshake	s4b
+i-codes	s4b
+icf_code	s3a,s3b,s5
+identity	s2a,s3a,s3b,s3c
+independent	s4b
+infrastructure	s2b
+instrument	s3b
+insufficient	s3b
+int vs iso	s3b
+item	s1,s2b,s3a,s3b,s3c,s4a,s4b
+item   [seed]	s2a
+jurisdiction (column value colloquial)	s3b
+jurisdiction (value vocabulary)	s4a
+jurisdiction code	s5
+jurisdiction scope	s2a
+jurisdiction set ("in scope")	s1
+kind	s2b
+label / local_ref_id	s1
+language code case	s5
+layer	s2a,s2b,s3a,s3b,s4a,s4b
+layer / level	s1
+lead	s3b
+ledger	s1,s3c,s5
+lens	s2a,s2b,s3a,s3b,s3c,s4a,s4b,s5
+lens / lenses	s1
+level	s2b,s3a,s4b
+linked	s5
+locator	s3b
+lpa / id / com / all / sen–oad–chd   (identity codes)	s2a
+marker	s2a,s2b,s3a,s3c
+marker / band	s3b
+marker / ● ◐ ○ ⚠ (and "weak band")	s1
+matrix	s3a,s3c
+medical	s3c
+migration	s2b
+minimum	s3c
+mining	s2b
+mob	s3a,s3b
+mode	s2a,s2b,s3a,s4a,s4b
+mode / scale / universal mode	s1
+model	s3a,s3b
+most common practice	s3c
+move / ves	s3b
+navigation mode vs question mode vs dc-6 questions-led	s4a
+not_applicable / pending   (cell states)	s3b
+notation vs unit	s3b
+od- / oq- codes	s4b
+od-n	s3b
+outcome	s4b
+owed	s5
+p-codes	s4b
+p1 / p1+p2+p3	s3b
+pair	s1,s3c
+parameter	s3a,s3c,s4a,s4b
+part	s3a
+pass	s1,s2b,s3b
+pcs	s5
+pending	s3c
+pending   (seed; new evidence)	s5
+pending   [seed]	s2a
+pending / pending	s1
+persistence	s3b
+person mode	s2a
+person mode / population-mode range	s4b
+phase	s2a,s2b,s3a,s4a
+population	s2a,s3a,s3b,s3c,s4b
+population   (seed; new evidence)	s5
+population / population code	s1
+practice	s2a,s3a
+profile	s2a
+promote	s5
+provenance	s3c
+provision	s3c
+provisional	s2a,s3b,s4b
+provisional / open / superseded / withdrawn   (status words in several vocabularies)	s2b
+provisional / pending	s3a
+provisional / pending / active (status words)	s4a
+provisional / provisional	s1
+proxy	s2a,s3b
+proxy / proxy	s1
+r-codes	s4a,s4b
+r-n	s3b
+r-numbers	s1
+rc / pass_id / t-nn namespaces	s1
+re_entry	s2b
+ref_id	s2b,s3a
+ref_id format	s1
+register	s2a,s3b,s4a,s4b
+regulatory_stratum_only / code_floor_only	s2a
+render	s2b
+retired	s3b
+role	s3c,s4a
+root	s3b
+route	s3c
+rule #n / rule n	s1
+rule and item identifiers	s3c
+scope	s1,s2b,s3a,s3c,s4a,s5
+selftest	s2b
+session	s1,s2b,s4b
+session (as stored value)	s4a
+session column	s5
+skim / skimmed / preliminary	s3b
+slug	s1,s2a,s2b,s3a,s4a
+source	s2a,s3a,s3c
+source_locators	s3a
+source_locators status vocabulary	s5
+sources	s4b
+specification	s2a,s2b,s3a,s3b,s3c,s4a,s4b
+spine	s4b
+stage	s1,s2a,s2b,s3a,s3b,s4a,s4b
+stage of observed_terms	s5
+standard_eb / clinical (evidence_type definitions)	s1
+state	s1,s2a,s2b
+stated	s3c,s5
+status	s4b
+status (gap, decision, connection)	s1
+stratum	s1,s2a
+subject	s4a
+substrate	s3a,s4b
+summary / evidence_summary	s4a
+superseded	s4b,s5
+surface	s4a
+synthesis	s2a,s2b
+t-codes	s4a,s4b
+t-n / d-n / r-n / od-n / or-n	s2b
+t1…t9 / t-nn	s2a
+t2 / tier 2 (membership)	s1
+t3 / tier 3 (membership)	s1
+target	s2b
+taxonomy	s3a
+term	s3a
+term / concept / form / alias / name	s3c
+term / parameter / quantity / concept   (synonym cluster)	s3b
+thin	s2a,s3c
+tier	s1,s2a,s3a,s3b,s3c,s4a,s4b
+tier "above"	s5
+tier 1 / tier 2 / t2	s2b
+tier vs evidence_type ("orthogonal")	s1
+tier_weights	s3a
+tombstone	s5
+topic	s3c
+topic / slug	s3b
+translation (stage placement)	s3c
+umbrella	s3c
+universal	s3a
+universal / mode	s3b
+universal mode	s2a
+unverified	s3c
+unverified-1	s2b
+value	s3a
+verdict	s1,s3c
+verified	s2b,s3b,s4b
+verified / verified	s1
+version	s1
+weighted / tier_weights	s3b
+within	s3c
+writable_tables	s5
+● ◐ ○ ⚠	s2a
