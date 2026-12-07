@@ -9598,3 +9598,15 @@ Readings, each the recorder's and unratified:
 CONDITION: any session defining, minting, declining, extracting for or rendering a parameter, a provision or an item page.
 ACTION: (1) A parameter is a measured quantity; a practice, a placement or a spatial strategy is a provision, never a parameter and never declined for lacking a quantity. (2) Do not file a provision's guidance under a parameter to fit it into an extraction. (3) The glossary retires "practice" as a category noun in favour of "provision" and "qualitative claim". (4) Treat every [ASSUMPTION] above as unratified.
 DATE: 2026-12-07 — owner statements, in session.
+
+
+## Owner statement 2026-12-07 (seventh) — a session is a Claude chat session
+
+Given in session `session_2026-12-07-glossary-conflicting-terms-sweep`, while the sweep's reports were arriving, recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim: "session should be referring to a Claude chat session like this"
+
+Readings, each the recorder's and unratified:
+1. **A session is one Claude chat session**, such as the conversation in which this entry was written. It is not a batch, a pull request, a branch, a workplan step or a scheduled run.
+2. **The `session_YYYY-MM-DD-<slug>` stem, the `scratchpad/<stem>/` folder, the `created_by_session` columns and the `sessions/*.md` records name or belong to such a chat session.** [ASSUMPTION: the project's session identifiers already point at chat sessions and the owner's statement fixes the word to that; where a record uses "session" for something else (a numbered `session_084.md`, a "25 working sessions" counter, a batch of research rows), that is a stale sense for the glossary to list.]
+CONDITION: any session meeting the word "session" in a record, a column, a script or a skill.
+ACTION: (1) Read "session" as a Claude chat session. (2) The glossary lists each other use of the word as stale, with where it lives. (3) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-07 — owner statement, in session.
