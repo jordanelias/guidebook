@@ -4,7 +4,7 @@ Session `session_2026-12-07-glossary-conflicting-terms-sweep` (a tooling session
 Inputs: `scratchpad/session_2026-12-07-glossary-conflicting-terms-sweep/sweep/` holds nine slice reports (`s1-operational`, `s2a-doctrine`, `s2b-pipeline-ops`, `s3a-standards-1`, `s3b-standards-2`, `s3c-standards-3`, `s4a-architecture`, `s4b-decisions`, `s5-code`), `seed-db-mechanical.md` and `PROTOCOL.md`. Read every report in full. Several hundred token blocks overlap across slices.
 
 ## Authority, highest first (CLAUDE.md rule 0: a live owner statement supersedes every prior record it touches)
-1. The six entries headed "Owner statement 2026-12-07" (and "(second)" to "(sixth)") at the end of `references/project-standards.md`. Read all six. The owner's worked example governs item, category, specifications (as the umbrella), lens (reader roles), approach, parameter (quantitative only), provision (qualitative or spatial) and the code scheme. The marked [OPEN] and [ASSUMPTION] items stay open: do not answer one.
+1. The seven entries headed "Owner statement 2026-12-07" (and "(second)" to "(seventh)") at the end of `references/project-standards.md`. Read all seven. The owner's worked example governs item, category, specifications (as the umbrella), lens (reader roles), approach, parameter (quantitative only), provision (qualitative or spatial) the code scheme and session (a Claude chat session, per the seventh entry). The marked [OPEN] and [ASSUMPTION] items stay open: do not answer one.
 2. A later owner ruling over an earlier one (ledger entries carry dates).
 3. The live schema, for what a table, column or enum value is (read the database read-only through Python; `CHECK` lists are the vocabularies).
 4. `CLAUDE.md`.
