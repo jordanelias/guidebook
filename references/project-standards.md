@@ -9676,3 +9676,17 @@ The first [OPEN] of the second entry is closed. Still open: **what orders the it
 CONDITION: any session writing, citing, storing or rendering an item code.
 ACTION: (1) Treat a code as a position, not an identifier, until launch. (2) Do not store a code, key a table on one or cite one in a durable record. (3) Ask the owner the remaining [OPEN] items before a code is generated. (4) Treat every [ASSUMPTION] above as unratified.
 DATE: 2026-12-07 — owner statement, in session.
+
+
+## Owner statement 2026-12-07 (thirteenth) — reader-lens and disability-lens
+
+Given in session `session_2026-12-07-glossary-conflicting-terms-sweep`, in answer to the question put after the first merge report, recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim: "so let's call it reader-lens for who is reading and disability-lens for identity/access needs/icf"
+
+Readings, each the recorder's and unratified:
+1. **A reader-lens is who is reading**: the reader roles of the first entry (person with disability, advocate, architect, designer, therapist, policymaker and the rest of the roles ruled 2026-12-04).
+2. **A disability-lens is one of identity, access need and ICF code**: the three lens columns of `specifications` and `extraction_lens_links`, ruled 2026-08-28 and relaxed by D-0182. "Approach", the owner's word for these in the first entry, is replaced by "disability-lens".
+3. **Bare "lens" is therefore not a name.** Every sentence that says "lens" says which. [ASSUMPTION: the tenth entry's "parameter-by-lens" reads as **parameter-by-disability-lens**, because the unit is a parameter crossed with at least one of the three disability columns and never with a reader role; the owner's words of the tenth entry preceded the split.]
+[OPEN: a name for the other senses of "lens" the sweep found: the adversarial review angles L1 to L8 and S1 to S3 held in `adversarial_findings.lens`, and the render lens of the run-pipeline skill. Recommendation, not a ruling: qualify the same way ("adversarial-lens"), by the eleventh entry's principle.]
+CONDITION: any session writing "lens" in a record, a script, a skill, a page or a glossary entry.
+ACTION: (1) Write "reader-lens" or "disability-lens", never bare "lens". (2) Write "parameter-by-disability-lens" for the key until the owner says otherwise. (3) The column names `identity_code`, `icf_code` and `needs_code` and the `*_lens_*` table names are not renamed by this entry. (4) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-07 — owner statement, in session.
