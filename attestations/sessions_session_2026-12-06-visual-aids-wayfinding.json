@@ -33,6 +33,10 @@
     {
       "rule": "source-discipline",
       "reason": "The first migration shipped with the five HIGH findings uncorrected; the repair is a second migration because the first was applied and migrations are immutable. Searches and scans cannot be rewritten, only annotated."
+    },
+    {
+      "rule": "source-discipline",
+      "reason": "A second research round ran after the pass closed. Its independent review could not be recorded as a pass (one pass per batch), so its findings sit in the record and the transcript, not in adversarial_findings. Open: Co-1 tier of DPO-restated norm values (owner question), parameter grain, partial scans storing pages_read equal to pages_total."
     }
   ],
   "bias_direction": "Toward reading a code's tactile and sign provisions as if they were the topic. The record states that nine of the in-scope languages were not searched and that R1's Co-1 query found no Co-1 source.",
