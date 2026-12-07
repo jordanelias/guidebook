@@ -9564,3 +9564,16 @@ Readings, each the recorder's and unratified:
 CONDITION: any session defining, naming, building or rendering an item, a category, a lens, an approach, a parameter or a code.
 ACTION: (1) Apply the first entry of this date and the code scheme of the second and third entries as the standing usage. (2) Keep the marked [OPEN] questions open; do not answer one from this entry. (3) Treat every [ASSUMPTION] above as unratified.
 DATE: 2026-12-07 — owner statement, in session.
+
+
+## Owner statement 2026-12-07 (fifth) — the example supersedes all
+
+Given in session `session_2026-12-07-glossary-conflicting-terms-sweep`, directly after the fourth entry of this date, recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim: "it supersedes all."
+
+Readings, each the recorder's and unratified:
+1. **"It" is the worked example and the code scheme of the entries above; "all" is every earlier ruling, decision record, governance sentence, skill text and schema comment that uses a word the example uses in a different sense.** [ASSUMPTION: the supersession is to the extent of the conflict; the owner's words do not retire a record's other content, and they do not answer the [OPEN] questions the entries above mark.]
+2. **No SUPERSEDES line is written, and none could be**: the set of records touched is the set the terminology sweep of this session finds (`scratchpad/session_2026-12-07-glossary-conflicting-terms-sweep/sweep/`), and the glossary built from it names each superseded sense and the record that holds it. The glossary is the backpointer.
+3. Known to be touched before the sweep is merged: the recorder's reading, in OD-56's answer, that a parameter is only a measured quantity (named in the first entry of this date); `CLAUDE.md` section 7's wording on the item layer, which stands for prior-version codes only; and any file that defines "item", "category", "lens", "parameter" or "specification" otherwise.
+CONDITION: any session meeting a sentence that defines item, category, lens, approach, parameter, specification or code differently from the first four entries of this date.
+ACTION: (1) The first four entries of this date win. Do not weigh them against the older record. (2) Where a file is found stating the older sense, record it for the glossary; do not edit a frozen record. (3) The marked [OPEN] and [ASSUMPTION] items stay open. (4) The glossary names each superseded sense.
+DATE: 2026-12-07 — owner statement, in session.
