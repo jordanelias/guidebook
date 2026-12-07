@@ -9662,3 +9662,17 @@ Readings, each the recorder's and unratified:
 CONDITION: any session naming a thing, proposing a word, or writing a glossary recommendation.
 ACTION: (1) Name a relationship by its two parts joined with a hyphen. (2) Do not coin a word where a relationship can be named. (3) Treat every [ASSUMPTION] above as unratified.
 DATE: 2026-12-07 — owner statement, in session.
+
+
+## Owner statement 2026-12-07 (twelfth) — an item's number is its position in its category, and is not permanent until the website is live
+
+Given in session `session_2026-12-07-glossary-conflicting-terms-sweep`, in answer to the first [OPEN] of the second entry of this date, recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim: "it is the item's position in its category, and it will not be permanent until website is finally live"
+
+Readings, each the recorder's and unratified:
+1. **The number in an item code is the item's position in its category's order.** It changes when an item is added to, removed from or reordered within the category.
+2. **Codes are provisional until the website is live, and permanent from then on.** [ASSUMPTION: "permanent" means that from launch a number is fixed and never reissued to another item, as `base_parameters.parameter_id` is; the owner did not say what happens to a number whose item is later retired.]
+3. **Until launch no code is a stable address.** A page, a record or a skill that cites a code before launch cites a position that may move. [ASSUMPTION: before launch a code is derived when read from the order and is not stored; the owner's words do not say whether the order itself is stored, and `CLAUDE.md` rule 8 says an order is derived or its judge named.]
+The first [OPEN] of the second entry is closed. Still open: **what orders the items within a category** (and who judges it), **who assigns a category's letter** (second entry), and **what event counts as the website being "finally live"** (the owner's launch, not a deploy of a preview).
+CONDITION: any session writing, citing, storing or rendering an item code.
+ACTION: (1) Treat a code as a position, not an identifier, until launch. (2) Do not store a code, key a table on one or cite one in a durable record. (3) Ask the owner the remaining [OPEN] items before a code is generated. (4) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-07 — owner statement, in session.
