@@ -26,3 +26,15 @@ W2-9 EN web CA: "Accessibility Standards Canada acoustics built environment hear
 W2-10 DA/DK web: "bygningsreglement efterklangstid undervisningsrum DS 490 lydklassifikation hørehæmmede" — expect DS 490 / BR18 pages, secondary summaries; paywall for DS.
 W2-11 EN web AU: "AS/NZS 2107 recommended design sound levels reverberation times hearing impaired classroom Australia" — expect secondary only (paywalled standard).
 W2-12 KO/KR web code: "학교 건축 잔향 시간 청각장애 교실 음환경 기준" — expect Korean academic papers, no open standard text.
+
+## Wave 5 priors (written 2026-12-07 before the queries ran)
+All OpenAlex or PubMed, result lists persisted.
+- A. PubMed, hearing aid / cochlear implant users, reverberation and speech recognition, no review filter: expect 40+ hits, mostly lab studies with RT conditions (T1 candidates); a few figures at 0.3-0.9 s.
+- B. PubMed, systematic review of classroom acoustics and children's listening: expect 2-6 reviews, none on disabled pupils specifically.
+- C. OpenAlex IT: acustica aule riverberazione ipoacusia: expect Italian theses and conference papers; UNI 11532-2 cited, paywalled.
+- D. OpenAlex FR: acoustique salle réverbération malentendants école: expect French guides and theses, DMA-adjacent.
+- E. OpenAlex ES: acústica aulas reverberación hipoacusia: expect Spanish theses; CTE DB-HR cited.
+- F. OpenAlex NL: nagalmtijd slechthorenden klaslokaal: expect very few; query-shape risk.
+- G. OpenAlex SV: efterklangstid hörselskadade skola: expect few; Swedish reports sit outside the index.
+- H. OpenAlex DA: efterklangstid hørehæmmede skole: expect few.
+- I. OpenAlex JA: 残響時間 難聴 教室: expect Japanese academic society papers (AIJ), some with RT figures.
