@@ -9636,3 +9636,16 @@ Readings, each the recorder's and unratified:
 CONDITION: any session writing or reading "tier", "Tier N" or "TN" outside an evidence context.
 ACTION: (1) Read an unqualified "tier" or "T1" to "T6" as the evidence ladder. (2) Qualify any other use ("design-mode tier", "model tier"). (3) The glossary lists the retired ladder and the other uses as stale or qualified. (4) Treat every [ASSUMPTION] above as unratified.
 DATE: 2026-12-07 — owner statement, in session.
+
+
+## Owner statement 2026-12-07 (tenth) — the parameter-by-lens unit is called by its relationship
+
+Given in session `session_2026-12-07-glossary-conflicting-terms-sweep`, in answer to the open question of the eighth entry of this date, recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim: "parameter-by-lens unit? just call it by its relationship. parameter-by-lens is fine by me"
+
+Readings, each the recorder's and unratified:
+1. **The unit a determination is keyed on is called a "parameter-by-lens"**: a parameter crossed with at least one lens column. It replaces "cell" for that unit (eighth entry) and the recorder's provisional "specification" for it.
+2. **The eighth entry's [OPEN] on the unit's name is closed.** "Specification" keeps its other senses (the stage; the table `specifications`, whose row is keyed on a parameter-by-lens; the book's umbrella in the first entry), and the glossary says which is meant where.
+3. **The four states** (`stated`, `provisional`, `pending`, `not_applicable`) are the states of a parameter-by-lens, as `CLAUDE.md` section 6 and the mission document call them of a cell. [ASSUMPTION: the owner's answer names the unit and does not touch its states.]
+CONDITION: any session writing "cell" for the parameter-by-lens key.
+ACTION: (1) Write "parameter-by-lens". (2) Do not write "cell" for it. (3) The `CLAUDE.md` wording that says "cell" for it is corrected when the glossary pointer is added. (4) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-07 — owner statement, in session.
