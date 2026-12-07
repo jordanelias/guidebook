@@ -9706,3 +9706,11 @@ Readings, each the recorder's and unratified:
 CONDITION: any session writing "lens" in a record, a script, a skill, a page or a glossary entry.
 ACTION: (1) Write "reader-lens" or "disability-lens", never bare "lens". (2) Write "parameter-by-disability-lens" for the key until the owner says otherwise. (3) The column names `identity_code`, `icf_code` and `needs_code` and the `*_lens_*` table names are not renamed by this entry. (4) Treat every [ASSUMPTION] above as unratified.
 DATE: 2026-12-07 — owner statement, in session.
+
+
+## Correction 2026-12-07 — what governance/retired-vocabulary.yaml holds about item codes
+
+Recorded in session `session_2026-12-07-glossary-conflicting-terms-sweep`, after the terminology sweep read the file. The second "Owner statement 2026-12-07" entry ("each category carries a letter and each item a number within it") says that a session building the code scheme amends `CLAUDE.md` section 7 and "the `item_code` entries of `governance/retired-vocabulary.yaml`". That file holds no `item_code` entry. Derive: `grep -n -i item_code governance/retired-vocabulary.yaml` (one comment line, inside the entry that names `E-01 .. E-20 (entity codes)`, a deferred entry). The paragraph to amend is `CLAUDE.md` section 7's item-layer trap, and any `retired-vocabulary.yaml` entry that matches `[A-Z]-NN` when the scheme is built; none does today. The second entry's other content stands. The correction is the recorder's, not the owner's.
+CONDITION: any session building the item-code scheme.
+ACTION: (1) Amend `CLAUDE.md` section 7's item-layer trap; do not look for `item_code` entries in `governance/retired-vocabulary.yaml`. (2) Re-derive what the register holds about `[A-Z]-NN` codes at that time.
+DATE: 2026-12-07 — recorder's correction.
