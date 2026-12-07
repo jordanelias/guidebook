@@ -25,3 +25,19 @@
 ## Next
 
 Retrieve the Italian LVE guidelines and the RNIB reports for a Co-1 admission; re-run the Finnish query with correct terms; read DL 163/2006 from the Diário da República; mine the Zali references still unresolved; full-read the Danish handbook and the two codes of the earlier round.
+
+## Adversarial pass and repair
+
+An independent critic reviewed commit 7ab9828 (30 findings; transcript `transcripts/harness_11cd44b5/subagents/` newest antagonist file). Confirmed against the bytes and repaired through the writers in the second migration of this session: extraction 302 retired and refiled as 305 (section is 3.2.2, not 3.1; the handbook disclaims a colour-contrast recommendation and attributes 30 point to ISO 21542:2012; unit written as the source word `point`; lens links reduced to identity and ICF with the passage's own words); lens links of extraction 304 replaced (they quoted clause c, not f); rows 306 to 308 added (TEK17 12-6 (6) f second figure, corridor width, gradient), with translations 263 to 265; translation 257 superseded by 262 (`Færdselsarealer` is traffic and circulation areas, not pedestrian areas); notes appended to searches 252, 253, 257, 259 and 261; GAP-402 and GAP-403.
+
+Rejected in part: **F3**. The Veneto link's 404 exists in the manifest of session 2026-12-06 (23:42:59, `736671429811b29e.html`); the critic searched only this session's manifest. The record's word "direct" referred to that earlier retrieval and should have named it.
+
+**Not repaired and why:**
+- **F1:** search 261 is not a search. The row was written after the admission to clear R17; its note now says so. It cannot be deleted.
+- **F2:** the diff-scoped gate was not run before the previous commit; it is run before this one.
+- **F9, F11:** scan 89's description of the TEK17 page ("paragraphs 12-1 to 12-12") and scan 88's `pages_read` 108 of 108 under `partial` are wrong; scans are immutable. The TEK17 page is the whole regulation (sections 1-1 to 18-2) and the Danish handbook was read in about 80 lines.
+- **F10:** the attestation sentence that every figure was read from a persisted derived text is false for the first reading; the figures were read from a `/tmp` pdftotext file and an in-memory HTML strip before the persisted texts existed. The stored quotes do occur in the persisted texts.
+- **F12:** the Finnish query-shape failure is in prose only, because the writer classes absences only for searches that found nothing.
+- **F15:** six transport failures (curl exit 35) are written as empty bodies in older notes; the corrections are appended; no proxy-status check was made; the plain Wayback form was tried once and failed the same way.
+- **F16, F24:** the Danish handbook's working group includes Danske Handicaporganisationer members; whether that moves it toward Co-1 is an owner question (withheld by the critic; GAP-402).
+- **F19:** TEK17 is two sources (REF-01012 and REF-01065) with different corporate authors; no verb corrects an author. **F20, F21:** four staged locators carry titles or years taken from file names or URL paths, and two were written "not read" before they were partly read; locator rows can change status only. **F22:** aliases `knopper` and `ribber` (object words) sit under height terms; `luminanskontrast` sits under LRV contrast though the clause names no LRV: a grain question for judgment. **F18:** extraction 263 (Michelson 30 percent poorly visible) is contrary evidence to a 30-point row; no verb marks a contest between rows of different units.
