@@ -38,3 +38,12 @@ All OpenAlex or PubMed, result lists persisted.
 - G. OpenAlex SV: efterklangstid hörselskadade skola: expect few; Swedish reports sit outside the index.
 - H. OpenAlex DA: efterklangstid hørehæmmede skole: expect few.
 - I. OpenAlex JA: 残響時間 難聴 教室: expect Japanese academic society papers (AIJ), some with RT figures.
+
+## Wave 6 priors (written 2026-12-07 before the queries ran)
+- J. PubMed: clinical practice guideline or position statement, audiology or occupational therapy, acoustic environment, classroom or built environment (Co-2 pass). Expect 0 to 3 guidelines; ASHA and AAA documents are not PubMed-indexed, so a zero would be a wrong-index result.
+- K. OpenAlex EN: Ireland school acoustics guidelines (Department of Education TGD, IS 3218); expect theses and one or two reports; low yield.
+- L. OpenAlex EN: Singapore accessibility code acoustic hearing loop; expect near zero.
+- M. OpenAlex DE: Schweiz SIA 181 Schallschutz Nachhallzeit Schule; expect few; SIA 181 is paywalled.
+- N. OpenAlex FR: Belgique acoustique école réverbération normes; expect few.
+- O. OpenAlex ZH (Taiwan, traditional characters): 教室 殘響時間 聽障 建築 噪音; expect a few Taiwanese theses; query shape risk.
+- P. Crossref EN: Sensory-friendly design guidelines acoustics autism built environment (Co-1 pass); expect guidelines by autistic-led groups; some with measurable targets.
