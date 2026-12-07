@@ -9649,3 +9649,16 @@ Readings, each the recorder's and unratified:
 CONDITION: any session writing "cell" for the parameter-by-lens key.
 ACTION: (1) Write "parameter-by-lens". (2) Do not write "cell" for it. (3) The `CLAUDE.md` wording that says "cell" for it is corrected when the glossary pointer is added. (4) Treat every [ASSUMPTION] above as unratified.
 DATE: 2026-12-07 — owner statement, in session.
+
+
+## Owner statement 2026-12-07 (eleventh) — name a relationship by a hyphenated term, not a new word
+
+Given in session `session_2026-12-07-glossary-conflicting-terms-sweep`, directly after the tenth entry, recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim: "it is better to use a hyphenated term where the relationship is clearly demarcated rather than invent/assign a new word"
+
+Readings, each the recorder's and unratified:
+1. **Where a thing is a relationship between two named things, its name is the two names joined by a hyphen** (parameter-by-lens), not a coined or reassigned word. This generalises the tenth entry, and agrees with the owner's ruling of 2026-08-18 that `axes` was a bad coined term.
+2. **The glossary applies it**: a recommendation to name something proposes a hyphenated relationship term first, and proposes a new word only where no relationship is being named. A retired coinage is listed as stale with its hyphenated replacement where one exists.
+3. [ASSUMPTION: the principle governs names the project coins from now on and the recommendations the glossary makes; it does not rename existing established terms (tier, item, provision) that name a thing, not a relationship, and it does not by itself rename any existing column or table.]
+CONDITION: any session naming a thing, proposing a word, or writing a glossary recommendation.
+ACTION: (1) Name a relationship by its two parts joined with a hyphen. (2) Do not coin a word where a relationship can be named. (3) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-07 — owner statement, in session.
