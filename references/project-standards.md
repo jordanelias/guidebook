@@ -9714,3 +9714,16 @@ Recorded in session `session_2026-12-07-glossary-conflicting-terms-sweep`, after
 CONDITION: any session building the item-code scheme.
 ACTION: (1) Amend `CLAUDE.md` section 7's item-layer trap; do not look for `item_code` entries in `governance/retired-vocabulary.yaml`. (2) Re-derive what the register holds about `[A-Z]-NN` codes at that time.
 DATE: 2026-12-07 — recorder's correction.
+
+
+## Owner statement 2026-12-09 — a provision's content is evidence; add a column if need be
+
+Given in session `session_2026-12-07-glossary-conflicting-terms-sweep`, in reply to the glossary's open item on where a provision's content lives ("An extraction needs a parameter, so a placement or installation statement has no home yet"), recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim: "...it's evidence? just add a column if need be?"
+
+Readings, each the recorder's and unratified:
+1. **What a source says about a provision** (how to place it, how to install it, that it be present) **is evidence**, and is kept as the same kind of row as any other statement a source makes: an extraction, with its locator, quotation, verification status and translation pairing. It is not held only as an observed phrase.
+2. **The home is `source_value_extractions`, and a column may be added.** [ASSUMPTION: the column points at the provision's term (`terms.term_id`), and `parameter_id` stops being required, so that a row names a parameter or a provision term and never both. The owner named neither the column nor the constraint.]
+3. **This closes the [OPEN] of the sixth entry of 2026-12-07 on where a provision's content lives.** The sixth entry's rule stands: a parameter is quantitative, a provision is qualitative or spatial, and a provision's statement is not filed under a parameter to fit the table.
+CONDITION: any session extracting a statement about a provision, or building the writer, the readers or the glossary entry for it.
+ACTION: (1) A statement about a provision is an extraction row that names the provision's term and no parameter. (2) The schema change is tooling, and ships without research rows (`CLAUDE.md` rule 10). (3) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-09 — owner statement, in session.
