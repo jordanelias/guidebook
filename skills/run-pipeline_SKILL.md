@@ -298,7 +298,11 @@ with its own warrant on another basis retires the context link in the same call;
   access-need lenses.
 - `adjudicate-term` for every observed phrase (`NOT-OURS` and `DEFERRED` are answers). `add-extraction` per stated
   figure: parameter, at least one lens (`--identity`, `--icf` code and name, `--needs`; an extraction
-  is stated in at least one lens, D-0182). Each flag repeats, one link per code in `extraction_lens_links` (the
+  is stated in at least one lens, D-0182). A statement about a provision (how to place or install it, that it be
+  present; owner 2026-12-09) is `add-extraction --provision-term-id <term>` in place of `--parameter-id`, with a lens
+  as for a figure, `--claim-type` qualitative, framework or absent, and no unit or comparator: a number it states is a
+  figure, written under its parameter. Its source needs a catalogue reading, and the row is not marked `verified` until a
+  reading's coverage of a provision can be recorded. Each flag repeats, one link per code in `extraction_lens_links` (the
   figure's own lens columns are held NULL), and `--lens-basis` with `--lens-basis-text` (the figure's own words that
   name the group, or, for a code value's `context` basis, the words that state its context, with `--lens-basis-reason`)
   are required; a code with a different warrant, or a judged one that replaces a carried link, is

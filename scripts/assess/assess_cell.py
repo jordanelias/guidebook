@@ -27,8 +27,10 @@ this engine's own report, all 10 DOWN-WEIGHTED. Two changes close it:
 
   B4c  gather_sources() takes a parameter_id and returns the sources holding an
        EXTRACTION for it, joined on (ref_id, parameter_id). Migration 073 made
-       `source_value_extractions.parameter_id` NOT NULL and `db.py add-extraction` —
-       the writer that table shipped without — creates the edge this joins on.
+       `source_value_extractions.parameter_id` NOT NULL (migration 170 made it nullable
+       for a row about a provision, which names a term instead and is never gathered
+       here) and `db.py add-extraction` — the writer that table shipped without —
+       creates the edge this joins on.
   B5a  a source whose tier is not derivable from its own (evidence_type, scope) is
        NON-ANCHORING and cannot reach a `stated` determination. A parameter with no
        qualifying extraction is `pending` with a gap, which is what it always was.

@@ -81,3 +81,72 @@ for the table and its ten dependent views. FIXED marks a change.
    pushed to decline-parameter. A question for the owner (sixth entry: a provision is never declined for lacking a
    quantity), not a NULL crash.
 3. `v_unregistered_roots` does not see provision rows (decision 6).
+
+## Repair after adversarial pass on 2868c4bb
+
+Migration 170 is unchanged (committed and pushed). Each finding was reproduced on a scratch copy of the database
+before it was repaired; the reproduction script and its before and after runs are in the writer's transcript.
+
+- **F1 REPAIRED.** Reproduced: `add-extraction --provision-term-id TERM-089 --claim-type qualitative --claimed-value
+  1525 --claimed-unit mm --comparator ">="` exited 0, and `amend-extraction --field comparator` on a provision row
+  exited 0 (`--field claimed_unit` was already refused, by the reformat rule, not by a provision rule). Now
+  `db._refuse_figure_on_provision` (reads the row's `claimed_unit` and `comparator` cells: a unit is a figure's scale,
+  a comparator its direction) refuses either on a provision row in `insert_extraction` and in `amend_extraction`, with a
+  refusal that says a figure is filed under its parameter. **The schema alone does not hold this:** migration 170's
+  second CHECK reads `claim_type` only, so a plain UPDATE of `claimed_unit` or `comparator` on a provision row passes
+  every constraint. No CHECK was added (the migration is committed).
+- **F2 RECORDED; no test added.** The tests over the changed functions: `scripts/tests/test_run_pipeline_refusals.py`
+  runs to completion and is red with the same four cases on untouched origin/main, at 2868c4bb and on this tree (V05,
+  V06: the fixture rows they amend are retired; T01; E04); `scripts/tests/test_scan_contract.py` is red with six
+  (T031-17, T031-18, G01, G02, C01b, C02) on origin/main and on this tree; `scripts/tests/test_db_amend_writers.py` was
+  not used (the orchestrator's finding: it aborts on a merge-parameter refusal over `gaps`, on origin/main too). Every
+  file that could hold a case is already red, so the new refusals (F1, F3, F9) have no test; their evidence is the
+  reproduction above and below.
+- **F3 REPAIRED.** Reproduced: a provision row on REF-00988, whose only readings are targeted at parameters, exited 0;
+  `verified` on a provision row passed on REF-00987's catalogue reading. A whole-source reading is recorded as
+  `source_scans.mode = 'catalogue'` ("read the whole source against the whole catalogue", run-pipeline section 3;
+  the scan contract, `references/project-standards.md`). `_covering_scan` now covers a provision row by a catalogue
+  reading only; `_require_full_scan_for_verified` refuses `verified` on a provision row outright, naming the reason
+  (`record-scan` has no provision mode; a reading's coverage of a provision is a later change), so add-extraction and
+  amend-extraction both refuse it. `scripts/audit/verified_scan_integrity.py` mirrors both: a provision row with no
+  catalogue reading is NO-COVERING-READING, and a `verified` provision row is VERIFIED-WITHOUT-FULL-READING whatever
+  its readings (checked on the before-repair copy: both fixture rows listed).
+- **F4 REPAIRED.** (a) `skills/run-pipeline_SKILL.md` evidence section: a provision statement is `add-extraction
+  --provision-term-id`, with a lens, qualitative, framework or absent, no unit or comparator, a number under its
+  parameter, a catalogue reading, never `verified` yet. (b) `research_batch_dod.py` R16: a term a live extraction names
+  by `provision_term_id` is disposed of (derived from the table), message updated; checked on a copy (R16 debt 8 -> 7
+  after one provision row on an undisposed term; `--selftest` PASS). This closes open point 2 above. (c) `CLAUDE.md`
+  stage table ("for each parameter or provision"); `assess_cell.py` B4c comment; `db.py` add-extraction help and the
+  insert_extraction docstring; `governance/glossary.md` stamp now says the migration 170 entries were read against
+  170 (left the 169 stamp; PS:1118, PS:1495 and PS:5097 re-checked against their quoted text on 2026-12-09, unmoved,
+  since the ledger only grew at its end). STATE-GRAPH.md, graph.json and the dbcore.py comment left as open point 1 and
+  the reader table say.
+- **F5 DEFERRED to the owner.** Nothing built. `governance/glossary.md` section 7 item 58 (may a term be both a
+  parameter-term and a provision-term; may a declined element be a provision-term; is a statement filed once), with
+  the recorder's hyphenated recommendation; the **provision** entry's Status points at it. `agree_check.py`: every
+  class 0.
+- **F6 RECORDED.** Migration 170's `v_unregistered_roots` paragraph justifies dropping a provision row by the
+  `unregistered` arm, which the root_id FK holds empty; every live row of the view is the `rootless` arm (derive: `select defect, count(*) from v_unregistered_roots group by 1`), which the
+  paragraph does not discuss. A provision row with a non-registry root_type and no root would be dropped from that arm.
+  A comment error in a committed migration: recorded here, not edited.
+- **F7 RECORDED.** The provision claim-type rule is typed twice: the writer refuses a blacklist
+  (`dbcore.QUANTITY_CLAIM_TYPES`) and migration 170's CHECK admits a whitelist (qualitative, framework, absent). They
+  agree today only because the column's CHECK has five values. Deriving the writer's test from the CHECK would remove
+  the second copy; not done (smallest change; the CHECK still holds the rule).
+- **F9 REPAIRED.** Reproduced: `raise-follow-up --reason absence-needs-tested-value` on an absent provision row exited 0;
+  `insert_extraction` with a provision term and no claim_type died on `NOT NULL constraint failed`. Now both are refused
+  in words. The refusals that said "for this parameter" (absent with a value, a value missing, absent not a finding) say
+  "provision" on a provision row. `siblings_for_this_parameter` renamed `siblings_for_this_subject`: no reader in
+  `scripts/`, `skills/`, `.claude/` or `workplan/` (git grep), so nothing needed the old key.
+- **F10 RECORDED.** The 2868c4bb commit message says "six readers made NULL-safe"; the reader table above has eight
+  FIXED rows. The database blob grew with migration 170's rebuild and holds free pages (derive: `PRAGMA freelist_count`
+  against `PRAGMA page_count`); no VACUUM is needed (the migration path, not the blob's page layout, is the record).
+- **F8 REPAIRED.** Ledger entry "Recording 2026-12-09 — what the provision column supersedes" appended: migration 073's
+  NOT NULL and the 2026-08-26 RULE's measured premise superseded only for a row about a provision; the judgment object
+  for a figure stays the canonical parameter. No SUPERSEDES line, the supersession in prose, with CONDITION, ACTION and
+  DATE.
+
+After-repair reproduction (fresh copy of `data/guidebook.db`): F1 insert, F1 amend (unit, comparator), F3 targeted-only
+source, F3 verified (insert and amend), F9 follow-up, F9 no claim_type: each refused. Accepted: a qualitative row on
+REF-00987 (catalogue reading, full) naming TERM-006, no unit, `--needs A-REACH`, preliminary; and an absent finding on
+the same source and term.

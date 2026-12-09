@@ -9727,3 +9727,13 @@ Readings, each the recorder's and unratified:
 CONDITION: any session extracting a statement about a provision, or building the writer, the readers or the glossary entry for it.
 ACTION: (1) A statement about a provision is an extraction row that names the provision's term and no parameter. (2) The schema change is tooling, and ships without research rows (`CLAUDE.md` rule 10). (3) Treat every [ASSUMPTION] above as unratified.
 DATE: 2026-12-09 — owner statement, in session.
+
+
+## Recording 2026-12-09 — what the provision column supersedes
+
+Recorded in session `session_2026-12-07-glossary-conflicting-terms-sweep`, in the repair after the adversarial pass on migration 170, per `CLAUDE.md` rule 0. The recorder's reading, unratified; no owner words are added here.
+
+SUPERSESSION, in prose (no SUPERSEDES line: `supersession_backpointer_audit` counts the target quote in this file and would find it twice, as the fifth entry of 2026-12-07 records): the owner's statement of 2026-12-09 ("...it's evidence? just add a column if need be?") supersedes, **to the extent that a row about a provision names a term and no parameter, and no further**, (1) migration 073's `NOT NULL` on `source_value_extractions.parameter_id`, which migration 170 relaxed, and (2) the measured premise of the RULE of 2026-08-26 ("The judgment object is the **canonical parameter**"), that the extraction stage "already treats the parameter as mandatory identity". **The RULE itself stands for a figure:** the judgment object for a figure is the canonical parameter, a determination is keyed on it, and a provision row is never gathered into one (`scripts/assess/assess_cell.py` reads `x.parameter_id = ?`). [ASSUMPTION: the owner's statement is read as widening what an extraction may be about, not as changing what a determination is keyed on.]
+CONDITION: any session reading migration 073, the RULE of 2026-08-26, or a sentence that says every extraction names a parameter.
+ACTION: (1) Read "every extraction names a parameter" as "every figure names a parameter; a statement about a provision names the provision's term". (2) Key every determination on the canonical parameter, as the RULE of 2026-08-26 says. (3) Treat the [ASSUMPTION] above as unratified.
+DATE: 2026-12-09 — recorder's reading, in session.

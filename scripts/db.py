@@ -2844,7 +2844,7 @@ def main():
     # ABSENT (uniqueness on (ref_id, parameter_id), a value-directness grade, and
     # --promoted-to-rdc-id).
     p_ax = sub.add_parser("add-extraction",
-                          help="Record what one source asserts for one parameter "
+                          help="Record what one source asserts for one parameter or one provision "
                                "(the JUDGMENT item, D-0168)")
     p_ax.add_argument("--ref-id", required=True, help="evidence_sources.ref_id — the source read")
     p_ax.add_argument("--parameter-id", dest="parameter_id", type=int,
@@ -10256,7 +10256,8 @@ def raise_follow_up(extraction_id: int, reason: str, warrant: str, session: str,
     required.
 
     REFUSES: a reason outside the column's CHECK; a blank warrant; an unknown extraction;
-    `absence-needs-tested-value` on an extraction whose claim_type is not 'absent'; a second
+    `absence-needs-tested-value` on an extraction whose claim_type is not 'absent', or on a provision row (no value
+    to test); a second
     OPEN follow-up for the same (extraction, reason), naming the open one.
     """
     warrant = (warrant or "").strip()
@@ -10266,12 +10267,16 @@ def raise_follow_up(extraction_id: int, reason: str, warrant: str, session: str,
     with connect(dry_run) as conn:
         dbcore.check_declared(conn, "extraction_follow_ups", "reason", reason,
                               "raise-follow-up --reason")
-        found = conn.execute("SELECT claim_type FROM source_value_extractions "
+        found = conn.execute("SELECT claim_type, provision_term_id FROM source_value_extractions "
                              "WHERE extraction_id = ?", (extraction_id,)).fetchone()
         if found is None:
             raise Refusal(f"raise-follow-up: extraction {extraction_id}: no such "
                           f"extraction.")
         _refuse_retired_figure(conn, extraction_id, "raise-follow-up")
+        if reason == dbcore.ABSENCE_FOLLOW_UP_REASON and found[1] is not None:
+            raise Refusal(f"raise-follow-up: --reason {reason} owes a tested value, and extraction {extraction_id} "
+                          f"is a statement about provision {found[1]}, which has no value to test (a figure is "
+                          f"filed under its parameter; owner 2026-12-07, sixth). Nothing was written.")
         if reason == dbcore.ABSENCE_FOLLOW_UP_REASON and found[0] != "absent":
             raise Refusal(f"raise-follow-up: --reason {reason} is for an absence finding "
                           f"(claim_type 'absent'); extraction {extraction_id} has claim_type "
@@ -11037,19 +11042,40 @@ def _covering_scan(conn, ref_id: str, parameter_id):
     One rule, the one v_scan_ledger (migration 103) states: a catalogue reading covers every
     parameter up to its catalogue_version; a targeted reading covers its target. Read here
     so add-extraction and amend-extraction refuse what the ledger would show as unread.
-    A provision row (parameter_id None, migration 170) has no ledger pair: any reading of its
-    source covers it.
+    A provision row (parameter_id None, migration 170) has no ledger pair, and `record-scan` has no
+    provision mode: until it has one, a provision row is covered by a catalogue reading of its source
+    (the whole source read, run-pipeline section 3), never by one targeted at a parameter.
     """
     return conn.execute(
-        "SELECT scan_id, text_scope, method FROM source_scans WHERE ref_id=? AND (? IS NULL OR "
-        "(mode='catalogue' AND catalogue_version>=?) OR (mode='targeted' AND "
+        "SELECT scan_id, text_scope, method FROM source_scans WHERE ref_id=? AND "
+        "((mode='catalogue' AND (? IS NULL OR catalogue_version>=?)) OR (mode='targeted' AND "
         "target_parameter_id=?)) ORDER BY (text_scope='full') DESC, (method='full-read') "
         "DESC, scan_id DESC LIMIT 1", (ref_id, parameter_id, parameter_id, parameter_id)).fetchone()
 
 
+def _refuse_figure_on_provision(cells: dict, context: str):
+    """A provision row states no number (2026-12-07, sixth): a unit is a figure's scale and a comparator its direction,
+    so a provision row carrying either is a figure, and a figure is filed under its parameter. Read by add-extraction
+    and amend-extraction. The schema does not hold this: migration 170's CHECK reads claim_type only."""
+    given = [c for c in ("claimed_unit", "comparator") if cells.get(c) is not None]
+    if given:
+        raise Refusal(f"{context}: a statement about a provision carries no {' or '.join(given)}: a unit or a "
+                      f"comparator makes it a figure, and a figure is filed under its parameter (owner 2026-12-07, "
+                      f"sixth): write it with --parameter-id. Nothing was written.")
+
+
 def _require_full_scan_for_verified(conn, ref_id: str, parameter_id, context: str):
     """OR-11a (owner 2026-10-29): `verified` requires a recorded FULL-scope reading that covers
-    the row's parameter. Before this, `verified` was a self-declared word nothing read."""
+    the row's parameter. Before this, `verified` was a self-declared word nothing read.
+    A provision row (parameter_id None) is refused outright: no reading can yet be recorded as covering
+    a provision, so no reading can warrant `verified` for one."""
+    if parameter_id is None:
+        raise Refusal(
+            f"{context}: extraction_status='verified' requires a full-scope reading that covers the row's "
+            f"subject (OR-11a), and a provision row's subject is a provision: `record-scan` records a reading "
+            f"against parameters only, so no reading can yet be recorded as covering a provision. Leave the "
+            f"row preliminary or reviewed until a reading's coverage of a provision can be recorded. Nothing "
+            f"was written.")
     scan = _covering_scan(conn, ref_id, parameter_id)
     if scan is None or scan["text_scope"] != "full":
         have = "no reading covers it" if scan is None else (
@@ -11057,7 +11083,7 @@ def _require_full_scan_for_verified(conn, ref_id: str, parameter_id, context: st
             f"text_scope={scan['text_scope']!r}")
         raise Refusal(
             f"{context}: extraction_status='verified' requires a full-scope reading of "
-            f"{ref_id}{f' that covers parameter {parameter_id}' if parameter_id is not None else ''} (OR-11a, owner 2026-10-29); "
+            f"{ref_id} that covers parameter {parameter_id} (OR-11a, owner 2026-10-29); "
             f"{have}. Derive the whole text (scripts/research/full_text.py), record it "
             f"(db.py record-scan --text-scope full), then mark the row verified. Nothing "
             f"was written.")
@@ -11960,7 +11986,7 @@ def _warn_identity_omitted(conn, extraction_id, ref_id):
 
 def insert_extraction(data: dict, session: str, dry_run: bool = False,
                       relations: list = None, verbatim_exempt: str = None):
-    """Record ONE judgment item: what one source asserts for one parameter.
+    """Record ONE judgment item: what one source asserts for one parameter, or about one provision (migration 170).
 
     THE WRITER THIS TABLE SHIPPED WITHOUT. `source_value_extractions` has existed
     since migration 018 and `scripts/db.py` contained ZERO references to it —
@@ -11990,7 +12016,12 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
       a figure a source states in words is a claim row) and, with no locator of its own, is checked for one on each
       `derived_from` input instead of R3's two refusals. Its words and its place are its inputs'.
 
-    * A `parameter_id` that is absent, or whose row is not `status='active'`. A
+    * NEITHER OR BOTH of `parameter_id` and `provision_term_id` (migration 170). A provision row also refuses a
+      term `terms` lacks, no claim_type or a quantity claim_type, a unit or a comparator (a figure is filed under its
+      parameter), a source with no catalogue reading, and `verified` (`_covering_scan`,
+      `_require_full_scan_for_verified`).
+
+    * A `parameter_id` whose row is not `status='active'`. A
       determination keyed on a parameter folded into another is a determination about
       a subject that no longer stands on its own, and the FK cannot see the
       difference because the row is still there. `assess_cell.validate_parameter()`
@@ -12150,10 +12181,14 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
             if not dbcore.exists(conn, "terms", "term_id", tid):
                 raise Refusal(f"add-extraction: --provision-term-id {tid!r}: `terms` holds no such term. Mint it "
                               f"from an observed phrase (db.py add-term) first. Nothing was written.")
+            if row.get("claim_type") is None:
+                raise Refusal("add-extraction: --claim-type is required: a provision's statement is qualitative, "
+                              "framework or absent. Nothing was written.")
             if row.get("claim_type") in dbcore.QUANTITY_CLAIM_TYPES:
                 raise Refusal(f"add-extraction: claim_type {row['claim_type']!r} states a quantity, and a figure has a "
                               f"parameter (owner 2026-12-07, sixth): write it with --parameter-id. A provision's "
                               f"statement is qualitative, framework or absent. Nothing was written.")
+            _refuse_figure_on_provision(row, "add-extraction")
         n_params = conn.execute("SELECT COUNT(*) FROM base_parameters").fetchone()[0]
         if pid is not None and n_params == 0:
             raise Refusal(
@@ -12187,7 +12222,7 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
             raise Refusal(
                 f"add-extraction: no source_scans row covers {ref} for {subject}. "
                 f"Record the reading first -- db.py record-scan --ref-id {ref} --mode "
-                f"catalogue{f' (or --mode targeted --target-parameter-id {pid})' if pid is not None else ''} -- then "
+                f"catalogue{f' (or --mode targeted --target-parameter-id {pid})' if pid is not None else ' (a provision row needs a catalogue reading: a targeted one reads for a parameter)'} -- then "
                 f"write what it found. Nothing was written.")
         if row.get("extraction_status") == "verified":
             _require_full_scan_for_verified(conn, ref, pid, "add-extraction")
@@ -12337,13 +12372,13 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
 
         if claim_type == "absent" and value is not None:
             raise Refusal(
-                "claim_type='absent' records that the source asserts NO value for this "
-                "parameter, so --claimed-value must be omitted. If the source does state "
-                "a value, the claim_type is one of the others.")
+                f"claim_type='absent' records that the source asserts NO value for this "
+                f"{subject.split()[0]}, so --claimed-value must be omitted. If the source does state "
+                f"a value, the claim_type is one of the others.")
         if claim_type is not None and claim_type != "absent" and value is None:
             raise Refusal(
                 f"claim_type={claim_type!r} requires --claimed-value. If the source "
-                f"asserts nothing for this parameter, that is claim_type='absent' — a "
+                f"asserts nothing for this {subject.split()[0]}, that is claim_type='absent' — a "
                 f"recorded absence, which is evidence, not a missing field.")
 
         # --- figure_role (migration 075) -------------------------------------
@@ -12373,7 +12408,7 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
         if claim_type == "absent" and figure_role != "finding":
             raise Refusal(
                 f"claim_type='absent' with figure_role={figure_role!r} is refused: "
-                f"absence IS a finding -- the source was read for this parameter "
+                f"absence IS a finding -- the source was read for this {subject.split()[0]} "
                 f"and stated nothing, which is itself the result, not a claim, a "
                 f"condition or a derivation. Use --figure-role finding.")
 
@@ -12501,7 +12536,7 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
                 "claim_type": claim_type, "claimed_value": value,
                 "figure_role": figure_role, "comparator": row.get("comparator"),
                 "relation_ids": relation_ids,
-                "siblings_for_this_parameter": len(prior),
+                "siblings_for_this_subject": len(prior),
                 "dry_run": dry_run}
 
 
@@ -13054,6 +13089,8 @@ def amend_extraction(extraction_id: int, field: str, value: str, reason: str,
             raise Refusal(f"amend-extraction: extraction_id {extraction_id}: no "
                           f"such row.")
         _refuse_retired_figure(conn, extraction_id, "amend-extraction")
+        if row["provision_term_id"] is not None:
+            _refuse_figure_on_provision({field: value}, f"amend-extraction: extraction {extraction_id}")
         # BOTH GATES, DERIVED, ON EVERY AMENDABLE FIELD. The first version of this gated
         # one column by name -- `if field == "root_ref_id"` -- twenty lines below a
         # generic check_declared in amend_source, which is the field-by-field shape rule 8

@@ -992,7 +992,8 @@ def audit(session=None, allmode=False, capture=None, use_baseline=True):
 
     # R16: a term NAMED by an adjudication of those observations that holds neither a
     # parameter (base_parameters, any status: a merged or retired parameter is a recorded
-    # decision about the term) nor a declination (parameter_declinations, migration 101).
+    # decision about the term) nor a declination (parameter_declinations, migration 101),
+    # nor is named as its provision by a live extraction (migration 170).
     # `a.term_id IS NOT NULL` is the schema's own pairing CHECK for the outcomes that name a
     # term, so the outcome vocabulary stays out of this file (CLAUDE.md rule 8) and
     # NAMES-EXISTING counts as well as NAMES-NEW: a phrase naming a term we already hold is
@@ -1030,7 +1031,11 @@ def audit(session=None, allmode=False, capture=None, use_baseline=True):
         "WHERE a.term_id IS NOT NULL "
         "AND NOT EXISTS (SELECT 1 FROM base_parameters p WHERE p.term_id = a.term_id) "
         "AND NOT EXISTS (SELECT 1 FROM parameter_declinations d WHERE d.term_id = a.term_id "
-        "AND d.revoked_at IS NULL)"
+        "AND d.revoked_at IS NULL) "
+        # a provision is never declined for lacking a quantity (2026-12-07, sixth): a term a live extraction names
+        # as its provision (migration 170) is disposed of by that row
+        "AND NOT EXISTS (SELECT 1 FROM source_value_extractions x WHERE x.provision_term_id = a.term_id "
+        "AND x.retired_at IS NULL)"
         + escope + " ORDER BY a.term_id", sargs)
     n_named = _rows(cx, "SELECT COUNT(DISTINCT a.term_id) " + adj_join +
                     "WHERE a.term_id IS NOT NULL" + escope, sargs)[0][0]
@@ -1044,17 +1049,20 @@ def audit(session=None, allmode=False, capture=None, use_baseline=True):
     if undisposed:
         fail("R16",
              "%d of %d term(s) named by adjudications of %s observations hold "
-             "neither a parameter nor a declination: %s. A concept a source states a figure "
-             "for is filed against a parameter (db.py add-parameter --term-id T --quantity-kind K --quantity-kind-quote Q --quantity-kind-source-url U --quantity-kind-source-page P) or, if it is "
-             "not a quantity under determination (an element, a lens term, a method), "
-             "declined with its reason (db.py decline-parameter --term-id T --reason ...)" % (
+             "neither a parameter, a declination nor a live provision statement: %s. A concept a source states a "
+             "figure for is filed against a parameter (db.py add-parameter --term-id T --quantity-kind K --quantity-kind-quote Q --quantity-kind-source-url U --quantity-kind-source-page P); "
+             "a provision the source says how to place or install, or that it be present, is an extraction naming "
+             "the term (db.py add-extraction --provision-term-id T); anything else not a quantity under "
+             "determination (an element, a lens term, a method) is declined with its reason (db.py "
+             "decline-parameter --term-id T --reason ...)" % (
                  len(undisposed), n_named, whose,
                  ", ".join(r[0] for r in undisposed[:8])),
              len(undisposed))
     else:
         ok("R16",
            ("EXAMINED: %d term(s) named by adjudications of %s observations; "
-            "every one is a parameter or declined" % (n_named, whose) if n_named else
+            "every one is a parameter, declined or a provision a live extraction names" % (n_named, whose)
+           if n_named else
             "EXAMINED: 0 terms named by adjudications of %s observations, so "
             "this asserts nothing" % whose)
            + ". REPORTED, not asserted: %s. A figure stated for a concept never observed "

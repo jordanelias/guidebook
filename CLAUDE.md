@@ -258,7 +258,7 @@ vocabulary layer the machine gates as a stage.
 | **base** | The vocabularies and registries every other stage points into |
 | **research** | What was searched, screened and mined, plus the clue store |
 | **evidence** | What was admitted, its identity and its verification |
-| **judgment** | What each source asserts for each parameter (the extraction), whether it is sound, and how it weighs |
+| **judgment** | What each source asserts for each parameter or provision (the extraction), whether it is sound, and how it weighs |
 | **synthesis** | What the judgments say together — weighing, convergence, cross-slug findings |
 | **specification** | The determination: *therefore 1200 mm, marked ●* |
 | **render** | Book surfaces, read from the database when rendered (owner, 2026-08-27); no committed file is one |
