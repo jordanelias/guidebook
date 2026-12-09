@@ -51,18 +51,20 @@ def main():
             print("verified_scan_integrity: source_scans is absent (pre-103 schema)",
                   file=sys.stderr)
             return 2
+        # a provision row (parameter_id NULL, migration 170) is covered by any reading of its source (db._covering_scan)
         cover = ("EXISTS (SELECT 1 FROM source_scans s WHERE s.ref_id = x.ref_id{full} "
-                 "AND ((s.mode = 'catalogue' AND s.catalogue_version >= x.parameter_id) "
+                 "AND (x.parameter_id IS NULL OR (s.mode = 'catalogue' AND s.catalogue_version >= x.parameter_id) "
                  "  OR (s.mode = 'targeted' AND s.target_parameter_id = x.parameter_id)))")
         rows = conn.execute(
-            "SELECT x.extraction_id, x.ref_id, x.parameter_id, "
+            "SELECT x.extraction_id, x.ref_id, COALESCE(x.parameter_id, x.provision_term_id), "
             "  x.extraction_status = 'verified' AND NOT " + cover.format(full=" AND s.text_scope = 'full'") + ", "
             "  COALESCE(e.verification_status, '') <> 'VERIFIED', "
             "  NOT " + cover.format(full="") + " "
             "FROM source_value_extractions x "
             "JOIN evidence_sources e ON e.ref_id = x.ref_id "
-            "JOIN base_parameters p ON p.parameter_id = x.parameter_id "
-            "WHERE e.superseded_by_ref_id IS NULL AND p.status = 'active' AND x.retired_at IS NULL "
+            "LEFT JOIN base_parameters p ON p.parameter_id = x.parameter_id "
+            "WHERE e.superseded_by_ref_id IS NULL AND (x.parameter_id IS NULL OR p.status = 'active') "
+            "AND x.retired_at IS NULL "
             "ORDER BY x.ref_id, x.parameter_id, x.extraction_id"
         ).fetchall()
     finally:
@@ -90,7 +92,7 @@ def main():
         for r in bad:
             by_src.setdefault(r[1], []).append((r[2], r[0]))
         for ref, items in by_src.items():
-            print(f"    {ref}: {len(items)} row(s) (parameter, extraction): "
+            print(f"    {ref}: {len(items)} row(s) (parameter or provision, extraction): "
                   f"{items[:8]}{' ...' if len(items) > 8 else ''}")
         if bad:
             failed += len(bad)

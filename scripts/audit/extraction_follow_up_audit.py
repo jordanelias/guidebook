@@ -63,7 +63,7 @@ def main():
             return 2
         n_all = conn.execute("SELECT COUNT(*) FROM extraction_follow_ups").fetchone()[0]
         open_rows = conn.execute(
-            "SELECT f.follow_up_id, f.extraction_id, x.ref_id, x.parameter_id, f.reason, "
+            "SELECT f.follow_up_id, f.extraction_id, x.ref_id, COALESCE('parameter ' || x.parameter_id, 'provision ' || x.provision_term_id), f.reason, "
             "f.warrant, f.raised_by_session FROM extraction_follow_ups f "
             "JOIN source_value_extractions x ON x.extraction_id = f.extraction_id AND x.retired_at IS NULL "
             "WHERE f.resolved_at IS NULL ORDER BY f.follow_up_id").fetchall()
@@ -74,7 +74,7 @@ def main():
                   "ABSENCE_FOLLOW_UP_REASON); the audit cannot read it", file=sys.stderr)
             return 2
         absence = conn.execute(
-            "SELECT f.follow_up_id, f.extraction_id, x.ref_id, x.parameter_id, x.claim_type, "
+            "SELECT f.follow_up_id, f.extraction_id, x.ref_id, COALESCE('parameter ' || x.parameter_id, 'provision ' || x.provision_term_id), x.claim_type, "
             "f.warrant, (SELECT group_concat(s.specification_id || ' as ' || l.role, ', ') "
             "FROM specification_extraction_links l JOIN specifications s "
             "ON s.specification_id = l.specification_id "
@@ -111,11 +111,11 @@ def main():
           "(no owner text requires one); the governing-link rule below is unchanged")
     print(f"  follow-ups: {n_all} raised, {len(open_rows)} open")
     for fid, eid, ref, pid, reason, warrant, by in open_rows[:50]:
-        print(f"    follow-up {fid}: extraction {eid} ({ref}, parameter {pid}) {reason} -- "
+        print(f"    follow-up {fid}: extraction {eid} ({ref}, {pid}) {reason} -- "
               f"{warrant[:120]} [raised by {by}]")
     print(f"  absence follow-ups owing a tested value: {len(absence)} open")
     for fid, eid, ref, pid, ctype, warrant, reach in absence:
-        print(f"    follow-up {fid}: extraction {eid} ({ref}, parameter {pid}) "
+        print(f"    follow-up {fid}: extraction {eid} ({ref}, {pid}) "
               f"claim_type={ctype}; reached by live determination: {reach or 'none'} -- "
               f"{warrant[:120]}")
     print(f"  live determinations: {n_live}"
