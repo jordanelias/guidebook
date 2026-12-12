@@ -1213,7 +1213,7 @@ else:
 print("Section T034: cell-status answers where a cell stands, from the tables, and writes nothing")
 _tabs = [r[0] for r in q("SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%'")]
 _P_none = scalar("SELECT parameter_id FROM base_parameters WHERE parameter_id NOT IN "
-                 "(SELECT parameter_id FROM source_value_extractions) ORDER BY parameter_id LIMIT 1")
+                 "(SELECT parameter_id FROM source_value_extractions WHERE parameter_id IS NOT NULL) ORDER BY parameter_id LIMIT 1")
 _P_fig = scalar("SELECT parameter_id FROM source_value_extractions GROUP BY parameter_id ORDER BY COUNT(*) DESC LIMIT 1")
 if _P_none is None or _P_fig is None:
     skip("T034", "the live database has no parameter without figures and one with")
