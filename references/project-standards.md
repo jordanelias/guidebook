@@ -9515,3 +9515,225 @@ Answers the question put at the close of the visual-aids and wayfinding batches:
 CONDITION: any session filing a disability organisation's publication whose figures it attributes to a norm.
 ACTION: (1) REF-01050 and REF-01051 move from `co1` (T1) to `standard_eb` / `national` (T2) through `amend-source`, the Co-1 provenance text kept in the source's ledger segment; (2) the rows extracted from them keep their roots as stored; whether the norm each names (NF P 98-351, DIN 32975) is the root of those figures is not settled by this answer; (3) it does not settle parameter grain or alias grain.
 DATE: 2026-12-07 — owner answer, relayed in session and recorded on contact per CLAUDE.md rule 0.
+
+
+## Owner statement 2026-12-07 — how the owner uses page, item, category, specifications, lens, approach and parameter
+
+Given in session `session_2026-12-07-glossary-conflicting-terms-sweep` (https://claude.ai/code/session_01Ub36iPUGJTJCTwSfbDSC9w), while a sweep for terms with conflicting meanings was running, in answer to nothing asked: the owner gave a worked example "as the author/director/user of this project". Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> "As the author/director/user of this project, please refer to this example and how I would use terms for it: the website has a page on ramps. ramps are an item that can be found under the circulation category. the items and categories are under the umbrella of specifications. there are different lenses for navigating the page: person with disability, advocate, architect, etc. the different. there are different approaches for processing the information: access needs, disability identity, ICF/functional codes. each page will discuss how best to design for the item based upon its parameters, whether they be quantitative slope values for ramps or how to place and install hearing loops"
+
+Readings, each the recorder's and unratified except where the owner's words are quoted:
+1. **A page is about an item**, and a ramp is one. [ASSUMPTION: "item" is the render unit the conceptual model calls Item (the Part-4 organising unit) and the rulings OR-14 and OR-14b call an element, derived from specifications and never a container figures are filed into; the owner's statement says nothing about filing, so the deletion of the item layer (2026-09-01) is not touched.]
+2. **An item sits under a category**, and circulation is one. [ASSUMPTION: the category is the item term's `terms.domain` value; no table or column holds a category of an item, and no ruling names one.]
+3. **"the items and categories are under the umbrella of specifications."** [ASSUMPTION: "specifications" here names the section or body of the book that holds the item pages, which is a third sense beside the stage and the `specifications` table.]
+4. **The lenses for navigating the page are reader roles**: "person with disability, advocate, architect, etc." This agrees with the 2026-12-04 reading that advocate is a reader role.
+5. **The "approaches for processing the information" are the disability lens columns**: "access needs, disability identity, ICF/functional codes", as ruled 2026-08-28 and relaxed by D-0182. The owner uses "lenses" for the first and "approaches" for the second.
+6. **Parameters are not limited to quantities.** The owner's words: a page discusses how best to design for the item "based upon its parameters, whether they be quantitative slope values for ramps or how to place and install hearing loops". A parameter may therefore be a practice (how to place and install a loop), not only a measured quantity. The schema already allows it: `base_parameters.quantity_kind` is nullable.
+[OPEN: whether a provision whose question is only whether it is present ("a hearing loop is provided"), which OD-56 ruled is not a parameter, is now a parameter too. OD-56 stands on that point until the owner answers.]
+[OPEN: whether the determination engine (`assess_cell`) can compute a determination for a parameter with no quantity, and what such a determination states. Not verified.]
+SUPERSESSION, in prose (no SUPERSEDES line: `supersession_backpointer_audit` counts the target quote in this file and would find it twice, once in the superseded sentence and once in the line naming it): the owner's words above supersede the recorder's reading, in OD-56's answer of 2026-11-14 ("What the answer does" (1)), that OD-24 holds a parameter to be one measured quantity with a kind. OD-24's own text, the list of kinds, stands. The remainder of OD-56's answer stands until the first [OPEN] above is answered.
+CONDITION: any session defining, minting, declining or rendering a parameter, a provision or an item; any session writing the glossary or the render contract.
+ACTION: (1) Read "parameter" as covering a quantity or a practice; do not decline a practice as "not a quantity" (OD-53). (2) Keep OD-56 for presence-only provisions until the owner answers the first [OPEN]. (3) In the glossary, record the five uses above as the owner's own usage. (4) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-07 — owner statement, in session.
+
+
+## Owner statement 2026-12-07 (second) — each category carries a letter and each item a number within it, so that a ramp can be C-04
+
+Given in session `session_2026-12-07-glossary-conflicting-terms-sweep` (https://claude.ai/code/session_01Ub36iPUGJTJCTwSfbDSC9w), directly after the statement of the same date above, and recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> "each specification category can have a label, and each specification item within that category has a number assigned to it. so a ramp can have a code like C-04 if C is for circulation category and it is the fourth item in the category"
+
+Readings, each the recorder's and unratified:
+1. **A category has a one-letter label, an item has a number within its category, and the code joins them** (letter, hyphen, two digits in the example). [ASSUMPTION: the owner's "if C is for circulation" is an example of the scheme, not a ruling that C is circulation's letter, and "fourth" is an example, not the ramp's number.]
+2. **The code is a label for a page's item. It is not a container that findings are filed into.** [ASSUMPTION: the deletion of the item layer (2026-09-01) rested on the container biasing every finding, and the owner's statement does not ask for the container back; OR-14 and OR-14b ("never a container that figures are filed into") are read as standing.]
+3. **The new codes have the shape of the retired ones and collide with them.** Derive the collision with `grep -hE '^\| (C|E)-0[1-4] ' _archived/references/part04-item-index.md`: in the prior version C was the colour category (C-01 Colour Palette) and circulation was E (E-03 Ramp Gradient, E-08 Corridor Clear Width). A reader who meets `C-04` cannot tell a new code from a prior-version one without the glossary.
+[OPEN: whether a number is permanent once assigned (never reissued, as `base_parameters.parameter_id` is) or is the item's position in its category's order, which would change when an item is added or removed. The owner's words, "has a number assigned to it", read as permanent; position-in-order is the only other reading.]
+[OPEN: which letter each category takes, and who assigns it. No table or column holds an item, a category of an item, a letter or a number: `terms.domain` is a name with no letter. Under `CLAUDE.md` rule 8 the code is derived or its judge named, never a list maintained beside the thing it describes.]
+Not superseded: `CLAUDE.md` section 7's instruction to treat every `[A-Z]-NN` code met in the prior-version corpus as prior-version content. The corpus's existing codes remain prior-version content. A session that builds the scheme amends that paragraph and the `item_code` entries of `governance/retired-vocabulary.yaml` in the same change.
+CONDITION: any session meeting a `[A-Z]-NN` code; any session designing item pages, page addresses, the render, or the glossary.
+ACTION: (1) Read an existing `[A-Z]-NN` code as prior-version content until the scheme is built. (2) Do not mint codes or file anything under one. (3) The glossary records the scheme as the owner's stated intent and the collision with the retired codes. (4) Ask the owner the first [OPEN] before any code is stored. (5) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-07 — owner statement, in session.
+
+
+## Owner statements 2026-12-07 (third) — the item-code scheme takes no letters from the prior version
+
+Given in session `session_2026-12-07-glossary-conflicting-terms-sweep`, in two messages directly after the statement above, recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim: "we don't need to have the old letters" and "I just want the scheme".
+
+Readings, each the recorder's and unratified:
+1. **The scheme (a category letter, an item number within the category, the two joined into a code) is wanted; the prior version's letters and numbers are not.** The new scheme assigns its own letters.
+2. This narrows the collision recorded in reading 3 of the statement above: new codes are not meant to coincide with prior-version ones by design. A prior-version code met in the corpus remains prior-version content, and a new code must not be read as one.
+[OPEN: who assigns a category's letter and how a clash between two categories that want one letter is settled. The first and second [OPEN] items of the statement above stand.]
+CONDITION: any session designing item codes or reading an `[A-Z]-NN` code.
+ACTION: (1) Do not carry any prior-version letter, number or category membership into the new scheme. (2) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-07 — owner statements, in session.
+
+
+## Owner statement 2026-12-07 (fourth) — the worked example is the standing usage
+
+Given in session `session_2026-12-07-glossary-conflicting-terms-sweep`, after the three entries of the same date above, recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim: "treat my example as what I want going forward."
+
+Readings, each the recorder's and unratified:
+1. **"My example" is the worked example of the first entry of this date** (the ramp page: item, category, the umbrella of specifications, reader lenses, the three approaches for processing, parameters that are quantities or practices), together with the code scheme of the second and third entries. It is the owner's own usage of those words, and where the corpus uses the same word differently, the example governs.
+2. **It is direction for what is built, not a finished design.** Everything the example does not state stays as the earlier entries left it, including every [OPEN] and [ASSUMPTION] mark above, until the owner answers it.
+3. **The glossary follows it.** For item, category, specifications (as the umbrella), lens, approach, parameter and code, the glossary states the example's sense as the preferred one and lists the others as retired or as the sense in a named place.
+CONDITION: any session defining, naming, building or rendering an item, a category, a lens, an approach, a parameter or a code.
+ACTION: (1) Apply the first entry of this date and the code scheme of the second and third entries as the standing usage. (2) Keep the marked [OPEN] questions open; do not answer one from this entry. (3) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-07 — owner statement, in session.
+
+
+## Owner statement 2026-12-07 (fifth) — the example supersedes all
+
+Given in session `session_2026-12-07-glossary-conflicting-terms-sweep`, directly after the fourth entry of this date, recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim: "it supersedes all."
+
+Readings, each the recorder's and unratified:
+1. **"It" is the worked example and the code scheme of the entries above; "all" is every earlier ruling, decision record, governance sentence, skill text and schema comment that uses a word the example uses in a different sense.** [ASSUMPTION: the supersession is to the extent of the conflict; the owner's words do not retire a record's other content, and they do not answer the [OPEN] questions the entries above mark.]
+2. **No SUPERSEDES line is written, and none could be**: the set of records touched is the set the terminology sweep of this session finds (`scratchpad/session_2026-12-07-glossary-conflicting-terms-sweep/sweep/`), and the glossary built from it names each superseded sense and the record that holds it. The glossary is the backpointer.
+3. Known to be touched before the sweep is merged: the recorder's reading, in OD-56's answer, that a parameter is only a measured quantity (named in the first entry of this date); `CLAUDE.md` section 7's wording on the item layer, which stands for prior-version codes only; and any file that defines "item", "category", "lens", "parameter" or "specification" otherwise.
+CONDITION: any session meeting a sentence that defines item, category, lens, approach, parameter, specification or code differently from the first four entries of this date.
+ACTION: (1) The first four entries of this date win. Do not weigh them against the older record. (2) Where a file is found stating the older sense, record it for the glossary; do not edit a frozen record. (3) The marked [OPEN] and [ASSUMPTION] items stay open. (4) The glossary names each superseded sense.
+DATE: 2026-12-07 — owner statement, in session.
+
+
+## Owner statement 2026-12-07 (sixth) — parameter is quantitative; provision is qualitative or spatial; an item page says how to execute the item
+
+Given in session `session_2026-12-07-glossary-conflicting-terms-sweep`, after the fifth entry of this date, recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim, in two messages sent together:
+
+> "each item just needs to discuss how to execute the item whether it be a quantitative method or a spatial strategy or whatever the hell"
+
+> "you can reserve the term parameter for quantitative so long as we ensure that the term provision is being used for qualitative/spatial?"
+
+Readings, each the recorder's and unratified:
+1. **An item page says how to execute the item**: by a quantitative method, a spatial strategy or any other. This is the owner's own statement of what an item page is for.
+2. **A parameter is quantitative.** This returns "parameter" to a measured quantity with a kind, as OD-24 read (the recorder's gloss in OD-56's answer), and **withdraws reading 6 of the first entry of this date** ("parameters are not limited to quantities"), which this entry supersedes.
+3. **A provision is the qualitative or spatial counterpart.** "Provision" now covers how to place, locate or install something, as well as whether it is present, which is all OD-56 gave it. [ASSUMPTION: the owner's "so long as we ensure" is read as a condition the owner sets, not an answer to a question put; the term "provision" is the one the project already uses for it (OD-56, `term_relations.kind = 'element has provision'`).]
+4. **The first [OPEN] of the first entry of this date is closed**: a presence-only provision stays a provision. The second [OPEN] of that entry stands, with "a parameter with no quantity" no longer in question.
+5. **OD-56's mechanism carries over and is widened, not replaced.** An item's page points at its parameters' determinations and at its provision terms, with the source statements that say so (`observed_terms.observation_id` or `source_value_extractions.extraction_id`), and holds no value column. `term_relations` already allows `element has parameter` and `element has provision`.
+[OPEN: where the content of a provision lives. An extraction needs a `parameter_id` (NOT NULL), so a source's statement of how to place a hearing loop cannot be an extraction without one, and today it can be held only as an observed phrase with its quotation. Whether a provision gets its own statement row, or the observation row stays the home, is not decided.]
+[OPEN: whether the item-code number is permanent and who assigns a category's letter (the second entry of this date): unchanged.]
+CONDITION: any session defining, minting, declining, extracting for or rendering a parameter, a provision or an item page.
+ACTION: (1) A parameter is a measured quantity; a practice, a placement or a spatial strategy is a provision, never a parameter and never declined for lacking a quantity. (2) Do not file a provision's guidance under a parameter to fit it into an extraction. (3) The glossary retires "practice" as a category noun in favour of "provision" and "qualitative claim". (4) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-07 — owner statements, in session.
+
+
+## Owner statement 2026-12-07 (seventh) — a session is a Claude chat session
+
+Given in session `session_2026-12-07-glossary-conflicting-terms-sweep`, while the sweep's reports were arriving, recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim: "session should be referring to a Claude chat session like this"
+
+Readings, each the recorder's and unratified:
+1. **A session is one Claude chat session**, such as the conversation in which this entry was written. It is not a batch, a pull request, a branch, a workplan step or a scheduled run.
+2. **The `session_YYYY-MM-DD-<slug>` stem, the `scratchpad/<stem>/` folder, the `created_by_session` columns and the `sessions/*.md` records name or belong to such a chat session.** [ASSUMPTION: the project's session identifiers already point at chat sessions and the owner's statement fixes the word to that; where a record uses "session" for something else (a numbered `session_084.md`, a "25 working sessions" counter, a batch of research rows), that is a stale sense for the glossary to list.]
+CONDITION: any session meeting the word "session" in a record, a column, a script or a skill.
+ACTION: (1) Read "session" as a Claude chat session. (2) The glossary lists each other use of the word as stale, with where it lives. (3) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-07 — owner statement, in session.
+
+
+## Owner statement 2026-12-07 (eighth) — a cell is the intersection of a column and a row in a table
+
+Given in session `session_2026-12-07-glossary-conflicting-terms-sweep`, while the sweep's reports were arriving, recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim: "cell is supposed to be the intersection of a column and a row in a table"
+
+Readings, each the recorder's and unratified:
+1. **"Cell" means a table cell**: one column of one row. This is the sense the owner's ruling of 2026-08-24 already uses ("a table cell point to another table cell", `CLAUDE.md` rule 5) and the sense a rendered table uses.
+2. **The pipeline's other uses of "cell" are superseded**: a parameter crossed with the lens columns (the key of a determination, with its four states, in `CLAUDE.md` sections 2 and 6, `governance/mission-and-epistemics.md` and the run-pipeline skill), and the further keys the sweep found (parameter by population, parameter by population by outcome, language by jurisdiction, a coverage cell). The sweep's reports list them.
+[OPEN: what the parameter-by-lens unit is called instead. [ASSUMPTION: the recorder's recommendation, not a ruling: it is a specification, one row of `specifications` keyed on a parameter and at least one lens column, and its four states are the specification's states.] The owner has not named a word.]
+CONDITION: any session writing or reading "cell" in a record, a script, a skill or a page.
+ACTION: (1) Read "cell" as a column of a row, in a table. (2) Do not use it for the parameter-by-lens key; say "specification" provisionally and ask the owner for the word. (3) The glossary lists each other use as stale, with where it lives; an edit of `CLAUDE.md` wording waits for the owner's word. (4) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-07 — owner statement, in session.
+
+
+## Owner statement 2026-12-07 (ninth) — a tier is a level in a hierarchy, typically the evidence tier
+
+Given in session `session_2026-12-07-glossary-conflicting-terms-sweep`, after the last of the sweep's slice reports arrived, recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim: "tier refers to a hierarchy, which is used in evidence tier typically"
+
+Readings, each the recorder's and unratified:
+1. **A tier is a level in a hierarchy.** The hierarchy the project means by default is the evidence ladder (T1 to T6, with Co-1 and Co-2 beside it, `governance/tier-system.md`), and "tier" with no qualifier names a level of it.
+2. **A level of any other ranking is named by that ranking's own noun, not "tier".** [ASSUMPTION: "typically" leaves room for another hierarchy to take the word, but the sweep shows the other uses (design-mode "Tier 0/1/2", an armature validation tier, a model capability tier, the retired ladder in which T2 meant NGO and DPO publications) each collide with the evidence ladder; the owner's words are read as fixing the default, not as retiring the others.]
+[OPEN: whether the design-mode "Tier 0/1/2" of database decision D-0003 and the skills that use it keep the word or are renamed to "mode" or "scale".]
+CONDITION: any session writing or reading "tier", "Tier N" or "TN" outside an evidence context.
+ACTION: (1) Read an unqualified "tier" or "T1" to "T6" as the evidence ladder. (2) Qualify any other use ("design-mode tier", "model tier"). (3) The glossary lists the retired ladder and the other uses as stale or qualified. (4) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-07 — owner statement, in session.
+
+
+## Owner statement 2026-12-07 (tenth) — the parameter-by-lens unit is called by its relationship
+
+Given in session `session_2026-12-07-glossary-conflicting-terms-sweep`, in answer to the open question of the eighth entry of this date, recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim: "parameter-by-lens unit? just call it by its relationship. parameter-by-lens is fine by me"
+
+Readings, each the recorder's and unratified:
+1. **The unit a determination is keyed on is called a "parameter-by-lens"**: a parameter crossed with at least one lens column. It replaces "cell" for that unit (eighth entry) and the recorder's provisional "specification" for it.
+2. **The eighth entry's [OPEN] on the unit's name is closed.** "Specification" keeps its other senses (the stage; the table `specifications`, whose row is keyed on a parameter-by-lens; the book's umbrella in the first entry), and the glossary says which is meant where.
+3. **The four states** (`stated`, `provisional`, `pending`, `not_applicable`) are the states of a parameter-by-lens, as `CLAUDE.md` section 6 and the mission document call them of a cell. [ASSUMPTION: the owner's answer names the unit and does not touch its states.]
+CONDITION: any session writing "cell" for the parameter-by-lens key.
+ACTION: (1) Write "parameter-by-lens". (2) Do not write "cell" for it. (3) The `CLAUDE.md` wording that says "cell" for it is corrected when the glossary pointer is added. (4) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-07 — owner statement, in session.
+
+
+## Owner statement 2026-12-07 (eleventh) — name a relationship by a hyphenated term, not a new word
+
+Given in session `session_2026-12-07-glossary-conflicting-terms-sweep`, directly after the tenth entry, recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim: "it is better to use a hyphenated term where the relationship is clearly demarcated rather than invent/assign a new word"
+
+Readings, each the recorder's and unratified:
+1. **Where a thing is a relationship between two named things, its name is the two names joined by a hyphen** (parameter-by-lens), not a coined or reassigned word. This generalises the tenth entry, and agrees with the owner's ruling of 2026-08-18 that `axes` was a bad coined term.
+2. **The glossary applies it**: a recommendation to name something proposes a hyphenated relationship term first, and proposes a new word only where no relationship is being named. A retired coinage is listed as stale with its hyphenated replacement where one exists.
+3. [ASSUMPTION: the principle governs names the project coins from now on and the recommendations the glossary makes; it does not rename existing established terms (tier, item, provision) that name a thing, not a relationship, and it does not by itself rename any existing column or table.]
+CONDITION: any session naming a thing, proposing a word, or writing a glossary recommendation.
+ACTION: (1) Name a relationship by its two parts joined with a hyphen. (2) Do not coin a word where a relationship can be named. (3) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-07 — owner statement, in session.
+
+
+## Owner statement 2026-12-07 (twelfth) — an item's number is its position in its category, and is not permanent until the website is live
+
+Given in session `session_2026-12-07-glossary-conflicting-terms-sweep`, in answer to the first [OPEN] of the second entry of this date, recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim: "it is the item's position in its category, and it will not be permanent until website is finally live"
+
+Readings, each the recorder's and unratified:
+1. **The number in an item code is the item's position in its category's order.** It changes when an item is added to, removed from or reordered within the category.
+2. **Codes are provisional until the website is live, and permanent from then on.** [ASSUMPTION: "permanent" means that from launch a number is fixed and never reissued to another item, as `base_parameters.parameter_id` is; the owner did not say what happens to a number whose item is later retired.]
+3. **Until launch no code is a stable address.** A page, a record or a skill that cites a code before launch cites a position that may move. [ASSUMPTION: before launch a code is derived when read from the order and is not stored; the owner's words do not say whether the order itself is stored, and `CLAUDE.md` rule 8 says an order is derived or its judge named.]
+The first [OPEN] of the second entry is closed. Still open: **what orders the items within a category** (and who judges it), **who assigns a category's letter** (second entry), and **what event counts as the website being "finally live"** (the owner's launch, not a deploy of a preview).
+CONDITION: any session writing, citing, storing or rendering an item code.
+ACTION: (1) Treat a code as a position, not an identifier, until launch. (2) Do not store a code, key a table on one or cite one in a durable record. (3) Ask the owner the remaining [OPEN] items before a code is generated. (4) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-07 — owner statement, in session.
+
+
+## Owner statement 2026-12-07 (thirteenth) — reader-lens and disability-lens
+
+Given in session `session_2026-12-07-glossary-conflicting-terms-sweep`, in answer to the question put after the first merge report, recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim: "so let's call it reader-lens for who is reading and disability-lens for identity/access needs/icf"
+
+Readings, each the recorder's and unratified:
+1. **A reader-lens is who is reading**: the reader roles of the first entry (person with disability, advocate, architect, designer, therapist, policymaker and the rest of the roles ruled 2026-12-04).
+2. **A disability-lens is one of identity, access need and ICF code**: the three lens columns of `specifications` and `extraction_lens_links`, ruled 2026-08-28 and relaxed by D-0182. "Approach", the owner's word for these in the first entry, is replaced by "disability-lens".
+3. **Bare "lens" is therefore not a name.** Every sentence that says "lens" says which. [ASSUMPTION: the tenth entry's "parameter-by-lens" reads as **parameter-by-disability-lens**, because the unit is a parameter crossed with at least one of the three disability columns and never with a reader role; the owner's words of the tenth entry preceded the split.]
+[OPEN: a name for the other senses of "lens" the sweep found: the adversarial review angles L1 to L8 and S1 to S3 held in `adversarial_findings.lens`, and the render lens of the run-pipeline skill. Recommendation, not a ruling: qualify the same way ("adversarial-lens"), by the eleventh entry's principle.]
+CONDITION: any session writing "lens" in a record, a script, a skill, a page or a glossary entry.
+ACTION: (1) Write "reader-lens" or "disability-lens", never bare "lens". (2) Write "parameter-by-disability-lens" for the key until the owner says otherwise. (3) The column names `identity_code`, `icf_code` and `needs_code` and the `*_lens_*` table names are not renamed by this entry. (4) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-07 — owner statement, in session.
+
+
+## Correction 2026-12-07 — what governance/retired-vocabulary.yaml holds about item codes
+
+Recorded in session `session_2026-12-07-glossary-conflicting-terms-sweep`, after the terminology sweep read the file. The second "Owner statement 2026-12-07" entry ("each category carries a letter and each item a number within it") says that a session building the code scheme amends `CLAUDE.md` section 7 and "the `item_code` entries of `governance/retired-vocabulary.yaml`". That file holds no `item_code` entry. Derive: `grep -n -i item_code governance/retired-vocabulary.yaml` (one comment line, inside the entry that names `E-01 .. E-20 (entity codes)`, a deferred entry). The paragraph to amend is `CLAUDE.md` section 7's item-layer trap, and any `retired-vocabulary.yaml` entry that matches `[A-Z]-NN` when the scheme is built; none does today. The second entry's other content stands. The correction is the recorder's, not the owner's.
+CONDITION: any session building the item-code scheme.
+ACTION: (1) Amend `CLAUDE.md` section 7's item-layer trap; do not look for `item_code` entries in `governance/retired-vocabulary.yaml`. (2) Re-derive what the register holds about `[A-Z]-NN` codes at that time.
+DATE: 2026-12-07 — recorder's correction.
+
+
+## Owner statement 2026-12-09 — a provision's content is evidence; add a column if need be
+
+Given in session `session_2026-12-07-glossary-conflicting-terms-sweep`, in reply to the glossary's open item on where a provision's content lives ("An extraction needs a parameter, so a placement or installation statement has no home yet"), recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim: "...it's evidence? just add a column if need be?"
+
+Readings, each the recorder's and unratified:
+1. **What a source says about a provision** (how to place it, how to install it, that it be present) **is evidence**, and is kept as the same kind of row as any other statement a source makes: an extraction, with its locator, quotation, verification status and translation pairing. It is not held only as an observed phrase.
+2. **The home is `source_value_extractions`, and a column may be added.** [ASSUMPTION: the column points at the provision's term (`terms.term_id`), and `parameter_id` stops being required, so that a row names a parameter or a provision term and never both. The owner named neither the column nor the constraint.]
+3. **This closes the [OPEN] of the sixth entry of 2026-12-07 on where a provision's content lives.** The sixth entry's rule stands: a parameter is quantitative, a provision is qualitative or spatial, and a provision's statement is not filed under a parameter to fit the table.
+CONDITION: any session extracting a statement about a provision, or building the writer, the readers or the glossary entry for it.
+ACTION: (1) A statement about a provision is an extraction row that names the provision's term and no parameter. (2) The schema change is tooling, and ships without research rows (`CLAUDE.md` rule 10). (3) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-09 — owner statement, in session.
+
+
+## Recording 2026-12-09 — what the provision column supersedes
+
+Recorded in session `session_2026-12-07-glossary-conflicting-terms-sweep`, in the repair after the adversarial pass on migration 170, per `CLAUDE.md` rule 0. The recorder's reading, unratified; no owner words are added here.
+
+SUPERSESSION, in prose (no SUPERSEDES line: `supersession_backpointer_audit` counts the target quote in this file and would find it twice, as the fifth entry of 2026-12-07 records): the owner's statement of 2026-12-09 ("...it's evidence? just add a column if need be?") supersedes, **to the extent that a row about a provision names a term and no parameter, and no further**, (1) migration 073's `NOT NULL` on `source_value_extractions.parameter_id`, which migration 170 relaxed, and (2) the measured premise of the RULE of 2026-08-26 ("The judgment object is the **canonical parameter**"), that the extraction stage "already treats the parameter as mandatory identity". **The RULE itself stands for a figure:** the judgment object for a figure is the canonical parameter, a determination is keyed on it, and a provision row is never gathered into one (`scripts/assess/assess_cell.py` reads `x.parameter_id = ?`). [ASSUMPTION: the owner's statement is read as widening what an extraction may be about, not as changing what a determination is keyed on.]
+CONDITION: any session reading migration 073, the RULE of 2026-08-26, or a sentence that says every extraction names a parameter.
+ACTION: (1) Read "every extraction names a parameter" as "every figure names a parameter; a statement about a provision names the provision's term". (2) Key every determination on the canonical parameter, as the RULE of 2026-08-26 says. (3) Treat the [ASSUMPTION] above as unratified.
+DATE: 2026-12-09 — recorder's reading, in session.

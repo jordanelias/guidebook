@@ -89,6 +89,7 @@ exempt_paths:
   - "decisions/**"                 # DRs are the record OF a retirement
   - "attestations/**"              # append-only adherence log; reattestation[] is forward-only
   - "references/project-standards.md"         # THE append-only operative rule ledger (CLAUDE.md §5)
+  - "governance/glossary.md"       # names each retired sense so a reader can tell it from the live one (licensed mention A)
   - "audits/**"                    # dated reports, frozen at their date
   - "references/audits/**"         # ditto
   - "references/search-log/**"     # verbatim query logs; R8 forbids backfilling

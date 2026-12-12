@@ -4655,7 +4655,10 @@ try:
         in_trim = re.search(r"trim\(NEW\.retirement_reason, (.*?)\) = ''", trig).group(1)
         record("T078-40", "migration 160 spells dbcore.blank_chars() (less U+0000) in both its session and its reason test",
                spelled == set(dbcore.blank_chars()) - {"\x00"} and in_trim == in_glob, len(spelled))
-        frozen = re.search(r"trg_sve_retired_row_frozen\s+BEFORE UPDATE OF (.*?) ON source_value_extractions", mig160,
+        # read from the live schema, not migration 160's text: a later migration that adds a column re-creates the
+        # trigger with it (migration 170, provision_term_id)
+        frozen = re.search(r"trg_sve_retired_row_frozen\s+BEFORE UPDATE OF (.*?) ON source_value_extractions",
+                           q("SELECT sql FROM sqlite_master WHERE name = 'trg_sve_retired_row_frozen'")[0][0],
                            re.S).group(1)
         want = [r[1] for r in q("PRAGMA table_info(source_value_extractions)")
                 if r[1] not in ("retired_at", "retired_by_session", "retirement_reason", "updated_at", "updated_by_session")]

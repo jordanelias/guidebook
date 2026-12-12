@@ -414,9 +414,12 @@ def make_probes():
         a = bool(re.search(r"COALESCE\s*\(\s*identity_code", d, re.I)); b = T.notnull("specifications", "parameter_id")
         return ("PASS" if a and b else "FAIL"), {"coalesce_check": a, "parameter_id_not_null": b}
 
-    @probe("P-AB", "source_value_extractions.parameter_id is NOT NULL", ["LED-093"])
+    @probe("P-AB", "source_value_extractions names a subject: parameter_id NOT NULL, or (owner 2026-12-09, migration 170) "
+                   "exactly one of parameter_id and provision_term_id", ["LED-093"])
     def _(T):
-        return ("PASS" if T.notnull("source_value_extractions", "parameter_id") else "FAIL"), {}
+        one = bool(re.search(r"\(\s*parameter_id IS NULL\s*\)\s*<>\s*\(\s*provision_term_id IS NULL\s*\)",
+                             T.ddl.get("source_value_extractions", ""), re.I))
+        return ("PASS" if T.notnull("source_value_extractions", "parameter_id") or one else "FAIL"), {"exactly_one_check": one}
 
     @probe("P-GT", "determination_gates carries all four lens columns", ["LED-128"])
     def _(T):

@@ -22,6 +22,10 @@ never stated. Where it disagrees with `decisions/DR-2026-08-19-research-restart-
 instrument wins and this file is what to correct — **unless a live owner ruling has superseded the instrument itself,
 per rule 0, in which case the ruling wins over both.**
 
+**What a word means is fixed in `governance/glossary.md`** (owner, 2026-12-07: the worked example and the statements
+that follow it, `references/project-standards.md`). Read it before using or defining a term; where this file or
+any other uses a word differently, the owner's statements win and the glossary names the stale sense.
+
 **Correction histories do not live here.** When a sentence in this file is found wrong, fix the
 sentence and put the account of the error in the commit message; `git log -p CLAUDE.md` is the record.
 This file is loaded into every turn, so every line of narrative is paid for on every turn.
@@ -254,7 +258,7 @@ vocabulary layer the machine gates as a stage.
 | **base** | The vocabularies and registries every other stage points into |
 | **research** | What was searched, screened and mined, plus the clue store |
 | **evidence** | What was admitted, its identity and its verification |
-| **judgment** | What each source asserts for each parameter (the extraction), whether it is sound, and how it weighs |
+| **judgment** | What each source asserts for each parameter or provision (the extraction), whether it is sound, and how it weighs |
 | **synthesis** | What the judgments say together — weighing, convergence, cross-slug findings |
 | **specification** | The determination: *therefore 1200 mm, marked ●* |
 | **render** | Book surfaces, read from the database when rendered (owner, 2026-08-27); no committed file is one |
@@ -368,7 +372,7 @@ experience / participatory design, **co-primary with T1** under CRPD Art 4.3 · 
 off from full-strength anchoring.
 
 Markers (owner, 2026-11-14; `governance/tier-system.md` §5): **●** T1, T2, Co-1, Co-2 · **◐** T3, T4 · **○** T5, T6 · **⚠** (U+26A0, no U+FE0F) in place of the circle, never beside it, for a grey, unverified or thin basis. Unmarked is an error.
-Cell states: `stated` / `provisional` / `pending` / `not_applicable`.
+States of a parameter-by-disability-lens: `stated` / `provisional` / `pending` / `not_applicable`.
 
 **Co-1's warrant is co-production.** The disabled people who produced the work are part of the
 evidence, not metadata. Erasing them while claiming the tier is the worst failure available here.
@@ -538,6 +542,7 @@ is barely started.** Query the DB for the real state.
 |---|---|
 | What to do now | `decisions/DR-2026-08-19-research-restart-operative-instrument.md` |
 | Latest rulings | the tail of `references/project-standards.md` |
+| What a word means | `governance/glossary.md` |
 | Doctrine | `governance/mission-and-epistemics.md` |
 | Tiers, markers, weighting | `governance/tier-system.md`, `governance/evidence-architecture.md` |
 | Entity model, ICF frame | `governance/conceptual-model.md`, `governance/functional-taxonomy.md` |

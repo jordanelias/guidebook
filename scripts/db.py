@@ -2844,11 +2844,16 @@ def main():
     # ABSENT (uniqueness on (ref_id, parameter_id), a value-directness grade, and
     # --promoted-to-rdc-id).
     p_ax = sub.add_parser("add-extraction",
-                          help="Record what one source asserts for one parameter "
+                          help="Record what one source asserts for one parameter or one provision "
                                "(the JUDGMENT item, D-0168)")
     p_ax.add_argument("--ref-id", required=True, help="evidence_sources.ref_id — the source read")
-    p_ax.add_argument("--parameter-id", dest="parameter_id", type=int, required=True,
-                      help="base_parameters.parameter_id — THE SUBJECT (owner 2026-08-26)")
+    p_ax.add_argument("--parameter-id", dest="parameter_id", type=int,
+                      help="base_parameters.parameter_id — THE SUBJECT (owner 2026-08-26) of a figure; "
+                           "exactly one of this and --provision-term-id")
+    p_ax.add_argument("--provision-term-id", dest="provision_term_id",
+                      help="terms.term_id of the provision a qualitative, framework or absent statement is "
+                           "about (how to place or install it, that it be present; owner 2026-12-09, "
+                           "migration 170); exactly one of this and --parameter-id")
     # The three lenses. At least one is required (D-0182); the CLI names them by lens
     # rather than by column so the operator is choosing a LENS, not filling a field. Each flag
     # may be repeated (OR-1c): one link per code, all with the warrant of --lens-basis.
@@ -4227,7 +4232,7 @@ def main():
         # The lens flags are named for the LENS and stored in the COLUMN; the mapping
         # is stated once, here, and mirrors db._LENS_COLUMNS' key order.
         _ax = {"ref_id": args.ref_id,
-               "parameter_id": args.parameter_id,
+               "parameter_id": args.parameter_id, "provision_term_id": args.provision_term_id,
                "identity_code": args.identity, "icf_code": args.icf,
                "needs_code": args.needs,
                "lens_basis": args.lens_basis, "lens_basis_text": args.lens_basis_text,
@@ -10251,7 +10256,8 @@ def raise_follow_up(extraction_id: int, reason: str, warrant: str, session: str,
     required.
 
     REFUSES: a reason outside the column's CHECK; a blank warrant; an unknown extraction;
-    `absence-needs-tested-value` on an extraction whose claim_type is not 'absent'; a second
+    `absence-needs-tested-value` on an extraction whose claim_type is not 'absent', or on a provision row (no value
+    to test); a second
     OPEN follow-up for the same (extraction, reason), naming the open one.
     """
     warrant = (warrant or "").strip()
@@ -10261,12 +10267,16 @@ def raise_follow_up(extraction_id: int, reason: str, warrant: str, session: str,
     with connect(dry_run) as conn:
         dbcore.check_declared(conn, "extraction_follow_ups", "reason", reason,
                               "raise-follow-up --reason")
-        found = conn.execute("SELECT claim_type FROM source_value_extractions "
+        found = conn.execute("SELECT claim_type, provision_term_id FROM source_value_extractions "
                              "WHERE extraction_id = ?", (extraction_id,)).fetchone()
         if found is None:
             raise Refusal(f"raise-follow-up: extraction {extraction_id}: no such "
                           f"extraction.")
         _refuse_retired_figure(conn, extraction_id, "raise-follow-up")
+        if reason == dbcore.ABSENCE_FOLLOW_UP_REASON and found[1] is not None:
+            raise Refusal(f"raise-follow-up: --reason {reason} owes a tested value, and extraction {extraction_id} "
+                          f"is a statement about provision {found[1]}, which has no value to test (a figure is "
+                          f"filed under its parameter; owner 2026-12-07, sixth). Nothing was written.")
         if reason == dbcore.ABSENCE_FOLLOW_UP_REASON and found[0] != "absent":
             raise Refusal(f"raise-follow-up: --reason {reason} is for an absence finding "
                           f"(claim_type 'absent'); extraction {extraction_id} has claim_type "
@@ -11026,23 +11036,46 @@ def _row_only_relations(conn):
     return tuple(re.findall(r"'([^']+)'", m.group(1)))
 
 
-def _covering_scan(conn, ref_id: str, parameter_id: int):
+def _covering_scan(conn, ref_id: str, parameter_id):
     """The strongest source_scans row that COVERS (ref_id, parameter_id), or None.
 
     One rule, the one v_scan_ledger (migration 103) states: a catalogue reading covers every
     parameter up to its catalogue_version; a targeted reading covers its target. Read here
     so add-extraction and amend-extraction refuse what the ledger would show as unread.
+    A provision row (parameter_id None, migration 170) has no ledger pair, and `record-scan` has no
+    provision mode: until it has one, a provision row is covered by a catalogue reading of its source
+    (the whole source read, run-pipeline section 3), never by one targeted at a parameter.
     """
     return conn.execute(
         "SELECT scan_id, text_scope, method FROM source_scans WHERE ref_id=? AND "
-        "((mode='catalogue' AND catalogue_version>=?) OR (mode='targeted' AND "
+        "((mode='catalogue' AND (? IS NULL OR catalogue_version>=?)) OR (mode='targeted' AND "
         "target_parameter_id=?)) ORDER BY (text_scope='full') DESC, (method='full-read') "
-        "DESC, scan_id DESC LIMIT 1", (ref_id, parameter_id, parameter_id)).fetchone()
+        "DESC, scan_id DESC LIMIT 1", (ref_id, parameter_id, parameter_id, parameter_id)).fetchone()
 
 
-def _require_full_scan_for_verified(conn, ref_id: str, parameter_id: int, context: str):
+def _refuse_figure_on_provision(cells: dict, context: str):
+    """A provision row states no number (2026-12-07, sixth): a unit is a figure's scale and a comparator its direction,
+    so a provision row carrying either is a figure, and a figure is filed under its parameter. Read by add-extraction
+    and amend-extraction. The schema does not hold this: migration 170's CHECK reads claim_type only."""
+    given = [c for c in ("claimed_unit", "comparator") if cells.get(c) is not None]
+    if given:
+        raise Refusal(f"{context}: a statement about a provision carries no {' or '.join(given)}: a unit or a "
+                      f"comparator makes it a figure, and a figure is filed under its parameter (owner 2026-12-07, "
+                      f"sixth): write it with --parameter-id. Nothing was written.")
+
+
+def _require_full_scan_for_verified(conn, ref_id: str, parameter_id, context: str):
     """OR-11a (owner 2026-10-29): `verified` requires a recorded FULL-scope reading that covers
-    the row's parameter. Before this, `verified` was a self-declared word nothing read."""
+    the row's parameter. Before this, `verified` was a self-declared word nothing read.
+    A provision row (parameter_id None) is refused outright: no reading can yet be recorded as covering
+    a provision, so no reading can warrant `verified` for one."""
+    if parameter_id is None:
+        raise Refusal(
+            f"{context}: extraction_status='verified' requires a full-scope reading that covers the row's "
+            f"subject (OR-11a), and a provision row's subject is a provision: `record-scan` records a reading "
+            f"against parameters only, so no reading can yet be recorded as covering a provision. Leave the "
+            f"row preliminary or reviewed until a reading's coverage of a provision can be recorded. Nothing "
+            f"was written.")
     scan = _covering_scan(conn, ref_id, parameter_id)
     if scan is None or scan["text_scope"] != "full":
         have = "no reading covers it" if scan is None else (
@@ -11953,7 +11986,7 @@ def _warn_identity_omitted(conn, extraction_id, ref_id):
 
 def insert_extraction(data: dict, session: str, dry_run: bool = False,
                       relations: list = None, verbatim_exempt: str = None):
-    """Record ONE judgment item: what one source asserts for one parameter.
+    """Record ONE judgment item: what one source asserts for one parameter, or about one provision (migration 170).
 
     THE WRITER THIS TABLE SHIPPED WITHOUT. `source_value_extractions` has existed
     since migration 018 and `scripts/db.py` contained ZERO references to it —
@@ -11983,7 +12016,12 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
       a figure a source states in words is a claim row) and, with no locator of its own, is checked for one on each
       `derived_from` input instead of R3's two refusals. Its words and its place are its inputs'.
 
-    * A `parameter_id` that is absent, or whose row is not `status='active'`. A
+    * NEITHER OR BOTH of `parameter_id` and `provision_term_id` (migration 170). A provision row also refuses a
+      term `terms` lacks, no claim_type or a quantity claim_type, a unit or a comparator (a figure is filed under its
+      parameter), a source with no catalogue reading, and `verified` (`_covering_scan`,
+      `_require_full_scan_for_verified`).
+
+    * A `parameter_id` whose row is not `status='active'`. A
       determination keyed on a parameter folded into another is a determination about
       a subject that no longer stands on its own, and the FK cannot see the
       difference because the row is still there. `assess_cell.validate_parameter()`
@@ -12055,7 +12093,7 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
     `_build_relation_groups` for how the CLI's repeatable flags become this list.
     """
     _COLS = frozenset({
-        "ref_id", "parameter_id",
+        "ref_id", "parameter_id", "provision_term_id",
         "jurisdiction", "setting",
         "claim_type", "claimed_value", "claimed_unit", "claim_text", "source_section",
         "root_id", "root_type", "root_ref_id", "echo_of", "measurement_paradigm",
@@ -12130,14 +12168,29 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
                 f"first with `db.py register-root`, then give its id here.")
 
         # --- the subject -----------------------------------------------------
-        pid = row.get("parameter_id")
-        if pid is None:
+        # A figure names its parameter; a statement about a provision names the provision's term and no parameter
+        # (owner 2026-12-09; migration 170's CHECKs hold both rules, refused here in words first).
+        pid, tid = row.get("parameter_id"), row.get("provision_term_id")
+        if (pid is None) == (tid is None):
             raise Refusal(
-                "--parameter-id is required: an extraction whose subject is unknown "
-                "cannot reach the determination it exists to support (owner 2026-08-26, "
-                "'the judgment object is the canonical parameter').")
+                "add-extraction: give exactly one of --parameter-id (a figure: a parameter is quantitative) and "
+                "--provision-term-id (what a source says about a provision: how to place or install it, that it be "
+                "present; owner 2026-12-07 and 2026-12-09). An extraction whose subject is unknown reaches nothing; "
+                "one with both is filed twice. Nothing was written.")
+        if tid is not None:
+            if not dbcore.exists(conn, "terms", "term_id", tid):
+                raise Refusal(f"add-extraction: --provision-term-id {tid!r}: `terms` holds no such term. Mint it "
+                              f"from an observed phrase (db.py add-term) first. Nothing was written.")
+            if row.get("claim_type") is None:
+                raise Refusal("add-extraction: --claim-type is required: a provision's statement is qualitative, "
+                              "framework or absent. Nothing was written.")
+            if row.get("claim_type") in dbcore.QUANTITY_CLAIM_TYPES:
+                raise Refusal(f"add-extraction: claim_type {row['claim_type']!r} states a quantity, and a figure has a "
+                              f"parameter (owner 2026-12-07, sixth): write it with --parameter-id. A provision's "
+                              f"statement is qualitative, framework or absent. Nothing was written.")
+            _refuse_figure_on_provision(row, "add-extraction")
         n_params = conn.execute("SELECT COUNT(*) FROM base_parameters").fetchone()[0]
-        if n_params == 0:
+        if pid is not None and n_params == 0:
             raise Refusal(
                 "`base_parameters` holds no rows, so NO parameter_id can be valid and a "
                 "bare INSERT would fail with `FOREIGN KEY constraint failed` — a refusal "
@@ -12146,11 +12199,11 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
                 "  db.py add-parameter --term-id TERM-NNN --quantity-kind K --quantity-kind-quote Q --quantity-kind-source-url U --quantity-kind-source-page P --session ...")
         prow = conn.execute("SELECT status, merged_into FROM base_parameters "
                             "WHERE parameter_id=?", (pid,)).fetchone()
-        if prow is None:
+        if pid is not None and prow is None:
             raise Refusal(
                 f"parameter_id {pid}: no such parameter. Mint one from a term:\n"
                 f"  db.py add-parameter --term-id TERM-NNN --quantity-kind K --quantity-kind-quote Q --quantity-kind-source-url U --quantity-kind-source-page P --session ...")
-        if prow["status"] != "active":
+        if prow is not None and prow["status"] != "active":
             target = f" (merged into {prow['merged_into']})" if prow["merged_into"] else ""
             raise Refusal(
                 f"parameter_id {pid} is {prow['status']}{target}, not active. Key the "
@@ -12164,11 +12217,12 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
         # be full-scope (OR-11a, owner 2026-10-29). Both were stated by the skill and
         # held by nothing; the live rows that lack a covering reading are history (derive
         # the verified ones: python3 scripts/audit/verified_scan_integrity.py).
+        subject = f"parameter {pid}" if pid is not None else f"provision {tid}"
         if _covering_scan(conn, ref, pid) is None:
             raise Refusal(
-                f"add-extraction: no source_scans row covers {ref} for parameter {pid}. "
+                f"add-extraction: no source_scans row covers {ref} for {subject}. "
                 f"Record the reading first -- db.py record-scan --ref-id {ref} --mode "
-                f"catalogue (or --mode targeted --target-parameter-id {pid}) -- then "
+                f"catalogue{f' (or --mode targeted --target-parameter-id {pid})' if pid is not None else ' (a provision row needs a catalogue reading: a targeted one reads for a parameter)'} -- then "
                 f"write what it found. Nothing was written.")
         if row.get("extraction_status") == "verified":
             _require_full_scan_for_verified(conn, ref, pid, "add-extraction")
@@ -12318,13 +12372,13 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
 
         if claim_type == "absent" and value is not None:
             raise Refusal(
-                "claim_type='absent' records that the source asserts NO value for this "
-                "parameter, so --claimed-value must be omitted. If the source does state "
-                "a value, the claim_type is one of the others.")
+                f"claim_type='absent' records that the source asserts NO value for this "
+                f"{subject.split()[0]}, so --claimed-value must be omitted. If the source does state "
+                f"a value, the claim_type is one of the others.")
         if claim_type is not None and claim_type != "absent" and value is None:
             raise Refusal(
                 f"claim_type={claim_type!r} requires --claimed-value. If the source "
-                f"asserts nothing for this parameter, that is claim_type='absent' — a "
+                f"asserts nothing for this {subject.split()[0]}, that is claim_type='absent' — a "
                 f"recorded absence, which is evidence, not a missing field.")
 
         # --- figure_role (migration 075) -------------------------------------
@@ -12354,7 +12408,7 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
         if claim_type == "absent" and figure_role != "finding":
             raise Refusal(
                 f"claim_type='absent' with figure_role={figure_role!r} is refused: "
-                f"absence IS a finding -- the source was read for this parameter "
+                f"absence IS a finding -- the source was read for this {subject.split()[0]} "
                 f"and stated nothing, which is itself the result, not a claim, a "
                 f"condition or a derivation. Use --figure-role finding.")
 
@@ -12425,7 +12479,7 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
         if _dup:
             raise Refusal(
                 f"add-extraction: extraction {_dup[0]} already carries this exact row "
-                f"({ref}, parameter {pid}, claim, value, text and locator; the lens is not part of a "
+                f"({ref}, {subject}, claim, value, text and locator; the lens is not part of a "
                 f"figure's identity). A byte-identical copy is not a second reading; a divergent one is "
                 f"(D-0168). To state the same figure in another lens code use: db.py add-lens-link "
                 f"--extraction-id {_dup[0]} ... Nothing was written.")
@@ -12434,10 +12488,11 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
         # visible in the session log rather than silent.
         prior = conn.execute(
             "SELECT extraction_id, created_by_session FROM source_value_extractions "
-            "WHERE ref_id=? AND parameter_id=? AND retired_at IS NULL", (ref, pid)).fetchall()
+            "WHERE ref_id=? AND (parameter_id=? OR provision_term_id=?) AND retired_at IS NULL",
+            (ref, pid, tid)).fetchall()
         if prior:
-            print(f"NOTE: {ref} already carries {len(prior)} extraction(s) for parameter "
-                  f"{pid} ({[r[0] for r in prior]}). Writing another — evidence to "
+            print(f"NOTE: {ref} already carries {len(prior)} extraction(s) for "
+                  f"{subject} ({[r[0] for r in prior]}). Writing another — evidence to "
                   f"judgment is 1:N (D-0168), and a divergent reading is a contest "
                   f"(DR-2026-08-19 §7), not an error.", file=sys.stderr)
 
@@ -12475,13 +12530,13 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
         _warn_identity_omitted(conn, extraction_id, ref)
 
         return {"extraction_id": extraction_id, "ref_id": ref, "parameter_id": pid,
-                "lens": links,
+                "provision_term_id": tid, "lens": links,
                 "identities_proposed": proposed,
                 "identities_written": _live_lens_codes(conn, extraction_id)["identity_code"],
                 "claim_type": claim_type, "claimed_value": value,
                 "figure_role": figure_role, "comparator": row.get("comparator"),
                 "relation_ids": relation_ids,
-                "siblings_for_this_parameter": len(prior),
+                "siblings_for_this_subject": len(prior),
                 "dry_run": dry_run}
 
 
@@ -12854,8 +12909,8 @@ def register_root(root_id: str, description: str, root_type: str, provenance: st
 # dbcore.ENGINE_EXTRACTION_COLUMNS) and in --reason, all of which stay. This is source_value_extractions only:
 # evidence_sources' _AMENDABLE/_CORRECTABLE and one amend verb for every table are GAP-013's remainder.
 _NOT_AMENDABLE_SVE = {
-    **dict.fromkeys(("extraction_id", "ref_id", "slug", "parameter_id"),
-                    "the row's key: a figure about another source, slug or parameter is another row"),
+    **dict.fromkeys(("extraction_id", "ref_id", "slug", "parameter_id", "provision_term_id"),
+                    "the row's key: a figure about another source, slug, parameter or provision is another row"),
     **dict.fromkeys(("identity_code", "icf_code", "needs_code"),
                     "the lens is a set of links (migration 131): db.py add-lens-link / retire-lens-link"),
     **dict.fromkeys(("claim_type", "claim_text", "source_section"),
@@ -13034,6 +13089,8 @@ def amend_extraction(extraction_id: int, field: str, value: str, reason: str,
             raise Refusal(f"amend-extraction: extraction_id {extraction_id}: no "
                           f"such row.")
         _refuse_retired_figure(conn, extraction_id, "amend-extraction")
+        if row["provision_term_id"] is not None:
+            _refuse_figure_on_provision({field: value}, f"amend-extraction: extraction {extraction_id}")
         # BOTH GATES, DERIVED, ON EVERY AMENDABLE FIELD. The first version of this gated
         # one column by name -- `if field == "root_ref_id"` -- twenty lines below a
         # generic check_declared in amend_source, which is the field-by-field shape rule 8

@@ -97,24 +97,27 @@ glossary:
   weighting_profile: "How evidence tiers are weighted and presented for each audience and use."
 
 words:
+  # Definitions are not held here (CLAUDE.md rule 5: point, do not copy). CLAUDE.md is the one home each of these
+  # points into; it in turn points at the project glossary. The meanings this block carried before 2026-12-07
+  # (a parameter as "a design quantity", the marker ○ as "grey, thin, or unverified") disagreed with CLAUDE.md.
   - term: parameter
-    meaning: "A design quantity the project gives an answer for, such as the running slope of a ramp or the clear width of a corridor."
+    meaning: "See CLAUDE.md section 6 (Evidence model), the determination's key."
   - term: determination
-    meaning: "The project's answer for one parameter and one lens: a value or range, an evidence marker and a state. The engine computes it from the evidence; nobody types it."
+    meaning: "See CLAUDE.md section 3 (the specification stage) and section 6."
   - term: lens
-    meaning: "Who or what an answer is for: an identity group (for example wheelchair users), an ICF function code or an access need. A determination has at least one."
+    meaning: "See CLAUDE.md section 6 (the three lens columns)."
   - term: tiers
-    meaning: "T1 is primary controlled research. Co-1 is lived-experience and participatory work, co-primary with T1. T2 is syntheses. Co-2 is occupational-therapy body guidelines. T3 is grey primary work. T4 to T6 are the regulatory stratum: standards, national frameworks and codes."
+    meaning: "See CLAUDE.md section 6 (the evidence model) and governance/tier-system.md."
   - term: anchoring
-    meaning: "T1, Co-1, T2 and Co-2 sources can anchor a value. The regulatory stratum (T4 to T6) is walled off from full-strength anchoring."
+    meaning: "See CLAUDE.md section 6 (T4 to T6 are walled off from full-strength anchoring)."
   - term: marker
-    meaning: "● confirmed. ◐ policy or standards only. ○ grey, thin, or unverified because the source could not be retrieved."
+    meaning: "See CLAUDE.md section 6 (the markers and their tiers)."
   - term: ledger
-    meaning: "references/project-standards.md, the append-only record of your rulings. An answer you give is written there in your words before work that depends on it starts."
+    meaning: "See CLAUDE.md rule 0 and section 9: references/project-standards.md."
   - term: verb
-    meaning: "A db.py command, the only sanctioned way to change a row. Your decision on a row is carried out by a verb."
+    meaning: "See CLAUDE.md section 4 (the write path): a db.py command."
   - term: T-1 to T-8, D-1 to D-8
-    meaning: "Pieces of work in the 2026-10-23 resolution workplan. T-n changes tooling (the engine, the writers, the renderer). D-n writes research data. A prompt says which ones it holds up."
+    meaning: "Pieces of work in the 2026-10-23 resolution workplan (workplan/2026-10-23-pipeline-resolution-workplan.md): T-n changes tooling, D-n writes research data. A prompt says which ones it holds up."
 
 decisions:
   - id: OR-1
