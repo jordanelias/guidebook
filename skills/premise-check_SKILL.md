@@ -22,6 +22,12 @@ It works at two levels, highest first: the premise of the **pipeline** (what the
 of each **stage** (what that stage is for). A mechanism inside a stage is judged against the stage's premise, and a
 stage against the pipeline's.
 
+At PIPELINE scope it adds a **design layer** before anything else: a separate Opus-class agent, given the owner's
+premise and the stage order as a template and nothing of the existing machinery, designs the pipeline that premise
+calls for, the returns between stages in every direction, and the list of what must be built. That design is O at the
+scale of the whole pipeline. It ends with the behaviours each stage must show, which become the links the run tests.
+The agent writes its design to `workplan/`; a design is a plan, and nothing is built from it until the owner says so.
+
 It differs from its neighbours. `run_checks.py` tests the contract's criteria as written, and `/adversarial` attacks
 the fidelity of work just done. This skill asks whether the criteria and the machinery answer the owner's premise at
 all: a criterion can pass and still test the wrong thing.
@@ -52,7 +58,8 @@ latest owner statement wins (`CLAUDE.md` rule 0). Search for both halves of any 
 
 - **Pipeline.** The goal sentence (`grep -n -F "we research, we record, we verify" references/project-standards.md`),
   the spine sentence of 2026-08-27 (`grep -n -F "you research slugs" references/project-standards.md`), and the
-  simplicity statement (`grep -n -F "simple project where we build" references/project-standards.md`). The goal's
+  simplicity statement (`grep -n -F "simple project where we build" references/project-standards.md`), and the
+  statement of what the project is (`grep -n -F "Owner statement 2026-12-14 (second)" references/project-standards.md`). The goal's
   verbs do not map one to one onto the stages; where the mapping matters, it is a question for the owner, not an
   assumption.
 - **Each stage.** Its clause of the spine sentence, then the owner's later words on it: base

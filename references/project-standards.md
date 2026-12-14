@@ -9750,3 +9750,16 @@ Readings, each the recorder's and unratified:
 CONDITION: any session asked whether the pipeline, a stage, or a change to either does what the owner expects.
 ACTION: (1) Use the premise-check skill. (2) Treat every [ASSUMPTION] above as unratified.
 DATE: 2026-12-14 — owner instruction, in session.
+
+
+## Owner statement 2026-12-14 (second) — what the project is; a design layer by a separate Opus agent
+
+Given in the same session as the instruction above, as an addition to the premise-check skill. Quoted verbatim: "let's add another layer for a separate agent: this is a simple project insofar as we have a large list of concepts/terms to research across languages and jurisdictions, and our goal is to perform research and record evidence with academic rigour such that we have a large repository of knowledge from which to adjudicate, interrogate and synthesize such that we can compile a comprehensive set of design specifications with provenance. this work makes extensive use of LLM Claude agents with an SQLite database and Python machinery for each stage in pipeline. it bears similarity to the research function for Claude, but it ensures academic rigour and the recording of information in databases rather than the collation and synthesis of source material into a master document. based upon the above, have Opus extra carefully design an all-direction pipeline using our existing phases/stages as a template  for how best to build out and execute this project. what, exactly, would we need to build in order to execute the project as described?"
+
+Readings, each the recorder's and unratified:
+1. **A statement of the project's premise**, beside the goal sentence of 2026-11-20 and the spine sentence of 2026-08-27: a large list of concepts and terms, researched across languages and jurisdictions; evidence recorded with academic rigour in a database, not collated into a master document; adjudicated, interrogated and synthesized into design specifications with provenance.
+2. **The added layer** is a design step in the premise-check skill at pipeline scope: a separate Opus-class agent designs the pipeline the premise calls for, with the existing stages as its template, without reading the existing machinery. [ASSUMPTION: "all-direction" means every return between stages (forward, backward, lateral) is a recorded event, not only the forward hand-off.]
+3. **The design is a plan.** Nothing is built from it until the owner says so.
+CONDITION: any session designing, building or checking the pipeline as a whole.
+ACTION: (1) Read this statement as part of the pipeline's premise. (2) Build nothing from the design without the owner's word. (3) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-14 — owner statement, in session.
