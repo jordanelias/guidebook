@@ -1,0 +1,1656 @@
+=== 2026-11-06 harness_40ffa694 L5
+perform a pipeline batch
+
+=== 2026-11-06 harness_40ffa694 L623
+perform pipeline batch
+
+=== 2026-11-06 harness_40ffa694 L1079
+explicitly record all issues so that they can be resolved later.
+
+=== 2026-11-06 harness_40ffa694 L1130
+for these issues, hand off to Opus to carefully identify ways in which to address and resolve all issues
+
+=== 2026-11-06 harness_40ffa694 L1151
+net negative rule? that is supposed to be reserved for minimizing code infrastructure?
+
+=== 2026-11-06 harness_40ffa694 L1175
+we want to MINIMIZE code wherever possible. we don't require a net negative because the extreme of that means we end up with no code
+
+=== 2026-11-06 harness_40ffa694 L1286
+1 link table unless that is more prone to errors
+2 ALL is a generic? what do you even mean? ALL implies it is just good design, not that it is accessible design in particular as it doesn't map to a particular group. I guess we can see it as a universal?
+3 if government report is academically sound then it can be t3 I think
+
+=== 2026-11-06 harness_85c53b12 L4
+review base tables for accessible design categories, topics, slugs, parameters, concepts, etc. our goal is to as robustly populate our base with as many relevant/coherent items for use by our tools in other phases to help ensure we are not missing things
+
+=== 2026-11-06 harness_85c53b12 L241
+great work. yes, use the 93 items with stripped values as a basis. with your criticisms in mind, have Opus plan out a strategy with which to populate the base tables and address all listed issues such that we have a truly comprehensive international project without English bias
+
+=== 2026-11-06 harness_85c53b12 L320
+apply all recommendations, carefully infer and apply all solutions from my rulings and context required for pipeline to operate, etc
+
+=== 2026-11-06 harness_85c53b12 L611
+resolve conflcts
+
+=== 2026-11-06 harness_85c53b12 L668
+great. based upon this, please identify as many accessible design technique categories, specifications and parameters as possible that could be used to inform work going forward.
+
+please read https://www.rickhansen.com/sites/default/files/downloads/2024-10/rhfacratingsurveyv40sept20244r.pdf in full and catalogue it as a basis for going forward with this exercise alongside https://accessible.canada.ca/standards-and-technical-guides/standards-and-technical-guides-database/csa-asc-b651-accessible-design-built-environment
+
+ensure that you approach these in a manner whereby you understand they are not definitive and exacting but a guideline in approach and that you must treat everything in a multilingual multijurisdictional non-English bias approach
+
+=== 2026-11-06 harness_85c53b12 L896
+https://www.csagroup.org/wp-content/uploads/2430328-1.pdf?_gl=1*1ib40o4*_gcl_au*MTAxMzA1Nzg0Mi4xNzkzOTU2ODI1*_ga*NDQ3MTI4MTU5LjE3OTM5NTY4MjU.*_ga_L3VK2EB038*czE3OTM5NTY4MjUkbzEkZzAkdDE3OTM5NTY4MjkkajU2JGwwJGgw skin
+
+=== 2026-11-06 harness_85c53b12 L940
+https://drive.google.com/file/d/1_mvami5rXIBzyBNOZ7fR-blAp42GAUb8/view?usp=drivesdk
+
+=== 2026-11-06 harness_85c53b12 L981
+https://drive.google.com/file/d/1_mvami5rXIBzyBNOZ7fR-blAp42GAUb8/view?usp=drivesdk
+
+try again
+
+=== 2026-11-06 harness_85c53b12 L1100
+run the rest of the languages
+
+=== 2026-11-06 harness_85c53b12 L1197
+do we not already have loads of term aliases etc in our database
+
+=== 2026-11-06 harness_85c53b12 L1217
+please be skeptical of adding so many lines
+
+=== 2026-11-06 harness_85c53b12 L1555
+yes restart and yes read
+
+=== 2026-11-06 harness_85c53b12 L1610
+accessibility parking, disabled parking,
+
+this kind of equivalency finding is applicable for all terms researched
+
+=== 2026-11-06 harness_85c53b12 L1654
+an elevator is a lift
+
+=== 2026-11-06 harness_85c53b12 L1729
+resolve merge conflicts
+
+=== 2026-11-06 harness_85c53b12 L1869
+restructure the register and run equivalents
+
+=== 2026-11-06 harness_85c53b12 L2199
+have any tables in base phase been populated?
+
+=== 2026-11-06 harness_85c53b12 L2264
+so all of the work that we have done is inert at this point, then? we need it to be useful for our pipeline
+
+=== 2026-11-06 harness_85c53b12 L2285
+what? why would we need to admit sources when we are simply populating terms/aliases in different languages?
+
+=== 2026-11-06 harness_85c53b12 L2339
+so long as we can confirm that we have correct coverage, we are fine
+
+=== 2026-11-06 harness_85c53b12 L2353
+i would also ask that for the 560 concepts, you interrogate them for equivalencies/similarities and assign links accordingly
+
+=== 2026-11-06 harness_85c53b12 L2404
+[Request interrupted by user]
+
+=== 2026-11-06 harness_85c53b12 L2410
+we are trying to avoid english BIAS
+
+=== 2026-11-06 harness_908d973d L53
+...rerun it with different phrasing of instructions
+
+=== 2026-11-06 harness_908d973d L135
+right. please collate and organize all defects then hand over to fable for adjudicating of how to resolve all issues in code architecture compliant manner in a way where everything works together and handshake top-down and bottom-up with a patch stress test all directions patch method
+
+=== 2026-11-06 harness_908d973d L684
+why the fuck is this still running
+
+=== 2026-11-06 harness_908d973d L699
+what are you even doing
+
+=== 2026-11-06 harness_908d973d L711
+1
+
+=== 2026-11-06 harness_a45ca7d3 L4
+do we have a skill that manages the process of performing research then processing it throughout every stage of pipeline followed by doing an adversarial audit for accuracy, logic, sequence?
+
+=== 2026-11-06 harness_a45ca7d3 L55
+expand upon every stage of pipeline complete with all actions/tools per stage and all tables per stage
+
+=== 2026-11-06 harness_a45ca7d3 L156
+base > research > evidence > judgment > synthesis > specification > render
+
+please retire workplan orchestrator. please create a new skill in its place called /run-pipeline (which includes a variant for processing evidence and beyond without research)
+
+research: must be performed by topic across languages and jurisdictions while tracking its queries. must be able to perform citation mining. must be able to record evidence from a source that pertains to other categories/topics/parameters to maximize search efficiency, which means that every research row for a source must list all different categories/topics/parameters found within that source. this means that a research session may search by a given slug for sources, but the actual review of any source will concern every single thing relevant to accessible design as per the reference tables in base / at suggestion of Claude while ensuring that equivalencies are found to prevent duplication. all relevant bibliographic data must be recorded.
+
+evidence stage must carefully adjudicate sources to assignrelevant populations/access needs/ICF codes properly referenced, and the evidence needs to be stored in such a manner where it can be used to inform synthesis+specifications as well as be able to be used directly by rendering.
+
+synthesis will ensure the use of cross referential analysis for table rows to see if there are any relevant links within parameters/topics/categories (eg wheel chair swept path analyses for different wheel chairs would inform different space requirements)
+
+specifications: must be able to review all evidence and syntheses of evidence to determine what best practice is, which explicitly means the most accommodating/gentle/dignified set of values/rationales/solutions for a given specification item within a category. the most commonly seen value/etc is NOT evidence of best practice but most common practice. must be able to understand code is a floor unless backed up directly by high value evidence, and we are more likely to see best practices coming from academic research/professional clinical guidelines/advocacy groups.
+
+renders: must be able to process specifications to be readable for a webpage, must be able to compile all evidence in tables for comparison, must be radically transparent in approach, must ensure proper bibliographic citations, etc.
+
+=== 2026-11-06 harness_a45ca7d3 L290
+if code documents are the only things that inform a specification, then they can be best practice...it's just going to be a weaker evidence tier
+
+=== 2026-11-06 harness_a45ca7d3 L415
+"Not fixed, left for you or a tooling PR"
+
+pardon me? i want you to resolve everything based upon my rulings and what you can logically infer from their careful reading
+
+=== 2026-11-06 harness_a45ca7d3 L683
+you can add columns. another session has pointed out that there is an erroneous "net negative" rule which taken to extreme means we have no code. what I mean is for there to be the minimum code possible to perform the action correctly such that we are lean, agile and centralize data which in turn means we minimize errors and breaks and detritus
+
+=== 2026-11-06 harness_a45ca7d3 L1063
+resolve merge conflicte
+
+=== 2026-11-06 harness_a45ca7d3 L1196
+stress test the skill
+
+=== 2026-11-06 harness_a45ca7d3 L1301
+wtf? why would sonnet fail? try again
+
+=== 2026-11-12 harness_4a95df3b L4
+Collect all code and matters concerning each pipeline stage, pipeline itself, data tables and then all mission statements/doctrines/ethos/requirements set by me in prose. Organize accordingly then pass off to Fable 5.2 high to adversarial audit and identify all improvements using a top-down+ bottom-up handshake methodology with the aim to ensure that our pipeline can be run in all directions at any stage in such a manner where we can dynamically research, adjudicate, synthesize, specify and render across a multitude of languages and jurisdictions. Pass off detailed findings and specific instructions for Sonnet to write out in agonist-antagonist methodology to ensure accuracy for a master document and plan suite.
+
+=== 2026-11-12 harness_4a95df3b L176
+Assumption is correct
+
+=== 2026-11-12 harness_4a95df3b L191
+Run the handshake once both legs finish
+
+=== 2026-11-12 harness_4a95df3b L210
+Fable allowed to curiously stress test, patch and iterat
+
+=== 2026-11-12 harness_4a95df3b L284
+ensure that we have a robust base for languages/jurisdictions/terms/etc so that we can leverage all of them for comprehensive research, and ensure that we can dynamically derive/define new parameters as well as find linkages and equivalencies and clauses in order to group things as much as possible for clarity and robustness
+
+ensure that whenever we read a source we are able to derive all information relevant to all parameters we have defined in our base so that we don't have to repeatedly read a source to get values or worry about missing it
+
+=== 2026-11-12 harness_4a95df3b L436
+fable should have included an antagonist agent pass
+
+=== 2026-11-12 harness_4a95df3b L577
+stress test run pipeline all directions and log all behaviour/outputs
+
+=== 2026-11-12 harness_4a95df3b L781
+permission to retain information from the stress tests across topics if fable deems them worthwhile
+
+=== 2026-11-12 harness_4a95df3b L824
+confirm that you are also running things like citation mining and cross comparative analyses and cross references and everything else complete with traced behaviour and input output
+
+=== 2026-11-12 harness_4a95df3b L959
+after fable audits everything and provides all corrections and recommendations etc, we will stop looping and then just create a very detailed remediation workplan for Sonnet to execute
+
+=== 2026-11-12 harness_4a95df3b L992
+ensure the overall code is efficient and centralized and clean
+
+=== 2026-11-12 harness_4a95df3b L1121
+if the pilots report errors/nulls/failures etc, should they be passed back to opus for problem-solving judgment and then folded into remediation plan with fix?
+
+=== 2026-11-12 harness_4a95df3b L1188
+"vijf" or "viisi prosenttia"
+
+lol just translate these into numbers/units as applicable. you can have an untranslated column for provenance if you want
+
+=== 2026-11-12 harness_4a95df3b L1209
+probably at synthesis or whatever we need to actually translate everything
+
+=== 2026-11-12 harness_4a95df3b L1228
+we can set a rule for synthesis to translate, which isn't hardcoding necessarily
+
+=== 2026-11-12 harness_4a95df3b L1248
+this fable pass MUST be the last one and then I want us to get our remediation plan done
+
+=== 2026-11-12 harness_4a95df3b L1262
+remember: after this fable pass, you are to immediately write the remediation plan. you will not do any other work.
+
+=== 2026-11-12 harness_4a95df3b L1273
+so after fable, carefully write the remediation plan in batches based upon dependencies, then create PR commit push merge
+
+=== 2026-11-12 harness_4a95df3b L1414
+tell me what this plan should accomplish
+
+=== 2026-11-12 harness_4a95df3b L1458
+how many owner decisions can fable resolve if granted permission with the criteria being whatever is best for (1) long-term integrity of project in terms of accuracy, academic rigour and provenance, (2) making information legible for different user types, and (3) ensuring comprehensive coverage across all disability lenses, ethical approaches and universal/population/individual design modes
+
+=== 2026-11-12 harness_4a95df3b L1475
+I guess opus can do it
+
+=== 2026-11-12 harness_4a95df3b L1505
+after doing so, Opus to plan how to build then carefully fold all into remediation plan accordingly
+
+=== 2026-11-12 harness_4a95df3b L1622
+Address issues within remediation plan. Confirm that owner decisions located within batches are still actively required rather than having been answered in the most recent passes. I think it would be best to get the decisions resolved before saying the plan is complete. You have permission to use Opus for judgment if appropriate here.
+
+=== 2026-11-12 harness_4a95df3b L1665
+Present owner decisions required with context in a prompt
+
+=== 2026-11-12 harness_4a95df3b L1686
+[Request interrupted by user]
+
+=== 2026-11-12 harness_4a95df3b L1688
+Wait for Opus then
+
+=== 2026-11-12 harness_4a95df3b L1702
+MOB is more difficult than other categories in that it decomposes into more specific identity populations (e.g. prosthetics vs wheelchairs vs other mobility aids, power wheelchair vs manual wheelchair, paraplegia vs quadraplegia)
+
+=== 2026-11-12 harness_4a95df3b L1724
+on that lens, fable to consider whether "MOBILITY" even makes sense as an identity population. do contemporary disability advocates even think like this? what would modern ethical approaches propose?
+
+=== 2026-11-12 harness_4a95df3b L1728
+[Request interrupted by user]
+
+=== 2026-11-12 harness_4a95df3b L1730
+fable to extend query to interrogate population umbrellas
+
+=== 2026-11-12 harness_4a95df3b L1954
+Opus to write design files that must be written first.
+
+=== 2026-11-12 harness_4a95df3b L2015
+resolve all open items
+
+=== 2026-11-12 harness_4a95df3b L2028
+plan how to resolve all open items first
+
+=== 2026-11-12 harness_4a95df3b L2091
+SCI and LMB go under MOB
+
+=== 2026-11-12 harness_4a95df3b L2117
+except SCI is the same as WHEELCHAIR basically and LMB is the same as PROSTHETIC
+
+=== 2026-11-12 harness_4a95df3b L2136
+[Request interrupted by user]
+
+=== 2026-11-12 harness_4a95df3b L2138
+and that doesnt concern mobility
+
+=== 2026-11-12 harness_4a95df3b L2160
+PROSTH is misleading now.
+
+=== 2026-11-12 harness_4a95df3b L2217
+merge.
+
+=== 2026-11-12 harness_5dbc61f3 L5
+orient on most PR.
+
+"Next steps, each needing your yes first:
+
+1. Pilots. Run the staged pilots of the unpiloted tasks, starting with the Wave 0 chain and the three designs. This spends sessions.
+2. Your four prompts. Answer these four, none of which blocks a task:
+   * SCI under WHEEL for people with an incomplete injury who walk (OI-48)
+   * the wording of UPL and LLD (OI-49)
+   * the edge cases (OI-50)
+   * the ICF links of the three mobility children (OI-03)
+3. Owner-queue prompts. Five remain: OR-5b/6c, OR-22b/23b, OR-14b, OR-25 and OT-2.
+4. T-4 and T-57. Map the prior workplan’s T-4, which has no task and writes nothing yet but sits behind the first live determination, and write T-057 for the base coverage view.
+5. OD-17. I ask after T-022 merges."
+
+=== 2026-11-12 harness_5dbc61f3 L100
+go
+
+=== 2026-11-13 harness_5dbc61f3 L187
+prompt me with context for each
+
+=== 2026-11-13 harness_5dbc61f3 L445
+Please have Opus logically resolve the three edges
+
+=== 2026-11-13 harness_5dbc61f3 L1552
+Execute the tooling tasks in that order
+
+=== 2026-11-13 harness_5dbc61f3 L2285
+This session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation.
+
+
+Summary:
+1. Primary Request and Intent:
+   The user (the owner) asked, in sequence: (a) "orient on most PR." with a pasted five-item next-steps list (pilots; four owner prompts OI-48/49/50/03; owner-queue prompts OR-5b/6c, OR-22b/23b, OR-14b, OR-25, OT-2; map the prior workplan's T-4 and write T-057; OD-17 after T-022 merges); (b) "plan out how to do each step"; (c) "go" (execute step 0, the R0 finish); (d) "prompt me with context for each" (the owner prompts); (e) "Please have Opus logically resolve the three edges" (OR-5b's open edges); (f) "Run the pilots"; (g) "Execute the tooling tasks in that order" (T-014, T-008, T-013, T-012, T-024, T-026, then T-016, T-017, T-018, T-019). When asked how to push, the user chose "Task branches, stacked PRs (Recommended)": push `task/t-nnn-<slug>` branches, each PR based on the previous task's branch, user merges in order. Everything through the pilots is done; the real executions are in progress.
+
+2. Key Technical Concepts:
+   - Accessible Built Environments Guidebook repo (/home/user/guidebook); CLAUDE.md governs. Pipeline stages: base → research → evidence → judgment → synthesis → specification → render. SQLite `data/guidebook.db` changed only via `scripts/migrate_db.py` migrations (schema version now 130 in the stack; canonical working-repo DB sha256 starts `c9ecb846…`, unchanged throughout).
+   - Workplan under `workplan/2026-11-12-bidirectional-pipeline/` (REMEDIATION-WORKPLAN.md, OPEN-ITEMS-PLAN.md, FOLD-LOG.md, tasks/T-*.md; generator `scratchpad/session_2026-11-12-pipeline-bidirectional-audit/build_batches.py` writes REMEDIATION-PLAN.md and must print `missing deps []`).
+   - Process per task: executor (Sonnet) in clone → gate once (`scripts/preflight.sh --base "$BASE" --explain`) → push task branch → read-only `antagonist` critic → resumed executor repairs → merge upstream tips forward with `git merge` (never rebase) → coordinator opens PR on previous branch, then unsubscribes.
+   - Binary DB conflict resolution for schema tasks: take theirs (`git checkout --theirs data/guidebook.db`), re-run `python3 scripts/migrate_db.py` to apply the branch's own migration, regenerate `governance/context-map.yaml` via `python3 scripts/generate/context_map.py`, confirm `migrate_db.py --rebuild` and `migration_reproducibility --deep`.
+   - Rules in play: rule 5 (one home per fact), 7a (commands not typed counts), 8 (derive, don't curate lists), 9 (don't watch PRs), 10 (tooling/research separate), 3 (migrations only), 6 (commit logs/transcripts at breaks).
+   - Owner rulings recorded in the ledger tenth set (2026-11-13) including OR-5/OR-6c/OR-22b/OR-23b/OR-14b/OR-25/OT-2/OI-14/OI-03/OI-48–50.
+   - Environment hazards: stale local `main` (use stack branch as BASE); disk filling (clones ≈1.5 GB; avoid `git worktree add`; use `git archive`); `research_tooling_separation` reads origin/main (run by hand with `--base`); `search_log_completeness` fails in gate because committed `scratchpad/CURRENT` is stale; stray 0-byte `/t.db` at filesystem root left by a critic (needs a person to delete).
+
+3. Files and Code Sections:
+   - `references/project-standards.md` — append-only ledger; tenth-set entry "Owner answers 2026-11-13 (tenth set) …" appended (owner's quoted words, [ASSUMPTION] marks for "PRISM"=PRISMA and "ISO for T4-6"; OR-5b open edges; ACTION lines).
+   - `workplan/2026-11-12-bidirectional-pipeline/OPEN-ITEMS-PLAN.md` — inventory; rows updated (OI-01/02/36/03/08/10/11/14/48/49/50/23/24/20 resolved or reclassified); added OI-51 (OR-5b edges), OI-52 (prior-workplan items with a ruling and no task), OI-53 (T-060 design), OI-54 (five unlisted owner-queue prompts), OI-55 (pilot/fold owner questions), OI-56 (defects belonging to no task).
+   - `REMEDIATION-WORKPLAN.md` — added rows/waves/dependency lines for T-057, T-059, T-060; "The prior workplan mapped" table; "Pilot results, second round" section; step 0 text updated to the derived BASE line.
+   - New task files authored by cloning T-017's template via `scratchpad/.../author/make.py` (in /tmp scratchpad): `tasks/T-057-base-coverage-view.md`, `tasks/T-059-wp-t4-agreement.md` (Opus-class; Co-1 step held on OR-5b edges), `tasks/T-060-element-determination.md` (needs `T-060-design.md`, not written).
+   - `tasks/T-013-typed-gaps.md` — section 4 item 2 changed on plan branch: `assess_cell.py` NOT changed; engine gaps reached via `specifications.gap_register_id`; section 6 probe asserts the pointer.
+   - `tasks/T-054…`, `T-008…` — notes added (T-054 uses inline `dbcore.ledger_heading_count`; T-008 item 6 note after T-016).
+   - Pilot artefacts in `scratchpad/session_2026-11-12-pipeline-bidirectional-audit/pilot/` (PILOT-BRIEF.md, baseline-red-on-main.txt, R2-probes.md, per-task reports/patches, OR5B-RESOLUTION-DELEGATED.md); execution brief `scratchpad/.../exec/EXEC-BRIEF.md`.
+   - Task branches pushed (each a stack on the previous): task/t-014-stress-harness-and-probes (add1dd5; `migrate_db.py` `sorted(new, key=repr)[:5]`, `stress_diff.py`, stress script repairs), task/t-008-claimed-number-check (96a499d; migration 126 `value_as_written`, `retrieval_log.number_tokens`, `db._require_stated_numbers`), task/t-013-typed-gaps (fe7b3f2; migration 127 gaps subject columns + `search_executions.gap_id` + view `v_gap_subject`), task/t-012-follow-up-reasons (0f9a756; migration 128 adds `absence-needs-tested-value`), task/t-024-jurisdiction-registry (7098151; migration 129 `base_jurisdictions`, `add-jurisdiction --approval-ref`), task/t-026-alias-attestation (d4ee809; migration 130 `attestation`, locator columns, `search_execution_forms` junction), task/t-016-wp-t1a-reading (cfae56f, repair pending; moves notation arithmetic to `dbcore`, adds `VALUE_BEARING`, `unit_refusal`, `figure_refusal`, `db._refuse_derived_mismatch`), task/t-017-wp-t2-conditions (8206db8; `compose_value` partitions governing links into branches, `RULE_VERSION` → `pilot-5`, `relate-extraction` refusal).
+   - Coordinator working branch: `claude/peaceful-noether-kvf3sf` (PR #220); logs/transcripts committed with `[skip ci]` at breaks (latest known commit 3be001d).
+
+4. Errors and fixes:
+   - Disk full several times: deleted finished clones and scratch (`rm -rf …/scratchpad/exec/t-nnn`), instructed agents to avoid `git worktree add` and to delete only their own `/tmp` scratch; a critic's glob `rm -rf /tmp/run-pipeline-refusals-*` could have hit others' scratch (noted).
+   - Hand-typed counts I introduced ("109 failures", "737 paths against 6") replaced with count-free wording across task files (rule 7a).
+   - Phantom dependency ids in generated task files (e.g., "T-23" from "AT-23", "T-1/T-3/T-4") fixed by rewording.
+   - Initial `$BASE` hardening line failed when the plan branch ref was absent; replaced by a derived, branch-free line.
+   - Local `main` ref stale → pilots/executions use the stack branch.
+   - Design concern in T-013 (engine would store parameter/lenses twice) caught at first execution; resolved by the rule-5 alternative; critic then showed `v_pending` returns no row for retired cells → added `v_gap_subject`.
+   - T-024 critic: seed test depended on git history (skipped in depth-1 CI) → removed, one-time assertion instead.
+   - T-026 critic: refusal narrowing in `_near_terms` removed a live refusal on an open owner question → restored; OR-17 conflict → `--seed model_seed` refused as interim.
+   - Duplicate subagent report deliveries (T-016) ignored; PR auto-subscription events handled by unsubscribing again each time.
+   - Stray `/t.db` created by a critic: left in place, to be reported to the user.
+
+5. Problem Solving:
+   Solved: R0 finish; owner prompts folded; T-057/T-059/T-060 authored; staged pilots run and all findings folded; real executions of T-014, T-008, T-013, T-012, T-024, T-026 completed with critic + repair rounds and PRs #221–#226 opened. Ongoing: T-016 repair (16 findings from critic: bare number under rise:run ratio read as percent; amend paths bypass derived/comparator checks; `_refuse_derived_mismatch` reads one view row; unit screen too strict and relies on a typed word list; a:b outside gradient family unwritable; derive-extraction blockers under-recorded; 48 live rows would be refused with no repair verb → OR-3 item); T-017 critic running. Cascade cost of deep stacks is managed by waiting for schema-task bases to settle.
+
+6. All user messages:
+   - "orient on most PR." followed by the pasted "Next steps, each needing your yes first: 1. Pilots. Run the staged pilots of the unpiloted tasks, starting with the Wave 0 chain and the three designs. This spends sessions. 2. Your four prompts. Answer these four, none of which blocks a task: SCI under WHEEL for people with an incomplete injury who walk (OI-48); the wording of UPL and LLD (OI-49); the edge cases (OI-50); the ICF links of the three mobility children (OI-03). 3. Owner-queue prompts. Five remain: OR-5b/6c, OR-22b/23b, OR-14b, OR-25 and OT-2. 4. T-4 and T-57. Map the prior workplan's T-4, which has no task and writes nothing yet but sits behind the first live determination, and write T-057 for the base coverage view. 5. OD-17. I ask after T-022 merges."
+   - "plan out how to do each step" (mid-turn, during orientation)
+   - "go"
+   - "prompt me with context for each"
+   - (AskUserQuestion answers: the tenth-set answers listed in the analysis, including the OR-5b typed reply "Yes, PRISM for systematic reviews/meta-analyses, academic rigour re PubMed for any other study outside those bounds, and then ISO for T4-6 as relevant", the OR-5b first reply "https://equator-network.org/", and the OR-6c note "Any different tiers, Co-1 and T1 are same value")
+   - "continue executing next steps carefully then" (mid-turn)
+   - "Please have Opus logically resolve the three edges"
+   - "Run the pilots" (mid-turn)
+   - "Execute the tooling tasks in that order"
+   - (AskUserQuestion answer: "Task branches, stacked PRs (Recommended)")
+
+7. Pending Tasks:
+   - Finish T-016: wait for resumed executor's repair (merge of origin/task/t-026-alias-attestation first; 16 findings), then open its PR with base `task/t-026-alias-attestation`, unsubscribe.
+   - T-017: await critic (agent a145369ed7b4202d0), merge T-016's repaired tip into task/t-017-wp-t2-conditions (code-only), repair per findings, open PR on `task/t-016-wp-t1a-reading`, unsubscribe.
+   - T-018 (link table, migration, replay-order fix to `emit_batch_sql`, uses `--basis/--basis-text`) and T-019 (lens gather, K01 edit, RULE_VERSION via derivation command): execute in order after bases settle; each with critic/repair and PR.
+   - Still open from earlier lists: OD-17 to be asked after T-002 and T-022 merge; owner questions in OI-55; ledger append of the Opus OR-5b delegated resolution (user did not answer whether to append; Q1 open); tasks for OI-52/OI-56 items (T-1b steps 8–10 incl. OR-3 amend widening, T-4 step 3, T-6b, T-8 distinct roots, D-4/D-5/D-7/D-8, derive-extraction repair, `set-parameter-kind` verb, FK on `lang_jur_map.jurisdiction`, etc.); T-060 design file; T-003 answered marks; delete stray `/t.db`; commit logs at next break.
+
+8. Current Work:
+   Immediately before the summary request I had just resumed the T-016 executor (agent a30111faf05336afa) with the critic's 16 findings and the instruction to merge T-026's repaired tip first, then repair, run the gate once, push `task/t-016-wp-t1a-reading`, and report with corrected PR paragraph. The T-017 critic (a145369ed7b4202d0) was running concurrently. My last message to the user: "The T-016 executor is resumed to merge T-026's repaired tip and make the repairs. The T-017 critic is still running. Once the T-016 repair is pushed, I'll open its PR on T-026's branch. T-017 then gets T-016's repaired tip merged in, and T-018 and T-019 follow on a settled base."
+
+9. Optional Next Step:
+   Wait for the T-016 executor's repair report; then open the T-016 PR on base `task/t-026-alias-attestation` (body from the executor's corrected paragraph: derive-extraction blockers listed, unit-screen residual, 48-row follow-up by command, OR-3 owed), call `unsubscribe_pr_activity` immediately, and merge T-016's repaired tip into the T-017 branch. Direct quote of where I left off: "Once the T-016 repair is pushed, I'll open its PR on T-026's branch. T-017 then gets T-016's repaired tip merged in, and T-018 and T-019 follow on a settled base." Also commit logs with `python3 scripts/preserve_transcripts.py` and a `[skip ci]` commit at the next break, and tell the user about the stray `/t.db`.
+
+If you need specific details from before compaction (like exact code snippets, error messages, or content you generated), read the full transcript at: /root/.claude/projects/-home-user-guidebook/5dbc61f3-e21d-5874-a6a8-3a991f0f402c.jsonl
+Continue the conversation from where it left off without asking the user any further questions. Resume directly — do not acknowledge the summary, do not recap what was happening, do not preface with "I'll continue" or similar. Pick up the last task as if the break never happened.
+
+The messages after this summary are the most recent messages from before compaction, kept verbatim. The summary was written without seeing them, so something it says has not happened yet may already have happened in them.
+
+=== 2026-11-13 harness_5dbc61f3 L2679
+All merged. Please continue working carefully.
+
+=== 2026-11-13 harness_5dbc61f3 L2758
+order confirmed.
+
+=== 2026-11-13 harness_5dbc61f3 L2810
+tell me current state of pipeline walkability all directions.
+
+=== 2026-11-13 harness_5dbc61f3 L2851
+how well does machinery operate within each phase of pipeline?
+
+=== 2026-11-13 harness_5dbc61f3 L2896
+https://www.edmonton.ca/sites/default/files/public-files/assets/PDF/ChecklistAccessibilityUniversalDesign.pdf
+
+perform a research pass on this PDF. what do you extract? give me a document with everything you did
+
+=== 2026-11-13 harness_5dbc61f3 L3336
+show me a report of what you did for the digest including results
+
+=== 2026-11-13 harness_5dbc61f3 L3426
+best practice is the best/most forgiving/etc of all values/approaches for a given term. isn't it presumptuous to have a best practice column at this stage? differentiate as code floor vs above code floor
+
+=== 2026-11-13 harness_5dbc61f3 L3481
+how do we dynamically improve our base for terminology/parameters/concepts?
+
+=== 2026-11-13 harness_5dbc61f3 L3493
+how do we ensure that we aren't duplicating if we add dynamically, ie find equivalencies and synonyms?
+
+=== 2026-11-13 harness_5dbc61f3 L3605
+pass off all of my questions and your answers about Edmonton PDT to Fable for adjudication and reconciliation with aim to incorporate into pipeline with view of ensuring best long-term integrity of project, legibility and logical coherence, and disability coverage
+
+=== 2026-11-13 harness_5dbc61f3 L3642
+remember that this fable agent is specific to the Edmonton PDF digest questions I raised
+
+=== 2026-11-13 harness_5dbc61f3 L3659
+remember the fable is treating the Edmonton PDF and related questions/concerns I raised alongside your responses subsequently as a case study to be used to improve entire pipeline
+
+=== 2026-11-13 harness_5dbc61f3 L3673
+it may be worthwhile to have a mechanism whereby when our scripting/pipeline cannot execute something, we explicitly flag it as a gap/issue for future resolution in a register alongside having an agent fix it by hand with correct context so we aren't losing content alongside filling in its resolution and proposed amendments for that gap/issue in register
+
+=== 2026-11-13 harness_5dbc61f3 L3932
+merge 231 into main.
+
+are you sure you can't resolve these owner decisions using Opus based upon prior rulings, mission/doctrine and project goal?
+
+=== 2026-11-14 harness_5dbc61f3 L4147
+1 yes convergence is possible too, and it helps define most common practice (which isn't same as best practice)
+2 apply recommendations
+3 noted. apply recommendations. do not worry about existing/renovating and code as we are only concerned about design itself
+4 hearing loops and other similar provisions should be included
+
+=== 2026-11-14 harness_5dbc61f3 L4169
+b
+
+=== 2026-11-14 harness_5dbc61f3 L4226
+convergence just means values coming together. why wouldn't that make sense for evidence methodology intuitively
+
+=== 2026-11-14 harness_5dbc61f3 L4247
+it's just that different tiers of evidence have different importance, so tier 1 item convergence is more significant than tier 4 item convergence
+
+but you can still converge across tiers like a tier 1 and a tier 6 proposing same value
+
+=== 2026-11-14 harness_5dbc61f3 L4263
+this is why we differentiate most common practice versus best practice. convergence is not evidence of best practice but most common practice
+
+=== 2026-11-14 harness_5dbc61f3 L4280
+and if a different set of evidence for a parameter converge together on the same value but there are other sets of evidence for a parameter  converge together on a different value, then we have divergence between two sets of converged values
+
+and that itself should cue further investigation/analysis to see what is happening for that parameter
+
+=== 2026-11-14 harness_5dbc61f3 L4296
+different values because different ICF/access need/identity targeted?
+
+or is there a clause somewhere that hasn't been picked up that modifies the parameter? are there conditions? is it step-based? triggered?
+
+=== 2026-11-14 harness_5dbc61f3 L4312
+tolerance should be within 5%, I think, but given the strictness of application it's often the same values
+
+=== 2026-11-14 harness_5dbc61f3 L4325
+This session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation.
+
+
+Summary:
+1. Primary Request and Intent:
+
+**Earlier, before the previous compaction (all complete):** "orient on most PR"; plan the steps; run the R0 finish; owner prompts folded into the ledger; Opus resolved OR-5b's three edges; staged pilots run; "Execute the tooling tasks in that order" (T-014, T-008, T-013, T-012, T-024, T-026, then T-016, T-017, T-018, T-019) as stacked PRs on task branches `task/t-nnn-<slug>`.
+
+**This segment's requests, in order:**
+- Continue the T-016, T-017, T-018 and T-019 executions. Each ran with an executor, an antagonist critic, a repair round, a PR on the previous task's branch, and an immediate unsubscribe.
+- A series of questions to me, each answered and several recorded: PR merge mechanics, walkability, machinery quality by phase, building type, granularity and so on.
+- "perform a research pass on this PDF. what do you extract? give me a document with everything you did" — the Edmonton checklist PDF, `https://www.edmonton.ca/sites/default/files/public-files/assets/PDF/ChecklistAccessibilityUniversalDesign.pdf`.
+- "use the research approach from pipeline." / "ie how would you digest this PDF in pipeline" / "again, you are treating this PDF as if it came up in a research sweep" / "you must digest it following the pipeline rules" / "show me a report of what you did for the digest including results".
+- Design questions:
+  - Q1: best practice is not a column; use "code floor vs above code floor".
+  - Q2: what does the workplan do about PDF parameters with no term in base.
+  - Q3: how do we dynamically improve the base.
+  - Q4: how do we avoid duplicating or missing synonyms.
+  - Q5: how do we tell a clause or branch from its own parameter.
+  - Q6: values per ICF, need, identity, and universal/population/person design modes.
+  - Q7: commercial vs residential vs public.
+  - Q8: too granular vs too encompassing.
+  - Q9: how to combine stair widths and handrails.
+- "pass off all of my questions and your answers about Edmonton PDT to Fable for adjudication and reconciliation with aim to incorporate into pipeline..."
+- "you need to consider how to resolve all issues identified" and "then fold into remediation plan".
+- Clarifications: the Fable agent is specific to the Edmonton questions, and it "is treating the Edmonton PDF and related questions/concerns I raised alongside your responses subsequently as a case study to be used to improve entire pipeline".
+- Refusal register ideas:
+  - A mechanism to flag what scripting/pipeline cannot execute in a register, with an agent resolving by hand with context, "so we aren't held up".
+  - "it could be like a layer 2 protocol or something".
+  - "refusals will need to be dynamically typed/categorized and read by something ... a proper register of specific instances of refusals as well as a way to understand them as a class".
+  - "it could also then be a cue to run a script/double check a protocol or skill/etc to ensure that the digest was actually performed correctly".
+- "merge 231 into main." and "are you sure you can't resolve these owner decisions using Opus based upon prior rulings, mission/doctrine and project goal?" and "I don't know the machinery or code".
+- Answers to the "Four things to see" (2026-11-14):
+  - 1: "yes convergence is possible too, and it helps define most common practice (which isn't same as best practice)"
+  - 2: "apply recommendations"
+  - 3: "noted. apply recommendations. do not worry about existing/renovating and code as we are only concerned about design itself"
+  - 4: "hearing loops and other similar provisions should be included"
+- "b" (read as option (b) for OD-56, element-level determination).
+- Convergence statements (these are the current thread):
+  - "convergence just means values coming together. why wouldn't that make sense for evidence methodology intuitively"
+  - "it's just that different tiers of evidence have different importance, so tier 1 item convergence is more significant than tier 4 item convergence / but you can still converge across tiers like a tier 1 and a tier 6 proposing same value"
+  - "this is why we differentiate most common practice versus best practice. convergence is not evidence of best practice but most common practice"
+  - "and if a different set of evidence for a parameter converge together on the same value but there are other sets of evidence for a parameter converge together on a different value, then we have divergence between two sets of converged values / and that itself should cue further investigation/analysis to see what is happening for that parameter"
+  - "different values because different ICF/access need/identity targeted? / or is there a clause somewhere that hasn't been picked up that modifies the parameter? are there conditions? is it step-based? triggered?"
+  - "tolerance should be within 5%, I think, but given the strictness of application it's often the same values"
+
+2. Key Technical Concepts:
+- **Pipeline spine:** base → research → evidence → judgment → synthesis → specification → render.
+  - The write path is always: scratch DB copy → `scripts/db.py` verbs → `emit_batch_sql.py` → `emit_data_migration.py` → `migrate_db.py`.
+  - CLAUDE.md rules: 3 (never write the DB directly), 5 (one home per fact), 7a (commands not typed counts), 8 (derive, don't curate), 9 (don't watch PRs; open the PR last), 10 (research and tooling ship apart).
+  - Rule 0: a live owner statement supersedes prior ratified records.
+- **Delegation machinery:**
+  - The ledger is `references/project-standards.md`, append-only.
+  - Each decision carries `OD-NN STATUS:` and `OD-NN CHECK:` lines.
+  - The gate opens only on ANSWERED BY THE OWNER, or on RESOLVED UNDER DELEGATION with a check of `confirmed` or `confirmed with corrections applied` (the last line of each kind wins).
+  - The generator treats any OD number left in a task's "Owner decisions" bullet as needing the owner's own words. A decision resolved under delegation goes in the "Delegated resolutions" bullet and its `for n in ...; do gate $n; done` loop.
+  - `decision-protocol.md` always-DG-NON list: mission/CRPD, population taxonomy, evidence-tier definitions, jurisdiction inclusion, Co-1 corpus, major work-products, licensing, trajectory, misuse-vector retirement, counsel-queue.
+- **Lens and design:**
+  - OD-31 says the identity `ALL` is not an identity; a provision naming no one carries its heading's group or ICF/access-need links only.
+  - OD-24: parameters are flat and coarse, one measured quantity; the split test (two parameters only when they cannot be placed on one scale or their accessibility directions differ); elements reach parameters by term pointers.
+  - OR-14b: the specifications pass writes an element-level determination (T-060).
+  - `specifications.design_scale` takes `universal`, `population` or `person`; the engine writes `universal` for a code-only basis (AQ-2/OD-48 open).
+- **Engine details:**
+  - `assess_cell.py` gathers evidence only through `v_live_lens_links` (T-019).
+  - A figure reaches a cell only through live lens links; a lens no figure carries gives no cell (OD-08).
+  - T-017: `condition_on` partitions governing claims into branches.
+  - `v_value_independence` counts roots.
+  - Convergence statuses: `convergent`, `divergent`, `single_axis`, `pending_assessment`.
+- **Research contract R-rules:** R1 (Co-1 pass or reasoned waiver), R16 (every term named by an adjudication is a parameter or declined), R17, R7 (harm evidence).
+  - The R16 and R1 predicates are weak: R16 reads only adjudications that name a term; R1 matches the substring `CO1-NOT-APPLICABLE`.
+  - `DEFERRED` has no reader in code.
+- **Refusal register design:** a Layer 1 capture point at both `Refusal` catch points (`db.py`'s `except Refusal as exc` and the engine's own class), a Layer 2 per-stage acknowledge/refuse-and-park/replay protocol, and a Layer 0 batch-done disposition rule. `gaps` is the register.
+- **Convergence doctrine as now recorded (owner statements):**
+  - Convergence is descriptive: values coming together.
+  - Significance is weighted by tier.
+  - Cross-tier convergence is allowed.
+  - It is not evidence of best practice, only of most common practice.
+  - Clusters that sit on different values give divergence between sets of converged values and cue investigation.
+  - Tolerance is within 5% (the owner's working view, "I think"), on a relative scale.
+  - Roots still count ("precedent counts documents; evidence counts roots").
+- **Environment constraints:**
+  - The Bash tool blocks foreground `sleep` beyond short loops.
+  - Local `main` ref staleness and disk limits matter.
+  - Never use `git worktree add`.
+  - Never rebase; use `git merge`.
+  - The Grep tool does not see parts of the repo (use `git grep`).
+  - Running `build_batches.py` in place rewrites a tracked file.
+
+3. Files and Code Sections (this segment):
+
+Task branches, pushed and merged:
+- `task/t-016-wp-t1a-reading` (a902516)
+- `task/t-017-wp-t2-conditions` (ef548d7)
+- `task/t-018-link-table` (eca8a73; migration 131 `extraction_lens_links`, `v_live_lens_links`)
+- `task/t-019-lens-gather` (5090738; RULE_VERSION pilot-6)
+
+PRs: #227 (T-016), #228 (T-017), #229 (T-018), #230 (T-019). #231 was the combined PR, merged into `main` as `0c24d61e`. #232 is the delegated-resolutions PR, open.
+
+Plan files in `/home/user/guidebook/workplan/2026-11-12-bidirectional-pipeline/`:
+- `REMEDIATION-WORKPLAN.md` (task table, §5 dependency lines, §6 stop points, §8 OD register, §13 mapping, §10 D-lines)
+- `OPEN-ITEMS-PLAN.md` (OI-55 to OI-60; OI-57 is the defect list)
+- `DECISION-CLOSURE.md` (phone-ready prompts)
+- `REMEDIATION-PLAN.md` (generated)
+- `OWNER-SHEET-PLAIN.md` (plain-language sheet for referred decisions)
+- `DELEGATED-RESOLUTIONS-2.md` and `DELEGATED-RESOLUTIONS-2-REVIEW.md`
+- `tasks/`:
+  - 20 authored task files: T-061 to T-063, T-067 to T-072, T-075 to T-085.
+  - Plan-stream tasks: T-073 (fixture ids free of the retrieval log), T-074 (latest adjudication names the term), T-086 (bare-ratio rows).
+  - Fold tasks: T-087 (Edmonton batch), T-088 (refusal capture and disposition), T-089 (refusal register reader with a cue), T-090 (coverage reads at batch-done), T-091 (typed circumstance carrier), T-092 (retag circumstances), T-093 (ratio unit reformat branch).
+  - Edited tasks: T-030, T-035, T-029, T-048, T-056, T-060, T-061, T-063, T-068, T-070, T-071, T-072, T-079, T-080, T-081, T-086, T-087, T-091, T-092, T-093, T-108, T-106, T-115, T-032, T-037.
+  - Edit rules: branch names equal the file stem lower-cased; confirmed delegated ODs are removed entirely from "Owner decisions" and added to the delegated bullet and its gate loop.
+
+Generator: `/home/user/guidebook/scratchpad/session_2026-11-12-pipeline-bidirectional-audit/build_batches.py`.
+- It now reads merged and squash-merged tasks from git history.
+- It must print `missing deps []`. Latest: `tasks 93 batches 6 missing deps [] ... decisions 55 blocking ['OD-46', 'OD-48'] standing ['OD-17','OD-47','OD-51','OD-52','OD-54'] open 48`.
+- Run a copy outside the repository tree, then copy `REMEDIATION-PLAN.md` in once.
+
+Ledger `references/project-standards.md` (append-only), entries added:
+- "Owner statements 2026-11-13 (eleventh set) — the Edmonton checklist digest: questions and the refusal register".
+- "Owner question 2026-11-13 — may the open decisions OD-40 to OD-55 be resolved by an Opus-class model...".
+- Nine "Delegated resolution 2026-11-13" entries, each with `OD-NN STATUS: RESOLVED UNDER DELEGATION` and `OD-NN CHECK: confirmed with corrections applied`: OD-40, 41, 42, 43, 45, 49, 50, 53, 55.
+- Seven referral entries with `STATUS: REFERRED BACK TO THE OWNER`: OD-44, 46, 47, 48, 51, 52, 54.
+- "Owner answers 2026-11-14 (thirteenth set)": answer lines `OD-43: agreement between any two kinds of evidence counts as convergence; convergence defines most common practice, which is not best practice` and `OD-44: A`, both ANSWERED BY THE OWNER.
+- "Owner answer 2026-11-14 — OD-56: how a provision whose question is whether it is present is included": `OD-56: (b) an element-level determination lists the provisions an element should carry; a provision is not a parameter`, ANSWERED BY THE OWNER.
+
+Edmonton digest folder `scratchpad/session_2026-11-13-edmonton-checklist-pass/`:
+- Reports and checks: `DIGEST-REPORT.md` (third run), `HANDOFF-TO-FABLE.md`, `ADJUDICATION.md` (Fable's), `REPLAY-BRIEF.md`, `REPLAY-V3-BRIEF.md`, `FOLD-BRIEF.md`, `checks-after-engine-v3.txt`.
+- Data: `batch.sql` (emitted, not applied), `parked-writes.jsonl`, `digest-log-v3.jsonl`, `items.json`, `cell-*.json`, `gap-ids-v3.json`.
+- Subfolders: `helpers/`, `v1/`, `v2/` (earlier runs).
+- Untracked, deliberately NOT committed: `retrieval-log/session_2026-11-13-edmonton-checklist-pass/` (PDF `1a117aff4c5947a8.pdf`, nine renders p0000–p0008, derived full text, manifest). It makes `test_run_pipeline_refusals` X02/X03 fail until T-073 merges; T-087 ships it.
+- `scratchpad/CURRENT` names `session_2026-11-13-edmonton-checklist-pass`.
+
+Third-run digest results:
+- Scratch DB `.../scratchpad/replay3/guidebook.db`; canonical sha256 unchanged `3c575c89c1a6af4b9d2192e9eb43ed78bfeb366d7b31fe5fe41715c731634cdb`.
+- 132 observations: DEFERRED 106, NAMES-EXISTING 25, NOT-OURS 1.
+- 8 extractions, with `MOB`, `A-REACH` and `d465` links on the door-width and turning figures; `A-EFFORT` for the 9 m interval; `d440` and `d445` for the operating-force absent finding; 2 harm findings with `insufficient` edges.
+- No `exceeds` edge, no `ALL`, nothing minted, promoted or declined; 8 extractions and 3 pairings parked on OD-47.
+- R16 red for 10 held terms pending OD-53 (deliberate, with a PR waiver); R1's substring and the engine's gap text are reported as defects; 9 cells pending.
+- The third run has NOT been independently attacked; T-087 requires `/adversarial` first.
+
+4. Errors and fixes:
+- Disk full earlier: deleted finished clones.
+- Fetched the PDF from `scripts/research/`, so the artefact landed in the wrong `retrieval-log/`: moved it to the repo-root `retrieval-log/`.
+- Treated the owner-supplied PDF as a research sweep (ran a Crossref query, logged a search against parameter 3): corrected to an owner-supplied admission; the writer demands a subject, so the third run used the slug.
+- Proposed a typed "Best Practice" column: the owner pointed out best practice is the most accommodating value across all values, not an input label; GAP-103 was corrected and the question became code floor vs above floor (derived against the code stratum; the source's marking is root attribution and edges).
+- Promoted TERM-092 and TERM-022 to parameters in run 1: wrong (elements, not quantities); fixed by replaying without promotions.
+- Run 2 wrote an inverted `exceeds` edge and passed R16 by routing to DEFERRED; fixed in run 3: no `exceeds` edge, honest NAMES-EXISTING, R16 left red pending OD-53.
+- The OD-53 entry and T-087 had the wrong (DEFERRED) behaviour; reconciled to the honest route with a PR waiver.
+- Container restarts twice: the first stopped the first critic of T-018 (re-run); the second stopped an integrator (resumed after verifying the ledger append and 13 task edits had landed).
+- The PR creation auto-subscribes the session each time; I called `unsubscribe_pr_activity` immediately each time (rule 9).
+- #231 merged into the plan branch, not `main`: explained to the owner, then opened the combined PR.
+- Running the generator in place rewrote a tracked file: copies are run outside the tree.
+- Bash foreground `sleep 280` was blocked: used loops or checked CI between other work.
+- Stop-hook demands to commit were declined repeatedly (integrators mid-edit; rule 9; `retrieval-log` test failure).
+
+5. Problem Solving:
+- Solved: stack executed and merged; Edmonton digest done three times with two critics; Fable adjudication folded into the plan; 16 decisions resolved or referred, independently checked, ledger-applied, and PR #232 opened; owner answers recorded (OD-43, OD-44, OD-56, OD-49 narrowing).
+- Ongoing: applying the convergence doctrine to T-068 via the integrator `a3f8d6b061ab5a5b0` (six statements queued: tier-weighted significance and cross-tier convergence; not evidence of best practice; cluster divergence cues investigation; the investigation checklist of causes; a 5% tolerance).
+- Open design points in that work:
+  - A 5% tolerance applied relative to what (larger or smaller value), and one tolerance across quantity kinds.
+  - Where the engine keeps its other comparison tolerances.
+  - The modifier-word screen list: who maintains it.
+  - A divergence-diagnostics reader task is owed (OI-57 item; not written).
+  - `governance/evidence-methodology.md` (lines near 245 and 284) still limits convergent to clinical+Co-1 and `single_axis` to exclude tier 4–6; T-068's caller sweep corrects it.
+
+6. All user messages: (verbatim, in order for this segment; pre-summary earlier messages summarised in section 1)
+- "tell me current state of pipeline walkability all directions."
+- "how well does machinery operate within each phase of pipeline?"
+- "https://www.edmonton.ca/.../ChecklistAccessibilityUniversalDesign.pdf perform a research pass on this PDF. what do you extract? give me a document with everything you did"
+- "use the research approach from pipeline."
+- "ie how would you digest this PDF in pipeline"
+- "again, you are treating this PDF as if it came up in a research sweep"
+- "you must digest it following the pipeline rules"
+- "show me a report of what you did for the digest including results"
+- "best practice is the best/most forgiving/etc of all values/approaches for a given term. isn't it presumptuous to have a best practice column at this stage? differentiate as code floor vs above code floor"
+- "what does the workplan plan to do to address all the parameters/subjects within this PDF that are not currently defined as a term in base?"
+- "how do we dynamically improve our base for terminology/parameters/concepts?"
+- "how do we ensure that we aren't duplicating if we add dynamically, ie find equivalencies and synonyms?"
+- "how do we differentiate between something as a clause/branch/subitem for a term/parameter versus its own?"
+- "how do you handle different values for a parameter based upon different access needs/ICF codes/identities? or different design modes of universal vs population vs person specific?"
+- "how do you handle a commercial versus residential versus public?"
+- "and how do you handle whether something is too granular to be valuable versus too encompassing to be useful?"
+- "how do you combine things like stair widths and handrails? different parameters, but belonging together in specification?"
+- "pass off all of my questions and your answers about Edmonton PDT to Fable for adjudication and reconciliation with aim to incorporate into pipeline with view of ensuring best long-term integrity of project, legibility and logical coherence, and disability coverage"
+- "you need to consider how to resolve all issues identified"
+- "then fold into remediation plan"
+- "remember that this fable agent is specific to the Edmonton PDF digest questions I raised"
+- "remember the fable is treating the Edmonton PDF and related questions/concerns I raised alongside your responses subsequently as a case study to be used to improve entire pipeline"
+- "it may be worthwhile to have a mechanism whereby when our scripting/pipeline cannot execute something, we explicitly flag it as a gap/issue for future resolution in a register alongside having an agent fix it by hand with correct context so we aren't losing content alongside filling in its resolution and proposed amendments for that gap/issue in register"
+- "that way we aren't held up"
+- "it could be like a layer 2 protocol or something"
+- "refusals will need to be dynamically typed/categorized and read by something so that we can have a proper register of specific instances of refusals as well as a way to understand them as a class so that we are able to point towards area for resolution"
+- "it could also then be a cue to run a script/double check a protocol or skill/etc to ensure that the digest was actually performed correctly"
+- "merge 231 into main." / "are you sure you can't resolve these owner decisions using Opus based upon prior rulings, mission/doctrine and project goal?"
+- "I don't know the machinery or code"
+- "1 yes convergence is possible too, and it helps define most common practice (which isn't same as best practice) / 2 apply recommendations / 3 noted. apply recommendations. do not worry about existing/renovating and code as we are only concerned about design itself / 4 hearing loops and other similar provisions should be included"
+- "b"
+- "convergence just means values coming together. why wouldn't that make sense for evidence methodology intuitively"
+- "it's just that different tiers of evidence have different importance, so tier 1 item convergence is more significant than tier 4 item convergence / but you can still converge across tiers like a tier 1 and a tier 6 proposing same value"
+- "this is why we differentiate most common practice versus best practice. convergence is not evidence of best practice but most common practice"
+- "and if a different set of evidence for a parameter converge together on the same value but there are other sets of evidence for a parameter converge together on a different value, then we have divergence between two sets of converged values / and that itself should cue further investigation/analysis to see what is happening for that parameter"
+- "different values because different ICF/access need/identity targeted? / or is there a clause somewhere that hasn't been picked up that modifies the parameter? are there conditions? is it step-based? triggered?"
+- "tolerance should be within 5%, I think, but given the strictness of application it's often the same values"
+(Stop-hook messages demanding commits are system feedback, not user requests.)
+
+7. Pending Tasks:
+- Wait for integrator `a3f8d6b061ab5a5b0` to finish recording all six convergence statements in one ledger entry ("Owner statement 2026-11-14 — convergence means values coming together") and updating T-068. The work covers:
+  - the withdrawn code-only carve-out;
+  - cross-tier convergence;
+  - not evidence of best practice;
+  - cluster divergence writing a typed gap and feeding the `v_divergence` investigation queue;
+  - "What the investigation looks at";
+  - the 5% relative tolerance in one home;
+  - the new tests;
+  - the OI-57 divergence-diagnostics reader item.
+  Check its report and generator output.
+- Then commit once, run `scripts/preflight.sh --base origin/main --explain` once (previous runs: PASS, 24 green, the same two advisory failures), push to `claude/peaceful-noether-kvf3sf` (updates PR #232), update PR #232's body to mention the thirteenth set, OD-56 and the convergence statements, and call `unsubscribe_pr_activity` for #232. Exclude `retrieval-log/session_2026-11-13-edmonton-checklist-pass/` from the commit.
+- Owner still holds six referred decisions (OD-46, 47, 48, 51, 52, 54) in `OWNER-SHEET-PLAIN.md`. The "b" for OD-56 is recorded as an assumption; ask if the owner indicates otherwise.
+- OD-49 headline measurement must be shown to the owner before any re-tag (T-091). T-087 must run `/adversarial` on the final batch before its PR. T-073 must merge before the digest folder ships.
+- Owed (not written): divergence diagnostics reader task; the T-048/T-061-type tasks and others listed in OI-57.
+
+8. Current Work:
+The last substantive step was sending the sixth queued owner statement to integrator `a3f8d6b061ab5a5b0`, via SendMessage: "tolerance should be within 5%, I think, but given the strictness of application it's often the same values". The message told it to:
+- record the statement verbatim in the same ledger entry;
+- read the tolerance as relative on a common scale, |a − b| / max ≤ 0.05, applied to point values and to each range bound;
+- state the alternative reading (relative to the smaller value) and leave it open;
+- treat "I think" as a working, reversible view;
+- apply the tolerance to cluster membership only (stored and displayed values stay exact), in one home (reuse the engine's existing tolerance home if it fits: rule 5);
+- reduce the owner question to two open points: relative to what, and whether one tolerance serves every quantity kind;
+- add edge tests: values 4.9% apart cluster; 5.1% apart do not; an exact match clusters; the stepped series 1:20, 1:16, 1:12 stays three clusters.
+My public reply to the owner explained the earlier five statements. The integrator has not yet reported. The working tree holds its partial edits plus logs and the untracked `retrieval-log/` folder.
+
+9. Optional Next Step:
+Wait for integrator `a3f8d6b061ab5a5b0`'s report. The directly related next steps are then: verify that its report mentions all six statements, check the generator's first two lines (`missing deps []`) and the `OD-43 STATUS:` gate line, commit with `git add -A -- . ':!retrieval-log/session_2026-11-13-edmonton-checklist-pass'`, run the gate once, push, and update PR #232 and unsubscribe. This follows directly from my last statement to the owner: "I'll commit and push to #232 when the integrator reports", and the stop-hook reply "The integrator is still working through the five convergence statements ... I'm waiting for its report. Then I'll check it, commit once, and push to #232."
+
+If you need specific details from before compaction (like exact code snippets, error messages, or content you generated), read the full transcript at: /root/.claude/projects/-home-user-guidebook/5dbc61f3-e21d-5874-a6a8-3a991f0f402c.jsonl
+Continue the conversation from where it left off without asking the user any further questions. Resume directly — do not acknowledge the summary, do not recap what was happening, do not preface with "I'll continue" or similar. Pick up the last task as if the break never happened.
+
+The messages after this summary are the most recent messages from before compaction, kept verbatim. The summary was written without seeing them, so something it says has not happened yet may already have happened in them.
+
+=== 2026-11-14 harness_5dbc61f3 L4373
+it may also speak towards RANGES of values
+
+eg a mirror mounted between 1000mm aff to 1200mm
+
+=== 2026-11-14 harness_5dbc61f3 L4387
+oh God we need to include ranges
+
+=== 2026-11-14 harness_5dbc61f3 L4417
+"at most"
+"minimum"
+"maximum"
+"within"
+
+=== 2026-11-14 harness_5dbc61f3 L4504
+but how many errors and issues are occurring because your understanding of best practice, which can be found all across our tools and doctrines etc, keeps understanding it as the most common figure
+
+=== 2026-11-14 harness_5dbc61f3 L4532
+I think we need to run this sweep carefully and comprehensively, which means we ensure that our grep etc is paired with a contextual reading of the term.
+
+The most accommodating value is one that has been identified in our research, which in turn means that it is based in the evidence that we have collected enough if the research source itself simply asserts the value
+
+=== 2026-11-14 harness_5dbc61f3 L4631
+we have best, most common, and floor
+
+=== 2026-11-14 harness_5dbc61f3 L4695
+remember that we are showing data, not determining. the minimum is a factual data point. acceptable isn't relevant as that's a value judgment. our ideals are simply data points
+
+=== 2026-11-14 harness_5dbc61f3 L4747
+we just have minimum, mode, median, maximum
+
+=== 2026-11-14 harness_5dbc61f3 L4830
+minimum is code stratum unless there is no code data
+
+=== 2026-11-14 harness_5dbc61f3 L4879
+show me the conflicts when the check finishes
+
+=== 2026-11-14 harness_5dbc61f3 L4965
+remember our project is radically transparent, presents all values/approaches/data for comparative purposes, provides citations for values/approaches/data, does not claim with own authority that something is the correct way to design but instead simply showcases the best/ideal value/approach/datum for the parameter in whatever context it's in
+
+=== 2026-11-14 harness_5dbc61f3 L4996
+if the only values are from code then code determines the ideal/best
+
+=== 2026-11-14 harness_5dbc61f3 L5009
+remember that value direction of parameter matters. the minimum in some contexts may be the highest allowable number in absolute terms
+
+=== 2026-11-14 harness_5dbc61f3 L5032
+that's why we have the circles: we can say something is best practice but the empty circle makes it clear that it's not academically or clinically derived
+
+=== 2026-11-14 harness_5dbc61f3 L5050
+grey thin or unverified maybe shouldn't be included
+
+=== 2026-11-14 harness_5dbc61f3 L5071
+i think empty for code, half for tier 3/4 as 4 is above jurisdiction code, full for tier 1/2?
+
+=== 2026-11-14 harness_5dbc61f3 L5103
+Co-1 stays full, Co-2 full too
+
+=== 2026-11-14 harness_5dbc61f3 L5119
+what are grey or thin or unverified sources? let's return to keeping them but they get a triangle warning
+
+=== 2026-11-14 harness_5dbc61f3 L5150
+except use the Unicode one
+
+=== 2026-11-14 harness_5dbc61f3 L5210
+What I recorded. I read the ⚠️ as a warning shown beside the circle, not instead of it.
+
+
+
+no, triangle instead if the value is coming from grey or unverified
+
+=== 2026-11-14 harness_5dbc61f3 L5227
+thin too
+
+=== 2026-11-14 harness_5dbc61f3 L5290
+what do you think thin means within the context of a project that aims for academic rigour and evidence-based data?
+
+=== 2026-11-14 harness_5dbc61f3 L5401
+It is unclear whether an inference with a stated rationale, such as a clinician's argument or a derivation, also counts.
+
+
+
+this is not thin. a clinician has rendered a professional judgment that has been vetted by colleagues based upon available information
+
+=== 2026-11-14 harness_5dbc61f3 L5416
+when we do cross referential analyses in synthesis and pair testing etc, we can make conjectures based on evidence about what makes sense but we aren't clinicians so it is flagged as thin
+
+=== 2026-11-14 harness_5dbc61f3 L5433
+derivation by a clinician or academic counts
+
+=== 2026-11-14 harness_5dbc61f3 L5479
+Open question: how is a cell marked when it mixes a source's finding with a project inference? The finding could carry its circle while the inference carries ⚠, or the whole cell could take ⚠. I left it open.
+
+
+
+
+because if it mixes then it's a new value proposed for something so it's conjecture because we don't have authority
+
+=== 2026-11-14 harness_5dbc61f3 L5532
+opus to carefully and comprehensively adjudicate all findings from sweeps then identify resolutions and unification as informed by my rulings
+
+=== 2026-11-14 harness_5dbc61f3 L5667
+does the research prove that the more accommodating value leads to worse results? if so, research wins. if no, code wins
+
+=== 2026-11-14 harness_5dbc61f3 L5741
+we may benefit from renaming determine to specify?
+
+=== 2026-11-14 harness_5dbc61f3 L5759
+the pipeline stage tools should match the actual name of the stage
+
+=== 2026-11-14 harness_5dbc61f3 L5785
+ahv whatever doesn't matter
+
+=== 2026-11-14 harness_5dbc61f3 L5798
+unless we should call our specifications determinations or something else
+
+=== 2026-11-14 harness_5dbc61f3 L5812
+whatever doesn't matter
+
+=== 2026-11-14 harness_5dbc61f3 L5828
+and then we need to fold plan into remediation plan and ensure they are commensurate with this newest plan having priority in conflicts
+
+=== 2026-11-14 harness_5dbc61f3 L5918
+od57 yes
+od58 research publication or clinical guidelines state that a person with disability struggles more or has more difficulties or some kind of negative statement with a parameter being at a certain value compared to the one it proposes
+od59 yes
+od60 prose register needs to be rewritten according to doctrine mission etc it is stale
+od60 yes
+od61 ignore. we just needed to clean up all definitions
+
+=== 2026-11-14 harness_5dbc61f3 L5958
+od61 incorrect. ignore the references/bpc folder as suggested
+
+=== 2026-11-14 harness_5dbc61f3 L5978
+opus to double check remediation plan so that it has everything folded in correctly in proper interdependent sequence of batches with correct application of code architecture and logical handshake from top-down and bottom-up
+
+=== 2026-11-14 harness_5dbc61f3 L6104
+1. good point. all values when synthesizing and making determinations, but on the render page itself, we just have the minimum, mode, median and maximum colour coding the jurisdiction code bodies that we surveyed for comparison purposes
+
+=== 2026-11-14 harness_5dbc61f3 L6118
+2 triangle for all
+
+=== 2026-11-14 harness_5dbc61f3 L6129
+3 all code values will have a lens even if it's not explicitly stated. use contextual judgment
+4 okay. well, let's drop it down to 2% and apply everywhere
+
+=== 2026-11-14 harness_5dbc61f3 L6143
+2% is a tolerance. it applies to whatever is converging. I don't have to specify a minimum or maximum
+
+=== 2026-11-14 harness_5dbc61f3 L6157
+if values are drifting apart, then they aren't converging, and therefore they aren't being used to determine a commonality? what do you think the point of collecting data is?
+
+=== 2026-11-14 harness_5dbc61f3 L6169
+commit and push when the writer finishes
+
+=== 2026-11-14 harness_5dbc61f3 L6253
+just ignore the 2% and convergence because it doesn't matter enough. you can just choose colour placeholders. these aren't real decisions that you're asking of me aside from task assigning lenses to code values by context
+
+that should be done in evidence stage
+
+=== 2026-11-14 harness_5dbc61f3 L6286
+typically anything to do concerning mounting height will concern wheelchair users
+
+=== 2026-11-14 harness_5dbc61f3 L6319
+or clearance
+
+=== 2026-11-14 harness_5dbc61f3 L6363
+yes lens in judgment
+
+=== 2026-11-15 harness_5dbc61f3 L6441
+have Opus design mapping for codes and identities etc then fold into remediation plan and finalize it
+
+=== 2026-11-15 harness_a9452ae4 L5
+Orient on remediation plan. Load and read all required files in full, and ensure that you have read all required steps to prepare for executing a batch. Be thorough.
+
+=== 2026-11-15 harness_a9452ae4 L174
+Proceed carefully in order. Ensure that you read a batch scope and rules surrounding it in full before working.
+
+=== 2026-11-15 harness_a9452ae4 L465
+Proceed working carefully in order.
+
+=== 2026-11-15 harness_a9452ae4 L760
+Continue working carefully.
+
+=== 2026-11-15 harness_a9452ae4 L1016
+Continue working carefully.
+
+=== 2026-11-15 harness_a9452ae4 L1237
+going forward, we will stack branches into single PR instead of one item per PR
+
+=== 2026-11-15 harness_a9452ae4 L1382
+work entire batch carefully
+
+=== 2026-11-15 harness_a9452ae4 L2068
+This session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation.
+
+
+Summary:
+1. Primary Request and Intent:
+   The user asked me to orient on the Accessible Built Environments Guidebook's remediation plan (`workplan/2026-11-12-bidirectional-pipeline/`) and then, with "Proceed carefully in order", "continue working carefully" and finally "work entire batch carefully", to execute **Batch 1** of `REMEDIATION-PLAN.md`: every READY, Sonnet-reachable **tooling** task, one after another in the Wave 0 merge order. For each task I must follow its task file: evidence command, before-run of its named checks, change, red/green tests, after-run, gate (`scripts/preflight.sh --base origin/main --explain`), commit, one `/adversarial` pass (read-only `antagonist` subagent), repairs, push.
+   Owner instructions given mid-session, both recorded in `references/project-standards.md`:
+   - (a) "going forward, we will stack branches into single PR instead of one item per PR" (tasks stack as commits on one branch, one PR; tooling and research stay apart, rule 10; dependencies unchanged).
+   - (b) "for unrepaired items: please sweep your changes at end of each batch both forward and backward to assess compatibility with existing work and proposed work, and then rectify accoridngly. we do not want to leave hanging unfixed work".
+   - Earlier: "but you must fix this, no?" (about the T-041 side-effect I had only reported).
+   Project constraints (CLAUDE.md) that bind: never write `data/guidebook.db` directly (migrations only via `scripts/migrate_db.py`); never `git rebase`/`checkout -B`/force-push; push only to `ccr-94949021-wx0hds`; no PR watching and no `send_later`/`create_trigger` (rule 9: open the PR last, call `unsubscribe_pr_activity` immediately after creating it); commit format `{skill-name}: {action} [YYYY-MM-DD HH:MM]` with `date -u` and the trailers `Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>` and `Claude-Session: https://claude.ai/code/session_01Ub36iMMTxqJuzatqRfm3Xc`; PR bodies end with `🤖 Generated with [Claude Code](https://claude.com/claude-code)` and the session URL; no hand-typed counts (write the command); do not decide doctrine; do not author specifications; do not run `run_checks.py --all`, `bootstrap.sh` or `pip install -r requirements.txt`; the harness hook asks for commits whenever the append-only logs change (`transcripts/harness_*/main.jsonl`, `*commands.jsonl`): those two are excluded from "dirty" per CLAUDE.md §7 and committed only at natural breaks. The user's preferences: Canadian English, objective tone, verdict first, no flattery, tags like [ASSUMPTION]/[UNVERIFIED]/[CONFIDENCE].
+
+2. Key Technical Concepts:
+   - Guidebook pipeline: base → research → evidence → judgment → synthesis → specification → render; five-layer model; SQLite `data/guidebook.db` (committed binary), write path = scratch copy → `scripts/db.py` verbs → `emit_batch_sql.py` → `emit_data_migration.py` → `migrate_db.py`; schema changes only by `scripts/migrations/NNN_slug.sql` with `PRAGMA user_version`.
+   - `scripts/run_checks.py` / `governance/check-registry.yaml` (levels blocking/advisory, `no_floor` reasons, `EXAMINED:` lines); `scripts/preflight.sh` gate; `scripts/audit/*`; `build_graph.py --check` (baseline: 109 failures, 5 warnings, unchanged by every task so far); `migration_reproducibility` (blocking, row counts only) and `--deep` (advisory).
+   - CLAUDE.md rules: 0 (live owner statement supersedes records), 3 (migrations only), 4 (callers incl. views, skills, registry, prose), 5 (point don't copy), 7/7a (derive counts), 8 (derive or name who judged), 9 (don't watch PRs), 10 (tooling and research ship apart). dbcore's own docstring: check/audit SQL does NOT belong in `scripts/dbcore.py` (a gate importing the library it polices fails with it).
+   - Delegated resolution OD-53 (declining terms only elements, lens terms, methods; never a quantity), OD-03 (forms in any language), OD-67 (open, blocks T-128 chain), OD-46, OD-48 (open).
+   - Task-file process: each task file has sections (identity, preconditions, problem, change, caller sweep, verification steps 1-4, commit, must-not, stop conditions, adversarial/PR).
+   - Test technique used throughout: cases derived by query; red on unchanged code and on seeded mutants; `scratch()` copies; HAND SQL only on copies.
+   - Task tracking: TaskCreate list #1–#33 (T-011 and T-004 completed; T-015 in progress; T-001, T-002, T-042, T-003, T-051, T-052, T-043, T-021, T-023, T-025, T-027, T-034, T-048, T-054, T-055, T-061, T-063, T-067, T-073, T-074, T-075, T-076, T-077, T-079, T-080, T-088, T-090, T-121 pending; #32 report Batch 1 stops; #33 end-of-batch sweep).
+
+3. Files and Code Sections (key, by task):
+   - **T-041 (merged in #233/#235 era):** `scripts/research/emit_batch_sql.py` (deleted local `columns`, uses `dbcore.columns`); `scripts/audit/migration_reproducibility.py` (`_tables` → `user_tables`); `scripts/db.py` (deleted `update_gap_priority`, removed unused `import subprocess`, `_is_tracked` replaced by `dbcore.is_tracked`); `scripts/dbcore.py` gained `is_tracked(rel_path)` (git ls-files --error-unmatch test, index-based docstring); `scripts/research/retrieval_log.py` uses `dbcore.is_tracked`; `architecture/sqlite-data-layer.md` §5.3 illustration trimmed; `workplan/.../tasks/T-040-deletion-candidates-sweep.md` note. Not merged because behaviour differs: `next_gap_id`, `_jlist`, `glob_to_re`, `db_path`; identical `_tables` pair (batch_capture_report/extract_db) left (no shared home).
+   - **T-007 (merged):** `scripts/db.py` `insert_evidence_source` refuses an absent `verification_status`/`source_type` naming the live vocabulary (`dbcore.schema_choices`; falls back to "(could not be read)"); help strings; fixtures in `test_run_pipeline_refusals.py` (`SRC` carries both; `SRC2` removed), `test_db_amend_writers.py` (`SRC_STANDING`), `test_author_presence.py`; stress harness `stress_run.py` probes; `machines.yaml` M02.t1; skills `citation-miner`, `research-log-manager`, `run-pipeline`; cases T007-01..06.
+   - **T-009 (merged #234):** `scripts/research/retrieval_log.py` `normalise_quote` (marks kept only on a letter of a non-Latin/Greek/Cyrillic base; spaces/format chars/variation selectors transparent; mark runs sorted; every Nd digit folded; NFC) with cached `_quote_char` (`functools.lru_cache(maxsize=65536)`); `scripts/db.py` `_NameScreen` class (`_VALUE_BEARING_NAME`, NFKC then `\d` and comparator signs derived from Unicode names), `_name_tokens` (any-script tokeniser), `_near_terms` (all languages); `import unicodedata`; cases T009-01..11; `scratchpad/session_2026-11-15-remediation-t009/stored_quotes_old_vs_new.py` (391 stored quotes, 0 verdict changes).
+   - **T-010 (merged #235):** `scripts/dbcore.py` `NON_QUANTITY_DOMAINS` (frozenset of functional_axis, population, medical, methodology, legal, economics) and `domain_key()`; `insert_parameter` refusal before the declination test (variants: standing declination / revoked / none; OD-53 wording); `amend-term --field domain` (guards: domain another term carries, same-value no-op, parameter not moved into a refused domain, scope_note trail "domain was: '...'"); fixtures in `test_scan_contract.py`; `research_batch_dod.py` comment; `machines.yaml` M03.t4; `governance/context-map.yaml` regenerated; cases T010-01..11.
+   - **Ledger (`references/project-standards.md`, appended):** "Owner instruction 2026-11-15 — tasks … stacked into a single pull request" (ACTION (1) later reworded to "Finish each task … before the next") and "Owner instruction 2026-11-15 (later) — at the end of each batch, sweep the changes forward and backward and repair what was left".
+   - **T-006 (pushed, not in a PR yet):** `scripts/db.py` `delete_connection` refuses an id not in `connections` (`delete-connection: {con_id!r} is not a connection. Nothing was written. \`db.py connections\` lists the ids that exist.`); cases T006-01..03 in `test_run_pipeline_refusals.py` (second connection kept; connection without targets still found).
+   - **T-011 (pushed):** `scripts/dbcore.py` `SUPERSEDE_SQL`; `scripts/db.py` `retire_specification` link branch uses it, help/docstring updated; `scripts/assess/assess_cell.py` `CELL_WHERE`, `_cell_vals`, the engine links the newest retired row if it has no pointer (one-pass `re.sub` placeholder substitution for the emitted UPDATE; older bare rows named on stderr); `workplan/pipeline-state-graph/machines.yaml` M05.t4; T-011 task file reader list corrected; registry `no_floor` reason for `test_assess_cell_pilot`; `scripts/tests/test_assess_cell_pilot.py` cases T011-01..10 on prepared copies, file prints `EXAMINED: N case(s)`.
+   - **T-004 (pushed, repaired):** each of `scripts/validate_evidence_state.py` (`_determinations_read(db_path)`, printed on OK and FAIL exits, absent table tolerated), `scripts/validate_verification_consistency.py` (own `_determinations_read(con)` over stated/provisional rows), `scripts/audit/adjudication_integrity.py`, `scripts/audit/derivation_handshake_integrity.py` prints `determinations read: <live> live, <retired> retired` over the rows it reads from its own SQL (dbcore holds none); handshake docstring/comment updated; `scripts/tests/test_validate_evidence_state_2_4.py` cases T004-01..06 deriving expected lines and EXAMINED numbers, file prints a derived case count; registry `no_floor` reason edited; context map regenerated.
+   - **T-015 (in progress):**
+     - `scripts/migrations/132_language_fold.sql` (written and applied via `python3 scripts/migrate_db.py`; `data/guidebook.db` now user_version 132, sha256 begins 942c84fa): recreates `v_coverage_language` and `v_coverage_lens` with `UPPER(language)`:
+       ```sql
+       DROP VIEW IF EXISTS v_coverage_language;
+       CREATE VIEW v_coverage_language AS
+       SELECT slug, UPPER(language) AS language, COUNT(*) AS searches, SUM(results_admitted) AS admitted
+       FROM search_executions WHERE deferred_reason IS NULL
+       GROUP BY slug, UPPER(language);
+       DROP VIEW IF EXISTS v_coverage_lens; ... UPPER(language) AS language ... GROUP BY 1,2,3,4,5,6,7,8;
+       PRAGMA user_version = 132;
+       ```
+     - `scripts/db.py`: `_check_language(conn, language, noun, flag="--language") -> str` now matches case-insensitively and returns the map's own spelling (returns input unchanged if the map is empty); used by `log_search`, `insert_gap`, `observe_term` (`language = _check_language(conn, data.get("language") or "EN", "observation")`), `insert_evidence_source` (`data["lang_detected"] = row["lang_detected"] = _check_language(conn, data["lang_detected"], "source", "--lang-detected")`, inside `with _txn(...)` before `_refuse_copied_block_reason`) and `add_alias` (`_check_language(conn, language, "alias")` before the pairs query); `get_unmined_for_all_slugs` orders on `UPPER(COALESCE(es.lang_detected, es.language, 'EN')) = 'EN'`; `observe-term --language` and `add-source --lang-detected` help texts updated; `import unicodedata`.
+     - `skills/citation-miner_SKILL.md` (lang-detected comment moved to its own line; sentence says the language must be one `lang_jur_map` holds and a source with no language is read as English); `skills/run-pipeline_SKILL.md` (sentence extended to `observe-term --language` and `add-source --lang-detected`).
+     - `scripts/tests/test_run_pipeline_refusals.py` T015 block: T015-01 (views one row per slug+language), T015-02 rewritten (lowercase all searches then uppercase, both views identical in every row), T015-03 (observe-term refuses unheld language naming `--language` and `lang_jur_map`; asserts `repr(_absent.lower())`), T015-04 (held language stored in map spelling), T015-05 (add-source refusal naming `--lang-detected`, stored spelling), T015-06 (EN/en sort as English), T015-07 (map spelling read, not assumed upper: hand-lowercases `lang_jur_map` entry then restores), `_held is None` guarded with loud skips.
+     - Results so far: before-run 9 checks, all unchanged failing sets; census 465 columns / 66 candidates before and after; `schema_reference_audit` 1408 → 1423; `migration_reproducibility` and `--deep` PASS; rebuild OK; gate PASS over 26 files with the data battery adding six advisory failures identical on an origin/main worktree (scan_debt, verified_scan_integrity, validate_schema_cross_check, research_dod, research_protocol_audit, metadata_integrity_audit) plus the three standing (skill_vocabulary_audit, retired_vocabulary, test_scan_contract). Initial T-015 commit `a890d7a` exists locally; repairs below are uncommitted.
+   - Standing baselines: `test_scan_contract` red on G01/G02; `test_assess_cell_pilot`'s EXAMINED now printed; `test_run_pipeline_refusals` currently 375 cases (after T015-07).
+   - Scratch/work dirs: `${TMPDIR:-/tmp}/guidebook-t-0NN` per task.
+
+4. Errors and fixes:
+   - T-041: I treated the sys.path/import side effect of moving `_is_tracked` into `retrieval_log` as immaterial; the user said I must fix it → moved to `dbcore.is_tracked`.
+   - T-009 first version had HIGH regressions (spacing accents NFKC'd to space + mark were glued to Latin letters; bare accents counted as text) → rewrote `normalise_quote` with letter-based base tracking, transparent kinds, sorted mark runs.
+   - T-010: tests passed under six mutations; free-text domains (`Legal`, ` legal`) walked past an exact match → `domain_key`; declined/revoked advice repaired; OD-53 wording aligned.
+   - T-006 and T-011/T-004: tests too weak, comments over-claiming, dbcore overreach (check SQL in dbcore) → per-check SQL, derived expectations, mutation proofs.
+   - `bash` called instead of `Bash` once (tool-name case); T010-08/T-011-08 fixtures needed `point=`/`clear=` preparation; `check()` signature takes two args (added `_chk`); machines.yaml needle phrase kept when docstring reworded.
+   - PR #235 merged before my later commits were pushed → `git merge origin/main` (no rebase); a new PR will be needed for the stack.
+   - Environment notes: wall clock jumped from ~07:00 to ~18:49 between tasks; `scratchpad/CURRENT` moved to `session_2026-11-15-remediation-stack`.
+
+5. Problem Solving:
+   Solved: T-041, T-007, T-009, T-010 (merged); T-006, T-011, T-004 implemented, adversarially attacked, repaired and pushed. T-015 implemented, attacked (6 findings: F1 lens view untested, F2 refusal turns non-map-language sources English downstream, F3 "three writers" is two + add-alias convention split, F4 literal upper vs map spelling, F5 flag name/docstring/skill backslash, F6 fixture raise), and repaired in the working tree (uncommitted). Unresolved owner-level items (to list in the end-of-batch sweep and PR): OD-53 body-of-law/cost-term declination; lens term laundering via `amend-term --field domain`; `amend-term` cannot mint a domain; orphan `connection_targets`; blocking `migration_reproducibility` compares counts only (so a lost UPDATE is only caught by `--deep`); retirement-for-error getting a successor pointer (T-011 L7, owner question); F2 of T-015 (a language outside the 19-language map such as HR cannot be stated for a source; NULL reads as English; HR has a logged search; OD-03 tension); term_aliases (lower) vs observed_terms/lang_detected (upper) spelling split, and K-9 declining history updates; unspaced scripts one token (T-009); numerals-as-words not refused; `dbcore.VALUE_BEARING` unchanged.
+
+6. All user messages:
+   - "Orient on remediation plan. Load and read all required files in full, and ensure that you have read all required steps to prepare for executing a batch. Be thorough."
+   - (Expanded `/orient` message) "Orient yourself here to start (CLAUDE.md §1)… Report: what state the pipeline is in, what the live blockers are, and the single next action…"
+   - "/session-open" (expanded: set CURRENT to the DB session stem, folder name identical, record session kind, run `preserve_transcripts.py --check`).
+   - "Proceed carefully in order. Ensure that you read a batch scope and rules surrounding it in full before working."
+   - "Continue working carefully."
+   - "going forward, we will stack branches into single PR instead of one item per PR"
+   - "continue working carefully" (mid-turn)
+   - "work entire batch carefully"
+   - "for unrepaired items: please sweep your changes at end of each batch both forward and backward to assess compatibility with existing work and proposed work, and then rectify accoridngly. we do not want to leave hanging unfixed work"
+   - Mid-turn: "Reported, not repaired: retrieval_log inserts scripts/ into sys.path on each call, and record-adversarial-pass now imports retrieval_log. Neither changes a return value or a refusal. but you must fix this, no?"
+   - Answer via AskUserQuestion to "How should I take T-007…": "Stack on this branch".
+   - (Plus stop-hook feedback messages and system task/notification reminders, which are not user turns.)
+
+7. Pending Tasks:
+   - Finish T-015: commit the repair work (code, tests, skills), re-run after-run of the 9 checks, `migration_reproducibility` (+ `--deep`), census, `build_graph.py --check`, regenerate context map, gate, then push; then update the task list (#3 complete).
+   - Remaining Batch 1 tooling tasks in order: T-001, T-002, T-042, T-003, T-051, T-052, T-043, T-021, T-023, T-025, T-027, T-034, T-048, T-054, T-055, T-061, T-063, T-067, T-073, T-074, T-075, T-076, T-077, T-079, T-080, T-088, T-090, T-121 (each full process with adversarial pass).
+   - Task #32: report Batch 1 stops: research-kind READY tasks T-104, T-111, T-113 need their own research-only PR (rule 10, after tooling merges); NOT FOR SONNET: T-028, T-031, T-070, T-078, T-082, T-091 (design file missing), T-103, T-106, T-119, T-123, T-126.
+   - Task #33: end-of-batch forward/backward sweep and rectification of every reported-not-repaired item (list above), correct later task files naming changed things, re-run earlier checks on the final tree, regenerate derived files, then open one PR for the stack, call `unsubscribe_pr_activity`, report.
+
+8. Current Work:
+   T-015 repair pass after the adversarial critic. Just completed (uncommitted, on top of local commit `a890d7a`): changes to `_check_language` (returns map spelling, `flag` param), its five call sites, prose (observe-term help, citation-miner and run-pipeline skills), and the T015 test block rewrite. Last verified run: `test_run_pipeline_refusals.py` green at 375 cases for all T015 cases; mutants: lens view un-folded → T015-01, T015-02 red; language view un-folded → T015-01, T015-02 red; add-source literal `.upper()` → T015-07 red; wrong flag name → T015-05 red; clean run no failures; `data/guidebook.db` and `scripts/db.py` restored byte-identical to the migrated/new copies after mutants.
+
+9. Optional Next Step:
+   Complete T-015's repair commit: re-run the T-015 after-run (the nine checks including `migration_reproducibility`, `schema_reference_audit`, `test_db_integrity`, `column_vocabulary_audit`), `python3 scripts/generate/context_map.py`, the gate, `python3 scripts/audit/research_tooling_separation.py --base origin/main`, then commit "governance: T-015 adversarial repairs …" (including corrections to the first commit message: "three more writers" is two new call sites plus add-alias routed through `_check_language`; the six data-battery advisory failures were diffed against HEAD~1/origin/main), push, mark task #3 completed, and start T-001. Verbatim last state: "M-d refusal names --language not the typed flag: T015-05 / clean: / restored".
+
+If you need specific details from before compaction (like exact code snippets, error messages, or content you generated), read the full transcript at: /root/.claude/projects/-home-user-guidebook/a9452ae4-7ff6-5ee7-9d22-5a8cc7e0001d.jsonl
+Continue the conversation from where it left off without asking the user any further questions. Resume directly — do not acknowledge the summary, do not recap what was happening, do not preface with "I'll continue" or similar. Pick up the last task as if the break never happened.
+
+The messages after this summary are the most recent messages from before compaction, kept verbatim. The summary was written without seeing them, so something it says has not happened yet may already have happened in them.
+
+=== 2026-11-15 harness_a9452ae4 L4655
+This session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation.
+
+
+Summary:
+1. Primary Request and Intent:
+   The user asked me to orient on the Accessible Built Environments Guidebook remediation plan (`workplan/2026-11-12-bidirectional-pipeline/`) and execute Batch 1 of `REMEDIATION-PLAN.md`. Batch 1 is every READY, Sonnet-reachable **tooling** task, in Wave-0 merge order. Per task I follow the task file: evidence command, before-run of its named checks, change, red/green tests, after-run, gate (`scripts/preflight.sh --base origin/main --explain`), commit, one `/adversarial` pass by the read-only `antagonist` subagent, repairs, push. Standing owner instructions, recorded in `references/project-standards.md`:
+   - (a) "going forward, we will stack branches into single PR instead of one item per PR". Tasks are stacked as commits on one branch with one PR. Tooling and research stay apart (rule 10).
+   - (b) "for unrepaired items: please sweep your changes at end of each batch both forward and backward to assess compatibility with existing work and proposed work, and then rectify accoridngly. we do not want to leave hanging unfixed work".
+   - Earlier: "but you must fix this, no?" (about the T-041 side effect).
+   
+   Binding constraints from CLAUDE.md and the harness:
+   - Never write `data/guidebook.db` directly. Only `scripts/migrate_db.py` changes it. Never open it for write, even to test.
+   - No `git rebase`, `git checkout -B`, force-push, or push to other branches. Push only to `ccr-94949021-wx0hds`.
+   - No PR watching and no `send_later`/`create_trigger` (rule 9). Open the PR last, once. Call `unsubscribe_pr_activity` immediately after creating it.
+   - Commit format is `{skill-name}: {action} [YYYY-MM-DD HH:MM]` with `date -u`. Trailers are `Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>` and `Claude-Session: https://claude.ai/code/session_01Ub36iMMTxqJuzatqRfm3Xc`. PR bodies end with `🤖 Generated with [Claude Code](https://claude.com/claude-code)` and the session URL.
+   - Write no hand-typed counts (write the command). Do not decide doctrine. Do not author specifications. Do not run `run_checks.py --all`, `bootstrap.sh` or `pip install -r requirements.txt`.
+   - Commit the two append-only logs (`transcripts/harness_*/main.jsonl`, `*commands.jsonl`) only at natural breaks. The Stop hook's request to commit when only those are dirty is answered by the scoped check `git diff --quiet -- :/ ':(exclude)transcripts/' ':(exclude)*commands.jsonl'`.
+   - User preferences: Canadian English, objective tone, verdict first, no flattery, tags such as [ASSUMPTION]/[UNVERIFIED]/[CONFIDENCE].
+
+2. Key Technical Concepts:
+   - Pipeline: base → research → evidence → judgment → synthesis → specification → render. Five-layer model. SQLite `data/guidebook.db` (committed). Write path: scratch copy → `db.py` verbs → `emit_batch_sql.py` → `emit_data_migration.py` → `migrate_db.py`. Schema changes only via `scripts/migrations/NNN_slug.sql` with `PRAGMA user_version`.
+   - CLAUDE.md rules: 0 (a live owner statement supersedes records), 3, 4 (callers include views, skills, registry, prose), 5 (point, don't copy), 7/7a (derive counts), 8 (derive or name who judged), 9, 10.
+   - `run_checks.py` and `check-registry.yaml`. `preflight.sh` is the gate; its advisory failures are standing and red on origin/main: metadata_integrity_audit, research_dod, research_protocol_audit, retired_vocabulary, scan_debt, skill_vocabulary_audit, test_scan_contract (G01/G02), validate_schema_cross_check, verified_scan_integrity.
+   - `build_graph.py --check`: baseline 109 failures; a comparison list is in `${TMPDIR}/guidebook-t-002/graph-base.txt`. Now at most 108 (PIP-20 fixed).
+   - `migration_reproducibility` (blocking, row counts only) and `--deep`. `migration_reproducibility --deep` compares rows, not schema text. The critic found an edited applied migration by diffing `sqlite_master` against a rebuild. Never edit an applied migration; fix forward.
+   - Delegated resolutions (OD-nn), gated by a STATUS/CHECK line in the ledger.
+   - The ledger convention: owner entries have headings beginning "Owner"; "Delegated resolution" entries are a model's, not the owner's.
+   - Test technique: cases derived by query, red on the unchanged code or on a seeded mutant, `scratch()` copies, hand SQL only on copies.
+   - Engine concepts: `_lens_clause`, `_IDENTITY_FAMILY`, `_open_gates`, QUESTION gate (OD-21), `check_identity_live`, `fixture_log_root`.
+   - Migrations this session: 132 (language fold, T-015), 133 and 134 (gate QUESTION, then its comment fix), 135 (identity successor), 136 (device_class values).
+   - Current schema version: 136.
+
+3. Files and Code Sections (key; all committed and pushed unless noted):
+   - `scripts/db.py`
+     - `_check_language`.
+     - `raise_determination_gate`: takes `--icf/--needs/--medical` and QUESTION.
+     - `cell_status` and `_gap_applies`: research is keyed on parameter or the slugs its figures carry. Evidence/gates/gaps are narrowed by lens, jurisdiction and language. `evidence["not_narrowed"]` names the lists that are not narrowed.
+     - `_owner_approval`: requires date, uniqueness, an "Owner" prefix and no delegated prefix.
+     - Verbs: `add_lang_jur_pair` (refuses sub-national codes), `set_pair_scope`, `add_identity`, `amend_identity`.
+     - `retire_identity`, with `_identity_carriers`, `_identity_records` and `_IDENTITY_RECORD_TABLES`.
+     - `retire_population_icf_link`; `register_root` (casefold, description and ref_id clash checks).
+     - `_AMENDABLE` gained `code_currency_status` and `code_currency_notes`. Currency is refused for tier below 4 and for tombstones, and does not flip `metadata_integrity_status`. `_AMENDABLE_SVE_FIELDS` gained `device_class` and `root_id`.
+     - `log_search` refuses zero-result with no cause. `add-medical` calls `check_identity_live`.
+     - The refusal messages were improved (T-043).
+   - `scripts/dbcore.py`
+     - Added: `LEDGER_OWNER_PREFIX`, `require_approval_heading`, `check_identity_live` (also called from `fk_declared`), `code_currency_vocabulary`. The deprecated-identity check in `fk_declared` and writers names the successor.
+   - `scripts/assess/assess_cell.py`
+     - `_open_gates(conn, parameter_id, lens, best, questions_only=False)`. QUESTION gates are reported with `binds` False and `question` True; for a cell with no sources only questions are returned.
+     - The report includes `gates` and prints a QUESTIONED/GATE line. `_IDENTITY_FAMILY` with `_lens_clause`. The functional basis reads only live crossing rows (`retired_at IS NULL`).
+   - `scripts/audit/derivation_handshake_integrity.py`: skips QUESTION, matches four lenses, reads live crossings.
+   - `scripts/research/retrieval_log.py`: `original_title` added to `_BIBLIO_FIELDS`; `surfaced_quote` message improved.
+   - `scripts/tests/_fixture_log.py` (new, T-073); `test_run_pipeline_refusals.py` (now about 446 cases) carries T021, T025, T027, T034, T043, T048, T054, T055, T073 and T080 cases. Others edited: `test_db_amend_writers.py`, `test_scan_contract.py`, `test_search_log_completeness.py`, `test_assess_cell_pilot.py` (fixture DDL widened; T021-01..07, T054-07, T055-01..04).
+   - `scripts/migrations/133_gate_question.sql` (restored to the applied text), `134_gate_lens_comment.sql`, `135_identity_successor.sql`, `136_device_class_mobility_values.sql`.
+   - Governance, prose and tooling: `governance/pipeline-contract.yaml`, `governance/check-registry.yaml` (no "N today" figures), `CLAUDE.md`, `references/project-standards.md` (appended entries only), `governance/owner-browser.yaml`, `governance/stage-map.yaml`, `scripts/generate/owner_browser.html` and `owner_browser_build.py`, `workplan/pipeline-state-graph/` (`build_graph.py`, atoms jsonl, `machines.yaml`, `conflicts.yaml`, `walkability.py` back to original), `.ignore`, `.claude/commands/batch-done.md` (COVERAGE block), `scripts/audit/graph/known_debt.yaml`, skills (`run-pipeline_SKILL.md` etc.).
+   - `scratchpad/session_2026-11-15-remediation-stack/sweep-list.md`: running list of reported-not-repaired items and owner questions. It must be consulted for the end-of-batch sweep and the PR body.
+   - Latest commit before cutoff: `48004747` (T-073). Earlier ones: `ecaf9cb4` (T-027/034/048/054 repairs), `6a7af7a7` (T-080), `2d9c9e1e` (T-090), `76811149` (T-121), `f6dad812` (T-055), `eca7ea8f` (T-054), `9a814632` (T-021/023/025 repairs).
+
+4. Errors and fixes:
+   - Disk full: removed my old clones and worktrees under /tmp/claude-0 (about 17 GB) and ran `git worktree prune`.
+   - T-001 ledger pairs: forbidden shape; reverted to an appended record entry and restored the audit file.
+   - T-021: the migration file was edited after being applied; restored it and added migration 134 for the comment.
+   - T-051: the walkability membership change inflated counts; reverted.
+   - The registry YAML broke on a colon-space inside a plain scalar; reworded.
+   - A background before-run was corrupted by the disk-full episode; reran.
+   - `GUIDEBOOK_DB_PATH=` (empty) broke `derived_not_curated_audit` and `context_map_fresh`; rerun without it.
+   - Hand-deprecating an identity violated the new CHECK in T025-07b and T018-12; fixtures now set a successor.
+   - T-080 broke fixtures in four test files; repaired by adding `--results-found 1`.
+   - T034-06 needed `c.commit()`; the vacuous `or True` in T034-01 was removed; `_owner_approval` tests picked a non-owner heading.
+   - `git stash` / `stash pop` failed once on `commands.jsonl` and was recovered by saving the file aside.
+   - A `sleep` was blocked by the harness; I used until-loops or run_in_background instead.
+   - No user feedback corrections beyond the standing instructions above.
+
+5. Problem Solving:
+   - Solved and committed: T-001, T-002, T-003, T-004, T-006, T-007, T-009, T-010, T-011, T-015, T-021, T-023, T-025, T-027 (part), T-034, T-041, T-042, T-043, T-048, T-051, T-054, T-055, T-073, T-076, T-080, T-090, T-121. T-052 stopped.
+   - Unresolved owner and design items are recorded in `sweep-list.md`:
+     - OD-53 declination scope; OD-67.
+     - OR-5b partly answered; OR-1c half open (OI-55).
+     - Gate hand options on the owner page still read as wrong-evidence prompts for a QUESTION.
+     - Language outside the 19-language map (HR) and term_alias case spelling.
+     - OD-11 walkability membership; judgment `anchor:` and `pipeline-operations.md` order of synthesis and determination.
+     - Existence-gate scope and the "work rests on" wording.
+     - `original_title` is now writable, but a standard's edition has no writer.
+     - Questions on parameters with no live determination; cell-status gaps (`BLOCKED` scan status, lens given twice).
+     - `register-root` `--root-type` vs `v_value_independence`.
+     - Schema holes of migration 135 (NULL status, self-successor, `retired_at=''`).
+     - `migration_reproducibility --deep` does not compare schema text.
+     - `emit_batch_sql.py` can revert a stale batch's UPDATE.
+     - Selecting zero checks prints PASS in `run_checks.py`.
+     - T-052 options: add-locator `--jurisdiction` after cleaning the column, or use `add-code-lead`.
+     - T-056 must rebuild the table to widen the successor CHECK, because my CHECK is column-level.
+
+6. All user messages:
+   - "Orient on remediation plan. Load and read all required files in full, and ensure that you have read all required steps to prepare for executing a batch. Be thorough."
+   - (Expanded `/orient`) "Orient yourself here to start (CLAUDE.md §1)… Report: what state the pipeline is in, what the live blockers are, and the single next action…"
+   - "/session-open" (expanded).
+   - "Proceed carefully in order. Ensure that you read a batch scope and rules surrounding it in full before working."
+   - "Continue working carefully."
+   - "going forward, we will stack branches into single PR instead of one item per PR"
+   - "continue working carefully"
+   - "work entire batch carefully"
+   - "for unrepaired items: please sweep your changes at end of each batch both forward and backward to assess compatibility with existing work and proposed work, and then rectify accoridngly. we do not want to leave hanging unfixed work"
+   - Mid-turn: "Reported, not repaired: retrieval_log inserts scripts/ into sys.path on each call, and record-adversarial-pass now imports retrieval_log. Neither changes a return value or a refusal. but you must fix this, no?"
+   - Answer via AskUserQuestion to "How should I take T-007…": "Stack on this branch".
+   - Plus repeated Stop-hook feedback ("There are uncommitted changes in the repository…"), system task reminders, and subagent hand-back messages. These are not user turns.
+
+7. Pending Tasks:
+   - Receive and act on the critic report for T-076, T-080, T-090, T-121, T-055 and T-073 (agent a7fbd17e1a51acda2, launched in background; the notification arrives automatically).
+   - Remaining Batch 1 tooling tasks, not started: T-061 (44 KB task file with a redesign item 0, GAP-013 inversion and a design point on the replayed SQL carrying the old value), T-063, T-067, T-074, T-075, T-077, T-079, T-088 (each with full process and critic).
+   - Task #32: report Batch 1 stops. Research-kind READY tasks T-104, T-111, T-113 need their own research-only PR after tooling merges. NOT FOR SONNET: T-028, T-031, T-070, T-078, T-082, T-091 (design file missing), T-103, T-106, T-119, T-123, T-126. Also report T-052's stop and the partial T-027.
+   - Task #33: end-of-batch forward and backward sweep: list every reported-not-repaired item, correct later task files that name changed things, re-run earlier tasks' checks on the final tree, regenerate derived files (`build_graph.py` outputs, context map, STATE-GRAPH/graph.json), commit, then open one PR, call `unsubscribe_pr_activity`, report.
+   - Later task files named by my last grep, which need correction or notes: T-056 (successor CHECK widening), T-102/T-114/T-115/T-116 (retire-identity), T-049 (cross-stage), T-061/T-071/T-082/T-113 (`_AMENDABLE_SVE_FIELDS`), T-047/T-085 (add-lang-jur-pair), T-031/T-053 (cell-status), T-117/T-118 (determination_gates), T-126/T-127/T-128 (identity_icf_map), T-025/T-052/T-108 notes.
+
+8. Current Work:
+   I was beginning the end-of-batch forward sweep. The critic pass over T-076/T-080/T-090/T-121/T-055/T-073 was running in the background. In parallel I grepped later task files for names this batch changed (retire-identity, superseded_by_need, determination_gates, `_AMENDABLE_SVE_FIELDS`, cross-stage, results-found, add-lang-jur-pair, cell-status, identity_icf_map). The output listed the later tasks above. I had decided to stop starting heavy new tasks and to finalise: reserve effort for the critic repairs, the sweep, the report and the PR, and then continue with remaining tasks only if budget allows. Last working-tree state: everything is committed and pushed through `48004747`; nothing uncommitted except the two append-only logs.
+
+9. Optional Next Step:
+   Wait for the background critic (agent a7fbd17e1a51acda2) on T-076/T-080/T-090/T-121/T-055/T-073, repair what it finds, commit, and push. Then do the end-of-batch sweep.
+   - Add notes to the later task files, or to a Batch-1 execution-notes file in the workplan directory, for what later tasks must now read: T-056's CHECK widening needs a table rebuild; `register-root`, `retire-identity` and cell-status semantics; `log-search` now requires a cause on zero-result searches.
+   - Regenerate derived files, re-run earlier checks on the final tree, and run the gate once.
+   - Write the Batch 1 stops report and open the PR, then call `unsubscribe_pr_activity`.
+   
+   From the most recent conversation: "Now I'll wrap up: remaining T-061, T-063, T-067, T-074, T-075, T-077, T-079, T-088 not done... Given limits, do end-of-batch obligations now (sweep + PR) to secure delivered work".
+
+If you need specific details from before compaction (like exact code snippets, error messages, or content you generated), read the full transcript at: /root/.claude/projects/-home-user-guidebook/a9452ae4-7ff6-5ee7-9d22-5a8cc7e0001d.jsonl
+Continue the conversation from where it left off without asking the user any further questions. Resume directly — do not acknowledge the summary, do not recap what was happening, do not preface with "I'll continue" or similar. Pick up the last task as if the break never happened.
+
+The messages after this summary are the most recent messages from before compaction, kept verbatim. The summary was written without seeing them, so something it says has not happened yet may already have happened in them.
+
+=== 2026-11-16 harness_82388ac1 L4
+session start
+
+orient latest PR
+
+update me on progress and how much is left on remediation plan
+
+read all carefully required to begin working on next batch. ensure all skills and rules and claude.md followed
+
+=== 2026-11-16 harness_82388ac1 L2086
+Merge PR.
+
+=== 2026-11-16 harness_82388ac1 L2163
+Perform next batch carefully and comprehensively.
+
+=== 2026-11-16 harness_a9452ae4 L5089
+/code-review
+
+=== 2026-11-16 harness_c9351c2f L8
+Perform next batch carefully and comprehensively.
+
+=== 2026-11-17 harness_82388ac1 L3026
+how does this pipeline handle identifying new topics for research, conducting them in another language, verifying a source is reputable, adjudicating how much of the source is relevant across different topics, writing down everything relevant including new topics if they don't already exist, judging the parameters for their values as well as assigning their codes as well as assigning evidence tier as well as determining category, and then synthesizing everything within the topic so that it can form a specification/determination?
+
+=== 2026-11-17 harness_82388ac1 L3063
+is there an iterative loop with limited repetitions to ensure exit such that you can ensure that topics across languages and synonyms are properly consolidated and associated in base with those consolidations propagating forward throughout database so we don't end up with duplicates or near identical topics?
+
+=== 2026-11-17 harness_82388ac1 L3102
+you have identified missing items. what else exists in pipeline that allows us to work in all directions and systematically perform new passes over already-recorsed rows to ensure that the database codes/terms/etc are consistently applied as well as to append existing rows with more information as required if the base gets extended?
+
+=== 2026-11-17 harness_82388ac1 L3134
+in fact, how does the pipeline handle propagation in all directions whenever there is a change made to a row or a new row somewhere is made?
+
+=== 2026-11-17 harness_82388ac1 L3508
+od68 different but how could this happen in first place
+od69 like the overall class of a parameter eg circulation for all the ones that deal with ramps and stairs and corridors and doors etc. the project is supposed to be like that 
+od70 yes
+
+=== 2026-11-18 harness_82388ac1 L3618
+Continue working in sequence methodically.
+
+=== 2026-11-18 harness_82388ac1 L3769
+Merged. Perform entirety of next batch in one PR.
+
+=== 2026-11-18 harness_82388ac1 L4073
+"how does this pipeline handle identifying new topics for research, conducting them in another language, verifying a source is reputable, adjudicating how much of the source is relevant across different topics, writing down everything relevant including new topics if they don't already exist, judging the parameters for their values as well as assigning their codes as well as assigning evidence tier as well as determining category, and then synthesizing everything within the topic so that it can form a specification/determination?"
+
+from earlier this session followed by other questions that were then collated 
+
+how does the batch you have been working on today support my inquiries?
+
+=== 2026-11-18 harness_82388ac1 L4088
+then the base grounds itself except for when evidence that allows for new terms/aliases/parameters to be found is pointed to as justification
+
+but this justification should then be absorbed by base and grounded as if it were always there to prevent loops/recursion/sequencing conflicts
+
+=== 2026-11-18 harness_82388ac1 L4103
+Name-view ordering. What "first recorded" means for a concept's displayed name (two questions in the sweep list).
+
+likely have to do a convergence test for number of term appearances for concept or I rule
+
+=== 2026-11-19 harness_82388ac1 L4531
+This session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation.
+
+
+Summary:
+## 1. Primary Request and Intent
+
+The repo is the Accessible Built Environments Guidebook (`/home/user/guidebook`). It runs under a strict CLAUDE.md governance regime with many rules; the most binding for current work are:
+- rule 0: a live owner statement supersedes all prior records on contact;
+- rule 3: DB changes only by migration;
+- rule 4: sweep every caller;
+- rule 5: one home per fact;
+- rule 7a: no hand-typed counts;
+- rule 8: derive, never curate;
+- rule 9: never watch PRs, and unsubscribe immediately after creating one;
+- rule 10: tooling and research ship in separate PRs.
+
+The user's request history, in order:
+1. "Perform next batch carefully and comprehensively." This was done as stack 1: T-020, T-022, T-049, T-050, T-089 and T-093, merged as PR #238.
+2. A series of questions about the pipeline: how new topics and languages are handled, consolidation loops, passes over recorded rows, and propagation. They were answered, then collated and adjudicated by Opus.
+3. Owner answers to OD-68, OD-69 and OD-70, recorded in the ledger and merged as PR #239.
+4. "Merged. Perform entirety of next batch in one PR." After a scope dispute the user said: "Tooling. not research." and "Tooling-only tasks". So the current batch is **Batch 1's tooling tasks only, in ONE PR**; research follows in its own PR.
+5. "Read all instructions and all noted files in full before working." Executors are told to read CLAUDE.md, their task file and every named file in full, and to report `[SKIPPED: file — what, why]` for anything not read in full.
+6. Mid-batch owner statements recorded in the ledger on contact:
+   - OD-71: the base grounds itself, and the justification from evidence is absorbed into base cells. `ref_id` is allowed only as provenance. This reaches `term_label_picks`, `term_relations`, `base_parameters.quantity_kind_*` and others.
+   - OD-72: the displayed name is a convergence test on counted appearances, a preferred-display-term cell is "maybe", and CSA/ISO terminology is prioritized. This is referred back to the owner.
+   - OD-69: the list of topic areas is not fixed.
+
+Standing instruction: continue the stack methodically, serially, each task with its own executor commit, antagonist pass and repair commit. At the end run the sweep, one final gate, open one PR and unsubscribe.
+
+## 2. Key Technical Concepts
+
+- A stacked-PR workflow: one commit per task plus one repair commit, with executors, a read-only `antagonist` critic, and repair via SendMessage to the resumed executor.
+- Compensating migrations. Committed migrations are never edited; the highest is now 155.
+- The write path: a scratch DB copy, `db.py`, `emit_batch_sql`, `emit_data_migration`, `migrate_db`; `GUIDEBOOK_DB_PATH` set inline.
+- Derived-not-curated (rule 8). Examples: `dbcore.check_values`, `schema_choices`, `writable_tables`, `dbcore.NOT_SHOWN`, `clause_pinpoint_sql`.
+- The stage map: base, research, evidence, judgment, synthesis, specification, render. OD-71 forbids base tables from holding foreign keys into other stages (nullable provenance `ref_id` excepted).
+- Retire-in-place: `retired_at`, `retired_by_session` and `retirement_reason` all-or-none, with readers filtering `retired_at IS NULL`.
+- The refusal recorder (`dbcore.record_refusal`) writes `scratchpad/<session>/refusals.jsonl` for refusals under the running session. `dbcore._SECRET_WORDS` redacts flags containing `key`, `token` and similar. The refusal-register gate (`refusal_register.py classes --session`) is part of `/batch-done`.
+- `build_batches.py` derives "merged" from the first `## Executed` section of `BATCH-1-EXECUTION-NOTES.md`.
+- The ledger convention: `OD-nn STATUS:` lines, and `SUPERSEDES:`/`BY:` pairs checked by `supersession_backpointer_audit`.
+- Engine: `RULE_VERSION` pilot-8, `derivation_sha`, `base_units`, `SHOWN_STEPS`.
+
+## 3. Files and Code Sections
+
+**Session files** (`scratchpad/session_2026-11-18-remediation-batch-1-tooling-stack-2/`):
+- `executor-brief.md`: the shared brief for every executor, covering the stacking overrides, `BASE_PRE`, the commit format with trailers, no push, lessons, and the report format. A "Probes and the refusal record" lesson was added after T-029.
+- `sweep-list.md`: running record of per-task findings not repaired, owner questions, and repair results. It holds sections for T-028, T-029, T-030, T-031 and the OD-71/OD-72 entries.
+- `commands.jsonl`: the append-only log, committed at natural breaks.
+
+**Governance and documents:**
+- `references/project-standards.md`: the append-only ledger. The last entries are:
+  - "Owner answers 2026-11-17 — OD-68 …",
+  - "Owner statements 2026-11-18 — OD-71 …",
+  - "Owner statement 2026-11-18 (second) — OD-72 refined …",
+  - "Owner statement 2026-11-18 (third) — OD-69: the list of topic areas is not fixed".
+- `workplan/2026-11-12-bidirectional-pipeline/`:
+  - `REMEDIATION-WORKPLAN.md`: the register, with OD-68 to OD-72 updated.
+  - `REMEDIATION-PLAN.md`: GENERATED. It is currently modified in the working tree and must be regenerated at the end.
+  - `BATCH-1-EXECUTION-NOTES.md`: the generator reads only its first `## Executed` section.
+  - `PROPAGATION-AND-CONSOLIDATION-ADJUDICATION.md`, plus tasks T-129 to T-135 from Opus.
+  - Task files T-028, T-029, T-032, T-050 and T-135 carry dated amendments.
+- `decisions/DR-2026-08-19-research-restart-operative-instrument.md`: a SUPERSEDED-IN-PART callout appended at the end for OD-70.
+
+**Code touched by executors** (all committed):
+- `scripts/db.py` (heavily), `scripts/dbcore.py`, `scripts/assess/assess_cell.py`, `scripts/audit/*` (refusal_register, scan_debt, alias_provenance_audit, pipeline_contract_audit, research_batch_dod, translation_pointer_audit), `scripts/generate/owner_browser*`, `schemas/pipeline_contract.py`, `governance/{stage-map,context-map,owner-browser,pipeline-contract}.yaml`, `skills/run-pipeline_SKILL.md`, and tests (`test_run_pipeline_refusals.py`, `test_scan_contract.py`, `test_db_amend_writers.py`, `test_assess_cell_pilot.py`, `test_translations.py`, `test_pipeline_contract.py`).
+- Migrations: 143 (quantity kinds), 144 (translations), 145 (retire admissions and connections), 146 (term forms occurrence), 147/148/151 (term_relations), 149/152 (base_units), 150 (label picks grounded in base), 153/154 (source_clauses), 155 (quantity kind grounded in base).
+
+**Latest commits on `ccr-cc893571-i4lug4`** (all pushed):
+- `217d7af8` T-083
+- `45159e9e` and `ce0be07c` (T-031 repair)
+- `d9a0e3ed` T-031
+- `5d995499`, `4ee40b64` and `bdecc47c` (T-030)
+- `1c5e4ce9` and `bf7a3575` (T-029 repairs)
+- `23cfaf16` T-029
+- `29c8b236` and `ea4e7b18` (T-028 repairs)
+- `4dc99ce3` T-028
+
+## 4. Errors and fixes
+
+- **Disk full** (`No space left on device`): leftover `/tmp/run-pipeline-refusals-*` dirs from crashed test runs. Fixed by deleting them.
+- **T-020 antagonist lost to a container restart:** re-launched.
+- **T-049 executor stopped** on a Section 9 condition: the flag `--source-row-key` clashes with the `_secret_flag` guard (T088-05b). I renamed the flag to `--source-row-id`, kept the column name, and recorded it in the task file.
+- **Executor over-reached** (T-022 added B12 edges the file did not state): removed after the critic showed the owner's 2026-11-06 (seventh) statement supersedes that route.
+- **T-093:** empty and NULL unit cells accepted `%` (an empty regex matches on a word boundary); tightened.
+- **T-029 executor deleted `refusals.jsonl`:** the refusal gate now reads EXAMINED 0 for the batch up to that point. This was recorded in the sweep list, and the brief now forbids it.
+- **Mutation proofs:** a `sed` that missed the real regex line proved nothing, so I redid it correctly.
+- **My `sed 's/-.*//'`** collapsed task ids to "T": fixed.
+- **`REMEDIATION-PLAN.md`** showed executed tasks as open until their ids went into the FIRST `## Executed` section of the batch notes.
+- **Ledger supersession audit** failed twice (a missing marker in the DR, then the quote occurring twice); fixed by rewording the callout.
+- **Interpretation corrections** I made: the `build_graph` failures are stale atom line citations, not walkability failures; the "verification cron" claim came from a stale docstring.
+- **Wrong option choice** ("Research tasks only") on the scope question: the user corrected it ("Error: tooling", "Tooling. not research.", "Tooling-only tasks").
+- **T-030 critic cleanup** ran `rm` by glob in the shared scratchpad and may have deleted another executor's files; noted in the sweep list.
+
+## 5. Problem Solving
+
+- Every task gets an independent read-only antagonist pass. Real defects were repaired and recorded; design and owner questions were recorded without being chosen.
+- OD-71 was applied to `term_label_picks` (T-028), `term_relations` (T-029) and `base_parameters.quantity_kind_*` (T-083). The remaining base FKs into evidence are `base_parameters.direction_ref_id` (owner question: does OD-71 supersede the 2026-10-30 ruling?) and `term_aliases.observation_id` (blocked on the owner's attested-versus-search-aid answer).
+- An ongoing risk is context and disk usage; checks need `session_task-probe` for probes.
+
+## 6. All user messages
+
+- "Perform next batch carefully and comprehensively."
+- (Orient skill text, `/session-open` skill text, and several system-delivered stop-hook feedback and notifications, which are not user messages.)
+- The user asked the four questions about the pipeline:
+  - how it handles identifying new topics, languages, reputability, relevance, writing down, judging parameters/codes/tier/category, and synthesis;
+  - whether an iterative bounded loop exists to consolidate topics and synonyms across languages;
+  - what exists to run new passes over already-recorded rows when the base is extended;
+  - how the pipeline handles propagation in all directions.
+- "have Opus collate all of my questions about this and all of your answers/findings then adjudicate best fixes before planning out how to build followed by folding it into remediation plan"
+- "ensure compliance with layer architecture, prioritize long-term integrity of project re provenance and consistency"
+- "od68 different but how could this happen in first place / od69 like the overall class of a parameter eg circulation for all the ones that deal with ramps and stairs and corridors and doors etc. the project is supposed to be like that / od70 yes"
+- "Continue working in sequence methodically."
+- "Merged. Perform entirety of next batch in one PR."
+- "Read all instructions and all noted files in full before working"
+- "Error: tooling"
+- "Tooling. not research."
+- "Tooling-only tasks"
+- (Pasted question from earlier in the session) "how does the batch you have been working on today support my inquiries?"
+- "then the base grounds itself except for when evidence that allows for new terms/aliases/parameters to be found is pointed to as justification / but this justification should then be absorbed by base and grounded as if it were always there to prevent loops/recursion/sequencing conflicts"
+- "Name-view ordering. What "first recorded" means for a concept's displayed name (two questions in the sweep list). / likely have to do a convergence test for number of term appearances for concept or I rule"
+- "ref_id as provenance? sure. but it's ONLY for provenance"
+- "for the displayed name of parameter, record it in whatever form and then have a preferred display term column maybe / but we're basically just counting the number of times it appears written in a given way. I would prefer to prioritize CSA/ISO for terminology"
+- "list of topic areas is not fixed"
+
+## 7. Pending Tasks
+
+1. Await the T-083 antagonist (agent `ac4adac3b86273972`, re-launched after the container restart). Then SendMessage the T-083 executor (`ac3af6d5877341227`) the repair list, record unrepaired items in the sweep list, push, and run the next task.
+2. T-119 (ledger unification entry, Opus), then T-126 (code value lens at recording, Opus), then T-027 (in part), T-052 (earlier stopped on a nonexistent flag), T-078 (Opus), T-134. Apply the executor brief, OD-71 and the sweep-list discipline to each.
+3. Report as stops: T-056 (OD-48 closed), T-091 (design file missing), T-135 (OD-69 form open).
+4. End-of-batch sweep:
+   - read unexecuted task files naming changed things;
+   - move the executed ids into the FIRST `## Executed` section of `BATCH-1-EXECUTION-NOTES.md`;
+   - regenerate `REMEDIATION-PLAN.md`, `STATE-GRAPH.md` and `graph.json`;
+   - consider a follow-on task for `direction_ref_id` and `term_aliases.observation_id` under OD-71.
+5. Final steps: run `scripts/preflight.sh --base origin/main --explain` once, run `python3 scripts/preserve_transcripts.py`, commit the logs, push, and open ONE PR with `mcp__github__create_pull_request` (owner `jordanelias`, repo `guidebook`, base `main`, head `ccr-cc893571-i4lug4`). Then call `mcp__claude-code-remote__unsubscribe_pr_activity` immediately and schedule no check-ins. The PR body should carry the open owner questions, the sweep-list items, the evidence, and the "not verified" list.
+6. Relay to the owner, in plain form, the open owner questions listed in the analysis.
+
+## 8. Current Work
+
+Immediately before this summary, the T-083 commit `217d7af8` (migration 155) was pushed and its antagonist was running. The container had restarted mid-pass, and the antagonist was re-launched with the same long brief (agent `ac4adac3b86273972`, run in the background). I last told the user: "The T-083 antagonist is re-launched on `217d7af8`, and I'm waiting for its report." The working tree held only append-only logs, `transcripts/harness_82388ac1/index.json` and the regenerated `REMEDIATION-PLAN.md`; all code and document commits are pushed. The stop hook's repeated "commit and push" nag was declined each time for those reasons.
+
+## 9. Optional Next Step
+
+Wait for the T-083 antagonist's report, then triage it. The brief had asked it to judge three things: whether dropping T-020's "quote holds a digit" refusal is a real weakening or a real owner question, how the migration 155 `DROP COLUMN` behaved, and what `set-parameter-kind` allows. After triage, SendMessage the T-083 executor (`ac3af6d5877341227`, Opus) the repair list, record unrepaired items in `scratchpad/session_2026-11-18-remediation-batch-1-tooling-stack-2/sweep-list.md`, push, and start T-119 with the executor brief.
+
+If you need specific details from before compaction (like exact code snippets, error messages, or content you generated), read the full transcript at: /root/.claude/projects/-home-user-guidebook/82388ac1-2e44-55eb-8ade-e982067adc5f.jsonl
+Continue the conversation from where it left off without asking the user any further questions. Resume directly — do not acknowledge the summary, do not recap what was happening, do not preface with "I'll continue" or similar. Pick up the last task as if the break never happened.
+
+The messages after this summary are the most recent messages from before compaction, kept verbatim. The summary was written without seeing them, so something it says has not happened yet may already have happened in them.
+
+=== 2026-11-19 harness_82388ac1 L5167
+have Opus adjudicate all open decisions based upon long-term integrity re provenance and walkability as well as context from my prior rulings
+
+=== 2026-11-19 harness_82388ac1 L5236
+Sure, append. Ratify all.
+
+=== 2026-11-19 harness_82388ac1 L5310
+Author the tooling tasks in order
+
+=== 2026-11-19 harness_82388ac1 L5386
+where is last report
+
+=== 2026-11-19 harness_82388ac1 L5461
+perform critic passes as per #5
+
+=== 2026-11-19 harness_82388ac1 L5681
+lol what
+
+grab bar and grab bar are obviously the same parameter
+
+=== 2026-11-19 harness_82388ac1 L5703
+ramp slopes and ramp gradient are the same
+
+=== 2026-11-20 harness_12490a0b L5
+Orient on remediation plan. The tooling phase just finished.
+
+=== 2026-11-20 harness_12490a0b L118
+have opus decide whatever is best to do then follow that
+
+=== 2026-11-20 harness_12490a0b L136
+i'm not the one responsible for resolving this mess. i have given you far more than enough high level direction.
+
+=== 2026-11-20 harness_12490a0b L154
+all you have to do is look through my previous rulings, claude.md, mission and doctrine and all other high-level messages that i have sent historically
+
+=== 2026-11-20 harness_12490a0b L246
+just by using the artifacts/mds produced
+
+=== 2026-11-20 harness_12490a0b L289
+i have just spent a huge amount of time trying to harness an LLM through gates/scripts/github/etc instead of just using it to translate things i can't read
+
+=== 2026-11-20 harness_12490a0b L313
+so what this means is that hwen you look at our entire infrastructure
+
+=== 2026-11-20 harness_12490a0b L321
+is it REALLY that complicated?
+
+=== 2026-11-20 harness_12490a0b L338
+so the core makes sense, right?
+
+=== 2026-11-20 harness_12490a0b L345
+opus to adjudicate our core against the actual machinery/infrastructure surrounding it
+
+=== 2026-11-20 harness_12490a0b L380
+why is this remediation plan so big and why has it been so necessary when, at the heart of it, we are just asking you to perform research in a regimented manner
+
+=== 2026-11-20 harness_12490a0b L415
+all i want is for the information to be properly recorded in a database
+that's it
+and then we squeeze it through a pipeline
+
+=== 2026-11-20 harness_12490a0b L429
+whatever opus produces will need to have an antagonist audit for logic and accuracy and scope and applicability
+
+=== 2026-11-20 harness_12490a0b L447
+right? so let's remember how simple this project really is
+
+=== 2026-11-20 harness_12490a0b L464
+let's add Claude.md to Opus' task re how to harness the actual goal of project
+
+=== 2026-11-20 harness_12490a0b L483
+we research, we record, we verify we recorded things accurately, we evaluate things in context with other related things, we synthesize then show
+
+=== 2026-11-20 harness_12490a0b L505
+yup. base is the substitute for me asking for a research topic directly
+
+=== 2026-11-20 harness_12490a0b L579
+right? we need to actually also translate the stuff from other languages so that i can actually see it and so that it can be properly evaluated in context
+
+=== 2026-11-20 harness_12490a0b L661
+you basically need to have a big 3D matrix of ICF codes * access needs * disability identities
+
+=== 2026-11-20 harness_12490a0b L678
+yes, correct
+
+=== 2026-11-20 harness_12490a0b L732
+there's been a lot of stuff i have read about "fixed by hand" which i assume means that the claude session itself made judgment and did something rather than a script directly writing something
+
+=== 2026-11-20 harness_12490a0b L754
+okay
+
+=== 2026-11-20 harness_12490a0b L771
+all of these need to be carefully adjudicated and planned then worked comprehensively and thoroughly with checks
+
+=== 2026-11-20 harness_12490a0b L792
+ensure that the claude.md rewrite content with the project goal being simple as per my wording etc is recorded
+
+=== 2026-11-20 harness_82388ac1 L6064
+Create a register with all issues logged that have yet to be resolved if it doesn't exist already
+
+=== 2026-11-20 harness_82388ac1 L6096
+shouldn't we just write all of this to gaps table because we already have tools pointed there
+
+=== 2026-11-20 harness_82388ac1 L6122
+file all in gap table
+
+=== 2026-11-20 harness_82388ac1 L6396
+merged, proceed with data PR
+
+=== 2026-11-20 harness_de695d5a L4
+Orient on remediation plan now that PR#243 has been merged.
+
+=== 2026-11-20 harness_de695d5a L120
+How many of these blockers and gaps can be actively resolved right now by having Opus carefully adjudicate based upon prior rulings, context re code architecture/data management, long-term project integrity re provenance?
+
+=== 2026-11-20 harness_de695d5a L149
+Once we resolve the decision, we can evaluate all decisions as a set for interdependencies/conflicts and then plan accordingly. I want this to be a fast process, though, not some laborious undertaking like the remediation plan with its huge amount of tooling.
+
+=== 2026-11-20 harness_de695d5a L239
+T-145: should be all three. We need to do the identity-ICF-access matrix.
+
+=== 2026-11-21 harness_0c7daa4b L8
+Proceed next now that PR#244 closed
+
+=== 2026-11-21 harness_de695d5a L615
+Proceed next now that PR#244 closed
+
+=== 2026-11-21 harness_de695d5a L681
+...you're supposed to be creating a matrix for icf * identity * access needs
+
+and we have the entire remediation plan
+
+=== 2026-11-21 harness_de695d5a L1178
+1 what is a body function code?
+
+=== 2026-11-21 harness_de695d5a L1200
+3 to umbrella and to specific, yes
+
+=== 2026-11-21 harness_de695d5a L1274
+4 A-AT is in scope
+
+alsdo double check your wqork
+
+=== 2026-11-21 harness_de695d5a L1319
+what are need-side environmental rows?
+
+=== 2026-11-21 harness_de695d5a L1333
+we are concerned about building design and light.
+
+=== 2026-11-21 harness_de695d5a L1346
+our project is literally about artchitectural design techniques
+
+=== 2026-11-21 harness_de695d5a L1367
+the entire point of this research project is to figure out as many architectural design techniques as possible with proper evidence to support as many people with disabilities as possible
+
+=== 2026-11-21 harness_de695d5a L1448
+Yes, they count as identity's ICF coverage.
+
+=== 2026-11-22 harness_c6286d2b L4
+Orient latest PR and session start.
+
+the ICF codes used are not what I was expecting. I had been expecting ICF codes like b210, b230, b265, b280 etc.. but then we have entire groups like b750 to b789 which are all under "Movement functions"
+
+so perhaps for ICF I really want those classification umbrellas like "Movement functions" , "Pain", "Hearing and vestibular systems" etc and some kind of glossary that shows all the codes bundled under those classification umbrellas
+
+=== 2026-11-22 harness_c6286d2b L181
+https://icd.who.int/browse/2026-01/icf/en
+
+=== 2026-11-22 harness_c6286d2b L275
+our project filters specifications based on three approaches, and the browsing user chooses one of those approaches to use for browsing
+
+ICF codes/classifications (e.g. Neuromusculoskeletal and movement-related functions, Movement functions b750-789)
+Access needs (e.g. wheelchair access)
+Disability identity (e.g. wheelchair user)
+
+=== 2026-11-22 harness_c6286d2b L318
+So we should have a list of access needs, we should have a list of disability identities, and we should be able to map them to one another
+
+and from there, perhaps, we select ICF codes that pertain to those relationships
+
+=== 2026-11-23 harness_c6286d2b L344
+Okay. Opus to reconcile, make rulings as required and allow us to keep moving forward in project
+
+=== 2026-11-25 harness_c6286d2b L462
+Yes, build the tooling PR
+
+=== 2026-11-25 harness_c6286d2b L704
+double check work carefully, send to opus for rulings/adjudication as required
+
+=== 2026-11-25 harness_c6286d2b L1022
+Opus to adjudicate all of the above and log it
+
+=== 2026-11-25 harness_c6286d2b L1092
+maybe claude.md goal should also state this is a simple project where we build as little machinery as possible to enact our goal
+
+=== 2026-11-26 harness_c6286d2b L1171
+Merged #246.
+
+=== 2026-11-26 harness_f8d4d6c2 L5
+Report project standards, doctrine, goal, mission statement, methodology, claude.md etc
+
+I want to see what overarching instructions you have available to you at any given moment so that we can limit the number of decisions that I need to make
+
+=== 2026-11-26 harness_f8d4d6c2 L33
+Read all the documents cited as on demand, not loaded
+
+=== 2026-11-26 harness_f8d4d6c2 L97
+Please pass all to Opus on high effort to carefully adjudicate then reconcile all conflicts complete with an antagonist verifier for my approval on an itemized basis.
+
+=== 2026-11-26 harness_f8d4d6c2 L288
+explain your understanding of what each phase in pipeline does
+
+=== 2026-11-26 harness_f8d4d6c2 L342
+read the project phases identified in relationship to what you're reviewing right now
+
+=== 2026-11-26 harness_f8d4d6c2 L373
+our goal for Opus is to deliberately and cleanly reorganize our ecosystem so that it is unified and consistent and easily findable for each session as per claude.md
+
+=== 2026-11-26 harness_f8d4d6c2 L393
+it IS conflict reconciliation
+
+=== 2026-11-26 harness_f8d4d6c2 L412
+we have to reconcile in order to unify
+
+=== 2026-11-26 harness_f8d4d6c2 L443
+run the antagonist verifier on the combined adjudication
+
+=== 2026-11-26 harness_f8d4d6c2 L463
+please have Opus audit claude.md for saliency and efficacy. ensure we strip out all extraneous stuff like change logs and version discussion etc. we want to make sure that claude.md points correctly but also contains some strict rules of operation for us
+
+=== 2026-11-26 harness_f8d4d6c2 L480
+run the antagonist on the combined adjudication
+
+also how many things are left hanging instead of ratified?
+
+=== 2026-11-26 harness_f8d4d6c2 L658
+approve A and B all; reject C4; D1 retire
+
+=== 2026-11-27 harness_943cc08d L4
+Session start. Orient on remediation plan.
+
+=== 2026-11-27 harness_943cc08d L121
+the plan is the most recently worked remediation plan from the most recent PRs
+
+=== 2026-11-27 harness_943cc08d L160
+Start PR B part 2 with the OD-110 edits
+
+=== 2026-11-27 harness_943cc08d L291
+yes
+
+=== 2026-11-27 harness_f8d4d6c2 L949
+Resolve conflicts
+
+=== 2026-11-27 harness_f8d4d6c2 L1043
+how close are we to finishing the remediation plan
+
+=== 2026-11-27 harness_f8d4d6c2 L1113
+how much of this, realistically, actually needs to be done?
+
+=== 2026-11-27 harness_f8d4d6c2 L1128
+Have Opus adjudicate how much of this remediation plan needs to be done in order to meet our goal/mission of methodically performing research, recording data in a regimented way, correctly assigning parameters and relevancy to populations/needs/ICF, adjudicating this data in relationship to contemporaries, synthesize data into usable information that can be used to determine/specify accessible design techniques that can be rendered
+
+=== 2026-11-27 harness_f8d4d6c2 L1250
+plan how to resolve all accordingly
+
+=== 2026-11-27 harness_f8d4d6c2 L1255
+[Request interrupted by user]
+
+=== 2026-11-27 harness_f8d4d6c2 L1257
+antagonist to verify
+
+=== 2026-11-27 harness_f8d4d6c2 L1339
+PRA
+
+=== 2026-11-27 harness_f8d4d6c2 L1442
+Double check and audit work for veracity and quality. Record all concerns/issues. Begin working methodically on PRB using agonist-antagonist method.
+
+=== 2026-11-27 harness_f8d4d6c2 L1516
+Opus to resolve conflicts like Q1 and others. Further, prepare context and potential answers for me to use for the slate of C and D issues
+
+=== 2026-11-28 harness_3ed1a246 L4
+Orient from latest PRs
+
+=== 2026-11-28 harness_3ed1a246 L98
+Opus to adjudicate next steps. Remember that we need to start working sooner rather than later, so we can start using research runs to identify issues that we repair along the way. We can use Claude to handfix errors so long as it records its activity correctly for provenance and future auditing.
+
+=== 2026-11-28 harness_3ed1a246 L132
+ie solving by hand is also a clue for how to solve a tooling problem
+
+=== 2026-11-28 harness_3ed1a246 L150
+yeah, so we should start doing our research across languages and jurisdictions. whatever doesn't work in a session just gets fixed by hand logically within context of project then recorded as a tooling issue to resolve
+
+=== 2026-11-28 harness_3ed1a246 L217
+this has a new name like "11-27 back to work plan" or something
+
+=== 2026-11-28 harness_3ed1a246 L355
+Continue working carefully and comprehensively according to plan
+
+=== 2026-11-28 harness_3ed1a246 L726
+Continue
+
+=== 2026-11-28 harness_3ed1a246 L767
+TERM-090 could work
+
+=== 2026-11-28 harness_3ed1a246 L959
+Proceed working again carefully
+
+=== 2026-11-28 harness_3ed1a246 L1112
+Are you logging all searches so that we are methodically going through our matrix of searches to ensure we aren't duplicating efforts?
+
+=== 2026-11-28 harness_3ed1a246 L1188
+this is why we have categories for parameters too: so that we can automatically relate parameters to their needs
+
+=== 2026-11-28 harness_3ed1a246 L1215
+it's why judgment needs to be performed upon logged evidence, and evidence shouldn't be getting refused because it doesn't have a classification yet because there's another phase that can do that in supplement
+
+=== 2026-11-28 harness_3ed1a246 L1239
+Domains should be automatically connected identities/ICF/needs.
+
+=== 2026-11-28 harness_3ed1a246 L1257
+This is a mission critical requirement as it appears that it will have huge impacts upon recording research and preventing refusals
+
+=== 2026-11-28 harness_3ed1a246 L1282
+If evidence is not able to log the domain by itself when recording information, then it still needs to be approved so that the judgment phase can properly assign the domain and consequently the relevant groups
+
+=== 2026-11-28 harness_3ed1a246 L1353
+Where evidence is unable to determine for itself, the judgment phase will adjudicate the missing domains/values/relationships/etc and thereby determine admissible
+
+=== 2026-11-28 harness_3ed1a246 L1363
+Evidence is the recording of our research, and Judgment is the vetting of it to show saliency
+
+=== 2026-11-28 harness_3ed1a246 L1399
+Our priority is to collate my rulings about judgment and evidence then hand off to Opus for planning how to ensure our tool suite builds out these relationships explicitly or at least provides judgment guidelines
+

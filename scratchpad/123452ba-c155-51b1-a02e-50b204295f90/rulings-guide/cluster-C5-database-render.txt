@@ -1,0 +1,1362 @@
+[~2026-03] (reported; ECON,SCOPE; id=None; unit=W2; src=workplan/deprecated/v10-1-redesigned.md:17)
+  Q: User directive: intensify economic analysis
+  CTX: Reported owner directive on economics emphasis (document-era plan).
+[~2026-03-20] (reported; RENDER,SCOPE; id=None; unit=S1; src=sessions/_archive/session_2026-03-20-2130.md:28)
+  Q: Author directive: Part 8 conflict content absorbed into Part 4; old Part 9→8, 10→9, 11→10, 12→11, 13→12
+  CTX: Author directive restructuring Parts of the v10.0 guidebook.
+[~2026-03-20] (reported; RENDER,MODEL; id=None; unit=S1; src=sessions/_archive/session_2026-03-20-2130.md:29)
+  Q: Author directive: alphabetical population sort in Part 2
+  CTX: Author directive on ordering of populations.
+[~2026-03-20] (reported; RENDER,SCOPE; id=None; unit=S1; src=sessions/_archive/session_2026-03-20-2130.md:30)
+  Q: Author directive: no BAR in Volume I
+  CTX: Author directive excluding bariatric content from Volume I.
+[~2026-03-30] (reported; RENDER,SCOPE; id=CO-0004; unit=S1; src=sessions/_archive/session_2026-03-30-2330.md:52)
+  Q: Author confirmed: Appendices/Bibliography/Glossary follow Volume II but are NOT part of it
+  CTX: Author sign-off on CO-0004 structure.
+[2026-03-31] (ruling; RENDER,PROCESS; id=RULE 2026-03-31 00:23; unit=L1; src=references/project-standards.md:220)
+  Q: skills/voice-style_SKILL.md is MANDATORY for all prose writing and all framing/language review in this project.
+  CTX: Which style skill governs prose.
+[2026-04-26] (ruling; RENDER,DOCTRINE; id=RULE 2026-04-26 19:25; unit=L1; src=references/project-standards.md:172; SUPERSEDES="shall be" convention of 2026-03-28)
+  Q: The former convention of blanket "shall be" constructions is retired — "shall be" implies mandating authority the project does not possess.
+  CTX: Whether specifications may use "shall be".
+[2026-04-29] (ruling; RENDER,DB; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:318)
+  Q: A rendered document is a derived surface
+  CTX: Owner-prompted ledger rule on rendered documents.
+[2026-05-04] (reported; RENDER,SCOPE; id=None; unit=S2; src=sessions/session_2026-05-04-b2-s2-cm.md:34)
+  Q: Website design (LAST per user instruction)
+  CTX: Owner ordering instruction: website design comes last.
+[2026-05-13] (reported; DB,RENDER; id=None; unit=S2; src=sessions/session_2026-05-13b-evidence-verification-methodology.md:16)
+  Q: Organize repository per data-management best practices (multi-lens website needs SQLite integrity for academic rigor)
+  CTX: Third of three owner directives listed as the session mandate.
+[2026-05-15] (reported; DB; id=DR-2026-05-15; unit=D1; src=decisions/DR-2026-05-15-migration-history-drift-repair.md:3)
+  Q: ADOPTED — Option B (Baseline Reset). Applied 2026-05-15 by owner via commits
+  CTX: Owner chose baseline reset to repair migration-history drift and applied it via commits.
+[2026-05-23] (reported; DB,SIMPLICITY; id=None; unit=H2; src=commit-messages-owner.txt:362; SUPERSEDES=2026-05-23)
+  Q: drop evidence_sources_v1_legacy per owner directive 2026-05-23
+  CTX: Legacy table to be dropped once schema cutover complete
+[2026-06-11] (reported; DB; id=DR-2026-05-28-ledger (default 3a); unit=D1; src=decisions/DR-2026-05-28-migration-ledger-and-reproducibility-reconciliation.md:50)
+  Q: declare `evidence_source_authors` and `pipeline_runs` as "job-owned" tables for which the `source-verification` scheduled job is the authoritative writer; document that these are deliberately outside the migration-reproducibility contract
+  CTX: Text of the recommended default option 3a that the owner ratified on 2026-06-11.
+[2026-06-11] (ruling; DB; id=DR-2026-05-28-ledger (Ratification 2026-06-11); unit=D1; src=decisions/DR-2026-05-28-migration-ledger-and-reproducibility-reconciliation.md:77)
+  Q: Decided by owner:** option **3a — Exempt by ownership**
+  CTX: Owner chose option 3a for tables the scheduled verification job writes outside migrations.
+[~2026-06-22] (instruction; DB; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/owner-rules/leverage-full-data-capabilities.md:10)
+  Q: as per sqlite or whatever
+  CTX: Recorder reports owner said to leverage every capability for clean, transparent data management.
+[~2026-07-12] (instruction; RENDER,PROCESS; id=DR-2026-07-12-website; unit=D1; src=decisions/DR-2026-07-12-website-architecture-lock.md:5)
+  Q: reconcile all issues identified and find a path forward
+  CTX: Owner request to the assistant for the website workstream; the DR itself was a recommendation, not ratified.
+[2026-07-13] (reported; DB,RESEARCH; id=DR-2026-07-13-genealogy; unit=D1; src=decisions/DR-2026-07-13-value-genealogy-and-derivation-handshake.md:41)
+  Q: Codify the flow the owner asked for: **md is where evidence is authored**
+  CTX: Owner-requested flow: markdown for authoring evidence, the database for querying it, yaml/json interchange only; recorder wording.
+[2026-07-13] (ruling; RENDER,EVIDENCE; id=A5 G8; unit=D2; src=decisions/RATIFICATION-PACKAGE-2026-07-12.md:41)
+  Q: **G8** — `pending_assessment` cells may render only with the value-level-convergence-pending disclosure in every register
+  CTX: Ratified by owner directive "resolve all accept ratify all commit all" (A5 evidence-architecture unification, ratified in full).
+[2026-07-24] (reported; RENDER; id=None; unit=H2; src=commit-messages-owner.txt:2207)
+  Q: Two noted owner-directed deviations: a geometric display face for headings and softened corners.
+  CTX: Design-system deviations directed by the owner for the site
+[2026-07-25] (ruling; RENDER,PROCESS; id=RULE 2026-07-25 00:32; unit=L1; src=references/project-standards.md:588)
+  Q: A rendered document is a derived surface — gate it, do not re-read it.
+  CTX: Whether to gate or re-read a rendered page.
+[~2026-08] (reported; RENDER,SIMPLICITY; id=None; unit=R1; src=attestations/sessions_session_2026-08-27-nomenclature-reconciliation.json:44)
+  Q: the entire pipeline is dynamic rendering on site
+  CTX: Owner quoted in a migration header dropping a render manifest table.
+[~2026-08] (reported; RENDER,SIMPLICITY; id=None; unit=R1; src=attestations/sessions_session_2026-08-27-nomenclature-reconciliation.json:44)
+  Q: do not rely on artifacts for rendering the site
+  CTX: Owner quoted in a migration header: no artifacts for rendering the site.
+[~2026-08] (statement; RENDER,DB; id=migration 046 header (quoted); unit=L2; src=references/project-standards.md:1658)
+  Q: the entire pipeline is dynamic rendering on site
+  CTX: Owner quoted in migration 046 header when render_manifest was dropped; date approximate, before 046.
+[~2026-08] (instruction; RENDER,DB; id=migration 046 header (quoted); unit=L2; src=references/project-standards.md:1658)
+  Q: do not rely on artifacts for rendering the site
+  CTX: Owner quoted in migration 046 header: do not rely on artifacts for rendering the site; date approximate.
+[~2026-08-02] (statement; DB,PROCESS; id=None; unit=W2; src=workplan/_superseded/comprehensive-plan-2026-08-02.md:55)
+  Q: "we need to have contracts to ensure compliance with processing through pipeline as well
+as handshakes/pointers through tables so that there is always a link from one table to another so
+nothing gets orphaned"
+  CTX: Why contracts and pointers are wanted: compliance and no orphaned rows.
+[~2026-08-02] (statement; DB,PROCESS,DETERMINE; id=None; unit=W2; src=workplan/_superseded/comprehensive-plan-2026-08-02.md:57)
+  Q: "our compliance mechanisms are largely about whether we have actually
+filled out the table correctly and done the handshakes correctly and whether we have veered/deviated
+from how we derive best practices or syntheses."
+  CTX: What the owner takes compliance mechanisms to be about.
+[2026-08-04] (instruction; RENDER,SIMPLICITY; id=None; unit=H2; src=commit-messages-owner.txt:3189)
+  Q: executed under two owner directives that arrived mid-build: do not rely on artifacts for rendering the site, and the target architecture is dynamic rendering, with static build as a stopgap.
+  CTX: Owner directives on how the site is rendered
+[2026-08-04] (reported; DB,VERIFY; id=D-0157; unit=H2; src=commit-messages-owner.txt:3242)
+  Q: the owner ruling that DISPUTED survives as closure reason disputed-existence
+  CTX: DISPUTED is a closure reason, not a status
+[2026-08-04] (ruling; DB,DETERMINE; id=None; unit=H2; src=commit-messages-owner.txt:3413)
+  Q: Owner ruling: restamp if it isn't right.
+  CTX: Whether to restamp derivation fingerprints that drifted; owner said restamp if not right
+[2026-08-04] (reported; DB,DETERMINE; id=None; unit=P1; src=pr-corpus.txt:11835)
+  Q: The owner ruled restamp
+  CTX: Owner ruled that derivation_sha be restamped for two drifted cells (comment on PR #83)
+[2026-08-04] (instruction; RENDER,DB; id=None; unit=W1; src=workplan/2026-08-11-remediation-and-pipeline-anatomy.md:6226)
+  Q: must not depend on an expiring CI artifact
+  CTX: Owner directive 2026-08-04 on site build determinism.
+[2026-08-05] (reported; RENDER,SCOPE; id=None; unit=P1; src=pr-corpus.txt:3606)
+  Q: closed as not-a-defect, on owner scoping (2026-08-05): it is informational-only generated output.
+  CTX: Owner scoped parts/v10/ as informational-only generated output; no freshness gate wanted (PR #86)
+[2026-08-11] (reported; DB,SIMPLICITY; id=None; unit=H2; src=commit-messages-owner.txt:4534)
+  Q: the owner's constraint that table size is not a limit
+  CTX: Owner constraint when assessing fold-or-cut of tables
+[~2026-08-12] (reported; DB; id=decisions.status vocabulary; unit=A1; src=architecture/sqlite-data-layer.md:389)
+  Q: the ratified vocabulary, owner rulings 2026-08-14 (058)
+  CTX: decisions.status CHECK vocabulary rests on owner rulings 2026-08-14 and 2026-08-15 (060, SUPERSEDED restored)
+[2026-08-12] (answer; DB,SCOPE; id=OD-G / D-0181; unit=H2; src=commit-messages-owner.txt:10893)
+  Q: OD-G  Strike DR §12.1 Step 10's jurisdictional_values clause; record the 2026-08-12 REFERENCE-ONLY ruling in the DB, not a YAML comment.
+  CTX: jurisdictional_values clause struck; ruling to be in database
+[2026-08-12] (reported; DB,RESEARCH,SCOPE; id=None; unit=H2; src=commit-messages-owner.txt:7339)
+  Q: owner ruling 2026-08-12 — "All claimed values are cleared... it names which document to go and get, never what it says."
+  CTX: Why jurisdictional_values is reference-only: a quoted statement of the 2026-08-12 ruling
+[2026-08-12] (instruction; DB,SIMPLICITY; id=None; unit=D2; src=decisions/DR-2026-08-12-migration-history-baseline.md:4)
+  Q: Owner instruction 2026-08-12 ("freeze and archive existing change history then compress change history for fresh start")
+  CTX: Owner instruction to archive and squash migration history into a baseline.
+[2026-08-12] (reported; DB,PROCESS; id=None; unit=D2; src=decisions/DR-2026-08-12-migration-history-baseline.md:63)
+  Q: a superseded artifact is frozen and archived, never deleted, and never left rendered where it can be read as current
+  CTX: Rationale applied to retirements executed under same owner instruction.
+[2026-08-12] (reported; DB,VERIFY; id=None; unit=D2; src=decisions/DR-2026-08-19-research-restart-operative-instrument.md:213)
+  Q: The values and locators were cleared by a later owner ruling (2026-08-12), recorded only in the YAML headers: *"RETIRED TO REFERENCE-ONLY… it names which document to go and get, never what it says."*
+  CTX: Owner 2026-08-12 REFERENCE-ONLY ruling on jurisdictional_values.
+[2026-08-12] (ruling; DB,VERIFY; id=None; unit=W1; src=workplan/2026-08-21-reasoning-doc-digestion.md:48)
+  Q: All claimed values are cleared… it names which document to go and get, never what it says.
+  CTX: Owner ruling 2026-08-12 recorded in the table YAML header: claimed values cleared; the table names the document to retrieve.
+[2026-08-13] (ruling; DB,SIMPLICITY; id=writer plan ruling 2; unit=H2; src=commit-messages-owner.txt:5082)
+  Q: RULING 2: uniform sink. Same behaviour every stage, emit and apply. No approval queue, no out-tray, no per-stage mode.
+  CTX: Write path behaviour across stages
+[2026-08-13] (reported; RENDER,SIMPLICITY; id=None; unit=R1; src=references/methodology/value-genealogy-worked-example-corridor-width.md:74)
+  Q: instruction the page is frozen at `_archived/specs/e-08.html` and the root
+  CTX: Owner instruction to freeze the e-08 public page in the archive.
+[2026-08-13] (reported; DB,PROCESS; id=None; unit=W1; src=workplan/2026-08-13-writer-plan.md:269)
+  Q: No approval queue, no out-tray, no per-stage mode.
+  CTX: Owner Ruling 2 of 2026-08-13 (recorder text): one uniform sink for every stage.
+[2026-08-13] (instruction; RENDER,VERIFY,PROCESS; id=None; unit=W1; src=workplan/2026-08-13-writer-plan.md:293)
+  Q: Show text extracts or screenshots from the source where the determination is recorded, on a backend version of the page, so I can easily vet the determinations.
+  CTX: Owner request for a backend vetting surface showing the source extract behind each determination.
+[2026-08-14] (ruling; DB,TERMS,PROCESS; id=D-0161; unit=H2; src=commit-messages-owner.txt:5396)
+  Q: Owner ruling 2026-08-14, given in five parts and implemented whole: RETIRED replaces WITHDRAWN; PROPOSED absorbs PROVISIONAL; ACTIVE replaces OPEN ("only one survives"); RESOLVED-EVIDENCE and RESOLVED-CONSENSUS are reserved for direct evidence or claims directly derived from it, with CLOSED for everything else that finishes; DEFERRED stays distinct from ACTIVE because it counts the times we chose not to address something.
+  CTX: One status vocabulary across decisions and conflicts
+[2026-08-14] (reported; DB; id=None; unit=D2; src=decisions/DR-2026-08-14-status-vocabulary-ratification.md:162)
+  Q: The owner raised it as a possibility ("and possibly with a counter")
+  CTX: Owner mention of a deferral counter; not built.
+[2026-08-14] (reported; DB,TERMS; id=D-0161; unit=D2; src=decisions/DR-2026-08-14-status-vocabulary-ratification.md:21)
+  Q: Owner ruling 2026-08-14, given in five parts across two messages.
+  CTX: Status vocabulary ruling for decisions and conflicts.
+[2026-08-14] (ruling; DB,TERMS; id=D-0161; unit=D2; src=decisions/DR-2026-08-14-status-vocabulary-ratification.md:51)
+  Q: "ADOPT RETIRED, DROP WITHDRAWN"
+  CTX: Owner ruling 1 on status vocabulary.
+[2026-08-14] (ruling; DB,TERMS; id=D-0161; unit=D2; src=decisions/DR-2026-08-14-status-vocabulary-ratification.md:53)
+  Q: "PROPOSED = PROVISIONAL FOR ME IN THIS PROJECT"
+  CTX: Owner ruling 2 on status vocabulary.
+[2026-08-14] (ruling; DB,TERMS; id=D-0161; unit=D2; src=decisions/DR-2026-08-14-status-vocabulary-ratification.md:61)
+  Q: "THEN REPLACE 'OPEN' WITH 'ACTIVE'. ONLY ONE SURVIVES"
+  CTX: Owner ruling 5: ACTIVE replaces OPEN.
+[2026-08-15] (ruling; DB,TERMS; id=D-0163; unit=H2; src=commit-messages-owner.txt:5767; SUPERSEDES=retirement of SUPERSEDED in D-0161)
+  Q: Owner ruling 2026-08-15: "yes we keep superseded".
+  CTX: Whether SUPERSEDED stays in the status vocabulary; yes, nine words
+[2026-08-15] (correction; DB,TERMS; id=D-0163; unit=D2; src=decisions/DR-2026-08-14-status-vocabulary-ratification.md:109; SUPERSEDES=D-0161 retirement of SUPERSEDED)
+  Q: **OVERTURNED 2026-08-15 — the owner kept `SUPERSEDED`** ("yes we keep superseded")
+  CTX: Owner reversed an implementer inference that had retired the SUPERSEDED status.
+[2026-08-15] (ruling; DB,TERMS; id=D-0163; unit=D2; src=decisions/DR-2026-08-15-superseded-status-retained.md:4; SUPERSEDES=D-0161 retirement of SUPERSEDED)
+  Q: Owner ruling 2026-08-15 — "yes we keep superseded".
+  CTX: Owner kept the SUPERSEDED status after an inferred retirement.
+[2026-08-15] (correction; DB,TERMS; id=migration 060; unit=G1; src=governance/retired-vocabulary.yaml:818)
+  Q: yes we keep superseded
+  CTX: Owner overturned an implementer retirement of the SUPERSEDED status value (migration 058 dropped it; 060 restored it)
+[2026-08-15] (reported; DB,TERMS; id=D-0161; unit=S3; src=sessions/session_2026-08-15-owner-decisions-group-1.md:17)
+  Q: `RETIRED` replaces `WITHDRAWN`; `PROPOSED` absorbs `PROVISIONAL`; `ACTIVE` replaces `OPEN`
+("only one survives")
+  CTX: Recorder's account of the owner's status-vocabulary ruling, made in five parts across two messages.
+[2026-08-15] (reported; DB,TERMS; id=D-0161; unit=S3; src=sessions/session_2026-08-15-owner-decisions-group-1.md:18)
+  Q: the two `RESOLVED-*` words are reserved for direct evidence or claims directly
+derived from it, with `CLOSED` for anything else that finishes; `DEFERRED` stays distinct because it
+counts the times something was passed over
+  CTX: Recorder's account of how the owner defined RESOLVED-EVIDENCE, RESOLVED-CONSENSUS, CLOSED and DEFERRED.
+[2026-08-15] (ruling; DB,TERMS; id=D-0163; unit=S3; src=sessions/session_2026-08-15-owner-decisions-group-1.md:33; SUPERSEDES=D-0161 (eight-word status vocabulary))
+  Q: yes we keep superseded
+  CTX: Owner overturned the assistant's retirement of the SUPERSEDED status word; migration 060 restored it.
+[~2026-08-20] (reported; DB,RENDER,DOCTRINE; id=D-2/D-2a (provenance walk); unit=S3; src=sessions/session_2026-08-20-provenance-walk.md:113)
+  Q: **D-2 / D-2a** Prose is a supplement, never the body of reasoning. The narrative belongs in
+  table columns, on the same surface as the data.
+  CTX: Owner directive recorded: reasoning lives in table columns, not prose.
+[~2026-08-20] (reported; DB,MODEL; id=D-4 (provenance walk); unit=S3; src=sessions/session_2026-08-20-provenance-walk.md:116)
+  Q: **D-4** Stage 1 is the substrate — and two of its vocabularies (`jurisdictions`, `languages`)
+  do not exist as tables.
+  CTX: Owner directive recorded: stage 1 is the substrate; jurisdictions and languages lack vocabulary tables.
+[2026-08-21] (ruling; DB,RESEARCH,DETERMINE; id=D-2 (2026-08-21); unit=H2; src=commit-messages-owner.txt:7283)
+  Q: D-2. PROSE IS A SUPPLEMENT, NEVER THE BODY OF REASONING.
+  CTX: Reasoning must live in tables, not prose documents
+[2026-08-21] (ruling; DB,RENDER; id=D-2; unit=W1; src=workplan/2026-08-20-provenance-walk-execution-plan.md:320)
+  Q: prose should only be a supplement if it is ever used, never as the body which contains our reasoning itself because it means that our research and reasoning isn't being ingested by relevant tables.
+  CTX: Owner directive 2026-08-21: prose is a supplement, never the body of reasoning.
+[2026-08-21] (ruling; DB,RENDER; id=D-2a; unit=W1; src=workplan/2026-08-20-provenance-walk-execution-plan.md:339)
+  Q: prose as body, we never do that. prose is always a supplement to our data tables, and I would prefer having THAT digested into lengthy table columns to keep it on same surface… but only as a supplement.
+  CTX: Owner clarification 2026-08-21: prose is never the body; narrative goes into long-text columns.
+[2026-08-23] (statement; DB,SIMPLICITY; id=None; unit=H2; src=commit-messages-owner.txt:7998)
+  Q: Three owner observations in sequence, each sharper than the last, and all three confirmed by measurement rather than agreement.
+  CTX: Owner observations on duplication across tables
+[2026-08-23] (statement; DB; id=None; unit=H2; src=commit-messages-owner.txt:8001)
+  Q: 1. "If a file identified for culling holds information only partially recorded elsewhere, we have a problem with where we write data."
+  CTX: Owner observation: where data is written
+[2026-08-23] (statement; DB,PROCESS; id=None; unit=H2; src=commit-messages-owner.txt:8010)
+  Q: 2. "This means walking our pipeline is not consistent and univocal."
+  CTX: Owner observation: pipeline walks must be univocal
+[2026-08-23] (statement; DB; id=None; unit=H2; src=commit-messages-owner.txt:8016)
+  Q: 3. "If a DOI is recorded in more than one table in evidence phase, there is duplication."
+  CTX: Owner observation: same DOI in several tables is duplication
+[2026-08-23] (instruction; DB,MODEL; id=None; unit=H2; src=commit-messages-owner.txt:8046)
+  Q: Owner directive: from the evidence phase onwards the only expected data is the REF# for cross-referencing rows and population/access-need/ICF codes for grouping items.
+  CTX: What downstream stages may hold
+[2026-08-23] (instruction; DB,VERIFY; id=2026-08-23 (evening); unit=H2; src=commit-messages-owner.txt:8083)
+  Q: Owner directive 2026-08-23: "anything like citation which is stored in .md should be recorded in a table."
+  CTX: Citation records stored in markdown should be in a table
+[2026-08-23] (correction; DB,SIMPLICITY; id=None; unit=H2; src=commit-messages-owner.txt:8132)
+  Q: Owner, shown the count: "that's stupid. we need to deduplicate."
+  CTX: Assistant created a new table duplicating source_locators; owner told to deduplicate
+[2026-08-23] (correction; DB; id=R2; unit=D2; src=decisions/DR-2026-08-24-scaffolding-is-phase-specific.md:80)
+  Q: "…we are supposed to be storing things in columns/fields. why are we talking about text strings?"
+  CTX: Owner questioning a proposal to store citation data as text strings.
+[2026-08-23] (reported; DB,VERIFY; id=pointer correction 2026-08-23; unit=G1; src=governance/conceptual-model.md:200)
+  Q: Owner directive: citation data stored in `.md` is to be recorded in a table.
+  CTX: Where citation records live (a table, not markdown)
+[~2026-08-23] (reported; DB,VERIFY; id=None; unit=R1; src=references/citation-tagging-protocol.md:108)
+  Q: Owner directive: citation data stored in `.md` is to be recorded in a table.
+  CTX: Directive attributed to owner (2026-08-23); owner later said he never ruled it (R1 entry, 2026-08-24). Also phase-b-handoff.md:259.
+[2026-08-23] (ruling; DB; id=RULE 2026-08-23; unit=L1; src=references/project-standards.md:698)
+  Q: The database is the only system of record for anything a gate must see.
+  CTX: Where gate-visible facts must live.
+[2026-08-23] (ruling; DB,GOAL; id=owner directive 2026-08-23; unit=L1; src=references/project-standards.md:767)
+  Q: The only data I would truly expect to see from evidence phase onwards is the REF# for cross-referencing specific rows, and population codes / access needs / ICF codes for grouping items.
+  CTX: What data downstream stages should carry.
+[2026-08-23] (ruling; DB,GOAL; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:324)
+  Q: The only data I would truly expect to see from evidence phase onwards is the REF# for cross-referencing specific rows
+  CTX: Owner directive on what rows downstream of evidence carry about a source.
+[2026-08-24] (ruling; DB,SIMPLICITY; id=rule 5; unit=R1; src=.claude/README.md:49)
+  Q: It is better to have a table cell
+point to another table cell than to rewrite.
+  CTX: Owner ruling on pointing versus copying a fact (relative symlinks, not copies, for skills).
+[2026-08-24] (ruling; DB; id=2026-08-24 DR-2026-08-24 section 2.1; unit=H1; src=CLAUDE.md:121)
+  Q: It is better to have a table cell point to another table cell than to rewrite.
+  CTX: Point, do not copy. First in CLAUDE.md in 68c5126a (2026-08-24); still present (rule 5).
+[2026-08-24] (correction; DB,PROCESS,VERIFY; id=None; unit=R1; src=attestations/sessions_session_2026-08-23-execute-master-plan-repairs.json:49; SUPERSEDES=migration 061 header "OWNER DIRECTIVE 2026-08-23" (citation data stored in .md recorded in a table))
+  Q: I didn't rule the morning one -- that was machine bundled without my notice.
+  CTX: Owner correction: he never ruled the 2026-08-23 directive that citation data in markdown go in a table; a session attributed it to him.
+[2026-08-24] (statement; DB; id=~2026-08-24; unit=H1; src=claude-md-commit-messages.txt:1453)
+  Q: the owner's "call up information from any one so long as you point
+  CTX: What a pointer means; removed from CLAUDE.md in 09133cd9; first in cdef4900. Continues on next line.
+[2026-08-24] (statement; DB,RENDER; id=~2026-08-24; unit=H1; src=claude-md-commit-messages.txt:1454)
+  Q: to the correct table and column" and "for rendering a citation, we point towards
+  CTX: Continuation of pointer quotes (cdef4900).
+[2026-08-24] (statement; DB,RENDER; id=~2026-08-24; unit=H1; src=claude-md-commit-messages.txt:1455)
+  Q: the evidence table for that reference ID" are both descriptions of a join.
+  CTX: Continuation: citation rendering points at the evidence table.
+[2026-08-24] (correction; DB,SIMPLICITY; id=None; unit=H2; src=commit-messages-owner.txt:8253)
+  Q: R2 likewise VOID: "we are supposed to be storing things in columns/fields. why are we talking about text strings?"
+  CTX: Markdown clues-document proposal struck; store authors, year, title in fields
+[2026-08-24] (ruling; DB,SIMPLICITY; id=DR-2026-08-24 §2.1; unit=H2; src=commit-messages-owner.txt:8442)
+  Q: 2.1 ONLY THE REFERENCE ID CROSSES. "A crossing row only takes its reference ID. If it is providing a reason, then that reason is specific to the new table."
+  CTX: What a row crossing stages may carry
+[2026-08-24] (ruling; DB; id=DR-2026-08-24 §2.1; unit=H2; src=commit-messages-owner.txt:8445)
+  Q: "if a crossing row carries its own reason, that introduces the possibility of error and drift because it implies the reason is being written across two or more tables. It is better to have a table cell point to another table cell than to rewrite."
+  CTX: Why pointers, not copies
+[2026-08-24] (reported; DB,PROCESS; id=DR-2026-08-24 §2.2; unit=H2; src=commit-messages-owner.txt:8456)
+  Q: 2.2 "HIGHLY PROCEDURAL" MEANS POINTER DISCIPLINE, not a checklist.
+  CTX: Meaning of the owner phrase highly procedural: each stage holds only its own data
+[2026-08-24] (ruling; DB,RESEARCH; id=DR-2026-08-24 §2.3; unit=H2; src=commit-messages-owner.txt:8462)
+  Q: 2.3 THE CLUE STORE EXISTS TO BE COPIED OUT OF. "Whenever the new correct evidence sources table duplicates the DOI from the clues table, it simply means that the clues table was useful."
+  CTX: Clue-to-evidence duplication is the system working
+[2026-08-24] (ruling; DB; id=2026-08-24 ruling; unit=H2; src=commit-messages-owner.txt:8495)
+  Q: Owner ruling 2026-08-24: "it is better to have a table cell point to another table cell than to rewrite."
+  CTX: Pointer discipline applied to search_executions vs search_admissions
+[2026-08-24] (ruling; DB,SIMPLICITY; id=RULE 2026-08-24 pointer discipline; unit=P1; src=pr-corpus.txt:7219)
+  Q: it is better to have a table cell point to another table cell than to rewrite.
+  CTX: Owner ruling 2026-08-24: point, do not copy (cited in PR #151 body)
+[2026-08-24] (ruling; DB,SIMPLICITY; id=RULE 2026-08-24 corollary; unit=P1; src=pr-corpus.txt:7751)
+  Q: Do not add parity checks to police a copy — remove the copy
+  CTX: Owner 2026-08-24 corollary as cited in PR #155 body: no parity checks, remove the copy
+[2026-08-24] (reported; DB,SIMPLICITY; id=owner ruling 2026-08-24; unit=L4; src=references/project-standards.md:6314)
+  Q: It is better to have a table cell point to another table cell than to rewrite
+  CTX: Owner ruling 2026-08-24 on pointing rather than copying, quoted inside delegated OD-40.
+[2026-08-24] (ruling; DB,PROCESS,DOCTRINE; id=None; unit=W1; src=workplan/2026-08-22-master-execution-plan.md:130)
+  Q: Scaffolding has to be phase specific. As soon as any tools/work cross phases, they become illegible. This needs to be a highly procedural process where only the data in tables can hop from stage to stage.
+  CTX: Owner ruling 2026-08-24: scaffolding is phase-specific; only table data crosses stages.
+[2026-08-24] (correction; DB,PROCESS; id=R1; unit=W1; src=workplan/2026-08-22-master-execution-plan.md:90)
+  Q: that was machine bundled without my notice. The evening one holds.
+  CTX: Owner ruling 2026-08-24: the ".md to table" instruction was never an owner directive; the evening ruling holds.
+[2026-08-24] (correction; DB; id=R2; unit=W1; src=workplan/2026-08-22-master-execution-plan.md:91)
+  Q: we are supposed to be storing things in columns/fields. why are we talking about text strings?
+  CTX: Owner correction 2026-08-24: store fields in columns, not as text strings.
+[2026-08-24] (ruling; DB,RESEARCH; id=None; unit=W1; src=workplan/2026-08-24-pointer-discipline-queue.md:156)
+  Q: the clues table is a historical artifact
+  CTX: Owner exemption of the clue store from duplication cleanup.
+[2026-08-24] (ruling; DB,RESEARCH; id=None; unit=W1; src=workplan/2026-08-24-pointer-discipline-queue.md:156)
+  Q: We do not care about information in the clues table being duplicated.
+  CTX: Owner: duplication in the clues table does not matter.
+[2026-08-24] (statement; DB; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:188)
+  Q: So long as each table has a row with a column that shares the same reference identifier, then you can call up information from any one
+  CTX: Any table's information can be called up from any other through a shared reference identifier.
+[2026-08-25] (statement; DB,RENDER; id=None; unit=H2; src=commit-messages-owner.txt:8913)
+  Q: the owner's "call up information from any one so long as you point to the correct table and column" and "for rendering a citation, we point towards the evidence table for that reference ID"
+  CTX: Owner descriptions of pointer discipline (equivalent to a join)
+[2026-08-25] (reported; RENDER,DOCTRINE; id=quoted in OD-104 (original at ledger line 1658); unit=L6; src=references/project-standards.md:8917)
+  Q: the entire pipeline is dynamic rendering on site
+  CTX: Owner's statement that the pipeline renders dynamically on the site.
+[2026-08-25] (reported; RENDER,SIMPLICITY; id=quoted in OD-104 (original at ledger line 1658); unit=L6; src=references/project-standards.md:8917)
+  Q: do not rely on artifacts for rendering the site
+  CTX: Owner's instruction against relying on artifacts to render the site.
+[2026-08-25] (reported; DB; id=None; unit=R1; src=skills/adversarial-research_SKILL.md:62)
+  Q: EVIDENCE row copies a fact across a stage boundary, which the owner's ruling of
+  CTX: Owner ruling of 2026-08-25 forbids copying a research-stage fact onto an evidence row.
+[2026-08-25] (ruling; RENDER,GOAL; id=LED-103; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/RENDER-DECISIONS-AND-PIPELINE.md:28)
+  Q: the entire pipeline is dynamic rendering on site
+  CTX: Owner quoted in RULINGS R1: the pipeline renders dynamically on the site.
+[2026-08-25] (ruling; RENDER; id=LED-104; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/RENDER-DECISIONS-AND-PIPELINE.md:28)
+  Q: do not rely on artifacts for rendering the site
+  CTX: Owner quoted in RULINGS R1 on committed artefacts for rendering. [also at workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:277]
+[2026-08-25] (statement; DB,GOAL; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:179)
+  Q: research produces many rows of evidence from one slug. each row of evidence provides one row for judgment. one-to-many rows of judgment provide one row for syntheses. one-to-many rows of syntheses provide one row for specifications.
+  CTX: Hand-offs fan out from research to judgment and fan in from judgment to specification.
+[2026-08-25] (statement; DB,GOAL; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:180)
+  Q: one evidence source may provide many rows of judgment (eg a code document like Canada's NBC 3.8)
+  CTX: Evidence to judgment is one-to-many and must never be constrained to one-to-one.
+[2026-08-25] (statement; DB; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:187)
+  Q: It is better to have a table cell point to another table cell than to rewrite.
+  CTX: No fact is written into a second table; a cell points to another cell.
+[2026-08-25] (statement; DB; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:189)
+  Q: Reference IDs carry from table to table across stages. Data relevant in one stage does not cross to another stage.
+  CTX: A stage holds only its own data; later stages reach earlier data by reference id.
+[2026-08-25] (statement; DB,PROCESS; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:212)
+  Q: overrule Aug 24 DR. we go evidence>judgment>synthesis.
+  CTX: Concept vocabulary is observed at evidence, verbatim and unjudged, and adjudicated at judgment.
+[2026-08-25] (statement; DB,PROCESS; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:212)
+  Q: listing out all concepts/topics/key words/phrases that appear in the source and then judgment phase will actually do the deep read on it
+  CTX: Concept vocabulary is observed at evidence, verbatim and unjudged, and adjudicated at judgment.
+[2026-08-26] (ruling; RENDER,SIMPLICITY; id=None; unit=P1; src=pr-corpus.txt:5502)
+  Q: the entire pipeline is dynamic rendering on site
+  CTX: Owner statement quoted by migration 046 when render_manifest was dropped
+[2026-08-27] (reported; RENDER; id=2026-08-27; unit=H1; src=CLAUDE.md:268)
+  Q: Book surfaces, read from the database when rendered (owner, 2026-08-27); no committed file is one
+  CTX: Render stage holds no committed files. First in ea8b9635 (2026-10-14); still present.
+[2026-08-27] (reported; DB,MODEL; id=D-0171; unit=R1; src=attestations/decisions_DR-2026-08-27-base-building-three-levels-items-is-not-one.json:38)
+  Q: that table
+  CTX: Owner wording on base_building: one table, while the agent had proposed three.
+[2026-08-27] (statement; RENDER,SIMPLICITY; id=~2026-08-20; unit=H1; src=claude-md-commit-messages.txt:1614)
+  Q: owner: 'the entire pipeline is dynamic rendering on site' and 'do not rely on
+  CTX: Owner rationale for dropping the render_manifest table in migration 046; date not established. Continues next line.
+[2026-08-27] (statement; RENDER,SIMPLICITY; id=~2026-08-20; unit=H1; src=claude-md-commit-messages.txt:1615)
+  Q: artifacts for rendering the site'
+  CTX: Continuation: do not rely on artifacts for rendering the site.
+[2026-08-27] (reported; DB; id=2026-11-14 owner answer; unit=H2; src=commit-messages-owner.txt:19584)
+  Q: the lens of a code value is assigned at recording, in the judgment stage; the 2026-08-27 ruling is not superseded.
+  CTX: Recorder states effect of the lens-stage answer
+[2026-08-27] (correction; DB,MODEL; id=None; unit=H2; src=commit-messages-owner.txt:9465)
+  Q: CORRECTION, from the owner's cardinality question.
+  CTX: Assistant recorded all five hand-offs as NOT NULL columns; owner cardinality question showed fan-in stages need junctions
+[2026-08-27] (statement; DB,MODEL; id=None; unit=H2; src=commit-messages-owner.txt:9670)
+  Q: The owner stated 'each row of evidence provides one row for judgment' -- 1:1.
+  CTX: Owner cardinality statement evidence to judgment
+[2026-08-27] (ruling; RENDER,SIMPLICITY; id=migration 046; unit=H2; src=commit-messages-owner.txt:9680)
+  Q: owner: 'the entire pipeline is dynamic rendering on site' and 'do not rely on artifacts for rendering the site'
+  CTX: Rendering architecture: dynamic rendering on site; no build manifest table
+[2026-08-27] (reported; DB,MODEL; id=None; unit=H2; src=commit-messages-owner.txt:9737)
+  Q: Part B was corrected after the owner's cardinality question
+  CTX: Owner question prompting junctions for fan-in hand-offs
+[2026-08-27] (ruling; DB,TERMS; id=wiring grammar; unit=H2; src=commit-messages-owner.txt:9889)
+  Q: Owner statement recorded on contact: table names AND column headers, consolidated by phase, nomenclature strict and directing wiring.
+  CTX: Table names and column headers are consolidated by phase; strict nomenclature
+[2026-08-27] (ruling; DB,MODEL; id=Q1; unit=H2; src=commit-messages-owner.txt:9976; SUPERSEDES=the 08-27 1:1 statement)
+  Q: Q1 is WITHDRAWN: 'one evidence source may provide many rows of judgment (eg a code document like Canada's NBC 3.8)' supersedes the 08-27 1:1 statement and carries its own worked example.
+  CTX: Evidence to judgment cardinality: one source, many judgment rows
+[2026-08-27] (reported; DB,TERMS; id=None; unit=D2; src=decisions/DR-2026-08-27-naming-grammar-underscore-icf-family-singular-stage-ids.md:17)
+  Q: ADOPTED by owner selections 2026-08-27.
+  CTX: Owner selected underscore naming, icf_* family and singular stage ids.
+[2026-08-27] (answer; DB,MODEL; id=None; unit=R1; src=references/owner-notes/2026-08-27-architecture-note.md:131)
+  Q: yes, we need parent columns or however this would work with SQL terminology.
+  CTX: Owner on whether the topic/taxonomy tables need parent columns.
+[2026-08-27] (ruling; DB,MODEL; id=note item #3; unit=R1; src=references/owner-notes/2026-08-27-architecture-note.md:25)
+  Q: `base.clues` is not moved to substrate
+  CTX: Owner declined item #3 of his architecture note: clue store stays out of substrate.
+[2026-08-27] (ruling; DB,TERMS; id=2026-08-27 namespace separator; unit=L2; src=references/project-standards.md:2122)
+  Q: yeah use underscore then
+  CTX: Owner answer: underscore, not a dot, as the namespace separator in table names.
+[2026-08-27] (statement; RENDER,SIMPLICITY; id=migration 046; unit=S3; src=sessions/session_2026-08-27-nomenclature-reconciliation.md:70)
+  Q: the entire pipeline is dynamic rendering on site
+  CTX: Owner's earlier statement quoted in migration 046's header, dropping render_manifest; stands against a render table.
+[2026-08-27] (ruling; RENDER,SIMPLICITY; id=owner 2026-08-27 (CLAUDE.md section 3); unit=W2; src=workplan/2026-12-02-governance-audit/notes-A-config.md:66)
+  Q: "no committed file is one"
+  CTX: Render surfaces are read from the database; no committed file is a render.
+[2026-08-27] (ruling; RENDER,SIMPLICITY; id=LED-103; unit=W2; src=workplan/pipeline-state-graph/RULINGS.md:89)
+  Q: "the entire pipeline is dynamic rendering on site"
+  CTX: What the render stage is: dynamic rendering, not a static build.
+[2026-08-27] (ruling; RENDER; id=LED-104; unit=W2; src=workplan/pipeline-state-graph/RULINGS.md:89)
+  Q: "do not rely on artifacts for rendering the site"
+  CTX: No committed artefact is relied on for rendering.
+[2026-08-31] (reported; DB,VERIFY; id=OD-G / D-0181; unit=D2; src=decisions/DR-2026-08-31-strike-jurisdictional-values-clause.md:1)
+  Q: OD-G: strike DR §12.1 Step 10's jurisdictional_values clause, and record the 2026-08-12 REFERENCE-ONLY ruling in the DB as a row-level note.
+  CTX: Owner ruling: strike the runbook clause that told sessions to write jurisdictional_values.
+[2026-09-01] (ruling; DB,DETERMINE; id=D-0183; unit=H2; src=commit-messages-owner.txt:11018)
+  Q: D-0183 (owner ruling: rationale_ref points at the decision)
+  CTX: What rationale_ref on an applicability edge points to
+[2026-09-01] (ruling; DB,SCOPE,MODEL; id=R-03 (2026-09-01); unit=H2; src=commit-messages-owner.txt:11334)
+  Q: R-03 the database holds base and research only, clues and slugs retained pared, without item codes.
+  CTX: What the database holds after the retraction
+[2026-09-01] (ruling; DB,TERMS; id=R-05 (2026-09-01); unit=H2; src=commit-messages-owner.txt:11341)
+  Q: R-05 table names should carry their stage.
+  CTX: Naming convention for tables
+[2026-09-01] (ruling; DB,MODEL; id=D-0183; unit=D2; src=decisions/DR-2026-09-01-rationale-ref-points-at-the-decision.md:25)
+  Q: Asked what it should point at, the owner ruled: the decision that authorises it.
+  CTX: Owner ruling: rationale_ref points at decisions.decision_id.
+[2026-09-01] (reported; RENDER,GOAL,MODEL; id=D-0184; unit=D2; src=decisions/DR-2026-09-01-the-lens-is-a-column-not-a-traversal.md:22)
+  Q: the owner's stated goal of a dynamically rendering site with a multimodal lens and filters
+  CTX: Owner goal the one-link-table four-lens schema serves.
+[2026-09-01] (reported; DB; id=D-0183; unit=P1; src=pr-corpus.txt:5753)
+  Q: **D-0183** (owner ruling) — `rationale_ref` points at the **decision** that authorises
+  CTX: Owner ruling: rationale_ref is a foreign key to the authorising decision (PR #125)
+[~2026-09-01] (reported; DB,MODEL; id=D-0183; unit=S3; src=sessions/session_2026-09-01-lens-architecture.md:38)
+  Q: **`rationale_ref` points at the DECISION
+that authorises the edge**
+  CTX: Fourth owner ruling put and answered in the lens-architecture exchange: rationale_ref points at the authorising decision.
+[2026-09-02] (ruling; DB,RESEARCH,SCOPE; id=D-0185; unit=H2; src=commit-messages-owner.txt:11540)
+  Q: Owner ruling 2026-09-02, decision 1 of 3.
+  CTX: Restore research_code_leads (83 code leads) as research leads
+[2026-09-02] (ruling; RENDER,SIMPLICITY; id=D-0186 / D-0187; unit=H2; src=commit-messages-owner.txt:11586)
+  Q: Owner ruling 2026-09-02, decisions 2 and 3 of 3.
+  CTX: Finish the render sweep; strike the item-frame pull
+[2026-09-02] (reported; RENDER,SIMPLICITY; id=D-0186; unit=D2; src=decisions/DR-2026-09-02-finish-the-render-sweep.md:17)
+  Q: ADOPTED by owner ruling 2026-09-02, choosing option B of two put to the owner.
+  CTX: Owner chose to archive site surfaces publishing the deleted item layer.
+[2026-09-02] (reported; RENDER; id=D-0186; unit=D2; src=decisions/DR-2026-09-02-finish-the-render-sweep.md:25)
+  Q: Treat site/ as a frozen reference surface and restore site/specs -- rejected by the owner: it keeps publishing determinations the data no longer holds.
+  CTX: Owner rejected restoring site/specs as frozen reference.
+[2026-09-02] (statement; DB,SCOPE; id=None; unit=OM-09; src=owner-messages-2026-09.txt:10)
+  Q: What makes the most sense for the long-term integrity of the project? How much of jurisdictional_values can be safely relocated to another phase?
+  CTX: Question steering decision toward long-term integrity; relocating jurisdictional_values to another phase.
+[2026-09-02] (answer; DB; id=None; unit=OM-09; src=owner-messages-2026-09.txt:22)
+  Q: 1. restore as research_code_leads
+  CTX: Answer to numbered decision 1 about the jurisdictional code-lead data.
+[2026-09-02] (answer; DB,PROCESS; id=None; unit=OM-09; src=owner-messages-2026-09.txt:23)
+  Q: 2. finish the sweep
+  CTX: Answer to numbered decision 2.
+[2026-09-02] (answer; DB; id=None; unit=OM-09; src=owner-messages-2026-09.txt:24)
+  Q: 3. strike, i think?
+  CTX: Answer to numbered decision 3.
+[~2026-09-02] (ruling; DB,SCOPE; id=None; unit=OM-09; src=owner-messages-2026-09.txt:42)
+  Q: THERE SHOULD BE ABSOLUTELY NO DATA POPULATED IN ROWS AFTER THE RESEARCH PHASE RIGHT NOW
+  CTX: Scope: no rows beyond the research stage populated at this point (compaction summary quote).
+[~2026-09-02] (ruling; DB,RESEARCH; id=None; unit=OM-09; src=owner-messages-2026-09.txt:42)
+  Q: the DOI lead lists were supposed to be in research or base
+  CTX: Stage home of DOI lead lists (compaction summary quote).
+[~2026-09-02] (ruling; DB,SCOPE; id=None; unit=OM-09; src=owner-messages-2026-09.txt:42)
+  Q: evidence_population_match 25 seems like it should be emptied/deleted for now
+  CTX: Table of 25 evidence-stage rows to be emptied (compaction summary quote).
+[~2026-09-02] (reported; DB,RESEARCH; id=D-0185; unit=S3; src=sessions/session_2026-09-02-owed-repairs.md:23)
+  Q: **Restore the 83 code leads as `research_code_leads`** — *executing* D-0181, not
+   superseding it.
+  CTX: Owner ruling restoring the 83 code leads as research_code_leads.
+[~2026-09-02] (reported; RENDER,SIMPLICITY,MODEL; id=D-0186; unit=S3; src=sessions/session_2026-09-02-owed-repairs.md:25)
+  Q: **Finish the render sweep** — archive the site surfaces still publishing the deleted
+   item layer.
+  CTX: Owner ruling to finish the render sweep: archive site surfaces still publishing the deleted item layer.
+[2026-09-09] (definition; DB; id=2026-09-09 five layers; unit=H1; src=CLAUDE.md:244)
+  Q: Layer 3** is the actual data being recorded in the tables
+  CTX: Layer 3 definition.
+[2026-09-09] (definition; DB; id=2026-09-09 five layers; unit=H1; src=CLAUDE.md:245)
+  Q: Layer 4** is supplementary data
+  CTX: Layer 4 definition.
+[2026-09-09] (instruction; DB,MODEL; id=None; unit=OM-09; src=owner-messages-2026-09.txt:387)
+  Q: Ensure D-0184 is propagated.
+  CTX: Propagate decision D-0184 (lens as a column) through the repository.
+[2026-09-10] (instruction; DB,PROCESS; id=None; unit=OM-09; src=owner-messages-2026-09.txt:535)
+  Q: Include the write path and rule 5 pointer discipline in the schema
+  CTX: Conformance schema must carry the write path and rule 5 (point, do not copy).
+[2026-09-10] (instruction; DB,PROCESS; id=None; unit=OM-09; src=owner-messages-2026-09.txt:538)
+  Q: Include the check registry contract in the schema too
+  CTX: Conformance schema must carry the check registry contract.
+[2026-09-13] (statement; DB,PROCESS,DETERMINE; id=rule 8 (2026-09-13); unit=H1; src=claude-md-commit-messages.txt:2191)
+  Q: Owner, this session: "Shouldn't we ALWAYS be deriving from tables and writers,
+  CTX: Origin of rule 8 derive-it-or-name-who-judged; a677955f. Continues next lines.
+[2026-09-13] (statement; DB,PROCESS; id=rule 8 (2026-09-13); unit=H1; src=claude-md-commit-messages.txt:2192)
+  Q: ie always mechanical and through code? Anything that is 'reasoned' by Claude is
+  CTX: Continuation: reasoned judgments are called for by a script.
+[2026-09-13] (statement; DB,DETERMINE; id=rule 8 (2026-09-13); unit=H1; src=claude-md-commit-messages.txt:2193)
+  Q: called for by a script and it just fills in that field of whatever table row?"
+  CTX: Continuation: the script fills the field.
+[2026-09-13] (reported; DB; id=None; unit=H2; src=commit-messages-owner.txt:14490)
+  Q: THE RULE: retire the identifier, delete the content.
+  CTX: Identifiers are never reissued after a corpus clear
+[2026-09-13] (ruling; DB,DETERMINE,PROCESS; id=CLAUDE.md rule 8; unit=H2; src=commit-messages-owner.txt:14541)
+  Q: Owner, this session: "Shouldn't we ALWAYS be deriving from tables and writers, ie always mechanical and through code? Anything that is 'reasoned' by Claude is called for by a script and it just fills in that field of whatever table row?"
+  CTX: Everything mechanical is derived through tables and writers; the model fills a field only where judgment is needed
+[2026-09-13] (statement; DB,MODEL; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1050)
+  Q: My hunch is baseline columns first.
+  CTX: Owner's hunch on ordering of the baseline fix.
+[2026-09-13] (instruction; DB,PROCESS; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1067)
+  Q: Yes, you must build all the writers and readers required.
+  CTX: Build all required writers and readers.
+[2026-09-13] (instruction; DB; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1073)
+  Q: Please run backfill.
+  CTX: Run backfill.
+[2026-09-13] (ruling; DB,RESEARCH; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1076)
+  Q: I think we just delete the table rows and just re-run the pipeline against those slugs and references...but we do it with this updated machinery.
+  CTX: Remedy for untrustworthy rows: delete and re-run pipeline with updated machinery.
+[~2026-09-13] (answer; DB,DETERMINE,EVIDENCE; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1180)
+  Q: lower_control on both
+  CTX: AskUserQuestion answer among three owner-gated scope rulings unblocking batch 07 (compaction summary).
+[~2026-09-13] (statement; DB,MODEL; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1194)
+  Q: Unless, of course, you just commit multiple rows from same source.
+  CTX: Alternative to more fields: multiple rows per source (compaction summary quote).
+[~2026-09-13] (ruling; DB,MODEL; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1196)
+  Q: I believe I have spoken about this in prior sessions where multiple rows for a single source is acceptable as that way we can handle different claims properly
+  CTX: Multiple rows per source accepted to handle different claims (compaction summary quote).
+[~2026-09-13] (ruling; DB,DETERMINE,SIMPLICITY; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1274)
+  Q: Shouldn't we ALWAYS be deriving from tables and writers, ie always mechanical and through code? Anything that is 'reasoned' by Claude is called for by a script and it just fills in that field of whatever table row?
+  CTX: Principle: derive mechanically; any model reasoning is called by a script that fills a field (compaction summary quote).
+[~2026-09-13] (ruling; DB,MODEL; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1276)
+  Q: Please convert these codes into their proper codes according to base stage
+  CTX: Authorises the population code crosswalk to base-stage codes (compaction summary quote).
+[~2026-09-13] (statement; DB,MODEL; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1349)
+  Q: Do we have a process to add multiple rows for one reference to capture multiple kinds of data?
+  CTX: Asks whether multiple rows per reference are supported (compaction summary quote).
+[2026-09-16] (reported; DB,PROCESS; id=rule 7a; unit=H1; src=CLAUDE.md:145)
+  Q: A NUMBER IS WRITTEN AS THE COMMAND THAT COMPUTES IT, NOT AS ITS RESULT** (owner instruction,
+  CTX: Rule 7a heading, with owner attribution; still present.
+[2026-09-16] (instruction; DB,PROCESS; id=rule 7a (2026-09-16); unit=H1; src=claude-md-commit-messages.txt:2252)
+  Q: called by scripts that are always current."
+  CTX: Continuation of the no-hardcoded-numbers instruction.
+[2026-09-16] (ruling; DB; id=2026-09-16; unit=H2; src=commit-messages-owner.txt:14987)
+  Q: the owner ruling of 2026-09-16, 'retire in place, never hard-delete'
+  CTX: Data rows and identifiers are retired, not hard-deleted; code is not covered
+[2026-09-16] (ruling; DB; id=Owner ruling 2026-09-16 retire in place; unit=L3; src=references/project-standards.md:3540)
+  Q: **"retire in place then"**
+  CTX: Answer to proposal: retire in place, never hard-delete data rows.
+[2026-09-16] (statement; DB; id=Owner ruling 2026-09-16 retire in place; unit=L3; src=references/project-standards.md:3562)
+  Q: *"This is a recurring provenance and data
+management issue."*
+  CTX: Owner framing of why retire-in-place was ruled.
+[2026-09-16] (reported; DB,SIMPLICITY; id=Delegated resolution OD-29 (2026-11-12) quoting owner ruling 2026-09-16; unit=L4; src=references/project-standards.md:5692)
+  Q: retire in place then
+  CTX: Owner's ruling that data rows are retired in place rather than hard-deleted, quoted in a delegated resolution.
+[2026-09-16] (ruling; DB; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/OPEN-DECISIONS-ADJUDICATION-3.md:11)
+  Q: retire in place then
+  CTX: Owner ruling 2026-09-16: history is retired in place, never deleted. [also at workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:192]
+[2026-09-16] (ruling; DB; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/REMEDIATION-WORKPLAN.md:755)
+  Q: retire in place, never hard-delete
+  CTX: Owner ruling quoted in OD-29 on retiring rows in place (2026-09-16).
+[2026-09-17] (instruction; DB; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1424)
+  Q: fix the encoding gap too
+  CTX: Also fix the encoding gap.
+[2026-09-18] (instruction; DB,PROCESS,VERIFY; id=None; unit=R1; src=attestations/sessions_session_2026-09-18-research-batch-18-archive-route-ramp-threshold.json:42)
+  Q: add the verb -- do not claim the write happened
+  CTX: Owner rule of 2026-09-18 22:55 on a refused write: add the verb, never claim the write happened.
+[2026-09-18] (ruling; DB,LANGUAGE,TERMS; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1478)
+  Q: UK is canonical, add BE HR INT ES IT to the enum
+  CTX: Jurisdiction code canonical form is UK; add BE HR INT ES IT to the enum.
+[~2026-09-18] (ruling; DB,MODEL; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1583)
+  Q: but we should be able to file multiple rows per source based on what category it is being filed for
+  CTX: Multiple rows per source by category (compaction summary quote).
+[~2026-09-18] (instruction; DB,TERMS; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1587)
+  Q: dedup
+  CTX: Deduplicate the duplicated terms (compaction summary quote).
+[2026-09-20] (instruction; DB,PROCESS; id=None; unit=H2; src=commit-messages-owner.txt:16151)
+  Q: NEW TOOL, requested by the owner: tools/schema-walkability.html
+  CTX: Owner requested a tool showing tables, pointers and stage-spanning views
+[~2026-09-20] (correction; DB,SIMPLICITY,PROCESS; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1812)
+  Q: ensure you fix mechanisms, not hand edit
+  CTX: Fix the mechanism rather than hand-patching rows (compaction summary quote).
+[~2026-09-20] (instruction; RENDER,DB; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1813)
+  Q: upon completion, please generate a way for me to look through every table complete with how its information gets linked to other tables, ie I want to see walkability
+  CTX: Wants a browsable view of every table and its links (compaction summary quote).
+[2026-09-20] (instruction; RENDER,DB; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1953)
+  Q: Create an artifact or design that allows me to view the entirety of data collected in tables across batches as well as see how they connect to each other, ie show their walkability.
+  CTX: Artifact showing all collected data and table connections.
+[2026-09-20] (correction; DB,VERIFY; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1956)
+  Q: Looking at this, why are so many columns not being filled in?
+  CTX: Reaction to the artifact: many columns empty.
+[2026-09-20] (correction; DB,VERIFY; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1959)
+  Q: why isn't locator structure being followed?
+  CTX: Locator structure not followed in rows.
+[2026-09-20] (instruction; DB,SIMPLICITY,PROCESS; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1962)
+  Q: Please interrogate all instances whereby prose is incorrectly being used instead of machinery
+  CTX: Find places where prose substitutes for mechanism.
+[2026-09-21] (ruling; DB,SIMPLICITY; id=2026-08-24 corollary; unit=H2; src=commit-messages-owner.txt:16400)
+  Q: ("Do not add parity checks to police a copy -- remove the copy")
+  CTX: Whether to add parity checks for duplicated data: no, remove the copy
+[2026-09-25] (reported; DB; id=GAP-051; unit=S3; src=sessions/session_2026-09-25-research-batch-20-audit-cluster-templer-fhwa.md:194)
+  Q: The owner has since confirmed it as the ruling, not a stopgap (§0d).
+  CTX: Recorder's report that the owner confirmed the max (raise-only) rule for results_admitted as the ruling.
+[2026-09-26] (reported; DB,RESEARCH; id=Owner rulings 2026-09-26 (1); unit=L3; src=references/project-standards.md:4039)
+  Q: `log-search` sets the count from the search's own edges at insert.
+  CTX: Relayed: results_admitted is raise-only after insert.
+[2026-09-26] (reported; DB; id=Owner rulings 2026-09-26 (1); unit=L3; src=references/project-standards.md:4044)
+  Q: **The count is never lowered to force agreement with the edges.**
+  CTX: Relayed: results_admitted never lowered to match edges.
+[2026-09-26] (reported; DB; id=Owner rulings 2026-09-26 (1); unit=L3; src=references/project-standards.md:4046)
+  Q: The rule was first written by a session as a reconciliation of two records that disagreed. The
+owner confirmed it as the answer, not a stopgap.
+  CTX: Owner confirmation of raise-only rule.
+[~2026-09-26] (reported; DB,RESEARCH; id=owner ruling 2026-09-26 GAP-051; unit=S3; src=sessions/session_2026-09-25-research-batch-20-audit-cluster-templer-fhwa.md:248)
+  Q: **(2) GAP-051: the raise-only rule IS the answer.**
+  CTX: Owner ruling confirming results_admitted may only be raised, never lowered, as the rule rather than a stopgap.
+[2026-09-27] (reported; DB,PROCESS; id=DR-2026-09-26 OQ-5; unit=D2; src=decisions/DR-2026-09-26-recurring-defect-shapes-remediation.md:816)
+  Q: Retire; rulings actually land in the ledger
+  CTX: Recommended default (left open by the owner): retire the decisions table and YAML register; the ledger is the single home.
+[2026-10-01] (reported; DB,LANGUAGE; id=2026-10-01 entry (PR #168); unit=S3; src=sessions/session_2026-10-01-research-batch-23.md:90)
+  Q: owner approval recorded in `references/project-standards.md`, 2026-10-01 entry): `PT`, `FI`, `UN` and `UG` are declared.
+  CTX: Owner approval that PT, FI, UN and UG be declared as JurisdictionCode values.
+[2026-10-09] (answer; DB,MODEL; id=Owner statements 2026-10-09 (D3); unit=S3; src=sessions/session_2026-10-09-research-batch-24-parameter-pilot.md:47)
+  Q: keep the rule
+  CTX: Owner's answer to D3: keep the rule that parameter names are minted only from an observed source phrase.
+[2026-10-09] (answer; DB,MODEL,RESEARCH; id=Owner statements 2026-10-09 (D3); unit=S3; src=sessions/session_2026-10-09-research-batch-24-parameter-pilot.md:47)
+  Q: D3 for parameter terms? it can be pulled from previous catalogues of entries for prepopulating
+  CTX: Owner qualified D3: parameter terms may be pulled from previous catalogues for prepopulating.
+[2026-10-12] (reported; DB,VERIFY; id=None; unit=H2; src=commit-messages-owner.txt:17831)
+  Q: The owner asked whether, if the ideal graph is the better shape but cannot load the rows, the fault is with the rows.
+  CTX: Owner question prompting the legacy-row pointer transition statement
+[2026-10-12] (instruction; DB,PROCESS; id=None; unit=OM-10; src=owner-messages-2026-10.txt:501)
+  Q: yeah, and we need to ensure handshakes both top-down and bottom-up, and we need to ensure walkability across all tables with references and ids
+  CTX: Mid-turn addition: handshakes and walkability across all tables
+[2026-10-12] (instruction; DB,PROCESS; id=None; unit=OM-10; src=owner-messages-2026-10.txt:504)
+  Q: handshake ALL directions
+  CTX: Mid-turn addition emphasising handshakes in every direction
+[2026-10-12] (statement; DB,PROCESS; id=None; unit=OM-10; src=owner-messages-2026-10.txt:507)
+  Q: if ideal graph is better shape uut can't load rows then issue is with the rows, no?
+  CTX: Argues that an ideal graph that cannot load rows points to a problem in the rows
+[2026-10-12] (instruction; DB,PROCESS; id=O3; unit=L5; src=references/project-standards.md:7646)
+  Q: wherever there is a conflict, adjudicate to ensure 100% accuracy, code compliance and logic for ensuring walkability in pipeline as well as dynamic information collection
+  CTX: How to adjudicate conflicts in the ideal state graph
+[2026-10-12] (instruction; DB; id=O7; unit=L5; src=references/project-standards.md:7662)
+  Q: yeah, and we need to ensure handshakes both top-down and bottom-up, and we need to ensure walkability across all tables with references and ids
+  CTX: Handshakes and walkability across tables with references and ids
+[2026-10-12] (instruction; DB; id=O8; unit=L5; src=references/project-standards.md:7666)
+  Q: handshake ALL directions
+  CTX: Handshake in all directions
+[2026-10-12] (instruction; DB,PROCESS; id=O2; unit=W2; src=workplan/pipeline-state-graph/IDEAL-GRAPH.md:11)
+  Q: "ideal state graph just be code architecture compliant"
+  CTX: Constraint on the ideal state graph.
+[2026-10-12] (instruction; DB,PROCESS; id=O7; unit=W2; src=workplan/pipeline-state-graph/IDEAL-GRAPH.md:11)
+  Q: "we need to ensure handshakes both top-down and bottom-up, and we need to ensure walkability across all tables with references and ids"
+  CTX: Handshakes between tables both directions; walkability across all tables.
+[2026-10-12] (instruction; DB,PROCESS; id=O8; unit=W2; src=workplan/pipeline-state-graph/IDEAL-GRAPH.md:11)
+  Q: "handshake ALL directions"
+  CTX: Handshakes in all directions.
+[2026-10-14] (reported; RENDER,SIMPLICITY; id=R1 / R49(a); unit=H1; src=claude-md-commit-messages.txt:2749)
+  Q: R1 (adopted R49(a)): the owner's target is dynamic rendering from the database (LED-103, LED-104);
+  CTX: Basis for deleting committed render apparatus (ea8b9635).
+[2026-10-14] (ruling; RENDER,SIMPLICITY; id=R1 (R49(a)); unit=P1; src=pr-corpus.txt:8557)
+  Q: the owner's target is dynamic rendering from the database
+  CTX: Owner target: dynamic rendering from the database; static build apparatus deleted (PR #176)
+[2026-10-28] (statement; RENDER,PROCESS,DB; id=Owner statement 2026-10-28; unit=L3; src=references/project-standards.md:4580)
+  Q: "I need there to be some kind of interface where I can manually review and edit the different table values/information and have it propagate accordingly. At the moment, everything in the database is opaque to me."
+  CTX: Need for an interface to review and edit table values; the database is opaque to the owner.
+[2026-10-29] (ruling; DB,MODEL,DETERMINE; id=Owner rulings 2026-10-29; unit=G1; src=governance/evidence-methodology.md:176)
+  Q: Do not store table rows for parameters when there is a missing lens for a disability population or access need
+  CTX: Whether to store rows for a lens a parameter does not apply to
+[2026-10-29] (answer; OTHER; id=OR-9; unit=OM-10; src=owner-messages-2026-10.txt:1582)
+  Q: OR-9: None yet
+  CTX: Owner's typed answer to open decision OR-9; question text is not in this file
+[2026-10-29] (answer; OTHER; id=OR-19; unit=OM-10; src=owner-messages-2026-10.txt:1594)
+  Q: OR-19: Yes, presume an echo
+  CTX: Owner's typed answer to open decision OR-19; question text is not in this file
+[2026-10-29] (answer; OTHER; id=OR-21; unit=OM-10; src=owner-messages-2026-10.txt:1596)
+  Q: OR-21: Yes, when it first arises
+  CTX: Owner's typed answer to open decision OR-21; question text is not in this file
+[2026-10-29] (answer; OTHER; id=OR-24; unit=OM-10; src=owner-messages-2026-10.txt:1599)
+  Q: OR-24: Confirm
+  CTX: Owner's typed answer to open decision OR-24; question text is not in this file
+[2026-10-29] (ruling; RENDER,DETERMINE; id=OW-1; unit=OM-10; src=owner-messages-2026-10.txt:1600)
+  Q: OW-1: Yes, map views to a stage — I expect the rendering to occur on the basis of whatever specification has been synthesized accordingly, and I expect the render table to be one where the specification table rows have been converted into complete prose, bibliographic information etc accordingly from the preceding tables such that it can be displayed properly on the website repository.
+  CTX: Owner's typed answer to open decision OW-1; question text is not in this file
+[2026-10-29] (answer; DB; id=OW-2; unit=OM-10; src=owner-messages-2026-10.txt:1601)
+  Q: OW-2: Yes, register it
+  CTX: Owner's typed answer to open decision OW-2; question text is not in this file
+[2026-10-29] (answer; DB; id=OR-3; unit=L3; src=references/project-standards.md:4618)
+  Q: "Yes, reformat in place"
+  CTX: Whether to reformat a figure's value/unit in place with old text kept in notes.
+[2026-10-29] (answer; RENDER,DETERMINE,MODEL; id=OR-14; unit=L3; src=references/project-standards.md:4679)
+  Q: "Yes, derive it — This derivation is what I expect the specifications pass to be doing--adjudicating, deriving and synthesizing across rows of related evidence."
+  CTX: Whether a book page for an element is derived from term pointer to live determinations.
+[2026-10-29] (answer; RENDER,DB,DETERMINE; id=OW-1; unit=L3; src=references/project-standards.md:4729)
+  Q: "Yes, map views to a stage — I expect the rendering to occur on the basis of whatever specification has been synthesized accordingly, and I expect the render table to be one where the specification table rows have been converted into complete prose, bibliographic information etc accordingly from the preceding tables such that it can be displayed properly on the website repository."
+  CTX: Whether views map to a stage; owner expectation of render table of complete prose.
+[2026-10-29] (answer; DB,PROCESS; id=OW-2; unit=L3; src=references/project-standards.md:4731)
+  Q: "Yes, register it"
+  CTX: Owner answer to OW-2 prompt.
+[2026-10-29] (reported; RENDER; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/owner-rules/spec-page-requirements.md:13)
+  Q: **Jurisdiction comparison must be exhaustive**, as accordions
+  CTX: Owner requirement for spec pages (recorder report): jurisdiction comparison as accordions, every roster jurisdiction listed.
+[2026-10-29] (reported; RENDER,DETERMINE; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/owner-rules/spec-page-requirements.md:14)
+  Q: **Values are never a bare range under "ALL".** Three tiers (matches `design_scale` in migration 024): *for everyone* (ALL = universal, not a population), *for a specific group / ICF code / access need*, *for one person*. Each value must say who it is for.
+  CTX: Owner requirement for spec pages: three value tiers; every value says who it is for.
+[2026-10-29] (reported; RENDER,TERMS; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/owner-rules/spec-page-requirements.md:17)
+  Q: **No jargon** for users: "Mode P/S/Universal Mode" replaced by plain tier labels.
+  CTX: Owner requirement: plain labels, no internal jargon on pages.
+[2026-10-29] (reported; RENDER; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/owner-rules/spec-page-requirements.md:19)
+  Q: A page's title must be the item name (never the BPC slug)
+  CTX: Owner requirement (recorder report) after A-01 page showed a different record's header.
+[2026-10-29] (reported; RENDER,DETERMINE; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/owner-rules/spec-page-requirements.md:27)
+  Q: for ramp gradient (and by extension any item with a numeric value) the page also needs an easy comparison master table
+  CTX: Owner requirement: master comparison table, one row per jurisdiction, above the accordions.
+[2026-10-29] (reported; RENDER; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/owner-rules/spec-page-requirements.md:28)
+  Q: a population/group value card whose status is "no evidence / Not set" must not be shown on the page at all. Absence of a card is the signal; only render values that have content.
+  CTX: Owner instruction: no "Not set" cards on spec pages.
+[2026-10-29] (reported; RENDER,VERIFY; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/owner-rules/spec-page-requirements.md:29)
+  Q: every "In the library" reference is shown as an APA in-text citation (author or body + year), clickable
+  CTX: Owner instruction: citations on spec pages shown as APA in-text, popup with full citation. Do not show raw REF-ids.
+[2026-10-29] (reported; RENDER; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/owner-rules/spec-page-requirements.md:32)
+  Q: do NOT use the site's `assets/guidebook.css` look (cream/yellow palette, Roboto Slab, JetBrains Mono): owner dislikes it.
+  CTX: Owner design review: dislikes the cream/yellow book-era look.
+[2026-10-29] (reported; RENDER,DOCTRINE; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/owner-rules/spec-page-requirements.md:33)
+  Q: all site work must comply with web accessibility standards and best practices: WCAG 2.2 AA minimum plus COGA (project standard in governance/armature_v3_review.md). Wins any conflict with aesthetics.
+  CTX: Owner: accessibility is a hard constraint for all site work.
+[2026-10-29] (reported; RENDER,DETERMINE; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/owner-rules/spec-page-requirements.md:36)
+  Q: Do not highlight the steepest slope allowed in the codes.
+  CTX: Owner instruction for spec pages: do not highlight the steepest allowed slope.
+[2026-10-29] (reported; RENDER; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/owner-rules/spec-page-requirements.md:37)
+  Q: pills are allowed if used judiciously (filter options, applied filters, similar controls). Only decorative or status pills are the trope to avoid.
+  CTX: Owner relaxing earlier "too many pills" instruction.
+[2026-10-29] (statement; RENDER; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md:12)
+  Q: I need exhaustive jurisdiction comparisons ... accordion drop-downs ... top line is the jurisdiction and the salient standard/clause/value/note, and then an expansion upon everything below.
+  CTX: Owner on spec page content: exhaustive jurisdiction comparison as accordions.
+[2026-10-29] (correction; RENDER,DETERMINE; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md:13)
+  Q: A-01 ... far too vague with value of 800-1300mm. who on earth is that 800-1300mm for?
+  CTX: Owner critique: a value range with no stated group.
+[2026-10-29] (instruction; RENDER; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md:15)
+  Q: we do not need to have rows for people where the value is just 'Not set.' that just means that it shouldn't be showing on the page.
+  CTX: Owner instruction: no Not set rows.
+[2026-10-29] (instruction; RENDER; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md:24)
+  Q: we don't want to show ALL the pills at once
+  CTX: Owner on lens filter pills.
+[2026-10-29] (instruction; RENDER; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md:26)
+  Q: for ramp gradient, i want there to also be an easy comparison master table where you just see what each jurisdiction has for the value
+  CTX: Owner request for a master comparison table.
+[2026-10-29] (instruction; RENDER,VERIFY; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md:30)
+  Q: all of these references 'In the library' to be in APA format with author/body and year ... clickable and pop-up the bibliographic citation and then list all pages where it has been cited under the entry.
+  CTX: Owner request for APA citations with cited-on lists.
+[2026-10-29] (instruction; RENDER; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md:31)
+  Q: evidence in the library needs to be sorted alphabetically by last name
+  CTX: Owner instruction on evidence ordering on pages.
+[2026-10-29] (correction; RENDER; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md:39)
+  Q: I do not like how VALUES is set up ... we don't need to have so many headings and fonts and pills and stuff. this needs to be radically simplified, and we need to make a lot more use of accordions and pop-up pills.
+  CTX: Owner design critique of the specification page.
+[2026-10-29] (instruction; RENDER; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md:40)
+  Q: think about how dimensions.com presents information ... make the actually salient information/values highly visible and easy to read without needing to spend time reading large lengths of texts.
+  CTX: Owner design direction for the spec page.
+[2026-10-29] (correction; RENDER; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md:43)
+  Q: that needs to be way less yellow, and i really dislike the typefaces used and the size hierarchy sucks. the book-era is better for how info is organized not necessarily for style.
+  CTX: Owner design critique of cream/yellow look.
+[2026-10-29] (statement; RENDER,GOAL; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md:44)
+  Q: wikipedia is very good and simple, dimensions.com is very good and simple, substack is very good and simple. the idea is to make this as clearly presented and formatted as possible with information as primary.
+  CTX: Owner design direction: information primary.
+[2026-10-29] (instruction; RENDER; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md:46)
+  Q: refer to swiss graphic design.
+  CTX: Owner design reference.
+[2026-10-29] (instruction; RENDER,DOCTRINE; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md:96)
+  Q: all work must comply with website accessibility standards and best practices.
+  CTX: Owner, mid-session: accessibility standards bind all site work.
+[2026-10-29] (statement; DB,PROCESS; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:191)
+  Q: Yes, map views to a stage
+  CTX: Views are assigned to stages and counted in walkability; a cross-stage view is the pointer.
+[2026-10-29] (ruling; RENDER,DB; id=OW-1; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:278)
+  Q: I expect the render table to be one where the specification table rows have been converted into complete prose, bibliographic information etc accordingly from the preceding tables
+  CTX: Owner expectation of the render table.
+[2026-10-29] (answer; DB; id=OR-3; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/DELEGATED-RESOLUTIONS-2.md:89)
+  Q: Yes, reformat in place
+  CTX: Owner answer 2026-10-29: a figure's value, unit and empty setting may be reformatted in place.
+[2026-10-29] (ruling; RENDER,DB; id=OW-1; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/DELEGATED-RESOLUTIONS.md:282)
+  Q: I expect the render table to be one where the specification table rows have been converted into complete prose, bibliographic information etc accordingly from the preceding tables such that it can be displayed properly on the website repository
+  CTX: Owner statement 2026-10-29 on what the render table holds.
+[2026-10-29] (instruction; DB,MODEL; id=OR-1c; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/OPEN-ITEMS-PLAN.md:58)
+  Q: link table unless that is more prone to errors
+  CTX: Owner instruction on a link table for lens tags.
+[2026-10-29] (answer; DB,MODEL; id=OR-14; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/REMEDIATION-WORKPLAN.md:1030)
+  Q: a typed term pointer
+  CTX: Owner later answer to the lens-table question.
+[2026-10-29] (ruling; DB,MODEL; id=Owner rulings 2026-10-29; unit=W2; src=workplan/2026-12-02-governance-audit/notes-C-evidence.md:138)
+  Q: "Do not store table rows for parameters when there is a missing lens…"
+  CTX: Whether rows are stored for parameters with a missing lens.
+[2026-10-30] (reported; RENDER,PROCESS; id=2026-10-30 ledger entry; unit=H2; src=commit-messages-owner.txt:18663)
+  Q: verbatim owner statements from the ramp-slope session, checked against the exported transcript
+  CTX: Ledger entry of owner statements on best practice, specification page and rendering; content not in this commit
+[2026-10-30] (statement; RENDER,TERMS; id=Owner rulings 2026-10-30; unit=G1; src=governance/glossary.md:39)
+  Q: specification in book and item pages now are the same idea
+  CTX: Relation of specification in the book and item pages
+[2026-10-30] (statement; RENDER,DOCTRINE; id=Owner rulings 2026-10-30; unit=G1; src=governance/glossary.md:39; SUPERSEDES=Owner statement 2026-11-14 (last))
+  Q: in that it tells you the correct way to design something
+  CTX: Continuation of the specification-page statement; overridden by the 2026-11-14 statement
+[2026-10-30] (instruction; RENDER,DETERMINE; id=None; unit=OM-10; src=owner-messages-2026-10.txt:1675)
+  Q: start on the render contract for parameters 3 and 12
+  CTX: Directs starting the render contract for parameters 3 and 12
+[2026-10-30] (ruling; RENDER,TERMS; id=Owner rulings 2026-10-30; unit=P1; src=pr-corpus.txt:9638)
+  Q: An item page is the specification and is rendered from the database.
+  CTX: 
+[2026-10-30] (ruling; RENDER,DOCTRINE; id=Owner rulings 2026-10-30; unit=P1; src=pr-corpus.txt:9641)
+  Q: Accessibility is a precondition and is never self-certified.
+  CTX: 
+[2026-10-30] (statement; RENDER,DB; id=Owner rulings 2026-10-30 best practice; unit=L3; src=references/project-standards.md:4840)
+  Q: "i want it to be coming from database directly in ideal world"
+  CTX: How the spec page content should be sourced.
+[2026-10-30] (statement; RENDER,MODEL; id=Owner rulings 2026-10-30 best practice; unit=L3; src=references/project-standards.md:4841)
+  Q: "There is an audience lens (the four audiences) and a disability lens (population, ICF, access needs)"
+  CTX: Two lenses on a page.
+[2026-10-30] (instruction; RENDER,MODEL; id=Owner rulings 2026-10-30 best practice; unit=L3; src=references/project-standards.md:4842)
+  Q: "Filter the page by one of three lenses: population vs ICF code vs access need, and then when you select which lens do you see the pills pop up wit the more specific case for further filtering"
+  CTX: Page lens filtering design.
+[2026-10-30] (instruction; RENDER; id=Owner rulings 2026-10-30 best practice; unit=L3; src=references/project-standards.md:4843)
+  Q: "the filters have to precede the information"
+  CTX: Page layout rule.
+[2026-10-30] (instruction; RENDER; id=Owner rulings 2026-10-30 best practice; unit=L3; src=references/project-standards.md:4844)
+  Q: "for ramp gradient, i want there to also be an easy comparison master table where you just see what each jurisdiction has for the value"
+  CTX: Master comparison table for ramp gradient.
+[2026-10-30] (instruction; RENDER; id=Owner rulings 2026-10-30 best practice; unit=L3; src=references/project-standards.md:4845)
+  Q: "we do not need to have rows for people where the value is just "Not set." that just means that it shouldn't be showing on the page"
+  CTX: Handling of Not set values on page.
+[2026-10-30] (instruction; RENDER; id=Owner rulings 2026-10-30 best practice; unit=L3; src=references/project-standards.md:4846)
+  Q: "the question beneath the title is irrelevant"
+  CTX: Question line under page title.
+[2026-10-30] (instruction; RENDER,DOCTRINE; id=Owner rulings 2026-10-30 best practice; unit=L3; src=references/project-standards.md:4847)
+  Q: "note: all work must comply with website accessibility standards and best practices"
+  CTX: Accessibility requirement for pages.
+[2026-10-30] (instruction; RENDER; id=Owner rulings 2026-10-30 best practice; unit=L3; src=references/project-standards.md:4848)
+  Q: "ensure that minimalism does not come at the expense of readability/legibility especially as it pertains to accessibility practices for website navigation"
+  CTX: Minimalism vs legibility.
+[2026-10-30] (instruction; RENDER; id=Owner rulings 2026-10-30 best practice; unit=L3; src=references/project-standards.md:4849)
+  Q: "refer to swiss graphic design"
+  CTX: Visual direction.
+[2026-10-30] (answer; RENDER,PROCESS; id=Owner rulings 2026-10-30 best practice; unit=L3; src=references/project-standards.md:4857)
+  Q: ("Use my defaults")
+  CTX: Owner took defaults for open questions Q1-Q7 of the spec page design requirements.
+[2026-10-30] (reported; RENDER,DOCTRINE; id=Delegated resolution OD-12 (2026-11-12) quoting owner 2026-10-30; unit=L4; src=references/project-standards.md:5545)
+  Q: simply PRESENTING information without claiming correctness
+  CTX: Owner's 2026-10-30 phrase on what render does, quoted inside a delegated resolution.
+[2026-10-30] (reported; RENDER,DOCTRINE; id=Delegated resolution OD-21 (2026-11-12) quoting owner 2026-10-30; unit=L4; src=references/project-standards.md:5613)
+  Q: radically transparent for my audience
+  CTX: Owner's 2026-10-30 transparency requirement, quoted inside a delegated resolution.
+[2026-10-30] (reported; RENDER,DB; id=quoted in OD-104 (original at ledger line 4840); unit=L6; src=references/project-standards.md:8917)
+  Q: i want it to be coming from database directly in ideal world
+  CTX: Owner's wish that the rendered page come from the database directly.
+[~2026-10-30] (reported; RENDER,SIMPLICITY; id=RULINGS R1; unit=S3; src=sessions/session_2026-10-30-ramp-spec-pages-rebuild.md:12)
+  Q: with a static page generator main has since deleted (RULINGS R1)
+  CTX: Static page generator was deleted on main under ruling R1; ramp spec pages rebuilt through main's own writers.
+[2026-10-30] (reported; RENDER; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/owner-rules/spec-page-requirements.md:38)
+  Q: **Minimalism must not cost legibility (owner, 2026-10-30):**
+  CTX: Owner: navigation legibility; at least body size, dark, current location visible.
+[2026-10-30] (reported; RENDER,DB; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/owner-rules/spec-page-requirements.md:44)
+  Q: Pages must ideally render directly from the database, not hand-staged JSON.
+  CTX: Owner clarification: pages render from the database.
+[2026-10-30] (instruction; RENDER,DOCTRINE; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md:225)
+  Q: ensure that minimalism does not come at the expense of readability/legibility especially as it pertains to accessibility practices for website navigation.
+  CTX: Owner on minimalism and navigation legibility.
+[2026-10-30] (statement; RENDER,DB; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:277)
+  Q: i want it to be coming from database directly in ideal world
+  CTX: Render reads the database; no committed file is a render.
+[2026-10-30] (statement; RENDER; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:280)
+  Q: the filters have to precede the information
+  CTX: A page offers an audience lens and a disability lens, the filters before the information.
+[2026-10-30] (statement; RENDER,DOCTRINE; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:282)
+  Q: note: all work must comply with website accessibility standards and best practices
+  CTX: Rendered work meets web accessibility standards; compliance is never self-certified.
+[~2026-11] (reported; DB,UNITS; id=OR-3; unit=L4; src=references/project-standards.md:6334)
+  Q: Yes, reformat in place
+  CTX: Owner's answer to prompt OR-3 on reformatting units in place, quoted inside delegated OD-41.
+[2026-11-06] (ruling; DB,MODEL; id=2026-11-06 schema shape; unit=H1; src=CLAUDE.md:312)
+  Q: one value per cell, and each fact in the cell that names it.
+  CTX: One value per cell. First in 8289b890 (2026-11-06); still present.
+[2026-11-06] (reported; DB,MODEL; id=2026-11-06 owner; unit=H1; src=claude-md-commit-messages.txt:2971)
+  Q: more columns mean more specificity
+  CTX: Specificity argument for typed columns; 8289b890.
+[2026-11-06] (definition; RENDER,DOCTRINE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:135)
+  Q: renders: must be able to process specifications to be readable for a webpage, must be able to compile all evidence in tables for comparison, must be radically transparent in approach, must ensure proper bibliographic citations, etc.
+  CTX: Owner definition of the render stage.
+[2026-11-06] (answer; DB; id=None; unit=OM-11; src=owner-messages-2026-11.txt:20)
+  Q: 1 link table unless that is more prone to errors
+  CTX: Answer to numbered question 1: link table versus alternative.
+[2026-11-06] (statement; DB,TERMS; id=None; unit=OM-11; src=owner-messages-2026-11.txt:58)
+  Q: do we not already have loads of term aliases etc in our database
+  CTX: Challenging proposed new alias lines.
+[2026-11-06] (answer; DB,MODEL; id=OR-1c; unit=L3; src=references/project-standards.md:4926)
+  Q: "link table unless that is more prone to errors"
+  CTX: Whether a figure concerning several codes uses a link table or one row per combination.
+[2026-11-06] (ruling; DB; id=Owner statements 2026-11-06 minimum code; unit=L3; src=references/project-standards.md:4963)
+  Q: "tables and columns must be as clearly organized as possible. we do NOT want to have data joined in cells that will cause issues further down the pipeline or have data stored in the wrong cell"
+  CTX: One value per cell; data not joined in cells nor in wrong cell.
+[2026-11-06] (statement; DB; id=Owner statements 2026-11-06 minimum code; unit=L3; src=references/project-standards.md:4965)
+  Q: "more columns = more specificity = more flexibility imo"
+  CTX: Preference for more columns.
+[2026-11-06] (instruction; RENDER,VERIFY; id=Owner statements 2026-11-06 — the pipeline skill's requirements; unit=L4; src=references/project-standards.md:4993)
+  Q: renders: must be able to process specifications to be readable for a webpage, must be able to compile all evidence in tables for comparison, must be radically transparent in approach, must ensure proper bibliographic citations, etc.
+  CTX: Requirement for the render stage.
+[2026-11-06] (instruction; RENDER; id=Owner statements 2026-11-06 — the pipeline skill's requirements; unit=L4; src=references/project-standards.md:4995)
+  Q: (rendering step should refer to recent PRs that concerned the webpage display of a specification item)
+  CTX: Rendering step should consult recent PRs on webpage display of a specification item.
+[2026-11-06] (ruling; DB,VERIFY,SIMPLICITY; id=Owner statements 2026-11-06 (seventh); unit=L4; src=references/project-standards.md:5182; SUPERSEDES=route of 2026-10-09 ledger entry and migration 125, for base vocabulary only (per ledger text))
+  Q: none of the work in base needs to be verified and stored in evidence.
+  CTX: Whether base vocabulary must be admitted as evidence and verified.
+[2026-11-06] (ruling; DB,TERMS; id=Owner statements 2026-11-06 (seventh); unit=L4; src=references/project-standards.md:5184)
+  Q: base grounds itself.
+  CTX: Base is self-grounding.
+[2026-11-06] (reported; DB,MODEL; id=OR-1c (quoted at :6220); unit=L4; src=references/project-standards.md:6220)
+  Q: link table unless that is more prone to errors
+  CTX: OR-1c owner ruling 2026-11-06 quoted in the OD-39 / migration 131 entry.
+[2026-11-06] (statement; DB,RESEARCH; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:220)
+  Q: we set up the base and in turn we set up the research coverage
+  CTX: Research coverage is set up from the base, not kept beside it.
+[2026-11-06] (statement; DB,GOAL; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:223)
+  Q: the evidence needs to be stored in such a manner where it can be used to inform synthesis+specifications as well as be able to be used directly by rendering.
+  CTX: Evidence is stored so it can inform synthesis and specification and be used directly by render.
+[2026-11-06] (statement; DB,VERIFY; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:244)
+  Q: none of the work in base needs to be verified and stored in evidence.
+  CTX: The base grounds itself: a base cell records where its form was found and needs no admitted evidence source.
+[2026-11-06] (statement; DB,VERIFY; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:244)
+  Q: base grounds itself.
+  CTX: The base grounds itself: a base cell records where its form was found and needs no admitted evidence source.
+[2026-11-06] (statement; DB; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:291)
+  Q: we do NOT want to have data joined in cells that will cause issues further down the pipeline
+  CTX: One value per cell; each fact in the cell that names it; more columns over joined cells.
+[2026-11-06] (ruling; DB,VERIFY; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/OPEN-DECISIONS-ADJUDICATION-3.md:162)
+  Q: the source's URL and, if need be, page and line
+  CTX: Owner on what a base cell carries about its source (2026-11-06 seventh).
+[2026-11-06] (statement; DB; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/OPEN-DECISIONS-ADJUDICATION-3.md:250)
+  Q: data stored in the wrong cell
+  CTX: Owner 2026-11-06 on joined or misplaced data in cells.
+[2026-11-06] (statement; DB; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/OPEN-DECISIONS-ADJUDICATION-3.md:250)
+  Q: more columns = more specificity
+  CTX: Owner 2026-11-06 on schema shape: more columns more specificity.
+[2026-11-06] (statement; DB; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/REMEDIATION-WORKPLAN.md:1139)
+  Q: one value per cell
+  CTX: Owner schema-shape ruling of 2026-11-06.
+[2026-11-06] (statement; DB,EVIDENCE,VERIFY; id=seventh statement 2026-11-06; unit=W2; src=workplan/2026-11-12-bidirectional-pipeline/tasks/T-136-base-grounding-absorbed.md:73)
+  Q: none of the work in base needs to be verified and stored in evidence
+  CTX: Owner statement that base work need not be verified and stored in evidence; the adjudication removed the unrecorded hold on it.
+[2026-11-06] (ruling; DB,MODEL,TERMS; id=Owner 2026-11-06 (sixth); unit=W2; src=workplan/2026-11-12-bidirectional-pipeline/tasks/T-136-base-grounding-absorbed.md:79)
+  Q: "Conflation is recorded, not resolved"
+  CTX: Whether broader and part-of rows for one pair are refused.
+[2026-11-06] (ruling; DB; id=Owner schema-shape statement 2026-11-06; unit=W2; src=workplan/2026-11-12-bidirectional-pipeline/tasks/T-139-amendment-record.md:17)
+  Q: "we do NOT want to have data joined in cells … or have data stored in the wrong cell"
+  CTX: Schema shape: one value per cell, each fact in the cell that names it.
+[2026-11-12] (reported; DB,TERMS; id=2026-11-12 owner statement; unit=H2; src=commit-messages-owner.txt:18984)
+  Q: record owner statement on abstract parameter grain
+  CTX: Statement on abstract parameter grain; text not in commit
+[2026-11-12] (answer; DB,MODEL; id=OD-39; unit=L4; src=references/project-standards.md:6076; SUPERSEDES=2026-08-28 clause 'Never a population_* link table')
+  Q: Yes, the 2026-11-06 ruling supersedes that clause
+  CTX: Whether the 2026-11-06 link-table ruling supersedes the 2026-08-28 clause 'Never a population_* link table'.
+[2026-11-12] (answer; DB,MODEL; id=OD-39; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/REMEDIATION-WORKPLAN.md:879)
+  Q: Yes, the 2026-11-06 ruling supersedes that clause
+  CTX: Owner selected: the link-table ruling supersedes the clause "Never a population_* link table".
+[~2026-11-12] (reported; DB,SIMPLICITY; id=None; unit=W2; src=workplan/2026-11-12-bidirectional-pipeline/tasks/T-084-unregistered-map-codes.md:23)
+  Q: the owner's "retire in place then"
+  CTX: Owner phrase on retiring rows in place rather than deleting.
+[2026-11-12] (statement; DB,SIMPLICITY; id=None; unit=W2; src=workplan/2026-11-12-bidirectional-pipeline/tasks/T-088-refusal-capture-and-disposition.md:69)
+  Q: "isn't hardcoding necessarily"
+  CTX: Owner line that a rule declared once in a stated place is not hard-coding.
+[2026-11-12] (reported; DB,SIMPLICITY; id=owner 2026-11-12 (seventh); unit=W2; src=workplan/2026-11-12-bidirectional-pipeline/tasks/T-137-units-and-kinds-as-data.md:46)
+  Q: a hard-coded behaviour (owner, 2026-11-12 (seventh))
+  CTX: Reported: the owner called a hand-migrated unit table a hard-coded behaviour.
+[2026-11-13] (reported; DB,PROCESS; id=refusal register statement 4; unit=L4; src=references/project-standards.md:6268)
+  Q: refusals will need to be dynamically typed/categorized and read by something so that we can have a proper register of specific instances of refusals as well as a way to understand them as a class so that we are able to point towards area for resolution
+  CTX: Refusal register, statement 4 (relayed).
+[2026-11-13] (answer; RENDER,DETERMINE; id=OR-14b; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/tasks/T-037-render.md:176)
+  Q: Written by the pass
+  CTX: Owner answer 2026-11-13 on who writes an element page.
+[2026-11-14] (reported; RENDER,EVIDENCE; id=2026-11-14 owner glyph; unit=H2; src=commit-messages-owner.txt:19458)
+  Q: owner glyph for the source warning recorded
+  CTX: Glyph for the source warning
+[2026-11-14] (reported; RENDER; id=2026-11-14 owner correction; unit=H2; src=commit-messages-owner.txt:19463)
+  Q: owner correction of the warning glyph to the Unicode character
+  CTX: Warning glyph corrected to the Unicode character
+[2026-11-14] (reported; RENDER,EVIDENCE; id=2026-11-14 owner correction; unit=H2; src=commit-messages-owner.txt:19468)
+  Q: owner correction — the triangle replaces the circle for grey or unverified
+  CTX: Triangle replaces circle for grey or unverified
+[2026-11-14] (reported; RENDER,EVIDENCE; id=2026-11-14 owner statement; unit=H2; src=commit-messages-owner.txt:19473)
+  Q: owner statement — thin also takes the triangle
+  CTX: Thin takes the triangle
+[2026-11-14] (reported; RENDER,EVIDENCE,DETERMINE; id=OD-63 to OD-66; unit=H2; src=commit-messages-owner.txt:19560; SUPERSEDES=5% working tolerance)
+  Q: OD-63 render shows the four figures as a colour code on the surveyed code bodies; OD-64 triangle for every grey basis; OD-65 every code value has a lens by contextual judgment; OD-66 (a)(b) 2% tolerance everywhere.
+  CTX: Owner answers OD-63 to OD-66 as recorded by the commit
+[2026-11-14] (reported; DB,PROCESS; id=2026-11-14 owner answer; unit=H2; src=commit-messages-owner.txt:19582)
+  Q: owner answer — the lens stays in the judgment stage
+  CTX: Lens of a code value is assigned at recording in the judgment stage
+[2026-11-14] (reported; DB,TERMS; id=2026-11-14 owner statement; unit=H2; src=commit-messages-owner.txt:19592)
+  Q: owner statement — populations coded through the ICF and need lenses
+  CTX: Populations coded through the ICF and need lenses
+[2026-11-14] (ruling; RENDER,DETERMINE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:834)
+  Q: 1. good point. all values when synthesizing and making determinations, but on the render page itself, we just have the minimum, mode, median and maximum colour coding the jurisdiction code bodies that we surveyed for comparison purposes
+  CTX: Which values appear where: all in synthesis, four summary values on render page.
+[2026-11-14] (ruling; RENDER; id=OD-60 default; unit=L5; src=references/project-standards.md:7278)
+  Q: does the prose register's "to be + [value]" survive?** Recommended: keep it for process prose; state values as attributed data.
+  CTX: Default text ratified by "od60 yes": keep to-be form for process prose; values as attributed data
+[2026-11-14] (answer; RENDER,PROCESS; id=OD-60; unit=L5; src=references/project-standards.md:7310)
+  Q: od60 prose register needs to be rewritten according to doctrine mission etc it is stale
+  CTX: Answer to OD-60: prose register status
+[2026-11-14] (answer; RENDER; id=OD-60; unit=L5; src=references/project-standards.md:7312)
+  Q: od60 yes
+  CTX: Second line on OD-60, yes to recommended shape
+[2026-11-14] (reported; RENDER,DETERMINE; id=OD-63 (quoted in OD-90; original at ledger line 7399); unit=L6; src=references/project-standards.md:8719)
+  Q: 1. good point. all values when synthesizing and making determinations, but on the render page itself, we just have the minimum, mode, median and maximum colour coding the jurisdiction code bodies that we surveyed for comparison purposes
+  CTX: Owner's answer on what figures the render page shows: min, mode, median, max colour-coded by jurisdiction body.
+[2026-11-14] (ruling; RENDER,DOCTRINE; id=OD-60; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/OWNER-SHEET-PLAIN.md:187)
+  Q: od60 prose register needs to be rewritten according to doctrine mission etc it is stale
+  CTX: Owner: prose register is stale and must be rewritten from doctrine and mission.
+[2026-11-16] (reported; DB,TERMS; id=2026-11-16 owner deletion; unit=H2; src=commit-messages-owner.txt:19909)
+  Q: ledger entry — owner deletes the medical taxonomy, maps and codes
+  CTX: Owner deletes the medical taxonomy, maps and codes
+[2026-11-16] (instruction; DB,PROCESS; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/PROPAGATION-AND-CONSOLIDATION-ADJUDICATION.md:3)
+  Q: ensure compliance with layer architecture, prioritize long-term integrity of project re provenance and consistency
+  CTX: Owner instruction (2) of 2026-11-16: layer compliance, provenance and consistency first.
+[2026-11-16] (statement; DB,PROCESS; id=Owner question Q2 2026-11-16; unit=W2; src=workplan/2026-11-12-bidirectional-pipeline/tasks/T-130-consolidation-sweep.md:17)
+  Q: "an iterative loop with limited repetitions to ensure exit … so we don't end up with duplicates or near identical topics"
+  CTX: Wanted consolidation behaviour: iterative loop, bounded, no near-duplicate topics.
+[2026-11-16] (statement; DB,PROCESS; id=Owner question Q3 2026-11-16; unit=W2; src=workplan/2026-11-12-bidirectional-pipeline/tasks/T-130-consolidation-sweep.md:17)
+  Q: "systematically perform new passes over already-recorded rows … if the base gets extended"
+  CTX: New passes over recorded rows when the base is extended.
+[2026-11-16] (statement; DB,PROCESS; id=Owner question Q4 2026-11-16; unit=W2; src=workplan/2026-11-12-bidirectional-pipeline/tasks/T-132-drift-detectors-bind.md:17)
+  Q: "how does the pipeline handle propagation in all directions whenever there is a change made to a row"
+  CTX: Propagation of a row change through the pipeline.
+[2026-11-17] (statement; DB,PROCESS; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1139)
+  Q: you have identified missing items. what else exists in pipeline that allows us to work in all directions and systematically perform new passes over already-recorsed rows to ensure that the database codes/terms/etc are consistently applied as well as to append existing rows with more information as required if the base gets extended?
+  CTX: Wants re-pass over recorded rows when base is extended.
+[2026-11-17] (statement; DB; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1142)
+  Q: in fact, how does the pipeline handle propagation in all directions whenever there is a change made to a row or a new row somewhere is made?
+  CTX: Propagation of changes in all directions.
+[2026-11-18] (ruling; DB,MODEL; id=OD-71; unit=OM-11; src=owner-messages-2026-11.txt:1163)
+  Q: then the base grounds itself except for when evidence that allows for new terms/aliases/parameters to be found is pointed to as justification
+  CTX: Base grounds itself; evidence is permitted only as justification (OD-71 per summary at :1196).
+[2026-11-18] (ruling; DB,MODEL; id=OD-71; unit=OM-11; src=owner-messages-2026-11.txt:1165)
+  Q: but this justification should then be absorbed by base and grounded as if it were always there to prevent loops/recursion/sequencing conflicts
+  CTX: Justification is absorbed into base (OD-71 per summary at :1196).
+[2026-11-18] (reported; DB; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1293)
+  Q: ref_id as provenance? sure. but it's ONLY for provenance
+  CTX: Owner restriction on ref_id use in base; summary quote (OD-71).
+[2026-11-18] (ruling; DB,TERMS; id=OD-71; unit=L5; src=references/project-standards.md:7779)
+  Q: then the base grounds itself except for when evidence that allows for new terms/aliases/parameters to be found is pointed to as justification
+  CTX: How base grounds itself except for evidence that allows new terms
+[2026-11-18] (ruling; DB,TERMS; id=OD-71; unit=L5; src=references/project-standards.md:7781)
+  Q: but this justification should then be absorbed by base and grounded as if it were always there to prevent loops/recursion/sequencing conflicts
+  CTX: Justification absorbed by base to prevent loops and sequencing conflicts
+[2026-11-18] (answer; DB,VERIFY; id=OD-71; unit=L5; src=references/project-standards.md:7785)
+  Q: ref_id as provenance? sure. but it's ONLY for provenance
+  CTX: Whether a base row may keep a source ref_id
+[2026-11-18] (ruling; DB; id=OD-71; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/OPEN-DECISIONS-ADJUDICATION-3.md:162)
+  Q: absorbed by base and grounded as if it were always there to prevent loops/recursion/sequencing conflicts
+  CTX: Owner ruling on how evidence that justified a base term is absorbed.
+[2026-11-18] (ruling; DB; id=OD-71; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/OPEN-DECISIONS-ADJUDICATION-3.md:169)
+  Q: ref_id as provenance? sure. but it's ONLY for provenance
+  CTX: Owner on keeping a ref_id beside a base cell.
+[2026-11-18] (statement; DB,VERIFY; id=OD-71; unit=W2; src=workplan/2026-11-12-bidirectional-pipeline/tasks/T-136-base-grounding-absorbed.md:77)
+  Q: "grounded as if it were always there"
+  CTX: How the base holds its own grounding.
+[2026-11-18] (statement; DB,SIMPLICITY; id=OD-71 (owner); unit=W2; src=workplan/2026-11-12-bidirectional-pipeline/tasks/T-137-units-and-kinds-as-data.md:17)
+  Q: "pipeline must not have hard coded behaviours"
+  CTX: Why units and kinds are held as data.
+[2026-11-19] (ruling; DB,TERMS,SCOPE; id=OD-17 (ratified default); unit=L5; src=references/project-standards.md:7987)
+  Q: OD-17: the corrected contract is ratified (the owner's act; its condition, T-022 merged, is met)
+  CTX: Default resolution ratified by "Sure, append. Ratify all.": corrected contract ratified
+[2026-11-19] (ruling; DB,TERMS,SCOPE; id=OD-46 (ratified default); unit=L5; src=references/project-standards.md:7990)
+  Q: OD-46: admit as declared, scoped-out codes (the adjudication's recommended default, ratified)
+  CTX: Default resolution ratified by "Sure, append. Ratify all.": scoped-out codes admission
+[2026-11-19] (ruling; DB,TERMS,SCOPE; id=OD-47 (ratified default); unit=L5; src=references/project-standards.md:7993)
+  Q: OD-47: the document's stated audience judged per item by context, the audience words quoted (the adjudication's recommended default, ratified)
+  CTX: Default resolution ratified by "Sure, append. Ratify all.": audience of a document judged per item
+[2026-11-19] (ruling; DB,TERMS,SCOPE; id=OD-48 (ratified default); unit=L5; src=references/project-standards.md:7996)
+  Q: OD-48: whom it is for (the adjudication's recommended default, ratified)
+  CTX: Default resolution ratified by "Sure, append. Ratify all.": whom a provision is for
+[2026-11-19] (ruling; DB,TERMS,SCOPE; id=OD-51 (ratified default); unit=L5; src=references/project-standards.md:7999)
+  Q: OD-51: yes, on retrieved proof of authorship (the adjudication's recommended default, ratified)
+  CTX: Default resolution ratified by "Sure, append. Ratify all.": authorship proof
+[2026-11-19] (ruling; DB,TERMS,SCOPE; id=OD-52 (ratified default); unit=L5; src=references/project-standards.md:8002)
+  Q: OD-52: names the term; the contrast provision is separate (the adjudication's recommended default, ratified)
+  CTX: Default resolution ratified by "Sure, append. Ratify all.": term versus contrast provision
+[2026-11-19] (ruling; DB,TERMS,SCOPE; id=OD-54 (ratified default); unit=L5; src=references/project-standards.md:8005)
+  Q: OD-54: into the register, replayed through the writer
+  CTX: Default resolution ratified by "Sure, append. Ratify all.": register replay through the writer
+[2026-11-19] (ruling; DB,TERMS,SCOPE; id=OD-62 (ratified default); unit=L5; src=references/project-standards.md:8009)
+  Q: OD-62: no rename (the registered default)
+  CTX: Default resolution ratified by "Sure, append. Ratify all.": rename best practice to ideal
+[2026-11-19] (ruling; DB,TERMS,SCOPE; id=OD-67 (ratified default); unit=L5; src=references/project-standards.md:8013)
+  Q: OD-67: yes, one answer on the full list, VES withheld (the adjudication's recommended default, ratified)
+  CTX: Default resolution ratified by "Sure, append. Ratify all.": population-to-ICF rows
+[2026-11-19] (ruling; DB,TERMS,SCOPE; id=OD-69 (ratified default); unit=L5; src=references/project-standards.md:8016)
+  Q: OD-69: a concept's topic area; the list is not fixed; held as rows extended by data with a warrant
+  CTX: Default resolution ratified by "Sure, append. Ratify all.": topic areas as rows
+[2026-11-19] (ruling; DB,TERMS,SCOPE; id=OD-71 (ratified default); unit=L5; src=references/project-standards.md:8020)
+  Q: OD-71: the absorbed grounding holds the locator and the words the base cell asserts were found, as far as a base refusal reads them; `direction_ref_id` and `term_aliases.observation_id` become provenance only or are dropped; an absorbed phrase with a URL and a page or clause is attested
+  CTX: Default resolution ratified by "Sure, append. Ratify all.": absorbed grounding content
+[2026-11-19] (ruling; DB,TERMS,SCOPE; id=OD-72 (ratified default); unit=L5; src=references/project-standards.md:8023)
+  Q: OD-72: an appearance is one attested occurrence; CSA or ISO wins, then the count; an exact tie shows the label and a judge is owed; a named judge's pick overrides; no form shows the label; a concept with no attested English instrument form of an in-scope jurisdiction is counted across its attested forms in every language
+  CTX: Default resolution ratified by "Sure, append. Ratify all.": displayed name rule
+[2026-11-19] (ruling; DB,SCOPE; id=item 15 ratified; unit=L5; src=references/project-standards.md:8027)
+  Q: the text may enter git history; showing it stays forbidden.
+  CTX: Retained clause text in git history (licensing default) ratified with the rest
+[2026-11-19] (reported; DB,SIMPLICITY; id=OD-71 (quoted in OD-110; ratification entry near ledger line 8019); unit=L6; src=references/project-standards.md:9019)
+  Q: `direction_ref_id` and `term_aliases.observation_id` become provenance only or are dropped
+  CTX: Owner-ratified wording on two columns becoming provenance only or dropped.
+[2026-11-20] (reported; DB,DETERMINE; id=2026-11-20 owner ruling; unit=H2; src=commit-messages-owner.txt:21243)
+  Q: record the owner's ruling on the identity, need and ICF triples
+  CTX: Ruling on identity, need and ICF triples
+[2026-11-20] (statement; DB,SIMPLICITY; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1424)
+  Q: shouldn't we just write all of this to gaps table because we already have tools pointed there
+  CTX: Use the existing gaps table as the register.
+[2026-11-20] (instruction; DB; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1427)
+  Q: file all in gap table
+  CTX: File unresolved issues in the gaps table.
+[2026-11-20] (instruction; DB,PROCESS; id=Owner instruction 2026-11-20; unit=P1; src=pr-corpus.txt:10687)
+  Q: issues are filed in the `gaps` table, and a gap carries its resolution and where the solution came from
+  CTX: Owner instruction on filing issues as gaps with resolution pointers (PR #241)
+[2026-11-20] (instruction; DB,PROCESS; id=Owner instruction 2026-11-20; unit=P1; src=pr-corpus.txt:10720)
+  Q: file all in gap table
+  CTX: Owner instruction to file every unresolved tooling issue as a gaps row (PR #242)
+[2026-11-20] (instruction; DB,PROCESS,SIMPLICITY; id=2026-11-20 issues filed in gaps; unit=L5; src=references/project-standards.md:8086)
+  Q: shouldn't we just write all of this to gaps table because we already have tools pointed there
+  CTX: Where to file unresolved issues
+[2026-11-20] (instruction; DB,PROCESS; id=2026-11-20 issues filed in gaps; unit=L5; src=references/project-standards.md:8088)
+  Q: file all in gap table
+  CTX: Where to file unresolved issues
+[2026-11-20] (instruction; DB; id=2026-11-20 issues filed in gaps; unit=L5; src=references/project-standards.md:8090)
+  Q: add a resolved column and a solution provenance column or something
+  CTX: Whether gaps carry resolved and solution provenance columns
+[2026-11-20] (instruction; DB,SIMPLICITY; id=2026-11-20 issues filed in gaps; unit=L5; src=references/project-standards.md:8092)
+  Q: unless we already have a table that links accordingly for the
+  CTX: Add column only unless an existing table already links (message cut off)
+[2026-11-20] (answer; DB,VERIFY; id=GAP-368; unit=L5; src=references/project-standards.md:8249)
+  Q: GAP-368: Yes, you can correct in place.
+  CTX: Whether qualitative value cells may be corrected in place
+[2026-11-20] (instruction; DB,PROCESS; id=None; unit=W2; src=workplan/2026-11-12-bidirectional-pipeline/tasks/T-144-gap-resolution-columns.md:17)
+  Q: "add a resolved column and a solution provenance column or something ... unless we already have a table that links accordingly"
+  CTX: Owner instruction on recording how a gap is resolved.
+[2026-11-21] (reported; DB,PROCESS; id=2026-11-21 owner statement; unit=H2; src=commit-messages-owner.txt:21357)
+  Q: owner statement on hand-corrected qualitative cells
+  CTX: Hand-corrected qualitative cells
+[2026-11-21] (reported; DB,TERMS; id=2026-11-21 owner answer; unit=H2; src=commit-messages-owner.txt:21377)
+  Q: the owner's answer on body-function codes
+  CTX: Body-function codes
+[2026-11-21] (reported; DB,TERMS; id=2026-11-21 owner answer; unit=H2; src=commit-messages-owner.txt:21382)
+  Q: the owner's answer that need-side environmental rows count as ICF coverage
+  CTX: Need-side environmental rows count as ICF coverage
+[2026-11-21] (instruction; DB,PROCESS,SIMPLICITY; id=2026-11-21 GAP-368; unit=L5; src=references/project-standards.md:8270)
+  Q: I think GAP-368 points towards Claude having permission to hand edit as required for specific columns
+  CTX: Permission for Claude to hand edit specific columns
+[2026-11-21] (instruction; DB,SIMPLICITY,PROCESS; id=2026-11-21 GAP-368; unit=L5; src=references/project-standards.md:8272)
+  Q: We don't need a tool for many qualitative judgments/corrections because Claude IS a tool. We just need to ensure that you make transparent and record your hand fixes
+  CTX: Whether tools are needed for qualitative corrections; record hand fixes
+[2026-11-28] (answer; DB,MODEL,TERMS; id=Owner answer 2026-11-28 (GAP-070); unit=L6; src=references/project-standards.md:9077)
+  Q: TERM-090 could work
+  CTX: Tentative first reply on whether TERM-090 serves for a per-flight rise; ledger says the option selection is what is recorded as the ruling.
+[2026-11-28] (reported; DB,MODEL,TERMS; id=Owner answer 2026-11-28 (GAP-070); unit=L6; src=references/project-standards.md:9078)
+  Q: (b) Mint a per-flight rise term
+  CTX: Owner's selection of option (b) when asked which to record for GAP-070 (a selection, not typed words).
+[2026-11-28] (correction; DB,PROCESS,MODEL; id=Owner statements 2026-11-28 (third); unit=L6; src=references/project-standards.md:9094)
+  Q: it's why judgment needs to be performed upon logged evidence, and evidence shouldn't be getting refused because it doesn't have a classification yet because there's another phase that can do that in supplement
+  CTX: Evidence must not be refused at recording for lacking a classification; judgment supplies it.
+[2026-11-28] (statement; DB,PROCESS,SCOPE; id=Owner statements 2026-11-28 (third); unit=L6; src=references/project-standards.md:9096)
+  Q: This is a mission critical requirement as it appears that it will have huge impacts upon recording research and preventing refusals
+  CTX: Marks the automatic domain-to-groups connection and no-refusal-for-classification as mission critical.
+[2026-11-28] (ruling; DB,MODEL,EVIDENCE; id=Owner statements 2026-11-28 (third); unit=L6; src=references/project-standards.md:9097)
+  Q: If evidence is not able to log the domain by itself when recording information, then it still needs to be approved so that the judgment phase can properly assign the domain and consequently the relevant groups
+  CTX: Evidence lacking a domain is still approved; judgment assigns the domain and relevant groups.
+[2026-11-28] (ruling; DB,EVIDENCE,PROCESS; id=Owner statement 2026-11-28 (fifth); unit=L6; src=references/project-standards.md:9108)
+  Q: Where evidence is unable to determine for itself, the judgment phase will adjudicate the missing domains/values/relationships/etc and thereby determine admissible
+  CTX: Judgment supplies what evidence cannot determine, and thereby admissibility.
+[2026-11-28] (statement; DB,SCOPE; id=Owner statement 2026-11-28 (sixth) follow-up; unit=L6; src=references/project-standards.md:9116)
+  Q: Again, mission critical
+  CTX: Follow-up marking the fifth and sixth statements mission critical.
+[2026-12-02] (reported; DB,PROCESS; id=OD-123; unit=H2; src=commit-messages-owner.txt:21593)
+  Q: record owner answer to OD-123, hand fixes cover qualitative cells and logged failed writes
+  CTX: Hand fixes cover qualitative cells and logged failed writes
+[2026-12-02] (answer; DB,PROCESS; id=OD-123; unit=G1; src=governance/glossary.md:229)
+  Q: fixed by hand is qualitative or for failed writes, the latter of which needs logging for future correction to tool
+  CTX: How far "fixed by hand" reaches
+[2026-12-02] (instruction; DB,PROCESS; id=Owner answer 2026-12-02 — OD-123 (how far "fixed by hand" reaches); unit=OM-12; src=owner-messages-2026-12.txt:17)
+  Q: fixed by hand is qualitative or for failed writes, the latter of which needs logging for future correction to tool
+  CTX: What 'fixed by hand' covers: qualitative fixes or failed writes, the latter logged for tool correction.
+[2026-12-02] (instruction; RENDER,PROCESS; id=Owner statements 2026-12-02 and 2026-12-04 — the ramp render pilot (a test case); unit=OM-12; src=owner-messages-2026-12.txt:314)
+  Q: Session start. Pilot a rendering of ramp. Log all I/O/null/etc events for auditing
+  CTX: Opening instruction of the ramp render pilot session.
+[2026-12-02] (instruction; RENDER,RESEARCH,PROCESS; id=None; unit=OM-12; src=owner-messages-2026-12.txt:317)
+  Q: Please run all ramp evidence through full pipeline for this exercise. Please address all gaps for this exercise on a provisional basis in the scratch database. Please refer to previous renderings for precedent in organization.
+  CTX: Run ramp evidence through every stage; address gaps provisionally in scratch; follow earlier renderings for organisation.
+[2026-12-02] (instruction; RENDER; id=None; unit=OM-12; src=owner-messages-2026-12.txt:320)
+  Q: Show me as an artifact
+  CTX: How the pilot render is to be shown.
+[2026-12-02] (correction; RENDER,DETERMINE; id=None; unit=OM-12; src=owner-messages-2026-12.txt:323)
+  Q: This artifact isn't useable. Where is the reference to precedent work? Why aren't we using tables, accordions, popups? Why aren't we providing filters? Why aren't we showing the best practice re most accommodating as the headliner, etc?
+  CTX: Rejection of the first ramp render: no precedent, tables, accordions, popups, filters or most-accommodating headline.
+[2026-12-02] (instruction; RENDER,PROCESS; id=None; unit=OM-12; src=owner-messages-2026-12.txt:326)
+  Q: Pass off to Opus for a critical adjudication of this webpage for useability, applicability for designers/architects, usefulness, organization of information, clarity of presentation, graphic design quality, etc etc.
+  CTX: Ask for an Opus critique of the rendered page across usability, audience, organisation and design.
+[2026-12-02] (answer; RENDER,DOCTRINE; id=None; unit=OM-12; src=owner-messages-2026-12.txt:338)
+  Q: Yes, add the disclaimer and convergence line.
+  CTX: Answer to a proposal to add the thinking-tool disclaimer and a convergence line to the rendered page.
+[2026-12-02] (correction; RENDER; id=None; unit=OM-12; src=owner-messages-2026-12.txt:341)
+  Q: From a graphic design perspective, isn't that very difficult to identify salient information? It is an overload. Shouldn't there be accordions and pop-ups? Where are the user experience design techniques that help clarify and present information?
+  CTX: Criticism that the rebuilt page overloads the reader and lacks accordions and UX techniques.
+[~2026-12-02] (instruction; RENDER,DETERMINE; id=None; unit=OM-12; src=owner-messages-2026-12.txt:398)
+  Q: Please develop a ramp specification then for rendering.
+  CTX: Ramp pilot: develop a ramp specification for rendering. (quoted in a compaction summary, no own header)
+[~2026-12-02] (instruction; RENDER; id=None; unit=OM-12; src=owner-messages-2026-12.txt:402)
+  Q: Mobile friendlt
+  CTX: Page must be mobile friendly. (quoted in a compaction summary, no own header)
+[~2026-12-02] (correction; RENDER,PROCESS; id=None; unit=OM-12; src=owner-messages-2026-12.txt:404)
+  Q: You also need to see how judgment, synthesis, specification, and rendering all apply to it!
+  CTX: Correction: the ramp pilot must exercise the later stages too. (quoted in a compaction summary, no own header)
+[~2026-12-02] (instruction; RENDER,PROCESS; id=None; unit=OM-12; src=owner-messages-2026-12.txt:412)
+  Q: Please organize and unify the Opus findings as well as your most recent readings, plan out how to rebuild the artifact, then do so
+  CTX: Combine Opus findings and readings, plan, and rebuild the artifact. (quoted in a compaction summary, no own header)
+[~2026-12-02] (correction; RENDER; id=None; unit=OM-12; src=owner-messages-2026-12.txt:414)
+  Q: What about our previous attempts at rendering pages that should be in the repository?
+  CTX: Asks why earlier page renderings in the repository were not used. (quoted in a compaction summary, no own header)
+[~2026-12-02] (instruction; RENDER,MODEL; id=None; unit=OM-12; src=owner-messages-2026-12.txt:416)
+  Q: If we are prioritizing things like "access needs versus functional codes versus population identity", "universal versus population versus individual", "advocate vs disabled user vs architect/designer vs therapist vs policymaker", shouldn't we be allowing for our pages to be filtered and organized by those accordingly?
+  CTX: Pages should be filtered by disability lens, design scale and reader role. (quoted in a compaction summary, no own header)
+[~2026-12-02] (instruction; RENDER; id=None; unit=OM-12; src=owner-messages-2026-12.txt:417)
+  Q: remember dimensions.com design precedent, and you need to use far more from previous attempts for this project re page rendering esp re accordions/popups/outlines/colour coding etc
+  CTX: Use dimensions.com precedent and far more of earlier page-rendering attempts. (quoted in a compaction summary, no own header)
+[2026-12-02] (correction; RENDER; id=None; unit=OM-12; src=owner-messages-2026-12.txt:439)
+  Q: i don't think this webpage passes the computer accessibility stuff, and i definitely don't want it to be some harsh black and white thing
+  CTX: Rendered page fails computer accessibility and must not be harsh black and white.
+[2026-12-02] (correction; RENDER,PROCESS; id=None; unit=OM-12; src=owner-messages-2026-12.txt:442)
+  Q: If you were to return to the previous renditions of pages throughout repository history as well as review https://github.com/jordanelias/guidebook/tree/main/_archived/site etc you will find stuff you are missing
+  CTX: Owner points to repository history and _archived/site as holding rendering precedent being ignored.
+[~2026-12-02] (correction; RENDER; id=None; unit=OM-12; src=owner-messages-2026-12.txt:452)
+  Q: i REALLY dislike the amount of text clutter
+  CTX: Complaint about text clutter on the rebuilt page. (quoted in a compaction summary, no own header)
+[~2026-12-02] (instruction; RENDER,SCOPE; id=None; unit=OM-12; src=owner-messages-2026-12.txt:452)
+  Q: we have to CURATE what we show
+  CTX: Principle for the page: curate what is shown. (quoted in a compaction summary, no own header)
+[~2026-12-02] (instruction; RENDER; id=None; unit=OM-12; src=owner-messages-2026-12.txt:452)
+  Q: tbf i want it less bone/yellow
+  CTX: Colour preference for the page, same message as the colour-coding question. (quoted in a compaction summary, no own header)
+[~2026-12-02] (correction; RENDER; id=None; unit=OM-12; src=owner-messages-2026-12.txt:452)
+  Q: this amount of visual contrast is painful
+  CTX: Complaint about page contrast. (quoted in a compaction summary, no own header)
+[~2026-12-02] (instruction; RENDER,MODEL; id=None; unit=OM-12; src=owner-messages-2026-12.txt:499)
+  Q: https://github.com/jordanelias/guidebook/blob/main/_archived/parts/_archived/v10-predraft-2026-04-23/part04.md this may have clues too about what to icnlude for an item
+  CTX: Points to archived part04 for what an item page should include. (quoted in a compaction summary, no own header)
+[~2026-12-02] (correction; RENDER; id=None; unit=OM-12; src=owner-messages-2026-12.txt:510)
+  Q: where is the colour coding that was from this one and might be in guidebook.css on repository
+  CTX: Asks for earlier colour coding (with e-08 screenshot) from guidebook.css. (quoted in a compaction summary, no own header)
+[2026-12-02] (instruction; RENDER,PROCESS; id=None; unit=OM-12; src=owner-messages-2026-12.txt:536)
+  Q: pass to Opus for another adversarial graphic design/user interface critique based upon modern best practices for navigating repositories of information/dense data as well as web accessibility standards and precedents like dimensions.com
+  CTX: Second adversarial Opus critique of the page design.
+[2026-12-02] (instruction; RENDER; id=None; unit=OM-12; src=owner-messages-2026-12.txt:539)
+  Q: Recreate accordingly
+  CTX: Rebuild the page from the second critique.
+[2026-12-02] (statement; DB,SIMPLICITY; id=None; unit=OM-12; src=owner-messages-2026-12.txt:579)
+  Q: how much duplication and therefore conflict is there between the 'base' section of database versus the repository?l
+  CTX: Asks about duplication and conflict between base tables and repository documents.
+[2026-12-02] (correction; DB,LANGUAGE; id=Owner statements 2026-12-02 — base jurisdictions carry the country name; the in-scope set is confirmed, and ISO, UN and EU are in it; unit=OM-12; src=owner-messages-2026-12.txt:588)
+  Q: wtf base jurisdictions needs to have actual country name
+  CTX: Correction after listing base jurisdictions: they need real country names.
+[2026-12-02] (ruling; DB,PROCESS,SIMPLICITY; id=Owner answer 2026-12-02 (OD-123); unit=L6; src=references/project-standards.md:9211; SUPERSEDES=OD-123's recommendation (a) and its MEANWHILE; OD-118's 'No verification field is hand-written' and OD-122(a)'s qualitative-cells scope, as to scope only)
+  Q: fixed by hand is qualitative or for failed writes, the latter of which needs logging for future correction to tool
+  CTX: Answers how far 'fixed by hand' reaches: qualitative cells or failed writes, logged for tooling correction.
+[2026-12-02] (ruling; DB,PROCESS; id=OD-129 option (a), the recommended default ratified by the owner at 9323; unit=L6; src=references/project-standards.md:9271)
+  Q: (a) A failed write is correct content that a writer cannot take for a reason other than the rule it enforces (no field, no verb, the wrong key grain: GAP-383, GAP-371, GAP-044, T-123); a refusal of content that breaks a rule is corrected at the call and never hand-written.
+  CTX: Content of the default the owner ratified: definition of a failed write versus a refusal.
+[2026-12-02] (ruling; DB,VERIFY,PROCESS; id=OD-129 option (a) recommended consequences, ratified by the owner at 9323; unit=L6; src=references/project-standards.md:9272)
+  Q: Under it these are never hand-written: a vocabulary value outside a CHECK, an identifier, a computed column, an `adversarial_passes` or findings row, an owner-approval reference; a bibliographic or verification value is hand-written only from a logged payload, with `retrieval_log.py --verify-authors` re-run.
+  CTX: Content of the default the owner ratified: what is never hand-written.
+[2026-12-02] (correction; DB,TERMS,LANGUAGE; id=Owner statements 2026-12-02 (base jurisdictions); unit=L6; src=references/project-standards.md:9429)
+  Q: wtf base jurisdictions needs to have actual country name
+  CTX: Complaint that base_jurisdictions holds codes only; needs actual country names.
+[2026-12-02] (correction; RENDER,DOCTRINE; id=Owner statements 2026-12-02 and 2026-12-04 (ramp render pilot); unit=L6; src=references/project-standards.md:9474)
+  Q: i don't think this webpage passes the computer accessibility stuff, and i definitely don't want it to be some harsh black and white thing
+  CTX: Reaction to the ramp pilot page: fails accessibility, too harsh black and white.
+[2026-12-02] (correction; RENDER; id=Owner statements 2026-12-02 and 2026-12-04 (ramp render pilot); unit=L6; src=references/project-standards.md:9475)
+  Q: this amount of visual contrast is painful
+  CTX: Reaction to the pilot page's visual contrast.
+[2026-12-02] (correction; RENDER; id=Owner statements 2026-12-02 and 2026-12-04 (ramp render pilot); unit=L6; src=references/project-standards.md:9476)
+  Q: i REALLY dislike the amount of text clutter
+  CTX: Reaction to the pilot page's text clutter.
+[2026-12-02] (instruction; RENDER,GOAL; id=Owner statements 2026-12-02 and 2026-12-04 (ramp render pilot); unit=L6; src=references/project-standards.md:9477)
+  Q: we have to CURATE what we show
+  CTX: Standing instruction: pages show curated content.
+[2026-12-02] (instruction; RENDER,MODEL; id=Owner statements 2026-12-02 and 2026-12-04 (ramp render pilot); unit=L6; src=references/project-standards.md:9478)
+  Q: If we are prioritizing things like "access needs versus functional codes versus population identity", "universal versus population versus individual", "advocate vs disabled user vs architect/designer vs therapist vs policymaker", shouldn't we be allowing for our pages to be filtered and organized by those accordingly?
+  CTX: Asks that pages be filtered and organised by lens, scope and audience role.
+[2026-12-02] (instruction; RENDER,PROCESS; id=Owner statements 2026-12-02 and 2026-12-04 (ramp render pilot); unit=L6; src=references/project-standards.md:9479)
+  Q: remember dimensions.com design precedent, and you need to use far more from previous attempts for this project re page rendering esp re accordions/popups/outlines/colour coding etc
+  CTX: Use dimensions.com precedent and earlier rendering attempts: accordions, popups, outlines, colour coding.
+[2026-12-02] (correction; RENDER; id=Owner statements 2026-12-02 and 2026-12-04 (ramp render pilot); unit=L6; src=references/project-standards.md:9480)
+  Q: tbf i want it less bone/yellow
+  CTX: Colour reaction: wants the page less bone or yellow.
+[2026-12-02] (correction; RENDER,PROCESS; id=Owner statements 2026-12-02 and 2026-12-04 (ramp render pilot); unit=L6; src=references/project-standards.md:9481)
+  Q: What about our previous attempts at rendering pages that should be in the repository?
+  CTX: Pointer that earlier rendering attempts should be in the repository and used.
+[~2026-12-04] (instruction; RENDER,SCOPE; id=PS:9483; unit=G1; src=governance/glossary.md:41)
+  Q: Treat this ramp specification draft as provisional only
+  CTX: Status of the ramp test page
+[2026-12-04] (ruling; RENDER,TERMS; id=ledger 2026-12-02 and 2026-12-04; unit=G1; src=governance/glossary.md:64)
+  Q: Advocate is a reader role.
+  CTX: Whether advocate is a reader role in the ramp render pilot
+[2026-12-04] (instruction; RENDER,PROCESS,DETERMINE; id=None; unit=OM-12; src=owner-messages-2026-12.txt:597)
+  Q: Send to Opus to identify all lessons, rules, findings and everything else relevant that can be deployed for future sessions. Treat this ramp specification draft as provisional only, ie it was only a test case to help find more rules.
+  CTX: Ramp specification draft is only a test case; harvest rules and lessons from it.
+[2026-12-04] (instruction; RENDER,DETERMINE,PROCESS; id=Owner statements 2026-12-02 and 2026-12-04 (ramp render pilot); unit=L6; src=references/project-standards.md:9483)
+  Q: Treat this ramp specification draft as provisional only, ie it was only a test case to help find more rules.
+  CTX: The ramp pilot determinations and page are provisional test cases, not findings.
+[2026-12-04] (ruling; RENDER,MODEL; id=Owner statements 2026-12-02 and 2026-12-04 (ramp render pilot); unit=L6; src=references/project-standards.md:9483)
+  Q: Advocate is a reader role.
+  CTX: Answer to lessons review: advocate is a reader role.
+[2026-12-04] (answer; RENDER,EVIDENCE; id=Owner statements 2026-12-02 and 2026-12-04 (ramp render pilot); unit=L6; src=references/project-standards.md:9483)
+  Q: Yes, use colour chips.
+  CTX: Answer to lessons review: colour chips are allowed on pages.
+[2026-12-04] (ruling; RENDER,MODEL; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md:243)
+  Q: Advocate is a reader role.
+  CTX: Owner on the reader roles for page rendering.
+[2026-12-04] (answer; RENDER; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md:258)
+  Q: Yes, use colour chips.
+  CTX: Owner answer on colouring tier and evidence-state chips.
+[~2026-12-06] (reported; DB,MODEL,PROCESS; id=OD-24; unit=S3; src=sessions/session_2026-12-06-acoustics-research.md:14)
+  Q: under the OD-24 delegation
+  CTX: OD-24 delegation: sessions may mint quantity kinds such as sound_level under the owner's delegation.
+[2026-12-07] (ruling; DB,PROCESS; id=2026-12-07 spot repairs (AMENDS rule 3); unit=H1; src=CLAUDE.md:107; SUPERSEDES=CLAUDE.md rule 3 (never write guidebook.db directly))
+  Q: spot repairs can touch canonical database though? we just have to log what we spot repaired to pass on for future tool correction
+  CTX: Spot repairs may touch the canonical DB if logged. First in 8f279b40 (2026-12-14).
+[2026-12-07] (reported; DB,PROCESS; id=2026-12-07 owner ruling; unit=H2; src=commit-messages-owner.txt:21677)
+  Q: owner ruling on spot repairs recorded in the rules ledger
+  CTX: Spot repairs to the canonical database allowed with a log
+[2026-12-07] (reported; DB,PROCESS; id=2026-12-07 spot-repair statement; unit=H2; src=commit-messages-owner.txt:21825)
+  Q: rule 3 AMENDED by the owner's 2026-12-07 spot-repair statement
+  CTX: CLAUDE.md rule 3 marked amended by the owner statement permitting spot repairs
+[2026-12-07] (ruling; DB,PROCESS; id=ledger 2026-12-07 spot repairs; unit=G1; src=governance/glossary.md:229)
+  Q: spot repairs can touch canonical database though? we just have to log what we spot repaired to pass on for future tool correction
+  CTX: Whether spot repairs may touch the canonical database; amends CLAUDE.md rule 3
+[2026-12-07] (ruling; DB,PROCESS; id=Owner statement 2026-12-07 — spot repairs may reach the canonical database, logged for later tool correction; unit=OM-12; src=owner-messages-2026-12.txt:1009; SUPERSEDES=CLAUDE.md :: rule 3 (Never write data/guidebook.db directly))
+  Q: spot repairs can touch canonical database though? we just have to log what we spot repaired to pass on for future tool correction
+  CTX: Whether spot repairs may touch the canonical database; the owner says yes with logging. Repeated at lines 1030 and 1045.
+[2026-12-07] (instruction; DB,PROCESS; id=None; unit=OM-12; src=owner-messages-2026-12.txt:1027)
+  Q: send to Opus to spot repair as required while we ensure that we log all spot repairs for provenance in auditing
+  CTX: Opus performs needed spot repairs while every spot repair is logged; repeated at line 1042.
+[2026-12-07] (instruction; DB,PROCESS; id=None; unit=OM-12; src=owner-messages-2026-12.txt:1048)
+  Q: and then migration for the repairs
+  CTX: Spot repairs reach canonical database via a migration.
+[2026-12-07] (correction; DB,MODEL; id=None; unit=OM-12; src=owner-messages-2026-12.txt:1066)
+  Q: so we have nothing in our database as to how to handle non-quantitative figures?
+  CTX: Challenges the database's lack of handling for non-quantitative content.
+[2026-12-07] (ruling; DB,PROCESS; id=CLAUDE.md rule 3 AMENDED; unit=P1; src=pr-corpus.txt:11297)
+  Q: Owner ruling of 2026-12-07 (rules ledger): spot repairs may reach the canonical database if logged for tool correction; they reach it by data migration, never by editing the file.
+  CTX: Owner ruling on spot repairs (PR #261); the owner's quoted words are in CLAUDE.md rule 3
+[2026-12-07] (ruling; DB,PROCESS; id=Owner statement 2026-12-07 (spot repairs); unit=L6; src=references/project-standards.md:9504; SUPERSEDES=CLAUDE.md rule 3 sentence 'Never write data/guidebook.db directly. Migrations only:')
+  Q: spot repairs can touch canonical database though? we just have to log what we spot repaired to pass on for future tool correction
+  CTX: Spot repairs may reach the canonical database if logged for later tool correction; amends CLAUDE.md rule 3.
+[2026-12-07] (ruling; DB,PROCESS; id=owner statement 2026-12-07 (CLAUDE.md rule 3 amended); unit=S3; src=sessions/session_2026-12-06-acoustics-research.md:77; SUPERSEDES=CLAUDE.md rule 3 and rule 10 bans on hand SQL (for spot repairs of a session's own rows))
+  Q: spot repairs can touch canonical database though? we just have to log what we spot repaired to pass on for future tool correction
+  CTX: Owner statement relayed by the orchestrator: spot repairs may touch the canonical database if logged for future tool correction.
+[2026-12-07] (reported; DB,PROCESS; id=owner statement 2026-12-07; unit=S3; src=sessions/session_2026-12-07-visual-aids-wayfinding-spot-repair.md:4)
+  Q: ruled afterwards that spot repairs may reach the canonical database provided what was repaired is logged for later tool correction
+  CTX: Recorder's account of the owner's ruling allowing spot repairs to reach the canonical database if logged.
+[2026-12-09] (ruling; DB,MODEL; id=Owner statement 2026-12-09 — a provision's content is evidence; add a column if need be; unit=OM-12; src=owner-messages-2026-12.txt:1109)
+  Q: ...it's evidence? just add a column if need be?
+  CTX: Reply to a recorded gap that a provision's content has no home; the owner says it is evidence and a column may be added.
+[2026-12-09] (answer; DB,MODEL,EVIDENCE; id=Owner statement 2026-12-09; unit=L6; src=references/project-standards.md:9721)
+  Q: it's evidence? just add a column if need be?
+  CTX: Replies to where a provision's content lives: it is evidence, add a column if needed.
+[2026-12-14] (answer; DB,EVIDENCE; id=OD-140; unit=H2; src=commit-messages-owner.txt:21917)
+  Q: Owner answers 2026-12-14 (third), "1 Yes, build change 2 Yes".
+  CTX: Owner answer to two numbered proposals on context lens links and thin marker
+[2026-12-14] (answer; DB,PROCESS; id=Owner answers 2026-12-14 (third) — the context tier limit is removed; thin starts from evidence of absence in the repository; the crosswalk proposes links (OD-140); unit=OM-12; src=owner-messages-2026-12.txt:1593)
+  Q: 1 Yes, build change 2 Yes
+  CTX: Approval to build the context-link and thin-marker change and to propose links from identity-need-ICF triples. (quoted in a compaction summary, no own header)
+[2026-12-14] (instruction; DB,EVIDENCE; id=Owner answers 2026-12-14 (third) (OD-140); unit=L6; src=references/project-standards.md:9918; SUPERSEDES=the writer's refusal of basis 'context' below tier 4)
+  Q: 1 Remove this tier limit.
+  CTX: Remove the writer's tier limit on contextual lens links.

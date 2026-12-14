@@ -1021,6 +1021,17 @@ checks:
   basis: cross_stage/doctrine-currency
   cost: fast
   min_items: 1
+- id: owner_rulings_guide_audit
+  cmd:
+  - python3
+  - scripts/audit/owner_rulings_guide_audit.py
+  battery: governance
+  kinds:
+  - governance
+  level: blocking
+  basis: cross_stage/doctrine-currency
+  cost: fast
+  min_items: 1
 - id: retired_vocabulary_audit_selftest
   cmd:
   - python3

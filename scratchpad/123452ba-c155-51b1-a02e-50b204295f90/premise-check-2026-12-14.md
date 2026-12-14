@@ -21,12 +21,16 @@ not change with language; the lens rule (at least one of three) holds.
 
 1. **INVERTED, evidence/judgment.** One `amend-source` call moved statutory code REF-01010 from tier 6 to tier 1; a
    free-text warrant made a source Co-1 with no co-producer row (judgment J3a/J3b).
-2. **INVERTED, render.** English renderings attached to 10 of the 36 figures behind the test determination are the English
-   of a different sentence; the agent counts 39 such rows corpus-wide by stored hash. *Checked here, not confirmed:* a
-   recomputation (assuming rowid key and SHA-256 of the text) found 40 of 142 checkable live rows disagreeing; the
-   method is my assumption, not the project's.
-3. **INVERTED, research.** `db.py cell_status` counts a search as "examined, empty" when nothing was admitted, not when
-   nothing was found. *Checked here:* 228 of 342 non-deferred searches found results and admitted none.
+2. **DEPARTS, evidence/base (found at render).** Translations point at the wrong rows. Re-checked with the project's own method
+   (`dbcore.read_cell` and `db.py translation_sha256`): every mismatching current row has status `translated`, none is `reviewed`,
+   and each stored hash equals the hash of a different extraction's cell. Cause: a merge that renumbered extraction ids
+   (commit 7c1bdeea) did not update `translations.source_row_key`, a text pointer with no foreign key: a missed caller sweep
+   (rule 4). The only display path already shows reviewed rows only and nulls an original whose hash changed. Re-derive the
+   count rather than trust one: group `translations` by current, status and hash match.
+3. **DEPARTS, research.** `db.py cell_status` counts a search as "examined, empty" when nothing was admitted, not when
+   nothing was found. *Checked here:* most non-deferred searches that found results admitted none (count
+   `search_executions` where `deferred_reason` is null, `results_found > 0` and `coalesce(results_admitted, 0) = 0`). The
+   OD-138(4) gap in the ledger is a sibling: a search classed `query_shape_failure` is also counted empty.
 4. **DEPARTS, specification and pipeline.** For parameters with no recorded direction of benefit, the engine writes
    "stated ●" or "provisional" with no value and no gap (11 of 23 computed answers at ● with no value; 21 of 23 with
    no value). Only 3 of 21 parameters carry a direction; query: `select count(*) from base_parameters where
@@ -35,7 +39,7 @@ not change with language; the lens rule (at least one of three) holds.
    Co-1 co-producer is not detectable at all (CLAUDE.md §5(c), still open). The same source was admitted three times;
    a figure marked contradicted leaves the determination unchanged.
 6. **DEPARTS, judgment/pipeline.** A non-English figure can be judged and can govern an answer before any English
-   rendering exists (104 of 228 non-English-or-unknown on the day; re-run, do not trust). 12 of 12 live non-English
+   rendering exists (re-derive: live extractions whose source language is not English or unknown and that have no current translated or reviewed translation). 12 of 12 live non-English
    qualitative rows hold an English value the passage does not contain.
 7. **DEPARTS, Co-1 credit.** Co-producers exist only in prose cells (`co1_provenance`); `evidence_source_authors.role` has
    no co-producer value; REF-01084 is Co-1 at tier 1 while its own warrant says the bytes do not state the authors are
@@ -63,7 +67,7 @@ not change with language; the lens rule (at least one of three) holds.
 | judgment | Departs | Source type reclassed to T1/Co-1 in one call; judged before translation |
 | synthesis | Departs | Exit INERT; independence not by author group; conflicts never detected |
 | specification | Keeps three of four promises | Value-less "stated ●" on the ordinary path |
-| render | Does not meet premise | No page exists; mismatched translations would display |
+| render | Does not meet premise | No page exists; a display path exists for translations and guards a changed original |
 | pipeline | Departs at hand-over into specification | No parameter reaches specification live; ramp gradient × mobility refused on OD-92/99/100 |
 
 ## The 17 orphan jurisdiction codes (separate unit)
@@ -87,7 +91,7 @@ Rule 10 applies: tooling in tooling-only PRs, research rows apart. In order of w
 - `amend-source` refuses a code/standard/guideline moving to a tier-T1–T3 evidence type; Co-1 requires a credited
   co-producer row with locator and a co-producer role.
 - `add-source` runs the author-presence diff and refuses duplicates by URL/DOI/title; contradicted figures are excluded.
-- Retire and re-request mismatched translations; `translations --show` and any page refuse a row whose stored hash
+- Retire and re-request the translations whose stored hash disagrees with their row, sweep `source_row_key` after any renumbering (rule 4); `translations --show` already refuses a row whose stored hash
   differs from its original; refuse a reviewer equal to the translating session or model; refuse a translation identical to
   its original.
 - Refuse a non-English passage with no current translation at `add-lens-link`/`add-extraction`, or have the engine exclude
@@ -115,6 +119,7 @@ Rule 10 applies: tooling in tooling-only PRs, research rows apart. In order of w
   state?
 - **OD-145.** May a figure in another language decide an answer before an English rendering exists? If a machine
   translation may stand now (answer 2), should the page show it beside the original, labelled unreviewed?
+  ANSWERED 2026-12-14 (owner, in session; see the ledger entry "Owner answers 2026-12-14 (fourth)", second correction): no. A non-English source may substantiate a specification on equal footing, and everything is translated before it is used; machine translation is accepted for now. Finding 6 above therefore stands as a departure.
 - **OD-146.** Must the book name a study's disabled co-researchers as credited people, each with where the source says so,
   as a condition of Co-1 standing? Should REF-01084 keep ● as it stands?
 - **OD-147.** Should the determination read recorded conflicts and connections? If not, synthesis findings never change or
@@ -154,3 +159,8 @@ excluding a contradicted figure; one claim per source counted once; refusing a c
   answers, translation integrity, Co-1 credit, synthesis exit); the unification is mine, not the agents'.
 - [NULL] Nothing found that contradicts a ruling in CLAUDE.md §6 on the model-typed-value rule: no verb lets a model type
   a determination's value, state or marker.
+
+
+## Status
+
+The findings above are to be addressed in a later PR, conditioned on this PR being merged so that the ecosystem (the ledger entries, the rulings guide, the check and the hooks) is updated first (owner, 2026-12-14; ledger "Owner instructions 2026-12-14 (fifth)"). Tooling and research data go in separate PRs (CLAUDE.md rule 10). Findings that wait on an owner question: the value-less answer (the second half of OD-144).

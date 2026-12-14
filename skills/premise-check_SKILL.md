@@ -79,7 +79,8 @@ latest owner statement wins (`CLAUDE.md` rule 0). Search for both halves of any 
   glossary entry **specification and determination**); render (`CLAUDE.md` §3, owner 2026-08-27, and OW-1,
   `grep -n -F "OW-1." references/project-standards.md`). Then the tail of the ledger and `sessions/` for anything later.
 - **Words.** Read the `governance/glossary.md` entry for every word of the premise. A word marked OWNER DECISION
-  NEEDED makes every link it carries AMBIGUOUS from the start.
+  NEEDED makes every link it carries AMBIGUOUS from the start. Read `governance/owner-rulings-guide.md` §2 for the
+  question types the premise touches; it points to the ledger entries that carry each ruling.
 
 ## Three accounts
 

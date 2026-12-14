@@ -91,6 +91,14 @@
             "timeout": 30
           }
         ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PROJECT_DIR:-.}/.claude/hooks/rulings-guide-reminder.sh\" 2>/dev/null || true"
+          }
+        ]
       }
     ],
     "Stop": [
@@ -110,6 +118,18 @@
           {
             "type": "command",
             "command": "python3 \"${CLAUDE_PROJECT_DIR:-.}/scripts/preserve_transcripts.py\" >/dev/null 2>&1 || true"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "AskUserQuestion",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PROJECT_DIR:-.}/.claude/hooks/rulings-guide-ask.sh\" 2>/dev/null || true",
+            "timeout": 10
           }
         ]
       }

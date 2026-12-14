@@ -1,0 +1,11 @@
+# S1 notes
+
+**Slice and method.** `ls sessions/session_2026-*` also lists the contents of the directory `session_2026-06-11-artifacts/`, so the first lines of the sorted output are 17 handoff files, then sessions from 2026-04-02. I covered output lines 2-66 (to `session_2026-04-26-co0008-scope.md`), plus every non-`session_2026-*` entry: `HANDOFF-2026-05-10.md`, `handoff-next-session.md`, two summary files, `LATEST*`, `artifacts/` (14 JSON, grep only, no owner text) and all of `_archive/` (March 2026). I used grep-driven sweeps (owner/Jordan/author/user/ruling/ratif/approve/instruct etc.) over every file, with +-15-line reads of dense hits. I read in full: the two co0007 sessions, HANDOFF-2026-05-10, handoff-next-session (partly), the 06-09 handoff and 1.1/1.4 summaries (partly). I did not read the block1 session (101 KB) or the ~170 `_archive` YAML closes line by line.
+
+**Main finding: this slice holds almost no verbatim owner words.** These are recorder-authored session closes from before the owner's quoted-ledger practice (Sept 2026+). Nearly every entry is kind=reported. The only owner-quoted phrases: "proceed with recommendations with care" (06-09 handoff) and "clean data, transparent methodology" (co0007 stage 0).
+
+**Recurring threads.** Co-1 reframed as pre-launch solo with no collaborator structure; evidence-marker and tier decisions (T-03, T-04, D-03; D-A/D-D/D-E); owner spot-checks catching topic-versus-claim conflation (verification bias); manual owner steps (PI paste, branch protection, deleting CI).
+
+**Reversed or narrowed within the slice.** D-03 "Operational Reviewer with Co-author trajectory" (stage0:~line 44) was superseded by the solo-pre-launch correction (a1a2-i12:35-43). "Owner deleted CI" (06-09 handoff:3) is later than the 04-19 CI/branch-protection setup (session_2026-04-19-0155:34). The 24-jurisdiction versus 46 count was resolved as primary versus overall (1.4-A5:3).
+
+**Unsure of speaker or date.** "Author directive" lines in `_archive` carry the session date only, so dates are inferred (marked ~). The D-A/D-D/D-E rulings and the 04-23 "Ruling: Tier 1 -> Co-1" lines (block1:1755) are an assistant's adjudication, not owner words, and I excluded the latter. `handoff-next-session.md` "owner decisions that unblock the rest" (D1, D2) are the recorder's questions, not rulings.

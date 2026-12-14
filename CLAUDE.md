@@ -27,6 +27,7 @@ per rule 0, in which case the ruling wins over both.**
 **What a word means is fixed in `governance/glossary.md`** (owner, 2026-12-07: the worked example and the statements
 that follow it, `references/project-standards.md`). Read it before using or defining a term; where this file or
 any other uses a word differently, the owner's statements win and the glossary names the stale sense.
+**The owner's rulings are collected by question type, with their sources, in `governance/owner-rulings-guide.md`; read it with the glossary, and look a question up there before putting it to the owner.** It supplements this file and never overrides it or a later owner statement.
 
 **Correction histories do not live here.** When a sentence in this file is found wrong, fix the
 sentence and put the account of the error in the commit message; `git log -p CLAUDE.md` is the record.

@@ -1,0 +1,1993 @@
+@@@ COMMIT 2026-07-21 17468fad governance: add CLAUDE.md onboarding guide for Claude Code sessions [2026-07-21 19:11]
++# CLAUDE.md — Guidebook working guide for Claude Code
++This file orients a fresh Claude Code session to this repository: what it is, how it is
++governed, what will block your commits, and how to do work here without breaking the
++apparatus. **Read it fully before your first edit.**
++> **This file is a derived map, not a source of truth.** The authoritative sources are
++> `references/project-standards.md`, the governance docs under `governance/`, and the
++> Decision Records under `decisions/`. Where this file disagrees with them, *they win* —
++> and this file should be corrected. The single canonical data source is the SQLite
++> database `data/guidebook.db`; every count, value, or list in prose (including here) may
++> be stale. When a number matters, query the DB.
++---
++## 0. TL;DR — the non-negotiables (CI blocks these)
++Two GitHub Actions workflows gate `main` (`.github/workflows/ci.yml`, `audit.yml`). Before
++you commit or push, know these five rules. Details in §7–§8.
++1. **Commit message format.** `{skill-name}: {action} [YYYY-MM-DD HH:MM]` — the timestamp
++   must be the **last** bracket on the line. Get it with `date -u '+%Y-%m-%d %H:%M'`.
++   For work with no specific project skill, use `governance` as the skill-name.
++2. **Doctrine token.** Any commit touching a *synthesis path* — `references/bpc-reasoning/`,
++   `references/connection-reasoning/`, `decisions/`, or `sessions/` — must add
++   `[DOCTRINE: <7-hex>]` **before** the timestamp, matching the current doctrine SHA:
++   `git rev-parse HEAD:governance/mission-and-epistemics.md | cut -c1-7`.
++   Canonical form: `{skill}: {action} [DOCTRINE: <sha>] [YYYY-MM-DD HH:MM]`.
++3. **Attestation.** The same synthesis-path commits must add/update
++   `attestations/<artifact-slug>.json`, valid against `schemas/attestation.schema.json`
++   (backfill-on-touch: the first edit of a grandfathered artifact creates its attestation).
++4. **Never write `data/guidebook.db` directly.** All DB changes ship as migrations via
++   `scripts/emit_data_migration.py`; CI rebuilds the DB from migration history and fails on
++   any divergence (§6). Direct writes (including ad-hoc `scripts/db.py` writes to the
++   committed DB) break the reproducibility gate.
++5. **Structural renames/removals aren't done until the caller sweep is done.** Renaming or
++   deleting any identifier, path, tag, heading, schema column, table, or skill name requires
++   searching all non-archived callers and fixing every one (per
++   `architecture/project-architecture-guidebook-v2.3.md` `<migration_and_growth>`).
++**You are Claude Code operating on a local clone.** The repo's Project Instructions and
++`scripts/bootstrap.sh` target a *different* surface (claude.ai chat + Code Interpreter) and
++are **PAT-gated / fetch from the remote** — do **not** run the bootstrap. Orient locally
++instead: read the current plan (§9), query the DB, run the validators (§7).
++---
++## 1. What this project is
++The **Accessible Built Environments Guidebook** — a reference on architecture, accessibility,
++and built-environment standards centred on **disabled people**. Its stance is fixed doctrine:
++it is a **thinking tool and advocacy project, not an authority** — "the purpose of this
++guidebook is to get people to ask the right questions." It is not a prescription manual, not
++a legal authority, and not a substitute for professional judgment. ("Inclusive / accessible /
++universal" in this repo always means *inclusion of persons with disabilities* — no
++design-for-everyone framing.)
++- **Maturity:** pre-launch, single primary author (`@jordanelias`). The governance, schema,
++  and tooling are elaborate and real; **the synthesized content is ~1% populated.** Today
++  `bpc_metadata` shows **0 of 82** BPCs `COMPLETE` and 62 `RETRACTED-PRE-REHAB`. The project
++  is parked mid-rehabilitation (Phase B / pilot Phase E — see §9). Treat it as scaffolding
++  under active construction, not a finished book.
++- **Repo:** `jordanelias/guidebook`, default branch `main` (protected by CI).
++- **Two product front-ends exist and are different things:** the hand-authored mockup
++  (`index.html` + `assets/guidebook.css`, showing the *intended* end-state — every provision
++  link is dead except the `specs/e-08.html` exemplar) versus the actually-generated static
++  site under `site/` (thin, real, full of honest "not yet computed" banners). Don't confuse
++  the mockup for output.
++## 2. Mental model: the layers
++From `architecture/project-architecture-guidebook-v2.3.md`. Outer layer wins unless an inner
++layer names an explicit override; code-enforced checks trump text rules for the matching
++invariant.
++| Layer | Where | Scope |
++|---|---|---|
++| User preferences | `userPreferences-v*.md` (not in repo; lives in claude.ai) | cross-project |
++| Project Instructions (PI) | `governance/project-instructions-v*.md` | this project |
++| Skills + hooks + CI | `skills/`, `.github/workflows/`, `scripts/audit/` | execution mechanics |
++| **Data layer (beneath all)** | `data/guidebook.db` + `schemas/` + `scripts/migrations/` | source of truth |
++**The DB is authoritative.** Markdown "parts", the HTML site, JSON/YAML registries, and
++reasoning docs *derive from or feed* the DB; they never outrank it. When two stores disagree,
++the DB is canonical and the other is the thing to reconcile/retire.
++Rules live on a 5-level **enforcement spectrum**: (1) text rule → (2) audit script → (3) CI
++non-blocking → (4) CI blocking → (5) pre-commit hook (none installed; single author). Promote
++a rule up the spectrum only when it's mechanically checkable and drift is costly.
++## 3. Repository map
++| Path | Contents |
++|---|---|
++| `governance/` | Doctrine + protocols. `mission-and-epistemics.md` (**the doctrine**, SHA-tracked), `evidence-architecture.md`, `tier-system.md`, `conceptual-model.md`, `decision-protocol.md`, `doctrine-recheck.md`, `pipeline-contract.yaml`, `project-instructions-v10_14.md` (latest PI). CODEOWNERS-protected. |
++| `references/` | Working corpus (~440 files). `project-standards.md` + `skill-registry.md` are the two most-loaded files. Also `bpc/`, `bpc-reasoning/`, `connection-reasoning/`, `fdr/`, `search-log/`, `audit-briefs/`, `conflict-matrices/`, registries. |
++| `decisions/` | Decision Records `DR-YYYY-MM-DD-slug.md` — the governance changelog. Read the recent ones (§9). |
++| `attestations/` | `*.json` adherence-log attestations (see §8). |
++| `schemas/` | Pydantic v2 models mirroring the SQLite layout + `attestation.schema.json`. CODEOWNERS-protected. |
++| `scripts/` | Tooling. `migrations/` (canonical schema+data SQL), `audit/` (enforcers), `validate_*.py`, `db.py`, `generate/`. Both protected subdirs. |
++| `data/` | `guidebook.db` (canonical) + entity YAML subdirs (`decisions/`, `adversarial_use/`, `doctrine_recheck/`, `jurisdictional_values/`). |
++| `parts/` | The guidebook as chaptered markdown (`parts/v10/part00–13`), machine-generated stubs — do not hand-edit. |
++| `site/` | Generated static site (`specs/`, `populations/`, `rooms/`). Generated — do not hand-edit. |
++| `audits/`, `workplan/`, `sessions/` | Dated audit reports; active + superseded workplans; per-session records. |
++| `_archived/` | Retired-but-preserved content (mirrors origin paths). Retire *here*, don't delete. |
++| `.github/workflows/` | CI (see §7). CODEOWNERS-protected. |
++## 4. The data layer (how to change data safely)
++`data/guidebook.db` — SQLite, ~5.3 MB, committed as a binary blob (`.gitattributes`, **not**
++Git-LFS). **`PRAGMA user_version = 28`** is the authoritative schema version. (The
++`db_meta.schema_version` row says `21` — that's a stale 2026-05-08 artifact; ignore it.)
++There is **no `sqlite3` CLI** in this environment — use Python, read-only:
++```python
++import sqlite3
++con = sqlite3.connect('file:data/guidebook.db?mode=ro', uri=True)
++```
++**Backbone (42 tables, 9 views).** Two axes — `items` (design parameters, `item_code`
++`A-01…K-NN`, 93 rows) × `populations` (disability population codes, self-referencing
++`parent_code`, 22 rows) — meet in **`evidence_cell_state`**, the per-(item×population)
++synthesis cell (`state` ∈ `stated`/`provisional`/`pending`/`not_applicable`). Evidence lives
++in **`evidence_sources`** (`ref_id` `REF-NNNNN`, 804 rows; `tier` 1–6 and `evidence_type` are
++orthogonal) and attaches through `source_slug_links` → `slugs` (research units, 82) and
++directly via `evidence_population_match`, `reasoning_doc_citations`, `spec_value_probes`,
++`source_value_extractions`, `jurisdictional_values`. `gaps` (299; 37 open) is the gap register.
++`decisions` in the DB is **empty scaffolding** — canonical decisions live in
++`data/decisions/decision_register.yaml`.
++**Changing the data model:**
++- **Schema change** → new `scripts/migrations/NNN_slug.sql` (forward-only, bump
++  `user_version`) **and** mirror it in the matching `schemas/*.py` Pydantic model (drift is a
++  CI-caught bug). Enum changes are a schema **Decision** (D-SCHEMA) — Change-Order gated.
++- **Data change** → generate a migration, never hand-edit the DB or an existing `data_*.sql`:
++  ```
++  python3 scripts/emit_data_migration.py --session <session-id> --summary "<what>" --input changes.sql
++  python3 scripts/migrate_db.py            # apply pending
++  ```
++  Data migrations are **append-only and immutable once committed** — fix forward with a new
++  compensating migration. They're tracked in the `data_migrations` table; schema migrations by
++  `user_version`. `012_baseline_2026-05-15.sql` is a baseline that supersedes 001–011.
++- **Verify reproducibility** before pushing DB changes:
++  `python3 scripts/migrate_db.py --rebuild /tmp/rebuilt.db` (this is what CI does).
++- **Exempt tables** (written by scheduled jobs outside migrations, per DR-2026-05-28):
++  `evidence_source_authors`, `pipeline_runs`. Don't add to that list without a DR.
++`scripts/db.py` is the read/query workhorse (library + ~30-subcommand CLI). Use it to *read*
++freely; route any *write* to the committed DB through a migration.
++## 5. Governance & doctrine (the crux of this repo)
++Every substantive change is a governed act. The pieces:
++- **Doctrine:** `governance/mission-and-epistemics.md` — CANONICAL, amended in place (its SHA
++  is what commit tokens and attestations bind to). `references/project-standards.md` is the
++  **append-only operative rule ledger** (managed by the `session-consolidator` skill) and is
++  usually *ahead of* the PI on doctrine — prefer it and the recent DRs over older PI text.
++- **Decision Records:** `decisions/DR-*.md`, protocol in `governance/decision-protocol.md`.
++  Categories D-DOCT / D-METH / D-SCHEMA / D-OP / D-PRES; delegation DG-NON / DG-REVIEW /
++  DG-AUTO. **DG-NON (owner-only, you propose — you do not decide):** mission/audience/CRPD
++  posture, population taxonomy, evidence-tier definitions, jurisdiction and work-product
++  inclusion/exclusion, Co-1 corpus, licensing, trajectory. Validator: `scripts/decision_capture.py`.
++- **Attestations:** `attestations/*.json` (§8).
++- **Doctrine recheck:** `governance/doctrine-recheck.md` — fires every 25 working sessions, at
++  stage transitions, and on any doctrinal-rule revision. `scripts/doctrine_recheck.py`.
++- **Owner-gating:** file moves/retirements and all DG-NON decisions need owner sign-off.
++  "When you know better, you do better" — but for irreversible or structural moves, **propose;
++  don't unilaterally execute.**
++## 6. Evidence & content model (brief — read the governance docs for depth)
++- **Evidence hierarchy** (`governance/tier-system.md`, OPERATIVE): **T1** primary controlled
++  research · **Co-1** lived experience/participatory design (co-primary with T1, CRPD Art. 4.3)
++  · **T2** synthesis (systematic reviews/meta-analyses + named-org evidence-based standards) ·
++  **Co-2** OT professional-body CPGs (co-primary with T2) · **T3** lower-control/grey primary
++  (supporting; T3-alone never reaches `stated`) · **T4** international standards · **T5**
++  national frameworks · **T6** statutory codes. **T4–T6 are the "regulatory stratum," walled
++  off from best-practice anchoring** — *convergence across codes is not evidence*. Per the
++  weighted-strength model (2026-07-20) + "Option A" (2026-07-21), a code-consensus best-practice
++  claim is a **weak-band (○)** claim, always flagged code-derived; rendered unflagged or above
++  the weak band it is *in error*.
++- **Evidence markers** (tier-system §5): **●** confirmed evidence base · **◐** policy/standards
++  basis only (T4/T5) · **○** grey/expert-consensus/thin/T6. Every spec sentence carries one;
++  unmarked = error. (Note: `mission-and-epistemics.md` still describes a two-marker ●/○ scheme —
++  a known reconciliation drift; `tier-system.md` is operative.)
++- **Design Modes:** Universal (code compliance, fixed values) / Population (ranges, median
++  default) / Person (OT co-design; population informs but does not bound the individual). DAR
++  (Design for Adaptable Readiness) is mandatory at all modes.
++- **Evidence-state machine** (per cell): `stated` / `provisional` / `pending`
++  (`[BEST-PRACTICE-PENDING]` + gap link) / `not_applicable`. `stated`/`provisional` require
++  non-empty `governing_refs`.
++- **Item codes** `A-01…K-NN` (category J deliberately struck) are **distinct** from entity-type
++  codes `ENT-01…ENT-20` in `governance/conceptual-model.md` — those were renamed from `E-##` on
++  2026-07-21 precisely to end the collision (`ENT-08` = the *Item* entity type; `E-08` = the
++  *Corridor Clear Width* parameter). Don't conflate them.
++- **BPC** = Best Practice Compendium. Per-slug synthesis at `references/bpc/<topic>/<slug>.md`;
++  the audit-trail/reasoning behind it at `references/bpc-reasoning/<slug>.md` (the workplan's
++  primary deliverable — currently ~1% written); connection reasoning at
++  `references/connection-reasoning/<con-id>.md`.
++- **Synthesis routing (hard floor, PI rule #2 + DR-2026-06-10):** only **Opus-class** models
++  write `best_practice_synthesis`. Lower-tier models do inventories, verification, multilingual
++  search, and 9-step comparison tables, then queue the doc for an Opus session. If you're not
++  Opus-class and asked to author synthesis, say so and stop at the queue boundary.
++- **Citation discipline:** sources confirmed real ("I don't know" > invention); two failed
++  searches → `CLOSED-DELETED`; quantified claims need DOI + page/table (or direct URL) else
++  `[UNVERIFIED-QUANT]`.
++**Pipeline** (`governance/pipeline-contract.yaml`, PROPOSED/advisory): research → collection →
++judgment → synthesis → render, over the spine EvidenceSource → BPC entry → Specification → Item
++→ render. The content workplan (`audits/bpc-rewrite-workplan-2026-05-11.md`) runs phases **A–G**
++with a **strict "B before E"** gate: no BPC is rewritten (Phase E) until its linked sources pass
++Phase B verification.
++## 7. Running things (setup, validators, tests)
++**Environment setup (do this first).** `PyYAML` is present but **`pydantic` and `jsonschema`
++are not** — the schema/governance validators import `schemas/*.py` and will `ModuleNotFoundError`
++until you install deps (CI installs them per-job):
++```
++pip install -r requirements.txt      # pydantic==2.13.3, PyYAML==6.0.3
++pip install jsonschema                # only needed for attestation audits
++```
++Every DB-aware script honours `GUIDEBOOK_DB_PATH` (default `data/guidebook.db`). There's no
++"run all" wrapper; CI runs discrete steps. The ones you'll actually use:
++| Command | Purpose | Deps |
++|---|---|---|
++| `python3 scripts/validate_bpc.py --all --verbose` | BPC file structure | stdlib |
++| `python3 scripts/validate_cross_refs.py --repo-root .` | cross-reference integrity | stdlib |
++| `python3 scripts/tests/test_db_integrity.py` | 35 DB checks (FK/enum/consistency) | stdlib |
++| `python3 scripts/migrate_db.py --rebuild /tmp/rebuilt.db` | rebuild DB from migrations (repro check) | stdlib |
++| `python3 scripts/validate_schema.py --verbose` (`--cross-check`) | entity YAML vs Pydantic | pydantic |
++| `python3 scripts/validate_evidence_state.py` | cell-state machine + Co-1 fields | pydantic |
++| `python3 scripts/audit_evidence_metadata.py` | rule-#10 evidence-eligibility gate | pydantic |
++| `python3 scripts/decision_capture.py` · `doctrine_recheck.py --cross-ref` | governance audits | pydantic |
++Tests are **standalone scripts, not pytest** (`python3 scripts/tests/<name>.py`, each prints
++`RESULTS: X/Y` and exits 0/1). Only `test_db_integrity.py` is wired into CI.
++**CI workflows** (both trigger on push to `main` and PRs to `main`):
++`ci.yml` — 6 jobs: syntax, structure, commit-msg (push-only), schema, `db_integrity` (blocking),
++governance. `audit.yml` — `source_slug_links` duplicates, citation-mining completeness (reads
++`sessions/LATEST`), **migration reproducibility** (blocking; 7 invariants), and attestation
++schema/presence (blocking). Several jobs are path-gated: a PR that touches only docs (like this
++file) runs just `syntax` + `structure` + the `audit.yml` jobs.
++> **CI is currently RED on `main` — this predates you; don't assume your change caused it.**
++> On the latest `main` run, three jobs fail: **commit-msg** (the merge-commit subject can't
++> match the `{skill}: {action} [ts]` format — every PR merge trips this), **`db_integrity`**
++> (`test_db_integrity.py` fails ~26/35 against the committed DB: a mix of *stale hardcoded enum
++> allowlists in the test* — the DB legitimately contains newer `verification_status` /
++> `metadata_quality` / `source_type` / `gaps.status` values — and *real data-invariant debt*),
++> and the **schema** job's `validate_evidence_state.py` step. Fixing these is unscoped
++> owner-gated work (it touches CODEOWNERS-protected `scripts/` and DB data); don't fold it into
++> an unrelated change. Also note `scripts/validate_db.py` is outright broken against the current
++> schema (`no such column: doi_less_key`) — prefer `test_db_integrity.py` for DB health.
++## 8. The commit + attestation workflow (walkthrough)
++For a routine, non-synthesis change (docs, tooling, a script):
++```
++{skill-name}: {action} [YYYY-MM-DD HH:MM]
++# e.g.  governance: add CLAUDE.md onboarding guide [2026-07-21 18:40]
++```
++The format check (`scripts/ci_helpers/check_commit_msg.py`) requires:
++`^[a-z][a-z0-9_-]+:\s+.+\s+\[\d{4}-\d{2}-\d{2}\s+\d{2}:\d{2}\]$` — lowercase-hyphenated prefix,
++timestamp as the **final** bracket.
++For a **synthesis-path** change (`references/bpc-reasoning/`, `references/connection-reasoning/`,
++`decisions/`, `sessions/`) you additionally must:
++1. **Add the doctrine token before the timestamp:**
++   `SHA=$(git rev-parse HEAD:governance/mission-and-epistemics.md | cut -c1-7)` →
++   `{skill}: {action} [DOCTRINE: $SHA] [YYYY-MM-DD HH:MM]`.
++   Exempt when the commit itself modifies `governance/mission-and-epistemics.md` (then
++   re-attest affected downstream artifacts within `RE_ATTESTATION_WINDOW` = 5 commits or by
++   next session close). Bots and merge commits are exempt.
++2. **Add/update `attestations/<artifact-slug>.json`** against `schemas/attestation.schema.json`.
++   Required fields: `schema_version`, `session`, `artifact`, `doctrine_sha`, `rules_in_scope`
++   (stable rule identifiers from `references/skill-registry.md`, not numbers), `per_rule_status`
++   (each `FIRED` needs an `evidence_path`; each `SKIPPED` needs a `reason`), `deviations`,
++   `bias_direction` (≥30 chars), `independent_reviewer_counterclaim` (≥30 chars), `verdict`
++   (`CLEAN`/`DEVIATION-LOGGED`/`NON-COMPLIANT`/`REVERT`). The optional `reattestation[]` log is
++   forward-only — never rewrite a prior entry.
++**Push protocol:** develop on your assigned branch, `git push -u origin <branch>`, then open a
++PR against `main` (ready for review). Never commit secrets — a redacted PAT lives in the PI's
++repo-side copy and GitHub push-protection is on.
++## 9. Current state, active work & guardrails
++The live plan is **`workplan/consolidation-execution-plan-2026-07-21.md`** — a consolidation
++push (execute already-ratified archival; retire md/yaml/json shadows in favour of the DB;
++finish the re-attestation mechanism; de-duplicate doctrine statements). Recent doctrine motion
++is in the 2026-07 DRs: entity-code rename, evidence-architecture "Option A" (weak-band code
++consensus), weighted-strength anchor model, product-posture ("thinking tool, not authority"),
++and re-attestation materiality. Read those DRs before touching evidence/tier/attestation logic.
++**Guardrails carried from that plan (they encode failure modes already hit):**
++1. **Re-verify every "divergence" claim against *current* files before acting.** Older audits
++   describe a moving repo; a prior doc's stale anchor caused a real error.
++2. **Redirect-stub, never delete, anything still referenced** (e.g. `mission-PROVISIONAL.md`,
++   connection registers). Retire to `_archived/`, mirroring the origin path.
++3. **Don't spin up a new register/sweep** — extend the existing 2026-07-12 apparatus.
++4. **Owner-gate file moves and retirements.**
++5. **Prefer the DB.** When two stores disagree, the DB is canonical; reconcile then retire the
++   shadow (treat disagreements as findings, not silent overwrites).
++## 10. Gotchas / trip-hazards
++- **Prose counts are stale everywhere** (`index.html`, `parts/*/manifest.md`, older audits
++  disagree with each other and with the DB). Query the DB; never trust a hardcoded number.
++- **Stale pointers:** `sessions/LATEST` and `sessions/handoff-next-session.md` both point at
++  old sessions. The current handoff is the consolidation plan above. (`audit.yml` reads
++  `sessions/LATEST` for its citation-mining check — a known wrinkle, not something to "fix" ad hoc.)
++- **PI versioning is intentional:** `project-instructions-v10_7…v10_13` are historical snapshots;
++  `v10_14` (2026-05-20) is the deployed one. The PI is not API-writable — the owner pastes it
++  into claude.ai — so the repo PI legitimately lags current doctrine. Don't "fix" the multiple
++  versions; don't treat PI text as more current than `project-standards.md` + recent DRs.
++- **`schemas/*.py` ↔ SQLite drift is a bug, not a convention** — keep them in sync when you
++  change either.
++- **Don't hand-edit generated output** (`parts/`, `site/`) — edit the DB / reasoning docs and
++  regenerate (`scripts/generate_parts.py`, `scripts/generate/*.py`).
++- **`skills/*_SKILL.md` are project-domain skills** (authoring protocols keyed by
++  `references/skill-registry.md`), *not* Claude Code harness skills. Renaming one is a governed
++  event (attestations reference the stable identifiers).
++- **Don't run `scripts/bootstrap.sh`** (PAT-gated, remote-fetching; for the claude.ai surface).
++- **Don't run `scripts/init_db.py`** expecting a working DB (it applies only migration 001) —
++  use `migrate_db.py --rebuild`.
++## 11. Where to read for depth
++| Question | Read |
++|---|---|
++| The whole architecture / where things belong | `architecture/project-architecture-guidebook-v2.3.md` |
++| The doctrine (mission, epistemics, evidence commitments) | `governance/mission-and-epistemics.md` |
++| Current operative rules (append-only ledger) | `references/project-standards.md` |
++| Evidence tiers, markers, weighted strength | `governance/tier-system.md`, `governance/evidence-architecture.md` |
++| Entity model / ENT-## codes | `governance/conceptual-model.md` |
++| Decision process | `governance/decision-protocol.md`; recent `decisions/DR-2026-07-*.md` |
++| Attestation / re-attestation | `schemas/attestation.schema.json`; `governance/doctrine-recheck.md`; `governance/doctrine-deltas.json` |
++| Data-model / schema reconciliation | `architecture/schema-spec.md`, `architecture/schema-reconciliation.md`, `architecture/sqlite-data-layer.md` |
++| Content pipeline / phases A–G | `audits/bpc-rewrite-workplan-2026-05-11.md`; `governance/pipeline-contract.yaml` |
++| Skill roster | `references/skill-registry.md` |
++| What to do next | `workplan/consolidation-execution-plan-2026-07-21.md` |
++*This guide reflects the repository as of 2026-07-21. Verify volatile facts (doctrine SHA, DB
++counts, CI status, the active plan) against the live repo — the commands to do so are above.*
+@@@ COMMIT 2026-07-21 b4a7eaac governance: de-stale CLAUDE.md and fix T4-T6 weak-band wording [2026-07-21 19:30]
++> database `data/guidebook.db`; every count, value, status, or list in prose (including
++> here) may be stale. **When a fact is volatile — a row count, a schema version, the CI
++> status, the doctrine SHA, the current plan — derive it from the live repo rather than
++> trusting a number written here.** This guide deliberately avoids hardcoding such values.
++## 0. TL;DR — the non-negotiables
++  and tooling are elaborate and real; **the synthesized content is largely unpopulated** —
++  most BPCs are retracted-pre-rehabilitation or partial, and the per-BPC reasoning docs (the
++  primary deliverable) are barely started. The project is parked mid-rehabilitation (Phase B /
++  pilot Phase E — see §9). Treat it as scaffolding under active construction, not a finished
++  book; query `bpc_metadata` / `evidence_cell_state` for the current populated state.
++  (`index.html` + `assets/guidebook.css`, showing the *intended* end-state — most provision
++  links are dead, wired only for a lone exemplar) versus the actually-generated static site
++  under `site/` (thin, real, full of honest "not yet computed" banners). Don't confuse the
++  mockup for output.
++| `governance/` | Doctrine + protocols. `mission-and-epistemics.md` (**the doctrine**, SHA-tracked), `evidence-architecture.md`, `tier-system.md`, `conceptual-model.md`, `decision-protocol.md`, `doctrine-recheck.md`, `pipeline-contract.yaml`, `project-instructions-v*.md` (the highest-numbered is the live PI). CODEOWNERS-protected. |
++| `references/` | Working corpus (hundreds of files). `project-standards.md` + `skill-registry.md` are the two most-loaded files. Also `bpc/`, `bpc-reasoning/`, `connection-reasoning/`, `fdr/`, `search-log/`, `audit-briefs/`, `conflict-matrices/`, registries. |
++`data/guidebook.db` — SQLite, committed as a binary blob (`.gitattributes`, **not** Git-LFS).
++**`PRAGMA user_version` is the authoritative schema version** — read it from the DB; don't
++rely on a number written here. (Ignore the `db_meta.schema_version` row — it's a stale
++init-time artifact that never tracked migrations.) There is **no `sqlite3` CLI** in this
++environment — use Python, read-only:
++# enumerate the schema: SELECT name, type FROM sqlite_master WHERE type IN ('table','view')
++**Backbone.** Two axes — `items` (design parameters, `item_code` `A-01…K-NN`) × `populations`
++(disability population codes, self-referencing `parent_code`) — meet in
++**`evidence_cell_state`**, the per-(item×population) synthesis cell (`state` ∈
++`stated`/`provisional`/`pending`/`not_applicable`). Evidence lives in **`evidence_sources`**
++(`ref_id` `REF-NNNNN`; `tier` 1–6 and `evidence_type` are orthogonal) and attaches through
++`source_slug_links` → `slugs` (research units) and directly via `evidence_population_match`,
++`reasoning_doc_citations`, `spec_value_probes`, `source_value_extractions`,
++`jurisdictional_values`. `gaps` is the gap register. `decisions` in the DB is **empty
++scaffolding** — canonical decisions live in `data/decisions/decision_register.yaml`.
++`scripts/db.py` is the read/query workhorse (library + multi-subcommand CLI). Use it to *read*
++  national frameworks · **T6** statutory codes. **T4–T6 are the "regulatory stratum":** code
++  convergence is *not evidence*, so it is walled off from **full-strength (●/◐)** anchoring —
++  but per the weighted-strength model (2026-07-20) + "Option A" (2026-07-21) a code-consensus
++  claim *can* anchor best practice **only at the flagged weak band (○)** ("best practice as
++  currently known"); rendered unflagged, or at ●/◐/above the weak band, it is *in error*.
++  primary deliverable — barely started); connection reasoning at
++**Environment setup (do this first).** The schema/governance validators import `schemas/*.py`,
++so they need `pydantic` (and the attestation audits need `jsonschema`) — which may not be
++preinstalled. Install deps before running them or they'll `ModuleNotFoundError`; CI installs
++them per-job:
++pip install -r requirements.txt      # pydantic + PyYAML (the only pinned deps)
++| `python3 scripts/tests/test_db_integrity.py` | DB integrity checks (FK/enum/consistency) | stdlib |
++Tests are **standalone scripts, not pytest** (`python3 scripts/tests/<name>.py`, each prints a
++`RESULTS: X/Y` line and exits 0/1). Only `test_db_integrity.py` is wired into CI. Prefer it over
++the older `validate_db.py`, which may be stale against the current schema.
++`ci.yml` — jobs: syntax, structure, commit-msg, schema, `db_integrity`, governance. `audit.yml`
++— `source_slug_links` duplicates, citation-mining completeness (reads `sessions/LATEST`),
++**migration reproducibility** (this is the check that actually enforces rule 4 — no path filter,
++runs on every PR), and attestation schema/presence. Note the trigger asymmetry: on a **pull
++request**, `ci.yml` in practice runs only `syntax` + `structure` — `commit-msg` is push-only,
++and `schema`/`db_integrity`/`governance` fire only on **push to `main`**. So the enum/schema/
++governance validators don't gate PRs at all; a data- or schema-touching change can pass the PR
++yet fail once merged — run those validators locally before you push.
++> **Before assuming a red `main` or a failing check was caused by your change, read the actual
++> run.** `main` can carry pre-existing, owner-gated failures unrelated to your work. Current CI
++> status lives in the repo's **Actions** tab (workflows `ci.yml` / `audit.yml`) for your commit;
++> reproduce any check locally with its command from the table above (e.g.
++> `python3 scripts/tests/test_db_integrity.py`) and read its `RESULTS:` line / exit code.
++> Diagnose from that output — this file deliberately doesn't transcribe which checks are
++> currently green or red, because that goes stale.
++timestamp as the **final** bracket. (This check is push-only; skipped on PRs, so it won't gate
++your PR — but keep the format anyway, it's the house convention.)
++**To find where things stand right now**, don't trust a date in this file — read the newest
++entries in `sessions/`, `workplan/`, and `audits/` (sort by name/date), skim recent `git log`,
++and scan the latest `decisions/DR-*`. As of this writing the active thread is a **consolidation
++push** (`workplan/consolidation-execution-plan-2026-07-21.md`): execute already-ratified
++archival, retire md/yaml/json shadows in favour of the DB, finish the re-attestation mechanism,
++and de-duplicate doctrine statements. The most recent doctrine motion (entity-code rename,
++evidence-architecture "Option A", weighted-strength anchoring, product-posture, re-attestation
++materiality) is captured in the 2026-07 DRs — read those before touching evidence/tier/
++attestation logic.
++- **Stale pointers:** `sessions/LATEST` and `sessions/handoff-next-session.md` may both point at
++  old sessions. The current handoff is the plan referenced in §9. (`audit.yml` reads
++- **PI versioning is intentional:** the numbered `project-instructions-v*.md` files are
++  historical snapshots; the highest-numbered one is the deployed copy. The PI is not
++  API-writable — the owner pastes it into claude.ai — so the repo PI legitimately lags current
++  doctrine. Don't "fix" the multiple versions; don't treat PI text as more current than
++  `references/project-standards.md` + recent DRs.
++| What to do next | newest plan in `workplan/` (currently `consolidation-execution-plan-2026-07-21.md`) |
++*Volatile facts — doctrine SHA, DB counts, schema version, CI status, the active plan — are
++deliberately not hardcoded above; derive them from the live repo with the commands in this guide.*
+@@@ COMMIT 2026-07-21 155c5b6a governance: de-pin CLAUDE.md current-plan pointer to newest workplans [2026-07-21 19:40]
++**To find where things stand right now**, don't trust a date in this file — sort `workplan/`,
++`sessions/`, and `audits/` by date and read the newest, skim recent `git log`, and scan the
++latest `decisions/DR-*`. Expect **several dated workplans to coexist** (consolidation,
++coverage-completion, de-grade/remediation, dedup, …) rather than one canonical "current plan";
++pick the newest that matches your task. The most recent doctrine motion (entity-code rename,
++**Standing guardrails (from the recent consolidation work; they encode failure modes already hit):**
++  old sessions; find the current handoff via §9 (the newest `workplan/` file). (`audit.yml` reads
++| What to do next | the newest dated file(s) in `workplan/` (several coexist — sort by date) |
+@@@ COMMIT 2026-07-22 c176db8e decision-capture: work-from-axes discipline — no armchair umbrellas in the profile layer [DOCTRINE: 0f2f525] [2026-07-22 04:44]
++- **Work from axes, not population umbrellas.** When adding, scoping, or reasoning about
++  population/profile codes, curate *from* the functional axes (the specific, non-erasing demand
++  layer) — never coin broad umbrellas ("physically disabled", "energy-limiting chronic illness").
++  They collapse opposed demands and erase specific communities (a repeatedly-caught failure mode).
++  Profiles are specific self-identified communities, co-produced. See `governance/functional-taxonomy.md`
++  §3.3, `references/project-standards.md` (RULE 2026-07-22), and `DR-2026-07-22-work-from-axes`.
+@@@ COMMIT 2026-07-25 2b9db1de governance: make the GUIDEBOOK_DB_PATH contract true and enforced [2026-07-25 03:53]
++Live DB-aware scripts under `scripts/` and `tools/` honour `GUIDEBOOK_DB_PATH` (default
++`data/guidebook.db`), enforced by `python3 scripts/audit/db_path_env_audit.py`. Two documented
++exemptions live in that script: `assess_cell.py` (requires `--db` and deliberately refuses the
++canonical DB) and `graph_audit.py` (resolves the path via `graph/build.py`). **One-time/legacy
++code does *not* honour it** — `scripts/{db,migrate,probes,test}/**` is out of scope, and note
++that `scripts/db/**` targets `data/db/guidebook.db`, a *different, legacy* file that is not the
++canonical database. If you point the variable at a scratch copy and run something under those
++paths, it will read the committed DB regardless. There's no "run all" wrapper; CI runs discrete
++steps. The ones you'll actually use:
++| `python3 scripts/audit/db_path_env_audit.py` | `GUIDEBOOK_DB_PATH` contract | stdlib |
+@@@ COMMIT 2026-08-01 c9592f01 governance: consolidate ecosystem tooling into one registry and gate it by work kind [2026-08-01 01:07]
++paths, it will read the committed DB regardless.
++**Run checks through the registry, not one at a time.** Every check lives in
++`governance/check-registry.yaml`; `scripts/run_checks.py` is the only thing that invokes one,
++and both CI and `preflight.sh` call it. It gates on **what kind of work you did** — it
++classifies your diff into work kinds (`data` / `schema` / `synthesis` / `governance` / `render`
++/ `tooling`) and runs the checks those kinds warrant.
++| Command | Purpose |
++|---|---|
++| `scripts/preflight.sh` | **start here** — gate your diff vs `origin/main` |
++| `scripts/preflight.sh --all` | every registered check |
++| `python3 scripts/run_checks.py --changed-from origin/main --explain` | show why each check ran or didn't |
++| `python3 scripts/run_checks.py --kinds data --battery schema` | one battery, one kind |
++| `python3 scripts/run_checks.py --list` | the registry, plus what's quarantined and why |
++| `python3 scripts/run_checks.py --selftest` | verify the registry is coherent |
++`run_checks.py` exits non-zero only when a **blocking** check fails; `advisory` and
++`informational` results are reported but don't fail. Levels are declared in the registry.
++Adding a check means editing the registry — never a workflow. See
++`references/tooling-register.md` for the full assessment, the quarantine list, and the
++owner-gated proposals.
++The individual commands still work if you want one in isolation:
++`RESULTS: X/Y` line and exits 0/1). Only `test_db_integrity.py` is in the registry; eight more
++pass and are wired to nothing (`references/tooling-register.md` §6.7). Prefer it over the older
++`validate_db.py`, which is **broken** against the current schema (`no such column: doi_less_key`)
++and is quarantined.
++**CI workflows** — four, since the 2026-08-01 consolidation (was eight):
++| Workflow | Trigger | What it does |
++|---|---|---|
++| `ci.yml` | push `main`, PR → `main` | The gate. A `classify` job maps the diff to work kinds, then the battery jobs (`syntax`, `structure`, `data`, `schema`, `governance`, `attestation`, `research`, `render`) run the registry checks those kinds warrant. `commit-msg` (format + doctrine token) stays push-only. |
++| `regenerate-derived.yml` | push `main` (DB/generator paths), weekly, dispatch | 3-leg matrix rebuilding the vetting surface, evidentiary audit and pipeline-completeness dashboard, committed back by the bot. |
++| `resolve-dois.yml` | weekly Mon 06:00 UTC | Source-verification Channel 1. |
++| `verify-urls.yml` | bi-weekly | URL-verification Channel 2. |
++`audit.yml` and `research-contract.yml` were folded into `ci.yml`; the three `regenerate-*.yml`
++became the matrix. All five are preserved in `_archived/workflows/` with a mapping README.
++**The old PR trigger asymmetry is fixed.** `schema`/`db_integrity`/`governance` used to be
++gated on `contains(github.event.pull_request.changed_files, 'data/')` — but `changed_files` is
++an *integer count*, so that expression was always false and those jobs never ran on any PR.
++They now run on the PRs that warrant them.
++> **`main` is not branch-protected** (checked 2026-08-01), so a `blocking` check paints a red
++> X and stops nothing. Enabling protection is an owner decision — see
++> `references/tooling-register.md` §6.
++> run.** `main` can carry pre-existing, owner-gated failures unrelated to your work — two
++> blocking gates are red on `main` today (`references/tooling-register.md` §4). Current CI
++> status lives in the repo's **Actions** tab for your commit;
+@@@ COMMIT 2026-08-01 e538ffbe governance: act on the adversarial review of the tooling proposals [2026-08-01 04:17]
++| `ci.yml` | push `main`, PR → `main` | The gate. A `classify` job maps the diff to work kinds, then the battery jobs (`syntax`, `structure`, `data`, `db_integrity`, `schema`, `governance`, `attestation`, `research`, `render`, `tests`) run the registry checks those kinds warrant. `commit-msg` (format + doctrine token) stays push-only. |
++> X and stops nothing. Turning protection on is an owner action in repo Settings — the
++> recommended required-check set, and the three traps that make the naive version deadlock the
++> repo, are in `references/tooling-register.md` §6.7. Do **not** require the `DB integrity`
++> job until its content backlog is cleared, or no data-touching PR will ever merge.
+@@@ COMMIT 2026-08-01 2108bbd2 session-consolidator: record the tooling second pass [DOCTRINE: 0f2f525] [2026-08-01 11:20]
++   `scripts/emit_data_migration.py`; CI rebuilds the DB from migration history and compares
++   it against the committed one (§6). Direct writes (including ad-hoc `scripts/db.py` writes
++   to the committed DB) break the reproducibility gate.
++   **The rule is absolute; the enforcement is not — do not rely on CI to catch you.** The
++   blocking gate compares `PRAGMA user_version` and `COUNT(*)` on six tables, so an `UPDATE`
++   passes it untouched, as does anything in the other 55 tables (this line used to claim CI
++   "fails on any divergence"; corrected 2026-08-01). The full comparison exists as
++   `migration_reproducibility_deep`, advisory while an owner decision is pending — see
++   `references/tooling-register.md` §4.2.
+@@@ COMMIT 2026-08-02 660a8700 governance: repoint two skills at tables that exist [DOCTRINE: 0f2f525] [2026-08-02 21:04]
++One GitHub Actions workflow gates `main` (`.github/workflows/ci.yml`); three more run on
++schedules (§7). `audit.yml` was folded into `ci.yml` on 2026-08-01 — this line said otherwise
++until 2026-08-02, contradicting §7 two hundred lines below it. Note also that **`main` is not
++branch-protected**, so a failing blocking check paints a red X and stops nothing (§7).
++Before you commit or push, know these five rules. Details in §7–§8.
++  old sessions; find the current handoff via §9 (the newest `workplan/` file). **`sessions/LATEST`
++  is read by the *blocking* `citation_mining_session` check** (via `run_checks.py`, not `audit.yml`,
++  which was retired 2026-08-01). This is a live defect, not a wrinkle to leave alone: the pointer is
++  being asked to mean both "most recent session" and "most recent *research* session", and those are
++  different objects. Left stale the gate validates a closed set; advanced to the current session it
++  reports `Outstanding: 0` and passes by having nothing in scope. **Both states are meaningless.**
++  The fix is to split the pointer — see W4.1 of `workplan/comprehensive-plan-2026-08-02.md`.
+@@@ COMMIT 2026-08-03 bf624beb governance: retire six superseded documents, and two targets that were wrong [2026-08-03 03:36]
++  The fix is to split the pointer — see W4.1 of `workplan/2026-08-02-architecture-decision-and-execution-plan.md`.
+@@@ COMMIT 2026-08-04 6329973f governance: correct stale CLAUDE.md facts -- decision table, test registry [2026-08-04 21:36]
++`jurisdictional_values`. `gaps` is the gap register. **`decisions` holds the governance
++decision records** — imported from `data/decisions/decision_register.yaml` on 2026-08-04
++(`a28e4eec`). The two stores are currently **dual**: the YAML is still read by five scripts,
++including the blocking `decision_capture.py`, and `test_db_integrity` L01 holds them equal in
++both directions. Per §2 the DB is canonical; retiring the YAML needs a caller sweep and owner
++sign-off. (This line said the table was "empty scaffolding" until the import.)
++Tests are **standalone scripts, not pytest** (`python3 scripts/tests/<name>.py`, exiting 0/1).
++Only three print a `RESULTS: X/Y` line — `test_db_integrity`, `test_url_verifier`,
++`test_verification_pipeline`; the others print `RESULT: PASS` or `ALL PASS`. **Ten of the twelve
++are registered** — `test_db_integrity` blocking, nine advisory in the `tests` battery. The two
++unregistered are `test_adjudication_integrity.py` (its subject audit is quarantined on a content
++backlog) and `test_generate_parts_4_2.py` (which currently exits 0 having asserted nothing: its
++fixture DB `/tmp/work14.db` does not exist). Prefer `test_db_integrity` over the older
++and is quarantined. (Until 2026-08-04 this paragraph said only `test_db_integrity` was registered
++and that eight more were "wired to nothing" — the `tests` battery landed since.)
+@@@ COMMIT 2026-08-04 80258778 governance: harden three gates that certified nothing, quarantine validate_temporal [2026-08-04 21:47]
++(`a28e4eec`). The two stores are currently **dual**: the YAML is still opened by four scripts —
++the blocking `decision_capture.py`, `doctrine_recheck.py`, `test_db_integrity` (L01) and the
++legacy `migrate/migrate_decisions.py` — and L01 holds the two equal in both directions. (Two
++further scripts name the path only as a selftest fixture and never read it.) Per §2 the DB is canonical; retiring the YAML needs a caller sweep and owner
++`test_verification_pipeline`; the rest print `RESULT: PASS`, `ALL PASS`, or (in
++`test_assess_cell_pilot`) `PASS: …`. Read the exit code, not the wording. **Ten of the twelve
+@@@ COMMIT 2026-08-06 0337bd15 governance: cold storage -- hide frozen records from search, not from code [DOCTRINE: 0f2f525] [2026-08-06 00:51]
++| `_archived/` | Retired-but-preserved content (mirrors origin paths). Retire *here*, don't delete. **Hidden from ripgrep/Grep by the root `.ignore` (§10)** — enumerate with `ls` or Glob, not Grep. |
++→ render. The content workplan (`workplan/bpc-rewrite-workplan-2026-05-11.md`) runs phases **A–G**
++- **A root `.ignore` deliberately hides frozen-record directories from ripgrep-based
++  SEARCH.** Covered: `_archived/`, `workplan/_superseded/`, `audits/`, `references/audits/`,
++  `sessions/` (except `sessions/LATEST`), `references/search-log/`, `versions/`. This is
++  intentional — those hold text that was true on its date and is preserved unedited, so a hit
++  from one answers a *current* question wrongly (§9 guardrail 1 records a stale anchor causing
++  a real error). Four consequences, all verified rather than assumed:
++  1. **"No matches" from Grep does NOT mean the path is absent.** Confirm with `ls` or Glob —
++     neither reads `.ignore`.
++  2. **`grep -r` and `git grep` do NOT honour it**, so their counts will exceed ripgrep's. That
++     gap is this mechanism, not corruption.
++  3. **Nothing is hidden from code.** git, and every Python tool in this repo (they walk with
++     glob/pathlib), see all of it. `validate_cross_refs.py` still globs `references/search-log/`;
++     `item_audit_pipeline.py` still reads `versions/current/`. That is precisely why `.ignore`
++     can cover directories that could never be physically moved.
++  4. **When doing history-aware work** — building a retirement's paper trail, writing a DR,
++     checking what an old session actually did — search those directories explicitly by path,
++     which overrides the ignore.
++  Editing `.ignore` is **owner-gated**, like a retirement (§9 guardrail 4): it changes what
++  every future session can see. Rationale in `decisions/DR-2026-08-06-cold-storage-search-scope.md`.
++| Content pipeline / phases A–G | `workplan/bpc-rewrite-workplan-2026-05-11.md`; `governance/pipeline-contract.yaml` |
+@@@ COMMIT 2026-08-06 fe895efb governance: split the session pointer, and fix the gate that made the split look sufficient [DOCTRINE: 0f2f525] [2026-08-06 06:59]
++  `sessions/` (except `sessions/LATEST` and `sessions/LATEST-RESEARCH`),
++  `references/search-log/`, `versions/`. This is
++- **Two session pointers, and they mean different things.** `sessions/LATEST` is continuity —
++  "where did work leave off" — and is the default subject for session-scoped checks.
++  `sessions/LATEST-RESEARCH` names the newest session that actually logged research, and is the
++  subject of the *blocking* `citation_mining_session` gate. A check picks one by declaring
++  `session_pointer:` in `governance/check-registry.yaml`. **Update the research pointer when you
++  close a research session; update `LATEST` when you close any session.** Split 2026-08-06 (W4)
++  because one name serving both meanings had drifted them six weeks apart and pointed a blocking
++  gate at a session that had done no research. `session_pointer_resolvable` (blocking) now fails
++  if either pointer dangles — an unresolvable pointer makes `run_checks.py` SKIP the checks that
++  read it, which disarms a blocking gate silently — and reports drift when `LATEST-RESEARCH` falls
++  behind the DB. `sessions/handoff-next-session.md` is *not* a pointer and may still be stale; find
++  the current handoff via §9 (the newest `workplan/` file).
++- **A gate reporting zero may have examined zero.** `citation_mining_completeness.py` prints an
++  `Examined` count and a verdict of `OUTSTANDING` / `CLEAN` / `NOTHING-IN-SCOPE` precisely so the
++  two cannot be confused. It could not always: session names reach it with a `.md` extension while
++  `evidence_sources.created_by_session` stores the bare stem, so its scoping predicate matched
++  nothing for every session until 2026-08-06. **When a check passes, check that it had a subject** —
++  this repo has now produced that failure mode four separate times, and it looks exactly like
++  success in CI.
+@@@ COMMIT 2026-08-06 09e0c367 governance: retire db_meta.schema_version — one schema-version marker, not two [2026-08-06 07:02]
++rely on a number written here. It is now the *only* schema-version marker: `db_meta.schema_version`
++was a second one that never tracked migrations, sat forty-one versions stale, and was retired on
++2026-08-06 — if you find it in an old DB or an old document, it is not a rival authority.
++There is **no `sqlite3` CLI** in this
+@@@ COMMIT 2026-08-12 84cdac0f governance: rename (item x population) cell to specification [2026-08-12 08:04]
++  book; query `bpc_metadata` / `specifications` for the current populated state.
++**`specifications`** (named `evidence_cell_state` before migration 055), the per-(item×population) synthesis record (`state` ∈
+@@@ COMMIT 2026-08-12 5d54bf9f governance: close the ten adversarial-review findings on the rename [DOCTRINE: 0f2f525] [2026-08-12 08:37]
++**`specifications`** (named `evidence_cell_state` before schema version 055, whose DDL ships in
++`scripts/migrations/data_20260812075349_*.sql` — see that file and 055's header for why), the per-(item×population) synthesis record (`state` ∈
+@@@ COMMIT 2026-08-14 c54f85ad governance: correct five false statements in the derived map [2026-08-14 05:30]
++until 2026-08-02, contradicting §7 two hundred lines below it. Note also that **`main` IS
++branch-protected** — confirmed against the GitHub API (`"protected": true`); this line, §1, and
++§7 said the opposite until corrected 2026-08-14. Protection being *on* does not by itself say
++which checks are *required* — that set is an open owner decision, so do not assume a red blocking
++check blocks anything until you have checked it (§7).
++- **Repo:** `jordanelias/guidebook`, default branch `main` (branch-protected — confirmed against
++  the GitHub API, `"protected": true`; this doesn't by itself say which checks are required, see
++  §7. Corrected 2026-08-14 — this line previously said "protected by CI," which conflated
++  branch protection with CI merely running).
++  `user_version`. `057_baseline_2026-08-12.sql` is the current baseline — a full schema-and-data
++  snapshot that supersedes every earlier migration; new schema migrations resume from 058.
++  (Corrected 2026-08-14 — this line previously named `012_baseline_2026-05-15.sql` as the
++  baseline; that file is itself now superseded and lives at
++  `_archived/scripts/migrations/012_baseline_2026-05-15.sql`.)
++> **`main` IS branch-protected** — confirmed against the GitHub API (`"protected": true`).
++> This section previously said the opposite ("checked 2026-08-01"); corrected 2026-08-14.
++> Branch protection alone doesn't say *which* checks are required to merge — confirm the
++> required-check set matches the recommendation in `references/tooling-register.md` §6.7, which
++> also lists the three traps that make the naive version deadlock the repo. Do **not** require
++> the `DB integrity` job until its content backlog is cleared, or no data-touching PR will ever
++> merge.
++   Exempt when the commit itself modifies `governance/mission-and-epistemics.md` — the live
++   model (DR-2026-07-21) is **materiality-scoped**, not a flat commit window: an attestation
++   owes re-grounding only when a doctrine delta adopted after its grounding is material to it
++   (path/rule-id intersection against `governance/doctrine-deltas.json`); immaterial artifacts
++   never trip the check. (Corrected 2026-08-14 — this line previously named
++   `RE_ATTESTATION_WINDOW` = 5 commits; that constant is still defined in
++   `scripts/audit/adherence_log_audit.py` but is dead — `check_7_reattestation_window` reads
++   `governance/doctrine-deltas.json` and never references it.) Bots and merge commits are exempt.
++  gate at a session that had done no research. There is no check named `session_pointer_resolvable`
++  (corrected 2026-08-14 — zero hits across `governance/`, `scripts/`, `.github/`; this line
++  named one that doesn't exist). The real protection lives in the dispatcher: `run_check()` in
++  `scripts/run_checks.py` now FAILs a BLOCKING check whose session pointer is missing, instead
++  of SKIPping it — SKIP would otherwise disarm a blocking gate silently, which is the exact
++  failure mode this paragraph is about. The second capability this line used to attribute to
++  `session_pointer_resolvable` — reporting drift when `LATEST-RESEARCH` falls behind the DB —
++  has no implementation anywhere in the repo. `sessions/handoff-next-session.md` is *not* a
++  pointer and may still be stale; find the current handoff via §9 (the newest `workplan/` file).
+@@@ COMMIT 2026-08-14 0bd3e635 governance: fix the four defects the adversarial audit found live [2026-08-14 06:20]
++  failure mode this paragraph is about. The second capability — reporting drift when
++  `LATEST-RESEARCH` falls behind the DB — **is** implemented, as check **L04** in
++  `scripts/tests/test_db_integrity.py`: it compares the pointer's session date against the
++  newest session inside the gate's scope and fails when they diverge *and* the pointed session
++  has no subjects. (This sentence claimed the opposite for a few hours on 2026-08-14. The
++  correction was made by grepping for the check *name*, finding zero hits, and concluding the
++  *behaviour* was absent — searching for one thing and reporting the absence of another, which
++  is the failure mode this very section warns about.) `sessions/handoff-next-session.md` is *not* a
+@@@ COMMIT 2026-08-15 8f3a2dce governance: execute the Tier-1 retirement batch [2026-08-15 00:13]
++code does *not* honour it** — `scripts/{migrate,probes,test}/**` is out of scope. If you point the
++variable at a scratch copy and run something under those paths, it will read the committed DB
++regardless. (`scripts/db/**` was the fourth directory here, and the one that targeted
++`data/db/guidebook.db` — a *different, legacy* file that was never the canonical database. It was
++archived 2026-08-15 with the Tier-1 batch; `scripts/migrate/**` is now two files, the decision-register
++importer and its guard.)
++`test_assess_cell_pilot`) `PASS: …`. Read the exit code, not the wording. **Ten of the eleven
++are registered** — `test_db_integrity` blocking, nine advisory in the `tests` battery. The one
++unregistered is `test_adjudication_integrity.py` (its subject audit is quarantined on a content
++backlog). `test_generate_parts_4_2.py` was the twelfth and was archived 2026-08-15: it exited 0
++having asserted nothing, because its fixture DB `/tmp/work14.db` does not exist. `validate_db.py`
++was archived in the same batch — `test_db_integrity` supersedes it at 72 checks to 9. (It was
++*repaired* on 2026-08-05, not broken as this paragraph claimed until 2026-08-15; the
++`doi_less_key` crash was fixed then, and it was retired for redundancy rather than for being ill.)
++- **`scripts/init_db.py` is gone** — archived 2026-08-15 because it applied only migration 001 and
++  so never produced a working DB. Use `migrate_db.py --rebuild`. The `db.py init` and `db.py validate`
++  subcommands were retired with it and with `validate_db.py`; both are absent from `--help` rather
++  than left as tracebacks.
+@@@ COMMIT 2026-08-19 59f1155d governance: one operative instrument, superseding every planning document [DOCTRINE: 0f2f525] [2026-08-19 07:22]
++> **START HERE — `decisions/DR-2026-08-19-research-restart-operative-instrument.md`.** Once ratified
++> it is the operative instrument: it supersedes every planning document in `workplan/`, carries the
++> execution order and the runbook, and is meant to be run rather than consulted. This file remains
++> the mechanical map (write path, gates, traps); where the two disagree, the instrument wins and this
++> file is the thing to correct.
+@@@ COMMIT 2026-08-19 a3b71655 governance: rewrite CLAUDE.md — the file was the ratchet [DOCTRINE: 0f2f525] [2026-08-19 18:42]
++# CLAUDE.md — working guide for the Accessible Built Environments Guidebook
++**Rewritten 2026-08-19** to comply with the mission of the preceding fortnight, after an audit
++found this file was itself a recursion engine: it made apparatus **cheap to add and expensive to
++remove**, taxed the project's real deliverable more heavily than its cheapest busywork, and
++enforced by machine only the rule that blocked deletion. The three guardrails that would have
++caught this repository's actual failures had **zero** enforcing code.
++> **Read `decisions/DR-2026-08-19-research-restart-operative-instrument.md` first.** It is
++> RATIFIED and operative: it carries the execution order, the runbook, and the acceptance
++> criterion. It is meant to be **run**, not consulted. This file is the mechanical map — write
++> path, gates, traps. Where they disagree, the instrument wins and this file is what to correct.
++## 0. What will actually stop you
++Five rules. Everything else in this file is orientation.
++1. **Commit format.** `{skill-name}: {action} [YYYY-MM-DD HH:MM]`, timestamp last.
++   `date -u '+%Y-%m-%d %H:%M'`. Use `governance` when no project skill fits.
++2. **Doctrine token on synthesis paths.** Touching `references/bpc-reasoning/`,
++   `references/connection-reasoning/`, `decisions/` or `sessions/` needs
++   `[DOCTRINE: <7-hex>] ` before the timestamp:
++3. **Attestation on the same paths.** `attestations/<slug>.json` against
++   `schemas/attestation.schema.json`.
++4. **Never write `data/guidebook.db` directly.** Migrations only, via
++   `scripts/emit_data_migration.py` → `scripts/migrate_db.py`. Append-only and immutable once
++   committed: fix forward with a compensating migration. CI rebuilds and compares.
++5. **A rename or removal is not done until the callers are swept.** Search every non-archived
++   caller and fix each one. A sweep that stops at the filename is not a sweep — that exact
++   shortcut left two dangling paths inside an attestation on 2026-08-19.
++Rules 2 and 3 are a **tax on the deliverable**, inverted against rule-free `workplan/` files
++which cost nothing at all. They are described here because they are still enforced — not because
++they are defensible. Two facts a reader should have:
++- The commit-message and doctrine-token check is `if: github.event_name == 'push'`, so it is
++  **skipped on every PR**, and merge commits are exempt. On the PR path §0.2 is pure convention.
++- **The doctrine-token apparatus is already queued for abolition** by the ratified instrument's
++  §10 item 4, pending owner signature on **OD-10**. Nothing needs re-arguing; it needs signing.
++Neither rule has ever caught any of the three failures in §2. Attestations have caught real
++deviations — in their free text, which no gate reads for meaning.
++## 1. Symmetry: deleting is as cheap as adding
++**This replaces the old "owner-gate file moves and retirements" guardrail, which was the
++pathology.** Adding a check cost a commit; removing one cost an owner decision. A system with
++that gradient can only accrete, and it did: 65 checks, ~35k executable LOC, most of it policing
++itself.
++- **Code, checks, scripts, dead tables and views: delete them.** No owner gate. You need
++  *evidence* — that it is unreferenced, or vacuous after a real batch, or superseded — not
++  permission. Record the evidence in the commit.
++- **Git history is the archive.** Do not copy files to `_archived/` to "preserve" them; git
++  already did. `_archived/` exists for content retired before this rule and is not to grow.
++- **Owner sign-off is still required for content and doctrine**: mission, audience, CRPD
++  posture, population taxonomy, evidence-tier definitions, jurisdiction and work-product
++  inclusion, licensing, trajectory (the DG-NON class in `governance/decision-protocol.md`).
++  Those are judgements about the book. Code is not.
++- **Adding apparatus carries the burden of proof**, not removing it. Before adding a check,
++  script or table, state what wrong thing reaches the *guidebook* if it does not exist. If the
++  answer is about the apparatus rather than the book, do not add it.
++- **Nothing is added without naming what reads it.** This is the mirror of rule §0.5, which taxes
++  removal only. An unread field, an uncalled script and an unregistered check are the same defect.
++- **A specific, ratified authorisation beats a blanket caution.** On 2026-08-19 a session left 521
++  lines of dead code in place, citing a six-word guardrail, when the code's own docstring and
++  registry note already authorised its retirement. Blanket removal-friction winning ties against
++  specific removal-permission is exactly how this file became a ratchet.
++---
++## 2. The three failure modes that are real
++Derived from what has actually gone wrong here, not from what might.
++**(a) A gate that passes having examined nothing.** Produced four separate times. Every check
++must print `EXAMINED: <n>`; `scripts/run_checks.py` reports zero-subject passes as
++NOTHING-IN-SCOPE and escalates blocking-and-vacuous ones. **When a check passes, confirm it had a
++subject.** A blocking check whose session pointer is missing FAILs rather than SKIPs, deliberately.
++**(b) Prose that contradicts the database.** *Rule: no hand-written counts in derived documents.
++Generate them from the DB, or stamp the document with its generation date and a drift warning.* Counts in this file, in `index.html`, in manifests
++and in audits have all drifted. **Derive every volatile fact — row counts, schema version, CI
++status, the doctrine SHA, the active plan — from the live repo.** This file hardcodes none.
++On 2026-08-19 a rendered search log claimed "three cells are EXACT" while the DB said two, made
++stale within the hour by the same session's own correction.
++**(c) A fabricated citation passing green gates.** On 2026-08-19 all five sources in the first
++research batch were stored with **invented co-authors** — including the deletion of autistic
++community co-authors from a Co-1 paper whose Co-1 warrant *is* their co-authorship. Six gates
++passed it, because each asked whether the author fields were *populated*, never whether they were
++*true*, while `verified_by_tool='crossref'` asserted the very property that had failed.
++The fix, and the general principle: **verification must leave an artefact.**
++`scripts/research/retrieval_log.py` persists every retrieved payload under `retrieval-log/`, and
++`--verify-authors` diffs stored data against the bytes actually received — offline, no network,
++no drift. Storage is cheap; the log is read only when auditing fidelity, which is exactly when it
++is irreplaceable. **Never write a bibliographic field from memory when a payload is in hand.**
++---
++## 3. What this project is
++A reference on architecture, accessibility and built-environment standards centred on **disabled
++people**. Fixed doctrine: a **thinking tool and advocacy project, not an authority** — "the
++purpose of this guidebook is to get people to ask the right questions." Not a prescription
++manual, not a legal authority, not a substitute for professional judgment. "Inclusive /
++accessible / universal" here always means *inclusion of persons with disabilities*.
++Pre-launch, single author (`@jordanelias`). The governance and tooling are elaborate; **the
++content is barely started**. Query the DB for the real state.
++---
++## 4. The data layer
++`data/guidebook.db`, SQLite, committed as a binary blob. `PRAGMA user_version` is the schema
++version. **There is no `sqlite3` CLI** — use Python, read-only:
++**Backbone.** `items` (design parameters) × `populations` meet in `specifications`, the
++per-(item × population) synthesis record. Evidence lives in `evidence_sources` and attaches via
++`source_slug_links`, `evidence_population_match`, `search_admissions`. `source_locators` is a
++**lead index of ~835 identifiers, not evidence** — the R9 duplicate gate currently cannot see it,
++which is a known live defect (OD-5).
++**Changing it.** Schema → new `scripts/migrations/NNN_slug.sql`, bump `user_version`, mirror the
++Pydantic model. Data → `emit_data_migration.py --input` then `migrate_db.py`. Verify with
++`migrate_db.py --rebuild /tmp/rebuilt.db`. `057_baseline_2026-08-12.sql` is the baseline.
++**Research writes go to a scratch copy first.** `cp data/guidebook.db $SCRATCH`, point
++`GUIDEBOOK_DB_PATH` at it inline on every call (the harness resets env between shells), then
++capture the delta with `scripts/research/emit_batch_sql.py` and ship it as a migration. Every
++write-time refusal stays live and the canonical DB's sha256 must not move until the migration is
++applied.
++`scripts/db.py` reads freely and has write subcommands for some tables — but **not** for
++`search_candidates`, `evidence_population_match`, `economics_entries`, `case_studies` or
++`jurisdictional_values` values, and `add-source` cannot write `doi_resolution_outcome`, `url`,
++`pages`, `first_author_last` or author rows. Those need hand-written SQL against the scratch, and
++that gap is where the fabrication of 2026-08-19 entered. There is no `next_ref_id` allocator;
++mint above the `source_locators` high-water mark or you will collide with a held identifier.
++---
++## 5. Running checks
++scripts/preflight.sh                                    # gate your diff vs origin/main
++python3 scripts/run_checks.py --changed-from origin/main --explain
++python3 scripts/run_checks.py --list                    # registry + quarantine
++`governance/check-registry.yaml` is the single inventory; `run_checks.py` is the only thing that
++invokes a check; CI and preflight both call it. Adding a check means editing the registry —
++never a workflow — and now carries the burden of proof in §1.
++CI is four workflows (`ci.yml` gates `main`; three scheduled). **Before assuming a red check is
++yours, read the run and reproduce it locally** — this file deliberately does not record which
++gates are currently red, because that claim went stale twice and was still being cited after the
++backlog it described had cleared.
++---
++## 6. Evidence model, briefly
++`governance/tier-system.md` is operative. **T1** primary controlled research · **Co-1** lived
++experience / participatory design, **co-primary with T1** under CRPD Art 4.3 · **T2** synthesis ·
++**Co-2** OT professional-body CPGs · **T3** grey primary · **T4–T6** the regulatory stratum,
++walled off from full-strength anchoring.
++Markers: **●** confirmed · **◐** policy/standards only · **○** grey/thin. Unmarked is an error.
++Cell states: `stated` / `provisional` / `pending` / `not_applicable`.
++**Co-1's warrant is co-production.** When you cite lived-experience work, the disabled people who
++produced it are part of the evidence, not metadata. Erasing them while claiming the tier is the
++worst failure available here.
++**Synthesis routing:** only Opus-class models write `best_practice_synthesis`. **Citation
++discipline:** confirmed real sources only — "I don't know" beats invention; quantified claims need
++a locator or `[UNVERIFIED-QUANT]`.
++Work from the **ICF/access-need frame with codes AND names**, never from bare axis codes and never
++from population umbrellas. On 2026-08-19 a frame pulled as bare `axis_code` hid that a slug spanned
++two demand mechanisms, and four of five searches were framed on one of them.
++---
++## 7. Traps
++- **`.ignore` hides frozen records from ripgrep** — `_archived/`, `audits/`, `sessions/`,
++  `references/search-log/`, `versions/`, `workplan/_superseded/`. "No matches" ≠ absent: confirm
++  with `ls` or Glob. `grep -r` and `git grep` ignore it; Python tools see everything. Search those
++  paths explicitly when doing history work. **Note the cost:** rendered search logs live under an
++  ignored path, so the project's own research output is invisible to search.
++- **Two session pointers.** `sessions/LATEST` is continuity; `sessions/LATEST-RESEARCH` is the
++  subject of the blocking citation-mining gate. Update `LATEST` on any session close; update
++  `LATEST-RESEARCH` only when the session actually did research.
++- **Session ids: bare stem in the DB, `.md` in pointers and `emit_data_migration --session`.**
++  Getting it wrong scopes a gate to nothing and it passes green.
++- **Don't hand-edit generated output** (`parts/`, `site/`, `audits/`, `tools/*.html`) — regenerate
++  with `scripts/regenerate_derived.sh`. A DB change makes them stale and two blocking checks red.
++- **`schemas/*.py` ↔ SQLite drift is a bug**, not a convention.
++- **PI versioning is intentional** — highest-numbered `governance/project-instructions-v*.md` is
++  live, and it legitimately lags doctrine. Prefer `references/project-standards.md` and recent DRs.
++- **Don't run `scripts/bootstrap.sh`** — PAT-gated, for the claude.ai surface.
++---
++## 8. Where to read for depth
++| What to do now | `decisions/DR-2026-08-19-research-restart-operative-instrument.md` |
++| Doctrine | `governance/mission-and-epistemics.md` |
++| Current operative rules | `references/project-standards.md` |
++| Tiers, markers, weighting | `governance/tier-system.md`, `governance/evidence-architecture.md` |
++| Entity model, ICF frame | `governance/conceptual-model.md`, `governance/functional-taxonomy.md` |
++| Decision process | `governance/decision-protocol.md` + recent `decisions/DR-*` |
++| Architecture | `architecture/project-architecture-guidebook-v2.3.md` |
++*Volatile facts are deliberately absent above. Derive them from the repo.*
+@@@ COMMIT 2026-08-19 97b701d7 governance: OD-10 signed — the doctrine-token apparatus is abolished [2026-08-19 20:04]
++Four rules. Everything else in this file is orientation.
++2. **Attestation on synthesis paths.** Touching `references/bpc-reasoning/`,
++   `attestations/<slug>.json` against `schemas/attestation.schema.json`.
++3. **Never write `data/guidebook.db` directly.** Migrations only, via
++4. **A rename or removal is not done until the callers are swept.** Search every non-archived
++**The doctrine token is gone.** OD-10 was signed 2026-08-19 and the instrument's §10 item 4 is
++executed: the `[DOCTRINE: <sha>]` commit token, its CI step, its enforcing script, the frozen
++recheck counter and the "any doctrinal revision" recheck trigger are all removed. It never caught
++any of the three failures in §2, and its own gate was push-only — skipped on every PR, with merge
++commits exempt — so on the path the workflow actually uses it was never more than convention.
++Rule 2 is a **tax on the deliverable**, inverted against rule-free `workplan/` files which cost
++nothing at all. It is kept because attestations have caught real deviations — in their free text,
++which no gate reads for meaning. It is the next candidate if the ceremony is cut further.
++The commit-message format check remains, and is still `if: github.event_name == 'push'`.
++- **Git history is the archive for CODE.** Do not copy scripts or checks to `_archived/` to
++  "preserve" them; git already did — delete them. **Owner ruling 2026-08-19: `_archived/` IS
++  allowed to grow**, and is the right home for retired *content* — superseded plans, prose and
++  records a reader may want to find without a git archaeology session. The distinction is
++  reader-facing content versus executable surface, not preservation.
++- **Nothing is added without naming what reads it.** This is the mirror of rule §0.4, which taxes
+@@@ COMMIT 2026-08-19 0ac15003 governance: adversarial review of the deletion pass — 10 of 12 findings fixed [2026-08-19 20:53]
++that gradient can only accrete, and it did — to sixty-odd registered checks and ~35k executable
++LOC, most of it policing itself. (Derive the live figures:
++`python3 -c "import yaml;print(len(yaml.safe_load(open('governance/check-registry.yaml'))['checks']))"`.)
++**lead index of identifiers, not evidence** (`SELECT COUNT(*) FROM source_locators`) — the R9 duplicate gate currently cannot see it,
+@@@ COMMIT 2026-08-22 a11e18d9 governance: execute acts 0-3 — record corrections, two code fixes, and the bibliography repaired from held payloads [2026-08-22 01:31]
++that gradient can only accrete, and it did. **Derive both live figures; do not read a number here.**
++This file's own §2(b) forbids hardcoded counts in derived documents, and the "sixty-odd registered
++checks and ~35k executable LOC" that stood here until 2026-08-22 was stale from the moment the
++2026-08-20 cull removed 6,716 of those lines:
++```
++python3 -c "import yaml;d=yaml.safe_load(open('governance/check-registry.yaml'));print(len(d['checks']),'checks;',len(d['quarantine']),'quarantined')"
++find scripts tools -type f \( -name '*.py' -o -name '*.sh' \) -not -path '*/__pycache__/*' -print0 | xargs -0 cat | wc -l
++```
++The shape that matters is not the total but the ratio: **most of the executable surface polices the
++repository rather than producing the book**, and the cull removed dead weight from both sides without
++changing that ratio.
+@@@ COMMIT 2026-08-24 c3038e46 governance: the owner outranks the paperwork - CLAUDE.md rule 0 [2026-08-24 04:38]
++Five rules. Everything else in this file is orientation.
++0. **A live owner statement supersedes every prior ratified record it touches, on contact.** Your
++   job on hearing one is to **record the supersession, never to weigh the ruling against the
++   paperwork it changes.** A DR, a RULE, an ADOPTED directive — these are what a ruling *changes*.
++   They are never an argument against it, and citing one back at the owner is not diligence.
++   **This rule is numbered 0 because the rest of this file tilts the other way** — §1 says *"a
++   specific, ratified authorisation beats a blanket caution"*, `project-standards.md` says merge
++   ratifies with the force of an explicit directive, and DR-2026-08-19 says *"validity in this
++   repository flows from ratification"*. All true **between records**. None of them reaches the
++   owner.
++   *Added 2026-08-24 after an audit found **nine instances** since 2026-07-13 of paperwork being
++   argued against a live directive. The worst: on 2026-08-18 the owner ruled `axes` a bad coined
++   term and said use ICF codes directly, marked "do not relitigate" — and the **next day** a batch
++   pulled the frame as bare `axis_code`, framing four of five searches on one mechanism and hiding
++   a second. That one changed research output. In the same class, an agent invented an owner
++   directive that was never given and built a 531-row table on it.*
++4b. **Never report an owner ruling absent from a search that could not have seen it.** `.ignore`
++   hides `sessions/**` from ripgrep and the Grep tool, and **owner rulings live overwhelmingly in
++   `sessions/`**. `grep -r` and `git grep` ignore `.ignore` and find them instantly. On 2026-08-24 I
++   twice told the owner a ruling of theirs did not exist in this repository; it was in `CLAUDE.md`
++   §6 and in a session record, and §7 trap 1 warns of exactly this. **A ruling can be in the
++   repository, in a file the traps name, and still fail to bind — if the search is worse than the
++   record.**
+@@@ COMMIT 2026-08-24 68c5126a governance: the four rulings reach an operative surface, a day late [2026-08-25 00:12]
++**Seven rules.** Everything else in this file is orientation. *(This line read "Five" while the
++list held six, from 2026-08-24 until 2026-08-25 — a hand-written count in a derived document,
++which §2(b) forbids. Count the list, do not trust a prose number.)*
++   shortcut left two dangling paths inside an attestation on 2026-08-19. **A VIEW IS A CALLER**, and so is a
++   skill: migration 064 exists because 063 swept eight Python readers and six skills and missed
++   `v_item_provenance`. Grep `sqlite_master` as well as the tree, and **treat a 0-row object as
++   unproven, not clean** — `specifications` holds 0 rows, so that view rendered nothing, so a
++   byte-exact diff of every regenerated output proved it clean while it was broken.
++5. **Never write the same fact into a second table. Point, do not copy.** Owner ruling 2026-08-24
++   (`DR-2026-08-24` §2.1, now in `references/project-standards.md`): *"It is better to have a table
++   cell point to another table cell than to rewrite."* Each stage — research → evidence → synthesis
++   → specification → render — holds only its own data; anything earlier is reached by pointer on the
++   shared reference ID. **A parity check is not a fix** — it makes a dual home survivable, therefore
++   permanent. And **a column a committed data migration INSERTs can never be dropped**: grep
++   `scripts/migrations/data_*` for the name first, then writer-retire, reader-retire, NULL forward.
++6. **Commit the scratchpad at every natural break, not at session end.** Owner directive 2026-08-25.
++   A scratchpad that lives only in context is not a review surface; compaction, session end and
++   container reclamation all take it. This repository paid for that twice in two days — the
++   pointer-discipline queue existed only in a conversation while three of its items shipped citing
++   labels no file defined. If no session directory exists, create it and commit into it rather than
++   waiting for a session record. `governance: session command log [YYYY-MM-DD HH:MM]` is a complete
++   commit message.
++**The frame is the FULL CROSS-PRODUCT, and applicability is an OUTPUT of synthesis, not an input.**
++Owner ruling 2026-08-24 (`DR-2026-08-24` §2.4): *"Every research slug gets cross-referenced against a
++population code, access need or ICF code because there is always the chance that there is an
++unexpected connection between them… we are waiting until we have finished our syntheses to ensure we
++define them with evidenced justification, not presuppositions."* So the question is never *"which
++populations does this slug already link to"* — that presupposes the answer. **Zero
++`item_population_links` on a slug is the correct pre-synthesis state, not a defect**, and D-0165 does
++not block research: it is downstream of it.
+@@@ COMMIT 2026-08-24 df4a58ac governance: pydantic is why main looks broken — hook it, document it [2026-08-25 00:34]
++python3 -c 'import pydantic' || pip install 'pydantic==2.13.3'   # DO THIS FIRST. See below
++> ### **`pydantic` IS NOT INSTALLED IN A FRESH CONTAINER, AND WITHOUT IT THE REPOSITORY LOOKS BROKEN**
++>
++> `.claude/hooks/ensure-deps.sh` now installs it at `SessionStart`, but it exits 0 on failure by
++> design — offline, or with no pip, you are on your own. **Check before you believe any red result.**
++> Measured on `origin/main` at `d6ef7e9`, 2026-08-25:
++>
++> | | Blocking failures | Advisory | Result |
++> |---|---|---|---|
++> | without `pydantic` | **5** | 10 | **FAIL** |
++> | with `pydantic` | **0** | 4 | **PASS**, 50 green |
++>
++> The five are `validate_schema`, `validate_evidence_state`, `audit_adversarial_use`,
++> `decision_capture`, `doctrine_recheck` — **the entire governance battery**, which
++> `check-registry.yaml` already declares `deps: [pydantic]`.
++>
++> **This is the one place §5's advice below inverts, so read it twice.** "Reproduce it locally
++> before assuming a red check is yours" normally protects you. Here the reproduction *succeeds* —
++> on untouched `main` — and a session that skips the dependency check can spend a day fixing
++> governance failures it did not cause and cannot fix.
++>
++> **Never `pip install -r requirements.txt` in this container.** It pins `PyYAML==6.0.3`; pip
++> refuses to uninstall the Debian-managed `PyYAML 6.0.1` that is present and working
++> (*"Cannot uninstall PyYAML 6.0.1, RECORD file not found"*), the whole install aborts, and
++> `pydantic` never lands. Install `pydantic` alone.
++>
++> **If you add a `SessionStart` hook, APPEND it — never insert at index 0.**
++> `scripts/generate/research_contract_hook.py` reads
++> `SessionStart[0]["hooks"][0]["command"]` **by hardcoded index** and compares it to
++> `governance/research-contract.yaml`. Inserting ahead of the contract turns the blocking
++> `research_contract_sync` check red with a diff that reads as contract drift and is not.
++> Cost me a cycle on 2026-08-25.
+@@@ COMMIT 2026-08-25 6cc8a044 governance: the owner's five stages, recorded on contact [2026-08-25 00:26]
++## 0.5 The five stages — the map rule 5 depends on
++**Owner ruling 2026-08-25**, superseding the owner's own list of 2026-08-24:
++> **`research → evidence collection → judgment → synthesis → render`**
++Rule 5 says each stage holds only its own data and anything earlier is reached by pointer. **That
++is unusable without knowing which stage a table is in** — you cannot tell a legitimate
++stage-specific fact from a copy. So the map is a stopper, not orientation.
++**Substrate is not a stage.** The vocabularies and registries — `items`, `populations`, `slugs`,
++`terms`, `access_needs`, the crossing maps, `decisions`, `data_migrations` — are the layer all five
++stages point into.
++| Stage | Holds |
++|---|---|
++| **research** | What was searched, screened and mined, plus the clue store |
++| **evidence collection** | What was admitted, its identity, verification and extraction |
++| **judgment** | Determination — grading, population matching, the cell. Writes `specifications` |
++| **synthesis** | Weighing, convergence, cross-slug findings |
++| **render** | Book surfaces — `site/`, `parts/`, `tools/*.html`, and the content tables behind them |
++**`specifications` is a TABLE, not a stage** — `judgment` writes it. The 2026-08-24 wording that
++made it a stage is superseded.
++**Derive the table-to-stage assignment; do not read one out of a document.** The six-bucket
++assignment in the 2026-08-24 stage-discipline audit is agent-authored, predates this ruling, and
++must be re-derived against these five stages before it is relied on again.
++**Re-entrancy still holds and is a different question.** `governance/pipeline-map.yaml` established
++2026-08-21 that a walk **re-enters** stages rather than passing through them once — a layer-3
++artefact legitimately produces layer-2 rows. That answers *write order*. This map answers *what a
++table may hold*. Both are true; do not use one to argue against the other.
++**The machine already enforces this spine** — `tools/pipeline_completeness.py` and the blocking
++`pipeline_completeness_fresh` gate. Stage 2's identifier there still reads `collection`; the rename
++to `evidence collection` is owed and is a rule-4 caller sweep.
++---
++bash .claude/hooks/ensure-deps.sh    # pydantic + jsonschema. DO THIS FIRST. See below
++> nothing lands. Install the individual packages.
++>
++> **The dependency list has ONE home: `governance/check-registry.yaml`'s `batteries:` block.**
++> `requirements.txt` is a second home and it already disagreed — it names `pydantic` and
++> `PyYAML` and omits **`jsonschema`**, which the registry declares for the `research` battery and
++> which attestation validation needs. Found 2026-08-25 by an attestation validating only after a
++> hand install. `ensure-deps.sh` now reads the registry rather than carrying a copy (rule 5).
+@@@ COMMIT 2026-08-25 1b953d58 governance: reconcile the stages, and put them first [2026-08-25 00:38]
++**The pipeline below is the frame everything else in this file reads against.** It is first
++because rule 5 — never write the same fact into a second table — cannot be applied without it:
++judging whether a column is a legitimate stage-specific fact or a copy requires knowing which
++stage its table belongs to. Owner ruling 2026-08-25.
++---
++## THE PIPELINE — read this before anything else
++**Owner ruling 2026-08-25**, superseding the owner's own list of 2026-08-24:
++> **`research → evidence collection → judgment → synthesis → render`**
++Rule 5 says each stage holds only its own data and anything earlier is reached by pointer. **That
++is unusable without knowing which stage a table is in** — you cannot tell a legitimate
++stage-specific fact from a copy. So the map is a stopper, not orientation.
++**Substrate is not a stage.** The vocabularies and registries — `items`, `populations`, `slugs`,
++`terms`, `access_needs`, the crossing maps, `decisions`, `data_migrations` — are the layer all five
++stages point into.
++| Stage | Holds |
++|---|---|
++| **research** | What was searched, screened and mined, plus the clue store |
++| **evidence collection** | What was admitted, its identity, verification and extraction |
++| **judgment** | Determination — grading, population matching, the cell. Writes `specifications` |
++| **synthesis** | Weighing, convergence, cross-slug findings |
++| **render** | Book surfaces — `site/`, `parts/`, `tools/*.html`, and the content tables behind them |
++**`specifications` is a TABLE, not a stage** — `judgment` writes it. The 2026-08-24 wording that
++made it a stage is superseded.
++**Derive the table-to-stage assignment; do not read one out of a document.** The six-bucket
++assignment in the 2026-08-24 stage-discipline audit is agent-authored, predates this ruling, and
++must be re-derived against these five stages before it is relied on again.
++**Re-entrancy still holds and is a different question.** `governance/pipeline-map.yaml` established
++2026-08-21 that a walk **re-enters** stages rather than passing through them once — a layer-3
++artefact legitimately produces layer-2 rows. That answers *write order*. This map answers *what a
++table may hold*. Both are true; do not use one to argue against the other.
++**The machine enforces this spine**, and as of 2026-08-25 it enforces it under these names:
++`governance/pipeline-contract.yaml` (the single home of the stage ids),
++`tools/pipeline_completeness.py`, and the blocking `pipeline_completeness_fresh` gate. The id is
++`evidence-collection`; its display form is **derived** by `stage_label()`, never stored beside it.
++---
++**Count the list.** Everything else in this file is orientation. *(A prose number stood here
++twice and disagreed with the list both times — "Five" over six entries, then "Seven" over eight.
++§2(b) forbids hand-written counts in derived documents, and this was one. There is no number now.)*
+@@@ COMMIT 2026-08-25 e9b07e6c governance: the rename missed a caller class — the registry is a caller [2026-08-25 00:44]
++python3 scripts/run_checks.py --selftest               # RUN THIS AFTER ANY RENAME. See below
++> **`--changed-from` DOES NOT RUN THE SELFTEST, AND THE SELFTEST IS WHERE A RENAME FAILS.**
++CI's *Classify change* job runs `--selftest`; `--changed-from origin/main` does not. On 2026-08-25
++I renamed a pipeline stage id, swept `scripts/`, `tools/` and `schemas/`, got a green
++`--changed-from`, pushed, and CI failed on `C7 every contract basis resolves to a real criterion`:
++`governance/check-registry.yaml` encodes stage-qualified `basis: <stage>/<criterion>` references,
++and one still named the old stage. **The registry is a caller.** After any rename, run
++`--selftest` as well, and grep the registry for the old name.
++**If you add a `SessionStart` hook, APPEND it — never insert at index 0.**
+@@@ COMMIT 2026-08-25 ee2cf8ff research: ACT 1 — one place opens the database [2026-08-25 04:40]
++that gap is where the fabrication of 2026-08-19 entered. **There is no ref_id allocator, and the rule this file gave for weeks was WRONG.** It said mint
++above the `source_locators` high-water mark. Measured 2026-08-25: `source_locators` tops out at
++**REF-00964** and `evidence_sources` at **REF-00970**, so that rule yields REF-00965 — a live
++evidence row. **The high-water mark is the UNION of every table holding a ref_id.** Do not compute
++it by hand: `dbcore.next_ref_id(conn)` IS that rule, computed and never stored — a counter table
++would be a second home for a fact those columns already jointly state (rule 5).
+@@@ COMMIT 2026-08-25 057aff0e governance: ACT 3 — the write path is one sentence now [2026-08-25 05:42]
++**THE WRITE PATH IS ONE SENTENCE, and as of 2026-08-25 there is no longer a second one:**
++scratch copy → `scripts/db.py` subcommands → `scripts/research/emit_batch_sql.py` →
++`scripts/emit_data_migration.py` → `scripts/migrate_db.py`.
++*This paragraph used to end differently. It read: `db.py` has no subcommand for
++`jurisdictional_values`, and `add-source` cannot write `doi_resolution_outcome`, `url` or
++`pages` — so **"those need hand-written SQL against the scratch, and that gap is where the
++fabrication of 2026-08-19 entered."** The gap was the CAUSE, not the setting, and it is closed:
++every one of those tables and columns now has a writer that REFUSES (FK existence, the column's
++own CHECK vocabulary, R3 locators, MISMATCH reasons, duplicate identities). Do not hand-write SQL
++against a table the CLI can reach; if you find one it cannot, that is a coverage bug to fix, not a
++licence to bypass.*
++**`db.py` refuses, and that is its whole value.** A writer that merely INSERTs is worse than hand
++SQL because it looks safe. Two refusals are deliberately *absent* and must stay absent:
++`add-population-match` does **not** enforce uniqueness on (ref_id, population) — a dissenting
++adversarial grade lands as a second row (`DR-2026-08-19` §7) and divergent grades read as a
++contest — and `add-source` exposes no `--year`/`--journal` for an entry that carries a `ref_id`,
++because those are reached through the pointer.
++**Vocabularies come from the schema, not from a list in the code.** `dbcore.check_values()` reads
++the column's own CHECK. Live rows are a *sample* of a vocabulary, never the vocabulary:
++`search_candidates.disposition` declares `OUT-OF-SCOPE` and no live row uses it, so a
++refusal built from live rows would reject a legitimate value. **There is no ref_id allocator, and the rule this file gave for weeks was WRONG.** It said mint
+@@@ COMMIT 2026-08-25 cdef4900 governance: three corrections the stage ruling forces [2026-08-25 18:20]
++**A CROSS-STAGE VIEW *IS* THE POINTER, AND IS THEREFORE THE MOST PROTECTED OBJECT IN THE SCHEMA.**
++Rule 5 says point, do not copy. **A view that joins two stages on the shared reference ID is what
++"point" MEANS in SQL** — the owner's *"call up information from any one so long as you point to the
++correct table and column"*, and *"for rendering a citation, we point towards the evidence table for
++that reference ID"*, are descriptions of a join. Measured 2026-08-25, four views cross a boundary:
++`v_source_admission` (evidence-collection ← research), `v_item_provenance` and `v_source_reach_all`
++(evidence-collection ← judgment), `v_divergence` (judgment ← synthesis).
++**Before deleting any view, ask which stages it spans.** A cross-stage view is not apparatus and is
++not a candidate for a cull — deleting it removes the pointer and forces the next reader back to
++copying, which is the defect the whole pointer-discipline series exists to remove. This is the
++missing half of rule 5, and its absence is why `workplan/2026-08-22-master-execution-plan.md` R6
++carried a standing order to delete eleven views, two of which are live pointers — one of them the
++designated remedy for a violation still on the books, the other repaired at the cost of migration
++064 the day before. **R6 is VOID; do not obey it.**
+@@@ COMMIT 2026-08-25 190afe1f governance: the command log named the wrong session for three sessions [2026-08-25 22:04]
++- **Two session pointers, and NEITHER ONE NAMES THE SESSION YOU ARE IN.** `sessions/LATEST` is
++  continuity; `sessions/LATEST-RESEARCH` is the subject of the blocking citation-mining gate.
++  Update `LATEST` on any session close; update `LATEST-RESEARCH` only when the session actually
++  did research. **Because both move at CLOSE, both name the PREVIOUS session for the whole life
++  of the current one** — so anything that needs "the session running now" must DERIVE it, never
++  read a pointer. Measured 2026-08-25: `record-command.py` read `LATEST` and filed three
++  sessions' Bash logs into one file named after the earliest (5 lines + 405 + 274), while the two
++  later sessions' scratchpad directories held no log at all. That was itself a *fix*, applied
++  2026-08-23, for the identical failure under `.claude/session` — swapping one close-out pointer
++  for another changed which stale name was written, not that it was stale. The derivation that
++  works needs no new pointer: **a session is closed exactly when `sessions/<stem>.md` exists**, so
++  a `scratchpad/session_*` directory with no record behind it is open.
+@@@ COMMIT 2026-08-27 c94a7159 governance: six stages, the -item spine, and the keys that were never there [2026-08-27 01:32]
++**Owner ruling 2026-08-27**, superseding the five-stage list of 2026-08-25:
++> **`research → evidence collection → judgment → synthesis → specification → render`**
++In the owner's own formulation: *"you research slugs, evidence research, judge evidence, synthesize
++judgments, specify syntheses, and render specifications."* **`specification` is a stage again, and it
++comes AFTER synthesis** — which restores `governance/conceptual-model.md:90`'s own arrow (*"BPC
++synthesis produces specifications"*), unchanged in the entity model since the baseline. The
++2026-08-25 wording below is superseded and is not an argument against this; full record in
++`references/project-standards.md`, 2026-08-27.
++`terms`, `access_needs`, the crossing maps, `decisions`, `data_migrations` — are the layer all six
++stages point into. (`items` is retired as a table name by the 2026-08-27 `-item` ruling; the word was
++the ambiguity.)
++| **judgment** | Whether an extraction is sound and how it weighs — grading, population matching |
++| **synthesis** | What the judgments say together — weighing, convergence, cross-slug findings |
++| **specification** | The determination: *therefore 1200 mm, marked ●*. Writes `specification_items` |
++**Every stage's hand-off object is `<stage>_items`, and the hand-off is a NOT NULL foreign key.**
++Owner ruling 2026-08-27. Measured the same day: **not one foreign key in the schema lands on any
++stage's hand-off object** — `source_locators` and `bpc_metadata` have zero inbound keys at all, and
++`source_value_extractions` and `specifications` have one each, both same-stage. All 41 cross-stage
++keys point at substrate vocabularies or sideways. **The walk itself has no keys**, which is why it
++does not walk. The rename creates the spine; `judgment_items` is a NEW table, not a rename.
++**Derive the table-to-stage assignment; do not read one out of a document.** Every bucket assignment
++written before 2026-08-27 — including the 2026-08-25 derivation in
++`scratchpad/session_2026-08-25-pipeline-smoke-test-mobility/STAGE-TABLE-MAP.md` — predates the
++six-stage ruling and must be re-derived against these six stages before it is relied on again.
++that reference ID"*, are descriptions of a join. **Re-measured 2026-08-27 — resolving nested views
++and quoted table names, which the earlier pass missed — SEVEN views cross a boundary, not four:**
++`v_source_admission`, `v_item_provenance`, `v_source_reach_all`, `v_code_floor_only`, `v_pending`,
++`v_item_extractions`, `v_coverage_priority`. **`v_divergence` is NOT one** — it reads
++`specifications` and `convergence_assessment`, and the earlier list mis-assigned it. Four more views
++are protected than the old list named. (These spans are stated against the five-stage map and are
++themselves owed a re-derivation under the six-stage ruling.)
+@@@ COMMIT 2026-08-27 13eee835 governance: the audit refuted seven claims, including one the owner had already ruled [2026-08-27 02:59]
++`source_value_extractions` and `specifications` have one each, both same-stage. **Re-measured under
++the six stages, 2026-08-27: 43 foreign keys cross a boundary and 37 stay inside one, landing on
++eight columns** — `slugs.slug` 14 · `items.item_code` 10 · `evidence_sources.ref_id` 7 ·
++`populations.population_code` 7 · `gaps.gap_id` 2 · `convergence_assessment.convergence_id` 1 ·
++`reasoning_doc_citations.citation_id` 1 · `search_executions.exec_id` 1. *(The widely-quoted 41/39
++on seven columns is the FIVE-stage figure and must not be repeated inside this frame.)* Not one of
++them is a hand-off. **The walk itself has no keys**, which is why it does not walk. The rename creates
++the spine; `judgment_items` is a NEW table, not a rename.
++that reference ID"*, are descriptions of a join. **Re-measured 2026-08-27, and the count depends on a
++convention this file had never stated.** Substrate is not a stage, so a view reading ONE stage plus
++substrate crosses nothing. Under that convention — the one this file already uses — **FIVE views
++cross a stage boundary**: `v_source_admission`, `v_item_provenance`, `v_source_reach_all`,
++`v_code_floor_only`, `v_pending`. `v_coverage_priority` (research + substrate) and
++`v_item_extractions` (evidence + substrate) do **not**, and a first pass this session wrongly counted
++them, briefly putting "seven" in this file. `v_divergence` reads `specifications` and
++`convergence_assessment`, which the six-stage ruling puts in *different* stages — so it crosses, and
++the pre-2026-08-27 list was right about it for the wrong reason. **State the convention whenever
++quoting this count.**
+@@@ COMMIT 2026-08-27 ab74930e governance: the audit caught me breaking a rule I wrote an hour earlier [2026-08-27 03:03]
++**Every stage's hand-off object is `<stage>_items`.** Owner ruling 2026-08-27. **The KEY SHAPES below
++are not the owner's words and must not be quoted as such** — the owner ruled the naming and the
++cardinality (*"one-to-many rows of judgment provide one row for syntheses"*); NOT NULL columns,
++junctions and the fan-out/fan-in pivot are agent design derived from that cardinality, and the
++evidence→judgment shape is **reopened**: the owner said *"each row of evidence provides one row for
++judgment"* (1:1) and the first record of it said 1:N. Measured the same day: **not one foreign key in the schema lands on any
++**The machine enforces a FIVE-stage spine and has not caught up with the 2026-08-27 ruling.**
++`governance/pipeline-contract.yaml`'s `stages:` list and `tools/pipeline_completeness.py`'s `STAGES`
++both still read `research → evidence-collection → judgment → synthesis → render`, with no
++`specification`. Until that lands, **the declared single home of the stage ids disagrees with this
++file**, and this file is the one that changed. What the machine does enforce, under these names:
++status, the doctrine SHA, the active plan — from the live repo.** This file hardcodes as few as it
++can, and the pipeline section above now carries three (43/37 cross-stage keys on eight columns; five
++cross-stage views) because a wrong figure in each was being quoted onward. **Each is stamped
++2026-08-27 and each is a re-derivation command away** — treat them as dated, not as current.
+@@@ COMMIT 2026-08-27 f7092a61 governance: the seven-stage spine lands in the machine [2026-08-27 15:18]
++**THE MACHINE NOW ENFORCES THE SEVEN-STAGE SPINE.** Landed 2026-08-27 (D-0167):
++both read `base → research → evidence → judgment → synthesis → specification → render`. The declared
++single home of the stage ids and this file agree again, and the disagreement that stood for a day is
++closed. What enforces it, under these names: `governance/pipeline-contract.yaml` (the single home of
++the stage ids), `tools/pipeline_completeness.py`, and the blocking `pipeline_completeness_fresh`
++gate. **The id is `evidence`, not `evidence-collection`** — renamed in the same change, because the
++ruled spine says *Evidence*; its display form is **derived** by `stage_label()`, never stored beside
++it.
++**`base` is a stage with real criteria, and none of them was invented.** Its six contract criteria
++are enforced by checks that already ran and had no stage to belong to — `validate_schema`,
++`validate_population`, `validate_axes`, `validate_jurisdiction`, `validate_items`,
++`retired_vocabulary` (plus `validate_schema_cross_check` and `population_integrity_audit`), **eight
++checks moved off `basis: unattributed`, three of them blocking.** The reason they were unattributed
++is that the contract had no `base` stage to attribute them to.
++**Four criteria moved from `judgment` to `specification`** — `governing-refs-nonempty`,
++`no-regulatory-stratum-stated`, `tier3-alone-threshold`, `derivation-handshake`. All four are
++enforced by `scripts/validate_evidence_state.py` **against the `specifications` table**, so they were
++specification criteria mis-filed under judgment. Judgment keeps `handoff-fanout-preserved` and
++`convergence-independence`, which are stated over its own object. **`--selftest` caught three basis
++refs still pointing at `judgment/…` after the move** — the registry is a caller, and C7 is the check
++that proves the sweep.
+@@@ COMMIT 2026-08-28 8229b8a3 governance: §7 named a derivation the code had already outgrown [2026-08-28 17:56]
++  for another changed which stale name was written, not that it was stale. **FIXED, and the fix
++  is not the derivation this paragraph used to end on.** `.claude/hooks/record-command.py`'s
++  `open_session()` derives the stem — a session is closed exactly when `sessions/<stem>.md`
++  exists, so a `scratchpad/session_*` directory with no record behind it is open — but that is
++  only the OPENING GUESS, because it breaks the moment a session writes its own close-out record
++  and keeps working, which is the documented ritual: measured, the guess then returned a session
++  that had ended a day earlier. The anchor is the **harness session id**, written onto every line
++  and followed from line 2 onward, because it does not care about records at all. Do not
++  re-derive the weaker rule from this paragraph; read the function.
+@@@ COMMIT 2026-09-02 6bd2842b provenance: preserving transcripts was an act of memory; make it a command [2026-09-02 23:29]
++6. **Commit the scratchpad — AND THE AGENT TRANSCRIPTS — at every natural break, not at
++   session end.** Owner directive 2026-08-25; extended to transcripts 2026-09-02 after the
++   owner asked whether an adversarial pass's workings had been lost and they very nearly
++   had been. `python3 scripts/preserve_transcripts.py` copies this container's agent
++   transcripts into `transcripts/`, and `--check` says whether anything is still
++   unpreserved. **A subagent that runs read-only writes nothing at all**, so its entire
++   workings live in `~/.claude/projects` — ephemeral container storage that a fresh clone
++   does not inherit. Batch 05's antagonist found a containment relation and a false
++   provenance citation; both survived only because someone asked in time. A container
++   restart the same day had already killed one antagonist mid-run. **Its conclusions are
++   not a substitute for its workings: a finding you cannot trace is a finding you cannot
++   correct.** Deliberately NOT a registered gate — `--check` is red for the whole life of a
++   session, because the orchestrator's own transcript grows until the session ends, and a
++   check that is red by construction teaches its reader to ignore it. Owner directive 2026-08-25.
+@@@ COMMIT 2026-09-02 ab2dbd30 governance: rule 6 said "Owner directive 2026-08-25" twice [2026-09-02 23:58]
++   check that is red by construction teaches its reader to ignore it.
++   container reclamation all take it, and the same is true of a transcript. This repository paid for that twice in two days — the
+@@@ COMMIT 2026-09-03 f6b506bb governance: hide the transcript JSONL from ripgrep, keep the index [2026-09-03 01:26]
++  `references/search-log/`, `versions/`, `workplan/_superseded/`, and **the JSONL under
++  `transcripts/`** (owner ruling 2026-09-03; `transcripts/README.md` and every `index.json`
++  stay searchable on purpose, so a grep still finds THAT a transcript exists and whose it
++  is). That last entry matches `transcripts/**/*.jsonl` rather than the directory,
++  because `transcripts/**` with negations FAILED a planted-token test: `**` excludes the
++  session directory, and gitignore cannot re-include a file whose parent is excluded. The
++  `sessions/**` + `!sessions/LATEST` precedent works only because LATEST sits at the top
++  level of the excluded directory. "No matches" ≠ absent: confirm
+@@@ COMMIT 2026-09-03 8ad0b955 governance: T0.1, and the instruction in it that would have made CLAUDE.md wrong [2026-09-03 01:39]
++  that had ended a day earlier. **The harness session id was then called the anchor. IT IS NOT,
++  and that claim is what this trap now exists to correct.** A `sid` identifies the HARNESS
++  session, and one harness session spans as many project sessions as the container survives —
++  measured 2026-09-02, one sid covered batch 04, a repairs session and batch 05, so the rule
++  matched the first directory it ever wrote to and returned it for all three. **All 969 lines
++  landed in one folder while the newest batch had no command log at all**, the hook locking onto
++  its own first mistake, which is why the misfiling was total rather than partial (D05-004).
++  **The anchor is `scratchpad/CURRENT`**, a stated fact that outranks every inference — and,
++  unlike `sessions/LATEST` and `LATEST-RESEARCH` above, it moves at **OPEN**, which is the only
++  time a pointer to the running session can be right. Set it when you create the batch's folder;
++  `scratchpad/README.md` says how. Do not re-derive any weaker rule from this paragraph; read the
++  function and its tests C01–C04.
+@@@ COMMIT 2026-09-09 09133cd9 governance: CLAUDE.md becomes Layer 0, and D-0184 reaches the contract [2026-09-09 05:29]
++**Layer 0.** This file and the checks are what ensure Layer 1's architecture, shape and schema are
++working (owner, 2026-09-09). It holds **process, workflow and rules only**. Every volatile fact —
++counts, versions, CI state — is derived here, never stated. Where it disagrees with
++`decisions/DR-2026-08-19-research-restart-operative-instrument.md`, that instrument wins and this
++file is what to correct.
++## 1. Run these first
++```
++bash .claude/hooks/ensure-deps.sh                          # pydantic + jsonschema. DO THIS FIRST
++scripts/preflight.sh                                       # gate your diff vs origin/main
++python3 scripts/run_checks.py --changed-from origin/main --explain
++python3 scripts/run_checks.py --selftest                   # AFTER ANY RENAME — see rule 4
++python3 scripts/run_checks.py --list                       # registry + quarantine
++```
++**A fresh container has no `pydantic`, and without it the whole governance battery fails on
++untouched `main`.** `ensure-deps.sh` exits 0 on failure by design, so check before you believe any
++red result. **Never `pip install -r requirements.txt`** — it pins `PyYAML==6.0.3` against the
++Debian-managed 6.0.1, pip refuses to uninstall it, and nothing lands. Install packages
++individually. `governance/check-registry.yaml`'s `batteries:` is the one home of the dependency
++list.
++**`--changed-from` does not run `--selftest`, and the selftest is where a rename fails.** The
++registry encodes stage-qualified `basis: <stage>/<criterion>` refs; CI runs the selftest and your
++local gate does not.
++## 2. The rules that stop you
++Each rule carries what enforces it. **"NOT ENFORCED" means you are the gate** — no check will catch
++you, and every one of this session's nine defects broke a rule in that state.
++**0. A live owner statement supersedes every prior ratified record it touches, on contact.** Record
++the supersession; never weigh the ruling against the paperwork it changes. A DR, a RULE, an ADOPTED
++directive are what a ruling *changes* — never an argument against it. Numbered 0 because the rest of
++this file tilts the other way.
++*Proof: on 2026-08-18 the owner ruled `axes` a bad coined term, marked "do not relitigate", and the
++next day a batch framed four of five searches on bare `axis_code`, hiding a second mechanism.*
++→ **NOT ENFORCED — you are the gate.**
++**1. Commit format.** `{skill-name}: {action} [YYYY-MM-DD HH:MM]`, timestamp last, from
++`date -u '+%Y-%m-%d %H:%M'`. Use `governance` when no project skill fits.
++→ Enforced by `check_commit_msg.py`, **push events only** (`ci.yml:257`) — skipped on every PR.
++**2. Attestation on synthesis paths.** Touching `references/bpc-reasoning/`,
++`references/connection-reasoning/`, `decisions/` or `sessions/` needs `attestations/<slug>.json`
++against `schemas/attestation.schema.json`.
++→ Enforced by `attestation_presence`, `attestation_schema` (both blocking). **No gate reads the free
++text for meaning**, which is where attestations have actually caught deviations.
++**3. Never write `data/guidebook.db` directly.** Migrations only:
++`scripts/emit_data_migration.py` → `scripts/migrate_db.py`. Append-only and immutable once
++committed — fix forward with a compensating migration.
++→ Enforced by `migration_reproducibility` (blocking), **which compares row COUNTS only** — an UPDATE
++is invisible to it. `migration_reproducibility_deep` compares every row and is **advisory**.
++→ **And the repository breaks this rule on a timer.** The scheduled `source-verification` workflow
++commits a `pipeline_runs` row straight into the blob. `migration_reproducibility` cannot see it —
++`pipeline_runs` is in that script's `EXEMPT_TABLES`, because it is not reproducible from migrations,
++which is the same fact stated as an exemption. A rebuild does not reproduce it, and **every open PR
++touching the DB inherits a binary conflict when it fires** (2026-09-07 did exactly that to PR #128).
++Resolving such a conflict costs nothing: take the branch's DB and let the next run re-emit.
++**4. A rename or removal is not done until the callers are swept.** **A VIEW IS A CALLER. So is a
++skill. So is the check registry.** Grep `sqlite_master` as well as the tree, and **treat a 0-row
++object as unproven, not clean.**
++*Proof: migration 064 exists because 063 swept eight Python readers and six skills and missed
++`v_item_provenance`; a byte-exact diff proved it clean because the view rendered 0 rows.*
++→ Enforced by `schema_reference_audit` (blocking) for names that must resolve in the schema, and by
++`run_checks.py --selftest` C7 for registry basis refs. **Prose callers are not covered.**
++**5. Never write the same fact into a second table. Point, do not copy.** Owner ruling 2026-08-24:
++*"It is better to have a table cell point to another table cell than to rewrite."* Each stage holds
++only its own data; anything earlier is reached by pointer on the shared reference ID.
++**A parity check is not a fix** — it makes a dual home survivable, therefore permanent. **A column a
++committed data migration INSERTs can never be dropped**: grep `scripts/migrations/data_*` first, then
++writer-retire, reader-retire, NULL forward.
++→ **NOT ENFORCED — you are the gate.**
++**6. Commit the scratchpad AND the agent transcripts at every natural break**, not at session end.
++`python3 scripts/preserve_transcripts.py` copies them out of ephemeral container storage; `--check`
++says what is unpreserved. A read-only subagent writes nothing at all, so its entire workings live in
++`~/.claude/projects`, which a fresh clone does not inherit. If no session directory exists, create it.
++`governance: session command log [YYYY-MM-DD HH:MM]` is a complete commit message.
++→ **NOT ENFORCED, deliberately.** `--check` is red for the whole life of a session — the
++orchestrator's own transcript grows until it ends — and a check that is red by construction teaches
++its reader to ignore it.
++**7. No hand-written counts in derived documents.** Generate them, or stamp the document with its
++generation date and a drift warning. Derive every volatile fact — row counts, schema version, CI
++state, the active plan — from the live repo.
++*Proof: this file carried three figures under a paragraph warning they were dated. All three were
++false within a fortnight, and one contradicted the list beneath it.*
++→ **NOT ENFORCED — you are the gate.**
++## 3. The layers, and the spine
++**Owner ruling 2026-09-09** — the project is five layers:
++> **Layer 0** is Claude.md and tools/scripts that ensure that Layer 1's architecture/shape/pipelines/schema etc are working
++> **Layer 1** is code architecture and data shape and pipeline orchestration and schematic compliance etc — it is what guides all processes in the pipeline
++> **Layer 2** is comprised of each stage in the pipeline including its tools/workflows/processes/scripts etc
++> **Layer 3** is the actual data being recorded in the tables
++> **Layer 4** is supplementary data
++Full record: `references/project-standards.md`, 2026-09-09. `layer-N` in a frozen record is the
++retired `pipeline-map.yaml`'s old table bucketing, not this.
++**THE CANONICAL SPINE. This line is checked; do not hand-edit it.**
++    SPINE: base -> research -> evidence -> judgment -> synthesis -> specification -> render
++`governance/pipeline-contract.yaml`'s `stages:` is the single home of the stage ids; the line above
++is a rendering of it. Owner's own formulation, 2026-08-27: *"you research slugs, evidence research,
++judge evidence, synthesize judgments, specify syntheses, and render specifications."* `base` is the
++vocabulary layer the machine gates as a stage; the id is `evidence`, and its display form is
++**derived** by `stage_label()`, never stored beside it.
++→ Enforced by `claude_md_spine` (blocking). Never spell the stages out a second time in this file.
++| Stage | Holds |
++|---|---|
++| **base** | The vocabularies and registries every other stage points into |
++| **research** | What was searched, screened and mined, plus the clue store |
++| **evidence** | What was admitted, its identity, verification and extraction |
++| **judgment** | Whether an extraction is sound and how it weighs |
++| **synthesis** | What the judgments say together — weighing, convergence, cross-slug findings |
++| **specification** | The determination: *therefore 1200 mm, marked ●* |
++| **render** | Book surfaces — `site/`, `parts/`, `tools/*.html` |
++**Rule 5 is unusable without this table** — you cannot tell a stage-specific fact from a copy
++without knowing which stage a table is in. **Derive any table-to-stage assignment against these
++seven stages**; every assignment written before 2026-08-27 predates them.
++**A cross-stage view IS the pointer, and is therefore the most protected object in the schema.** A
++view joining two stages on the shared reference ID is what "point" MEANS in SQL. **Before deleting
++any view, ask which stages it spans** — deleting it forces the next reader back to copying.
++Convention: `base` is not a stage, so a view reading one stage plus base crosses nothing.
++**Re-entrancy.** A walk **re-enters** stages rather than passing through them once — digesting a
++reasoning document produced research leads, a backward edge, and that is normal. That answers *write
++order*; the table above answers *what a table may hold*. Both are true.
++## 4. Writing the database
++`data/guidebook.db`, SQLite, committed as a binary blob. `PRAGMA user_version` is the schema version.
++**There is no `sqlite3` CLI** — use Python, read-only:
++**THE WRITE PATH IS ONE SENTENCE:** scratch copy → `scripts/db.py` subcommands →
++`scripts/research/emit_batch_sql.py` → `scripts/emit_data_migration.py` → `scripts/migrate_db.py`.
++`cp data/guidebook.db $SCRATCH`, then point `GUIDEBOOK_DB_PATH` at it **inline on every call** — the
++harness resets env between shells. The canonical DB's sha256 must not move until the migration is
++applied.
++**Do not hand-write SQL against a table the CLI can reach.** If you find one it cannot, that is a
++coverage bug to fix, not a licence to bypass — `dbcore.WRITABLE_TABLES` has been blind to a live
++table three times, and each time the temptation was to write around it.
++**`db.py` refuses, and that is its whole value.** A writer that merely INSERTs is worse than hand SQL
++because it looks safe. **Two refusals are deliberately absent and must stay absent:**
++`add-population-match` does not enforce uniqueness on (ref_id, population) — a dissenting adversarial
++grade lands as a second row and divergent grades read as a contest — and `add-source` exposes no
++`--year`/`--journal` for an entry carrying a `ref_id`, because those are reached through the pointer.
++**Vocabularies come from the schema, not a list in code.** `dbcore.check_values()` reads the column's
++own CHECK. Live rows are a *sample* of a vocabulary, never the vocabulary. **Never compute a ref_id
++by hand** — `dbcore.next_ref_id(conn)` is the rule, and the high-water mark is the UNION of every
++table holding a ref_id.
++**Schema change:** new `scripts/migrations/NNN_slug.sql`, bump `user_version`, mirror the Pydantic
++model. Verify with `migrate_db.py --rebuild /tmp/rebuilt.db`.
++**A NOT NULL foreign key into an EMPTIED table makes that table unwritable, and the owner emptied
++the item layer on 2026-09-01.** The refusal is `FOREIGN KEY constraint failed` at INSERT — never at
++migration time — so the schema looks healthy, a rebuild reproduces it exactly, and every gate stays
++green over a table that cannot accept a row. `specifications` is in this state, which is why **no
++determination can be written today**; so is `item_taxonomy_links`, which means **D-0184's own object
++cannot accept a row either**. This is rule 4's "treat a 0-row object as unproven, not clean" with
++teeth. Derive the live set before planning any write, and never quote it:
++python3 - <<'PY'
++import sqlite3; con = sqlite3.connect('file:data/guidebook.db?mode=ro', uri=True)
++empty = {t for (t,) in con.execute("select name from sqlite_master where type='table'")
++         if con.execute(f'select count(*) from "{t}"').fetchone()[0] == 0}
++for (t,) in con.execute("select name from sqlite_master where type='table'"):
++    dead = {f[3] for f in con.execute(f'PRAGMA foreign_key_list("{t}")') if f[2] in empty}
++    for c in con.execute(f'PRAGMA table_info("{t}")'):
++        if c[1] in dead and c[3]: print(f"UNWRITABLE  {t}.{c[1]} -> empty table")
++PY
++---
++## 5. The three failure modes that are real
++**(a) A gate that passes having examined nothing.** Produced four separate times. Every check must
++print `EXAMINED: <n>`; `run_checks.py` reports zero-subject passes as NOTHING-IN-SCOPE and escalates
++blocking-and-vacuous ones. **When a check passes, confirm it had a subject.**
++**(b) Prose that contradicts the database.** See rule 7. Counts in this file, in `index.html`, in
++manifests and in audits have all drifted.
++**(c) A fabricated citation passing green gates.** On 2026-08-19 all five sources in the first
++research batch were stored with **invented co-authors** — including the deletion of autistic
++community co-authors from a Co-1 paper whose Co-1 warrant *is* their co-authorship. Six gates passed
++it, because each asked whether the author fields were *populated*, never whether they were *true*.
++**Verification must leave an artefact:** `scripts/research/retrieval_log.py` persists every payload,
++and `--verify-authors` diffs stored data against the bytes actually received.
++**Never write a bibliographic field from memory when a payload is in hand.**
++## 6. Evidence model
++**Co-2** OT professional-body CPGs · **T3** grey primary · **T4–T6** the regulatory stratum, walled
++off from full-strength anchoring.
++**Co-1's warrant is co-production.** The disabled people who produced the work are part of the
++evidence, not metadata. Erasing them while claiming the tier is the worst failure available here.
++Work from the **ICF/access-need frame with codes AND names**, never bare axis codes, never population
++umbrellas. **The crossing is JUDGMENT's output** (owner, 2026-08-27, overruling `DR-2026-08-24`
++§2.4): harvest concepts at evidence (`db.py observe-term`, verbatim and unjudged), adjudicate at
++judgment. Zero links **after judgment** is a defect. Only Opus-class models write
++`best_practice_synthesis`.
++**The lens half is RULED; only the subject half is open — do not confuse them.** Owner ruling
++2026-08-28 (`references/project-standards.md`): any table attaching a determination to a group of
++disabled people takes **four lens columns, one CHECK, real FKs, and `population_code` is retired in
++favour of the four**. D-0182 then relaxed that CHECK from "exactly one" to **at least one**
++(`COALESCE(...) IS NOT NULL`), which is what migration 065 built and what the live table says in its
++own comment. So `specifications.population_code` is not a question — it is a sweep owed.
++**What IS open is the subject.** D-0184 keys the lens table on `item_code`; the owner deleted the
++item layer hours later the same day. So `item_taxonomy_links` — the object that executes the lens
++ruling — cannot accept a row, and neither can `specifications`. What replaces `item_code` as the
++determination's subject is an owner decision. **Do not invent one, and do not read
++`slug × population` as the answer**: `populations` IS the identity lens (`base_taxonomy_identity`),
++so that key reintroduces the traversal D-0184 measured and rejected — the crossings are incomplete
++and crossing changes the answer.
++- **`.ignore` hides frozen records from ripgrep and the Grep tool** — `_archived/`, `audits/`,
++  `sessions/`, `references/search-log/`, `versions/`, `workplan/_superseded/`, and the JSONL under
++  `transcripts/`. **Owner rulings live overwhelmingly in `sessions/`.** "No matches" ≠ absent:
++  `grep -r` and `git grep` ignore `.ignore` and find them instantly. **Never report a ruling absent
++  from a search that could not have seen it.**
++- **`scratchpad/CURRENT` is the anchor for the running session, and it moves at OPEN.**
++  `sessions/LATEST` and `LATEST-RESEARCH` move at CLOSE, so **both name the PREVIOUS session for the
++  whole life of the current one.** Anything needing "the session running now" reads `CURRENT`. Set it
++  when you create the batch folder. **It also goes stale when your PR merges mid-session** — the
++  folder it names is then a merged PR's, and your command log appends to someone else's record until
++  you move it. Name the folder for the branch and `git mv` once the PR number exists; never guess a
++  number, because a guess that lands teaches nobody.
++- **`git rebase` and `git checkout -B` are blocked in this harness** as history-rewriting. When a
++  merged PR leaves unmerged commits on your branch, `git merge origin/main` reaches the same state
++  without rewriting anything — the branch carries a merge commit rather than a replay.
++- **Session ids: bare stem in the DB, `.md` in pointers and `emit_data_migration --session`.** Wrong
++  form scopes a gate to nothing and it passes green.
++- **If you add a `SessionStart` hook, APPEND it — never insert at index 0.**
++  `research_contract_hook.py` reads `SessionStart[0]["hooks"][0]["command"]` by hardcoded index; an
++  insert turns the blocking `research_contract_sync` red with a diff that reads as contract drift.
++  with `scripts/regenerate_derived.sh`.
++- **PI versioning is intentional** — highest-numbered `governance/project-instructions-v*.md` is live
++  and legitimately lags doctrine. Prefer `references/project-standards.md` and recent DRs.
++## 8. Deleting is as cheap as adding
++**Adding apparatus carries the burden of proof; removing it does not.**
++- **Code, checks, scripts, dead tables and views: delete them.** No owner gate. You need *evidence* —
++  unreferenced, vacuous after a real batch, or superseded — not permission. Record it in the commit.
++- **Git history is the archive for CODE.** Do not copy scripts to `_archived/` to "preserve" them.
++  `_archived/` is the right home for retired reader-facing *content*, not executable surface.
++- **Owner sign-off is required for content and doctrine only** — mission, audience, CRPD posture,
++  population taxonomy, evidence-tier definitions, jurisdiction, licensing, trajectory. Code is not.
++- **Before adding a check, script or table, state what wrong thing reaches the *guidebook* if it does
++  not exist.** If the answer is about the apparatus rather than the book, do not add it.
++- **Nothing is added without naming what reads it.** An unread field, an uncalled script and an
++  unregistered check are the same defect.
++- **A specific, ratified authorisation beats a blanket caution.** Blanket removal-friction winning
++  ties against specific removal-permission is how this file became a ratchet.
++Adding a check means editing `governance/check-registry.yaml` — never a workflow. It is the single
++inventory; `run_checks.py` is the only thing that invokes a check.
++---
++## 9. What this project is
++A reference on architecture, accessibility and built-environment standards centred on **disabled
++people**. Fixed doctrine: a **thinking tool and advocacy project, not an authority** — *"the purpose
++of this guidebook is to get people to ask the right questions."* Not a prescription manual, not a
++legal authority, not a substitute for professional judgment. "Inclusive / accessible / universal"
++here always means *inclusion of persons with disabilities*.
++Pre-launch, single author (`@jordanelias`). The governance and tooling are elaborate; **the content
++is barely started.** Query the DB for the real state.
++| Latest rulings | the tail of `references/project-standards.md` |
+@@@ COMMIT 2026-09-09 5572b6fb governance: add-item refuses, because a container that exists biases what is filed into it [2026-09-09 05:43]
++- **THE ITEM LAYER IS GONE FROM THE DATABASE AND STILL LIVE ON THE READING SURFACE.** `items` holds
++  0 rows and a rebuild does not restore it — but the prior version's corpus still publishes the
++  codes and their names in `references/`, `versions/`, `working/` and `index.html`, none of which
++  `.ignore` hides. So a session that greps for a topic still meets **`E-08 Corridor Clear Width
++  (≥1200 mm Minimum on All Primary Routes)`** — a container whose name states its answer, which is
++  the whole reason the owner deleted the layer: *if E-08 already exists then the work is predisposed
++  to filing into a container that already exists, and that biases every finding.* **Treat every
++  `[A-E]-NN` code you meet as prior-version content, never as a container to file into.** `db.py
++  add-item` refuses for this reason. Derive the surface before framing anything:
++  `grep -rEl '\b[A-E]-[0-9]{2}\b' references/ versions/ working/ index.html`
+@@@ COMMIT 2026-09-09 0ead4b0c governance: the subject was ruled on 2026-08-26 and I called it open [2026-09-09 08:13]
++**THE SUBJECT IS ALSO RULED, AND THIS FILE SAID OTHERWISE FOR A DAY.** Owner ruling **2026-08-26**
++(`references/project-standards.md`, `grep -n 'judgment object is the'`): *"The judgment object is the
++**canonical parameter**, and `items` is the render rollup the entity model already calls it."* The
++determination is keyed on **the design parameter under determination**; `specifications.item_code`,
++presently NOT NULL, *"is dropped alongside `population_code` in the same P1.0 migration"*; `items` is
++demoted from identity to a Part-4 render aggregate **derived from** specifications rather than keyed
++by them. That ruling carries a five-clause ACTION — read it before touching any of this.
++*This paragraph read "an owner decision — do not invent one" until 2026-09-09, while the ruling had
++stood since 2026-08-26. It was written in the same change that added rule 4b's mirror to the ledger
++— **declaring open a question already answered** — and by an author who had just caught that error
++on the lens half and did not re-run the search for the subject half. A ruling can be in the
++repository, in the file §9 sends you to, and still fail to bind if the search stops at the first
++answer it finds.*
++**So neither half is open. Both are sweeps owed**, and `item_taxonomy_links` and `specifications`
++stay unwritable until they are done. Do not read `slug × population` as any part of the answer:
++`populations` IS the identity lens (`base_taxonomy_identity`), so that key reintroduces the
++traversal D-0184 measured and rejected.
++  codes and their names in `references/`, `working/` and `index.html`, which `.ignore` does **not**
++  hide. (`versions/` carries them too and **is** hidden — `.ignore` line 106. This bullet claimed
++  otherwise until 2026-09-09; the bullet above it was right.) So a session that greps for a topic
++  still meets **`E-08 Corridor Clear Width
++  add-item` refuses for this reason. **The prefixes run wider than the obvious ones** — derive them,
++  do not assume a range: `grep -rhoE '\b[A-Z]-[0-9]{2}\b' references/part04-item-index.md | cut -c1
++  | sort -u`. Then derive the surface before framing anything:
++  `grep -rEl '\b[A-Z]-[0-9]{2}\b' references/ working/ index.html`
+@@@ COMMIT 2026-09-10 59ebcc7b governance: the interdependency the plan missed, and two of my own claims retracted [2026-09-10 22:32]
++  codes and their names across `references/` and `working/`, which `.ignore` does **not** hide.
++  (`versions/` carries them too and **is** hidden — `.ignore` line 106. This bullet claimed
++  otherwise until 2026-09-09; the bullet above it was right. **And it named `index.html` as a live
++  surface until 2026-09-10, when that file and `references/part04-item-index.md` had both already
++  moved under `_archived/`, which `.ignore` line 63 DOES hide** — so the bullet asserted the
++  opposite of the state on that clause, and both of its derivation commands below pointed at paths
++  that no longer resolve. A trap whose command errors out teaches the reader to distrust the trap.)
++  So a session that greps for a topic still meets **`E-08 Corridor Clear Width
++  `[A-Z]-NN` code you meet as prior-version content, never as a container to file into.** `db.py
++  add-item` refuses for this reason. **The prefixes run wider than any range you would guess** —
++  derive them, and note the archived index is now their only home:
++  `grep -rhoE '\b[A-Z]-[0-9]{2}\b' _archived/references/part04-item-index.md | cut -c1 | sort -u`.
++  Then derive the LIVE surface before framing anything — the two are different questions and only
++  the second one bounds what a grep will hand you:
++  `grep -rEl '\b[A-Z]-[0-9]{2}\b' references/ working/`
+@@@ COMMIT 2026-09-10 ed92fc03 governance: P2 — CLAUDE.md stops asserting sweeps that migration 071 already did [2026-09-10 23:10]
++file is what to correct — **unless a live owner ruling has superseded the instrument itself, per
++rule 0, in which case the ruling wins over both.** Worked example: the owner's 2026-09-09 (evening)
++ruling (`references/project-standards.md`, "the determination is COMPUTED, not hand-assigned")
++overrode DR-2026-08-19 §12.5's "Permanently manual… anything touching `specifications`" clause on
++contact — no edit to the DR or to this file made that happen; the ruling did. (This paragraph stated
++the instrument-wins rule with no exception until 2026-09-10.)
++**A NOT NULL foreign key into an EMPTIED table makes that table unwritable.** The refusal is
++`FOREIGN KEY constraint failed` at INSERT — never at migration time — so the schema looks healthy, a
++rebuild reproduces it exactly, and every gate stays green over a table that cannot accept a row.
++`specifications` is in this state: migration 071 re-keyed it on `parameter_id NOT NULL REFERENCES
++base_parameters(parameter_id)`, and `base_parameters` is a freshly-minted registry with nothing in it
++yet — so **no determination can be written until a parameter is minted**, and `db.py add-parameter`
++is the writer that mints one. (This bullet blamed the 2026-09-01 item-layer emptying for
++`specifications`' unwritability instead, until 2026-09-10 — true of the OLD `specifications.item_code`
++FK, which 071 dropped along with the table it sat on; stale the moment 071 re-keyed `specifications`
++onto a different empty table for an unrelated reason.) `item_taxonomy_links` is unwritable on the
++original mechanism — its `item_code` FK still reaches into the emptied `items` — which means
++**D-0184's own object cannot accept a row either**. This is rule 4's "treat a 0-row object as
++unproven, not clean" with teeth. Derive the live set before planning any write, and never quote it:
++own comment. **The sweep is DONE:** migration 071 (2026-09-09) dropped `population_code` from
++`specifications` outright, in the same pass that gave it the four lens columns above. (This sentence
++called it a sweep owed until 2026-09-10; verify with `PRAGMA table_info(specifications)` — the
++column is absent.)
++NOT NULL at ruling time, *"is dropped alongside `population_code` in the same P1.0 migration"* — and
++is: migration 071 is that P1.0 migration, and the column no longer exists on `specifications`.
++`items` is demoted from identity to a Part-4 render aggregate **derived from** specifications rather
++than keyed by them. That ruling carries a five-clause ACTION — read it before touching any of this.
++(This paragraph called `item_code` "presently NOT NULL" until 2026-09-10, after 071 had already
++dropped it; verify with `PRAGMA table_info(specifications)`.)
++**So neither half was ever open, and both sweeps are now DONE.** `specifications` carries neither
++`population_code` nor `item_code` today — migration 071 executed both drops in one pass. That does
++not make it writable: `specifications` is unwritable for a different, live reason —
++`parameter_id NOT NULL` into the still-empty `base_parameters` (§4) — and `item_taxonomy_links` stays
++unwritable on its own original mechanism, the `item_code` FK into the emptied `items`. (This sentence
++called both sweeps owed and named them as the reason the two tables were unwritable, until
++2026-09-10; the sweeps and the unwritability are different facts, and the second outlived the
++first.) Do not read `slug × population` as any part of the answer:
+@@@ COMMIT 2026-09-10 7b99b4a3 governance: P2's antagonist broke one claim and found two more — all three fixed [2026-09-10 23:21]
++coverage bug to fix, not a licence to bypass — `dbcore.WRITABLE_TABLES` keeps going blind to live
++tables, and each time the temptation is to write around it. **Derive the count, never quote it** —
++this file said "three times" while `architecture/conformance-schema-findings.md` recorded a
++seventh (`grep -n 'blindness' architecture/conformance-schema-findings.md`), and rule 7 is exactly
++about figures like this one going stale under a paragraph that looks authoritative.
++grade lands as a second row and divergent grades read as a contest — and `insert_economics_entry` refuses
++`--year`/`--journal` for an entry carrying a `ref_id`, because those are reached through the pointer
++— **the refusal is there, not in `add-source`, and through argparse it is unreachable at all**
++(`scripts/db.py:3978-3999`; this file misattributed it to `add-source` until 2026-09-10).
++onto a different empty table for the NEXT STAGE OF THE SAME REFORM — 071's own comment reads *"Was item_code NOT NULL into an emptied table, which is why no determination could be written at all"* (`:96-97`), so these are two stages of one continuous re-keying, not unrelated accidents; this clause read "for an unrelated reason" until an adversarial pass broke it the same day.) `item_taxonomy_links` is unwritable on the
+@@@ COMMIT 2026-09-13 a677955f governance: rule 8 -- derive it, or name who judged it [2026-09-13 05:36]
++**8. DERIVE IT, OR NAME WHO JUDGED IT. Never curate a fact the machine can compute.** Rule 7
++generalised from documents to everything. A vocabulary comes from the column's own CHECK; an
++ordering from the live FK graph; an identifier from the union of its homes; a tier from the
++ladder; the set of writable tables from the writers. None of these is ever a list maintained
++alongside the thing it describes, because the list and the thing drift and only the list is
++checked.
++**Where judgment IS genuinely required, the script asks for it** — constraining the answer to the
++live vocabulary, demanding the evidence for it, and recording the answer and its warrant in named
++columns. The model fills a field. It never invents a value, never invents a vocabulary term, and
++never supplies a number the schema could have computed. `add-source --tier` asking an operator to
++retype what `derive_tier(evidence_type, scope)` already knows is the anti-pattern in one line: a
++field that can only be right or wrong, never informative.
++*Proof: `dbcore.WRITABLE_TABLES` was a curated list of the tables a session may write. It went
++blind EIGHT times — its own comments record seven, and the eighth was added by the author who was
++reading those comments at the time. A `gap_mining` row written through the sanctioned CLI was
++captured as nothing, and the session was told "no delta — nothing to emit". The 2026-08-25 fix
++consolidated two copies into one constant and claimed the class was closed; four tables were
++already in the failure state when that comment was written. It is now derived
++(`dbcore.writable_tables(conn)`), and the burden of proof moved to the exclusions.*
++→ **PARTLY ENFORCED.** `dbcore.check_values()` holds it for vocabularies, `identifier_floor_audit`
++for identifiers, `dbcore.writable_tables()` for the capture set, `adjudication_integrity` for
++tiers. **As a general rule you are the gate**, and the known outstanding violations are: twelve
++argparse `choices=` lists that duplicate a column's CHECK, `add-source --ref-id` and
++`amend-source --tier` asking for values the machine can derive, `validate_pydantic_schemas`'
++curated `MODEL_TABLE_MAP`, and the hand-written "N today" counts throughout
++`governance/check-registry.yaml`.
+@@@ COMMIT 2026-09-16 33c870ee governance: rule 7a, and the hand-typed count that went stale inside it [2026-09-16 22:31]
++**7a. A NUMBER IS WRITTEN AS THE COMMAND THAT COMPUTES IT, NOT AS ITS RESULT** (owner instruction,
++2026-09-16). The stamp-and-warn branch of rule 7 is the fallback, not the default. Where a document,
++a comment, a registry entry, a commit message or a criterion needs a count, it carries **the command
++that regenerates it** — and where the number must also appear for the prose to be legible, the
++command appears beside it and the reader is told to re-run rather than trust. **Ask of every figure
++you are about to type: could this be wrong tomorrow with nothing going red?** If yes, it is
++hard-coded, whatever its shape — a literal, a threshold, a `min_items`, a list, a glob, or a sentence.
++*Proof, all measured 2026-09-16 — and re-derive rather than trust these, which is the rule applying to
++its own proof: `no_floor` registry reasons asserted "examining 0" over subjects that were not empty,
++several on BLOCKING gates. Count them with T2 in `workplan/2026-09-16-infrastructure-remediation-brief.md`
++§10.1, and cross the result against `level:` in the registry. (This sentence first said "eleven … three
++of them BLOCKING". The eleven traces; the three did not — it was carried over from an earlier nine-item
++probe and silently dropped `citation_mining_session`, which is blocking. The true figure was four. A
++hand-typed count went stale inside the rule against hand-typed counts, within an hour of being written.)
++`test_verification_pipeline` still asserts a corpus of
++`≥50`/`≥30`/`≥100` that an owner ruling deliberately cleared. And the pipeline contract records being
++bitten twice in its own text — `evidence/discovery-provenance` carried "(16/640)" and
++`convergence-independence` carried "8 rows on a single slug", both false after a corpus change, both
++now reading "derive the counts, never quote them".*
++**The third shape has no gate at all: a PROSE CALLER restating a checked fact.** Rule 4 says outright
++that prose callers are not swept, so after changing any checked value, grep `governance/`,
++`references/` and `architecture/` for sentences repeating it — `grep -r` and `git grep` see through
++`.ignore`; the Grep tool does not. *Proof: the 2026-09-16 floor ratchet swept the registry and
++regenerated the context map, both mechanically checked, and still left `evidence-architecture.md`
++asserting `specifications` held 0 rows when it held 2.*
++→ **PARTLY ENFORCED.** `run_checks.py` falsifies a `no_floor` reason that claims an empty subject
++over a live one (`no_floor_kinds`, selftest C9). **Everywhere else you are the gate**, and prose is
++where it has actually failed.
+@@@ COMMIT 2026-09-17 3721484a governance: make the token sinks mechanical rather than remembered [2026-09-17 06:05]
++- **TWO TRACKED FILES APPEND ON EVERY TURN, so any "is the tree clean?" gate is
++  unsatisfiable while a session is live.** `transcripts/harness_*/main.jsonl` grows
++  whenever the agent writes anything and `scratchpad/<session>/commands.jsonl` grows
++  on every Bash call, so the tree is dirty again the instant the gate is answered.
++  A stop hook enforcing it produces a commit-and-push per turn forever — measured
++  2026-09-17 at roughly fifteen cycles and ~150–200k tokens in one session, for
++  nothing but transcript commits. **That is rule 6's own argument** (a check red by
++  construction teaches its reader to ignore it) arriving as a fresh imperative each
++  turn, which is why it beats a remembered rule. Scope the question instead:
++  `git diff --quiet -- :/ ':(exclude)transcripts/' ':(exclude)*commands.jsonl'`.
++  `scratchpad/wiring-sweep-04rjhv/fix-stop-hook-loop.sh` patches the harness hook
++  to read that exclusion from `git config stophook.ignorePath`.
++- **`run_checks.py --all` over `--changed-from origin/main` is the expensive
++  default.** `--all` runs every battery and prints every subject; §1's gate is the
++  diff-scoped form, and `--battery <name>` answers a targeted question. Reach for
++  `--all` when the question really is corpus-wide, not to re-confirm a result the
++  scoped run already gave.
++- **`tools/*.html` are hidden from ripgrep and the Grep tool** (`.ignore`), because
++  the four rendered dashboards embed ~579KB of row data and a search for any table
++  or column name matches the rendering louder than the code that produced it. A hit
++  inside one was never the answer to "where is this referenced". `governance/context-map.yaml`
++  is deliberately NOT hidden: it is generated too, but it is the one derived file a
++  session is meant to search.
+@@@ COMMIT 2026-09-18 00edd89d governance: carry the model-allocation rule, and move the stop-hook patch out of scratch [2026-09-18 05:50]
++  `scripts/fix_stop_hook_loop.sh` patches the harness hook
+@@@ COMMIT 2026-09-18 f3434e7d governance: adversarial review — machinery repaired, not instances [2026-09-18 22:51]
++`specifications` **was** in this state and is not any more: migration 071 re-keyed it on
++`parameter_id NOT NULL REFERENCES base_parameters(parameter_id)` while `base_parameters` was empty,
++and a parameter has since been minted — so the derivation below no longer lists `specifications`,
++and `db.py add-parameter` has already done its job. (This paragraph read "a freshly-minted registry
++with nothing in it yet — so **no determination can be written until a parameter is minted**" until
++2026-09-18, under a heading whose own command disproved it, which is rule 7a's third shape: a prose
++caller restating a checked fact. **What actually blocks the determination today is not an FK** — run
++the derivation and read what it says, then look at `specifications`' row count, not at this
++sentence.) (This bullet blamed the 2026-09-01 item-layer emptying for
+@@@ COMMIT 2026-09-20 6c9350bb governance: prose that was doing machinery's job, across six classes [2026-09-20 21:06]
++tiers. **As a general rule you are the gate**, and the known outstanding violations are: the
++argparse `choices=` lists that duplicate a column's CHECK — **count them, never quote the count**:
++`grep -c 'choices=' scripts/db.py` against
++`grep -c 'choices=dbcore\.\(schema_choices\|check_values\)' scripts/db.py`, and
++`derived_not_curated_audit.py` reports how many of the remainder mirror a live CHECK —
++`add-source --ref-id` and `amend-source --tier` asking for values the machine can derive,
++`validate_pydantic_schemas`' curated `MODEL_TABLE_MAP`, and the hand-written "N today" counts
++throughout `governance/check-registry.yaml`.
++*(This sentence read "twelve argparse `choices=` lists" until 2026-09-20, when the live figures were
++51 `choices=`, 24 of them derived from the schema, 14 literal lists of which 11 are `[0,1]` or the
++tier band, leaving 3 string literals and 2 that mirror a live CHECK. Twelve against two. The rule
++against hand-typed counts carried a hand-typed count, for the third time this file records — see
++rule 7a's own "eleven … three of them BLOCKING" correction. The remedy is the same one rule 7a
++gives: write the command, not the result.)*
+@@@ COMMIT 2026-09-23 e3846fa5 governance: correct CLAUDE.md against the live repo, move correction histories to git [2026-09-23 00:37]
++contact — no edit to the DR or to this file made that happen; the ruling did.
++**Correction histories do not live here.** When a sentence in this file is found wrong, fix the
++sentence and put the account of the error in the commit message; `git log -p CLAUDE.md` is the record.
++This file is loaded into every turn, so every line of narrative is paid for on every turn.
++python3 scripts/run_checks.py --list                       # registry + quarantine (runs nothing)
++```
++**Run suites rarely, and ask what they prove** (owner instruction, 2026-09-23: *"stop running suites
++so frequently … interrogate their merits"*). Run the diff-scoped gate once, when the diff is ready to
++open a PR — not while orienting, not after every edit:
++```
++Never re-run a check when nothing it reads has changed since its last run. Use `--battery <name>`
++to answer a targeted question. Before trusting a green result, ask whether that check could have gone
++red on the defect in front of you. A check that is red on untouched `main`, or one that examined
++nothing, tells you nothing about your diff.
++**Use the project's own agents and commands before general-purpose ones.** Agents in
++`.claude/agents/`: `repo-sweep` for rule-4 caller sweeps and derived counts, `db-census` for row
++counts and the UNWRITABLE set, `antagonist` for the adversarial pass on a data diff. Commands in
++`.claude/commands/`: `/orient` to start, `/session-open` to open a batch, `/adversarial` after
++substantive work, `/batch-done` as the only definition of "finished". Before invoking a skill in
++`.claude/skills/`, check that it does not presuppose the deleted item layer (see §7).
++you, and the unenforced rules are where the defects recorded below actually occurred.
++coverage bug to fix, not a licence to bypass. The capture set is derived by
++`dbcore.writable_tables(conn)`; a table it misses is a defect in that derivation, fixed there.
++(`grep -n 'def insert_economics_entry' scripts/db.py`; locate by symbol, never by line number).
++`specifications` was in this state after migration 071 re-keyed it on
++`parameter_id NOT NULL REFERENCES base_parameters(parameter_id)` while `base_parameters` was empty;
++minting a parameter (`db.py add-parameter`) released it. Whether a determination can be written today
++is a question for the derivation below and for `specifications`' live rows, not for this file.
++`item_taxonomy_links` is unwritable on the
++**(a) A gate that passes having examined nothing.** A recurring failure here. Every check must
++**Both halves of the determination's key are RULED, and both sweeps are done.**
++- **Lens.** Owner ruling 2026-08-28 (`references/project-standards.md`): any table attaching a
++  determination to a group of disabled people takes **four lens columns, one CHECK, real FKs, and
++  `population_code` is retired in favour of the four**. D-0182 relaxed that CHECK from "exactly one"
++  to **at least one** (`COALESCE(...) IS NOT NULL`), which migration 065 built.
++- **Subject.** Owner ruling **2026-08-26** (`grep -n 'judgment object is the'
++  references/project-standards.md`): *"The judgment object is the **canonical parameter**, and
++  `items` is the render rollup the entity model already calls it."* The determination is keyed on
++  **the design parameter under determination**; `items` is a Part-4 render aggregate **derived from**
++  specifications, not a key. That ruling carries a five-clause ACTION — read it before touching any
++  of this.
++- Migration 071 (the P1.0 migration) dropped both `population_code` and `item_code` from
++  `specifications`. Verify with `PRAGMA table_info(specifications)`, not with this sentence.
++A ruling can be in the repository, in the file §9 sends you to, and still fail to bind if the search
++stops at the first answer it finds: search for **both** halves of any question before calling either
++open. Do not read `slug × population` as any part of the answer: `populations` IS the identity lens
++(`base_taxonomy_identity`), so that key reintroduces the traversal D-0184 measured and rejected.
++  (`versions/` and `_archived/` carry them too and **are** hidden.)
++  A stop hook enforcing it produces a commit-and-push per turn forever, and each
++  push wakes any session subscribed to the PR's CI — together the two largest
++  token costs in the 2026-09 transcripts. Do not answer the hook with a commit when
++  only these two paths are dirty; commit them at a natural break (rule 6). **That is rule 6's own argument** (a check red by
++  to read that exclusion from `git config stophook.ignorePath`. **An agent cannot
++  apply it:** the harness classifier blocks it as self-modification, so the owner
++  runs it or approves it when the agent asks.
++  the rendered dashboards embed their row data (`du -ch tools/*.html`) and a search for any table
+@@@ COMMIT 2026-09-23 2a8baf64 governance: rule 9 — do not watch PRs, open the PR last; ci.yml cancels superseded runs [2026-09-23 00:42]
++(`.github/workflows/resolve-dois.yml`) commits a `pipeline_runs` row straight into the blob, and it
++also UPDATEs `evidence_sources` and rewrites `evidence_source_authors` when a phase fires (bot commit
++`c4c8463` flipped a source's `author_count_is_complete` with no migration and no saved payload).
++`migration_reproducibility` sees neither: both author and run tables sit in its `EXEMPT_TABLES`, and
++an UPDATE never changes a row count. A rebuild does not reproduce it, and **every open PR
++**9. Do not watch PRs. Open the PR last** (owner instruction, 2026-09-23). Do not call
++`subscribe_pr_activity` (either server's) and do not schedule `send_later` or `create_trigger`
++check-ins: this is the owner saying the PR is not to be watched, which the harness's default-subscribe
++instruction defers to. Open the PR once, when the diff-scoped gate (§1) is clean and the work is
++finished, and push nothing afterwards except a deliberate change. A commit that only carries the
++append-only logs (§7) goes in with the work, or carries `[skip ci]` before the timestamp. The final
++push to a PR is never `[skip ci]`, or its head has no CI result. The owner reads CI on GitHub.
++*Proof: in the 2026-09 transcripts most wake-ups on subscribed PRs were a CI run reporting green,
++and each did no work but still cost a full-context turn. The batch that opened its PR at the end
++used a fraction of the tokens of the batch that opened early.*
++→ **NOT ENFORCED** until the owner adds both `subscribe_pr_activity` tools, `send_later` and
++`create_trigger` to `permissions.deny` in `.claude/settings.json`. `ci.yml`'s `concurrency` block
++cancels superseded runs, which saves runner time but does not stop a wake-up.
+@@@ COMMIT 2026-09-23 e15e99db governance: rule 9 — PR creation auto-subscribes; unsubscribe immediately [2026-09-23 00:45]
++instruction defers to. **Creating a PR subscribes the session by itself** (observed on #158: a
++`subscription.created` event arrived with no subscribe call), so call `unsubscribe_pr_activity` for
++it immediately after `create_pull_request`, before anything else. Open the PR once, when the diff-scoped gate (§1) is clean and the work is
++→ **PARTLY ENFORCED** once the owner adds both `subscribe_pr_activity` tools, `send_later` and
++`create_trigger` to `permissions.deny` in `.claude/settings.json`: that stops explicit subscription
++and polling, but not the subscription PR creation makes, so the unsubscribe step is yours. Never
++deny `unsubscribe_pr_activity`. `ci.yml`'s `concurrency` block
+@@@ COMMIT 2026-09-27 c8020a16 governance: RC4/RC2/RC3/RC6 built and ratified [2026-09-27 01:27]
++→ **PARTLY ENFORCED** by `supersession_backpointer_audit`, for supersessions a `SUPERSEDES` line
++names. Naming them is yours.
++**10. Research and the tooling it uses ship apart.** A schema migration, a new `db.py` verb, a
++new check — anything Layer 0/1/2 — goes in a tooling-only PR, merged to main first. A research
++batch's rows go in their own PR after. A writer gap discovered mid-batch is filed as a GAP and
++either left unwritten or written through verbs the CLI already has; it is never patched with hand
++SQL disguised inside the batch's data migration. Batch 20 shipped `link-admission` (a tautology),
++`unlink-admission` (unshippable — its own capture path refused the DELETE) and vacuous pre-write
++checks alongside its rows in one PR, and "every correctness defect was found by running the code,
++not by any gate." `data/guidebook.db` shipping with a SCHEMA-only migration (no `data_*.sql` file
++alongside) is not a violation — that is the ordinary shape of a schema bump, not research content.
++→ **PARTLY ENFORCED** by `research_tooling_separation` (advisory; DR-2026-09-26-recurring-
++defect-shapes-remediation.md section 6, RC6). `governance/check-registry.yaml` itself classifies
++`governance`, so a registry entry landing new tooling alongside research rows is invisible to it —
++named, not patched.
++  number, because a guess that lands teaches nobody. **`CURRENT` holds the DB SESSION STEM**
++  (`session_YYYY-MM-DD-<slug>`), not a bare branch slug — batches 11–15 wrote branch slugs while
++  their rows were stamped `session_...`, and any check reading `CURRENT` (e.g.
++  `adversarial_pass_recorded`, RC4) scopes to zero rows on the mismatch and reports green.
++  **THE SCRATCHPAD FOLDER MUST BE NAMED IDENTICALLY TO `CURRENT`'S CONTENT, not just similarly** —
++  `.claude/hooks/record-command.py`'s `open_session()` requires `(scratchpad/<CURRENT content>).is_dir()`
++  to be literally true, or it falls through to a same-harness-sid fallback that can (and did,
++  2026-09-27) misfile the command log into an unrelated PAST session's directory for as long as the
++  mismatch stands. Changing `CURRENT`'s content without renaming the folder to match breaks routing
++  immediately, silently, and the misrouted lines have to be found by `session_id` and moved by hand
++  afterward — rename the folder in the SAME action that changes `CURRENT`.
+@@@ COMMIT 2026-09-28 3d1ebf37 governance: batch 22 jurisdiction-bucket ruling, Wayback trap, session artefacts [2026-09-28 20:27]
++- **A publisher block (403, a Cloudflare/Bunny-Shield JS challenge, a paywall on a page that used to
++  be free) is not terminal — try the Internet Archive before giving up (R10).** `curl -sS
++  "http://archive.org/wayback/available?url=<host+path, no scheme>"` finds a snapshot; fetch it as
++  `https://web.archive.org/web/<timestamp>if_/<original URL>` — the `if_` suffix serves the raw
++  file with no Wayback toolbar injected, and (measured 2026-09-28) is also the form that clears an
++  otherwise-blocked plain `/web/<ts>/` request through this environment's egress proxy. A large file
++  can still fail with a bare connection reset on one or both forms; retry once, and try the other
++  form, before concluding the snapshot itself is unreachable. Persist whatever comes back through
++  `retrieval_log.fetch()` as usual — a Wayback snapshot is a real retrieval, not an exemption from
++  R10's persistence requirement. Used for a SciELO article blocked by a Bunny Shield challenge and a
++  Canadian standards PDF blocked by a 403, both batch 21/22.
+@@@ COMMIT 2026-09-28 a339269b governance: batch 22 substantive migration + adversarial-pass remediation [2026-09-28 21:07]
++  R10's persistence requirement. Succeeded for a SciELO article blocked by a Bunny Shield challenge
++  (batch 21). **Failed for a Canadian standards PDF (CSA B651) blocked by a 403** (batch 22): every
++  attempt across multiple snapshots and both URL forms returned a proxy-level connection reset, not
++  a Wayback-side 404 — confirmed session-level (a known-good control URL also failed) via
++  `/__agentproxy/status`'s `recentRelayFailures`. Recorded here as a genuine limit of this technique,
++  not a second success story — a prior version of this entry wrongly claimed both cases succeeded.
+@@@ COMMIT 2026-10-01 d5d18ac2 governance: delete test_verification_pipeline's corpus floors G01-G03 [2026-10-01 09:16]
++`test_verification_pipeline` asserted a corpus of
++`≥50`/`≥30`/`≥100` that an owner ruling deliberately cleared, and was red on main until those three
++assertions were deleted (2026-10-01). And the pipeline contract records being
+@@@ COMMIT 2026-10-14 d3290e67 governance: step 0.5, CLAUDE.md drops a claim the stage graph shows false, corrects the regenerate sentence, adds the net-negative rule [2026-10-14 03:56]
++**Both halves of the determination's key are RULED.**
++  `tools/*.html` with `scripts/regenerate_derived.sh`, which does not reach `parts/` or `site/`.
++- **Net-negative** (owner, 2026-10-12: as little code as possible). A PR touching `scripts/`,
++  `tools/`, `schemas/`, `.github/` or `skills/` does not raise their physical-line total unless its
++  description names the exception and the code it replaces (it may replace none, and then says so).
++  Measure: `git diff --shortstat origin/main -- scripts tools schemas .github skills ':!scripts/migrations'
++  ':!tools/*.html'`. Enforced by review, not by a check.
+@@@ COMMIT 2026-10-14 3a745d1f governance: step 0.5 follow-up, the regenerate sentence also names audits/evidentiary-base-audit*, which the script writes [2026-10-14 03:59]
++  `tools/*.html` and `audits/evidentiary-base-audit*` with `scripts/regenerate_derived.sh`, which does
++  not reach `parts/` or `site/`.
+@@@ COMMIT 2026-10-14 ea8b9635 governance: step 1.1, delete the render apparatus (RULINGS R1): tools/, five renderers, the regenerate workflow and script, six checks, parts/v10 [2026-10-14 04:09]
++| **render** | Book surfaces, read from the database when rendered (owner, 2026-08-27); no committed file is one |
++  `schemas/`, `.github/` or `skills/` does not raise their physical-line total unless its
++  Measure: `git diff --shortstat origin/main -- scripts schemas .github skills ':!scripts/migrations'`. Enforced by review, not by a check.
+@@@ COMMIT 2026-10-14 17caa10a governance: steps 0.4-0.6 repaired after the adversarial pass: the quote gate reports what it read and is tested as a gate, ATOMS.tsv marks it, CLAUDE.md wording fixed [2026-10-14 04:28]
++(its owner-ruled name is `base_taxonomy_identity`, not yet applied), so that key reintroduces the traversal D-0184 measured and rejected.
++- **Don't hand-edit generated output**: `parts/`, `site/`, `audits/evidentiary-base-audit*` (the rest of
++  `audits/` is hand-written) and `tools/*.html` except `data_atlas_template.html`, the hand-written input
++  of `tools/data_atlas.py`. `scripts/regenerate_derived.sh` regenerates the `tools/` pages and those audit
++  files; it does not reach `parts/` or `site/`.
++  Measure (one line): `git diff --shortstat origin/main -- scripts tools schemas .github skills ':!scripts/migrations' ':!tools/*.html'`.
++  Enforced by review, not by a check.
+@@@ COMMIT 2026-10-14 fd8b9319 governance: merge the repaired Phase 0 branch into step 1.1; CLM-050 and the generated-output bullet stay deleted (RULINGS R1) [2026-10-14 05:00]
+@@@ COMMIT 2026-10-14 f5a05961 governance: step 1.2 work in progress, drop the item-layer cluster (migration 107) and its callers [2026-10-14 05:50] [skip ci]
++This is rule 4's "treat a 0-row object as
++- **THE ITEM LAYER IS GONE FROM THE DATABASE AND STILL LIVE ON THE READING SURFACE.** Its tables
++  were dropped by migration `drop_item_layer_cluster` and a rebuild does not restore them — but the prior version's corpus still publishes the
++  `[A-Z]-NN` code you meet as prior-version content, never as a container to file into.** **The prefixes run wider than any range you would guess** —
+@@@ COMMIT 2026-10-14 f17acde0 Merge branch 'stack/1.1-render-apparatus' into stack/1.2-item-layer
+@@@ COMMIT 2026-10-14 4c672f86 governance: step 1.5, delete the scheduled DB-writing workflows and their run tables (migration drop_scheduled_run_tables, RULINGS R2) [2026-10-14 05:05]
++a verification test (since deleted) asserted a corpus of
+@@@ COMMIT 2026-10-14 c52f6be5 governance: step 1.2 repaired after the adversarial pass: add-conflict refuses an item code, C-019 restored for its documents half, R36 written back to atoms, mirrors and prose callers swept [2026-10-14 05:21]
++  were dropped by migration `drop_item_layer_cluster` and a rebuild does not restore them (`conflicts.item_code` survives as a plain column, and `add-conflict` refuses it) — but the prior version's corpus still publishes the
+@@@ COMMIT 2026-10-14 c93781f6 governance: merge the repaired steps 1.2 to 1.4 into step 1.5; derived files regenerated [2026-10-14 05:26]
+@@@ COMMIT 2026-10-14 0ff33b84 governance: step 1.10, retire the Pydantic mirror requirement: 24 unread schemas modules and validate_pydantic_schemas deleted (RULINGS R5) [2026-10-14 06:30]
++and the hand-written "N today" counts
++**Schema change:** new `scripts/migrations/NNN_slug.sql`, bump `user_version`. Verify with
++`migrate_db.py --rebuild /tmp/rebuilt.db`.
+@@@ COMMIT 2026-10-14 f2ea5450 governance: step 1.11, retire the BPC reasoning-document layer: references/bpc-reasoning moved to _archived, its path lists edited (RULINGS R22) [2026-10-14 06:34]
++**2. Attestation on synthesis paths.** Touching `references/connection-reasoning/`,
++`decisions/` or `sessions/` needs `attestations/<slug>.json`
+@@@ COMMIT 2026-10-14 e0005a99 governance: step 2.2c resolve the process contradictions and stale precedence and count text (R38, C-038, C-047) [2026-10-14 07:32]
++  you move it, with the folder, in one action. **`CURRENT` holds the DB SESSION STEM**
+@@@ COMMIT 2026-10-16 c171474f governance: step 3 judgment: source_value_extractions and extraction_relations move to the judgment stage, the extraction writer asks for no slug, a root_id references the registry (migration 114; RULINGS R32, R37, R24) [2026-10-16 19:52]
++| **evidence** | What was admitted, its identity and its verification |
++| **judgment** | What each source asserts for each parameter (the extraction), whether it is sound, and how it weighs |
+@@@ COMMIT 2026-10-21 8d1250cb governance: step 3 base: populations becomes base_taxonomy_identity, population_icf_links becomes identity_icf_map, population_code becomes identity_code (migration 115; RULINGS R14 as narrowed, R49(c)) [2026-10-21 00:05]
++open. Do not read `slug × population` as any part of the answer: `base_taxonomy_identity` IS the identity lens, so that key reintroduces the traversal D-0184 measured and rejected.
+@@@ COMMIT 2026-10-21 498057c5 governance: step 3 specification, owner statements 2026-10-21 (third): an absence found at a tested value confirms it, ○ includes an unretrievable source, edition label pilot-4 [2026-10-21 21:48]
++Markers: **●** confirmed · **◐** policy/standards only · **○** grey, thin or unverified (the source could not be retrieved). Unmarked is an error.
+@@@ COMMIT 2026-11-06 184bb6fe governance: record the owner ruling to minimise code and drop the net-negative requirement; CLAUDE.md section 8 bullet rewritten in place (it required the total never to rise, which in the limit leaves no code); GAP-092 note corrected [2026-11-06 05:28]
++- **Minimise code** (owner, 2026-10-12: as little code as possible; 2026-11-06: the bare essentials, written
++  as efficiently as possible, to stay agile and lean). There is no net-negative requirement — its extreme is no
++  code. A PR touching `scripts/`, `schemas/`, `.github/` or `skills/` names what the added code reads, what
++  wrong thing reaches the guidebook without it, and any existing code it replaces or makes deletable; it need
++  not shrink the total. Try, in order: do nothing and say why; change a rule or convention; reuse what exists;
++  delete the cause; only then add the smallest code that closes the defect.
+@@@ COMMIT 2026-11-06 8289b890 governance: typed columns in place of joined cells (migrations 119, 120), the lean and one-value-per-cell rules, joined-cell census [2026-11-06 05:43]
++**Schema shape (owner, 2026-11-06): one value per cell, and each fact in the cell that names it.** A list,
++a JSON array, a delimited string, a prefix that says what the rest of the cell means, or a correction appended
++to a note is data joined in a cell or in the wrong one; give each kind its own column (a foreign key where a
++table exists) and each repeated value its own row. More columns mean more specificity, and specificity is
++what keeps later stages from parsing prose. Run `python3 scripts/audit/joined_cells_census.py` before and after a schema change; it reports the cells that hold two things.
++- **Lean** (owner, 2026-10-12: as little code as possible; clarified 2026-11-06): the **minimum code that
++  performs the action correctly**, with data centralised so errors, breaks and detritus are minimised. It is
++  not a ratchet on physical lines: a writer that refuses what it should, a typed column in place of a
++  convention, and a test that can go red are not waste. Delete what nothing reads; add what a named reader needs.
+@@@ COMMIT 2026-11-06 76be7aaf governance: merge main (PR 212 batch 2, minimise-code ruling) into the run-pipeline branch [2026-11-06 09:04]
+@@@ COMMIT 2026-11-06 bb4fbf9d governance: run-pipeline repair round 2, unit P prose, owner-question record, context map [2026-11-06 12:47]
++`amend-source --tier` asking for a value the machine can derive,
++  were dropped by migration `drop_item_layer_cluster` and a rebuild does not restore them (migration 121 dropped `conflicts.item_code`; `add-conflict` takes `--parameter-id`) — but the prior version's corpus still publishes the
+@@@ COMMIT 2026-11-15 c551a7d7 governance: mark superseded render and coverage text, correct contract header and Layer 0 commands [2026-11-15 20:42]
++Never re-run a check when nothing it reads has changed since its last run. Use `--battery <name> --kinds <kinds>`
++(or `--battery <name> --changed-from origin/main`) to answer a targeted question; `--battery` alone exits 2. Before trusting a green result, ask whether that check could have gone
++**Verification must leave an artefact:** `scripts/research/retrieval_log.py` keeps the manifest line of every retrieval (URL, time, status, byte count, sha256);
++a small structured payload such as an API response stays committed, a large PDF, page or extracted text is logged by where it was retrieved from (owner, 2026-11-06, fifth statement). `--verify-authors` diffs stored data against the logged payload.
++  diff-scoped form, and `--battery <name> --kinds <kinds>` answers a targeted question. Reach for
+@@@ COMMIT 2026-11-15 f24f1163 governance: T-001 adversarial repairs; T-002 contract entries; T-042 registry counts as commands [2026-11-15 21:05]
++(or `--battery <name> --changed-from origin/main`) to answer a targeted question: `--battery` alone exits 2, the form runs the
++battery's checks of those kinds only (read `selected N of M`: a misspelt name selects 0 and still prints PASS), and `--all --battery <name>` runs the whole battery. Before trusting a green result, ask whether that check could have gone
++tiers. **As a general rule you are the gate**, and the known outstanding violation is an argparse `choices=` list that duplicates a column's CHECK. **Do not
++count them by grep**: `choices=` greps cannot see `dbcore.schema_choices`, `schema_range`, `check_values` or the helpers
++that call them. `python3 scripts/audit/derived_not_curated_audit.py` is the judge of whether a typed list mirrors
++a live CHECK; run it and read what it reports. Also outstanding: `amend-source --tier` asking for a value the machine
++can derive. A hand-typed "N today" count in the registry is a violation of the same rule; find one with
++`grep -c -E '[0-9]+ today' governance/check-registry.yaml`.
++**Verification must leave an artefact:** `scripts/research/retrieval_log.py` logs every retrieval as a manifest line (URL, time, status, byte count, sha256); a large PDF, page or extracted text
++is logged by where it was retrieved from, not committed, while an artefact a search-execution or admission gate must find is
++(owner, 2026-11-06, fifth statement; the ledger reads the small-payload carve-out as unratified). `--verify-authors` diffs stored data
++against the logged payload.
++  diff-scoped form, and `--battery <name> --kinds <kinds>` answers a targeted question (§1 says what it selects). Reach for
+@@@ COMMIT 2026-11-15 a8021bbd governance: T-002 and T-042 repairs after the critic; atoms and sweep list [2026-11-15 21:24]
++tiers. **As a general rule you are the gate**, and the violation to look for is a typed list that duplicates a column's CHECK. **Do not
++that call them. `python3 scripts/audit/derived_not_curated_audit.py` is the judge for the shapes it covers (it reads
++`scripts/db.py` and the writer modules it names); run it and read what it reports, not this sentence. Also outstanding:
++`amend-source --tier` asking for a value the machine can derive. A hand-typed figure in the registry's `note:`,
++`floor_basis:` or `no_floor:` is a violation of the same rule in a shape no check reads: read those fields for a literal
++figure (`grep -n -E '[0-9]+ (today|on disk)|prints EXAMINED [0-9]+' governance/check-registry.yaml` finds two shapes only).
+@@@ COMMIT 2026-11-15 76811149 governance: T-121 the frozen best-practices compendium leaves agent search [2026-11-15 22:51]
++  `sessions/`, `references/search-log/`, `references/bpc/`, `versions/`, `workplan/_superseded/`, and the JSONL under
+@@@ COMMIT 2026-11-15 6bddf385 governance: critic repairs for T-055, T-073, T-090, T-121, T-076 [2026-11-15 23:50]
++  `transcripts/`. **Owner rulings live overwhelmingly in `sessions/`.** A `glob` that names the directory
++  (`references/**`, `sessions/**`) overrides `.ignore` and returns them. "No matches" ≠ absent:
++  codes and their names across `references/` and `working/`, which `.ignore` does **not** hide except under
++  `references/bpc/` and `references/search-log/`. (`versions/` and `_archived/` carry them too and **are** hidden.)
+@@@ COMMIT 2026-11-16 5e1f8780 governance: delete the medical lens — migration 138, writer, check, contract, tests, prose, and the tasks that existed for it [2026-11-16 18:07]
++  determination to a group of disabled people takes **three lens columns (identity, ICF, access need), one CHECK, real FKs, and
++  `population_code` is retired in favour of them**. The ruling named four; the owner deleted the fourth, the medical
++  lens, on 2026-11-16 (ledger entry of that date; migration 138). D-0182 relaxed that CHECK from "exactly one"
+@@@ COMMIT 2026-11-16 3e42a6e1 governance: medical-lens critic repairs — SCI premise returned to the owner, plan and graph callers, rule 5, empty-registry case, deterministic plan [2026-11-16 18:33]
++committed data migration INSERTs can be dropped only by a schema migration the replay plan orders after every one of them**
++(`migrate_db.build_plan()`; an `-- AFTER_DATA:` line places it): grep `scripts/migrations/data_*` first, then
+@@@ COMMIT 2026-11-16 0ccb7a38 governance: T-075 the gate diffs the base it was given, says what each check examined, refuses a selection that selects nothing, and keys its rebuild on everything the rebuild runs [2026-11-16 20:09]
++battery's checks of those kinds only (a misspelt `--battery` or `--level` name exits 2, and a selection that matches no check exits 2 as NOTHING-SELECTED; still read `selected N of M`), and `--all --battery <name>` runs the whole battery. Before trusting a green result, ask whether that check could have gone
+@@@ COMMIT 2026-11-20 94dbaede governance: CLAUDE.md opens on the owner's goal; delete the Layer-0 preamble and the stage_label clause [2026-11-20 06:21]
++## Goal
++The owner's goal, verbatim (2026-11-20): *"we research, we record, we verify we recorded things accurately, we
++evaluate things in context with other related things, we synthesize then show"*.
++The project is a database that records research properly, and a pipeline that processes it; `base` is the owner's
++request layer, standing where the owner would otherwise ask for a topic directly. Three things are never got wrong:
++1. **Fetch before you write any author, title or figure.** A bibliographic field is never written from memory.
++2. **Keep the original beside every translated figure,** and show an English rendering that records who translated
++   it and when (`translations`, read through `v_translations_current`); never English into `claimed_value` or
++   `claimed_unit`.
++3. **Co-1 co-producers are evidence and stay credited.**
++vocabulary layer the machine gates as a stage.
+@@@ COMMIT 2026-11-20 491f465d run-pipeline: db.py translations --show prints each reviewed translation beside its original; restore the precedence sentence [2026-11-20 06:52]
++request layer, standing where the owner would otherwise ask for a topic directly. The owner reads only English, so
++three things are never to be got wrong:
++   and who reviewed it, and when (`translations`; `db.py translations --show` prints each reviewed one beside its
++   original); never English into `claimed_value` or `claimed_unit`.
++This file holds **process, workflow and rules only**; every volatile fact (counts, versions, CI state) is derived,
++never stated. Where it disagrees with `decisions/DR-2026-08-19-research-restart-operative-instrument.md`, that
++instrument wins and this file is what to correct — **unless a live owner ruling has superseded the instrument itself,
++per rule 0, in which case the ruling wins over both.**
+@@@ COMMIT 2026-11-25 53ada810 governance: CLAUDE.md goal states the project is simple and builds as little machinery as possible [skip ci] [2026-11-25 21:46]
++**The project is simple** (owner, 2026-11-25: *"this is a simple project where we build as little machinery as possible to enact our goal"*; also *"Remember that this project is simple!!!"*). Meet the goal with the least machinery: §8's order applies to every task, and a table, verb, check or rule that the goal does not need is not built.
+@@@ COMMIT 2026-11-26 183a6d66 governance: apply approved reconciliation items A1-A5 and B1-B10; record owner statements of 2026-11-26 [2026-11-26 22:41]
++**A bare `run_checks.py --changed-from` does not run `--selftest`, and the selftest is where a rename
++fails.** The registry encodes stage-qualified `basis: <stage>/<criterion>` refs; CI and
++`scripts/preflight.sh` run the selftest first.
++→ Enforced by `check_commit_msg.py`, **push events only** (`ci.yml` job `commit-msg`) — skipped on every PR.
++never supplies a number the schema could have computed. A flag asking an operator to retype what
++`derive_tier(evidence_type, scope)` already knows is the anti-pattern in one line: a field that can
++only be right or wrong, never informative.
++`scripts/db.py` and the writer modules it names); run it and read what it reports, not this sentence. A hand-typed figure in the registry's `note:`,
++**(b) Prose that contradicts the database.** See rule 7. Counts in this file, in manifests and in
++audits have all drifted.
++Markers (owner, 2026-11-14; `governance/tier-system.md` §5): **●** T1, T2, Co-1, Co-2 · **◐** T3, T4 · **○** T5, T6 · **⚠** (U+26A0, no U+FE0F) in place of the circle, never beside it, for a grey, unverified or thin basis. Unmarked is an error.
++judgment. Zero links **after judgment** is a defect. Only a model at the Opus-class-or-above floor
++(DR-2026-06-10; owner 2026-07-25: Fable included) authors judged synthesis text; a determination is
++computed, not written (owner, 2026-09-09).
++- **PI versioning is intentional** — the numerically highest `governance/project-instructions-v*.md`
++  (`ls governance/project-instructions-v*.md | sort -V | tail -1`; plain `sort` picks the wrong one) is live
++  runs it or approves it when the agent asks. SessionStart also runs it silently
++  (`.claude/settings.json`); whether it took: `grep -c stophook.ignorePath ~/.claude/stop-hook-git-check.sh`.
+@@@ COMMIT 2026-12-04 e4b1ce39 governance: record the 2026-12-02/04 owner statements, deploy the pilot's lessons, drop page-computed figures [2026-12-04 16:55]
++`.claude/skills/`, check that it does not presuppose the deleted item layer (see §7). Load a skill with the Skill tool, which reads it whole; a `sed` of its first lines is not a read.
++  `/__agentproxy/status`'s `recentRelayFailures`. Recorded here as a genuine limit of this technique.
++| Rendering a topic page | `.claude/skills/run-pipeline/SKILL.md` §7, then `workplan/2026-10-30-ramp-spec-pages/reference-pages/README.md` |
+@@@ COMMIT 2026-12-05 7bcec752 governance: the CURRENT guard, scratchpad/CURRENT untracked and the newest-open-folder guess deleted from record-command [2026-12-05 04:52]
++- **`scratchpad/CURRENT` is the anchor for the running session, and it moves at OPEN. It is untracked
++  (`.gitignore`), so a fresh clone or branch starts with none and no session inherits another's; `/session-open` is its only writer.**
++  to be literally true, or it falls through to the sid anchor and then to `scratchpad/<harness sid>/`: a
++  visibly foreign folder, never a guessed one (the newest-open-folder guess misfiled the log on 2026-09-27
++  and 2026-12-02, and was deleted). Changing `CURRENT`'s content without renaming the folder to match breaks routing
+@@@ COMMIT 2026-12-07 ef5b6c62 governance: CLAUDE.md points at the glossary; glossary licensed to name retired tokens [skip ci] [2026-12-07 05:53]
++**What a word means is fixed in `governance/glossary.md`** (owner, 2026-12-07: the worked example and the statements
++that follow it, `references/project-standards.md`). Read it before using or defining a term; where this file or
++any other uses a word differently, the owner's statements win and the glossary names the stale sense.
++States of a parameter-by-disability-lens: `stated` / `provisional` / `pending` / `not_applicable`.
++| What a word means | `governance/glossary.md` |
+@@@ COMMIT 2026-12-09 063ac8f4 governance: repair the provision writer after the adversarial pass; ledger records what the column supersedes [skip ci] [2026-12-09 04:00]
++| **judgment** | What each source asserts for each parameter or provision (the extraction), whether it is sound, and how it weighs |
+@@@ COMMIT 2026-12-14 7bedfa6a governance: adopt Python style rule and orchestration procedure from owner drafts, session record and attestation [2026-12-14 01:19]
++| Planning multi-part work, starting subagents | `governance/orchestration.md` |
+@@@ COMMIT 2026-12-14 8f279b40 governance: mark CLAUDE.md rule 3 AMENDED by the owner's 2026-12-07 spot-repair statement [2026-12-14 02:35]
++**AMENDED 2026-12-07** (owner): "spot repairs can touch canonical database though? we just have to log what we spot repaired to pass on for future tool correction".
++Read that ledger entry (`references/project-standards.md`) before a spot repair; its route and its log file are the recorder's reading, unratified.
+@@@ COMMIT 2026-12-14 b29e2a93 governance: record delegated resolutions OD-136 to OD-141, checked; carry them out in CLAUDE.md §6, the contract, the glossary, the design's corrections block and the premise-check skill [2026-12-14 03:14]
++(DR-2026-06-10; owner 2026-07-25: Fable included) authors judged synthesis text or adjudicates a
++determination's contextual choice. A determination is *"not so much a strict computation as a contextual
++adjudication"* (owner, 2026-12-14; OD-136): the engine computes the state, the marker (`governance/tier-system.md`
++§5) and the most accommodating value where the rule picks one (owner, 2026-09-09); where context decides, the
++choice is made by pointing at recorded figures with the reason recorded, and no model types a value, state or
++marker. No column holds such a choice yet: one the engine's judged inputs cannot express is filed as a gap and the
++engine's answer stands. The owner vets the result on the rendered page.
+@@@ COMMIT 2026-12-14 73614336 governance: build the owner's OD-140 change: context lens links on any tier, migration 171 connection_ref_id, the thin marker in the engine, identity_need_icf triples among the proposals [2026-12-14 03:45]
++Number every question put to the owner with the next `OD-n`, one continuous series, never restarting at 1, so an answer by number names one question (owner, 2026-12-14).
+@@@ COMMIT 2026-12-13 3c528554 Merge pull request #263 from jordanelias/claude/awesome-maxwell-5fgbe2
+@@@ COMMIT 2026-12-14 6a74a69f governance: merge origin/main; glossary conflicts resolved keeping main's PS:4827 correction and this branch's OD-136 wording [2026-12-14 03:50]
