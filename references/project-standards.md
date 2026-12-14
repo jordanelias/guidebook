@@ -9949,3 +9949,25 @@ Not an owner statement: the record of the tooling change the owner's answers ord
 3. `scripts/assess/assess_cell.py` names a cell's thin figures (`thin_extractions`, printed as owed research) and gives `⚠` in place of the circle to a source whose every figure stating the shown value is thin, and to a cell that shows no value whose every governing figure is thin. Consequence on the live database, measured 2026-12-14 by running the engine before and after on every cell holding a context link: 9 of 61 such cells move from `○` to `⚠` (parameters 3, 4, 5 and 9 in ICF d465 and in need A-REACH, and parameter 12 for MOB); no state changes; no live determination is stored, so no stored row changes. Where a thin source and another source state the same value, the markers differ, and the cell is refused under OD-92, as before for any difference of marker.
 4. `add-extraction` and `add-lens-link` print, among the proposals, each live `identity_need_icf` triple naming the figure's ICF codes or needs, with its state, pending ones included.
 Not changed: the omission warning and `scripts/audit/code_value_identity_audit.py` still examine only figures of tier 4 and above. [ASSUMPTION: widening them to every tier, after "all evidence … across all lenses", is a further change the answers did not order.]
+
+
+## Owner answers 2026-12-14 (fourth) — rigour for the solid circle; no priority for English; co-researchers as in academia; determination works from synthesis (OD-144 to OD-147)
+
+Given in the same session, after the premise check of the pipeline and each stage (`scratchpad/123452ba-c155-51b1-a02e-50b204295f90/premise-check-2026-12-14.md`), in reply to its owner questions. Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> I believe every thing you have asked for my decisions are covered by previous rulings and context. Academic rigour. Solid circles only for high tier evidence provided. English is not to be prioritized, ie a foreign language can decide an answer before English exists--and I expect all languages to exist for all specifications. Co-researchers as per academia. Determination/specification obviously works from syntheses as well given pipeline
+
+OD-144 STATUS: ANSWERED BY THE OWNER (in part: the circle; what an answer with no recorded direction of benefit shows is not stated)
+OD-145 STATUS: ANSWERED BY THE OWNER
+OD-146 STATUS: ANSWERED BY THE OWNER
+OD-147 STATUS: ANSWERED BY THE OWNER
+
+Readings, each the recorder's and unratified:
+1. **The solid circle is for high-tier evidence that is provided** (OD-144, OD-153 in part). `●` stands only where T1, T2, Co-1 or Co-2 evidence is actually held for the answer, as `governance/tier-system.md` §5 already has it; an answer that shows no value because none is recorded, or because no figure is provided, does not carry it. [ASSUMPTION: "provided" means a recorded, admitted figure of that tier stands behind the answer shown — basis: the word, and §5.]
+2. **English holds no priority.** A figure in another language may decide an answer before any English rendering exists (OD-145). [ASSUMPTION: "I expect all languages to exist for all specifications" means that each specification is to be rendered in every language the project works in, the original of each figure beside its rendering; it does not make an English rendering a precondition of judgment — basis: the two sentences read together.] `CLAUDE.md`'s rule that the original stays beside every translated figure, and its showing of who translated and who reviewed, are not changed by this entry.
+3. **Co-researchers are credited as academia credits them** (OD-146): as named authors or, where the source names them as contributors, as acknowledged contributors, each with its source's own words. [ASSUMPTION: this is the convention of the field, not a new rule — basis: "as per academia".]
+4. **The determination reads synthesis** (OD-147): recorded conflicts, connections and convergence are inputs to a determination's state and marker, as the spine's "synthesize judgments, specify syntheses" states.
+5. **Not answered by number:** OD-143 and OD-148 to OD-152 and OD-154 to OD-156. The owner's statement is that previous rulings and context cover them. The recorder has applied none of them here; where a ruling or context settles one, the maintainer cites it and builds from it, and one that no ruling reaches stays open. OD-143: OD-46 (2026-11-19) already admits the 17 codes as scoped-out; the writer refuses until an approving entry names them.
+CONDITION: any session computing or rendering a marker, judging a figure, rendering a specification, crediting co-researchers, or planning the changes the premise check listed.
+ACTION: (1) None built here. (2) Treat the readings above as unratified. (3) The maintainer's fixes in the premise-check report that these answers support (a value-less answer shown at `●`, English required before judgment, the engine ignoring synthesis) are tooling changes for tooling-only PRs (`CLAUDE.md` rule 10).
+DATE: 2026-12-14 — owner answers, in session.
