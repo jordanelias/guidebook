@@ -563,7 +563,9 @@ res, err = ok(db.insert_extraction, extraction(FULL_REF, P_FULL, extraction_stat
               session=S, dry_run=True, relations=[])
 record("V04", "add-extraction accepts verified over a full-scope reading that covers the parameter",
        res is not None, err)
-ab_row = scalar("SELECT extraction_id FROM source_value_extractions WHERE ref_id=? LIMIT 1", ABSTRACT_REF)
+# A retired figure is history and is refused for that reason first (migration 158): the probes are live rows.
+ab_row = scalar("SELECT extraction_id FROM source_value_extractions WHERE ref_id=? AND retired_at IS NULL LIMIT 1",
+                ABSTRACT_REF)
 if ab_row is None:
     skip("V05", "the abstract-scope source holds no extraction")
 else:
@@ -572,7 +574,7 @@ else:
     record("V05", "amend-extraction refuses verified with no full-scope covering reading",
            r and "full" in r, r)
 full_row = scalar("SELECT extraction_id FROM source_value_extractions WHERE ref_id=? AND "
-                  "parameter_id<=? AND extraction_status<>'verified' LIMIT 1", FULL_REF, FULL_CV)
+                  "parameter_id<=? AND extraction_status<>'verified' AND retired_at IS NULL LIMIT 1", FULL_REF, FULL_CV)
 if full_row is None:
     skip("V06", "every extraction of the full-scope source is already verified")
 else:
@@ -644,8 +646,11 @@ record("D03", "accepted with a source that holds one; direction_ref_id stored",
        res is not None and stored == FULL_REF, err or stored)
 
 print("Section A7: equivalence before minting; NAMES-NEW only through add-term")
-near = q("SELECT t.term_id, t.canonical_en FROM terms t JOIN base_parameters p USING (term_id) "
-         "WHERE t.canonical_en LIKE '% %' ORDER BY length(t.canonical_en) DESC LIMIT 1")
+# The probe name is the term's words less the last, made plural. It is near only where db._name_tokens folds that
+# plural back ('Floor or' + 's' gives the token 'ors', which is no token of the term), so the rule picks the term.
+near = [r for r in q("SELECT t.term_id, t.canonical_en FROM terms t JOIN base_parameters p USING (term_id) "
+                     "WHERE t.canonical_en LIKE '% %' ORDER BY length(t.canonical_en) DESC")
+        if db._name_tokens(" ".join(r["canonical_en"].split()[:-1]) + "s") < db._name_tokens(r["canonical_en"])][:1]
 obs = scalar("SELECT observation_id FROM observed_terms WHERE context_quote IS NOT NULL LIMIT 1")
 if not near or obs is None:
     for t_ in ("T01", "T02", "T03"):
@@ -2686,12 +2691,16 @@ record("T013-12", "log-search --help lists --gap-id; add-gap --help lists the su
                                                           "--jurisdiction", "--language")), (h_ls[-100:], h_ag[-100:]))
 
 # The verified-scan reader: independent oracle (SQL over the base tables), not the script's own query.
-LIVE = ("FROM source_value_extractions x JOIN evidence_sources e USING (ref_id) JOIN base_parameters p "
-        "USING (parameter_id) WHERE e.superseded_by_ref_id IS NULL AND p.status='active'")
+# A live extraction is not retired (migration 158) and names an active parameter or a provision's term (migration
+# 170; owner 2026-12-09). A provision row is covered by a catalogue reading of its source and is never `verified`.
+LIVE = ("FROM source_value_extractions x JOIN evidence_sources e USING (ref_id) LEFT JOIN base_parameters p "
+        "ON p.parameter_id = x.parameter_id WHERE e.superseded_by_ref_id IS NULL AND x.retired_at IS NULL "
+        "AND (x.parameter_id IS NULL OR p.status='active')")
 COVER = ("EXISTS (SELECT 1 FROM source_scans s WHERE s.ref_id=x.ref_id{full} AND ((s.mode='catalogue' AND "
-         "s.catalogue_version>=x.parameter_id) OR (s.mode='targeted' AND s.target_parameter_id=x.parameter_id)))")
-CLASSES = {"VERIFIED-WITHOUT-FULL-READING": "x.extraction_status='verified' AND NOT " +
-           COVER.format(full=" AND s.text_scope='full'"),
+         "(x.parameter_id IS NULL OR s.catalogue_version>=x.parameter_id)) "
+         "OR (s.mode='targeted' AND s.target_parameter_id=x.parameter_id)))")
+CLASSES = {"VERIFIED-WITHOUT-FULL-READING": "x.extraction_status='verified' AND (x.parameter_id IS NULL OR NOT " +
+           COVER.format(full=" AND s.text_scope='full'") + ")",
            "SOURCE-NOT-VERIFIED": "COALESCE(e.verification_status,'')<>'VERIFIED'",
            "NO-COVERING-READING": "NOT " + COVER.format(full="")}
 
