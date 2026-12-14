@@ -9737,3 +9737,16 @@ SUPERSESSION, in prose (no SUPERSEDES line: `supersession_backpointer_audit` cou
 CONDITION: any session reading migration 073, the RULE of 2026-08-26, or a sentence that says every extraction names a parameter.
 ACTION: (1) Read "every extraction names a parameter" as "every figure names a parameter; a statement about a provision names the provision's term". (2) Key every determination on the canonical parameter, as the RULE of 2026-08-26 says. (3) Treat the [ASSUMPTION] above as unratified.
 DATE: 2026-12-09 — recorder's reading, in session.
+
+
+## Owner instruction 2026-12-14 — check the premise of the pipeline and of each stage, then the machinery against it
+
+Given in a Claude Code session on branch `claude/exciting-hamilton-rwmefs`, with a summary of another project's premise-check skill attached for conversion; recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim: "please convert the above for use in guidebook for pipeline stages. the idea is that we should be able to check the premise of the pipeline as well as the premise for each stage from a high level conceptual abstract level and from there we can evaluate the actual machinery in terms of whether it behaves according to director expectations"
+
+Readings, each the recorder's and unratified:
+1. **The director is the owner.** [ASSUMPTION: "director expectations" means what the owner's own words lead the owner, and an ordinary reader, to expect; not the project's account of those words (contract criteria, decision records, delegated resolutions, the recorder's readings), which the skill treats as claims.]
+2. **Two levels, the abstract first.** The pipeline's premise (the goal and spine sentences) and each stage's premise are examined before any code is read; the machinery is then run on a scratch copy and compared with them.
+3. **One skill, no other machinery.** Built as `skills/premise-check_SKILL.md`, with no table, check or registry entry (`CLAUDE.md` §8; the owner's statements of 2026-11-25 that the project is simple). [ASSUMPTION: a defect a run measures is filed as a `gaps` row only when the owner asks or at a batch close, as the source skill's register was written only on request.]
+CONDITION: any session asked whether the pipeline, a stage, or a change to either does what the owner expects.
+ACTION: (1) Use the premise-check skill. (2) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-14 — owner instruction, in session.

@@ -1,0 +1,1 @@
+../../../skills/premise-check_SKILL.md
