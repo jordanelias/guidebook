@@ -192,7 +192,7 @@ A Status may add the standing of one part (`; the columns: DERIVED`) and, once, 
 - **Status:** CLAUDE.md; the marker: RULED
 
 ### crossing
-- **Means:** Judgment's output linking harvested terms to the disability-lens columns. For code values the owner said "task assigning lenses to code values by context" … "that should be done in evidence stage" (PS:7440); the ledger's reading is that this supersedes, for code values, the ruling of 2026-08-27 (PS:7448, ACTION (2) PS:7458), the recorder's [ASSUMPTION], unratified.
+- **Means:** Judgment's output linking harvested terms to the disability-lens columns. For code values the owner said "at the moment of recording the row is when you will have best idea of context" and, asked, "yes lens in judgment": judged in the call that records the row; the 2026-08-27 ruling stands (PS:7527).
 - **Authority:** `CLAUDE.md` §6 (owner 2026-08-27, overruling DR-2026-08-24 §2.4); "Owner instruction 2026-11-14 (sixteenth set)" (PS:7440); D-0184 (decided by session `session_2026-09-01-lens-architecture`, DG-REVIEW) (ACTIVE), which measured and rejected a stored crossing map.
 - **Not:** a stored crossing map between disability-lenses — named as refused at `scripts/assess/assess_cell.py:272` — never built.
 - **Status:** RULED
@@ -664,10 +664,10 @@ A Status may add the standing of one part (`; the columns: DERIVED`) and, once, 
 - **Status:** RULED; open: section 7 items 47, 49
 
 ### umbrella
-- **Means:** No governing sense for keying rows on an umbrella identity: `CLAUDE.md` §6 says "never population umbrellas", and the owner's answer of 2026-11-21 is read, as an [ASSUMPTION], to allow a need keyed on an umbrella identity beside its members.
-- **Authority:** "Owner answer 2026-11-21 (second) — a need may be keyed on an umbrella identity and on its members, both"; `CLAUDE.md` §6.
+- **Means:** A need may be keyed on an umbrella identity and on its members, both; an umbrella is barred only where it erases its members' differences.
+- **Authority:** "Owner answer 2026-11-21 (second) — a need may be keyed on an umbrella identity and on its members, both"; RULE 2026-07-23 ("umbrellas are bad when they erase differences"); `CLAUDE.md` §6.
 - **Not:** a WHO ICF block ("classification umbrellas", the owner's 2026-11-22 words; delegated resolution OD-74, confirmed with corrections) — the recorder reads the umbrellas as the WHO ICF blocks (PS:8426, [ASSUMPTION]); the owner's umbrella of specifications — section 1.
-- **Status:** OWNER DECISION NEEDED; open: section 7 item 29
+- **Status:** RULED (reading unratified: which question "3" answered)
 
 ### universal
 - **Means:** As a design scale, a determination for everyone (OD-48); as an adjective, inclusion of persons with disabilities.
@@ -1029,7 +1029,7 @@ Each item names its entries in bold. Each recommendation is the recorder's, mark
 26. **pair** — Senses: a language and a jurisdiction; a source and a parameter; a jurisdiction and a standard; two parameters; an evidence type and a scope; an identity and a need. Carriers: run-pipeline, jurisdiction-tracker and connection-discovery skills; `schemas/tier_derivation.py`; delegated resolution OD-73. Recommendation: "language-by-jurisdiction", "source-by-parameter", "jurisdiction-by-standard", "parameter-by-parameter", "evidence_type-by-scope", "identity-by-need"; drop bare "pair".
 27. **profile** — Senses: identity codes under the retired Layer 2; one person's axis values (superseded); audience emphasis (`weighting_profile`); evidence make-up. Carriers: `governance/functional-taxonomy.md:209`, `governance/evidence-methodology.md:158`. Recommendation: name the table `weighting_profile` for audience emphasis (no new word; "audience" is retired for that sense, in its own entry); "evidence-by-parameter-by-disability-lens make-up" for the last; retire bare "profile".
 28. **freshness window** — Senses: Co-1 re-verification at one period against another. Carriers: `governance/time-model.md:117`, `governance/legal-regulatory.md:57`. Recommendation: the owner picks one figure and the other file points at the one that holds it (rule 5); no new word.
-29. **umbrella** — Senses: `CLAUDE.md` §6 "never population umbrellas"; the 2026-11-21 reading ([ASSUMPTION]) that a need may be keyed on an umbrella identity beside its members; the ICF block; the umbrella of specifications. Carriers: `CLAUDE.md:380-381`, PS:8285, PS:8426. Recommendation: the owner says whether the §6 ban covers umbrella-identity rows; name the allowed case "umbrella-by-member" keying and the ICF sense "ICF block".
+29. **umbrella** — Closed 2026-12-14: RULED (see **umbrella**; "Owner answer 2026-11-21 (second)"; RULE 2026-07-23).
 30. **OD-n, OQ-n** — Senses: the DR-2026-08-19 §9 series; OD-A … OD-G; the 2026-11-12 register. Carriers: `governance/pipeline-contract.yaml:7`, `:183`, `:348`, `:396`. Recommendation: the REMEDIATION-WORKPLAN §8 register is the default; cite an older one as "OD-n (2026-08-19)".
 31. **R-n** — Senses: the registers listed in the entry. Carriers: `governance/owner-browser.yaml:603`, `schemas/tier_derivation.py:7`, `schemas/evidence_state.py:11`. Recommendation: no bare R-n; cite "research-contract R17", "RULINGS R17", "render-rule R17".
 32. **C-n (C7, C07)** — Senses: selftest, test_db_integrity, decision_capture, render contract, components, criteria, new item codes. Carriers: `governance/pipeline-operations.md:116`, `governance/retired-vocabulary.yaml:197`, `CLAUDE.md:114`. Recommendation: cite "selftest C7", "test_db_integrity C07", "decision_capture C9"; reserve bare `X-NN` for the owner's new item codes once the scheme is built.

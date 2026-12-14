@@ -160,7 +160,7 @@ The catalogue every source is read against: `base_parameters` + `terms`/`term_al
   id, another staged lead's included, is refused naming the lead it was staged for. Then `update-locator --ref-id …
   --status PROMOTED`.
   **Unretrievable:** admit with `--verification-status UNVERIFIED --source-type <from the CHECK> --processing-blocked-reason <from the CHECK>` and
-  marker ○. The reason is for text that could not be obtained or read, and only the values the BLOCKED case of
+  marker ⚠. The reason is for text that could not be obtained or read, and only the values the BLOCKED case of
   `v_scan_ledger` lists count as that (derive: `SELECT sql FROM sqlite_master WHERE name = 'v_scan_ledger'`, the header
   and the BLOCKED case); the view is the one home of that classification, and the writers and gates read its status,
   never the column. Such a source shows as `BLOCKED` rather than as reading debt, no extraction can be written on it
@@ -199,7 +199,7 @@ The catalogue every source is read against: `base_parameters` + `terms`/`term_al
   every source against every session's retrievals: a page or a PDF's text gets the presence check and is printed
   NOT-DETECTABLE, because an omitted author (a Co-1 co-producer deleted) cannot be seen without a JSON byline.
 - **VERIFIED needs a logged retrieval.** `add-source` and `amend-source` refuse VERIFIED unless a usable manifest line
-  names the source's ref_id, URL or DOI; without one, admit it UNVERIFIED (shown ○).
+  names the source's ref_id, URL or DOI; without one, admit it UNVERIFIED (shown ⚠).
 - **The slug guides the search, not the reading.** Derive full text: `python3 scripts/research/full_text.py --ref-id R
   --session <STEM>` (PDF and HTML only; `--artefact <file>` when it reports AMBIGUOUS). It writes the derivation under
   `retrieval-log/<STEM>/`, which is tracked and committed — an R10 artefact, not scratch. Point `GUIDEBOOK_RETRIEVAL_LOG`
@@ -434,9 +434,9 @@ findings to the session record. The contract is a DRAFT; its section 8 positions
   value (C2). Write previews outside the repository (the harness scratch directory), never to `scratchpad/<STEM>/`,
   which rule 6 commits; publish only if asked.
 - **Voice (C9):** say what a source states, where, and in what state; no "should" or "must" of the guidebook's own.
-  Quote the source's sentence verbatim with attribution. **Translation or paraphrase waits on the owner (OW-1b)**; the
+  Quote the source's sentence verbatim with attribution, with its English rendering from `translations` beside it; the
   render table (OW-1) does not exist yet.
-- **Lenses:** an audience lens and a disability lens (population, ICF, access need); controls come before the information.
+- **Lenses:** a reader-lens and the disability-lenses (identity, ICF, access need); controls come before the information.
 - **Master comparison table:** one row per in-scope jurisdiction (the jurisdictions of `v_research_scope`),
   alphabetical, standard and edition under the row, detail one click away, every claim row
   listed with tier, evidence type, population-match grade, locator and `extraction_status`. **No row without a

@@ -1,9 +1,9 @@
 ---
 name: multilingual-research
 description: >
-  Conduct accessibility research across 19 languages AND 46 jurisdictions using native-language
-  conceptual vocabulary, Co-1/Tier 2 sources first, and companion network retrieval. Synthesises
-  findings in English with best-practice judgment for each population. ALWAYS use when: researching
+  Conduct accessibility research across every in-scope language-jurisdiction pair (lang_jur_map)
+  using native-language conceptual vocabulary, Co-1/T2/Co-2 sources first (research-contract R1),
+  and companion network retrieval. Records findings in English for each disability-lens. ALWAYS use when: researching
   accessibility topics, finding international evidence, conducting literature reviews, gathering
   evidence for guidebook sections. Trigger on: "research", "find evidence", "what does the
   literature say", "international standards", "review the evidence", "find studies on".
@@ -21,7 +21,7 @@ description: >
 
 **Governing protocol:** Multilingual Research Protocol v4 (structural role: multilingual research protocol document in project files) — read it before executing any run.  
 
-**Every source confirmed real before inclusion. Flag grey literature. Flag thin base (<3 studies). "I don't know" → gap list.**
+**Every source confirmed real before inclusion. Flag grey literature. Flag a thin basis (`governance/tier-system.md` §5). "I don't know" → gap list.**
 
 ---
 
@@ -51,17 +51,17 @@ A completed language pass does not satisfy jurisdiction coverage. EN covers USA,
 
 4\. **Load concept boundary warnings** — from the slug's existing search-log entry or Keyword Compendium. Deviations are mandatory.
 
-5\. **Build jurisdiction work list** — list all 46 jurisdictions. For each, note: primary language, Co-1 organisations to target (Step 1), Tier 5 beyond-code sources to target (Step 2b), statutory standard to target (Step 2a). This list governs Steps 1–3 — not the language list alone.
+5\. **Build jurisdiction work list** — list every in-scope jurisdiction of `lang_jur_map`. For each, note: primary language, Co-1 organisations to target (Step 1), Tier 5 beyond-code sources to target (Step 2b), statutory standard to target (Step 2a). This list governs Steps 1–3 — not the language list alone.
 
 > Steps 2–5 are `view` calls or internal planning within this skill. No separate skill call required.
 
 ---
 
-## Search Sequence (19 languages × 46 jurisdictions in scope; priority cells searched genuinely, remainder marked PROVISIONAL-NOT-SEARCHED per D-4.3-G — not blocking)
+## Search Sequence (every in-scope pair of `lang_jur_map`; priority cells searched genuinely, remainder marked PROVISIONAL-NOT-SEARCHED per D-4.3-G — not blocking)
 
 **Step 1 — Co-1 / Tier 2 / Co-2 pass (first; no exceptions)**
 
-For each jurisdiction: retrieve directly from publication pages using native-language terms — Co-1 (DPO/lived experience), Tier 2 (disability-led NGO/advocacy), and Co-2 (OT professional body CPGs). Do not use general search. Record co1_attempted: true/false per jurisdiction.
+For each jurisdiction: retrieve directly from publication pages using native-language terms — Co-1 (DPO/lived experience), Tier 2 (the ladder's T2, `governance/tier-system.md` §1), and Co-2 (OT professional body CPGs). Do not use general search. Record co1_attempted: true/false per jurisdiction.
 
 Co-2 OT CPG targets by jurisdiction (minimum):
 

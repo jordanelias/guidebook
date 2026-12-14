@@ -20,10 +20,12 @@ Read it with `governance/glossary.md`, which fixes what a word means; this guide
 **Standing of an entry.** RULED: the owner's ruling or ratification fixes it. ANSWERED: his answer to a put question.
 INSTRUCTION: how he wants work done. *Reported*: a recorder's sentence about him; it supports, and never settles alone.
 *Recorder's reading* or `[reading, unratified]`: an inference, never a ruling. *Ratified default*: a delegate's text he
-ratified by a blanket yes; RULED, but not his words.
+ratified by a blanket yes; RULED, but not his words, so it is described and never put in quotation marks. *Delegated
+resolution*: a model's decision under his grant, within the grant's limits (OD-79, §2a); it stands until he reverses it
+and never overrides his ruling.
 
-**Keys.** `PS:n` = `references/project-standards.md` line n (as of 2026-12-14; if the ledger has grown, find the quoted
-words). `RG` = `scratchpad/123452ba-c155-51b1-a02e-50b204295f90/rulings-guide/`; `OM-MM:n` = `RG/owner-messages-2026-MM.txt:n`;
+**Keys.** `PS:n` = `references/project-standards.md` line n as of 2026-12-14. Line numbers drift as the ledger grows:
+locate every `PS:n` by the words quoted beside it, never by the number. `RG` = `scratchpad/123452ba-c155-51b1-a02e-50b204295f90/rulings-guide/`; `OM-MM:n` = `RG/owner-messages-2026-MM.txt:n`;
 `PR:n` = `RG/pr-corpus.txt:n`; `CM:n` = `RG/commit-messages-owner.txt:n`. Text in quotation marks is the owner's, copied.
 No count of anything the repository can compute is typed here.
 
@@ -31,19 +33,19 @@ No count of anything the repository can compute is typed here.
 
 ## 1. Through-lines
 
-Ordered by how often and how emphatically he returned to them.
-
 ### T1. The project is simple: least machinery, minimum correct code, delete freely
 - 2026-08-18: "as little code as possible without sacrificing data integrity." [workplan/2026-08-18-cull-execution-plan.md:19]
-- 2026-08-19 (recorder's line, quoted as the ruling): "Owner ruling: the restraint was the pathology." [RG/claude-md-commit-messages.txt:760]
+- 2026-08-19, reported only: a commit message of that day records, in the recorder's words, an owner ruling that the restraint was the pathology [RG/claude-md-commit-messages.txt:760]; it supports and never settles alone.
 - 2026-10-12: "the more code we have, the more likely we are to have conflicts, errors and issues." [OM-10:424]
 - 2026-11-06: "we don't require a net negative because the extreme of that means we end up with no code" [OM-11:17]; "what I mean is for there to be the minimum code possible to perform the action correctly" [OM-11:146]
 - 2026-11-20: "the more exceptions we have the more complexity we guard against which is the more we spiral" [PS:8193]
 - 2026-11-21: "We don't need a tool for many qualitative judgments/corrections because Claude IS a tool" [PS:8272]
 - 2026-11-25: "this is a simple project where we build as little machinery as possible to enact our goal" [OM-11:1516]
+- 2026-12-14, the premise: "this is a simple project insofar as we have a large list of concepts/terms to research across languages and jurisdictions, and our goal is to perform research and record evidence with academic rigour such that we have a large repository of knowledge from which to adjudicate, interrogate and synthesize such that we can compile a comprehensive set of design specifications with provenance." [PS:9757]
 - 2026-12-14: "this is actually a simple research project with proper SQL infrastructure and Python hooks" [OM-12:1285]
+- 2026-12-14, Python style, pasted by him and adapted ("Adjudicate best choices then fully implement"): "Make the smallest change that satisfies the request." [OM-12:1151]; carried by `.claude/rules/python.md`, which applies to code added or changed.
 
-Governs every proposal to add a check, table, verb or script. Carried by `CLAUDE.md` Goal and §8.
+Governs every proposal to add a check, table, verb or script. Carried by `CLAUDE.md` Goal and §8, and `.claude/rules/python.md`.
 
 ### T2. He is a director and overseer: decide from his record, log for his vetting, ask only what it leaves open
 - 2026-05-09: "whatever makes sense for long-term integrity and health" [decisions/DR-2026-05-09-adversarial-research-protocol.md:3]
@@ -53,13 +55,19 @@ Governs every proposal to add a check, table, verb or script. Carried by `CLAUDE
 - 2026-11-20: "all you have to do is look through my previous rulings, claude.md, mission and doctrine and all other high-level messages that i have sent historically" [OM-11:1356]
 - 2026-11-25: "authority granted to opus to approve and ratify" [PS:8482]
 - 2026-12-02: "Opus to adjudicate resolve ratify all issues identified for me. Just log decisions for my future vetting." [OM-12:14]
-- 2026-12-04: "My rulings always override." [PS:9483]
+- 2026-12-04: "My rulings always override." [PS:9483], an answer to a question of that day's lessons review (the recorder read it as overruling the colour clauses of R11 and R16); the general rule is `CLAUDE.md` rule 0.
 - 2026-12-14: "opus or fable to resolve the issues identified for me based upon high level rulings and doctrine etc" [PS:9801]; "I am a high level director." [OM-12:1285]
+- 2026-12-14, the premise check: "we should be able to check the premise of the pipeline as well as the premise for each stage from a high level conceptual abstract level and from there we can evaluate the actual machinery in terms of whether it behaves according to director expectations" [PS:9744]; carried by the `premise-check` skill.
 
-Limits. Content and doctrine sign-off stays his (`CLAUDE.md` §8). A delegated resolution never overrides a standing owner
-ruling, is cited as delegated, and he may reverse it (recorder's convention of 2026-11-12, PS:5386 to PS:5397, accepted by
-"I guess opus can do it" [OM-11:222]). He vets the final result: "I will likely be the one vetting everything you do for
-accuracy at final stage" [PS:9774].
+Limits. Content and doctrine sign-off stays his (`CLAUDE.md` §8), jurisdiction included. The grant's reach is OD-79 (a
+delegated resolution of 2026-11-25, PS:8504): it covers approving the coordinator's work and decisions of schema, method
+and ordering that satisfy methods he has ruled; it does not reach population-taxonomy structure or the statement that a
+group has a need, what the owner meant by his own words, a row the schema binds to an `Owner` ledger entry, or a task the
+convention opens only on his answer. A delegated resolution is cited as delegated, never overrides a standing owner ruling,
+and he may reverse it: that is the recorder's convention of 2026-11-12 (PS:5386 to PS:5397), which he has not disowned.
+His own words there were only "I guess opus can do it" [OM-11:222], in answer to how many decisions a model could resolve
+by his three criteria; he later ratified the criteria's order ("Yes: 1, then 2, then 3", PS:6199). He vets the final
+result: "I will likely be the one vetting everything you do for accuracy at final stage" [PS:9774].
 
 ### T3. Present, never prescribe: a thinking tool, radically transparent, claiming no authority
 - 2026-07-21: "it is never acclaiming authority as itself" [decisions/DR-2026-07-21-product-posture-thinking-tool-not-authority.md:52]; and "The machinery must adjudicate evidence in order to surface the best concepts/values/figures/dimensions" [same DR:43]
@@ -77,7 +85,7 @@ glossary **best practice**, **minimum**, **adjudicate**, **specification and det
 - 2026-11-06: "the most commonly seen value/etc is NOT evidence of best practice but most common practice." [OM-11:133]
 - 2026-11-14: "convergence is not evidence of best practice but most common practice" [OM-11:441]; "This means that my definition of best practice IS the same as ideal IS the same as most accommodating" [PS:6747]; "if the only values are from code then code determines the ideal/best" [OM-11:738]; the harm test: "does the research prove that the more accommodating value leads to worse results? if so, research wins. if no, code wins" [OM-11:799]; "remember that value direction of parameter matters." [OM-11:741]
 
-The thread he returned to most angrily (§3, P2). Carried by glossary **best practice**, **most common practice**,
+See §3, P2. Carried by glossary **best practice**, **most common practice**,
 **convergent**, **minimum**.
 
 ### T5. The tier grades a claim and never gates it; one marker per value
@@ -103,10 +111,10 @@ Carried by `CLAUDE.md` three things (1), §5(c).
 
 ### T7. Co-1's warrant is co-production; it is co-primary with T1 and credited as academia credits
 - 2026-07-20: "I don't trust most architects etc to understand the way an OT would or someone with lived experience" [decisions/DR-2026-07-20-weighted-strength-anchor-model.md:6]
-- 2026-08-31 (D-0178): "A Co-1 tier is unwarranted-pending unless co1_provenance NAMES the co-production." [CM:10889]
+- 2026-08-31 (D-0178, the register's wording, which he adopted; not his words): a Co-1 tier is unwarranted-pending unless `co1_provenance` names the co-production [CM:10888]
 - 2026-10-29: "Co-1 figures may set a value insofar as the source is academically sound. Otherwise, they set the direction, not the number." [PS:4622]
 - 2026-11-13: "Co-1 and T1 are same value" [PS:6177]
-- 2026-11-14 (OD-51): "yes, on retrieved proof of authorship" [workplan/2026-12-02-governance-audit/notes-C-evidence.md:57]
+- 2026-11-19 (OD-51, ratified default under his ratification of that date, PS:7968): Co-1 on retrieved proof of authorship [PS:7999]
 - 2026-12-14: "Co-researchers as per academia." [OM-12:1123]
 
 Carried by `CLAUDE.md` three things (3) and §6; glossary **Co-1**, **co-production**.
@@ -144,7 +152,7 @@ Carried by `governance/glossary.md` (whole) and `CLAUDE.md` §7 (item layer).
 
 ### T11. Every listed language, no English bias, everything translated; search by slug, mine everything; effort logged
 - 2026-04-09: "there should have been no language weighting for evidence" [audits/_archived/language-bias-audit-2026-04-09.md:5]
-- 2026-07-22: "it's okay if nothing surfaces so long as we know that we tried hard to find something to surface." [PR:1706]
+- 2026-07-21: "it's okay if nothing surfaces so long as we know that we tried hard to find something to surface." [workplan/coverage-completion-loop-methodology-2026-07-21.md:119; PR:1706]
 - 2026-10-09: "Slugs guide our searches, but they do not guide what we derive and mine from sources!" [OM-10:178]
 - 2026-10-29 (OR-17): "It is not acceptable for the model to generate its own phrases/names/aliases." [OM-10:1592]
 - 2026-11-06: "we are trying to avoid english BIAS" [PS:5206]; "you obviously can have English words for these rows." [PS:5204]
@@ -189,7 +197,7 @@ Carried by `CLAUDE.md` rule 9, §1 (suites), §7 (stop hook) and the OD-n line i
 ## 2. Rulings by question type
 
 Columns: the question a session is tempted to ask → the ruled answer → standing → what narrowed or superseded it → where
-it is already carried. Most likely questions first in each group.
+it is already carried.
 
 ### 2a. Purpose, simplicity, authority
 
@@ -197,14 +205,14 @@ it is already carried. Most likely questions first in each group.
 |---|---|---|---|---|
 | Should I ask the owner this? | No, if his record answers it: "all you have to do is look through my previous rulings" (2026-11-20, OM-11:1356); "Just log decisions for my future vetting." (2026-12-02, OM-12:14) | INSTRUCTION, repeated | Content and doctrine stay his | `CLAUDE.md` §8; this guide |
 | If I must ask, how? | "waiting on me decisions need to be prompts with full context" (2026-10-28, OM-10:1507); numbered continuously (2026-12-14, PS:9937) | INSTRUCTION | none | `CLAUDE.md` Goal (OD-n line) |
-| May Opus decide, approve, ratify? | "authority granted to opus to approve and ratify" (2026-11-25, PS:8482) | RULED | His vetting stays open (2026-12-02) | not in `CLAUDE.md` (§5c) |
+| May Opus decide, approve, ratify? | "authority granted to opus to approve and ratify" (2026-11-25, PS:8482), within OD-79's limits: not population-taxonomy structure or that a group has a need, not what he meant by his own words, not a row the schema binds to an `Owner` ledger entry (T2, Limits) | RULED; the limits a delegated resolution (OD-79, PS:8504) | His vetting stays open (2026-12-02) | not in `CLAUDE.md` (§5c) |
 | Should I add a check, table, verb or script? | T1; "build as little machinery as possible" (2026-11-25) | INSTRUCTION | none | `CLAUDE.md` §8 |
 | Must a PR's code shrink? | No: "we don't require a net negative" (2026-11-06, OM-11:17) | RULED | supersedes the 2026-10-12 net-negative rule | `CLAUDE.md` §8 |
 | May I add columns? | "you can add columns." (2026-11-06, OM-11:146) | RULED | none | `CLAUDE.md` §4 |
-| May I delete code or checks unasked? | Yes, with evidence ("the restraint was the pathology", 2026-08-19, reported) | RULED | reverses earlier owner-gating | `CLAUDE.md` §8 |
+| May I delete code or checks unasked? | Yes, with evidence, as `CLAUDE.md` §8 says; the owner basis is reported only (a commit message of 2026-08-19, T1), with his minimum-code statements (T1) in support | `CLAUDE.md` §8; owner basis reported | reverses earlier owner-gating | `CLAUDE.md` §8 |
 | Does the book recommend a design? | No: "our guidebook doesn't take positions." (2026-10-30, PS:4822); "does not claim with own authority" (2026-11-14) | RULED | overrides 2026-10-30 "tells you the correct way" | glossary **best practice** |
 | By what criteria does a delegate decide? | The three numbered criteria, in order (2026-11-12, -13) | ANSWERED | none | not in `CLAUDE.md` (§5c) |
-| Several governing files disagree; which rules? | "My rulings always override." (2026-12-04, PS:9483); "why would we want multiple authorities" (2026-11-26, PS:8659) | RULED | none | `CLAUDE.md` preamble, rule 0 |
+| Several governing files disagree; which rules? | His live word, by `CLAUDE.md` rule 0; "why would we want multiple authorities" (2026-11-26, PS:8659); "My rulings always override." (2026-12-04, PS:9483) answered one lessons-review question | RULED | none | `CLAUDE.md` preamble, rule 0 |
 | Licences for sources? | "We do not need licenses as this is a not-for-profit advocacy project." (2026-11-12, PS:5957) | ANSWERED | does not reach the book's output licence | none |
 | Must a session find problems? | "a successful Claude session is allowed to find no problems or issues." (2026-12-12) | INSTRUCTION | none | not in `CLAUDE.md` (§5c) |
 
@@ -216,17 +224,19 @@ it is already carried. Most likely questions first in each group.
 | What earns ●? | "Solid circles only for high tier evidence provided." (2026-12-14) | ANSWERED | narrows nothing; confirms §5 | tier-system §5 |
 | What is a grade? | "the grading is just the evidence tier for sources" (2026-12-14, PS:9808) | ANSWERED (OD-137) | none | tier-system §5 |
 | Grey, thin, unverified: drop them? | Keep, with ⚠ in place of the circle (2026-11-14, OM-11:756) | RULED | reverses "maybe shouldn't be included" the same hour | tier-system §5; glossary **thin** |
-| When is a value for an unnamed group thin? | Only if nothing recorded connects the group to the figure (2026-12-14, PS:9896, PS:9919); "Thin is typically a call to perform more targeted research to interrogate the connection" (PS:9910) | ANSWERED | narrows the 2026-11-14 working view | tier-system §5 |
+| When is a value for an unnamed group thin? | "if and only if there is no existing literature that can be found which connects the unnamed group to the figure" (2026-12-14, PS:9896). Nothing recorded in the repository is where it starts, and it calls for research, not a mark: "if there is nothing in repository recorded that establishes the connection, then that is a call for targeted research as well as for mining connections" (PS:9919); "Thin is typically a call to perform more targeted research to interrogate the connection" (PS:9910) | ANSWERED | narrows the 2026-11-14 working view. Reading "none can be found" as "none recorded" is the ledger's reading 2 of "(third)", unratified; the engine now marks a context link with no recorded connection ⚠ on that reading (carried out 2026-12-14) | tier-system §5 |
 | Who sets a source's tier? | "od70 yes": type and scope judged, tier computed (2026-11-17, PS:7741) | ANSWERED | supersedes DR-2026-08-19 §12.2 | glossary **tier** |
 | Does a study confirm a code value? | Upgrade where studies confirm it (2026-09-13, OM-09:1053) | RULED | absence at a tested value confirms (OR-22) | tier-system §5 |
 | Derived figure's marker? | weighted mean, "yeah round down" (2026-09-13) | RULED | how ⚠ enters it: not ruled | tier-system §5 |
 | Grey that repeats a code value? | "Yes, presume an echo" (2026-10-29, PS:4717) | RULED | none | glossary **regulatory stratum** |
 | Does convergence raise a marker? | No (T4) | RULED | none | glossary **convergent** |
 | Convergence tolerance? | "just ignore the 2% and convergence because it doesn't matter enough" (2026-11-14) | ANSWERED: not his to decide | 5% then 2% earlier the same day | glossary **convergent** |
-| Is a Co-1 tier warranted? | Only if the co-production is named on retrieved proof (D-0178; OD-51) | RULED | `published_corpus` is no warrant | glossary **Co-1** |
+| Is a Co-1 tier warranted? | Only if the co-production is named on retrieved proof (D-0178, register wording he adopted; OD-51) | RULED (OD-51 a ratified default, 2026-11-19) | `published_corpus` is no warrant | glossary **Co-1** |
 | How are co-researchers credited? | "Co-researchers as per academia." (2026-12-14) | ANSWERED (OD-146) | none | `CLAUDE.md` three things (3) |
 | May a Co-1 figure set the number? | If academically sound; else the direction (2026-10-29, PS:4622) | RULED | soundness test partly answered (OR-5b) | methodology-evidence-hierarchy-mapping.md |
 | DPO restating a norm? | "T2" (2026-12-07, PS:9513) | ANSWERED | none | glossary **T2** |
+| A T1 study and a T4 code state the same value: which marker? | Each value carries its own source's marker (OD-59, tier-system §5); which one when several sources state it is **OD-92**: referred back, then routed to a delegated adjudicator by "opus or fable to resolve the issues identified for me" (2026-12-14, PS:9801). The record leans to OD-92's option (a), the strongest marker among verified, non-grey stating sources: "Solid circles only for high tier evidence provided." and "tier 1 item convergence is more significant than tier 4 item convergence" (2026-11-14, PS:6648) | open, delegated; leaning (a) | until resolved the engine refuses a cell whose stating sources differ in marker and names OD-92 | tier-system §5 |
+| Two sources of the same rank diverge? | OR-6c: "Co-1 and T1 are same value"; at the same rank neither is stated over the other, and the divergence waits for an approach written by an Opus-class session (the same for two sources of one tier) (2026-10-29, PS:6177) | ANSWERED | none | none |
 | Keep full copies of sources? | Log URL and locator; private copies "My own computer if need be." (2026-12-14) | ANSWERED | narrows 2026-11-06 (fifth) | `CLAUDE.md` §5(c), in part (§5c) |
 | Refuse evidence lacking a classification? | No: "evidence shouldn't be getting refused because it doesn't have a classification yet" (2026-11-28, OM-11:1637) | RULED | none | glossary **evidence** |
 
@@ -237,8 +247,9 @@ it is already carried. Most likely questions first in each group.
 | Which value does a determination point at? | The most accommodating, in the parameter's direction (T4) | RULED | harm test (2026-11-14, OM-11:799) | glossary **best practice** |
 | Computed or chosen? | State and marker computed ("you have to compute it", 2026-09-09, PS:2690); context chosen: "a contextual adjudication" (2026-12-14) | RULED | 2026-12-14 narrows 2026-09-09 (OD-136, delegated) | `CLAUDE.md` §6 |
 | Does it read synthesis (conflicts, connections)? | "Determination/specification obviously works from syntheses as well given pipeline" (2026-12-14) | ANSWERED (OD-147) | none | `CLAUDE.md` SPINE |
-| Which figures does a page show? | "all values when synthesizing and making determinations, but on the render page itself, we just have the minimum, mode, median and maximum" (2026-11-14, OD-63, OM-11:834) | ANSWERED | "acceptable" retired | glossary **minimum** |
-| Opposed needs between groups? | "9 side by side as it's contextual/conditional" (2026-12-14, PS:9780) | ANSWERED | overtakes OD-36's ordering | none |
+| Which figures does a page show? | "all values when synthesizing and making determinations, but on the render page itself, we just have the minimum, mode, median and maximum" (2026-11-14, OD-63, OM-11:834); and "Do not compute until specification stage." (2026-12-04, PS:9483): the page shows what specification computed and computes no summary itself (reading 6 there, the recorder's) | ANSWERED | "acceptable" retired | glossary **minimum** |
+| What heads a determination whose figures are all conditioned? | OR-2: "Branches, and an empty headline when all are conditioned" (2026-10-29, PS:4616) | ANSWERED | none | none |
+| Opposed needs between groups? | "9 side by side as it's contextual/conditional" (2026-12-14, PS:9780); OD-36's harm ordering (injury, loss of independent use, pain, effort, discomfort), held as data with each class warranted by a held source, still stands (2026-11-12, PS:6049) | ANSWERED; OD-36 ANSWERED | no record makes answer 9 supersede OD-36; see §5b | none |
 | What is the key of a determination? | the canonical parameter (2026-08-26); "parameter-by-lens is fine by me" (2026-12-07, PS:9659) | RULED | "all three modes" renamed disability-lens | `CLAUDE.md` §6 |
 | Rows for a lens the parameter does not concern? | No: "Do not store table rows for parameters when there is a missing lens" (2026-10-29) | RULED | none | evidence-methodology §2.5 |
 | A clause names no group? | "3 all code values will have a lens even if it's not explicitly stated. use contextual judgment" (2026-11-14, PS:7404); every tier since 2026-12-14 ("1 Remove this tier limit.") | RULED | 2026-12-14 widens to all tiers | tier-system §5 |
@@ -257,10 +268,10 @@ it is already carried. Most likely questions first in each group.
 | Question | Ruled answer | Standing | Narrowed / superseded | Carried in |
 |---|---|---|---|---|
 | Which jurisdictions? | OD-04 "P1+P2+P3 as recorded" (2026-11-12, PS:5946), amended "UN is IN scope." (2026-12-02, PS:9451); derive from `lang_jur_map.scope_status` | RULED | 24/46 lists retired | jurisdiction-philosophy §1 |
-| Countries outside scope? | Admitted as declared, scoped-out (OD-46, ratified default, 2026-11-19, PS:7990); studies from them on their merits (OD-34, PS:5986) | RULED | none | none |
+| Countries outside scope? | Admitted as declared, scoped-out (OD-46, ratified default, 2026-11-19, PS:7990); studies from them on their merits (OD-34, PS:5986). Writing a code needs an owner ledger entry that names it (`db.py` `_owner_approval`, `add_jurisdiction`); OD-46 names none (§4, OD-143) | RULED | none | `CLAUDE.md` §8 (jurisdiction is his) |
 | Which languages? | every listed in-scope pair; "Ignore Arabic and Russian." for UN (2026-12-02) | RULED | OR-12a scope-outs | `lang_jur_map` |
 | Must a non-English figure wait for English? | It must be translated to be used, and holds no lesser standing (2026-11-20; 2026-12-14 and its clarification, T11) | RULED | the clarification supersedes the ledger's reading 2 | `CLAUDE.md` three things (2) |
-| Machine translation? | "for now we will bypass this and accept machine translation" (2026-12-14, PS:9773) | ANSWERED | review recorded, not required | `translations.reviewed_by_kind` |
+| Machine translation? | Accepted for now; what is bypassed is a person's review: "we will note in database column if human reviewed, but for now we will bypass this and accept machine translation" (2026-12-14, PS:9773). OD-30 stands: a reader is shown only a translation reviewed by an Opus-class instance other than its translator, beside the original (2026-11-12, PS:5712) | ANSWERED; OD-30 a delegated resolution | answer 2 waives a person's review only | `CLAUDE.md` three things (2); `translations.reviewed_by_kind` |
 | Mine only my slug? | No: "Slugs guide our searches, but they do not guide what we derive and mine from sources!" (2026-10-09) | RULED | OD-23 allows re-reading | glossary **slug** |
 | When is research done? | "4 stops finding anything new" (2026-12-14), across all listed languages and jurisdictions (clarification, T11) | ANSWERED | none | none |
 | Model-coined aliases? | Never vocabulary (OR-17); flagged search aids only (E4, ratified default) | RULED | none | glossary **alias** |
@@ -268,7 +279,7 @@ it is already carried. Most likely questions first in each group.
 | Missing base terms block research? | "There are no blockers." (2026-12-06, OM-12:654) | INSTRUCTION | none | none |
 | Unretrievable source: keep trying? | "if we can't access something from anywhere then we have to give up on it for now" (2026-09-25, PS:3980) | RULED | Wayback first (`CLAUDE.md` §7) | `CLAUDE.md` §7 |
 | A study's jurisdiction? | "10 yes to both. almost always the country is the jurisdiction" (2026-12-14, PS:9781) | ANSWERED | none | none |
-| Mine T4 to T6 backwards? | "OR-20: No" (2026-10-29) | RULED | none | none |
+| Mine T4 to T6 backwards? | OR-20: "No — We don't need to mine backwards for T4 to T6" (2026-10-29, PS:4719) | RULED | none | none |
 
 ### 2e. Database and render
 
@@ -278,9 +289,9 @@ it is already carried. Most likely questions first in each group.
 | A list or note in one cell? | No: "we do NOT want to have data joined in cells" (2026-11-06, PS:4963) | RULED | none | `CLAUDE.md` §4 |
 | Content with no column? | "just add a column if need be?" (2026-12-09) | ANSWERED | column design is the recorder's | glossary **provision** |
 | How many judgment rows per source? | Many: "one evidence source may provide many rows of judgment" (2026-08-27) | RULED | see §5b | `CLAUDE.md` §3 |
-| Link table or row per combination? | "link table unless that is more prone to errors" (2026-11-06, PS:4926) | RULED | supersedes "Never a population_* link table" (OD-39) | ledger |
-| Delete wrong rows? | No: "retire in place then" (2026-09-16) | RULED | supersedes 2026-09-13 "delete" | not in `CLAUDE.md` |
-| Hand-edit a cell? | Qualitative cells and failed writes, logged (OD-123, 2026-12-02, PS:9211); never a refusal | RULED | narrows 2026-09-20 "not hand edit" | glossary **fixed by hand** |
+| Link table or row per combination? | "link table unless that is more prone to errors" (2026-11-06, PS:4926) | RULED | supersedes the 2026-08-28 ACTION clause against a `population_*` link table (OD-39) | ledger |
+| Delete wrong rows? | No: "retire in place then" (2026-09-16) | RULED | supersedes the 2026-09-13 answer to delete | not in `CLAUDE.md` |
+| Hand-edit a cell? | Qualitative cells and failed writes, logged (OD-123, 2026-12-02, PS:9211); a refusal of content that breaks a rule is corrected at the call and never hand-written (OD-129, PS:9322, superseding OD-123's ACTION (3)) | RULED (OD-129: "follow adjudicator recommendation") | narrows the 2026-09-20 instruction to fix mechanisms rather than hand-edit (reported) | glossary **fixed by hand** |
 | Repair the canonical database? | Yes, logged, by migration (2026-12-07) | RULED | amends rule 3 | rule 3 (§5c) |
 | Committed or static pages? | No: "do not rely on artifacts for rendering the site" (PS:1658) | RULED | static build deleted 2026-10-14 | `CLAUDE.md` §3 render row |
 | What leads a page? | "Why aren't we showing the best practice re most accommodating as the headliner, etc?" (2026-12-02, OM-12:323) | INSTRUCTION | none | none |
@@ -293,14 +304,14 @@ it is already carried. Most likely questions first in each group.
 | Question | Ruled answer | Standing | Narrowed / superseded | Carried in |
 |---|---|---|---|---|
 | Does merging ratify? | "always assume I Ratify if I merge it unless I explicitly note otherwise" (2026-07-24, PS:585) | RULED | "machine bundled without my notice" is no ruling (2026-08-24) | ledger RULE 2026-07-24 |
-| Is his note a ruling? | "just a thought document." (2026-08-27) | ANSWERED | none | none |
-| One PR or many? | "no, just do a big pull request so i don't have to waste time" (2026-11-20) | INSTRUCTION | rule 10 split stands | rule 10 |
+| Is his architecture note of 2026-08-27 a ruling? | No: "just a thought document." (PS:1848); its item #1 binds because he said to adopt it | ANSWERED, for that note | none | none |
+| One PR or many? | Separate tooling from research (`CLAUDE.md` rule 10). His "no, just do a big pull request so i don't have to waste time" (2026-11-20, PS:8230) was for that one remediation pull request; the ledger reads it as superseding rule 10 for that PR only `[reading, unratified]` | INSTRUCTION, for one PR | none general | rule 10 |
 | Plan first or start? | "we need to start working sooner rather than later" (2026-11-28) | INSTRUCTION | none | none |
 | Leave fixes hanging? | "we do not want to leave hanging unfixed work" (2026-11-15) | INSTRUCTION | "deferred is okay so long as it runs eventually" (2026-09-18) | none |
 | Report format? | "Tell me what you accomplished this session by stage, table and row." (2026-09-28) | INSTRUCTION | none | none |
 | Name models by version? | "if it's specifying model number then strip that going forward" (2026-07-25, PS:609) | RULED | none | decision-protocol |
 | Change logs in `CLAUDE.md`? | "ensure we strip out all extraneous stuff like change logs and version discussion etc." (2026-11-26) | RULED | none | `CLAUDE.md` header |
-| Personal data to an API? | omit it; where required, stop and ask (2026-09-25, reported) | reported ruling | none | not in `CLAUDE.md` (§5c) |
+| Personal data to an API? | omit it; where required, stop and ask (2026-09-25, reported) | reported only; does not settle alone | none | not in `CLAUDE.md` (§5c) |
 
 ---
 
@@ -335,23 +346,23 @@ is listed open (§5a).
 
 | OD | What settles it | What a session does |
 |---|---|---|
-| **143** 17 countries outside the jurisdiction list | OD-46 "admit as declared, scoped-out codes" (ratified default, 2026-11-19, PS:7990); OD-04 scope; OD-34 lets a study from them carry its country; OD-142's "Yes, take the 17 orphan codes to Opus" [OM-12:1120]; "base jurisdictions needs to have actual country name" (2026-12-02) | Admit as scoped-out under an approving entry naming them; Opus adjudicates the name form under OD-142 (CSA/ISO priority for names, 2026-11-18, `[reading, unratified]` for jurisdictions). Not a question for him. |
-| **144** no recorded direction of benefit | ● only "for high tier evidence provided" (2026-12-14); "remember that value direction of parameter matters." (2026-11-14); a contested direction is recorded "Yes, when it first arises" (OR-21, PS:4721) | No ● without a provided figure. Recording the direction is owed judgment work, filed as a gap. What the page shows meanwhile: **OPEN**, the second half of OD-144. |
+| **143** the countries named in the language map but absent from the jurisdiction list (derive: `select distinct jurisdiction from lang_jur_map where jurisdiction not in (select jurisdiction_code from base_jurisdictions)`) | Admission is ruled: OD-46, admit as declared, scoped-out codes (ratified default, 2026-11-19, PS:7990); OD-04 keeps them out of research scope; OD-34 lets a study from them carry its country. The route of the review: "Yes, take the 17 orphan codes to Opus" (2026-12-14, OM-12:1120). Names: "base jurisdictions needs to have actual country name" (2026-12-02) | Opus reviews the list and the name forms. The write itself is not delegable: `db.py` `_owner_approval` refuses a delegated resolution and `add_jurisdiction` requires an owner ledger entry naming each code; OD-46 names none; `CLAUDE.md` §8 keeps jurisdiction his; OD-79 puts a row bound to an `Owner` entry outside the grant. **OPEN, one step:** an owner entry naming the codes (§5a). |
+| **144** no recorded direction of benefit | ● only "for high tier evidence provided" (2026-12-14); "remember that value direction of parameter matters." (2026-11-14); a contested direction is recorded "Yes, when it first arises" (OR-21, PS:4721). What the page shows: OR-2's "an empty headline when all are conditioned" (PS:4616); a card with no value "shouldn't be showing on the page" (2026-10-30, PS:4845); the page shows the spread, minimum, mode, median and maximum (OD-63); "Do not compute until specification stage." (2026-12-04) | The most accommodating value cannot be picked without a direction, so the headline is empty and carries no ●, while the graded figures stay in the comparison view; recording the direction is owed judgment work, filed as a gap. This applies the record by analogy (OR-2 concerns conditioned figures) `[reading, unratified]`; logged for his vetting on the first rendered page. |
 | **145** foreign figure decides before English; unreviewed MT | Settled by the clarification: "Yes, everything needs to be translated in order to be usable." with "English is not to be prioritized" (2026-12-14); answer 2 accepts machine translation | Translate first, then judge; a non-English source substantiates on equal footing. OD-30 stands: a reader is shown only a translation reviewed by an Opus-class instance other than its translator, beside the original, with who translated and who reviewed (`CLAUDE.md` three things (2)); answer 2 waives a person's review only. The ledger's reading 2 and OD-145 as drafted are superseded (rule 0). |
 | **146** co-researchers; REF-01084 at ● | "Co-researchers as per academia." (2026-12-14); D-0178; OD-51 | Credit as academia credits. REF-01084 is an application for a delegated adjudicator: is co-production named on retrieved proof (else Co-1 is unwarranted-pending); is it a norm restatement (T2, 2026-12-07); which column makes it grey (glossary §7 item 15). |
 | **147** determination reads conflicts and connections | "Determination/specification obviously works from syntheses as well given pipeline" (2026-12-14) | Yes, as far as his words go: it works from syntheses. The marker stays by tier (OD-137 "the grading is just the evidence tier for sources"; OD-136(2); `governance/tier-system.md` §5) and convergence shows most common practice (2026-11-14). Any change to the engine is a tooling-only PR (rule 10). |
-| **148** two papers by one team: one basis? | Convergence grades nothing (2026-11-14); "Yes, presume an echo" (grey on code) | No marker or state turns on it, so it is not put to him; record both papers and their shared authorship; glossary **independent** stays open as a word `[reading, unratified]`. |
-| **149** reviewer separate from translator | A person's review is bypassed "for now" (answer 2); OD-30 (review by an Opus-class instance other than the translator, recorded in the reviewer columns) stands; by the coordinator's relay of the owner, a translator never reviews their own work (relayed, not his quoted words); OD-32 and "a fresh Opus" by analogy | Record the reviewer's kind; a review, when recorded, is by another instance. Not blocking. |
+| **148** two papers by one team: one basis? | Agreement and rank do decide what is stated: OR-6c (same rank: neither stated over the other, PS:6177); "tier 1 item convergence is more significant than tier 4 item convergence" (2026-11-14, PS:6648). For grey that repeats a code: "Yes, presume an echo" (OR-19, PS:4717) | Record both papers and their shared authorship. Whether they count as one basis is decided per case by a delegated adjudicator with the reason recorded, leaning by analogy to OR-19 that a dependent repetition is one basis `[reading, unratified]`; the word **independent** stays open in the glossary. |
+| **149** reviewer separate from translator | A person's review is bypassed "for now" (answer 2); OD-30 (review by an Opus-class instance other than the translator, recorded in the reviewer columns) stands; OD-32 and "a fresh Opus" by analogy. No owner words on self-review exist; an earlier relay that a translator never reviews their own work came from a session summary, not from him | OD-30 answers it: a separate Opus-class instance, recorded in the reviewer columns, before a reader sees it. A translation reviewed only by its own translator is not shown. |
 | **150** refuse a T1 search until Co-1/T2/Co-2 searches exist | Research contract R1 orders Co-1 first; "There are no blockers." (2026-12-06); `CLAUDE.md` §8 burden on any new refusal | Keep R1 as order; build no refusal gate. Not a question for him. |
 | **151** when research on a topic is done | "4 stops finding anything new" with the clarification: exhausted "in all languages/jurisdictions" (2026-12-14) | Done when searches across every listed in-scope pair stop finding anything new; until then an absence is a call for more research. Saturation is judged and recorded per search log; a computed rule is a mechanism choice, delegable. |
-| **152** empty searches on the page | Research half settled: empties are logged findings (2026-07-22). Render half: "CURATE" (2026-12-02) against "compile all evidence in tables for comparison" (2026-11-06, OM-11:135) | Record every empty search. Page display: **OPEN**, the display half of OD-152. |
+| **152** empty searches on the page | Research half: empties are logged findings (2026-07-21). Display half: "i want to be as radically transparent for my audience as possible while simply PRESENTING information without claiming correctness myself" (2026-10-30, OM-10:1678); "we have to CURATE what we show" (2026-12-02, PS:9477); "accordions/popups/outlines/colour coding" (2026-12-02, PS:9479); searches are run by slug: "Slugs guide our searches" (2026-10-09) | Record every empty search. On the page they are disclosed on demand (an accordion), not on the first screen, which is the 2026-12-04 curation reading 2 ("everything else is disclosed on demand", the recorder's); listing by parameter or by topic is a render-method choice within the grant (OD-79). Applied `[reading, unratified]`; logged for his vetting on the first rendered page. |
 | **153** single code value as only source | Shown, weaker grade (2026-07-21; 2026-12-14 answer 5); marker per tier-system §5 | Show at ◐ or ○ by its tier; never hidden until two agree. `provisional` or `stated`: still open as **OD-96**. |
 | **154** spread of code values | OD-63 (all values to synthesis; page shows minimum, mode, median, maximum, colour-coded); "No, the spread is printed in the note" (PS:4661) | The normal set, not dissent; investigate causes of a spread before calling it divergence. |
-| **155** scoped-out pair's reason; P1/P2/P3 order | The clarification (2026-12-14): an unsearched pair is never "no literature"; OD-138 (delegated) records scope by `scope_status` or a deferral with its reason; "explicitly record all issues" (2026-11-06); order: "have opus decide whatever is best to do then follow that" (2026-11-20) | Record the reason; a scoped-out pair is not counted as searched. Order next work by delegated judgment. Not a question for him. |
+| **155** scoped-out pair's reason; P1/P2/P3 order | The clarification (2026-12-14): an unsearched pair is never "no literature"; OD-138 (delegated) records scope by `scope_status` or a deferral with its reason; "explicitly record all issues" (2026-11-06). Order: answer 1, "we have a set of jurisdictions/languages to prioritize" (2026-12-14, PS:9772); OD-138 (2), the set is the in-scope rows of `lang_jur_map` and no column holds an order; OD-34, studies on their merits, the 2026-09-28 bucket order covering codes and standards | Record the reason; a scoped-out pair is not counted as searched. The in-scope set is the priority; any finer order within it is an ordering decision within the grant (OD-79), recorded with its reason. Not a question for him. |
 | **156** withdrawn or folded source | "retire in place then" (2026-09-16); "We are interested in what are best practices NOW" (2026-10-30, PS:4826) | Retire the source; its claims leave the live set and the determination is recomputed `[reading, unratified]`. No "stale" state is built. |
-| **92** several stating sources, different markers | "od59 yes"; "the grading is just the evidence tier for sources" and "Solid circles only for high tier evidence provided." (2026-12-14); "tier 1 item convergence is more significant than tier 4 item convergence" (2026-11-14) | His 2026-12-14 reply covers it: a delegated adjudicator resolves it from these words, which lean to option (a), the strongest verified non-grey marker; logged for vetting. |
+| **92** several stating sources, different markers | "od59 yes"; "the grading is just the evidence tier for sources" and "Solid circles only for high tier evidence provided." (2026-12-14); "tier 1 item convergence is more significant than tier 4 item convergence" (2026-11-14) | Open and delegated: its ledger status reads referred back, and his 2026-12-14 words route open issues to a delegated adjudicator (PS:9801). The words lean to option (a), the strongest verified non-grey marker; logged for vetting. Until resolved the engine refuses the cell and names OD-92. |
 | **99** retrieved but identity unconfirmed | "must be verified" (2026-10-21, PS:4474); "Academic rigour." (2026-12-14) | Delegated; leans ⚠ (option a). Its Q2 is mechanism (rule 8). |
-| **100** unretrievable, no route | OR-23's "only" (PS:4725); tier-system §5 "without one it anchors nothing" (merged, hence ratified under 2026-07-24); "keeping them" concerned showing | Delegated; leans (a): shown with ⚠, does not govern. |
+| **100** unretrievable, no route | OR-23's "only" (PS:4725); tier-system §5, that without such a route an unretrievable source anchors nothing (merged text, hence ratified under 2026-07-24; not his words); "keeping them" concerned showing | Delegated; leans (a): shown with ⚠, does not govern. |
 
 ---
 
@@ -359,45 +370,47 @@ is listed open (§5a).
 
 ### 5a. Open for the owner
 
-- **OD-144, second half.** Where strong evidence is held but no direction of benefit is recorded, what does the page show
-  until a session records the direction: nothing at the headline (a gap), or the graded figures side by side? Consequence:
-  the first leaves a page empty for a judgment backlog; the second shows figures with no headliner. Meanwhile: no ●, the
-  graded figures stay in the comparison table, and the direction is filed as owed judgment work.
-- **OD-152, display half.** Do empty searches show on the rendered page (for example in an accordion), and does a page list
-  searches for its parameter only or for its topic? Consequence: transparency against clutter. Best put with the first
-  rendered page, which he vets.
-- **Carried open, already numbered:** OD-96 and OD-97 (`provisional` for code-only and grey-only cells; glossary §7 items
-  47, 48); OD-94; glossary §7 item 29 (umbrella identities); item 22 (a category groups parameters, items or both: the
-  2026-12-07 example puts items under categories, the 2026-11-17 ruling puts parameters there). Whether the book's output
-  licence (reported A11) stands has no owner words; ask only when a session needs it.
+- **OD-143, the write only.** Admission as scoped-out is ruled (OD-46), but the writer admits a code only on an owner
+  ledger entry that names it, and no owner entry names these codes. What he would give: an entry naming each code
+  (derive the list with the query in §4) and approving it as declared, scoped-out, with the name forms Opus proposes.
+  Consequence: until then no study from those countries can carry its country in `base_jurisdictions`.
+- **OD-144's second half and OD-152's display half** are applied from the record in §4 and logged for his vetting on the
+  first rendered page; they are not put to him as questions.
+- **Carried open, already numbered:** OD-92 (delegated; leaning (a), §2b); OD-96 and OD-97 (`provisional` for code-only
+  and grey-only cells; glossary §7 items 47, 48); OD-94; glossary §7 item 29 (umbrella identities); item 22 (a category
+  groups parameters, items or both: the 2026-12-07 example puts items under categories, the 2026-11-17 ruling puts
+  parameters there). Whether the book's output licence (reported A11) stands has no owner words; ask only when a session
+  needs it.
 
 ### 5b. Tensions between live owner statements
 
 The owner resolved two on 2026-12-14 (translation before judgment; "only where there is literature"); see T11 and §4.
+Not a tension: evidence to judgment is one to many. "each row of evidence provides one row for judgment" (2026-08-27,
+PS:1538) is superseded by his ruling of the same day, "one evidence source may provide many rows of judgment (eg a code
+document like Canada's NBC 3.8)" (PS:1845), and the ledger says the superseded wording is not to be cited against it.
 Two remain.
 
-1. **Evidence to judgment: one row or many.** "each row of evidence provides one row for judgment" [PS:1538] and "one
-   evidence source may provide many rows of judgment (eg a code document like Canada's NBC 3.8)" [PS:1845], both
-   2026-08-27. Working reading: one to many, because the ledger itself records the second as superseding the first, and he
-   later said "multiple rows for a single source is acceptable as that way we can handle different claims properly"
-   (~2026-09-13, OM-09:1196).
-2. **Where a code value's lens is set.** "that should be done in evidence stage" [PS:7446] and "at the moment of recording
+1. **Where a code value's lens is set.** "that should be done in evidence stage" [PS:7446] and "at the moment of recording
    the row is when you will have best idea of context" [PS:7467], then "yes lens in judgment" [PS:7527], all 2026-11-14.
    Working reading: judgment, written in the recording call, because the last answered a question put to clarify the
    first.
+2. **Opposed needs: side by side, or the harm ordering's default.** "9 side by side as it's contextual/conditional"
+   (2026-12-14, PS:9780) and OD-36 (2026-11-12, PS:6049), under which the engine defaults to the less harmful option for
+   the group the ordering protects and flags the supplementary provision for the other. No record says the later
+   supersedes the earlier. Working reading `[reading, unratified]`: both stand; the opposed figures are shown side by
+   side, each with its harm class from the ordering, and the ordering is kept as data.
 
 ### 5c. Where this guide differs from current prose (not edited from here)
 
-| Where | Current prose | The owner's words |
+| Where | Current prose (the document's words, in italics; not his) | The owner's words |
 |---|---|---|
-| `CLAUDE.md` rule 3 AMENDED; glossary **fixed by hand** | the repair route is "the recorder's reading, unratified" | "and then migration for the repairs" (2026-12-07, OM-12:1048): the migration route is his; the scratch copy and the log file remain readings |
-| `CLAUDE.md` §5(c) | a large file is logged, not committed | adds: private copies kept, "My own computer if need be." (2026-12-14) |
-| `CLAUDE.md` §6 | "never population umbrellas" | "3 to umbrella and to specific, yes" (2026-11-21, PS:8291); "umbrellas are bad when they erase differences" (2026-07-23, PS:570) |
-| `CLAUDE.md` §7 stop hook | "An agent cannot apply it" | "Yes, run this as a normal thing to do when applicable." (2026-12-04): his approval exists; the block is the harness's |
-| `CLAUDE.md` (absent) | — | the grant to Opus (2026-11-25); the three delegation criteria (2026-11-12, -13); "allowed to find no problems" (2026-12-12); personal data to APIs (2026-09-25, reported) |
-| glossary **crossing** | the code-value lens "should be done in evidence stage" governs | "yes lens in judgment" (PS:7527; ACTION PS:7532) |
-| ledger "Owner answers 2026-12-14" answer 1, reading 1 (PS:9784) | research "only where literature on it exists there" | "If research has been exhausted in all languages/jurisdictions and literature is not surfaced, then this applies. Otherwise it is a call to perform more research" (2026-12-14); the ledger line now carries an AMENDED mark |
-| `prose-style-checker` skill | "Ideal → Best Practice → Acceptable → Minimum" | "acceptable isn't relevant as that's a value judgment" (2026-11-14); "od60 prose register needs to be rewritten according to doctrine mission etc it is stale" (2026-11-14) |
-| `multilingual-research` skill description | "19 languages AND 46 jurisdictions" | OD-04 as amended 2026-12-02; scope from `lang_jur_map` |
-| `governance/research-contract.yaml` R1 | "Tier 2" on the retired ladder | `governance/tier-system.md` (T2 is synthesis) |
-| `references/citation-tagging-protocol.md:108`, `references/phase-b-handoff.md:259`, `governance/conceptual-model.md:200` | "Owner directive: citation data stored in `.md` is to be recorded in a table." | "I didn't rule the morning one -- that was machine bundled without my notice." (2026-08-24, CM:8231) |
+| `CLAUDE.md` rule 3 AMENDED; glossary **fixed by hand** | the repair route is *the recorder's reading, unratified* | "and then migration for the repairs" (2026-12-07, OM-12:1048): the migration route is his; the scratch copy and the log file remain readings |
+| `CLAUDE.md` §5(c) | *a large file is logged, not committed* | adds: private copies kept, "My own computer if need be." (2026-12-14) |
+| `CLAUDE.md` §6 | *never population umbrellas* | "3 to umbrella and to specific, yes" (2026-11-21, PS:8291); "umbrellas are bad when they erase differences" (2026-07-23, PS:570) |
+| `CLAUDE.md` §7 stop hook | *An agent cannot apply it* | "Yes, run this as a normal thing to do when applicable." (2026-12-04): his approval exists; the block is the harness's |
+| `CLAUDE.md` (absent) | — | the grant to Opus (2026-11-25) and its limits (OD-79); the three delegation criteria (2026-11-12, -13); "allowed to find no problems" (2026-12-12); personal data to APIs (2026-09-25, reported) |
+| glossary **crossing** | *the code-value lens is assigned in the evidence stage* (glossary reading of his PS:7440 words) | "yes lens in judgment" (PS:7527; ACTION PS:7532) |
+| ledger "Owner answers 2026-12-14 (fourth)", OD-144 status and reading 5; `scratchpad/123452ba-c155-51b1-a02e-50b204295f90/premise-check-2026-12-14.md` Status | *OD-144's second half and OD-152's display half stay open and wait on the owner* | his "covered by previous rulings and context" (2026-12-14); §4 applies OR-2, the 2026-10-30 empty-card ruling, OD-63 and the 2026-12-04 curation to both, for his vetting |
+| `prose-style-checker` skill | *Ideal → Best Practice → Acceptable → Minimum* | "acceptable isn't relevant as that's a value judgment" (2026-11-14); "od60 prose register needs to be rewritten according to doctrine mission etc it is stale" (2026-11-14) |
+| `multilingual-research` skill description | *19 languages AND 46 jurisdictions* | OD-04 as amended 2026-12-02; scope from `lang_jur_map` |
+| `references/citation-tagging-protocol.md:108`, `references/phase-b-handoff.md:259`, `governance/conceptual-model.md:200` | *Owner directive: citation data stored in `.md` is to be recorded in a table.* | "I didn't rule the morning one -- that was machine bundled without my notice." (2026-08-24, CM:8231) |

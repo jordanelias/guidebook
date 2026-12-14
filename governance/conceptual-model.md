@@ -2,7 +2,7 @@
 **Phase:** A3 (Conceptual model)
 **Sessions:** 7 (infrastructure pour + S1–S6 + S7 sign-off)
 **Status:** SIGNED OFF 2026-04-26 · **Amended 2026-07-21** — entity codes renamed `E-##` → `ENT-##` to remove a namespace collision with `items.item_code` (per `decisions/DR-2026-07-21-entity-code-namespace-rename.md`; no entity semantics changed).
-**Item layer removed (noted 2026-11-26):** the Item entity (ENT-08) and every relationship keyed on it in §2 and §2.1 were removed with the item layer (owner ruling 2026-09-01; `scripts/migrations/107_drop_item_layer_cluster.sql`); determinations are keyed on a parameter and at least one lens column (CLAUDE.md §6). Item codes (`[A-Z]-NN`, such as `E-08`) are prior-version content: never file a finding into one. §2.1's evidence-flow paragraph, which `governance/pipeline-contract.yaml` cites as the specification stage's anchor, is not affected.
+**Item layer removed (noted 2026-11-26):** the Item entity (ENT-08) and every relationship keyed on it in §2 and §2.1 were removed with the item layer (owner ruling 2026-09-01; `scripts/migrations/107_drop_item_layer_cluster.sql`); determinations are keyed on a parameter and at least one lens column (CLAUDE.md §6). Item codes (`[A-Z]-NN`, such as `E-08`) are prior-version content: never file a finding into one. §2.1's evidence-flow paragraph, which `governance/pipeline-contract.yaml` cited as the specification stage's anchor until 2026-12-14, is not affected. The Population entity and its relations are replaced by the three disability-lens columns (`CLAUDE.md` §6); §1.3's "axes" are attributes.
 **Resolves:** T-06 (design-stage cross-cutting), T-07 (entity list incomplete), N-03 (cross-cutting axes)
 **Co-production:** governance document + 6 schemas + 6 converters + 1 validator + CI integration (per CO-0008)
 
@@ -10,9 +10,11 @@
 
 ## 1. Entity Inventory
 
-> **Namespace note.** The `ENT-01`…`ENT-20` codes below name **entity types** in the data model. This is a *distinct namespace* from `items.item_code` (the letter-category codes `A-01`…`K-05` that name individual design parameters — e.g. `E-08` = "Corridor Clear Width"). The two must never be conflated: `ENT-08` is the **Item entity type**; `E-08` is the **corridor parameter**. These entity codes were renamed from `E-##` to `ENT-##` on 2026-07-21 precisely to end that collision (`decisions/DR-2026-07-21-entity-code-namespace-rename.md`).
+> **Namespace note.** The `ENT-01`…`ENT-20` codes below name **entity types** in the data model. This is a *distinct namespace* from `items.item_code` (the letter-category codes `A-01`…`K-05` that name individual design parameters — e.g. `E-08` = "Corridor Clear Width"). The two must never be conflated: `ENT-08` is the **Item entity type**; `E-08` was a prior-version corridor item (`CLAUDE.md` §7). These entity codes were renamed from `E-##` to `ENT-##` on 2026-07-21 precisely to end that collision (`decisions/DR-2026-07-21-entity-code-namespace-rename.md`).
 
 ### 1.1 Entities with existing data stores
+
+Counts in this document are as of 2026-04-26; derive live counts from the database.
 
 | # | Entity | Schema | Converter | Records | Status |
 |---|---|---|---|---|---|
@@ -197,4 +199,4 @@ The data layer pattern is proven: schema → converter → validator → CI. All
 **Next phase:** A4 (Voice). Prose-only phase — no schema co-production. Key task: retire "shall be" convention in Part 4 text per advocacy identity rule (project-standards 2026-04-26).
 DATE: 2026-04-26
 
-> **Pointer corrected 2026-08-23.** `references/global-reference-registry.md` and its `.json` twin were deleted. Citation records now live in `evidence_sources`; identifiers live in `source_locators`, joined on `ref_id`. Owner directive: citation data stored in `.md` is to be recorded in a table.
+> **Pointer corrected 2026-08-23.** `references/global-reference-registry.md` and its `.json` twin were deleted. Citation records now live in `evidence_sources`; identifiers live in `source_locators`, joined on `ref_id`.
