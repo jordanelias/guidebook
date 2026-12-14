@@ -354,7 +354,7 @@ The DOI-connector half of this skill (CrossRef backward, Semantic Scholar forwar
 
 This does **not** mean citation-mining can't produce non-English discoveries — §2's non-DOI sub-protocol (fetch the actual document, read its own citations) is fully language-agnostic and works fine, demonstrated repeatedly 2026-07-20. But it means:
 - Don't expect the automated connector path to do non-English discovery for you.
-- For genuinely new non-English coverage (not just mining what's already in the DB), `multilingual-research`'s native-language search protocol — Keyword Compendium, direct Co-1/Tier-2/Co-2 publication-page retrieval in-language — is the primary tool, not this one.
+- For genuinely new non-English coverage (not just mining what's already in the DB), `multilingual-research`'s native-language search — the forms `term_aliases` holds for the language, direct Co-1/Tier-2/Co-2 publication-page retrieval in-language — is the primary tool, not this one.
 - Run citation-miner on non-English sources *after* multilingual-research (or another skill) has surfaced them, using the §2 non-DOI fetch-and-read path.
 
 ## 7. Integration with Research Skills

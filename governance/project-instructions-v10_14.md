@@ -62,7 +62,7 @@ Skill assignments are governed by `references/skill-registry.md`. Skills that PI
 - `adversarial-research` — per standing rule #7 for any gap closure involving research
 - `progressive-measurement` — per standing rule #8 for any BPC item asserting a numerical specification value
 - `reasoning-doc-citations` — per standing rule #10 sub-rules 2/3 for jurisdiction-comparison cells, qualitative claims, and definitional claims in BPC reasoning documents
-- `multilingual-research` — per standing rule #9 for cross-jurisdictional synthesis work
+- `multilingual-research` — per standing rule #9, the research-stage search across the owed language and jurisdiction pairs (it writes no synthesis)
 - `citation-miner` — per BPC rewrite workplan Phase B.11
 
 **Skill placeholders** (named here but no skill file yet, per architecture v2.3 `<skill_registry_pattern>`):
@@ -139,7 +139,7 @@ Project-specific rules. Preference-level rules (tone, logging, output format, et
    8. Trade-offs
    9. Cross-population conflict flag → queue for arbitration BPC
 
-   Multilingual coverage required: 19 languages × 46 jurisdictions per `multilingual-research_SKILL.md`. AR/HI/ID/SW/BN flagged `[UNVERIFIED-TERMS]` until keyword compendiums validated per workplan Phase A.11.
+   Multilingual coverage required: the language and jurisdiction pairs the scope owes (`v_research_scope`), searched as `multilingual-research_SKILL.md` says; a search term is a form `term_aliases` holds, and a form no source attests is a search aid, never vocabulary.
 
    Validator: `scripts/validate_reasoning.py` (level 2).
 
