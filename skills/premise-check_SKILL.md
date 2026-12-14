@@ -28,6 +28,15 @@ calls for, the returns between stages in every direction, and the list of what m
 scale of the whole pipeline. It ends with the behaviours each stage must show, which become the links the run tests.
 The agent writes its design to `workplan/`; a design is a plan, and nothing is built from it until the owner says so.
 
+**The standing design.** The design layer was run on 2026-12-14:
+`workplan/2026-12-14-all-direction-pipeline-design.md`. Its "Premises" section (the pipeline premise and one card per
+stage: purpose, what it receives and hands on, what it must never do, what it must conserve, the extremes, its normal
+returns, testable behaviours) is O for PIPELINE and STAGE runs, and its "Premise-check questions" section is the
+starting list of links. A run reuses it rather than predicting afresh, and says so. It is an agent's reading of the
+owner's words, unratified: where a card and the owner's words differ, the owner's words win, and the difference is a
+finding about the card. Run the design layer again when an owner statement changes the pipeline's or a stage's
+premise, and file the new design beside the old one.
+
 It differs from its neighbours. `run_checks.py` tests the contract's criteria as written, and `/adversarial` attacks
 the fidelity of work just done. This skill asks whether the criteria and the machinery answer the owner's premise at
 all: a criterion can pass and still test the wrong thing.
@@ -93,7 +102,7 @@ The verdict is always C against O.
 |---|---|
 | **0 Frame** | Write the premise verbatim with its source (ledger heading or `file:line`), the scope, and the head of the mechanism (the stage id, or the verb or engine function the PR names). Read names only, not N or code. |
 | **1 Decompose** | Split each premise into numbered links: nouns become rows, columns and states; verbs become acts (a writer verb, a computation, a render); quantifiers and prepositions become scope (every source, each parameter, at least one disability-lens). Five to ten links is normal; never merge links. At PIPELINE scope, one link per boundary plus each verb of the goal sentence. Mark dependencies provisionally. |
-| **2 Predict (O)** | Before opening N or code, fill the expectation table below. A blind predictor agent is the default at every scope (brief below). |
+| **2 Predict (O)** | Before opening N or code, fill the expectation table below. At PIPELINE and STAGE scope, take it from the standing design's premise cards and add only what the cards leave out. At PR scope, a blind predictor agent is the default (brief below). |
 | **2b Account (N)** | Gather the project's account. Where N and the owner's words disagree, the owner's words win; record the disagreement. |
 | **3 Locate** | Name the owner of each link by file and symbol (never by line number alone), or write NO OWNER. Read the call site, not the declaration: the verb's dispatch and the function it runs, the place that refuses. A view is an owner too (rule 4). A check that tests a link does not own it. |
 | **4 Run** | Build the smallest world and run it with the controls below. |
