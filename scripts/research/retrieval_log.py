@@ -603,7 +603,7 @@ _TAG = re.compile(r"<[^>]{0,200}>")
 #
 # That is the 2026-08-19 fabrication passing the check built to stop it (CLAUDE.md
 # §5(c)), for every source in Japanese, Chinese, Korean, Arabic, Hindi or Bengali --
-# six of the nineteen languages skills/multilingual-research_SKILL.md obliges. The
+# six of the languages lang_jur_map holds for skills/multilingual-research_SKILL.md. The
 # check did not merely weaken outside Latin script; it examined nothing and said PASS,
 # which is §5(a) in the one place the project cannot afford it.
 # ---------------------------------------------------------------------------
@@ -817,7 +817,7 @@ def decode_artefact(raw, declared=None):
     safe. THE LATIN-1 CASE IS THE DANGEROUS ONE: it yields a plausible, pronounceable body
     that would match a quote typed with the same mangling, so a wrong reading could verify.
     And these are exactly the encodings of the languages skills/multilingual-research_SKILL.md
-    obliges: Shift_JIS/EUC-JP, GB18030/Big5, EUC-KR, Windows-1256, ISO-8859-x.
+    searches in: Shift_JIS/EUC-JP, GB18030/Big5, EUC-KR, Windows-1256, ISO-8859-x.
 
     THE ORDER IS CHOSEN TO AVOID A SECOND TRAP, not merely to try things. A server that
     MIS-declares its charset is common, and honouring a wrong declaration over bytes that

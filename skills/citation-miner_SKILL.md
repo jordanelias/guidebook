@@ -52,7 +52,7 @@ Before any mining pass, probe connector availability:
 
 ### INLINE mode (called from research skills)
 
-When multilingual-research, functional-deficit-researcher, or economics-researcher
+When multilingual-research or economics-researcher
 confirms a Tier 1–3 source:
 
 1. Calling skill passes: `(slug, local_ref_id, doi)`
@@ -136,7 +136,7 @@ confirms a Tier 1–3 source:
    A pass logged for another slug does not discharge it either: `v_deferred_acts` lists a mining deferral for as long as
    its own row holds the `deferred_reason`, and that pass's reply names the deferral that still stands.
    For what each flag does, run `python3 scripts/db.py log-mining --help` — **derive it
-   there, never from this file.** (`gap-driven-mining_SKILL.md` records what copying
+   there, never from this file.** (The deleted gap-driven-mining skill showed what copying
    costs: it instructed sessions to run a subcommand that never existed.)
 
    > **`--ref` TAKES THE GLOBAL `REF-NNNNN`, NOT THE PER-SLUG LABEL. CORRECTED
@@ -354,7 +354,7 @@ The DOI-connector half of this skill (CrossRef backward, Semantic Scholar forwar
 
 This does **not** mean citation-mining can't produce non-English discoveries — §2's non-DOI sub-protocol (fetch the actual document, read its own citations) is fully language-agnostic and works fine, demonstrated repeatedly 2026-07-20. But it means:
 - Don't expect the automated connector path to do non-English discovery for you.
-- For genuinely new non-English coverage (not just mining what's already in the DB), `multilingual-research`'s native-language search protocol — Keyword Compendium, direct Co-1/Tier-2/Co-2 publication-page retrieval in-language — is the primary tool, not this one.
+- For genuinely new non-English coverage (not just mining what's already in the DB), `multilingual-research`'s native-language search — the forms `term_aliases` holds for the language, direct Co-1/Tier-2/Co-2 publication-page retrieval in-language — is the primary tool, not this one.
 - Run citation-miner on non-English sources *after* multilingual-research (or another skill) has surfaced them, using the §2 non-DOI fetch-and-read path.
 
 ## 7. Integration with Research Skills

@@ -213,7 +213,7 @@ Known resolution archetypes (apply where evidence supports):
 - the determination run (a parameter whose evidence is population-contested)
 - `connection-discovery` (cross-population tensions discovered — replaces connection-scout)
 - `content-gap-analyzer` (population coverage revealing conflict)
-- `multilingual-research` / `functional-deficit-researcher` (population-specific evidence)
+- `multilingual-research` (population-specific evidence, by pair or by function)
 
 **Feeds INTO:**
 - the determination run (`scripts/assess/assess_cell.py`), by one typed input only: a parameter's `contested` direction

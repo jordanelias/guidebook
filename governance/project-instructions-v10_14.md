@@ -58,11 +58,11 @@ Active reference files:
 Skill assignments are governed by `references/skill-registry.md`. Skills that PI itself invokes by name:
 
 - `run-pipeline` — runs a multi-stage pipeline (variant `from-evidence`); a session opens with `/session-open` then `/orient` (replaces `workplan-orchestrator`, retired 2026-11-06)
-- `session-consolidator` — runs at session close per `<session_close>` below
+- (`session-consolidator` was deleted 2026-12-14; a session closes as `<session_close>` below says)
 - `adversarial-research` — per standing rule #7 for any gap closure involving research
 - `progressive-measurement` — per standing rule #8 for any BPC item asserting a numerical specification value
 - `reasoning-doc-citations` — per standing rule #10 sub-rules 2/3 for jurisdiction-comparison cells, qualitative claims, and definitional claims in BPC reasoning documents
-- `multilingual-research` — per standing rule #9 for cross-jurisdictional synthesis work
+- `multilingual-research` — per standing rule #9, the research-stage search across the owed language and jurisdiction pairs (it writes no synthesis)
 - `citation-miner` — per BPC rewrite workplan Phase B.11
 
 **Skill placeholders** (named here but no skill file yet, per architecture v2.3 `<skill_registry_pattern>`):
@@ -139,7 +139,7 @@ Project-specific rules. Preference-level rules (tone, logging, output format, et
    8. Trade-offs
    9. Cross-population conflict flag → queue for arbitration BPC
 
-   Multilingual coverage required: 19 languages × 46 jurisdictions per `multilingual-research_SKILL.md`. AR/HI/ID/SW/BN flagged `[UNVERIFIED-TERMS]` until keyword compendiums validated per workplan Phase A.11.
+   Multilingual coverage required: the language and jurisdiction pairs the scope owes (`v_research_scope`), searched as `multilingual-research_SKILL.md` says; a search term is a form `term_aliases` holds, and a form no source attests is a search aid, never vocabulary.
 
    Validator: `scripts/validate_reasoning.py` (level 2).
 
@@ -198,7 +198,7 @@ Trigger at ~85% context or natural conclusion. Do not start a new stage.
 
 1. Complete current stage.
 2. Commit pending work using commit convention below.
-3. Invoke `session-consolidator` skill.
+3. Write the session record `sessions/<stem>.md` with its attestation and commit the scratchpad and transcripts (`CLAUDE.md` rules 2 and 6); a research batch is finished only by `/batch-done`.
 4. Produce bullet-point handoff: docs touched, where stopped, next action, blockers.
 </session_close>
 

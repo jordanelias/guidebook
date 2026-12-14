@@ -36,9 +36,8 @@ Per-skill effort overrides for the `/effort` parameter. `/effort` sets Claude's 
 
 | Skill | Rationale |
 |---|---|
-| multilingual-research | Cross-jurisdictional synthesis, 19 languages × 46 jurisdictions per skill protocol |
+| multilingual-research | Research-stage search across the owed language and jurisdiction pairs, bottom-up by function, and in to a gap (depth 1); logging only, no synthesis |
 | evidence-auditor | Stratum determination; SelfCheck with divergent framing; contested-claim arbitration |
-| functional-deficit-researcher | Opus-assigned for synthesis/NOVEL/REFINES classification; ICF → spatial requirement reasoning |
 | cross-population-conflict-mapper | Opus-assigned for resolution synthesis and best-practice determination |
 | adversarial-research | Confidence intervals, dissenter search, falsification conditions; Opus required for genuine adversarial framing |
 
@@ -54,8 +53,6 @@ Per-skill effort overrides for the `/effort` parameter. `/effort` sets Claude's 
 |---|---|
 | content-gap-analyzer | Systematic coverage mapping; evidence type assessment across taxonomy |
 | citation-miner | Forward/backward citation network traversal; tier classification |
-| citation-verifier | Tool-dependent lookup and classify; tier-1 sources require judgment |
-| gap-driven-mining | Gap-keyed search-matrix execution with outcome judgment; depth-1 constraint; rule #7/#8/#10 interlocks (DR-2026-05-26) |
 | run-pipeline | Multi-stage orchestration; synthesis authorship is Opus-class; adversarial pass |
 | connection-discovery | Identify candidate cross-BPC connections |
 | cross-reference-resolver | Audit and classify broken refs; mechanical repair handoff |
@@ -68,7 +65,6 @@ Per-skill effort overrides for the `/effort` parameter. `/effort` sets Claude's 
 | prose-style-checker | Register pattern recognition; single-pass rewrite |
 | voice-style | Style conformance; single-pass framing check |
 | jurisdiction-tracker | Web search + CURRENT/UPDATED/SUPERSEDED classification |
-| session-consolidator | Pattern extraction from bounded session context; YAML write |
 | bibliography-compiler | Deduplication and sequential numbering |
 
 ### 50 — Mechanical; extraction, assembly, format correction, I/O
