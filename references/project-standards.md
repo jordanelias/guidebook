@@ -9885,3 +9885,27 @@ OD-141 CHECK: confirmed with corrections applied
 CONDITION: any session making, recording or rendering a determination; researching a term in a language or jurisdiction; keeping a retrieved file; writing a lens link or a crosswalk triple; or reading the design's premise cards.
 ACTION: (1) Carry out the decisions above; nothing in them is built as code. (2) Put the three referrals of OD-139 and OD-140 to the owner. (3) File the OD-138 (4) gap at the next batch.
 DATE: 2026-12-14 — delegated resolutions, checked; not an owner statement.
+
+
+## Owner answers 2026-12-14 (second) — the three referrals of OD-139 and OD-140
+
+Given in the same session, in reply to the three points the delegated resolutions of 2026-12-14 referred back. Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim, numbered as put:
+
+> 1 My own computer if need be.
+> 2 Yes. All evidence recorded needs to be understood in context of all people who may be impacted by what has been recorded across all lenses of ICF/needs/identities
+> 3 This is contextual. Mark as "thin" if and only if there is no existing literature that can be found which connects the unnamed group to the figure.
+
+OD-139 STATUS: ANSWERED BY THE OWNER (where the private copies live)
+OD-140 STATUS: ANSWERED BY THE OWNER ((a) and (b); (c) still open)
+
+Readings, each the recorder's and unratified:
+1. **Private copies of retrieved sources live on the owner's own computer**, where needed, found from the committed manifest by their sha256 (OD-139). [ASSUMPTION: "if need be" means a copy is kept only where re-verification may be needed, not for every retrieval.]
+2. **Every recorded figure is read against every group it may affect, across all three disability-lenses, research figures included.** This supersedes, on contact, the limit of the sixteenth set of 2026-11-14 as corrected 2026-11-15 that a contextual lens link (`extraction_lens_links.basis = 'context'`) is for code values (tiers 4 to 6) only. The writer (`scripts/db.py` `_require_lens_warrant`) still refuses `context` below tier 4, so it now enforces a superseded limit: a tooling change is owed. D-0184 and OR-1 stand: the reach is by links written and reasoned on each figure at judgment, never by a read-time join.
+3. **"Thin" (⚠) for a figure shown for a group its source does not name** is set if and only if no existing literature can be found that connects that group to the figure. A link whose connection is supported by found literature carries the figure's own marker. [ASSUMPTION: the connecting literature is itself a source admitted to evidence, so that the claim "literature connects them" is checkable like any other; and a search that looked for it and found nothing is recorded, so that "none can be found" is a record and not a guess.] The schema has no column naming connecting literature on a lens link, and the engine does not read one: a tooling change is owed.
+4. **Still open (OD-140 (c)):** whether a `pending` identity–need–ICF triple, not yet reviewed by the owner, may serve as a proposal for a lens link.
+CONDITION: any session writing a lens link, computing or rendering a marker, or keeping a retrieved file.
+ACTION: (1) Keep private copies on the owner's computer where needed. (2) Treat the writer's refusal of `context` below tier 4 as a defect against this ruling, to be fixed in a tooling change with (3). (3) Build, in the same tooling change, the record of a link's connecting literature and the engine's reading of it for the thin marker. (4) Put OD-140 (c) to the owner. (5) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-14 — owner answers, in session.
+
+Addendum, same session, the owner's words verbatim: "3 Thin is typically a call to perform more targeted research to interrogate the connection"
+Reading, the recorder's and unratified: a thin mark is not only a grade but a return to research: each thin link owes a targeted search for literature connecting the group to the figure, recorded as an open gap typed by the parameter and the disability-lens (the contract's re-entry `research-from-specification-gap`), until a search finds the connection (the mark lifts) or records that none exists. [ASSUMPTION: the existing gap and re-entry carrier serves; nothing new is built for the return itself.]
