@@ -2,7 +2,9 @@
 
 Written 2026-12-14 for the owner, because another session has touched `CLAUDE.md`. Line numbers are those of this branch's `CLAUDE.md` and will have moved; each proposal gives the text to find. None of them changes doctrine. Each says what it rests on, so the owner can refuse it.
 
-## 1. Reconcile first: a rule 3 marker is already on this branch
+## 1. Rule 3 marker (already on this branch; reconciled with main)
+
+Update 2026-12-14: `origin/main` was merged into this branch. The other session's `CLAUDE.md` change is one added table row (`governance/orchestration.md`), so there was no conflict and the rule 3 marker stands.
 
 Commit `8f279b4` added two lines under rule 3 ("Never write `data/guidebook.db` directly"):
 
