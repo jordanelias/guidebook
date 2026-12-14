@@ -228,12 +228,10 @@ entries:
       - "governance/check-registry.yaml"  # header states which four lists it replaced
       - "references/tooling-register.md"  # the four-list comparison table
       - "CLAUDE.md"                       # §0 and §7 narrate the fold
-      # Historical PI snapshots. CLAUDE.md §7 ("PI versioning is intentional"; pointer
-      # corrected 2026-08-22, was §10): the numbered files are snapshots and
-      # the HIGHEST-numbered one is the deployed copy — so v10_14 is deliberately NOT
-      # exempt. Its stale workflow names are what a claude.ai session actually loads,
-      # which makes them the highest-value occurrence in this whole register. When a
-      # v10_15 ships, add v10_14 to this list; do not exempt the live PI.
+      # Historical PI snapshots. CLAUDE.md §7 ("PI versioning is intentional"): the
+      # numbered files are snapshots and the HIGHEST-numbered one is the deployed
+      # copy, so the live PI is never exempt. v10_15 (2026-12-14) corrected its stale
+      # names; v10_14 is now a dated record and joined this list.
       - "governance/project-instructions-v10_7.md"
       - "governance/project-instructions-v10_8.md"
       - "governance/project-instructions-v10_9.md"
@@ -241,6 +239,7 @@ entries:
       - "governance/project-instructions-v10_11.md"
       - "governance/project-instructions-v10_12.md"
       - "governance/project-instructions-v10_13.md"
+      - "governance/project-instructions-v10_14.md"
     note: >-
       The highest-volume wrong answer in the repo. A session asking "which workflow
       runs the audits" gets dozens of hits naming a file that has not existed since
@@ -249,19 +248,10 @@ entries:
       repo-wide before exemptions, concentrated in governance/, workplan/ and
       references/ — i.e. on the live surface, not only in frozen records.
 
-      KNOWN OWNER-GATED RESIDUE, and the reason this entry is expected to stay red:
-      governance/project-instructions-v10_14.md names the retired workflow five
-      times. It is the DEPLOYED PI (highest-numbered wins, CLAUDE.md §7 — pointer corrected
-      2026-08-22, was §10) and so
-      the highest-value occurrence in this register — a claude.ai session loads it
-      and is pointed at a workflow that has not existed since 2026-08-01. It is
-      deliberately NOT exempted and deliberately NOT edited. The numbered PI files
-      are snapshots, so correcting one in place breaks the convention that a new
-      version means a new file; and the PI is not API-writable — the owner pastes
-      it into claude.ai, so a repo-side edit does not reach the surface that
-      matters. The real fix is a v10_15 the owner pastes. Until then this check
-      reports the defect rather than hiding it, which is the correct behaviour for
-      a gate that must not act unilaterally. When v10_15 ships, add v10_14 above.
+      The deployed PI is the highest-numbered governance/project-instructions-v*.md
+      (CLAUDE.md §7) and a claude.ai session loads it, so it is the highest-value
+      occurrence; it is never exempt. v10_15 (2026-12-14) corrected it and v10_14
+      became a dated snapshot, exempt above like v10_7 to v10_13.
 
   - id: RV-004
     token: research-contract.yml
@@ -275,12 +265,10 @@ entries:
       - "governance/check-registry.yaml"
       - "references/tooling-register.md"
       - "CLAUDE.md"
-      # Historical PI snapshots. CLAUDE.md §7 ("PI versioning is intentional"; pointer
-      # corrected 2026-08-22, was §10): the numbered files are snapshots and
-      # the HIGHEST-numbered one is the deployed copy — so v10_14 is deliberately NOT
-      # exempt. Its stale workflow names are what a claude.ai session actually loads,
-      # which makes them the highest-value occurrence in this whole register. When a
-      # v10_15 ships, add v10_14 to this list; do not exempt the live PI.
+      # Historical PI snapshots. CLAUDE.md §7 ("PI versioning is intentional"): the
+      # numbered files are snapshots and the HIGHEST-numbered one is the deployed
+      # copy, so the live PI is never exempt. v10_15 (2026-12-14) corrected its stale
+      # names; v10_14 is now a dated record and joined this list.
       - "governance/project-instructions-v10_7.md"
       - "governance/project-instructions-v10_8.md"
       - "governance/project-instructions-v10_9.md"
@@ -288,6 +276,7 @@ entries:
       - "governance/project-instructions-v10_11.md"
       - "governance/project-instructions-v10_12.md"
       - "governance/project-instructions-v10_13.md"
+      - "governance/project-instructions-v10_14.md"
     note: "Folded with RV-003. Measured 2026-08-05: 11 files repo-wide."
 
   - id: RV-005
@@ -418,6 +407,7 @@ entries:
       - "skills/integrity-protocol_SKILL.md"      # narrates the incident as a lesson
       - "skills/gap-driven-mining_SKILL.md"
       - "skills/reasoning-doc-citations_SKILL.md"
+      - "governance/project-instructions-v10_14.md"   # dated PI snapshot; v10_15 carries the correction
       # B — the token is still correct here
 
   - id: RV-013
