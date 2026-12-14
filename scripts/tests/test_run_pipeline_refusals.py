@@ -5122,7 +5122,7 @@ _flat89 = re.sub(r"\s+", " ", _bd89)
 record("T089-10", "/batch-done's gate block runs `refusal_register.py classes` on CURRENT (no longer `list` there), and says to run each CUE line's checks once and re-read its skill section "
        "before calling the batch done and to say in the pull request what each showed",
        'python3 scripts/audit/refusal_register.py classes --session "$(cat scratchpad/CURRENT)"' in _fence89 and "refusal_register.py list" not in _fence89
-       and "For each `CUE` line" in _flat89 and "run the named checks once and re-read the named skill section before calling the batch done" in _flat89
+       and "For each CUE line" in _flat89 and "run the named checks once and re-read the named skill section before calling the batch done" in _flat89
        and "say in the pull request what each showed" in _flat89 and "An undisposed refusal is a batch that is not done" in _flat89,
        (_fence89,))
 # T089-11..15: the repairs of the adversarial pass. Each fixture is a temporary git tree whose refusals are kept by `record_refusal`.
@@ -5192,8 +5192,8 @@ else:
 
 _bd15 = re.sub(r"\s+", " ", (REPO / ".claude" / "commands" / "batch-done.md").read_text(encoding="utf-8"))
 _gate15 = _bd15.split("The fourth line", 1)[-1].split("Each is kept in", 1)[0]
-record("T089-15", "/batch-done says a `PROBLEM` line and a `REFUSING` exit are red too, not only an undisposed refusal",
-       "`PROBLEM`" in _gate15 and "`REFUSING`" in _gate15 and "red too" in _gate15 and "not only an undisposed refusal" in _gate15, _gate15[:400])
+record("T089-15", "/batch-done says a PROBLEM line and a REFUSING exit are red too, not only an undisposed refusal",
+       "a PROBLEM line" in _gate15 and "a REFUSING exit" in _gate15 and "red too" in _gate15 and "not only an undisposed refusal" in _gate15, _gate15[:400])
 # T089-END
 
 
