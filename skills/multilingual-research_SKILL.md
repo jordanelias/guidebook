@@ -2,14 +2,15 @@
 name: multilingual-research
 description: >
   The research stage's search method: search a topic across the language and jurisdiction pairs the
-  scope owes, in each language's own attested vocabulary, Co-1 / Tier 2 / Co-2 first, or bottom-up by
-  function (an ICF activity, a functional constraint, a setting), and log every query as a row. ALWAYS
-  use when researching an accessibility topic, finding international evidence, searching a
-  jurisdiction's organisations, codes or frameworks, filling unsearched pairs, or searching the
-  occupational-therapy literature by task. Trigger on: "research", "find evidence", "what does the
-  literature say", "international standards", "find studies on", "search in <language>", "bottom-up
-  search", "functional deficit", "search by function", "ICF search". It searches and logs; it admits
-  nothing (the evidence stage does) and writes no synthesis.
+  scope owes, in each language's own attested vocabulary, Co-1 / Tier 2 / Co-2 first; or bottom-up by
+  function (an ICF activity, a functional constraint, a setting); or in to an open gap. Every query is
+  logged as a row. ALWAYS use when researching an accessibility topic, finding international evidence,
+  searching a jurisdiction's organisations, codes or frameworks, filling unsearched pairs, searching
+  the occupational-therapy literature by task, or searching to close an evidence gap. Trigger on:
+  "research", "find evidence", "what does the literature say", "international standards", "find
+  studies on", "search in <language>", "bottom-up search", "functional deficit", "search by function",
+  "ICF search", "close evidence gap", "sweep gaps", "gap-driven mining". It searches and logs; it
+  admits nothing (the evidence stage does) and writes no synthesis.
 ---
 **What this is.** Stage 2 of `run-pipeline` (research), as a method: where to look, in what order, in whose words,
 and what row each act leaves. The law is `governance/research-contract.yaml` (rules `R1` to `R17`, injected at
@@ -151,6 +152,35 @@ the same way, with the ICF lens it covered (`log-search --icf`).
   interaction between parameters or groups is a synthesis row (`connection-discovery`,
   `cross-population-conflict-mapper`).
 - **Stop** a setting after several consecutive scenarios return nothing new, and log each of them.
+
+## Searching in to a gap
+
+A gap is a row of `gaps` that says what is missing; this route starts from the gap instead of from a topic or a
+source. `citation-miner` mines out from a confirmed source; this searches in to a shortfall that has no anchor. They
+are not substitutes.
+
+1. **Queue.** `python3 scripts/db.py unmined-gaps [--priority P1]` lists open gaps with their addressability and their
+   latest recorded pass. Whether a gap can be closed by searching at all is `gaps.mining_addressability`
+   (`update-gap-addressability`; the column's CHECK holds the values): a gap about tooling or a decision is not.
+2. **Subject.** Read what the gap is about from its typed columns through `v_gap_subject` (parameter, lens,
+   jurisdiction, language), never by parsing its description. A gap with no typed subject gets one when it is filed
+   (`add-gap` and its subject flags).
+3. **Search** as above, in the pair and lens the gap names, Step 1 first, and name the gap on every search:
+   `log-search --gap-id`. Lived-experience and design literature is not in the biomedical indexes: a Co-1 gap is
+   searched at the organisations and in Scholar Gateway, and PubMed is no substitute. Where a needed index or
+   connector is unavailable, the search was not run: log it with `--deferred-reason`, never as nothing found.
+4. **Depth 1.** What is found is staged (`add-candidate`) or admitted through the evidence stage; its own citation
+   network is handed to `citation-miner`, not mined in this pass (`R2`).
+5. **Record the pass:** `add-gap-mining`, once per gap attempted (`--help` prints the outcomes and methods, each the
+   column's CHECK). An unverified candidate stays a candidate; it is never admitted because a search returned it.
+6. **Close** only when admitted, verified evidence answers the claim the gap names, with its population match graded
+   `EXACT` or `PARTIAL` (`add-population-match`, `R13`): `close-gap`, whose `--help` says what each resolution kind must
+   point at. Evidence about the topic is not evidence for the claim. Lived-experience evidence accumulates; one find
+   narrows a Co-1 gap and rarely closes it. The contract criterion `adversarial-fields-complete` and
+   `scripts/audit/gap_mining_audit.py` also ask, before a closure by evidence, for four columns of `gaps`
+   (`falsification_condition`, `confidence_interval`, `shift_conditions`, `named_dissenter`), and no `db.py` verb
+   writes them: that is a tooling gap to file (`add-gap`, `CLAUDE.md` rule 10), never a reason for hand SQL.
+7. A pass that found nothing leaves the gap open; it is worth searching again only for literature published since.
 
 ## Leads: where to start looking, by jurisdiction
 

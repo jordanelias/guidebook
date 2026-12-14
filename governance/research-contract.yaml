@@ -78,7 +78,7 @@ rules:
     hook: >-
       Mine every CONFIRMED T1-T2 anchor backward AND forward. Depth 2-3 via
       citation-miner; gap-driven mode is depth-1 per pass and hands off.
-    anchor: "references/project-standards.md RULE (2026-04) 'Forward + backward citation mining mandatory for every confirmed Tier 1-2 source'; skills/citation-miner_SKILL.md; skills/gap-driven-mining_SKILL.md"
+    anchor: "references/project-standards.md RULE (2026-04) 'Forward + backward citation mining mandatory for every confirmed Tier 1-2 source'; skills/citation-miner_SKILL.md; skills/multilingual-research_SKILL.md 'Searching in to a gap'"
     enforcer: R2
     resolution: >-
       CORRECTED 2026-08-01, two divergences resolved against the operative ledger.

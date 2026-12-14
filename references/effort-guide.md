@@ -36,7 +36,7 @@ Per-skill effort overrides for the `/effort` parameter. `/effort` sets Claude's 
 
 | Skill | Rationale |
 |---|---|
-| multilingual-research | Research-stage search across the owed language and jurisdiction pairs, and bottom-up by function; logging only, no synthesis |
+| multilingual-research | Research-stage search across the owed language and jurisdiction pairs, bottom-up by function, and in to a gap (depth 1); logging only, no synthesis |
 | evidence-auditor | Stratum determination; SelfCheck with divergent framing; contested-claim arbitration |
 | cross-population-conflict-mapper | Opus-assigned for resolution synthesis and best-practice determination |
 | adversarial-research | Confidence intervals, dissenter search, falsification conditions; Opus required for genuine adversarial framing |
@@ -53,7 +53,6 @@ Per-skill effort overrides for the `/effort` parameter. `/effort` sets Claude's 
 |---|---|
 | content-gap-analyzer | Systematic coverage mapping; evidence type assessment across taxonomy |
 | citation-miner | Forward/backward citation network traversal; tier classification |
-| gap-driven-mining | Gap-keyed search-matrix execution with outcome judgment; depth-1 constraint; rule #7/#8/#10 interlocks (DR-2026-05-26) |
 | run-pipeline | Multi-stage orchestration; synthesis authorship is Opus-class; adversarial pass |
 | connection-discovery | Identify candidate cross-BPC connections |
 | cross-reference-resolver | Audit and classify broken refs; mechanical repair handoff |

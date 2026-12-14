@@ -397,7 +397,7 @@ entries:
       attempts, and contradicted the suffix on 26 of 31 rows.
     note: >-
       The highest-volume member of this family and the one that does live damage:
-      skills/gap-driven-mining_SKILL.md gates closure on
+      skills/gap-driven-mining_SKILL.md (deleted 2026-12-14) gated closure on
       `verification_status IN ('VERIFIED','UNVERIFIED-1')`, which since 2026-08-04
       matches nothing. A gate that silently matches nothing is the same defect
       class as a gate with nothing in scope.
@@ -416,7 +416,7 @@ entries:
       - "governance/evidence-methodology.md"      # carries the D-0157 amendment banner
       - "governance/co1-operational.md"           # ditto
       - "skills/integrity-protocol_SKILL.md"      # narrates the incident as a lesson
-      - "skills/gap-driven-mining_SKILL.md"
+      # (skills/gap-driven-mining_SKILL.md was exempt here until it was deleted, 2026-12-14)
       - "skills/reasoning-doc-citations_SKILL.md"
       # B — the token is still correct here
 
@@ -441,7 +441,7 @@ entries:
       - "governance/evidence-methodology.md"      # carries the D-0157 amendment banner
       - "governance/co1-operational.md"           # ditto
       - "skills/integrity-protocol_SKILL.md"      # narrates the incident as a lesson
-      - "skills/gap-driven-mining_SKILL.md"
+      # (skills/gap-driven-mining_SKILL.md was exempt here until it was deleted, 2026-12-14)
       - "skills/reasoning-doc-citations_SKILL.md"
       # B — the token is still correct here
 
@@ -469,7 +469,7 @@ entries:
       - "governance/evidence-methodology.md"      # carries the D-0157 amendment banner
       - "governance/co1-operational.md"           # ditto
       - "skills/integrity-protocol_SKILL.md"      # narrates the incident as a lesson
-      - "skills/gap-driven-mining_SKILL.md"
+      # (skills/gap-driven-mining_SKILL.md was exempt here until it was deleted, 2026-12-14)
       - "skills/reasoning-doc-citations_SKILL.md"
       # B — the token is still correct here
 
@@ -494,7 +494,7 @@ entries:
       - "governance/evidence-methodology.md"      # carries the D-0157 amendment banner
       - "governance/co1-operational.md"           # ditto
       - "skills/integrity-protocol_SKILL.md"      # narrates the incident as a lesson
-      - "skills/gap-driven-mining_SKILL.md"
+      # (skills/gap-driven-mining_SKILL.md was exempt here until it was deleted, 2026-12-14)
       - "skills/reasoning-doc-citations_SKILL.md"
       # B — the token is still correct here
 
@@ -523,7 +523,7 @@ entries:
       - "governance/evidence-methodology.md"      # carries the D-0157 amendment banner
       - "governance/co1-operational.md"           # ditto
       - "skills/integrity-protocol_SKILL.md"      # narrates the incident as a lesson
-      - "skills/gap-driven-mining_SKILL.md"
+      # (skills/gap-driven-mining_SKILL.md was exempt here until it was deleted, 2026-12-14)
       - "skills/reasoning-doc-citations_SKILL.md"
       # B — the token is still correct here
 

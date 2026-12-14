@@ -119,7 +119,7 @@ The catalogue every source is read against: `base_parameters` + `terms`/`term_al
 ## 2. research — by topic, across languages and jurisdictions *(skipped by `from-evidence`)*
 - Coverage is slug × bucket member, bounded by Scope above. In-language terms come from `term_aliases` and the source's
   own words (R11); never from memory or back-translation. Co-1 / T2 / Co-2 first (R1). Skill: `multilingual-research`
-  (by pair, and bottom-up by function).
+  (by pair, bottom-up by function, and in to a gap).
 - **Log every query before screening:** `log-search --prior-expectation … --slug … --language … --jurisdiction …`
   (R8). A search names what it looked for (`--slug`, `--parameter` or `--mined-ref-id`); `--slug` must exist and
   `--parameter` must be active. `--language` is a two-letter code from `lang_jur_map` (derive: `SELECT DISTINCT
@@ -141,7 +141,7 @@ The catalogue every source is read against: `base_parameters` + `terms`/`term_al
   gate reads `deferred_reason`. `coverage --slug` and `v_coverage_priority` (the unsearched language × jurisdiction anti-join)
   show what is unsearched.
 - **Citation mining** of every confirmed T1–T3 anchor, backward and forward, to the depth R2 requires: `citation-miner`,
-  yields via `scripts/research/mining_screen.py`; open gaps via `gap-driven-mining`. `unmined --slug` prints each
+  yields via `scripts/research/mining_screen.py`; open gaps via `multilingual-research` ("Searching in to a gap"). `unmined --slug` prints each
   source's `ref_id`; `is-mined --slug … --ref REF-NNNNN` and `log-mining --slug … --ref REF-NNNNN --direction
   backward|forward` name the slug and the reference id (a label is refused). A `deferred` source
   with a `deferred_reason` is on the `unmined` worklist and is not a violation (owner 2026-09-18);
