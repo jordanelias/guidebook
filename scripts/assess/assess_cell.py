@@ -198,7 +198,7 @@ STAMP = None
 
 # Verification gates (evidence-methodology.md §2.2 cond. 2 / §2.8)
 # D-0157: the standing is binary, so the sound set is a single value. The old
-# set also admitted VERIFIED-WITH-CORRECTION, which described an event during
+# set also admitted VERIFIED-WITH-CORRECTION, an event during  [RETIRED-VOCAB-OK]
 # verification rather than a different standing -- "it's merely verified".
 VERIFIED_OK = {VerificationStatus.VERIFIED.value}
 # Disqualification is now a disposition, not a status: effort spent and nothing
