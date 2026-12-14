@@ -9814,3 +9814,16 @@ Readings, each the recorder's and unratified:
 CONDITION: any session recording, judging, specifying or rendering a provision.
 ACTION: (1) Grade every statement about a provision by the evidence tier of its source, as for a figure. (2) Treat the [ASSUMPTION] above as unratified.
 DATE: 2026-12-14 — owner answer, in session.
+
+
+## Owner answer 2026-12-14 (continued) — what is graded for a provision is how to provide it (OD-137)
+
+Given in the same session, in reply to the recorder's [ASSUMPTION] in the entry above (whether a provision page states a recommendation such as "provide a hearing loop"). Quoted verbatim: ""provide a hearing loop" is the same as "provide a ramp"" and "the grading for sources concerns HOW to provide a hearing loop"
+OD-137 STATUS: ANSWERED BY THE OWNER
+
+Readings, each the recorder's and unratified:
+1. **That an item is provided is the subject of its page, not a graded recommendation**, for a hearing loop as for a ramp. The page does not grade "provide a hearing loop".
+2. **What is graded is how to provide it**: placement, installation and, for an item with figures, those figures. Each such statement carries the evidence tier of its source. This answers the [ASSUMPTION] of reading 2 in the entry above, which is withdrawn.
+CONDITION: any session recording, judging, specifying or rendering a provision or an item page.
+ACTION: (1) Do not grade whether an item is provided; grade each statement of how to provide it by its source's evidence tier. (2) Treat the readings above as unratified.
+DATE: 2026-12-14 — owner answer, in session.
