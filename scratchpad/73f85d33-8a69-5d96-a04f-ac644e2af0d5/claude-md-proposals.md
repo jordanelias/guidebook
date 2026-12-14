@@ -52,3 +52,7 @@ Rests on the two ledger entries named above; the migration route and the log fil
 
 - §3 spine, §6 tier and marker lines, rules 0, 1, 2, 4 to 9: nothing found that the rulings of 2026-12-07 to 2026-12-14 change.
 - `scratchpad/**` exempt from `retired_vocabulary` (owner 2026-12-14): the exemption lives in `governance/retired-vocabulary.yaml`; rule 6 needs no edit.
+
+## 7. Added after the v10_15 work
+
+- CLAUDE.md §7 ("PI versioning is intentional") says the live file is the one `sort -V | tail -1` names. `scripts/generate/context_map.py` (near line 221) uses a plain `sorted()`, so `governance/context-map.yaml`'s `live_project_instructions` resolves to v10_9, not the highest version. The bug is in the script, not in CLAUDE.md; either fix the script to a version-aware sort (smallest change) or add one clause to the §7 bullet naming the context map as a known reader that disagrees. Recommendation: fix the script. Found by the v10_15 agent, not yet verified here.
