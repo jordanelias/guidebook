@@ -58,7 +58,7 @@ Active reference files:
 Skill assignments are governed by `references/skill-registry.md`. Skills that PI itself invokes by name:
 
 - `run-pipeline` — runs a multi-stage pipeline (variant `from-evidence`); a session opens with `/session-open` then `/orient` (replaces `workplan-orchestrator`, retired 2026-11-06)
-- `session-consolidator` — runs at session close per `<session_close>` below
+- (`session-consolidator` was deleted 2026-12-14; a session closes as `<session_close>` below says)
 - `adversarial-research` — per standing rule #7 for any gap closure involving research
 - `progressive-measurement` — per standing rule #8 for any BPC item asserting a numerical specification value
 - `reasoning-doc-citations` — per standing rule #10 sub-rules 2/3 for jurisdiction-comparison cells, qualitative claims, and definitional claims in BPC reasoning documents
@@ -198,7 +198,7 @@ Trigger at ~85% context or natural conclusion. Do not start a new stage.
 
 1. Complete current stage.
 2. Commit pending work using commit convention below.
-3. Invoke `session-consolidator` skill.
+3. Write the session record `sessions/<stem>.md` with its attestation and commit the scratchpad and transcripts (`CLAUDE.md` rules 2 and 6); a research batch is finished only by `/batch-done`.
 4. Produce bullet-point handoff: docs touched, where stopped, next action, blockers.
 </session_close>
 

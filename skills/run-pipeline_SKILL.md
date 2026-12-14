@@ -15,8 +15,8 @@ session record `sessions/<STEM>.md` (with `attestations/sessions_<STEM>.json`, v
 `schemas/attestation.schema.json`, CLAUDE.md rule 2), and commit both at the next natural break (rule 6). The
 returns the contract has ruled, each with the row that carries it, are the `re_entry:` lists of
 `governance/pipeline-contract.yaml` (read the list of the stage you are returning to); no other return has a marker in
-the database, so the record and `scratchpad/<STEM>/commands.jsonl` are its trace. `session-consolidator` is a prior-version procedure and is not
-run. Derive every figure; paste no counts.
+the database, so the record and `scratchpad/<STEM>/commands.jsonl` are its trace. No separate session-close procedure
+is run. Derive every figure; paste no counts.
 
 | Variant | Starts at | Skips |
 |---|---|---|
@@ -25,7 +25,7 @@ run. Derive every figure; paste no counts.
 
 **Where a cell stands:** a run started mid-pipeline reads `python3 scripts/db.py cell-status --parameter-id <id> [--identity|--icf|--needs <code>] [--jurisdiction <code>] [--language <L>]` first (read-only): per stage, row ids held, examined and found empty, never examined and owed, so work already done is not repeated and work owed is not skipped.
 
-**Open once:** `/session-open` first (it sets `CURRENT` before the first Bash call), then
+**Open once:** `/session-open` first (it sets `scratchpad/CURRENT` before the first Bash call), then
 `bash .claude/hooks/ensure-deps.sh`, then `/orient`. Work on a scratch DB (CLAUDE.md §4): `cp data/guidebook.db $S/guidebook.db`
 and `GUIDEBOOK_DB_PATH=$S/guidebook.db` inline on every call. `--session` takes the bare stem, the content of
 `scratchpad/CURRENT` (the writer strips a trailing `.md`). Research batches are serial: copy the scratch from the current `main`, not from an older base. `emit_batch_sql.py` refuses a scratch that
@@ -422,7 +422,7 @@ renderer exists** (derive: `ls scripts/generate/`); `scripts/generate/owner_brow
 review page, not a specification page, and the page build (T-5 of `workplan/2026-10-23-pipeline-resolution-workplan.md`)
 is not built. Until it lands, this stage is walking the contract by hand against the database and writing the
 findings to the session record. The contract is a DRAFT; its section 8 positions are proposals. Apply, as ruled:
-- **Stage order and what a page computes (owner 2026-12-04: "Do not compute until specification stage.").** Run `assess_cell` only
+- **Stage order and what a page computes (owner 2026-12-04: "Do not compute until specification stage.").** Run `assess_cell.py` only
   after judgment and synthesis for the cell. The page shows each determination as specification computed it and lists readings; it
   computes no minimum, mode, median, maximum or other summary of code figures (OD-63; T-124).
 - **No committed file and no static generator.** The renderer selects, groups, counts and formats; it never composes a

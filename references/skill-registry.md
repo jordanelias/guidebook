@@ -71,9 +71,9 @@ Triggers and protocols live in the skill file itself.
 
 ```
 adversarial-research   cross-population-conflict-mapper  gap-driven-mining      run-pipeline
-bibliography-compiler  doctrine-recheck                  integrity-protocol     session-consolidator
-citation-miner         economics-researcher              jurisdiction-tracker   supersession-audit
-connection-discovery   evidence-auditor                  multilingual-research  voice-style
+bibliography-compiler  doctrine-recheck                  integrity-protocol     supersession-audit
+citation-miner         economics-researcher              jurisdiction-tracker   voice-style
+connection-discovery   evidence-auditor                  multilingual-research
 content-gap-analyzer   functional-deficit-researcher     prose-style-checker
 ```
 
@@ -89,6 +89,7 @@ find-and-replace
 guidebook-auditor
 relational-integrity-checker
 research-log-manager
+session-consolidator
 structure-auditor
 ```
 

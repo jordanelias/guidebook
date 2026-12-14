@@ -67,7 +67,6 @@ Per-skill effort overrides for the `/effort` parameter. `/effort` sets Claude's 
 | prose-style-checker | Register pattern recognition; single-pass rewrite |
 | voice-style | Style conformance; single-pass framing check |
 | jurisdiction-tracker | Web search + CURRENT/UPDATED/SUPERSEDED classification |
-| session-consolidator | Pattern extraction from bounded session context; YAML write |
 | bibliography-compiler | Deduplication and sequential numbering |
 
 ### 50 — Mechanical; extraction, assembly, format correction, I/O
