@@ -9827,3 +9827,19 @@ Readings, each the recorder's and unratified:
 CONDITION: any session recording, judging, specifying or rendering a provision or an item page.
 ACTION: (1) Do not grade whether an item is provided; grade each statement of how to provide it by its source's evidence tier. (2) Treat the readings above as unratified.
 DATE: 2026-12-14 — owner answer, in session.
+
+
+## Owner statements 2026-12-14 (fourth) — the design layer must give premise-level value; the project may have lacked an executive skeleton
+
+Given in the same session, while the design layer ran and after it; recorded on contact per `CLAUDE.md` rule 0, after the delegated adjudicator noted that neither was yet in the ledger. Quoted verbatim, in order:
+
+> "the idea here is that the independent opus agent must be able to provide high-level value for the pipeline premise and each stage premise such that we can use it to inform the skill"
+>
+> "it is arguable that this project may have been lacking an executive project skeleton"
+
+Readings, each the recorder's and unratified:
+1. **The design layer's first product is premise-level**: a statement of the pipeline's premise and one card per stage, in concepts rather than code, which the premise-check skill reads as its standing expectation. Built as the "Premises" section of `workplan/2026-12-14-all-direction-pipeline-design.md`.
+2. **The second sentence is an observation, not an instruction.** Whether and where a skeleton is held is delegated resolution OD-141.
+CONDITION: any session reading or running the premise-check skill, or deciding where the stages' premises are held.
+ACTION: (1) Treat the readings above as unratified.
+DATE: 2026-12-14 — owner statements, in session.
