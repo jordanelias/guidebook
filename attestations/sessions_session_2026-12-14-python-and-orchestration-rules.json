@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "session": "session_2026-12-14-python-and-orchestration-rules",
+  "artifact": "sessions/session_2026-12-14-python-and-orchestration-rules.md",
+  "doctrine_sha": "2518e1b",
+  "rules_in_scope": [
+    "adherence-logging-and-attestation"
+  ],
+  "per_rule_status": {
+    "adherence-logging-and-attestation": {
+      "status": "FIRED",
+      "evidence_path": "attestations/sessions_session_2026-12-14-python-and-orchestration-rules.json",
+      "reason": "One attestation for this one record."
+    }
+  },
+  "deviations": [],
+  "bias_direction": "Toward cutting the owner's drafts to what the existing code already does, which could discard a direction the owner meant to set (a catalogue, a bootstrap module). Each removal is listed in the session record so it can be reversed.",
+  "independent_reviewer_counterclaim": "No independent reviewer read this work; no adversarial pass was run. A reviewer could hold that renaming the owner's stage, batch and gate, and dropping two clauses of the antagonist paragraph, exceeds adjudication.",
+  "verdict": "CLEAN"
+}

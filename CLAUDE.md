@@ -547,5 +547,6 @@ is barely started.** Query the DB for the real state.
 | Tiers, markers, weighting | `governance/tier-system.md`, `governance/evidence-architecture.md` |
 | Entity model, ICF frame | `governance/conceptual-model.md`, `governance/functional-taxonomy.md` |
 | Decision process | `governance/decision-protocol.md` + recent `decisions/DR-*` |
+| Planning multi-part work, starting subagents | `governance/orchestration.md` |
 | Architecture | `architecture/project-architecture-guidebook-v2.3.md` |
 | Rendering a topic page | `.claude/skills/run-pipeline/SKILL.md` §7, then `workplan/2026-10-30-ramp-spec-pages/reference-pages/README.md` |
