@@ -9757,3 +9757,42 @@ Readings, each the recorder's and unratified:
 CONDITION: any session reading `retired_vocabulary` output, a skill that names a retired workflow, or the glossary's size.
 ACTION: (1) Do not rewrite a scratchpad file to satisfy `retired_vocabulary`. (2) A skill that describes a workflow the pipeline has retired is retired or rewritten, not left red. (3) Treat every reading above as unratified.
 DATE: 2026-12-14 — owner statement, in session.
+
+## Delegated resolutions 2026-12-14 — OD-136 to OD-139: the PI v10_15 verification gate, the catalogue status tokens, translations of retired figures, and C04
+
+Resolutions by an Opus-class model under the owner's delegation of 2026-12-14 ("I'm not a coder in the weeds. Have Opus decide."), on four questions put by the orchestrating session; **not the owner's words**; standing until the owner reverses them. None touches mission, audience, CRPD posture, tier definitions, jurisdiction, licensing or population taxonomy.
+
+**OD-136 (PI v10_15's evidence verification gate, and its CI counts).**
+- **Question.** Standing rules #6 and #10 of `governance/project-instructions-v10_15.md` said a source passes when `UNVERIFIED` "with `verification_disposition = 'OPEN'`" and excluded the statuses `UNVERIFIED-CLOSED` and `CLOSED-DELETED`; the live gate (`is_eligible_source` in `scripts/audit_evidence_metadata.py`) admits `UNVERIFIED` unless the disposition is `CLOSED`, the method is `corroborated-not-retrieved` or the closure reason is `disputed-existence`. Which is wrong? Separately, the PI stated "6 jobs ... db_integrity (35 checks)".
+- **Options.** (a) Correct the PI to the code; (b) change the code to the PI.
+- **Choice: (a), as a pointer.** The code follows D-0157 (`decisions/DR-2026-08-04-verification-status-is-a-standing-not-a-history.md`): status is a standing, closure lives in the disposition, and the two excluded methods are the prior boundary the DR kept. The PI's tokens are not statuses since D-0157 (the owner: "VERIFIED-WITH-CORRECTION is meaningless. it's merely verified"; the same reasoning retired the CLOSED variants). Rules #6 and #10 now name `is_eligible_source` as the one statement of the test instead of restating it (CLAUDE.md rule 5); rule #1's "mark `CLOSED-DELETED`" now reads disposition `CLOSED` with its closure reason. The CI sentence carries the commands that list the jobs and checks (rule 7a).
+
+OD-136 STATUS: RESOLVED UNDER DELEGATION
+OD-136 CHECK: pending
+
+**OD-137 (the other status tokens in `references/*-verified-sources.json`).**
+- **Question.** Besides `VERIFIED-WITH-CORRECTION` (corrected on the owner's instruction of 2026-12-14), the catalogues carry `UNVERIFIED-CLOSED`, `CLOSED-DELETED`, `VERIFIED-TIER-CORRECTION`, `VERIFIED-DOI`, `VERIFIED-PMID`, `VERIFIED-FOUNDATIONAL`, `VERIFIED-ATTRIBUTION-ERROR`, `ATTRIBUTION-ERROR`, `NEEDS-CLARIFICATION`, `DUPLICATE` and `NON-TIER-PRODUCT-REFERENCE`. Map, move, or leave?
+- **Options.** (a) Map each to `VERIFIED`/`UNVERIFIED` and move its meaning to `note`; (b) add catalogue fields for disposition and duplicate; (c) leave them, declared catalogue-only.
+- **Choice: (c).** These are catalogues of the 2026-05 verification pass; `evidence_sources` is the one home of a source's standing, and nothing reads a catalogue's `status` (the only code readers take `ref_id`). Mapping would overclaim: D-0157 defines VERIFIED as "the source document itself was obtained", and `VERIFIED-FOUNDATIONAL`, `-DOI` and `-PMID` say only that a work is real or an identifier resolves. Writing VERIFIED over them would put a standing in a file that the record does not support, which is the failure "fetch before you write" exists to prevent. The rest are other kinds of fact, already stated in each entry's `note`. (b) adds fields nobody reads (CLAUDE.md §8). The decision and the command that would promote a token are recorded in `governance/retired-vocabulary.yaml` under `rejected:`.
+
+OD-137 STATUS: RESOLVED UNDER DELEGATION
+OD-137 CHECK: pending
+
+**OD-138 (a translation whose original is a retired extraction).**
+- **Question.** After the re-pointing on branch `claude/translation-pointers-1797217821`, translations 342, 358, 368 and 369 point at extractions retired after they were written (402, 419, 428, 431), as 214, 215 and 290 already did. Keep, retire, or re-point?
+- **Options.** (a) Keep in place; (b) reject or retire the translation; (c) re-point it at the surviving refiled extraction.
+- **Choice: (a).** Retirement is of the figure's filing, not of the text: each translation's hash still matches the original it renders, so the original stays beside the English, as the owner requires, and the record of who translated it stays. Rejection is a verdict on a translation's quality, which nobody has impugned. Re-pointing fails on the data: every live refiling (422, 445, 446, 143, 144) already holds its own translation (363, 375, 376, 153, 154), and two current translations of one cell are what `_refuse_second_translation` exists to stop; 402 and 312 were never refiled. The code already holds this reading: `translations_due` treats a request on a retired figure as not owed and keeps the row as history (retire-in-place, OD-29). No data change; a no-change record is on that branch.
+
+OD-138 STATUS: RESOLVED UNDER DELEGATION
+OD-138 CHECK: pending
+
+**OD-139 (blocking check C04 red on main).**
+- **Question.** `test_db_integrity` C04 ("COMPLETE rows: either have doi, or co1-verified, or NO-MATCH on record") failed on two rows, REF-01047 (Miljöministeriet, FI 2018) and REF-01048 (Régie du bâtiment du Québec, 2022): data defect, stale check, or pipeline defect?
+- **Choice: a data defect, fixed from a logged retrieval.** The check is not stale: no ruling has dropped the DOI-or-explanation requirement for `COMPLETE`. Both are government guidance admitted with no DOI outcome. Crossref was queried by title and the payloads are logged under the session `session_2026-12-14-c04-doi-outcome`; neither has a match, so each now records `doi_resolution_outcome = 'NO-MATCH'` through `db.py amend-source`, the route REF-01021 and REF-01040 took. No bibliographic field was written. Branch `claude/c04-doi-outcome-20261214`.
+
+OD-139 STATUS: RESOLVED UNDER DELEGATION
+OD-139 CHECK: pending
+
+CONDITION: any session reading PI v10_15's rules #1, #6 or #10; the `status` of a verified-sources catalogue; a translation of a retired extraction; or a COMPLETE source with no DOI.
+ACTION: (1) Read eligibility from `is_eligible_source`, not from prose. (2) Do not rewrite a catalogue's `status` to the binary without the document in hand; read standing from `evidence_sources`. (3) Leave a translation of a retired figure in place; translate the refiled figure in its own row. (4) A COMPLETE source with no DOI records the outcome of a logged DOI search.
+DATE: 2026-12-14 — delegated resolutions, not an owner statement; each awaits a check by a different instance.
