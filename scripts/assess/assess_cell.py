@@ -1303,6 +1303,29 @@ def own(rec, confirmed_band=None):
     return confirmed_band or band(rec["tier"], rec["evidence_type"])
 
 
+def thin_extractions(conn, lens, extraction_ids):
+    """The figures among `extraction_ids` that reach this cell only through THIN links: for some lens the cell states,
+    every live link of the figure that carries that code (or a descendant, as `_lens_clause` counts) is basis `context`
+    with no `connection_ref_id`, so nothing recorded in the repository establishes the connection between the group and
+    the figure (owner 2026-12-14, OD-140; migration 171). Evidence of absence in the repository: a call for targeted
+    research and connection mining. A value only thin figures state takes the warning marker (`determine`)."""
+    ids = sorted(set(extraction_ids))
+    if not ids:
+        return set()
+    thin = set()
+    for c in LENS_ORDER:
+        if not lens.get(c):
+            continue
+        seen = {}
+        for eid, basis, conn_ref in conn.execute(
+                f"SELECT k.extraction_id, k.basis, k.connection_ref_id FROM v_live_lens_links k "
+                f"WHERE k.extraction_id IN ({','.join('?' * len(ids))}) AND k.{c} IN {dbcore.family_sql(conn, c)}",
+                (*ids, lens[c])):
+            seen[eid] = seen.get(eid, True) and basis == "context" and conn_ref is None
+        thin |= {eid for eid, only_thin in seen.items() if only_thin}
+    return thin
+
+
 def _confirmed_bands(conn, parameter_id, links, confirmer_anchors, lens, bands):
     """R39: each governing source's band under confirmation by study. One confirmed clause does
     not confirm the code (owner 2026-10-21): an unconfirmed row takes its source's own band
@@ -1774,6 +1797,10 @@ def determine(conn, parameter_id, lens, slug, note):
     # determination's provenance (`amend_extraction`); retiring the determination is how it is
     # re-determined. NOT guarded: a change of a source's verification_status, of a governing row's
     # comparator, and a finding row added after the answer was written.
+    # THIN (owner 2026-12-14, OD-140; migration 171): a figure in this cell only through contextual links that name no
+    # connecting source. Reported for every cell, as research owed; and a source whose every stating figure is thin gives
+    # the shown value the warning marker in place of its circle (tier-system section 5: a thin basis takes the warning).
+    thin = thin_extractions(conn, lens, [l["extraction_id"] for l in links if l["in_lens"]])
     marker = None
     if state in ("stated", "provisional"):
         by_ref = {r["ref_id"]: r for r in recs}
@@ -1785,6 +1812,9 @@ def determine(conn, parameter_id, lens, slug, note):
             if not basis:
                 raise AssertionError("engine defect: a value is shown that no governing row states")
             marks = {g: own(by_ref[g], confirmed[g]) for g in basis}
+            marks = {g: (EvidenceMarker.WARNING if m is not None
+                         and all(e in thin for e in stating_ids if _ref_of[e] == g) else m)
+                     for g, m in marks.items()}
             blocked = []
             unverified = [g for g, m in marks.items() if m is None]
             if unverified:
@@ -1810,6 +1840,9 @@ def determine(conn, parameter_id, lens, slug, note):
         else:
             basis = [g for g in governing if _verified(by_ref[g])]
             mark = floor_mean([confirmed[g] for g in basis] or [EvidenceMarker.WEAK])
+            _figs = [l["extraction_id"] for l in links if l["in_lens"] and l["ref_id"] in basis]
+            if _figs and all(e in thin for e in _figs):
+                mark = EvidenceMarker.WARNING
         if regulatory_stratum_only and basis and all(g in wholly_confirmed for g in basis):
             regulatory_stratum_only = 0
             tier_basis = tier_basis.replace("(regulatory_stratum_only)", "(confirmed_by_study)")
@@ -1818,6 +1851,8 @@ def determine(conn, parameter_id, lens, slug, note):
     return {
         "links": links,
         "marker": marker,
+        # Research owed (OD-140): the figures in this cell that no recorded source connects to its group.
+        "thin_extractions": sorted(thin),
         # Reported, never counted (`gather_extraction_links` says why on each row):
         "skimmed_findings": [l["extraction_id"] for l in links if l["left_out"] == "skimmed"],
         "skimmed_finding_refs": sorted({l["ref_id"] for l in links if l["left_out"] == "skimmed"}),
@@ -2556,7 +2591,7 @@ def main():
                         "tier_basis", "governing_refs", "supporting_refs", "code_floor_only",
                         "regulatory_stratum_only", "rests_on_proxy_inference", "marker",
                         "excluded_not_publishable", "skimmed_findings", "skimmed_finding_refs",
-                        "n_findings_left_out",
+                        "thin_extractions", "n_findings_left_out",
                         "has_unverified_sources",
                         "all_sources_disqualified", "derivation_sha", "n_sources",
                         "n_extractions_in_lens", "n_extractions_outside_lens", "unkeyed_models",
@@ -2615,6 +2650,10 @@ def main():
             print(f"    skimmed finding(s) left out of direction: extraction(s) "
                   f"{r['skimmed_findings']} of {', '.join(r['skimmed_finding_refs'])}; a dedicated "
                   f"reading is owed, per source: {scan_command(r['parameter_id'])}")
+        if r["thin_extractions"]:
+            print(f"    thin (owner 2026-12-14, OD-140): extraction(s) {r['thin_extractions']} reach this cell only by "
+                  f"contextual links naming no source that connects the group to the figure; a targeted search and "
+                  f"connection mining are owed, and a recorded connection is written with add-lens-link --connection-ref")
     print(f"\n{len(report)} cell(s) determined; SQL artifact: {args.emit_sql}\n"
           f"COMMITTED into {args.db} — those rows are in that scratch DB now, and\n"
           f"emit_batch_sql.py captures them from there. Applying the artifact AS WELL\n"

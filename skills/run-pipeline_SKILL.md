@@ -256,13 +256,18 @@ with its own warrant on another basis retires the context link in the same call;
   an identity link for each group you judge the value serves.* If the clause names the users, the function or the need,
   use `named_in_text`; if its heading names the group, `heading` (OD-31); otherwise `--lens-basis context`, with
   `--lens-basis-text` the source's words that state the context and `--lens-basis-reason` your judgment
-  (`add-lens-link --basis context --basis-text ... --basis-reason ...` for a stored figure). `context` is refused below
-  tier 4. Read the context from what you already hold: the clause and its heading (`--claim-text`, `--source-section`),
+  (`add-lens-link --basis context --basis-text ... --basis-reason ...` for a stored figure). `context` is open to a
+  figure of any tier (owner 2026-12-14: `grep -n -F "Owner answers 2026-12-14 (third)" references/project-standards.md`):
+  every recorded figure is read against every group it may affect. Where a recorded source establishes the connection
+  between the group and the figure, name it (`--lens-connection-ref REF`, or `--connection-ref` on `add-lens-link`);
+  without one the link is **thin**: nothing in the repository connects them, the value it alone carries takes `⚠`, the
+  determination engine names it among its thin figures, and it is a call for a targeted search and connection mining. Read the context from what you already hold: the clause and its heading (`--claim-text`, `--source-section`),
   the source's scope, application or purpose clause (its saved file), the building type or use and interior or exterior
   (`--setting`), and the jurisdiction (`evidence_sources.jurisdiction`: it locates the code and gives no lens).
   **The proposals are where you start, never where you stop.** Before writing, `add-extraction` and `add-lens-link`
   print the groups the maps (`identity_icf_map`, and the b/d rows of `access_need_icf` for a need) tie to the ICF codes
-  and needs on the figure, each with its confidence, mechanism and provenance, and each need's own registry text, and
+  and needs on the figure, each with its confidence, mechanism and provenance, the live `identity_need_icf` triples
+  naming those codes or needs with their state (pending ones too: the owner corrects the crosswalk later), and each need's own registry text, and
   their JSON result lists the groups proposed beside the groups written. Read them as the owner's "populations still get
   coded as a result": confirm each group the clause serves and write it, by `context` with your reason; leave out a
   group the clause does not serve, however high the map's confidence (one activity code can propose several groups:

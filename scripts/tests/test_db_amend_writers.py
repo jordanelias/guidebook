@@ -2313,12 +2313,15 @@ try:
            and "protruding" in skill126 and "Overridden where the clause names another group" in skill126,
            f"rc={r03_.returncode} {out_of(r03_)[-250:]!r} links={links03}")
 
-    # T126-04: context below tier 4 is refused, naming the sixteenth set; nothing is written.
+    # T126-04: context is accepted on a source of any tier (owner 2026-12-14, OD-140: "Remove this tier limit"); a
+    # source below tier 4 takes one figure with one context link, as a code source does.
     nf4, nl4 = n_figures(), n_links_now()
-    r04_, fig04_, _ = t126_add(grey126, T126_CLAUSE, "--icf", reach126, *CTX("mounted at a height"))
-    record("T126-04", "basis context on a source below tier 4 is refused naming the sixteenth set, and writes nothing",
-           r04_.returncode != 0 and "sixteenth set" in out_of(r04_) and n_figures() == nf4 and n_links_now() == nl4,
-           f"rc={r04_.returncode} {out_of(r04_)[-250:]!r}")
+    r04_, fig04_, _ = t126_add(grey126, T126_CLAUSE, "--icf", reach126, *CTX("mounted at a height"),
+                               section="TASK-FIXTURE T126 any tier")
+    links04, _ = t126_links(fig04_) if fig04_ else (None, None)
+    record("T126-04", "basis context on a source below tier 4 is accepted, writing one figure and one context link",
+           r04_.returncode == 0 and fig04_ and n_figures() == nf4 + 1 and n_links_now() == nl4 + 1
+           and links04 and [r[3] for r in links04] == ["context"], f"rc={r04_.returncode} {out_of(r04_)[-250:]!r}")
 
     # T126-05: context with a blank or missing reason is refused; a reason beside another basis is refused.
     def ll126(*extra):
@@ -2390,7 +2393,7 @@ try:
     # (migrate_db.build_plan / rebuild_from_migrations) of every step before the migration, in a temp directory; the
     # migration is then applied to a copy, and every row of extraction_lens_links is compared column by column (the
     # parent's columns), basis_reason must be NULL on every row, and the view must carry it after basis_text. The
-    # canonical database is checked for the same column shape.
+    # canonical view is checked to begin with the same columns (migration 171 appends connection_ref_id after them).
     import contextlib
     import io
     import migrate_db as _mdb9                                         # noqa: E402
@@ -2454,7 +2457,7 @@ try:
         ok9 = (len(want9) > 0 and want9 == got9 and nonnull9 == 0 and seq9[0] == seq9[1]
                and all(n > 0 for n in spread9) and vwant9 == vgot9 and idx9[0] == idx9[1] and len(idx9[0]) > 0
                and "basis_reason" in vcols9 and vcols9.index("basis_reason") == vcols9.index("basis_text") + 1
-               and len(set(live9)) == 1 and ccols9 == vcols9)
+               and len(set(live9)) == 1 and ccols9[:len(vcols9)] == vcols9)
         detail9 = (f"view rows equal={vwant9 == vgot9}, indexes equal={idx9[0] == idx9[1]}, spread {spread9}; "
                    f"parent rows {len(want9)}, migrated rows {len(got9)}, equal={want9 == got9}, basis_reason set "
                    f"{nonnull9}, seq {seq9}, view {vcols9}, live {live9}, canonical view {ccols9}")
@@ -2834,6 +2837,46 @@ try:
            m34 and marker34 and ids34(m34.group(2)) == marker34 and int(m34.group(1)) == len(marker34)
            and ids34(m34.group(4)) == carried34 and int(m34.group(3)) == len(carried34),
            f"want {len(marker34)}/{len(carried34)} line {line34[:300]!r}")
+
+    # T126-35 to T126-38 (owner 2026-12-14, OD-140; migration 171): a context link may name the source that records the
+    # connection between the group and the figure; without one the link is thin. The crosswalk's triples propose.
+    def conn_of(fig):
+        return q("SELECT connection_ref_id FROM v_live_lens_links WHERE extraction_id=? AND basis='context'", fig)
+    nl35 = n_links_now()
+    r35 = run_cli("add-lens-link", "--extraction-id", str(fig04_ or 0), "--identity", wheel126, "--basis",
+                  "named_in_text", "--basis-text", "Controls", "--connection-ref", other126, "--session", S)
+    r36 = run_cli("add-lens-link", "--extraction-id", str(fig04_ or 0), "--identity", wheel126, "--basis", "context",
+                  "--basis-text", "mounted at a height", "--basis-reason", T126_REASON, "--connection-ref",
+                  "REF-NO-SUCH-T126", "--session", S)
+    record("T126-35", "a connection source beside a basis other than context, or naming no evidence source, is refused and "
+           "writes nothing", r35.returncode != 0 and r36.returncode != 0 and "context" in out_of(r35)
+           and "REF-NO-SUCH-T126" in out_of(r36) and n_links_now() == nl35,
+           f"{out_of(r35)[-200:]!r} | {out_of(r36)[-200:]!r}")
+    r37 = run_cli("add-lens-link", "--extraction-id", str(fig04_ or 0), "--identity", wheel126, "--basis", "context",
+                  "--basis-text", "mounted at a height", "--basis-reason", T126_REASON, "--connection-ref", other126,
+                  "--session", S)
+    try:
+        res37 = json.loads(r37.stdout)
+    except ValueError:
+        res37 = {}
+    record("T126-36", "add-lens-link --connection-ref stores the source on the context link and reports it not thin; a "
+           "context link written without one is reported thin",
+           r37.returncode == 0 and res37.get("connection_ref_id") == other126 and res37.get("thin") is False
+           and (other126,) in conn_of(fig04_) and (None,) in conn_of(fig04_), f"{out_of(r37)[-250:]!r} {conn_of(fig04_)}")
+    r38, fig38, _ = t126_add(grey126, T126_KNEE, "--icf", clear126, *CTX("knee clearance"), "--lens-connection-ref",
+                             code126, section="TASK-FIXTURE T126 connection")
+    record("T126-37", "add-extraction --lens-connection-ref stores the connection on the figure's context link",
+           r38.returncode == 0 and fig38 and conn_of(fig38) == [(code126,)], f"{out_of(r38)[-250:]!r}")
+    if need126 and wheel126:
+        w("INSERT INTO identity_need_icf (identity_code, need_code, icf_code, state, warrant, created_at, "
+          "created_by_session) VALUES (?, ?, ?, 'pending', 'TASK-FIXTURE T126-38', '2026-01-01 00:00', ?)",
+          wheel126, need126, clear126, S)
+    r39, _, _ = t126_add(grey126, T126_KNEE, "--icf", clear126, "--lens-basis", "named_in_text",
+                         "--lens-basis-text", "Knee clearance", section="TASK-FIXTURE T126 triple")
+    record("T126-38", "a live identity_need_icf triple naming the figure's ICF code is printed among the proposals with "
+           "its state, though pending", need126 and r39.returncode == 0
+           and f"identity_need_icf triple ({wheel126}, {need126}, {clear126}), state pending" in r39.stderr,
+           f"{r39.stderr[-300:]!r}")
 
     # G. THE MARKER IS A CACHE OVER `confirms` EDGES, so an edge aimed at a row a LIVE PROXY
     # determination is governed by is refused (dbcore.live_determinations_linked), through both
