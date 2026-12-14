@@ -28,7 +28,7 @@ print([r[1] for r in con.execute("PRAGMA table_info(evidence_sources)")])
 ```
 
 The list that stood here named four columns that **do not exist** — `authors`,
-`year`, `title`, `doi_less_key` — and told you to "use `authors` and `tier`". Any  <!-- [RETIRED-VOCAB-OK] -->
+`year`, `title`, doi_less_key — and told you to "use `authors` and `tier`". Any  <!-- [RETIRED-VOCAB-OK] -->
 query written from it failed. The names that matter for a bibliography:
 
 | You want | The column is |
@@ -43,7 +43,7 @@ query written from it failed. The names that matter for a bibliography:
 `tier` and `evidence_type` are as named and are **orthogonal** — a tier is not a
 type. There is no `surname`, `journal` or `evidence_tier` column.
 
-`doi_less_key` was a derived dedup key; it was dropped from the schema and has no  <!-- [RETIRED-VOCAB-OK] -->
+doi_less_key was a derived dedup key; it was dropped from the schema and has no  <!-- [RETIRED-VOCAB-OK] -->
 successor column. Deduplicate by DOI first, then by any other stable identifier,
 then by normalised title.
 

@@ -321,7 +321,7 @@ For every confirmed Tier 1–2 source found in Steps 1–3: invoke `citation-min
 
 **Non-English sources found in Steps 1–3 are not DOI-gated for citation-mining purposes.** citation-miner §2's non-DOI sub-protocol (fetch the actual document — browsing the site if you land on an org homepage first — and read its own reference list) applies regardless of language; do not skip citation-mining a source just because it lacks a DOI or isn't in an international index. Conversely, do not expect citation-miner's CrossRef/Semantic-Scholar connector path to *discover* non-English sources on its own — that path is structurally English-dominant (see citation-miner §6a). This skill's native-language search (Step 1–3 above) remains the primary mechanism for genuine non-English discovery; citation-miner mines outward from what this skill already found.
 
-**Step 5 — `db.py log-search` (each query, as it is run; `research-log-manager` was retired 2026-12-05)**  
+**Step 5 — `db.py log-search` (each query, as it is run; the research-log-manager skill was retired 2026-12-05)**  
 
 Mandatory. Skipping is an error. LOG is blocked until pre-LOG completeness check passes (see below).
 

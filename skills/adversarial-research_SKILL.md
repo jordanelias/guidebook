@@ -132,7 +132,7 @@ findings, including when you find nothing.
    WHERE sr.ref_id <> e.ref_id;
    ```
 
-   `v_source_containment` was proposed and **not** built: `connections_produced` carries no
+   A view named v_source_containment was proposed and **not** built: `connections_produced` carries no
    per-connection direction, so a view over it would assert containment the data cannot support.
    Run the query; do not trust its absence.
 
@@ -215,7 +215,7 @@ python3 scripts/db.py add-population-match \
 ```
 
 > **A SECOND ROW FOR THE SAME (ref_id, population) IS NOT AN ERROR AND IS NOT REFUSED.**
-> `DR-2026-08-19` §7: an adversarial pass that re-grades blind lands its DISSENTING
+> `decisions/DR-2026-08-19-research-restart-operative-instrument.md` §7: an adversarial pass that re-grades blind lands its DISSENTING
 > grade as a second row distinguished by `created_by_session`, and divergent grades
 > **read as a contest**. That is the mechanic this skill exists to run. `source_ref` is
 > written from `--ref-id` automatically -- it is a dual home the CLI cannot remove
@@ -239,7 +239,7 @@ Before claiming a citation supports a recommendation:
 4. If unverifiable: do NOT claim citation supports the recommendation. Set
    `verification_status='UNVERIFIED'` with `verification_disposition='CLOSED'` and a
    `verification_closure_reason` (`not-found-after-search` or `disputed-existence`), and
-   treat as no evidence. (`UNVERIFIABLE` was never in the vocabulary — before D-0157 or
+   treat as no evidence. ("UNVERIFIABLE" was never in the vocabulary — before D-0157 or
    after it. The binary is VERIFIED / UNVERIFIED; why the pursuit stopped goes in the
    reason column.)
 
