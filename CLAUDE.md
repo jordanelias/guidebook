@@ -104,6 +104,8 @@ text for meaning**, which is where attestations have actually caught deviations.
 **3. Never write `data/guidebook.db` directly.** Migrations only:
 `scripts/emit_data_migration.py` → `scripts/migrate_db.py`. Append-only and immutable once
 committed — fix forward with a compensating migration.
+**AMENDED 2026-12-07** (owner): "spot repairs can touch canonical database though? we just have to log what we spot repaired to pass on for future tool correction".
+Read that ledger entry (`references/project-standards.md`) before a spot repair; its route and its log file are the recorder's reading, unratified.
 → Enforced by `migration_reproducibility` (blocking), **which compares row COUNTS only** — an UPDATE
 is invisible to it. `migration_reproducibility_deep` compares every row and is **advisory**.
 

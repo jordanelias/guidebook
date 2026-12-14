@@ -9,17 +9,17 @@ Do this before the first Bash call of a batch (CLAUDE.md §1); `/orient` is how 
 this session's commands append to a merged PR's record — measured twice in this
 repository, most recently 2026-09-18.
 
-**`CURRENT` holds the DB SESSION STEM** (`session_YYYY-MM-DD-<slug>`), not a bare
+**`scratchpad/CURRENT` holds the DB SESSION STEM** (`session_YYYY-MM-DD-<slug>`), not a bare
 branch slug. Batches 11–15 wrote branch slugs and their rows were stamped
 `session_2026-09-18-research-batch-15-...` — a mismatch that scopes any check reading
-`CURRENT` (e.g. `adversarial_pass_recorded`, RC4) to zero rows while reporting green.
+`scratchpad/CURRENT` (e.g. `adversarial_pass_recorded`, RC4) to zero rows while reporting green.
 
-**THE FOLDER NAME AND `CURRENT`'S CONTENT MUST BE IDENTICAL, not just similar.**
-`.claude/hooks/record-command.py` only honours `CURRENT` when
-`scratchpad/<CURRENT's content>` is a real directory; otherwise it falls back to a
+**THE FOLDER NAME AND `scratchpad/CURRENT`'S CONTENT MUST BE IDENTICAL, not just similar.**
+`.claude/hooks/record-command.py` only honours `scratchpad/CURRENT` when
+`scratchpad/<its content>` is a real directory; otherwise it falls back to a
 same-harness-sid guess that can misfile the whole command log into an unrelated past
 session's folder (measured 2026-09-27, ~30 minutes of commands lost into a stale
-directory after a session changed `CURRENT` to the stem without renaming its folder to
+directory after a session changed `scratchpad/CURRENT` to the stem without renaming its folder to
 match). Create the folder AS the stem from the start — never a bare slug — so there is
 no window where they disagree:
 
@@ -31,8 +31,8 @@ echo "$STEM" > scratchpad/CURRENT
 cat scratchpad/CURRENT
 ```
 
-Never rename the folder or change `CURRENT` on its own: change both in one action
-(CLAUDE.md section 7), so the hook never meets a `CURRENT` that names no folder.
+Never rename the folder or change `scratchpad/CURRENT` on its own: change both in one action
+(CLAUDE.md section 7), so the hook never meets a `scratchpad/CURRENT` that names no folder.
 
 **Record the session kind (RC6).** Say, in your first status update, whether this is a
 **research session** (writes rows only — evidence, judgment, synthesis) or a **tooling

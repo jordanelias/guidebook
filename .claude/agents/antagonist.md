@@ -21,7 +21,7 @@ proposing the fix is how a critic talks itself into accepting the thing.
    id in the wrong form (`.md` where the DB holds a bare stem) scopes a gate to
    zero rows and reports green.
 2. **A number that could be wrong tomorrow with nothing going red.** Literals,
-   thresholds, `min_items`, lists, globs, and sentences of prose restating a
+   thresholds, a min_items floor, lists, globs, and sentences of prose restating a
    checked value. Prose callers are swept by no gate at all. Recompute every
    figure you are asked to accept.
 3. **A claim the artifact does not support.** Read the artifact, not the summary
