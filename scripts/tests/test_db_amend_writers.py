@@ -3121,12 +3121,12 @@ try:
         PAIR24 = q("SELECT p.slug, p.language, p.jurisdiction FROM v_coverage_priority p "
                    "JOIN base_jurisdictions b ON b.jurisdiction_code = p.jurisdiction "
                    "WHERE b.kind='country' ORDER BY p.slug, p.jurisdiction, p.language LIMIT 1")
-        # A real dated, non-delegated heading found once that does not name ADM: for the CLI cases,
+        # A real dated owner heading (the only kind the verb takes as an approval) found once, that does not name ADM: for the CLI cases,
         # which read the real ledger (a subprocess cannot be given the fixture ledger below).
         REAL_H = next((l[3:].strip() for l in reversed(
             (REPO / "references" / "project-standards.md").read_text(encoding="utf-8").splitlines())
             if l.startswith("## ") and _re24.search(r"\d{4}-\d{2}-\d{2}", l)
-            and not l[3:].startswith(dbcore.LEDGER_DELEGATED_PREFIX)
+            and l[3:].startswith(dbcore.LEDGER_OWNER_PREFIX)
             and dbcore.ledger_heading_count(l[3:].strip()) == 1
             and ADM and not dbcore.ledger_entry_names(l[3:].strip(), ADM)), None)
         record("T024-00", "the probes exist: two owed codes the vocabulary refused, a real ledger "
@@ -3938,9 +3938,20 @@ try:
                and q("SELECT quantity_kind FROM base_parameters WHERE parameter_id=?", p1)[0][0] == kinds83[0], r_again)
         db.retire_parameter(p2, "TASK-FIXTURE T083: a retired parameter", S)
         r_ret = refusal(spk, p2, kinds83[0], S, **W83)
-        db.merge_parameter(p3, free_p[3] if len(free_p) > 3 else p1, "TASK-FIXTURE T083: a merged parameter", S)
-        surv = q("SELECT merged_into FROM base_parameters WHERE parameter_id=?", p3)[0][0]
-        r_mer = refusal(spk, p3, kinds83[0], S, **W83)
+        # The merged probe is found by dry run, as T079-20 finds its pair: merge-parameter refuses a parameter that holds
+        # rows in a table with no notes column, and which parameters hold such rows moves with every research batch.
+        def mergeable83(a, b):
+            try:
+                return bool(db.merge_parameter(a, b, "TASK-FIXTURE T083: dry run", S, dry_run=True))
+            except Refusal:
+                return False
+        pair83 = next(((a, b) for a in free_p[2:] for b in [p1] + free_p[2:] if a != b and mergeable83(a, b)), None)
+        surv = r_mer = None                      # no mergeable probe on the copy: T083-04 fails below and prints why
+        if pair83:
+            p3 = pair83[0]
+            db.merge_parameter(*pair83, "TASK-FIXTURE T083: a merged parameter", S)
+            surv = q("SELECT merged_into FROM base_parameters WHERE parameter_id=?", p3)[0][0]
+            r_mer = refusal(spk, p3, kinds83[0], S, **W83)
         gated = q("SELECT g.parameter_id FROM determination_gates g JOIN base_parameters p USING (parameter_id) "
                   "WHERE g.resolved_at IS NULL AND p.status='active' AND p.quantity_kind IS NULL ORDER BY 1 LIMIT 1")
         r_gate = refusal(spk, gated[0][0], kinds83[0], S, **W83) if gated else "SKIPPED-NO-FIXTURE"

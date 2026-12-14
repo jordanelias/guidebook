@@ -99,14 +99,16 @@ exempt_paths:
   # itself an occurrence. Added 2026-09-03 with the .ignore entry, whose header
   # states that every path it hides is already adjudicated on this list.
   - "transcripts/**"               # verbatim agent transcripts, append-only
-  # A verbatim log of the shell commands a session ran (and, since 2026-10-01, its
-  # WebSearch queries and WebFetch URLs). Same class as a search log: it preserves
-  # what was typed. Added 2026-08-24, when the M5 author sweep
-  # turned this check red — not because any live surface used `doi_less_key`, but
-  # because the sweep had GREPPED for it to prove no live surface did, and the
-  # grep was logged. Unexempted, the check punishes the act of verifying it, and
-  # every future session that searches for a retired term reddens it again.
-  - "scratchpad/**/commands.jsonl" # verbatim shell-command, web-search and web-fetch logs
+  # A committed session scratchpad is that session's working record (CLAUDE.md rule 6):
+  # command logs, captured check output, grep sweeps, censuses, verbatim extracts. It
+  # carries the session's name and date in its path, as `sessions/**` does, and is
+  # never a standing instruction. A session that greps for a retired term to prove no
+  # live surface uses it, or captures this check's own printed lines, records the term;
+  # editing that record to go green would falsify what was run. Widened 2026-12-14
+  # from the two globs that held the same reasoning for `commands.jsonl` (2026-08-24)
+  # and `baseline/**` (2026-08-25); `git log -p` on this file has their accounts.
+  # Count what it covers: `--max-per-entry 100000` with this line removed.
+  - "scratchpad/**"                # session working records, committed per rule 6
   # THIRD-PARTY BYTES, AND THE MOST DANGEROUS OMISSION ON THIS LIST UNTIL 2026-09-11.
   # Retrieval payloads are what a publisher, Crossref, PubMed or WHO actually sent.
   # A retired term inside one is never this project's USE of it -- RV-010
@@ -120,15 +122,6 @@ exempt_paths:
   # bytes received. A gate that pressures a session to alter those bytes attacks the
   # defence. Same class as the verbatim logs above; stronger reason.
   - "retrieval-log/**"             # verbatim third-party payloads; NEVER editable
-  # Verbatim CAPTURED OUTPUT of the checks themselves. Same class as the command
-  # log above and found the same way: on 2026-08-25 the owner directive to commit
-  # scratchpads landed a baseline capture of `run_checks.py --all`, and this check
-  # read its OWN printed line -- `ok RV-017 ... 'db_meta.schema_version' (0
-  # occurrence(s))` -- as a live occurrence. A check that reddens because it was
-  # RUN AND RECORDED is measuring the recording, not the repository. Editing the
-  # capture to satisfy it would falsify what the tool actually printed, which is
-  # the whole reason the capture exists.
-  - "scratchpad/**/baseline/**"    # verbatim captured check output
   - "workplan/_superseded/**"      # superseded by definition
   # A DATED workplan records a plan as it stood on that date, exactly as a dated
   # audit records findings as they stood. Rewriting `audit.yml` inside a
@@ -417,7 +410,6 @@ entries:
       - "governance/co1-operational.md"           # ditto
       - "skills/integrity-protocol_SKILL.md"      # narrates the incident as a lesson
       - "skills/gap-driven-mining_SKILL.md"
-      - "skills/reasoning-doc-citations_SKILL.md"
       # B — the token is still correct here
 
   - id: RV-013
@@ -442,7 +434,6 @@ entries:
       - "governance/co1-operational.md"           # ditto
       - "skills/integrity-protocol_SKILL.md"      # narrates the incident as a lesson
       - "skills/gap-driven-mining_SKILL.md"
-      - "skills/reasoning-doc-citations_SKILL.md"
       # B — the token is still correct here
 
   - id: RV-014
@@ -470,7 +461,6 @@ entries:
       - "governance/co1-operational.md"           # ditto
       - "skills/integrity-protocol_SKILL.md"      # narrates the incident as a lesson
       - "skills/gap-driven-mining_SKILL.md"
-      - "skills/reasoning-doc-citations_SKILL.md"
       # B — the token is still correct here
 
   - id: RV-015
@@ -495,7 +485,6 @@ entries:
       - "governance/co1-operational.md"           # ditto
       - "skills/integrity-protocol_SKILL.md"      # narrates the incident as a lesson
       - "skills/gap-driven-mining_SKILL.md"
-      - "skills/reasoning-doc-citations_SKILL.md"
       # B — the token is still correct here
 
   - id: RV-016
@@ -524,7 +513,6 @@ entries:
       - "governance/co1-operational.md"           # ditto
       - "skills/integrity-protocol_SKILL.md"      # narrates the incident as a lesson
       - "skills/gap-driven-mining_SKILL.md"
-      - "skills/reasoning-doc-citations_SKILL.md"
       # B — the token is still correct here
 
   - id: RV-018

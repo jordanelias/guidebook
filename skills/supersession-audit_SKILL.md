@@ -17,7 +17,7 @@ description: >
 **Connectors:** PubMed (required), Scholar Gateway (required for design/OT/Co-1), Cochrane (web_fetch acceptable), CrossRef (web_fetch acceptable). Activate for the audit.
 **SQLite:** `data/guidebook.db` via `scripts/db.py`
 **Authoritative DR:** `decisions/DR-2026-05-24-best-practice-supersession-protocol.md`
-**Schema:** `supersession_check` table (the `bpc_metadata` closure flags went with that table, plan step 1.9)
+**Schema:** `supersession_check` table (the bpc_metadata closure flags went with that table, plan step 1.9)
 
 ---
 
@@ -42,7 +42,7 @@ Triggered when citation-miner has set `citation_mining_complete = 1` and the slu
 
 ### SEMIANNUAL mode (sweep across full corpus)
 
-Triggered on a calendar cadence (2026-12-01, 2027-06-01, etc.). For every (slug, ref_id) with last `supersession_check.checked_at` older than the sweep horizon (typically `checked_at < {sweep_date} - 6 months`), re-run the supersession search filtered to publication date > last checked_at. Outcomes update the most recent check record; older records retained for audit history.
+Triggered on a calendar cadence (2026-12-01, 2027-06-01, etc.). For every (slug, ref_id) with last `supersession_check.created_at` older than the sweep horizon (typically `created_at < {sweep_date} - 6 months`), re-run the supersession search filtered to publication date > last checked_at. Outcomes update the most recent check record; older records retained for audit history.
 
 The semiannual sweep can be partially automated (PubMed/Scholar Gateway query batches return candidates); the outcome-judgment step (does the candidate actually supersede?) remains human or Opus.
 

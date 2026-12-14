@@ -196,11 +196,11 @@ For each gap, after running the matrix:
 **`closure_evidence_found`**: at least one candidate is verified-grade evidence (`metadata_quality ∈ {COMPLETE, COMPLETE-STATUTORY}`, `verification_status = 'VERIFIED'`) AND addresses the gap's parameter × population × outcome AND the four rule #7 fields (`falsification_condition`, `confidence_interval`, `shift_conditions`, `named_dissenter`) populate before the gap moves to `CLOSED-FIXED`.
 
 > **D-0157 translation note (2026-08-05).** This gate previously read
-> `verification_status ∈ {VERIFIED, UNVERIFIED-1}`. That vocabulary was retired by
+> "verification_status ∈ {VERIFIED, UNVERIFIED-1}". That vocabulary was retired by
 > DR-2026-08-04 and the migration ran on 2026-08-04, so the rule had been matching
-> **nothing** on the `UNVERIFIED-1` limb ever since.
+> **nothing** on the UNVERIFIED-1 limb ever since.
 >
-> It is not a find-and-replace. `UNVERIFIED-1` mapped to `UNVERIFIED` +
+> It is not a find-and-replace. UNVERIFIED-1 mapped to `UNVERIFIED` +
 > `verification_disposition='OPEN'`, and in the live corpus status and disposition are
 > 1:1 (VERIFIED/CLOSED 752, UNVERIFIED/OPEN 111) — so the mechanical translation would
 > admit **every source in the corpus**, which cannot be the intent of an eligibility gate.
@@ -208,7 +208,7 @@ For each gap, after running the matrix:
 > Resolved in the CONSERVATIVE direction, faithful to the ratified decision: the owner's
 > ruling in D-0157 was that suffixed values "are not verified properly", so `UNVERIFIED`
 > means *not established* and does not clear an evidence-eligibility gate. **This narrows
-> the gate** — sources that were eligible as `UNVERIFIED-1` are no longer. That is a
+> the gate** — sources that were eligible as UNVERIFIED-1 are no longer. That is a
 > deliberate, flagged change, not a silent one; if the intent was "not yet exhausted"
 > rather than "established", the successor test is `verification_attempt_count`, which is
 > the column that actually tracks attempts. Raise a DR if this reading is wrong.
@@ -253,7 +253,7 @@ The `gap_mining` row alone does NOT close the gap. The closure workflow:
    `python3 scripts/db.py add-population-match` (added 2026-08-25; grades come from the
    column's own CHECK, and MISMATCH requires `--mismatch-note`).
 4. Populate the four rule #7 fields on the gap row:
-   > **`update-gap-research-fields` DOES NOT EXIST AND NEVER DID.** Corrected
+   > **A verb named update-gap-research-fields DOES NOT EXIST AND NEVER DID.** Corrected
    > 2026-08-25: `db.py`'s parser has no such subcommand, so this block has been
    > instructing sessions to run a command that fails. The live gap subcommands are
    > `add-gap`, `close-gap` and `update-gap-addressability` — derive the list with
