@@ -9781,7 +9781,7 @@ Given in the same session as the two entries above, in reply to section 6 of `wo
 > 10 yes to both. almost always the country is the jurisdiction
 
 Readings, each the recorder's and unratified:
-1. **Scope.** A term is researched in a language or jurisdiction only where literature on it exists there, and the owner's priority set of jurisdictions and languages orders the work. [ASSUMPTION: the priority set is the P1+P2+P3 set already recorded (ledger 2026-10-30, item 7). OPEN: how "there is literature" is established for a pair, and whether a pair left out records why, so that an unsearched pair is not read as absence of evidence.]
+1. **Scope.** A term is researched in a language or jurisdiction only where literature on it exists there, and the owner's priority set of jurisdictions and languages orders the work. [ASSUMPTION: the priority set is the P1+P2+P3 set already recorded (ledger 2026-10-30, item 7). OPEN: how "there is literature" is established for a pair, and whether a pair left out records why, so that an unsearched pair is not read as absence of evidence.] [AMENDED 2026-12-14: how "there is literature" is established is reconciled by the owner in the third correction under "Owner answers 2026-12-14 (fourth)".]
 2. **Translation.** Machine translation is accepted for now. Whether a person reviewed a translation is recorded in a column: `translations.reviewed_by_kind` already holds `person`, `model` or `tool`, so nothing is built for this answer.
 3. **Determination.** "not so much a strict computation as a contextual adjudication", which the owner will likely vet for accuracy at the final stage. This touches the rule that a determination is computed, not written (`CLAUDE.md` §6, owner 2026-09-09), the glossary's **specification and determination**, and the design's specification card and section 2.6. [OPEN: how far it reaches. The owner's "it depends on what the specifications are" leaves open whether some determinations stay computed (for example a single measured quantity) while others are adjudicated, and whether an adjudicated one is written by an Opus-class model with its reasons recorded. Put to the owner on 2026-12-14; until answered, `CLAUDE.md` §6 is not edited and no determination is written by hand.]
 4. **When research ends.** Research on a cell ends when further searches stop finding anything new (saturation), not after a fixed set of searches.
@@ -9949,3 +9949,81 @@ Not an owner statement: the record of the tooling change the owner's answers ord
 3. `scripts/assess/assess_cell.py` names a cell's thin figures (`thin_extractions`, printed as owed research) and gives `⚠` in place of the circle to a source whose every figure stating the shown value is thin, and to a cell that shows no value whose every governing figure is thin. Consequence on the live database, measured 2026-12-14 by running the engine before and after on every cell holding a context link: 9 of 61 such cells move from `○` to `⚠` (parameters 3, 4, 5 and 9 in ICF d465 and in need A-REACH, and parameter 12 for MOB); no state changes; no live determination is stored, so no stored row changes. Where a thin source and another source state the same value, the markers differ, and the cell is refused under OD-92, as before for any difference of marker.
 4. `add-extraction` and `add-lens-link` print, among the proposals, each live `identity_need_icf` triple naming the figure's ICF codes or needs, with its state, pending ones included.
 Not changed: the omission warning and `scripts/audit/code_value_identity_audit.py` still examine only figures of tier 4 and above. [ASSUMPTION: widening them to every tier, after "all evidence … across all lenses", is a further change the answers did not order.]
+
+
+## Owner answers 2026-12-14 (fourth) — rigour for the solid circle; no priority for English; co-researchers as in academia; determination works from synthesis (OD-144 to OD-147)
+
+Given in the same session, after the premise check of the pipeline and each stage (`scratchpad/123452ba-c155-51b1-a02e-50b204295f90/premise-check-2026-12-14.md`), in reply to its owner questions. Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> Open the PR. I believe every thing you have asked for my decisions are covered by previous rulings and context. Academic rigour. Solid circles only for high tier evidence provided. English is not to be prioritized, ie a foreign language can decide an answer before English exists--and I expect all languages to exist for all specifications. Co-researchers as per academia. Determination/specification obviously works from syntheses as well given pipeline
+
+OD-144 STATUS: ANSWERED BY THE OWNER IN PART (the circle; what an answer shows when no direction of benefit is recorded is not stated, and stays OD-144's open half)
+OD-145 STATUS: ANSWERED BY THE OWNER (see the corrections below)
+OD-146 STATUS: ANSWERED BY THE OWNER IN PART (the test is "as per academia"; whether it is a condition of Co-1 standing, and whether REF-01084 keeps ●, are not stated)
+OD-147 STATUS: ANSWERED BY THE OWNER (that the determination works from syntheses; how far that reaches into the marker is not stated)
+OD-153: no status line of its own; the record answers it in part (OR-7 and answer 5 of "Owner answers 2026-12-14").
+
+Readings, each the recorder's and unratified:
+1. **The solid circle is for high-tier evidence that is provided** (OD-144, in part): `●` stands where T1, T2, Co-1 or Co-2 evidence is held for the value shown, as `governance/tier-system.md` §5 maps the tiers. Whether an answer that shows no value, because no direction of benefit is recorded, may carry `●` is OD-144's open half; no reading is made here.
+2. **English holds no priority, the book is presented in English, and everything is translated before it is used** (OD-145; corrected twice below). A non-English source may substantiate a specification as an English one may. Research on every topic is performed in every listed jurisdiction language, so evidence rows are not all English. Machine translation is accepted for now ("Owner answers 2026-12-14", answer 2), which bypasses a person's review; it is not stated to change OD-30 (a translation shown to a reader is reviewed by an Opus-class instance other than its translator). `CLAUDE.md`'s rule that the original stays beside every translated figure, and its showing of who translated and who reviewed, are not changed by this entry.
+3. **Co-researchers are credited as academia credits them** (OD-146): as named authors or, where the source names them as contributors, as acknowledged contributors, each with its source's own words. [ASSUMPTION: this is the convention of the field, not a new rule — basis: "as per academia".] Whether it is a condition of Co-1 standing, and what follows for REF-01084, go to a delegated adjudicator under the owner's route.
+4. **The determination works from syntheses** (OD-147). [reading, unratified: the engine's computed convergence, and recorded conflicts and connections where there are any, are inputs to what the determination shows; the marker stays by the tier of the evidence (OD-137, OD-136(2), `governance/tier-system.md` §5), and convergence shows most common practice, not best practice (2026-11-14).]
+5. **OD-143 and OD-148 to OD-156 were not answered by number.** The owner's statement is that previous rulings and context cover them. Where each is covered is applied in `governance/owner-rulings-guide.md` §4, with the rulings cited; this ledger holds no second copy. What no ruling reaches stays open there: OD-144's second half and OD-152's display half.
+CONDITION: any session computing or rendering a marker, judging a figure, rendering a specification, crediting co-researchers, or planning the changes the premise check listed.
+ACTION: (1) None built here. (2) Treat the readings above as unratified. (3) The maintainer's fixes in the premise-check report that these answers support are tooling changes for tooling-only PRs (`CLAUDE.md` rule 10): refuse judgment of a non-English figure that has no current translation; the engine reading recorded conflicts and connections. A value-less answer shown at `●` waits on OD-144's open half.
+DATE: 2026-12-14 — owner answers, in session.
+
+**Correction, same session (the owner, on reading the recorder's reading 2).** The recorder had read "I expect all languages to exist for all specifications" as a specification rendered in every language. Quoted verbatim:
+
+> No, the project is presented in English. What I mean is that I expect our research for every topic to have been performed in all listed jurisdiction languages and accordingly for our evidence to have rows that may not be English
+
+Reading, the recorder's and unratified: the book is in English; what exists in every listed language is the research, so that a topic's evidence includes rows in each of the jurisdiction languages listed for it, and a row may be non-English. [ASSUMPTION: "listed jurisdiction languages" means the language–jurisdiction pairs held in `lang_jur_map` and in scope (`scope_status`) — basis: the word "listed"; the tension with "only where there is literature" is reconciled by the owner in the third correction below.]
+
+**Second correction, same session (the owner, on reading the recorder's summary of the premise check).** The recorder had reported "Translation runs before judgment" (2026-11-20) as sitting against "a foreign language can decide an answer before English exists", and read the second as allowing an untranslated figure to govern an answer. Quoted verbatim:
+
+> I thought you were questioning whether a non-English source could substantiate a specification. Yes, everything needs to be translated in order to be usable.
+
+Reading, the recorder's and unratified: the two statements do not conflict. A non-English source substantiates a specification on equal footing with an English one (no priority for English), and every figure is translated before it is used, so translation runs before judgment (2026-11-20) stands. The sentence of 2026-12-14 "a foreign language can decide an answer before English exists" is read as saying that non-English evidence is not disfavoured, not that an untranslated figure may govern. The premise check's finding that a non-English figure can be judged before any rendering exists (judgment J1; pipeline L5) therefore stands as a departure. Machine translation is accepted for now (answer 2 of "Owner answers 2026-12-14"); whether a person reviewed it is recorded, not required; the review OD-30 requires, by an Opus-class instance other than the translator, is not stated to be waived.
+
+**Third correction, same session (the owner, reconciling "only where there is literature" with research "in all listed jurisdiction languages").** Quoted verbatim:
+
+> If research has been exhausted in all languages/jurisdictions and literature is not surfaced, then this applies. Otherwise it is a call to perform more research
+
+Reading, the recorder's and unratified: "only where there is literature" (OD-138; answer 1 of "Owner answers 2026-12-14", its reading 1 now marked amended) is a conclusion reached after search, not a rule that decides where to search. It applies to a topic only once research on it has been exhausted in all listed languages and jurisdictions and no literature has surfaced; until then, the absence of literature is a call to perform more research, and a pair not yet searched is not evidence that none exists. A pair scoped out of research (OD-04) stays out by that ruling and is not counted as searched.
+
+
+## Owner instructions 2026-12-14 (fifth) — the rulings guide, its use with the glossary, the throughlines, harmony, enforcement, the steelman audit
+
+Given in the same session. Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim, in the order given:
+
+> These PRs need to be ratified and merged if not already.
+> We then need to premise check/scope out our pipeline as a whole and by stage while working with glossary in context as well as high-level doctrine/etc.
+
+> Yes, take the 17 orphan codes to Opus
+
+> Please fan out across previous audits and PRs to create a high-level guide of my rulings to be used as a reference going forward to help you resolve these questions of the same type you keep asking. Ensure this guide is commensurate to most current Claude.md and doctrine etc. Opus to adjudicate, reconcile and orchestrate after collecting of rulings.
+> You may need to unshallow the repository. I expect there to be very prominent through lines and threads dating back to project start
+
+> Remember that this will be a supplement to doctrine, Claude.md, skill text, etc.
+> Please ensure that it will be used regularly alongside glossary for rigour.
+
+> Please identify throughlines, conceptual threads, frameworks
+
+> Perform steelman adversarial audit of work and rewrite as required. Do not discuss changes inline etc.
+
+> Ensure harmony within ecosystem, ie Claude.md and evidence and doctrine and mission and glossary and reference guide etc etc
+
+> ensure hooks/whatever is required for application and enforcement
+
+> We also need to address the premise check findings. Maybe that goes to another PR
+
+> Premise check findings can then be conditioned on a later PR after this one is merged so that we have the updated ecosystem for addressing those findings
+
+Readings, each the recorder's and unratified:
+1. The guide, `governance/owner-rulings-guide.md`, is a supplement: `CLAUDE.md`, `governance/`, skill text and any later owner statement win over it (rule 0).
+2. "Used regularly alongside glossary" is carried by pointers where the glossary is already read (`CLAUDE.md`, the glossary's head, `/orient`, the `premise-check` skill), a SessionStart reminder, a reminder before the question tool, and the registered check `owner_rulings_guide_audit` (every quotation in the guide must occur in a source; the pointers must remain). [ASSUMPTION: the owner's "hooks/whatever is required" licenses this much machinery over `CLAUDE.md` §8's minimum; nothing further is added.]
+3. The premise check's findings are addressed in a later PR, after this one is merged: tooling and research data apart (rule 10).
+4. "Do not discuss changes inline" is read as: make the corrections without narrating each in the reply, and report the result once at the end.
+CONDITION: any session putting a question to the owner, or editing a document the guide is meant to agree with.
+ACTION: (1) Before putting a question to the owner, look its type up in the guide. (2) Keep the guide's quotations exact: the check enforces it. (3) Where the guide and a document differ, the guide's §5c lists the difference; fix the document, never the guide's quotation.
+DATE: 2026-12-14 — owner instructions, in session.

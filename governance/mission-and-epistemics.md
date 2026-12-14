@@ -11,7 +11,7 @@
 
 ## Purpose
 
-The Guidebook for Accessible Built Environments equips designers, disabled people, occupational therapists, and policymakers with the questions they need to ask about how to design for accessibility depending on the circumstance.
+The Guidebook for Accessible Built Environments equips designers, disabled people, advocates, occupational therapists, and policymakers with the questions they need to ask about how to design for accessibility depending on the circumstance.
 
 It is not a prescription manual. It does not dictate values. It does not substitute for professional judgment. It is a thinking tool.
 
@@ -29,7 +29,7 @@ Audience priority is specified in `governance/audience-priority.md`. Summary:
 
 Conflict-resolution rules and content production implications are in the audience-priority document. This mission cross-references those rules; it does not duplicate them.
 
-The mission's claim on audience commitments is operational, not honorific: when content choices privilege one audience's reading flow, the audience-priority structure governs. The four named audiences appear in the Purpose statement above in the same order they are named in the doctrinal commitments below — the order is alphabetical-by-role within audiences-of-the-guidebook, not a priority claim.
+The mission's claim on audience commitments is operational, not honorific: when content choices privilege one audience's reading flow, the audience-priority structure governs. The named audiences and advocates (a reader role, owner 2026-12-04) appear in the Purpose statement above in the same order they are named in the doctrinal commitments below — the order is alphabetical-by-role within audiences-of-the-guidebook, not a priority claim.
 
 ---
 
@@ -37,13 +37,13 @@ The mission's claim on audience commitments is operational, not honorific: when 
 
 ### 1. Specifications serve questions; questions serve people; people are not uniform
 
-Every parameter exposes its within-population variability. Population codes are organizing scaffolding, not a description of any individual within the population. Within-population variation is shown as a first-class data dimension, not buried in narrative caveats. Co-occurring conditions are the norm, not the exception.
+Every parameter exposes its within-population variability. Disability-lens codes (identity, ICF, access need) are organizing scaffolding, not a description of any individual within the population. Within-population variation is shown as a first-class data dimension, not buried in narrative caveats. Co-occurring conditions are the norm, not the exception.
 
 ### 2. Best practice is graded by the evidence hierarchy — code consensus anchors it only at the weak band
 
 Best practice is anchored by Tier 1 primary research (OT-prioritized but **not** OT-exclusive — directly-relevant high-control non-OT primary research is admitted at Tier 1, per decision D-E), Co-1 lived experience, Tier 2 synthesis (systematic reviews / meta-analyses and named-organisation evidence-based standards), and Co-2 OT CPGs. Tier 3 lower-control primary clinical evidence is supporting, rarely the sole basis.
 
-Tiers 4–6 are a regulatory-baseline stratum: Tier 6 codes are the compliance floor, not the aspiration. **Amended 2026-07-21 (owner directive, Option A; `decisions/DR-2026-07-21-evidence-architecture-option-a-execution.md`):** a best-practice claim derived solely from code consensus — convergence across Tier 4–6 sources — is **not *in error*; it is a weak-band (○) best-practice claim** ("best practice as currently known"), valid only when flagged code-derived with the convergence-not-evidence caveat, never rendered unflagged or above the weak band. (An unflagged or above-weak-band code-consensus best-practice claim *is* still in error.) Convergence is informative (it tells us multiple jurisdictions adopted a value) but is not itself strong evidence: the jurisdictions may be wrong together, or reading from a shared pre-evidence floor that none has updated — which is exactly why the claim sits at the weak band, not why it is excluded.
+Tiers 4–6 are a regulatory-baseline stratum: Tier 6 codes are the compliance floor, not the aspiration. **Amended 2026-07-21 (owner directive, Option A; `decisions/DR-2026-07-21-evidence-architecture-option-a-execution.md`):** a best-practice claim derived solely from code consensus — convergence across Tier 4–6 sources — is **not *in error*; it is a weak-band (◐ or ○, `tier-system.md` §5) best-practice claim** ("best practice as currently known"), valid only when flagged code-derived with the convergence-not-evidence caveat, never rendered unflagged or above the weak band. (An unflagged or above-weak-band code-consensus best-practice claim *is* still in error.) Convergence is informative (it tells us multiple jurisdictions adopted a value) but is not itself strong evidence: the jurisdictions may be wrong together, or reading from a shared pre-evidence floor that none has updated — which is exactly why the claim sits at the weak band, not why it is excluded.
 
 The evidence hierarchy is operative throughout the guidebook; full schema is specified under §Epistemic commitments §Evidence hierarchy below.
 
@@ -58,7 +58,7 @@ This is a commitment about evidence types, not about operations. The project's p
 | Mode | Function | Resolution |
 |---|---|---|
 | Universal Mode | Universal Design / Code Compliance | Population-agnostic; fixed values |
-| Population Mode | Population-Informed Inclusive Design | Ranges; median as default |
+| Population Mode | Population-Informed Inclusive Design | Ranges; the most accommodating value (glossary **best practice**) |
 | Person Mode | Person-Specific Co-Design | The individual's own specific functional needs — their circumstances, capabilities, impairments, and comorbidities. OT co-design resolves the individual case; the design answers may be informed by a related disability population, but that population neither bounds nor defines the person |
 
 DAR (Design for Adaptable Readiness) provisions are mandatory at all modes — the structural and electrical infrastructure that allows Person Mode individual adaptation post-construction without major retrofit cost.
@@ -88,7 +88,7 @@ The guidebook's epistemic commitments specify *how the project knows what it cla
 | Position | Type | Source examples |
 |---|---|---|
 | Tier 1 | Primary research with intervention-level or biomechanical control on the parameter under design — OT-prioritized but **not** OT-exclusive (per decision D-E): directly-relevant high-control non-OT primary research (biomechanical / sensory studies on gradients, clearances, acoustic / luminance thresholds) is admitted at Tier 1, not demoted to Tier 3 | OT intervention trials, RCTs; directly-relevant biomechanical / sensory primary studies |
-| **Co-1** | **Lived experience / participatory design (CRPD Art. 4.3)** — co-primary with Tier 1 | DPO research, peer-reviewed lived-experience literature, named advocacy organizational positions, Co-1-authored academic narratives |
+| **Co-1** | **Lived experience / participatory design (CRPD Art. 4.3)** — co-primary with Tier 1 | DPO research, peer-reviewed lived-experience literature, named advocacy organizational positions, Co-1-authored academic narratives (Co-1 where the co-production is named on retrieved proof; an organisation's restatement of a norm is T2) |
 | Tier 2 | Community-consensus synthesis above primary studies and below international standards. Two streams: (a) systematic reviews / meta-analyses; (b) named-organisation evidence-based standards (DPO guidelines, professional-body standards) | Cochrane, JBI, narrative SRs; LPA, RNID, HLAA, IDA, Habinteg evidence-based standards |
 | **Co-2** | **OT professional body CPGs** — parallel to Tier 2 | CAOT, AOTA, RCOT, COTEC, WFOT |
 | Tier 3 | Lower-control primary clinical research (cross-sectional, observational, qualitative, single-centre) and grey-literature primary research — supporting evidence, rarely the sole basis | Observational / qualitative / single-centre clinical studies; primary grey literature |
@@ -117,7 +117,7 @@ Each cell (a parameter under at least one lens; `governance/evidence-architectur
 | `pending` | `[BEST-PRACTICE-PENDING]` + gap link | Evidence sparse across all dimensions | Validator requires gap-register entry |
 | `not_applicable` | "Not applicable" | Parameter has no design implication under this lens | Validator requires explicit rationale |
 
-**Silence on evidence-thin populations is not the default.** The Cochrane yardstick distinguishing absence-of-evidence from evidence-of-absence from primary-non-clinical-tier evidence is honored at the cell level (Altman & Bland, 1995, DOI: 10.1136/bmj.311.7003.485; operationalized in Higgins et al., 2024, Cochrane Handbook v6.5, DOI: 10.1002/9781119536604).
+**Silence on evidence-thin groups is not the default.** The Cochrane yardstick distinguishing absence-of-evidence from evidence-of-absence from primary-non-clinical-tier evidence is honored at the cell level (Altman & Bland, 1995, DOI: 10.1136/bmj.311.7003.485; operationalized in Higgins et al., 2024, Cochrane Handbook v6.5, DOI: 10.1002/9781119536604).
 
 ### Questions-led teaching as testable hypothesis
 
@@ -133,9 +133,9 @@ Where they diverge, the divergence is itself evidence about how the parameter op
 
 ### Citation discipline
 
-- Every Part-4 specification carries an evidence marker: ● (confirmed), ◐ (policy/standards only) or ○ (grey, thin, or unverified because the source could not be retrieved), the band assigned per `governance/tier-system.md` §5/§8; a determination carries the band `assess_cell` computes (`specifications.marker`). Unmarked = error.
+- Every Part-4 specification carries the marker of `governance/tier-system.md` §5; a determination carries the marker `assess_cell` computes (`specifications.marker`). Unmarked = error.
 - Quantified outcome claims require DOI + page/table reference, or failing that, direct URL to source. Unverified claims carry `[UNVERIFIED-QUANT]` flag.
-- Two failed independent searches → CLOSED-DELETED disposition for unverifiable values; do not accumulate unresolvable UNVERIFIED flags.
+- An unverifiable value is retired in place, never deleted (owner, 2026-09-16); whether it anchors, and at `⚠`, is `governance/tier-system.md` §5's rule.
 - Source authenticity: confirmed real before citation. "I don't know" governs over invention.
 
 ---
@@ -146,7 +146,7 @@ The guidebook specifies for **formal new construction and planned retrofit**. In
 
 The guidebook is **not a substitute for professional judgment**. Population-level specifications (Universal Mode and Population Mode) are necessary but insufficient. Person-Mode co-design with an occupational therapist resolves the individual case.
 
-The guidebook is **not a legal authority**. It does not replace jurisdictional code compliance (which is Tier 6 — the floor). Where evidence-based best practice exceeds code, the guidebook specifies the evidence-based value and notes the code value as the regulatory minimum.
+The guidebook is **not a legal authority**. It does not replace jurisdictional code compliance (which is Tier 6 — the floor). Where evidence-based best practice exceeds code, the guidebook shows the most accommodating value its evidence supports, with the code value beside it as the minimum.
 
 The guidebook does **not pursue universal jurisdictional adoption** as its primary trajectory; it pursues equipping practitioners to make informed decisions in any jurisdiction. Trajectory positioning toward formal adoption is an A11 decision.
 
@@ -174,7 +174,7 @@ Every methodological, architectural, and editorial decision in the project must 
 
 1. Does this decision help readers ask better questions about how to design for accessibility?
 2. Does it acknowledge non-uniformity — within-population variability and individual specificity?
-3. Does it grade best practice by the evidence hierarchy — treating code consensus as the weak (○) band, flagged, rather than as full strength or as excluded?
+3. Does it grade best practice by the evidence hierarchy — treating code consensus as the weak band (◐ or ○, `tier-system.md` §5), flagged, rather than as full strength or as excluded?
 4. Does it surface where Co-1 evidence governs, where Tier 1 clinical evidence governs, where they converge, and where they diverge?
 5. Does it respect the operational reality on Co-1 (pre-launch solo synthesis from published corpus) and document the partial-honoring limit honestly?
 6. Does it leave professional judgment to the reader rather than substitute for it?

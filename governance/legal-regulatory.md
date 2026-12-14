@@ -80,7 +80,7 @@ The disclaimer carries five required elements. The exact wording is provisional 
 | 2. Not professional advice | States that the guidebook does not provide professional design or accessibility-consultancy advice for any specific project. Mirrors mission L137. Cross-references Tier 2 (OT-resolved) for person-specific design. |
 | 3. Synthesis-state transparency | States that pending/provisional/divergent cells reflect synthesis status — what the evidence supports as of the publication date — not entitlement status under any disability-rights framework. Closes the V-08 adversarial-citation vector explicitly. |
 | 4. Currency notice | States the publication date, references the standards-supersession-tracker, and reminds the reader that code currency in the reader's jurisdiction is the reader's responsibility. |
-| 5. Jurisdictional scope | States that the guidebook covers 24 jurisdictions per A8 and that application in jurisdictions outside that set requires comparable judgment about applicability. |
+| 5. Jurisdictional scope | States that the guidebook covers the jurisdictions in scope (`jurisdiction-philosophy.md` §1) and that application in jurisdictions outside that set requires comparable judgment about applicability. |
 
 ### 3.3 Provisional disclaimer language
 
@@ -92,7 +92,7 @@ The following text is the provisional front-matter disclaimer. **This wording is
 >
 > Some specifications are marked as pending, provisional, or divergent. These markings reflect the state of the evidence synthesis as of the publication date. They do not say anything about disabled people's entitlements under any disability-rights framework. A specification marked pending is pending in the synthesis; it is not pending in law. A reader citing this guidebook in a legal or regulatory proceeding should engage qualified counsel; the guidebook is not designed for that use and should not be construed as authority for the rights or duties of any party.
 >
-> This guidebook covers 24 jurisdictions explicitly (see Part 1). Application of guidance in jurisdictions outside that set requires the reader's judgment about comparability. Building codes and accessibility standards change; the guidebook's currency at the reader's date of use is the reader's responsibility. The supersession tracker at `references/standards-supersession-tracker.md` records known changes since publication.
+> This guidebook covers the jurisdictions in scope (`jurisdiction-philosophy.md` §1). Application of guidance in jurisdictions outside that set requires the reader's judgment about comparability. Building codes and accessibility standards change; the guidebook's currency at the reader's date of use is the reader's responsibility. The supersession tracker at `references/standards-supersession-tracker.md` records known changes since publication.
 >
 > Published [date]. Authored by [name], synthesising published Co-1 evidence and Tier 1–6 sources per the methodology in Part 1.
 

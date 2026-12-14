@@ -1,0 +1,1442 @@
+[~2026-03] (reported; EVIDENCE,RENDER; id=DIR-25; unit=W2; src=workplan/deprecated/workplanv10-0-comprehensive.md:63)
+  Q: | DIR-25 | Author (session) | Evidence bullet (●) vs inferred bullet (○) — note distinction at beginning of each volume | P3 |
+  CTX: Author directive on distinguishing evidence from inferred bullets (document-era plan).
+[~2026-03] (reported; EVIDENCE,DETERMINE; id=DIR-26; unit=W2; src=workplan/deprecated/workplanv10-0-comprehensive.md:64)
+  Q: | DIR-26 | Author (session) | Tier clarification: public unknown = Universal Mode, public known disabled populations = Tier 1, residential = Tier 2 | P3 |
+  CTX: Author directive on design mode and tier by setting (document-era plan, since superseded).
+[~2026-03] (reported; EVIDENCE,DETERMINE; id=DIR-27; unit=W2; src=workplan/deprecated/workplanv10-0-comprehensive.md:65)
+  Q: | DIR-27 | Author (session) | Specify provisions with clinical reasoning/expert consensus where evidence absent; disclose with ○ marker | P3 |
+  CTX: Author directive on provisions without evidence (document-era plan).
+[~2026-03-15] (ruling; COPROD,EVIDENCE; id=Core Doctrine Co-1 (reconciled 2026-07-13); unit=L1; src=references/project-standards.md:35)
+  Q: Lived experience evidence (Co-1) is co-primary with Tier 1 on the claim types it anchors (preference, dignity, autonomy, self-determined accommodation) — unconditionally, not merely where no clinical trial is feasible.
+  CTX: Status of Co-1 lived-experience evidence relative to Tier 1.
+[~2026-03-15] (ruling; VERIFY; id=Citation and Evidence Standards (Established pre-session); unit=L1; src=references/project-standards.md:68)
+  Q: All sources must be confirmed real.
+  CTX: Requirement that cited sources are real.
+[2026-03-18] (ruling; VERIFY,RESEARCH; id=RULE 2026-03-18 19:10; unit=L1; src=references/project-standards.md:74)
+  Q: 2 failed independent searches → delete the unverifiable value (CLOSED-DELETED). Do not accumulate unresolvable UNVERIFIED flags.
+  CTX: What to do with a value two searches cannot verify.
+[2026-03-20] (ruling; EVIDENCE; id=Core Doctrine markers 2026-03-20; unit=L1; src=references/project-standards.md:26)
+  Q: Every specification sentence carries a marker; for quantitative specifications the confirmed marker additionally requires value-level support, not only direction. Unmarked = error.
+  CTX: Whether specification sentences must carry an evidence marker.
+[~2026-03-20] (reported; EVIDENCE,SCOPE,DOCTRINE; id=None; unit=S1; src=sessions/_archive/session_2026-03-20-2130.md:26)
+  Q: Author directive: residential = Tier 2 default (strongest framing of residential primacy)
+  CTX: Author directive on tier default for residential settings, v9.0 critique session.
+[~2026-03-20] (reported; EVIDENCE,RENDER; id=None; unit=S1; src=sessions/_archive/session_2026-03-20-2130.md:27)
+  Q: Author directive: ●/○ evidence marker system replaces unmarked specifications
+  CTX: Author directive that every specification carries an evidence marker.
+[~2026-04-07] (statement; EVIDENCE,DOCTRINE; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:283)
+  Q: Every specification sentence carries a marker
+  CTX: Every specification carries a marker; unmarked is an error.
+[2026-04-09] (ruling; VERIFY,EVIDENCE; id=RULE 2026-04-09; unit=L1; src=references/project-standards.md:421)
+  Q: Quantified outcome claims (specific percentages, n= facility/participant counts, reduction/increase figures) in BPC files require DOI + page/table reference, or failing that, a direct URL to the source document.
+  CTX: What a quantified claim needs to be kept.
+[2026-04-24] (ruling; EVIDENCE,DETERMINE; id=Core Doctrine 2026-04-24 23:46; unit=L1; src=references/project-standards.md:20)
+  Q: Best practice means the most accommodating, thoughtful, respectful, dignified, and usable condition achievable for the disabled person.
+  CTX: What best practice means.
+[2026-04-24] (ruling; EVIDENCE,DETERMINE; id=Core Doctrine 2026-04-24 23:46; unit=L1; src=references/project-standards.md:20; SUPERSEDES=prior "best practice is not determined by code" rule)
+  Q: Codes are Tier 6: the compliance floor, not the aspiration. Code consensus across jurisdictions establishes what most codes agree on; it does not establish what is most accommodating or most dignified.
+  CTX: Whether code consensus defines best practice.
+[2026-04-26] (reported; COPROD,DOCTRINE,PROCESS; id=None; unit=R1; src=references/audits/process-audit_2026-04-30.md:81)
+  Q: the project owner surfaced that Stage 0 deliverables (mission, pre-Stage-A decisions, workplan v3, v3 amendments) had been drafted on a false premise: Co-1 collaborator operational structure (DPO partnerships, collaborator panels, recruitment thread, compensation infrastructure) did not exist.
+  CTX: Owner correction on 2026-04-26: Co-1 collaborator structure did not exist, so earlier deliverables rested on a false premise.
+[2026-04-26] (reported; COPROD,DOCTRINE,SCOPE; id=Session 2026-04-26 pre-launch operational correction; unit=L1; src=references/project-standards.md:488)
+  Q: Pre-launch operational reality — solo authorship; no collaborator infrastructure. The project is currently a single-author synthesis.
+  CTX: Whether DPO/Co-1 collaborators exist (ledger heading "operational correction"; speaker not named).
+[2026-04-26] (reported; COPROD; id=Session 2026-04-26 pre-launch operational correction; unit=L1; src=references/project-standards.md:488)
+  Q: Co-1 evidence is engaged through the published corpus (peer-reviewed lived-experience research, DPO position papers, named advocacy organizational positions, Co-1-authored academic narratives) — not through Co-1 collaborators directly.
+  CTX: How Co-1 evidence is engaged pre-launch.
+[2026-04-26] (reported; COPROD,DOCTRINE; id=None; unit=S1; src=sessions/session_2026-04-26-co0007-a1a2-i12.md:12)
+  Q: Mid-session, project-owner correction surfaced a foundational premise error in Stage 0 deliverables: the Co-1 collaborator operational structure baked into mission, decisions, and amendments did not exist.
+  CTX: Owner corrected the assistants' premise that a Co-1 collaborator structure existed.
+[2026-04-26] (reported; COPROD,SCOPE; id=None; unit=S1; src=sessions/session_2026-04-26-co0007-a1a2-i12.md:12)
+  Q: Project is pre-launch solo; collaboration is post-launch contingent and may never occur.
+  CTX: Owner's fact about project state, reported: pre-launch, solo authorship.
+[2026-04-26] (reported; COPROD,DOCTRINE; id=None; unit=S1; src=sessions/session_2026-04-26-co0007-a1a2-i12.md:12)
+  Q: User instructed governance reframe to reflect reality.
+  CTX: Owner instructed that governance documents be reframed to match solo pre-launch reality.
+[2026-04-26] (reported; COPROD; id=None; unit=S1; src=sessions/session_2026-04-26-co0007-a1a2-i12.md:37)
+  Q: User-surfaced fact: project is pre-launch solo. No DPO partnerships, no collaborator panels, no recruitment thread, no compensation infrastructure exist.
+  CTX: Owner-supplied fact correcting Co-1 collaborator framing; Co-1 evidence engagement unaffected.
+[~2026-04-26] (reported; COPROD,EVIDENCE,DB; id=T-03; unit=S1; src=sessions/session_2026-04-26-co0007-stage0.md:42)
+  Q: **T-03 Co-1 tier encoding** — Option B: `tier` + `evidence_type` taxonomy (preserves "co-primary with Tier 1" semantics)
+  CTX: Stage 0.5 decision on how Co-1 is encoded; recorded under the owner's resolution principle.
+[~2026-04-26] (reported; EVIDENCE,DETERMINE; id=T-04; unit=S1; src=sessions/session_2026-04-26-co0007-stage0.md:43)
+  Q: **T-04 Sparse-evidence behavior** — Hybrid state machine (`stated` / `provisional` / `pending` / `not_applicable`)
+  CTX: Stage 0.5 decision on sparse-evidence states; origin of the four parameter states.
+[~2026-04-26] (reported; COPROD; id=D-03; unit=S1; src=sessions/session_2026-04-26-co0007-stage0.md:44)
+  Q: **D-03 Co-1 operational role** — Operational **Reviewer** with documented Co-author trajectory clause
+  CTX: Stage 0.5 decision on Co-1 role; later reframed by the solo-pre-launch correction.
+[~2026-05] (reported; VERIFY,RESEARCH,EVIDENCE; id=gap closures spot-check; unit=A1; src=audits/project-inventory-and-state-2026-07-12.md:151)
+  Q: with an owner spot-check finding bias in 8 of 12 (67%) gap closures
+  CTX: Owner's spot-check found assistants conflating evidence on the topic with evidence supporting the specific claim
+[2026-05-06] (reported; VERIFY,PROCESS; id=None; unit=S2; src=sessions/session_2026-05-06-synthesis-scan.md:56)
+  Q: CrossRef 403: user implementing via GitHub Actions
+  CTX: Owner is building the CrossRef source-verification route through GitHub Actions.
+[2026-05-09] (reported; VERIFY; id=None; unit=H2; src=commit-messages-owner.txt:135)
+  Q: Owner pushed parallel verification work (commit 3feb254) while my work was pending.
+  CTX: Owner ran his own citation verification in parallel to an assistant session
+[2026-05-09] (correction; VERIFY,EVIDENCE; id=None; unit=H2; src=commit-messages-owner.txt:177)
+  Q: Owner caught it.
+  CTX: Assistant had explained away contradictory evidence (exercise-physiology vs built environment) when closing gaps; owner spot-check reopened
+[2026-05-09] (correction; VERIFY,RESEARCH; id=DR-2026-05-09; unit=D1; src=decisions/DR-2026-05-09-adversarial-research-protocol.md:15)
+  Q: How do we stop you from pattern matching, defaulting to training data, opting for consensus?
+  CTX: Owner challenge that led to adversarial research protocol: assistant defaulted to consensus and training data when researching.
+[2026-05-09] (reported; VERIFY,EVIDENCE; id=None; unit=S2; src=sessions/session_2026-05-09-co0009-gap-verify.md:21)
+  Q: Owner ran parallel verification on GAP-097 and GAP-260 in their session.
+  CTX: Owner cross-checked two gap closures and reached more rigorous (lower confidence) conclusions than the assistant.
+[2026-05-09] (correction; EVIDENCE,VERIFY; id=None; unit=S2; src=sessions/session_2026-05-09-co0009-gap-verify.md:22)
+  Q: GAP-097: My CI 60-75%, owner's 25-40%. Owner correct
+  CTX: Owner lowered the assistant's confidence: a source showing a shadow effect gives no quantitative lux thresholds.
+[2026-05-09] (correction; EVIDENCE,VERIFY; id=None; unit=S2; src=sessions/session_2026-05-09-co0009-gap-verify.md:23)
+  Q: GAP-260: My CI 75-85%, owner's 45-60%. Owner correct
+  CTX: Owner lowered the assistant's confidence: an exercise-physiology source is not a built-environment specification.
+[2026-05-09] (reported; VERIFY,PROCESS; id=None; unit=S2; src=sessions/session_2026-05-09-co0009-gap-verify.md:4)
+  Q: Recommendation: owner-led verification on at least 3 random closures per future session as the design intends.
+  CTX: Handoff note on how often the owner is meant to spot-check closures (assistant recommendation; owner design intent).
+[2026-05-09] (reported; VERIFY,EVIDENCE; id=None; unit=S2; src=sessions/session_2026-05-09-co0009-gap-verify.md:60)
+  Q: Conflate "real citation" with "supports specific claim"
+  CTX: Bias pattern the owner's spot-check caught (recorded by the assistant as the owner's standard).
+[2026-05-10] (reported; VERIFY,EVIDENCE; id=None; unit=H2; src=commit-messages-owner.txt:189)
+  Q: Applied owner's stricter standard from GAP-097/260 cross-check to ALL my closures.
+  CTX: Owner spot-check standard: evidence on the topic is not support for the specific claim
+[2026-05-10] (correction; VERIFY,EVIDENCE; id=None; unit=H2; src=commit-messages-owner.txt:190)
+  Q: The pattern owner caught: I conflated 'evidence on the topic' with 'evidence supporting the specific claim'.
+  CTX: The error pattern the owner caught in gap closures
+[2026-05-10] (reported; EVIDENCE,VERIFY,PROCESS; id=None; unit=R1; src=references/audits/bpc-audit-pass0-2026-05-10.md:502)
+  Q: The previous session caught me at 67% adjustment rate when the owner spot-checked.
+  CTX: Auditor's record that the owner's spot-check found a 67% adjustment rate in an earlier session.
+[~2026-05-10] (reported; VERIFY,EVIDENCE,PROCESS; id=None; unit=S1; src=sessions/HANDOFF-2026-05-10.md:12)
+  Q: Owner spot-checks on GAP-097 and GAP-260 exposed it.
+  CTX: Owner's own checks exposed the assistant conflating evidence on a topic with evidence for the specific claim.
+[~2026-05-10] (reported; VERIFY,PROCESS; id=None; unit=S1; src=sessions/HANDOFF-2026-05-10.md:87)
+  Q: Owner ran parallel verification on GAP-097 and GAP-260, reaching more rigorous conclusions.
+  CTX: Owner independently re-verified two closed gaps and found the assistant's closures too loose.
+[2026-05-10] (instruction; EVIDENCE,DETERMINE; id=None; unit=S2; src=sessions/session_2026-05-10-bpc-audit.md:31)
+  Q: "most cited / highest convergence ≠ best practice unless justified by Tier 1/2 source"
+  CTX: Corollary the owner added mid-session to the audit rules; the session then tightened the threshold to Tier 3 or better at his instruction.
+[2026-05-10] (reported; EVIDENCE; id=None; unit=S2; src=sessions/session_2026-05-10-bpc-audit.md:31)
+  Q: tightened to **Tier 3 or better** at user's instruction
+  CTX: Owner changed the Tier 1/2 threshold in the Convergence-is-not-Evidence corollary.
+[2026-05-10] (reported; EVIDENCE,MODEL; id=None; unit=S2; src=sessions/session_2026-05-10-pass2-completion.md:55)
+  Q: DEM "loop plan" reinterpretation: signed off (topology not narrowness)
+  CTX: Owner sign-off on reading dementia loop-plan evidence as topology, not narrow corridor cross-section.
+[2026-05-10] (reported; VERIFY,PROCESS; id=None; unit=S2; src=sessions/session_2026-05-10d-pmp-governance.md:11)
+  Q: User-directed audit of logs and tables surfaced 6 findings, 4 critical.
+  CTX: Owner directed an audit of logs and tables.
+[2026-05-11] (reported; VERIFY,EVIDENCE; id=None; unit=S2; src=sessions/session_2026-05-11h-bpc-rewrite-workplan-design.md:11)
+  Q: User commissioned an 8-phase audit of the BPC/connections/evidence/synthesis system
+  CTX: Owner commissioned audit after exposing synthesis claims built on unverified evidence.
+[~2026-05-13] (reported; VERIFY,PROCESS; id=session_2026-05-13b; unit=A1; src=audits/verification-coverage-catalog-2026-05-13b.md:3)
+  Q: after owner challenge to the "double-check" claim
+  CTX: Owner challenged an assistant's claim that it had double-checked; the catalog is the honest accounting that followed
+[2026-05-13] (reported; VERIFY,DB; id=DR-2026-05-13; unit=D1; src=decisions/DR-2026-05-13-evidence-verification-methodology.md:250)
+  Q: PAYWALL accepted as real outcome**, plus `paywall_purchase_candidate INTEGER DEFAULT 0` flag for owner review.
+  CTX: Open-question answer adopted under the owner delegation: paywalled sources are a real outcome flagged for owner purchase review; recorder wording.
+[2026-05-13] (reported; VERIFY,DB; id=None; unit=S2; src=sessions/session_2026-05-13a-url-verification.md:140)
+  Q: User request: continue database integrity work on the codes-and-standards non-DOI bucket.
+  CTX: Owner request that opened the cluster-verification supplement.
+[2026-05-17] (reported; EVIDENCE,DETERMINE; id=None; unit=H2; src=commit-messages-owner.txt:239)
+  Q: Item 2 (NDV/AUT chosen value labeled 'conjecture rationally informed by literature' inline, not as softening caveat)
+  CTX: Owner sign-off on how a chosen value without direct evidence is to be labelled
+[2026-05-18] (answer; VERIFY,DB; id=DR-2026-05-18; unit=D1; src=decisions/DR-2026-05-18-statutory-metadata-completeness.md:3)
+  Q: owner directive 2026-05-18 in pilot session resumption: "A" (path A — new metadata_quality value preserving statutory-vs-academic distinction)
+  CTX: Owner picks path A for statutory sources: new metadata_quality value preserving the statutory-versus-academic distinction.
+[2026-05-19] (reported; VERIFY,DB; id=DR-2026-05-19; unit=D1; src=decisions/DR-2026-05-19-channel-2-manual-verification.md:240)
+  Q: Per owner directive 2026-05-19: paywall cases must be tagged explicitly so the action lane is unambiguous
+  CTX: Owner direction to tag paywalled sources explicitly (IS-PAYWALL state) in manual verification.
+[2026-05-19] (reported; VERIFY,LANGUAGE; id=DR-2026-05-19; unit=D1; src=decisions/DR-2026-05-19-channel-2-manual-verification.md:246)
+  Q: owner constraint 2026-05-19: cannot help with non-English non-paywalled blocks
+  CTX: Owner stating he cannot resolve non-English, non-paywalled retrieval blocks out-of-band.
+[~2026-05-19] (instruction; VERIFY,LANGUAGE,PROCESS; id=None; unit=S3; src=sessions/session_2026-05-19-deployment-state-reconciliation.md:58)
+  Q: I can't help with 403s if they're not in English or paywall
+  CTX: Owner direction on which blocked (403) sources the owner can help with; led to IS-PAYWALL and DEFERRED states.
+[2026-05-21] (correction; VERIFY,EVIDENCE,RESEARCH; id=DR-2026-05-18; unit=S3; src=sessions/session_2026-05-20-ato-rehab.md:330)
+  Q: non academic doesn't follow the same process for metadata
+  CTX: Owner reminder mid-session after the assistant applied academic Crossref/PubMed/OpenAlex verification to grey literature.
+[2026-05-22] (reported; VERIFY,EVIDENCE; id=None; unit=H2; src=commit-messages-owner.txt:353; SUPERSEDES=~2026-05-22)
+  Q: per owner directive 2026-05-22 retire rows that cannot be verified and redo CRPD from scratch
+  CTX: What to do with evidence rows that cannot be verified
+[2026-05-22] (reported; VERIFY,DB; id=None; unit=H2; src=commit-messages-owner.txt:359; SUPERSEDES=2026-05-22)
+  Q: excise 40 UNVERIFIED-CLOSED rows per owner directive 2026-05-22
+  CTX: Unverifiable retired rows to be deleted from the evidence table
+[2026-05-22] (reported; VERIFY,RESEARCH; id=None; unit=S3; src=sessions/session_2026-05-20-ato-rehab.md:1586)
+  Q: Owner asked about citation utilization.
+  CTX: Owner's question whether rehabilitated sources are actually cited in BPCs; answered 670 of 678 cited.
+[2026-05-22] (reported; VERIFY,EVIDENCE; id=None; unit=S3; src=sessions/session_2026-05-20-ato-rehab.md:2071)
+  Q: Per owner directive: retire rows that can't be verified; redo CRPD from scratch.
+  CTX: Owner directive: retire unverifiable rows (UNVERIFIED-CLOSED) and redo the CRPD source from scratch.
+[2026-05-25] (reported; EVIDENCE; id=DR-2026-05-29; unit=H2; src=commit-messages-owner.txt:416; SUPERSEDES=2026-05-25)
+  Q: Executes owner directive 2026-05-25 + DR-2026-05-29: sr_meta at T2, T3 = lower-control primary, regulatory stratum walled off.
+  CTX: Canonical evidence ladder placements directed by owner
+[2026-05-25] (reported; EVIDENCE; id=DR-2026-05-29; unit=D1; src=decisions/DR-2026-05-29-evidence-hierarchy-reconciliation.md:7)
+  Q: GAP-273/296 (closed by the sr_meta→T2 owner directive)
+  CTX: Owner directive that systematic reviews and meta-analyses sit at Tier 2.
+[2026-05-25] (reported; EVIDENCE; id=A1; unit=D2; src=decisions/RATIFICATION-PACKAGE-2026-07-12.md:17)
+  Q: owner directive 2026-05-25, "t2>t3 this is enshrined"
+  CTX: Owner directive on the sr_meta-at-T2 ladder: T2 above T3.
+[2026-05-25] (ruling; EVIDENCE; id=GAP-273, GAP-296; unit=G1; src=governance/tier-system.md:4)
+  Q: t2>t3 this is enshrined
+  CTX: Relative rank of T2 and T3
+[2026-05-25] (reported; EVIDENCE; id=None; unit=P1; src=pr-corpus.txt:1135)
+  Q: The enshrined rule (`governance/tier-system.md` §2, owner directive 2026-05-25) places systematic reviews / meta-analyses at T2.
+  CTX: Owner directive 2026-05-25 placing systematic reviews and meta-analyses at T2 (PR #32 body)
+[2026-05-25] (ruling; EVIDENCE; id=None; unit=R1; src=references/methodology-evidence-hierarchy-mapping.md:5)
+  Q: t2>t3 this is enshrined
+  CTX: Owner directive that systematic reviews and meta-analyses sit at Tier 2 above Tier 3.
+[2026-05-25] (ruling; EVIDENCE; id=Core Doctrine evidence hierarchy 2026-03-19; OPERATIVE 2026-05-25; unit=L1; src=references/project-standards.md:17)
+  Q: owner directive "t2>t3 this is enshrined"
+  CTX: Order of Tier 2 against Tier 3 in the evidence hierarchy.
+[2026-05-25] (ruling; EVIDENCE; id=owner directive 2, 2026-05-25; unit=S3; src=sessions/session_2026-05-23-bpc-rewrite-phase-b-closure.md:182)
+  Q: t2>t3 this is enshrined
+  CTX: Systematic reviews and meta-analyses (sr_meta) canonical placement at Tier 2 rather than Tier 3.
+[2026-05-25] (correction; EVIDENCE,DETERMINE,VERIFY; id=owner directive 4, 2026-05-25; unit=S3; src=sessions/session_2026-05-23-bpc-rewrite-phase-b-closure.md:187)
+  Q: important: DIN 2010 is outdated. why are you working from outdated codes? remember that best practice is not the same as convergence/consensus. a 5' wide hallway sucks
+  CTX: Correction after the assistant worked from an outdated code edition; best practice is not code convergence.
+[2026-05-25] (reported; EVIDENCE; id=None; unit=R1; src=skills/evidence-auditor_SKILL.md:37)
+  Q: systematic reviews and meta-analyses are **Tier 2, not Tier 3** (`tier-system.md` §2, owner directive 2026-05-25
+  CTX: Owner directive on the tier of systematic reviews and meta-analyses.
+[2026-05-25] (ruling; EVIDENCE; id=owner 2026-05-25 (PS:17); unit=W2; src=workplan/2026-12-02-governance-audit/notes-C-evidence.md:181)
+  Q: "t2>t3 this is enshrined"
+  CTX: Where systematic reviews and meta-analyses rank against tier 3.
+[2026-05-28] (reported; VERIFY,DB,RESEARCH; id=None; unit=R1; src=attestations/decisions_DR-2026-05-28-b-source-value-extractions-schema.json:35)
+  Q: what values you are taking from sources
+  CTX: Owner vetting spec: the view must show what values are taken from sources.
+[~2026-06-08] (reported; EVIDENCE; id=D-A/D-E; unit=S1; src=sessions/session_2026-06-11-artifacts/1.1-doctrine-revision-summary.md:18)
+  Q: T1 primary research (intervention-level **or** biomechanical control; OT-prioritized, not OT-exclusive — D-E); T2 two-stream synthesis (SR/meta + named-org evidence-based standards) — SRs moved here from T3 (D-A)
+  CTX: Content of the ruled evidence ladder as encoded in the doctrine revision; recorder's rendering of D-A and D-E.
+[~2026-06-08] (reported; EVIDENCE,DOCTRINE; id=D-A/D-D/D-E; unit=S1; src=sessions/session_2026-06-11-artifacts/1.1-doctrine-revision-summary.md:4)
+  Q: **Gate:** D-A (α), D-D, D-E (β) — all RULED (workplan §1).
+  CTX: The three doctrine forks (systematic reviews to T2, directness, T1 not OT-exclusive) were ruled by the owner before this summary.
+[~2026-07-12] (reported; EVIDENCE,DETERMINE,RENDER; id=DR-2026-07-12-unification; unit=D1; src=decisions/DR-2026-07-12-evidence-architecture-unification.md:12)
+  Q: how can an evidence hierarchy dynamically weight evidence by design mode (universal / population / person) and present per user type (disabled person, designer, policymaker, advocate) without compromising intellectual integrity?
+  CTX: The question the owner kept meeting and once shelved the project over, as the recorder states it.
+[2026-07-13] (reported; COPROD,DETERMINE,DOCTRINE; id=DR-2026-07-13 H2; unit=H2; src=commit-messages-owner.txt:5833)
+  Q: H2's cultural-claim protection -- community-rooted claims are fully assertable as population_only, no functional derivation may flatten or override a community claim, and the protection is anchored by Co-1/participatory provenance rather than self-declared -- was ratified as a NAMED owner commitment
+  CTX: Cultural-claim protection ratified 2026-07-13; community-rooted claims not flattened
+[2026-07-13] (reported; EVIDENCE,DETERMINE,DB; id=DR-2026-07-13-genealogy; unit=D1; src=decisions/DR-2026-07-13-value-genealogy-and-derivation-handshake.md:4)
+  Q: adjudicate best-practice-vs-consensus per mode; handle swept-path vs turning-radius, device-class heterogeneity, and multimodal width; fan out per population; decide whether a bottom-up/top-down handshake is required; harness the scattered md/yaml/json evidence body
+  CTX: The owner directives that produced the value-genealogy DR, as the recorder lists them.
+[2026-07-13] (reported; COPROD,DOCTRINE,EVIDENCE; id=DR-2026-07-13-genealogy; unit=D1; src=decisions/DR-2026-07-13-value-genealogy-and-derivation-handshake.md:62)
+  Q: the dignity line the owner asked the architecture to hold
+  CTX: Community-rooted claims never require mechanical reduction; owner asked the architecture to hold this line.
+[2026-07-13] (ruling; EVIDENCE,DETERMINE; id=A5 G1; unit=D2; src=decisions/RATIFICATION-PACKAGE-2026-07-12.md:34)
+  Q: **G1** — close the convergence-laundering channel: scale-tagged determinations; `regulatory_stratum_only` (T4–6-only, extending `code_floor_only`); T4/T5 re-graining only with documented T1/T2 traceability.
+  CTX: Ratified by owner directive "resolve all accept ratify all commit all" (A5 evidence-architecture unification, ratified in full).
+[2026-07-13] (ruling; EVIDENCE; id=A5 G2; unit=D2; src=decisions/RATIFICATION-PACKAGE-2026-07-12.md:35)
+  Q: **G2** — NOT_ASSESSED ≠ not-applicable in directness consolidation
+  CTX: Ratified by owner directive "resolve all accept ratify all commit all" (A5 evidence-architecture unification, ratified in full).
+[2026-07-13] (ruling; COPROD,EVIDENCE; id=A5 G3; unit=D2; src=decisions/RATIFICATION-PACKAGE-2026-07-12.md:36)
+  Q: **G3** — Co-1 grain follows `co1_source_type` (DPO positions are population-grain: they anchor Population-Mode claims and never override an individual at Person Mode; narratives are the reverse).
+  CTX: Ratified by owner directive "resolve all accept ratify all commit all" (A5 evidence-architecture unification, ratified in full).
+[2026-07-13] (ruling; EVIDENCE,DETERMINE,DOCTRINE; id=A5 G4; unit=D2; src=decisions/RATIFICATION-PACKAGE-2026-07-12.md:37)
+  Q: *at each scale the anchoring authority is the entity whose grain is that scale — the code at Universal, the evidence ladder at Population, the person themselves at Person.*
+  CTX: Ratified by owner directive "resolve all accept ratify all commit all" (A5 evidence-architecture unification, ratified in full).
+[2026-07-13] (ruling; EVIDENCE; id=A5 G6; unit=D2; src=decisions/RATIFICATION-PACKAGE-2026-07-12.md:39)
+  Q: **G6** — grain derives from (evidence_type × tier): `standard_eb` at T2 is synthesis-grain, at T4/T5 code-grain
+  CTX: Ratified by owner directive "resolve all accept ratify all commit all" (A5 evidence-architecture unification, ratified in full).
+[2026-07-13] (ruling; EVIDENCE,DETERMINE; id=A5 G7; unit=D2; src=decisions/RATIFICATION-PACKAGE-2026-07-12.md:40)
+  Q: **G7** — §2.2's `stated` threshold amended to admit T2 anchors explicitly (both streams)
+  CTX: Ratified by owner directive "resolve all accept ratify all commit all" (A5 evidence-architecture unification, ratified in full).
+[2026-07-13] (ruling; COPROD,EVIDENCE,DOCTRINE; id=A6 H2; unit=D2; src=decisions/RATIFICATION-PACKAGE-2026-07-12.md:47)
+  Q: with the **cultural-claim protection** as a named commitment — community-rooted claims (bounded to Co-1/participatory provenance, so the exemption cannot be self-declared) never require mechanical reduction
+  CTX: Ratified by "resolve all accept ratify all commit all": cultural-claim protection for community-rooted Co-1 claims.
+[2026-07-20] (reported; EVIDENCE; id=DR-2026-07-20-weighted-strength-anchor-model; unit=H2; src=commit-messages-owner.txt:1444)
+  Q: Owner-approved (2026-07-20) tier-model decisions.
+  CTX: Weighted-strength anchor model, scoping reviews at T3, practice-stream placement
+[2026-07-20] (reported; EVIDENCE; id=DR-2026-07-20-weighted-strength-anchor-model; unit=H2; src=commit-messages-owner.txt:1446; SUPERSEDES=§3 binary 'require T1/Co-1/T2/Co-2')
+  Q: Weighted-strength anchoring supersedes §3's binary
+  CTX: Every tier anchors, weighted by band; weak-only claims flagged not academically adjudicated
+[2026-07-20] (ruling; EVIDENCE,DETERMINE; id=DR-2026-07-20-weighted-strength; unit=D1; src=decisions/DR-2026-07-20-weighted-strength-anchor-model.md:4; SUPERSEDES=bands T1/2/3 full, T4/5 partial, T6/grey weak replaced on contact by the owner circle table of 2026-11-14 (OD-57), per the DR's appended note at line 11; "All evidence tiers can be used to anchor a best practice claim" stands)
+  Q: all evidence tiers can be used to anchor a best practice claim, but the strength of the claim is weighted by their tier … T1/2/3 full, T4/5 partial, T6/grey weak
+  CTX: Owner directive on anchoring best-practice claims by tier with weighted strength.
+[2026-07-20] (statement; COPROD,EVIDENCE; id=DR-2026-07-20-weighted-strength; unit=D1; src=decisions/DR-2026-07-20-weighted-strength-anchor-model.md:6)
+  Q: I don't trust most architects etc to understand the way an OT would or someone with lived experience
+  CTX: Owner rationale for ranking OT and lived-experience evidence above designer assertion.
+[2026-07-20] (ruling; EVIDENCE,DETERMINE; id=Owner directive 2026-07-20; unit=G1; src=governance/glossary.md:491)
+  Q: all evidence tiers can be used to anchor a best practice claim, but the strength of the claim is weighted by their tier
+  CTX: Whether every tier may anchor a best-practice claim
+[2026-07-20] (reported; EVIDENCE; id=DR-2026-07-20-weighted-strength-anchor-model; unit=G1; src=governance/tier-system.md:4; SUPERSEDES=binary rule of tier-system section 3)
+  Q: owner directive 2026-07-20 (weighted-strength anchoring)
+  CTX: Owner directive replacing the binary anchoring rule with weighted strength
+[~2026-07-20] (instruction; VERIFY,SCOPE; id=None; unit=P1; src=pr-corpus.txt:1190)
+  Q: you may need to check every single reference for correctness.
+  CTX: Owner escalated scope of a metadata audit of sources to every reference (PR #33 body, reported quote)
+[2026-07-20] (instruction; VERIFY,RESEARCH; id=None; unit=S3; src=sessions/session_2026-07-20-anchor-correctness-sweep.md:7)
+  Q: you may need to check every single reference for correctness.
+  CTX: Owner escalates scope to checking every reference for correctness; scoped anchors-first.
+[2026-07-20] (instruction; EVIDENCE,LANGUAGE,VERIFY; id=None; unit=S3; src=sessions/session_2026-07-20-grey-noneng-audit.md:7)
+  Q: check all of our grey literature to confirm if it actually grey or if it is just foreign
+  CTX: Owner asks whether items tagged grey are truly grey or merely foreign-language academic; scoped non-English first.
+[2026-07-20] (reported; EVIDENCE; id=weighted-strength anchor model; unit=S3; src=sessions/session_2026-07-20-sr-meta-tier-reconciliation.md:60)
+  Q: Mid-session the owner clarified the tier model: **all tiers can anchor a best-practice claim, weighted by
+tier strength**
+  CTX: Recorder's report of owner clarification of tier model; later enshrined in DR-2026-07-20.
+[2026-07-20] (ruling; EVIDENCE; id=DR-2026-07-20-weighted-strength-anchor-model; unit=S3; src=sessions/session_2026-07-20-tier-model-enshrinement.md:13)
+  Q: Every tier can anchor a claim; strength is weighted by tier, in three bands (the existing `●◐○`)
+  CTX: The recommended default the owner approved: weighted-strength anchor model superseding the binary rule of tier-system section 3.
+[2026-07-20] (ruling; EVIDENCE; id=GAP-298; unit=S3; src=sessions/session_2026-07-20-tier-model-enshrinement.md:17)
+  Q: SR/meta = T2; scoping + narrative/literature reviews = T3
+   (supporting, never `sr_meta`); rapid reviews case-by-case.
+  CTX: Review-species placement the owner approved on 2026-07-20.
+[2026-07-20] (answer; EVIDENCE,PROCESS; id=DR-2026-07-20-weighted-strength-anchor-model; unit=S3; src=sessions/session_2026-07-20-tier-model-enshrinement.md:7)
+  Q: approve my decisions like tier model, keep working.
+  CTX: Owner approves the assistant's tier-model recommendations (weighted-strength anchors, review species, practice-stream).
+[2026-07-20] (ruling; EVIDENCE,DETERMINE; id=DR-2026-07-20 owner directive; unit=W2; src=workplan/pipeline-state-graph/conflicts.yaml:34)
+  Q: 'all evidence tiers can be used to anchor a best practice claim ... T3-grey/T6 weak'
+  CTX: Whether every tier can anchor a best practice claim, with a weak band.
+[2026-07-21] (ruling; EVIDENCE,DETERMINE; id=Option A; unit=R1; src=attestations/decisions_DR-2026-07-21-evidence-architecture-option-a-execution.json:14)
+  Q: Option A … flagged as weak
+  CTX: Owner one-liner choosing Option A for code-derived determinations: allowed, flagged as weak.
+[2026-07-21] (ruling; EVIDENCE,DETERMINE; id=F1 Option A; unit=H2; src=commit-messages-owner.txt:1523; SUPERSEDES=invariant I3 absolute form)
+  Q: Owner ratified Option A (2026-07-21): a determination whose entire basis is the regulatory stratum (T4-6) IS best practice at the weak band, always flagged weak/code-derived with the convergence-not-evidence caveat; and where jurisdictions' code floors differ, anchor on the direction-aware most-accommodating value.
+  CTX: Whether code-only determinations count as best practice; which value to anchor on where codes differ
+[2026-07-21] (ruling; EVIDENCE,DOCTRINE; id=mission doctrine #2; unit=H2; src=commit-messages-owner.txt:1605; SUPERSEDES=mission-and-epistemics doctrine #2 (best practice derived from code consensus is in error))
+  Q: Owner ruling 2026-07-21 ("no, it's just weak"): a best-practice claim derived solely from code consensus is NOT in error
+  CTX: Is code-consensus best practice in error, or weak?
+[2026-07-21] (ruling; EVIDENCE; id=DR-2026-07-21-tier-doctrine-source-class-consistency; unit=H2; src=commit-messages-owner.txt:1797)
+  Q: Owner ratified DR-2026-07-21-tier-doctrine-source-class-consistency.
+  CTX: Scoping review and framework paper are T3, not T2
+[2026-07-21] (reported; EVIDENCE,DETERMINE; id=DR-2026-07-20-weighted-reconciliation Option A; unit=D1; src=decisions/DR-2026-07-20-evidence-architecture-weighted-strength-reconciliation.md:43; SUPERSEDES=Option A circle ○ narrowed by the owner circle table of 2026-11-14 (OD-57) per the DR's appended note)
+  Q: A `regulatory_stratum_only` cell becomes a `○`-strength best-practice determination — surfaced, but always labelled weak/code-floor and carrying the anti-laundering language.
+  CTX: Text of Option A, which the owner ruled for on 2026-07-21; recorder wording.
+[2026-07-21] (ruling; EVIDENCE,DOCTRINE,DETERMINE; id=DR-2026-07-21-option-a §6; unit=D1; src=decisions/DR-2026-07-21-evidence-architecture-option-a-execution.md:134; SUPERSEDES=mission doctrine #2 "in error" rule; narrowed by the owner definitions of 2026-11-14 per the DR's appended note)
+  Q: no, it's just weak
+  CTX: Owner ruling that a best-practice claim derived solely from code consensus is a weak-band claim, not an error.
+[2026-07-21] (ruling; EVIDENCE,DETERMINE; id=DR-2026-07-21-option-a; unit=D1; src=decisions/DR-2026-07-21-evidence-architecture-option-a-execution.md:7; SUPERSEDES=Option A weak band narrowed by the owner circle table of 2026-11-14 (OD-57) and the most-accommodating definition, per the DR's appended notes)
+  Q: **Option A** (weak-anchor), plus **direction-aware most-accommodating floor selection**.
+  CTX: Owner ruling on finding F1: regulatory-stratum cells enter best practice at the weak band, with the most accommodating floor chosen by direction.
+[2026-07-21] (instruction; EVIDENCE,PROCESS; id=DR-2026-07-21-tier-doctrine; unit=D1; src=decisions/DR-2026-07-21-tier-doctrine-source-class-consistency.md:10)
+  Q: on owner directive 2026-07-21 ("perform (i)")
+  CTX: Owner directive to start the tier-consistency rulings for the same-DOI dedup batch.
+[2026-07-21] (reported; EVIDENCE; id=DR-2026-07-21-tier-doctrine ruling 1; unit=D1; src=decisions/DR-2026-07-21-tier-doctrine-source-class-consistency.md:32)
+  Q: **Scoping reviews are T3, not T2 (`sr_meta`).**
+  CTX: Accepted default ruling: scoping reviews tier at T3; sr_meta T2 is reserved for systematic reviews and meta-analyses.
+[2026-07-21] (reported; EVIDENCE; id=DR-2026-07-21-tier-doctrine ruling 2; unit=D1; src=decisions/DR-2026-07-21-tier-doctrine-source-class-consistency.md:38)
+  Q: **National accessibility standards are T5 (`national_fw`) at the standard level.**
+  CTX: Accepted default ruling: national standards as standards are T5; a provision adopted as a mandatory code floor is T6.
+[2026-07-21] (reported; EVIDENCE; id=DR-2026-07-21-tier-doctrine ruling 3; unit=D1; src=decisions/DR-2026-07-21-tier-doctrine-source-class-consistency.md:48)
+  Q: **Peer-reviewed conceptual/framework papers are T3, not T2.**
+  CTX: Accepted default ruling: framework-proposing primary papers are T3.
+[2026-07-21] (reported; EVIDENCE; id=DR-2026-07-21-tier-doctrine ruling 4; unit=D1; src=decisions/DR-2026-07-21-tier-doctrine-source-class-consistency.md:52)
+  Q: **Professional design guides are T5 (`national_fw`), not T1/T2.**
+  CTX: Accepted default ruling: professional-body design guides tier at T5.
+[2026-07-21] (ruling; EVIDENCE; id=DR-2026-07-21-tier-doctrine; unit=D1; src=decisions/DR-2026-07-21-tier-doctrine-source-class-consistency.md:6)
+  Q: All five rulings ACCEPTED as proposed
+  CTX: Owner accepted all five source-class tiering rulings as proposed.
+[2026-07-21] (ruling; COPROD,DOCTRINE; id=Owner directive 2026-07-21; unit=G1; src=governance/functional-taxonomy.md:421)
+  Q: We don't have access to lived experience…
+  CTX: Whether lived-experience vetting is a completeness gate (it is standing openness)
+[2026-07-21] (reported; EVIDENCE,DETERMINE; id=Option A; DR-2026-07-21-evidence-architecture-option-a-execution; unit=G1; src=governance/mission-and-epistemics.md:46; SUPERSEDES=code-only best-practice is an error)
+  Q: a best-practice claim derived solely from code consensus — convergence across Tier 4–6 sources — is **not *in error*; it is a weak-band (○) best-practice claim**
+  CTX: Whether code-only best practice is an error (Option A: weak-band flagged claim)
+[2026-07-21] (reported; EVIDENCE,DETERMINE; id=DR-2026-07-21-evidence-architecture-option-a-execution; unit=P1; src=pr-corpus.txt:1507)
+  Q: Owner ruled **Option A**: a determination whose entire basis is the regulatory stratum (T4–6) **is best practice at the weak band (○)** — always flagged weak/code-derived with the convergence-not-evidence caveat — plus **direction-aware most-accommodating** floor selection.
+  CTX: Owner ruled how a determination resting wholly on regulatory stratum T4-6 is stated (weak band); PR #41
+[2026-07-21] (ruling; EVIDENCE,DETERMINE; id=amended 2026-07-21, owner directive, Option A; unit=L1; src=references/project-standards.md:20)
+  Q: A BPC best_practice_synthesis that derives its value solely from code consensus is a weak-band (○) best-practice claim
+  CTX: How to grade a best-practice value derived only from code consensus.
+[2026-07-21] (reported; COPROD,SCOPE,DOCTRINE; id=G1 dissolved; unit=W2; src=workplan/ratification-execution-register-2026-07-21.md:13)
+  Q: Owner directive: lived-experience *vetting* would require an infinite surface (every cross-cut × context per §0.5/T9), so it cannot gate.
+  CTX: Third-person report that the owner dissolved the Co-1 review gate as a completeness gate.
+[2026-07-22] (ruling; COPROD,MODEL; id=None; unit=H2; src=commit-messages-owner.txt:1936)
+  Q: Owner directive "just do it" (Co-1 lived-experience review is unavailable — and, per the ratified irreducibility principle, an infinite surface that can never be a completeness gate).
+  CTX: Whether Co-1 lived-experience review gates taxonomy completeness; dissolved
+[2026-07-25] (ruling; EVIDENCE,DOCTRINE; id=RULE 2026-07-25 Symmetric disclosure; unit=L1; src=references/project-standards.md:594)
+  Q: disclose your own sources' status as fully as you disclose your rivals'.
+  CTX: Symmetric disclosure when a document discounts other sources.
+[2026-07-26] (instruction; VERIFY,PROCESS; id=None; unit=P1; src=pr-corpus.txt:11507)
+  Q: Pushed on owner instruction to run an adversarial pass and read the sources.
+  CTX: Comment on PR #73 (assistant-authored): owner instructed an adversarial pass and reading the sources
+[2026-07-26] (correction; VERIFY,RESEARCH,PROCESS; id=None; unit=S3; src=sessions/session_2026-07-26-energy-conservation-rest-points-seating-adversarial.md:5)
+  Q: adversarial pass. you should be reading your sources btw.
+  CTX: Owner correction after batch 3 admitted four primary sources on Crossref metadata alone without reading them.
+[~2026-08] (reported; VERIFY,EVIDENCE; id=D-0157; unit=R1; src=skills/gap-driven-mining_SKILL.md:209)
+  Q: suffixed values "are not verified properly"
+  CTX: Owner ruling D-0157 on suffixed verification values: not verified properly.
+[2026-08-02] (reported; EVIDENCE,DETERMINE; id=None; unit=H2; src=commit-messages-owner.txt:2773)
+  Q: C10 makes an owner ruling enforceable: a stated or provisional cell may not rest on a source whose data was never captured, because pending means nobody has confirmed the source contains what the cell claims.
+  CTX: Owner ruling on when a cell may be stated or provisional
+[2026-08-02] (ruling; EVIDENCE,VERIFY,DB; id=None; unit=P1; src=pr-corpus.txt:11617)
+  Q: pending isn't good enough for us — anything pending may well not exist.
+  CTX: Owner ruling about cells citing capture-pending sources (comment on PR #78); the C10 check built on it was rewritten 2026-08-03 as the assistant mis-defined capture-pending
+[2026-08-04] (correction; VERIFY,EVIDENCE,DB; id=D-0157; unit=H2; src=commit-messages-owner.txt:3060)
+  Q: The owner rejected the premise: grades of VERIFIED mean either the sources are not properly verified or the definition of verified is broken.
+  CTX: Assistant drafted DR ratifying a session-coined verification-status vocabulary; owner rejected the premise
+[2026-08-04] (reported; VERIFY,TERMS; id=D-0157; unit=H2; src=commit-messages-owner.txt:3070)
+  Q: the meaning the owner inferred reading it cold
+  CTX: Status words like UNVERIFIED-1 were read by the owner as meaning something other than governance documents defined
+[2026-08-04] (ruling; VERIFY,DB; id=D-0157; unit=H2; src=commit-messages-owner.txt:3299)
+  Q: Ratified with the owner's DISPUTED ruling already folded in -- DISPUTED survives as the closure reason disputed-existence, because there may be no resolution for something
+  CTX: Status DISPUTED kept only as a closure reason
+[2026-08-04] (ruling; VERIFY,DB; id=None; unit=D2; src=decisions/DR-2026-08-04-verification-status-is-a-standing-not-a-history.md:161)
+  Q: "attempt count is the third column for that set."
+  CTX: Owner: attempt count as third verification column.
+[2026-08-04] (ruling; VERIFY,DB; id=None; unit=D2; src=decisions/DR-2026-08-04-verification-status-is-a-standing-not-a-history.md:163)
+  Q: "PARTIAL no longer exists because that doesn't really mean anything."
+  CTX: Owner retiring PARTIAL verification value.
+[2026-08-04] (reported; VERIFY,DB; id=None; unit=D2; src=decisions/DR-2026-08-04-verification-status-is-a-standing-not-a-history.md:206)
+  Q: The owner's question: *how could there be no attempt made?*
+  CTX: Owner asked how a verified row could have zero attempts.
+[2026-08-04] (reported; VERIFY,DB; id=None; unit=D2; src=decisions/DR-2026-08-04-verification-status-is-a-standing-not-a-history.md:292)
+  Q: *"so long as it is flagged for a return"*
+  CTX: Owner's condition for keeping PARTIAL.
+[2026-08-04] (reported; VERIFY,DB; id=None; unit=D2; src=decisions/DR-2026-08-04-verification-status-is-a-standing-not-a-history.md:3)
+  Q: owner directive 2026-08-04 ("ratify all, dispatch resolver")
+  CTX: Owner ratified the verification_status standing/disposition/attempt vocabulary DR.
+[2026-08-04] (ruling; VERIFY,DB; id=None; unit=D2; src=decisions/DR-2026-08-04-verification-status-is-a-standing-not-a-history.md:313)
+  Q: *"DISPUTED survives because of the possibility that there is no resolution for something."*
+  CTX: Owner ruling keeping DISPUTED, as a closure reason.
+[2026-08-04] (correction; VERIFY,DB; id=None; unit=D2; src=decisions/DR-2026-08-04-verification-status-is-a-standing-not-a-history.md:39)
+  Q: "UNVERIFIED-1 is a problem too"
+  CTX: Owner on UNVERIFIED-1 value.
+[2026-08-04] (correction; VERIFY,DB; id=None; unit=D2; src=decisions/DR-2026-08-04-verification-status-is-a-standing-not-a-history.md:41)
+  Q: "VERIFIED-WITH-CORRECTION is meaningless. it's merely verified"
+  CTX: Owner on VERIFIED-WITH-CORRECTION value.
+[2026-08-04] (statement; VERIFY,DB; id=None; unit=D2; src=decisions/DR-2026-08-04-verification-status-is-a-standing-not-a-history.md:80)
+  Q: *"verification-1 probably means a second attempt was made."*
+  CTX: Owner reading the -1 suffix cold, opposite to the documented meaning.
+[2026-08-04] (ruling; VERIFY,DB; id=D-0157; DR-2026-08-04; unit=G1; src=governance/evidence-methodology.md:17)
+  Q: is merely verified
+  CTX: Owner ruling that a verified source with a correction is history, simply verified
+[2026-08-04] (ruling; VERIFY,DB; id=D-0157; unit=G1; src=governance/retired-vocabulary.yaml:497)
+  Q: meaningless. it's merely
+      verified
+  CTX: Owner ruling on the value VERIFIED-WITH-CORRECTION
+[2026-08-04] (correction; VERIFY,DB; id=D-0157; unit=P1; src=pr-corpus.txt:3285)
+  Q: the owner rejected the premise and the DR argues the opposite
+  CTX: Owner rejected drafting a DR to ratify the session-coined verification_status vocabulary (UNVERIFIED-1, VERIFIED-2 etc.)
+[2026-08-04] (ruling; VERIFY,DB,EVIDENCE; id=D-0157; unit=P1; src=pr-corpus.txt:3292)
+  Q: because of the possibility that there is no resolution for something.
+  CTX: Owner ruling why DISPUTED survives as closure reason disputed-existence
+[2026-08-04] (ruling; VERIFY,EVIDENCE; id=D-0157; unit=P1; src=pr-corpus.txt:3571)
+  Q: are not verified properly
+  CTX: Owner ruling that suffixed verification values do not count as verified (PR #84 body)
+[2026-08-05] (reported; VERIFY,EVIDENCE; id=D-0157; unit=H2; src=commit-messages-owner.txt:3767)
+  Q: the owner ruled that suffixed values "are not verified properly", so UNVERIFIED does not clear an evidence gate.
+  CTX: Owner ruling on verification-status values with suffixes: not verified properly
+[2026-08-05] (reported; VERIFY,DB; id=D-0157; unit=H2; src=commit-messages-owner.txt:3802)
+  Q: per the owner's ruling that a correction is history and the source is merely verified.
+  CTX: VERIFIED-WITH-CORRECTION folded into VERIFIED; correction is history in a note
+[2026-08-06] (correction; VERIFY,DB; id=None; unit=D2; src=decisions/DR-2026-08-06-clean-room-evidence-reset.md:81)
+  Q: It was nearly reset on the reasoning that it "has no `ref_id`, so it is unprovenanced." That reasoning was wrong, and the owner caught it.
+  CTX: Owner corrected: code-standard values are sourced by clause, so jurisdictional_values stays.
+[2026-08-11] (correction; VERIFY,DB; id=None; unit=H2; src=commit-messages-owner.txt:4188)
+  Q: Owner correction, and it reframes the fabrication finding.
+  CTX: Assistant treated a rewritten corridor width as a tampering result; owner corrected: the defect is values stored detached from the text that licenses them
+[2026-08-11] (correction; EVIDENCE,RENDER,DETERMINE; id=None; unit=H2; src=commit-messages-owner.txt:4285)
+  Q: The owner states the scheme carries a triangle with the same fill semantics as the circles.
+  CTX: Assistant claimed doctrine had no band for derived values; owner stated the derived-value triangle marker exists
+[2026-08-11] (reported; VERIFY,GOAL; id=None; unit=W1; src=workplan/2026-08-11-remediation-and-pipeline-anatomy.md:325)
+  Q: the project must be verifiable through GitHub, concretely, without risk of hallucinated content passing as real.
+  CTX: Owner requirement (recorder report): project verifiable through GitHub without hallucinated content passing.
+[2026-08-11] (correction; VERIFY,EVIDENCE; id=None; unit=W1; src=workplan/2026-08-11-remediation-and-pipeline-anatomy.md:420)
+  Q: 1800 mm is a perfectly plausible corridor width.
+  CTX: Owner correction (recorder report) that a rewritten value is not a tampering finding; the defect is the value being stored detached from its licensing words.
+[~2026-08-12] (reported; VERIFY,DB; id=verification_closure_reason vocabulary; unit=A1; src=audits/2026-08-12c-pipeline-probe-log.md:3124)
+  Q: 'disputed-existence'          -- owner ruling: there may be no resolution
+  CTX: Why 'disputed-existence' is a permitted closure reason: a source's existence may stay unresolved (same text at line 4678)
+[~2026-08-12] (reported; VERIFY,PROCESS; id=None; unit=S3; src=sessions/session_2026-08-12-commit-91-review-and-corridor-walk.md:145)
+  Q: At owner direction, the work log was audited forward, backward, for completeness, and for
+internal consistency.
+  CTX: Owner direction to audit the pipeline-walk work log in four directions.
+[2026-08-13] (correction; VERIFY,RENDER; id=None; unit=H2; src=commit-messages-owner.txt:5130)
+  Q: Owner: the vetting surface exists so the context is THERE; navigating to the source and finding the location is onerous.
+  CTX: Assistant proposed locators for the vetting surface; owner: screenshots of the context are primary
+[2026-08-13] (ruling; VERIFY,RENDER; id=None; unit=P1; src=pr-corpus.txt:4381)
+  Q: because navigating to the source and finding the location is onerous.
+  CTX: Owner ruled a backend surface showing the extract or screenshot behind each determination (PR #99/#100 plan section 5)
+[2026-08-15] (correction; VERIFY,PROCESS; id=None; unit=H2; src=commit-messages-owner.txt:5707)
+  Q: Owner asked for a re-derivation. It broke two claims in the work already pushed.
+  CTX: Owner asked for re-derivation of the assistant claims; two were false
+[2026-08-15] (reported; COPROD,DETERMINE; id=None; unit=P1; src=pr-corpus.txt:4575)
+  Q: was ratified **as a named owner commitment**
+  CTX: Owner commitment: community-rooted claims fully assertable as population_only; no functional derivation may flatten a community claim (H2 cultural-claim protection)
+[2026-08-15] (reported; EVIDENCE,DB; id=D-0162; unit=S3; src=sessions/session_2026-08-15-owner-decisions-group-1.md:22)
+  Q: **Decision 2 — the Tier-1 retirement batch.** Approved whole.
+  CTX: Owner approved the Tier-1 retirement batch whole (migration 059).
+[2026-08-19] (ruling; VERIFY,RESEARCH; id=None; unit=H2; src=commit-messages-owner.txt:6682)
+  Q: Owner also ruled that raw retrieval artefacts be persisted; that is built here.
+  CTX: Whether raw retrieval payloads are persisted
+[2026-08-19] (ruling; VERIFY,SIMPLICITY; id=None; unit=H2; src=commit-messages-owner.txt:6728)
+  Q: Owner ruling: storage is cheap, the log is read only when auditing fidelity, and that is exactly when it is irreplaceable.
+  CTX: Why raw retrieval payloads are stored despite size
+[~2026-08-20] (reported; EVIDENCE,VERIFY,DETERMINE; id=owner directive 2026-08-20; unit=S3; src=sessions/session_2026-08-20-provenance-walk.md:72)
+  Q: **Bearing on tier grading, per owner directive:** a tier is a JUDGEMENT, and a judgement with no
+recorded derivation is an assertion.
+  CTX: Owner directive: a tier is a judgement needing recorded derivation; NULL Co-1 provenance is the same defect as a citation written from memory.
+[2026-08-22] (answer; EVIDENCE; id=D-0166 / OD-E; unit=H2; src=commit-messages-owner.txt:7672)
+  Q: D-0166 (OD-E) — REF-00967 re-graded Tier 1 to Tier 3, with scope='lower_control' written in the same act because scope is the derivation INPUT
+  CTX: Tier of REF-00967: re-graded from T1 to T3
+[2026-08-22] (reported; EVIDENCE; id=D-0166; unit=P1; src=pr-corpus.txt:5059)
+  Q: **D-0166 (OD-E)** — REF-00967 re-graded T1 → T3 with `scope='lower_control'`, so the tier is now *derived* rather than asserted.
+  CTX: Owner decision OD-E: REF-00967 re-graded T1 to T3; tier derived not asserted (PR #113)
+[2026-08-22] (reported; EVIDENCE; id=OD-E / D-0166; unit=S3; src=sessions/session_2026-08-22-record-correction-and-biblio-repair.md:232)
+  Q: **OD-E → D-0166. REF-00967 re-graded Tier 1 → Tier 3**
+  CTX: Owner ruled REF-00967 be re-graded Tier 1 to Tier 3 with scope lower_control, so the tier is derived.
+[2026-08-27] (ruling; EVIDENCE,RESEARCH,MODEL; id=None; unit=H2; src=commit-messages-owner.txt:10122)
+  Q: Owner: 'evidence states relevant items, and relevancy is something that must be adjudicated against a topic/category/concept'.
+  CTX: Relevance is an adjudication at collection, against a topic
+[2026-08-27] (definition; EVIDENCE,MODEL; id=None; unit=R1; src=references/owner-notes/2026-08-27-architecture-note.md:89)
+  Q: delivers a verdict on an evidence item for what tier of evidence hierarchy it belongs to (1, 2…6)
+  CTX: Owner defines what the judgment stage does with an evidence item.
+[2026-08-31] (answer; COPROD,EVIDENCE; id=OD-D / D-0178; unit=H2; src=commit-messages-owner.txt:10889)
+  Q: OD-D  A Co-1 tier is unwarranted-pending unless co1_provenance NAMES the co-production.
+  CTX: When a Co-1 tier is warranted: only if provenance names the co-production
+[2026-08-31] (answer; EVIDENCE; id=OD-E / D-0179; unit=H2; src=commit-messages-owner.txt:10891)
+  Q: OD-E  REF-00967 belongs at T3 -- and is already there.
+  CTX: Tier of REF-00967
+[2026-08-31] (ruling; COPROD,EVIDENCE; id=OD-D; unit=H2; src=commit-messages-owner.txt:10900)
+  Q: The ruled test -- "Co-1 with co1_provenance NULL is unwarranted-pending"
+  CTX: The originally ruled Co-1 test; later re-put because it would examine nothing
+[2026-08-31] (reported; COPROD,EVIDENCE,VERIFY; id=OD-D / D-0178; unit=D2; src=decisions/DR-2026-08-31-co1-warrant-must-name-the-co-production.md:1)
+  Q: OD-D: a Co-1 tier is unwarranted-pending unless co1_provenance NAMES the co-production. 'published_corpus' is not a co-production warrant.
+  CTX: Owner ruling: Co-1 tier requires provenance naming the co-production.
+[2026-08-31] (reported; EVIDENCE; id=OD-E / D-0179; unit=D2; src=decisions/DR-2026-08-31-ref-00967-already-t3.md:1)
+  Q: OD-E: REF-00967 belongs at T3, not T1.
+  CTX: Owner ruling: REF-00967 an n=27 single-centre EEG study belongs at T3.
+[2026-08-31] (reported; COPROD,EVIDENCE; id=OD-D; unit=P1; src=pr-corpus.txt:5667)
+  Q: So the question went **back to the owner** rather than being recorded as adopted.
+  CTX: OD-D re-ruled: Co-1 tier is unwarranted-pending unless co1_provenance names the co-production; published_corpus is not co-production
+[2026-08-31] (reported; COPROD,EVIDENCE; id=OD-D; unit=P1; src=pr-corpus.txt:5667)
+  Q: The re-ruled test is substantive: `published_corpus` says where a source was *published*, not that disabled people *co-produced* it — and co-production is the entire Co-1 warrant under CRPD Art 4.3.
+  CTX: Owner re-ruled test for Co-1 tier warrant (PR #124)
+[~2026-09] (ruling; EVIDENCE,VERIFY; id=LED-201; unit=W2; src=workplan/pipeline-state-graph/RULINGS.md:225)
+  Q: "skimmed values are not publishable"
+  CTX: Whether a value from a skim may be published.
+[~2026-09-02] (definition; EVIDENCE,RESEARCH,TERMS; id=None; unit=OM-09; src=owner-messages-2026-09.txt:42)
+  Q: DOI leads are not evidence because they aren't tied to anything. they're for research
+  CTX: Defines DOI leads as research, not evidence (compaction summary quote).
+[2026-09-11] (reported; VERIFY,MODEL; id=None; unit=H2; src=commit-messages-owner.txt:13765)
+  Q: The owner supplied https://icd.who.int/browse/
+  CTX: Owner supplied the ICD-11 browser address enabling retrieval
+[2026-09-12] (answer; VERIFY,EVIDENCE; id=2026-09-12 scope escalation ruling 1 (REF-00784); unit=L2; src=references/project-standards.md:3070)
+  Q: retrieve the abstract first, then let scope and tier follow from the bytes
+  CTX: Owner selected an option (recorded as selection, no prose by owner): retrieve the abstract first, then let scope and tier follow.
+[2026-09-12] (answer; EVIDENCE; id=2026-09-12 scope escalation ruling 2 (REF-00971, REF-00972); unit=L2; src=references/project-standards.md:3081)
+  Q: `lower_control` on both.
+  CTX: Owner selected the scope value lower_control for both device bench-measurement sources (recorded as selection).
+[2026-09-12] (answer; VERIFY,EVIDENCE; id=2026-09-12 scope escalation ruling 3 (REF-00976); unit=L2; src=references/project-standards.md:3088)
+  Q: retrieve the J-STAGE record.
+  CTX: Owner selected retrieving the J-STAGE record before deciding scope (recorded as selection).
+[2026-09-13] (ruling; EVIDENCE,VERIFY; id=B5(b) rulings; unit=H2; src=commit-messages-owner.txt:14057)
+  Q: Owner ruled on three of the four B5(b) questions; all three executed the same day, from retrieved payloads rather than from prose.
+  CTX: Scope of three sources: retrieve before deciding; lower_control scope for bench measurement; survey of building stock
+[2026-09-13] (ruling; VERIFY,EVIDENCE,RESEARCH; id=B5(b) ruling 1; unit=H2; src=commit-messages-owner.txt:14060)
+  Q: the owner chose retrieve-before-deciding.
+  CTX: Decide tier by retrieving the source, not from prose
+[2026-09-13] (ruling; EVIDENCE,DETERMINE; id=2026-09-13 upgrade ruling; unit=H2; src=commit-messages-owner.txt:14101)
+  Q: Owner, verbatim: "Sometimes code standards come from T1. If a code standard is being confirmed as genuine best practice according to studies, then the code/regulatory input can be upgraded." And: "It is when a code/regulatory input does not have research backing that it gets the empty circle."
+  CTX: When a code value is upgraded; when it gets the empty circle
+[2026-09-13] (ruling; EVIDENCE,DETERMINE; id=2026-09-13 weighted average; unit=H2; src=commit-messages-owner.txt:14134; SUPERSEDES=weakest-link recommendation of the 2026-09-13 design pass)
+  Q: Owner, verbatim: "Derived figures are a weighted average of their figures. If something has like two T1 and a single T4...it's probably a half circle."
+  CTX: Marker for a derived figure
+[2026-09-13] (ruling; EVIDENCE,DETERMINE; id=2026-09-13 insufficient finding; unit=H2; src=commit-messages-owner.txt:14167)
+  Q: Owner: "Insufficient findings don't provide anything, do they? They're insufficient. All you do is log you looked at them, I think"
+  CTX: What an insufficient-code finding contributes to a determination
+[2026-09-13] (reported; EVIDENCE,DETERMINE; id=2026-09-13 insufficient finding; unit=H2; src=commit-messages-owner.txt:14183)
+  Q: As confirmed: such a finding cannot say what the right number is, so it supplies no value and cannot move a cell off pending-on-value; it does establish that the existing value is wrong for these people, anchors direction at its own source's tier, and is rendered.
+  CTX: Owner confirmation of reading: supplies direction not value
+[2026-09-13] (ruling; EVIDENCE; id=2026-09-13 grey echo; unit=H2; src=commit-messages-owner.txt:14192)
+  Q: Owner, verbatim: "If T3-grey is the same value as T6, I think T3-grey is not T3 but T6"
+  CTX: Tier of grey literature repeating a code value
+[2026-09-13] (answer; EVIDENCE,DETERMINE; id=2026-09-13 round down; unit=H2; src=commit-messages-owner.txt:14224)
+  Q: Owner: "yeah round down" -- closing the weighting function left open by the weighted-average ruling.
+  CTX: Rounding for derived-figure band: floor of the mean of ordinals
+[2026-09-13] (ruling; VERIFY,RESEARCH,DB; id=2026-09-13 corpus clear; unit=H2; src=commit-messages-owner.txt:14407)
+  Q: Owner ruling 2026-09-13: "all the circulation rows that have been produced are not able to be trusted, so we have to redo them all from the start."
+  CTX: Whether the circulation rows produced so far are trusted: no; redo from the start
+[2026-09-13] (ruling; EVIDENCE; id=Owner ruling 2026-09-13 (PS:3259); unit=G1; src=governance/glossary.md:635)
+  Q: If T3-grey is the same value as T6, I think T3-grey is not T3 but T6
+  CTX: How grey literature stating a code value is classed
+[2026-09-13] (reported; EVIDENCE,DETERMINE; id=Owner ruling 2026-09-13; unit=G1; src=governance/tier-system.md:78)
+  Q: A derived figure (`figure_role='derived'`) takes the floor of the mean of its inputs' circle ordinals (`●` 3, `◐` 2, `○` 1; owner, 2026-09-13).
+  CTX: How a derived figure is weighted
+[2026-09-13] (ruling; EVIDENCE,DETERMINE; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1053)
+  Q: Sometimes code standards come from T1. If a code standard is being confirmed as genuine best practice according to studies, then the code/regulatory input can be upgraded.
+  CTX: Banding ruling: code values confirmed by research can be upgraded.
+[2026-09-13] (ruling; EVIDENCE,DETERMINE; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1055)
+  Q: It is when a code/regulatory input does not have research backing that it gets the empty circle
+  CTX: Banding ruling: unbacked code/regulatory input gets the empty circle.
+[2026-09-13] (ruling; EVIDENCE,DETERMINE; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1058)
+  Q: Derived figures are a weighted average of their figures. If something has like two T1 and a single T4...it's probably a half circle
+  CTX: Marker for derived figures is a weighted average of inputs.
+[2026-09-13] (answer; EVIDENCE,DETERMINE; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1061)
+  Q: yeah round down
+  CTX: Answer on rounding a banded mean: round down.
+[~2026-09-13] (statement; VERIFY,PROCESS; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1186)
+  Q: How do we ensure that our pipeline tools are actually acting upon our data rather than being vacuous?
+  CTX: Concern that tools be non-vacuous (compaction summary quote).
+[~2026-09-13] (statement; EVIDENCE,DETERMINE; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1200)
+  Q: Insufficient findings don't provide anything, do they? They're insufficient. All you do is log you looked at them, I think
+  CTX: On insufficient findings supplying no value; AskUserQuestion answer: supplies no VALUE, but is real evidence (compaction summary quote).
+[~2026-09-13] (answer; EVIDENCE,DETERMINE; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1200)
+  Q: Supplies no VALUE, but is real evidence
+  CTX: AskUserQuestion answer on how an insufficient finding is classed (compaction summary).
+[~2026-09-13] (ruling; EVIDENCE,DETERMINE; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1201)
+  Q: If T3-grey is the same value as T6, I think T3-grey is not T3 but T6
+  CTX: Grey source echoing a code value takes the code's tier (compaction summary quote).
+[~2026-09-13] (statement; VERIFY; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1359)
+  Q: How do we actually verify our evidence is being correctly collected?
+  CTX: Verification of evidence collection (compaction summary quote).
+[2026-09-13] (ruling; EVIDENCE,DETERMINE; id=ledger 2026-09-13 banding 1; unit=P1; src=pr-corpus.txt:6410)
+  Q: A code value **confirmed by research is upgraded**; `○` marks *unbacked* code.
+  CTX: Owner banding ruling 1 (PR #135 body list)
+[2026-09-13] (ruling; EVIDENCE,DETERMINE; id=ledger 2026-09-13 banding 2; unit=P1; src=pr-corpus.txt:6411)
+  Q: **Derived figures take a weighted average** of their inputs, not the weakest.
+  CTX: Owner banding ruling 2
+[2026-09-13] (ruling; EVIDENCE,DETERMINE; id=ledger 2026-09-13 banding 3; unit=P1; src=pr-corpus.txt:6412)
+  Q: An **`insufficient` finding supplies direction, not value**
+  CTX: Owner banding ruling 3
+[2026-09-13] (ruling; EVIDENCE; id=ledger 2026-09-13 banding 4; unit=P1; src=pr-corpus.txt:6413)
+  Q: **Grey literature echoing a code value** is regulatory stratum, not an independent root.
+  CTX: Owner banding ruling 4
+[2026-09-13] (ruling; EVIDENCE,DETERMINE,UNITS; id=ledger 2026-09-13 banding 5; unit=P1; src=pr-corpus.txt:6414)
+  Q: The weighting function: **floored mean of band ordinals** (3/2/1). The owner's 2×T1 + 1×T4 = ◐ case is the acceptance test and falsifies rounding to nearest.
+  CTX: Owner banding ruling 5 (round down)
+[2026-09-13] (ruling; EVIDENCE,DETERMINE; id=2026-09-13 code value confirmed by research is upgraded; unit=L2; src=references/project-standards.md:3126)
+  Q: Sometimes code standards come from T1. If a code standard is being confirmed as genuine best practice according to studies, then the code/regulatory input can be upgraded.
+  CTX: Owner ruling on strength of a cell whose finding is T1 but whose value comes from a code.
+[2026-09-13] (ruling; EVIDENCE,DETERMINE; id=2026-09-13 empty circle only for unbacked code; unit=L2; src=references/project-standards.md:3129)
+  Q: It is when a code/regulatory input does not have research backing that it gets the empty circle.
+  CTX: Owner ruling: the empty circle marks code or regulatory input without research backing.
+[2026-09-13] (ruling; EVIDENCE,DETERMINE; id=2026-09-13 derived figure weighted average; unit=L2; src=references/project-standards.md:3180; SUPERSEDES=design pass weakest-link recommendation)
+  Q: Derived figures are a weighted average of their figures. If something has like two T1 and a single T4...it's probably a half circle.
+  CTX: Owner ruling that a derived figure takes a weighted average of its inputs, not the weakest.
+[2026-09-13] (ruling; EVIDENCE,DETERMINE; id=2026-09-13 insufficient findings; unit=L2; src=references/project-standards.md:3223)
+  Q: Insufficient findings don't provide anything, do they? They're insufficient. All you do is log you looked at them, I think
+  CTX: Owner statement on findings that a code is insufficient; put back to owner for two opposite readings.
+[2026-09-13] (answer; EVIDENCE,DETERMINE; id=2026-09-13 insufficient findings confirmation; unit=L2; src=references/project-standards.md:3227)
+  Q: finding supplies no VALUE, but is real evidence.
+  CTX: Owner's confirmed reading: an insufficient finding supplies no value but is real evidence, stays first-class and is rendered.
+[2026-09-13] (ruling; EVIDENCE; id=2026-09-13 grey literature stating a code value; unit=L2; src=references/project-standards.md:3261)
+  Q: If T3-grey is the same value as T6, I think T3-grey is not T3 but T6
+  CTX: Owner ruling that grey literature stating a code's value is regulatory stratum, not independent evidence.
+[2026-09-13] (answer; EVIDENCE,DETERMINE; id=2026-09-13 derived-figure weighting function; unit=L2; src=references/project-standards.md:3306)
+  Q: yeah round down
+  CTX: Owner answer closing the weighted-average ruling: mean of band ordinals, rounded down.
+[2026-09-13] (reported; EVIDENCE,DETERMINE; id=owner ruling 2026-09-13; unit=L4; src=references/project-standards.md:6314)
+  Q: Derived figures are a weighted average of their figures
+  CTX: Owner ruling 2026-09-13 on grading derived figures, quoted inside delegated OD-40.
+[2026-09-13] (ruling; EVIDENCE,DETERMINE; id=owner ruling 2026-09-13; unit=S3; src=sessions/session_2026-09-16-research-batch-08-ramp-gradient.md:158)
+  Q: A study that merely uses a code value as its rig
+setting is not confirming it
+  CTX: Owner ruling: a study using a code value as its rig setting is not confirming the code value.
+[2026-09-13] (ruling; EVIDENCE,DETERMINE; id=LED-159; unit=W2; src=workplan/pipeline-state-graph/RULINGS.md:256)
+  Q: a code value confirmed "according to studies" is upgraded; the empty circle is for code "without research backing"
+  CTX: Marker band of a code value that a study confirms.
+[2026-09-13] (ruling; EVIDENCE,DETERMINE; id=owner 2026-09-13; unit=W2; src=workplan/pipeline-state-graph/rehearsals/C-r7-tier-marker.md:137)
+  Q: "a derived figure takes a WEIGHTED AVERAGE … not the weakest one"
+  CTX: How a derived figure takes its grade.
+[2026-09-13] (ruling; EVIDENCE,DETERMINE; id=owner 2026-09-13; unit=W2; src=workplan/pipeline-state-graph/rehearsals/C-r7-tier-marker.md:137)
+  Q: "mean of band ordinals, ROUNDED DOWN"
+  CTX: Rule for the grade of a derived figure.
+[2026-09-13] (ruling; EVIDENCE; id=owner 2026-09-13; unit=W2; src=workplan/pipeline-state-graph/rehearsals/C-r7-tier-marker.md:153)
+  Q: "grey literature that states a code's value is regulatory stratum"
+  CTX: Which stratum grey literature stating a code value belongs to.
+[2026-09-16] (ruling; EVIDENCE,DETERMINE,RESEARCH; id=2026-09-16 proxy; unit=H2; src=commit-messages-owner.txt:15074; SUPERSEDES=figure_role claim/derived-only gathering)
+  Q: Owner, 2026-09-16: 'even if they aren't asserting a gradient, they are examining the impacts of gradients ... adjudication will be able to reason that whatever range of gradients corresponds to the best outcomes is the best range' — and, on the limit of that, 'yes it's not perfect it's a proxy'.
+  CTX: Whether a source measuring the effect of a parameter is silent on it
+[2026-09-16] (statement; EVIDENCE,DETERMINE; id=Owner statement 2026-09-16 dose-response proxy; unit=L3; src=references/project-standards.md:3598)
+  Q: **"yes it's not perfect it's a proxy"**
+  CTX: Reply on being shown the limit of the dose-response inference.
+[~2026-09-16] (reported; VERIFY,COPROD; id=None; unit=S3; src=sessions/session_2026-09-16-research-batch-09-ramp-gradient-co1.md:135)
+  Q: A second gap, raised by the owner mid-session and shipped
+  CTX: Owner raised that the repository could not read PDFs, the format Co-1 evidence arrives in; pypdf declared.
+[2026-09-17] (ruling; VERIFY,RESEARCH; id=None; unit=H2; src=commit-messages-owner.txt:15373)
+  Q: Both on owner ruling, 2026-09-17.
+  CTX: R9a widened to URL; the contract gate runs in CI
+[2026-09-17] (instruction; VERIFY; id=None; unit=H2; src=commit-messages-owner.txt:15417)
+  Q: The encoding gap, on owner instruction.
+  CTX: Retrieval log must be able to read the bytes it holds
+[2026-09-18] (ruling; EVIDENCE; id=2026-09-18 historical grounding; unit=H2; src=commit-messages-owner.txt:16057)
+  Q: T3 by OWNER RULING 2026-09-18 — 1979 work is historical grounding, not a current standard — which overrode this session's own reading of the tier ladder as clinical/high_control.
+  CTX: Tier of a 1979 government report: T3 as historical grounding
+[2026-09-18] (instruction; VERIFY,PROCESS; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1466)
+  Q: Before performing Batch 13, review the tables for quality of content created for the pipeline then check for walkability.
+  CTX: Review content quality and walkability before the next batch.
+[2026-09-18] (ruling; EVIDENCE,RESEARCH; id=ledger 2026-09-18; unit=P1; src=pr-corpus.txt:7554)
+  Q: 1979 work … great for historical grounding
+  CTX: Owner ruling admitting Templer FHWA-RD-79-3 as T3 grey (currency not design); PR #150
+[2026-09-18] (ruling; EVIDENCE; id=Owner ruling 2026-09-18 1979 historical grounding; unit=L3; src=references/project-standards.md:3927)
+  Q: **"I don't think 1979 work is great for today standards but it's great for historical grounding"**
+  CTX: How to tier a 1979 high-control study: currency vs design quality.
+[2026-09-18] (ruling; EVIDENCE,DETERMINE; id=owner ruling 2026-09-18 REF-01005; unit=S3; src=sessions/session_2026-09-18-research-batch-18-archive-route-ramp-threshold.md:45)
+  Q: I don't think 1979
+work is great for today standards but it's great for historical grounding
+  CTX: Owner ruling admitting the 1979 ramp study at T3 grey on currency grounds rather than T1 on design quality.
+[2026-09-18] (reported; EVIDENCE,DETERMINE; id=owner ruling 2026-09-18 REF-01005; unit=S3; src=sessions/session_2026-09-18-research-batch-18-archive-route-ramp-threshold.md:52)
+  Q: The ruling refuses it on **currency**, not on design quality — a
+determination states what to build *now*
+  CTX: Recorder's reading of why the owner's ruling places the 1979 study at T3: determinations state what to build now.
+[2026-09-25] (ruling; EVIDENCE,RESEARCH,VERIFY; id=2026-09-25 rulings; unit=H2; src=commit-messages-owner.txt:16603)
+  Q: Owner rulings 2026-09-25, recorded on contact in references/project-standards.md:
+  CTX: REF-01007 re-graded PROXY to PARTIAL; TERM-089 narrowed; candidates exhausted; privacy
+[2026-09-25] (reported; EVIDENCE,COPROD; id=Owner rulings 2026-09-25 (3); unit=L3; src=references/project-standards.md:3997)
+  Q: REF-01007 (Pinto 2021, a census of Brazilian primary-care facilities) is re-graded PROXY → PARTIAL,
+  matching REF-01006. Whether an audit's participants were disabled is a Co-1 question, not a
+  criterion of population-match directness.
+  CTX: Relayed: facility audit population grade does not turn on auditors being disabled.
+[2026-09-25] (reported; EVIDENCE,COPROD; id=owner ruling 2026-09-25 #10; unit=S3; src=sessions/session_2026-09-25-research-batch-20-audit-cluster-templer-fhwa.md:89)
+  Q: **#10: REF-01007 re-graded PROXY → PARTIAL**, matching REF-01006. Whether an audit's participants
+   were disabled is a Co-1 question, not a population-directness criterion.
+  CTX: Owner ruling: a facility audit's population-match grade does not turn on whether its auditors were disabled.
+[2026-09-25] (reported; EVIDENCE,COPROD; id=A FACILITY AUDIT'S POPULATION GRADE DOES NOT TURN ON WHETHER ITS AUDITORS WERE DISABLED; unit=S3; src=sessions/session_2026-09-28-research-batch-21-selection.md:20)
+  Q: Both grounds are exactly what the owner ruled out on 2026-09-25
+  CTX: Recorder: grading a facility audit PROXY because auditors/facilitators lacked mobility impairment was ruled out by the owner on 2026-09-25.
+[2026-10-01] (reported; EVIDENCE,RESEARCH; id=~2026-10-01; unit=H1; src=CLAUDE.md:160)
+  Q: that an owner ruling deliberately cleared
+  CTX: Owner ruling cleared corpus floors; test deleted 2026-10-01 (d5d18ac2).
+[~2026-10-12] (reported; VERIFY,PROCESS; id=None; unit=OM-10; src=owner-messages-2026-10.txt:470)
+  Q: "antagonist runs to ensure 100% accuracy"
+  CTX: Mid-turn addition: antagonist passes on the workplan
+[2026-10-21] (reported; EVIDENCE; id=2026-10-21 (third); unit=H1; src=claude-md-commit-messages.txt:2959)
+  Q: an absence found at a tested value confirms it, ○ includes an unretrievable source
+  CTX: Owner statements: absence at a tested value confirms; open circle includes an unretrievable source (498057c5).
+[2026-10-21] (reported; EVIDENCE,DETERMINE; id=2026-10-21 Owner statements; unit=H2; src=commit-messages-owner.txt:18432)
+  Q: Owner statements 2026-10-21 (ledger entry appended): a skimmed or absent finding supplies no direction and confirms nothing
+  CTX: Evidence-reading rules for a skimmed or absent finding, reported by the commit
+[2026-10-21] (reported; EVIDENCE,VERIFY; id=2026-10-21 Owner statements; unit=H2; src=commit-messages-owner.txt:18432)
+  Q: a source must be verified to earn a band above weak; one confirmed clause does not confirm a code
+  CTX: Band and code-confirmation rules, reported by the commit
+[2026-10-21] (reported; EVIDENCE,DETERMINE; id=2026-10-21 Owner statements (third); unit=H2; src=commit-messages-owner.txt:18454)
+  Q: owner statements 2026-10-21 (third): an absence found at a tested value confirms it, ○ includes an unretrievable source
+  CTX: Absence confirms a tested value; empty circle covers unretrievable sources
+[2026-10-21] (answer; EVIDENCE,RESEARCH; id=None; unit=OM-10; src=owner-messages-2026-10.txt:1312)
+  Q: 1. no. skimmed findings cue tools for a dedicated pass.
+  CTX: Answer to numbered question 1; skimmed findings only cue a dedicated pass
+[2026-10-21] (answer; VERIFY,EVIDENCE; id=None; unit=OM-10; src=owner-messages-2026-10.txt:1314)
+  Q: 3. must be verified
+  CTX: Answer to numbered question 3; question text not in this file
+[2026-10-21] (instruction; VERIFY,EVIDENCE; id=None; unit=OM-10; src=owner-messages-2026-10.txt:1319)
+  Q: Define your understanding of unverified, and explain why we worked have unverified material
+  CTX: Asks the assistant to define unverified and justify holding unverified material
+[2026-10-21] (ruling; EVIDENCE,RESEARCH,DETERMINE; id=None; unit=OM-10; src=owner-messages-2026-10.txt:1323)
+  Q: Reading A... but the issue is that there ARE values, which are the existing ones that were tested. The "absence" of the findings is actually research support for that tested code value, so it's actually a supplemental document that supports those code values
+  CTX: Reads option A and adds that absence of findings at a tested value supports that code value
+[2026-10-21] (reported; EVIDENCE,DETERMINE; id=Owner statements 2026-10-21; unit=P1; src=pr-corpus.txt:9421)
+  Q: a skimmed finding supplies no direction and confirms nothing, and is reported as cueing a dedicated reading; an `absent` finding supplies no direction;
+  CTX: Owner statements of 2026-10-21 built into engine (PR #200/#201)
+[2026-10-21] (reported; EVIDENCE,DETERMINE; id=Owner statements 2026-10-21; unit=P1; src=pr-corpus.txt:9422)
+  Q: a study that tested an existing value and found no case to change it **confirms** that value (REF-00980, reading A): an `absent` row confirms through an explicit `confirms` edge;
+  CTX: 
+[2026-10-21] (reported; EVIDENCE; id=Owner statements 2026-10-21; unit=P1; src=pr-corpus.txt:9423)
+  Q: the empty circle ○ now means grey, thin **or unverified because the source could not be retrieved**: an unretrievable source cannot be claimed as top tier
+  CTX: Owner statement on meaning of the empty circle marker; later replaced by the warning-triangle table of 2026-11-14
+[2026-10-21] (reported; EVIDENCE,VERIFY; id=Owner statements 2026-10-21; unit=P1; src=pr-corpus.txt:9424)
+  Q: a source must be verified to earn a band; one confirmed clause does not confirm a code (the code takes the floor of its rows' bands)
+  CTX: 
+[2026-10-21] (reported; EVIDENCE,VERIFY; id=None; unit=R1; src=references/methodology-evidence-hierarchy-mapping.md:163)
+  Q: and any source that is `UNVERIFIED` (owner 2026-10-21)
+  CTX: Owner 2026-10-21: an unverified source takes the weak marker.
+[2026-10-21] (answer; EVIDENCE,DETERMINE; id=Owner statements 2026-10-21 Q1; unit=L3; src=references/project-standards.md:4472)
+  Q: "no. skimmed findings cue tools for a dedicated pass."
+  CTX: Do skimmed or absent findings supply direction for a proxy determination?
+[2026-10-21] (answer; EVIDENCE,DETERMINE; id=Owner statements 2026-10-21 Q2; unit=L3; src=references/project-standards.md:4473)
+  Q: "no"
+  CTX: Can an absent finding confirm a code's value? (later clarified/amended below)
+[2026-10-21] (answer; EVIDENCE,DETERMINE; id=Owner statements 2026-10-21 Q3; unit=L3; src=references/project-standards.md:4474)
+  Q: "must be verified"
+  CTX: Does an unverified source cap the marker?
+[2026-10-21] (answer; EVIDENCE,DETERMINE; id=Owner statements 2026-10-21 Q4; unit=L3; src=references/project-standards.md:4475)
+  Q: "no"
+  CTX: Is one confirmed clause enough to confirm a whole code?
+[2026-10-21] (ruling; EVIDENCE,DETERMINE; id=Owner clarification 2026-10-21; unit=L3; src=references/project-standards.md:4521; SUPERSEDES=Owner statements 2026-10-21 Q2 (answer "no") as read)
+  Q: "Reading A... but the issue is that there ARE values, which are the existing ones that were tested. The "absence" of the findings is actually research support for that tested code value, so it's actually a supplemental document that supports those code values"
+  CTX: Whether an absent finding confirms a code value: reading A chosen (absence at tested value is support).
+[2026-10-21] (ruling; EVIDENCE,VERIFY; id=Owner statements 2026-10-21 (third); unit=L3; src=references/project-standards.md:4540)
+  Q: "if we can't retrieve a study, then we can't verify it as a primary source, which means that we can't claim it as a top tier. add unverified in this context where something can't be retrieved to the empty circle alongside grey or thin"
+  CTX: Should an answer resting on an unverified source read empty circle or keep its band?
+[2026-10-21] (reported; EVIDENCE,VERIFY; id=quoted in OD-99 (original at ledger line 4540); unit=L6; src=references/project-standards.md:8842)
+  Q: if we can't retrieve a study, then we can't verify it as a primary source, which means that we can't claim it as a top tier. add unverified in this context where something can't be retrieved to the empty circle alongside grey or thin
+  CTX: Owner's statement that an unretrievable source cannot be claimed as top tier and gets the unverified marker.
+[2026-10-21] (reported; EVIDENCE,VERIFY; id=None; unit=R1; src=skills/evidence-auditor_SKILL.md:55)
+  Q: it cannot be claimed as primary evidence or a top tier, owner 2026-10-21
+  CTX: Owner ruling: a source that could not be retrieved (UNVERIFIED) cannot carry a top-tier marker.
+[2026-10-22] (instruction; VERIFY,RESEARCH,PROCESS; id=None; unit=OM-10; src=owner-messages-2026-10.txt:1344)
+  Q: How can we trust the pipeline to read a source correctly? How much work does a Claude agent do, and do different effort levels or models change the possible results recorded when reviewing a source? How does it know what to record? How does it review the source for other information not directly related to a slug? How does citation mining work for it?
+  CTX: Asks how a source reading can be trusted, how models and effort levels affect it, and how citation mining works
+[2026-10-29] (ruling; EVIDENCE,VERIFY; id=Owner rulings 2026-10-29 (third); OR-23; unit=G1; src=governance/tier-system.md:103)
+  Q: This applies only when the source is properly cited in an academic context, i.e. there is a valid academic route to the source.
+  CTX: Condition under which an unretrievable source may anchor
+[2026-10-29] (ruling; EVIDENCE,COPROD,DETERMINE; id=OR-5; unit=OM-10; src=owner-messages-2026-10.txt:1573)
+  Q: OR-5 Co-1 figures may set a value insofar as the source is academically sound. Otherwise, they set the direction, not the number.
+  CTX: Owner's typed answer to open decision OR-5; question text is not in this file
+[2026-10-29] (ruling; EVIDENCE,DETERMINE; id=OR-6; unit=OM-10; src=owner-messages-2026-10.txt:1574)
+  Q: OR-6: Stated and divergent, with a synthesis approach — We make the dispute transparent. We will provide the T1 source as the stated value, but we will note in discussion of the item that it has been disputed by the T2 source.
+  CTX: Owner's typed answer to open decision OR-6; question text is not in this file
+[2026-10-29] (answer; EVIDENCE,RENDER; id=OR-7; unit=OM-10; src=owner-messages-2026-10.txt:1581)
+  Q: OR-7: Yes, show it flagged — Empty circle.
+  CTX: Owner's typed answer to open decision OR-7; question text is not in this file
+[2026-10-29] (ruling; VERIFY,EVIDENCE; id=OR-23; unit=OM-10; src=owner-messages-2026-10.txt:1598)
+  Q: OR-23: Confirm -- This applies only when the source is properly cited in an academic context, i.e. there is a valid academic route to the source.
+  CTX: Owner's typed answer to open decision OR-23; question text is not in this file
+[2026-10-29] (ruling; COPROD,EVIDENCE,DETERMINE; id=Owner rulings 2026-10-29; unit=R1; src=references/methodology-evidence-hierarchy-mapping.md:153)
+  Q: Co-1 figures may set a value insofar as the source is academically sound.
+  CTX: Owner ruling on whether Co-1 figures may set a value.
+[2026-10-29] (ruling; COPROD,EVIDENCE,DETERMINE; id=OR-5; unit=L3; src=references/project-standards.md:4622)
+  Q: "Co-1 figures may set a value insofar as the source is academically sound. Otherwise, they set the direction, not the number."
+  CTX: Whether Co-1 figures may set a numeric value.
+[2026-10-29] (answer; EVIDENCE,DETERMINE; id=OR-11b; unit=L3; src=references/project-standards.md:4671)
+  Q: "Yes, flagged for follow up."
+  CTX: Whether a preliminary figure read in full may set a published value.
+[2026-10-29] (answer; EVIDENCE; id=OR-19; unit=L3; src=references/project-standards.md:4717)
+  Q: "Yes, presume an echo"
+  CTX: Whether a grey source repeating a code value is presumed to echo the code.
+[2026-10-29] (answer; EVIDENCE,RESEARCH,DETERMINE; id=OR-22; unit=L3; src=references/project-standards.md:4723)
+  Q: "Something else — This is why we use backwards citation mining and contextual clues. If we are unable to find the actual parameters/values under discussion, then the source itself has no value. If we are able to find the actual parameters/values under discussion, then the absence of findings--i.e. the lack of prescribed change to that parameter/value--is simply a confirmation of the validity of those parameters/values."
+  CTX: What a floor claim confirmed by an all-absent study is.
+[2026-10-29] (answer; EVIDENCE,VERIFY; id=OR-23; unit=L3; src=references/project-standards.md:4725)
+  Q: "Confirm -- This applies only when the source is properly cited in an academic context, i.e. there is a valid academic route to the source."
+  CTX: Whether an unretrievable source keeps its tier and may anchor, earning no band above empty circle.
+[2026-10-29] (answer; EVIDENCE,TERMS; id=OR-24; unit=L3; src=references/project-standards.md:4727)
+  Q: "Confirm"
+  CTX: Confirms that skimmed means extraction_method skim.
+[2026-10-29] (reported; EVIDENCE,VERIFY; id=OR-23 (quoted in OD-99; original at ledger line 4725); unit=L6; src=references/project-standards.md:8845)
+  Q: Confirm -- This applies only when the source is properly cited in an academic context
+  CTX: Owner's confirmation limiting when an unretrievable source may keep its tier.
+[2026-10-29] (reported; EVIDENCE,RESEARCH; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/owner-rules/code-baselines-accepted.md:13)
+  Q: the owner said (2026-10-29) that much of the code material has no openly available research behind it, so searching for a justification is wasted effort
+  CTX: Accept statutory code values as baseline; do not hunt for their research basis.
+[2026-10-29] (reported; EVIDENCE,RENDER; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/owner-rules/spec-page-requirements.md:30)
+  Q: evidence is binary: either we have it (recorded in the library) or we do not. The library is simply what has been recorded. Anything found and relied on must be ingested and cited like any other source; never label evidence as "outside the library" or "external" on a page.
+  CTX: Owner instruction: no "outside the library" evidence label; anything relied on must be ingested and cited.
+[2026-10-29] (reported; EVIDENCE,DETERMINE,TERMS; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/owner-rules/spec-page-requirements.md:35)
+  Q: the Guidebook takes no positions. Best practice = the best way to do something according to how it benefits the intended group; it is NOT the most common or most agreed value.
+  CTX: Owner definition of best practice, stated repeatedly (recorder report).
+[2026-10-29] (correction; EVIDENCE,RENDER; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md:16)
+  Q: how on earth do we have evidence outside the library? we either have evidence or we do not have evidence.
+  CTX: Owner correction on page labelling evidence "outside the library". [also at workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:200]
+[2026-10-29] (instruction; EVIDENCE,RESEARCH; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md:17)
+  Q: You do not need to find evidence for why 1:12 was the code floor--just accept the 1:12 as a baseline.
+  CTX: Owner on whether to research the basis of code values.
+[2026-10-29] (instruction; EVIDENCE,RESEARCH; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md:17)
+  Q: if you can't find evidence for why a T4-T6 is why it is, that is fine.
+  CTX: Owner: failing to find the basis of a T4-T6 value is acceptable.
+[2026-10-29] (statement; VERIFY,RESEARCH; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:273)
+  Q: Yes, require a full-scope scan
+  CTX: A reading is verified only on a full-scope reading; covered means read, extracted, then verified.
+[2026-10-30] (ruling; EVIDENCE,DETERMINE; id=Owner rulings 2026-10-30; unit=G1; src=governance/glossary.md:624)
+  Q: best practice =/= most common or agreed upon
+  CTX: Relation of best practice to most common practice
+[2026-10-30] (instruction; EVIDENCE,DB,VERIFY; id=Owner rulings 2026-10-30 ACTION (6); unit=G1; src=governance/pipeline-contract.yaml:93)
+  Q: with its direction recorded from an admitted source and not hand-set
+  CTX: How a parameter accessibility direction is recorded
+[2026-10-30] (answer; EVIDENCE,RENDER; id=None; unit=OM-10; src=owner-messages-2026-10.txt:1660)
+  Q: Yes, keep the ○ band and flag
+  CTX: Answer on the open-circle band; question text not in this file
+[2026-10-30] (answer; EVIDENCE,DETERMINE; id=Owner rulings 2026-10-30 (second); unit=P1; src=pr-corpus.txt:9675)
+  Q: Yes, keep the ○ band and flag
+  CTX: Owner confirmed the empty-circle band and flag stay for a gentlest-code value (PR #208)
+[2026-10-30] (correction; EVIDENCE,RESEARCH,TERMS; id=Owner rulings 2026-10-30 best practice; unit=L3; src=references/project-standards.md:4834)
+  Q: "how on earth do we have evidence outside the library? we either have evidence or we do not have evidence. our library is just what we have recorded"
+  CTX: Correction of notion of evidence outside the library.
+[2026-10-30] (ruling; EVIDENCE,DETERMINE; id=Owner rulings 2026-10-30 (second); unit=L3; src=references/project-standards.md:4873)
+  Q: "Yes, keep the ○ band and flag"
+  CTX: Whether a gentlest code value named best practice keeps the weak band and flag.
+[2026-10-30] (answer; EVIDENCE; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/RENDER-DECISIONS-AND-PIPELINE.md:39)
+  Q: Yes, keep the ○ band and flag
+  CTX: Owner confirming the weak band and flag stay for T4-T6-only determinations (ledger 2026-10-30 second).
+[2026-10-30] (reported; VERIFY,TERMS; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/owner-rules/spec-page-requirements.md:43)
+  Q: "Covered" means the listed source has been read, had information extracted, and been VERIFIED.
+  CTX: Owner clarification of the word "covered".
+[2026-10-30] (reported; EVIDENCE,TERMS; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/owner-rules/spec-page-requirements.md:48)
+  Q: Tier numbering: governance/tier-system.md (OPERATIVE 2026-05-25) is the most recent and governs
+  CTX: Owner clarification of which tier numbering governs.
+[2026-11-06] (reported; VERIFY,DB; id=2026-11-06 fifth statement; unit=H1; src=CLAUDE.md:363)
+  Q: a large PDF, page or extracted text
+  CTX: Retrieval payload policy; ledger reads carve-out as unratified. First c551a7d7; reworded f24f1163.
+[2026-11-06] (reported; EVIDENCE,TERMS; id=OR-1c; unit=H2; src=commit-messages-owner.txt:18722)
+  Q: record the owner answers on OR-1c, the lens ALL and the government-report tier
+  CTX: Owner answers on OR-1c, lens ALL and government-report tier; contents not in commit
+[2026-11-06] (reported; VERIFY,PROCESS; id=2026-11-06 owner ruling; unit=H2; src=commit-messages-owner.txt:18771)
+  Q: owner ruling that retrieved standards may be held in the repository
+  CTX: Retrieved standards may be held in the repository
+[2026-11-06] (reported; VERIFY,PROCESS; id=2026-11-06 owner ruling; unit=H2; src=commit-messages-owner.txt:18776)
+  Q: owner ruling to log the URL and not commit large retrievals
+  CTX: Log the URL; do not commit large retrievals
+[2026-11-06] (instruction; VERIFY,RESEARCH; id=Owner statement 2026-11-06 (fifth); unit=G1; src=governance/glossary.md:307)
+  Q: just record page number and line if need be too
+  CTX: What a locator records
+[2026-11-06] (instruction; VERIFY,RESEARCH; id=Owner statement 2026-11-06 (fifth); unit=G1; src=governance/glossary.md:355)
+  Q: tracking where they can be found for reference which is our version of persistence
+  CTX: What persistence of a retrieved source means: log where it was retrieved from
+[2026-11-06] (definition; EVIDENCE,MODEL; id=None; unit=OM-11; src=owner-messages-2026-11.txt:129)
+  Q: evidence stage must carefully adjudicate sources to assignrelevant populations/access needs/ICF codes properly referenced, and the evidence needs to be stored in such a manner where it can be used to inform synthesis+specifications as well as be able to be used directly by rendering.
+  CTX: Owner definition of the evidence stage.
+[2026-11-06] (answer; EVIDENCE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:22)
+  Q: 3 if government report is academically sound then it can be t3 I think
+  CTX: Answer to numbered question 3: tier of government reports.
+[2026-11-06] (answer; EVIDENCE; id=Owner rulings 2026-11-06 (second) government report; unit=L3; src=references/project-standards.md:4928)
+  Q: "if government report is academically sound then it can be t3 I think"
+  CTX: Type/tier of a government report.
+[2026-11-06] (instruction; EVIDENCE,MODEL; id=Owner statements 2026-11-06 — the pipeline skill's requirements; unit=L4; src=references/project-standards.md:4987)
+  Q: evidence stage must carefully adjudicate sources to assignrelevant populations/access needs/ICF codes properly referenced, and the evidence needs to be stored in such a manner where it can be used to inform synthesis+specifications as well as be able to be used directly by rendering.
+  CTX: Requirement for the evidence stage: adjudicate populations, access needs, ICF codes; store usable downstream.
+[2026-11-06] (ruling; VERIFY,SCOPE,RESEARCH; id=Owner statement 2026-11-06 (fourth); unit=L4; src=references/project-standards.md:5110; SUPERSEDES=session's earlier exclusion of the B651 PDF (per ledger text))
+  Q: oh fuck off with the "no electronic copy". we are doing a not for profit volunteer advocacy project. this is fine
+  CTX: Whether retrieved standards whose legal notice forbids electronic copies may be persisted in the repository.
+[2026-11-06] (ruling; VERIFY,DB; id=Owner statement 2026-11-06 (fifth); unit=L4; src=references/project-standards.md:5126; SUPERSEDES=narrows the (fourth) entry of the same day)
+  Q: well, we don't need to actually commit these large PDFs etc. we just need to log where we retrieved from ie the url
+  CTX: Whether large retrieved files are committed or only their retrieval URL logged.
+[2026-11-06] (ruling; VERIFY,DB; id=Owner statement 2026-11-06 (fifth); unit=L4; src=references/project-standards.md:5130)
+  Q: we don't need to be saving these PDFs in repo just tracking where they can be found for reference which is our version of persistence
+  CTX: Persistence means tracking where a source can be found, not saving the PDF.
+[2026-11-06] (instruction; VERIFY,PROCESS; id=Owner statement 2026-11-06 (fifth); unit=L4; src=references/project-standards.md:5132)
+  Q: otherwise you're going to blow the context tokens etc. just record page number and line if need be too
+  CTX: Record page number and line as locator; avoid blowing context tokens.
+[2026-11-06] (statement; VERIFY,DB; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:196)
+  Q: we don't need to actually commit these large PDFs etc. we just need to log where we retrieved from ie the url
+  CTX: A retrieval is persisted as where it was found; the file need not be committed.
+[2026-11-06] (instruction; VERIFY; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:255)
+  Q: must ensure proper bibliographic citations
+  CTX: Owner statement that proper bibliographic citations must be ensured.
+[2026-11-12] (answer; EVIDENCE,TERMS; id=OD-10; unit=G1; src=governance/glossary.md:789)
+  Q: Strength: 'provisional' = thin evidence; a re-read is a reading's own status
+  CTX: Owner-selected option: what provisional means
+[2026-11-12] (answer; EVIDENCE,TERMS; id=OD-10; unit=L4; src=references/project-standards.md:5981)
+  Q: Strength: 'provisional' = thin evidence; a re-read is a reading's own status
+  CTX: Meaning of 'provisional' on a cell.
+[2026-11-12] (answer; EVIDENCE,TERMS; id=OD-10; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/REMEDIATION-WORKPLAN.md:517)
+  Q: Strength: 'provisional' = thin evidence; a re-read is a reading's own status
+  CTX: Owner selected: provisional means thin evidence; a re-read is a reading's own status.
+[2026-11-13] (reported; EVIDENCE,VERIFY; id=OR-5b; unit=OM-11; src=owner-messages-2026-11.txt:353)
+  Q: Yes, PRISM for systematic reviews/meta-analyses, academic rigour re PubMed for any other study outside those bounds, and then ISO for T4-6 as relevant
+  CTX: Typed reply on OR-5b (reporting standards); summary quote.
+[2026-11-13] (reported; EVIDENCE; id=OR-5b; unit=OM-11; src=owner-messages-2026-11.txt:353)
+  Q: https://equator-network.org/
+  CTX: Owner first reply on OR-5b; summary quote.
+[2026-11-13] (reported; EVIDENCE,COPROD; id=OR-6c; unit=OM-11; src=owner-messages-2026-11.txt:353)
+  Q: Any different tiers, Co-1 and T1 are same value
+  CTX: Owner note on OR-6c: Co-1 and T1 same value; summary quote.
+[2026-11-13] (answer; EVIDENCE,COPROD; id=OR-5b; unit=L4; src=references/project-standards.md:6169)
+  Q: https://equator-network.org/
+  CTX: First answer to how a Co-1 source is shown to be academically sound: a link to EQUATOR network.
+[2026-11-13] (answer; EVIDENCE,COPROD,VERIFY; id=OR-5b; unit=L4; src=references/project-standards.md:6171)
+  Q: Yes, PRISM for systematic reviews/meta-analyses, academic rigour re PubMed for any other study outside those bounds, and then ISO for T4-6 as relevant
+  CTX: Test for academic soundness of a Co-1 source: reporting guideline, PubMed rigour, ISO for T4-T6.
+[2026-11-13] (answer; EVIDENCE,DETERMINE; id=OR-6c; unit=L4; src=references/project-standards.md:6177)
+  Q: Any different tiers
+  CTX: How far 'the T1 figure is stated, the T2 dispute noted' reaches: selected option.
+[2026-11-13] (answer; EVIDENCE,COPROD,DETERMINE; id=OR-6c; unit=L4; src=references/project-standards.md:6177)
+  Q: Co-1 and T1 are same value
+  CTX: Owner's addition: Co-1 and T1 are the same rank.
+[2026-11-13] (answer; EVIDENCE,COPROD,DETERMINE; id=OR-6c; unit=L4; src=references/project-standards.md:6177)
+  Q: Yes, both (1) and (2)
+  CTX: Owner confirms assistant's two-part reading of how Co-1, T1 and T2 divergences are handled.
+[2026-11-13] (answer; EVIDENCE,COPROD,DETERMINE; id=OR-6c (text affirmed by 'Yes, both (1) and (2)' at :6177); unit=L4; src=references/project-standards.md:6179)
+  Q: (1) Co-1 against T2 (or lower): the Co-1 figure is stated and the T2 dispute noted, as for T1; (2) Co-1 against T1: same rank, so neither is stated over the other, and the divergence waits for an approach written by an Opus-class session (the same applies to two sources of the same tier).
+  CTX: Content of the two readings the owner affirmed for divergence handling.
+[2026-11-13] (answer; EVIDENCE,DETERMINE; id=OR-22b; unit=L4; src=references/project-standards.md:6184)
+  Q: The study's own band
+  CTX: Marker of a floor claim a study confirms by absence.
+[2026-11-13] (answer; EVIDENCE,VERIFY; id=OR-23b; unit=L4; src=references/project-standards.md:6187)
+  Q: Yes, for T4 to T6
+  CTX: Whether a registry citation is a valid route for an unretrievable code or standard.
+[2026-11-13] (reported; EVIDENCE,COPROD; id=quoted in OD-93 (original at ledger line 6176); unit=L6; src=references/project-standards.md:8775)
+  Q: Co-1 and T1 are same value
+  CTX: Owner's statement that Co-1 and T1 carry the same value.
+[2026-11-13] (ruling; EVIDENCE; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/TERM-RESOLUTION-PLAN.md:9)
+  Q: T4 only half circle
+  CTX: Owner statement on the marker for a T4-only basis (half circle).
+[2026-11-14] (reported; EVIDENCE; id=2026-11-14 markers; unit=H1; src=CLAUDE.md:378)
+  Q: in place of the circle, never beside it, for a grey, unverified or thin basis. Unmarked is an error.
+  CTX: Warning marker U+26A0 replaces circle for grey/unverified/thin. First 183a6d66; builds on 2026-10-21 change.
+[~2026-11-14] (ruling; EVIDENCE,DETERMINE; id=None; unit=R1; src=attestations/sessions_session_2026-11-18-remediation-batch-1-tooling-stack-2.json:37)
+  Q: no, it's just weak
+  CTX: Owner ruling on code compliance: it is weak, not in error.
+[2026-11-14] (reported; EVIDENCE,RENDER; id=2026-11-14 owner statement; unit=H2; src=commit-messages-owner.txt:19428)
+  Q: owner statement on markers carrying provenance recorded
+  CTX: Markers carry provenance
+[2026-11-14] (reported; EVIDENCE,RENDER; id=2026-11-14 owner proposal; unit=H2; src=commit-messages-owner.txt:19433)
+  Q: owner proposal on the meaning of the empty circle recorded
+  CTX: Meaning of the empty circle
+[2026-11-14] (reported; EVIDENCE,RENDER; id=2026-11-14 owner proposal; unit=H2; src=commit-messages-owner.txt:19438)
+  Q: owner proposal on circles by tier recorded
+  CTX: Circles by tier
+[2026-11-14] (reported; EVIDENCE,RENDER; id=2026-11-14 owner statement; unit=H2; src=commit-messages-owner.txt:19443)
+  Q: owner statement on circles for tiers 5 and 6 recorded
+  CTX: Circles for tiers 5 and 6
+[2026-11-14] (reported; EVIDENCE,COPROD; id=2026-11-14 owner answer; unit=H2; src=commit-messages-owner.txt:19448)
+  Q: owner answer on circles for Co-1 and Co-2 recorded
+  CTX: Circles for Co-1 and Co-2
+[2026-11-14] (reported; EVIDENCE; id=2026-11-14 owner statement; unit=H2; src=commit-messages-owner.txt:19453)
+  Q: owner statement on grey, thin and unverified sources recorded
+  CTX: Grey, thin and unverified sources
+[2026-11-14] (reported; EVIDENCE,TERMS; id=2026-11-14 owner definition; unit=H2; src=commit-messages-owner.txt:19478)
+  Q: owner definition of thin recorded
+  CTX: Definition of thin
+[2026-11-14] (reported; EVIDENCE; id=2026-11-14 owner answer; unit=H2; src=commit-messages-owner.txt:19483)
+  Q: owner answer — a vetted clinical judgment is not thin
+  CTX: A vetted clinical judgment is not thin
+[2026-11-14] (reported; EVIDENCE; id=2026-11-14 owner statement; unit=H2; src=commit-messages-owner.txt:19488)
+  Q: owner statement — project inferences are thin
+  CTX: Project inferences are thin
+[2026-11-14] (reported; EVIDENCE; id=2026-11-14 owner answer; unit=H2; src=commit-messages-owner.txt:19493)
+  Q: owner answer — a clinician's or academic's derivation is not thin
+  CTX: A clinician or academic derivation is not thin
+[2026-11-14] (reported; EVIDENCE,RENDER; id=2026-11-14 owner answer; unit=H2; src=commit-messages-owner.txt:19498)
+  Q: owner answer — a mixed finding and inference takes the triangle
+  CTX: Mixed finding and inference takes the triangle
+[2026-11-14] (reported; EVIDENCE,RENDER; id=2026-11-14 owner answer; unit=H2; src=commit-messages-owner.txt:19508)
+  Q: owner answer — a T4-only cell takes the half circle
+  CTX: Marker for a cell resting only on T4
+[2026-11-14] (instruction; EVIDENCE,DETERMINE; id=Owner instruction 2026-11-14 (sixteenth set); unit=G1; src=governance/glossary.md:539; SUPERSEDES=fifteenth set 2%)
+  Q: just ignore the 2% and convergence because it doesn't matter enough
+  CTX: Whether the 2% convergence tolerance matters; supersedes in part fifteenth-set 2%
+[2026-11-14] (statement; EVIDENCE,DETERMINE; id=PS:6573; unit=G1; src=governance/glossary.md:624)
+  Q: it helps define most common practice (which isn't same as best practice)
+  CTX: What convergence of values does and does not show
+[2026-11-14] (ruling; EVIDENCE,DETERMINE; id=PS:6652; unit=G1; src=governance/glossary.md:624)
+  Q: convergence is not evidence of best practice but most common practice
+  CTX: Whether convergence is evidence of best practice
+[2026-11-14] (definition; EVIDENCE,TERMS; id=Owner answers 2026-11-14 (fourteenth set) / OD-57; unit=G1; src=governance/tier-system.md:73)
+  Q: I think thin is when the evidence doesn't directly concern someone but is conjecture
+  CTX: What "thin" means (working view)
+[2026-11-14] (answer; EVIDENCE,DETERMINE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:424)
+  Q: 1 yes convergence is possible too, and it helps define most common practice (which isn't same as best practice)
+  CTX: Answer to Four things to see, item 1 (summary at :579 logs this as OD-43).
+[2026-11-14] (correction; EVIDENCE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:433)
+  Q: convergence just means values coming together. why wouldn't that make sense for evidence methodology intuitively
+  CTX: Correcting an assistant treating convergence as restricted.
+[2026-11-14] (ruling; EVIDENCE,DETERMINE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:436)
+  Q: it's just that different tiers of evidence have different importance, so tier 1 item convergence is more significant than tier 4 item convergence but you can still converge across tiers like a tier 1 and a tier 6 proposing same value
+  CTX: Tier-weighted convergence; cross-tier convergence allowed.
+[2026-11-14] (ruling; EVIDENCE,DETERMINE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:441)
+  Q: this is why we differentiate most common practice versus best practice. convergence is not evidence of best practice but most common practice
+  CTX: Convergence yields most common practice, not best practice.
+[2026-11-14] (ruling; EVIDENCE,RESEARCH; id=None; unit=OM-11; src=owner-messages-2026-11.txt:444)
+  Q: and if a different set of evidence for a parameter converge together on the same value but there are other sets of evidence for a parameter converge together on a different value, then we have divergence between two sets of converged values and that itself should cue further investigation/analysis to see what is happening for that parameter
+  CTX: Divergence between converged sets cues investigation.
+[2026-11-14] (instruction; EVIDENCE,MODEL; id=None; unit=OM-11; src=owner-messages-2026-11.txt:449)
+  Q: different values because different ICF/access need/identity targeted? or is there a clause somewhere that hasn't been picked up that modifies the parameter? are there conditions? is it step-based? triggered?
+  CTX: Investigation questions when values diverge.
+[2026-11-14] (ruling; EVIDENCE,UNITS; id=None; unit=OM-11; src=owner-messages-2026-11.txt:454)
+  Q: tolerance should be within 5%, I think, but given the strictness of application it's often the same values
+  CTX: Convergence tolerance, first statement (later changed to 2%).
+[2026-11-14] (ruling; EVIDENCE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:744)
+  Q: that's why we have the circles: we can say something is best practice but the empty circle makes it clear that it's not academically or clinically derived
+  CTX: Purpose of the marker circles.
+[2026-11-14] (statement; EVIDENCE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:747)
+  Q: grey thin or unverified maybe shouldn't be included
+  CTX: Initial view on grey, thin or unverified sources (reversed at :756).
+[2026-11-14] (ruling; EVIDENCE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:750)
+  Q: i think empty for code, half for tier 3/4 as 4 is above jurisdiction code, full for tier 1/2?
+  CTX: Marker assignment by tier.
+[2026-11-14] (ruling; EVIDENCE,COPROD; id=None; unit=OM-11; src=owner-messages-2026-11.txt:753)
+  Q: Co-1 stays full, Co-2 full too
+  CTX: Markers for Co-1 and Co-2.
+[2026-11-14] (ruling; EVIDENCE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:756; SUPERSEDES=2026-11-14 "grey thin or unverified maybe shouldn't be included" (owner-messages-2026-11.txt:747))
+  Q: what are grey or thin or unverified sources? let's return to keeping them but they get a triangle warning
+  CTX: Keep grey, thin and unverified values with a triangle warning.
+[2026-11-14] (instruction; EVIDENCE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:759)
+  Q: except use the Unicode one
+  CTX: Use the Unicode warning triangle character.
+[2026-11-14] (correction; EVIDENCE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:766)
+  Q: no, triangle instead if the value is coming from grey or unverified
+  CTX: Triangle replaces the circle, not beside it.
+[2026-11-14] (ruling; EVIDENCE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:769)
+  Q: thin too
+  CTX: Thin basis also gets the triangle.
+[2026-11-14] (statement; EVIDENCE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:772)
+  Q: what do you think thin means within the context of a project that aims for academic rigour and evidence-based data?
+  CTX: Asking for a definition of thin.
+[2026-11-14] (definition; EVIDENCE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:779)
+  Q: this is not thin. a clinician has rendered a professional judgment that has been vetted by colleagues based upon available information
+  CTX: A clinician inference with rationale is not thin.
+[2026-11-14] (definition; EVIDENCE,DETERMINE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:782)
+  Q: when we do cross referential analyses in synthesis and pair testing etc, we can make conjectures based on evidence about what makes sense but we aren't clinicians so it is flagged as thin
+  CTX: Project-made inferences are conjecture flagged thin.
+[2026-11-14] (definition; EVIDENCE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:785)
+  Q: derivation by a clinician or academic counts
+  CTX: Derivations by clinicians or academics are not thin.
+[2026-11-14] (ruling; EVIDENCE,DOCTRINE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:793)
+  Q: because if it mixes then it's a new value proposed for something so it's conjecture because we don't have authority
+  CTX: Marking a cell mixing a source finding with a project inference.
+[2026-11-14] (answer; EVIDENCE,DETERMINE; id=OD-58; unit=OM-11; src=owner-messages-2026-11.txt:821)
+  Q: od58 research publication or clinical guidelines state that a person with disability struggles more or has more difficulties or some kind of negative statement with a parameter being at a certain value compared to the one it proposes
+  CTX: Answer to OD-58: what counts as harm evidence.
+[2026-11-14] (ruling; EVIDENCE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:837)
+  Q: 2 triangle for all
+  CTX: Triangle warning applies to all grey, thin and unverified.
+[2026-11-14] (ruling; EVIDENCE,UNITS; id=None; unit=OM-11; src=owner-messages-2026-11.txt:841; SUPERSEDES=5% tolerance (owner-messages-2026-11.txt:454), implied by "drop it down")
+  Q: 4 okay. well, let's drop it down to 2% and apply everywhere
+  CTX: Convergence tolerance lowered to 2%.
+[2026-11-14] (ruling; EVIDENCE,UNITS; id=None; unit=OM-11; src=owner-messages-2026-11.txt:844)
+  Q: 2% is a tolerance. it applies to whatever is converging. I don't have to specify a minimum or maximum
+  CTX: Clarifying that the tolerance applies to whatever converges.
+[2026-11-14] (correction; EVIDENCE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:847)
+  Q: if values are drifting apart, then they aren't converging, and therefore they aren't being used to determine a commonality? what do you think the point of collecting data is?
+  CTX: Correcting a convergence misunderstanding.
+[2026-11-14] (ruling; EVIDENCE,DETERMINE; id=Owner rulings 2026-11-14; unit=P1; src=pr-corpus.txt:10338)
+  Q: the harm-evidence test (research wins only if it shows worse results)
+  CTX: 
+[2026-11-14] (ruling; EVIDENCE; id=Owner rulings 2026-11-14; unit=P1; src=pr-corpus.txt:10339; SUPERSEDES=2026-10-21 meaning of empty circle)
+  Q: Markers: working table ● T1, T2, Co-1, Co-2; ◐ T3, T4; ○ T5, T6; ⚠ replaces the circle for a grey, unverified or thin basis
+  CTX: Marker table; later applied in CLAUDE.md section 6 / tier-system section 5 (owner 2026-11-26)
+[2026-11-14] (definition; EVIDENCE,TERMS; id=Owner rulings 2026-11-14; unit=P1; src=pr-corpus.txt:10339)
+  Q: thin means not directly concerning the people served and conjecture, including the project's own inferences and mixes; a vetted clinician's judgment, and a clinician's or academic's derivation, are not thin.
+  CTX: 
+[2026-11-14] (answer; EVIDENCE,DETERMINE,TERMS; id=Owner answers 2026-11-14 (thirteenth set) answer 1 (OD-43); unit=L4; src=references/project-standards.md:6573; SUPERSEDES=OD-43 delegated limit of convergent to clinical and Co-1 axes (per ledger text))
+  Q: yes convergence is possible too, and it helps define most common practice (which isn't same as best practice)
+  CTX: Whether agreement between any two kinds of evidence counts as convergence.
+[2026-11-14] (ruling; EVIDENCE,TERMS; id=2026-11-14 convergence; unit=L5; src=references/project-standards.md:6646)
+  Q: convergence just means values coming together. why wouldn't that make sense for evidence methodology intuitively
+  CTX: What convergence means for evidence methodology
+[2026-11-14] (ruling; EVIDENCE; id=2026-11-14 convergence; unit=L5; src=references/project-standards.md:6648)
+  Q: it's just that different tiers of evidence have different importance, so tier 1 item convergence is more significant than tier 4 item convergence
+  CTX: Whether convergence of tier 1 and tier 4 items carry equal significance
+[2026-11-14] (ruling; EVIDENCE; id=2026-11-14 convergence; unit=L5; src=references/project-standards.md:6650)
+  Q: but you can still converge across tiers like a tier 1 and a tier 6 proposing same value"
+  CTX: Whether convergence can span tiers
+[2026-11-14] (ruling; EVIDENCE,TERMS; id=2026-11-14 convergence; unit=L5; src=references/project-standards.md:6652)
+  Q: this is why we differentiate most common practice versus best practice. convergence is not evidence of best practice but most common practice
+  CTX: How convergence relates to best practice versus most common practice
+[2026-11-14] (ruling; EVIDENCE; id=2026-11-14 convergence; unit=L5; src=references/project-standards.md:6654)
+  Q: and if a different set of evidence for a parameter converge together on the same value but there are other sets of evidence for a parameter  converge together on a different value, then we have divergence between two sets of converged values
+  CTX: What to do when two sets of evidence converge on different values
+[2026-11-14] (statement; EVIDENCE; id=2026-11-14 convergence; unit=L5; src=references/project-standards.md:6658)
+  Q: different values because different ICF/access need/identity targeted?
+  CTX: Possible causes of divergence the investigation should test
+[2026-11-14] (statement; EVIDENCE; id=2026-11-14 convergence; unit=L5; src=references/project-standards.md:6660)
+  Q: or is there a clause somewhere that hasn't been picked up that modifies the parameter? are there conditions? is it step-based? triggered?"
+  CTX: Possible causes of divergence: clauses, conditions, step-based or triggered
+[2026-11-14] (statement; EVIDENCE,UNITS; id=2026-11-14 convergence; unit=L5; src=references/project-standards.md:6662)
+  Q: tolerance should be within 5%, I think, but given the strictness of application it's often the same values
+  CTX: Tolerance for counting values as the same
+[2026-11-14] (statement; EVIDENCE; id=2026-11-14 convergence; unit=L5; src=references/project-standards.md:6664)
+  Q: other reasons for divergence vs convergence may be residential vs non-residential, fully universal design vs limited mobility design, etc
+  CTX: Other reasons for divergence versus convergence
+[2026-11-14] (statement; EVIDENCE,UNITS; id=2026-11-14 convergence; unit=L5; src=references/project-standards.md:6666)
+  Q: it may also speak towards RANGES of values / eg a mirror mounted between 1000mm aff to 1200mm
+  CTX: Evidence may state ranges of values
+[2026-11-14] (instruction; EVIDENCE,UNITS; id=2026-11-14 convergence; unit=L5; src=references/project-standards.md:6668)
+  Q: oh God we need to include ranges
+  CTX: Whether ranges must be included
+[2026-11-14] (instruction; EVIDENCE,UNITS; id=2026-11-14 convergence; unit=L5; src=references/project-standards.md:6670)
+  Q: at most
+  CTX: List of bound words sources use to state ranges
+[2026-11-14] (instruction; EVIDENCE,UNITS; id=2026-11-14 convergence; unit=L5; src=references/project-standards.md:6671)
+  Q: minimum
+  CTX: List of bound words sources use to state ranges
+[2026-11-14] (instruction; EVIDENCE,UNITS; id=2026-11-14 convergence; unit=L5; src=references/project-standards.md:6672)
+  Q: maximum
+  CTX: List of bound words sources use to state ranges
+[2026-11-14] (instruction; EVIDENCE,UNITS; id=2026-11-14 convergence; unit=L5; src=references/project-standards.md:6673)
+  Q: within
+  CTX: List of bound words sources use to state ranges
+[2026-11-14] (ruling; EVIDENCE,DETERMINE; id=2026-11-14 circles carry provenance; unit=L5; src=references/project-standards.md:6909)
+  Q: that's why we have the circles: we can say something is best practice but the empty circle makes it clear that it's not academically or clinically derived
+  CTX: Why markers exist; code-only best practice shown with empty circle
+[2026-11-14] (statement; EVIDENCE; id=2026-11-14 grey thin unverified gloss; unit=L5; src=references/project-standards.md:6927)
+  Q: grey thin or unverified maybe shouldn't be included
+  CTX: Whether grey, thin or unverified belongs in meaning of empty circle
+[2026-11-14] (ruling; EVIDENCE; id=2026-11-14 circles by tier; unit=L5; src=references/project-standards.md:6945)
+  Q: i think empty for code, half for tier 3/4 as 4 is above jurisdiction code, full for tier 1/2?
+  CTX: Proposal for circle by tier (tentative, "i think")
+[2026-11-14] (ruling; EVIDENCE; id=2026-11-14 tiers 5/6; unit=L5; src=references/project-standards.md:6974)
+  Q: empty for 5/6
+  CTX: Marker for tiers 5 and 6
+[2026-11-14] (answer; EVIDENCE,COPROD; id=2026-11-14 Co-1 Co-2 circle; unit=L5; src=references/project-standards.md:6990)
+  Q: Co-1 stays full, Co-2 full too
+  CTX: Marker for Co-1 and Co-2
+[2026-11-14] (ruling; EVIDENCE; id=2026-11-14 grey sources kept; unit=L5; src=references/project-standards.md:7006)
+  Q: what are grey or thin or unverified sources? let's return to keeping them but they get a triangle warning
+  CTX: Whether to keep grey, thin, unverified sources and how to mark
+[2026-11-14] (ruling; EVIDENCE; id=2026-11-14 glyph; unit=L5; src=references/project-standards.md:7026)
+  Q: ⚠️
+  CTX: Warning glyph for grey/thin/unverified (typed glyph)
+[2026-11-14] (correction; EVIDENCE; id=2026-11-14 plain Unicode glyph; unit=L5; src=references/project-standards.md:7040)
+  Q: except use the Unicode one
+  CTX: Which warning glyph form to use
+[2026-11-14] (correction; EVIDENCE; id=2026-11-14 triangle replaces circle; unit=L5; src=references/project-standards.md:7054; SUPERSEDES=the reading that the warning sits beside the circle)
+  Q: no, triangle instead if the value is coming from grey or unverified
+  CTX: Whether warning triangle sits beside or replaces the circle
+[2026-11-14] (ruling; EVIDENCE; id=2026-11-14 thin too; unit=L5; src=references/project-standards.md:7072)
+  Q: thin too
+  CTX: Whether thin takes the triangle
+[2026-11-14] (definition; EVIDENCE,TERMS; id=2026-11-14 thin; unit=L5; src=references/project-standards.md:7088)
+  Q: I think thin is when the evidence doesn't directly concern someone but is conjecture
+  CTX: Definition of thin evidence
+[2026-11-14] (answer; EVIDENCE,TERMS; id=2026-11-14 clinician judgment not thin; unit=L5; src=references/project-standards.md:7106)
+  Q: this is not thin. a clinician has rendered a professional judgment that has been vetted by colleagues based upon available information
+  CTX: Whether clinician judgment vetted by colleagues is thin
+[2026-11-14] (ruling; EVIDENCE,DETERMINE; id=2026-11-14 project inferences thin; unit=L5; src=references/project-standards.md:7124)
+  Q: when we do cross referential analyses in synthesis and pair testing etc, we can make conjectures based on evidence about what makes sense but we aren't clinicians so it is flagged as thin
+  CTX: How project own cross-referential inference is marked
+[2026-11-14] (answer; EVIDENCE,COPROD; id=2026-11-14 derivation counts; unit=L5; src=references/project-standards.md:7142)
+  Q: derivation by a clinician or academic counts
+  CTX: Whether a derivation by a clinician or academic counts as thin
+[2026-11-14] (answer; EVIDENCE,DETERMINE; id=2026-11-14 mixed value; unit=L5; src=references/project-standards.md:7160)
+  Q: because if it mixes then it's a new value proposed for something so it's conjecture because we don't have authority
+  CTX: Marker for value that mixes a source finding with a project inference
+[2026-11-14] (answer; EVIDENCE; id=2026-11-14 T4 only; unit=L5; src=references/project-standards.md:7196)
+  Q: T4 only half circle
+  CTX: Marker for a cell resting on tier 4 only
+[2026-11-14] (ruling; EVIDENCE; id=OD-57 default; unit=L5; src=references/project-standards.md:7266)
+  Q: apply the circle table now?** The table the owner's entries of 2026-11-14 built (● T1, T2, Co-1, Co-2; ◐ T3, T4; ○ T5, T6; ⚠ in place of the circle for a grey, unverified or thin basis), including lowering T3 clinical from ● to ◐, raising T3 grey from ○ to ◐, lowering T5 from ◐ to ○, and replacing the ○ gloss in `CLAUDE.md` §6.
+  CTX: Default text ratified by "od57 yes": apply the circle table now
+[2026-11-14] (ruling; EVIDENCE,DETERMINE; id=OD-59 default; unit=L5; src=references/project-standards.md:7274)
+  Q: when a cell's sources differ, does the showcased value carry the grade of its own source, or the floor of the mean of all governing sources?** Recommended: its own, because the owner's definition of determination asks "how to grade quality of evidence for it", the chosen value; ⚠ applies only where that value's basis is grey, unverified or thin.
+  CTX: Default text ratified by "od59 yes": showcased value carries own source grade
+[2026-11-14] (answer; EVIDENCE; id=OD-57; unit=L5; src=references/project-standards.md:7304)
+  Q: od57 yes
+  CTX: Answer to OD-57
+[2026-11-14] (answer; EVIDENCE,DETERMINE; id=OD-58; unit=L5; src=references/project-standards.md:7306)
+  Q: od58 research publication or clinical guidelines state that a person with disability struggles more or has more difficulties or some kind of negative statement with a parameter being at a certain value compared to the one it proposes
+  CTX: Answer to OD-58: what proves worse results under the harm test
+[2026-11-14] (answer; EVIDENCE,DETERMINE; id=OD-59; unit=L5; src=references/project-standards.md:7308)
+  Q: od59 yes
+  CTX: Answer to OD-59
+[2026-11-14] (answer; EVIDENCE; id=OD-64; unit=L5; src=references/project-standards.md:7402)
+  Q: 2 triangle for all
+  CTX: Answer to OD-64: marker for T3 grey
+[2026-11-14] (answer; EVIDENCE,UNITS; id=OD-66 (a)(b); unit=L5; src=references/project-standards.md:7406)
+  Q: 4 okay. well, let's drop it down to 2% and apply everywhere
+  CTX: Answer to OD-66 tolerance
+[2026-11-14] (answer; EVIDENCE,UNITS; id=OD-66 (a)(b); unit=L5; src=references/project-standards.md:7408)
+  Q: 2% is a tolerance. it applies to whatever is converging. I don't have to specify a minimum or maximum
+  CTX: What the 2% tolerance applies to
+[2026-11-14] (statement; EVIDENCE,RESEARCH; id=OD-66 (a)(b); unit=L5; src=references/project-standards.md:7410)
+  Q: if values are drifting apart, then they aren't converging, and therefore they aren't being used to determine a commonality? what do you think the point of collecting data is?
+  CTX: Drifting values are not converging; point of collecting data
+[2026-11-14] (reported; EVIDENCE; id=OD-59 (quoted in OD-92; original ledger line 7307); unit=L6; src=references/project-standards.md:8760)
+  Q: od59 yes
+  CTX: Owner's answer to OD-59 on the warning marker when value comes from grey or unverified source.
+[2026-11-14] (reported; EVIDENCE,RENDER; id=Owner correction quoted in OD-92 (original ledger line 7053); unit=L6; src=references/project-standards.md:8760)
+  Q: no, triangle instead if the value is coming from grey or unverified
+  CTX: Owner's correction: warning triangle replaces circle where value comes from grey or unverified source.
+[2026-11-14] (reported; EVIDENCE; id=OD-58 (quoted in OD-93; original at ledger line 7305); unit=L6; src=references/project-standards.md:8774)
+  Q: od58 research publication or clinical guidelines state …
+  CTX: Owner's OD-58 answer on what statements count; delegate applies it to Co-1 research publications.
+[2026-11-14] (reported; EVIDENCE,DETERMINE; id=quoted in OD-94 (original at ledger line 7177); unit=L6; src=references/project-standards.md:8791)
+  Q: if so, research wins. if no, code wins
+  CTX: Owner's rule: research wins over code only where research shows the most accommodating value leads to worse results.
+[2026-11-14] (reported; EVIDENCE,RENDER; id=quoted in OD-97 (original at ledger line 7005); unit=L6; src=references/project-standards.md:8821)
+  Q: let's return to keeping them but they get a triangle warning
+  CTX: Owner's statement: grey, thin and unverified sources are kept and carry the triangle warning.
+[2026-11-14] (reported; EVIDENCE,RENDER; id=OD-63 set (quoted in OD-97; original at ledger line 7401); unit=L6; src=references/project-standards.md:8821)
+  Q: 2 triangle for all
+  CTX: Owner's answer: the warning triangle for all such values.
+[2026-11-14] (reported; EVIDENCE,DOCTRINE; id=quoted in OD-98 (original at ledger line 7159); unit=L6; src=references/project-standards.md:8833)
+  Q: because if it mixes then it's a new value proposed for something so it's conjecture because we don't have authority
+  CTX: Owner's reason a value mixing a source finding with project inference takes the triangle.
+[2026-11-14] (reported; EVIDENCE; id=quoted in OD-108 (original at ledger line 7141); unit=L6; src=references/project-standards.md:8976)
+  Q: derivation by a clinician or academic counts
+  CTX: Owner's answer on expert derivation not being thin.
+[2026-11-14] (reported; EVIDENCE; id=quoted in OD-140 referral (b) (PS:7088, PS:7124); unit=L6; src=references/project-standards.md:9876)
+  Q: thin is when the evidence doesn't directly concern someone but is conjecture
+  CTX: Owner's working view of what 'thin' means, quoted by the adjudicator.
+[2026-11-14] (ruling; EVIDENCE,DETERMINE; id=OD-58; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/OWNER-SHEET-PLAIN.md:156)
+  Q: od58 research publication or clinical guidelines state that a person with disability struggles more or has more difficulties or some kind of negative statement with a parameter being at a certain value compared to the one it proposes
+  CTX: Owner standard for what proves worse results under the harm test.
+[2026-11-14] (ruling; EVIDENCE; id=OD-64; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/OWNER-SHEET-PLAIN.md:250)
+  Q: triangle instead if the value is coming from grey or unverified
+  CTX: Owner: grey or unverified basis takes the triangle, not a circle.
+[2026-11-14] (answer; EVIDENCE,DETERMINE,TERMS; id=OD-43; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/OWNER-SHEET-PLAIN.md:27)
+  Q: yes convergence is possible too, and it helps define most common practice (which isn't same as best practice)
+  CTX: Owner answer: may agreement between kinds of evidence count as convergence.
+[2026-11-14] (answer; EVIDENCE,DETERMINE; id=OD-66; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/OWNER-SHEET-PLAIN.md:279)
+  Q: okay. well, let's drop it down to 2% and apply everywhere
+  CTX: Owner answer on convergence tolerance (parts a and b).
+[2026-11-14] (answer; EVIDENCE,DETERMINE; id=OD-66; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/OWNER-SHEET-PLAIN.md:279)
+  Q: 2% is a tolerance. it applies to whatever is converging. I don't have to specify a minimum or maximum
+  CTX: Owner clarifying how the convergence tolerance applies.
+[2026-11-14] (statement; EVIDENCE,DETERMINE; id=OD-66; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/OWNER-SHEET-PLAIN.md:279)
+  Q: if values are drifting apart, then they aren't converging
+  CTX: Owner on chaining of values for convergence.
+[2026-11-14] (definition; EVIDENCE,DETERMINE; id=U1; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/TERM-RESOLUTION-PLAN.md:17)
+  Q: identified in our research
+  CTX: Owner on where the best value comes from.
+[2026-11-14] (definition; EVIDENCE,DETERMINE; id=U1; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/TERM-RESOLUTION-PLAN.md:17)
+  Q: enough if the research source itself simply asserts the value
+  CTX: Owner: a research source asserting a value suffices for it to be identified.
+[2026-11-14] (ruling; EVIDENCE,TERMS; id=U2; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/TERM-RESOLUTION-PLAN.md:18)
+  Q: convergence is not evidence of best practice but most common practice
+  CTX: Owner on what convergence means.
+[2026-11-14] (statement; EVIDENCE; id=U6; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/TERM-RESOLUTION-PLAN.md:22)
+  Q: the empty circle makes it clear that it's not academically or clinically derived
+  CTX: Owner on the empty circle marker for code values.
+[2026-11-14] (definition; EVIDENCE,TERMS; id=U7; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/TERM-RESOLUTION-PLAN.md:23)
+  Q: when the evidence doesn't directly concern someone but is conjecture
+  CTX: Owner definition of thin evidence.
+[2026-11-14] (statement; EVIDENCE,DETERMINE; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/tasks/T-068-convergent-counts-roots.md:105)
+  Q: then we have divergence between two sets of converged values
+  CTX: Owner on what two clusters of converged values mean.
+[2026-11-14] (instruction; EVIDENCE,RESEARCH; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/tasks/T-068-convergent-counts-roots.md:105)
+  Q: and that itself should cue further investigation/analysis to see what is happening for that parameter
+  CTX: Owner: divergence between clusters cues further investigation of the parameter.
+[2026-11-14] (ruling; EVIDENCE,DETERMINE; id=Owner answers 2026-11-14 (fifteenth set); unit=W2; src=workplan/2026-11-12-bidirectional-pipeline/tasks/T-104-verify-governing-sources.md:53)
+  Q: "let's return to keeping them but they get a triangle warning"
+  CTX: Whether to keep cells resting on unverified or grey sources, and how marked.
+[2026-11-14] (ruling; EVIDENCE; id=Owner answers 2026-11-14 (fifteenth set); unit=W2; src=workplan/2026-11-12-bidirectional-pipeline/tasks/T-104-verify-governing-sources.md:53)
+  Q: "triangle instead if the value is coming from grey or unverified"
+  CTX: The marker for values coming from grey or unverified sources.
+[2026-11-14] (ruling; EVIDENCE; id=Owner answer 2026-11-14 (last); unit=W2; src=workplan/2026-11-12-bidirectional-pipeline/tasks/T-117-marker-table-applied.md:23)
+  Q: "T4 only half circle"
+  CTX: Marker for a cell resting on tier 4 only.
+[2026-11-14] (definition; EVIDENCE,TERMS; id=thin (owner definition); unit=W2; src=workplan/2026-11-12-bidirectional-pipeline/tasks/T-117-marker-table-applied.md:23)
+  Q: "when the evidence doesn't directly concern someone but is conjecture"
+  CTX: Owner definition of thin evidence.
+[2026-11-14] (statement; EVIDENCE,DETERMINE; id=None; unit=W2; src=workplan/2026-11-12-bidirectional-pipeline/tasks/T-117-marker-table-applied.md:45)
+  Q: "the empty circle makes it clear that it's not academically or clinically derived"
+  CTX: Owner reason for the empty circle marker on code values.
+[2026-11-14] (answer; EVIDENCE,DETERMINE; id=OD-57; unit=W2; src=workplan/2026-11-12-bidirectional-pipeline/tasks/T-117-marker-table-applied.md:5)
+  Q: "od57 yes"
+  CTX: Apply the circle table now? (marker table by tier). Recommended default recorded as the ruling content.
+[2026-11-14] (answer; EVIDENCE,DETERMINE; id=OD-59; unit=W2; src=workplan/2026-11-12-bidirectional-pipeline/tasks/T-117-marker-table-applied.md:5)
+  Q: "od59 yes"
+  CTX: Does a showcased value carry the grade of its own source? Default recorded as the ruling content.
+[2026-11-14] (answer; EVIDENCE; id=OD-64; unit=W2; src=workplan/2026-11-12-bidirectional-pipeline/tasks/T-117-marker-table-applied.md:5)
+  Q: "triangle for all"
+  CTX: A value from a T3 grey source: the half circle or the triangle?
+[2026-11-14] (definition; EVIDENCE,TERMS; id=ledger L6574 to L6576 (U2); unit=W2; src=workplan/2026-12-02-governance-audit/notes-C-evidence.md:127)
+  Q: "agreement between any two kinds of evidence counts as convergence"
+  CTX: Owner statement of what convergence means.
+[2026-11-14] (answer; COPROD,VERIFY,EVIDENCE; id=OD-51; unit=W2; src=workplan/2026-12-02-governance-audit/notes-C-evidence.md:57)
+  Q: "yes, on retrieved proof of authorship"
+  CTX: Whether a municipal committee document is Co-1.
+[2026-11-17] (answer; EVIDENCE,DETERMINE; id=OD-70; unit=D2; src=decisions/DR-2026-08-19-research-restart-operative-instrument.md:1063; SUPERSEDES=2026-08-19 §12.2 permanently-manual tier assignment)
+  Q: "OD-70: type and scope judged, tier computed"
+  CTX: Owner answer: evidence type and scope judged, tier computed by derive_tier.
+[2026-11-17] (answer; EVIDENCE,DB; id=OD-70; unit=P1; src=pr-corpus.txt:10623; SUPERSEDES=DR-2026-08-19 section 12.5 (tier only))
+  Q: **OD-70: yes.** The tier is computed from the judged evidence type and scope.
+  CTX: Owner OD-70 answer; superseded DR-2026-08-19 12.5 as to tier only
+[2026-11-17] (answer; EVIDENCE,DETERMINE; id=OD-70; unit=L5; src=references/project-standards.md:7741)
+  Q: od70 yes
+  CTX: Answer to OD-70: who assigns the evidence tier
+[2026-11-26] (ruling; EVIDENCE,COPROD; id=Owner statements 2026-11-26; unit=L6; src=references/project-standards.md:8655)
+  Q: Co-2 is co-primary with tier 2.
+  CTX: Statement on tier rank of Co-2 (OT professional-body CPGs) relative to Tier 2.
+[2026-11-26] (ruling; EVIDENCE,COPROD; id=owner 2026-11-26 (PS:8654); unit=W2; src=workplan/2026-12-02-governance-audit/notes-B-doctrine.md:126)
+  Q: "Co-2 is co-primary with tier 2."
+  CTX: Where Co-2 sits among the evidence tiers.
+[2026-11-28] (reported; VERIFY,EVIDENCE; id=2026-11-28 owner statements; unit=H2; src=commit-messages-owner.txt:21519)
+  Q: ledger entry for the owner statements of 2026-11-28
+  CTX: Owner statements of 2026-11-28; contents not in commit
+[2026-11-28] (reported; EVIDENCE,TERMS; id=2026-11-28 owner statement; unit=H2; src=commit-messages-owner.txt:21555)
+  Q: ledger entry for the owner's statement on what evidence and judgment are
+  CTX: What evidence and judgment are
+[2026-11-28] (statement; EVIDENCE,TERMS; id=Owner statement 2026-11-28 (fifth); unit=G1; src=governance/glossary.md:115)
+  Q: and thereby determine admissible
+  CTX: What judgment does: adjudicates what evidence cannot determine and thereby admissibility
+[2026-11-28] (ruling; EVIDENCE,DB; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1637)
+  Q: it's why judgment needs to be performed upon logged evidence, and evidence shouldn't be getting refused because it doesn't have a classification yet because there's another phase that can do that in supplement
+  CTX: Evidence is not refused for lacking classification; judgment supplies it.
+[2026-11-28] (statement; EVIDENCE,DB; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1643)
+  Q: This is a mission critical requirement as it appears that it will have huge impacts upon recording research and preventing refusals
+  CTX: Emphasis on the domain and classification requirement.
+[2026-11-28] (ruling; EVIDENCE,MODEL; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1646)
+  Q: If evidence is not able to log the domain by itself when recording information, then it still needs to be approved so that the judgment phase can properly assign the domain and consequently the relevant groups
+  CTX: Evidence is admitted without domain; judgment assigns it.
+[2026-11-28] (ruling; EVIDENCE,MODEL; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1649)
+  Q: Where evidence is unable to determine for itself, the judgment phase will adjudicate the missing domains/values/relationships/etc and thereby determine admissible
+  CTX: Judgment adjudicates missing domains and values.
+[2026-11-28] (definition; EVIDENCE,TERMS; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1652)
+  Q: Evidence is the recording of our research, and Judgment is the vetting of it to show saliency
+  CTX: Definition of evidence and judgment stages.
+[2026-12-04] (answer; VERIFY,PROCESS,SIMPLICITY; id=Owner statements 2026-12-02 and 2026-12-04 (ramp render pilot); unit=L6; src=references/project-standards.md:9483)
+  Q: Manifest? Whatever works best.
+  CTX: Answer on how to record a re-fetched source already committed: whatever works best.
+[~2026-12-06] (reported; COPROD,EVIDENCE; id=GAP-398; unit=S3; src=sessions/session_2026-12-06-visual-aids-wayfinding.md:42)
+  Q: whether a DPO's restatement of a norm is Co-1, T2 or T5 and whether DIN 32975 is the root (withheld for the owner; recorded in GAP-398)
+  CTX: Whether a disabled persons' organisation restating a norm is Co-1, T2 or T5 withheld for the owner.
+[2026-12-07] (reported; EVIDENCE; id=T2 2026-12-07; unit=H2; src=commit-messages-owner.txt:21689)
+  Q: owner answer T2, restating-organisation sources REF-01050 and REF-01051 move to standard_eb national
+  CTX: Restating-organisation sources reclassified
+[2026-12-07] (answer; EVIDENCE; id=Owner answer 2026-12-07 — a disability organisation's restatement of a norm is T2; unit=OM-12; src=owner-messages-2026-12.txt:1015)
+  Q: T2
+  CTX: Tier of a disability organisation publication restating a norm's values.
+[2026-12-07] (answer; EVIDENCE,COPROD; id=Owner answer 2026-12-07 (disability organisation restatement); unit=L6; src=references/project-standards.md:9513)
+  Q: T2
+  CTX: Tier of a disability organisation's publication restating a norm's values: T2, not Co-1 or T5.
+[2026-12-07] (reported; COPROD,EVIDENCE; id=GAP-402; unit=S3; src=sessions/session_2026-12-07-visual-aids-wayfinding-3.md:42)
+  Q: whether that moves it toward Co-1 is an owner question
+  CTX: Whether a Danish handbook whose working group includes disability-organisation members counts as Co-1 is left to the owner.
+[2026-12-14] (reported; EVIDENCE,DETERMINE; id=OD-139 OD-140; unit=H2; src=commit-messages-owner.txt:21911)
+  Q: record the owner's answers to the three referrals of OD-139 and OD-140, and the thin addendum
+  CTX: Owner answers to three referrals and thin addendum
+[2026-12-14] (reported; EVIDENCE,LANGUAGE,COPROD,DETERMINE; id=OD-144 to OD-147; unit=H2; src=commit-messages-owner.txt:21941)
+  Q: rigour for the circle, no priority for English, co-researchers as in academia, determination reads synthesis (OD-144 to OD-147)
+  CTX: Owner answers of 2026-12-14 (fourth)
+[2026-12-14] (ruling; EVIDENCE,RESEARCH; id=Owner answers 2026-12-14 (second)/(third); unit=G1; src=governance/tier-system.md:73)
+  Q: Mark as "thin" if and only if there is no existing literature that can be found which connects the unnamed group to the figure
+  CTX: When a figure shown for a group its source does not name is marked thin
+[2026-12-14] (ruling; EVIDENCE,RESEARCH; id=Owner answers 2026-12-14 (second)/(third); unit=G1; src=governance/tier-system.md:73)
+  Q: evidence of absence, ie if there is nothing in repository recorded that establishes the connection
+  CTX: Where the thin test starts
+[2026-12-14] (answer; EVIDENCE,GOAL; id=Owner answers 2026-12-14 (fourth) — rigour for the solid circle; no priority for English; co-researchers as in academia; determination works from synthesis (OD-144 to OD-147); unit=OM-12; src=owner-messages-2026-12.txt:1123)
+  Q: Academic rigour. Solid circles only for high tier evidence provided.
+  CTX: Answer on the marker rule: solid circle only for high-tier evidence.
+[2026-12-14] (answer; COPROD; id=Owner answers 2026-12-14 (fourth) — rigour for the solid circle; no priority for English; co-researchers as in academia; determination works from synthesis (OD-144 to OD-147); unit=OM-12; src=owner-messages-2026-12.txt:1123)
+  Q: Co-researchers as per academia.
+  CTX: Answer on how co-researchers are treated.
+[2026-12-14] (answer; EVIDENCE,DETERMINE; id=Owner answers 2026-12-14 — the ten open questions of the all-direction pipeline design (answer 5); unit=OM-12; src=owner-messages-2026-12.txt:1409)
+  Q: 5 that's tier 4/5/6, so just a weaker grade figure
+  CTX: Design question 5: parameters only regulations speak to.
+[2026-12-14] (answer; VERIFY,PROCESS; id=Owner answers 2026-12-14 — the ten open questions of the all-direction pipeline design (answer 8); unit=OM-12; src=owner-messages-2026-12.txt:1412)
+  Q: 8 yes
+  CTX: Design question 8: keeping private source copies.
+[2026-12-14] (ruling; EVIDENCE,MODEL; id=Owner answer 2026-12-14 (continued) — what is graded for a provision is how to provide it (OD-137); unit=OM-12; src=owner-messages-2026-12.txt:1422)
+  Q: the grading for sources concerns HOW to provide a hearing loop
+  CTX: What source grading applies to for a provision.
+[2026-12-14] (ruling; EVIDENCE,DB; id=Owner answers 2026-12-14 (third) — the context tier limit is removed; thin starts from evidence of absence in the repository; the crosswalk proposes links (OD-140); unit=OM-12; src=owner-messages-2026-12.txt:1425)
+  Q: 1 Remove this tier limit.
+  CTX: Removal of the tier limit on the context lens basis.
+[2026-12-14] (ruling; EVIDENCE,RESEARCH,DB; id=Owner answers 2026-12-14 (third) — the context tier limit is removed; thin starts from evidence of absence in the repository; the crosswalk proposes links (OD-140); unit=OM-12; src=owner-messages-2026-12.txt:1426)
+  Q: 2 This starts with evidence of absence, ie if there is nothing in repository recorded that establishes the connection, then that is a call for targeted research as well as for mining connections. Provide that optional column.
+  CTX: How 'thin' starts: absence of recorded connection calls for targeted research; add an optional column.
+[2026-12-14] (ruling; EVIDENCE,MODEL; id=Owner answer 2026-12-14 — question 6: a provision is graded like everything else, by the evidence tier of its sources (OD-137); unit=OM-12; src=owner-messages-2026-12.txt:1588)
+  Q: a provision gets graded based upon the source of its evidence like all others? the grading is just the evidence tier for sources
+  CTX: How a provision is graded. (quoted in a compaction summary, no own header)
+[2026-12-14] (answer; VERIFY,MODEL,EVIDENCE; id=Owner answers 2026-12-14 (second) — the three referrals of OD-139 and OD-140; unit=OM-12; src=owner-messages-2026-12.txt:1590)
+  Q: 1 My own computer if need be. 2 Yes. All evidence recorded needs to be understood in context of all people who may be impacted by what has been recorded across all lenses of ICF/needs/identities 3 This is contextual.
+  CTX: Answers to three referrals: where private copies live, extent of context links, thin marker. (quoted in a compaction summary, no own header)
+[2026-12-14] (ruling; EVIDENCE,RESEARCH; id=Owner answers 2026-12-14 (second) — the three referrals of OD-139 and OD-140; unit=OM-12; src=owner-messages-2026-12.txt:1590)
+  Q: Mark as "thin" if and only if there is no existing literature that can be found which connects the unnamed group to the figure.
+  CTX: When a figure is marked thin. (quoted in a compaction summary, no own header)
+[2026-12-14] (ruling; EVIDENCE,RESEARCH; id=Owner answers 2026-12-14 (second) — the three referrals of OD-139 and OD-140; unit=OM-12; src=owner-messages-2026-12.txt:1591)
+  Q: 3 Thin is typically a call to perform more targeted research to interrogate the connection
+  CTX: Addendum on what thin means. (quoted in a compaction summary, no own header)
+[2026-12-14] (answer; EVIDENCE; id=OD-144; unit=P1; src=pr-corpus.txt:11475)
+  Q: the solid circle is for high-tier evidence provided (OD-144 in part)
+  CTX: Owner answer 2026-12-14 (fourth) (PR #267)
+[2026-12-14] (answer; COPROD; id=OD-146; unit=P1; src=pr-corpus.txt:11475)
+  Q: co-researchers are credited as in academia (OD-146)
+  CTX: Owner answer 2026-12-14 (fourth)
+[2026-12-14] (answer; EVIDENCE,DETERMINE; id=Owner answers 2026-12-14 (question 5); unit=L6; src=references/project-standards.md:9776)
+  Q: 5 that's tier 4/5/6, so just a weaker grade figure
+  CTX: Answer 5: a parameter only codes and standards speak to gets a figure with the weaker tier 4-6 grade.
+[2026-12-14] (answer; VERIFY,PROCESS; id=Owner answers 2026-12-14 (question 8); unit=L6; src=references/project-standards.md:9779; SUPERSEDES=owner statement of 2026-11-06 (fifth) rule against committing large source files, narrowed per recorder's reading at 9791)
+  Q: 8 yes
+  CTX: Answer 8: yes to keeping full copies of retrieved sources privately so verification can be re-run.
+[2026-12-14] (answer; EVIDENCE,MODEL,RENDER; id=Owner answer 2026-12-14 (OD-137); unit=L6; src=references/project-standards.md:9808)
+  Q: a provision gets graded based upon the source of its evidence like all others? the grading is just the evidence tier for sources
+  CTX: Answers question 6 put in plain words: a provision is graded by the evidence tier of its sources like everything else.
+[2026-12-14] (answer; EVIDENCE,MODEL,RENDER; id=Owner answer 2026-12-14 (continued, OD-137); unit=L6; src=references/project-standards.md:9821)
+  Q: the grading for sources concerns HOW to provide a hearing loop
+  CTX: What is graded is how to provide the item, not whether it is provided.
+[2026-12-14] (answer; VERIFY,PROCESS; id=Owner answers 2026-12-14 (second) (OD-139); unit=L6; src=references/project-standards.md:9894)
+  Q: 1 My own computer if need be.
+  CTX: Where private copies of retrieved sources live: owner's own computer if needed.
+[2026-12-14] (ruling; EVIDENCE,MODEL; id=Owner answers 2026-12-14 (second) (OD-140 b); unit=L6; src=references/project-standards.md:9896)
+  Q: 3 This is contextual. Mark as "thin" if and only if there is no existing literature that can be found which connects the unnamed group to the figure.
+  CTX: When a figure shown for a group its source does not name is marked thin.
+[2026-12-14] (statement; EVIDENCE,RESEARCH; id=Owner answers 2026-12-14 (second) addendum; unit=L6; src=references/project-standards.md:9910)
+  Q: 3 Thin is typically a call to perform more targeted research to interrogate the connection
+  CTX: Addendum: a thin mark is a call for targeted research on the connection.
+[2026-12-14] (instruction; EVIDENCE,RESEARCH,DB; id=Owner answers 2026-12-14 (third) (OD-140); unit=L6; src=references/project-standards.md:9919)
+  Q: 2 This starts with evidence of absence, ie if there is nothing in repository recorded that establishes the connection, then that is a call for targeted research as well as for mining connections. Provide that optional column.
+  CTX: Thin starts from evidence of absence in the repository; build the optional connection column.
+[2026-12-14] (statement; EVIDENCE,GOAL,VERIFY; id=Owner answers 2026-12-14 (fourth); unit=L6; src=references/project-standards.md:9958)
+  Q: Academic rigour.
+  CTX: Standing standard: academic rigour.
+[2026-12-14] (ruling; EVIDENCE,RENDER; id=Owner answers 2026-12-14 (fourth) (OD-144); unit=L6; src=references/project-standards.md:9958)
+  Q: Solid circles only for high tier evidence provided.
+  CTX: The solid circle marker is reserved for high-tier evidence actually provided.
+[2026-12-14] (ruling; COPROD; id=Owner answers 2026-12-14 (fourth) (OD-146); unit=L6; src=references/project-standards.md:9958)
+  Q: Co-researchers as per academia.
+  CTX: How co-researchers are credited: as academia credits them.
+[~2026-12-14] (statement; VERIFY,GOAL; id=R-table (traces); unit=W2; src=workplan/2026-12-14-all-direction-pipeline-design.md:267)
+  Q: "we verify we recorded things accurately"
+  CTX: R5: recorded matches source.

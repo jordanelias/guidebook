@@ -105,4 +105,4 @@ When Step 2 is complete, Phase B parsers can:
 - "Orphaned claims in Part 4" → filter by part=4 and status=ORPHANED
 - "Claims without Tier 1 evidence" → join ref_ids to registry, check all tiers >1
 
-> **Pointer corrected 2026-08-23.** `references/global-reference-registry.md` and its `.json` twin were deleted. Citation records now live in `evidence_sources`; identifiers live in `source_locators`, joined on `ref_id`. Owner directive: citation data stored in `.md` is to be recorded in a table.
+> **Pointer corrected 2026-08-23.** `references/global-reference-registry.md` and its `.json` twin were deleted. Citation records now live in `evidence_sources`; identifiers live in `source_locators`, joined on `ref_id`.

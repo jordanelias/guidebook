@@ -1,0 +1,1415 @@
+[~2026-03] (reported; SCOPE,DOCTRINE; id=None; unit=W2; src=workplan/deprecated/v10-1-redesigned.md:15)
+  Q: User directive: novel territory requires broader disciplinary lens
+  CTX: Reported owner directive on widening the audience beyond architects and designers (document-era plan).
+[~2026-03] (reported; SCOPE; id=None; unit=W2; src=workplan/deprecated/v10-1-redesigned.md:18)
+  Q: user directive: more case studies
+  CTX: Reported owner directive for more case studies (document-era plan).
+[~2026-03] (statement; SCOPE,DOCTRINE; id=residential primacy; unit=W2; src=workplan/deprecated/workplanv10-0-comprehensive.md:165)
+  Q: "every person lives somewhere"
+  CTX: Author emphasis on residential primacy as a research priority (document-era plan).
+[~2026-03] (reported; SCOPE,TERMS; id=DIR-23; unit=W2; src=workplan/deprecated/workplanv10-0-comprehensive.md:61)
+  Q: | DIR-23 | Author (session) | No BAR mentions in Volume I | P3 |
+  CTX: Author directive recorded in the v10 directive register (document-era plan, since superseded).
+[2026-03-18] (ruling; RESEARCH; id=RULE 2026-03-18 23:00; unit=L1; src=references/project-standards.md:126)
+  Q: Forward + backward citation mining mandatory for every confirmed Tier 1-2 source.
+  CTX: Citation-mining obligation.
+[2026-03-18] (ruling; LANGUAGE,RESEARCH; id=RULE 2026-03-18 23:00; unit=L1; src=references/project-standards.md:129)
+  Q: Early-close gate permanently removed. All 14 languages searched to completion on every run.
+  CTX: Whether language searches may stop early.
+[2026-03-19] (ruling; LANGUAGE,SCOPE; id=RULE 2026-03-19 19:28; unit=L1; src=references/project-standards.md:123)
+  Q: 24 jurisdictions canonical (per jurisdiction-tracker §4.7.3). Language and jurisdiction coverage are distinct axes — both satisfied independently.
+  CTX: How many jurisdictions, and language versus jurisdiction coverage.
+[2026-03-19] (ruling; RESEARCH; id=RULE 2026-03-19 04:08; unit=L1; src=references/project-standards.md:132)
+  Q: PICO framing begins with population need and functional outcome evidence — not standard values. Standards at Step 2.
+  CTX: What research framing starts from.
+[~2026-03-20] (reported; SCOPE,RENDER; id=None; unit=S1; src=sessions/_archive/session_2026-03-20-1930.md:20)
+  Q: WS-3E (Part 8 conflict resolutions) deferred by author decision — Part 8 content deemed redundant given Volume 2 cross-population coverage
+  CTX: Author decision deferring conflict-resolution workstream.
+[2026-03-27] (reported; SCOPE; id=None; unit=W2; src=workplan/deprecated/v10-3-integrated.md:15)
+  Q: BIO stays in Appendix B, reformatted to Part 7 template. Author directive.
+  CTX: Reported author directive on the biophilic appendix (document-era plan).
+[2026-04-07] (ruling; SCOPE; id=RULE 2026-04-07 00:44; unit=L1; src=references/project-standards.md:375)
+  Q: The formal/informal city divide is the meta-barrier to accessible housing globally. The guidebook specifies for formal new construction and planned retrofit only. Informal settlement housing is out of specification scope.
+  CTX: Whether informal settlements are within specification scope.
+[2026-04-09] (instruction; LANGUAGE,EVIDENCE; id=user-directed language bias audit; unit=A1; src=audits/_archived/language-bias-audit-2026-04-09.md:5)
+  Q: User-directed audit: "there should have been no language weighting for evidence"
+  CTX: Owner's instruction that triggered an audit of language weighting of evidence (same trigger recorded for spec-change investigation)
+[~2026-04-09] (reported; RESEARCH; id=None; unit=R1; src=references/self-review-meta-v1.md:15)
+  Q: The user asked for BOTH.
+  CTX: Owner asked for both a meta-analysis and a systematic review assessment.
+[~2026-04-09] (reported; SCOPE,RESEARCH; id=None; unit=R1; src=references/self-review-meta-v1.md:24)
+  Q: The user specified "entire project" as a separate analysis unit.
+  CTX: Owner specified the entire project as its own unit of analysis.
+[2026-05-10] (statement; RESEARCH,UNITS; id=DR-2026-05-10; unit=D1; src=decisions/DR-2026-05-10-progressive-measurement-protocol.md:10)
+  Q: don't we have a protocol where we do searches with progressively [harsher] numbers for measurements to check?
+  CTX: Owner recalling a lost walk-up protocol testing specification values (e.g. 1500, 1600, 1700 mm) until evidence stops.
+[2026-05-10] (correction; RESEARCH,UNITS; id=DR-2026-05-10; unit=D1; src=decisions/DR-2026-05-10-progressive-measurement-protocol.md:16)
+  Q: 20% threshold isn't adequate UNLESS it continually updates to the newest higher value
+  CTX: Owner correcting a static plus-or-minus 20% bracket: the threshold must re-centre on the latest supported value.
+[2026-05-10] (reported; RESEARCH,UNITS; id=DR-2026-05-10; unit=D1; src=decisions/DR-2026-05-10-progressive-measurement-protocol.md:24)
+  Q: proportional 20% per step in outer phase; linear δ_min refinement near the boundary. Owner-selected over linear-only and proportional-only.
+  CTX: Increment rule 1c (hybrid) chosen by owner for the progressive measurement protocol; recorder wording.
+[2026-05-10] (reported; RESEARCH,PROCESS; id=None; unit=S2; src=sessions/session_2026-05-10-pass2-completion.md:56)
+  Q: Gap categorisation for Pass 2E: approved (proceed all in order)
+  CTX: Owner approval of gap categorisation before bulk insertion.
+[2026-05-10] (reported; SCOPE; id=None; unit=S2; src=sessions/session_2026-05-10-pass2-completion.md:57)
+  Q: IntD BPC existence: deferred per owner instruction
+  CTX: Owner instruction to defer deciding whether an IntD BPC exists.
+[2026-05-10] (reported; RESEARCH,DETERMINE; id=None; unit=S2; src=sessions/session_2026-05-10d-pmp-governance.md:9)
+  Q: user identified iterative re-centering as the missing design feature that makes it work
+  CTX: Owner identified iterative re-centering as the missing feature when rebuilding the Progressive Measurement Probe.
+[~2026-05-11] (ruling; RESEARCH; id=None; unit=G1; src=governance/citation-mining-protocol-memo-2026-05-11.md:33)
+  Q: deferred is okay so long as it runs eventually
+  CTX: Whether a deferred citation-mining pass is acceptable
+[2026-05-11] (instruction; RESEARCH,PROCESS; id=None; unit=S2; src=sessions/session_2026-05-11g-citation-mining.md:9)
+  Q: identify all new sources/evidence over past 36 hours and perform citation mining
+  CTX: Owner request that opened the citation-mining session.
+[2026-05-22] (reported; RESEARCH,PROCESS; id=None; unit=S3; src=sessions/session_2026-05-20-ato-rehab.md:1452)
+  Q: owner said "continue" and asked about the post-cohort residual (gap from 558 to 678)
+  CTX: Owner asked about the residual non-eligible cohort after batch 64.
+[2026-05-23] (reported; RESEARCH; id=DR-2026-05-26; unit=D1; src=decisions/DR-2026-05-26-gap-driven-mining-protocol.md:6)
+  Q: structural pivot to gap-driven mining per owner direction 2026-05-23, session turn 14
+  CTX: Owner direction pivoting from inline citation mining to gap-driven mining.
+[~2026-05-23] (reported; RESEARCH; id=GAP-283; unit=S3; src=sessions/session_2026-05-23-bpc-rewrite-phase-b-closure.md:129)
+  Q: Owner pivoted to gap-driven mining per turn 14
+  CTX: Owner pivoted from blanket citation mining to gap-driven mining on 2026-05-23, opening the protocol design question.
+[2026-05-25] (reported; RESEARCH; id=DR-2026-05-24; unit=D1; src=decisions/DR-2026-05-24-best-practice-supersession-protocol.md:65)
+  Q: Per owner directive (2026-05-25), the 6 slugs closed prior to this DR under the old definition do not get grandfathered.
+  CTX: Owner direction that slugs closed under the old closure definition be retroactively audited for supersession.
+[2026-06-09] (reported; LANGUAGE,SCOPE; id=None; unit=S1; src=sessions/session_2026-06-11-artifacts/1.4-A5-A3-resumed-summary.md:3)
+  Q: **Decision applied (owner):** 24 primary jurisdictions, 46 overall (the extra 22 = Global South / less-internationally-documented).
+  CTX: Owner resolved the 24-versus-46 jurisdiction count as primary-versus-overall.
+[~2026-06-09] (ruling; LANGUAGE,SCOPE; id=Stage 1.4 A.5/A.3 decision; unit=S3; src=sessions/session_2026-06-11-artifacts/1.4-A5-A3-resumed-summary.md:3)
+  Q: 24 primary jurisdictions, 46 overall (the extra 22 = Global South / less-internationally-documented)
+  CTX: Owner decision on jurisdiction scope: 24 primary and 46 overall (extra 22 Global South).
+[2026-06-10] (reported; RESEARCH,VERIFY; id=DR-2026-06-10 (D-4.3-B); unit=D1; src=decisions/DR-2026-06-10-e2g-reverification-scope.md:1)
+  Q: full re-synthesis; prior text is a claim inventory, not salvageable prose
+  CTX: Ratified default for the 68 retracted pre-rehab BPCs: prior prose is re-synthesised, not salvaged; recorder title wording.
+[2026-06-11] (reported; LANGUAGE,DB; id=DR-2026-06-11; unit=D1; src=decisions/DR-2026-06-11-remove-colonial-role.md:17)
+  Q: The owner then directed removal of all instances of COLONIAL.
+  CTX: Owner directed removal of the COLONIAL role from the language-to-jurisdiction map; table to be repopulated later under owner-defined PRIMARY/SECONDARY criteria.
+[2026-07-20] (reported; LANGUAGE,EVIDENCE; id=None; unit=H2; src=commit-messages-owner.txt:1416)
+  Q: Owner request to check whether grey literature is actually grey or just foreign-language academic.
+  CTX: Prompt for the non-English grey-literature audit
+[2026-07-20] (instruction; RESEARCH,LANGUAGE,SCOPE; id=None; unit=S3; src=sessions/session_2026-07-20-bathroom-typology-global-south-rederivation.md:6)
+  Q: Continue multilingual multi-jurisdictional research.
+  CTX: Owner task: continue multilingual multi-jurisdictional research, scoped against live project state.
+[2026-07-20] (instruction; RESEARCH,LANGUAGE,SCOPE; id=None; unit=S3; src=sessions/session_2026-07-20-poe-global-multilingual-research.md:6)
+  Q: Conduct comprehensive multilingual multi-jurisdictional research in other languages with a focus
+on areas needing more information.
+  CTX: Owner task for the post-occupancy-evaluation-global pass: multilingual multi-jurisdictional research focused on thin areas.
+[2026-07-20] (instruction; RESEARCH,PROCESS; id=None; unit=S3; src=sessions/session_2026-07-20-retracted-slice-rederivation-batch.md:6)
+  Q: Continue all five [remaining RETRACTED-PRE-REHAB slices] until complete carefully.
+  CTX: Owner instruction to re-derive the remaining five retracted pre-rehabilitation slices until complete, carefully.
+[2026-07-20] (instruction; RESEARCH,PROCESS; id=None; unit=S3; src=sessions/session_2026-07-20-ws2-remainder-merged-hygiene-and-content-reconciliation.md:6)
+  Q: Do the remaining WS2 items thoroughly.
+  CTX: Owner instruction to finish the remaining evidentiary-base workstream-2 items thoroughly.
+[2026-07-21] (reported; RESEARCH; id=None; unit=D2; src=decisions/DR-2026-07-24-search-executions-substrate.md:162)
+  Q: `deferred_reason` makes an honest non-search a first-class, counted outcome (owner directive 2026-07-21)
+  CTX: Honest deferral of a search cell is a counted outcome, not a gap in the record.
+[2026-07-21] (ruling; RESEARCH,LANGUAGE,SCOPE; id=None; unit=D2; src=decisions/RATIFICATION-RECORD-2026-07-21.md:58)
+  Q: **Queue order:** new-axis research **remains behind** the language/jurisdiction debt (drafted default; anti-displacement). Not reordered.
+  CTX: Default ratified by "Ratify all": language/jurisdiction research stays ahead of new-axis research.
+[2026-07-21] (instruction; RESEARCH,PROCESS; id=None; unit=W2; src=workplan/coverage-completion-loop-methodology-2026-07-21.md:187)
+  Q: "maybe this needs to be a looping
+   routine"
+  CTX: Owner suggestion that the coverage loop be a looping routine.
+[2026-07-21] (statement; RESEARCH; id=None; unit=W2; src=workplan/research-matrix-completion-execution-plan-2026-07-24.md:94)
+  Q: "okay if nothing surfaces so long as we know we tried hard"
+  CTX: Zero-yield logged adversarial search counts as completed work (same as coverage-completion-loop-methodology-2026-07-21.md:119).
+[2026-07-22] (statement; RESEARCH,PROCESS; id=None; unit=P1; src=pr-corpus.txt:1704)
+  Q: maybe this needs to be a looping routine
+  CTX: Owner suggestion that coverage correction be a looping routine (PR #48)
+[2026-07-22] (ruling; RESEARCH; id=None; unit=P1; src=pr-corpus.txt:1706)
+  Q: it's okay if nothing surfaces so long as we know that we tried hard to find something to surface.
+  CTX: Owner directive on the success metric of search: effort logged, empties kept as findings (PR #48; verbatim in DR section 4)
+[2026-07-24] (instruction; RESEARCH,DOCTRINE; id=None; unit=H2; src=commit-messages-owner.txt:2097)
+  Q: Owner directive: 'our search slugs need to include harm... we need to record all evidence of failures/what doesn't work for people.'
+  CTX: Search design must include harm; record evidence of failure
+[2026-07-24] (reported; LANGUAGE,DB; id=D-0152; unit=D2; src=decisions/DR-2026-07-24-lang-jur-map-roles.md:3)
+  Q: owner directive 2026-07-24 ("Ratify all")
+  CTX: Owner ratified the lang_jur_map PRIMARY/SECONDARY role definitions and candidate population.
+[2026-07-24] (ruling; LANGUAGE,TERMS; id=D-0152; unit=D2; src=decisions/DR-2026-07-24-lang-jur-map-roles.md:51)
+  Q: **PRIMARY** — the language is a **de jure or de facto official/administrative language in which the jurisdiction authors its own statutes, building codes, and standards**.
+  CTX: Default ratified by "Ratify all": definition of PRIMARY role in lang_jur_map.
+[2026-07-24] (ruling; LANGUAGE,TERMS; id=D-0152; unit=D2; src=decisions/DR-2026-07-24-lang-jur-map-roles.md:55)
+  Q: **SECONDARY** — the language is **used for law/administration/higher-education in the jurisdiction but is not its primary authoring language**
+  CTX: Default ratified by "Ratify all": definition of SECONDARY role in lang_jur_map.
+[2026-07-24] (ruling; LANGUAGE,RESEARCH; id=D-0152; unit=D2; src=decisions/DR-2026-07-24-lang-jur-map-roles.md:67)
+  Q: A (slug, jurisdiction, language) cell is **required** iff the (language, jurisdiction) pair has a `lang_jur_map` row (PRIMARY or SECONDARY); otherwise it is **NOT-APPLICABLE** and never counted against coverage.
+  CTX: Default ratified by "Ratify all": when a language-jurisdiction search cell is required.
+[2026-07-24] (reported; RESEARCH,DB,SIMPLICITY; id=D-0151; unit=D2; src=decisions/DR-2026-07-24-search-executions-substrate.md:173)
+  Q: owner Gate 1 resolved to "thin logger first, evolvable later"
+  CTX: Owner decision on how much to build for the search log.
+[2026-07-24] (reported; RESEARCH,DB; id=D-0151; unit=D2; src=decisions/DR-2026-07-24-search-executions-substrate.md:3)
+  Q: owner directive 2026-07-24 ("Ratify all")
+  CTX: Owner ratified the search_executions logged-search table.
+[2026-07-24] (ruling; RESEARCH,VERIFY,GOAL; id=None; unit=D2; src=decisions/DR-2026-07-25-research-contract-mechanical-enforcement.md:3)
+  Q: "OUR RESEARCH IS INVALID IF IT IS NOT COMPLIANT WITH OUR GOVERNANCE AND VERIFICATION TOOLS AND RULES AND ETHOS"
+  CTX: Validity principle: research not compliant with governance and verification rules is invalid.
+[2026-07-25] (reported; LANGUAGE,DB; id=None; unit=D2; src=decisions/DR-2026-07-25-controlled-vocabulary-grouping-and-provenance.md:3)
+  Q: RATIFIED — owner directive 2026-07-25 ("ratify")
+  CTX: Owner ratified controlled-vocabulary grouping, token retrieval and alias provenance DR.
+[2026-07-25] (instruction; LANGUAGE,TERMS; id=RULE 2026-07-25; unit=L1; src=references/project-standards.md:615)
+  Q: owner request ("build a list of synonyms across each language ... ensure that equivalent words for a term get grouped")
+  CTX: Owner request for multilingual synonym lists grouped by term.
+[2026-07-25] (ruling; LANGUAGE,VERIFY; id=RULE 2026-07-25 alias provenance; unit=L1; src=references/project-standards.md:624)
+  Q: An alias declares its provenance; unlabelled is worse than labelled-unverified.
+  CTX: Whether aliases must carry a provenance marker.
+[2026-07-25] (ruling; LANGUAGE,VERIFY; id=RULE 2026-07-25 alias provenance; unit=L1; src=references/project-standards.md:624)
+  Q: Do not model-generate vocabulary in a language nobody on the project reads
+  CTX: Whether Claude may generate vocabulary in unread languages.
+[2026-07-25] (reported; RESEARCH,SCOPE; id=None; unit=S3; src=sessions/session_2026-07-25-energy-conservation-rest-points-seating.md:17)
+  Q: the owner selected this one from four candidates
+  CTX: Owner chose the energy-conservation-rest-points-seating slug from four candidates among zero-source, zero-search stub slugs.
+[2026-07-25] (instruction; RESEARCH,VERIFY,PROCESS; id=None; unit=W1; src=workplan/2026-08-11-remediation-and-pipeline-anatomy.md:2750)
+  Q: RESEARCH IS INVALID IF IT IS NOT COMPLIANT WITH OUR GOVERNANCE AND VERIFICATION TOOLS AND RULES AND ETHOS
+  CTX: Owner directive 2026-07-25 adopting the mechanically enforced research contract.
+[2026-07-26] (reported; RESEARCH,SCOPE; id=None; unit=P1; src=pr-corpus.txt:2658)
+  Q: slug chosen by the owner from four zero-source candidates
+  CTX: Owner chose the first batch slug (energy-conservation-rest-points-seating) from four zero-source candidates; PR #71
+[~2026-08-01] (reported; RESEARCH,PROCESS; id=None; unit=W2; src=workplan/_superseded/consolidation-and-compliance-plan-2026-08-01.md:70)
+  Q: R1–R15 is the contract the owner declared research **invalid** without.
+  CTX: Recorder report that the owner declared research invalid without the research contract rules.
+[2026-08-02] (ruling; LANGUAGE,DB,SCOPE; id=None; unit=H2; src=commit-messages-owner.txt:2745)
+  Q: Owner decisions taken today are recorded against the vocabulary finding: UK is canonical over GB, countries are never lumped so compound jurisdictions split into separate rows, MULTI and colloquial mean nothing and are nulled, and ISO stays as a standards body alongside UN.
+  CTX: Jurisdiction vocabulary: UK vs GB, lumping, MULTI, ISO
+[2026-08-05] (reported; SCOPE,PROCESS; id=None; unit=P1; src=pr-corpus.txt:3619)
+  Q: The owner ruled on 2026-08-05: **archive fork**, **private**, **safe-set prune**.
+  CTX: Owner ruled whether and how to fork/archive the old material; later narrowed by .ignore mechanism (PR #85/86/87)
+[2026-08-05] (ruling; SCOPE,PROCESS; id=None; unit=W1; src=workplan/2026-08-05-archive-fork-execution.md:4)
+  Q: ⚑1 fork trajectory = **archive fork** (2026-08-05)
+  CTX: Owner ruling 2026-08-05 on the fork trajectory: archive fork.
+[2026-08-05] (ruling; SCOPE,PROCESS; id=None; unit=W1; src=workplan/2026-08-05-archive-fork-execution.md:8)
+  Q: archive is **private**; prune scope is **safe set only**.
+  CTX: Owner parameters for the archive fork: private archive, safe-set-only prune.
+[2026-08-06] (ruling; RESEARCH,DB,SCOPE; id=DR-2026-08-06; unit=H2; src=commit-messages-owner.txt:4065)
+  Q: Owner decision. Live: 4,250 rows across 21 tables (topics, languages, aliases, taxonomy, item categories, code values).
+  CTX: Clean-room reset: frame stays, corpus becomes reference
+[2026-08-06] (ruling; RESEARCH,GOAL,SCOPE; id=None; unit=D2; src=decisions/DR-2026-08-06-clean-room-evidence-reset.md:12)
+  Q: The project proceeds **as though no research has been performed.**
+  CTX: Clean-room reset: frame stays live, research output demoted to reference.
+[2026-08-06] (definition; LANGUAGE,SCOPE; id=None; unit=D2; src=decisions/DR-2026-08-06-clean-room-evidence-reset.md:19)
+  Q: 2. **Languages**
+  CTX: Owner-defined frame, item 2.
+[2026-08-06] (definition; LANGUAGE,SCOPE; id=None; unit=D2; src=decisions/DR-2026-08-06-clean-room-evidence-reset.md:20)
+  Q: 3. **Aliases and terminologies within languages** — for topics and for the concepts associated with topics
+  CTX: Owner-defined frame, item 3.
+[2026-08-06] (definition; SCOPE,LANGUAGE; id=None; unit=D2; src=decisions/DR-2026-08-06-clean-room-evidence-reset.md:22)
+  Q: 4. **Jurisdictions**, national and international
+  CTX: Owner-defined frame, item 4.
+[2026-08-06] (reported; SCOPE; id=None; unit=P1; src=pr-corpus.txt:3664)
+  Q: their ruling that `audits/` must not hold the active content workplan
+  CTX: Owner ruling that audits/ must not hold the active content workplan (PR #87)
+[2026-08-06] (ruling; RESEARCH,SCOPE,DB; id=DR-2026-08-06; unit=P1; src=pr-corpus.txt:3867)
+  Q: The project proceeds as though no research has been performed.
+  CTX: Owner decision: clean-room evidence reset; PR #88 or so
+[2026-08-11] (instruction; RESEARCH,MODEL; id=None; unit=H2; src=commit-messages-owner.txt:4333)
+  Q: Owner directive: we are testing, and pre-existing items must not form our content research.
+  CTX: Pre-existing item codes must not seed content research
+[2026-08-12] (ruling; RESEARCH,DB,SCOPE; id=None; unit=H2; src=commit-messages-owner.txt:4771)
+  Q: Owner ruling 2026-08-12: starting fresh for research content.
+  CTX: Whether prior evidence-stage data is kept: cleared; schema preserved
+[2026-08-12] (ruling; RESEARCH,VERIFY,DB; id=None; unit=H2; src=commit-messages-owner.txt:4807)
+  Q: Owner ruling 2026-08-12: DOIs and URLs are kept.
+  CTX: Which pre-reset corpus content to keep: DOI/URL locators only, as reference
+[2026-08-12] (reported; RESEARCH,DB; id=None; unit=D2; src=decisions/DR-2026-08-19-research-restart-operative-instrument.md:461)
+  Q: the owner ruled DOIs and URLs kept, into a table whose own migration header states
+  CTX: Owner 2026-08-12 ruling to keep DOIs and URLs in source_locators as a reference-only registry.
+[~2026-08-12] (reported; RESEARCH,SCOPE; id=REFERENCE-ONLY ruling 2026-08-12; unit=S3; src=sessions/session_2026-08-12-commit-91-review-and-corridor-walk.md:164)
+  Q: they carry the pre-existing material the owner has ruled must not seed content
+research
+  CTX: Owner ruling that pre-existing (prior-version) material must not seed content research; it is reference-only.
+[2026-08-12] (instruction; RESEARCH; id=None; unit=W1; src=workplan/2026-08-12-commit-91-adversarial-review.md:4)
+  Q: pre-existing items must not seed content research
+  CTX: Owner directive 2026-08-12 (recorder paraphrase): items from the old layer must not seed research.
+[2026-08-13] (reported; RESEARCH,VERIFY; id=None; unit=D2; src=decisions/DR-2026-08-12-migration-history-baseline.md:74)
+  Q: **CORRECTION, 2026-08-13 (owner instruction).** The sentence above is **withdrawn**.
+  CTX: Owner withdrew a queued lead (does Koontz 2017 exist) inherited from a retired page.
+[2026-08-18] (ruling; LANGUAGE,DB,SCOPE; id=None; unit=H2; src=commit-messages-owner.txt:6438)
+  Q: JURISDICTIONS as one table, one row per country x standard/code, per the owner's shape.
+  CTX: Shape of the jurisdictions table
+[2026-08-18] (ruling; SCOPE,LANGUAGE; id=None; unit=W1; src=workplan/2026-08-18-research-frame-proposal.md:439)
+  Q: Override canonical doctrine. Buckets 4 and 5 can be all the other ones from Global South or otherwise missing.
+  CTX: Owner ruling on jurisdiction buckets 4 and 5.
+[2026-08-18] (ruling; SCOPE,LANGUAGE,EVIDENCE; id=None; unit=W1; src=workplan/2026-08-18-research-frame-proposal.md:454)
+  Q: no longer need global South to move from provisional.
+  CTX: Owner ruling: completeness gate no longer waits for Global South jurisdictions.
+[2026-08-18] (ruling; RESEARCH,SCOPE,MODEL; id=None; unit=W1; src=workplan/2026-08-18-research-frame-proposal.md:659)
+  Q: I also need to be including the country itself as a jurisdiction for generic searching as well as identify all relevant nongovernmental organizations and leading municipalities and advocacy groups.
+  CTX: Owner ruling: country itself, NGOs, advocacy groups and municipalities are searchable entities.
+[2026-08-18] (instruction; RESEARCH,DB; id=None; unit=W1; src=workplan/2026-08-18-research-frame-proposal.md:780)
+  Q: I should also create a table for academic repositories/databases/etc or at least some framework so that our research phase also includes searching academia.
+  CTX: Owner ruling: a table or framework for academic databases to be searched.
+[2026-08-18] (ruling; SCOPE,EVIDENCE,LANGUAGE; id=owner R6 2026-08-18; unit=W2; src=workplan/pipeline-state-graph/conflicts.yaml:449)
+  Q: 'no longer need global South to move from provisional'
+  CTX: Whether the Global South requirement gates the provisional state.
+[2026-08-19] (correction; RESEARCH,MODEL; id=2026-08-19 batch-01; unit=H1; src=claude-md-commit-messages.txt:1061)
+  Q: Two of five admissions came only after the owner caught it mid-session.
+  CTX: Owner caught batch-01 framing searches on bare axis_code, hiding a second mechanism (commit c3038e46).
+[2026-08-19] (ruling; RESEARCH,VERIFY; id=OD-1; unit=D2; src=decisions/DR-2026-08-19-research-restart-operative-instrument.md:169)
+  Q: *"a lead list, not a backup. Consulting it to find candidate sources is legitimate; every one still has to be searched for, logged, re-retrieved and admitted on its own evidence."*
+  CTX: Restart plan rule for the pre-reset database.
+[2026-08-19] (answer; RESEARCH,PROCESS,SCOPE; id=OD-1; unit=D2; src=decisions/DR-2026-08-19-research-restart-operative-instrument.md:89)
+  Q: **RATIFIED 2026-08-19** by the owner (@jordanelias), as OD-1 of §9 — freeze supersession, amnesty, items-as-leads, the §3 order, the §4 acceptance criterion and the mechanical check, adopted together.
+  CTX: Owner ratified the research-restart operative instrument DR as amended.
+[2026-08-19] (answer; RESEARCH,MODEL; id=owner intervention (b), 2026-08-19; unit=S3; src=sessions/session_2026-08-19-research-batch-01-room-acoustic-performance.md:113)
+  Q: requirement-class first.
+  CTX: Owner's answer to a choice put by the assistant: screen for what KIND of requirement each axis imposes before any number.
+[2026-08-19] (reported; RESEARCH,DETERMINE,SCOPE; id=None; unit=S3; src=sessions/session_2026-08-19-research-batch-01-room-acoustic-performance.md:206)
+  Q: The owner proposed deriving required design values and then researching products/solutions that
+achieve them.
+  CTX: Owner's method proposal: derive required design values, then research products or solutions achieving them; endorsed with ordering requirement-class, value, solution.
+[2026-08-21] (ruling; RESEARCH,DB,DOCTRINE; id=D-1; unit=W1; src=workplan/2026-08-20-provenance-walk-execution-plan.md:288)
+  Q: scaffolding is to strictly be used in support of conducting research… I do not want any links, maps, etc from scaffolding to be imported into any other stage due to contamination. Instead, I want these quarantined and digested into slugs/sources to read/research leads.
+  CTX: Owner directive 2026-08-21: scaffolding is research-support only and must not cross into other stages.
+[2026-08-22] (statement; RESEARCH,DB,DOCTRINE; id=None; unit=W1; src=workplan/2026-08-22-master-execution-plan.md:71)
+  Q: not stored as usable for any case unless it is being read by a researcher.
+  CTX: Owner frame: pre-reset material is clues, not usable unless read by a researcher.
+[2026-08-23] (statement; RESEARCH,DB; id=None; unit=H2; src=commit-messages-owner.txt:8198)
+  Q: The owner's frame is that pre-reset material is clues, "not stored as usable for any case unless being read by a researcher"
+  CTX: How pre-reset corpus material is to be treated
+[2026-08-23] (ruling; RESEARCH,DB; id=R1; unit=D2; src=decisions/DR-2026-08-24-scaffolding-is-phase-specific.md:76)
+  Q: "not stored as usable for any case unless it is being read by a researcher."
+  CTX: Evening ruling on how clue material is stored.
+[2026-08-24] (reported; RESEARCH,DETERMINE,MODEL; id=None; unit=D2; src=decisions/DR-2026-08-19-research-restart-operative-instrument.md:822)
+  Q: The frame is the **full cross-product** and applicability is an OUTPUT of synthesis (owner ruling 2026-08-24)
+  CTX: Owner ruling: research frame is the full cross-product; applicability is decided at synthesis.
+[2026-08-24] (ruling; RESEARCH,MODEL; id=None; unit=W1; src=workplan/2026-08-22-master-execution-plan.md:103)
+  Q: link our taxonomy to research slugs by what seems obvious, we may miss evidence
+  CTX: Owner ruling 2026-08-24 on cross-referencing every slug against every population, access need or ICF code.
+[2026-08-25] (statement; RESEARCH,MODEL; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:211)
+  Q: Every research slug gets cross-referenced against a population code, access need or ICF code because there is always the chance that there is an unexpected connection between them.
+  CTX: Research crosses every topic with every lens; applicability is found, not presupposed.
+[2026-08-25] (statement; RESEARCH; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:313)
+  Q: they are all prompts for research to target
+  CTX: A registry of research targets: prompts for where to look.
+[2026-08-27] (statement; RESEARCH,DB; id=None; unit=H2; src=commit-messages-owner.txt:9522)
+  Q: Answering three owner questions that turn out to be one:
+  CTX: Owner questions on re-entrancy: mined DOI as research item with origin column
+[2026-08-27] (correction; RESEARCH,DB; id=None; unit=D2; src=decisions/DR-2026-08-27-base-sources-is-a-target-registry.md:17)
+  Q: ADOPTED by owner ruling 2026-08-27, correcting an agent finding that had called it a duplication defect.
+  CTX: Owner corrected an agent finding that base sources duplicated evidence sources.
+[2026-08-27] (definition; RESEARCH,TERMS,MODEL; id=None; unit=D2; src=decisions/DR-2026-08-27-base-sources-is-a-target-registry.md:22)
+  Q: The owner: "academic publishing institutions, research journals, university publications, books and articles, etc are all sources for finding evidence sources. so too are countries, codes and standards, professional organizations, clinical bodies, and advocacy groups. none of these are evidence, and none of these are research. they are all prompts for research to target such that they can find evidence."
+  CTX: Owner defining base sources as a target registry of places to search, not evidence or research.
+[2026-08-27] (ruling; RESEARCH,EVIDENCE; id=None; unit=D2; src=decisions/DR-2026-08-27-relevance-is-adjudicated-at-collection.md:17)
+  Q: "evidence states relevant items, and relevancy is something that must be adjudicated against a topic/category/concept."
+  CTX: Owner ruling that relevance is adjudicated at evidence collection.
+[2026-08-27] (ruling; RESEARCH,MODEL,DETERMINE; id=None; unit=R1; src=references/owner-notes/2026-08-27-architecture-note.md:122; SUPERSEDES=DR of 2026-08-24 (Aug 24 DR))
+  Q: overrule Aug 24 DR. we go evidence>judgment>synthesis.
+  CTX: Owner overrules the 24 August decision record on pipeline order after the aporia.
+[2026-08-27] (statement; SCOPE,DB; id=None; unit=R1; src=references/owner-notes/2026-08-27-architecture-note.md:16)
+  Q: not complete, and not definitive — just a thought document
+  CTX: Owner on the nature of his architecture note (second, operative statement).
+[2026-08-27] (statement; LANGUAGE; id=base.multilingual; unit=R1; src=references/owner-notes/2026-08-27-architecture-note.md:73)
+  Q: localizations and vernacular must be incorporated–direct English translations are insufficient
+  CTX: Owner, in his architecture note, on multilingual terminology: vernacular and localisation, not direct English translation.
+[2026-08-27] (reported; SCOPE,DB; id=2026-08-27 architecture note items 3 and 4; unit=L2; src=references/project-standards.md:1917)
+  Q: Items #3 and #4 of the architecture note are NOT adopted
+  CTX: Reported owner instruction at same contact: base.clues not moved to substrate; ~825 reconciliation not pursued.
+[2026-08-27] (statement; RESEARCH,PROCESS; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/DELEGATED-RESOLUTIONS.md:175)
+  Q: listing out all concepts/topics/key words/phrases that appear in the source and then judgment phase will actually do the deep read on it to determine what can be derived from the source
+  CTX: Owner on evidence-stage cursory scan versus judgment-stage deep read, 2026-08-27.
+[2026-09-01] (ruling; RESEARCH,DB,VERIFY; id=R-02 (2026-09-01); unit=H2; src=commit-messages-owner.txt:11330)
+  Q: R-02 nothing may be populated downstream of research. This retracts batches 01 to 03.
+  CTX: What may be populated downstream of research; retraction of research batches 01-03
+[2026-09-01] (ruling; RESEARCH,DB; id=R-04 (2026-09-01); unit=H2; src=commit-messages-owner.txt:11337)
+  Q: R-04 DOI leads are research, not evidence, because they are tied to nothing.
+  CTX: Where DOI leads belong
+[2026-09-01] (instruction; RESEARCH,PROCESS; id=None; unit=OM-09; src=owner-messages-2026-09.txt:4)
+  Q: Perform research for accessible circulation items like corridors, ramps, doors, etc. As you perform this research carefully, employ an antagonistic agent tasked with ensuring that all your work is compliant with your database structure and pipeline.
+  CTX: First research batch instruction: circulation items, with an antagonistic compliance agent.
+[2026-09-01] (ruling; RESEARCH,EVIDENCE,DB; id=None; unit=P1; src=pr-corpus.txt:5839)
+  Q: Per the owner: a lead tied to nothing is not evidence, it is a clue, and a clue is research input.
+  CTX: Owner on citation_mining leads kept in research when item layer was deleted (PR #126)
+[2026-09-02] (reported; RESEARCH,DB; id=D-0185; unit=D2; src=decisions/DR-2026-09-02-restore-research-code-leads.md:17)
+  Q: ADOPTED by owner ruling 2026-09-02, choosing option A of three put to the owner.
+  CTX: Owner chose to restore the archived code/standard leads as research_code_leads.
+[2026-09-02] (reported; RESEARCH,DB; id=D-0185; unit=D2; src=decisions/DR-2026-09-02-restore-research-code-leads.md:25)
+  Q: Confirm the deletion and record it as superseding D-0181 -- rejected by the owner: ~72 of the 83 leads exist nowhere else and would die with the archive.
+  CTX: Owner rejected confirming deletion of code leads.
+[2026-09-02] (reported; RESEARCH,MODEL; id=D-0187; unit=D2; src=decisions/DR-2026-09-02-strike-the-item-frame-pull.md:17; SUPERSEDES=DR-2026-08-19 §12.1 step 2)
+  Q: ADOPTED by owner ruling 2026-09-02.
+  CTX: Owner struck the runbook step that pulled the research frame from items; ICF-first replaces it.
+[~2026-09-02] (ruling; SCOPE,DB,MODEL; id=None; unit=OM-09; src=owner-messages-2026-09.txt:42)
+  Q: we have our base, which includes all these clues and slugs from our prior work that we are deliberately retaining in a pared format where item codes etc should not exist with them, and we have our research. that's it. nothing else right now.
+  CTX: Current state ruled: only base (pared clues and slugs) and research exist (compaction summary quote).
+[~2026-09-02] (reported; RESEARCH,MODEL; id=D-0187; unit=S3; src=sessions/session_2026-09-02-owed-repairs.md:27; SUPERSEDES=DR-2026-08-19 section 12.1 step 2)
+  Q: **Strike DR-2026-08-19 §12.1 step 2** — the item-frame pull that contradicted §1.4.
+  CTX: Owner ruling striking the runbook step that pulled the search frame from items; replaced by an ICF-first pull.
+[~2026-09-02] (reported; RESEARCH,PROCESS,VERIFY; id=None; unit=S3; src=sessions/session_2026-09-02-research-batch-05-circulation-icf.md:13)
+  Q: Three jobs at once, at the owner's direction: **perform research**, **ensure compliance
+with process**, **log the work**.
+  CTX: Owner's direction for batch 05: do research, ensure process compliance, and log the work, run as agonist, antagonist and tracer.
+[2026-09-03] (ruling; RESEARCH,MODEL,EVIDENCE; id=D-0173; unit=H2; src=commit-messages-owner.txt:11996)
+  Q: Owner ruling 2026-09-03: "harvest now and as you go".
+  CTX: When to harvest concept vocabulary from sources: at evidence, now and as you go
+[2026-09-03] (answer; RESEARCH,DB; id=None; unit=OM-09; src=owner-messages-2026-09.txt:215)
+  Q: yes, harvest now and as you go imo
+  CTX: Answer to whether concept vocabulary harvest should happen during research.
+[2026-09-09] (reported; RESEARCH,TERMS; id=None; unit=H2; src=commit-messages-owner.txt:12244)
+  Q: a search framed on a name that states its answer is a search for confirmation.
+  CTX: Owner's reasoning why add-item refuses names that embed a determination
+[2026-09-10] (answer; RESEARCH,SCOPE; id=None; unit=H2; src=commit-messages-owner.txt:13201)
+  Q: Subject confirmed by the owner: accessible-circulation-geometry, which continues coverage and so needs no decision
+  CTX: Subject of research batch 06
+[2026-09-10] (ruling; RESEARCH,SCOPE; id=None; unit=OM-09; src=owner-messages-2026-09.txt:734)
+  Q: agree that after b5b, we start research
+  CTX: Research starts after B5b is done.
+[~2026-09-11] (answer; RESEARCH,SCOPE; id=None; unit=OM-09; src=owner-messages-2026-09.txt:966)
+  Q: accessible-circulation-geometry (Recommended)
+  CTX: AskUserQuestion answer choosing the batch subject slug (compaction summary).
+[2026-09-12] (statement; RESEARCH,PROCESS; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1042)
+  Q: Can we perform research finally? Where are we at for that?
+  CTX: Repeated frustration at research not yet started.
+[2026-09-13] (reported; SCOPE,DB; id=None; unit=R1; src=attestations/sessions_session_2026-09-13-clear-circulation-corpus.json:23)
+  Q: The owner said all circulation rows
+  CTX: Owner instruction scope for clearing the circulation corpus: all circulation rows.
+[~2026-09-13] (statement; RESEARCH,VERIFY,MODEL; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1185)
+  Q: What informs your searches? How do you verify what a source is? How do you catalogue the source? How do you derive data from it? How do you classify the data? How can you tell what needs/identity/ICF it serves?
+  CTX: Interrogation questions about the whole research method (compaction summary quote).
+[2026-09-13] (instruction; RESEARCH,DB; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1234)
+  Q: I want you to clear all the recent research performed and how it went down the pipeline
+  CTX: Clear recent research and its downstream rows (answer: delete batch 06 and 07 entirely).
+[~2026-09-13] (ruling; RESEARCH,DB,VERIFY; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1269)
+  Q: Basically all the circulation rows that have been produced are not able to be trusted, so we have to redo them all from the start
+  CTX: All circulation rows untrusted; redo from start (compaction summary quote).
+[~2026-09-13] (answer; RESEARCH,DB; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1346)
+  Q: Delete batch 06 + 07 entirely
+  CTX: AskUserQuestion answer on what to clear (compaction summary quote).
+[2026-09-13] (ruling; RESEARCH,VERIFY,SCOPE; id=None; unit=P1; src=pr-corpus.txt:6394)
+  Q: The owner ruled the whole circulation corpus untrusted.
+  CTX: Owner ruled circulation corpus untrusted; 229 rows deleted for a re-run (PR #135)
+[2026-09-13] (ruling; RESEARCH,DB; id=Owner ruling 2026-09-13 circulation corpus; unit=L3; src=references/project-standards.md:3344)
+  Q: "I want you to clear all the recent research performed and how it went down the pipeline"
+  CTX: Instruction to clear recent research and its pipeline rows.
+[2026-09-13] (ruling; RESEARCH,VERIFY,SCOPE; id=owner ruling 2026-09-13; unit=S3; src=sessions/session_2026-09-13-clear-circulation-corpus.md:3)
+  Q: Basically all the circulation rows that have been
+produced are not able to be trusted, so we have to redo them all from the start.
+  CTX: Owner ruling clearing the circulation corpus (slug accessible-circulation-geometry) to redo from scratch.
+[2026-09-13] (instruction; RESEARCH,PROCESS; id=owner ruling 2026-09-13; unit=S3; src=sessions/session_2026-09-13-clear-circulation-corpus.md:6)
+  Q: I want you to clear all the recent research performed and how it went
+down the pipeline.
+  CTX: Owner's first statement preceding the corpus clear; scope widened by the second statement.
+[2026-09-13] (ruling; RESEARCH,VERIFY; id=None; unit=W1; src=workplan/2026-09-16-infrastructure-remediation-brief.md:592)
+  Q: all the circulation rows that have been produced are not able to be trusted, so we have to redo them all from the start
+  CTX: Owner ruling 2026-09-13 clearing the circulation corpus to be redone.
+[2026-09-16] (instruction; RESEARCH,DB; id=None; unit=H2; src=commit-messages-owner.txt:15003)
+  Q: Owner, 2026-09-16: source_locators is the research work queue — go through the DOIs, gather evidence, mark each off, then adjudicate its categorization.
+  CTX: What the clue store is for
+[2026-09-16] (statement; RESEARCH,PROCESS; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1413)
+  Q: Are we finally safe to research?
+  CTX: Repeated question on readiness for research.
+[2026-09-16] (instruction; RESEARCH,PROCESS; id=None; unit=P1; src=pr-corpus.txt:6635)
+  Q: The owner ruled to fix it
+  CTX: Owner ruled R9a be fixed not waived (PR #140)
+[2026-09-16] (statement; RESEARCH,DETERMINE; id=Owner statement 2026-09-16 ACTION (3); unit=P1; src=pr-corpus.txt:6677)
+  Q: The threshold half is a code value or an equivalent criterion,
+and `research_code_leads` names which documents to fetch but deliberately holds no values
+  CTX: Owner statement 2026-09-16 on retrieving research_code_leads documents (PR #139)
+[2026-09-16] (statement; RESEARCH,DETERMINE,EVIDENCE; id=owner 2026-09-16; unit=S3; src=sessions/session_2026-09-16-research-batch-08-ramp-gradient.md:137)
+  Q: even if they aren't asserting a gradient, they are
+examining the impacts of gradients
+  CTX: Owner's epistemological point: studies measuring effects of gradients count as evidence for the gradient range even without an asserted value.
+[2026-09-17] (ruling; RESEARCH; id=None; unit=H2; src=commit-messages-owner.txt:15449)
+  Q: Owner ruling 2026-09-17.
+  CTX: A zero-yield batch is compliant on the search log
+[2026-09-17] (ruling; LANGUAGE,SCOPE; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1418)
+  Q: I don't care about CometKiwi licensing, but if it's free to use for educational purposes, great because that's us.
+  CTX: Translation-quality tool licensing: use if free for educational purposes.
+[2026-09-17] (reported; RESEARCH,PROCESS; id=owner ruling 2026-09-17 zero-yield; unit=S3; src=sessions/session_2026-09-16-research-batch-09-ramp-gradient-co1.md:315)
+  Q: Owner ruling 2026-09-17: make it possible.
+  CTX: Owner ruling that a zero-yield research batch (searched, admitted nothing) must be able to be compliant.
+[2026-09-17] (statement; RESEARCH,DB; id=owner 2026-09-17; unit=S3; src=sessions/session_2026-09-16-research-batch-09-ramp-gradient-co1.md:317)
+  Q: even if it's just
+populating with null
+  CTX: Owner's offer of a null sentinel row to make a zero-yield batch compliant; declined because the fact is derivable (rule 8).
+[2026-09-18] (ruling; RESEARCH; id=2026-09-18; unit=H1; src=claude-md-commit-messages.txt:2415)
+  Q: owner ruling 2026-09-18 ("executed is mined")
+  CTX: Ruling that an executed search counts as mined; swept into db.py (commit f3434e7d).
+[2026-09-18] (ruling; LANGUAGE,DB; id=2026-09-18; unit=H2; src=commit-messages-owner.txt:15754)
+  Q: Owner ruling 2026-09-18: "UK is canonical, add BE HR INT ES IT to the enum".
+  CTX: Jurisdiction codes added to the enum; UK canonical
+[2026-09-18] (ruling; RESEARCH,DB; id=2026-09-18 mining; unit=H2; src=commit-messages-owner.txt:15885)
+  Q: Owner ruling recorded on contact (rule 0): 'executed is mined' / 'deferred is okay so long as it runs eventually'.
+  CTX: Citation mining status: executed means mined; deferral allowed if it eventually runs
+[2026-09-18] (instruction; RESEARCH,PROCESS; id=None; unit=H2; src=commit-messages-owner.txt:15900)
+  Q: Two owner instructions: resolve GAP-019/020, and answer GAP-022 by assigning the next batch's mining.
+  CTX: Gap handling
+[2026-09-18] (ruling; RESEARCH,PROCESS; id=GAP-022; unit=H2; src=commit-messages-owner.txt:15939)
+  Q: GAP-022 CLOSED BY ASSIGNMENT, per the owner. The mechanism for "runs eventually" is assignment, not an ageing metric: a deferral runs because a batch is told to run it.
+  CTX: How a deferred mining pass is made to run
+[2026-09-18] (ruling; RESEARCH,EVIDENCE; id=None; unit=H2; src=commit-messages-owner.txt:16045)
+  Q: two owner rulings recorded on contact — ERIC as a repository, and 1979 work as historical grounding
+  CTX: ERIC is a repository worth remembering; 1979 work is historical grounding
+[2026-09-18] (ruling; RESEARCH,TERMS; id=PS:3733; unit=G1; src=governance/citation-mining-protocol-memo-2026-05-11.md:36; SUPERSEDES=If `backward = 1`, accept (mining is done))
+  Q: executed is `mined`
+  CTX: When a citation-mining record counts as mined (supersedes backward = 1 reading)
+[2026-09-18] (ruling; RESEARCH,TERMS; id=PS:3733; unit=G1; src=governance/glossary.md:325)
+  Q: executed is 'mined'
+  CTX: When a citation-mining record counts as mined
+[2026-09-18] (instruction; RESEARCH; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1469)
+  Q: Please perform next batch
+  CTX: Run next research batch.
+[2026-09-18] (instruction; RESEARCH,VERIFY; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1481)
+  Q: go get the Lepoglavec full text
+  CTX: Retrieve a specific full text.
+[~2026-09-18] (correction; RESEARCH,EVIDENCE,MODEL; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1575)
+  Q: please remember that we are looking not only for values and parameters, but also logics and arguments and qualitative work
+  CTX: Research must also capture logics, arguments and qualitative work (compaction summary quote).
+[~2026-09-18] (correction; RESEARCH,EVIDENCE; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1576)
+  Q: if a source speaks towards ramps with a high level of relevancy even tho there is no stated valuez then surely there is qualitative reasoning that is worthwhile or some kind of evidence related
+  CTX: Sources with no stated value can still carry qualitative reasoning (compaction summary quote).
+[~2026-09-18] (ruling; RESEARCH,SCOPE,DB; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1577)
+  Q: our searches may occur from a slug, but we don't need to ONLY scope our sources for that exact specific slug topic for rows....wherever is relevant to accessibility can be mined from it
+  CTX: Search by slug but record any accessibility-relevant content from a source (compaction summary quote).
+[~2026-09-18] (correction; RESEARCH,PROCESS; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1579)
+  Q: don't move faster. just pull more from your sources
+  CTX: Rather than speed, extract more from each source (compaction summary quote).
+[~2026-09-18] (instruction; RESEARCH,DB; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1580)
+  Q: if a ramp search also pulls wheelchair info, then you can also be logging wheelchair info, you know?
+  CTX: Log cross-topic findings from a source (compaction summary quote).
+[~2026-09-18] (statement; RESEARCH,VERIFY; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1581)
+  Q: we will have to go back through previous batches to see how much content we have messed whether it be because it was qualitative judgment or because you didn't derive information relevant to other slugs
+  CTX: Earlier batches must be revisited for lost qualitative and cross-slug content (compaction summary quote).
+[~2026-09-18] (ruling; RESEARCH,DB,SCOPE; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1582)
+  Q: basically you search by slug. but you have to adjudicate by all slugs in a category and stuff for each source
+  CTX: Search by slug; adjudicate each source across all slugs in a category (compaction summary quote).
+[2026-09-18] (instruction; RESEARCH; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1633)
+  Q: gap-022: then assign the mining for the next batch.
+  CTX: Assign citation mining to next batch.
+[2026-09-18] (correction; RESEARCH; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1637)
+  Q: that batch was very short.
+  CTX: Criticism: the batch ran too few searches.
+[~2026-09-18] (correction; RESEARCH; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1650)
+  Q: have you been citation mining all sources you record in a table?
+  CTX: Challenge on citation mining coverage (compaction summary quote).
+[~2026-09-18] (ruling; RESEARCH,TERMS; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1651)
+  Q: executed is 'mined'
+  CTX: Definition ruling 2026-09-18: a source whose mining has executed counts as mined (compaction summary).
+[~2026-09-18] (ruling; RESEARCH; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1651)
+  Q: deferred is okay so long as it runs eventually
+  CTX: Ruling 2026-09-18: deferring citation mining is acceptable if it eventually runs (compaction summary).
+[~2026-09-18] (instruction; RESEARCH; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1654)
+  Q: Great job. Perform Batch 17.
+  CTX: Run batch 17 (compaction summary quote).
+[2026-09-18] (instruction; RESEARCH; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1791)
+  Q: Please perform next batch of work.
+  CTX: Run next batch.
+[2026-09-18] (ruling; RESEARCH; id=ledger 2026-09-18; unit=P1; src=pr-corpus.txt:7396)
+  Q: executed is 'mined'
+  CTX: Owner ruling on citation mining status (PR #148)
+[2026-09-18] (ruling; RESEARCH; id=ledger 2026-09-18; unit=P1; src=pr-corpus.txt:7396)
+  Q: deferred is okay so long as it runs eventually
+  CTX: Owner ruling: a deferral is acceptable if it eventually runs (PR #148)
+[2026-09-18] (ruling; LANGUAGE,DB; id=Owner ruling 2026-09-18 jurisdiction enum; unit=L3; src=references/project-standards.md:3687)
+  Q: **"UK is canonical, add BE HR INT ES IT to the enum"**
+  CTX: UK canonical not GB; five codes admitted to jurisdiction enum.
+[2026-09-18] (ruling; RESEARCH,DB; id=Owner ruling 2026-09-18 mined; unit=L3; src=references/project-standards.md:3733)
+  Q: **"executed is 'mined'"**
+  CTX: Whether citation_mining direction flags show execution.
+[2026-09-18] (ruling; RESEARCH; id=Owner ruling 2026-09-18 mined; unit=L3; src=references/project-standards.md:3737)
+  Q: **"deferred is okay so long as it runs eventually"**
+  CTX: Deferred citation mining is legitimate if it eventually runs.
+[2026-09-18] (ruling; RESEARCH; id=Owner ruling 2026-09-18 ERIC; unit=L3; src=references/project-standards.md:3866)
+  Q: **"ERIC is a valuable repository to remember"**
+  CTX: ERIC returned full text of source DOI-keyed searching missed.
+[2026-09-18] (reported; RESEARCH,PROCESS; id=owner ruling 2026-09-18; unit=L4; src=references/project-standards.md:6396)
+  Q: deferred is okay so long as it runs eventually
+  CTX: Owner ruling 2026-09-18 on deferred citation mining, quoted inside delegated OD-45.
+[2026-09-18] (reported; LANGUAGE,SCOPE,DB; id=owner ruling 2026-09-18; unit=L4; src=references/project-standards.md:6503)
+  Q: UK is canonical, add BE HR INT ES IT to the enum
+  CTX: Owner's 2026-09-18 enum ruling on jurisdiction codes, quoted inside referral OD-46.
+[2026-09-18] (correction; RESEARCH,EVIDENCE,SCOPE; id=owner directive 1 of 4, 2026-09-18; unit=S3; src=sessions/session_2026-09-18-research-batch-15-t2-synthesis-threshold.md:50; SUPERSEDES=PRIORS.md section 2 (batch scoped to a stated value))
+  Q: we are looking not only for values and parameters, but also logics and arguments and qualitative work
+  CTX: Owner redirected batch 15 mid-flight: scope was a stated value; owner widens it to logics, arguments and qualitative work.
+[2026-09-18] (correction; RESEARCH,EVIDENCE; id=owner directive 2 of 4, 2026-09-18; unit=S3; src=sessions/session_2026-09-18-research-batch-15-t2-synthesis-threshold.md:51)
+  Q: if a source speaks towards ramps with a high level of relevancy even tho there is no stated value then surely there is qualitative reasoning that is worthwhile
+  CTX: Owner: sources highly relevant to ramps without a stated value still carry worthwhile qualitative reasoning.
+[2026-09-18] (instruction; RESEARCH,SCOPE; id=owner directive 3 of 4, 2026-09-18; unit=S3; src=sessions/session_2026-09-18-research-batch-15-t2-synthesis-threshold.md:52)
+  Q: wherever is relevant to accessibility can be mined from it
+  CTX: Owner: whatever is relevant to accessibility in a source can be mined from it.
+[2026-09-18] (instruction; RESEARCH,DETERMINE,MODEL; id=owner directive 4 of 4, 2026-09-18; unit=S3; src=sessions/session_2026-09-18-research-batch-15-t2-synthesis-threshold.md:53)
+  Q: you search by slug, but you have to adjudicate by all slugs in a category and stuff for each source
+  CTX: Owner: search is per slug, but adjudication of each source must be across all slugs in a category.
+[2026-09-18] (reported; RESEARCH,VERIFY; id=None; unit=S3; src=sessions/session_2026-09-18-research-batch-16-backward-mining-t2-anchors.md:190)
+  Q: Asked directly whether every source recorded in a table has been citation-mined.
+  CTX: Owner's mid-batch question whether every recorded source was citation-mined; derived answer was no.
+[2026-09-18] (ruling; RESEARCH,DB; id=owner ruling 2026-09-18 mining; unit=S3; src=sessions/session_2026-09-18-research-batch-16-backward-mining-t2-anchors.md:197)
+  Q: executed is 'mined'
+  CTX: Owner ruling on what counts as citation-mined: executed, not merely flagged; narrows the defect found in citation_mining_completeness.
+[2026-09-18] (ruling; RESEARCH,PROCESS; id=owner ruling 2026-09-18 mining; unit=S3; src=sessions/session_2026-09-18-research-batch-16-backward-mining-t2-anchors.md:197)
+  Q: deferred is okay so long as it runs eventually
+  CTX: Owner ruling: a deferred citation-mining direction is acceptable if it eventually runs.
+[2026-09-18] (reported; RESEARCH,VERIFY; id=owner ruling 2026-09-18 ERIC; unit=S3; src=sessions/session_2026-09-18-research-batch-18-archive-route-ramp-threshold.md:138)
+  Q: **ERIC is the finding, and the owner ruled it worth remembering** (recorded 2026-09-18).
+  CTX: Owner ruled the ERIC API plus fulltext route worth remembering as a retrieval instrument for archive reports.
+[2026-09-18] (ruling; RESEARCH,VERIFY,DB; id=None; unit=R1; src=skills/citation-miner_SKILL.md:36)
+  Q: executed is `mined`
+  CTX: Owner ruling on what counts as a citation-mining pass having run: executed, not the direction flags.
+[2026-09-18] (reported; RESEARCH,VERIFY; id=None; unit=R1; src=skills/citation-miner_SKILL.md:386)
+  Q: Owner ruling 2026-09-18: the flags do not mean a pass ran.
+  CTX: Owner ruling restated in a query comment: direction flags do not show a mining pass ran.
+[2026-09-18] (statement; SCOPE,LANGUAGE; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:249)
+  Q: admitting a code silently converts a candidate jurisdiction into a declared one, and that is a scope decision
+  CTX: Every jurisdiction value resolves to the declared vocabulary; admitting a code is a scope decision.
+[2026-09-18] (instruction; SCOPE,LANGUAGE,DB; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/DELEGATED-RESOLUTIONS-2-REVIEW.md:176)
+  Q: UK is canonical, add BE HR INT ES IT to the enum
+  CTX: Owner ruling 2026-09-18 on the jurisdiction enum.
+[2026-09-19] (ruling; RESEARCH; id=None; unit=H2; src=commit-messages-owner.txt:16063)
+  Q: ERIC recorded as a repository worth remembering (owner ruling, same date): it reached in one step a report six batches of DOI-keyed searching never saw.
+  CTX: Search repositories
+[2026-09-20] (instruction; RESEARCH,PROCESS; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1800)
+  Q: Perform next batch carefully.
+  CTX: Run next batch carefully.
+[2026-09-25] (ruling; RESEARCH; id=None; unit=H2; src=commit-messages-owner.txt:16554)
+  Q: exhausted per the owner ruling of 2026-09-25 and not queued for anyone.
+  CTX: REF-01002 candidates 109 and 110 are exhausted
+[2026-09-25] (reported; RESEARCH; id=None; unit=P1; src=pr-corpus.txt:7852)
+  Q: closed as exhausted**, per the owner ruling of 2026-09-25
+  CTX: Owner ruling: REF-01002, Walter 1971 and the 1957 dissertation closed as exhausted (PR #158)
+[2026-09-25] (ruling; RESEARCH,PROCESS; id=Owner rulings 2026-09-25 unreachable; unit=L3; src=references/project-standards.md:3980)
+  Q: **"if we can't access something from anywhere then we have to give up on it for now"**
+  CTX: Unreachable sources: no ILL or author-contact tasks drafted for owner.
+[2026-09-25] (reported; RESEARCH,PROCESS; id=Owner rulings 2026-09-25 (1); unit=L3; src=references/project-standards.md:3983)
+  Q: An item to which no route exists from anywhere this project can reach is not queued for anyone.
+  No interlibrary-loan, document-delivery or author-contact task is drafted for the owner.
+  CTX: Relayed: how to treat unreachable items.
+[2026-09-25] (reported; RESEARCH; id=Owner rulings 2026-09-25 (2); unit=L3; src=references/project-standards.md:3991)
+  Q: **It is not for an item behind a possibly transient barrier** (a bot check or a Cloudflare
+  interstitial) that an ordinary browser gets past.
+  CTX: Relayed: EXHAUSTED disposition excludes transient barriers.
+[2026-09-25] (reported; RESEARCH,DB; id=owner ruling 2026-09-25 #15; unit=S3; src=sessions/session_2026-09-25-research-batch-20-audit-cluster-templer-fhwa.md:101)
+  Q: **#15: a CHECK-permitted `EXHAUSTED` disposition** was added by schema migration 096
+  CTX: Owner ruling adding an EXHAUSTED disposition for candidates with no retrieval route from anywhere.
+[2026-09-25] (ruling; RESEARCH,VERIFY,SCOPE; id=owner ruling 2026-09-25 exhausted three; unit=S3; src=sessions/session_2026-09-25-research-batch-20-audit-cluster-templer-fhwa.md:426)
+  Q: If we can't access something from anywhere then we have to give up on it for now.
+  CTX: Owner ruling on sources that cannot be retrieved by any route: give up for now; no request drafted.
+[2026-09-25] (statement; RESEARCH; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:226)
+  Q: if we can't access something from anywhere then we have to give up on it for now
+  CTX: An item no route reaches is given up for now, with a typed disposition.
+[2026-09-26] (ruling; RESEARCH,DB; id=GAP-050 / GAP-051; unit=H2; src=commit-messages-owner.txt:16714)
+  Q: by owner rulings of 2026-09-26
+  CTX: Fix GAP-050 before merge; GAP-051 recorded
+[~2026-09-26] (ruling; RESEARCH,VERIFY; id=None; unit=OM-09; src=owner-messages-2026-09.txt:2022)
+  Q: also if we can't access something from anywhere then we have to give up on it for now
+  CTX: Unreachable source: give up for now; no outreach drafted (compaction summary quote).
+[2026-09-26] (reported; RESEARCH,DB; id=None; unit=P1; src=pr-corpus.txt:7907)
+  Q: per the owner's 2026-09-26 ruling
+  CTX: Owner ruling settling discovery-route dual home (PR #162/#163)
+[2026-09-26] (reported; RESEARCH,DB; id=Owner rulings 2026-09-26 (2); unit=L3; src=references/project-standards.md:4058)
+  Q: **(2) A PROXY PROVENANCE EDGE IS REPAIRED, NOT MERGED.**
+  CTX: Relayed: fix proxy provenance edges before merge, on batch 17 precedent.
+[2026-09-27] (ruling; RESEARCH,PROCESS; id=None; unit=H2; src=commit-messages-owner.txt:16932)
+  Q: The owner ruled: execute it, and proceed with the adjudication's full ranked list.
+  CTX: Execute DR-2026-09-26 5.2(d) for exec 77
+[2026-09-27] (ruling; RESEARCH,COPROD; id=DR-2026-09-26 OQ-7; unit=D2; src=decisions/DR-2026-09-26-recurring-defect-shapes-remediation.md:818)
+  Q: R1 no, R2 yes
+  CTX: Ratified default: a non-planned discovery cannot discharge the Co-1 leg of R1 but can discharge the R2 mining floor.
+[2026-09-27] (ruling; RESEARCH; id=OQ-7 DR-2026-09-26; unit=L3; src=references/project-standards.md:4165)
+  Q: **OQ-7** (can a non-planned discovery discharge a contract leg): R1 no, R2 yes
+  CTX: Recommended default adopted via owner ratification 2026-09-27.
+[2026-09-28] (ruling; RESEARCH,SCOPE,LANGUAGE; id=2026-09-28 / OD-2; unit=H1; src=claude-md-commit-messages.txt:2645)
+  Q: owner ruling 2026-09-28 (bucket 1/2 scope
+  CTX: Jurisdiction-bucket 1/2 scope for any slug until categorically exhausted (commit 3d1ebf37).
+[2026-09-28] (ruling; LANGUAGE,RESEARCH,SCOPE; id=OD-2 / 2026-09-28; unit=H2; src=commit-messages-owner.txt:17102)
+  Q: owner ruling 2026-09-28 (bucket 1/2 scope for any slug until categorically exhausted, per OD-2)
+  CTX: Jurisdiction bucket scope for research on any slug
+[2026-09-28] (instruction; RESEARCH,PROCESS; id=None; unit=OM-09; src=owner-messages-2026-09.txt:2347)
+  Q: Run full research batch carefully
+  CTX: Run the batch.
+[2026-09-28] (instruction; RESEARCH; id=None; unit=OM-09; src=owner-messages-2026-09.txt:2468)
+  Q: Please perform Batch #22 using the same methodology/process
+  CTX: Run batch 22.
+[2026-09-28] (correction; LANGUAGE,SCOPE,RESEARCH; id=None; unit=OM-09; src=owner-messages-2026-09.txt:2474)
+  Q: Uganda ... is not a great country to hone in on
+  CTX: Steers away from Uganda in batch 22.
+[2026-09-28] (instruction; LANGUAGE,SCOPE,RESEARCH; id=None; unit=OM-09; src=owner-messages-2026-09.txt:2475)
+  Q: Please focus on the tiers 1 and 2 countries
+  CTX: Focus jurisdictions on tiers 1 and 2 (buckets).
+[2026-09-28] (correction; LANGUAGE,SCOPE; id=None; unit=OM-09; src=owner-messages-2026-09.txt:2476)
+  Q: Uganda is not part of the 24 jurisdiction list
+  CTX: Uganda is outside the 24 jurisdictions.
+[~2026-09-28] (correction; LANGUAGE,SCOPE; id=None; unit=OM-09; src=owner-messages-2026-09.txt:2488)
+  Q: Don't we have work about tier 1 and tier 2 countries for research buckets?
+  CTX: Redirects assistant to bucket scheme (compaction summary quote).
+[~2026-09-28] (ruling; LANGUAGE,SCOPE,RESEARCH; id=None; unit=OM-09; src=owner-messages-2026-09.txt:2489)
+  Q: Standing order: do not research from countries other than Bucket 1 and Bucket 2 for any slug until those buckets are categorically exhausted.
+  CTX: Standing jurisdiction scope for all slugs (compaction summary quote).
+[~2026-09-28] (instruction; RESEARCH,VERIFY; id=None; unit=OM-09; src=owner-messages-2026-09.txt:2490)
+  Q: Wayback and archive.org are both great ideas to use going forward procedurally if not already declared
+  CTX: Use Wayback and archive.org as procedure (compaction summary quote).
+[~2026-09-28] (instruction; LANGUAGE,SCOPE,RESEARCH; id=None; unit=OM-09; src=owner-messages-2026-09.txt:2491)
+  Q: Remember that not only can you scan by country, but you can identify jurisdictions within each country (regions, states, provinces, counties, municipalities etc) that may have material relevant to our project
+  CTX: Sub-national jurisdictions count and may satisfy a country (compaction summary quote).
+[~2026-09-28] (answer; LANGUAGE,SCOPE; id=None; unit=OM-09; src=owner-messages-2026-09.txt:2555)
+  Q: The 8 evidence-base-strength jurisdictions (Recommended)
+  CTX: AskUserQuestion pick on tier-1/2 meaning; owner then signalled it was the wrong reading (compaction summary).
+[2026-09-28] (ruling; LANGUAGE,SCOPE,RESEARCH; id=ledger jurisdiction scope; unit=P1; src=pr-corpus.txt:8058)
+  Q: owner ruling: bucket-1/2 jurisdictions exhausted before reaching further
+  CTX: Owner ruling 2026-09-28 on jurisdiction scope for batch 22 (PR #167)
+[~2026-09-28] (reported; LANGUAGE,SCOPE,RESEARCH; id=jurisdiction scope: buckets 1-2 exhausted (2026-09-28); unit=S3; src=sessions/session_2026-09-28-research-batch-22-selection.md:72)
+  Q: per the user's own guidance that sub-national jurisdictions may satisfy a bucket country's coverage
+  CTX: Owner guidance: a sub-national jurisdiction (Ontario for Canada) may satisfy a bucket country's coverage.
+[~2026-09-28] (reported; SCOPE,LANGUAGE,RESEARCH; id=jurisdiction scope: buckets 1-2 exhausted; unit=S3; src=sessions/session_2026-10-01-research-batch-23.md:7)
+  Q: the owner's 2026-09-28 standing order (`references/project-standards.md`, "jurisdiction scope: buckets 1–2 exhausted")
+  CTX: Owner's 2026-09-28 standing order setting jurisdiction scope for research: buckets 1 and 2 are to be exhausted.
+[2026-09-28] (statement; SCOPE,RESEARCH; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:247)
+  Q: Standing order: do not research from countries other than Bucket 1 and Bucket 2 for any slug until those buckets are categorically exhausted.
+  CTX: Research stays inside the in-scope jurisdictions until they are exhausted.
+[~2026-10] (answer; RESEARCH,SIMPLICITY; id=OD-23; unit=R1; src=skills/run-pipeline_SKILL.md:216)
+  Q: minimize duplicate reads
+  CTX: Owner answer OD-23 on re-reading a source.
+[2026-10-09] (correction; RESEARCH,MODEL; id=R16-scan; tooling T1 owner approval D8; unit=G1; src=governance/research-contract.yaml:321)
+  Q: Slugs guide our
+      searches, but they do not guide what we derive and mine from sources!
+  CTX: Whether slugs bound what is derived and mined from a source (they guide only searches)
+[2026-10-09] (ruling; RESEARCH,MODEL; id=None; unit=OM-10; src=owner-messages-2026-10.txt:150)
+  Q: note that while we search by slug, we scan each source for any and all applicable parameters. we may need to just prepopulate a parameters list.
+  CTX: Tells adjudicating agent how slugs relate to parameter scanning; proposes prepopulated parameter list
+[2026-10-09] (answer; RESEARCH; id=None; unit=OM-10; src=owner-messages-2026-10.txt:154)
+  Q: 2 ..yes? like, one pulled from another slug? should be yes, but we still tag it for follow up later
+  CTX: Answer to numbered question 2, apparently on a figure pulled from another slug's source
+[2026-10-09] (correction; RESEARCH,MODEL; id=None; unit=OM-10; src=owner-messages-2026-10.txt:169)
+  Q: ... why would you develop a parameter database for coverage of all accessible design terms possible by using batch 23 that came from a specific slug
+  CTX: Challenges deriving a general parameter database from batch 23, which came from one slug
+[2026-10-09] (instruction; RESEARCH,SCOPE; id=None; unit=OM-10; src=owner-messages-2026-10.txt:172)
+  Q: pull from the major codes, literature and advocacy from major countries
+  CTX: Says where the parameter catalogue is to be drawn from
+[2026-10-09] (ruling; RESEARCH,MODEL,GOAL; id=None; unit=OM-10; src=owner-messages-2026-10.txt:178)
+  Q: Ensure that all of our terms/parameters in catalogued will be leveraged in such a way where we can scrape information across any parameter if it appears in any source no matter the slug. Slugs guide our searches, but they do not guide what we derive and mine from sources!
+  CTX: Standing requirement: any source is mined for any catalogued parameter regardless of search slug
+[2026-10-09] (ruling; RESEARCH,MODEL; id=None; unit=OM-10; src=owner-messages-2026-10.txt:178)
+  Q: Our terms/parameter catalogue will, which means I expect harvesting across multiple terms if a source discusses multiple terms. Ensure that we can add and expand parameter catalogue as required based on new information we come across.
+  CTX: Standing requirement: harvest multiple terms per source; catalogue must be expandable
+[2026-10-09] (answer; RESEARCH,EVIDENCE; id=D1; unit=OM-10; src=owner-messages-2026-10.txt:181)
+  Q: D1: yes figure from source filed by another slug allowed. skimmed values are not publishable
+  CTX: Answers plan decision D1: cross-slug figures allowed; skimmed values not publishable
+[2026-10-09] (reported; RESEARCH,SCOPE; id=None; unit=P1; src=pr-corpus.txt:8363)
+  Q: one `SUPERSEDES` back-pointer (the batch 24 pilot's new-parameters budget, exceeded on the owner's direction)
+  CTX: Owner directed exceeding the batch 24 pilot new-parameters budget (PR #171)
+[2026-10-09] (answer; RESEARCH,TERMS; id=D2; unit=P1; src=pr-corpus.txt:8382)
+  Q: the owner's recorded "D2 yes"
+  CTX: Owner answered D2 yes on the nine parameters seeded from existing terms (PR #171)
+[2026-10-09] (statement; RESEARCH,MODEL; id=Owner statements 2026-10-09 scan contract; unit=L3; src=references/project-standards.md:4381)
+  Q: "note that while we search by slug, we scan each source for any and all applicable parameters. we may need to just prepopulate a parameters list."
+  CTX: Stated unprompted: method of scanning every source for every parameter, seeding a parameter list.
+[2026-10-09] (instruction; RESEARCH,MODEL,PROCESS; id=Owner statements 2026-10-09 (20:22); unit=L3; src=references/project-standards.md:4385)
+  Q: "Perform Fable 5.1 read-only adversarial critique of the above. Interrogate quality, logic, sequencing and flexibility of pipeline all directions as well as all gates, reads, writes, conditionals. Ensure that all of our terms/parameters in catalogued will be leveraged in such a way where we can scrape information across any parameter if it appears in any source no matter the slug. Slugs guide our searches, but they do not guide what we derive and mine from sources! Our terms/parameter catalogue will, which means I expect harvesting across multiple terms if a source discusses multiple terms. Ensure that we can add and expand parameter catalogue as required based on new information we come across. Pass off to Opus to rewrite plan judiciously and exhaustively."
+  CTX: Commissioning critique of catalogue plan; slugs guide search not what is mined.
+[2026-10-09] (answer; RESEARCH,EVIDENCE; id=Owner statements 2026-10-09; unit=L3; src=references/project-standards.md:4390)
+  Q: "2 ..yes? like, one pulled from another slug? should be yes, but we still tag it for follow up later" (03:08)
+  CTX: Does a preliminary or skim extraction ever govern a published cell? (ambiguous; resolved by D1)
+[2026-10-09] (answer; RESEARCH,PROCESS; id=Owner statements 2026-10-09; unit=L3; src=references/project-standards.md:4391)
+  Q: "3 don't know what is" (03:08), then, after a plain-words restatement, "keep wp12 rule" (05:48)
+  CTX: WP12: confirm the R7 floor removal?
+[2026-10-09] (instruction; RESEARCH,SCOPE; id=Owner statements 2026-10-09; unit=L3; src=references/project-standards.md:4395)
+  Q: "there should be an exhaustive bibliography that is outdated but correct that has info on each jurisdiction code bodies and major groups"
+  CTX: Typed mid-turn: wanted an exhaustive bibliography of code bodies and groups per jurisdiction.
+[2026-10-09] (ruling; RESEARCH,EVIDENCE,DETERMINE; id=Owner statements 2026-10-09 D1; unit=L3; src=references/project-standards.md:4396)
+  Q: "D1: yes figure from source filed by another slug allowed. skimmed values are not publishable" (21:17)
+  CTX: Whether a figure from a source filed under another slug may be used; skimmed values.
+[2026-10-09] (reported; RESEARCH,SCOPE,MODEL; id=owner statement 2026-10-09; unit=L4; src=references/project-standards.md:6436)
+  Q: pull from the major codes, literature and advocacy from major countries
+  CTX: Owner's stated intent 2026-10-09 on seeding parameters, quoted inside delegated OD-50.
+[2026-10-09] (answer; RESEARCH,VERIFY; id=Owner statements 2026-10-09 (D1); unit=S3; src=sessions/session_2026-10-09-research-batch-24-parameter-pilot.md:47)
+  Q: 2 ..yes? like, one pulled from another slug? should be yes, but we still tag it for follow up later
+  CTX: Owner's 03:08 answer on whether a figure taken from another slug may be used; resolved by D1: allowed and tagged for follow-up.
+[2026-10-09] (instruction; RESEARCH; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:206)
+  Q: note that while we search by slug, we scan each source for any and all applicable parameters.
+  CTX: Owner reading rule: scan each source for every applicable parameter whatever slug found it. [also at workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:206]
+[2026-10-09] (statement; RESEARCH,EVIDENCE; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:209)
+  Q: D1: yes figure from source filed by another slug allowed. skimmed values are not publishable
+  CTX: A figure from a source filed under another slug may set a value, tagged for follow-up; skimmed values are not publishable.
+[2026-10-09] (instruction; RESEARCH,SCOPE; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/DELEGATED-RESOLUTIONS-2.md:247)
+  Q: pull from the major codes, literature and advocacy from major countries
+  CTX: Owner queued message 2026-10-09 on where to seed the parameter list from.
+[2026-10-09] (ruling; RESEARCH,SCOPE,MODEL; id=scan contract 2026-10-09; unit=W2; src=workplan/pipeline-state-graph/CAPABILITIES.md:26)
+  Q: "every admitted source is scanned for any and all applicable parameters,
+whatever slug it was filed under"
+  CTX: Whether a source filing slug limits what is taken from it.
+[2026-10-10] (reported; RESEARCH; id=None; unit=OM-10; src=owner-messages-2026-10.txt:289)
+  Q: "what are these full text sources?"
+  CTX: Typed mid-turn question on full-text sources
+[2026-10-10] (reported; RESEARCH,SCOPE,LANGUAGE; id=None; unit=OM-10; src=owner-messages-2026-10.txt:291)
+  Q: "there should be an exhaustive bibliography that is outdated but correct that has info on each jurisdiction code bodies and major groups"
+  CTX: Typed mid-turn: wants an exhaustive per-jurisdiction bibliography of code bodies and major groups
+[2026-10-12] (instruction; RESEARCH,GOAL; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:118)
+  Q: dynamically scrape mine organize and sort all relevant information from any source for any parameter regardless of search slug
+  CTX: Owner statement O1 on what "dynamically" means for the pipeline.
+[2026-10-12] (statement; RESEARCH,MODEL; id=None; unit=W2; src=workplan/pipeline-state-graph/RULINGS.md:305)
+  Q: "any parameter regardless of search slug"
+  CTX: Owner on what a search may be for.
+[2026-10-12] (statement; RESEARCH,MODEL; id=None; unit=W2; src=workplan/pipeline-state-graph/RULINGS.md:305)
+  Q: "while we search by slug, we scan each source for any and all applicable parameters"
+  CTX: Scan contract: slugs guide search only; sources scanned for all parameters.
+[2026-10-21] (statement; RESEARCH,EVIDENCE; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:216)
+  Q: no. skimmed findings cue tools for a dedicated pass.
+  CTX: A skimmed finding supplies nothing to a determination; it cues a dedicated reading.
+[2026-10-22] (instruction; LANGUAGE,RESEARCH; id=None; unit=OM-10; src=owner-messages-2026-10.txt:1338)
+  Q: How are non-English sources retrieved? How are the correct terms/aliases ensured for other languages when searching?
+  CTX: Asks how non-English sources are retrieved and how correct terms and aliases are ensured
+[2026-10-22] (reported; LANGUAGE,RESEARCH; id=None; unit=OM-10; src=owner-messages-2026-10.txt:1427)
+  Q: "How does it ensure that all jurisdictions/languages have been robustly searched? How does it do the same for academic bodies? How does it step values up/down for testing?"
+  CTX: Probing question on coverage of jurisdictions, languages and academic bodies
+[2026-10-29] (answer; RESEARCH,VERIFY; id=OR-11a (Owner rulings 2026-10-29 second); unit=G1; src=governance/pipeline-contract.yaml:252)
+  Q: Yes, require a full-scope scan
+  CTX: Whether a verified source requires a full-scope reading
+[2026-10-29] (answer; RESEARCH,LANGUAGE; id=OR-8; unit=OM-10; src=owner-messages-2026-10.txt:1577)
+  Q: OR-8: Yes, per parameter and bucket so long as the bucket is not just jurisdiction but associated language.
+  CTX: Owner's typed answer to open decision OR-8; question text is not in this file
+[2026-10-29] (answer; RESEARCH; id=OR-11a; unit=OM-10; src=owner-messages-2026-10.txt:1584)
+  Q: OR-11a: Yes, require a full-scope scan
+  CTX: Owner's typed answer to open decision OR-11a; question text is not in this file
+[2026-10-29] (answer; RESEARCH; id=OR-11b; unit=OM-10; src=owner-messages-2026-10.txt:1585)
+  Q: OR-11b: Yes, flagged for follow up.
+  CTX: Owner's typed answer to open decision OR-11b; question text is not in this file
+[2026-10-29] (answer; LANGUAGE,SCOPE; id=OR-12a; unit=OM-10; src=owner-messages-2026-10.txt:1586)
+  Q: OR-12a: Yes, scope them out for now
+  CTX: Owner's typed answer to open decision OR-12a; question text is not in this file
+[2026-10-29] (ruling; LANGUAGE; id=OR-12b; unit=OM-10; src=owner-messages-2026-10.txt:1587)
+  Q: OR-12b: Yes, flagged — With that said, I expect that the model will be using real terms that are actually in use within a jurisdiction.
+  CTX: Owner's typed answer to open decision OR-12b; question text is not in this file
+[2026-10-29] (answer; RESEARCH; id=OR-13; unit=OM-10; src=owner-messages-2026-10.txt:1588)
+  Q: OR-13: From the codes held
+  CTX: Owner's typed answer to open decision OR-13; question text is not in this file
+[2026-10-29] (answer; RESEARCH; id=OR-15; unit=OM-10; src=owner-messages-2026-10.txt:1590)
+  Q: OR-15: Yes, use batch 23's material
+  CTX: Owner's typed answer to open decision OR-15; question text is not in this file
+[2026-10-29] (answer; RESEARCH; id=OR-16; unit=OM-10; src=owner-messages-2026-10.txt:1591)
+  Q: OR-16: Yes, read what we hold first
+  CTX: Owner's typed answer to open decision OR-16; question text is not in this file
+[2026-10-29] (ruling; LANGUAGE,VERIFY; id=OR-17; unit=OM-10; src=owner-messages-2026-10.txt:1592)
+  Q: OR-17: Yes, bulk, with me reading the PR — Ensure that these phrases/names/aliases are all present in their prescribed jurisdiction/language. It is not acceptable for the model to generate its own phrases/names/aliases.
+  CTX: Owner's typed answer to open decision OR-17; question text is not in this file
+[2026-10-29] (ruling; RESEARCH,EVIDENCE; id=OR-20; unit=OM-10; src=owner-messages-2026-10.txt:1595)
+  Q: OR-20: No — We don't need to mine backwards for T4 to T6--whatever is given to us by them is what we accept as a matter of fiat. We are not interested in their history itself.
+  CTX: Owner's typed answer to open decision OR-20; question text is not in this file
+[2026-10-29] (ruling; RESEARCH,EVIDENCE; id=OR-22; unit=OM-10; src=owner-messages-2026-10.txt:1597)
+  Q: OR-22: Something else — This is why we use backwards citation mining and contextual clues. If we are unable to find the actual parameters/values under discussion, then the source itself has no value. If we are able to find the actual parameters/values under discussion, then the absence of findings--i.e. the lack of prescribed change to that parameter/value--is simply a confirmation of the validity of those parameters/values.
+  CTX: Owner's typed answer to open decision OR-22; question text is not in this file
+[2026-10-29] (ruling; LANGUAGE,SCOPE; id=ledger 2026-10-29; unit=P1; src=pr-corpus.txt:11144)
+  Q: "do not include countries outside the major identified countries"
+  CTX: Owner 2026-10-29 statement cited as basis for scoping jurisdictions in PR #255/#256; recorder marks the application as an unratified assumption
+[2026-10-29] (answer; RESEARCH,LANGUAGE,SCOPE; id=OR-8; unit=L3; src=references/project-standards.md:4655)
+  Q: "Yes, per parameter and bucket so long as the bucket is not just jurisdiction but associated language."
+  CTX: Whether exhaustion is judged per parameter and bucket; bucket member = jurisdiction plus associated language.
+[2026-10-29] (answer; RESEARCH; id=OR-9; unit=L3; src=references/project-standards.md:4665)
+  Q: "None yet"
+  CTX: Which search indices to name for coverage measurement.
+[2026-10-29] (answer; RESEARCH,VERIFY; id=OR-11a; unit=L3; src=references/project-standards.md:4669)
+  Q: "Yes, require a full-scope scan"
+  CTX: Whether a verified extraction requires a recorded full-scope source scan.
+[2026-10-29] (answer; LANGUAGE,SCOPE; id=OR-12a; unit=L3; src=references/project-standards.md:4673)
+  Q: "Yes, scope them out for now"
+  CTX: Whether Arabic, Bengali, Hindi, Swahili alias building is scoped out until buckets 1-2 exhausted.
+[2026-10-29] (answer; LANGUAGE,VERIFY; id=OR-12b; unit=L3; src=references/project-standards.md:4675)
+  Q: "Yes, flagged — With that said, I expect that the model will be using real terms that are actually in use within a jurisdiction."
+  CTX: Whether a model-generated alias may be used for a search if flagged.
+[2026-10-29] (answer; RESEARCH,PROCESS; id=OR-15; unit=L3; src=references/project-standards.md:4681)
+  Q: "Yes, use batch 23's material"
+  CTX: Whether inter-rater test uses held batch-23 material.
+[2026-10-29] (answer; RESEARCH; id=OR-16; unit=L3; src=references/project-standards.md:4683)
+  Q: "Yes, read what we hold first"
+  CTX: Whether to read held material before fetching new sources.
+[2026-10-29] (answer; LANGUAGE,VERIFY,TERMS,PROCESS; id=OR-17; unit=L3; src=references/project-standards.md:4713)
+  Q: "Yes, bulk, with me reading the PR — Ensure that these phrases/names/aliases are all present in their prescribed jurisdiction/language. It is not acceptable for the model to generate its own phrases/names/aliases."
+  CTX: Whether the assistant may approve vocabulary in bulk; model may not generate its own phrases or aliases.
+[2026-10-29] (answer; RESEARCH,EVIDENCE; id=OR-20; unit=L3; src=references/project-standards.md:4719)
+  Q: "No — We don't need to mine backwards for T4 to T6--whatever is given to us by them is what we accept as a matter of fiat. We are not interested in their history itself."
+  CTX: Whether T4-T6 anchors are mined backward for root tracing.
+[2026-10-29] (answer; RESEARCH,LANGUAGE,SCOPE; id=OR-8; unit=R1; src=skills/multilingual-research_SKILL.md:30; SUPERSEDES=the two-axis coverage rule above this note in multilingual-research skill)
+  Q: Superseded for exhaustion (owner answer OR-8, 2026-10-29): coverage is judged per parameter and bucket member, a jurisdiction with its associated language.
+  CTX: Owner answer OR-8 on how exhaustion of coverage is judged.
+[2026-10-29] (instruction; SCOPE,RESEARCH; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/owner-rules/current-state-only.md:13)
+  Q: we do not need to interrogate the history of anything but rather the current state of everything
+  CTX: Whether to research editions and history of standards; use only current in-force edition.
+[2026-10-29] (reported; RESEARCH,DETERMINE; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/owner-rules/methodology-lives-in-synthesis.md:11)
+  Q: The critical methodology comes from **synthesis, adjudication and specifications**, not from evidence collection.
+  CTX: Owner directing the ramp-slope batch (recorder memory note stating owner direction).
+[2026-10-29] (reported; SCOPE,LANGUAGE; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/owner-rules/spec-page-requirements.md:25)
+  Q: "buckets 1 and 2" = the leading jurisdictions (e.g. Canada, USA, Australia, Japan, Norway, etc.) plus a second group (e.g. Italy, China, etc.).
+  CTX: Owner defining "buckets 1 and 2" jurisdiction scope for the ramp-slope batch.
+[2026-10-29] (reported; RESEARCH,SCOPE; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/owner-rules/spec-page-requirements.md:25)
+  Q: Order of work: (1) extract everything possible from the current codes/standards of all jurisdictions; (2) then look for higher-tier evidence (T1-T3, any language, any jurisdiction) for approaches that go beyond the codes.
+  CTX: Owner order of work for the ramp-slope research batch (recorder report).
+[2026-10-29] (reported; SCOPE,LANGUAGE; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/owner-rules/spec-page-requirements.md:31)
+  Q: show only the major identified countries for now (the P1+P2+P3 set from workplan/workplan-jurisdiction-sweep.md
+  CTX: Owner instruction: spec pages show only the P1+P2+P3 jurisdictions; others stay staged.
+[2026-10-29] (instruction; SCOPE,RESEARCH; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md:18)
+  Q: We are interested in what are best practices NOW ... we do not need to interrogate the history.
+  CTX: Owner: current best practice only, no history of provisions.
+[2026-10-29] (instruction; SCOPE,LANGUAGE; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md:19)
+  Q: do not include countries outside of the major identified countries for now.
+  CTX: Owner instruction limiting jurisdictions shown on the spec page.
+[2026-10-29] (definition; SCOPE,LANGUAGE; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md:19)
+  Q: canada usa australia japan norway etc then like italy china whatever
+  CTX: Owner defining buckets 1 and 2 of jurisdictions.
+[2026-10-29] (statement; RESEARCH,GOAL,SCOPE; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md:34)
+  Q: our goal is to be looking at all the bucket 1+2 jurisdictions for what they do with ramps, and then ... what academic studies and professional bodies and advocacy groups recommend.
+  CTX: Owner stating the research goal for the ramp-slope batch.
+[2026-10-29] (statement; RESEARCH,DETERMINE; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md:35)
+  Q: the critical methodology comes from synthesis/adjudication/specifications, not from evidence collection.
+  CTX: Owner on where methodology rigor belongs.
+[2026-10-29] (instruction; RESEARCH,LANGUAGE,SCOPE; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/reports/spec-page-design-requirements-2026-10-29.md:36)
+  Q: ensure that we are correctly scraping all information ... from the most recent codes and standards ... and then we move on to higher tier evidence ... across any language in any jurisdiction ... to see if there are even better approaches that go beyond those codes.
+  CTX: Owner order of research work for a batch.
+[2026-10-29] (statement; RESEARCH; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:214)
+  Q: Yes, read what we hold first
+  CTX: Sources already held are read before more are fetched.
+[2026-10-29] (statement; RESEARCH; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:218)
+  Q: This is why we use backwards citation mining and contextual clues.
+  CTX: Where a study reports no change, backward mining and context find the values it tested.
+[2026-10-29] (statement; LANGUAGE,VERIFY; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:242)
+  Q: Ensure that these phrases/names/aliases are all present in their prescribed jurisdiction/language. It is not acceptable for the model to generate its own phrases/names/aliases.
+  CTX: Every phrase, name and alias is attested in its own language and jurisdiction; the model generates none.
+[2026-10-29] (instruction; LANGUAGE,RESEARCH; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:243)
+  Q: With that said, I expect that the model will be using real terms that are actually in use within a jurisdiction.
+  CTX: Owner on search terms: real terms in use within a jurisdiction.
+[2026-10-29] (statement; RESEARCH,SCOPE; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:246)
+  Q: Yes, per parameter and bucket so long as the bucket is not just jurisdiction but associated language.
+  CTX: Exhaustion and coverage are judged per parameter per bucket, a bucket member being a jurisdiction with its associated language.
+[2026-10-29] (answer; LANGUAGE,SCOPE; id=OR-12a; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:248)
+  Q: Yes, scope them out for now
+  CTX: Owner answer scoping out Arabic, Bengali, Hindi and Swahili for now.
+[2026-10-29] (answer; RESEARCH; id=OR-15; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/DECISION-CLOSURE.md:235)
+  Q: Yes, use batch 23's material
+  CTX: Owner answer to prompt describing batch 23 material.
+[2026-10-29] (answer; RESEARCH,MODEL; id=OR-13; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/DELEGATED-RESOLUTIONS-2.md:247)
+  Q: From the codes held
+  CTX: Owner selected seeding route for the element list.
+[2026-10-30] (definition; RESEARCH,TERMS,VERIFY; id=Owner rulings 2026-10-30 (PS:4832); unit=G1; src=governance/glossary.md:545)
+  Q: covered means that the source that has been listed in the database has been read and had information extracted from it then verified
+  CTX: What "covered" means
+[2026-10-30] (instruction; RESEARCH,VERIFY,PROCESS; id=None; unit=OM-10; src=owner-messages-2026-10.txt:1647)
+  Q: Orient then carefully perform next batch of research. Confirm research batches use a methodology whereby accuracy is confirmed with antagonist agents.
+  CTX: Asks for next research batch and confirmation that batches use antagonist agents to confirm accuracy
+[2026-10-30] (ruling; RESEARCH,EVIDENCE,DETERMINE; id=Owner rulings 2026-10-30 best practice; unit=L3; src=references/project-standards.md:4825)
+  Q: "You do not need to find evidence for why 1:12 was the code floor--just accept the 1:12 as a baseline to work from. Lots of the code stuff we are dealing with is like this--there is not open available research behind it"
+  CTX: Statements from the ramp-slope session (2026-10-29/30) on best practice and the specification.
+[2026-10-30] (answer; SCOPE,LANGUAGE; id=Owner rulings 2026-10-30 best practice; unit=L3; src=references/project-standards.md:4835)
+  Q: "Yes it is P1+P2+P3"
+  CTX: Jurisdiction ranking scope of a page.
+[2026-10-30] (instruction; SCOPE,LANGUAGE; id=Owner rulings 2026-10-30 best practice; unit=L3; src=references/project-standards.md:4835)
+  Q: "do not include countries outside of the major identified countries for now"
+  CTX: Scope of jurisdictions on a page.
+[2026-10-30] (answer; SCOPE,DETERMINE; id=Owner rulings 2026-10-30 best practice; unit=L3; src=references/project-standards.md:4836)
+  Q: "Yes, next session"
+  CTX: Whether to make rest-landing spacing a second headline parameter.
+[2026-10-30] (reported; SCOPE; id=None; unit=W1; src=workplan/2026-10-30-ramp-spec-pages/owner-rules/spec-page-requirements.md:42)
+  Q: Buckets 1+2 are P1+P2+P3 (confirmed).
+  CTX: Owner confirms buckets 1+2 mean P1+P2+P3.
+[2026-10-30] (statement; SCOPE,RESEARCH; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:251)
+  Q: We are interested in what are best practices NOW
+  CTX: Only the current state is researched and stated.
+[2026-10-30] (answer; SCOPE,LANGUAGE; id=OD-04; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/REMEDIATION-WORKPLAN.md:438)
+  Q: Yes it is P1+P2+P3
+  CTX: Owner answer 2026-10-30 confirming the jurisdiction set P1+P2+P3.
+[~2026-11] (reported; RESEARCH; id=OR-15; unit=L4; src=references/project-standards.md:6492)
+  Q: Yes, use batch 23's material
+  CTX: Owner's answer to prompt OR-15 on which material to use, quoted inside referral OD-44.
+[2026-11-06] (reported; SCOPE,RESEARCH; id=2026-11-06 owner ruling; unit=H2; src=commit-messages-owner.txt:18691)
+  Q: record owner ruling admitting the old item subjects as a basis, P1+P2+P3 language scope
+  CTX: Owner admits the old item subjects as a basis; language scope P1+P2+P3; ruling text not in the commit
+[2026-11-06] (definition; RESEARCH,LANGUAGE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:127)
+  Q: research: must be performed by topic across languages and jurisdictions while tracking its queries. must be able to perform citation mining.
+  CTX: Owner definition of the research stage, part one.
+[2026-11-06] (definition; RESEARCH; id=None; unit=OM-11; src=owner-messages-2026-11.txt:127)
+  Q: must be able to record evidence from a source that pertains to other categories/topics/parameters to maximize search efficiency, which means that every research row for a source must list all different categories/topics/parameters found within that source.
+  CTX: Research stage, part two: record everything a source speaks to.
+[2026-11-06] (definition; RESEARCH,VERIFY; id=None; unit=OM-11; src=owner-messages-2026-11.txt:127)
+  Q: this means that a research session may search by a given slug for sources, but the actual review of any source will concern every single thing relevant to accessible design as per the reference tables in base / at suggestion of Claude while ensuring that equivalencies are found to prevent duplication. all relevant bibliographic data must be recorded.
+  CTX: Research stage, part three: whole-source review and bibliographic data.
+[2026-11-06] (instruction; LANGUAGE,PROCESS; id=None; unit=OM-11; src=owner-messages-2026-11.txt:28)
+  Q: have Opus plan out a strategy with which to populate the base tables and address all listed issues such that we have a truly comprehensive international project without English bias
+  CTX: Direction for planning base population.
+[2026-11-06] (instruction; SCOPE,RESEARCH; id=None; unit=OM-11; src=owner-messages-2026-11.txt:37)
+  Q: great. based upon this, please identify as many accessible design technique categories, specifications and parameters as possible that could be used to inform work going forward.
+  CTX: Request to catalogue design technique categories and parameters.
+[2026-11-06] (instruction; LANGUAGE,DOCTRINE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:41)
+  Q: ensure that you approach these in a manner whereby you understand they are not definitive and exacting but a guideline in approach and that you must treat everything in a multilingual multijurisdictional non-English bias approach
+  CTX: How to treat Rick Hansen and CSA B651 as reference documents.
+[2026-11-06] (instruction; LANGUAGE,RESEARCH; id=None; unit=OM-11; src=owner-messages-2026-11.txt:55)
+  Q: run the rest of the languages
+  CTX: Continue term research across remaining languages.
+[2026-11-06] (correction; RESEARCH,DB; id=None; unit=OM-11; src=owner-messages-2026-11.txt:87)
+  Q: what? why would we need to admit sources when we are simply populating terms/aliases in different languages?
+  CTX: Questioning source admission for term and alias population.
+[2026-11-06] (statement; RESEARCH; id=None; unit=OM-11; src=owner-messages-2026-11.txt:90)
+  Q: so long as we can confirm that we have correct coverage, we are fine
+  CTX: Acceptance criterion for base population coverage.
+[2026-11-06] (correction; LANGUAGE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:99)
+  Q: we are trying to avoid english BIAS
+  CTX: Correcting an English-biased approach.
+[2026-11-06] (reported; LANGUAGE,VERIFY,DB; id=Owner statements 2026-11-06 (third to eighth); unit=P1; src=pr-corpus.txt:9923)
+  Q: owner statements 2026-11-06 (third to eighth): English first as a search plan with translations as flagged seeds; log the URL and do not commit large retrievals; retrieved standards may be held; a concept is an equivalence class of forms; conflation recorded, not resolved; **the base grounds itself and need not be verified or stored in evidence**; **acceptance is confirmed coverage**; **English labels are allowed on non-English-origin concepts (avoid bias by structure)**
+  CTX: Six 2026-11-06 owner statements reported (PR #215): English-first search plan, log URL not large retrievals, concept as equivalence class, base grounds itself, acceptance is confirmed coverage, English labels allowed
+[2026-11-06] (instruction; RESEARCH,LANGUAGE; id=Owner statements 2026-11-06 — the pipeline skill's requirements; unit=L4; src=references/project-standards.md:4985)
+  Q: research: must be performed by topic across languages and jurisdictions while tracking its queries. must be able to perform citation mining.
+  CTX: Requirement for the research stage of the pipeline skill.
+[2026-11-06] (instruction; RESEARCH,DB; id=Owner statements 2026-11-06 — the pipeline skill's requirements; unit=L4; src=references/project-standards.md:4985)
+  Q: must be able to record evidence from a source that pertains to other categories/topics/parameters to maximize search efficiency, which means that every research row for a source must list all different categories/topics/parameters found within that source.
+  CTX: Research stage: a source's row must list every category/topic/parameter found in it.
+[2026-11-06] (instruction; RESEARCH,VERIFY; id=Owner statements 2026-11-06 — the pipeline skill's requirements; unit=L4; src=references/project-standards.md:4985)
+  Q: this means that a research session may search by a given slug for sources, but the actual review of any source will concern every single thing relevant to accessible design as per the reference tables in base / at suggestion of Claude while ensuring that equivalencies are found to prevent duplication. all relevant bibliographic data must be recorded.
+  CTX: Search is by slug but review of each source covers everything relevant; equivalencies found; bibliographic data recorded.
+[2026-11-06] (instruction; LANGUAGE,SCOPE,DB; id=Owner statements 2026-11-06 — the old item subjects are admitted as a basis; unit=L4; src=references/project-standards.md:5011)
+  Q: these base tables, as per our aliases and native terms and translations and multilingual and multijurisdictional requirements etc, must work across all languages that we have defined for this current edition of project (the p1+2+3, I think it's called, for the initial countries to focus on)
+  CTX: Base tables must serve every language of P1+P2+P3.
+[2026-11-06] (statement; SCOPE,MODEL; id=Owner statements 2026-11-06 — the old item subjects are admitted as a basis; unit=L4; src=references/project-standards.md:5015)
+  Q: we should have some work already done based upon previous editions of this project and those listed specification items
+  CTX: Owner notes prior-edition work and listed specification items exist.
+[2026-11-06] (answer; LANGUAGE,TERMS; id=E1 (plan default ratified at :5037/:5041); unit=L4; src=references/project-standards.md:5049)
+  Q: A concept first met outside English is named by the instrument's own phrase, in its own language, until an English-language instrument of a P1+P2+P3 jurisdiction is observed naming the same concept. No English gloss is typed (OR-17).
+  CTX: Recommended default for E1, ratified by owner: how a concept first met outside English is named.
+[2026-11-06] (answer; LANGUAGE,VERIFY; id=E4 / OR-17b (plan default ratified at :5041); unit=L4; src=references/project-standards.md:5052)
+  Q: The model-generated and unrecorded aliases stay as flagged search aids, never vocabulary, and are not deleted; each becomes vocabulary only when an instrument in its language is read and the phrase is found there.
+  CTX: Recommended default for E4: status of unattested aliases.
+[2026-11-06] (answer; LANGUAGE,DB; id=E5 (plan default ratified at :5037); unit=L4; src=references/project-standards.md:5053)
+  Q: WHO titles in other languages: store the pointer to the persisted payload only, until the licence is read from WHO's own terms.
+  CTX: Recommended default for E5: licensing of WHO titles in other languages.
+[2026-11-06] (answer; LANGUAGE,SCOPE; id=E7 (plan default ratified at :5037); unit=L4; src=references/project-standards.md:5055)
+  Q: Norwegian is split into Bokmål and Nynorsk only where an instrument is published in both; other official languages of in-scope countries stay out of scope for now.
+  CTX: Recommended default for E7: jurisdiction and official-language scope.
+[2026-11-06] (answer; LANGUAGE,VERIFY; id=E10 (plan default ratified at :5037); unit=L4; src=references/project-standards.md:5058)
+  Q: This edition relies on attestation from codes alone; no named native-speaker reviewer is required.
+  CTX: Recommended default for E10: native-speaker review requirement.
+[2026-11-06] (answer; LANGUAGE,SCOPE; id=E11 (plan default ratified at :5037); unit=L4; src=references/project-standards.md:5059)
+  Q: The language-and-jurisdiction pairs that `lang_jur_map` holds for P1+P2+P3 are approved as the bucket members of OR-8.
+  CTX: Recommended default for E11: language-jurisdiction pairs as bucket members.
+[2026-11-06] (correction; LANGUAGE,SCOPE; id=Owner statements 2026-11-06 (third); unit=L4; src=references/project-standards.md:5078)
+  Q: you don't need French edition here
+  CTX: Told assistant a French edition of the standard was not needed in the catalogue.
+[2026-11-06] (instruction; LANGUAGE,RESEARCH,GOAL; id=Owner statements 2026-11-06 (third); unit=L4; src=references/project-standards.md:5080)
+  Q: what I mean is that you will build out a comprehensive register of concepts/items/terms/techniques but you have to ensure that you research them across all of our chosen jurisdictions and languages without an English bias
+  CTX: Register must be researched across all chosen jurisdictions and languages without English bias.
+[2026-11-06] (statement; LANGUAGE,RESEARCH; id=Owner statements 2026-11-06 (third); unit=L4; src=references/project-standards.md:5082)
+  Q: so we are doing prep work to get this all written out in English and then we have to translate it all properly into other languages to search them too
+  CTX: Register is written in English first then translated properly to search other languages.
+[2026-11-06] (answer; LANGUAGE; id=Owner statements 2026-11-06 (third); unit=L4; src=references/project-standards.md:5086)
+  Q: yes
+  CTX: Answer to the session's reading that a translation is a flagged search seed and the register also takes native-language concepts.
+[2026-11-06] (statement; RESEARCH,DB; id=Owner statements 2026-11-06 (third); unit=L4; src=references/project-standards.md:5088)
+  Q: we set up the base and in turn we set up the research coverage
+  CTX: Base register is what research coverage is set up from.
+[2026-11-06] (correction; LANGUAGE,TERMS,RESEARCH; id=Owner statements 2026-11-06 (sixth); unit=L4; src=references/project-standards.md:5144)
+  Q: handicapped parking is still accessible parking stall etc
+  CTX: Corrects reading that a held alias 'handicapped parking' was invalid because it did not occur in the jurisdiction's code.
+[2026-11-06] (instruction; LANGUAGE,RESEARCH,DB; id=Owner statements 2026-11-06 (seventh); unit=L4; src=references/project-standards.md:5186)
+  Q: the only thing that we need to do is ensure that our matrix works properly so that we have proper coverage across all these languages and jurisdictions
+  CTX: Sole requirement for base: matrix with proper language and jurisdiction coverage.
+[2026-11-06] (ruling; RESEARCH,DB; id=Owner statements 2026-11-06 (seventh); unit=L4; src=references/project-standards.md:5188)
+  Q: so long as we can confirm that we have correct coverage, we are fine
+  CTX: Acceptance test for the base matrix is confirmed coverage.
+[2026-11-06] (correction; LANGUAGE,TERMS; id=Owner clarification 2026-11-06 (eighth); unit=L4; src=references/project-standards.md:5204; SUPERSEDES=session's reading of E1 and OR-17 as forbidding English labels (per ledger text))
+  Q: you obviously can have English words for these rows.
+  CTX: Corrects session reading that E1 forbade any English label on non-English-origin register rows.
+[2026-11-06] (statement; LANGUAGE,GOAL; id=Owner clarification 2026-11-06 (eighth); unit=L4; src=references/project-standards.md:5206)
+  Q: we are trying to avoid english BIAS
+  CTX: The aim is to avoid English bias, not English words.
+[2026-11-06] (statement; RESEARCH,LANGUAGE; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:237)
+  Q: research: must be performed by topic across languages and jurisdictions while tracking its queries.
+  CTX: Research is performed by topic across languages and jurisdictions.
+[2026-11-06] (statement; LANGUAGE,DB; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:238)
+  Q: these base tables, as per our aliases and native terms and translations and multilingual and multijurisdictional requirements etc, must work across all languages that we have defined for this current edition
+  CTX: The base tables work across every language defined for this edition.
+[2026-11-06] (statement; LANGUAGE,GOAL; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:239)
+  Q: we are trying to avoid english BIAS
+  CTX: The project is international without English bias.
+[2026-11-06] (statement; LANGUAGE,TERMS; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:240)
+  Q: you obviously can have English words for these rows.
+  CTX: A concept first met in another language may carry an English label of ours, kept apart from any attested English form.
+[2026-11-06] (statement; LANGUAGE,TERMS; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:241)
+  Q: this kind of equivalency finding is applicable for all terms researched
+  CTX: A concept is an equivalence class of forms per language and jurisdiction; conflation is expected.
+[2026-11-06] (statement; LANGUAGE,TERMS; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:245)
+  Q: A concept first met outside English is named by the instrument's own phrase, in its own language
+  CTX: The register does not end where English ends.
+[2026-11-06] (answer; LANGUAGE,TERMS; id=E1; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/DELEGATED-RESOLUTIONS.md:117)
+  Q: e1 e3 e4; Appy yes
+  CTX: Owner confirming ledger entries E1, E3 and E4 on concept names outside English.
+[2026-11-06] (ruling; LANGUAGE,VERIFY; id=E10; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/DELEGATED-RESOLUTIONS.md:516)
+  Q: no named native-speaker reviewer is required
+  CTX: Owner-approved 2026-11-06 reading: attestation needs no named native-speaker reviewer.
+[2026-11-06] (statement; LANGUAGE,GOAL; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/OPEN-DECISIONS-ADJUDICATION-3.md:261)
+  Q: the aim is to avoid English bias
+  CTX: Owner 2026-11-06 (eighth) heading statement: avoid English bias.
+[2026-11-12] (reported; LANGUAGE; id=2026-11-12 owner statement; unit=H2; src=commit-messages-owner.txt:19045)
+  Q: record owner statement that everything non-English is translated
+  CTX: Everything non-English is translated
+[2026-11-12] (reported; SCOPE,DB; id=2026-11-12 owner answers; unit=H2; src=commit-messages-owner.txt:19121)
+  Q: Fourteen owner answers recorded verbatim (scope, later-parameter route, medical lens, conflict ordering, MOB by device, ALL leaving the identity lens, and others)
+  CTX: Fourteen standing-decision answers recorded verbatim in ledger
+[2026-11-12] (answer; SCOPE,LANGUAGE; id=OD-04; unit=G1; src=governance/jurisdiction-philosophy.md:13; SUPERSEDES="UN out" amended 2026-12-02)
+  Q: P1+P2+P3 as recorded; UN out; sub-national counts toward its country
+  CTX: Research scope: which jurisdictions are in scope
+[2026-11-12] (reported; LANGUAGE,SCOPE; id=OD-13; unit=G1; src=governance/jurisdiction-philosophy.md:65; SUPERSEDES=2026-03-19 "at least nine languages" rule)
+  Q: the 2026-03-19 "at least nine languages" rule is superseded by the language–jurisdiction pair rulings
+  CTX: Whether the nine-languages rule stands (superseded by language-jurisdiction pairs)
+[2026-11-12] (instruction; RESEARCH; id=None; unit=OM-11; src=owner-messages-2026-11.txt:172)
+  Q: ensure that whenever we read a source we are able to derive all information relevant to all parameters we have defined in our base so that we don't have to repeatedly read a source to get values or worry about missing it
+  CTX: Read each source once for every defined parameter.
+[2026-11-12] (ruling; LANGUAGE,UNITS; id=None; unit=OM-11; src=owner-messages-2026-11.txt:198)
+  Q: lol just translate these into numbers/units as applicable. you can have an untranslated column for provenance if you want
+  CTX: Number words such as vijf or viisi prosenttia: translate to numbers and units.
+[2026-11-12] (statement; LANGUAGE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:201)
+  Q: probably at synthesis or whatever we need to actually translate everything
+  CTX: Where full translation happens.
+[2026-11-12] (statement; LANGUAGE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:204)
+  Q: we can set a rule for synthesis to translate, which isn't hardcoding necessarily
+  CTX: Translation as a synthesis rule.
+[2026-11-12] (instruction; RESEARCH,EVIDENCE; id=Owner statements 2026-11-12; unit=L4; src=references/project-standards.md:5226)
+  Q: ensure that whenever we read a source we are able to derive all information relevant to all parameters we have defined in our base so that we don't have to repeatedly read a source to get values or worry about missing it
+  CTX: Read-once: each source read yields information for every parameter defined in base.
+[2026-11-12] (ruling; LANGUAGE,DB,VERIFY; id=Owner statement 2026-11-12 (eighth); unit=L4; src=references/project-standards.md:5341)
+  Q: lol just translate these into numbers/units as applicable. you can have an untranslated column for provenance if you want
+  CTX: How a spelled-out number (Dutch 'vijf', Finnish 'viisi prosenttia') in claimed_value is filed.
+[2026-11-12] (ruling; LANGUAGE,DETERMINE; id=Owner statement 2026-11-12 (ninth); unit=L4; src=references/project-standards.md:5358)
+  Q: probably at synthesis or whatever we need to actually translate everything
+  CTX: Where non-English text is translated: probably at synthesis, or wherever needed; translate everything.
+[2026-11-12] (ruling; LANGUAGE,SIMPLICITY,DETERMINE; id=Owner statement 2026-11-12 (tenth); unit=L4; src=references/project-standards.md:5373)
+  Q: we can set a rule for synthesis to translate, which isn't hardcoding necessarily
+  CTX: Whether a rule that synthesis translates counts as hard-coding.
+[2026-11-12] (answer; SCOPE,LANGUAGE; id=OD-04; unit=L4; src=references/project-standards.md:5946)
+  Q: P1+P2+P3 as recorded; UN out; sub-national counts toward its country
+  CTX: Research scope: which jurisdictions are in scope, UN, and sub-national instruments. Amended 2026-12-02 as to UN only (ledger line 5949).
+[2026-11-12] (answer; RESEARCH,RENDER,EVIDENCE; id=OD-23; unit=L4; src=references/project-standards.md:5952; SUPERSEDES=2026-11-12 objective that sources not be repeatedly read is qualified as efficiency aim, not prohibition (per ledger text))
+  Q: Clause inventory backed by retained text; clause NOT shown. However, we can still read a source more than once--we just want to minimize duplicate reads for efficiency and managing effort. We can flag a source to be read again for later parameters.
+  CTX: How a later parameter reaches a source already read.
+[2026-11-12] (answer; RESEARCH,EVIDENCE,SCOPE; id=OD-34; unit=L4; src=references/project-standards.md:5986)
+  Q: Instruments only: a T1–T3 study is admitted on its merits
+  CTX: Reach of the 2026-09-28 bucket order: instruments only; T1-T3 study admitted on its merits.
+[2026-11-12] (answer; LANGUAGE,SCOPE; id=OD-13; unit=L4; src=references/project-standards.md:5990; SUPERSEDES=2026-03-19 'at least nine languages' rule)
+  Q: Superseded by the pair rulings
+  CTX: Whether the 2026-03-19 'at least nine languages' rule stands.
+[2026-11-12] (answer; RESEARCH,PROCESS; id=OD-27; unit=L4; src=references/project-standards.md:6003)
+  Q: Serial is fine
+  CTX: Whether research batches land serially.
+[2026-11-12] (reported; SCOPE,LANGUAGE; id=OD-04 (quoted in OD-112; original at ledger line 5946); unit=L6; src=references/project-standards.md:9041)
+  Q: P1+P2+P3 as recorded; UN out; sub-national counts toward its country
+  CTX: Owner's answer on research scope by jurisdiction priority: P1 to P3, UN out, sub-national counts toward its country.
+[2026-11-12] (statement; LANGUAGE,MODEL,GOAL; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:301)
+  Q: ensure that we have a robust base for languages/jurisdictions/terms/etc so that we can leverage all of them for comprehensive research, and ensure that we can dynamically derive/define new parameters as well as find linkages and equivalencies and clauses in order to group things as much as possible for clarity and robustness
+  CTX: A robust base for languages, jurisdictions and terms; parameters derived or defined dynamically; linkages, equivalencies and clauses found in order to group.
+[2026-11-12] (statement; RESEARCH,GOAL; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:302)
+  Q: ensure that whenever we read a source we are able to derive all information relevant to all parameters we have defined in our base so that we don't have to repeatedly read a source to get values or worry about missing it
+  CTX: Whenever a source is read, derive everything relevant to every defined parameter, so no source is read twice or missed.
+[2026-11-12] (statement; LANGUAGE,SIMPLICITY; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/REMEDIATION-WORKPLAN.md:362)
+  Q: we can set a rule for synthesis to translate, which isn't hardcoding necessarily
+  CTX: Owner sharpening what counts as hard-coded: a synthesis rule to translate is fine.
+[2026-11-12] (answer; LANGUAGE,RENDER; id=OD-02; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/REMEDIATION-WORKPLAN.md:410)
+  Q: probably at synthesis or whatever we need to actually translate everything
+  CTX: Owner on where translation happens: quotations may be translated at synthesis.
+[2026-11-12] (answer; SCOPE,LANGUAGE; id=OD-04; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/REMEDIATION-WORKPLAN.md:437)
+  Q: P1+P2+P3 as recorded; UN out; sub-national counts toward its country
+  CTX: Owner selected scope option.
+[2026-11-12] (answer; LANGUAGE,SCOPE; id=OD-13; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/REMEDIATION-WORKPLAN.md:556)
+  Q: Superseded by the pair rulings
+  CTX: Owner selected: March 2026 "at least nine languages" rule is superseded by pair rulings.
+[2026-11-12] (answer; RESEARCH,DB; id=OD-23; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/REMEDIATION-WORKPLAN.md:674)
+  Q: Clause inventory backed by retained text; clause NOT shown. However, we can still read a source more than once--we just want to minimize duplicate reads for efficiency and managing effort. We can flag a source to be read again for later parameters.
+  CTX: Owner answer on how a later-defined parameter reaches a source already read.
+[2026-11-12] (answer; RESEARCH,PROCESS; id=OD-27; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/REMEDIATION-WORKPLAN.md:728)
+  Q: Serial is fine
+  CTX: Owner selected: research batches land serially.
+[2026-11-12] (answer; SCOPE,EVIDENCE; id=OD-34; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/REMEDIATION-WORKPLAN.md:821)
+  Q: Instruments only: a T1–T3 study is admitted on its merits
+  CTX: Owner selected: bucket order covers instruments only; T1-T3 studies admitted on merits.
+[2026-11-12] (ruling; SCOPE,LANGUAGE; id=OD-04; unit=W2; src=workplan/2026-11-12-bidirectional-pipeline/tasks/T-101-scope-fill.md:24)
+  Q: OD-04: scope = P1+P2+P3 as recorded; UN: out; sub-national: counts toward its country
+  CTX: Research scope across jurisdictions.
+[2026-11-13] (instruction; RESEARCH; id=None; unit=OM-11; src=owner-messages-2026-11.txt:392)
+  Q: perform a research pass on this PDF. what do you extract? give me a document with everything you did
+  CTX: Edmonton checklist PDF test pass.
+[2026-11-13] (answer; RESEARCH,EVIDENCE; id=OR-25; unit=L4; src=references/project-standards.md:6193)
+  Q: No cap; one source (Recommended)
+  CTX: Whether batch 23's extraction cap carries over to scans; ratifies 2026-10-09 recommendation that one source is the review unit.
+[2026-11-13] (answer; LANGUAGE,PROCESS; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/tasks/T-049-translation-home.md:7)
+  Q: yes, translation runs before judgment
+  CTX: Owner answer on the stage at which translation of held text runs.
+[2026-11-13] (instruction; SCOPE,RESEARCH; id=HANDOFF-TO-FABLE section 2 / eleventh set; unit=W2; src=workplan/2026-11-12-bidirectional-pipeline/tasks/T-090-coverage-reads-at-batch-done.md:3)
+  Q: "disability coverage"
+  CTX: Owner instruction that the case study serve disability coverage.
+[2026-11-13] (answer; RESEARCH,PROCESS; id=OR-25; unit=W2; src=workplan/2026-11-12-bidirectional-pipeline/tasks/T-105-read-held-sources.md:25)
+  Q: "No cap; one source (Recommended)"
+  CTX: Batch size cap for reading held sources: owner picks the recommended option, one source as review unit.
+[2026-11-13] (answer; RESEARCH,VERIFY; id=OD-23; unit=W2; src=workplan/2026-11-12-bidirectional-pipeline/tasks/T-138-lens-and-figure-refusals.md:17)
+  Q: "We can flag a source to be read again"
+  CTX: Whether a source may be flagged to be read again.
+[2026-11-14] (answer; SCOPE,DOCTRINE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:426)
+  Q: 3 noted. apply recommendations. do not worry about existing/renovating and code as we are only concerned about design itself
+  CTX: Four things to see, item 3.
+[2026-11-14] (answer; SCOPE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:427)
+  Q: 4 hearing loops and other similar provisions should be included
+  CTX: Four things to see, item 4.
+[2026-11-14] (correction; SCOPE; id=OD-61; unit=OM-11; src=owner-messages-2026-11.txt:828; SUPERSEDES=od61 ignore (owner-messages-2026-11.txt:825))
+  Q: od61 incorrect. ignore the references/bpc folder as suggested
+  CTX: Correcting his own OD-61 answer.
+[2026-11-14] (answer; SCOPE,DOCTRINE,MODEL; id=Owner answers 2026-11-14 (thirteenth set) answer 3 (OD-49); unit=L4; src=references/project-standards.md:6595; SUPERSEDES=OD-49 delegated circumstance 'new or existing work' (per ledger text))
+  Q: noted. apply recommendations. do not worry about existing/renovating and code as we are only concerned about design itself
+  CTX: Whether new-or-existing building is a circumstance a figure carries; scope of the guidebook.
+[2026-11-14] (answer; SCOPE,DETERMINE,DOCTRINE; id=Owner answers 2026-11-14 (thirteenth set) answer 4; unit=L4; src=references/project-standards.md:6605)
+  Q: hearing loops and other similar provisions should be included
+  CTX: Whether provisions whose question is presence (hearing loops etc.) are included in the book.
+[2026-11-14] (answer; SCOPE,MODEL; id=OD-49; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/OWNER-SHEET-PLAIN.md:35)
+  Q: noted. apply recommendations. do not worry about existing/renovating and code as we are only concerned about design itself
+  CTX: Owner answer on building type and circumstances: only design itself matters.
+[2026-11-14] (instruction; SCOPE,MODEL; id=OD-56; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/OWNER-SHEET-PLAIN.md:39)
+  Q: hearing loops and other similar provisions should be included
+  CTX: Owner: provisions of presence such as hearing loops are included in the book.
+[2026-11-14] (answer; SCOPE; id=OD-49; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/REMEDIATION-WORKPLAN.md:1027)
+  Q: do not worry about existing/renovating and code as we are only concerned about design itself
+  CTX: Owner answer 3 of the thirteenth set.
+[2026-11-14] (instruction; RESEARCH,EVIDENCE; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/tasks/T-068-convergent-counts-roots.md:116)
+  Q: different values because different ICF/access need/identity targeted? or is there a clause somewhere that hasn't been picked up that modifies the parameter? are there conditions? is it step-based? triggered?
+  CTX: Owner questions the investigation of divergent values should ask.
+[2026-11-14] (answer; SCOPE,MODEL,DOCTRINE; id=Owner answers 2026-11-14 (thirteenth set), answer 3; unit=W2; src=workplan/2026-11-12-bidirectional-pipeline/tasks/T-091-typed-circumstance-carrier.md:24)
+  Q: "do not worry about existing/renovating and code as we are only concerned about design itself"
+  CTX: Whether new or existing work and code status are circumstances a figure carries.
+[2026-11-17] (answer; LANGUAGE,TERMS,DB; id=OD-68; unit=L5; src=references/project-standards.md:7737)
+  Q: od68 different but how could this happen in first place
+  CTX: Answer to OD-68: same written word naming different concepts in two languages
+[2026-11-18] (reported; SCOPE,MODEL; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1295)
+  Q: list of topic areas is not fixed
+  CTX: Owner statement on topic areas; summary quote (OD-69).
+[2026-11-19] (answer; SCOPE,LANGUAGE,DB; id=OD-46; unit=W2; src=workplan/2026-11-12-bidirectional-pipeline/tasks/T-084-unregistered-map-codes.md:23)
+  Q: "admit as declared, scoped-out codes"
+  CTX: Codes lang_jur_map holds that base_jurisdictions lacks: admit as declared out-of-scope codes, or remove their pairs?
+[2026-11-20] (statement; LANGUAGE,RENDER; id=2026-11-20 owner statements; unit=H1; src=CLAUDE.md:11)
+  Q: The owner reads only English, so
+  CTX: Owner reads only English; first in 491f465d. Continues next line.
+[2026-11-20] (reported; LANGUAGE,VERIFY; id=2026-11-20 (third); unit=H1; src=CLAUDE.md:15)
+  Q: Keep the original beside every translated figure,** and show an English rendering that records who translated
+  CTX: Translation rule; first in 94dbaede; fuller in 491f465d.
+[2026-11-20] (reported; LANGUAGE,MODEL; id=2026-11-20; unit=H1; src=claude-md-commit-messages.txt:3277)
+  Q: "Owner statements 2026-11-20 — translation runs before judgment"
+  CTX: Ledger heading for owner statements on which the Goal section was built (94dbaede).
+[2026-11-20] (reported; LANGUAGE,DB; id=2026-11-20 owner statements; unit=H2; src=commit-messages-owner.txt:21238)
+  Q: record the owner's statements on translation, the base and identity lens
+  CTX: Owner statements on translation, base and identity lens
+[2026-11-20] (answer; LANGUAGE,PROCESS; id=T-049; unit=G1; src=governance/pipeline-contract.yaml:380; SUPERSEDES=2026-11-12 default of synthesis)
+  Q: yes, translation runs before judgment
+  CTX: Default stage for translations; supersedes 2026-11-12 default of synthesis
+[2026-11-20] (statement; LANGUAGE,GOAL; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1400)
+  Q: right? we need to actually also translate the stuff from other languages so that i can actually see it and so that it can be properly evaluated in context
+  CTX: Translation requirement.
+[2026-11-20] (answer; LANGUAGE,PROCESS; id=Owner statements 2026-11-20; unit=P1; src=pr-corpus.txt:10748)
+  Q: yes, translation runs before judgment
+  CTX: Owner answer: translation stage runs before judgment (PR #243)
+[2026-11-20] (statement; LANGUAGE,RENDER; id=2026-11-20 translation; unit=L5; src=references/project-standards.md:8129)
+  Q: i only know english, so the base has to record all the translation work for me
+  CTX: Why the base must record all translation work
+[2026-11-20] (instruction; LANGUAGE,RENDER; id=2026-11-20 translation; unit=L5; src=references/project-standards.md:8133)
+  Q: we need to actually also translate the stuff from other languages so that i can actually see it and so that it can be properly evaluated in context
+  CTX: Need to translate material from other languages so it can be seen and evaluated
+[2026-11-20] (answer; LANGUAGE,PROCESS; id=2026-11-20 translation before judgment; unit=L5; src=references/project-standards.md:8139)
+  Q: yes, translation runs before judgment
+  CTX: Whether translation runs before judgment
+[2026-11-20] (answer; LANGUAGE,RESEARCH; id=None; unit=R1; src=skills/run-pipeline_SKILL.md:246)
+  Q: yes, translation runs before judgment
+  CTX: Owner answer on stage order for translation.
+[2026-11-21] (answer; SCOPE,MODEL; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1462)
+  Q: 4 A-AT is in scope
+  CTX: Answer to numbered question 4.
+[2026-11-21] (statement; SCOPE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1470)
+  Q: we are concerned about building design and light.
+  CTX: Scope: building design and light.
+[2026-11-21] (answer; SCOPE,MODEL; id=Owner answer 2026-11-21 (fourth); unit=L6; src=references/project-standards.md:8328)
+  Q: 4 A-AT is in scope
+  CTX: Answer to GAP-380: is access need A-AT inside the built-environment scope?
+[2026-11-21] (statement; SCOPE,DOCTRINE; id=Owner statements 2026-11-21 (fifth); unit=L6; src=references/project-standards.md:8347)
+  Q: we are concerned about building design and light.
+  CTX: Said while coordinator asked whether environmental need-side rows count as identity ICF coverage (GAP-378).
+[2026-11-21] (statement; SCOPE,GOAL; id=Owner statements 2026-11-21 (fifth); unit=L6; src=references/project-standards.md:8349)
+  Q: our project is literally about artchitectural design techniques
+  CTX: Second message, same exchange on environmental ICF rows and project subject.
+[2026-11-28] (reported; SCOPE,DB; id=2026-11-28 owner statement; unit=H2; src=commit-messages-owner.txt:21545)
+  Q: ledger entry for the owner's statement on scope, groups and domains
+  CTX: Scope, groups and domains
+[2026-11-28] (ruling; RESEARCH,LANGUAGE,PROCESS; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1613)
+  Q: yeah, so we should start doing our research across languages and jurisdictions. whatever doesn't work in a session just gets fixed by hand logically within context of project then recorded as a tooling issue to resolve
+  CTX: Begin research; hand-fix failures and record as tooling issues.
+[2026-11-28] (statement; RESEARCH; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1631)
+  Q: Are you logging all searches so that we are methodically going through our matrix of searches to ensure we aren't duplicating efforts?
+  CTX: Search logging to avoid duplicated effort.
+[2026-11-28] (ruling; RESEARCH,LANGUAGE,PROCESS; id=Owner ruling 2026-11-28; unit=P1; src=pr-corpus.txt:11062; SUPERSEDES=OD-110 ACTION 1 and 2 as sequencing only)
+  Q: The owner ruled on 2026-11-28 that research starts now across languages and jurisdictions, and that what a session cannot do with a tool is fixed by hand and recorded as a tooling issue
+  CTX: Owner ruling that research starts now; hand fixes recorded as tooling issues (PR #252)
+[2026-11-28] (reported; RESEARCH,MODEL,PROCESS; id=Owner statements 2026-11-28; unit=P1; src=pr-corpus.txt:11107)
+  Q: search intensity up; log refusals, denials and hand edits; ramps and domains key to mobility and circulation groups automatically; evidence is not to be refused for lacking a classification or domain, judgment supplies it; marked mission critical
+  CTX: Owner statements 2026-11-28 (PR #253, closed unmerged; stacked into #257); GAP-388 P1
+[2026-11-28] (instruction; RESEARCH,LANGUAGE,SCOPE; id=Owner statements 2026-11-28; unit=L6; src=references/project-standards.md:9070; SUPERSEDES=the 2026-11-27 delegated resolutions' ACTION items 1 and 2 (OD-110), as sequencing only)
+  Q: start doing our research across languages and jurisdictions
+  CTX: Instruction to begin research across languages and jurisdictions.
+[2026-11-28] (correction; RESEARCH,PROCESS; id=Owner statements 2026-11-28 (later); unit=L6; src=references/project-standards.md:9085)
+  Q: I feel like you are logging too few searches per run. Please increase your searching intensity.
+  CTX: Complaint that too few searches are logged per run; instruction to search more intensively.
+[2026-11-28] (instruction; RESEARCH,LANGUAGE,PROCESS; id=Owner statements 2026-11-28; unit=W2; src=workplan/2026-11-27-back-to-work-plan.md:12)
+  Q: "start doing our research across languages and jurisdictions"
+  CTX: Owner tells the session research starts now, across languages and jurisdictions.
+[2026-12-02] (reported; SCOPE; id=OD-04; unit=H2; src=commit-messages-owner.txt:21620)
+  Q: jurisdiction-philosophy scope follows owner answer OD-04, retires the 24-country list
+  CTX: Jurisdiction scope follows OD-04; 24-country list retired
+[2026-12-02] (reported; SCOPE; id=2026-12-02 owner statements; unit=H2; src=commit-messages-owner.txt:21634)
+  Q: record the owner's 2026-12-02 statements on jurisdiction names and the in-scope set, UN now in scope
+  CTX: Jurisdiction names; in-scope set; UN now in scope
+[2026-12-02] (reported; SCOPE; id=2026-12-02 owner statement; unit=H2; src=commit-messages-owner.txt:21639)
+  Q: admit TW (Taiwan) to base_jurisdictions on the owner's 2026-12-02 statement
+  CTX: Taiwan admitted as jurisdiction
+[2026-12-02] (reported; SCOPE,LANGUAGE; id=2026-12-02 owner answer; unit=H2; src=commit-messages-owner.txt:21649)
+  Q: UN Arabic and Russian pairs scoped out on the owner's 2026-12-02 answer
+  CTX: UN Arabic and Russian pairs scoped out
+[2026-12-02] (answer; SCOPE,LANGUAGE; id=Owner statements 2026-12-02; unit=G1; src=governance/jurisdiction-philosophy.md:13; SUPERSEDES=UN out (OD-04, 2026-11-12))
+  Q: in-scope is correct, and we include ISO UN and EU
+  CTX: Whether UN, ISO and EU are in scope
+[2026-12-02] (instruction; SCOPE,LANGUAGE; id=Owner answers 2026-12-02; unit=G1; src=governance/jurisdiction-philosophy.md:21)
+  Q: ignore Arabic and Russian
+  CTX: Which UN language pairs are scoped out
+[2026-12-02] (correction; SCOPE,LANGUAGE,OTHER; id=None; unit=OM-12; src=owner-messages-2026-12.txt:2)
+  Q: this folder is a mess. also, the jurisdiction-philosophy document doesn't even contain the correct jurisdictions
+  CTX: Owner's first message on the governance folder's state and the jurisdiction-philosophy document.
+[2026-12-02] (statement; RESEARCH,DB; id=OD-134; unit=OM-12; src=owner-messages-2026-12.txt:20)
+  Q: Stated query vs ledger typed list: what is this? Is it about a research topic/slug, and the ledger is from a base? A stated query should be easy to associate to the ledger, and the ledger should be dynamic insofar as if I provide a query and there is no correlate on ledger, it should be added to ledger
+  CTX: Owner's question on 'stated query vs ledger typed list'; wants owner queries to attach to a ledger that grows when no correlate exists.
+[2026-12-02] (statement; LANGUAGE,SCOPE; id=None; unit=OM-12; src=owner-messages-2026-12.txt:576)
+  Q: Do we correct things like the jursidictions?
+  CTX: Asks whether the cleanup also corrects the jurisdictions.
+[2026-12-02] (instruction; LANGUAGE,DB; id=None; unit=P1; src=pr-corpus.txt:11164)
+  Q: base jurisdictions needs to have actual country name
+  CTX: Owner instruction leading to migration 169 name_en and add-jurisdiction --name (PR #255/#256)
+[2026-12-02] (correction; LANGUAGE,TERMS; id=None; unit=P1; src=pr-corpus.txt:11168)
+  Q: The owner corrected a misreading: it does not sit under China; "Chinese" is its language.
+  CTX: Owner corrected: Taiwan is a country row TW, not under China; Chinese is its language (PR #255/#256)
+[2026-12-02] (statement; RESEARCH,DB,PROCESS; id=Owner statements 2026-12-02 (continued); unit=L6; src=references/project-standards.md:9369)
+  Q: Stated query vs ledger typed list: what is this? Is it about a research topic/slug, and the ledger is from a base? A stated query should be easy to associate to the ledger, and the ledger should be dynamic insofar as if I provide a query and there is no correlate on ledger, it should be added to ledger
+  CTX: Asks what 'stated query vs ledger typed list' meant; wants an owner query easily associated and added if no correlate.
+[2026-12-02] (ruling; SCOPE,LANGUAGE; id=Owner statements 2026-12-02 (base jurisdictions); unit=L6; src=references/project-standards.md:9430; SUPERSEDES=OD-04's 'UN: out', as to UN only)
+  Q: in-scope is correct, and we include ISO UN and EU
+  CTX: Confirms the in-scope set of 23 jurisdictions and includes ISO, UN and EU.
+[2026-12-02] (instruction; SCOPE,LANGUAGE,DB; id=Owner statement 2026-12-02 (Taiwan); unit=L6; src=references/project-standards.md:9437)
+  Q: add Taiwan
+  CTX: Instruction to add Taiwan to the base jurisdictions.
+[2026-12-02] (answer; SCOPE,LANGUAGE,DB; id=Owner answers 2026-12-02 (ISO and UN language pairs); unit=L6; src=references/project-standards.md:9443)
+  Q: yes and yes re ISO and UN
+  CTX: Yes to proposed ISO and UN language pairs and roles, and yes to starting the jurisdiction name-column migration.
+[2026-12-02] (ruling; SCOPE,LANGUAGE; id=Owner answers 2026-12-02 (UN scope, ISO languages); unit=L6; src=references/project-standards.md:9451)
+  Q: UN is IN scope. ISO has a language pair with English and French. Ignore Arabic and Russian.
+  CTX: Answers: UN in scope; ISO pairs with English and French only; Arabic and Russian ignored.
+[2026-12-02] (statement; LANGUAGE,SCOPE; id=Owner statement 2026-12-02 (Taiwan is Chinese); unit=L6; src=references/project-standards.md:9457)
+  Q: Taiwan is Chinese.
+  CTX: Statement after TW was added; recorder first misread it as a sub-national code of CN.
+[2026-12-02] (correction; LANGUAGE,SCOPE,DB; id=Correction 2026-12-02 to 'Taiwan is Chinese'; unit=L6; src=references/project-standards.md:9463)
+  Q: tw does NOT sit under china. it just uses Chinese for language.
+  CTX: Owner's immediate correction of a misreading: Taiwan stays a country row and only uses Chinese as language.
+[2026-12-02] (answer; LANGUAGE,SCOPE,DB; id=Owner answer 2026-12-02 (Taiwan pair); unit=L6; src=references/project-standards.md:9467)
+  Q: Yes, Taiwan gets a Chinese language pair.
+  CTX: Answer: TW holds a ZH language pair.
+[2026-12-02] (reported; RESEARCH,VERIFY,PROCESS,EVIDENCE; id=PR #253 owner statements; unit=S3; src=sessions/session_2026-12-02-ccr-ca753641-j4c63c.md:4)
+  Q: Its owner statements (more searches per run, log every refusal, denial and hand edit, evidence is never refused for lacking a classification) were taken as binding on contact (rule 0).
+  CTX: Owner statements carried by PR #253: more searches per run; log every refusal, denial and hand edit; evidence never refused for lacking a classification.
+[2026-12-04] (ruling; LANGUAGE,SCOPE; id=Owner answers 2026-12-02 — UN stays in scope, ISO is English and French only, Arabic and Russian are ignored; unit=OM-12; src=owner-messages-2026-12.txt:603)
+  Q: UN is IN scope. ISO has a language pair with English and French. Ignore Arabic and Russian.
+  CTX: Scope of UN and ISO language pairs.
+[2026-12-04] (instruction; LANGUAGE,SCOPE; id=None; unit=OM-12; src=owner-messages-2026-12.txt:606)
+  Q: Correct jurisdiction-philosophy.
+  CTX: Fix the jurisdiction-philosophy document.
+[2026-12-04] (correction; LANGUAGE,SCOPE; id=Owner statement 2026-12-02 — Taiwan is Chinese; unit=OM-12; src=owner-messages-2026-12.txt:612)
+  Q: tw does NOT sit under china. it just uses Chinese for language
+  CTX: Taiwan is its own jurisdiction, with Chinese as its language.
+[2026-12-04] (answer; LANGUAGE,SCOPE; id=Owner answer 2026-12-02 — Taiwan (TW) gets a Chinese language pair; unit=OM-12; src=owner-messages-2026-12.txt:615)
+  Q: Yes, Taiwan gets a Chinese language pair.
+  CTX: Answer on giving Taiwan a Chinese language pair.
+[~2026-12-04] (reported; RESEARCH,DETERMINE; id=OD-126; unit=S3; src=sessions/session_2026-12-02-ccr-ca753641-j4c63c.md:14)
+  Q: Parameter 13 outcomes under OD-126 are on GAP-070's amendments.
+  CTX: OD-126 governs parameter 13 outcomes in the batch on parameters 12 and 13.
+[2026-12-06] (instruction; RESEARCH,PROCESS; id=None; unit=OM-12; src=owner-messages-2026-12.txt:642)
+  Q: Session start. Perform comprehensive research on visual aids/wayfinding as per pipeline process
+  CTX: Opening instruction for visual aids and wayfinding research.
+[2026-12-06] (correction; RESEARCH,LANGUAGE; id=None; unit=OM-12; src=owner-messages-2026-12.txt:645)
+  Q: Perform work. These are not research blockers. You just have to search the subject across languages and jurisdictions then dynamically populate parameters accordingly
+  CTX: Missing parameters or terms in base are not research blockers; search the subject across languages and jurisdictions and populate parameters dynamically.
+[2026-12-06] (instruction; RESEARCH,PROCESS; id=None; unit=OM-12; src=owner-messages-2026-12.txt:648)
+  Q: Just keep doing more research. We don't need to resolve judgment questions at this stage
+  CTX: Keep researching; judgment questions wait. Same message at line 999 in the acoustics session.
+[2026-12-06] (instruction; RESEARCH,PROCESS; id=None; unit=OM-12; src=owner-messages-2026-12.txt:651)
+  Q: Session start. Perform comprehensive research as per pipeline process
+  CTX: Opening instruction for a comprehensive research session.
+[2026-12-06] (correction; RESEARCH,LANGUAGE,DB; id=None; unit=OM-12; src=owner-messages-2026-12.txt:654)
+  Q: There are no blockers. You can perform research even if there are not already populated parameters or terms in base so long as you have access to the search term requested and therefore you search for that across languages and jurisdictions systematically then dynamically populate parameters as you find stuff
+  CTX: No blockers: research may proceed without parameters or terms in base; populate them dynamically.
+[2026-12-06] (answer; RESEARCH,SCOPE; id=None; unit=OM-12; src=owner-messages-2026-12.txt:789)
+  Q: Ramp parameters (Recommended)
+  CTX: Choice picked from options offered in the session (option text only; quoted in compaction summary).
+[2026-12-06] (instruction; RESEARCH,PROCESS; id=None; unit=OM-12; src=owner-messages-2026-12.txt:835)
+  Q: Session start. Perform comprehensive research on acoustics as per pipeline process.
+  CTX: Opening instruction for acoustics research.
+[2026-12-06] (correction; RESEARCH,LANGUAGE,DB; id=None; unit=OM-12; src=owner-messages-2026-12.txt:838)
+  Q: Perform work. You can retroactively resolve source_slug_links or bypass it entirely as it is not a research blocker. You just have to search for items like room-acoustic-performance across languages and jurisdictions then dynamically populate parameters accordingly
+  CTX: source_slug_links is not a research blocker; search items across languages and jurisdictions.
+[~2026-12-06] (reported; RESEARCH,LANGUAGE,MODEL; id=None; unit=S3; src=sessions/session_2026-12-06-acoustics-research.md:4)
+  Q: The owner's instruction was to search room-acoustic performance across languages and jurisdictions and populate parameters from what is found; `source_slug_links` was declared not a blocker.
+  CTX: Owner's instruction for the room-acoustic batch: search across languages and jurisdictions, populate parameters; source_slug_links not a blocker.
+[2026-12-07] (reported; LANGUAGE,TERMS; id=2026-12-07 owner statement; unit=H2; src=commit-messages-owner.txt:21751)
+  Q: record owner statement preferring hyphenated relationship terms to coined words
+  CTX: Hyphenated relationship terms over coined words
+[2026-12-14] (reported; LANGUAGE,SCOPE; id=2026-12-14 correction; unit=H2; src=commit-messages-owner.txt:21947)
+  Q: The 2026-12-14 (fourth) entry read the owner's "all languages to exist for all specifications" as every specification rendered in every language. The owner corrected it in session
+  CTX: Recorder misread owner; owner corrected: book in English, research in every listed jurisdiction language
+[2026-12-14] (ruling; RESEARCH,EVIDENCE; id=Owner answers 2026-12-14 (second)/(third); unit=G1; src=governance/tier-system.md:73)
+  Q: is a call for targeted research as well as for mining connections
+  CTX: What an absence of connection triggers
+[2026-12-14] (answer; LANGUAGE,DETERMINE; id=Owner answers 2026-12-14 (fourth) — rigour for the solid circle; no priority for English; co-researchers as in academia; determination works from synthesis (OD-144 to OD-147); unit=OM-12; src=owner-messages-2026-12.txt:1123)
+  Q: English is not to be prioritized, ie a foreign language can decide an answer before English exists--and I expect all languages to exist for all specifications.
+  CTX: Answer on English priority and language coverage per specification.
+[2026-12-14] (correction; LANGUAGE,RESEARCH,RENDER; id=Owner answers 2026-12-14 (fourth) — rigour for the solid circle; no priority for English; co-researchers as in academia; determination works from synthesis (OD-144 to OD-147); unit=OM-12; src=owner-messages-2026-12.txt:1126)
+  Q: No, the project is presented in English. What I mean is that I expect our research for every topic to have been performed in all listed jurisdiction languages and accordingly for our evidence to have rows that may not be English
+  CTX: Clarifies that the book is in English but research must cover all listed languages and evidence rows may be non-English.
+[2026-12-14] (answer; RESEARCH,LANGUAGE,SCOPE; id=Owner answers 2026-12-14 — the ten open questions of the all-direction pipeline design (answer 1); unit=OM-12; src=owner-messages-2026-12.txt:1405)
+  Q: 1 only where there is literature, and we have a set of jurisdictions/languages to prioritize
+  CTX: Design question 1 (question text not in slice): where a term is researched.
+[2026-12-14] (answer; LANGUAGE,VERIFY,DB; id=Owner answers 2026-12-14 — the ten open questions of the all-direction pipeline design (answer 2); unit=OM-12; src=owner-messages-2026-12.txt:1406)
+  Q: 2 we will note in database column if human reviewed, but for now we will bypass this and accept machine translation
+  CTX: Design question 2: translation review.
+[2026-12-14] (answer; RESEARCH; id=Owner answers 2026-12-14 — the ten open questions of the all-direction pipeline design (answer 4); unit=OM-12; src=owner-messages-2026-12.txt:1408)
+  Q: 4 stops finding anything new
+  CTX: Design question 4: when research on a cell ends.
+[2026-12-14] (answer; LANGUAGE,SCOPE; id=Owner answers 2026-12-14 — the ten open questions of the all-direction pipeline design (answer 10); unit=OM-12; src=owner-messages-2026-12.txt:1414)
+  Q: 10 yes to both. almost always the country is the jurisdiction
+  CTX: Design question 10: jurisdiction for studies and codes.
+[2026-12-14] (answer; LANGUAGE,DETERMINE; id=OD-145; unit=P1; src=pr-corpus.txt:11475)
+  Q: English holds no priority and a foreign-language figure may decide an answer (OD-145)
+  CTX: Owner answer 2026-12-14 (fourth)
+[2026-12-14] (answer; RESEARCH,LANGUAGE,SCOPE; id=Owner answers 2026-12-14 (question 1); unit=L6; src=references/project-standards.md:9772)
+  Q: 1 only where there is literature, and we have a set of jurisdictions/languages to prioritize
+  CTX: Answer 1: research a term in a language or jurisdiction only where literature exists; priority set orders the work.
+[2026-12-14] (answer; LANGUAGE,VERIFY,DB; id=Owner answers 2026-12-14 (question 2); unit=L6; src=references/project-standards.md:9773)
+  Q: 2 we will note in database column if human reviewed, but for now we will bypass this and accept machine translation
+  CTX: Answer 2: note in a column whether a human reviewed translation; for now accept machine translation.
+[2026-12-14] (answer; RESEARCH; id=Owner answers 2026-12-14 (question 4); unit=L6; src=references/project-standards.md:9775)
+  Q: 4 stops finding anything new
+  CTX: Answer 4: when research on a term ends: when further searching stops finding anything new.
+[2026-12-14] (answer; LANGUAGE,SCOPE; id=Owner answers 2026-12-14 (question 10); unit=L6; src=references/project-standards.md:9781)
+  Q: 10 yes to both. almost always the country is the jurisdiction
+  CTX: Answer 10: jurisdiction recorded for research studies as well as codes; country is almost always the jurisdiction.
+[2026-12-14] (ruling; LANGUAGE,RESEARCH; id=Owner answers 2026-12-14 (fourth) (OD-145); unit=L6; src=references/project-standards.md:9958)
+  Q: English is not to be prioritized, ie a foreign language can decide an answer before English exists--and I expect all languages to exist for all specifications.
+  CTX: No priority for English in research or judgment; foreign language evidence can decide an answer; later clarified at 9977.
+[2026-12-14] (correction; LANGUAGE,RENDER,RESEARCH; id=Owner answers 2026-12-14 (fourth) correction; unit=L6; src=references/project-standards.md:9977; SUPERSEDES=recorder's reading 2 of the same entry (specification rendered in every language))
+  Q: No, the project is presented in English. What I mean is that I expect our research for every topic to have been performed in all listed jurisdiction languages and accordingly for our evidence to have rows that may not be English
+  CTX: Corrects recorder's reading that a specification is rendered in every language: the book is English; research is in all listed jurisdiction languages.
+[~2026-12-14] (statement; LANGUAGE,SCOPE; id=R-table (traces); unit=W2; src=workplan/2026-12-14-all-direction-pipeline-design.md:264)
+  Q: "across languages and jurisdictions"
+  CTX: R2: each term researched across languages and jurisdictions.
+[~2026-12-14] (statement; RESEARCH,VERIFY; id=R-table (traces); unit=W2; src=workplan/2026-12-14-all-direction-pipeline-design.md:265)
+  Q: "perform research and record evidence with academic rigour"
+  CTX: R3: research done with academic rigour.
+[~2026-12-14] (statement; LANGUAGE,DB; id=R-table (traces); unit=W2; src=workplan/2026-12-14-all-direction-pipeline-design.md:268)
+  Q: "the base has to record all the translation work for me"
+  CTX: R6: translation work recorded in the base.
+[~2026-12-14] (statement; LANGUAGE; id=R-table (traces); unit=W2; src=workplan/2026-12-14-all-direction-pipeline-design.md:268)
+  Q: "we need to actually also translate the stuff from other languages so that i can actually see it"
+  CTX: R6: why non-English text is translated.
+[~2026-12-14] (statement; LANGUAGE,PROCESS; id=R-table (traces); unit=W2; src=workplan/2026-12-14-all-direction-pipeline-design.md:268)
+  Q: "translation runs before judgment"
+  CTX: R6: ordering of translation relative to judgment.

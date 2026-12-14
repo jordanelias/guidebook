@@ -45,7 +45,7 @@ The categorisation also tracks delegation gradient: doctrinal decisions are typi
 | Code | Delegation | Meaning |
 |---|---|---|
 | DG-NON | Non-delegable | The project owner alone. Other agents (Sonnet, Opus, contributors) propose; the project owner decides. |
-| DG-REVIEW | Delegable with review | An agent decides; the project owner reviews before the decision is treated as canonical. The review may be batched (multiple decisions reviewed together) or per-decision. |
+| DG-REVIEW | Delegable with review | An Opus-class-or-above agent decides under the owner's delegation (2026-11-25; 2026-12-02: "Just log decisions for my future vetting"), logged with status and check lines in the ledger; the owner vets later and may reverse it. |
 | DG-AUTO | Delegable / automatic | An agent decides; no review gate. Decision is logged; surfaces for review only if a downstream check flags inconsistency. |
 
 ### 2.2 Default delegation by category
@@ -141,7 +141,7 @@ Where:
 | `effort_level` | per `references/effort-guide.md`; `none` with `human` | Yes |
 | `reasoning_modifier` | `synth`, `arbitrate`, `extract`, `format`, `route`, `none` | Yes |
 
-**A tier names a class, never a version.** Write `opus`, not "Opus 4.6"; `sonnet`,
+**A model tier names a class, never a version.** Write `opus`, not "Opus 4.6"; `sonnet`,
 not "Sonnet 4.7". A version pin dates the moment it is written, and a rule pinned to
 a retired number reads as excluding the model that replaced it — which is how a
 routing floor silently becomes a routing ceiling. Any version number encountered in

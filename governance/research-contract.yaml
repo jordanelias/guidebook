@@ -66,8 +66,9 @@ rules:
     enforcer: R1
     resolution: >-
       CORRECTED 2026-08-01. Both prior copies said "Co-1/Co-2". The cited source is
-      "Step 1 - Co-1 / Tier 2 / Co-2 pass (first; no exceptions)", where Tier 2 in
-      this pass means disability-led NGO/advocacy publication, retrieved directly
+      "Step 1 - Co-1 / Tier 2 / Co-2 pass (first; no exceptions)", where T2 is the
+      ladder's T2 (`governance/tier-system.md` §1), a disability organisation's
+      restatement of a norm included (owner, 2026-12-07), retrieved directly
       from publication pages in native-language terms. Dropping T2 narrowed a
       three-part obligation to two parts in the text injected into every session.
       Restored to the source.
@@ -116,8 +117,8 @@ rules:
     phase: while-searching
     title: "Combinatorial dimension"
     hook: >-
-      Cross slug x EVERY lens: identity / access-need / ICF (D-0170, the medical lens deleted by the owner 2026-11-16). NOT (item x population) - the item layer was deleted 2026-09-01, and base_taxonomy_identity is ONLY the identity lens, so framing on it alone is the traversal D-0184 rejected. THE KEY IS RULED: a cell is parameter_id (base_parameters) x at least one of the three lens columns - subject ruled 2026-08-26, lens ruled 2026-08-28 as relaxed by D-0182.
-    anchor: "governance/conceptual-model.md; governance/functional-taxonomy.md; specifications"
+      Cross slug x EVERY lens: identity / access-need / ICF (D-0170, the medical lens deleted by the owner 2026-11-16). NOT (item x population) - the item layer was deleted 2026-09-01, and base_taxonomy_identity is ONLY the identity lens, so framing on it alone is the traversal D-0184 rejected. THE KEY IS RULED: a parameter-by-disability-lens is parameter_id (base_parameters) x at least one of the three disability-lens columns - subject ruled 2026-08-26, lens ruled 2026-08-28 as relaxed by D-0182.
+    anchor: "governance/glossary.md; specifications"
     enforcer: R4
 
   - id: R5
@@ -254,10 +255,10 @@ rules:
       (b) IMPOSSIBLE: since the owner ruling of 2026-09-01 emptied `items`,
       db.py:2383 refuses every add-jurisdictional-value call on the FK existence
       check, so a session obeying this hook meets a hard refusal with no route
-      forward. The table now holds 0 rows.
+      forward. The table held 0 rows on 2026-09-02.
       RE-POINTED 2026-09-02, same day. The first correction sent code values to
       search_candidates because at that hour no lawful home existed. The owner then
-      ruled the 83 archived leads restored as `research_code_leads` (migration 066,
+      ruled the archived leads restored as `research_code_leads` (migration 066,
       D-0185), which IS the home: jurisdiction and standard_name mandatory, a clause
       column for R3's locator, and no DOI column at all. Write them with
       `db.py add-code-lead`. search_candidates remains correct for an off-slug or
@@ -277,9 +278,10 @@ rules:
     phase: while-searching
     title: "A zero-yield search must say why"
     hook: >-
-      A zero-yield search is evidence of ABSENCE only if the query was well-formed.
-      PubMed AND-chains every term: say query-shape failure vs wrong index vs
-      genuine absence.
+      A zero-yield search is evidence of ABSENCE only if the query was well-formed,
+      and only once every listed language-jurisdiction pair is exhausted; until then
+      it is a call for more research (owner, 2026-12-14). PubMed AND-chains every
+      term: say query-shape failure vs wrong index vs genuine absence.
     anchor: "skills/multilingual-research_SKILL.md; search_executions.findings_note"
     enforcer: R14
 

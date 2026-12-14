@@ -3,7 +3,7 @@ name: prose-style-checker
 description: >
   Audit and rewrite guidebook text to conform to the project prose register: soft imperative
   subjunctive ("to be", "to provide"), descriptive headings (no values in headings), qualitative
-  sequencing (Ideal → Best Practice → Acceptable → Minimum) at item level, concise evidentiary
+  sequencing (best practice (ideal, most accommodating) → most common practice → minimum) at item level, concise evidentiary
   sentences, defined terms glossed or located in their instrument, no hedging. ALWAYS use this
   skill when asked to: check writing style, audit prose
   register, fix hedging language, rewrite for concision, apply style rules, enforce subjunctive
@@ -50,7 +50,7 @@ Descriptive only. Values, ranges, and thresholds belong in the specification tex
 
 ### Qualitative Sequencing
 At item level, where multiple tiers of provision exist, sequence as:
-**Ideal → Best Practice → Acceptable → Minimum**
+**Best practice (ideal, most accommodating) → most common practice → minimum** (glossary)
 
 Not all tiers are required for every item. Use only the tiers that apply.
 Do not label tiers with those exact words unless the guidebook uses them explicitly — sequence the content in that order and let the reader infer the gradient.

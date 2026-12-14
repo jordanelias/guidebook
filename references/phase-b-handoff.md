@@ -256,4 +256,4 @@ For any piece of content on the website:
 - Retired references: mark `status: RETIRED`, never delete
 - BPC Key sources tables remain source of truth for per-file context; registry is the global join layer
 
-> **Pointer corrected 2026-08-23.** `references/global-reference-registry.md` and its `.json` twin were deleted. Citation records now live in `evidence_sources`; identifiers live in `source_locators`, joined on `ref_id`. Owner directive: citation data stored in `.md` is to be recorded in a table.
+> **Pointer corrected 2026-08-23.** `references/global-reference-registry.md` and its `.json` twin were deleted. Citation records now live in `evidence_sources`; identifiers live in `source_locators`, joined on `ref_id`.
