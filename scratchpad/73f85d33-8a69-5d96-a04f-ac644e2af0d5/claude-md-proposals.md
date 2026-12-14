@@ -58,3 +58,13 @@ Rests on the two ledger entries named above; the migration route and the log fil
 ## 7. Added after the v10_15 work
 
 - CLAUDE.md §7 ("PI versioning is intentional") says the live file is the one `sort -V | tail -1` names. `scripts/generate/context_map.py` (near line 221) uses a plain `sorted()`, so `governance/context-map.yaml`'s `live_project_instructions` resolves to v10_9, not the highest version. The bug is in the script, not in CLAUDE.md; either fix the script to a version-aware sort (smallest change) or add one clause to the §7 bullet naming the context map as a known reader that disagrees. Recommendation: fix the script. Found by the v10_15 agent, not yet verified here.
+
+## 8. Added after the glossary distillation
+
+CLAUDE.md lines the distilling agent would change (each to be checked against the glossary entry named):
+
+- §6, "takes three lens columns": bare "lens"; the thirteenth entry of 2026-12-07 makes it "disability-lens".
+- §6, "**T2** synthesis" and "**T3** grey primary": narrower than `governance/tier-system.md` section 1 (see the glossary's T2/T3 entry; filing as `standard_eb`/`national` is the recorder's reading).
+- §3 stage table, evidence row "What was admitted": in tension with the owner's 2026-11-28 statement that judgment determines what is admissible (glossary section 7, the evidence/admission item).
+
+Doctrine files it found stale and did not edit (owner's decision; not CLAUDE.md): `governance/tier-system.md` section 5 last line ("Until T-117 lands"; migration 168 landed it) and section 8 (grey-only as `pending`); `governance/mission-and-epistemics.md` commitment 5 and its marker text; `governance/evidence-architecture.md` (T4-only at ○).
