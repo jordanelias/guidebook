@@ -693,3 +693,8 @@ Each is meant to be run on a scratch copy of the database.
    rule.
 10. **Jurisdiction of academic work.** Is jurisdiction recorded and shown for research studies (where the study was
     done), or only for codes? This affects whether a reader can see that a value comes from one country's setting.
+
+**Answered 2026-12-14.** The owner's answers to these questions are recorded in `references/project-standards.md`
+(`grep -n -F "Owner answers 2026-12-14" references/project-standards.md`) and win over this design wherever they
+differ. Answer 3 in particular changes the specification card and section 2.6: a determination is "not so much a strict
+computation as a contextual adjudication", vetted by the owner. Question 6 is still open.

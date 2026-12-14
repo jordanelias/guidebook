@@ -9763,3 +9763,34 @@ Readings, each the recorder's and unratified:
 CONDITION: any session designing, building or checking the pipeline as a whole.
 ACTION: (1) Read this statement as part of the pipeline's premise. (2) Build nothing from the design without the owner's word. (3) Treat every [ASSUMPTION] above as unratified.
 DATE: 2026-12-14 — owner statement, in session.
+
+
+## Owner answers 2026-12-14 — the ten open questions of the all-direction pipeline design
+
+Given in the same session as the two entries above, in reply to section 6 of `workplan/2026-12-14-all-direction-pipeline-design.md` (an Opus agent's design, unratified). Recorded on contact per `CLAUDE.md` rule 0. The owner's words, verbatim, numbered as the questions were:
+
+> 1 only where there is literature, and we have a set of jurisdictions/languages to prioritize
+> 2 we will note in database column if human reviewed, but for now we will bypass this and accept machine translation
+> 3 it depends on what the specifications are? it's not so much a strict computation as a contextual adjudication, which means I will likely be the one vetting everything you do for accuracy at final stage
+> 4 stops finding anything new
+> 5 that's tier 4/5/6, so just a weaker grade figure
+> 6 what you say here is unclear
+> 7 this needs reasoned Opus judgment, and it needs to extend for many that are not explicitly mentioned for a specification
+> 8 yes
+> 9 side by side as it's contextual/conditional
+> 10 yes to both. almost always the country is the jurisdiction
+
+Readings, each the recorder's and unratified:
+1. **Scope.** A term is researched in a language or jurisdiction only where literature on it exists there, and the owner's priority set of jurisdictions and languages orders the work. [ASSUMPTION: the priority set is the P1+P2+P3 set already recorded (ledger 2026-10-30, item 7). OPEN: how "there is literature" is established for a pair, and whether a pair left out records why, so that an unsearched pair is not read as absence of evidence.]
+2. **Translation.** Machine translation is accepted for now. Whether a person reviewed a translation is recorded in a column: `translations.reviewed_by_kind` already holds `person`, `model` or `tool`, so nothing is built for this answer.
+3. **Determination.** "not so much a strict computation as a contextual adjudication", which the owner will likely vet for accuracy at the final stage. This touches the rule that a determination is computed, not written (`CLAUDE.md` §6, owner 2026-09-09), the glossary's **specification and determination**, and the design's specification card and section 2.6. [OPEN: how far it reaches. The owner's "it depends on what the specifications are" leaves open whether some determinations stay computed (for example a single measured quantity) while others are adjudicated, and whether an adjudicated one is written by an Opus-class model with its reasons recorded. Put to the owner on 2026-12-14; until answered, `CLAUDE.md` §6 is not edited and no determination is written by hand.]
+4. **When research ends.** Research on a cell ends when further searches stop finding anything new (saturation), not after a fixed set of searches.
+5. **Regulatory-only parameters.** A parameter only codes and standards speak to receives a figure with the weaker grade of tiers 4 to 6 (the ◐ or ○ marker, `governance/tier-system.md` §5), not an empty determination.
+6. **Provisions.** The owner found the question unclear; it is put again in plain words on 2026-12-14. No answer yet.
+7. **Identity, access-need and ICF mapping.** Each mapping rests on a reasoned Opus-class judgment, and the mapping extends to the many identities, needs and codes a specification does not name explicitly. [ASSUMPTION: the owner's batch review of proposed triples (owner statement 2026-11-20, second) still stands; the answer says who reasons, not that review stops.]
+8. **Keeping source copies.** Full copies of retrieved sources may be kept privately, so that verification can be re-run. This narrows the owner statement of 2026-11-06 (fifth) ("log where a large source was retrieved from; do not commit the file"). [OPEN: where the private copies live. "Privately" is read as outside the committed repository; the fifth statement's rule against committing large files stands until the owner says otherwise.]
+9. **Opposed needs between groups.** Shown side by side, because the answer is contextual and conditional; no shared-space value is computed.
+10. **Jurisdiction.** Recorded for research studies (where the study was done) as well as for codes; the country is almost always the jurisdiction.
+CONDITION: any session building or running research, translation, the crosswalk, specification or render, or reading the design file.
+ACTION: (1) Carry out answers 2, 4, 5, 9 and 10 as given. (2) Ask the owner the reach of answer 3, and put question 6 again in plain words. (3) Treat every [ASSUMPTION] and [OPEN] above as unratified. (4) Read the design's premise cards through these answers: where a card differs, these answers win.
+DATE: 2026-12-14 — owner answers, in session.
