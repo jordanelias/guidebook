@@ -233,7 +233,7 @@
   {
     "ref_id": "T3-022",
     "n": 22,
-    "status": "VERIFIED-WITH-CORRECTION",
+    "status": "VERIFIED",
     "doi": null,
     "pmid": null,
     "grey": true,
@@ -288,7 +288,7 @@
   {
     "ref_id": "T3-027",
     "n": 27,
-    "status": "VERIFIED-WITH-CORRECTION",
+    "status": "VERIFIED",
     "doi": null,
     "pmid": null,
     "grey": true,
@@ -310,7 +310,7 @@
   {
     "ref_id": "T3-029",
     "n": 29,
-    "status": "VERIFIED-WITH-CORRECTION",
+    "status": "VERIFIED",
     "doi": "required",
     "pmid": null,
     "grey": true,
@@ -343,7 +343,7 @@
   {
     "ref_id": "T3-032",
     "n": 32,
-    "status": "VERIFIED-WITH-CORRECTION",
+    "status": "VERIFIED",
     "doi": null,
     "pmid": null,
     "grey": false,
@@ -354,7 +354,7 @@
   {
     "ref_id": "T3-033",
     "n": 33,
-    "status": "VERIFIED-WITH-CORRECTION",
+    "status": "VERIFIED",
     "doi": null,
     "pmid": null,
     "grey": false,
@@ -365,7 +365,7 @@
   {
     "ref_id": "T3-034",
     "n": 34,
-    "status": "VERIFIED-WITH-CORRECTION",
+    "status": "VERIFIED",
     "doi": null,
     "pmid": null,
     "grey": true,
@@ -376,7 +376,7 @@
   {
     "ref_id": "T3-035",
     "n": 35,
-    "status": "VERIFIED-WITH-CORRECTION",
+    "status": "VERIFIED",
     "doi": null,
     "pmid": null,
     "grey": true,
@@ -387,7 +387,7 @@
   {
     "ref_id": "T3-036",
     "n": 36,
-    "status": "VERIFIED-WITH-CORRECTION",
+    "status": "VERIFIED",
     "doi": null,
     "pmid": null,
     "grey": false,
@@ -431,7 +431,7 @@
   {
     "ref_id": "T3-040",
     "n": 40,
-    "status": "VERIFIED-WITH-CORRECTION",
+    "status": "VERIFIED",
     "doi": "10.1016/j.apergo.2014.08.011",
     "pmid": null,
     "grey": false,
@@ -598,7 +598,7 @@
   {
     "ref_id": "T3-054",
     "n": 54,
-    "status": "VERIFIED-WITH-CORRECTION",
+    "status": "VERIFIED",
     "doi": null,
     "pmid": null,
     "grey": true,
@@ -620,7 +620,7 @@
   {
     "ref_id": "T3-056",
     "n": 56,
-    "status": "VERIFIED-WITH-CORRECTION",
+    "status": "VERIFIED",
     "doi": "10.1016/j.dhjo.2017.04.007",
     "pmid": null,
     "grey": false,
@@ -635,7 +635,7 @@
   {
     "ref_id": "T3-057",
     "n": 57,
-    "status": "VERIFIED-WITH-CORRECTION",
+    "status": "VERIFIED",
     "doi": "required",
     "pmid": null,
     "grey": true,
@@ -694,7 +694,7 @@
   {
     "ref_id": "T3-062",
     "n": 62,
-    "status": "VERIFIED-WITH-CORRECTION",
+    "status": "VERIFIED",
     "doi": null,
     "pmid": null,
     "grey": true,
@@ -705,7 +705,7 @@
   {
     "ref_id": "T3-063",
     "n": 63,
-    "status": "VERIFIED-WITH-CORRECTION",
+    "status": "VERIFIED",
     "doi": null,
     "pmid": null,
     "grey": true,
@@ -775,7 +775,7 @@
   {
     "ref_id": "T3-069",
     "n": 69,
-    "status": "VERIFIED-WITH-CORRECTION",
+    "status": "VERIFIED",
     "doi": "required",
     "pmid": null,
     "grey": true,
@@ -1010,7 +1010,7 @@
   {
     "ref_id": "T3-090",
     "n": 90,
-    "status": "VERIFIED-WITH-CORRECTION",
+    "status": "VERIFIED",
     "doi": null,
     "pmid": "36742289",
     "grey": true,
@@ -1021,7 +1021,7 @@
   {
     "ref_id": "T3-091",
     "n": 91,
-    "status": "VERIFIED-WITH-CORRECTION",
+    "status": "VERIFIED",
     "doi": null,
     "pmid": null,
     "grey": true,
@@ -1142,7 +1142,7 @@
   {
     "ref_id": "T3-102",
     "n": 102,
-    "status": "VERIFIED-WITH-CORRECTION",
+    "status": "VERIFIED",
     "doi": null,
     "pmid": null,
     "grey": true,
@@ -1153,7 +1153,7 @@
   {
     "ref_id": "T3-103",
     "n": 103,
-    "status": "VERIFIED-WITH-CORRECTION",
+    "status": "VERIFIED",
     "doi": null,
     "pmid": null,
     "grey": true,
@@ -1205,7 +1205,7 @@
   {
     "ref_id": "T3-107",
     "n": 107,
-    "status": "VERIFIED-WITH-CORRECTION",
+    "status": "VERIFIED",
     "doi": null,
     "pmid": null,
     "grey": true,
@@ -1319,7 +1319,7 @@
   {
     "ref_id": "T3-117",
     "n": 117,
-    "status": "VERIFIED-WITH-CORRECTION",
+    "status": "VERIFIED",
     "doi": "required]",
     "pmid": null,
     "grey": true,
@@ -1330,7 +1330,7 @@
   {
     "ref_id": "T3-118",
     "n": 118,
-    "status": "VERIFIED-WITH-CORRECTION",
+    "status": "VERIFIED",
     "doi": "required]",
     "pmid": null,
     "grey": true,
@@ -1341,7 +1341,7 @@
   {
     "ref_id": "T3-119",
     "n": 119,
-    "status": "VERIFIED-WITH-CORRECTION",
+    "status": "VERIFIED",
     "doi": null,
     "pmid": null,
     "grey": true,
@@ -1508,7 +1508,7 @@
   {
     "ref_id": "T3-133",
     "n": 133,
-    "status": "VERIFIED-WITH-CORRECTION",
+    "status": "VERIFIED",
     "doi": null,
     "pmid": null,
     "grey": true,
@@ -1578,7 +1578,7 @@
   {
     "ref_id": "T3-139",
     "n": 139,
-    "status": "VERIFIED-WITH-CORRECTION",
+    "status": "VERIFIED",
     "doi": null,
     "pmid": null,
     "grey": true,
@@ -1863,7 +1863,7 @@
   {
     "ref_id": "T3-164",
     "n": 164,
-    "status": "VERIFIED-WITH-CORRECTION",
+    "status": "VERIFIED",
     "doi": null,
     "pmid": null,
     "grey": true,
