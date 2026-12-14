@@ -9794,3 +9794,23 @@ Readings, each the recorder's and unratified:
 CONDITION: any session building or running research, translation, the crosswalk, specification or render, or reading the design file.
 ACTION: (1) Carry out answers 2, 4, 5, 9 and 10 as given. (2) Ask the owner the reach of answer 3, and put question 6 again in plain words. (3) Treat every [ASSUMPTION] and [OPEN] above as unratified. (4) Read the design's premise cards through these answers: where a card differs, these answers win.
 DATE: 2026-12-14 — owner answers, in session.
+
+
+## Owner statement 2026-12-14 (third) — Opus or Fable resolves the open issues
+
+Given in the same session, in reply to the two questions put after "Owner answers 2026-12-14" (the reach of answer 3, and question 6 put again) and the open points of that entry. Quoted verbatim: "opus or fable to resolve the issues identified for me based upon high level rulings and doctrine etc"
+ACTION: (1) An Opus-class or Fable adjudicator resolves the open points of "Owner answers 2026-12-14" and the question of the project skeleton, from the owner's rulings and doctrine, under the convention of 2026-11-12 (status and check lines per id); a different instance checks each resolution before its check line reads confirmed (owner statements 2026-11-25 (sixth), ACTION (1)). (2) What the rulings and doctrine cannot settle is referred back, not resolved. (3) The resolutions are logged for the owner's vetting.
+DATE: 2026-12-14 — owner statement, in session.
+
+
+## Owner answer 2026-12-14 — question 6: a provision is graded like everything else, by the evidence tier of its sources (OD-137)
+
+Given in the same session, after question 6 of "Owner answers 2026-12-14" was put again in plain words (does a provision get a graded recommendation, or is only what its sources say presented, each graded). Quoted verbatim: "a provision gets graded based upon the source of its evidence like all others? the grading is just the evidence tier for sources"
+OD-137 STATUS: ANSWERED BY THE OWNER
+
+Readings, each the recorder's and unratified:
+1. **A provision carries a grade as a figure does**, and the grade is the evidence tier of the sources behind it, shown with the marker of `governance/tier-system.md` §5. A provision is not left ungraded for having no number.
+2. **"The grading is just the evidence tier for sources"** states what a grade is everywhere in the book, not only for provisions. [ASSUMPTION: the owner does not here rule on whether a provision page states a recommendation (for example "provide a hearing loop") or only presents the graded statements of its sources; that rests with how a determination is made, which is OD-136.]
+CONDITION: any session recording, judging, specifying or rendering a provision.
+ACTION: (1) Grade every statement about a provision by the evidence tier of its source, as for a figure. (2) Treat the [ASSUMPTION] above as unratified.
+DATE: 2026-12-14 — owner answer, in session.
