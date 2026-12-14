@@ -12,6 +12,41 @@ This section comes first because it is meant to be used on its own: to check exi
 owner expects. It speaks of concepts and expectations, not tables or code. §1 onward is the design that follows from
 it; §5 gives the concrete, runnable form of each behaviour listed here.
 
+**Corrections 2026-12-14** (delegated resolution OD-141; each rests on owner words recorded in
+`references/project-standards.md`, headings given). The cards below are left as the blind design wrote them; where a
+card and this list differ, this list wins, and the owner's words win over both.
+1. **Determinations** (pipeline premise "computed … rather than written by a model"; Specification Purpose, "Must
+   never: Be written by a model", behaviour 1; R12 in §1; §2.6): the state and marker are computed; where context
+   decides which value is the ideal, an Opus-class-or-above model chooses by pointing at recorded figures with its
+   reason, never typing a value; the owner vets the result. "Owner answers 2026-12-14", answer 3; OD-136.
+2. **Codes and standards** (pipeline premise "without letting them stand as evidence"; Specification "Must never: let a
+   code anchor a determination"; §2.6 "T4–T6 never anchor"): a code value is evidence of a weaker grade, shown with the
+   ◐ or ○ marker. Answer 5.
+3. **Translation review** (pipeline premise "who translated and who reviewed it"; Base "Must conserve"; Evidence "hands
+   on" and "Non-English"; Judgment "Receives", "Must never: judge a passage whose translation is unreviewed",
+   "Non-English" and behaviour 1; Render "Must conserve" and behaviour 2; §3.4's "reviewed rendering" cells): machine
+   translation is accepted for now; whether a person reviewed it is recorded, not required. Translation still runs
+   before judgment. A translator still never reviews their own work (Base "Must never" and behaviour 3 stand). Answer 2.
+4. **Scope of research** (Research Purpose "for each term in each language and jurisdiction"; §3.4 research "done"):
+   only where there is literature, within the owner's priority set; research on a term in a pair ends when searches
+   stop finding anything new. Answers 1 and 4; OD-138.
+5. **The ideal** (§2.6 "the value supported by the most independent clusters"): best practice is not the most common
+   or agreed value; the ideal is the most accommodating value found unless research shows it leads to worse results.
+   "Owner rulings 2026-10-30".
+6. **Single source and disagreement** (Specification "One source: … thin-basis mark", "Contradicting sources: a
+   provisional state"; §2.6 "unresolved conflict makes the state `provisional`" and "one independent cluster … puts
+   ⚠"): a single basis is stated as single, not marked thin for that reason (an unverified basis still takes ⚠);
+   disagreement is shown, side by side where groups' needs oppose, and does not set the state ("provisional" is thin
+   evidence, OD-10). Answer 9.
+7. **Provisions** (Specification "give a provision a number" stands; §2.6 "Provisions … presented grouped"): that an
+   item is provided is the subject of its page and is not graded; each statement of how to provide it carries its
+   source's evidence tier. OD-137.
+8. **Who reviews what** (Base "Must never: leave the owner to map …"; §3.5 "The owner never reviews translations,
+   extractions or code. Nothing else needs the owner."): the owner also reviews proposed identity–need–ICF triples in
+   batches, and vets determinations at the final stage. "Owner statement 2026-11-20 (second)"; answer 3; OD-140.
+9. **Render's first screen** (§2.7): what is shown first is curated, and a row with no value is not shown; its gap is
+   stated. "Owner statements 2026-12-02 and 2026-12-04" and "Owner rulings 2026-10-30".
+
 ### (a) The pipeline premise
 
 The pipeline turns a list of terms, held in the database so the owner never has to ask for a topic, into design

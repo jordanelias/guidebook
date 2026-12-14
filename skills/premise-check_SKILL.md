@@ -35,7 +35,9 @@ returns, testable behaviours) is O for PIPELINE and STAGE runs, and its "Premise
 starting list of links. A run reuses it rather than predicting afresh, and says so. It is an agent's reading of the
 owner's words, unratified: where a card and the owner's words differ, the owner's words win, and the difference is a
 finding about the card. Run the design layer again when an owner statement changes the pipeline's or a stage's
-premise, and file the new design beside the old one.
+premise, and file the new design beside the old one; until it is run, a dated corrections block at the head of the
+design's Premises section lists each card the owner's later words change, with their ledger headings (delegated
+resolution OD-141), and a run reads the cards through it.
 
 It differs from its neighbours. `run_checks.py` tests the contract's criteria as written, and `/adversarial` attacks
 the fidelity of work just done. This skill asks whether the criteria and the machinery answer the owner's premise at

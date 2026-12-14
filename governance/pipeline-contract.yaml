@@ -279,8 +279,9 @@ stages:
   - id: opus-routing
     kind: completeness
     criterion: 'Judged synthesis text is authored at the ratified capability floor (Opus-class or above,
-      Fable included), never by a lower tier (rule #2); a determination is computed, not written (owner,
-      2026-09-09).'
+      Fable included), never by a lower tier (rule #2); a determination''s contextual choice is adjudicated at
+      the same floor by pointing at recorded figures, and its state and marker are computed (owner, 2026-09-09
+      and 2026-12-14; OD-136).'
     references: 'PI rule #2; DR-2026-06-10-synthesis-model-floor'
     check: null
 - id: specification

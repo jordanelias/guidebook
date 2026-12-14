@@ -381,8 +381,13 @@ Work from the **ICF/access-need frame with codes AND names**, never bare axis co
 umbrellas. **The crossing is JUDGMENT's output** (owner, 2026-08-27, overruling `DR-2026-08-24`
 §2.4): harvest concepts at evidence (`db.py observe-term`, verbatim and unjudged), adjudicate at
 judgment. Zero links **after judgment** is a defect. Only a model at the Opus-class-or-above floor
-(DR-2026-06-10; owner 2026-07-25: Fable included) authors judged synthesis text; a determination is
-computed, not written (owner, 2026-09-09).
+(DR-2026-06-10; owner 2026-07-25: Fable included) authors judged synthesis text or adjudicates a
+determination's contextual choice. A determination is *"not so much a strict computation as a contextual
+adjudication"* (owner, 2026-12-14; OD-136): the engine computes the state, the marker (`governance/tier-system.md`
+§5) and the most accommodating value where the rule picks one (owner, 2026-09-09); where context decides, the
+choice is made by pointing at recorded figures with the reason recorded, and no model types a value, state or
+marker. No column holds such a choice yet: one the engine's judged inputs cannot express is filed as a gap and the
+engine's answer stands. The owner vets the result on the rendered page.
 
 **Both halves of the determination's key are RULED.**
 
