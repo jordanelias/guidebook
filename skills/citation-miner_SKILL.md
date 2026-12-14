@@ -52,7 +52,7 @@ Before any mining pass, probe connector availability:
 
 ### INLINE mode (called from research skills)
 
-When multilingual-research, functional-deficit-researcher, or economics-researcher
+When multilingual-research or economics-researcher
 confirms a Tier 1–3 source:
 
 1. Calling skill passes: `(slug, local_ref_id, doi)`

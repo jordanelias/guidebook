@@ -2,12 +2,14 @@
 name: multilingual-research
 description: >
   The research stage's search method: search a topic across the language and jurisdiction pairs the
-  scope owes, in each language's own attested vocabulary, Co-1 / Tier 2 / Co-2 first, and log every
-  query as a row. ALWAYS use when researching an accessibility topic, finding international evidence,
-  searching a jurisdiction's organisations, codes or frameworks, or filling unsearched pairs. Trigger
-  on: "research", "find evidence", "what does the literature say", "international standards", "find
-  studies on", "search in <language>". It searches and logs; it admits nothing (the evidence stage
-  does) and writes no synthesis.
+  scope owes, in each language's own attested vocabulary, Co-1 / Tier 2 / Co-2 first, or bottom-up by
+  function (an ICF activity, a functional constraint, a setting), and log every query as a row. ALWAYS
+  use when researching an accessibility topic, finding international evidence, searching a
+  jurisdiction's organisations, codes or frameworks, filling unsearched pairs, or searching the
+  occupational-therapy literature by task. Trigger on: "research", "find evidence", "what does the
+  literature say", "international standards", "find studies on", "search in <language>", "bottom-up
+  search", "functional deficit", "search by function", "ICF search". It searches and logs; it admits
+  nothing (the evidence stage does) and writes no synthesis.
 ---
 **What this is.** Stage 2 of `run-pipeline` (research), as a method: where to look, in what order, in whose words,
 and what row each act leaves. The law is `governance/research-contract.yaml` (rules `R1` to `R17`, injected at
@@ -122,6 +124,33 @@ The index named is where the language's literature is listed, not a ranking.
 | IndMED | India |
 | EMRO Index Medicus · WPRIM | WHO regional indexes |
 | BASE | multilingual repositories |
+
+## Searching by function (bottom-up)
+
+Occupational-therapy literature is indexed by task and functional limitation, a finer grain than a population, so a
+search framed on a group misses intervention studies framed on a task. This route runs the other way and is logged
+the same way, with the ICF lens it covered (`log-search --icf`).
+
+- **The unit is a scenario:** an ICF activity code, a functional constraint and a setting (transferring oneself, with
+  hemiplegia, in a bathroom). Take the code and its name from `base_icf` (`python3 scripts/db.py icf-glossary`),
+  never from a list typed here; the activities and participation codes (`d`) are the ones a designer can specify
+  something for.
+- **Filter:** keep a study only if it states something a designer could build: a dimension, a clearance, a fixture, a
+  layout, a modification. For a device, the finding is the space it needs (clear floor area, reinforcement, power,
+  storage), not the device.
+- **Where:** the intervention indexes (OTseeker, PubMed, CINAHL), the practice guidelines and home-modification
+  resources of the professional bodies (the Co-2 leads below), and the assistive-technology databases. Then check, in
+  the languages where the practice tradition is strong for the task, whether the same specification appears.
+- **Compound and whole-task scenarios.** Where two constraints co-occur, search each alone and then the pair: the
+  interaction is not the sum. Where a task is a sequence (a morning routine), search the task by name as well as its
+  constituent codes: adjacency and sequence appear only at that level. Where nothing addresses the combination,
+  record the absence (`--absence-class`); the project's own reasoning about an interaction is not Co-2 and not
+  evidence, and a relationship with no source is a gap (`add-gap`).
+- **No group is assigned at collection.** What the source says is harvested as written (`observe-term`); which
+  identities, needs and ICF codes a figure serves is judged at judgment (`run-pipeline` section 4), and an
+  interaction between parameters or groups is a synthesis row (`connection-discovery`,
+  `cross-population-conflict-mapper`).
+- **Stop** a setting after several consecutive scenarios return nothing new, and log each of them.
 
 ## Leads: where to start looking, by jurisdiction
 

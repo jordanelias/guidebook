@@ -41,7 +41,7 @@ Before any gap-driven mining pass, probe connector availability. The matrix in Â
 
 ### INLINE mode (called from another research skill)
 
-When `adversarial-research`, `functional-deficit-researcher`, `multilingual-research`, or `content-gap-analyzer` is operating in a gap's neighborhood:
+When `adversarial-research`, `multilingual-research`, or `content-gap-analyzer` is operating in a gap's neighborhood:
 
 1. Calling skill passes: `(gap_id)` plus any candidate sources already surfaced during its own work.
 2. This skill checks:
