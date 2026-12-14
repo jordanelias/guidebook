@@ -76,7 +76,7 @@ Per-skill effort overrides: `references/effort-guide.md`. Default: `medium` (per
 Per architecture v2.3 `<enforcement_spectrum>`. The earlier `hook-workplan-guidebook.md` referenced in v10.5–v10.9 was superseded by actual CI infrastructure; treat the workflow files themselves as the spec.
 
 **Live enforcement (level 4, blocking on push/PR):**
-- `.github/workflows/ci.yml` — 6 jobs: syntax, structure (BPC + cross-refs + thresholds), commit-msg format, schema validation, db_integrity (35 checks), governance (A10/A12/A13).
+- `.github/workflows/ci.yml` — its jobs are the keys of its `jobs:` block (`python3 -c "import yaml; print(list(yaml.safe_load(open('.github/workflows/ci.yml'))['jobs']))"`), and the checks they run are the registry's (`python3 scripts/run_checks.py --list`). Re-run these; no count is stated here (CLAUDE.md rule 7a).
 - The second workflow, retired 2026-08-01 (RV-003), held 3 blocking checks: source_slug_links duplicates, citation-mining completeness, migration reproducibility (GAP-290). They are now registry entries in `governance/check-registry.yaml` (`source_slug_links_duplicates`, `citation_mining_*`, `migration_reproducibility`), run by `ci.yml`'s `data` job.
 
 **Level 2 (audit scripts, manual or scheduled):**
@@ -98,7 +98,7 @@ To add an override later:
 <standing_rules>
 Project-specific rules. Preference-level rules (tone, logging, output format, etc.) are not restated here — they live in `userPreferences-v6.1.md`.
 
-1. **Source discipline.** Sources confirmed real. "I don't know" > invention. 2 failed searches → mark `CLOSED-DELETED`.
+1. **Source discipline.** Sources confirmed real. "I don't know" > invention. 2 failed searches → `verification_disposition = 'CLOSED'` with its `verification_closure_reason` (the status stays `UNVERIFIED`; D-0157).
 
 2. **Best-practice synthesis routing.** Sonnet does NOT write `best_practice_synthesis` — only Opus. Sonnet produces evidence inventories, reasoning-document drafts, and per-population logging; Sonnet queues for Opus synthesis per BPC rewrite workplan Phase E.2f. Existing BPCs with `opus_synthesis: false` carry a reduced-confidence warning.
 
@@ -110,7 +110,7 @@ Project-specific rules. Preference-level rules (tone, logging, output format, et
 
 6. **Canonical workplan.** Operative plan: `audits/bpc-rewrite-workplan-2026-05-11.md` (ADOPTED 2026-05-11 in session_2026-05-11h-bpc-rewrite-workplan-design, commit ce266114ef97). All work maps to its seven phases A–G. `workplan/_superseded/workplan-co0007-v4.md` is SUPERSEDED — its Stage A/B foundation work (~43 sessions) remains valid; only the content-stage scoping is replaced.
 
-   Phase ordering is STRICT SEQUENTIAL B before E. No BPC may be rewritten until its formally-linked sources have completed Phase B verification (`metadata_quality ≥ COMPLETE`; `verification_status = VERIFIED`, or `UNVERIFIED` with `verification_disposition = 'OPEN'`). Phases A and D may run in parallel with B per workplan Appendix B.
+   Phase ordering is STRICT SEQUENTIAL B before E. No BPC may be rewritten until its formally-linked sources have completed Phase B verification (`metadata_quality ≥ COMPLETE`, and eligible under rule #10's test, `is_eligible_source` in `scripts/audit_evidence_metadata.py`). Phases A and D may run in parallel with B per workplan Appendix B.
 
    Load workplan §0 (Executive summary) and §Appendix D (Decisions log) before any content task.
 
@@ -144,7 +144,7 @@ Project-specific rules. Preference-level rules (tone, logging, output format, et
 
    Validator: `scripts/validate_reasoning.py` (level 2).
 
-10. **Evidence verification gate for synthesis.** Per DR-2026-05-13, amended per DR-2026-05-18. No BPC synthesis claim may cite a source with `metadata_quality = AUTHOR-TITLE-ONLY` or `verification_status = NULL`. Required minimum: `metadata_quality ∈ {COMPLETE, COMPLETE-STATUTORY}` AND (`verification_status = VERIFIED`, or `verification_status = UNVERIFIED` with `verification_disposition = 'OPEN'`). The `COMPLETE-STATUTORY` value (introduced 2026-05-18 per DR-2026-05-18) certifies that a statutory document (standard, guideline) carries the metadata fields appropriate to its source type — issuing body, edition year, jurisdiction, and standard number or publisher — rather than the academic-publication fields (DOI, journal, page range, named authors) the unqualified `COMPLETE` requires. Both values clear the existence gate; they remain queryably distinct for audit purposes. Sources with `verification_status ∈ {UNVERIFIED-CLOSED, CLOSED-DELETED}` excluded.
+10. **Evidence verification gate for synthesis.** Per DR-2026-05-13, amended per DR-2026-05-18. No BPC synthesis claim may cite a source with `metadata_quality = AUTHOR-TITLE-ONLY` or `verification_status = NULL`. Required minimum: `metadata_quality ∈ {COMPLETE, COMPLETE-STATUTORY}` AND the source passes `is_eligible_source` in `scripts/audit_evidence_metadata.py`, which is the one statement of the verification half of this gate: read the function, not a restatement of it. The `COMPLETE-STATUTORY` value (introduced 2026-05-18 per DR-2026-05-18) certifies that a statutory document (standard, guideline) carries the metadata fields appropriate to its source type — issuing body, edition year, jurisdiction, and standard number or publisher — rather than the academic-publication fields (DOI, journal, page range, named authors) the unqualified `COMPLETE` requires. Both values clear the existence gate; they remain queryably distinct for audit purposes. (`UNVERIFIED-CLOSED` and `CLOSED-DELETED` are not statuses since D-0157, `decisions/DR-2026-08-04-verification-status-is-a-standing-not-a-history.md`; a closed search is `verification_disposition = 'CLOSED'`.)
 
     **`VERIFIED` confirms source existence, not content.** Additional content-verification by claim type:
 

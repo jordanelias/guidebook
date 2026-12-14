@@ -922,6 +922,27 @@ deferred:
 # was considered against the admission test on 2026-08-05 and failed.
 rejected:
 
+  - tokens: [UNVERIFIED-CLOSED, CLOSED-DELETED, VERIFIED-TIER-CORRECTION, VERIFIED-DOI, VERIFIED-PMID, VERIFIED-FOUNDATIONAL, VERIFIED-ATTRIBUTION-ERROR, ATTRIBUTION-ERROR, NEEDS-CLARIFICATION, DUPLICATE, NON-TIER-PRODUCT-REFERENCE]
+    reason: >-
+      The `status` values of `references/*-verified-sources.json` other than VERIFIED
+      (delegated resolution OD-137, 2026-12-14). Those files are catalogues of the
+      2026-05 verification pass, not the database: `evidence_sources` is the one home of
+      a source's standing (D-0157), and nothing reads a catalogue's `status` (the only
+      code readers, `db.py mint-term-from-catalogue` and `test_scan_contract.py`, read
+      `ref_id`). Each token records what that pass found, in its own words, and most
+      cannot be mapped to VERIFIED/UNVERIFIED without a judgment the catalogue cannot
+      support: D-0157 defines VERIFIED as "the source document itself was obtained", and
+      VERIFIED-FOUNDATIONAL, VERIFIED-DOI and VERIFIED-PMID say a work is real, or that
+      its identifier resolves, not that the document was read; mapping them to VERIFIED
+      would overclaim. DUPLICATE, NON-TIER-PRODUCT-REFERENCE and the tier/attribution
+      tokens are other kinds of fact, already stated in each entry's `note`. They fail
+      admission test 3 (a catalogue value is not wrong in context) and test 4 (telling a
+      catalogue token from a live status needs the path). VERIFIED-WITH-CORRECTION (RV-016)
+      was corrected in these files on the owner's instruction of 2026-12-14 because the
+      owner had ruled its meaning ("it's merely verified"); no such ruling covers these.
+      Promote an entry only if one of these tokens appears as a live status outside these
+      six files: `git grep -n -w -e UNVERIFIED-CLOSED -e CLOSED-DELETED -- ':(exclude)references/*-verified-sources.json'`.
+
   - tokens: [medical_code, base_taxonomy_medical, identity_medical_map, icf_medical_map, add-medical]
     reason: >-
       The medical lens was deleted by the owner on 2026-11-16 (ledger entry of that date; migration 138),
