@@ -225,8 +225,10 @@ try:
     (REF_A, SLUG_A), = q("SELECT e.ref_id, l.slug FROM evidence_sources e JOIN "
                          "source_slug_links l USING (ref_id) WHERE e.superseded_by_ref_id "
                          "IS NULL AND e.tier BETWEEN 1 AND 3 ORDER BY e.ref_id LIMIT 1")
+    # REF_B and REF_C are sources no reading has been recorded for: the cases below record their first readings.
     (REF_B,), (REF_C,) = q("SELECT ref_id FROM evidence_sources WHERE superseded_by_ref_id "
-                           "IS NULL AND ref_id <> ? ORDER BY ref_id DESC LIMIT 2", REF_A)
+                           "IS NULL AND ref_id <> ? AND ref_id NOT IN (SELECT ref_id FROM source_scans) "
+                           "ORDER BY ref_id DESC LIMIT 2", REF_A)
     TOMB = q("SELECT ref_id FROM evidence_sources WHERE superseded_by_ref_id IS NOT NULL "
              "ORDER BY ref_id LIMIT 1")
     TOMB = TOMB[0][0] if TOMB else None
@@ -2444,17 +2446,23 @@ try:
            ri and ri["route"] == "inventory" and ri["clauses"] == [r[0] for r in rows31[:1]]
            and ro and ro["route"] == "retained-text" and ro["file"].endswith("t031-full-text.txt"), (ri, ro))
     d17 = run_audit("scan_debt.py", "--reread", "--limit", "100000")
-    record("T031-17", "with the inventory and the retained text reaching every owed pair of a source read in full, "
-           "scan_debt.py --reread passes (exit 0)", d17.returncode == 0 and "PASS:" in d17.stdout,
-           d17.stdout[-600:] + d17.stderr)
     con = sqlite3.connect(DB)
     try:
-        listed = {r["ref_id"] for r in scan_debt.reread_routes(con, retrieval_log)}
+        routes17 = scan_debt.reread_routes(con, retrieval_log)
+        listed = {r["ref_id"] for r in routes17}
         unread_full = {r for (r,) in con.execute(
             "SELECT DISTINCT ref_id FROM v_scan_ledger WHERE status IN ('NOT-READ','READ-PARTIAL') AND ref_id NOT IN "
             "(SELECT ref_id FROM source_scans WHERE text_scope = 'full' AND method = 'full-read')")}
     finally:
         con.close()
+    # The copy's other pairs were read from files this run's retrieval log does not hold, so they are flagged here
+    # whatever the canonical log holds: the case is the two fixture pairs, and the exit code against the routes.
+    flag17 = {(r["ref_id"], r["parameter_id"]) for r in routes17 if r["route"] == "reread"}
+    record("T031-17", "with the inventory and the retained text reaching both fixture pairs of the source read in full, "
+           "scan_debt.py --reread flags neither, and exits 0 with PASS exactly when it flags no pair at all",
+           not flag17 & {(REF_A, P_IN), (REF_A, P_OUT)}
+           and (d17.returncode == 0 and "PASS:" in d17.stdout) == (not flag17),
+           (sorted(flag17 & {(REF_A, P_IN), (REF_A, P_OUT)}), d17.returncode, len(flag17), d17.stdout[-300:] + d17.stderr))
     record("T031-18", "a pair of a source never read in full (REF_B, read in part only; a source never read) is plain "
            "debt, never routed for a re-read",
            REF_B in unread_full and len(unread_full) > 1 and not (listed & unread_full), sorted(listed & unread_full)[:5])
@@ -2657,8 +2665,10 @@ try:
            a1.stdout[-300:] + a2.stdout[-300:])
 
     # ── G: the batch rules on the copy ───────────────────────────────────────────────
+    # The latest batch admitted wholly before the reading record: the one R16-scan grandfathers (G01).
+    R16_FROM = importlib.import_module("research_batch_dod").R16_SCAN_FROM
     B23 = q("SELECT created_by_session, COUNT(*) FROM evidence_sources GROUP BY 1 "
-            "ORDER BY MAX(created_at) DESC LIMIT 1")[0][0]
+            "HAVING MAX(created_at) < ? ORDER BY MAX(created_at) DESC LIMIT 1", R16_FROM)[0][0]
 
     def gate():
         return run("--session", B23, script="audit/research_batch_dod.py")
@@ -2675,8 +2685,9 @@ try:
            "reading", "R16-scan: PASS" in g1.stdout and "REPORTED" in g1.stdout
            and "R16-scan:" in g2.stdout and f"no catalogue-mode reading: {adm}" in g2.stdout,
            g1.stdout[-200:] + g2.stdout[-400:])
-    sha_adm = put("fixture-adm.html", b"<html><body>fixture admission text</body></html>",
-                  adm)
+    # A full-scope reading is of derived text, never of the fetched page (record-scan refuses the page).
+    put("fixture-adm.html", b"<html><body>fixture admission text</body></html>", adm)
+    sha_adm = put("fixture-adm-text.txt", b"fixture admission text", adm, derived_from="fixture-adm.html")
     attempt(scan, {"ref_id": adm, "mode": "targeted", "target_parameter_id": P["B"],
                    "text_scope": "full", "file_sha256": sha_adm, "method": "full-read"}, S)
     g3 = gate()
