@@ -9,8 +9,8 @@ description: >
   Trigger on: "evidence audit", "overclaiming check", "stratification review", "is this
   evidence strong enough", "confidence level check", "marker verification", "marker audit",
   "●/◐/○ audit", "●/○ audit".
-  DISTINCT from citation-verifier: this skill asks "does the confidence level match the evidence?"
-  Citation-verifier asks "does the citation exist?"
+  DISTINCT from verification at admission (R10, retrieval_log.py --verify-authors), which asks "does the
+  source exist and say this?": this skill asks "does the confidence level match the evidence?"
   DISTINCT from evidence-marker: this skill assesses whether the stratum is correct.
   Evidence-marker classifies and places ●/◐/○ markers.
 ---

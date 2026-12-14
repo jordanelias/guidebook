@@ -17,7 +17,7 @@ description: >
 
 **Model:** Sonnet-class + web search (required for all funding programme verification)  
 **Input:** task specification + gap register item (if research-driven) + jurisdiction scope  
-**Output:** evidence brief (YAML) → draft section text → citation-verifier pass  
+**Output:** evidence brief (YAML) → draft section text → admission through the evidence stage (`run-pipeline` section 3)  
 **Source ceiling:** 20 sources per research run. Scope gate: max 3 jurisdictions per run.
 **GitHub backend:** `jordanelias/guidebook` · `main` · Protocol → Project Instructions §GitHub API
 
@@ -97,8 +97,8 @@ economics_brief:
 Write in the project prose register (soft imperative; ≤25 words per sentence; no preamble).  
 All numeric claims carry inline citation. Unverified claims carry `[UNVERIFIED — source required]`.
 
-### Step 6 — Citation-verifier handoff
-Pass all new citations to citation-verifier before the evidence brief is closed.
+### Step 6 — Admit through the evidence stage
+Every new citation is re-retrieved and persisted before it is admitted (R9, R10; `scripts/research/retrieval_log.py`), and its bibliographic fields are set from the payload, never from memory (`run-pipeline` section 3), before the evidence brief is closed.
 
 ### Step 7 — Citation mining
 
@@ -111,7 +111,7 @@ citation_mining:
   forward_new: [N]
 ```
 
-Discovered sources at E-1/E-2 tier that pass the §Scope Boundary are added to the evidence brief and passed to citation-verifier (Step 6). E-7 tier discoveries are flagged `[PROVISIONAL]` per framing rules.
+Discovered sources at E-1/E-2 tier that pass the §Scope Boundary are added to the evidence brief and admitted as Step 6 says. E-7 tier discoveries are flagged `[PROVISIONAL]` per framing rules.
 
 ---
 

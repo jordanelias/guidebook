@@ -131,5 +131,5 @@ FROM evidence_sources
 1. Bibliography generated from SQLite — not from scanning markdown
 2. Every source must have an evidence_sources record to appear
 3. Sources without DOI are included but flagged
-4. DOI verification is citation-verifier's job — not this skill
+4. Verifying a source is the evidence stage's job, not this skill's: R10 re-retrieval at admission and `scripts/research/retrieval_log.py --verify-authors` against the logged payload (`run-pipeline` section 3)
 5. Output: markdown by default; BibTeX on request

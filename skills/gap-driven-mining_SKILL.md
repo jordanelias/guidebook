@@ -327,7 +327,7 @@ Per-session attestation requirement: when this skill writes any `gap_mining` row
 
 **Treating citation-miner and gap-driven-mining as substitutes.** Citation-miner is anchor-source-keyed (start from a confirmed source, traverse its citation network). Gap-driven-mining is gap-keyed (start from a parameter × population × outcome shortfall, search for evidence that addresses it regardless of whether it cites existing anchors). Each closes a different class of evidence-base failure. Running citation-miner on a slug whose gaps are not anchor-shaped will not close those gaps; running gap-driven-mining on a slug whose anchors are simply unmined will produce noise.
 
-**Auto-promoting candidates to evidence_sources.** PI rule #10 forbids INSERTing search candidates as `evidence_sources` rows without verification (existence + content). Candidates live as DOIs in `gap_mining.candidate_dois` until verified. The verification is a separate operation governed by `citation-verifier` skill.
+**Auto-promoting candidates to evidence_sources.** PI rule #10 forbids INSERTing search candidates as `evidence_sources` rows without verification (existence + content). Candidates live as DOIs in `gap_mining.candidate_dois` until verified. The verification is admission itself: R9 and R10, with `scripts/research/retrieval_log.py` (`run-pipeline` section 3).
 
 **Substituting one connector for another on Co-1.** PubMed indexes biomedical literature; Scholar Gateway indexes design / lived-experience / DPO publications. They do not overlap on the corpus Co-1 evidence requires. Running PubMed search on a `co1_zero_jurisdictions` gap is the topic-evidence vs. claim-evidence anti-pattern (rule #7) in connector form.
 
