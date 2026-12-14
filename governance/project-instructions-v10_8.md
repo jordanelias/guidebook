@@ -5,5 +5,5 @@
 This superseded PI revision now lives at:
 `_archived/governance/project-instructions-v10_8.md`
 
-The current, live Project Instructions are `governance/project-instructions-v10_14.md`.
+The current, live Project Instructions are `governance/project-instructions-v10_15.md`.
 Historical records that cite this path are preserved as-is; follow the archived path above for the original content.

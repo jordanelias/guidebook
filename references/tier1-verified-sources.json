@@ -88,7 +88,7 @@
   },
   {
     "ref_id": "MOB-01",
-    "status": "VERIFIED-WITH-CORRECTION",
+    "status": "VERIFIED",
     "authors": "Steinfeld, E., Maisel, J., Feathers, D., & D'Souza, C.",
     "year": "2010",
     "title": "Anthropometry and standards for wheeled mobility: an international comparison",
@@ -118,7 +118,7 @@
   },
   {
     "ref_id": "NEB-05",
-    "status": "VERIFIED-WITH-CORRECTION",
+    "status": "VERIFIED",
     "authors": "Iwarsson, S. & St\u00e5hl, A.",
     "year": "2003",
     "title": "Accessibility, usability and universal design \u2014 positioning and definition of concepts describing person-environment relationships",
@@ -673,7 +673,7 @@
   },
   {
     "ref_id": "MOB-18/RAH-07",
-    "status": "VERIFIED-WITH-CORRECTION",
+    "status": "VERIFIED",
     "authors": "Newton, S., Carnemolla, P., & Darcy, S.",
     "year": "2023",
     "title": "Building information modelling and related technologies applied to the post occupancy evaluation of accessible bathrooms for people with disability",
