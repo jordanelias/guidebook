@@ -17,6 +17,8 @@ three things are never to be got wrong:
    original); never English into `claimed_value` or `claimed_unit`.
 3. **Co-1 co-producers are evidence and stay credited.**
 
+Number every question put to the owner with the next `OD-n`, one continuous series, never restarting at 1, so an answer by number names one question (owner, 2026-12-14).
+
 This file holds **process, workflow and rules only**; every volatile fact (counts, versions, CI state) is derived,
 never stated. Where it disagrees with `decisions/DR-2026-08-19-research-restart-operative-instrument.md`, that
 instrument wins and this file is what to correct — **unless a live owner ruling has superseded the instrument itself,

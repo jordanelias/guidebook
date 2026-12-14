@@ -9909,3 +9909,43 @@ DATE: 2026-12-14 — owner answers, in session.
 
 Addendum, same session, the owner's words verbatim: "3 Thin is typically a call to perform more targeted research to interrogate the connection"
 Reading, the recorder's and unratified: a thin mark is not only a grade but a return to research: each thin link owes a targeted search for literature connecting the group to the figure, recorded as an open gap typed by the parameter and the disability-lens (the contract's re-entry `research-from-specification-gap`), until a search finds the connection (the mark lifts) or records that none exists. [ASSUMPTION: the existing gap and re-entry carrier serves; nothing new is built for the return itself.]
+
+
+## Owner answers 2026-12-14 (third) — the context tier limit is removed; thin starts from evidence of absence in the repository; the crosswalk proposes links (OD-140)
+
+Given in the same session, in reply to the two questions that followed "Owner answers 2026-12-14 (second)". Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> 1 Remove this tier limit.
+> 2 This starts with evidence of absence, ie if there is nothing in repository recorded that establishes the connection, then that is a call for targeted research as well as for mining connections. Provide that optional column.
+>
+> Use identity-need-ICF to propose links. I will correct it if need be later.
+
+OD-140 STATUS: ANSWERED BY THE OWNER ((c) included)
+
+Readings, each the recorder's and unratified:
+1. **The writer's tier limit on basis `context` is removed**: a contextual lens link may be written on a figure of any tier, with the recording session's reason.
+2. **Thin starts from what the repository holds.** A contextual link is thin when no source recorded in the repository establishes the connection between the group and the figure. That is evidence of absence in the repository, not a finding that no literature exists, and it calls for a targeted search and for connection mining (the connection-discovery and citation-miner skills), until a recorded source establishes the connection or a search records that none exists. This refines reading 3 of "Owner answers 2026-12-14 (second)", whose "no existing literature that can be found" is read as "none recorded in the repository".
+3. **One optional column on a lens link names the source that establishes the connection.** Empty, the link is thin; filled, the figure keeps its own marker.
+4. **Identity–need–ICF triples propose links, reviewed or not**; the owner corrects the crosswalk later where needed. A link written from a proposal is still the recording session's reasoned judgment, with its reason recorded.
+CONDITION: any session writing a lens link, computing or rendering a marker, or planning research.
+ACTION: (1) Build the tooling change: remove the tier limit, add the column, and have the engine read it for the thin marker and name the thin links as owed research. (2) Treat the readings above as unratified.
+DATE: 2026-12-14 — owner answers, in session.
+
+
+## Owner instruction 2026-12-14 — questions put to the owner are numbered continuously, never restarting at 1
+
+Given in the same session. Quoted verbatim: "We should use running continuous numbered items instead of restarting at 1 to prevent issue of me responding to a number that gets repeated later"
+Reading, the recorder's and unratified: every question or item put to the owner for an answer carries the next number of one continuous series, so that an answer by number names one question only. [ASSUMPTION: the series is the existing owner-decision series OD-n (the register of `workplan/2026-11-12-bidirectional-pipeline/REMEDIATION-WORKPLAN.md` §8, continued in this ledger to OD-141), so the next question is OD-142; derive the next number with `grep -rhoE 'OD-[0-9]+' references/project-standards.md workplan | sed 's/OD-//' | sort -n | tail -1`.]
+CONDITION: any session putting a question to the owner.
+ACTION: (1) Number each question with the next OD-n; never restart at 1. (2) `CLAUDE.md` carries the rule in one line.
+DATE: 2026-12-14 — owner instruction, in session.
+
+
+## Carried out 2026-12-14 — "Owner answers 2026-12-14 (third)" ACTION (1): the context tier limit removed, the connection column, the thin marker, the crosswalk's proposals (OD-140)
+
+Not an owner statement: the record of the tooling change the owner's answers ordered ("1 Yes, build change 2 Yes", same session).
+1. `scripts/db.py` writes basis `context` on a figure of any tier; the refusal below tier 4 is removed.
+2. Migration 171 adds `extraction_lens_links.connection_ref_id` (a recorded source, `evidence_sources.ref_id`; allowed on basis `context` only, by CHECK) and carries it in `v_live_lens_links`. Written with `--lens-connection-ref` (add-extraction, derive-extraction) or `--connection-ref` (add-lens-link). Every live context link holds none, so every one is thin until a connection is recorded.
+3. `scripts/assess/assess_cell.py` names a cell's thin figures (`thin_extractions`, printed as owed research) and gives `⚠` in place of the circle to a source whose every figure stating the shown value is thin, and to a cell that shows no value whose every governing figure is thin. Consequence on the live database, measured 2026-12-14 by running the engine before and after on every cell holding a context link: 9 of 61 such cells move from `○` to `⚠` (parameters 3, 4, 5 and 9 in ICF d465 and in need A-REACH, and parameter 12 for MOB); no state changes; no live determination is stored, so no stored row changes. Where a thin source and another source state the same value, the markers differ, and the cell is refused under OD-92, as before for any difference of marker.
+4. `add-extraction` and `add-lens-link` print, among the proposals, each live `identity_need_icf` triple naming the figure's ICF codes or needs, with its state, pending ones included.
+Not changed: the omission warning and `scripts/audit/code_value_identity_audit.py` still examine only figures of tier 4 and above. [ASSUMPTION: widening them to every tier, after "all evidence … across all lenses", is a further change the answers did not order.]

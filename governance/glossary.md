@@ -656,8 +656,8 @@ A Status may add the standing of one part (`; the columns: DERIVED`) and, once, 
 - **Status:** RULED
 
 ### thin
-- **Means:** A basis that does not directly concern the people the value is shown for and is conjecture, including the project's own inferences; how it is marked is `governance/tier-system.md` §5.
-- **Authority:** "Owner statement 2026-11-14 (last) — thin means the evidence does not directly concern the people served and is conjecture"; "Owner statement 2026-11-14 (last) — the project's own inferences are conjecture and carry the triangle"; `governance/tier-system.md` §5.
+- **Means:** A basis that does not directly concern the people the value is shown for and is conjecture, including the project's own inferences; how it is marked is `governance/tier-system.md` §5. For a figure shown for a group its source does not name: thin if and only if no source recorded in the repository establishes the connection between the group and the figure (a contextual lens link with no `connection_ref_id`), which is a call for targeted research and connection mining.
+- **Authority:** "Owner statement 2026-11-14 (last) — thin means the evidence does not directly concern the people served and is conjecture"; "Owner statement 2026-11-14 (last) — the project's own inferences are conjecture and carry the triangle"; "Owner answers 2026-12-14 (second)" answer 3 and its addendum; "Owner answers 2026-12-14 (third)" answer 2; `governance/tier-system.md` §5.
 - **Not:** few sources ("thin base", `[THIN BASE]`) — `.claude/skills/evidence-auditor/SKILL.md:47`, gap-driven-mining and multilingual-research skills — retired; "THIN-BASE disclosure" — `governance/population-taxonomy.md:47`, `governance/adversarial-use-framework.md:103`, `:121` — superseded; search status THIN — `governance/jurisdiction-philosophy.md:58` — no ruled replacement. Whether a `provisional` state is thin in this sense is not yet ruled (`governance/tier-system.md:80`; see **provisional**), nor whether every PROXY grade is (see **proxy**).
 - **Status:** RULED; open: section 7 items 47, 49
 

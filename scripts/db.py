@@ -1687,16 +1687,22 @@ def _add_lens_flags(p):
     p.add_argument("--lens-basis", dest="lens_basis", choices=_lens_basis_choices(),
                    help="REQUIRED with any lens flag. Why the figure is stated in these groups (live "
                         "vocabulary, read from extraction_lens_links.basis's own CHECK): the figure's own "
-                        "words name them, its heading does, its study's participants are them, or (a code "
-                        "value, tier 4 to 6) the clause's context warrants them by your judgment. A code "
+                        "words name them, its heading does, its study's participants are them, or its "
+                        "context warrants them by your judgment (any tier; owner 2026-12-14). A code "
                         "with a different warrant is added afterwards with add-lens-link.")
     p.add_argument("--lens-basis-text", dest="lens_basis_text",
                    help="REQUIRED with any lens flag. The exact words that warrant the links; found in the "
                         "figure's own words or its source's saved file, or refused.")
     p.add_argument("--lens-basis-reason", dest="lens_basis_reason",
-                   help="With --lens-basis context only (a source of tier 4 or above): your judgment, in words, of "
-                        "why the clause's context warrants the links ('typically concerns wheelchair users'); "
-                        "--lens-basis-text then holds the source's words that state the context.")
+                   help="With --lens-basis context only: your judgment, in words, of why the figure's context "
+                        "warrants the links ('typically concerns wheelchair users'); --lens-basis-text then holds "
+                        "the source's words that state the context.")
+    p.add_argument("--lens-connection-ref", dest="lens_connection_ref",
+                   help="With --lens-basis context only, optional: the ref_id of a recorded source that "
+                        "establishes the connection between the groups and the figure. Without it the links are "
+                        "THIN: nothing recorded establishes the connection, a call for targeted research and "
+                        "connection mining (owner 2026-12-14), and a value shown only through them takes the "
+                        "warning marker.")
 
 
 def _vocab_help(column: str) -> str:
@@ -3086,8 +3092,12 @@ def main():
                        help="The exact words that warrant the link: found in the figure's own words, in a "
                             "file saved for its source, or (study_participants) in a graded study_population")
     p_all.add_argument("--basis-reason", dest="basis_reason",
-                       help="With --basis context only (a source of tier 4 or above): your judgment, in words, of "
-                            "why the clause's context warrants the link")
+                       help="With --basis context only: your judgment, in words, of why the figure's context "
+                            "warrants the link")
+    p_all.add_argument("--connection-ref", dest="connection_ref",
+                       help="With --basis context only, optional: the ref_id of a recorded source that establishes "
+                            "the connection between the group and the figure; without it the link is THIN (a call "
+                            "for targeted research and connection mining, owner 2026-12-14)")
     p_all.add_argument("--session", required=True)
     p_all.add_argument("--dry-run", action="store_true")
 
@@ -4237,6 +4247,7 @@ def main():
                "needs_code": args.needs,
                "lens_basis": args.lens_basis, "lens_basis_text": args.lens_basis_text,
                "lens_basis_reason": args.lens_basis_reason,
+               "lens_connection_ref": args.lens_connection_ref,
                "claim_type": args.claim_type, "claimed_value": args.claimed_value,
                "claimed_unit": args.claimed_unit, "claim_text": args.claim_text,
                "value_as_written": args.value_as_written,
@@ -4308,7 +4319,8 @@ def main():
     elif args.command == "add-lens-link":
         _emit(add_lens_link(args.extraction_id, args.session, identity=args.identity, icf=args.icf,
                             needs=args.needs, basis=args.basis, basis_text=args.basis_text,
-                            basis_reason=args.basis_reason, dry_run=args.dry_run))
+                            basis_reason=args.basis_reason, connection_ref=args.connection_ref,
+                            dry_run=args.dry_run))
 
     elif args.command == "retire-lens-link":
         _emit(retire_lens_link(args.link_id, args.reason, args.session, dry_run=args.dry_run))
@@ -4321,7 +4333,8 @@ def main():
             ref_id=args.ref_id, parameter_id=args.parameter_id,
             identity=args.identity, icf=args.icf, needs=args.needs,
             lens_basis=args.lens_basis, lens_basis_text=args.lens_basis_text,
-            lens_basis_reason=args.lens_basis_reason, base=args.base, delta=args.delta,
+            lens_basis_reason=args.lens_basis_reason, lens_connection_ref=args.lens_connection_ref,
+            base=args.base, delta=args.delta,
             claimed_value=args.claimed_value, session=args.session, dry_run=args.dry_run))
 
     elif args.command == "adjudicate-term":
@@ -11809,9 +11822,9 @@ def _require_lens_warrant(conn, basis, basis_text, ref_id, claim_text, source_se
       context             the figure's claim_text, its source_section, or a file saved for its source (the scope,
                           application or purpose clause): the words that state the clause's context, with
                           `basis_reason`, the recording session's judgment (OD-65; the sixteenth set of 2026-11-14,
-                          as corrected 2026-11-15). Only on a source of tier 4 or above, the regulatory stratum: the
-                          owner moved the assignment for code values only, so a research figure's group still comes
-                          from its own words or its study's participants.
+                          as corrected 2026-11-15), on a figure of any tier: the owner removed the code-values-only
+                          limit on 2026-12-14 ("Remove this tier limit"; "All evidence recorded needs to be understood
+                          in context of all people who may be impacted ... across all lenses").
 
     `basis_reason` is given with `context` and with no other basis (a reason beside a stated warrant is a cell with no
     meaning). Returns (the stripped text, the stripped reason or None). WHAT THIS DOES NOT CHECK: that the words name
@@ -11830,14 +11843,6 @@ def _require_lens_warrant(conn, basis, basis_text, ref_id, claim_text, source_se
             f"belongs to basis `context` only; basis {basis} rests on the source's own words, so a reason beside it "
             f"would be a cell with no meaning. Nothing was written.")
     if basis == "context":
-        tier = conn.execute("SELECT tier FROM evidence_sources WHERE ref_id=?", (ref_id,)).fetchone()
-        if not (tier and tier[0] is not None and int(tier[0]) >= dbcore.REGULATORY_FROM_TIER):
-            raise Refusal(
-                f"{context}: basis `context` is for a code value (a source of tier 4 to 6); {ref_id} is tier "
-                f"{tier[0] if tier else None}. The owner moved the contextual assignment of a lens to the recording "
-                f"call for code values only (the sixteenth set, 2026-11-14: grep -n -F \"Owner instruction 2026-11-14 "
-                f"(sixteenth set)\" references/project-standards.md); a research figure's group comes from its own "
-                f"words (named_in_text, heading) or its study's participants. Nothing was written.")
         if not reason or not re.search(r"[^\W\d_]", reason):
             raise Refusal(
                 f"{context}: basis `context` needs --lens-basis-reason / --basis-reason: your judgment, in words, "
@@ -11875,6 +11880,29 @@ def _require_lens_warrant(conn, basis, basis_text, ref_id, claim_text, source_se
     return text, reason
 
 
+def _require_connection_ref(conn, basis, connection_ref, context):
+    """The source that establishes a contextual link's connection, or None (owner 2026-12-14, OD-140; migration 171).
+
+    Optional, and for basis `context` only: a link on the source's own words or its study's participants needs no
+    connection, so one beside it would be a cell with no meaning. A ref_id evidence_sources does not hold is refused
+    here, before the foreign key could. None leaves the link THIN: nothing recorded in the repository establishes the
+    connection, which is a call for targeted research and connection mining, and a value shown only through thin
+    links takes the warning marker (scripts/assess/assess_cell.py, `thin_extractions`)."""
+    ref = None if connection_ref is None else str(connection_ref).strip() or None
+    if ref is None:
+        return None
+    if basis != "context":
+        raise Refusal(
+            f"{context}: a connection source (--lens-connection-ref / --connection-ref) belongs to basis `context` "
+            f"only; basis {basis} rests on the source's own words or its study's participants, which need no "
+            f"connection. Nothing was written.")
+    if conn.execute("SELECT 1 FROM evidence_sources WHERE ref_id=?", (ref,)).fetchone() is None:
+        raise Refusal(
+            f"{context}: connection source {ref} is not a recorded source (evidence_sources); record it first, or "
+            f"leave the link thin. Nothing was written.")
+    return ref
+
+
 def _refuse_all_by_context(basis, identity_codes, context):
     """`ALL` is not an identity (OD-31: "ALL leaves the identity lens"), so a judged context link never names it."""
     if basis == "context" and dbcore.SCOPE_MARKER_IDENTITY in (identity_codes or ()):
@@ -11885,10 +11913,11 @@ def _refuse_all_by_context(basis, identity_codes, context):
 
 
 def _write_lens_link(conn, extraction_id: int, col: str, code: str, basis: str, basis_text, session: str,
-                     basis_reason=None) -> int:
-    """INSERT one live link and return its link_id. The caller has checked the code and the warrant."""
+                     basis_reason=None, connection_ref_id=None) -> int:
+    """INSERT one live link and return its link_id. The caller has checked the code, the warrant and the connection."""
     row = {"extraction_id": extraction_id, col: code, "basis": basis, "basis_text": basis_text,
-           "basis_reason": basis_reason, **dbcore.stamp_for(conn, "extraction_lens_links", session)}
+           "basis_reason": basis_reason, "connection_ref_id": connection_ref_id,
+           **dbcore.stamp_for(conn, "extraction_lens_links", session)}
     return conn.execute(
         f"INSERT INTO extraction_lens_links ({','.join(row)}) VALUES ({','.join('?' * len(row))})",
         list(row.values())).lastrowid
@@ -11927,6 +11956,23 @@ def identity_proposals(conn, icf_codes, need_codes):
     return [dict(zip(keys, r)) for r in rows]
 
 
+def triple_proposals(conn, icf_codes, need_codes):
+    """[dict] one per live identity_need_icf triple naming one of these ICF codes or needs: identity_code, need_code,
+    icf_code, state, warrant. Reviewed or not: the owner ruled that the crosswalk proposes links and that the owner
+    corrects it later (2026-12-14, OD-140 (c): "Use identity-need-ICF to propose links. I will correct it if need be
+    later"), so a `pending` triple proposes too, and its state is shown beside it. Reading for the judge, like
+    `identity_proposals`; nothing is written because it was proposed."""
+    icf, needs = sorted(set(icf_codes or ())), sorted(set(need_codes or ()))
+    if not icf and not needs:
+        return []
+    rows = conn.execute(
+        f"SELECT identity_code, need_code, icf_code, state, warrant FROM identity_need_icf "
+        f"WHERE retired_at IS NULL AND (icf_code IN ({','.join('?' * len(icf))}) "
+        f"OR need_code IN ({','.join('?' * len(needs))})) ORDER BY identity_code, need_code, icf_code",
+        [*icf, *needs]).fetchall()
+    return [dict(zip(("identity_code", "need_code", "icf_code", "state", "warrant"), r)) for r in rows]
+
+
 def _print_identity_proposals(conn, icf_codes, need_codes, context):
     """Print the proposals for these codes to stderr, before the verb writes, and return the proposed codes. Beside
     each ICF code its parent in the classification where the registry holds one (an ICF code's parent is the code
@@ -11948,12 +11994,16 @@ def _print_identity_proposals(conn, icf_codes, need_codes, context):
                      f"provenance {p['provenance']}")
     if not props:
         out.append("  (none: no live map row ties a group to these codes; judge the groups the clause serves)")
+    triples = triple_proposals(conn, icf_codes, need_codes)
+    for t in triples:
+        out.append(f"  {t['identity_code']}: identity_need_icf triple ({t['identity_code']}, {t['need_code']}, "
+                   f"{t['icf_code']}), state {t['state']}; warrant: {t['warrant']}")
     for n, obligation, absorbs in conn.execute(
             f"SELECT need_code, design_obligation, absorbs FROM access_needs WHERE need_code IN "
             f"({','.join('?' * len(needs))}) ORDER BY need_code", needs):
         out.append(f"  need {n}: design_obligation: {obligation}; absorbs: {absorbs}")
     print("\n".join(out), file=sys.stderr)
-    return sorted({p["identity_code"] for p in props})
+    return sorted({p["identity_code"] for p in props} | {t["identity_code"] for t in triples})
 
 
 def _live_lens_codes(conn, extraction_id):
@@ -12112,6 +12162,7 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
     data = dict(data)
     lens_basis, lens_basis_text = data.pop("lens_basis", None), data.pop("lens_basis_text", None)
     lens_basis_reason = data.pop("lens_basis_reason", None)
+    lens_connection_ref = data.pop("lens_connection_ref", None)
     lens = {}
     for col in _LENS_COLUMNS:
         given = data.pop(col, None)
@@ -12285,6 +12336,7 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
         lens_basis_text, lens_basis_reason = _require_lens_warrant(
             conn, lens_basis, lens_basis_text, ref, row.get("claim_text"), row.get("source_section"),
             "add-extraction", basis_reason=lens_basis_reason)
+        lens_connection_ref = _require_connection_ref(conn, lens_basis, lens_connection_ref, "add-extraction")
         _refuse_all_by_context(lens_basis, lens["identity_code"], "add-extraction")
 
         # THE CLAUSE (T-031, OD-23). A figure read from an inventoried clause points at its source_clauses row, and
@@ -12504,7 +12556,8 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
             f"VALUES ({','.join('?' * len(row))})", list(row.values()))
         extraction_id = cur.lastrowid
         links = [{"link_id": _write_lens_link(conn, extraction_id, col, code, lens_basis, lens_basis_text,
-                                              session, basis_reason=lens_basis_reason), "lens": col, "code": code}
+                                              session, basis_reason=lens_basis_reason,
+                                              connection_ref_id=lens_connection_ref), "lens": col, "code": code}
                  for col, codes in lens.items() for code in codes]
 
         # THE EDGES, IN THIS SAME TRANSACTION -- the `add-term` precedent (a term
@@ -12542,7 +12595,7 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
 
 def add_lens_link(extraction_id: int, session: str, *, identity: str = None, icf: str = None,
                   needs: str = None, basis: str = None, basis_text: str = None,
-                  basis_reason: str = None, dry_run: bool = False):
+                  basis_reason: str = None, connection_ref: str = None, dry_run: bool = False):
     """State an existing figure in ONE more lens code (OR-1c), with the words that warrant it.
 
     Refuses: a figure that does not exist; none or more than one code; a code the registry lacks or a
@@ -12572,6 +12625,7 @@ def add_lens_link(extraction_id: int, session: str, *, identity: str = None, icf
         _require_lens_code(conn, col, code)
         text, reason = _require_lens_warrant(conn, basis, basis_text, fig["ref_id"], fig["claim_text"],
                                              fig["source_section"], "add-lens-link", basis_reason=basis_reason)
+        connection_ref = _require_connection_ref(conn, basis, connection_ref, "add-lens-link")
         _refuse_all_by_context(basis, [code] if col == "identity_code" else [], "add-lens-link")
         held = conn.execute(
             f"SELECT link_id, basis FROM extraction_lens_links WHERE extraction_id=? AND {col}=? "
@@ -12594,13 +12648,15 @@ def add_lens_link(extraction_id: int, session: str, *, identity: str = None, icf
                 "updated_at=?, updated_by_session=? WHERE link_id=?",
                 [dbcore.now(), dbcore.session_stem(session), "superseded by judged link", dbcore.now(),
                  dbcore.session_stem(session), held["link_id"]])
-        link_id = _write_lens_link(conn, extraction_id, col, code, basis, text, session, basis_reason=reason)
+        link_id = _write_lens_link(conn, extraction_id, col, code, basis, text, session, basis_reason=reason,
+                                   connection_ref_id=connection_ref)
         if held is not None:
             conn.execute("UPDATE extraction_lens_links SET retirement_reason=? WHERE link_id=?",
                          (f"superseded by judged link {link_id}", held["link_id"]))
         _warn_identity_omitted(conn, extraction_id, fig["ref_id"])
         return {"link_id": link_id, "extraction_id": extraction_id, "lens": col, "code": code,
-                "basis": basis, "retired_carried_link_id": held["link_id"] if held and held["basis"] == "carried" else None,
+                "basis": basis, "connection_ref_id": connection_ref, "thin": basis == "context" and not connection_ref,
+                "retired_carried_link_id": held["link_id"] if held and held["basis"] == "carried" else None,
                 "retired_context_link_id": held["link_id"] if held and held["basis"] == "context" else None,
                 "identities_proposed": proposed,
                 "identities_written": _live_lens_codes(conn, extraction_id)["identity_code"],
@@ -13247,7 +13303,8 @@ def derive_extraction(*, ref_id: str = None, parameter_id: int, base: int,
                       dry_run: bool = False, identity: str = None, icf: str = None,
                       needs: str = None,
                       lens_basis: str = None, lens_basis_text: str = None,
-                      lens_basis_reason: str = None, claimed_value: str = None):
+                      lens_basis_reason: str = None, lens_connection_ref: str = None,
+                      claimed_value: str = None):
     """Write a figure_role='derived' row computed as base + delta, plus the two
     derived_from edges `v_derived_figure_check` (migration 075) re-verifies it
     against -- a derived figure is never a number trusted on faith.
@@ -13330,6 +13387,7 @@ def derive_extraction(*, ref_id: str = None, parameter_id: int, base: int,
                 "identity_code": identity, "icf_code": icf, "needs_code": needs,
                 "lens_basis": lens_basis,
                 "lens_basis_text": lens_basis_text, "lens_basis_reason": lens_basis_reason,
+                "lens_connection_ref": lens_connection_ref,
                 "claim_type": "numerical",
                 "claimed_value": claimed_value, "claimed_unit": base_unit,
                 "figure_role": "derived",
