@@ -1253,7 +1253,7 @@ else:
            == sorted(f"{a}/{b}" for a, b in q("SELECT language, jurisdiction FROM lang_jur_map WHERE COALESCE(scope_status, 'in-scope') <> 'scoped-out' "
                                               "AND NOT (language, jurisdiction) IN (SELECT UPPER(language), jurisdiction FROM search_executions "
                                               "WHERE parameter_id = ? AND deferred_reason IS NULL)", _P_none)), e1)
-    _judged = [r[0] for r in q("SELECT extraction_id FROM source_value_extractions WHERE parameter_id=? ORDER BY extraction_id", _P_fig)]
+    _judged = [r[0] for r in q("SELECT extraction_id FROM source_value_extractions WHERE parameter_id=? AND retired_at IS NULL ORDER BY extraction_id", _P_fig)]
     _led = {st: [r[0] for r in q("SELECT ref_id FROM v_scan_ledger WHERE parameter_id=? AND status=? ORDER BY ref_id", _P_fig, st)]
             for st in ("EXTRACTED", "STATED-ABSENT", "READ-NOTHING-FOUND", "NOT-READ", "READ-PARTIAL")}
     _st = d_fig["stages"] if d_fig else {}

@@ -128,7 +128,8 @@ THIRD = next(s for s in STAGES if s not in (DEFAULT, OTHER))
 NUM = re.compile(r"\d+(?:[.,]\d+)?")
 FIGS = q("SELECT x.extraction_id AS id, x.claim_text AS text, x.claimed_value AS cv, upper(e.lang_detected) AS lang "
          "FROM source_value_extractions x JOIN evidence_sources e USING (ref_id) "
-         "WHERE upper(coalesce(e.lang_detected, 'EN')) <> 'EN' AND x.claim_text IS NOT NULL ORDER BY x.extraction_id")
+         "WHERE upper(coalesce(e.lang_detected, 'EN')) <> 'EN' AND x.claim_text IS NOT NULL AND x.retired_at IS NULL "
+         "ORDER BY x.extraction_id")
 CJK_DIGIT = re.compile(r"[０-９〇零一二三四五六七八九十百千]")
 # a figure whose numbers are plain integers, each once and none in CJK, so that a changed or dropped one is unambiguous
 plain = next((r for r in FIGS if (t := NUM.findall(r["text"])) and all(x.isdigit() for x in t)
@@ -325,7 +326,7 @@ else:
            refused_for(f"--supersedes {tid}", db.request_translation, "source_value_extractions", "claim_text",
                        str(plain["id"]), LB, JUDGMENT, session=S))
     other_cell = next((f for f in FIGS if f["id"] != plain["id"]), None)
-    other_old = db.record_translation("TASK-FIXTURE " + " ".join(NUM.findall(other_cell["text"])),
+    other_old = db.record_translation("TASK-FIXTURE " + " ".join(NUM.findall(db._cjk_to_arabic(other_cell["text"]))),
                                       **dict(P, source_row_key=str(other_cell["id"]),
                                              target_language=langs_for(other_cell, 1)[0]), **KW) if other_cell else None
     record("T049-51", "--supersedes is refused for a translation of another cell",

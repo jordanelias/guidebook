@@ -1,0 +1,1 @@
+kind: research session (rows only; tooling PR #268 is merged)

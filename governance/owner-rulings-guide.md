@@ -1,6 +1,6 @@
 # Owner rulings guide
 
-Status: a reference, built 2026-12-14 from the owner's own words. It supplements, and never overrides, `CLAUDE.md`,
+Status: a reference, built 2026-12-15 (first built 2026-12-14) from the owner's own words. It supplements, and never overrides, `CLAUDE.md`,
 `governance/`, skill text, or any later owner statement.
 
 ## 0. What this is and how to use it
@@ -267,7 +267,7 @@ it is already carried.
 
 | Question | Ruled answer | Standing | Narrowed / superseded | Carried in |
 |---|---|---|---|---|
-| Which jurisdictions? | OD-04 "P1+P2+P3 as recorded" (2026-11-12, PS:5946), amended "UN is IN scope." (2026-12-02, PS:9451); derive from `lang_jur_map.scope_status` | RULED | 24/46 lists retired | jurisdiction-philosophy §1 |
+| Which jurisdictions? | OD-04 "P1+P2+P3 as recorded" (2026-11-12, PS:5946), amended "UN is IN scope." (2026-12-02, PS:9451); the groups are the owner's P1 to P3 lists, "use these, include UN and ISO" (2026-12-15, ledger "Owner answer 2026-12-15 (third)"); derive the set from `lang_jur_map.scope_status` | RULED | 24/46 lists retired | jurisdiction-philosophy §1 |
 | Countries outside scope? | Admitted as declared, scoped-out (OD-46, ratified default, 2026-11-19, PS:7990); studies from them on their merits (OD-34, PS:5986). Writing a code needs an owner ledger entry that names it (`db.py` `_owner_approval`, `add_jurisdiction`); OD-46 names none (§4, OD-143) | RULED | none | `CLAUDE.md` §8 (jurisdiction is his) |
 | Which languages? | every listed in-scope pair; "Ignore Arabic and Russian." for UN (2026-12-02) | RULED | OR-12a scope-outs | `lang_jur_map` |
 | Must a non-English figure wait for English? | It must be translated to be used, and holds no lesser standing (2026-11-20; 2026-12-14 and its clarification, T11) | RULED | the clarification supersedes the ledger's reading 2 | `CLAUDE.md` three things (2) |
