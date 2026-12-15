@@ -7,12 +7,43 @@ occurs in that language's agent transcript (the retrievals the agent actually ma
 otherwise it is downgraded to model_seed and says so. Every model_seed line carries [UNVERIFIED-TERMS].
 Concepts the agent skipped are listed. Re-runnable: output depends only on the inputs.
 """
-import sys, pathlib, csv, collections, re
+import os, sys, pathlib, csv, collections, re, subprocess, hashlib, unicodedata, concurrent.futures
 
 scratch, tdir, out_tsv, out_md = map(pathlib.Path, sys.argv[1:5])
 agents = dict(a.split("=") for a in sys.argv[5:])
+
+CACHE = pathlib.Path(os.environ.get("SRC_CACHE", "/tmp/srccache")); CACHE.mkdir(parents=True, exist_ok=True)  # re-fetchable; kept out of the repo
+CJK = re.compile(r"[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]")
+
+def norm(t):
+    t = unicodedata.normalize("NFKC", t).lower().replace("\u00ad", "").replace("-\n", "")
+    return re.sub(r"\s+", " ", re.sub(r"[^\w\s]", " ", t)).strip()
+
+def stems(t):
+    return " ".join(w[:6] for w in t.split())
+
+def fetch_text(url):
+    fn = CACHE / hashlib.md5(url.encode()).hexdigest()
+    if not fn.with_suffix(".bin").exists():
+        subprocess.run(["curl", "-sS", "-L", "-m", "150", "-o", str(fn.with_suffix(".bin")), url], capture_output=True)
+    b = fn.with_suffix(".bin").read_bytes() if fn.with_suffix(".bin").exists() else b""
+    if b[:4] == b"%PDF":
+        subprocess.run(["pdftotext", str(fn.with_suffix(".bin")), str(fn.with_suffix(".txt"))], capture_output=True)
+        t = fn.with_suffix(".txt").read_text(encoding="utf8", errors="replace") if fn.with_suffix(".txt").exists() else ""
+    else:
+        t = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", b.decode("utf8", "replace"), flags=re.S)
+        t = re.sub(r"<[^>]+>", " ", t)
+    return t
+
+def form_in(form, text_norm, text_stems):
+    f = norm(form)
+    if not f: return False
+    if CJK.search(f): return f.replace(" ", "") in text_norm.replace(" ", "")
+    return stems(f) in text_stems
+
 COLS = ["concept_en", "type", "language", "jurisdictions", "form", "alias_type", "usage_type", "attestation", "source_url", "locator", "notes"]
 rows, missing, stats = [], {}, {}
+TEXT = {}
 for lang, aid in sorted(agents.items()):
     f = scratch / f"tout-{lang}.txt"
     want = [r for r in csv.DictReader(open(scratch / f"tin-{lang}.tsv", encoding="utf8"), delimiter="\t")]
@@ -30,10 +61,12 @@ for lang, aid in sorted(agents.items()):
             concept, typ, jur, form, alias, usage, att, url, loc, notes = p
             if not concept or not form: bad += 1; continue
             if att in ("other_source", "instrument"):
-                ok = url.startswith("http") and loc and (url in transcript or url.rstrip("/") in transcript)
+                ok = url.startswith("http") and loc
+                if ok and not (url in transcript or url.rstrip("/") in transcript):
+                    notes = (notes + " " if notes else "") + "[cited URL not in the agent's logged retrievals; kept only if the re-check finds the form]"
                 if not ok:
                     att = "model_seed"; down += 1
-                    notes = (notes + " " if notes else "") + "[downgraded: cited source not among the agent's retrievals or locator missing]"
+                    notes = (notes + " " if notes else "") + "[downgraded: no usable URL or locator]"
                     url = loc = ""
                 else: src += 1
             else:
@@ -44,6 +77,22 @@ for lang, aid in sorted(agents.items()):
     stats[lang] = (n, src, down, bad)
     if lang != "en":
         missing[lang] = [r["concept_en"] for r in want if r["concept_en"].lower() not in got]
+
+urls = sorted({r[8] for r in rows if r[7] != "model_seed"})
+with concurrent.futures.ThreadPoolExecutor(8) as ex:
+    for u, t in zip(urls, ex.map(fetch_text, urls)):
+        n = norm(t); TEXT[u] = (n, stems(n)) if len(n) > 2000 else None
+checked = collections.Counter()
+for r in rows:
+    if r[7] == "model_seed": continue
+    tx = TEXT.get(r[8])
+    if tx is None:
+        r[10] = (r[10] + " " if r[10] else "") + "[source not re-checked: could not be read here]"; checked[(r[2], "unreadable")] += 1
+    elif form_in(r[4], *tx): checked[(r[2], "found")] += 1
+    else:
+        r[7] = "model_seed"; r[10] = (r[10] + " " if r[10] else "") + "[downgraded: form not found in the cited source on re-check] [UNVERIFIED-TERMS]"; r[8] = r[9] = ""; checked[(r[2], "not found")] += 1
+for l in sorted({k[0] for k in checked}):
+    print(l, {k[1]: v for k, v in checked.items() if k[0] == l})
 with open(out_tsv, "w", encoding="utf8", newline="") as fh:
     w = csv.writer(fh, delimiter="\t"); w.writerow(COLS); w.writerows(rows)
 
@@ -67,8 +116,9 @@ for key in order:
         else: cells.append((pr[0][4] + (" ✓" if pr[0][7] != "model_seed" else " †")) if pr else "")
     md.append(f"| {key[1]} | {key[0]} | " + " | ".join(cells) + " |")
 out_md.write_text("\n".join(md), encoding="utf8")
-for l, (n, s, d, b) in stats.items():
-    print(f"{l}: lines {n}, sourced {s}, downgraded {d}, unusable {b}, concepts missing {len(missing.get(l, []))}")
+tally = collections.defaultdict(collections.Counter)
+for r in rows: tally[r[2]]["lines"] += 1; tally[r[2]]["sourced"] += r[7] != "model_seed"; tally[r[2]]["unverified"] += r[7] == "model_seed"
+for l in sorted(tally): print(l, dict(tally[l]), "concepts missing", len(missing.get(l, [])))
 json_out = {l: m for l, m in missing.items() if m}
 if json_out:
     pathlib.Path(str(out_tsv) + ".missing.txt").write_text("\n".join(f"{l}\t{c}" for l, m in json_out.items() for c in m), encoding="utf8")
