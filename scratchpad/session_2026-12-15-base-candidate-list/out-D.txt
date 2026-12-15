@@ -1,0 +1,1434 @@
+NOTE | Conventions in this file: a PAR or PRV element field may name an SP (room or building type) where the parameter or provision concerns the room as a whole. Item codes, category letters, standards, citations, values and cost multipliers in the sources are deliberately omitted. Matrix rows named only by a code with no title in the text are listed in a skipped NOTE. Checklist lines that repeat a provision already recorded under the same heading are not repeated.
+NOTE | Where the source text sits physically under a different heading than the room it names (stray blocks in part 6), the lines are recorded under the heading where they physically sit and attached to the room or element they name.
+SRC v10p06:L21
+MTH | design for adaptability and repair
+MTH | schematic checklist
+MTH | conflict register
+NOTE | interpreted: the section describes how each room matrix is organised (room criticality note, item application table, adaptability provisions, conflict register, citation additions, schematic checklist); the first two plus citation additions are skipped: document structure, no design content
+NOTE | skipped: population code key and design stage code key (which population or stage a code stands for)
+SRC v10p06:L42
+EL | level threshold=TERM-022 | circulation
+PRV | step-free threshold at all accessible entries | level threshold=TERM-022
+EL | accessible lift=TERM-014 | circulation
+EL | platform lift | circulation
+PRV | accessible level change in multi-storey dwelling | accessible lift=TERM-014, platform lift
+EL | corridor | circulation
+PAR | corridor width=TERM-002 | length | corridor
+EL | accessible bathroom=TERM-009 | bathroom
+EL | zero-threshold shower | bathroom
+PRV | shower drainage provision for zero-threshold shower | zero-threshold shower
+EL | grab bar=TERM-008 | bathroom
+PRV | structural blocking for grab bar in all bathrooms | grab bar=TERM-008
+EL | lever handle=TERM-004 | hardware
+PRV | lever hardware on all doors | lever handle=TERM-004
+EL | control | hardware
+PAR | Height Above Finish Floor or Ground=TERM-099 | length | control
+EL | stairlift | circulation
+PRV | structural channel for future stairlift | stairlift
+EL | acoustic buffer zone | acoustic
+PRV | bedroom separated from noise sources by acoustic buffer zone | acoustic buffer zone
+EL | gradual lighting transition zone | lighting
+PRV | gradual lighting transition from entry to interior | gradual lighting transition zone
+EL | air filtration | NEW:air_quality
+PAR | filtration efficiency | NEW:index | air filtration
+PRV | air filtration provision in mechanical brief | air filtration
+NOTE | skipped: statement that these provisions apply to all new and refurbished dwellings; a footnote that large body size provisions sit in another volume; note on the intellectual disability proxy disclosure (a statement about which population and evidence tier it applies to)
+SRC v10p06:L67
+SP | entry | residential
+EL | automatic door | circulation
+EL | door | circulation
+EL | entrance door | circulation
+EL | visual intercom | communication
+PRV | interior unit of visual intercom | visual intercom
+EL | landmark | wayfinding
+EL | sensory transition buffer | sensory
+EL | tactile building map station | wayfinding
+EL | vibrotactile alert=TERM-026 | communication
+EL | hearing loop=TERM-006 | acoustic
+EL | visual fire alarm=TERM-013 | fire_safety
+EL | pictogram signage=TERM-019 | wayfinding
+EL | canopy | housing
+EL | smart lock | hardware
+EL | acoustic door | acoustic
+EL | drainage channel | NEW:structure
+EL | external keypad | hardware
+EL | tactile walking surface indicator=TERM-010 | wayfinding
+EL | door lock | hardware
+PRV | step-free threshold at entry door | level threshold=TERM-022
+PRV | automatic door at entry | automatic door
+PRV | lever hardware on inner door | lever handle=TERM-004
+PRV | gradual lighting transition at entry | gradual lighting transition zone
+PRV | visual fire alarm at entry | visual fire alarm=TERM-013
+PRV | hearing loop at entry | hearing loop=TERM-006
+PAR | LRV contrast=TERM-011 | luminous_reflectance | level threshold=TERM-022, entrance door, grab bar=TERM-008
+PRV | landmark at entry door | landmark
+PRV | word with pictogram at entry | pictogram signage=TERM-019
+PRV | sensory transition buffer at lobby | sensory transition buffer
+PRV | tactile building map station at entrance | tactile building map station
+PRV | BMS relay and pager infrastructure for vibrotactile alert | vibrotactile alert=TERM-026
+PRV | conduit for future smart lock or video entry | smart lock
+PRV | electrical provision for future visual fire alarm at entry | visual fire alarm=TERM-013
+PRV | dry-contact relay from fire alarm panel for future personal pager base station | vibrotactile alert=TERM-026
+PRV | full-width canopy with side weather protection | canopy
+PRV | entry door framed for future wider clear opening | entrance door
+PAR | door width=TERM-021 | length | entrance door
+PAR | lobby depth | length | sensory transition buffer
+PAR | sound transmission class | NEW:index | acoustic door
+PRV | acoustic door at inner lobby boundary | acoustic door
+PRV | recessed drainage channel at zero-threshold point | level threshold=TERM-022, drainage channel
+PAR | drainage channel width | length | drainage channel
+PAR | Height Above Finish Floor or Ground=TERM-099 | length | external keypad
+PRV | external keypad within reach range | external keypad
+PRV | lobby sightline and illuminance for signing users | sensory transition buffer
+PAR | illuminance | NEW:illuminance | sensory transition buffer
+NOTE | interpreted: the last two lines come from a citation-addition descriptor (lobby sightline and illuminance for signing users); the source states no further design text
+PRV | consistent entry layout without furniture rearrangement | entry
+PRV | toilet visible from entry | entry
+PRV | vibrotactile doorbell indicator inside dwelling | vibrotactile alert=TERM-026
+PRV | tactile and visual contrast at exterior-interior and level or surface transitions | level threshold=TERM-022
+PRV | tactile route from parking position to entry door | tactile walking surface indicator=TERM-010
+PRV | tactile approach route from site boundary to entry door | tactile walking surface indicator=TERM-010
+PRV | tactile identification of lock | door lock
+PRV | vibrotactile indoor unit for door entry system | vibrotactile alert=TERM-026
+PAR | motion detection approach distance | length | automatic door
+NOTE | skipped: primary-population statements, citation additions (standards and guidance names), the conflict-register statement that automatic door and acoustic privacy are resolved by an acoustic vestibule (recorded as acoustic door at inner lobby boundary), checklist lines duplicating the above
+SRC v10p06:L144
+SP | garage and vehicle space | residential
+EL | garage door | circulation
+EL | garage interior door | circulation
+EL | electric vehicle charge point | NEW:power
+EL | accessible parking=TERM-027 | circulation
+PRV | step-free path from garage to interior | garage interior door
+PRV | automatic garage door | garage door
+PRV | lever hardware on interior door from garage | lever handle=TERM-004
+PRV | garage opener control at accessible height | control
+PRV | gradual lighting transition from exterior to garage | gradual lighting transition zone
+PRV | conduit and circuit to accessible vehicle bay for future charger | electric vehicle charge point
+PAR | Height Above Finish Floor or Ground=TERM-099 | length | electric vehicle charge point
+PAR | bay width | length | accessible parking=TERM-027
+PAR | transfer zone width | length | accessible parking=TERM-027
+PRV | accessible bay and transfer zone marked at construction | accessible parking=TERM-027
+PAR | door width=TERM-021 | length | garage interior door
+PRV | no step or sill at garage-to-dwelling door | garage interior door
+PRV | garage-to-dwelling door framed for future automatic operation | garage interior door
+NOTE | skipped: population statements (adapted-vehicle users, hand controls, tail lifts), citation additions, checklist lines duplicating the above
+SRC v10p06:L182
+SP | laundry and utility room=TERM-084 | residential
+EL | tap | hardware
+EL | height-adjustable work surface | NEW:furniture
+EL | floor surface | circulation
+EL | extract ventilation | NEW:air_quality
+EL | laundry appliance | hardware
+EL | appliance pedestal | hardware
+EL | laundry chute | housing
+EL | perch stool | NEW:furniture
+MTH | fragrance-free policy=TERM-085
+MTH | occupational therapy laundry assessment
+MTH | individual occupational therapy assessment
+PRV | lever operation of taps at laundry sink | tap
+PRV | height-adjustable laundry bench | height-adjustable work surface
+PAR | slip resistance | NEW:coefficient | floor surface
+PRV | extract ventilation in laundry | extract ventilation
+PRV | fragrance-free detergent policy | laundry and utility room=TERM-084
+PAR | door width=TERM-021 | length | laundry and utility room=TERM-084
+PRV | pictogram and word instructions on appliances | laundry appliance
+PRV | structural blocking for future wall-mounted appliance support | laundry appliance
+PAR | Height Above Finish Floor or Ground=TERM-099 | length | laundry appliance, appliance pedestal
+PRV | duct stub for future mechanical extract | extract ventilation
+PRV | recess and service connections for front-loading appliance on pedestal at construction | appliance pedestal
+PAR | recess depth | length | appliance pedestal
+PAR | ventilation rate | NEW:airflow | extract ventilation
+PAR | drum opening height | length | laundry appliance
+PAR | clear floor space | NEW:area | laundry appliance
+PRV | parallel or perpendicular approach to laundry appliance | laundry appliance
+PAR | turning circle=TERM-003 | length | laundry and utility room=TERM-084
+PRV | front-loading appliances rather than top-loading | laundry appliance
+PRV | laundry on same level as bedroom | laundry and utility room=TERM-084
+PRV | laundry chute or laundry area on bedroom floor in multi-level dwelling | laundry chute
+PRV | tactile identification of appliance controls | laundry appliance
+PRV | consistent laundry layout with identical appliance positions across units | laundry and utility room=TERM-084
+PRV | intuitive single-action controls on appliances | laundry appliance
+PRV | perch stool at folding surface | perch stool
+NOTE | skipped: primary-population statements; a statement that the extract ventilation rate may conflict with fragrant detergents (recorded as the policy PRV above); citation additions; research-status gap note for the appliance specifications (a process remark); checklist lines duplicating the above
+NOTE | the next four lines are labelled in the source as bedroom conflict notes but sit physically under this heading; they concern the bedroom
+PRV | vibrotactile alerting in sleeping areas where strobe is unsuitable | vibrotactile alert=TERM-026
+EL | thermostat | thermal
+PRV | individual thermostat per dwelling | thermostat
+EL | ceiling hoist | housing
+PRV | structural provision for ceiling hoist at construction | ceiling hoist
+SRC v10p06:L248
+SP | bedroom | residential
+EL | dimming control | lighting
+EL | circadian lighting=TERM-018 | lighting
+EL | acoustic ceiling treatment | acoustic
+EL | bedside control panel | hardware
+EL | pager charging station | communication
+EL | blackout blind | lighting
+EL | bed | NEW:furniture
+EL | through-floor lift | circulation
+EL | memory box | wayfinding
+EL | landmark | wayfinding
+PRV | individual dimming control | dimming control
+PAR | dimming range | NEW:percentage | dimming control
+PRV | visual fire alarm or vibrating alert in bedroom | visual fire alarm=TERM-013, vibrotactile alert=TERM-026
+PAR | colour temperature=TERM-024 | colour_temperature | circadian lighting=TERM-018
+PRV | warm colour temperature in the evening | circadian lighting=TERM-018
+PRV | acoustic ceiling treatment in bedroom | acoustic ceiling treatment
+PRV | acoustic door to bedroom | acoustic door
+PAR | sound transmission class | NEW:index | acoustic door
+PAR | ambient temperature | NEW:temperature | thermal comfort=TERM-063
+PRV | individual thermostat | thermostat
+PAR | thermostat setpoint range | NEW:temperature | thermostat
+PAR | Height Above Finish Floor or Ground=TERM-099 | length | thermostat, bed
+PRV | bedside control panel for building services | bedside control panel
+PRV | vibrotactile bedside alert from pager charging station | pager charging station, vibrotactile alert=TERM-026
+PAR | turning circle=TERM-003 | length | bedroom
+PRV | LRV contrast at door frame | door
+PRV | pictogram and word room identification | pictogram signage=TERM-019
+PRV | bedroom as quiet zone terminus of sensory gradient | bedroom
+EL | sensory gradient | sensory
+PRV | structural blocking in ceiling for hoist track centred on bed and transfer zones | ceiling hoist
+PAR | hoist track run length | length | ceiling hoist
+PRV | conduit from bedside position to consumer unit | bedside control panel
+PAR | door width=TERM-021 | length | door
+PRV | bedroom door framed for future wider clear opening | door
+PRV | structural zone for future through-floor lift on each floor at same position | through-floor lift
+PAR | lift zone dimensions | NEW:area | through-floor lift
+PRV | ground-floor bedroom designation in multi-storey dwelling | bedroom
+PAR | room area | NEW:area | bedroom
+PAR | bedroom-to-toilet distance | length | bedroom
+PRV | accessible toilet on same floor as bedroom | bedroom
+PRV | structural blocking at bedhead wall for future hoist | ceiling hoist
+PRV | user-configurable circadian schedule | circadian lighting=TERM-018
+PRV | personalised bedroom identification by memory box or colour-coded door | memory box
+PRV | consistent bedroom layout | bedroom
+PRV | vibrotactile alert types at bedside for fire alarm, door entry and wake alarm | vibrotactile alert=TERM-026
+PRV | tactile landmark at bedroom door distinct from other doors | landmark
+PRV | consistent furniture layout with bed position unchanged across visits | bedroom
+PRV | sightline from bed to bathroom entrance | bedroom
+PRV | blackout blinds with individual dimming to minimum at bedside | blackout blind, dimming control
+PAR | illuminance | NEW:illuminance | dimming control
+PAR | bed height | length | bed
+PRV | tilt and recline capability of bed | bed
+PRV | dedicated power outlet at bedhead and structural floor for profiling bed | bed
+PAR | load rating | force | bed
+PAR | bed head elevation angle | NEW:angle | bed
+PAR | bedroom-to-bathroom distance | length | bedroom
+PRV | accessible bathroom on same floor as primary bedroom with no stairs in route | accessible bathroom=TERM-009
+NOTE | the bed height and head elevation lines state the same concept twice in the source (two bullets); recorded once
+NOTE | the next lines are labelled in the source as bathroom room-level conflict notes but sit physically under this heading
+PRV | contrast at door frames and skirting with plain floor | door
+PRV | plain unpatterned floor | floor surface
+EL | anti-scald valve=TERM-023 | bathroom
+PRV | thermostatic shower where occupants have thermal sensitivity | anti-scald valve=TERM-023
+PAR | inter-room temperature difference | NEW:temperature | thermal comfort=TERM-063
+NOTE | interpreted: thermostatic shower recorded under anti-scald valve=TERM-023 because the source pairs it with scald protection elsewhere
+NOTE | skipped: population statements, cost multipliers, citation additions, checklist lines duplicating the above
+SRC v10p06:L328
+SP | bathroom | residential
+EL | toilet | bathroom
+EL | shower | bathroom
+EL | bath | bathroom
+EL | luminaire | lighting
+EL | mirror | bathroom
+EL | heated floor | thermal
+EL | bathroom pre-heating | thermal
+EL | fixture | bathroom
+PRV | turning circle presented first as prerequisite for other bathroom provisions | accessible bathroom=TERM-009
+PAR | turning circle=TERM-003 | length | accessible bathroom=TERM-009
+PRV | wet room with zero-threshold shower | zero-threshold shower
+PRV | bilateral grab bars at all positions | grab bar=TERM-008
+PRV | structural blocking for grab bars at all toilet, shower and bath positions | grab bar=TERM-008
+PAR | Height Above Finish Floor or Ground=TERM-099 | length | grab bar=TERM-008, mirror
+PRV | anti-scald thermostatic mixing at all outlets | anti-scald valve=TERM-023
+PAR | outlet water temperature | NEW:temperature | anti-scald valve=TERM-023
+PRV | dimmable bathroom lighting | luminaire
+PAR | illuminance | NEW:illuminance | luminaire
+PAR | colour temperature=TERM-024 | colour_temperature | luminaire
+PRV | flicker-free LED lighting | luminaire
+PAR | flicker percentage | NEW:percentage | luminaire
+PAR | unified glare rating | NEW:index | luminaire
+PRV | bathroom ventilation | extract ventilation
+PAR | ventilation rate | NEW:airflow | extract ventilation
+PRV | heated bathroom floor | heated floor
+PAR | floor surface temperature | NEW:temperature | heated floor
+PRV | lever taps at all outlets | tap
+PRV | visual fire alarm in bathroom | visual fire alarm=TERM-013
+PAR | LRV contrast=TERM-011 | luminous_reflectance | grab bar=TERM-008
+PRV | vibrotactile alert provision by BMS relay | vibrotactile alert=TERM-026
+PRV | mirror with lowered edge | mirror
+PRV | floor recess for future wet room conversion | zero-threshold shower
+PAR | recess depth | length | zero-threshold shower
+PRV | structural floor provision for large body size at drain and grab bar positions | grab bar=TERM-008
+PAR | load rating | force | grab bar=TERM-008
+PAR | reverberation time=TERM-007 | time | bathroom
+PRV | perforated tile or acoustic plasterboard on non-wet walls | acoustic ceiling treatment
+PAR | acoustic absorption=TERM-049 | NEW:coefficient | acoustic ceiling treatment
+PRV | label of thermostatic mixing valve setting in operation and maintenance manual | anti-scald valve=TERM-023
+MTH | recording of clinical temperature target by occupational therapist
+PRV | heated floor surface temperature, not air temperature, noted in operation and maintenance manual | heated floor
+PRV | consistent bathroom layout | bathroom
+PRV | intuitive single-action controls | control
+PRV | high-contrast grab bars | grab bar=TERM-008
+PRV | tactile identification of shower, basin and flush controls | control
+PRV | matte fixtures | fixture
+PAR | surface gloss | NEW:index | fixture
+PRV | consistent bathroom layout across all bathrooms in dwelling | bathroom
+PRV | bathroom pre-heating by timer or presence sensor before bathing | bathroom pre-heating
+PAR | inter-room temperature difference | NEW:temperature | thermal comfort=TERM-063
+PAR | pre-heating lead time | time | bathroom pre-heating
+PAR | ambient temperature | NEW:temperature | thermal comfort=TERM-063
+PRV | individual thermostat in bathroom | thermostat
+MTH | integrated thermal specification coordinated across consultants
+PRV | vibrotactile alert receiver within reach of shower and toilet | vibrotactile alert=TERM-026
+PRV | tactile identification of controls: raised dot on hot tap, tactile shower temperature indicator, raised or recessed flush button | control
+NOTE | skipped: primary-population statements, cost multipliers, citation additions (falls guidance, standards, evidence), the heat shock evidence statement, checklist lines duplicating the above
+SRC v10p06:L409
+SP | living room | residential
+EL | furniture layout | NEW:furniture
+EL | seating | NEW:furniture
+EL | haptic communication clear floor zone | communication
+EL | soft floor covering | circulation
+EL | natural light | lighting
+EL | window sill | housing
+EL | view to nature | NEW:landscape
+EL | interior planting | NEW:landscape
+PRV | furniture layout allowing turning circle | furniture layout
+PAR | turning circle=TERM-003 | length | living room
+PRV | seating specification ergonomic and acoustic | seating
+PRV | hearing loop in living room | hearing loop=TERM-006
+PRV | haptic communication clear floor zone | haptic communication clear floor zone
+PAR | clear floor space | NEW:area | haptic communication clear floor zone
+PRV | haptic communication zone adjacent to primary seating, not in traffic path | haptic communication clear floor zone
+PRV | vibrotactile alert from pager charging station | vibrotactile alert=TERM-026
+PRV | consistent furniture layout without rearrangement | living room
+PRV | acoustic ceiling treatment in living room | acoustic ceiling treatment
+PRV | soft floor covering | soft floor covering
+PRV | circadian lighting in living room | circadian lighting=TERM-018
+PRV | visual fire alarm or vibrating alert in living room | visual fire alarm=TERM-013
+PRV | warm colour temperature in the evening | circadian lighting=TERM-018
+PAR | colour temperature=TERM-024 | colour_temperature | circadian lighting=TERM-018
+PRV | low-saturation colour palette | living room
+PRV | plain floor without pattern | floor surface
+PRV | pictogram and word signage in shared spaces | pictogram signage=TERM-019
+PRV | living room as variable zone of sensory gradient | sensory gradient
+PRV | air filtration | air filtration
+PAR | ambient temperature | NEW:temperature | thermal comfort=TERM-063
+PRV | natural light strategy | natural light
+PAR | spatial daylight autonomy | NEW:percentage | natural light
+PRV | view to nature from window | view to nature
+PAR | Height Above Finish Floor or Ground=TERM-099 | length | window sill
+PRV | window sill low enough for seated view | window sill
+PRV | interior planting | interior planting
+PRV | familiar domestic furniture scale | living room
+PRV | consistent room layout | living room
+PRV | matte surfaces without specular reflection | living room
+PRV | low-pollen, non-latex plant species | interior planting
+PRV | no flowering or fragrant plants in dwellings of occupants with environmental sensitivity | interior planting
+PRV | no fragrant, high-movement or visually complex planting in calm sensory zones or sensory rooms | interior planting, sensory room=TERM-012
+PRV | window sill framed at construction | window sill
+PRV | electrical provision for future blackout blind motor at primary windows | blackout blind
+PAR | light transmission | NEW:percentage | blackout blind
+PRV | no loose floor coverings stated in handover and occupant guide | floor surface
+PAR | pile depth | length | soft floor covering
+PRV | firm underlay beneath low-pile carpet | soft floor covering
+PRV | hard floor with compensating acoustic ceiling treatment | acoustic ceiling treatment
+MTH | occupational therapy assessment for named mobility user
+PRV | skirting contrast against floor | floor surface
+PAR | LRV contrast=TERM-011 | luminous_reflectance | floor surface
+PRV | low-fragrance, high-texture species in shared residential care | interior planting
+PRV | matte table surface at communication position | haptic communication clear floor zone
+NOTE | skipped: primary-population statements; citation additions; merge remark (a document-editing note: biophilic item merged into another); checklist lines duplicating the above
+SRC v10p06:L489
+SP | kitchen | residential
+EL | countertop | NEW:furniture
+EL | pull-out drawer | hardware
+EL | cabinet pull | hardware
+EL | corner cabinet carousel | hardware
+EL | cabinet latch | hardware
+EL | dishwasher | hardware
+EL | refrigerator | hardware
+EL | oven | hardware
+EL | induction cooktop | hardware
+EL | range hood | acoustic
+EL | sink | bathroom
+EL | height-adjustable base unit | NEW:furniture
+PRV | multi-level countertops | countertop
+PAR | knee clearance | length | countertop, sink, induction cooktop
+PRV | pull-out drawers in lower cabinets | pull-out drawer
+PAR | drawer extension | length | pull-out drawer
+PAR | load rating | force | pull-out drawer
+PRV | soft-close drawers | pull-out drawer
+PRV | D-pull hardware | cabinet pull
+PAR | pull inside dimension | length | cabinet pull
+PRV | no round knobs | cabinet pull
+PRV | visual storage with transparent or glazed upper cabinet fronts | countertop
+PRV | front-loading appliances with lever controls | lever handle=TERM-004
+PRV | quiet range hood | range hood
+PAR | equipment noise level | sound_level | range hood
+PRV | lever hardware on all cabinets | lever handle=TERM-004
+PRV | lever tap and single-lever mixer | tap
+PAR | slip resistance | NEW:coefficient | floor surface
+PRV | LRV contrast at worktop edge and step edge | countertop
+PAR | LRV contrast=TERM-011 | luminous_reflectance | countertop
+PRV | pictogram and word appliance labels | pictogram signage=TERM-019
+PRV | extract ventilation in kitchen | extract ventilation
+PRV | window view from sink position | sink
+PRV | familiar domestic kitchen scale, not institutional | kitchen
+PRV | consistent colour coding | kitchen
+PRV | tactile identification on appliance controls | control
+PRV | matte work surfaces | countertop
+PRV | consistent kitchen layout without appliance rearrangement | kitchen
+PRV | pull-out carousel at corner cabinets with no dead-corner storage | corner cabinet carousel
+PRV | lever-action latch on upper cabinets, not magnetic push-catch | cabinet latch
+PRV | drawer-style dishwasher preferred | dishwasher
+PAR | Height Above Finish Floor or Ground=TERM-099 | length | dishwasher, oven, induction cooktop, control, countertop
+PRV | refrigerator with lower freezer drawer, no top-mount freezer | refrigerator
+PRV | side-hinged oven door with pull-out shelf | oven
+PRV | services routed at rear of knee clearance zone | countertop
+PRV | front-mounted induction cooktop controls and flat surface | induction cooktop
+PAR | auto-shutoff delay | time | induction cooktop
+PRV | floor void below base units for future motorised height-adjustable module | height-adjustable base unit
+PAR | floor void depth | length | height-adjustable base unit
+PRV | electrical provision for future induction cooktop at accessible height | induction cooktop
+EL | perch stool | NEW:furniture
+PRV | perch stool position at counter section with knee clearance and clear floor for stool legs | perch stool
+PRV | acoustic partition with closeable acoustic door between open-plan kitchen and living zone | acoustic door
+PAR | sound transmission class | NEW:index | acoustic door
+PRV | all kitchen controls within reach range | control
+PRV | single-lever mixer tap with limited handle throw | tap
+PAR | handle throw | length | tap
+PRV | individual thermostat in kitchen coordinated with bedroom thermal specification | thermostat
+NOTE | the next lines are labelled in the source as hallway lines but sit physically under this heading
+PRV | plain wall surfaces | hallway and internal circulation
+PRV | LRV contrast at door frames | door
+PRV | pictogram and word room identification | pictogram signage=TERM-019
+PRV | consistent corridor layout without furniture repositioning | corridor
+PRV | tactile guide line from entry door to all primary room doors | tactile walking surface indicator=TERM-010
+PAR | tactile guide line width | length | tactile walking surface indicator=TERM-010
+PAR | tactile guide line profile height | length | tactile walking surface indicator=TERM-010
+PAR | corridor width=TERM-002 | length | corridor
+NOTE | skipped: primary-population statements; citation additions (OT guidance names); remark on merge of storage into cabinetry; checklist lines duplicating the above
+SRC v10p06:L565
+SP | hallway and internal circulation | residential
+EL | rest point seating=TERM-052 | circulation
+EL | noise-absorbing floor | acoustic
+EL | motion-activated night lighting | lighting
+PRV | corridor clear width in hallway | corridor
+PRV | rest seating at regular intervals along hallway | rest point seating=TERM-052
+PAR | rest seating interval | length | rest point seating=TERM-052
+PRV | noise-absorbing floor in hallway | noise-absorbing floor
+PRV | visual fire alarm or vibrating alert in hallway | visual fire alarm=TERM-013
+PRV | LRV contrast at door frames and skirting | door
+PRV | landmarks at key junctions | landmark
+PRV | pictogram and word signage at room entries | pictogram signage=TERM-019
+PRV | consistent wayfinding signage | pictogram signage=TERM-019
+PRV | motion-activated night lighting at low level | motion-activated night lighting
+PAR | Height Above Finish Floor or Ground=TERM-099 | length | motion-activated night lighting
+PRV | lever hardware on all internal doors | lever handle=TERM-004
+PRV | isolated night-light circuit with motion sensor and warm low-output LED | motion-activated night lighting
+PAR | illuminance | NEW:illuminance | motion-activated night lighting
+PRV | all internal door frames framed for wider clear opening at construction | door
+PAR | door width=TERM-021 | length | door
+PRV | passing bays in corridors | corridor
+PRV | pictogram and tactile room identification at internal doors | pictogram signage=TERM-019
+PRV | tactile guide line from entry door to all primary rooms | tactile walking surface indicator=TERM-010
+PAR | tactile guide line width | length | tactile walking surface indicator=TERM-010
+PRV | corridor width allowing intervenor accompaniment on primary routes | corridor
+NOTE | interpreted: passing bays recorded from a citation-addition descriptor only
+NOTE | the next lines are labelled in the source as staircase lines but sit physically under this heading
+EL | stair nosing | circulation
+EL | handrail | circulation
+PRV | high-contrast step nosing | stair nosing
+PRV | consistent tread and riser dimensions with no tapered treads | staircase
+PAR | rise=TERM-095 | length | staircase
+PAR | tread depth | length | staircase
+PAR | LRV contrast=TERM-011 | luminous_reflectance | stair nosing
+PRV | handrail tactile return at each landing | handrail
+PRV | tactile warning dome field at top and bottom of each stair run | tactile walking surface indicator=TERM-010
+NOTE | interpreted: riser height recorded under rise=TERM-095 because the stair text names riser dimensions; reviewer to confirm the match
+NOTE | skipped: primary-population statements; citation additions; checklist lines duplicating the above
+SRC v10p06:L615
+SP | staircase | residential
+PRV | handrail on both sides, continuous | handrail
+PAR | handrail diameter | length | handrail
+PRV | nosing contrast strip full width | stair nosing
+PAR | LRV contrast=TERM-011 | luminous_reflectance | stair nosing
+PRV | stair acoustic treatment to reduce impact noise | staircase
+PRV | motion-activated tread-level lighting | motion-activated night lighting
+PRV | visual fire alarm at stair head | visual fire alarm=TERM-013
+PRV | pictogram and word floor level signage | pictogram signage=TERM-019
+PRV | handrail brackets that keep the grip continuous, not wall-recessed | handrail
+PRV | straight stair geometry with no winder at top or bottom | staircase
+PRV | structural channel in wall at stringer height for future stairlift | stairlift
+PRV | electrical supply conduit to stair base and top | stairlift
+PRV | structural zone for future through-floor lift on each floor | through-floor lift
+PAR | lift zone dimensions | NEW:area | through-floor lift
+PRV | handrail continues at same height across landings | handrail
+PAR | Height Above Finish Floor or Ground=TERM-099 | length | handrail
+PRV | nosing contrast across full tread width | stair nosing
+PAR | nosing depth | length | stair nosing
+PAR | nosing flushness | length | stair nosing
+PRV | motion-activated stair lighting at each tread level | motion-activated night lighting
+PRV | handrail extension past last riser with return to wall | handrail
+PAR | handrail extension | length | handrail
+PRV | tactile warning dome field at top and bottom of each stair run | tactile walking surface indicator=TERM-010
+NOTE | skipped: primary-population statements; citation additions; checklist lines duplicating the above
+SRC v10p06:L673
+PRV | grab bar structural blocking at all positions | grab bar=TERM-008
+PRV | ceiling hoist track blocking | ceiling hoist
+PRV | stair structural channel for future stairlift | stairlift
+PRV | zero-threshold floor recess for wet room | zero-threshold shower
+PRV | through-floor lift structural zone | through-floor lift
+PRV | smart lock conduit | smart lock
+PRV | bedside control conduit | bedside control panel
+PRV | electric vehicle charger conduit | electric vehicle charge point
+PRV | accessible entry door framed for wider clear opening | entrance door
+PRV | structural floor provision for large body size | grab bar=TERM-008
+MTH | drawing confirmation of critical provisions
+NOTE | interpreted: the register restates provisions recorded above; critical provisions must appear on a named construction drawing, recorded as the method
+NOTE | skipped: retrofit cost multipliers, drawing type and stage columns
+SRC v10p07:L14
+EL | level threshold=TERM-022 | circulation
+PRV | step-free entry at all access points | level threshold=TERM-022
+EL | automatic door | circulation
+PRV | automatic doors at primary entrance | automatic door
+PAR | sensor zone depth | length | automatic door
+PAR | door hold-open time | time | automatic door
+PAR | corridor width=TERM-002 | length | corridor
+EL | accessible toilet | bathroom
+PRV | accessible toilet on each public floor | accessible toilet
+PRV | turning circle, bilateral grab bars and anti-scald mixing in accessible toilet | accessible toilet, turning circle=TERM-003, grab bar=TERM-008, anti-scald valve=TERM-023
+EL | service counter | circulation
+PRV | dual-height counter | service counter
+PAR | counter height | length | service counter
+PAR | counter section length | length | service counter
+PRV | hearing loop at all service counters | hearing loop=TERM-006
+PRV | room hearing loop in all assembly spaces | hearing loop=TERM-006
+PRV | flicker-free LED lighting throughout, no fluorescent | luminaire
+PAR | flicker percentage | NEW:percentage | luminaire
+PRV | LRV contrast at step edges, door frames, platform edges and counter edges | level threshold=TERM-022
+PAR | LRV contrast=TERM-011 | luminous_reflectance | level threshold=TERM-022
+PRV | lever hardware on all internal doors, no round knobs | lever handle=TERM-004
+PRV | all controls within reach range | control
+PAR | Height Above Finish Floor or Ground=TERM-099 | length | control
+PRV | pictogram, word and Braille signage at all room entries | pictogram signage=TERM-019
+EL | refuge area | fire_safety
+EL | evacuation lift | fire_safety
+MTH | personal emergency evacuation plan
+MTH | evacuation lift strategy
+PRV | air filtration in all buildings | air filtration
+PRV | rest seating on all primary routes | rest point seating=TERM-052
+PAR | rest seating interval | length | rest point seating=TERM-052
+MTH | conflict scope classification
+NOTE | interpreted: conflict scope classification (inter-group, intra-individual, both) is a process for sorting cross-population conflicts
+NOTE | interpreted: a larger corridor width for health and transport buildings is a building-type condition, not a second parameter
+NOTE | skipped: wording note that the guidebook's 'mandatory' is a recommendation; epistemic disclosure; reasons-column statements; drawing and design stage columns
+SRC v10p07:L48
+SP | education building | non-residential
+SP | classroom | non-residential
+SP | assembly hall | non-residential
+SP | science or specialist room | non-residential
+SP | library or study space | non-residential
+EL | acoustic zone | acoustic
+EL | height-adjustable desk | NEW:furniture
+EL | haptic communication clear floor zone | communication
+EL | chemical fume extraction | NEW:air_quality
+EL | tap | hardware
+EL | tactile building map station | wayfinding
+EL | sensory transition buffer | sensory
+EL | quiet zone | sensory
+EL | sensory-reduced workstation | sensory
+EL | sensory room=TERM-012 | sensory
+EL | sensory gradient | sensory
+EL | landmark | wayfinding
+EL | vibrotactile alert=TERM-026 | communication
+EL | pictogram signage=TERM-019 | wayfinding
+EL | visual fire alarm=TERM-013 | fire_safety
+EL | hearing loop=TERM-006 | acoustic
+PRV | acoustic zoning of rooms | acoustic zone
+PAR | reverberation time=TERM-007 | time | classroom, sensory room=TERM-012, library or study space
+PAR | indoor ambient noise level=TERM-096 | sound_level | classroom, sensory room=TERM-012
+PAR | signal-to-noise ratio | NEW:ratio | classroom
+PAR | speech intelligibility=TERM-050 | NEW:index | classroom
+PRV | hearing loop in classrooms and assembly spaces | hearing loop=TERM-006
+PRV | height-adjustable desks | height-adjustable desk
+PAR | proportion of height-adjustable desks | NEW:percentage | height-adjustable desk
+PAR | desk height range | length | height-adjustable desk
+PRV | haptic communication clear floor zone at designated seating | haptic communication clear floor zone
+PAR | clear floor space | NEW:area | haptic communication clear floor zone
+PRV | sensory room | sensory room=TERM-012
+PAR | provision ratio | NEW:ratio | sensory room=TERM-012
+PRV | chemical fume extraction in science rooms | chemical fume extraction
+PRV | tap controls suited to laboratory use | tap
+PRV | landmark at corridor junctions | landmark
+PRV | sensory buffer zones in corridors | sensory transition buffer
+PRV | quiet zone in library | quiet zone
+PRV | tactile building map at library entrance | tactile building map station
+PRV | no fluorescent lighting in classrooms | luminaire
+PRV | fragrance-free zones throughout | classroom
+MTH | fragrance-free policy=TERM-085
+PRV | dedicated sensory-reduced workstation for staff | sensory-reduced workstation
+MTH | reasonable adjustment for staff
+PRV | tactile building map station at principal entrance | tactile building map station
+PRV | vibrotactile alert infrastructure from BMS relay in classrooms | vibrotactile alert=TERM-026
+PRV | sensory retreat and quiet room in all settings serving neurodivergent students | sensory room=TERM-012
+PRV | user control of sensory environment | sensory room=TERM-012
+EL | cognitive accessibility and easy read=TERM-086 | communication
+PRV | easy read format for public-facing information and signage | cognitive accessibility and easy read=TERM-086
+PRV | pictogram and single-word room identification | pictogram signage=TERM-019
+PRV | consistent layout with no unexpected spatial changes | education building
+PAR | corridor width=TERM-002 | length | corridor
+PAR | turning circle=TERM-003 | length | education building
+MTH | acoustic consultant brief at schematic design
+PRV | noisy rooms such as music room and gymnasium not adjacent to classrooms | acoustic zone
+PRV | sensory room adjacent to but separated from main circulation | sensory room=TERM-012
+PRV | refuge locations on fire strategy | refuge area
+PRV | strobe with supplemental vibrotactile alert | visual fire alarm=TERM-013, vibrotactile alert=TERM-026
+PRV | independent loop audio input and no broadcast audio in neurodivergent zones | hearing loop=TERM-006
+PRV | LRV contrast on primary routes with lower contrast in retreat zones | sensory room=TERM-012
+PAR | LRV contrast=TERM-011 | luminous_reflectance | circulation route=TERM-048
+EL | supplemental radiant heating | thermal
+PRV | ambient temperature limit with supplemental radiant heating at seating | supplemental radiant heating
+PAR | ambient temperature | NEW:temperature | thermal comfort=TERM-063
+PRV | automatic door with sensor zone, chime and glazed leaf | automatic door
+PAR | door opening travel time | time | automatic door
+NOTE | interpreted: this is also the source for the conflict register shared by every building type below; it is recorded once here and the later headings carry a skipped note
+NOTE | interpreted: education building may equal school learning environment=TERM-070 in scope but the source heading covers schools, universities and training facilities, so a separate SP name is used
+NOTE | skipped: prevalence and population statements; evidence-basis remarks; room volume and student-count conditions; checklist lines duplicating the above
+SRC v10p07:L99
+SP | healthcare building | non-residential
+SP | entry or reception | non-residential
+SP | consulting room | non-residential
+SP | patient ward or bed space | non-residential
+SP | pharmacy or counter | non-residential
+SP | imaging or treatment room | non-residential
+SP | sensory room (healthcare) | non-residential
+EL | call button | communication
+EL | personal cooling | thermal
+EL | intervenor adjacency zone | communication
+EL | HEPA filtration | NEW:air_quality
+EL | visual schedule board | communication
+EL | tactile building map station | wayfinding
+EL | Changing Places toilet=TERM-058 | bathroom
+EL | circadian lighting=TERM-018 | lighting
+EL | landmark | wayfinding
+EL | hearing loop=TERM-006 | acoustic
+EL | grab bar=TERM-008 | bathroom
+PRV | hearing loop in consulting room | hearing loop=TERM-006
+PAR | room area | NEW:area | consulting room
+PAR | illuminance | NEW:illuminance | consulting room
+PAR | indoor ambient noise level=TERM-096 | sound_level | consulting room
+PAR | ventilation rate | NEW:airflow | consulting room
+PRV | full fresh-air supply with no recirculation in consulting and treatment rooms | consulting room, imaging or treatment room
+PRV | HEPA filtration in clinical areas | HEPA filtration
+PRV | bilateral call buttons at bed space | call button
+PRV | bilateral grab bars at bed space and accessible patient bathrooms | grab bar=TERM-008
+PRV | transfer grab bars in imaging and treatment rooms | grab bar=TERM-008
+PAR | turning circle=TERM-003 | length | patient ward or bed space
+PRV | circadian lighting in inpatient settings | circadian lighting=TERM-018
+PAR | melanopic illuminance | NEW:illuminance | circadian lighting=TERM-018
+PAR | colour temperature=TERM-024 | colour_temperature | circadian lighting=TERM-018
+PAR | ambient temperature | NEW:temperature | thermal comfort=TERM-063
+PAR | outlet water temperature | NEW:temperature | anti-scald valve=TERM-023
+PRV | personal cooling provision in neurology ward | personal cooling
+PRV | sensory room per ward in mental health, child and adolescent and paediatric settings | sensory room=TERM-012
+PAR | provision ratio | NEW:ratio | sensory room=TERM-012
+PAR | reverberation time=TERM-007 | time | sensory room=TERM-012
+PRV | fragrance-free throughout clinical settings | healthcare building
+MTH | fragrance-free policy=TERM-085
+PRV | landmarks at corridor junctions and room entries in dementia care | landmark
+PRV | plain flooring throughout dementia wards | floor surface
+PRV | tactile building map station at principal entrance | tactile building map station
+PRV | vibrotactile BMS relay at bed spaces and accessible bathrooms | vibrotactile alert=TERM-026
+PRV | intervenor adjacency space at reception, pharmacy and consultation counters | intervenor adjacency zone
+PAR | clear floor space | NEW:area | intervenor adjacency zone
+PRV | haptic communication clear floor zone at waiting positions | haptic communication clear floor zone
+PRV | tactile approach route from reception to consulting room | tactile walking surface indicator=TERM-010
+PRV | tactile room identification by Braille and raised pictogram at clinical doors | pictogram signage=TERM-019
+PRV | consistent room layout across consultation rooms and ward rooms with identical bed, call button and bathroom door positions | healthcare building
+PRV | accessible health literacy signage at reception | pictogram signage=TERM-019
+PRV | pictogram appointment stages | pictogram signage=TERM-019
+PRV | familiar domestic-scale waiting area | healthcare building
+MTH | communication passport at bedside
+PRV | visual schedule board | visual schedule board
+MTH | consistent staff approach
+PRV | reduced environmental complexity in ward bay | patient ward or bed space
+PRV | easy read format for consent forms, patient information and appointment letters | cognitive accessibility and easy read=TERM-086
+PRV | loop floor plan without dead ends | healthcare building
+PRV | quiet space accessible without staff mediation | sensory room=TERM-012
+PRV | support worker accommodation at clinical appointment points | consulting room
+MTH | acoustic consultant brief at schematic design
+PRV | Changing Places toilet where jurisdiction requires | Changing Places toilet=TERM-058
+MTH | fragrance-free policy in facilities management brief
+MTH | personal emergency evacuation plan
+PRV | refuge locations on fire strategy | refuge area
+NOTE | conflict register: identical to the register at v10p07:L48; skipped: repeated verbatim
+NOTE | skipped: population statements; ward-type conditions; checklist lines duplicating the above; the circadian EML unit named in the text recorded as melanopic illuminance on interpretation
+SRC v10p07:L155
+SP | workplace | non-residential
+SP | arrival or reception | non-residential
+SP | open-plan office | non-residential
+SP | focus or quiet room | non-residential
+SP | lie-down or recovery room | non-residential
+SP | meeting room | non-residential
+SP | break room or kitchen | non-residential
+SP | accessible desk workstation | non-residential
+EL | acoustic pod | acoustic
+EL | quiet room | sensory
+EL | recumbent rest surface | NEW:furniture
+EL | visual paging display | communication
+EL | acoustic ceiling treatment | acoustic
+EL | sensory-reduced workstation | sensory
+EL | height-adjustable desk | NEW:furniture
+EL | tactile building map station | wayfinding
+EL | haptic communication clear floor zone | communication
+EL | vibrotactile alert=TERM-026 | communication
+PRV | acoustic pods or booths for concentration work | acoustic pod
+PAR | provision ratio | NEW:ratio | acoustic pod, quiet room, lie-down or recovery room
+PRV | acoustic ceiling throughout open plan | acoustic ceiling treatment
+PAR | acoustic absorption=TERM-049 | NEW:coefficient | acoustic ceiling treatment
+PRV | no sound masking in neurodivergent workspaces | sound masking=TERM-029
+PRV | ambient natural sound at individual desks as alternative to masking | open-plan office
+PAR | ambient natural sound level | sound_level | open-plan office
+PRV | quiet room in workplace | quiet room
+PAR | reverberation time=TERM-007 | time | quiet room, acoustic pod
+PAR | indoor ambient noise level=TERM-096 | sound_level | quiet room, lie-down or recovery room
+PRV | enclosed lie-down room with lockable door, daybed or clinical recliner and blackout capability | lie-down or recovery room
+PAR | rest surface size | NEW:area | recumbent rest surface
+PAR | recline angle | NEW:angle | recumbent rest surface
+PRV | temperature control and individual thermostat in lie-down room | thermostat
+PRV | meeting room hearing loop | hearing loop=TERM-006
+EL | hearing loop=TERM-006 | acoustic
+PRV | real-time captioning in meeting rooms | captioning=TERM-025
+PRV | visual paging | visual paging display
+PAR | illuminance | NEW:illuminance | meeting room
+PAR | turning circle=TERM-003 | length | meeting room
+PRV | haptic communication clear floor zone at table end | haptic communication clear floor zone
+PRV | height-adjustable desks at workstations | height-adjustable desk
+PAR | proportion of height-adjustable desks | NEW:percentage | height-adjustable desk
+PRV | sensory-reduced workstation for staff | sensory-reduced workstation
+MTH | reasonable adjustment register
+PRV | individual window or blind control at each workstation | open-plan office
+PRV | individual temperature control at each office, not shared thermostat only | thermostat
+EL | thermostat | thermal
+MTH | fragrance-free policy=TERM-085
+PRV | air filtration in all workplace ventilation | air filtration
+PRV | tactile building map station at principal entrance and floor entry | tactile building map station
+PRV | haptic communication clear floor zone at designated workstation and regularly used meeting rooms | haptic communication clear floor zone
+PAR | clear floor space | NEW:area | haptic communication clear floor zone, accessible desk workstation
+PRV | vibrotactile alert pager infrastructure at workstation and meeting rooms | vibrotactile alert=TERM-026
+PRV | easy read workplace documentation | cognitive accessibility and easy read=TERM-086
+EL | cognitive accessibility and easy read=TERM-086 | communication
+PRV | pictogram wayfinding | pictogram signage=TERM-019
+EL | pictogram signage=TERM-019 | wayfinding
+PRV | clearance at workstations for support worker | accessible desk workstation
+PRV | no parallel hard surfaces in open plan | open-plan office
+PRV | quiet room with acoustic door | acoustic door
+EL | acoustic door | acoustic
+NOTE | interpreted: lines on the lie-down room appear twice in the source (space table and enhancements, two bullets); recorded once
+NOTE | conflict register: identical to the register at v10p07:L48; skipped: repeated verbatim
+NOTE | skipped: prevalence and population statements; accommodation-network citation; checklist lines duplicating the above; a voice remark on mandatory wording
+SRC v10p07:L207
+SP | retail and commercial building | non-residential
+SP | main retail floor | non-residential
+SP | service counter or till | non-residential
+SP | fitting room | non-residential
+SP | cafe or food service | non-residential
+SP | sensory room or quiet space (retail) | non-residential
+EL | accessible parking=TERM-027 | circulation
+PRV | accessible parking proximity to entry | accessible parking=TERM-027
+PRV | step-free entry from accessible parking | level threshold=TERM-022
+EL | aisle | circulation
+PAR | corridor width=TERM-002 | length | aisle
+PRV | clear routes between display units | aisle
+PRV | no fluorescent lighting in retail | luminaire
+PRV | sensory buffer zone at entry of large stores | sensory transition buffer
+EL | fold-down seat | NEW:furniture
+PRV | accessible fitting room with turning circle and grab bar blocking | fitting room, grab bar=TERM-008
+PAR | turning circle=TERM-003 | length | fitting room
+PAR | door width=TERM-021 | length | fitting room
+PRV | fold-down seat in fitting room | fold-down seat
+PRV | grab bar both sides of seat | grab bar=TERM-008
+PAR | Height Above Finish Floor or Ground=TERM-099 | length | mirror
+PRV | lowered mirror edge in fitting room | mirror
+PRV | lever door hardware in fitting room | lever handle=TERM-004
+PRV | dual-height counter at till | service counter
+PRV | hearing loop at counters | hearing loop=TERM-006
+PRV | visual display for announcements at service points | visual paging display
+EL | visual paging display | communication
+PRV | accessible seating at cafe | accessible seating
+EL | accessible seating | NEW:furniture
+PRV | sensory room or quiet space in large stores | sensory room=TERM-012
+PAR | provision ratio | NEW:ratio | sensory room=TERM-012
+PRV | tactile route through main retail floor from entry to service counter | tactile walking surface indicator=TERM-010
+PRV | consistent department and aisle layout without seasonal rearrangement of primary route | main retail floor
+PRV | tactile building map at principal entrance | tactile building map station
+PRV | simplified wayfinding with plain circulation routes and clear sightlines to service counter | wayfinding=TERM-028
+PRV | pictogram department signage | pictogram signage=TERM-019
+PRV | structured queue management | service counter or till
+PRV | matte floor finish throughout | floor surface
+PAR | surface gloss | NEW:index | floor surface
+PRV | vibrotactile alert for queue or service number call | vibrotactile alert=TERM-026
+PRV | consistent department layout across store chain | retail and commercial building
+PAR | choices per junction | NEW:count | wayfinding=TERM-028
+PRV | muted sensory environment in checkout zone | service counter or till
+PRV | plain flooring | floor surface
+NOTE | conflict register: identical to the register at v10p07:L48; skipped: repeated verbatim
+NOTE | skipped: population statements; the measure of store size (floor area) as a condition of the sensory room item; checklist lines duplicating the above
+SRC v10p07:L261
+SP | cultural building | non-residential
+SP | main entry or foyer | non-residential
+SP | gallery or display space | non-residential
+SP | auditorium or theatre | non-residential
+SP | library or reading room | non-residential
+SP | place of worship | non-residential
+EL | audio description infrastructure | communication
+EL | wheelchair position | circulation
+EL | directional speaker | communication
+EL | personal listening receiver | communication
+EL | tactile model | wayfinding
+EL | interpreter position | communication
+EL | visual paging display | communication
+PRV | tactile building map at all cultural venue entrances | tactile building map station
+PRV | sensory transition at foyer | sensory transition buffer
+PRV | audio description infrastructure in galleries | audio description infrastructure
+PRV | directional speaker at each display position | directional speaker
+PRV | personal receiver via hearing loop or broadcast audio | personal listening receiver
+PRV | tactile models at key exhibits | tactile model
+PRV | wheelchair positions at multiple viewing angles with sightlines equal to ambulant seating | wheelchair position
+PAR | proportion of capacity as wheelchair positions | NEW:percentage | wheelchair position
+PRV | hearing loop in auditorium, lecture room and assembly spaces | hearing loop=TERM-006
+PRV | captioning screen positions in assembly spaces | captioning=TERM-025
+PRV | designated front-third seating with direct sightline to performer and interpreter | auditorium or theatre
+PRV | interpreter seating with face illuminance | interpreter position
+PAR | illuminance | NEW:illuminance | interpreter position
+PRV | quiet zone in library | quiet zone
+EL | quiet zone | sensory
+PAR | reverberation time=TERM-007 | time | library or reading room
+PRV | no public address announcements in quiet zones | quiet zone
+PRV | visual display paging | visual paging display
+PAR | sound pressure level | sound_level | auditorium or theatre
+PRV | room sound level set for general communication, not neurodivergent threshold | auditorium or theatre
+PRV | sensory room at venue | sensory room=TERM-012
+PRV | sensory room adjacent to foyer, not in gallery depth | sensory room=TERM-012
+PRV | haptic communication clear floor zone at aisle-end seats | haptic communication clear floor zone
+PAR | clear floor space | NEW:area | haptic communication clear floor zone
+PAR | proportion of capacity as designated deafblind positions | NEW:percentage | haptic communication clear floor zone
+PRV | haptic communication zone at interpreter seating in place of worship | haptic communication clear floor zone
+PRV | variety of seating in place of worship | accessible seating
+PRV | vibrotactile alert infrastructure at venues with public assembly spaces | vibrotactile alert=TERM-026
+MTH | tactile building map update procedure after layout change
+PAR | map update interval | time | tactile building map station
+NOTE | skipped: population statements; room-code items listed in the space table by code only (lighting, signage and wayfinding codes with no title in the text); the reverberation and sound level figures given for concert halls; checklist lines duplicating the above
+NOTE | conflict register: identical to the register at v10p07:L48; skipped: repeated verbatim
+SRC v10p07:L306
+SP | hospitality building | non-residential
+SP | accessible hotel room | non-residential
+SP | hotel bathroom | non-residential
+SP | restaurant or dining space | non-residential
+SP | conference or meeting space | non-residential
+SP | pool or leisure space | non-residential
+EL | vibrating wake-up alarm | communication
+EL | safe | hardware
+EL | wardrobe rail | hardware
+EL | dining table | NEW:furniture
+EL | menu | communication
+EL | pool hoist | circulation
+PRV | accessible hotel room specified to residential standard | accessible hotel room
+PRV | wet room with zero-threshold shower in accessible hotel room | zero-threshold shower
+PRV | bilateral grab bars and anti-scald mixing in hotel bathroom | grab bar=TERM-008, anti-scald valve=TERM-023
+PRV | visual fire alarm in hotel room | visual fire alarm=TERM-013
+PRV | vibrating wake-up alarm | vibrating wake-up alarm
+PRV | hearing loop hook-up at bedside | hearing loop=TERM-006
+PRV | accessible safe | safe
+PRV | wardrobe rail with adjustable option | wardrobe rail
+PAR | Height Above Finish Floor or Ground=TERM-099 | length | safe, wardrobe rail
+PRV | dining tables with turning circle at both ends | dining table
+PAR | turning circle=TERM-003 | length | dining table
+PAR | proportion of dining tables with turning circle | NEW:percentage | dining table
+PRV | not fixed bench seating only | accessible seating
+EL | accessible seating | NEW:furniture
+PRV | menu in large print | menu
+PAR | Character Height=TERM-100 | length | menu
+PRV | pool hoist provision | pool hoist
+PAR | reverberation time=TERM-007 | time | pool or leisure space
+PRV | accessible changing with grab bar blocking | grab bar=TERM-008
+PAR | slip resistance | NEW:coefficient | floor surface
+PRV | all guest room controls within reach range | control
+PRV | bedside panel controls all room services | bedside control panel
+PRV | sensory room or quiet space in hotels and conference centres | sensory room=TERM-012
+PAR | provision ratio | NEW:ratio | sensory room=TERM-012
+NOTE | interpreted: Character Height=TERM-100 used for large print type size on menus
+NOTE | conflict register: identical to the register at v10p07:L48; skipped: repeated verbatim
+NOTE | skipped: population statements; checklist lines duplicating the above; the remark that hotel rooms are temporary residential environments assessed against the residential matrices
+SRC v10p07:L349
+SP | transport building | non-residential
+SP | entry or ticket hall | non-residential
+SP | platform or boarding area | non-residential
+SP | lifts and escalators | non-residential
+SP | information or wayfinding point | non-residential
+EL | lift control | hardware
+EL | escalator | circulation
+EL | beacon navigation | wayfinding
+EL | staff contact point | communication
+EL | tactile departure board | communication
+EL | visual caption display | communication
+EL | public address system | communication
+PRV | graded luminance transition at entries from exterior to interior | gradual lighting transition zone
+PAR | transition zone length | length | gradual lighting transition zone
+PAR | illuminance | NEW:illuminance | gradual lighting transition zone
+PRV | sensory buffer zone at entry | sensory transition buffer
+PRV | tactile walking surface indicator at platform edge | tactile walking surface indicator=TERM-010
+PAR | warning strip depth | length | tactile walking surface indicator=TERM-010
+PRV | hearing loop and broadcast audio at platforms | hearing loop=TERM-006
+PRV | visual display at platforms | visual caption display
+PRV | accessible lift dimensions suited to users | accessible lift=TERM-014
+PAR | lift car dimensions | length | accessible lift=TERM-014
+PRV | tactile and audible lift controls | lift control
+PRV | sensory room or quiet area at interchange | sensory room=TERM-012
+PAR | provision ratio | NEW:ratio | sensory room=TERM-012
+PRV | tactile building map at major interchange entries | tactile building map station
+PRV | loop layout without dead ends | transport building
+PRV | landmark at every decision point | landmark
+PRV | pictogram and Braille signage | pictogram signage=TERM-019
+PRV | beacon navigation | beacon navigation
+PRV | public address with captioned visual display | public address system, visual caption display
+PAR | announcement level above ambient | sound_level | public address system
+PRV | vibrotactile alert at all waiting zones | vibrotactile alert=TERM-026
+PRV | accessible route alternative to primary crowd flows | circulation route=TERM-048
+PAR | corridor width=TERM-002 | length | circulation route=TERM-048
+PRV | accessible route adjacent to sensory room with staff contact point at route entry | staff contact point
+PRV | two exit routes from all passenger zones | transport building
+PRV | broadcast audio readiness in all new terminal infrastructure | personal listening receiver
+EL | personal listening receiver | communication
+PRV | real-time departure information in multiple formats simultaneously | visual caption display
+PAR | Character Height=TERM-100 | length | visual caption display
+PAR | viewing distance | length | visual caption display
+PAR | LRV contrast=TERM-011 | luminous_reflectance | visual caption display
+PRV | arrival, departure, platform, delay and disruption information on visual displays | visual caption display
+PRV | tactile departure boards, refreshable tactile display, Braille supplement or audio handset | tactile departure board
+PRV | public address announcements captioned simultaneously | visual caption display
+PAR | caption lag | time | visual caption display
+PRV | tactile building map at all interchange entrances and platform access points | tactile building map station
+PRV | vibrotactile floor panels or personal pager infrastructure at platforms | vibrotactile alert=TERM-026
+PRV | haptic communication clear floor zone at assistance points and waiting areas | haptic communication clear floor zone
+PRV | staff assistance points with tactile communication materials | staff contact point
+PAR | clear floor space | NEW:area | haptic communication clear floor zone, staff contact point
+PRV | refuge, evacuation lift and personal evacuation plan on fire strategy | refuge area, evacuation lift
+EL | tactile building map station | wayfinding
+NOTE | the departure-information provision is flagged in the source as single-jurisdiction and thin; the tactile format is stated as the guidebook's own recommendation ahead of the field
+NOTE | conflict register: identical to the register at v10p07:L48; skipped: repeated verbatim
+NOTE | skipped: population statements; jurisdiction-specific paving depths; checklist lines duplicating the above
+SRC v10p08:L19
+MTH | engineering coordination register
+MTH | consultant brief template
+NOTE | skipped: statement that the part is not a substitute for engineering design
+SRC v10p08:L30
+MTH | parallel specification in architect specification and consultant brief
+MTH | stage sequencing of items that cannot be retrofitted
+MTH | commissioning test for each measurable performance target
+MTH | single authoritative source for performance targets
+SRC v10p08:L40
+MTH | acoustic engineering coordination
+MTH | electrical engineering coordination
+MTH | mechanical engineering coordination
+MTH | structural engineering coordination
+EL | underfloor heating | thermal
+EL | floating plant room | NEW:structure
+EL | refuge area | fire_safety
+EL | lift shaft | NEW:structure
+EL | ceiling hoist | housing
+PRV | grab bar blocking in structural scope | grab bar=TERM-008
+NOTE | interpreted: the four engineering disciplines (acoustic, electrical, mechanical, structural) and their named scopes are recorded as methods; named elements (underfloor heating, floating plant room, refuge enclosure, lift shaft, hoist track, grab bar blocking, floor recess) appear later in this part
+SRC v10p08:L53
+MTH | engineering dependency test for design items
+MTH | flagging of items that cannot be retrofitted
+MTH | ready-for-occupancy performance test
+NOTE | skipped: column definitions and stage abbreviations
+SRC v10p08:L72
+EL | acoustic buffer zone | acoustic
+EL | acoustic ceiling panel | acoustic
+EL | acoustic partition | acoustic
+EL | acoustic wall panel | acoustic
+EL | bass trap | acoustic
+EL | HVAC system | thermal
+EL | floating plant room | NEW:structure
+EL | hearing loop=TERM-006 | acoustic
+EL | sound field system | acoustic
+EL | sensory room=TERM-012 | sensory
+PRV | acoustic buffer zones at noisy adjacencies | acoustic buffer zone
+PAR | indoor ambient noise level=TERM-096 | sound_level | sensitive spaces, HVAC system
+PAR | acoustic absorption=TERM-049 | NEW:coefficient | acoustic ceiling panel
+PAR | sound transmission class | NEW:index | acoustic partition
+PRV | acoustic wall panels and bass trapping | acoustic wall panel, bass trap
+PRV | acoustic wall panels for mid-frequency treatment | acoustic wall panel
+PRV | HVAC noise control in sensitive spaces | HVAC system
+PRV | vibration isolation of plant by floating plant room | floating plant room
+PAR | vibration velocity | NEW:vibration | floating plant room
+PRV | counter hearing loop | hearing loop=TERM-006
+PRV | room hearing loop | hearing loop=TERM-006
+PAR | loop field strength | NEW:field_strength | hearing loop=TERM-006
+PRV | sound field system in classroom and assembly | sound field system
+PAR | speech intelligibility=TERM-050 | NEW:index | sound field system
+PAR | reverberation time=TERM-007 | time | sensitive spaces
+PRV | speech privacy at clinical partitions | acoustic partition
+PAR | speech privacy index | NEW:index | acoustic partition
+PRV | sensory room with multi-sensory environment | sensory room=TERM-012
+PRV | vibrotactile-only alerting in sensory room | sensory room=TERM-012
+PRV | background noise control in open-plan office | HVAC system
+MTH | simultaneous issue of acoustic and mechanical briefs at schematic design
+NOTE | skipped: flutter echo item and tactile warning surface item named as excluded for lack of engineering dependency; stage, not-retrofittable and ready-for-occupancy columns recorded as methods above
+SRC v10p08:L97
+EL | acoustic paging system | communication
+EL | circadian lighting=TERM-018 | lighting
+EL | luminaire | lighting
+EL | task lighting | lighting
+EL | natural light | lighting
+EL | visual fire alarm=TERM-013 | fire_safety
+EL | audio beacon | wayfinding
+EL | secured outdoor loop path | NEW:landscape
+EL | gate | circulation
+EL | accessible lift=TERM-014 | circulation
+EL | accessible parking=TERM-027 | circulation
+EL | automatic door | circulation
+EL | evacuation lift | fire_safety
+EL | uninterruptible power supply | NEW:power
+EL | height-adjustable work surface | NEW:furniture
+EL | height-adjustable seating | NEW:furniture
+EL | individual environmental control | hardware
+EL | visual paging display | communication
+EL | captioning=TERM-025 | communication
+EL | visual intercom | communication
+EL | nurse call | communication
+EL | emergency pull cord | communication
+EL | ceiling hoist | housing
+EL | refuge intercom | communication
+PRV | acoustic paging system | acoustic paging system
+PAR | speech intelligibility=TERM-050 | NEW:index | acoustic paging system
+PAR | melanopic illuminance | NEW:illuminance | circadian lighting=TERM-018
+PAR | colour temperature=TERM-024 | colour_temperature | circadian lighting=TERM-018
+PRV | automated colour temperature shift with manual override | circadian lighting=TERM-018
+PAR | colour rendering index | NEW:index | luminaire
+PRV | no fluorescent lighting | luminaire
+PRV | flicker-free LED | luminaire
+PAR | flicker percentage | NEW:percentage | luminaire
+PRV | gradual lighting transition zones | gradual lighting transition zone
+EL | gradual lighting transition zone | lighting
+PAR | illuminance ratio across transition | NEW:ratio | gradual lighting transition zone
+PRV | individual dimming control | dimming control
+EL | dimming control | lighting
+PAR | dimming range | NEW:percentage | dimming control
+PAR | response time | time | dimming control, individual environmental control, nurse call
+PRV | indirect or uplighting for glare control | luminaire
+PAR | unified glare rating | NEW:index | luminaire
+PRV | task lighting at task surfaces | task lighting
+PAR | illuminance | NEW:illuminance | task lighting, accessible parking=TERM-027, secured outdoor loop path
+PRV | maximisation of natural light with supplementary electric lighting in transition zones | natural light, gradual lighting transition zone
+PRV | visual fire alarm strobe independent of audio circuit | visual fire alarm=TERM-013
+PAR | flash rate | NEW:frequency | visual fire alarm=TERM-013
+PAR | flash intensity | NEW:luminous_intensity | visual fire alarm=TERM-013
+PRV | power at each audio beacon node | audio beacon
+PRV | secured outdoor loop path with gate operation and lighting | secured outdoor loop path, gate
+PRV | accessible lift power, controls and floor announcement | accessible lift=TERM-014
+PAR | operating force=TERM-005 | force | accessible lift=TERM-014, automatic door
+PAR | travel time | time | accessible lift=TERM-014
+PRV | external lighting at accessible parking | accessible parking=TERM-027
+PRV | low-energy operator on automatic door | automatic door
+PRV | evacuation lift power, intercom and uninterruptible supply | evacuation lift, refuge intercom, uninterruptible power supply
+PAR | uninterruptible power endurance time | time | uninterruptible power supply
+PRV | power at each electric height-adjustable worksurface and seating | height-adjustable work surface, height-adjustable seating
+PRV | accessible controls on all operated surfaces | control
+PAR | Height Above Finish Floor or Ground=TERM-099 | length | control
+EL | control | hardware
+PRV | individual environmental control of lighting, HVAC and blinds | individual environmental control
+PRV | visual paging and real-time captioning | visual paging display, captioning=TERM-025
+PAR | captioning accuracy | NEW:percentage | captioning=TERM-025
+PRV | accessible intercom and video door entry with remote door release | visual intercom
+PRV | nurse call and emergency pull cord with audible and visual confirmation | nurse call, emergency pull cord
+PRV | conduit and power provision for future assistive technology | control
+PRV | hoist and ceiling track motor power | ceiling hoist
+PRV | kitchen power at accessible height with knee clearance under hob | kitchen
+NOTE | interpreted: accessible intercom and video door entry recorded under visual intercom=same concept as the residential visual intercom; reviewer to confirm
+NOTE | skipped: stage, retrofit and test columns recorded as methods; structural openings for rooflights assigned to the structural engineer; manual furniture needs no electrical coordination
+SRC v10p08:L138
+EL | HVAC system | thermal
+EL | floating plant room | NEW:structure
+EL | sensory room=TERM-012 | sensory
+EL | stairwell pressurisation | fire_safety
+EL | sensory gradient | sensory
+EL | sensory retreat | sensory
+EL | sensory activity zone | sensory
+EL | anti-scald valve=TERM-023 | bathroom
+EL | accessible bathroom=TERM-009 | bathroom
+EL | drainage channel | NEW:structure
+EL | floor drain | bathroom
+PRV | HVAC noise control in sensitive spaces | HVAC system
+PRV | vibration isolation of plant | floating plant room
+PRV | dedicated HVAC supply to sensory room | sensory room=TERM-012
+PRV | threshold drainage at level entry | level threshold=TERM-022, drainage channel
+PRV | stairwell pressurisation for evacuation | stairwell pressurisation
+PAR | pressure differential | NEW:pressure | stairwell pressurisation
+PRV | zone ventilation per sensory zone | sensory gradient
+PRV | dedicated ventilation to fragrance-free zones with no shared recirculation | HVAC system
+PAR | volatile organic compound concentration | NEW:concentration | HVAC system
+PRV | mechanical supply to sensory retreat | sensory retreat
+PRV | independent ventilation for sensory activity zone | sensory activity zone
+PAR | carbon dioxide concentration | NEW:concentration | HVAC system
+PRV | no duct cross-talk between acoustic zones | HVAC system
+PRV | individual environmental control by HVAC zone | HVAC system
+PAR | ambient temperature | NEW:temperature | thermal comfort=TERM-063
+PRV | anti-scald mixing valve at outlets | anti-scald valve=TERM-023
+PAR | outlet water temperature | NEW:temperature | anti-scald valve=TERM-023
+PRV | drainage channel and floor drain in accessible bathroom | accessible bathroom=TERM-009, drainage channel, floor drain
+NOTE | skipped: tactile flooring zoning and the spatial aspects of the sensory zones named as architect-only items; stage, retrofit and test columns recorded as methods
+SRC v10p08:L162
+MTH | consultant brief
+SRC v10p08:L166
+MTH | acoustic adjacency check before schematic design sign-off
+PRV | ceiling coverage by acoustic panels | acoustic ceiling panel
+PAR | ceiling coverage | NEW:percentage | acoustic ceiling panel
+PRV | partition schedule with sound transmission class | acoustic partition
+PRV | wall treatment combined with ceiling and floor for target reverberation time | acoustic wall panel
+PRV | loop layout with no architectural or structural interference | hearing loop=TERM-006
+PRV | no loop-to-loop interference between adjacent rooms | hearing loop=TERM-006
+PRV | sound field system layout coordinated with electrical engineer | sound field system
+PRV | no vibration from adjacent plant to sensory room | sensory room=TERM-012
+PRV | speech privacy between adjacent workstations | open-plan office
+PAR | speech privacy index | NEW:index | open-plan office
+PRV | identification of duct path transmitting noise between zones | HVAC system
+MTH | acoustic targets issued as design constraints before plant selection
+MTH | acoustic brief issued before mechanical ductwork and electrical lighting design
+NOTE | skipped: the numerical targets, the commissioning measure for each item, and population-specific speech intelligibility remarks
+SRC v10p08:L191
+EL | tunable white luminaire | lighting
+EL | luminaire | lighting
+EL | circadian lighting=TERM-018 | lighting
+EL | visual fire alarm=TERM-013 | fire_safety
+EL | task lighting | lighting
+PRV | tunable white luminaires with schedule and manual override | tunable white luminaire
+PAR | colour temperature=TERM-024 | colour_temperature | tunable white luminaire
+PAR | melanopic illuminance | NEW:illuminance | circadian lighting=TERM-018
+PAR | Height Above Finish Floor or Ground=TERM-099 | length | dimming control
+PAR | colour rendering index | NEW:index | luminaire
+PAR | saturated red colour rendering | NEW:index | luminaire
+PRV | zero fluorescent luminaires | luminaire
+MTH | driver flicker compliance certificate at handover
+PAR | flicker percentage | NEW:percentage | luminaire
+PRV | dedicated lighting circuits at illuminance transition zones | gradual lighting transition zone
+PAR | transition zone length | length | gradual lighting transition zone
+PRV | occupant dimmer in spaces where users need light control | dimming control
+PAR | response time | time | dimming control
+PRV | indirect or uplighting as primary luminaire type in sensitive spaces with no bare lamp visible | luminaire
+PAR | unified glare rating | NEW:index | luminaire
+PRV | task lighting independently switched from ambient | task lighting
+PAR | illuminance | NEW:illuminance | task lighting
+PRV | supplementary electric lighting in daylit transition zones | gradual lighting transition zone
+PRV | visual fire alarm on independent circuit in all occupied spaces including sleeping areas, bathrooms, meeting rooms and assembly areas | visual fire alarm=TERM-013
+PAR | flash rate | NEW:frequency | visual fire alarm=TERM-013
+PAR | flash intensity | NEW:luminous_intensity | visual fire alarm=TERM-013
+PRV | automated colour temperature shift in evening in selected spaces | circadian lighting=TERM-018
+SRC v10p08:L207
+PRV | all electrical devices within accessible height range | control
+PAR | Height Above Finish Floor or Ground=TERM-099 | length | control, dimming control, nurse call, visual intercom
+PAR | forward reach clearance | length | control
+PRV | device heights confirmed with partition layout before construction documents | control
+PRV | occupant control of lighting level, colour temperature, HVAC zone and motorised blinds by BMS | individual environmental control
+PRV | visual paging coverage with real-time captioning display units at assembly and meeting spaces | visual paging display, captioning=TERM-025
+PAR | display size | length | visual intercom
+PAR | button size | length | visual intercom
+PRV | tactile feedback on intercom button press | visual intercom
+PRV | remote door release from primary habitable room by BMS | visual intercom
+PRV | nurse call or pull cord with lower cord and audible and visual response at call point and remote station | nurse call, emergency pull cord
+PRV | conduit from consumer unit to accessible-height chase in each primary room with power provision point | control
+PRV | low-voltage power supply at each wayfinding beacon node | audio beacon
+PRV | power provision at each electrically adjustable furniture location | height-adjustable work surface
+PRV | power to hoist motor at each ceiling track provision point | ceiling hoist
+PRV | power outlets at accessible height and knee clearance at accessible hob | kitchen
+SRC v10p08:L222
+PRV | visual fire alarm on independent circuit | visual fire alarm=TERM-013
+PRV | accessible lift power supply, controls and announcement system | accessible lift=TERM-014
+PRV | evacuation lift on independent power circuit with uninterruptible supply | evacuation lift, uninterruptible power supply
+PAR | uninterruptible power endurance time | time | uninterruptible power supply
+PRV | two-way voice intercom between evacuation lift and fire command point | evacuation lift, refuge intercom
+PRV | dedicated hearing loop circuit from distribution board with driver accessible for commissioning | hearing loop=TERM-006
+PAR | loop field strength | NEW:field_strength | hearing loop=TERM-006
+MTH | value engineering protection register
+NOTE | the clause naming protected specifications (lighting flicker specification, hearing loop specification, independent visual alarm circuit) is recorded as the register method
+SRC v10p08:L236
+PRV | HVAC to achieve noise target as design constraint | HVAC system
+PAR | duct velocity | NEW:speed | HVAC system
+PRV | acoustic lining to supply ducts at distance from air handling unit | HVAC system
+PAR | duct lining length | length | HVAC system
+PRV | vibration isolation pads under rotating plant | floating plant room
+PAR | vibration isolation insertion loss | sound_level | floating plant room
+PRV | floating plant room adjacent to sensitive spaces coordinated with structural engineer | floating plant room
+PRV | flexible connections at pipe and duct connections to plant | HVAC system
+PRV | no shared return air between sensory room and noisy adjacencies | sensory room=TERM-012
+PRV | drainage channel design to prevent ponding at level threshold | level threshold=TERM-022, drainage channel
+PRV | stairwell pressurisation at evacuation lift lobbies and refuge enclosures | stairwell pressurisation, refuge area
+PRV | independently controllable ventilation per sensory zone | sensory gradient
+PRV | dedicated ventilation to fragrance-free zones with ventilation rate confirmed | HVAC system
+PAR | ventilation rate | NEW:airflow | HVAC system
+PRV | independent ventilation circuit with dampers at zone boundaries | sensory activity zone
+PAR | carbon dioxide concentration | NEW:concentration | HVAC system
+PAR | volatile organic compound concentration | NEW:concentration | HVAC system
+PRV | dampers at zone boundaries to prevent duct cross-talk | HVAC system
+PRV | individual HVAC zone control accessible from control height | HVAC system
+PAR | ambient temperature | NEW:temperature | thermal comfort=TERM-063
+PRV | anti-scald mixing at all resident bathrooms and toilets with annual service in facilities management brief | anti-scald valve=TERM-023
+PAR | outlet water temperature | NEW:temperature | anti-scald valve=TERM-023
+PRV | floor drain and drainage channel for zero-threshold shower coordinated with slab recess | zero-threshold shower, drainage channel, floor drain
+MTH | coordinated design of air quality, fragrance-free, supplemental heating and thermal transition HVAC specifications
+PRV | no HVAC-integrated fragrance diffusers | HVAC system
+EL | supplemental radiant heating | thermal
+PRV | supplemental radiant heating that does not recirculate air | supplemental radiant heating
+PRV | bathroom pre-heating by timer or presence sensor before bathing | bathroom pre-heating
+EL | bathroom pre-heating | thermal
+PAR | inter-room temperature difference | NEW:temperature | thermal comfort=TERM-063
+PAR | pre-heating lead time | time | bathroom pre-heating
+MTH | joint resolution of vibration isolation with structural engineer at schematic design
+NOTE | skipped: performance-target and commissioning-test columns; evidence statements; a prevalence remark on multiple chemical sensitivity
+SRC v10p08:L266
+MTH | schematic design gate confirmation on named drawings
+MTH | project risk register entry for items not confirmed at schematic design
+PRV | lift power supply strategy confirmed and shaft location fixed | accessible lift=TERM-014
+PRV | threshold drainage design initiated and slab level confirmed | level threshold=TERM-022
+PRV | evacuation lift power and pressurisation strategy confirmed | evacuation lift, stairwell pressurisation
+PRV | plant room location confirmed and noise path modelled | HVAC system
+PRV | vibration isolation specification issued to structural engineer | floating plant room
+PRV | sensory room HVAC and acoustic feasibility confirmed | sensory room=TERM-012
+PRV | sensory zone ventilation strategy confirmed | sensory gradient
+PRV | sensory retreat mechanical and electrical feasibility confirmed | sensory retreat
+PRV | high-stimulation zone containment strategy confirmed | sensory activity zone
+PRV | floor drainage channel route confirmed and slab recess initiated | drainage channel
+NOTE | skipped: retrofit cost multipliers
+SRC v10p08:L283
+MTH | technical design gate brief issue
+NOTE | skipped: list of which items each of the four consultant briefs must cover (duplicates the items recorded above)
+SRC v10p08:L292
+MTH | value engineering protection register
+PRV | no value engineering of HVAC noise targets and vibration isolation | HVAC system, floating plant room
+PRV | hearing loop compliance with commissioning field strength certificate | hearing loop=TERM-006
+PRV | no non-compliant driver or luminaire substitution | luminaire
+PRV | visual fire alarm independent circuit not consolidated with audio alarm | visual fire alarm=TERM-013
+PRV | no substitution of anti-scald valve by standard mixer tap | anti-scald valve=TERM-023
+PRV | zero-threshold floor drainage not replaced by raised threshold | zero-threshold shower
+PRV | ceiling hoist structural power provision not deleted | ceiling hoist
+SRC v10p08:L308
+MTH | operations and maintenance manual for engineering accessibility systems
+PAR | maintenance interval | time | HVAC system, floating plant room, hearing loop=TERM-006, visual fire alarm=TERM-013, luminaire, anti-scald valve=TERM-023, ceiling hoist, audio beacon, grab bar=TERM-008
+MTH | noise measurement in sensitive spaces
+MTH | anti-vibration mount condition check
+MTH | hearing loop performance test, also after electrical works in loop area
+MTH | visual fire alarm flash rate and intensity verification
+MTH | luminaire compliance confirmation at lamp or driver replacement
+MTH | anti-scald valve temperature test and servicing
+MTH | hoist load test and track and power continuity check
+MTH | wayfinding beacon battery and signal test
+MTH | cleaning product audit and ventilation rate confirmation for fragrance-free protocol
+MTH | grab bar blocking load-bearing condition check, also after wall repair
+SRC v10p08:L327
+EL | lift shaft | NEW:structure
+EL | platform lift | circulation
+EL | refuge area | fire_safety
+EL | floating plant room | NEW:structure
+EL | rooflight | lighting
+EL | clerestory | lighting
+EL | light well | lighting
+EL | ceiling hoist | housing
+EL | grab bar=TERM-008 | bathroom
+PRV | lift shaft with clear dimensions and future full-passenger upgrade where platform lift is interim | lift shaft, platform lift
+PAR | lift shaft clear dimensions | length | lift shaft
+PRV | structural level threshold achievable at all principal entries with drainage slab recess coordinated | level threshold=TERM-022
+PRV | refuge enclosure with fire-rated partition at each stair core and evacuation lift shaft co-location | refuge area, evacuation lift
+PRV | floating concrete slab on spring isolators with structural separation from occupied floors | floating plant room
+PRV | structural opening for clerestory, rooflight or light well | clerestory, rooflight, light well
+PRV | grab bar blocking in all bathrooms, shower rooms, toilets and anticipated positions | grab bar=TERM-008
+PAR | load rating | force | grab bar=TERM-008, ceiling hoist
+PAR | blocking extent beyond grab bar position | length | grab bar=TERM-008
+MTH | photographic record of blocking before wall lining
+PRV | floor recess for zero-threshold shower coordinated with drainage | zero-threshold shower
+PRV | ceiling hoist tracking in designated bedrooms and bathrooms | ceiling hoist
+MTH | structural accessibility provisions as primary structural design requirements
+NOTE | the source expands the abbreviation DAR here as a different phrase from the residential matrices; both are recorded as design for adaptability and repair
+NOTE | skipped: retrofit cost multipliers; drawing confirmation column (recorded as method at v10p06:L673); citation of cost sources
+SRC v10p08:L350
+MTH | deafblind specialist consultant engagement
+NOTE | interpreted: engagement is triggered by a known occupant, a deafblind-serving institution, tactile map, intervenor corridor width or vibrotactile alert items; where occupancy is incidental the items are specified without specialist input
+SRC v10p08:L365
+EL | intervenor adjacency zone | communication
+EL | tactile building map station | wayfinding
+EL | haptic communication clear floor zone | communication
+EL | vibrotactile alert=TERM-026 | communication
+PRV | intervenor adjacency zone near occupant's habitual sitting and sleeping positions | intervenor adjacency zone
+PAR | clear floor space | NEW:area | intervenor adjacency zone, haptic communication clear floor zone
+PRV | furniture-free intervenor zone | intervenor adjacency zone
+MTH | specialist review of tactile map content and braille accuracy
+PRV | haptic symbology reviewed against occupant's navigational vocabulary | tactile building map station
+PRV | haptic communication clear floor zone at all primary occupant positions | haptic communication clear floor zone
+PRV | separate vibrotactile alert signature for doorbell, intercom, telephone and fire | vibrotactile alert=TERM-026
+PRV | vibrotactile device within tactile reach of sleeping and primary positions | vibrotactile alert=TERM-026
+SRC v10p08:L378
+PRV | furniture plan allowing close face-to-face communication at deafblind occupant positions | haptic communication clear floor zone
+PAR | face-to-face communication distance | length | haptic communication clear floor zone
+PRV | no obstruction in lateral field for close-range signing at head and shoulder height | haptic communication clear floor zone
+PAR | lateral communication clearance | length | haptic communication clear floor zone
+PAR | corridor width=TERM-002 | length | corridor
+PRV | corridor width for intervenor accompaniment on occupant's access path with no pinch points | corridor
+PRV | tactile building map accuracy verified against floor plan before fabrication | tactile building map station
+PRV | consistent spatial layout with no reconfiguration | haptic communication clear floor zone
+MTH | advance notification and tactile walkthrough before spatial change
+PAR | advance notice period | time | haptic communication clear floor zone
+MTH | facilities management protocol for spatial change
+NOTE | skipped: statutory background of intervenor accompaniment in named countries; one regional close-range signing term in the source given in a non-English script
+SRC v10p08:L394
+MTH | deafblind design advisory brief template
+NOTE | interpreted: scope items are review of the four specification items, verification of the five spatial specifications, attendance at design reviews, written verification note at each stage and a facilities management protocol; advisory only
+SRC v10p08:L402
+MTH | deafblind specialist stage review at schematic design
+MTH | deafblind specialist verification at design development
+MTH | deafblind specialist confirmation at construction documents
+MTH | tactile walkthrough with occupant and intervenor at ready for occupancy
+MTH | post-occupancy facilities management spatial change protocol
+NOTE | skipped: evidence-basis paragraph (sources and tiers)
+SRC v10p08:L417
+EL | thermal envelope | thermal
+EL | thermal mass | thermal
+PAR | wall thermal transmittance | NEW:coefficient | thermal envelope
+PAR | window thermal transmittance | NEW:coefficient | thermal envelope
+PRV | triple-glazed windows | thermal envelope
+PRV | elimination of thermal bridges at structural connections | thermal envelope
+PAR | internal surface temperature variation | NEW:temperature | thermal envelope
+PRV | exposed thermal mass in primary occupied spaces | thermal mass
+PAR | diurnal internal temperature variation | NEW:temperature | thermal mass
+PRV | thermal zoning | thermal comfort=TERM-063
+PRV | thermal transition between zones | thermal comfort=TERM-063
+MTH | mechanical brief states envelope targets and structural engineer confirms thermal mass compatible with HVAC zoning
+NOTE | skipped: clinical-basis statements, sustainability co-benefit, population applicability
+SRC v10p13:L250
+EL | view to nature | NEW:landscape
+EL | glazing | housing
+EL | green wall | NEW:landscape
+EL | interior planting | NEW:landscape
+EL | planter | NEW:landscape
+EL | tactile texture variety | NEW:landscape
+EL | water feature | NEW:landscape
+EL | switch | hardware
+EL | secured outdoor garden | NEW:landscape
+EL | window sill | housing
+EL | rest point seating=TERM-052 | circulation
+PRV | direct unobstructed view to nature from regularly occupied spaces | view to nature
+PAR | proportion of occupied spaces with view to nature | NEW:percentage | view to nature
+PAR | Height Above Finish Floor or Ground=TERM-099 | length | window sill, switch
+PRV | low sill for seated and reclined view | window sill
+PRV | low-iron glass where nature view is primary | glazing
+PRV | planted courtyard, green wall or planting element in sightline on urban sites | green wall
+PRV | interior planting throughout occupied spaces | interior planting
+PAR | planting density | NEW:ratio | interior planting
+PAR | plant height | length | interior planting
+PRV | low-VOC, non-toxic species without thorns | interior planting
+PRV | planters integrated into floor plan set back from circulation edges | planter
+PAR | planter setback from circulation edge | length | planter
+PAR | LRV contrast=TERM-011 | luminous_reflectance | planter
+MTH | planting maintenance in facilities management brief
+PAR | maintenance contract duration | time | interior planting
+PRV | variety of natural surface textures within reach on handrails, walls and seating | tactile texture variety
+PAR | number of distinct textures | NEW:count | tactile texture variety
+PRV | non-abrasive textures without sharp edges or protruding fasteners | tactile texture variety
+PRV | graduated introduction of texture with no mandatory contact | tactile texture variety
+PRV | texture variation between spaces as orientation cue | tactile texture variety
+PRV | water feature with smooth laminar flow | water feature
+PAR | water feature sound level | sound_level | water feature
+PRV | accessible one-hand switch near water feature | switch
+PAR | switch distance from feature | length | water feature
+PRV | water feature optional or omitted in low-stimulation environments without individual opt-in control | water feature
+PRV | restorative biophilic elements at regular intervals along primary circulation routes | circulation route=TERM-048
+PAR | restorative element interval | length | circulation route=TERM-048
+PRV | seating adjacent to each restorative element | rest point seating=TERM-052
+PAR | rest seating interval | length | rest point seating=TERM-052
+MTH | attention restoration criteria for restorative elements
+PRV | secured accessible outdoor biophilic zone in residential and supported-living buildings | secured outdoor garden
+NOTE | secured outdoor garden here and secured outdoor loop path in the engineering part may be the same element; the sources use different names
+NOTE | skipped: theory and evidence-basis statements; retrofit penalty notes; key citations; cross-references; mechanism descriptions for convergence
+SRC v10p13:L283
+EL | refuge area | fire_safety
+EL | evacuation lift | fire_safety
+EL | vibrotactile alert=TERM-026 | communication
+MTH | consultation of jurisdiction life-safety code and fire safety advisor for evacuation of disabled occupants
+NOTE | interpreted: the section states that the guidebook gives no evacuation specification; the three cross-referenced elements (refuge area, vibrotactile alarm, evacuation lift coordination) are named only
+NOTE | skipped: named national codes
+SRC v9prep:L5470
+EL | service counter | circulation
+PRV | counter section with deeper knee clearance for large wheelchair users | service counter
+PAR | knee clearance | length | service counter
+PAR | counter height | length | service counter
+PAR | clear floor space | NEW:area | service counter
+PAR | turning circle=TERM-003 | length | service counter
+PRV | hearing loop at counter | hearing loop=TERM-006
+NOTE | skipped: population statements (bariatric users, bariatric wheelchair)
+SRC v9prep:L5512
+EL | seating | NEW:furniture
+PRV | seating for bariatric users | seating
+PAR | seat width | length | seating
+PAR | load rating | force | seating
+MTH | manufacturer structural certification of load rating
+PAR | Height Above Finish Floor or Ground=TERM-099 | length | seating
+PRV | arms on some seats and armless option for transfer | seating
+PAR | proportion of seats with arms | NEW:percentage | seating
+PAR | seat count per waiting area | NEW:count | seating
+PRV | seating integrated with general seating, not segregated | seating
+PRV | floor-contact legs rather than central pedestal | seating
+NOTE | interpreted: seat height is recorded under Height Above Finish Floor or Ground=TERM-099
+SRC v9prep:L5554
+PRV | bariatric grab bars with larger diameter | grab bar=TERM-008
+PAR | grab bar diameter | length | grab bar=TERM-008
+PAR | load rating | force | grab bar=TERM-008
+PRV | structural plywood blocking per bar | grab bar=TERM-008
+PAR | blocking size | NEW:area | grab bar=TERM-008
+PRV | bilateral grab bars at all transfer locations | grab bar=TERM-008
+PAR | grab bar wall clearance | length | grab bar=TERM-008
+PAR | Height Above Finish Floor or Ground=TERM-099 | length | grab bar=TERM-008
+NOTE | skipped: population statement; comparison with standard grab bar diameter
+SRC v9prep:L5602
+EL | wet room | bathroom
+EL | fold-down shower seat | bathroom
+EL | shower | bathroom
+EL | drain | bathroom
+PRV | wet room with larger shower clear area | wet room
+PAR | shower clear area | NEW:area | wet room
+PRV | reinforced structural floor | wet room
+PAR | structural floor loading | NEW:pressure | wet room
+PRV | reinforced drain sized for shower area | drain
+PRV | fold-down shower seat with load rating | fold-down shower seat
+PAR | load rating | force | fold-down shower seat
+PRV | bariatric grab bars in wet room | grab bar=TERM-008
+PRV | anti-scald mixing in wet room | anti-scald valve=TERM-023
+PAR | outlet water temperature | NEW:temperature | anti-scald valve=TERM-023
+NOTE | skipped: population statement; comparison with standard shower area and standard floor loading
+SRC v9prep:L5650
+EL | toilet | bathroom
+EL | flush control | bathroom
+EL | toilet roll holder | bathroom
+EL | floor surface | circulation
+PRV | bariatric toilet | toilet
+PAR | load rating | force | toilet
+PRV | wall-hung frame rated independently for large body size | toilet
+PAR | clear floor space | NEW:area | toilet
+PRV | clear floor space each side of toilet centreline | toilet
+PAR | Height Above Finish Floor or Ground=TERM-099 | length | toilet
+PRV | adjustable-height toilet pan for mixed use | toilet
+PRV | bilateral grab bars positioned for sit-to-stand and seated stability | grab bar=TERM-008
+PRV | flush control and toilet roll holder within seated reach and one-hand operable | flush control, toilet roll holder
+PRV | floor structural capacity confirmed for load | floor surface
+PAR | slip resistance | NEW:coefficient | floor surface
+PRV | clear front approach, wider for unassisted lateral transfer | toilet
+NOTE | skipped: description paragraph comparing standard toilet rating and widths with bariatric needs (a standards comparison); population statement
+SRC v9.0:L3961
+MTH | thermal comfort assessment for occupants with impaired thermoregulation
+MTH | predicted mean vote and predicted percentage dissatisfied assessment
+MTH | post-occupancy evaluation
+EL | thermal comfort=TERM-063 | thermal
+NOTE | interpreted: the source states the standard predicted mean vote and percentage dissatisfied assessment is contraindicated for the populations named; recorded as the method that the item concerns
+NOTE | the item text ends mid-sentence in the dump (description cut off, specifications section empty); only the title, description start and the design stage line (technical architecture and post-occupancy) are available
+NOTE | skipped: populations named, statements about self-report and metabolic rate assumptions (population statements)

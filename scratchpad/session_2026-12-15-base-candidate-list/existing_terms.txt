@@ -1,0 +1,61 @@
+TERM-001 | ramp gradient | circulation
+TERM-002 | corridor width | circulation
+TERM-003 | turning circle | circulation
+TERM-004 | lever handle | hardware
+TERM-005 | operating force | hardware
+TERM-006 | hearing loop | acoustic
+TERM-007 | reverberation time | acoustic
+TERM-008 | grab bar | bathroom
+TERM-009 | accessible bathroom | bathroom
+TERM-010 | tactile walking surface indicator | wayfinding
+TERM-011 | LRV contrast | wayfinding
+TERM-012 | sensory room | sensory
+TERM-013 | visual fire alarm | fire_safety
+TERM-014 | accessible lift | circulation
+TERM-018 | circadian lighting | lighting
+TERM-019 | pictogram signage | wayfinding
+TERM-021 | door width | circulation
+TERM-022 | level threshold | circulation
+TERM-023 | anti-scald valve | bathroom
+TERM-024 | colour temperature | lighting
+TERM-025 | captioning | communication
+TERM-026 | vibrotactile alert | communication
+TERM-027 | accessible parking | circulation
+TERM-028 | wayfinding | wayfinding
+TERM-029 | sound masking | acoustic
+TERM-048 | circulation route | circulation
+TERM-049 | acoustic absorption | acoustic
+TERM-050 | speech intelligibility | acoustic
+TERM-051 | AAC (augmentative and alternative communication) | communication
+TERM-052 | rest point seating | circulation
+TERM-058 | Changing Places toilet | bathroom
+TERM-061 | headroom clearance | circulation
+TERM-063 | thermal comfort | thermal
+TERM-068 | accessible housing | housing
+TERM-069 | haptic affordance | wayfinding
+TERM-070 | school learning environment | education
+TERM-072 | toileting provision planning | bathroom
+TERM-073 | neurodivergent sensory environment | sensory
+TERM-074 | withdrawal space and exit legibility | sensory
+TERM-079 | mobility aid | circulation
+TERM-084 | laundry and utility room | hardware
+TERM-085 | fragrance-free policy | sensory
+TERM-086 | cognitive accessibility and easy read | communication
+TERM-088 | upper limb function and grip | hardware
+TERM-089 | ramp | circulation
+TERM-090 | level difference | circulation
+TERM-091 | ramp run length | circulation
+TERM-092 | intermediate landing | circulation
+TERM-093 | ramp usability | circulation
+TERM-095 | rise | circulation
+TERM-096 | indoor ambient noise level | None
+TERM-097 | equivalent sound absorption area | None
+TERM-098 | visual character height | wayfinding
+TERM-099 | Height Above Finish Floor or Ground | wayfinding
+TERM-100 | Character Height | wayfinding
+TERM-101 | Dome Spacing | wayfinding
+TERM-102 | tactile rib height | wayfinding
+TERM-103 | tactile dome height | wayfinding
+TERM-104 | Pictogram Field | wayfinding
+TERM-105 | size of graphical symbols | wayfinding
+TERM-106 | tactile character relief height | wayfinding

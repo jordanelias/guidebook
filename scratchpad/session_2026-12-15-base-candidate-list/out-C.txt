@@ -1,0 +1,588 @@
+SRC v10pre:L3353
+NOTE | convention for this file: TERM-099 (Height Above Finish Floor or Ground) is used for every mounting or position height stated "AFF" for a wall-mounted or installed fixture; the height of a furniture item itself (seat, work surface, counter) is named for that item
+NOTE | convention for this file: TERM-003 (turning circle) is written as a PAR (length); TERM-099, TERM-100, TERM-090 as PARs
+EL | accessible bathroom =TERM-009 | bathroom
+EL | wet room | bathroom
+EL | shower area | bathroom
+EL | drain | bathroom
+EL | anti-scald valve =TERM-023 | bathroom
+EL | shower control | bathroom
+PRV | continuous floor from bathroom to shower with no shower tray, threshold or step | wet room
+PRV | no raised lip and no drainage channel proud of floor level | wet room
+PRV | linear drain at wall or tiled trench | drain
+PRV | linear drain flush with finished floor level | drain
+PAR | floor slope | gradient | wet room, drain
+PAR | drain distance | length | drain
+PAR | clear floor space | NEW:area | shower area
+PAR | slip resistance | NEW:coefficient | shower area
+PRV | thermostatic mixer valve at shower | anti-scald valve
+PAR | temperature limit | NEW:temperature | anti-scald valve
+PRV | thermostatic shower control | shower control
+PAR | inter-room temperature differential | NEW:temperature | accessible bathroom
+PRV | bathroom pre-heating | accessible bathroom
+NOTE | interpretation: "thermostatic mixer valve with temperature limit" mapped to existing anti-scald valve =TERM-023; the source also calls it anti-scald
+NOTE | interpretation: "inter-room temperature differential" and "bathroom pre-heating" are stated only inside a cross-reference to another item (F-07) but with substance, so recorded here
+NOTE | skipped: description sentence ": minimum ... mm clear ()" is garbled in the source; no element named (a second clear-area figure for an unnamed space)
+NOTE | skipped: statement of which populations the dual mechanism serves (DEM/NEU, PAIN) and evidence-basis remarks
+NOTE | skipped: cross-reference to grab bar insulated coatings (another item)
+NOTE | skipped: "Applicable Groups" line (population statement)
+SRC v10pre:L3409
+SP | workspace | non-residential
+EL | workstation | NEW:workplace
+EL | work surface | NEW:workplace
+EL | desk | NEW:workplace
+PAR | height-adjustable workstation proportion | NEW:percentage | workstation
+PRV | height-adjustable work surface, electric or manual | work surface, desk
+PAR | work surface height | length | work surface, desk
+PAR | knee clearance | length | work surface, desk
+PRV | electric height-adjustment mechanism | work surface, desk
+NOTE | interpretation: knee clearance depth is the only dimension stated here; "knee clearance" is the flat parameter shared with the reception counter item
+NOTE | skipped: reception counters cross-reference to another item (G-06)
+NOTE | skipped: rationale that manual adjustment excludes upper-limb users (population statement)
+SRC v10pre:L3457
+EL | reception counter | NEW:service_point
+EL | lowered counter section | NEW:service_point
+EL | hearing loop =TERM-006 | acoustic
+EL | perch stool | NEW:seating
+EL | fixed seat | NEW:seating
+PRV | lowered section in every reception and service counter | reception counter
+PRV | lowered counter section continuous with the counter, not a separate station | lowered counter section
+PAR | counter height | length | lowered counter section
+PAR | knee clearance | length | lowered counter section
+PRV | hearing loop at counter | hearing loop
+PRV | staff eye contact at wheelchair eye level | lowered counter section
+PAR | LRV contrast =TERM-011 | luminous_reflectance | reception counter
+PRV | seated service option adjacent to lowered counter section | perch stool, fixed seat
+PRV | seat positioned at the lowered section, not the standing-height section | perch stool
+PRV | footring | perch stool
+PRV | bilateral armrests | perch stool, fixed seat
+PAR | seat height | length | perch stool, fixed seat
+PAR | seat distance from lowered counter section | length | perch stool, fixed seat
+PRV | seat to face staff position | fixed seat
+NOTE | interpretation: the source gives two parallel "Seated service option" paragraphs (perch stool; perch stool or fixed seat), both recorded
+NOTE | interpretation: "reception and service counters" recorded as one element, reception counter
+NOTE | skipped: counter hearing loop "A-10 compliant" is a cross-reference to another item; the loop provision itself is recorded
+NOTE | skipped: orthostatic-onset rationale, citations, job-accommodation remarks, evidence markers
+SRC v10pre:L3509
+SP | waiting area | non-residential
+EL | waiting area seating | NEW:seating
+EL | rest point seating =TERM-052 | circulation
+EL | circulation route =TERM-048 | circulation
+EL | accessible bathroom =TERM-009 | bathroom
+PAR | waiting seating distance from reception | length | waiting area seating
+PAR | wheelchair-companion seating proportion | NEW:percentage | waiting area seating
+PAR | clear floor space | NEW:area | waiting area seating
+PRV | no serpentine queue management barrier on accessible route | circulation route
+PRV | rest seating within queue | rest point seating
+PAR | expected queue wait duration | time | rest point seating
+PAR | distance to accessible bathroom | length | accessible bathroom
+NOTE | interpretation: "accessible route" mapped to existing circulation route =TERM-048; "accessible toilet" mapped to accessible bathroom =TERM-009
+NOTE | interpretation: "wheelchair companion pairs" is seating arranged as a wheelchair space beside a companion seat
+SRC v10pre:L3567
+EL | user-operated control | hardware
+EL | light switch | lighting
+EL | thermostat | thermal
+EL | door | circulation
+EL | door handle | hardware
+EL | lever handle =TERM-004 | hardware
+EL | intercom button | communication
+EL | window operator | hardware
+EL | access control reader | hardware
+EL | rocker or touch switch | hardware
+EL | push-pad | hardware
+PAR | Height Above Finish Floor or Ground =TERM-099 | length | user-operated control, light switch, thermostat, door handle, intercom button, window operator, access control reader
+PRV | operable with one closed fist without tight grasping, pinching or twisting | user-operated control
+PAR | operating force =TERM-005 | force | user-operated control
+PRV | lever handle on all doors | lever handle
+PRV | no round knob | door handle
+PRV | rocker or touch switch rather than toggle | light switch
+PAR | push-pad diameter | length | push-pad
+NOTE | skipped: jurisdiction note on upper reach zone discrepancy between standards and a pending dataset review (comparison of standards; the upper reach limit is the same quantity as the control height already recorded)
+NOTE | skipped: "standard upper limit, this Guidebook" is a statement of the prior version's chosen value
+SRC v10pre:L3638
+EL | dimming control | lighting
+EL | blind or solar shading | lighting
+EL | thermostat | thermal
+EL | building management system | NEW:building_services
+EL | acoustic absorption =TERM-049 | acoustic
+EL | operable door | circulation
+EL | operable partition | acoustic
+EL | workstation | NEW:workplace
+EL | environmental control unit | NEW:environmental_control
+EL | sip-and-puff interface | NEW:environmental_control
+EL | eye-gaze screen | NEW:environmental_control
+EL | accessible switch | NEW:environmental_control
+EL | uninterruptible power supply | NEW:building_services
+SP | primary occupied space | non-residential
+PRV | in-room or at-desk overhead lighting dimming control accessible without staff | dimming control
+PRV | in-room shading control, motorised or accessible cord, motorised where manual access is limited | blind or solar shading
+PRV | local in-room thermostat | thermostat
+PAR | thermostat adjustment range | NEW:temperature | thermostat
+PAR | Height Above Finish Floor or Ground =TERM-099 | length | thermostat, sip-and-puff interface, eye-gaze screen
+PAR | operating force =TERM-005 | force | thermostat
+PRV | preset scenes from the building management system where full individual control creates risk | building management system
+PRV | building management system with override limits rather than fully individual control for thermal safety | building management system
+PRV | sound-absorbing treatment sized to achieve the target for the space without reliance on operable panel position | acoustic absorption
+PAR | reverberation time =TERM-007 | time | acoustic absorption, environmental control unit
+PRV | operable door or partition enabling user-initiated acoustic separation from adjacent noise | operable door, operable partition
+PRV | acoustic separation at all workstations and personal spaces | workstation
+PRV | environmental control unit in residential and care settings where tetraplegic users are resident | environmental control unit
+PRV | fixed mounting bracket for sip-and-puff interface at each primary position (bed, WC, primary seating) | sip-and-puff interface
+PAR | sip-and-puff distance from head | length | sip-and-puff interface
+PRV | mounting position specified on structural drawings | sip-and-puff interface
+PRV | adjustable arm mount for eye-gaze screen at each primary position, perpendicular to line of sight | eye-gaze screen
+PAR | eye-gaze screen distance from face | length | eye-gaze screen
+PRV | eye-gaze screen repositionable when user transfers between positions | eye-gaze screen
+PRV | accessible switch (head-operated, chin-operated or proximity-activated) at bed, WC and primary seating position, wired to hub | accessible switch
+PRV | no hand operation required | accessible switch
+PRV | voice-controlled environmental control unit in rooms meeting the reverberation target | environmental control unit
+PRV | backup power for environmental control unit system | uninterruptible power supply
+PAR | battery backup duration | time | uninterruptible power supply
+PRV | conduit from environmental control unit mounting positions to electrical panel at construction stage | environmental control unit
+NOTE | interpretation: "RT60 target" mapped to existing reverberation time =TERM-007; "UPS" written as uninterruptible power supply (the source gives "UPS" only; expansion is the recorder's)
+NOTE | interpretation: SP "primary occupied space" taken from "every primary occupied space"
+NOTE | skipped: "CAOT principle: adjustability without staff mediation" (principle restating the dimming/shading provisions)
+NOTE | skipped: life-safety designation, population statements (C4-C5 tetraplegia, NDV/OFS typologies, DEM), citation-mining remarks and evidence/cross-reference notes (A-02, Part 10)
+NOTE | skipped: statement that the environmental control unit controls door locks, lighting, call system, HVAC and communication (describes what it connects to, not a provision)
+NOTE | skipped: cost remarks (premium, retrofit multiplier) and "Source:" line
+SRC v10pre:L3710
+SP | assembly space | non-residential
+EL | captioning =TERM-025 | communication
+EL | caption screen | communication
+EL | remote captioning network connection | communication
+EL | visual paging display | communication
+EL | public address system | communication
+EL | fire alarm panel | fire_safety
+PRV | real-time captioning display or auto-captioning via accessible screen | captioning
+PRV | caption screen visible while occupants watch speaker or presentation | caption screen
+PRV | network port or wireless access point for the captioning operator in every assembly space | remote captioning network connection
+PRV | visual paging display integrated with public address system for emergency alerts | visual paging display
+PRV | visual paging display visible from all seating positions | visual paging display
+PRV | visual alert linked to fire alarm panel | visual paging display, fire alarm panel
+MTH | commissioning confirmation of visual alert link
+NOTE | skipped: occupant-number threshold defining which assembly spaces (applicability condition)
+NOTE | interpretation: "CART" kept as the source's own abbreviation inside the provision wording; not expanded
+SRC v10pre:L3764
+EL | intercom | communication
+EL | video door entry | communication
+EL | intercom button | communication
+EL | remote door release | hardware
+EL | building management system | NEW:building_services
+SP | primary habitable room | residential
+PRV | visual display showing caller video alongside audio | video door entry
+PAR | intercom display size | length | intercom
+PRV | tactile feedback (vibration or click) confirming button press | intercom button
+PAR | push-pad diameter | length | intercom button
+PAR | Height Above Finish Floor or Ground =TERM-099 | length | intercom
+PRV | integration with building management system for remote door release | remote door release, building management system
+PRV | remote release accessible from primary habitable room | remote door release
+NOTE | interpretation: "button size" mapped to push-pad diameter (same quantity as the push-pad item); "microphone/speaker" height recorded under the intercom
+NOTE | skipped: "Applicable Groups" line (population statement)
+SRC v10pre:L3826
+EL | door hardware | hardware
+EL | lever handle =TERM-004 | hardware
+EL | cabinet pull | hardware
+EL | tap | bathroom
+EL | push-pad | hardware
+EL | access control point | hardware
+EL | panic hardware | fire_safety
+EL | fire door | fire_safety
+EL | cabinet latch | hardware
+EL | window stay | hardware
+EL | proximal stabilisation surface | hardware
+EL | horizontal rail or ledge | circulation
+EL | user-operated control | hardware
+EL | rest point seating =TERM-052 | circulation
+PRV | one-hand operation without grip, pinch or twist | door hardware, cabinet pull, tap, push-pad
+PAR | operating force =TERM-005 | force | door hardware, cabinet pull, tap, push-pad, user-operated control, panic hardware, fire door
+PRV | lever handle on all doors rather than round knob or twist latch | door hardware
+PRV | D-ring or bar pull on all drawers and cabinet doors | cabinet pull
+PRV | pull compatible with hook grip for prosthetic users | cabinet pull
+PRV | single-lever mixer tap throughout rather than separate hot and cold knobs | tap
+PRV | push-pad at all access control points | push-pad, access control point
+PAR | push-pad diameter | length | push-pad
+PAR | rotational torque | NEW:torque | lever handle
+PAR | knuckle clearance | length | lever handle
+PAR | lever grip diameter | length | lever handle
+PRV | horizontal bracing surface within arm's reach of every user-operated control | proximal stabilisation surface, user-operated control
+PAR | Height Above Finish Floor or Ground =TERM-099 | length | proximal stabilisation surface
+PAR | bracing surface distance from control | length | proximal stabilisation surface
+PRV | bracing surface as window sill, counter edge, shallow shelf or grab rail segment adjacent to switches, thermostats, intercoms and access control readers | proximal stabilisation surface
+PRV | continuous horizontal rail or ledge on primary circulation routes between rest seating positions | horizontal rail or ledge, rest point seating
+PAR | bracing rail interval | length | horizontal rail or ledge
+PRV | no spring-loaded mechanism requiring rapid engagement or velocity-dependent action | door hardware, cabinet latch, window stay, user-operated control
+PRV | magnetic latch, slow-return damped lever or touch-release mechanism | door hardware, cabinet latch, window stay, user-operated control
+NOTE | interpretation: force disaggregation paragraph gives three force categories; activation and linear push/pull are one quantity (operating force) with different elements, rotational torque is a different quantity
+NOTE | skipped: standards named for the force limits (citation), "empirically conservative" remark, population statements for the bracing and velocity provisions, confidence markers
+NOTE | skipped: "Applicable Groups" line
+SRC v10pre:L3884
+SP | kitchen | residential
+EL | cooktop | NEW:kitchen
+EL | oven | NEW:kitchen
+EL | microwave | NEW:kitchen
+EL | refrigerator | NEW:kitchen
+EL | countertop | NEW:kitchen
+EL | sink | NEW:kitchen
+EL | extract fan | NEW:kitchen
+EL | tap | bathroom
+EL | anti-scald valve =TERM-023 | bathroom
+EL | cabinet pull | hardware
+EL | user-operated control | hardware
+PRV | one-handed operation throughout the kitchen | cooktop, oven, microwave, refrigerator, countertop, tap
+PRV | induction cooktop with flat surface | cooktop
+PRV | front-mounted cooktop controls | cooktop
+PRV | automatic shut-off | cooktop
+PAR | Height Above Finish Floor or Ground =TERM-099 | length | cooktop, microwave, user-operated control
+PRV | under-counter knee space at cooktop and sink | cooktop, sink
+PRV | side-hinged oven door, not drop-down | oven
+PRV | slide-in range with pull-out shelf as alternative | oven
+PRV | microwave counter-mounted or under-counter | microwave
+PRV | side-by-side or French door refrigerator | refrigerator
+PRV | under-counter refrigerator drawer as alternative | refrigerator
+PRV | non-slip countertop surface | countertop
+PAR | countertop perimeter lip height | length | countertop
+PRV | suction mount points on countertop | countertop
+PRV | single-lever thermostatic mixer tap | tap
+PAR | tap handle throw | length | tap
+PAR | temperature limit | NEW:temperature | anti-scald valve
+PRV | thermostatic tap | anti-scald valve, tap
+PRV | D-pull handle throughout | cabinet pull
+PRV | all kitchen controls (hob, oven, extract fan, lighting, tap) within one reach range | user-operated control
+NOTE | interpretation: SP "kitchen" recorded as residential; the source does not state the building type
+NOTE | skipped: cross-references to the controls item (H-01) and CON references, population statements (UPL reach range, DEM burn prevention)
+NOTE | interpretation: "hob" and "cooktop" treated as the same element; the source uses both
+SRC v10pre:L3938
+EL | accessible bathroom =TERM-009 | bathroom
+EL | anti-scald valve =TERM-023 | bathroom
+EL | shower control | bathroom
+EL | grab bar =TERM-008 | bathroom
+EL | WC | bathroom
+EL | shower area | bathroom
+EL | towel hook | bathroom
+EL | soap and shampoo dispenser | bathroom
+PRV | thermostatic mixing valve preset to a fixed temperature | anti-scald valve
+PAR | temperature limit | NEW:temperature | anti-scald valve
+PRV | single-lever or push-button shower control, not separate hot and cold | shower control
+PRV | bilateral grab bars on both sides of WC and shower | grab bar
+PRV | insulated coating (silicone or rubber over stainless steel) on grab bar where cold-sensitive users are the primary population | grab bar
+PRV | horizontal grab bar at standing height for pull-to-stand during shower entry and exit | grab bar
+PAR | Height Above Finish Floor or Ground =TERM-099 | length | grab bar, towel hook, soap and shampoo dispenser
+PRV | bilateral towel hooks | towel hook
+PRV | wall-mounted soap and shampoo dispensers with one-hand pump | soap and shampoo dispenser
+NOTE | interpretation: the temperature varies by population in the source (anti-scald preset, MS general, heat-sensitive, orthostatic users); recorded as one parameter, temperature limit, with the population conditions carried elsewhere
+NOTE | skipped: population statements, mechanism explanations (allodynia, vasodilation, energy expenditure), cited sources and evidence markers
+NOTE | skipped: cross-reference to bathroom pre-heating (another item) and to the grab bar item
+SRC v10pre:L3996
+SP | residential care | residential
+SP | supported living | residential
+SP | healthcare facility | non-residential
+SP | assisted living | residential
+SP | bedroom | residential
+SP | en-suite | residential
+SP | nursing station | non-residential
+EL | nurse call system | communication
+EL | call point | communication
+EL | pull-cord | communication
+EL | call indicator light | communication
+EL | wireless pendant | communication
+EL | call reset control | communication
+EL | auditory alert | communication
+EL | fire alarm panel | fire_safety
+EL | accessible bathroom =TERM-009 | bathroom
+PRV | nurse call and personal emergency response coverage in all occupied rooms, bathrooms and en-suites | nurse call system
+PRV | call point in every bedroom, bathroom, en-suite and WC | call point
+PRV | at least one call point per accessible WC in non-residential healthcare | call point, accessible bathroom
+PRV | two-height pull-cord, low end for seated or fallen use and second end for standing use | pull-cord
+PAR | Height Above Finish Floor or Ground =TERM-099 | length | pull-cord, call reset control
+PRV | red cord colour contrasting with background | pull-cord
+PRV | hands-free two-way voice communication from each call point, no handset | call point
+PAR | speech intelligibility =TERM-050 | NEW:ratio | call point
+PRV | visual indicator light outside each room, visible from nursing station corridor | call indicator light
+PRV | indicator colour distinguishing standard call from urgent call in dementia typologies | call indicator light
+PRV | wireless pendant option for ambulant users | wireless pendant
+PAR | pendant water ingress protection | NEW:rating | wireless pendant
+PAR | pendant range | length | wireless pendant
+PRV | pendant operable with one hand | wireless pendant
+PAR | operating force =TERM-005 | force | wireless pendant
+PRV | tactile confirmation of activation (click plus visible indicator change) | call point
+PRV | call cord identifiable by touch alone through a standardised tactile marker (raised ring or textured grip) | pull-cord
+PRV | tactile marker consistent across all rooms in a building | pull-cord
+PRV | call cancel and reset control; in dementia typologies reset requires staff cancellation | call reset control
+PAR | battery backup duration | time | nurse call system
+PRV | integration with fire alarm panel without suppressing or delaying fire alarm response | nurse call system, fire alarm panel
+PAR | alert sound level | sound_level | auditory alert
+PRV | alert signal distinguishable from building fire alarm and all other auditory signals | auditory alert
+NOTE | interpretation: "nurse call and personal emergency response system" recorded as one element, nurse call system; the description treats it as one system
+NOTE | interpretation: SP bathroom/WC not recorded as spaces separate from the accessible bathroom element
+NOTE | skipped: jurisdiction comparison table following the item (cross-jurisdiction comparison); statement that the Guidebook extends nurse call to all care settings
+NOTE | skipped: population statements and "Applicable Groups"
+SRC v10pre:L4057
+SP | bedroom | residential
+SP | residential care | residential
+SP | healthcare facility | non-residential
+EL | ceiling hoist | NEW:transfer_equipment
+EL | ceiling hoist track | NEW:transfer_equipment
+EL | hoist motor unit | NEW:transfer_equipment
+EL | sling | NEW:transfer_equipment
+EL | portable floor hoist | NEW:transfer_equipment
+EL | structural ceiling blocking | NEW:structure
+EL | accessible bathroom =TERM-009 | bathroom
+EL | grab bar =TERM-008 | bathroom
+EL | call point | communication
+EL | wireless pendant | communication
+EL | radiant heating panel | thermal
+EL | drain | bathroom
+EL | drain cover | bathroom
+EL | threshold drain | bathroom
+EL | wet room | bathroom
+PRV | structural ceiling blocking at construction stage at every hoist attachment point in accessible bathrooms and primary bedrooms | structural ceiling blocking
+PAR | structural load rating | NEW:load | structural ceiling blocking
+PRV | H-beam or doubled joist at ceiling rated to full hoist load | structural ceiling blocking
+PRV | track layout covering the full transfer path from bed to bathroom including turning space and toilet transfer position | ceiling hoist track
+PRV | continuous track with no step-down between ceiling levels | ceiling hoist track
+PRV | motor unit and sling specified at ready for occupancy from assessment of the user | hoist motor unit, sling
+MTH | occupational therapy assessment of the user for hoist equipment specification
+PRV | portable floor hoist as minimum alternative where ceiling hoist is not achievable in retrofit | portable floor hoist
+PAR | hoist base clearance under bed | length | portable floor hoist
+PAR | turning circle =TERM-003 | length | portable floor hoist
+PRV | manual emergency lowering mechanism operable by a single carer without tools | hoist motor unit
+PRV | call point accessible from hoist sling position during all transfers (wireless pendant or wall-mounted call point within reach of transfer path) | call point, wireless pendant
+PRV | radiant panels wall-mounted outside hoist track sweep zone | radiant heating panel, ceiling hoist track
+PRV | no thermal panel obstruction of hoist motor travel path | ceiling hoist track
+PRV | hoist track path aligned with grab bar positions and turning circle at WC and shower transfer positions | ceiling hoist track, grab bar
+PRV | track-end position over the WC determined by turning circle geometry | ceiling hoist track
+PRV | grab bar wall blocking zones not conflicting with ceiling track mounting points | grab bar, ceiling hoist track
+PRV | drain positioned not to encroach on the wheelchair turning circle | drain
+PAR | drain distance from WC centreline | length | drain
+PAR | grating gap width | length | drain cover
+PRV | grating bars oriented perpendicular to principal direction of wheelchair travel | drain cover
+PRV | drain cover grating preventing wheelchair caster entrapment | drain cover
+PAR | floor slope | gradient | wet room
+PRV | level floor within wheelchair turning circle; no cross-fall on principal manoeuvring route between WC, shower position and door | wet room
+PAR | level difference =TERM-090 | length | drain cover, threshold drain
+PRV | drain cover flush with surrounding floor surface, no projecting lip or recess | drain cover
+PAR | slip resistance | NEW:coefficient | drain
+PRV | where a threshold drain channel is unavoidable, bevelled edge on both sides | threshold drain
+PAR | bevel angle | NEW:angle | threshold drain
+NOTE | structure: the source text under this locator contains two items run together: the ceiling hoist item, then a "[PLACEHOLDER]" line and an item with no heading about drainage in wet rooms and accessible bathrooms (its own Applicable Groups, Description and Specifications); both recorded here
+NOTE | skipped: "[PLACEHOLDER ...]" line (repeats the title only), design stage lines, retrofit penalty and cost multiplier remarks, evidence markers, tier and citation brackets
+NOTE | skipped: population statements (users who cannot bear weight, progressive conditions), carer back-injury rationale
+NOTE | interpretation: TERM-003 turning circle written as a PAR (length) in this file; grab bar and turning circle coordination provisions come from cross-reference paragraphs to other items but state substantive spatial coordination, so recorded
+NOTE | interpretation: SP healthcare facility from "healthcare settings"; "specialist residential, care" recorded as residential care
+SRC v10pre:L4145
+EL | reception counter | NEW:service_point
+EL | lowered counter section | NEW:service_point
+PRV | counter design accommodating the deafblind user and their intervenor simultaneously at the counter face | reception counter
+PRV | intervenor positioned immediately adjacent to the user to maintain tactile contact | reception counter
+PAR | clear floor space | NEW:area | lowered counter section
+PAR | lowered counter section width | length | lowered counter section
+PAR | knee clearance | length | lowered counter section
+PRV | no barrier or queue management system within the approach zone | reception counter
+PRV | counter surface clear of displays, screens or items that obstruct the intervenor's tactile contact | reception counter
+MTH | staff awareness briefing: staff speak to the deafblind user directly, not to the intervenor
+NOTE | interpretation: "service counter" recorded as reception counter (the source calls the lowered counter section "G-06" which the other item names as reception and service counters)
+NOTE | skipped: thin-base disclosure, expert-consensus label, and statement that the width is wider than another item's minimum (comparison)
+NOTE | skipped: "Applicable Groups" line
+SRC v10pre:L4189
+EL | tactile building map station | wayfinding
+EL | tactile map | wayfinding
+EL | braille label | wayfinding
+EL | tactile walking surface indicator =TERM-010 | wayfinding
+EL | audio description button | communication
+EL | Braille signage | wayfinding
+PRV | tactile building map station at the principal entrance | tactile building map station
+PAR | station distance from principal entrance | length | tactile building map station
+PRV | station off the primary circulation route at a stable fixed position | tactile building map station
+PAR | Height Above Finish Floor or Ground =TERM-099 | length | tactile map, audio description button
+PAR | tactile map tilt angle | NEW:angle | tactile map
+PAR | tactile map field size | NEW:area | tactile map
+PRV | map showing primary spaces, circulation routes, accessible facilities and key decision points | tactile map
+PRV | raised lines for routes and raised symbols for key spaces | tactile map
+PRV | embossed braille labels at all named spaces | braille label, tactile map
+PRV | large-print labels parallel with braille | braille label
+PRV | optional audio description via accessible button | audio description button
+PAR | operating force =TERM-005 | force | audio description button
+PAR | tactile map update interval | time | tactile map
+PRV | thermoform or stainless-steel embossed construction, UV-stable, non-toxic surface | tactile map
+PRV | tactile walking surface indicator directional route from entrance to map station | tactile walking surface indicator
+PRV | tactile walking surface indicator guidance extended from bedroom door to bathroom door in residential settings | tactile walking surface indicator
+PRV | attention pattern at bathroom door threshold | tactile walking surface indicator
+PRV | Braille signage at bathroom entry confirming room identity | Braille signage
+PRV | tactile map including the bedroom-to-bathroom route segment in residential building maps | tactile map
+NOTE | interpretation: "TWSI" written out as the existing term tactile walking surface indicator =TERM-010 (the source uses the abbreviation)
+NOTE | interpretation: "braille label" and "Braille signage" are kept separate (map label versus room-entry sign)
+NOTE | skipped: thin-base disclosure, expert-consensus label, standards named for the tactile convention (citation), the statement that the route is unspecified in any standard, confidence marker, cross-references to other items (E-09, G-09, K-02)
+NOTE | skipped: statement that audio description is not required for deafblind compliance
+SRC v10pre:L4237
+SP | waiting area | non-residential
+SP | assembly space | non-residential
+SP | meeting space | non-residential
+EL | haptic communication zone | communication
+EL | accessible seat | NEW:seating
+EL | reception counter | NEW:service_point
+PRV | haptic communication zone at all service points, waiting areas and primary communication locations | haptic communication zone
+PAR | clear floor space | NEW:area | haptic communication zone, accessible seat
+PRV | clear zone additional to the standard wheelchair turning circle | haptic communication zone
+PRV | clear zone alongside each designated accessible seat for an intervenor seated position without obstructing the circulation route | accessible seat
+PRV | row-end aisle seats designated for deafblind users with a clear zone for user and adjacent intervenor position | accessible seat
+PRV | clear zone does not substitute for the turning circle at wheelchair positions | haptic communication zone
+PRV | firm, level, non-slip floor surface within the zone, no scatter rugs, gratings or surface changes | haptic communication zone
+PRV | zone within the primary circulation route, not in alcoves or recessed bays | haptic communication zone
+NOTE | interpretation: "service points (counters, reception, information desks)" kept as the zone's location phrase, not separately recorded elements
+NOTE | skipped: thin-base disclosure, expert-consensus label, descriptions of protactile communication (definition text, not provision), evidence-basis citations
+SRC v10pre:L4277
+EL | vibrotactile alert =TERM-026 | communication
+EL | vibrotactile floor panel | communication
+EL | personal pager system | communication
+EL | pager charging station | communication
+EL | fire alarm panel | fire_safety
+EL | call button | communication
+EL | intercom | communication
+EL | vibrating wake-up alarm | communication
+EL | building management system | NEW:building_services
+SP | bedroom | residential
+PRV | vibrotactile floor panel or personal pager system integrated with the fire alarm panel, activating simultaneously with the audio and visual alarm | vibrotactile alert, fire alarm panel
+PAR | vibration frequency | NEW:frequency | vibrotactile floor panel
+PAR | vibration amplitude | length | vibrotactile floor panel
+PAR | vibrotactile panel area | NEW:area | vibrotactile floor panel
+PRV | flush-mounted, slip-resistant floor panel | vibrotactile floor panel
+PRV | floor panels at all primary rest positions and sleeping areas for deafblind occupants | vibrotactile floor panel
+PRV | building management infrastructure supporting a personal pager system where floor panels are not provided | personal pager system
+PRV | fire alarm trigger output (dry contact or building management system relay) accessible for pager base-station integration | personal pager system, fire alarm panel
+PRV | building management system point for security or reception notification | personal pager system, building management system
+PRV | charging station at primary deafblind user's home base | pager charging station
+PAR | Height Above Finish Floor or Ground =TERM-099 | length | pager charging station, call button
+PRV | secondary vibrotactile call system with vibrotactile response confirmation where a user occupies a space without staff continuously present | call button, vibrotactile alert
+PRV | call system supplementing the building intercom | call button, intercom
+PRV | vibrating wake-up alarm integrated with bedroom services at any bedroom designated for a deafblind occupant | vibrating wake-up alarm
+NOTE | interpretation: panel size is stated as two dimensions; recorded as one area parameter
+NOTE | interpretation: the wristband receiver system is named in the description only, no provisions; not recorded as an element
+NOTE | skipped: thin-base disclosure, expert-consensus label, rationale that vibrotactile alerting is the only reliable mechanism, references to other items (B-10, H-04)
+SRC v10pre:L4323
+SP | bedroom | residential
+EL | wardrobe | NEW:storage
+EL | hanging rod | NEW:storage
+EL | shelf | NEW:storage
+EL | pull-out drawer | NEW:storage
+EL | shelf unit | NEW:storage
+EL | fixed storage | NEW:storage
+EL | wardrobe door | NEW:storage
+PAR | Height Above Finish Floor or Ground =TERM-099 | length | hanging rod
+PRV | dual-rod configuration (upper and lower rod) where wardrobe depth permits | hanging rod
+PAR | shelf depth | length | shelf
+PRV | full-extension pull-out drawers where deeper storage is required | pull-out drawer
+PAR | drawer depth | length | pull-out drawer
+PRV | shelf units in U-shape or L-shape arrangement where practicable | shelf unit
+PRV | pull-out mechanism only for low fixed storage | fixed storage
+PRV | sliding or bi-fold wardrobe door | wardrobe door
+PRV | outward-swing door only where clear floor space is available adjacent to the door arc | wardrobe door
+PAR | clear space beside door swing | length | wardrobe door
+PAR | clear floor space | NEW:area | wardrobe
+PRV | turning and manoeuvre space kept clear of fixed furniture throughout the dressing area | wardrobe
+PRV | blocking behind wardrobes for future bracket and rod-height adjustment | wardrobe
+NOTE | interpretation: the source states a trunk-lean fall-risk limit as the reason for the rod height; recorded as rationale, not a parameter
+NOTE | skipped: design stage, retrofit penalty and cost, source-table rows and bibliographic text (including a year-mismatch remark), evidence markers, single-source remarks, population statements
+SRC v10pre:L4396
+SP | bedroom | residential
+EL | call point | communication
+EL | luminaire control | lighting
+EL | overnight pathway lighting | lighting
+EL | bed-exit sensor | lighting
+EL | door | circulation
+EL | door identification plate | wayfinding
+EL | medication storage | NEW:storage
+EL | bed | NEW:furniture
+PRV | two emergency call positions per bedroom, one at floor level for fall recovery and one near the bed head | call point
+PAR | Height Above Finish Floor or Ground =TERM-099 | length | call point, overnight pathway lighting, door identification plate, medication storage
+PRV | luminaire control operable from the pillow position without sitting upright | luminaire control
+PAR | luminaire control distance from pillow | length | luminaire control
+PRV | automatic night lighting activated by bed-exit sensor on route between bed and bathroom; manual switch alone does not meet this | overnight pathway lighting, bed-exit sensor
+PRV | continuous low-level pathway lighting on the bed-to-bathroom route | overnight pathway lighting
+PAR | illuminance | NEW:illuminance | overnight pathway lighting
+PAR | colour temperature =TERM-024 | colour_temperature | overnight pathway lighting
+PRV | bedroom door distinguishable from other internal doors by colour contrast or texture | door
+PRV | name, number or personalisation plate on bedroom door | door identification plate
+PRV | lockable medication storage within reach of seated bed-edge position | medication storage
+PAR | reach distance from bed edge | length | medication storage
+PRV | clear floor space at the foot of the bed as emergency responder access path | bed
+PAR | access path width | length | bed
+PRV | unobstructed sightline from bed position to room exit door | bed
+NOTE | interpretation: "emergency call positions" recorded as call point (the same concept as in the nurse call item)
+NOTE | skipped: population statements (MH/PTSD, DEM), mechanism and convergence explanation, design stage, retrofit and cost remarks, source table with bibliographic notes and verification flags, cross-references
+NOTE | interpretation: the description's "bedroom door identifiable by colour or texture in residential settings with multiple bedroom doors" taken as the condition for the door provisions
+SRC v10pre:L4439
+SP | bedroom | residential
+EL | overnight pathway lighting | lighting
+EL | bed-exit sensor | lighting
+EL | circadian lighting =TERM-018 | lighting
+PRV | sensor-activated low-level lighting on residential circulation routes between bedroom and bathroom | overnight pathway lighting
+PRV | activation by infrared bed-exit sensor without manual switching | bed-exit sensor, overnight pathway lighting
+PRV | luminaires at floor level illuminating the floor surface without disturbing the occupant in the adjacent bed | overnight pathway lighting
+PAR | Height Above Finish Floor or Ground =TERM-099 | length | overnight pathway lighting
+PAR | illuminance | NEW:illuminance | overnight pathway lighting
+PAR | colour temperature =TERM-024 | colour_temperature | overnight pathway lighting
+PRV | low-level lighting maintained throughout where the route passes through a shared circulation area | overnight pathway lighting
+PRV | pathway lighting on a circuit independent of general room lighting | overnight pathway lighting
+PAR | melanopic EDI | NEW:illuminance | overnight pathway lighting
+PRV | overnight lighting kept circadian-safe, no cool-white or daylight colour temperature luminaires | circadian lighting, overnight pathway lighting
+PRV | plug-in sensor-activated nightlight as interim post-occupancy solution | overnight pathway lighting
+NOTE | skipped: design stage, retrofit penalty, source table with verification flags, cross-reference to daytime circadian item, population statements, tier and evidence markers
+NOTE | interpretation: "melanopic EDI (MEDI)" kept in the source's own abbreviation as a quantity name
+SRC v10pre:L4478
+EL | entrance landing | circulation
+EL | entrance door | circulation
+EL | canopy | NEW:entrance
+EL | level threshold =TERM-022 | circulation
+PRV | level landing outside every accessible entrance door, clear of the door swing arc | entrance landing
+PAR | clear floor space | NEW:area | entrance landing
+PAR | latch-side clearance | length | entrance door
+PRV | canopy or weather protection at all accessible entrances | canopy
+PAR | canopy size | NEW:area | canopy
+PRV | canopy accommodating a power wheelchair and companion simultaneously | canopy
+PAR | level difference =TERM-090 | length | level threshold
+PRV | where threshold and landing cannot both meet requirements, threshold governs: zero threshold with adequate deceleration approach | level threshold
+NOTE | interpretation: "latch-side manoeuvring space" recorded as latch-side clearance
+NOTE | skipped: last specification line (threshold height combined with landing size excludes power wheelchair access) restates the two parameters already recorded
+NOTE | skipped: reference to another item's landing provision (E-06), design stage, retrofit and cost remarks, source table, single-tier source remarks, population statements
+SRC v10pre:L4525
+EL | entrance door | circulation
+EL | entry activation control | hardware
+EL | entrance luminaire | lighting
+EL | address numeral | wayfinding
+EL | property boundary | NEW:site
+PAR | LRV contrast =TERM-011 | luminous_reflectance | entrance door
+PRV | warm-spectrum colour preferred for the entrance door where dementia is the identified population | entrance door
+PAR | push-pad diameter | length | entry activation control
+PAR | Height Above Finish Floor or Ground =TERM-099 | length | entry activation control, address numeral
+PRV | entry activation control visible from the approach path before the user reaches the door | entry activation control
+PRV | PIR sensor-activated luminaire at all accessible entrances, in addition to a manual luminaire control | entrance luminaire
+PAR | illuminance | NEW:illuminance | entrance luminaire
+PAR | Character Height =TERM-100 | length | address numeral
+PRV | high-contrast, backlit or retro-reflective address numerals | address numeral
+PRV | property boundary demarcated by a continuous visual feature distinctive in colour where the entrance is set back from the street boundary | property boundary
+NOTE | interpretation: source states "luminance contrast" of the door leaf against the adjacent wall; mapped to existing LRV contrast =TERM-011 per rule 7; verify that luminance contrast and LRV contrast are the same quantity
+NOTE | interpretation: "button" mapped to push-pad diameter (same quantity as other items)
+NOTE | skipped: viewing distance at which door contrast is assessed (assessment condition), design stage, retrofit remark, source table, population statements, single-source remarks
+SRC v10pre:L4564
+EL | rest point seating =TERM-052 | circulation
+EL | seating alcove | circulation
+PRV | rest seating on all primary accessible circulation routes | rest point seating
+PAR | rest seating interval | length | rest point seating
+PRV | longer rest seating interval acceptable on secondary routes only | rest point seating
+PRV | rest seating recessed into alcoves that do not reduce clear circulation width | seating alcove
+PAR | seating alcove recess depth | length | seating alcove
+PAR | seating alcove width | length | seating alcove
+PAR | seat depth | length | rest point seating
+PAR | seat height | length | rest point seating
+PRV | arms on both sides of each seat | rest point seating
+PAR | seat arm extension | length | rest point seating
+PAR | seat tilt angle | NEW:angle | rest point seating
+PRV | one seating position per alcove accommodating a tilt or recline | rest point seating
+PRV | full horizontal capability seating one per floor where full recline is required for symptom management | rest point seating
+PRV | bariatric seating position per floor | rest point seating
+PAR | seat load rating | NEW:mass | rest point seating
+PAR | seat width | length | rest point seating
+PRV | shorter rest seating interval on unfamiliar routes where navigation is cognitively mediated | rest point seating
+NOTE | skipped: revision note on prior interval, correction notes on rationale (GAP-SYNTH-01), population statements and the cognitive-fatigue mechanism, design stage, retrofit remark, source table, single-source and evidence markers
+NOTE | interpretation: the seat height line also carries a rationale (transfer ergonomics); only the parameter recorded
+NOTE | interpretation: "full horizontal capability" kept as written for a lie-flat rest position
