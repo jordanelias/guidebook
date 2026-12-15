@@ -444,7 +444,7 @@ with its own warrant on another basis retires the context link in the same call;
      or T6), from one source up, with the code-derived flag and the convergence-not-evidence caveat, and is **never ●**
      (owner answer 2026-12-14 (seventh), OD-96: "Code-only answer is stated. Code is acceptable and can be used to
      ground specifications."; no count of sources or jurisdictions holds it back, OD-153 as the rulings guide applies
-     it; a cell on grey sources alone is OD-97, open). Read the report, not one flag: `regulatory_stratum_only` is 1
+     it; a cell on grey sources alone is `pending` and its specification is not rendered: OD-97, answered 2026-12-15). Read the report, not one flag: `regulatory_stratum_only` is 1
      on a code-only basis, and `code_floor_only` on a T6-only one; once an anchoring-tier finding supplies the
      direction the engine writes a proxy determination (`rests_on_proxy_inference` 1, `tier_basis` ending
      `(proxy_inference)`), sets `regulatory_stratum_only` to 0 and stays `provisional` (owner 2026-09-16, ACTION 1),

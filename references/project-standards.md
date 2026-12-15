@@ -10140,3 +10140,125 @@ Reading, the deciding agent's and unratified: none of the four is adopted. (1) C
 CONDITION: any session writing or reviewing Python in `scripts/`, or applying `skills/code-efficiency-review_SKILL.md`.
 ACTION: (1) Do not add a catalogue, config folder, bootstrap module or numbered data folders under `scripts/`, and do not report their absence as a finding. (2) `.claude/rules/python.md` stands as adopted on 2026-12-14.
 DATE: 2026-12-15 — delegated resolution, not an owner statement.
+
+## Question numbers used in session, 2026-12-14 and 2026-12-15 (so the series stays continuous)
+
+Not an owner statement. The questions put to the owner in this session carried these numbers, answered as shown (the owner's words are in the entries named): OD-142, take the 17 orphan codes to Opus (answered: "Yes, take the 17 orphan codes to Opus"); OD-143 to OD-156, the premise-check questions (answered in "Owner answers 2026-12-14 (fourth)", the sixth answer for OD-143 and the seventh for OD-96; the rest by the owner's statement that previous rulings cover them, applied in `governance/owner-rulings-guide.md` §4); a question about the unfinished patch, put in chat as OD-157 and answered by the words "Save the patch, revert, and wait for #266", not by number; a parallel session used OD-157 for the Python style draft ("Delegated resolution 2026-12-15 — OD-157"), so the number belongs to that one; OD-158, whether the session may merge `main` into PR #266's branch (not answered; moot, #266 merged); OD-159, rebuild the tooling PR (answered: "Yes, rebuild PR-1 now"). Later numbers used: OD-160 (the P1 to P3 groups, answered), OD-161 (scheduled research runs, answered yes 2026-12-15), OD-162 and OD-163 (the country-code convention, answered: alpha-3). The next free number is OD-164.
+
+
+## Where the P1, P2 and P3 jurisdiction groups are defined (found 2026-12-15, at the owner's request)
+
+Not an owner statement; a finding. The groups OD-04 and "P1+P2+P3" refer to were defined in `workplan/workplan-jurisdiction-sweep.md` (created 2026-04-23, commit 38a9e019; marked superseded 2026-05-10, commit a291c6f4; deleted from the tree by commit 3e1dfc13 on 2026-08-19, so it is read from history: `git show a291c6f4^:workplan/workplan-jurisdiction-sweep.md`, lines 29 to 33). Its table, as it stood:
+- P1, Core: US, UK, AU, CA, DE, NO, SE, ISO, EU
+- P2, Extended European: FR, CH, NL, DK, FI, BE, IE, ES, IT, PT
+- P3, Asia-Pacific: JP, SG, NZ, KR, CN
+- P4, Tier A Global South: IN, ZA, MX, CL, CR, ID, BD, NG, PH, EG
+- P5, Tier B Global South: KE, TH, CO, AR, PE, GT, EC, UY, MA, GH, TZ, ET
+
+The ramp-spec handoff (`workplan/2026-10-30-ramp-spec-pages/HANDOFF.md` §3, `owner-rules/spec-page-requirements.md`) repeats P1 to P3 without the labels. The owner's selection under OD-04 was "P1+P2+P3 as recorded; UN: out; sub-national counts toward its country" (later amended 2026-12-02: UN and ISO pairs added, the UN Arabic and Russian pairs scoped out, TW admitted); the live in-scope set is the `scope_status = 'in-scope'` rows of `lang_jur_map`, derived, not typed here. The countries admitted on 2026-12-15 under OD-143 (AR CL CO CR EC ET GH GT MA MX PE PH TH TZ UY, with AT and CY) are largely the P4 and P5 groups; they are scoped out.
+Not settled by the record: whether the owner's "bucket 1/2" examples (2026-10-29: "CA US AU JP NO, then IT CN") cut across the P groups (`spec-page-requirements.md` says the exact cut is unconfirmed); the order within a group.
+DATE: 2026-12-15 — finding, in session.
+
+
+## Owner answer 2026-12-15 (third) — the priority groups are the P1, P2 and P3 lists, with UN and ISO (OD-160)
+
+Given in the same session, on being shown where the P1, P2 and P3 groups are defined (the entry "Where the P1, P2 and P3 jurisdiction groups are defined"), in reply to OD-160 (which jurisdictions are P1, P2 and P3). Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> Group	Jurisdictions
+> P1, Core	US, UK, AU, CA, DE, NO, SE, ISO, EU
+> P2, Extended European	FR, CH, NL, DK, FI, BE, IE, ES, IT, PT
+> P3, Asia-Pacific	JP, SG, NZ, KR, CN
+>
+> use these, include UN and ISO
+
+OD-160 STATUS: ANSWERED BY THE OWNER
+
+Readings, each the recorder's and unratified:
+1. The priority set is the three groups as listed, plus UN and ISO. ISO is already in P1; UN is added. P4 and P5 are not in the set. This restates OD-04 ("P1+P2+P3 as recorded") and the 2026-12-02 amendment ("UN is IN scope"), now with the lists named by the owner.
+2. The live set matches: the jurisdictions with a `scope_status = 'in-scope'` pair in `lang_jur_map` are these plus TW, which the owner admitted on 2026-12-02 and these words neither name nor remove. Derive the comparison: the in-scope jurisdictions of `lang_jur_map` against the lists above.
+3. The order within a group, and whether the 2026-10-29 "bucket 1/2" examples cut across the groups, are not addressed by these words.
+CONDITION: any session choosing or ordering research by jurisdiction.
+ACTION: (1) Hold the group as a derived or recorded attribute of a jurisdiction, never a typed rank in code (the autonomous-research design, `workplan/2026-12-15-autonomous-research-design/DESIGN.md`, asks for the column; it is a tooling change). (2) Leave `scope_status` as it is.
+DATE: 2026-12-15 — owner answer, in session.
+
+
+## Owner statement 2026-12-15 (fourth) — "South Korea should be KOR" (OD-162, open)
+
+Given in the same session, after the owner's instruction "change South Korea to match the UN list" had been carried out as the name "Republic of Korea" (code `KR`). Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> South Korea should be KOR
+
+OD-162 STATUS: ANSWERED BY THE OWNER (see "Owner answer 2026-12-15 (fifth)")
+
+Readings, each the recorder's and unratified; none is acted on:
+1. The jurisdiction code of South Korea becomes the three-letter `KOR` where it is now the two-letter `KR` (ISO 3166-1 alpha-3). Every other country code held is two letters; the two meta codes `INT` and `ISO` are the only three-letter codes. `KR` is held in the tables derived by: every column whose name contains "juris" with the value `KR` across `sqlite_master` tables (seven tables at the time of writing; derive, do not trust).
+2. Every country code becomes three-letter. A much larger change; not suggested by the words.
+3. A display form or an alias, not a code.
+CONDITION: any session writing or reading a jurisdiction code for South Korea.
+ACTION: None until OD-162 is answered.
+DATE: 2026-12-15 — owner statement, in session.
+
+
+## Owner answer 2026-12-15 (fifth) — every country code is two or three letters, whichever convention is best (OD-162)
+
+Given in the same session, in reply to OD-162 ("South Korea should be KOR": which meaning). Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> od-162: I think every country should be 2 or 3 letters, whatever best convention is. UK is good, CAN is good, USA is good, CN is good, you know?
+
+OD-162 STATUS: ANSWERED BY THE OWNER
+
+Readings, each the recorder's and unratified:
+1. The code of a country is two or three letters, chosen by the best convention, not by one rule applied to every country. The owner names `UK`, `CAN`, `USA` and `CN` as good, which mixes two-letter and three-letter forms (and `UK` is not the ISO 3166-1 alpha-2 code, which is `GB`). South Korea's is `KOR`, per the statement of the same day.
+2. Choosing the convention is delegated: an Opus- or Fable-class adjudicator weighs the conventions against the cost and records the choice for the owner's vetting (his delegation of 2026-11-12 and the guide's §2f). Which convention, and whether every held code is renamed, is that adjudication's output; nothing is renamed on this entry.
+3. Whatever is chosen, a code is a key held in many tables, views, a schema enumeration and prose: the change is a tooling PR (schema enumeration, writers, vocabulary) and a data PR (the rows), in that order (`CLAUDE.md` rule 10), each swept for callers (rule 4).
+CONDITION: any session writing a jurisdiction code or proposing to rename one.
+ACTION: (1) Run the adjudication (`workplan/2026-12-15-jurisdiction-code-convention/ADJUDICATION.md`). (2) Do not rename a code before it is ratified by the owner's vetting or is plainly within this answer.
+DATE: 2026-12-15 — owner answer, in session.
+
+
+## Owner instruction 2026-12-15 (sixth) — "just use ISO 3166" (OD-162, narrowing the delegated choice)
+
+Given in the same session, while the delegated adjudication of the code convention (OD-162) was running. Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> just use ISO 3166
+
+Reading, the recorder's and unratified: the convention is the ISO 3166 standard, not the owner's own earlier examples (`UK`, `CAN`, `USA`, `CN`), where they differ from it: ISO 3166-1 gives `GB` for the United Kingdom, `US`/`USA`, `CA`/`CAN`, `CN`/`CHN`, `KR`/`KOR`. ISO 3166-1 has two forms (alpha-2 and alpha-3), so which form is still the adjudication's to recommend: the owner's words "2 or 3 letters" and "South Korea should be KOR" are met by alpha-3 only; the codes held now are almost all alpha-2. The meta codes `UN`, `ISO`, `INT` and `EU` are not all ISO 3166-1 country codes (`EU` is an exceptionally reserved code; `UN`, `ISO` and `INT` are not country codes) and are the adjudication's to place. [ASSUMPTION: "ISO 3166" means ISO 3166-1, the country codes — basis: the word "country" in the preceding answer.]
+CONDITION: any session writing or renaming a jurisdiction code.
+ACTION: The adjudication (`workplan/2026-12-15-jurisdiction-code-convention/ADJUDICATION.md`) takes this as its convention and chooses between the alpha-2 and alpha-3 forms, or recommends the owner's ruling where the cost is real.
+DATE: 2026-12-15 — owner instruction, in session.
+
+
+## Owner answers 2026-12-15 (sixth) — alpha-3 for country codes (OD-163); the KR rename was legitimate; grey-only answers are not rendered (OD-97)
+
+Given in the same session, in reply to the open items of the data PR #269. Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> alpha-3
+> rename legitimate
+> who is TZ
+> grey only answers means that the specification isn't rendered
+
+OD-163 STATUS: ANSWERED BY THE OWNER ("alpha-3": ISO 3166-1 alpha-3 for the code of every country; the meta codes are the adjudication's to place, as it recommends: `EU`, `UN`, `INT`, `ISO` unchanged)
+OD-97 STATUS: ANSWERED BY THE OWNER (a grey-only answer is not rendered)
+
+Readings, each the recorder's and unratified:
+1. **OD-163.** Every `kind = 'country'` code in `base_jurisdictions` and wherever it is held becomes its ISO 3166-1 alpha-3 code (`USA`, `GBR`, `CAN`, `KOR`, `CHN`, ...), per `workplan/2026-12-15-jurisdiction-code-convention/ADJUDICATION.md` (delegated, check pending). This supersedes the owner's earlier examples (`UK`, `CAN`, `USA`, `CN`) where they differ, per "just use ISO 3166". The code list is fetched from the ISO 3166 source, never typed from memory. It is a tooling PR (schema enumeration, writers, vocabulary, the table CHECK, the retired-row trigger, `-- AFTER_DATA:` ordering) and then a data PR (the rows), in that order (rule 10), after PR #269 merges.
+2. **"rename legitimate"** answers the question put on #269 whether the hand UPDATE of KR's name ("South Korea" to "Republic of Korea", SR-072) was a legitimate spot repair under his 2026-12-07 ruling. Read: yes. [ASSUMPTION: "rename" is that UPDATE, the only rename put to him — basis: the question of the same turn.]
+3. **"who is TZ"** is a question to the recorder, not a ruling: TZ is the United Republic of Tanzania (ISO 3166-1 alpha-2 `TZ`, alpha-3 `TZA`). The held name form is the UN M49 list's, "United Republic of Tanzania", per his KR instruction; it stands unless he says otherwise.
+4. **OD-97.** An answer resting only on grey sources is `pending`: no value is stated and the specification is not rendered. This is OD-97's option (b) ("No value until a non-grey source exists"), and what the engine already does. The grey sources are kept and shown with `⚠` as evidence on the cell's record; they do not make a specification.
+CONDITION: any session writing a jurisdiction code, computing a cell that rests on grey sources alone, or reading the glossary's items 47 and 48.
+ACTION: (1) After #269 merges, the tooling PR renames the country codes to alpha-3 (fetch the ISO list; sweep every caller; `schemas/enums.py`, the table CHECK, the trigger, the validators, skills and prose), then the data PR. (2) The glossary's items 47 and 48 and the guide's OD-97 line carry reading 4.
+DATE: 2026-12-15 — owner answers, in session.
+
+
+## Owner statement 2026-12-15 (seventh) — a country outside P1 to P3 is not shown (Tanzania)
+
+Given in the same session, on the recorder's report of the name form of TZ. Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> Tanzania is not in p1/2/3 so I don't expect to see it
+
+Readings, each the recorder's and unratified:
+1. A country outside the priority set (P1 to P3 plus UN and ISO, "Owner answer 2026-12-15 (third)") is admitted to the vocabulary and scoped out (OD-143) and does not surface: not in a research work list, a page, or a question to the owner. Derived: TZ has no row in `v_research_scope` or `v_coverage_priority`, and both of its `lang_jur_map` pairs read `scoped-out`.
+2. The name form of a scoped-out country is not an owner question; it is settled by delegation (the UN M49 list's name) and logged. The recorder raised TZ's name form with the owner when it was not his to see.
+CONDITION: any session putting a question to the owner, or listing work, about a jurisdiction outside the priority set.
+ACTION: Do not surface a scoped-out country in a question, a work list or a page; log what is delegated.
+DATE: 2026-12-15 — owner statement, in session.
