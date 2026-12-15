@@ -53,10 +53,10 @@ door hardware|element|UK|ironmongery|SYNONYM|colloquial|instrument|https://asset
 power outlet|element|UK|socket outlet|TRANSLATION|regional_variant|instrument|https://assets.publishing.service.gov.uk/media/60b0ea89d3bf7f43560e324a/Approved_Document_M_vol_2.pdf|Section 4 "Switches, outlets and controls" (text "wall-mounted socket outlets")|
 hallway and internal circulation|space|UK|corridors and passageways|TRANSLATION|regional_variant|instrument|https://assets.publishing.service.gov.uk/media/60b0ea89d3bf7f43560e324a/Approved_Document_M_vol_2.pdf|Section 3 heading "Corridors and passageways"|
 entry or reception|space|UK|entrance hall and reception area|TRANSLATION|regional_variant|instrument|https://assets.publishing.service.gov.uk/media/60b0ea89d3bf7f43560e324a/Approved_Document_M_vol_2.pdf|Section 3 heading "Entrance hall and reception area"|
-countertop|element|UK,IE,NZ|worktop|TRANSLATION|regional_variant|model_seed|||[UNVERIFIED-TERMS] Everyday kitchen-trade usage recalled, not opened.
-cooktop|element|UK,IE,NZ|hob|TRANSLATION|regional_variant|model_seed|||[UNVERIFIED-TERMS] Everyday usage recalled, not opened.
-induction cooktop|element|UK,IE,NZ|induction hob|TRANSLATION|regional_variant|model_seed|||[UNVERIFIED-TERMS] Everyday usage recalled, not opened.
-range hood|element|UK,IE,NZ|cooker hood|TRANSLATION|regional_variant|model_seed|||[UNVERIFIED-TERMS] Everyday usage recalled, not opened.
+countertop|element|UK,IE|worktop|TRANSLATION|regional_variant|model_seed|||[UNVERIFIED-TERMS] Everyday kitchen-trade usage recalled, not opened.
+cooktop|element|UK,IE|hob|TRANSLATION|regional_variant|model_seed|||[UNVERIFIED-TERMS] Everyday usage recalled, not opened.
+induction cooktop|element|UK,IE|induction hob|TRANSLATION|regional_variant|model_seed|||[UNVERIFIED-TERMS] Everyday usage recalled, not opened.
+range hood|element|UK,IE|cooker hood|TRANSLATION|regional_variant|model_seed|||[UNVERIFIED-TERMS] Everyday usage recalled, not opened.
 grab bar|element|IE,NZ|grab rail|TRANSLATION|regional_variant|model_seed|||[UNVERIFIED-TERMS] Believed to follow UK usage in TGD M and NZ standards; not opened for this term.
 kerb ramp|element|IE|dropped kerb|TRANSLATION|regional_variant|model_seed|||[UNVERIFIED-TERMS] Believed to follow UK usage; not opened for this term.
 accessible toilet|element|IE|unisex accessible WC|TRANSLATION|regional_variant|other_source|https://nbco.localgov.ie/sites/default/files/content-page/attachments/nbcmso_part_m_building_regulations_part_m_-_technical_guidance_document_m.pdf|TGD M 2022 presentation slide on Changing Places toilets (text "standard and unisex accessible WCs, accessible bathrooms/shower rooms")|Slide deck by the Department, not the Technical Guidance Document itself.

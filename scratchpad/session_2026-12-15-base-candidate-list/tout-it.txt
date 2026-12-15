@@ -388,3 +388,76 @@ design-stage gate and brief | method | IT,CH | verifica di fase progettuale e do
 evacuation and emergency planning | method | EU,IT | pianificazione delle emergenze | TRANSLATION | code_term | instrument | https://www.edizionieuropee.it/law/html/214/eu3_03_001015.html | Allegato III, lettera i) ('vie d'evacuazione e ... pianificazione delle emergenze') | 
 specialist consultant engagement | method | IT,CH | coinvolgimento di consulenti specialistici | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
 occupational therapy assessment | method | IT,CH | valutazione di terapia occupazionale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+workplace | space | IT,CH | luogo di lavoro | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] SECO Art. 15 usa 'locali di lavoro' e 'posti di lavoro'
+hospitality building | space | IT,CH | struttura ricettiva | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] CPI capitolo V.5 intitolato 'Attività ricettive turistico-alberghiere'
+entry or reception | space | IT,CH | ingresso o accoglienza | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+assembly space | space | IT,CH | luogo di riunione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DPR 503/1996 art. 2 comma 4 cita 'sale per riunioni, conferenze o spettacoli'
+supported residential setting | space | IT,CH | struttura residenziale assistita | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+bathroom | space | IT,CH | bagno | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 4.1.6 usa 'servizi igienici' per il locale
+bathroom | space | CH | locale bagno | TRANSLATION | regional_variant | other_source | https://www.inclusione-andicap-ticino.ch/wp-content/uploads/2020/01/norma-sia-500-in-sintesi.pdf | diapositiva 'Locale bagno' | 
+bedroom | space | IT,CH | camera da letto | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+education building | space | IT | edificio scolastico | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1996_0503.htm | art. 23 Edifici scolastici | 
+meeting space | space | IT,CH | spazio per riunioni | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+healthcare building | space | IT | struttura sanitaria | TRANSLATION | code_term | instrument | https://www.unipr.it/sites/default/files/2023-11/DM_03_08_2015_Codice_Prevenzione_Incendi.pdf | capitolo V.11 Strutture sanitarie | 
+cultural building | space | IT,CH | edificio culturale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 4.4 cita 'strutture destinate ad attività ... culturali'
+entry | space | IT,CH | ingresso | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fitting room | space | IT,CH | camerino di prova | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+quiet or sensory space | space | IT,CH | spazio tranquillo o sensoriale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+garage and vehicle space | space | IT | autorimessa e spazi per veicoli | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.14 Autorimesse ('autorimesse') | Il DM usa solo 'autorimessa'; 'spazi per veicoli' è aggiunto
+hallway and internal circulation | space | IT | percorsi orizzontali e corridoi | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.9 Percorsi orizzontali e corridoi | 
+kitchen | space | IT | cucina | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.7 Cucine | 
+transport building | space | IT,CH | edificio per il trasporto dei passeggeri | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DPR 503/1996 art. 25 e 28 trattano 'stazioni' e 'aerostazioni'
+living room | space | IT,CH | soggiorno | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+retail and commercial building | space | IT,CH | edificio commerciale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] CPI capitolo V.8 intitolato 'Attività commerciali'
+plant room | space | IT | locale tecnico | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | art. 7 punto 7.4 ('locali tecnici') | 
+primary occupied space | space | IT,CH | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Ambiente in cui le persone si trattengono principalmente; nessun termine consolidato come categoria
+staircase | space | IT,CH | vano scala | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+waiting area | space | IT | spazio d'attesa | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.1.4 Arredi fissi ('spazio d'attesa') | 
+stair | element | IT | scala | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.1.10 Scale | 
+step | element | IT | gradino | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.10 Scale | 
+kerb ramp | element | IT | raccordo tra marciapiede e spazio carrabile | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1996_0503.htm | art. 5 Marciapiedi comma 1 | Forma del regolamento al plurale ('raccordi')
+accessible route | element | IT | percorso accessibile | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1996_0503.htm | art. 4 Spazi pedonali comma 1 | 
+pedestrian crossing | element | IT | attraversamento pedonale | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1996_0503.htm | art. 6 Attraversamenti pedonali | 
+paved surface | element | IT | pavimentazione | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.2.2 Pavimentazioni | 
+bollard | element | IT | dissuasore | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1996_0503.htm | art. 10 Parcheggi comma 3 | 
+protruding object | element | IT | elemento sporgente | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.2.1 Percorsi ('elementi sporgenti dai fabbricati') | 
+passenger drop-off zone | element | IT,CH | area di fermata per salita e discesa dei passeggeri | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+parking access aisle | element | IT,CH | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Fascia libera a fianco del posto auto per il trasferimento; la guida SIA 500 (Ticino) parla di 'superficie libera' di fianco al 'posteggio'
+ticket or payment machine | element | EU,IT | macchina per l'emissione di biglietti | TRANSLATION | code_term | instrument | https://www.edizionieuropee.it/law/html/214/eu3_03_001015.html | art. 2 paragrafo 1 lettera b) | 
+ticket or payment machine | element | EU,IT | terminale di pagamento | SYNONYM | code_term | instrument | https://www.edizionieuropee.it/law/html/214/eu3_03_001015.html | art. 2 paragrafo 1 lettera b) | 
+revolving door | element | IT | porta girevole | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.1.1 Porte | 
+power-assisted door operator | element | IT,CH | automazione per porte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door viewer | element | IT,CH | spioncino | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+escalator and moving walkway | element | IT,CH | scale mobili e marciapiedi mobili | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wheelchair space in assembly seating | element | IT,CH | posto per sedia a ruote tra i posti a sedere | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wheelchair space in assembly seating | element | CH | posto per carrozzella tra i posti a sedere | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] 'carrozzella' attestato nella guida SIA 500 (Ticino); la forma completa non è attestata
+stage and platform access | element | IT,CH | accesso a palcoscenico e pedane | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+drinking fountain | element | IT,CH | fontanella d'acqua potabile | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vending machine | element | IT,CH | distributore automatico | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 8.1.4 parla di 'apparecchiature automatiche di qualsiasi genere ad uso del pubblico'
+power outlet | element | IT,CH | presa di corrente | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 8.0.1 usa 'prese'
+emergency lighting | element | IT | illuminazione di sicurezza | TRANSLATION | code_term | instrument | https://www.unipr.it/sites/default/files/2023-11/DM_03_08_2015_Codice_Prevenzione_Incendi.pdf | S.4.5.10 Illuminazione di sicurezza | 
+emergency lighting | element | CH | illuminazione di emergenza | SYNONYM | code_term | other_source | https://www.seco.admin.ch/dam/it/sd-web/ktZXeNk5bDQi/ArGV3-Artikel-15-SECO-AB-2018-IT.pdf | sezione 'Illuminazione di emergenza' (Art. 15) | 
+emergency exit signage | element | IT | segnaletica d'esodo ed orientamento | TRANSLATION | code_term | instrument | https://www.unipr.it/sites/default/files/2023-11/DM_03_08_2015_Codice_Prevenzione_Incendi.pdf | S.4.5.9 Segnaletica d'esodo ed orientamento | 
+evacuation chair | element | IT | sedia d'evacuazione | TRANSLATION | code_term | instrument | https://www.unipr.it/sites/default/files/2023-11/DM_03_08_2015_Codice_Prevenzione_Incendi.pdf | Tabella S.4-8 (segnale UNI EN ISO 7010 E060); S.4.9.1 comma 2 lett. b | 
+fire exit route | element | IT | via d'esodo | TRANSLATION | code_term | instrument | https://www.unipr.it/sites/default/files/2023-11/DM_03_08_2015_Codice_Prevenzione_Incendi.pdf | Tabella S.4-8 (segnale E001) e S.4.5.9 | 
+hand dryer and towel dispenser | element | IT,CH | asciugamani elettrico e distributore di asciugamani | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+baby change table | element | IT,CH | fasciatoio | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+changing room bench | element | IT,CH | panca dello spogliatoio | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DPR 503/1996 art. 23 comma 3 cita 'spogliatoi'
+shower seat | element | IT,CH | sedile per doccia | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 8.1.6 prescrive 'sedile ribaltabile'
+glass manifestation | element | IT,CH | segnalazione delle superfici vetrate | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 4.1.1: le porte vetrate vanno individuate con 'opportuni segnali'
+directory board | element | IT,CH | pannello di orientamento | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+direction sign | element | IT | cartello di indicazione | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.3 Segnaletica | 
+infrared listening system | element | IT,CH | sistema di ascolto a infrarossi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+FM listening system | element | IT,CH | sistema di ascolto FM | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+emergency voice communication | element | IT,CH | comunicazione vocale di emergenza | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] CPI usa 'sistema di comunicazione bidirezionale' (S.4.9.1) e 'sistema di allarme vocale per scopi di emergenza (EVAC)' (G.1)
+text relay and video relay point | element | IT,CH | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Punto da cui si usa un servizio di relè testuale o video per comunicare con persone sorde; nessun termine consolidato
+balcony threshold | element | IT | soglia del balcone | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.1.8 Balconi e terrazze | 
+mailbox and parcel locker | element | IT,CH | cassetta postale e armadietto per pacchi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 8.1.4 usa 'cassette per la posta'
+mailbox and parcel locker | element | IT | cassette per la posta | SYNONYM | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.4 Arredi fissi | Attesta solo la parte cassetta postale
+protrusion | parameter | IT,CH | sporgenza | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 8.2.1 cita 'elementi sporgenti'
+crossing time | parameter | IT,CH | tempo di attraversamento | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DPR 503/1996 art. 6 comma 4 parla di 'tempi sufficienti per l'attraversamento'
+walking speed | parameter | IT,CH | velocità di deambulazione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+surface firmness and stability | parameter | IT,CH | compattezza e stabilità della superficie | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+stair flight length | parameter | IT,CH | lunghezza della rampa di scale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 4.1.10 comma 2: 'la lunghezza delle rampe deve essere contenuta'
+co-design with disabled people | method | IT,CH | co-progettazione con persone con disabilità | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wayfinding walk-through audit | method | IT,CH | sopralluogo di verifica dell'orientamento (wayfinding) | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
