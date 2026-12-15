@@ -6,13 +6,13 @@ provenance." Prose cannot deliver that: an agent must choose to load it, and
 attention degrades as context fills. This runs at the HARNESS level, so the
 record exists whether or not the session remembers to make one.
 
-Appends one JSON line per Bash, WebSearch or WebFetch call to
-scratchpad/<session>/commands.jsonl. Every line carries `tool`; a line without
-it predates the WebSearch|WebFetch branch and is a Bash line. The session stem
-is DERIVED (see `open_session` below), never read from a pointer that answers a
-different question, and all three tools are routed by the same function.
+Appends one JSON line per Bash call and per call of a tool in WEB_TOOLS (WebSearch,
+WebFetch and the search connectors) to scratchpad/<session>/commands.jsonl. Every line
+carries `tool`; a line without it predates the non-Bash branch and is a Bash line. The
+session stem is DERIVED (see `open_session` below), never read from a pointer that
+answers a different question, and every tool is routed by the same function.
 
-The WebSearch|WebFetch lines are the tool-call ledger that
+The WEB_TOOLS lines are the tool-call ledger that
 scripts/audit/search_log_completeness.py reads (I5, WP14): a search the agent
 RAN but never logged to search_executions is otherwise visible only to a reviewer
 diffing the transcript by hand. They are wired by a SECOND PostToolUse object
@@ -164,7 +164,7 @@ def now_ts():
 
 def append_line(root, sid, rec):
     """Route `rec` to the running session's log. ONE writer for every tool, so the
-    WebSearch|WebFetch ledger cannot drift from the Bash log's routing."""
+    WEB_TOOLS ledger cannot drift from the Bash log's routing."""
     sess=open_session(root,sid) or (sid or "unassigned")
     p=root/"scratchpad"/sess
     p.mkdir(parents=True,exist_ok=True)

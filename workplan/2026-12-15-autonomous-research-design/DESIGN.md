@@ -366,6 +366,10 @@ surfaced them, so a broad query in a language rich in unrelated literature does 
 judgment R7 already requires and adds none. Gaming by disposition stays possible and is an adversarial subject (§5.6).
 (`Q("select disposition, count(*) from search_candidates group by 1")`.)
 
+A result is judged new or not only once it is staged or admitted, so a counted search accounts for every result it
+SCREENED (read), never for the engine's total hit count: an honest PubMed search records 3008 found and 25 screened, and
+its 25 rows are what "nothing new" is judged on (§5.2, as built 2026-12-15).
+
 A new figure, jurisdiction's value or term is found by reading, not searching; each feeds back as a derived reopening
 (a new attested form; a new thin or pending gap), not as a second definition. A source repeating a known value is still
 a new work: the page shows minimum, mode, median and maximum (OD-63).
@@ -381,14 +385,17 @@ A search **counts** toward a unit only if all hold; each reads an existing colum
 | Logged as it happened | `backfill = 0` | Reconstruction |
 | Fired an attested form of the term, required for the unit or of its language | `search_execution_forms` → `v_attested_term_forms`, with G2's refusal behind it | Seed, label and handle searches |
 | Not a citation-mining search | `mined_ref_id is null` | The citation cluster |
-| A counted empty is witnessed | for `results_found = 0`: `engine = 'web'` with a matched WebSearch ledger line, or a linked result artefact | An empty no one can show was run |
+| On the work list | `origin` is `planned` or `adversarial-pass` | Incidental lookups, lead-index and owner-supplied rows |
+| Its own result list is saved, whatever it found | a `search_execution_artefacts` path under `retrieval-log/<the search's session>/` (where `retrieval_log.fetch` writes a session's pages and manifest lines), linked to no search of another session and to no search of a differently folded query | An empty no one can show was run; one old page linked to seven searches |
+| Every result it screened is accounted for | `results_screened` is at least 1 when `results_found` > 0 (0 when it is 0) and at most `results_found`; its `search_candidates` rows plus `search_admissions` edges number at least `results_screened` | A result read and never staged, read as "nothing new" |
+| A counter-search meets condition A | `_counter_search_faults` (below) | A forged or borrowed second hand |
 
-Withdrawn from v1: "fully screened" (`results_screened = results_found` holds on 269 of 345 rows and shows nothing,
-C3); "the index is proven" and *E* (vacuous, C4); `plan_sha256` (C2). The plan is witnessed by the ledger audit (§2.3),
-which the function does not read. A search that does not count is neither a "no" nor a break in the run; if it finds
-something new, the find resets the run all the same.
-
-[GAP] "A counted empty is witnessed" needs the function to know whether a ledger line matched; the ledger is a file the database does not hold. Smallest route: the empty counts only with a linked result artefact (`search_execution_artefacts`), which the run can save for a web search's response as for any other. Whether to accept the ledger match instead is settled when rank 2 is built.
+Withdrawn from v1: "fully screened" (`results_screened = results_found` reads the engine's total, which an honest run
+never reads to the end, C3); "the index is proven" and *E* (vacuous, C4); `plan_sha256` (C2). The plan is witnessed by the
+ledger audit (§2.3), which the function does not read: an unplanned search is counted, and the audit and the
+adversarial pass hold it. A search that does not count is neither a "no" nor a break in the run; if it finds something
+new, the find resets the run all the same. The [GAP] of v2 (how the function knows a counted empty was run) is settled
+on the saved result list above, for every search, not only an empty one.
 
 **The stopping rule.** A unit is `saturated` when all hold:
 
@@ -398,9 +405,15 @@ something new, the find resets the run all the same.
 - **J** at least one counted search names the unit's jurisdiction (or a sub-national code under it);
 - **R** the last *N* counted searches found nothing new and fall in at least *F* distinct **query families**; a family
   is derived, not typed: (`target_evidence_type`, the set of `form_id` fired);
-- **A** at least one of those *N* has `origin = 'adversarial-pass'` and an `origin_pass_id` whose pass names a reviewer
-  model other than the run's (`adversarial_passes.reviewer_models`, `author_models`): a counter-search by a second hand
-  that also found nothing new (T13: "whatever opus produces will need to have an antagonist audit");
+- **A** at least one of those *N* is a counter-search by a second hand that also found nothing new (T13: "whatever opus
+  produces will need to have an antagonist audit"). One rule, `db.py _counter_search_faults`, read by `log-search` and
+  `amend-search --set-origin adversarial-pass` (which refuse a search that fails it) and by `unit_state` (which credits
+  none): the search has `origin = 'adversarial-pass'` and an `origin_pass_id` whose pass attacked this search's own
+  session; whose reviewer models are none of its author models; whose reviewer transcript is a harness subagent
+  transcript listed in its harness `index.json` (what `scripts/preserve_transcripts.py` writes) and backs no other pass
+  (`record-adversarial-pass` refuses a reused one); which was recorded in a later minute than every search the session
+  logged before the counter-search, and no later than the counter-search; the counter-search carries its own saved
+  result list, and its folded query is none of the run's;
 - **P** no candidate of the unit is `PENDING-VERIFICATION`, and no deferral of the unit stands. A deferred search
   **stands** unless a later counted search of the same unit and the same `target_evidence_type` exists. That discharge is
   derived in the function: `v_deferred_acts` lists every deferred search forever ("Not derivable today", its own
@@ -414,6 +427,20 @@ something new, the find resets the run all the same.
 | `min_families` (*F*) | 2 | Three repeats of one query are one observation. Lowered from v1's 3 because condition A's counter-search carries no target stratum (`log_search` refuses a target with any origin but `planned`), so it forms its own family |
 | `required_strata` | `co1`, `sr_meta`, `standard_eb`, `co2`, `clinical`, `code` | R1's four first (judge: R1, `governance/research-contract.yaml`; T2 is `sr_meta` and `standard_eb`, tier-system §1); then `clinical` (T1, co-primary with Co-1) and `code` (a code value alone grounds a `stated` specification, OD-96 answered 2026-12-14). Judge for the last two: this reconciliation, under delegation. `national_fw` and `grey` are searched where they apply and not required: requiring every value of the CHECK (Fable's answer to C5) makes an inapplicable stratum (`national_fw` for ISO, EU, UN) block saturation for good, because only a deferral can record it and P forbids a standing deferral |
 | `cap_factor` | 2 | §5.4 |
+
+**The limit, stated plainly.** A saturated state is a claim recorded for the reviewer: the tooling stops accidents and
+shortcuts, not a deliberately forged record. A run controls its own inputs: it can write a transcript and an index line,
+fetch a page under its own session, and log a search as a counter-search, and a forged record can meet every clause
+above. The clauses raise the cost of a forgery (a borrowed pass, a hand-written transcript, a search relabelled after
+the fact, a reused page, a claimed zero) and leave it visible; they do not prevent one. The control is the supervised
+pull request (§6.2 C7: the owner reads and merges each research pull request).
+
+**Research gaps.** A thin or pending gap (`gaps.category` `EG`) on the unit's parameter, in its language and
+jurisdiction or naming neither, reopens a saturated or capped unit until a counted search of the unit is logged with that
+gap's `--gap-id`. `log-search` takes a gap id only while the gap is open and only for a search whose subject agrees with
+the gap's, so the search follows the gap by construction and no minute-resolution timestamp is compared; a search that
+merely names the gap's jurisdiction does not address it. No gap column names a stratum today; when one does, the search
+must target it.
 
 [ASSUMPTION] Every in-scope jurisdiction issues something a `code` search can seek (ISO and EU their standards and directives; UN its instruments). Where not, that unit stops at the cap and reads "not exhausted", which errs toward more research.
 [ASSUMPTION] A run of searches with no new work is a fair analogue of a run of interviews with no new theme. Only the two abstracts were read; neither paper is about literature searching.
@@ -442,7 +469,10 @@ witnessed-empty test, condition A, and the adversarial reading of a unit's final
 ### 5.4 Bounds
 
 The cap is derived so it can never sit below what the rule needs: `cap = (required forms + len(required_strata) + N + 1)
-× cap_factor`. `stopped_at_cap` is derived from the unit's counted searches against the cap; **no row is written** (C8:
+× cap_factor`. `stopped_at_cap` is derived from the unit's distinct attempts against the cap: a distinct (stratum,
+forms fired, folded query) of a counted search, or for a unit with no attested vocabulary of an on-list seed search.
+An attempt fires at least one form: a label search, and every pre-design search that recorded no form, never caps a unit
+(the work list had skipped TERM-001 "ramp gradient" in all ten English jurisdictions on such searches); **no row is written** (C8:
 v1's prose prefix in `deferred_reason` was a joined cell, misused R6's "DELIBERATELY NOT SEARCHED", and looped because a
 standing deferral is offered first). The next run skips a capped unit; it returns when a derived event reopens it (a new
 required form, a new open gap) or `cap_factor` is raised by a recorded decision. The hand-off lists capped units from
@@ -472,9 +502,9 @@ required form, a new open gap) or `cap_factor` is raised by a recorded decision.
 | V, membership, "counted" | `search_execution_forms` | the run | `query_text` by G2's refusal |
 | S | `target_evidence_type` | the run | nothing mechanical; adversarial subject |
 | J | `jurisdiction` | the run | nothing mechanical; adversarial subject |
-| R, an empty | `results_found = 0`, `absence_class` | the run | a linked result artefact, or the ledger line's `response_sha256` (§5.2 [GAP]) |
+| R, an empty | `results_found = 0`, `absence_class` | the run | a result list saved by the search's own session (§5.2); nothing compares its bytes with the claimed zero: adversarial subject |
 | R, nothing new | staged candidates, `disposition` | the run | `provenance_artefact_audit` checks a staged candidate against the bytes; nothing checks an unstaged result: adversarial subject |
-| A | `origin`, `origin_pass_id` → `adversarial_passes` | the writer of the pass | a second instance's search, itself under G2 and the ledger |
+| A | `origin`, `origin_pass_id` → `adversarial_passes` | the writer of the pass | a listed harness transcript, the pass's order, and the reviewer's own saved page (§5.2 A); a forged record is the supervised pull request's to catch |
 | P | `disposition`, `deferred_reason` | the run | adversarial subject: every `OUT-OF-SCOPE`, `REHOME` and `MISCELLANEOUS` in a unit's final run |
 | L (group absence) | lens columns | the run | adversarial subject until group names by language are held |
 | the plan | prior, query | the run | the harness ledger (§2.3) |

@@ -852,19 +852,142 @@ def _in_research_scope(language: str, jurisdiction: str = None) -> bool:
             [(language or "").strip().upper(), jurisdiction, jurisdiction]).fetchone() is not None
 
 
+# Scripts written without spaces between words (and Korean, whose particles join the noun): a form is found inside a
+# word there, so G2 matches it as a run of folded characters; elsewhere it matches whole words.
+_UNSPACED_SCRIPTS = ("CJK", "HIRAGANA", "KATAKANA", "HANGUL", "THAI", "LAO", "KHMER", "MYANMAR", "TIBETAN")
+
+
+def _form_in_query(alias: str, query: str):
+    """G2's one matching rule (research design 2026-12-15, §2.2): does the query contain the form? Both are folded by
+    retrieval_log.normalise_quote (case, accents and punctuation aside), word by word, and the form must occur as whole
+    words in order: 'ramp' is not in 'trampoline'. A form in a script written without spaces is matched as a run of
+    folded characters. None when the form folds to nothing (it could match any query, so it names no form)."""
+    fold = _retrieval_log().normalise_quote
+    words = lambda t: [w for w in (fold(x) for x in re.split(r"[^\w]+", t or "")) if w]     # noqa: E731
+    a, q = words(alias), words(query)
+    if not a:
+        return None
+    if any(unicodedata.name(ch, "").split(" ")[0] in _UNSPACED_SCRIPTS for ch in "".join(a)):
+        return "".join(a) in "".join(q)
+    return any(q[i:i + len(a)] == a for i in range(len(q) - len(a) + 1))
+
+
+def _refuse_unfireable_form(text: str, verb: str) -> None:
+    """A form that folds to nothing under G2's matcher (_form_in_query: no letter or digit, e.g. '±' or '%') can never
+    be fired, since log-search refuses it, so an attested one would stand unfired for ever and hold its unit open
+    (2026-12-15 re-attack). Refused at the writer."""
+    if _form_in_query(text, text) is None:
+        raise Refusal(f"{verb}: the form {text!r} folds to nothing (no letter or digit) under "
+                      f"retrieval_log.normalise_quote, so no search could ever fire it. Nothing was written.")
+
+
 def _absence_needs_attested_form(conn, form_ids, verb):
     """G2a (research design 2026-12-15, §2.2 and §5.3): `genuine_absence` is a fact about one search, a well-formed
-    query that fired an attested form (v_attested_term_forms) and returned nothing. Refuse it otherwise."""
+    query that fired an attested form (v_attested_term_forms) of the term it sought and returned nothing. Every term
+    whose form the search fired needs an attested form of its own among them: an attested form of another term does
+    not make a seed query well formed. Refuse it otherwise."""
     marks = ",".join("?" * len(form_ids))
-    if form_ids and conn.execute(f"SELECT 1 FROM v_attested_term_forms WHERE form_id IN ({marks})",
-                                 form_ids).fetchone():
+    bare = [r[0] for r in conn.execute(
+        f"SELECT DISTINCT term_id FROM term_aliases WHERE form_id IN ({marks}) EXCEPT SELECT term_id FROM "
+        f"v_attested_term_forms WHERE form_id IN ({marks}) ORDER BY 1", [*form_ids, *form_ids])] if form_ids else []
+    if form_ids and not bare:
         return
     raise Refusal(f"{verb}: absence class 'genuine_absence' says a well-formed query found nothing (R14), and a query "
                   f"is well formed for that only when it fired an attested form of the term it sought: a form in "
                   f"v_attested_term_forms (attestation instrument or other_source), named with --form-id. This "
-                  f"search fired {'no form' if not form_ids else 'only unattested forms ' + str(form_ids)}. Keep the "
+                  f"search fired {'no form' if not form_ids else 'no attested form of ' + ', '.join(bare)}. Keep the "
                   f"empty (R8) under the class that is true of it (query_shape_failure for a seed or label query), or "
                   f"attest a form from a source and search with it. Nothing was written.")
+
+
+def _own_result_list(conn, exec_id: int) -> bool:
+    """§5.2's saved result list, read by unit_state and _counter_search_faults: the search links an artefact
+    (search_execution_artefacts) that its own session saved (the path sits in retrieval-log/<the search's session
+    stem>/, where retrieval_log.fetch writes a session's payloads and their manifest lines) and that no search of
+    another session, and no search of a differently folded query, also links. One page is the result list of one
+    query run. A writer may still link anything check_artefact_link accepts (a mining search links a payload fetched
+    in an earlier session); such a link does not make the search count."""
+    se = conn.execute("SELECT created_by_session, query_text FROM search_executions WHERE exec_id = ?",
+                      (exec_id,)).fetchone()
+    stem, fold = dbcore.session_stem(se["created_by_session"]), _retrieval_log().normalise_quote
+    for (art,) in conn.execute("SELECT artefact FROM search_execution_artefacts WHERE exec_id = ?", (exec_id,)):
+        parts = art.split("/")
+        if len(parts) < 3 or parts[0] != "retrieval-log" or parts[1] != stem:
+            continue
+        if all(dbcore.session_stem(o["created_by_session"]) == stem and fold(o["query_text"]) == fold(se["query_text"])
+               for o in conn.execute("SELECT s.created_by_session, s.query_text FROM search_execution_artefacts a JOIN "
+                                     "search_executions s USING (exec_id) WHERE a.artefact = ? AND a.exec_id <> ?",
+                                     (art, exec_id))):
+            return True
+    return False
+
+
+def _listed_subagent_transcript(rel: str) -> bool:
+    """Is `rel` a harness subagent transcript that scripts/preserve_transcripts.py listed: a path
+    transcripts/harness_<id>/subagents/<file> whose <file> is a `file` entry of transcripts/harness_<id>/index.json
+    (the index that script writes as it copies the harness's own agent logs)? A JSONL written by hand elsewhere is not."""
+    parts = (rel or "").split("/")
+    if len(parts) != 4 or parts[0] != "transcripts" or not parts[1].startswith("harness_") or parts[2] != "subagents":
+        return False
+    index = dbcore.REPO_ROOT / "transcripts" / parts[1] / "index.json"
+    try:
+        return any(e.get("file") == parts[3] for e in json.loads(index.read_text(encoding="utf-8")))
+    except (OSError, ValueError, AttributeError):
+        return False
+
+
+def _counter_search_faults(conn, exec_id: int) -> list:
+    """Condition A's one rule (research design 2026-12-15, §5.2 A), read by log_search and amend_search (which refuse a
+    search that fails it) and unit_state (which credits no counter-search that fails it). A second hand's
+    counter-search is a search with origin adversarial-pass and a pass (adversarial_passes) such that:
+      - the pass attacked THIS search's session (the session of the searches being judged);
+      - its reviewer models are none of its author models;
+      - its reviewer transcript is a harness subagent transcript listed in its harness index.json
+        (_listed_subagent_transcript) and backs no earlier pass;
+      - the pass was recorded in a later minute than every search the session logged before this one under another
+        origin (the searches it attacked), and this search was logged no earlier than the pass;
+      - the search carries its own saved result list (_own_result_list);
+      - its folded query is none of the queries the session logged before it under any other origin.
+    These raise the cost of a forged second hand (a borrowed pass, a hand-written transcript, a search relabelled after
+    the fact, a reused page) and do not prevent one: a run controls its own inputs, so a deliberately forged record can
+    still meet every clause. The control for that is supervision: the owner reads and merges each research pull request
+    (DESIGN.md §6.2 C7). Returns the faults; [] when it is a counter-search."""
+    se = conn.execute("SELECT origin, origin_pass_id, created_by_session, created_at, query_text FROM search_executions "
+                      "WHERE exec_id = ?", (exec_id,)).fetchone()
+    if se is None or se["origin"] != "adversarial-pass" or se["origin_pass_id"] is None:
+        return ["it is not a search logged with --origin adversarial-pass and --origin-pass-id"]
+    stem = dbcore.session_stem(se["created_by_session"])
+    pid = se["origin_pass_id"]
+    p = conn.execute("SELECT subject_session, reviewer_transcript, reviewer_models, author_models, created_at FROM "
+                     "adversarial_passes WHERE pass_id = ?", (pid,)).fetchone()
+    if p is None:
+        return [f"pass {pid} is not in adversarial_passes"]
+    faults = []
+    if dbcore.session_stem(p["subject_session"]) != stem:
+        faults.append(f"pass {pid} attacked {p['subject_session']}, not this search's session {stem}")
+    if set(json.loads(p["reviewer_models"])) & set(json.loads(p["author_models"])):
+        faults.append(f"pass {pid}'s reviewer models are among its author models (not a second hand)")
+    if not _listed_subagent_transcript(p["reviewer_transcript"]):
+        faults.append(f"pass {pid}'s reviewer transcript {p['reviewer_transcript']!r} is not a harness subagent "
+                      f"transcript listed in its index.json (scripts/preserve_transcripts.py)")
+    if conn.execute("SELECT 1 FROM adversarial_passes WHERE reviewer_transcript = ? AND pass_id < ?",
+                    (p["reviewer_transcript"], pid)).fetchone():
+        faults.append(f"pass {pid}'s reviewer transcript already backs an earlier pass")
+    before = conn.execute("SELECT max(created_at), group_concat(query_text, char(31)) FROM search_executions WHERE "
+                          "created_by_session IN (?, ?) AND exec_id < ? AND origin <> 'adversarial-pass'",
+                          (stem, stem + ".md", exec_id)).fetchone()
+    if before[0] is not None and not p["created_at"] > before[0]:
+        faults.append(f"pass {pid} was recorded at {p['created_at']}, not after the last search it attacked "
+                      f"({before[0]})")
+    if se["created_at"] < p["created_at"]:
+        faults.append(f"it was logged at {se['created_at']}, before pass {pid} was recorded ({p['created_at']})")
+    if not _own_result_list(conn, exec_id):
+        faults.append(f"it carries no result list saved by its own session (retrieval-log/{stem}/, linked to no "
+                      f"other session's search or other query)")
+    fold = _retrieval_log().normalise_quote
+    if any(fold(q) == fold(se["query_text"]) for q in (before[1] or "").split("\x1f") if before[1]):
+        faults.append("its query repeats a query the run itself logged")
+    return faults
 
 
 def log_search(slug: str, language: str, query_text: str, engine: str,
@@ -1140,13 +1263,17 @@ def log_search(slug: str, language: str, query_text: str, engine: str,
                               f"search fires the forms of its own language. Nothing was written.")
             # G2 (research design 2026-12-15, §2.2): a form fired is a form the query used, compared by the one
             # matching rule, so "no literature" never rests on a form the query never contained.
-            fold = _retrieval_log().normalise_quote
-            if fold(frow["alias"]) not in fold(query_text):
+            hit = _form_in_query(frow["alias"], query_text)
+            if hit is None:
+                raise Refusal(f"--form-id {fid} is the form {frow['alias']!r}, which folds to nothing (no letter or "
+                              f"digit) under retrieval_log.normalise_quote, so it would match any query. It names no "
+                              f"form a search can fire. Nothing was written.")
+            if not hit:
                 raise Refusal(f"--form-id {fid} is the form {frow['alias']!r}, which does not occur in the query "
-                              f"{query_text!r} (compared as retrieval_log.normalise_quote folds both: case, accents, "
-                              f"spacing and punctuation aside). A search names only the forms its query contains; an "
-                              f"inflected, truncated or other-script variant is its own term_aliases row if a source "
-                              f"attests it. Nothing was written.")
+                              f"{query_text!r} as whole words (compared as retrieval_log.normalise_quote folds each "
+                              f"word: case, accents and punctuation aside; 'ramp' is not in 'trampoline'). A search "
+                              f"names only the forms its query contains; an inflected, truncated or other-script "
+                              f"variant is its own term_aliases row if a source attests it. Nothing was written.")
             forms[frow["form_id"]] = None
         if absence_class == "genuine_absence":
             _absence_needs_attested_form(conn, list(forms), "log-search")
@@ -1208,6 +1335,12 @@ def log_search(slug: str, language: str, query_text: str, engine: str,
         _link_result_artefacts(conn, exec_id, result_artefacts,
                                mined_ref_id=mined_ref_id, query_text=query_text,
                                session=session, ts=ts)
+        if origin == "adversarial-pass":
+            faults = _counter_search_faults(conn, exec_id)
+            if faults:
+                raise Refusal(f"log-search --origin adversarial-pass: a second hand's counter-search (research design "
+                              f"2026-12-15, §5.2 A) is held to one rule, and this one fails it: {'; '.join(faults)}. "
+                              f"Nothing was written.")
         return exec_id
 
 
@@ -1347,25 +1480,33 @@ _SEARCH_RAN = "(se.deferred_reason IS NULL AND COALESCE(se.absence_class, 'genui
 # ---- Research units: the derived state of one term x language x jurisdiction, and the work list ----------------------
 # workplan/2026-12-15-autonomous-research-design/DESIGN.md §3 and §5. Nothing here is stored: no view (a view cannot read
 # the configuration), no column. The configuration's one home is governance/research-contract.yaml.
-# §5.1: a staged candidate resets a run only in these dispositions; OUT-OF-SCOPE, REHOME and MISCELLANEOUS are off-topic
-# for the search that surfaced them by R7's own meanings, so they reset nothing.
-_NEW_DISPOSITIONS = ("PENDING-VERIFICATION", "ADMITTED", "EXHAUSTED")
+# §5.1: a staged candidate in these dispositions resets nothing: by R7's own meanings they are off-topic for the search
+# that surfaced them. Every other disposition (a value the CHECK gains included) resets the run: errs toward searching.
+_OFF_TOPIC_DISPOSITIONS = ("OUT-OF-SCOPE", "REHOME", "MISCELLANEOUS")
 # §6.2 C2: a search counts only if the work list could have offered it. `incidental` is off-list; `lead-index` and
 # `owner-supplied` record a source taken from a list or handed over, not a query run.
 _COUNTED_ORIGINS = ("planned", "adversarial-pass")
+# §3.1 key 1 and §5.1: the gaps that call for targeted research on a parameter are the thin and pending gaps, which the
+# determination engine files under this category (scripts/assess/assess_cell.py _file_gap reads it from here: one home).
+# A tooling gap (SW, ST, ...) neither leads the list nor reopens a unit. An EG gap filed by hand for other work (an
+# unextracted figure) also reads as research owed: errs toward more searching.
+RESEARCH_GAP_CATEGORY = "EG"
 
 
 def research_config(path=None) -> dict:
     """The stopping rule's configuration (`saturation:`) and R1's `strata_order`, read from their one home,
-    governance/research-contract.yaml. A stratum the search log's own CHECK does not hold is refused: it could never be
-    searched, so it would block every unit for good without saying why."""
+    governance/research-contract.yaml. `required_strata` is R1's strata_order followed by the contract's
+    `also_required_strata` (R1's four are not typed twice). A stratum the search log's own CHECK does not hold is
+    refused: it could never be searched, so it would block every unit for good without saying why."""
     import yaml                                                       # noqa: E402 (PyYAML: the contract's own reader)
     with open(path or dbcore.REPO_ROOT / "governance" / "research-contract.yaml", encoding="utf-8") as fh:
         contract = yaml.safe_load(fh)
     cfg = dict(contract["saturation"])
     cfg["strata_order"] = next(r for r in contract["rules"] if r["id"] == "R1")["strata_order"]
+    cfg["required_strata"] = [*cfg["strata_order"],
+                              *[x for x in cfg.pop("also_required_strata") if x not in cfg["strata_order"]]]
     held = set(dbcore.schema_choices("search_executions", "target_evidence_type") or [])
-    bad = sorted({s for s in [*cfg["required_strata"], *cfg["strata_order"]] if s not in held})
+    bad = sorted({x for x in cfg["required_strata"] if x not in held})
     if bad:
         raise Refusal(f"governance/research-contract.yaml names stratum {bad}, which search_executions."
                       f"target_evidence_type's CHECK does not hold ({sorted(held)}). Correct the configuration.")
@@ -1374,69 +1515,98 @@ def research_config(path=None) -> dict:
 
 def _found_new(conn, exec_id: int, created_at: str) -> bool:
     """§5.1: a search found something new when it holds the FIRST live admission edge to a work (following
-    superseded_by_ref_id), or staged a candidate in a resetting disposition whose folded locator no earlier candidate and
-    no earlier-created source holds (a NULL locator counts as new: errs toward more searching)."""
+    superseded_by_ref_id), or staged a candidate in a disposition that is not off-topic whose folded locator no earlier
+    candidate and no earlier-created source holds (a NULL locator counts as new: errs toward more searching)."""
     eff = "COALESCE((SELECT superseded_by_ref_id FROM evidence_sources WHERE ref_id = {a}.ref_id), {a}.ref_id)"
     if conn.execute(
             f"SELECT 1 FROM search_admissions sa WHERE sa.exec_id = ? AND sa.retired_at IS NULL AND NOT EXISTS ("
             f"SELECT 1 FROM search_admissions sb WHERE sb.retired_at IS NULL AND sb.exec_id < sa.exec_id "
             f"AND {eff.format(a='sb')} = {eff.format(a='sa')})", (exec_id,)).fetchone():
         return True
-    marks = ",".join("?" * len(_NEW_DISPOSITIONS))
+    marks = ",".join("?" * len(_OFF_TOPIC_DISPOSITIONS))
     return conn.execute(
-        f"SELECT 1 FROM search_candidates c WHERE c.exec_id = ? AND c.disposition IN ({marks}) AND (c.locator IS NULL OR ("
-        f"NOT EXISTS (SELECT 1 FROM search_candidates d WHERE d.candidate_id < c.candidate_id "
+        f"SELECT 1 FROM search_candidates c WHERE c.exec_id = ? AND c.disposition NOT IN ({marks}) AND (c.locator IS NULL "
+        f"OR (NOT EXISTS (SELECT 1 FROM search_candidates d WHERE d.candidate_id < c.candidate_id "
         f"AND lower(trim(d.locator)) = lower(trim(c.locator))) "
         f"AND NOT EXISTS (SELECT 1 FROM evidence_sources e WHERE e.created_at < ? AND lower(trim(c.locator)) IN "
         f"(lower(trim(e.doi)), lower(trim(e.url)), 'https://doi.org/' || lower(trim(e.doi))))))",
-        (exec_id, *_NEW_DISPOSITIONS, created_at)).fetchone() is not None
+        (exec_id, *_OFF_TOPIC_DISPOSITIONS, created_at)).fetchone() is not None
 
 
 def unit_state(conn, term_id: str, language: str, jurisdiction: str, config: dict) -> dict:
     """The facts and the state of one research unit (a term x an in-scope language x jurisdiction row), derived from the
     search log, base and the research tables and `config` (research_config()); never stored. DESIGN.md §3.1, §5.
 
-    Membership: a search belongs to the unit when it fired a form of the term (any attestation) in the unit's language
-    and names the unit's jurisdiction, a sub-national code under it, or none. A search with no form belongs to no unit.
-    Counted (§5.2): it ran, its query did not fail, it was logged as it happened, it is no citation-mining pass, it is
-    on-list (_COUNTED_ORIGINS), it fired an ATTESTED form of the term in the language, and an empty carries a linked
-    result artefact (the [GAP] of §5.2 settled on the artefact: the ledger is a file the database does not hold).
-    States: no_vocabulary (no required attested form), unsearched (no counted search), saturated (V S J R A P all hold),
-    stopped_at_cap (counted searches reached the cap without saturating), open. An open gap of the unit created at or
-    after its last counted search, or a new required form, reopens a saturated or capped unit by derivation."""
+    Membership: a search belongs to the unit when it names the unit's jurisdiction, a sub-national code under it, or
+    none, is in the unit's language, and either fired a form of the term (any attestation) or, having recorded no form
+    (a label search, or a deferred request logged without --form-id), has a query that contains a form of the term in
+    the language or the term's English label (G2's matcher, _form_in_query). A formless search is never counted; it
+    holds the unit open while it stands deferred, and never counts toward the cap.
+    Counted (§5.2): it ran (_SEARCH_RAN: not deferred, not a failed query), it was logged as it happened, it is no
+    citation-mining pass, it is on-list (_COUNTED_ORIGINS), it fired an attested form REQUIRED for the unit (V's forms:
+    this jurisdiction's or none's), it carries a result list its own session saved (_own_result_list) whatever it found
+    (the [GAP] of §5.2 settled on the artefact: the ledger is a file the database does not hold), and every result it
+    SCREENED is accounted for: results_screened is at least 1 when results_found is above 0 (0 when it is 0), is at most
+    results_found, and its candidate rows and admission edges number at least results_screened. The engine's total hit
+    count (3008 found, 25 read) is recorded as found and never compared with the rows: an honest run reads a page, not
+    the index. Chosen so (2026-12-15 reviews): the artefact proves a result list was saved, and the rows prove each
+    result read was screened; a search whose read results were not all staged is not a "no new" (it neither counts nor
+    breaks the run). An adversarial-pass search counts only if _counter_search_faults holds it a counter-search.
+    S credits a stratum only to a counted search whose folded query credits no other stratum, so one query relabelled
+    under six strata meets S once. The cap counts distinct (stratum, forms fired, folded query) attempts that fired at
+    least one form, never repetitions and never a formless search (a label search, or a pre-design search with no
+    recorded form, cannot cap a unit): counted ones for a unit with vocabulary, run on-list seed searches for one
+    without.
+    The plan witness (search_log_completeness's FAIL for a search with no `log-search --dry-run` before it) is a ledger
+    file this function cannot read: an unplanned search is counted here, and the audit and the adversarial pass hold it.
+    States: no_vocabulary (no required attested form), unsearched (no counted search), saturated (V S J R A P all hold
+    and no open research gap of the unit stands unaddressed), stopped_at_cap (the attempts reached the cap, no required
+    form is unfired and no gap stands unaddressed; a vocabulary-less unit reaches it on seed searches), open.
+    A research gap (RESEARCH_GAP_CATEGORY) stands unaddressed until a counted search of the unit is logged with its
+    --gap-id. log-search takes a gap id only while the gap is open and only for a search whose subject agrees with the
+    gap's, so such a search follows the gap by construction (no minute-resolution timestamp is compared), and a search
+    that merely names the gap's jurisdiction does not address it. No gap column names a stratum, so none is compared;
+    when one does, the search must target it. A new required form or an unaddressed gap therefore reopens a saturated or
+    capped unit by derivation."""
     lang = language.upper()
     n, f = config["run_length"], config["min_families"]
     strata = list(config["required_strata"])
+    fold = _retrieval_log().normalise_quote
     rows = lambda sql, *a: [dict(r) for r in conn.execute(sql, a)]          # noqa: E731
-    under = "(%s IS NULL OR COALESCE((SELECT parent_code FROM base_jurisdictions WHERE jurisdiction_code = %s), %s) = ?)"
+    under = "({c} IS NULL OR COALESCE((SELECT parent_code FROM base_jurisdictions WHERE jurisdiction_code = {c}), {c}) = ?)"
     # V's forms: attested, of this term and language, of this jurisdiction (or a sub-national under it) or of none
     # (§4.3); a product_name form is recorded and never offered or required (§4.4).
-    forms_sql = ("SELECT v.form_id, v.alias FROM v_attested_term_forms v JOIN term_aliases t USING (form_id) "
-                 "WHERE v.term_id = ? AND v.language = ? AND COALESCE(t.usage_type, '') <> 'product_name' AND "
-                 + under % (("v.jurisdiction",) * 3) + " ORDER BY v.form_id")
-    required = rows(forms_sql, term_id, lang, jurisdiction)
-    attested_lang = {r["form_id"] for r in rows("SELECT form_id FROM v_attested_term_forms WHERE term_id = ? AND "
-                                                "language = ?", term_id, lang)}
+    required = rows("SELECT v.form_id, v.alias FROM v_attested_term_forms v JOIN term_aliases t USING (form_id) WHERE "
+                    "v.term_id = ? AND v.language = ? AND COALESCE(t.usage_type, '') <> 'product_name' AND "
+                    + under.format(c="v.jurisdiction") + " ORDER BY v.form_id", term_id, lang, jurisdiction)
+    req_ids = [r["form_id"] for r in required]
     seeds = rows("SELECT form_id, alias, attestation FROM term_aliases WHERE term_id = ? AND upper(language) = ? AND "
                  "attestation NOT IN ('instrument', 'other_source') AND COALESCE(usage_type, '') <> 'product_name' "
                  "ORDER BY form_id", term_id, lang)
-    members = rows("SELECT se.exec_id, se.target_evidence_type AS stratum, se.deferred_reason, se.absence_class, "
-                   "se.backfill, se.mined_ref_id, se.origin, se.origin_pass_id, se.results_found, se.created_at, "
-                   "COALESCE((SELECT parent_code FROM base_jurisdictions WHERE jurisdiction_code = se.jurisdiction), "
-                   "se.jurisdiction) AS jur FROM search_executions se WHERE upper(se.language) = ? AND "
-                   + under % (("se.jurisdiction",) * 3) + " AND EXISTS (SELECT 1 FROM search_execution_forms x JOIN "
-                   "term_aliases t USING (form_id) WHERE x.exec_id = se.exec_id AND t.term_id = ?) ORDER BY se.exec_id",
-                   lang, jurisdiction, term_id)
-    run, counted, fired = [], [], set()
+    names = [r[0] for r in conn.execute("SELECT alias FROM term_aliases WHERE term_id = ? AND upper(language) = ? UNION "
+                                        "SELECT canonical_en FROM terms WHERE term_id = ?", (term_id, lang, term_id))]
+    term_forms = {r[0] for r in conn.execute("SELECT form_id FROM term_aliases WHERE term_id = ?", (term_id,))}
+    members = []
+    for m in rows(f"SELECT se.exec_id, se.target_evidence_type AS stratum, se.deferred_reason, {_SEARCH_RAN} AS ran, "
+                  "se.backfill, se.mined_ref_id, se.origin, se.results_found, se.results_screened, se.created_at, se.query_text, "
+                  "se.gap_id, "
+                  "COALESCE((SELECT parent_code FROM base_jurisdictions WHERE jurisdiction_code = se.jurisdiction), "
+                  "se.jurisdiction) AS jur, (SELECT group_concat(form_id) FROM search_execution_forms x WHERE x.exec_id "
+                  "= se.exec_id) AS forms, (SELECT count(*) FROM search_candidates c WHERE c.exec_id = se.exec_id) + "
+                  "(SELECT count(*) FROM search_admissions a WHERE a.exec_id = se.exec_id) AS accounted FROM search_executions se "
+                  "WHERE upper(se.language) = ? AND " + under.format(c="se.jurisdiction") + " ORDER BY se.exec_id",
+                  lang, jurisdiction):
+        m["forms"] = frozenset(int(x) for x in (m["forms"] or "").split(",") if x)
+        if m["forms"] & term_forms or (not m["forms"] and any(_form_in_query(a, m["query_text"]) for a in names)):
+            members.append(m)
+    run, counted, fired, tried = [], [], set(), set()
     for m in members:
-        m["forms"] = frozenset(r[0] for r in conn.execute("SELECT form_id FROM search_execution_forms WHERE exec_id = ?",
-                                                          (m["exec_id"],)))
-        m["counted"] = (m["deferred_reason"] is None and m["absence_class"] not in ("query_shape_failure", "wrong_index")
-                        and m["backfill"] == 0 and m["mined_ref_id"] is None and m["origin"] in _COUNTED_ORIGINS
-                        and bool(m["forms"] & attested_lang)
-                        and (m["results_found"] > 0 or conn.execute(
-                            "SELECT 1 FROM search_execution_artefacts WHERE exec_id = ?", (m["exec_id"],)).fetchone()
-                            is not None))
+        on_list = m["ran"] and m["backfill"] == 0 and m["mined_ref_id"] is None and m["origin"] in _COUNTED_ORIGINS
+        found, screened = m["results_found"] or 0, m["results_screened"] or 0
+        m["counted"] = (on_list and bool(m["forms"] & set(req_ids))
+                        and (screened >= 1 if found > 0 else screened == 0) and screened <= found
+                        and m["accounted"] >= screened and _own_result_list(conn, m["exec_id"])
+                        and (m["origin"] != "adversarial-pass" or not _counter_search_faults(conn, m["exec_id"])))
         # A search that does not count is neither a "no" nor a break in the run; a find resets the run all the same.
         if m["deferred_reason"] is None and _found_new(conn, m["exec_id"], m["created_at"]):
             run = []
@@ -1445,14 +1615,10 @@ def unit_state(conn, term_id: str, language: str, jurisdiction: str, config: dic
         if m["counted"]:
             counted.append(m)
             fired |= m["forms"]
+        if m["forms"] and (m["counted"] or (on_list and not req_ids)):
+            tried.add((m["stratum"], m["forms"], fold(m["query_text"])))
     last = run[-n:] if n > 0 else []
-
-    def _second_hand(pass_id):
-        p = conn.execute("SELECT reviewer_models, author_models FROM adversarial_passes WHERE pass_id = ?",
-                         (pass_id,)).fetchone()
-        return p is not None and bool(set(json.loads(p[0])) - set(json.loads(p[1])))
-    counter = any(m["origin"] == "adversarial-pass" and m["origin_pass_id"] is not None
-                  and _second_hand(m["origin_pass_id"]) for m in last)
+    counter = any(m["origin"] == "adversarial-pass" for m in last)
     ids = [m["exec_id"] for m in members]
     marks = ",".join("?" * len(ids)) or "NULL"
     pending = [r[0] for r in conn.execute(f"SELECT candidate_id FROM search_candidates WHERE disposition = "
@@ -1462,36 +1628,44 @@ def unit_state(conn, term_id: str, language: str, jurisdiction: str, config: dic
     standing = [m["exec_id"] for m in members if m["deferred_reason"] is not None
                 and not any(c["exec_id"] > m["exec_id"] and c["stratum"] == m["stratum"] for c in counted)]
     pid = conn.execute("SELECT parameter_id FROM base_parameters WHERE term_id = ?", (term_id,)).fetchone()
-    gaps = rows("SELECT gap_id, created_at FROM gaps WHERE parameter_id = ? AND " + _OPEN_GAP + " AND (language IS NULL "
-                "OR upper(language) = ?) AND " + under % (("gaps.jurisdiction",) * 3) + " ORDER BY gap_id",
-                pid[0] if pid else None, lang, jurisdiction)
-    req_ids = [r["form_id"] for r in required]
-    strata_run = sorted({m["stratum"] for m in counted if m["stratum"]})
+    gaps = rows("SELECT gap_id, created_at, language, COALESCE((SELECT parent_code FROM base_jurisdictions WHERE "
+                "jurisdiction_code = gaps.jurisdiction), gaps.jurisdiction) AS jur FROM gaps WHERE parameter_id = ? AND "
+                + _OPEN_GAP + " AND category = ? AND (language IS NULL OR upper(language) = ?) AND "
+                + under.format(c="gaps.jurisdiction") + " ORDER BY gap_id",
+                pid[0] if pid else None, RESEARCH_GAP_CATEGORY, lang, jurisdiction)
+    unaddressed = [g["gap_id"] for g in gaps if not any(c["gap_id"] == g["gap_id"] for c in counted)]
+    strata_run, used = set(), set()
+    for m in counted:
+        q = fold(m["query_text"])
+        if m["stratum"] and m["stratum"] not in strata_run and q not in used:
+            strata_run.add(m["stratum"])
+            used.add(q)
     cond = {"V": bool(req_ids) and set(req_ids) <= fired,
-            "S": set(strata) <= set(strata_run),
+            "S": set(strata) <= strata_run,
             "J": any(m["jur"] == jurisdiction for m in counted),
             "R": len(run) >= n and len({(m["stratum"], m["forms"]) for m in last}) >= f,
             "A": counter,
             "P": not pending and not standing}
     cap = (len(req_ids) + len(strata) + n + 1) * config["cap_factor"]
-    reopened = bool(counted) and any(g["created_at"] >= counted[-1]["created_at"] for g in gaps)
+    unfired = [i for i in req_ids if i not in fired]
     if not req_ids:
-        state = "no_vocabulary"
+        state = "stopped_at_cap" if len(tried) >= cap else "no_vocabulary"
     elif not counted:
         state = "unsearched"
-    elif all(cond.values()) and not reopened:
+    elif all(cond.values()) and not unaddressed:
         state = "saturated"
-    elif len(counted) >= cap and not reopened:
+    elif len(tried) >= cap and not unfired and not unaddressed:
         state = "stopped_at_cap"
     else:
         state = "open"
     return {"term_id": term_id, "parameter_id": pid[0] if pid else None, "language": lang,
             "jurisdiction": jurisdiction, "state": state, "conditions": cond,
-            "attested_forms_required": req_ids, "unfired": [i for i in req_ids if i not in fired],
-            "seed_forms": [r["form_id"] for r in seeds], "strata_run": strata_run, "counted": len(counted),
-            "cap": cap, "run_no_new": len(run), "families_in_run": len({(m["stratum"], m["forms"]) for m in last}),
+            "attested_forms_required": req_ids, "unfired": unfired,
+            "seed_forms": [r["form_id"] for r in seeds], "strata_run": sorted(strata_run), "counted": len(counted),
+            "attempts": len(tried), "cap": cap, "run_no_new": len(run),
+            "families_in_run": len({(m["stratum"], m["forms"]) for m in last}),
             "counter_search_in_run": counter, "pending_candidates": pending, "standing_deferrals": standing,
-            "names_jurisdiction": cond["J"], "open_gaps": [g["gap_id"] for g in gaps]}
+            "names_jurisdiction": cond["J"], "open_gaps": [g["gap_id"] for g in gaps], "unaddressed_gaps": unaddressed}
 
 
 def _research_units(conn, config, parameter_id=None) -> list:
@@ -1508,23 +1682,34 @@ def _research_units(conn, config, parameter_id=None) -> list:
 
 
 def worklist_key(unit: dict, groups: list) -> tuple:
-    """The work list's order (DESIGN.md §3.1, a delegated ordering decision): open gaps first; then fewest counted
-    searches (breadth before depth, so no language leads); then the owner's group in `groups` order (the column's CHECK),
-    a jurisdiction in no group after the last (UN, TW, §3.3); then PRIMARY before SECONDARY; then term, language,
-    jurisdiction, so the list is the same on every run."""
+    """The work list's order, its one home (DESIGN.md §3.1, a delegated ordering decision). Units that have attested
+    vocabulary come first, ordered by: open research gaps first; then fewest counted searches (breadth before depth, so
+    no language leads); then the owner's group in `groups` order (the column's CHECK), a jurisdiction in no group after
+    the last (UN, TW, §3.3); then PRIMARY before SECONDARY; then term, language, jurisdiction, so the list is the same on
+    every run. Units with no attested vocabulary follow them all (2026-12-15 review: most units have none, sat at counted
+    0 for ever and so held the head of the list against every unit that could progress; count them with
+    `db.py worklist` and read state_counts), ordered by the owner's group, then fewest attempts (seed searches), then
+    the same last keys. A unit with vocabulary leaves the list by saturating or at the cap of counted attempts; one
+    without leaves it at the cap of seed searches, or by gaining an attested form (a label search never caps it)."""
     g = unit["research_priority"]
-    return (not unit["open_gaps"], unit["counted"], groups.index(g) if g in groups else len(groups),
-            unit["role"] != "PRIMARY", unit["term_id"], unit["language"], unit["jurisdiction"])
+    group = groups.index(g) if g in groups else len(groups)
+    tail = (unit["role"] != "PRIMARY", unit["term_id"], unit["language"], unit["jurisdiction"])
+    if unit["state"] == "no_vocabulary":
+        return (True, group, unit["attempts"], *tail)
+    return (False, not unit["open_gaps"], unit["counted"], group, *tail)
 
 
 def worklist(parameter_id: int = None, limit: int = None, config: dict = None) -> dict:
-    """The research work list (DESIGN.md §3.1-§3.2): units ordered by open gaps first, then fewest counted searches
-    (breadth before depth), then the owner's group of the jurisdiction (base_jurisdictions.research_priority; a
-    jurisdiction in no group sorts after the last), then PRIMARY before SECONDARY, then term, language, jurisdiction.
-    Each offered unit carries its next search in R1's order (a standing deferral's re-run first); a unit with no attested
+    """The research work list (DESIGN.md §3.1-§3.2): the units not saturated or capped, in worklist_key's order. Each
+    offered unit carries its next search in R1's order (a standing deferral's re-run first); a unit with no attested
     vocabulary is offered a seed or label search AND a vocabulary task. Saturated and capped units are skipped and listed.
     Read-only. Nothing is refused: R1's order is an order, not a refusal (OD-150), and a pair never searched is owed,
-    not absent (§3.4)."""
+    not absent (§3.4). The units are v_research_scope's rows, so TW (admitted by the owner 2026-12-02, in scope, and in
+    none of his P1 to P3 groups of 2026-12-15) is listed after P3 beside UN (in his set, with no group value); whether
+    TW belongs on the list is the owner's question, and this function leaves the behaviour as it is until he answers."""
+    if limit is not None and limit < 1:
+        raise Refusal(f"worklist: --limit {limit} offers no unit; give at least 1 (the run's unit budget), or omit it "
+                      f"for the whole list.")
     with connect(readonly=True) as conn:
         cfg = config or research_config()
         if parameter_id is not None and not conn.execute("SELECT 1 FROM base_parameters WHERE parameter_id = ? AND "
@@ -1534,12 +1719,12 @@ def worklist(parameter_id: int = None, limit: int = None, config: dict = None) -
         units = _research_units(conn, cfg, parameter_id)
         labels = {r[0]: r[1] for r in conn.execute("SELECT term_id, canonical_en FROM terms")}
     groups = list(dbcore.schema_choices("base_jurisdictions", "research_priority") or [])
-    order = [*cfg["strata_order"], *[s for s in cfg["required_strata"] if s not in cfg["strata_order"]]]
     offered = []
     for u in sorted((u for u in units if u["state"] not in ("saturated", "stopped_at_cap")),
                     key=lambda u: worklist_key(u, groups)):
-        stratum = next((s for s in order if s not in u["strata_run"]), None)
-        nxt = {"stratum": stratum, "form_id": (u["unfired"] or u["attested_forms_required"] or [None])[0]}
+        stratum = next((x for x in cfg["required_strata"] if x not in u["strata_run"]), None)
+        nxt = {"stratum": stratum, "form_id": (u["unfired"] or u["attested_forms_required"] or [None])[0],
+               "gap_id": (u["unaddressed_gaps"] or [None])[0]}
         if u["standing_deferrals"]:
             nxt = {"rerun_exec_id": u["standing_deferrals"][0]}
         elif u["state"] == "no_vocabulary":
@@ -1555,7 +1740,7 @@ def worklist(parameter_id: int = None, limit: int = None, config: dict = None) -
     unit_key = lambda u: f"{u['term_id']} {u['language']}/{u['jurisdiction']}"          # noqa: E731
     out = {"config": cfg, "units": len(units), "state_counts": counts,
            "offered": offered[:limit] if limit else offered,
-           "skipped": {s: [unit_key(u) for u in units if u["state"] == s] for s in ("saturated", "stopped_at_cap")}}
+           "skipped": {x: [unit_key(u) for u in units if u["state"] == x] for x in ("saturated", "stopped_at_cap")}}
     if parameter_id is not None:
         # §3.4 (2): exhausted only when every in-scope unit is saturated; one capped, deferred or vocabulary-less unit
         # keeps the parameter not exhausted, and a saturated unit is a stopping state, never a finding.
@@ -1618,8 +1803,9 @@ def cell_status(parameter_id: int, identity: str = None, icf: str = None, needs:
         # in scope whose unit is not `saturated` is owed, searched or not (a pair searched once is not done, §3.4).
         # A scoped-out pair is never a unit and never counted as searched (OD-04).
         _cfg = research_config()
-        states = {(p["language"], p["jurisdiction"]): unit_state(conn, param_term, p["language"], p["jurisdiction"], _cfg)
-                  ["state"] for p in pairs if p["scope_status"] != "scoped-out"}
+        states = {(l, j): unit_state(conn, param_term, l, j, _cfg)["state"]
+                  for l, j in conn.execute("SELECT language, jurisdiction FROM v_research_scope")
+                  if (not jurisdiction or j == jurisdiction) and (not lang or l == lang)}
         owed_pairs = [p for p in pairs if states.get((p["language"], p["jurisdiction"]), "saturated") != "saturated"]
         # A search that found results holds them, screened, whether or not one was admitted; only a search that ran and
         # found nothing is examined and empty; one whose query failed searched nothing and is owed (premise check F41,
@@ -5938,6 +6124,17 @@ def amend_search(exec_id: int, note: str, session: str, dry_run: bool = False,
                          [(merged or "").rstrip() + trail, exec_id])
             merged = (merged or "").rstrip() + trail
 
+        # Condition A is one rule for both writers: a search made a counter-search here is held to what log-search holds
+        # one to (2026-12-15 re-attack: a run relabelled its own planned search). A pass id still NULL is history that
+        # predates adversarial_passes, which no rule counts.
+        eff_pass = set_origin_pass_id if set_origin_pass_id is not None else row["origin_pass_id"]
+        if (origin_set or origin_pass_set is not None) and eff_pass is not None:
+            faults = _counter_search_faults(conn, exec_id)
+            if faults:
+                raise Refusal(f"amend-search exec {exec_id}: a second hand's counter-search (research design 2026-12-15, "
+                              f"§5.2 A) is held to one rule, and this one fails it: {'; '.join(faults)}. Nothing was "
+                              f"written.")
+
         absence_set = None
         if set_absence_class:
             # WRITE-ONCE, and only for a search that found nothing (R14; the column's CHECK says the
@@ -6277,7 +6474,8 @@ def record_adversarial_pass(subject_session: str, subject_commit: str,
     independent, and nothing caught that until this writer's own derivation could.
 
     Refuses: a second pass for the same subject_session (RULE ACTION 5: at most one
-    adversarial pass per research batch); a self-administered pass (the two transcripts
+    adversarial pass per research batch); a reviewer transcript that already backs a pass
+    (one review is one pass); a self-administered pass (the two transcripts
     resolve to the same file); a transcript outside `transcripts/` or not tracked; a
     transcript with no assistant-turn model; a reviewer transcript whose final report
     carries no findings block; a SUSTAINED finding with no severity, or a non-SUSTAINED
@@ -6325,6 +6523,13 @@ def record_adversarial_pass(subject_session: str, subject_commit: str,
                 f"a pass already exists for {subject_session} (pass_id "
                 f"{existing['pass_id']}). RULE ACTION (5): at most one adversarial pass "
                 f"per research batch; a pass on a pass is forbidden.")
+        reused = conn.execute("SELECT pass_id, subject_session FROM adversarial_passes WHERE reviewer_transcript = ?",
+                              [reviewer_rel]).fetchone()
+        if reused:
+            raise Refusal(
+                f"reviewer_transcript {reviewer_rel!r} already backs pass {reused['pass_id']} (of "
+                f"{reused['subject_session']}). One review is one pass: a transcript re-recorded for another session "
+                f"is a borrowed second hand (2026-12-15 re-attack). Nothing was written.")
         # The allowed key set is DERIVED from the table's own columns, minus the ones
         # a writer stamps or a later verb sets (rule 8: a hand-typed mirror of the
         # schema is exactly the shape this DR's RC2 closes for a value vocabulary; this
@@ -8232,6 +8437,7 @@ def insert_term(from_observation: int, canonical_en: str, rationale: str, sessio
         if base:
             lang, jur = _lang_jur_pair(conn, form_language, form_jurisdiction, "add-term", "--form-language")
             text = first_form
+            _refuse_unfireable_form(text, "add-term --first-form")
             _refuse_declined_phrase(conn, text, form_language, "a new term", "add-term")
             if lang.upper() == "EN" and canonical_en.casefold() not in text.casefold():
                 raise Refusal(
@@ -9804,6 +10010,7 @@ def add_alias(term_id: str, observation_id: int, alias_type: str, session: str,
             # lang_jur_map is the vocabulary of research languages and their pairs; compared
             # case-insensitively, the same refusal add-term --first-form gives (T-028).
             lang, jur = _lang_jur_pair(conn, language, jurisdiction, "add-alias")
+        _refuse_unfireable_form(text, "add-alias")
         rows = conn.execute("SELECT form_id, alias_type, observation_id, attestation, jurisdiction, "
                             "source_url, source_page, source_line, source_clause, notes FROM term_aliases "
                             "WHERE term_id = ? AND alias = ? AND language = ? ORDER BY form_id",
@@ -10569,46 +10776,68 @@ def add_lang_jur_pair(language: str, jurisdiction: str, role: str, notes: str, a
             "approval_ref": heading, "dry_run": dry_run}
 
 
+def _set_owner_value(verb, table, key, column, value, ref_column, heading, dry_run, missing, label):
+    """Write one owner-held value of one row and, in `ref_column`, the heading of the owner entry that warrants it (OD-155,
+    "Record the reason"): refuse a row that is not held (`missing`, the refusal text), a value outside the column's
+    CHECK, or a value the row already holds. `key` is {column: value}; `label` names the row in refusals. Returns the
+    value it replaced. The shared body of set-pair-scope and set-research-priority."""
+    where = " AND ".join(f"{k}=?" for k in key)
+    with connect(dry_run) as conn:
+        row = conn.execute(f"SELECT {column} FROM {table} WHERE {where}", tuple(key.values())).fetchone()
+        if row is None:
+            raise Refusal(missing)
+        dbcore.check_declared(conn, table, column, value, f"{verb} --{column.replace('_', '-')}")
+        if row[column] == value:
+            raise Refusal(f"{verb}: {label} is already {value!r}. Nothing was written.")
+        conn.execute(f"UPDATE {table} SET {column}=?, {ref_column}=? WHERE {where}", (value, heading, *key.values()))
+    return row[column]
+
+
 def set_pair_scope(language: str, jurisdiction: str, scope_status: str, approval_ref: str, session: str,
                    dry_run: bool = False):
     """Set `scope_status` of one held pair and store, in `scope_approval_ref`, the heading of the ledger entry that
     records the owner's answer (migration 173; pairs scoped before it hold NULL there)."""
     heading = _owner_approval(approval_ref, "set-pair-scope")
-    with connect(dry_run) as conn:
-        row = conn.execute("SELECT scope_status FROM lang_jur_map WHERE language=? AND jurisdiction=?",
-                           (language, jurisdiction)).fetchone()
-        if row is None:
-            raise Refusal(f"set-pair-scope: the pair {language}/{jurisdiction} is not held. List the pairs with "
-                          f"SELECT language, jurisdiction FROM lang_jur_map; `db.py add-lang-jur-pair` admits "
-                          f"one. Nothing was written.")
-        dbcore.check_declared(conn, "lang_jur_map", "scope_status", scope_status, "set-pair-scope --scope-status")
-        if row["scope_status"] == scope_status:
-            raise Refusal(f"set-pair-scope: {language}/{jurisdiction} is already {scope_status!r}. Nothing was "
-                          f"written.")
-        # the warrant is kept in the row it changed (premise check F35; OD-155, "Record the reason")
-        conn.execute("UPDATE lang_jur_map SET scope_status=?, scope_approval_ref=? WHERE language=? AND jurisdiction=?",
-                     (scope_status, heading, language, jurisdiction))
+    was = _set_owner_value(
+        "set-pair-scope", "lang_jur_map", {"language": language, "jurisdiction": jurisdiction}, "scope_status",
+        scope_status, "scope_approval_ref", heading, dry_run,
+        f"set-pair-scope: the pair {language}/{jurisdiction} is not held. List the pairs with SELECT language, "
+        f"jurisdiction FROM lang_jur_map; `db.py add-lang-jur-pair` admits one. Nothing was written.",
+        f"{language}/{jurisdiction}")
     return {"language": language, "jurisdiction": jurisdiction, "scope_status": scope_status,
-            "scope_status_was": row["scope_status"], "approval_ref": heading, "dry_run": dry_run}
+            "scope_status_was": was, "approval_ref": heading, "dry_run": dry_run}
 
 
 def set_research_priority(code: str, priority: str, approval_ref: str, session: str, dry_run: bool = False):
     """Set `base_jurisdictions.research_priority` (the owner's group, migration 177) of one held jurisdiction and store,
-    in `research_priority_ref`, the heading of the owner entry that names it. Read by `worklist` as a tie-break."""
+    in `research_priority_ref`, the heading of the owner entry that names it. Read by `worklist` as a tie-break.
+    The entry must PLACE the code in the group: one quoted line of it (the owner's own words, `> `) names both as whole
+    tokens (dbcore.ledger_quote_line_names), as the owner's table does ("Owner answer 2026-12-15 (third)": `> P1,
+    Core<TAB>US, UK, ...`). An entry that names the code and the group apart (TZ in the seventh statement, which
+    excludes it), names the code only in the recorder's readings (TW in the third), or puts it on another group's line
+    (FR, P2, set to P3) sets nothing. A code the owner named with no group (UN: "include UN and ISO") cannot be given
+    one and stays NULL; the work list sorts it after the last group. There is no clear to NULL: a group withdrawn is a
+    new owner entry, and the verb that writes it is built when one exists."""
     heading = _owner_approval(approval_ref, "set-research-priority")
-    with connect(dry_run) as conn:
-        row = conn.execute("SELECT research_priority FROM base_jurisdictions WHERE jurisdiction_code=?",
-                           (code,)).fetchone()
-        if row is None:
-            raise Refusal(f"set-research-priority: {code!r} is not held in base_jurisdictions (add-jurisdiction admits "
-                          f"one). Nothing was written.")
-        dbcore.check_declared(conn, "base_jurisdictions", "research_priority", priority,
-                              "set-research-priority --priority")
-        if row["research_priority"] == priority:
-            raise Refusal(f"set-research-priority: {code} is already {priority!r}. Nothing was written.")
-        conn.execute("UPDATE base_jurisdictions SET research_priority=?, research_priority_ref=? "
-                     "WHERE jurisdiction_code=?", (priority, heading, code))
-    return {"jurisdiction": code, "research_priority": priority, "research_priority_was": row["research_priority"],
+    missing = (f"set-research-priority: {code!r} is not held in base_jurisdictions (add-jurisdiction admits one). "
+               f"Nothing was written.")
+    if code not in dbcore.declared_jurisdictions():
+        raise Refusal(missing)
+    with connect(readonly=True) as conn:
+        dbcore.check_declared(conn, "base_jurisdictions", "research_priority", priority, "set-research-priority --priority")
+    for token, what in ((code, "jurisdiction code"), (priority, "group")):
+        if not dbcore.ledger_entry_names(heading, token):
+            raise Refusal(f"set-research-priority: the ledger entry {heading!r} does not name the {what} {token!r} as a "
+                          f"whole token. The owner's group of a jurisdiction is set only from an owner entry that names "
+                          f"the code and the group. Nothing was written.")
+    if not dbcore.ledger_quote_line_names(heading, code, priority):
+        raise Refusal(f"set-research-priority: the ledger entry {heading!r} names {code!r} and {priority!r} but no "
+                      f"quoted line of the owner's words (`> `) names both, so it does not place {code} in {priority}. "
+                      f"The owner's table puts a code on its group's line. Nothing was written.")
+    was = _set_owner_value(
+        "set-research-priority", "base_jurisdictions", {"jurisdiction_code": code}, "research_priority", priority,
+        "research_priority_ref", heading, dry_run, missing, code)
+    return {"jurisdiction": code, "research_priority": priority, "research_priority_was": was,
             "approval_ref": heading, "dry_run": dry_run}
 
 

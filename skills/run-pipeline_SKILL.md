@@ -122,19 +122,26 @@ The catalogue every source is read against: `base_parameters` + `terms`/`term_al
   `functional-deficit-researcher`.
 - **What to search next: `db.py worklist [--parameter N] [--limit K]`** (read-only). A unit is an active parameter's
   term × an in-scope `v_research_scope` row; its state is derived by the function unit_state in `scripts/db.py`, never stored: no_vocabulary
-  (no attested form of the term for the unit), unsearched, open, saturated, stopped_at_cap. A search belongs to a
-  unit when it fired a form of the term (`--form-id`) in the unit's language and names its jurisdiction, a sub-national
-  code under it, or none; a search with no form belongs to none. It counts toward stopping only if it ran, its query did
-  not fail, it is not backfilled, not citation mining, on-list (`planned` or `adversarial-pass`), fired an attested form,
-  and an empty has a linked `--result-artefact`. saturated needs every required attested form fired, each
-  required_strata searched, the jurisdiction named once, the last run_length counted searches finding nothing new in
-  at least min_families families with a second hand's counter-search (`--origin adversarial-pass`) among them, and no
-  pending candidate or standing deferral; the values are the `saturation:` block of `governance/research-contract.yaml`.
-  The list orders units by open gaps, then fewest counted searches, then the owner's group
-  (`base_jurisdictions.research_priority`; none sorts last), then PRIMARY; each carries its next search in R1's
-  strata_order (a standing deferral's re-run first), and a no_vocabulary unit is offered a seed or label search and a
-  vocabulary task. Nothing is refused (OD-150). A pair never searched is owed, not absent; saturated is a stopping
-  state, never a finding; a parameter is `exhausted` only when every unit is saturated (`worklist --parameter N`).
+  (no attested form of the term for the unit), unsearched, open, saturated, stopped_at_cap. Which searches belong to a
+  unit and which count toward stopping is the docstring of unit_state (`grep -n 'def unit_state' scripts/db.py`), read
+  there, not restated here. What a run must do so its searches count: fire an attested form of the term (`--form-id`,
+  the form in the query as whole words), save the result list this session fetched (`--result-artefact
+  retrieval-log/<this session>/<file>`, one page per query) for every search, empty or not, record the engine's true
+  hit count in `--results-found` and the results actually read in `--results-screened`, stage every result screened as a
+  candidate or admission, give each required stratum its own query, log a gap's search with its `--gap-id` (the next
+  step names it), and leave the counter-search to a second hand: `--origin adversarial-pass --origin-pass-id P`, logged
+  after pass P is recorded (`record-adversarial-pass`, from the reviewer's harness transcript as
+  `scripts/preserve_transcripts.py` lists it, in a later minute than the run's searches). The rule it is held to is
+  `_counter_search_faults` in `scripts/db.py` (log-search and amend-search refuse one that fails), read there.
+  A saturated state is a claim recorded for the reviewer: the tooling stops accidents and shortcuts, not a deliberately
+  forged record; the control is the supervised pull request (the owner reads and merges each research PR). The values
+  are the `saturation:` block of `governance/research-contract.yaml`. The order is worklist_key's docstring: units with
+  vocabulary first (open thin or pending gaps, fewest counted, the owner's group, PRIMARY), then no_vocabulary units
+  (the owner's group, fewest attempts), each offered a seed or label search and a vocabulary task and stopped at the cap
+  of seed searches (a label search never caps it). Each offered unit carries its next search in R1's strata_order (a
+  standing deferral's re-run first). Nothing is refused (OD-150). A pair never searched is owed,
+  not absent; saturated is a stopping state, never a finding; a parameter is `exhausted` only when every unit is
+  saturated (`worklist --parameter N`).
   `cell-status`'s research `owed` reads the same state.
 - **Log every query before screening:** `log-search --prior-expectation … --slug … --language … --jurisdiction …`
   (R8). **Plan it first:** the same call with `--dry-run` and the query as you will run it, before the search; the harness

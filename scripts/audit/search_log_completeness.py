@@ -180,9 +180,12 @@ def is_plan(command, query):
 
 
 def unplanned(lines, rows):
-    """[(folded query_text, ts of its first search line)] for each row held to the plan rule whose first
-    matching search line has no earlier Bash line that is its plan. Line order is the hook's append order."""
-    out = []
+    """([(folded query_text, ts of its first search line)] for each row held to the plan rule whose first matching
+    search line has no earlier Bash line that is its plan, n) where n counts the rows held to the plan rule that match
+    no search line at all, so their plan could not be checked (a curl or retrieval_log search, or a search tool outside
+    the hook's WEB_TOOLS). Line order is the hook's append order. The verdict says n, so NOTHING-IN-SCOPE or PASS is
+    never read as "every search was planned" (2026-12-15 adversarial pass, finding 7)."""
+    out, unchecked = [], 0
     for q, _eng, held in rows:
         t = fold(q)
         if not held or not t:
@@ -190,11 +193,12 @@ def unplanned(lines, rows):
         first = next((i for i, r in enumerate(lines)
                       if "query" in r and fold(r.get("query")) and fold(r.get("query")) in t), None)
         if first is None:
+            unchecked += 1
             continue
         if not any(r.get("tool", "Bash") == "Bash" and is_plan(r.get("command"), q)
                    for r in lines[:first]):
             out.append((t, lines[first].get("ts")))
-    return sorted(set(out))
+    return sorted(set(out)), unchecked
 
 
 def main(argv=None):
@@ -291,8 +295,11 @@ def main(argv=None):
         if reports:
             print("REPORTED (not failing):")
             print("\n".join(reports))
+        unchecked = unplanned(lines, rows or [])[1]
         print("VERDICT: NOTHING-IN-SCOPE — no search or WebFetch line in this session's "
-              "ledger, so no search can be shown unlogged.")
+              "ledger, so no search can be shown unlogged"
+              + (f"; {unchecked} logged search(es) held to the plan rule had no ledger line, so "
+                 f"their plan was NOT checked (this is not a PASS for them)." if unchecked else "."))
         return 0
 
     if rows is None:
@@ -323,7 +330,7 @@ def main(argv=None):
         print("REPORTED (not failing):")
         print("\n".join(reports))
 
-    noplan = unplanned(lines, rows)
+    noplan, unchecked = unplanned(lines, rows)
     if noplan:
         print(f"FAIL: {len(noplan)} logged search(es) with no plan on the ledger -- no Bash line "
               f"carrying `log-search`, `--dry-run`, `--prior-expectation` and the folded query "
@@ -352,7 +359,9 @@ def main(argv=None):
 
     print(f"VERDICT: PASS — {len(searches)} search call(s), each matched to a logged query "
           f"planned before it; {len(fetches)} WebFetch call(s), unmatched ones REPORTED above"
-          + (f"; {unwitnessed}." if unwitnessed else "."))
+          + (f"; {unwitnessed}" if unwitnessed else "")
+          + (f"; {unchecked} logged search(es) held to the plan rule had no ledger line, so their plan was "
+             f"NOT checked." if unchecked else "."))
     return 0
 
 

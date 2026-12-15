@@ -56,12 +56,14 @@ saturation:
   run_length: 3
   # F: those N fall in at least min_families query families (target stratum x set of forms fired).
   min_families: 2
-  # Each stratum here has a counted search of the unit before it can saturate: R1's four, then clinical (T1) and code
-  # (a code value alone grounds a `stated` specification, OD-96). national_fw and grey are searched where they apply and
-  # not required. Values must be in search_executions.target_evidence_type's CHECK (worklist refuses otherwise).
-  required_strata: [co1, sr_meta, standard_eb, co2, clinical, code]
-  # cap = (required forms + len(required_strata) + run_length + 1) x cap_factor counted searches; a unit at the cap and
-  # not saturated is `stopped_at_cap`, never `saturated`.
+  # The strata each unit needs a counted search of before it can saturate are R1's strata_order (below, not typed twice)
+  # and these: clinical (T1) and code (a code value alone grounds a `stated` specification, OD-96). national_fw and grey
+  # are searched where they apply and not required. Values must be in search_executions.target_evidence_type's CHECK
+  # (research_config refuses otherwise).
+  also_required_strata: [clinical, code]
+  # cap = (required forms + required strata + run_length + 1) x cap_factor distinct attempts (stratum, forms, query;
+  # never repetitions, and each fires a form: a label search never caps); a unit at the cap and not saturated is
+  # `stopped_at_cap`, never `saturated`.
   cap_factor: 2
 
 # Phases order the hook payload. They are presentational: the contract is the set

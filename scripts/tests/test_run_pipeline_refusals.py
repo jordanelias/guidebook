@@ -5379,11 +5379,45 @@ record("RD1-06", "log-search no longer accepts --saturation-signal (saturation i
 print("Section RD5: set-research-priority writes base_jurisdictions.research_priority and its warrant")
 _rp_ok = feature("RD5-01", "set-research-priority exists", hasattr(db, "set_research_priority"), "db.set_research_priority")
 _rp_vals = sorted(dbcore.schema_choices("base_jurisdictions", "research_priority") or [])
-_rp_code = scalar("SELECT jurisdiction_code FROM base_jurisdictions WHERE kind <> 'sub-national' ORDER BY 1 LIMIT 1")
-if _rp_ok and _rp_vals and _OWNER_H and _DELEG_H and _OTHER_H:
+# The warrant must place the code in the group (dbcore.ledger_quote_line_names): the owner entry that names every group
+# value of the CHECK and places a held code on a group's quoted line, a held code it places, and a held code it does
+# not name (derived from the ledger, never typed).
+_rp_codes = [r[0] for r in q("SELECT jurisdiction_code FROM base_jurisdictions WHERE kind <> 'sub-national' ORDER BY 1")]
+_RP_H = next((h for h in _dated if h.startswith(dbcore.LEDGER_OWNER_PREFIX) and _rp_vals
+              and all(dbcore.ledger_entry_names(h, v) for v in _rp_vals)
+              and any(dbcore.ledger_quote_line_names(h, j, v) for j in _rp_codes for v in _rp_vals)), None)
+_rp_code = next((j for j in _rp_codes if _RP_H and any(dbcore.ledger_quote_line_names(_RP_H, j, v) for v in _rp_vals)),
+                None)
+_rp_unnamed = next((j for j in _rp_codes if _RP_H and not dbcore.ledger_entry_names(_RP_H, j)), None)
+if _rp_ok and _rp_vals and _RP_H and _rp_code and _rp_unnamed and _OWNER_H and _DELEG_H and _OTHER_H:
     with scratch() as c:
         _was = c.execute("SELECT research_priority FROM base_jurisdictions WHERE jurisdiction_code=?", (_rp_code,)).fetchone()[0]
-        _new = next(v for v in _rp_vals if v != _was)
+        _new = next(v for v in _rp_vals if v != _was and dbcore.ledger_quote_line_names(_RP_H, _rp_code, v))
+        _rs4 = {"code not named": refusal(db.set_research_priority, _rp_unnamed, _new, _RP_H, session=S, dry_run=True),
+                "group not named": None}
+        # An owner entry that names the code and no group: a fixture ledger, swapped in for this one call.
+        _fx_h = "Owner ruling 2026-12-15 — TASK-FIXTURE RD5 names a code and no group"
+        _fx_l = pathlib.Path(tempfile.mkdtemp(prefix="rd5-")) / "ledger.md"
+        _fx_l.write_text(f"## {_fx_h}\nThe code {_rp_code} is named here.\n", encoding="utf-8")
+        _real_l, dbcore.LEDGER_PATH = dbcore.LEDGER_PATH, _fx_l
+        try:
+            _rs4["group not named"] = refusal(db.set_research_priority, _rp_code, _new, _fx_h, session=S, dry_run=True)
+        finally:
+            dbcore.LEDGER_PATH = _real_l
+        record("RD5-04", "it refuses an owner entry that does not name the code (a held code outside the owner's table) or "
+               "does not name the group, saying which (2026-12-15 adversarial pass: TZ was set to P1 on an entry about "
+               "code length)", all(v and "does not name the" in v for v in _rs4.values())
+               and "jurisdiction code" in _rs4["code not named"] and "group" in _rs4["group not named"], _rs4)
+        # The entry names the code and a group that its own line does not give it (FR on P2's line, set to P3), or a code
+        # it names off any group's line (TW in the recorder's readings, UN in "include UN and ISO"): derived pairs.
+        _misplaced = [(j, v) for j in _rp_codes for v in _rp_vals if dbcore.ledger_entry_names(_RP_H, j)
+                      and not dbcore.ledger_quote_line_names(_RP_H, j, v)][:4]
+        _rs5 = {f"{j} {v}": refusal(db.set_research_priority, j, v, _RP_H, session=S, dry_run=True) for j, v in _misplaced}
+        record("RD5-05", "it refuses an owner entry that names the code and the group apart: the group must be on the code's "
+               "own quoted line, as the owner's table places it (2026-12-15 re-attack: TZ P1 citing the statement that "
+               "excludes Tanzania, TW P1 and FR P3 citing the table)",
+               bool(_misplaced) and all(v and "does not place" in v for v in _rs5.values()), _rs5)
+        _OWNER_H_RP, _OWNER_H = _OWNER_H, _RP_H
         res, err = _ok(db.set_research_priority, _rp_code, _new, _OWNER_H, session=S, dry_run=False)
         _row = c.execute("SELECT research_priority, research_priority_ref FROM base_jurisdictions WHERE jurisdiction_code=?",
                          (_rp_code,)).fetchone()
@@ -5399,6 +5433,7 @@ if _rp_ok and _rp_vals and _OWNER_H and _DELEG_H and _OTHER_H:
                all(_rs.values()) and "already" in _rs["same"] and "not held" in _rs["not held"]
                and "CHECK" in _rs["outside CHECK"] and "delegated" in _rs["delegated"]
                and "not an entry that records the owner" in _rs["not owner"], _rs)
+        _OWNER_H = _OWNER_H_RP
 elif _rp_ok:
     skip("RD5-02", "the column's CHECK, or an owner, delegated or other ledger heading, is not found")
 

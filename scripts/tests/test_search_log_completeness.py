@@ -185,6 +185,10 @@ try:
     record("D01", "web rows logged + a Bash-only ledger: REPORTED, still NOTHING-IN-SCOPE",
            rc == 0 and "VERDICT: NOTHING-IN-SCOPE" in out
            and "2 web search row(s) logged" in out and "may not have fired" in out, out)
+    _v = next((l for l in out.splitlines() if l.startswith("VERDICT:")), "")
+    record("D03", "...and its verdict counts the logged searches whose plan no ledger line let it check (a curl or "
+           "fetch search is never read as planned; 2026-12-15 adversarial pass, finding 7)",
+           "3 logged search(es) held to the plan rule had no ledger line" in _v and "NOT checked" in _v, _v)
     rc, out = audit(TMP / "does-not-exist.jsonl")
     record("D02", "an absent ledger raises no dead-witness line (it already says 'absent')",
            rc == 0 and "absent" in out and "may not have fired" not in out, out)
@@ -193,6 +197,8 @@ try:
     record("P05", "a PASS names the logged rows no search line on the ledger witnesses, by engine",
            rc == 0 and "VERDICT: PASS" in out and "match no search line" in out
            and "consensus=1" in out and "web=" not in out.split("match no search line")[1].split("\n")[0], out)
+    record("P06", "...and its PASS says the plan of that row was not checked",
+           "1 logged search(es) held to the plan rule had no ledger line" in out, out)
 
     # ── O: the plan is witnessed before the search (rank 3; DESIGN.md §2.2 G1, §2.3) ──
     # A row of this session, not backfilled and run, whose first matching search line has no earlier
