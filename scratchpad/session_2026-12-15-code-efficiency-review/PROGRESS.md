@@ -27,3 +27,8 @@ is not given; stop-hook push requests are deliberately deferred until the gate a
   fuzz of db.py verbs and backward edges). Scratch copies only; canonical DB sha256 a8a99c79d294f0b3 must not move.
 - Final reply: per stage per property counts, residuals, controls shown, RULE BREACHES list, skill corrections
   (stage-map.yaml exists; skill says the contract has no table-to-stage map), candidate OD-n questions for the owner.
+
+## Update (stage repairs complete)
+- Stages base..specification repaired and committed locally (schemas dead names: 5aca3f0).
+- Closing-pass finders A (orchestration), B (cross-stage checks), C (hooks/agents/skills) launched; awaiting reports.
+- Next: repairs from closing pass, preflight gate, antagonist double-check, then push and ONE PR (push was denied by the auto-mode classifier; needs user go-ahead), then stress test + IO trace.
