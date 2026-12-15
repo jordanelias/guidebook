@@ -1,0 +1,1690 @@
+diff --git a/governance/evidence-architecture.md b/governance/evidence-architecture.md
+index d949ca8b..5e754cf7 100644
+--- a/governance/evidence-architecture.md
++++ b/governance/evidence-architecture.md
+@@ -118,7 +118,7 @@ Each (`parameter_id` × at least one of `identity_code`, `icf_code`, `needs_code
+ **Scale-tagging** `[NEW — DR-gated: G1b]`. Every determination is tagged with the design scale its claim speaks to, and the tag governs what the determination may be *called* in every rendering:
+ 
+ - A determination anchored in T1/Co-1/T2/Co-2 is a **Population-Mode best-practice determination** — the only kind rendered at anchoring strength (`●` band, subject to its conditioning). Since the weighted-strength amendment (owner directive 2026-07-21, Option A; `tier-system.md` §8) the phrase "best practice" is no longer exclusive to it: the weak band below extends the phrase, never the strength (the ◐ band applies at citation level only — footnote ††).
+-- A determination whose entire basis is the regulatory stratum (T4–6) is a **regulatory-stratum determination**, flagged `regulatory_stratum_only` (extending migration 026's `code_floor_only`, which covers only the T6-only case, to the full T4–6-only case). It answers "what does the harmonised/statutory floor specify?" — and, per owner directive 2026-07-21 (Option A), it **is a best-practice determination at the weak band (◐ or ○, `tier-system.md` §5)**: best available *as currently known, given that nothing stronger says otherwise*. It renders in every register, for every audience, **only** flagged weak/code-derived with the convergence-not-evidence caveat — never unflagged, never at anchoring strength (amended I3, §6); its state remains `provisional`, never `stated`. `v_best_practice` includes it as a queryably distinct weak-band row, carrying the row's `marker` (migration 116, which replaced the `strength_band` column of migration 029). This sentence previously read "today the view still excludes `regulatory_stratum_only` rows … and no strength-band column exists", which migration 029 had already made false. The `provisional` confidence flag still names the absent anchoring dimensions (`evidence-methodology.md` §2.3's flag, with teeth at T4/T5, not just T6).
++- A determination whose entire basis is the regulatory stratum (T4–6) is a **regulatory-stratum determination**, flagged `regulatory_stratum_only` (extending migration 026's `code_floor_only`, which covers only the T6-only case, to the full T4–6-only case). It answers "what does the harmonised/statutory floor specify?" — and, per owner directive 2026-07-21 (Option A), it **is a best-practice determination at the weak band (◐ or ○, `tier-system.md` §5)**: best available *as currently known, given that nothing stronger says otherwise*. It renders in every register, for every audience, **only** flagged weak/code-derived with the convergence-not-evidence caveat — never unflagged, never at anchoring strength (amended I3, §6); its state is `stated`, from one source up (owner answer 2026-12-14 (seventh), OD-96: "Code-only answer is stated."), the weaker grade being its marker. `v_best_practice` includes it as a queryably distinct weak-band row, carrying the row's `marker` (migration 116, which replaced the `strength_band` column of migration 029). This sentence previously read "today the view still excludes `regulatory_stratum_only` rows … and no strength-band column exists", which migration 029 had already made false. The code-derived flag and the convergence-not-evidence caveat say what the basis lacks; a code threshold with direction from findings (a proxy inference) stays `provisional` and carries the confidence flag (`evidence-methodology.md` §2.3).
+ - **Most-accommodating floor selection (direction-aware)** `[Option A, owner directive 2026-07-21]`. Where jurisdictions' code floors differ on a parameter, the regulatory-stratum determination anchors on the **most accommodating available value, read per the parameter's accessibility direction** — best-for-the-user, not largest-number: the widest minimum corridor, but the *lowest* maximum threshold height and the *gentlest* maximum ramp slope. The parameter's direction is to be recorded with the determination, and the passed-over floors remain visible as the jurisdiction spread (they are code-baseline facts, not discarded evidence). **Where the accessibility direction is population-contested** — e.g. flush thresholds aid wheeled mobility but remove the tactile cues cane users rely on; heavy acoustic absorption aids hearing-aid users but degrades echolocation; brighter light aids low vision but harms photosensitive users — **most-accommodating selection is inapplicable: no single value is anchored; the conflict is recorded via the conflicts machinery, and the jurisdiction spread is rendered with each population's direction stated** (suppressing the divergence would itself be an error, `mission-and-epistemics.md`). `[LANDED 2026-09-13 — migrations 078/079 and `assess_cell.compose_value()`. All three items that marker named now exist: per-parameter accessibility-direction metadata (`base_parameters.accessibility_direction`, with its rationale required by the schema and written by `db.py set-parameter-direction`), direction-aware selection (the widest minimum under `higher_is_better`, the lowest under `lower_is_better`), and a `contested` state that declines to anchor any value. Where the engine cannot compose a value it records WHY in `specifications.value_note`, so a contested direction is distinguishable from an unrecorded one — the four decline-reasons were all a bare NULL before 079. Verified by driving the engine over the same two divergent governing claims under each direction: `higher_is_better` selected 10, `lower_is_better` selected 4. DR-2026-07-21 §5: markers are removed only by the follow-up that lands the behavior.]`
+ - Person Mode produces no stored determinations at all: the assessed answer addresses the individual's own specific functional needs — their circumstances, capabilities, impairments, and comorbidities — and may be *informed by* a related disability population without being *bounded by* it (§3); a resolved value may fall outside any population range, and comorbid or hard-to-classify presentations routinely require exactly that. What the guidebook stores for Person Mode is the *handoff* — the functional parameter driving assessment and the population-range scaffold the assessment starts from (`armature_v4.md` §4.6 "Mode S handoff" — vocabulary normalized to "Person-Mode handoff" per §7).  [RETIRED-VOCAB-OK]
+ 
+@@ -221,7 +221,7 @@ Three vocabularies currently name the design modes, and one of them collides cat
+ 1. *Matrix–code consistency:* the sweep below regenerates §3's parenthesized outcomes from `schemas/directness.py` for all grain × scale combinations; any diff fails.
+ 2. *Determinism:* the pilot engine run twice over the same evidence set yields byte-identical `derivation_sha` values.
+ 3. *Invariants I1–I5:* over rendered output; unenforced (the check was deleted, plan step 1.6).
+-4. *State-machine integrity:* `scripts/validate_evidence_state.py` (governing_refs non-empty; `code_floor_only`/`regulatory_stratum_only` never `stated`; Tier-3-alone threshold).
++4. *State-machine integrity:* `scripts/validate_evidence_state.py` (governing_refs non-empty; Tier-3-alone threshold; the rule that `code_floor_only`/`regulatory_stratum_only` is never `stated` was retired by OD-96, 2026-12-14).
+ 
+ ```python
+ # Matrix–code consistency sweep (§3). Run from repo root: python -c "…" or scripts/audit/matrix_consistency.py
+diff --git a/governance/evidence-methodology.md b/governance/evidence-methodology.md
+index c7c58479..d1fa720d 100644
+--- a/governance/evidence-methodology.md
++++ b/governance/evidence-methodology.md
+@@ -139,25 +139,21 @@ The OR clause is deliberate: Co-1 alone is sufficient for `stated`, as is Co-2 a
+ 
+ **Q1 from A6 handoff:** *What constitutes "rich evidence in at least one dimension" for `provisional` state?*
+ 
+-**Resolution:** A cell is `provisional` when it has evidence that is **rich enough to synthesize** but does not meet the `stated` threshold — meaning it has no Tier 1 or Tier 2 source, no Co-1 source, and no Co-2 source with direct parameter relevance (amended per the tier3-stated-threshold DR, ACCEPTED 2026-07-13: a Tier 3-clinical source alone does not raise a cell to `stated`, but its presence is what keeps the cell at `provisional` rather than `pending` — see case (a) below).
++**Resolution:** A cell is `provisional` when it has evidence that is **rich enough to synthesize** but does not meet the `stated` threshold — meaning it has no Tier 1 or Tier 2 source, no Co-1 source, and no Co-2 source with direct parameter relevance (amended per the tier3-stated-threshold DR, ACCEPTED 2026-07-13: a Tier 3-clinical source alone does not raise a cell to `stated`, but its presence is what keeps the cell at `provisional` rather than `pending`; a Tier 4–6-only cell is `stated`, below).
+ 
+-Concretely, `provisional` applies in two cases (per the tier3-stated-threshold DR and unification-DR item G1b, ACCEPTED 2026-07-13): (a) **T3-clinical-alone** — lower-control primary clinical evidence with direct relevance but no anchoring corroboration; and (b) the evidence basis is **Tier 4–6 only** (international standards, national frameworks, or statutory codes) rich enough to produce a qualified synthesis. **Scale-tagging (G1b):** a T4–6-only determination is a *Universal-Mode regulatory determination* — `design_scale='universal'`, flagged `regulatory_stratum_only` (extending `code_floor_only` from the T6-only case). Per owner directive 2026-07-21 (Option A, `decisions/DR-2026-07-21-evidence-architecture-option-a-execution.md`) it is a best-practice determination at the weak band (○): rendered in every register only flagged weak/code-derived with the convergence-not-evidence caveat, never unflagged and never above the weak band (amended invariant I3, `governance/evidence-architecture.md` §6); it is a queryably distinct weak-band row of `v_best_practice`: the DR-2026-07-21 §5 engine follow-up **landed** (commit `ab53f9d5`), the view carries the row's `marker` (migration 116 replaced its `strength_band` column). *This sentence said "until then the view still excludes it" until 2026-08-05 — doctrine understating its own engine, which is the same class of error as doctrine overstating it.* Its state remains `provisional`, never `stated`. For the T4–6 case, "rich enough" means:
++Concretely, `provisional` applies to **T3-clinical-alone** (per the tier3-stated-threshold DR): lower-control primary clinical evidence with direct relevance but no anchoring corroboration.
+ 
+-- **≥2 Tier 4–5 sources** from different jurisdictions with convergent findings on the parameter, OR
+-- **≥1 Tier 4 international standard** (ISO, IEC, EN) with an evidence-based value directly addressing the parameter, OR
+-- **≥3 Tier 6 (code) sources** from different jurisdictions converging on the same value or range, establishing code consensus.
+-
+-A cell with only a single Tier 6 source, or with multiple Tier 6 sources that diverge without convergence, is `pending` — the evidence is too sparse to synthesize even provisionally.
++**A cell whose evidence is Tier 4–6 only is `stated`, not `provisional`** (owner answer 2026-12-14 (seventh), OD-96, `references/project-standards.md`: "Code-only answer is stated. Code is acceptable and can be used to ground specifications."). One code source is enough: its value is shown at its tier's marker (`tier-system.md` §5), whatever the number of sources or jurisdictions (OD-153: "never hidden until two agree"). The weaker grade is the marker, not the state: the row is flagged `regulatory_stratum_only` (and `code_floor_only` for T6 alone), carries the code-derived flag and the convergence-not-evidence caveat (Option A, `decisions/DR-2026-07-21-evidence-architecture-option-a-execution.md`; amended invariant I3, `governance/evidence-architecture.md` §6), and never takes ● while it is regulation-only (the `specifications` CHECK). The "rich enough" thresholds this section used to set for such a cell (≥2 T4–5 sources from different jurisdictions, ≥1 T4 international standard, or ≥3 T6 sources from different jurisdictions, with a single T6 source `pending`) no longer decide whether its value shows or what its state is; `git log -p` on this file holds them. A determination that rests on a code threshold with direction from findings (a proxy inference, owner 2026-09-16) stays `provisional`, and a cell resting on grey sources alone is unchanged (OD-97, open).
+ 
+ **The `provisional` confidence flag.** Every `provisional` cell carries a rendered confidence flag that names:
+ 
+-1. The evidence dimension(s) present (e.g., "Tier 4–5 international standards")
+-2. The evidence dimension(s) absent (e.g., "No Tier 1–3 clinical evidence; no Co-1 evidence")
+-3. The synthesis basis (e.g., "Value derived from ISO 21542 + BS 8300-2 convergence")
++1. The evidence dimension(s) present (e.g., "Tier 3 lower-control primary clinical research")
++2. The evidence dimension(s) absent (e.g., "No Tier 1 clinical; no Co-1; no Tier 2 synthesis; no Co-2 CPG")
++3. The synthesis basis (e.g., "Qualified synthesis from 2 T3-clinical sources")
+ 
+ The flag is not editorial commentary — it is a structured declaration of the cell's evidence profile. The validator (Session 2) enforces flag presence and completeness.
+ 
+-**What `provisional` is not:** `provisional` is not "we think this might be right but we're not sure." It is "the evidence in the standards/code dimension supports this value, and the clinical/Co-1/Co-2 dimension has not been searched, has been searched and found empty, or contains only sources without direct parameter relevance." The gap is in the evidence profile, not in the synthesis quality.
++**What `provisional` is not:** `provisional` is not "we think this might be right but we're not sure." It is "lower-control clinical evidence supports this value, and the anchoring dimensions (Tier 1, Tier 2, Co-1, Co-2) have not been searched, have been searched and found empty, or contain only sources without direct parameter relevance." The gap is in the evidence profile, not in the synthesis quality.
+ 
+ ### 2.4 The `pending` threshold
+ 
+@@ -456,7 +452,7 @@ The skill is prose-only (no Python validator). Its quality depends on the author
+ 
+ | Question | Resolution | Confidence | Section |
+ |---|---|---|---|
+-| Q1 — "Rich in one dimension" threshold for `provisional` | `provisional` applies to (a) Tier 4–6-only cells meeting richness criteria (≥2 T4–5 convergent, or ≥1 T4 international standard, or ≥3 T6 convergent), and (b) T3-clinical-alone cells (amended per tier3-stated-threshold DR, ACCEPTED 2026-07-13). Tier 1 / Tier 2 / Co-1 / Co-2 → `stated`; Tier 3 alone does not. | high — direct operationalization of T-04 OR clause, amended for the ratified Tier-3 threshold | §2.2/§2.3 |
++| Q1 — "Rich in one dimension" threshold for `provisional` | `provisional` applies to T3-clinical-alone cells (amended per tier3-stated-threshold DR, ACCEPTED 2026-07-13). Tier 1 / Tier 2 / Co-1 / Co-2 → `stated`; Tier 3 alone does not. A Tier 4–6-only cell is `stated` at its tier's marker from one source up (owner 2026-12-14 (seventh), OD-96; the richness criteria are retired). | high — direct operationalization of T-04 OR clause, amended for the ratified Tier-3 threshold | §2.2/§2.3 |
+ | Q2 — Cross-tier convergence encoding | Convergence assessment is a structured property of the synthesis cell (not of individual sources); four statuses: convergent, divergent, single_axis, pending_assessment | high — follows from mission §3 convergence-as-evidence principle | §3.2 |
+ | Q3 — Fifth state for divergent evidence? | No. Cell is `stated`; divergence is synthesis metadata via convergence assessment, not a state-machine state. Four states preserved per T-04. | high — separates evidence sufficiency from evidence agreement; T-04 unchanged | §3.3 |
+ | Q4 — Co-2 alone as "rich" for `stated` | Yes. Co-2 alone satisfies `stated` per T-04 OR clause. OT professional body CPGs carry sufficient epistemic weight. | high — literal application of T-04 definition | §2.6 |
+diff --git a/scripts/assess/assess_cell.py b/scripts/assess/assess_cell.py
+index 55472112..bb08a17f 100644
+--- a/scripts/assess/assess_cell.py
++++ b/scripts/assess/assess_cell.py
+@@ -86,9 +86,10 @@ Module roster (PILOT-MANIFEST.md §4 — no silent omissions):
+ 
+ G-fixes (evidence-architecture.md §4, DR-2026-07-12-evidence-architecture-unification):
+   G1  T4–6-only basis ⇒ regulatory-stratum determination (regulatory_stratum_only=1),
+-      never 'stated', code_floor_only=1 iff T6-only; T4/T5 keep GRAIN_CODE (no pilot
+-      source has documented T1/T2 traceability, so no re-graining is claimed).
+-      Engine-side (regulatory_richness(), below) — not a directness-model rule.
++      `stated` at its tier's marker from one source up (owner 2026-12-14 (seventh), OD-96;
++      the §2.3 richness threshold is gone), code_floor_only=1 iff T6-only; T4/T5 keep
++      GRAIN_CODE (no pilot source has documented T1/T2 traceability, so no re-graining is
++      claimed). Engine-side — not a directness-model rule.
+   G2  A directness dimension that APPLIES but has never been assessed is NOT_ASSESSED,
+       not None ("not applicable"): it caps consolidation at DOWN-WEIGHTED via
+       consolidate()'s existing partial-dimension path, and the source is flagged.
+@@ -367,8 +368,9 @@ def gather_sources(conn, parameter_id, lens):
+     # skimmed rows to leave out.
+     skim, skim_params = _publishable_clause(conn, "x")
+     lens_sql, lens_vals = _lens_clause(conn, lens, "x")
+-    return _gather(conn, "", f"x.figure_role IN ('claim', 'derived') {skim} {lens_sql}",
+-                   (parameter_id, *skim_params, *lens_vals))
++    use_sql, use_vals = _usable_clause(unusable_figures(conn, parameter_id), "x")
++    return _gather(conn, "", f"x.figure_role IN ('claim', 'derived') {skim} {lens_sql} {use_sql}",
++                   (parameter_id, *skim_params, *lens_vals, *use_vals))
+ 
+ 
+ def _has_column(conn, table, column):
+@@ -383,6 +385,62 @@ def _live_figure(conn, alias):
+     return f"AND {alias}.retired_at IS NULL" if _has_column(conn, "source_value_extractions", "retired_at") else ""
+ 
+ 
++def unusable_figures(conn, parameter_id):
++    """{extraction_id: reason} for the live figures of the parameter that no cell may use, whatever their role:
++
++      * `extraction_status='contradicted'`: a second reader rejected the figure, so it sets no page;
++      * a figure whose source is not recorded as English (`lang_detected`, else `language`) and whose `claim_text`
++        has no current `translated` or `reviewed` English translation made from the text as it stands now (the
++        hash matches): "everything needs to be translated in order to be usable" (owner 2026-12-14; machine
++        translation is accepted for now, answer 2). A source recording no language is excluded too, because
++        nobody can say whether it needs one.
++
++    Each is linked `excluded` with its reason (`gather_extraction_links`) and gathered nowhere. A fixture whose
++    tables lack the columns has nothing to exclude on that ground."""
++    out = {}
++    if _has_column(conn, "source_value_extractions", "extraction_status"):
++        out.update((eid, "extraction_status='contradicted': a second reader rejected this figure, so it sets "
++                         "nothing on the page; record a corrected figure (db.py add-extraction) if one is owed")
++                   for (eid,) in conn.execute(
++                       "SELECT x.extraction_id FROM source_value_extractions x WHERE x.parameter_id = ? "
++                       f"AND x.extraction_status = 'contradicted' {_live_figure(conn, 'x')}", (parameter_id,)))
++    lang_cols = [c for c in ("lang_detected", "language") if _has_column(conn, "evidence_sources", c)]
++    if not lang_cols:
++        return out
++    held = {}
++    if _table_exists(conn, "translations"):
++        for key, sha in conn.execute(
++                "SELECT source_row_key, source_sha256 FROM translations WHERE source_table = "
++                "'source_value_extractions' AND source_column = 'claim_text' AND UPPER(target_language) = 'EN' "
++                "AND status IN ('translated', 'reviewed') AND superseded_by_translation_id IS NULL"):
++            held.setdefault(str(key), set()).add(sha)
++    import db  # noqa: E402 -- the one home of the translation hash (db.translation_sha256)
++    for eid, lang in conn.execute(
++            f"SELECT x.extraction_id, COALESCE({', '.join('e.' + c for c in lang_cols)}, NULL) "
++            "FROM source_value_extractions x JOIN evidence_sources e ON e.ref_id = x.ref_id "
++            f"WHERE x.parameter_id = ? {_live_figure(conn, 'x')}", (parameter_id,)):
++        if eid in out or (lang and lang.strip().upper() == "EN"):
++            continue
++        if not lang:
++            out[eid] = ("language not recorded: the source records no language, so nobody can say whether this "
++                        "figure needs an English translation before it is used (owner 2026-12-14, 'everything needs "
++                        "to be translated in order to be usable'); record the source's language")
++            continue
++        text, key, _why = dbcore.read_cell(conn, "source_value_extractions", "claim_text", eid)
++        if text is None or db.translation_sha256(text) not in held.get(key, ()):
++            out[eid] = (f"not yet translated: the source is in {lang} and this figure's claim_text has no current "
++                        f"English translation of its present text (owner 2026-12-14, 'everything needs to be "
++                        f"translated in order to be usable'); db.py request-translation, then record-translation")
++    return out
++
++
++def _usable_clause(unusable, alias):
++    """`AND <alias>.extraction_id NOT IN (...)` over `unusable_figures`, and its parameters."""
++    if not unusable:
++        return "", ()
++    return f"AND {alias}.extraction_id NOT IN ({','.join('?' * len(unusable))})", tuple(sorted(unusable))
++
++
+ #: The ruling lives in dbcore (stdlib only) so the stdlib-only checks can read it too.
+ NOT_PUBLISHABLE_METHODS = dbcore.NOT_PUBLISHABLE_METHODS
+ 
+@@ -443,11 +501,12 @@ def gather_findings(conn, parameter_id, lens):
+     # Left out, never silently: `gather_extraction_links` says why on each such row.
+     skim, skim_params = _publishable_clause(conn, "x")
+     lens_sql, lens_vals = _lens_clause(conn, lens, "x")
++    use_sql, use_vals = _usable_clause(unusable_figures(conn, parameter_id), "x")
+     return _gather(
+         conn, "",
+         f"x.figure_role IN ({','.join('?' * len(DIRECTION_SUPPLYING_ROLES))}) "
+-        f"AND x.claim_type <> 'absent' {skim} {lens_sql}",
+-        (parameter_id, *DIRECTION_SUPPLYING_ROLES, *skim_params, *lens_vals))
++        f"AND x.claim_type <> 'absent' {skim} {lens_sql} {use_sql}",
++        (parameter_id, *DIRECTION_SUPPLYING_ROLES, *skim_params, *lens_vals, *use_vals))
+ 
+ 
+ def gather_confirmers(conn, parameter_id, lens):
+@@ -461,13 +520,14 @@ def gather_confirmers(conn, parameter_id, lens):
+         return []
+     skim, skim_params = _publishable_clause(conn, "x")
+     lens_sql, lens_vals = _lens_clause(conn, lens, "x")
++    use_sql, use_vals = _usable_clause(unusable_figures(conn, parameter_id), "x")
+     return _gather(
+         conn,
+         "JOIN extraction_relations r ON r.from_extraction_id = x.extraction_id "
+         "AND r.relation = 'confirms' JOIN source_value_extractions t "
+         f"ON t.extraction_id = r.to_extraction_id AND t.parameter_id = x.parameter_id {_live_figure(conn, 't')}",
+-        f"x.figure_role IN ({','.join('?' * len(DIRECTION_SUPPLYING_ROLES))}) {skim} {lens_sql}",
+-        (parameter_id, *DIRECTION_SUPPLYING_ROLES, *skim_params, *lens_vals))
++        f"x.figure_role IN ({','.join('?' * len(DIRECTION_SUPPLYING_ROLES))}) {skim} {lens_sql} {use_sql}",
++        (parameter_id, *DIRECTION_SUPPLYING_ROLES, *skim_params, *lens_vals, *use_vals))
+ 
+ 
+ def gather_extraction_links(conn, parameter_id, governing_refs, lens):
+@@ -522,6 +582,7 @@ def gather_extraction_links(conn, parameter_id, governing_refs, lens):
+         f"SELECT x.extraction_id FROM source_value_extractions x WHERE x.parameter_id = ? {lens_sql}",
+         (parameter_id, *lens_vals))}
+     cell = ", ".join(f"{c}={lens[c]}" for c in LENS_ORDER if lens.get(c))
++    unusable = unusable_figures(conn, parameter_id)
+     out = []
+     for eid, ref, frole, ctype, method, superseded in rows:
+         left_out = None
+@@ -532,6 +593,10 @@ def gather_extraction_links(conn, parameter_id, governing_refs, lens):
+                 f"every code the cell states (an identity code counts through its parent chain: a figure "
+                 f"linked to a descendant reaches the parent's cell); a figure reaches a cell only through "
+                 f"the lens codes written on it")
++        elif eid in unusable:
++            # Before the governing branch, as a skimmed row is: a rejected or untranslated figure sets nothing,
++            # even when its source governs through another row.
++            role, why = "excluded", unusable[eid]
+         elif frole in VALUE_SUPPLYING_ROLES and method in NOT_PUBLISHABLE_METHODS:
+             # Checked BEFORE the governing branch: a skimmed row is left out even when its
+             # source governs through another, fully read row (owner 2026-10-09).
+@@ -1111,8 +1176,8 @@ def assess_source(conn, src, claim_scale, population):
+     #
+     # WHAT THIS DOES NOT DO, stated so silence is not read as oversight: it does not
+     # touch the G1 regulatory branch, which reads `b["t45"] + b["t6"]` unfiltered.
+-    # That branch never emits `stated` — it emits a Universal-Mode floor claim at
+-    # provisional, whose §2.3 richness test is about jurisdictional breadth. Widening
++    # That branch emits a code-only answer (`stated` since OD-96, 2026-12-14; a proxy
++    # determination stays `provisional`) at its sources' marker. Widening
+     # the gate to cover it is a doctrinal call about what an underivable tier means
+     # for a code floor, and it is left open rather than decided here.
+     #
+@@ -1131,9 +1196,6 @@ def assess_source(conn, src, claim_scale, population):
+         "tier_consistent": tier_ok,
+         "verification_status": src["verification_status"],
+         "verification_disposition": src.get("verification_disposition"),
+-        # richness §2.3 jurisdiction distinctness, counted by COUNTRY (OD-04: a sub-national
+-        # code counts toward its country, so US and US-CA are one jurisdiction, not two)
+-        "jurisdiction": _country_of(conn, src["jurisdiction"]),
+     }
+ 
+ 
+@@ -1178,75 +1240,6 @@ def _anchors_of(b):
+     return anchoring(b["t1"]) + anchoring(b["co1"]) + anchoring(b["t2"]) + anchoring(b["co2"])
+ 
+ 
+-def _country_of(conn, code):
+-    """The country a jurisdiction code counts toward: its `base_jurisdictions.parent_code`
+-    when it has one (a sub-national code), else the code itself. Read from the table, never
+-    split from the string; a database without the table, or a code the table lacks, is
+-    returned unchanged."""
+-    if not code or not _table_exists(conn, "base_jurisdictions"):
+-        return code
+-    row = conn.execute("SELECT parent_code FROM base_jurisdictions WHERE jurisdiction_code = ?",
+-                       (code.strip().upper(),)).fetchone()
+-    return row[0] if row and row[0] else code
+-
+-
+-def _distinct_jurisdictions(recs):
+-    """The set of distinct jurisdictions among `recs`, normalised.
+-
+-    §2.3's "different jurisdictions" test is a count over this set's SIZE, so
+-    what counts as one distinct value matters. Strip whitespace, casefold, and
+-    drop empty/None — a source with no recorded jurisdiction contributes
+-    nothing to distinctness (it is not "one more jurisdiction"), and
+-    "US" / "us" / "US " are the same jurisdiction, not three.
+-    """
+-    out = set()
+-    for r in recs:
+-        j = r.get("jurisdiction")
+-        if j is None:
+-            continue
+-        j = j.strip().casefold()
+-        if j:
+-            out.add(j)
+-    return out
+-
+-
+-def regulatory_richness(t45, t6):
+-    """§2.3 richness for a T4–6-only provisional (else pending).
+-
+-    Honestly-partial implementation, named as such in the rationale it emits:
+-    §2.3's T4 clause requires "an evidence-based value directly addressing the
+-    parameter" — the T4 branch checks presence only and SAYS SO. (This has now
+-    carried two wrong reasons in turn: first "not mechanically checkable while
+-    source_value_extractions is empty", then "the table now has 8 rows and, per
+-    migration 052, an item_code to address the parameter with" — the table holds 0
+-    rows and migration 073 retired `item_code` from it. The branch is unchanged
+-    under either, because the join was never what was missing: deciding what counts
+-    as "directly addressing" is a judgment call, and the rule for making it does not
+-    exist.) The T6 clause
+-    requires convergence "on the same value or range" — likewise unverifiable;
+-    jurisdiction distinctness IS checkable and is enforced.
+-
+-    NORMALISED before counting (fixed 2026-09-10; audit Task 4). §2.3 requires
+-    sources "from different jurisdictions" — an untrimmed, un-casefolded set
+-    counted `("US", None)` as two distinct jurisdictions and `("US","us","US ")`
+-    as three, because `{r.get("jurisdiction") for r in recs}` is a set over raw
+-    strings, and a source with NO recorded jurisdiction was being counted as
+-    ONE. `_distinct_jurisdictions()` strips, casefolds, and drops empty/None
+-    before the set is built, in both the T4-5 and T6 branches."""
+-    jur45 = _distinct_jurisdictions(t45)
+-    if len([r for r in t45 if r["tier"] == 4]) >= 1:
+-        return True, (">=1 T4 international standard present (§2.3; the clause's "
+-                      "'value directly addressing the parameter' is unverified — "
+-                      "value extraction pending)")
+-    if len(t45) >= 2 and len(jur45) >= 2:
+-        return True, ">=2 T4-5 sources, distinct jurisdictions (§2.3)"
+-    jur6 = _distinct_jurisdictions(t6)
+-    if len(t6) >= 3 and len(jur6) >= 3:
+-        return True, (f">=3 T6 codes from {len(jur6)} distinct jurisdictions (§2.3; "
+-                      "value-level convergence unverified — extraction pending)")
+-    return False, "below §2.3 richness"
+-
+-
+ def sha(parameter_id, lens, links, conditioned=()):
+     """Cell-scoped derivation sha: parameter + the three lens codes + the graded link set + the
+     conditioned governing claims + rule version, so pending cells do not all share one constant
+@@ -1507,7 +1500,8 @@ def determine(conn, parameter_id, lens, slug, note):
+     elif regulatory:
+         # G1: a regulatory-stratum determination. It may be NAMED best practice (owner
+         # 2026-10-30, ratified in the second entry of that date; tier-system section 8, Option A),
+-        # with the code-derived flag: never `stated`; its marker is its sources' circle (T-117).
++        # with the code-derived flag; its marker is its sources' circle (T-117). Code-only is
++        # `stated` (owner 2026-12-14 (seventh), OD-96); a proxy determination stays `provisional`.
+         #
+         # ── OPEN DOCTRINAL QUESTION, RECORDED 2026-09-10, DELIBERATELY NOT DECIDED ──
+         # The B5a tier gate above conditions a source to NON-ANCHORING when its stored
+@@ -1541,116 +1535,113 @@ def determine(conn, parameter_id, lens, slug, note):
+         # visible, which is the failure this engine's own G2 comment refuses. Whoever
+         # takes it: it is a §2.3/tier-system question, it needs a DR, and the two
+         # consequences above are the evidence it should start from.
+-        rich, why = regulatory_richness(b["t45"], b["t6"])
++        # THE SOURCE COUNT, NOT A RICHNESS THRESHOLD (owner 2026-12-14 (seventh), OD-96: "Code-only answer is
++        # stated. Code is acceptable and can be used to ground specifications."; OD-153: shown, "never hidden
++        # until two agree"). One code source gives its value at its tier's marker; the jurisdiction counts that
++        # made such a cell `provisional` or `pending` (evidence-methodology section 2.3, as it stood) are gone.
++        why = f"{len(b['t45'])} T4-5 and {len(b['t6'])} T6 source(s)"
+         regulatory_stratum_only = 1
+         code_floor_only = 1 if (b["t6"] and not b["t45"]) else 0
+-        if rich:
+-            state = "provisional"
+-            governing = sorted(r["ref_id"] for r in regulatory)
+-            _floor = ("T6-only" if code_floor_only else
+-                      ("T4-6-only" if b["t6"] else "T4-5-only"))
+-            if finding_anchors:
+-                # ── THE PROXY BRANCH (owner statement 2026-09-16, ACTIONS 1 and 2) ──
+-                #
+-                # The threshold is the regulatory stratum; the DIRECTION is measured by
+-                # anchoring-tier findings. Together they reach a determination that the
+-                # floor claim alone cannot: the codes say what is permitted, and the
+-                # findings say which end of what is permitted the evidence favours.
+-                # `compose_value` then selects most-accommodatingly, which is where the
+-                # findings actually bite -- without them, "gentlest ceiling" is a rule
+-                # with no evidence behind it on this parameter.
+-                #
+-                # WHAT CHANGES, AND WHAT DELIBERATELY DOES NOT:
+-                #   * `governing` is UNCHANGED. Findings do not supply values, so they
+-                #     do not govern -- stop condition 6 and migration 075 both turn on
+-                #     that, and the whole point of 075 was that findings and conditions
+-                #     had once governed a `stated` cell. They land in `supporting`.
+-                #   * `regulatory_stratum_only` becomes 0, because it is no longer TRUE:
+-                #     the evidence basis is not only the regulatory stratum. The
+-                #     tier_basis marker moves with it, because register_integrity_check
+-                #     cross-checks the two and a disagreement is a tuple misreport.
+-                #   * The absence list is CORRECTED. It read "No Tier 1 clinical" over a
+-                #     parameter with T1 dose-response evidence -- an assertion of absence
+-                #     across evidence that exists, which is the reading the owner called
+-                #     wrong.
+-                #   * `state` stays `provisional`, never `stated`. ACTION (1): a
+-                #     determination may rest on findings "marked as a proxy, never as a
+-                #     stated value". `stated` is what a source stating the value earns.
+-                rests_on_proxy_inference = 1
+-                regulatory_stratum_only = 0
+-                supporting = sorted(r["ref_id"] for r in finding_anchors)
+-                _fparts = [n for n, k in (("T1", fb["t1"]), ("CO1", fb["co1"]),
+-                                          ("T2", fb["t2"]), ("CO2", fb["co2"]))
+-                           if anchoring(k)]
+-                tier_basis = f"{_floor}-threshold+{'+'.join(_fparts)}-direction(proxy_inference)"
+-                _fax_clin = [r["ref_id"] for r in finding_anchors
+-                             if r["evidence_type"] not in ("co1", "co2")]
+-                _fax_co1 = [r["ref_id"] for r in finding_anchors
+-                            if r["evidence_type"] == "co1"]
+-                _fax_co2 = [r["ref_id"] for r in finding_anchors
+-                            if r["evidence_type"] == "co2"]
+-                # THE AXIS COUNT IS THE SAME RULE AS THE ANCHORED BRANCH, and it has to
+-                # be: `validate_evidence_state` recomputes it and refuses a convergence
+-                # row whose status contradicts the axes it carries. The first cut of
+-                # this branch hard-coded `single_axis` while populating three axes, and
+-                # that check caught it -- which is the check doing exactly its job.
+-                # `pending_assessment` rather than `convergent` for two or more, for the
+-                # reason the anchored branch gives at length: no rule exists for grading
+-                # value-level agreement, and on a PROXY determination there is even less
+-                # to grade, because the axes agree about DIRECTION and state no value.
+-                _fn_axes = sum(1 for a in (_fax_clin, _fax_co1, _fax_co2) if a)
+-                conv = dict(status=("pending_assessment" if _fn_axes >= 2 else "single_axis"),
+-                            clinical=_fax_clin, co1=_fax_co1, co2=_fax_co2,
+-                            downw=down_weighted, disc=discounted,
+-                            rationale="PROXY: the regulatory stratum supplies the threshold "
+-                                      "(" + why + ") and " + str(len(finding_anchors)) +
+-                                      " anchoring-tier finding(s) supply the direction. The "
+-                                      "value is selected most-accommodatingly within what the "
+-                                      "threshold permits, from the bounds the governing sources state. Owner "
+-                                      "2026-09-16: 'yes it's not perfect it's a proxy'.",
+-                            synth=None)
+-                conf = dict(present=[f"Tier 4-5 standards ({len(b['t45'])})",
+-                                     f"Tier 6 statutory codes ({len(b['t6'])})",
+-                                     f"Anchoring-tier findings supplying direction "
+-                                     f"({len(finding_anchors)}: {'+'.join(_fparts)})"],
+-                            absent=["No source states a value for this parameter at an "
+-                                    "anchoring tier -- the threshold is regulatory and the "
+-                                    "direction is inferred, so this is a PROXY determination "
+-                                    "and not a best-practice claim"],
+-                            basis="Threshold from the regulatory stratum (" + why + "), "
+-                                  "direction from measured findings. A proxy inference under "
+-                                  "the owner statement of 2026-09-16, marked as one.")
+-                falsification = ("Overturned if a source states a value for this parameter at "
+-                                 "an anchoring tier (the cell then rests on that, not on a "
+-                                 "proxy), if the findings supplying direction are retracted or "
+-                                 "re-graded off `finding`, or if the cited threshold editions "
+-                                 "are superseded. It does NOT become a best-practice claim by "
+-                                 "more codes agreeing (§2.7), and the proxy step is degenerate "
+-                                 "without the threshold: 'best outcomes' alone resolves to the "
+-                                 "gentlest gradient physically possible, which for a ramp is "
+-                                 "not a ramp.")
+-            else:
+-                tier_basis = _floor + "(regulatory_stratum_only)"
+-                conv = dict(status="single_axis", clinical=[], co1=[], co2=[],
+-                            downw=[], disc=discounted,
+-                            rationale="regulatory stratum only (T4-6): convergence-not-evidence "
+-                                      "(tier-system.md §3). Universal-Mode regulatory "
+-                                      "determination; richness: " + why,
+-                            synth=None)
+-                conf = dict(present=[f"Tier 4-5 standards ({len(b['t45'])})",
+-                                     f"Tier 6 statutory codes ({len(b['t6'])})"],
+-                            absent=["No Tier 1 clinical", "No Co-1", "No Tier 2 synthesis",
+-                                    "No Co-2 CPG", "No Tier 3 clinical"],
+-                            basis="Regulatory-stratum floor synthesis (" + why + "). NOT an "
+-                                  "evidence-anchored best practice: no anchoring dimension "
+-                                  "exists.")
+-                falsification = ("This is a floor claim: overturned if the cited editions are "
+-                                 "superseded. It never becomes a best-practice claim by more "
+-                                 "codes agreeing; only T1/Co-1/T2/Co-2 evidence can do that "
+-                                 "(§2.7).")
++        state = "provisional"
++        governing = sorted(r["ref_id"] for r in regulatory)
++        _floor = ("T6-only" if code_floor_only else
++                  ("T4-6-only" if b["t6"] else "T4-5-only"))
++        if finding_anchors:
++            # ── THE PROXY BRANCH (owner statement 2026-09-16, ACTIONS 1 and 2) ──
++            #
++            # The threshold is the regulatory stratum; the DIRECTION is measured by
++            # anchoring-tier findings. Together they reach a determination that the
++            # floor claim alone cannot: the codes say what is permitted, and the
++            # findings say which end of what is permitted the evidence favours.
++            # `compose_value` then selects most-accommodatingly, which is where the
++            # findings actually bite -- without them, "gentlest ceiling" is a rule
++            # with no evidence behind it on this parameter.
++            #
++            # WHAT CHANGES, AND WHAT DELIBERATELY DOES NOT:
++            #   * `governing` is UNCHANGED. Findings do not supply values, so they
++            #     do not govern -- stop condition 6 and migration 075 both turn on
++            #     that, and the whole point of 075 was that findings and conditions
++            #     had once governed a `stated` cell. They land in `supporting`.
++            #   * `regulatory_stratum_only` becomes 0, because it is no longer TRUE:
++            #     the evidence basis is not only the regulatory stratum. The
++            #     tier_basis marker moves with it, because register_integrity_check
++            #     cross-checks the two and a disagreement is a tuple misreport.
++            #   * The absence list is CORRECTED. It read "No Tier 1 clinical" over a
++            #     parameter with T1 dose-response evidence -- an assertion of absence
++            #     across evidence that exists, which is the reading the owner called
++            #     wrong.
++            #   * `state` stays `provisional`, never `stated`. ACTION (1): a
++            #     determination may rest on findings "marked as a proxy, never as a
++            #     stated value". `stated` is what a source stating the value earns.
++            rests_on_proxy_inference = 1
++            regulatory_stratum_only = 0
++            supporting = sorted(r["ref_id"] for r in finding_anchors)
++            _fparts = [n for n, k in (("T1", fb["t1"]), ("CO1", fb["co1"]),
++                                      ("T2", fb["t2"]), ("CO2", fb["co2"]))
++                       if anchoring(k)]
++            tier_basis = f"{_floor}-threshold+{'+'.join(_fparts)}-direction(proxy_inference)"
++            _fax_clin = [r["ref_id"] for r in finding_anchors
++                         if r["evidence_type"] not in ("co1", "co2")]
++            _fax_co1 = [r["ref_id"] for r in finding_anchors
++                        if r["evidence_type"] == "co1"]
++            _fax_co2 = [r["ref_id"] for r in finding_anchors
++                        if r["evidence_type"] == "co2"]
++            # THE AXIS COUNT IS THE SAME RULE AS THE ANCHORED BRANCH, and it has to
++            # be: `validate_evidence_state` recomputes it and refuses a convergence
++            # row whose status contradicts the axes it carries. The first cut of
++            # this branch hard-coded `single_axis` while populating three axes, and
++            # that check caught it -- which is the check doing exactly its job.
++            # `pending_assessment` rather than `convergent` for two or more, for the
++            # reason the anchored branch gives at length: no rule exists for grading
++            # value-level agreement, and on a PROXY determination there is even less
++            # to grade, because the axes agree about DIRECTION and state no value.
++            _fn_axes = sum(1 for a in (_fax_clin, _fax_co1, _fax_co2) if a)
++            conv = dict(status=("pending_assessment" if _fn_axes >= 2 else "single_axis"),
++                        clinical=_fax_clin, co1=_fax_co1, co2=_fax_co2,
++                        downw=down_weighted, disc=discounted,
++                        rationale="PROXY: the regulatory stratum supplies the threshold "
++                                  "(" + why + ") and " + str(len(finding_anchors)) +
++                                  " anchoring-tier finding(s) supply the direction. The "
++                                  "value is selected most-accommodatingly within what the "
++                                  "threshold permits, from the bounds the governing sources state. Owner "
++                                  "2026-09-16: 'yes it's not perfect it's a proxy'.",
++                        synth=None)
++            conf = dict(present=[f"Tier 4-5 standards ({len(b['t45'])})",
++                                 f"Tier 6 statutory codes ({len(b['t6'])})",
++                                 f"Anchoring-tier findings supplying direction "
++                                 f"({len(finding_anchors)}: {'+'.join(_fparts)})"],
++                        absent=["No source states a value for this parameter at an "
++                                "anchoring tier -- the threshold is regulatory and the "
++                                "direction is inferred, so this is a PROXY determination "
++                                "and not a best-practice claim"],
++                        basis="Threshold from the regulatory stratum (" + why + "), "
++                              "direction from measured findings. A proxy inference under "
++                              "the owner statement of 2026-09-16, marked as one.")
++            falsification = ("Overturned if a source states a value for this parameter at "
++                             "an anchoring tier (the cell then rests on that, not on a "
++                             "proxy), if the findings supplying direction are retracted or "
++                             "re-graded off `finding`, or if the cited threshold editions "
++                             "are superseded. It does NOT become a best-practice claim by "
++                             "more codes agreeing (§2.7), and the proxy step is degenerate "
++                             "without the threshold: 'best outcomes' alone resolves to the "
++                             "gentlest gradient physically possible, which for a ramp is "
++                             "not a ramp.")
+         else:
+-            state = "pending"
+-            gap_needed = True
++            # A CODE-ONLY ANSWER IS STATED (owner 2026-12-14 (seventh), OD-96). The weaker grade is its marker (its
++            # tier's circle, never ● while regulation-only: the row's CHECK), not its state, so it carries no
++            # provisional confidence flag. The proxy branch above stays `provisional` (owner 2026-09-16, ACTION 1).
++            state = "stated"
++            tier_basis = _floor + "(regulatory_stratum_only)"
++            conv = dict(status="single_axis", clinical=[], co1=[], co2=[],
++                        downw=[], disc=discounted,
++                        rationale="regulatory stratum only (T4-6): convergence-not-evidence "
++                                  "(tier-system.md §3). Code-only determination, stated at its "
++                                  "tier's marker (owner 2026-12-14, OD-96); " + why,
++                        synth=None)
++            falsification = ("This is a floor claim: overturned if the cited editions are "
++                             "superseded. It never becomes a best-practice claim by more "
++                             "codes agreeing; only T1/Co-1/T2/Co-2 evidence can do that "
++                             "(§2.7).")
+     elif b["t3g"]:
+         # tier3-threshold DR item 2: T3-grey-alone does not even reach provisional
+         state = "pending"
+@@ -1701,6 +1692,16 @@ def determine(conn, parameter_id, lens, slug, note):
+             _direction_ref = _dir_row[1] if _dir_row and len(_dir_row) > 1 else None
+     value_min, value_max, value_unit, value_note, value_notations, stating_ids = \
+         compose_value(conn, links, _direction)
++    # NO DIRECTION, NO ANSWER (owner 2026-12-14, OD-144; run-pipeline section 6). When the only thing that stops a value
++    # being shown is that nobody has recorded which way is better for a disabled person, the cell is `pending`, with
++    # no marker, and its gap names `db.py set-parameter-direction`: a ● (or any circle) beside no number is a claim
++    # about nothing. Asked of the composition itself: would either direction have given a value? A cell empty for
++    # another reason (all claims conditioned, OR-2; no numeric claim; different units) keeps its state.
++    pending_for_direction = (
++        _direction is None and state in ("stated", "provisional") and value_min is None and value_max is None
++        and any(compose_value(conn, links, d)[:2] != (None, None) for d in ("higher_is_better", "lower_is_better")))
++    if pending_for_direction:
++        state, gap_needed = "pending", True
+ 
+     # THE DERIVATION HANDSHAKE (080). H2/H3/H4 of DR-2026-07-13, whose
+     # `[ENGINE-LAG 2026-08-15]` marker has named this absence ever since: "`specifications`
+@@ -1801,6 +1802,7 @@ def determine(conn, parameter_id, lens, slug, note):
+     # connecting source. Reported for every cell, as research owed; and a source whose every stating figure is thin gives
+     # the shown value the warning marker in place of its circle (tier-system section 5: a thin basis takes the warning).
+     thin = thin_extractions(conn, lens, [l["extraction_id"] for l in links if l["in_lens"]])
++    _unusable = unusable_figures(conn, parameter_id)
+     marker = None
+     if state in ("stated", "provisional"):
+         by_ref = {r["ref_id"]: r for r in recs}
+@@ -1853,6 +1855,11 @@ def determine(conn, parameter_id, lens, slug, note):
+         "marker": marker,
+         # Research owed (OD-140): the figures in this cell that no recorded source connects to its group.
+         "thin_extractions": sorted(thin),
++        # OD-144: pending only because no accessibility_direction is recorded (`gap_account` names the verb).
++        "pending_for_direction": pending_for_direction,
++        # Left out whatever their role: rejected by a second reader, or not yet translated (`unusable_figures`).
++        "excluded_unusable": sorted(l["extraction_id"] for l in links if l["in_lens"] and l["role"] == "excluded"
++                                    and l["extraction_id"] in _unusable),
+         # Reported, never counted (`gather_extraction_links` says why on each row):
+         "skimmed_findings": [l["extraction_id"] for l in links if l["left_out"] == "skimmed"],
+         "skimmed_finding_refs": sorted({l["ref_id"] for l in links if l["left_out"] == "skimmed"}),
+@@ -1978,7 +1985,15 @@ def gap_account(det):
+     scan = scan_command(parameter_id)
+     # No zero-extraction branch: a cell no figure is stated in is refused in `determine` (OD-08, T-019)
+     # and never reaches a gap, so `det_x` is at least one here.
+-    if det_at == 0 and det["n_finding_sources"]:
++    if det.get("pending_for_direction"):
++        # OD-144: the evidence would carry a value; the direction is what is owed.
++        cause = (f"{held}, from {det_at} source(s) whose figures would give a value, but no "
++                 f"accessibility_direction is recorded for parameter {parameter_id}, so the most "
++                 f"accommodating value cannot be picked and none is shown (owner 2026-12-14, OD-144)")
++        remedy = ("record which way is better for a disabled person, from an admitted source that holds a "
++                  "finding for the parameter: `db.py set-parameter-direction --ref-id REF-NNNNN`; then retire this "
++                  "pending determination (`db.py retire-specification`) and run the engine again for the cell")
++    elif det_at == 0 and det["n_finding_sources"]:
+         # THE BATCH-08 CASE, AND THE BRANCH BELOW USED TO CLAIM IT WAS A
+         # SUPERSESSION. `det_at` counts VALUE-SUPPLYING sources; a parameter
+         # read only into `finding` rows has none, so it fell through to the
+@@ -2051,7 +2066,7 @@ def gap_account(det):
+     if outside:
+         cause += (f". {outside} further extraction(s) of parameter {parameter_id} lie outside this "
+                   f"lens and are not counted here")
+-    if det.get("accessibility_direction") is None:
++    if det.get("accessibility_direction") is None and not det.get("pending_for_direction"):
+         # A cell with no direction cannot select a value whatever its evidence; compose_value
+         # says so only once links exist, so a pending cell's gap was silent on it
+         # (parameter 4, GAP-103, 2026-11-06). Named here so the gap is followed to the right
+@@ -2064,6 +2079,22 @@ def gap_account(det):
+     return cause, remedy
+ 
+ 
++def thin_gap_account(det):
++    """(cause, remedy) for the gap a cell owes when figures reach it only through THIN links (OD-140), else None.
++    Filed for every such cell, whatever its state: "a call for targeted research" (owner 2026-12-14), and "file all
++    in gap table" (2026-11-20), so the research is on a work list and not only in a report."""
++    thin = det.get("thin_extractions") or []
++    if not thin:
++        return None
++    cell = ", ".join(f"{c}={det['lens'][c]}" for c in LENS_ORDER if det["lens"].get(c))
++    cause = (f"extraction(s) {', '.join(map(str, thin))} of parameter {det['parameter_id']} reach the cell ({cell}) "
++             f"only through contextual lens links that name no source connecting the group to the figure "
++             f"(owner 2026-12-14, OD-140): nothing recorded establishes that connection")
++    remedy = ("run a targeted search and connection mining for this group and parameter; when a source "
++              "establishes the connection, record it with `db.py add-lens-link --connection-ref REF-NNNNN`")
++    return cause, remedy
++
++
+ def next_gap_id(conn):
+     """Zero-padded to three digits, because the schema and the Pydantic model both
+     require it. This minted `GAP-1` until 2026-09-09 — one short of `^GAP-\\d{3,4}$` —
+@@ -2398,9 +2429,19 @@ def main():
+         # restates the index's COALESCE and needs the same lens dict the INSERT will use.
+         validate_cell_undetermined(conn, parameter_id, lens)
+         det = determine(conn, parameter_id, lens, slug, note)
++
++        def _file_gap(desc):
++            gid = next_gap_id(conn)
++            gcols = ("gap_id, category, priority, status, description, created_at, "
++                     "created_by_session, updated_at, updated_by_session")
++            gvals = (gid, "EG", "P2", "OPEN", desc, STAMP, SESSION, STAMP, SESSION)
++            conn.execute(f"INSERT INTO gaps ({gcols}) VALUES (?,?,?,?,?,?,?,?,?)", gvals)
++            sql_lines.append(f"INSERT INTO gaps ({gcols}) VALUES (" +
++                             ", ".join(q(v) for v in gvals) + ");")
++            return gid
++
+         gap_id = None
+         if det["gap_needed"]:
+-            gap_id = next_gap_id(conn)
+             # THE GAP DESCRIPTION IS DERIVED, and it had to change with the gather.
+             # It used to read "no evidence is linked via slug '<slug>' ... This
+             # records absence of a slug-link" and point at the item_bpc_links
+@@ -2409,15 +2450,14 @@ def main():
+             # wrong absence sends the next session looking in the wrong place.
+             # The cause and remedy are derived in `gap_account`.
+             cause, remedy = gap_account(det)
+-            desc = (f"Evidence gap (parameter-scoped): {cause}. Cell "
+-                    f"{parameter_id}×{lens_key(lens)}; recorded while working slug "
+-                    f"'{slug}'. Remedy: {remedy}. Determination pending per §2.4.")
+-            gcols = ("gap_id, category, priority, status, description, created_at, "
+-                     "created_by_session, updated_at, updated_by_session")
+-            gvals = (gap_id, "EG", "P2", "OPEN", desc, STAMP, SESSION, STAMP, SESSION)
+-            conn.execute(f"INSERT INTO gaps ({gcols}) VALUES (?,?,?,?,?,?,?,?,?)", gvals)
+-            sql_lines.append(f"INSERT INTO gaps ({gcols}) VALUES (" +
+-                             ", ".join(q(v) for v in gvals) + ");")
++            gap_id = _file_gap(f"Evidence gap (parameter-scoped): {cause}. Cell "
++                               f"{parameter_id}×{lens_key(lens)}; recorded while working slug "
++                               f"'{slug}'. Remedy: {remedy}. Determination pending per §2.4.")
++        thin_gap = thin_gap_account(det)
++        if thin_gap:
++            # Research owed, not the cell's state: not its gap_register_id (OD-140; PLAN F02).
++            _file_gap(f"Thin lens links (parameter-scoped): {thin_gap[0]}. Cell {parameter_id}×{lens_key(lens)}; "
++                      f"recorded while working slug '{slug}'. Remedy: {thin_gap[1]}.")
+ 
+         validate_with_models(det, gap_id)  # pydantic gate BEFORE any insert
+ 
+@@ -2591,7 +2631,7 @@ def main():
+                         "tier_basis", "governing_refs", "supporting_refs", "code_floor_only",
+                         "regulatory_stratum_only", "rests_on_proxy_inference", "marker",
+                         "excluded_not_publishable", "skimmed_findings", "skimmed_finding_refs",
+-                        "thin_extractions", "n_findings_left_out",
++                        "thin_extractions", "n_findings_left_out", "excluded_unusable", "pending_for_direction",
+                         "has_unverified_sources",
+                         "all_sources_disqualified", "derivation_sha", "n_sources",
+                         "n_extractions_in_lens", "n_extractions_outside_lens", "unkeyed_models",
+@@ -2650,6 +2690,9 @@ def main():
+             print(f"    skimmed finding(s) left out of direction: extraction(s) "
+                   f"{r['skimmed_findings']} of {', '.join(r['skimmed_finding_refs'])}; a dedicated "
+                   f"reading is owed, per source: {scan_command(r['parameter_id'])}")
++        if r["excluded_unusable"]:
++            print(f"    excluded, rejected or not yet translated (the junction says which): extraction(s) "
++                  f"{r['excluded_unusable']}")
+         if r["thin_extractions"]:
+             print(f"    thin (owner 2026-12-14, OD-140): extraction(s) {r['thin_extractions']} reach this cell only by "
+                   f"contextual links naming no source that connects the group to the figure; a targeted search and "
+diff --git a/scripts/audit/research_batch_dod.py b/scripts/audit/research_batch_dod.py
+index e6fd691e..e37968b8 100644
+--- a/scripts/audit/research_batch_dod.py
++++ b/scripts/audit/research_batch_dod.py
+@@ -485,11 +485,11 @@ def audit(session=None, allmode=False, capture=None, use_baseline=True):
+         raise SystemExit("R5: 'journal_article' is no longer in evidence_sources.source_type's "
+                          "CHECK. This rule is a caller of that vocabulary (CLAUDE.md rule 4); "
+                          "re-derive the journal-publication mark before trusting R5 again.")
+-    lang = "upper(COALESCE(lang_detected, language, 'EN'))"
++    lang = "upper(COALESCE(lang_detected, 'EN'))"
+     n_non_en = _rows(cx, f"SELECT COUNT(*) FROM evidence_sources WHERE {lang} <> 'EN'"
+                          f"{scope}", sargs)[0][0]
+     n_no_lang = _rows(cx, f"SELECT COUNT(*) FROM evidence_sources WHERE "
+-                          f"lang_detected IS NULL AND language IS NULL{scope}", sargs)[0][0]
++                          f"lang_detected IS NULL{scope}", sargs)[0][0]
+     matched = _rows(cx, f"SELECT ref_id, {lang}, COALESCE(source_type, '-'), "
+                         f"COALESCE(grey_reason, '') "
+                         f"FROM evidence_sources WHERE {lang} <> 'EN' "
+@@ -1488,13 +1488,12 @@ def selftest():
+     #   REF-ST14  de  grey      journal_article, PRIOR session   must not count (out of scope)
+     #   REF-ST15  fi  grey      thesis, DOI, token + reason      must not count; REPORTED as waived
+     #   REF-ST16  it  grey      report, journal, token, blank    counts (a bare token waives nothing)
+-    #   REF-ST17  --  grey      journal_article, language 'ko'   counts (the `language` fallback)
++    #   REF-ST17  ko  grey      journal_article                  counts (lower case)
+     # THE NEGATIVE CASE THE MOVE IS ABOUT: exec 1 above is a non-English search targeted 'grey'
+     # and must not count. The old search-target predicate fires once on it alone (count 1);
+     # keeping it beside the new one gives 6. Dropping the doi disjunct gives 4, and the
+     # journal_article or journal_name disjunct 3 (two rows each); dropping the language,
+-    # grey or upper() clause, or the scope, gives 6; losing the `language` fallback
+-    # (REF-ST17 has lang_detected NULL) gives 4. The WAIVER: no waiver at all gives 6 (REF-ST15
++    # grey or upper() clause, or the scope, gives 6. The WAIVER: no waiver at all gives 6 (REF-ST15
+     # counts) and the waived-row assertion below fails; a waiver on the token alone, without
+     # the non-blank reason, gives 4 (REF-ST16 escapes). Every row carries a grey_reason, as live
+     # grey rows do, so a waiver keyed on grey_reason being non-empty gives 0 on the grey rows
+@@ -1515,10 +1514,10 @@ def selftest():
+              "doctoral thesis. R5-GREY-WARRANTED: unrefereed thesis with a repository DOI", T),
+             ("REF-ST16", "it", None, "grey", "report", "Rivista di fixtures", None,
+              "a report. R5-GREY-WARRANTED:   ", T),
+-            ("REF-ST17", None, "ko", "grey", "journal_article", None, None, why, T)):
+-        cx.execute("INSERT INTO evidence_sources (ref_id,lang_detected,language,evidence_type,"
++            ("REF-ST17", "ko", None, "grey", "journal_article", None, None, why, T)):
++        cx.execute("INSERT INTO evidence_sources (ref_id,lang_detected,evidence_type,"
+                    "source_type,journal_name,doi,grey_reason,created_by_session) "
+-                   "VALUES (?,?,?,?,?,?,?,?,?)", (ref, lg, lang2, et, st, jn, doi, gr, sess))
++                   "VALUES (?,?,?,?,?,?,?,?)", (ref, lg, et, st, jn, doi, gr, sess))
+     # R7 (2026-10-02, plan WP12): the candidate floor is gone and count integrity is the
+     # predicate. Exec 5 screened more than it found and exec 6 admitted more than it screened,
+     # one per clause, so the asserted count is 2; exec 7 has exec 5's defect in a PRIOR
+diff --git a/scripts/db.py b/scripts/db.py
+index 9889500c..12dbeff0 100644
+--- a/scripts/db.py
++++ b/scripts/db.py
+@@ -1900,13 +1900,17 @@ def main():
+     p_cs = sub.add_parser("correct-source",
+                           help="Rewrite bibliographic fields FROM THE LOGGED PAYLOAD")
+     p_cs.add_argument("--ref-id", required=True)
+-    p_cs.add_argument("--field", action="append", required=True, dest="fields",
++    p_cs.add_argument("--contributor", action="append", dest="contributors",
++                      help="Repeatable, 'Last|Given' or 'corp|Name': a co-researcher the source credits as a "
++                           "contributor (owner 2026-12-14, \"Co-researchers as per academia\"). Refused unless the "
++                           "name occurs in the bytes logged for the source")
++    p_cs.add_argument("--field", action="append", dest="fields",
+                       # DERIVED from _CORRECTABLE (rule 8). The list here was typed, and
+                       # named seven fields while the writer accepted ten (2026-11-06).
+                       help="Repeatable. One of: authors, " + ", ".join(sorted(_CORRECTABLE))
+                            + ". There is NO flag for the VALUE — it comes from the payload.")
+-    p_cs.add_argument("--log-session", required=True,
+-                      help="retrieval-log session holding the payload to read")
++    p_cs.add_argument("--log-session",
++                      help="retrieval-log session holding the payload to read (needed with --field)")
+     p_cs.add_argument("--session", required=True)
+     p_cs.add_argument("--dry-run", action="store_true")
+ 
+@@ -2748,10 +2752,7 @@ def main():
+     p_icf.add_argument("--icf-code", dest="icf_code", required=True,
+                        help="b/d/e/s + digits, optionally a range (d450, b1342, "
+                             "d310–d329). `component` and `is_range` are DERIVED from it")
+-    p_icf.add_argument("--title", help="the classification's own wording. Needs a source")
+-    p_icf.add_argument("--title-source", dest="title_source",
+-                       help="the document stating the title — weaker than a payload, and "
+-                            "meant to read as weaker")
++    p_icf.add_argument("--title", help="the classification's own wording. Needs --title-payload")
+     p_icf.add_argument("--title-payload", dest="title_payload",
+                        help="path under retrieval-log/ whose BYTES contain --title. ONLY "
+                             "this makes the title verified rather than recorded")
+@@ -2764,7 +2765,6 @@ def main():
+         help="Name a seeded ICF code (GAP-ICF-TITLES); refuses to overwrite a title")
+     p_sit.add_argument("--icf-code", dest="icf_code", required=True)
+     p_sit.add_argument("--title", required=True)
+-    p_sit.add_argument("--title-source", dest="title_source")
+     p_sit.add_argument("--title-payload", dest="title_payload",
+                        help="path under retrieval-log/ whose BYTES contain --title")
+     p_sit.add_argument("--session", required=True)
+@@ -3937,7 +3937,8 @@ def main():
+ 
+     elif args.command == "correct-source":
+         ch = correct_source(args.ref_id, args.fields, session=args.session,
+-                            log_session=args.log_session, dry_run=args.dry_run)
++                            log_session=args.log_session, dry_run=args.dry_run,
++                            contributors=args.contributors)
+         _emit({"ref_id": args.ref_id, "corrected": ch, "dry_run": args.dry_run})
+ 
+     elif args.command == "amend-search":
+@@ -4202,13 +4203,13 @@ def main():
+ 
+     elif args.command == "add-icf-code":
+         _emit(insert_icf_code(
+-            icf_code=args.icf_code, title=args.title, title_source=args.title_source,
++            icf_code=args.icf_code, title=args.title,
+             title_payload=args.title_payload, notes=args.notes,
+             session=args.session, dry_run=args.dry_run))
+ 
+     elif args.command == "set-icf-title":
+         _emit(set_icf_title(
+-            icf_code=args.icf_code, title=args.title, title_source=args.title_source,
++            icf_code=args.icf_code, title=args.title,
+             title_payload=args.title_payload, session=args.session, dry_run=args.dry_run))
+ 
+     elif args.command == "import-icf-tree":
+@@ -5011,6 +5012,8 @@ def insert_evidence_source(data: dict, session: str,
+                 f"add-source needs {_flag} ({_meaning}). Live vocabulary, from the column's "
+                 f"own CHECK: {', '.join(dbcore.schema_choices('evidence_sources', _col) or ('(could not be read)',))}. "
+                 f"Nothing was written.")
++    _refuse_code_below_regulatory(data.get("ref_id"), data.get("source_type"), data.get("evidence_type"),
++                                  data.get("tier"))
+ 
+     # A verification standing implies its evidence — so REFUSE the write when the
+     # evidence is absent. Do not fill it in.
+@@ -5151,6 +5154,24 @@ def insert_evidence_source(data: dict, session: str,
+                         f"DOI {data['doi']!r} is already filed as {dupe[0]} in {table} "
+                         f"({R9_REMEDY}). Link "
+                         f"that ref_id to your slug instead. Nothing was written.")
++        # ONE WORK, ONE LIVE SOURCE, WITH OR WITHOUT A DOI (owner 2026-08-23, "we need to deduplicate"). A source
++        # without a DOI escaped the refusal above, so one decree was admitted twice under two URLs (REF-01026,
++        # REF-01032). The URL is compared folded as source_locators compares it; the title by its words
++        # (retrieval_log._norm_title) with the same year. A superseded row is a tombstone and claims nothing.
++        _url = _fold_locator_id("url", data.get("url"))
++        _title = _retrieval_log()._norm_title(data.get("pub_title"))
++        for _r in conn.execute("SELECT ref_id, url, pub_title, pub_year FROM evidence_sources "
++                               "WHERE COALESCE(superseded_by_ref_id,'') = '' AND ref_id <> ?", [data["ref_id"]]):
++            _how = ("its URL" if _url and _url == _fold_locator_id("url", _r["url"]) else
++                    "its title and year" if _title and _title == _retrieval_log()._norm_title(_r["pub_title"])
++                    and str(data.get("pub_year") or "") == str(_r["pub_year"] or "") else None)
++            if _how:
++                raise Refusal(
++                    f"this source is already admitted as {_r['ref_id']} ({_r['pub_title']!r}, {_r['pub_year']}): "
++                    f"{_how} matches. One work is counted once (owner 2026-08-23: \"we need to deduplicate\"). "
++                    f"{R9_REMEDY}. If the held row points at the wrong copy of the work, correct that row; a "
++                    f"second row for the same work is the duplicate `db.py supersede-source` exists to retire. "
++                    f"Nothing was written.")
+         cols = ", ".join(row)
+         ph = ", ".join(["?"] * len(row))
+         conn.execute(
+@@ -5175,6 +5196,20 @@ def insert_evidence_source(data: dict, session: str,
+                 [data["ref_id"], a["position"], a.get("last_name"), a.get("first_name"),
+                  a.get("is_corporate", 0), a.get("corporate_name"),
+                  stamp["created_at"], stamp["created_by_session"]])
++        # THE RECORD AGAINST ITS BYTES, AT ADMISSION (CLAUDE.md three things (1), section 5(c)). A VERIFIED source's
++        # stored surnames and title must occur in the text logged for it: the corpus pass (author_fidelity) found an
++        # invented one only afterwards, and advisorily. Same core (retrieval_log._presence_missing); a source whose
++        # bytes are unreadable here (a PDF with no text extraction) is left to that pass, as it reports them.
++        if data.get("verification_status") == "VERIFIED":
++            _people, _missing, _credited, _unread = _bytes_check(conn, data["ref_id"])
++            if _missing:
++                raise Refusal(
++                    f"{data['ref_id']}: VERIFIED, and its record is not in the bytes logged for it: "
++                    f"{'; '.join(_missing)}. A bibliographic field is written from the retrieved bytes, never from "
++                    f"memory (CLAUDE.md, the first of the three things; section 5(c)). Use the wording the bytes carry, "
++                    f"or log the retrieval that carries it. Nothing was written.")
++        if data.get("evidence_type") == "co1":
++            _refuse_co1_uncredited(conn, data["ref_id"])
+     return data["ref_id"]
+ 
+ 
+@@ -5218,7 +5253,7 @@ def _payload_for(ref_id, doi, log_session):
+ 
+ 
+ def correct_source(ref_id: str, fields: list, session: str, log_session: str,
+-                   dry_run: bool = False):
++                   dry_run: bool = False, contributors: list = None):
+     """Rewrite bibliographic fields from the LOGGED PAYLOAD, never from an argument.
+ 
+     There is deliberately no way to pass a value. On 2026-09-02 three bibliographic
+@@ -5232,7 +5267,19 @@ def correct_source(ref_id: str, fields: list, session: str, log_session: str,
+     A `--title` flag here would rebuild that hole one level up. So the argument names
+     WHICH field to take from the payload, and the payload supplies WHAT. Fabricating a
+     bibliographic field through this path requires forging the retrieval log first.
++
++    `contributors` (--contributor, repeatable, 'Last|Given' or 'corp|Name') credits co-researchers the source names
++    as contributors rather than as authors, as academia credits them (owner 2026-12-14, "Co-researchers as per
++    academia"; delegated resolution 2026-12-14, OD-146 remainder). Each name must occur in the bytes logged for the
++    source in any session, so a contributor is read, never remembered; a name already credited is left as it is.
+     """
++    fields, contributors = list(fields or []), list(contributors or [])
++    if not fields and not contributors:
++        raise Refusal(f"{ref_id}: name a --field to take from the payload, or a --contributor to credit. "
++                      f"Nothing was written.")
++    if fields and not log_session:
++        raise Refusal(f"{ref_id}: --field needs --log-session, the retrieval-log session holding the payload. "
++                      f"Nothing was written.")
+     unknown = [f for f in fields if f not in _CORRECTABLE and f != "authors"]
+     if unknown:
+         raise Refusal(
+@@ -5244,13 +5291,42 @@ def correct_source(ref_id: str, fields: list, session: str, log_session: str,
+             "SELECT ref_id, doi FROM evidence_sources WHERE ref_id=?", [ref_id]).fetchone()
+         if row is None:
+             raise Refusal(f"{ref_id}: no such evidence source.")
++        stamp = audit(session)
++        changed = []
++        if contributors:
++            want = [dict(a, role="contributor") for a in parse_author_flags(contributors)]
++            _people, _missing, _credited, unread = _bytes_check(conn, ref_id)
++            found = _retrieval_log().bytes_check(
++                conn.execute("SELECT * FROM evidence_sources WHERE ref_id=?", [ref_id]).fetchone(), want)[1]
++            absent = [a["corporate_name"] or a["last_name"] for a in want if a not in found]
++            if absent:
++                raise Refusal(
++                    f"{ref_id}: {', '.join(repr(n) for n in absent)} does not occur in the text logged for this "
++                    f"source" + (f" (not read: {'; '.join(unread)})" if unread else "") + ". A contributor is "
++                    f"credited from the bytes, never from memory (CLAUDE.md section 5(c)); log the retrieval that "
++                    f"names them (retrieval_log.fetch, with a text extraction for a PDF). Nothing was written.")
++            held = {(p["is_corporate"], p["corporate_name"] or p["last_name"]) for p in _people
++                    if p["role"] == "contributor"}
++            pos = conn.execute("SELECT COALESCE(MAX(position), 0) FROM evidence_source_authors "
++                               "WHERE ref_id=? AND role='contributor'", [ref_id]).fetchone()[0]
++            for a in want:
++                if (a["is_corporate"], a["corporate_name"] or a["last_name"]) in held:
++                    continue
++                pos += 1
++                conn.execute(
++                    "INSERT INTO evidence_source_authors (ref_id, position, last_name, first_name, is_corporate, "
++                    "corporate_name, role, created_at, created_by_session) VALUES (?,?,?,?,?,?,'contributor',?,?)",
++                    [ref_id, pos, a["last_name"], a["first_name"], a["is_corporate"], a["corporate_name"],
++                     stamp["created_at"], stamp["created_by_session"]])
++                changed.append({"field": "contributor", "was": None, "now": a["corporate_name"] or
++                                f"{a['last_name']}, {a['first_name'] or ''}".strip(", ")})
++        if not fields:
++            return changed
+         if not row["doi"]:
+             raise Refusal(
+                 f"{ref_id}: no DOI, so no payload can be keyed to it. Corrections to a "
+                 f"DOI-less source have no byte-level authority and are refused here.")
+         msg = _payload_for(ref_id, row["doi"], log_session)
+-        stamp = audit(session)
+-        changed = []
+ 
+         for f in [x for x in fields if x != "authors"]:
+             want = _CORRECTABLE[f](msg)
+@@ -5290,8 +5366,9 @@ def correct_source(ref_id: str, fields: list, session: str, log_session: str,
+                     f"Record the defect on the source's notes (db.py amend-source).")
+             was = [f"{r['last_name']}, {r['first_name'] or ''}".strip(", ") for r in
+                    conn.execute("SELECT last_name, first_name FROM evidence_source_authors "
+-                                "WHERE ref_id=? ORDER BY position", [ref_id])]
+-            conn.execute("DELETE FROM evidence_source_authors WHERE ref_id=?", [ref_id])
++                                "WHERE ref_id=? AND role='author' ORDER BY position", [ref_id])]
++            # The byline only: a credited contributor is not in the payload's author array and stays credited.
++            conn.execute("DELETE FROM evidence_source_authors WHERE ref_id=? AND role='author'", [ref_id])
+             for i, a in enumerate(real, start=1):
+                 fam = (a.get("family") or "").strip()
+                 giv = (a.get("given") or "").strip() or None
+@@ -6815,8 +6892,9 @@ def _retype_source(conn, ref_id: str, new_type: str, scope, tier, co1_provenance
+     co1_cols = [c[1] for c in conn.execute("PRAGMA table_info(evidence_sources)")
+                 if c[1].startswith("co1_")]
+     cur = conn.execute(
+-        "SELECT evidence_type, scope, tier%s FROM evidence_sources WHERE ref_id=?"
++        "SELECT evidence_type, scope, tier, source_type%s FROM evidence_sources WHERE ref_id=?"
+         % "".join(f", {c}" for c in co1_cols), [ref_id]).fetchone()
++    _refuse_code_below_regulatory(ref_id, cur["source_type"], new_type, derived)
+     old_type = cur["evidence_type"]
+     if (old_type or "").strip().lower() == new_type:
+         if cur["scope"] == scope and cur["tier"] == derived:
+@@ -6855,6 +6933,7 @@ def _retype_source(conn, ref_id: str, new_type: str, scope, tier, co1_provenance
+             raise Refusal(
+                 f"{ref_id}: --co1-source-type {source_type!r} is not a member of "
+                 f"schemas.enums.Co1SourceType: {members}. Nothing was written.")
++        _refuse_co1_uncredited(conn, ref_id)
+     sets = {"scope": scope, "tier": derived}
+     moved_scope = (f"scope {cur['scope']!r} unchanged" if cur["scope"] == scope
+                    else f"scope {cur['scope']!r} -> {scope!r}")
+@@ -6892,6 +6971,45 @@ def _refuse_unlogged_verified(ref_id, url, doi, verb):
+             f"Nothing was written.")
+ 
+ 
++def _refuse_code_below_regulatory(ref_id, source_type, evidence_type, tier):
++    """A statute or building code sits in the regulatory stratum (tiers REGULATORY_FROM_TIER to 6), walled off from
++    full-strength anchoring (governance/tier-system.md §§5, 8). Refuse a row whose source_type is `code` while its
++    evidence_type derives a tier above that stratum (Co-1, T1, T2 or T3): one call would show a statute at ●."""
++    if (source_type or "").strip() == "code" and tier is not None and int(tier) < dbcore.REGULATORY_FROM_TIER:
++        raise Refusal(
++            f"{ref_id or 'this source'}: its source_type is 'code' (a statute or building code), and evidence_type "
++            f"{evidence_type!r} derives tier {tier}. A code sits in the regulatory stratum, tiers "
++            f"{dbcore.REGULATORY_FROM_TIER} to 6 (governance/tier-system.md sections 5 and 8), so it is never shown at "
++            f"a research tier. File it as evidence_type code, national_fw or standard_eb (international); if the "
++            f"document is not a code, correct source_type first (amend-source --field source_type). Nothing was written.")
++
++
++def _bytes_check(conn, ref_id):
++    """(people, missing, credited, unread) for one source as `conn` holds it, against the bytes logged for it in any
++    session (`retrieval_log.bytes_check`). `people` is every author and contributor row."""
++    row = conn.execute("SELECT * FROM evidence_sources WHERE ref_id=?", [ref_id]).fetchone()
++    people = conn.execute("SELECT position, is_corporate, last_name, corporate_name, role FROM evidence_source_authors "
++                          "WHERE ref_id=? ORDER BY role, position", [ref_id]).fetchall()
++    return (people, *_retrieval_log().bytes_check(row, people))
++
++
++def _refuse_co1_uncredited(conn, ref_id):
++    """Co-1 stands only while one author or contributor row names a person or organisation found in the source's
++    logged bytes (delegated resolution 2026-12-14, OD-146 remainder: "Co-researchers as per academia" read with OD-51,
++    "yes, on retrieved proof of authorship", and D-0178)."""
++    people, _missing, credited, unread = _bytes_check(conn, ref_id)
++    if not credited:
++        named = "; ".join(f"{a['role']} {a['corporate_name'] or a['last_name']!r}" for a in people) or "none"
++        raise Refusal(
++            f"{ref_id}: Co-1 needs a credited co-producer on retrieved proof, and none of its author or contributor "
++            f"rows ({named}) occurs in the text logged for it"
++            + (f" (not read: {'; '.join(unread)})" if unread else "") + ". Co-1's warrant is co-production, and its "
++            f"co-researchers are credited as academia credits them, on the bytes (delegated resolution 2026-12-14, "
++            f"OD-146 remainder; OD-51; D-0178). Log the retrieval that names them (retrieval_log.fetch, with a text "
++            f"extraction for a PDF), credit a co-researcher the source names as a contributor with "
++            f"`db.py correct-source --contributor`, or file the source at the tier its bytes support. Nothing was written.")
++
++
+ def amend_source(ref_id: str, field: str, replacement: str, reason: str,
+                  session: str, dry_run: bool = False, tier=None, scope=None,
+                  co1_provenance=None, co1_source_type=None):
+@@ -7014,6 +7132,9 @@ def amend_source(ref_id: str, field: str, replacement: str, reason: str,
+         if field == "processing_blocked_reason":
+             _refuse_copied_block_reason(conn, replacement,
+                                         f"{ref_id}: amend-source --field {field}")
++        if field == "source_type":
++            _t = conn.execute("SELECT evidence_type, tier FROM evidence_sources WHERE ref_id=?", [ref_id]).fetchone()
++            _refuse_code_below_regulatory(ref_id, replacement, _t["evidence_type"], _t["tier"])
+         if field == "co1_source_type":
+             # The column declares no CHECK, so the enum is its vocabulary (RULINGS R11) and the
+             # generic path above gates nothing. add-source and the evidence_type move gate it.
+@@ -10582,7 +10703,7 @@ def lens_crosswalk(identity: str = None, need: str = None, icf_code: str = None,
+         return {"rows": rows, "count": len(rows)}
+ 
+ 
+-def insert_icf_code(*, icf_code: str, title: str = None, title_source: str = None,
++def insert_icf_code(*, icf_code: str, title: str = None,
+                     title_payload: str = None, notes: str = None, session: str,
+                     dry_run: bool = False):
+     """Mint one ICF code into `base_icf` — the registry the ICF lens points at.
+@@ -10601,10 +10722,13 @@ def insert_icf_code(*, icf_code: str, title: str = None, title_source: str = Non
+     before the fact rather than after. On 2026-08-19 five sources were stored with invented
+     co-authors and six gates passed them, because each asked whether a field was POPULATED
+     and never whether it was TRUE. An ICF title recalled rather than read is the same act
+-    in a smaller field. So `title` may only arrive with a `title_source`, which the schema
+-    enforces too — and when that source is a persisted payload, the title is checked
+-    against its BYTES here. A title with no payload is accepted and records its document, which is weaker
+-    and is meant to read as weaker.
++    in a smaller field. So `title` may only arrive with a persisted payload whose BYTES contain
++    it (CLAUDE.md, the first of the three things). A title that only named its document was
++    accepted until 2026-12-14 as "weaker"; that branch is deleted (premise check F32): no live
++    title rests on it (`SELECT title_source FROM base_icf`).
++
++    ONCE A WHO TREE IS IMPORTED (`import-icf-tree`), A CODE IT DOES NOT HOLD IS REFUSED: the
++    classification is in hand, so a code absent from it is a code from memory.
+ 
+     A CODE WITH NO TITLE IS FINE and is the honest default: 43 of the 72 seeded codes are
+     in that state because nothing in this repository names them (GAP-ICF-TITLES). CLAUDE.md
+@@ -10618,11 +10742,13 @@ def insert_icf_code(*, icf_code: str, title: str = None, title_source: str = Non
+             f"digits, optionally a range (e.g. 'd450', 'b1342', 'd310\u2013d329').\n"
+             f"If this is an AX- demand code: it is not an ICF code and never was (owner "
+             f"ruling 2026-09-13), and `base_icf`'s own CHECK refuses the shape too.")
+-    if title and not (title_source or title_payload):
++    if title and not title_payload:
+         raise Refusal(
+-            "--title requires --title-source (or --title-payload). A title with no source "
+-            "is a title from memory, which is the 2026-08-19 fabrication in a smaller "
+-            "field. The schema refuses the pair as well.")
++            "--title requires --title-payload, a file under retrieval-log/ whose bytes contain it. "
++            "A title not read from bytes is a title from memory, the 2026-08-19 fabrication in a "
++            "smaller field (CLAUDE.md, the first of the three things). Mint the code without a title, "
++            "or retrieve the classification and name it from the payload. Nothing was written.")
++    title_source = None
+     with connect(dry_run) as conn:
+         clash = conn.execute("SELECT icf_code, title FROM base_icf WHERE icf_code=?",
+                              [icf_code]).fetchone()
+@@ -10641,6 +10767,18 @@ def insert_icf_code(*, icf_code: str, title: str = None, title_source: str = Non
+                     f"what makes this a verified title rather than a remembered one; if the "
+                     f"wording differs, use the payload's wording.")
+             title_source = f"payload:{title_payload}"
++        tree_src = conn.execute("SELECT title_source FROM base_icf WHERE is_range = 1 AND title_source LIKE 'payload:%' "
++                                "ORDER BY icf_code LIMIT 1").fetchone()
++        try:
++            tree = _who_tree(tree_src[0][len("payload:"):]) if tree_src else None
++        except Refusal:
++            tree = None                   # that payload is not a WHO tabulation: nothing to check the code against
++        if tree is not None and icf_code not in {n["code"] for n in tree}:
++            raise Refusal(
++                f"{icf_code} is not in the WHO ICF tree imported from {tree_src[0][len('payload:'):]}. The "
++                f"classification is in hand, so a code it does not hold is a code from memory (CLAUDE.md, the "
++                f"first of the three things). Use the code as WHO writes it (a block span with its en dash, "
++                f"e.g. b750\u2013b789). Nothing was written.")
+         row = {"icf_code": icf_code, "component": icf_code[0],
+                "is_range": 1 if re.search(r"[-\u2013\u2014]", icf_code) else 0,
+                "title": title, "title_source": title_source, "notes": notes}
+@@ -10649,20 +10787,15 @@ def insert_icf_code(*, icf_code: str, title: str = None, title_source: str = Non
+                      f"VALUES ({','.join('?'*len(row))})", list(row.values()))
+         # A parent is derived (OD-74): once the tree has been imported, a code minted later takes the payload's parent and the
+         # children WHO places beneath it, so no umbrella's cell goes missing a figure until someone runs the import again.
+-        tree_src = conn.execute("SELECT title_source FROM base_icf WHERE is_range = 1 AND title_source LIKE 'payload:%' "
+-                                "ORDER BY icf_code LIMIT 1").fetchone()
+-        if tree_src:
+-            try:
+-                _apply_icf_tree(conn, _who_tree(tree_src[0][len("payload:"):]), tree_src[0], session, titles=False)
+-            except Refusal:
+-                pass                      # that payload is not a WHO tabulation: the code is minted without a parent
++        if tree is not None:
++            _apply_icf_tree(conn, tree, tree_src[0], session, titles=False)
+         return {"icf_code": icf_code, "component": icf_code[0],
+                 "is_range": row["is_range"], "title": title,
+                 "title_source": title_source,
+                 "title_verified": bool(title and title_payload), "dry_run": dry_run}
+ 
+ 
+-def set_icf_title(*, icf_code: str, title: str, title_source: str = None,
++def set_icf_title(*, icf_code: str, title: str,
+                   title_payload: str = None, session: str, dry_run: bool = False):
+     """Give a seeded ICF code the name CLAUDE.md section 6 requires it to be used with.
+ 
+@@ -10680,10 +10813,12 @@ def set_icf_title(*, icf_code: str, title: str, title_source: str = None,
+     title = (title or "").strip()
+     if not title:
+         raise Refusal("--title is required and may not be blank.")
+-    if not (title_source or title_payload):
++    if not title_payload:
+         raise Refusal(
+-            "--title-source or --title-payload is required. A title with no source is a "
+-            "title from memory; the schema refuses the pair too.")
++            "--title-payload is required: a file under retrieval-log/ whose bytes contain the title. "
++            "A title not read from bytes is a title from memory (CLAUDE.md, the first of the three "
++            "things); a title that only named its document is no longer accepted (premise check F32). "
++            "Nothing was written.")
+     with connect(dry_run) as conn:
+         row = conn.execute(
+             "SELECT icf_code, title, title_source FROM base_icf WHERE icf_code=?",
+@@ -13764,14 +13899,14 @@ def supersede_source(ref_id: str, by: str, reason: str, session: str,
+ def get_unmined_for_all_slugs(tier_max: int = 3) -> list[dict]:
+     """Return all unmined Tier 1–N sources across all slugs.
+ 
+-    Non-English sources (lang_detected/language not EN in any letter case, or NULL) sort first
++    Non-English sources (lang_detected not EN in any letter case, or NULL) sort first
+     within each tier, per the citation-mining non-English priority ordering.
+     """
+     with connect(readonly=True) as conn:
+         rows = conn.execute("""
+             SELECT ssl.local_ref_id, ssl.slug,
+                    es.doi, es.tier, es.pub_title AS title,
+-                   COALESCE(es.lang_detected, es.language) AS lang,
++                   es.lang_detected AS lang,
+                    COALESCE(es.citation_mining_status, '') AS citation_mining_status,
+                    cm.deferred_reason,
+                    COALESCE(cm.backward, 0) AS backward,
+@@ -13800,7 +13935,7 @@ def get_unmined_for_all_slugs(tier_max: int = 3) -> list[dict]:
+             -- "what is unmined" differently is how a backlog goes half-invisible.
+             AND COALESCE(es.citation_mining_status, '') <> 'mined'
+             ORDER BY es.tier ASC,
+-                     CASE WHEN UPPER(COALESCE(es.lang_detected, es.language, 'EN')) = 'EN' THEN 1 ELSE 0 END,
++                     CASE WHEN UPPER(COALESCE(es.lang_detected, 'EN')) = 'EN' THEN 1 ELSE 0 END,
+                      ssl.slug, ssl.local_ref_id
+         """, [tier_max]).fetchall()
+     return [dict(r) for r in rows]
+@@ -14791,17 +14926,17 @@ def _translations_owed(conn):
+     """The cells owed an English translation that nobody has asked for: the title of each source recorded in another
+     language, and the claim_text of each live figure from one, with no current translation and no open request
+     (owner 2026-11-20: "the base has to record all the translation work for me"). The language is the one
+-    `_cell_language` reads (lang_detected, else language); a source recording none is not listed."""
++    `_cell_language` reads (a source's lang_detected); a source recording none is not listed."""
+     en = _check_language(conn, "EN", "translation", "--target-language")
+     held = {tuple(r) for r in conn.execute(
+         "SELECT source_table, source_column, source_row_key FROM translations WHERE target_language=? "
+         "AND superseded_by_translation_id IS NULL AND status IN ('requested', 'translated', 'reviewed')", (en,))}
+     cells = conn.execute(
+         "SELECT 'evidence_sources', 'pub_title', ref_id FROM evidence_sources s "
+-        "WHERE UPPER(COALESCE(s.lang_detected, s.language, ?)) <> UPPER(?) AND pub_title IS NOT NULL "
++        "WHERE UPPER(COALESCE(s.lang_detected, ?)) <> UPPER(?) AND pub_title IS NOT NULL "
+         "UNION ALL SELECT 'source_value_extractions', 'claim_text', CAST(x.extraction_id AS TEXT) "
+         "FROM source_value_extractions x JOIN evidence_sources s USING (ref_id) WHERE x.retired_at IS NULL "
+-        "AND x.claim_text IS NOT NULL AND UPPER(COALESCE(s.lang_detected, s.language, ?)) <> UPPER(?) "
++        "AND x.claim_text IS NOT NULL AND UPPER(COALESCE(s.lang_detected, ?)) <> UPPER(?) "
+         "ORDER BY 1, 3", (en,) * 4).fetchall()
+     return [{"translation_id": None, "source_table": t, "source_column": c, "source_row_key": k,
+              "target_language": en, "requested_at_stage": None} for t, c, k in cells if (t, c, k) not in held]
+diff --git a/scripts/research/retrieval_log.py b/scripts/research/retrieval_log.py
+index 3c65539e..17f58cb6 100644
+--- a/scripts/research/retrieval_log.py
++++ b/scripts/research/retrieval_log.py
+@@ -1620,7 +1620,7 @@ def _payload_byline(msg):
+ def _stored_byline(cx, ref_id):
+     return [tuple(r) for r in cx.execute(
+         "SELECT last_name, COALESCE(first_name,'') FROM evidence_source_authors "
+-        "WHERE ref_id=? ORDER BY position", (ref_id,))]
++        "WHERE ref_id=? AND role='author' ORDER BY position", (ref_id,))]   # a contributor is not on a byline
+ 
+ 
+ def _split_whole_name(pair, stored):
+@@ -1960,6 +1960,26 @@ def _presence_missing(row, people, hays):
+     return missing
+ 
+ 
++def _credited_in(person, hays):
++    """Does one evidence_source_authors row (author or contributor) occur in any of `hays`? A person by surname, as
++    whole words (`_name_in`); an organisation by its folded name. Pure."""
++    if person["is_corporate"]:
++        name = normalise_quote(person["corporate_name"] or "")
++        return bool(name) and any(name in h["flat"] for _, h in hays)
++    return any(_name_in(person["last_name"] or "", h) for _, h in hays)
++
++
++def bytes_check(row, people, records=None):
++    """What a writer needs to hold one source's record against the bytes logged for it in any session: (missing,
++    credited, unread). `missing` is `_presence_missing` (the core the corpus pass, author_fidelity, also runs): the
++    stored surnames and title absent from the bytes, None when no readable text is logged or there is nothing to seek.
++    `credited` is the `people` rows found in the bytes; `unread` says why each other logged line was not read.
++    db.py add-source, amend-source (a move to Co-1) and correct-source --contributor are the callers."""
++    _lines, hays, unread = _row_haystacks(row, all_manifest_records() if records is None else records)
++    return (_presence_missing(row, people, hays) if hays else None,
++            [a for a in people if _credited_in(a, hays)], unread)
++
++
+ def _verify_presence(session, unparsed):
+     """PRESENCE MODE for a session whose logged payloads include no JSON. See above.
+ 
+diff --git a/scripts/tests/test_assess_cell_pilot.py b/scripts/tests/test_assess_cell_pilot.py
+index 19210d71..0d2e35dc 100644
+--- a/scripts/tests/test_assess_cell_pilot.py
++++ b/scripts/tests/test_assess_cell_pilot.py
+@@ -7,10 +7,9 @@ existed when they did not; this file makes the claim true).
+ 
+ Branches covered here, each against a synthetic in-memory DB:
+   - pure Co-2-only basis  -> stated, tier_basis CO2 (§2.2 condition 3)
+-  - pure T6-only, >=3 distinct jurisdictions -> provisional + code_floor_only
+-    + regulatory_stratum_only (G1); design_scale population, read off the key (OD-48)
+-  - pure T6-only, single jurisdiction -> pending (fails §2.3 jurisdiction
+-    distinctness, per the pilot-2 richness fix)
++  - pure T6-only -> stated + code_floor_only + regulatory_stratum_only (G1), from one
++    source up, whatever its jurisdictions (owner 2026-12-14 (seventh), OD-96; F03);
++    design_scale population, read off the key (OD-48)
+   - all sources disqualified -> pending + all_sources_disqualified flag (§2.8)
+   - UNVERIFIED present -> has_unverified_sources flag set (§2.8; D-0157 vocabulary)
+   - not_applicable requires rationale; divergent requires synthesis_approach
+@@ -57,7 +56,7 @@ def _default_scope(evidence_type, tier):
+ 
+ 
+ def synth_db(sources, parameter_id=1, extractions_per_source=1,
+-             icf_links=(), gates=(), direction=None, row_lens=({"identity_code": "MOB"},), family=(), icf_family=()):
++             icf_links=(), gates=(), direction="contested", row_lens=({"identity_code": "MOB"},), family=(), icf_family=()):
+     """Minimal in-memory schema for determine(): evidence_sources +
+     source_value_extractions + evidence_population_match.
+ 
+@@ -233,9 +232,9 @@ def expect(label, cond, detail=""):
+ 
+ 
+ # ── T-117 (the marker table) and T-056 item 3a (design_scale from the key) ─────────────────────
+-# Each case names the defect it goes red on. A T4-T6-only fixture reaches `provisional` only above the
+-# section 2.3 richness (one T4, or three VERIFIED T6 in three jurisdictions); below it the cell is
+-# `pending` before and after and the case could not go red, so every engine case carries a T4.
++# Each case names the defect it goes red on. Every engine case carries a T4: written when a T4-T6-only fixture
++# reached an answer only above the section 2.3 richness, which F03 removed (a code-only answer is now stated from one
++# source up, OD-96).
+ _R = "rise:run ratio"
+ 
+ 
+@@ -271,7 +270,7 @@ def t117_t056_cases():
+     # T117-01: red on the regulatory-only override (a T4-only cell shown ○; owner: "T4 only half circle").
+     d = _det([_src(4, "1:12")])
+     expect("T117-01: one VERIFIED T4 states the value => ◐ (red: the override gives ○)",
+-           d["state"] == "provisional" and d["marker"] == PARTIAL, f"{d['state']} {d['marker']}")
++           d["state"] == "stated" and d["marker"] == PARTIAL, f"{d['state']} {d['marker']}")
+     # T117-02: red on band() T5 → PARTIAL (the table: ○ T5, T6).
+     expect("T117-02: band(5, national_fw) is ○ (red: ◐)",
+            _td.band(5, "national_fw") == EvidenceMarker.WEAK, str(_td.band(5, "national_fw")))
+@@ -313,7 +312,7 @@ def t117_t056_cases():
+     # T117-06: red on the floor mean over every governing source (OD-59: "its own").
+     d = _det([_src(4, "1:20"), _src(6, "1:12")])
+     expect("T117-06: T4 states 1:20, T6 states 1:12, lower is better => 5 %, ◐ from the stating T4 "
+-           "(red: ○)", d["state"] == "provisional" and d["value_max"] is not None
++           "(red: ○)", d["state"] == "stated" and d["value_max"] is not None
+            and abs(d["value_max"] - 5) < 1e-9 and d["marker"] == PARTIAL,
+            f"{d['state']} {d['value_max']} {d['marker']}")
+     # T117-07: red on an answer being written; and on a refusal naming only the first blocking question.
+@@ -359,7 +358,7 @@ def t117_t056_cases():
+     # T056-01: red on the G1 line writing `universal` from the stratum (OD-48 "whom it is for").
+     d = _det([_src(6, "1:12", jur=j) for j in ("US", "GB", "AU")])
+     expect("T056-01: a G1 cell keyed on an identity => population (red: universal)",
+-           d["state"] == "provisional" and d["design_scale"] == "population", f"{d['state']} {d['design_scale']}")
++           d["state"] == "stated" and d["design_scale"] == "population", f"{d['state']} {d['design_scale']}")
+     # T056-02: red on an anchored cell keyed on an ICF code only reading `population` (it names no group).
+     d = determine(synth_db([{"tier": 2, "evidence_type": "co2"}, {"tier": 2, "evidence_type": "co2"}],
+                            row_lens=({"icf_code": "d450"},)), 1, {"icf_code": "d450"}, "syn-slug", "t056-02")
+@@ -369,6 +368,90 @@ def t117_t056_cases():
+     t117_c10_cases()
+ 
+ 
++def batch_e_cases():
++    """PLAN 2026-12-14 batch E: F01 (no direction, no answer), F02 (a thin cell owes a gap), F10 (a figure from a source
++    not in English governs only once translated), F26 (a contradicted figure sets nothing). Each case goes red without
++    its change."""
++    import hashlib
++    import assess_cell as _ac
++    thin_gap_account = getattr(_ac, "thin_gap_account", lambda d: None)   # F02's gap text; absent => the case is red
++    _mm = {"tier": 1, "evidence_type": "clinical", "claimed_value": "1200", "claimed_unit": "mm", "comparator": ">="}
++
++    # F01. Red before: stated with ● and no value, and a gap text sending the reader to the tier ladder.
++    d = determine(synth_db([_mm], direction=None), 1, {"identity_code": "MOB"}, "syn-slug", "f01")
++    cause, remedy = gap_account(d)
++    expect("F01: a numeric cell with no recorded direction => pending, no marker, and its gap names "
++           "set-parameter-direction (red: stated at ● with no value)",
++           d["state"] == "pending" and d["marker"] is None and d["gap_needed"] and d["value_min"] is None
++           and "set-parameter-direction" in remedy and "OD-144" in cause and "qualified to anchor" not in cause,
++           f"{d['state']} {d['marker']} | {cause} | {remedy}")
++    d = determine(synth_db([_mm], direction="higher_is_better"), 1, {"identity_code": "MOB"}, "syn-slug", "f01-ctl")
++    expect("F01 control: the same cell with a direction is stated with its value",
++           d["state"] == "stated" and d["value_min"] == 1200.0, f"{d['state']} {d['value_min']}")
++    d = determine(synth_db([dict(_mm, claim_type="qualitative", claimed_value="wide enough", claimed_unit=None,
++                                 comparator=None)], direction=None), 1, {"identity_code": "MOB"}, "syn-slug", "f01-q")
++    expect("F01 guard: a cell with no numeric claim keeps its state (a direction would not give it a value)",
++           d["state"] == "stated", d["state"])
++
++    # F02. Red before: the thin figures went to the report only, and no gap was owed.
++    _ctx = {"identity_code": "MOB", "basis": "context"}
++    d = determine(synth_db([dict(_mm, lenses=(_ctx,))], direction="higher_is_better"), 1, {"identity_code": "MOB"},
++                  "syn-slug", "f02")
++    _tg = thin_gap_account(d)
++    expect("F02: a cell whose figure is thin owes a gap naming the figure and the connection verb",
++           _tg is not None and str(d["thin_extractions"][0]) in _tg[0] and "--connection-ref" in _tg[1], str(_tg))
++    d = determine(synth_db([_mm], direction="higher_is_better"), 1, {"identity_code": "MOB"}, "syn-slug", "f02-ctl")
++    expect("F02 control: a cell with no thin figure owes no such gap", thin_gap_account(d) is None)
++
++    # F10 and F26 need the columns the fixture otherwise omits.
++    def _lang_db(lang, translation=None, status=None):
++        c = synth_db([_mm, dict(_mm, ref_id="REF-EN", claimed_value="900")], direction="higher_is_better")
++        c.executescript("ALTER TABLE evidence_sources ADD COLUMN lang_detected TEXT; "
++                        "ALTER TABLE source_value_extractions ADD COLUMN claim_text TEXT; "
++                        "ALTER TABLE source_value_extractions ADD COLUMN extraction_status TEXT; "
++                        "CREATE TABLE translations (translation_id INTEGER PRIMARY KEY, source_table TEXT, "
++                        "source_column TEXT, source_row_key TEXT, source_sha256 TEXT, target_language TEXT, "
++                        "status TEXT, superseded_by_translation_id INTEGER)")
++        c.execute("UPDATE evidence_sources SET lang_detected = CASE ref_id WHEN 'REF-EN' THEN 'en' ELSE ? END", (lang,))
++        c.execute("UPDATE source_value_extractions SET claim_text = 'Die Breite beträgt mindestens 1200 mm.'")
++        if translation is not None:
++            c.execute("INSERT INTO translations (source_table, source_column, source_row_key, source_sha256, "
++                      "target_language, status) VALUES ('source_value_extractions', 'claim_text', '1', ?, 'EN', ?)",
++                      (hashlib.sha256(translation.encode()).hexdigest(), status))
++        return c
++
++    def _f10(*a):
++        d = determine(_lang_db(*a), 1, {"identity_code": "MOB"}, "syn-slug", "f10")
++        why = next(l["exclusion_reason"] or "" for l in d["links"] if l["extraction_id"] == 1)
++        return d, why
++    _orig = "Die Breite beträgt mindestens 1200 mm."
++    d, why = _f10("de")
++    expect("F10: a German figure with no English translation does not govern; it is excluded, saying so, and the "
++           "English source's figure sets the value (red: the German 1200 mm is shown)",
++           "not yet translated" in why and d["value_min"] == 900.0 and d["excluded_unusable"] == [1],
++           f"{why} {d['value_min']}")
++    d, why = _f10("DE", _orig, "translated")
++    expect("F10: a current machine translation of the present text (status translated) lets the figure govern",
++           why == "" and d["value_min"] == 1200.0, f"{why!r} {d['value_min']}")
++    d, why = _f10("de", "an earlier text", "reviewed")
++    expect("F10: a translation of an earlier text (hash differs) does not count",
++           "not yet translated" in why and d["value_min"] == 900.0, why)
++    d, why = _f10("de", _orig, "requested")
++    expect("F10: an open request is not a translation", "not yet translated" in why, why)
++    d, why = _f10(None)
++    expect("F10: a source recording no language is excluded, 'language not recorded'",
++           "language not recorded" in why and d["value_min"] == 900.0, why)
++
++    # F26. Red before: a figure a second reader rejected still set the value.
++    c = _lang_db("en")
++    c.execute("UPDATE source_value_extractions SET extraction_status = 'contradicted' WHERE extraction_id = 1")
++    d = determine(c, 1, {"identity_code": "MOB"}, "syn-slug", "f26")
++    why = next(l["exclusion_reason"] or "" for l in d["links"] if l["extraction_id"] == 1)
++    expect("F26: a contradicted figure is excluded with its reason and sets nothing (red: its 1200 mm is shown)",
++           "contradicted" in why and d["value_min"] == 900.0 and "REF-SYN-000" not in d["governing_refs"],
++           f"{why} {d['value_min']} {d['governing_refs']}")
++
++
+ def t117_c10_cases():
+     """T117-11: C10 on a temporary copy of the live database, one seeded live cell per case. The
+     canonical C10 subject is the live published cells, of which there may be none, so each case seeds
+@@ -454,80 +537,34 @@ def main():
+     expect("Co-2-only => stated", d["state"] == "stated", d["state"])
+     expect("Co-2-only tier_basis == CO2", d["tier_basis"] == "CO2", d["tier_basis"])
+ 
+-    # 2. T6-only, 3 distinct jurisdictions -> provisional + cfo + rso + universal
++    # 2. T6-only, 3 distinct jurisdictions -> stated + cfo + rso (owner 2026-12-14 (seventh), OD-96)
+     d = determine(synth_db([{"tier": 6, "evidence_type": "code", "jurisdiction": j}
+                             for j in ("US", "GB", "AU")]),
+                   1, {"identity_code": "MOB"}, "syn-slug", "t6-only")
+-    expect("T6-only(3 jur) => provisional", d["state"] == "provisional", d["state"])
++    expect("T6-only(3 jur) => stated (OD-96: 'Code-only answer is stated')", d["state"] == "stated", d["state"])
+     expect("T6-only => code_floor_only=1", d["code_floor_only"] == 1)
+     expect("T6-only => regulatory_stratum_only=1", d["regulatory_stratum_only"] == 1)
+     # T-056 item 3a (OD-48, "whom it is for"): the scale is read off the key, and this cell names MOB.
+     expect("T6-only keyed on an identity => design_scale population", d["design_scale"] == "population")
+-    expect("T6-only never stated", d["state"] != "stated")
+-
+-    # 3. T6-only, one jurisdiction x3 -> pending (jurisdiction distinctness)
+-    d = determine(synth_db([{"tier": 6, "evidence_type": "code", "jurisdiction": "US"}
+-                            for _ in range(3)], row_lens=({"identity_code": "DEM"},)),
+-                  1, {"identity_code": "DEM"}, "syn-slug", "t6-mono")
+-    expect("T6-only(1 jur) => pending", d["state"] == "pending", d["state"])
+-
+-    # 3b-3d. jurisdiction distinctness must be NORMALISED before counting (audit
+-    # Task 4, fixed 2026-09-10). Uses tier 5 (national_fw), never tier 4: a T4
+-    # source is "rich" the moment it is present, unconditionally on
+-    # jurisdiction (§2.3's first clause), which would hide exactly the bug
+-    # being tested here. Two T4-5 sources with >=2 distinct jurisdictions is
+-    # the smallest branch that isolates the jurisdiction-distinctness rule.
+-
+-    # 3b. ("US", None) -- a MISSING jurisdiction is not "one more jurisdiction".
+-    # Before the fix, {"US", None} counted as 2 distinct values -> wrongly rich.
+-    d = determine(synth_db([{"tier": 5, "evidence_type": "national_fw", "jurisdiction": "US"},
+-                            {"tier": 5, "evidence_type": "national_fw", "jurisdiction": None}]),
+-                  1, {"identity_code": "MOB"}, "syn-slug", "t45-us-and-none")
+-    expect("T4-5(US, None) => NOT rich (None does not count as a jurisdiction)",
+-          d["state"] != "provisional", d["state"])
+-
+-    # 3c. ("US","us","US ") -- case and whitespace variants of ONE jurisdiction.
+-    # Before the fix this set had 3 raw members -> wrongly rich.
+-    d = determine(synth_db([{"tier": 5, "evidence_type": "national_fw", "jurisdiction": j}
+-                            for j in ("US", "us", "US ")]),
+-                  1, {"identity_code": "MOB"}, "syn-slug", "t45-case-whitespace")
+-    expect("T4-5(US/us/US ) => NOT rich (one jurisdiction, not three)",
+-          d["state"] != "provisional", d["state"])
+-
+-    # 3d. ("US","CA") -- genuinely two distinct jurisdictions -> rich, as control.
+-    d = determine(synth_db([{"tier": 5, "evidence_type": "national_fw", "jurisdiction": j}
+-                            for j in ("US", "CA")]),
+-                  1, {"identity_code": "MOB"}, "syn-slug", "t45-two-distinct")
+-    expect("T4-5(US, CA) => rich (two genuinely distinct jurisdictions)",
+-          d["state"] == "provisional", d["state"])
+-    expect("T4-5(US, CA) floor claim is weak even though its sources' own band is partial "
+-           "(the row's CHECK pins a regulatory-stratum-only cell at weak)",
+-           d["regulatory_stratum_only"] == 1 and d["marker"] == WEAK, f"{d['marker']}")
+-
+-    # 3e. ("US","US-CA") -- OD-04: a sub-national code counts toward its country, read from
+-    # base_jurisdictions.parent_code. One jurisdiction, not two; and with the table absent the
+-    # engine is unchanged (the same two sources count as two, as in 3d).
+-    def _with_registry(c, rows):
+-        c.execute("CREATE TABLE base_jurisdictions (jurisdiction_code TEXT PRIMARY KEY, "
+-                  "kind TEXT, parent_code TEXT)")
+-        c.executemany("INSERT INTO base_jurisdictions VALUES (?,?,?)", rows)
+-        return c
+-    _reg = [("US", "country", None), ("CA", "country", None), ("US-CA", "sub-national", "US")]
+-    d = determine(_with_registry(synth_db([{"tier": 5, "evidence_type": "national_fw",
+-                                            "jurisdiction": j} for j in ("US", "US-CA")]), _reg),
+-                  1, {"identity_code": "MOB"}, "syn-slug", "t45-sub-national")
+-    expect("T4-5(US, US-CA) => NOT rich (a sub-national code counts toward its country)",
+-           d["state"] != "provisional", d["state"])
+-    d = determine(_with_registry(synth_db([{"tier": 5, "evidence_type": "national_fw",
+-                                            "jurisdiction": j} for j in ("US-CA", "CA")]), _reg),
+-                  1, {"identity_code": "MOB"}, "syn-slug", "t45-sub-national-control")
+-    expect("T4-5(US-CA, CA) => rich (two countries, one reached through its sub-national code)",
+-           d["state"] == "provisional", d["state"])
+-    d = determine(synth_db([{"tier": 5, "evidence_type": "national_fw", "jurisdiction": j}
+-                            for j in ("US", "US-CA")]),
+-                  1, {"identity_code": "MOB"}, "syn-slug", "t45-no-registry")
+-    expect("T4-5(US, US-CA) with no registry table => rich (unchanged: the engine splits no strings)",
+-           d["state"] == "provisional", d["state"])
++    expect("T6-only is never ● (the weaker grade is its marker, not its state)", d["marker"] != FULL, d["marker"])
++
++    # 3. F03 (PLAN 2026-12-14; OD-153 "never hidden until two agree"; OD-96): ONE code source gives its value at its
++    # tier's marker, stated. Red before F03: below the section 2.3 richness the cell was `pending`, no value, no marker.
++    for _jurs in (("US",), ("US", "US", "US"), ("US", None)):
++        d = determine(synth_db([{"tier": 6, "evidence_type": "code", "jurisdiction": j, "claimed_value": "1:12",
++                                 "claimed_unit": _R, "comparator": "<="} for j in _jurs],
++                               direction="lower_is_better", row_lens=({"identity_code": "DEM"},)),
++                      1, {"identity_code": "DEM"}, "syn-slug", "f03-one-jurisdiction")
++        expect(f"F03: T6 code(s) from jurisdictions {_jurs} => stated, the value shown at ○ (red: pending, no value)",
++               d["state"] == "stated" and d["marker"] == WEAK and d["value_max"] is not None
++               and d["gap_needed"] is False, f"{d['state']} {d['marker']} {d['value_max']}")
++    d = determine(synth_db([{"tier": 5, "evidence_type": "national_fw", "jurisdiction": "US", "claimed_value": "1:12",
++                             "claimed_unit": _R, "comparator": "<="}], direction="lower_is_better"),
++                  1, {"identity_code": "MOB"}, "syn-slug", "f03-one-t5")
++    expect("F03: one T5 source => stated at ○ (red: pending)", d["state"] == "stated" and d["marker"] == WEAK,
++           f"{d['state']} {d['marker']}")
++    d = determine(synth_db([{"tier": 3, "evidence_type": "grey"}]), 1, {"identity_code": "MOB"}, "syn-slug", "f03-grey")
++    expect("F03 guard: grey alone is unchanged, pending (OD-97 is not answered)", d["state"] == "pending", d["state"])
+ 
+     # 4. All sources disqualified -> pending + flag (§2.8)
+     d = determine(synth_db([{"tier": 1, "evidence_type": "clinical",
+@@ -986,8 +1023,8 @@ def main():
+         _mixed = str(exc)
+     expect("THIN: one thin source beside named ones stating the same value differs in marker, which is OD-92's refusal",
+            _mixed is not None and "OD-92" in _mixed, str(_mixed)[:200])
+-    d = determine(synth_db([{"tier": 6, "evidence_type": "code", "jurisdiction": "US"}
+-                            for _ in range(3)]), 1, {"identity_code": "MOB"}, "syn-slug", "marker-pending")
++    d = determine(synth_db([{"tier": 3, "evidence_type": "grey"}]), 1, {"identity_code": "MOB"}, "syn-slug",
++                  "marker-pending")
+     expect("MARKER: a pending cell carries none", d["state"] == "pending" and d["marker"] is None,
+            f"{d['state']} {d['marker']}")
+     d = determine(synth_db(_t6 + _find), 1, {"identity_code": "MOB"}, "syn-slug", "marker-proxy")
+@@ -1085,7 +1122,7 @@ def main():
+     # parameter that is neither skimmed nor `absent`; a `tested_at` edge and an edge to a label
+     # confirm nothing; an unverified confirmer lends only the weak band.
+     def _proxy_cell(relation="confirms", which=slice(None), codes=_t6, to_label=False, confirmer="",
+-                    finding=_find, confirmers_from=("REF-FIND-1",), proxy=1, direction=None):
++                    finding=_find, confirmers_from=("REF-FIND-1",), proxy=1, direction="contested"):
+         c = synth_db(codes + [dict(f, extraction_method="full") for f in finding],
+                      direction=direction)
+         c.executescript("CREATE TABLE extraction_relations (relation_id INTEGER PRIMARY KEY "
+@@ -2282,6 +2319,7 @@ def main():
+         shutil.rmtree(_tmp, ignore_errors=True)
+ 
+     t117_t056_cases()
++    batch_e_cases()
+ 
+     if FAILED:
+         print(f"\nFAIL: {len(FAILED)} test(s): {FAILED}")
+diff --git a/scripts/tests/test_author_presence.py b/scripts/tests/test_author_presence.py
+index 9b4d6370..adeb2a52 100644
+--- a/scripts/tests/test_author_presence.py
++++ b/scripts/tests/test_author_presence.py
+@@ -14,7 +14,10 @@ The cases prove: a present author passes and the verdict is never CLEAN; an abse
+ author or title fails with the source named; a one-word title head is not taken as
+ evidence; a two-letter surname inside a longer word does not count as present; a PDF is read through its text-extraction child; a source with no
+ artefact, or only a failed (403) retrieval, is UNEXAMINABLE and not counted; an absent
+-corporate author is reported, not failed; and the JSON path's exit codes are unchanged.
++corporate author is reported, not failed; and the JSON path's exit codes are unchanged. Section L (premise check F21,
++F14): add-source refuses a VERIFIED source whose surname or title is absent from its logged bytes, and a Co-1 source
++none of whose author rows occurs in them (OD-146 remainder); correct-source --contributor credits only a name in the
++bytes, as role 'contributor', off the byline; amend-source refuses a move to co1 on the same condition.
+ 
+ Runs on a COPY of the canonical database and an empty temporary retrieval log, through
+ the module's own environment variables (GUIDEBOOK_DB_PATH, GUIDEBOOK_RETRIEVAL_LOG).
+@@ -274,7 +277,7 @@ try:
+         refused = ""
+     except SystemExit as exc:
+         refused = str(exc)
+-    artefact(SK, "<h1>Corpus fixture admitted VERIFIED logged</h1>", "https://example.org/k5")
++    artefact(SK, "<h1>Corpus fixture admitted VERIFIED logged</h1><p>R. Haddad</p>", "https://example.org/k5")
+     try:
+         admit(SK, "Corpus fixture admitted VERIFIED logged", ["Haddad|R."], "--verification-status", "VERIFIED",
+               "--verification-method", "tool", "--verified-by-tool", "fixture", "--url", "https://example.org/k5")
+@@ -283,6 +286,70 @@ try:
+         accepted = str(exc)
+     record("P18", "add-source refuses VERIFIED with no logged retrieval of its url, and accepts it once one is logged",
+            "needs a logged retrieval" in refused and accepted is True, f"{refused[-300:]} / {accepted}")
++
++    # ── L: the record against its bytes AT ADMISSION (F21), and Co-1's credited co-producer (F14) ─────────────────
++    def refusal(*args):
++        try:
++            admit(*args)
++            return ""
++        except SystemExit as exc:
++            return str(exc)
++
++    def q(sql, *p):
++        c = sqlite3.connect(DB)
++        try:
++            return c.execute(sql, p).fetchall()
++        finally:
++            c.close()
++
++    SL = "session_2099-01-01-author-presence-l"
++    V = ["--verification-status", "VERIFIED", "--verification-method", "tool", "--verified-by-tool", "fixture"]
++    artefact(SL, "<h1>Admission fixture with an invented co-author</h1><p>A. Okonkwo</p>", "https://example.org/l1")
++    why = refusal(SL, "Admission fixture with an invented co-author", ["Okonkwo|A.", "Inventedsson|B."], *V,
++                  "--url", "https://example.org/l1")
++    record("P19", "add-source refuses a VERIFIED source whose stored surname is not in its logged bytes, naming it",
++           "Inventedsson" in why and "not in the bytes" in why
++           and not q("SELECT 1 FROM evidence_sources WHERE pub_title = 'Admission fixture with an invented co-author'"),
++           why[-400:])
++    artefact(SL, "<h1>Admission fixture whose title was bent</h1><p>A. Okonkwo</p>", "https://example.org/l2")
++    why = refusal(SL, "A different title typed from memory", ["Okonkwo|A."], *V, "--url", "https://example.org/l2")
++    record("P20", "add-source refuses a VERIFIED source whose title is not in its logged bytes",
++           "title" in why and "not in the bytes" in why, why[-400:])
++    CO1 = ["--evidence-type", "co1", "--co1-provenance", "fixture: co-produced with its members",
++           "--co1-source-type", "dpo_position_statement", "--tier", "1"]
++    artefact(SL, "<h1>Co-1 fixture with no credited name</h1><p>Published by a council.</p>", "https://example.org/l3")
++    why = refusal(SL, "Co-1 fixture with no credited name", ["corp|Fixture Federation of Blind People"], *CO1,
++                  "--url", "https://example.org/l3")
++    record("P21", "add-source refuses Co-1 when no author row occurs in the logged bytes (OD-146 remainder)",
++           "OD-146" in why and "correct-source --contributor" in why          # admit() keeps the refusal's tail
++           and not q("SELECT 1 FROM evidence_sources WHERE pub_title = 'Co-1 fixture with no credited name'"), why[-400:])
++    artefact(SL, "<h1>Co-1 fixture with its federation named</h1><p>Fixture Federation of Blind People</p>"
++                 "<p>With thanks to contributor Mirela Vasquez-Oduya.</p>", "https://example.org/l4")
++    RL4 = admit(SL, "Co-1 fixture with its federation named", ["corp|Fixture Federation of Blind People"], *CO1,
++                "--url", "https://example.org/l4")
++    record("P22", "add-source admits Co-1 when its credited corporate author occurs in the logged bytes",
++           q("SELECT evidence_type, tier FROM evidence_sources WHERE ref_id = ?", RL4) == [("co1", 1)])
++    db_cs = db_py + ["correct-source", "--ref-id", RL4, "--session", SL]
++    r_bad = subprocess.run(db_cs + ["--contributor", "Neverwrote|Q."], env=ENV, capture_output=True, text=True)
++    r_ok = subprocess.run(db_cs + ["--contributor", "Vasquez-Oduya|Mirela"], env=ENV, capture_output=True, text=True)
++    r_again = subprocess.run(db_cs + ["--contributor", "Vasquez-Oduya|Mirela"], env=ENV, capture_output=True, text=True)
++    record("P23", "correct-source --contributor refuses a name absent from the bytes, writes one present as role "
++           "'contributor', and a second call changes nothing",
++           r_bad.returncode != 0 and "Neverwrote" in r_bad.stderr and r_ok.returncode == 0 and r_again.returncode == 0
++           and q("SELECT role, position, last_name FROM evidence_source_authors WHERE ref_id = ? ORDER BY role", RL4)
++           == [("author", 1, None), ("contributor", 1, "Vasquez-Oduya")],
++           f"{r_bad.stderr[-300:]} / {r_ok.stderr[-300:]}")
++    record("P24", "a contributor is credited, not printed on the byline (v_evidence_authors reads authors only)",
++           q("SELECT author_count, author_display FROM v_evidence_authors WHERE ref_id = ?", RL4)
++           == [(1, "Fixture Federation of Blind People")])
++    artefact(SL, "<h1>Grey fixture to be re-typed</h1><p>A. Okonkwo</p>", "https://example.org/l5")
++    RL5 = admit(SL, "Grey fixture to be re-typed", ["Someoneabsent|C."], "--url", "https://example.org/l5")
++    r_rt = subprocess.run(db_py + ["amend-source", "--ref-id", RL5, "--field", "evidence_type", "--replacement", "co1",
++                                   "--co1-provenance", "fixture", "--co1-source-type", "dpo_position_statement",
++                                   "--reason", "fixture", "--session", SL], env=ENV, capture_output=True, text=True)
++    record("P25", "amend-source refuses a move to co1 when no author or contributor row occurs in the logged bytes",
++           r_rt.returncode != 0 and "Co-1 needs a credited co-producer" in r_rt.stderr
++           and q("SELECT evidence_type FROM evidence_sources WHERE ref_id = ?", RL5) == [("grey",)], r_rt.stderr[-400:])
+ finally:
+     shutil.rmtree(TMP, ignore_errors=True)
+ 
+diff --git a/scripts/tests/test_icf_hierarchy.py b/scripts/tests/test_icf_hierarchy.py
+index 273f799c..aeb1ed0a 100644
+--- a/scripts/tests/test_icf_hierarchy.py
++++ b/scripts/tests/test_icf_hierarchy.py
+@@ -20,6 +20,7 @@ has landed (T-148): the canonical rows are neither read nor written.
+   HI-4  the glossary lists an umbrella with the codes beneath it (finding it typed with a hyphen), labels the frozen map's count as
+         frozen, ends on a parent cycle, and refuses a code with nothing beneath it; a file that is not a WHO tabulation is refused;
+         `add-icf-code` gives one key to a span however its dash is typed.
++  HI-6  a title with no payload is refused by both writers; once a WHO tree is imported, a code it does not hold is refused.
+   HI-5  cell-status holds a figure linked to a code in the cell of the umbrella above it (a copy of the canonical database).
+ """
+ import os
+@@ -153,13 +154,21 @@ case("HI-4 the glossary ends on a parent cycle, and so does the family, which is
+      len(db.icf_glossary("b765")["umbrellas"]) == 1
+      and dbcore.lens_families(con, {"icf_code": "b765"})["icf_code"] == {"b765", f"b750{EN}b789", "b770"})
+ con.execute(f"UPDATE base_icf SET parent_code = 'b710{EN}b799' WHERE icf_code = 'b750{EN}b789'")
+-for typed in ("e100-e199", f"e100 {EN} e199", "e100\u2014e199"):
++for typed in ("e110-e199", f"e110 {EN} e199", "e110\u2014e199"):
+     try:
+         db.insert_icf_code(icf_code=typed, session=SS)
+     except db.Refusal:
+         pass                                                  # the second and third are the same span: refused as already held
+ case("HI-4 a span typed with a hyphen, a spaced en dash or an em dash is one key, the unspaced en dash the import mints",
+-     q("SELECT icf_code FROM base_icf WHERE icf_code LIKE 'e100%'") == [(f"e100{EN}e199",)])
++     q("SELECT icf_code FROM base_icf WHERE icf_code LIKE 'e110%'") == [(f"e110{EN}e199",)])
++# HI-6 (premise check F32): an ICF title or code is read from the WHO payload, never typed from memory.
++case("HI-6 a title with no payload is refused (the 'weaker' document-only branch is deleted)",
++     refused(db.insert_icf_code, icf_code="b130", title="Energy and drive functions", session=SS)
++     and refused(db.set_icf_title, icf_code="b765", title="Involuntary movement reaction functions", session=SS)
++     and not q("SELECT 1 FROM base_icf WHERE icf_code = 'b130'"))
++case("HI-6 once a WHO tree is imported, a code it does not hold is refused, and one it holds is minted",
++     refused(db.insert_icf_code, icf_code="b1999", session=SS) and not q("SELECT 1 FROM base_icf WHERE icf_code = 'b1999'")
++     and db.insert_icf_code(icf_code="b130", session=SS)["icf_code"] == "b130")
+ case("HI-4 a file that is not a WHO tabulation is refused", refused(db.import_icf_tree, payload=HTML, session=SS))
+ 
+ # HI-5: cell-status reads an ICF umbrella's figures through the hierarchy. On a copy of the canonical database (read for one
+diff --git a/scripts/tests/test_validate_evidence_state_2_4.py b/scripts/tests/test_validate_evidence_state_2_4.py
+index b1e4296b..6959d5f2 100644
+--- a/scripts/tests/test_validate_evidence_state_2_4.py
++++ b/scripts/tests/test_validate_evidence_state_2_4.py
+@@ -187,6 +187,18 @@ def clean(c):
+               "VALUES (1,'REF-1','governing')")
+ check("clean stated+convergent → 0 errors", run(clean) == [])
+ 
++# A code-only cell may be stated (owner 2026-12-14 (seventh), OD-96: "Code-only answer is stated."). Red before: the
++# validator refused 'stated' with code_floor_only=1 or regulatory_stratum_only=1.
++check("stated code-only cell (code_floor_only=1, regulatory_stratum_only=1, ○) → 0 errors (OD-96)",
++      run(lambda c: (
++          conv(c, 1, 'single_axis', rationale="regulatory stratum only"),
++          c.execute("INSERT INTO specifications(specification_id,parameter_id,identity_code,state,design_scale,"
++                    "convergence_id,marker,code_floor_only,regulatory_stratum_only,tier_basis) VALUES "
++                    "(1,1,'MOB','stated','population',1,?,1,1,'T6-only(regulatory_stratum_only)')",
++                    (EvidenceMarker.WEAK.value,)),
++          c.execute("INSERT INTO specification_source_links(specification_id,ref_id,role) "
++                    "VALUES (1,'REF-1','governing')"))) == [])
++
+ # stated with NO governing source — the anti-hallucination gate. The row below writes no
+ # specification_source_links entry, which since the 2026-09-21 retirement is the only way
+ # to state one: a row leaves `governing_refs` NULL now, so the JSON cannot answer this.
+diff --git a/scripts/validate_evidence_state.py b/scripts/validate_evidence_state.py
+index c5bc10ac..2060473e 100644
+--- a/scripts/validate_evidence_state.py
++++ b/scripts/validate_evidence_state.py
+@@ -228,8 +228,8 @@ def validate_cell_states_db(conn, gap_ids: set):
+     - anti-hallucination: stated/provisional cells must cite governing_refs (non-empty,
+       well-formed JSON array) -- a determination cannot exist without the sources that
+       establish it.
+-    - code_floor_only cells (Tier-6-only evidence, best-practices-assessment-system.md
+-      §3's hard rule) can never be 'stated'.
++    - (retired 2026-12-14) code_floor_only / regulatory_stratum_only cells may be
++      'stated': owner answer 2026-12-14 (seventh), OD-96, "Code-only answer is stated."
+     - Tier-3-alone (single_axis convergence, all clinical_sources resolve to tier=3)
+       cannot be 'stated' -- tier-system.md's "rarely the sole basis" characterization
+       of Tier 3.
+@@ -276,12 +276,9 @@ def validate_cell_states_db(conn, gap_ids: set):
+         elif state == "stated":
+             if conv_id is None:
+                 errors.append(f"{tag}: state 'stated' requires a convergence assessment (≥1 source axis, §2.2)")
+-            if code_floor_only:
+-                errors.append(f"{tag}: state 'stated' but code_floor_only=1 — a Tier-6-only "
+-                               f"cell can never be 'stated' (best-practices-assessment-system.md §3)")
+-            if rso == 1 or (tier_basis or "").endswith("(regulatory_stratum_only)"):
+-                errors.append(f"{tag}: state 'stated' but the cell is regulatory-stratum-only "
+-                               f"(T4-6 basis) — never 'stated' (G1b, unification DR ACCEPTED)")
++            # A code-only (T4-T6) cell may be `stated` (owner 2026-12-14 (seventh), OD-96: "Code-only answer is
++            # stated."), superseding the G1b rule this validator enforced; its weaker grade is its marker, which the
++            # row's CHECK keeps off ● while it is regulation-only.
+ 
+         # anti-hallucination gate (DR-2026-07-12-evidence-cell-state-schema-reconciliation.md):
+         # stated/provisional cells must cite the sources that establish them

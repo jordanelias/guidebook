@@ -306,5 +306,26 @@
     "bytes": 1357545,
     "agent_id_prefix": "ad09706a",
     "file": "2026-12-14T21-46-52_other_ad09706a.jsonl"
+  },
+  {
+    "started": "2026-12-14T23:45:51",
+    "role": "planner",
+    "bytes": 1365158,
+    "agent_id_prefix": "a14a2418",
+    "file": "2026-12-14T23-45-51_planner_a14a2418.jsonl"
+  },
+  {
+    "started": "2026-12-14T23:57:12",
+    "role": "other",
+    "bytes": 1552289,
+    "agent_id_prefix": "aada7bbe",
+    "file": "2026-12-14T23-57-12_other_aada7bbe.jsonl"
+  },
+  {
+    "started": "2026-12-14T23:57:12",
+    "role": "other",
+    "bytes": 1545769,
+    "agent_id_prefix": "ac38623a",
+    "file": "2026-12-14T23-57-12_other_ac38623a.jsonl"
   }
 ]
