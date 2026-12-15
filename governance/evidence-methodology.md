@@ -139,17 +139,13 @@ The OR clause is deliberate: Co-1 alone is sufficient for `stated`, as is Co-2 a
 
 **Q1 from A6 handoff:** *What constitutes "rich evidence in at least one dimension" for `provisional` state?*
 
-**Resolution:** A cell is `provisional` when it has evidence that is **rich enough to synthesize** but does not meet the `stated` threshold — meaning it has no Tier 1 or Tier 2 source, no Co-1 source, and no Co-2 source with direct parameter relevance (amended per the tier3-stated-threshold DR, ACCEPTED 2026-07-13: a Tier 3-clinical source alone does not raise a cell to `stated`, but its presence is what keeps the cell at `provisional` rather than `pending` — see case (a) below).
+**Resolution:** A cell is `provisional` when it has evidence that is **rich enough to synthesize** but does not meet the `stated` threshold — meaning it has no Tier 1 or Tier 2 source, no Co-1 source, and no Co-2 source with direct parameter relevance (amended per the tier3-stated-threshold DR, ACCEPTED 2026-07-13: a Tier 3-clinical source alone does not raise a cell to `stated`, but its presence is what keeps the cell at `provisional` rather than `pending`; a Tier 4–6-only cell is `stated`, below).
 
-Concretely, `provisional` applies in two cases (per the tier3-stated-threshold DR and unification-DR item G1b, ACCEPTED 2026-07-13): (a) **T3-clinical-alone** — lower-control primary clinical evidence with direct relevance but no anchoring corroboration; and (b) the evidence basis is **Tier 4–6 only** (international standards, national frameworks, or statutory codes) rich enough to produce a qualified synthesis. **Scale-tagging (G1b):** a T4–6-only determination is a *Universal-Mode regulatory determination* — `design_scale='universal'`, flagged `regulatory_stratum_only` (extending `code_floor_only` from the T6-only case). Per owner directive 2026-07-21 (Option A, `decisions/DR-2026-07-21-evidence-architecture-option-a-execution.md`) it is a best-practice determination at the weak band (○): rendered in every register only flagged weak/code-derived with the convergence-not-evidence caveat, never unflagged and never above the weak band (amended invariant I3, `governance/evidence-architecture.md` §6); it is a queryably distinct weak-band row of `v_best_practice`: the DR-2026-07-21 §5 engine follow-up **landed** (commit `ab53f9d5`), the view carries the row's `marker` (migration 116 replaced its `strength_band` column). *This sentence said "until then the view still excludes it" until 2026-08-05 — doctrine understating its own engine, which is the same class of error as doctrine overstating it.* Its state remains `provisional`, never `stated`. For the T4–6 case, "rich enough" means:
+Concretely, `provisional` applies to **T3-clinical-alone** (per the tier3-stated-threshold DR): lower-control primary clinical evidence with direct relevance but no anchoring corroboration.
 
-- **≥2 Tier 4–5 sources** from different jurisdictions with convergent findings on the parameter, OR
-- **≥1 Tier 4 international standard** (ISO, IEC, EN) with an evidence-based value directly addressing the parameter, OR
-- **≥3 Tier 6 (code) sources** from different jurisdictions converging on the same value or range, establishing code consensus.
+**A cell whose evidence is Tier 4–6 only is `stated`, not `provisional`** (owner answer 2026-12-14 (seventh), OD-96, `references/project-standards.md`: "Code-only answer is stated. Code is acceptable and can be used to ground specifications."). One code source is enough: its value is shown at its tier's marker (`tier-system.md` §5), whatever the number of sources or jurisdictions (OD-153 as `governance/owner-rulings-guide.md` §4 applies it: shown, never hidden until two agree). The weaker grade is the marker, not the state: the row is flagged `regulatory_stratum_only` (and `code_floor_only` for T6 alone), carries the code-derived flag and the convergence-not-evidence caveat (Option A, `decisions/DR-2026-07-21-evidence-architecture-option-a-execution.md`; amended invariant I3, `governance/evidence-architecture.md` §6), and never takes ● while it is regulation-only (the `specifications` CHECK). It keeps the confidence flag below, naming the anchoring dimensions it lacks. No count of sources or jurisdictions decides its state. A determination that rests on a code threshold with direction from findings (a proxy inference, owner 2026-09-16) stays `provisional`, and a cell resting on grey sources alone is unchanged (OD-97, open).
 
-A cell with only a single Tier 6 source, or with multiple Tier 6 sources that diverge without convergence, is `pending` — the evidence is too sparse to synthesize even provisionally.
-
-**The `provisional` confidence flag.** Every `provisional` cell carries a rendered confidence flag that names:
+**The `provisional` confidence flag.** Every `provisional` cell, and every Tier 4–6-only `stated` cell, carries a rendered confidence flag that names:
 
 1. The evidence dimension(s) present (e.g., "Tier 4–5 international standards")
 2. The evidence dimension(s) absent (e.g., "No Tier 1–3 clinical evidence; no Co-1 evidence")
@@ -157,7 +153,7 @@ A cell with only a single Tier 6 source, or with multiple Tier 6 sources that di
 
 The flag is not editorial commentary — it is a structured declaration of the cell's evidence profile. The validator (Session 2) enforces flag presence and completeness.
 
-**What `provisional` is not:** `provisional` is not "we think this might be right but we're not sure." It is "the evidence in the standards/code dimension supports this value, and the clinical/Co-1/Co-2 dimension has not been searched, has been searched and found empty, or contains only sources without direct parameter relevance." The gap is in the evidence profile, not in the synthesis quality.
+**What `provisional` is not:** `provisional` is not "we think this might be right but we're not sure." It is "lower-control clinical evidence supports this value, and the anchoring dimensions (Tier 1, Tier 2, Co-1, Co-2) have not been searched, have been searched and found empty, or contain only sources without direct parameter relevance." The gap is in the evidence profile, not in the synthesis quality.
 
 ### 2.4 The `pending` threshold
 
@@ -234,9 +230,7 @@ This section specifies how convergence is encoded, assessed, and rendered.
 | Field | Type | Values |
 |---|---|---|
 | `convergence_status` | enum | `convergent`, `divergent`, `single_axis`, `pending_assessment` |
-| `clinical_sources` | list[str] | REF-IDs of Tier 1–3 sources supporting the synthesis |
-| `co1_sources` | list[str] | REF-IDs of Co-1 sources supporting the synthesis |
-| `co2_sources` | list[str] | REF-IDs of Co-2 sources supporting the synthesis |
+| sources (not a field) | rows | The sources supporting the synthesis, one `convergence_sources` row per (convergence_id, ref_id, role); a list of REF-IDs in a field of the assessment would copy them (rule 5; the list fields were dropped by migration 175) |
 | `rationale` | str (optional) | Required for `divergent` and `single_axis`; optional for `convergent` |
 | `synthesis_approach` | str (optional) | Required for `divergent`; specifies how the divergence is resolved at Tier 1 |
 
@@ -260,7 +254,7 @@ This section specifies how convergence is encoded, assessed, and rendered.
 - A cell with converging Tier 1 + Co-1 evidence: `stated`, `convergence_status: convergent`
 - A cell with diverging Tier 1 + Co-1 evidence: `stated`, `convergence_status: divergent`
 - A cell with Co-1 only: `stated`, `convergence_status: single_axis`
-- A cell with Tier 5 only: `provisional`, `convergence_status: single_axis`
+- A cell with Tier 5 only: `stated` (code-only, owner answer 2026-12-14 (seventh), OD-96; flagged `regulatory_stratum_only`, at its tier's marker), `convergence_status: single_axis`
 
 Adding a fifth state (`stated_divergent`) would conflate the two questions, making the state machine harder to validate and reason about. A validator checking "is this cell's state correct?" should only need to ask "is the evidence sufficient?" — not also "do the sources agree?" Convergence assessment is a separate validation pass.
 
@@ -293,7 +287,7 @@ The convergence assessment determines which voice pattern governs the specificat
 
 The convergence assessment interacts with three entity types in the schema:
 
-1. **EvidenceSource** — provides the source records cited in `clinical_sources`, `co1_sources`, `co2_sources`. The convergence assessment does not modify EvidenceSource records; it references them.
+1. **EvidenceSource** — provides the source records each `convergence_sources` row points to. The convergence assessment does not modify EvidenceSource records; it references them.
 2. **Specification** — carries the convergence assessment as a property of the synthesized claim. Each Specification record's best-practice value is the output of the synthesis; the convergence assessment documents the input evidence profile.
 3. **BPCMetadata** — the best_practice_synthesis section of the BPC file is where the convergence assessment is first performed (during multilingual-research or Opus synthesis). The Specification entity inherits the assessment when the BPC finding is converted to a specification record via ISW.
 
@@ -456,7 +450,7 @@ The skill is prose-only (no Python validator). Its quality depends on the author
 
 | Question | Resolution | Confidence | Section |
 |---|---|---|---|
-| Q1 — "Rich in one dimension" threshold for `provisional` | `provisional` applies to (a) Tier 4–6-only cells meeting richness criteria (≥2 T4–5 convergent, or ≥1 T4 international standard, or ≥3 T6 convergent), and (b) T3-clinical-alone cells (amended per tier3-stated-threshold DR, ACCEPTED 2026-07-13). Tier 1 / Tier 2 / Co-1 / Co-2 → `stated`; Tier 3 alone does not. | high — direct operationalization of T-04 OR clause, amended for the ratified Tier-3 threshold | §2.2/§2.3 |
+| Q1 — "Rich in one dimension" threshold for `provisional` | `provisional` applies to T3-clinical-alone cells (amended per tier3-stated-threshold DR, ACCEPTED 2026-07-13). Tier 1 / Tier 2 / Co-1 / Co-2 → `stated`; Tier 3 alone does not. A Tier 4–6-only cell is `stated` at its tier's marker from one source up (owner 2026-12-14 (seventh), OD-96; the richness criteria are retired). | high — direct operationalization of T-04 OR clause, amended for the ratified Tier-3 threshold | §2.2/§2.3 |
 | Q2 — Cross-tier convergence encoding | Convergence assessment is a structured property of the synthesis cell (not of individual sources); four statuses: convergent, divergent, single_axis, pending_assessment | high — follows from mission §3 convergence-as-evidence principle | §3.2 |
 | Q3 — Fifth state for divergent evidence? | No. Cell is `stated`; divergence is synthesis metadata via convergence assessment, not a state-machine state. Four states preserved per T-04. | high — separates evidence sufficiency from evidence agreement; T-04 unchanged | §3.3 |
 | Q4 — Co-2 alone as "rich" for `stated` | Yes. Co-2 alone satisfies `stated` per T-04 OR clause. OT professional body CPGs carry sufficient epistemic weight. | high — literal application of T-04 definition | §2.6 |

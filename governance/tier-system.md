@@ -101,7 +101,7 @@ Enshrined by `decisions/DR-2026-07-20-weighted-strength-anchor-model.md` per own
 
 > **AMENDED 2026-10-29** (owner rulings 2026-10-29, third; §5 states the conditions, OR-23 and OR-23b): "This applies only when the source is properly cited in an academic context, i.e. there is a valid academic route to the source." The sentence above holds only for a source that has such a route.
 
-A band grades the strength of a claim; it does not set the cell's state (`governance/evidence-methodology.md` §2.2): T3-clinical alone is `provisional`; T3-grey alone is `pending`.
+A band grades the strength of a claim; it does not set the cell's state (`governance/evidence-methodology.md` §2.2): T3-clinical alone is `provisional`; T3-grey alone is `pending`; T4–T6 alone is `stated`, at the band below (owner answer 2026-12-14 (seventh), OD-96: "Code-only answer is stated.").
 
 Convergence-not-evidence (§3) is retained as the honesty rule for a code-only basis. **Amended 2026-07-21 (owner directive, Option A; `decisions/DR-2026-07-21-evidence-architecture-option-a-execution.md`):** a T4–T6-only determination *is* rendered as **"best practice as currently known"** — best available given that nothing stronger says otherwise — always flagged code-derived with the convergence-not-evidence caveat, never unflagged. This supersedes the prior wording ("never relabelled 'best practice'"): such a claim is now stated-and-flagged, not suppressed and not merely labelled "regulatory floor," when no stronger evidence exists. **Band assignment at determination level:** a cell resting on T4 alone takes `◐`, on T5 or T6 alone `○` (§5).
 

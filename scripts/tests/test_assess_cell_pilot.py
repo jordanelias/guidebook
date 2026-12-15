@@ -7,10 +7,9 @@ existed when they did not; this file makes the claim true).
 
 Branches covered here, each against a synthetic in-memory DB:
   - pure Co-2-only basis  -> stated, tier_basis CO2 (§2.2 condition 3)
-  - pure T6-only, >=3 distinct jurisdictions -> provisional + code_floor_only
-    + regulatory_stratum_only (G1); design_scale population, read off the key (OD-48)
-  - pure T6-only, single jurisdiction -> pending (fails §2.3 jurisdiction
-    distinctness, per the pilot-2 richness fix)
+  - pure T6-only -> stated + code_floor_only + regulatory_stratum_only (G1), from one
+    source up, whatever its jurisdictions (owner 2026-12-14 (seventh), OD-96; F03);
+    design_scale population, read off the key (OD-48)
   - all sources disqualified -> pending + all_sources_disqualified flag (§2.8)
   - UNVERIFIED present -> has_unverified_sources flag set (§2.8; D-0157 vocabulary)
   - not_applicable requires rationale; divergent requires synthesis_approach
@@ -57,7 +56,7 @@ def _default_scope(evidence_type, tier):
 
 
 def synth_db(sources, parameter_id=1, extractions_per_source=1,
-             icf_links=(), gates=(), direction=None, row_lens=({"identity_code": "MOB"},), family=(), icf_family=()):
+             icf_links=(), gates=(), direction="contested", row_lens=({"identity_code": "MOB"},), family=(), icf_family=()):
     """Minimal in-memory schema for determine(): evidence_sources +
     source_value_extractions + evidence_population_match.
 
@@ -233,9 +232,9 @@ def expect(label, cond, detail=""):
 
 
 # ── T-117 (the marker table) and T-056 item 3a (design_scale from the key) ─────────────────────
-# Each case names the defect it goes red on. A T4-T6-only fixture reaches `provisional` only above the
-# section 2.3 richness (one T4, or three VERIFIED T6 in three jurisdictions); below it the cell is
-# `pending` before and after and the case could not go red, so every engine case carries a T4.
+# Each case names the defect it goes red on. Every engine case carries a T4: written when a T4-T6-only fixture
+# reached an answer only above the section 2.3 richness, which F03 removed (a code-only answer is now stated from one
+# source up, OD-96).
 _R = "rise:run ratio"
 
 
@@ -271,7 +270,7 @@ def t117_t056_cases():
     # T117-01: red on the regulatory-only override (a T4-only cell shown ○; owner: "T4 only half circle").
     d = _det([_src(4, "1:12")])
     expect("T117-01: one VERIFIED T4 states the value => ◐ (red: the override gives ○)",
-           d["state"] == "provisional" and d["marker"] == PARTIAL, f"{d['state']} {d['marker']}")
+           d["state"] == "stated" and d["marker"] == PARTIAL, f"{d['state']} {d['marker']}")
     # T117-02: red on band() T5 → PARTIAL (the table: ○ T5, T6).
     expect("T117-02: band(5, national_fw) is ○ (red: ◐)",
            _td.band(5, "national_fw") == EvidenceMarker.WEAK, str(_td.band(5, "national_fw")))
@@ -313,7 +312,7 @@ def t117_t056_cases():
     # T117-06: red on the floor mean over every governing source (OD-59: "its own").
     d = _det([_src(4, "1:20"), _src(6, "1:12")])
     expect("T117-06: T4 states 1:20, T6 states 1:12, lower is better => 5 %, ◐ from the stating T4 "
-           "(red: ○)", d["state"] == "provisional" and d["value_max"] is not None
+           "(red: ○)", d["state"] == "stated" and d["value_max"] is not None
            and abs(d["value_max"] - 5) < 1e-9 and d["marker"] == PARTIAL,
            f"{d['state']} {d['value_max']} {d['marker']}")
     # T117-07: red on an answer being written; and on a refusal naming only the first blocking question.
@@ -359,7 +358,7 @@ def t117_t056_cases():
     # T056-01: red on the G1 line writing `universal` from the stratum (OD-48 "whom it is for").
     d = _det([_src(6, "1:12", jur=j) for j in ("US", "GB", "AU")])
     expect("T056-01: a G1 cell keyed on an identity => population (red: universal)",
-           d["state"] == "provisional" and d["design_scale"] == "population", f"{d['state']} {d['design_scale']}")
+           d["state"] == "stated" and d["design_scale"] == "population", f"{d['state']} {d['design_scale']}")
     # T056-02: red on an anchored cell keyed on an ICF code only reading `population` (it names no group).
     d = determine(synth_db([{"tier": 2, "evidence_type": "co2"}, {"tier": 2, "evidence_type": "co2"}],
                            row_lens=({"icf_code": "d450"},)), 1, {"icf_code": "d450"}, "syn-slug", "t056-02")
@@ -367,6 +366,113 @@ def t117_t056_cases():
            d["state"] in ("stated", "provisional") and d["design_scale"] == "universal",
            f"{d['state']} {d['design_scale']}")
     t117_c10_cases()
+
+
+def batch_e_cases():
+    """PLAN 2026-12-14 batch E: F01 (no direction, no answer), F02 (a thin cell owes a gap), F10 (a figure from a source
+    not in English governs only once translated), F26 (a contradicted figure sets nothing). Each case goes red without
+    its change."""
+    import hashlib
+    import assess_cell as _ac
+    thin_gap_accounts = getattr(_ac, "thin_gap_accounts", lambda d: [])   # F02; absent => the case is red
+    _mm = {"tier": 1, "evidence_type": "clinical", "claimed_value": "1200", "claimed_unit": "mm", "comparator": ">="}
+
+    # F01. Red before: stated with ● and no value, and a gap text sending the reader to the tier ladder.
+    d = determine(synth_db([_mm], direction=None), 1, {"identity_code": "MOB"}, "syn-slug", "f01")
+    cause, remedy = gap_account(d)
+    expect("F01: a numeric cell with no recorded direction => pending, no marker, and its gap names "
+           "set-parameter-direction (red: stated at ● with no value)",
+           d["state"] == "pending" and d["marker"] is None and d["gap_needed"] and d["value_min"] is None
+           and "set-parameter-direction" in remedy and "OD-144" in cause and "qualified to anchor" not in cause,
+           f"{d['state']} {d['marker']} | {cause} | {remedy}")
+    d = determine(synth_db([_mm], direction="higher_is_better"), 1, {"identity_code": "MOB"}, "syn-slug", "f01-ctl")
+    expect("F01 control: the same cell with a direction is stated with its value",
+           d["state"] == "stated" and d["value_min"] == 1200.0, f"{d['state']} {d['value_min']}")
+    d = determine(synth_db([dict(_mm, claim_type="qualitative", claimed_value="wide enough", claimed_unit=None,
+                                 comparator=None)], direction=None), 1, {"identity_code": "MOB"}, "syn-slug", "f01-q")
+    expect("F01 guard: a cell with no numeric claim keeps its state (a direction would not give it a value)",
+           d["state"] == "stated", d["state"])
+
+    # F02. Red before: the thin figures went to the report only, and no gap was owed. One gap per thin figure (the
+    # specification's one gap link cannot hold them), each naming its figure and the connection verb.
+    _ctx = {"identity_code": "MOB", "basis": "context"}
+    d = determine(synth_db([dict(_mm, lenses=(_ctx,)), dict(_mm, lenses=(_ctx,))], direction="higher_is_better"), 1,
+                  {"identity_code": "MOB"}, "syn-slug", "f02")
+    _tg = thin_gap_accounts(d)
+    expect("F02: a cell with two thin figures owes two gaps, one naming each figure and the connection verb",
+           len(d["thin_extractions"]) == 2 and [g[0] for g in _tg] == d["thin_extractions"]
+           and all(f"extraction {g[0]} " in g[1] and "--connection-ref" in g[2] for g in _tg), str(_tg))
+    d = determine(synth_db([_mm], direction="higher_is_better"), 1, {"identity_code": "MOB"}, "syn-slug", "f02-ctl")
+    expect("F02 control: a cell with no thin figure owes no such gap", thin_gap_accounts(d) == [])
+
+    # F10 and F26 need the columns the fixture otherwise omits.
+    def _lang_db(lang, translation=None, status=None, rows=None):
+        c = synth_db(rows or [_mm, dict(_mm, ref_id="REF-EN", claimed_value="900")], direction="higher_is_better")
+        c.executescript("ALTER TABLE evidence_sources ADD COLUMN lang_detected TEXT; "
+                        "ALTER TABLE source_value_extractions ADD COLUMN claim_text TEXT; "
+                        "ALTER TABLE source_value_extractions ADD COLUMN extraction_status TEXT; "
+                        "CREATE TABLE translations (translation_id INTEGER PRIMARY KEY, source_table TEXT, "
+                        "source_column TEXT, source_row_key TEXT, source_sha256 TEXT, target_language TEXT, "
+                        "status TEXT, superseded_by_translation_id INTEGER)")
+        c.execute("UPDATE evidence_sources SET lang_detected = CASE ref_id WHEN 'REF-EN' THEN 'en' ELSE ? END", (lang,))
+        c.execute("UPDATE source_value_extractions SET claim_text = 'Die Breite beträgt mindestens 1200 mm.'")
+        if translation is not None:
+            c.execute("INSERT INTO translations (source_table, source_column, source_row_key, source_sha256, "
+                      "target_language, status) VALUES ('source_value_extractions', 'claim_text', '1', ?, 'EN', ?)",
+                      (hashlib.sha256(translation.encode()).hexdigest(), status))
+        return c
+
+    def _f10(*a):
+        d = determine(_lang_db(*a), 1, {"identity_code": "MOB"}, "syn-slug", "f10")
+        why = next(l["exclusion_reason"] or "" for l in d["links"] if l["extraction_id"] == 1)
+        return d, why
+    _orig = "Die Breite beträgt mindestens 1200 mm."
+    d, why = _f10("de")
+    expect("F10: a German figure with no English translation does not govern; it is excluded, saying so, and the "
+           "English source's figure sets the value (red: the German 1200 mm is shown)",
+           "not yet translated" in why and d["value_min"] == 900.0 and d["excluded_unusable"] == [1],
+           f"{why} {d['value_min']}")
+    d, why = _f10("DE", _orig, "translated")
+    expect("F10: a current machine translation of the present text (status translated) lets the figure govern",
+           why == "" and d["value_min"] == 1200.0, f"{why!r} {d['value_min']}")
+    d, why = _f10("de", "an earlier text", "reviewed")
+    expect("F10: a translation of an earlier text (hash differs) does not count",
+           "not yet translated" in why and d["value_min"] == 900.0, why)
+    d, why = _f10("de", _orig, "requested")
+    expect("F10: an open request is not a translation", "not yet translated" in why, why)
+    d, why = _f10(" En ")
+    expect("F10: a source recorded as English in another letter case needs no translation (F55: 'EN' and 'en' both held)",
+           why == "" and d["value_min"] == 1200.0, f"{why!r} {d['value_min']}")
+    d, why = _f10(None)
+    expect("F10: a source recording no language is excluded, 'language not recorded'",
+           "language not recorded" in why and d["value_min"] == 900.0, why)
+
+    # PR-1 adversarial findings 6, 13, 15. Every figure excluded before use: the gap names that cause and its remedy, not
+    # "conditions, ungraded or skimmed" and add-extraction; and an excluded figure owes no thin gap.
+    for _lg, _want_c, _want_r in (("de", "not yet translated (sources in de)", "request-translation"),
+                                  (None, "whose source records no language", "--field lang_detected")):
+        c = _lang_db(_lg)
+        c.execute("UPDATE evidence_sources SET lang_detected = ?", (_lg,))
+        d = determine(c, 1, {"identity_code": "MOB"}, "syn-slug", "f10-gap")
+        cause, remedy = gap_account(d)
+        expect(f"F10 gap ({_lg or 'no language'}): with every figure excluded before use, the pending cell's gap names "
+               f"that cause and its remedy (red: 'none supplies a value ... add-extraction')",
+               d["state"] == "pending" and "2 " + _want_c in cause and _want_r in remedy
+               and "add-extraction" not in remedy and "ungraded" not in cause, f"{cause} | {remedy}")
+    c = _lang_db("de", rows=[dict(_mm, lenses=(_ctx,)), dict(_mm, ref_id="REF-EN", claimed_value="900", lenses=(_ctx,))])
+    d = determine(c, 1, {"identity_code": "MOB"}, "syn-slug", "f15")
+    expect("F15: a thin figure excluded as untranslated owes no thin gap; the English thin figure still owes one "
+           "(red: both filed)", sorted(d["thin_extractions"]) == [1, 2] and [g[0] for g in thin_gap_accounts(d)] == [2],
+           f"{d['thin_extractions']} {[g[0] for g in thin_gap_accounts(d)]}")
+
+    # F26. Red before: a figure a second reader rejected still set the value.
+    c = _lang_db("en")
+    c.execute("UPDATE source_value_extractions SET extraction_status = 'contradicted' WHERE extraction_id = 1")
+    d = determine(c, 1, {"identity_code": "MOB"}, "syn-slug", "f26")
+    why = next(l["exclusion_reason"] or "" for l in d["links"] if l["extraction_id"] == 1)
+    expect("F26: a contradicted figure is excluded with its reason and sets nothing (red: its 1200 mm is shown)",
+           "contradicted" in why and d["value_min"] == 900.0 and "REF-SYN-000" not in d["governing_refs"],
+           f"{why} {d['value_min']} {d['governing_refs']}")
 
 
 def t117_c10_cases():
@@ -454,80 +560,34 @@ def main():
     expect("Co-2-only => stated", d["state"] == "stated", d["state"])
     expect("Co-2-only tier_basis == CO2", d["tier_basis"] == "CO2", d["tier_basis"])
 
-    # 2. T6-only, 3 distinct jurisdictions -> provisional + cfo + rso + universal
+    # 2. T6-only, 3 distinct jurisdictions -> stated + cfo + rso (owner 2026-12-14 (seventh), OD-96)
     d = determine(synth_db([{"tier": 6, "evidence_type": "code", "jurisdiction": j}
                             for j in ("US", "GB", "AU")]),
                   1, {"identity_code": "MOB"}, "syn-slug", "t6-only")
-    expect("T6-only(3 jur) => provisional", d["state"] == "provisional", d["state"])
+    expect("T6-only(3 jur) => stated (OD-96: 'Code-only answer is stated')", d["state"] == "stated", d["state"])
     expect("T6-only => code_floor_only=1", d["code_floor_only"] == 1)
     expect("T6-only => regulatory_stratum_only=1", d["regulatory_stratum_only"] == 1)
     # T-056 item 3a (OD-48, "whom it is for"): the scale is read off the key, and this cell names MOB.
     expect("T6-only keyed on an identity => design_scale population", d["design_scale"] == "population")
-    expect("T6-only never stated", d["state"] != "stated")
+    expect("T6-only is never ● (the weaker grade is its marker, not its state)", d["marker"] != FULL, d["marker"])
 
-    # 3. T6-only, one jurisdiction x3 -> pending (jurisdiction distinctness)
-    d = determine(synth_db([{"tier": 6, "evidence_type": "code", "jurisdiction": "US"}
-                            for _ in range(3)], row_lens=({"identity_code": "DEM"},)),
-                  1, {"identity_code": "DEM"}, "syn-slug", "t6-mono")
-    expect("T6-only(1 jur) => pending", d["state"] == "pending", d["state"])
-
-    # 3b-3d. jurisdiction distinctness must be NORMALISED before counting (audit
-    # Task 4, fixed 2026-09-10). Uses tier 5 (national_fw), never tier 4: a T4
-    # source is "rich" the moment it is present, unconditionally on
-    # jurisdiction (§2.3's first clause), which would hide exactly the bug
-    # being tested here. Two T4-5 sources with >=2 distinct jurisdictions is
-    # the smallest branch that isolates the jurisdiction-distinctness rule.
-
-    # 3b. ("US", None) -- a MISSING jurisdiction is not "one more jurisdiction".
-    # Before the fix, {"US", None} counted as 2 distinct values -> wrongly rich.
-    d = determine(synth_db([{"tier": 5, "evidence_type": "national_fw", "jurisdiction": "US"},
-                            {"tier": 5, "evidence_type": "national_fw", "jurisdiction": None}]),
-                  1, {"identity_code": "MOB"}, "syn-slug", "t45-us-and-none")
-    expect("T4-5(US, None) => NOT rich (None does not count as a jurisdiction)",
-          d["state"] != "provisional", d["state"])
-
-    # 3c. ("US","us","US ") -- case and whitespace variants of ONE jurisdiction.
-    # Before the fix this set had 3 raw members -> wrongly rich.
-    d = determine(synth_db([{"tier": 5, "evidence_type": "national_fw", "jurisdiction": j}
-                            for j in ("US", "us", "US ")]),
-                  1, {"identity_code": "MOB"}, "syn-slug", "t45-case-whitespace")
-    expect("T4-5(US/us/US ) => NOT rich (one jurisdiction, not three)",
-          d["state"] != "provisional", d["state"])
-
-    # 3d. ("US","CA") -- genuinely two distinct jurisdictions -> rich, as control.
-    d = determine(synth_db([{"tier": 5, "evidence_type": "national_fw", "jurisdiction": j}
-                            for j in ("US", "CA")]),
-                  1, {"identity_code": "MOB"}, "syn-slug", "t45-two-distinct")
-    expect("T4-5(US, CA) => rich (two genuinely distinct jurisdictions)",
-          d["state"] == "provisional", d["state"])
-    expect("T4-5(US, CA) floor claim is weak even though its sources' own band is partial "
-           "(the row's CHECK pins a regulatory-stratum-only cell at weak)",
-           d["regulatory_stratum_only"] == 1 and d["marker"] == WEAK, f"{d['marker']}")
-
-    # 3e. ("US","US-CA") -- OD-04: a sub-national code counts toward its country, read from
-    # base_jurisdictions.parent_code. One jurisdiction, not two; and with the table absent the
-    # engine is unchanged (the same two sources count as two, as in 3d).
-    def _with_registry(c, rows):
-        c.execute("CREATE TABLE base_jurisdictions (jurisdiction_code TEXT PRIMARY KEY, "
-                  "kind TEXT, parent_code TEXT)")
-        c.executemany("INSERT INTO base_jurisdictions VALUES (?,?,?)", rows)
-        return c
-    _reg = [("US", "country", None), ("CA", "country", None), ("US-CA", "sub-national", "US")]
-    d = determine(_with_registry(synth_db([{"tier": 5, "evidence_type": "national_fw",
-                                            "jurisdiction": j} for j in ("US", "US-CA")]), _reg),
-                  1, {"identity_code": "MOB"}, "syn-slug", "t45-sub-national")
-    expect("T4-5(US, US-CA) => NOT rich (a sub-national code counts toward its country)",
-           d["state"] != "provisional", d["state"])
-    d = determine(_with_registry(synth_db([{"tier": 5, "evidence_type": "national_fw",
-                                            "jurisdiction": j} for j in ("US-CA", "CA")]), _reg),
-                  1, {"identity_code": "MOB"}, "syn-slug", "t45-sub-national-control")
-    expect("T4-5(US-CA, CA) => rich (two countries, one reached through its sub-national code)",
-           d["state"] == "provisional", d["state"])
-    d = determine(synth_db([{"tier": 5, "evidence_type": "national_fw", "jurisdiction": j}
-                            for j in ("US", "US-CA")]),
-                  1, {"identity_code": "MOB"}, "syn-slug", "t45-no-registry")
-    expect("T4-5(US, US-CA) with no registry table => rich (unchanged: the engine splits no strings)",
-           d["state"] == "provisional", d["state"])
+    # 3. F03 (PLAN 2026-12-14; OD-153 "never hidden until two agree"; OD-96): ONE code source gives its value at its
+    # tier's marker, stated. Red before F03: below the section 2.3 richness the cell was `pending`, no value, no marker.
+    for _jurs in (("US",), ("US", "US", "US"), ("US", None)):
+        d = determine(synth_db([{"tier": 6, "evidence_type": "code", "jurisdiction": j, "claimed_value": "1:12",
+                                 "claimed_unit": _R, "comparator": "<="} for j in _jurs],
+                               direction="lower_is_better", row_lens=({"identity_code": "DEM"},)),
+                      1, {"identity_code": "DEM"}, "syn-slug", "f03-one-jurisdiction")
+        expect(f"F03: T6 code(s) from jurisdictions {_jurs} => stated, the value shown at ○ (red: pending, no value)",
+               d["state"] == "stated" and d["marker"] == WEAK and d["value_max"] is not None
+               and d["gap_needed"] is False, f"{d['state']} {d['marker']} {d['value_max']}")
+    d = determine(synth_db([{"tier": 5, "evidence_type": "national_fw", "jurisdiction": "US", "claimed_value": "1:12",
+                             "claimed_unit": _R, "comparator": "<="}], direction="lower_is_better"),
+                  1, {"identity_code": "MOB"}, "syn-slug", "f03-one-t5")
+    expect("F03: one T5 source => stated at ○ (red: pending)", d["state"] == "stated" and d["marker"] == WEAK,
+           f"{d['state']} {d['marker']}")
+    d = determine(synth_db([{"tier": 3, "evidence_type": "grey"}]), 1, {"identity_code": "MOB"}, "syn-slug", "f03-grey")
+    expect("F03 guard: grey alone is unchanged, pending (OD-97 is not answered)", d["state"] == "pending", d["state"])
 
     # 4. All sources disqualified -> pending + flag (§2.8)
     d = determine(synth_db([{"tier": 1, "evidence_type": "clinical",
@@ -986,8 +1046,8 @@ def main():
         _mixed = str(exc)
     expect("THIN: one thin source beside named ones stating the same value differs in marker, which is OD-92's refusal",
            _mixed is not None and "OD-92" in _mixed, str(_mixed)[:200])
-    d = determine(synth_db([{"tier": 6, "evidence_type": "code", "jurisdiction": "US"}
-                            for _ in range(3)]), 1, {"identity_code": "MOB"}, "syn-slug", "marker-pending")
+    d = determine(synth_db([{"tier": 3, "evidence_type": "grey"}]), 1, {"identity_code": "MOB"}, "syn-slug",
+                  "marker-pending")
     expect("MARKER: a pending cell carries none", d["state"] == "pending" and d["marker"] is None,
            f"{d['state']} {d['marker']}")
     d = determine(synth_db(_t6 + _find), 1, {"identity_code": "MOB"}, "syn-slug", "marker-proxy")
@@ -1085,7 +1145,7 @@ def main():
     # parameter that is neither skimmed nor `absent`; a `tested_at` edge and an edge to a label
     # confirm nothing; an unverified confirmer lends only the weak band.
     def _proxy_cell(relation="confirms", which=slice(None), codes=_t6, to_label=False, confirmer="",
-                    finding=_find, confirmers_from=("REF-FIND-1",), proxy=1, direction=None):
+                    finding=_find, confirmers_from=("REF-FIND-1",), proxy=1, direction="contested"):
         c = synth_db(codes + [dict(f, extraction_method="full") for f in finding],
                      direction=direction)
         c.executescript("CREATE TABLE extraction_relations (relation_id INTEGER PRIMARY KEY "
@@ -1416,7 +1476,9 @@ def main():
     # Fractions (an inch is 25.4 mm by the 1959 agreement, a foot twelve inches, a centimetre 10 mm, a metre 1000 mm; 1:12 is
     # 100/12 percent); WHICH units exist is read from the table, and a unit with no pinned definition fails.
     _PIN = {"mm": Fraction(1), "cm": Fraction(10), "m": Fraction(1000), "in": Fraction(254, 10), "ft": Fraction(3048, 10),
-            "%": Fraction(1), "rise:run ratio": Fraction(100)}
+            "%": Fraction(1), "rise:run ratio": Fraction(100),
+            # migration 174 (F27): each the only unit, so the canonical one, of its kind
+            "N": Fraction(1), "s": Fraction(1), "dB": Fraction(1), "points": Fraction(1)}
     _PIN_READ = [("30", "in", Fraction(762)), ("1", "ft", Fraction(3048, 10)), ("1", "cm", Fraction(10)), ("1", "m", Fraction(1000)),
                  ("1:12", "rise:run ratio", Fraction(100, 12)), ("1:20", "rise:run ratio", Fraction(5)), ("5", "%", Fraction(5))]
 
@@ -2282,6 +2344,7 @@ def main():
         shutil.rmtree(_tmp, ignore_errors=True)
 
     t117_t056_cases()
+    batch_e_cases()
 
     if FAILED:
         print(f"\nFAIL: {len(FAILED)} test(s): {FAILED}")

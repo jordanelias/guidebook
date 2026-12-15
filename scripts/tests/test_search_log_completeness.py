@@ -227,6 +227,59 @@ try:
     rc, out = audit(written, session=stem)
     record("E02", "and PASSes once db.py log-search records it",
            rc == 0 and "VERDICT: PASS" in out, out)
+    # ── C: what a search found is read from what it found (premise check F41, F42) ──
+    # A search that found results and admitted none was screened, not "examined, empty"; a search whose query failed
+    # (`query_shape_failure`, `wrong_index`) has not searched its pair, which stays owed in cell-status and in
+    # v_coverage_priority (OD-138 (4)). Written by db.log_search on the copy, in-process.
+    os.environ["GUIDEBOOK_DB_PATH"] = str(DB)
+    os.environ["GUIDEBOOK_RETRIEVAL_LOG"] = str(LOGROOT)
+    import db                                                            # noqa: E402
+    c = sqlite3.connect(DB)
+    PID = c.execute("SELECT parameter_id FROM base_parameters WHERE status='active' AND parameter_id NOT IN "
+                    "(SELECT parameter_id FROM search_executions WHERE parameter_id IS NOT NULL) "
+                    "ORDER BY parameter_id LIMIT 1").fetchone()[0]
+    LANG, JUR = c.execute("SELECT language, jurisdiction FROM v_research_scope WHERE jurisdiction IN "
+                          "(SELECT jurisdiction_code FROM base_jurisdictions) ORDER BY 1, 2 LIMIT 1").fetchone()
+    VIEW_PAIR = c.execute("SELECT language, jurisdiction FROM v_coverage_priority WHERE slug=? AND jurisdiction IN "
+                          "(SELECT jurisdiction_code FROM base_jurisdictions) ORDER BY 1, 2 LIMIT 1", (SLUG,)).fetchone()
+    c.close()
+    kw = dict(engine="manual", depth_method="scoping", session=S, prior_expectation="test fixture: no expectation")
+    screened = db.log_search(None, LANG, "C fixture: found two, admitted none", parameter_id=PID, jurisdiction=JUR,
+                             results_found=2, results_screened=2, **kw)
+    failed = db.log_search(None, LANG, "C fixture: the query was malformed", parameter_id=PID, jurisdiction=JUR,
+                           results_found=0, absence_class="query_shape_failure", **kw)
+    empty = db.log_search(None, LANG, "C fixture: ran and found nothing", parameter_id=PID, jurisdiction=JUR,
+                          results_found=0, absence_class="genuine_absence", **kw)
+    r = db.cell_status(PID)["stages"]["research"]
+    record("C01", "cell-status reads a search that found results and admitted none as held (screened), not examined, empty",
+           screened in r["held"] and screened in r.get("found_none_admitted", []) and screened not in r["examined_empty"], r)
+    record("C02", "a query_shape_failure search is owed, never examined, empty",
+           failed in r["owed"].get("searches_failed", []) and failed not in r["examined_empty"], r)
+    record("C03", "a search that ran and found nothing is examined, empty", empty in r["examined_empty"], r)
+    COVER = {"v_coverage_language": "", "v_coverage_jurisdiction": "", "v_coverage_branch": "",
+             "v_coverage_lens": " AND searches > 0"}
+
+    def cover():
+        cx = sqlite3.connect(DB)
+        try:
+            return {v: sorted(map(repr, cx.execute(f"SELECT * FROM {v} WHERE slug=?{w}", (SLUG,)).fetchall())) for v, w in COVER.items()}
+        finally:
+            cx.close()
+    before = cover()
+    only_failed = db.log_search(SLUG, VIEW_PAIR[0], "C fixture: wrong index for this pair", jurisdiction=VIEW_PAIR[1],
+                                results_found=0, absence_class="wrong_index", **kw)
+    after = cover()
+    record("C05", "a failed search (wrong_index) is counted as a search by none of v_coverage_language, _jurisdiction, "
+           "_branch and _lens, as v_coverage_priority already reads it (PR-1 adversarial finding 12; migration 176)",
+           before == after, {v: (before[v][:3], after[v][:3]) for v in COVER if before[v] != after[v]})
+    c = sqlite3.connect(DB)
+    still = c.execute("SELECT COUNT(*) FROM v_coverage_priority WHERE slug=? AND language=? AND jurisdiction=?",
+                      (SLUG, *VIEW_PAIR)).fetchone()[0]
+    c.close()
+    cov = db.get_coverage_completeness(SLUG)
+    record("C04", "a pair whose only search failed (wrong_index) stays unsearched in v_coverage_priority and in coverage",
+           still == 1 and list(VIEW_PAIR) in cov["pairs_unsearched"]
+           and cov["pairs_searched"] + len(cov["pairs_unsearched"]) == cov["pairs_required"], (still, only_failed, cov))
 finally:
     shutil.rmtree(TMP, ignore_errors=True)
 

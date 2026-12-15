@@ -1311,6 +1311,12 @@ def _reread_flagged(conn, parameter_id: int) -> list:
             if r["route"] == "reread"]
 
 
+# A logged search that RAN its query: not deferred, and not classed as a failed query (premise check F42; OD-138 (4)).
+# Only `genuine_absence` and an unclassed row count; `query_shape_failure` and `wrong_index` searched nothing. The same
+# predicate is in v_coverage_priority (migration 173), which coverage --slug reads beside it.
+_SEARCH_RAN = "(se.deferred_reason IS NULL AND COALESCE(se.absence_class, 'genuine_absence') = 'genuine_absence')"
+
+
 def cell_status(parameter_id: int, identity: str = None, icf: str = None, needs: str = None,
                 jurisdiction: str = None, language: str = None) -> dict:
     """Where one cell stands, stage by stage, read from the tables and nothing else (T-034).
@@ -1360,18 +1366,24 @@ def cell_status(parameter_id: int, identity: str = None, icf: str = None, needs:
                 "ON b.jurisdiction_code = se.jurisdiction WHERE " + sfilter)
         searched = {(r[0], r[1]) for r in conn.execute(
             f"SELECT UPPER(se.language), {pj} FROM search_executions se LEFT JOIN base_jurisdictions b "
-            f"ON b.jurisdiction_code = se.jurisdiction WHERE {sfilter} AND se.deferred_reason IS NULL", sargs)}
+            f"ON b.jurisdiction_code = se.jurisdiction WHERE {sfilter} AND {_SEARCH_RAN}", sargs)}
         pairs = [dict(r) for r in conn.execute("SELECT language, jurisdiction, role, scope_status FROM lang_jur_map "
                                                "ORDER BY language, jurisdiction")
                  if (not jurisdiction or r["jurisdiction"] == jurisdiction) and (not lang or r["language"] == lang)]
         unsearched = [p for p in pairs if (p["language"], p["jurisdiction"]) not in searched]
+        # A search that found results holds them, screened, whether or not one was admitted; only a search that ran and
+        # found nothing is examined and empty; one whose query failed searched nothing and is owed (premise check F41,
+        # F42; OD-138 (4)). `found_none_admitted` is the part of `held` whose results were screened and none admitted.
+        found = " AND (se.results_found > 0 OR se.results_admitted > 0)"
         research = {
-            "held": ids(base + " AND se.deferred_reason IS NULL AND COALESCE(se.results_admitted, 0) > 0", *sargs),
-            "examined_empty": ids(base + " AND se.deferred_reason IS NULL AND COALESCE(se.results_admitted, 0) = 0", *sargs),
+            "held": ids(base + f" AND {_SEARCH_RAN}" + found, *sargs),
+            "found_none_admitted": ids(base + f" AND {_SEARCH_RAN}" + found + " AND se.results_admitted = 0", *sargs),
+            "examined_empty": ids(base + f" AND {_SEARCH_RAN} AND se.results_found = 0 AND se.results_admitted = 0", *sargs),
             "never_examined": {"deferred_searches": ids(base + " AND se.deferred_reason IS NOT NULL", *sargs),
                                "pairs_scoped_out": [f"{p['language']}/{p['jurisdiction']}" for p in unsearched
                                                     if p["scope_status"] == "scoped-out"]},
-            "owed": {"pairs_in_scope": [f"{p['language']}/{p['jurisdiction']}" for p in unsearched
+            "owed": {"searches_failed": ids(base + " AND se.deferred_reason IS NULL AND NOT " + _SEARCH_RAN, *sargs),
+                     "pairs_in_scope": [f"{p['language']}/{p['jurisdiction']}" for p in unsearched
                                         if p["scope_status"] == "in-scope"],
                      "scope_unrecorded": [f"{p['language']}/{p['jurisdiction']}" for p in unsearched
                                           if p["scope_status"] is None]}}
@@ -1398,9 +1410,23 @@ def cell_status(parameter_id: int, identity: str = None, icf: str = None, needs:
             _kept = set(ids(f"SELECT DISTINCT ref_id FROM source_value_extractions WHERE extraction_id IN ({qs})", *extractions))
             evidence["held"] = [r for r in evidence["held"] if r in _kept]
             evidence["not_narrowed"] = ["examined_empty", "never_examined", "owed"]
+        # the figures of the cell whose claim_text is owed or due an English translation at judgment (premise check F10,
+        # the cell-status half; OD-145 "Translate first, then judge"); a request into another language is not judgment's
+        _cell, _en = {str(x) for x in extractions}, _check_language(conn, "EN", "cell-status")
         judgment = {"held": extractions, "examined_empty": [], "never_examined": [],
                     "owed": {"open_follow_ups": ids(f"SELECT follow_up_id FROM extraction_follow_ups WHERE resolved_at "
-                                                    f"IS NULL AND extraction_id IN ({qs}) ORDER BY follow_up_id", *extractions)}}
+                                                    f"IS NULL AND extraction_id IN ({qs}) ORDER BY follow_up_id", *extractions),
+                             "translations_due": sorted({int(t["source_row_key"]) for t in translations_due("judgment")
+                                                         if t["source_table"] == "source_value_extractions"
+                                                         and t["source_column"] == "claim_text"
+                                                         and t["target_language"] == _en and t["source_row_key"] in _cell}),
+                             # the figures the engine excludes because their source records no language
+                             # (assess_cell.unusable_figures): owed `amend-source --field lang_detected`, read from the
+                             # bytes, before any translation can be asked for (PR-1 adversarial finding 7)
+                             "languages_unrecorded": ids(
+                                 "SELECT x.extraction_id FROM source_value_extractions x JOIN evidence_sources s USING "
+                                 f"(ref_id) WHERE x.extraction_id IN ({qs}) AND TRIM(COALESCE(s.lang_detected, '')) = '' "
+                                 "ORDER BY x.extraction_id", *extractions)}}
         # ---- synthesis: what weighs these figures together, and the gaps still open on the parameter -------
         synthesis = {"held": {"conflicts": ids("SELECT conflict_id FROM conflicts WHERE parameter_id = ? ORDER BY conflict_id", parameter_id),
                               "connections": ids("SELECT DISTINCT ct.con_id FROM connection_targets ct JOIN connections c USING (con_id) "
@@ -1477,7 +1503,7 @@ def get_coverage_completeness(slug: str) -> dict:
         searched = conn.execute(
             "SELECT COUNT(*) AS n FROM v_research_scope v WHERE EXISTS (SELECT 1 FROM "
             "search_executions se LEFT JOIN base_jurisdictions b "
-            "ON b.jurisdiction_code = se.jurisdiction WHERE se.slug=? AND se.deferred_reason IS NULL "
+            f"ON b.jurisdiction_code = se.jurisdiction WHERE se.slug=? AND {_SEARCH_RAN} "
             "AND COALESCE(b.parent_code, se.jurisdiction) = v.jurisdiction "
             "AND UPPER(se.language) = v.language)", [slug]).fetchone()["n"]
         # A search is a search whatever its spelling: the log holds `en` beside `EN`.
@@ -1532,37 +1558,58 @@ def next_conf_id() -> str:
     return f"CONF-{int(row['conflict_id'].split('-')[1]) + 1:04d}"
 
 
+_CONFLICT_SIDES = ("a", "b")
+
+
 def insert_conflict(data: dict, session: str, dry_run: bool = False) -> str:
-    # THE PAIR IS UNORDERED, so the writer orders it (rule 8: derive what the machine can)
-    # and refuses only what no order can fix: a population against itself (the CHECK's bare
-    # `pop_a < pop_b` reached the operator as a traceback on 2026-11-06).
-    a, b = data.get("pop_a"), data.get("pop_b")
-    # EACH POPULATION IS CHECKED UNDER THE FLAG THE OPERATOR TYPED, BEFORE THE PAIR IS SORTED:
-    # sorting first made an unknown --pop-a surface as "pop_b" (R3-14). `ALL` is a row of the
-    # identity registry and still not a population -- JUDGEMENT, named: its own display_name
-    # calls it a scope marker, and a conflict between "everyone" and someone is no conflict.
+    """Record that two groups pull one parameter in opposite directions (the conflict mapper's row).
+
+    EACH SIDE IS A GROUP IN THE THREE DISABILITY LENSES (owner ruling 2026-08-28: identity, ICF, access need; D-0182 at
+    least one; migration 174, premise check F53): `identity_code_a`, `icf_code_a`, `needs_code_a` and the same for
+    `_b`, from `--identity-a/--icf-a/--needs-a` and `-b`. Each code is checked under the flag the operator typed, before
+    the sides are ordered (R3-14). `ALL` is not an identity (OD-31: a scope marker): a side not restricted by identity
+    names its ICF code or access need and leaves the identity blank. THE PAIR IS UNORDERED, so the writer orders the two
+    sides (rule 8: derive what the machine can; the table's CHECK holds the order) and refuses only what no order can
+    fix: a side against itself."""
+    data = dict(data)
     if not (data.get("domain") or "").strip():
         raise Refusal("--domain is blank: name the parameter's domain in the skill's own words "
                       "(prose label; the key is --parameter-id). Nothing was written.")
+    sides = {}
     with connect(readonly=True) as _c:
-        for flag, col, code in (("--pop-a", "pop_a", a), ("--pop-b", "pop_b", b)):
-            if code == "ALL":
-                _dn = _c.execute("SELECT display_name FROM base_taxonomy_identity "
-                                 "WHERE identity_code='ALL'").fetchone()
-                raise Refusal(f"{flag} ALL is a scope marker, not a population"
-                              + (f" (base_taxonomy_identity says: {_dn[0]!r})" if _dn else "")
-                              + ": a conflict is between two populations. Name one. Nothing was written.")
-            if code:
-                dbcore.fk_declared(_c, "conflicts", col, code, f"add-conflict {flag}",
-                                   remedy="SELECT identity_code, display_name FROM base_taxonomy_identity")
-    if a and b:
-        if a == b:
-            raise Refusal(f"--pop-a and --pop-b are both {a}: a conflict is between two "
-                          f"populations, not one and itself. Nothing was written.")
-        data["pop_a"], data["pop_b"] = sorted((a, b))
+        for side in _CONFLICT_SIDES:
+            codes = []
+            for col in _LENS_COLUMNS:
+                code = (data.pop(f"{col}_{side}", None) or "").strip() or None
+                flag = f"--{col.split('_')[0]}-{side}"
+                if code == dbcore.SCOPE_MARKER_IDENTITY and col == "identity_code":
+                    _dn = _c.execute("SELECT display_name FROM base_taxonomy_identity WHERE identity_code=?",
+                                     (code,)).fetchone()
+                    raise Refusal(f"{flag} {code} is a scope marker, not a group"
+                                  + (f" (base_taxonomy_identity says: {_dn[0]!r})" if _dn else "")
+                                  + ": a conflict is between two groups (OD-31). A side not restricted by identity "
+                                    f"names its ICF code or access need (--icf-{side}, --needs-{side}) and leaves "
+                                    f"{flag} out. Nothing was written.")
+                if code is not None:
+                    try:
+                        _require_lens_code(_c, col, code)
+                    except Refusal as exc:
+                        raise Refusal(f"add-conflict {flag}: {exc} List the codes: SELECT * FROM "
+                                      f"{_LENS_COLUMNS[col][0]}. Nothing was written.") from None
+                codes.append(code)
+            if not any(codes):
+                raise Refusal(f"side {side} names no group: give at least one of --identity-{side}, --icf-{side} and "
+                              f"--needs-{side} (the three disability lenses, owner ruling 2026-08-28; at least one, "
+                              f"D-0182). Nothing was written.")
+            sides[side] = tuple(codes)
+    if sides["a"] == sides["b"]:
+        raise Refusal(f"the two sides name the same group ({', '.join(c for c in sides['a'] if c)}): a conflict is "
+                      f"between two groups, not one and itself. Nothing was written.")
+    for side, codes in zip(_CONFLICT_SIDES, sorted(sides.values(), key=lambda t: tuple(c or "" for c in t))):
+        data.update({f"{col}_{side}": code for col, code in zip(_LENS_COLUMNS, codes)})
     if data.get("parameter_id") is None:
         raise Refusal("--parameter-id is required: a conflict is keyed on the parameter the two "
-                      "populations pull in opposite directions on (base_parameters.parameter_id; "
+                      "groups pull in opposite directions on (base_parameters.parameter_id; "
                       "migration 122). The domain label describes it; the key joins it.")
     row = {**data, **audit(session)}
     with connect(dry_run) as conn:
@@ -1579,18 +1626,19 @@ def insert_conflict(data: dict, session: str, dry_run: bool = False) -> str:
         dbcore.check_declared(conn, "conflicts", "status", data.get("status"),
                               "insert_conflict")
         # gap_id and parameter_id are foreign keys (migration 121): refused by name, not left
-        # to SQLite's bare constraint failure. pop_a/pop_b were checked above, before the sort.
+        # to SQLite's bare constraint failure. The lens codes were checked above, before the sort.
         for col in ("gap_id", "parameter_id"):
             dbcore.fk_declared(conn, "conflicts", col, data.get(col), f"add-conflict {col}")
+        _keys = [f"{col}_{side}" for side in _CONFLICT_SIDES for col in _LENS_COLUMNS]
         _held = conn.execute(
-            "SELECT conflict_id FROM conflicts WHERE parameter_id=? AND pop_a=? AND pop_b=?",
-            (data["parameter_id"], data["pop_a"], data["pop_b"])).fetchone()
+            "SELECT conflict_id FROM conflicts WHERE parameter_id=? AND "
+            + " AND ".join(f"{k} IS ?" for k in _keys),
+            (data["parameter_id"], *(data[k] for k in _keys))).fetchone()
         if _held:
-            # idx_conflicts_dedup (migration 122) says the same in SQLite's words.
-            raise Refusal(f"{_held[0]} already records the conflict between {data['pop_a']} and "
-                          f"{data['pop_b']} on parameter {data['parameter_id']}. Update it "
-                          f"(db.py update-conflict); one conflict per parameter and pair. "
-                          f"Nothing was written.")
+            # idx_conflicts_dedup (migration 174) says the same in SQLite's words.
+            raise Refusal(f"{_held[0]} already records the conflict between these two groups on parameter "
+                          f"{data['parameter_id']}. Update it (db.py update-conflict); one conflict per parameter "
+                          f"and pair. Nothing was written.")
         cols = ", ".join(row)
         ph   = ", ".join(["?"] * len(row))
         conn.execute(f"INSERT INTO conflicts ({cols}) VALUES ({ph})", list(row.values()))
@@ -1798,7 +1846,8 @@ def main():
     p_cand.add_argument("--locator-status")
     p_cand.add_argument("--tier-guess", type=int)
     p_cand.add_argument("--harm-finding", type=int, default=0, choices=[0, 1])
-    p_cand.add_argument("--why-not-admitted")
+    p_cand.add_argument("--why-not-admitted",
+                        help="Why it was set aside; required with --disposition OUT-OF-SCOPE or EXHAUSTED (OM-11:8)")
     p_cand.add_argument("--notes")
     # RC1 (DR-2026-09-26 2.2c/d). The path of the payload the candidate appeared
     # in -- or a tracked file under transcripts/, for a route that was never
@@ -1900,13 +1949,17 @@ def main():
     p_cs = sub.add_parser("correct-source",
                           help="Rewrite bibliographic fields FROM THE LOGGED PAYLOAD")
     p_cs.add_argument("--ref-id", required=True)
-    p_cs.add_argument("--field", action="append", required=True, dest="fields",
+    p_cs.add_argument("--contributor", action="append", dest="contributors",
+                      help="Repeatable, 'Last|Given' or 'corp|Name': a co-researcher the source credits as a "
+                           "contributor (owner 2026-12-14, \"Co-researchers as per academia\"). Refused unless the "
+                           "name occurs in the bytes logged for the source")
+    p_cs.add_argument("--field", action="append", dest="fields",
                       # DERIVED from _CORRECTABLE (rule 8). The list here was typed, and
                       # named seven fields while the writer accepted ten (2026-11-06).
                       help="Repeatable. One of: authors, " + ", ".join(sorted(_CORRECTABLE))
                            + ". There is NO flag for the VALUE — it comes from the payload.")
-    p_cs.add_argument("--log-session", required=True,
-                      help="retrieval-log session holding the payload to read")
+    p_cs.add_argument("--log-session",
+                      help="retrieval-log session holding the payload to read (needed with --field)")
     p_cs.add_argument("--session", required=True)
     p_cs.add_argument("--dry-run", action="store_true")
 
@@ -2071,6 +2124,9 @@ def main():
                       action="store_true",
                       help="Empty a stale suggested_slug (not with REHOME). The cleared "
                            "value is recorded in the RESOLVED line.")
+    p_rc.add_argument("--why-not-admitted", dest="why_not_admitted",
+                      help="REQUIRED with --disposition OUT-OF-SCOPE or EXHAUSTED unless the candidate already "
+                           "records one: why it was set aside (F45)")
     p_rc.add_argument("--session", required=True)
     p_rc.add_argument("--dry-run", action="store_true")
 
@@ -2644,7 +2700,7 @@ def main():
     p_alp.add_argument("--dry-run", action="store_true")
 
     p_sps = sub.add_parser("set-pair-scope",
-                           help="Set scope_status of a held lang_jur_map pair after checking the ledger entry that records the answer (the entry is checked and printed, not stored: the table has no column for it)")
+                           help="Set scope_status of a held lang_jur_map pair after checking the ledger entry that records the answer (the entry is checked, printed and stored in lang_jur_map.scope_approval_ref; pairs scoped before migration 173 hold NULL there)")
     p_sps.add_argument("--language", required=True)
     p_sps.add_argument("--jurisdiction", required=True)
     p_sps.add_argument("--scope-status", dest="scope_status", required=True,
@@ -2748,10 +2804,7 @@ def main():
     p_icf.add_argument("--icf-code", dest="icf_code", required=True,
                        help="b/d/e/s + digits, optionally a range (d450, b1342, "
                             "d310–d329). `component` and `is_range` are DERIVED from it")
-    p_icf.add_argument("--title", help="the classification's own wording. Needs a source")
-    p_icf.add_argument("--title-source", dest="title_source",
-                       help="the document stating the title — weaker than a payload, and "
-                            "meant to read as weaker")
+    p_icf.add_argument("--title", help="the classification's own wording. Needs --title-payload")
     p_icf.add_argument("--title-payload", dest="title_payload",
                        help="path under retrieval-log/ whose BYTES contain --title. ONLY "
                             "this makes the title verified rather than recorded")
@@ -2764,7 +2817,6 @@ def main():
         help="Name a seeded ICF code (GAP-ICF-TITLES); refuses to overwrite a title")
     p_sit.add_argument("--icf-code", dest="icf_code", required=True)
     p_sit.add_argument("--title", required=True)
-    p_sit.add_argument("--title-source", dest="title_source")
     p_sit.add_argument("--title-payload", dest="title_payload",
                        help="path under retrieval-log/ whose BYTES contain --title")
     p_sit.add_argument("--session", required=True)
@@ -3531,10 +3583,12 @@ def main():
     p_aconf.add_argument("--domain", required=True,
                          help="the skill's domain label for the parameter (prose; the key "
                               "is --parameter-id)")
-    p_aconf.add_argument("--pop-a", required=True,
-                         help="base_taxonomy_identity.identity_code; the pair is ordered by "
-                              "the writer, in either order")
-    p_aconf.add_argument("--pop-b", required=True, help="the other identity_code")
+    # Each side is a group in the three disability lenses (owner 2026-08-28), at least one per side (D-0182);
+    # the writer orders the two sides, so either order is accepted.
+    for _side in _CONFLICT_SIDES:
+        p_aconf.add_argument(f"--identity-{_side}", help=f"side {_side}: base_taxonomy_identity.identity_code")
+        p_aconf.add_argument(f"--icf-{_side}", help=f"side {_side}: base_icf.icf_code")
+        p_aconf.add_argument(f"--needs-{_side}", help=f"side {_side}: access_needs.need_code")
     p_aconf.add_argument("--status", required=True,
                          choices=dbcore.schema_choices("conflicts", "status"))
     p_aconf.add_argument("--resolution")
@@ -3831,7 +3885,6 @@ def main():
             "filed_in": args.filed_in,
             "description": args.description,
             "source_skill": args.source_skill,
-            "opus_reviewed": 0,
         }
         insert_connection(data, targets,
                           session=args.session, dry_run=args.dry_run)
@@ -3937,7 +3990,8 @@ def main():
 
     elif args.command == "correct-source":
         ch = correct_source(args.ref_id, args.fields, session=args.session,
-                            log_session=args.log_session, dry_run=args.dry_run)
+                            log_session=args.log_session, dry_run=args.dry_run,
+                            contributors=args.contributors)
         _emit({"ref_id": args.ref_id, "corrected": ch, "dry_run": args.dry_run})
 
     elif args.command == "amend-search":
@@ -3985,7 +4039,8 @@ def main():
         _emit(resolve_candidate(args.candidate_id, args.disposition, args.redescription,
                                 session=args.session, admitted_ref_id=args.admitted_ref_id,
                                 dry_run=args.dry_run, suggested_slug=args.suggested_slug,
-                                clear_suggested_slug=args.clear_suggested_slug))
+                                clear_suggested_slug=args.clear_suggested_slug,
+                                why_not_admitted=args.why_not_admitted))
     elif args.command == "link-admission":
         _emit(link_admission(args.exec_id, args.ref_id, args.reason,
                              session=args.session, dry_run=args.dry_run))
@@ -4202,13 +4257,13 @@ def main():
 
     elif args.command == "add-icf-code":
         _emit(insert_icf_code(
-            icf_code=args.icf_code, title=args.title, title_source=args.title_source,
+            icf_code=args.icf_code, title=args.title,
             title_payload=args.title_payload, notes=args.notes,
             session=args.session, dry_run=args.dry_run))
 
     elif args.command == "set-icf-title":
         _emit(set_icf_title(
-            icf_code=args.icf_code, title=args.title, title_source=args.title_source,
+            icf_code=args.icf_code, title=args.title,
             title_payload=args.title_payload, session=args.session, dry_run=args.dry_run))
 
     elif args.command == "import-icf-tree":
@@ -4566,8 +4621,8 @@ def main():
             "conflict_id": conf_id,
             "parameter_id": args.parameter_id,
             "domain":      args.domain,
-            "pop_a":       args.pop_a,
-            "pop_b":       args.pop_b,
+            **{f"{col}_{side}": getattr(args, f"{col.split('_')[0]}_{side}")
+               for side in _CONFLICT_SIDES for col in _LENS_COLUMNS},
             "status":      args.status,
             "source_skill": args.source_skill,
         }
@@ -5011,6 +5066,8 @@ def insert_evidence_source(data: dict, session: str,
                 f"add-source needs {_flag} ({_meaning}). Live vocabulary, from the column's "
                 f"own CHECK: {', '.join(dbcore.schema_choices('evidence_sources', _col) or ('(could not be read)',))}. "
                 f"Nothing was written.")
+    _refuse_code_below_regulatory(data.get("ref_id"), data.get("source_type"), data.get("evidence_type"),
+                                  data.get("tier"), data.get("scope"))
 
     # A verification standing implies its evidence — so REFUSE the write when the
     # evidence is absent. Do not fill it in.
@@ -5151,6 +5208,21 @@ def insert_evidence_source(data: dict, session: str,
                         f"DOI {data['doi']!r} is already filed as {dupe[0]} in {table} "
                         f"({R9_REMEDY}). Link "
                         f"that ref_id to your slug instead. Nothing was written.")
+        # ONE WORK, ONE LIVE SOURCE, WITH OR WITHOUT A DOI (owner 2026-08-23, "we need to deduplicate"; premise
+        # check F24). A source without a DOI escaped the refusal above, so one decree was admitted twice under two URLs
+        # (REF-01026, REF-01032). The title is compared by its words (retrieval_log._norm_title), with the same year.
+        # A superseded row is a tombstone and claims nothing.
+        _title = _retrieval_log()._norm_title(data.get("pub_title"))
+        _same = _title and next((r for r in conn.execute(
+            "SELECT ref_id, pub_title, pub_year FROM evidence_sources WHERE COALESCE(superseded_by_ref_id,'') = '' "
+            "AND ref_id <> ? AND CAST(pub_year AS TEXT) IS CAST(? AS TEXT)", [data["ref_id"], data.get("pub_year")])
+            if _retrieval_log()._norm_title(r["pub_title"]) == _title), None)
+        if _same:
+            raise Refusal(
+                f"this source is already admitted as {_same['ref_id']} ({_same['pub_title']!r}, {_same['pub_year']}): "
+                f"the same title in the same year. One work is counted once (owner 2026-08-23: \"we need to "
+                f"deduplicate\"). {R9_REMEDY}. If the held row points at the wrong copy of the work, admit nothing "
+                f"here and retire the wrong copy with `db.py supersede-source`. Nothing was written.")
         cols = ", ".join(row)
         ph = ", ".join(["?"] * len(row))
         conn.execute(
@@ -5175,6 +5247,15 @@ def insert_evidence_source(data: dict, session: str,
                 [data["ref_id"], a["position"], a.get("last_name"), a.get("first_name"),
                  a.get("is_corporate", 0), a.get("corporate_name"),
                  stamp["created_at"], stamp["created_by_session"]])
+        # THE RECORD AGAINST ITS BYTES, AT ADMISSION (CLAUDE.md three things (1), section 5(c)). A VERIFIED source's
+        # stored surnames and title must occur in the text logged for it: the corpus pass (author_fidelity) found an
+        # invented one only afterwards, and advisorily. Same core (retrieval_log._presence_missing); a source whose
+        # bytes are unreadable here (a PDF with no text extraction) is left to that pass, as it reports them.
+        if data.get("verification_status") == "VERIFIED":
+            for _line in _verified_against_bytes(conn, data["ref_id"], "add-source"):
+                print(_line, file=sys.stderr)
+        if data.get("evidence_type") == "co1":
+            _refuse_co1_uncredited(conn, data["ref_id"])
     return data["ref_id"]
 
 
@@ -5218,7 +5299,7 @@ def _payload_for(ref_id, doi, log_session):
 
 
 def correct_source(ref_id: str, fields: list, session: str, log_session: str,
-                   dry_run: bool = False):
+                   dry_run: bool = False, contributors: list = None):
     """Rewrite bibliographic fields from the LOGGED PAYLOAD, never from an argument.
 
     There is deliberately no way to pass a value. On 2026-09-02 three bibliographic
@@ -5232,7 +5313,19 @@ def correct_source(ref_id: str, fields: list, session: str, log_session: str,
     A `--title` flag here would rebuild that hole one level up. So the argument names
     WHICH field to take from the payload, and the payload supplies WHAT. Fabricating a
     bibliographic field through this path requires forging the retrieval log first.
+
+    `contributors` (--contributor, repeatable, 'Last|Given' or 'corp|Name') credits co-researchers the source names
+    as contributors rather than as authors, as academia credits them (owner 2026-12-14, "Co-researchers as per
+    academia"; delegated resolution 2026-12-14, OD-146 remainder). Each name must occur in the bytes logged for the
+    source in any session, so a contributor is read, never remembered; a name already credited is left as it is.
     """
+    fields, contributors = list(fields or []), list(contributors or [])
+    if not fields and not contributors:
+        raise Refusal(f"{ref_id}: name a --field to take from the payload, or a --contributor to credit. "
+                      f"Nothing was written.")
+    if fields and not log_session:
+        raise Refusal(f"{ref_id}: --field needs --log-session, the retrieval-log session holding the payload. "
+                      f"Nothing was written.")
     unknown = [f for f in fields if f not in _CORRECTABLE and f != "authors"]
     if unknown:
         raise Refusal(
@@ -5244,13 +5337,43 @@ def correct_source(ref_id: str, fields: list, session: str, log_session: str,
             "SELECT ref_id, doi FROM evidence_sources WHERE ref_id=?", [ref_id]).fetchone()
         if row is None:
             raise Refusal(f"{ref_id}: no such evidence source.")
+        stamp = audit(session)
+        changed = []
+        if contributors:
+            want = [dict(a, role="contributor") for a in parse_author_flags(contributors)]
+            source = conn.execute("SELECT * FROM evidence_sources WHERE ref_id=?", [ref_id]).fetchone()
+            _missing, found, unread = _retrieval_log().bytes_check(source, want)
+            absent = [a["corporate_name"] or a["last_name"] for a in want if a not in found]
+            if absent:
+                raise Refusal(
+                    f"{ref_id}: {', '.join(repr(n) for n in absent)} does not occur in the text logged for this "
+                    f"source" + (f" (not read: {'; '.join(unread)})" if unread else "") + ". A contributor is "
+                    f"credited from the bytes, never from memory (CLAUDE.md section 5(c); delegated resolution "
+                    f"2026-12-14, OD-146 remainder (3)). Log the retrieval that names them (retrieval_log.fetch, with a "
+                    f"text extraction for a PDF), then credit them again. Nothing was written.")
+            held = {(p["is_corporate"], p["corporate_name"] or p["last_name"]) for p in conn.execute(
+                "SELECT is_corporate, corporate_name, last_name FROM evidence_source_authors "
+                "WHERE ref_id=? AND role='contributor'", [ref_id])}
+            pos = conn.execute("SELECT COALESCE(MAX(position), 0) FROM evidence_source_authors "
+                               "WHERE ref_id=? AND role='contributor'", [ref_id]).fetchone()[0]
+            for a in want:
+                if (a["is_corporate"], a["corporate_name"] or a["last_name"]) in held:
+                    continue
+                pos += 1
+                conn.execute(
+                    "INSERT INTO evidence_source_authors (ref_id, position, last_name, first_name, is_corporate, "
+                    "corporate_name, role, created_at, created_by_session) VALUES (?,?,?,?,?,?,'contributor',?,?)",
+                    [ref_id, pos, a["last_name"], a["first_name"], a["is_corporate"], a["corporate_name"],
+                     stamp["created_at"], stamp["created_by_session"]])
+                changed.append({"field": "contributor", "was": None, "now": a["corporate_name"] or
+                                f"{a['last_name']}, {a['first_name'] or ''}".strip(", ")})
+        if not fields:
+            return changed
         if not row["doi"]:
             raise Refusal(
                 f"{ref_id}: no DOI, so no payload can be keyed to it. Corrections to a "
                 f"DOI-less source have no byte-level authority and are refused here.")
         msg = _payload_for(ref_id, row["doi"], log_session)
-        stamp = audit(session)
-        changed = []
 
         for f in [x for x in fields if x != "authors"]:
             want = _CORRECTABLE[f](msg)
@@ -5290,8 +5413,9 @@ def correct_source(ref_id: str, fields: list, session: str, log_session: str,
                     f"Record the defect on the source's notes (db.py amend-source).")
             was = [f"{r['last_name']}, {r['first_name'] or ''}".strip(", ") for r in
                    conn.execute("SELECT last_name, first_name FROM evidence_source_authors "
-                                "WHERE ref_id=? ORDER BY position", [ref_id])]
-            conn.execute("DELETE FROM evidence_source_authors WHERE ref_id=?", [ref_id])
+                                "WHERE ref_id=? AND role='author' ORDER BY position", [ref_id])]
+            # The byline only: a credited contributor is not in the payload's author array and stays credited.
+            conn.execute("DELETE FROM evidence_source_authors WHERE ref_id=? AND role='author'", [ref_id])
             for i, a in enumerate(real, start=1):
                 fam = (a.get("family") or "").strip()
                 giv = (a.get("given") or "").strip() or None
@@ -6201,8 +6325,12 @@ def _check_rehome_destination(conn, subject: str, suggested_slug, found_under_sl
 
 def resolve_candidate(candidate_id: int, disposition: str, redescription: str,
                       session: str, admitted_ref_id: str = None, dry_run: bool = False,
-                      suggested_slug: str = None, clear_suggested_slug: bool = False):
+                      suggested_slug: str = None, clear_suggested_slug: bool = False,
+                      why_not_admitted: str = None):
     """Close a staged candidate by RE-DESCRIBING it from the source (R15).
+
+    A candidate resolved OUT-OF-SCOPE or EXHAUSTED says why it was set aside, as staging it so does (premise check F45;
+    OM-11:8): `why_not_admitted`, unless the row already holds one. It is written to its column.
 
     R15: "A staged candidate description is a HYPOTHESIS. On resolution, re-describe
     it from the source and CORRECT it if you over-claimed. Do not let your own guess
@@ -6241,10 +6369,18 @@ def resolve_candidate(candidate_id: int, disposition: str, redescription: str,
                       f"each other. Pass one.")
     with connect(dry_run) as conn:
         row = conn.execute("SELECT candidate_id, disposition, notes, title, suggested_slug, "
-                           "found_under_slug FROM search_candidates WHERE candidate_id=?",
+                           "found_under_slug, why_not_admitted FROM search_candidates WHERE candidate_id=?",
                            [candidate_id]).fetchone()
         if row is None:
             raise Refusal(f"{subject}: no such staged candidate.")
+        why_not_admitted = (why_not_admitted or "").strip() or None
+        if disposition in ("OUT-OF-SCOPE", "EXHAUSTED") and not (why_not_admitted
+                                                                 or (row["why_not_admitted"] or "").strip()):
+            raise Refusal(
+                f"{subject}: disposition {disposition} with no --why-not-admitted. A candidate set aside records why "
+                f"(OM-11:8: record every issue), so the next search does not take it up again or read the gap as "
+                f"empty; staging it so (add-candidate) is refused the same way. Give --why-not-admitted. Nothing was "
+                f"written.")
         allowed = dbcore.check_values(conn, "search_candidates", "disposition")
         if allowed and disposition not in allowed:
             raise Refusal(
@@ -6297,13 +6433,14 @@ def resolve_candidate(candidate_id: int, disposition: str, redescription: str,
         stamp = dbcore.upd(session)
         conn.execute("UPDATE search_candidates SET disposition=?, notes=?, "
                      "resolved_ref_id=COALESCE(?, resolved_ref_id), suggested_slug=?, "
+                     "why_not_admitted=COALESCE(?, why_not_admitted), "
                      "updated_at=?, updated_by_session=? "
                      "WHERE candidate_id=?",
                      [disposition,
                       dbcore.append_dated_note(row["notes"], "RESOLVED", session,
                                                f"{detail}: {redescription}",
                                                stamp["updated_at"]),
-                      admitted_ref_id, new_slug,
+                      admitted_ref_id, new_slug, why_not_admitted,
                       stamp["updated_at"], stamp["updated_by_session"], candidate_id])
         return {"candidate_id": candidate_id, "was": row["disposition"],
                 "now": disposition, "admitted_ref_id": admitted_ref_id,
@@ -6744,6 +6881,10 @@ _AMENDABLE = (
     # enum that sentence ratifies; its two stamp columns (code_currency_verified_at / _by_session) are never
     # typed: this verb writes them with the status, so the date and the session are the amendment's own.
     "code_currency_status", "code_currency_notes",
+    # lang_detected, added 2026-12-15 (premise check F55). The language of a source is read from its bytes, and no verb
+    # could correct it after admission: rows admitted before add-source folded it (T-015) hold 'fr' beside 'FR', and
+    # some hold none. It is folded to lang_jur_map's own spelling by _check_language, the one home add-source uses.
+    "lang_detected",
 )
 
 
@@ -6815,8 +6956,9 @@ def _retype_source(conn, ref_id: str, new_type: str, scope, tier, co1_provenance
     co1_cols = [c[1] for c in conn.execute("PRAGMA table_info(evidence_sources)")
                 if c[1].startswith("co1_")]
     cur = conn.execute(
-        "SELECT evidence_type, scope, tier%s FROM evidence_sources WHERE ref_id=?"
+        "SELECT evidence_type, scope, tier, source_type%s FROM evidence_sources WHERE ref_id=?"
         % "".join(f", {c}" for c in co1_cols), [ref_id]).fetchone()
+    _refuse_code_below_regulatory(ref_id, cur["source_type"], new_type, derived)
     old_type = cur["evidence_type"]
     if (old_type or "").strip().lower() == new_type:
         if cur["scope"] == scope and cur["tier"] == derived:
@@ -6855,6 +6997,7 @@ def _retype_source(conn, ref_id: str, new_type: str, scope, tier, co1_provenance
             raise Refusal(
                 f"{ref_id}: --co1-source-type {source_type!r} is not a member of "
                 f"schemas.enums.Co1SourceType: {members}. Nothing was written.")
+        _refuse_co1_uncredited(conn, ref_id)
     sets = {"scope": scope, "tier": derived}
     moved_scope = (f"scope {cur['scope']!r} unchanged" if cur["scope"] == scope
                    else f"scope {cur['scope']!r} -> {scope!r}")
@@ -6890,6 +7033,85 @@ def _refuse_unlogged_verified(ref_id, url, doi, verb):
             f"{ref_id or 'this source'}'s ref_id, url ({url or 'none'}) or DOI ({doi or 'none'}). Retrieve it with "
             f"retrieval_log.fetch (R10: the publisher, then the Wayback `if_` form), or record it UNVERIFIED. "
             f"Nothing was written.")
+
+
+def _refuse_code_below_regulatory(ref_id, source_type, evidence_type, tier, scope=None):
+    """A statute or building code sits in the regulatory stratum (tier REGULATORY_FROM_TIER and below), walled off from
+    full-strength anchoring (governance/tier-system.md sections 5, 8). Refuse a row whose source_type is `code` while its
+    evidence_type derives a tier above that stratum: one call would show a statute at a research tier's marker.
+    Only source_type 'code' is walled; a `standard` or `guideline` row is not (premise check F13).
+
+    With no `tier` the tier is derived here from (evidence_type, scope), so no caller skips the check by leaving it out;
+    where no single tier derives (no scope on a type that spans tiers), the check holds unless every tier the type can
+    take is in the stratum."""
+    if (source_type or "").strip() != "code":
+        return
+    from schemas.tier_derivation import TIER_MAP  # noqa: E402
+    et = (evidence_type or "").strip().lower()
+    tiers = ({int(tier)} if tier is not None
+             else {TIER_MAP[(et, scope)]} if (et, scope) in TIER_MAP
+             else {n for (t, _s), n in TIER_MAP.items() if t == et})
+    if tiers and min(tiers) >= dbcore.REGULATORY_FROM_TIER:
+        return
+    tier = min(tiers) if tiers else "none (no ratified tier derives from it)"
+    allowed = sorted(f"{t} ({s})" for (t, s), n in TIER_MAP.items() if n >= dbcore.REGULATORY_FROM_TIER)
+    raise Refusal(
+        f"{ref_id or 'this source'}: its source_type is 'code' (a statute or building code), and evidence_type "
+        f"{evidence_type!r} derives tier {tier}. A code belongs to the regulatory stratum (tier "
+        f"{dbcore.REGULATORY_FROM_TIER} and below; governance/tier-system.md sections 5 and 8), so it is never shown "
+        f"at a research tier. File it under one of the regulatory types: {', '.join(allowed)}. If the document is not "
+        f"a code, correct source_type first (amend-source --field source_type). Nothing was written.")
+
+
+def _bytes_check(conn, ref_id):
+    """(people, missing, credited, unread) for one source as `conn` holds it, against the bytes logged for it in any
+    session (`retrieval_log.bytes_check`). `people` is every author and contributor row."""
+    row = conn.execute("SELECT * FROM evidence_sources WHERE ref_id=?", [ref_id]).fetchone()
+    people = conn.execute("SELECT position, is_corporate, last_name, corporate_name, corporate_name_en, role "
+                          "FROM evidence_source_authors "
+                          "WHERE ref_id=? ORDER BY role, position", [ref_id]).fetchall()
+    return (people, *_retrieval_log().bytes_check(row, people))
+
+
+def _verified_against_bytes(conn, ref_id, verb):
+    """A VERIFIED source's record held against the bytes logged for it (CLAUDE.md, the first of the three things; section
+    5(c)). A stored person's surname absent from the bytes is REFUSED. A title absent is a WARNING naming the words the
+    bytes lack, never a refusal: a code's composite citation title ('National Construction Code 2022, Volume One, ...')
+    is correct and still not one unbroken phrase on its page. Bytes that cannot be read are SAID, never passed in
+    silence. Returns the lines to print; add-source and amend-source --field verification_status are the callers."""
+    _people, missing, _credited, unread = _bytes_check(conn, ref_id)
+    if missing is None:
+        return [f"NOT CHECKED: {ref_id} is VERIFIED, and no readable text is logged for it"
+                + (f" ({'; '.join(unread)})" if unread else "") + ", so its authors and title were not held against its "
+                "bytes. Log a text extraction (retrieval_log.fetch) and run retrieval_log.py --verify-authors --all-sessions."]
+    persons = [m for m in missing if not m.startswith("title ")]
+    if persons:
+        raise Refusal(
+            f"{verb}: {ref_id}: VERIFIED, and its record is not in the bytes logged for it: {'; '.join(persons)}. A "
+            f"bibliographic field is written from the retrieved bytes, never from memory (CLAUDE.md, the first of the "
+            f"three things; section 5(c)). Use the names the bytes carry, or log the retrieval that carries them. "
+            f"Nothing was written.")
+    return [f"WARNING: {ref_id}: the stored {m} does not occur unbroken in the bytes logged for it. Check it against "
+            f"the source; a composite citation title of a code can be right and still read so." for m in missing]
+
+
+def _refuse_co1_uncredited(conn, ref_id):
+    """Co-1 stands only while one author or contributor row names a person or organisation found in the source's
+    logged bytes (delegated resolution 2026-12-14, OD-146 remainder: "Co-researchers as per academia" read with OD-51,
+    "yes, on retrieved proof of authorship", and D-0178)."""
+    people, _missing, credited, unread = _bytes_check(conn, ref_id)
+    if not credited:
+        named = "; ".join(f"{a['role']} {a['corporate_name'] or a['last_name']!r}" for a in people) or "none"
+        raise Refusal(
+            f"{ref_id}: Co-1 needs a credited co-producer on retrieved proof, and none of its author or contributor "
+            f"rows ({named}) occurs in the text logged for it"
+            + (f" (not read: {'; '.join(unread)})" if unread else "") + ". An organisation is sought by its full "
+            f"corporate_name, by that name without a parenthetical gloss (the text before '（' or ' ('), and by its "
+            f"corporate_name_en; a person by surname. Co-1's warrant is co-production, and its "
+            f"co-researchers are credited as academia credits them, on the bytes (delegated resolution 2026-12-14, "
+            f"OD-146 remainder; OD-51; D-0178). Log the retrieval that names them (retrieval_log.fetch, with a text "
+            f"extraction for a PDF), credit a co-researcher the source names as a contributor with "
+            f"`db.py correct-source --contributor`, or file the source at the tier its bytes support. Nothing was written.")
 
 
 def amend_source(ref_id: str, field: str, replacement: str, reason: str,
@@ -7014,6 +7236,22 @@ def amend_source(ref_id: str, field: str, replacement: str, reason: str,
         if field == "processing_blocked_reason":
             _refuse_copied_block_reason(conn, replacement,
                                         f"{ref_id}: amend-source --field {field}")
+        if field == "lang_detected":
+            replacement = _check_language(conn, replacement, "source", "amend-source --replacement")
+            _held = (conn.execute("SELECT lang_detected FROM evidence_sources WHERE ref_id=?", [ref_id]).fetchone()[0]
+                     or "").strip()
+            if _held and _held.casefold() != replacement.casefold():
+                # A typed language would switch off the translation rule (F10) and "never English into claimed_value"
+                # (F11) for any source (PR-1 adversarial finding 1). Only the spelling of a recorded language, or a
+                # language where none is recorded, is amended by hand.
+                raise Refusal(
+                    f"{ref_id}: lang_detected is recorded as {_held!r}, and amend-source changes only its spelling "
+                    f"(a letter case) or fills it where none is recorded. A source's language is read from its bytes: "
+                    f"use correct-source from the payload. correct-source does not yet carry lang_detected, so until a "
+                    f"tooling PR adds it, file the error with `db.py add-gap`. Nothing was written.")
+        if field == "source_type":
+            _t = conn.execute("SELECT evidence_type, tier, scope FROM evidence_sources WHERE ref_id=?", [ref_id]).fetchone()
+            _refuse_code_below_regulatory(ref_id, replacement, _t["evidence_type"], _t["tier"], _t["scope"])
         if field == "co1_source_type":
             # The column declares no CHECK, so the enum is its vocabulary (RULINGS R11) and the
             # generic path above gates nothing. add-source and the evidence_type move gate it.
@@ -7066,9 +7304,12 @@ def amend_source(ref_id: str, field: str, replacement: str, reason: str,
                 f"without its method is not a standing). `add-source` refuses this row; "
                 f"amending must not be the way around it. Set the method first, then "
                 f"the standing.")
+        bytes_notes = []
         if field == "verification_status" and replacement == "VERIFIED":
             _src = conn.execute("SELECT url, doi FROM evidence_sources WHERE ref_id=?", (ref_id,)).fetchone()
             _refuse_unlogged_verified(ref_id, _src["url"], _src["doi"], "amend-source")
+            # The same bytes check add-source runs, so amending is not the way round it (PR-1 adversarial finding 3).
+            bytes_notes = _verified_against_bytes(conn, ref_id, "amend-source")
         if field == "verification_status" and replacement != "VERIFIED" \
                 and (row["verification_disposition"] or "") == "CLOSED":
             # THE OTHER DIRECTION, UNGUARDED UNTIL 2026-09-18. The D-0157 refusal above
@@ -7125,6 +7366,10 @@ def amend_source(ref_id: str, field: str, replacement: str, reason: str,
                     f"{ref_id}: scope {replacement!r} is not admissible for "
                     f"evidence_type {_et!r}; valid: {sorted(_valid)}")
             _derived = derive_tier(_et, replacement)
+            # A scope move moves the tier, so a statute cannot reach a research tier this way either (F13).
+            _refuse_code_below_regulatory(
+                ref_id, conn.execute("SELECT source_type FROM evidence_sources WHERE ref_id=?", [ref_id]).fetchone()[0],
+                _et, _derived)
             if tier is not None and int(tier) != _derived:
                 raise Refusal(
                     f"{ref_id}: --tier {tier} contradicts the ladder, which derives "
@@ -7184,6 +7429,8 @@ def amend_source(ref_id: str, field: str, replacement: str, reason: str,
                      stamp["created_at"], stamp["created_by_session"], ref_id])
         out = {"ref_id": ref_id, "field": field, "changed": True,
                "was_chars": len(was or ""), "now_chars": len(replacement)}
+        if bytes_notes:
+            out["bytes_check"] = bytes_notes
         if new_tier is not None:
             out["tier_was"], out["tier_now"] = old_tier, new_tier
         if retype is not None:
@@ -10045,7 +10292,8 @@ def add_lang_jur_pair(language: str, jurisdiction: str, role: str, notes: str, a
 
 def set_pair_scope(language: str, jurisdiction: str, scope_status: str, approval_ref: str, session: str,
                    dry_run: bool = False):
-    """Set `scope_status` of one held pair, pointing at the ledger entry that records the owner's answer."""
+    """Set `scope_status` of one held pair and store, in `scope_approval_ref`, the heading of the ledger entry that
+    records the owner's answer (migration 173; pairs scoped before it hold NULL there)."""
     heading = _owner_approval(approval_ref, "set-pair-scope")
     with connect(dry_run) as conn:
         row = conn.execute("SELECT scope_status FROM lang_jur_map WHERE language=? AND jurisdiction=?",
@@ -10058,8 +10306,9 @@ def set_pair_scope(language: str, jurisdiction: str, scope_status: str, approval
         if row["scope_status"] == scope_status:
             raise Refusal(f"set-pair-scope: {language}/{jurisdiction} is already {scope_status!r}. Nothing was "
                           f"written.")
-        conn.execute("UPDATE lang_jur_map SET scope_status=? WHERE language=? AND jurisdiction=?",
-                     (scope_status, language, jurisdiction))
+        # the warrant is kept in the row it changed (premise check F35; OD-155, "Record the reason")
+        conn.execute("UPDATE lang_jur_map SET scope_status=?, scope_approval_ref=? WHERE language=? AND jurisdiction=?",
+                     (scope_status, heading, language, jurisdiction))
     return {"language": language, "jurisdiction": jurisdiction, "scope_status": scope_status,
             "scope_status_was": row["scope_status"], "approval_ref": heading, "dry_run": dry_run}
 
@@ -10573,6 +10822,13 @@ def lens_crosswalk(identity: str = None, need: str = None, icf_code: str = None,
         if identity is None and need is None and icf_code is None:
             raise Refusal("lens-crosswalk: name --identity, --need or --icf-code (any one or more), or --uncovered "
                           "or --retired.")
+        # A code no registry holds is refused: an empty answer would read as "nothing mapped" (premise check F36)
+        for flag, v, tbl, key in (("--identity", identity, "base_taxonomy_identity", "identity_code"),
+                                  ("--need", need, "access_needs", "need_code"),
+                                  ("--icf-code", icf_code, "base_icf", "icf_code")):
+            if v is not None and not dbcore.exists(conn, tbl, key, v):
+                raise Refusal(f"lens-crosswalk: {flag} {v!r} is not in {tbl}, so no answer for it would mean "
+                              f"anything. List the codes with SELECT {key} FROM {tbl}. Nothing was read.")
         where = [f"{col} = ?" for col, v in (("identity_code", identity), ("need_code", need),
                                              ("icf_code", icf_code)) if v is not None]
         args = [v for v in (identity, need, icf_code) if v is not None]
@@ -10582,7 +10838,7 @@ def lens_crosswalk(identity: str = None, need: str = None, icf_code: str = None,
         return {"rows": rows, "count": len(rows)}
 
 
-def insert_icf_code(*, icf_code: str, title: str = None, title_source: str = None,
+def insert_icf_code(*, icf_code: str, title: str = None,
                     title_payload: str = None, notes: str = None, session: str,
                     dry_run: bool = False):
     """Mint one ICF code into `base_icf` — the registry the ICF lens points at.
@@ -10601,10 +10857,13 @@ def insert_icf_code(*, icf_code: str, title: str = None, title_source: str = Non
     before the fact rather than after. On 2026-08-19 five sources were stored with invented
     co-authors and six gates passed them, because each asked whether a field was POPULATED
     and never whether it was TRUE. An ICF title recalled rather than read is the same act
-    in a smaller field. So `title` may only arrive with a `title_source`, which the schema
-    enforces too — and when that source is a persisted payload, the title is checked
-    against its BYTES here. A title with no payload is accepted and records its document, which is weaker
-    and is meant to read as weaker.
+    in a smaller field. So `title` may only arrive with a persisted payload whose BYTES contain
+    it (CLAUDE.md, the first of the three things). A title that only named its document was
+    accepted until 2026-12-14 as "weaker"; that branch is deleted (premise check F32): no live
+    title rests on it (`SELECT title_source FROM base_icf`).
+
+    ONCE A WHO TREE IS IMPORTED (`import-icf-tree`), A CODE IT DOES NOT HOLD IS REFUSED: the
+    classification is in hand, so a code absent from it is a code from memory.
 
     A CODE WITH NO TITLE IS FINE and is the honest default: 43 of the 72 seeded codes are
     in that state because nothing in this repository names them (GAP-ICF-TITLES). CLAUDE.md
@@ -10618,11 +10877,13 @@ def insert_icf_code(*, icf_code: str, title: str = None, title_source: str = Non
             f"digits, optionally a range (e.g. 'd450', 'b1342', 'd310\u2013d329').\n"
             f"If this is an AX- demand code: it is not an ICF code and never was (owner "
             f"ruling 2026-09-13), and `base_icf`'s own CHECK refuses the shape too.")
-    if title and not (title_source or title_payload):
+    if title and not title_payload:
         raise Refusal(
-            "--title requires --title-source (or --title-payload). A title with no source "
-            "is a title from memory, which is the 2026-08-19 fabrication in a smaller "
-            "field. The schema refuses the pair as well.")
+            "--title requires --title-payload, a file under retrieval-log/ whose bytes contain it. "
+            "A title not read from bytes is a title from memory, the 2026-08-19 fabrication in a "
+            "smaller field (CLAUDE.md, the first of the three things). Mint the code without a title, "
+            "or retrieve the classification and name it from the payload. Nothing was written.")
+    title_source = None
     with connect(dry_run) as conn:
         clash = conn.execute("SELECT icf_code, title FROM base_icf WHERE icf_code=?",
                              [icf_code]).fetchone()
@@ -10641,6 +10902,18 @@ def insert_icf_code(*, icf_code: str, title: str = None, title_source: str = Non
                     f"what makes this a verified title rather than a remembered one; if the "
                     f"wording differs, use the payload's wording.")
             title_source = f"payload:{title_payload}"
+        tree_src = conn.execute("SELECT title_source FROM base_icf WHERE is_range = 1 AND title_source LIKE 'payload:%' "
+                                "ORDER BY icf_code LIMIT 1").fetchone()
+        try:
+            tree = _who_tree(tree_src[0][len("payload:"):]) if tree_src else None
+        except Refusal:
+            tree = None                   # that payload is not a WHO tabulation: nothing to check the code against
+        if tree is not None and icf_code not in {n["code"] for n in tree}:
+            raise Refusal(
+                f"{icf_code} is not in the WHO ICF tree imported from {tree_src[0][len('payload:'):]}. The "
+                f"classification is in hand, so a code it does not hold is a code from memory (CLAUDE.md, the "
+                f"first of the three things). Use the code as WHO writes it (a block span with its en dash, "
+                f"e.g. b750\u2013b789). Nothing was written.")
         row = {"icf_code": icf_code, "component": icf_code[0],
                "is_range": 1 if re.search(r"[-\u2013\u2014]", icf_code) else 0,
                "title": title, "title_source": title_source, "notes": notes}
@@ -10649,20 +10922,15 @@ def insert_icf_code(*, icf_code: str, title: str = None, title_source: str = Non
                      f"VALUES ({','.join('?'*len(row))})", list(row.values()))
         # A parent is derived (OD-74): once the tree has been imported, a code minted later takes the payload's parent and the
         # children WHO places beneath it, so no umbrella's cell goes missing a figure until someone runs the import again.
-        tree_src = conn.execute("SELECT title_source FROM base_icf WHERE is_range = 1 AND title_source LIKE 'payload:%' "
-                                "ORDER BY icf_code LIMIT 1").fetchone()
-        if tree_src:
-            try:
-                _apply_icf_tree(conn, _who_tree(tree_src[0][len("payload:"):]), tree_src[0], session, titles=False)
-            except Refusal:
-                pass                      # that payload is not a WHO tabulation: the code is minted without a parent
+        if tree is not None:
+            _apply_icf_tree(conn, tree, tree_src[0], session, titles=False)
         return {"icf_code": icf_code, "component": icf_code[0],
                 "is_range": row["is_range"], "title": title,
                 "title_source": title_source,
                 "title_verified": bool(title and title_payload), "dry_run": dry_run}
 
 
-def set_icf_title(*, icf_code: str, title: str, title_source: str = None,
+def set_icf_title(*, icf_code: str, title: str,
                   title_payload: str = None, session: str, dry_run: bool = False):
     """Give a seeded ICF code the name CLAUDE.md section 6 requires it to be used with.
 
@@ -10680,10 +10948,12 @@ def set_icf_title(*, icf_code: str, title: str, title_source: str = None,
     title = (title or "").strip()
     if not title:
         raise Refusal("--title is required and may not be blank.")
-    if not (title_source or title_payload):
+    if not title_payload:
         raise Refusal(
-            "--title-source or --title-payload is required. A title with no source is a "
-            "title from memory; the schema refuses the pair too.")
+            "--title-payload is required: a file under retrieval-log/ whose bytes contain the title. "
+            "A title not read from bytes is a title from memory (CLAUDE.md, the first of the three "
+            "things); a title that only named its document is no longer accepted (premise check F32). "
+            "Nothing was written.")
     with connect(dry_run) as conn:
         row = conn.execute(
             "SELECT icf_code, title, title_source FROM base_icf WHERE icf_code=?",
@@ -11370,6 +11640,36 @@ def _require_verbatim(text: str, ref_id: str, field: str, context: str,
 
     _require_stated_numbers(text, claimed_value, claim_type, value_as_written, field, context)
     return None
+
+
+def _refuse_gloss_as_value(conn, ref_id, claim_type, claimed_value, claim_text, context):
+    """Refuse a non-quantity `claimed_value` that is not the passage's own words, unless the source is recorded English.
+
+    CLAUDE.md, three things (2): "never English into `claimed_value`". The premise check of 2026-12-14 (F11) found
+    qualitative values on Japanese, Dutch, French, Spanish and Swedish sources written as English the passage does
+    not contain. A figure (`dbcore.QUANTITY_CLAIM_TYPES`) is held by `_require_stated_numbers` instead. A source with
+    no `lang_detected` is not taken as English: the engine excludes its figures for the same reason ("language not
+    recorded"), so the operator records the language first. "Occurs" is `retrieval_log.normalise_quote`, the one
+    matching rule the quote itself passed."""
+    if claim_type in dbcore.QUANTITY_CLAIM_TYPES or claimed_value is None or claim_text is None:
+        return
+    lang = conn.execute("SELECT lang_detected FROM evidence_sources WHERE ref_id=?", (ref_id,)).fetchone()
+    lang = (lang[0] or "").strip() if lang else ""
+    if lang.lower() == "en":
+        return
+    norm = _retrieval_log().normalise_quote
+    value = norm(str(claimed_value))
+    if value and value in norm(str(claim_text)):
+        return
+    raise Refusal(
+        f"{context}: --claimed-value {claimed_value!r} does not occur in --claim-text, and {ref_id} is "
+        + (f"recorded as {lang!r}, not English" if lang else "not recorded in any language (lang_detected is empty)")
+        + ". A qualitative value is the passage's own words: never English into claimed_value (CLAUDE.md, the three "
+          "things, (2)). Write the words of the passage that state it, and ask for the English rendering of the "
+          "claim_text with db.py request-translation."
+        + ("" if lang else " The source records no language: record the one its logged bytes carry first, with db.py "
+                           "amend-source --field lang_detected and a --reason saying where in the bytes it is read.")
+        + " Nothing was written.")
 
 
 _CJK_DIGITS = {"〇": 0, "零": 0, "一": 1, "二": 2, "三": 3, "四": 4,
@@ -12331,6 +12631,7 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
                 claim_type=claim_type, value_as_written=row.get("value_as_written"))
             if _exempt_note:
                 row["notes"] = ((row.get("notes") or "") + " " + _exempt_note).strip()
+            _refuse_gloss_as_value(conn, ref, claim_type, value, row["claim_text"], "add-extraction")
 
         # THE LENS WARRANT: the words that name the group are the figure's own (or its source's).
         lens_basis_text, lens_basis_reason = _require_lens_warrant(
@@ -12480,6 +12781,8 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
                      dbcore.comparator_refusal(figure_role, claim_type, row.get("comparator"))):
             if _why:
                 raise Refusal(f"add-extraction: {_why}. Nothing was written.")
+        if _why := _unit_not_registered(conn, row.get("claimed_unit")):
+            raise Refusal(f"add-extraction: {_why}. Nothing was written.")
 
         # --- the relation edges (migration 075's extraction_relations) --------
         # REQUIRED, and checked here rather than only at the parser so the PYTHON
@@ -13015,6 +13318,24 @@ def _figure_numbers(text):
     return out
 
 
+def _unit_not_registered(conn, unit):
+    """The sentence that refuses a `claimed_unit` that is not a row of `base_units`, else None (no unit: None).
+
+    Premise check F27 (2026-12-14): the unit cell held conditions, English prose and a Swedish word, and one scale under
+    two spellings was read as "different units". A unit is a scale the engine knows (T-030), one fact in its cell (owner,
+    2026-11-06). `base_units` is the vocabulary; no verb writes it, so a unit it lacks is added by a schema migration with
+    its quantity kind and exact factor."""
+    u = (unit or "").strip()
+    if not u or dbcore.unit_kind(conn, u):
+        return None
+    held = ", ".join(repr(x) for x in dbcore.load_units(conn))
+    return (f"--claimed-unit {u!r} is not a unit of base_units, which holds {held}. Write the unit as a row of base_units "
+            f"spells it; put a condition in its own row (--figure-role condition, joined by --relation condition_on), "
+            f"applicability in --setting and commentary in --notes. A scale base_units lacks is added by a schema "
+            f"migration with its quantity kind and exact factor (premise check F27; T-030); until then file a gap "
+            f"(db.py add-gap) rather than write the figure")
+
+
 def _refuse_unless_reformat(conn, row, field, value):
     """OR-3 (owner 2026-10-29, "Yes, reformat in place"): what a reformat of a stored figure is. Anything else is a
     second row and a contest (D-0168). Called by `amend_extraction` for a changed claimed_value, claimed_unit or
@@ -13025,7 +13346,7 @@ def _refuse_unless_reformat(conn, row, field, value):
                      in the same order, each one of the old number's readings (so `6%` -> `6`, `30,0` -> `30.0`,
                      `0-4.8` -> `0 to 4.8`, `1 in 12` -> `1:12`; never `1:20` -> `1:2.0` or `6` -> `60`); then
                      T-008's number rule against the row's own quote, and the figure must read under the row's unit.
-      claimed_unit   `dbcore.unit_refusal`; the new unit LEADS the old cell, exactly as written and followed by
+      claimed_unit   `dbcore.unit_refusal`, and a row of `base_units` (F27); the new unit LEADS the old cell, exactly as written and followed by
                      whitespace or the end (a reformat drops the words after the unit, as in `% longitudinal gradient
                      (maximum) where the rise is <= 0.6 m` -> `%`; it never picks another word of the cell, so
                      `m` out of that cell, `MM` out of `mm`, and `dB` out of `dB(A)` are refused); then the row's
@@ -13084,6 +13405,8 @@ def _refuse_unless_reformat(conn, row, field, value):
     if why:
         raise Refusal(f"{ctx}: the figure would still not be readable: {why}. When both the value and the unit "
                       f"need reformatting, reformat claimed_value first. Nothing was written.")
+    if field == "claimed_unit" and (why := _unit_not_registered(conn, value)):
+        raise Refusal(f"{ctx}: {why}. Nothing was written.")
 
 
 _AMEND_COPY_IGNORE = frozenset({"extraction_id", "notes", "extraction_status", "extraction_method", "contested",
@@ -13764,14 +14087,14 @@ def supersede_source(ref_id: str, by: str, reason: str, session: str,
 def get_unmined_for_all_slugs(tier_max: int = 3) -> list[dict]:
     """Return all unmined Tier 1–N sources across all slugs.
 
-    Non-English sources (lang_detected/language not EN in any letter case, or NULL) sort first
+    Non-English sources (lang_detected not EN in any letter case, or NULL) sort first
     within each tier, per the citation-mining non-English priority ordering.
     """
     with connect(readonly=True) as conn:
         rows = conn.execute("""
             SELECT ssl.local_ref_id, ssl.slug,
                    es.doi, es.tier, es.pub_title AS title,
-                   COALESCE(es.lang_detected, es.language) AS lang,
+                   es.lang_detected AS lang,
                    COALESCE(es.citation_mining_status, '') AS citation_mining_status,
                    cm.deferred_reason,
                    COALESCE(cm.backward, 0) AS backward,
@@ -13800,7 +14123,7 @@ def get_unmined_for_all_slugs(tier_max: int = 3) -> list[dict]:
             -- "what is unmined" differently is how a backlog goes half-invisible.
             AND COALESCE(es.citation_mining_status, '') <> 'mined'
             ORDER BY es.tier ASC,
-                     CASE WHEN UPPER(COALESCE(es.lang_detected, es.language, 'EN')) = 'EN' THEN 1 ELSE 0 END,
+                     CASE WHEN UPPER(COALESCE(es.lang_detected, 'EN')) = 'EN' THEN 1 ELSE 0 END,
                      ssl.slug, ssl.local_ref_id
         """, [tier_max]).fetchall()
     return [dict(r) for r in rows]
@@ -14065,6 +14388,12 @@ def insert_search_candidate(data: dict, session: str, dry_run: bool = False) -> 
                 f"found_under_slug {data.get('found_under_slug')!r} is not in `slugs`.")
         dbcore.check_vocab(conn, "search_candidates", "disposition",
                            data.get("disposition"), "insert_search_candidate")
+        # A candidate staged as not admitted says why (premise check F45; OM-11:8, "explicitly record all issues").
+        if data.get("disposition") in ("OUT-OF-SCOPE", "EXHAUSTED") and not (data.get("why_not_admitted") or "").strip():
+            raise Refusal(
+                f"add-candidate: disposition {data['disposition']} with no --why-not-admitted. A candidate set aside "
+                f"records why (OM-11:8: record every issue), so the next search does not take it up again or read the "
+                f"gap as empty. Give --why-not-admitted. Nothing was written.")
         # The same destination rule resolve-candidate applies (_check_rehome_destination),
         # here too because staging is the other writer that can create a REHOME row --
         # and is how six live REHOME rows came to carry no destination at all.
@@ -14791,17 +15120,17 @@ def _translations_owed(conn):
     """The cells owed an English translation that nobody has asked for: the title of each source recorded in another
     language, and the claim_text of each live figure from one, with no current translation and no open request
     (owner 2026-11-20: "the base has to record all the translation work for me"). The language is the one
-    `_cell_language` reads (lang_detected, else language); a source recording none is not listed."""
+    `_cell_language` reads (a source's lang_detected); a source recording none is not listed."""
     en = _check_language(conn, "EN", "translation", "--target-language")
     held = {tuple(r) for r in conn.execute(
         "SELECT source_table, source_column, source_row_key FROM translations WHERE target_language=? "
         "AND superseded_by_translation_id IS NULL AND status IN ('requested', 'translated', 'reviewed')", (en,))}
     cells = conn.execute(
         "SELECT 'evidence_sources', 'pub_title', ref_id FROM evidence_sources s "
-        "WHERE UPPER(COALESCE(s.lang_detected, s.language, ?)) <> UPPER(?) AND pub_title IS NOT NULL "
+        "WHERE UPPER(COALESCE(s.lang_detected, ?)) <> UPPER(?) AND pub_title IS NOT NULL "
         "UNION ALL SELECT 'source_value_extractions', 'claim_text', CAST(x.extraction_id AS TEXT) "
         "FROM source_value_extractions x JOIN evidence_sources s USING (ref_id) WHERE x.retired_at IS NULL "
-        "AND x.claim_text IS NOT NULL AND UPPER(COALESCE(s.lang_detected, s.language, ?)) <> UPPER(?) "
+        "AND x.claim_text IS NOT NULL AND UPPER(COALESCE(s.lang_detected, ?)) <> UPPER(?) "
         "ORDER BY 1, 3", (en,) * 4).fetchall()
     return [{"translation_id": None, "source_table": t, "source_column": c, "source_row_key": k,
              "target_language": en, "requested_at_stage": None} for t, c, k in cells if (t, c, k) not in held]

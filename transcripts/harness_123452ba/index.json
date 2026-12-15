@@ -306,5 +306,110 @@
     "bytes": 1357545,
     "agent_id_prefix": "ad09706a",
     "file": "2026-12-14T21-46-52_other_ad09706a.jsonl"
+  },
+  {
+    "started": "2026-12-14T23:45:51",
+    "role": "planner",
+    "bytes": 1365158,
+    "agent_id_prefix": "a14a2418",
+    "file": "2026-12-14T23-45-51_planner_a14a2418.jsonl"
+  },
+  {
+    "started": "2026-12-14T23:57:12",
+    "role": "other",
+    "bytes": 1552289,
+    "agent_id_prefix": "aada7bbe",
+    "file": "2026-12-14T23-57-12_other_aada7bbe.jsonl"
+  },
+  {
+    "started": "2026-12-14T23:57:12",
+    "role": "other",
+    "bytes": 1545769,
+    "agent_id_prefix": "ac38623a",
+    "file": "2026-12-14T23-57-12_other_ac38623a.jsonl"
+  },
+  {
+    "started": "2026-12-15T00:22:30",
+    "role": "other",
+    "bytes": 1020012,
+    "agent_id_prefix": "ab514937",
+    "file": "2026-12-15T00-22-30_other_ab514937.jsonl"
+  },
+  {
+    "started": "2026-12-15T00:22:30",
+    "role": "other",
+    "bytes": 896482,
+    "agent_id_prefix": "ad0a40a0",
+    "file": "2026-12-15T00-22-30_other_ad0a40a0.jsonl"
+  },
+  {
+    "started": "2026-12-15T00:22:30",
+    "role": "other",
+    "bytes": 927774,
+    "agent_id_prefix": "af3ae62d",
+    "file": "2026-12-15T00-22-30_other_af3ae62d.jsonl"
+  },
+  {
+    "started": "2026-12-15T00:27:45",
+    "role": "other",
+    "bytes": 1315808,
+    "agent_id_prefix": "a7843d84",
+    "file": "2026-12-15T00-27-45_other_a7843d84.jsonl"
+  },
+  {
+    "started": "2026-12-15T00:27:45",
+    "role": "other",
+    "bytes": 1667405,
+    "agent_id_prefix": "a924985e",
+    "file": "2026-12-15T00-27-45_other_a924985e.jsonl"
+  },
+  {
+    "started": "2026-12-15T00:48:22",
+    "role": "other",
+    "bytes": 686540,
+    "agent_id_prefix": "aaea8ebf",
+    "file": "2026-12-15T00-48-22_other_aaea8ebf.jsonl"
+  },
+  {
+    "started": "2026-12-15T00:48:22",
+    "role": "other",
+    "bytes": 1114250,
+    "agent_id_prefix": "af4f9796",
+    "file": "2026-12-15T00-48-22_other_af4f9796.jsonl"
+  },
+  {
+    "started": "2026-12-15T00:58:21",
+    "role": "other",
+    "bytes": 1614295,
+    "agent_id_prefix": "a6f994e0",
+    "file": "2026-12-15T00-58-21_other_a6f994e0.jsonl"
+  },
+  {
+    "started": "2026-12-15T01:19:40",
+    "role": "other",
+    "bytes": 1383581,
+    "agent_id_prefix": "a730a003",
+    "file": "2026-12-15T01-19-40_other_a730a003.jsonl"
+  },
+  {
+    "started": "2026-12-15T01:19:40",
+    "role": "other",
+    "bytes": 792011,
+    "agent_id_prefix": "abd659e7",
+    "file": "2026-12-15T01-19-40_other_abd659e7.jsonl"
+  },
+  {
+    "started": "2026-12-15T01:26:11",
+    "role": "other",
+    "bytes": 1509406,
+    "agent_id_prefix": "aa7e3684",
+    "file": "2026-12-15T01-26-11_other_aa7e3684.jsonl"
+  },
+  {
+    "started": "2026-12-15T01:41:45",
+    "role": "adversarial",
+    "bytes": 1912543,
+    "agent_id_prefix": "ac0b7138",
+    "file": "2026-12-15T01-41-45_adversarial_ac0b7138.jsonl"
   }
 ]

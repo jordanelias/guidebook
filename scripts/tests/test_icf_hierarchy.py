@@ -20,6 +20,7 @@ has landed (T-148): the canonical rows are neither read nor written.
   HI-4  the glossary lists an umbrella with the codes beneath it (finding it typed with a hyphen), labels the frozen map's count as
         frozen, ends on a parent cycle, and refuses a code with nothing beneath it; a file that is not a WHO tabulation is refused;
         `add-icf-code` gives one key to a span however its dash is typed.
+  HI-6  a title with no payload is refused by both writers; once a WHO tree is imported, a code it does not hold is refused.
   HI-5  cell-status holds a figure linked to a code in the cell of the umbrella above it (a copy of the canonical database).
 """
 import os
@@ -153,13 +154,34 @@ case("HI-4 the glossary ends on a parent cycle, and so does the family, which is
      len(db.icf_glossary("b765")["umbrellas"]) == 1
      and dbcore.lens_families(con, {"icf_code": "b765"})["icf_code"] == {"b765", f"b750{EN}b789", "b770"})
 con.execute(f"UPDATE base_icf SET parent_code = 'b710{EN}b799' WHERE icf_code = 'b750{EN}b789'")
-for typed in ("e100-e199", f"e100 {EN} e199", "e100\u2014e199"):
+for typed in ("e110-e199", f"e110 {EN} e199", "e110\u2014e199"):
     try:
         db.insert_icf_code(icf_code=typed, session=SS)
     except db.Refusal:
         pass                                                  # the second and third are the same span: refused as already held
 case("HI-4 a span typed with a hyphen, a spaced en dash or an em dash is one key, the unspaced en dash the import mints",
-     q("SELECT icf_code FROM base_icf WHERE icf_code LIKE 'e100%'") == [(f"e100{EN}e199",)])
+     q("SELECT icf_code FROM base_icf WHERE icf_code LIKE 'e110%'") == [(f"e110{EN}e199",)])
+# HI-6 (premise check F32): an ICF title or code is read from the WHO payload, never typed from memory.
+def unwritable(fn, **k):
+    """True when `fn` will not take `k`: refused, or its keyword no longer exists (the branch is deleted)."""
+    try:
+        fn(**k)
+    except (db.Refusal, TypeError):
+        return True
+    return False
+
+
+DOC = {"title_source": "WHO, ICF (2001), the printed classification"}
+case("HI-6 a title that only names its document, with no payload, is refused at minting (the 'weaker' branch is "
+     "deleted)",
+     unwritable(db.insert_icf_code, icf_code="b130", title="Energy and drive functions", session=SS, **DOC)
+     and not q("SELECT 1 FROM base_icf WHERE icf_code = 'b130'"))
+case("HI-6 once a WHO tree is imported, a code it does not hold is refused, and one it holds is minted",
+     refused(db.insert_icf_code, icf_code="b1999", session=SS) and not q("SELECT 1 FROM base_icf WHERE icf_code = 'b1999'")
+     and db.insert_icf_code(icf_code="b130", session=SS)["icf_code"] == "b130")
+case("HI-6 set-icf-title will not name the untitled b130 from a document with no payload",
+     unwritable(db.set_icf_title, icf_code="b130", title="Energy and drive functions", session=SS, **DOC)
+     and q("SELECT title FROM base_icf WHERE icf_code = 'b130'") == [(None,)])
 case("HI-4 a file that is not a WHO tabulation is refused", refused(db.import_icf_tree, payload=HTML, session=SS))
 
 # HI-5: cell-status reads an ICF umbrella's figures through the hierarchy. On a copy of the canonical database (read for one

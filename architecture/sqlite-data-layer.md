@@ -146,7 +146,7 @@ CREATE TABLE connections (
     filed_in            TEXT NOT NULL,
     description         TEXT,            -- migrated from per-topic files
     source_skill        TEXT,
-    opus_reviewed       INTEGER NOT NULL DEFAULT 0 CHECK(opus_reviewed IN (0,1)),
+    -- opus_reviewed dropped (migration 174): no verb set it, and no column records a review of a connection
     session_applied     TEXT,
     -- audit
     created_at          TEXT NOT NULL,

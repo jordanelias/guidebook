@@ -503,12 +503,29 @@ else:
     owed = lambda stage: [r["source_row_key"] for r in db.translations_due(stage) if r["due_by"] == "owed"]  # noqa: E731
     record("T049-91", "a non-English figure with no English translation and no request is listed as owed at the "
                       "default stage", str(plain["id"]) in owed(DEFAULT), owed(DEFAULT)[:10])
+    # premise check F10 (cell-status half): the judgment stage of the figure's cell lists the figure as owed a translation
+    _par = q("SELECT parameter_id FROM source_value_extractions WHERE extraction_id=?", plain["id"])[0][0]
+    _due = lambda: db.cell_status(_par)["stages"]["judgment"]["owed"].get("translations_due")  # noqa: E731
+    record("T049-91b", "cell-status lists the owed figure under judgment owed translations_due",
+           _par is not None and plain["id"] in (_due() or []), _due())
+    # PR-1 adversarial finding 7: a figure the engine excludes because its source records no language is owed too
+    _nolang = q("SELECT x.extraction_id, x.parameter_id FROM source_value_extractions x JOIN evidence_sources s "
+                "USING (ref_id) WHERE x.retired_at IS NULL AND TRIM(COALESCE(s.lang_detected, '')) = '' "
+                "ORDER BY x.extraction_id LIMIT 1")
+    if not _nolang:
+        skip("T049-91c", "no live figure on a source that records no language")
+    else:
+        _lu = db.cell_status(_nolang[0][1])["stages"]["judgment"]["owed"].get("languages_unrecorded")
+        record("T049-91c", "cell-status lists a figure whose source records no language under judgment owed "
+               "languages_unrecorded (the engine excludes it)", _nolang[0][0] in (_lu or []), _lu)
     record("T049-92", "nothing is listed as owed at a stage other than the default", not owed(OTHER), owed(OTHER)[:10])
     rec = db.record_translation("TASK-FIXTURE " + " ".join(NUM.findall(plain["text"])),
                                 source_table="source_value_extractions", source_column="claim_text",
                                 source_row_key=str(plain["id"]), target_language=EN, stage=JUDGMENT, **KW)
     record("T049-93", "once its English translation is recorded the figure is no longer owed",
            str(plain["id"]) not in owed(DEFAULT), owed(DEFAULT)[:10])
+    record("T049-93b", "and cell-status no longer lists it as owed a translation",
+           _par is not None and plain["id"] not in (_due() or [plain["id"]]), _due())
     # === what a reader is shown (OD-30: reviewed, beside the original) ======================================
     db.review_translation(rec["translation_id"], "reviewed", "model", "TASK-REVIEWER", session=S)
     mine = lambda: [x for x in db.translations_shown()  # noqa: E731

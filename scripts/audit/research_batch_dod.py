@@ -485,11 +485,11 @@ def audit(session=None, allmode=False, capture=None, use_baseline=True):
         raise SystemExit("R5: 'journal_article' is no longer in evidence_sources.source_type's "
                          "CHECK. This rule is a caller of that vocabulary (CLAUDE.md rule 4); "
                          "re-derive the journal-publication mark before trusting R5 again.")
-    lang = "upper(COALESCE(lang_detected, language, 'EN'))"
+    lang = "upper(COALESCE(lang_detected, 'EN'))"
     n_non_en = _rows(cx, f"SELECT COUNT(*) FROM evidence_sources WHERE {lang} <> 'EN'"
                          f"{scope}", sargs)[0][0]
     n_no_lang = _rows(cx, f"SELECT COUNT(*) FROM evidence_sources WHERE "
-                          f"lang_detected IS NULL AND language IS NULL{scope}", sargs)[0][0]
+                          f"lang_detected IS NULL{scope}", sargs)[0][0]
     matched = _rows(cx, f"SELECT ref_id, {lang}, COALESCE(source_type, '-'), "
                         f"COALESCE(grey_reason, '') "
                         f"FROM evidence_sources WHERE {lang} <> 'EN' "
@@ -1488,13 +1488,12 @@ def selftest():
     #   REF-ST14  de  grey      journal_article, PRIOR session   must not count (out of scope)
     #   REF-ST15  fi  grey      thesis, DOI, token + reason      must not count; REPORTED as waived
     #   REF-ST16  it  grey      report, journal, token, blank    counts (a bare token waives nothing)
-    #   REF-ST17  --  grey      journal_article, language 'ko'   counts (the `language` fallback)
+    #   REF-ST17  ko  grey      journal_article                  counts (lower case)
     # THE NEGATIVE CASE THE MOVE IS ABOUT: exec 1 above is a non-English search targeted 'grey'
     # and must not count. The old search-target predicate fires once on it alone (count 1);
     # keeping it beside the new one gives 6. Dropping the doi disjunct gives 4, and the
     # journal_article or journal_name disjunct 3 (two rows each); dropping the language,
-    # grey or upper() clause, or the scope, gives 6; losing the `language` fallback
-    # (REF-ST17 has lang_detected NULL) gives 4. The WAIVER: no waiver at all gives 6 (REF-ST15
+    # grey or upper() clause, or the scope, gives 6. The WAIVER: no waiver at all gives 6 (REF-ST15
     # counts) and the waived-row assertion below fails; a waiver on the token alone, without
     # the non-blank reason, gives 4 (REF-ST16 escapes). Every row carries a grey_reason, as live
     # grey rows do, so a waiver keyed on grey_reason being non-empty gives 0 on the grey rows
@@ -1515,10 +1514,10 @@ def selftest():
              "doctoral thesis. R5-GREY-WARRANTED: unrefereed thesis with a repository DOI", T),
             ("REF-ST16", "it", None, "grey", "report", "Rivista di fixtures", None,
              "a report. R5-GREY-WARRANTED:   ", T),
-            ("REF-ST17", None, "ko", "grey", "journal_article", None, None, why, T)):
-        cx.execute("INSERT INTO evidence_sources (ref_id,lang_detected,language,evidence_type,"
+            ("REF-ST17", "ko", None, "grey", "journal_article", None, None, why, T)):
+        cx.execute("INSERT INTO evidence_sources (ref_id,lang_detected,evidence_type,"
                    "source_type,journal_name,doi,grey_reason,created_by_session) "
-                   "VALUES (?,?,?,?,?,?,?,?,?)", (ref, lg, lang2, et, st, jn, doi, gr, sess))
+                   "VALUES (?,?,?,?,?,?,?,?)", (ref, lg, et, st, jn, doi, gr, sess))
     # R7 (2026-10-02, plan WP12): the candidate floor is gone and count integrity is the
     # predicate. Exec 5 screened more than it found and exec 6 admitted more than it screened,
     # one per clause, so the asserted count is 2; exec 7 has exec 5's defect in a PRIOR

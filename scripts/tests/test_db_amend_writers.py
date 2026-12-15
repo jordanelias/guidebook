@@ -188,6 +188,21 @@ def run_cli(*args):
                           capture_output=True, text=True)
 
 
+def log_bytes(ref_id, body="<p>Fixture Body</p>"):
+    """Log `body` as a retrieval of `ref_id` in the fixture retrieval log: a Co-1 admission needs a credited author found
+    in the source's logged bytes (premise check F14; delegated resolution 2026-12-14, OD-146 remainder)."""
+    import hashlib
+    d = pathlib.Path(os.environ["GUIDEBOOK_RETRIEVAL_LOG"]) / S
+    d.mkdir(parents=True, exist_ok=True)
+    raw = body.encode("utf-8")
+    sha = hashlib.sha256(raw).hexdigest()
+    (d / f"{sha[:16]}.html").write_bytes(raw)
+    with open(d / "manifest.jsonl", "a", encoding="utf-8") as fh:
+        fh.write(json.dumps({"retrieved_at": "2099-01-01T00:00:00+00:00", "url": f"https://example.org/{ref_id}",
+                             "purpose": "fixture", "ref_id": ref_id, "sha256": sha, "bytes": len(raw), "exit": 0,
+                             "status": 200, "artefact": f"{sha[:16]}.html", "content_type": "text/html"}) + "\n")
+
+
 def counts(*tables):
     return tuple(q(f'SELECT COUNT(*) FROM "{t}"')[0][0] for t in tables)
 
@@ -378,13 +393,29 @@ try:
            slug == B and f"suggested_slug None -> {B}" in notes and "RESOLVED" in notes,
            f"{slug} {notes!r}")
     db.resolve_candidate(C4, "OUT-OF-SCOPE", "fixture: not ours after all", S,
-                         clear_suggested_slug=True)
+                         clear_suggested_slug=True, why_not_admitted="fixture: about bridges, not people")
     slug, notes = q("SELECT suggested_slug, notes FROM search_candidates "
                     "WHERE candidate_id=?", C4)[0]
     record("R09", "--clear-suggested-slug empties a stale value and records it",
            slug is None and f"suggested_slug {B} -> None" in notes, f"{slug} {notes!r}")
     record("R10", "staging a REHOME with no destination is refused too (add-candidate)",
            refusal(candidate, E1, "c5", "REHOME") is not None)
+    # premise check F45 (OM-11:8, "explicitly record all issues"): a candidate staged as not admitted says why
+    _why = {(d, blank): refusal(candidate, E1, f"c-{d}", d, why_not_admitted=blank)
+            for d in ("OUT-OF-SCOPE", "EXHAUSTED") for blank in (None, "  ")}
+    record("R11", "staging an OUT-OF-SCOPE or EXHAUSTED candidate with no reason (absent or blank) is refused, naming --why-not-admitted",
+           all(v and "--why-not-admitted" in v for v in _why.values()), _why)
+    _n = counts("search_candidates")
+    _c6 = candidate(E1, "c6", "OUT-OF-SCOPE", why_not_admitted="fixture: about bridges, not people")
+    record("R12", "and staged with its reason it is written", counts("search_candidates")[0] == _n[0] + 1 and _c6, _c6)
+    # PR-1 adversarial finding 11: resolving a candidate as set aside needs the reason too.
+    C13 = candidate(E1, "c13")
+    _r13 = {d: refusal(db.resolve_candidate, C13, d, "fixture re-description", S) for d in ("OUT-OF-SCOPE", "EXHAUSTED")}
+    db.resolve_candidate(C13, "EXHAUSTED", "fixture re-description", S, why_not_admitted="fixture: no copy anywhere")
+    record("R13", "resolve-candidate refuses OUT-OF-SCOPE or EXHAUSTED with no --why-not-admitted, and writes the reason "
+           "when given", all(v and "--why-not-admitted" in v for v in _r13.values())
+           and q("SELECT disposition, why_not_admitted FROM search_candidates WHERE candidate_id=?", C13)
+           == [("EXHAUSTED", "fixture: no copy anywhere")], _r13)
 
     # ── D: decline-parameter, and add-parameter's refusal of a declined term ─────
     # Migration 101. Fixture terms are minted through the writers (observe-term ->
@@ -721,15 +752,15 @@ try:
         finally:
             con.close()
         record("S14", "a non-finding extraction cannot carry harm_finding (CHECK)", bad, "no IntegrityError")
-        # S15: a conflict names two populations the identity lens holds; an unknown code is refused by name.
-        # `ALL` is a registry row but a scope marker, not a population: add-conflict refuses it (R3-14,
-        # db.insert_conflict compares the code to 'ALL'), so the two populations exclude that one row.
+        # S15: a conflict names two groups the identity lens holds; an unknown code is refused by name.
+        # `ALL` is a registry row but a scope marker, not a group: add-conflict refuses it (R3-14, OD-31),
+        # so the two groups exclude that one row. Since migration 174 (F53) the flags are --identity-a/-b.
         two = [c for (c,) in q("SELECT identity_code FROM base_taxonomy_identity WHERE identity_code<>'ALL' "
                                "ORDER BY identity_code LIMIT 2")]
-        ok = run_cli("add-conflict", "--parameter-id", str(pid), "--domain", "FIXTURE", "--pop-a", two[0],
-                     "--pop-b", two[1], "--status", "PROPOSED", "--session", S)
-        bad_ = run_cli("add-conflict", "--parameter-id", str(pid), "--domain", "FIXTURE2", "--pop-a",
-                       "NOT-A-CODE", "--pop-b", two[1], "--status", "PROPOSED", "--session", S)
+        ok = run_cli("add-conflict", "--parameter-id", str(pid), "--domain", "FIXTURE", "--identity-a", two[0],
+                     "--identity-b", two[1], "--status", "PROPOSED", "--session", S)
+        bad_ = run_cli("add-conflict", "--parameter-id", str(pid), "--domain", "FIXTURE2", "--identity-a",
+                       "NOT-A-CODE", "--identity-b", two[1], "--status", "PROPOSED", "--session", S)
         record("S15", "add-conflict accepts identity-lens codes and refuses one the lens lacks",
                ok.returncode == 0 and bad_.returncode == 1 and not q(
                    "SELECT 1 FROM conflicts WHERE domain='FIXTURE2'"),
@@ -765,7 +796,11 @@ try:
         XA = next_ref()
         add_source(XA, title=DUP)
         XB = next_ref()
-        add_source(XB, title=DUP)
+        add_source(XB, title=DUP + " (second copy)")
+        # SET BY SQL ON THE COPY, because no writer can make it: add-source now refuses a second DOI-less source with
+        # a live source's title and year (premise check F24). The corpus still holds such pairs from before that
+        # refusal (REF-01026 / REF-01032), and they are what supersede-source retires.
+        w("UPDATE evidence_sources SET pub_title=? WHERE ref_id=?", DUP, XB)
         d04 = integrity_line("D04")
         record("X01", "the fixture pair is a live D04 collision before the verb runs",
                "[✗]" in d04 and XA in d04 and XB in d04, d04)
@@ -1109,6 +1144,8 @@ try:
                     VALID_SCOPES_BY_TYPE[etype])))]), "--session", S, *SRC_STANDING, *extra]
         if scope:
             args += ["--scope", scope]
+        if etype == "co1":
+            log_bytes(ref_id)
         return run_cli(*args)
 
     ONE = {t for t, v in VALID_SCOPES_BY_TYPE.items() if len(v) == 1}
@@ -1276,6 +1313,7 @@ try:
                    f"l={msg_l!r} c={msg_c!r}")
             reretire(SPEC, R_AT, R_BY, R_WHY)
 
+        log_bytes(EA)                 # a move to co1 needs its credited author in logged bytes (F14)
         ok = run_cli("amend-source", "--ref-id", EA, "--field", "evidence_type",
                      "--replacement", "co1", "--co1-provenance", PROV,
                      "--co1-source-type", CO1_ST, "--reason", WHY,
@@ -1630,25 +1668,25 @@ try:
     record("J12", "jurisdiction_db_vocabulary passes on the copy after the writers ran",
            r.returncode == 0 and "VERDICT: PASS" in r.stdout, r.stdout[-400:])
 
-    # J13: conflicts.pop_a / pop_b are foreign keys into the identity lens (migration 121; the item_code
+    # J13: conflicts.identity_code_a / _b are foreign keys into the identity lens (migration 174; the item_code
     # column this once guarded is gone). A code the lens lacks is refused by name; the control is the same
     # row with two live codes, because a refusal that also refused that would prove nothing.
-    # (`ALL` is the scope marker add-conflict refuses as a population, R3-14; the pair excludes that row.)
+    # (`ALL` is the scope marker add-conflict refuses as a group, R3-14; the pair excludes that row.)
     live2 = [c for (c,) in q("SELECT identity_code FROM base_taxonomy_identity WHERE identity_code<>'ALL' "
                              "ORDER BY identity_code LIMIT 2")]
-    base = {"conflict_id": "CONF-9999", "domain": "fixture", "pop_a": live2[0], "pop_b": live2[1],
+    base = {"conflict_id": "CONF-9999", "domain": "fixture", "identity_code_a": live2[0], "identity_code_b": live2[1],
             "status": "PROPOSED",
             # The second active parameter: S15 above already filed this pair on the first, and
             # one conflict per (parameter, pair) is the writer's rule (migration 122).
             "parameter_id": q("SELECT parameter_id FROM base_parameters WHERE status='active' "
                               "ORDER BY parameter_id LIMIT 1 OFFSET 1")[0][0]}
-    msg = refusal(db.insert_conflict, {**base, "pop_a": "AAA"}, S, dry_run=True)
+    msg = refusal(db.insert_conflict, {**base, "identity_code_a": "AAA"}, S, dry_run=True)
     ok_id = None
     try:
         ok_id = db.insert_conflict(base, S, dry_run=True)
     except Exception as exc:  # noqa: BLE001 -- the control failing is a defect to see
         print(f"      CONTROL defect: {exc.__class__.__name__}: {exc}")
-    record("J13", "insert_conflict refuses a population the identity lens lacks and still writes the same row with live codes",
+    record("J13", "insert_conflict refuses a group the identity lens lacks and still writes the same row with live codes",
            msg is not None and "base_taxonomy_identity" in msg and ok_id == "CONF-9999",
            f"refusal={msg!r} control={ok_id!r}")
 
@@ -1759,6 +1797,8 @@ try:
 
     def add_o(label, *extra):
         ref = next_ref()
+        if "co1" in extra:
+            log_bytes(ref)
         r = run_cli("add-source", "--ref-id", ref, "--author", "corp|Fixture Body", "--year", "2020",
                     "--title", f"fixture O {label}", "--session", S, *SRC_STANDING, *extra)
         return ref, r
@@ -4342,7 +4382,8 @@ try:
 
         def fresh(read=True):
             r = next_ref()
-            add_source(r, title=f"{WHY} source {r}")
+            # English, so its figures need no translation before the engine uses them (PLAN 2026-12-14 F10).
+            add_source(r, "--lang-detected", "en", title=f"{WHY} source {r}")
             if read:
                 readable(r)
             return r
@@ -4407,7 +4448,7 @@ try:
 
         def research_execs():
             st = db.cell_status(PR)["stages"]
-            return set(st["research"]["held"]) | set(st["research"]["examined_empty"]), st["judgment"]["held"]
+            return set(st["research"]["held"]) | set(st["research"]["examined_empty"]) | set(st["research"]["owed"]["searches_failed"]), st["judgment"]["held"]
         bx, bj = research_execs()
         retire(y2)
         if z3:
@@ -4664,7 +4705,7 @@ try:
         cstat = "PENDING" if "PENDING" in dbcore.check_values(ro(), "connections", "status") else \
             sorted(dbcore.check_values(ro(), "connections", "status"))[0]
         cdata = lambda: {"status": cstat, "confidence": conf, "connection_type": "METHODOLOGY", "filed_in": plain,  # noqa: E731
-                         "description": WHY, "source_skill": WHY, "opus_reviewed": 0}
+                         "description": WHY, "source_skill": WHY}
         con_live = db.insert_connection(cdata(), [("methodology", WHY), ("extraction_id", g2)], S)
         listed_b = [c_ for c_ in db.get_connections(status=cstat) if c_["con_id"] == con_live]
         for x in (g1, g2, g3):
@@ -5103,6 +5144,97 @@ try:
         import traceback
         traceback.print_exc()
         record("T144R", "the T-144 section ran to its end", False, f"{exc.__class__.__name__}: {exc}")
+    # ── PC-A: premise check batch A (workplan/2026-12-14-premise-check-remediation/PLAN.md: F13, F24, F55) ──────────
+    # F13: a statute (source_type 'code') is never filed at a research tier, by add-source, by a type move, or by a
+    # source_type move. F24: one work without a DOI is not admitted twice (same title, same year). F55: lang_detected
+    # can be corrected, folded to lang_jur_map's own spelling, and the empty `language` column is gone.
+    try:
+        def add_pc(title, etype, stype, *extra, year="2006"):
+            scope = next(iter(sorted(VALID_SCOPES_BY_TYPE[etype])))
+            return run_cli("add-source", "--author", "corp|Fixture Ministry", "--year", year, "--title", title,
+                           "--evidence-type", etype, "--scope", scope, "--source-type", stype,
+                           "--verification-status", "UNVERIFIED", "--session", S, *extra)
+
+        def ref_of(title):
+            got = q("SELECT ref_id FROM evidence_sources WHERE pub_title=?", title)
+            return got[0][0] if got else None
+
+        HI_PC = min(sorted(VALID_SCOPES_BY_TYPE["clinical"]), key=lambda s_: TIER_MAP[("clinical", s_)])
+        r1 = run_cli("add-source", "--author", "corp|Fixture Ministry", "--year", "2006", "--title",
+                     "PC-A fixture statute filed as a trial", "--evidence-type", "clinical", "--scope", HI_PC,
+                     "--source-type", "code", "--verification-status", "UNVERIFIED", "--session", S)
+        record("PCA-13a", "add-source refuses source_type 'code' at a research tier, naming the regulatory stratum",
+               r1.returncode != 0 and "regulatory stratum" in r1.stderr
+               and ref_of("PC-A fixture statute filed as a trial") is None, r1.stderr[-300:])
+        r2 = add_pc("PC-A fixture statute filed as a code", "code", "code")
+        RC = ref_of("PC-A fixture statute filed as a code")
+        r3 = run_cli("amend-source", "--ref-id", RC or "-", "--field", "evidence_type", "--replacement", "grey",
+                     "--reason", "fixture", "--session", S)
+        record("PCA-13b", "a statute filed as a code is admitted, and a type move to a research tier is refused",
+               r2.returncode == 0 and RC and r3.returncode != 0 and "regulatory stratum" in r3.stderr
+               and q("SELECT evidence_type FROM evidence_sources WHERE ref_id=?", RC) == [("code",)],
+               f"{r2.stderr[-200:]} / {r3.stderr[-300:]}")
+        r4 = add_pc("PC-A fixture grey report", "grey", "report")
+        RG = ref_of("PC-A fixture grey report")
+        r5 = run_cli("amend-source", "--ref-id", RG or "-", "--field", "source_type", "--replacement", "code",
+                     "--reason", "fixture", "--session", S)
+        record("PCA-13c", "a source_type move to 'code' on a research-tier row is refused",
+               r4.returncode == 0 and r5.returncode != 0 and "regulatory stratum" in r5.stderr
+               and q("SELECT source_type FROM evidence_sources WHERE ref_id=?", RG) == [("report",)], r5.stderr[-300:])
+
+        r6 = add_pc("PC-A Fixture Decree on Accessible Routes", "code", "code")
+        r7 = add_pc("pc-a fixture decree, on accessible routes ", "code", "code", "--url", "https://example.org/pc-a-2")
+        r8 = add_pc("PC-A Fixture Decree on Accessible Routes", "code", "code", year="2011")
+        held = ref_of("PC-A Fixture Decree on Accessible Routes")
+        record("PCA-24", "add-source refuses a DOI-less work whose title (by its words) and year a live source holds, "
+               "naming it and supersede-source; the same title in another year is admitted",
+               r6.returncode == 0 and r7.returncode != 0 and held and held in r7.stderr
+               and "supersede-source" in r7.stderr and r8.returncode == 0
+               and not q("SELECT 1 FROM evidence_sources WHERE pub_title=?", "pc-a fixture decree, on accessible routes "),
+               f"{r6.stderr[-200:]} / {r7.stderr[-300:]} / {r8.stderr[-200:]}")
+
+        fr = q("SELECT DISTINCT language FROM lang_jur_map WHERE UPPER(language)='FR'")[0][0]
+        r9 = run_cli("amend-source", "--ref-id", RG or "-", "--field", "lang_detected", "--replacement",
+                     fr.swapcase(), "--reason", "fixture: the bytes are French", "--session", S)
+        r10 = run_cli("amend-source", "--ref-id", RG or "-", "--field", "lang_detected", "--replacement", "xq",
+                      "--reason", "fixture", "--session", S)
+        record("PCA-55a", "amend-source corrects lang_detected, stored in lang_jur_map's own spelling whatever case is "
+               "typed; a language the map does not hold is refused",
+               r9.returncode == 0 and q("SELECT lang_detected FROM evidence_sources WHERE ref_id=?", RG) == [(fr,)]
+               and r10.returncode != 0 and "lang_jur_map" in r10.stderr, f"{r9.stderr[-300:]} / {r10.stderr[-300:]}")
+        record("PCA-55b", "evidence_sources.language, empty and a second home of a source's language, is dropped",
+               "language" not in {r_[1] for r_ in q("PRAGMA table_info(evidence_sources)")})
+        # PR-1 adversarial finding 1: a recorded language is not changed to another by a typed value.
+        r11 = run_cli("amend-source", "--ref-id", RG or "-", "--field", "lang_detected", "--replacement", "EN",
+                      "--reason", "fixture: a typed language", "--session", S)
+        r12 = run_cli("amend-source", "--ref-id", RG or "-", "--field", "lang_detected", "--replacement", fr.lower(),
+                      "--reason", "fixture: the spelling only", "--session", S)
+        record("PCA-55c", "amend-source refuses to change a recorded language to another (it would switch off F10 and "
+               "F11), naming correct-source and add-gap; a change of letter case only is accepted",
+               r11.returncode != 0 and "correct-source" in r11.stderr and "add-gap" in r11.stderr
+               and q("SELECT lang_detected FROM evidence_sources WHERE ref_id=?", RG) == [(fr,)] and r12.returncode == 0,
+               f"{r11.stderr[-300:]} / {r12.stderr[-300:]}")
+        # PR-1 adversarial finding 2: a scope move carries the tier, so it cannot take a statute to a research tier;
+        # and the Python API derives the tier itself when none is passed.
+        r13 = add_pc("PC-A fixture statute filed as an international standard", "standard_eb", "code")
+        RS = ref_of("PC-A fixture statute filed as an international standard")
+        _nat = min(sorted(VALID_SCOPES_BY_TYPE["standard_eb"]), key=lambda s_: TIER_MAP[("standard_eb", s_)])
+        r14 = run_cli("amend-source", "--ref-id", RS or "-", "--field", "scope", "--replacement", _nat,
+                      "--reason", "fixture", "--session", S)
+        record("PCA-13d", "a scope move that would derive a research tier for a source_type 'code' row is refused",
+               r13.returncode == 0 and RS and TIER_MAP[("standard_eb", _nat)] < dbcore.REGULATORY_FROM_TIER
+               and r14.returncode != 0 and "regulatory stratum" in r14.stderr
+               and q("SELECT scope FROM evidence_sources WHERE ref_id=?", RS) != [(_nat,)], r14.stderr[-300:])
+        r15 = refusal(db.insert_evidence_source,
+                      {"year": 2006, "evidence_type": "clinical", "scope": HI_PC, "verification_status": "UNVERIFIED",
+                       "source_type": "code", "title": "PC-A fixture statute through the API with no tier"},
+                      S, dry_run=True, authors=db.parse_author_flags(["corp|Fixture Ministry"]))
+        record("PCA-13e", "insert_evidence_source called with no tier derives it, and refuses a code at a research tier",
+               r15 is not None and "regulatory stratum" in r15, r15)
+    except Exception as exc:  # noqa: BLE001 -- a crash is red, never a pass
+        import traceback
+        traceback.print_exc()
+        record("PCAR", "the PC-A section ran to its end", False, f"{exc.__class__.__name__}: {exc}")
 finally:
     shutil.rmtree(TMP, ignore_errors=True)
 

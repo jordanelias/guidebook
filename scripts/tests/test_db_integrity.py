@@ -857,7 +857,7 @@ def run_checks(db_path):
         "ref_id", "doi", "pmid", "pmcid", "url", "pub_title", "pub_year",
         "verification_status", "metadata_quality", "doi_resolution_outcome",
         "url_resolution_outcome", "verified_by_tool", "last_verified_at",
-        "verification_attempt_count", "pages", "pub_month", "language",
+        "verification_attempt_count", "pages", "pub_month",
         "subtype", "citation_count", "url_last_fetched", "url_match_similarity",
     }
     missing_cols = required_cols - es_cols

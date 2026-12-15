@@ -10027,3 +10027,106 @@ Readings, each the recorder's and unratified:
 CONDITION: any session putting a question to the owner, or editing a document the guide is meant to agree with.
 ACTION: (1) Before putting a question to the owner, look its type up in the guide. (2) Keep the guide's quotations exact: the check enforces it. (3) Where the guide and a document differ, the guide's §5c lists the difference; fix the document, never the guide's quotation.
 DATE: 2026-12-14 — owner instructions, in session.
+
+
+## Owner answer 2026-12-14 (sixth) — the 17 countries are admitted and scoped out (OD-143)
+
+Given in the same session, in reply to the question left open by "Owner answers 2026-12-14 (fourth)" (the countries named in the language map but absent from the jurisdiction list, under OD-46 "admit as declared, scoped-out codes", 2026-11-19). Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> Name the 17 countries as admitted and scoped out
+
+OD-143 STATUS: ANSWERED BY THE OWNER
+
+The countries, by their ISO 3166-1 alpha-2 codes, as held in `lang_jur_map`: AR, AT, CL, CO, CR, CY, EC, ET, GH, GT, MA, MX, PE, PH, TH, TZ, UY.
+
+Readings, each the recorder's and unratified:
+1. Each of the seventeen is admitted to `base_jurisdictions` as a country and stays scoped out of research: the scope of each of its pairs in `lang_jur_map` is already `scoped-out` and is not changed (OD-04; 2026-12-02 in-scope set). Being in the vocabulary does not make a code in scope.
+2. This entry is the owner entry that names each code, so `db.py add-jurisdiction` may cite it as its approval.
+3. The English name of each is written from a fetched source (the UN M49 list fetched this session, `retrieval-log/session_2026-12-14-lang-jur-map-codes/`), in the short form the held names use where the source offers one; the name form for TZ ("Tanzania" or "United Republic of Tanzania") is settled by a delegated adjudicator under the CSA/ISO naming priority (2026-11-18), logged for the owner's vetting. [ASSUMPTION: the owner's instruction names the countries and their standing, not their name forms — basis: his words.]
+CONDITION: any session writing `base_jurisdictions` or citing a code of the seventeen.
+ACTION: (1) The admission is data, done in the data PR that follows the tooling PR (`CLAUDE.md` rule 10): seventeen `db.py add-jurisdiction` calls citing this entry, through a scratch copy and a data migration. (2) With the codes admitted, the exemption of `lang_jur_map` in `scripts/audit/jurisdiction_db_vocabulary.py` (`CANDIDATE_TABLES`) is deleted and a foreign key from `lang_jur_map.jurisdiction` to `base_jurisdictions` is considered.
+DATE: 2026-12-14 — owner answer, in session.
+
+
+## Owner answer 2026-12-14 (seventh) — a code-only answer is stated; code can ground a specification (OD-96)
+
+Given in the same session, on reading the remediation plan's open questions (OD-96, the code half of Q-B5, REFERRED BACK TO THE OWNER). Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> Code-only answer is stated. Code is acceptable and can be used to ground specifications.
+
+OD-96 STATUS: ANSWERED BY THE OWNER
+OD-97 STATUS: REFERRED BACK TO THE OWNER (unchanged: the grey half is not addressed by these words)
+
+Readings, each the recorder's and unratified:
+1. OD-96's option (a), with the state fixed: a cell whose evidence is only code (T4–T6) shows its value at its tier's marker (`governance/tier-system.md` §5), with state `stated`, whatever the number of jurisdictions or the richness of the cell. The threshold that made such a cell `provisional` or `pending` ("rich enough", `governance/evidence-methodology.md` §2.3; `regulatory_richness` in `scripts/assess/assess_cell.py`) no longer decides whether a value shows or what its state is.
+2. "Can be used to ground specifications": a determination may rest on code alone. Code remains evidence of the weaker grade ("that's tier 4/5/6, so just a weaker grade figure", answer 5 of "Owner answers 2026-12-14"); the marker is unchanged. [ASSUMPTION: the walling-off of T4–T6 from full-strength anchoring means the marker, not the state — basis: the two answers read together.]
+3. The glossary's **stated** and **provisional** entries (section 7 items 47 and 48) carry this as the sense of `stated` for a code-only answer.
+CONDITION: any session computing a specification whose evidence is code only.
+ACTION: (1) Batch E of `workplan/2026-12-14-premise-check-remediation/PLAN.md` (F03) builds it: one code source gives its value at its marker, state `stated`. (2) The prose that says a thin code-only cell is `provisional` (`governance/evidence-methodology.md` §2.3 and any caller found by sweep) is corrected in the same PR.
+DATE: 2026-12-14 — owner answer, in session.
+
+
+## Delegated resolution 2026-12-14 — OD-146 remainder: a credited author or contributor row on retrieved proof is a condition of Co-1 standing; what follows for REF-01084
+
+A resolution by an Opus-class model under the owner's delegation ("Owner statement 2026-12-14 (third) — Opus or Fable resolves the open issues"), judged against the owner's three criteria (entry "Owner delegation 2026-11-12"); **not the owner's words**; standing until the owner reverses it; **not to be relied on until a different instance has checked it** (that entry's ACTION (1)). It resolves only what "Owner answers 2026-12-14 (fourth)" left open on OD-146. It defines no tier and admits or excludes no source by judgment (`governance/decision-protocol.md` §2.4 items 3 and 6; OD-79): it applies the Co-1 row and OD-51 as ratified.
+
+**The question.** Is a credited `author` or `contributor` row, whose name is found in the source's retrieved bytes, a condition of Co-1 standing; and what follows for REF-01084 (Co-1, tier 1; its `co1_provenance` says "the bytes do not state that the authors are blind")?
+
+**The record.** "Co-researchers as per academia." (the owner, 2026-12-14); OD-51, "yes, on retrieved proof of authorship" (ratified default, 2026-11-19); D-0178 (a Co-1 tier is unwarranted-pending unless `co1_provenance` names the co-production); `CLAUDE.md` §5(c) (verification leaves an artefact; a field is never written from memory) and its third thing, "Co-1 co-producers are evidence and stay credited"; `governance/tier-system.md`'s Co-1 row (DPOs; "Co-1 only where the record names the co-production on retrieved proof").
+
+**The resolution.** (1) Yes. A source holds Co-1 only while at least one of its `evidence_source_authors` rows, role `author` or `contributor`, names the co-producer its `co1_provenance` names (a person, or an organisation of disabled people), found in the bytes logged for that source. The machine tests presence only: a byline of researchers who are not the co-producers passes the refusal but does not meet the condition. Academia credits co-researchers as authors, or as acknowledged contributors where the work names them so; a corporate author is a credited author, so an organisation of disabled people credited on its own publication meets it. (2) The condition is necessary, not sufficient: the D-0178 warrant still says, in `co1_provenance`, that the credited party is the co-producer; the machine checks presence in the bytes, the warrant carries the judgment. (3) A credited row is written only from the bytes: `author` at admission, `contributor` through `correct-source`, each refused when its name is absent from the logged payload. (4) REF-01084: its one row credits Näkövammaisten liitto ry, a federation of visually impaired people, as corporate author, and its warrant says the bytes print that name. If the presence test finds the name in its logged bytes, the condition is met and it keeps Co-1; its warrant's sentence about the authors' sight is then beside the point, since the credited co-producer is the organisation, not named individuals. If the name is not found, Co-1 is unwarranted-pending and the source is moved off `co1` by `amend-source --field evidence_type`, citing this entry, to the type its bytes support. Whether its figures are a restated norm (T2, owner 2026-12-07) is not changed here; that entry's own reading holds that they are the service's product choices and not a restated norm.
+
+**What decided it.** Criterion 1: OD-51 already conditions Co-1 on retrieved proof of authorship, and §5(c) requires the proof to be an artefact; a free-text warrant alone (the premise check found "x" accepted) is an assertion no check can contradict. Criterion 3: Co-1's warrant is co-production, so the co-producers are recorded as credited rows rather than erased into a sentence. Criterion 2: a reader can see who produced the evidence behind ●.
+
+**Reversal condition.** The owner ruling that Co-1 may rest on a warrant without a credited row, or that a corporate author does not credit an organisation's members as co-researchers.
+
+OD-146 STATUS: RESOLVED UNDER DELEGATION (the remainder; the test "as per academia" is the owner's)
+OD-146 CHECK: confirmed with corrections applied (a different Opus-class instance, 2026-12-15)
+
+CONDITION: any session admitting or re-typing a source as Co-1, crediting co-researchers, or repairing REF-01084.
+ACTION: (1) `add-source --evidence-type co1` and `amend-source --field evidence_type` to `co1` refuse a source with no `author` or `contributor` row found in its logged bytes. (2) Credit a co-researcher a source names as a contributor with `correct-source --contributor`, from the bytes. The refusal acts only when a source is written, not on rows already held. (3) The data PR tests every live Co-1 source: REF-01084 passes the presence test and keeps Co-1; REF-01009's four co-researchers named in its acknowledgements are credited with `correct-source --contributor`; REF-00993 (DPI Japan, a disabled people's organisation credited on its own publication) passes once the presence test matches a corporate name without its parenthetical gloss; it is not re-typed for a gloss in the name cell (the check of 2026-12-15 found the earlier "no logged bytes" wrong: the page is logged and prints the short name). (4) Do not rely on this entry until its check line reads confirmed.
+DATE: 2026-12-14 — delegated resolution, not an owner statement.
+
+
+## Owner instructions 2026-12-14 (eighth) — keep this session as a reference; save the patch, revert, wait for #266
+
+Given in the same session, after the owner saw that the opening request had been carried out on the wrong pull requests (#255 and #256 for #265 and #266). Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim, in the order given:
+
+> Oh God. Is this using #265 and #266 despite me accidenrally writing 255 and 256?
+
+> Please commit this session as reference for future sessions. This is an incorrect session.
+
+> So once Pr#266 DOES merge, can we pull it in and sort everything out and go from there?
+
+> Save the patch, revert, and wait for #266
+
+Readings, each the recorder's and unratified:
+1. The opening request was meant for #265 and #266; the session evaluated #255 and #256 as typed. The session is kept as a reference and marked incorrect in `scratchpad/123452ba-c155-51b1-a02e-50b204295f90/SESSION-NOTE.md`, which says what in it still holds.
+2. The half-built tooling changes were saved as a patch (`scratchpad/123452ba-c155-51b1-a02e-50b204295f90/unfinished-pr1/`) and reverted from the tree. Work waits for PR #266 to merge; then main is merged into the branch, the translation-pointer finding is re-derived (expected none), and the tooling PR resumes from the plan.
+CONDITION: any session meeting a PR number that is already merged or closed, or resuming the premise-check remediation.
+ACTION: (1) When given PR numbers that are merged or closed, say so and ask whether a transposition was meant before building on the result. (2) Resume as the SESSION-NOTE says, after #266 merges.
+DATE: 2026-12-14 — owner instructions, in session.
+
+
+## Owner instruction 2026-12-15 — PR #266's currency and the ecosystem clarifications supersede the incorrect session
+
+Given in the same session, after PR #266 merged. Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> #266 has now merged. Ensure that you respect #266 currency as the session was dedicated towards ecosystem clarifications, which I want you to treat as superseding your session
+
+Reading, the recorder's and unratified: where this session's work (`scratchpad/123452ba-c155-51b1-a02e-50b204295f90/`, `workplan/2026-12-14-premise-check-remediation/PLAN.md`, the unfinished patch) differs from what #266 and the other ecosystem PRs put on `main`, `main` stands. Done on contact: the translation-pointer finding (F09, batch D1) is closed by #266 and re-derived (the pointer audit passes); the plan, the premise-check report and the session note say so. Every other plan item is re-checked against `main` before it is built.
+CONDITION: any session resuming the premise-check remediation or reading the 2026-12-14 session record.
+ACTION: (1) Treat `main` as current. (2) Re-derive a finding before acting on it. (3) Reapply the saved patch only item by item.
+DATE: 2026-12-15 — owner instruction, in session.
+
+
+## Owner instruction 2026-12-15 (second) — South Korea is named as the UN list names it
+
+Given in the same session, on reading the re-check of the remediation plan (item F63: every held jurisdiction name is in the UN M49 list except KR "South Korea" and TW). Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> change South Korea to match the UN list
+
+Reading, the recorder's and unratified: `base_jurisdictions.name_en` for `KR` is written as the UN M49 list gives it, "Republic of Korea" (the list fetched this session, `retrieval-log/session_2026-12-14-lang-jur-map-codes/`, where "Democratic People's Republic of Korea" is the other Korea). It is a base data repair, done through the data PR that follows the tooling PR (`CLAUDE.md` rule 10), by `db.py name-jurisdiction` and a data migration, with the repair logged. [ASSUMPTION: the instruction concerns the name of `KR` only; the other held names already match the list, and TW (admitted by the owner, absent from the list) is not changed — basis: the re-check's F63 row.]
+CONDITION: any session writing or rendering a jurisdiction name.
+ACTION: (1) Add to the data PR's repairs (`PLAN.md` batch D2, F63): `KR` `name_en` becomes "Republic of Korea". (2) Do not touch the canonical database while the tooling PR's migrations are in flight.
+DATE: 2026-12-15 — owner instruction, in session.

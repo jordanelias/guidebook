@@ -138,8 +138,8 @@ class EvidenceCellState(str, Enum):
     tier3-stated-threshold DR, ACCEPTED 2026-07-13):
     - stated: ≥1 anchoring source at Tier 1, Tier 2, Co-1, or Co-2 (Tier 3
       alone never suffices)
-    - provisional: T3-clinical-alone, or Tier 4–6 only meeting the richness
-      threshold
+    - provisional: T3-clinical-alone (a Tier 4–6-only cell is stated: owner
+      2026-12-14 (seventh), OD-96)
     - pending: too sparse to synthesize (includes T3-grey-alone)
     - not_applicable: parameter irrelevant for this population
     """

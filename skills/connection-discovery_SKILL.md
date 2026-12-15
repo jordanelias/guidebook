@@ -119,15 +119,16 @@ Count before and after: `python3 scripts/db.py connections --status PENDING` lis
 groups them by confidence only), and the list should have grown by the number logged. Consumption: when a
 determination uses a connection, `db.py update-connection --con-id CON-NNNN --status CONSUMED --session …`
 (`--status` is `connections.status`, from the CHECK). A connection that reveals a conflict goes to
-`cross-population-conflict-mapper`; do not log the conflict here. `connections.opus_reviewed` exists and no
-verb sets it; do not claim a review that no row records.
+`cross-population-conflict-mapper`; do not log the conflict here. No column records a review of a connection;
+do not claim one.
 
 ## Rules
 1. Never type a connection id: the writer computes it.
-2. No code reads `connections` or `connection_targets`: the reader of a connection is the operator at the adversarial
-   pass, and the determination run (`scripts/assess/assess_cell.py`) does not take it as input. Whether the engine
-   should is open owner question 12 of the 2026-11-06 round-3 adjudication
-   (`workplan/2026-11-06-run-pipeline-round-3-adjudication.md`).
+2. No code reads `connections` or `connection_targets` yet: the reader of a connection is the operator at the
+   adversarial pass, and the determination run (`scripts/assess/assess_cell.py`) does not take it as input. The owner
+   has answered that the determination works from syntheses (OD-147, `grep -n -F "Owner answers 2026-12-14 (fourth)"
+   references/project-standards.md`); the engine reading connections is a tooling change not built while the table is
+   empty (`run-pipeline` section 5).
 3. A relationship with no direct evidence is a CR gap, never a connection.
 4. No `[A-Z]-NN` target and no prefixed free-text target: use the typed flags.
 5. Use the CLI only; the archived registers (`gap_register.md`, `connection-register-active.md`, per-topic

@@ -170,6 +170,23 @@ case("AT-4 an unreviewed proposal does not cover its identity or need; a reviewe
      i1 in unc["identities_without_a_reviewed_triple"] and n1 in unc["needs_without_a_reviewed_triple"]
      and i2 not in unc["identities_without_a_reviewed_triple"] and n2 not in unc["needs_without_a_reviewed_triple"])
 
+# premise check F36: a code no registry holds is refused, never read as "nothing mapped"
+def refusal_text(fn, **k):
+    try:
+        fn(**k)
+    except db.Refusal as exc:
+        return str(exc)
+    return None
+
+
+_unknown = {"identity": ("base_taxonomy_identity", refusal_text(db.lens_crosswalk, identity="NO-SUCH-IDENTITY")),
+            "need": ("access_needs", refusal_text(db.lens_crosswalk, need="NO-SUCH-NEED")),
+            "icf_code": ("base_icf", refusal_text(db.lens_crosswalk, icf_code="z999"))}
+case("AT-5 lens-crosswalk refuses an identity, a need and an ICF code its registry does not hold, naming the registry",
+     all(msg and tbl in msg for tbl, msg in _unknown.values()))
+case("AT-5 a held code with no triple still reads as an empty list, not a refusal",
+     isinstance(db.lens_crosswalk(identity=idents[-1], need=needs[-1], icf_code=icfs[-1])["rows"], list))
+
 shutil.rmtree(TMP, ignore_errors=True)
 print(f"EXAMINED: {len(RESULTS)}")
 print(f"{RESULTS.count(False)} failed")

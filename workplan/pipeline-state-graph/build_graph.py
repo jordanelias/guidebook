@@ -406,7 +406,7 @@ def make_probes():
         rel = T.con.execute("select count(*) from extraction_relations r join source_value_extractions a on a.extraction_id=r.from_extraction_id join source_value_extractions b on b.extraction_id=r.to_extraction_id where a.parameter_id<>b.parameter_id").fetchone()[0] if "extraction_relations" in T.tables else None
         return ("PASS" if with_pid else "FAIL"), {"synthesis_tables": sorted(syn), "with_parameter_id": with_pid, "extraction_relations_edges_between_different_parameters_live": rel, "distinct_parameter_ids_among_extractions": T.con.execute("select count(distinct parameter_id) from source_value_extractions").fetchone()[0], "extraction_relations_stage": T.stage("extraction_relations"),
                                                         "connection_targets_columns": T.cols("connection_targets"),
-                                                        "conflicts_key_columns": [c for c in T.cols("conflicts") if c in ("item_code", "pop_a", "pop_b", "parameter_id")]}
+                                                        "conflicts_key_columns": [c for c in T.cols("conflicts") if c == "parameter_id" or re.fullmatch(r"(identity|icf|needs)_code_[ab]", c)]}
 
     @probe("P-Y", "specifications: parameter_id NOT NULL and the at-least-one-lens CHECK", ["LED-130", "LED-091"])
     def _(T):
