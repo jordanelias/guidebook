@@ -20,7 +20,7 @@ from pathlib import Path
 DB = Path(os.environ.get("GUIDEBOOK_DB_PATH",
                          Path(__file__).resolve().parents[2] / "data" / "guidebook.db"))
 TOKENS = re.compile(r"^[^,;|\n]{1,40}([,;|]\s*[^,;|\n]{1,40}){1,}$")
-APPENDED = re.compile(r"\|\| (CORRECTED|NOTE)|\n\[\d{4}-\d\d-\d\d|; \[20")
+APPENDED = re.compile(r"\|\| (CORRECTED|NOTE)|\|\| [A-Z]+ \d{4}-\d\d-\d\d|\n\[\d{4}-\d\d-\d\d|; \[20")
 
 
 def _is_json_container(v: str) -> bool:
