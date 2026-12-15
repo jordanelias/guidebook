@@ -372,7 +372,7 @@ is listed open (§5a).
 
 - **OD-144's second half and OD-152's display half** are applied from the record in §4 and logged for his vetting on the
   first rendered page; they are not put to him as questions.
-- **Carried open, already numbered:** OD-92 (delegated; leaning (a), §2b); OD-97 (`provisional` for grey-only cells; OD-96, the code half, is answered: `stated`; glossary §7 items 47, 48); OD-94; glossary §7 item 29 (umbrella identities); item 22 (a category
+- **Carried open, already numbered:** OD-92 (delegated; leaning (a), §2b); (OD-96, the code half, is answered: `stated`; OD-97, the grey half, is answered: a grey-only answer is `pending` and the specification is not rendered, "grey only answers means that the specification isn't rendered", 2026-12-15, ledger "Owner answers 2026-12-15 (sixth)"; glossary §7 items 47, 48); OD-94; glossary §7 item 29 (umbrella identities); item 22 (a category
   groups parameters, items or both: the 2026-12-07 example puts items under categories, the 2026-11-17 ruling puts
   parameters there). Whether the book's output licence (reported A11) stands has no owner words; ask only when a session
   needs it.

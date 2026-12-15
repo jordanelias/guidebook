@@ -10217,3 +10217,25 @@ Reading, the recorder's and unratified: the convention is the ISO 3166 standard,
 CONDITION: any session writing or renaming a jurisdiction code.
 ACTION: The adjudication (`workplan/2026-12-15-jurisdiction-code-convention/ADJUDICATION.md`) takes this as its convention and chooses between the alpha-2 and alpha-3 forms, or recommends the owner's ruling where the cost is real.
 DATE: 2026-12-15 — owner instruction, in session.
+
+
+## Owner answers 2026-12-15 (sixth) — alpha-3 for country codes (OD-163); the KR rename was legitimate; grey-only answers are not rendered (OD-97)
+
+Given in the same session, in reply to the open items of the data PR #269. Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> alpha-3
+> rename legitimate
+> who is TZ
+> grey only answers means that the specification isn't rendered
+
+OD-163 STATUS: ANSWERED BY THE OWNER ("alpha-3": ISO 3166-1 alpha-3 for the code of every country; the meta codes are the adjudication's to place, as it recommends: `EU`, `UN`, `INT`, `ISO` unchanged)
+OD-97 STATUS: ANSWERED BY THE OWNER (a grey-only answer is not rendered)
+
+Readings, each the recorder's and unratified:
+1. **OD-163.** Every `kind = 'country'` code in `base_jurisdictions` and wherever it is held becomes its ISO 3166-1 alpha-3 code (`USA`, `GBR`, `CAN`, `KOR`, `CHN`, ...), per `workplan/2026-12-15-jurisdiction-code-convention/ADJUDICATION.md` (delegated, check pending). This supersedes the owner's earlier examples (`UK`, `CAN`, `USA`, `CN`) where they differ, per "just use ISO 3166". The code list is fetched from the ISO 3166 source, never typed from memory. It is a tooling PR (schema enumeration, writers, vocabulary, the table CHECK, the retired-row trigger, `-- AFTER_DATA:` ordering) and then a data PR (the rows), in that order (rule 10), after PR #269 merges.
+2. **"rename legitimate"** answers the question put on #269 whether the hand UPDATE of KR's name ("South Korea" to "Republic of Korea", SR-072) was a legitimate spot repair under his 2026-12-07 ruling. Read: yes. [ASSUMPTION: "rename" is that UPDATE, the only rename put to him — basis: the question of the same turn.]
+3. **"who is TZ"** is a question to the recorder, not a ruling: TZ is the United Republic of Tanzania (ISO 3166-1 alpha-2 `TZ`, alpha-3 `TZA`). The held name form is the UN M49 list's, "United Republic of Tanzania", per his KR instruction; it stands unless he says otherwise.
+4. **OD-97.** An answer resting only on grey sources is `pending`: no value is stated and the specification is not rendered. This is OD-97's option (b) ("No value until a non-grey source exists"), and what the engine already does. The grey sources are kept and shown with `⚠` as evidence on the cell's record; they do not make a specification.
+CONDITION: any session writing a jurisdiction code, computing a cell that rests on grey sources alone, or reading the glossary's items 47 and 48.
+ACTION: (1) After #269 merges, the tooling PR renames the country codes to alpha-3 (fetch the ISO list; sweep every caller; `schemas/enums.py`, the table CHECK, the trigger, the validators, skills and prose), then the data PR. (2) The glossary's items 47 and 48 and the guide's OD-97 line carry reading 4.
+DATE: 2026-12-15 — owner answers, in session.
