@@ -250,4 +250,4 @@ Known resolution archetypes (apply where evidence supports):
 3. Always check whether a proposed resolution for Pop A creates a NEW conflict for Pop C
 4. SURFACE-TEXT (VIS ↔ MOB) is the only domain with a fully evidence-based resolution (truncated dome sizing per JIS/ISO). All other domains have weaker evidence.
 5. Dementia village literature is the richest source for cross-population conflict evidence because residents co-occur DEM + MOB + VIS + DEAF
-6. Do not search by population pair (55 pairs). Search by conflict domain (12 domains).
+6. Do not search by population pair. Search by conflict domain (the matrix in §1).
