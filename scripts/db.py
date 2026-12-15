@@ -8174,7 +8174,7 @@ def insert_parameter(term_id: str, session: str, notes: str = None,
     DELIBERATELY NOT REFUSED: a term with no adjudication. The first cut of this writer
     demanded a NAMES-NEW/NAMES-EXISTING row, on the reasoning that a parameter is the
     output of judgment (D-0173). Exercised against a scratch copy, that refusal blocked
-    all 88 live terms, because `term_adjudications` holds 0 rows and the vocabulary was
+    every term then live, because `term_adjudications` held no row and the vocabulary was
     seeded by dedicated sessions in May and July — before observe/adjudicate existed.
     Two provenances are both legitimate: a term MINTED from an observation carries
     NAMES-NEW by construction, and a term that IS the base vocabulary has no observation
@@ -12377,8 +12377,8 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
       difference because the row is still there. `assess_cell.validate_parameter()`
       refuses the same thing at the other end; both ends refuse or neither does.
 
-    * FK-INTO-EMPTY-PARENT, refused EARLY and by name. `base_parameters` holds 0 rows
-      today, so a bare INSERT dies with `FOREIGN KEY constraint failed` at INSERT and
+    * FK-INTO-EMPTY-PARENT, refused EARLY and by name. While `base_parameters` is empty
+      a bare INSERT dies with `FOREIGN KEY constraint failed` at INSERT and
       never at migration time — the exact failure CLAUDE.md §4 says "makes a broken
       table look healthy": the schema parses, a rebuild reproduces it exactly, and
       every gate stays green over a table that cannot accept a row. The refusal here

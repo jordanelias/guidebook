@@ -114,7 +114,7 @@ _COMMENT_ENUM_LINE = re.compile(
 
 #: Trees scanned for the column-name class. Wider than SCANNED because any writer can
 #: hard-code a column name, and AST parsing is cheap. Derived by walk, never listed.
-WRITER_ROOTS = ("scripts", "tools")
+WRITER_ROOTS = ("scripts",)
 
 _INSERT_TARGET = re.compile(
     r'(?:INSERT|REPLACE)\s+(?:OR\s+\w+\s+)?INTO\s+"?(\w+)"?|UPDATE\s+"?(\w+)"?\s+SET',

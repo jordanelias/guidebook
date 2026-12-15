@@ -27,7 +27,7 @@ stages:
     kind: integrity
     criterion: Every base vocabulary validates against its declared schema and its own CHECK constraints.
     references: D-0167; CLAUDE.md §4 (vocabularies come from the schema, not a list in code)
-    check: scripts/validate_schema.py
+    check: scripts/audit/column_vocabulary_audit.py
   - id: base-names-resolve
     kind: integrity
     criterion: Every table and view named by an executable or instructional caller -- scripts, tools,

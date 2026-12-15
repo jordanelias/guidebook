@@ -1455,8 +1455,8 @@ def check_declared(conn, table: str, column: str, value, context: str):
 
 
 # THE THREE LENSES (owner 2026-08-28, the medical lens deleted 2026-11-16; CHECK relaxed to "at least one" by D-0182): each lens
-# column, the registry its real FK points into, and that registry's key. `assess_cell.LENS_COLUMNS` is this dict; `db._LENS_COLUMNS`
-# mirrors it deliberately (test_icf_hierarchy HI-0 holds the two equal).
+# column, the registry its real FK points into, and that registry's key. `assess_cell.LENS_COLUMNS` is this dict, and `db._LENS_COLUMNS`
+# is this same object (test_icf_hierarchy HI-0 asserts `is`).
 LENS_COLUMNS = {
     "identity_code": ("base_taxonomy_identity", "identity_code"),
     "icf_code": ("base_icf", "icf_code"),
@@ -1584,7 +1584,7 @@ def schema_choices(table: str, column: str):
     # connection's first query forces a parse of the whole schema -- 77 tables and 20
     # views -- so the call costs 2.28 ms where connect+close alone is 0.03 ms.
     #
-    # db.py builds its argparse tree at import, and that tree contains 23 schema_choices
+    # db.py builds its argparse tree in main(), and that tree contains 23 schema_choices
     # calls, so EVERY db.py invocation paid 62.6 ms before doing anything -- about 35% of
     # `db.py --help` (0.178 s wall), including subcommands that never touch the column in
     # question. The research sessions in this repo run db.py 60-136 times each, so it was
