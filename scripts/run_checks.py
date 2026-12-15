@@ -409,7 +409,7 @@ def nothing_in_scope(output):
     that into a FAIL for the checks that declared a floor; this is the other half,
     for checks whose corpus is *legitimately* empty. They are correct, and they are
     still not evidence. Rendering them `[PASS]` is how a green run overstates its
-    own coverage: on 2026-09-16, 13 of 65 checks examined zero records, five of them BLOCKING,
+    own coverage: in the 2026-08-14 audit, 13 of 65 checks examined zero records, five of them BLOCKING,
     and the runner reported all thirteen as earned green (derive today's figure with --all).
 
     The signal is the `EXAMINED:` line the checks already print — this adds no new

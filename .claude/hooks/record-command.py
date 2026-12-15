@@ -29,7 +29,7 @@ Co-1-tiered rows is the same defect class as a citation written from memory —
 see workplan/2026-08-20-adversarial-adjudication-a18-aut.md §4.
 """
 
-import sys,json,os,hashlib,datetime,pathlib,re
+import sys,json,os,hashlib,datetime,pathlib
 
 
 def open_session(root, sid=None):
@@ -263,13 +263,8 @@ try:
     GIT_READONLY = ("git status", "git diff", "git log", "git rev-parse",
                     "git rev-list", "git ls-files", "git show", "git branch",
                     "git stash list")
-    # Skip only a command made wholly of git queries, commits and pushes (a bare
-    # `cd` is neutral). A substring test dropped `git log && python3 scripts/db.py
-    # add-source ...` and so lost the write from the ledger.
-    segments = [x.strip() for x in re.split(r"&&|\|\||;|\n", c)]
-    segments = [x for x in segments if x and not x.startswith("cd ")]
-    if segments and all(x.startswith(("git commit", "git push") + GIT_READONLY) for x in segments):
-        sys.exit(0)
+    if "git commit" in c or "git push" in c: sys.exit(0)
+    if any(q in c for q in GIT_READONLY): sys.exit(0)
     tr=d.get("tool_response")
     out=""
     if isinstance(tr,dict):

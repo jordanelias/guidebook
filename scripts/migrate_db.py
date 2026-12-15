@@ -582,6 +582,8 @@ def main():
         sys.exit(selftest())
 
     if args.rebuild:
+        if args.dry_run:
+            p.error("--dry-run does not apply to --rebuild (a rebuild has no preview)")
         rebuild_from_migrations(args.rebuild)
     else:
         run_migrations(dry_run=args.dry_run, applied_by_session=args.session)
