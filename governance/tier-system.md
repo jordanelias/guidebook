@@ -2,7 +2,7 @@
 
 **Status:** OPERATIVE — 2026-05-25; amended 2026-07-20 (§8–§10 added; §3 binary rule superseded).
 **Source decision:** Owner directive 2026-05-25 ("t2>t3 this is enshrined") closing GAP-273 and resolving GAP-296; owner directive 2026-07-20 (weighted-strength anchoring) enshrined by `decisions/DR-2026-07-20-weighted-strength-anchor-model.md`, closing GAP-298 and GAP-299.
-**Supersedes:** drift between PI v10.14 line 138 implicit usage and `skills/guidebook-auditor_SKILL.md` §4.1 explicit ladder.
+**Supersedes:** drift between PI v10.14 standing rule #9 step 5 implicit usage and the guidebook-auditor skill's §4.1 explicit ladder (skill since deleted; git history).
 
 ---
 
@@ -13,12 +13,12 @@ The Guidebook's evidence tiers run T1–T6 with two parallel community-knowledge
 | Tier | Evidence character | Typical `evidence_type` | What it can anchor |
 |---|---|---|---|
 | **T1** | Primary research with intervention-level or biomechanical control on the parameter under design | `clinical`, occasionally `grey` for unpublished primary | Best-practice claims that turn on physiological / behavioural / biomechanical mechanism |
-| **Co-1** | Disability-led lived-experience publications — DPOs, named-org Deaf / blind / wheelchair-user / mental-health / autism-organisation outputs; CRPD Art. 4.3 consultation outputs | `co1` | Best-practice claims that turn on user-stated preference, dignity, autonomy, or self-determined accommodation. Co-1 ranks alongside T1 because primary-research evidence and lived-experience evidence are non-substitutable on different claim types |
+| **Co-1** | Disability-led lived-experience publications — DPOs, named-org Deaf / blind / wheelchair-user / mental-health / autism-organisation outputs; CRPD Art. 4.3 consultation outputs. Co-1 only where the record names the co-production on retrieved proof (D-0178, OD-51); an organisation's restatement of a norm is T2 (owner, 2026-12-07) | `co1` | Best-practice claims that turn on user-stated preference, dignity, autonomy, or self-determined accommodation. Co-1 ranks alongside T1 because primary-research evidence and lived-experience evidence are non-substitutable on different claim types |
 | **T2** | Community-consensus synthesis above primary studies but below international standards. Two streams: (a) systematic reviews / meta-analyses; (b) named-organisation evidence-based standards (DPO guidelines, professional-body standards) | `sr_meta`, `standard_eb`, occasionally `co2` for community-of-professional synthesis | Best-practice claims that turn on synthesised evidence across multiple primary studies, OR on professional-body / DPO position |
 | **Co-2** | OT / professional-body CPGs (CAOT, AOTA, RCOT, COTEC, WFOT, national equivalents) | `co2` | Best-practice claims that turn on clinical-professional consensus on rehabilitation or activity-of-daily-living adaptation |
 | **T3** | Clinical primary research at lower control level (cross-sectional, observational, qualitative, single-centre) plus grey-literature primary research | `clinical` (predominant), `grey`, occasionally `standard_eb` for specialised technical guidance | Supporting evidence for best-practice claims; rarely the sole basis |
-| **T4** | International standards (ISO, IEC, CEN, BSI PAS, EN 81-70, EN 17210, etc.) — published by international bodies; legally significant within their adoption scope | `standard_eb` (predominant) | Code-baseline citations of international harmonisation; supporting evidence for best-practice claims if the standard itself rests on T1/T2 evidence |
-| **T5** | National beyond-code frameworks — best-practice guidance issued by national bodies but not legally enforced (BS 8300, DIN 18040 draft, Boverket BBR advisories, national CPGs scoped to BE) | `national_fw` (predominant), `standard_eb` | Code-baseline citations at national best-practice tier; supporting evidence for best-practice claims if the framework rests on T1/T2 evidence |
+| **T4** | International standards (ISO, IEC, CEN, BSI PAS, EN 81-70, EN 17210, etc.) — published by international bodies; legally significant within their adoption scope | `standard_eb` (predominant) | Code-baseline citations of international harmonisation; anchors best-practice claims at its marker (§5, §8); re-grained (`evidence-architecture.md` G1) if the standard itself rests on T1/T2 evidence |
+| **T5** | National beyond-code frameworks — best-practice guidance issued by national bodies but not legally enforced (BS 8300, DIN 18040 draft, Boverket BBR advisories, national CPGs scoped to BE) | `national_fw` (predominant), `standard_eb` | Code-baseline citations at national best-practice tier; anchors best-practice claims at its marker (§5, §8); re-grained (`evidence-architecture.md` G1) if the framework rests on T1/T2 evidence |
 | **T6** | Statutory code — legally enforceable national / sub-national accessibility code (ADA, AS 1428.1, NZS 4121, EN 81-70 when adopted as legal compliance, NZ Building Code D1/AS1, Approved Document M Vol 2, AS/NZS, GB 50763, MLIT barrier-free law, etc.) | `code` | **Code-baseline citations.** Tier 6 establishes regulatory floor. Superseded by §8 + Option A (2026-07-21): T6 anchors a **○ "best practice as currently known"** claim (§5), flagged code-derived; the convergence of multiple T6 codes on a value is convergence-not-evidence (see §3), retained as the honesty rule |
 
 ## 2. sr_meta placement — T2, not T3
@@ -27,7 +27,7 @@ The decision: systematic reviews and meta-analyses sit at **Tier 2** alongside n
 
 The reasoning, in declining priority:
 
-1. **PI v10.14 line 138 reading.** Rule #9 step 5 enumerates "Tier 1 / Co-1 / Tier 2 / Co-2 / Tier 3 evidence" with T4 / T5 explicitly excluded ("Tier 4 international / Tier 5 national-recommended excluded at this step"). The natural reading positions T2 as the synthesis-tier above T3 primary clinical work and below international standards. SR / meta-analysis is the canonical example of synthesis above primary studies.
+1. **PI v10.14 standing rule #9 step 5 reading** (its text before 2026-12-14; git history). Rule #9 step 5 enumerates "Tier 1 / Co-1 / Tier 2 / Co-2 / Tier 3 evidence" with T4 / T5 explicitly excluded ("Tier 4 international / Tier 5 national-recommended excluded at this step"). The natural reading positions T2 as the synthesis-tier above T3 primary clinical work and below international standards. SR / meta-analysis is the canonical example of synthesis above primary studies.
 2. **Evidence-type homology.** T2's other occupants (`standard_eb` from named DPOs / professional bodies) are themselves synthesis-tier — they aggregate primary evidence into a consensus position. SR / meta-analysis aggregates primary evidence into a statistical consensus position. Same epistemic move, different machinery.
 3. **Citation behaviour.** When a Guidebook claim cites both an SR and a primary clinical study, the SR is treated as the warrant-source and the primary study as one of the inputs the SR weighed. The warrant-source must rank above the input-source. SR > primary clinical.
 4. **GRADE alignment.** The GRADE framework places systematic reviews / meta-analyses of RCTs at the top of the evidence-quality hierarchy. The Guidebook does not adopt GRADE wholesale (the Guidebook reads built-environment claims rather than treatment-effect claims), but the synthesis-above-primary principle is the same.
@@ -70,7 +70,7 @@ The owner's answers of 2026-11-14 govern this section (ledger: "Owner answers 20
 | `⚠` | in place of the circle, where the value's basis is grey (any tier, T3 grey included), unverified (the source could not be retrieved) or thin |
 
 - A value carries `⚠` or a circle, never both.
-- **Thin:** the evidence does not directly concern the people the value is shown for and is conjecture (the owner's working view: "I think thin is when the evidence doesn't directly concern someone but is conjecture"). Not thin: a clinician's professional judgment vetted by colleagues; a derivation by a clinician or an academic. Thin: the project's own inferences (cross-referential analysis, pair testing), and a value that mixes a source's finding with a project inference; each finding shown by itself keeps its own marker.
+- **Thin:** the evidence does not directly concern the people the value is shown for and is conjecture (the owner's working view: "I think thin is when the evidence doesn't directly concern someone but is conjecture"). For a figure shown for a group its source does not name, the owner's rule of 2026-12-14: "Mark as "thin" if and only if there is no existing literature that can be found which connects the unnamed group to the figure", starting from "evidence of absence, ie if there is nothing in repository recorded that establishes the connection", which "is a call for targeted research as well as for mining connections" ("Owner answers 2026-12-14 (second)" and "(third)"). In the schema: a contextual lens link with no `extraction_lens_links.connection_ref_id` (migration 171). Not thin: a clinician's professional judgment vetted by colleagues; a derivation by a clinician or an academic. Thin: the project's own inferences (cross-referential analysis, pair testing), and a value that mixes a source's finding with a project inference; each finding shown by itself keeps its own marker.
 - **Sources that differ:** the value shown carries the marker of its own source, with `⚠` only where that value's own basis is grey, unverified or thin (OD-59).
 - **One stratum only:** a T4-only basis takes `◐`; a T5- or T6-only basis takes `○`. A code value shown as best carries the code-derived flag with the convergence-not-evidence caveat (§3).
 - A floor claim that a verified, retrieved study confirms by absence takes that study's marker (OR-22b).
@@ -78,11 +78,10 @@ The owner's answers of 2026-11-14 govern this section (ledger: "Owner answers 20
 - A derived figure (`figure_role='derived'`) takes the floor of the mean of its inputs' circle ordinals (`●` 3, `◐` 2, `○` 1; owner, 2026-09-13).
 - Unmarked is an error.
 - **Not yet ruled (owner):** how `⚠` enters a derived figure; whether every PROXY grade makes a value thin; how vetting and an author's standing are recorded; a single clinician's unvetted opinion; whether a `provisional` cell ("thin evidence", OD-10) is thin in the `⚠` sense.
-- Until T-117 lands, `schemas/tier_derivation.py` `band()` and the `specifications.marker` CHECK implement the earlier table; the table above governs.
 
 ## 6. Mapping back to legacy guidebook-auditor SKILL §4.1
 
-The previous guidebook-auditor SKILL §4.1 had `[Tier 4]` = systematic review / meta-analysis. That mapping is **superseded**. SR / meta-analysis is `[Tier 2]` per this document. The SKILL file is amended in lock-step with this canonicalization.
+The previous guidebook-auditor SKILL §4.1 had `[Tier 4]` = systematic review / meta-analysis. That mapping is **superseded**. SR / meta-analysis is `[Tier 2]` per this document. The SKILL file has since been deleted (git history).
 
 ## 7. Migration provenance
 
@@ -91,7 +90,7 @@ The previous guidebook-auditor SKILL §4.1 had `[Tier 4]` = systematic review / 
 | Owner decision | 2026-05-25 directive "t2>t3 this is enshrined" |
 | Migration | `scripts/migrations/data_20260525070000_sr_meta_t2_canonicalization.sql` |
 | Gap closure | GAP-273 (CLOSED-FIXED), GAP-296 (CLOSED-FIXED) |
-| Skill amendment | `skills/guidebook-auditor_SKILL.md` §4.1 |
+| Skill amendment | the guidebook-auditor skill §4.1, since deleted (git history) |
 | Session | `session_2026-05-23-bpc-rewrite-phase-b-closure` |
 
 ## 8. Weighted-strength anchor model (2026-07-20)

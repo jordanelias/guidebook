@@ -118,7 +118,7 @@ Used without apology for authorial claims and argumentative moves. Academic hedg
 
 **Singular for the epistemic act; the Guidebook for the position.** The corpus shows a consistent split: "I" carries the interpretive or observational move ("I note that…", "my reading of X is…", "I have reviewed your comments against it"), while positions the author holds on behalf of a party take the party as subject, not a first-person plural. In the Guidebook this resolves as: **"I" for the interpretive act, "this guidebook" for the position.** An editorial "we" holding a substantive position is not this voice — it obscures whether the claim belongs to the author, the evidence, or the project.
 
-> ✓ "I read the 24-jurisdiction convergence as code consensus rather than evidence; this guidebook therefore anchors the value at the flagged weak band."
+> ✓ "I read the jurisdictions' convergence as code consensus rather than evidence; this guidebook therefore anchors the value at the flagged weak band."
 > ✗ "We believe the value should be anchored at the weak band."
 
 ---
@@ -236,7 +236,7 @@ The blanket "shall be" convention is retired (project-standards 2026-04-26). Spe
 | Bad (authority-asserting blanket) | Good (mode-located) |
 |---|---|
 | "Grab bar diameter shall be 32–35 mm." | *Population Mode:* "Tier 3 evidence (Sanford 2010; AOTA 2018) supports a grab bar diameter of 32–35 mm. Population-Mode default: 33 mm. Person Mode: OT assessment resolves the individual's own need, informed by that range, based on grip aperture and pinch strength." |
-| "Threshold height shall not exceed 6 mm." | *Universal Mode:* "Codes across all 24 jurisdictions reviewed require maximum threshold height ≤13 mm; ISO 21542 specifies ≤6 mm. *Population Mode:* Tier 3 evidence (Pavol et al. 2001) shows thresholds above 6 mm intercept gait trajectory in older adults; this guidebook recommends ≤6 mm." |
+| "Threshold height shall not exceed 6 mm." | *Universal Mode:* "Codes across the jurisdictions reviewed require maximum threshold height ≤13 mm; ISO 21542 specifies ≤6 mm. *Population Mode:* Tier 3 evidence (Pavol et al. 2001) shows thresholds above 6 mm intercept gait trajectory in older adults; this guidebook recommends ≤6 mm." |
 | "Acoustic absorption shall be installed in all dining areas." | *Population Mode:* "Tier 3 evidence supports STI ≥ 0.60 in dining areas serving older adults and HoH populations. Acoustic absorption is the primary delivery mechanism; specific product selection resolves at Person Mode against the room's acoustic envelope and the operator's maintenance regime." |
 | "DAR shall be incorporated at construction stage." | "This guidebook treats DAR as mandatory at every mode — Universal Mode through Person Mode — because construction-stage provisions preserve future capacity at negligible cost, whereas retrofit costs are 5–20× higher (see Part 11). The mandate is the guidebook's; it is not external." |
 

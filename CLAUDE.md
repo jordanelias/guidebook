@@ -12,10 +12,12 @@ request layer, standing where the owner would otherwise ask for a topic directly
 three things are never to be got wrong:
 
 1. **Fetch before you write any author, title or figure.** A bibliographic field is never written from memory.
-2. **Keep the original beside every translated figure,** and show an English rendering that records who translated
-   and who reviewed it, and when (`translations`; `db.py translations --show` prints each reviewed one beside its
+2. **Translate before use, and keep the original beside every translated figure,** and show an English rendering
+   that records who translated and who reviewed it, and when (`translations`; `db.py translations --show` prints each reviewed one beside its
    original); never English into `claimed_value` or `claimed_unit`.
 3. **Co-1 co-producers are evidence and stay credited.**
+
+Number every question put to the owner with the next `OD-n`, one continuous series, never restarting at 1, so an answer by number names one question (owner, 2026-12-14).
 
 This file holds **process, workflow and rules only**; every volatile fact (counts, versions, CI state) is derived,
 never stated. Where it disagrees with `decisions/DR-2026-08-19-research-restart-operative-instrument.md`, that
@@ -25,6 +27,7 @@ per rule 0, in which case the ruling wins over both.**
 **What a word means is fixed in `governance/glossary.md`** (owner, 2026-12-07: the worked example and the statements
 that follow it, `references/project-standards.md`). Read it before using or defining a term; where this file or
 any other uses a word differently, the owner's statements win and the glossary names the stale sense.
+**The owner's rulings are collected by question type, with their sources, in `governance/owner-rulings-guide.md`; read it with the glossary, and look a question up there before putting it to the owner.** It supplements this file and never overrides it or a later owner statement.
 
 **Correction histories do not live here.** When a sentence in this file is found wrong, fix the
 sentence and put the account of the error in the commit message; `git log -p CLAUDE.md` is the record.
@@ -102,6 +105,8 @@ text for meaning**, which is where attestations have actually caught deviations.
 **3. Never write `data/guidebook.db` directly.** Migrations only:
 `scripts/emit_data_migration.py` → `scripts/migrate_db.py`. Append-only and immutable once
 committed — fix forward with a compensating migration.
+**AMENDED 2026-12-07** (owner): "spot repairs can touch canonical database though? we just have to log what we spot repaired to pass on for future tool correction".
+Read that ledger entry (`references/project-standards.md`) before a spot repair; its migration route is the owner's ("and then migration for the repairs", 2026-12-07); its log file is the recorder's reading, unratified.
 → Enforced by `migration_reproducibility` (blocking), **which compares row COUNTS only** — an UPDATE
 is invisible to it. `migration_reproducibility_deep` compares every row and is **advisory**.
 
@@ -260,7 +265,7 @@ vocabulary layer the machine gates as a stage.
 | **evidence** | What was admitted, its identity and its verification |
 | **judgment** | What each source asserts for each parameter or provision (the extraction), whether it is sound, and how it weighs |
 | **synthesis** | What the judgments say together — weighing, convergence, cross-slug findings |
-| **specification** | The determination: *therefore 1200 mm, marked ●* |
+| **specification** | The determination: the value shown for a parameter-by-disability-lens, its marker and its state |
 | **render** | Book surfaces, read from the database when rendered (owner, 2026-08-27); no committed file is one |
 
 **Rule 5 is unusable without this table** — you cannot tell a stage-specific fact from a copy
@@ -368,26 +373,31 @@ against the logged payload.
 
 `governance/tier-system.md` is operative. **T1** primary controlled research · **Co-1** lived
 experience / participatory design, **co-primary with T1** under CRPD Art 4.3 · **T2** synthesis ·
-**Co-2** OT professional-body CPGs · **T3** grey primary · **T4–T6** the regulatory stratum, walled
+**Co-2** OT professional-body CPGs · **T3** lower-control or grey primary · **T4–T6** the regulatory stratum, walled
 off from full-strength anchoring.
 
-Markers (owner, 2026-11-14; `governance/tier-system.md` §5): **●** T1, T2, Co-1, Co-2 · **◐** T3, T4 · **○** T5, T6 · **⚠** (U+26A0, no U+FE0F) in place of the circle, never beside it, for a grey, unverified or thin basis. Unmarked is an error.
+Markers: `governance/tier-system.md` §5; **⚠** (U+26A0, no U+FE0F) replaces the circle, never sits beside it. Unmarked is an error.
 States of a parameter-by-disability-lens: `stated` / `provisional` / `pending` / `not_applicable`.
 
 **Co-1's warrant is co-production.** The disabled people who produced the work are part of the
 evidence, not metadata. Erasing them while claiming the tier is the worst failure available here.
 
-Work from the **ICF/access-need frame with codes AND names**, never bare axis codes, never population
-umbrellas. **The crossing is JUDGMENT's output** (owner, 2026-08-27, overruling `DR-2026-08-24`
+Work from the three disability-lenses (identity, ICF, access need) **with codes AND names**, never bare axis codes,
+never an umbrella that erases its members' differences. **The crossing is JUDGMENT's output** (owner, 2026-08-27, overruling `DR-2026-08-24`
 §2.4): harvest concepts at evidence (`db.py observe-term`, verbatim and unjudged), adjudicate at
 judgment. Zero links **after judgment** is a defect. Only a model at the Opus-class-or-above floor
-(DR-2026-06-10; owner 2026-07-25: Fable included) authors judged synthesis text; a determination is
-computed, not written (owner, 2026-09-09).
+(DR-2026-06-10; owner 2026-07-25: Fable included) authors judged synthesis text or adjudicates a
+determination's contextual choice. A determination is *"not so much a strict computation as a contextual
+adjudication"* (owner, 2026-12-14; OD-136): the engine computes the state, the marker (`governance/tier-system.md`
+§5) and the most accommodating value where the rule picks one (owner, 2026-09-09; OR-4, 2026-10-29); where context decides, the
+choice is made by pointing at recorded figures with the reason recorded, and no model types a value, state or
+marker. No column holds such a choice yet: one the engine's judged inputs cannot express is filed as a gap and the
+engine's answer stands. The owner vets the result on the rendered page.
 
 **Both halves of the determination's key are RULED.**
 
 - **Lens.** Owner ruling 2026-08-28 (`references/project-standards.md`): any table attaching a
-  determination to a group of disabled people takes **three lens columns (identity, ICF, access need), one CHECK, real FKs, and
+  determination to a group of disabled people takes **three disability-lens columns (identity, ICF, access need), one CHECK, real FKs, and
   `population_code` is retired in favour of them**. The ruling named four; the owner deleted the fourth, the medical
   lens, on 2026-11-16 (ledger entry of that date; migration 138). D-0182 relaxed that CHECK from "exactly one"
   to **at least one** (`COALESCE(...) IS NOT NULL`), which migration 065 built.
@@ -483,9 +493,9 @@ open. Do not read `slug × population` as any part of the answer: `base_taxonomy
   turn, which is why it beats a remembered rule. Scope the question instead:
   `git diff --quiet -- :/ ':(exclude)transcripts/' ':(exclude)*commands.jsonl'`.
   `scripts/fix_stop_hook_loop.sh` patches the harness hook
-  to read that exclusion from `git config stophook.ignorePath`. **An agent cannot
-  apply it:** the harness classifier blocks it as self-modification, so the owner
-  runs it or approves it when the agent asks. SessionStart also runs it silently
+  to read that exclusion from `git config stophook.ignorePath`. Run it whenever the
+  `grep -c` below prints 0 (owner, 2026-12-04); if the harness classifier blocks
+  it, ask the owner to run it. SessionStart also runs it silently
   (`.claude/settings.json`); whether it took: `grep -c stophook.ignorePath ~/.claude/stop-hook-git-check.sh`.
 - **`run_checks.py --all` over `--changed-from origin/main` is the expensive
   default.** `--all` runs every battery and prints every subject; §1's gate is the
@@ -545,7 +555,6 @@ is barely started.** Query the DB for the real state.
 | What a word means | `governance/glossary.md` |
 | Doctrine | `governance/mission-and-epistemics.md` |
 | Tiers, markers, weighting | `governance/tier-system.md`, `governance/evidence-architecture.md` |
-| Entity model, ICF frame | `governance/conceptual-model.md`, `governance/functional-taxonomy.md` |
 | Decision process | `governance/decision-protocol.md` + recent `decisions/DR-*` |
 | Planning multi-part work, starting subagents | `governance/orchestration.md` |
 | Architecture | `architecture/project-architecture-guidebook-v2.3.md` |

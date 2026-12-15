@@ -356,6 +356,12 @@ try:
                     "retired_by_session = 'session_t004-fixture', retirement_reason = 'T004 fixture: answer without an open "
                     "owner question (T-117)' WHERE parameter_id = ? AND retired_at IS NULL AND ref_id IN (SELECT ref_id FROM "
                     "evidence_sources WHERE COALESCE(verification_status, '') <> 'VERIFIED')", (_cell4[0],))
+        # Migration 171: a figure reaching the cell only by a context link naming no connection is thin and takes ⚠, which
+        # beside ○ is OD-92's refusal; for the same reason each such link of the parameter is given a connection on the copy.
+        _bc.execute("UPDATE extraction_lens_links SET connection_ref_id = (SELECT x.ref_id FROM source_value_extractions x "
+                    "WHERE x.extraction_id = extraction_lens_links.extraction_id) WHERE basis = 'context' AND "
+                    "connection_ref_id IS NULL AND retired_at IS NULL AND extraction_id IN (SELECT extraction_id FROM "
+                    "source_value_extractions WHERE parameter_id = ?)", (_cell4[0],))
         _bc.commit()
         _bc.close()
         _before4 = _t004_q(_b, "SELECT COALESCE(SUM(retired_at IS NULL),0), COALESCE(SUM(retired_at IS NOT NULL),0) FROM specifications")

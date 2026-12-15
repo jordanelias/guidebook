@@ -1,0 +1,11 @@
+# L2 notes (references/project-standards.md:1146-3341)
+
+Method: read every line of the range sequentially (sed). All quotes machine-checked against the file. 22 entries are multi-line blockquotes: the exact text matches only after removing the leading "> " markers (src lines: 1454, 1495, 1538, 1658, 1883, 1885, 1886, 1935, 1965, 1967, 2004, 2056, 2243, 2302, 2457, 2493, 2690, 2862, 2908, 3126, 3180, 3223).
+
+Recurring threads: (1) pipeline shape and naming, 2026-08-25 to 08-28: six then seven stages, `<stage>_items`, base as stage 1, "substrate" stopped then reserved; (2) taxonomies/lenses: base_taxonomy_*, "population" retired, four lens columns, medical model included, ICD-11 at block grain; (3) determination is computed, keyed on canonical parameter, evidence-band rules (code upgraded by research, weighted average, round down); (4) layers 0-4 and what Layer 2 may do.
+
+Corrections/frustration: "yet again e-08.html appears despite me having ruled it doesn't exist a million times" (1603), "has been ruled against for like a month now" (1627); "stop using the word substrate" (2136) and "what the hell is substrate" (2243); "we don't use the word 'population' though" (2457); Layer 2 reading corrected twice same day (2767, 2789); recorder repeatedly invented or over-claimed under an owner banner (see 1684, 2186-2200).
+
+Reversed/narrowed within the slice: six-stage (1454) superseded by seven-stage (2300); "each row of evidence provides one row for judgment" (1538) superseded by 1:N (1845); "Never two lenses in one row" / exactly-one CHECK (2493) superseded by "at least one" (2554); `icf_demands` (08-25/26) superseded by base_taxonomy_icf (2092) and icf_* family (2351); "deciding at Layer 2 isn't allowed" (2740) corrected at 2767; "substrate is retired" (2136) refined to reserved (2207) and "not a stage" ended (2300); base_building one table (2056 reading) became three (2419); 08-26 "demand_*" family superseded 2351. Medical lens "demand-populated" (2977) is a recorder reading overturned at 3004; not extracted.
+
+Unestablished: 2026-09-12 rulings (3070-3088) are recorder-recorded selections with no owner prose; migration-046 owner quotes (1658) are undated (~2026-08); 1406 quote is via DR-2026-08-24 section R8, date inferred. Quoted-from-ledger earlier rulings (e.g. 2249) not extracted.

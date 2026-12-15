@@ -286,7 +286,7 @@ The convergence assessment determines which voice pattern governs the specificat
 | `single_axis` (Co-1 only) | Co-1-A or Co-1-B | "[Source] documents [finding]." or "Co-1 sources document [claim]; sources: [list]." |
 | `single_axis` (clinical only) | §8.1 Tier 1 construction | "[Evidence tier] evidence supports [value]." |
 | `single_axis` (Co-2 only) | §8.1 adapted | "OT professional body guidance ([CPG]) recommends [value]." |
-| `single_axis` (Tier 4–6 only) | §8.1 Universal Mode construction | "[N] jurisdictions' standards converge on [value] — best practice as currently known, at weak (○) code-derived strength only: convergence is not evidence; no anchoring (T1/Co-1/T2/Co-2) basis exists" (mandatory flag + caveat per G1b and amended invariant I3, 2026-07-21 Option A; never unflagged, never above the register map's weak-band row) |
+| `single_axis` (Tier 4–6 only) | §8.1 Universal Mode construction | "[N] jurisdictions' standards converge on [value] — best practice as currently known, at weak (◐ or ○, `tier-system.md` §5) code-derived strength only: convergence is not evidence; no anchoring (T1/Co-1/T2/Co-2) basis exists" (mandatory flag + caveat per G1b and amended invariant I3, 2026-07-21 Option A; never unflagged, never above the register map's weak-band row) |
 | `pending_assessment` | Rendered ONLY with the value-level-convergence-pending disclosure in every register (G8; the register map's `stated_multi_axis` rows carry it) | Axis co-presence is real; value-level convergence is queued, never assumed |
 
 ### 3.5 Cross-entity integration

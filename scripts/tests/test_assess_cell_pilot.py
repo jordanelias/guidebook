@@ -95,9 +95,10 @@ def synth_db(sources, parameter_id=1, extractions_per_source=1,
       -- the only columns of it the engine reads.
       CREATE TABLE extraction_lens_links (
         link_id INTEGER PRIMARY KEY AUTOINCREMENT, extraction_id INT, identity_code TEXT,
-        icf_code TEXT, needs_code TEXT, retired_at TEXT);
+        icf_code TEXT, needs_code TEXT, retired_at TEXT,
+        basis TEXT NOT NULL DEFAULT 'named_in_text', connection_ref_id TEXT);
       CREATE VIEW v_live_lens_links AS
-        SELECT link_id, extraction_id, identity_code, icf_code, needs_code
+        SELECT link_id, extraction_id, identity_code, icf_code, needs_code, basis, connection_ref_id
           FROM extraction_lens_links WHERE retired_at IS NULL;
       CREATE TABLE evidence_population_match (
         match_id TEXT, ref_id TEXT, match_grade TEXT, target_population TEXT);
@@ -210,11 +211,12 @@ def synth_db(sources, parameter_id=1, extractions_per_source=1,
 
 
 def link_lens(conn, extraction_id, lens):
-    """One live link row for a fixture figure, carrying the codes of `lens` (a dict)."""
+    """One live link row for a fixture figure, carrying the codes of `lens` (a dict), and its basis and
+    connection_ref_id where the dict names them (migration 171; the thin rule reads both)."""
     conn.execute("INSERT INTO extraction_lens_links (extraction_id, identity_code, icf_code, "
-                 "needs_code) VALUES (?,?,?,?)",
+                 "needs_code, basis, connection_ref_id) VALUES (?,?,?,?,?,?)",
                  (extraction_id, lens.get("identity_code"), lens.get("icf_code"),
-                  lens.get("needs_code")))
+                  lens.get("needs_code"), lens.get("basis", "named_in_text"), lens.get("connection_ref_id")))
 
 
 FAILED = []
@@ -947,6 +949,43 @@ def main():
                             for j in ("US", "GB", "AU")]), 1,
                   {"identity_code": "MOB"}, "syn-slug", "marker-floor")
     expect("MARKER: a regulatory-stratum-only floor claim is weak", d["marker"] == WEAK, str(d["marker"]))
+    # Thin (owner 2026-12-14, OD-140; migration 171): a figure that reaches the cell only by a context link with no
+    # connection recorded rests on nothing in the repository connecting the group to it, so a value only such figures
+    # state takes ⚠; a recorded connection, or any other basis for the same code, lifts it.
+    _ctx = {"identity_code": "MOB", "basis": "context"}
+    _floor = [{"tier": 6, "evidence_type": "code", "jurisdiction": j} for j in ("US", "GB", "AU")]
+    d = determine(synth_db([dict(x, lenses=(_ctx,)) for x in _floor]), 1,
+                  {"identity_code": "MOB"}, "syn-slug", "thin-all")
+    expect("THIN: a floor claim every governing figure of which is linked by context with no connection takes ⚠, and "
+           "the figures are listed",
+           d["marker"] == EvidenceMarker.WARNING.value and len(d["thin_extractions"]) == 3,
+           f"{d['marker']} {d['thin_extractions']}")
+    d = determine(synth_db([dict(x, ref_id=f"REF-C{i}", lenses=(dict(_ctx, connection_ref_id=f"REF-C{i}"),))
+                            for i, x in enumerate(_floor)]), 1, {"identity_code": "MOB"}, "syn-slug", "thin-connected")
+    expect("THIN: a context link carrying a recorded connection is not thin, and the floor keeps its own marker",
+           d["marker"] == WEAK and d["thin_extractions"] == [], f"{d['marker']} {d['thin_extractions']}")
+    d = determine(synth_db([dict(x, lenses=(_ctx, {"identity_code": "MOB"})) for x in _floor]), 1,
+                  {"identity_code": "MOB"}, "syn-slug", "thin-also-named")
+    expect("THIN: a figure whose code is also linked on another basis is not thin",
+           d["marker"] == WEAK and d["thin_extractions"] == [], f"{d['marker']} {d['thin_extractions']}")
+    _co2 = [{"tier": 2, "evidence_type": "co2"}, {"tier": 2, "evidence_type": "co2"}]
+    d = determine(synth_db([dict(x, lenses=(_ctx,)) for x in _co2]), 1, {"identity_code": "MOB"}, "syn-slug", "thin-shown")
+    expect("THIN: a cell showing no value whose every governing figure is thin takes ⚠ in place of the full circle",
+           d["marker"] == EvidenceMarker.WARNING.value and len(d["thin_extractions"]) == 2,
+           f"{d['marker']} {d['thin_extractions']}")
+    _valued = [{"tier": 6, "evidence_type": "code", "claimed_value": "1:12", "claimed_unit": _R, "comparator": "<=",
+                "jurisdiction": j, "verification_status": "VERIFIED"} for j in ("US", "GB", "AU")]
+    d = _det([dict(x, lenses=(_ctx,)) for x in _valued])
+    expect("THIN: a shown value every stating source of which is thin takes ⚠ in place of its circle",
+           d["marker"] == EvidenceMarker.WARNING.value and len(d["thin_extractions"]) == 3,
+           f"{d['marker']} {d['thin_extractions']}")
+    try:
+        d = _det([dict(_valued[0], lenses=(_ctx,))] + _valued[1:])
+        _mixed = None
+    except Refusal as exc:
+        _mixed = str(exc)
+    expect("THIN: one thin source beside named ones stating the same value differs in marker, which is OD-92's refusal",
+           _mixed is not None and "OD-92" in _mixed, str(_mixed)[:200])
     d = determine(synth_db([{"tier": 6, "evidence_type": "code", "jurisdiction": "US"}
                             for _ in range(3)]), 1, {"identity_code": "MOB"}, "syn-slug", "marker-pending")
     expect("MARKER: a pending cell carries none", d["state"] == "pending" and d["marker"] is None,
@@ -2107,6 +2146,13 @@ def main():
                        "retirement_reason = 'T011 fixture: answer without an open owner question (T-117)' "
                        "WHERE parameter_id = ? AND retired_at IS NULL AND ref_id IN (SELECT ref_id FROM evidence_sources "
                        "WHERE COALESCE(verification_status, '') <> 'VERIFIED')", _SESS, _cell[0])
+            # Migration 171: a figure reaching the cell only by a context link with no connection recorded is thin and
+            # takes ⚠, which beside ○ is OD-92's refusal. For the same reason, on the copy each such link of the
+            # parameter is given a connection (its figure's own source), so the cell answers.
+            _sql_on(f, "UPDATE extraction_lens_links SET connection_ref_id = (SELECT x.ref_id FROM "
+                       "source_value_extractions x WHERE x.extraction_id = extraction_lens_links.extraction_id) "
+                       "WHERE basis = 'context' AND connection_ref_id IS NULL AND retired_at IS NULL AND extraction_id IN "
+                       "(SELECT extraction_id FROM source_value_extractions WHERE parameter_id = ?)", _cell[0])
             live = _sql_on(f, f"SELECT specification_id {_CELLQ} AND retired_at IS NULL", *_cell)
             if live:
                 subprocess.run([sys.executable, os.path.join(REPO_ROOT, "scripts", "db.py"), "retire-specification",

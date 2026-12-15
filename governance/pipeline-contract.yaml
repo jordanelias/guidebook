@@ -182,7 +182,7 @@ stages:
     carrier_value: skim
     references: TD section 3 boundary B11; REQ-037, REQ-038 (OD-18)
 - id: judgment
-  anchor: the 4-state determination machine + convergence + directness (evidence-architecture.md §5)
+  anchor: directness (evidence-architecture.md §4)
   entry:
   - an admitted evidence source, ready for value extraction and a tier verdict
   criteria:
@@ -279,13 +279,14 @@ stages:
   - id: opus-routing
     kind: completeness
     criterion: 'Judged synthesis text is authored at the ratified capability floor (Opus-class or above,
-      Fable included), never by a lower tier (rule #2); a determination is computed, not written (owner,
-      2026-09-09).'
+      Fable included), never by a lower tier (rule #2); a determination''s contextual choice is adjudicated at
+      the same floor by pointing at recorded figures, and its state and marker are computed (owner, 2026-09-09
+      and 2026-12-14; OD-136).'
     references: 'PI rule #2; DR-2026-06-10-synthesis-model-floor'
     check: null
 - id: specification
-  anchor: the determination — "therefore 1200 mm, marked ●". conceptual-model.md:91 ("BPC synthesis produces
-    specifications"), restored by D-0167
+  anchor: the determination for a parameter-by-disability-lens, from its syntheses (OD-147); the stage restored
+    by D-0167
   entry:
   - the syntheses and governing figures for a parameter and lens, ready for the determination
   criteria:
@@ -299,9 +300,9 @@ stages:
     check: scripts/validate_evidence_state.py
   - id: no-regulatory-stratum-stated
     kind: integrity
-    criterion: A cell flagged code_floor_only or regulatory_stratum_only is never `stated` (convergence-not-evidence;
-      DR-2026-07-21 §2.2 — such cells stay `provisional` and render as weak-band best practice only, per
-      amended I3).
+    criterion: A parameter-by-disability-lens flagged code_floor_only or regulatory_stratum_only is never `stated`
+      (convergence-not-evidence; DR-2026-07-21 §2.2 — such stay `provisional` and are shown at their marker,
+      tier-system.md §5, per amended I3).
     references: evidence-architecture.md §5/§6 I3; tier-system.md §3; migration 027
     check: scripts/validate_evidence_state.py
   - id: tier3-alone-threshold
@@ -393,5 +394,5 @@ translation:
 # review). "the governance text edit the adjudication names … as its own tooling change" has NO task: none of
 # T-136 to T-143 makes it (grep -l "item 68" workplan/2026-11-12-bidirectional-pipeline/tasks/T-13*.md
 # workplan/2026-11-12-bidirectional-pipeline/tasks/T-14*.md), no loader reads this comment, and the `judgment`
-# entry's `anchor:` above is unchanged. The rule change itself is an OPEN POINT for the owner: OD-17 ratified the
-# contract before it was made.
+# entry's `anchor:` above was unchanged. Corrected 2026-12-14: the anchor now reads directness only, and the owner
+# answered the rule change ("Determination/specification obviously works from syntheses", OD-147).

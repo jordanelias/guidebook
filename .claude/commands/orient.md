@@ -25,6 +25,8 @@ Read, in this order, and only these:
 1. `decisions/DR-2026-08-19-research-restart-operative-instrument.md` — what to do now
 2. the tail of `references/project-standards.md` — the latest owner rulings, which
    supersede every ratified record they touch on contact (rule 0)
+3. `governance/owner-rulings-guide.md` §0 and §3 — what he has ruled by question type and what keeps going wrong;
+   read it with `governance/glossary.md`, and look a question up in it before putting it to him
 
 **Two traps that make a confident answer wrong.** `.ignore` hides `sessions/`,
 `_archived/`, `audits/` and `versions/` from ripgrep and the Grep

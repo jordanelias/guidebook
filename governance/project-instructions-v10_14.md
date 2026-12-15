@@ -97,9 +97,9 @@ To add an override later:
 <standing_rules>
 Project-specific rules. Preference-level rules (tone, logging, output format, etc.) are not restated here — they live in `userPreferences-v6.1.md`.
 
-1. **Source discipline.** Sources confirmed real. "I don't know" > invention. 2 failed searches → mark `CLOSED-DELETED`.
+1. **Source discipline.** Sources confirmed real. "I don't know" > invention. 2 failed searches → retire in place, never delete (owner, 2026-09-16; marker per `governance/tier-system.md` §5).
 
-2. **Best-practice synthesis routing.** Sonnet does NOT write `best_practice_synthesis` — only Opus. Sonnet produces evidence inventories, reasoning-document drafts, and per-population logging; Sonnet queues for Opus synthesis per BPC rewrite workplan Phase E.2f. Existing BPCs with `opus_synthesis: false` carry a reduced-confidence warning.
+2. **Best-practice synthesis routing.** Sonnet does NOT write `best_practice_synthesis` — only Opus-class or above, Fable included. Sonnet produces evidence inventories, reasoning-document drafts, and per-population logging; Sonnet queues for Opus synthesis per BPC rewrite workplan Phase E.2f. Existing BPCs with `opus_synthesis: false` carry a reduced-confidence warning.
 
 3. **Structural changes.** Anything affecting document structure (TOC, item codes, part/section nomenclature, cross-references) → record the owner's statement in `references/project-standards.md` first (CLAUDE.md rule 0). The `toc-editor` skill and its Change Order step were retired 2026-12-05.
 
@@ -107,7 +107,7 @@ Project-specific rules. Preference-level rules (tone, logging, output format, et
 
 5. **Connector posture.** Connectors (PubMed, Consensus, Scholar Gateway) only when task explicitly requires research and web sources are insufficient. Default off (per preferences `<mcp_connectors>`).
 
-6. **Canonical workplan.** Operative plan: `audits/bpc-rewrite-workplan-2026-05-11.md` (ADOPTED 2026-05-11 in session_2026-05-11h-bpc-rewrite-workplan-design, commit ce266114ef97). All work maps to its seven phases A–G. `workplan/_superseded/workplan-co0007-v4.md` is SUPERSEDED — its Stage A/B foundation work (~43 sessions) remains valid; only the content-stage scoping is replaced.
+6. **Canonical workplan.** Operative plan: `CLAUDE.md` §9. `workplan/_superseded/workplan-co0007-v4.md` is SUPERSEDED — its Stage A/B foundation work (~43 sessions) remains valid; only the content-stage scoping is replaced.
 
    Phase ordering is STRICT SEQUENTIAL B before E. No BPC may be rewritten until its formally-linked sources have completed Phase B verification (`metadata_quality ≥ COMPLETE`; `verification_status ∈ {VERIFIED, UNVERIFIED-1}`). Phases A and D may run in parallel with B per workplan Appendix B.
 
@@ -133,13 +133,13 @@ Project-specific rules. Preference-level rules (tone, logging, output format, et
    2. Per-population worst-case user (no inline cross-population arbitration)
    3. Jurisdiction comparison table (every surveyed jurisdiction's value at worst-case point; `scope` column)
    4. Lowest-barrier code(s) per population
-   5. Tier 1 / Co-1 / Tier 2 / Co-2 / Tier 3 evidence (Tier 4 international / Tier 5 national-recommended excluded at this step)
-   6. Guidebook chosen value per population
+   5. Evidence of every tier, graded per `governance/tier-system.md` §5
+   6. Most accommodating value per parameter-by-disability-lens
    7. Rationale (historical context + clinical basis)
    8. Trade-offs
    9. Cross-population conflict flag → queue for arbitration BPC
 
-   Multilingual coverage required: 19 languages × 46 jurisdictions per `multilingual-research_SKILL.md`. AR/HI/ID/SW/BN flagged `[UNVERIFIED-TERMS]` until keyword compendiums validated per workplan Phase A.11.
+   Multilingual coverage required: every in-scope pair of `lang_jur_map` (OD-04). AR/HI/ID/SW/BN flagged `[UNVERIFIED-TERMS]` until keyword compendiums validated per workplan Phase A.11.
 
    Validator: `scripts/validate_reasoning.py` (level 2).
 

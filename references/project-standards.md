@@ -9737,3 +9737,293 @@ SUPERSESSION, in prose (no SUPERSEDES line: `supersession_backpointer_audit` cou
 CONDITION: any session reading migration 073, the RULE of 2026-08-26, or a sentence that says every extraction names a parameter.
 ACTION: (1) Read "every extraction names a parameter" as "every figure names a parameter; a statement about a provision names the provision's term". (2) Key every determination on the canonical parameter, as the RULE of 2026-08-26 says. (3) Treat the [ASSUMPTION] above as unratified.
 DATE: 2026-12-09 — recorder's reading, in session.
+
+
+## Owner instruction 2026-12-14 — check the premise of the pipeline and of each stage, then the machinery against it
+
+Given in a Claude Code session on branch `claude/exciting-hamilton-rwmefs`, with a summary of another project's premise-check skill attached for conversion; recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim: "please convert the above for use in guidebook for pipeline stages. the idea is that we should be able to check the premise of the pipeline as well as the premise for each stage from a high level conceptual abstract level and from there we can evaluate the actual machinery in terms of whether it behaves according to director expectations"
+
+Readings, each the recorder's and unratified:
+1. **The director is the owner.** [ASSUMPTION: "director expectations" means what the owner's own words lead the owner, and an ordinary reader, to expect; not the project's account of those words (contract criteria, decision records, delegated resolutions, the recorder's readings), which the skill treats as claims.]
+2. **Two levels, the abstract first.** The pipeline's premise (the goal and spine sentences) and each stage's premise are examined before any code is read; the machinery is then run on a scratch copy and compared with them.
+3. **One skill, no other machinery.** Built as `skills/premise-check_SKILL.md`, with no table, check or registry entry (`CLAUDE.md` §8; the owner's statements of 2026-11-25 that the project is simple). [ASSUMPTION: a defect a run measures is filed as a `gaps` row only when the owner asks or at a batch close, as the source skill's register was written only on request.]
+CONDITION: any session asked whether the pipeline, a stage, or a change to either does what the owner expects.
+ACTION: (1) Use the premise-check skill. (2) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-14 — owner instruction, in session.
+
+
+## Owner statement 2026-12-14 (second) — what the project is; a design layer by a separate Opus agent
+
+Given in the same session as the instruction above, as an addition to the premise-check skill. Quoted verbatim: "let's add another layer for a separate agent: this is a simple project insofar as we have a large list of concepts/terms to research across languages and jurisdictions, and our goal is to perform research and record evidence with academic rigour such that we have a large repository of knowledge from which to adjudicate, interrogate and synthesize such that we can compile a comprehensive set of design specifications with provenance. this work makes extensive use of LLM Claude agents with an SQLite database and Python machinery for each stage in pipeline. it bears similarity to the research function for Claude, but it ensures academic rigour and the recording of information in databases rather than the collation and synthesis of source material into a master document. based upon the above, have Opus extra carefully design an all-direction pipeline using our existing phases/stages as a template  for how best to build out and execute this project. what, exactly, would we need to build in order to execute the project as described?"
+
+Readings, each the recorder's and unratified:
+1. **A statement of the project's premise**, beside the goal sentence of 2026-11-20 and the spine sentence of 2026-08-27: a large list of concepts and terms, researched across languages and jurisdictions; evidence recorded with academic rigour in a database, not collated into a master document; adjudicated, interrogated and synthesized into design specifications with provenance.
+2. **The added layer** is a design step in the premise-check skill at pipeline scope: a separate Opus-class agent designs the pipeline the premise calls for, with the existing stages as its template, without reading the existing machinery. [ASSUMPTION: "all-direction" means every return between stages (forward, backward, lateral) is a recorded event, not only the forward hand-off.]
+3. **The design is a plan.** Nothing is built from it until the owner says so.
+CONDITION: any session designing, building or checking the pipeline as a whole.
+ACTION: (1) Read this statement as part of the pipeline's premise. (2) Build nothing from the design without the owner's word. (3) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-14 — owner statement, in session.
+
+
+## Owner answers 2026-12-14 — the ten open questions of the all-direction pipeline design
+
+Given in the same session as the two entries above, in reply to section 6 of `workplan/2026-12-14-all-direction-pipeline-design.md` (an Opus agent's design, unratified). Recorded on contact per `CLAUDE.md` rule 0. The owner's words, verbatim, numbered as the questions were:
+
+> 1 only where there is literature, and we have a set of jurisdictions/languages to prioritize
+> 2 we will note in database column if human reviewed, but for now we will bypass this and accept machine translation
+> 3 it depends on what the specifications are? it's not so much a strict computation as a contextual adjudication, which means I will likely be the one vetting everything you do for accuracy at final stage
+> 4 stops finding anything new
+> 5 that's tier 4/5/6, so just a weaker grade figure
+> 6 what you say here is unclear
+> 7 this needs reasoned Opus judgment, and it needs to extend for many that are not explicitly mentioned for a specification
+> 8 yes
+> 9 side by side as it's contextual/conditional
+> 10 yes to both. almost always the country is the jurisdiction
+
+Readings, each the recorder's and unratified:
+1. **Scope.** A term is researched in a language or jurisdiction only where literature on it exists there, and the owner's priority set of jurisdictions and languages orders the work. [ASSUMPTION: the priority set is the P1+P2+P3 set already recorded (ledger 2026-10-30, item 7). OPEN: how "there is literature" is established for a pair, and whether a pair left out records why, so that an unsearched pair is not read as absence of evidence.] [AMENDED 2026-12-14: how "there is literature" is established is reconciled by the owner in the third correction under "Owner answers 2026-12-14 (fourth)".]
+2. **Translation.** Machine translation is accepted for now. Whether a person reviewed a translation is recorded in a column: `translations.reviewed_by_kind` already holds `person`, `model` or `tool`, so nothing is built for this answer.
+3. **Determination.** "not so much a strict computation as a contextual adjudication", which the owner will likely vet for accuracy at the final stage. This touches the rule that a determination is computed, not written (`CLAUDE.md` §6, owner 2026-09-09), the glossary's **specification and determination**, and the design's specification card and section 2.6. [OPEN: how far it reaches. The owner's "it depends on what the specifications are" leaves open whether some determinations stay computed (for example a single measured quantity) while others are adjudicated, and whether an adjudicated one is written by an Opus-class model with its reasons recorded. Put to the owner on 2026-12-14; until answered, `CLAUDE.md` §6 is not edited and no determination is written by hand.]
+4. **When research ends.** Research on a cell ends when further searches stop finding anything new (saturation), not after a fixed set of searches.
+5. **Regulatory-only parameters.** A parameter only codes and standards speak to receives a figure with the weaker grade of tiers 4 to 6 (the ◐ or ○ marker, `governance/tier-system.md` §5), not an empty determination.
+6. **Provisions.** The owner found the question unclear; it is put again in plain words on 2026-12-14. No answer yet.
+7. **Identity, access-need and ICF mapping.** Each mapping rests on a reasoned Opus-class judgment, and the mapping extends to the many identities, needs and codes a specification does not name explicitly. [ASSUMPTION: the owner's batch review of proposed triples (owner statement 2026-11-20, second) still stands; the answer says who reasons, not that review stops.]
+8. **Keeping source copies.** Full copies of retrieved sources may be kept privately, so that verification can be re-run. This narrows the owner statement of 2026-11-06 (fifth) ("log where a large source was retrieved from; do not commit the file"). [OPEN: where the private copies live. "Privately" is read as outside the committed repository; the fifth statement's rule against committing large files stands until the owner says otherwise.]
+9. **Opposed needs between groups.** Shown side by side, because the answer is contextual and conditional; no shared-space value is computed.
+10. **Jurisdiction.** Recorded for research studies (where the study was done) as well as for codes; the country is almost always the jurisdiction.
+CONDITION: any session building or running research, translation, the crosswalk, specification or render, or reading the design file.
+ACTION: (1) Carry out answers 2, 4, 5, 9 and 10 as given. (2) Ask the owner the reach of answer 3, and put question 6 again in plain words. (3) Treat every [ASSUMPTION] and [OPEN] above as unratified. (4) Read the design's premise cards through these answers: where a card differs, these answers win.
+DATE: 2026-12-14 — owner answers, in session.
+
+
+## Owner statement 2026-12-14 (third) — Opus or Fable resolves the open issues
+
+Given in the same session, in reply to the two questions put after "Owner answers 2026-12-14" (the reach of answer 3, and question 6 put again) and the open points of that entry. Quoted verbatim: "opus or fable to resolve the issues identified for me based upon high level rulings and doctrine etc"
+ACTION: (1) An Opus-class or Fable adjudicator resolves the open points of "Owner answers 2026-12-14" and the question of the project skeleton, from the owner's rulings and doctrine, under the convention of 2026-11-12 (status and check lines per id); a different instance checks each resolution before its check line reads confirmed (owner statements 2026-11-25 (sixth), ACTION (1)). (2) What the rulings and doctrine cannot settle is referred back, not resolved. (3) The resolutions are logged for the owner's vetting.
+DATE: 2026-12-14 — owner statement, in session.
+
+
+## Owner answer 2026-12-14 — question 6: a provision is graded like everything else, by the evidence tier of its sources (OD-137)
+
+Given in the same session, after question 6 of "Owner answers 2026-12-14" was put again in plain words (does a provision get a graded recommendation, or is only what its sources say presented, each graded). Quoted verbatim: "a provision gets graded based upon the source of its evidence like all others? the grading is just the evidence tier for sources"
+OD-137 STATUS: ANSWERED BY THE OWNER
+
+Readings, each the recorder's and unratified:
+1. **A provision carries a grade as a figure does**, and the grade is the evidence tier of the sources behind it, shown with the marker of `governance/tier-system.md` §5. A provision is not left ungraded for having no number.
+2. **"The grading is just the evidence tier for sources"** states what a grade is everywhere in the book, not only for provisions. [ASSUMPTION: the owner does not here rule on whether a provision page states a recommendation (for example "provide a hearing loop") or only presents the graded statements of its sources; that rests with how a determination is made, which is OD-136.]
+CONDITION: any session recording, judging, specifying or rendering a provision.
+ACTION: (1) Grade every statement about a provision by the evidence tier of its source, as for a figure. (2) Treat the [ASSUMPTION] above as unratified.
+DATE: 2026-12-14 — owner answer, in session.
+
+
+## Owner answer 2026-12-14 (continued) — what is graded for a provision is how to provide it (OD-137)
+
+Given in the same session, in reply to the recorder's [ASSUMPTION] in the entry above (whether a provision page states a recommendation such as "provide a hearing loop"). Quoted verbatim: ""provide a hearing loop" is the same as "provide a ramp"" and "the grading for sources concerns HOW to provide a hearing loop"
+OD-137 STATUS: ANSWERED BY THE OWNER
+
+Readings, each the recorder's and unratified:
+1. **That an item is provided is the subject of its page, not a graded recommendation**, for a hearing loop as for a ramp. The page does not grade "provide a hearing loop".
+2. **What is graded is how to provide it**: placement, installation and, for an item with figures, those figures. Each such statement carries the evidence tier of its source. This answers the [ASSUMPTION] of reading 2 in the entry above, which is withdrawn.
+CONDITION: any session recording, judging, specifying or rendering a provision or an item page.
+ACTION: (1) Do not grade whether an item is provided; grade each statement of how to provide it by its source's evidence tier. (2) Treat the readings above as unratified.
+DATE: 2026-12-14 — owner answer, in session.
+
+
+## Owner statements 2026-12-14 (fourth) — the design layer must give premise-level value; the project may have lacked an executive skeleton
+
+Given in the same session, while the design layer ran and after it; recorded on contact per `CLAUDE.md` rule 0, after the delegated adjudicator noted that neither was yet in the ledger. Quoted verbatim, in order:
+
+> "the idea here is that the independent opus agent must be able to provide high-level value for the pipeline premise and each stage premise such that we can use it to inform the skill"
+>
+> "it is arguable that this project may have been lacking an executive project skeleton"
+
+Readings, each the recorder's and unratified:
+1. **The design layer's first product is premise-level**: a statement of the pipeline's premise and one card per stage, in concepts rather than code, which the premise-check skill reads as its standing expectation. Built as the "Premises" section of `workplan/2026-12-14-all-direction-pipeline-design.md`.
+2. **The second sentence is an observation, not an instruction.** Whether and where a skeleton is held is delegated resolution OD-141.
+CONDITION: any session reading or running the premise-check skill, or deciding where the stages' premises are held.
+ACTION: (1) Treat the readings above as unratified.
+DATE: 2026-12-14 — owner statements, in session.
+
+
+## Delegated resolutions 2026-12-14 — OD-136 to OD-141 (a Fable adjudication of the open points of "Owner answers 2026-12-14" and the project skeleton; not an owner statement)
+
+Delegated by "Owner statement 2026-12-14 (third) — Opus or Fable resolves the open issues" (above; the owner's words are quoted there once). One Fable-class adjudicator, read-only, at schema version 170; checked by a different instance (the `antagonist` agent, read-only), whose corrections are applied below; the recorder re-ran the checker's decisive claims and all held: `db.py` `_require_lens_warrant` refuses basis `context` below tier 4 (live `context` links sit on tiers 5 and 6 only); the repository is public (`gh api repos/jordanelias/guidebook --jq .visibility`) and `git ls-files retrieval-log | grep -ci '\.pdf$'` is non-zero; `cell-status` computes `examined_empty` from `results_admitted` and never reads `absence_class`; no `specifications` row is live; `db.py retire-specification` updates `specifications`. The adjudicator's report and the checker's are in the session transcript (`transcripts/harness_fdceabee/`). Derive every count; none is quoted here as fixed.
+
+**OD-136 — the reach of answer 3 (how a determination is made).**
+Decision: (1) A determination has a computed part and an adjudicated part [ASSUMPTION: "it depends on what the specifications are" means the computation is the whole answer for some specifications and not for others]. (2) Computed by the engine (`scripts/assess/assess_cell.py`), unchanged: which admitted figures reach a parameter-by-disability-lens, each figure's role with a reason for any exclusion, the state, the marker (`governance/tier-system.md` §5; "the grading is just the evidence tier for sources", OD-137) and, where the ruled rule picks one, the most accommodating value in the recorded direction. No model raises or lowers a marker. (3) Adjudicated, where context decides which value is the ideal ("determination means to determine the ideal within the context of all evidence factors and consequently what to choose", owner 2026-11-14): by a model at the Opus-class-or-above floor, Fable included, by pointing at recorded figures with its reason recorded; no model types a determination's value, state or marker (`CLAUDE.md` rule 8). The floor covers this choice only; ordinary judgment-stage writes (lens links on a source's own words, population-match grades) stay where they are. (4) No column holds such a choice today: the engine's judged inputs (a direction read from an admitted source, a `condition_on` edge, lens links, a gate, retirement) can withhold, narrow or cap an answer but none selects a value, and the engine does not decline on a harm finding or handle a provision. So a choice those inputs cannot express is filed as a `gaps` row stating the choice, its reason and the figures pointed at, and the engine's answer stands. (5) The owner vets the result for accuracy on the rendered page; a correction is an owner statement, recorded on contact, entering as a changed input or a gap. No determination waits on the owner to be written (2026-09-09: "I can't handle this load manually"). No live `specifications` row exists, so none of this is shown by a row yet.
+Basis: answer 3 ("Owner answers 2026-12-14"); "Owner ruling 2026-09-09 (evening) — the determination is COMPUTED, not hand-assigned"; "Owner statement 2026-11-14 (last) — what "determination" means"; OD-137; DR-2026-06-10 Decision 2; DR-2026-07-21 lines 57 to 63; "Owner rulings 2026-10-30" ("best practice =/= most common or agreed upon").
+What changes: `CLAUDE.md` §6, the sentence on the floor and the computed determination; `governance/pipeline-contract.yaml` criterion `opus-routing`; `governance/glossary.md` entries **adjudicate** and **specification and determination** and section 7 items 9 and 37. No code, no schema.
+Left to the owner: whether a home for an adjudicated choice is ever built; until it is, answer 3 changes no value the engine produces. OI-55 (9) (a conditioned claim against the gentlest value) stays open.
+OD-136 STATUS: RESOLVED UNDER DELEGATION
+OD-136 CHECK: confirmed with corrections applied
+
+**OD-137 — provisions.** Answered by the owner (the two entries "Owner answer 2026-12-14 … (OD-137)" above). Recorded, not resolved; it rules nothing on whether a provision has an ideal chosen.
+OD-137 CHECK: not required
+
+**OD-138 — answer 1's open points (where there is literature).**
+Decision: build nothing. (1) Whether a term has literature in a pair is established by searching it, beginning with R1's pass in the pair's own vocabulary; research there ends when searches stop finding anything new (answer 4). A search that found nothing (`results_found = 0`) carries its `absence_class` (R14); only `genuine_absence` records that there is no literature, and no row is so classed today. (2) The owner's priority set is the in-scope rows of `lang_jur_map` (P1+P2+P3 and the 2026-12-02 additions); it bounds the work, and no column holds its order. (3) A pair left out is recorded as `scope_status = 'scoped-out'` (by `db.py set-pair-scope`, which needs the owner's heading) or, for one term, as a deferred search with its reason; a session does not skip an in-scope pair on a guess without writing that deferral. (4) A defect found on the check, owed as a gap at the next batch: `cell-status` (`examined_empty`) and `v_coverage_priority` do not read `absence_class`, so a pair whose only search was a `query_shape_failure` or `wrong_index` reads as searched; until fixed, read the column.
+OD-138 STATUS: RESOLVED UNDER DELEGATION
+OD-138 CHECK: confirmed with corrections applied
+
+**OD-139 — answer 8 (keeping full source copies privately).**
+Decision: (1) The fifth statement of 2026-11-06 stands: a large retrieved file is not newly committed to this repository, which is public. (2) A private copy is found from the committed manifest line by its sha256 (`retrieval_log.fetch` names the artefact by its hash); nothing is added to record where it is. (3) Facts for the owner, not changes: full payloads from sessions after the fifth statement are already committed under `retrieval-log/`, and `.gitignore` covers one session's folder only. The copyright reason the adjudicator gave is struck: the owner set it aside ("Owner statement 2026-11-06 (fourth)", ACTION (2)).
+Referred back: where the private copies live (the owner's own computer, private cloud storage, or a private repository). Until the owner names a place, the "yes" has no effect and re-fetching stays the only recourse.
+OD-139 STATUS: RESOLVED UNDER DELEGATION, in part; where the copies live: REFERRED BACK TO THE OWNER
+OD-139 CHECK: confirmed with corrections applied
+
+**OD-140 — answer 7 (the identity, access-need and ICF mapping).**
+Decision: (1) The owner's batch review of triples stands; answer 7 does not mention it, and the schema binds it (`review_ref` must begin `Owner`). (2) A triple's warrant may be a reasoned Opus-class-or-above judgment; a cited source is not required. (3) "Extend for many that are not explicitly mentioned": the crosswalk is filled for every identity, need and ICF code a reader may navigate by, each triple reasoned and recorded, then reviewed in batches; and for code values (tiers 4 to 6) a figure reaches groups its source does not name by lens links written on the figure at judgment with basis `context` and a reason, as the correction of 2026-11-15 already provides. The crosswalk proposes and is never joined at read time (D-0184 and OR-1 stand).
+Referred back: (a) whether answer 7 widens contextual lens links to research figures (tiers 1 to 3), which the writer refuses on the owner's ruling of 2026-11-14 (sixteenth set); (b) the marker of a value shown for a group its source does not name, beside the owner's working view that "thin is when the evidence doesn't directly concern someone but is conjecture" (PS:7088, PS:7124) and `governance/tier-system.md` §5's list of points not yet ruled; (c) whether a `pending` triple may serve as a proposal before the owner's review, since otherwise the review gates nothing downstream.
+OD-140 STATUS: RESOLVED UNDER DELEGATION, in part; (a) to (c): REFERRED BACK TO THE OWNER
+OD-140 CHECK: confirmed with corrections applied
+
+**OD-141 — the project skeleton.**
+Decision: (1) The pipeline's premise is the owner's own sentences (goal, spine, and 2026-12-14 (second)); what was thin is the per-stage premise. (2) The design's premise cards stay in `workplan/2026-12-14-all-direction-pipeline-design.md`, read by the premise-check skill, with a dated corrections block at the head of its Premises section listing where the owner's later words change a card; the cards' own text is left as the blind design wrote it. (3) Once the owner ratifies the corrected cards, each stage's premise (one or two sentences: purpose and "must never") is held in that stage's entry of `governance/pipeline-contract.yaml`, by rewriting its existing `anchor:` before any new key is added; no new document. (4) The skill's rule to run the design layer again when the owner changes a premise is kept, with the corrections block as the record between runs.
+Left to the owner: ratifying or rewording the corrected cards; if no skeleton is wanted in the contract, (2) is the whole answer.
+OD-141 STATUS: RESOLVED UNDER DELEGATION
+OD-141 CHECK: confirmed with corrections applied
+CONDITION: any session making, recording or rendering a determination; researching a term in a language or jurisdiction; keeping a retrieved file; writing a lens link or a crosswalk triple; or reading the design's premise cards.
+ACTION: (1) Carry out the decisions above; nothing in them is built as code. (2) Put the three referrals of OD-139 and OD-140 to the owner. (3) File the OD-138 (4) gap at the next batch.
+DATE: 2026-12-14 — delegated resolutions, checked; not an owner statement.
+
+
+## Owner answers 2026-12-14 (second) — the three referrals of OD-139 and OD-140
+
+Given in the same session, in reply to the three points the delegated resolutions of 2026-12-14 referred back. Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim, numbered as put:
+
+> 1 My own computer if need be.
+> 2 Yes. All evidence recorded needs to be understood in context of all people who may be impacted by what has been recorded across all lenses of ICF/needs/identities
+> 3 This is contextual. Mark as "thin" if and only if there is no existing literature that can be found which connects the unnamed group to the figure.
+
+OD-139 STATUS: ANSWERED BY THE OWNER (where the private copies live)
+OD-140 STATUS: ANSWERED BY THE OWNER ((a) and (b); (c) still open)
+
+Readings, each the recorder's and unratified:
+1. **Private copies of retrieved sources live on the owner's own computer**, where needed, found from the committed manifest by their sha256 (OD-139). [ASSUMPTION: "if need be" means a copy is kept only where re-verification may be needed, not for every retrieval.]
+2. **Every recorded figure is read against every group it may affect, across all three disability-lenses, research figures included.** This supersedes, on contact, the limit of the sixteenth set of 2026-11-14 as corrected 2026-11-15 that a contextual lens link (`extraction_lens_links.basis = 'context'`) is for code values (tiers 4 to 6) only. The writer (`scripts/db.py` `_require_lens_warrant`) still refuses `context` below tier 4, so it now enforces a superseded limit: a tooling change is owed. D-0184 and OR-1 stand: the reach is by links written and reasoned on each figure at judgment, never by a read-time join.
+3. **"Thin" (⚠) for a figure shown for a group its source does not name** is set if and only if no existing literature can be found that connects that group to the figure. A link whose connection is supported by found literature carries the figure's own marker. [ASSUMPTION: the connecting literature is itself a source admitted to evidence, so that the claim "literature connects them" is checkable like any other; and a search that looked for it and found nothing is recorded, so that "none can be found" is a record and not a guess.] The schema has no column naming connecting literature on a lens link, and the engine does not read one: a tooling change is owed.
+4. **Still open (OD-140 (c)):** whether a `pending` identity–need–ICF triple, not yet reviewed by the owner, may serve as a proposal for a lens link.
+CONDITION: any session writing a lens link, computing or rendering a marker, or keeping a retrieved file.
+ACTION: (1) Keep private copies on the owner's computer where needed. (2) Treat the writer's refusal of `context` below tier 4 as a defect against this ruling, to be fixed in a tooling change with (3). (3) Build, in the same tooling change, the record of a link's connecting literature and the engine's reading of it for the thin marker. (4) Put OD-140 (c) to the owner. (5) Treat every [ASSUMPTION] above as unratified.
+DATE: 2026-12-14 — owner answers, in session.
+
+Addendum, same session, the owner's words verbatim: "3 Thin is typically a call to perform more targeted research to interrogate the connection"
+Reading, the recorder's and unratified: a thin mark is not only a grade but a return to research: each thin link owes a targeted search for literature connecting the group to the figure, recorded as an open gap typed by the parameter and the disability-lens (the contract's re-entry `research-from-specification-gap`), until a search finds the connection (the mark lifts) or records that none exists. [ASSUMPTION: the existing gap and re-entry carrier serves; nothing new is built for the return itself.]
+
+
+## Owner answers 2026-12-14 (third) — the context tier limit is removed; thin starts from evidence of absence in the repository; the crosswalk proposes links (OD-140)
+
+Given in the same session, in reply to the two questions that followed "Owner answers 2026-12-14 (second)". Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> 1 Remove this tier limit.
+> 2 This starts with evidence of absence, ie if there is nothing in repository recorded that establishes the connection, then that is a call for targeted research as well as for mining connections. Provide that optional column.
+>
+> Use identity-need-ICF to propose links. I will correct it if need be later.
+
+OD-140 STATUS: ANSWERED BY THE OWNER ((c) included)
+
+Readings, each the recorder's and unratified:
+1. **The writer's tier limit on basis `context` is removed**: a contextual lens link may be written on a figure of any tier, with the recording session's reason.
+2. **Thin starts from what the repository holds.** A contextual link is thin when no source recorded in the repository establishes the connection between the group and the figure. That is evidence of absence in the repository, not a finding that no literature exists, and it calls for a targeted search and for connection mining (the connection-discovery and citation-miner skills), until a recorded source establishes the connection or a search records that none exists. This refines reading 3 of "Owner answers 2026-12-14 (second)", whose "no existing literature that can be found" is read as "none recorded in the repository".
+3. **One optional column on a lens link names the source that establishes the connection.** Empty, the link is thin; filled, the figure keeps its own marker.
+4. **Identity–need–ICF triples propose links, reviewed or not**; the owner corrects the crosswalk later where needed. A link written from a proposal is still the recording session's reasoned judgment, with its reason recorded.
+CONDITION: any session writing a lens link, computing or rendering a marker, or planning research.
+ACTION: (1) Build the tooling change: remove the tier limit, add the column, and have the engine read it for the thin marker and name the thin links as owed research. (2) Treat the readings above as unratified.
+DATE: 2026-12-14 — owner answers, in session.
+
+
+## Owner instruction 2026-12-14 — questions put to the owner are numbered continuously, never restarting at 1
+
+Given in the same session. Quoted verbatim: "We should use running continuous numbered items instead of restarting at 1 to prevent issue of me responding to a number that gets repeated later"
+Reading, the recorder's and unratified: every question or item put to the owner for an answer carries the next number of one continuous series, so that an answer by number names one question only. [ASSUMPTION: the series is the existing owner-decision series OD-n (the register of `workplan/2026-11-12-bidirectional-pipeline/REMEDIATION-WORKPLAN.md` §8, continued in this ledger to OD-141), so the next question is OD-142; derive the next number with `grep -rhoE 'OD-[0-9]+' references/project-standards.md workplan | sed 's/OD-//' | sort -n | tail -1`.]
+CONDITION: any session putting a question to the owner.
+ACTION: (1) Number each question with the next OD-n; never restart at 1. (2) `CLAUDE.md` carries the rule in one line.
+DATE: 2026-12-14 — owner instruction, in session.
+
+
+## Carried out 2026-12-14 — "Owner answers 2026-12-14 (third)" ACTION (1): the context tier limit removed, the connection column, the thin marker, the crosswalk's proposals (OD-140)
+
+Not an owner statement: the record of the tooling change the owner's answers ordered ("1 Yes, build change 2 Yes", same session).
+1. `scripts/db.py` writes basis `context` on a figure of any tier; the refusal below tier 4 is removed.
+2. Migration 171 adds `extraction_lens_links.connection_ref_id` (a recorded source, `evidence_sources.ref_id`; allowed on basis `context` only, by CHECK) and carries it in `v_live_lens_links`. Written with `--lens-connection-ref` (add-extraction, derive-extraction) or `--connection-ref` (add-lens-link). Every live context link holds none, so every one is thin until a connection is recorded.
+3. `scripts/assess/assess_cell.py` names a cell's thin figures (`thin_extractions`, printed as owed research) and gives `⚠` in place of the circle to a source whose every figure stating the shown value is thin, and to a cell that shows no value whose every governing figure is thin. Consequence on the live database, measured 2026-12-14 by running the engine before and after on every cell holding a context link: 9 of 61 such cells move from `○` to `⚠` (parameters 3, 4, 5 and 9 in ICF d465 and in need A-REACH, and parameter 12 for MOB); no state changes; no live determination is stored, so no stored row changes. Where a thin source and another source state the same value, the markers differ, and the cell is refused under OD-92, as before for any difference of marker.
+4. `add-extraction` and `add-lens-link` print, among the proposals, each live `identity_need_icf` triple naming the figure's ICF codes or needs, with its state, pending ones included.
+Not changed: the omission warning and `scripts/audit/code_value_identity_audit.py` still examine only figures of tier 4 and above. [ASSUMPTION: widening them to every tier, after "all evidence … across all lenses", is a further change the answers did not order.]
+
+
+## Owner answers 2026-12-14 (fourth) — rigour for the solid circle; no priority for English; co-researchers as in academia; determination works from synthesis (OD-144 to OD-147)
+
+Given in the same session, after the premise check of the pipeline and each stage (`scratchpad/123452ba-c155-51b1-a02e-50b204295f90/premise-check-2026-12-14.md`), in reply to its owner questions. Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> Open the PR. I believe every thing you have asked for my decisions are covered by previous rulings and context. Academic rigour. Solid circles only for high tier evidence provided. English is not to be prioritized, ie a foreign language can decide an answer before English exists--and I expect all languages to exist for all specifications. Co-researchers as per academia. Determination/specification obviously works from syntheses as well given pipeline
+
+OD-144 STATUS: ANSWERED BY THE OWNER IN PART (the circle; what an answer shows when no direction of benefit is recorded is not stated, and stays OD-144's open half)
+OD-145 STATUS: ANSWERED BY THE OWNER (see the corrections below)
+OD-146 STATUS: ANSWERED BY THE OWNER IN PART (the test is "as per academia"; whether it is a condition of Co-1 standing, and whether REF-01084 keeps ●, are not stated)
+OD-147 STATUS: ANSWERED BY THE OWNER (that the determination works from syntheses; how far that reaches into the marker is not stated)
+OD-153: no status line of its own; the record answers it in part (OR-7 and answer 5 of "Owner answers 2026-12-14").
+
+Readings, each the recorder's and unratified:
+1. **The solid circle is for high-tier evidence that is provided** (OD-144, in part): `●` stands where T1, T2, Co-1 or Co-2 evidence is held for the value shown, as `governance/tier-system.md` §5 maps the tiers. Whether an answer that shows no value, because no direction of benefit is recorded, may carry `●` is OD-144's open half; no reading is made here.
+2. **English holds no priority, the book is presented in English, and everything is translated before it is used** (OD-145; corrected twice below). A non-English source may substantiate a specification as an English one may. Research on every topic is performed in every listed jurisdiction language, so evidence rows are not all English. Machine translation is accepted for now ("Owner answers 2026-12-14", answer 2), which bypasses a person's review; it is not stated to change OD-30 (a translation shown to a reader is reviewed by an Opus-class instance other than its translator). `CLAUDE.md`'s rule that the original stays beside every translated figure, and its showing of who translated and who reviewed, are not changed by this entry.
+3. **Co-researchers are credited as academia credits them** (OD-146): as named authors or, where the source names them as contributors, as acknowledged contributors, each with its source's own words. [ASSUMPTION: this is the convention of the field, not a new rule — basis: "as per academia".] Whether it is a condition of Co-1 standing, and what follows for REF-01084, go to a delegated adjudicator under the owner's route.
+4. **The determination works from syntheses** (OD-147). [reading, unratified: the engine's computed convergence, and recorded conflicts and connections where there are any, are inputs to what the determination shows; the marker stays by the tier of the evidence (OD-137, OD-136(2), `governance/tier-system.md` §5), and convergence shows most common practice, not best practice (2026-11-14).]
+5. **OD-143 and OD-148 to OD-156 were not answered by number.** The owner's statement is that previous rulings and context cover them. Where each is covered is applied in `governance/owner-rulings-guide.md` §4, with the rulings cited; this ledger holds no second copy. What no ruling reaches stays open there: OD-144's second half and OD-152's display half.
+CONDITION: any session computing or rendering a marker, judging a figure, rendering a specification, crediting co-researchers, or planning the changes the premise check listed.
+ACTION: (1) None built here. (2) Treat the readings above as unratified. (3) The maintainer's fixes in the premise-check report that these answers support are tooling changes for tooling-only PRs (`CLAUDE.md` rule 10): refuse judgment of a non-English figure that has no current translation; the engine reading recorded conflicts and connections. A value-less answer shown at `●` waits on OD-144's open half.
+DATE: 2026-12-14 — owner answers, in session.
+
+**Correction, same session (the owner, on reading the recorder's reading 2).** The recorder had read "I expect all languages to exist for all specifications" as a specification rendered in every language. Quoted verbatim:
+
+> No, the project is presented in English. What I mean is that I expect our research for every topic to have been performed in all listed jurisdiction languages and accordingly for our evidence to have rows that may not be English
+
+Reading, the recorder's and unratified: the book is in English; what exists in every listed language is the research, so that a topic's evidence includes rows in each of the jurisdiction languages listed for it, and a row may be non-English. [ASSUMPTION: "listed jurisdiction languages" means the language–jurisdiction pairs held in `lang_jur_map` and in scope (`scope_status`) — basis: the word "listed"; the tension with "only where there is literature" is reconciled by the owner in the third correction below.]
+
+**Second correction, same session (the owner, on reading the recorder's summary of the premise check).** The recorder had reported "Translation runs before judgment" (2026-11-20) as sitting against "a foreign language can decide an answer before English exists", and read the second as allowing an untranslated figure to govern an answer. Quoted verbatim:
+
+> I thought you were questioning whether a non-English source could substantiate a specification. Yes, everything needs to be translated in order to be usable.
+
+Reading, the recorder's and unratified: the two statements do not conflict. A non-English source substantiates a specification on equal footing with an English one (no priority for English), and every figure is translated before it is used, so translation runs before judgment (2026-11-20) stands. The sentence of 2026-12-14 "a foreign language can decide an answer before English exists" is read as saying that non-English evidence is not disfavoured, not that an untranslated figure may govern. The premise check's finding that a non-English figure can be judged before any rendering exists (judgment J1; pipeline L5) therefore stands as a departure. Machine translation is accepted for now (answer 2 of "Owner answers 2026-12-14"); whether a person reviewed it is recorded, not required; the review OD-30 requires, by an Opus-class instance other than the translator, is not stated to be waived.
+
+**Third correction, same session (the owner, reconciling "only where there is literature" with research "in all listed jurisdiction languages").** Quoted verbatim:
+
+> If research has been exhausted in all languages/jurisdictions and literature is not surfaced, then this applies. Otherwise it is a call to perform more research
+
+Reading, the recorder's and unratified: "only where there is literature" (OD-138; answer 1 of "Owner answers 2026-12-14", its reading 1 now marked amended) is a conclusion reached after search, not a rule that decides where to search. It applies to a topic only once research on it has been exhausted in all listed languages and jurisdictions and no literature has surfaced; until then, the absence of literature is a call to perform more research, and a pair not yet searched is not evidence that none exists. A pair scoped out of research (OD-04) stays out by that ruling and is not counted as searched.
+
+
+## Owner instructions 2026-12-14 (fifth) — the rulings guide, its use with the glossary, the throughlines, harmony, enforcement, the steelman audit
+
+Given in the same session. Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim, in the order given:
+
+> These PRs need to be ratified and merged if not already.
+> We then need to premise check/scope out our pipeline as a whole and by stage while working with glossary in context as well as high-level doctrine/etc.
+
+> Yes, take the 17 orphan codes to Opus
+
+> Please fan out across previous audits and PRs to create a high-level guide of my rulings to be used as a reference going forward to help you resolve these questions of the same type you keep asking. Ensure this guide is commensurate to most current Claude.md and doctrine etc. Opus to adjudicate, reconcile and orchestrate after collecting of rulings.
+> You may need to unshallow the repository. I expect there to be very prominent through lines and threads dating back to project start
+
+> Remember that this will be a supplement to doctrine, Claude.md, skill text, etc.
+> Please ensure that it will be used regularly alongside glossary for rigour.
+
+> Please identify throughlines, conceptual threads, frameworks
+
+> Perform steelman adversarial audit of work and rewrite as required. Do not discuss changes inline etc.
+
+> Ensure harmony within ecosystem, ie Claude.md and evidence and doctrine and mission and glossary and reference guide etc etc
+
+> ensure hooks/whatever is required for application and enforcement
+
+> We also need to address the premise check findings. Maybe that goes to another PR
+
+> Premise check findings can then be conditioned on a later PR after this one is merged so that we have the updated ecosystem for addressing those findings
+
+Readings, each the recorder's and unratified:
+1. The guide, `governance/owner-rulings-guide.md`, is a supplement: `CLAUDE.md`, `governance/`, skill text and any later owner statement win over it (rule 0).
+2. "Used regularly alongside glossary" is carried by pointers where the glossary is already read (`CLAUDE.md`, the glossary's head, `/orient`, the `premise-check` skill), a SessionStart reminder, a reminder before the question tool, and the registered check `owner_rulings_guide_audit` (every quotation in the guide must occur in a source; the pointers must remain). [ASSUMPTION: the owner's "hooks/whatever is required" licenses this much machinery over `CLAUDE.md` §8's minimum; nothing further is added.]
+3. The premise check's findings are addressed in a later PR, after this one is merged: tooling and research data apart (rule 10).
+4. "Do not discuss changes inline" is read as: make the corrections without narrating each in the reply, and report the result once at the end.
+CONDITION: any session putting a question to the owner, or editing a document the guide is meant to agree with.
+ACTION: (1) Before putting a question to the owner, look its type up in the guide. (2) Keep the guide's quotations exact: the check enforces it. (3) Where the guide and a document differ, the guide's §5c lists the difference; fix the document, never the guide's quotation.
+DATE: 2026-12-14 — owner instructions, in session.

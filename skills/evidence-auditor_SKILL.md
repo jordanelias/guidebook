@@ -38,22 +38,9 @@ Note: systematic reviews and meta-analyses are **Tier 2, not Tier 3** (`tier-sys
 
 ## Evidence Marker Verification Mode (v10.1 addition)
 
-When run in marker verification mode (triggered by "marker verification" or "marker audit" / "●/○ audit"), this skill cross-checks evidence markers against evidence strata. **The scheme is three markers, not two** (`governance/tier-system.md` §5, and §8 for the anchoring bands) — a ●/○-only audit is auditing a retired scheme:
+When run in marker verification mode (triggered by "marker verification" or "marker audit" / "●/○ audit"), this skill cross-checks evidence markers against evidence strata. **The scheme is four markers (● ◐ ○ ⚠), not two** (`governance/tier-system.md` §5, and §8 for the anchoring bands) — a ●/○-only audit is auditing a retired scheme:
 
-| Marker | Meaning | Expected stratum / basis | Flag if mismatch |
-|---|---|---|---|
-| **●** | confirmed evidence base | STRONG or MODERATE — basis includes T1, Co-1, T2, Co-2 or T3-clinical | 🔴 if stratum is ABSENT; 🔴 if the basis is T4/T5 only (should be ◐); 🔴 if the basis is T6 / T3-grey / expert consensus only (should be ○) |
-| **◐** | policy or standards basis only, not primary evidence | EMERGING, where the basis is T4 or T5 | 🔴 if the basis reaches T1/Co-1/T2/Co-2/T3-clinical (should be ●); 🔴 if the basis is T6 / T3-grey / consensus only (should be ○) |
-| **○** | weak band — grey, expert consensus, thin base, code-floor, or unverified because the source could not be retrieved | EMERGING on T6 / T3-grey / consensus, ABSENT with caveat, or any stratum whose source is `UNVERIFIED` | 🟡 UPGRADEABLE if the stratum is actually MODERATE or STRONG **and the source is verified** |
-
-Additional marker checks:
-- Any spec sentence carrying **no** marker → 🔴 UNMARKED (unmarked is an error, per `tier-system.md` §5)
-- ● with no citation in evidence table → 🔴 UNSUPPORTED-MARKER
-- ○ with evidence in BPC but not cited in item → 🟡 EVIDENCE-AVAILABLE (may warrant upgrade)
-- ● citing only expert consensus or clinical reasoning → 🔴 MARKER-STRATUM-MISMATCH (should be ○)
-- ○ citing a T1 / Co-1 / T2 / Co-2 / T3-clinical source that directly supports the value → 🔴 MARKER-STRATUM-MISMATCH (should be ●)
-- ● or ◐ resting on a source that could not be retrieved (`UNVERIFIED`) → 🔴 MARKER-STRATUM-MISMATCH (should be ○, flagged unverified: it cannot be claimed as primary evidence or a top tier, owner 2026-10-21, `tier-system.md` §5)
-- A determination whose **entire** basis is T4–T6 rendered above the weak band → 🔴 MARKER-STRATUM-MISMATCH (should be ○, flagged code-derived: `tier-system.md` §8 Option A, DR-2026-07-21 §2.3)
+Markers: `governance/tier-system.md` §5; flag 🔴 any shown marker that differs from the engine's (`specifications.marker`, computed by `scripts/assess/assess_cell.py`), and any spec sentence carrying **no** marker (UNMARKED).
 
 Output for marker verification mode:
 

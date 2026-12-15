@@ -1,0 +1,841 @@
+[~2026-03] (reported; DOCTRINE; id=DIR-24; unit=W2; src=workplan/deprecated/workplanv10-0-comprehensive.md:62)
+  Q: | DIR-24 | Author (session) | Quote CRPD Article 3, Article 4.3, Article 9 in Volume I (§1.7) | P1 |
+  CTX: Author directive on quoting CRPD articles (document-era plan).
+[~2026-03] (reported; SIMPLICITY,RENDER; id=DIR-28; unit=W2; src=workplan/deprecated/workplanv10-0-comprehensive.md:66)
+  Q: | DIR-28 | Author (session) | Make document more concise; consolidate sections wherever possible to increase usability | P3 |
+  CTX: Author directive on concision (document-era plan).
+[~2026-03-15] (ruling; DOCTRINE,TERMS; id=Core Doctrine (Established pre-session); unit=L1; src=references/project-standards.md:23)
+  Q: Universal design is co-extensive with code compliance — the floor, not an aspiration. Inclusive design is the positive aspiration.
+  CTX: Relation of universal design to code compliance.
+[2026-03-26] (ruling; DOCTRINE; id=Core Doctrine 2026-03-26 16:00; unit=L1; src=references/project-standards.md:48)
+  Q: The guidebook is a starting framework for professional judgment, not a substitute for it.
+  CTX: Relation of the guidebook to professional judgment.
+[2026-04-24] (ruling; DOCTRINE,DETERMINE; id=Core Doctrine 2026-04-24 23:38; unit=L1; src=references/project-standards.md:11)
+  Q: There is no generic ideal for any population. Specifications provide ranges and starting points — not definitive answers.
+  CTX: Whether specifications give single ideals per population.
+[2026-04-24] (ruling; GOAL,DOCTRINE; id=Core Doctrine 2026-04-24 23:38; unit=L1; src=references/project-standards.md:8)
+  Q: THE PURPOSE OF THIS GUIDEBOOK IS TO GET PEOPLE TO ASK THE RIGHT QUESTIONS. This is the most important principle governing the entire project.
+  CTX: What is the guidebook's purpose and governing principle (ledger "enshrined as foundational principle"; speaker not named).
+[2026-04-24] (ruling; DOCTRINE,GOAL; id=Core Doctrine 2026-04-24 23:38; unit=L1; src=references/project-standards.md:8)
+  Q: The guidebook is not a prescription manual. It is not an authority on measurements. It does not dictate values that designers, policymakers, or practitioners must apply. It is a thinking tool that equips people to ask the right questions about how to design for accessibility depending on the circumstance.
+  CTX: Whether the guidebook prescribes values or acts as a thinking tool.
+[2026-04-26] (ruling; DOCTRINE; id=Core Doctrine 2026-04-26 19:25; unit=L1; src=references/project-standards.md:54)
+  Q: The guidebook is an advocacy project, not an authority. It does not teach professional judgment, does not confer competence, and is not a registered body, standard-setting organization, or regulatory instrument.
+  CTX: Whether the guidebook is an authority; "supersedes any language elsewhere that implies institutional authority".
+[~2026-04-26] (reported; GOAL,VERIFY,EVIDENCE; id=None; unit=S1; src=sessions/session_2026-04-26-co0007-stage0.md:40)
+  Q: User resolution principle: **"clean data, transparent methodology"**
+  CTX: Owner's principle applied to the three Critical Stage 0.5 decisions (T-03, T-04, D-03).
+[2026-04-30] (reported; DOCTRINE,SCOPE; id=RULE A11 2026-04-30 03:00; unit=L1; src=references/project-standards.md:546)
+  Q: CC BY-SA 4.0 licensing decision (§4.3) with carve-outs for Co-1 sources and standards/codes; decline-pursuit / accept-invitation trajectory positioning (§5.3) ruling out active jurisdictional adoption pursuit and any certification system
+  CTX: Licensing and trajectory positioning recorded in the A11 legal-regulatory rule (speaker not named).
+[2026-05-09] (reported; DOCTRINE,PROCESS; id=DR-2026-05-09; unit=H2; src=commit-messages-owner.txt:110)
+  Q: DR-2026-05-09 marked ADOPTED per owner directive 'long-term integrity and health'.
+  CTX: Basis on which the research-protocol enforcement DR was adopted
+[2026-05-11] (ruling; SIMPLICITY,PROCESS; id=None; unit=H2; src=commit-messages-owner.txt:7860)
+  Q: Owner ruling folded in: bpc-rewrite-workplan-2026-05-11.md and best-practices-assessment-system.md are 100% superseded and can be ignored.
+  CTX: Two older workplan documents are superseded; no longer to be raised as doctrine
+[2026-05-11] (reported; DOCTRINE,TERMS; id=session_2026-05-11h; unit=G1; src=governance/project-instructions-v10_14.md:33)
+  Q: all references to "inclusive," "accessible," or "universal" in this project refer to inclusion of persons with disabilities. No universal-design-for-everyone framing. (Locked 2026-05-11 in session_2026-05-11h.)
+  CTX: Meaning of inclusive/accessible/universal in the project; locked in a session (PI text, authorship by owner not shown)
+[~2026-05-20] (statement; GOAL,PROCESS; id=None; unit=G1; src=governance/project-instructions-v10_14.md:31)
+  Q: Always make decisions and plans that serve the long-term health and integrity of the project.
+  CTX: Standing PI decisions rule (PI text; owner-owned document, wording authorship not shown)
+[2026-05-26] (reported; GOAL,PROCESS; id=None; unit=R1; src=attestations/decisions_DR-2026-05-26-gap-driven-mining-protocol.json:56)
+  Q: long-term integrity
+  CTX: Owner delegated workstream choice using the criterion long-term integrity.
+[2026-07-13] (reported; DOCTRINE,MODEL,COPROD; id=None; unit=R1; src=attestations/decisions_DR-2026-07-13-person-mode-functional-capacity-not-population-range.json:15)
+  Q: disingenuous and effacing while ignoring comorbidities and individual-specific matters
+  CTX: Owner verbatim on defining a person by a population range: disingenuous and effacing, ignoring comorbidities.
+[2026-07-13] (reported; DOCTRINE,GOAL; id=None; unit=R1; src=attestations/decisions_DR-2026-07-13-person-mode-functional-capacity-not-population-range.json:29)
+  Q: most important principle
+  CTX: Owner framing of the person-mode / functional-capacity principle as the most important principle.
+[2026-07-13] (reported; DOCTRINE,MODEL; id=None; unit=R1; src=attestations/decisions_DR-2026-07-13-person-mode-functional-capacity-not-population-range.json:29)
+  Q: as available as reasonably possible
+  CTX: Owner phrasing of the Universal mode, flagged as an open question against a mission commitment.
+[2026-07-13] (ruling; DOCTRINE,RENDER; id=A5 G5; unit=D2; src=decisions/RATIFICATION-PACKAGE-2026-07-12.md:38)
+  Q: **G5** — "advocate" becomes an advocacy-brief use-pattern within the disabled-person primary audience (emphasis: code-vs-evidence delta + rights framing + citable strength), not a fifth audience.
+  CTX: Ratified by owner directive "resolve all accept ratify all commit all" (A5 evidence-architecture unification, ratified in full).
+[2026-07-13] (statement; DOCTRINE,MODEL; id=Person Mode correction; unit=W2; src=workplan/ratification-execution-register-2026-07-13.md:151)
+  Q: "probably the most important principle in the entire project"
+  CTX: Owner calls the Person Mode principle the most important in the project.
+[2026-07-13] (correction; DOCTRINE,MODEL,DETERMINE; id=Person Mode correction; unit=W2; src=workplan/ratification-execution-register-2026-07-13.md:151)
+  Q: reducing the individual to "a value on a range within a disability population" is "**disingenuous and effacing while ignoring comorbidities and individual-specific matters**."
+  CTX: Owner objection to Person Mode resolving within the Population-Mode range.
+[~2026-07-21] (statement; DOCTRINE; id=doctrine: thinking tool; unit=H1; src=CLAUDE.md:542)
+  Q: the purpose of this guidebook is to get people to ask the right questions.
+  CTX: Guidebook is a thinking tool, not an authority. First in CLAUDE.md in 17468fad; speaker and date unconfirmed.
+[2026-07-21] (statement; DOCTRINE,MODEL; id=None; unit=R1; src=attestations/decisions_DR-2026-07-21-two-layer-functional-taxonomy.json:15)
+  Q: every disability and every function is a spectrum along a spectrum; measured function is never independent from selfhood
+  CTX: Owner directive adding the irreducibility principle to the functional taxonomy.
+[2026-07-21] (ruling; DOCTRINE,RENDER; id=product-posture DR; unit=H2; src=commit-messages-owner.txt:1707)
+  Q: Records the owner clarification: the machinery adjudicates the evidence; the end product (website as presented) does not adjudicate the reader's conclusion.
+  CTX: Posture of the rendered guidebook towards the reader
+[2026-07-21] (statement; DOCTRINE,MODEL; id=T9 / irreducibility principle; unit=H2; src=commit-messages-owner.txt:1809)
+  Q: Registers the owner's foundational note — every disability and every function is a spectrum along a spectrum; no two people (even at identical profiles) share an experience; measured function is never independent of selfhood
+  CTX: Owner foundational note registered as doctrine
+[2026-07-21] (ruling; DOCTRINE,MODEL,SCOPE; id=taxonomy §0.5; unit=H2; src=commit-messages-owner.txt:1847)
+  Q: Owner ratified 2026-07-21 that the generalization is legitimate as the floor: something is better than nothing, a 95%-solution beats a 50%-solution, and the individual override (Person Mode, situations, Co-1) carries the remainder
+  CTX: Is generalising across disabled people legitimate? Ruled: yes as the floor
+[2026-07-21] (instruction; DOCTRINE,RENDER; id=DR-2026-07-21-held-tensions; unit=D1; src=decisions/DR-2026-07-21-held-tensions-register.md:6)
+  Q: perhaps the issue is trying to
+  RESOLVE these tensions rather than accepting them … radical transparency about how
+  it shows and for whom … include in our very own website sections about our own
+  philosophical/theoretical/ethical/practical grounds
+  CTX: Owner directive to hold tensions openly, disclose them, and put the project grounds on the website.
+[2026-07-21] (reported; DOCTRINE,RENDER,DETERMINE; id=DR-2026-07-21-product-posture (v2); unit=D1; src=decisions/DR-2026-07-21-product-posture-thinking-tool-not-authority.md:111)
+  Q: the machinery adjudicates the *evidence* (determines the best-supported figure at a stated strength); the *end product* — the website as it presents to a person — does not adjudicate a correct answer for that person's building. Adjudicate the evidence; present figures for thought; never adjudicate the reader's conclusion.
+  CTX: Owner clarification recorded at ratification: adjudicate evidence, present figures for thought, never the reader's conclusion.
+[2026-07-21] (ruling; DOCTRINE,PROCESS; id=DR-2026-07-21-product-posture; unit=D1; src=decisions/DR-2026-07-21-product-posture-thinking-tool-not-authority.md:3)
+  Q: RATIFIED — owner directive 2026-07-21** (merge of PR #46 + explicit owner ratification
+  CTX: Owner ratified the product posture: adjudicates the evidence, declines authority.
+[2026-07-21] (reported; DOCTRINE,SCOPE; id=DR-2026-07-21-product-posture; unit=D1; src=decisions/DR-2026-07-21-product-posture-thinking-tool-not-authority.md:35)
+  Q: The Guidebook is a permanently solo, AI-leveraged, publicly available thinking tool. It drops the
+"adjudicated authority" leg of the triple — not by refusing to adjudicate, but by refusing to bind.
+  CTX: Ratified posture statement; the DR says it records the owner's standing answer to the permanently-solo, adjudicated-authority, public triple.
+[2026-07-21] (statement; DOCTRINE,DETERMINE,EVIDENCE; id=DR-2026-07-21-product-posture; unit=D1; src=decisions/DR-2026-07-21-product-posture-thinking-tool-not-authority.md:43)
+  Q: The machinery must adjudicate evidence in order to surface the best concepts/values/figures/dimensions… If the machinery does not adjudicate, then it cannot determine any 'best' when it comes to best practices.
+  CTX: Owner on whether the product adjudicates evidence or only surfaces and flags it.
+[2026-07-21] (statement; DOCTRINE,RENDER; id=DR-2026-07-21-product-posture; unit=D1; src=decisions/DR-2026-07-21-product-posture-thinking-tool-not-authority.md:52)
+  Q: it is never acclaiming authority as itself… we are only ever suggesting methods/ways/approaches… We surface as much as we can as robustly as possible, we draw as many connections and ideas together as possible, we present as clearly and objectively as possible, and we never adjudicate a correct path or conclusion.
+  CTX: Owner on the guidebook declining authority: it presents and suggests, never adjudicates a correct path.
+[2026-07-21] (reported; DOCTRINE; id=DR-2026-07-21-product-posture-thinking-tool-not-authority; unit=D2; src=decisions/RATIFICATION-RECORD-2026-07-21.md:140)
+  Q: The standing posture — adjudicates evidence, declines authority
+  CTX: Ratified product posture of the guidebook (already ratified on main).
+[2026-07-21] (ruling; DOCTRINE,EVIDENCE,GOAL; id=None; unit=D2; src=decisions/RATIFICATION-RECORD-2026-07-21.md:7)
+  Q: "something is better than nothing… 95% > 50%… so it's fine"
+  CTX: Owner's prior-turn adjudication of the enterprise-legitimacy question.
+[2026-07-21] (ruling; DOCTRINE,SCOPE,MODEL; id=Owner adjudication 2026-07-21; unit=G1; src=governance/functional-taxonomy.md:110)
+  Q: something is better than nothing, and a solution that serves 95% beats one that serves 50%.
+  CTX: Whether the taxonomy generalises as a floor despite individual variation
+[2026-07-21] (answer; DOCTRINE,DETERMINE; id=DR-2026-07-21-product-posture-thinking-tool-not-authority; unit=P1; src=pr-corpus.txt:1667)
+  Q: flipped **PROPOSED → RATIFIED** (owner directive)
+  CTX: Owner directive ratified product-posture DR: machinery adjudicates evidence, end product does not adjudicate the reader conclusion (PR #47)
+[2026-07-22] (statement; DOCTRINE,SCOPE; id=None; unit=P1; src=pr-corpus.txt:1876)
+  Q: "something is better than nothing,"
+  CTX: Ratified taxonomy 0.5 adjudication cited as why taxonomy ships as floor and stays revisable (PR #54)
+[2026-07-24] (instruction; GOAL,VERIFY,PROCESS; id=None; unit=R1; src=.claude/settings.json:4)
+  Q: 'OUR RESEARCH IS INVALID IF IT IS NOT COMPLIANT WITH OUR GOVERNANCE AND VERIFICATION
+  CTX: Owner directive founding the research contract: research is invalid if non-compliant with governance and verification; sentence continues on the next line.
+[2026-07-24] (instruction; GOAL,VERIFY; id=None; unit=R1; src=.claude/settings.json:5)
+  Q: TOOLS AND RULES AND ETHOS.'
+  CTX: Second half of the owner's 2026-07-24 sentence on research validity.
+[2026-08-01] (instruction; SIMPLICITY,PROCESS; id=None; unit=S3; src=sessions/session_2026-08-01-ecosystem-tooling-consolidation.md:11)
+  Q: Assess all ecosystem tools, validators, CI etc and consolidate wherever possible as well as
+gate their running based upon kind of work being performed.
+  CTX: Owner's task for the ecosystem tooling session: assess and consolidate tools, gate runs by kind of work.
+[~2026-08-02] (reported; GOAL,PROCESS; id=None; unit=W2; src=workplan/_superseded/comprehensive-plan-2026-08-02.md:20)
+  Q: This is the destination, stated by the owner.
+  CTX: Introduces the twelve-stage target pipeline and five-table shape the agent records as the owner destination.
+[~2026-08-02] (reported; GOAL,RESEARCH,PROCESS; id=None; unit=W2; src=workplan/_superseded/comprehensive-plan-2026-08-02.md:26)
+  Q: | 1 | Identify a research topic |
+| 2 | Perform research across languages and jurisdictions |
+| 3 | Adjudicate whether the research is valuable |
+| 4 | Log the source in detail and associate it to the topic |
+| 5 | Derive the relevant information into a table; assess relevance to disability group / access need / functional impairment |
+| 6 | Identify whether other information in the source is relevant to another topic; if so, flag and queue it for a different research pass |
+| 7 | Run an adversarial pass for quality control — accurate evidence, accurate sourcing |
+  CTX: Recorder rendering of the owner destination pipeline, stages 1 to 7.
+[~2026-08-02] (reported; GOAL,DETERMINE,PROCESS; id=None; unit=W2; src=workplan/_superseded/comprehensive-plan-2026-08-02.md:33)
+  Q: | 8 | Review against ethical doctrine, evidence hierarchy, project mission, definitions of best practice |
+| 9 | Identify whether the topic decomposes into multiple design specifications (mobility circulation → corridor widths, doors, thresholds, stairs) |
+| 10 | Analyse and synthesise the available evidence into best practices per specification |
+| 11 | Specifications built on a template, assigned a category of information |
+| 12 | Build the catalogue of specifications / rooms / buildings / case studies |
+  CTX: Recorder rendering of the owner destination pipeline, stages 8 to 12.
+[~2026-08-02] (reported; SIMPLICITY,PROCESS; id=owner test for enforcement; unit=W2; src=workplan/_superseded/prune-and-reinvest-plan-2026-08-02.md:15)
+  Q: The owner's test, restated so it can be applied file by file:
+  CTX: Introduces the owner criterion for keeping an enforcement artefact.
+[2026-08-03] (reported; SIMPLICITY,RESEARCH; id=None; unit=H2; src=commit-messages-owner.txt:2839)
+  Q: citation_mining_pipeline is kept per the owner's decision on it.
+  CTX: Owner decided to keep the citation-mining pipeline in a script cull
+[2026-08-05] (statement; SIMPLICITY,GOAL,PROCESS; id=None; unit=P1; src=pr-corpus.txt:3422)
+  Q: a very clean working tree that doesn't get bogged down by Claude Code constantly pulling up stale information or getting confused when scanning.
+  CTX: Owner goal for the repository legibility campaign (PR #83/#84 area)
+[2026-08-06] (instruction; SIMPLICITY,PROCESS; id=None; unit=H2; src=commit-messages-owner.txt:3859)
+  Q: Owner asked for "a directory that won't be scanned by Claude Code or any tools that has all the separated materials", and separately ruled that audits/ must not hold the active content workplan.
+  CTX: Cold storage for frozen records hidden from agent search; audits/ must not hold active workplan
+[2026-08-06] (statement; SIMPLICITY,PROCESS; id=None; unit=P1; src=pr-corpus.txt:3664)
+  Q: can we create a directory that won't be scanned by Claude Code or any tools that has all the separated materials?
+  CTX: Owner question that led to .ignore for frozen records (PR #87)
+[2026-08-11] (reported; GOAL,PROCESS; id=None; unit=H2; src=commit-messages-owner.txt:4146)
+  Q: Also reframes section 0.1 around the owner's stated goal — ensure the structure works before content
+  CTX: Owner stated goal: ensure the structure works before content
+[2026-08-11] (statement; GOAL,SCOPE,SIMPLICITY; id=None; unit=S3; src=sessions/session_2026-08-11-structural-integrity-audit.md:19)
+  Q: Our goal, here, is to ensure
+that our structure actually works before we do content.
+  CTX: Owner's governing statement in the structural integrity audit session: structure before content.
+[2026-08-11] (statement; GOAL,SCOPE; id=None; unit=W1; src=workplan/2026-08-11-remediation-and-pipeline-anatomy.md:18)
+  Q: ensure that our structure actually works before we do content
+  CTX: Owner stated goal for the structural audit: structure works before content.
+[2026-08-13] (instruction; SIMPLICITY,DB; id=None; unit=H2; src=commit-messages-owner.txt:4971)
+  Q: Owner instruction: plan writers under less code, more centralization.
+  CTX: How to plan the database writers
+[2026-08-13] (reported; GOAL,PROCESS; id=None; unit=H2; src=commit-messages-owner.txt:5023)
+  Q: Fable read-only review against three owner axes: long-term integrity, clean slate, and walking the pipeline in all directions with per-cell validation.
+  CTX: Owner axes against which plans are reviewed
+[2026-08-13] (instruction; SIMPLICITY,DB; id=None; unit=W1; src=workplan/2026-08-13-writer-plan.md:3)
+  Q: Plan out writers within the context of our existing infrastructure under the maxim of less code, more centralization.
+  CTX: Owner instruction 2026-08-13: plan writers under less code, more centralization.
+[2026-08-14] (answer; SIMPLICITY,PROCESS; id=2026-08-14; unit=H1; src=claude-md-commit-messages.txt:636)
+  Q: Owner approval 2026-08-14 ("APPROVE WHOLE TIER-1 BATCH")
+  CTX: Approval of the Tier-1 retirement batch (8f3a2dce).
+[2026-08-14] (ruling; SIMPLICITY,PROCESS; id=None; unit=H2; src=commit-messages-owner.txt:5541)
+  Q: Owner approval 2026-08-14 ("APPROVE WHOLE TIER-1 BATCH"), scoped by workplan/2026-08-14-remediation-workplan.md §6.
+  CTX: Retire 28 Python files and three database objects
+[2026-08-14] (ruling; SIMPLICITY,PROCESS; id=None; unit=D2; src=decisions/DR-2026-08-14-tier-1-retirement-batch.md:4)
+  Q: Owner approval 2026-08-14 — "APPROVE WHOLE TIER-1 BATCH".
+  CTX: Owner approval of file retirements in the Tier-1 batch.
+[2026-08-15] (reported; SIMPLICITY,PROCESS; id=D-0161; unit=H2; src=commit-messages-owner.txt:5517)
+  Q: The deferral counter the owner raised is NOT built.
+  CTX: Owner raised a deferral counter; not built because not taken up
+[2026-08-18] (statement; SIMPLICITY,GOAL; id=None; unit=H2; src=commit-messages-owner.txt:6248)
+  Q: The owner's question was what serves the project, what serves direct compliance, and what exists only to evaluate an evaluator of an evaluator.
+  CTX: Owner question driving the apparatus cull census
+[2026-08-18] (instruction; SIMPLICITY; id=None; unit=H2; src=commit-messages-owner.txt:7194)
+  Q: Owner directed workplan/2026-08-18-cull-execution-plan.md be performed in full.
+  CTX: Cull of scripts and registry entries executed in full
+[2026-08-18] (statement; SIMPLICITY,GOAL; id=None; unit=W1; src=workplan/2026-08-18-cull-execution-plan.md:19)
+  Q: minimize code infrastructure so we can focus on proper content generation from research; as little code as possible without sacrificing data integrity.
+  CTX: Owner goal the cull plan is measured against.
+[2026-08-19] (ruling; SIMPLICITY,PROCESS; id=2026-08-19; unit=H1; src=claude-md-commit-messages.txt:760)
+  Q: Owner ruling: the restraint was the pathology.
+  CTX: Basis for rewriting CLAUDE.md so that deleting is as cheap as adding (a3b71655).
+[2026-08-19] (ruling; SIMPLICITY,PROCESS; id=OD-10; 2026-08-19; unit=H1; src=claude-md-commit-messages.txt:828)
+  Q: Owner signed OD-10 and ruled that _archived/ may grow.
+  CTX: OD-10 signed: doctrine-token apparatus abolished; _archived/ allowed to grow for retired content (97b701d7).
+[2026-08-19] (ruling; SIMPLICITY,PROCESS,DOCTRINE; id=None; unit=H2; src=commit-messages-owner.txt:6838)
+  Q: Owner ruling: the restraint was the pathology.
+  CTX: Why CLAUDE.md was rewritten: rules pricing removal above addition were the ratchet
+[2026-08-19] (ruling; SIMPLICITY,PROCESS; id=OD-10; unit=H2; src=commit-messages-owner.txt:6907)
+  Q: Owner signed OD-10 and ruled that _archived/ may grow.
+  CTX: Doctrine-token apparatus abolished; _archived/ may grow
+[2026-08-19] (ruling; SIMPLICITY; id=OD-10; unit=H2; src=commit-messages-owner.txt:6948)
+  Q: owner's ruling, and the distinction is now stated properly: git history is the archive for CODE -- delete scripts and checks -- while _archived/ IS allowed to grow and is the right home for retired CONTENT
+  CTX: Where retired code versus retired content goes
+[2026-08-19] (reported; SIMPLICITY; id=OD-10; unit=H2; src=commit-messages-owner.txt:6978)
+  Q: under the owner's ruling that _archived/ may grow
+  CTX: 38 workplan files moved to _archived/
+[2026-08-19] (ruling; SIMPLICITY,PROCESS; id=OD-10; unit=D2; src=decisions/DR-2026-08-19-research-restart-operative-instrument.md:606; SUPERSEDES=2026-08-05 archive-fork plan premise)
+  Q: Item 10 proceeds under the owner's ruling that `_archived/` may grow.
+  CTX: Owner ruling: _archived/ may grow; reverses archive-fork premise.
+[2026-08-19] (reported; SIMPLICITY,PROCESS; id=OD-10 item 4; unit=R1; src=references/tooling-register.md:88)
+  Q: **DELETED 2026-08-19 (OD-10 item 4).**
+  CTX: Owner answer OD-10 item 4 deleted the doctrine-token check.
+[2026-08-20] (statement; GOAL,RESEARCH; id=None; unit=W1; src=workplan/2026-08-20-provenance-walk-execution-plan.md:9)
+  Q: break out of recursion to effectively do research that can walk the pipeline with provenance.
+  CTX: Owner goal for the provenance-walk plan, in his words.
+[2026-08-23] (reported; SIMPLICITY; id=OD-10; unit=H2; src=commit-messages-owner.txt:7894)
+  Q: which the owner ruled may grow. The repo will not get smaller, and that is settled. Cull for attention, not for bytes.
+  CTX: _archived/ may grow; cull for attention, not bytes
+[~2026-08-25] (ruling; GOAL,RESEARCH,DETERMINE; id=None; unit=R1; src=attestations/decisions_DR-2026-08-24-scaffolding-is-phase-specific.json:49; SUPERSEDES=2026-08-24 list 'research to evidence to synthesis to specifications to render')
+  Q: research -> evidence collection -> judgment -> synthesis -> render
+  CTX: Owner ruling on the pipeline order, in his own list form (judgment restored as a stage; specifications not a stage).
+[2026-08-25] (ruling; GOAL,TERMS; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:171)
+  Q: base is a stage insofar as it supplies the base information upon which research can perform its task
+  CTX: Owner on why base counts as a pipeline stage. [also at workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:171]
+[2026-08-25] (statement; GOAL,TERMS; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:171)
+  Q: you research slugs, evidence research, judge evidence, synthesize judgments, specify syntheses, and render specifications.
+  CTX: Stages are in one ruled order and base is the first.
+[2026-08-27] (statement; SIMPLICITY,DB; id=None; unit=R1; src=attestations/sessions_session_2026-08-27-nomenclature-reconciliation.json:56)
+  Q: why do we have so many tables
+  CTX: Owner question during the nomenclature walk, prompting a measurement of how many tables do one job.
+[2026-08-27] (ruling; GOAL,MODEL,PROCESS; id=owner ruling 2026-08-27; D-0167; unit=G1; src=governance/pipeline-operations.md:118)
+  Q: you research slugs, evidence research, judge evidence, synthesize judgments, specify syntheses, and render specifications
+  CTX: The pipeline stage spine in the owner own formulation (also quoted in pipeline-contract.yaml:385)
+[2026-08-27] (statement; SIMPLICITY,DB; id=None; unit=S3; src=sessions/session_2026-08-27-nomenclature-reconciliation.md:21)
+  Q: I am really
+questioning why we have so many tables
+  CTX: Owner's reaction to the table count during the nomenclature session.
+[2026-08-27] (ruling; GOAL,RENDER,DB; id=None; unit=W1; src=workplan/2026-10-23-pipeline-resolution-workplan.md:16)
+  Q: the pipeline must be walkable all directions (read write both ways) · render must end up able to pull data across all tables all stages
+  CTX: Owner 2026-08-27 walkability requirement.
+[2026-08-27] (ruling; GOAL,PROCESS; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/OPEN-DECISIONS-ADJUDICATION-3.md:275)
+  Q: you research slugs, evidence research, judge evidence, synthesize judgments, specify syntheses, and render specifications
+  CTX: Owner formulation of the pipeline spine, 2026-08-27.
+[2026-09-01] (reported; DOCTRINE,MODEL; id=None; unit=H2; src=commit-messages-owner.txt:11221)
+  Q: The owner's second point is why it would be worse than redundant.
+  CTX: Owner: modal subject (building designed well for everyone) contradicts the project frame that the defect is in the norm
+[2026-09-01] (statement; GOAL,RENDER,MODEL; id=None; unit=S3; src=sessions/session_2026-09-01-lens-architecture.md:20)
+  Q: a dynamically rendering website with a multimodal
+lens and filters so that we can have specifications that are presented according to which lens the
+user chooses and what filters they have selected
+  CTX: Owner states the final goal of the project's rendering: a lens-and-filter dynamic website.
+[2026-09-01] (instruction; GOAL,PROCESS; id=None; unit=S3; src=sessions/session_2026-09-01-lens-architecture.md:22)
+  Q: what best supports that final goal?
+  CTX: Owner's framing question for the read-only investigation of table structure.
+[2026-09-02] (correction; SIMPLICITY,PROCESS; id=None; unit=OM-09; src=owner-messages-2026-09.txt:13)
+  Q: Fable 5 to read-only resolve conflicts in plans, I guess? Why is our repair plan so big if we can do research already?
+  CTX: Challenge to oversized repair plan when research should already be possible.
+[2026-09-09] (ruling; SIMPLICITY,RESEARCH; id=None; unit=H2; src=commit-messages-owner.txt:12369)
+  Q: Owner ruling 2026-09-09: "archive prior corpus so it can't be found by tools we use commonly."
+  CTX: Prior-version corpus is archived out of reach of Grep and ripgrep
+[2026-09-09] (definition; GOAL,PROCESS,TERMS; id=2026-09-09 five layers; unit=L2; src=references/project-standards.md:2594)
+  Q: **Layer 0** is Claude.md and tools/scripts that ensure that Layer 1's architecture/shape/pipelines/schema etc are working
+  CTX: Owner ruling defining Layer 0 of the five-layer project model.
+[2026-09-09] (definition; GOAL,TERMS; id=2026-09-09 five layers; unit=L2; src=references/project-standards.md:2595)
+  Q: **Layer 1** is code architecture and data shape and pipeline orchestration and schematic compliance etc — it is what guides all processes in the pipeline
+  CTX: Owner ruling defining Layer 1.
+[2026-09-09] (definition; GOAL,TERMS; id=2026-09-09 five layers; unit=L2; src=references/project-standards.md:2596)
+  Q: **Layer 2** is comprised of each stage in the pipeline including its tools/workflows/processes/scripts etc
+  CTX: Owner ruling defining Layer 2.
+[2026-09-09] (definition; GOAL,TERMS; id=2026-09-09 five layers; unit=L2; src=references/project-standards.md:2597)
+  Q: **Layer 3** is the actual data being recorded in the tables
+  CTX: Owner ruling defining Layer 3.
+[2026-09-09] (definition; GOAL,TERMS; id=2026-09-09 five layers; unit=L2; src=references/project-standards.md:2598)
+  Q: **Layer 4** is supplementary data
+  CTX: Owner ruling defining Layer 4.
+[2026-09-10] (ruling; SIMPLICITY,DB,PROCESS; id=None; unit=OM-09; src=owner-messages-2026-09.txt:523)
+  Q: yeah, so let's plan out how to systematically ensure that our checks are actually checking something, that we are only using Layer 0 or Layer 1 for checks, identify broken paths...but if any script has a broken path to a Layer 0 script then that means should be removed from the repository/deleted for non compliance
+  CTX: Conformance regime: checks must check something, use only Layer 0 or 1; scripts with broken path to Layer 0 are deleted.
+[~2026-09-13] (statement; GOAL,PROCESS; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1355)
+  Q: We need to ensure that we are making the best possible choices for long-term integrity.
+  CTX: Decision principle: best long-term integrity (compaction summary quote).
+[~2026-09-13] (statement; GOAL,PROCESS,MODEL; id=None; unit=OM-09; src=owner-messages-2026-09.txt:1356)
+  Q: From the perspective of long-term integrity to project and this session, how do we create a pipeline that is walkable forwards and backwards across all stages in a manner that allows for data to actually be researched, classified, adjudicated, synthesized, specified and rendered?
+  CTX: Walkable forwards and backwards across all stages (compaction summary quote).
+[2026-09-16] (instruction; SIMPLICITY,DB,PROCESS; id=rule 7a (2026-09-16); unit=H1; src=claude-md-commit-messages.txt:2251)
+  Q: OWNER INSTRUCTION 2026-09-16: "avoid hardcoding numerical values, but instead have them
+  CTX: No hand-typed counts; call by scripts. First 33c870ee; continues next line.
+[2026-09-16] (ruling; SIMPLICITY,DB; id=LED-169; unit=W2; src=workplan/pipeline-state-graph/RULINGS.md:101)
+  Q: "§8's 'dead tables: delete them' stands unchanged… governs DATA ROWS AND IDENTIFIERS, where deleting destroys provenance the project cannot reconstruct"
+  CTX: Boundary of delete-dead-things: data rows and identifiers that carry provenance are not hard-deleted.
+[2026-09-27] (statement; SIMPLICITY,PROCESS; id=None; unit=S3; src=sessions/session_2026-09-27-repo-data-status-check-ht2rsn.md:9)
+  Q: What guarantees can be provided that this all isn't just spurious excessive infrastructure work?
+  CTX: User's direct challenge after the assistant began drafting a schema and verb fix for a stuck adversarial pass.
+[~2026-10] (reported; GOAL,PROCESS; id=four capabilities; unit=W2; src=workplan/pipeline-state-graph/capabilities.yaml:2)
+  Q: C1 dynamic mining of information from one source across multiple parameters
+#   C2 the system can grow its own parameter base
+#   C3 the system can synthesize across parameters
+#   C4 the system can specify, then render
+  CTX: Recorder listing of the four capabilities the owner asked the pipeline to be interrogated against.
+[2026-10-10] (instruction; SIMPLICITY,PROCESS; id=None; unit=OM-10; src=owner-messages-2026-10.txt:190)
+  Q: Apply the mechanical deduplication plus efficiency items 1 and 3
+  CTX: Directs applying the mechanical deduplication plus efficiency items 1 and 3
+[2026-10-10] (reported; SIMPLICITY,PROCESS; id=None; unit=OM-10; src=owner-messages-2026-10.txt:294)
+  Q: "what we are doing /simplify for is the proposed plans code as executed, not the plan itswlf"
+  CTX: Corrects the scope of /simplify to the executed code, not the plan
+[2026-10-10] (reported; GOAL,RESEARCH,DETERMINE,RENDER; id=None; unit=OM-10; src=owner-messages-2026-10.txt:392)
+  Q: "interrogate whether each component or process will allow for a dynamic mining of information from a source across multiple parameters, can grow its own parameter base, can synthesize across parameters and can specify then render" (sent mid-turn)
+  CTX: Mid-turn requirement set for interrogating every pipeline component
+[2026-10-12] (reported; SIMPLICITY; id=2026-10-12; unit=H1; src=claude-md-added-lines.txt:1805)
+  Q: Net-negative** (owner, 2026-10-12: as little code as possible)
+  CTX: Rule that a PR must not raise code lines; first in d3290e67; deleted by 184bb6fe (2026-11-06).
+[2026-10-12] (statement; SIMPLICITY; id=2026-10-12 owner statement; unit=H1; src=claude-md-commit-messages.txt:2817)
+  Q: we want to have as little code as possible
+  CTX: Source of the minimise-code rule; located at transcripts/harness_db856d85/main.jsonl:3949 per commit message.
+[2026-10-12] (statement; SIMPLICITY; id=None; unit=H2; src=commit-messages-owner.txt:18037)
+  Q: The owner statement behind the rule ("we want to have as little code as possible", 2026-10-12)
+  CTX: Owner statement behind the minimise-code rule
+[2026-10-12] (ruling; SIMPLICITY; id=None; unit=OM-10; src=owner-messages-2026-10.txt:424)
+  Q: try to simplify, reduce and distill everything as much as possible. the more code we have, the more likely we are to have conflicts, errors and issues. we want to have as little code as possible, which means the workplan needs to be deleting as well not just adding
+  CTX: Sets the workplan's design stance: minimal code, deletion as well as addition
+[~2026-10-12] (reported; SIMPLICITY; id=None; unit=OM-10; src=owner-messages-2026-10.txt:468)
+  Q: "we may need to consider a streamlined and distilled rebuild of infrastructure... again"
+  CTX: Mid-turn addition to the workplan request
+[2026-10-12] (instruction; SIMPLICITY; id=None; unit=OM-10; src=owner-messages-2026-10.txt:492)
+  Q: ensure that you strive to minimize amount of code so that it is as distilled and clean as possible as well as deduplicating and reconciling all conflicts
+  CTX: Mid-turn addition: minimise code, deduplicate, reconcile conflicts
+[2026-10-12] (instruction; SIMPLICITY,DB; id=None; unit=OM-10; src=owner-messages-2026-10.txt:495)
+  Q: centralized where possible and rely on pointers and injectable code
+  CTX: Mid-turn addition on code structure
+[2026-10-12] (instruction; SIMPLICITY; id=None; unit=OM-10; src=owner-messages-2026-10.txt:498)
+  Q: the less hard coded, the better
+  CTX: Mid-turn addition on hard-coding
+[~2026-10-12] (reported; SIMPLICITY,GOAL,RESEARCH; id=None; unit=OM-10; src=owner-messages-2026-10.txt:572)
+  Q: "use Opus to create an idealized new state graph that has as little infrastructure and code as possible that still meets all conditions required of project for a walkable pipeline all directions that can dynamically scrape mine organize and sort all relevant information from any source for any parameter regardless of search slug"
+  CTX: Commissions an ideal minimal state graph
+[2026-10-12] (instruction; SIMPLICITY,DB,PROCESS; id=O1 (idealized state graph); unit=L5; src=references/project-standards.md:7638)
+  Q: use Opus to create an idealized new state graph that has as little infrastructure and code as possible that still meets all conditions required of project for a walkable pipeline all directions that can dynamically scrape mine organize and sort all relevant information from any source for any parameter regardless of search slug"
+  CTX: Instruction to use Opus to design an idealized state graph with minimal code (queued 2026-10-12T01:51Z)
+[2026-10-12] (instruction; SIMPLICITY; id=O2; unit=L5; src=references/project-standards.md:7642)
+  Q: ideal state graph just be code architecture compliant
+  CTX: Requirement on ideal state graph
+[2026-10-12] (instruction; SIMPLICITY,DB; id=O4; unit=L5; src=references/project-standards.md:7650)
+  Q: ensure that you strive to minimize amount of code so that it is as distilled and clean as possible as well as deduplicating and reconciling all conflicts
+  CTX: Minimise code, deduplicate and reconcile conflicts
+[2026-10-12] (instruction; SIMPLICITY,DB; id=O5; unit=L5; src=references/project-standards.md:7654)
+  Q: centralized where possible and rely on pointers and injectable code
+  CTX: Centralise; use pointers and injectable code
+[2026-10-12] (instruction; SIMPLICITY; id=O6; unit=L5; src=references/project-standards.md:7658)
+  Q: the less hard coded, the better
+  CTX: Hard-coding preference
+[2026-10-12] (statement; SIMPLICITY,GOAL; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:118)
+  Q: the less hard coded, the better
+  CTX: Owner statement O6 on hard-coding.
+[2026-10-12] (instruction; SIMPLICITY,GOAL,DB; id=O1; unit=W2; src=workplan/pipeline-state-graph/IDEAL-GRAPH.md:11)
+  Q: "create an idealized new state graph that has as little infrastructure and code as possible that still meets all conditions required of project for a walkable pipeline all directions that can dynamically scrape mine organize and sort all relevant information from any source for any parameter regardless of search slug"
+  CTX: Owner commission for an idealised pipeline state graph, minimal code, walkable in all directions.
+[2026-10-12] (instruction; SIMPLICITY; id=O4; unit=W2; src=workplan/pipeline-state-graph/IDEAL-GRAPH.md:11)
+  Q: "ensure that you strive to minimize amount of code so that it is as distilled and clean as possible as well as deduplicating and reconciling all conflicts"
+  CTX: Minimise code; deduplicate and reconcile conflicts.
+[2026-10-12] (instruction; SIMPLICITY,DB; id=O5; unit=W2; src=workplan/pipeline-state-graph/IDEAL-GRAPH.md:11)
+  Q: "centralized where possible and rely on pointers and injectable code"
+  CTX: Centralise and rely on pointers.
+[2026-10-12] (instruction; SIMPLICITY,DB; id=O6; unit=W2; src=workplan/pipeline-state-graph/IDEAL-GRAPH.md:11)
+  Q: "the less hard coded, the better"
+  CTX: Against hard-coding.
+[2026-10-12] (statement; SIMPLICITY,DB; id=None; unit=W2; src=workplan/pipeline-state-graph/RULINGS.md:256)
+  Q: "the less hard coded, the better"
+  CTX: Owner 2026-10-12 on hard-coding.
+[2026-10-12] (reported; SIMPLICITY,DB; id=None; unit=W2; src=workplan/pipeline-state-graph/RULINGS.md:89)
+  Q: Owner 2026-10-12: minimize code; rely on pointers.
+  CTX: Recorder report of the owner standing instruction of 2026-10-12.
+[2026-10-14] (reported; SIMPLICITY; id=None; unit=OM-10; src=owner-messages-2026-10.txt:716)
+  Q: "ensure minimizing and deleting excess"
+  CTX: Mid-turn instruction: prefer deletion, add little, delete dead text and code
+[2026-10-23] (reported; SIMPLICITY,DOCTRINE; id=2026-10-23 owner constraints; unit=H2; src=commit-messages-owner.txt:18468)
+  Q: takes the owner's 2026-10-23 constraints (least code, architecture, dynamic, walkable in every direction) as binding
+  CTX: Owner constraints: least code, architecture, dynamic, walkable in every direction
+[2026-10-23] (instruction; SIMPLICITY,GOAL,PROCESS; id=None; unit=W1; src=workplan/2026-10-23-pipeline-resolution-workplan.md:12)
+  Q: ensure the outcome has as little code as possible, obeys code architecture, and allows for a dynamic pipeline walkable all directions.
+  CTX: Owner constraint of 2026-10-23 on every PR: little code, architecture, dynamic walkable pipeline.
+[2026-10-27] (instruction; GOAL,RENDER,DB; id=None; unit=OM-10; src=owner-messages-2026-10.txt:1463)
+  Q: I need there to be some kind of interface where I can manually review and edit the different table values/information and have it propagate accordingly.
+  CTX: Asks for a way to review and edit database values himself
+[2026-10-27] (statement; GOAL,PROCESS; id=None; unit=OM-10; src=owner-messages-2026-10.txt:1464)
+  Q: At the moment, everything in the database is opaque to me.
+  CTX: Gives the reason for wanting a review and edit interface
+[2026-10-28] (reported; SIMPLICITY,PROCESS; id=Owner statement 2026-10-28; unit=H2; src=commit-messages-owner.txt:18542)
+  Q: The owner's request for an interface and the answer "Name the exception" are recorded in the ledger on contact (rule 0).
+  CTX: Owner asks for an interface to review tables and answers the code-budget question
+[2026-10-28] (answer; SIMPLICITY; id=Owner statement 2026-10-28; unit=H2; src=commit-messages-owner.txt:18568)
+  Q: The owner answered "Name the exception" to the code-budget question.
+  CTX: Answer to whether added interface code needs a named exception to the code budget
+[2026-10-28] (answer; SIMPLICITY,PROCESS; id=None; unit=P1; src=pr-corpus.txt:9550)
+  Q: The owner answered "Name the exception"
+  CTX: Owner answered how to treat the code-size measure for the owner browser (PR #204)
+[2026-10-28] (answer; SIMPLICITY,PROCESS; id=Owner statement 2026-10-28; unit=L3; src=references/project-standards.md:4582)
+  Q: "Name the exception"
+  CTX: Answer on code budget (400-550 new lines) against minimise-code constraint: name the exception in the PR.
+[2026-10-29] (ruling; DOCTRINE,MODEL; id=D-0165; unit=OM-10; src=owner-messages-2026-10.txt:1604)
+  Q: decisions D-0165: Ratify it (active) — ...room acoustics is PIVOTAL for deaf and hard-of-hearing people. Room acoustics were literally developed with these persons in mind.
+  CTX: Owner's typed answer to open decision D-0165; question text is not in this file
+[2026-10-29] (answer; DOCTRINE,MODEL; id=decisions D-0165; unit=L3; src=references/project-standards.md:4737)
+  Q: "Ratify it (active) — ...room acoustics is PIVOTAL for deaf and hard-of-hearing people. Room acoustics were literally developed with these persons in mind."
+  CTX: Ratify decision D-0165 on room acoustics for deaf and hard-of-hearing people.
+[2026-10-30] (ruling; DOCTRINE,RENDER,GOAL; id=None; unit=OM-10; src=owner-messages-2026-10.txt:1678)
+  Q: i don't know how to resolve the questions for me at this point, but please know that i want to be as radically transparent for my audience as possible while simply PRESENTING information without claiming correctness myself
+  CTX: Says he cannot resolve the open questions but states the transparency stance for his audience
+[2026-10-30] (reported; DOCTRINE,RENDER; id=None; unit=P1; src=pr-corpus.txt:9727)
+  Q: the owner's 2026-10-30 statement on radical transparency
+  CTX: Owner statement on radical transparency recorded in ledger (PR #210)
+[2026-10-30] (definition; DOCTRINE,DETERMINE,TERMS; id=Owner rulings 2026-10-30 best practice; unit=L3; src=references/project-standards.md:4820)
+  Q: "best practice = the best way to do something according to how it benefits the intended group"
+  CTX: Statements from the ramp-slope session (2026-10-29/30) on best practice and the specification.
+[2026-10-30] (statement; DOCTRINE,DETERMINE; id=Owner rulings 2026-10-30 best practice; unit=L3; src=references/project-standards.md:4822)
+  Q: "remember that our guidebook doesn't take positions. it just presents what appears to be the most accommodating/gentle best practice for anything... so unless an academic article or some professional body improves upon germany's standard, that's identified as the best practice"
+  CTX: Statements from the ramp-slope session (2026-10-29/30) on best practice and the specification.
+[2026-10-30] (ruling; GOAL,RESEARCH,DETERMINE; id=Owner rulings 2026-10-30 best practice; unit=L3; src=references/project-standards.md:4826)
+  Q: "We are interested in what are best practices NOW, and that means we do not need to interrogate the history of anything but rather the current state of everything"
+  CTX: Statements from the ramp-slope session (2026-10-29/30) on best practice and the specification.
+[2026-10-30] (statement; DOCTRINE,RENDER,GOAL; id=Owner statement 2026-10-30 radical transparency; unit=L3; src=references/project-standards.md:4888)
+  Q: "i don't know how to resolve the questions for me at this point, but please know that i want to be as radically transparent for my audience as possible while simply PRESENTING information without claiming correctness myself"
+  CTX: Reply to five open questions on the render contract for parameters 3 and 12.
+[2026-10-30] (statement; DOCTRINE,RENDER,GOAL; id=None; unit=R1; src=skills/run-pipeline_SKILL.md:40)
+  Q: simply PRESENTING information without claiming correctness
+  CTX: Owner on the guidebook's posture: presenting information without claiming correctness.
+[2026-10-30] (statement; DOCTRINE,RENDER; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:279)
+  Q: i want to be as radically transparent for my audience as possible while simply PRESENTING information without claiming correctness myself
+  CTX: Render presents without claiming correctness, compiles evidence in tables and cites properly.
+[2026-10-30] (statement; DOCTRINE,DETERMINE,TERMS; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/DELEGATED-RESOLUTIONS.md:52)
+  Q: our guidebook doesn't take positions. it just presents what appears to be the most accommodating/gentle best practice
+  CTX: Owner on what the guidebook presents as best practice.
+[2026-10-30] (ruling; DOCTRINE,RENDER,MODEL; id=Owner rulings 2026-10-30 (PS:4841); unit=W2; src=workplan/2026-12-02-governance-audit/notes-B-doctrine.md:310)
+  Q: "There is an audience lens (the four audiences)"
+  CTX: Whether audience is a lens and how many audiences there are.
+[2026-11-06] (reported; SIMPLICITY,DB; id=2026-11-06 owner; unit=H1; src=CLAUDE.md:521)
+  Q: the bare essentials, written as efficiently as possible, the minimum that performs the action correctly, to stay agile and lean, with data centralised so errors, breaks and detritus are minimised
+  CTX: Owner's 2026-11-06 clarification of minimise-code, as carried in CLAUDE.md section 8 (first 184bb6fe/8289b890).
+[2026-11-06] (ruling; SIMPLICITY; id=2026-11-06 minimise-code ruling; unit=H1; src=claude-md-commit-messages.txt:2965; SUPERSEDES=2026-10-12 net-negative requirement)
+  Q: record the owner ruling to minimise code and drop the net-negative requirement
+  CTX: Commit subject recording the owner's ruling replacing the net-negative requirement (184bb6fe).
+[2026-11-06] (ruling; SIMPLICITY; id=2026-11-06 owner; unit=H1; src=claude-md-commit-messages.txt:2970)
+  Q: lean means the minimum code that performs the action correctly (not a line ratchet)
+  CTX: What 'lean' means; reported by the recorder in commit 8289b890.
+[2026-11-06] (reported; SIMPLICITY; id=2026-11-06 owner ruling; unit=H2; src=commit-messages-owner.txt:18710)
+  Q: record the owner ruling to minimise code and drop the net-negative requirement
+  CTX: Owner ruling to minimise code; net-negative requirement dropped
+[2026-11-06] (reported; SIMPLICITY,DB; id=2026-11-06 owner ruling; unit=H2; src=commit-messages-owner.txt:18728)
+  Q: Owner 2026-11-06: lean means the minimum code that performs the action correctly (not a line ratchet); one value per cell, each fact in the cell that names
+  CTX: Lean means minimum correct code; one value per cell, each fact where it belongs
+[2026-11-06] (correction; SIMPLICITY; id=None; unit=OM-11; src=owner-messages-2026-11.txt:14)
+  Q: net negative rule? that is supposed to be reserved for minimizing code infrastructure?
+  CTX: Querying a net-negative code rule an assistant applied.
+[2026-11-06] (ruling; SIMPLICITY,DB; id=None; unit=OM-11; src=owner-messages-2026-11.txt:146)
+  Q: you can add columns. another session has pointed out that there is an erroneous "net negative" rule which taken to extreme means we have no code. what I mean is for there to be the minimum code possible to perform the action correctly such that we are lean, agile and centralize data which in turn means we minimize errors and breaks and detritus
+  CTX: Restating the minimise-code rule; columns may be added.
+[2026-11-06] (ruling; SIMPLICITY; id=None; unit=OM-11; src=owner-messages-2026-11.txt:17)
+  Q: we want to MINIMIZE code wherever possible. we don't require a net negative because the extreme of that means we end up with no code
+  CTX: Whether code additions must be offset by deletions.
+[2026-11-06] (statement; GOAL,SCOPE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:25)
+  Q: review base tables for accessible design categories, topics, slugs, parameters, concepts, etc. our goal is to as robustly populate our base with as many relevant/coherent items for use by our tools in other phases to help ensure we are not missing things
+  CTX: Goal for populating the base tables.
+[2026-11-06] (instruction; SIMPLICITY; id=None; unit=OM-11; src=owner-messages-2026-11.txt:61)
+  Q: please be skeptical of adding so many lines
+  CTX: Caution on volume of rows being added.
+[2026-11-06] (ruling; SIMPLICITY; id=Owner ruling 2026-11-06; unit=P1; src=pr-corpus.txt:9802)
+  Q: **minimise code, no net-negative requirement** (2026-11-06)
+  CTX: Owner ruling replacing the net-negative code rule with minimise code (PR #212)
+[2026-11-06] (ruling; SIMPLICITY,DB; id=Owner statements 2026-11-06; unit=P1; src=pr-corpus.txt:9852)
+  Q: "lean" means the minimum code that performs the action correctly (not a line ratchet); one value per cell; more columns mean more specificity
+  CTX: Owner rulings recorded verbatim in ledger (PR #214); CLAUDE.md section 4 schema shape rule and section 8 Lean
+[2026-11-06] (correction; SIMPLICITY; id=Owner rulings 2026-11-06; unit=L3; src=references/project-standards.md:4906)
+  Q: "net negative rule? that is supposed to be reserved for minimizing code infrastructure?"
+  CTX: Question about the net-negative rule; it was meant only for code infrastructure.
+[2026-11-06] (ruling; SIMPLICITY; id=Owner rulings 2026-11-06; unit=L3; src=references/project-standards.md:4907; SUPERSEDES=2026-10-12 net-negative bullet)
+  Q: "we want to MINIMIZE code wherever possible. we don't require a net negative because the extreme of that means we end up with no code"
+  CTX: Minimise code; no net-negative requirement.
+[2026-11-06] (ruling; SIMPLICITY; id=Owner rulings 2026-11-06; unit=L3; src=references/project-standards.md:4908)
+  Q: "we want the bare essentials in the most code efficient manner possible so that we are agile and lean"
+  CTX: Standing code constraint: bare essentials, efficient, agile and lean.
+[2026-11-06] (ruling; SIMPLICITY,DB; id=Owner statements 2026-11-06 minimum code; unit=L3; src=references/project-standards.md:4961)
+  Q: "you can add columns. another session has pointed out that there is an erroneous "net negative" rule which taken to extreme means we have no code. what I mean is for there to be the minimum code possible to perform the action correctly such that we are lean, agile and centralize data which in turn means we minimize errors and breaks and detritus"
+  CTX: Columns may be added; minimum code that performs action correctly; centralise data.
+[2026-11-06] (definition; GOAL,LANGUAGE,DB; id=Owner statements 2026-11-06 (seventh); unit=L4; src=references/project-standards.md:5180)
+  Q: we are working on the base to create a comprehensive multilingual multijurisdictional matrix of terms/concepts that can be leveraged by research
+  CTX: What the base is: a multilingual multijurisdictional matrix of terms/concepts for research.
+[2026-11-06] (reported; SIMPLICITY; id=Owner rulings 2026-11-06; unit=S3; src=sessions/session_2026-11-06-pipeline-batch-2.md:87)
+  Q: Under the owner's 2026-11-06 steer (minimise code, no net-negative requirement)
+  CTX: Recorder: owner's steer of 2026-11-06 to minimise code, with no requirement that the total shrink.
+[2026-11-06] (statement; DOCTRINE,DB; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/OPEN-DECISIONS-ADJUDICATION-3.md:164)
+  Q: oh fuck off with the "no electronic copy". we are doing a not for profit volunteer advocacy project. this is fine
+  CTX: Owner 2026-11-06 (fourth) on licensing and electronic copies of sources.
+[2026-11-12] (reported; GOAL,RESEARCH; id=2026-11-12 owner statements; unit=H2; src=commit-messages-owner.txt:18975)
+  Q: record owner statements of 2026-11-12
+  CTX: Objective (omnidirectional, dynamic, multilingual), robust base, read-once-per-source, implementation agent authority; recorded verbatim in ledger
+[2026-11-12] (reported; GOAL,RESEARCH; id=2026-11-12 owner statements; unit=H2; src=commit-messages-owner.txt:18976)
+  Q: Objective (omnidirectional, dynamic, multilingual), robust base with dynamic parameter definition and equivalence grouping, read-once-per-source, and the implementation agent's authority, recorded verbatim per rule 0.
+  CTX: Topics of the 2026-11-12 owner statements
+[2026-11-12] (reported; SIMPLICITY; id=2026-11-12 owner statement; unit=H2; src=commit-messages-owner.txt:19006)
+  Q: record owner statement on efficient, centralized, clean code
+  CTX: Owner wants efficient, centralized, clean code
+[2026-11-12] (reported; SIMPLICITY,PROCESS; id=2026-11-12 owner gloss; unit=H2; src=commit-messages-owner.txt:19053)
+  Q: record owner gloss that a stated rule is not hard-coding
+  CTX: A stated rule is not hard-coding
+[2026-11-12] (statement; GOAL,MODEL,LANGUAGE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:170)
+  Q: ensure that we have a robust base for languages/jurisdictions/terms/etc so that we can leverage all of them for comprehensive research, and ensure that we can dynamically derive/define new parameters as well as find linkages and equivalencies and clauses in order to group things as much as possible for clarity and robustness
+  CTX: Requirements for the base: robust, dynamically extensible, equivalence-linked.
+[2026-11-12] (instruction; SIMPLICITY; id=None; unit=OM-11; src=owner-messages-2026-11.txt:190)
+  Q: ensure the overall code is efficient and centralized and clean
+  CTX: Code quality directive.
+[2026-11-12] (reported; GOAL,DB,LANGUAGE; id=Owner statements 2026-11-12; unit=P1; src=pr-corpus.txt:9946)
+  Q: ten owner statements of 2026-11-12 recorded verbatim per rule 0 (objective; robust base; read-once; abstract parameters; dynamic synthesis; code quality; flexibility and its gloss; spelled-out numbers; translation; rule-versus-hard-coding; retention of stress-test information)
+  CTX: Topic list of the owner statements recorded in ledger (PR #217)
+[2026-11-12] (instruction; GOAL,PROCESS,LANGUAGE; id=Owner statements 2026-11-12; unit=L4; src=references/project-standards.md:5222)
+  Q: ensure that our pipeline can be run in all directions at any stage in such a manner where we can dynamically research, adjudicate, synthesize, specify and render across a multitude of languages and jurisdictions.
+  CTX: Pipeline objective: runnable in all directions at any stage, across languages and jurisdictions.
+[2026-11-12] (instruction; GOAL,DB,MODEL,LANGUAGE; id=Owner statements 2026-11-12; unit=L4; src=references/project-standards.md:5224)
+  Q: ensure that we have a robust base for languages/jurisdictions/terms/etc so that we can leverage all of them for comprehensive research, and ensure that we can dynamically derive/define new parameters as well as find linkages and equivalencies and clauses in order to group things as much as possible for clarity and robustness
+  CTX: Base must be robust; new parameters derivable dynamically; linkages, equivalencies, clauses grouped.
+[2026-11-12] (instruction; SIMPLICITY,DB; id=Owner statement 2026-11-12 (fifth); unit=L4; src=references/project-standards.md:5292)
+  Q: ensure the overall code is efficient and centralized and clean
+  CTX: Standing requirement on the code as a whole.
+[2026-11-12] (instruction; GOAL,PROCESS; id=Owner statement 2026-11-12 (sixth); unit=L4; src=references/project-standards.md:5307)
+  Q: pipeline must be flexible
+  CTX: Standing property required of the pipeline.
+[2026-11-12] (instruction; SIMPLICITY,DB; id=Owner statements 2026-11-12 (seventh); unit=L4; src=references/project-standards.md:5322)
+  Q: and that means pipeline must not have hard coded behaviours
+  CTX: Owner's gloss on flexible: no hard-coded behaviours.
+[2026-11-12] (instruction; SIMPLICITY,DB; id=Owner statements 2026-11-12 (seventh); unit=L4; src=references/project-standards.md:5324)
+  Q: or dead ends or whatever
+  CTX: Owner's gloss on flexible: no dead ends.
+[2026-11-12] (instruction; GOAL,PROCESS,DOCTRINE; id=Owner delegation 2026-11-12; unit=L4; src=references/project-standards.md:5386)
+  Q: if granted permission with the criteria being whatever is best for (1) long-term integrity of project in terms of accuracy, academic rigour and provenance, (2) making information legible for different user types, and (3) ensuring comprehensive coverage across all disability lenses, ethical approaches and universal/population/individual design modes
+  CTX: Owner's three criteria by which a model could resolve standing owner decisions OD-01 to OD-30.
+[2026-11-12] (answer; DOCTRINE,SCOPE,MODEL; id=OD-15; unit=L4; src=references/project-standards.md:5957)
+  Q: We do not need licenses as this is a not-for-profit advocacy project.
+  CTX: Medical lens and WHO ICD-11 licence: whether to seek a licence.
+[2026-11-12] (statement; GOAL,PROCESS; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/01-handshake-ledger.md:170)
+  Q: ensure that our pipeline can be run in all directions at any stage in such a manner where we can dynamically research, adjudicate, synthesize, specify and render across a multitude of languages and jurisdictions.
+  CTX: Pipeline runs in all directions from any stage, dynamically, across many languages and jurisdictions.
+[2026-11-12] (statement; GOAL,PROCESS; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/DELEGATED-RESOLUTIONS-REVIEW.md:61)
+  Q: ensure that our pipeline can be run in all directions at any stage in such a manner where we can dynamically research, adjudicate, synthesize, specify and **render across a multitude of languages** and jurisdictions.
+  CTX: Owner first objective statement of 2026-11-12.
+[2026-11-12] (statement; SIMPLICITY,GOAL; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/DELEGATED-RESOLUTIONS-REVIEW.md:79)
+  Q: pipeline must not have hard coded behaviours
+  CTX: Owner seventh statement of 2026-11-12 on hard-coded behaviours.
+[2026-11-12] (instruction; GOAL,PROCESS,DOCTRINE; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/DELEGATED-RESOLUTIONS.md:38)
+  Q: (1) long-term integrity of project in terms of accuracy, academic rigour and provenance, (2) making information legible for different user types, and (3) ensuring comprehensive coverage across all disability lenses, ethical approaches and universal/population/individual design modes
+  CTX: Owner criteria for delegated decisions, numbered; recorder assumes numbering is priority order.
+[2026-11-12] (statement; GOAL,PROCESS; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/OPEN-DECISIONS-ADJUDICATION-3.md:11)
+  Q: can be run in all directions at any stage in such a manner where we can dynamically research, adjudicate, synthesize, specify and render across a multitude of languages and jurisdictions
+  CTX: Owner objective statement of 2026-11-12 for the pipeline.
+[2026-11-12] (statement; SIMPLICITY,GOAL; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/OPEN-DECISIONS-ADJUDICATION-3.md:11)
+  Q: no hard coded behaviours
+  CTX: Owner gloss of the flexible pipeline, 2026-11-12 (seventh).
+[2026-11-12] (statement; GOAL; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/OPEN-DECISIONS-ADJUDICATION-3.md:11)
+  Q: dead ends or whatever
+  CTX: Owner on the pipeline having no dead ends, 2026-11-12 (seventh).
+[2026-11-12] (statement; SIMPLICITY,GOAL; id=None; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/REMEDIATION-WORKPLAN.md:13)
+  Q: efficient and centralized and clean
+  CTX: Owner statement 2026-11-12 on how the code should be.
+[2026-11-12] (answer; DOCTRINE,SCOPE; id=OD-15; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/REMEDIATION-WORKPLAN.md:583)
+  Q: We do not need licenses as this is a not-for-profit advocacy project.
+  CTX: Owner answer on WHO licensing for ICD material.
+[2026-11-12] (answer; DOCTRINE,SCOPE; id=OD-15; unit=W2; src=workplan/2026-12-02-governance-audit/notes-C-evidence.md:207)
+  Q: "We do not need licenses as this is a not-for-profit advocacy project"
+  CTX: Whether licences are needed for the guidebook.
+[2026-11-13] (answer; DOCTRINE,GOAL; id=OI-14; unit=L4; src=references/project-standards.md:6199)
+  Q: Yes: 1, then 2, then 3
+  CTX: Order of the three criteria: integrity, rigour and provenance before legibility before coverage.
+[2026-11-14] (reported; DOCTRINE; id=2026-11-14 owner statement; unit=H2; src=commit-messages-owner.txt:19408)
+  Q: owner statement on radical transparency recorded
+  CTX: Radical transparency
+[2026-11-14] (reported; DOCTRINE,GOAL; id=2026-11-14 owner statement; unit=H2; src=commit-messages-owner.txt:19413)
+  Q: owner statement "we gather and show" recorded
+  CTX: We gather and show
+[2026-11-14] (ruling; DOCTRINE,DETERMINE,RENDER; id=PS:6837; Owner statement 2026-11-14 (last); unit=G1; src=governance/glossary.md:39)
+  Q: does not claim with own authority that something is the correct way to design but instead simply showcases the best/ideal value/approach/datum for the parameter in whatever context it's in
+  CTX: What the project claims about its determinations: no authority; shows the best/ideal value
+[2026-11-14] (statement; DOCTRINE,RENDER; id=None; unit=OM-11; src=owner-messages-2026-11.txt:735)
+  Q: remember our project is radically transparent, presents all values/approaches/data for comparative purposes, provides citations for values/approaches/data, does not claim with own authority that something is the correct way to design but instead simply showcases the best/ideal value/approach/datum for the parameter in whatever context it's in
+  CTX: Statement of project posture: radically transparent, not authoritative.
+[2026-11-14] (answer; DOCTRINE,RENDER; id=OD-60; unit=OM-11; src=owner-messages-2026-11.txt:823)
+  Q: od60 prose register needs to be rewritten according to doctrine mission etc it is stale
+  CTX: Answer to OD-60 about the prose register.
+[2026-11-14] (ruling; DOCTRINE,DETERMINE,TERMS; id=2026-11-14 shows data not determining; unit=L5; src=references/project-standards.md:6783)
+  Q: remember that we are showing data, not determining. the minimum is a factual data point. acceptable isn't relevant as that's a value judgment. our ideals are simply data points
+  CTX: Guidebook shows data not determination; minimum, acceptable, ideals
+[2026-11-14] (ruling; DOCTRINE,DETERMINE; id=2026-11-14 radically transparent; unit=L5; src=references/project-standards.md:6837)
+  Q: remember our project is radically transparent, presents all values/approaches/data for comparative purposes, provides citations for values/approaches/data, does not claim with own authority that something is the correct way to design but instead simply showcases the best/ideal value/approach/datum for the parameter in whatever context it's in
+  CTX: Wording and posture of the project towards best values and design authority
+[2026-11-14] (statement; GOAL,DOCTRINE; id=2026-11-14 we gather and show; unit=L5; src=references/project-standards.md:6855)
+  Q: we gather and show
+  CTX: Short statement of the project act
+[2026-11-14] (statement; DOCTRINE,DETERMINE; id=U5; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/TERM-RESOLUTION-PLAN.md:21)
+  Q: we gather and show
+  CTX: Owner on the project posture: gather and show, not rule.
+[2026-11-14] (statement; DOCTRINE,DETERMINE; id=U5; unit=W1; src=workplan/2026-11-12-bidirectional-pipeline/TERM-RESOLUTION-PLAN.md:21)
+  Q: showing data, not determining
+  CTX: Owner on showing data against determining.
+[2026-11-14] (ruling; DOCTRINE,DETERMINE,RENDER; id=U5 (PS:7874); unit=W2; src=workplan/2026-12-02-governance-audit/notes-B-doctrine.md:118)
+  Q: "we gather and show … we are showing data, not determining"
+  CTX: What the guidebook does with evidence: gather and show, not determine. Recorded in the ledger unification entry of 2026-11-14.
+[2026-11-14] (ruling; DOCTRINE,DETERMINE; id=U5 (PS:7874); unit=W2; src=workplan/2026-12-02-governance-audit/notes-C-evidence.md:141)
+  Q: "acceptable isn't relevant as that's a value judgment"
+  CTX: Whether the word acceptable has a place in determinations.
+[2026-11-17] (statement; GOAL,PROCESS; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1133)
+  Q: how does this pipeline handle identifying new topics for research, conducting them in another language, verifying a source is reputable, adjudicating how much of the source is relevant across different topics, writing down everything relevant including new topics if they don't already exist, judging the parameters for their values as well as assigning their codes as well as assigning evidence tier as well as determining category, and then synthesizing everything within the topic so that it can form a specification/determination?
+  CTX: Owner statement of the end-to-end flow he expects the pipeline to support.
+[2026-11-20] (statement; GOAL; id=2026-11-20 owner statements; unit=H1; src=CLAUDE.md:5)
+  Q: we research, we record, we verify we recorded things accurately, we evaluate things in context with other related things, we synthesize then show
+  CTX: The project goal sentence, verbatim. First appeared in CLAUDE.md in 94dbaede (2026-11-20); still present.
+[2026-11-20] (reported; SIMPLICITY,PROCESS; id=2026-11-20 owner statements; unit=H2; src=commit-messages-owner.txt:21248)
+  Q: record the owner's simplicity statements and the CLAUDE.md rewrite content
+  CTX: Owner simplicity statements and CLAUDE.md rewrite content
+[2026-11-20] (reported; GOAL; id=Owner statements 2026-11-20; unit=H2; src=commit-messages-owner.txt:21312)
+  Q: the goal sentence, verbatim
+  CTX: Commit says CLAUDE.md goal sentence is verbatim from the ledger; sentence itself not here
+[2026-11-20] (statement; SIMPLICITY,LANGUAGE,GOAL; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1362)
+  Q: i have just spent a huge amount of time trying to harness an LLM through gates/scripts/github/etc instead of just using it to translate things i can't read
+  CTX: Owner frustration at machinery; real value is translation.
+[2026-11-20] (statement; SIMPLICITY; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1368)
+  Q: is it REALLY that complicated?
+  CTX: Challenging infrastructure complexity.
+[2026-11-20] (statement; SIMPLICITY; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1371)
+  Q: so the core makes sense, right?
+  CTX: Checking the simple core of the project.
+[2026-11-20] (instruction; SIMPLICITY,PROCESS; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1374)
+  Q: opus to adjudicate our core against the actual machinery/infrastructure surrounding it
+  CTX: Opus compares simple core to the machinery.
+[2026-11-20] (statement; SIMPLICITY; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1377)
+  Q: why is this remediation plan so big and why has it been so necessary when, at the heart of it, we are just asking you to perform research in a regimented manner
+  CTX: Challenging remediation plan size.
+[2026-11-20] (statement; GOAL,SIMPLICITY; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1380)
+  Q: all i want is for the information to be properly recorded in a database that's it and then we squeeze it through a pipeline
+  CTX: Core purpose in his words.
+[2026-11-20] (statement; SIMPLICITY; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1388)
+  Q: right? so let's remember how simple this project really is
+  CTX: Reminder that the project is simple.
+[2026-11-20] (instruction; GOAL,PROCESS; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1391)
+  Q: let's add Claude.md to Opus' task re how to harness the actual goal of project
+  CTX: Give Opus CLAUDE.md for the goal task.
+[2026-11-20] (statement; GOAL; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1394)
+  Q: we research, we record, we verify we recorded things accurately, we evaluate things in context with other related things, we synthesize then show
+  CTX: The goal sentence (now in CLAUDE.md).
+[2026-11-20] (definition; GOAL,MODEL,TERMS; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1397)
+  Q: yup. base is the substitute for me asking for a research topic directly
+  CTX: What base is.
+[2026-11-20] (instruction; GOAL,SIMPLICITY,PROCESS; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1418)
+  Q: ensure that the claude.md rewrite content with the project goal being simple as per my wording etc is recorded
+  CTX: Record the CLAUDE.md goal rewrite using his wording.
+[2026-11-20] (statement; GOAL; id=2026-11-20 goal sentence; unit=L5; src=references/project-standards.md:8125)
+  Q: we research, we record, we verify we recorded things accurately, we evaluate things in context with other related things, we synthesize then show
+  CTX: The project goal sentence
+[2026-11-20] (definition; GOAL,TERMS; id=2026-11-20 base; unit=L5; src=references/project-standards.md:8127)
+  Q: base is the substitute for me asking for a research topic directly
+  CTX: What the base is
+[2026-11-20] (statement; GOAL,SIMPLICITY; id=2026-11-20 (third); unit=L5; src=references/project-standards.md:8181)
+  Q: this entire infrastructure is just trying to formalize asking a Claude session to do research on a topic
+  CTX: What the project infrastructure is for
+[2026-11-20] (statement; SIMPLICITY,GOAL; id=2026-11-20 (third); unit=L5; src=references/project-standards.md:8183)
+  Q: i have just spent a huge amount of time trying to harness an LLM through gates/scripts/github/etc instead of just using it to translate things i can't read
+  CTX: Owner frustration with harnessing the model through gates and scripts
+[2026-11-20] (statement; GOAL; id=2026-11-20 (third); unit=L5; src=references/project-standards.md:8185)
+  Q: all i want is for the information to be properly recorded in a database
+  CTX: What the owner wants from the project
+[2026-11-20] (statement; GOAL,SIMPLICITY; id=2026-11-20 (third); unit=L5; src=references/project-standards.md:8187)
+  Q: that's it
+  CTX: What the owner wants from the project
+[2026-11-20] (statement; GOAL; id=2026-11-20 (third); unit=L5; src=references/project-standards.md:8189)
+  Q: and then we squeeze it through a pipeline
+  CTX: What follows recording in the database
+[2026-11-20] (statement; SIMPLICITY,GOAL; id=2026-11-20 (third); unit=L5; src=references/project-standards.md:8191)
+  Q: i am just saying that the heart of this project really isnt that complicated
+  CTX: How complicated the heart of the project is
+[2026-11-20] (instruction; SIMPLICITY; id=2026-11-20 (third); unit=L5; src=references/project-standards.md:8193)
+  Q: overall we need to make this project as simple as possible in infrastructure because the more exceptions we have the more complexity we guard against which is the more we spiral
+  CTX: Directive to make project infrastructure as simple as possible
+[2026-11-21] (statement; GOAL,SCOPE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1473)
+  Q: our project is literally about artchitectural design techniques
+  CTX: Scope reminder.
+[2026-11-21] (statement; GOAL,DOCTRINE; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1476)
+  Q: the entire point of this research project is to figure out as many architectural design techniques as possible with proper evidence to support as many people with disabilities as possible
+  CTX: Purpose of the project.
+[2026-11-21] (reported; SIMPLICITY,PROCESS; id=quoted in OD-106; unit=L6; src=references/project-standards.md:8955)
+  Q: We don't need a tool for many qualitative judgments/corrections because Claude IS a tool
+  CTX: Owner's statement that qualitative judgments and corrections need no tool; Claude is the tool.
+[2026-11-25] (statement; SIMPLICITY,GOAL; id=2026-11-25; unit=H1; src=CLAUDE.md:8)
+  Q: this is a simple project where we build as little machinery as possible to enact our goal
+  CTX: Project is simple; least machinery. First in CLAUDE.md in 53ada810 (2026-11-25); still present.
+[2026-11-25] (statement; SIMPLICITY; id=2026-11-25; unit=H1; src=CLAUDE.md:8)
+  Q: Remember that this project is simple!!!
+  CTX: Emphatic repeat that the project is simple. First in 53ada810; still present.
+[2026-11-25] (reported; SIMPLICITY,PROCESS; id=2026-11-25 owner statement; unit=H2; src=commit-messages-owner.txt:21412)
+  Q: the owner will not answer now, carry it out, the project is simple
+  CTX: Owner will not answer now; carry out; project is simple
+[2026-11-25] (ruling; SIMPLICITY,GOAL; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1516)
+  Q: maybe claude.md goal should also state this is a simple project where we build as little machinery as possible to enact our goal
+  CTX: Adding simplicity to the CLAUDE.md goal.
+[2026-11-25] (instruction; SIMPLICITY,GOAL; id=Owner statements 2026-11-25 (sixth); unit=L6; src=references/project-standards.md:8552)
+  Q: Remember that this project is simple!!!
+  CTX: Emphatic reminder to delegate and coordinator; through-line on minimising machinery.
+[2026-11-25] (instruction; SIMPLICITY,GOAL,PROCESS; id=Owner statement 2026-11-25 (seventh); unit=L6; src=references/project-standards.md:8572)
+  Q: maybe claude.md goal should also state this is a simple project where we build as little machinery as possible to enact our goal
+  CTX: Asks CLAUDE.md goal section to state the project is simple, with minimal machinery.
+[2026-11-26] (statement; GOAL,PROCESS,SIMPLICITY; id=Owner statements 2026-11-26; unit=L6; src=references/project-standards.md:8649)
+  Q: our goal for Opus is to deliberately and cleanly reorganize our ecosystem so that it is unified and consistent and easily findable for each session as per claude.md
+  CTX: States the goal for the Opus governance reconciliation: one unified, findable ecosystem.
+[2026-11-26] (correction; DOCTRINE,PROCESS,SIMPLICITY; id=Owner statements 2026-11-26; unit=L6; src=references/project-standards.md:8659)
+  Q: C4 actually does point towards there needing to be one order of authority? why would we want multiple authorities
+  CTX: Reopens C4: asks for one order of authority among governing documents, not several.
+[2026-11-27] (statement; SIMPLICITY; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1580)
+  Q: how much of this, realistically, actually needs to be done?
+  CTX: Challenging remediation scope.
+[2026-11-27] (instruction; GOAL,SIMPLICITY; id=None; unit=OM-11; src=owner-messages-2026-11.txt:1583)
+  Q: Have Opus adjudicate how much of this remediation plan needs to be done in order to meet our goal/mission of methodically performing research, recording data in a regimented way, correctly assigning parameters and relevancy to populations/needs/ICF, adjudicating this data in relationship to contemporaries, synthesize data into usable information that can be used to determine/specify accessible design techniques that can be rendered
+  CTX: Test for how much of the plan is needed: the goal.
+[2026-12-02] (instruction; DOCTRINE,PROCESS; id=None; unit=OM-12; src=owner-messages-2026-12.txt:329)
+  Q: Great work. From there, read the project's mission statement and doctrine.
+  CTX: After the Opus critique, read mission statement and doctrine.
+[2026-12-02] (instruction; DOCTRINE,PROCESS; id=None; unit=OM-12; src=owner-messages-2026-12.txt:332)
+  Q: Read the governance folder.
+  CTX: Next reading instruction in the render pilot.
+[~2026-12-02] (statement; GOAL,RENDER; id=None; unit=OM-12; src=owner-messages-2026-12.txt:399)
+  Q: Our goal is to process whatever ramp information we have through pipeline for rendering.
+  CTX: Goal of the ramp pilot: push whatever ramp information is held through the pipeline. (quoted in a compaction summary, no own header)
+[2026-12-02] (statement; GOAL,SIMPLICITY; id=None; unit=OM-12; src=owner-messages-2026-12.txt:564)
+  Q: Remember that we need to prevent Claude from reading the repository and coming across stale/bad information because it isn't organized correctly
+  CTX: Rationale for reorganising: a session must not meet stale information in the repository.
+[2026-12-02] (instruction; SIMPLICITY,PROCESS; id=None; unit=OM-12; src=owner-messages-2026-12.txt:567)
+  Q: we may need to take advantage of creating a repositroy snapshot and then literally deleting old files
+  CTX: Proposes snapshot-then-delete as the cleanup method.
+[2026-12-02] (answer; SIMPLICITY,PROCESS; id=None; unit=OM-12; src=owner-messages-2026-12.txt:570)
+  Q: I agree with how you would do it
+  CTX: Approval of the assistant's proposed method for the snapshot-and-delete cleanup.
+[2026-12-04] (instruction; SIMPLICITY,PROCESS; id=None; unit=OM-12; src=owner-messages-2026-12.txt:630)
+  Q: Tag is pushed, start the deletions
+  CTX: Go-ahead for deletions after the snapshot tag.
+[2026-12-04] (instruction; SIMPLICITY,PROCESS; id=None; unit=OM-12; src=owner-messages-2026-12.txt:633)
+  Q: Start with the two skills that need no sign-off
+  CTX: Order of deletions: skills needing no owner sign-off first.
+[2026-12-05] (reported; SIMPLICITY; id=2026-12-05 owner sign-off; unit=H2; src=commit-messages-owner.txt:21670)
+  Q: delete research-log-manager, toc-editor, find-and-replace and cross-reference-resolver on the owner's sign-off
+  CTX: Four skills deleted on owner sign-off
+[2026-12-05] (answer; SIMPLICITY,PROCESS; id=None; unit=OM-12; src=owner-messages-2026-12.txt:636)
+  Q: Signed off
+  CTX: Owner sign-off for the deletions that need it.
+[2026-12-05] (reported; SIMPLICITY,PROCESS; id=Owner answers 2026-12-05; unit=P1; src=pr-corpus.txt:11218)
+  Q: the claude.ai surface retired
+  CTX: Owner cleanup decision: claude.ai surface retired (bootstrap.sh etc.) (PR #258)
+[2026-12-14] (reported; GOAL,DOCTRINE; id=2026-12-14 owner statement; unit=H2; src=commit-messages-owner.txt:21855)
+  Q: record the owner statement of what the project is
+  CTX: Owner statement of what the project is
+[2026-12-14] (reported; GOAL,DOCTRINE; id=2026-12-14 owner statements; unit=H2; src=commit-messages-owner.txt:21894)
+  Q: record the owner's statements on premise-level value and the project skeleton
+  CTX: Premise-level value and project skeleton
+[2026-12-14] (instruction; SIMPLICITY,PROCESS; id=None; unit=OM-12; src=owner-messages-2026-12.txt:1129)
+  Q: Python style: lean, modular, injectable.
+  CTX: Owner-pasted Python style brief, stated before the rules.
+[2026-12-14] (instruction; SIMPLICITY; id=None; unit=OM-12; src=owner-messages-2026-12.txt:1135)
+  Q: Where a reference and a rule below differ, the rule wins.
+  CTX: Precedence within the pasted Python style brief.
+[2026-12-14] (instruction; SIMPLICITY; id=None; unit=OM-12; src=owner-messages-2026-12.txt:1141)
+  Q: Dependencies are passed as function arguments. No DI container, no globals, no import-time side effects.
+  CTX: Python style rule on dependencies.
+[2026-12-14] (instruction; SIMPLICITY; id=None; unit=OM-12; src=owner-messages-2026-12.txt:1143)
+  Q: Core logic is pure. I/O (files, network, clock, randomness) lives only in thin edge modules.
+  CTX: Python style rule on purity and I/O.
+[2026-12-14] (instruction; SIMPLICITY,DB; id=None; unit=OM-12; src=owner-messages-2026-12.txt:1146)
+  Q: Datasets are declared by name in one catalogue file. Code refers to names, never paths.
+  CTX: Python style rule on datasets and paths.
+[2026-12-14] (instruction; SIMPLICITY; id=None; unit=OM-12; src=owner-messages-2026-12.txt:1151)
+  Q: Make the smallest change that satisfies the request. Add an abstraction only when a second use exists.
+  CTX: Python style rule on minimal change and abstraction.
+[2026-12-14] (instruction; SIMPLICITY; id=None; unit=OM-12; src=owner-messages-2026-12.txt:1161)
+  Q: New dependencies when the standard library suffices.
+  CTX: Python style avoid list: new dependencies where the standard library suffices.
+[2026-12-14] (statement; SIMPLICITY,PROCESS; id=None; unit=OM-12; src=owner-messages-2026-12.txt:1171)
+  Q: is it possible to create a python.md? how well would the abovoe work for our project?
+  CTX: Owner asks whether the style brief can become python.md and how well it suits the project.
+[2026-12-14] (correction; GOAL,SIMPLICITY,PROCESS; id=None; unit=OM-12; src=owner-messages-2026-12.txt:1285)
+  Q: I wanted Fable to resolve the advisory issues. I am a high level director. I have issued many high level directions and rulings, one of which is that this is actually a simple research project with proper SQL infrastructure and Python hooks to ensure that Claude sessions correctly record research with academic rigour and that this research can be synthesized and deployed with provenance
+  CTX: Corrects what Fable was asked: resolve the advisory issues; restates the project as a simple research project.
+[2026-12-14] (correction; SIMPLICITY,PROCESS; id=None; unit=OM-12; src=owner-messages-2026-12.txt:1288)
+  Q: Why are tests being evaluated if they're tests?
+  CTX: Questions treating tests as in need of evaluation.
+[2026-12-14] (statement; GOAL,PROCESS; id=Owner statements 2026-12-14 (fourth) — the design layer must give premise-level value; the project may have lacked an executive skeleton; unit=OM-12; src=owner-messages-2026-12.txt:1402)
+  Q: it is arguable that this project may have been lacking an executive project skeleton
+  CTX: Remark that the project may lack an executive project skeleton.
+[2026-12-14] (statement; GOAL,SIMPLICITY,RESEARCH; id=Owner statement 2026-12-14 (second) — what the project is; a design layer by a separate Opus agent; unit=OM-12; src=owner-messages-2026-12.txt:1583)
+  Q: let's add another layer for a separate agent: this is a simple project insofar as we have a large list of concepts/terms to research across languages and jurisdictions, and our goal is to perform research and record evidence with academic rigour such that we have a large repository of knowledge from which to adjudicate, interrogate and synthesize such that we can compile a comprehensive set of design specifications with provenance.
+  CTX: The owner's statement of what the project is. (quoted in a compaction summary, no own header)
+[2026-12-14] (statement; GOAL,DB; id=Owner statement 2026-12-14 (second) — what the project is; a design layer by a separate Opus agent; unit=OM-12; src=owner-messages-2026-12.txt:1583)
+  Q: it bears similarity to the research function for Claude, but it ensures academic rigour and the recording of information in databases rather than the collation and synthesis of source material into a master document.
+  CTX: How the project differs from Claude's research function. (quoted in a compaction summary, no own header)
+[2026-12-14] (instruction; SIMPLICITY,PROCESS; id=Owner statement 2026-12-14 (second) — what the project is; a design layer by a separate Opus agent; unit=OM-12; src=owner-messages-2026-12.txt:1583)
+  Q: what, exactly, would we need to build in order to execute the project as described?
+  CTX: The question for the Opus design agent. (quoted in a compaction summary, no own header)
+[2026-12-14] (statement; GOAL,SIMPLICITY,RESEARCH,LANGUAGE; id=Owner statement 2026-12-14 (second); unit=L6; src=references/project-standards.md:9757)
+  Q: let's add another layer for a separate agent: this is a simple project insofar as we have a large list of concepts/terms to research across languages and jurisdictions, and our goal is to perform research and record evidence with academic rigour such that we have a large repository of knowledge from which to adjudicate, interrogate and synthesize such that we can compile a comprehensive set of design specifications with provenance.
+  CTX: States what the project is: researching concepts across languages and jurisdictions, recording evidence rigorously, adjudicating and synthesizing into specifications with provenance.
+[2026-12-14] (statement; GOAL,DB,DOCTRINE; id=Owner statement 2026-12-14 (second); unit=L6; src=references/project-standards.md:9757)
+  Q: this work makes extensive use of LLM Claude agents with an SQLite database and Python machinery for each stage in pipeline. it bears similarity to the research function for Claude, but it ensures academic rigour and the recording of information in databases rather than the collation and synthesis of source material into a master document.
+  CTX: Describes the machinery and how it differs from a master-document research function: rigour and database recording.
+[~2026-12-14] (statement; GOAL,SCOPE; id=R-table (traces); unit=W2; src=workplan/2026-12-14-all-direction-pipeline-design.md:263)
+  Q: "a large list of concepts/terms to research"
+  CTX: Owner words behind requirement R1: the work starts from terms held in the database.
+[~2026-12-14] (statement; GOAL,PROCESS; id=R-table (traces); unit=W2; src=workplan/2026-12-14-all-direction-pipeline-design.md:263)
+  Q: "base is the substitute for me asking for a research topic directly"
+  CTX: Owner words on what the base stage is for.
+[~2026-12-14] (statement; GOAL,DB; id=R-table (traces); unit=W2; src=workplan/2026-12-14-all-direction-pipeline-design.md:266)
+  Q: "the recording of information in databases rather than the collation and synthesis of source material into a master document"
+  CTX: R4: output of research is database rows, not a master document.
+[~2026-12-14] (statement; GOAL; id=R-table (traces); unit=W2; src=workplan/2026-12-14-all-direction-pipeline-design.md:272)
+  Q: "we evaluate things in context with other related things"
+  CTX: R10: evaluate findings beside related findings.
+[~2026-12-14] (statement; GOAL,DETERMINE; id=R-table (traces); unit=W2; src=workplan/2026-12-14-all-direction-pipeline-design.md:275)
+  Q: "a comprehensive set of design specifications with provenance"
+  CTX: R13: the product is design specifications carrying provenance.
+[~2026-12-14] (statement; DOCTRINE,RENDER; id=R-table (traces); unit=W2; src=workplan/2026-12-14-all-direction-pipeline-design.md:276)
+  Q: "radically transparent … while simply PRESENTING information without claiming correctness myself"
+  CTX: R14: stance of the book: present, do not claim correctness.
+[~2026-12-14] (statement; GOAL,PROCESS,DB; id=R-table (traces); unit=W2; src=workplan/2026-12-14-all-direction-pipeline-design.md:277)
+  Q: "extensive use of LLM Claude agents with an SQLite database and Python machinery for each stage"
+  CTX: R15: architecture of the pipeline.
+[~2026-12-14] (statement; GOAL,PROCESS; id=R-table (traces); unit=W2; src=workplan/2026-12-14-all-direction-pipeline-design.md:278)
+  Q: "an all-direction pipeline using our existing phases/stages as a template"
+  CTX: R16: work can move in any direction between stages.
+[~2026-12-14] (statement; SIMPLICITY; id=R-table (traces); unit=W2; src=workplan/2026-12-14-all-direction-pipeline-design.md:280)
+  Q: "we build as little machinery as possible to enact our goal"
+  CTX: R18: build as little as possible.

@@ -563,7 +563,9 @@ res, err = ok(db.insert_extraction, extraction(FULL_REF, P_FULL, extraction_stat
               session=S, dry_run=True, relations=[])
 record("V04", "add-extraction accepts verified over a full-scope reading that covers the parameter",
        res is not None, err)
-ab_row = scalar("SELECT extraction_id FROM source_value_extractions WHERE ref_id=? LIMIT 1", ABSTRACT_REF)
+# A retired figure is history and is refused for that reason first (migration 158): the probes are live rows.
+ab_row = scalar("SELECT extraction_id FROM source_value_extractions WHERE ref_id=? AND retired_at IS NULL LIMIT 1",
+                ABSTRACT_REF)
 if ab_row is None:
     skip("V05", "the abstract-scope source holds no extraction")
 else:
@@ -572,7 +574,7 @@ else:
     record("V05", "amend-extraction refuses verified with no full-scope covering reading",
            r and "full" in r, r)
 full_row = scalar("SELECT extraction_id FROM source_value_extractions WHERE ref_id=? AND "
-                  "parameter_id<=? AND extraction_status<>'verified' LIMIT 1", FULL_REF, FULL_CV)
+                  "parameter_id<=? AND extraction_status<>'verified' AND retired_at IS NULL LIMIT 1", FULL_REF, FULL_CV)
 if full_row is None:
     skip("V06", "every extraction of the full-scope source is already verified")
 else:
@@ -644,8 +646,11 @@ record("D03", "accepted with a source that holds one; direction_ref_id stored",
        res is not None and stored == FULL_REF, err or stored)
 
 print("Section A7: equivalence before minting; NAMES-NEW only through add-term")
-near = q("SELECT t.term_id, t.canonical_en FROM terms t JOIN base_parameters p USING (term_id) "
-         "WHERE t.canonical_en LIKE '% %' ORDER BY length(t.canonical_en) DESC LIMIT 1")
+# The probe name is the term's words less the last, made plural. It is near only where db._name_tokens folds that
+# plural back ('Floor or' + 's' gives the token 'ors', which is no token of the term), so the rule picks the term.
+near = [r for r in q("SELECT t.term_id, t.canonical_en FROM terms t JOIN base_parameters p USING (term_id) "
+                     "WHERE t.canonical_en LIKE '% %' ORDER BY length(t.canonical_en) DESC")
+        if db._name_tokens(" ".join(r["canonical_en"].split()[:-1]) + "s") < db._name_tokens(r["canonical_en"])][:1]
 obs = scalar("SELECT observation_id FROM observed_terms WHERE context_quote IS NOT NULL LIMIT 1")
 if not near or obs is None:
     for t_ in ("T01", "T02", "T03"):
@@ -1213,7 +1218,7 @@ else:
 print("Section T034: cell-status answers where a cell stands, from the tables, and writes nothing")
 _tabs = [r[0] for r in q("SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%'")]
 _P_none = scalar("SELECT parameter_id FROM base_parameters WHERE parameter_id NOT IN "
-                 "(SELECT parameter_id FROM source_value_extractions) ORDER BY parameter_id LIMIT 1")
+                 "(SELECT parameter_id FROM source_value_extractions WHERE parameter_id IS NOT NULL) ORDER BY parameter_id LIMIT 1")
 _P_fig = scalar("SELECT parameter_id FROM source_value_extractions GROUP BY parameter_id ORDER BY COUNT(*) DESC LIMIT 1")
 if _P_none is None or _P_fig is None:
     skip("T034", "the live database has no parameter without figures and one with")
@@ -2686,12 +2691,16 @@ record("T013-12", "log-search --help lists --gap-id; add-gap --help lists the su
                                                           "--jurisdiction", "--language")), (h_ls[-100:], h_ag[-100:]))
 
 # The verified-scan reader: independent oracle (SQL over the base tables), not the script's own query.
-LIVE = ("FROM source_value_extractions x JOIN evidence_sources e USING (ref_id) JOIN base_parameters p "
-        "USING (parameter_id) WHERE e.superseded_by_ref_id IS NULL AND p.status='active'")
+# A live extraction is not retired (migration 158) and names an active parameter or a provision's term (migration
+# 170; owner 2026-12-09). A provision row is covered by a catalogue reading of its source and is never `verified`.
+LIVE = ("FROM source_value_extractions x JOIN evidence_sources e USING (ref_id) LEFT JOIN base_parameters p "
+        "ON p.parameter_id = x.parameter_id WHERE e.superseded_by_ref_id IS NULL AND x.retired_at IS NULL "
+        "AND (x.parameter_id IS NULL OR p.status='active')")
 COVER = ("EXISTS (SELECT 1 FROM source_scans s WHERE s.ref_id=x.ref_id{full} AND ((s.mode='catalogue' AND "
-         "s.catalogue_version>=x.parameter_id) OR (s.mode='targeted' AND s.target_parameter_id=x.parameter_id)))")
-CLASSES = {"VERIFIED-WITHOUT-FULL-READING": "x.extraction_status='verified' AND NOT " +
-           COVER.format(full=" AND s.text_scope='full'"),
+         "(x.parameter_id IS NULL OR s.catalogue_version>=x.parameter_id)) "
+         "OR (s.mode='targeted' AND s.target_parameter_id=x.parameter_id)))")
+CLASSES = {"VERIFIED-WITHOUT-FULL-READING": "x.extraction_status='verified' AND (x.parameter_id IS NULL OR NOT " +
+           COVER.format(full=" AND s.text_scope='full'") + ")",
            "SOURCE-NOT-VERIFIED": "COALESCE(e.verification_status,'')<>'VERIFIED'",
            "NO-COVERING-READING": "NOT " + COVER.format(full="")}
 
@@ -5113,7 +5122,7 @@ _flat89 = re.sub(r"\s+", " ", _bd89)
 record("T089-10", "/batch-done's gate block runs `refusal_register.py classes` on CURRENT (no longer `list` there), and says to run each CUE line's checks once and re-read its skill section "
        "before calling the batch done and to say in the pull request what each showed",
        'python3 scripts/audit/refusal_register.py classes --session "$(cat scratchpad/CURRENT)"' in _fence89 and "refusal_register.py list" not in _fence89
-       and "For each `CUE` line" in _flat89 and "run the named checks once and re-read the named skill section before calling the batch done" in _flat89
+       and "For each CUE line" in _flat89 and "run the named checks once and re-read the named skill section before calling the batch done" in _flat89
        and "say in the pull request what each showed" in _flat89 and "An undisposed refusal is a batch that is not done" in _flat89,
        (_fence89,))
 # T089-11..15: the repairs of the adversarial pass. Each fixture is a temporary git tree whose refusals are kept by `record_refusal`.
@@ -5183,8 +5192,8 @@ else:
 
 _bd15 = re.sub(r"\s+", " ", (REPO / ".claude" / "commands" / "batch-done.md").read_text(encoding="utf-8"))
 _gate15 = _bd15.split("The fourth line", 1)[-1].split("Each is kept in", 1)[0]
-record("T089-15", "/batch-done says a `PROBLEM` line and a `REFUSING` exit are red too, not only an undisposed refusal",
-       "`PROBLEM`" in _gate15 and "`REFUSING`" in _gate15 and "red too" in _gate15 and "not only an undisposed refusal" in _gate15, _gate15[:400])
+record("T089-15", "/batch-done says a PROBLEM line and a REFUSING exit are red too, not only an undisposed refusal",
+       "a PROBLEM line" in _gate15 and "a REFUSING exit" in _gate15 and "red too" in _gate15 and "not only an undisposed refusal" in _gate15, _gate15[:400])
 # T089-END
 
 
