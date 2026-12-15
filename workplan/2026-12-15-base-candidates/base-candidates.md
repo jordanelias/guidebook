@@ -4,7 +4,8 @@ Draft for the owner's vetting. Generated 2026-12-15 by `workplan/2026-12-15-base
 
 ## What this is, and what it is not
 
-- **Vocabulary only.** Names, no values. Every number, threshold, citation and item code in the prior text was left out on purpose: the prior item layer was deleted because names that state their answer predispose findings (`CLAUDE.md` §7; owner rulings 2026-09-01, 2026-12-07 third entry). No prior-version code or category letter is carried.
+- **Vocabulary only (provisions excepted, see below).** Names, no values. Every number, threshold, citation and item code in the prior text was left out on purpose: the prior item layer was deleted because names that state their answer predispose findings (`CLAUDE.md` §7; owner rulings 2026-09-01, 2026-12-07 third entry). No prior-version code or category letter is carried.
+- **Provisions are leads, not vocabulary.** Elements, parameters, methods and spaces are names. Provisions are the prior text's own phrases with figures removed, and some still state a count, an exclusion or a preferred answer (for example a bare 'no X' or 'two Y per room'). Those carry ‡ (a keyword screen, so it over- and under-marks). Treat every provision as a prompt for what to look for, not as a finding; the owner's rule that a name must not state its answer applies to them in full.
 - **Not evidence, not a ruling.** Nothing here is verified; `base` grounds itself and is not stored in evidence (owner, 2026-11-06). The prior text's claims were not re-checked, because none is repeated.
 - **Shape follows the owner's definitions** (2026-12-07 sixth entry; OD-24): an *element* is what a page is about; a *parameter* is a measured quantity, kept flat and coarse (one per quantity, conditions carried elsewhere); a *provision* is the qualitative or spatial counterpart (how to place or install, or that it be present); a *method* is a process or policy; a *space* is a room or building type.
 - **Folding is the recorder's reading.** Parameters were folded to the coarsest defensible grain under OD-24; each fold is listed so any can be reversed (`parameter_folds.tsv`). Element merges are in `element_folds.tsv`.
@@ -123,11 +124,11 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **acoustic absorption** — in base now: TERM-049 — v10pre:L3638
 - parameters: reverberation time
-- provisions: moisture-resistant acoustic absorption product; sound-absorbing treatment sized to achieve the target for the space without reliance on operable panel position
+- provisions: moisture-resistant acoustic absorption product; sound-absorbing treatment sized to achieve the target for the space without reliance on operable panel position ‡
 
 **acoustic buffer zone** — v10p06:L42, v10p08:L72, v10pre:L56
 - parameters: depth; indoor ambient noise level
-- provisions: acoustic buffer between noise-generating adjacency and sensitive space; acoustic buffer zones at noisy adjacencies; acoustic ceiling panel in buffer zone; bedroom separated from noise sources by acoustic buffer zone; carpet or acoustic vinyl floor in buffer zone; no parallel hard surfaces in buffer zone
+- provisions: acoustic buffer between noise-generating adjacency and sensitive space; acoustic buffer zones at noisy adjacencies; acoustic ceiling panel in buffer zone; bedroom separated from noise sources by acoustic buffer zone; carpet or acoustic vinyl floor in buffer zone; no parallel hard surfaces in buffer zone ‡
 
 **acoustic ceiling panel** — v10p06:L248, v10p07:L155, v10p08:L72 (+1)
 - parameters: acoustic absorption; coverage proportion; reverberation time
@@ -135,11 +136,11 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **acoustic door** — v10p06:L67, v10p07:L155, v10pre:L144 (+1)
 - parameters: sound insulation rating
-- provisions: acoustic door at inner lobby boundary; acoustic door to bedroom; acoustic partition with closeable acoustic door between open-plan kitchen and living zone; acoustic perimeter seal on four sides; acoustic threshold seal; no letter box or undercut in acoustic door; quiet room with acoustic door; solid-core door leaf
+- provisions: acoustic door at inner lobby boundary; acoustic door to bedroom; acoustic partition with closeable acoustic door between open-plan kitchen and living zone; acoustic perimeter seal on four sides ‡; acoustic threshold seal; no letter box or undercut in acoustic door ‡; quiet room with acoustic door; solid-core door leaf
 
 **acoustic partition** — v10p08:L72, v10pre:L1758, v10pre:L663 (+1)
 - parameters: depth; material density; sound insulation rating
-- provisions: acoustic partition around sub-room; acoustic partition in place of sound masking for privacy; acoustic plasterboard lining; double-leaf partition with independent leaves; flanking seal at ceiling and floor junctions; high-rated partition where sensory room shares a wall with a noise source; no mechanical connection between leaves; partition schedule with sound transmission class; resilient bar on one leaf; speech privacy at clinical partitions
+- provisions: acoustic partition around sub-room; acoustic partition in place of sound masking for privacy; acoustic plasterboard lining; double-leaf partition with independent leaves; flanking seal at ceiling and floor junctions; high-rated partition where sensory room shares a wall with a noise source; no mechanical connection between leaves ‡; partition schedule with sound transmission class; resilient bar on one leaf ‡; speech privacy at clinical partitions
 
 **acoustic pod** — v10p07:L155
 - parameters: provision proportion; reverberation time
@@ -155,7 +156,7 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **acoustic zone** — v10p07:L48, v10pre:L181
 - parameters: indoor ambient noise level
-- provisions: acoustic zoning of rooms; graduated acoustic zoning from arrival to primary occupied space; no abrupt acoustic step-change between zones; noisy rooms such as music room and gymnasium not adjacent to classrooms
+- provisions: acoustic zoning of rooms; graduated acoustic zoning from arrival to primary occupied space; no abrupt acoustic step-change between zones ‡; noisy rooms such as music room and gymnasium not adjacent to classrooms ‡
 
 **bass trap** — v10p08:L72
 - provisions: acoustic wall panels and bass trapping
@@ -166,7 +167,7 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **hearing loop** — in base now: TERM-006 — v10p06:L67, v10p07:L155, v10p07:L48 (+5)
 - parameters: cable cross-section; frequency response; loop field strength; maintenance interval
-- provisions: counter hearing loop; dedicated hearing loop circuit from distribution board with driver accessible for commissioning; hearing loop and broadcast audio at platforms; hearing loop at all service counters; hearing loop at counter; hearing loop at counters; hearing loop at entry; hearing loop at reception desk, ticket office and triage point; hearing loop at service counter; hearing loop cable in floor screed or under flooring; hearing loop compliance with commissioning field strength certificate; hearing loop concealed under counter surface; hearing loop hook-up at bedside; hearing loop in assembly space; hearing loop in auditorium, lecture room and assembly spaces; hearing loop in classrooms and assembly spaces; hearing loop in consultation or interview room; hearing loop in consulting room; hearing loop in living room; hearing loop symbol at counter; hearing loop symbol at entrance to looped space; independent loop audio input and no broadcast audio in neurodivergent zones; loop layout with no architectural or structural interference; meeting room hearing loop; no loop-to-loop interference between adjacent rooms; room hearing loop; room hearing loop in all assembly spaces
+- provisions: counter hearing loop; dedicated hearing loop circuit from distribution board with driver accessible for commissioning; hearing loop and broadcast audio at platforms; hearing loop at all service counters; hearing loop at counter; hearing loop at counters; hearing loop at entry; hearing loop at reception desk, ticket office and triage point; hearing loop at service counter; hearing loop cable in floor screed or under flooring; hearing loop compliance with commissioning field strength certificate; hearing loop concealed under counter surface; hearing loop hook-up at bedside; hearing loop in assembly space; hearing loop in auditorium, lecture room and assembly spaces; hearing loop in classrooms and assembly spaces; hearing loop in consultation or interview room; hearing loop in consulting room; hearing loop in living room; hearing loop symbol at counter; hearing loop symbol at entrance to looped space; independent loop audio input and no broadcast audio in neurodivergent zones ‡; loop layout with no architectural or structural interference ‡; meeting room hearing loop; no loop-to-loop interference between adjacent rooms ‡; room hearing loop; room hearing loop in all assembly spaces
 
 **noise-absorbing floor** — v10p06:L565
 - provisions: noise-absorbing floor in hallway
@@ -189,31 +190,31 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **accessible bathroom** — in base now: TERM-009 — v10p06:L42, v10p08:L138, v10pre:L3061 (+5)
 - parameters: inter-room temperature difference; pre-heating lead time; travel distance; turning circle
-- provisions: accessible bathroom on same floor as primary bedroom with no stairs in route; at least one call point per accessible wc in non-residential healthcare; bathroom pre-heating; bathroom pre-heating by timer or presence sensor; drainage channel and floor drain in accessible bathroom; turning circle presented first as prerequisite for other bathroom provisions
+- provisions: accessible bathroom on same floor as primary bedroom with no stairs in route ‡; at least one call point per accessible wc in non-residential healthcare ‡; bathroom pre-heating; bathroom pre-heating by timer or presence sensor; drainage channel and floor drain in accessible bathroom; turning circle presented first as prerequisite for other bathroom provisions
 
 **accessible toilet** — v10p07:L14
 - provisions: accessible toilet on each public floor; turning circle, bilateral grab bars and anti-scald mixing in accessible toilet
 
 **anti-scald valve** — in base now: TERM-023 — v10p06:L248, v10p08:L138, v10pre:L3353 (+2)
 - parameters: air temperature; maintenance interval; outlet water temperature
-- provisions: anti-scald mixing at all resident bathrooms and toilets with annual service in facilities management brief; anti-scald mixing in wet room; anti-scald mixing valve at outlets; anti-scald thermostatic mixing at all outlets; bilateral grab bars and anti-scald mixing in hotel bathroom; label of thermostatic mixing valve setting in operation and maintenance manual; no substitution of anti-scald valve by standard mixer tap; thermostatic mixer valve at shower; thermostatic mixing valve preset to a fixed temperature; thermostatic shower where occupants have thermal sensitivity; thermostatic tap; turning circle, bilateral grab bars and anti-scald mixing in accessible toilet
+- provisions: anti-scald mixing at all resident bathrooms and toilets with annual service in facilities management brief; anti-scald mixing in wet room; anti-scald mixing valve at outlets; anti-scald thermostatic mixing at all outlets; bilateral grab bars and anti-scald mixing in hotel bathroom; label of thermostatic mixing valve setting in operation and maintenance manual; no substitution of anti-scald valve by standard mixer tap ‡; thermostatic mixer valve at shower; thermostatic mixing valve preset to a fixed temperature; thermostatic shower where occupants have thermal sensitivity; thermostatic tap; turning circle, bilateral grab bars and anti-scald mixing in accessible toilet
 
 **bath** — v10p06:L328
 
 **changing places toilet** — in base now: TERM-058 — v10p07:L99, v10pre:L2636
 - parameters: clear floor area; clear width; height above finish floor or ground; room area; slip resistance
-- provisions: carer circulation route around bench, wc and door; changing places toilet where jurisdiction requires; clear floor zone outside parked hoist footprint; location within accessible travel circuit; non-porous floor surface; not requiring lift access where level-access alternative exists; not routed through gendered-access facility; vibrotactile alert integration where occupants are deafblind
+- provisions: carer circulation route around bench, wc and door; changing places toilet where jurisdiction requires; clear floor zone outside parked hoist footprint; location within accessible travel circuit; non-porous floor surface; not requiring lift access where level-access alternative exists ‡; not routed through gendered-access facility ‡; vibrotactile alert integration where occupants are deafblind
 
 **drain** — v10p08:L138, v10pre:L3353, v10pre:L4057 (+1)
 - parameters: inclination angle; level difference; placement offset; slip resistance; surface gradient
-- provisions: drain positioned not to encroach on the wheelchair turning circle; drainage channel and floor drain in accessible bathroom; floor drain and drainage channel for zero-threshold shower coordinated with slab recess; linear drain at wall or tiled trench; linear drain flush with finished floor level; reinforced drain sized for shower area; where a threshold drain channel is unavoidable, bevelled edge on both sides
+- provisions: drain positioned not to encroach on the wheelchair turning circle ‡; drainage channel and floor drain in accessible bathroom; floor drain and drainage channel for zero-threshold shower coordinated with slab recess ‡; linear drain at wall or tiled trench; linear drain flush with finished floor level; reinforced drain sized for shower area; where a threshold drain channel is unavoidable, bevelled edge on both sides ‡
 
 **drain cover** — v10pre:L4057
 - parameters: grating gap width; level difference
-- provisions: drain cover flush with surrounding floor surface, no projecting lip or recess; drain cover grating preventing wheelchair caster entrapment; grating bars oriented perpendicular to principal direction of wheelchair travel
+- provisions: drain cover flush with surrounding floor surface, no projecting lip or recess ‡; drain cover grating preventing wheelchair caster entrapment; grating bars oriented perpendicular to principal direction of wheelchair travel
 
 **flush control** — v9prep:L5650
-- provisions: flush control and toilet roll holder within seated reach and one-hand operable
+- provisions: flush control and toilet roll holder within seated reach and one-hand operable ‡
 
 **fold-down shower seat** — v9prep:L5602
 - parameters: load rating
@@ -221,7 +222,7 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **grab bar** — in base now: TERM-008 — v10p06:L42, v10p07:L99, v10p08:L327 (+5)
 - parameters: LRV contrast; clear floor area; clearance; grip diameter; height above finish floor or ground; load rating; maintenance interval
-- provisions: accessible changing with grab bar blocking; accessible fitting room with turning circle and grab bar blocking; additional horizontal bar at standing grip height; angled bar at cistern wall; bariatric grab bars in wet room; bariatric grab bars with larger diameter; bilateral grab bars and anti-scald mixing in hotel bathroom; bilateral grab bars at all positions; bilateral grab bars at all transfer locations; bilateral grab bars at bed space and accessible patient bathrooms; bilateral grab bars on both sides of wc and shower; bilateral grab bars positioned for sit-to-stand and seated stability; bilateral horizontal bars either side of wc centre line; circular or oval bar section; consistent bilateral bar positioning across all bathrooms; fold-down horizontal bar in shower; grab bar blocking in all bathrooms, shower rooms, toilets and anticipated positions; grab bar blocking in structural scope; grab bar both sides of seat; grab bar structural blocking at all positions; grab bar wall blocking zones not conflicting with ceiling track mounting points; high-contrast grab bars; hoist track path aligned with grab bar positions and turning circle at wc and shower transfer positions; horizontal grab bar at standing height for pull-to-stand during shower entry and exit; insulated coating; insulated coating (silicone or rubber over stainless steel) on grab bar where cold-sensitive users are the primary population; insulated coating where chronic-pain occupants are primary; satin or brushed finish in wet areas; structural blocking behind each bar position; structural blocking for grab bar in all bathrooms; structural blocking for grab bars at all toilet, shower and bath positions; structural floor provision for large body size; structural floor provision for large body size at drain and grab bar positions; structural plywood blocking per bar; transfer grab bars in imaging and treatment rooms; turning circle, bilateral grab bars and anti-scald mixing in accessible toilet; vertical entry bar in shower
+- provisions: accessible changing with grab bar blocking; accessible fitting room with turning circle and grab bar blocking; additional horizontal bar at standing grip height; angled bar at cistern wall; bariatric grab bars in wet room; bariatric grab bars with larger diameter; bilateral grab bars and anti-scald mixing in hotel bathroom; bilateral grab bars at all positions; bilateral grab bars at all transfer locations; bilateral grab bars at bed space and accessible patient bathrooms; bilateral grab bars on both sides of wc and shower ‡; bilateral grab bars positioned for sit-to-stand and seated stability; bilateral horizontal bars either side of wc centre line; circular or oval bar section; consistent bilateral bar positioning across all bathrooms; fold-down horizontal bar in shower; grab bar blocking in all bathrooms, shower rooms, toilets and anticipated positions; grab bar blocking in structural scope; grab bar both sides of seat ‡; grab bar structural blocking at all positions; grab bar wall blocking zones not conflicting with ceiling track mounting points ‡; high-contrast grab bars; hoist track path aligned with grab bar positions and turning circle at wc and shower transfer positions; horizontal grab bar at standing height for pull-to-stand during shower entry and exit; insulated coating; insulated coating (silicone or rubber over stainless steel) on grab bar where cold-sensitive users are the primary population; insulated coating where chronic-pain occupants are primary; satin or brushed finish in wet areas; structural blocking behind each bar position; structural blocking for grab bar in all bathrooms; structural blocking for grab bars at all toilet, shower and bath positions; structural floor provision for large body size; structural floor provision for large body size at drain and grab bar positions; structural plywood blocking per bar; transfer grab bars in imaging and treatment rooms; turning circle, bilateral grab bars and anti-scald mixing in accessible toilet; vertical entry bar in shower
 
 **height-adjustable changing bench** — v10pre:L2636
 - parameters: clear floor area; height above finish floor or ground; load rating
@@ -237,28 +238,28 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **peninsular wc** — v10pre:L2636
 - parameters: clearance; height above finish floor or ground
-- provisions: bilateral grab bars; clear space on both sides of wc
+- provisions: bilateral grab bars; clear space on both sides of wc ‡
 
 **shower** — v10p06:L328, v10pre:L3283, v10pre:L3353 (+2)
 - parameters: clear floor area; slip resistance
 
 **shower control** — v10pre:L3353, v10pre:L3938
-- provisions: single-lever or push-button shower control, not separate hot and cold; thermostatic shower control
+- provisions: single-lever or push-button shower control, not separate hot and cold ‡; thermostatic shower control
 
 **soap and shampoo dispenser** — v10pre:L3938
 - parameters: height above finish floor or ground
-- provisions: wall-mounted soap and shampoo dispensers with one-hand pump
+- provisions: wall-mounted soap and shampoo dispensers with one-hand pump ‡
 
 **tap** — v10p06:L182, v10p07:L48, v10pre:L3826 (+1)
 - parameters: operating force; operating travel
-- provisions: lever operation of taps at laundry sink; lever tap and single-lever mixer; lever taps at all outlets; one-hand operation without grip, pinch or twist; one-handed operation throughout the kitchen; single-lever mixer tap throughout rather than separate hot and cold knobs; single-lever mixer tap with limited handle throw; single-lever thermostatic mixer tap; tap controls suited to laboratory use; thermostatic tap
+- provisions: lever operation of taps at laundry sink; lever tap and single-lever mixer ‡; lever taps at all outlets; one-hand operation without grip, pinch or twist ‡; one-handed operation throughout the kitchen ‡; single-lever mixer tap throughout rather than separate hot and cold knobs ‡; single-lever mixer tap with limited handle throw ‡; single-lever thermostatic mixer tap ‡; tap controls suited to laboratory use; thermostatic tap
 
 **toilet** — v10p06:L328, v10pre:L3283, v10pre:L3938 (+1)
 - parameters: clear floor area; height above finish floor or ground; load rating
 - provisions: adjustable-height toilet pan for mixed use; bariatric toilet; clear floor space each side of toilet centreline; clear front approach, wider for unassisted lateral transfer; wall-hung frame rated independently for large body size
 
 **toilet roll holder** — v9prep:L5650
-- provisions: flush control and toilet roll holder within seated reach and one-hand operable
+- provisions: flush control and toilet roll holder within seated reach and one-hand operable ‡
 
 **toilet seat** — v10pre:L1458
 - parameters: LRV contrast
@@ -269,15 +270,15 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **wash basin** — v10pre:L2636
 - parameters: height above finish floor or ground
-- provisions: basin reachable from hoist-user position without detaching hoist; knee clearance beneath basin; lever-operated basin tap
+- provisions: basin reachable from hoist-user position without detaching hoist ‡; knee clearance beneath basin; lever-operated basin tap
 
 **wet room** — v10pre:L3353, v10pre:L4057, v9prep:L5602
 - parameters: clear floor area; load rating; surface gradient
-- provisions: continuous floor from bathroom to shower with no shower tray, threshold or step; level floor within wheelchair turning circle; no cross-fall on principal manoeuvring route between wc, shower position and door; no raised lip and no drainage channel proud of floor level; reinforced structural floor; wet room with larger shower clear area
+- provisions: continuous floor from bathroom to shower with no shower tray, threshold or step ‡; level floor within wheelchair turning circle; no cross-fall on principal manoeuvring route between wc, shower position and door ‡; no raised lip and no drainage channel proud of floor level ‡; reinforced structural floor; wet room with larger shower clear area
 
 **zero-threshold shower** — v10p06:L42
 - parameters: depth
-- provisions: floor drain and drainage channel for zero-threshold shower coordinated with slab recess; floor recess for future wet room conversion; floor recess for zero-threshold shower coordinated with drainage; shower drainage provision for zero-threshold shower; wet room with zero-threshold shower; wet room with zero-threshold shower in accessible hotel room; zero-threshold floor drainage not replaced by raised threshold; zero-threshold floor recess for wet room
+- provisions: floor drain and drainage channel for zero-threshold shower coordinated with slab recess ‡; floor recess for future wet room conversion; floor recess for zero-threshold shower coordinated with drainage ‡; shower drainage provision for zero-threshold shower ‡; wet room with zero-threshold shower ‡; wet room with zero-threshold shower in accessible hotel room ‡; zero-threshold floor drainage not replaced by raised threshold ‡; zero-threshold floor recess for wet room ‡
 
 ### circulation
 
@@ -295,7 +296,7 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **automatic door** — v10p06:L67, v10p07:L14, v10p08:L97 (+1)
 - parameters: depth; detection range; door hold-open time; door opening time; operating force; placement offset; reverberation time
-- provisions: automatic door at entry; automatic door with sensor zone, chime and glazed leaf; automatic doors at primary entrance; automatic operation on all primary route doors; hold-open time adjustable from accessible control; low-energy operator on automatic door; presence detection on both sides of door; proximity sensor or motion-triggered activation as primary mechanism; push plate not the only trigger; slow-open profile; threshold-level sensor activation, not floor-level sensor alone; voice control as secondary activation
+- provisions: automatic door at entry; automatic door with sensor zone, chime and glazed leaf; automatic doors at primary entrance; automatic operation on all primary route doors; hold-open time adjustable from accessible control; low-energy operator on automatic door; presence detection on both sides of door ‡; proximity sensor or motion-triggered activation as primary mechanism; push plate not the only trigger ‡; slow-open profile; threshold-level sensor activation, not floor-level sensor alone ‡; voice control as secondary activation
 
 **building entrance** — v10pre:L1406
 - parameters: depth
@@ -303,11 +304,11 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **canopy** — v10p06:L67, v10pre:L2279, v10pre:L4478
 - parameters: acoustic absorption; clear floor area; height above finish floor or ground; illuminance; surface gradient
-- provisions: acoustic-absorbent canopy soffit; canopy accommodating a power wheelchair and companion simultaneously; canopy or weather protection at all accessible entrances; drainage to perimeter without central drain; full-width canopy with side weather protection; night-activated lighting
+- provisions: acoustic-absorbent canopy soffit; canopy accommodating a power wheelchair and companion simultaneously; canopy or weather protection at all accessible entrances; drainage to perimeter without central drain ‡; full-width canopy with side weather protection; night-activated lighting
 
 **circulation route** — in base now: TERM-048 — v10pre:L3509
 - parameters: LRV contrast; corridor width; count; spacing
-- provisions: accessible route alternative to primary crowd flows; acoustic low-point along primary journey; destination visible from decision point; distinct acoustic character between circulation route and room; loop circulation from entry through primary spaces; loop or t-junction circulation configuration; no ad-hoc event furniture in wayfinding corridor; no blind right-angle corner; no full acoustic treatment of primary circulation route; no serpentine queue management barrier on accessible route; primary route shortest and most direct, not a hidden accessible route; restorative biophilic elements at regular intervals along primary circulation routes; single legible primary route from entry to destination
+- provisions: accessible route alternative to primary crowd flows; acoustic low-point along primary journey; destination visible from decision point; distinct acoustic character between circulation route and room; loop circulation from entry through primary spaces; loop or t-junction circulation configuration; no ad-hoc event furniture in wayfinding corridor ‡; no blind right-angle corner ‡; no full acoustic treatment of primary circulation route ‡; no serpentine queue management barrier on accessible route ‡; primary route shortest and most direct, not a hidden accessible route ‡; restorative biophilic elements at regular intervals along primary circulation routes; single legible primary route from entry to destination ‡
 
 **convex mirror** — v10pre:L1847
 - parameters: component size; sight distance
@@ -315,7 +316,7 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **corridor** — v10p06:L42, v10pre:L103, v10pre:L1601 (+1)
 - parameters: corridor width; run length
-- provisions: acoustic ceiling panel in corridor; acoustic panel or splayed geometry at corridor end wall; acoustic treatment of wide corridors; consistent corridor layout without furniture repositioning; corridor clear width in hallway; corridor width allowing intervenor accompaniment on primary routes; corridor width for intervenor accompaniment on occupant's access path with no pinch points; hard floor strip at corridor junction; landmark at dead-end termination; no dead-end corridor; no furniture, equipment or signage projecting into corridor; passing bay where continuous clear width not achievable; passing bays in corridors; return signage at dead-end termination
+- provisions: acoustic ceiling panel in corridor; acoustic panel or splayed geometry at corridor end wall; acoustic treatment of wide corridors; consistent corridor layout without furniture repositioning ‡; corridor clear width in hallway; corridor width allowing intervenor accompaniment on primary routes; corridor width for intervenor accompaniment on occupant's access path with no pinch points ‡; hard floor strip at corridor junction; landmark at dead-end termination; no dead-end corridor ‡; no furniture, equipment or signage projecting into corridor ‡; passing bay where continuous clear width not achievable ‡; passing bays in corridors; return signage at dead-end termination
 
 **corridor junction** — v10pre:L1847
 - provisions: convex mirror at corner; splayed corner at junction; vision-panel corner
@@ -341,7 +342,7 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **entrance vestibule** — v10pre:L1020, v10pre:L3134
 - parameters: depth
-- provisions: entrance rest seating within or immediately after vestibule; entry vestibule as thermal buffer at primary accessible entrances; inner and outer vestibule doors accessible; level threshold at both vestibule doors; lighting continuous through vestibule; supplementary electric lighting in entrance vestibule
+- provisions: entrance rest seating within or immediately after vestibule; entry vestibule as thermal buffer at primary accessible entrances; inner and outer vestibule doors accessible; level threshold at both vestibule doors ‡; lighting continuous through vestibule; supplementary electric lighting in entrance vestibule
 
 **entry atrium** — v10pre:L703
 - parameters: reverberation time
@@ -353,18 +354,18 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **garage interior door** — v10p06:L144
 - parameters: door width
-- provisions: garage-to-dwelling door framed for future automatic operation; no step or sill at garage-to-dwelling door; step-free path from garage to interior
+- provisions: garage-to-dwelling door framed for future automatic operation; no step or sill at garage-to-dwelling door ‡; step-free path from garage to interior
 
 **garden path** — v10p08:L97, v10pre:L2021
 - parameters: coverage proportion; illuminance; slip resistance
-- provisions: continuous shade over path; hard surface throughout; loop path without dead ends; secured outdoor loop path with gate operation and lighting
+- provisions: continuous shade over path; hard surface throughout; loop path without dead ends ‡; secured outdoor loop path with gate operation and lighting
 
 **gate** — v10p08:L97
 - provisions: secured outdoor loop path with gate operation and lighting
 
 **handrail** — v10p06:L565, v10pre:L1231, v10pre:L2176 (+1)
 - parameters: grip diameter; height above finish floor or ground; run length
-- provisions: continuous handrail; continuous handrail from private room door to building exit; handrail brackets that keep the grip continuous, not wall-recessed; handrail continues at same height across landings; handrail extension past last riser with return to wall; handrail on both sides, continuous; handrail tactile return at each landing; insulated coating; raised characters and braille on handrail underside at landing and decision point; tactile marker at exit floor
+- provisions: continuous handrail; continuous handrail from private room door to building exit; handrail brackets that keep the grip continuous, not wall-recessed ‡; handrail continues at same height across landings; handrail extension past last riser with return to wall; handrail on both sides, continuous ‡; handrail tactile return at each landing; insulated coating; raised characters and braille on handrail underside at landing and decision point; tactile marker at exit floor
 
 **horizontal rail or ledge** — v10pre:L3826
 - parameters: spacing
@@ -374,15 +375,15 @@ Each element lists the parameters (section 1 names) and provisions the source te
 - parameters: clear floor area
 
 **internal partition** — v10pre:L1967
-- provisions: full-height glazed alternative where privacy not required; vision panel at corridor and meeting room partition
+- provisions: full-height glazed alternative where privacy not required ‡; vision panel at corridor and meeting room partition
 
 **level entry** — v10pre:L2323
 - parameters: clear floor area
-- provisions: no stepped entry at accessible entrance; provision for future level approach in new residential building; ramped approach where site requires raised threshold; single level entry flush with finished floor
+- provisions: no stepped entry at accessible entrance ‡; provision for future level approach in new residential building; ramped approach where site requires raised threshold; single level entry flush with finished floor ‡
 
 **level threshold** — in base now: TERM-022 — v10p06:L42, v10p07:L14, v10pre:L1458 (+2)
 - parameters: LRV contrast; depth; level difference
-- provisions: contrast strip at entrance threshold level change; drainage channel design to prevent ponding at level threshold; lrv contrast at step edges, door frames, platform edges and counter edges; recessed drainage channel at zero-threshold point; step-free entry at all access points; step-free entry from accessible parking; step-free threshold at all accessible entries; step-free threshold at entry door; structural level threshold achievable at all principal entries with drainage slab recess coordinated; tactile and visual contrast at exterior-interior and level or surface transitions; threshold drainage at level entry; threshold drainage design initiated and slab level confirmed; where threshold and landing cannot both meet requirements, threshold governs: zero threshold with adequate deceleration approach
+- provisions: contrast strip at entrance threshold level change; drainage channel design to prevent ponding at level threshold; lrv contrast at step edges, door frames, platform edges and counter edges; recessed drainage channel at zero-threshold point ‡; step-free entry at all access points; step-free entry from accessible parking; step-free threshold at all accessible entries; step-free threshold at entry door; structural level threshold achievable at all principal entries with drainage slab recess coordinated; tactile and visual contrast at exterior-interior and level or surface transitions; threshold drainage at level entry; threshold drainage design initiated and slab level confirmed; where threshold and landing cannot both meet requirements, threshold governs: zero threshold with adequate deceleration approach ‡
 
 **lift car** — v10pre:L2074
 - parameters: clear floor area
@@ -396,22 +397,22 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **platform lift** — v10p06:L42, v10p08:L327, v10pre:L2129
 - parameters: clear floor area; speed; travel distance
-- provisions: accessible level change in multi-storey dwelling; lift shaft with clear dimensions and future full-passenger upgrade where platform lift is interim; safety enclosure; use only where a full passenger lift cannot be provided
+- provisions: accessible level change in multi-storey dwelling; lift shaft with clear dimensions and future full-passenger upgrade where platform lift is interim; safety enclosure; use only where a full passenger lift cannot be provided ‡
 
 **pool hoist** — v10p07:L306
 - provisions: pool hoist provision
 
 **ramp** — in base now: TERM-089 — v10pre:L2021, v10pre:L2176, v10pre:L2323
 - parameters: ramp gradient; ramp run length; slip resistance
-- provisions: handrail on both sides of ramp; intermediate landing between ramp runs; non-slip aggregate or profiled surface
+- provisions: handrail on both sides of ramp ‡; intermediate landing between ramp runs; non-slip aggregate or profiled surface
 
 **rest point seating** — in base now: TERM-052 — v10p06:L565, v10p13:L250, v10pre:L2021 (+4)
 - parameters: clear width; depth; height above finish floor or ground; inclination angle; load rating; operating travel; spacing; wait duration
-- provisions: armrests; armrests on both sides; arms on both sides of each seat; bariatric seating position per floor; continuous horizontal rail or ledge on primary circulation routes between rest seating positions; covered seating option; full horizontal capability seating one per floor where full recline is required for symptom management; longer rest seating interval acceptable on secondary routes only; one seating position per alcove accommodating a tilt or recline; rest seating at regular intervals along hallway; rest seating on all primary accessible circulation routes; rest seating on all primary routes; rest seating within queue; seating adjacent to each restorative element; shorter rest seating interval on unfamiliar routes where navigation is cognitively mediated
+- provisions: armrests; armrests on both sides ‡; arms on both sides of each seat ‡; bariatric seating position per floor; continuous horizontal rail or ledge on primary circulation routes between rest seating positions; covered seating option; full horizontal capability seating one per floor where full recline is required for symptom management ‡; longer rest seating interval acceptable on secondary routes only ‡; one seating position per alcove accommodating a tilt or recline ‡; rest seating at regular intervals along hallway; rest seating on all primary accessible circulation routes; rest seating on all primary routes; rest seating within queue; seating adjacent to each restorative element; shorter rest seating interval on unfamiliar routes where navigation is cognitively mediated
 
 **seating alcove** — v10pre:L4564
 - parameters: clear width; depth
-- provisions: rest seating recessed into alcoves that do not reduce clear circulation width
+- provisions: rest seating recessed into alcoves that do not reduce clear circulation width ‡
 
 **stair nosing** — v10p06:L565, v10pre:L1458
 - parameters: LRV contrast; depth; level difference; luminance contrast
@@ -466,7 +467,7 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **call point** — v10p07:L99, v10pre:L3996, v10pre:L4057 (+2)
 - parameters: height above finish floor or ground; speech intelligibility
-- provisions: at least one call point per accessible wc in non-residential healthcare; bilateral call buttons at bed space; call cancel and reset control; in dementia typologies reset requires staff cancellation; call point accessible from hoist sling position during all transfers (wireless pendant or wall-mounted call point within reach of transfer path); call point in every bedroom, bathroom, en-suite and wc; call system supplementing the building intercom; hands-free two-way voice communication from each call point, no handset; secondary vibrotactile call system with vibrotactile response confirmation where a user occupies a space without staff continuously present; tactile confirmation of activation (click plus visible indicator change); two emergency call positions per bedroom, one at floor level for fall recovery and one near the bed head
+- provisions: at least one call point per accessible wc in non-residential healthcare ‡; bilateral call buttons at bed space; call cancel and reset control; in dementia typologies reset requires staff cancellation; call point accessible from hoist sling position during all transfers (wireless pendant or wall-mounted call point within reach of transfer path); call point in every bedroom, bathroom, en-suite and wc; call system supplementing the building intercom; hands-free two-way voice communication from each call point, no handset ‡; secondary vibrotactile call system with vibrotactile response confirmation where a user occupies a space without staff continuously present ‡; tactile confirmation of activation (click plus visible indicator change); two emergency call positions per bedroom, one at floor level for fall recovery and one near the bed head ‡
 
 **captioning** — in base now: TERM-025 — v10p08:L97, v10pre:L3710
 - parameters: captioning accuracy
@@ -480,11 +481,11 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **emergency pull cord** — v10p08:L97, v10pre:L2636, v10pre:L3996
 - parameters: height above finish floor or ground
-- provisions: call cord identifiable by touch alone through a standardised tactile marker (raised ring or textured grip); emergency pull cord at floor level and standard height; nurse call and emergency pull cord with audible and visual confirmation; nurse call or pull cord with lower cord and audible and visual response at call point and remote station; red cord colour contrasting with background; tactile marker consistent across all rooms in a building; two-height pull-cord, low end for seated or fallen use and second end for standing use
+- provisions: call cord identifiable by touch alone through a standardised tactile marker (raised ring or textured grip); emergency pull cord at floor level and standard height; nurse call and emergency pull cord with audible and visual confirmation; nurse call or pull cord with lower cord and audible and visual response at call point and remote station; red cord colour contrasting with background; tactile marker consistent across all rooms in a building; two-height pull-cord, low end for seated or fallen use and second end for standing use ‡
 
 **haptic communication clear floor zone** — v10p06:L409, v10p07:L155, v10p07:L48 (+2)
 - parameters: clear floor area; clearance; notice period; provision proportion; sight distance
-- provisions: clear zone additional to the standard wheelchair turning circle; clear zone does not substitute for the turning circle at wheelchair positions; consistent spatial layout with no reconfiguration; firm, level, non-slip floor surface within the zone, no scatter rugs, gratings or surface changes; furniture plan allowing close face-to-face communication at deafblind occupant positions; haptic communication clear floor zone; haptic communication clear floor zone at aisle-end seats; haptic communication clear floor zone at all primary occupant positions; haptic communication clear floor zone at assistance points and waiting areas; haptic communication clear floor zone at designated seating; haptic communication clear floor zone at designated workstation and regularly used meeting rooms; haptic communication clear floor zone at table end; haptic communication clear floor zone at waiting positions; haptic communication zone adjacent to primary seating, not in traffic path; haptic communication zone at all service points, waiting areas and primary communication locations; haptic communication zone at interpreter seating in place of worship; matte table surface at communication position; no obstruction in lateral field for close-range signing at head and shoulder height; zone within the primary circulation route, not in alcoves or recessed bays
+- provisions: clear zone additional to the standard wheelchair turning circle; clear zone does not substitute for the turning circle at wheelchair positions ‡; consistent spatial layout with no reconfiguration ‡; firm, level, non-slip floor surface within the zone, no scatter rugs, gratings or surface changes ‡; furniture plan allowing close face-to-face communication at deafblind occupant positions; haptic communication clear floor zone; haptic communication clear floor zone at aisle-end seats; haptic communication clear floor zone at all primary occupant positions; haptic communication clear floor zone at assistance points and waiting areas; haptic communication clear floor zone at designated seating; haptic communication clear floor zone at designated workstation and regularly used meeting rooms; haptic communication clear floor zone at table end; haptic communication clear floor zone at waiting positions; haptic communication zone adjacent to primary seating, not in traffic path ‡; haptic communication zone at all service points, waiting areas and primary communication locations; haptic communication zone at interpreter seating in place of worship; matte table surface at communication position; no obstruction in lateral field for close-range signing at head and shoulder height ‡; zone within the primary circulation route, not in alcoves or recessed bays ‡
 
 **intercom** — v10pre:L3567, v10pre:L3764, v10pre:L4277
 - parameters: component size; height above finish floor or ground
@@ -504,7 +505,7 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **nurse call** — v10p08:L97, v10pre:L3996
 - parameters: backup power duration; height above finish floor or ground; response time
-- provisions: integration with fire alarm panel without suppressing or delaying fire alarm response; nurse call and emergency pull cord with audible and visual confirmation; nurse call and personal emergency response coverage in all occupied rooms, bathrooms and en-suites; nurse call or pull cord with lower cord and audible and visual response at call point and remote station
+- provisions: integration with fire alarm panel without suppressing or delaying fire alarm response ‡; nurse call and emergency pull cord with audible and visual confirmation; nurse call and personal emergency response coverage in all occupied rooms, bathrooms and en-suites; nurse call or pull cord with lower cord and audible and visual response at call point and remote station
 
 **pager charging station** — v10p06:L248, v10pre:L4277
 - parameters: height above finish floor or ground
@@ -514,14 +515,14 @@ Each element lists the parameters (section 1 names) and provisions the source te
 - provisions: broadcast audio readiness in all new terminal infrastructure; personal receiver via hearing loop or broadcast audio
 
 **personal pager system** — v10pre:L4277
-- provisions: building management infrastructure supporting a personal pager system where floor panels are not provided; building management system point for security or reception notification; fire alarm trigger output (dry contact or building management system relay) accessible for pager base-station integration
+- provisions: building management infrastructure supporting a personal pager system where floor panels are not provided ‡; building management system point for security or reception notification; fire alarm trigger output (dry contact or building management system relay) accessible for pager base-station integration
 
 **public address system** — v10p07:L349, v10pre:L3710
 - parameters: signal sound level
 - provisions: public address with captioned visual display
 
 **refuge intercom** — v10p08:L97
-- provisions: evacuation lift power, intercom and uninterruptible supply; two-way voice intercom between evacuation lift and fire command point
+- provisions: evacuation lift power, intercom and uninterruptible supply; two-way voice intercom between evacuation lift and fire command point ‡
 
 **remote captioning network connection** — v10pre:L3710
 - provisions: network port or wireless access point for the captioning operator in every assembly space
@@ -538,7 +539,7 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **vibrotactile alert** — in base now: TERM-026 — v10p06:L67, v10p07:L155, v10p07:L48 (+4)
 - parameters: backup power duration; response time
-- provisions: bms relay and pager infrastructure for vibrotactile alert; dry-contact relay from fire alarm panel for future personal pager base station; secondary vibrotactile call system with vibrotactile response confirmation where a user occupies a space without staff continuously present; separate vibrotactile alert signature for doorbell, intercom, telephone and fire; strobe with supplemental vibrotactile alert; vibration intensity sufficient to wake a sleeping person; vibrotactile alert at all waiting zones; vibrotactile alert connected to fire alarm in sleeping area; vibrotactile alert for queue or service number call; vibrotactile alert from pager charging station; vibrotactile alert in place of strobe where photosensitive occupants share sleeping area; vibrotactile alert infrastructure at venues with public assembly spaces; vibrotactile alert infrastructure from bms relay in classrooms; vibrotactile alert pager infrastructure at workstation and meeting rooms; vibrotactile alert provision by bms relay; vibrotactile alert receiver within reach of shower and toilet; vibrotactile alert types at bedside for fire alarm, door entry and wake alarm; vibrotactile alerting in sleeping areas where strobe is unsuitable; vibrotactile bedside alert from pager charging station; vibrotactile bms relay at bed spaces and accessible bathrooms; vibrotactile device within tactile reach of sleeping and primary positions; vibrotactile doorbell indicator inside dwelling; vibrotactile floor panel or personal pager system integrated with the fire alarm panel, activating simultaneously with the audio and visual alarm; vibrotactile floor panels or personal pager infrastructure at platforms; vibrotactile indoor unit for door entry system; visual fire alarm or vibrating alert in bedroom
+- provisions: bms relay and pager infrastructure for vibrotactile alert; dry-contact relay from fire alarm panel for future personal pager base station; secondary vibrotactile call system with vibrotactile response confirmation where a user occupies a space without staff continuously present ‡; separate vibrotactile alert signature for doorbell, intercom, telephone and fire; strobe with supplemental vibrotactile alert; vibration intensity sufficient to wake a sleeping person; vibrotactile alert at all waiting zones; vibrotactile alert connected to fire alarm in sleeping area; vibrotactile alert for queue or service number call; vibrotactile alert from pager charging station; vibrotactile alert in place of strobe where photosensitive occupants share sleeping area; vibrotactile alert infrastructure at venues with public assembly spaces; vibrotactile alert infrastructure from bms relay in classrooms; vibrotactile alert pager infrastructure at workstation and meeting rooms; vibrotactile alert provision by bms relay; vibrotactile alert receiver within reach of shower and toilet; vibrotactile alert types at bedside for fire alarm, door entry and wake alarm; vibrotactile alerting in sleeping areas where strobe is unsuitable; vibrotactile bedside alert from pager charging station; vibrotactile bms relay at bed spaces and accessible bathrooms; vibrotactile device within tactile reach of sleeping and primary positions; vibrotactile doorbell indicator inside dwelling; vibrotactile floor panel or personal pager system integrated with the fire alarm panel, activating simultaneously with the audio and visual alarm; vibrotactile floor panels or personal pager infrastructure at platforms; vibrotactile indoor unit for door entry system; visual fire alarm or vibrating alert in bedroom
 
 **vibrotactile floor panel** — v10pre:L4277
 - parameters: clear floor area; vibration frequency; vibration magnitude
@@ -560,15 +561,15 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **wireless pendant** — v10pre:L3996, v10pre:L4057
 - parameters: detection range; ingress protection rating; operating force
-- provisions: call point accessible from hoist sling position during all transfers (wireless pendant or wall-mounted call point within reach of transfer path); pendant operable with one hand; wireless pendant option for ambulant users
+- provisions: call point accessible from hoist sling position during all transfers (wireless pendant or wall-mounted call point within reach of transfer path); pendant operable with one hand ‡; wireless pendant option for ambulant users
 
 ### fire_safety
 
 **evacuation lift** — v10p07:L14, v10p08:L97, v10p13:L283
-- provisions: evacuation lift on independent power circuit with uninterruptible supply; evacuation lift power and pressurisation strategy confirmed; evacuation lift power, intercom and uninterruptible supply; refuge enclosure with fire-rated partition at each stair core and evacuation lift shaft co-location; refuge, evacuation lift and personal evacuation plan on fire strategy; two-way voice intercom between evacuation lift and fire command point
+- provisions: evacuation lift on independent power circuit with uninterruptible supply; evacuation lift power and pressurisation strategy confirmed; evacuation lift power, intercom and uninterruptible supply; refuge enclosure with fire-rated partition at each stair core and evacuation lift shaft co-location; refuge, evacuation lift and personal evacuation plan on fire strategy; two-way voice intercom between evacuation lift and fire command point ‡
 
 **fire alarm panel** — v10pre:L3710, v10pre:L3996, v10pre:L4277
-- provisions: fire alarm trigger output (dry contact or building management system relay) accessible for pager base-station integration; integration with fire alarm panel without suppressing or delaying fire alarm response; vibrotactile floor panel or personal pager system integrated with the fire alarm panel, activating simultaneously with the audio and visual alarm; visual alert linked to fire alarm panel
+- provisions: fire alarm trigger output (dry contact or building management system relay) accessible for pager base-station integration; integration with fire alarm panel without suppressing or delaying fire alarm response ‡; vibrotactile floor panel or personal pager system integrated with the fire alarm panel, activating simultaneously with the audio and visual alarm; visual alert linked to fire alarm panel
 
 **fire door** — v10pre:L3826
 - parameters: operating force
@@ -585,7 +586,7 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **visual fire alarm** — in base now: TERM-013 — v10p06:L67, v10p07:L48, v10p08:L191 (+2)
 - parameters: flash rate; luminous intensity; maintenance interval
-- provisions: electrical provision for future visual fire alarm at entry; strobe with supplemental vibrotactile alert; synchronised visual alarm devices; visual alarm on circuit independent of audio alarm; visual alarm visible from any point in room; visual fire alarm at entry; visual fire alarm at stair head; visual fire alarm in bathroom; visual fire alarm in hotel room; visual fire alarm in sleeping area, bathroom, meeting room and assembly area; visual fire alarm independent circuit not consolidated with audio alarm; visual fire alarm on independent circuit; visual fire alarm on independent circuit in all occupied spaces including sleeping areas, bathrooms, meeting rooms and assembly areas; visual fire alarm or vibrating alert in bedroom; visual fire alarm or vibrating alert in hallway; visual fire alarm or vibrating alert in living room; visual fire alarm strobe independent of audio circuit
+- provisions: electrical provision for future visual fire alarm at entry; strobe with supplemental vibrotactile alert; synchronised visual alarm devices; visual alarm on circuit independent of audio alarm; visual alarm visible from any point in room; visual fire alarm at entry; visual fire alarm at stair head; visual fire alarm in bathroom; visual fire alarm in hotel room; visual fire alarm in sleeping area, bathroom, meeting room and assembly area; visual fire alarm independent circuit not consolidated with audio alarm ‡; visual fire alarm on independent circuit; visual fire alarm on independent circuit in all occupied spaces including sleeping areas, bathrooms, meeting rooms and assembly areas; visual fire alarm or vibrating alert in bedroom; visual fire alarm or vibrating alert in hallway; visual fire alarm or vibrating alert in living room; visual fire alarm strobe independent of audio circuit
 
 ### hardware
 
@@ -603,14 +604,14 @@ Each element lists the parameters (section 1 names) and provisions the source te
 - provisions: bedside control conduit; bedside control panel for building services; bedside panel controls all room services; conduit from bedside position to consumer unit
 
 **cabinet latch** — v10p06:L489, v10pre:L3826
-- provisions: lever-action latch on upper cabinets, not magnetic push-catch; magnetic latch, slow-return damped lever or touch-release mechanism; no spring-loaded mechanism requiring rapid engagement or velocity-dependent action
+- provisions: lever-action latch on upper cabinets, not magnetic push-catch ‡; magnetic latch, slow-return damped lever or touch-release mechanism; no spring-loaded mechanism requiring rapid engagement or velocity-dependent action ‡
 
 **cabinet pull** — v10p06:L489, v10pre:L3826, v10pre:L3884
 - parameters: component size; operating force
-- provisions: d-pull handle throughout; d-pull hardware; d-ring or bar pull on all drawers and cabinet doors; no round knobs; one-hand operation without grip, pinch or twist; pull compatible with hook grip for prosthetic users
+- provisions: d-pull handle throughout; d-pull hardware; d-ring or bar pull on all drawers and cabinet doors; no round knobs ‡; one-hand operation without grip, pinch or twist ‡; pull compatible with hook grip for prosthetic users ‡
 
 **corner cabinet carousel** — v10p06:L489
-- provisions: pull-out carousel at corner cabinets with no dead-corner storage
+- provisions: pull-out carousel at corner cabinets with no dead-corner storage ‡
 
 **dishwasher** — v10p06:L489
 - parameters: height above finish floor or ground
@@ -621,7 +622,7 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **door hardware** — v10pre:L3061, v10pre:L3567, v10pre:L3826
 - parameters: height above finish floor or ground; operating force
-- provisions: insulated coating; lever handle on all doors rather than round knob or twist latch; magnetic latch, slow-return damped lever or touch-release mechanism; no round knob; no spring-loaded mechanism requiring rapid engagement or velocity-dependent action; one-hand operation without grip, pinch or twist
+- provisions: insulated coating; lever handle on all doors rather than round knob or twist latch; magnetic latch, slow-return damped lever or touch-release mechanism; no round knob ‡; no spring-loaded mechanism requiring rapid engagement or velocity-dependent action ‡; one-hand operation without grip, pinch or twist ‡
 
 **door lock** — v10p06:L67
 - provisions: tactile identification of lock
@@ -648,11 +649,11 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **laundry appliance** — v10p06:L182
 - parameters: clear floor area; height above finish floor or ground
-- provisions: front-loading appliances rather than top-loading; intuitive single-action controls on appliances; parallel or perpendicular approach to laundry appliance; pictogram and word instructions on appliances; structural blocking for future wall-mounted appliance support; tactile identification of appliance controls
+- provisions: front-loading appliances rather than top-loading; intuitive single-action controls on appliances ‡; parallel or perpendicular approach to laundry appliance; pictogram and word instructions on appliances; structural blocking for future wall-mounted appliance support; tactile identification of appliance controls
 
 **lever handle** — in base now: TERM-004 — v10p06:L42, v10pre:L3567, v10pre:L3826
 - parameters: clearance; grip diameter; operating torque
-- provisions: front-loading appliances with lever controls; lever door hardware in fitting room; lever handle on all doors; lever hardware on all cabinets; lever hardware on all doors; lever hardware on all internal doors; lever hardware on all internal doors, no round knobs; lever hardware on inner door; lever hardware on interior door from garage
+- provisions: front-loading appliances with lever controls; lever door hardware in fitting room; lever handle on all doors; lever hardware on all cabinets; lever hardware on all doors; lever hardware on all internal doors; lever hardware on all internal doors, no round knobs ‡; lever hardware on inner door; lever hardware on interior door from garage
 
 **lift control** — v10p07:L349, v10pre:L2074
 - parameters: component size; height above finish floor or ground
@@ -664,7 +665,7 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **push-pad** — v10pre:L3567, v10pre:L3826
 - parameters: component size; operating force
-- provisions: one-hand operation without grip, pinch or twist; push-pad at all access control points
+- provisions: one-hand operation without grip, pinch or twist ‡; push-pad at all access control points
 
 **remote door release** — v10pre:L3764
 - provisions: integration with building management system for remote door release; remote release accessible from primary habitable room
@@ -678,11 +679,11 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **switch** — v10p13:L250, v10pre:L3567
 - parameters: height above finish floor or ground
-- provisions: accessible one-hand switch near water feature
+- provisions: accessible one-hand switch near water feature ‡
 
 **user-operated control** — v10p06:L42, v10p08:L97, v10pre:L3567 (+2)
 - parameters: clearance; height above finish floor or ground; operating force
-- provisions: accessible controls on all operated surfaces; all controls within reach range; all electrical devices within accessible height range; all guest room controls within reach range; all kitchen controls (hob, oven, extract fan, lighting, tap) within one reach range; all kitchen controls within reach range; conduit and power provision for future assistive technology; conduit from consumer unit to accessible-height chase in each primary room with power provision point; device heights confirmed with partition layout before construction documents; garage opener control at accessible height; horizontal bracing surface within arm's reach of every user-operated control; intuitive single-action controls; magnetic latch, slow-return damped lever or touch-release mechanism; no spring-loaded mechanism requiring rapid engagement or velocity-dependent action; operable with one closed fist without tight grasping, pinching or twisting; tactile identification of controls: raised dot on hot tap, tactile shower temperature indicator, raised or recessed flush button; tactile identification of shower, basin and flush controls; tactile identification on appliance controls
+- provisions: accessible controls on all operated surfaces; all controls within reach range; all electrical devices within accessible height range; all guest room controls within reach range; all kitchen controls (hob, oven, extract fan, lighting, tap) within one reach range ‡; all kitchen controls within reach range; conduit and power provision for future assistive technology; conduit from consumer unit to accessible-height chase in each primary room with power provision point; device heights confirmed with partition layout before construction documents; garage opener control at accessible height; horizontal bracing surface within arm's reach of every user-operated control; intuitive single-action controls ‡; magnetic latch, slow-return damped lever or touch-release mechanism; no spring-loaded mechanism requiring rapid engagement or velocity-dependent action ‡; operable with one closed fist without tight grasping, pinching or twisting ‡; tactile identification of controls: raised dot on hot tap, tactile shower temperature indicator, raised or recessed flush button; tactile identification of shower, basin and flush controls; tactile identification on appliance controls
 
 **wardrobe rail** — v10p07:L306
 - parameters: height above finish floor or ground
@@ -695,7 +696,7 @@ Each element lists the parameters (section 1 names) and provisions the source te
 - parameters: height above finish floor or ground
 
 **window stay** — v10pre:L3826
-- provisions: magnetic latch, slow-return damped lever or touch-release mechanism; no spring-loaded mechanism requiring rapid engagement or velocity-dependent action
+- provisions: magnetic latch, slow-return damped lever or touch-release mechanism; no spring-loaded mechanism requiring rapid engagement or velocity-dependent action ‡
 
 ### housing
 
@@ -713,29 +714,29 @@ Each element lists the parameters (section 1 names) and provisions the source te
 ### lighting
 
 **bed-exit sensor** — v10pre:L4396, v10pre:L4439
-- provisions: activation by infrared bed-exit sensor without manual switching; automatic night lighting activated by bed-exit sensor on route between bed and bathroom; manual switch alone does not meet this
+- provisions: activation by infrared bed-exit sensor without manual switching ‡; automatic night lighting activated by bed-exit sensor on route between bed and bathroom; manual switch alone does not meet this ‡
 
 **blackout blind** — v10p06:L248, v10pre:L739
 - parameters: light transmission
-- provisions: blackout blind; blackout blinds with individual dimming to minimum at bedside; electrical provision for future blackout blind motor at primary windows
+- provisions: blackout blind; blackout blinds with individual dimming to minimum at bedside ‡; electrical provision for future blackout blind motor at primary windows
 
 **blind or solar shading** — v10pre:L3638
 - provisions: in-room shading control, motorised or accessible cord, motorised where manual access is limited
 
 **circadian lighting** — in base now: TERM-018 — v10p06:L248, v10p07:L99, v10p08:L191 (+4)
 - parameters: colour temperature; melanopic illuminance
-- provisions: automated colour temperature shift in evening in selected spaces; automated colour temperature shift with manual override; automated evening shift through building management system; circadian lighting in inpatient settings; circadian lighting in living room; evening shift to warm colour temperature; manual override for non-standard sleep schedule; overnight lighting kept circadian-safe, no cool-white or daylight colour temperature luminaires; reduced evening light intensity; user-configurable circadian schedule; warm colour temperature in the evening
+- provisions: automated colour temperature shift in evening in selected spaces; automated colour temperature shift with manual override; automated evening shift through building management system; circadian lighting in inpatient settings; circadian lighting in living room; evening shift to warm colour temperature; manual override for non-standard sleep schedule; overnight lighting kept circadian-safe, no cool-white or daylight colour temperature luminaires ‡; reduced evening light intensity; user-configurable circadian schedule; warm colour temperature in the evening
 
 **clerestory** — v10p08:L327, v10pre:L1188
 - provisions: structural opening for clerestory, rooflight or light well
 
 **diffuse lighting** — v10pre:L889
 - parameters: illuminance
-- provisions: no backlit window behind speaker or signer; shadow-free face illumination from multiple directions
+- provisions: no backlit window behind speaker or signer ‡; shadow-free face illumination from multiple directions
 
 **dimming control** — v10p06:L248, v10p08:L97, v10pre:L1056 (+3)
 - parameters: height above finish floor or ground; illuminance; response time
-- provisions: blackout blinds with individual dimming to minimum at bedside; dimmer on bedroom and living room circuit; in-room or at-desk overhead lighting dimming control accessible without staff; individual dimming control; lever or rocker control; occupant dimmer in spaces where users need light control; occupant-controlled dimmer; trailing-edge electronic dimmer compatible with flicker-free led
+- provisions: blackout blinds with individual dimming to minimum at bedside ‡; dimmer on bedroom and living room circuit; in-room or at-desk overhead lighting dimming control accessible without staff ‡; individual dimming control; lever or rocker control; occupant dimmer in spaces where users need light control; occupant-controlled dimmer; trailing-edge electronic dimmer compatible with flicker-free led ‡
 
 **entrance luminaire** — v10pre:L4525
 - parameters: illuminance
@@ -747,7 +748,7 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **indirect lighting** — v10pre:L1106
 - parameters: illuminance; unified glare rating
-- provisions: indirect or cove lighting as primary lighting strategy; light source not in direct view from seated or lying position
+- provisions: indirect or cove lighting as primary lighting strategy; light source not in direct view from seated or lying position ‡
 
 **light switch** — v10pre:L3567
 - parameters: height above finish floor or ground
@@ -762,11 +763,11 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **luminaire** — v10p06:L328, v10p08:L191, v10p08:L97 (+4)
 - parameters: colour rendering index; colour temperature; flicker frequency; flicker modulation depth; illuminance; luminaire cutoff angle; maintenance interval; unified glare rating
-- provisions: dimmable bathroom lighting; flicker-free led; flicker-free led lighting; flicker-free led lighting throughout, no fluorescent; flicker-free led luminaire; indirect or semi-indirect luminaire supplemented by wall-wash; indirect or uplighting as primary luminaire type in sensitive spaces with no bare lamp visible; indirect or uplighting for glare control; multiple ceiling luminaire positions; new luminaire with compliant driver in heritage retrofit; no fluorescent lighting; no fluorescent lighting in classrooms; no fluorescent lighting in retail; no fluorescent luminaire; no non-compliant driver or luminaire substitution; no single high-intensity downlight; supplementary downlight deep recessed with diffuse lens; zero fluorescent luminaires
+- provisions: dimmable bathroom lighting; flicker-free led; flicker-free led lighting; flicker-free led lighting throughout, no fluorescent ‡; flicker-free led luminaire; indirect or semi-indirect luminaire supplemented by wall-wash; indirect or uplighting as primary luminaire type in sensitive spaces with no bare lamp visible ‡; indirect or uplighting for glare control; multiple ceiling luminaire positions; new luminaire with compliant driver in heritage retrofit ‡; no fluorescent lighting ‡; no fluorescent lighting in classrooms ‡; no fluorescent lighting in retail ‡; no fluorescent luminaire ‡; no non-compliant driver or luminaire substitution ‡; no single high-intensity downlight ‡; supplementary downlight deep recessed with diffuse lens; zero fluorescent luminaires ‡
 
 **luminaire control** — v10pre:L4396
 - parameters: placement offset
-- provisions: luminaire control operable from the pillow position without sitting upright
+- provisions: luminaire control operable from the pillow position without sitting upright ‡
 
 **motion-activated night lighting** — v10p06:L565
 - parameters: height above finish floor or ground; illuminance
@@ -774,17 +775,17 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **natural lighting** — v10p06:L409, v10p08:L97, v10pre:L1188 (+1)
 - parameters: daylight availability
-- provisions: building orientation for natural light; direct natural light in primary occupied space; maximisation of natural light with supplementary electric lighting in transition zones; natural light at circulation decision point; natural light not substituted by electric light; natural light strategy
+- provisions: building orientation for natural light; direct natural light in primary occupied space; maximisation of natural light with supplementary electric lighting in transition zones; natural light at circulation decision point; natural light not substituted by electric light ‡; natural light strategy
 
 **overnight pathway lighting** — v10pre:L4396, v10pre:L4439
 - parameters: colour temperature; height above finish floor or ground; illuminance; melanopic illuminance
-- provisions: activation by infrared bed-exit sensor without manual switching; automatic night lighting activated by bed-exit sensor on route between bed and bathroom; manual switch alone does not meet this; continuous low-level pathway lighting on the bed-to-bathroom route; low-level lighting maintained throughout where the route passes through a shared circulation area; luminaires at floor level illuminating the floor surface without disturbing the occupant in the adjacent bed; overnight lighting kept circadian-safe, no cool-white or daylight colour temperature luminaires; pathway lighting on a circuit independent of general room lighting; plug-in sensor-activated nightlight as interim post-occupancy solution; sensor-activated low-level lighting on residential circulation routes between bedroom and bathroom
+- provisions: activation by infrared bed-exit sensor without manual switching ‡; automatic night lighting activated by bed-exit sensor on route between bed and bathroom; manual switch alone does not meet this ‡; continuous low-level pathway lighting on the bed-to-bathroom route; low-level lighting maintained throughout where the route passes through a shared circulation area; luminaires at floor level illuminating the floor surface without disturbing the occupant in the adjacent bed ‡; overnight lighting kept circadian-safe, no cool-white or daylight colour temperature luminaires ‡; pathway lighting on a circuit independent of general room lighting; plug-in sensor-activated nightlight as interim post-occupancy solution; sensor-activated low-level lighting on residential circulation routes between bedroom and bathroom
 
 **rooflight** — v10p08:L327, v10pre:L1188
 - provisions: structural opening for clerestory, rooflight or light well
 
 **scene controller** — v10pre:L1056
-- provisions: preset minimum-light scene
+- provisions: preset minimum-light scene ‡
 
 **solar shading** — v10pre:L1188
 - provisions: external or mid-pane solar shading preferred over internal; solar shading on south and west elevations
@@ -801,39 +802,39 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **breakout alcove** — v10pre:L1758
 - parameters: acoustic absorption; room area
-- provisions: breakout alcove accessible without passing through occupied space; breakout alcove of equal design quality to surrounding area; three-wall enclosure with open or acoustic-curtain front
+- provisions: breakout alcove accessible without passing through occupied space ‡; breakout alcove of equal design quality to surrounding area; three-wall enclosure with open or acoustic-curtain front ‡
 
 **defensible seating** — v10pre:L3203
 - parameters: provision proportion
-- provisions: back-to-wall seating with sightline to room entries; co-located with general seating, not segregated; multiple sightline options without requesting special seating; no seating with back to open or unobserved space
+- provisions: back-to-wall seating with sightline to room entries; co-located with general seating, not segregated ‡; multiple sightline options without requesting special seating ‡; no seating with back to open or unobserved space ‡
 
 **focus room** — v10pre:L1758
 - parameters: provision proportion; reverberation time; room area
-- provisions: no transparent panel to open-plan area; no visual connection from focus room to open-plan area
+- provisions: no transparent panel to open-plan area ‡; no visual connection from focus room to open-plan area ‡
 
 **fragrance-free zone** — v10pre:L2786
-- provisions: no scent diffusers, aerosol air fresheners or strongly scented candles; no scent injection at air handling units; policy signage at entry
+- provisions: no scent diffusers, aerosol air fresheners or strongly scented candles ‡; no scent injection at air handling units ‡; policy signage at entry
 
 **quiet room** — v10p07:L155
 - parameters: indoor ambient noise level; provision proportion; reverberation time
 - provisions: quiet room in workplace
 
 **quiet zone** — v10p07:L261, v10p07:L48
-- provisions: no public address announcements in quiet zones; quiet zone in library
+- provisions: no public address announcements in quiet zones ‡; quiet zone in library
 
 **sensory activity zone** — v10p08:L138
 - provisions: high-stimulation zone containment strategy confirmed; independent ventilation circuit with dampers at zone boundaries; independent ventilation for sensory activity zone
 
 **sensory gradient** — v10p06:L248, v10p07:L48, v10p08:L138 (+1)
 - parameters: chroma; illuminance; indoor ambient noise level
-- provisions: independently controllable ventilation per sensory zone; living room as variable zone of sensory gradient; no abrupt step-change in sensory load; restorative element at each transition; sensory load decreasing from entry to occupied space; sensory zone ventilation strategy confirmed; zone ventilation per sensory zone
+- provisions: independently controllable ventilation per sensory zone; living room as variable zone of sensory gradient; no abrupt step-change in sensory load ‡; restorative element at each transition; sensory load decreasing from entry to occupied space; sensory zone ventilation strategy confirmed; zone ventilation per sensory zone
 
 **sensory retreat** — v10p08:L138
 - provisions: mechanical supply to sensory retreat; sensory retreat mechanical and electrical feasibility confirmed
 
 **sensory room** — in base now: TERM-012 — v10p07:L48, v10p08:L138, v10p08:L72 (+2)
 - parameters: acoustic absorption; colour temperature; indoor ambient noise level; placement offset; provision proportion; reverberation time; room area; travel distance
-- provisions: accessible toilet near sensory room; comfortable seating; dedicated enclosed room; dedicated hvac supply to sensory room; individually controlled hvac; low-light opt-out space within reach of primary occupied space; lrv contrast on primary routes with lower contrast in retreat zones; no access via another occupied space; no external window; no fluorescent lighting in sensory room; no fragrant, high-movement or visually complex planting in calm sensory zones or sensory rooms; no high-contrast or high-stimulation element near sensory room exit; no shared return air between sensory room and noisy adjacencies; no vibration from adjacent plant to sensory room; quiet space accessible without staff mediation; sensory retreat and quiet room in all settings serving neurodivergent students; sensory room; sensory room adjacent to but separated from main circulation; sensory room adjacent to foyer, not in gallery depth; sensory room adjacent to primary circulation; sensory room at venue; sensory room available on demand without booking or staff permission; sensory room hvac and acoustic feasibility confirmed; sensory room on each floor plate; sensory room or quiet area at interchange; sensory room or quiet space in hotels and conference centres; sensory room or quiet space in large stores; sensory room per ward in mental health, child and adolescent and paediatric settings; sensory room with multi-sensory environment; user control of sensory environment; vibrotactile-only alerting in sensory room
+- provisions: accessible toilet near sensory room; comfortable seating; dedicated enclosed room; dedicated hvac supply to sensory room; individually controlled hvac; low-light opt-out space within reach of primary occupied space; lrv contrast on primary routes with lower contrast in retreat zones; no access via another occupied space ‡; no external window ‡; no fluorescent lighting in sensory room ‡; no fragrant, high-movement or visually complex planting in calm sensory zones or sensory rooms ‡; no high-contrast or high-stimulation element near sensory room exit ‡; no shared return air between sensory room and noisy adjacencies ‡; no vibration from adjacent plant to sensory room ‡; quiet space accessible without staff mediation ‡; sensory retreat and quiet room in all settings serving neurodivergent students; sensory room; sensory room adjacent to but separated from main circulation; sensory room adjacent to foyer, not in gallery depth ‡; sensory room adjacent to primary circulation; sensory room at venue; sensory room available on demand without booking or staff permission ‡; sensory room hvac and acoustic feasibility confirmed; sensory room on each floor plate; sensory room or quiet area at interchange; sensory room or quiet space in hotels and conference centres; sensory room or quiet space in large stores; sensory room per ward in mental health, child and adolescent and paediatric settings; sensory room with multi-sensory environment; user control of sensory environment; vibrotactile-only alerting in sensory room ‡
 
 **sensory transition buffer** — v10p06:L67, v10p07:L48
 - parameters: depth; illuminance
@@ -861,14 +862,14 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **heated floor** — v10p06:L328, v10p08:L40
 - parameters: surface temperature
-- provisions: heated bathroom floor; heated floor surface temperature, not air temperature, noted in operation and maintenance manual
+- provisions: heated bathroom floor; heated floor surface temperature, not air temperature, noted in operation and maintenance manual ‡
 
 **heated towel rail** — v10pre:L3061
 - parameters: surface temperature
 
 **hvac system** — v10p08:L138, v10p08:L72, v10pre:L3061 (+2)
 - parameters: carbon dioxide concentration; duct velocity; indoor ambient noise level; maintenance interval; response time; run length; ventilation rate; volatile organic compound concentration
-- provisions: acoustic lining to supply ducts at distance from air handling unit; background noise control in open-plan office; dampers at zone boundaries to prevent duct cross-talk; dedicated ventilation to fragrance-free zones with no shared recirculation; dedicated ventilation to fragrance-free zones with ventilation rate confirmed; flexible connections at pipe and duct connections to plant; hvac noise control in sensitive spaces; hvac to achieve noise target as design constraint; identification of duct path transmitting noise between zones; individual environmental control by hvac zone; individual hvac zone control accessible from control height; no duct cross-talk between acoustic zones; no hvac-integrated fragrance diffusers; no value engineering of hvac noise targets and vibration isolation; plant room location confirmed and noise path modelled; radiant heating preferred over forced air
+- provisions: acoustic lining to supply ducts at distance from air handling unit; background noise control in open-plan office; dampers at zone boundaries to prevent duct cross-talk; dedicated ventilation to fragrance-free zones with no shared recirculation ‡; dedicated ventilation to fragrance-free zones with ventilation rate confirmed; flexible connections at pipe and duct connections to plant; hvac noise control in sensitive spaces; hvac to achieve noise target as design constraint; identification of duct path transmitting noise between zones; individual environmental control by hvac zone; individual hvac zone control accessible from control height; no duct cross-talk between acoustic zones ‡; no hvac-integrated fragrance diffusers ‡; no value engineering of hvac noise targets and vibration isolation ‡; plant room location confirmed and noise path modelled; radiant heating preferred over forced air
 
 **low surface temperature radiator** — v10pre:L3061
 - parameters: surface temperature
@@ -882,7 +883,7 @@ Each element lists the parameters (section 1 names) and provisions the source te
 - provisions: individual supplemental radiant heating at fixed seating positions; radiant panel clear of hoist track path; radiant panels wall-mounted outside hoist track sweep zone; wall-mounted or portable radiant panel
 
 **supplemental radiant heating** — v10p07:L48, v10p08:L236
-- provisions: ambient temperature limit with supplemental radiant heating at seating; supplemental radiant heating that does not recirculate air
+- provisions: ambient temperature limit with supplemental radiant heating at seating; supplemental radiant heating that does not recirculate air ‡
 
 **thermal comfort** — in base now: TERM-063 — v9.0:L3961
 - parameters: air temperature; inter-room temperature difference; temperature variation over time
@@ -902,7 +903,7 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **thermostat** — v10p06:L182, v10p07:L155, v10pre:L3061 (+2)
 - parameters: height above finish floor or ground; operating force; thermostat setpoint range
-- provisions: individual temperature control at each office, not shared thermostat only; individual thermostat; individual thermostat in bathroom; individual thermostat in kitchen coordinated with bedroom thermal specification; individual thermostat per dwelling; individually controllable room thermostat; local in-room thermostat; temperature control and individual thermostat in lie-down room
+- provisions: individual temperature control at each office, not shared thermostat only ‡; individual thermostat; individual thermostat in bathroom; individual thermostat in kitchen coordinated with bedroom thermal specification; individual thermostat per dwelling; individually controllable room thermostat; local in-room thermostat; temperature control and individual thermostat in lie-down room
 
 ### wayfinding
 
@@ -919,7 +920,7 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **colour-coded wayfinding zone** — v10pre:L1369
 - parameters: LRV contrast; chroma; count
-- provisions: colour coding layered on a clear plan; distinct warm colour per zone; zone colour accent strip in floor; zone colour applied consistently throughout zone; zone colour on one accent wall per corridor bay
+- provisions: colour coding layered on a clear plan; distinct warm colour per zone; zone colour accent strip in floor; zone colour applied consistently throughout zone; zone colour on one accent wall per corridor bay ‡
 
 **contrast strip at level change** — v10pre:L2434
 - parameters: LRV contrast; depth
@@ -934,7 +935,7 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **landmark** — v10p06:L248, v10p06:L67, v10p07:L48 (+2)
 - parameters: sight distance
-- provisions: acoustic landmark; landmark at corridor junctions; landmark at entry door; landmark at every decision point; landmark in fixed position, no removable element; landmarks at corridor junctions and room entries in dementia care; landmarks at key junctions; permanent landmark at every decision point; tactile landmark at bedroom door distinct from other doors
+- provisions: acoustic landmark; landmark at corridor junctions; landmark at entry door; landmark at every decision point; landmark in fixed position, no removable element ‡; landmarks at corridor junctions and room entries in dementia care; landmarks at key junctions; permanent landmark at every decision point; tactile landmark at bedroom door distinct from other doors
 
 **memory box** — v10p06:L248, v10pre:L1805
 - parameters: LRV contrast; component size; height above finish floor or ground
@@ -942,7 +943,7 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **pictogram signage** — in base now: TERM-019 — v10p06:L67, v10p07:L155, v10p07:L48 (+1)
 - parameters: LRV contrast; size of graphical symbols; visual character height
-- provisions: accessible health literacy signage at reception; consistent typeface; consistent wayfinding signage; no multi-line text; no symbol-dense information panel; pictogram above or left of word; pictogram and braille signage; pictogram and single-word room identification; pictogram and tactile room identification at internal doors; pictogram and word appliance labels; pictogram and word floor level signage; pictogram and word room identification; pictogram and word signage at room entries; pictogram and word signage in shared spaces; pictogram appointment stages; pictogram department signage; pictogram wayfinding; pictogram with single word; pictogram, word and braille signage at all room entries; rounded sans-serif typeface; sentence case; sign panel contrasting with adjacent wall; tactile room identification by braille and raised pictogram at clinical doors; word with pictogram at entry
+- provisions: accessible health literacy signage at reception; consistent typeface; consistent wayfinding signage; no multi-line text ‡; no symbol-dense information panel ‡; pictogram above or left of word; pictogram and braille signage; pictogram and single-word room identification ‡; pictogram and tactile room identification at internal doors; pictogram and word appliance labels; pictogram and word floor level signage; pictogram and word room identification; pictogram and word signage at room entries; pictogram and word signage in shared spaces; pictogram appointment stages; pictogram department signage; pictogram wayfinding; pictogram with single word ‡; pictogram, word and braille signage at all room entries; rounded sans-serif typeface; sentence case; sign panel contrasting with adjacent wall; tactile room identification by braille and raised pictogram at clinical doors; word with pictogram at entry
 
 **sign** — v10pre:L1458
 - parameters: LRV contrast
@@ -988,11 +989,11 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **indoor air quality** — v10pre:L2865, v10pre:L3026
 - parameters: ventilation rate; volatile organic compound concentration
-- provisions: low-voc finishes, adhesives, sealants, flooring, ceilings and furniture; no aerosol sprays during occupied hours; no electronic, passive or hvac-integrated fragrance diffusion; no fragrance diffusers in occupied spaces
+- provisions: low-voc finishes, adhesives, sealants, flooring, ceilings and furniture; no aerosol sprays during occupied hours ‡; no electronic, passive or hvac-integrated fragrance diffusion ‡; no fragrance diffusers in occupied spaces ‡
 
 **interior planting** — v10p06:L409, v10p13:L250, v10pre:L2865 (+1)
 - parameters: component size; maintenance interval; planting density
-- provisions: interior planting; interior planting throughout occupied spaces; low-fragrance, high-texture species in shared residential care; low-pollen, non-latex plant species; low-voc low-pollen planting, no strongly scented flowering plants; low-voc, non-toxic species without thorns; no flowering or fragrant plants in dwellings of occupants with environmental sensitivity; no fragrant, high-movement or visually complex planting in calm sensory zones or sensory rooms
+- provisions: interior planting; interior planting throughout occupied spaces; low-fragrance, high-texture species in shared residential care; low-pollen, non-latex plant species; low-voc low-pollen planting, no strongly scented flowering plants ‡; low-voc, non-toxic species without thorns ‡; no flowering or fragrant plants in dwellings of occupants with environmental sensitivity ‡; no fragrant, high-movement or visually complex planting in calm sensory zones or sensory rooms ‡
 
 ### aquatic (new domain)
 
@@ -1019,7 +1020,7 @@ Each element lists the parameters (section 1 names) and provisions the source te
 ### environmental_control (new domain)
 
 **accessible switch** — v10pre:L3638
-- provisions: accessible switch (head-operated, chin-operated or proximity-activated) at bed, wc and primary seating position, wired to hub; no hand operation required
+- provisions: accessible switch (head-operated, chin-operated or proximity-activated) at bed, wc and primary seating position, wired to hub; no hand operation required ‡
 
 **environmental control unit** — v10pre:L3638
 - parameters: reverberation time
@@ -1037,11 +1038,11 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **floor surface** — v10p06:L182, v10pre:L1140, v10pre:L1330 (+5)
 - parameters: LRV contrast; chroma; clear width; count; pattern spatial frequency; slip resistance; surface gloss
-- provisions: contrast between floor and wall base; floor structural capacity confirmed for load; matte floor finish throughout; no loose floor coverings stated in handover and occupant guide; no polished or high-gloss floor finish; no sudden colour change at floor material transition; plain floor without pattern; plain flooring; plain flooring throughout dementia wards; plain low-chroma floor; plain uniform floor finish without tessellated or geometric pattern; plain uniform floor finish without tessellated, geometric or optical-illusion pattern; plain unpatterned floor; single-colour carpet, plain resilient floor or plain polished concrete floor permitted; skirting contrast against floor; slip-resistant floor throughout circulation and entry
+- provisions: contrast between floor and wall base; floor structural capacity confirmed for load; matte floor finish throughout; no loose floor coverings stated in handover and occupant guide ‡; no polished or high-gloss floor finish ‡; no sudden colour change at floor material transition ‡; plain floor without pattern ‡; plain flooring; plain flooring throughout dementia wards; plain low-chroma floor; plain uniform floor finish without tessellated or geometric pattern ‡; plain uniform floor finish without tessellated, geometric or optical-illusion pattern ‡; plain unpatterned floor; single-colour carpet, plain resilient floor or plain polished concrete floor permitted ‡; skirting contrast against floor; slip-resistant floor throughout circulation and entry
 
 **wall surface** — v10pre:L1330, v10pre:L1406, v10pre:L313
 - parameters: acoustic absorption; chroma; pattern spatial frequency; placement offset
-- provisions: accent colour only at designated wayfinding landmark; no diagonal, spiral or optical illusion pattern on wall; no high-contrast regular pattern on large surface; no saturated or primary hue as dominant wall colour; no untreated parallel hard surfaces
+- provisions: accent colour only at designated wayfinding landmark ‡; no diagonal, spiral or optical illusion pattern on wall ‡; no high-contrast regular pattern on large surface ‡; no saturated or primary hue as dominant wall colour ‡; no untreated parallel hard surfaces ‡
 
 ### furniture (new domain)
 
@@ -1051,11 +1052,11 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **countertop** — v10p06:L489, v10pre:L3884
 - parameters: LRV contrast; clearance; height above finish floor or ground; level difference
-- provisions: lrv contrast at worktop edge and step edge; matte work surfaces; multi-level countertops; non-slip countertop surface; one-handed operation throughout the kitchen; services routed at rear of knee clearance zone; suction mount points on countertop; visual storage with transparent or glazed upper cabinet fronts
+- provisions: lrv contrast at worktop edge and step edge; matte work surfaces; multi-level countertops; non-slip countertop surface; one-handed operation throughout the kitchen ‡; services routed at rear of knee clearance zone; suction mount points on countertop; visual storage with transparent or glazed upper cabinet fronts
 
 **dining table** — v10p07:L306
 - parameters: provision proportion; turning circle
-- provisions: dining tables with turning circle at both ends
+- provisions: dining tables with turning circle at both ends ‡
 
 **fold-down seat** — v10p07:L207
 - provisions: fold-down seat in fitting room
@@ -1074,33 +1075,33 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **perch stool** — v10p06:L182, v10p06:L489, v10pre:L3457
 - parameters: height above finish floor or ground; travel distance
-- provisions: bilateral armrests; footring; perch stool at folding surface; perch stool position at counter section with knee clearance and clear floor for stool legs; seat positioned at the lowered section, not the standing-height section; seated service option adjacent to lowered counter section
+- provisions: bilateral armrests; footring; perch stool at folding surface; perch stool position at counter section with knee clearance and clear floor for stool legs; seat positioned at the lowered section, not the standing-height section ‡; seated service option adjacent to lowered counter section
 
 **recumbent rest surface** — v10p07:L155
 - parameters: clear floor area; inclination angle
 
 **seating** — v10p06:L409, v10p07:L207, v10p07:L306 (+9)
 - parameters: acoustic absorption; clear floor area; clear width; count; height above finish floor or ground; load rating; provision proportion; travel distance
-- provisions: accessible seating at cafe; arms on some seats and armless option for transfer; bilateral armrests; clear zone alongside each designated accessible seat for an intervenor seated position without obstructing the circulation route; floor-contact legs rather than central pedestal; higher chair or stool with footrest available; multiple seating types co-located in every primary seating area; no disabled-seating label; not fixed bench seating only; padded armrest; power at each electric height-adjustable worksurface and seating; row-end aisle seats designated for deafblind users with a clear zone for user and adjacent intervenor position; rubber or felt chair foot pad; seat to face staff position; seated service option adjacent to lowered counter section; seated waiting in all waiting areas, no standing-only option; seating for bariatric users; seating integrated with general seating, not segregated; seating specification ergonomic and acoustic; soft padded lower chair; standard chair with armrests; upholstered cushion on fixed seating; upholstered options; upholstered seat and back; variety of seating in place of worship; wipe-clean upholstery in hygiene context
+- provisions: accessible seating at cafe; arms on some seats and armless option for transfer; bilateral armrests; clear zone alongside each designated accessible seat for an intervenor seated position without obstructing the circulation route ‡; floor-contact legs rather than central pedestal; higher chair or stool with footrest available; multiple seating types co-located in every primary seating area; no disabled-seating label ‡; not fixed bench seating only ‡; padded armrest; power at each electric height-adjustable worksurface and seating; row-end aisle seats designated for deafblind users with a clear zone for user and adjacent intervenor position; rubber or felt chair foot pad; seat to face staff position; seated service option adjacent to lowered counter section; seated waiting in all waiting areas, no standing-only option ‡; seating for bariatric users; seating integrated with general seating, not segregated ‡; seating specification ergonomic and acoustic; soft padded lower chair; standard chair with armrests; upholstered cushion on fixed seating; upholstered options; upholstered seat and back; variety of seating in place of worship; wipe-clean upholstery in hygiene context
 
 ### kitchen (new domain)
 
 **cooktop** — v10pre:L3884
 - parameters: height above finish floor or ground
-- provisions: automatic shut-off; front-mounted cooktop controls; induction cooktop with flat surface; one-handed operation throughout the kitchen; under-counter knee space at cooktop and sink
+- provisions: automatic shut-off; front-mounted cooktop controls; induction cooktop with flat surface; one-handed operation throughout the kitchen ‡; under-counter knee space at cooktop and sink
 
 **extract fan** — v10pre:L3884
 
 **microwave** — v10pre:L3884
 - parameters: height above finish floor or ground
-- provisions: microwave counter-mounted or under-counter; one-handed operation throughout the kitchen
+- provisions: microwave counter-mounted or under-counter; one-handed operation throughout the kitchen ‡
 
 **oven** — v10p06:L489, v10pre:L3884
 - parameters: height above finish floor or ground
-- provisions: one-handed operation throughout the kitchen; side-hinged oven door with pull-out shelf; side-hinged oven door, not drop-down; slide-in range with pull-out shelf as alternative
+- provisions: one-handed operation throughout the kitchen ‡; side-hinged oven door with pull-out shelf; side-hinged oven door, not drop-down ‡; slide-in range with pull-out shelf as alternative
 
 **refrigerator** — v10p06:L489, v10pre:L3884
-- provisions: one-handed operation throughout the kitchen; refrigerator with lower freezer drawer, no top-mount freezer; side-by-side or french door refrigerator; under-counter refrigerator drawer as alternative
+- provisions: one-handed operation throughout the kitchen ‡; refrigerator with lower freezer drawer, no top-mount freezer ‡; side-by-side or french door refrigerator; under-counter refrigerator drawer as alternative
 
 **sink** — v10p06:L489, v10pre:L3884
 - parameters: clearance
@@ -1109,7 +1110,7 @@ Each element lists the parameters (section 1 names) and provisions the source te
 ### landscape (new domain)
 
 **accessible garden** — v10p13:L250, v10pre:L2021
-- provisions: level or ramped entry; non-toxic planting; planting within reach of path; planting without thorns; secured accessible outdoor biophilic zone in residential and supported-living buildings; secured perimeter with no unsupervised exit
+- provisions: level or ramped entry; non-toxic planting; planting within reach of path; planting without thorns ‡; secured accessible outdoor biophilic zone in residential and supported-living buildings; secured perimeter with no unsupervised exit ‡
 
 **green wall** — v10p13:L250
 - provisions: planted courtyard, green wall or planting element in sightline on urban sites
@@ -1123,7 +1124,7 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **tactile texture variety** — v10p13:L250
 - parameters: count
-- provisions: graduated introduction of texture with no mandatory contact; non-abrasive textures without sharp edges or protruding fasteners; texture variation between spaces as orientation cue; variety of natural surface textures within reach on handrails, walls and seating
+- provisions: graduated introduction of texture with no mandatory contact ‡; non-abrasive textures without sharp edges or protruding fasteners ‡; texture variation between spaces as orientation cue; variety of natural surface textures within reach on handrails, walls and seating
 
 **view to nature** — v10p06:L409, v10p13:L250
 - parameters: provision proportion
@@ -1131,7 +1132,7 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **water feature** — v10p13:L250
 - parameters: placement offset; signal sound level
-- provisions: water feature optional or omitted in low-stimulation environments without individual opt-in control; water feature with smooth laminar flow
+- provisions: water feature optional or omitted in low-stimulation environments without individual opt-in control ‡; water feature with smooth laminar flow
 
 ### service_point (new domain)
 
@@ -1141,18 +1142,18 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **lowered counter section** — v10pre:L3457, v10pre:L4145
 - parameters: clear floor area; clear width; clearance; height above finish floor or ground
-- provisions: lowered counter section continuous with the counter, not a separate station; staff eye contact at wheelchair eye level
+- provisions: lowered counter section continuous with the counter, not a separate station ‡; staff eye contact at wheelchair eye level
 
 **queue system** — v10pre:L2946
 - provisions: seating within queue area; take-a-number or digital queue as alternative to standing
 
 **reception counter** — v10pre:L3457, v10pre:L4145, v10pre:L4237
 - parameters: LRV contrast
-- provisions: counter design accommodating the deafblind user and their intervenor simultaneously at the counter face; counter surface clear of displays, screens or items that obstruct the intervenor's tactile contact; intervenor positioned immediately adjacent to the user to maintain tactile contact; lowered section in every reception and service counter; no barrier or queue management system within the approach zone
+- provisions: counter design accommodating the deafblind user and their intervenor simultaneously at the counter face; counter surface clear of displays, screens or items that obstruct the intervenor's tactile contact; intervenor positioned immediately adjacent to the user to maintain tactile contact; lowered section in every reception and service counter; no barrier or queue management system within the approach zone ‡
 
 **seated task provision** — v10pre:L2946
 - parameters: wait duration
-- provisions: every primary task achievable without sustained standing; seated task provisions not visually distinct from standard provisions
+- provisions: every primary task achievable without sustained standing ‡; seated task provisions not visually distinct from standard provisions ‡
 
 **service counter** — v10p07:L14, v10pre:L2946, v10pre:L449 (+1)
 - parameters: clear floor area; clearance; height above finish floor or ground; run length; turning circle
@@ -1165,7 +1166,7 @@ Each element lists the parameters (section 1 names) and provisions the source te
 ### storage (new domain)
 
 **fixed storage** — v10pre:L4323
-- provisions: pull-out mechanism only for low fixed storage
+- provisions: pull-out mechanism only for low fixed storage ‡
 
 **hanging rod** — v10pre:L4323
 - parameters: height above finish floor or ground
@@ -1191,17 +1192,17 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **wardrobe door** — v10pre:L4323
 - parameters: clearance
-- provisions: outward-swing door only where clear floor space is available adjacent to the door arc; sliding or bi-fold wardrobe door
+- provisions: outward-swing door only where clear floor space is available adjacent to the door arc ‡; sliding or bi-fold wardrobe door
 
 ### structure (new domain)
 
 **drainage channel** — v10p06:L67, v10p08:L138
 - parameters: clear width
-- provisions: drainage channel and floor drain in accessible bathroom; drainage channel design to prevent ponding at level threshold; floor drain and drainage channel for zero-threshold shower coordinated with slab recess; floor drainage channel route confirmed and slab recess initiated; recessed drainage channel at zero-threshold point; threshold drainage at level entry
+- provisions: drainage channel and floor drain in accessible bathroom; drainage channel design to prevent ponding at level threshold; floor drain and drainage channel for zero-threshold shower coordinated with slab recess ‡; floor drainage channel route confirmed and slab recess initiated; recessed drainage channel at zero-threshold point ‡; threshold drainage at level entry
 
 **floating plant room** — v10p08:L138, v10p08:L327, v10p08:L40 (+1)
 - parameters: maintenance interval; sound insulation rating; vibration magnitude
-- provisions: floating concrete slab on spring isolators with structural separation from occupied floors; floating plant room adjacent to sensitive spaces coordinated with structural engineer; no value engineering of hvac noise targets and vibration isolation; vibration isolation of plant; vibration isolation of plant by floating plant room; vibration isolation pads under rotating plant; vibration isolation specification issued to structural engineer
+- provisions: floating concrete slab on spring isolators with structural separation from occupied floors; floating plant room adjacent to sensitive spaces coordinated with structural engineer; no value engineering of hvac noise targets and vibration isolation ‡; vibration isolation of plant; vibration isolation of plant by floating plant room; vibration isolation pads under rotating plant; vibration isolation specification issued to structural engineer
 
 **lift shaft** — v10p08:L327, v10p08:L40
 - parameters: clear floor area
@@ -1211,17 +1212,17 @@ Each element lists the parameters (section 1 names) and provisions the source te
 
 **ceiling hoist** — v10p06:L182, v10p08:L327, v10p08:L40 (+2)
 - parameters: load rating; maintenance interval; run length
-- provisions: ceiling hoist structural power provision not deleted; ceiling hoist track blocking; ceiling hoist tracking in designated bedrooms and bathrooms; hoist and ceiling track motor power; power to hoist motor at each ceiling track provision point; structural blocking at bedhead wall for future hoist; structural blocking in ceiling for hoist track centred on bed and transfer zones; structural provision for ceiling hoist at construction
+- provisions: ceiling hoist structural power provision not deleted ‡; ceiling hoist track blocking; ceiling hoist tracking in designated bedrooms and bathrooms; hoist and ceiling track motor power; power to hoist motor at each ceiling track provision point; structural blocking at bedhead wall for future hoist; structural blocking in ceiling for hoist track centred on bed and transfer zones; structural provision for ceiling hoist at construction
 
 **ceiling hoist track** — v10pre:L4057
-- provisions: continuous track with no step-down between ceiling levels; grab bar wall blocking zones not conflicting with ceiling track mounting points; hoist track path aligned with grab bar positions and turning circle at wc and shower transfer positions; no thermal panel obstruction of hoist motor travel path; radiant panels wall-mounted outside hoist track sweep zone; track layout covering the full transfer path from bed to bathroom including turning space and toilet transfer position; track-end position over the wc determined by turning circle geometry
+- provisions: continuous track with no step-down between ceiling levels ‡; grab bar wall blocking zones not conflicting with ceiling track mounting points ‡; hoist track path aligned with grab bar positions and turning circle at wc and shower transfer positions; no thermal panel obstruction of hoist motor travel path ‡; radiant panels wall-mounted outside hoist track sweep zone; track layout covering the full transfer path from bed to bathroom including turning space and toilet transfer position; track-end position over the wc determined by turning circle geometry
 
 **hoist motor unit** — v10pre:L4057
-- provisions: manual emergency lowering mechanism operable by a single carer without tools; motor unit and sling specified at ready for occupancy from assessment of the user
+- provisions: manual emergency lowering mechanism operable by a single carer without tools ‡; motor unit and sling specified at ready for occupancy from assessment of the user
 
 **portable floor hoist** — v10pre:L4057
 - parameters: clearance; turning circle
-- provisions: portable floor hoist as minimum alternative where ceiling hoist is not achievable in retrofit
+- provisions: portable floor hoist as minimum alternative where ceiling hoist is not achievable in retrofit ‡
 
 **sling** — v10pre:L4057
 - provisions: motor unit and sling specified at ready for occupancy from assessment of the user
@@ -1386,32 +1387,32 @@ Each element lists the parameters (section 1 names) and provisions the source te
 - **bedroom** — v10p06:L248, v10pre:L3996, v10pre:L4057 (+4)
   - room-level provisions: accessible toilet on same floor as bedroom; bedroom as quiet zone terminus of sensory gradient; consistent bedroom layout; consistent furniture layout with bed position unchanged across visits; ground-floor bedroom designation in multi-storey dwelling; sightline from bed to bathroom entrance
 - **entry** — v10p06:L67
-  - room-level provisions: consistent entry layout without furniture rearrangement; toilet visible from entry
+  - room-level provisions: consistent entry layout without furniture rearrangement ‡; toilet visible from entry
 - **garage and vehicle space** — v10p06:L144
 - **hallway and internal circulation** — v10p06:L565
   - room-level provisions: plain wall surfaces
 - **kitchen** — v10p06:L489, v10pre:L3884
-  - room-level provisions: consistent colour coding; consistent kitchen layout without appliance rearrangement; familiar domestic kitchen scale, not institutional; kitchen power at accessible height with knee clearance under hob; power outlets at accessible height and knee clearance at accessible hob
+  - room-level provisions: consistent colour coding; consistent kitchen layout without appliance rearrangement ‡; familiar domestic kitchen scale, not institutional ‡; kitchen power at accessible height with knee clearance under hob; power outlets at accessible height and knee clearance at accessible hob
 - **laundry and utility room** — v10p06:L182
   - room-level provisions: consistent laundry layout with identical appliance positions across units; fragrance-free detergent policy; laundry on same level as bedroom
 - **living room** — v10p06:L409, v10pre:L1805, v10pre:L3764 (also written: primary habitable room; residential room)
-  - room-level provisions: consistent furniture layout without rearrangement; consistent room layout; familiar domestic furniture scale; low-saturation colour palette; matte surfaces without specular reflection
+  - room-level provisions: consistent furniture layout without rearrangement ‡; consistent room layout; familiar domestic furniture scale; low-saturation colour palette; matte surfaces without specular reflection ‡
 - **staircase** — v10p06:L615
-  - room-level provisions: consistent tread and riser dimensions with no tapered treads; stair acoustic treatment to reduce impact noise; straight stair geometry with no winder at top or bottom
+  - room-level provisions: consistent tread and riser dimensions with no tapered treads ‡; stair acoustic treatment to reduce impact noise; straight stair geometry with no winder at top or bottom ‡
 - **supported residential setting** — v10pre:L2636, v10pre:L3996, v10pre:L4057 (also written: assisted living; residential care; residential care home; supported living; supported living residence)
 
 ### non-residential
 
 - **assembly space** — v10p07:L261, v10p07:L48, v10pre:L3710 (+3) (also written: assembly hall; auditorium or theatre)
-  - room-level provisions: designated front-third seating with direct sightline to performer and interpreter; room sound level set for general communication, not neurodivergent threshold
+  - room-level provisions: designated front-third seating with direct sightline to performer and interpreter; room sound level set for general communication, not neurodivergent threshold ‡
 - **cultural building** — v10p07:L261, v10p07:L48 (also written: gallery or display space; library or reading room; library or study space; place of worship)
 - **education building** — v10p07:L48, v10pre:L103 (also written: classroom; science or specialist room)
-  - room-level provisions: consistent layout with no unexpected spatial changes; fragrance-free zones throughout
+  - room-level provisions: consistent layout with no unexpected spatial changes ‡; fragrance-free zones throughout
 - **entry or reception** — v10p07:L155, v10p07:L261, v10p07:L349 (+1) (also written: arrival or reception; entry or ticket hall; information or wayfinding point; main entry or foyer)
 - **fitting room** — v10p07:L207
   - room-level provisions: accessible fitting room with turning circle and grab bar blocking
 - **healthcare building** — v10p07:L155, v10p07:L99, v10pre:L103 (+4) (also written: consultation room; consulting room; healthcare facility; imaging or treatment room; lie-down or recovery room; nursing station; patient ward or bed space; pharmacy or counter; sensory room (healthcare); therapy room)
-  - room-level provisions: consistent room layout across consultation rooms and ward rooms with identical bed, call button and bathroom door positions; enclosed lie-down room with lockable door, daybed or clinical recliner and blackout capability; familiar domestic-scale waiting area; fragrance-free throughout clinical settings; full fresh-air supply with no recirculation in consulting and treatment rooms; loop floor plan without dead ends; reduced environmental complexity in ward bay; support worker accommodation at clinical appointment points
+  - room-level provisions: consistent room layout across consultation rooms and ward rooms with identical bed, call button and bathroom door positions; enclosed lie-down room with lockable door, daybed or clinical recliner and blackout capability; familiar domestic-scale waiting area; fragrance-free throughout clinical settings; full fresh-air supply with no recirculation in consulting and treatment rooms ‡; loop floor plan without dead ends ‡; reduced environmental complexity in ward bay; support worker accommodation at clinical appointment points
 - **hospitality building** — v10p07:L155, v10p07:L207, v10p07:L306 (also written: accessible hotel room; break room or kitchen; cafe or food service; hotel bathroom; pool or leisure space; restaurant or dining space)
   - room-level provisions: accessible hotel room specified to residential standard
 - **meeting space** — v10p07:L155, v10p07:L306, v10pre:L1967 (+1) (also written: conference or meeting space; meeting room)
@@ -1419,12 +1420,12 @@ Each element lists the parameters (section 1 names) and provisions the source te
 - **primary occupied space** — v10pre:L3638
 - **quiet or sensory space** — v10p07:L155 (also written: focus or quiet room)
 - **retail and commercial building** — v10p07:L207 (also written: main retail floor; sensory room or quiet space (retail); service counter or till)
-  - room-level provisions: consistent department and aisle layout without seasonal rearrangement of primary route; consistent department layout across store chain; muted sensory environment in checkout zone; structured queue management
+  - room-level provisions: consistent department and aisle layout without seasonal rearrangement of primary route ‡; consistent department layout across store chain; muted sensory environment in checkout zone; structured queue management
 - **transport building** — v10p07:L349, v10pre:L2636 (also written: lifts and escalators; platform or boarding area; transport hub)
-  - room-level provisions: loop layout without dead ends; two exit routes from all passenger zones
+  - room-level provisions: loop layout without dead ends ‡; two exit routes from all passenger zones ‡
 - **waiting area** — v10pre:L2946, v10pre:L3203, v10pre:L3509 (+1)
 - **workplace** — v10p07:L155, v10pre:L103, v10pre:L1758 (+2) (also written: accessible desk workstation; open-plan office; private office; workspace)
-  - room-level provisions: ambient natural sound at individual desks as alternative to masking; clearance at workstations for support worker; individual window or blind control at each workstation; no parallel hard surfaces in open plan; speech privacy between adjacent workstations
+  - room-level provisions: ambient natural sound at individual desks as alternative to masking; clearance at workstations for support worker; individual window or blind control at each workstation; no parallel hard surfaces in open plan ‡; speech privacy between adjacent workstations
 
 ### Provisions the source attaches to a name that is neither an element nor a space
 
