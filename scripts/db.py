@@ -12364,11 +12364,11 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
       absence. `--identity ""` is normalised to None before anything reads it:
       assess_cell records the live incident where a blank skipped validation (falsy),
       satisfied the at-least-one test at the NEXT lens (truthy), was INSERTed as '',
-      and produced a `PRAGMA foreign_key_check` violation against `populations`.
+      and produced a `PRAGMA foreign_key_check` violation against `base_taxonomy_identity`.
 
-    * NO LENS AT ALL. D-0182: absence in a lens is fine, absence in all four is not.
+    * NO LENS AT ALL. D-0182: absence in a lens is fine, absence in all three is not (the medical lens was deleted, migration 138).
       A value attached to no lens is a value about nobody. Since migration 131 (OR-1c) the lens
-      is a set of LINKS, not the figure's four columns (held NULL): each lens key of `data`
+      is a set of LINKS, not the figure's three columns (held NULL): each lens key of `data`
       takes one code or a list, `lens_basis` / `lens_basis_text` (not columns) are the warrant of
       every link the call writes, and the figure and its links land in one transaction.
 
