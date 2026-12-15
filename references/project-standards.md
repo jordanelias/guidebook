@@ -10239,3 +10239,17 @@ Readings, each the recorder's and unratified:
 CONDITION: any session writing a jurisdiction code, computing a cell that rests on grey sources alone, or reading the glossary's items 47 and 48.
 ACTION: (1) After #269 merges, the tooling PR renames the country codes to alpha-3 (fetch the ISO list; sweep every caller; `schemas/enums.py`, the table CHECK, the trigger, the validators, skills and prose), then the data PR. (2) The glossary's items 47 and 48 and the guide's OD-97 line carry reading 4.
 DATE: 2026-12-15 — owner answers, in session.
+
+
+## Owner statement 2026-12-15 (seventh) — a country outside P1 to P3 is not shown (Tanzania)
+
+Given in the same session, on the recorder's report of the name form of TZ. Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> Tanzania is not in p1/2/3 so I don't expect to see it
+
+Readings, each the recorder's and unratified:
+1. A country outside the priority set (P1 to P3 plus UN and ISO, "Owner answer 2026-12-15 (third)") is admitted to the vocabulary and scoped out (OD-143) and does not surface: not in a research work list, a page, or a question to the owner. Derived: TZ has no row in `v_research_scope` or `v_coverage_priority`, and both of its `lang_jur_map` pairs read `scoped-out`.
+2. The name form of a scoped-out country is not an owner question; it is settled by delegation (the UN M49 list's name) and logged. The recorder raised TZ's name form with the owner when it was not his to see.
+CONDITION: any session putting a question to the owner, or listing work, about a jurisdiction outside the priority set.
+ACTION: Do not surface a scoped-out country in a question, a work list or a page; log what is delegated.
+DATE: 2026-12-15 — owner statement, in session.
