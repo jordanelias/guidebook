@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""PostToolUse(Bash; WebSearch|WebFetch) — persist the scratchpad mechanically, not by memory.
+"""PostToolUse(Bash; WebSearch|WebFetch and the search connectors in WEB_TOOLS) — persist the scratchpad mechanically, not by memory.
 
 Owner directive 2026-08-20: "the scratchpad needs to be getting saved always for
 provenance." Prose cannot deliver that: an agent must choose to load it, and
@@ -16,8 +16,8 @@ The WebSearch|WebFetch lines are the tool-call ledger that
 scripts/audit/search_log_completeness.py reads (I5, WP14): a search the agent
 RAN but never logged to search_executions is otherwise visible only to a reviewer
 diffing the transcript by hand. They are wired by a SECOND PostToolUse object
-whose matcher is `WebSearch|WebFetch` -- not `Bash|WebSearch|WebFetch`, which
-would fire this hook twice per Bash call beside the existing `Bash` object.
+whose matcher names every tool in WEB_TOOLS -- never `Bash`, which would fire this
+hook twice per Bash call beside the existing `Bash` object.
 
 Fails silently and always exits 0 by design: provenance capture must never block
 or fail the work it is recording. A missing line is a gap in the record; a
@@ -172,11 +172,18 @@ def append_line(root, sid, rec):
         fh.write(json.dumps(rec,ensure_ascii=False)+"\n")
 
 
-WEB_TOOLS=("WebSearch","WebFetch")
+# The one home of which non-Bash tools leave a ledger line; settings.json's matcher must fire for each
+# (test_record_command_session H05). Every tool but WebFetch is a SEARCH and its line carries `query`,
+# which is how search_log_completeness tells a search line (rank 4, DESIGN.md 6.1; CRITIQUE-1 C12: a
+# connector search left no line, so one that never ran could be logged as run). The three connectors are
+# the query searches among this harness's MCP tools, each reading `tool_input.query` (their schemas,
+# 2026-12-15); bioRxiv's search_preprints takes no query and PubMed's other tools are lookups.
+WEB_TOOLS=("WebSearch","WebFetch","mcp__PubMed__search_articles","mcp__Consensus__search",
+           "mcp__Scholar_Gateway__semanticSearch")
 
 
 def web_record(d, ts):
-    """The ledger line for a WebSearch or WebFetch call; None for any other tool.
+    """The ledger line for a tool in WEB_TOOLS; None for any other tool.
 
     WebFetch hands the agent a model-written SUMMARY, not the page's bytes, so its
     hash proves only that a call returned something -- R10 persistence cannot be
@@ -200,12 +207,13 @@ def web_record(d, ts):
     ti=raw if isinstance(raw,dict) else {}
     tr=d.get("tool_response")
     rec={"ts":ts,"tool":tool}
-    if tool=="WebSearch":
-        rec["query"]=ti.get("query")
-        rec["allowed_domains"]=ti.get("allowed_domains")
-        rec["blocked_domains"]=ti.get("blocked_domains")
-    else:
+    if tool=="WebFetch":
         rec["url"]=ti.get("url")
+    else:
+        rec["query"]=ti.get("query")
+        if tool=="WebSearch":
+            rec["allowed_domains"]=ti.get("allowed_domains")
+            rec["blocked_domains"]=ti.get("blocked_domains")
     body=tr if isinstance(tr,str) else json.dumps(tr,sort_keys=True,ensure_ascii=False,default=str)
     rec["session_id"]=d.get("session_id")
     rec["input_keys"]=sorted(raw) if isinstance(raw,dict) else None  # None: not a dict

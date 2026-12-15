@@ -852,13 +852,28 @@ def _in_research_scope(language: str, jurisdiction: str = None) -> bool:
             [(language or "").strip().upper(), jurisdiction, jurisdiction]).fetchone() is not None
 
 
+def _absence_needs_attested_form(conn, form_ids, verb):
+    """G2a (research design 2026-12-15, §2.2 and §5.3): `genuine_absence` is a fact about one search, a well-formed
+    query that fired an attested form (v_attested_term_forms) and returned nothing. Refuse it otherwise."""
+    marks = ",".join("?" * len(form_ids))
+    if form_ids and conn.execute(f"SELECT 1 FROM v_attested_term_forms WHERE form_id IN ({marks})",
+                                 form_ids).fetchone():
+        return
+    raise Refusal(f"{verb}: absence class 'genuine_absence' says a well-formed query found nothing (R14), and a query "
+                  f"is well formed for that only when it fired an attested form of the term it sought: a form in "
+                  f"v_attested_term_forms (attestation instrument or other_source), named with --form-id. This "
+                  f"search fired {'no form' if not form_ids else 'only unattested forms ' + str(form_ids)}. Keep the "
+                  f"empty (R8) under the class that is true of it (query_shape_failure for a seed or label query), or "
+                  f"attest a form from a source and search with it. Nothing was written.")
+
+
 def log_search(slug: str, language: str, query_text: str, engine: str,
                depth_method: str, session: str,
                jurisdiction: str = None, target_tier: int = None,
                target_evidence_type: str = None, target_scope: str = None,
                terms_used: str = None, mining_direction: str = None,
                results_found: int = 0, results_screened: int = 0,
-               results_admitted: int = 0, saturation_signal: str = None,
+               results_admitted: int = 0,
                admitted_ref_ids=None, deferred_reason: str = None,
                backfill: int = 0, findings_note: str = None,
                harm_finding: int = 0, prior_expectation: str = None,
@@ -1023,7 +1038,8 @@ def log_search(slug: str, language: str, query_text: str, engine: str,
         "mining_direction": mining_direction,
         "results_found": results_found, "results_screened": results_screened,
         "results_admitted": results_admitted,
-        "saturation_signal": saturation_signal,
+        # saturation_signal is not written (research design 2026-12-15, §2.2): whether research is done is computed
+        # from the search log. The column stays because committed data migrations INSERT it (rule 5's drop order).
         # admitted_ref_ids intentionally NOT written — search_admissions is the
         # sole home (owner ruling 2026-08-24). Column retained because committed
         # data migrations INSERT it and migrations are append-only.
@@ -1122,7 +1138,18 @@ def log_search(slug: str, language: str, query_text: str, engine: str,
                 raise Refusal(f"--form-id {fid} is the {frow['language']!r} form "
                               f"{frow['alias']!r}, but this search is --language {language!r}: a "
                               f"search fires the forms of its own language. Nothing was written.")
+            # G2 (research design 2026-12-15, §2.2): a form fired is a form the query used, compared by the one
+            # matching rule, so "no literature" never rests on a form the query never contained.
+            fold = _retrieval_log().normalise_quote
+            if fold(frow["alias"]) not in fold(query_text):
+                raise Refusal(f"--form-id {fid} is the form {frow['alias']!r}, which does not occur in the query "
+                              f"{query_text!r} (compared as retrieval_log.normalise_quote folds both: case, accents, "
+                              f"spacing and punctuation aside). A search names only the forms its query contains; an "
+                              f"inflected, truncated or other-script variant is its own term_aliases row if a source "
+                              f"attests it. Nothing was written.")
             forms[frow["form_id"]] = None
+        if absence_class == "genuine_absence":
+            _absence_needs_attested_form(conn, list(forms), "log-search")
         if mined_ref_id and not conn.execute(
                 "SELECT 1 FROM evidence_sources WHERE ref_id=?", [mined_ref_id]).fetchone():
             # Named, not a bare FOREIGN KEY constraint failed -- same discipline as
@@ -1317,6 +1344,225 @@ def _reread_flagged(conn, parameter_id: int) -> list:
 _SEARCH_RAN = "(se.deferred_reason IS NULL AND COALESCE(se.absence_class, 'genuine_absence') = 'genuine_absence')"
 
 
+# ---- Research units: the derived state of one term x language x jurisdiction, and the work list ----------------------
+# workplan/2026-12-15-autonomous-research-design/DESIGN.md §3 and §5. Nothing here is stored: no view (a view cannot read
+# the configuration), no column. The configuration's one home is governance/research-contract.yaml.
+# §5.1: a staged candidate resets a run only in these dispositions; OUT-OF-SCOPE, REHOME and MISCELLANEOUS are off-topic
+# for the search that surfaced them by R7's own meanings, so they reset nothing.
+_NEW_DISPOSITIONS = ("PENDING-VERIFICATION", "ADMITTED", "EXHAUSTED")
+# §6.2 C2: a search counts only if the work list could have offered it. `incidental` is off-list; `lead-index` and
+# `owner-supplied` record a source taken from a list or handed over, not a query run.
+_COUNTED_ORIGINS = ("planned", "adversarial-pass")
+
+
+def research_config(path=None) -> dict:
+    """The stopping rule's configuration (`saturation:`) and R1's `strata_order`, read from their one home,
+    governance/research-contract.yaml. A stratum the search log's own CHECK does not hold is refused: it could never be
+    searched, so it would block every unit for good without saying why."""
+    import yaml                                                       # noqa: E402 (PyYAML: the contract's own reader)
+    with open(path or dbcore.REPO_ROOT / "governance" / "research-contract.yaml", encoding="utf-8") as fh:
+        contract = yaml.safe_load(fh)
+    cfg = dict(contract["saturation"])
+    cfg["strata_order"] = next(r for r in contract["rules"] if r["id"] == "R1")["strata_order"]
+    held = set(dbcore.schema_choices("search_executions", "target_evidence_type") or [])
+    bad = sorted({s for s in [*cfg["required_strata"], *cfg["strata_order"]] if s not in held})
+    if bad:
+        raise Refusal(f"governance/research-contract.yaml names stratum {bad}, which search_executions."
+                      f"target_evidence_type's CHECK does not hold ({sorted(held)}). Correct the configuration.")
+    return cfg
+
+
+def _found_new(conn, exec_id: int, created_at: str) -> bool:
+    """§5.1: a search found something new when it holds the FIRST live admission edge to a work (following
+    superseded_by_ref_id), or staged a candidate in a resetting disposition whose folded locator no earlier candidate and
+    no earlier-created source holds (a NULL locator counts as new: errs toward more searching)."""
+    eff = "COALESCE((SELECT superseded_by_ref_id FROM evidence_sources WHERE ref_id = {a}.ref_id), {a}.ref_id)"
+    if conn.execute(
+            f"SELECT 1 FROM search_admissions sa WHERE sa.exec_id = ? AND sa.retired_at IS NULL AND NOT EXISTS ("
+            f"SELECT 1 FROM search_admissions sb WHERE sb.retired_at IS NULL AND sb.exec_id < sa.exec_id "
+            f"AND {eff.format(a='sb')} = {eff.format(a='sa')})", (exec_id,)).fetchone():
+        return True
+    marks = ",".join("?" * len(_NEW_DISPOSITIONS))
+    return conn.execute(
+        f"SELECT 1 FROM search_candidates c WHERE c.exec_id = ? AND c.disposition IN ({marks}) AND (c.locator IS NULL OR ("
+        f"NOT EXISTS (SELECT 1 FROM search_candidates d WHERE d.candidate_id < c.candidate_id "
+        f"AND lower(trim(d.locator)) = lower(trim(c.locator))) "
+        f"AND NOT EXISTS (SELECT 1 FROM evidence_sources e WHERE e.created_at < ? AND lower(trim(c.locator)) IN "
+        f"(lower(trim(e.doi)), lower(trim(e.url)), 'https://doi.org/' || lower(trim(e.doi))))))",
+        (exec_id, *_NEW_DISPOSITIONS, created_at)).fetchone() is not None
+
+
+def unit_state(conn, term_id: str, language: str, jurisdiction: str, config: dict) -> dict:
+    """The facts and the state of one research unit (a term x an in-scope language x jurisdiction row), derived from the
+    search log, base and the research tables and `config` (research_config()); never stored. DESIGN.md §3.1, §5.
+
+    Membership: a search belongs to the unit when it fired a form of the term (any attestation) in the unit's language
+    and names the unit's jurisdiction, a sub-national code under it, or none. A search with no form belongs to no unit.
+    Counted (§5.2): it ran, its query did not fail, it was logged as it happened, it is no citation-mining pass, it is
+    on-list (_COUNTED_ORIGINS), it fired an ATTESTED form of the term in the language, and an empty carries a linked
+    result artefact (the [GAP] of §5.2 settled on the artefact: the ledger is a file the database does not hold).
+    States: no_vocabulary (no required attested form), unsearched (no counted search), saturated (V S J R A P all hold),
+    stopped_at_cap (counted searches reached the cap without saturating), open. An open gap of the unit created at or
+    after its last counted search, or a new required form, reopens a saturated or capped unit by derivation."""
+    lang = language.upper()
+    n, f = config["run_length"], config["min_families"]
+    strata = list(config["required_strata"])
+    rows = lambda sql, *a: [dict(r) for r in conn.execute(sql, a)]          # noqa: E731
+    under = "(%s IS NULL OR COALESCE((SELECT parent_code FROM base_jurisdictions WHERE jurisdiction_code = %s), %s) = ?)"
+    # V's forms: attested, of this term and language, of this jurisdiction (or a sub-national under it) or of none
+    # (§4.3); a product_name form is recorded and never offered or required (§4.4).
+    forms_sql = ("SELECT v.form_id, v.alias FROM v_attested_term_forms v JOIN term_aliases t USING (form_id) "
+                 "WHERE v.term_id = ? AND v.language = ? AND COALESCE(t.usage_type, '') <> 'product_name' AND "
+                 + under % (("v.jurisdiction",) * 3) + " ORDER BY v.form_id")
+    required = rows(forms_sql, term_id, lang, jurisdiction)
+    attested_lang = {r["form_id"] for r in rows("SELECT form_id FROM v_attested_term_forms WHERE term_id = ? AND "
+                                                "language = ?", term_id, lang)}
+    seeds = rows("SELECT form_id, alias, attestation FROM term_aliases WHERE term_id = ? AND upper(language) = ? AND "
+                 "attestation NOT IN ('instrument', 'other_source') AND COALESCE(usage_type, '') <> 'product_name' "
+                 "ORDER BY form_id", term_id, lang)
+    members = rows("SELECT se.exec_id, se.target_evidence_type AS stratum, se.deferred_reason, se.absence_class, "
+                   "se.backfill, se.mined_ref_id, se.origin, se.origin_pass_id, se.results_found, se.created_at, "
+                   "COALESCE((SELECT parent_code FROM base_jurisdictions WHERE jurisdiction_code = se.jurisdiction), "
+                   "se.jurisdiction) AS jur FROM search_executions se WHERE upper(se.language) = ? AND "
+                   + under % (("se.jurisdiction",) * 3) + " AND EXISTS (SELECT 1 FROM search_execution_forms x JOIN "
+                   "term_aliases t USING (form_id) WHERE x.exec_id = se.exec_id AND t.term_id = ?) ORDER BY se.exec_id",
+                   lang, jurisdiction, term_id)
+    run, counted, fired = [], [], set()
+    for m in members:
+        m["forms"] = frozenset(r[0] for r in conn.execute("SELECT form_id FROM search_execution_forms WHERE exec_id = ?",
+                                                          (m["exec_id"],)))
+        m["counted"] = (m["deferred_reason"] is None and m["absence_class"] not in ("query_shape_failure", "wrong_index")
+                        and m["backfill"] == 0 and m["mined_ref_id"] is None and m["origin"] in _COUNTED_ORIGINS
+                        and bool(m["forms"] & attested_lang)
+                        and (m["results_found"] > 0 or conn.execute(
+                            "SELECT 1 FROM search_execution_artefacts WHERE exec_id = ?", (m["exec_id"],)).fetchone()
+                            is not None))
+        # A search that does not count is neither a "no" nor a break in the run; a find resets the run all the same.
+        if m["deferred_reason"] is None and _found_new(conn, m["exec_id"], m["created_at"]):
+            run = []
+        elif m["counted"]:
+            run.append(m)
+        if m["counted"]:
+            counted.append(m)
+            fired |= m["forms"]
+    last = run[-n:] if n > 0 else []
+
+    def _second_hand(pass_id):
+        p = conn.execute("SELECT reviewer_models, author_models FROM adversarial_passes WHERE pass_id = ?",
+                         (pass_id,)).fetchone()
+        return p is not None and bool(set(json.loads(p[0])) - set(json.loads(p[1])))
+    counter = any(m["origin"] == "adversarial-pass" and m["origin_pass_id"] is not None
+                  and _second_hand(m["origin_pass_id"]) for m in last)
+    ids = [m["exec_id"] for m in members]
+    marks = ",".join("?" * len(ids)) or "NULL"
+    pending = [r[0] for r in conn.execute(f"SELECT candidate_id FROM search_candidates WHERE disposition = "
+                                          f"'PENDING-VERIFICATION' AND exec_id IN ({marks}) ORDER BY 1", ids)]
+    # §5.2 P: a deferral stands unless a later counted search of the unit sought the same stratum (v_deferred_acts lists
+    # every deferred search forever, so the discharge is derived here).
+    standing = [m["exec_id"] for m in members if m["deferred_reason"] is not None
+                and not any(c["exec_id"] > m["exec_id"] and c["stratum"] == m["stratum"] for c in counted)]
+    pid = conn.execute("SELECT parameter_id FROM base_parameters WHERE term_id = ?", (term_id,)).fetchone()
+    gaps = rows("SELECT gap_id, created_at FROM gaps WHERE parameter_id = ? AND " + _OPEN_GAP + " AND (language IS NULL "
+                "OR upper(language) = ?) AND " + under % (("gaps.jurisdiction",) * 3) + " ORDER BY gap_id",
+                pid[0] if pid else None, lang, jurisdiction)
+    req_ids = [r["form_id"] for r in required]
+    strata_run = sorted({m["stratum"] for m in counted if m["stratum"]})
+    cond = {"V": bool(req_ids) and set(req_ids) <= fired,
+            "S": set(strata) <= set(strata_run),
+            "J": any(m["jur"] == jurisdiction for m in counted),
+            "R": len(run) >= n and len({(m["stratum"], m["forms"]) for m in last}) >= f,
+            "A": counter,
+            "P": not pending and not standing}
+    cap = (len(req_ids) + len(strata) + n + 1) * config["cap_factor"]
+    reopened = bool(counted) and any(g["created_at"] >= counted[-1]["created_at"] for g in gaps)
+    if not req_ids:
+        state = "no_vocabulary"
+    elif not counted:
+        state = "unsearched"
+    elif all(cond.values()) and not reopened:
+        state = "saturated"
+    elif len(counted) >= cap and not reopened:
+        state = "stopped_at_cap"
+    else:
+        state = "open"
+    return {"term_id": term_id, "parameter_id": pid[0] if pid else None, "language": lang,
+            "jurisdiction": jurisdiction, "state": state, "conditions": cond,
+            "attested_forms_required": req_ids, "unfired": [i for i in req_ids if i not in fired],
+            "seed_forms": [r["form_id"] for r in seeds], "strata_run": strata_run, "counted": len(counted),
+            "cap": cap, "run_no_new": len(run), "families_in_run": len({(m["stratum"], m["forms"]) for m in last}),
+            "counter_search_in_run": counter, "pending_candidates": pending, "standing_deferrals": standing,
+            "names_jurisdiction": cond["J"], "open_gaps": [g["gap_id"] for g in gaps]}
+
+
+def _research_units(conn, config, parameter_id=None) -> list:
+    """Every unit of every active parameter (or of one) by every in-scope row of v_research_scope, with the row's role
+    and its jurisdiction's owner group, each with unit_state's facts. Scoped-out rows are never units (OD-04)."""
+    params = conn.execute("SELECT parameter_id, term_id FROM base_parameters WHERE status = 'active'"
+                          + (" AND parameter_id = ?" if parameter_id is not None else "") + " ORDER BY parameter_id",
+                          (parameter_id,) if parameter_id is not None else ()).fetchall()
+    scope = conn.execute("SELECT v.language, v.jurisdiction, v.role, b.research_priority FROM v_research_scope v "
+                         "LEFT JOIN base_jurisdictions b ON b.jurisdiction_code = v.jurisdiction "
+                         "ORDER BY v.language, v.jurisdiction").fetchall()
+    return [{**unit_state(conn, p["term_id"], s["language"], s["jurisdiction"], config),
+             "role": s["role"], "research_priority": s["research_priority"]} for p in params for s in scope]
+
+
+def worklist_key(unit: dict, groups: list) -> tuple:
+    """The work list's order (DESIGN.md §3.1, a delegated ordering decision): open gaps first; then fewest counted
+    searches (breadth before depth, so no language leads); then the owner's group in `groups` order (the column's CHECK),
+    a jurisdiction in no group after the last (UN, TW, §3.3); then PRIMARY before SECONDARY; then term, language,
+    jurisdiction, so the list is the same on every run."""
+    g = unit["research_priority"]
+    return (not unit["open_gaps"], unit["counted"], groups.index(g) if g in groups else len(groups),
+            unit["role"] != "PRIMARY", unit["term_id"], unit["language"], unit["jurisdiction"])
+
+
+def worklist(parameter_id: int = None, limit: int = None, config: dict = None) -> dict:
+    """The research work list (DESIGN.md §3.1-§3.2): units ordered by open gaps first, then fewest counted searches
+    (breadth before depth), then the owner's group of the jurisdiction (base_jurisdictions.research_priority; a
+    jurisdiction in no group sorts after the last), then PRIMARY before SECONDARY, then term, language, jurisdiction.
+    Each offered unit carries its next search in R1's order (a standing deferral's re-run first); a unit with no attested
+    vocabulary is offered a seed or label search AND a vocabulary task. Saturated and capped units are skipped and listed.
+    Read-only. Nothing is refused: R1's order is an order, not a refusal (OD-150), and a pair never searched is owed,
+    not absent (§3.4)."""
+    with connect(readonly=True) as conn:
+        cfg = config or research_config()
+        if parameter_id is not None and not conn.execute("SELECT 1 FROM base_parameters WHERE parameter_id = ? AND "
+                                                         "status = 'active'", (parameter_id,)).fetchone():
+            raise Refusal(f"worklist: parameter_id {parameter_id} is not an active parameter. List them with SELECT "
+                          f"parameter_id FROM base_parameters WHERE status = 'active'.")
+        units = _research_units(conn, cfg, parameter_id)
+        labels = {r[0]: r[1] for r in conn.execute("SELECT term_id, canonical_en FROM terms")}
+    groups = list(dbcore.schema_choices("base_jurisdictions", "research_priority") or [])
+    order = [*cfg["strata_order"], *[s for s in cfg["required_strata"] if s not in cfg["strata_order"]]]
+    offered = []
+    for u in sorted((u for u in units if u["state"] not in ("saturated", "stopped_at_cap")),
+                    key=lambda u: worklist_key(u, groups)):
+        stratum = next((s for s in order if s not in u["strata_run"]), None)
+        nxt = {"stratum": stratum, "form_id": (u["unfired"] or u["attested_forms_required"] or [None])[0]}
+        if u["standing_deferrals"]:
+            nxt = {"rerun_exec_id": u["standing_deferrals"][0]}
+        elif u["state"] == "no_vocabulary":
+            nxt = {"seed_or_label_search": {"stratum": stratum, "seed_form_ids": u["seed_forms"],
+                                            "label": labels.get(u["term_id"])},
+                   "vocabulary_task": "attest a form of the term in this language from the jurisdiction's instrument "
+                                      "or a source in the language (DESIGN.md §4.2 routes A, B, E); a seed or label "
+                                      "search's finds count, its empties do not"}
+        offered.append({**u, "next": nxt})
+    counts = {}
+    for u in units:
+        counts[u["state"]] = counts.get(u["state"], 0) + 1
+    unit_key = lambda u: f"{u['term_id']} {u['language']}/{u['jurisdiction']}"          # noqa: E731
+    out = {"config": cfg, "units": len(units), "state_counts": counts,
+           "offered": offered[:limit] if limit else offered,
+           "skipped": {s: [unit_key(u) for u in units if u["state"] == s] for s in ("saturated", "stopped_at_cap")}}
+    if parameter_id is not None:
+        # §3.4 (2): exhausted only when every in-scope unit is saturated; one capped, deferred or vocabulary-less unit
+        # keeps the parameter not exhausted, and a saturated unit is a stopping state, never a finding.
+        out["exhausted"] = bool(units) and all(u["state"] == "saturated" for u in units)
+    return out
+
+
 def cell_status(parameter_id: int, identity: str = None, icf: str = None, needs: str = None,
                 jurisdiction: str = None, language: str = None) -> dict:
     """Where one cell stands, stage by stage, read from the tables and nothing else (T-034).
@@ -1332,7 +1578,7 @@ def cell_status(parameter_id: int, identity: str = None, icf: str = None, needs:
     given = {"identity_code": identity, "icf_code": icf, "needs_code": needs}
     lens = {k: v for k, v in given.items() if v}
     with connect(readonly=True) as conn:
-        param = conn.execute("SELECT parameter_id, status FROM base_parameters WHERE parameter_id=?",
+        param = conn.execute("SELECT parameter_id, status, term_id FROM base_parameters WHERE parameter_id=?",
                              (parameter_id,)).fetchone()
         if param is None:
             raise Refusal(f"cell-status: parameter_id {parameter_id}: no such parameter. List them with SELECT "
@@ -1352,6 +1598,7 @@ def cell_status(parameter_id: int, identity: str = None, icf: str = None, needs:
             jurisdiction = roll(jurisdiction)
         lang = _check_language(conn, language, "cell-status") if language else None
         families = dbcore.lens_families(conn, lens)
+        param_term = param["term_id"]
         # ---- research: the searches logged against this parameter, and the pairs the scope owes ----------
         pj = "COALESCE(b.parent_code, se.jurisdiction)"
         # Searches are keyed on a SLUG (most rows have no parameter_id): a parameter's searches are those logged against
@@ -1364,13 +1611,16 @@ def cell_status(parameter_id: int, identity: str = None, icf: str = None, needs:
         sargs = [parameter_id, *slugs] + ([jurisdiction] if jurisdiction else []) + ([lang] if lang else [])
         base = ("SELECT se.exec_id FROM search_executions se LEFT JOIN base_jurisdictions b "
                 "ON b.jurisdiction_code = se.jurisdiction WHERE " + sfilter)
-        searched = {(r[0], r[1]) for r in conn.execute(
-            f"SELECT UPPER(se.language), {pj} FROM search_executions se LEFT JOIN base_jurisdictions b "
-            f"ON b.jurisdiction_code = se.jurisdiction WHERE {sfilter} AND {_SEARCH_RAN}", sargs)}
         pairs = [dict(r) for r in conn.execute("SELECT language, jurisdiction, role, scope_status FROM lang_jur_map "
                                                "ORDER BY language, jurisdiction")
                  if (not jurisdiction or r["jurisdiction"] == jurisdiction) and (not lang or r["language"] == lang)]
-        unsearched = [p for p in pairs if (p["language"], p["jurisdiction"]) not in searched]
+        # What a pair still owes is unit_state's, the one home of a unit's state (DESIGN.md 2026-12-15 §3.1): every pair
+        # in scope whose unit is not `saturated` is owed, searched or not (a pair searched once is not done, §3.4).
+        # A scoped-out pair is never a unit and never counted as searched (OD-04).
+        _cfg = research_config()
+        states = {(p["language"], p["jurisdiction"]): unit_state(conn, param_term, p["language"], p["jurisdiction"], _cfg)
+                  ["state"] for p in pairs if p["scope_status"] != "scoped-out"}
+        owed_pairs = [p for p in pairs if states.get((p["language"], p["jurisdiction"]), "saturated") != "saturated"]
         # A search that found results holds them, screened, whether or not one was admitted; only a search that ran and
         # found nothing is examined and empty; one whose query failed searched nothing and is owed (premise check F41,
         # F42; OD-138 (4)). `found_none_admitted` is the part of `held` whose results were screened and none admitted.
@@ -1380,13 +1630,14 @@ def cell_status(parameter_id: int, identity: str = None, icf: str = None, needs:
             "found_none_admitted": ids(base + f" AND {_SEARCH_RAN}" + found + " AND se.results_admitted = 0", *sargs),
             "examined_empty": ids(base + f" AND {_SEARCH_RAN} AND se.results_found = 0 AND se.results_admitted = 0", *sargs),
             "never_examined": {"deferred_searches": ids(base + " AND se.deferred_reason IS NOT NULL", *sargs),
-                               "pairs_scoped_out": [f"{p['language']}/{p['jurisdiction']}" for p in unsearched
+                               "pairs_scoped_out": [f"{p['language']}/{p['jurisdiction']}" for p in pairs
                                                     if p["scope_status"] == "scoped-out"]},
             "owed": {"searches_failed": ids(base + " AND se.deferred_reason IS NULL AND NOT " + _SEARCH_RAN, *sargs),
-                     "pairs_in_scope": [f"{p['language']}/{p['jurisdiction']}" for p in unsearched
+                     "pairs_in_scope": [f"{p['language']}/{p['jurisdiction']}" for p in owed_pairs
                                         if p["scope_status"] == "in-scope"],
-                     "scope_unrecorded": [f"{p['language']}/{p['jurisdiction']}" for p in unsearched
-                                          if p["scope_status"] is None]}}
+                     "scope_unrecorded": [f"{p['language']}/{p['jurisdiction']}" for p in owed_pairs
+                                          if p["scope_status"] is None],
+                     "unit_states": {f"{l}/{j}": st for (l, j), st in states.items() if st != "saturated"}}}
         # ---- evidence and judgment: the extractions of this parameter, and the scan ledger ----------------
         ex_sql, ex_args = ("SELECT e.extraction_id FROM source_value_extractions e WHERE e.parameter_id = ? "
                            "AND e.retired_at IS NULL"), [parameter_id]
@@ -1452,8 +1703,9 @@ def cell_status(parameter_id: int, identity: str = None, icf: str = None, needs:
             "jurisdiction": jurisdiction, "language": lang,
             "stages": {"research": research, "evidence": evidence, "judgment": judgment, "synthesis": synthesis,
                        "specification": specification},
-            "note": "Lists are row ids read from the live tables. `scope_unrecorded` pairs are owed until a scope is "
-                    "recorded (set-pair-scope); render holds no rows of its own."}
+            "note": "Lists are row ids read from the live tables. A pair in scope is owed at research until its unit "
+                    "is saturated (unit_states: the derived state, as `worklist` reads it); `scope_unrecorded` pairs are "
+                    "owed until a scope is recorded (set-pair-scope); render holds no rows of its own."}
 
 
 def get_coverage_completeness(slug: str) -> dict:
@@ -2711,6 +2963,17 @@ def main():
     p_sps.add_argument("--session", required=True)
     p_sps.add_argument("--dry-run", action="store_true")
 
+    p_srp = sub.add_parser("set-research-priority",
+                           help="Set base_jurisdictions.research_priority (the owner's group) of a held jurisdiction after "
+                                "checking the owner ledger entry that names it; the heading is stored in research_priority_ref")
+    p_srp.add_argument("--code", required=True, help="a code base_jurisdictions holds")
+    p_srp.add_argument("--priority", required=True, choices=dbcore.schema_choices("base_jurisdictions", "research_priority"),
+                       help="Live vocabulary, read from the column's own CHECK")
+    p_srp.add_argument("--approval-ref", dest="approval_ref", required=True,
+                       help="the dated `## ` heading of the owner ledger entry that names the group, found exactly once")
+    p_srp.add_argument("--session", required=True)
+    p_srp.add_argument("--dry-run", action="store_true")
+
     p_aid = sub.add_parser("add-identity",
                            help="Mint a base_taxonomy_identity code after checking the ledger entry that records the owner's approval (checked and printed, not stored: the table has no column for it)")
     p_aid.add_argument("--code", required=True, help="upper case, no space")
@@ -3243,6 +3506,13 @@ def main():
     p_cov = sub.add_parser("coverage", help="Check search coverage")
     p_cov.add_argument("--slug", required=True)
 
+    p_wl = sub.add_parser("worklist",
+                          help="Read-only: the research units (active parameter x in-scope language-jurisdiction row) "
+                               "still to search, in order, each with its derived state and next search; saturated and "
+                               "capped units listed apart (DESIGN.md 2026-12-15 §3)")
+    p_wl.add_argument("--parameter", type=int, help="one active parameter_id; adds `exhausted`")
+    p_wl.add_argument("--limit", type=int, help="at most K offered units (the run's unit budget)")
+
     # add-gap
     p_ag = sub.add_parser("add-gap", help="Insert a new gap record")
     p_ag.add_argument("--category", required=True,
@@ -3374,7 +3644,6 @@ def main():
     p_ls.add_argument("--results-admitted", type=int, default=0)
     p_ls.add_argument("--admitted-ref-id", action="append", dest="admitted_ref_ids",
                       help="repeatable; also written to the search_admissions junction")
-    p_ls.add_argument("--saturation-signal", choices=dbcore.schema_choices("search_executions", "saturation_signal"))
     p_ls.add_argument("--findings-note")
     p_ls.add_argument("--harm-finding", type=int, default=0,
                       help="R7: failure/harm/inadequacy is first-class evidence")
@@ -3841,6 +4110,9 @@ def main():
     elif args.command == "coverage":
         _emit(get_coverage_completeness(args.slug))
 
+    elif args.command == "worklist":
+        _emit(worklist(args.parameter, args.limit))
+
     elif args.command == "cell-status":
         _emit(cell_status(args.parameter_id, args.identity, args.icf, args.needs,
                           args.jurisdiction, args.language))
@@ -3914,7 +4186,6 @@ def main():
             results_found=args.results_found,
             results_screened=args.results_screened,
             results_admitted=args.results_admitted,
-            saturation_signal=args.saturation_signal,
             admitted_ref_ids=args.admitted_ref_ids,
             deferred_reason=args.deferred_reason, backfill=args.backfill,
             findings_note=args.findings_note, harm_finding=args.harm_finding,
@@ -4227,6 +4498,10 @@ def main():
     elif args.command == "set-pair-scope":
         _emit(set_pair_scope(args.language, args.jurisdiction, args.scope_status, args.approval_ref,
                              session=args.session, dry_run=args.dry_run))
+
+    elif args.command == "set-research-priority":
+        _emit(set_research_priority(args.code, args.priority, args.approval_ref,
+                                    session=args.session, dry_run=args.dry_run))
 
     elif args.command == "add-identity":
         _emit(add_identity(args.code, args.display_name, args.category, args.description, args.parent,
@@ -5681,6 +5956,10 @@ def amend_search(exec_id: int, note: str, session: str, dry_run: bool = False,
                 raise Refusal(f"exec {exec_id}: deferred_reason says this search was not run, and an absence class says "
                               f"it ran and found nothing. A row cannot assert both (OD-45): pass the one that is true, "
                               f"and log a re-run as a new row with log-search. Nothing was written.")
+            if set_absence_class == "genuine_absence":   # G2a, as log-search holds it
+                _absence_needs_attested_form(conn, [f for (f,) in conn.execute(
+                    "SELECT form_id FROM search_execution_forms WHERE exec_id=?", [exec_id])],
+                    f"amend-search exec {exec_id}")
             conn.execute("UPDATE search_executions SET absence_class=? WHERE exec_id=?",
                          [set_absence_class, exec_id])
             absence_set = set_absence_class
@@ -10311,6 +10590,26 @@ def set_pair_scope(language: str, jurisdiction: str, scope_status: str, approval
                      (scope_status, heading, language, jurisdiction))
     return {"language": language, "jurisdiction": jurisdiction, "scope_status": scope_status,
             "scope_status_was": row["scope_status"], "approval_ref": heading, "dry_run": dry_run}
+
+
+def set_research_priority(code: str, priority: str, approval_ref: str, session: str, dry_run: bool = False):
+    """Set `base_jurisdictions.research_priority` (the owner's group, migration 177) of one held jurisdiction and store,
+    in `research_priority_ref`, the heading of the owner entry that names it. Read by `worklist` as a tie-break."""
+    heading = _owner_approval(approval_ref, "set-research-priority")
+    with connect(dry_run) as conn:
+        row = conn.execute("SELECT research_priority FROM base_jurisdictions WHERE jurisdiction_code=?",
+                           (code,)).fetchone()
+        if row is None:
+            raise Refusal(f"set-research-priority: {code!r} is not held in base_jurisdictions (add-jurisdiction admits "
+                          f"one). Nothing was written.")
+        dbcore.check_declared(conn, "base_jurisdictions", "research_priority", priority,
+                              "set-research-priority --priority")
+        if row["research_priority"] == priority:
+            raise Refusal(f"set-research-priority: {code} is already {priority!r}. Nothing was written.")
+        conn.execute("UPDATE base_jurisdictions SET research_priority=?, research_priority_ref=? "
+                     "WHERE jurisdiction_code=?", (priority, heading, code))
+    return {"jurisdiction": code, "research_priority": priority, "research_priority_was": row["research_priority"],
+            "approval_ref": heading, "dry_run": dry_run}
 
 
 def add_identity(code: str, display_name: str, category: str, description: str, parent: str,

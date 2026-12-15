@@ -46,6 +46,24 @@ adopted_by: decisions/DR-2026-07-25-research-contract-mechanical-enforcement.md
 resolved_by: decisions/DR-2026-08-01-research-contract-single-source.md
 enforcer: scripts/audit/research_batch_dod.py
 
+# The stopping rule's configuration (workplan/2026-12-15-autonomous-research-design/DESIGN.md §5.2, §5.4): values here,
+# never constants in code. Read by `db.py unit_state` (the derived state of a term x language x jurisdiction unit), and
+# through it by `db.py worklist` and `db.py cell-status`. Not part of the hook payload. Each value is a delegated
+# mechanism choice (OD-151), to be calibrated on a supervised pilot's first units.
+saturation:
+  # N: the last run_length counted searches of a unit found nothing new (borrowed from qualitative saturation's
+  # stopping criterion; judge: the 2026-12-15 design, under delegation).
+  run_length: 3
+  # F: those N fall in at least min_families query families (target stratum x set of forms fired).
+  min_families: 2
+  # Each stratum here has a counted search of the unit before it can saturate: R1's four, then clinical (T1) and code
+  # (a code value alone grounds a `stated` specification, OD-96). national_fw and grey are searched where they apply and
+  # not required. Values must be in search_executions.target_evidence_type's CHECK (worklist refuses otherwise).
+  required_strata: [co1, sr_meta, standard_eb, co2, clinical, code]
+  # cap = (required forms + len(required_strata) + run_length + 1) x cap_factor counted searches; a unit at the cap and
+  # not saturated is `stopped_at_cap`, never `saturated`.
+  cap_factor: 2
+
 # Phases order the hook payload. They are presentational: the contract is the set
 # of rules, and a rule may bear on more than one phase (R7 does).
 phases:
@@ -64,6 +82,10 @@ rules:
       Co-1 / T2 / Co-2 pass FIRST - no exceptions (Co-1 co-primary w/ T1, CRPD 4.3)
     anchor: "skills/multilingual-research_SKILL.md Step 1; CRPD Art. 4.3; governance/tier-system.md"
     enforcer: R1
+    # R1's order as search strata (`search_executions.target_evidence_type`): Co-1, then T2 (both `sr_meta` and
+    # `standard_eb`, governance/tier-system.md §1), then Co-2. Read by `db.py worklist` for the next search of a unit; an
+    # order, not a refusal (OD-150). Judge: R1 (workplan/2026-12-15-autonomous-research-design/DESIGN.md §3.1).
+    strata_order: [co1, sr_meta, standard_eb, co2]
     resolution: >-
       CORRECTED 2026-08-01. Both prior copies said "Co-1/Co-2". The cited source is
       "Step 1 - Co-1 / Tier 2 / Co-2 pass (first; no exceptions)", where T2 is the
@@ -200,6 +222,12 @@ rules:
       whole log after admission and R8 read PASS. Its PASS line now says so. Until an
       external timestamp exists, the adversarial pass and the transcript (and the
       tool-call ledger, for a search it records) are the only witnesses.
+      2026-12-15: the ledger is that external timestamp for a plan. A `log-search
+      --dry-run` call carrying the prior and the query, issued before the search, is
+      stamped by the harness hook, and search_log_completeness FAILs (advisory) a
+      logged, run, non-backfill search whose first ledger line has no such call before
+      it. It proves the call was issued first, not that the run did not peek
+      (workplan/2026-12-15-autonomous-research-design/DESIGN.md 2.3).
 
   - id: R9
     phase: before-admitting

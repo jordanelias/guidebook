@@ -726,15 +726,15 @@ try:
                f"rc={r.returncode},{r2.returncode} {r.stderr[-200:]!r}")
         r = run_cli("log-search", "--results-found", "1", "--slug", plain, "--language", "EN", "--query-text", "fixture zero-yield",
                     "--engine", "manual", "--depth-method", "scoping", "--prior-expectation", "none",
-                    "--results-found", "0", "--absence-class", "genuine_absence", "--session", S)
+                    "--results-found", "0", "--absence-class", "query_shape_failure", "--session", S)
         r2 = run_cli("log-search", "--results-found", "1", "--slug", plain, "--language", "EN", "--query-text", "fixture found",
                      "--engine", "manual", "--depth-method", "scoping", "--prior-expectation", "some",
-                     "--results-found", "3", "--absence-class", "genuine_absence", "--session", S)
+                     "--results-found", "3", "--absence-class", "query_shape_failure", "--session", S)
         record("S13", "log-search --absence-class lands on a zero-yield search and is refused on one that "
                "found something",
                r.returncode == 0 and r2.returncode == 1 and q(
                    "SELECT COUNT(*) FROM search_executions WHERE query_text='fixture zero-yield' "
-                   "AND absence_class='genuine_absence'")[0][0] == 1,
+                   "AND absence_class='query_shape_failure'")[0][0] == 1,
                f"rc={r.returncode},{r2.returncode} {r.stderr[-200:]!r} {r2.stderr[-200:]!r}")
         # S14: only a `finding` extraction can carry the harm flag (the CHECK and the writer agree).
         con = sqlite3.connect(DB)
