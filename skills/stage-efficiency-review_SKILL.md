@@ -128,7 +128,7 @@ it breaks. Each rule falls under a test already above, so it takes that test's r
 | core pure, I/O at the edge; dependencies passed as arguments; no globals, singletons, module-level mutable state or import-time effects | M5 only | **only in code the pass already changes.** The file is no warrant to restructure a script that works, so elsewhere the finding is a residual, recorded and not repaired |
 
 What `.claude/rules/python.md` left out of the owner's 2026-12-14 draft (a dataset catalogue, a config folder, a
-bootstrap module, numbered data folders) is never a finding. For the count, a residual M5 finding stays in the M5
+bootstrap module, numbered data folders) is never a finding (OD-157, delegated 2026-12-15). For the count, a residual M5 finding stays in the M5
 column and is not owed by anyone (E1).
 
 **L4 · the clarity read** (the one rule this skill owns). Open a scoped file cold and try to answer: *what does it do,
