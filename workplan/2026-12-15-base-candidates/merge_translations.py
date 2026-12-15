@@ -59,6 +59,7 @@ for lang, aid in sorted(agents.items()):
             if len(p) < 10: p += [""] * (10 - len(p))
             if len(p) > 10: p = p[:9] + [" | ".join(p[9:])]
             concept, typ, jur, form, alias, usage, att, url, loc, notes = p
+            if concept == "concept_en" or form == "form": continue  # a translator echoed the column header
             if not concept or not form: bad += 1; continue
             if att in ("other_source", "instrument"):
                 ok = url.startswith("http") and loc

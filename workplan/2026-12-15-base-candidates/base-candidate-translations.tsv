@@ -1,5 +1,4 @@
 concept_en	type	language	jurisdictions	form	alias_type	usage_type	attestation	source_url	locator	notes
-concept_en	type	da	jurisdictions	form	alias_type	usage_type	model_seed	source_url	locator	notes [UNVERIFIED-TERMS]
 access control point	element	da	DK,EU	adgangskontrolpunkt	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS] DH text uses adgangspaneler (access panels) at entrances but no term for the point itself
 access control reader	element	da	DK,EU	kortlæser	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS]
 door	element	da	DK	dør	TRANSLATION	code_term	instrument	https://www.bygningsreglementet.dk/media/eweiw2o4/krav.pdf	§ 56 nr. 5 (Døre i fælles adgangsveje)	
@@ -447,7 +446,6 @@ surface firmness and stability	parameter	da	DK	fast og jævn belægning	TRANSLAT
 stair flight length	parameter	da	DK,EU	trappeløbets længde	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS] trappeløb = stair flight
 co-design with disabled people	method	da	DK,EU	co-design med mennesker med handicap	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS]
 wayfinding walk-through audit	method	da	DK,EU	wayfinding-gennemgang	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS] wayfinding used as loan word; DH text uses Wayfinding as a heading
-concept_en	type	de	jurisdictions	form	alias_type	usage_type	model_seed	source_url	locator	notes [UNVERIFIED-TERMS]
 access control point	element	de	DE,CH,BE,EU	Zutrittskontrollstelle	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS]
 access control reader	element	de	DE,CH,BE,EU	Zutrittskontrollleser	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS]
 door	element	de	DE,CH,BE,EU	Tür	TRANSLATION	code_term	instrument	https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf	"DIN 18040-1 text, PDF p.5, wording ""Türen"""	retrieved from DE source
@@ -922,7 +920,6 @@ wayfinding walk-through audit	method	de	DE,CH,BE,EU	Begehung zur Überprüfung d
 toilet	element	de	EU	Toiletten und Sanitäreinrichtungen	SYNONYM	code_term	instrument	https://gesetze.legal/eu/rl_2019_882_eu/anhang_iii	Anhang III Buchstabe h	text of Directive (EU) 2019/882 as shown on a third-party mirror, not the official EUR-Lex page [source not re-checked: could not be read here]
 entry	space	de	EU	Eingang	SYNONYM	code_term	instrument	https://gesetze.legal/eu/rl_2019_882_eu/anhang_iii	Anhang III Buchstabe c	Directive (EU) 2019/882 text via third-party mirror; phrase there is Nutzung von Eingängen [source not re-checked: could not be read here]
 fire exit route	element	de	EU	Fluchtweg	SYNONYM	code_term	instrument	https://gesetze.legal/eu/rl_2019_882_eu/anhang_iii	Anhang III Buchstabe i	Directive (EU) 2019/882 text via third-party mirror; phrase there is Ausgängen, Fluchtwegen und Notfallkonzepten [source not re-checked: could not be read here]
-concept_en	type	en	jurisdictions	form	alias_type	usage_type	model_seed	source_url	locator	notes [UNVERIFIED-TERMS]
 accessible lift	element	en	US	accessible elevator	TRANSLATION	regional_variant	model_seed			"Standard names the device ""elevator""; ""accessible"" qualifier added to match the concept. [downgraded: form not found in the cited source on re-check] [UNVERIFIED-TERMS]"
 lift car	element	en	US	elevator car	TRANSLATION	regional_variant	instrument	https://www.ada.gov/law-and-regs/design-standards/2010-stds/	407.4 Elevator Car Requirements; 407.4.1 Car Dimensions (text: inside dimensions of elevator cars)	
 lift control	element	en	US	elevator car controls	TRANSLATION	regional_variant	instrument	https://www.ada.gov/law-and-regs/design-standards/2010-stds/	407.4.6 Elevator Car Controls	
@@ -1024,7 +1021,6 @@ thermal transmittance	parameter	en	US,CA	U-factor	TRANSLATION	regional_variant	m
 luminaire	element	en	US,CA	light fixture	TRANSLATION	regional_variant	model_seed			[UNVERIFIED-TERMS] North American usage recalled, not opened.
 evacuation lift	element	en	CA	evacuation elevator	TRANSLATION	regional_variant	model_seed			[UNVERIFIED-TERMS] Ontario Building Code usage recalled, not opened.
 countertop	element	en	NZ	benchtop	TRANSLATION	regional_variant	model_seed			[UNVERIFIED-TERMS] Common NZ/AU kitchen usage recalled, not opened.
-concept_en	type	es	jurisdictions	form	alias_type	usage_type	model_seed	source_url	locator	notes [UNVERIFIED-TERMS]
 access control point	element	es	ES	punto de control de acceso	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS]
 access control reader	element	es	ES	lector de control de accesos	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS]
 door	element	es	ES	puerta	TRANSLATION	code_term	instrument	https://www.codigotecnico.org/pdf/Documentos/SUA/DBSUA.pdf	CTE DB SUA, SUA 1. Seguridad frente al riesgo de caídas, 2.2 Características, PDF p. 9	
@@ -1468,7 +1464,6 @@ surface firmness and stability	parameter	es	ES	firmeza y estabilidad del pavimen
 stair flight length	parameter	es	ES	longitud del tramo de escalera	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS]
 co-design with disabled people	method	es	ES	codiseño con personas con discapacidad	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS]
 wayfinding walk-through audit	method	es	ES	auditoría de orientación mediante recorrido	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS]
-concept_en	type	fi	jurisdictions	form	alias_type	usage_type	model_seed	source_url	locator	notes [UNVERIFIED-TERMS]
 access control point	element	fi	FI	kulunvalvontapiste	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS] kulunvalvonta appears in ESKE p31 (kulunvalvontalaitteet) but not this compound
 access control reader	element	fi	FI	kulunvalvontalukija	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS]
 door	element	fi	FI	ovi	TRANSLATION	code_term	instrument	https://www.finlex.fi/api/media/statute/61314/mainPdf/main.pdf	§ 4 Ovet	
@@ -2414,7 +2409,6 @@ surface firmness and stability	parameter	fr	FR,BE,CH,CA,EU,ISO	fermeté et stabi
 stair flight length	parameter	fr	FR,BE,CH,CA,EU,ISO	longueur de la volée d'escalier	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS] 'volée' attested in A art. 2 and art. 7-1.
 protrusion	parameter	fr	FR,BE,CH,CA,EU,ISO	saillie	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS]
 protrusion	parameter	fr	CA	projection	TRANSLATION	regional_variant	other_source	https://www.gatineau.ca/docs/guichet_municipal/accessibilite_universelle/habitation_residentielle/12.pdf	fiche-conseils 12, 1. Corridors communs	Text: 'Une projection de 100 mm est permise dans le corridor pour les objets en saillie'. Source: Quebec municipal accessibility guide citing the Code de construction du Quebec 3.8; not the code text itself. [cited URL not in the agent's logged retrievals; kept only if the re-check finds the form]
-concept_en	type	it	jurisdictions	form	alias_type	usage_type	model_seed	source_url	locator	notes [UNVERIFIED-TERMS]
 access control point	element	it	IT,CH	varco di controllo degli accessi	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS] DPR art. 9 comma 4 usa 'varchi di accesso con selezione del traffico pedonale'
 access control reader	element	it	IT,CH	lettore di controllo accessi	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS]
 door	element	it	IT,CH	porta	TRANSLATION	code_term	instrument	https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm	punto 8.1.1 Porte	
@@ -2876,7 +2870,6 @@ surface firmness and stability	parameter	it	IT,CH	compattezza e stabilità della
 stair flight length	parameter	it	IT,CH	lunghezza della rampa di scale	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS] DM 236/1989 punto 4.1.10 comma 2: 'la lunghezza delle rampe deve essere contenuta'
 co-design with disabled people	method	it	IT,CH	co-progettazione con persone con disabilità	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS]
 wayfinding walk-through audit	method	it	IT,CH	sopralluogo di verifica dell'orientamento (wayfinding)	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS]
-concept_en	type	ja	jurisdictions	form	alias_type	usage_type	model_seed	source_url	locator	notes [UNVERIFIED-TERMS]
 access control point	element	ja	JP	入退室管理ポイント	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS] 通過点を指す説明的な語、定訳は未確認
 access control reader	element	ja	JP	入退室管理用カードリーダー	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS]
 door	element	ja	JP	戸	TRANSLATION	code_term	instrument	https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379	第十九条第２項第二号ロ「戸を設ける場合には、自動的に開閉する構造」	
@@ -3337,7 +3330,6 @@ surface firmness and stability	parameter	ja	JP	表面の硬さと安定性	TRANS
 stair flight length	parameter	ja	JP	一続きの階段の長さ	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS]
 co-design with disabled people	method	ja	JP	当事者参画	TRANSLATION	code_term	other_source	https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf	本文「建築プロジェクトの当事者参画ガイドライン（別冊）」	令和7年版建築設計標準（刊行月が空欄の公開草案）
 wayfinding walk-through audit	method	ja	JP	まち歩き点検	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS] 街路全般の点検手法の通称、移動案内に特化した定訳は未確認
-concept_en	type	ko	jurisdictions	form	alias_type	usage_type	model_seed	source_url	locator	notes [UNVERIFIED-TERMS]
 access control point	element	ko	KR	출입통제 지점	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS]
 access control reader	element	ko	KR	출입통제 카드리더기	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS]
 door	element	ko	KR	문	TRANSLATION	code_term	instrument	https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009	시행규칙 별표 1 제6호 (장애인등의 출입이 가능한 출입구(문))	
@@ -3797,7 +3789,6 @@ surface firmness and stability	parameter	ko	KR	표면의 견고성과 안정성	
 stair flight length	parameter	ko	KR	계단 구간 길이	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS]
 co-design with disabled people	method	ko	KR	장애인 참여 설계	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS]
 wayfinding walk-through audit	method	ko	KR	길찾기 현장 점검	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS]
-concept_en	type	nl	jurisdictions	form	alias_type	usage_type	model_seed	source_url	locator	notes [UNVERIFIED-TERMS]
 access control point	element	nl	NL,BE	toegangscontrolepunt	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS] low confidence
 access control reader	element	nl	NL,BE	badgelezer	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS] also kaartlezer
 door	element	nl	NL,BE	deur	TRANSLATION	code_term	other_source	https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf	4 Deuren (section heading)	BE: COD art. 22 'toegangsdeur', 'deurblad'
@@ -4251,7 +4242,6 @@ surface firmness and stability	parameter	nl	NL,BE	vastheid en stabiliteit van he
 stair flight length	parameter	nl	NL,BE	lengte van de trapvlucht	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS]
 co-design with disabled people	method	nl	NL,BE	co-ontwerp met mensen met een beperking	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS]
 wayfinding walk-through audit	method	nl	NL,BE	bewegwijzeringsaudit met rondgang	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS]
-concept_en	type	no	jurisdictions	form	alias_type	usage_type	model_seed	source_url	locator	notes [UNVERIFIED-TERMS]
 access control point	element	no	NO	adgangskontrollpunkt	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS]
 access control reader	element	no	NO	kortleser	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS]
 door	element	no	NO	dør	TRANSLATION	code_term	instrument	https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/iii/12-13	§ 12-13 heading and første ledd: Dør, port og lignende skal være lett å se og bruke	
@@ -5631,7 +5621,6 @@ surface firmness and stability	parameter	sv	SE,FI,EU	ytans fasthet och stabilite
 stair flight length	parameter	sv	SE,FI,EU	trapploppets längd	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS]; usage_type provisional
 co-design with disabled people	method	sv	SE,FI,EU	samskapande med personer med funktionsnedsättning	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS]; usage_type provisional
 wayfinding walk-through audit	method	sv	SE,FI,EU	vandring för granskning av orienterbarhet	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS]; usage_type provisional
-concept_en	type	zh	jurisdictions	form	alias_type	usage_type	model_seed	source_url	locator	notes [UNVERIFIED-TERMS]
 access control point	element	zh	CN,SG	门禁点	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS] Simplified (CN, SG)
 access control point	element	zh	TW	門禁點	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
 access control reader	element	zh	CN,SG	门禁读卡器	TRANSLATION	colloquial	model_seed			[UNVERIFIED-TERMS] Simplified (CN, SG)
