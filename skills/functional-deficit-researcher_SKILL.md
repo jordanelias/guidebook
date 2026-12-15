@@ -11,7 +11,7 @@ description: >
   functional task]", "search by function not population", "ICF search". CHECK before / LOG after
   every run. Runs AFTER multilingual-research top-down pass is COMPLETE for target slugs.
 ---
-> **SQLite integration (C2 overhaul 2026-05-05):** All slug lookups use `python3 scripts/db.py coverage {slug}` instead of reading SQLite slugs table. Citation mining tracking uses `db.py is-mined` / `log-mining`. Gap register operations use SQLite gaps table. Evidence sources added to evidence_sources SQLite table.
+> **SQLite integration (C2 overhaul 2026-05-05):** All slug lookups use `python3 scripts/db.py coverage --slug {slug}` instead of reading SQLite slugs table. Citation mining tracking uses `db.py is-mined` / `log-mining`. Gap register operations use SQLite gaps table. Evidence sources added to evidence_sources SQLite table.
 
 
 **Model:** Sonnet-class (search, scenario execution) · Opus-class or above (synthesis, NOVEL/REFINES classification)

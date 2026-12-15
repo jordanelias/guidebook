@@ -5,12 +5,9 @@
 # must CHOOSE to read prose, and attention degrades as context fills. A hook fires on
 # every session regardless of what anyone read or remembers.
 #
-# WHAT IT PREVENTS, measured on origin/main at d6ef7e9 on 2026-08-25:
-#   without pydantic:  5 BLOCKING failures, 10 advisory   -> RESULT: FAIL
-#   with pydantic:     0 blocking,           4 advisory   -> PASS, 50 green
-# The five were validate_schema, validate_evidence_state, audit_adversarial_use,
-# decision_capture and doctrine_recheck -- the entire governance battery. A session
-# without them sees a red repository it did not break, and CLAUDE.md tells it to
+# WHAT IT PREVENTS: without pydantic the whole governance battery fails on untouched
+# main (measured 2026-08-25; re-run run_checks.py to see today's figure). A session
+# without pydantic sees a red repository it did not break, and CLAUDE.md tells it to
 # reproduce a red check before assuming it is theirs. That advice INVERTS here: the
 # reproduction succeeds, on main, and the wrong conclusion is available.
 #

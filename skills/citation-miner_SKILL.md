@@ -186,7 +186,6 @@ When citation-miner is invoked directly:
    - Classify evidence tier
    - Check if already in evidence_sources (dedup by DOI, case-insensitive)
    - If new: INSERT into evidence_sources + source_slug_links
-   - discovery_method field: `backward_from:{local_ref_id}`
 
 **Non-DOI sources (grey literature, standards, government/NGO documents — non-English or otherwise):**
 Backward mining is **not blocked by the absence of a DOI**. It requires only the source document itself:
@@ -200,7 +199,7 @@ Backward mining is **not blocked by the absence of a DOI**. It requires only the
 ### Forward Mining (cited by)
 1. Semantic Scholar Graph API `citations` endpoint for the anchor's DOI (preferred — see §0). Scholar Gateway `semanticSearch` is not a substitute (topical, not citation-graph).
 2. Filter for relevance (§3)
-3. For each relevant citing paper: same protocol as backward, discovery_method: `forward_from:{local_ref_id}`
+3. For each relevant citing paper: same protocol as backward
 4. Non-DOI anchors generally cannot be forward-mined (no index to query "who cites this non-indexed document") — mark `forward` DEFERRED with that reason unless a citing relationship is found incidentally (e.g. a later document in the same domestic literature that names it).
 
 ---
