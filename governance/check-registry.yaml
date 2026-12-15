@@ -407,8 +407,7 @@ checks:
   no_floor: session-scoped — RELABELLED 2026-09-16. This read "empty-by-decision — instrumented
     and examining 0" and both halves were wrong. It examined slug-linked T1-2 sources under the pointer of the day,
     and that count was invisible to the runner until the same change fixed the output line
-    it prints. DERIVE the count, never quote it (rule 7a) -- the figure originally typed
-    here was 4 and is 0 under the current pointer; the SELECT that computes it is in note. The KIND was the more consequential error, because this check is scoped to
+    it prints. DERIVE the count, never quote it (rule 7a). The KIND was the more consequential error, because this check is scoped to
     LATEST-RESEARCH, so its subject is whatever THAT session admitted, and zero is an honest
     result for a session that admitted nothing. That is why it keeps no_floor while its repo-wide
     sibling citation_mining_backlog_t2 — same script, no --session — was ratcheted to a floor in

@@ -380,11 +380,10 @@ def _append_derived(d, *, artefact, sha, nbytes, source_artefact, kind, purpose,
                     ref_id, content_type, stamp=None):
     """The manifest line for a DERIVED artefact, written in exactly one place.
 
-    There was no manifest writer: fetch(), derive(), record_file() and
-    reconstruct_manifest() each assembled the dict by hand, and they had already drifted
-    -- reconstruct_manifest emits no ref_id, status or content_type; fetch emits no
-    `derived`. Four writers against one reader (_manifest_records) is the shape that lets
-    a new field reach three lines out of four. This collapses the two derived writers;
+    There was no manifest writer: fetch(), derive() and record_file() each assembled the
+    dict by hand, and they had already drifted -- fetch emits no `derived`. Several
+    writers against one reader (_manifest_records) is the shape that lets a new field
+    reach some lines and not others. This collapses the two derived writers;
     fetch() keeps its own because it carries HTTP facts (exit, status) that no derivation
     has, and merging those branches would cost the promise its docstring makes.
     """
@@ -525,7 +524,7 @@ def _failure_reason(rec):
 
 
 # Locator columns a source may carry INSTEAD of a DOI, in the order they are tried
-# against the manifest. REF-00978 -- the corpus's only Co-1 source, whose warrant
+# against the manifest. REF-00978 -- then the corpus's only Co-1 source, whose warrant
 # CLAUDE.md 6 calls "the worst failure available here" -- has no DOI at all: it is a
 # PDF URL. Until 2026-09-10 verify_authors() selected `WHERE COALESCE(doi,'') <> ''`,
 # so that row was filtered out BEFORE the loop and never reached the `unlogged` list
@@ -561,7 +560,7 @@ _BIBLIO_FIELDS = (
     # payload (print and electronic); the first is compared, so a stored second value reads as a mismatch
     # to be looked at, never as a silent pass.
     ("isbn",           lambda m: next((v for v in (m.get("ISBN") or []) if v), None)),
-    # ADDED 2026-11-15 (T-027 critic): Crossref's `original-title` is the work's title in its own language; ten logged
+    # ADDED 2026-11-15 (T-027 critic): Crossref's `original-title` is the work's title in its own language; some logged
     # payloads carry one. The first is compared, as for isbn.
     ("original_title", lambda m: next((v for v in (m.get("original-title") or []) if v), None)),
     ("issn",           lambda m: next((v for v in (m.get("ISSN") or []) if v), None)),
@@ -603,7 +602,7 @@ _TAG = re.compile(r"<[^>]{0,200}>")
 #
 # That is the 2026-08-19 fabrication passing the check built to stop it (CLAUDE.md
 # §5(c)), for every source in Japanese, Chinese, Korean, Arabic, Hindi or Bengali --
-# six of the nineteen languages skills/multilingual-research_SKILL.md obliges. The
+# six of the languages `lang_jur_map` lists (count them: SELECT COUNT(DISTINCT language) FROM lang_jur_map). The
 # check did not merely weaken outside Latin script; it examined nothing and said PASS,
 # which is §5(a) in the one place the project cannot afford it.
 # ---------------------------------------------------------------------------
@@ -1470,8 +1469,8 @@ def check_surfaced_in(exec_id, surfaced_in, surfaced_quote, locator, conn=None):
     row. Left unset, this opens and closes its OWN connection, on purpose: a WRITER
     (db.py) must never verify a claim against the very transaction that is about to
     make it (dbcore.py's own docstring: "a writer that verifies itself verifies
-    nothing"), the same reason `verify_authors` and `backfill` above open their own
-    connections instead of sharing a caller's.
+    nothing"), the same reason `verify_authors` above opens its own
+    connection instead of sharing a caller's.
     """
     dbcore = dbcore_module()
     surfaced_in = (surfaced_in or "").strip()
@@ -2446,118 +2445,12 @@ def verify_corpus():
     return 1 if crossed or any(v for *_, v in absent) or nolog or not n_logged else 0
 
 
-def backfill(session, sleep=1.0):
-    """Log payloads for a session's existing DOI-bearing sources.
-
-    Honest about what this is: a retrieval made NOW, not a recovery of what the
-    authoring session received. Marked as such in the manifest so it is never
-    mistaken for contemporaneous evidence.
-    """
-    import time
-    cx = sqlite3.connect(f"file:{DB_PATH}?mode=ro", uri=True)
-    rows = cx.execute("SELECT ref_id, doi FROM evidence_sources "
-                      "WHERE COALESCE(doi,'') <> '' ORDER BY ref_id").fetchall()
-    for ref_id, doi in rows:
-        fetch(f"https://api.crossref.org/works/{doi}", session,
-              purpose=f"BACKFILL (not contemporaneous) crossref metadata for {ref_id}")
-        print(f"  logged {ref_id}  {doi}")
-        time.sleep(sleep)
-    return 0
-
-
-def reconstruct_manifest(session):
-    """Build a manifest for payloads that are on disk with no manifest line.
-
-    WHY THIS EXISTS, AND WHY backfill() CANNOT DO IT. backfill() iterates
-    `evidence_sources WHERE doi <> ''` and re-fetches. That input is exactly what a
-    retraction deletes, so a session whose evidence was retracted can never be
-    reconstructed by it -- measured 2026-09-02 on the 2026-09-01 circulation batch:
-    58 payload files on disk, evidence_sources at 0 rows, backfill exiting 0 in
-    silence having logged nothing. And _logged_payloads() returns {} without a
-    manifest, so those files are invisible to --verify-authors: the anti-fabrication
-    check cannot see the very artefacts written to defeat fabrication.
-
-    WHAT THIS IS, STATED SO IT CANNOT BE MISREAD. Every line it writes carries
-    `"reconstructed": true`. The URL is derived from the DOI INSIDE each payload,
-    never from its filename -- a filename is a claim by whoever named it, the
-    payload's own message.DOI is the retrieved bytes speaking. `retrieved_at` is the
-    file mtime, which is when the file was written and not necessarily when the
-    request was made.
-
-    THE PROVENANCE HALF IS WEAKER THAN A CONTEMPORANEOUS LINE AND MUST NOT BE
-    TREATED AS EQUAL. sha256 here verifies the file against itself, which proves
-    nothing about what a server sent. What this DOES restore is the half that caught
-    the 2026-08-19 fabrication: the content check, stored author rows against the
-    author array in the payload the session actually held. That check is real
-    whether the manifest line was written at fetch time or reconstructed after.
-    """
-    session = _session_stem(session)
-    d = LOG_ROOT / session
-    if not d.is_dir():
-        print(f"  no retrieval log directory for {session!r}")
-        print("  EXAMINED: 0")
-        return 1
-    man = d / "manifest.jsonl"
-    known = set()
-    if man.exists():
-        for line in man.read_text(encoding="utf-8").splitlines():
-            if line.strip():
-                known.add(json.loads(line).get("artefact"))
-    written = skipped = 0
-    lines = []
-    for f in sorted(d.iterdir()):
-        if not f.is_file() or f.name == "manifest.jsonl" or f.name in known:
-            continue
-        raw = f.read_text(encoding="utf-8", errors="replace")
-        try:
-            doc = json.loads(raw)
-        except Exception:
-            skipped += 1          # not JSON: a PDF, a .doc, an HTML error page
-            continue
-        msg = doc.get("message") if isinstance(doc, dict) else None
-        doi = msg.get("DOI") if isinstance(msg, dict) else None
-        if not doi:
-            skipped += 1          # JSON, but not a single-work Crossref payload
-            continue
-        lines.append(json.dumps({
-            "retrieved_at": datetime.fromtimestamp(
-                f.stat().st_mtime, tz=timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-            "url": f"https://api.crossref.org/works/{doi}",
-            "purpose": ("RECONSTRUCTED 2026-09-02 from a payload already on disk. NOT a "
-                        "contemporaneous fetch record: the URL is derived from the payload's "
-                        "own message.DOI, retrieved_at is the file mtime, and sha256 hashes "
-                        "the stored file rather than a server response. Restores the CONTENT "
-                        "check only."),
-            "sha256": hashlib.sha256(raw.encode("utf-8")).hexdigest(),
-            "bytes": len(raw), "exit": 0, "artefact": f.name,
-            # No `status` key. This line was never produced by fetch() reading curl's
-            # -w output -- there is no HTTP status to report, and "200" would be a
-            # fabrication of exactly the kind this module exists to catch. `exit: 0`
-            # is kept as a literal true fact (the file read cleanly), not a stand-in
-            # for a status this path never observed. `_failed_retrievals()` reads a
-            # missing `status` as unknown, never as failed, for the same reason.
-            "reconstructed": True,
-        }, ensure_ascii=False))
-        written += 1
-    if lines:
-        with open(man, "a", encoding="utf-8") as fh:
-            fh.write("\n".join(lines) + "\n")
-    print(f"  reconstructed {written} manifest line(s); skipped {skipped} "
-          f"non-Crossref file(s) (PDF/doc/HTML/query results carry no single message.DOI)")
-    print(f"  EXAMINED: {written + skipped}")
-    return 0
-
-
 def main():
     p = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     p.add_argument("--session")
     p.add_argument("--verify-authors", action="store_true")
     p.add_argument("--all-sessions", action="store_true",
                    help="with --verify-authors: every source against every session's retrievals (no --session)")
-    p.add_argument("--backfill", action="store_true")
-    p.add_argument("--reconstruct-manifest", action="store_true",
-                   help="rebuild manifest lines for payloads already on disk; "
-                        "marks every line reconstructed=true")
     # A COMMITTED ROUTE TO derive(). Without one, the only way to write a derived artefact
     # was an ad-hoc script outside the repository -- so the next session meeting a damaged
     # scan finds no sanctioned path and reaches for fetch() with a pretend URL, the one
@@ -2587,13 +2480,9 @@ def main():
         print(f"  {out}")
         print(f"EXAMINED: 1 derivation from {a.source_artefact}")
         sys.exit(0)
-    if a.reconstruct_manifest:
-        sys.exit(reconstruct_manifest(a.session))
-    if a.backfill:
-        sys.exit(backfill(a.session))
     if a.verify_authors:
         sys.exit(verify_authors(a.session))
-    p.error("choose --verify-authors, --backfill or --reconstruct-manifest")
+    p.error("choose --verify-authors or --derive")
 
 
 if __name__ == "__main__":
