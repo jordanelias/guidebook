@@ -10262,3 +10262,22 @@ Readings, each the recorder's and unratified:
 CONDITION: any session putting a question to the owner, or listing work, about a jurisdiction outside the priority set.
 ACTION: Do not surface a scoped-out country in a question, a work list or a page; log what is delegated.
 DATE: 2026-12-15 — owner statement, in session.
+
+
+## Owner statements 2026-12-15 (eighth) — the site is to be organised and rendered three ways, and every specification item sorts under any of them
+
+Given in the same session, in two messages. Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> Eventually the website should be able to organize and render in three manners: by category of specification and then specification item, by building typology and room, and by project phase (schematic, design development, tender, etc)
+> All specification items, then, can be sorted according to any of the three manners
+
+Readings, each the recorder's and unratified:
+1. **Three orderings of one body of items, not three bodies.** (a) category of specification, then specification item; (b) building typology, then room; (c) project phase (schematic design, design development, tender, and so on, as the owner's list leaves open). The second message makes the relation total: each specification item has a place under all three, so none of the three is a subset or a section of the book.
+2. **(a) is already ruled.** "Category" and "item" are the 2026-12-07 senses in `governance/glossary.md` (the category over items; an item is the page subject, "ramps are an item that can be found under the circulation category"; `terms.domain` holds the topic areas). Nothing here changes them.
+3. **(b) and (c) have no data.** Derived 2026-12-15 (re-run, do not trust): `rooms` is a 17-row list loaded 2026-08-02 with `category`, `description` and `notes` all NULL, no building typology and no read by any live view; no table holds a project phase vocabulary; neither `base_parameters` nor `specifications` carries a key to a room, a typology or a phase. Command: `python3 -c "import sqlite3;c=sqlite3.connect('file:data/guidebook.db?mode=ro',uri=True);print(c.execute('select count(*),count(category) from rooms').fetchone())"`.
+4. **"Eventually" is not now.** Nothing is built on this entry. When it is taken up, the sort keys follow the ruled schema shape: one value per cell, a link table unless it is more error-prone (2026-11-06), derived and never a hand-kept list (`CLAUDE.md` rule 8), the pages read from the database (2026-08-27; "do not rely on artifacts for rendering the site"). A typology, a room list and a phase list are vocabularies; whether an item belongs to a room, a typology or a phase is a finding that must come from evidence or from a recorded adjudication, never from a container that predisposes it (guide T10).
+5. [ASSUMPTION: "specification item" is the glossary's item, the page subject, and not the retired item layer — basis: the owner's own category-then-item order matches the 2026-12-07 worked example.]
+6. Not settled by either message, and not put to him now (guide T14): whether an item may sit under several rooms or phases at once (a ramp serves an entry and a corridor; a dimension is checked at more than one phase); whether the three views are chosen by the reader or fixed per page.
+CONDITION: any session proposing a navigation, an index, a table of typologies, rooms or phases, a sort key on `specifications` or `base_parameters`, or reading the `rooms` table.
+ACTION: Build nothing now. When taken up: a tooling-only PR first (`CLAUDE.md` rule 10), each sort key a typed column or link table, vocabularies proposed by an Opus-class adjudication for the owner's vetting (delegation 2026-11-12), and item-by-room, item-by-typology and item-by-phase rows written by judgment, with the warrant recorded.
+DATE: 2026-12-15 — owner statements, in session.
