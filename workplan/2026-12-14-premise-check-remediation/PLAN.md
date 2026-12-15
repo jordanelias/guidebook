@@ -19,7 +19,7 @@ Classes: **T** tooling · **D** data repair by migration · **P** prose · **B**
 | F06 | pipeline | Ramp gradient × mobility refused | engine raises `OpenQuestion` naming OD-92/99/100 | GUIDE §2b, §4: delegated, leaning (a); not the owner's | B |
 | F07 | specification | `v_best_practice` passes value-less rows | cause is F01; OR-2's empty headline stays | OR-2 | X |
 | F08 | specification | `--trigger-tier` asserts a strength | `raise_determination_gate`: only without a source; caps, never raises | deliberate | X |
-| F09 | evidence/render | Current `translated` rows carry the English of another extraction (offset ≈117, renumbering merge 7c1bdeea, a missed rule-4 sweep) | `db.translation_sha256(dbcore.read_cell(...)[0])` vs `source_sha256` per current row → every mismatch `translated`, none `reviewed`; `translation_pointer_audit.py` already FAILs them (advisory, red on main) | `CLAUDE.md` three things (2); OD-30 (GUIDE §2d); rule 4 | D |
+| F09 | **FIXED by PR #266 (merged 2026-12-14; `scripts/audit/translation_pointer_audit.py` now PASSES, every current translation resolves).** Class X. Original finding: | evidence/render | Current `translated` rows carry the English of another extraction (offset ≈117, renumbering merge 7c1bdeea, a missed rule-4 sweep) | `db.translation_sha256(dbcore.read_cell(...)[0])` vs `source_sha256` per current row → every mismatch `translated`, none `reviewed`; `translation_pointer_audit.py` already FAILs them (advisory, red on main) | `CLAUDE.md` three things (2); OD-30 (GUIDE §2d); rule 4 | D |
 | F10 | judgment | A non-English figure governs before any English exists | `grep -c translation scripts/assess/assess_cell.py` → 0; live non-English figures without a current translation: join `source_value_extractions`→`evidence_sources.lang_detected`→`translations` (hash-matched) | 2026-11-20 PS:8139; 2026-12-14 PS:9983; ledger "(fourth)" second correction and ACTION (3) | T |
 | F11 | judgment | A non-English source's qualitative `claimed_value` is English the passage does not contain | `Q("…claim_type='qualitative' and claimed_value is not null and instr(claim_text, claimed_value)=0")`, restricted to non-English `lang_detected` → confirmed (ja, nl, sv, es, fr) | `CLAUDE.md` three things (2): "never English into `claimed_value`" | T |
 | F12 | judgment | English sources' rows hold paraphrases | same query | run-pipeline §7 Voice quotes the source's sentence | X |
@@ -165,11 +165,11 @@ next number at its turn. `--selftest` after a rename (B2, F); the diff-scoped ga
 
 | Batch | Items | How |
 |---|---|---|
-| D1 | F09 | **Superseded by PR #266** (open, data-only, from another session: it re-points the 40 `translations.source_row_key` values by hash, 25 single matches and 15 twins resolved by offset; its branch is stale against main and conflicts on the database blob, so it is that session's to refresh). Do not build D1. When #266 merges, re-derive the F09 command and expect none, then PR-3 promotes the audit. Original plan: | `review-translation --verdict rejected` each mismatched current row (an Opus instance other than its translator; reason names the extraction its hash matches), then `request-translation` for that cell and for the cell its text actually translates where none is open. Re-derive the set with the F09 command; nothing is edited |
+| D1 | F09 | **Done by PR #266; not built here.** Re-derived after #266 merged: the pointer audit passes. |
 | D2 | F16, F17, F22, F25, F56, F63 | Under batch 0's resolution: REF-01084 by `amend-source --field evidence_type` with the adjudication recorded; REF-01009 contributors by `correct-source --contributor` from its payload; the four titles by `correct-source --field` from their payloads (or a recorded reason where the bytes name it otherwise); `supersede-source` REF-01026 → REF-01032 (the official gazette) after reading both payloads; `lang_detected` normalised and the NULL rows set from their bytes; jurisdiction names checked against the M49 payload |
 | D3 | F11's live rows | `amend-extraction --field claimed_value` to the passage's own words, or NULL with reason, for the non-English qualitative rows the F11 query lists |
 
-**PR-3 (tooling, one line each).** Promote `translation_pointer_audit` to `level: blocking` once D1 makes it green
+**PR-3 (tooling, one line each).** Promote `translation_pointer_audit` to `level: blocking` (green since #266 merged)
 (F09: it was the check that could have gone red). After OD-143 is answered, delete `CANDIDATE_TABLES` from
 `jurisdiction_db_vocabulary.py`.
 
@@ -189,3 +189,8 @@ All other questions are applied from the record (GUIDE §4). No OD is minted (ne
 - **Delegated, not the owner's:** OD-92, OD-99, OD-100 (they unblock the ramp-gradient page; the record leans (a)) and
   OD-146's remainder (batch 0). OD-144's second half and OD-152's display half are applied for his vetting on the first
   rendered page.
+
+
+## Currency (2026-12-15)
+
+PR #266 merged. Where this plan and #266 differ, #266 stands (owner, 2026-12-15: the ecosystem clarifications supersede this session). F09/D1 are closed by it. Re-check every other item against main before building.

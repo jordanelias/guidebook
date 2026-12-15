@@ -21,7 +21,7 @@ not change with language; the lens rule (at least one of three) holds.
 
 1. **INVERTED, evidence/judgment.** One `amend-source` call moved statutory code REF-01010 from tier 6 to tier 1; a
    free-text warrant made a source Co-1 with no co-producer row (judgment J3a/J3b).
-2. **DEPARTS, evidence/base (found at render).** Translations point at the wrong rows. Re-checked with the project's own method
+2. **DEPARTS, evidence/base (found at render); FIXED by PR #266 (merged 2026-12-15; the pointer audit now passes).** Translations pointed at the wrong rows. Re-checked with the project's own method
    (`dbcore.read_cell` and `db.py translation_sha256`): every mismatching current row has status `translated`, none is `reviewed`,
    and each stored hash equals the hash of a different extraction's cell. Cause: a merge that renumbered extraction ids
    (commit 7c1bdeea) did not update `translations.source_row_key`, a text pointer with no foreign key: a missed caller sweep
@@ -164,3 +164,8 @@ excluding a contradicted figure; one claim per source counted once; refusing a c
 ## Status
 
 The findings above are to be addressed in a later PR, conditioned on this PR being merged so that the ecosystem (the ledger entries, the rulings guide, the check and the hooks) is updated first (owner, 2026-12-14; ledger "Owner instructions 2026-12-14 (fifth)"). Tooling and research data go in separate PRs (CLAUDE.md rule 10). Findings that wait on an owner question: the value-less answer (the second half of OD-144).
+
+
+## Currency (2026-12-15)
+
+Finding 2 is closed by PR #266. The owner treats the ecosystem clarifications on main as superseding this session where they differ; re-derive any finding against main before acting on it.

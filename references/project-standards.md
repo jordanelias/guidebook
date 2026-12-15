@@ -10106,3 +10106,15 @@ Readings, each the recorder's and unratified:
 CONDITION: any session meeting a PR number that is already merged or closed, or resuming the premise-check remediation.
 ACTION: (1) When given PR numbers that are merged or closed, say so and ask whether a transposition was meant before building on the result. (2) Resume as the SESSION-NOTE says, after #266 merges.
 DATE: 2026-12-14 — owner instructions, in session.
+
+
+## Owner instruction 2026-12-15 — PR #266's currency and the ecosystem clarifications supersede the incorrect session
+
+Given in the same session, after PR #266 merged. Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> #266 has now merged. Ensure that you respect #266 currency as the session was dedicated towards ecosystem clarifications, which I want you to treat as superseding your session
+
+Reading, the recorder's and unratified: where this session's work (`scratchpad/123452ba-c155-51b1-a02e-50b204295f90/`, `workplan/2026-12-14-premise-check-remediation/PLAN.md`, the unfinished patch) differs from what #266 and the other ecosystem PRs put on `main`, `main` stands. Done on contact: the translation-pointer finding (F09, batch D1) is closed by #266 and re-derived (the pointer audit passes); the plan, the premise-check report and the session note say so. Every other plan item is re-checked against `main` before it is built.
+CONDITION: any session resuming the premise-check remediation or reading the 2026-12-14 session record.
+ACTION: (1) Treat `main` as current. (2) Re-derive a finding before acting on it. (3) Reapply the saved patch only item by item.
+DATE: 2026-12-15 — owner instruction, in session.

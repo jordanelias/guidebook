@@ -22,3 +22,5 @@ admissions (data, owed after the tooling PR); OD-97 (grey-only answers) and OD-9
 
 **Next, in the owner's order (2026-12-14):** wait for #266 to merge; merge main into the branch; re-derive plan item F09 (expect
 none); reapply and re-read the patch item by item; build PR-1; then the data PR.
+
+**Update 2026-12-15:** PR #266 merged; main merged into this branch; `translation_pointer_audit` passes (158 examined). The owner: "Ensure that you respect #266 currency as the session was dedicated towards ecosystem clarifications, which I want you to treat as superseding your session". Where this session and main differ, main stands.
