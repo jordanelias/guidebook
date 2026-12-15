@@ -830,10 +830,9 @@ def unit_refusal(unit):
     word among others (`ratio max`; the word alone, or inside `m/min`, is a unit); a parenthesis other than a
     one-capital weighting suffix (`dB(A)`, `dB (A)`).
 
-    THE RESIDUAL, plainly: a sentence-like unit with none of these passes (`ratio where steep`). `base_units` (T-030)
-    holds the units whose scale the engine knows, not every unit a source may state (`dB(A)`, `lux`, `points`), so
-    asking it here would refuse them; telling a unit from a sentence by its words still needs a list of units no one
-    keeps, and this screen stays structural."""
+    THE RESIDUAL, plainly: a sentence-like unit with none of these passes this screen (`ratio where steep`). Since
+    premise check F27 the writers (db.py add-extraction, amend-extraction) also refuse a unit that is not a row of
+    `base_units`, after this screen, which stays structural so that its refusal can name where the condition goes."""
     u = (unit or "").strip()
     if not u:
         return None
@@ -879,8 +878,10 @@ def figure_refusal(conn, value, unit, comparator, claim_type):
         if ":" in v and not family:
             return (f"the engine reads an a:b figure only under {ratios} (rise over HORIZONTAL run, a "
                     f"gradient). For another ratio, write the single number when the second term is 1 "
-                    f"(4.5:1 -> 4.5, the ratio's name in the unit, e.g. 'contrast ratio'); otherwise put "
-                    f"each term in its own row")
+                    f"(4.5:1 -> 4.5, under the row of base_units for that ratio's scale); otherwise put "
+                    f"each term in its own row. Where base_units has no row for that scale (a luminance contrast, "
+                    f"say), no verb writes base_units: file the figure as a gap with `db.py add-gap` until a "
+                    f"tooling PR adds the unit")
         if claim_type == "range":
             return "write a range as 'a to b' (e.g. '0 to 4.8')"
         if not re.search(r"\d", v):

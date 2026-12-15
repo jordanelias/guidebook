@@ -28,3 +28,19 @@ Rules for the work:
 
 Reply (≤ 300 words): per item: built / refused (why) / already fixed; the files changed; for each test the red-then-green
 result; any caller you found by sweep and changed; anything you could not do or verify.
+
+## Rebuild addendum, 2026-12-15 (owner: "Yes, rebuild PR-1 now")
+
+- The earlier attempt was stopped; its changes are saved as a DRAFT patch at
+  `scratchpad/123452ba-c155-51b1-a02e-50b204295f90/unfinished-pr1/` (`unfinished-pr1-tracked.patch`, and batch A's draft migration).
+  It is unreviewed and was never tested as a whole. You may read it and reuse a hunk (`git apply --include=<path>` or by hand)
+  only after you have re-read the hunk against the plan item and the current code. Do not trust it.
+- `RECHECK-1.md`, `RECHECK-2.md`, `RECHECK-3.md` here re-derived every item on current main (after PR #266). Where they say the
+  plan's change must change, they win. Read the rows of your items first.
+- New owner rulings since the plan: OD-96 answered (a code-only answer is `stated`, at its tier's marker); OD-143 answered (the
+  countries named in its ledger entry admitted and scoped out: a data item for the data PR, not yours); the delegated resolution of OD-146's remainder
+  is in the ledger (its own check is pending, so build F14's Co-1 refusal only as that resolution states it). `main` stands where
+  this session's records differ from it (owner, 2026-12-15).
+- The branch is `claude/friendly-goodall-x10bb7`, equal to main plus session records. Leave your work uncommitted in the tree for
+  the orchestrator to review; a migration you add is also applied to `data/guidebook.db` by `migrate_db.py` (verify first with
+  `--rebuild`). Run `git status` before you start: another batch may be editing other files at the same time.

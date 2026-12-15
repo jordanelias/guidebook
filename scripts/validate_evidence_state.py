@@ -182,10 +182,6 @@ def _jlist(val):
     return v if isinstance(v, list) else ["<not-a-json-array>"]
 
 
-def _bad_json(lst) -> bool:
-    return any(isinstance(x, str) and x.startswith("<") and x.endswith(">") for x in lst)
-
-
 def _ref_tiers(conn, ref_ids):
     """Look up evidence_sources.tier for a list of ref_ids. Returns {ref_id: tier}."""
     if not ref_ids:
@@ -228,9 +224,9 @@ def validate_cell_states_db(conn, gap_ids: set):
     - anti-hallucination: stated/provisional cells must cite governing_refs (non-empty,
       well-formed JSON array) -- a determination cannot exist without the sources that
       establish it.
-    - code_floor_only cells (Tier-6-only evidence, best-practices-assessment-system.md
-      §3's hard rule) can never be 'stated'.
-    - Tier-3-alone (single_axis convergence, all clinical_sources resolve to tier=3)
+    - (retired 2026-12-14) code_floor_only / regulatory_stratum_only cells may be
+      'stated': owner answer 2026-12-14 (seventh), OD-96, "Code-only answer is stated."
+    - Tier-3-alone (single_axis convergence, all `clinical` junction refs resolve to tier=3)
       cannot be 'stated' -- tier-system.md's "rarely the sole basis" characterization
       of Tier 3.
     """
@@ -276,12 +272,9 @@ def validate_cell_states_db(conn, gap_ids: set):
         elif state == "stated":
             if conv_id is None:
                 errors.append(f"{tag}: state 'stated' requires a convergence assessment (≥1 source axis, §2.2)")
-            if code_floor_only:
-                errors.append(f"{tag}: state 'stated' but code_floor_only=1 — a Tier-6-only "
-                               f"cell can never be 'stated' (best-practices-assessment-system.md §3)")
-            if rso == 1 or (tier_basis or "").endswith("(regulatory_stratum_only)"):
-                errors.append(f"{tag}: state 'stated' but the cell is regulatory-stratum-only "
-                               f"(T4-6 basis) — never 'stated' (G1b, unification DR ACCEPTED)")
+            # A code-only (T4-T6) cell may be `stated` (owner 2026-12-14 (seventh), OD-96: "Code-only answer is
+            # stated."), superseding the G1b rule this validator enforced; its weaker grade is its marker, which the
+            # row's CHECK keeps off ● while it is regulation-only.
 
         # anti-hallucination gate (DR-2026-07-12-evidence-cell-state-schema-reconciliation.md):
         # stated/provisional cells must cite the sources that establish them
@@ -323,9 +316,8 @@ def validate_cell_states_db(conn, gap_ids: set):
 def _conv_roles(conn) -> dict:
     """{convergence_id: {role: [ref_id, ...]}} from the junction migration 093 created.
 
-    ONE access path for one fact. The arrays on `convergence_assessment` are frozen
-    history (rule 5's "NULL forward"): a row written after 093 carries NULL in all five,
-    so a reader still parsing them sees [] and its gate stops firing without going red.
+    ONE access path for one fact: the junction is the only home of a convergence's sources
+    (migration 175 dropped the five JSON array columns that once held a copy).
     """
     out: dict = {}
     for cid, role, ref in conn.execute(
@@ -338,15 +330,14 @@ def validate_convergence_db(conn):
     """Validate convergence_assessment rows against §3.2 + the §1.7 directness
     conditioning. Returns (errors, n)."""
     errors = []
-    cols = ("convergence_id,status,clinical_sources,co1_sources,co2_sources,"
-            "down_weighted_sources,discounted_sources,rationale,synthesis_approach")
+    cols = "convergence_id,status,rationale,synthesis_approach"
     n = 0
     # READER-RETIRE, step 3 of migration 093's sequence. The source sets come from
     # `convergence_sources`, where every ref_id is a foreign key into evidence_sources and
     # the weighing is a CHECK-constrained column, instead of from five JSON strings that
     # nothing could validate. Read once and grouped, rather than a query per row.
     _roles = _conv_roles(conn)
-    for (cid, status, j_clinical, j_co1, j_co2, j_downw, j_disc, rationale, synth) in \
+    for (cid, status, rationale, synth) in \
             conn.execute(f"SELECT {cols} FROM convergence_assessment"):
         n += 1
         tag = f"convergence {cid}"
@@ -372,17 +363,7 @@ def validate_convergence_db(conn):
         # directness consistency (§1.7): a discounted source cannot also anchor the claim
         overlap = set(disc) & anchoring
         if overlap:
-            errors.append(f"{tag}: discounted_sources also listed as anchoring: {sorted(overlap)}")
-        # The five arrays are FROZEN HISTORY, not a second live copy (rule 5's "NULL
-        # forward"): rows written before migration 093 still carry them and are still
-        # checked for well-formedness here, because seven committed data migrations wrote
-        # them and a rebuild reproduces exactly that. A row written after 093 carries NULL
-        # in all five and is validated entirely from the junction above.
-        for name, raw in (("clinical_sources", j_clinical), ("co1_sources", j_co1),
-                          ("co2_sources", j_co2), ("down_weighted_sources", j_downw),
-                          ("discounted_sources", j_disc)):
-            if raw is not None and _bad_json(_jlist(raw)):
-                errors.append(f"{tag}: {name} is not a valid JSON array")
+            errors.append(f"{tag}: a source in the 'discounted' role also anchors (convergence_sources): {sorted(overlap)}")
     return errors, n
 
 

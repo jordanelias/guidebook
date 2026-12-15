@@ -21,7 +21,6 @@ fails = []
 
 
 sys.path.insert(0, HERE)
-from _baseline_ddl import ddl_for  # noqa: E402
 from schemas.enums import EvidenceMarker  # noqa: E402
 
 M = EvidenceMarker.FULL.value   # a live stated or provisional row must carry a marker (migration 116)
@@ -62,7 +61,9 @@ def schema_ddl():
         # now. A fixture without it builds a schema the validator cannot query at all.
         # `specification_source_links` 2026-09-21: the anti-hallucination gate reads the
         # junction now, not `specifications.governing_refs`. A fixture is a caller.
-        "  OR name IN ('base_parameters','base_icf','access_needs',"
+        # `convergence_assessment` 2026-12-15: migration 175 dropped its five JSON source arrays (F54); the
+        # baseline still holds them, so the table is read live.
+        "  OR name IN ('base_parameters','base_icf','access_needs','convergence_assessment',"
         "              'convergence_sources','specification_source_links'))")]
     con.close()
     if not live:
@@ -70,8 +71,8 @@ def schema_ddl():
               file=sys.stderr)
         sys.exit(1)
     # sqlite_master stores statements WITHOUT a trailing semicolon; executescript needs
-    # them separated. ddl_for() returns baseline text that already carries its own.
-    return [";\n".join(live) + ";\n" + ddl_for("convergence_assessment")]
+    # them separated.
+    return [";\n".join(live) + ";\n"]
 
 
 DDL = schema_ddl()
@@ -187,6 +188,18 @@ def clean(c):
               "VALUES (1,'REF-1','governing')")
 check("clean stated+convergent → 0 errors", run(clean) == [])
 
+# A code-only cell may be stated (owner 2026-12-14 (seventh), OD-96: "Code-only answer is stated."). Red before: the
+# validator refused 'stated' with code_floor_only=1 or regulatory_stratum_only=1.
+check("stated code-only cell (code_floor_only=1, regulatory_stratum_only=1, ○) → 0 errors (OD-96)",
+      run(lambda c: (
+          conv(c, 1, 'single_axis', rationale="regulatory stratum only"),
+          c.execute("INSERT INTO specifications(specification_id,parameter_id,identity_code,state,design_scale,"
+                    "convergence_id,marker,code_floor_only,regulatory_stratum_only,tier_basis) VALUES "
+                    "(1,1,'MOB','stated','population',1,?,1,1,'T6-only(regulatory_stratum_only)')",
+                    (EvidenceMarker.WEAK.value,)),
+          c.execute("INSERT INTO specification_source_links(specification_id,ref_id,role) "
+                    "VALUES (1,'REF-1','governing')"))) == [])
+
 # stated with NO governing source — the anti-hallucination gate. The row below writes no
 # specification_source_links entry, which since the 2026-09-21 retirement is the only way
 # to state one: a row leaves `governing_refs` NULL now, so the JSON cannot answer this.
@@ -240,16 +253,14 @@ check("divergent without rationale/synthesis caught",
 # directness (§1.7): a discounted source also listed as anchoring
 check("discounted source also anchoring caught (§1.7)",
       has(run(lambda c: conv(c, 1, 'convergent', clinical=["REF-1"], co1=["REF-2"],
-                             disc=["REF-1"])), "discounted_sources also listed as anchoring"))
+                             disc=["REF-1"])), "'discounted' role also anchors"))
 
-# malformed JSON column
-check("malformed JSON source list caught",
-      # RAW ON PURPOSE. The malformed-array check now applies ONLY to rows that predate
-      # migration 093 and still carry the arrays; a row written after it has NULL there and
-      # is validated from the junction. So this case must write the array directly -- using
-      # conv() would produce a post-093 row and stop exercising the branch at all.
-      has(run(lambda c: c.execute("INSERT INTO convergence_assessment(convergence_id,status,clinical_sources,co1_sources) "
-                                  "VALUES (1,'convergent','not json','[\"REF-2\"]')")), "not a valid JSON array"))
+# F54: the five JSON source arrays are gone (migration 175; rule 5, one home: convergence_sources). Red before: the
+# validator SELECTed them and died on the live table without them.
+check("the live convergence_assessment has no JSON source arrays, and the validator reads it",
+      not {r[1] for r in fresh().execute("PRAGMA table_info(convergence_assessment)")} & {
+          "clinical_sources", "co1_sources", "co2_sources", "down_weighted_sources", "discounted_sources"}
+      and run(lambda c: conv(c, 1, 'convergent', clinical=["REF-1"], co1=["REF-2"])) == [])
 
 # ── T-004: four checks say how many of the determinations they read are live ─────────────────────────────────
 import shutil  # noqa: E402
@@ -318,7 +329,7 @@ try:
     _f = os.path.join(_tmp4, "f.db")
     shutil.copy(_T004_LIVE, _f)
     _fc = sqlite3.connect(_f)
-    _fc.execute("UPDATE convergence_assessment SET clinical_sources='not json' WHERE convergence_id="
+    _fc.execute("UPDATE convergence_assessment SET status='divergent', rationale=NULL WHERE convergence_id="
                 "(SELECT MIN(convergence_id) FROM convergence_assessment)")
     _fc.commit()
     _fc.close()

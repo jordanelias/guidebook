@@ -18,7 +18,7 @@ description: >
 
 **Model:** Sonnet-class (retrieval/collation) · Opus-class or above (resolution synthesis; a determination's contextual choice per `CLAUDE.md` §6)
 **Input:** Environmental parameter(s) (`base_parameters`), a determination under review, or a room type
-**Keyed on the parameter.** `conflicts.parameter_id` (migration 122) is the key and `add-conflict --parameter-id` is required; the domain label in the matrix below is prose that describes the parameter, not the key. The item layer is deleted (CLAUDE.md §7): treat any `[A-Z]-NN` code as prior-version content, never as a target. Population codes are `base_taxonomy_identity.identity_code`, and `add-conflict` **refuses** a `--pop-a` or `--pop-b` the table lacks, naming the flag you typed (foreign keys, migration 121), `ALL` (a scope marker, not a population) and a blank `--domain`; the pair is unordered and the writer orders it. **The matrix below is prior-version content:** its population descriptors (VIS, DBL, OFS, SENS, NEU, IntD, POTS, MCAS, "fibro") are not identity codes, and most of its domains are not yet `base_parameters` rows. Derive the live codes (`select identity_code, display_name from base_taxonomy_identity`); choose the code whose name and description fit, and where none does, put the proposal to the owner. Never coin a code (OR-17). Which descriptors become codes, and whether the matrix stays as a seed list, is open owner question 1 of the 2026-11-06 round-3 adjudication (`workplan/2026-11-06-run-pipeline-round-3-adjudication.md`).
+**Keyed on the parameter.** `conflicts.parameter_id` (migration 122) is the key and `add-conflict --parameter-id` is required; the domain label in the matrix below is prose that describes the parameter, not the key. The item layer is deleted (CLAUDE.md §7): treat any `[A-Z]-NN` code as prior-version content, never as a target. Each side of a conflict is a group in the three disability lenses (owner ruling 2026-08-28; migration 174): `--identity-a`, `--icf-a`, `--needs-a` and the same with `-b`, at least one per side (`base_taxonomy_identity.identity_code`, `base_icf.icf_code`, `access_needs.need_code`). `add-conflict` **refuses** a code its table lacks, naming the flag you typed, a side that names no group, `ALL` (a scope marker, not a group: name a side not restricted by identity by its ICF code or access need) and a blank `--domain`; the pair is unordered and the writer orders it. **The matrix below is prior-version content:** its population descriptors (VIS, DBL, OFS, SENS, NEU, IntD, POTS, MCAS, "fibro") are not identity codes, and most of its domains are not yet `base_parameters` rows. Derive the live codes (`select identity_code, display_name from base_taxonomy_identity`); choose the code whose name and description fit, and where none does, put the proposal to the owner. Never coin a code (OR-17). Which descriptors become codes, and whether the matrix stays as a seed list, is open owner question 1 of the 2026-11-06 round-3 adjudication (`workplan/2026-11-06-run-pipeline-round-3-adjudication.md`).
 **Output:** Conflict domain matrix + resolution evidence register + unresolved gap flags
 **Chunk ceiling:** ≤3 conflict domains per run
 
@@ -109,11 +109,13 @@ All output goes to the tracking DB via db.py CLI.
 # Get next CONF-ID
 python3 scripts/db.py next-id conflicts
 
-# Log conflict. The writer orders the pair; the id is computed when --conflict-id is omitted.
+# Log conflict. Give at least one lens per side and leave out the ones that do not apply.
+# The writer orders the pair; the id is computed when --conflict-id is omitted.
 python3 scripts/db.py add-conflict \
   --parameter-id [base_parameters.parameter_id, active] \
   --domain [the domain label, prose] \
-  --pop-a [identity_code] --pop-b [identity_code] \
+  --identity-a [identity_code] --icf-a [icf_code] --needs-a [need_code] \
+  --identity-b [identity_code] --icf-b [icf_code] --needs-b [need_code] \
   --status [conflicts.status, from the CHECK: python3 scripts/db.py add-conflict --help] \
   --resolution "[mechanism if resolved]" \
   --evidence "[source citation if resolved]" \
@@ -130,7 +132,7 @@ name. `python3 scripts/db.py conflicts --parameter-id N` reads the key back.
 python3 scripts/db.py add-gap \
   --category CONF \
   --priority P1 \
-  --description "[domain]: [pop_a] vs [pop_b] — [why unresolved, what research is needed]" \
+  --description "[domain]: [side a] vs [side b] — [why unresolved, what research is needed]" \
   --skill cross-population-conflict-mapper \
   --section "parameter [parameter_id]" \
   --session [session stem]
@@ -218,9 +220,10 @@ Known resolution archetypes (apply where evidence supports):
 **Feeds INTO:**
 - the determination run (`scripts/assess/assess_cell.py`), by one typed input only: a parameter's `contested` direction
   (`set-parameter-direction`)
-- SQLite `conflicts` table (all conflicts via `db.py add-conflict`). No code reads it: its reader is the operator at the
-  adversarial pass, and whether the engine should consume it is open owner question 12 of the 2026-11-06 round-3
-  adjudication (`workplan/2026-11-06-run-pipeline-round-3-adjudication.md`)
+- SQLite `conflicts` table (all conflicts via `db.py add-conflict`). No code reads it yet: its reader is the operator at the
+  adversarial pass. The owner has answered that the determination works from syntheses (OD-147, `grep -n -F "Owner
+  answers 2026-12-14 (fourth)" references/project-standards.md`); the engine reading conflicts is a tooling change not
+  built while the table is empty (`run-pipeline` section 5)
 - SQLite `gaps` table (UNRESOLVED only via `db.py add-gap --category CONF`)
 
 **Do NOT write to:**

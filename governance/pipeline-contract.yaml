@@ -95,12 +95,12 @@ stages:
       test_run_pipeline_refusals.py section A6'
     check: null
   re_entry:
-  - id: base-from-research-attested-form
-    from_stage: research
-    when: a form is found in an instrument of a pair, and its alias row names the URL where it was found
-    carrier_table: term_aliases
-    carrier_column: source_url
-    references: TD section 3 boundary B13; REQ-060 (OD-18)
+  - {id: base-from-research-attested-form, from_stage: research, carrier_table: term_aliases, carrier_column: source_url,
+    when: 'a form is found in an instrument of a pair, and its alias row names the URL where it was found',
+    references: 'TD section 3 boundary B13; REQ-060 (OD-18)'}
+  - {id: base-from-judgment-new-concept, from_stage: judgment, carrier_table: term_adjudications, carrier_column: outcome,
+    carrier_value: NAMES-NEW, when: 'an observed phrase is judged to name a concept new to the vocabulary: db.py add-term --from-observation mints the term with its NAMES-NEW adjudication (adjudicate-term never writes NAMES-NEW)',
+    references: 'CLAUDE.md section 6 (harvest concepts at evidence, adjudicate at judgment); run-pipeline section 1 (base is re-entered from stages 3-4); OD-18. Both entries are written one per two or three lines so that the line numbers cited below stay true'}
 - id: research
   anchor: 'PI rule #7 (adversarial-research); rule #8 (PMP); workplan phase B'
   entry:
@@ -298,13 +298,13 @@ stages:
     references: evidence-architecture.md §5; DR-2026-07-12 A2 item 10; the comment on the governing-source
       gate in scripts/validate_evidence_state.py (dbcore.governing_refs)
     check: scripts/validate_evidence_state.py
-  - id: no-regulatory-stratum-stated
+  - id: regulatory-stratum-never-full-marker
     kind: integrity
-    criterion: A parameter-by-disability-lens flagged code_floor_only or regulatory_stratum_only is never `stated`
-      (convergence-not-evidence; DR-2026-07-21 §2.2 — such stay `provisional` and are shown at their marker,
-      tier-system.md §5, per amended I3).
-    references: evidence-architecture.md §5/§6 I3; tier-system.md §3; migration 027
-    check: scripts/validate_evidence_state.py
+    criterion: A parameter-by-disability-lens flagged code_floor_only or regulatory_stratum_only is never shown at ●. It is `stated`
+      at its tier's marker (tier-system.md §5) with the code-derived flag and the convergence-not-evidence caveat (amended I3); owner
+      answer 2026-12-14 (seventh), OD-96, "Code-only answer is stated", superseding DR-2026-07-21 §2.2's `provisional`.
+    references: evidence-architecture.md §5/§6 I3; tier-system.md §3, §5; migration 027; the marker CHECK on `specifications`, enforced at write
+    check: null
   - id: tier3-alone-threshold
     kind: integrity
     criterion: A single-axis cell whose clinical sources are all Tier 3 is `provisional`, not `stated`.

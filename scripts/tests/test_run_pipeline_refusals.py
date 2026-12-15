@@ -101,6 +101,17 @@ from schemas.enums import EvidenceMarker  # noqa: E402
 import db        # noqa: E402
 import dbcore    # noqa: E402
 import retrieval_log  # noqa: E402
+# The module reads GUIDEBOOK_RETRIEVAL_LOG once, at import: imported earlier in the same process (a runner that collects
+# several test files), it still points at the tracked log, and every fixture below would be written into it (PR-1
+# adversarial pass: `retrieval-log/session_fixture/` appeared in the real tree). Pin it to the scratch farm, and stop if
+# it is not there.
+retrieval_log.LOG_ROOT, retrieval_log.DB_PATH = pathlib.Path(FARM), pathlib.Path(DB)
+TRACKED_LOG = REPO / "retrieval-log"
+FIXTURE_DIRS_BEFORE = {p.name for p in TRACKED_LOG.glob("session_fixture*")}
+if pathlib.Path(retrieval_log.LOG_ROOT).resolve() == TRACKED_LOG.resolve() \
+        or not str(pathlib.Path(retrieval_log.LOG_ROOT).resolve()).startswith(str(pathlib.Path(TMP).resolve())):
+    sys.exit(f"REFUSING to run: retrieval_log.LOG_ROOT is {retrieval_log.LOG_ROOT}, not the scratch farm under {TMP}; "
+             f"the fixtures would be written into the tracked retrieval log.")
 from dbcore import Refusal  # noqa: E402
 try:
     import pymupdf  # noqa: E402
@@ -136,6 +147,8 @@ def feature(tid, name, present, what):
 def finish(why=None):
     if why:
         skip("registry", f"{why}: the sections below it need it")
+    _left = sorted({p.name for p in TRACKED_LOG.glob("session_fixture*")} - FIXTURE_DIRS_BEFORE)
+    record("FIX-01", "no fixture folder was written into the tracked retrieval log", not _left, _left)
     con.close()
     n = len(results)
     if all(results):
@@ -825,8 +838,7 @@ NEXT_CON = db._next_con_id(con)                    # read before the first write
 
 def conn_(**over):
     base = {"status": "PENDING", "confidence": "HIGH", "connection_type": "CROSS-PARAMETER",
-            "filed_in": SLUG, "description": "fixture", "source_skill": "connection-discovery",
-            "opus_reviewed": 0}
+            "filed_in": SLUG, "description": "fixture", "source_skill": "connection-discovery"}
     base.update(over)
     return base
 
@@ -1093,6 +1105,12 @@ else:
         _now = c.execute("SELECT scope_status FROM lang_jur_map WHERE language=? AND jurisdiction=?", _pair).fetchone()[0]
         record("T025-04", "set-pair-scope moves one held pair's scope_status and reports the old value",
                err is None and _scope is None and _now == "in-scope" and res["scope_status_was"] is None, (err, _scope, _now))
+        try:   # premise check F35: the warrant is kept in a cell beside the scope it set (OD-155, "Record the reason")
+            _ref = c.execute("SELECT scope_approval_ref FROM lang_jur_map WHERE language=? AND jurisdiction=?", _pair).fetchone()[0]
+        except sqlite3.DatabaseError as exc:
+            _ref = f"{exc}"
+        record("T025-04b", "set-pair-scope stores the owner heading it verified in lang_jur_map.scope_approval_ref",
+               _ref == _OWNER_H, _ref)
         _rs = [refusal(db.set_pair_scope, _pair[0], _pair[1], "in-scope", _OWNER_H, session=S, dry_run=True),
                refusal(db.set_pair_scope, "ZZTR", "ZZ", "in-scope", _OWNER_H, session=S, dry_run=True),
                refusal(db.set_pair_scope, _pair[0], _pair[1], "BANANA", _OWNER_H, session=S, dry_run=True)]
@@ -1280,8 +1298,9 @@ if _P_fig is not None:
     _d = db.cell_status(_P_fig)["stages"]["research"]
     _want = sorted(r[0] for r in q("SELECT exec_id FROM search_executions WHERE deferred_reason IS NULL AND (parameter_id = ? OR slug IN "
                                    "(SELECT DISTINCT slug FROM source_value_extractions WHERE parameter_id = ? AND slug IS NOT NULL))", _P_fig, _P_fig))
-    record("T034-07", "the research stage lists the searches logged against the parameter or any slug its figures carry (found something + found nothing)",
-           sorted(_d["held"] + _d["examined_empty"]) == _want, (len(_want), len(_d["held"]), len(_d["examined_empty"])))
+    record("T034-07", "the research stage lists the searches logged against the parameter or any slug its figures carry (found something + "
+           "found nothing + a failed query, owed)",
+           sorted(_d["held"] + _d["examined_empty"] + _d["owed"]["searches_failed"]) == _want, (len(_want), len(_d["held"]), len(_d["examined_empty"])))
     _lc = q("SELECT l.identity_code FROM v_live_lens_links l JOIN source_value_extractions e ON e.extraction_id = l.extraction_id WHERE e.parameter_id = ? "
             "AND l.identity_code IS NOT NULL GROUP BY 1 ORDER BY COUNT(*) LIMIT 1", _P_fig)
     if _lc:
@@ -1651,7 +1670,7 @@ record("T073-02", "the fixture root of this very suite holds no folder above the
        not any(dbcore._MINTABLE.fullmatch((json.loads(l).get("ref_id") or "")) and int(json.loads(l)["ref_id"][4:]) > _hw
                for m in pathlib.Path(FARM).glob("*/manifest.jsonl") for l in m.open() if l.strip()), None)
 
-print("Section B4/B5/D4/R3-14: conflicts -- keyed on the parameter, an unordered pair, two real populations")
+print("Section B4/B5/D4/R3-14/F53: conflicts -- keyed on the parameter, an unordered pair of two groups in the three lenses")
 CODES = [r[0] for r in q("SELECT identity_code FROM base_taxonomy_identity WHERE identity_code<>'ALL' "
                          "ORDER BY identity_code DESC LIMIT 2")]
 GAP = scalar("SELECT gap_id FROM gaps WHERE status LIKE 'OPEN%' ORDER BY gap_id LIMIT 1")
@@ -1665,21 +1684,21 @@ else:
 
     def conf(**over):
         # `domain` is a free-text column; the label is a fixture, not a code from the old matrix.
-        base = {"conflict_id": CONF, "domain": "fixture-domain", "pop_a": HI, "pop_b": LO,
+        base = {"conflict_id": CONF, "domain": "fixture-domain", "identity_code_a": HI, "identity_code_b": LO,
                 "status": "ACTIVE", "source_skill": "cross-population-conflict-mapper",
                 "parameter_id": P1}
         base.update(over)
         return base
 
-    r = refusal(db.insert_conflict, conf(pop_a=HI, pop_b=HI), session=S, dry_run=True)
-    record("K01", "add-conflict refuses a population against itself, in words", r and "itself" in r, r)
+    r = refusal(db.insert_conflict, conf(identity_code_a=HI, identity_code_b=HI), session=S, dry_run=True)
+    record("K01", "add-conflict refuses a group against itself, in words", r and "itself" in r, r)
     r = refusal(db.insert_conflict, conf(parameter_id=None), session=S, dry_run=True)
     record("K02", "add-conflict refuses with no --parameter-id (keyed on the parameter)",
            r and "parameter" in r, r)
     r = refusal(db.insert_conflict, conf(parameter_id=P_RET), session=S, dry_run=True)
     record("K03", "refuses a retired parameter", r and "active" in r, r)
     res, err = ok(db.insert_conflict, conf(), session=S, dry_run=False)
-    stored = q("SELECT pop_a, pop_b, parameter_id FROM conflicts WHERE conflict_id=?", CONF)
+    stored = q("SELECT identity_code_a, identity_code_b, parameter_id FROM conflicts WHERE conflict_id=?", CONF)
     record("K04", f"({HI}, {LO}) lands ordered ({LO}, {HI}) with its parameter",
            stored and tuple(stored[0]) == (LO, HI, P1), err or stored)
     ABSENT_CONF = far(CONF)
@@ -1699,25 +1718,49 @@ else:
     rows = db.get_conflicts(parameter_id=P1)
     record("K08", "db.py conflicts --parameter-id reads the key back",
            [x["conflict_id"] for x in rows] == [CONF], rows)
-    NOPE = "0-not-an-identity"             # sorts before every code, so the writer's pair-sort moves it to pop_a
-    r = refusal(db.insert_conflict, conf(conflict_id=db.next_conf_id(), pop_a=LO, pop_b=NOPE),
+    NOPE = "0-not-an-identity"             # sorts before every code, so the writer's pair-sort would move it to side a
+    r = refusal(db.insert_conflict, conf(conflict_id=db.next_conf_id(), identity_code_a=LO, identity_code_b=NOPE),
                 session=S, dry_run=True)
-    record("K09", "an unknown --pop-b is refused under the flag the operator typed (not the sorted slot), "
+    record("K09", "an unknown --identity-b is refused under the flag the operator typed (not the sorted slot), "
                   "naming how to list the codes (R3-14)",
-           r and "--pop-b" in r and "--pop-a" not in r and "base_taxonomy_identity" in r, r)
+           r and "--identity-b" in r and "--identity-a" not in r and "base_taxonomy_identity" in r, r)
     all_name = scalar("SELECT display_name FROM base_taxonomy_identity WHERE identity_code='ALL'")
     if all_name is None:
         skip("K10", "the identity registry holds no scope-marker row")
     else:
-        r = refusal(db.insert_conflict, conf(conflict_id=db.next_conf_id(), pop_a="ALL"), session=S, dry_run=True)
-        record("K10", "the scope marker is refused as a population, quoting its own display_name (R3-14)",
-               r and "--pop-a" in r and all_name in r and "scope marker" in r, r)
+        r = refusal(db.insert_conflict, conf(conflict_id=db.next_conf_id(), identity_code_a="ALL"), session=S, dry_run=True)
+        record("K10", "the scope marker is refused as a group, quoting its own display_name and naming the ICF and need "
+               "flags instead (R3-14, OD-31)",
+               r and "--identity-a" in r and all_name in r and "scope marker" in r and "--icf-a" in r, r)
     r = refusal(db.insert_conflict, conf(conflict_id=db.next_conf_id(), domain="   "), session=S, dry_run=True)
     record("K11", "a blank --domain is refused (R3-14)", r and "--domain" in r, r)
-    res, err = ok(db.insert_conflict, conf(conflict_id=db.next_conf_id(), parameter_id=P2, pop_a=LO, pop_b=HI),
-                  session=S, dry_run=True)
-    record("K12", "two real populations in either order still land (the control for K09 to K11)",
+    res, err = ok(db.insert_conflict, conf(conflict_id=db.next_conf_id(), parameter_id=P2, identity_code_a=LO,
+                                           identity_code_b=HI), session=S, dry_run=True)
+    record("K12", "two real groups in either order still land (the control for K09 to K11)",
            res is not None, err)
+    # F53 (premise check 2026-12-14): each side is a group in the three disability lenses, at least one per side.
+    ICF = scalar("SELECT icf_code FROM base_icf ORDER BY icf_code LIMIT 1")
+    NEED = scalar("SELECT need_code FROM access_needs ORDER BY need_code LIMIT 1")
+    r = refusal(db.insert_conflict, conf(conflict_id=db.next_conf_id(), identity_code_b=None), session=S, dry_run=True)
+    record("K13", "a side that names no group in any lens is refused, naming its three flags",
+           r and all(f in r for f in ("--identity-b", "--icf-b", "--needs-b")), r)
+    if ICF is None or NEED is None:
+        skip("K14-K16", "no ICF code or access need to name a side by")
+    else:
+        CONF2 = db.next_conf_id()
+        res, err = ok(db.insert_conflict, conf(conflict_id=CONF2, parameter_id=P2, identity_code_a=None, icf_code_a=ICF,
+                                               identity_code_b=HI, needs_code_b=NEED), session=S, dry_run=False)
+        stored = q("SELECT identity_code_a, icf_code_a, needs_code_a, identity_code_b, icf_code_b, needs_code_b "
+                   "FROM conflicts WHERE conflict_id=?", CONF2)
+        record("K14", "a side named only by its ICF code lands against a side named by identity and need, the sides ordered",
+               stored and tuple(stored[0]) == (None, ICF, None, HI, None, NEED),
+               err or (stored and tuple(stored[0])))
+        r = refusal(db.insert_conflict, conf(conflict_id=db.next_conf_id(), parameter_id=P2, identity_code_a=HI,
+                                             needs_code_a=NEED, identity_code_b=None, icf_code_b=ICF), session=S, dry_run=True)
+        record("K15", "the same pair given in the other order is refused as already recorded, naming the conflict",
+               r and CONF2 in r and "already records" in r, r)
+        r = refusal(db.insert_conflict, conf(conflict_id=db.next_conf_id(), icf_code_b="not-an-icf-code"), session=S, dry_run=True)
+        record("K16", "an unknown --icf-b is refused under its flag", r and "--icf-b" in r and "base_icf" in r, r)
 
 print("Section A16: a mining attempt records at least one strategy")
 if GAP is None:
@@ -3097,10 +3140,14 @@ with scratch() as c:
            err is None and res is None and exact == (None, Fraction(1, 12) * _m), (res, exact))
     # An a:b under another unit: a defined outcome that does not loop, and following its advice works.
     r, err = w("contrast", "4.5:1", "contrast ratio", ">=")
-    record("T016-N13", "4.5:1 under 'contrast ratio' is refused with a route that is not 'use rise:run ratio'",
-           r is not None and "second term is 1" in r and "only under" in r, r or err)
+    record("T016-N13", "4.5:1 under 'contrast ratio' is refused with a route that is not 'use rise:run ratio', and says "
+           "that where base_units has no row for the scale, no verb writes it and the figure is filed with add-gap",
+           r is not None and "second term is 1" in r and "only under" in r and "no verb writes base_units" in r
+           and "db.py add-gap" in r, r or err)
     r, err = w("contrast", "4.5", "contrast ratio", ">=")
-    record("T016-N13b", "...and the single number 4.5 under 'contrast ratio' is accepted", r is None and err is None, r or err)
+    record("T016-N13b", "...the single number 4.5 is then read, and 'contrast ratio' is refused only as no row of base_units (F27)",
+           r is not None and "base_units" in r and "second term" not in r and dbcore.figure_refusal(c, "4.5", "contrast ratio", ">=", "numerical") is None,
+           r or err)
     ratio_rows = q("SELECT extraction_id, claimed_value FROM source_value_extractions WHERE claimed_unit='ratio' "
                    "AND claim_type IN (SELECT value FROM json_each(?))", json.dumps(list(dbcore.QUANTITY_CLAIM_TYPES)))
     record("T016-N13c", "the stored a:b rows under the unit 'ratio' (not a row of base_units) are refused on re-check, as history; "
@@ -3720,8 +3767,8 @@ with scratch() as c:
                 for r in _two]
         _res = []
         for _spelling in ("EN", "en"):
-            hand("UPDATE evidence_sources SET lang_detected=?, language=NULL WHERE ref_id=?", _spelling, _ids[0])
-            hand("UPDATE evidence_sources SET lang_detected='ja', language=NULL WHERE ref_id=?", _ids[1])
+            hand("UPDATE evidence_sources SET lang_detected=? WHERE ref_id=?", _spelling, _ids[0])
+            hand("UPDATE evidence_sources SET lang_detected='ja' WHERE ref_id=?", _ids[1])
             _order = [r["local_ref_id"] for r in db.get_unmined_for_all_slugs(6) if r["tier"] == _tier]
             _res.append(_order.index(_two[1]["local_ref_id"]) < _order.index(_two[0]["local_ref_id"]))
         record("T015-06", "an English source sorts after a non-English one of its tier whether it is stored `EN` or `en`", all(_res), _res)
@@ -3759,7 +3806,7 @@ with scratch() as c:
     A = put_row("pct", "6", "%")
     B = put_row("ratio", "1:20", "rise:run ratio")
     C = put_row("comma", "30.0", "%", "=", role="finding")
-    D = put_row("range", "0 to 4.8", "degrees", "between", "range", "condition")
+    D = put_row("range", "0 to 4.8", "%", "between", "range", "condition")   # `degrees` is no row of base_units (F27): set below by HAND
     E = put_row("mm", "1200", "mm", ">=")
     F = put_row("qual", "firm", None, None, "qualitative", "finding")
     G = put_row("words", "1:12", "rise:run ratio")
@@ -3948,7 +3995,8 @@ with scratch() as c:
     record("T030-22", "...and the figure written a:b under it is accepted (the row, not the spelling, says how the unit is written)", r is None, r)
     hand("DELETE FROM base_units WHERE unit = ?", FIX30)
     r = add30("bare", "12", FIX30)
-    record("T030-23", "with the row removed the same figure under the same spelling is read as under any unit with no row: accepted", r is None, r)
+    record("T030-23", "with the row removed the same spelling is no unit of the table and add-extraction refuses it (F27; it was "
+           "accepted as a unit with no row before migration 174)", r is not None and "base_units" in r, r)
     hand("INSERT INTO base_units (unit, kind_id, factor_numerator, factor_denominator, figure_form, system, created_at, "
          "created_by_session) VALUES (?, ?, 100, 1, 'ratio', NULL, 'TASK-FIXTURE', 'TASK-FIXTURE')", FIX30, KIND30)
     xid = db.insert_extraction(extraction(ref30, P30, claim_text=T30["old"], claimed_value="1:14", claimed_unit=FIX30,
@@ -5195,6 +5243,79 @@ _gate15 = _bd15.split("The fourth line", 1)[-1].split("Each is kept in", 1)[0]
 record("T089-15", "/batch-done says a PROBLEM line and a REFUSING exit are red too, not only an undisposed refusal",
        "a PROBLEM line" in _gate15 and "a REFUSING exit" in _gate15 and "red too" in _gate15 and "not only an undisposed refusal" in _gate15, _gate15[:400])
 # T089-END
+
+print("Section F11/F27: a qualitative value is the passage's own words unless the source is English; a unit is a row of base_units")
+with scratch() as c:
+    # F11 (premise check 2026-12-14): a non-English source's qualitative claimed_value held English the passage does
+    # not contain. F27: claimed_unit held conditions, prose and a Swedish word. Both are refused at add-extraction.
+    F11 = {"ja": "車いす使用者は十二分の一の勾配を自力で上ることができる。", "en": "The surface is to be firm, stable and slip resistant.",
+           "n": "The door is to open with a force of no more than 30 N.", "k": "Die Leuchtdichte hat einen Kontrast von 0,7."}
+    src = {lang: new_source(verified=True, lang_detected=lang) for lang in ("ja", "EN")}
+    src[None] = new_source(verified=True)
+    for ref in src.values():
+        held_text(ref, "\n".join(F11.values()))
+        hand_scan(c, ref, "full")
+    P = P_ACTIVE[0]
+
+    def ok11(fn, *a, **k):
+        """`ok` (top of file) is rebound by a later section; the same reading under its own name."""
+        try:
+            return fn(*a, **k), None
+        except Exception as exc:  # noqa: BLE001
+            return None, f"{type(exc).__name__}: {exc}"
+
+    def w11(ref, key, value, unit=None, ctype="qualitative", cmp_=None, role="finding"):
+        row_ = extraction(ref, P, claim_text=F11[key], claimed_value=value, claimed_unit=unit, comparator=cmp_,
+                          claim_type=ctype, figure_role=role)
+        return refusal(db.insert_extraction, row_, session=S, dry_run=True, relations=[]), \
+            ok11(db.insert_extraction, row_, session=S, dry_run=True, relations=[])[1]
+
+    r, err = w11(src["ja"], "ja", "wheelchair users can manage 1/12 unaided")
+    record("F11-01", "a Japanese source's qualitative value in English the passage does not contain is refused, naming the rule",
+           r is not None and "claim_text" in r and "Nothing was written" in r and "never English into" in r, r or err)
+    r, err = w11(src["ja"], "ja", "自力で上ることができる")
+    record("F11-02", "control: the passage's own words as the value are accepted", r is None and err is None, r or err)
+    r, err = w11(src[None], "en", "grippy")
+    record("F11-03", "a source with no lang_detected is not taken as English: an English gloss is refused and the message "
+           "names amend-source --field lang_detected, read from the logged bytes, and never tells the operator to type EN",
+           r is not None and "lang_detected" in r and "logged bytes" in r and "--replacement EN" not in r, r or err)
+    r, err = w11(src["EN"], "en", "grippy")
+    record("F11-04", "control: a source recorded as English (any letter case) may state its qualitative value in other words",
+           r is None and err is None, r or err)
+    r, err = w11(src["ja"], "n", "30", "N", "numerical", "<=", "claim")
+    record("F11-05", "control: a figure (a quantity claim) is not held to the words rule", r is None and err is None, r or err)
+
+    _units = [u for (u,) in c.execute("SELECT unit FROM base_units")]
+    r, err = w11(src["EN"], "n", "30", "N", "numerical", "<=", "claim")
+    record("F27-01", "a unit the live figures state and base_units now holds (N, migration 174) is accepted",
+           "N" in _units and r is None and err is None, r or err)
+    r, err = w11(src["EN"], "k", "0.7", "K", "numerical", ">=", "claim")
+    record("F27-02", "a unit that is not a row of base_units (K) is refused, naming base_units and the units it holds",
+           r is not None and "base_units" in r and all(u in r for u in _units) and "Nothing was written" in r, r or err)
+    r, err = w11(src["EN"], "en", "firm", "luminanskontrast", "qualitative", None, "finding")
+    record("F27-03", "a word of a language in the unit cell is refused on a qualitative row too", r is not None and "base_units" in r, r or err)
+    # amend-extraction: a unit reformat must land on a row of base_units (the leading word of the cell is not enough).
+    _x = db.insert_extraction(extraction(src["EN"], P, claim_text=F11["n"], claimed_value="30", claimed_unit="mm",
+                                         comparator="<=", figure_role="claim"), session=S, dry_run=False, relations=[])["extraction_id"]
+    hand("UPDATE source_value_extractions SET claimed_unit='kgf at the handle' WHERE extraction_id=?", _x)
+    r = refusal(db.amend_extraction, _x, "claimed_unit", "kgf", "F27 fixture", session=S, dry_run=True)
+    record("F27-04", "amend-extraction refuses a reformat to a leading word that is not a row of base_units",
+           r is not None and "base_units" in r, r)
+    hand("UPDATE source_value_extractions SET claimed_unit='N at the handle' WHERE extraction_id=?", _x)
+    r, err = ok11(db.amend_extraction, _x, "claimed_unit", "N", "F27 fixture", session=S, dry_run=True)
+    record("F27-05", "control: ... and a cell led by N reformats to N", err is None, err)
+
+# PR-1 adversarial finding 4: a DPO's Co-1 publication is credited by its own name on its logged page, the English gloss
+# in the name cell notwithstanding. Live data: skipped if the row is gone or retyped.
+_c993 = sqlite3.connect(DB)
+_c993.row_factory = sqlite3.Row
+if not _c993.execute("SELECT 1 FROM evidence_sources WHERE ref_id='REF-00993' AND evidence_type='co1'").fetchone():
+    skip("OD146-01", "REF-00993 is not a live Co-1 source")
+else:
+    _p993, _m993, _cr993, _u993 = db._bytes_check(_c993, "REF-00993")
+    record("OD146-01", "REF-00993 (DPI日本会議, Co-1) is credited from its logged page: its corporate name without the "
+           "parenthetical gloss occurs in the bytes", len(_cr993) == len(_p993) > 0, (_m993, _u993))
+_c993.close()
 
 
 finish()

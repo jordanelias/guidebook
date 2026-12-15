@@ -13,8 +13,7 @@ It deliberately does NOT duplicate its siblings, which own the other
 evidence-architecture §10 checks and remain authoritative:
   - matrix_consistency.py         §10.1  grain × scale directness matrix vs §3
   - validate_evidence_state.py    §10.4  per-cell state machine (governing_refs
-                                  non-empty; code_floor_only / regulatory_stratum_only
-                                  never `stated`; Tier-3-alone threshold)
+                                  non-empty; Tier-3-alone threshold)
 
 Check (the additive one):
   1. tier_derivation_consistency — every evidence_source's stored `tier` equals

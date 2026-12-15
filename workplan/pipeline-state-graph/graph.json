@@ -1,7 +1,7 @@
 {
- "generated": "Generated 2026-11-20 03:25 UTC from git HEAD 993c12fe (working tree, uncommitted changes included)",
+ "generated": "Generated 2026-12-15 02:24 UTC from git HEAD 77165815 (working tree, uncommitted changes included)",
  "tree": "/home/user/guidebook",
- "user_version": 163,
+ "user_version": 176,
  "stages": [
   "base",
   "research",
@@ -22,13 +22,22 @@
    "carrier_rows": 0
   },
   {
+   "id": "base-from-judgment-new-concept",
+   "from_stage": "judgment",
+   "to_stage": "base",
+   "carrier_table": "term_adjudications",
+   "carrier_column": "outcome",
+   "carrier_value": "NAMES-NEW",
+   "carrier_rows": 18
+  },
+  {
    "id": "research-from-evidence-mining",
    "from_stage": "evidence",
    "to_stage": "research",
    "carrier_table": "search_executions",
    "carrier_column": "mined_ref_id",
    "carrier_value": null,
-   "carrier_rows": 11
+   "carrier_rows": 12
   },
   {
    "id": "research-from-judgment-absence",
@@ -46,7 +55,7 @@
    "carrier_table": "gaps",
    "carrier_column": "parameter_id",
    "carrier_value": null,
-   "carrier_rows": 0
+   "carrier_rows": 22
   },
   {
    "id": "evidence-from-specification-skim",
@@ -55,7 +64,7 @@
    "carrier_table": "source_value_extractions",
    "carrier_column": "extraction_method",
    "carrier_value": "skim",
-   "carrier_rows": 84
+   "carrier_rows": 175
   },
   {
    "id": "judgment-from-specification-skim",
@@ -64,7 +73,7 @@
    "carrier_table": "source_value_extractions",
    "carrier_column": "extraction_method",
    "carrier_value": "skim",
-   "carrier_rows": 84
+   "carrier_rows": 175
   }
  ],
  "tables": {
@@ -122,7 +131,7 @@
   },
   "adversarial_findings": {
    "stage": "infrastructure",
-   "rows": 193,
+   "rows": 354,
    "writers": [
     "record-adversarial-pass",
     "dispose-adversarial-finding"
@@ -148,7 +157,7 @@
   },
   "adversarial_passes": {
    "stage": "infrastructure",
-   "rows": 9,
+   "rows": 17,
    "writers": [
     "record-adversarial-pass",
     "close-adversarial-pass"
@@ -168,10 +177,11 @@
   },
   "base_icf": {
    "stage": "base",
-   "rows": 72,
+   "rows": 136,
    "writers": [
     "add-icf-code",
-    "set-icf-title"
+    "set-icf-title",
+    "import-icf-tree"
    ],
    "cols": [
     "icf_code",
@@ -181,14 +191,16 @@
     "title_source",
     "notes",
     "created_at",
-    "created_by_session"
+    "created_by_session",
+    "parent_code"
    ]
   },
   "base_jurisdictions": {
    "stage": "base",
-   "rows": 36,
+   "rows": 37,
    "writers": [
-    "add-jurisdiction"
+    "add-jurisdiction",
+    "name-jurisdiction"
    ],
    "cols": [
     "jurisdiction_code",
@@ -196,12 +208,13 @@
     "parent_code",
     "admission_ref",
     "created_at",
-    "created_by_session"
+    "created_by_session",
+    "name_en"
    ]
   },
   "base_parameters": {
    "stage": "base",
-   "rows": 10,
+   "rows": 21,
    "writers": [
     "set-parameter-direction",
     "add-parameter",
@@ -234,7 +247,7 @@
   },
   "base_quantity_kinds": {
    "stage": "base",
-   "rows": 6,
+   "rows": 7,
    "writers": [
     "add-quantity-kind"
    ],
@@ -272,7 +285,7 @@
   },
   "base_units": {
    "stage": "base",
-   "rows": 7,
+   "rows": 11,
    "writers": [],
    "cols": [
     "unit",
@@ -335,7 +348,7 @@
   },
   "citation_mining": {
    "stage": "research",
-   "rows": 38,
+   "rows": 45,
    "writers": [
     "log-mining"
    ],
@@ -365,8 +378,13 @@
    "cols": [
     "conflict_id",
     "domain",
-    "pop_a",
-    "pop_b",
+    "parameter_id",
+    "identity_code_a",
+    "icf_code_a",
+    "needs_code_a",
+    "identity_code_b",
+    "icf_code_b",
+    "needs_code_b",
     "status",
     "resolution",
     "evidence",
@@ -375,8 +393,7 @@
     "created_at",
     "created_by_session",
     "updated_at",
-    "updated_by_session",
-    "parameter_id"
+    "updated_by_session"
    ]
   },
   "connection_targets": {
@@ -411,7 +428,6 @@
     "filed_in",
     "description",
     "source_skill",
-    "opus_reviewed",
     "created_at",
     "created_by_session",
     "updated_at",
@@ -428,11 +444,6 @@
    "cols": [
     "convergence_id",
     "status",
-    "clinical_sources",
-    "co1_sources",
-    "co2_sources",
-    "down_weighted_sources",
-    "discounted_sources",
     "rationale",
     "synthesis_approach",
     "created_at",
@@ -455,7 +466,7 @@
   },
   "data_migrations": {
    "stage": "infrastructure",
-   "rows": 476,
+   "rows": 530,
    "writers": [],
    "cols": [
     "migration_id",
@@ -555,7 +566,7 @@
   },
   "evidence_population_match": {
    "stage": "judgment",
-   "rows": 61,
+   "rows": 104,
    "writers": [
     "add-population-match",
     "amend-population-match"
@@ -576,7 +587,7 @@
   },
   "evidence_source_authors": {
    "stage": "evidence",
-   "rows": 142,
+   "rows": 248,
    "writers": [
     "correct-source",
     "add-source"
@@ -600,7 +611,7 @@
   },
   "evidence_sources": {
    "stage": "evidence",
-   "rows": 59,
+   "rows": 97,
    "writers": [
     "log-mining",
     "correct-source",
@@ -684,7 +695,6 @@
     "superseded_by_ref_id",
     "pages",
     "pub_month",
-    "language",
     "subtype",
     "citation_count",
     "url_resolution_outcome",
@@ -746,7 +756,7 @@
   },
   "extraction_lens_links": {
    "stage": "judgment",
-   "rows": 216,
+   "rows": 807,
    "writers": [
     "add-extraction",
     "add-lens-link",
@@ -768,12 +778,13 @@
     "created_at",
     "created_by_session",
     "updated_at",
-    "updated_by_session"
+    "updated_by_session",
+    "connection_ref_id"
    ]
   },
   "extraction_relations": {
    "stage": "judgment",
-   "rows": 57,
+   "rows": 79,
    "writers": [
     "add-extraction",
     "relate-extraction",
@@ -817,7 +828,7 @@
   },
   "gaps": {
    "stage": "cross-stage",
-   "rows": 110,
+   "rows": 436,
    "writers": [
     "amend-gap",
     "add-gap",
@@ -875,9 +886,35 @@
     "retired_reason"
    ]
   },
+  "identity_need_icf": {
+   "stage": "base",
+   "rows": 65,
+   "writers": [
+    "propose-identity-need-icf",
+    "review-identity-need-icf"
+   ],
+   "cols": [
+    "triple_id",
+    "identity_code",
+    "need_code",
+    "icf_code",
+    "state",
+    "warrant",
+    "created_at",
+    "created_by_session",
+    "review_ref",
+    "reviewed_at",
+    "reviewed_session",
+    "review_note",
+    "retired_at",
+    "retired_by_session",
+    "retirement_reason",
+    "retirement_ref"
+   ]
+  },
   "lang_jur_map": {
    "stage": "base",
-   "rows": 70,
+   "rows": 79,
    "writers": [
     "add-lang-jur-pair",
     "set-pair-scope"
@@ -889,7 +926,8 @@
     "notes",
     "created_at",
     "created_by_session",
-    "scope_status"
+    "scope_status",
+    "scope_approval_ref"
    ]
   },
   "life_stage_modifiers": {
@@ -906,7 +944,7 @@
   },
   "observed_terms": {
    "stage": "evidence",
-   "rows": 96,
+   "rows": 207,
    "writers": [
     "observe-term"
    ],
@@ -926,7 +964,7 @@
   },
   "parameter_declinations": {
    "stage": "base",
-   "rows": 1,
+   "rows": 5,
    "writers": [
     "decline-parameter",
     "revoke-declination"
@@ -999,7 +1037,7 @@
   },
   "research_code_leads": {
    "stage": "research",
-   "rows": 96,
+   "rows": 102,
    "writers": [
     "add-code-lead",
     "update-code-lead"
@@ -1037,7 +1075,7 @@
   },
   "search_admissions": {
    "stage": "research",
-   "rows": 61,
+   "rows": 100,
    "writers": [
     "link-admission",
     "unlink-admission",
@@ -1055,7 +1093,7 @@
   },
   "search_candidates": {
    "stage": "research",
-   "rows": 155,
+   "rows": 183,
    "writers": [
     "add-candidate",
     "reattribute-candidate",
@@ -1085,7 +1123,7 @@
   },
   "search_execution_artefacts": {
    "stage": "research",
-   "rows": 117,
+   "rows": 152,
    "writers": [
     "amend-search",
     "log-search"
@@ -1112,7 +1150,7 @@
   },
   "search_executions": {
    "stage": "research",
-   "rows": 203,
+   "rows": 345,
    "writers": [
     "amend-search",
     "link-admission",
@@ -1206,7 +1244,7 @@
   },
   "source_locators": {
    "stage": "research",
-   "rows": 893,
+   "rows": 910,
    "writers": [
     "update-locator",
     "add-locator"
@@ -1239,7 +1277,7 @@
   },
   "source_scans": {
    "stage": "evidence",
-   "rows": 18,
+   "rows": 142,
    "writers": [
     "record-scan"
    ],
@@ -1264,7 +1302,7 @@
   },
   "source_slug_links": {
    "stage": "evidence",
-   "rows": 71,
+   "rows": 103,
    "writers": [
     "link-source-slug",
     "add-source"
@@ -1282,7 +1320,7 @@
   },
   "source_value_extractions": {
    "stage": "judgment",
-   "rows": 214,
+   "rows": 433,
    "writers": [
     "add-extraction",
     "amend-extraction",
@@ -1345,7 +1383,8 @@
     "clause_id",
     "retired_at",
     "retired_by_session",
-    "retirement_reason"
+    "retirement_reason",
+    "provision_term_id"
    ]
   },
   "specification_extraction_links": {
@@ -1452,7 +1491,7 @@
   },
   "term_adjudications": {
    "stage": "judgment",
-   "rows": 90,
+   "rows": 201,
    "writers": [
     "add-term",
     "adjudicate-term"
@@ -1471,7 +1510,7 @@
   },
   "term_aliases": {
    "stage": "base",
-   "rows": 2382,
+   "rows": 2404,
    "writers": [
     "add-term",
     "add-alias"
@@ -1544,7 +1583,7 @@
   },
   "terms": {
    "stage": "base",
-   "rows": 94,
+   "rows": 106,
    "writers": [
     "amend-term",
     "add-term",
@@ -1568,7 +1607,7 @@
   },
   "translations": {
    "stage": "cross-stage",
-   "rows": 0,
+   "rows": 376,
    "writers": [
     "request-translation",
     "record-translation",
@@ -1628,6 +1667,12 @@
    "col": "pass_id",
    "parent": "adversarial_passes",
    "notnull": true
+  },
+  {
+   "child": "base_icf",
+   "col": "parent_code",
+   "parent": "base_icf",
+   "notnull": false
   },
   {
    "child": "base_jurisdictions",
@@ -1697,27 +1742,51 @@
   },
   {
    "child": "conflicts",
-   "col": "parameter_id",
-   "parent": "base_parameters",
-   "notnull": false
-  },
-  {
-   "child": "conflicts",
    "col": "gap_id",
    "parent": "gaps",
    "notnull": false
   },
   {
    "child": "conflicts",
-   "col": "pop_b",
-   "parent": "base_taxonomy_identity",
-   "notnull": true
+   "col": "needs_code_b",
+   "parent": "access_needs",
+   "notnull": false
   },
   {
    "child": "conflicts",
-   "col": "pop_a",
+   "col": "icf_code_b",
+   "parent": "base_icf",
+   "notnull": false
+  },
+  {
+   "child": "conflicts",
+   "col": "identity_code_b",
    "parent": "base_taxonomy_identity",
-   "notnull": true
+   "notnull": false
+  },
+  {
+   "child": "conflicts",
+   "col": "needs_code_a",
+   "parent": "access_needs",
+   "notnull": false
+  },
+  {
+   "child": "conflicts",
+   "col": "icf_code_a",
+   "parent": "base_icf",
+   "notnull": false
+  },
+  {
+   "child": "conflicts",
+   "col": "identity_code_a",
+   "parent": "base_taxonomy_identity",
+   "notnull": false
+  },
+  {
+   "child": "conflicts",
+   "col": "parameter_id",
+   "parent": "base_parameters",
+   "notnull": false
   },
   {
    "child": "connection_targets",
@@ -1829,6 +1898,12 @@
   },
   {
    "child": "extraction_lens_links",
+   "col": "connection_ref_id",
+   "parent": "evidence_sources",
+   "notnull": false
+  },
+  {
+   "child": "extraction_lens_links",
    "col": "needs_code",
    "parent": "access_needs",
    "notnull": false
@@ -1901,6 +1976,24 @@
   },
   {
    "child": "identity_icf_map",
+   "col": "identity_code",
+   "parent": "base_taxonomy_identity",
+   "notnull": true
+  },
+  {
+   "child": "identity_need_icf",
+   "col": "icf_code",
+   "parent": "base_icf",
+   "notnull": true
+  },
+  {
+   "child": "identity_need_icf",
+   "col": "need_code",
+   "parent": "access_needs",
+   "notnull": true
+  },
+  {
+   "child": "identity_need_icf",
    "col": "identity_code",
    "parent": "base_taxonomy_identity",
    "notnull": true
@@ -2081,6 +2174,12 @@
   },
   {
    "child": "source_value_extractions",
+   "col": "provision_term_id",
+   "parent": "terms",
+   "notnull": false
+  },
+  {
+   "child": "source_value_extractions",
    "col": "clause_id",
    "parent": "source_clauses",
    "notnull": false
@@ -2125,7 +2224,7 @@
    "child": "source_value_extractions",
    "col": "parameter_id",
    "parent": "base_parameters",
-   "notnull": true
+   "notnull": false
   },
   {
    "child": "source_value_extractions",
@@ -2295,7 +2394,7 @@
     "base"
    ],
    "crosses": false,
-   "rows": 0
+   "rows": 17
   },
   "v_best_practice": {
    "reads": [
@@ -2305,19 +2404,6 @@
     "specification"
    ],
    "crosses": false,
-   "rows": 0
-  },
-  "v_code_floor_only": {
-   "reads": [
-    "base_parameters",
-    "specifications",
-    "terms"
-   ],
-   "stages": [
-    "base",
-    "specification"
-   ],
-   "crosses": true,
    "rows": 0
   },
   "v_convergence_sources": {
@@ -2343,7 +2429,7 @@
     "research"
    ],
    "crosses": true,
-   "rows": 89
+   "rows": 190
   },
   "v_coverage_jurisdiction": {
    "reads": [
@@ -2355,7 +2441,7 @@
     "research"
    ],
    "crosses": true,
-   "rows": 28
+   "rows": 95
   },
   "v_coverage_language": {
    "reads": [
@@ -2365,7 +2451,7 @@
     "research"
    ],
    "crosses": false,
-   "rows": 16
+   "rows": 58
   },
   "v_coverage_lens": {
    "reads": [
@@ -2377,7 +2463,7 @@
     "research"
    ],
    "crosses": true,
-   "rows": 35
+   "rows": 129
   },
   "v_coverage_parameter_via_admission": {
    "reads": [
@@ -2395,7 +2481,7 @@
     "research"
    ],
    "crosses": true,
-   "rows": 700
+   "rows": 966
   },
   "v_coverage_priority": {
    "reads": [
@@ -2408,7 +2494,7 @@
     "research"
    ],
    "crosses": true,
-   "rows": 7189
+   "rows": 4673
   },
   "v_deferred_acts": {
    "reads": [
@@ -2427,7 +2513,7 @@
     "research"
    ],
    "crosses": true,
-   "rows": 36
+   "rows": 70
   },
   "v_derived_figure_check": {
    "reads": [
@@ -2479,7 +2565,7 @@
     "evidence"
    ],
    "crosses": false,
-   "rows": 59
+   "rows": 97
   },
   "v_gap_subject": {
    "reads": [
@@ -2491,7 +2577,7 @@
     "specification"
    ],
    "crosses": true,
-   "rows": 110
+   "rows": 436
   },
   "v_item_provenance": {
    "reads": [
@@ -2510,6 +2596,19 @@
    "crosses": true,
    "rows": 0
   },
+  "v_lens_crosswalk": {
+   "reads": [
+    "access_needs",
+    "base_icf",
+    "base_taxonomy_identity",
+    "identity_need_icf"
+   ],
+   "stages": [
+    "base"
+   ],
+   "crosses": false,
+   "rows": 64
+  },
   "v_live_lens_links": {
    "reads": [
     "extraction_lens_links",
@@ -2519,7 +2618,7 @@
     "judgment"
    ],
    "crosses": false,
-   "rows": 216
+   "rows": 748
   },
   "v_open_determination_gates": {
    "reads": [
@@ -2547,17 +2646,7 @@
    "reads": [],
    "stages": [],
    "crosses": false,
-   "rows": 520
-  },
-  "v_registry_duplicate_descriptions": {
-   "reads": [
-    "external_root_registry"
-   ],
-   "stages": [
-    "evidence"
-   ],
-   "crosses": false,
-   "rows": 0
+   "rows": 1693
   },
   "v_research_scope": {
    "reads": [
@@ -2567,7 +2656,7 @@
     "base"
    ],
    "crosses": false,
-   "rows": 70
+   "rows": 46
   },
   "v_root_id_conflicts": {
    "reads": [
@@ -2592,7 +2681,7 @@
     "judgment"
    ],
    "crosses": true,
-   "rows": 580
+   "rows": 2016
   },
   "v_source_admission": {
    "reads": [
@@ -2605,7 +2694,7 @@
     "research"
    ],
    "crosses": true,
-   "rows": 61
+   "rows": 100
   },
   "v_source_reach_all": {
    "reads": [
@@ -2622,7 +2711,7 @@
     "specification"
    ],
    "crosses": true,
-   "rows": 88
+   "rows": 126
   },
   "v_term_names": {
    "reads": [
@@ -2633,7 +2722,7 @@
     "base"
    ],
    "crosses": false,
-   "rows": 94
+   "rows": 106
   },
   "v_translations_current": {
    "reads": [
@@ -2643,7 +2732,7 @@
     "cross-stage"
    ],
    "crosses": false,
-   "rows": 0
+   "rows": 158
   },
   "v_unregistered_roots": {
    "reads": [
@@ -2658,7 +2747,7 @@
     "judgment"
    ],
    "crosses": true,
-   "rows": 0
+   "rows": 14
   },
   "v_value_independence": {
    "reads": [
@@ -2673,7 +2762,7 @@
     "judgment"
    ],
    "crosses": true,
-   "rows": 1
+   "rows": 2
   }
  },
  "vocab": {
@@ -2927,6 +3016,12 @@
     "MISMATCH"
    ]
   },
+  "evidence_source_authors": {
+   "role": [
+    "author",
+    "contributor"
+   ]
+  },
   "evidence_sources": {
    "source_type": [
     "journal_article",
@@ -3105,6 +3200,18 @@
     "high_predictive",
     "moderate_contextual",
     "low_indicative"
+   ]
+  },
+  "identity_need_icf": {
+   "state": [
+    "stated",
+    "provisional",
+    "pending",
+    "not_applicable"
+   ],
+   "NOT": [
+    "stated",
+    "provisional"
    ]
   },
   "lang_jur_map": {
@@ -3367,7 +3474,8 @@
    "marker": [
     "●",
     "◐",
-    "○"
+    "○",
+    "⚠"
    ]
   },
   "supersession_check": {
@@ -3519,7 +3627,7 @@
      "INSERT"
     ]
    },
-   "refusals": 5
+   "refusals": 6
   },
   "add-population-match": {
    "functions": [
@@ -3595,7 +3703,7 @@
      "UPDATE"
     ]
    },
-   "refusals": 6
+   "refusals": 9
   },
   "amend-search": {
    "functions": [
@@ -3610,7 +3718,7 @@
      "UPDATE"
     ]
    },
-   "refusals": 16
+   "refusals": 21
   },
   "amend-gap": {
    "functions": [
@@ -3685,7 +3793,7 @@
      "UPDATE"
     ]
    },
-   "refusals": 8
+   "refusals": 9
   },
   "link-admission": {
    "functions": [
@@ -3751,7 +3859,7 @@
      "UPDATE"
     ]
    },
-   "refusals": 17
+   "refusals": 18
   },
   "link-source-slug": {
    "functions": [
@@ -3929,6 +4037,38 @@
    "writes": {},
    "refusals": 1
   },
+  "propose-identity-need-icf": {
+   "functions": [
+    "_emit",
+    "propose_identity_need_icf"
+   ],
+   "writes": {
+    "identity_need_icf": [
+     "INSERT"
+    ]
+   },
+   "refusals": 3
+  },
+  "review-identity-need-icf": {
+   "functions": [
+    "_emit",
+    "review_identity_need_icf"
+   ],
+   "writes": {
+    "identity_need_icf": [
+     "UPDATE"
+    ]
+   },
+   "refusals": 3
+  },
+  "lens-crosswalk": {
+   "functions": [
+    "_emit",
+    "lens_crosswalk"
+   ],
+   "writes": {},
+   "refusals": 2
+  },
   "record-scan": {
    "functions": [
     "_emit",
@@ -4057,6 +4197,18 @@
    },
    "refusals": 11
   },
+  "name-jurisdiction": {
+   "functions": [
+    "_emit",
+    "name_jurisdiction"
+   ],
+   "writes": {
+    "base_jurisdictions": [
+     "UPDATE"
+    ]
+   },
+   "refusals": 4
+  },
   "add-lang-jur-pair": {
    "functions": [
     "_emit",
@@ -4151,7 +4303,7 @@
      "INSERT"
     ]
    },
-   "refusals": 4
+   "refusals": 5
   },
   "resolve-follow-up": {
    "functions": [
@@ -4172,10 +4324,11 @@
    ],
    "writes": {
     "base_icf": [
-     "INSERT"
+     "INSERT",
+     "UPDATE"
     ]
    },
-   "refusals": 4
+   "refusals": 5
   },
   "set-icf-title": {
    "functions": [
@@ -4188,6 +4341,27 @@
     ]
    },
    "refusals": 5
+  },
+  "import-icf-tree": {
+   "functions": [
+    "_emit",
+    "import_icf_tree"
+   ],
+   "writes": {
+    "base_icf": [
+     "INSERT",
+     "UPDATE"
+    ]
+   },
+   "refusals": 0
+  },
+  "icf-glossary": {
+   "functions": [
+    "_emit",
+    "icf_glossary"
+   ],
+   "writes": {},
+   "refusals": 1
   },
   "add-population-icf-link": {
    "functions": [
@@ -4242,7 +4416,7 @@
      "INSERT"
     ]
    },
-   "refusals": 34
+   "refusals": 38
   },
   "relate-extraction": {
    "functions": [
@@ -4476,7 +4650,7 @@
      "INSERT"
     ]
    },
-   "refusals": 20
+   "refusals": 21
   },
   "add-conflict": {
    "functions": [
@@ -4489,7 +4663,7 @@
      "INSERT"
     ]
    },
-   "refusals": 6
+   "refusals": 8
   },
   "update-conflict": {
    "functions": [
@@ -4609,6 +4783,7 @@
   "translations": {
    "functions": [
     "_emit",
+    "translations_shown",
     "translations_due"
    ],
    "writes": {},
@@ -4734,11 +4909,12 @@
     "LED-166"
    ],
    "evidence": {
-    "icf_typed_columns_examined": 10,
+    "icf_typed_columns_examined": 13,
     "icf_columns_holding_AX": {},
     "AX_elsewhere_not_tested_by_this_ruling": {
      "access_need_icf.notes": 3,
      "access_needs.notes": 1,
+     "adversarial_findings.method": 1,
      "decisions.rationale": 1,
      "decisions.notes": 1,
      "search_executions.query_text": 1,
@@ -4925,8 +5101,8 @@
      "conflicts",
      "connection_targets"
     ],
-    "extraction_relations_edges_between_different_parameters_live": 17,
-    "distinct_parameter_ids_among_extractions": 8,
+    "extraction_relations_edges_between_different_parameters_live": 31,
+    "distinct_parameter_ids_among_extractions": 20,
     "extraction_relations_stage": "judgment",
     "connection_targets_columns": [
      "target_id",
@@ -4938,9 +5114,13 @@
      "methodology"
     ],
     "conflicts_key_columns": [
-     "pop_a",
-     "pop_b",
-     "parameter_id"
+     "parameter_id",
+     "identity_code_a",
+     "icf_code_a",
+     "needs_code_a",
+     "identity_code_b",
+     "icf_code_b",
+     "needs_code_b"
     ]
    }
   },
@@ -4958,11 +5138,13 @@
   },
   "P-AB": {
    "verdict": "PASS",
-   "tests": "source_value_extractions.parameter_id is NOT NULL",
+   "tests": "source_value_extractions names a subject: parameter_id NOT NULL, or (owner 2026-12-09, migration 170) exactly one of parameter_id and provision_term_id",
    "atoms": [
     "LED-093"
    ],
-   "evidence": {}
+   "evidence": {
+    "exactly_one_check": true
+   }
   },
   "P-GT": {
    "verdict": "FAIL",
@@ -5075,7 +5257,7 @@
     "CLM-037"
    ],
    "evidence": {
-    "co1_sources_examined": 4,
+    "co1_sources_examined": 5,
     "empty": [],
     "hold_only_the_co1_operational_vocabulary": [],
     "column_has_CHECK_vocabulary": false
@@ -5104,37 +5286,37 @@
       "fk": "base_parameters.direction_ref_id -> evidence_sources",
       "from_stage": "base",
       "to_stage": "evidence",
-      "child_rows": 10
+      "child_rows": 21
      },
      {
       "fk": "search_admissions.ref_id -> evidence_sources",
       "from_stage": "research",
       "to_stage": "evidence",
-      "child_rows": 61
+      "child_rows": 100
      },
      {
       "fk": "search_candidates.resolved_ref_id -> evidence_sources",
       "from_stage": "research",
       "to_stage": "evidence",
-      "child_rows": 155
+      "child_rows": 183
      },
      {
       "fk": "search_executions.mined_ref_id -> evidence_sources",
       "from_stage": "research",
       "to_stage": "evidence",
-      "child_rows": 203
+      "child_rows": 345
      },
      {
       "fk": "source_value_extractions.promoted_to_rdc_id -> reasoning_doc_citations",
       "from_stage": "judgment",
       "to_stage": "synthesis",
-      "child_rows": 214
+      "child_rows": 433
      },
      {
       "fk": "term_aliases.observation_id -> observed_terms",
       "from_stage": "base",
       "to_stage": "evidence",
-      "child_rows": 2382
+      "child_rows": 2404
      }
     ]
    }
@@ -5527,8 +5709,8 @@
   "capability predicates": 27,
   "probes run": 32,
   "probes linted for a reachable PASS": 32,
-  "tables placed in a stage": 63,
-  "ruled returns (carrier in the schema; same as graph.json)": 6
+  "tables placed in a stage": 64,
+  "ruled returns (carrier in the schema; same as graph.json)": 7
  },
  "atoms_by_status": {
   "ACTIVE": 2211,

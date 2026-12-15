@@ -51,9 +51,7 @@ from schemas.enums import EvidenceMarker  # noqa: E402
 # The glyphs come from the enum, never typed: the row's CHECK holds the same vocabulary.
 M, WEAK = EvidenceMarker.FULL.value, EvidenceMarker.WEAK.value
 
-conv = ConvergenceAssessment(status="convergent", clinical_sources=["REF-001"],
-                             co1_sources=["REF-050"], down_weighted_sources=["REF-099"],
-                             discounted_sources=["REF-200"])
+conv = ConvergenceAssessment(status="convergent")
 # Cell identity after migration 071: parameter_id is THE SUBJECT (owner 2026-08-26),
 # the three lenses are THE LENS (owner 2026-08-28, relaxed by D-0182). item_code and
 # population were the pre-071 key and are now refused outright.
@@ -61,8 +59,11 @@ cell = EvidenceStateRecord(parameter_id=1, identity_code="AUT", design_scale="po
                            state="stated", convergence=conv, marker=M)
 check("stated cell with parameter_id + design_scale + directness convergence",
       cell.parameter_id == 1 and cell.design_scale == "population")
-check("convergence carries directness-conditioned source lists",
-      conv.down_weighted_sources == ["REF-099"] and conv.discounted_sources == ["REF-200"])
+# F54 (rule 5, one home per fact; owner 2026-11-06, one value per cell): a convergence's sources and their
+# weighing live in `convergence_sources`, one row per (ref_id, role) with a real FK. The model carries no list.
+reject("the model refuses a JSON source list (the junction convergence_sources is the one home)",
+       lambda: ConvergenceAssessment(status="convergent", clinical_sources=["REF-001"]),
+       expect="clinical_sources")
 multi = EvidenceStateRecord(parameter_id=2, identity_code="DEAF", icf_code="b230",
                             needs_code="AN-HEAR", state="stated", marker=M)
 check("D-0182: a cell may be stated in several lenses at once",
@@ -97,7 +98,7 @@ reject("provisional without confidence_flag",
 reject("not_applicable without rationale",
        lambda: EvidenceStateRecord(parameter_id=1, identity_code="AUT", state="not_applicable"))
 reject("divergent convergence without rationale",
-       lambda: ConvergenceAssessment(status="divergent", clinical_sources=["REF-1"]))
+       lambda: ConvergenceAssessment(status="divergent"))
 reject("stated without a marker (migration 116's CHECK, mirrored by the model)",
        lambda: EvidenceStateRecord(parameter_id=1, identity_code="AUT", state="stated"),
        expect="requires marker")
@@ -118,10 +119,8 @@ check("pending with real gap id accepted",
 # passes: this file did exactly that until 2026-09-09, reporting "FK: non-existent
 # item_code" green over a column dropped a fortnight earlier. So the re-keyed table,
 # its indexes, and the parents its real FKs point into are read from the LIVE schema
-# — the only place their current shape exists. `convergence_assessment` is untouched
-# by 071 and still comes from the baseline.
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from _baseline_ddl import ddl_for  # noqa: E402
+# — the only place their current shape exists. `convergence_assessment` is read live too since migration 175
+# dropped its five JSON source arrays (F54); the baseline still holds them.
 
 _con = sqlite3.connect("file:data/guidebook.db?mode=ro", uri=True)
 _live = [r[0] for r in _con.execute(
@@ -138,14 +137,15 @@ _live = [r[0] for r in _con.execute(
     # `base_quantity_kinds` and `observed_terms` joined it with migration 143 (T-020), which gave
     # base_parameters FKs into both.
     "  OR name IN ('base_parameters','terms','base_taxonomy_identity','base_icf',"
-    "              'access_needs','evidence_sources','base_quantity_kinds','observed_terms'))")]
+    "              'access_needs','evidence_sources','base_quantity_kinds','observed_terms',"
+    "              'convergence_assessment'))")]
 _con.close()
 if not _live:
     print("  [FAIL] live schema has no `specifications` — fixture cannot be built.",
           file=sys.stderr)
     sys.exit(1)
 # sqlite_master stores statements WITHOUT a trailing semicolon; executescript needs them.
-ddl = ";\n".join(_live) + ";\n" + ddl_for("convergence_assessment")
+ddl = ";\n".join(_live) + ";\n"
 
 db = sqlite3.connect(":memory:")
 db.execute("PRAGMA foreign_keys=ON")
@@ -153,7 +153,10 @@ db.execute("CREATE TABLE gaps(gap_id TEXT PRIMARY KEY)")
 db.execute("INSERT INTO gaps VALUES ('GAP-001')")
 db.executescript(ddl)
 
-check("both tables created from live + baseline DDL",
+check("live convergence_assessment holds none of the five JSON source arrays (F54, migration 175)",
+      not {r[1] for r in db.execute("PRAGMA table_info(convergence_assessment)")} & {
+          "clinical_sources", "co1_sources", "co2_sources", "down_weighted_sources", "discounted_sources"})
+check("both tables created from live DDL",
       {r[0] for r in db.execute("SELECT name FROM sqlite_master WHERE type='table'")} >=
       {"specifications", "convergence_assessment", "base_parameters"})
 
@@ -173,8 +176,7 @@ db.execute("INSERT INTO base_icf(icf_code,component,title,title_source,created_a
            "created_by_session) VALUES ('b230','b','Hearing functions','test fixture',?,?)",
            (STAMP, SESS))
 
-db.execute("INSERT INTO convergence_assessment(convergence_id,status,clinical_sources) "
-           "VALUES (1,'convergent','[\"REF-001\"]')")
+db.execute("INSERT INTO convergence_assessment(convergence_id,status) VALUES (1,'convergent')")
 db.execute("INSERT INTO specifications(specification_id,parameter_id,identity_code,state,"
            "design_scale,convergence_id,marker) VALUES (1,1,'AUT','stated','population',1,'%s')" % M)
 db.execute("INSERT INTO specifications(specification_id,parameter_id,identity_code,state,"

@@ -194,3 +194,8 @@ All other questions are applied from the record (GUIDE §4). No OD is minted (ne
 ## Currency (2026-12-15)
 
 PR #266 merged. Where this plan and #266 differ, #266 stands (owner, 2026-12-15: the ecosystem clarifications supersede this session). F09/D1 are closed by it. Re-check every other item against main before building.
+
+
+## Added 2026-12-15 (owner)
+
+Data PR, batch D2 / F63: `base_jurisdictions.name_en` for KR becomes "Republic of Korea" (owner: "change South Korea to match the UN list"; ledger "Owner instruction 2026-12-15 (second)"). Not built in PR-1 (rule 10).

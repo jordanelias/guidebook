@@ -23,7 +23,7 @@ run. Derive every figure; paste no counts.
 | `full` (default) | stage 1 | nothing |
 | `from-evidence` | stage 3 | discovery searching only; every later gate still applies |
 
-**Where a cell stands:** a run started mid-pipeline reads `python3 scripts/db.py cell-status --parameter-id <id> [--identity|--icf|--needs <code>] [--jurisdiction <code>] [--language <L>]` first (read-only): per stage, row ids held, examined and found empty, never examined and owed, so work already done is not repeated and work owed is not skipped.
+**Where a cell stands:** a run started mid-pipeline reads `python3 scripts/db.py cell-status --parameter-id <id> [--identity|--icf|--needs <code>] [--jurisdiction <code>] [--language <L>]` first (read-only): per stage, row ids held, examined and found empty, never examined and owed (a search that found results and admitted none is held as screened; one whose query failed, `query_shape_failure` or `wrong_index`, is owed, and so is its pair; judgment's owed lists the cell's figures whose `claim_text` is due an English translation), so work already done is not repeated and work owed is not skipped.
 
 **Open once:** `/session-open` first (it sets `scratchpad/CURRENT` before the first Bash call), then
 `bash .claude/hooks/ensure-deps.sh`, then `/orient`. Work on a scratch DB (CLAUDE.md §4): `cp data/guidebook.db $S/guidebook.db`
@@ -46,7 +46,7 @@ associated language**, a `lang_jur_map` row). Read it per parameter from `v_cove
 parameter and owed pair: `searches_ran_in_pair` says whether anything was searched there, `searches_reaching_parameter` and
 `sources_admitted` say what reached THIS parameter through a published, unsuperseded figure; a row with `searches_ran_in_pair` above 0
 and the rest 0 is searched and found nothing, not unsearched; `jurisdiction_registered` 0 is a pair no search can be logged in). In scope: P1+P2+P3 (ledger 2026-10-30 item 7; list in
-`workplan/2026-10-30-ramp-spec-pages/HANDOFF.md` §3); Arabic, Bengali, Hindi and Swahili are scoped out for now (the fill of `scope_status` is a data task: until it is recorded every pair is owed and the view carries their rows). What
+`workplan/2026-10-30-ramp-spec-pages/HANDOFF.md` §3); Arabic, Bengali, Hindi and Swahili are scoped out for now (a pair's scope is recorded by `set-pair-scope --approval-ref '<ledger heading>'`, which checks the owner's entry and stores its heading in `lang_jur_map.scope_approval_ref`; a pair scoped before migration 173 holds NULL there, and an unrecorded pair is owed). What
 is owed has one home, the view `v_research_scope`: every `lang_jur_map` row not recorded `scoped-out` in `scope_status`
 (column added by migration 122; the view by migration 123); a NULL is owed, so an unrecorded scope never shrinks the requirement, and the fill of the column is a
 data PR. `db.py coverage --slug` reads it and reports slug_status and merged_into, pairs_required, pairs_searched, pairs_unsearched (the
@@ -146,7 +146,8 @@ The catalogue every source is read against: `base_parameters` + `terms`/`term_al
   backward|forward` name the slug and the reference id (a label is refused). A `deferred` source
   with a `deferred_reason` is on the `unmined` worklist and is not a violation (owner 2026-09-18);
   `scripts/audit/citation_mining_completeness.py` reports violations only.
-- Candidates: `add-candidate`, `resolve-candidate`; leads: `add-locator` (omit `--ref-id`: the writer computes it, as
+- Candidates: `add-candidate`, `resolve-candidate` (a candidate staged or resolved `OUT-OF-SCOPE` or `EXHAUSTED` is refused without
+  `--why-not-admitted`: a candidate set aside says why, OM-11:8); leads: `add-locator` (omit `--ref-id`: the writer computes it, as
   `db.py next-id ref` shows; a given id must equal it), `add-code-lead`.
 - Checks: `scripts/audit/search_log_completeness.py --session <STEM>`, `scripts/audit/citation_mining_completeness.py`.
 
@@ -199,7 +200,25 @@ The catalogue every source is read against: `base_parameters` + `terms`/`term_al
   every source against every session's retrievals: a page or a PDF's text gets the presence check and is printed
   NOT-DETECTABLE, because an omitted author (a Co-1 co-producer deleted) cannot be seen without a JSON byline.
 - **VERIFIED needs a logged retrieval.** `add-source` and `amend-source` refuse VERIFIED unless a usable manifest line
-  names the source's ref_id, URL or DOI; without one, admit it UNVERIFIED (shown ⚠).
+  names the source's ref_id, URL or DOI; without one, admit it UNVERIFIED (shown ⚠). A VERIFIED source is also
+  refused when a stored surname or its title does not occur in the bytes logged for it (the same comparison
+  `--verify-authors` makes; a source whose bytes cannot be read here, a PDF with no text extraction, is left to that
+  pass): use the wording the bytes carry.
+- **The source writers also refuse** (each refusal names its ruling and what to do instead): a `--source-type code`
+  (a statute or building code) with an `--evidence-type` whose derived tier is above the regulatory stratum (file it
+  under a regulatory type, or correct `source_type` first; `amend-source --field source_type` and `--field
+  evidence_type` hold the same rule); a second live source with the same normalised title and year as one already
+  admitted (link the held `ref_id`, or retire a wrong copy with `supersede-source`); and Co-1 (`add-source`, or
+  `amend-source --field evidence_type` to `co1`) unless one of its author or contributor rows names a person or
+  organisation found in its logged bytes (delegated resolution 2026-12-14, OD-146 remainder: `grep -n -F "OD-146
+  remainder" references/project-standards.md`; a source whose co-producers are credited only as contributors is
+  admitted under the type its byline supports, credited, then moved to `co1`). A co-researcher the source credits as a contributor, not on the
+  byline, is credited with `correct-source --ref-id … --contributor 'Last|Given' --session …` (repeatable; refused
+  unless the name occurs in the source's logged bytes; `--log-session` is needed only with `--field`); the byline
+  (`v_evidence_authors`) prints authors only, and `correct-source --field authors` replaces the authors and leaves
+  contributors credited. A source's language has one home, `lang_detected` (the empty `language` column was dropped,
+  migration 172); a wrong or missing one is corrected with `amend-source --field lang_detected --replacement <code>
+  --reason …`, held to `lang_jur_map`'s spelling. A figure of a source with no recorded language is excluded at stage 6.
 - **The slug guides the search, not the reading.** Derive full text: `python3 scripts/research/full_text.py --ref-id R
   --session <STEM>` (PDF and HTML only; `--artefact <file>` when it reports AMBIGUOUS). It writes the derivation under
   `retrieval-log/<STEM>/`, which is tracked and committed — an R10 artefact, not scratch. Point `GUIDEBOOK_RETRIEVAL_LOG`
@@ -232,7 +251,10 @@ The catalogue every source is read against: `base_parameters` + `terms`/`term_al
   `record-translation` files the translation in `translations`; it is refused if it adds, drops or changes a number of
   the original. Never write a paraphrase into a source column, and never retype the original: a translation is a row
   that points at the cell. `--target-language` has no default (OD-02); one shown to a reader is reviewed with
-  `review-translation` by an Opus-class instance other than its translator (OD-30).
+  `review-translation` by an Opus-class instance other than its translator (OD-30). `--reviewer-kind` says who
+  reviewed: `person` is for a human reviewer only (owner 2026-12-14, answer 2: "we will note in database column if
+  human reviewed, but for now we will bypass this and accept machine translation"); a model's review is `model` (a
+  tool's, `tool`), with its name. The writer records the class by name and cannot verify it, so you are the gate.
 - Checks: `scripts/audit/metadata_integrity_audit.py`, `scripts/audit/provenance_artefact_audit.py`,
   `scripts/audit/observation_verbatim_audit.py`.
 
@@ -326,8 +348,13 @@ with its own warrant on another basis retires the context link in the same call;
   with a text layer) and no page render is persisted (`scripts/research/page_image.py`; the refusal names the files and the
   verb), and `observe-term --verbatim-exempt` is refused on the same ground; a `--claimed-unit` holding `;` or `,`, a comparator symbol, a number standing alone,
   `min`/`max` beside other words, or a parenthesis other than a one-capital suffix such as `dB(A)` (a number goes in
-  `--claimed-value`, a condition in its own row with `--relation condition_on` filed `--from` the claim that holds only under it and `--to` the condition, applicability in `--setting`; a
-  sentence-like unit with none of those shapes passes until units are data, T-030); a quantity figure the engine
+  `--claimed-value`, a condition in its own row with `--relation condition_on` filed `--from` the claim that holds only under it and `--to` the condition, applicability in `--setting`); a
+  `--claimed-unit` that is not a row of `base_units` (T-030; the refusal lists the units held; a scale it lacks is added
+  by a schema migration with its quantity kind and factor, and until then the figure waits on a gap; `amend-extraction
+  --field claimed_unit` holds the same rule); a qualitative `--claimed-value` (not a quantity claim type) of a source not
+  recorded English that does not occur in `--claim-text` (never English into `claimed_value`, CLAUDE.md's second
+  thing: write the passage's own words and request the translation of the claim text; a source with no recorded
+  language is refused the same way until `amend-source --field lang_detected` records it); a quantity figure the engine
   cannot place on a scale (`8.33%`, `1/12`, `12:1`, `1 in 12`, a decimal comma, a non-ASCII digit, a bare number under
   `rise:run ratio`, `a:b` under another unit; the refusal names the fix); a value-supplying numerical row with no
   `--comparator`, also by `amend-extraction --field figure_role`; a `derived` figure that disagrees with its own base +
@@ -371,9 +398,15 @@ with its own warrant on another basis retires the context link in the same call;
   --help` prints it) — a relationship with no direct evidence is a CR gap. `add-conflict --parameter-id` where populations pull opposite ways
   (`cross-population-conflict-mapper`; the pair is ordered by the writer). `connection-discovery` in
   category-crosstest mode (a prose mode, not a CLI) enumerates every pair in a cluster so none is skipped. An edge
-  across two sources needs `--cross-source <reason>`. No code reads `connections`, `connection_targets` or `conflicts`:
-  the reader of those rows is the operator at the adversarial pass, and whether the engine should consume them is open
-  owner question 12 of the 2026-11-06 round-3 adjudication.
+  across two sources needs `--cross-source <reason>`. Each side of a conflict is a group in the three lenses
+  (`--identity-a`, `--icf-a`, `--needs-a` and the same with `-b`, at least one per side; `ALL` is refused, and a side
+  naming no group or the same group as the other is refused). No code reads `connections`, `connection_targets` or
+  `conflicts` yet: their reader is the operator at the adversarial pass. The owner has answered that the determination
+  works from syntheses (OD-147, `grep -n -F "Owner answers 2026-12-14 (fourth)" references/project-standards.md`); its
+  reading, unratified, makes recorded conflicts and connections inputs to what the determination shows while the marker
+  stays by the tier of the evidence, and its ACTION (3) names the engine reading them as a tooling change. That change
+  is not built while both tables are empty (derive: `SELECT count(*) FROM conflicts`, and the same for `connections`):
+  until it is, read them beside the determination at the adversarial pass and flag a cell they bear on.
 - **A lead met while reading rows against each other** (a source or standard named in passing) is recorded, never
   held in the session record alone: `add-locator` for the lead itself (omit `--ref-id`), and `log-search --origin
   incidental` for a query run to chase it (a non-planned origin takes no `--target-tier`, `--target-evidence-type` or
@@ -401,19 +434,32 @@ with its own warrant on another basis retires the context link in the same call;
      governing claim is conditioned, so a gentler value that holds only under a condition is a branch and may be the
      gentlest value found yet not the headline. Whether that sits with "the gentlest value is the gentlest value" and
      "never by highlighting the steepest code value" (2026-10-30) is an open owner question (OI-55 (9)): read the
-     headline and the branches together and flag a case where they pull apart, do not rule on it. A cell with no direction stays `pending` and names `set-parameter-direction` in
-     its gap. A parameter whose direction stands with no source (history from before the source rule; derive it as in
+     headline and the branches together and flag a case where they pull apart, do not rule on it. A cell with no direction, whose figures would give a value under either direction, is
+     `pending` with no marker and names `set-parameter-direction` in its gap (OD-144: no circle beside no number); a
+     cell empty for another reason (every claim conditioned, OR-2; no numeric claim) keeps its state. A parameter whose direction stands with no source (history from before the source rule; derive it as in
      stage 1) is read by that direction, and the report's `direction_ref_id` is NULL for it; whether that is
      backfilled is open owner question 7 of the 2026-11-06 round-3 adjudication.
   2. **Code is the weakest tier, not disqualified** (Option A, tier-system §8; ledger 2026-10-30, ratified). A
-     determination resting on T4–T6 alone may be named, at the weak band **○**, with the code-derived flag and the
-     convergence-not-evidence caveat, and is **never ●**. Read the report, not one flag: `regulatory_stratum_only` and
-     `code_floor_only` are 1 on a code-only threshold with no direction; once an anchoring-tier finding supplies the
+     determination resting on T4–T6 alone is `stated` at its tier's marker (`tier-system.md` §5: ◐ for T4, ○ for T5
+     or T6), from one source up, with the code-derived flag and the convergence-not-evidence caveat, and is **never ●**
+     (owner answer 2026-12-14 (seventh), OD-96: "Code-only answer is stated. Code is acceptable and can be used to
+     ground specifications."; no count of sources or jurisdictions holds it back, OD-153 as the rulings guide applies
+     it; a cell on grey sources alone is OD-97, open). Read the report, not one flag: `regulatory_stratum_only` is 1
+     on a code-only basis, and `code_floor_only` on a T6-only one; once an anchoring-tier finding supplies the
      direction the engine writes a proxy determination (`rests_on_proxy_inference` 1, `tier_basis` ending
-     `(proxy_inference)`) and sets `regulatory_stratum_only` to 0, still at ○. Evidence that improves on it (academic
+     `(proxy_inference)`), sets `regulatory_stratum_only` to 0 and stays `provisional` (owner 2026-09-16, ACTION 1),
+     at the code's marker. Evidence that improves on it (academic
      research, clinical guidelines, advocacy and lived-experience work) replaces it and earns the stronger band. If
      the engine labels a code-only cell otherwise, that is an engine defect: tooling PR.
-  3. The recorded rationale is the derivation (which sources, what they state, the rule version), not an endorsement.
+  3. **What the engine leaves out, and why** (each is a `specification_extraction_links` row with role `excluded` and
+     its `exclusion_reason`, read through `v_determination_provenance`): a figure whose `extraction_status` is
+     `contradicted`; a figure of a source not recorded English whose `claim_text` has no current `translated` or
+     `reviewed` English translation of its present text (owner 2026-12-14: "everything needs to be translated in order
+     to be usable"; machine translation counts); and a figure of a source with no recorded language. Translate, or
+     record the language, and run the cell again. **Each thin figure** (one reaching the cell only by contextual lens
+     links that name no connecting source, OD-140) gets its own OPEN gap keyed by parameter and lens, whatever the
+     cell's state, and a re-run does not file it twice.
+  4. The recorded rationale is the derivation (which sources, what they state, the rule version), not an endorsement.
 - `raise-determination-gate` caps a cell at provisional; with `--verdict QUESTION` (no source, no tier) it records an objection to a published cell, which flags the cell and never caps it.
 - Checks: `scripts/validate_evidence_state.py`, `scripts/audit/derivation_handshake_integrity.py`.
 
@@ -452,8 +498,8 @@ findings to the session record. The contract is a DRAFT; its section 8 positions
   list, from `evidence_sources` and `evidence_source_authors` (`bibliography-compiler`). A field with no writer
   (stage 3) prints "not recorded". Provenance footer: schema version and database sha256.
 - **Accessibility:** WCAG 2.2 AA is a precondition and wins over aesthetics; never self-certify, state only the tests run.
-- **Sources of rows:** `v_best_practice` (the live `stated`/`provisional` determinations; it shows a code-only one at ○
-  since migration 117, per OR-7) and `v_determination_provenance`. A `pending` cell is live (`retired_at IS NULL`) but
+- **Sources of rows:** `v_best_practice` (the live `stated`/`provisional` determinations; it shows a code-only one at its tier's
+  marker since migration 117, per OR-7, and as `stated` since OD-96) and `v_determination_provenance`. A `pending` cell is live (`retired_at IS NULL`) but
   not in `v_best_practice`. The trace from a determination to its sources is `v_determination_provenance`, filtered on
   `role` (the values of `specification_extraction_links.role`: governing, conditioning and excluded, with
   `exclusion_reason`). `v_best_practice.governing_refs` is frozen history: it is set on rows written before its writer was

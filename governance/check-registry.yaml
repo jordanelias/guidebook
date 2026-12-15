@@ -556,7 +556,6 @@ checks:
   level: blocking
   basis:
   - specification/governing-refs-nonempty
-  - specification/no-regulatory-stratum-stated
   - specification/tier3-alone-threshold
   cost: fast
   min_items: 1

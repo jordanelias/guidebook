@@ -1620,7 +1620,7 @@ def _payload_byline(msg):
 def _stored_byline(cx, ref_id):
     return [tuple(r) for r in cx.execute(
         "SELECT last_name, COALESCE(first_name,'') FROM evidence_source_authors "
-        "WHERE ref_id=? ORDER BY position", (ref_id,))]
+        "WHERE ref_id=? AND role='author' ORDER BY position", (ref_id,))]   # a contributor is not on a byline
 
 
 def _split_whole_name(pair, stored):
@@ -1885,11 +1885,20 @@ def _name_in(name, hay):
     return flat in hay["flat"]
 
 
+def _host(url):
+    """The host of `url`, lower case and without a leading 'www.'; '' for none."""
+    h = (urllib.parse.urlsplit(url or "").hostname or "").lower()
+    return h[4:] if h.startswith("www.") else h
+
+
 def _presence_artefacts(row, manifest):
     """The manifest lines that stand behind one source, and their text renderings.
 
-    A line belongs to the source when its structured ref_id is the row's, or its url is
-    the row's url. A DERIVED line belongs when it is a text extraction of one of those
+    A fetched line belongs to the source when its url is the row's url (or a Wayback copy of it), when its url carries
+    the row's DOI, or when it is tagged with the row's ref_id AND was fetched from the row's url's host (a row recording
+    neither url nor DOI has nothing to agree with, and its tag stands alone). Otherwise a ref_id tag is not enough: a line tagged by mistake, or a fixture's line tagged with a live id, would hand the source
+    another work's bytes, and with them its VERIFIED check and its Co-1 credit (PR-1 adversarial finding 9: REF-01051,
+    a paper on autism and acoustics, was read against a Portuguese book chapter). A DERIVED line belongs when it is a text extraction of one of those
     (derivation_kind 'text-extraction', 'page-text-extraction'): that is how a PDF's text
     is reached, since PDF bytes are not read here. Other derivations are left out on
     purpose, including when they are tagged with the ref_id themselves -- a 'pdf-bibliography'
@@ -1897,9 +1906,18 @@ def _presence_artefacts(row, manifest):
     a cited one; a 'page-render' is an image.
     """
     ref, url = row["ref_id"], (row["url"] or "").strip()
+    doi = ((row["doi"] if "doi" in row.keys() else None) or "").strip().lower()
     text_kind = lambda m: str(m.get("derivation_kind") or "").endswith("text-extraction")  # noqa: E731
-    own = [m for m in manifest if m.get("artefact") and (not m.get("derived") or text_kind(m)) and (
-        (m.get("ref_id") or "").strip() == ref or (url and m.get("url") == url))]
+
+    fetched_url = {m["artefact"]: m.get("url") or "" for m in manifest if m.get("artefact") and not m.get("derived")}
+
+    def fetched_for(m):
+        # a tagged text extraction is judged by the url its parent was fetched from
+        got = fetched_url.get(m.get("derived_from"), "") if m.get("derived") else (m.get("url") or "")
+        return bool((url and (got == url or (got.startswith("https://web.archive.org/") and got.endswith(url))))
+                    or (doi and doi in got.lower())
+                    or ((m.get("ref_id") or "").strip() == ref and (_host(got) == _host(url) if url else not doi)))
+    own = [m for m in manifest if m.get("artefact") and (not m.get("derived") or text_kind(m)) and fetched_for(m)]
     names = list(dict.fromkeys(m["artefact"] for m in own))
     children = [m for m in manifest if m.get("derived") and m.get("artefact")
                 and m.get("derived_from") in names and text_kind(m)]
@@ -1940,6 +1958,12 @@ def _row_haystacks(row, manifest, session=None):
         if text is None:
             unread.append(f"{m['artefact']} ({why})")
             continue
+        if text.lstrip()[:1] in ("{", "["):
+            # A JSON payload escapes non-ASCII ('Rosas-P\\u00e9rez'); read the names as written.
+            try:
+                text = json.dumps(json.loads(text), ensure_ascii=False)
+            except ValueError:
+                pass
         hays.append((m["artefact"], _presence_haystack(text)))
     return lines, hays, unread
 
@@ -1956,8 +1980,40 @@ def _presence_missing(row, people, hays):
     missing = [f"{a['role'] or 'author'} {a['position']} last_name {a['last_name']!r}"
                for a in persons if not any(_name_in(a["last_name"], h) for _, h in hays)]
     if titles and not any(normalise_quote(t) in h["flat"] for t in titles for _, h in hays):
-        missing.append("title " + " / ".join(repr(t) for t in titles))
+        absent = list(dict.fromkeys(w for t in titles for w in _fold_tokens(t)
+                                    if not any(f" {w} " in h["words"] for _, h in hays)))
+        missing.append("title " + " / ".join(repr(t) for t in titles) + (
+            f" (words not in the bytes: {', '.join(absent)})" if absent
+            else " (every word is in the bytes, but not in this order)"))
     return missing
+
+
+def corporate_names(person):
+    """The names an organisation row is sought by: its corporate_name, that name without a parenthetical gloss (the text
+    before '（' or ' ('; 'DPI日本会議（DPI-Japan, ...）' is credited as 'DPI日本会議'), and its corporate_name_en."""
+    full = (person["corporate_name"] or "").strip()
+    head = re.split(r"（| \(", full, maxsplit=1)[0].strip()
+    en = ((person["corporate_name_en"] if "corporate_name_en" in person.keys() else None) or "").strip()
+    return [n for n in dict.fromkeys((full, head, en)) if normalise_quote(n)]
+
+
+def _credited_in(person, hays):
+    """Does one evidence_source_authors row (author or contributor) occur in any of `hays`? A person by surname, as
+    whole words (`_name_in`); an organisation by any of `corporate_names`, folded. Pure."""
+    if person["is_corporate"]:
+        return any(normalise_quote(n) in h["flat"] for n in corporate_names(person) for _, h in hays)
+    return any(_name_in(person["last_name"] or "", h) for _, h in hays)
+
+
+def bytes_check(row, people, records=None):
+    """What a writer needs to hold one source's record against the bytes logged for it in any session: (missing,
+    credited, unread). `missing` is `_presence_missing` (the core the corpus pass, author_fidelity, also runs): the
+    stored surnames and title absent from the bytes, None when no readable text is logged or there is nothing to seek.
+    `credited` is the `people` rows found in the bytes; `unread` says why each other logged line was not read.
+    db.py add-source, amend-source (a move to Co-1) and correct-source --contributor are the callers."""
+    _lines, hays, unread = _row_haystacks(row, all_manifest_records() if records is None else records)
+    return (_presence_missing(row, people, hays) if hays else None,
+            [a for a in people if _credited_in(a, hays)], unread)
 
 
 def _verify_presence(session, unparsed):

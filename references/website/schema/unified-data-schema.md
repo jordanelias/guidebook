@@ -549,7 +549,6 @@ Consolidated gap register tracking 11 open research priorities across all pillar
   "primary_targets": ["A-01", "A-02", "A-08"],
   "topic_file": "sensory-environment",
   "description": "RT60 ≤0.3 s mid-frequency Universal Mode for speech-critical rooms",
-  "opus_reviewed": true,
   "session_applied": "2026-04-03",
   "last_updated": "2026-04-09"
 }

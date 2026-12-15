@@ -182,7 +182,7 @@ EVI-214	ACTIVE	governance/evidence-architecture.md:149	Participatory peer-review
 EVI-219	ACTIVE	governance/evidence-architecture.md:163	Advocacy-brief use-pattern (G5)	Roles listed (including carer) number five while audiences number four.
 EVI-224	ACTIVE	governance/evidence-architecture.md:175	Register map row: provisional regulatory_stratum_only	Rows are described as illustrative; the full map ships with the pilot.
 EVI-229	ACTIVE	governance/evidence-architecture.md:184	Invariant I3	The quoted text IS the amended (live) form, per the Option A amendment of 2026-07-21; the earlier absolute form is what was repealed.
-EVI-230	ACTIVE	governance/evidence-architecture.md:184	Invariant I3: flag, caveat, ceiling	The quoted text IS the amended (live) form, per the Option A amendment of 2026-07-21; the earlier absolute form is what was repealed.
+EVI-230	ACTIVE	governance/evidence-architecture.md:186	Invariant I3: flag, caveat, ceiling	The quoted text IS the amended (live) form, per the Option A amendment of 2026-07-21; the earlier absolute form is what was repealed.
 EVI-239	ACTIVE	governance/evidence-architecture.md:198	Tier N reservation	evidence-methodology.md still uses "Tier 1"/"Tier 2" for design scales in sections 3.3, 4.2, 4.3 and 5.4.
 EVI-275	ACTIVE	governance/evidence-methodology.md:36	Tier 2 scope	"below international standards" conflicts with ladder order, where international standards are T4.
 EVI-280	ACTIVE	governance/evidence-methodology.md:41	Tier 6 encoding	"reference baseline only" predates Option A, under which T6 anchors a weak-band best-practice claim (tier-system.md section 8).
@@ -193,7 +193,6 @@ EVI-306	ACTIVE	governance/evidence-methodology.md:96	Population-scale anchoring	
 EVI-325	ACTIVE	governance/evidence-methodology.md:134	T3-clinical alone	tier-system.md section 8 puts T3-clinical in the full band that anchors outright.
 EVI-326	ACTIVE	governance/evidence-methodology.md:134	T3-grey alone	tier-system.md places T3-grey in the weak band that anchors a floor/convergence claim.
 EVI-327	ACTIVE	governance/evidence-methodology.md:134	T3 contribution to stated	Any anchoring axis already reaches stated alone, so which second axis qualifies is unclear.
-EVI-338	ACTIVE	governance/evidence-methodology.md:150	Thin T6 cell	tier-system.md section 8 says every tier can anchor a best-practice claim, including T6 (weak band).
 EVI-367	ACTIVE	governance/evidence-methodology.md:204	Re-search before downstream synthesis	ISW and Part 4 refer to the retired item layer.
 EVI-373	ACTIVE	governance/evidence-methodology.md:220	Convergence as evidence	tier-system.md and evidence-architecture.md say convergence of T4-T6 codes is not evidence; the contrast is independent axes vs jurisdictions.
 EVI-377	ACTIVE	governance/evidence-methodology.md:239	synthesis_approach requirement	"resolved at Tier 1" uses Tier 1 in the retired design-mode sense.
