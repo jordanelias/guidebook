@@ -662,21 +662,6 @@ def run_checks(db_path):
            f"{bad_deferred} claim mining-deferred with no deferred mining row" if bad_deferred else "",
            subject=subj("SELECT COUNT(*) FROM evidence_sources"))
 
-    # legacy/v2 row count parity — only when legacy table still exists
-    has_legacy = conn.execute("""SELECT COUNT(*) FROM sqlite_master
-        WHERE type='table' AND name='evidence_sources_v1_legacy'""").fetchone()[0]
-    if has_legacy:
-        v1 = conn.execute("SELECT COUNT(*) FROM evidence_sources_v1_legacy").fetchone()[0]
-        v2 = conn.execute("SELECT COUNT(*) FROM evidence_sources").fetchone()[0]
-        record("C05", f"evidence_sources row count matches v1_legacy ({v2} == {v1})",
-               v1 == v2,
-               f"v1={v1} v2={v2} — {abs(v2-v1)} row delta (new rows added since cutover are expected)" if v1 != v2 else "",
-               subject=v1 + v2)
-    else:
-        # subject=0, stated rather than left undeclared: the table is gone, so this
-        # branch examines nothing. A skip that reads as a pass is the vacuity itself.
-        record("C05", "v1_legacy parity (table dropped, check skipped)", True, subject=0)
-
     # ── D: Duplicate / collision detection ───────────────────────────────────
     print("\n[D] Duplicate and collision detection")
 
@@ -733,19 +718,6 @@ def run_checks(db_path):
            len(dup_rows) == 0,
            f"{len(dup_rows)} unexpected duplicates: {[dict(r) for r in dup_rows]}" if dup_rows else "",
            subject=subj("SELECT COUNT(*) FROM evidence_sources WHERE COALESCE(doi,'') <> ''"))
-
-    # Duplicate ref_ids across evidence_sources and legacy (should be same set)
-    if has_legacy:
-        refs_v2 = {r[0] for r in conn.execute("SELECT ref_id FROM evidence_sources")}
-        refs_v1 = {r[0] for r in conn.execute("SELECT ref_id FROM evidence_sources_v1_legacy")}
-        only_v2 = refs_v2 - refs_v1
-        only_v1 = refs_v1 - refs_v2
-        record("D02", "evidence_sources and v1_legacy have matching ref_id sets",
-               len(only_v2) == 0 and len(only_v1) == 0,
-               f"only in v2: {list(only_v2)[:5]}; only in v1: {list(only_v1)[:5]}" if (only_v2 or only_v1) else "",
-               subject=len(refs_v1 | refs_v2))
-    else:
-        record("D02", "v1_legacy ref_id parity (table dropped, check skipped)", True, subject=0)
 
     # D04 — the DOI-less half of D01.
     #
@@ -1300,8 +1272,8 @@ def run_checks(db_path):
     # research_code_leads (D-0185); the YAML moved to _archived/ and the old table is
     # empty. Until 2026-09-02 this simply VANISHED when the directory went — the guard
     # skipped it and it never appeared in the results at all, which is the failure this
-    # file's own C05 convention names: "a skip that reads as a pass is the vacuity
-    # itself". It now states an empty scope instead of disappearing, and points at the
+    # file's `subject=0` convention names: a skip that reads as a pass is the vacuity
+    # itself. It now states an empty scope instead of disappearing, and points at the
     # live pairing.
     jv_dir = os.path.join(REPO, "_archived", "data", "jurisdictional_values")
     if _yaml is None or not os.path.isdir(jv_dir):

@@ -17,11 +17,6 @@ real_table: >-
   Selftest fixture in scripts/audit/graph/extract_code.py, proving the extractor
   distinguishes a real CREATE TABLE from a mention of one.
 
-evidence_sources_v1_legacy: >-
-  Guarded reference. scripts/tests/test_db_integrity.py reads it only after
-  SELECT COUNT(*) FROM sqlite_master WHERE name='evidence_sources_v1_legacy'
-  returns non-zero -- the parity check runs only while the legacy table exists.
-
 items: >-
   Deliberate reference to the PRE-RESET corpus, not the live schema. scripts/db.py
   (_item_subject) opens
