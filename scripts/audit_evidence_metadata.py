@@ -44,70 +44,12 @@ DB_PATH = os.environ.get("GUIDEBOOK_DB_PATH", str(REPO_ROOT / "data" / "guideboo
 
 # Rule #10 eligibility — required minimum for a source to be cited in synthesis
 ELIGIBLE_METADATA = {"COMPLETE", "COMPLETE-STATUTORY"}
-# D-0157: standing is binary and terminality moved to verification_disposition.
-# UNVERIFIED remains ELIGIBLE (rule #10 admits a flagged source pending re-search);
-# what excludes a source is now UNVERIFIED + CLOSED -- effort spent, nothing found --
-# which is a disposition test, not a status test. See EXCLUDED_DISPOSITION below.
+# D-0157: standing is binary and terminality lives in verification_disposition, so UNVERIFIED
+# stays ELIGIBLE (rule #10 admits a flagged source pending re-search). The exclusions
+# (UNVERIFIED + CLOSED, a method of corroborated-not-retrieved, a closure reason of
+# disputed-existence, the sweep's note stamp, a merged duplicate) are written once, in the
+# SQL of overall_health and repeated in per_slug_eligibility; keep the two the same.
 ELIGIBLE_VERIFICATION = {"VERIFIED", "UNVERIFIED"}
-EXCLUDED_VERIFICATION = set()
-EXCLUDED_DISPOSITION = {"CLOSED"}   # only meaningful when status != 'VERIFIED'
-
-# D-0157 collapsed several statuses into UNVERIFIED, and a naive rewrite of this
-# gate generalised "UNVERIFIED-1 is eligible" into "all UNVERIFIED are eligible".
-# Measured, that moved eligibility 753 -> 798 and Phase-E READY slugs 70 -> 73:
-# three BPCs became rewrite-ready because sources the DR had just DEMOTED for
-# honesty now counted. This is a B-before-E gate; loosening it by 45 sources is
-# a decision, not a migration side effect.
-#
-# The prior boundary admitted only the "flagged, pending re-search" population.
-# Two methods are outside it and stay excluded:
-#   corroborated-not-retrieved -- the document was never obtained (ex-VERIFIED-2)
-#   disputed-existence         -- the work may not exist (ex-DISPUTED)
-EXCLUDED_METHOD = {"corroborated-not-retrieved"}
-EXCLUDED_CLOSURE_REASON = {"disputed-existence"}
-# Until those 7 rows carry the closure reason, the sweep's own note stamp is the
-# durable marker.
-EXCLUDED_NOTE_MARKER = "DISPUTED 2026-07-20 correctness-sweep"
-
-
-def is_eligible(metadata_quality: str | None, verification_status: str | None) -> bool:
-    """Implement the standing rule #10 eligibility test."""
-    return (
-        metadata_quality in ELIGIBLE_METADATA
-        and verification_status in ELIGIBLE_VERIFICATION
-    )
-
-
-def is_excluded(verification_status: str | None,
-                verification_disposition: str | None = None) -> bool:
-    """Sources explicitly excluded from any synthesis citation.
-
-    D-0157 moved terminality out of the status string. A source is excluded when
-    effort was spent and nothing was found -- UNVERIFIED + CLOSED -- which the
-    old vocabulary spelled UNVERIFIED-CLOSED / CLOSED-DELETED. A plain UNVERIFIED
-    row is still eligible: rule #10 admits a flagged source pending re-search,
-    and the disposition is what says whether anyone is still looking.
-    """
-    if verification_status in EXCLUDED_VERIFICATION:
-        return True
-    return (verification_status != "VERIFIED"
-            and verification_disposition in EXCLUDED_DISPOSITION)
-
-
-def is_eligible_source(status, disposition=None, method=None,
-                       closure_reason=None, note=None) -> bool:
-    """Rule #10 source eligibility, at the boundary that predated D-0157."""
-    if status not in ELIGIBLE_VERIFICATION:
-        return False
-    if status == "VERIFIED":
-        return True
-    if (disposition or "") in EXCLUDED_DISPOSITION:
-        return False
-    if (method or "") in EXCLUDED_METHOD:
-        return False
-    if (closure_reason or "") in EXCLUDED_CLOSURE_REASON:
-        return False
-    return EXCLUDED_NOTE_MARKER not in (note or "")
 
 
 # ── Audit pieces ────────────────────────────────────────────────────────────
@@ -134,15 +76,10 @@ def overall_health(conn) -> dict:
              AND COALESCE(verification_closure_reason,'') <> 'disputed-existence'
              AND COALESCE(verification_note,'') NOT LIKE '%DISPUTED 2026-07-20 correctness-sweep%'))
         -- A merged duplicate is a tombstone; its evidence belongs to the
-        -- canonical row and counting both double-counts it toward Phase-E
-        -- readiness. 51 rows, 50 of them a pre-existing miss and 1 (REF-00844)
-        -- introduced when D-0157 retired the SUPERSEDED status that had been
-        -- excluding it by accident.
+        -- canonical row and counting both double-counts it toward readiness.
         AND (superseded_by_ref_id IS NULL OR superseded_by_ref_id = '')
     """, (*ELIGIBLE_METADATA, *ELIGIBLE_VERIFICATION)).fetchone()[0]
-    # Disposition test, not a status test (D-0157). Written as an explicit
-    # predicate rather than an IN-list because EXCLUDED_VERIFICATION is now
-    # empty, and `IN ()` is a syntax error rather than an empty match.
+    # Disposition test, not a status test (D-0157).
     excluded = conn.execute("""
         SELECT COUNT(*) FROM evidence_sources
         WHERE verification_status <> 'VERIFIED'
@@ -164,10 +101,9 @@ def per_slug_eligibility(conn, min_eligible: int, min_tiers: int) -> list:
     rows = conn.execute("""
         SELECT s.slug,
                COUNT(DISTINCT sl.ref_id) as total_sources,
-               -- Same boundary as the corpus-level count (see EXCLUDED_METHOD
-               -- and friends above). Kept in sync deliberately: these two
-               -- diverging is how a B-before-E gate loosens without anyone
-               -- deciding to loosen it.
+               -- Same boundary as the corpus-level count in overall_health:
+               -- these two diverging is how a B-before-E gate loosens without
+               -- anyone deciding to loosen it.
                COUNT(DISTINCT CASE
                  WHEN (es.metadata_quality IN ('COMPLETE','COMPLETE-STATUTORY')
                        AND es.verification_status IN ('VERIFIED','UNVERIFIED')

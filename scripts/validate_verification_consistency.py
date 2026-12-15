@@ -25,7 +25,6 @@ change to this check's `level:` in that registry, once the owner approves.
 (This line previously named a workflow battery that was folded into ci.yml on
 2026-08-01, i.e. it described a promotion path that no longer existed.)
 """
-import json
 import os
 import sqlite3
 import sys
@@ -34,16 +33,6 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import dbcore  # noqa: E402
 
 DB = os.environ.get("GUIDEBOOK_DB_PATH", "data/guidebook.db")
-
-
-def _jlist(v):
-    if not v:
-        return []
-    try:
-        out = json.loads(v)
-        return out if isinstance(out, list) else []
-    except (ValueError, TypeError):
-        return []
 
 
 def _check(con) -> list:
