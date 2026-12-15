@@ -1,0 +1,874 @@
+# ZH | translator: model | date: 2026-12-15
+concept_en | type | jurisdictions | form | alias_type | usage_type | attestation | source_url | locator | notes
+access control point | element | CN,SG | 门禁点 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+access control point | element | TW | 門禁點 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+access control reader | element | CN,SG | 门禁读卡器 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+access control reader | element | TW | 門禁讀卡機 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 门禁读卡器
+door | element | CN,SG | 门 | TRANSLATION | code_term | instrument | https://ghzrzyw.beijing.gov.cn/biaozhunguanli/bz/jzsj/202002/P020200221571327630359.pdf | DB11/1222-2015 clause 6.1.3 | Simplified (CN, SG); found in CN source only, SG use not verified
+door | element | TW | 門 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+accessible garden | element | CN,SG | 无障碍花园 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+accessible garden | element | TW | 無障礙花園 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+seating | element | CN,SG | 座椅 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+seating | element | TW | 座椅 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+accessible switch | element | CN,SG | 辅助开关 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+accessible switch | element | TW | 輔助開關 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+accessible toilet | element | CN,SG | 无障碍厕所 | TRANSLATION | code_term | instrument | https://yllhj.beijing.gov.cn/sdlh/ylkj/bzgf/201911/P020220208599307749279.pdf | DB11/T 746-2010 clause 3.4 | Simplified (CN, SG); found in CN source only, SG use not verified
+accessible toilet | element | TW | 無障礙廁所盥洗室 | TRANSLATION | regional_variant | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 501 適用範圍 | Traditional (TW); Taiwan term differs from mainland 无障碍厕所
+acoustic buffer zone | element | CN,SG | 声学缓冲区 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+acoustic buffer zone | element | TW | 聲學緩衝區 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+acoustic ceiling panel | element | CN,SG | 吸声吊顶板 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+acoustic ceiling panel | element | TW | 吸音天花板 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 吸声吊顶板
+acoustic door | element | CN,SG | 隔声门 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+acoustic door | element | TW | 隔音門 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 隔声门
+acoustic paging system | element | CN,SG | 语音寻呼系统 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+acoustic paging system | element | TW | 語音尋呼系統 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+acoustic partition | element | CN,SG | 隔声隔断 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+acoustic partition | element | TW | 隔音隔間 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 隔声隔断
+acoustic pod | element | CN,SG | 静音舱 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+acoustic pod | element | TW | 靜音艙 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+acoustic sub-division | element | CN,SG | 声学分隔 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+acoustic sub-division | element | TW | 聲學分隔 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+acoustic wall panel | element | CN,SG | 吸声墙板 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+acoustic wall panel | element | TW | 吸音牆板 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 吸声墙板
+acoustic zone | element | CN,SG | 声学分区 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+acoustic zone | element | TW | 聲學分區 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+address numeral | element | CN,SG | 门牌号 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+address numeral | element | TW | 門牌號碼 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 门牌号
+air filtration | element | CN,SG | 空气过滤 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+air filtration | element | TW | 空氣過濾 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+air handling unit filter | element | CN,SG | 空气处理机组过滤器 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+air handling unit filter | element | TW | 空調箱過濾器 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 空气处理机组过滤器
+air terminal device | element | CN,SG | 风口 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+air terminal device | element | TW | 風口 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+aisle | element | CN,SG | 走道 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+aisle | element | TW | 走道 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+appliance pedestal | element | CN,SG | 家电底座 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+appliance pedestal | element | TW | 家電底座 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+audio beacon | element | CN,SG | 语音信标 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+audio beacon | element | TW | 語音信標 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+audio description button | element | CN,SG | 口述影像按钮 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+audio description button | element | TW | 口述影像按鈕 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+audio description infrastructure | element | CN,SG | 口述影像基础设施 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+audio description infrastructure | element | TW | 口述影像基礎設施 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+auditory alert | element | CN,SG | 听觉警示 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+auditory alert | element | TW | 聽覺警示 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+auracast transmitter | element | CN,SG | Auracast 发射器 | TRANSLATION | product_name | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+auracast transmitter | element | TW | Auracast 發射器 | TRANSLATION | product_name | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+automatic door | element | CN,SG | 自动门 | TRANSLATION | code_term | instrument | https://wwj.beijing.gov.cn/bjww/362679/362680/482911/743898113/2026010611015199984.pdf | DB11/T 2490-2025 clause 5.9.2 | Simplified (CN, SG); found in CN source only, SG use not verified
+automatic door | element | TW | 自動門 | TRANSLATION | code_term | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 104.6 【自動門】 | Traditional (TW); same term as mainland, Traditional script
+bass trap | element | CN,SG | 低频陷阱 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+bass trap | element | TW | 低頻陷阱 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+bath | element | CN,SG | 浴缸 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+bath | element | TW | 浴缸 | TRANSLATION | code_term | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 601 適用範圍 | Traditional (TW); same term as mainland, Traditional script
+bathroom pre-heating | element | CN,SG | 浴室预热 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+bathroom pre-heating | element | TW | 浴室預熱 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+beacon navigation | element | CN,SG | 信标导航 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+beacon navigation | element | TW | 信標導航 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+bed | element | CN,SG | 床 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+bed | element | TW | 床 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+bed-exit sensor | element | CN,SG | 离床传感器 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+bed-exit sensor | element | TW | 離床感應器 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 离床传感器
+bedside control panel | element | CN,SG | 床头控制面板 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+bedside control panel | element | TW | 床頭控制面板 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+blackout blind | element | CN,SG | 遮光卷帘 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+blackout blind | element | TW | 遮光捲簾 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+blind or solar shading | element | CN,SG | 百叶或遮阳设施 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+blind or solar shading | element | TW | 百葉或遮陽設施 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+tactile signage | element | CN,SG,UN | 盲文标志 | TRANSLATION | code_term | instrument | https://documents.un.org/api/symbol/access?s=A/RES/61/106&l=zh&t=pdf | CRPD A/RES/61/106 (Chinese text) 第九条 | Simplified (CN, SG, UN); found in CN/UN source only, SG use not verified
+tactile signage | element | TW | 點字標示 | TRANSLATION | regional_variant | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 406.6 【點字標示】 | Traditional (TW); Taiwan term differs from mainland 盲文标志
+breakout alcove | element | CN,SG | 休息凹室 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+breakout alcove | element | TW | 休息凹室 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+building entrance | element | CN,SG | 建筑出入口 | TRANSLATION | code_term | instrument | https://ghzrzyw.beijing.gov.cn/biaozhunguanli/bz/jzsj/202002/P020200221571327630359.pdf | DB11/1222-2015 clause 4.6.1 | Simplified (CN, SG); found in CN source only, SG use not verified
+building entrance | element | TW | 建築物出入口 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 建筑出入口
+building management system | element | CN,SG | 楼宇管理系统 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+building management system | element | TW | 建築物管理系統 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 楼宇管理系统
+cabinet latch | element | CN,SG | 柜门锁扣 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+cabinet latch | element | TW | 櫃門鎖扣 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+cabinet pull | element | CN,SG | 柜门拉手 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+cabinet pull | element | TW | 櫃門拉手 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+call point | element | CN,SG | 呼叫点 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+call point | element | TW | 呼叫點 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+call indicator light | element | CN,SG | 呼叫指示灯 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+call indicator light | element | TW | 呼叫指示燈 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+canopy | element | CN,SG | 雨棚 | TRANSLATION | code_term | instrument | https://ghzrzyw.beijing.gov.cn/biaozhunguanli/bz/jzsj/202002/P020200221571327630359.pdf | DB11/1222-2015 clause 6.1.7 | Simplified (CN, SG); found in CN source only, SG use not verified
+canopy | element | TW | 雨遮 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 雨棚
+visual caption display | element | CN,SG | 字幕显示屏 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+visual caption display | element | TW | 字幕顯示器 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 字幕显示屏
+carpet | element | CN,SG | 地毯 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+carpet | element | TW | 地毯 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+ceiling hoist | element | CN,SG | 天轨移位机 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+ceiling hoist | element | TW | 天花板軌道移位機 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 天轨移位机
+ceiling hoist track | element | CN,SG | 移位机吊轨 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+ceiling hoist track | element | TW | 移位機吊軌 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+chemical fume extraction | element | CN,SG | 化学烟气排风 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+chemical fume extraction | element | TW | 化學煙氣排氣 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 化学烟气排风
+clerestory | element | CN,SG | 高侧窗 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+clerestory | element | TW | 高側窗 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+colour-coded wayfinding zone | element | CN,SG | 色彩编码寻路分区 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+colour-coded wayfinding zone | element | TW | 色彩編碼尋路分區 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+contrast strip at level change | element | CN,SG | 高差处对比色带 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+contrast strip at level change | element | TW | 高差處對比色帶 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+user-operated control | element | CN,SG | 用户操作控制器 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+user-operated control | element | TW | 使用者操作控制器 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 用户操作控制器
+convex mirror | element | CN,SG | 凸面镜 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+convex mirror | element | TW | 凸面鏡 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+cooktop | element | CN,SG | 灶具 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+cooktop | element | TW | 爐具 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 灶具
+corner cabinet carousel | element | CN,SG | 转角柜转篮 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+corner cabinet carousel | element | TW | 轉角櫃轉盤 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 转角柜转篮
+corridor | element | CN,SG | 走廊 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+corridor | element | TW | 走廊 | TRANSLATION | code_term | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 204.2.4 【室內通路走廊迴轉空間】 | Traditional (TW); same term as mainland, Traditional script
+corridor junction | element | CN,SG | 走廊交叉口 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+corridor junction | element | TW | 走廊交叉口 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+countertop | element | CN,SG | 台面 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+countertop | element | TW | 檯面 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+defensible seating | element | CN,TW,SG | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] seating positioned and arranged so occupants can survey and control their immediate territory (Newman's defensible space applied to seating); no established Chinese building-sector term found; applies to Simplified (CN, SG) and Traditional (TW)
+desk | element | CN,SG | 办公桌 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+desk | element | TW | 辦公桌 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+diffuse lighting | element | CN,SG | 漫射照明 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+diffuse lighting | element | TW | 漫射照明 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+dimming control | element | CN,SG | 调光控制 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+dimming control | element | TW | 調光控制 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+dining table | element | CN,SG | 餐桌 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+dining table | element | TW | 餐桌 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+directional speaker | element | CN,SG | 定向扬声器 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+directional speaker | element | TW | 指向性喇叭 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 定向扬声器
+dishwasher | element | CN,SG | 洗碗机 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+dishwasher | element | TW | 洗碗機 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+door closer | element | CN,SG | 闭门器 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+door closer | element | TW | 門弓器 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 闭门器
+door frame | element | CN,SG | 门框 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+door frame | element | TW | 門框 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+door hardware | element | CN,SG | 门五金 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+door hardware | element | TW | 門五金 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+door identification plate | element | CN,SG | 门牌 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+door identification plate | element | TW | 門牌 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+door lock | element | CN,SG | 门锁 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+door lock | element | TW | 門鎖 | TRANSLATION | code_term | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 205.4.4 【門鎖】 | Traditional (TW); same term as mainland, Traditional script
+door mat | element | CN,SG | 门垫 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+door mat | element | TW | 門墊 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+drain | element | CN,SG | 地漏 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+drain | element | TW | 落水頭 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 地漏
+drain cover | element | CN,SG | 排水盖板 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+drain cover | element | TW | 排水蓋板 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+drainage channel | element | CN,SG | 排水沟 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+drainage channel | element | TW | 排水溝 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+duct | element | CN,SG | 风管 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+duct | element | TW | 風管 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+electric vehicle charge point | element | CN,SG | 充电桩 | TRANSLATION | code_term | instrument | https://wwj.beijing.gov.cn/bjww/362679/362680/482911/743898113/2026010611015199984.pdf | DB11/T 2490-2025 clause 5.7.2 | Simplified (CN, SG); found in CN source only, SG use not verified
+electric vehicle charge point | element | TW | 電動車充電樁 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 充电桩
+emergency pull cord | element | CN,SG | 紧急呼叫拉绳 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+emergency pull cord | element | TW | 緊急求助拉繩 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 紧急呼叫拉绳
+entrance door | element | CN,SG | 入口门 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+entrance door | element | TW | 入口門 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+entrance landing | element | CN,SG | 入口平台 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+entrance landing | element | TW | 入口平台 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+entrance luminaire | element | CN,SG | 入口灯具 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+entrance luminaire | element | TW | 入口燈具 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+entrance vestibule | element | CN,SG | 门斗 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+entrance vestibule | element | TW | 玄關 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 门斗
+entry activation control | element | CN,SG | 开门启动装置 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+entry activation control | element | TW | 開門啟動裝置 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+entry atrium | element | CN,SG | 入口中庭 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+entry atrium | element | TW | 入口中庭 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+environmental control unit | element | CN,SG | 环境控制器 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+environmental control unit | element | TW | 環境控制器 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+escalator | element | CN,SG | 自动扶梯 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+escalator | element | TW | 電扶梯 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 自动扶梯
+evacuation lift | element | CN,SG | 疏散电梯 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+evacuation lift | element | TW | 避難用昇降機 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 疏散电梯
+external keypad | element | CN,SG | 室外密码键盘 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+external keypad | element | TW | 室外密碼鍵盤 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+extract fan | element | CN,SG | 排风扇 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+extract fan | element | TW | 排風機 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 排风扇
+extract ventilation | element | CN,SG | 排风 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+extract ventilation | element | TW | 排氣 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 排风
+eye-gaze screen | element | CN,SG | 眼控屏幕 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+eye-gaze screen | element | TW | 眼控螢幕 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 眼控屏幕
+fire alarm panel | element | CN,SG | 火灾报警控制器 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+fire alarm panel | element | TW | 火警受信總機 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 火灾报警控制器
+fire door | element | CN,SG | 防火门 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+fire door | element | TW | 防火門 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+fixed storage | element | CN,SG | 固定收纳 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+fixed storage | element | TW | 固定收納 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+floating plant room | element | CN,TW,SG | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] a plant room structurally isolated on resilient mounts so machine vibration and noise do not reach adjoining spaces; no established Chinese building-sector term found; applies to Simplified (CN, SG) and Traditional (TW)
+floor surface | element | CN,SG | 地面 | TRANSLATION | code_term | instrument | https://ghzrzyw.beijing.gov.cn/biaozhunguanli/bz/jzsj/202002/P020200221571327630359.pdf | DB11/1222-2015 clause 4.4.2 | Simplified (CN, SG); found in CN source only, SG use not verified
+floor surface | element | TW | 地板面 | TRANSLATION | regional_variant | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 204.2.3 【室內通路走廊突出物限制】 | Traditional (TW); Taiwan term differs from mainland 地面
+flush control | element | CN,SG | 冲水控制 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+flush control | element | TW | 沖水控制 | TRANSLATION | code_term | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 505.4 【沖水控制】 | Traditional (TW); same term as mainland, Traditional script
+focus room | element | CN,SG | 专注室 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+focus room | element | TW | 專注室 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+fold-down seat | element | CN,SG | 折叠座椅 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+fold-down seat | element | TW | 折疊座椅 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+fold-down shower seat | element | CN,SG | 折叠式淋浴椅 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+fold-down shower seat | element | TW | 折疊式沐浴椅 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 折叠式淋浴椅
+fragrance-free zone | element | CN,SG | 无香区 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+fragrance-free zone | element | TW | 無香區 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+furniture layout | element | CN,SG | 家具布局 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+furniture layout | element | TW | 家具配置 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 家具布局
+garage door | element | CN,SG | 车库门 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+garage door | element | TW | 車庫門 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+garage interior door | element | CN,SG | 车库内门 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+garage interior door | element | TW | 車庫內門 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+garden path | element | CN,SG | 园路 | TRANSLATION | code_term | instrument | https://ghzrzyw.beijing.gov.cn/biaozhunguanli/bz/jzsj/202002/P020200221571327630359.pdf | DB11/1222-2015 clause 2.0.5 | Simplified (CN, SG); found in CN source only, SG use not verified
+garden path | element | TW | 庭園步道 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 园路
+gate | element | CN,SG | 大门 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+gate | element | TW | 大門 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+glazing | element | CN,SG | 玻璃 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+glazing | element | TW | 玻璃 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+gradual lighting transition zone | element | CN,SG | 渐变照明过渡区 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+gradual lighting transition zone | element | TW | 漸變照明過渡區 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+green wall | element | CN,SG | 垂直绿化 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+green wall | element | TW | 綠牆 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 垂直绿化
+handrail | element | CN,SG | 扶手 | TRANSLATION | code_term | instrument | https://ghzrzyw.beijing.gov.cn/biaozhunguanli/bz/jzsj/202002/P020200221571327630359.pdf | DB11/1222-2015 clause 5.2.1 | Simplified (CN, SG); found in CN source only, SG use not verified
+handrail | element | TW | 扶手 | TRANSLATION | code_term | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 202.1 【組成】 | Traditional (TW); same term as mainland, Traditional script
+hanging rod | element | CN,SG | 挂衣杆 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+hanging rod | element | TW | 掛衣桿 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 挂衣杆
+haptic communication clear floor zone | element | CN,TW,SG | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] a free floor area kept clear so a person can give or receive touch-based (haptic) communication; no established Chinese building-sector term found; applies to Simplified (CN, SG) and Traditional (TW)
+hard floor strip | element | CN,SG | 硬质地面带 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+hard floor strip | element | TW | 硬質地板帶 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 硬质地面带
+heated floor | element | CN,SG | 地暖 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+heated floor | element | TW | 地暖 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+heated towel rail | element | CN,SG | 电热毛巾架 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+heated towel rail | element | TW | 電熱毛巾架 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+height-adjustable base unit | element | CN,SG | 可升降底柜 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+height-adjustable base unit | element | TW | 可升降底櫃 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+height-adjustable changing bench | element | CN,SG | 可升降护理台 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+height-adjustable changing bench | element | TW | 可升降更衣檯 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 可升降护理台
+height-adjustable desk | element | CN,SG | 升降桌 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+height-adjustable desk | element | TW | 升降桌 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+hepa filtration | element | CN,SG | HEPA 高效过滤 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+hepa filtration | element | TW | HEPA 高效過濾 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+hoist motor unit | element | CN,SG | 移位机电机单元 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+hoist motor unit | element | TW | 移位機馬達單元 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 移位机电机单元
+horizontal rail or ledge | element | CN,SG | 水平横杆或台沿 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+horizontal rail or ledge | element | TW | 水平橫桿或檯沿 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 水平横杆或台沿
+hvac system | element | CN,SG | 暖通空调系统 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+hvac system | element | TW | 空調系統 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 暖通空调系统
+hydrotherapy pool | element | CN,SG | 水疗池 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+hydrotherapy pool | element | TW | 水療池 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+indirect lighting | element | CN,SG | 间接照明 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+indirect lighting | element | TW | 間接照明 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+individual environmental control | element | CN,SG | 个体环境调控 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+individual environmental control | element | TW | 個人環境控制 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 个体环境调控
+indoor air quality | element | CN,SG | 室内空气质量 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+indoor air quality | element | TW | 室內空氣品質 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 室内空气质量
+interior planting | element | CN,SG | 室内绿化 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+interior planting | element | TW | 室內植栽 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 室内绿化
+induction cooktop | element | CN,SG | 电磁炉 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+induction cooktop | element | TW | 電磁爐 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+intercom | element | CN,SG | 对讲系统 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+intercom | element | TW | 對講機 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 对讲系统
+intermediate landing | element | CN,SG | 中间休息平台 | TRANSLATION | code_term | instrument | https://ghzrzyw.beijing.gov.cn/biaozhunguanli/bz/jzsj/202002/P020200221571327630359.pdf | DB11/1222-2015 clause 6.2.2 | Simplified (CN, SG); found in CN source only, SG use not verified
+intermediate landing | element | TW | 中間平台 | TRANSLATION | regional_variant | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 206.3.2 【中間平台】 | Traditional (TW); Taiwan term differs from mainland 中间休息平台
+internal partition | element | CN,SG | 室内隔墙 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+internal partition | element | TW | 室內隔間 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 室内隔墙
+interpreter position | element | CN,SG | 手语译员位置 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+interpreter position | element | TW | 手語翻譯員位置 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 手语译员位置
+intervenor adjacency zone | element | CN,TW,SG | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] the area next to a deafblind person reserved for the intervenor (the person who relays visual and auditory information by touch); no established Chinese building-sector term found; applies to Simplified (CN, SG) and Traditional (TW)
+kickplate | element | CN,SG | 踢脚板 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+kickplate | element | TW | 踢腳板 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+kiosk | element | CN,SG | 自助服务终端 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+kiosk | element | TW | 多媒體資訊站 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 自助服务终端
+landmark | element | CN,SG | 地标 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+landmark | element | TW | 地標 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+laundry appliance | element | CN,SG | 洗衣设备 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+laundry appliance | element | TW | 洗衣設備 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+laundry chute | element | CN,SG | 洗衣滑槽 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+laundry chute | element | TW | 洗衣滑槽 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+level entry | element | CN,SG | 平坡出入口 | TRANSLATION | code_term | instrument | https://ghzrzyw.beijing.gov.cn/biaozhunguanli/bz/jzsj/202002/P020200221571327630359.pdf | DB11/1222-2015 clause 6.1.2 | Simplified (CN, SG); found in CN source only, SG use not verified
+level entry | element | TW | 無高差出入口 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 平坡出入口
+lift car | element | CN,SG | 电梯轿厢 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+lift car | element | TW | 昇降機廂 | TRANSLATION | regional_variant | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 406 昇降機廂 | Traditional (TW); Taiwan term differs from mainland 电梯轿厢
+lift control | element | CN,SG | 电梯操作盘 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+lift control | element | TW | 昇降機操作盤 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 电梯操作盘
+lift door | element | CN,SG | 电梯门 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+lift door | element | TW | 昇降機門 | TRANSLATION | regional_variant | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 405 昇降機門 | Traditional (TW); Taiwan term differs from mainland 电梯门
+lift shaft | element | CN,SG | 电梯井道 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+lift shaft | element | TW | 昇降機道 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 电梯井道
+light switch | element | CN,SG | 照明开关 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+light switch | element | TW | 電燈開關 | TRANSLATION | regional_variant | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 502.4 【電燈開關】 | Traditional (TW); Taiwan term differs from mainland 照明开关
+light well | element | CN,SG | 采光井 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+light well | element | TW | 採光井 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+lighting transition zone | element | CN,SG | 照明过渡区 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+lighting transition zone | element | TW | 照明過渡區 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+low surface temperature radiator | element | CN,SG | 低表面温度散热器 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+low surface temperature radiator | element | TW | 低表面溫度散熱器 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+lowered counter section | element | CN,SG | 低位服务台 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+lowered counter section | element | TW | 低位服務檯 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+luminaire | element | CN,SG | 灯具 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+luminaire | element | TW | 燈具 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+luminaire control | element | CN,SG | 灯具控制 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+luminaire control | element | TW | 燈具控制 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+mechanical plant | element | CN,SG | 机电设备 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+mechanical plant | element | TW | 機電設備 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+medication storage | element | CN,SG | 药品储存 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+medication storage | element | TW | 藥品儲存 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+memory box | element | CN,SG | 记忆盒 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+memory box | element | TW | 記憶盒 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+menu | element | CN,SG | 菜单 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+menu | element | TW | 菜單 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+microwave | element | CN,SG | 微波炉 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+microwave | element | TW | 微波爐 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+mirror | element | CN,SG | 镜子 | TRANSLATION | code_term | instrument | https://yllhj.beijing.gov.cn/sdlh/ylkj/bzgf/201911/P020220208599307749279.pdf | DB11/T 746-2010 clause 7.4 | Simplified (CN, SG); found in CN source only, SG use not verified
+mirror | element | TW | 鏡子 | TRANSLATION | code_term | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 504.3 【鏡子】 | Traditional (TW); same term as mainland, Traditional script
+motion-activated night lighting | element | CN,SG | 感应夜灯 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+motion-activated night lighting | element | TW | 感應夜燈 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+natural lighting | element | CN,SG | 自然采光 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+natural lighting | element | TW | 自然採光 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+noise-absorbing floor | element | CN,SG | 吸声地面 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+noise-absorbing floor | element | TW | 吸音地板 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 吸声地面
+nurse call | element | CN,SG | 护士呼叫系统 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+nurse call | element | TW | 護理呼叫系統 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 护士呼叫系统
+operable partition | element | CN,SG | 活动隔断 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+operable partition | element | TW | 活動隔間 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 活动隔断
+oven | element | CN,SG | 烤箱 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+oven | element | TW | 烤箱 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+overhead hoist | element | CN,SG | 悬吊式移位机 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+overhead hoist | element | TW | 懸吊式移位機 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+overnight pathway lighting | element | CN,SG | 夜间路径照明 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+overnight pathway lighting | element | TW | 夜間路徑照明 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+pager charging station | element | CN,SG | 寻呼机充电座 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+pager charging station | element | TW | 呼叫器充電座 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 寻呼机充电座
+panic hardware | element | CN,SG | 推杠锁 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+panic hardware | element | TW | 逃生推桿 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 推杠锁
+passing bay | element | CN,SG | 错车空间 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+passing bay | element | TW | 會車空間 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 错车空间
+peninsular wc | element | CN,TW,SG | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] a WC compartment arranged like a peninsula so it can be approached and used from both sides; no established Chinese building-sector term found; applies to Simplified (CN, SG) and Traditional (TW)
+perch stool | element | CN,SG | 倚靠凳 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+perch stool | element | TW | 倚靠凳 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+personal cooling | element | CN,SG | 个人降温 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+personal cooling | element | TW | 個人降溫 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+personal listening receiver | element | CN,SG | 个人收听接收器 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+personal listening receiver | element | TW | 個人收聽接收器 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+personal pager system | element | CN,SG | 个人寻呼系统 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+personal pager system | element | TW | 個人呼叫系統 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 个人寻呼系统
+planter | element | CN,SG | 种植槽 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+planter | element | TW | 植栽槽 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 种植槽
+platform lift | element | CN,SG | 升降平台 | TRANSLATION | code_term | instrument | https://wwj.beijing.gov.cn/bjww/362679/362680/482911/743898113/2026010611015199984.pdf | DB11/T 2490-2025 clause 5.5 | Simplified (CN, SG); found in CN source only, SG use not verified
+platform lift | element | TW | 昇降平台 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 升降平台
+pool hoist | element | CN,SG | 泳池移位机 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+pool hoist | element | TW | 泳池移位機 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+portable floor hoist | element | CN,SG | 移动式移位机 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+portable floor hoist | element | TW | 移動式移位機 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+property boundary | element | CN,SG | 用地红线 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+property boundary | element | TW | 基地境界線 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 用地红线
+proximal stabilisation surface | element | CN,TW,SG | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] a surface that supports the forearm or trunk close to the body to stabilise the person during a task; no established Chinese building-sector term found; applies to Simplified (CN, SG) and Traditional (TW)
+public address system | element | CN,SG | 公共广播系统 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+public address system | element | TW | 廣播系統 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 公共广播系统
+pull-out drawer | element | CN,SG | 拉出式抽屉 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+pull-out drawer | element | TW | 拉出式抽屜 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+push-pad | element | CN,SG | 开门按压板 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+push-pad | element | TW | 開門按壓板 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+queue system | element | CN,SG | 排队叫号系统 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+queue system | element | TW | 叫號系統 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 排队叫号系统
+quiet room | element | CN,SG | 安静室 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+quiet room | element | TW | 安靜室 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+quiet zone | element | CN,SG | 安静区 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+quiet zone | element | TW | 安靜區 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+radiant heating panel | element | CN,SG | 辐射供暖板 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+radiant heating panel | element | TW | 輻射供暖板 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+ramp | element | CN,SG | 坡道 | TRANSLATION | code_term | instrument | https://ghzrzyw.beijing.gov.cn/biaozhunguanli/bz/jzsj/202002/P020200221571327630359.pdf | DB11/1222-2015 clause 4.1.3 | Simplified (CN, SG); found in CN source only, SG use not verified
+ramp | element | TW | 坡道 | TRANSLATION | code_term | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 202.1 【組成】 | Traditional (TW); same term as mainland, Traditional script
+range hood | element | CN,SG | 抽油烟机 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+range hood | element | TW | 排油煙機 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 抽油烟机
+reception counter | element | CN,SG | 接待台 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+reception counter | element | TW | 接待櫃檯 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 接待台
+recumbent rest surface | element | CN,TW,SG | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] a flat surface on which a person can lie down to rest; no established Chinese building-sector term found; applies to Simplified (CN, SG) and Traditional (TW)
+refrigerator | element | CN,SG | 冰箱 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+refrigerator | element | TW | 冰箱 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+refuge area | element | CN,SG | 避难区 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+refuge area | element | TW | 避難區 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+refuge intercom | element | CN,SG | 避难对讲机 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+refuge intercom | element | TW | 避難對講機 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+remote captioning network connection | element | CN,SG | 远程字幕网络连接 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+remote captioning network connection | element | TW | 遠端字幕網路連線 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 远程字幕网络连接
+remote door release | element | CN,SG | 远程开锁 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+remote door release | element | TW | 遠端開鎖 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 远程开锁
+switch | element | CN,SG | 开关 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+switch | element | TW | 開關 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+rooflight | element | CN,SG | 天窗 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+rooflight | element | TW | 天窗 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+safe | element | CN,SG | 保险箱 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+safe | element | TW | 保險箱 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+scene controller | element | CN,SG | 场景控制器 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+scene controller | element | TW | 場景控制器 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+seated task provision | element | CN,SG | 坐姿作业设施 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+seated task provision | element | TW | 坐姿作業設施 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+seating alcove | element | CN,SG | 座位凹室 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+seating alcove | element | TW | 座位凹室 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+sensory activity zone | element | CN,SG | 感官活动区 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+sensory activity zone | element | TW | 感官活動區 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+sensory gradient | element | CN,TW,SG | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] a graded change in sensory intensity (light, sound, colour, stimulation) across successive spaces; no established Chinese building-sector term found; applies to Simplified (CN, SG) and Traditional (TW)
+sensory retreat | element | CN,TW,SG | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] a small low-stimulation space a person can withdraw to when overloaded; no established Chinese building-sector term found; applies to Simplified (CN, SG) and Traditional (TW)
+sensory transition buffer | element | CN,TW,SG | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] an intermediate space or zone that softens the change in sensory conditions between two areas; no established Chinese building-sector term found; applies to Simplified (CN, SG) and Traditional (TW)
+sensory-reduced workstation | element | CN,SG | 低感官刺激工位 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+sensory-reduced workstation | element | TW | 低感官刺激工作站 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 低感官刺激工位
+service counter | element | CN,SG | 服务台 | TRANSLATION | code_term | instrument | https://yllhj.beijing.gov.cn/sdlh/ylkj/bzgf/201911/P020220208599307749279.pdf | DB11/T 746-2010 clause 8.2 | Simplified (CN, SG); found in CN source only, SG use not verified
+service counter | element | TW | 服務台 | TRANSLATION | regional_variant | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 504.4.2 【連接裝置】 | Traditional (TW); Taiwan term differs from mainland 服务台
+shelf | element | CN,SG | 搁板 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+shelf | element | TW | 層板 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 搁板
+shelf unit | element | CN,SG | 置物架 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+shelf unit | element | TW | 置物架 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+shower | element | CN,SG | 淋浴间 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+shower | element | TW | 淋浴間 | TRANSLATION | code_term | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 601 適用範圍 | Traditional (TW); same term as mainland, Traditional script
+shower control | element | CN,SG | 淋浴龙头 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+shower control | element | TW | 水龍頭操作桿 | TRANSLATION | regional_variant | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 606.4 【水龍頭操作桿及蓮蓬頭位置】 | Traditional (TW); Taiwan term differs from mainland 淋浴龙头
+sign | element | CN,SG,UN | 标志 | TRANSLATION | code_term | instrument | https://documents.un.org/api/symbol/access?s=A/RES/61/106&l=zh&t=pdf | CRPD A/RES/61/106 (Chinese text) 第九条 | Simplified (CN, SG, UN); found in CN/UN source only, SG use not verified
+sign | element | TW | 標誌 | TRANSLATION | code_term | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 104.8 【標誌】 | Traditional (TW); same term as mainland, Traditional script
+sign | element | CN,SG | 标识 | SYNONYM | code_term | instrument | https://ghzrzyw.beijing.gov.cn/biaozhunguanli/bz/jzsj/202002/P020200221571327630359.pdf | DB11/1222-2015 clause 4.1.3 | Simplified (CN, SG); found in CN source only, SG use not verified
+sign | element | TW | 標識 | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+sink | element | CN,SG | 水槽 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+sink | element | TW | 水槽 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+sip-and-puff interface | element | CN,SG | 吸吹控制接口 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+sip-and-puff interface | element | TW | 吸吹控制介面 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 吸吹控制接口
+sling | element | CN,SG | 移位吊带 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+sling | element | TW | 移位吊帶 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+smart lock | element | CN,SG | 智能门锁 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+smart lock | element | TW | 智慧門鎖 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 智能门锁
+soap and shampoo dispenser | element | CN,SG | 皂液洗发液分配器 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+soap and shampoo dispenser | element | TW | 皂液及洗髮精給液器 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 皂液洗发液分配器
+solar shading | element | CN,SG | 遮阳 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+solar shading | element | TW | 遮陽 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+sound field system | element | CN,SG | 声场扩声系统 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+sound field system | element | TW | 音場系統 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 声场扩声系统
+staff contact point | element | CN,SG | 工作人员联系点 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+staff contact point | element | TW | 工作人員聯絡點 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 工作人员联系点
+stair nosing | element | CN,SG | 踏步前缘 | TRANSLATION | code_term | instrument | https://ghzrzyw.beijing.gov.cn/biaozhunguanli/bz/jzsj/202002/P020200221571327630359.pdf | DB11/1222-2015 clause 6.4.5 | Simplified (CN, SG); found in CN source only, SG use not verified
+stair nosing | element | TW | 梯級鼻端 | TRANSLATION | regional_variant | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 303.2 【樓梯轉折設計】 | Traditional (TW); Taiwan term differs from mainland 踏步前缘
+stairlift | element | CN,SG | 楼梯升降椅 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+stairlift | element | TW | 樓梯升降椅 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+stairwell pressurisation | element | CN,SG | 楼梯间加压送风 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+stairwell pressurisation | element | TW | 樓梯間加壓送風 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+supplemental radiant heating | element | CN,SG | 辅助辐射供暖 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+supplemental radiant heating | element | TW | 輔助輻射供暖 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+tactile building map station | element | CN,SG | 建筑触觉地图站 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+tactile building map station | element | TW | 建築觸覺地圖站 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+tactile departure board | element | CN,SG | 触觉发车信息板 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+tactile departure board | element | TW | 觸覺發車資訊板 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 触觉发车信息板
+tactile map | element | CN,SG | 触觉地图 | TRANSLATION | code_term | instrument | https://wwj.beijing.gov.cn/bjww/362679/362680/482911/743898113/2026010611015199984.pdf | DB11/T 2490-2025 clause 5.12.5 | Simplified (CN, SG); found in CN source only, SG use not verified
+tactile map | element | TW | 觸覺地圖 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+tactile model | element | CN,SG | 触觉模型 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+tactile model | element | TW | 觸覺模型 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+tactile texture variety | element | CN,SG | 触觉材质差异 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+tactile texture variety | element | TW | 觸覺材質差異 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+tactile transition strip | element | CN,SG | 触觉过渡条 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+tactile transition strip | element | TW | 觸覺過渡條 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+tap | element | CN,SG | 水龙头 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+tap | element | TW | 水龍頭 | TRANSLATION | code_term | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 507.4 【水龍頭】 | Traditional (TW); same term as mainland, Traditional script
+task lighting | element | CN,SG | 局部照明 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+task lighting | element | TW | 作業照明 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 局部照明
+thermal envelope | element | CN,SG | 围护结构 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+thermal envelope | element | TW | 建築外殼 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 围护结构
+thermal mass | element | CN,SG | 热质量 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+thermal mass | element | TW | 熱質量 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+thermal zoning | element | CN,SG | 热分区 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+thermal zoning | element | TW | 熱分區 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+thermostat | element | CN,SG | 温控器 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+thermostat | element | TW | 溫控器 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+through-floor lift | element | CN,SG | 层间升降机 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+through-floor lift | element | TW | 層間昇降機 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 层间升降机
+toilet | element | CN,SG | 坐便器 | TRANSLATION | code_term | instrument | https://wwj.beijing.gov.cn/bjww/362679/362680/482911/743898113/2026010611015199984.pdf | DB11/T 2490-2025 clause 5.8.4 | Simplified (CN, SG); found in CN source only, SG use not verified
+toilet | element | TW | 馬桶 | TRANSLATION | regional_variant | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 505 馬桶及扶手 | Traditional (TW); Taiwan term differs from mainland 坐便器
+toilet door | element | CN,SG | 厕所门 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+toilet door | element | TW | 廁所門 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+toilet roll holder | element | CN,SG | 卫生纸架 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+toilet roll holder | element | TW | 衛生紙架 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+toilet seat | element | CN,SG | 坐便器座圈 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+toilet seat | element | TW | 馬桶座墊 | TRANSLATION | regional_variant | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 504.4.1 【位置】 | Traditional (TW); Taiwan term differs from mainland 坐便器座圈
+towel hook | element | CN,SG | 毛巾挂钩 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+towel hook | element | TW | 毛巾掛鉤 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+transition zone | element | CN,SG | 过渡区 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+transition zone | element | TW | 過渡區 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+tunable white luminaire | element | CN,SG | 可调白光灯具 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+tunable white luminaire | element | TW | 可調色溫燈具 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 可调白光灯具
+uninterruptible power supply | element | CN,SG | 不间断电源 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+uninterruptible power supply | element | TW | 不斷電系統 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 不间断电源
+vibrating wake-up alarm | element | CN,SG | 振动式唤醒闹钟 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+vibrating wake-up alarm | element | TW | 振動式喚醒鬧鐘 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+vibration isolation pad | element | CN,SG | 隔振垫 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+vibration isolation pad | element | TW | 隔振墊 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+vibrotactile floor panel | element | CN,SG | 振动触觉地板 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+vibrotactile floor panel | element | TW | 振動觸覺地板 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+visual intercom | element | CN,SG | 可视对讲机 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+visual intercom | element | TW | 影像對講機 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 可视对讲机
+view to nature | element | CN,SG | 自然景观视野 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+view to nature | element | TW | 自然景觀視野 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+vision panel | element | CN,SG | 观察窗 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+vision panel | element | TW | 觀察窗 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+visual paging display | element | CN,SG | 视觉呼叫显示屏 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+visual paging display | element | TW | 視覺呼叫顯示器 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 视觉呼叫显示屏
+visual schedule board | element | CN,SG | 视觉日程板 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+visual schedule board | element | TW | 視覺行程板 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 视觉日程板
+wall surface | element | CN,SG | 墙面 | TRANSLATION | code_term | instrument | https://ghzrzyw.beijing.gov.cn/biaozhunguanli/bz/jzsj/202002/P020200221571327630359.pdf | DB11/1222-2015 clause 6.1.5 | Simplified (CN, SG); found in CN source only, SG use not verified
+wall surface | element | TW | 牆面 | TRANSLATION | code_term | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 403.3 【主要入口樓層標誌】 | Traditional (TW); same term as mainland, Traditional script
+wardrobe | element | CN,SG | 衣柜 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+wardrobe | element | TW | 衣櫃 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+wardrobe door | element | CN,SG | 衣柜门 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+wardrobe door | element | TW | 衣櫃門 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+wardrobe rail | element | CN,SG | 衣柜挂衣杆 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+wardrobe rail | element | TW | 衣櫃掛衣桿 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 衣柜挂衣杆
+wash basin | element | CN,SG | 洗手盆 | TRANSLATION | code_term | instrument | https://ghzrzyw.beijing.gov.cn/biaozhunguanli/bz/jzsj/202002/P020200221571327630359.pdf | DB11/1222-2015 clause 7.3.1 | Simplified (CN, SG); found in CN source only, SG use not verified
+wash basin | element | TW | 洗面盆 | TRANSLATION | regional_variant | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 507 洗面盆 | Traditional (TW); Taiwan term differs from mainland 洗手盆
+water feature | element | CN,SG | 水景 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+water feature | element | TW | 水景 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+wet room | element | CN,SG | 湿区浴室 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+wet room | element | TW | 濕式浴室 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 湿区浴室
+wheelchair position | element | CN,SG | 轮椅停放位 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+wheelchair position | element | TW | 輪椅停放位置 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 轮椅停放位
+window | element | CN,SG | 窗户 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+window | element | TW | 窗戶 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+window operator | element | CN,SG | 开窗器 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+window operator | element | TW | 開窗器 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+window sill | element | CN,SG | 窗台 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+window sill | element | TW | 窗台 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+window stay | element | CN,SG | 窗撑 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+window stay | element | TW | 窗撐 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+wireless pendant | element | CN,SG | 无线求助吊坠 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+wireless pendant | element | TW | 無線求助吊墜 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+work surface | element | CN,SG | 工作台面 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+work surface | element | TW | 工作檯面 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 工作台面
+workstation | element | CN,SG | 工位 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+workstation | element | TW | 工作站 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 工位
+zero-threshold shower | element | CN,SG | 无门槛淋浴 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+zero-threshold shower | element | TW | 無門檻淋浴間 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 无门槛淋浴
+clear width | parameter | CN,SG | 净宽 | TRANSLATION | code_term | instrument | https://ghzrzyw.beijing.gov.cn/biaozhunguanli/bz/jzsj/202002/P020200221571327630359.pdf | DB11/1222-2015 clause 6.3.3 | Simplified (CN, SG); found in CN source only, SG use not verified
+clear width | parameter | TW | 淨寬 | TRANSLATION | code_term | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 205.3 【驗（收）票口】 | Traditional (TW); same term as mainland, Traditional script
+provision proportion | parameter | CN,SG | 设置比例 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+provision proportion | parameter | TW | 設置比例 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+run length | parameter | CN,SG | 连续长度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+run length | parameter | TW | 連續長度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+spacing | parameter | CN,SG | 间距 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+spacing | parameter | TW | 間距 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+notice period | parameter | CN,SG | 通知期限 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+notice period | parameter | TW | 通知期限 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+temperature variation over time | parameter | CN,SG | 温度随时间的变化 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+temperature variation over time | parameter | TW | 溫度隨時間的變化 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+response time | parameter | CN,SG | 响应时间 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+response time | parameter | TW | 響應時間 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+signal sound level | parameter | CN,SG | 信号声级 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+signal sound level | parameter | TW | 訊號聲級 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 信号声级
+air temperature | parameter | CN,SG | 空气温度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+air temperature | parameter | TW | 氣溫 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 空气温度
+auto-shutoff delay | parameter | CN,SG | 自动关闭延时 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+auto-shutoff delay | parameter | TW | 自動關閉延遲時間 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 自动关闭延时
+backup power duration | parameter | CN,SG | 备用电源持续时间 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+backup power duration | parameter | TW | 備用電源持續時間 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+grip diameter | parameter | CN,SG | 抓握直径 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+grip diameter | parameter | TW | 握持直徑 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 抓握直径
+inclination angle | parameter | CN,SG | 倾斜角度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+inclination angle | parameter | TW | 傾斜角度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+height above finish floor or ground | parameter | CN,SG | 距地面高度 | TRANSLATION | code_term | instrument | https://ghzrzyw.beijing.gov.cn/biaozhunguanli/bz/jzsj/202002/P020200221571327630359.pdf | DB11/1222-2015 clause 4.5.2 | Simplified (CN, SG); found in CN source only, SG use not verified
+height above finish floor or ground | parameter | TW | 距地板面高度 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 距地面高度
+travel distance | parameter | CN,SG | 行走距离 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+travel distance | parameter | TW | 行走距離 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+clear floor area | parameter | CN,SG | 净地面面积 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+clear floor area | parameter | TW | 淨空間 | TRANSLATION | regional_variant | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 207.3.2 【與壁面距離】 | Traditional (TW); Taiwan term differs from mainland 净地面面积
+clearance | parameter | CN,SG | 净空 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+clearance | parameter | TW | 淨空 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+placement offset | parameter | CN,SG | 安装偏移距离 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+placement offset | parameter | TW | 安裝偏移距離 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+depth | parameter | CN,SG | 深度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+depth | parameter | TW | 深度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+component size | parameter | CN,SG | 构件尺寸 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+component size | parameter | TW | 構件尺寸 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+captioning accuracy | parameter | CN,SG | 字幕准确率 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+captioning accuracy | parameter | TW | 字幕準確率 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+carbon dioxide concentration | parameter | CN,SG | 二氧化碳浓度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+carbon dioxide concentration | parameter | TW | 二氧化碳濃度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+coverage proportion | parameter | CN,SG | 覆盖比例 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+coverage proportion | parameter | TW | 覆蓋比例 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+character height | parameter | CN,SG | 字符高度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+character height | parameter | TW | 字符高度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+count | parameter | CN,SG | 数量 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+count | parameter | TW | 數量 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+chroma | parameter | CN,SG | 彩度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+chroma | parameter | TW | 彩度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+colour rendering index | parameter | CN,SG | 显色指数 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+colour rendering index | parameter | TW | 演色指數 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 显色指数
+level difference | parameter | CN,SG | 高差 | TRANSLATION | code_term | instrument | https://ghzrzyw.beijing.gov.cn/biaozhunguanli/bz/jzsj/202002/P020200221571327630359.pdf | DB11/1222-2015 clause 4.2.4 | Simplified (CN, SG); found in CN source only, SG use not verified
+level difference | parameter | TW | 高差 | TRANSLATION | code_term | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 202.2 【高差】 | Traditional (TW); same term as mainland, Traditional script
+daylight availability | parameter | CN,SG | 天然采光可利用度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+daylight availability | parameter | TW | 天然採光可利用度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+illuminance | parameter | CN,SG | 照度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+illuminance | parameter | TW | 照度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+door hold-open time | parameter | CN,SG | 门保持开启时间 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+door hold-open time | parameter | TW | 門保持開啟時間 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+door opening time | parameter | CN,SG | 开门时间 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+door opening time | parameter | TW | 開門時間 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+operating travel | parameter | CN,SG | 操作行程 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+operating travel | parameter | TW | 操作行程 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+duct velocity | parameter | CN,SG | 风管风速 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+duct velocity | parameter | TW | 風管風速 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+wait duration | parameter | CN,SG | 等待时间 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+wait duration | parameter | TW | 等待時間 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+sight distance | parameter | CN,SG | 视距 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+sight distance | parameter | TW | 視距 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+loop field strength | parameter | CN,SG | 感应环路磁场强度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+loop field strength | parameter | TW | 感應迴路磁場強度 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 感应环路磁场强度
+filtration efficiency | parameter | CN,SG | 过滤效率 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+filtration efficiency | parameter | TW | 過濾效率 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+luminous intensity | parameter | CN,SG | 发光强度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+luminous intensity | parameter | TW | 發光強度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+flash rate | parameter | CN,SG | 闪光频率 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+flash rate | parameter | TW | 閃光頻率 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+flicker frequency | parameter | CN,SG | 闪烁频率 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+flicker frequency | parameter | TW | 閃爍頻率 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+flicker modulation depth | parameter | CN,SG | 闪烁调制深度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+flicker modulation depth | parameter | TW | 閃爍調製深度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+room area | parameter | CN,SG | 房间面积 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+room area | parameter | TW | 房間面積 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+surface gradient | parameter | CN,SG | 表面坡度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+surface gradient | parameter | TW | 表面坡度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+surface temperature | parameter | CN,SG | 表面温度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+surface temperature | parameter | TW | 表面溫度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+frequency response | parameter | CN,SG | 频率响应 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+frequency response | parameter | TW | 頻率響應 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+ventilation rate | parameter | CN,SG | 通风量 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+ventilation rate | parameter | TW | 通風量 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+surface gloss | parameter | CN,SG | 表面光泽度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+surface gloss | parameter | TW | 表面光澤度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+grating gap width | parameter | CN,SG | 格栅间隙宽度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+grating gap width | parameter | TW | 格柵間隙寬度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+illuminance ratio | parameter | CN,SG | 照度比 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+illuminance ratio | parameter | TW | 照度比 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+indoor ambient noise level | parameter | CN,SG | 室内环境噪声级 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+indoor ambient noise level | parameter | TW | 室內背景噪音級 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 室内环境噪声级
+sound insulation rating | parameter | CN,SG | 计权隔声量 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+sound insulation rating | parameter | TW | 加權隔音指數 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 计权隔声量
+inter-room temperature difference | parameter | CN,SG | 房间之间温差 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+inter-room temperature difference | parameter | TW | 房間之間溫差 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+light transmission | parameter | CN,SG | 透光率 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+light transmission | parameter | TW | 透光率 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+load rating | parameter | CN,SG | 额定载荷 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+load rating | parameter | TW | 額定荷重 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 额定载荷
+cable cross-section | parameter | CN,SG | 电缆截面积 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+cable cross-section | parameter | TW | 電纜截面積 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+luminaire cutoff angle | parameter | CN,SG | 遮光角 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+luminaire cutoff angle | parameter | TW | 遮光角 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+maintenance interval | parameter | CN,SG | 维护周期 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+maintenance interval | parameter | TW | 維護週期 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+melanopic illuminance | parameter | CN,SG | 黑视素照度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+melanopic illuminance | parameter | TW | 黑視素照度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+luminance contrast | parameter | CN,SG | 亮度对比度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+luminance contrast | parameter | TW | 亮度對比 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 亮度对比度
+material density | parameter | CN,SG | 材料密度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+material density | parameter | TW | 材料密度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+outlet water temperature | parameter | CN,SG | 出水温度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+outlet water temperature | parameter | TW | 出水溫度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+pattern spatial frequency | parameter | CN,SG | 图案空间频率 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+pattern spatial frequency | parameter | TW | 圖案空間頻率 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+detection range | parameter | CN,SG | 探测范围 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+detection range | parameter | TW | 偵測範圍 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 探测范围
+ingress protection rating | parameter | CN,SG | 外壳防护等级 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+ingress protection rating | parameter | TW | 防護等級 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 外壳防护等级
+planting density | parameter | CN,SG | 种植密度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+planting density | parameter | TW | 種植密度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+pre-heating lead time | parameter | CN,SG | 预热提前时间 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+pre-heating lead time | parameter | TW | 預熱提前時間 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+pressure differential | parameter | CN,SG | 压差 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+pressure differential | parameter | TW | 壓差 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+ramp run length | parameter | CN,SG | 轮椅坡道水平长度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+ramp run length | parameter | TW | 輪椅坡道水平長度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+rise | parameter | CN,SG | 高度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+rise | parameter | TW | 高度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+operating torque | parameter | CN,SG | 操作扭矩 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+operating torque | parameter | TW | 操作扭力 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 操作扭矩
+signal-to-noise ratio | parameter | CN,SG | 信噪比 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+signal-to-noise ratio | parameter | TW | 訊噪比 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 信噪比
+size of graphical symbols | parameter | CN,SG | 图形符号尺寸 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+size of graphical symbols | parameter | TW | 圖形符號尺寸 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+slip resistance | parameter | CN,SG | 防滑性能 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+slip resistance | parameter | TW | 防滑性 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 防滑性能
+solar heat gain coefficient | parameter | CN,SG | 太阳得热系数 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+solar heat gain coefficient | parameter | TW | 太陽得熱係數 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+speed | parameter | CN,SG | 速度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+speed | parameter | TW | 速度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+tactile character relief height | parameter | CN,SG | 触觉字符凸起高度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+tactile character relief height | parameter | TW | 浮凸字高度 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 触觉字符凸起高度
+tactile dome height | parameter | CN,SG | 圆点凸起高度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+tactile dome height | parameter | TW | 圓點凸起高度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+tactile rib height | parameter | CN,SG | 凸条高度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+tactile rib height | parameter | TW | 條狀凸起高度 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 凸条高度
+thermal transmittance | parameter | CN,SG | 传热系数 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+thermal transmittance | parameter | TW | 熱傳透率 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 传热系数
+thermostat setpoint range | parameter | CN,SG | 温控器设定范围 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+thermostat setpoint range | parameter | TW | 溫控器設定範圍 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+volatile organic compound concentration | parameter | CN,SG | 挥发性有机化合物浓度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+volatile organic compound concentration | parameter | TW | 揮發性有機化合物濃度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+travel time | parameter | CN,SG | 行进时间 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+travel time | parameter | TW | 行進時間 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+unified glare rating | parameter | CN,SG | 统一眩光值 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+unified glare rating | parameter | TW | 統一眩光值 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+vibration magnitude | parameter | CN,SG | 振动幅度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+vibration magnitude | parameter | TW | 振動幅度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+vibration frequency | parameter | CN,SG | 振动频率 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+vibration frequency | parameter | TW | 振動頻率 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+visual character height | parameter | CN,SG | 文字高度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+visual character height | parameter | TW | 文字高度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+window-to-wall ratio | parameter | CN,SG | 窗墙面积比 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+window-to-wall ratio | parameter | TW | 開窗率 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 窗墙面积比
+engineering discipline coordination | method | CN,SG | 各专业协调 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+engineering discipline coordination | method | TW | 各專業協調 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+spatial change protocol | method | CN,SG | 空间变更规程 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+spatial change protocol | method | TW | 空間變更規程 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+commissioning and compliance testing | method | CN,SG | 调试及合规性检测 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+commissioning and compliance testing | method | TW | 試運轉及符合性檢測 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 调试及合规性检测
+periodic testing and maintenance | method | CN,SG | 定期检测与维护 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+periodic testing and maintenance | method | TW | 定期檢測與維護 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+attention restoration criteria | method | CN,SG | 注意力恢复评价标准 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+attention restoration criteria | method | TW | 注意力恢復評價標準 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+fragrance-free policy and compliance | method | CN,SG | 无香环境政策及执行 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+fragrance-free policy and compliance | method | TW | 無香環境政策及執行 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+cleaning specification preserving surface performance | method | CN,SG | 保持表面性能的清洁规范 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+cleaning specification preserving surface performance | method | TW | 維持表面性能之清潔規範 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 保持表面性能的清洁规范
+person-centred practice | method | CN,SG | 以人为中心的实践 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+person-centred practice | method | TW | 以人為中心之實務 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 以人为中心的实践
+conflict register | method | CN,SG | 冲突登记册 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+conflict register | method | TW | 衝突登記冊 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+design-stage gate and brief | method | CN,SG | 设计阶段节点审查与设计任务书 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+design-stage gate and brief | method | TW | 設計階段關卡審查與設計需求書 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 设计阶段节点审查与设计任务书
+evacuation and emergency planning | method | CN,SG | 疏散与应急预案 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+evacuation and emergency planning | method | TW | 避難疏散及緊急應變計畫 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 疏散与应急预案
+specialist consultant engagement | method | CN,SG | 专业顾问参与 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+specialist consultant engagement | method | TW | 專業顧問參與 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+occupational therapy assessment | method | CN,SG | 作业治疗评估 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+occupational therapy assessment | method | TW | 職能治療評估 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 作业治疗评估
+workplace | space | CN,SG | 工作场所 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+workplace | space | TW | 工作場所 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+hospitality building | space | CN,SG | 旅馆建筑 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+hospitality building | space | TW | 旅館建築 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+entry or reception | space | CN,SG | 入口或接待区 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+entry or reception | space | TW | 入口或接待區 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+assembly space | space | CN,SG | 集会场所 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+assembly space | space | TW | 集會空間 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 集会场所
+supported residential setting | space | CN,SG | 支持性居住场所 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+supported residential setting | space | TW | 支持性居住場所 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+bathroom | space | CN,SG | 卫生间 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+bathroom | space | TW | 浴室 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 卫生间
+bedroom | space | CN,SG | 卧室 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+bedroom | space | TW | 臥室 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+education building | space | CN,SG | 教育建筑 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+education building | space | TW | 教育建築 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+meeting space | space | CN,SG | 会议空间 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+meeting space | space | TW | 會議空間 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+healthcare building | space | CN,SG | 医疗建筑 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+healthcare building | space | TW | 醫療建築 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+cultural building | space | CN,SG | 文化建筑 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+cultural building | space | TW | 文化建築 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+entry | space | CN,SG | 入口 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+entry | space | TW | 入口 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+fitting room | space | CN,SG | 试衣间 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+fitting room | space | TW | 試衣間 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+quiet or sensory space | space | CN,SG | 安静或感官空间 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+quiet or sensory space | space | TW | 安靜或感官空間 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+garage and vehicle space | space | CN,SG | 车库及车辆空间 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+garage and vehicle space | space | TW | 車庫及車輛空間 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+hallway and internal circulation | space | CN,SG | 走廊及室内交通流线 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+hallway and internal circulation | space | TW | 走廊及室內動線 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 走廊及室内交通流线
+kitchen | space | CN,SG | 厨房 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+kitchen | space | TW | 廚房 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+transport building | space | CN,SG | 交通建筑 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+transport building | space | TW | 交通建築 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+living room | space | CN,SG | 起居室 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+living room | space | TW | 客廳 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 起居室
+retail and commercial building | space | CN,SG | 商业建筑 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+retail and commercial building | space | TW | 商業建築 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+plant room | space | CN,SG | 设备机房 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+plant room | space | TW | 設備機房 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+primary occupied space | space | CN,SG | 主要使用空间 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+primary occupied space | space | TW | 主要使用空間 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+staircase | space | CN,SG | 楼梯间 | TRANSLATION | code_term | instrument | https://ghzrzyw.beijing.gov.cn/biaozhunguanli/bz/jzsj/202002/P020200221571327630359.pdf | DB11/1222-2015 clause 6.4.9 | Simplified (CN, SG); found in CN source only, SG use not verified
+staircase | space | TW | 樓梯間 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+waiting area | space | CN,SG | 等候区 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+waiting area | space | TW | 等候區 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+stair | element | CN,SG | 楼梯 | TRANSLATION | code_term | instrument | https://ghzrzyw.beijing.gov.cn/biaozhunguanli/bz/jzsj/202002/P020200221571327630359.pdf | DB11/1222-2015 clause 6.4 | Simplified (CN, SG); found in CN source only, SG use not verified
+stair | element | TW | 樓梯 | TRANSLATION | code_term | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 303 樓梯設計 | Traditional (TW); same term as mainland, Traditional script
+step | element | CN,SG | 台阶 | TRANSLATION | code_term | instrument | https://ghzrzyw.beijing.gov.cn/biaozhunguanli/bz/jzsj/202002/P020200221571327630359.pdf | DB11/1222-2015 clause 4.5.5 | Simplified (CN, SG); found in CN source only, SG use not verified
+step | element | TW | 梯級 | TRANSLATION | regional_variant | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 303.2 【樓梯轉折設計】 | Traditional (TW); Taiwan term differs from mainland 台阶
+kerb ramp | element | CN,SG | 缘石坡道 | TRANSLATION | code_term | instrument | https://ghzrzyw.beijing.gov.cn/biaozhunguanli/bz/jzsj/202002/P020200221571327630359.pdf | DB11/1222-2015 clause 4.1.3 | Simplified (CN, SG); found in CN source only, SG use not verified
+kerb ramp | element | TW | 路緣坡道 | TRANSLATION | regional_variant | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 104.4 【路緣坡道】 | Traditional (TW); Taiwan term differs from mainland 缘石坡道
+accessible route | element | CN,SG | 无障碍通道 | TRANSLATION | code_term | instrument | https://ghzrzyw.beijing.gov.cn/biaozhunguanli/bz/jzsj/202002/P020200221571327630359.pdf | DB11/1222-2015 clause 4.3.1 | Simplified (CN, SG); found in CN source only, SG use not verified
+accessible route | element | TW | 無障礙通路 | TRANSLATION | regional_variant | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 104.3 【無障礙通路】 | Traditional (TW); Taiwan term differs from mainland 无障碍通道
+pedestrian crossing | element | CN,SG | 人行横道 | TRANSLATION | code_term | instrument | https://ghzrzyw.beijing.gov.cn/biaozhunguanli/bz/jzsj/202002/P020200221571327630359.pdf | DB11/1222-2015 clause 4.2.2 | Simplified (CN, SG); found in CN source only, SG use not verified
+pedestrian crossing | element | TW | 行人穿越道 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 人行横道
+paved surface | element | CN,SG | 铺装地面 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+paved surface | element | TW | 鋪面 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 铺装地面
+bollard | element | CN,SG | 阻车桩 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+bollard | element | TW | 阻車柱 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 阻车桩
+protruding object | element | CN,SG | 突出物 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+protruding object | element | TW | 突出物 | TRANSLATION | code_term | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 203.2.6 【室外通路突出物限制】 | Traditional (TW); same term as mainland, Traditional script
+passenger drop-off zone | element | CN,SG | 上下客区 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+passenger drop-off zone | element | TW | 上下車區 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 上下客区
+parking access aisle | element | CN,SG | 停车位轮椅通道 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+parking access aisle | element | TW | 停車位旁通道 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 停车位轮椅通道
+ticket or payment machine | element | CN,SG | 售票或支付设备 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+ticket or payment machine | element | TW | 售票或付款設備 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 售票或支付设备
+revolving door | element | CN,SG | 旋转门 | TRANSLATION | code_term | instrument | https://ghzrzyw.beijing.gov.cn/biaozhunguanli/bz/jzsj/202002/P020200221571327630359.pdf | DB11/1222-2015 clause 6.1.3 | Simplified (CN, SG); found in CN source only, SG use not verified
+revolving door | element | TW | 旋轉門 | TRANSLATION | code_term | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 205.4.1 【開門方式】 | Traditional (TW); same term as mainland, Traditional script
+power-assisted door operator | element | CN,SG | 电动开门辅助装置 | TRANSLATION | code_term | instrument | https://ghzrzyw.beijing.gov.cn/biaozhunguanli/bz/jzsj/202002/P020200221571327630359.pdf | DB11/1222-2015 clause 6.1.3 | Simplified (CN, SG); found in CN source only, SG use not verified
+power-assisted door operator | element | TW | 自動開關裝置 | TRANSLATION | regional_variant | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 205.4.1 【開門方式】 | Traditional (TW); Taiwan term differs from mainland 电动开门辅助装置
+door viewer | element | CN,SG | 门镜 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+door viewer | element | TW | 門眼 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 门镜
+escalator and moving walkway | element | CN,SG | 自动扶梯和自动人行道 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+escalator and moving walkway | element | TW | 電扶梯及電動步道 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 自动扶梯和自动人行道
+wheelchair space in assembly seating | element | CN,SG | 轮椅席位 | TRANSLATION | code_term | instrument | https://wwj.beijing.gov.cn/bjww/362679/362680/482911/743898113/2026010611015199984.pdf | DB11/T 2490-2025 clause 5.11 | Simplified (CN, SG); found in CN source only, SG use not verified
+wheelchair space in assembly seating | element | TW | 輪椅觀眾席位 | TRANSLATION | regional_variant | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 第七章 輪椅觀眾席位 | Traditional (TW); Taiwan term differs from mainland 轮椅席位
+stage and platform access | element | CN,SG | 舞台及平台无障碍通道 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+stage and platform access | element | TW | 舞臺及平台無障礙通路 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 舞台及平台无障碍通道
+drinking fountain | element | CN,SG | 饮水器 | TRANSLATION | code_term | instrument | https://ghzrzyw.beijing.gov.cn/biaozhunguanli/bz/jzsj/202002/P020200221571327630359.pdf | DB11/1222-2015 clause 7.7.1 | Simplified (CN, SG); found in CN source only, SG use not verified
+drinking fountain | element | TW | 飲水機 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 饮水器
+vending machine | element | CN,SG | 自动售货机 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+vending machine | element | TW | 自動販賣機 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 自动售货机
+power outlet | element | CN,SG | 电源插座 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+power outlet | element | TW | 電源插座 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+emergency lighting | element | CN,SG | 应急照明 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+emergency lighting | element | TW | 緊急照明 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 应急照明
+emergency exit signage | element | CN,SG | 紧急疏散指示标志 | TRANSLATION | code_term | instrument | https://yllhj.beijing.gov.cn/sdlh/ylkj/bzgf/201911/P020220208599307749279.pdf | DB11/T 746-2010 clause 10.1 | Simplified (CN, SG); found in CN source only, SG use not verified
+emergency exit signage | element | TW | 出口標示燈 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 紧急疏散指示标志
+evacuation chair | element | CN,SG | 疏散椅 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+evacuation chair | element | TW | 避難椅 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 疏散椅
+fire exit route | element | CN,SG | 疏散通道 | TRANSLATION | code_term | instrument | https://yllhj.beijing.gov.cn/sdlh/ylkj/bzgf/201911/P020220208599307749279.pdf | DB11/T 746-2010 clause 10.1 | Simplified (CN, SG); found in CN source only, SG use not verified
+fire exit route | element | TW | 避難通道 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 疏散通道
+hand dryer and towel dispenser | element | CN,SG | 烘手器和擦手纸盒 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+hand dryer and towel dispenser | element | TW | 烘手機及擦手紙架 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 烘手器和擦手纸盒
+baby change table | element | CN,SG | 婴儿打理台 | TRANSLATION | code_term | instrument | https://ghzrzyw.beijing.gov.cn/biaozhunguanli/bz/jzsj/202002/P020200221571327630359.pdf | DB11/1222-2015 clause 7.3.2 | Simplified (CN, SG); found in CN source only, SG use not verified
+baby change table | element | TW | 尿布檯 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 婴儿打理台
+changing room bench | element | CN,SG | 更衣室长凳 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+changing room bench | element | TW | 更衣室長椅 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 更衣室长凳
+shower seat | element | CN,SG | 淋浴座椅 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+shower seat | element | TW | 沐浴椅 | TRANSLATION | regional_variant | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 606.3 【座椅】 | Traditional (TW); Taiwan term differs from mainland 淋浴座椅
+glass manifestation | element | CN,SG | 玻璃防撞标识 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+glass manifestation | element | TW | 告知標誌 | TRANSLATION | regional_variant | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 205.4.2 【門扇】 | Traditional (TW); Taiwan term differs from mainland 玻璃防撞标识
+directory board | element | CN,SG | 导览牌 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+directory board | element | TW | 導覽牌 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+direction sign | element | CN,SG | 导向标志 | TRANSLATION | code_term | instrument | https://ghzrzyw.beijing.gov.cn/biaozhunguanli/bz/jzsj/202002/P020200221571327630359.pdf | DB11/1222-2015 clause 8.0.5 | Simplified (CN, SG); found in CN source only, SG use not verified
+direction sign | element | TW | 引導標誌 | TRANSLATION | regional_variant | instrument | https://www-ws.gov.taipei/001/Upload/845/relfile/-1/845/ab566ff2-1873-4c37-8d7f-e66810a07d62.pdf | 建築物無障礙設施設計規範 clause 104.11 【引導標誌】 | Traditional (TW); Taiwan term differs from mainland 导向标志
+infrared listening system | element | CN,SG | 红外助听系统 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+infrared listening system | element | TW | 紅外線輔助聽力系統 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 红外助听系统
+FM listening system | element | CN,SG | FM 助听系统 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+FM listening system | element | TW | FM 輔助聽力系統 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland FM 助听系统
+emergency voice communication | element | CN,SG | 紧急语音通信 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+emergency voice communication | element | TW | 緊急語音通訊 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 紧急语音通信
+text relay and video relay point | element | CN,SG | 文字中继及视频中继点 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+text relay and video relay point | element | TW | 文字及視訊轉接點 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 文字中继及视频中继点
+balcony threshold | element | CN,SG | 阳台门槛 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+balcony threshold | element | TW | 陽台門檻 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 阳台门槛
+mailbox and parcel locker | element | CN,SG | 信箱及快递柜 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+mailbox and parcel locker | element | TW | 信箱及包裹櫃 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 信箱及快递柜
+protrusion | parameter | CN,SG | 突出尺寸 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+protrusion | parameter | TW | 突出尺寸 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+crossing time | parameter | CN,SG | 过街时间 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+crossing time | parameter | TW | 穿越時間 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 过街时间
+walking speed | parameter | CN,SG | 步行速度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+walking speed | parameter | TW | 步行速度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+surface firmness and stability | parameter | CN,SG | 表面坚实性与稳定性 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+surface firmness and stability | parameter | TW | 表面堅固穩定 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 表面坚实性与稳定性
+stair flight length | parameter | CN,SG | 梯段长度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+stair flight length | parameter | TW | 梯段長度 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); same term as mainland, Traditional script
+co-design with disabled people | method | CN,SG | 与残疾人共同设计 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+co-design with disabled people | method | TW | 與身心障礙者共同設計 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 与残疾人共同设计
+wayfinding walk-through audit | method | CN,SG | 寻路走查审核 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (CN, SG)
+wayfinding walk-through audit | method | TW | 尋路走查稽核 | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Traditional (TW); Taiwan term differs from mainland 寻路走查审核
+occupational therapy assessment | method | SG | 职能治疗评估 | SYNONYM | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (SG); Singapore Chinese usage as recalled, differs from mainland 作业治疗评估
+co-design with disabled people | method | SG | 与残障人士共同设计 | SYNONYM | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Simplified (SG); Singapore Chinese usage as recalled, differs from mainland 与残疾人共同设计
