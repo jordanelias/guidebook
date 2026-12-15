@@ -100,7 +100,7 @@ def record(tid, name, passed, detail="", subject=None):
 
 
 def run_checks(db_path):
-    conn = sqlite3.connect(db_path)
+    conn = sqlite3.connect(f"file:{db_path}?mode=ro", uri=True)
     conn.row_factory = sqlite3.Row
     conn.execute("PRAGMA foreign_keys = ON")
 
