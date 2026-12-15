@@ -21,8 +21,9 @@
 # Read-only: it runs validators, it does NOT regenerate. To fix a staleness
 # failure, run python3 scripts/generate/context_map.py.
 #
-# Needs pydantic + PyYAML (+ jsonschema for the attestation checks):
-#     pip install -r requirements.txt jsonschema
+# Needs pydantic + PyYAML (+ jsonschema for the attestation checks); install them
+# individually (never pip install -r requirements.txt). `batteries:` in
+# governance/check-registry.yaml is the one list of dependencies.
 #
 # Honours GUIDEBOOK_DB_PATH. Prints [PASS]/[FAIL]/[SKIP] per check, runs them ALL
 # rather than stopping at the first failure, and exits non-zero if any BLOCKING
@@ -57,7 +58,7 @@ while [ $# -gt 0 ]; do
     --base)  BASE="$2"; shift 2 ;;
     --all)   MODE_ALL=1; shift ;;
     -h|--help)
-      sed -n '2,44p' "$0" | sed 's/^# \{0,1\}//'
+      awk 'NR > 1 && /^#/ { print; next } NR > 1 { exit }' "$0" | sed 's/^# \{0,1\}//'
       exit 0 ;;
     # An explicit --kinds means the caller has chosen the work kinds themselves,
     # so appending --changed-from would hand run_checks.py two contradictory
@@ -70,7 +71,7 @@ while [ $# -gt 0 ]; do
 done
 
 if ! python3 -c "import yaml" 2>/dev/null; then
-  echo "preflight: PyYAML is required — pip install -r requirements.txt" >&2
+  echo "preflight: PyYAML is required (see batteries: in governance/check-registry.yaml)" >&2
   exit 2
 fi
 

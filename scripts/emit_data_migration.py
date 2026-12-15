@@ -659,10 +659,6 @@ def main():
     p.add_argument("--summary", help="One-line description for the frontmatter header")
     p.add_argument("--input", help="Read SQL from this path (default: stdin)")
     p.add_argument("--output-dir", default=str(MIGRATIONS_DIR))
-    p.add_argument("--no-transaction", action="store_true",
-                   help="Accepted no-op. Bodies are never wrapped: the migration "
-                        "runner owns the transaction boundary (DR-2026-08-19 F5)")
-    p.add_argument("--force-timestamp", help="Override timestamp (advanced; for tests only)")
     p.add_argument("--selftest", action="store_true",
                    help="Run the range-guard mutation tests and exit (no --session/--summary needed)")
     args = p.parse_args()
@@ -703,10 +699,7 @@ def main():
                     f"      If the value is genuinely unknown, use NULL — not a placeholder "
                     f"integer.")])
 
-    if args.force_timestamp:
-        ts = args.force_timestamp
-    else:
-        ts = datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S")
+    ts = datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S")
     slug = slugify_session(args.session)
     filename = f"data_{ts}_{slug}.sql"
     out_path = Path(args.output_dir) / filename
@@ -736,8 +729,7 @@ def main():
     # The runner owns the transaction boundary (DR-2026-08-19 §12.0, F5). A
     # wrapper here made executescript commit the body from inside the file, so
     # the body and its data_migrations ledger row committed separately and a
-    # "rolled back" failure discarded only the ledger row. --no-transaction is
-    # kept as an accepted no-op so existing invocations do not break.
+    # "rolled back" failure discarded only the ledger row.
     body = sql
 
     # A SECOND EMISSION OF THE SAME PAYLOAD IS A DOUBLE-APPLY, NOT A NEW MIGRATION.

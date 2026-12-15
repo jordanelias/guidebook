@@ -22,7 +22,7 @@ Checks:
       caller sweep — architecture v2.3 <migration_and_growth>)
   C4  path classification maps representative paths to the expected kinds
   C5  selection honours kinds, batteries and `always`
-  (C1-C5 are the --selftest. A gate nobody has watched fire is not a gate.)
+  (These cases are the --selftest. A gate nobody has watched fire is not a gate.)
 
 Usage:
     python3 scripts/run_checks.py --changed-from origin/main   # gate a branch
@@ -61,7 +61,7 @@ import time
 try:
     import yaml
 except ImportError:
-    print("run_checks: PyYAML is required (pip install -r requirements.txt)", file=sys.stderr)
+    print("run_checks: PyYAML is required (install it on its own; see `batteries:` in governance/check-registry.yaml)", file=sys.stderr)
     sys.exit(2)
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -91,7 +91,6 @@ SESSION_POINTERS = {
     "CURRENT":         os.path.join(REPO_ROOT, "scratchpad", "CURRENT"),
 }
 DEFAULT_SESSION_POINTER = "LATEST"
-SESSION_POINTER = SESSION_POINTERS[DEFAULT_SESSION_POINTER]   # back-compat alias
 
 LEVELS = ("blocking", "advisory", "informational")
 
@@ -194,11 +193,6 @@ def read_pointer(name=DEFAULT_SESSION_POINTER):
         return ""
 
 
-def current_session():
-    """The continuity pointer. Kept for callers that mean 'where did work stop'."""
-    return read_pointer(DEFAULT_SESSION_POINTER)
-
-
 def select(reg, kinds, batteries=None, levels=None, run_all=False):
     """Choose checks. Returns [(check, selected: bool, why: str)]."""
     chosen = []
@@ -229,7 +223,7 @@ def expand(cmd, session, base=DEFAULT_BASE):
     return [part.replace("@SESSION@", session).replace("@BASE@", base) for part in cmd]
 
 
-def run_check(check, session, env, github=False, base=DEFAULT_BASE):
+def run_check(check, session, env, base=DEFAULT_BASE):
     """Run one check. Returns (status, seconds, output) with status in
     PASS / FAIL / SKIP / ERROR.
 
@@ -271,8 +265,6 @@ def run_check(check, session, env, github=False, base=DEFAULT_BASE):
     except subprocess.TimeoutExpired:
         return "ERROR", time.time() - started, "timed out after 900s"
     except FileNotFoundError as exc:
-        if check.get("optional_exit2"):
-            return "SKIP", time.time() - started, f"interpreter unavailable: {exc}"
         return "ERROR", time.time() - started, f"could not launch: {exc}"
 
     elapsed = time.time() - started
@@ -284,8 +276,6 @@ def run_check(check, session, env, github=False, base=DEFAULT_BASE):
         if nothing_in_scope(output):
             return "NONE", elapsed, output
         return "PASS", elapsed, output
-    if proc.returncode == 2 and check.get("optional_exit2"):
-        return "SKIP", elapsed, output
     return "FAIL", elapsed, output
 
 
@@ -297,7 +287,7 @@ def run_check(check, session, env, github=False, base=DEFAULT_BASE):
 # `EXAMINED: <n>` is a WHOLE-CHECK contract, not a per-subject one. It says how
 # many items THIS CHECK looked at; a check whose EXAMINED lines are all zero is
 # rendered NOTHING-IN-SCOPE. So a multi-subject check must never spend the token
-# on one of its subjects: test_db_integrity runs 72 checks over the live DB and
+# on one of its subjects: test_db_integrity runs many checks over the live DB and
 # briefly printed `EXAMINED: 0` for the one subject that is empty
 # (evidence_sources.tier), which relabelled the whole blocking gate as vacuous.
 # A sub-check reports its subject in its own words.
@@ -419,8 +409,8 @@ def nothing_in_scope(output):
     that into a FAIL for the checks that declared a floor; this is the other half,
     for checks whose corpus is *legitimately* empty. They are correct, and they are
     still not evidence. Rendering them `[PASS]` is how a green run overstates its
-    own coverage: 13 of 65 checks examine zero records today, five of them BLOCKING,
-    and the runner reported all thirteen as earned green.
+    own coverage: on 2026-09-16, 13 of 65 checks examined zero records, five of them BLOCKING,
+    and the runner reported all thirteen as earned green (derive today's figure with --all).
 
     The signal is the `EXAMINED:` line the checks already print — this adds no new
     convention and requires no script to change. `NOTHING-IN-SCOPE` is accepted as
@@ -558,7 +548,7 @@ def main():
     batteries = {b.strip() for b in args.battery.split(",")} if args.battery else None
     levels = {l.strip() for l in args.level.split(",")} if args.level else None
 
-    session = current_session()
+    session = read_pointer()
     env = dict(os.environ)
     env.setdefault("GUIDEBOOK_DB_PATH", "data/guidebook.db")
 
@@ -571,8 +561,6 @@ def main():
         wanted = sorted({c.get("battery") for c in active if c.get("battery")})
         print(f"kinds={','.join(sorted(kinds))}")
         print(f"batteries={','.join(wanted)}")
-        print(f"checks={len(active)}")
-        print(f"paths={len(paths)}")
         return 0
 
     # --- header -------------------------------------------------------------
@@ -618,7 +606,7 @@ def main():
     for check in active:
         if args.github:
             print(f"::group::{check['id']}")
-        status, elapsed, output = run_check(check, session, env, args.github, base)
+        status, elapsed, output = run_check(check, session, env, base)
         results.append((check["id"], status, output))
         line = report_line(check, status, elapsed)
         level = check.get("level", "blocking")
@@ -734,7 +722,7 @@ def do_list(reg):
 # ----------------------------------------------------------------- selftest ---
 
 def selftest(reg):
-    """C1-C8. Proves the registry is coherent and the classifier does what the
+    """Proves the registry is coherent and the classifier does what the
     comments claim — the repo's "passes count only after demonstrated firing" norm."""
     failures = []
     ran = [0]   # cases asserted, printed as EXAMINED so a selftest that ran nothing cannot read as PASS
@@ -944,7 +932,7 @@ def selftest(reg):
             print(f"           {cid}")
 
     # --- C8: every check declares its vacuity regime -------------------------
-    # A6's sweep declares `min_items` or `no_floor` on all 65 checks. Without this
+    # A6's sweep declared `min_items` or `no_floor` on every check when written. Without this
     # assertion that sweep is a snapshot: check 66 is added with neither, reports
     # [PASS] on an empty corpus, and the repo runs its named recurring failure mode
     # a fifth time. C8 is the structural half — it makes the declaration a
@@ -1176,7 +1164,7 @@ def selftest(reg):
             body = dict(reg)
             body["checks"] = [{"id": i, "cmd": ["python3", probe, i, "@BASE@"], "battery": bat,
                                "kinds": ["always"], "level": "blocking", "basis": "hygiene",
-                               "cost": "fast", "no_floor": "selftest — a fixture"} for i in ids]
+                               "no_floor": "selftest — a fixture"} for i in ids]
             body["quarantine"] = []
             path = os.path.join(td, name)
             with open(path, "w", encoding="utf-8") as fh:
