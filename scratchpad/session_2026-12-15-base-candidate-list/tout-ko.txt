@@ -1,0 +1,461 @@
+# KO | translator: model | date: 2026-12-15
+concept_en | type | jurisdictions | form | alias_type | usage_type | attestation | source_url | locator | notes
+access control point | element | KR | 출입통제 지점 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+access control reader | element | KR | 출입통제 카드리더기 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door | element | KR | 문 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제6호 (장애인등의 출입이 가능한 출입구(문)) | 
+door | element | KR | 출입문 | SYNONYM | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제6호 나목(1) | 
+accessible garden | element | KR | 무장애 정원 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; "무장애" is the established Korean barrier-free prefix in public-sector usage
+seating | element | KR | 좌석 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제20호 나목(1) (이동식 좌석 또는 접이식 좌석) | 
+accessible switch | element | KR | 접근성 스위치 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; assistive-technology usage
+accessible toilet | element | KR | 장애인 등의 이용이 가능한 화장실 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제13호 (heading) | 
+accessible toilet | element | KR | 장애인화장실 | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic buffer zone | element | KR | 음향 완충 구역 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; descriptive
+acoustic ceiling panel | element | KR | 흡음 천장재 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic door | element | KR | 방음문 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic paging system | element | KR | 음향 호출 방송설비 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; descriptive
+acoustic partition | element | KR | 방음 칸막이 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic pod | element | KR | 방음 부스 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic sub-division | element | KR | 음향 구획 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; descriptive
+acoustic wall panel | element | KR | 흡음 벽 패널 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic zone | element | KR | 음향 구역 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; descriptive
+address numeral | element | KR | 건물번호판 숫자 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+air filtration | element | KR | 공기 여과 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+air handling unit filter | element | KR | 공기조화기 필터 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+air terminal device | element | KR | 취출구 및 흡입구 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]; HVAC supply outlet and return inlet
+aisle | element | KR | 통로 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제7호 (장애인등의 통행이 가능한 복도 및 통로) | 
+appliance pedestal | element | KR | 가전 받침대 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+audio beacon | element | KR | 유도신호장치 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제17호 다목 (기타 유도신호장치) | closest named provision; the concept is a beacon-type device, the text names the category
+audio description button | element | KR | 화면해설 버튼 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; 화면해설 is the Korean term for audio description
+audio description infrastructure | element | KR | 화면해설 설비 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+auditory alert | element | KR | 음향 경보 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+auracast transmitter | element | KR | 오라캐스트 송신기 | TRANSLATION | product_name | model_seed |  |  | [UNVERIFIED-TERMS]; transliterated product name
+automatic door | element | KR | 자동문 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제6호 가목(3), 나목(4) | 
+bass trap | element | KR | 베이스 트랩 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; loanword in acoustic practice
+bath | element | KR | 욕조 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제14호 나목(2) | 
+bathroom pre-heating | element | KR | 욕실 예열 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+beacon navigation | element | KR | 비콘 기반 길안내 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+bed | element | KR | 침대 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제19호 나목(3) | 
+bed-exit sensor | element | KR | 침대 이탈 감지기 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+bedside control panel | element | KR | 침상 조작반 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+blackout blind | element | KR | 암막 블라인드 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+blind or solar shading | element | KR | 블라인드 또는 일사 차양 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile signage | element | KR | 점자표지판 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제6호 다목(2) | 
+breakout alcove | element | KR | 소규모 모임 코너 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; descriptive
+building entrance | element | KR | 건축물 출입구 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제5호 (높이차이가 제거된 건축물 출입구) | 
+building entrance | element | KR | 주출입구 | SYNONYM | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=140233133 | 시행령 별표 2 제3호 가목(1)(가) | main entrance specifically
+building management system | element | KR | 건물관리시스템 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; BMS
+cabinet latch | element | KR | 수납장 걸쇠 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+cabinet pull | element | KR | 수납장 손잡이 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+call point | element | KR | 수동발신기 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]; fire-alarm manual call point sense; other call-point senses may differ
+call indicator light | element | KR | 호출 표시등 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+canopy | element | KR | 캐노피 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+canopy | element | KR | 차양 | SYNONYM | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제12호 마목 (지붕과 차양) | awning sense
+visual caption display | element | KR | 전자문자안내판 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=140233133 | 시행령 별표 2 제3호 가목(11)(라) | 
+carpet | element | KR | 카펫 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ceiling hoist | element | KR | 천장형 리프트 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ceiling hoist track | element | KR | 천장형 리프트 레일 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+chemical fume extraction | element | KR | 국소배기장치 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]; local exhaust ventilation
+clerestory | element | KR | 고측창 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+colour-coded wayfinding zone | element | KR | 색상 구분 길찾기 구역 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; descriptive
+contrast strip at level change | element | KR | 단차 부위 대비 띠 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; descriptive
+user-operated control | element | KR | 이용자 조작설비 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제9호 다목 (이용자 조작설비) | 
+convex mirror | element | KR | 볼록거울 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+cooktop | element | KR | 쿡탑 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+corner cabinet carousel | element | KR | 코너 수납장 회전 선반 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; descriptive
+corridor | element | KR | 복도 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제7호 | 
+corridor junction | element | KR | 복도 교차부 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+countertop | element | KR | 조리대 상판 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+defensible seating | element | KR | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; gloss: seating placed so that the sitter has the back protected and an outlook over the room; the Korean CPTED term 방어공간 names a different concept
+desk | element | KR | 책상 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+diffuse lighting | element | KR | 확산 조명 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+dimming control | element | KR | 조광 제어 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+dining table | element | KR | 식탁 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+directional speaker | element | KR | 지향성 스피커 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+dishwasher | element | KR | 식기세척기 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door closer | element | KR | 도어체크 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제6호 나목(3) | 
+door closer | element | KR | 도어클로저 | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door frame | element | KR | 문틀 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door hardware | element | KR | 문 철물 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door identification plate | element | KR | 호실 표찰 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; related instrument provision is 방이름을 표기한 점자표지판 (별표 1 제6호 다목(2))
+door lock | element | KR | 도어락 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door mat | element | KR | 현관 매트 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+drain | element | KR | 배수구 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+drain cover | element | KR | 배수구 덮개 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; related instrument term 덮개 in 별표 1 제1호 라목(3)
+drainage channel | element | KR | 배수로 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+duct | element | KR | 덕트 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+electric vehicle charge point | element | KR | 전기자동차 충전시설 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+emergency pull cord | element | KR | 비상 호출 줄 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; related instrument term 비상용 벨 (별표 1 제14호 마목(4)) is a bell not a cord
+entrance door | element | KR | 주출입문 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제6호 라목(2) | 
+entrance landing | element | KR | 출입구 앞 평탄 공간 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; descriptive; instrument names 출입구(문) 전면 유효거리 (별표 1 제6호 가목(1))
+entrance luminaire | element | KR | 출입구 조명기구 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+entrance vestibule | element | KR | 방풍실 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+entry activation control | element | KR | 자동문 작동 스위치 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+entry atrium | element | KR | 출입구 아트리움 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+environmental control unit | element | KR | 환경제어장치 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; assistive-technology usage
+escalator | element | KR | 에스컬레이터 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제10호 | 
+evacuation lift | element | KR | 피난용 승강기 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+external keypad | element | KR | 외부 키패드 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+extract fan | element | KR | 배기팬 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+extract ventilation | element | KR | 배기 환기 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+eye-gaze screen | element | KR | 시선추적 화면 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fire alarm panel | element | KR | 화재 수신기 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+fire door | element | KR | 방화문 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제6호 가목(4) | 
+fixed storage | element | KR | 붙박이 수납장 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+floating plant room | element | KR | 뜬바닥 구조 기계실 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; 뜬바닥 구조 is the floor-isolation term of Korean floor-impact-noise rules
+floor surface | element | KR | 바닥표면 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제7호 나목(2) | 
+flush control | element | KR | 세정장치 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제13호 가목(3)(다) | 
+focus room | element | KR | 집중 업무실 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fold-down seat | element | KR | 접이식 의자 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제15호 마목(3) (샤워용 접이식의자) | 
+fold-down shower seat | element | KR | 샤워용 접이식의자 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제15호 마목(3) | 
+fragrance-free zone | element | KR | 무향 구역 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+furniture layout | element | KR | 가구 배치 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+garage door | element | KR | 차고문 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+garage interior door | element | KR | 차고 실내 출입문 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+garden path | element | KR | 정원 산책로 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+gate | element | KR | 출입 게이트 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+glazing | element | KR | 창호 유리 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+gradual lighting transition zone | element | KR | 점진적 조명 전환 구역 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; descriptive
+green wall | element | KR | 벽면녹화 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+handrail | element | KR | 손잡이 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제8호 라목 (손잡이 및 점자표지판) | 
+handrail | element | KR | 핸드레일 | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+hanging rod | element | KR | 옷걸이 봉 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+haptic communication clear floor zone | element | KR | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; gloss: a clear floor area kept free beside a deafblind person for touch-based communication with an interpreter; no established Korean term found
+hard floor strip | element | KR | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; gloss: a strip of firm floor finish laid within softer flooring
+heated floor | element | KR | 바닥난방 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+heated floor | element | KR | 온돌 | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; traditional underfloor heating; 별표 1 제19호 나목(1) mentions 온돌방
+heated towel rail | element | KR | 온열 수건걸이 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+height-adjustable base unit | element | KR | 높이 조절식 하부장 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+height-adjustable changing bench | element | KR | 높이 조절식 기저귀교환대 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; instrument names 기저귀교환대 (별표 1 제27호)
+height-adjustable desk | element | KR | 높이 조절 책상 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+hepa filtration | element | KR | 헤파(HEPA) 여과 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+hoist motor unit | element | KR | 리프트 모터 장치 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+horizontal rail or ledge | element | KR | 수평 바 또는 선반 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+hvac system | element | KR | 공기조화설비 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+hydrotherapy pool | element | KR | 수치료 풀 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+indirect lighting | element | KR | 간접 조명 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+individual environmental control | element | KR | 개별 환경 조절 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+indoor air quality | element | KR | 실내 공기질 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+interior planting | element | KR | 실내 식재 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+induction cooktop | element | KR | 인덕션 레인지 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+intercom | element | KR | 인터폰 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; instrument term for lift units is 통화장치 (별표 1 제9호 다목(1))
+intermediate landing | element | KR | 참 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제12호 가목(2) (수평면으로 된 참) | 
+internal partition | element | KR | 내부 칸막이 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+interpreter position | element | KR | 수어통역사 위치 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+intervenor adjacency zone | element | KR | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; gloss: the space immediately beside a deafblind person reserved for the intervenor or interpreter; no established Korean term found
+kickplate | element | KR | 킥플레이트 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제7호 마목(1) | 
+kiosk | element | KR | 키오스크 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+kiosk | element | KR | 무인정보단말기 | SYNONYM | code_term | model_seed |  |  | [UNVERIFIED-TERMS]; term of the Korean anti-discrimination rules for unattended terminals
+landmark | element | KR | 랜드마크 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+laundry appliance | element | KR | 세탁 가전 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+laundry chute | element | KR | 세탁물 슈트 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+level entry | element | KR | 높이차이가 제거된 건축물 출입구 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제5호 (heading) | 
+lift car | element | KR | 승강기 내부 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제9호 나목(1) (승강기내부의 유효바닥면적) | 
+lift car | element | KR | 승강기 카 | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+lift control | element | KR | 조작반 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제9호 다목(2) | 
+lift door | element | KR | 승강기 출입문 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제9호 나목(2) (출입문의 통과유효폭) | 
+lift shaft | element | KR | 승강로 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+light switch | element | KR | 조명 스위치 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; instrument term is 스위치 (별표 1 제19호 라목(3))
+light well | element | KR | 채광정 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+lighting transition zone | element | KR | 조명 전환 구역 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; descriptive
+low surface temperature radiator | element | KR | 저온 표면 방열기 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+lowered counter section | element | KR | 낮춘 카운터 구간 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; related instrument provision: 접수대 (별표 1 제21호)
+luminaire | element | KR | 조명기구 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+luminaire control | element | KR | 조명 제어 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+mechanical plant | element | KR | 기계설비 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+medication storage | element | KR | 의약품 보관함 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+memory box | element | KR | 기억상자 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; dementia-care usage
+menu | element | KR | 메뉴판 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+microwave | element | KR | 전자레인지 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+mirror | element | KR | 거울 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제13호 라목(2)(다) | 
+motion-activated night lighting | element | KR | 동작 감지 야간 조명 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+natural lighting | element | KR | 자연 채광 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+noise-absorbing floor | element | KR | 흡음 바닥재 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+nurse call | element | KR | 간호사 호출 장치 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+operable partition | element | KR | 이동식 칸막이 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+oven | element | KR | 오븐 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+overhead hoist | element | KR | 천장형 이동 리프트 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+overnight pathway lighting | element | KR | 야간 보행 동선 조명 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pager charging station | element | KR | 호출기 충전 거치대 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+panic hardware | element | KR | 패닉바 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+passing bay | element | KR | 교행구역 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제1호 가목(2) | 
+peninsular wc | element | KR | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; gloss: a WC compartment with free floor on both sides of the pan, reached as a peninsula from one wall
+perch stool | element | KR | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; gloss: a high stool for leaning-and-sitting support; no established Korean term found
+personal cooling | element | KR | 개인 냉방 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+personal listening receiver | element | KR | 개인용 청취 수신기 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; instrument names 집단보청장치 and FM송수신장치 (별표 1 제20호 나목(7))
+personal pager system | element | KR | 개인 호출기 시스템 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+planter | element | KR | 플랜터 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+platform lift | element | KR | 수직형 휠체어리프트 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제11호 다목 | 
+pool hoist | element | KR | 수영장용 이송 리프트 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+portable floor hoist | element | KR | 이동식 리프트 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+property boundary | element | KR | 대지경계선 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+proximal stabilisation surface | element | KR | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; gloss: a surface supporting the trunk or forearms to stabilise the body for hand tasks
+public address system | element | KR | 방송설비 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+public address system | element | KR | PA 시스템 | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pull-out drawer | element | KR | 인출형 서랍 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+push-pad | element | KR | 푸시패드 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+queue system | element | KR | 대기번호 발급 시스템 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+quiet room | element | KR | 정숙실 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+quiet zone | element | KR | 정숙 구역 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+radiant heating panel | element | KR | 복사 난방 패널 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ramp | element | KR | 경사로 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제12호 | 
+range hood | element | KR | 레인지후드 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+reception counter | element | KR | 접수대 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제21호 (접수대 또는 작업대) | 
+recumbent rest surface | element | KR | 휴식용 침상 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+refrigerator | element | KR | 냉장고 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+refuge area | element | KR | 피난안전구역 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+refuge intercom | element | KR | 피난안전구역 비상 인터폰 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+remote captioning network connection | element | KR | 원격 자막 서비스 연결 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+remote door release | element | KR | 원격 문 개방 장치 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+switch | element | KR | 스위치 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제19호 라목(3) (콘센트·스위치) | 
+rooflight | element | KR | 천창 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+safe | element | KR | 금고 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+scene controller | element | KR | 씬 컨트롤러 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+seated task provision | element | KR | 앉아서 작업할 수 있는 설비 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+seating alcove | element | KR | 알코브 좌석 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sensory activity zone | element | KR | 감각 활동 구역 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sensory gradient | element | KR | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; gloss: a gradual stepping of sensory stimulus (light, sound) across adjoining spaces
+sensory retreat | element | KR | 감각 휴식 공간 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; descriptive
+sensory transition buffer | element | KR | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; gloss: an intermediate space easing the change between spaces of different sensory intensity
+sensory-reduced workstation | element | KR | 감각 자극 저감 업무공간 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; descriptive
+service counter | element | KR | 서비스 카운터 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+service counter | element | KR | 창구 | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; instrument term for reception or work counters is 접수대 (별표 1 제21호)
+shelf | element | KR | 선반 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+shelf unit | element | KR | 선반장 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+shower | element | KR | 샤워기 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제14호 마목(2) | 샤워실 is the shower room (제15호)
+shower control | element | KR | 샤워 수전 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sign | element | KR | 안내표지 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950097 | 시행규칙 별표 2 제2호 (안내표시기준) | 
+sign | element | KR | 표지판 | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sink | element | KR | 싱크대 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sip-and-puff interface | element | KR | 입김 조작 입력장치 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sling | element | KR | 이송용 슬링 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+smart lock | element | KR | 스마트 도어락 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+soap and shampoo dispenser | element | KR | 비누·샴푸 디스펜서 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+solar shading | element | KR | 일사 차양 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sound field system | element | KR | 음장 시스템 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+staff contact point | element | KR | 직원 호출 지점 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; related instrument provision: 시설관리자 등을 호출할 수 있는 벨 (별표 1 제11호 가목(2))
+stair nosing | element | KR | 계단코 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제8호 다목(3) | 
+stairlift | element | KR | 계단 리프트 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; related instrument provision: 경사형 휠체어리프트 (별표 1 제11호 나목) is a wheelchair platform, not a seated stairlift
+stairwell pressurisation | element | KR | 계단실 가압 제연 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+supplemental radiant heating | element | KR | 보조 복사 난방 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile building map station | element | KR | 촉지도식 안내판 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제17호 가목 (점자안내판 또는 촉지도식 안내판) | 
+tactile building map station | element | KR | 점자안내판 | SYNONYM | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=140233133 | 시행령 별표 2 제3호 가목(11)(가) | 
+tactile departure board | element | KR | 촉지식 출발 안내판 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile map | element | KR | 촉지도 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제17호 가목(1) | 
+tactile model | element | KR | 촉각 모형 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile texture variety | element | KR | 촉각 질감 다양성 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile transition strip | element | KR | 촉각 경계 표시 띠 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; descriptive; related instrument provisions are 점형블록 and 선형블록 (별표 1 제16호)
+tap | element | KR | 수도꼭지 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제13호 가목(3)(다) | 
+task lighting | element | KR | 작업 조명 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermal envelope | element | KR | 건축물 외피 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+thermal mass | element | KR | 열질량 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermal zoning | element | KR | 냉난방 조닝 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermostat | element | KR | 온도조절기 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+through-floor lift | element | KR | 층간 이동 리프트 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+toilet | element | KR | 화장실 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제13호 | room sense
+toilet | element | KR | 대변기 | SYNONYM | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제13호 나목 | fixture sense
+toilet door | element | KR | 화장실 출입구(문) | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제13호 가목(3)(가) | 
+toilet roll holder | element | KR | 두루마리 휴지걸이 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+toilet seat | element | KR | 대변기 좌대 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제13호 나목(2)(나) | 
+towel hook | element | KR | 수건걸이 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+transition zone | element | KR | 전환 구역 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tunable white luminaire | element | KR | 색온도 가변 조명기구 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+uninterruptible power supply | element | KR | 무정전전원장치 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+vibrating wake-up alarm | element | KR | 진동 알람 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vibration isolation pad | element | KR | 방진 패드 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vibrotactile floor panel | element | KR | 진동 촉각 바닥 패널 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+visual intercom | element | KR | 영상 인터폰 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+view to nature | element | KR | 자연 조망 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vision panel | element | KR | 관찰창 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+visual paging display | element | KR | 호출 표시기 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; related instrument term 전자문자안내판 (별표 2 제3호 가목(11)(라))
+visual schedule board | element | KR | 시각 일정표 판 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wall surface | element | KR | 벽면 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제7호 마목(1) | 
+wardrobe | element | KR | 옷장 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wardrobe door | element | KR | 옷장 문 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wardrobe rail | element | KR | 옷장 행거봉 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wash basin | element | KR | 세면대 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제13호 라목 | 
+water feature | element | KR | 수경시설 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+wet room | element | KR | 습식 욕실 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wheelchair position | element | KR | 휠체어 위치 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+window | element | KR | 창 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+window operator | element | KR | 창 개폐기 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+window sill | element | KR | 창턱 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+window stay | element | KR | 창 고정쇠 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wireless pendant | element | KR | 무선 호출 펜던트 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+work surface | element | KR | 작업대 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제21호 (접수대 또는 작업대) | 
+work surface | element | KR | 작업면 | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+workstation | element | KR | 워크스테이션 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+workstation | element | KR | 업무 공간 | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+zero-threshold shower | element | KR | 문턱 없는 샤워실 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; instrument requires no 문턱이나 높이차이 at entrances (별표 1 제6호 가목(4)); 샤워실 is 별표 1 제15호
+clear width | parameter | KR | 유효폭 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제1호 가목 (유효폭 및 활동공간) | 
+provision proportion | parameter | KR | 설치비율 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=140233133 | 시행령 별표 2 제3호 가목(2)(가) | 
+run length | parameter | KR | 연장 길이 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; instrument term for ramps is 경사로의 길이 (별표 1 제12호 다목(1))
+spacing | parameter | KR | 간격 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제13호 나목(3)(나) | 
+notice period | parameter | KR | 사전 고지 기간 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+temperature variation over time | parameter | KR | 시간에 따른 온도 변화 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+response time | parameter | KR | 응답 시간 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+signal sound level | parameter | KR | 신호음 크기 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+air temperature | parameter | KR | 공기 온도 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+auto-shutoff delay | parameter | KR | 자동 차단 지연 시간 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+backup power duration | parameter | KR | 비상전원 지속 시간 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+grip diameter | parameter | KR | 손잡이 지름 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제7호 다목(3) (손잡이의 지름) | 
+inclination angle | parameter | KR | 경사각 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; instrument expresses slope as a ratio (기울기, 12분의 1 style) not as an angle
+height above finish floor or ground | parameter | KR | 바닥면으로부터의 높이 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제7호 다목(2) (바닥면으로부터 높이) | 
+travel distance | parameter | KR | 보행거리 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+clear floor area | parameter | KR | 유효바닥면적 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제13호 나목(1)(가) | 
+clearance | parameter | KR | 여유 공간 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+placement offset | parameter | KR | 설치 이격거리 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+depth | parameter | KR | 깊이 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제13호 나목(1)(가) | 
+component size | parameter | KR | 부품 크기 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+captioning accuracy | parameter | KR | 자막 정확도 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+carbon dioxide concentration | parameter | KR | 이산화탄소 농도 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+coverage proportion | parameter | KR | 적용 비율 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+character height | parameter | KR | 문자 높이 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+count | parameter | KR | 개수 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; instrument counts installations as 1대 또는 1곳 이상 (별표 2 제3호 가목(6))
+chroma | parameter | KR | 채도 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+colour rendering index | parameter | KR | 연색성 지수 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+level difference | parameter | KR | 높이차이 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제5호 가목 | 
+daylight availability | parameter | KR | 주광 확보 정도 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+illuminance | parameter | KR | 조도 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제9호 라목(10) | 
+door hold-open time | parameter | KR | 문 열림 유지 시간 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door opening time | parameter | KR | 문의 개방시간 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제6호 나목(4) | 
+operating travel | parameter | KR | 조작 행정 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+duct velocity | parameter | KR | 덕트 풍속 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+wait duration | parameter | KR | 대기 시간 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sight distance | parameter | KR | 시거 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]; road and traffic usage
+loop field strength | parameter | KR | 유도루프 자기장 세기 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; instrument names 자기(磁氣)루프 (별표 1 제20호 나목(7))
+filtration efficiency | parameter | KR | 여과 효율 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+luminous intensity | parameter | KR | 광도 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+flash rate | parameter | KR | 점멸 횟수 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+flicker frequency | parameter | KR | 플리커 주파수 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+flicker modulation depth | parameter | KR | 플리커 변조 깊이 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+room area | parameter | KR | 실 면적 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+surface gradient | parameter | KR | 기울기 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제12호 나목 (기울기) | 
+surface temperature | parameter | KR | 표면 온도 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+frequency response | parameter | KR | 주파수 응답 특성 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+ventilation rate | parameter | KR | 환기량 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+surface gloss | parameter | KR | 표면 광택도 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+grating gap width | parameter | KR | 틈새 간격 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제1호 라목(3) (격자구멍 또는 틈새의 간격) | 
+illuminance ratio | parameter | KR | 조도비 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+indoor ambient noise level | parameter | KR | 실내 배경소음 수준 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sound insulation rating | parameter | KR | 차음 성능 등급 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+inter-room temperature difference | parameter | KR | 실간 온도차 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+light transmission | parameter | KR | 가시광선 투과율 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+load rating | parameter | KR | 하중 등급 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+cable cross-section | parameter | KR | 전선 단면적 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+luminaire cutoff angle | parameter | KR | 차광각 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+maintenance interval | parameter | KR | 유지관리 주기 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+melanopic illuminance | parameter | KR | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; gloss: illuminance weighted by the melanopsin response of the eye; no established Korean term confirmed
+luminance contrast | parameter | KR | 휘도 대비 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+luminance contrast | parameter | KR | 명도 대비 | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; lightness contrast, the usual phrase in Korean accessibility guidance
+material density | parameter | KR | 재료 밀도 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+outlet water temperature | parameter | KR | 토출수 온도 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pattern spatial frequency | parameter | KR | 패턴 공간 주파수 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+detection range | parameter | KR | 감지범위 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제6호 나목(4) | 
+ingress protection rating | parameter | KR | 방진방수 등급(IP 등급) | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+planting density | parameter | KR | 식재 밀도 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pre-heating lead time | parameter | KR | 예열 소요 시간 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pressure differential | parameter | KR | 차압 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+ramp run length | parameter | KR | 경사로의 길이 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제12호 다목(1) | 
+rise | parameter | KR | 챌면의 높이 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제8호 다목(2) | 
+operating torque | parameter | KR | 조작 토크 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+signal-to-noise ratio | parameter | KR | 신호 대 잡음비 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+size of graphical symbols | parameter | KR | 안내표지의 크기 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950097 | 시행규칙 별표 2 제2호 나목 | 
+slip resistance | parameter | KR | 미끄럼 저항 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]; instrument phrases the requirement as 미끄러지지 아니하는 재질 (별표 1 제1호 라목(1))
+solar heat gain coefficient | parameter | KR | 태양열취득계수 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+speed | parameter | KR | 속도 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제10호 가목(2) | 
+tactile character relief height | parameter | KR | 점자 돌출 높이 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile dome height | parameter | KR | 돌출점의 높이 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제16호 가목(4) | 
+tactile rib height | parameter | KR | 돌출선의 높이 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제16호 가목(6) | 
+thermal transmittance | parameter | KR | 열관류율 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+thermostat setpoint range | parameter | KR | 설정온도 범위 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+volatile organic compound concentration | parameter | KR | 휘발성 유기화합물 농도 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+travel time | parameter | KR | 이동 시간 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+unified glare rating | parameter | KR | 통일 글레어 지수(UGR) | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+vibration magnitude | parameter | KR | 진동 크기 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vibration frequency | parameter | KR | 진동수 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+visual character height | parameter | KR | 시각 문자 높이 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+window-to-wall ratio | parameter | KR | 창면적비 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+engineering discipline coordination | method | KR | 설계 분야 간 조정 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+spatial change protocol | method | KR | 공간 변경 절차 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+commissioning and compliance testing | method | KR | 시운전 및 적합성 시험 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+periodic testing and maintenance | method | KR | 정기 시험 및 유지관리 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+attention restoration criteria | method | KR | 주의 회복 기준 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; from 주의회복이론 (attention restoration theory)
+fragrance-free policy and compliance | method | KR | 무향 정책 및 준수 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+cleaning specification preserving surface performance | method | KR | 표면 성능 보존 청소 사양 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+person-centred practice | method | KR | 사람 중심 실천 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+conflict register | method | KR | 상충 사항 대장 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+design-stage gate and brief | method | KR | 설계 단계 검토 및 설계 지침 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+evacuation and emergency planning | method | KR | 피난 및 비상 계획 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+specialist consultant engagement | method | KR | 전문 컨설턴트 참여 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+occupational therapy assessment | method | KR | 작업치료 평가 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+workplace | space | KR | 업무시설 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=140233133 | 시행령 별표 2 제3호 나목 (대상시설 표, 업무시설) | building-use category; the colloquial workplace sense is 직장 or 사무 공간
+hospitality building | space | KR | 숙박시설 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=140233133 | 시행령 별표 2 제3호 나목 (대상시설 표, 숙박시설) | 
+entry or reception | space | KR | 출입구 및 접수 공간 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+assembly space | space | KR | 집회장 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=140233133 | 시행령 별표 2 제3호 나목 (대상시설 표, 문화 및 집회시설) | 
+supported residential setting | space | KR | 지원주택 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; sense uncertain; 장애인 거주시설 is the welfare-law term for institutional residences
+bathroom | space | KR | 욕실 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제14호 | 
+bedroom | space | KR | 침실 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제19호 (객실 또는 침실) | 
+education building | space | KR | 교육연구시설 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=140233133 | 시행령 별표 2 제3호 나목 (대상시설 표) | 
+meeting space | space | KR | 회의 공간 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+meeting space | space | KR | 회의실 | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+healthcare building | space | KR | 의료시설 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=140233133 | 시행령 별표 2 제3호 나목 (대상시설 표) | 
+cultural building | space | KR | 문화 및 집회시설 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=140233133 | 시행령 별표 2 제3호 나목 (대상시설 표) | 
+entry | space | KR | 현관 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fitting room | space | KR | 탈의실 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제15호 (샤워실 및 탈의실) | changing-room sense; clothes-fitting sense is 피팅룸
+quiet or sensory space | space | KR | 정숙 또는 감각 조절 공간 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; descriptive
+garage and vehicle space | space | KR | 차고 및 차량 공간 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+hallway and internal circulation | space | KR | 복도 및 내부 동선 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+kitchen | space | KR | 주방 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+transport building | space | KR | 운수시설 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+living room | space | KR | 거실 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; instrument uses 거실 in the building-law sense of habitable room (별표 1 제7호 가목)
+retail and commercial building | space | KR | 판매시설 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=140233133 | 시행령 별표 2 제3호 나목 (대상시설 표) | 
+plant room | space | KR | 기계실 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+primary occupied space | space | KR | 주요 이용 공간 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+staircase | space | KR | 계단실 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+waiting area | space | KR | 대기실 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=161280965 | 교통약자법 시행규칙 별표 1 제2호 바목 1)나) (승강기 설치장소) | 
+waiting area | space | KR | 대기 공간 | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+stair | element | KR | 계단 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제8호 | 
+step | element | KR | 단 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+kerb ramp | element | KR | 연석경사로 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=161280965 | 교통약자법 시행규칙 별표 1 제3호 가목 6)다) | 
+accessible route | element | KR | 장애인등의 통행이 가능한 접근로 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제1호 | 
+pedestrian crossing | element | KR | 횡단보도 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=161281045 | 교통약자법 시행규칙 별표 2 제2호 (횡단시설) | 
+paved surface | element | KR | 포장면 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; instrument term 포장 in 교통약자법 시행규칙 별표 1 제3호 가목 2)
+bollard | element | KR | 자동차 진입억제용 말뚝 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=161281045 | 교통약자법 시행규칙 별표 2 제7호 | 
+bollard | element | KR | 볼라드 | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+protruding object | element | KR | 보행장애물 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제7호 라목 | 
+passenger drop-off zone | element | KR | 승하차 구역 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+parking access aisle | element | KR | 승하차 통로 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ticket or payment machine | element | KR | 자동발매기 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제22호 나목(2) | 
+revolving door | element | KR | 회전문 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제6호 나목(1) | 
+power-assisted door operator | element | KR | 개폐기 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제6호 나목(4) (개폐기의 작동장치) | automatic-door opener
+door viewer | element | KR | 도어스코프 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+escalator and moving walkway | element | KR | 에스컬레이터 및 무빙워크 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wheelchair space in assembly seating | element | KR | 휠체어사용자를 위한 관람석 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제20호 | 
+stage and platform access | element | KR | 무대 접근 시설 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; instrument provision is 높이 차이가 있는 무대의 경사로 및 휠체어리프트 (시행령 별표 2 제3호 가목(14)(나))
+drinking fountain | element | KR | 음료대 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제22호 | 
+vending machine | element | KR | 자동판매기 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제22호 나목(2) | 
+power outlet | element | KR | 콘센트 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제19호 라목(3) | 
+emergency lighting | element | KR | 비상조명등 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+emergency exit signage | element | KR | 피난구유도등 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제18호 | 
+evacuation chair | element | KR | 피난용 의자 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fire exit route | element | KR | 피난 경로 | TRANSLATION | code_term | model_seed |  |  | [UNVERIFIED-TERMS]
+hand dryer and towel dispenser | element | KR | 핸드드라이어 및 종이타월 디스펜서 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+baby change table | element | KR | 기저귀교환대 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제27호 나목(1) | 
+changing room bench | element | KR | 탈의실 벤치 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+shower seat | element | KR | 샤워의자 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+glass manifestation | element | KR | 유리 충돌 방지 표시 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+directory board | element | KR | 안내도 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제17호 가목(2) (일반안내도) | 
+direction sign | element | KR | 방향 안내표지 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+infrared listening system | element | KR | 적외선 보청 시스템 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; instrument names generic 집단보청장치 (별표 1 제20호 나목(7))
+FM listening system | element | KR | FM송수신장치 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제20호 나목(7) | 
+emergency voice communication | element | KR | 비상 통화장치 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; instrument term 통화장치 for lifts (별표 1 제9호 다목(1))
+text relay and video relay point | element | KR | 문자·영상 중계 지점 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+balcony threshold | element | KR | 발코니 문턱 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+mailbox and parcel locker | element | KR | 우편함 및 택배함 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]; instrument names the street postbox as 우체통 (별표 1 제29호)
+protrusion | parameter | KR | 돌출폭 | TRANSLATION | code_term | instrument | https://www.law.go.kr/LSW/flDownload.do?flSeq=162950009 | 시행규칙 별표 1 제7호 라목(1) | 
+crossing time | parameter | KR | 횡단 시간 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+walking speed | parameter | KR | 보행속도 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+surface firmness and stability | parameter | KR | 표면의 견고성과 안정성 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+stair flight length | parameter | KR | 계단 구간 길이 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+co-design with disabled people | method | KR | 장애인 참여 설계 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wayfinding walk-through audit | method | KR | 길찾기 현장 점검 | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]

@@ -274,7 +274,7 @@ wash basin | element | IT | lavabo | TRANSLATION | code_term | instrument | http
 water feature | element | IT,CH | elemento d'acqua | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
 wet room | element | IT,CH | bagno con doccia a filo pavimento | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 8.1.6 prescrive 'la doccia deve essere a pavimento'
 wheelchair position | element | IT,CH | postazione per sedia a ruote | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
-wheelchair position | element | CH | postazione per carrozzella | TRANSLATION | regional_variant | other_source | https://www.inclusione-andicap-ticino.ch/wp-content/uploads/2020/01/norma-sia-500-in-sintesi.pdf | diapositiva 'Tipi di andicap considerati' ('persone in carrozzella') | Attesta solo 'carrozzella' per la persona in sedia a rotelle; la forma completa è composta
+wheelchair position | element | CH | postazione per carrozzella | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] La norma SIA 500 (riassunto Inclusione Andicap Ticino, diapositiva 'Tipi di andicap considerati') usa 'carrozzella'; la forma completa è composta e non attestata
 window | element | IT | finestra | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.1.3 Infissi esterni | 
 window operator | element | IT,CH | meccanismo di apertura della finestra | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 4.1.3 parla di 'meccanismi di apertura e chiusura'
 window sill | element | IT,CH | davanzale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
@@ -283,3 +283,108 @@ wireless pendant | element | IT,CH | ciondolo di allarme senza fili | TRANSLATIO
 work surface | element | IT | piano di lavoro | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.4 Arredi fissi ('piano di lavoro dello sportello') | 
 workstation | element | IT,CH | postazione di lavoro | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
 zero-threshold shower | element | IT | doccia a pavimento | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.6 Servizi igienici | 
+clear width | parameter | IT | luce netta | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.0.1 Modalità di misura ('Luce netta porta') | Nel DM riferita alle porte; per corridoi e rampe il DM usa 'larghezza minima'
+clear width | parameter | IT | larghezza utile di passaggio | SYNONYM | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.0.1 Modalità di misura | 
+clear width | parameter | CH | larghezza in luce | TRANSLATION | regional_variant | other_source | https://www.inclusione-andicap-ticino.ch/wp-content/uploads/2020/01/norma-sia-500-in-sintesi.pdf | diapositiva 'Porte e passaggi' | 
+provision proportion | parameter | IT,CH | quota di dotazione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 8.2.3 esprime la proporzione come 'nella misura minima di 1 ogni 50'
+run length | parameter | IT | sviluppo lineare | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.9 Percorsi orizzontali e corridoi ('ogni 10 m di sviluppo lineare') | 
+spacing | parameter | IT,CH | interasse | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+notice period | parameter | IT,CH | periodo di preavviso | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+temperature variation over time | parameter | IT,CH | variazione della temperatura nel tempo | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+response time | parameter | IT,CH | tempo di risposta | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+signal sound level | parameter | IT,CH | livello sonoro del segnale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+air temperature | parameter | IT,CH | temperatura dell'aria | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+auto-shutoff delay | parameter | IT,CH | ritardo di spegnimento automatico | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+backup power duration | parameter | IT,CH | autonomia dell'alimentazione di emergenza | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 8.1.12 usa 'autonomia minima' per la luce d'emergenza dell'ascensore
+grip diameter | parameter | IT,CH | diametro di presa | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 8.1.6 indica il 'diametro' del corrimano
+inclination angle | parameter | IT,CH | angolo di inclinazione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+height above finish floor or ground | parameter | IT | altezza dal piano di calpestio | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.0.1 Modalità di misura | 
+travel distance | parameter | IT,CH | distanza di percorrenza | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+clear floor area | parameter | IT | spazio libero | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.4 Arredi fissi ('adeguato spazio libero') | Il DM usa anche 'spazi di manovra' (punto 8.0.2) per la sedia a ruote
+clearance | parameter | IT | spazio di rispetto | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | art. 9 punto 9.1.1 Percorsi orizzontali ('Spazio laterale di rispetto') | 
+placement offset | parameter | IT,CH | scostamento di posizione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+depth | parameter | IT | profondità | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.6 Servizi igienici ('profondità minima') | 
+component size | parameter | IT,CH | dimensione del componente | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+captioning accuracy | parameter | IT,CH | accuratezza dei sottotitoli | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+carbon dioxide concentration | parameter | IT,CH | concentrazione di anidride carbonica | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+coverage proportion | parameter | IT,CH | proporzione di copertura | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+character height | parameter | IT,CH | altezza dei caratteri | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+count | parameter | IT,CH | numero | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+chroma | parameter | IT,CH | croma | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+colour rendering index | parameter | IT,CH | indice di resa cromatica | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+colour rendering index | parameter | CH | resa dei colori | TRANSLATION | regional_variant | other_source | https://www.seco.admin.ch/dam/it/sd-web/ktZXeNk5bDQi/ArGV3-Artikel-15-SECO-AB-2018-IT.pdf | sezione 'Resa dei colori' (Art. 15 Illuminazione) | Titolo di sezione della guida SECO
+level difference | parameter | IT,CH | dislivello | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.2 Pavimenti | 
+daylight availability | parameter | IT,CH | disponibilità di luce naturale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] SECO Art. 15 usa 'luce naturale'
+illuminance | parameter | IT,CH | illuminamento | TRANSLATION | code_term | other_source | https://www.seco.admin.ch/dam/it/sd-web/ktZXeNk5bDQi/ArGV3-Artikel-15-SECO-AB-2018-IT.pdf | Art. 15 Illuminazione, tabella 315-1 ('Illuminamento') | 
+door hold-open time | parameter | IT,CH | tempo di mantenimento dell'apertura della porta | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 8.1.12: le porte restano aperte 'per almeno 8 secondi'
+door opening time | parameter | IT | tempo di apertura delle porte | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.1.12 Ascensore ('tempi di apertura e chiusura delle porte') | 
+operating travel | parameter | IT,CH | corsa di azionamento | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+duct velocity | parameter | IT,CH | velocità dell'aria nel condotto | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wait duration | parameter | IT,CH | tempo di attesa | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sight distance | parameter | IT,CH | distanza di visibilità | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+loop field strength | parameter | IT,CH | intensità del campo magnetico dell'anello a induzione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+filtration efficiency | parameter | IT,CH | efficienza di filtrazione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+luminous intensity | parameter | IT,CH | intensità luminosa | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+flash rate | parameter | IT,CH | frequenza di lampeggio | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+flicker frequency | parameter | IT,CH | frequenza di sfarfallio | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] SECO Art. 15 usa 'sfarfallio'
+flicker modulation depth | parameter | IT,CH | profondità di modulazione dello sfarfallio | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+room area | parameter | IT,CH | superficie del locale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+surface gradient | parameter | IT,CH | pendenza | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.11 Rampe ('La pendenza delle rampe') | 
+surface temperature | parameter | IT,CH | temperatura superficiale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+frequency response | parameter | IT,CH | risposta in frequenza | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ventilation rate | parameter | IT,CH | portata di ventilazione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+surface gloss | parameter | IT,CH | lucentezza della superficie | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+grating gap width | parameter | IT,CH | larghezza delle maglie del grigliato | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 8.2.2 parla di 'maglie' dei grigliati
+illuminance ratio | parameter | IT,CH | rapporto di illuminamento | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] SECO usa 'coefficiente di uniformità' per un rapporto affine
+indoor ambient noise level | parameter | IT,CH | livello di rumore ambientale interno | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sound insulation rating | parameter | IT | indice di valutazione del potere fonoisolante apparente | TRANSLATION | code_term | instrument | https://www.anit.it/wp-content/uploads/2015/02/DPCM-5-dicembre-1997.pdf | Allegato A, indici di valutazione (R'w) | 
+inter-room temperature difference | parameter | IT,CH | differenza di temperatura tra i locali | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+light transmission | parameter | IT,CH | trasmissione luminosa | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+load rating | parameter | IT | portata | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.13 Servoscala e piattaforme elevatrici ('Portata') | 
+cable cross-section | parameter | IT,CH | sezione del cavo | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+luminaire cutoff angle | parameter | IT,CH | angolo di schermatura dell'apparecchio illuminante | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+maintenance interval | parameter | IT,CH | intervallo di manutenzione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+melanopic illuminance | parameter | IT,CH | illuminamento melanopico | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+luminance contrast | parameter | IT,CH | contrasto di luminanza | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+material density | parameter | IT,CH | densità del materiale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+outlet water temperature | parameter | IT,CH | temperatura dell'acqua erogata | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pattern spatial frequency | parameter | IT,CH | frequenza spaziale del motivo | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+detection range | parameter | IT,CH | raggio di rilevamento | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ingress protection rating | parameter | IT,CH | grado di protezione IP | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+planting density | parameter | IT,CH | densità di piantumazione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pre-heating lead time | parameter | IT,CH | anticipo di preriscaldamento | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pressure differential | parameter | IT,CH | differenza di pressione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ramp run length | parameter | IT | lunghezza della rampa | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.0.1 Modalità di misura ('Lunghezza di una rampa') | 
+rise | parameter | IT | alzata | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.10 Scale ('rapporto tra alzata e pedata') | 
+operating torque | parameter | IT,CH | coppia di azionamento | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 8.1.1 esprime lo sforzo come 'pressione non superiore a 8 kg'
+signal-to-noise ratio | parameter | IT,CH | rapporto segnale/rumore | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+size of graphical symbols | parameter | IT,CH | dimensione dei simboli grafici | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+slip resistance | parameter | IT,CH | resistenza allo scivolamento | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+slip resistance | parameter | IT | coefficiente di attrito | SYNONYM | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.2.2 Pavimentazioni | Il DM definisce 'antisdrucciolevole' tramite il coefficiente di attrito
+solar heat gain coefficient | parameter | IT,CH | fattore solare | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+speed | parameter | IT | velocità | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.13 Servoscala e piattaforme elevatrici ('Velocità') | 
+tactile character relief height | parameter | IT,CH | altezza del rilievo dei caratteri tattili | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile dome height | parameter | IT,CH | altezza delle cupole tattili | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile rib height | parameter | IT,CH | altezza delle nervature tattili | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermal transmittance | parameter | IT,CH | trasmittanza termica | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermostat setpoint range | parameter | IT,CH | intervallo di regolazione del termostato | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+volatile organic compound concentration | parameter | IT,CH | concentrazione di composti organici volatili (COV) | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+travel time | parameter | IT,CH | tempo di percorrenza | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+unified glare rating | parameter | IT,CH | indice unificato di abbagliamento (UGR) | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] SECO Art. 15 usa 'abbagliamento'
+vibration magnitude | parameter | IT,CH | ampiezza della vibrazione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vibration frequency | parameter | IT,CH | frequenza di vibrazione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+visual character height | parameter | IT,CH | altezza dei caratteri visivi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+window-to-wall ratio | parameter | IT,CH | rapporto tra superficie finestrata e parete | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+engineering discipline coordination | method | IT,CH | coordinamento delle discipline impiantistiche | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+spatial change protocol | method | IT,CH | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Procedura per gestire le modifiche degli spazi in modo coordinato; nessun termine consolidato
+commissioning and compliance testing | method | IT,CH | collaudo e verifiche di conformità | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 art. 11 e DPR 503/1996 art. 21 intitolati 'Verifiche'
+periodic testing and maintenance | method | IT,CH | controlli periodici e manutenzione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+attention restoration criteria | method | IT,CH | criteri per il recupero dell'attenzione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fragrance-free policy and compliance | method | IT,CH | politica senza profumi e verifica del rispetto | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+cleaning specification preserving surface performance | method | IT,CH | capitolato di pulizia che preserva le prestazioni delle superfici | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+person-centred practice | method | IT,CH | pratica centrata sulla persona | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+conflict register | method | IT,CH | registro dei conflitti | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+design-stage gate and brief | method | IT,CH | verifica di fase progettuale e documento di indirizzo alla progettazione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+evacuation and emergency planning | method | EU,IT | pianificazione delle emergenze | TRANSLATION | code_term | instrument | https://www.edizionieuropee.it/law/html/214/eu3_03_001015.html | Allegato III, lettera i) ('vie d'evacuazione e ... pianificazione delle emergenze') | 
+specialist consultant engagement | method | IT,CH | coinvolgimento di consulenti specialistici | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+occupational therapy assessment | method | IT,CH | valutazione di terapia occupazionale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
