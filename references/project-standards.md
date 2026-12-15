@@ -10287,3 +10287,25 @@ Readings, each the recorder's and unratified:
 CONDITION: any session proposing a navigation, an index, a table of typologies, rooms or phases, a sort key on `specifications` or `base_parameters`, or reading the `rooms` table.
 ACTION: Build nothing now. When taken up: a tooling-only PR first (`CLAUDE.md` rule 10), each sort key a typed column or link table, related items derived from shared membership, the per-manner discussion a synthesis output pointing at recorded links, vocabularies proposed by an Opus-class adjudication for the owner's vetting (delegation 2026-11-12), and item-by-room, item-by-typology and item-by-phase rows written by judgment, with the warrant recorded.
 DATE: 2026-12-15 — owner statements, in session.
+
+
+## Owner answers 2026-12-15 (eighth, reply) — an item may belong in several places; the reader chooses the manner; "self-organizing" is dynamic filtering and sorting; the three manners are three directories (OD-165 to OD-167)
+
+Given in the same session, in reply to the three points left open in the entry above. Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> Yes, item can belong multiple places. Manner chosen by reader. Self-organizing as in website is dynamically coded to filter and sort. But manner should probably just be three different directories to choose
+
+The recorder put those three points to him without numbering them, against the standing instruction in `CLAUDE.md`; they are numbered here, in the order asked, as the next of the series (highest held on `origin/main` when written: OD-164).
+
+OD-165 STATUS: ANSWERED BY THE OWNER (whether an item may sit under several rooms or phases at once: "Yes, item can belong multiple places")
+OD-166 STATUS: ANSWERED BY THE OWNER (whether the manner is chosen by the reader or fixed per page: "Manner chosen by reader")
+OD-167 STATUS: ANSWERED BY THE OWNER (what "self organizing" means: "dynamically coded to filter and sort")
+
+Readings, each the recorder's and unratified:
+1. **OD-165.** Membership is many-to-many in each manner: an item may have several categories, several rooms or typologies, and several phases. Each membership is its own row (one value per cell, a link table, 2026-11-06), never a list in a cell. The scope of "multiple places" is read as all three manners; he named no exception. A neighbour under a manner is then any item sharing at least one membership with it.
+2. **OD-166.** The manner is the reader's choice; no page fixes it for them.
+3. **OD-167.** "Self-organizing" is a behaviour of the site's code, not of the data and not a learned or remembered state: the page filters and sorts dynamically on the settings the reader makes (reader type, disability type, specific disability, manner). This answers the third open point of the entry above: choices are offered, not inferred. [ASSUMPTION: "remembered" across visits is not asked for — basis: his definition names filtering and sorting only.]
+4. **The three manners are three directories.** "should probably just be three different directories to choose": the top-level choice is among three separate directories (browse trees), one per manner, and not a toggle that regroups a single list. "Probably" marks it as his lean, not a closed ruling; read as the working design unless he says otherwise. [ASSUMPTION: "directories" means three browsable indexes, category to item, typology to room, and phase, reached from one choice — basis: the surrounding words; a filesystem folder is not meant, since the site is rendered from the database.] The reader-type, disability and group settings then filter and sort inside whichever directory is chosen, so they do not multiply the directories.
+CONDITION: any session designing a navigation or index, a membership table for categories, rooms, typologies or phases, or a render surface's filters.
+ACTION: Build nothing now (the entry above stands: "Eventually"). When taken up: memberships as link tables allowing several per item; three directories as the entry point; filtering and sorting by the four settings in the page's own code, reading the database.
+DATE: 2026-12-15 — owner answers, in session.
