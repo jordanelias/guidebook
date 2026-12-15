@@ -10130,3 +10130,13 @@ Reading, the recorder's and unratified: `base_jurisdictions.name_en` for `KR` is
 CONDITION: any session writing or rendering a jurisdiction name.
 ACTION: (1) Add to the data PR's repairs (`PLAN.md` batch D2, F63): `KR` `name_en` becomes "Republic of Korea". (2) Do not touch the canonical database while the tooling PR's migrations are in flight.
 DATE: 2026-12-15 — owner instruction, in session.
+
+
+## Delegated resolution 2026-12-15 — OD-157: the Python style draft's four unadopted items stay out of `scripts/`
+
+Put as OD-157 in session: whether the catalogue, config folder, bootstrap module and numbered data folders of the owner's 2026-12-14 Python style draft (not adopted by commit 7bedfa6) are now adopted for code added or changed in `scripts/`, the owner having pasted the draft again. The owner's answer, quoted verbatim: "od-157; Opus to decide for me". An Opus-class agent decided, within OD-79's limits. Nothing here is an owner statement on the draft itself.
+
+Reading, the deciding agent's and unratified: none of the four is adopted. (1) Catalogue: the data is one file and `scripts/dbcore.py` is already the one home of its path (`GUIDEBOOK_DB_PATH`); a catalogue would be a second home. (2) Config folder: configuration already lives in `governance/*.yaml`, and moving vocabularies into config would put a list beside the column's CHECK (rule 8). (3) Bootstrap module: no `bootstrap.py` exists in the repository, each script is its own entry point, and a wiring module would have no reader (section 8). (4) Numbered data folders: there are no data folders; stage order has one home, `governance/pipeline-contract.yaml` `stages:`. Basis: T1 ("build as little machinery as possible to enact our goal", 2026-11-25), rules 5 and 8, section 8. Not verified by the agent: the contents of the `bootstrap.py` the draft cites from the claude.ai project files; the `OM-`/`PS:` quotations, taken from the rulings guide. Reversible by the owner: if the four were meant as a direction, his word reverses this.
+CONDITION: any session writing or reviewing Python in `scripts/`, or applying `skills/code-efficiency-review_SKILL.md`.
+ACTION: (1) Do not add a catalogue, config folder, bootstrap module or numbered data folders under `scripts/`, and do not report their absence as a finding. (2) `.claude/rules/python.md` stands as adopted on 2026-12-14.
+DATE: 2026-12-15 — delegated resolution, not an owner statement.
