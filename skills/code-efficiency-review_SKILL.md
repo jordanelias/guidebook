@@ -1,5 +1,5 @@
 ---
-name: stage-efficiency-review
+name: code-efficiency-review
 description: >
   Efficiency pass over the project's own apparatus (scripts, schema, checks, skills, hooks), taken one pipeline
   stage at a time in spine order: as little machinery as possible for the same behaviour and the same data
@@ -13,7 +13,7 @@ description: >
   contract run (run_checks.py), or run time.
 ---
 
-Status: PROPOSED (requested 2026-12-15; unratified). Invocation: `/stage-efficiency-review [stage ...]`. Naming stages
+Status: PROPOSED (requested 2026-12-15; unratified). Invocation: `/code-efficiency-review [stage ...]`. Naming stages
 limits the run; naming none runs every stage and the closing pass.
 
 ## The standard, and who owns each part of it
@@ -184,7 +184,7 @@ T=$(git write-tree)
 echo "Efficiency-Reviewed: scripts=$(git rev-parse $T:scripts) schemas=$(git rev-parse $T:schemas) \
 skills=$(git rev-parse $T:skills) claude=$(git rev-parse $T:.claude) \
 registry=$(git rev-parse $T:governance/check-registry.yaml) \
-std=$(git rev-parse :skills/stage-efficiency-review_SKILL.md)"
+std=$(git rev-parse :skills/code-efficiency-review_SKILL.md)"
 ```
 
 The next run reads the newest line (`git log -n1 --grep='^Efficiency-Reviewed:' --format=%B`). It survives a squash,

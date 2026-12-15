@@ -1,1 +1,0 @@
-../../../skills/stage-efficiency-review_SKILL.md
