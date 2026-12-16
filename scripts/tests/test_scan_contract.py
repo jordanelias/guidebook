@@ -420,6 +420,25 @@ try:
            "--dry-run, writing nothing",
            h4.returncode == 0 and "not paged" in h4.stdout and "DRY RUN" in h4.stdout,
            h4.stdout + h4.stderr)
+    # H05 (T6): a JATS/Europe PMC XML file is derivable, and nested <sec><p> keep every paragraph on a line of its own.
+    (REF_X,), = q("SELECT ref_id FROM evidence_sources WHERE superseded_by_ref_id IS NULL AND ref_id NOT IN (?, ?, ?) "
+                  "ORDER BY ref_id LIMIT 1", REF_A, REF_B, REF_C)
+    JATS = (b"<article><body><sec><title>Methods</title><sec><title>Setting</title><p>First nested paragraph.</p>"
+            b"<p>Second nested paragraph.</p></sec><p>Third paragraph after the inner section.</p></sec>"
+            b"<sec><title>Results</title><p>Fourth paragraph, other section.</p>"
+            b"<fig><caption><p>Figure caption text.</p></caption></fig></sec></body></article>")
+    put("fixture-jats.xml", JATS, REF_X)
+    h5 = run("--ref-id", REF_X, "--session", S, "--dry-run", script="research/full_text.py")
+    h5w = run("--ref-id", REF_X, "--session", S, script="research/full_text.py")
+    h5t = pathlib.Path(LOG) / retrieval_log._session_stem(S) / "fixture-jats-full-text.txt"
+    h5lines = h5t.read_text(encoding="utf-8").splitlines() if h5t.exists() else []
+    record("H05", "full_text.py derives a JATS XML file; every nested paragraph, title and caption is its own line",
+           h5.returncode == 0 and h5w.returncode == 0
+           and all(t in h5lines for t in ["First nested paragraph.", "Second nested paragraph.",
+                                          "Third paragraph after the inner section.",
+                                          "Fourth paragraph, other section.", "Figure caption text.",
+                                          "Methods", "Setting", "Results"]),
+           h5.stdout + h5.stderr + h5w.stderr + repr(h5lines))
     s10 = attempt(scan, sc(text_scope="full", file_sha256=FULL_SHA, open_pass_done=True), S)
     record("S10", "'full' over the whole derived text lands, 3 of 3",
            s10.get("pages_read") == 3 and s10.get("pages_total") == 3, s10)

@@ -23,6 +23,9 @@ post-hoc prior pass as a prior) and P05 (a PASS silent on the engines it cannot 
 Against the audit before 2026-12-15 (DESIGN.md 6.1 ranks 3 and 4), O01-O03 (no plan witnessed before
 the search), K01-K03 and E03 (a connector search line not read as a search) and P05 (rows no search
 line matches, by engine) are red; O04-O06 guard the plan rule against over-reach and pass on both.
+Against the audit before 2026-12-16 (adjudication T1), a held row no ledger line carries was counted "NOT checked" and
+passed: D01-D03, P05, P06 and U01-U04 are red (a search fired from Bash by its literal query is witnessed; one whose
+query is read from a file FAILs as unwitnessed).
 """
 import json
 import os
@@ -38,6 +41,9 @@ AUDIT = REPO / "scripts" / "audit" / "search_log_completeness.py"
 HOOK = REPO / ".claude" / "hooks" / "record-command.py"
 S = "session_test-search-log-completeness"
 OTHER = "session_test-search-log-completeness-other"
+# One session per group that holds rows: a held row no ledger line carries FAILs, so a group's ledgers must
+# witness every row of its session.
+SO, SO5, SO6, SK, SR, SU = (f"session_test-search-log-completeness-{n}" for n in ("o", "o5", "o6", "k", "r", "u"))
 
 results = []
 
@@ -182,85 +188,95 @@ try:
     # indistinguishable from a session that ran no search.
     log_search("tactile walking surface indicator", engine="consensus")
     rc, out = audit(ledger("dead-witness", [bash("ls"), bash("echo hi", tool=False)]))
-    record("D01", "web rows logged + a Bash-only ledger: REPORTED, still NOTHING-IN-SCOPE",
-           rc == 0 and "VERDICT: NOTHING-IN-SCOPE" in out
-           and "2 web search row(s) logged" in out and "may not have fired" in out, out)
-    _v = next((l for l in out.splitlines() if l.startswith("VERDICT:")), "")
-    record("D03", "...and its verdict counts the logged searches whose plan no ledger line let it check (a curl or "
-           "fetch search is never read as planned; 2026-12-15 adversarial pass, finding 7)",
-           "3 logged search(es) held to the plan rule had no ledger line" in _v and "NOT checked" in _v, _v)
+    record("D01", "web rows logged + a Bash-only ledger: the dead witness is REPORTED, and the rows no line carries FAIL",
+           rc == 1 and "2 web search row(s) logged" in out and "may not have fired" in out
+           and "VERDICT: NOTHING-IN-SCOPE" not in out, out)
+    record("D03", "...each held row named as unwitnessed (no ledger line carries the query literally), none counted "
+           "and passed (2026-12-16 T1)",
+           "3 logged search(es) with no ledger line carrying the query literally" in out
+           and "unwitnessed: 'tactile walking surface indicator'" in out and "NOT checked" not in out, out)
     rc, out = audit(TMP / "does-not-exist.jsonl")
-    record("D02", "an absent ledger raises no dead-witness line (it already says 'absent')",
-           rc == 0 and "absent" in out and "may not have fired" not in out, out)
+    record("D02", "an absent ledger raises no dead-witness line (it already says 'absent'); its held rows FAIL as unwitnessed",
+           rc == 1 and "absent" in out and "may not have fired" not in out and "unwitnessed" in out, out)
 
     rc, out = audit(two)
-    record("P05", "a PASS names the logged rows no search line on the ledger witnesses, by engine",
-           rc == 0 and "VERDICT: PASS" in out and "match no search line" in out
-           and "consensus=1" in out and "web=" not in out.split("match no search line")[1].split("\n")[0], out)
-    record("P06", "...and its PASS says the plan of that row was not checked",
-           "1 logged search(es) held to the plan rule had no ledger line" in out, out)
+    record("P05", "a held row no ledger line carries FAILs as unwitnessed, named, with its engine counted",
+           rc == 1 and "unwitnessed: 'tactile walking surface indicator'" in out
+           and "consensus=1" in out.split("match no ledger line")[1].split("\n")[0], out)
+    rc, out = audit(ledger("consensus-by-bash", [
+        plan("Ramp  Gradient TEK17   Norway"), ws("ramp gradient TEK17 Norway"),
+        plan("site:dibk.no kerb ramp 1:15 max gradient regulation"), ws("kerb ramp 1:15 max gradient"),
+        plan("tactile walking surface indicator"),
+        bash('curl -sS "https://api.example.org/search?q=Tactile+Walking%20Surface+Indicator"')]))
+    record("P06", "...and PASSes once a Bash line fires it with the query in a URL (plus and percent escapes read), "
+           "planned first, the Bash line counted into EXAMINED",
+           rc == 0 and "VERDICT: PASS" in out and "EXAMINED: 3" in out and "match no ledger line" not in out, out)
 
     # ── O: the plan is witnessed before the search (rank 3; DESIGN.md §2.2 G1, §2.3) ──
     # A row of this session, not backfilled and run, whose first matching search line has no earlier
     # Bash line carrying `log-search`, `--dry-run`, `--prior-expectation` and the row's folded query.
     q = "rampe stigning byggteknisk forskrift"
-    log_search(q)
-    rc, out = audit(ledger("no-plan", [ws(q)]))
+    log_search(q, session=SO)
+    _a = lambda ledger_path: audit(ledger_path, session=SO)
+    rc, out = _a(ledger("no-plan", [ws(q)]))
     record("O01", "a logged search with no dry-run line before it FAILs and is named",
            rc == 1 and "no plan" in out and q in out, out)
-    rc, out = audit(ledger("plan-after", [ws(q), plan(q)]))
+    rc, out = _a(ledger("plan-after", [ws(q), plan(q)]))
     record("O02", "a dry-run line AFTER the search's first ledger line does not witness the plan",
            rc == 1 and "no plan" in out, out)
-    rc, out = audit(ledger("plan-no-prior", [plan(q, prior=False), ws(q)]))
+    rc, out = _a(ledger("plan-no-prior", [plan(q, prior=False), ws(q)]))
     record("O03", "a dry-run line that carries no --prior-expectation does not witness the plan",
            rc == 1 and "no plan" in out, out)
-    rc, out = audit(ledger("plan-first", [plan(q), ws(q), ws(q)]))
+    rc, out = _a(ledger("plan-first", [plan(q), ws(q), ws(q)]))
     record("O04", "a dry-run line before the first search line witnesses the plan: PASS",
            rc == 0 and "VERDICT: PASS" in out, out)
     nonascii = "tillgänglighet ramp lutning vilplan BBR"
-    log_search(nonascii)
-    rc, out = audit(ledger("plan-nonascii", [plan("Tillgänglighet ramp  lutning vilplan BBR"), ws(nonascii)]))
+    log_search(nonascii, session=SO5)
+    rc, out = audit(ledger("plan-nonascii", [plan("Tillgänglighet ramp  lutning vilplan BBR"), ws(nonascii)]), session=SO5)
     record("O05", "a non-ASCII query quoted in the dry-run line folds to the same query (DESIGN.md §2.3 [GAP])",
            rc == 0 and "VERDICT: PASS" in out, out)
     r = subprocess.run([sys.executable, str(REPO / "scripts" / "db.py"), "log-search", "--slug", SLUG,
                         "--language", "EN", "--query-text", "backfilled ramp query", "--engine", "web",
-                        "--depth-method", "scoping", "--results-found", "1", "--session", S,
+                        "--depth-method", "scoping", "--results-found", "1", "--session", SO6,
                         "--backfill", "1", "--prior-expectation", "post hoc: written after the results"],
                        cwd=REPO, env=ENV, capture_output=True, text=True, timeout=120)
-    rc, out = audit(ledger("backfilled", [ws("backfilled ramp query")]))
+    rc, out = audit(ledger("backfilled", [ws("backfilled ramp query")]), session=SO6)
     record("O06", "a backfilled row is not held to the plan rule (its prior is post hoc by its own flag)",
            r.returncode == 0 and rc == 0 and "VERDICT: PASS" in out, (r.stderr, out))
 
     # ── K: a connector search is a search line (rank 4; CRITIQUE-1 C12) ──────────
-    rc, out = audit(ledger("connector-unlogged", [cs("wheelchair ramp gradient propulsion")]))
+    rc, out = audit(ledger("connector-unlogged", [cs("wheelchair ramp gradient propulsion")]), session=SK)
     record("K01", "a connector search line whose query no row logs FAILs, like a WebSearch",
            rc == 1 and "wheelchair ramp gradient propulsion" in out and "EXAMINED: 1" in out, out)
-    log_search("wheelchair ramp gradient propulsion effort", engine="pubmed")
+    log_search("wheelchair ramp gradient propulsion effort", engine="pubmed", session=SK)
     rc, out = audit(ledger("connector-logged", [plan("wheelchair ramp gradient propulsion effort"),
-                                                cs("wheelchair ramp gradient propulsion")]))
+                                                cs("wheelchair ramp gradient propulsion")]), session=SK)
     record("K02", "a connector search planned and logged PASSes", rc == 0 and "VERDICT: PASS" in out, out)
-    rc, out = audit(ledger("connector-unplanned", [cs("wheelchair ramp gradient propulsion", "mcp__Consensus__search")]))
+    rc, out = audit(ledger("connector-unplanned", [cs("wheelchair ramp gradient propulsion", "mcp__Consensus__search")]),
+                    session=SK)
     record("K03", "a connector search with no dry-run line before it FAILs the plan rule",
            rc == 1 and "no plan" in out, out)
 
     # ── R: the REPORTED rules never fail ─────────────────────────────────────
-    (LOGROOT / S).mkdir(parents=True)
-    (LOGROOT / S / "manifest.jsonl").write_text(
+    (LOGROOT / SR).mkdir(parents=True)
+    log_search("Ramp  Gradient TEK17   Norway", session=SR)
+    (LOGROOT / SR / "manifest.jsonl").write_text(
         json.dumps({"url": "https://www.dibk.no/regelverk/tek17/12-16",
                     "artefact": "a.html"}) + "\n", encoding="utf-8")
     rc, out = audit(ledger("fetches", [plan("Ramp  Gradient TEK17   Norway"), ws("ramp gradient TEK17 Norway"),
                                        wf("https://www.dibk.no/regelverk/tek17/12-16/"),
-                                       wf("https://unpersisted.example.org/page")]))
+                                       wf("https://unpersisted.example.org/page")]), session=SR)
     record("R01", "a WebFetch URL absent from manifest and query_text is REPORTED, exit 0",
            rc == 0 and "unpersisted.example.org/page" in out and "REPORTED" in out, out)
     record("R02", "a WebFetch URL the manifest holds is not reported (trailing slash folded)",
            "tek17/12-16/" not in out, out)
 
     rc, out = audit(ledger("curls", [
+        plan("Ramp  Gradient TEK17   Norway"), ws("ramp gradient TEK17 Norway"),
         bash('curl -sS "https://stray.example.net/x.pdf" -o /tmp/x.pdf'),
         bash('wget https://www.dibk.no/other'),
         bash('python3 -c "print(\'https://not-fetched.example.com/\')"\ncurl -sS \\\n'
-             '  "https://continued.example.net/y"', tool=False)]))
+             '  "https://continued.example.net/y"', tool=False)]), session=SR)
     record("R03", "a bare curl host absent from the manifest is REPORTED, never failed",
            rc == 0 and "stray.example.net" in out, out)
     record("R04", "a host the manifest names is not reported",
@@ -269,6 +285,26 @@ try:
            "not-fetched.example.com" not in out, out)
     record("R06", "a backslash-continued curl line is read whole; a tool-less line is Bash",
            "continued.example.net" in out, out)
+
+    # ── U: a search fired from Bash is witnessed by its literal query (adjudication 2026-12-16 T1) ──
+    # Run 1 to 3 fired Python-called searches whose ledger lines hold no search line; the old audit counted them
+    # "NOT checked" and passed. Each case audits a session holding one held row.
+    uq = "ramp gradient europe pmc"
+    log_search(uq, session=SU)
+    fire = bash("python3 -c \"import urllib.request as u; "
+                "u.urlopen('https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ramp%20gradient%20europe%20pmc')\"")
+    rc, out = audit(ledger("u-ok", [plan(uq), fire]), session=SU)
+    record("U01", "a dry-run line, then a Bash fetch line carrying the literal URL query: PASS, the Bash line EXAMINED",
+           rc == 0 and "VERDICT: PASS" in out and "EXAMINED: 1" in out, out)
+    rc, out = audit(ledger("u-order", [fire, plan(uq)]), session=SU)
+    record("U02", "the fetch before the dry-run: FAIL, no plan",
+           rc == 1 and "no plan" in out, out)
+    rc, out = audit(ledger("u-file", [plan(uq), bash("python3 fetch.py --queries-file queries.txt")]), session=SU)
+    record("U03", "the query read from a file: FAIL, unwitnessed (no ledger line carries this query literally)",
+           rc == 1 and "unwitnessed" in out and uq in out and "EXAMINED: 0" in out, out)
+    rc, out = audit(ledger("u-logsearch-only", [plan(uq)]), session=SU)
+    record("U04", "the dry-run line itself is not a firing: FAIL, unwitnessed",
+           rc == 1 and "unwitnessed" in out, out)
 
     # ── E: end to end, through the hook that writes the ledger ───────────────
     # The audit and the hook must agree on `tool` and `query`. Each is tested alone

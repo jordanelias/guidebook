@@ -350,8 +350,31 @@ def audit(session=None, allmode=False, capture=None, use_baseline=True):
                    f"lived-experience retrieval, or record 'CO1-NOT-APPLICABLE: <reason>' in "
                    f"findings_note.")
     else:
-        ok("R1", f"{co1} co1/co2-targeted searches, {co1_src} co1/co2 sources, "
-                 f"{co1_waiver} reasoned waivers")
+        # ORDER (T2, 2026-12-16): R1 is "first; no exceptions", and counting searches could not see
+        # a Co-1 search that came after the admissions (runs 2 and 3 read PASS that way). For each
+        # stratum of R1's strata_order, read through research_config() so the order is never retyped,
+        # that this session searched without deferring, no admission of the session may be older than
+        # its first such search. A session audit only: --all spans sessions, and a waiver exempts.
+        late = []
+        if not allmode and co1_waiver == 0:
+            from db import research_config                            # noqa: E402 (one home of strata_order)
+            for stratum in research_config()["strata_order"]:
+                first = _rows(cx, "SELECT MIN(created_at) FROM search_executions WHERE "
+                                  "target_evidence_type = ? AND deferred_reason IS NULL AND "
+                                  "created_by_session = ?", (stratum, session))[0][0]
+                early = [] if first is None else [r[0] for r in _rows(
+                    cx, "SELECT ref_id FROM evidence_sources WHERE created_by_session = ? "
+                        "AND created_at < ? ORDER BY ref_id", (session, first))]
+                if early:
+                    late.append(f"{stratum} first searched {first}, after {len(early)} admission(s) "
+                                f"({', '.join(early[:3])}{', ...' if len(early) > 3 else ''})")
+        if late:
+            fail("R1", "admissions precede a required stratum's first search: " + "; ".join(late)
+                 + ". Co-1 is searched first (CRPD Art 4.3), each stratum before any admission.",
+                 len(late))
+        else:
+            ok("R1", f"{co1} co1/co2-targeted searches, {co1_src} co1/co2 sources, "
+                     f"{co1_waiver} reasoned waivers")
 
     # --- R2 citation mining on admitted anchors -----------------------------------------
     # HARDENED: the original was satisfied by a single stub row with mining_direction<>'none'
@@ -1599,6 +1622,23 @@ def selftest():
     for ref in ("REF-ST1", "REF-ST19"):
         cx.execute("INSERT INTO search_admissions (exec_id,ref_id,created_at,"
                    "created_by_session) VALUES (3,?,'t',?)", (ref, T))
+    # R1 ORDER (T2, 2026-12-16): two sessions of their own, so the corpus above keeps exercising R1's
+    # "no pass" branch. Admissions are stamped to the minute, as live rows are. SELFTEST-R1-LATE searched
+    # co1 a minute AFTER its admission (a co1 search deferred earlier must not count): R1 fires, once.
+    # SELFTEST-R1-FIRST searched co1 a minute BEFORE its admission: R1 must stay silent, which an
+    # inverted comparison would break.
+    for sess, searched, adm in (("SELFTEST-R1-LATE", "2026-12-16 06:37", "2026-12-16 06:36"),
+                                ("SELFTEST-R1-FIRST", "2026-12-16 06:35", "2026-12-16 06:36")):
+        cx.execute("INSERT INTO search_executions (slug,language,target_evidence_type,query_text,"
+                   "engine,depth_method,mining_direction,results_found,results_screened,"
+                   "results_admitted,backfill,created_by_session,created_at) VALUES ('s','en','co1',"
+                   "'q','web','scoping','none',1,1,1,0,?,?)", (sess, searched))
+        cx.execute("INSERT INTO evidence_sources (ref_id,tier,evidence_type,created_at,"
+                   "created_by_session) VALUES (?,6,'code',?,?)", ("REF-" + sess, adm, sess))
+    cx.execute("INSERT INTO search_executions (slug,language,target_evidence_type,query_text,engine,"
+               "depth_method,mining_direction,results_found,results_screened,results_admitted,"
+               "deferred_reason,backfill,created_by_session,created_at) VALUES ('s','en','co1','q',"
+               "'web','scoping','none',0,0,0,'not searched',0,'SELFTEST-R1-LATE','2026-12-16 06:30')")
     cx.commit(); cx.close()
     # NOTE: inserts above are deliberately NOT wrapped in try/except. If the live schema changes
     # such that this corpus can no longer be built, the selftest must CRASH LOUDLY rather than
@@ -1625,6 +1665,10 @@ def selftest():
         with contextlib.redirect_stdout(zero):
             audit(session="SELFTEST-NO-ADMISSIONS", capture={})
         zero_report = zero.getvalue()
+        r1_late, r1_first = {}, {}
+        with contextlib.redirect_stdout(io.StringIO()):
+            audit(session="SELFTEST-R1-LATE", capture=r1_late)
+            audit(session="SELFTEST-R1-FIRST", capture=r1_first)
     finally:
         DB_PATH = real
         os.unlink(fd.name)
@@ -1692,6 +1736,12 @@ def selftest():
         print("  **R11-harvest / R16-scan BLOCKED-AND-READ FIXTURE WRONG** -- REF-ST22 (paywalled, "
               "abstract reading) must be counted by R11-harvest (it owes its observations) and "
               "reported by R16-scan as BLOCKED; see the BLOCKED fixture comment in selftest().")
+    # R1's order rule (T2): one fire on the late session, silence on the first-searched one.
+    if r1_late.get("R1") != 1 or "R1" in r1_first:
+        count_bad = True
+        print(f"  **R1 ORDER WRONG** -- a co1 search after its session's admission must fail R1 once "
+              f"(got {r1_late.get('R1')}) and a co1 search before it must not (got {r1_first.get('R1')}); "
+              f"see the R1 ORDER fixture in selftest().")
     # R2's zero-anchor pass must say it asserts nothing (R2-13): a session with no admissions.
     if "EXAMINED: 0 tier-1..3 anchors admitted, so this asserts nothing" not in zero_report:
         count_bad = True

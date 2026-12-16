@@ -30,6 +30,12 @@ thing. Require of it:
 - `[NULL: <scope> — examined, nothing found]` where it found nothing, rather than
   silence
 
+**One critic per batch** (the 2026-08-19 RULE, ACTION (5): "a pass on a pass is forbidden"). Attack the
+committed batch once. Its repair is not reviewed again: a second critic finds new defects every time, so a loop
+that stops on "nothing new found" never stops. The next batch's critic brief names this batch's repair migrations as
+part of its subject, so what the repair got wrong is found there. Repairs that cannot be made by a verb are logged
+spot repairs (`references/project-standards.md`, 2026-12-07 and OD-129), not a second review.
+
 **2. Adjudicate, then repair.** Take its findings one at a time. For each: confirm
 it against the artifact yourself, then fix or reject with a reason. A finding you
 cannot reproduce is not a finding — say so and move on.

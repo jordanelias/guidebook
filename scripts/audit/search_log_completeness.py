@@ -18,10 +18,17 @@ agent being audited writes neither the hook nor its lines. This script compares 
 WHAT IS WITNESSED, AND WHAT IS NOT. A SEARCH LINE is a ledger line carrying `query`: the hook
 writes that key for WebSearch and for each search connector in its WEB_TOOLS (rank 4 of
 workplan/2026-12-15-autonomous-research-design/DESIGN.md 6.1), so this script keeps no tool list.
-WebFetch leaves a `url` line; Bash leaves a line read for curl/wget hosts and for plans. A search
-tool outside WEB_TOOLS leaves NO line, so a search run through one and never logged is invisible
-here. The script prints this session's rows that no search line matches, by engine. Search lines
-written before 2026-12-15 are WebSearch only.
+WebFetch leaves a `url` line; Bash leaves a line read for curl/wget hosts, for plans, and for a
+search fired from the command line (below). A search tool outside WEB_TOOLS leaves NO line, so a
+search run through one is witnessed only if its query is written literally in a Bash command. The
+script prints this session's rows that no ledger line carries, by engine. Search lines written
+before 2026-12-15 are WebSearch only.
+
+A SEARCH FIRED BY BASH. When no search line carries a held row's query, the row's first line is the
+first Bash line that is not a `log-search` command and whose command, after
+`urllib.parse.unquote_plus` and the fold, contains the row's query_text after the same treatment
+(a curl or Python call with the query or URL written out). A query read from a file or a variable
+is on no line, so the row is unwitnessed.
 
 A DEAD WITNESS LOOKS LIKE A QUIET SESSION. If the hook never fired -- unwired, a renamed
 payload field, a harness that does not run PostToolUse for these tools -- the ledger holds no
@@ -48,11 +55,16 @@ RULES
   FAIL      A row of this session that ran and is not a backfill, whose first matching search
             line (the same containment) has no EARLIER Bash ledger line carrying `log-search`,
             `--dry-run`, `--prior-expectation` and the row's folded query_text: the prior was not
-            witnessed before the search (DESIGN.md 2.2 G1, 2.3; R8). Earlier is the hook's append
+            witnessed before the search (DESIGN.md 2.2 G1, 2.3; R8). "First matching search line"
+            includes the Bash line described above. Earlier is the hook's append
             order. Accepted, not closed (DESIGN.md 2.3): a peek by a variant query; a ledger file a
             Bash command can edit, unseen when that command carries a git-query or `session
             command log` substring; a shell quoting of the query that defeats the fold fails a
             true plan loudly; a short row query is matched by a plan of any query containing it.
+  FAIL      A row of this session held to the plan rule that no ledger line carries (no search
+            line, no Bash line as described above): "unwitnessed: no ledger line carries this
+            query literally". Its plan cannot be shown, and passing it would let every
+            Python-fired search through.
   REPORTED  A WebFetch URL found in neither this session's `query_text` nor its retrieval-log
             manifest. WebFetch hands back a model-written summary, not bytes, so R10
             persistence cannot apply to it; it is surfaced for a reviewer, never failed.
@@ -62,13 +74,13 @@ RULES
             joining backslash continuations; a URL elsewhere in the same command is not one
             the tool fetched.
 
-EXAMINED is the number of search + WebFetch ledger lines -- the subject the FAIL rule and the
-first REPORTED rule are about. Bash lines are scanned for the third rule and counted in their own
-words, never under the EXAMINED token: a session with no web-tool lines is NOTHING-IN-SCOPE
-whatever its Bash history, because nothing in it could FAIL. Every session before this hook was
-wired is in that state. The REPORTED lines still print under that verdict, and run_checks.py
-renders a NOTHING-IN-SCOPE run as "not evidence of anything": read the lines in its output, do
-not read the verdict as clearing them.
+EXAMINED is the number of search + WebFetch ledger lines, plus the Bash lines that witnessed a
+held row -- the subject the FAIL rules and the first REPORTED rule are about. Other Bash lines are
+scanned for the third rule and counted in their own words: a session with no such line and no held
+row is NOTHING-IN-SCOPE, because nothing in it could FAIL. Every session before this hook was wired
+is in that state. The REPORTED lines still print under that verdict, and run_checks.py renders a
+NOTHING-IN-SCOPE run as "not evidence of anything": read the lines in its output, do not read the
+verdict as clearing them.
 
 THE SESSION. `--session` takes the stem, bare or with `.md`. The ledger is
 scratchpad/<stem>/commands.jsonl, which is where the hook files lines while scratchpad/CURRENT
@@ -179,26 +191,57 @@ def is_plan(command, query):
             and fold(query) in c)
 
 
+def literal(s):
+    """A query or command in comparison form with percent-escapes and `+` read as the characters they stand for,
+    so a query written into a URL (`q=ramp+gradient`) is found by its literal text."""
+    return fold(urllib.parse.unquote_plus(str(s or "")))
+
+
+def first_line(lines, t):
+    """Index of the first ledger line that witnesses a search of folded query `t`: a search line whose query it
+    contains; failing that, the first Bash line that is not a `log-search` command and carries `t` literally (a search
+    fired by a curl or a Python call, which leaves no search line). None when no line carries the query."""
+    for i, r in enumerate(lines):
+        if "query" in r and fold(r.get("query")) and fold(r.get("query")) in t:
+            return i
+    for i, r in enumerate(lines):
+        c = r.get("command")
+        if r.get("tool", "Bash") == "Bash" and "log-search" not in fold(c) and t in literal(c):
+            return i
+    return None
+
+
 def unplanned(lines, rows):
-    """([(folded query_text, ts of its first search line)] for each row held to the plan rule whose first matching
-    search line has no earlier Bash line that is its plan, n) where n counts the rows held to the plan rule that match
-    no search line at all, so their plan could not be checked (a curl or retrieval_log search, or a search tool outside
-    the hook's WEB_TOOLS). Line order is the hook's append order. The verdict says n, so NOTHING-IN-SCOPE or PASS is
-    never read as "every search was planned" (2026-12-15 adversarial pass, finding 7)."""
-    out, unchecked = [], 0
+    """([(folded query_text, ts of its first witnessing line)] for each row held to the plan rule whose first witnessing
+    line has no earlier Bash line that is its plan, [folded query_text of each held row no ledger line carries], the set
+    of Bash-line indexes that witnessed a row). Line order is the hook's append order. A held row no line carries is
+    unwitnessed, not skipped: its plan cannot be shown, so the audit FAILs it (a count of such rows let every
+    Python-fired search pass; adjudication 2026-12-16 T1)."""
+    out, missing, bash_i = [], [], set()
     for q, _eng, held in rows:
         t = fold(q)
         if not held or not t:
             continue
-        first = next((i for i, r in enumerate(lines)
-                      if "query" in r and fold(r.get("query")) and fold(r.get("query")) in t), None)
+        first = first_line(lines, t)
         if first is None:
-            unchecked += 1
+            missing.append(t)
             continue
+        if "query" not in lines[first]:
+            bash_i.add(first)
         if not any(r.get("tool", "Bash") == "Bash" and is_plan(r.get("command"), q)
                    for r in lines[:first]):
             out.append((t, lines[first].get("ts")))
-    return sorted(set(out)), unchecked
+    return sorted(set(out)), sorted(set(missing)), bash_i
+
+
+def report_unwitnessed(missing):
+    print(f"FAIL: {len(missing)} logged search(es) with no ledger line carrying the query literally -- neither a "
+          f"search line nor a Bash line (not a `log-search` command) holds it, so the search cannot be shown to have "
+          f"run after its plan (unwitnessed: no ledger line carries this query literally):")
+    for t in missing:
+        print(f"  unwitnessed: {t!r}")
+    print("  Fire the search with the query written out in the command that fires it (no file or variable), "
+          "after its `log-search --dry-run`; a query read from a file leaves nothing to match.")
 
 
 def main(argv=None):
@@ -245,7 +288,6 @@ def main(argv=None):
     man_hosts = {host(m.get("url") or "") for m in manifest} - {""}
     print(f"Manifest: {man_path} -- {len(manifest)} line(s){mnote}")
 
-    examined = len(searches) + len(fetches)
     reports = []
 
     # Third rule first: it needs no database, and it runs whatever EXAMINED is.
@@ -261,6 +303,8 @@ def main(argv=None):
                        f"({len(ts)} line(s), first {ts[0]})")
 
     rows = session_rows(stem)
+    noplan, missing, fired = unplanned(lines, rows or [])
+    examined = len(searches) + len(fired) + len(fetches)
     unwitnessed = ""
     if rows is None:
         print(f"Database: none at {dbcore.db_path()} -- the record cannot be read.")
@@ -271,16 +315,14 @@ def main(argv=None):
         print(f"search_executions rows for this session: {len(rows)}"
               + (" (by engine: " + ", ".join(f"{e}={n}" for e, n in sorted(by_engine.items()))
                  + ")" if rows else ""))
-        seen = [fold(r.get("query")) for r in searches if fold(r.get("query"))]
         bare = {}
         for q, eng, _h in rows:
-            if not any(s in fold(q) for s in seen):
+            if first_line(lines, fold(q)) is None:
                 bare[eng] = bare.get(eng, 0) + 1
         if bare:
-            unwitnessed = (f"{sum(bare.values())} row(s) match no search line on the ledger (by "
+            unwitnessed = (f"{sum(bare.values())} row(s) match no ledger line (by "
                            f"engine: {', '.join(f'{e}={n}' for e, n in sorted(bare.items()))}): "
-                           f"nothing the hook recorded witnesses them (a search tool outside the "
-                           f"hook's WEB_TOOLS leaves no line; a curl call is read for its host only)")
+                           f"no search line and no Bash line carries their query")
             print(f"Unwitnessed: {unwitnessed}.")
 
     if examined == 0:
@@ -295,11 +337,11 @@ def main(argv=None):
         if reports:
             print("REPORTED (not failing):")
             print("\n".join(reports))
-        unchecked = unplanned(lines, rows or [])[1]
-        print("VERDICT: NOTHING-IN-SCOPE — no search or WebFetch line in this session's "
-              "ledger, so no search can be shown unlogged"
-              + (f"; {unchecked} logged search(es) held to the plan rule had no ledger line, so "
-                 f"their plan was NOT checked (this is not a PASS for them)." if unchecked else "."))
+        if missing:
+            report_unwitnessed(missing)
+            return 1
+        print("VERDICT: NOTHING-IN-SCOPE — no search, WebFetch or search-carrying Bash line in this "
+              "session's ledger, so no search can be shown unlogged")
         return 0
 
     if rows is None:
@@ -330,7 +372,6 @@ def main(argv=None):
         print("REPORTED (not failing):")
         print("\n".join(reports))
 
-    noplan, unchecked = unplanned(lines, rows)
     if noplan:
         print(f"FAIL: {len(noplan)} logged search(es) with no plan on the ledger -- no Bash line "
               f"carrying `log-search`, `--dry-run`, `--prior-expectation` and the folded query "
@@ -354,14 +395,15 @@ def main(argv=None):
               "--prior-expectation log-search still requires is written after the results: "
               "it is post hoc, and must say so. The ledger is not rewritten to clear this; "
               "the record is.")
-    if unlogged or queryless or noplan:
+    if missing:
+        report_unwitnessed(missing)
+    if unlogged or queryless or noplan or missing:
         return 1
 
     print(f"VERDICT: PASS — {len(searches)} search call(s), each matched to a logged query "
-          f"planned before it; {len(fetches)} WebFetch call(s), unmatched ones REPORTED above"
-          + (f"; {unwitnessed}" if unwitnessed else "")
-          + (f"; {unchecked} logged search(es) held to the plan rule had no ledger line, so their plan was "
-             f"NOT checked." if unchecked else "."))
+          f"planned before it; {len(fired)} Bash line(s) carrying a logged query literally, each planned before it; "
+          f"{len(fetches)} WebFetch call(s), unmatched ones REPORTED above"
+          + (f"; {unwitnessed}" if unwitnessed else "."))
     return 0
 
 

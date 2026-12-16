@@ -10375,3 +10375,16 @@ Readings, each the recorder's and unratified:
 CONDITION: any session writing or reading a jurisdiction code, or reading a record that names a country by its two-letter code.
 ACTION: Read an old code through the table above; write the alpha-3 code; the sub-national form, when the first is admitted, is `<alpha-3>-<ISO 3166-2 part>` [ASSUMPTION: the adjudication's, unratified].
 DATE: 2026-12-16 — applied in session `session_2026-12-16-alpha3-country-codes-tooling`.
+
+## Delegated resolution 2026-12-16 — OD-170 (research-stage grades by a below-floor author)
+
+Raised by a research session (run 3, parameter 8) and resolved by an Opus-class adjudicator under the owner's grants of 2026-12-02 and 2026-12-14; not an owner statement. The adjudication is `scratchpad/session_2026-12-16-repair-adjudication/ADJUDICATION.md`, section 5.
+
+**OD-170 — may a Sonnet-class instance write tiers, population-match grades and DEFERRED term adjudications, with a fresh Fable-class review standing in for an Opus-class re-read?**
+Decision: (1) Those acts are not under the Opus floor. `CLAUDE.md` §6 reserves judged synthesis text and a determination's contextual choice; DR-2026-06-10 Decision 2 leaves evidence inventories, reasoning-document drafting, per-population logging and all Pass-1 facts work unrestricted by model tier; OD-133 let a Sonnet-class orchestrator author queries, priors, admissions, bibliographic fields from a payload, scans and gaps. A tier is computed from a judged evidence type and scope; a DEFERRED adjudication decides nothing. (2) Fable meets the floor ("best_practice_synthesis can be fable as well", 2026-07-25). (3) "Double check your work carefully with a fresh Opus" (2026-12-02) is met by the one fresh critic per research batch, which re-checks each tier and grade against the source (run 3's reviewer survived them: findings 409 and 410 of adversarial pass 20). (4) A NAMES-EXISTING or NAMES-NEW term adjudication by a below-floor author is re-read by a different instance before it governs (C6 of the pilot conventions already asks this for the first form of a term in a language).
+Left open: OD-133 was written "in this batch", so applying it here is by analogy [reading, unratified].
+OD-170 STATUS: RESOLVED UNDER DELEGATION
+OD-170 CHECK: pending
+CONDITION: any session in which a below-floor instance writes a tier, a population-match grade or a term adjudication.
+ACTION: Carry on as in (1) to (4); put nothing to the owner. The hand-offs of runs 1 to 3 are frozen records: their OD-170 line is answered here.
+DATE: 2026-12-16 — delegated resolution, check pending; not an owner statement.
