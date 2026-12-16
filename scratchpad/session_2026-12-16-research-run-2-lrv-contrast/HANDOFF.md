@@ -12,12 +12,15 @@ Run 1 is `scratchpad/session_2026-12-16-research-lrv-contrast/HANDOFF.md`.
     (`clinical`, `lower_control`), because the text holds no risk-of-bias appraisal or effect synthesis (tier-system.md §2).
   - REF-01087 Cushley, Galway, Curran and Peto 2022, an interview study with 20 stakeholders, three of them visually
     impaired. Tier T3.
-  - REF-01092 RNIB, "Colour and contrast for people with sight loss" (2020). Tier T2 `standard_eb`/`national`.
-    **[ASSUMPTION: T2 — the owner ruled data-protection-authority restatements of norms T2 on 2026-12-07; no ruling
-    covers RNIB guidance. Change it with `amend-source` if the owner rules otherwise.]**
-    It restates BS 8300:2009: a minimum LRV difference of 20 points, 30 preferred where surfaces are lit to 200 lux or
-    more (PDF p.10). No figure for parameter 8 was found elsewhere in run 2. It sits in a scan note and in an
-    observation, **not in an extraction**; extraction is stage 4 and was not run.
+  - REF-01092 RNIB, "Colour and contrast for people with sight loss" (undated; year 2020 inferred from "All websites
+    checked June 2020", while the PDF metadata says created 2022-03-08). Tier T2 `standard_eb`/`national`, under the
+    owner's ruling of 2026-12-07 (`references/project-standards.md`: a disability organisation's restatement of a norm is
+    T2 where it attributes its figures to a norm; RNIB attributes its figures to BS 8300:2009).
+    It states a minimum LRV difference of 20 points, 30 preferred where surfaces are lit to 200 lux or more (PDF p.10).
+    **The base already holds the same UK rule from Approved Document M (REF-00992, extractions 179, 180) with the 200 lux
+    condition attached to the 20, the reverse of RNIB's sentence.** It is one rule appearing twice, not an independent
+    figure; GAP-435 records the disagreement. The figures sit in a scan note and an observation, **not in an extraction**
+    (stage 4 not run).
 - Citation leads (REF-01088 to REF-01091 and REF-01093 to REF-01102) and code leads 105 to 107, none retrieved. They are
   where to look next, not evidence. Iwata and Kitamoto 2020 (luminance contrast of target and background for visually
   challenged people, REF-01100) is the nearest to a measured value.
@@ -60,7 +63,7 @@ Run 1 is `scratchpad/session_2026-12-16-research-lrv-contrast/HANDOFF.md`.
    The Edwards preprint, the museum paper, the street-accessibility paper and the dementia dissertation each state contrast
    findings without a figure; they stay unadmitted and the correction is in their candidate rows.
 9. **Possible Sonnet-class judgments needing an Opus-class re-read:** adjudications 205 to 207 and the four deferred
-   adjudications on REF-01092; the tier of REF-01092 (item 2 above).
+   adjudications on REF-01092.
 10. **Red test.** `scripts/tests/test_run_pipeline_refusals.py` (V05, D02) was already red because of run 1's full scan of
     REF-00530; this run adds no new red. `scripts/tests/test_db_integrity.py` (C08) was red after the first run-2 commit
     and is green now. A single `migration_reproducibility --deep` returned FAIL immediately after the last migration was
@@ -69,17 +72,30 @@ Run 1 is `scratchpad/session_2026-12-16-research-lrv-contrast/HANDOFF.md`.
     `search_log_completeness.py` is NOTHING-IN-SCOPE: the searches were curl calls against Europe PMC, Crossref and
     OpenAlex, which the hook does not record as search lines.
 
+12. **Second independent review (this commit's own repairs).** A fresh reviewer attacked the RNIB admission and the repairs
+    (recorded as pass 20). Repaired: the Guide Dogs lead, the candidate page lists, the abstract-less citing works, the
+    tier warrant, the forward pass for REF-01092, the 200 lux conflict (GAP-435), the pub-year caveat (in
+    `verification_note`, since `pub_year_note` has no writer). **Not repairable by any verb and still wrong in the rows:**
+    the slug-link note calling REF-01092 "the first source ... to state" the LRV points; adjudication 210 saying the document
+    "uses points only" (PDF p.9 also gives luminance in per cent: 15, 50, 100); the population-match note saying the guide
+    addresses buildings (it addresses print, screen, products and websites; buildings are examples) and "no cited evidence"
+    (it lists 17 further-reading items); locator `recovered_from` pages for REF-01096, REF-01097 and REF-01102 (PDF p.27 and
+    p.76, not p.28 and p.85); observed terms missing for "colour contrast", "lighting contrast" and "Luminance" on REF-01092;
+    the header of the disposition migration miscounts its dispositions (5 repaired, 8 disputed, 5 survived).
+
 ## Not done, by design or for want of a verb
 
 - No extraction, determination, lens mapping or synthesis (pilot scope C2).
-- Forward mining is done once for REF-01086 and REF-01087 (OpenAlex `cites:`) and is not repeated for REF-01092.
-- Guide Dogs and UCL 2024 (cited in the Edwards preprint for contrast across pavements and cycle tracks) could not be found
-  in the preprint's reference list and is not staged.
+- Forward mining of REF-01092: an OpenAlex title search found no indexed work for the guide, so no citing list was
+  queried (not proof that it has no citers).
+- Forward mining of REF-01086 and REF-01087 (executions 353, 354): three citing works have no
+  abstract in the OpenAlex payload and were not examined for the terms (W7161599595, W4411450684, W7155707375; the last
+  is an on-topic built-infrastructure barriers study).
 - GAP-418 (Manandhar 2022, % luminance contrast mixed with LRV points) is untouched: RNIB's 20 and 30 points are LRV
   differences and bear on it, but resolving it is extraction work.
 
 ## Next run
 
 Read candidates 196, 201, 213 in full and admit or decline them consistently; retry 199 and 200 by DOI; retrieve Iwata and
-Kitamoto 2020 and Guide Dogs and UCL 2024; then extract RNIB's LRV figures against parameter 8 (stage 4) once the owner
+Kitamoto 2020 and Guide Dogs and UCL 2024 (REF-01103, found in the Edwards list on PDF p.43 after the first hand-off said it was absent); then extract RNIB's LRV figures against parameter 8 (stage 4) once the owner
 opens it.
