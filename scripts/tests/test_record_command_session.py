@@ -27,7 +27,7 @@ cases (2026-10-01, WP14) instead RUN the hook on a payload, because what they te
 the line it writes: the WebSearch|WebFetch ledger that search_log_completeness reads,
 the Bash line's schema, and settings.json wiring each tool to it exactly once.
 """
-import sys, json, os, pathlib, re, subprocess, tempfile, shutil
+import ast, sys, json, os, pathlib, re, subprocess, tempfile, shutil
 
 HOOK = pathlib.Path(__file__).resolve().parents[2] / ".claude" / "hooks" / "record-command.py"
 
@@ -223,17 +223,35 @@ try:
     record("H04", "a tool that is neither Bash nor WebSearch/WebFetch writes nothing",
            got == [], f"got {got!r}")
 
+    # Rank 4 (DESIGN.md §6.1; CRITIQUE-1 C12): a connector search writes a search line the audit reads,
+    # carrying `query` under the same key as a WebSearch line.
+    for tool in ("mcp__PubMed__search_articles", "mcp__Consensus__search",
+                 "mcp__Scholar_Gateway__semanticSearch"):
+        got = run_hook({"session_id": "SID-W", "tool_name": tool,
+                        "tool_input": {"query": "ramp gradient wheelchair", "max_results": 20},
+                        "tool_response": [{"type": "text", "text": "{\"results\": []}"}]})
+        record("H07", f"a {tool} payload writes ONE search line: tool, query, response hash",
+               len(got) == 1 and got[0].get("tool") == tool
+               and got[0].get("query") == "ramp gradient wheelchair"
+               and got[0].get("response_sha256") and "url" not in got[0], f"got {got!r}")
+    got = run_hook({"session_id": "SID-W", "tool_name": "mcp__PubMed__find_related_articles",
+                    "tool_input": {"pmids": ["1"]}, "tool_response": []})
+    record("H08", "a connector tool that is not a query search writes nothing", got == [], f"got {got!r}")
+
     # Correction 13: a `Bash|WebSearch|WebFetch` matcher beside the `Bash` one fires the
     # hook twice per Bash call. Matcher semantics are the harness's and were not measured
     # when this was wired, so BOTH readings are tested -- whole-name and substring.
+    # The hook's WEB_TOOLS is the one home of which non-Bash tools it records; the matcher must fire for each.
+    web_tools = next(ast.literal_eval(n.value) for n in ast.parse(HOOK.read_text()).body
+                     if isinstance(n, ast.Assign) and getattr(n.targets[0], "id", "") == "WEB_TOOLS")
     settings = json.loads((HOOK.parents[1] / "settings.json").read_text(encoding="utf-8"))
     wired = [h.get("matcher", "") for h in settings["hooks"]["PostToolUse"]
              if any("record-command.py" in x.get("command", "") for x in h.get("hooks", []))]
     fires = {tool: (sum(bool(re.fullmatch(m, tool)) for m in wired),
                     sum(bool(re.search(m, tool)) for m in wired))
-             for tool in ("Bash", "WebSearch", "WebFetch")}
-    record("H05", "settings.json wires the hook exactly ONCE for each of Bash, WebSearch, "
-           "WebFetch", all(v == (1, 1) for v in fires.values()),
+             for tool in ("Bash",) + web_tools}
+    record("H05", "settings.json wires the hook exactly ONCE for Bash and for each tool in the "
+           "hook's WEB_TOOLS", "WebSearch" in web_tools and all(v == (1, 1) for v in fires.values()),
            f"(fullmatch, search) counts per tool: {fires}; matchers {wired}")
 finally:
     shutil.rmtree(tmp, ignore_errors=True)

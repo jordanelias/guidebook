@@ -581,6 +581,6 @@ Co-1 and Tier 1 are co-primary in authority. Search order: Co-1/Tier 2/Co-2 firs
 
 \- Return ≤16 sources total per slug; prioritise by tier then cross-jurisdiction diversity.
 
-\- NO-DATA or THIN after one genuine attempt per jurisdiction: log and move on.
+\- NO-DATA or THIN after one attempt is not the end of a jurisdiction: log the attempt (R8) and take the next unit `db.py worklist` offers. A unit is done only when the stopping rule in `scripts/db.py` derives it saturated ("stops finding anything new", OD-151), or it stops at the cap, which reads not exhausted.
 
 \- Checkpoints: 1–2 lines, naming both language and jurisdiction counts.

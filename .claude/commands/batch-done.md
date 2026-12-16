@@ -30,8 +30,10 @@ ran, and the `--prior-expectation` it still requires is written after the result
 is post hoc and must say so. Its REPORTED lines (unpersisted WebFetch URLs, bare curl/wget
 hosts, and web rows logged with no web line on the ledger — a hook that may not have
 fired) belong in the session record; they do not fail, and a NOTHING-IN-SCOPE verdict does
-not clear them. It witnesses WebSearch and WebFetch only: a search run through an MCP tool
-(Consensus, PubMed, Scholar Gateway) leaves no line, so a PASS says nothing about those. R8 still
+not clear them. It witnesses the tools `.claude/hooks/record-command.py`'s WEB_TOOLS names
+(WebSearch, WebFetch and the search connectors listed there); a search run any other way (a curl
+call, a fetch through the retrieval log, a connector outside that list) leaves no search line, its plan is not
+checked, and the verdict counts those rows rather than passing them. R8 still
 owes each of them a `log-search` row, and `retrieval_log.py`'s record_file its result (DR-2026-09-26 §2.2b); the
 gate can check neither.
 

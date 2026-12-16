@@ -72,7 +72,7 @@ The catalogue every source is read against: `base_parameters` + `terms`/`term_al
   A row of `term_aliases` is one OCCURRENCE (T-028): the same form in another source, jurisdiction or locator is a new
   row with its own `form_id`; the usage of a form goes in `--usage-type` (DOMAIN, like TRANSLATION and DEPRECATED, is a
   legacy value no route writes). A search names the forms of its own language it fired with `log-search --form-id
-  <form_id>`, never the label. `terms.canonical_en` is our English descriptive label, never a form; the name a page shows
+  <form_id>`, never the label, and only forms its query contains (refused otherwise). `terms.canonical_en` is our English descriptive label, never a form; the name a page shows
   is derived by `v_term_names` (E1). A comparator ("not steeper than")
   or a value is not a name for the concept: adjudicate it `NOT-OURS`. The name rule is the writer's own: `add-term
   --canonical-en` and `rename-term --canonical-en` refuse a name carrying a digit, a comparison symbol, a `min` or
@@ -120,8 +120,33 @@ The catalogue every source is read against: `base_parameters` + `terms`/`term_al
 - Coverage is slug × bucket member, bounded by Scope above. In-language terms come from `term_aliases` and the source's
   own words (R11); never from memory or back-translation. Co-1 / T2 / Co-2 first (R1). Skills: `multilingual-research`,
   `functional-deficit-researcher`.
+- **What to search next: `db.py worklist [--parameter N] [--limit K]`** (read-only). A unit is an active parameter's
+  term × an in-scope `v_research_scope` row; its state is derived by the function unit_state in `scripts/db.py`, never stored: no_vocabulary
+  (no attested form of the term for the unit), unsearched, open, saturated, stopped_at_cap. Which searches belong to a
+  unit and which count toward stopping is the docstring of unit_state (`grep -n 'def unit_state' scripts/db.py`), read
+  there, not restated here. What a run must do so its searches count: fire an attested form of the term (`--form-id`,
+  the form in the query as whole words), save the result list this session fetched (`--result-artefact
+  retrieval-log/<this session>/<file>`, one page per query) for every search, empty or not, record the engine's true
+  hit count in `--results-found` and the results actually read in `--results-screened`, stage every result screened as a
+  candidate or admission, give each required stratum its own query, log a gap's search with its `--gap-id` (the next
+  step names it), and leave the counter-search to a second hand: `--origin adversarial-pass --origin-pass-id P`, logged
+  after pass P is recorded (`record-adversarial-pass`, from the reviewer's harness transcript as
+  `scripts/preserve_transcripts.py` lists it, in a later minute than the run's searches). The rule it is held to is
+  `_counter_search_faults` in `scripts/db.py` (log-search and amend-search refuse one that fails), read there.
+  A saturated state is a claim recorded for the reviewer: the tooling stops accidents and shortcuts, not a deliberately
+  forged record; the control is the supervised pull request (the owner reads and merges each research PR). The values
+  are the `saturation:` block of `governance/research-contract.yaml`. The order is worklist_key's docstring: units with
+  vocabulary first (open thin or pending gaps, fewest counted, the owner's group, PRIMARY), then no_vocabulary units
+  (the owner's group, fewest attempts), each offered a seed or label search and a vocabulary task and stopped at the cap
+  of seed searches (a label search never caps it). Each offered unit carries its next search in R1's strata_order (a
+  standing deferral's re-run first). Nothing is refused (OD-150). A pair never searched is owed,
+  not absent; saturated is a stopping state, never a finding; a parameter is `exhausted` only when every unit is
+  saturated (`worklist --parameter N`).
+  `cell-status`'s research `owed` reads the same state.
 - **Log every query before screening:** `log-search --prior-expectation … --slug … --language … --jurisdiction …`
-  (R8). A search names what it looked for (`--slug`, `--parameter` or `--mined-ref-id`); `--slug` must exist and
+  (R8). **Plan it first:** the same call with `--dry-run` and the query as you will run it, before the search; the harness
+  ledger's line of that call is the only witness that the prior came first, and `search_log_completeness` FAILs a logged
+  search with none before it. A search names what it looked for (`--slug`, `--parameter` or `--mined-ref-id`); `--slug` must exist and
   `--parameter` must be active. `--language` is a two-letter code from `lang_jur_map` (derive: `SELECT DISTINCT
   language FROM lang_jur_map`), folded to upper case on write, and a language the map does not hold is refused (the map is the vocabulary of research
   languages; a new one is a doctrine change, owner question 5: `add-lang-jur-pair --approval-ref <the owner's dated ledger entry>` admits it; `observe-term --language` and `add-source --lang-detected` are held to the same map and stored in its spelling); `--jurisdiction` is a code `base_jurisdictions`
@@ -130,16 +155,16 @@ The catalogue every source is read against: `base_parameters` + `terms`/`term_al
   is counted apart (searches_outside_scope), never refused (R8). `--result-artefact retrieval-log/<session>/<file>`
   (repeatable) links a persisted payload whose URL carries the query's host and identifying value; the path is the
   manifest's own pointer shape, resolved against the repository's `retrieval-log/` whatever `GUIDEBOOK_RETRIEVAL_LOG`
-  says. A WebSearch has no payload, and `scripts/audit/search_log_completeness.py --session <STEM>` reads the harness
-  ledger for those. Keep empties. R14's class (query-shape / wrong index / genuine absence) is a column,
+  says. A WebSearch or a search connector (PubMed, Consensus, Scholar Gateway) has no payload, and
+  `scripts/audit/search_log_completeness.py --session <STEM>` reads the harness ledger for those. Keep empties. R14's class (query-shape / wrong index / genuine absence) is a column,
   REQUIRED by `log-search` when `--results-found` is 0 (a request that returned no result list was not run: log it with
-  `--deferred-reason` instead, T-080): `--absence-class` (or, for a row already written, `amend-search --exec-id N --append-note … --set-absence-class`; `--append-note` is
+  `--deferred-reason` instead, T-080): `--absence-class`, where `genuine_absence` needs an attested fired form (both verbs refuse it otherwise) (or, for a row already written, `amend-search --exec-id N --append-note … --set-absence-class`; `--append-note` is
   required on every `amend-search`, the class is write-once, and only a search that found nothing takes it). A row
   already written as run whose request returned no result list takes `amend-search --exec-id N --append-note …
   --set-deferred-reason '<the failure>'` instead (OD-45; write-once, refused on a row that found, admitted or was
   classed, and a deferred row takes no class). The batch
   gate reads `deferred_reason`. `coverage --slug` and `v_coverage_priority` (the unsearched language × jurisdiction anti-join)
-  show what is unsearched.
+  show what a slug's searches have not touched; whether a unit is done is `worklist`'s.
 - **Citation mining** of every confirmed T1–T3 anchor, backward and forward, to the depth R2 requires: `citation-miner`,
   yields via `scripts/research/mining_screen.py`; open gaps via `gap-driven-mining`. `unmined --slug` prints each
   source's `ref_id`; `is-mined --slug … --ref REF-NNNNN` and `log-mining --slug … --ref REF-NNNNN --direction

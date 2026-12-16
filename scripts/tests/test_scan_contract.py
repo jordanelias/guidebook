@@ -1202,7 +1202,7 @@ try:
         # stores the form's form_id (T-028: the declared key, which the capture path carries).
         rid = q("SELECT form_id FROM term_aliases WHERE term_id=? AND alias=?", T26[0], seed_a)
         LS = ["log-search", "--results-found", "1", "--prior-expectation", "fixture: nothing", "--slug", SLUG_A,
-              "--language", "EN", "--query-text", "TASK-FIXTURE fixture query", "--engine", "web",
+              "--language", "EN", "--query-text", f"TASK-FIXTURE fixture query {seed_a} {att_a}", "--engine", "web",
               "--depth-method", "scoping", "--session", S]
         r3 = run(*LS, *(["--form-id", str(rid[0][0])] if rid else []))
         e3 = json.loads(r3.stdout)["exec_id"] if r3.returncode == 0 and r3.stdout.strip() else None
@@ -1475,8 +1475,9 @@ try:
                 # the audit reads ZERO-result searches: --results-found 0 with its cause (R14), which the later flags override
                 r = run(*LS, "--results-found", "0", "--absence-class", "genuine_absence", *extra)
                 return json.loads(r.stdout)["exec_id"] if r.returncode == 0 else None
-            e_none = exec_of()
-            e_un = exec_of("--form-id", str(rid_en))
+            # a genuine absence fires an attested form (G2a): the two unattested shapes are logged as query failures
+            e_none = exec_of("--absence-class", "query_shape_failure")
+            e_un = exec_of("--absence-class", "query_shape_failure", "--form-id", str(rid_en))
             e_att = exec_of("--form-id", str(q("SELECT form_id FROM term_aliases WHERE term_id=? AND alias=?",
                                                T26[1], att_a)[0][0]))
             a14 = run_audit("alias_provenance_audit.py")
