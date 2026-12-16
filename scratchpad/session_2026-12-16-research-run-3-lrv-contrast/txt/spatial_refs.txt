@@ -1,0 +1,45 @@
+1. PascoliniD. MariottiS.P. Global estimates of visual impairment: 2010Br. J. Ophthalmol.20129661461810.1136/bjophthalmol-2011-30053922133988
+2. MoriK. SakaiH. KaidaM. A Study on Low-vision Environment with Visual Level by Computer Simulated PictureJ. Archit. Plan.2011761213122110.3130/aija.76.1213
+3. LiD. Generalization of Environmental Behavior1st ed.Academic Research Building, Tsnghua University PressBeijing, China19996869(In Chinese)
+4. XuanX.D. LiZ.F. ChenX.X. CaoY. FengZ. Study of the Physical Environment of Waiting Areas and Its Effects on Patient Satisfaction, Experience, Perceived Waiting Time, and Behavior in ChinaHealth Environ. Res. Des. J.20211410812310.1177/193758672198905833511886
+5. TangH.D. DingJ.H. LinZ.H. On-site measurement of indoor environment quality in a Chinese healthcare facility with a semi-closed hospital streetBuild. Environ.202017310663710.1016/j.buildenv.2019.106637
+6. WorchelP. Space Perception and Orientation in the BlindPsychol. Monogr. Gen. Appl.19516512810.1037/h0093640
+7. IachiniT. RuggieroG. RuotoloF. Does blindness affect egocentric and allocentric frames of reference in small and large scale spaces?Behav. Brain Res.2014273738110.1016/j.bbr.2014.07.03225078290
+8. KatjaF. ReuschelJ. RoslerF. Early non-visual experience influences proprioceptive-spatial discrimination acuity in adulthoodNeuropsychologia20094789790610.1016/j.neuropsychologia.2008.12.02319159637
+9. BigelowA.E. Blind and Sighted Children’s Spatial Knowledge of Their Home EnvironmentsInt. J. Behav. Dev.19961979781610.1177/016502549601900407
+10. RieserJ.J. HillE.W. TalorC.R. BradfieldA. RosenS. Visual experience, visual field size, and the development of nonvisual sensitivity to the spatial structure of outdoor neighborhoods explored by walkingJ. Exp. Psychol. Gen.199212121022110.1037/0096-3445.121.2.2101534833
+11. MillarS. Spatial representation by blind and sighted childrenJ. Exp. Child Psychol.19762146047910.1016/0022-0965(76)90074-6939949
+12. DoddsA.G. HowarthC.I. CarterD.C. The mental maps of the blind: The role of previous visual experienceJ. Vis. Impair. Blind.19827651210.1177/0145482X8207600102
+13. HermanJ.F. ChatmanS.P. RothS.F. Cognitive mapping in blind people: Acquisition of spatial relationships in a large-scale environmentJ. Vis. Impair. Blind.19837716116610.1177/0145482X8307700405
+14. ByrneR.W. SalterE. Distances and directions in the cognitive maps of the blindCan. J. Psychol. Rev. Can. De Psychol.19833729329910.1037/h00807266616343
+15. ShenG. WangR. YangM. XieJ. Chinese Children with Congenital and Acquired Blindness Represent Concrete Concepts in Vertical Space through Tactile PerceptionInt. J. Environ. Res. Public Health2022191105510.3390/ijerph19171105536078767PMC9518128
+16. Bilal SalihH.E. TakedaK. KobayashiH. KakizawaT. KawamotoM. ZempoK. Use of Auditory Cues and Other Strategies as Sources of Spatial Information for People with Visual Impairment When Navigating Unfamiliar EnvironmentsInt. J. Environ. Res. Public Health202219315110.3390/ijerph1906315135328840PMC8955554
+17. GarciaS. PetriniK. RubinG.S. Da CruzL. NardiniM. Visual and Non-Visual Navigation in Blind Patients with a Retinal ProsthesisPLoS ONE201510e013436910.1371/journal.pone.013436926225762PMC4520559
+18. JicolC. Lloyd-EsenkayaT. ProulxM.J. Lange-SmithS. SchellerM. O’NeillE. PetriniK. Efficiency of Sensory Substitution Devices Alone and in Combination with Self-Motion for Spatial Navigation in Sighted and Visually ImpairedFront. Psychol.202011144310.3389/fpsyg.2020.0144332754082PMC7381305
+19. PapadopoulosK. BaroutiM. KoustriavaE. Differences in Spatial Knowledge of Individuals With Blindness When Using Audiotactile Maps, Using Tactile Maps, and WalkingExcept. Child.20188433034310.1177/0014402918764300
+20. PassiniR. ProulxG. Wayfinding without Vision an Experiment with Congenitally Totally Blind PeopleEnviron. Behav.19882022725210.1177/0013916588202006
+21. MorrongielloB.A. TimneyB. HumphreyG.K. AndersonS. SkoryC. Spatial knowledge in blind and sighted childrenJ. Exp. Child Psychol.19955921110.1006/jecp.1995.10107722435
+22. LandauB. Spatial representation of objects in the young blind childCognition19913814517810.1016/0010-0277(91)90050-E2049904
+23. FortinM. VossP. LordC. LassondeM. PruessnerJ. Saint-AmourD. RainvilleC. LeporeF. Wayfinding in the blind: Larger hippocampal volume and supranormal spatial navigationBrain20081312995300510.1093/brain/awn25018854327
+24. SzubielskaM. MohringW. SzewczykM. Spatial scaling in congenitally blind and sighted individuals: Similarities and differencesJ. Cogn. Psychol.20193147648610.1080/20445911.2019.1624554
+25. HillE.W. RieserJ.J. How persons with visual impairments explore novel spaces: Strategies of good and poor performersJ. Vis. Impair. Blind.19938729530110.1177/0145482X9308700805
+26. LoomisJ.M. KlatzkyR.L. GolledgeR.G. CicinelliJ.G. PellegrinoJ.W. FryP.A. Nonvisual Navigation by Blind and SightedJ. Exp. Psychol. Gen.1993122739110.1037/0096-3445.122.1.738440978
+27. EspinosaM.A. UngarS. OchaitaE. BladesM. SpencerC. Comparing Methods for Introducing Blind and Visually Impaired People to Unfamiliar Urban EnvironmentsJ. Environ. Psychol.19981827728710.1006/jevp.1998.0097
+28. LahavO. Using virtual environment to improve spatial perception by people who are blindCyberpsychol. Behav.2006917417710.1089/cpb.2006.9.17416640474
+29. Kan-KilicD. DoganF. Way-finding strategies of blind persons in urban scalePsych J.2017630331510.1002/pchj.18729063704
+30. Kan-KilicD. DoganF. DuarteE. Nonvisual aspects of spatial knowledge: Wayfinding behavior of blind persons in LisbonPsych J.2020976979010.1002/pchj.37732743984
+31. PassiniR. ProulxG. RainvilleC. The Spatio-cognitive Abilities of the Visually Impaired PopulationEnviron. Behav.1990229111810.1177/0013916590221005
+32. MatsudaY. HaraT. KashiwaseM. NishideK. A study on the eye movement in people with low vision—A case study in an eye clinicJpn. Archit. Rev.2019258860210.1002/2475-8876.12115
+33. CampusC. BraydaL. De CarliF. ChellaliR. FamàF. BruzzoC. LucagrossiL. RodriguezG. Tactile exploration of virtual objects for blind and sighted people: The role of beta 1 EEG band in sensory substitution and supramodal mental mappingJ. Neurophysiol.20121072713272910.1152/jn.00624.201122338024PMC3362272
+34. KoberS.E. WoodG. KamplC. NeuperC. IschebeckA. Electrophysiological correlates of mental navigation in blind and sighted peopleBehav. Brain Res.201427310611510.1016/j.bbr.2014.07.02225058014
+35. KupersR. ChebatD.R. MadsenK.H. PaulsonO.B. PtitoM. Neural correlates of virtual route recognition in congenital blindnessProc. Natl. Acad. Sci.2010107127161272110.1073/pnas.100619910720616025PMC2906580
+36. GagnonL. SchneiderF.C. SiebnerH.R. PaulsonO.B. KupersR. PtitoM. Activation of the hippocampal complex during tactile maze solving in congenitally blind subjectsNeuropsychologia2012501663167110.1016/j.neuropsychologia.2012.03.02222483742
+37. LynchK. The Image of the CityThe MIT PressCambridge, UK19604648
+38. HuangT. ZhouS. ChenX. LinZ. GanF. Color Preference and Healing in Digital Roaming Landscape: A Case Study of Mental Subhealth PopulationsInt. J. Environ. Res. Public Health2022191098610.3390/ijerph19171098636078692PMC9518100
+39. ChenN. ZhaoM. GaoK. ZhaoJ. The Physiological Experimental Study on the Effect of Different Color of Safety Signs on a Virtual Subway Fire Escape—An Exploratory Case Study of Zijing Mountain Subway StationInt. J. Environ. Res. Public Health202017590310.3390/ijerph1716590332823906PMC7459787
+40. ZhouJ. JiaX. XuG. JiaJ. HaiR. GaoC. ZhangS. The Relationship between Different Types of Alarm Sounds and Children’s Perceived Risk Based on Their Physiological ResponsesInt. J. Environ. Res. Public Health201916509110.3390/ijerph1624509131847148PMC6950198
+41. HaberR.N. HaberL.R. LevinC.A. HollyfieldR. Properties of spatial representations: Data from sighted and blind subjectsPercept. Psychophys.19935411310.3758/BF032069328351180
+42. IwataM. KitamotoH. Study on the visibility of the lateral line of stairway edges in low illuminance environments of visually challenged personsJpn. Archit. Rev.2019261062510.1002/2475-8876.12119
+43. IwataM. KitamotoH. Study on the relationship between illuminance and luminance contrast of a target and background for visually challenged peopleJpn. Archit. Rev.2020312113410.1002/2475-8876.12125
+44. RousekJ.B. HallbeckM.S. The use of simulated visual impairment to identify hospital design elements that contribute to wayfinding difficultiesInt. J. Ind. Ergon.20114144745810.1016/j.ergon.2011.05.002
+45. CushleyL.N. GalwayN. CurranK. PetoT. Navigating the Unseen City: Town Planners, Architects, Ophthalmic Professionals, and Charity Opinions on Navigating of the Built Environment with a Visual ImpairmentInt. J. Environ. Res. Public Health202219729910.3390/ijerph1912729935742563PMC9223708

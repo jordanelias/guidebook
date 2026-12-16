@@ -1,0 +1,1 @@
+api.openalex.org/works?filter=cites:W2614857641&per-page=100 (works citing REF-01105, forward citation mining, depth 1)
