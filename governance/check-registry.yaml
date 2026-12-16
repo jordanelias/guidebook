@@ -192,7 +192,6 @@ checks:
   - always
   level: blocking
   basis: hygiene
-  cost: fast
   min_items: 1000
 - id: check_json
   cmd:
@@ -203,7 +202,6 @@ checks:
   - always
   level: blocking
   basis: hygiene
-  cost: fast
   min_items: 50
 - id: check_yaml
   cmd:
@@ -214,7 +212,6 @@ checks:
   - always
   level: blocking
   basis: hygiene
-  cost: fast
   min_items: 20
 - id: validate_cross_refs
   cmd:
@@ -227,7 +224,6 @@ checks:
   - always
   level: blocking
   basis: hygiene
-  cost: fast
   no_floor: not-instrumented — several distinct subjects (slugs, CON-IDs, BPC files, search-logs, scan
     files, the handoff pointer), each with its own count and no single one honestly speaks for the whole
     check; instrumenting any one of them would misrepresent the others. Left uninstrumented on 2026-08-14
@@ -245,7 +241,6 @@ checks:
   - schema
   level: blocking
   basis: unattributed
-  cost: fast
   min_items: 1
 - id: migration_reproducibility
   cmd:
@@ -257,7 +252,6 @@ checks:
   - schema
   level: blocking
   basis: cross_stage/reproducibility-invariant
-  cost: slow
   min_items: 1
 - id: migration_reproducibility_deep
   cmd:
@@ -270,7 +264,6 @@ checks:
   - schema
   level: advisory
   basis: cross_stage/reproducibility-invariant
-  cost: slow
   min_items: 1
 - id: source_slug_links_duplicates
   cmd:
@@ -281,7 +274,6 @@ checks:
   - data
   level: blocking
   basis: unattributed
-  cost: fast
   min_items: 1
 - id: validate_parameters
   cmd:
@@ -293,7 +285,6 @@ checks:
   - schema
   level: advisory
   basis: base/base-parameter-vocabulary
-  cost: fast
   min_items: 1
 - id: readonly_db_open_audit
   cmd:
@@ -305,7 +296,6 @@ checks:
   - tooling
   level: advisory
   basis: unattributed
-  cost: fast
   min_items: 1
 - id: db_path_env_audit
   cmd:
@@ -317,7 +307,6 @@ checks:
   - tooling
   level: blocking
   basis: unattributed
-  cost: fast
   min_items: 1
 - id: alias_provenance_audit
   cmd:
@@ -328,7 +317,6 @@ checks:
   - data
   level: blocking
   basis: unattributed
-  cost: fast
   min_items: 1
   note: 'INSTRUMENTED 2026-08-14 (A5): EXAMINED prints the term_aliases row count plus the completed zero-result searches (T-026; re-run for the figure). min_items:1
     — the controlled vocabulary is populated repo content, not a corpus that could legitimately empty
@@ -342,7 +330,6 @@ checks:
   - data
   level: advisory
   basis: unattributed
-  cost: fast
   min_items: 1
 - id: scan_debt
   cmd:
@@ -353,7 +340,6 @@ checks:
   - data
   level: advisory
   basis: unattributed
-  cost: fast
   min_items: 1
 - id: verified_scan_integrity
   cmd:
@@ -365,7 +351,6 @@ checks:
   - schema
   level: advisory
   basis: judgment/verified-reading
-  cost: fast
   min_items: 1
   note: 'NEW 2026-11-06 (OR-11a, owner 2026-10-29). EXAMINED prints the live extraction
     count; FAILS on a verified row no full-scope source_scans reading covers, on a row whose
@@ -384,7 +369,6 @@ checks:
   - data
   level: advisory
   basis: unattributed
-  cost: fast
   no_floor: vocabulary-owed — no follow-up has been raised and no live determination
     exists, so both subjects are empty; follow-ups are OWED by research under the owner's
     2026-10-09 D1 answer (a cross-slug figure is tagged for follow-up). The first run that
@@ -403,7 +387,6 @@ checks:
   - synthesis
   level: advisory
   basis: unattributed
-  cost: fast
   no_floor: session-scoped — RELABELLED 2026-09-16. This read "empty-by-decision — instrumented
     and examining 0" and both halves were wrong. It examined slug-linked T1-2 sources under the pointer of the day,
     and that count was invisible to the runner until the same change fixed the output line
@@ -426,7 +409,6 @@ checks:
   - data
   level: informational
   basis: unattributed
-  cost: fast
   min_items: 1
 - id: migration_reproducibility_selftest
   cmd:
@@ -440,7 +422,6 @@ checks:
   - tooling
   level: advisory
   basis: hygiene
-  cost: fast
   no_floor: selftest — subject is its own fixtures, not a corpus; a floor would count the wrong thing
 - id: readonly_db_open_audit_selftest
   cmd:
@@ -453,7 +434,6 @@ checks:
   - tooling
   level: advisory
   basis: hygiene
-  cost: fast
   no_floor: selftest — subject is its own fixtures, not a corpus; a floor would count the wrong thing
 - id: provenance_artefact_audit
   cmd:
@@ -467,7 +447,6 @@ checks:
   compares: record-artefact
   level: blocking
   basis: evidence/discovery-provenance
-  cost: fast
   min_items: 1
 - id: provenance_attribution_audit
   cmd:
@@ -481,7 +460,6 @@ checks:
   compares: record-artefact
   level: advisory
   basis: evidence/discovery-provenance
-  cost: fast
   min_items: 1
 - id: claude_skills_loadable
   cmd: ['python3', 'scripts/sync_claude_skills.py', '--check']
@@ -489,7 +467,6 @@ checks:
   kinds: ['governance', 'docs']
   level: advisory
   basis: hygiene
-  cost: fast
   min_items: 1
 - id: claude_md_spine
   cmd: ['python3', 'scripts/audit/claude_md_spine.py']
@@ -497,7 +474,6 @@ checks:
   kinds: ['governance', 'docs']
   level: blocking
   basis: base/base-names-resolve
-  cost: fast
   min_items: 1
 - id: schema_reference_audit
   cmd:
@@ -510,7 +486,6 @@ checks:
   - governance
   level: blocking
   basis: base/base-names-resolve
-  cost: fast
   min_items: 1
 - id: validate_evidence_state
   cmd:
@@ -525,7 +500,6 @@ checks:
   basis:
   - specification/governing-refs-nonempty
   - specification/tier3-alone-threshold
-  cost: fast
   min_items: 1
 - id: jurisdiction_db_vocabulary
   cmd:
@@ -537,7 +511,6 @@ checks:
   - data
   level: blocking
   basis: base/base-jurisdiction-vocabulary
-  cost: fast
   min_items: 1
 - id: validate_jurisdiction
   cmd:
@@ -549,7 +522,6 @@ checks:
   - data
   level: blocking
   basis: base/base-jurisdiction-vocabulary
-  cost: fast
   min_items: 1
   note: 'INSTRUMENTED 2026-08-14 (A5): EXAMINED prints the count of real registry blocks + source-jurisdiction
     fields actually resolved. min_items:1 — standards-registry.md and data/sources/ are repo
@@ -564,7 +536,6 @@ checks:
   - data
   level: blocking
   basis: unattributed
-  cost: fast
   min_items: 1
 - id: audit_evidence_metadata
   cmd:
@@ -576,7 +547,6 @@ checks:
   - synthesis
   level: advisory
   basis: unattributed
-  cost: fast
   min_items: 1
 - id: audit_adversarial_use
   cmd:
@@ -589,7 +559,6 @@ checks:
   - data
   level: blocking
   basis: unattributed
-  cost: fast
   min_items: 1
 - id: author_fidelity
   cmd:
@@ -604,7 +573,6 @@ checks:
   compares: record-artefact
   level: advisory
   basis: DR-2026-08-19 §7 adversarial pass, lens L1 (2026-08-19)
-  cost: fast
   min_items: 1
 - id: doctrine_recheck
   cmd:
@@ -617,7 +585,6 @@ checks:
   - synthesis
   level: blocking
   basis: cross_stage/doctrine-recheck
-  cost: fast
   no_floor: not-instrumented — the snapshot line reports three subjects (CANONICAL governance docs, CANONICAL
     rules, BPC files), each with its own count, and no single one speaks for cross-reference checking as a
     whole. The registered command runs pass 2.3 only, because `--cross-ref` skips drift detection (2.4); removing
@@ -635,7 +602,6 @@ checks:
   - docs
   level: advisory
   basis: base/base-derived-not-curated
-  cost: fast
   min_items: 1
   note: 'NEW 2026-11-06 (rule 8; owner: "ensure all terminologies and vocabularies are
     correct"). Every backticked token a skill, command or agent names, if shaped like a
@@ -661,7 +627,6 @@ checks:
   - always
   level: advisory
   basis: base/base-retired-vocabulary-not-taught
-  cost: fast
   min_items: 1
 - id: matrix_consistency
   cmd:
@@ -673,7 +638,6 @@ checks:
   - schema
   level: advisory
   basis: render/mode-stratum-matrix-consistency
-  cost: fast
   min_items: 1
 - id: pipeline_contract_audit
   cmd:
@@ -685,7 +649,6 @@ checks:
   - tooling
   level: advisory
   basis: unattributed
-  cost: fast
   min_items: 1
   note: 'The meta-check (plan F3). `tooling` matters most: it detects a contract whose named enforcer
     has been renamed or deleted.'
@@ -700,7 +663,6 @@ checks:
   - synthesis
   level: advisory
   basis: cross_stage/definition-of-done
-  cost: fast
   min_items: 1
 - id: attestation_presence
   cmd:
@@ -716,7 +678,6 @@ checks:
   - governance
   level: blocking
   basis: cross_stage/adherence-log
-  cost: fast
   no_floor: changeset-scoped — examines the SYNTHESIS files in the diff the check is given (merge-base with
     origin/main by default, working tree and untracked files included), not every attestation on disk
     (`ls attestations/*.json | wc -l`), so 0 means this change touched no synthesis path. Not an emptied corpus, and a floor would fail
@@ -735,7 +696,6 @@ checks:
   - governance
   level: blocking
   basis: cross_stage/adherence-log
-  cost: fast
   no_floor: changeset-scoped — examines the ATTESTATION files in the diff the check is given (merge-base with
     origin/main by default), not every attestation on disk (`ls attestations/*.json | wc -l`), so
     0 means this change added or changed none. Not an emptied corpus, and a floor would fail every commit
@@ -754,7 +714,6 @@ checks:
   - governance
   level: advisory
   basis: cross_stage/adherence-log
-  cost: fast
   no_floor: not-instrumented — this filter bundles checks 2-6 (attestations in the diff the check is given,
     counted by `python3 scripts/audit/adherence_log_audit.py --check evidence`, whose output line "changed files" carries the attestations count) with check 7 (every attestation on disk,
     counted by `ls attestations/*.json | wc -l`, for re-attestation-window materiality)
@@ -777,7 +736,6 @@ checks:
   - governance
   level: informational
   basis: cross_stage/adherence-log
-  cost: fast
   no_floor: changeset-scoped — same subject as attestation_schema, namely attestation files in the diff the check is given,
     not every one on disk. 0 means none in this change, not an empty corpus.
   note: 'INSTRUMENTED 2026-08-14 (A5): EXAMINED prints the attestations/*.json file count in the diff the check is given
@@ -794,7 +752,6 @@ checks:
   - always
   level: blocking
   basis: hygiene
-  cost: fast
   min_items: 1
 - id: research_contract_sync
   cmd:
@@ -807,7 +764,6 @@ checks:
   - tooling
   level: blocking
   basis: hygiene
-  cost: fast
   min_items: 10
 - id: research_dod_selftest
   cmd:
@@ -819,7 +775,6 @@ checks:
   - always
   level: blocking
   basis: unattributed
-  cost: fast
   no_floor: selftest — subject is its own fixtures, not a corpus; a floor would count the wrong thing
 - id: research_dod
   cmd:
@@ -832,7 +787,6 @@ checks:
   - synthesis
   level: advisory
   basis: unattributed
-  cost: fast
   no_floor: not-instrumented — the research contract's rules each read a different table (searches, sources, admissions, DOIs,
     ...) with no single honest count across them. A combined figure would misrepresent which rule
     examined what. Left uninstrumented on 2026-08-14 (A5). CORRECTED 2026-09-17, and the correction
@@ -878,7 +832,6 @@ checks:
   - synthesis
   level: blocking
   basis: unattributed
-  cost: fast
   requires_session: true
   session_pointer: LATEST-RESEARCH
   no_floor: 'session-scoped — the subject is whatever the session named by LATEST-RESEARCH
@@ -900,7 +853,6 @@ checks:
   - synthesis
   level: advisory
   basis: cross_stage/definition-of-done
-  cost: fast
   requires_session: true
   session_pointer: CURRENT
   no_floor: 'session-scoped — the subject is the rows the session named by scratchpad/CURRENT
@@ -927,7 +879,6 @@ checks:
   compares: record-artefact
   level: advisory
   basis: evidence/discovery-provenance
-  cost: fast
   requires_session: true
   session_pointer: CURRENT
   no_floor: 'session-scoped — the subject is the search lines (WebSearch and the search
@@ -946,7 +897,6 @@ checks:
   - tooling
   level: advisory
   basis: hygiene
-  cost: fast
   no_floor: selftest — subject is its own fixtures (a temp copy of the DB written through db.py
     log-search, a temp retrieval-log root, hand-written ledgers); a floor would count the wrong
     thing
@@ -975,7 +925,6 @@ checks:
   - data
   level: advisory
   basis: cross_stage/research-tooling-separation
-  cost: fast
   no_floor: 'changeset-scoped — NEW 2026-09-27 (RC6, DR-2026-09-26-recurring-defect-shapes-
     remediation.md section 6). The subject is the diff against origin/main; a changeset with
     zero research paths and zero tooling paths is a routine, correct PASS (a doc-only or
@@ -1000,7 +949,6 @@ checks:
   - synthesis
   level: advisory
   basis: cross_stage/doctrine-currency
-  cost: fast
   min_items: 1
 - id: owner_rulings_guide_audit
   cmd:
@@ -1011,7 +959,6 @@ checks:
   - governance
   level: blocking
   basis: cross_stage/doctrine-currency
-  cost: fast
   min_items: 1
 - id: retired_vocabulary_audit_selftest
   cmd:
@@ -1023,7 +970,6 @@ checks:
   - always
   level: advisory
   basis: hygiene
-  cost: fast
   no_floor: selftest — subject is its own fixtures, not a corpus; a floor would count the wrong thing
 - id: research_protocol_audit
   cmd:
@@ -1035,7 +981,6 @@ checks:
   - synthesis
   level: advisory
   basis: research/adversarial-fields-complete
-  cost: fast
   min_items: 1
 - id: metadata_integrity_audit
   cmd:
@@ -1047,7 +992,6 @@ checks:
   - synthesis
   level: advisory
   basis: evidence/evidence-verification-gate
-  cost: fast
   min_items: 1
   floor_basis: RATCHETED 2026-09-16, when evidence_sources first held rows. Floor is 1, never the
     count; the count is what EXAMINED prints.
@@ -1063,7 +1007,6 @@ checks:
   - synthesis
   level: advisory
   basis: unattributed
-  cost: fast
   min_items: 1
   floor_basis: RATCHETED 2026-09-16. The count is what EXAMINED prints (run the check). Floor is 1,
     never the count.
@@ -1077,7 +1020,6 @@ checks:
   - synthesis
   level: advisory
   basis: unattributed
-  cost: slow
   min_items: 1
   note: 'INSTRUMENTED 2026-08-14 (A5): EXAMINED prints the graph node count. min_items:1 —
     items/connections/sources feed the graph, so 0 nodes would mean the graph builder broke, not a legitimate
@@ -1091,7 +1033,6 @@ checks:
   - tooling
   level: advisory
   basis: hygiene
-  cost: slow
   no_floor: selftest — subject is its own fixtures, not a corpus; a floor would count the wrong thing
   note: ~27s — carries graph_audit's mutation harness. The slowest test by far.
 - id: test_state_graph_instrument
@@ -1104,7 +1045,6 @@ checks:
   - governance
   level: advisory
   basis: hygiene
-  cost: fast
   no_floor: selftest — subject is its own fixtures, not a corpus; a floor would count the wrong thing
 - id: test_pipeline_contract
   cmd:
@@ -1116,7 +1056,6 @@ checks:
   - governance
   level: advisory
   basis: hygiene
-  cost: fast
   no_floor: selftest — subject is its own fixtures, not a corpus; a floor would count the wrong thing
 - id: test_record_command_session
   cmd:
@@ -1127,7 +1066,6 @@ checks:
   - tooling
   level: advisory
   basis: hygiene
-  cost: fast
   no_floor: selftest — subject is its own fixtures, not a corpus; a floor would count the wrong thing
 - id: test_db_amend_writers
   cmd:
@@ -1138,7 +1076,6 @@ checks:
   - tooling
   level: advisory
   basis: hygiene
-  cost: fast
   no_floor: selftest — subject is its own fixtures, not a corpus; a floor would count the wrong thing
 - id: test_run_pipeline_refusals
   cmd:
@@ -1150,7 +1087,6 @@ checks:
   - schema
   level: advisory
   basis: hygiene
-  cost: fast
   no_floor: 'selftest — subject is its own fixtures (a temp copy of the DB written through db.py''s
     writers, scratch retrieval-log roots: symlinks to the tracked sessions plus fixtures); a floor would count the wrong thing. NEW 2026-11-06:
     the refusals two operator walk-throughs of skills/run-pipeline_SKILL.md found stated and not
@@ -1167,7 +1103,6 @@ checks:
   - schema
   level: advisory
   basis: hygiene
-  cost: fast
   no_floor: selftest — subject is its own fixtures, not a corpus; a floor would count the wrong thing
 - id: test_author_presence
   cmd:
@@ -1178,7 +1113,6 @@ checks:
   - tooling
   level: advisory
   basis: hygiene
-  cost: fast
   no_floor: selftest — subject is its own fixtures, not a corpus; a floor would count the wrong thing
 - id: test_assess_cell_pilot
   cmd:
@@ -1190,7 +1124,6 @@ checks:
   - data
   level: advisory
   basis: hygiene
-  cost: fast
   no_floor: selftest — most cases build their own fixtures, and the T011 cases derive a cell from data/guidebook.db and prepare copies of it; the file prints its case count as EXAMINED, and a floor would count the wrong thing
 - id: test_evidence_cell_state_2_3
   cmd:
@@ -1203,7 +1136,6 @@ checks:
   - schema
   level: advisory
   basis: hygiene
-  cost: fast
   no_floor: selftest — subject is its own fixtures, not a corpus; a floor would count the wrong thing
 - id: test_validate_evidence_state_2_4
   cmd:
@@ -1216,7 +1148,6 @@ checks:
   - schema
   level: advisory
   basis: hygiene
-  cost: fast
   no_floor: selftest — most cases build their own fixtures; the T004 cases derive their expectations from data/guidebook.db and run the four specification checks on copies of it; the file prints its case count as EXAMINED, and a floor would count the wrong thing
 - id: test_directness_2_2
   cmd:
@@ -1228,7 +1159,6 @@ checks:
   - data
   level: advisory
   basis: hygiene
-  cost: fast
   no_floor: selftest — subject is its own fixtures, not a corpus; a floor would count the wrong thing
   note: 'Partially vacuous by design: its live-smoke leg SKIPs when /tmp/work14.db is absent (it is, in
     CI) and the rest still asserts. Recorded so the pass is not read as broader than it is.'
@@ -1242,7 +1172,6 @@ checks:
   - tooling
   level: advisory
   basis: hygiene
-  cost: fast
   no_floor: selftest — subject is its own fixtures, not a corpus; a floor would count the wrong thing
 - id: emit_data_migration_selftest
   cmd:
@@ -1254,7 +1183,6 @@ checks:
   - tooling
   level: advisory
   basis: hygiene
-  cost: fast
   no_floor: selftest — subject is its own fixtures, not a corpus; a floor would count the wrong thing
 - id: migrate_db_selftest
   cmd:
@@ -1266,7 +1194,6 @@ checks:
   - tooling
   level: advisory
   basis: hygiene
-  cost: fast
   no_floor: selftest — subject is its own fixtures, not a corpus; a floor would count the wrong thing
 - id: emit_batch_sql_selftest
   cmd:
@@ -1278,7 +1205,6 @@ checks:
   - tooling
   level: advisory
   basis: hygiene
-  cost: fast
   no_floor: selftest — subject is its own fixtures, not a corpus; a floor would count the wrong thing
 - id: column_vocabulary_audit
   cmd:
@@ -1290,7 +1216,6 @@ checks:
   - data
   level: blocking
   basis: base/base-schema-validates
-  cost: fast
   min_items: 1
 - id: context_map_fresh
   cmd:
@@ -1305,7 +1230,6 @@ checks:
   - governance
   level: advisory
   basis: hygiene
-  cost: fast
   min_items: 1
 - id: judgment_handoff_shape
   cmd:
@@ -1318,7 +1242,6 @@ checks:
   - governance
   level: blocking
   basis: judgment/handoff-fanout-preserved
-  cost: fast
   min_items: 1
   note: 'Pins the 1:N evidence->judgment hand-off ruled 2026-08-27. When this was written (2026-08-27) the subject table held no rows, so
     every other gate was blind to a regression here (CLAUDE.md rule 4); `SELECT COUNT(*) FROM source_value_extractions` says what it holds now. Mutation-tested 2026-08-27: injecting
@@ -1334,7 +1257,6 @@ checks:
   - governance
   level: blocking
   basis: judgment/figure-role-stated
-  cost: fast
   min_items: 1
 - id: derived_not_curated_audit
   cmd:
@@ -1346,7 +1268,6 @@ checks:
   - governance
   level: blocking
   basis: base/base-derived-not-curated
-  cost: fast
   min_items: 1
 - id: identifier_floor_audit
   cmd:
@@ -1359,7 +1280,6 @@ checks:
   - governance
   level: blocking
   basis: base/base-identifier-never-reissued
-  cost: fast
   min_items: 1
 - id: derivation_handshake_integrity
   cmd:
@@ -1372,7 +1292,6 @@ checks:
   - governance
   level: advisory
   basis: specification/derivation-handshake
-  cost: fast
   min_items: 1
 - id: code_value_identity_audit
   cmd:
@@ -1383,7 +1302,6 @@ checks:
   - data
   level: advisory
   basis: judgment/judgment-code-value-identity-not-omitted
-  cost: fast
   min_items: 1
   floor_basis: The subject is every live figure of a tier 4 to 6 source with a live lens link; the count is what
     EXAMINED prints (run the check). Floor is 1, never the count.
@@ -1401,7 +1319,6 @@ checks:
   - schema
   level: blocking
   basis: unattributed
-  cost: fast
   min_items: 1
 - id: column_vocabulary_audit_selftest
   cmd:
@@ -1414,7 +1331,6 @@ checks:
   - data
   level: advisory
   basis: hygiene
-  cost: fast
   no_floor: selftest — subject is its own fixtures, not a corpus; a floor would count the wrong thing
 - id: validate_verification_consistency_selftest
   cmd:
@@ -1427,7 +1343,6 @@ checks:
   - data
   level: advisory
   basis: hygiene
-  cost: fast
   no_floor: selftest — subject is its own fixtures, not a corpus; a floor would count the wrong thing
 - id: translation_pointer_audit
   cmd:
@@ -1438,7 +1353,6 @@ checks:
   - data
   level: advisory
   basis: unattributed
-  cost: fast
   min_items: 1
 - id: test_identity_need_icf
   cmd:
@@ -1451,7 +1365,6 @@ checks:
   - data
   level: advisory
   basis: hygiene
-  cost: fast
   no_floor: selftest — subject is its own fixtures (a scratch copy of the database written through the matrix verbs); a
     floor would count the wrong thing
 - id: test_icf_hierarchy
@@ -1464,7 +1377,6 @@ checks:
   - schema
   level: advisory
   basis: hygiene
-  cost: fast
   no_floor: selftest — subject is its own fixtures (a scratch copy of the database and the persisted WHO payload read through
     import-icf-tree); a floor would count the wrong thing
 - id: test_translations
@@ -1477,7 +1389,6 @@ checks:
   - schema
   level: advisory
   basis: hygiene
-  cost: fast
   no_floor: selftest — subject is its own fixtures (a scratch copy of the database written through the translation
     verbs, a temporary copy of the contract); a floor would count the wrong thing
 quarantine: []

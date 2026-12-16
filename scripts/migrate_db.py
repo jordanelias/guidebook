@@ -21,7 +21,6 @@ Order of application:
 Usage:
     python3 scripts/migrate_db.py                 # apply pending migrations
     python3 scripts/migrate_db.py --dry-run       # preview only
-    python3 scripts/migrate_db.py --schema-only   # skip data migrations
     python3 scripts/migrate_db.py --rebuild       # apply ALL migrations to a fresh DB
 
 The --rebuild option recreates the DB from scratch by applying every migration
@@ -329,7 +328,7 @@ def build_plan() -> list:
     return plan
 
 
-def _apply_one_data_migration(conn, migration_id, path, applied_by_session):
+def _apply_one_data_migration(conn, migration_id, path, applied_by_session, notes=None):
     """Apply one data migration and record it, refusing any NEW FK violation.
 
     Pre-existing production drift must not fail a clean migration, so the
@@ -343,9 +342,9 @@ def _apply_one_data_migration(conn, migration_id, path, applied_by_session):
     is_bootstrap = "BOOTSTRAP" in text[:500].upper()
     ledger = (
         "INSERT INTO data_migrations (migration_id, applied_at, content_sha,"
-        " applied_by_session) VALUES (?, ?, ?, ?)",
+        " applied_by_session, notes) VALUES (?, ?, ?, ?, ?)",
         (migration_id, datetime.now(timezone.utc).isoformat(timespec='seconds'),
-         sha, applied_by_session),
+         sha, applied_by_session, notes),
     )
     try:
         _apply_atomically(conn, statements, label=migration_id, ledger=ledger,
@@ -355,8 +354,7 @@ def _apply_one_data_migration(conn, migration_id, path, applied_by_session):
         raise
 
 
-def run_migrations(dry_run: bool = False, schema_only: bool = False,
-                   applied_by_session: str = None):
+def run_migrations(dry_run: bool = False, applied_by_session: str = None):
     if not DB_PATH.exists():
         print(f"ERROR: Database not found at {DB_PATH}", file=sys.stderr)
         sys.exit(1)
@@ -376,7 +374,7 @@ def run_migrations(dry_run: bool = False, schema_only: bool = False,
     plan = build_plan()
     have_dm = data_migrations_table_exists(conn)
     applied = applied_data_migrations(conn) if have_dm else set()
-    final_schema, applied_count, skipped_data = current, 0, 0
+    final_schema, applied_count = current, 0
 
     print("\n--- Migrations ---")
     for step in plan:
@@ -398,18 +396,6 @@ def run_migrations(dry_run: bool = False, schema_only: bool = False,
             continue
 
         _, _ts, migration_id, path = step
-        if schema_only:
-            # Everything after a data step may be gated behind it (AFTER_DATA),
-            # so --schema-only stops here rather than applying a later schema
-            # migration out of order and leaving user_version claiming a schema
-            # the DB does not have. With no AFTER_DATA marker every data step is
-            # already at the tail, so this is the old behaviour exactly.
-            skipped_data = sum(1 for s in plan[plan.index(step):] if s[0] == "data")
-            gated_schema = sum(1 for s in plan[plan.index(step):] if s[0] == "schema")
-            if gated_schema:
-                print(f"  [--schema-only stops here: {gated_schema} schema migration(s) are "
-                      f"gated behind data migrations by AFTER_DATA. Run without --schema-only.]")
-            break
         if not have_dm:
             have_dm = data_migrations_table_exists(conn)
             if not have_dm:
@@ -423,18 +409,15 @@ def run_migrations(dry_run: bool = False, schema_only: bool = False,
             _apply_one_data_migration(conn, migration_id, path, applied_by_session)
         applied_count += 1
 
-    if schema_only:
-        print(f"\n--- {skipped_data} data migration(s) skipped (--schema-only) ---")
-
     conn.close()
     suffix = " [DRY-RUN]" if dry_run else ""
     print(f"\nDone.{suffix} Schema at version {final_schema}; {applied_count} data migration(s) applied.")
 
 
-def rebuild_from_migrations(target_db_path: str, dry_run: bool = False):
+def rebuild_from_migrations(target_db_path: str):
     """Build a DB from scratch by applying every migration in order. Used by CI."""
     target = Path(target_db_path)
-    if target.exists() and not dry_run:
+    if target.exists():
         target.unlink()
     print(f"Rebuilding {target} from migration history...")
     conn = sqlite3.connect(str(target), isolation_level=None)
@@ -446,37 +429,22 @@ def rebuild_from_migrations(target_db_path: str, dry_run: bool = False):
     n_schema = sum(1 for s in plan if s[0] == "schema")
     n_data = len(plan) - n_schema
     print(f"  Applying {n_schema} schema migration(s) and {n_data} data migration(s)")
-    now = datetime.now(timezone.utc).isoformat(timespec='seconds')
     for step in plan:
         if step[0] == "schema":
             _, version, path = step
-            if not dry_run:
-                stmts, declared_uv = _prepare_body(path.read_text(encoding="utf-8"))
-                stamp = declared_uv if "baseline" in path.name else version
-                _apply_atomically(conn, stmts, label=path.name,
-                                  user_version=stamp, fk_blocking=False)
+            stmts, declared_uv = _prepare_body(path.read_text(encoding="utf-8"))
+            stamp = declared_uv if "baseline" in path.name else version
+            _apply_atomically(conn, stmts, label=path.name,
+                              user_version=stamp, fk_blocking=False)
             continue
 
         _, ts, migration_id, path = step
         if not data_migrations_table_exists(conn):
             continue  # pre-007: nothing to record against
-        body = path.read_bytes()
-        sha = hashlib.sha256(body).hexdigest()
-        text = body.decode('utf-8')
-        if not dry_run:
-            statements, _uv = _prepare_body(text)
-            is_bootstrap = "BOOTSTRAP" in text[:500].upper()
-            ledger = (
-                "INSERT INTO data_migrations (migration_id, applied_at, content_sha,"
-                " applied_by_session, notes) VALUES (?, ?, ?, ?, ?)",
-                (migration_id, now, sha, None, "rebuilt by runner"),
-            )
-            try:
-                _apply_atomically(conn, statements, label=migration_id, ledger=ledger,
-                                  fk_blocking=True, is_bootstrap=is_bootstrap)
-            except sqlite3.Error as e:
-                print(f"  ERROR applying {migration_id}: {e}", file=sys.stderr)
-                sys.exit(1)
+        try:
+            _apply_one_data_migration(conn, migration_id, path, None, notes="rebuilt by runner")
+        except sqlite3.Error:
+            sys.exit(1)
 
     conn.close()
     print(f"Rebuilt {target} successfully.")
@@ -603,8 +571,6 @@ def selftest() -> int:
 def main():
     p = argparse.ArgumentParser(description=__doc__.split('\n\n')[0])
     p.add_argument("--dry-run", action="store_true")
-    p.add_argument("--schema-only", action="store_true",
-                   help="Apply only schema migrations (skip data migrations)")
     p.add_argument("--rebuild", metavar="PATH",
                    help="Rebuild a DB from scratch at PATH by applying every migration in order")
     p.add_argument("--session", help="Tag applied_by_session in data_migrations rows")
@@ -616,10 +582,11 @@ def main():
         sys.exit(selftest())
 
     if args.rebuild:
-        rebuild_from_migrations(args.rebuild, dry_run=args.dry_run)
+        if args.dry_run:
+            p.error("--dry-run does not apply to --rebuild (a rebuild has no preview)")
+        rebuild_from_migrations(args.rebuild)
     else:
-        run_migrations(dry_run=args.dry_run, schema_only=args.schema_only,
-                       applied_by_session=args.session)
+        run_migrations(dry_run=args.dry_run, applied_by_session=args.session)
 
 
 if __name__ == "__main__":

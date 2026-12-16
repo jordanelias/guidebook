@@ -89,7 +89,7 @@ directories:
     authority: canonical
     hidden_from_ripgrep: false
 pointers:
-  sessions_latest: session_2026-12-14-python-and-orchestration-rules.md
+  sessions_latest: session_2026-12-15-base-candidate-list.md
   sessions_latest_resolves: true
   sessions_latest_research: session_2026-12-06-acoustics-research.md
   sessions_latest_research_resolves: true

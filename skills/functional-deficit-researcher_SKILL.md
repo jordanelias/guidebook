@@ -11,7 +11,7 @@ description: >
   functional task]", "search by function not population", "ICF search". CHECK before / LOG after
   every run. Runs AFTER multilingual-research top-down pass is COMPLETE for target slugs.
 ---
-> **SQLite integration (C2 overhaul 2026-05-05):** All slug lookups use `python3 scripts/db.py coverage {slug}` instead of reading SQLite slugs table. Citation mining tracking uses `db.py is-mined` / `log-mining`. Gap register operations use SQLite gaps table. Evidence sources added to evidence_sources SQLite table.
+> **SQLite integration (C2 overhaul 2026-05-05):** All slug lookups use `python3 scripts/db.py coverage --slug {slug}` instead of reading SQLite slugs table. Citation mining tracking uses `db.py is-mined` / `log-mining`. Gap register operations use SQLite gaps table. Evidence sources added to evidence_sources SQLite table.
 
 
 **Model:** Sonnet-class (search, scenario execution) · Opus-class or above (synthesis, NOVEL/REFINES classification)
@@ -137,7 +137,7 @@ Priority languages by OT tradition strength:
 
 **Step 4b — Citation mining (mandatory for confirmed Tier 1–2 sources)**
 
-After completing Steps 1–3 for a scenario batch: collect all confirmed Tier 1–2 sources. Invoke `citation-miner` for each (backward + forward). Do not defer to inline execution. Log backward/forward counts in the FDR findings file under a `citation_mining` block per scenario. Sources discovered via citation mining that pass the §4 Step 1 spatial filter are extracted using the standard §5 template with `discovery_method: citation_mining`.
+After completing Steps 1–3 for a scenario batch: collect all confirmed Tier 1–2 sources. Invoke `citation-miner` for each (backward + forward). Do not defer to inline execution. Log backward/forward counts in the FDR findings file under a `citation_mining` block per scenario. Sources discovered via citation mining that pass the §4 Step 1 spatial filter are extracted using the standard §5 template.
 
 ### Checkpoint (after each scenario):
 ```

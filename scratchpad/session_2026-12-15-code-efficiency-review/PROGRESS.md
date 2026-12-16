@@ -32,3 +32,8 @@ is not given; stop-hook push requests are deliberately deferred until the gate a
 - Stages base..specification repaired and committed locally (schemas dead names: 5aca3f0).
 - Closing-pass finders A (orchestration), B (cross-stage checks), C (hooks/agents/skills) launched; awaiting reports.
 - Next: repairs from closing pass, preflight gate, antagonist double-check, then push and ONE PR (push was denied by the auto-mode classifier; needs user go-ahead), then stress test + IO trace.
+
+## Update (review, gate, double-check, stress test complete)
+- Review stages and closing pass repaired and committed; gate PASS (59 green, 5 advisory reds also red on main); antagonist read done, four defects repaired (hook change reverted).
+- Stress test and IO trace: see stress-test-report.md. One repair from it (two tests open the canonical DB read-only).
+- Not done: push (needs user go-ahead), PR (open last, then unsubscribe_pr_activity). Residuals listed in the final reply.

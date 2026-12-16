@@ -132,7 +132,7 @@ check("check_directness_record clean on a valid record", d.check_directness_reco
 
 # 8. LIVE-DB smoke: consolidate every real population-match row without crashing
 if os.path.exists(DB):
-    db = sqlite3.connect(DB)
+    db = sqlite3.connect(f"file:{DB}?mode=ro", uri=True)
     n = bad = 0
     for (mg,) in db.execute("SELECT match_grade FROM evidence_population_match"):
         n += 1

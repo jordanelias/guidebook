@@ -247,7 +247,7 @@ The `candidate-dois` field is the rule #10 gate: candidates returned by the sear
 
 The `gap_mining` row alone does NOT close the gap. The closure workflow:
 
-1. INSERT verified candidates to `evidence_sources` with `discovery_method = 'gap_driven:GAP-NNN'`. Use `scripts/db.py add-source` per existing protocol.
+1. Add verified candidates to `evidence_sources` with `scripts/db.py add-source` per existing protocol.
 2. Add `source_slug_links` rows linking each new source to the slug(s) the gap implicates.
 3. Add `evidence_population_match` rows per rule #7 with
    `python3 scripts/db.py add-population-match` (added 2026-08-25; grades come from the
