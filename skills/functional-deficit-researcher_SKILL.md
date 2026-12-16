@@ -110,7 +110,7 @@ For each functional scenario, search:
 | RCOT / RCOTSS | UK — Housing Adaptations Without Delay; GenHOME |
 | CAOT | Canadian OT practice resources |
 | OT Australia / Home Mod Clearinghouse (UNSW) | Australian home modification evidence |
-| DVE (DE), EVS (CH) | German-language OT practice resources |
+| DVE (DEU), EVS (CHE) | German-language OT practice resources |
 
 Priority: home modification guides > general CPGs. These describe specific adaptations with spatial dimensions.
 
@@ -118,8 +118,8 @@ Priority: home modification guides > general CPGs. These describe specific adapt
 
 | Database | When |
 |---|---|
-| REHADAT (DE) | All runs; especially OFS/AT scenarios |
-| AbleData / ATwiki (US) | All runs |
+| REHADAT (DEU) | All runs; especially OFS/AT scenarios |
+| AbleData / ATwiki (USA) | All runs |
 | AT databases by jurisdiction | When scenario involves device with spatial envelope (hoist, stair lift, standing frame) |
 
 Target: not the device itself — the **spatial envelope** the device requires (clear floor zone, structural reinforcement, power supply location, storage).
@@ -129,9 +129,9 @@ Target: not the device itself — the **spatial envelope** the device requires (
 For any finding with a specific spatial specification: check whether the same specification appears in non-English OT literature. Targeted, not a full 14-language sweep.
 
 Priority languages by OT tradition strength:
-- Home modification: SE, NO, DK, FI (Nordic model), AU, UK
-- Rehabilitation engineering: DE, CH, JP
-- Aging-in-place: JP, KR, DE
+- Home modification: SWE, NOR, DNK, FIN (Nordic model), AUS, GBR
+- Rehabilitation engineering: DEU, CHE, JPN
+- Aging-in-place: JPN, KOR, DEU
 
 **Diminishing-return gate:** If 3 consecutive scenarios in the same environment context yield no new spatial specifications beyond existing BPC content → stop that environment context, move to next.
 

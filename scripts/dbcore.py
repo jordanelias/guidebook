@@ -1750,10 +1750,9 @@ def check_jurisdiction(value, context: str):
     writing: before it, every writer accepted any string and the audit found it after it
     landed.
 
-    ONE HOME FOR EACH HALF. The members come from the table and the rejected spellings
-    (GB -> UK) from `rejected_spellings()` in the audit, which parses them out of
-    governance/jurisdiction-philosophy.md. Neither is restated here (rule 8). A code is
-    admitted with `db.py add-jurisdiction`, not by editing a file.
+    ONE HOME: the members come from the table (rule 8). A code is admitted with
+    `db.py add-jurisdiction`, not by editing a file. A code no row holds, such as a country's
+    former two-letter code, is refused as undeclared.
 
     WHICH WRITERS CALL IT mirrors which tables the audit FAILS on: every table with a
     `jurisdiction` column except those in the audit's EXEMPT, CANDIDATE_TABLES and
@@ -1775,29 +1774,15 @@ def check_jurisdiction(value, context: str):
     declared = declared_jurisdictions()
     if value in declared:
         return
-    # Loaded by path, not by putting scripts/audit on sys.path: that directory holds
-    # dozens of modules, and a writer library should not make them importable by name.
-    import importlib.util
-    _spec = importlib.util.spec_from_file_location(
-        "_jurisdiction_db_vocabulary",
-        REPO_ROOT / "scripts" / "audit" / "jurisdiction_db_vocabulary.py")
-    _mod = importlib.util.module_from_spec(_spec)
-    _spec.loader.exec_module(_mod)
-    rejected = _mod.rejected_spellings()
     gate = "scripts/audit/jurisdiction_db_vocabulary.py"
-    if value in rejected:
-        raise Refusal(
-            "%s: jurisdiction %r is rejected by governance/jurisdiction-philosophy.md; "
-            "write %r. The blocking check %s fails on it in every table it reads. "
-            "Nothing was written." % (context, value, rejected[value], gate))
     folded = str(value).strip().upper()
     if not folded:
         raise Refusal(
             "%s: a blank jurisdiction is not an absence -- it is stored as '' and read as "
             "an undeclared code. Omit the flag for a row scoped to no jurisdiction. "
             "Nothing was written." % context)
-    if folded in declared or folded in rejected:
-        good = folded if folded in declared else rejected[folded]
+    if folded in declared:
+        good = folded
         raise Refusal(
             "%s: jurisdiction %r is not a declared spelling; write %r. Codes are stored "
             "exactly as base_jurisdictions holds them and compared "
@@ -2112,9 +2097,8 @@ def _selftest() -> int:
     _bad = [v for v in sorted(_declared) if _jur_refusal(v)]
     check("check_jurisdiction admits every base_jurisdictions member, and NULL",
           bool(_declared) and not _bad and _jur_refusal(None) is None, "refused %s" % _bad)
-    _gb = _jur_refusal("GB")
-    check("check_jurisdiction refuses GB and names UK", bool(_gb) and "'UK'" in _gb,
-          "got %r" % _gb)
+    check("check_jurisdiction refuses a code no row holds (the former two-letter UK)",
+          bool(_jur_refusal("UK")) and "UK" not in _declared)
 
     # single_doi_in (RC1, DR-2026-09-26 2.2d): the identifier a staged candidate is
     # checked against is extracted from free prose, not a typed field.

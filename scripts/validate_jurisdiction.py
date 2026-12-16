@@ -4,7 +4,6 @@ scripts/validate_jurisdiction.py — Validate jurisdiction codes and standards-r
 
 Per governance/jurisdiction-philosophy.md (A8):
 - All jurisdiction codes resolve to a base_jurisdictions row
-- GB rejected (must be UK)
 - Standards-registry entries have required fields and valid status
 - BPC jurisdiction coverage tracked
 
@@ -81,7 +80,7 @@ def validate_registry(path: str) -> tuple:
             continue
 
         # Skip template/example blocks — identified by jurisdiction being a list
-        # or a placeholder string like '[2-letter code or full name]'
+        # or a placeholder string like '[ISO 3166-1 alpha-3 code]'
         raw_jur = data.get("jurisdiction", "")
         if not isinstance(raw_jur, str) or (isinstance(raw_jur, str) and raw_jur.startswith("[")):
             continue  # template placeholder — not a real registry entry
@@ -97,10 +96,6 @@ def validate_registry(path: str) -> tuple:
 
         # Check jurisdiction
         jur = raw_jur
-        if jur == "GB":
-            errors.append(
-                f"Block {i+1}: 'GB' must be 'UK' per project convention"
-            )
         code = resolve_jurisdiction(jur)
         if code is None and jur:
             warnings.append(
@@ -168,11 +163,7 @@ def validate_source_jurisdictions(repo_root: str) -> tuple:
             continue
 
         n_examined += 1
-        if jur == "GB":
-            errors.append(
-                f"{os.path.basename(path)}: 'GB' must be 'UK'"
-            )
-        elif resolve_jurisdiction(jur) is None:
+        if resolve_jurisdiction(jur) is None:
             warnings.append(
                 f"{os.path.basename(path)}: unrecognized jurisdiction '{jur}'"
             )

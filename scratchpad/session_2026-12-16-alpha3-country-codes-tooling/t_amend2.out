@@ -1,0 +1,439 @@
+  [✓] L01: refuses when no candidate records (exec, ref, ADMITTED)
+  [✓] L02: refuses a blank reason
+  [✓] L03: writes the edge and raises results_admitted to match it
+  [✓] L04: an edge already present and level is a no-op, not a second row
+  [✓] L05: a SECOND admitting search is allowed, as log-search allows it
+  [✓] L06: never LOWERS a historical count to agree with the edges
+  [✓] L07: a Co1 id keeps its spelling through fold_ref (refused as Co1-99, not CO1-99)
+  [✓] U01: refuses to remove an edge that does not exist
+  [✓] U02: refuses a blank reason
+  [✓] U03: RETIRES the edge in place (T-050): the row stays, the three retired columns are set, the count drops by one, the note carries no second copy of the retirement, and the candidate still pointing here is named
+  [✓] T050-01: a retired edge is gone from v_source_admission, the one pointer from a source to the search that admitted it (the view still showed it before the retirement)
+  [✓] U04: link-admission on an edge that exists retired REFUSES and names log-search: the retired edge is the record of a withdrawn claim and is never un-retired in place
+  [✓] U05: a second unlink of a retired edge refuses and leaves the first reason as it was
+  [✓] T050-10: link-admission counts LIVE edges: after one edge of the search was retired a new one gives 1, not 2
+  [✓] T050-02: the schema holds the three retired columns together: setting one alone is refused by the table's CHECK
+  [✓] P01: refuses a grade outside the column's CHECK
+  [✓] P02: refuses a blank reason
+  [✓] P03: the same grade is a no-op
+  [✓] P04: re-grades and keeps the replaced grade in mismatch_note
+  [✓] T01: refuses canonical_en (a vocabulary decision, not a wording fix)
+  [✓] T02: refuses a blank reason
+  [✓] T03: refuses a blank replacement
+  [✓] T04: refuses a replacement carrying the audit marker
+  [✓] T05: an unchanged definition is a no-op
+  [✓] T06: a definition change appends one AMENDED line to scope_note
+  [✓] T07: a repeated scope_note amendment is a second dated line, never a no-op and never nested
+  [✓] R01: --suggested-slug is refused on a non-REHOME disposition
+  [✓] R02: REHOME without --suggested-slug is refused
+  [✓] R03: a slug not in the registry is refused
+  [✓] R04: a MERGED slug is refused
+  [✓] R05: a REHOME pointing at the slug it was found under is refused
+  [✓] R06: --suggested-slug and --clear-suggested-slug together are refused
+  [✓] R07: --clear-suggested-slug with REHOME is refused
+  [✓] R08: a valid REHOME sets the slug and records the move in the RESOLVED line
+  [✓] R09: --clear-suggested-slug empties a stale value and records it
+  [✓] R10: staging a REHOME with no destination is refused too (add-candidate)
+  [✓] R11: staging an OUT-OF-SCOPE or EXHAUSTED candidate with no reason (absent or blank) is refused, naming --why-not-admitted
+  [✓] R12: and staged with its reason it is written
+  [✓] R13: resolve-candidate refuses OUT-OF-SCOPE or EXHAUSTED with no --why-not-admitted, and writes the reason when given
+  [✓] D01: refuses a blank --term-id
+  [✓] D02: refuses an unknown term and names the observe-term -> add-term route
+  [✓] D03: refuses a blank reason, and writes nothing
+  [✓] D04: refuses a term that is already a parameter, naming the parameter_id
+  [✓] D05: --dry-run reports the declination and writes nothing
+  [✓] D06: the legitimate shape writes ONE row, reason stripped, stamped with the session
+  [✓] D07: refuses a second declination, naming the standing reason and session
+  [✓] D08: add-parameter refuses a DECLINED term, naming the declination, and mints no parameter
+  [✓] D09: the capture set derives parameter_declinations from the writer's INSERT literal (rows written can be shipped)
+  [✓] D10: the CLI verb is wired: a dry run exits 0 and writes nothing; a blank --reason exits 1 with a REFUSING sentence, not a traceback
+  [✓] S01: add-source --slug <mixed-scheme slug> with no label refuses and writes NOTHING (no source, no author rows, no link)
+  [✓] S02: a label another ref_id holds on the slug refuses, names the holder, and writes nothing
+  [✓] S03: add-source --slug --dry-run reports the derived label and writes nothing (it crashed on the link's foreign key before)
+  [✓] S04: --local-ref-id without --slug refuses rather than dropping the flag
+  [✓] S05: the same call with an explicit, unused label writes the source and the link under that label
+  [✓] S06: link-source-slug --local-ref-id links an admitted, unlinked source on a slug where derivation refuses
+  [✓] S07: link-source-slug refuses a label another ref_id holds, and writes no link
+  [✓] S08: backfilling grounds on an existing link refuses a DIFFERENT label (it would report a relabel that is never written)
+  [✓] S09: the same label backfills the grounds
+  [✓] S10: add-source writes standard_number
+  [✓] S11: add-connection writes one typed target row per target, one kind per column
+  [✓] T050-03: delete-connection --reason RETIRES the connection: the verb keeps its name, the connection and its targets stay as rows, the three retired columns are set, and `db.py connections` no longer lists it; without --reason argparse refuses and nothing moves
+  [✓] T050-07: cell-status lists a live connection of the parameter and drops it once retired
+  [✓] T050-04: a second delete-connection of a retired connection refuses, names the verb and keeps the first reason
+  [✓] T050-08: a connection retired in place does not block recording the same relationship again (the duplicate check reads live connections only)
+  [✓] T050-09: update-connection refuses a retired connection, names the way to record it again and changes nothing
+  [✓] S12: add-connection refuses a parameter that does not exist and a connection with no target, and writes nothing
+  [✓] S13: log-search --absence-class lands on a zero-yield search and is refused on one that found something
+  [✓] S14: a non-finding extraction cannot carry harm_finding (CHECK)
+  [✓] S15: add-conflict accepts identity-lens codes and refuses one the lens lacks
+  [✓] X01: the fixture pair is a live D04 collision before the verb runs
+  [✓] X02: refuses A == B (case-folded)
+  [✓] X03: refuses a --ref-id that is not admitted
+  [✓] X04: refuses a --by that is not admitted
+  [✓] X05: refuses a blank reason, and writes nothing
+  [✓] X06: --dry-run reports and writes nothing
+  [✓] X07: the legitimate shape sets the pointer, appends one dated SUPERSEDED line carrying the reason, stamps the session, and REPORTS dependents found through the live foreign keys
+  [✓] X08: D04 no longer names the fixture pair after the verb, and A09 (the pointer resolves) holds with the tombstone in scope
+  [✓] X09: refuses a source already superseded, naming its target
+PROPOSALS (add-extraction): the groups identity_icf_map ties to ICF [] and needs []. Aids for your judgment, never a list: write a group the clause serves, leave out one it does not, add one no map proposes; a proposal is never written because it was proposed.
+  (none: no live map row ties a group to these codes; judge the groups the clause serves)
+  [✓] X15: add-extraction accepts a payload while the source is live, and refuses the same payload once it is superseded, naming the live source
+  [✓] X15a: add-extraction leaves evidence_sources.data_capture_status alone (its writer is retired)
+  [✓] X16: observe-term refuses a superseded source and writes nothing
+  [✓] X17: add-population-match refuses a superseded source and writes nothing
+  [✓] X18: the superseding (live) source is still accepted by observe-term
+  [✓] X10: refuses a --by that is itself superseded (no chains), naming where it points
+  [✓] X10b: a row already superseded BY the source is reported as a dependent (the pointer has no FK, so it is added by name), not refused
+  [✓] X11: the CLI verb is wired: a dry run exits 0 and writes nothing; a blank --reason exits 1 with a REFUSING sentence
+  [✓] X12: refuses a source a LIVE specification rests on, through either junction, naming the specification
+  [✓] X13: after retire-specification the refusal lifts (the remedy it names works)
+Wrote /tmp/db-amend-writers-9i9utlaw/capture.sql — 62 insert(s), 3 update(s), 0 delete(s)
+  [✓] X14: emit_batch_sql captures the verb's UPDATE of a canonical row (the write can be shipped)
+  [✓] C01: a SURVIVED artefact that leads with a tracked file and adds a qualifier closes the pass
+  [✓] C02: one resolving file admits the finding, and a cited path that does not resolve is returned as unresolved
+  [✓] C03: an artefact with no path-shaped token that resolves still refuses, listing what it tried, and the pass stays open
+  [✓] C04: a '../' token that reaches a real file outside the repo refuses (containment on the resolved path), wrapped or not
+  [✓] C05: the CLI verb is wired: a dry run exits 0, prints the unresolved token as REPORTED, and leaves the pass open
+  [✓] C06: --help names the 2026-09-27 ruling that holds pass 1 OPEN
+  [✓] C07: a finding admitted only on the database file closes but is returned as database_only and printed as REPORTED; one that also cites a real file is not
+  [✓] E01: a type move succeeds, derives the tier from the ladder (here 1 -> 3), stores the type lower-case, and ledgers type, scope and tier in ONE segment with the reason
+  [✓] E02: a move TO co1 without --co1-provenance refuses with add-source's D-0178 sentence, and writes nothing
+  [✓] E03: a --tier that disagrees with the ladder refuses, naming the derived tier, and writes nothing
+  [✓] E04: a multi-scope type needs --scope, and an inadmissible scope refuses; neither writes
+  [✓] E05: a type off the ladder refuses and names the ladder's types
+  [✓] E06: --scope beside another field, and --co1-provenance beside a non-co1 type, both refuse
+  [✓] E07: the type it already holds (scope and tier consistent) is a no-op
+  [✓] E08: leaving co1 NULLs co1_provenance and co1_source_type and keeps both texts in the SAME ledger segment as the tier move
+  [✓] E13: a move TO co1 with the warrant but no --co1-source-type refuses, naming the enum's members, and writes nothing
+  [✓] E14: an unknown --co1-source-type refuses naming the members; beside a non-co1 type, or beside another field, it refuses too
+  [✓] E09: a move TO co1 with the warrant and a source type (and an agreeing --tier) writes both, the derived scope and tier, and ledgers the type
+  [✓] E10: a source a LIVE specification rests on refuses, through either junction, naming it and the footer, and writes nothing
+  [✓] E11: the CLI is wired: a dry run exits 0 with the ledger segment and writes nothing; --scope beside --field notes exits 1 with REFUSING
+Wrote /tmp/db-amend-writers-9i9utlaw/capture-retype.sql — 157 insert(s), 4 update(s), 0 delete(s)
+  [✓] E12: emit_batch_sql captures the retype of a canonical row, NULLs included (the write can be shipped)
+  [✓] K01: refuses an unknown lead
+  [✓] K02: refuses a blank --append-note (R15) and writes nothing
+  [✓] K03: refuses a status outside the column's CHECK, naming the CHECK
+  [✓] K04: refuses a --status equal to the held one, and a blank --clause
+  [✓] K05: --dry-run reports the move and writes nothing
+  [✓] K06: a lead moves REFERENCE-ONLY -> RETRIEVED with a clause: the old note is kept verbatim, ONE dated UPDATED segment carries the replaced status and clause and the new note, and the row is stamped
+  [✓] K07: a note alone is appended (R15 without a status move); the same note again is a no-op, not a second line
+  [✓] K08: no transition order: a wrong status can be moved back, and the move is ledgered
+  [✓] K16: a note that is a substring of the held notes is appended, not mistaken for one already there; the identical note again is a no-op
+  [✓] K09: an exact restatement refuses with `db.py update-code-lead --lead-id N`, and that command is wired: a dry run exits 0 and writes nothing; a blank note exits 1 with REFUSING
+  [✓] K10: a case/spacing/punctuation variant of a held name refuses, naming the held lead and the update command, and writes nothing
+  [✓] K11: --distinct-from without --reason, --distinct-from naming a lead that is not a near match, and --reason alone all refuse
+  [✓] K12: --distinct-from N --reason admits the variant and records the reason, naming the lead it is distinct from, in its notes
+  [✓] K13: distinct Japanese and Korean names do not collide
+  [✓] K14: a spacing variant of a Japanese name does collide, naming the lead (the fold keeps non-Latin letters)
+Wrote /tmp/db-amend-writers-9i9utlaw/capture-lead.sql — 163 insert(s), 5 update(s), 0 delete(s)
+  [✓] K15: emit_batch_sql captures update-code-lead's UPDATE of a canonical lead (the write can be shipped)
+  [✓] J00: the fixture code and a country's former two-letter code are undeclared
+  [✓] J01: add-source --jurisdiction XX refuses, names base_jurisdictions and the audit, and writes nothing
+  [✓] J02: add-source --jurisdiction UK (the former code) refuses and lists the declared codes
+  [✓] J03: a case variant of a declared code refuses, naming the declared spelling (stored codes are compared exactly, so it is not folded)
+  [✓] J04: add-source --jurisdiction PRT (admitted 2026-10-01) is accepted
+  [✓] J05: log-search refuses an undeclared jurisdiction before it writes
+  [✓] J06: add-code-lead refuses 'arg' and names 'ARG' -- its duplicate checks compare jurisdiction exactly, so a variant would split leads
+  [✓] J07: add-extraction refuses an undeclared jurisdiction (by the vocabulary, before any other check)
+  [✓] J08: amend-source --field jurisdiction refuses an undeclared code
+  [✓] J09: amend-source --field jurisdiction accepts a declared code (FIN)
+  [✓] J10: add-economics-entry refuses MULTI (its DDL comment's value) by the vocabulary
+  [✓] J11: every value live in the 7 gated table(s) passes the writers' refusal (123 table/value pair(s))
+  [✓] J12: jurisdiction_db_vocabulary passes on the copy after the writers ran
+  [✓] J13: insert_conflict refuses a group the identity lens lacks and still writes the same row with live codes
+  [✓] M01: log-search refuses an unknown lens code on each of the three flags and writes nothing
+  [✓] M02: live codes land in their columns
+Wrote /tmp/db-amend-writers-9i9utlaw/capture-lens.sql — 166 insert(s), 5 update(s), 0 delete(s)
+  [✓] M03: emit_batch_sql captures the lens columns of a logged search (the write can be shipped)
+  [✓] N01: log-search refuses a search naming no slug, parameter or mined source, and writes nothing
+  [✓] N02: an unknown --parameter is refused naming its registry, and writes nothing
+  [✓] N03: a search naming only a parameter is stored with a NULL slug
+  [✓] N04: a candidate needs --found-under-slug unless its search has no slug, and then refuses one; an unknown slug is still refused
+Wrote /tmp/db-amend-writers-9i9utlaw/capture-lens.sql — 168 insert(s), 5 update(s), 0 delete(s)
+  [✓] N05: emit_batch_sql captures a slugless search (the write can be shipped)
+  [✓] O01: add-source refuses a --tier the ladder does not derive, and writes nothing
+  [✓] O02: add-source with no --tier stores the tier the ladder derives
+  [✓] O03: amend-source --field scope moves the tier to the derived value with no --tier
+  [✓] O04: add-source constrains --co1-source-type to the enum: a retired value refuses, a live one lands
+  [✓] O05: amend-source --field co1_source_type refuses a value outside the enum and accepts one inside it
+  [✓] T007-05: add-source with no --verification-status, or with no --source-type, exits non-zero, names the missing flag and writes no row
+  [✓] T007-06: the same call with both flags lands exactly one row (a positive control: no defect of the refusal turns it red)
+PROPOSALS (add-extraction): the groups identity_icf_map ties to ICF [] and needs []. Aids for your judgment, never a list: write a group the clause serves, leave out one it does not, add one no map proposes; a proposal is never written because it was proposed.
+  (none: no live map row ties a group to these codes; judge the groups the clause serves)
+  [✓] V01: add-extraction accepts a source admitted to no slug, and stores the row with a NULL slug
+  [✓] V02: an unregistered root_id is refused naming the registry, and a payload naming a slug is refused
+  [✓] T018-01: one figure with two ICF codes is stored once with two live links, and its own lens columns stay NULL
+  [✓] T018-02: retire-lens-link refuses a figure's last live link, names add-lens-link, and writes nothing
+  [✓] T018-03: add-lens-link refuses a --basis-text found in neither the figure's words nor its source's file, and says where it looked
+  [✓] T018-04: add-lens-link on a code that has a carried link retires it ('superseded by judged link <id>') and leaves one live link
+Wrote /tmp/db-amend-writers-9i9utlaw/t018-replay.sql — 1 insert(s), 1 update(s), 0 delete(s)
+  [✓] T018-08: the captured batch replays: applying emit_batch_sql's output to the base reproduces extraction_lens_links row for row
+  [✓] T018-07: a hand-written INSERT into source_value_extractions that names a lens column is refused by the table's CHECK
+  [✓] T018-09: add-extraction with no lens flag is refused in the D-0182 words, and writes no figure and no link
+  [✓] T018-10: add-extraction with one code repeated in a call is refused ('more than once') and writes nothing
+  [✓] T018-11: add-lens-link refuses a blank --basis-text and an unknown code, each in words
+  [✓] T018-11b: a lens code against an EMPTY registry is refused in words ('holds no rows'), not left to the foreign key
+  [✓] T018-12: add-lens-link and add-extraction refuse a deprecated identity code and write nothing
+  [✓] T018-13: add-lens-link refuses no code, two codes, and a figure that does not exist
+  [✓] T018-14: 'carried' is refused as a basis by the parser and by the writer, as is a value outside the CHECK
+  [✓] T018-15: add-lens-link writes a new code's link, and refuses the same code again naming the live link
+  [✓] T018-16: retire-lens-link refuses a blank reason, an already-retired link, no such link and the last LIVE link (counted over live links, though the figure holds two rows)
+  [✓] T018-17: a warrant is looked for where its basis says and on word boundaries; each wrong place and each fragment is refused, and the right one lands
+PROPOSALS (add-lens-link): the groups identity_icf_map ties to ICF ['d110–d129', 'd110–d199', 'd115'] and needs ['A-AT']. Aids for your judgment, never a list: write a group the clause serves, leave out one it does not, add one no map proposes; a proposal is never written because it was proposed.
+  (none: no live map row ties a group to these codes; judge the groups the clause serves)
+  need A-AT: design_obligation: Work with assistive technology; programmatically-determinable structure, standard controls, no custom widgets without full semantics.; absorbs: screen readers, magnification, switch access, voice control, alternative keyboards
+  [✓] T018-18: study_participants is found in the graded study_population, and named_in_text accepts a SCOPED hit in the source's saved file and refuses an unscoped or missing one
+  [✓] T018-19: the same row in another lens code is refused naming add-lens-link; a different row for the same source is accepted
+  [✓] T018-20: a lens code that is not text is refused in words by both writers
+      T126 codes: reach d4452 (fixture row), need A-REACH, identity MOB, clearance d465, override BLIND
+  [✓] T126-01: a mounting-height code row is recorded with the reach ICF code, the reach need and the wheelchair-user identity by context, the words and the reason in two cells; the map's proposal is printed and returned, and the identity cell gathers the figure
+  [✓] T126-02: a knee-clearance code row is recorded with the clearance ICF code, the reach need and the wheelchair-user identity by context; the proposals are the live map's rows for the clearance code
+  [✓] T126-03: a protruding-object clause naming people who are blind or have low vision is written for that group by named_in_text with no default link, and the skill's guidance names the override
+  [✓] T126-04: basis context on a source below tier 4 is accepted, writing one figure and one context link
+  [✓] T126-05: context with a missing, blank or letterless reason is refused, and a reason beside any other basis is refused; nothing is written
+  [✓] T126-06: context words found nowhere, or only in a file saved for another source, are refused naming where it looked; words in the source's own saved scope clause and in its heading are accepted
+  [✓] T126-07: a code row with no lens flag is refused in the D-0182 words and writes nothing
+  [✓] T126-08: add-lens-link --basis context on a stored code figure holding only carried links is accepted, and retire-lens-link then retires the carried link
+  [✓] T126-09: replayed to its parent and migrated, extraction_lens_links keeps every row column for column with basis_reason NULL and its sequence floor, and v_live_lens_links returns the same live rows with basis_reason after basis_text (as the canonical view does)
+  [✓] T126-10: the skill holds the owner's warrant, the proposals and no sentence keeping the identity off the links
+  [✓] T126-11: an ICF-only code row whose map proposes a group is accepted with 'WARNING: maps propose', writes no identity, and the audit lists it in (i)
+  [✓] T126-12: the audit prints EXAMINED above 0, lists the omission, and not a figure with an identity link nor one whose every link is a heading
+  [✓] T126-13: a later map row proposing a group a stored figure lacks lists the figure in (iii), and the exit code does not change; once that map row is retired it proposes nothing and the figure leaves (iii)
+  [✓] T126-14: the proposals for a need alone are the groups its b/d access_need_icf rows reach, each naming the need
+  [✓] T126-15: a map row on a need's e-code proposes nothing for the need, though the same code given as an ICF code does
+  [✓] T126-16: a figure written with an identity link prints no WARNING
+  [✓] T126-17: a proposal through an ICF code with a parent in the registry names the parent beside it
+  [✓] T126-18: each need's own registry text is printed with the proposals
+  [✓] T126-19: an ICF-only figure of a source below tier 4 whose map proposes groups prints no WARNING and is not in (i)
+  [✓] T126-20: add-lens-link on an identity proposes from the ICF code already live on the figure, and returns the groups proposed and the identities written
+  [✓] T126-21: add-lens-link that leaves a code figure with ICF or need links, no identity and a proposal prints the WARNING, and an empty identities_written
+  [✓] T126-22: derive-extraction --lens-basis context --lens-basis-reason writes the derived row's link with its reason
+  [✓] T126-23: list (ii) names every live identity no live map row proposes, one with only a retired map row included
+  [✓] T126-24: a need row created after the figure's newest link, reaching an old map row, lists the figure in (iii)
+  [✓] T126-25: a code figure with an ICF link no map row reaches and no identity is not in (i), and prints no WARNING
+  [✓] T126-26: --identity ALL with basis context is refused by add-lens-link and add-extraction, naming OD-31
+  [✓] T126-27: a code figure whose only identity link is ALL is listed in (i)
+  [✓] T126-28: the audit's queue line equals the count of tier-4-and-above figures with no judged identity link other than ALL, and is above 0 (the stored carried links)
+  [✓] T126-29: a code figure carrying only the scope marker, given an ICF code the maps reach, is warned (the scope marker is no group), as is adding the marker to an ICF-only figure
+  [✓] T126-30: an ICF-only context link on a tier-4 source is accepted, warned and listed in (i)
+  [✓] T126-31: a later map row naming the scope marker proposes it to no writer and lists no figure in (iii)
+  [✓] T126-32: list (ii) names no deprecated identity
+  [✓] T126-33: add-lens-link on another basis replaces a figure's only context link in one call (retired 'superseded by judged link <id>'); a second context link on the code and a context link over a stated one are refused
+  [✓] T126-34: list (iv) names the figures that reach no group cell and those reached only through carried links, as their own query finds them
+  [✓] T126-35: a connection source beside a basis other than context, or naming no evidence source, is refused and writes nothing
+  [✓] T126-36: add-lens-link --connection-ref stores the source on the context link and reports it not thin; a context link written without one is reported thin
+  [✓] T126-37: add-extraction --lens-connection-ref stores the connection on the figure's context link
+  [✓] T126-38: a live identity_need_icf triple naming the figure's ICF code is printed among the proposals with its state, though pending
+  [✓] G01: relate-extraction refuses a confirms edge to a row a live proxy determination is governed by, naming it and retire-specification, and writes nothing
+  [✓] G02: --repoint refuses the same for a label edge
+  [✓] G03: the guard reads the governing role: a row the determination only EXCLUDED is not 'governed by' it, though it is linked
+  [✓] G04: amend-extraction refuses to regrade a row in a live determination's provenance, naming it
+  [✓] G04b: amend-extraction refuses a changed claimed_value or claimed_unit on a row in a live determination's provenance
+  [✓] G05: ...whatever part the row played: a row the determination only EXCLUDED is refused too, because regrading could promote it
+  [✓] G06: recording that a value was checked and is already right is not a regrading
+  [✓] G07: a row of a superseded source is never gathered, so regrading it is not refused
+  [✓] G08: the edge guard reads the governing role at the writer: a confirms edge to a row the determination only excluded is not refused for governing it
+  [✓] G09: ...and the proxy scope at the writer: a live determination that is NOT a proxy one reads no edges, so the edge is not refused
+  [✓] G10: while regrading is still refused for it (any live determination)
+  [✓] T017-B5: relate-extraction refuses a condition_on edge FROM a governing row of a live determination that has none yet, naming it and retire-specification, and (a real run, not a dry one) writes nothing
+  [✓] T017-B6: ...but the same edge from a condition row to that governing row is accepted
+  [✓] T017-B6b: ...and a governing row that already carries a condition_on edge may take another (it is already a branch, so the headline does not move)
+  [✓] T017-B6c: ...and only a condition_on edge is refused: an exceeds edge from a governing row is accepted
+  [✓] T017-B6d: relate-extraction refuses the reverse of an existing condition_on pair, naming the direction, and (a real run) writes nothing
+  [✓] G13: amend-source refuses a column the engine reads (jurisdiction) on a source a live determination rests on, naming it and the remedy
+  [✓] G14: ...also when the source is reached only through the extraction links (a source that measured or confirmed, never governed): the third junction
+  [✓] G15: ...and does not refuse a column the engine never reads (notes)
+  [✓] G16: amend-extraction refuses a comparator change under a live determination (the stored bounds were composed from it)
+  [✓] G17: ...but not a provenance column the engine never reads (extraction_status)
+  [✓] G18: supersede-source now refuses a source resting on a live determination only through the extraction links (the gap its docstring used to record)
+  [✓] G11: once the determination is retired no helper reports it, so neither guard fires
+  [✓] G12: and the remedy works: amend-extraction no longer refuses on that ground
+  [✓] T024-00: the probes exist: two owed codes the vocabulary refused, a real ledger heading, a meta code, an owed unsearched pair of a held country
+  [✓] T024-01: refuses an --approval-ref with no date
+  [✓] T024-02: ...one that is the heading of no ledger entry
+  [✓] T024-03: ...one found more than once
+  [✓] T024-04: ...one whose entry says nothing of the code
+  [✓] T024-05: ...and one whose entry names ANOTHER code than the one admitted
+  [✓] T024-06: ...and a delegated resolution, which is a model's and not the owner's words, even when it names the code
+  [✓] T024-06b: ...and an entry that is not the owner's (a session note), even when it names the code (_owner_approval)
+  [✓] T024-07: refuses a code already held
+  [✓] T024-08: refuses a country code that is not three letters (alpha-3)
+  [✓] T024-09: refuses a code that is not upper-case letters and digits, a letter first, with at most one dash followed by a subdivision
+  [✓] T024-10: refuses a dash in a country or meta code
+  [✓] T024-11: refuses a --kind outside the column's CHECK, naming the kinds
+  [✓] T024-12: refuses a parent on a row that is not sub-national
+  [✓] T024-13: refuses a sub-national row with no parent
+  [✓] T024-14: refuses a parent that is held but not a country, and one not held
+  [✓] T024-15: refuses a sub-national code that does not start '<parent>-'
+  [✓] T024-16: refuses a blank --session
+  [✓] T024-16b: refuses a blank --name (migration 169: a code alone does not say which jurisdiction)
+  [✓] T024-17: --dry-run reports the row and leaves the table as it was
+  [✓] T024-18: a missing --approval-ref is argparse's usage error (rc 2): the flag is required, so it can never be a REFUSING line
+  [✓] T024-19: the CLI reaches the verb: a real dated ledger entry that does not name the code is REFUSING, and nothing is written
+  [✓] T024-20: add-jurisdiction admits the probe as a country with the pointer stored and the session
+  [✓] T024-21: ...then check_jurisdiction accepts it and log-search --jurisdiction logs it
+  [✓] T024-22: ...and the code leaves jurisdictions_unreachable of coverage
+  [✓] T024-23: a search logged under a sub-national code raises pairs_searched by one and removes the pair from v_coverage_priority
+  [✓] T024-24: ...it appears under the country in v_coverage_jurisdiction, and _in_research_scope is true for the sub-national code
+  [✓] T024-25: amend-extraction --field jurisdiction accepts a held code
+  [✓] T024-26: ...and refuses a code not held
+  [✓] T024-27: the table's CHECKs refuse each malformed row and accept a well-formed sub-national one
+  [✓] T024-33: name-jurisdiction refuses a blank --name and writes nothing
+  [✓] T024-34: ...refuses a code base_jurisdictions does not hold
+  [✓] T024-35: ...refuses a row already named and leaves its name
+  [✓] T024-36: ...--dry-run reports the name and writes nothing
+  [✓] T024-37: ...the CLI fills a NULL name, trimmed
+  [✓] T024-38: the name_en CHECK refuses a blank or untrimmed name written any other way
+  [✓] T024-28: the audit passes the seed alone and a row whose pointer is found once and whose entry names the code
+  [✓] T024-29: ...flags a row that landed with a session and no admission_ref
+  [✓] T024-30: ...flags a pointer no ledger heading answers
+  [✓] T024-31: ...flags an entry that does not name the code
+  [✓] T024-32: ...and a pointer to a delegated resolution
+  [✓] T079-01: defer-reading lands through argparse; the view lists search, mining and reading, and an age window keeps the older rows and excludes the new reading
+  [✓] T079-06: the new reading row carries its reason, session, and ref and parameter as columns
+  [✓] T079-02: defer-reading refuses a blank reason, an unknown or superseded source, a retired or unknown parameter, a pair a full reading covers and a second standing deferral, naming each ground, a next action, and that nothing was written
+  [✓] T079-07: through argparse a refusal exits non-zero with stderr starting REFUSING:
+  [✓] T079-08: a partial reading, an uncovered pair of a partly read source and the whole source (NULL parameter) of a source with owed pairs are all deferrable
+  [✓] T079-17: a second standing whole-source deferral (NULL parameter) is refused like a second pair
+  [✓] T079-09: --dry-run writes nothing
+  [✓] T079-03: a partial reading does not discharge; a full reading of another parameter does not; a full reading of the pair does, and the deferral row stays as history
+  [✓] T079-10: a whole-source deferral is discharged by a full catalogue reading, not by a partial one or a full targeted one
+  [✓] T079-11: a deferral over a cell a full reading covers does not list, whatever its date (the date is no discharge rule: a later-dated deferral cannot outlive the reading, an earlier one cannot hide)
+  [✓] T079-12: a deferral on a source later superseded is its successor's, with its original date (and the successor cannot be deferred a second time); one on a parameter later retired no longer lists; both list again when the state is undone
+  [✓] T079-04: a mining deferral lists once; a pass without --discharge-deferral leaves it listed; log-mining --discharge-deferral takes it out, with the source's status 'mined'
+  [✓] T079-13: the source's citation_mining_status 'mined' does not take a mining deferral out of the view: only clearing the row's own deferred_reason (--discharge-deferral) does
+  [✓] T079-21: a mining deferral under slug A still lists after an unrelated pass for slug B sets the source to 'mined', and the pass's reply says the deferral still stands
+  [✓] T079-16: a deferred mining row whose ref is no evidence_sources row (a lead anchor) lists, dated from its row
+NOTE: observation 2 ('ascending slopes') already adjudicated by ['session_2026-09-25-research-batch-20-audit-cluster-templer-fhwa']. Writing a second row -- the latest one is the standing judgment (T-074): this row now governs what an alias or a rename may rest on.
+NOTE: observation 2 ('ascending slopes') already adjudicated by ['session_2026-09-25-research-batch-20-audit-cluster-templer-fhwa', 'session_test-db-amend-writers']. Writing a second row -- the latest one is the standing judgment (T-074): this row now governs what an alias or a rename may rest on.
+  [✓] T079-05: an observation whose latest adjudication is DEFERRED lists with its source, surface form, rationale, date and session; a later adjudication of another outcome takes it out; a newer DEFERRED over an older outcome lists; 'DEFERRED' is in the column's CHECK
+NOTE: observation 2 ('ascending slopes') already adjudicated by ['session_2026-09-25-research-batch-20-audit-cluster-templer-fhwa', 'session_test-db-amend-writers', 'session_test-db-amend-writers']. Writing a second row -- the latest one is the standing judgment (T-074): this row now governs what an alias or a rename may rest on.
+  [✓] T079-18: an observation judged DEFERRED and then settled in the same minute does not list (the higher id governs, not the date)
+  [✓] T079-19: a deferred search naming no slug lists, with its parameter
+  [✓] T079-20: merge-parameter is not blocked by a reading deferral on the folded parameter: the rows are kept as history (no notes column to move them with)
+  [✓] T079-22: a whole-source deferral recorded in the minute of a full catalogue reading that predates a parameter lists (the ledger says that parameter is NOT-READ), and a second is refused
+  [✓] T079-23: a whole-source deferral followed by targeted full readings of every active parameter leaves the view, and the verb agrees (it refuses a second: no reading is owed)
+  [✓] T079-24: the verb accepts a deferral exactly when the view lists one for that cell, over a pair covered by a catalogue or a targeted reading, a pair read in part or not at all, a whole source with one parameter uncovered or none, and a blocked source
+  [✓] T079-25: a source the ledger reads BLOCKED is refused, naming the block and what to do, with nothing written
+  [✓] T079-26: a deferred mining row and a deferred search keep the date first recorded when their updated_at moves (an age that reset on a touch would hide an old obligation)
+  [✓] T079-27: a standing mining deferral on a source does not refuse its reading deferral (the two are different promises)
+  [✓] T079-28: defer-reading --dry-run through the CLI writes nothing
+  [✓] T079-29: a lower-case ref id is folded (dbcore.fold_ref) and the row is stored under the canonical id
+  [✓] T079-30: a blank session, an invisible-only reason, a multi-line reason and one over the stated limit are refused naming their ground; a reason at the limit passes
+  [✓] T079-14: the search and adjudication arms count what their tables hold, and no row is listed twice
+  [✓] T079-15: reading_deferrals is in dbcore.writable_tables (the capture path sees it)
+  [✓] T079-31: after a merge, a deferral on the folded parameter lists as the survivor's with its original date (and the survivor cannot be deferred again); a full reading the merge re-points onto the survivor discharges a deferral of its pair; the folded parameter cannot be deferred
+Section T083: set-parameter-kind (the kind and its warrant on an existing parameter, written once)
+  [✓] T083-01: set-parameter-kind (through argparse) writes the kind, the locator and the ref_id on an existing parameter, stamps updated_*, and leaves every other column unchanged
+  [✓] T083-02: the shared refusals fire through the new verb: an unknown kind (naming every kind and add-quantity-kind), no warrant, a URL with no page or clause, a non-http URL, no quote, a quote with no digit, U+200B in the page or the clause; nothing written
+  [✓] T083-03: a second call on the same parameter is refused (written once), naming the stored kind and its warrant, and the stored kind is unchanged
+  [✓] T083-04: a retired parameter is refused; a merged one names its survivor; a live determination and an open gate on the parameter are refused (SKIPPED-NO-FIXTURE where the copy holds none)
+      open-gate probe: parameter 3
+  [✓] T083-05: add-parameter and set-parameter-kind give the same kind and warrant refusals, word for word after the term label (one home, _kind_refusal)
+  [✓] T083-07: --dry-run reports the cells and writes nothing (the copy's bytes are unchanged)
+  [✓] T083-08: set-parameter-kind refuses a line of 0, a page holding only a no-break space beside a clause, and a URL with no host, each naming its own flag
+  [✓] T083-06: a clause and a line are written as given (no page)
+  [✓] T083-09: the dropped flag --quantity-kind-observation-id is refused by argparse (rc 2) on both verbs
+  [✓] T083-10: the quantity-kind CHECKs, on the committed copy and on a fresh replay of the parent with 161_quantity_kind_blank_set.sql applied: the legitimate shape is accepted and each hole refused (no quote, no page or clause, wholly blank by dbcore.blank_chars, an invisible character in the URL, page, clause or ref_id, a BLOB or text in a typed cell, a BLOB kind, a ref_id or a locator with no kind)
+  [✓] T083-12: 161_quantity_kind_blank_set.sql spells dbcore.blank_chars() (less U+0000) for the URL and every blank test, and db._kind_hidden_chars() for what a page, clause or ref_id may not carry anywhere
+  [✓] T083-13: set-parameter-kind refuses an invisible character in the URL and in the ref_id, naming each flag
+  [✓] T083-14: a quote that is only blank characters is refused as a missing warrant (naming the flags), not as a quote with no digit
+  [✓] T083-15: through argparse: the clause and the line reach the row (the line as an integer), the ref_id and the quote are stored without their surrounding blanks; a line that is not a number is refused by argparse (rc 2)
+PROPOSALS (add-extraction): the groups identity_icf_map ties to ICF [] and needs []. Aids for your judgment, never a list: write a group the clause serves, leave out one it does not, add one no map proposes; a proposal is never written because it was proposed.
+  (none: no live map row ties a group to these codes; judge the groups the clause serves)
+  [✓] T078-03: retire-extraction refuses a figure a live determination links, naming the determination and retire-specification
+  [✓] T078-01: retire-extraction RETIRES the figure in place: the row and its links stay, the three retired columns are set (the verb is reached through argparse, so an absent verb is red)
+  [✓] T078-04: the readers drop the retired figure: count_extractions falls by one, v_live_lens_links lists no link of it, gather_extraction_links grades it no more, and v_scan_ledger gives its pair the status it has with no figure
+  [✓] T078-02: retire-extraction refuses a blank reason, an unknown id and a figure already retired (the first reason stands); the trigger refuses an un-retire by raw UPDATE and the CHECK or migration 159's triggers refuse one column alone and a blank reason
+  [✓] T078-05: amend-extraction and relate-extraction (from or to the figure) refuse a retired figure, naming retire-extraction
+PROPOSALS (add-extraction): the groups identity_icf_map ties to ICF [] and needs []. Aids for your judgment, never a list: write a group the clause serves, leave out one it does not, add one no map proposes; a proposal is never written because it was proposed.
+  (none: no live map row ties a group to these codes; judge the groups the clause serves)
+  [✓] T078-06: the same reading is written again once its figure is retired (a wrong retirement is answered by a new figure); before the retirement add-extraction refused it as a copy
+  [✓] T078-07: gather_confirmers drops a confirmer whose confirmed figure is retired
+  [✓] T078-08: the engine's out-of-lens count falls by the retired figure
+  [✓] T078-09: cell-status lists a figure under judgment and drops it once retired
+  [✓] T078-10: cell-status reaches a search through the slug a live figure carries, and not through a retired one
+  [✓] T078-11: set-parameter-direction accepts a source's live figure and refuses once that figure is retired
+  [✓] T078-12: add-extraction's NOTE does not count a retired prior figure
+  [✓] T078-13: verified_scan_integrity examines two figures fewer once two figures it reads are retired
+  [✓] T078-14: research_dod R3 counts one uncited regulatory source fewer once its only figure is retired
+  [✓] T078-15: adjudication_integrity counts live figures (two fewer after two retirements)
+  [✓] T078-16: v_value_independence counts one root fewer once its figure is retired
+  [✓] T078-17: v_unregistered_roots drops a retired figure
+  [✓] T078-18: v_root_id_conflicts drops a conflict once one of its two figures is retired
+  [✓] T078-19: v_scan_ledger's EXTRACTED arm is earned by a live figure only: the pair returns to its reading status
+  [✓] T078-20: v_coverage_parameter_via_admission reaches a parameter through a live figure only
+  [✓] T078-21: test_db_integrity K02 accounts for live figures only (a retired figure of the parameter is not owed a link; the check names no defect of the fixture determination)
+  [✓] T078-22: test_db_integrity T018-05 asks a live lens link of live figures only
+  [✓] T078-23: amend-extraction refuses each retirement column (set only by retire-extraction)
+NOTE: REF-01133 already carries 1 extraction(s) for parameter 3 ([501]). Writing another — evidence to judgment is 1:N (D-0168), and a divergent reading is a contest (DR-2026-08-19 §7), not an error.
+PROPOSALS (add-extraction): the groups identity_icf_map ties to ICF [] and needs []. Aids for your judgment, never a list: write a group the clause serves, leave out one it does not, add one no map proposes; a proposal is never written because it was proposed.
+  (none: no live map row ties a group to these codes; judge the groups the clause serves)
+  [✓] T078-24: derive-extraction refuses a retired input, naming retire-extraction (red with the derived-input refusal alone removed: this fixture's warrant then fails first; T078-24b holds the edge writer's part)
+  [✓] T078-25: add-extraction refuses an edge to a retired figure (the shared edge writer)
+  [✓] T078-26: retire-extraction refuses a figure while any live figure holds a row edge to it, of every relation kind, naming the edge and the next act
+  [✓] T078-39: once the leaning figure is retired, the figure it leaned on can be retired
+  [✓] T078-27: add-lens-link refuses a retired figure, and retire-lens-link still refuses a retired figure's last live link (counted on the link table, not the view)
+  [✓] T078-28: raise-follow-up refuses a retired figure; the owner browser's open_follow_ups and extraction_follow_up_audit do not list a follow-up on one
+  [✓] T078-29: a blank reason of whitespace and zero-width characters is refused by retire-extraction and by migration 159's triggers, as are a session of whitespace, a retired_at not stamped YYYY-MM-DD HH:MM and any rewrite of a retired row; the legitimate shape passes
+  [✓] T078-30: migration 159 spells 154's whitespace set and dbcore.ZERO_WIDTH, and its stamp shape matches dbcore.now()
+  [✓] T078-31: relate-extraction --repoint refuses a retired figure at either end
+  [✓] T078-32: add-connection refuses a retired figure as a target
+  [✓] T078-33: request-translation refuses a retired figure
+  [✓] T078-34: record-translation refuses a request whose figure was retired after the request
+  [✓] T078-35: review-translation refuses a translation whose figure was retired
+  [✓] T078-36: db.py connections lists a live connection without its retired figure target
+  [✓] T078-37: translations --due-at does not owe a request on a retired figure
+  [✓] T078-38: amend-extraction --field comparator on a base is refused while a live derived figure uses it and accepted once that derived figure is retired
+  [✓] T078-40: migration 160 spells dbcore.blank_chars() (less U+0000) in both its session and its reason test
+  [✓] T078-41: the frozen-row trigger names every column of the table but the three retirement columns and the updated_* stamps (a later column fails this case until a migration adds it)
+  [✓] T078-42: migration 160's triggers refuse an impossible, future or BLOB retired_at, a session that is not a stem, a reason of any blank character, a re-stamp and any change to a retired row's value columns
+  [✓] T078-43: retire-extraction refuses the same blank reasons and a session that is not a stem
+  [✓] T078-44: a born-retired INSERT is refused when malformed and accepted when well formed (emit_batch_sql's capture of a figure added and retired in one batch)
+  [✓] T078-45: v_unregistered_roots' rootless arm drops a retired figure
+  [✓] T078-46: v_root_id_conflicts' root-spans-sources arm drops a conflict once one figure is retired
+  [✓] T078-47: _row_only_relations refuses when the CHECK it reads is absent, never returns nothing
+NOTE: REF-01133 already carries 22 extraction(s) for parameter 3 ([501, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 523, 524, 525, 527, 533, 534, 535]). Writing another — evidence to judgment is 1:N (D-0168), and a divergent reading is a contest (DR-2026-08-19 §7), not an error.
+PROPOSALS (add-extraction): the groups identity_icf_map ties to ICF [] and needs []. Aids for your judgment, never a list: write a group the clause serves, leave out one it does not, add one no map proposes; a proposal is never written because it was proposed.
+  (none: no live map row ties a group to these codes; judge the groups the clause serves)
+  [✓] T078-24b: derive-extraction with a holding warrant derives from live inputs and refuses a retired input (the edge writer refuses it when the derived-input refusal is removed)
+  [✓] T144-01: migration 162 spells dbcore.blank_chars() (less U+0000) in both its session and its pointer test
+  [✓] T144-02: close-gap with no --resolution-ref is refused naming the flag and what to give, and writes nothing
+  [✓] T144-03: close-gap refuses a pointer of blank characters only (dbcore.is_blank), and writes nothing
+  [✓] T144-04: close-gap refuses a ledger pointer whose quote is not found once, and a malformed ledger pointer
+  [✓] T144-05: close-gap refuses a session that is not a stem
+  [✓] T144-06: close-gap refuses an unknown gap id (it used to UPDATE nothing and report it closed)
+  [✓] T144-07: close-gap stamps status, resolved_at (dbcore.now()'s shape), the session, the kind and the stripped pointer in one UPDATE, stamps updated_by_session, and prints what it stored
+  [✓] T144-08: close-gap refuses a gap already closed, naming its first resolution, which stands, and the next act (amend-gap, or a new gap)
+  [✓] T144-09: close-gap refuses a gap closed with no resolution recorded, saying so
+  [✓] T144-10: an owner ruling closes a gap: a ledger pointer whose quote is found once is accepted
+  [✓] T144-11: on a fresh replay of the migration files, 162's CHECK and then 163's refuse provenance on an OPEN gap, every partial set, an impossible, early, seconds-bearing, hour-24 or BLOB stamp, a session that is not a stem or is a BLOB, a blank or BLOB pointer and a kind outside the CHECK; each accepts a well formed closing
+  [✓] T144-12: gap_mining_audit lists, as informational, a closed gap with no resolution, not one with it nor an open gap, and its count is the query's and the number of ids it lists
+  [✓] T144-13: emit_batch_sql captures a closing as one UPDATE carrying status and the four resolution cells
+  [✓] T144-14: a commit closes a gap only when it exists in this repository and is shaped as a sha
+  [✓] T144-15: with no git on the PATH a commit cannot be proved: refused, naming the next act, nothing written
+  [✓] T144-16: a closing from a session with no commit names its task: a task id with no file and a malformed one are refused, one with its file is accepted
+  [✓] T144-17: a duplicate names another gap that exists: itself and an absent gap are refused, another is accepted
+  [✓] T144-18: a reason is words: a sha, a task id, a gap id, a data migration path or a ledger pointer given as a reason is refused, naming the kind to use
+  [✓] T144-19: the status tail is refused when blank, invisible, not capital ASCII letters or not of the shape; every closing status in use has the shape
+  [✓] T144-20: a kind outside the CHECK is refused naming the kinds, and --help offers exactly the CHECK's kinds
+  [✓] T144-21: a second closer cannot write while the first holds its transaction; the first closing stands
+  [✓] T144-22: a closing read as open but closed before its UPDATE is refused by the guarded UPDATE, and nothing is written
+  [✓] T144-23: db.py gaps --closed lists closed gaps with the four resolution cells and no open gap; db.py gaps still lists only the open ones
+  [✓] PCA-13a: add-source refuses source_type 'code' at a research tier, naming the regulatory stratum
+  [✓] PCA-13b: a statute filed as a code is admitted, and a type move to a research tier is refused
+  [✓] PCA-13c: a source_type move to 'code' on a research-tier row is refused
+  [✓] PCA-24: add-source refuses a DOI-less work whose title (by its words) and year a live source holds, naming it and supersede-source; the same title in another year is admitted
+  [✓] PCA-55a: amend-source corrects lang_detected, stored in lang_jur_map's own spelling whatever case is typed; a language the map does not hold is refused
+  [✓] PCA-55b: evidence_sources.language, empty and a second home of a source's language, is dropped
+  [✓] PCA-55c: amend-source refuses to change a recorded language to another (it would switch off F10 and F11), naming correct-source and add-gap; a change of letter case only is accepted
+  [✓] PCA-13d: a scope move that would derive a research tier for a source_type 'code' row is refused
+  [✓] PCA-13e: insert_evidence_source called with no tier derives it, and refuses a code at a research tier
+
+======================================================================
+EXAMINED: 404 assertion(s)
+RESULTS: 404/404 tests passed
+======================================================================
+done

@@ -1312,15 +1312,14 @@ def run_checks(db_path):
                               .get("records") or [])}
         live = {(j, sn) for j, sn in conn.execute(
             "SELECT jurisdiction, standard_name FROM research_code_leads")}
-        # NORMALISE THE JURISDICTION SPELLING ON BOTH SIDES BEFORE COMPARING
-        # (2026-09-18). The archive is frozen and holds `GB`; the live table was
-        # normalised to `UK` because jurisdiction-philosophy.md rules GB rejected.
-        # Comparing raw pairs then reported 17 leads "lost" that had not moved at
-        # all -- only their spelling had. What this check is FOR, in its own words
-        # above, is "that nothing the restore recovered goes missing", and a
-        # rename loses nothing. The alternative -- rewriting `_archived/` to match
-        # a later ruling -- would falsify a frozen record to keep a check quiet.
-        _JUR_CANON = {"GB": "UK"}
+        # NORMALISE THE JURISDICTION SPELLING ON BOTH SIDES BEFORE COMPARING. The archive is frozen
+        # and holds the codes of its day (`GB`, two-letter); the live table holds alpha-3 (migration 179,
+        # OD-163). A rename loses nothing, and rewriting `_archived/` would falsify a frozen record, so
+        # the one-to-one map of that migration is applied to the archived side.
+        _m179 = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "migrations",
+                                  "179_country_codes_alpha3.sql"), encoding="utf-8").read()
+        _JUR_CANON = dict(_re.findall(r"\('([A-Z]{2})', '([A-Z]{3})', '", _m179))   # old -> alpha-3, one home
+        _JUR_CANON["GB"] = _JUR_CANON["UK"]                                          # the archive's spelling of the UK
         _norm = lambda pair: (_JUR_CANON.get(pair[0], pair[0]), pair[1])
         lost = sorted({_norm(p) for p in archived} - {_norm(p) for p in live})
         n_db = conn.execute("SELECT COUNT(*) FROM research_code_leads").fetchone()[0]
