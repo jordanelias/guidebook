@@ -1,0 +1,529 @@
+{
+  "id" : "02045f6c-46eb-4887-98d2-f272bae0b974",
+  "uuid" : "02045f6c-46eb-4887-98d2-f272bae0b974",
+  "name" : "The impact of microscale street elements on active transport of mobility-restricted individuals: A systematic review",
+  "handle" : "20.500.14742/220379",
+  "metadata" : {
+    "cris.lastimport.scopus" : [ {
+      "value" : "2026-12-11T02:09:04Z",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "cris.lastimport.wos" : [ {
+      "value" : "2026-12-01T02:20:43Z",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "dc.contributor.institution" : [ {
+      "value" : "University of Zurich",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "dc.date.accessioned" : [ {
+      "value" : "2024-07-12T14:43:44Z",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "dc.date.available" : [ {
+      "value" : "2024-07-12T14:43:44Z",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "dc.date.issued" : [ {
+      "value" : "2024-09-01",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "dc.description.abstract" : [ {
+      "value" : "Background\nEnsuring adequate spatial accessibility to diverse facilities is essential to shaping sustainable, inclusive cities and increasing the well-being of citizens. However, mobility-restricted individuals are found to have lower spatial accessibility in urban areas due to contextual factors, such as physical barriers. Most accessibility assessments focus on the general population and use the road network, due to the lack of data on how contextual factors influence different individuals and lack of geographical data representing pedestrian infrastructure or accessibility features.\n\nMethods\nWe searched three databases: Scopus, Web of Science and PubMed. After filtering for eligibility, we examined the remaining 20 studies to understand the perceptions mobility-restricted individuals (i.e., mobility-impaired, visually impaired, or older adults) have of microscale street elements present in urban environments. Data regarding target population groups, data collection methods used and mentioned street elements were extracted.\n\nResults\nThe included works tend to focus on a single population group, and disregard within-group differences regarding mobility capacities. Qualitative methods, such as interviews, focus groups and questionnaires, are most frequently used to investigate individual perceptions. To a great extent, individuals perceive microscale street elements differently depending on their mobility capacities. Even if partial overlap exists between population groups, when considering the frequency with which the street elements were mentioned, the impact on their individual accessibility may differ drastically. Certain street elements were highlighted, which can have a twofold effect, acting as barriers for some individuals and facilitators for others.\n\nConclusion\nThe results show that contradicting needs stemming from between- and within-group heterogeneities, together with the highly contextual character of spatial accessibility, pose extensive challenges for designing a barrier-free space for everyone. The results of this review provide a basis for urban planners and policymakers to design the urban infrastructure from a more inclusive perspective, based on comprehensive knowledge.",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "dc.identifier.doi" : [ {
+      "value" : "10.1016/j.jth.2024.101842",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "dc.identifier.issn" : [ {
+      "value" : "2214-1405",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "dc.identifier.scopus" : [ {
+      "value" : "2-s2.0-85197560452",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "dc.identifier.uri" : [ {
+      "value" : "https://www.zora.uzh.ch/handle/20.500.14742/220379",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "dc.identifier.wos" : [ {
+      "value" : "001347657700001",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "dc.language.iso" : [ {
+      "value" : "eng",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "dc.subject.ddc" : [ {
+      "value" : "910 Geography & travel",
+      "language" : null,
+      "authority" : "dewey:ddc910",
+      "confidence" : 600,
+      "place" : 0
+    } ],
+    "dc.title" : [ {
+      "value" : "The impact of microscale street elements on active transport of mobility-restricted individuals: A systematic review",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "dc.type" : [ {
+      "value" : "article",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "dcterms.accessRights" : [ {
+      "value" : "info:eu-repo/semantics/openAccess",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "dcterms.bibliographicCitation.journaltitle" : [ {
+      "value" : "Journal of Transport & Health",
+      "language" : null,
+      "authority" : "6c6a9bbd-5864-4565-9d05-c069d6c8f128",
+      "confidence" : 600,
+      "place" : 0
+    } ],
+    "dcterms.bibliographicCitation.originalpublishername" : [ {
+      "value" : "Elsevier",
+      "language" : null,
+      "authority" : "404b8c85-a325-445e-82ef-4f4724f4b7db",
+      "confidence" : 600,
+      "place" : 0
+    } ],
+    "dcterms.bibliographicCitation.pagestart" : [ {
+      "value" : "101842",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "dcterms.bibliographicCitation.volume" : [ {
+      "value" : "38",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "dspace.entity.type" : [ {
+      "value" : "Publication",
+      "language" : "en",
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "uzh.contributor.affiliation" : [ {
+      "value" : "University of Zurich",
+      "language" : null,
+      "authority" : "will be referenced::ROR-ID::https://ror.org/02crff812",
+      "confidence" : -1,
+      "place" : 0
+    }, {
+      "value" : "University of Zurich",
+      "language" : null,
+      "authority" : "will be referenced::ROR-ID::https://ror.org/02crff812",
+      "confidence" : -1,
+      "place" : 1
+    }, {
+      "value" : "University of Zurich",
+      "language" : null,
+      "authority" : "will be referenced::ROR-ID::https://ror.org/02crff812",
+      "confidence" : -1,
+      "place" : 2
+    } ],
+    "uzh.contributor.author" : [ {
+      "value" : "Georgescu, Alexandra-Ioana",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    }, {
+      "value" : "Allahbakhshi, Hoda",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 1
+    }, {
+      "value" : "Weibel, Robert",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 2
+    } ],
+    "uzh.contributor.correspondence" : [ {
+      "value" : "Yes",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    }, {
+      "value" : "No",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 1
+    }, {
+      "value" : "No",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 2
+    } ],
+    "uzh.document.availability" : [ {
+      "value" : "published_version",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "uzh.eprint.datestamp" : [ {
+      "value" : "2024-07-12 14:43:44",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "uzh.eprint.lastmod" : [ {
+      "value" : "2025-07-30 01:36:39",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "uzh.eprint.statusChange" : [ {
+      "value" : "2024-07-12 14:43:44",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "uzh.funder.name" : [ {
+      "value" : "Universität Zürich",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "uzh.harvester.eth" : [ {
+      "value" : "Yes",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "uzh.harvester.nb" : [ {
+      "value" : "No",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "uzh.identifier.doi" : [ {
+      "value" : "10.5167/uzh-261026",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "uzh.jdb.eprintsId" : [ {
+      "value" : "39902",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "uzh.oastatus.unpaywall" : [ {
+      "value" : "hybrid",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "uzh.oastatus.zora" : [ {
+      "value" : "Hybrid",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "uzh.oatransformation.contract" : [ {
+      "value" : "TRUE",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "uzh.oatransformation.contractDate" : [ {
+      "value" : "01.01.2024-31.12.2024",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "uzh.oatransformation.contractID" : [ {
+      "value" : "Elsevier2024",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "uzh.oatransformation.contractName" : [ {
+      "value" : "ScienceDirect",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "uzh.oatransformation.contractURL" : [ {
+      "value" : "",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "uzh.publication.citation" : [ {
+      "value" : "Georgescu, A.-I., Allahbakhshi, H., & Weibel, R. (2024). The impact of microscale street elements on active transport of mobility-restricted individuals: A systematic review. Journal of Transport & Health, 38, 101842. https://doi.org/10.1016/j.jth.2024.101842\n",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "uzh.publication.originalwork" : [ {
+      "value" : "original",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "uzh.publication.publishedStatus" : [ {
+      "value" : "final",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "uzh.scopus.cluster" : [ {
+      "value" : "2-s2.0-85197560452",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "uzh.scopus.datestamp" : [ {
+      "value" : "2026-12-11T02:09:04Z",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "uzh.scopus.impact" : [ {
+      "value" : "10",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "uzh.scopus.subjects" : [ {
+      "value" : "Safety, Risk, Reliability and Quality",
+      "language" : null,
+      "authority" : "scopus:scopus2213",
+      "confidence" : 600,
+      "place" : 0
+    }, {
+      "value" : "Transportation",
+      "language" : null,
+      "authority" : "scopus:scopus3313",
+      "confidence" : 600,
+      "place" : 1
+    }, {
+      "value" : "Pollution",
+      "language" : null,
+      "authority" : "scopus:scopus2310",
+      "confidence" : 600,
+      "place" : 2
+    }, {
+      "value" : "Safety Research",
+      "language" : null,
+      "authority" : "scopus:scopus3311",
+      "confidence" : 600,
+      "place" : 3
+    }, {
+      "value" : "Health Policy",
+      "language" : null,
+      "authority" : "scopus:scopus2719",
+      "confidence" : 600,
+      "place" : 4
+    }, {
+      "value" : "Public Health, Environmental and Occupational Health",
+      "language" : null,
+      "authority" : "scopus:scopus2739",
+      "confidence" : 600,
+      "place" : 5
+    } ],
+    "uzh.workflow.doaj" : [ {
+      "value" : "FALSE",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "uzh.workflow.eprintid" : [ {
+      "value" : "261026",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "uzh.workflow.fulltextStatus" : [ {
+      "value" : "public",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "uzh.workflow.revisions" : [ {
+      "value" : "30",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "uzh.workflow.rightsCheck" : [ {
+      "value" : "keininfo",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "uzh.workflow.source" : [ {
+      "value" : "Crossref:10.1016/j.jth.2024.101842",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "uzh.workflow.status" : [ {
+      "value" : "archive",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "uzh.wos.cluster" : [ {
+      "value" : "001347657700001",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "uzh.wos.datestamp" : [ {
+      "value" : "2026-12-01T02:20:43.265871694Z",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "uzh.wos.impact" : [ {
+      "value" : "10",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ]
+  },
+  "inArchive" : true,
+  "discoverable" : true,
+  "withdrawn" : false,
+  "lastModified" : "2026-04-03T11:14:23.409+00:00",
+  "entityType" : "Publication",
+  "hasContactEmail" : true,
+  "type" : "item",
+  "uniqueType" : "core.item",
+  "_links" : {
+    "accessStatus" : {
+      "href" : "https://www.zora.uzh.ch/server/api/core/items/02045f6c-46eb-4887-98d2-f272bae0b974/accessStatus"
+    },
+    "bundles" : {
+      "href" : "https://www.zora.uzh.ch/server/api/core/items/02045f6c-46eb-4887-98d2-f272bae0b974/bundles"
+    },
+    "identifiers" : {
+      "href" : "https://www.zora.uzh.ch/server/api/core/items/02045f6c-46eb-4887-98d2-f272bae0b974/identifiers"
+    },
+    "mappedCollections" : {
+      "href" : "https://www.zora.uzh.ch/server/api/core/items/02045f6c-46eb-4887-98d2-f272bae0b974/mappedCollections"
+    },
+    "owningCollection" : {
+      "href" : "https://www.zora.uzh.ch/server/api/core/items/02045f6c-46eb-4887-98d2-f272bae0b974/owningCollection"
+    },
+    "relationships" : {
+      "href" : "https://www.zora.uzh.ch/server/api/core/items/02045f6c-46eb-4887-98d2-f272bae0b974/relationships"
+    },
+    "version" : {
+      "href" : "https://www.zora.uzh.ch/server/api/core/items/02045f6c-46eb-4887-98d2-f272bae0b974/version"
+    },
+    "templateItemOf" : {
+      "href" : "https://www.zora.uzh.ch/server/api/core/items/02045f6c-46eb-4887-98d2-f272bae0b974/templateItemOf"
+    },
+    "metrics" : {
+      "href" : "https://www.zora.uzh.ch/server/api/core/items/02045f6c-46eb-4887-98d2-f272bae0b974/metrics"
+    },
+    "thumbnail" : {
+      "href" : "https://www.zora.uzh.ch/server/api/core/items/02045f6c-46eb-4887-98d2-f272bae0b974/thumbnail"
+    },
+    "submitter" : {
+      "href" : "https://www.zora.uzh.ch/server/api/core/items/02045f6c-46eb-4887-98d2-f272bae0b974/submitter"
+    },
+    "export-types" : {
+      "href" : "https://www.zora.uzh.ch/server/api/core/items/02045f6c-46eb-4887-98d2-f272bae0b974/export-types"
+    },
+    "self" : {
+      "href" : "https://www.zora.uzh.ch/server/api/core/items/02045f6c-46eb-4887-98d2-f272bae0b974"
+    }
+  }
+}
