@@ -1,0 +1,392 @@
+
+ pmc HERD HERD 464 sageopen 101537529 HER Herd 1937-5867 2167-5112 pmc-is-collection-domain yes pmc-collection-title Sage Choice PMC12715023 PMC12715023.1 12715023 12715023 41131003 10.1177/19375867251373096 10.1177_19375867251373096 1 Literature Reviews Systematic Literature Review: Indoor Lighting and Color Effects on Persons With ASD https://orcid.org/0000-0002-0382-9899 Zaikina Veronika PhD 1 https://orcid.org/0000-0002-4045-0909 Thorud Hanne-Mari Schiøtz PhD 1 Rustad Susanne Færdi MSc 1 https://orcid.org/0000-0001-7532-442X Falkenberg Helle Kristine PhD 1 
+ 1 Faculty of Health and Social Sciences, Department of Optometry, 11310 Radiography and Lighting Design, University of South-Eastern Norway , Kongsberg, Norway Veronika Zaikina, Faculty of Health and Social Sciences, Department of Optometry, Radiography and Lighting Design, University of South-Eastern Norway, Postboks 4, 3199 Borre, Kongsberg, Norway. 
+Email: veronika.zaikina@usn.no 
+ 23 10 2025 1 2026 19 1 502758 224 236 19 12 2025 20 12 2025 24 09 2026 © The Author(s) 2025 2025 SAGE Publications https://creativecommons.org/licenses/by/4.0/ This article is distributed under the terms of the Creative Commons Attribution 4.0 License ( https://creativecommons.org/licenses/by/4.0/ ) which permits any use, reproduction and distribution of the work without further permission provided the original work is attributed as specified on the SAGE and Open Access page ( https://us.sagepub.com/en-us/nam/open-access-at-sage ). 
+ lighting design autism color inclusive environment interior design pmc-status-qastatus 0 pmc-status-live yes pmc-status-embargo no pmc-status-released yes pmc-prop-open-access yes pmc-prop-olf no pmc-prop-manuscript no pmc-prop-legally-suppressed no pmc-prop-has-pdf yes pmc-prop-has-supplement yes pmc-prop-pdf-only no pmc-prop-suppress-copyright no pmc-prop-is-real-version no pmc-prop-is-scanned-article no pmc-prop-preprint no pmc-prop-in-epmc yes pmc-license-ref CC BY typesetter ts19 
+Clouse et al., 2020 ; Steele & Ahrentzen, 2015 ). Persons with ASD along with their families, educators, and caregivers, face unique challenges in navigating everyday environments, such as their homes, schools or workplaces. The Act on Equality and Prohibition of Discrimination ( Lov om likestilling og forbud mot diskriminering, LOV-2017-06-16-51 ) anchored in European and international legislation ( European Commission, 2019 ; United Nations, 2008 ), requires universal design for all public and private facilities. However, these legislative requirements often fail to sufficiently specify the needs of individuals with cognitive and sensory impairments, including those with ASD ( Smedslund et al., 2023 ). National guidelines on lighting and color design for neurodiverse population varies considerably across countries, and there is no single, unified approach. Some countries, however, appear to be at the forefront of this development. For instance, the British Standards includes specific guidance on lighting and color for neurodiversity in the built environment ( British Standards Institution, 2022 ). Similarly, International WELL Building Standard incorporates criteria addressing lighting, mental health, and cognitive well-being ( International WELL Building Institute, 2024 ). The recommendations they provide are broad and open to interpretation. As such, they may not fully address the practical challenges designers face when attempting to apply them in real-world contexts ( Dobstaff, 2024 ; Guo et al., 2024 ; Metz, 2021 ). This shortcoming, compounded by limited awareness and knowledge among designers, frequently results in environments that are not fully accessible, safe, or comfortable, causing unnecessary exclusion for this population. Thus, there remains a pressing need for more comprehensive, evidence-based guidelines on inclusive design addressing a broader spectrum of user needs and disabilities.
+ASD describes a range of neurodevelopmental conditions with complex causes ( American Psychiatric Association, 2013 ; Weidle, 2024 ). The current ICD-11 diagnostic system uses ASD as an umbrella term ( World Health Organization, 2022 ). The ASD term “spectrum” refers to the wide variation in the presentation and severity of core characteristics—particularly difficulties with social interaction and communication, and restricted or repetitive patterns of behavior, interests, or activities ( American Psychiatric Association, 2013 ; Weidle, 2024 ; World Health Organization, 2022 ). While it is not part of the diagnostic criteria, cognitive and language abilities can also vary greatly in persons with ASD. For example, some individuals have co-occurring intellectual disabilities, while others may have average or above-average intelligence ( Hulme & Snowling, 2009 ; Næss & Karlsen, 2022 ). Persons with ASD may also have additional diagnoses, such as attention deficit hyperactivity disorder (ADHD), depressive disorder, anxiety disorder and/or obsessive-compulsive disorder ( BMJ Group, 2023 ; Helsenorge, 2023 ). This review employs the generic term ASD.
+The global median prevalence of ASD is 65 per 10,000 ( Zeidan et al., 2022 ). In Norway, approximately 70 per 10,000 children are diagnosed with ASD, with a notable difference between boys (110 per 10,000) and girls (30 per 10,000) ( Folkehelseinstituttet, 2019 ). Since 2012 the prevalence of ASD has increased throughout the world, including Norway ( Augustyn, 2024 ; Surén et al., 2019 ; Zeidan et al., 2022 ).
+A significant area of interest in ASD research involves sensory processing differences, as many with ASD exhibit atypical responses to sensory stimuli—commonly referred to as hyper-responsiveness (over-sensitivity) and hyporesponsiveness (under-sensitivity) ( Ashburner et al., 2008 ; Helsenorge, 2023 ; Marco et al., 2011 ). These responses can vary across different sensory modalities including visual input such as light and color. Importantly, the degree and type of sensory responsiveness is highly individual and can fluctuate depending on context, emotional state, or environmental conditions ( Robertson & Baron-Cohen, 2017 ; Tavassoli et al., 2014 ). Furthermore, sensory processing in ASD is not static; it can be situational and circumstantial, shaped by behavioral patterns and rituals commonly observed in ASD, as well as changes in the surrounding environment. This variability makes sensory design for ASD particularly complex, as no single approach suits all individuals ( Ben-Sasson et al., 2009 ).
+Visual processing anomalies are a well-documented aspect of ASD often leading to difficulties with color perception, visual attention, and motion perception ( Evers et al., 2014 ; Little, 2018 ). These can affect interaction with, and interpretation of, their surroundings, making the design of their living and learning environments even more critical. Importantly, visual stimuli often interact with other sensory modalities such as auditory or tactile modalities, intensifying or complicating individual responses. Understanding and addressing these sensory challenges is crucial especially in living and learning environments for persons with ASD ( Tola et al., 2021 ).
+Recent research underscores the significance of interior modifications in supporting persons with ASD to achieve independent living ( Narenthiran et al., 2022 ; Wohofsky et al., 2023 ; Zaniboni & Toftum, 2023 ). A comparative study on environmental quality parameters highlighted acoustics as a critical factor, with lighting also identified as particularly significant for influencing ASD accommodations ( Zaniboni & Toftum, 2023 ). The physical environment thus plays a crucial role in supporting sensory and behavioral needs.
+We identified two literature studies on the built environment tailored for autistic persons, published in 2016 and 2022, respectively ( Black et al., 2022 ; Martin, 2016 ). These two articles’ findings covered a range of topics, including lighting and color, among others. A closer examination found major limitations due to lack of the critical appraisal of the studies included in these reviews. Critical appraisal process (assessment of the risk of bias) helps to evaluate a status of the bias in design, conduct, and analysis of the study reviewed and therefore ensures quality of the data synthesized and reported ( Aromataris et al., 2024 ). Since a critical appraisal was not performed, the translation of the findings into practical design recommendations remains limited.
+The primary aim of our study was therefore to systematically review the existing literature on how indoor lighting and color affect persons with ASD and their caregivers, including a critical appraisal of the included studies. Specifically, it seeks to identify which light and color parameters can be directly utilized by designers and lighting specialists, and what objective numerical values can provide concrete guidelines to bridge the gap between explorative findings and practical application.
+Page et al. (2021 ).
+Supplemental Appendix A ). Supplemental Table 1 presents some specific English keywords employed in alignment with the PICO components.
+World Health Organization, 2022 ).
+The exclusion criteria were studies not meeting the inclusion criteria, those studies focusing exclusively on outdoor environments, and literature reviews or meta-analyses.
+Ouzzani et al., 2016 ), for additional automatic and manual duplicate removal (SR). Remaining articles were screened based on titles and abstracts by three independent reviewers (SR, HKF, and HMT). Subsequently, two authors (SR and VZ) independently assessed articles against inclusion criteria, with 13% also independently reviewed by a third author (HKF). After this screening, the full-text articles were independently evaluated by two authors according to eligibility criteria. At both the title/abstract and full-text review stages, any disagreements were reconciled through discussion until consensus among all authors. The process was systematically documented using the Transparent Reporting of Systematic Reviews and Meta-Analyses (PRISMA) flow diagram, as depicted in Figure 1 .
+ Figure 1. 
+PRISMA flow chart of inclusion of articles.
+Moola et al., 2017 ), JBI Critical Appraisal Checklist for Qualitative Research ( Lockwood et al., 2015 ), and Mixed Methods Appraisal Tool (MMAT) ( Hong et al., 2019 ). A guide ( Glasziou & Heneghan, 2009 ) was used to arrive at the study design.
+The traffic light approach was applied for evaluation of the risks of bias of the selected studies ( Higgins et al., 2023 ). This approach includes five domains for assessment risk of bias ( Supplemental Table 2 ). Questions from the selected checklists were sorted into these five domains (A1—Bias in selection of participants into the study, A2—Bias in classification of exposure, A3—Bias due to confounding, A4—Bias in measurement of outcome, and A5—Bias in the selection of the reported results; Supplemental Appendix B ) and colored according to their assessed level of bias: green (low risk), yellow (moderate risk), and red (high risk). Each domain was carefully analyzed, and the overall risk of bias for each study was determined by the consensus of the authors. This method allowed for a clear and organized presentation of the bias levels across different key areas and visually represented in a table format ( Supplemental Table 3 ) of our review.
+Figure 1 and Supplemental Table 2 ).
+Supplemental Table 3 shows the results of the risk of bias quality assessment ( Aromataris et al., 2024 ). Seven out of 11 papers had low to moderate risks of bias and were included in the final analysis of this review, while four studies were excluded due to significant methodological limitations and high risk of bias. Shareef and Farivarsadri (2019) was excluded due to ambiguous aims and methodological inconsistencies ( Shareef & Farivarsadri, 2019 ). Three other studies were also excluded due to high risk of bias ( McAllister & Maguire, 2012 ; Nagib & Williams, 2016 ; Whitehurst, 2006 ). Detailed risk of bias quality assessment and reasons for exclusion are presented in Supplemental Table 3 .
+The seven remaining studies included originated from five countries, predominantly the United Kingdom ( n  = 4) and the United States ( n  = 3), with representation from Egypt (1), India (1), Australia (1), and Canada (1). These studies, published between 2006 and 2022, employed descriptive research designs: qualitative ( n  = 4), cross-sectional ( n  = 3), and mixed methods approaches ( n  = 3).
+The total sample size across the studies was 2071 participants, predominantly parents, caregivers, teachers, and school staff. Participants also included autistic adults ( n  = 18), primary school students ( n  = 3), and professionals such as architects and occupational therapists ( n  = 15) with relevant experience. Questionnaires were the predominant data collection method ( n  = 7) followed by interviews ( n  = 4). Other methods included photo elicitation combined with “draw and talk” techniques ( n  = 1) and co-design involving scale-model building and computer-simulated environments ( n  = 1). Three studies specifically analyzed home or living environments, five examined classroom settings, and two did not specify the environments studied.
+Ashburner et al., 2008 ; Marco et al., 2011 ). Within the visual processing domain, predefined themes were outlined to explore individual responses to visual stimuli. Six themes were subsequently identified, linking lighting and color to “behavior,” “sensitivity,” and “preferences.” This thematic categorization offers a systematic overview of the varying influences that both lighting and color exert on individual responses of people with ASD across these domains.
+Supplemental Table 3 ) were included in further analysis.
+The identified categories/themes and the corresponding number of studies were as follows: sensitivity to lighting ( n  = 5), sensitivity to color ( n  = 4), lighting and behavior ( n  = 4), color and behavior ( n  = 3), lighting preferences ( n  = 5) and color preferences ( n  = 4), see Supplemental Table 4 . While these categories are interrelated and sometimes overlap in the original studies, efforts were made to report findings in the most appropriate category based on how the phenomenon was described in the source. In presenting our results, a clear distinction was made between sensitivity, behavioral response, and preferences. Sensitivity refers to involuntary, often physiological responses to lighting or color (e.g., discomfort and overstimulation). Behavioral response refers to observable changes in activity, mood, or functioning as a reaction to the lighting or color conditions, and preference denotes subjective choices or likes.
+Williams and Vouchilas (2013) found that sensitivity to light was perceived quite frequently among their respondents with the total sensitivity percentage (45.8%) being either very sensitive or somewhat sensitive to light. Parmar et al. (2021) found discomfort associated with bright, flickering, fluorescent “strip,” and “spot” lighting. Shabha and Gaines (2013) , identified intensity, light source, luminance, and windows as visual triggers, with light intensity having the strongest effect. Since no definitions for these terms, such as light intensity, were provided to the participants, the teachers’ perceptions of the terms could be different from those of design or building professionals. Gaines et al. (2014) specified fluorescent lighting, glare, brightness, flicker, and distracting windows as common sensory triggers. Among these factors, the source of lighting had the greatest impact. Nair et al. (2022) argued that flickering fluorescent lights should be avoided as they are a significant stressor, noting that subvisible flicker from these sources can cause agitation, eye strain, and headaches among children with ASD.
+Parmar et al. (2021) reported that alterations in lighting conditions, particularly reducing light levels, enhanced participants’ ability to function in artificially lit environments. Participants noted that intense or flickering visual stimuli could lead to fatigue or sleepiness. Nair et al. (2022) found that children often felt confused and had trouble perceiving surroundings in low light conditions. Neutral lighting was found to create a calming and soothing effect, helping to foster a more relaxing environment for them. Williams and Vouchilas (2013) described improved behavioral outcomes—such as calmer behavior, better sleep, reduced irritability, and fewer meltdowns—after lighting-related home modifications, occurring within 2 months of interventions. Gaines et al. (2014) further highlighted positive behavioral outcomes related specifically to incandescent lighting (rather than fluorescent sources), freestanding lamps instead of overhead lighting, and flexible lighting controls like dimming options.
+Gaines et al. (2014) report that over half of respondents favored natural light for alleviating visual triggers effectively. They expressed a preference for natural light over fluorescent lighting but noted that windows could also be a distraction for students with ASD ( Gaines et al., 2014 ). Mostafa (2008) recommends indirect natural lighting to minimize glare and distractions for hypersensitive individuals. Participants in the study by Williams and Vouchilas (2013) showed a clear preference for natural light, often using window treatments, including blackout curtains.
+Artificial lighting preferences consistently pointed toward user-friendly, adjustable solutions. Dimmable and indirect lighting options (e.g., overhead lighting that is not directly visible) are preferred. Nair et al. (2022) also emphasizes the need for lights to be equipped with control switches tailored to user-specific lighting needs. LED lights are preferred over fluorescent ones due to their superior performance and less disruptive nature.
+Specific preferred modifications included colored filters over fluorescent lights ( Gaines et al., 2014 ) and replacement of fluorescent lights with incandescent or dimmable alternatives ( Williams & Vouchilas, 2013 ). The method of “turning off all fluorescent lights” to rely on natural and incandescent light is also cited as beneficial.
+There is a preference for natural and warmer color temperatures. Natural daylight color temperatures were described as comforting and calming ( Parmar et al., 2021 ). Neutral-coloured lights are generally preferred for their less intrusive impact, as noted by Nair et al. (2022) .
+Shabha and Gaines (2013) and Gaines et al. (2014) found that fewer than 7% of survey participants identified color and tonal contrasts of primary (floors, walls, ceilings, and doors) and secondary surfaces (furniture) as major visual triggers. Williams and Vouchilas (2013) reported minimal sensitivity among their participants, with only 6.4% indicating heightened sensitivity. Nevertheless, some studies reported more distinct sensitivity to specific colors or combinations. Findings of Zazzi and Faragher (2018) showed that environments with intense colors (e.g., combinations of blue, red, and purple) can be distracting and uncomfortable. Gaines et al. (2014) noted that bright and intense color combinations were particularly triggering. Darker shades, as reported by Nair et al. (2022) , were linked to agitation and distress among autistic children. However, reactions varied significantly between individuals, highlighting the need for personalized color considerations.
+Gaines et al. (2014) observed positive outcomes from strategically placed colors within classrooms, noting reduced undesirable behaviors when visual markers (e.g., a red poster or yellow floor tape) clearly guided actions and organized space. In contrast, Williams and Vouchilas (2013) found minimal behavioral changes associated with color-based interventions. Shabha and Gaines (2013) revealed that 15% of the United States and 6% of the U.K. teachers recognized that certain colors or contrasts could adversely affect the behavior of students with ASD. This suggests that while color can be a useful tool in some cases, its effects are not universally beneficial and can sometimes be counterproductive, depending on the individual sensitivities.
+Zazzi and Faragher (2018) , interviews with three autistic children underscored a preference for calming colors in classroom settings, specifically shades of brown and white. This was similar to the findings of Gaines et al. (2014) , where both focus groups and individual teachers noted a preference among students with ASD for soft, natural colors like blue and green. One educator specifically noted the benefits of gentle blue and green tones compared to neutral palettes, suggesting their ability to reduce sensory overload ( Gaines et al., 2014 ). Nair et al. (2022) recommended pastel, muted, neutral shades as the most suitable, calming, and least distracting color choices.
+ Mostafa (2008) elaborated on the strategic application of colors in conjunction with lighting to cater to different sensory sensitivities. The study described the use of bright colors to stimulate individuals with hyposensitivity and neutral colors to provide a calming atmosphere for those with hypersensitivity. Additionally, warm colors were recommended to convey psychological warmth to individuals experiencing hypotactile sensitivity, indicating a nuanced understanding of how different color tones can meet diverse sensory needs.
+Parmar et al., 2021 ; Shabha & Gaines 2013 ). Shabha and Gaines (2013) suggested that differences in participant responses between the U.S. and U.K. groups might be attributed to regional variations in climate and the amount of daylight availability indoors. Importantly, Parmar et al. (2021) highlighted sleeping difficulties experienced during summer months was likely due to prolonged daylight hours. Another interesting finding was that the interaction of light and color could have positive effects (such as improved comfort and calmness) on autistic children ( Nair et al., 2022 ).
+Parmar et al. (2021) reported that lower light levels improved visual capacity for ASD persons, whereas Nair et al. (2022) found that low light levels hindered the ability to observe surroundings. These discrepancies are difficult to compare objectively due to the lack of light measurements and the subjective nature of light perception.
+Several positive behavioral improvements were also documented, such as the calming effects of neutral lighting ( Nair et al., 2022 ), the preference for incandescent lamps over fluorescent lights, and the use of freestanding lamps with dimmers ( Gaines et al., 2014 ). While these lighting improvements are practical to implement, recommendations regarding light levels and “neutral lighting” remain vague without specific, applicable guidelines.
+Key findings across the reviewed studies emphasize the importance of natural daylight as the primary source of illumination in spaces for autistic persons ( Gaines et al., 2014 ; Mostafa, 2008 ; Williams & Vouchilas, 2013 ). These preferences highlight the need for adaptable, personalized lighting designs to enhance both comfort and functionality, particularly in educational and therapeutic contexts. Additionally, strategic color choices in classroom settings were shown to potentially improve behavioral and educational outcomes, although these must be tailored due to the varying sensitivity among individuals with ASD.
+Our results align thematically with several findings from the literature reviews of Martin (2016) and Black et al. (2022) . Both studies highlighted the benefits of minimizing color variation in classroom interiors to support calmness, the use of covered windows or clerestory windows to minimize distractions, the combination of natural and electrical lighting, the necessity of controlling glare and overheating from direct sunlight, and the importance of individual lighting control and a range of task lighting options. However, a closer examination of Martin's (2016) review revealed notable methodological limitations. Of the 20 sources included, seven were secondary research papers. Among the remaining 13, only nine focused specifically on autism or ASD, and just three addressed lighting quality—with only one of these being a peer-reviewed study directly examining lighting and ASD ( McAllister, 2010 ; McAllister & Maguire, 2012 ). This limited the reliability of the conclusions drawn in that review. Black et al. (2022) reinforced previous findings, advocating for reduced light intensity to avoid hyperstimulation, the preference for dimmable and easily controllable lighting, and the use of daylight while restricting distracting views. They also recommended using clerestory windows, avoiding glare and direct sunlight, adjustable window shades, indirect lighting, and cove lighting. Despite these recommendations, the study also highlighted controversial conclusions, such as the avoidance of overhead lighting and the beneficial use of skylights. Although both reviews provide useful thematic insights, the absence of consistent, rigorous quality assessment limits the strength of their conclusions. While our current findings may thematically align with those reported earlier, this convergence likely reflects the recurring nature of certain design considerations across the field rather than a validation of methodological robustness.
+Our analysis revealed a gradual increase in published original research; however, most studies remain exploratory and observational. The consistent findings across previous and current studies demonstrated the reliability of the evidence but also revealed a lack of significant progress in the field. The persistent lack of practical, numeric guidelines significantly restricts designers’ ability to translate research into practice. Given that sensory experiences, behavioral reactions, and preferences for light and color vary significantly among individuals with ASD, future research should adopt more rigorous designs that group participants based on their sensory responsiveness such as hyper- or hyposensitivity. Rather than attempting to create universal or “one-size-fits-all” recommendations, research should focus on identifying distinct subgroups within the neurodiverse population. By systematically categorizing participants according to their sensory profiles and investigating their specific environmental responses, researchers can develop targeted, evidence-based lighting and color guidelines tailored more precisely to different sensory needs. Such an approach would also help to identify which design solutions might be suitable or unsuitable for both subgroups, highlighting strategies beneficial across sensory profiles or those consistently problematic for them. This would offer clearer and more practical guidance for designers and practitioners compared to generalized recommendations alone.
+Our results reflect a general neglect of lighting design for the neurodiverse population within the architectural and lighting design communities. Although the number of studies is slowly increasing, the absence of lighting experts in research teams hampers the development of sufficient evidence for proper lighting design. This contributes to the exclusion of neurodiverse individuals from public life and their right to access supportive and inclusive environments, including educational settings.
+An important yet often overlooked aspect in inclusive design is the interaction between lighting and color. Lighting significantly influences how colors are perceived ( Boyce, 2014 ), but this relationship was not systematically addressed in the reviewed studies, suggesting it is undervalued or overlooked by researchers. Since color recommendations cannot be effectively applied without considering the lighting context, designers should integrate lighting and color choices carefully to support sensory comfort. Future research should explicitly address this critical gap.
+Methodological limitations of the reviewed studies were evident. Many studies relied predominantly on qualitative surveys or interviews—without systematically documenting environmental variables (e.g., illuminance levels, correlated color temperature, and glare). Additionally, direct involvement of individuals with ASD in the research process was limited. Future studies must employ validated, rigorous methodologies, encompassing detailed environmental data collection and direct user involvement, to generate evidence-based, tailored environmental modifications for diverse sensory profiles.
+In conclusion, while the current body of research provides valuable insights (e.g., daylight preferences, flexible lighting controls, reduced glare, warmer colors, and tailored lighting solutions) significant gaps remain. Addressing these gaps through rigorous, precise, and methodologically robust research is essential to produce practically applicable guidelines that foster supportive environments for the neurodiverse population.
+Implications for Practice
+The research findings outlined in the article provide valuable insights into the effects of lighting and color on individuals with Autism Spectrum Disorder (ASD), suggesting several practical applications:
+Enhancing environments for sensory sensitivity through proper design solutions that help to minimize hypersensitivity triggers by for example avoiding bright, flickering, and fluorescent lights, which are known to cause discomfort and agitation; control of the light intensity; use of natural lighting to reduce sensory overload and others.
+Understanding that persons with ASD may require tailored lighting for their comfort and strategic use of color to mitigate behavioral issues.
+Educating designers and stakeholders in understanding the profound impact that lighting and color have on individuals with ASD, ensuring that environments are designed from the outset to accommodate these needs, potentially reducing the need for later modifications.
+sj-docx-1-her-10.1177_19375867251373096 - Supplemental material for Systematic Literature Review: Indoor Lighting and Color Effects on Persons With ASD
+sj-docx-2-her-10.1177_19375867251373096 - Supplemental material for Systematic Literature Review: Indoor Lighting and Color Effects on Persons With ASD
+Authors’ Contributions: The study conception and design, analysis and interpretation of results, and manuscript preparation were by SFR, VZ, HKF, and HMST; and data collection by SFR and VZ. All authors have read and agreed to the published version of the manuscript.
+Funding: The authors received no financial support for the research, authorship, and/or publication of this article.
+ORCID iDs: Veronika Zaikina https://orcid.org/0000-0002-0382-9899 
+Hanne-Mari Schiøtz Thorud https://orcid.org/0000-0002-4045-0909 
+Helle Kristine Falkenberg https://orcid.org/0000-0001-7532-442X 
+Supplemental Material: Supplemental material for this article is available online.
+ American Psychiatric Association 
+ . ( 2013 ). Diagnostic and statistical manual of mental disorders ( 5th ed ). American Psychiatric Publishing .
+ 10.1176/appi.books.9780890425596 
+. 
+ Aromataris E. 
+ Lockwood C. 
+ Porritt K. 
+ Pilla B. 
+ Jordan Z. 
+ 2024 ). JBI manual for evidence synthesis . JBI . 
+ Ashburner J. 
+ Ziviani J. 
+ Rodger S. 
+ ( 2008 ). Sensory processing and classroom emotional, behavioral, and educational outcomes in children with autism spectrum disorder . The American Journal of Occupational Therapy , 62 ( 5 ), 564 – 573 .
+ 10.5014/ajot.62.5.564 
+ 18826017 
+ Augustyn M. 
+ ( 2024 ). Autism spectrum disorder (ASD) in children and adolescents: Terminology, epidemiology, and pathogenesis. Retrieved 09.04.2025 from https://www.uptodate.com/contents/autism-spectrum-disorder-asd-in-children-and-adolescents-terminology-epidemiology-and-pathogenesis?search=ASD&source=search_result&selectedTitle=6%7E116&usage_type=default&display_rank=6#H9 
+ Ben-Sasson A. 
+ Hen L. 
+ Fluss R. 
+ Cermak S. A. 
+ Engel-Yeger B. 
+ Gal E. 
+ ( 2009 ). A meta-analysis of sensory modulation symptoms in individuals with autism spectrum disorders . Journal of Autism and Developmental Disorders , 39 ( 1 ), 1 – 11 .
+ 10.1007/s10803-008-0593-3 
+ 18512135 
+ Black M. H. 
+ McGarry S. 
+ Churchill L. 
+ D'Arcy E. 
+ Dalgleish J. 
+ Nash I. 
+ Jones A. 
+ Tse T. Y. 
+ Gibson J. 
+ Bolte S. 
+ Girdler S. 
+ ( 2022 ). Considerations of the built environment for autistic individuals: A review of the literature . Autism , 26 ( 8 ), 1904 – 1915 .
+ 10.1177/13623613221102753 
+ 35695710 
+ BMJ Group 
+ . ( 2023 ). Autism spectrum disorder. Retrieved 30.09.2024 from https://bestpractice.bmj.com/topics/en-gb/379?q=Autism%20spectrum%20disorder&c=suggested 
+ Boyce P. R. 
+ ( 2014 ). Human factors in lighting ( 3rd ed. ). CRC Press . 
+ British Standards Institution. ( 2022 ). Design for the mind – Neurodiversity and the built environment – Guide (PAS 6463:2022) . BSI Standards Limited. https://knowledge.bsigroup.com/products/design-for-the-mind-neurodiversity-and-the-built-environment-guide 
+ Institution British Standards 
+ . ( 2022 ). Design for the mind – Neurodiversity and the built environment – Guide (PAS 6463:2022) . BSI Standards Limited . 
+ https://knowledge.bsigroup.com/products/design-for-the-mind-neurodiversity-and-the-built-environment-guide 
+ Clouse J. R. 
+ Wood-Nartker J. 
+ Rice F. A. 
+ ( 2020 ). Designing beyond the Americans with disabilities act (ADA): Creating an autism-friendly vocational center . HERD: Health Environments Research & Design Journal , 13 ( 3 ), 215 – 229 .
+ 10.1177/1937586719888502 
+ 31884824 
+ Dobstaff M 
+ . ( 2024 ). Creating inclusive spaces by designing for neurodiversity . https://www.gensler.com/blog/creating-inclusivespaces-by-designing-for-neurodiversity 
+ European Commission 
+ . ( 2019 ). EN 17161:2019. Design for all—accessibility following a design for all approach in products, goods and services—extending the range of users . European Union . Retrieved from https://europa.eu 
+ Evers K. 
+ Panis S. 
+ Torfs K. 
+ Steyaert J. 
+ Noens I. 
+ Wagemans J. 
+ ( 2014 ). Disturbed interplay between mid- and high-level vision in ASD? Evidence from a contour identification task with everyday objects . Journal of Autism and Developmental Disorders , 44 ( 4 ), 801 – 815 .
+ 10.1007/s10803-013-1931-7 
+ 24037639 
+ Folkehelseinstituttet 
+ . ( 2019 ). Andelen barn med autisme aukar i Noreg, og det er store fylkesvise forskjellar. Retrieved 07.05.2024, from https://www.fhi.no/nyheter/2019/andelen-barn-med-autisme-aukar-i-noreg-og-det-er-store-fylkesvise-forskjell/ 
+ Gaines K. S. 
+ Curry Z. 
+ Shroyer J. 
+ Amor C. 
+ Lock R. H. 
+ ( 2014 ). The perceived effects of visual design and features on students with autism spectrum disorder . Journal of Architectural and Planning Research , 31 ( 4 ), 282 – 298 . http://www.jstor.org/stable/44113088 
+ Glasziou P. 
+ Heneghan C. 
+ ( 2009 ). A spotter’s guide to study designs . Evidence Based Medicine , 14 ( 2 ), 37 – 38 .
+ 10.1136/ebm.14.2.37-a 
+ 19332594 
+ Guo E. 
+ Brown C. 
+ Chung S. 
+ ( 2024 ). Mindful Design + Mindful People = Neuroinclusive Workplaces HKS , https://www.hksinc.com/our-news/articles/mindful-design-mindful-people-neuroinclusive-workplaces/ 
+ Helsenorge 
+ . ( 2023 ). Autisme. Retrieved 22.04.2024 from https://www.helsenorge.no/sykdom/utviklingsforstyrrelser/autisme/ 
+ Hewitt J 
+ . ( 2022 ). 
+Design for the Mind: Neurodiversity and the Built Environment: Guide
+ . British Standards Institution . 
+ Higgins J. 
+ Thomas J. 
+ Chandler J. 
+ Cumpston M. 
+ Li T. 
+ Page M. 
+ Welch V. 
+ ( 2023 ). Cochrane handbook for systematic reviews of interventions . Cochrane . 
+ www.training.cochrane.org/handbook 
+ 10.1002/14651858.ED000142 PMC10284251 31643080 
+ Hong Q. N. 
+ Pluye P. 
+ Fàbregues S. 
+ Bartlett G. 
+ Boardman F. 
+ Cargo M. 
+ Dagenais P. 
+ Gagnon M.-P. 
+ Griffiths F. 
+ Nicolau B. 
+ O’Cathain A. 
+ Rousseau M.-C. 
+ Vedel I. 
+ ( 2019 ). Improving the content validity of the mixed methods appraisal tool: A modified e-Delphi study . Journal of Clinical Epidemiology , 111 , 49 – 59.e41 .
+ 10.1016/j.jclinepi.2019.03.008 
+ 30905698 
+ Hulme C. 
+ Snowling M. J. 
+ ( 2009 ). Developmental disorders of language learning and cognition . 
+ International WELL Building Institute WELL V2 
+ (2024) . 
+ https://v2.wellcertified.com/en/wellv2/overview 
+ . 
+ Little J. A. 
+ ( 2018 ). Vision in children with autism spectrum disorder: A critical review . Clinical and Experimental Optometry , 101 ( 4 ), 504 – 513 .
+ 10.1111/cxo.12651 
+ 29323426 
+ Lockwood C. 
+ Munn Z. 
+ Porritt K. 
+ ( 2015 ). Qualitative research synthesis: Methodological guidance for systematic reviewers utilizing meta-aggregation . JBI Evidence Implementation , 13 ( 3 ), 179 – 187 .
+ 10.1097/xeb.0000000000000062 
+ 26262565 
+ Lov om likestilling og forbud mot diskriminering 
+ . ( LOV-2017-06-16-51 ). Retrieved from https://lovdata.no/lov/2017-06-16-51 
+ Marco E. J. 
+ Hinkley L. B. 
+ Hill S. S. 
+ Nagarajan S. S. 
+ ( 2011 ). Sensory processing in autism: A review of neurophysiologic findings . Pediatric Results , 69 ( 5 Pt 2 ), 48r – 54r .
+ 10.1203/PDR.0b013e3182130c54 
+ PMC3086654 21289533 
+ Martin C. S. 
+ ( 2016 ). Exploring the impact of the design of the physical classroom environment on young children with autism spectrum disorder (ASD) . Journal of Research in Special Educational Needs , 16 ( 4 ), 280 – 298 .
+ 10.1111/1471-3802.12092 
+ McAllister K. 
+ ( 2010 ). The ASD friendly classroom—design complexity, challenge & characteristics . Design Research Society International Conference , Montreal , Canada . 
+ McAllister K. 
+ Maguire B. 
+ ( 2012 ). Design considerations for the autism spectrum disorder-friendly key stage 1 classroom . Support for Learning , 27 ( 3 ), 103 – 112 .
+ 10.1111/j.1467-9604.2012.01525.x 
+ Metz G 
+ . ( 2021 ). Learning from biodiversity to support neurodiversity in the workplace . https://research.perkinswill.com/wpcontent/uploads/2022/06/2021-L1.pdf 
+ Moola S. 
+ Munn Z. 
+ Tufanaru C. 
+ Aromataris E. 
+ Sears K. 
+ Sfetcu R. 
+ Currie M. 
+ Lisy K. 
+ Qureshi R. 
+ Mattis P. 
+ Mu P. 
+ ( 2017 ). Chapter 7: Systematic reviews of etiology and risk . In E. Aromataris & Z. Munn (Eds.), JBI Reviewer's Manual (pp. 219 – 271 ). JBI . 
+ Mostafa M 
+ . ( 2008 ). An architecture for autism concepts of design intervention for the autistic user . Archnet-IJAR . International Journal of Architectural Research , 2 ( 1 ), 189 – 211 . 10.26687/archnet-ijar.v2i1.182 
+ Nagib W. 
+ Williams A. 
+ ( 2016 ). Toward an autism-friendly home environment . Housing Studies , 32 ( 2 ), 140 – 167 .
+ 10.1080/02673037.2016.1181719 
+ Nair A. S. 
+ Priya R. S. 
+ Rajagopal P. 
+ Pradeepa C. 
+ Senthil R. 
+ Dhanalakshmi S. 
+ Lai K. W. 
+ Wu X. 
+ Zuo X. 
+ ( 2022 ). A case study on the effect of light and colors in the built environment on autistic children's behavior . Front Psychiatry , 13 , 1042641 .
+ 10.3389/fpsyt.2022.1042641 
+ 36532166 
+ PMC9748440 
+ Narenthiran O. P. 
+ Torero J. 
+ Woodrow M. 
+ ( 2022 ). Inclusive design of workspaces: Mixed methods approach to understanding users . Sustainability , 14 ( 6 ), 3337.
+ 10.3390/su14063337 
+ Næss K.-A. B. 
+ Karlsen A. V. 
+ ( 2022 ). God kommunikasjon med ASK-brukere . Fagbokforlaget . 
+ Ouzzani M. 
+ Hammady H. 
+ Fedorowicz Z. 
+ Elmagarmid A. 
+ ( 2016 ). Rayyan—a web and mobile app for systematic reviews . Systematic Reviews , 5 ( 1 ), 210 .
+ 10.1186/s13643-016-0384-4 
+ 27919275 
+ PMC5139140 
+ Page M. J. 
+ McKenzie J. E. 
+ Bossuyt P. M. 
+ Boutron I. 
+ Hoffmann T. C. 
+ Mulrow C. D. 
+ Shamseer L. 
+ Tetzlaff J. M. 
+ Akl E. A. 
+ Brennan S. E. 
+ Chou R. 
+ Glanville J. 
+ Grimshaw J. M. 
+ Hróbjartsson A. 
+ Lalu M. M. 
+ Li T. 
+ Loder E. W. 
+ Mayo-Wilson E. 
+ McDonald S. 
+ Moher D. 
+ ( 2021 ). The PRISMA 2020 statement: An updated guideline for reporting systematic reviews . BMJ , 372 , n71 .
+ 10.1136/bmj.n71 
+ PMC8005924 33782057 
+ Parmar K. R. 
+ Porter C. S. 
+ Dickinson C. M. 
+ Pelham J. 
+ Baimbridge P. 
+ Gowen E. 
+ ( 2021 ). Visual sensory experiences from the viewpoint of autistic adults . Front Psychol , 12 , 633037 .
+ 10.3389/fpsyg.2021.633037 
+ 34168586 
+ PMC8217662 
+ Robertson C. E. 
+ Baron-Cohen S. 
+ ( 2017 ). Sensory perception in autism . Nature Reviews Neuroscience , 18 ( 11 ), 671 – 684 .
+ 10.1038/nrn.2017.112 
+ 28951611 
+ Shabha G. 
+ Gaines K. 
+ ( 2013 ). A comparative analysis of transatlantic design interventions for therapeutically enhanced learning environments – Texas vs West Midlands . Facilities , 31 ( 13/14 ), 634 – 658 .
+ 10.1108/f-02-2011-0017 
+ Shareef S. S. 
+ Farivarsadri G. 
+ ( 2019 ). The impact of colour and light on children with autism in interior spaces from an architectural point of view . International Journal of Arts and Technology , 11 ( 2 ), 153 – 164 .
+ 10.1504/ijart.2019.098847 
+ Smedslund G. 
+ Underland V. 
+ Berg R. C. 
+ ( 2023 ). Research on the significance of universal design in the physical environment for persons with mental or cognitive disability: A systematic literature search with categorization . O. f. h. Folkehelseinstituttet . 
+ Steele K. 
+ Ahrentzen S. 
+ ( 2015 ). At home with autism: Designing housing for the spectrum . Bristol University Press . 
+ Surén P. 
+ Havdahl A. 
+ Øyen A.-S. 
+ Schjølberg S. 
+ Reichborn-Kjennerud T. 
+ Magnus P. 
+ Johanne Landsjøåsen Bakken I. 
+ Stoltenberg C. 
+ ( 2019 ). Diagnostisering av autismespekterforstyrrelser hos barn i Noreg . 10.4045/tidsskr.18.0960 31592612 
+ Tavassoli T. 
+ Miller L. J. 
+ Schoen S. A. 
+ Nielsen D. M. 
+ Baron-Cohen S. 
+ ( 2014 ). Sensory over-responsivity in adults with autism spectrum conditions . Autism , 18 ( 4 ), 428 – 432 .
+ 10.1177/1362361313477246 
+ 24085741 
+ Tola G. 
+ Talu V. 
+ Congiu T. 
+ Bain P. 
+ Lindert J. 
+ ( 2021 ). Built environment design and people with autism spectrum disorder (ASD): A scoping review . International Journal of Environmental Research and Public Health , 18 ( 6 ), 3203 . 
+ https://www.mdpi.com/1660-4601/18/6/3203 
+ https://doi.org/10.3390/ijerph18063203 
+ 33808817 
+ 10.3390/ijerph18063203 PMC8003767 
+ United Nations 
+ . ( 2008 ). Convention on the rights of persons with disabilities (CRPD) (A/RES/61/106). Retrieved from https://social.desa.un.org/issues/disability/crpd/convention-on-the-rights-of-persons-with-disabilities-crpd 
+ Weidle B. 
+ ( 2024 ). autisme i Store medisinske leksikon på snl.no. Retrieved 22.04.2024, from https://sml.snl.no/autisme 
+ Whitehurst T. 
+ ( 2006 ). The impact of building design on children with autistic spectrum disorder . Good Autism Practice , 7 ( 1 ), 31 – 38 . 
+ Williams M. 
+ Vouchilas G. 
+ ( 2013 ). Residential design for families with children on the autism Spectrum . Journal of Family & Consumer Sciences , 105 ( 3 ), 33 – 43 .
+ 10.14307/JFCS105.3.9 
+ Wohofsky L. 
+ Marzi A. 
+ Bettarello F. 
+ Zaniboni L. 
+ Lattacher S. L. 
+ Limoncin P. 
+ Dordolin A. 
+ Dugaria S. 
+ Caniato M. 
+ Scavuzzo G. 
+ Gasparella A. 
+ Krainer D. 
+ ( 2023 ). Requirements of a supportive environment for people on the autism spectrum: A human-centered design story . Applied Sciences , 13 ( 3 ).
+ 10.3390/app13031899 
+ World Health Organization 
+ . ( 2022 ). International Classification of Diseases Eleventh Revision (ICD-11) . World Health Organization . 
+ Zaniboni L. 
+ Toftum J. 
+ ( 2023 ). Indoor environment perception of people with autism spectrum condition: A scoping review . Building and Environment , 243 ,
+ 10.1016/j.buildenv.2023.110545 
+ Zazzi H. 
+ Faragher R 
+ . ( 2018 ). ‘Visual clutter’ in the classroom: Voices of students with Autism Spectrum Disorder . International Journal of Developmental Disabilities , 64 ( 3 ), 212 – 224 . 10.1080/20473869.2018.1468619 34141308 
+ PMC8115453 
+ Zeidan J. 
+ Fombonne E. 
+ Scorah J. 
+ Ibrahim A. 
+ Durkin M. S. 
+ Saxena S. 
+ Yusuf A. 
+ Shih A. 
+ Elsabbagh M. 
+ ( 2022 ). Global prevalence of autism: A systematic review update . Autism Research , 15 ( 5 ), 778 – 790 .
+ 10.1002/aur.2696 
+ 35238171 
+ PMC9310578 
+ 

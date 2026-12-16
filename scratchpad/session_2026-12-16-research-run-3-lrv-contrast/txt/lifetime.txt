@@ -1,0 +1,1204 @@
+J Hous and the Built Environ (2018) 33:45–67
+https://doi.org/10.1007/s10901-017-9553-6
+
+ARTICLE
+
+
+
+Experiencing visual impairment in a lifetime home:
+an interpretative phenomenological inquiry
+
+Clı́ona Rooney1,2 • Karim Hadjri3 • Keith Mcallister4 •
+Máirı́n Rooney5 • Verity Faith1 • Cathy Craig6
+
+
+
+
+Received: 9 August 2015 / Accepted: 2 May 2017 / Published online: 19 May 2017
+ The Author(s) 2017. This article is an open access publication
+
+
+Abstract Lifetime home standards (LTHS) are a set of standards aimed at making homes
+more accessible. Previous research, however, indicates that LTHS do not adequately meet
+the needs of those with sensory impairments. Now, with visual impairment set to increase
+globally and acknowledging the recognised link between quality of dwelling and well-
+being, this article aims to examine the experiences of visually impaired people living in
+lifetime homes. The objectives are to investigate existing lifetime homes and to identify
+whether LTHS meet occupants’ needs. Qualitative semi-structured interviews were carried
+
+
+& Clı́ona Rooney
+  crooney21@qub.ac.uk
+    Karim Hadjri
+    k.hadjri@sheffield.ac.uk
+    Keith Mcallister
+    k.mcallister@qub.ac.uk
+    Máirı́n Rooney
+    mrooney@stangelas.nuigalway.ie
+    Verity Faith
+    vfaith02@qub.ac.uk
+    Cathy Craig
+    cathycraig@qub.ac.uk
+1
+    School of Planning, Architecture and Civil Engineering, Queen’s University Belfast, David Keir
+    Building, Stranmillis Road, Belfast UKBT9 5AG, UK
+2
+    Present Address: MUSSI, Iontas Building, Maynooth University, Co. Kildare, Ireland
+3
+    Sheffield School of Architecture, The University of Sheffield, Arts Tower, Western Bank,
+    Sheffield S10 2TN, UK
+4
+    School of Natural and Built Environment, Queen’s University Belfast, David Keir Building,
+    Stranmillis Road, Belfast UKBT9 5AG, UK
+5
+    St. Angela’s College (National University of Ireland Galway), Lough Gill, Sligo, Ireland
+6
+    School of Psychology, Queen’s University Belfast, David Keir Building, Stranmillis Road,
+    Belfast BT7 1NN, UK
+
+
+                                                                                               123
+46                                                                           C. Rooney et al.
+
+
+out with six visually impaired people living in homes designed to LTHS in Northern
+Ireland. Collected data was analysed using interpretative phenomenological analysis
+identifying three super-ordinate themes: (1) living with visual impairment; (2) design
+considerations and (3) coping strategies. A core theme of balance between psychological
+and physical needs emerged through interconnection of super-ordinate themes. Although
+there are benefits to living in lifetime homes, negative aspects are also apparent with
+occupants employing several coping strategies to overcome difficulties. Whilst residents
+experience negative emotions following visual impairment diagnoses, results suggest that
+occupants still regard their homes as key places of security and comfort in addition to then
+highlighting the need for greater consideration of specific individual needs within general
+guidelines.
+
+Keywords Ageing  Housing  Interpretative phenomenological analysis  Lifetime
+homes  Visual impairment
+
+
+
+
+1 Introduction
+
+World populations are becoming increasingly older with average life expectancy
+increasing by twenty years since 1950. This is now predicted to extend by another 10 years
+by 2050 (United Nations 2002). Walford and Kurek (2008) assert that population ageing is
+now the main demographic process in the European Union (EU) where numbers of people
+aged over 60 are rising by more than 2 million every year (Eurostat 2010). Similarly, in
+Northern Ireland (NI), the number of adults aged over 65 is forecasted to increase by
+63.5% between 2012 and 2032 (NISRA 2013). Furthermore in NI, the population of people
+aged over 85 is projected to increase by 19.6% between 2012 and 2017 (NISRA 2013).
+   With regard to visual impairment, older adults are most susceptible to eye disorders
+such as macular degeneration, cataract, glaucoma and diabetic retinopathy (Stuen and Faye
+2003).
+   In the UK, the numbers of blind and partially sighted people are expected to rise from
+1.79 million in 2010 to 4 million by 2050 with the population prevalence of visual
+impairment projected to rise from 3% in 2010 to 5.2% in 2050 (Access Economics 2009).
+NI Census, data show that 30,862 people declared themselves as blind or partially sighted
+(NIRSA 2013a, May). Proportionally, a greater percentage of older people are visually
+impaired than younger populations. For instance, 10% of people aged 25–44 are visually
+impaired compared to 59% of people aged 65 or older in NI (NIRSA 2013a, May).
+Additionally, Diabetes UK (2012) state that the percentage of people living with diabetes
+in NI has increased by 33% from 2007 to 2012. These statistics strongly suggest that in the
+future the numbers of visually impaired people will likely increase due to an ageing
+population coupled with conditions that contribute to sight loss.
+   When designing our built environment, it is important to consider the needs of a diverse
+population. However, twentieth century housing design mainly focused on able-bodied
+requirements (Imrie 1998). Architectural design standards met the needs of the ‘‘ideal’’ or
+average man and therefore atypical physique was not adequately represented (Gilson and
+DePoy 2011). As a response, LTHS were developed in the early 1990s by Joseph Rowntree
+Foundation (Lund 2011). They are based on the principle that homes should be accessible
+to everyone including older people, children and people with impairments (Irish Council
+
+
+123
+Experiencing visual impairment in a lifetime home: An…                                             47
+
+
+Table 1 Lifetime home standards (LTHS)
+Access
+1. Car Parking Widths
+2. Approach to dwelling from parking
+3. Approach to all entrances
+4. Entrances
+5. Communal stairs and lifts
+Inside the home
+6. Internal doorways and hallways
+7. Circulation space
+8. Entrance-level living space
+9. Potential for entrance-level bed-space
+10. Entrance-level WC and shower drainage
+11. WC and bathroom walls
+12. Stairs and potential for through-floor lift in dwellings
+13. Potential for fitting of hoists and bedroom/bathroom relationship
+14. Bathrooms
+Fixtures and fittings
+15. Glazing and window handle heights
+16. Location of service controls
+
+
+
+for Social Housing 2006). Lifetime homes offer flexibility and can be easily adapted to
+meet occupants’ changing needs throughout life. LTHS are a set of 16 design criteria and
+focus on three main areas (Table 1): ease of approach to a home; circulation within a home
+and approach to key facilities (Goodman 2011). They consider features such as level
+access, width of doorways, circulation spaces, provision for future adaptations, access to
+floors above and height of controls in the home.
+   Although Census data show that 64% of visually impaired people in NI live in owner
+occupied housing, in comparison with the overall population, they are disproportionately
+represented in social housing1 (Russell 2013). Twenty-two per cent of blind and partially
+sighted people are living in social housing including sheltered housing accommodation,
+compared to 12% of the overall population (Russell 2013; NIRSA 2013b, May). LTHS are
+now mandatory for all new social housing in NI. Although LTHS enable people to remain
+independent in their homes for longer (Hanson 2001), previous research suggests that
+LTHS focus more on the needs of those with physical impairment than the requirements of
+people with sensory impairment (Holland and Peace 2001; Imrie 2004b; Madigan and
+Milner 1999; Milner and Madigan 2004). Furthermore, studies indicate that building users
+should have greater input into creating and improving future design standards (Imrie 2006;
+Milner and Madigan 2004; Percival and Hanson 2005).
+   The quality of the home environment influences an occupant’s mental and physical
+wellbeing, although not always positively (Imrie 2004a; Iwarsson 2005; Jackson and
+Kochtitzky 2010; Jackson 2003; Werngren-Elgstrom et al. 2009). Home is many things; it
+is a container of wellbeing, a place of security, a space where social life, leisure and
+recreation take place (Bachelard 1964; Stretton 1976). It is also part of a self-identity, built
+
+1
+  Housing provided by government and non-profit groups to people on low incomes. There are over 44,000
+social housing units in Northern Ireland (Altair 2014).
+
+
+                                                                                          123
+48                                                                             C. Rooney et al.
+
+
+up over time around memories using many senses, including sight (De Botton 2006;
+Pallasmaa 2005). Cultural security, identity, relationships and mental capabilities are
+formed at home (Lewin 2001). Heidegger (1993) maintains that home is an integral part of
+human experience because individuals engage with it in everyday life. Therefore, taking
+the lived experiences of housing occupants into consideration is crucial when designing
+homes, especially as dissatisfaction can result if human needs or motivations behind home-
+making are ignored by designers (Zavei and Jusan 2012).
+    Imrie (2004a) asserts that many disabled people are not experiencing several of the
+concepts of an ideal home. This occurs as a result of poor floor plans alongside design
+conceptions that do not consider impairments. Likewise, descriptions of ‘‘ideal homes’’
+disregard elements of domestic life such as impairment, illness or disease (Chapman and
+Hockey 1999). Gilman (2002) believes that a home is a human institution and is therefore
+open to improvement. Besides, Imrie (2004a) notes that, whilst houses may offer elements
+of an ideal home at a given time, they are transient and could change when people develop
+impairments. It is therefore important to design homes that can accommodate the onset of
+impairment in order to maintain some of the concepts of an ideal home in an occupant’s
+life. Tinker (1997) suggests that a comprehensive evaluation of homes designed for life-
+time living needs to be carried out and this should include the perspectives of their
+occupants.
+    Previous research describes the emotional effect of glaucoma in participant’s lives and
+examines the experiences of older men and women diagnosed with macular degeneration
+(Moore 2000; Moore and Miller 2003; Wu et al. 2011). In line with this, Moore (2000)
+finds that many activities of daily living are difficult to accomplish by older woman who
+have developed sight loss, yet when occurring, they face new challenges with optimism.
+Moore and Miller (2003) note that older visually impaired men struggled with growing
+dependence on others and used visual aids to overcome this issue. Despite examining, the
+experiences of groups of visually impaired users, Moore (2000), Wu et al. (2011) and
+Moore and Miller (2003), do not focus specifically on participants’ descriptions of lifetime
+homes.
+    The Chartered Institute of Housing in Northern Ireland (2002) affirms that the adoption
+of LTHS for social housing is a positive step and that LTHS are of benefit to all users.
+Nonetheless, it is 15 years since the last report on lifetime homes in NI (Chartered Institute
+of Housing in Northern Ireland 2002). To date, research on guidelines for visually impaired
+people and housing in UK were primarily based on studies carried out in England and
+Wales (Bright et al. 2003, March; Lewis and Torrington 2013; Percival and Hanson
+2005, 2007; Rees and Lewis 2003, 2004). For instance, Bright et al. (2003, March)
+examine lighting levels in the private homes of visually impaired people. Lewis and
+Torrington (2013) assess the quality of lighting in English extra-care housing schemes for
+visually impaired people. They then suggest that that although many extra-care schemes
+provide adequate lighting levels, illuminance could improve in lounges and bedrooms.
+Percival and Hanson (2007) interview visually impaired residents in London. Their
+research suggests that tenancy documents often have inaccessible formats for visually
+impaired people and that there is a need to improve housing allocation procedures. Hence,
+it is necessary to examine lifetime homes of visually impaired people in NI to begin to
+determine their effectiveness.
+    The aim of this research is to therefore examine the experiences of visually impaired
+people living in lifetime homes in Northern Ireland. More specifically, the main objective
+of this study is to investigate the suitability of LTHS for visually impaired people.
+
+
+
+123
+Experiencing visual impairment in a lifetime home: An…                                   49
+
+
+2 Methodology
+
+This paper examines the experiences of visually impaired people living in lifetime homes
+through interviews;
+• to investigate existing lifetime homes,
+• to identify whether LTHS met their needs, and
+• to better understand their experiences.
+
+2.1 Procedure
+
+A phenomenological approach was undertaken to obtain an understanding of first hand
+experiences of building users with visual impairments. Interviews followed a semi-struc-
+tured schedule in keeping with guidelines by Kvale and Brinkmann (2009). This allowed
+for flexibility and ensured that questions were as neutral as possible. Questions were open-
+ended and included topics of home, housing selection, accessibility and circumstances of
+participants’ visual impairment. The schedule was tested and trialled using pilot interviews
+allowing conditions such as timing to be examined (Arksey and Knight 1999; Turner
+2010). Interviews were conducted in participants’ own homes to ensure that they felt
+confident and at ease. Interview schedule questions included the following:
+•   Can you tell me about your Visual Impairment?
+•   Could you describe your current home?
+•   Can you describe how important or unimportant your home is to you?
+•   Can you describe how you chose your current home?
+•   Can you describe how your home makes you feel?
+•   In your experience, what part of the home is most important to you?
+•   Can you think of any advice for house designers in the future?
+
+2.2 Participants
+
+A homogenous sample of participants was used for this study as is common with IPA
+research (Smith and Osborn 2008). This also facilitated the evaluation of the transcripts of
+multiple interviewees in a similar context. Access to home user samples was gained
+through gatekeeper Housing Associations (HA) administrative databases, through charity
+organisations and snowball sampling. HA are voluntary organisations that aim to help
+people access affordable accommodation that meets their requirements and became the
+main providers of social housing in the UK following the Housing Act in 1988 (Page
+1993). Currently, there are 22 HA in NI. The details of HA home occupants are contained
+in confidential administrative databases or lists that are accessed and managed by indi-
+vidual HAs. As HA administrative databases are confidential, researchers do not have
+access to the personal details of HA tenants. Therefore, letters to potential participants
+from the database were sent by HA officials who acted as gatekeepers. McFadyen and
+Rankin (2016) maintain that gatekeepers have a responsibility to ensure that occupants
+remain protected and can base selection of participants on assumptions. Therefore, to
+explain the purpose of the research and to reduce preconceptions, meetings were held with
+gatekeepers prior to selecting potential participants.
+
+
+
+
+                                                                                 123
+50                                                                            C. Rooney et al.
+
+
+   Eligibility criteria were therefore based on whether or not residents were registered as
+partially sighted or blind and whether homes were built to all of the 16 criteria set out by
+LTHS. Potential participants were asked to describe their impairment and a checklist with
+LTHS criteria was used to ensure compliance with standards. Six participants with a mean
+age of 59 were interviewed as outlined below (Table 2):
+
+2.3 Data analysis
+
+Interviews were analysed using interpretative phenomenological analysis (IPA), which is a
+systematic qualitative approach that examines the individual lived experiences of partic-
+ipants (Osborn and Smith 2006). IPA was deemed a suitable method as it allowed for deep
+descriptions of how participants thought and felt about challenges that they experienced in
+the home, whilst acknowledging that individual researchers may bring certain concepts
+during the analysis process (Reynolds 2003; Smith et al. 2006). It was identified as an ideal
+technique for in-depth analysis of small sample groups and each interview was analysed
+through a series of six steps of IPA as devised by Smith et al. (2009). This included initial
+reading, noting, developing emergent themes, searching for connections, moving to the
+next case and looking for patterns across cases.
+   Interviews were recorded and transcribed verbatim with wide margins to facilitate note
+making during analysis. Non-verbal utterances, for example a pause or laughter, were
+indicated in brackets (Smith et al. 2009). Transcripts were read multiple times to develop
+an understanding of what was said. Then exploratory comments about language,
+description and conceptual notes for each interview were developed. A research diary was
+kept to record initial thoughts of the researcher for bracketing purposes. Potential themes
+were identified and grouped according to apparent meanings and relationships to each
+other (Shearing et al. 2011). Transcripts for each individual interview were re-read to
+ensure that verbatim data supported themes (Handley and Hutchinson 2013) and finally
+super-ordinate themes were developed across interviews.
+
+2.4 Quality assurance
+
+Guidelines for enhancing quality of research were implemented by the research team
+(Elliott et al. 1999; Yardley 2000). Thus, an audit was carried out by the second author to
+ensure that coherent links existed between interpretations and original transcripts (Handley
+and Hutchinson 2013). In addition, transcripts and themes were discussed with independent
+researchers to review data for discrepancies. Transparency of the decision-making process
+was maintained by using a research diary, and each step of the analysis process was
+recorded using tables. Credibility was strengthened through the use of direct quotes in the
+results section of this article.
+
+
+3 Results
+
+Three super-ordinate themes emerged from analysis: (1) experience of sight loss, (2)
+design considerations and (3) coping strategies. Super-ordinate themes interconnected
+forming a core theme of balance between psychological and physical needs (Fig. 1;
+Table 3).
+
+
+
+
+123
+      Table 2 Sample
+      Participant   Age   Type of visual       Other medical    Registered   Years          Living    Gender   Marital   Rural/   Tenure      Occupation       Building
+      number              impairment           conditions       level of     since          alone              status    urban    type                         type
+                                                                visual       registration   or with                      area
+                                                                impairment                  others
+
+      L1            82    Glaucoma             Arthritis        Partially    12             Alone     Female   Widow     Urban    Social      Retired          Apartment
+                                                                 sighted                                                           housing
+      L2            45    Retinal detachment   Diabetes         Blind        7              Alone     Male     Single    Urban    Social      Unemployed       Apartment
+                                                                                                                                   housing     but
+                                                                                                                                               previously
+                                                                                                                                               worked in
+                                                                                                                                               construction
+      L3            43    Congenital           Diabetes         Blind        43             With      Female   Single    Urban    Social      Unemployed       House
+                           glaucoma &                                                        others                                housing
+                           corneal damage
+      L4            47    Diplopia             Poor hearing,    Partially    10             With      Male     Single    Rural    Privately   Unemployed       House
+                                                                                                                                                                           Experiencing visual impairment in a lifetime home: An…
+
+
+
+
+                                                asphyxia as a    sighted                     others                                 owned      but
+                                                result of an                                                                                   previously
+                                                acoustic                                                                                       worked in the
+                                                neuroma                                                                                        public sector
+      L5            83    Age related          None             Blind        33             Alone     Female   Widow     Urban    Social      Retired          Apartment
+                           macular                                                                                                 housing
+                           degeneration &
+                           one eye removed
+                           due to tumour
+      L6            51    Blind in left eye    Aphasia          Blind        4.5            With      Male     Married   Urban    Social      Unemployed       House
+                           and peripheral                                                    others                                housing     previously
+                           vision only in                                                                                                      self-employed
+                           right eye
+                                                                                                                                                                           51
+
+
+
+
+123
+52                                                                             C. Rooney et al.
+
+
+3.1 Living with sight loss
+
+Living with sight loss was conceptualised into four sub-ordinate themes: challenges in the
+home; challenges in the neighbourhood; negative consequences of the diagnosis and
+individual needs (Table 3).
+
+3.1.1 Negative consequences of the diagnosis
+
+All participants associated visual impairment with negative emotions. Participant L1
+expressed a sense of helplessness with the loss of her eyesight: ‘‘But it’s just…they just
+closed down on me and that’s it. There is nothing that I can do about it’’. She felt she could
+no longer rely on her vision. Accordingly, she reported that she was anxious and self-
+conscious outside her home. She coped by shutting her eyes in public and placing her
+hands over her face and tried to avoid stairs as much as possible:
+     I don’t be anywhere there are stairs. There’s elevated steps and whatever…You get a
+     wee glimpse you know here and there, keeps you going. It keeps you from walking
+     into things (L1).
+Participant L2 too experienced negative emotions: ‘‘Well it definitely didn’t make me feel
+too good…but I just had to get on with it.’’ The words ‘‘had to’’ suggested that he felt he
+had no choice. When later going on to describe his sight loss like being in ‘‘the black hole
+of Calcutta,’’ implies that he felt trapped. His diagnosis also depressed him: ‘‘Emotionally I
+was all… I was just gone’’. After his diagnosis and loss of independence, he had to
+downsize and adapt to new surroundings, compounding his anguish. ‘‘Was I hurting for the
+new house or the fact that I had to leave the old house…it’s a hard one to say really’’ (L2).
+
+
+
+
+Fig. 1 Schematic representation between identified themes
+
+
+123
+Experiencing visual impairment in a lifetime home: An…                                               53
+
+
+Table 3 Super-ordinate and
+                                 Super-ordinate theme    Sub-ordinate themes
+sub-ordinate themes
+                                 3.1 Living with sight   Negative consequences of the diagnosis
+                                   loss                  Individual needs
+                                                         Challenges in the neighbourhood
+                                                         Challenges in the home
+                                 3.2 Design              Meaning of home
+                                   considerations        Implications of positive building design
+                                                           features
+                                                         Implications of negative building design
+                                                           features
+                                                         Lighting needs
+                                                         Improving lifetime homes
+                                 3.3 Coping strategies   Positive emotional response to sight loss
+                                                         Familiarity
+                                                         Physical ways of coping
+                                                         Support
+
+
+
+   Participant L4 expressed upset following his diagnosis, not just because he needed to be
+more careful outside his home but also because he could no longer read, something that he
+previously enjoyed doing. Similarly, when Participant L5 had her right eye removed, she
+reported feeling numbed by the experience:
+   So that left me with very little vision at all, because that was my good eye. And that
+   had been removed…..um….it all happened so quickly that I didn’t feel that I had
+   time to feel anything (L5).
+This theme therefore highlights some of the participants’ negative experiences in addition
+to their physical and emotional needs at home. Frustration and a sense of loss of both sight
+and independence were commonly expressed.
+
+3.1.2 Individual needs
+
+It was apparent that no two participants’ needs were ever the same. Whilst some partici-
+pants lost their sight suddenly, this was more gradual with others. This meant that par-
+ticipants’ needs sometimes changed with time, as evidenced when Participant L1 reported
+that she required less space when now living alone: ‘‘I told them that I didn’t really need
+two bedrooms now because there was only myself’’ (L1).
+    Participants also sometimes presented with more than one disability, adding further
+complexity to just considering the challenges presented by visual impairment alone. Par-
+ticipant L4, (who commissioned his house be built to LTHS) and who was also challenged
+by deafness and physical impairment recognised this when stating; ‘‘when we came to
+design the house, the sight and all was in the mix… a part of the mix with me’’ (L4) before
+going onto explain that compromises then had to be made stating ‘‘If I didn’t have other
+disabilities you would have been able to concentrate far more on …maybe different floor
+types’’ (L4). Hence, there will be times when one design solution will not best address a
+person’s needs. For instance Participant L6, who had physical impairment and stated that
+he felt ‘‘the loss of sight more than that of his mobility’’ (L6) might then have favoured
+
+
+                                                                                        123
+54                                                                                C. Rooney et al.
+
+
+more emphasis on that aspect in addition to ensuring the 16 criteria of LTHS. Thus, it is
+important to ensure that designers do always try to better understand occupants’ physical
+and psychological needs.
+
+3.1.3 Challenges in the neighbourhood
+
+All participants expressed that they were happier in their homes than being outside in their
+surrounding neighbourhoods and often described difficulties experienced outside their
+homes:
+     Well I mean I can only speak for myself but…um…I’m fine in the house but…once I
+     would go outside my own gates…um…if I don’t have the dog with me I’m com-
+     pletely lost (L3).
+Participant L1 described a fear of accidents outside her home and therefore ventured out
+alone, ‘‘only when she had to’’. Then her eyes would sometimes shut uncontrollably due to
+stress: ‘‘… yesterday I was up the road I had to go up to Tesco and I was coming back
+down again. I just, just…couldn’t see’’ (L1).
+   Repetition of the word ‘‘just’’ in the above extract suggests her frustrations and fears of
+being alone or lost outside her home. She, like Participant L6, preferred to leave home with
+the help of family members. Participant L3 even described how her dog had to walk onto
+the road due to parked cars on the footpath adding to her sense of unease.
+   These shared challenges, both physical and psychological, highlight the comfort and
+value of the participants’ own homes as places of safety, refuge and rest separate from the
+world outside their front doors.
+
+3.1.4 Challenges in the home
+
+Negative building features sometimes had major implications on the quality of life of
+participants. This could involve the very basic action of access in and around the home. For
+instance, participant L3 disliked her home’s hilltop location in winter, as she was then
+socially isolated and confined indoors due to snowfalls: ‘‘In the winter time it’s not an easy
+place to get in and out of’’ (L3). Moving to inside the home, some participants voiced
+concerns with regard to the demands of extra wide doorways required to ensure wheelchair
+access in the LTHS. Participant L4 expressed that power-assisted doors were too expensive
+to install, stating that: ‘‘I didn’t go for the high tech solution for a few reasons. First of all
+they’re expensive and I really do think that they are just a big label; their manufacturers
+tend to put the hand in and make them expensive’’ (L4). Instead, manual doors were
+installed. This fact was, however, problematic for Participant L5 who expressed her dif-
+ficulty with the larger manual doors stating: ‘‘But as you get older obviously…the doors
+are very heavy…so if you hold onto the door, if you leave it to close by itself, it would
+nearly wreck the whole apartment’’ (L5). She was aware that leaving the door open with an
+object could be dangerous in a fire or be a trip hazard and so instead often had to ask others
+to open doors for her. This fact suggests that the conflict between fire safety and internal
+doorway size should be addressed for the elderly population.
+   Problems with access also extended to getting to and then reading heating controls in the
+home. Participant L3 expressed this stating: ‘‘…well in here…um…they have…like…a
+digital display on the oil heating. Well I can’t see it to read it’’ (L3). Participant L5 was also
+unable to see the code for her electric or gas meters and was unhappy with the positioning of
+meters in her home explaining, ‘‘They are all down in corners. Awkward…’’ (L5).
+
+123
+Experiencing visual impairment in a lifetime home: An…                                     55
+
+
+    This affected their independence as both participants reacted by asking sighted family
+members to input information into meters for them. It also afforded less choice to Par-
+ticipant L5 as she eventually decided to pay for her electricity through direct debit to
+alleviate the need to check her meter on a regular basis, but found this strategy unfortu-
+nately more difficult to budget for.
+
+3.2 Design considerations
+
+3.2.1 Meaning of home
+
+All participants had an emotional attachment to their homes and there was a common
+consensus that home was for each, a secure place. Participant L1 stated that home was
+‘‘everything’’ to her and she felt most confident there, as it was familiar to her. She was
+proud of her home and was determined to keep it clean despite the associated challenges in
+doing so. It was for her, a base and a place of refuge and for her:
+   …Very important, because you need shelter for a start…somewhere to be based and
+   somewhere to concentrate on with the disability that you’re so surrounded with
+   blindness and really that’s…just…you need like a foundation and especially that is
+   what my home is now - a foundation (L1).
+The location of the house and knowledge of the home’s surroundings was also considered
+significant. Participant L5 moved back to one of her previous residential locations for this
+reason: ‘‘everybody kind of knows me, even now like with living away’’ (L5). Likewise
+Participant L2 wished to return to a familiar environment as he disliked living away from
+his family; ‘‘Well I would probably love to live, you know, in a wee bungalow…where I
+was from’’ (L2).
+    Participant L5 was considerate of her family’s needs when choosing her home, wanting
+to live near them and to have a view of the mountain, even though she could no longer fully
+appreciate it, suggesting the importance of both people and place when considering the
+idea of home.
+    All participants described their homes as places of comfort. Participant L2 believed it
+should provide security and shelter without feeling institutional as he lived with people that
+had no disability. Equally, Participant L6 stressed the importance of companionship stating
+that he disliked it when people left the room that he was in. The importance of the home
+was a continuous theme throughout analysis as participants were long-term residents in
+their homes and considered their homes as safe havens, also as a place where they felt most
+comfortable and confident. Though that was sometimes not without worry. For instance,
+Participant L3 reported worrying about safety at home, having the responsibility of two
+young children: ‘‘…well safety for me would be a big issue…with me not having any
+sight’’ (L3). Whilst for security, Participant L4’s home was on a flat site eliminating the
+need for a ramp, thereby purposely disguising the fact that it belonged to somebody with a
+disability. So a sense of vulnerability could still be evident for residents, despite the
+implementation of the LTHS.
+
+3.2.2 Implications of positive building design features
+
+Participants reported many benefits to living in their LTHS accommodation. Ease of access
+within the homes was a recurrent theme. Specifically Participant L1 moved to a LTHS
+apartment from an apartment in an isolated area for that reason. Participant L2 was
+
+                                                                                   123
+56                                                                             C. Rooney et al.
+
+
+satisfied with a simple design excluding steps in his home: ‘‘I’m very happy with that
+because it is straightforward’’ (L2). Participants L4 and L6 chose a single storey house
+whereas, Participant L5 was satisfied with a first floor apartment that was built on one
+level.
+   Participant L6 also stated that he appreciated the benefit of wider doorways for his
+visual and physical impairments. That additional space, provided with wheelchair access in
+mind by the LTHS, was also valued by participants. Participant L2 moved to a lifetime
+home for the extra space needed to house his belongings, for example, his quadrant,
+computer, Braille machine and guide dogs. Participant L6 also appreciated that the extra
+shower room that accommodated his wheelchair could also be used by other able-bodied
+members of his family. Participant L5 also reported enjoying shower accessibility in her
+home, whilst Participant L3 was happy to use her downstairs shower room to store her
+children’s bicycles.
+   Some participants also appreciated the LTHS stipulated socket and switch heights. This
+was voiced as being beneficial by Participant L3 ‘‘You know the switches, the light
+switches and everything else…It’s good because you are…kind of…not feeling around the
+walls to find out where they are or anything like that’’ (L3).
+   This demonstrates that an LTHS guideline outlining correct switch height, originally
+designed for those with physical impairments, can be of benefit to others (Fig. 2). Simi-
+larly, Participant L4 praised his switch and socket heights before praising the provision of a
+car port as this kept him dry: ‘‘the carport has been a very good thing for disabled people;
+‘cos…you haven’t to rush to get into your car if it is raining or anything like that’’ (L4).
+   Thus many LTHS features added positively to participants’ lives. Wide spaces were
+important for both visually and physically impaired people with participants also appre-
+ciating when their homes had no steps and the extra space that their homes afforded. They
+were also able and willing to find alternative uses for some of the LTHS features used also
+by other able-bodied residents indicating once again the challenge in providing one set of
+design criteria for all residents.
+
+3.2.3 Implications of negative building design features
+
+Despite the well-intentioned nature of the LTHS, participants still reported negative
+aspects of their homes. These were in relation to not having direct access to the rear garden
+from their house, room layout and dissatisfaction with internal fixtures and fittings.
+   Participant L3, who had young children, and whose house did not have back door
+access, had to access her garden via the side of her house (Fig. 3).
+   Accordingly for safety, Participant L3 kept her guide dogs in the front carport to deter
+intruders as she worried about leaving her children alone in the house or garden stating that
+‘‘you have more control over your back garden and what’s about and where you are putting
+your feet than…..walking out on the street…if the youngsters had been playing at the side
+of your house you don’t know what you are walking into’’ (L3).
+   Participant L4, who did have a back door, was unfortunately unable to open it fully due
+to an access ramp that was built to minimum access standards.
+   Whilst many participants were satisfied with the amount of space that their homes
+provided, Participant L2 felt that there was not enough space and suggested an extra
+bedroom for visiting family members: ‘‘Even though I might be single…I would like to
+have two rooms… having family to come round and see me, if you were ill for whatever
+reason…instead of having to go to sleep on your settee or your living room’’(L2).
+
+
+
+123
+Experiencing visual impairment in a lifetime home: An…                              57
+
+
+
+
+Fig. 2 LTHS guidance for location of switches and sockets
+
+
+
+
+Fig. 3 Diagram depicting poor access to L3 back garden
+
+   Participant L6 felt that he would benefit from an en-suite bathroom because his main
+bedroom was a large distance away from his shower room and the shower was too small to
+accommodate his carers when he needed aid: ‘‘The way it was laid out it…um…was
+
+
+                                                                             123
+58                                                                                 C. Rooney et al.
+
+
+making it difficult for somebody to be in there…you know because they would get soaked’’
+Compounding the situation, the absence of windows in the shower room, (as was also the
+case for Participant L3), led to internal condensation despite the use of an extractor fan.
+    Internally, a number of the participants felt that the universal nature of the LTHS was
+not individual enough for them and their own specific situation. For instance, although
+kitchen worktops were adjustable to cater for different physical needs in her home, Par-
+ticipant L3 did not use that facility and she was dissatisfied with her kitchen windows:
+     The window in the kitchen as well…I can see their point coming from probably
+     somebody in a wheelchair’s perspective…the big long bar but, if you want to put
+     say…a louvre blind or something like that up on the windows, you can’t do it (L3).
+Practical design and functionality were important for a variety of impairments. Participant
+L4 did not want his kitchen designed to focus solely on disability, as the other occupants of
+his home were able-bodied. He went on to state that he believed the needs of individuals
+should still be considered within universal design:
+     I think there should be universal design but, then you need to come down to a
+     specific person, a specific client. I am actually quite tall….so I find the standard rails
+     that they have, are terribly low (L4).
+Further emphasising the individual likes and dislikes of residents, some discord was voiced
+over the number and position of electrical switches and sockets. For instance, Participant
+L4 wanted more power points in his home and felt that the switch for his bathroom fan was
+too high. Also, his home lacked a pull down system to retrieve dead batteries from his
+smoke alarm. Participant L5 was unimpressed by set height switches and wider doors in
+her home: ‘‘Um… I think they are just…they are fine, they are adequate’’ (L5). Using the
+words ‘‘fine’’ and ‘‘adequate’’ suggested that the standards were acceptable but not to her
+liking.
+
+3.2.4 Lighting needs
+
+Whilst lighting had no impact on Participants L2 and L3, as they had no sight, the other
+participants frequently mentioned the quality of lighting throughout their narratives indi-
+cating how important it was to them. Notably, lighting was used to create a comfort-
+able atmosphere in the home irrespective of visual impairment. Again, however, lighting
+needs varied between individuals suggesting that there needs to be more consideration
+given to satisfying the individual needs of different people as regards design in the home.
+   One lady disliked light and used blinds to limit light in her home: ‘‘I don’t like the light.
+I don’t put that light on’’ (L1). Participant L6 used blinds to prevent glare. Participant L4
+felt that lighting levels needed to be increased and was dissatisfied with the quality of light
+in his bathroom: ‘‘Well, I made a few mistakes with the house I think. Not to bring in
+enough natural light really, well it’s free for one thing. I like the sense of light in the hall’’
+(L4). He rarely used dimmer switches and automatic lights in his hallway would have
+benefited him ‘‘I’d love to have something…like…that comes on as you move through the
+area’’ (L4). His energy efficient light bulbs, whilst efficient produced a poor quality of light
+and were described as being dull: ‘‘It’s such a huge, huge problem. I worry about it every
+day’’ (L4). Equally, Participant L5 felt that her light bulbs were not bright enough for her
+needs and wanted florescent lighting in her kitchen. So whilst energy efficient light bulbs
+have benefits, the priority for those with visual impairment appears to be the quality and
+strength of the light in addition to choice.
+
+123
+Experiencing visual impairment in a lifetime home: An…                                   59
+
+
+3.2.5 Improving lifetime homes
+
+For participants, tidiness and organisation helped to prevent against falls. To aid in that,
+provision of adequate storage is beneficial. All participants liked company at home pre-
+venting feelings of isolation and most had pull cord care-line systems installed at home to
+alert help in emergencies (L1, L2, L3 and L6). However, Participant L6 shortened the
+cords to keep them out of his grandchildren’s’ reach (Fig. 4):
+   Participant L4 felt that it was important to consult with designers when planning their
+homes:
+   Definitely you know, you do need the architect who knows to put the things in…you
+   definitely do. But… the architect he doesn’t know our lives really….so it takes a
+   combination of the two… (L4).
+He favoured under floor heating recounting the fact that radiators acted as obstacles in his
+previous home. This once again illustrates the importance of designer-awareness of the
+considerations for visually impaired people and the importance of user involvement at an
+early design stage.
+
+3.3 Coping strategies
+
+Strategies employed to cope with visual impairment in the home were a recurrent theme in
+transcripts and again the balance between psychological and physical needs was embedded
+within this theme (Fig. 1).
+
+
+
+Fig. 4 Shortened pull cord
+
+
+
+
+                                                                                 123
+60                                                                                 C. Rooney et al.
+
+
+3.3.1 Positive emotional response to sight loss
+
+Occupants of Lifetime homes used acceptance to cope with challenges: ‘‘So, I just have to
+get on with it. It’s like everything else you get used to it’’ (L1). Using the words ‘have to’
+indicated an absence of choice. Nonetheless, participants had a positive outlook and were
+determined to continue with their lives: ‘‘…aw, I don’t groan and moan over it…its good
+days and bad days, same as everybody else’’ (L1). Participant 1 also compared herself to
+others in more difficulty: ‘‘there are people worse off than I am’’ (L1). Participant L3
+focused on positive thoughts when separated from family after moving house: ‘‘but at least
+they were always on the other end of a phone’’ and coped practically by asking others to
+turn on any complicated heating controls: ‘‘I would get them to work it for me. It was the
+same in my last house as well’’ (L3).
+
+3.3.2 Familiarity
+
+Following diagnosis, participants had to adjust by re-assessing their homes:
+     I don’t touch it, I just feel it. And I know that is the voice monitor it would be on my
+     right hand side, and sometimes…you know…if I touch it when I go to my left hand
+     side, that’s the door in, and then again I just walk across until I feel another corner of
+     the wall and that’s, basically when I sit down (L2).
+This process of familiarisation requires good memory to recall where guides are positioned
+and may be referred to as mind mapping. This process continued for a number of months
+once participants moved into their homes: ‘‘how I coped with the new house I lived in
+was…I basically just practiced and practiced and practiced’’ (L2). This involved learning
+where obstacles were located and sometimes even could result in minor injuries for
+participants: ‘‘I kept walking into that wall’’ (L1). Knowledge of a home’s layout prior to
+diagnosis made it easier for participants to produce a mind map of their home with gradual
+vision loss. This familiarity gave participants a sense of comfort and confidence that they
+did not experience in unfamiliar spaces. Although this theme did not relate directly to the
+design of lifetime homes, the importance of the home as a place of familiarity and comfort
+should be noted.
+
+3.3.3 Physical ways of coping
+
+Participants coped by adding or changing physical elements in the home, for instance one
+man used existing products in a different way:
+     You might have noticed this; the windows are actually upside down. And why I have
+     done this, is so that the handles are on the bottom. So I can actually open and close
+     the windows. If they were at the top I couldn’t reach them at all. So its wee small
+     things like that (L4).
+He also had a physical impairment that influenced his decisions on adapting his home and
+used fire doors as these were the only wide-swing doors available. Participants L3 and L4
+felt colour contrast around steps and light switches were important for partially sighted
+people and they altered their homes using tactile stickers: ‘‘Um…well, on my oven I would
+use…wee markers, wee bump-ons’’ (L3). To tell the time, one participant’s clock chimed
+every fifteen minutes and one lady used bells on her guide dogs to detect them in the home.
+Tenants needed support to make changes and improve elements of their homes. However,
+
+123
+Experiencing visual impairment in a lifetime home: An…                                      61
+
+
+requested changes were sometimes opposed by HAs: ‘‘Um…I have spoken to them a few
+times, about that. I have got letters sent in from social workers and support workers and
+stuff and just, nothing ever seems to materialise from it’’ (L3).
+
+3.3.4 Support
+
+Whilst participants wanted to remain independent, they were assertive enough to seek help
+when required with support from family and HAs being important to them. One partici-
+pant’s daughter took her shopping as the journey was challenging when alone: ‘‘I mean, I
+go for messages; my daughter comes in a car and would take me’’ (L1). She also received
+additional support from the HA. Another participant felt that visually impaired people
+should have confidence in seeking help: ‘‘If you have a disability it is going to be harder for
+the disabled person, but, they need to find help’’ (L2). Participant L3 relied on her children
+to control the heating in her home, another depended on her daughter for support: ‘‘My
+daughter, she comes up at lunch time and…um…makes me some lunch…and maybe
+organises a dinner’’ (L5).
+   It was clear that participants used coping strategies relating to physical and psycho-
+logical needs and examining their coping strategies contributed to understanding experi-
+ences of being visually impaired.
+
+
+4 Discussion of findings
+
+The housing experiences of visually impaired people living in Lifetime Homes were
+identified. As with previous research showing that agency2 is limited by unexpected
+movement or clutter at home, trip hazards were present in lifetime homes but were mainly
+due to human activity (Allen 2004). Currently criterion 16 of LTHS contains recom-
+mendations for switch or socket height and tonal contrast on controls. These, whilst not
+mandatory, are good practice recommendations (Lifetime Homes 2010). Positive aspects
+of Participant’s Lifetime homes include simple design, level access and no steps, which
+correlates with Hanson (2006) who recommended simple layouts in the homes of visually
+impaired people.
+    This study also shows that visually impaired people place an emotional value on their
+homes, reaffirming Heidegger’s theory that a home is not just an object to admire, but it
+influences human experience (Heidegger 1993; Sharr 2007). In line with the work of
+Bachelard (1964), De Botton (2006) and Pallasmaa (1994), visually impaired people
+identify the home as a place of security and comfort. Housing satisfaction is also dependent
+on a home’s location as it strongly influences its occupant’s approval (Garcı́a-Mira et al.
+2005). Furthermore, location is fundamental to wellbeing in supporting independence and
+preventing isolation (Goodman 2008; Hanson 2006).
+    This study’s findings concur with previous research and show that some occupants feel
+isolated due to their homes’ locations. This may be explained by the fact that they have a
+level of control at home and are more likely to encounter unexpected hazards outside
+(Allen et al. 2002).
+    De Leo et al. (1999) state that there are four reactions to a sight loss diagnosis:
+acceptance, denial, depression and anxiety. Our findings corroborated those from previous
+qualitative studies, highlighting that negative consequences of diagnosis include lack of
+2
+    Action or intervention producing a particular effect.
+
+
+                                                                                    123
+62                                                                              C. Rooney et al.
+
+
+control, feeling depressed, anxious or self-conscious (Nyman et al. 2012; Wu et al. 2011).
+Riazi et al. (2012) agree that individual needs and capabilities should be considered,
+however, for occupants with multiple impairments, it is difficult to differentiate between
+visual and physical challenges.
+    This research study determines that, as an individual’s needs change, they experience a
+new need for support and some expressed that moving home is stressful. Evidence shows
+that moving home is a stressful event requiring support (Percival et al. 2006). When
+choosing a home, occupants take their family’s needs into consideration and wish to live in
+familiar areas. Previous studies also demonstrate that support cannot only help someone
+adapt to a new environment, but can ease negative consequences of diagnosis (Duckett and
+Pratt 2001; Girdler et al. 2008; Moore 2000; Moore and Miller 2003). Preceding work also
+suggests that sometimes visually impaired people can experience isolation and are at risk
+of social exclusion therefore support is an important aspect of their lives (Barnes et al.
+2012; O’Neill 2003; Percival and Hanson 2005).
+    Allen et al. (2002) state that barrier-free housing is often built to poor space standards
+with no allowance for the equipment or technology used by some visually impaired
+occupants. However, participants who live in lifetime home in the current study relocated
+to attain extra space. This finding is also in contrast to research that explores space
+standards in the UK for the general population and states that home occupants were
+dissatisfied with storage space (Drury 2009; Finlay et al. 2012; Roberts-Hughes 2011).
+Benefits of LTHS for occupants are sliding doors, carports and higher switches. In addi-
+tion, views from residences to connect with the outside world are important for partially
+sighted people with less mobility. Research on guidance also discusses the need for pro-
+vision of views of natural features, dynamic urban scenes, and reasonable views to prevent
+isolation (British Standards Institution 2008; CIBSE 1997; Lifetime Homes 2010; The
+National Affordable Homes Agency 2008). A paucity of windows is oppressive for
+occupants (Hanson et al. 2002).
+    Negative aspects of lifetime homes include poor access outside the home with ramps
+that can be built to minimum standards that are inadequate for individual participants’
+needs. Some find that kitchen design and lower windows are not useful for someone with
+visual impairment. However, participants viewed lower level smoke alarms as beneficial,
+indicating again the benefits of designing to meet individual needs. Criterion 6 of LTHS
+requires wider doorways; however, wide internal fire doors are sometimes too heavy for
+occupants to open. Goodman (2008) suggests that internal doors should be of a sliding
+nature or opening into the room with the leading edge against an adjacent wall to prevent
+accidents. Although Criterion 14 of LTHS discusses bathroom design, it does not include
+ventilation which in this study was sometimes found to be inadequate. This may be
+because lifetime homes are often designed to allow homes to reach liveable standards in
+order to be fully universal, by primarily focusing on meeting the needs of wheelchair users
+(Milner and Madigan 2001). However, despite this, some shower room spaces were
+described as too small to facilitate carers, indicating that minimum standards are still not
+good enough.
+    Good quality lighting is particularly important for visually impaired people (Bright et al.
+2003; Brunnstrom et al. 2004). Also, partially sighted occupants are unhappy with energy
+efficient and florescent lighting in their homes. Under EU regulations, governments are
+phasing out inefficient lighting (The Commission of the European Communities 2009) and
+whilst sustainability is important, it is necessary to ensure that replacement lighting is
+sufficiently bright. There is scope to carry out future research to determine a suitable yet
+environmentally friendly alternative. An environment can be perceived as positive by one
+
+123
+Experiencing visual impairment in a lifetime home: An…                                                 63
+
+
+Table 4 Implications and findings
+What is already known about this topic
+Visual impairment is increasing
+Lifetime homes aim to make homes more accessible
+Previous research has not focused on the lived experience of visually impaired occupants of lifetime
+  homes
+What this paper adds
+An insight into the experiences of visually impaired people living in lifetime homes
+Criteria 14 and 16 make need to be revised to take digital controls alongside ventilation into
+ consideration
+Occupants appreciate the extra space afforded by lifetime homes
+Residents regard their home as a place of security and comfort
+Negative design features limited occupants’ capacities to maintain independence.
+Implications for practice
+Consideration should be taken into the location of lifetime homes at design stage
+Future architectural research would benefit by using IPA
+Further research is needed to confirm changes to criteria 14 and 16
+Future research should consider the use of post-occupancy evaluations to compliment qualitative
+ research
+
+
+
+
+individual yet considered to be negative by another (Harrison and Tweed 2006, Novem-
+ber). Thus, occupants’ lighting needs can vary. Fisk and Raynham (2014) maintain that
+adjustable lights can be introduced to match individuals’ preferences therefore
+adjustable lighting needs to be considered in current guidelines.
+   Occupants suggest improvements to LTHS such as greater consultation between users
+and designers, use of colour and the implementation of under floor heating to eliminate the
+need for obstructive heaters. Stone (2008) states that older people particularly appreciate
+space to accommodate guests and this study supports this finding whereby, in the case of a
+single blind occupant, an extra bedroom was needed to host visitors.
+   Coping strategies were discussed to further understand experiences of visual impair-
+ment. Gibson describes affordance as that which an environment offers a person for good
+or for ill (Gibson 1978). Participants respond to negative affordances such as clutter by
+adapting their homes to minimise negative effects. They also use sound and tactile stickers
+to adapt homes. In keeping with previous research, occupants focus on positive thoughts
+and receive support from friends (Moore and Miller 2003). Occupants also study new and
+unfamiliar environments by using touch, developing mind maps and memorising where
+obstacles are located. See Table 4 where implications and findings of this study are
+summarised:
+
+
+5 Limitations
+
+Many HAs did not have detailed records pertaining to occupants’ impairments, thus
+limiting access to LTHS occupants and contributing to the small sample group. Although a
+small sample size limits generalisation of the findings, interviews provided a rich and in-
+depth account of participants’ experiences. IPA was used to analyse data, as it is
+
+
+                                                                                                 123
+64                                                                                          C. Rooney et al.
+
+
+suitable for in-depth analysis of small sample groups. Polit and Hungler (1995) maintain
+that qualitative analysis procedures rely on subjective judgements that may limit gener-
+alisability; therefore, quality checks were implemented to reduce subjectivity as described
+in Sect. 2.4. Participants sourced through charity groups for blind people may have better
+access to housing aids.
+
+
+6 Conclusion
+
+This study has provided a useful understanding of living in lifetime homes. However,
+previous studies demonstrated that people suffer from a lack of fluency when discussing
+space as a topic (Franck 2009). Furthermore, there may be discrepancies between what
+visually impaired people say about their experiences and how they actually experience it
+(Herssens and Heylighen 2010). Thus, post-occupancy evaluations3 may be beneficial in
+overcoming these limitations. Nonetheless, this study contributes to scientific literature by
+offering a better understanding of living in lifetime homes with sight loss, with findings
+supporting earlier studies that suggest the LTHS need to do more for people with sensory
+impairment and that there is a need and a desire for individual building users to have more
+input into the design of their own homes. Finally, as architecture often focuses solely on
+aesthetics, future research would benefit by using IPA to help provide a deeper under-
+standing of residents’ needs for designers.
+
+Open Access This article is distributed under the terms of the Creative Commons Attribution 4.0 Inter-
+national License (http://creativecommons.org/licenses/by/4.0/), which permits unrestricted use, distribution,
+and reproduction in any medium, provided you give appropriate credit to the original author(s) and the
+source, provide a link to the Creative Commons license, and indicate if changes were made.
+
+
+
+References
+Access Economics. (2009). The economic impact of partial sight and blindness in the UK adult population.
+      Report for the Royal National Institute of Blind People.
+Allen, C. (2004). Merleau-ponty’s phenomenology and the body-in-space encounters of visually impaired
+      children. Environment and Planning D: Society and Space, 22, 719–735.
+Allen, C., Milner, J., & Price, D. (2002). Home is where the start is the housing and urban experiences of
+      visually impaired children. Bristol: The Policy Press.
+Altair. (2014). Enabling the delivery of social housing in Ireland. London: Altair.
+Arksey, H., & Knight, P. (1999). Interviewing for social scientists an introductory resource with examples.
+      London: Sage Publications.
+Bachelard, G. (1964). Poetics of space. Boston, MA: Beacon Press.
+Barnes, S., Torrington, J., Darton, R., Holder, J., Lewis, A., McKee, K., et al. (2012). Does the design of
+      extra-care housing meet the needs of the residents? A focus group study. Ageing & Society, 32,
+      1193–1214. doi:10.1017/S0144686X11000791.
+Bright, K. T., Cook, G. K., Hill, S., & O’Neill, L., (2003, March). Inclusive lighting design in the home.
+      Paper presented at inclusive design for society and business Conference, Helen Hamlyn Research
+      Centre, Royal College of Arts, London.
+British Standards Institution. (2008). BS-8206-2 lighting for buildings—Part 2: Code of practice for day-
+      lighting. London: BSI.
+
+
+
+
+3
+  A post-occupancy evaluation is a systematic way to evaluate critical aspects of a building’s performance
+(Hadjri and Crozier 2009).
+
+
+123
+Experiencing visual impairment in a lifetime home: An…                                                       65
+
+
+Brunnstrom, G., Sorensen, S., Alsterstad, K., & Sjostrand, J. (2004). Quality of light and quality of life-the
+      effect of lighting adaptation among people with low vision. Opthalmic & physiological Optics: The
+      Journal of The British College of Ophthalmic Opticians (Optometrists), 24, 274–280.
+Chapman, T., & Hockey, J. (Eds.). (1999). Ideal homes? Social change and domestic life. London:
+      Routledge.
+Chartered Institute of Housing in Northern Ireland. (2002). Lifetime homes in Northern Ireland: Evolution or
+      revolution?. Belfast: Chartered Institute of Housing in Northern Ireland.
+CIBSE. (1997). Lighting guide 9: Lighting for communal residential buildings. London: Chartered Insti-
+      tution of Building Services Engineers.
+De Botton, A. (2006). The architecture of happiness. London: Pengin book.
+De Leo, D., Hickey, M., Portia, A., Meneghel, G., & Cantor, C. H. (1999). Blindness, fear of sight loss, and
+      suicide. Psychosomatics, 40(4), 339–344.
+Diabetes UK. (2012). Diabetes in Northern Ireland. Retrieved July 20, 2015, from http://www.diabetes.org.
+      uk/In_Your_Area/N_Ireland/Diabetes_in_Northern_Ireland/.
+Drury, A. (2009). Resident satisfaction with space in the home. Report for CABE. Yorkshire: HATC
+      Limited.
+Duckett, P. S., & Pratt, R. (2001). The researched opinions on research: Visually impaired people and visual
+      impairment research. Disability & Society, 16(6), 815–835.
+Elliott, R., Fischer, C. T., & Rennie, D. L. (1999). Evolving guidelines for publication of qualitative research
+      studies in psychology and related fields. British Journal of Clinical Psychology, 38(Pt 3), 215–229.
+Eurostat. (2010). Demography report 2010 older, more numerous and diverse Europeans. Luxembourg:
+      European Commission.
+Finlay, S., Pereira, I., Fryer-Smith, E., Charlton, A., & Roberts-Hughes, R. (2012). The way we live now:
+      What people need and expect from their homes a research report for the Royal Institute of British
+      Architects. London: Ipsos MORI and RIBA.
+Fisk, M. J., & Raynham, P. (2014). Assistive lighting for people with sight loss. Disability and Rehabili-
+      tation: Assistive Technology, 9(2), 128–135.
+Franck, K. (2009). Design through dialogue: A guide for clients and architects. Chichester: Wiley.
+Garcı́a-Mira, R., Uzzell, D. L., Real, L. E., & Romay, J. (2005). Housing, space and quality of life:
+      Introduction. USA: Ashgate publishing.
+Gibson, J. J. (1978). The ecological approach to the visual perception of pictures*. Leonardo, 11, 227–235.
+Gilman, C. P. (2002). The home: Its work and influence. Oxford: AltMIRA Press.
+Gilson, S., & DePoy, E. (2011). The student body: The intersection of spatial design, architecture and
+      cultural policy in university communities. In A. Carey & R. Scotch (Eds.), Research in social science
+      and disability volume 6 disability and community (pp. 4–27). Bingley: Emerald Group publishing.
+Girdler, S., Packer, T. L., & Boldy, D. (2008). The impact of age-related vision loss. OTJR Occupation,
+      Participation and Health, 28(3), 110–120.
+Goodman, C. (2008). Housing for people with sight loss A Thomas Pocklington Trust design guide.
+      Bracknell: BRE Press.
+Goodman, C. (2011). Lifetime home design guide. Berkshire: BRE Press.
+Hadjri, K., & Crozier, C. (2009). Post-occupancy evaluation: purpose, benefits and barriers. Facilities,
+      27(1), 21–33.
+Handley, E., & Hutchinson, N. (2013). The experience of carers in supporting people with intellectual
+      disabilities through the process of bereavement: An interpretative phenomenological analysis. Journal
+      of Applied Research in Intellectual Disabilities, 26(3), 186–194.
+Hanson, J. (2001). From sheltered housing to lifetime homes: An inclusive approach to housing. In S.
+      Winters (Ed.), Lifetime housing in Europe (pp. 35–57). Leuven: Katholieke Unversiteit Leuven.
+Hanson, J. (2006). The housing and support needs of people aged 18–55 with sight loss. Thomas Pocklington
+      Trust Occasional Paper, 7, 1–26.
+Hanson, J., Percival, J., Zako, R., & Johnson, M. (2002). The housing and care needs of older people with
+      sight loss-experiences and challenges. London: Thomas Pocklington Trust.
+Harrison, J., D., & Tweed, C. (2006, November). Cultural heritage, conservation and the visitor experience.
+      Paper presented at 6th BAS-Polis conference, Belgium.
+Heidegger, M. (1993). Building dwelling thinking. In D. F. Krell (Ed.), Basic writings (pp. 343–364). New
+      York: Harper Collins Publishers.
+Herssens, J., & Heylighen, A. (2010). Blind body language: Haptics in the homes of congenitally blind. In
+      Proceedings of the 5th Cambridge workshop on universal access and assistive technology, UK.
+Holland, C., & Peace, S. (2001). Housing in an ageing society, innovative approaches. In S. Peace & C.
+      Holland (Eds.), Inclusive housing (pp. 235–261). Bristol: The Policy Press.
+
+
+
+
+                                                                                                   123
+66                                                                                            C. Rooney et al.
+
+
+Imrie, R. (1998). Oppression, disability and access in the built environment. In T. Shakespeare (Ed.), The
+      disability reader: Social science perspectives (pp. 129–146). London, NY: Continuum.
+Imrie, R. (2004a). Disability embodiment and the meaning of home. Housing Studies, 19(5), 745–763.
+Imrie, R. (2004b). The role of the building regulations in achieving housing quality. Environment and
+      Planning and Design, 31, 419–437.
+Imrie, R. (2006). Independent lives and the relevance of lifetime homes. Disability & Society, 4, 359–374.
+Irish Council for Social Housing. (2006). Irish council for social housing submission to the department of
+      the environment, heritage and local government regarding part M of the building regulations. Dublin:
+      Irish Council for Social Housing.
+Iwarsson, S. (2005). A long-term perspective on person environment fit and ADL dependence among older
+      Swedish adults. The Gerontologist, 45(3), 327–336.
+Jackson, R. J. (2003). The impact of the built environment on health: An emerging field. American Journal
+      of Public Health, 93(9), 1382–1384.
+Jackson, R., & Kochtitzky, C. (2010). Creating a healthy environment: The impact of the built environment
+      on public health. Washington: Sprawl Watch Clearinghouse.
+Kvale, S., & Brinkmann, S. (2009). Interviews learning the craft of qualitative research interviewing (2nd
+      ed.). London: Sage Publications Ltd.
+Lewin, F. A. (2001). The meaning of home among elderly immigrants: Directions for future research and
+      theoretical development. Housing Studies, 16, 353–370.
+Lewis, A., & Torrington, J. (2013). Extra-care housing for people with sight loss: Lighting & design.
+      Lighting Research and Technology, 45(3), 1–17.
+Lifetime Homes. (2010). 16 design criteria. Retrieved July 5, 2010, from http://www.lifetimehomes.org.uk/
+      pages/revised-design-criteria.html.
+Lund, B. (2011). Understanding housing policy (2nd ed.). Bristol: The Policy Press.
+Madigan, R., & Milner, J. (1999). Access for all: Housing design and the disability discrimination act 1995.
+      Critical Social Policy, 19(3), 396–409.
+McFadyen, J., & Rankin, J. (2016). The Role of Gatekeepers in Research: Learning from Reflexivity and
+      Reflection. GSTF Journal of Nursing and Health Care (JNHC), 4(1), 82–88.
+Milner, J., & Madigan, R. (2001). The politics of accessible housing in the UK. In S. Peace & C. Holland
+      (Eds.), Inclusive housing in an ageing society: Innovative approaches (pp. 77–101). Bristol: The Policy
+      Press.
+Milner, J., & Madigan, R. (2004). Regulation and innovation: Rethinking ‘Inclusive’ housing design.
+      Housing Studies, 19(5), 727–744.
+Moore, L. W. (2000). Severe visual impairment in older women. Western Journal of Nursing Research,
+      22(5), 571–595.
+Moore, L. W., & Miller, M. (2003). Older men’s experiences of living with severe visual impairment.
+      Journal of Advanced Nursing, 43(1), 10–18.
+NIRSA. (2013a, May). Type of long-term condition by age by sex: DC3101NI. Retrieved from http://www.
+      ninis2.nisra.gov.uk/Download/Census%202011_Excel/2011/DC3101NI.xls.
+NIRSA. (2013b, May). Type of long-term condition by tenure. Retrieved from http://www.ninis2.nisra.gov.
+      uk/Download/Census%202011_Excel/2011/DC3401NI.xls.
+NISRA. (2013). A profile of older people in Northern Ireland 2013: Update. Belfast: Office of the First
+      Minister and Deputy First Minister.
+Nyman, S. R., Dibb, B., Victor, C. R., & Gosney, M. A. (2012). Emotional wellbeing and adjustment to
+      vision loss in later life: A meta-synthesis of qualitative studies. Disability and Rehabilitation, 34(12),
+      971–981.
+O’Neill, L. (2003). Lighting the homes of people with sight loss. Thomas Pocklington Trust Occasional
+      Paper, 4, 1–39.
+Osborn, M., & Smith, J. A. (2006). Living with a body separate from the self. The experience of the body in
+      chronic benign low back pain: An interpretative phenomenological analysis. Scandinavian Journal of
+      Caring Science, 20, 216–222.
+Page, D. (1993). Building for communities a study of new housing association estates. York: Joseph
+      Rowntree Foundation.
+Pallasmaa, J. (1994). Identity, Intimacy and domicile: Notes on the phenomenology of home. Arkkitehi, the
+      Finnish Architectural Review, (1), 14–25.
+Pallasmaa, J. (2005). The eyes of the skin: Architecture and the senses. Hoboken, NJ: Wiley-Academy.
+Percival, J., & Hanson, J. (2005). ‘I’m like a tree a million miles from the water’s edge’: Social care and
+      inclusion of older people with visual impairment. British Journal of Social Work, 35, 189–205.
+Percival, J., & Hanson, J. (2007). ‘I don’t want to live for the day any more’: Visually impaired people’s
+      access to support, housing and independence. The British Journal of Visual Impairment, 25(1), 51–107.
+
+
+
+123
+Experiencing visual impairment in a lifetime home: An…                                                   67
+
+
+Percival, J., Hanson, J., & Osipovic, D. (2006). A positive outlook? The housing needs and aspirations of
+      working age people with visual impairments. Disability & Society, 21(7), 661–675.
+Polit, D., & Hungler, B. (1995). Nursing research. principles and methods (6th ed.). Philadelphia:
+      Lippincott.
+Rees, L., & Lewis, C. (2003). Housing sight: A guide to building accessible homes for people with sight
+      problems. Cymru: RNIB.
+Rees, L., & Lewis, C. (2004). Adapting homes: A guide to adapting existing homes for people with sight
+      loss. Cymru: RNIB.
+Reynolds, F. (2003). Exploring the meaning of artistic occupation for women living with chronic illness: A
+      comparison of template and interpretative phenomenological approaches to analysis. British Journal of
+      Occupational Therapy, 66(12), 551–558.
+Riazi, A., Boon, M. Y., Bridge, C., & Dain, S. J. (2012). Home modification guidelines as recommended by
+      visually impaired people. Journal of Assistive Technologies, 6(4), 270–284.
+Roberts-Hughes, R. (2011). The case for space the size of England’s new homes. London: RIBA.
+Russell, R. (2013). Research and information service briefing note (Vol. 129, No. 13). Belfast: Northern
+      Ireland Assembly.
+Sharr, A. (2007). Heidegger for architects. Oxon: Routledge.
+Shearing, V., Lee, D., & Clohessy, S. (2011). How do clients experience reliving as part of trauma-focused
+      cognitive behavioural therapy for posttraumatic stress disorder? Psychology and Psychotherapy:
+      Theory, Research and Practice, 84, 458–472.
+Smith, J. A., Brewer, H. M., Eatough, V., Stanley, C. A., Glendinning, N., & Quarrell, O. W. J. (2006). The
+      personal experience of Juvenile Huntington’s disease: An interpretative phenomenological analysis of
+      parents’ accounts of the primary features of a rare genetic condition. Clinical Genetics, 69, 486–496.
+Smith, J. A., Flowers, P., & Larkin, M. (2009). Interpretative phenomenological analysis theory, method
+      and research. London: Sage.
+Smith, J. A., & Osborn, M. (2008). Interpretative phenomenological analysis. In J. A. Smith (Ed.), Qual-
+      itative psychology: A practical guide to research (pp. 53–80). London: SAGE.
+Stone, M. K. (2008). Housing for people with sight loss (No. 26). London: Thomas Pocklington Trust.
+Stretton, H. (1976). Capital socialism and the built environment. Cambridge: Cambridge University Press.
+Stuen, C., & Faye, E. (2003). Vision loss: Normal and not normal changes among older adults. Generations,
+      27(1), 8–14.
+The Commission of the European Communities. (2009). Commission regulation (EC) no 244/2009 of 18
+      March 2009 implementing directive 2005/32/EC of the European parliament and of the council with
+      regard to eco-design requirements for non-directional household lamps, Directive U.S.C. Brussels:
+      The Commission of the European Communities.
+The National Affordable Homes Agency. (2008). 721 housing quality indicators (HQI) form. London:
+      Housing Corporation.
+Tinker, A. (1997). The environment of ageing. Philosophical Transaction of the Royal Society, 352,
+      1861–1869.
+Turner, D. W. (2010). Qualitative interview design: A practical guide for novice investigators. The Qual-
+      itative Report, 15(3), 754–760. Retrieved from http://nsuworks.nova.edu/tqr/vol15/iss3/19.
+United Nations. (2002). Madrid international plan of action on ageing. Second world assembly on ageing
+      Madrid Spain. New York: United Nations.
+Walford, N. S., & Kurek, S. (2008). A comparative analysis of population ageing in urban and rural areas of
+      England and Wales, and Poland over the last three census intervals. Population Space and Place,
+      14(5), 365–386.
+Werngren-Elgstrom, M., Carlsson, G., & Iwarsson, S. (2009). A 10-year follow-up study on subjective
+      wellbeing and relationships to person–environment (P–E) fit and activity of daily living (ADL)
+      dependence of older Swedish adults. Archives of Gerontology and Geriatrics, 49, 16–22.
+Wu, P. X., Guo, W. Y., Xia, H. O., Lu, H. J., & Xi, S. X. (2011). Patients’ experience of living with
+      glaucoma: A phenomenological study. Journal of Advanced Nursing, 67(4), 800–810.
+Yardley, L. (2000). Dilemmas in qualitative health research. Psychology and Health, 15, 215–228.
+Zavei, P., & Jusan, M. M. (2012). Exploring housing attributes selection based on Maslow’s hierarchy of
+      needs. Procedia—Social and Behavioural Sciences, 42, 311–319.
+
+
+
+
+                                                                                               123
+

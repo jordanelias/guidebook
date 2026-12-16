@@ -1,0 +1,1 @@
+Expect OpenAlex to return mostly journal articles, with at most one or two items from RNIB, Guide Dogs, the Thomas Pocklington Trust or similar bodies, because OpenAlex covers charity reports poorly. I expect the RNIB guide already held (REF-01092) not to appear, and no new organisational guidance with an LRV figure.
