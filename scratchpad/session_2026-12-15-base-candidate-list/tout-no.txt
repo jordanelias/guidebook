@@ -1,0 +1,456 @@
+# NO | translator: model | date: 2026-12-15
+concept_en | type | jurisdictions | form | alias_type | usage_type | attestation | source_url | locator | notes
+access control point | element | NO | adgangskontrollpunkt | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+access control reader | element | NO | kortleser | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door | element | NO | dør | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/iii/12-13 | § 12-13 heading and første ledd: Dør, port og lignende skal være lett å se og bruke | 
+accessible garden | element | NO | universelt utformet hage | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+seating | element | NO | sittemøbler | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+accessible switch | element | NO | tilgjengelig bryter | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] adaptive switches in assistive-technology usage are often just "bryter" or "spesialbryter"
+accessible toilet | element | NO | universelt utformet toalett | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] TEK17 § 12-9 speaks of tilgjengelig bad og toalett but the phrase tilgjengelig toalett was not found as such
+accessible toilet | element | NO | HC-toalett | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] SYNONYM;colloquial
+acoustic buffer zone | element | NO | akustisk buffersone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic ceiling panel | element | NO | akustisk himlingsplate | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic door | element | NO | lydisolert dør | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic paging system | element | NO | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gloss: personsøking eller utrop over lyd; nearest established term is utropsanlegg (public address)
+acoustic partition | element | NO | lydskillevegg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic pod | element | NO | lydkabin | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic sub-division | element | NO | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gloss: inndeling av et rom i akustisk adskilte soner
+acoustic wall panel | element | NO | akustisk veggplate | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic zone | element | NO | akustisk sone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+address numeral | element | NO | husnummer | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+air filtration | element | NO | luftfiltrering | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+air handling unit filter | element | NO | ventilasjonsfilter | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+air terminal device | element | NO | luftterminal | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+aisle | element | NO | gang | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] may also be midtgang in seating context
+appliance pedestal | element | NO | sokkel til hvitevare | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+audio beacon | element | NO | lydfyr | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+audio description button | element | NO | knapp for synstolking | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] synstolking is the Norwegian term for audio description
+audio description infrastructure | element | NO | infrastruktur for synstolking | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+auditory alert | element | NO | lydvarsel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+auracast transmitter | element | NO | Auracast-sender | TRANSLATION | product_name | model_seed |  |  | [UNVERIFIED-TERMS]
+automatic door | element | NO | automatisk dør | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] TEK17 § 12-13 has automatisk døråpner (the opener), not automatisk dør as such
+bass trap | element | NO | basstrap | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+bath | element | NO | badekar | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+bathroom pre-heating | element | NO | forvarming av bad | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+beacon navigation | element | NO | beacon-navigasjon | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+bed | element | NO | seng | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+bed-exit sensor | element | NO | sengealarm | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+bedside control panel | element | NO | betjeningspanel ved seng | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+blackout blind | element | NO | mørkleggingsgardin | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+blind or solar shading | element | NO | solskjerming | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile signage | element | NO | taktil skilting | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 12-18 guidance mentions Taktile tegn, punktskrift and Skilting but not this exact phrase
+breakout alcove | element | NO | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gloss: liten nisje der man kan trekke seg unna fra et større rom
+building entrance | element | NO | inngangsparti | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-4 | § 12-4 heading Inngangsparti | 
+building management system | element | NO | sentral driftskontroll (SD-anlegg) | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+cabinet latch | element | NO | skaplås | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+cabinet pull | element | NO | skapgrep | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+call point | element | NO | tilkallingspunkt | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] ambiguous: could also mean manual fire call point (manuell brannmelder)
+call indicator light | element | NO | tilkallingslys | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+canopy | element | NO | takutbygg | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-4 | § 12-4 første ledd, veiledning preaksepterte ytelser: tilstrekkelig høyde under takutbygg | nearest term found; baldakin also used
+visual caption display | element | NO | teksteskjerm | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+carpet | element | NO | teppe | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ceiling hoist | element | NO | takløfter | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ceiling hoist | element | NO | takheis | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ceiling hoist track | element | NO | takskinne for løfter | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+chemical fume extraction | element | NO | avtrekk for kjemikaliedamp | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+clerestory | element | NO | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gloss: rad med høytsittende vinduer øverst i en vegg over tilstøtende lavere tak
+colour-coded wayfinding zone | element | NO | fargekodet sone for veifinning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+contrast strip at level change | element | NO | kontrastmarkering ved nivåforskjell | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 12-6 ledd 3 requires nivåforskjeller to be clearly marked but not this phrase
+user-operated control | element | NO | betjeningsorgan | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+convex mirror | element | NO | konveks speil | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+cooktop | element | NO | kokeplate | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+cooktop | element | NO | platetopp | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+corner cabinet carousel | element | NO | karusell for hjørneskap | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+corridor | element | NO | korridor | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-6 | § 12-6 femte ledd bokstav b: Korridor og svalgang skal ha fri bredde | 
+corridor junction | element | NO | korridorkryss | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+countertop | element | NO | benkeplate | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+defensible seating | element | NO | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gloss: sitteplass med ryggen mot vegg og oversikt over rommet
+desk | element | NO | skrivebord | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+diffuse lighting | element | NO | diffus belysning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+dimming control | element | NO | lysdimmer | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+dining table | element | NO | spisebord | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+directional speaker | element | NO | retningsbestemt høyttaler | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+dishwasher | element | NO | oppvaskmaskin | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door closer | element | NO | dørlukker | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/iii/12-13 | § 12-13 veiledning: Tunge dører og dører med dørlukkere | 
+door frame | element | NO | dørkarm | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door hardware | element | NO | dørbeslag | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door identification plate | element | NO | dørskilt | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door lock | element | NO | dørlås | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-4 | § 12-4 første ledd, veiledning preaksepterte ytelser: Ringeklokke, dørlås og åpning/lukking av dør | 
+door mat | element | NO | dørmatte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 12-4 ledd 2 bokstav b guidance gives nedfelt skraperist (recessed scraper grating) as an example
+drain | element | NO | sluk | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+drain cover | element | NO | slukrist | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+drainage channel | element | NO | avløpsrenne | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+duct | element | NO | ventilasjonskanal | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+electric vehicle charge point | element | NO | ladepunkt for elbil | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+emergency pull cord | element | NO | alarmsnor | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+entrance door | element | NO | inngangsdør | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/iii/12-13 | § 12-13 annet ledd bokstav a: Inngangsdør og dører i kommunikasjonsveier skal ha fri bredde | 
+entrance landing | element | NO | avsats ved inngang | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 12-4 ledd 2 bokstav d speaks of et horisontalt felt utenfor hovedinngangsdøren
+entrance luminaire | element | NO | inngangsbelysning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+entrance vestibule | element | NO | vindfang | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] vindfang was looked for in 12-4 and not found there
+entry activation control | element | NO | betjening for automatisk døråpner | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-4 | § 12-4 annet ledd bokstav e: Betjening for automatisk døråpner skal være tilgjengelig fra rullestol | 
+entry atrium | element | NO | atrium | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+environmental control unit | element | NO | omgivelseskontroll | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+escalator | element | NO | rulletrapp | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+evacuation lift | element | NO | evakueringsheis | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+external keypad | element | NO | kodepanel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+extract fan | element | NO | avtrekksvifte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+extract ventilation | element | NO | avtrekksventilasjon | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+eye-gaze screen | element | NO | øyestyrt skjerm | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fire alarm panel | element | NO | brannalarmsentral | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fire door | element | NO | branndør | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fixed storage | element | NO | fast oppbevaringsplass | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] byggforsk chapter 12 heading § 12-10 is Bod og oppbevaringsplass
+floating plant room | element | NO | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gloss: teknisk rom som er vibrasjonsisolert fra bygningskonstruksjonen
+floor surface | element | NO | gulvoverflate | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+floor surface | element | NO | gulvbelegg | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+flush control | element | NO | spyleknapp | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+focus room | element | NO | fokusrom | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fold-down seat | element | NO | nedfellbart sete | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fold-down seat | element | NO | klappsete | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] SYNONYM;colloquial
+fold-down shower seat | element | NO | nedfellbart dusjsete | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 12-9 guidance uses dusjseter
+fragrance-free zone | element | NO | parfymefri sone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fragrance-free zone | element | NO | luktfri sone | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+furniture layout | element | NO | møblering | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/_/attachment/inline/b5f1b3f7-be30-4561-a0b2-02822a9ef863:4fe0b38a7c54b9b7fc88ff61239e394c2daf5310/%C2%A7%2012-7.%20Krav%20til%20utforming%20av%20rom%20og%20annet%20oppholdsareal%2001.10.20-30.06.23.pdf | § 12-7 første ledd, veiledning: muligheter for møblering | 
+garage door | element | NO | garasjeport | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+garage interior door | element | NO | innvendig dør til garasje | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+garden path | element | NO | hagesti | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+gate | element | NO | port | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/iii/12-13 | § 12-13 heading Dør, port og lignende | 
+gate | element | NO | grind | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+glazing | element | NO | glassfelt | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/iii/12-17 | § 12-17 heading Vindu og andre glassfelt | 
+gradual lighting transition zone | element | NO | overgangssone for lys | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+green wall | element | NO | grønn vegg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+handrail | element | NO | håndløper | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/iii/12-14 | § 12-14 første ledd bokstav a og b: håndløper på begge sider | 
+hanging rod | element | NO | klesstang | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+haptic communication clear floor zone | element | NO | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gloss: frittliggende gulvareal for taktil kommunikasjon (haptisk) mellom døvblind person og tolk eller veileder
+hard floor strip | element | NO | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gloss: stripe med hardt gulvbelegg som kontrast i et mykere gulv
+heated floor | element | NO | gulvvarme | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+heated towel rail | element | NO | håndklevarmer | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+height-adjustable base unit | element | NO | høydejusterbart underskap | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+height-adjustable changing bench | element | NO | høydejusterbar stellebenk | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+height-adjustable desk | element | NO | hev-senk-bord | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+hepa filtration | element | NO | HEPA-filtrering | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+hoist motor unit | element | NO | løftemotor | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+horizontal rail or ledge | element | NO | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gloss: vannrett list eller hylle som kan brukes til støtte eller avlastning
+hvac system | element | NO | ventilasjons- og klimaanlegg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+hydrotherapy pool | element | NO | terapibasseng | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+indirect lighting | element | NO | indirekte belysning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+individual environmental control | element | NO | individuell regulering av inneklima | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+indoor air quality | element | NO | inneluftkvalitet | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+interior planting | element | NO | innendørs beplantning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+induction cooktop | element | NO | induksjonstopp | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+intercom | element | NO | porttelefon | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+intercom | element | NO | intercom | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] SYNONYM;product_name
+intermediate landing | element | NO | mellomrepos | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/iii/12-14 | § 12-14 første ledd bokstav e, veiledning: Mellomrepos må ha tilstrekkelig størrelse | 
+internal partition | element | NO | skillevegg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+interpreter position | element | NO | tolkeplass | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+intervenor adjacency zone | element | NO | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gloss: areal ved siden av døvblind person der intervenør (tolk eller veileder) kan stå eller sitte
+kickplate | element | NO | sparkeplate | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+kiosk | element | NO | kiosk | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+landmark | element | NO | landemerke | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+laundry appliance | element | NO | vaskemaskin | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] also tørketrommel for dryers
+laundry chute | element | NO | skittentøysjakt | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+level entry | element | NO | trinnfri inngang | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-4 | § 12-4 annet ledd bokstav c: Inngangspartier skal være trinnfrie | 
+lift car | element | NO | heisstol | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/i/12-3 | § 12-3 første ledd bokstav a og b: heisstol | 
+lift control | element | NO | betjeningspanel i heis | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+lift door | element | NO | heisdør | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+lift shaft | element | NO | heissjakt | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+light switch | element | NO | lysbryter | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+light well | element | NO | lysbrønn | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+lighting transition zone | element | NO | overgangssone for belysning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+low surface temperature radiator | element | NO | radiator med lav overflatetemperatur | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+lowered counter section | element | NO | senket skrankedel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+luminaire | element | NO | lysarmatur | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-4 | § 12-4 annet ledd bokstav a, veiledning: lysarmaturen må ikke blende | in 12-18 tredje ledd the word armatur means tap or fitting
+luminaire control | element | NO | lysstyring | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+mechanical plant | element | NO | tekniske installasjoner | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+medication storage | element | NO | legemiddelskap | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+memory box | element | NO | minneboks | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+menu | element | NO | meny | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+microwave | element | NO | mikrobølgeovn | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+mirror | element | NO | speil | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+motion-activated night lighting | element | NO | bevegelsesstyrt nattbelysning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+natural lighting | element | NO | dagslys | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+noise-absorbing floor | element | NO | lyddempende gulv | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+nurse call | element | NO | pasientsignalanlegg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+operable partition | element | NO | flyttbar skillevegg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+oven | element | NO | stekeovn | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+overhead hoist | element | NO | takløfter | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+overnight pathway lighting | element | NO | nattbelysning langs gangvei | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pager charging station | element | NO | ladestasjon for personsøkere | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+panic hardware | element | NO | panikkbeslag | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+passing bay | element | NO | møteplass | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-6 | § 12-6 femte ledd bokstav b, veiledning: møteplasser for korridorer | 
+peninsular wc | element | NO | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gloss: toalett som kan nås fra tre sider
+perch stool | element | NO | ståstol | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+personal cooling | element | NO | personlig kjøling | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+personal listening receiver | element | NO | mottaker til lytteanlegg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+personal pager system | element | NO | personsøkeranlegg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+planter | element | NO | plantekasse | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+platform lift | element | NO | løfteplattform | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/i/12-3 | § 12-3 første og annet ledd: løfteplattform kan erstatte heis | 
+pool hoist | element | NO | bassengløfter | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+portable floor hoist | element | NO | gulvløfter | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+property boundary | element | NO | eiendomsgrense | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+proximal stabilisation surface | element | NO | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gloss: flate som gir støtte nær kroppen for stabilitet (for eksempel for underarmer)
+public address system | element | NO | utropsanlegg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+public address system | element | NO | høyttaleranlegg | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pull-out drawer | element | NO | uttrekksskuff | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+push-pad | element | NO | trykkplate | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+queue system | element | NO | køsystem | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+quiet room | element | NO | stillerom | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+quiet zone | element | NO | stillesone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+radiant heating panel | element | NO | strålevarmepanel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ramp | element | NO | rampe | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/iii/12-16 | § 12-16 heading Rampe | 
+range hood | element | NO | kjøkkenvifte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+range hood | element | NO | avtrekkshette | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+reception counter | element | NO | resepsjonsskranke | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+recumbent rest surface | element | NO | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gloss: flate for å hvile liggende
+refrigerator | element | NO | kjøleskap | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+refuge area | element | NO | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gloss: sikkert område der personer som ikke kan benytte trapp kan vente på hjelp ved brann
+refuge intercom | element | NO | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gloss: samtaleanlegg i et sikkert oppholdsområde ved brann
+remote captioning network connection | element | NO | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gloss: nettverkstilkobling for fjerntekstet tale (sanntidstekst)
+remote door release | element | NO | fjernåpning av dør | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+switch | element | NO | bryter | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+rooflight | element | NO | overlys | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+safe | element | NO | seif | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+scene controller | element | NO | scenestyring | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+seated task provision | element | NO | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gloss: tilrettelegging for arbeidsoppgaver som utføres sittende
+seating alcove | element | NO | sittenisje | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sensory activity zone | element | NO | sansesone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sensory gradient | element | NO | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gloss: gradvis endring i sanseinntrykk mellom soner
+sensory retreat | element | NO | tilbaketrekningsrom | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sensory transition buffer | element | NO | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gloss: sone som demper overgangen mellom områder med ulikt sanseinntrykk
+sensory-reduced workstation | element | NO | skjermet arbeidsplass | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+service counter | element | NO | skranke | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+shelf | element | NO | hylle | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+shelf unit | element | NO | reol | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+shower | element | NO | dusj | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-9 | § 12-9 første ledd bokstav b: trinnfri dusjsone | 
+shower control | element | NO | dusjarmatur | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/iii/12-18 | § 12-18 tredje ledd bokstav c: Dusjarmaturen skal ha termostat | 
+sign | element | NO | skilt | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/iii/12-18 | § 12-18 heading: Skilt, styrings- og betjeningspanel, håndtak, armaturer og lignende | 
+sink | element | NO | vask | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sink | element | NO | kjøkkenvask | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sip-and-puff interface | element | NO | sug-og-blås-styring | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sling | element | NO | løftesele | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+smart lock | element | NO | smartlås | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+soap and shampoo dispenser | element | NO | såpe- og sjampodispenser | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+solar shading | element | NO | solskjerming | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sound field system | element | NO | lydfeltanlegg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+staff contact point | element | NO | kontaktpunkt for personalet | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+stair nosing | element | NO | trappenese | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] trappenese was looked for in 12-14 and not found there
+stairlift | element | NO | trappeheis | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+stairwell pressurisation | element | NO | trykksetting av trapperom | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+supplemental radiant heating | element | NO | supplerende strålevarme | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile building map station | element | NO | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gloss: stasjon med taktilt kart over bygningen
+tactile departure board | element | NO | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gloss: avgangstavle med taktil eller punktskrift-informasjon
+tactile map | element | NO | taktilt kart | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile model | element | NO | taktil modell | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile texture variety | element | NO | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gloss: variasjon i taktile overflater som orienteringshjelp
+tactile transition strip | element | NO | taktilt oppmerksomhetsfelt | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-4 | § 12-4 annet ledd bokstav b: visuelt og taktilt oppmerksomhetsfelt foran hovedinngangsdører | nearest established term; used at entrances, not necessarily for surface transitions in general. 12-14 tredje ledd c also uses farefelt before top stair step
+tap | element | NO | kran | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tap | element | NO | armatur | SYNONYM | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/iii/12-18 | § 12-18 tredje ledd bokstav c: Armaturen på servanter og i dusjer | 
+task lighting | element | NO | arbeidsbelysning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermal envelope | element | NO | klimaskjerm | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermal mass | element | NO | termisk masse | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermal zoning | element | NO | termisk soneinndeling | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermostat | element | NO | termostat | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/iii/12-18 | § 12-18 tredje ledd bokstav c: Dusjarmaturen skal ha termostat | 
+through-floor lift | element | NO | løfteplattform mellom etasjer | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 12-3 uses løfteplattform
+toilet | element | NO | toalett | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-9 | § 12-9 heading Bad og toalett | 
+toilet door | element | NO | toalettdør | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+toilet roll holder | element | NO | toalettpapirholder | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+toilet seat | element | NO | toalettsete | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+towel hook | element | NO | håndklekrok | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+transition zone | element | NO | overgangssone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tunable white luminaire | element | NO | tunable white-armatur | TRANSLATION | product_name | model_seed |  |  | [UNVERIFIED-TERMS]
+uninterruptible power supply | element | NO | avbruddsfri strømforsyning (UPS) | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vibrating wake-up alarm | element | NO | vibrerende vekkerklokke | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vibration isolation pad | element | NO | vibrasjonsdempende pute | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vibrotactile floor panel | element | NO | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gloss: gulvpanel som gir vibrasjon som varsel eller orientering
+visual intercom | element | NO | videoporttelefon | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+view to nature | element | NO | utsikt mot natur | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vision panel | element | NO | glassfelt i dør | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+visual paging display | element | NO | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gloss: skjerm som viser utrop eller tilkalling som tekst
+visual schedule board | element | NO | visuell dagsplan | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wall surface | element | NO | veggoverflate | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wardrobe | element | NO | garderobeskap | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wardrobe door | element | NO | skapdør | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wardrobe rail | element | NO | klesstang | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wash basin | element | NO | servant | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-9 | § 12-9 annet ledd bokstav c: Det skal være tilstrekkelig fri plass under servanten | 
+water feature | element | NO | vannelement | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wet room | element | NO | våtrom | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wheelchair position | element | NO | rullestolplass | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+window | element | NO | vindu | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/iii/12-17 | § 12-17 heading Vindu og andre glassfelt | 
+window operator | element | NO | vindusåpner | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 12-18 tredje ledd bokstav d speaks of one-hand operation via hendel
+window sill | element | NO | vindusbrett | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+window stay | element | NO | vindusstopper | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wireless pendant | element | NO | trådløs alarmknapp | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+work surface | element | NO | arbeidsflate | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+workstation | element | NO | arbeidsstasjon | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+zero-threshold shower | element | NO | trinnfri dusjsone | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-9 | § 12-9 første ledd bokstav b: trinnfri dusjsone | 
+clear width | parameter | NO | fri bredde | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/iii/12-13 | § 12-13 annet ledd bokstav a: dører skal ha fri bredde | 
+provision proportion | parameter | NO | andel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] generic word; see § 12-8 annet ledd Minst 1/10 av garderobene for a proportion stated in the regulation
+run length | parameter | NO | løpslengde | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+spacing | parameter | NO | avstand | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+notice period | parameter | NO | varslingsfrist | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+temperature variation over time | parameter | NO | temperaturvariasjon over tid | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+response time | parameter | NO | responstid | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+signal sound level | parameter | NO | lydnivå på signal | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+air temperature | parameter | NO | lufttemperatur | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+auto-shutoff delay | parameter | NO | tid før automatisk avstenging | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+backup power duration | parameter | NO | driftstid på reservestrøm | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+grip diameter | parameter | NO | diameter på grep | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 12-16 guidance gives diameter for round håndløper
+inclination angle | parameter | NO | helningsvinkel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+height above finish floor or ground | parameter | NO | høyde over ferdig gulv | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/iii/12-18 | § 12-18 tredje ledd bokstav a: betjeningshøyde mellom 0,8 m og 1,2 m over det ferdige gulvet | source gives the phrase over det ferdige gulvet; ground variant not checked
+travel distance | parameter | NO | gangavstand | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+clear floor area | parameter | NO | fri gulvplass | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-9 | § 12-9 første ledd bokstav a: fri gulvplass til snuareal for rullestol foran toalettet | 
+clearance | parameter | NO | klaring | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] § 12-9 annet ledd bokstav c uses fri plass under servanten; § 12-13 uses fri høyde
+placement offset | parameter | NO | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gloss: avstand en komponent er forskjøvet fra et referansepunkt
+depth | parameter | NO | dybde | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/iii/12-14 | § 12-14 annet ledd bokstav d: Dybden på repos skal være minimum | 
+component size | parameter | NO | størrelse på komponent | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+captioning accuracy | parameter | NO | nøyaktighet i teksting | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+carbon dioxide concentration | parameter | NO | CO2-konsentrasjon | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+coverage proportion | parameter | NO | dekningsgrad | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+character height | parameter | NO | tegnhøyde | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+count | parameter | NO | antall | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+chroma | parameter | NO | kroma | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+colour rendering index | parameter | NO | fargegjengivelsesindeks | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+level difference | parameter | NO | nivåforskjell | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-6 | § 12-6 tredje ledd: Nivåforskjeller skal være tydelig markert og tilstrekkelig belyst | 
+daylight availability | parameter | NO | tilgang på dagslys | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+illuminance | parameter | NO | belysningsstyrke | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door hold-open time | parameter | NO | åpenholdingstid for dør | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door opening time | parameter | NO | åpningstid for dør | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+operating travel | parameter | NO | slaglengde | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+duct velocity | parameter | NO | lufthastighet i kanal | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wait duration | parameter | NO | ventetid | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sight distance | parameter | NO | siktlengde | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+loop field strength | parameter | NO | feltstyrke i teleslynge | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+filtration efficiency | parameter | NO | filtervirkningsgrad | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+luminous intensity | parameter | NO | lysstyrke | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+flash rate | parameter | NO | blinkfrekvens | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+flicker frequency | parameter | NO | flimmerfrekvens | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+flicker modulation depth | parameter | NO | modulasjonsdybde for flimmer | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+room area | parameter | NO | romareal | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+surface gradient | parameter | NO | helning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+surface gradient | parameter | NO | stigning | SYNONYM | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/iii/12-16 | § 12-16 annet ledd: stigning maksimum 1:15 | 
+surface temperature | parameter | NO | overflatetemperatur | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+frequency response | parameter | NO | frekvensrespons | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ventilation rate | parameter | NO | luftskifte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+surface gloss | parameter | NO | overflateglans | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+grating gap width | parameter | NO | spaltebredde i rist | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+illuminance ratio | parameter | NO | belysningsstyrkeforhold | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+indoor ambient noise level | parameter | NO | bakgrunnsstøynivå innendørs | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sound insulation rating | parameter | NO | lydisolasjonsklasse | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+inter-room temperature difference | parameter | NO | temperaturforskjell mellom rom | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+light transmission | parameter | NO | lystransmisjon | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+load rating | parameter | NO | lastkapasitet | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+cable cross-section | parameter | NO | kabeltverrsnitt | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+luminaire cutoff angle | parameter | NO | avskjermingsvinkel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+maintenance interval | parameter | NO | vedlikeholdsintervall | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+melanopic illuminance | parameter | NO | melanopisk belysningsstyrke | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+luminance contrast | parameter | NO | luminanskontrast | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/iii/12-13 | § 12-13 fjerde ledd bokstav b: Luminanskontrasten skal være på minimum | 
+material density | parameter | NO | densitet | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+outlet water temperature | parameter | NO | vanntemperatur ved tappested | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pattern spatial frequency | parameter | NO | romfrekvens for mønster | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+detection range | parameter | NO | deteksjonsrekkevidde | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ingress protection rating | parameter | NO | IP-klasse | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+planting density | parameter | NO | plantetetthet | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pre-heating lead time | parameter | NO | forvarmingstid | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pressure differential | parameter | NO | trykkforskjell | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ramp run length | parameter | NO | rampelengde | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+rise | parameter | NO | opptrinn | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/iii/12-14 | § 12-14 første ledd bokstav c: samme høyde på opptrinn i hele trappens lengde | source covers the stair riser sense of rise only
+operating torque | parameter | NO | dreiemoment ved betjening | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 12-13 uses åpningskraft for force, not torque
+signal-to-noise ratio | parameter | NO | signal-støy-forhold | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+size of graphical symbols | parameter | NO | størrelse på piktogram | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 12-18 mentions piktogrammer
+slip resistance | parameter | NO | sklisikkerhet | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+solar heat gain coefficient | parameter | NO | g-verdi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+speed | parameter | NO | hastighet | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile character relief height | parameter | NO | relieffhøyde på taktile tegn | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile dome height | parameter | NO | høyde på taktile knotter | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile rib height | parameter | NO | høyde på taktile ribber | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermal transmittance | parameter | NO | U-verdi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermostat setpoint range | parameter | NO | innstillingsområde for termostat | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+volatile organic compound concentration | parameter | NO | konsentrasjon av flyktige organiske forbindelser (VOC) | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+travel time | parameter | NO | reisetid | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+unified glare rating | parameter | NO | UGR-verdi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vibration magnitude | parameter | NO | vibrasjonsnivå | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vibration frequency | parameter | NO | vibrasjonsfrekvens | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+visual character height | parameter | NO | skrifthøyde | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+window-to-wall ratio | parameter | NO | vindusandel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+engineering discipline coordination | method | NO | fagkoordinering | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+spatial change protocol | method | NO | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gloss: fastsatt fremgangsmåte når romlige forhold endres
+commissioning and compliance testing | method | NO | idriftsettelse og samsvarskontroll | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+periodic testing and maintenance | method | NO | periodisk kontroll og vedlikehold | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+attention restoration criteria | method | NO | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gloss: kriterier for miljø som gjenoppretter oppmerksomhet (attention restoration theory)
+fragrance-free policy and compliance | method | NO | retningslinjer for parfymefrihet | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+cleaning specification preserving surface performance | method | NO | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gloss: renholdsbeskrivelse som ivaretar overflatens egenskaper
+person-centred practice | method | NO | personsentrert praksis | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+conflict register | method | NO | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gloss: oversikt over motstridende krav mellom brukergrupper
+design-stage gate and brief | method | NO | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gloss: godkjenningspunkt og oppdragsbeskrivelse (byggeprogram) i prosjekteringsfasen
+evacuation and emergency planning | method | NO | rømnings- og beredskapsplanlegging | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+specialist consultant engagement | method | NO | bruk av spesialrådgiver | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+occupational therapy assessment | method | NO | ergoterapeutisk vurdering | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+workplace | space | NO | arbeidsplass | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+workplace | space | NO | arbeidsbygg | SYNONYM | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/_/attachment/inline/b5f1b3f7-be30-4561-a0b2-02822a9ef863:4fe0b38a7c54b9b7fc88ff61239e394c2daf5310/%C2%A7%2012-7.%20Krav%20til%20utforming%20av%20rom%20og%20annet%20oppholdsareal%2001.10.20-30.06.23.pdf | § 12-7 første ledd, veiledning: I byggverk for publikum og i arbeidsbygg | SYNONYM;code_term building-level term, not the workplace as a room
+hospitality building | space | NO | overnattings- og serveringsbygg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+entry or reception | space | NO | inngang og resepsjon | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+assembly space | space | NO | forsamlingslokale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+supported residential setting | space | NO | omsorgsbolig | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+bathroom | space | NO | bad | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-9 | § 12-9 heading Bad og toalett | 
+bedroom | space | NO | soverom | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+education building | space | NO | undervisningsbygg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+meeting space | space | NO | møterom | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+healthcare building | space | NO | helsebygg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+cultural building | space | NO | kulturbygg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+entry | space | NO | entré | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-8 | § 12-8 heading Entré og garderobe | 
+fitting room | space | NO | prøverom | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+quiet or sensory space | space | NO | stille- eller sanserom | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+garage and vehicle space | space | NO | garasje og biloppstillingsplass | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+hallway and internal circulation | space | NO | kommunikasjonsvei | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-6 | § 12-6 heading Kommunikasjonsvei: Kommunikasjonsveier skal være sikre og brukbare for den ferdsel og transport som forventes | 
+hallway and internal circulation | space | NO | gang | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+kitchen | space | NO | kjøkken | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+transport building | space | NO | transportbygg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+living room | space | NO | stue | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+retail and commercial building | space | NO | forretningsbygg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+plant room | space | NO | teknisk rom | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+primary occupied space | space | NO | rom for varig opphold | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/_/attachment/inline/b5f1b3f7-be30-4561-a0b2-02822a9ef863:4fe0b38a7c54b9b7fc88ff61239e394c2daf5310/%C2%A7%2012-7.%20Krav%20til%20utforming%20av%20rom%20og%20annet%20oppholdsareal%2001.10.20-30.06.23.pdf | § 12-7 annet ledd bokstav a: Rom for varig opphold skal ha høyde minimum 2,4 m | 
+staircase | space | NO | trapperom | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+waiting area | space | NO | venteområde | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+stair | element | NO | trapp | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/iii/12-14 | § 12-14 første ledd: Trapper skal være lette og sikre å gå i | 
+step | element | NO | trinn | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/iii/12-14 | § 12-14 første ledd bokstav b: over gulvet eller trinnet | 
+kerb ramp | element | NO | senket kantstein | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+accessible route | element | NO | tilgjengelig rute | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 12-13 fjerde ledd uses hovedatkomstvei for the main access route
+pedestrian crossing | element | NO | gangfelt | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+paved surface | element | NO | fast dekke | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+bollard | element | NO | pullert | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+protruding object | element | NO | utstikkende element | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-4 | § 12-4 første ledd, veiledning preaksepterte ytelser: Ingen utstikkende elementer som kan skade personer | 
+passenger drop-off zone | element | NO | av- og påstigningsplass | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+parking access aisle | element | NO | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gloss: sideareal ved siden av en tilgjengelig parkeringsplass
+ticket or payment machine | element | NO | billettautomat | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+revolving door | element | NO | dreiedør | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+power-assisted door operator | element | NO | automatisk døråpner | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/iii/12-13 | § 12-13 tredje ledd bokstav b: Automatisk døråpner skal monteres utenfor dørens slagradius | 
+door viewer | element | NO | dørspion | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+escalator and moving walkway | element | NO | rulletrapp og rullebånd | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wheelchair space in assembly seating | element | NO | rullestolplass i salong | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+stage and platform access | element | NO | tilgang til scene og podium | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+drinking fountain | element | NO | drikkefontene | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vending machine | element | NO | vareautomat | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+power outlet | element | NO | stikkontakt | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/iii/12-18 | § 12-18 tredje ledd bokstav e: Stikkontakter skal plasseres slik at personer med funksjonsnedsettelse kan betjene dem | 
+emergency lighting | element | NO | nødbelysning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+emergency exit signage | element | NO | rømningsskilt | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+evacuation chair | element | NO | evakueringsstol | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fire exit route | element | NO | rømningsvei | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/iii/12-16 | § 12-16 første ledd: Hvis rampen er del av en rømningsvei gjelder § 11-14 | 
+hand dryer and towel dispenser | element | NO | håndtørker og papirdispenser | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+baby change table | element | NO | stellebord | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+changing room bench | element | NO | garderobebenk | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+shower seat | element | NO | dusjsete | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-9 | § 12-9 annet ledd bokstav d, veiledning: dusjseter | 
+glass manifestation | element | NO | glassmarkør | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/iii/12-17 | § 12-17 annet ledd: kontrastmerkes med en glassmarkør | 
+directory board | element | NO | orienteringstavle | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+direction sign | element | NO | retningsskilt | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+infrared listening system | element | NO | infrarødt lytteanlegg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+FM listening system | element | NO | FM-lytteanlegg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+emergency voice communication | element | NO | nødtelefon | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+text relay and video relay point | element | NO | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gloss: sted for formidling av tekst eller tegnspråk via tolk på video
+balcony threshold | element | NO | terskel ved balkongdør | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 12-13 tredje ledd bokstav c: Terskler skal være trinnfrie
+mailbox and parcel locker | element | NO | postkasse og pakkeboks | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+protrusion | parameter | NO | utstikk | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+crossing time | parameter | NO | krysningstid | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+walking speed | parameter | NO | ganghastighet | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+surface firmness and stability | parameter | NO | dekkets fasthet og stabilitet | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+stair flight length | parameter | NO | lengde på trappeløp | TRANSLATION | code_term | instrument | https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/iii/12-14 | § 12-14 første ledd bokstav h: bredde på trappeløpet | source confirms trappeløp only
+co-design with disabled people | method | NO | brukermedvirkning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] general participation term; no established narrower term known
+wayfinding walk-through audit | method | NO | befaring av veifinning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]

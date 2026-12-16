@@ -1,0 +1,461 @@
+# PT | translator: model | date: 2026-12-15
+# concept_en | type | jurisdictions | form | alias_type | usage_type | attestation | source_url | locator | notes
+access control point | element | PT,EU | ponto de controlo de acessos | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+access control reader | element | PT,EU | leitor de controlo de acessos | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door | element | PT | porta | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 4.9 (Portas) | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+accessible garden | element | PT,EU | jardim acessível | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+seating | element | PT,EU | assentos | TRANSLATION | colloquial | model_seed |  |  | generic furniture sense [UNVERIFIED-TERMS]
+accessible switch | element | PT,EU | comutador adaptado | TRANSLATION | colloquial | model_seed |  |  | assistive-technology switch sense; "interruptor adaptado" also likely [UNVERIFIED-TERMS]
+accessible toilet | element | PT | instalação sanitária acessível | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.9, n.º 2.9.15 (instalações sanitárias acessíveis); 2.9.1 (aparelhos sanitários acessíveis) | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+accessible toilet | element | PT,EU | casa de banho acessível | SYNONYM | colloquial | model_seed |  |  | everyday wording; "WC acessível" also heard [UNVERIFIED-TERMS]
+acoustic buffer zone | element | PT,EU | zona-tampão acústica | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic ceiling panel | element | PT,EU | painel acústico de teto | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic door | element | PT,EU | porta acústica | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic paging system | element | PT,EU | sistema de chamada acústica | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic partition | element | PT,EU | divisória acústica | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic pod | element | PT,EU | cabina acústica | TRANSLATION | colloquial | model_seed |  |  | pod-type booth; "pod acústico" borrowed form also possible [UNVERIFIED-TERMS]
+acoustic sub-division | element | PT,EU | subdivisão acústica | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic wall panel | element | PT,EU | painel acústico de parede | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic zone | element | PT,EU | zona acústica | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+address numeral | element | PT,EU | número de polícia | TRANSLATION | colloquial | model_seed |  |  | street/door number; established Portuguese term [UNVERIFIED-TERMS]
+air filtration | element | PT,EU | filtração do ar | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+air handling unit filter | element | PT,EU | filtro da unidade de tratamento de ar | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+air terminal device | element | PT,EU | difusor de ar | TRANSLATION | colloquial | model_seed |  |  | also grelha de ar for return/extract [UNVERIFIED-TERMS]
+aisle | element | PT,EU | corredor | TRANSLATION | colloquial | model_seed |  |  | generic circulation aisle [UNVERIFIED-TERMS]
+aisle | element | PT,EU | coxia | SYNONYM | colloquial | model_seed |  |  | seating/theatre aisle sense only [UNVERIFIED-TERMS]
+appliance pedestal | element | PT,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | gloss: base elevada sob eletrodoméstico (por exemplo máquina de lavar) para facilitar o acesso [UNVERIFIED-TERMS]
+audio beacon | element | PT,EU | baliza sonora | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+audio description button | element | PT,EU | botão de audiodescrição | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+audio description infrastructure | element | PT,EU | infraestrutura de audiodescrição | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+auditory alert | element | PT | alerta sonoro | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.9, n.º 2.9.15 ("alerta luminoso e sonoro") | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+auracast transmitter | element | PT,EU | transmissor Auracast | TRANSLATION | product_name | model_seed |  |  | proper noun kept [UNVERIFIED-TERMS]
+automatic door | element | PT | porta de movimento automático | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 4.10 (Portas de movimento automático) | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+automatic door | element | PT,EU | porta automática | SYNONYM | colloquial | model_seed |  |  | everyday wording [UNVERIFIED-TERMS]
+bass trap | element | PT,EU | armadilha de graves | TRANSLATION | colloquial | model_seed |  |  | acoustic absorber for low frequencies [UNVERIFIED-TERMS]
+bath | element | PT | banheira | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.9, n.º 2.9.7 (banheiras acessíveis) | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+bathroom pre-heating | element | PT,EU | pré-aquecimento da casa de banho | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+beacon navigation | element | PT,EU | navegação por beacons | TRANSLATION | colloquial | model_seed |  |  | borrowed "beacon" used in Portuguese tech usage [UNVERIFIED-TERMS]
+bed | element | PT | cama | TRANSLATION | colloquial | other_source | https://business.turismodeportugal.pt/SiteCollectionDocuments/all-for-all/alojamento-turistico-mais-acessivel.pdf | secção 3 (Quarto Adaptado): "A altura da cama recomendada" | source: Turismo de Portugal guide, 16-03-2018
+bed-exit sensor | element | PT,EU | sensor de saída da cama | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+bedside control panel | element | PT,EU | painel de comando de cabeceira | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+blackout blind | element | PT,EU | estore blackout | TRANSLATION | colloquial | model_seed |  |  | "estore opaco" alternative [UNVERIFIED-TERMS]
+blind or solar shading | element | PT,EU | estore ou dispositivo de sombreamento solar | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile signage | element | PT | sinalização tátil | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 1.6, n.º 1.6.5 alínea 2 ("sinalização táctil" at crossings) | source spelling táctil; source use is tactile paving at crossings, general tactile signage sense (sinalética tátil) not verified; source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+breakout alcove | element | PT,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | gloss: pequeno recanto aberto para reuniões ou trabalho informal fora da sala principal [UNVERIFIED-TERMS]
+building entrance | element | PT,EU | entrada do edifício | TRANSLATION | colloquial | model_seed |  |  | DL 163/2006 4.14.1 speaks of "entradas/saídas acessíveis" but the phrase "entrada do edifício" was not found there [UNVERIFIED-TERMS]
+building management system | element | PT,EU | sistema de gestão técnica centralizada | TRANSLATION | colloquial | model_seed |  |  | GTC; "sistema de gestão do edifício (BMS)" also used [UNVERIFIED-TERMS]
+cabinet latch | element | PT,EU | trinco de armário | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+cabinet pull | element | PT,EU | puxador de armário | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+call point | element | PT,EU | ponto de chamada | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+call indicator light | element | PT,EU | indicador luminoso de chamada | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+canopy | element | PT,EU | pala | TRANSLATION | colloquial | model_seed |  |  | entrance canopy; "alpendre" for larger covered porch [UNVERIFIED-TERMS]
+visual caption display | element | PT,EU | painel de legendas | TRANSLATION | colloquial | model_seed |  |  | "ecrã de legendagem" also possible [UNVERIFIED-TERMS]
+carpet | element | PT | alcatifa | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 4.7, n.º 4.7.3 ("tapetes, passadeiras ou alcatifas") | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+carpet | element | PT | carpete | SYNONYM | colloquial | other_source | https://business.turismodeportugal.pt/SiteCollectionDocuments/all-for-all/alojamento-turistico-mais-acessivel.pdf | secção 8 (alergias respiratórias), alínea f ("tapetes e carpetes") | source: Turismo de Portugal guide, 16-03-2018
+ceiling hoist | element | PT,EU | grua de teto | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ceiling hoist track | element | PT,EU | calha da grua de teto | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+chemical fume extraction | element | PT,EU | extração de fumos químicos | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+clerestory | element | PT,EU | clerestório | TRANSLATION | colloquial | model_seed |  |  | architectural term; "janela alta" for the descriptive sense [UNVERIFIED-TERMS]
+colour-coded wayfinding zone | element | PT,EU | zona de orientação codificada por cores | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+contrast strip at level change | element | PT | faixa de cor contrastante | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.5, n.º 2.5.10 e Secção 1.3, n.º 1.3.1 alínea 1 | source phrase is "faixas com diferenciação de textura e cor contrastante" at ramp ends and stair landings; stair-edge strip sense not separately verified; source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+user-operated control | element | PT | comando | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 4.12 (Comandos e controlos) | source phrase "comandos e controlos"; source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+convex mirror | element | PT,EU | espelho convexo | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+cooktop | element | PT,EU | placa de cozinhar | TRANSLATION | colloquial | model_seed |  |  | "placa" in everyday kitchen usage [UNVERIFIED-TERMS]
+corner cabinet carousel | element | PT,EU | prateleira giratória para armário de canto | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+corridor | element | PT | corredor | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.3 (Patamares, galerias e corredores) | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+corridor junction | element | PT,EU | cruzamento de corredores | TRANSLATION | colloquial | model_seed |  |  | "entroncamento de corredores" for a T-junction [UNVERIFIED-TERMS]
+countertop | element | PT | bancada | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 3.3, n.º 3.3.3 (cozinhas; "bancadas") | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+defensible seating | element | PT,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | gloss: lugar sentado com as costas protegidas e boa visão do espaço, que dá sensação de segurança [UNVERIFIED-TERMS]
+desk | element | PT,EU | secretária | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+diffuse lighting | element | PT,EU | iluminação difusa | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+dimming control | element | PT,EU | regulador de intensidade luminosa | TRANSLATION | colloquial | model_seed |  |  | "dimmer" also used colloquially [UNVERIFIED-TERMS]
+dining table | element | PT | mesa de refeição | TRANSLATION | colloquial | other_source | https://business.turismodeportugal.pt/SiteCollectionDocuments/all-for-all/alojamento-turistico-mais-acessivel.pdf | secção 4 (Restaurantes e bares acessíveis): "mesas de refeição" | source: Turismo de Portugal guide, 16-03-2018
+directional speaker | element | PT,EU | altifalante direcional | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+dishwasher | element | PT,EU | máquina de lavar loiça | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door closer | element | PT,EU | fecha-portas | TRANSLATION | colloquial | model_seed |  |  | "mola de porta" also used [UNVERIFIED-TERMS]
+door frame | element | PT,EU | aro da porta | TRANSLATION | colloquial | model_seed |  |  | "aduela" for the lining; DL 163/2006 4.9.1 uses "batente ou guarnição" [UNVERIFIED-TERMS]
+door hardware | element | PT,EU | ferragens de porta | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door identification plate | element | PT,EU | placa de identificação de porta | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door lock | element | PT | fechadura | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 4.9, n.º 4.9.9 ("fechaduras") | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+door mat | element | PT,EU | capacho | TRANSLATION | colloquial | model_seed |  |  | "tapete de entrada" also used; DL 163/2006 4.7.3 treats "tapetes" as floor covering [UNVERIFIED-TERMS]
+drain | element | PT,EU | ralo | TRANSLATION | colloquial | model_seed |  |  | interior drain [UNVERIFIED-TERMS]
+drain | element | PT | sumidouro | SYNONYM | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 1.6, n.º 1.6.5 alínea 3 ("sumidouros") | street storm drain sense; source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+drain cover | element | PT,EU | grelha de ralo | TRANSLATION | colloquial | model_seed |  |  | DL 163/2006 4.7.4 uses "grelhas" generically for floor gratings [UNVERIFIED-TERMS]
+drainage channel | element | PT,EU | caleira de drenagem | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+duct | element | PT,EU | conduta | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+electric vehicle charge point | element | PT,EU | posto de carregamento de veículos elétricos | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+emergency pull cord | element | PT | cabo de puxar | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.9, n.º 2.9.15 alínea 4 ("botões de puxar ou cabos de puxar") | terminals of accessible-toilet alarm; commercial term "cordão de alarme" not verified; source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+entrance door | element | PT | porta de entrada | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.2, n.º 2.2.3 ("portas de entrada/saída dos edifícios") | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+entrance landing | element | PT,EU | patamar de entrada | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+entrance luminaire | element | PT,EU | luminária de entrada | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+entrance vestibule | element | PT,EU | vestíbulo de entrada | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+entry activation control | element | PT,EU | dispositivo de acionamento da porta | TRANSLATION | colloquial | model_seed |  |  | DL 163/2006 4.10.2 uses "dispositivos de operação" for automatic doors [UNVERIFIED-TERMS]
+entry atrium | element | PT | átrio de entrada | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 3.2, n.º 3.2.5 ("átrio de entrada"); Secção 2.2 (Átrios) | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+environmental control unit | element | PT,EU | unidade de controlo ambiental | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+escalator | element | PT,EU | escada rolante | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+evacuation lift | element | PT,EU | ascensor de evacuação | TRANSLATION | colloquial | model_seed |  |  | "elevador de evacuação" in everyday use; DL 163/2006 uses ascensor [UNVERIFIED-TERMS]
+external keypad | element | PT,EU | teclado exterior | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+extract fan | element | PT,EU | ventilador de extração | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+extract ventilation | element | PT,EU | ventilação por extração | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+eye-gaze screen | element | PT,EU | ecrã com controlo ocular | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fire alarm panel | element | PT,EU | central de alarme de incêndio | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fire door | element | PT,EU | porta corta-fogo | TRANSLATION | colloquial | model_seed |  |  | everyday term [UNVERIFIED-TERMS]
+fire door | element | PT | porta de segurança contra incêndio | SYNONYM | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 4.9, n.º 4.9.13 | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+fixed storage | element | PT,EU | arrumação fixa | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+floating plant room | element | PT,EU | sala técnica flutuante | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+floor surface | element | PT | piso | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 4.7 (Pisos e seus revestimentos) | source phrase "pisos e seus revestimentos"; source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+flush control | element | PT | comando de acionamento da descarga | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.9, n.º 2.9.12 alínea 3 (urinol); 2.9.17 ("válvulas de descarga da sanita") | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+flush control | element | PT | autoclismo | SYNONYM | colloquial | other_source | https://business.turismodeportugal.pt/SiteCollectionDocuments/all-for-all/recomendacoes-omt-turismo-acessivel-para-todos.pdf | Instalações sanitárias: "torneiras e dos autoclismos" | cistern/flush sense; source: UNWTO recommendations, free translation by Turismo de Portugal (translated text, not original PT drafting)
+focus room | element | PT,EU | sala de concentração | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fold-down seat | element | PT | assento rebatível | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.9, n.º 2.9.11 alínea 3 | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+fold-down shower seat | element | PT | assento rebatível da base de duche | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.9, n.º 2.9.11 | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+fragrance-free zone | element | PT,EU | zona sem fragrâncias | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+furniture layout | element | PT,EU | disposição do mobiliário | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+garage door | element | PT,EU | porta de garagem | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+garage interior door | element | PT,EU | porta interior da garagem | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+garden path | element | PT,EU | caminho de jardim | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+gate | element | PT | portão | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.8, n.º 2.8.4 ("barreiras, portões") | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+glazing | element | PT | envidraçado | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 4.9, n.º 4.9.14 ("superfícies envidraçadas") | source phrase "superfícies envidraçadas"; source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+gradual lighting transition zone | element | PT,EU | zona de transição gradual de iluminação | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+green wall | element | PT,EU | parede verde | TRANSLATION | colloquial | model_seed |  |  | "jardim vertical" also used [UNVERIFIED-TERMS]
+handrail | element | PT | corrimão | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 4.11 (Corrimãos e barras de apoio) | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+hanging rod | element | PT | varão | TRANSLATION | colloquial | other_source | https://business.turismodeportugal.pt/SiteCollectionDocuments/all-for-all/alojamento-turistico-mais-acessivel.pdf | secção 3 (Quarto Adaptado): "varão do roupeiro" | source phrase "varão do roupeiro"; source: Turismo de Portugal guide, 16-03-2018
+haptic communication clear floor zone | element | PT,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | gloss: zona de piso livre reservada ao contacto tátil entre pessoas surdocegas e o seu interlocutor [UNVERIFIED-TERMS]
+hard floor strip | element | PT,EU | faixa de piso duro | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+heated floor | element | PT,EU | piso radiante | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+heated towel rail | element | PT,EU | toalheiro aquecido | TRANSLATION | colloquial | model_seed |  |  | "radiador toalheiro" also used [UNVERIFIED-TERMS]
+height-adjustable base unit | element | PT,EU | módulo base de altura regulável | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+height-adjustable changing bench | element | PT,EU | banco de muda de altura regulável | TRANSLATION | colloquial | model_seed |  |  | adult/child changing bench; no verified established term [UNVERIFIED-TERMS]
+height-adjustable desk | element | PT,EU | secretária de altura regulável | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+hepa filtration | element | PT,EU | filtração HEPA | TRANSLATION | colloquial | model_seed |  |  | acronym kept [UNVERIFIED-TERMS]
+hoist motor unit | element | PT,EU | unidade motorizada da grua | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+horizontal rail or ledge | element | PT,EU | barra ou rebordo horizontal de apoio | TRANSLATION | colloquial | model_seed |  |  | DL 163/2006 4.9.11 names a fixed "barra horizontal" on doors [UNVERIFIED-TERMS]
+hvac system | element | PT,EU | sistema de AVAC | TRANSLATION | colloquial | model_seed |  |  | AVAC = aquecimento, ventilação e ar condicionado [UNVERIFIED-TERMS]
+hydrotherapy pool | element | PT,EU | piscina de hidroterapia | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+indirect lighting | element | PT,EU | iluminação indireta | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+individual environmental control | element | PT,EU | controlo ambiental individual | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+indoor air quality | element | PT,EU | qualidade do ar interior | TRANSLATION | colloquial | model_seed |  |  | abbreviated QAI [UNVERIFIED-TERMS]
+interior planting | element | PT,EU | plantas de interior | TRANSLATION | colloquial | model_seed |  |  | "vegetação interior" also used [UNVERIFIED-TERMS]
+induction cooktop | element | PT,EU | placa de indução | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+intercom | element | PT | intercomunicador | TRANSLATION | colloquial | other_source | https://www.cm-vfxira.pt/uploads/writer_file/document/10482/projeto_revisao_DL163-2006.pdf | n.º 3.7.3 (postos de abastecimento) | source: municipal-hosted draft revision of DL 163/2006 (not enacted text)
+intermediate landing | element | PT | patim intermédio | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.4, n.º 2.4.2 alínea 2; Secção 1.7, n.º 1.7.3 alínea 3 | stair intermediate landing; for ramps the source says "plataformas horizontais de descanso" (Secção 2.5, n.º 2.5.5); source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+internal partition | element | PT,EU | divisória interior | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+interpreter position | element | PT,EU | posição do intérprete de língua gestual | TRANSLATION | colloquial | model_seed |  |  | Turismo de Portugal guide (secção 5, Salas de reuniões) names "intérpretes de Língua Gestual Portuguesa" but not the position [UNVERIFIED-TERMS]
+intervenor adjacency zone | element | PT,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | gloss: zona junto ao utilizador surdocego destinada ao intérprete-guia ou interveniente que o acompanha [UNVERIFIED-TERMS]
+kickplate | element | PT,EU | placa de proteção de porta | TRANSLATION | colloquial | model_seed |  |  | door kickplate sense; DL 163/2006 3.3.3 "soco" means plinth under countertops [UNVERIFIED-TERMS]
+kiosk | element | PT,EU | quiosque | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+landmark | element | PT,EU | ponto de referência | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+laundry appliance | element | PT,EU | equipamento de lavandaria | TRANSLATION | colloquial | model_seed |  |  | "máquina de lavar roupa" for the washing machine [UNVERIFIED-TERMS]
+laundry chute | element | PT,EU | conduta para roupa suja | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+level entry | element | PT,EU | entrada de nível | TRANSLATION | colloquial | model_seed |  |  | DL 163/2006 3.5.3 uses "acessível de nível" [UNVERIFIED-TERMS]
+lift car | element | PT | cabina de ascensor | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.6, n.º 2.6.2 ("cabinas") | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+lift control | element | PT | dispositivo de comando do ascensor | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.6, n.º 2.6.5; Secção 4.12, n.º 4.12.2 | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+lift door | element | PT | porta de ascensor | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.6, n.º 2.6.4 ("portas dos ascensores") | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+lift shaft | element | PT,EU | caixa de ascensor | TRANSLATION | colloquial | model_seed |  |  | "poço" for the pit [UNVERIFIED-TERMS]
+light switch | element | PT | comutador de luz | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 4.12, n.º 4.12.2 ("comutadores de luz") | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+light switch | element | PT,EU | interruptor de luz | SYNONYM | colloquial | model_seed |  |  | everyday wording; DL 163/2006 4.10.2 also uses "interruptores" [UNVERIFIED-TERMS]
+light well | element | PT,EU | poço de luz | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+lighting transition zone | element | PT,EU | zona de transição de iluminação | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+low surface temperature radiator | element | PT,EU | radiador de baixa temperatura superficial | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+lowered counter section | element | PT,EU | troço rebaixado de balcão | TRANSLATION | colloquial | model_seed |  |  | DL 163/2006 Secção 2.12 gives a counter height range but no term for the lowered section [UNVERIFIED-TERMS]
+luminaire | element | PT,EU | luminária | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+luminaire control | element | PT,EU | comando de luminárias | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+mechanical plant | element | PT,EU | instalações mecânicas | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+medication storage | element | PT,EU | armazenamento de medicamentos | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+memory box | element | PT,EU | caixa de memórias | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+menu | element | PT | ementa | TRANSLATION | colloquial | other_source | https://business.turismodeportugal.pt/SiteCollectionDocuments/all-for-all/alojamento-turistico-mais-acessivel.pdf | secção 4 (Restaurantes e bares acessíveis): "a ementa e a carta de vinhos" | source: Turismo de Portugal guide, 16-03-2018
+menu | element | PT,EU | menu | SYNONYM | colloquial | model_seed |  |  | borrowed word, everyday [UNVERIFIED-TERMS]
+microwave | element | PT,EU | micro-ondas | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+mirror | element | PT | espelho | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.9, n.º 2.9.14 (espelhos sobre lavatórios); Secção 2.10, n.º 2.10.5 | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+motion-activated night lighting | element | PT,EU | iluminação noturna com deteção de movimento | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+natural lighting | element | PT,EU | iluminação natural | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+noise-absorbing floor | element | PT,EU | piso com absorção acústica | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+nurse call | element | PT,EU | chamada de enfermagem | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+operable partition | element | PT,EU | divisória amovível | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+oven | element | PT,EU | forno | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+overhead hoist | element | PT,EU | grua suspensa | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+overnight pathway lighting | element | PT,EU | iluminação noturna de percurso | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pager charging station | element | PT,EU | base de carregamento de pagers | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+panic hardware | element | PT,EU | barra antipânico | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+passing bay | element | PT,EU | zona de cruzamento | TRANSLATION | colloquial | model_seed |  |  | DL 163/2006 4.3.3 allows narrower stretches with manoeuvre zones but names no "passing bay" [UNVERIFIED-TERMS]
+peninsular wc | element | PT,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | gloss: sanita com acesso livre por ambos os lados, para transferência lateral pela esquerda ou pela direita [UNVERIFIED-TERMS]
+perch stool | element | PT,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | gloss: banco alto que permite estar semissentado, com os pés no chão [UNVERIFIED-TERMS]
+personal cooling | element | PT,EU | arrefecimento pessoal | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+personal listening receiver | element | PT,EU | recetor de escuta individual | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+personal pager system | element | PT,EU | sistema de pagers pessoais | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+planter | element | PT,EU | floreira | TRANSLATION | colloquial | model_seed |  |  | DL 163/2006 4.13.1 "caldeiras das árvores" concerns tree pits [UNVERIFIED-TERMS]
+platform lift | element | PT | plataforma elevatória | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.7 (Plataformas elevatórias) | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+pool hoist | element | PT | grua elevatória | TRANSLATION | colloquial | other_source | https://business.turismodeportugal.pt/SiteCollectionDocuments/all-for-all/alojamento-turistico-mais-acessivel.pdf | secção 5 (Serviços complementares acessíveis), Piscina, alínea d | source: Turismo de Portugal guide, 16-03-2018
+portable floor hoist | element | PT,EU | grua móvel de chão | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+property boundary | element | PT,EU | limite da propriedade | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+proximal stabilisation surface | element | PT,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | gloss: superfície que permite apoiar o antebraço ou o tronco para estabilizar a parte proximal do corpo durante uma tarefa [UNVERIFIED-TERMS]
+public address system | element | PT,EU | sistema de difusão sonora | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pull-out drawer | element | PT,EU | gaveta extraível | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+push-pad | element | PT,EU | placa de acionamento | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+queue system | element | PT,EU | sistema de gestão de filas de espera | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+quiet room | element | PT,EU | sala silenciosa | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+quiet zone | element | PT,EU | zona silenciosa | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+radiant heating panel | element | PT,EU | painel radiante de aquecimento | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ramp | element | PT | rampa | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.5 (Rampas) | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+range hood | element | PT,EU | exaustor | TRANSLATION | colloquial | model_seed |  |  | kitchen extractor hood [UNVERIFIED-TERMS]
+reception counter | element | PT,EU | balcão de receção | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+recumbent rest surface | element | PT,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | gloss: superfície onde a pessoa pode descansar deitada [UNVERIFIED-TERMS]
+refrigerator | element | PT,EU | frigorífico | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+refuge area | element | PT,EU | zona de refúgio | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+refuge intercom | element | PT,EU | intercomunicador da zona de refúgio | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+remote captioning network connection | element | PT,EU | ligação de rede para legendagem remota | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+remote door release | element | PT,EU | abertura remota de porta | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+switch | element | PT | interruptor | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 4.10, n.º 4.10.2 ("tapete ou interruptores") | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+rooflight | element | PT,EU | claraboia | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+safe | element | PT,EU | cofre | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+scene controller | element | PT,EU | controlador de cenários de iluminação | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+seated task provision | element | PT,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | gloss: possibilidade de executar uma tarefa sentado, com bancada ou posto adaptado [UNVERIFIED-TERMS]
+seating alcove | element | PT,EU | recanto de estar | TRANSLATION | colloquial | model_seed |  |  | descriptive; no verified established term [UNVERIFIED-TERMS]
+sensory activity zone | element | PT,EU | zona de atividade sensorial | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sensory gradient | element | PT,EU | gradiente sensorial | TRANSLATION | colloquial | model_seed |  |  | calque of English usage [UNVERIFIED-TERMS]
+sensory retreat | element | PT,EU | espaço de refúgio sensorial | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sensory transition buffer | element | PT,EU | zona de transição sensorial | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sensory-reduced workstation | element | PT,EU | posto de trabalho com estímulos sensoriais reduzidos | TRANSLATION | colloquial | model_seed |  |  | descriptive [UNVERIFIED-TERMS]
+service counter | element | PT | balcão de atendimento | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.12 (Balcões e guichés de atendimento) | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+shelf | element | PT,EU | prateleira | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+shelf unit | element | PT,EU | estante | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+shower | element | PT | base de duche | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.9, n.os 2.9.8 a 2.9.11 ("bases de duche acessíveis") | shower tray/area; "duche" also used by guide in secção 5; source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+shower | element | PT | duche | SYNONYM | colloquial | other_source | https://business.turismodeportugal.pt/SiteCollectionDocuments/all-for-all/alojamento-turistico-mais-acessivel.pdf | secção 5 (Serviços complementares acessíveis), Piscina, alínea a ("duche, lava pés") | source: Turismo de Portugal guide, 16-03-2018
+shower control | element | PT,EU | comando do duche | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sign | element | PT | placa de sinalização | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 4.3, n.º 4.3.2; Secção 4.14 (Sinalização e orientação) | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+sink | element | PT,EU | lava-loiça | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sip-and-puff interface | element | PT,EU | interface de sopro e sucção | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sling | element | PT,EU | arnês de transferência | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+smart lock | element | PT,EU | fechadura inteligente | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+soap and shampoo dispenser | element | PT,EU | dispensador de sabonete e champô | TRANSLATION | colloquial | model_seed |  |  | DL 163/2006 2.9.17 mentions "saboneteiras" [UNVERIFIED-TERMS]
+solar shading | element | PT,EU | proteção solar | TRANSLATION | colloquial | model_seed |  |  | "sombreamento solar" also used [UNVERIFIED-TERMS]
+sound field system | element | PT,EU | sistema de campo sonoro | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+staff contact point | element | PT,EU | ponto de contacto de funcionários | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+stair nosing | element | PT | focinho do degrau | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 4.5, n.º 4.5.2 ("focinho dos degraus"); Secção 1.4, n.º 1.4.1 | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+stairlift | element | PT,EU | cadeira elevatória de escada | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+stairlift | element | PT | plataforma elevatória de escada | SYNONYM | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 3.2, n.º 3.2.2 alínea 1 | source names stair platform lifts; seated stairlift sense not separately verified; source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+stairwell pressurisation | element | PT,EU | pressurização da caixa de escada | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+supplemental radiant heating | element | PT,EU | aquecimento radiante suplementar | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile building map station | element | PT,EU | ponto de mapa tátil do edifício | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile departure board | element | PT,EU | painel tátil de partidas | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile map | element | PT,EU | mapa tátil | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile model | element | PT,EU | maqueta tátil | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile texture variety | element | PT,EU | variedade de texturas táteis | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile transition strip | element | PT,EU | faixa de transição tátil | TRANSLATION | colloquial | model_seed |  |  | DL 163/2006 1.3.1 speaks of "faixa de aproximação" with different texture [UNVERIFIED-TERMS]
+tap | element | PT | torneira | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.9, n.º 2.9.17 alínea 5 | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+task lighting | element | PT,EU | iluminação de tarefa | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermal envelope | element | PT,EU | envolvente térmica | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermal mass | element | PT,EU | massa térmica | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermal zoning | element | PT,EU | zonamento térmico | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermostat | element | PT,EU | termóstato | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+through-floor lift | element | PT,EU | plataforma elevatória vertical | TRANSLATION | colloquial | model_seed |  |  | "elevador doméstico" also used [UNVERIFIED-TERMS]
+toilet | element | PT | sanita | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.9, n.º 2.9.4 ("sanitas acessíveis") | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+toilet door | element | PT | porta de instalação sanitária | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.9, n.º 2.9.20 ("porta de acesso a instalações sanitárias") | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+toilet roll holder | element | PT | suporte de papel higiénico | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.9, n.º 2.9.17 ("suportes de papel higiénico") | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+toilet seat | element | PT | assento da sanita | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.9, n.º 2.9.4 alínea 1 | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+towel hook | element | PT,EU | cabide para toalhas | TRANSLATION | colloquial | model_seed |  |  | DL 163/2006 2.9.17 mentions "suportes de toalhas" [UNVERIFIED-TERMS]
+transition zone | element | PT,EU | zona de transição | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tunable white luminaire | element | PT,EU | luminária de luz branca ajustável | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+uninterruptible power supply | element | PT,EU | fonte de alimentação ininterrupta | TRANSLATION | colloquial | model_seed |  |  | UPS also used [UNVERIFIED-TERMS]
+vibrating wake-up alarm | element | PT,EU | despertador vibratório | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vibrating wake-up alarm | element | PT | alarme vibratório | SYNONYM | colloquial | other_source | https://business.turismodeportugal.pt/SiteCollectionDocuments/all-for-all/alojamento-turistico-mais-acessivel.pdf | secção 9 (Boas práticas internacionais: Scandic Hotels): "Alarmes vibratórios que acionam também os alarmes antifogo" | fire-alarm context; wake-up sense inferred; source: Turismo de Portugal guide, 16-03-2018
+vibration isolation pad | element | PT,EU | apoio antivibrático | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vibrotactile floor panel | element | PT,EU | painel de piso vibrotátil | TRANSLATION | colloquial | model_seed |  |  | calque; no established term verified [UNVERIFIED-TERMS]
+visual intercom | element | PT,EU | videoporteiro | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+view to nature | element | PT,EU | vista para a natureza | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vision panel | element | PT,EU | painel envidraçado de porta | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+visual paging display | element | PT,EU | painel visual de chamada | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+visual schedule board | element | PT,EU | horário visual | TRANSLATION | colloquial | model_seed |  |  | autism-sector usage [UNVERIFIED-TERMS]
+wall surface | element | PT,EU | superfície da parede | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wardrobe | element | PT | roupeiro | TRANSLATION | colloquial | other_source | https://business.turismodeportugal.pt/SiteCollectionDocuments/all-for-all/alojamento-turistico-mais-acessivel.pdf | secção 3 (Quarto Adaptado): "varão do roupeiro" | source: Turismo de Portugal guide, 16-03-2018
+wardrobe door | element | PT,EU | porta de roupeiro | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wardrobe rail | element | PT | varão do roupeiro | TRANSLATION | colloquial | other_source | https://business.turismodeportugal.pt/SiteCollectionDocuments/all-for-all/alojamento-turistico-mais-acessivel.pdf | secção 3 (Quarto Adaptado) | source: Turismo de Portugal guide, 16-03-2018
+wash basin | element | PT | lavatório | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.9, n.º 2.9.13 (lavatórios acessíveis) | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+water feature | element | PT,EU | elemento de água | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wet room | element | PT,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | gloss: casa de banho com pavimento contínuo e duche ao nível do piso, sem base de duche elevada [UNVERIFIED-TERMS]
+wheelchair position | element | PT | lugar para pessoa em cadeira de rodas | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 3.6, n.os 3.6.1 e 3.6.2 ("lugares especialmente destinados a pessoas em cadeiras de rodas") | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+window | element | PT | janela | TRANSLATION | colloquial | other_source | https://business.turismodeportugal.pt/SiteCollectionDocuments/all-for-all/alojamento-turistico-mais-acessivel.pdf | secção 3 (Quarto Adaptado): "O acesso às janelas" | source: Turismo de Portugal guide, 16-03-2018
+window operator | element | PT,EU | dispositivo de manobra da janela | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+window sill | element | PT,EU | peitoril | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+window stay | element | PT,EU | limitador de abertura de janela | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wireless pendant | element | PT,EU | pendente de alarme sem fios | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+work surface | element | PT,EU | superfície de trabalho | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+workstation | element | PT,EU | posto de trabalho | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+zero-threshold shower | element | PT,EU | duche ao nível do piso | TRANSLATION | colloquial | model_seed |  |  | DL 163/2006 2.9.10 limits the lip to a stated height but names no zero-threshold type [UNVERIFIED-TERMS]
+clear width | parameter | PT | largura livre | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 4.3 (Largura livre) | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+clear width | parameter | PT | largura útil | SYNONYM | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 4.9, n.º 4.9.1 (vãos de porta); Secção 2.8, n.º 2.8.2 | used for door openings and parking bays; source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+provision proportion | parameter | PT,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | gloss: proporção do total de elementos ou lugares que devem ser acessíveis (a lei fixa percentagens e números mínimos) [UNVERIFIED-TERMS]
+run length | parameter | PT,EU | comprimento do lanço | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+spacing | parameter | PT | espaçamento | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.5, n.º 2.5.11 ("espaçamento entre elementos verticais") | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+notice period | parameter | PT,EU | prazo de pré-aviso | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+temperature variation over time | parameter | PT,EU | variação da temperatura ao longo do tempo | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+response time | parameter | PT,EU | tempo de resposta | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+signal sound level | parameter | PT,EU | nível sonoro do sinal | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+air temperature | parameter | PT,EU | temperatura do ar | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+auto-shutoff delay | parameter | PT,EU | atraso do desligamento automático | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+backup power duration | parameter | PT,EU | autonomia da alimentação de emergência | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+grip diameter | parameter | PT | diâmetro da superfície de preensão | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 4.11, n.º 4.11.1 ("diâmetro ou largura das superfícies de preensão") | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+inclination angle | parameter | PT,EU | ângulo de inclinação | TRANSLATION | colloquial | model_seed |  |  | DL 163/2006 states slopes as percentages under "inclinação" [UNVERIFIED-TERMS]
+height above finish floor or ground | parameter | PT | altura ao piso | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.11, n.º 2.11.1 alínea 3 ("uma altura do piso"); Secção 4.2 (Alcance) | source phrasing "altura do piso"; source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+travel distance | parameter | PT | distância de percurso | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 1.1, n.º 1.1.5 ("distâncias de percurso") | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+clear floor area | parameter | PT | zona livre | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 4.1, n.º 4.1.1 (Zonas de permanência) | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+clearance | parameter | PT | espaço livre | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.11, n.º 2.11.1 alínea 3 | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+placement offset | parameter | PT | afastamento | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.9, n.º 2.9.12 alínea 4 ("afastamento de 0,3 m do eixo do urinol") | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+depth | parameter | PT | profundidade | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.4, n.º 2.4.2 | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+component size | parameter | PT,EU | dimensão do componente | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+captioning accuracy | parameter | PT,EU | precisão da legendagem | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+carbon dioxide concentration | parameter | PT,EU | concentração de dióxido de carbono | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+coverage proportion | parameter | PT,EU | proporção de cobertura | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+character height | parameter | PT | altura dos caracteres | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 4.14, n.º 4.14.6 alínea 3 | source use is floor-number signs; AO90 spelling carateres also exists; source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+count | parameter | PT,EU | quantidade | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+chroma | parameter | PT,EU | croma | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+colour rendering index | parameter | PT,EU | índice de restituição cromática | TRANSLATION | colloquial | model_seed |  |  | abbreviated IRC [UNVERIFIED-TERMS]
+colour temperature | parameter | PT,EU | temperatura de cor | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+level difference | parameter | PT | desnível | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 4.8 (Ressaltos no piso); Secção 2.5, n.º 2.5.1 | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+daylight availability | parameter | PT,EU | disponibilidade de luz natural | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+illuminance | parameter | PT,EU | iluminância | TRANSLATION | colloquial | model_seed |  |  | "nível de iluminação" in everyday usage [UNVERIFIED-TERMS]
+door hold-open time | parameter | PT,EU | tempo de permanência da porta aberta | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door opening time | parameter | PT,EU | tempo de abertura da porta | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+operating travel | parameter | PT,EU | curso de acionamento | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+duct velocity | parameter | PT,EU | velocidade do ar na conduta | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wait duration | parameter | PT,EU | tempo de espera | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sight distance | parameter | PT,EU | distância de visibilidade | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+loop field strength | parameter | PT,EU | intensidade do campo magnético do circuito de indução | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+filtration efficiency | parameter | PT,EU | eficiência de filtração | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+luminous intensity | parameter | PT,EU | intensidade luminosa | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+flash rate | parameter | PT,EU | frequência de intermitência | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+flicker frequency | parameter | PT,EU | frequência de cintilação | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+flicker modulation depth | parameter | PT,EU | profundidade de modulação da cintilação | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+room area | parameter | PT,EU | área do compartimento | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+surface gradient | parameter | PT | inclinação do piso | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 4.7, n.º 4.7.5 ("inclinação dos pisos e dos seus revestimentos") | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+surface temperature | parameter | PT,EU | temperatura superficial | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+frequency response | parameter | PT,EU | resposta em frequência | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ventilation rate | parameter | PT,EU | taxa de ventilação | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+surface gloss | parameter | PT,EU | brilho da superfície | TRANSLATION | colloquial | model_seed |  |  | DL 163/2006 4.7.2 requires "acabamento não polido" without naming gloss as a parameter [UNVERIFIED-TERMS]
+grating gap width | parameter | PT,EU | largura da fresta da grelha | TRANSLATION | colloquial | model_seed |  |  | DL 163/2006 4.7.4 uses "grelhas, buracos ou frestas" [UNVERIFIED-TERMS]
+illuminance ratio | parameter | PT,EU | razão de iluminâncias | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+indoor ambient noise level | parameter | PT,EU | nível de ruído ambiente interior | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sound insulation rating | parameter | PT,EU | índice de isolamento sonoro | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+inter-room temperature difference | parameter | PT,EU | diferença de temperatura entre compartimentos | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+light transmission | parameter | PT,EU | transmissão luminosa | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+load rating | parameter | PT,EU | capacidade de carga | TRANSLATION | colloquial | model_seed |  |  | DL 163/2006 2.9.16 states a load the grab bars must bear without naming the parameter [UNVERIFIED-TERMS]
+cable cross-section | parameter | PT,EU | secção do cabo | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+luminaire cutoff angle | parameter | PT,EU | ângulo de corte da luminária | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+maintenance interval | parameter | PT,EU | intervalo de manutenção | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+melanopic illuminance | parameter | PT,EU | iluminância melanópica | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+luminance contrast | parameter | PT,EU | contraste de luminância | TRANSLATION | colloquial | model_seed |  |  | DL 163/2006 speaks of "cor contrastante" and reflectância, not luminance contrast [UNVERIFIED-TERMS]
+material density | parameter | PT,EU | massa volúmica | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+outlet water temperature | parameter | PT,EU | temperatura da água à saída | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pattern spatial frequency | parameter | PT,EU | frequência espacial do padrão | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+detection range | parameter | PT,EU | alcance de deteção | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ingress protection rating | parameter | PT,EU | grau de proteção IP | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+planting density | parameter | PT,EU | densidade de plantação | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pre-heating lead time | parameter | PT,EU | antecedência do pré-aquecimento | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pressure differential | parameter | PT,EU | diferença de pressão | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ramp run length | parameter | PT | projeção horizontal | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.5, n.º 2.5.1 ("projecção horizontal") | source spelling projecção; source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+rise | parameter | PT | altura do espelho | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 1.3, n.º 1.3.1 alínea 2 ("Altura (espelho)") | riser height of a step; source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+operating torque | parameter | PT,EU | binário de acionamento | TRANSLATION | colloquial | model_seed |  |  | DL 163/2006 4.12.1 states operating force in newtons, not torque [UNVERIFIED-TERMS]
+signal-to-noise ratio | parameter | PT,EU | relação sinal-ruído | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+size of graphical symbols | parameter | PT,EU | dimensão dos símbolos gráficos | TRANSLATION | colloquial | model_seed |  |  | DL 163/2006 2.8.2 alínea 7 gives a parking symbol size [UNVERIFIED-TERMS]
+slip resistance | parameter | PT,EU | resistência ao escorregamento | TRANSLATION | colloquial | model_seed |  |  | DL 163/2006 4.7.7 and 2.10.4 speak of "aderência" and "antiderrapante" [UNVERIFIED-TERMS]
+solar heat gain coefficient | parameter | PT,EU | fator solar | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+speed | parameter | PT | velocidade | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 1.6, n.º 1.6.4 alínea 2 ("velocidade de 0,4 m/s") | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+tactile character relief height | parameter | PT,EU | altura do relevo dos carateres táteis | TRANSLATION | colloquial | model_seed |  |  | DL 163/2006 4.14.6 alínea 3 gives a relief range without naming the parameter [UNVERIFIED-TERMS]
+tactile dome height | parameter | PT,EU | altura da cúpula tátil | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile rib height | parameter | PT,EU | altura da nervura tátil | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermal transmittance | parameter | PT,EU | coeficiente de transmissão térmica | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermostat setpoint range | parameter | PT,EU | intervalo de regulação do termóstato | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+volatile organic compound concentration | parameter | PT,EU | concentração de compostos orgânicos voláteis | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+travel time | parameter | PT,EU | tempo de percurso | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+unified glare rating | parameter | PT,EU | índice unificado de ofuscamento | TRANSLATION | colloquial | model_seed |  |  | UGR acronym kept [UNVERIFIED-TERMS]
+vibration magnitude | parameter | PT,EU | magnitude da vibração | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vibration frequency | parameter | PT,EU | frequência de vibração | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+visual character height | parameter | PT | altura dos caracteres | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 4.14, n.º 4.14.6 alínea 3 | same form as character height; the source characters are visual floor-number signs; source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+window-to-wall ratio | parameter | PT,EU | percentagem de vãos envidraçados | TRANSLATION | colloquial | model_seed |  |  | descriptive; no verified established term [UNVERIFIED-TERMS]
+engineering discipline coordination | method | PT,EU | coordenação de especialidades | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+spatial change protocol | method | PT,EU | protocolo de alteração do espaço | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+commissioning and compliance testing | method | PT,EU | comissionamento e ensaios de conformidade | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+periodic testing and maintenance | method | PT,EU | ensaios periódicos e manutenção | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+attention restoration criteria | method | PT,EU | critérios de restauração da atenção | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fragrance-free policy and compliance | method | PT,EU | política de ausência de fragrâncias e verificação do seu cumprimento | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+cleaning specification preserving surface performance | method | PT,EU | especificação de limpeza que preserve o desempenho das superfícies | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+person-centred practice | method | PT,EU | prática centrada na pessoa | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+conflict register | method | PT,EU | registo de conflitos | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+design-stage gate and brief | method | PT,EU | marco de decisão e programa da fase de projeto | TRANSLATION | colloquial | model_seed |  |  | descriptive [UNVERIFIED-TERMS]
+evacuation and emergency planning | method | PT,EU | planeamento da evacuação e da emergência | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+specialist consultant engagement | method | PT,EU | contratação de consultores especializados | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+occupational therapy assessment | method | PT,EU | avaliação de terapia ocupacional | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+workplace | space | PT,EU | local de trabalho | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+hospitality building | space | PT,EU | edifício de hotelaria | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+entry or reception | space | PT,EU | entrada ou receção | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+assembly space | space | PT,EU | espaço de reunião de público | TRANSLATION | colloquial | model_seed |  |  | DL 163/2006 Secção 3.6 uses "salas de espectáculos e outras instalações para actividades sócio-culturais" [UNVERIFIED-TERMS]
+supported residential setting | space | PT,EU | residência com apoio | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+bathroom | space | PT | casa de banho | TRANSLATION | colloquial | other_source | https://business.turismodeportugal.pt/SiteCollectionDocuments/all-for-all/recomendacoes-omt-turismo-acessivel-para-todos.pdf | Alojamento, quartos: "Isto aplica-se à casa de banho" | source: UNWTO recommendations, free translation by Turismo de Portugal (translated text, not original PT drafting)
+bathroom | space | PT | instalação sanitária | SYNONYM | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 3.3, n.º 3.3.4 (habitações) | regulatory term for a bathroom/WC room; source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+bedroom | space | PT | quarto | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 3.3, n.º 3.3.7 alínea 1 | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+education building | space | PT | edifício escolar | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 3.5 (Edifícios e instalações escolares e de formação) | source heading "edifícios e instalações escolares e de formação"; source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+meeting space | space | PT | sala de reuniões | TRANSLATION | colloquial | other_source | https://business.turismodeportugal.pt/SiteCollectionDocuments/all-for-all/alojamento-turistico-mais-acessivel.pdf | secção 5 (Serviços complementares acessíveis), Salas de reuniões | source: Turismo de Portugal guide, 16-03-2018
+healthcare building | space | PT,EU | estabelecimento de saúde | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+cultural building | space | PT,EU | equipamento cultural | TRANSLATION | colloquial | model_seed |  |  | DL 163/2006 Secção 3.6 uses "instalações para actividades sócio-culturais" [UNVERIFIED-TERMS]
+entry | space | PT | entrada | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 4.14, n.º 4.14.1 ("entradas/saídas acessíveis") | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+fitting room | space | PT | cabina de prova | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.10 (Vestiários e cabinas de prova) | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+quiet or sensory space | space | PT,EU | espaço silencioso ou sensorial | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+garage and vehicle space | space | PT | espaço para estacionamento de viaturas | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.8 (Espaços para estacionamento de viaturas) | "garagem" itself not used in the source; source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+hallway and internal circulation | space | PT | corredores e espaços de circulação horizontal | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 3.3, n.º 3.3.2; Secção 2.3 | source phrase for dwellings; source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+kitchen | space | PT | cozinha | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 3.3, n.º 3.3.3 | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+transport building | space | PT,EU | edifício de transportes | TRANSLATION | colloquial | model_seed |  |  | "interface de transportes" for stations/terminals [UNVERIFIED-TERMS]
+living room | space | PT,EU | sala de estar | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+retail and commercial building | space | PT,EU | estabelecimento comercial | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+plant room | space | PT,EU | sala técnica | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+plant room | space | PT | casa das máquinas | SYNONYM | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.1, n.º 2.1.2 alínea 3 ("casa das máquinas de ascensores") | source use is lift machine rooms; source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+primary occupied space | space | PT,EU | espaço principal de ocupação | TRANSLATION | colloquial | model_seed |  |  | DL 163/2006 3.3.5 uses "compartimentos habitáveis" for dwellings [UNVERIFIED-TERMS]
+staircase | space | PT,EU | caixa de escada | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+waiting area | space | PT,EU | zona de espera | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+stair | element | PT | escada | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.4 (Escadas) | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+step | element | PT | degrau | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.4, n.º 2.4.3 | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+kerb ramp | element | PT,EU | rebaixamento do passeio | TRANSLATION | colloquial | model_seed |  |  | DL 163/2006 1.6.2 describes a "pavimento do passeio rampeado" at crossings without a noun term [UNVERIFIED-TERMS]
+accessible route | element | PT | percurso acessível | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.1 e Capítulo 4 (Percurso acessível) | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+pedestrian crossing | element | PT | passagem de peões | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 1.6 (Passagens de peões de superfície) | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+pedestrian crossing | element | PT,EU | passadeira | SYNONYM | colloquial | model_seed |  |  | everyday word for the zebra crossing [UNVERIFIED-TERMS]
+paved surface | element | PT | pavimento | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 1.8, n.º 1.8.2 ("secagem dos pavimentos") | generic pavement; Secção 4.7 uses "pisos"; source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+bollard | element | PT,EU | pilarete | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+protruding object | element | PT | objeto saliente | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 4.6 (Objectos salientes) | source spelling Objectos; source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+passenger drop-off zone | element | PT,EU | zona de embarque e desembarque | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+parking access aisle | element | PT | faixa de acesso lateral | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.8, n.º 2.8.2 alínea 2 | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+ticket or payment machine | element | PT,EU | máquina de venda de bilhetes e de pagamento | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ticket or payment machine | element | PT | equipamento de auto-atendimento | SYNONYM | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.11 (Equipamentos de auto-atendimento) | broader self-service equipment; AO90 spelling autoatendimento; source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+revolving door | element | PT | porta giratória | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 4.9, n.º 4.9.4 ("portas giratórias") | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+power-assisted door operator | element | PT,EU | automatismo de porta | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door viewer | element | PT,EU | olho mágico | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+escalator and moving walkway | element | PT,EU | escada rolante e tapete rolante | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wheelchair space in assembly seating | element | PT | lugar para pessoa em cadeira de rodas | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 3.6, n.º 3.6.1 (salas de espectáculos) | same wording as wheelchair position; source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+stage and platform access | element | PT,EU | acesso ao palco e a plataformas | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+drinking fountain | element | PT,EU | bebedouro | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vending machine | element | PT,EU | máquina de venda automática | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+power outlet | element | PT,EU | tomada | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+emergency lighting | element | PT | iluminação de emergência | TRANSLATION | colloquial | other_source | https://business.turismodeportugal.pt/SiteCollectionDocuments/all-for-all/recomendacoes-omt-turismo-acessivel-para-todos.pdf | Instalações sanitárias: "sinais de iluminação de emergência" | source: UNWTO recommendations, free translation by Turismo de Portugal (translated text, not original PT drafting)
+emergency exit signage | element | PT,EU | sinalização de saídas de emergência | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+emergency exit signage | element | PT | marcação das saídas de emergência | SYNONYM | colloquial | other_source | https://business.turismodeportugal.pt/SiteCollectionDocuments/all-for-all/recomendacoes-omt-turismo-acessivel-para-todos.pdf | Segurança e emergência: "A marcação das saídas de emergência deve ser clara" | source: UNWTO recommendations, free translation by Turismo de Portugal (translated text, not original PT drafting)
+evacuation chair | element | PT,EU | cadeira de evacuação | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fire exit route | element | PT,EU | caminho de evacuação | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+hand dryer and towel dispenser | element | PT,EU | secador de mãos e dispensador de toalhas | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+baby change table | element | PT,EU | muda-fraldas | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+changing room bench | element | PT | banco de vestiário | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.10, n.º 2.10.4 ("banco" in vestiários e cabinas de prova) | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+shower seat | element | PT | assento da base de duche | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.9, n.º 2.9.11 | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+glass manifestation | element | PT | marcas de segurança em superfícies envidraçadas | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 4.9, n.º 4.9.14 | source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+directory board | element | PT | diretório | TRANSLATION | colloquial | other_source | https://business.turismodeportugal.pt/SiteCollectionDocuments/all-for-all/alojamento-turistico-mais-acessivel.pdf | secção 2 (Atendimento Personalizado), clientes com deficiência visual: "O Diretório do hotel" | source: Turismo de Portugal guide, 16-03-2018
+direction sign | element | PT,EU | placa de direção | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+infrared listening system | element | PT,EU | sistema de audição por infravermelhos | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+FM listening system | element | PT,EU | sistema de audição por FM | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+emergency voice communication | element | PT,EU | comunicação de voz de emergência | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+text relay and video relay point | element | PT,EU | ponto de retransmissão de texto e de vídeo | TRANSLATION | colloquial | model_seed |  |  | no verified established term [UNVERIFIED-TERMS]
+balcony threshold | element | PT,EU | soleira da varanda | TRANSLATION | colloquial | model_seed |  |  | DL 163/2006 3.3.8 and 4.9.8 mention "varandas" and "soleiras" separately [UNVERIFIED-TERMS]
+mailbox and parcel locker | element | PT,EU | caixa de correio e cacifo para encomendas | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+mailbox and parcel locker | element | PT | bateria de receptáculos postais | SYNONYM | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 2.14 | mailbox bank only; parcel locker not covered; source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+protrusion | parameter | PT,EU | saliência | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+crossing time | parameter | PT,EU | tempo de travessia | TRANSLATION | colloquial | model_seed |  |  | DL 163/2006 1.6.4 alínea 2 speaks of green signal "tempo suficiente para permitir a travessia" [UNVERIFIED-TERMS]
+walking speed | parameter | PT,EU | velocidade de marcha | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+surface firmness and stability | parameter | PT | estabilidade e firmeza da superfície | TRANSLATION | code_term | instrument | https://ordemdosarquitectos.org/backend/uploads/decretolei_163_2006_a8acccc42f.pdf | Anexo, Secção 4.7, n.º 4.7.1 alíneas 1 e 3 ("Estável", "Firme") | source gives adjectives; noun phrase assembled from them; source: DL 163/2006 Anexo, transcription by Ordem dos Arquitectos (not official DR text)
+stair flight length | parameter | PT,EU | comprimento do lanço da escada | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+co-design with disabled people | method | PT,EU | codesign com pessoas com deficiência | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wayfinding walk-through audit | method | PT,EU | auditoria de orientação por percurso acompanhado | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]

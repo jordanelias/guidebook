@@ -1,0 +1,34 @@
+# canonical<TAB>raw names folded into it, semicolon-separated (raw names not listed stay as they are). DROP rows remove a name too generic to be a page subject.
+acoustic ceiling panel	acoustic ceiling treatment
+seating	accessible seat; accessible seating; fixed seat; waiting seating; waiting area seating; height-adjustable seating
+call point	call button; call reset control
+nurse call	nurse call system
+emergency pull cord	pull-cord
+dimming control	dimmer
+natural lighting	natural light
+canopy	entrance canopy
+door	accessible door; operable door
+door hardware	door handle
+visual intercom	video door entry
+intercom	intercom button
+toilet	wc
+shower	shower area
+drain	floor drain; threshold drain
+clerestory	clerestory window
+floor surface	floor finish
+carpet	soft floor covering
+tactile signage	braille signage; braille label
+entrance vestibule	entry vestibule
+interior planting	indoor planting
+accessible garden	secured outdoor garden
+garden path	secured outdoor loop path
+visual caption display	caption screen
+haptic communication clear floor zone	haptic communication zone
+heated floor	underfloor heating
+height-adjustable desk	height-adjustable work surface
+user-operated control	control
+switch	rocker or touch switch
+DROP	ceiling	too generic; ceiling treatments are held as acoustic ceiling panel and wall surface
+DROP	floor	too generic; held as floor surface
+DROP	fixture	too generic
+DROP	structural ceiling blocking	a structural provision of ceiling hoist track, not a page subject

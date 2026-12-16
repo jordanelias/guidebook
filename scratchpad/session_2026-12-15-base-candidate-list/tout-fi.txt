@@ -1,0 +1,443 @@
+# FI | translator: model | date: 2026-12-15
+concept_en | type | jurisdictions | form | alias_type | usage_type | attestation | source_url | locator | notes
+access control point | element | FI | kulunvalvontapiste | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] kulunvalvonta appears in ESKE p31 (kulunvalvontalaitteet) but not this compound
+access control reader | element | FI | kulunvalvontalukija | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door | element | FI | ovi | TRANSLATION | code_term | instrument | https://www.finlex.fi/api/media/statute/61314/mainPdf/main.pdf | § 4 Ovet | 
+accessible garden | element | FI | esteetön puutarha | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+seating | element | FI | istuimet | TRANSLATION | colloquial | other_source | https://www.invalidiliitto.fi/sites/default/files/2024-02/Yleisi%C3%A4%20esteett%C3%B6myyskriteereit%C3%A4.pdf | Sisätilat (waiting-area item), p. 2 | plural of istuin
+accessible switch | element | FI | apuvälinekytkin | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+accessible toilet | element | FI | esteetön wc-tila | TRANSLATION | colloquial | other_source | https://www.invalidiliitto.fi/sites/default/files/2024-02/Yleisi%C3%A4%20esteett%C3%B6myyskriteereit%C3%A4.pdf | heading Esteetön wc-tila, p. 3 | also ESKE chapter 7 ESTEETÖN WC; regulation 241/2017 §10 says wc-tila
+acoustic buffer zone | element | FI | akustinen vyöhyke | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] descriptive; no established compound known
+acoustic ceiling panel | element | FI | akustiikkakattolevy | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic door | element | FI | äänieristetty ovi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic paging system | element | FI | äänikutsujärjestelmä | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic partition | element | FI | äänieristävä väliseinä | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic pod | element | FI | akustiikkakoppi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic sub-division | element | FI | akustinen tilanjako | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic wall panel | element | FI | akustiikkaseinälevy | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic zone | element | FI | akustinen vyöhyke | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+address numeral | element | FI | talonnumero | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+air filtration | element | FI | ilmansuodatus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+air handling unit filter | element | FI | ilmankäsittelykoneen suodatin | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+air terminal device | element | FI | ilmanvaihdon päätelaite | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+aisle | element | FI | kulkukäytävä | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+appliance pedestal | element | FI | laitekoroke | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+audio beacon | element | FI | äänimajakka | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+audio description button | element | FI | kuvailutulkkauspainike | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] kuvailutulkkaus = audio description in Finnish media usage
+audio description infrastructure | element | FI | kuvailutulkkausjärjestelmä | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+auditory alert | element | FI | äänihälytys | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+auracast transmitter | element | FI | Auracast-lähetin | TRANSLATION | product_name | model_seed |  |  | [UNVERIFIED-TERMS]
+automatic door | element | FI | automaattisesti avautuva ovi | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.9 Ovi, Sähköisesti toimiva ovi, p. 33 | 
+automatic door | element | FI | automaattiovi | SYNONYM | colloquial | other_source | https://www.hel.fi/static/hki4all/kirjasto/esteettomia_ratkaisuja/Ovet_tuulikaapit.pdf | PDF p. 4 (tuulikaappi, automaattiovet) | 
+bass trap | element | FI | bassovaimennin | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+bath | element | FI | kylpyamme | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+bathroom pre-heating | element | FI | kylpyhuoneen esilämmitys | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+beacon navigation | element | FI | majakkanavigointi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+bed | element | FI | sänky | TRANSLATION | colloquial | other_source | https://www.hel.fi/static/hki4all/kirjasto/opas-esteettomyys-kouluissa-paivakodeissa.pdf | PDF p. 30 (lowered beds, school/daycare) | plural form seen
+bed-exit sensor | element | FI | vuoteesta poistumisen tunnistin | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+bedside control panel | element | FI | vuodepaikan ohjauspaneeli | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+blackout blind | element | FI | pimennysverho | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+blind or solar shading | element | FI | kaihdin tai aurinkosuoja | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile signage | element | FI | tunnusteltava opaste | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] ESKE p20 mentions pistekirjoitus (braille) on opaste but not this phrase
+breakout alcove | element | FI | ryhmätyönurkkaus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+building entrance | element | FI | rakennuksen sisäänkäynti | TRANSLATION | code_term | instrument | https://www.finlex.fi/api/media/statute/61314/mainPdf/main.pdf | § 3 Rakennuksen sisäänkäynti | 
+building management system | element | FI | kiinteistöautomaatiojärjestelmä | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+cabinet latch | element | FI | kaapin salpa | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+cabinet pull | element | FI | kaapin vedin | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+call point | element | FI | kutsupiste | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+call indicator light | element | FI | kutsun merkkivalo | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+canopy | element | FI | katos | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §3-4 listing of outdoor structures, p. 8 | seen as compound; OVET p2 sadekatos
+visual caption display | element | FI | tekstityksen näyttö | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+carpet | element | FI | matto | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.10 Käytävä, p. 33 | plural seen
+ceiling hoist | element | FI | kattonostin | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ceiling hoist track | element | FI | kattonostimen kisko | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+chemical fume extraction | element | FI | kemikaalihöyryjen poisto | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+clerestory | element | FI | yläikkuna | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+colour-coded wayfinding zone | element | FI | värikoodattu opastusvyöhyke | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+contrast strip at level change | element | FI | kontrastiraita | TRANSLATION | colloquial | other_source | https://www.invalidiliitto.fi/sites/default/files/2024-02/Yleisi%C3%A4%20esteett%C3%B6myyskriteereit%C3%A4.pdf | Portaat, p. 2 | attested at stair step edges; other level changes not checked
+user-operated control | element | FI | käyttöpainike | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.11.1 Henkilöhissi, Käyttöpainikkeet, p. 35 | attested for lift controls; generic user-operated control may be käyttölaite
+convex mirror | element | FI | kupera peili | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+cooktop | element | FI | keittotaso | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+corner cabinet carousel | element | FI | kulmakaapin pyörivä hylly | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+corridor | element | FI | käytävä | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.10 Käytävä, p. 33 | 
+corridor junction | element | FI | käytäväristeys | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+countertop | element | FI | työtaso | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §9.1 Kokous- ja opetustila, p. 50 | plural seen
+defensible seating | element | FI | suojaisa istumapaikka | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] paraphrase; no established term known
+desk | element | FI | työpöytä | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+diffuse lighting | element | FI | hajavalaistus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+dimming control | element | FI | himmennin | TRANSLATION | colloquial | other_source | https://www.hel.fi/static/hki4all/kirjasto/opas-esteettomyys-kouluissa-paivakodeissa.pdf | PDF p. 36 (lighting) | inflected form seen
+dining table | element | FI | ruokapöytä | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+directional speaker | element | FI | suuntaava kaiutin | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+dishwasher | element | FI | astianpesukone | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §9.6 Henkilökunnan taukotila, p. 55 | 
+door closer | element | FI | ovipumppu | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.9 Ovi, p. 33 | 
+door frame | element | FI | ovikarmi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] karmi seen in ESKE p31
+door hardware | element | FI | ovikalusteet | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] OVET p6 heading uses the phrase Oven vetimet, painikkeet ja lukot
+door identification plate | element | FI | ovikyltti | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door lock | element | FI | lukko | TRANSLATION | colloquial | other_source | https://www.hel.fi/static/hki4all/kirjasto/esteettomia_ratkaisuja/Ovet_tuulikaapit.pdf | PDF p. 6 (Oven vetimet, painikkeet ja lukot) | generic word for lock; ovilukko not seen
+door mat | element | FI | ovimatto | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] OVET p4 discusses ritilä and matto in tuulikaappi
+drain | element | FI | lattiakaivo | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §7 Esteetön WC, p. 41 | 
+drain cover | element | FI | lattiakaivon ritilä | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+drainage channel | element | FI | sadevesikouru | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.2 Kulkuväylä ulkona, p. 22 | outdoor open rainwater channel; indoor drainage channel not covered
+duct | element | FI | ilmanvaihtokanava | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+electric vehicle charge point | element | FI | sähköauton latauspiste | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+emergency pull cord | element | FI | hätävetonaru | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+entrance door | element | FI | ulko-ovi | TRANSLATION | code_term | instrument | https://www.finlex.fi/api/media/statute/61314/mainPdf/main.pdf | § 3 Rakennuksen sisäänkäynti | 
+entrance landing | element | FI | ulko-oven edessä oleva tasanne | TRANSLATION | code_term | instrument | https://www.finlex.fi/api/media/statute/61314/mainPdf/main.pdf | § 3 Rakennuksen sisäänkäynti | phrase built from the clause wording; lemma tasanne
+entrance luminaire | element | FI | sisäänkäynnin valaisin | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+entrance vestibule | element | FI | tuulikaappi | TRANSLATION | colloquial | other_source | https://www.invalidiliitto.fi/sites/default/files/2024-02/Yleisi%C3%A4%20esteett%C3%B6myyskriteereit%C3%A4.pdf | Sisäänkäynti, p. 2 | also OVET heading Ovet, tuulikaapit; ESKE §5.8
+entry activation control | element | FI | avauspainike | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.9 Ovi, Sähköisesti toimiva ovi, p. 33 | 
+entry atrium | element | FI | sisääntuloaula | TRANSLATION | colloquial | other_source | https://www.hel.fi/static/hki4all/kirjasto/opas-esteettomyys-kouluissa-paivakodeissa.pdf | PDF p. 36 (lighting levels) | 
+environmental control unit | element | FI | ympäristönhallintalaite | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+escalator | element | FI | liukuportaat | TRANSLATION | colloquial | other_source | https://www.invalidiliitto.fi/sites/default/files/2024-02/Yleisi%C3%A4%20esteett%C3%B6myyskriteereit%C3%A4.pdf | Sisätilat, p. 2 | plural form as used
+evacuation lift | element | FI | pelastushissi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+external keypad | element | FI | koodilukko | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.8 Sisäänkäynti, Ovikello ja -puhelin, p. 31 | attested as door code lock; keypad device itself not separately named
+extract fan | element | FI | poistoilmapuhallin | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+extract ventilation | element | FI | poistoilmanvaihto | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+eye-gaze screen | element | FI | katseohjattava näyttö | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fire alarm panel | element | FI | paloilmoituskeskus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fire door | element | FI | palo-ovi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+floating plant room | element | FI | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] no established Finnish term known; gloss: plant room isolated from the structure on springs or pads to limit vibration and noise transmission; Finnish has kelluva lattia (floating floor) but no known term for a floating room
+floor surface | element | FI | lattiapinta | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+flush control | element | FI | huuhtelupainike | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+focus room | element | FI | keskittymishuone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fold-down seat | element | FI | seinälle käännettävä istuin | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.11.1 Henkilöhissi, Hissin varusteet, p. 36 | attested for lift seat
+fold-down shower seat | element | FI | seinään käännettävä suihkuistuin | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] suihkuistuin seen in ESKE p57; fold-down wording modelled on ESKE p36 lift seat
+fragrance-free zone | element | FI | hajusteeton alue | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+furniture layout | element | FI | kalusteiden sijoittelu | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] ESKE §8.4 is headed Kalusteet
+garage door | element | FI | autotallin ovi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+garage interior door | element | FI | autotallin sisäovi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+garden path | element | FI | puutarhapolku | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+gate | element | FI | portti | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.2-5.3 Kulkuväylä ulkona, p. 23 | inflected form seen
+glazing | element | FI | lasitus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+gradual lighting transition zone | element | FI | valaistuksen asteittainen siirtymävyöhyke | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+green wall | element | FI | viherseinä | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+handrail | element | FI | käsijohde | TRANSLATION | code_term | instrument | https://www.finlex.fi/api/media/statute/61314/mainPdf/main.pdf | § 2 Rakennukseen johtava kulkuväylä | 
+hanging rod | element | FI | vaatetanko | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §6.1.1 Säilytyslokerot, -kaapit ja vaatenaulakot, p. 37 | plural form seen
+haptic communication clear floor zone | element | FI | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] no established Finnish term known; gloss: floor area kept clear for tactile (touch-based) communication with a deafblind person; no established Finnish architectural term known
+hard floor strip | element | FI | kova lattiakaista | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+heated floor | element | FI | lattialämmitys | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+heated towel rail | element | FI | pyyhekuivain | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+height-adjustable base unit | element | FI | korkeussäädettävä alakaappi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+height-adjustable changing bench | element | FI | korkeussäädettävä hoitopöytä | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+height-adjustable desk | element | FI | korkeussäädettävä työpöytä | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+hepa filtration | element | FI | HEPA-suodatus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+hoist motor unit | element | FI | nostimen moottoriyksikkö | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+horizontal rail or ledge | element | FI | vaakasuora kisko tai reunus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+hvac system | element | FI | LVI-järjestelmä | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+hydrotherapy pool | element | FI | terapia-allas | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+indirect lighting | element | FI | epäsuora valaistus | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §9.9 Uima-allas, Valaistus ja kontrastit, p. 60 | 
+individual environmental control | element | FI | yksilöllinen ympäristönhallinta | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+indoor air quality | element | FI | sisäilman laatu | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+induction cooktop | element | FI | induktiokeittotaso | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+intercom | element | FI | ovipuhelin | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.8 Sisäänkäynti, Ovikello ja -puhelin, p. 31 | door intercom; inflected form seen
+intermediate landing | element | FI | välitasanne | TRANSLATION | code_term | instrument | https://www.finlex.fi/api/media/statute/61314/mainPdf/main.pdf | § 2 Rakennukseen johtava kulkuväylä | 
+internal partition | element | FI | väliseinä | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §9.7 Pukuhuone ja pesuhuone, p. 57 | 
+interpreter position | element | FI | tulkin paikka | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] ESKE p52 discusses lighting the interpreter (tulkki) but gives no name for the position
+intervenor adjacency zone | element | FI | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] no established Finnish term known; gloss: floor area beside a deafblind person reserved for the person who communicates with them; no known Finnish architectural term
+kickplate | element | FI | potkulevy | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.9 Ovi, Lasiovet, p. 33 | attested for door kickplate
+kiosk | element | FI | kioski | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+landmark | element | FI | maamerkki | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+laundry appliance | element | FI | pyykinpesukone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+laundry chute | element | FI | pyykkikuilu | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+level entry | element | FI | tasoeroton sisäänkäynti | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] tasoero is attested in REG §4; the compound is not
+lift car | element | FI | hissikori | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.11.1 Henkilöhissi, Mitoitus, p. 35 | inflected form; REG §7 uses hissin kori
+lift control | element | FI | hissin käyttöpainikkeet | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.11.1 Henkilöhissi, Käyttöpainikkeet, p. 35 | heading is Käyttöpainikkeet; hissin added from context
+lift door | element | FI | hissin ovi | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.11.1 Henkilöhissi, p. 35 | inflected form seen
+lift shaft | element | FI | hissikuilu | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] kuilu seen in ESKE p36
+light switch | element | FI | valokytkin | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §9.8 Sauna, Valaistus, p. 59 | inflected form seen
+light well | element | FI | valokuilu | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+lighting transition zone | element | FI | valaistuksen siirtymävyöhyke | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+low surface temperature radiator | element | FI | matalan pintalämpötilan lämpöpatteri | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] ESKE p57 requires lämpöpatterit to be guarded but names no low-temperature type
+lowered counter section | element | FI | alennettu tiskiosa | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+luminaire | element | FI | valaisin | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.1 Opaste, p. 20 | 
+luminaire control | element | FI | valaisimen ohjaus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+mechanical plant | element | FI | talotekniset laitteet | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+medication storage | element | FI | lääkesäilytys | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+memory box | element | FI | muistolaatikko | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+menu | element | FI | ruokalista | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+microwave | element | FI | mikroaaltouuni | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+mirror | element | FI | peili | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.11.1 Henkilöhissi, Hissin varusteet, p. 36 | inflected form seen
+motion-activated night lighting | element | FI | liiketunnistinohjattu yövalaistus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] liiketunnistin seen in ESKE p34 for doors
+noise-absorbing floor | element | FI | ääntä vaimentava lattia | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+nurse call | element | FI | hoitajakutsu | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+operable partition | element | FI | siirrettävä väliseinä | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+oven | element | FI | uuni | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+overhead hoist | element | FI | kattonostin | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+overnight pathway lighting | element | FI | yöaikainen kulkureitin valaistus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pager charging station | element | FI | hakulaitteen latausasema | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+panic hardware | element | FI | paniikkisalpa | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+passing bay | element | FI | ohituspaikka | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+peninsular wc | element | FI | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] no established Finnish term known; gloss: WC pan freestanding with transfer space on both sides and reachable from three sides; Finnish regulation 241/2017 §10 describes it only as free space of at least 800 mm on each side of the wc-istuin
+perch stool | element | FI | nojaistuin | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+personal cooling | element | FI | henkilökohtainen viilennys | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+personal listening receiver | element | FI | henkilökohtainen kuuntelulaite | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] ESKE p46 describes a vastaanotin with kuulokkeet but gives no fixed name
+personal pager system | element | FI | henkilöhakujärjestelmä | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+planter | element | FI | istutuslaatikko | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+platform lift | element | FI | pystyhissi | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.11.2 Pyörätuolihissi, Pystyhissi, p. 36 | 
+pool hoist | element | FI | allasnostin | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §9.9 Uima-allas, p. 60 | 
+portable floor hoist | element | FI | siirrettävä lattianostin | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+property boundary | element | FI | tontin raja | TRANSLATION | code_term | instrument | https://www.finlex.fi/api/media/statute/61314/mainPdf/main.pdf | § 2 Rakennukseen johtava kulkuväylä | lemma raja; inflected in source
+proximal stabilisation surface | element | FI | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] no established Finnish term known; gloss: surface that supports the forearm or trunk close to the body to steady movement; no established Finnish term known
+public address system | element | FI | kuulutusjärjestelmä | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] REG §12 uses äänentoistojärjestelmä for a sound reinforcement system
+push-pad | element | FI | painonappi | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.8 Sisäänkäynti, p. 31 | inflected form; push-pad as a large flat actuator is not separately attested
+pull-out drawer | element | FI | vetolaatikko | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+queue system | element | FI | vuoronumerojärjestelmä | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §6.2 Palvelupiste, p. 39 | 
+quiet room | element | FI | hiljainen huone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+quiet zone | element | FI | hiljainen alue | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §9.4 Kirjasto / §9.3 Kahvila, p. 53 | 
+radiant heating panel | element | FI | säteilylämmityspaneeli | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ramp | element | FI | luiska | TRANSLATION | code_term | instrument | https://www.finlex.fi/api/media/statute/61314/mainPdf/main.pdf | § 2 Rakennukseen johtava kulkuväylä | 
+range hood | element | FI | liesikupu | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+reception counter | element | FI | vastaanottotiski | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] ESKE uses palvelutiski
+recumbent rest surface | element | FI | makuulepoalusta | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+refrigerator | element | FI | jääkaappi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+refuge area | element | FI | turvallinen odotuspaikka | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] KOULU p25 uses poistumisalue for a different fire-safety concept
+refuge intercom | element | FI | odotuspaikan kutsulaite | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+remote captioning network connection | element | FI | etätekstityksen verkkoyhteys | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+remote door release | element | FI | oven etäavaus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+switch | element | FI | kytkin | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+rooflight | element | FI | kattoikkuna | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+safe | element | FI | kassakaappi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+scene controller | element | FI | tilannevalo-ohjain | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+seated task provision | element | FI | istumatyöpiste | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+seating alcove | element | FI | istuinnurkkaus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sensory activity zone | element | FI | aistitoiminta-alue | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sensory gradient | element | FI | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] no established Finnish term known; gloss: gradual stepping of sensory stimulation between spaces; no established Finnish term known
+sensory retreat | element | FI | rauhoittumistila | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sensory transition buffer | element | FI | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] no established Finnish term known; gloss: space that eases the change between sensory environments; no established Finnish term known
+sensory-reduced workstation | element | FI | ärsykkeiltä suojattu työpiste | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+service counter | element | FI | palvelutiski | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §6.2 Palvelupiste, p. 37 | inflected form seen
+shelf | element | FI | hylly | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] KOULU p29 uses kenkähylly (compound)
+shelf unit | element | FI | hyllykkö | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+shower | element | FI | suihku | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+shower control | element | FI | suihkuhana | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sign | element | FI | opaste | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.1 Opaste, p. 18 | kyltti is a synonym for a physical sign board
+sink | element | FI | tiskiallas | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sip-and-puff interface | element | FI | imu-puhalluskytkin | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sling | element | FI | nostoliina | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+smart lock | element | FI | älylukko | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+soap and shampoo dispenser | element | FI | saippua- ja shampoo-annostelija | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] saippua-annostelija is seen in ESKE p42; the shampoo pairing is not
+solar shading | element | FI | aurinkosuoja | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sound field system | element | FI | äänikenttäjärjestelmä | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+staff contact point | element | FI | henkilökunnan yhteydenottopiste | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+stair nosing | element | FI | askelman etureuna | TRANSLATION | colloquial | other_source | https://www.invalidiliitto.fi/sites/default/files/2024-02/Yleisi%C3%A4%20esteett%C3%B6myyskriteereit%C3%A4.pdf | Portaat, p. 2 | inflected form seen
+stairlift | element | FI | porrashissi | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.11.2 Pyörätuolihissi, Porrashissi, p. 36 | 
+stairwell pressurisation | element | FI | porrashuoneen ylipaineistus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] porrashuone seen in TOP10 p5
+supplemental radiant heating | element | FI | säteilylisälämmitys | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile building map station | element | FI | tuntokartta | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile departure board | element | FI | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] no established Finnish term known; gloss: touch-readable timetable or departure display; no established Finnish term known
+tactile map | element | FI | tuntokartta | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile model | element | FI | tuntomalli | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile texture variety | element | FI | tuntopintojen vaihtelu | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile transition strip | element | FI | huomiolaatta | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.1 Opaste, p. 19 | tactile warning paving slab; strip-at-transition not separately attested
+tap | element | FI | hana | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §7 Esteetön WC, p. 42 | 
+task lighting | element | FI | työpistevalaistus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] kohdevalaisin (spot luminaire) seen in ESKE p38
+thermal envelope | element | FI | rakennuksen vaippa | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermal mass | element | FI | lämpömassa | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermal zoning | element | FI | lämpövyöhykkeet | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermostat | element | FI | termostaatti | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+through-floor lift | element | FI | kerrosten välinen pystyhissi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] ESKE p36 describes pystyhissi passing through the floor slab (välipohja)
+toilet | element | FI | wc-istuin | TRANSLATION | code_term | instrument | https://www.finlex.fi/api/media/statute/61314/mainPdf/main.pdf | § 10 Wc-tila muussa kuin asuinrakennuksessa | fixture; wc-tila is the room
+toilet door | element | FI | wc-tilan ovi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+toilet roll holder | element | FI | wc-paperiteline | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §7 Esteetön WC, p. 42 | 
+toilet seat | element | FI | wc-istuinrengas | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+towel hook | element | FI | pyyhekoukku | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] vaatekoukku seen in ESKE p42
+transition zone | element | FI | siirtymävyöhyke | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tunable white luminaire | element | FI | värilämpötilaa säätävä valaisin | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+uninterruptible power supply | element | FI | keskeytymätön virransyöttö | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vibrating wake-up alarm | element | FI | tärinäherätyskello | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vibration isolation pad | element | FI | tärinäeristyslevy | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vibrotactile floor panel | element | FI | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] no established Finnish term known; gloss: floor panel that signals through vibration; no established Finnish term known
+visual intercom | element | FI | videoovipuhelin | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+view to nature | element | FI | näkymä luontoon | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vision panel | element | FI | ovi-ikkuna | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+visual paging display | element | FI | visuaalinen kutsunäyttö | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+visual schedule board | element | FI | kuva-aikataulu | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wall surface | element | FI | seinäpinta | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wardrobe | element | FI | vaatekaappi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wardrobe door | element | FI | vaatekaapin ovi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wardrobe rail | element | FI | vaatetanko | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §6.1.1 Säilytyslokerot, -kaapit ja vaatenaulakot, p. 37 | plural form seen
+wash basin | element | FI | pesuallas | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §7 Esteetön WC, Käsienpesuallas, p. 42 | 
+water feature | element | FI | vesielementti | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wet room | element | FI | märkätila | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wheelchair position | element | FI | pyörätuolipaikka | TRANSLATION | code_term | instrument | https://www.finlex.fi/api/media/statute/61314/mainPdf/main.pdf | § 12 Kokoontumistilat | plural seen
+window | element | FI | ikkuna | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §3.3 Kartoituslomakkeet, p. 12 | 
+window operator | element | FI | ikkunan avauslaite | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+window sill | element | FI | ikkunalauta | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+window stay | element | FI | ikkunan rajoitin | TRANSLATION | colloquial | other_source | https://www.hel.fi/static/hki4all/kirjasto/opas-esteettomyys-kouluissa-paivakodeissa.pdf | PDF p. 30 (kitchen/dining and window items) | inflected form seen
+wireless pendant | element | FI | langaton hälytysriipus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+work surface | element | FI | työtaso | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §9.1 Kokous- ja opetustila, p. 50 | plural seen
+workstation | element | FI | työpiste | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+zero-threshold shower | element | FI | kynnyksetön suihku | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] kynnys seen in ESKE §5.9
+fixed storage | element | FI | kiinteä säilytystila | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] ESKE p18 uses säilytystila
+interior planting | element | FI | sisäkasvit | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+natural lighting | element | FI | päivänvalaistus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+clear width | parameter | FI | vapaa leveys | TRANSLATION | code_term | instrument | https://www.finlex.fi/api/media/statute/61314/mainPdf/main.pdf | § 4 Ovet | inflected form seen; also ESKE §5.9 Mitoitus
+provision proportion | parameter | FI | vaadittu osuus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] REG §13 states proportions as prosenttia (percent) of majoitustiloista
+run length | parameter | FI | pituus yhtäjaksoisena osuutena | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+spacing | parameter | FI | väli | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+notice period | parameter | FI | ilmoitusaika | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+temperature variation over time | parameter | FI | lämpötilan vaihtelu ajan suhteen | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+response time | parameter | FI | vasteaika | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+signal sound level | parameter | FI | äänimerkin äänitaso | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] äänimerkki is attested in ESKE p31; äänitaso in KOULU
+air temperature | parameter | FI | ilman lämpötila | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+auto-shutoff delay | parameter | FI | automaattisen sammutuksen viive | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+backup power duration | parameter | FI | varavirran kesto | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+grip diameter | parameter | FI | otepinnan halkaisija | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+inclination angle | parameter | FI | kaltevuus | TRANSLATION | code_term | instrument | https://www.finlex.fi/api/media/statute/61314/mainPdf/main.pdf | § 2 Rakennukseen johtava kulkuväylä | Finnish regulation expresses slope in percent, not angle; kaltevuus is the generic word
+height above finish floor or ground | parameter | FI | korkeus lattiasta tai maasta | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] ESKE p35 korkeudella lattiasta and p31 käyttökorkeudet maasta show the pattern; the combined phrase is not attested
+travel distance | parameter | FI | kulkumatka | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+clear floor area | parameter | FI | vapaa tila | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] REG §6 uses vapaa tila (free space) with a stated diameter; not attested as a named parameter
+clearance | parameter | FI | väljyys | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+placement offset | parameter | FI | sijoitusetäisyys | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] ESKE p31 speaks of etäisyydet nurkasta (distance from corner)
+depth | parameter | FI | syvyys | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.11.2 Pyörätuolihissi, Pystyhissi, p. 36 | 
+component size | parameter | FI | osan koko | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+captioning accuracy | parameter | FI | tekstityksen tarkkuus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+carbon dioxide concentration | parameter | FI | hiilidioksidipitoisuus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+coverage proportion | parameter | FI | kattavuusosuus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+character height | parameter | FI | kirjaimien korkeus | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.1 Opaste, p. 20 | 
+count | parameter | FI | lukumäärä | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §4.2 Esteetön autopaikka, p. 17 | 
+chroma | parameter | FI | värikylläisyys | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+colour rendering index | parameter | FI | värintoistoindeksi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] KOULU p36 uses värintoistoarvot
+level difference | parameter | FI | tasoero | TRANSLATION | code_term | instrument | https://www.finlex.fi/api/media/statute/61314/mainPdf/main.pdf | § 4 Ovet | inflected form seen
+daylight availability | parameter | FI | päivänvalon saatavuus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+illuminance | parameter | FI | valaistusvoimakkuus | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §2 Esteettömyyskartoitus, p. 7 | 
+door hold-open time | parameter | FI | oven aukipysymisaika | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.9 Ovi, Sähköisesti toimiva ovi, p. 33 | 
+door opening time | parameter | FI | oven avautumisaika | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+operating travel | parameter | FI | käyttöliike | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+duct velocity | parameter | FI | kanavan virtausnopeus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wait duration | parameter | FI | odotusaika | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sight distance | parameter | FI | näkyvyysetäisyys | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+loop field strength | parameter | FI | induktiosilmukan kenttävoimakkuus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] ESKE p46 uses kenttävoimakkuusmittari (field strength meter)
+filtration efficiency | parameter | FI | suodatustehokkuus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+luminous intensity | parameter | FI | valovoima | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+flash rate | parameter | FI | välähdystaajuus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+flicker frequency | parameter | FI | välkyntätaajuus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+flicker modulation depth | parameter | FI | välkynnän modulaatiosyvyys | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+room area | parameter | FI | huonepinta-ala | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+surface gradient | parameter | FI | pinnan kaltevuus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] ESKE p17 uses pinnan enimmäiskaltevuudet
+surface temperature | parameter | FI | pintalämpötila | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+frequency response | parameter | FI | taajuusvaste | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ventilation rate | parameter | FI | ilmanvaihtuvuus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+surface gloss | parameter | FI | pinnan kiilto | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] ESKE p48 uses kiiltävä lattia
+grating gap width | parameter | FI | ritilän rakoleveys | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] ritilä seen in ESKE p30
+illuminance ratio | parameter | FI | valaistusvoimakkuuksien suhde | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+indoor ambient noise level | parameter | FI | taustamelun taso | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] ESKE §8.2.4 uses Taustamelu
+sound insulation rating | parameter | FI | ääneneristävyysluku | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+inter-room temperature difference | parameter | FI | huoneiden välinen lämpötilaero | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+light transmission | parameter | FI | valonläpäisy | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+load rating | parameter | FI | kantavuus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+cable cross-section | parameter | FI | johtimen poikkipinta-ala | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+luminaire cutoff angle | parameter | FI | valaisimen suojakulma | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+maintenance interval | parameter | FI | huoltoväli | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+melanopic illuminance | parameter | FI | melanooppinen valaistusvoimakkuus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Finnish usage uncertain
+luminance contrast | parameter | FI | tummuuskontrasti | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §3.4 Mittaustyökalut ja tarvikkeet, p. 15 | Finnish accessibility usage of tummuuskontrasti denotes lightness contrast; luminanssikontrasti not seen
+material density | parameter | FI | materiaalin tiheys | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+outlet water temperature | parameter | FI | vesipisteen veden lämpötila | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pattern spatial frequency | parameter | FI | kuvion paikkataajuus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+detection range | parameter | FI | havaintoetäisyys | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ingress protection rating | parameter | FI | kotelointiluokka | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+planting density | parameter | FI | istutustiheys | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pre-heating lead time | parameter | FI | esilämmitysaika | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pressure differential | parameter | FI | paine-ero | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ramp run length | parameter | FI | luiskan pituus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] REG §2 states ramp rise limits per continuous ramp (yhtäjaksoisen luiskan)
+rise | parameter | FI | nousu | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.5 Porras, p. 26 | 
+operating torque | parameter | FI | käyttömomentti | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+signal-to-noise ratio | parameter | FI | signaali-kohinasuhde | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+size of graphical symbols | parameter | FI | kuvasymbolien koko | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] KOULU p42 uses kuvasymboleissa
+slip resistance | parameter | FI | luistamattomuus | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.2 Kulkuväylä ulkona, p. 25 | partitive form seen
+solar heat gain coefficient | parameter | FI | kokonaisenergian läpäisykerroin | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+speed | parameter | FI | nopeus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile dome height | parameter | FI | nystyrän korkeus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] ESKE p19 speaks of huomiolaatan nappulat (studs)
+tactile rib height | parameter | FI | raidan korkeus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] ESKE p19 speaks of huomiolaatan raidat (ribs)
+thermal transmittance | parameter | FI | lämmönläpäisykerroin | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermostat setpoint range | parameter | FI | termostaatin asetusalue | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+volatile organic compound concentration | parameter | FI | haihtuvien orgaanisten yhdisteiden pitoisuus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+travel time | parameter | FI | kulkuaika | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+unified glare rating | parameter | FI | yhtenäinen häikäisyluku | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vibration magnitude | parameter | FI | tärinän voimakkuus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vibration frequency | parameter | FI | tärinän taajuus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+visual character height | parameter | FI | kirjainkorkeus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+window-to-wall ratio | parameter | FI | ikkunapinta-alan osuus seinäpinta-alasta | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+engineering discipline coordination | method | FI | suunnittelualojen yhteensovittaminen | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+spatial change protocol | method | FI | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] no established Finnish term known; gloss: procedure governing planned alterations to a space so that accessibility is kept; no established Finnish term known
+commissioning and compliance testing | method | FI | käyttöönotto- ja vaatimustenmukaisuustestaus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+periodic testing and maintenance | method | FI | määräaikaistarkastukset ja kunnossapito | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+attention restoration criteria | method | FI | tarkkaavuuden palautumista tukevat kriteerit | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fragrance-free policy and compliance | method | FI | hajusteettomuuskäytäntö ja sen noudattaminen | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+cleaning specification preserving surface performance | method | FI | pintojen toimivuuden säilyttävä siivousohje | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+person-centred practice | method | FI | ihmislähtöinen toimintatapa | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+conflict register | method | FI | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] no established Finnish term known; gloss: project-internal log of conflicts between requirements of different user groups; no established Finnish term known
+design-stage gate and brief | method | FI | suunnitteluvaiheen portti ja hankeohjelma | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+evacuation and emergency planning | method | FI | poistumis- ja pelastussuunnittelu | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] INVA p3 attests the document pelastussuunnitelma (rescue plan)
+specialist consultant engagement | method | FI | erityisasiantuntijoiden käyttö | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+occupational therapy assessment | method | FI | toimintaterapeuttinen arviointi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+workplace | space | FI | työpaikka | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+hospitality building | space | FI | majoitusrakennus | TRANSLATION | code_term | instrument | https://www.finlex.fi/api/media/statute/61314/mainPdf/main.pdf | § 13 Majoitustilat | covers accommodation; restaurants fall under other wording
+entry or reception | space | FI | aula | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §6.1 Aula, p. 37 | lobby; reception function not separately named
+assembly space | space | FI | kokoontumistila | TRANSLATION | code_term | instrument | https://www.finlex.fi/api/media/statute/61314/mainPdf/main.pdf | § 12 Kokoontumistilat | 
+supported residential setting | space | FI | tuettu asuminen | TRANSLATION | code_term | instrument | https://www.finlex.fi/api/media/statute/61314/mainPdf/main.pdf | § 6 Rakennuksen muut tilat | illative form seen; palveluasuminen is the sibling term
+bathroom | space | FI | kylpyhuone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+bathroom | space | FI | wc- ja pesutila | SYNONYM | code_term | instrument | https://www.finlex.fi/api/media/statute/61314/mainPdf/main.pdf | § 9 Wc- ja pesutila asuinrakennuksessa | regulatory term for toilet and washing space
+bedroom | space | FI | makuuhuone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+education building | space | FI | oppilaitosrakennus | TRANSLATION | code_term | instrument | https://www.finlex.fi/api/media/statute/61314/mainPdf/main.pdf | § 11 Muu hygieniatila muussa kuin asuinrakennuksessa | compound completed from the stem oppilaitos- seen in the clause
+meeting space | space | FI | kokoustila | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §8.2.2 Äänensiirtojärjestelmä, p. 45 | inflected form seen; §9.1 is headed Kokous- ja opetustila
+healthcare building | space | FI | terveydenhuollon rakennus | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §8.2.1 Jälkikaiunta, p. 45 | plural seen
+cultural building | space | FI | kulttuurirakennus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+entry | space | FI | sisäänkäynti | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.8 Sisäänkäynti, p. 29 | 
+fitting room | space | FI | sovituskoppi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+quiet or sensory space | space | FI | rauhoittumis- tai aistitila | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+garage and vehicle space | space | FI | autotalli ja ajoneuvotila | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+hallway and internal circulation | space | FI | sisäinen kulkuväylä | TRANSLATION | code_term | instrument | https://www.finlex.fi/api/media/statute/61314/mainPdf/main.pdf | § 5 Rakennuksen sisäinen kulkuväylä | 
+kitchen | space | FI | keittiö | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §9.1 Kokous- ja opetustila / §9.3, p. 50 | inflected form seen
+transport building | space | FI | liikennerakennus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+living room | space | FI | olohuone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+retail and commercial building | space | FI | liikerakennus | TRANSLATION | code_term | instrument | https://www.finlex.fi/api/media/statute/61314/mainPdf/main.pdf | § 1 Soveltamisala | compound completed from the stem liike- ... rakennuksen seen in the clause
+plant room | space | FI | konehuone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+primary occupied space | space | FI | pääasiallinen oleskelutila | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+staircase | space | FI | porraskäytävä | TRANSLATION | code_term | instrument | https://www.finlex.fi/api/media/statute/61314/mainPdf/main.pdf | § 4 Ovet | 
+waiting area | space | FI | odotustila | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §6.2 Palvelupiste, Odotustila, p. 38 | 
+stair | element | FI | porras | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.5 Porras, p. 26 | 
+step | element | FI | askelma | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.5 Porras, p. 26 | inflected form seen
+kerb ramp | element | FI | madallettu reunakivi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] ESKE p17 attests luiskareunatuki (ramped kerb) for parking, not crossings
+accessible route | element | FI | esteetön kulkuväylä | TRANSLATION | code_term | instrument | https://www.finlex.fi/api/media/statute/61314/mainPdf/main.pdf | § 2 Rakennukseen johtava kulkuväylä | 
+accessible route | element | FI | esteetön reitti | SYNONYM | colloquial | other_source | https://www.hel.fi/static/hki4all/kirjasto/opas-esteettomyys-kouluissa-paivakodeissa.pdf | PDF p. 11 (playground) | 
+pedestrian crossing | element | FI | suojatie | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+paved surface | element | FI | päällystetty pinta | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+bollard | element | FI | pollari | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.2 Kulkuväylä ulkona, Pollarit, p. 23 | plural seen
+protruding object | element | FI | ulkoneva rakenne | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] KOULU p8 uses ulkonevan rakennusosan
+passenger drop-off zone | element | FI | saattoliikenteen pysähdyspaikka | TRANSLATION | colloquial | other_source | https://www.invalidiliitto.fi/sites/default/files/2024-02/Yleisi%C3%A4%20esteett%C3%B6myyskriteereit%C3%A4.pdf | Ulkotilat, p. 1 | ESKE §4.1 uses pysähtymispaikka
+parking access aisle | element | FI | esteettömän autopaikan kulkutila | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ticket or payment machine | element | FI | lippu- tai maksuautomaatti | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] INVA p2 uses maksupäätteissä and automaatteja
+revolving door | element | FI | pyöröovi | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.9 Ovi, p. 33 | 
+power-assisted door operator | element | FI | ovenavauslaite | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door viewer | element | FI | ovisilmä | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+escalator and moving walkway | element | FI | liukuportaat ja liukukäytävä | TRANSLATION | colloquial | other_source | https://www.invalidiliitto.fi/sites/default/files/2024-02/Yleisi%C3%A4%20esteett%C3%B6myyskriteereit%C3%A4.pdf | Sisätilat, p. 2 | phrase assembled from the checklist words Liukuportaat and liukukäytävä
+wheelchair space in assembly seating | element | FI | pyörätuolipaikka katsomossa | TRANSLATION | code_term | instrument | https://www.finlex.fi/api/media/statute/61314/mainPdf/main.pdf | § 12 Kokoontumistilat | pyörätuolipaikka seen, katsomo seen in §12; phrase assembled
+stage and platform access | element | FI | kulku lavalle ja korokkeelle | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] ESKE p51 describes access to lava (stage) by ramp or stairlift
+drinking fountain | element | FI | juomavesipiste | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vending machine | element | FI | myyntiautomaatti | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+power outlet | element | FI | pistorasia | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §9.1 Kokous- ja opetustila, p. 50 | plural seen
+emergency lighting | element | FI | turvavalaistus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+emergency exit signage | element | FI | poistumisopaste | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+evacuation chair | element | FI | evakuointituoli | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fire exit route | element | FI | poistumistie | TRANSLATION | colloquial | other_source | https://www.hel.fi/static/hki4all/kirjasto/esteettomia_ratkaisuja/Ovet_tuulikaapit.pdf | PDF p. 3 (revolving doors) | inflected form seen
+hand dryer and towel dispenser | element | FI | käsienkuivain ja pyyheannostelija | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+baby change table | element | FI | vauvanhoitopöytä | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §7 Esteetön WC, p. 43 | 
+changing room bench | element | FI | pukuhuoneen penkki | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+shower seat | element | FI | suihkuistuin | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §9.7 Pukuhuone ja pesuhuone, p. 57 | 
+glass manifestation | element | FI | kontrastimerkintä | TRANSLATION | colloquial | other_source | https://www.paralympia.fi/uploaded/attachments/Eskeh_kartoitusopas_kartoittajalle.pdf | §5.9 Ovi, Lasiovet, p. 33 | plural seen
+directory board | element | FI | hakemistotaulu | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+direction sign | element | FI | suuntaopaste | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+infrared listening system | element | FI | infrapunakuuntelujärjestelmä | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] ESKE p46 describes infrapunatekniikkaan perustuvia äänensiirtojärjestelmiä
+FM listening system | element | FI | FM-kuuntelujärjestelmä | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] ESKE p46 describes radiotaajuuksiin perustuvia äänensiirtojärjestelmiä
+emergency voice communication | element | FI | hätäpuheyhteys | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] REG §10 uses turvahälytysyhteys for the safety alarm link
+text relay and video relay point | element | FI | tekstivälitys- ja kuvapuhelinvälityspiste | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+balcony threshold | element | FI | parvekkeen kynnys | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] kynnys is attested in REG §4
+mailbox and parcel locker | element | FI | postilaatikko ja pakettiautomaatti | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+protrusion | parameter | FI | ulkonema | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+crossing time | parameter | FI | ylitysaika | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+walking speed | parameter | FI | kävelynopeus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+surface firmness and stability | parameter | FI | pinnan kovuus ja tasaisuus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] REG §2 requires a surface that is tasainen, kova ja luistamaton
+stair flight length | parameter | FI | porrassyöksyn pituus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] ESKE p26 uses syöksy
+co-design with disabled people | method | FI | yhteissuunnittelu vammaisten henkilöiden kanssa | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wayfinding walk-through audit | method | FI | opastuksen kartoituskävely | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] ESKE p13 has an Opastus ulkona survey form (kartoituslomake)

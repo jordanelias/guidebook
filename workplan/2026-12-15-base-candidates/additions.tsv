@@ -1,0 +1,45 @@
+# type<TAB>name<TAB>domain or kind<TAB>why it is here. Every row is a MODEL SEED: it is NOT found in the v9/v10 text; the recorder judged the list incomplete without it. Attestation: model_seed.
+EL	stair	circulation	absent from v9/v10 item lists; the stair appears only as a room type in the residential matrices
+EL	step	circulation	a single change of level; distinct from ramp and stair
+EL	kerb ramp	circulation	approach to and from the street; absent
+EL	accessible route	circulation	the connected path through site and building; v9/v10 hold only parts of it (corridor, ramp, lift)
+EL	pedestrian crossing	circulation	site approach; absent
+EL	paved surface	circulation	external walking surface; floor surface is internal in the text
+EL	bollard	circulation	protruding and detectable obstacles on a route; absent
+EL	protruding object	circulation	overhead and side hazards on a route; headroom clearance is held, the object is not
+EL	passenger drop-off zone	circulation	vehicle set-down; accessible parking is held, set-down is not
+EL	parking access aisle	circulation	part of accessible parking in most codes; absent
+EL	ticket or payment machine	hardware	self-service points; absent
+EL	revolving door	circulation	a barrier type and its alternative; absent
+EL	power-assisted door operator	hardware	automatic door is held; the operator on a manual door is not
+EL	door viewer	hardware	absent
+EL	escalator and moving walkway	circulation	the one name in the source is an escalator with no specification
+EL	wheelchair space in assembly seating	furniture	assembly space is held; the space in the seating plan is not
+EL	stage and platform access	circulation	absent
+EL	drinking fountain	hardware	absent
+EL	vending machine	hardware	absent
+EL	power outlet	hardware	switches and controls are held; outlets are not
+EL	emergency lighting	lighting	absent
+EL	emergency exit signage	wayfinding	absent
+EL	evacuation chair	fire_safety	refuge area and evacuation lift are held; the carry device is not
+EL	fire exit route	fire_safety	egress path; absent
+EL	hand dryer and towel dispenser	bathroom	absent
+EL	baby change table	bathroom	absent
+EL	changing room bench	bathroom	absent
+EL	shower seat	bathroom	fold-down shower seat is held; the seat in general is not
+EL	glass manifestation	circulation	marking of glazing; absent
+EL	directory board	wayfinding	absent
+EL	direction sign	wayfinding	sign is held only generically
+EL	infrared listening system	communication	assistive listening technology other than loop and Auracast
+EL	FM listening system	communication	assistive listening technology other than loop and Auracast
+EL	emergency voice communication	communication	refuge intercom is held; the system is not
+EL	text relay and video relay point	communication	absent
+EL	balcony threshold	housing	residential edge condition; absent
+EL	mailbox and parcel locker	housing	absent
+PAR	protrusion	length	how far an object projects into a route; see protruding object
+PAR	crossing time	time	pedestrian crossing signal phase
+PAR	walking speed	NEW:speed	the design speed against which crossing and egress times are set
+PAR	surface firmness and stability	NEW:index	a surface-quality measure distinct from slip resistance
+PAR	stair flight length	length	the run of stairs between landings
+MTH	co-design with disabled people	-	method; CRPD Art 4.3 posture in the project doctrine
+MTH	wayfinding walk-through audit	-	absent

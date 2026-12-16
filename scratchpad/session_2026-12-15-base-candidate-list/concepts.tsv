@@ -1,0 +1,473 @@
+concept_en	type	in_base_now
+access control point	element	
+access control reader	element	
+accessible bathroom	element	TERM-009
+door	element	
+accessible garden	element	
+accessible lift	element	TERM-014
+accessible parking	element	TERM-027
+seating	element	
+accessible switch	element	
+accessible toilet	element	
+acoustic absorption	element	TERM-049
+acoustic buffer zone	element	
+acoustic ceiling panel	element	
+acoustic door	element	
+acoustic paging system	element	
+acoustic partition	element	
+acoustic pod	element	
+acoustic sub-division	element	
+acoustic wall panel	element	
+acoustic zone	element	
+address numeral	element	
+air filtration	element	
+air handling unit filter	element	
+air terminal device	element	
+aisle	element	
+anti-scald valve	element	TERM-023
+appliance pedestal	element	
+audio beacon	element	
+audio description button	element	
+audio description infrastructure	element	
+auditory alert	element	
+auracast transmitter	element	
+automatic door	element	
+bass trap	element	
+bath	element	
+bathroom pre-heating	element	
+beacon navigation	element	
+bed	element	
+bed-exit sensor	element	
+bedside control panel	element	
+blackout blind	element	
+blind or solar shading	element	
+tactile signage	element	
+breakout alcove	element	
+building entrance	element	
+building management system	element	
+cabinet latch	element	
+cabinet pull	element	
+call point	element	
+call indicator light	element	
+canopy	element	
+visual caption display	element	
+captioning	element	TERM-025
+carpet	element	
+ceiling hoist	element	
+ceiling hoist track	element	
+changing places toilet	element	TERM-058
+chemical fume extraction	element	
+circadian lighting	element	TERM-018
+circulation route	element	TERM-048
+clerestory	element	
+cognitive accessibility and easy read	element	TERM-086
+colour-coded wayfinding zone	element	
+contrast strip at level change	element	
+user-operated control	element	
+convex mirror	element	
+cooktop	element	
+corner cabinet carousel	element	
+corridor	element	
+corridor junction	element	
+countertop	element	
+defensible seating	element	
+desk	element	
+diffuse lighting	element	
+dimming control	element	
+dining table	element	
+directional speaker	element	
+dishwasher	element	
+door closer	element	
+door frame	element	
+door hardware	element	
+door identification plate	element	
+door lock	element	
+door mat	element	
+drain	element	
+drain cover	element	
+drainage channel	element	
+duct	element	
+electric vehicle charge point	element	
+emergency pull cord	element	
+entrance door	element	
+entrance landing	element	
+entrance luminaire	element	
+entrance vestibule	element	
+entry activation control	element	
+entry atrium	element	
+environmental control unit	element	
+escalator	element	
+evacuation lift	element	
+external keypad	element	
+extract fan	element	
+extract ventilation	element	
+eye-gaze screen	element	
+fire alarm panel	element	
+fire door	element	
+fixed storage	element	
+floating plant room	element	
+floor surface	element	
+flush control	element	
+focus room	element	
+fold-down seat	element	
+fold-down shower seat	element	
+fragrance-free zone	element	
+furniture layout	element	
+garage door	element	
+garage interior door	element	
+garden path	element	
+gate	element	
+glazing	element	
+grab bar	element	TERM-008
+gradual lighting transition zone	element	
+green wall	element	
+handrail	element	
+hanging rod	element	
+haptic communication clear floor zone	element	
+hard floor strip	element	
+hearing loop	element	TERM-006
+heated floor	element	
+heated towel rail	element	
+height-adjustable base unit	element	
+height-adjustable changing bench	element	
+height-adjustable desk	element	
+hepa filtration	element	
+hoist motor unit	element	
+horizontal rail or ledge	element	
+hvac system	element	
+hydrotherapy pool	element	
+indirect lighting	element	
+individual environmental control	element	
+indoor air quality	element	
+interior planting	element	
+induction cooktop	element	
+intercom	element	
+intermediate landing	element	TERM-092
+internal partition	element	
+interpreter position	element	
+intervenor adjacency zone	element	
+kickplate	element	
+kiosk	element	
+landmark	element	
+laundry appliance	element	
+laundry chute	element	
+level entry	element	
+level threshold	element	TERM-022
+lever handle	element	TERM-004
+lift car	element	
+lift control	element	
+lift door	element	
+lift shaft	element	
+light switch	element	
+light well	element	
+lighting transition zone	element	
+low surface temperature radiator	element	
+lowered counter section	element	
+luminaire	element	
+luminaire control	element	
+mechanical plant	element	
+medication storage	element	
+memory box	element	
+menu	element	
+microwave	element	
+mirror	element	
+motion-activated night lighting	element	
+natural lighting	element	
+noise-absorbing floor	element	
+nurse call	element	
+operable partition	element	
+oven	element	
+overhead hoist	element	
+overnight pathway lighting	element	
+pager charging station	element	
+panic hardware	element	
+passing bay	element	
+peninsular wc	element	
+perch stool	element	
+personal cooling	element	
+personal listening receiver	element	
+personal pager system	element	
+pictogram signage	element	TERM-019
+planter	element	
+platform lift	element	
+pool hoist	element	
+portable floor hoist	element	
+property boundary	element	
+proximal stabilisation surface	element	
+public address system	element	
+pull-out drawer	element	
+push-pad	element	
+queue system	element	
+quiet room	element	
+quiet zone	element	
+radiant heating panel	element	
+ramp	element	TERM-089
+range hood	element	
+reception counter	element	
+recumbent rest surface	element	
+refrigerator	element	
+refuge area	element	
+refuge intercom	element	
+remote captioning network connection	element	
+remote door release	element	
+rest point seating	element	TERM-052
+switch	element	
+rooflight	element	
+safe	element	
+scene controller	element	
+seated task provision	element	
+seating alcove	element	
+sensory activity zone	element	
+sensory gradient	element	
+sensory retreat	element	
+sensory room	element	TERM-012
+sensory transition buffer	element	
+sensory-reduced workstation	element	
+service counter	element	
+shelf	element	
+shelf unit	element	
+shower	element	
+shower control	element	
+sign	element	
+sink	element	
+sip-and-puff interface	element	
+sling	element	
+smart lock	element	
+soap and shampoo dispenser	element	
+solar shading	element	
+sound field system	element	
+staff contact point	element	
+stair nosing	element	
+stairlift	element	
+stairwell pressurisation	element	
+supplemental radiant heating	element	
+tactile building map station	element	
+tactile departure board	element	
+tactile map	element	
+tactile model	element	
+tactile texture variety	element	
+tactile transition strip	element	
+tactile walking surface indicator	element	TERM-010
+tap	element	
+task lighting	element	
+thermal comfort	element	TERM-063
+thermal envelope	element	
+thermal mass	element	
+thermal zoning	element	
+thermostat	element	
+through-floor lift	element	
+toilet	element	
+toilet door	element	
+toilet roll holder	element	
+toilet seat	element	
+towel hook	element	
+transition zone	element	
+tunable white luminaire	element	
+uninterruptible power supply	element	
+vibrating wake-up alarm	element	
+vibration isolation pad	element	
+vibrotactile alert	element	TERM-026
+vibrotactile floor panel	element	
+visual intercom	element	
+view to nature	element	
+vision panel	element	
+visual fire alarm	element	TERM-013
+visual paging display	element	
+visual schedule board	element	
+wall surface	element	
+wardrobe	element	
+wardrobe door	element	
+wardrobe rail	element	
+wash basin	element	
+water feature	element	
+wet room	element	
+wheelchair position	element	
+window	element	
+window operator	element	
+window sill	element	
+window stay	element	
+wireless pendant	element	
+work surface	element	
+workstation	element	
+zero-threshold shower	element	
+clear width	parameter	
+provision proportion	parameter	
+acoustic absorption	parameter	TERM-049
+run length	parameter	
+spacing	parameter	
+notice period	parameter	
+temperature variation over time	parameter	
+response time	parameter	
+signal sound level	parameter	
+air temperature	parameter	
+auto-shutoff delay	parameter	
+backup power duration	parameter	
+grip diameter	parameter	
+inclination angle	parameter	
+height above finish floor or ground	parameter	TERM-099
+travel distance	parameter	
+clear floor area	parameter	
+clearance	parameter	
+placement offset	parameter	
+depth	parameter	
+component size	parameter	
+captioning accuracy	parameter	
+carbon dioxide concentration	parameter	
+coverage proportion	parameter	
+character height	parameter	TERM-100
+count	parameter	
+chroma	parameter	
+colour rendering index	parameter	
+colour temperature	parameter	TERM-024
+corridor width	parameter	TERM-002
+level difference	parameter	TERM-090
+daylight availability	parameter	
+illuminance	parameter	
+door hold-open time	parameter	
+door opening time	parameter	
+door width	parameter	TERM-021
+operating travel	parameter	
+duct velocity	parameter	
+wait duration	parameter	
+sight distance	parameter	
+loop field strength	parameter	
+filtration efficiency	parameter	
+luminous intensity	parameter	
+flash rate	parameter	
+flicker frequency	parameter	
+flicker modulation depth	parameter	
+room area	parameter	
+surface gradient	parameter	
+surface temperature	parameter	
+frequency response	parameter	
+ventilation rate	parameter	
+surface gloss	parameter	
+grating gap width	parameter	
+illuminance ratio	parameter	
+indoor ambient noise level	parameter	TERM-096
+sound insulation rating	parameter	
+inter-room temperature difference	parameter	
+LRV contrast	parameter	TERM-011
+light transmission	parameter	
+load rating	parameter	
+cable cross-section	parameter	
+luminaire cutoff angle	parameter	
+maintenance interval	parameter	
+melanopic illuminance	parameter	
+luminance contrast	parameter	
+material density	parameter	
+operating force	parameter	TERM-005
+outlet water temperature	parameter	
+pattern spatial frequency	parameter	
+detection range	parameter	
+ingress protection rating	parameter	
+planting density	parameter	
+pre-heating lead time	parameter	
+pressure differential	parameter	
+ramp gradient	parameter	TERM-001
+ramp run length	parameter	TERM-091
+reverberation time	parameter	TERM-007
+rise	parameter	TERM-095
+operating torque	parameter	
+signal-to-noise ratio	parameter	
+size of graphical symbols	parameter	TERM-105
+slip resistance	parameter	
+solar heat gain coefficient	parameter	
+speech intelligibility	parameter	TERM-050
+speed	parameter	
+tactile character relief height	parameter	TERM-106
+tactile dome height	parameter	TERM-103
+tactile rib height	parameter	TERM-102
+thermal transmittance	parameter	
+thermostat setpoint range	parameter	
+volatile organic compound concentration	parameter	
+travel time	parameter	
+turning circle	parameter	TERM-003
+unified glare rating	parameter	
+vibration magnitude	parameter	
+vibration frequency	parameter	
+visual character height	parameter	TERM-098
+window-to-wall ratio	parameter	
+engineering discipline coordination	method	
+spatial change protocol	method	
+commissioning and compliance testing	method	
+periodic testing and maintenance	method	
+attention restoration criteria	method	
+fragrance-free policy and compliance	method	
+cleaning specification preserving surface performance	method	
+person-centred practice	method	
+conflict register	method	
+design-stage gate and brief	method	
+evacuation and emergency planning	method	
+specialist consultant engagement	method	
+occupational therapy assessment	method	
+post-occupancy evaluation	method	TERM-060
+workplace	space	
+hospitality building	space	
+entry or reception	space	
+assembly space	space	
+supported residential setting	space	
+bathroom	space	
+bedroom	space	
+education building	space	
+meeting space	space	
+healthcare building	space	
+cultural building	space	
+entry	space	
+fitting room	space	
+quiet or sensory space	space	
+garage and vehicle space	space	
+hallway and internal circulation	space	
+kitchen	space	
+laundry and utility room	space	TERM-084
+transport building	space	
+living room	space	
+retail and commercial building	space	
+plant room	space	
+primary occupied space	space	
+staircase	space	
+waiting area	space	
+stair	element	
+step	element	
+kerb ramp	element	
+accessible route	element	
+pedestrian crossing	element	
+paved surface	element	
+bollard	element	
+protruding object	element	
+passenger drop-off zone	element	
+parking access aisle	element	
+ticket or payment machine	element	
+revolving door	element	
+power-assisted door operator	element	
+door viewer	element	
+escalator and moving walkway	element	
+wheelchair space in assembly seating	element	
+stage and platform access	element	
+drinking fountain	element	
+vending machine	element	
+power outlet	element	
+emergency lighting	element	
+emergency exit signage	element	
+evacuation chair	element	
+fire exit route	element	
+hand dryer and towel dispenser	element	
+baby change table	element	
+changing room bench	element	
+shower seat	element	
+glass manifestation	element	
+directory board	element	
+direction sign	element	
+infrared listening system	element	
+FM listening system	element	
+emergency voice communication	element	
+text relay and video relay point	element	
+balcony threshold	element	
+mailbox and parcel locker	element	
+protrusion	parameter	
+crossing time	parameter	
+walking speed	parameter	
+surface firmness and stability	parameter	
+stair flight length	parameter	
+co-design with disabled people	method	
+wayfinding walk-through audit	method	

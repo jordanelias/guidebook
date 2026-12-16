@@ -1,0 +1,455 @@
+# NL | translator: model | date: 2026-12-15
+concept_en | type | jurisdictions | form | alias_type | usage_type | attestation | source_url | locator | notes
+access control point | element | NL,BE | toegangscontrolepunt | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+access control reader | element | NL,BE | badgelezer | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] also kaartlezer
+door | element | NL,BE | deur | TRANSLATION | code_term | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 4 Deuren (section heading) | BE: COD art. 22 'toegangsdeur', 'deurblad'
+accessible garden | element | NL,BE | toegankelijke tuin | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+seating | element | NL | zitgelegenheid | TRANSLATION | code_term | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 9.12 Zitgelegenheid (lift section) | generic seating also 'zitplaats' (COD art. 29)
+accessible switch | element | NL,BE | aangepaste schakelaar | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] assistive-technology switch; low confidence
+accessible toilet | element | NL | rolstoeltoegankelijk toilet | TRANSLATION | code_term | other_source | https://maken.wikiwijs.nl/bestanden/1071293/B-B7-07-G_ Vergunningen en regelgeving _05_PDF_toegankelijkheid toilet - en doucheruimten_2016-12-14.pdf | section 'Rolstoeltoegankelijke toiletruimten'; BAT also 'rolstoeltoegankelijke toiletruimte' | 
+accessible toilet | element | BE | aangepast toilet | TRANSLATION | regional_variant | other_source | https://www.vlaanderen.be/inter/overheden-en-professionelen/iedereenoveral/toegankelijk-publiek-sanitair | heading 'Wat zegt de regelgeving over het aangepast toilet?' | COD art. 30 also 'aangepaste doucheruimte'
+acoustic buffer zone | element | NL,BE | akoestische bufferzone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+acoustic ceiling panel | element | NL,BE | akoestisch plafondpaneel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] ECO uses 'klasse A-plafondplaten' and 'geluidsabsorberende materialen voor het plafond'
+acoustic door | element | NL,BE | geluidwerende deur | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic paging system | element | NL,BE | akoestisch oproepsysteem | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence; may be a calque
+acoustic partition | element | NL,BE | geluidwerende scheidingswand | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic pod | element | NL,BE | akoestische cabine | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic sub-division | element | NL,BE | akoestische onderverdeling | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+acoustic wall panel | element | NL | akoestische wandpanelen | TRANSLATION | code_term | other_source | https://www.ecophon.com/globalassets/media/pdf-and-documents/nl/eco-magazine/10stepguidesen_4_nl.pdf | 10-stappenplan SEN-klaslokalen: 'Maak gebruik van wandpanelen' / 'akoestische wandpanelen' | manufacturer guide (Ecophon); singular akoestisch wandpaneel
+acoustic zone | element | NL,BE | akoestische zone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+address numeral | element | NL,BE | huisnummer | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+air filtration | element | NL,BE | luchtfiltratie | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+air handling unit filter | element | NL,BE | luchtbehandelingsfilter | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence; also filter van de luchtbehandelingskast
+air terminal device | element | NL,BE | luchtverdeler | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+aisle | element | NL | gangpad | TRANSLATION | colloquial | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 3.03 Bochten ('gangpad van een winkel') | 
+appliance pedestal | element | NL,BE | apparaatsokkel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+audio beacon | element | NL,BE | geluidsbaken | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence; may be a calque
+audio description button | element | NL,BE | audiodescriptieknop | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+audio description infrastructure | element | NL,BE | audiodescriptievoorziening | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+auditory alert | element | NL | hoorbaar signaal | TRANSLATION | colloquial | other_source | https://maken.wikiwijs.nl/bestanden/1071293/B-B7-07-G_ Vergunningen en regelgeving _05_PDF_toegankelijkheid toilet - en doucheruimten_2016-12-14.pdf | 5.15 Alarm ('hoorbaar en zichtbaar signaal') | 
+auracast transmitter | element | NL,BE | Auracast-zender | TRANSLATION | product_name | model_seed |  |  | [UNVERIFIED-TERMS] product name kept; Dutch compound is a seed
+automatic door | element | NL | automatische deur | TRANSLATION | code_term | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 4.20 Tourniquet ('Voorzie een automatische deur met compartimenten') | opener unit is 'deurautomaat'
+bass trap | element | NL | baspaneel | TRANSLATION | colloquial | other_source | https://www.ecophon.com/globalassets/media/pdf-and-documents/nl/eco-magazine/10stepguidesen_4_nl.pdf | 10-stappenplan SEN-klaslokalen ('baspanelen', 'basabsorptie') | manufacturer guide; plural baspanelen in source
+bath | element | NL,BE | bad | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+bathroom pre-heating | element | NL,BE | voorverwarming van de badkamer | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+beacon navigation | element | NL,BE | bakennavigatie | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+bed | element | NL,BE | bed | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+bed-exit sensor | element | NL,BE | bedsensor | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] detects exit from bed; low confidence
+bedside control panel | element | NL,BE | bedieningspaneel bij het bed | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+blackout blind | element | NL,BE | verduisterend rolgordijn | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+blind or solar shading | element | NL,BE | zonwering | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile signage | element | NL,BE | tactiele bewegwijzering | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] COD art. 13 uses 'tactiel voelbare lijn'; BAT uses 'voelbare waarschuwingsmarkering'
+breakout alcove | element | NL,BE | overlegnis | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+building entrance | element | NL,BE | toegang | TRANSLATION | code_term | other_source | https://iplo.nl/thema/toegankelijkheid-personen/toegankelijkheid-bouwwerken-mensen-handicap/ | heading 'Hoofdtoegang' | main entrance is 'hoofdtoegang' (code term); COD art. 22 'toegang'
+building management system | element | NL,BE | gebouwbeheersysteem | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+cabinet latch | element | NL,BE | kastsluiting | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+cabinet pull | element | NL,BE | kastgreep | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+call point | element | NL,BE | oproeppunt | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+call indicator light | element | NL,BE | oproeplamp | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+canopy | element | NL,BE | luifel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+visual caption display | element | NL,BE | ondertitelingsscherm | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+carpet | element | NL,BE | tapijt | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BAT uses 'hoogpolige vloerbedekking'
+ceiling hoist | element | NL,BE | plafondtillift | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ceiling hoist track | element | NL,BE | plafondrail voor de tillift | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+chemical fume extraction | element | NL,BE | dampafzuiging | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+clerestory | element | NL,BE | lichtbeuk | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+colour-coded wayfinding zone | element | NL,BE | kleurgecodeerde bewegwijzeringszone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+contrast strip at level change | element | NL,BE | contraststrook bij hoogteverschil | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BAT 11.14 uses 'contrasterende markering' for stair treads
+user-operated control | element | NL | bedieningselement | TRANSLATION | code_term | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 12 Inrichtingselementen > Bedieningelementen (text 'Bedieningselementen') | 
+convex mirror | element | NL,BE | bolle spiegel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+cooktop | element | NL,BE | kookplaat | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+corner cabinet carousel | element | NL,BE | draaicarrousel voor hoekkast | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+corridor | element | NL,BE | gang | TRANSLATION | code_term | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 3 Gangen (section heading) | COD art. 14-17 'looppad'
+corridor junction | element | NL,BE | kruising van gangen | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+countertop | element | NL,BE | aanrechtblad | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+defensible seating | element | NL,BE | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] [gloss] zitplek met beschutte rug en overzicht over de ruimte; no established Dutch term known
+desk | element | NL | bureau | TRANSLATION | colloquial | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 12.10 Tafels ('alle tafels en alle bureau's') | 
+diffuse lighting | element | NL,BE | diffuse verlichting | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+dimming control | element | NL,BE | dimmer | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+dining table | element | NL,BE | eettafel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+directional speaker | element | NL,BE | gerichte luidspreker | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+dishwasher | element | NL,BE | vaatwasser | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door closer | element | NL | dranger | TRANSLATION | colloquial | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 4 Deuren > Dranger | 
+door closer | element | NL,BE | deurdranger | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] SYNONYM; common full compound
+door frame | element | NL | kozijn | TRANSLATION | code_term | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 4.02 Vrije doorgang ('kozijnstijlen', 'het kozijn') | deurkozijn is the full compound
+door hardware | element | NL,BE | deurbeslag | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BAT sections use 'deurgrepen', 'deurklink'
+door identification plate | element | NL,BE | deurbordje | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door lock | element | NL,BE | deurslot | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door mat | element | NL,BE | deurmat | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+drain | element | NL,BE | afvoer | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+drain cover | element | NL,BE | afvoerrooster | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BAT 2.05 'roosters'
+drainage channel | element | NL,BE | afwateringsgoot | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+duct | element | NL,BE | luchtkanaal | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] IPLO ventilatie page uses 'kanalensysteem'
+electric vehicle charge point | element | NL,BE | laadpunt | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+emergency pull cord | element | NL | alarmkoord | TRANSLATION | colloquial | other_source | https://maken.wikiwijs.nl/bestanden/1071293/B-B7-07-G_ Vergunningen en regelgeving _05_PDF_toegankelijkheid toilet - en doucheruimten_2016-12-14.pdf | 5.15 Alarm ('alarmkoord', 'rondgaand bedieningskoord') | 
+entrance door | element | NL,BE | toegangsdeur | TRANSLATION | code_term | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 4 Deuren > Herkenbaarheid toegangsdeur | COD art. 22 'toegangsdeur'
+entrance landing | element | NL,BE | bordes bij de toegang | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BAT 'bordessen'; IPLO 'hellingbaanbordes'
+entrance luminaire | element | NL,BE | ingangsverlichting | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+entrance vestibule | element | BE | sasruimte | TRANSLATION | code_term | instrument | https://codex.vlaanderen.be/portals/codex/documenten/1018282.html | art. 24 'sasruimte' | 
+entrance vestibule | element | NL | portaal | TRANSLATION | regional_variant | other_source | https://maken.wikiwijs.nl/bestanden/1071293/B-B7-07-G_ Vergunningen en regelgeving _05_PDF_toegankelijkheid toilet - en doucheruimten_2016-12-14.pdf | 4.4 Portaal | used for vestibule before an accessible toilet
+entry activation control | element | NL | bedieningsknop van de deurautomaat | TRANSLATION | colloquial | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 4.17 Deurautomaat ('De bedieningsknop') | 
+entry atrium | element | NL,BE | atrium | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+environmental control unit | element | NL,BE | omgevingsbesturing | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+escalator | element | NL,BE | roltrap | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+evacuation lift | element | NL,BE | evacuatielift | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+external keypad | element | NL,BE | codeklavier aan de buitenzijde | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+extract fan | element | NL,BE | afzuigventilator | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+extract ventilation | element | NL,BE | mechanische afzuiging | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] IPLO ventilatie uses 'mechanische ventilatievoorziening'
+eye-gaze screen | element | NL,BE | scherm met oogbesturing | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+fire alarm panel | element | NL,BE | brandmeldcentrale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fire door | element | NL,BE | brandwerende deur | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fixed storage | element | NL,BE | vaste opbergruimte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+floating plant room | element | NL,BE | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] [gloss] technische ruimte op trillingsisolerende ophanging; no established Dutch term known
+floor surface | element | NL | vloerafwerking | TRANSLATION | code_term | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 2 Vloeren > Hoogteverschillen (vloerafwerking) | 
+flush control | element | NL | doorspoelinrichting | TRANSLATION | colloquial | other_source | https://maken.wikiwijs.nl/bestanden/1071293/B-B7-07-G_ Vergunningen en regelgeving _05_PDF_toegankelijkheid toilet - en doucheruimten_2016-12-14.pdf | 5.6 Doorspoelinrichting | 
+focus room | element | NL,BE | concentratieruimte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fold-down seat | element | NL | opklapbaar zitje | TRANSLATION | colloquial | other_source | https://maken.wikiwijs.nl/bestanden/1071293/B-B7-07-G_ Vergunningen en regelgeving _05_PDF_toegankelijkheid toilet - en doucheruimten_2016-12-14.pdf | 9.1 Zit gelegenheid onder de douche ('opklapbaarzitje') | 
+fold-down shower seat | element | NL,BE | opklapbaar douchezitje | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] compound of attested 'opklapbaar zitje' (TOIL 9.1) and 'douchezitje' (COD art. 31)
+fragrance-free zone | element | NL,BE | geurvrije zone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+furniture layout | element | NL,BE | meubelindeling | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+garage door | element | NL,BE | garagedeur | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+garage interior door | element | NL,BE | binnendeur van de garage | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+garden path | element | NL,BE | tuinpad | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+gate | element | BE | poort | TRANSLATION | code_term | instrument | https://codex.vlaanderen.be/portals/codex/documenten/1018282.html | art. 22 ('poort, hekje') | 
+glazing | element | NL,BE | beglazing | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+gradual lighting transition zone | element | NL,BE | geleidelijke lichtovergangszone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+green wall | element | NL,BE | groene wand | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+handrail | element | NL,BE | leuning | TRANSLATION | code_term | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 11 Trappen > Leuning (11.07) | COD art. 19-20 'leuning', 'trapleuning'
+hanging rod | element | NL,BE | kledingroede | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] also kledingstang
+haptic communication clear floor zone | element | NL,BE | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] [gloss] vrije vloerruimte voor tactiele (haptische) communicatie met een doofblinde persoon
+hard floor strip | element | NL,BE | strook met harde vloerafwerking | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] paraphrase, low confidence
+heated floor | element | NL,BE | vloerverwarming | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+heated towel rail | element | NL,BE | handdoekradiator | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+height-adjustable base unit | element | NL,BE | in hoogte verstelbare onderkast | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+height-adjustable changing bench | element | NL,BE | in hoogte verstelbare verzorgingstafel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] INT uses 'verzorgingstafel' for Changing Places
+height-adjustable desk | element | NL,BE | in hoogte verstelbaar bureau | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] also zit-sta-bureau
+hepa filtration | element | NL,BE | HEPA-filtratie | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+hoist motor unit | element | NL,BE | motorunit van de tillift | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+horizontal rail or ledge | element | NL,BE | horizontale leuning of richel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+hvac system | element | NL,BE | klimaatinstallatie | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+hydrotherapy pool | element | NL,BE | hydrotherapiebad | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+indirect lighting | element | NL,BE | indirecte verlichting | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+individual environmental control | element | NL,BE | individuele klimaatregeling | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+indoor air quality | element | NL,BE | binnenluchtkwaliteit | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] IPLO ventilatie uses 'binnenlucht'
+interior planting | element | NL,BE | binnenbeplanting | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+induction cooktop | element | NL,BE | inductiekookplaat | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+intercom | element | NL | intercom | TRANSLATION | colloquial | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 12 Inrichtingselementen > Bedieningelementen (list: 'de intercom') | 
+intermediate landing | element | BE,NL | tussenbordes | TRANSLATION | code_term | instrument | https://codex.vlaanderen.be/portals/codex/documenten/1018282.html | art. 1, 24° 'tussenbordes' | IPLO hellingbaan also '(Tussen)bordessen' (NL)
+internal partition | element | NL,BE | scheidingswand | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] IPLO uses 'scheidingsconstructie'
+interpreter position | element | NL,BE | plaats voor de tolk | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+intervenor adjacency zone | element | NL,BE | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] [gloss] zone naast de doofblinde persoon voor de tolk-begeleider (intervenant); no established term known
+kickplate | element | NL,BE | schopplaat | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] door kickplate; cabinet plinth is 'plint'
+kiosk | element | NL,BE | kiosk | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+landmark | element | NL,BE | oriëntatiepunt | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+laundry appliance | element | NL,BE | wasapparaat | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+laundry chute | element | NL,BE | wasgoedschacht | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+level entry | element | BE | drempelloze toegang | TRANSLATION | code_term | other_source | https://www.vlaanderen.be/inter/overheden-en-professionelen/iedereenoveral/toegankelijk-publiek-sanitair | heading 'Standaardtoilet' / 'Aangepast toilet' ('drempelloze toegang') | NL: gelijkvloerse toegang (seed)
+lift car | element | NL,BE | liftkooi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BAT uses 'kooilift' for the lift type
+lift control | element | NL | liftbediening | TRANSLATION | colloquial | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | section 9 Kooilift > Liftbediening (table of contents) | 
+lift door | element | NL,BE | liftdeur | TRANSLATION | code_term | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 9.06 Liftdeur | COD art. 21 'liftdeur'
+lift shaft | element | NL | liftschacht | TRANSLATION | code_term | other_source | https://iplo.nl/regelgeving/regels-voor-activiteiten/technische-bouwactiviteit/nieuwbouw/rijksregels/ventilatie/ | heading 'Ventilatie in overige ruimten' ('liftschacht') | 
+lift shaft | element | BE | liftkoker | TRANSLATION | regional_variant | instrument | https://codex.vlaanderen.be/portals/codex/documenten/1018282.html | art. 21 ('liftkoker', 'afgesloten koker') | 
+light switch | element | NL,BE | lichtschakelaar | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+light well | element | NL,BE | lichtkoker | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+lighting transition zone | element | NL,BE | overgangszone in verlichting | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+low surface temperature radiator | element | NL,BE | LST-radiator | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+lowered counter section | element | BE | verlaagd gedeelte | TRANSLATION | code_term | instrument | https://codex.vlaanderen.be/portals/codex/documenten/1018282.html | art. 28 ('verlaagd gedeelte', 'verlaagd deel') | 
+luminaire | element | NL | armatuur | TRANSLATION | colloquial | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 12.01 Verlichting (remark: 'armaturen') | 
+luminaire control | element | NL,BE | verlichtingsbesturing | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+mechanical plant | element | NL,BE | technische installatie | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+medication storage | element | NL,BE | medicijnkast | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+memory box | element | NL,BE | herinneringskastje | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+menu | element | NL,BE | menukaart | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+microwave | element | NL,BE | magnetron | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+mirror | element | NL | spiegel | TRANSLATION | code_term | other_source | https://maken.wikiwijs.nl/bestanden/1071293/B-B7-07-G_ Vergunningen en regelgeving _05_PDF_toegankelijkheid toilet - en doucheruimten_2016-12-14.pdf | 5.10 Spiegel | 
+motion-activated night lighting | element | NL,BE | bewegingsgestuurde nachtverlichting | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+natural lighting | element | NL,BE | daglicht | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+noise-absorbing floor | element | NL,BE | geluidsabsorberende vloer | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+nurse call | element | NL,BE | verpleegoproepsysteem | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+operable partition | element | NL,BE | mobiele scheidingswand | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+oven | element | NL,BE | oven | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+overhead hoist | element | NL,BE | railgebonden tillift | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+overnight pathway lighting | element | NL,BE | nachtverlichting van de looproute | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pager charging station | element | NL,BE | oplaadstation voor pagers | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+panic hardware | element | NL,BE | paniekbeslag | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+passing bay | element | NL,BE | passeerplaats | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+peninsular wc | element | NL,BE | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] [gloss] toilet in een ruimte waar de toiletpot aan meerdere zijden vrij bereikbaar is; no established Dutch term known
+perch stool | element | NL,BE | sta-zitkruk | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+personal cooling | element | NL,BE | persoonlijke koeling | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+personal listening receiver | element | NL,BE | persoonlijke luisterontvanger | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+personal pager system | element | NL,BE | persoonlijk pagersysteem | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+planter | element | NL,BE | plantenbak | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+platform lift | element | NL,BE | plateaulift | TRANSLATION | code_term | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 10 Plateau lift (section heading); hefplateau-lift | COD art. 21 'verticale plateaulift'
+pool hoist | element | NL,BE | zwembadlift | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+portable floor hoist | element | NL,BE | mobiele tillift | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+property boundary | element | NL | perceelsgrens | TRANSLATION | code_term | other_source | https://iplo.nl/regelgeving/regels-voor-activiteiten/technische-bouwactiviteit/nieuwbouw/rijksregels/ventilatie/ | heading 'Aanvoer- en afvoeropeningen' ('perceelsgrens') | 
+proximal stabilisation surface | element | NL,BE | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] [gloss] steunvlak dat romp en schouder stabiliseert bij handelingen; no established Dutch term known
+public address system | element | NL,BE | omroepinstallatie | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pull-out drawer | element | NL,BE | uittrekbare lade | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+push-pad | element | NL,BE | drukplaat | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+queue system | element | NL,BE | wachtrijsysteem | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BAT mentions 'klantvolgorde nummertje automaat'
+quiet room | element | NL,BE | rustruimte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] also stilteruimte
+quiet zone | element | NL,BE | stiltezone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+radiant heating panel | element | NL,BE | stralingspaneel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ramp | element | NL | hellingbaan | TRANSLATION | code_term | other_source | https://iplo.nl/regelgeving/regels-voor-activiteiten/technische-bouwactiviteit/nieuwbouw/rijksregels/hellingbaan/ | heading 'Hellingbaan: regels bij nieuwbouw' | 
+ramp | element | BE | helling | TRANSLATION | regional_variant | instrument | https://codex.vlaanderen.be/portals/codex/documenten/1018282.html | art. 19 ('helling', 'hellingspercentage') | 
+range hood | element | NL | afzuigkap | TRANSLATION | code_term | other_source | https://iplo.nl/regelgeving/regels-voor-activiteiten/technische-bouwactiviteit/nieuwbouw/rijksregels/ventilatie/ | heading 'Ventilatie bij opstelplaats kooktoestel' ('afzuigkap') | 
+reception counter | element | NL,BE | receptiebalie | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] COD art. 28 'receptie, balie, loket'; BAT 'Balie en loketten'
+recumbent rest surface | element | NL,BE | ligvlak | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+refrigerator | element | NL,BE | koelkast | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+refuge area | element | NL | veilige wachtplaats | TRANSLATION | colloquial | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 6.04 Calamiteiten ('veilige wachtplaatsen'); 6.03 heading 'Opstelplaatsen' | 
+refuge intercom | element | NL,BE | intercom bij de veilige wachtplaats | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+remote captioning network connection | element | NL,BE | verbinding voor live ondertiteling op afstand | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+remote door release | element | NL,BE | deuropener op afstand | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+switch | element | NL,BE | schakelaar | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+rooflight | element | NL,BE | daklicht | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+safe | element | NL,BE | kluis | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+scene controller | element | NL,BE | scènebediening | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+seated task provision | element | NL,BE | zitmogelijkheid bij werkhandelingen | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+seating alcove | element | NL,BE | zitnis | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sensory activity zone | element | NL,BE | zintuiglijke activiteitenzone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+sensory gradient | element | NL,BE | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] [gloss] geleidelijke opbouw of afbouw van zintuiglijke prikkels tussen ruimten; no established Dutch term known
+sensory retreat | element | NL,BE | prikkelarme ruimte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 'prikkelarm' seen in NL media usage
+sensory transition buffer | element | NL,BE | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] [gloss] overgangsruimte die zintuiglijke prikkels tussen twee zones dempt; no established Dutch term known
+sensory-reduced workstation | element | NL,BE | prikkelarme werkplek | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+service counter | element | NL,BE | servicebalie | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] COD art. 28 'balie', 'loket'
+shelf | element | NL,BE | plank | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+shelf unit | element | NL,BE | stellingkast | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+shower | element | NL | douche | TRANSLATION | code_term | other_source | https://maken.wikiwijs.nl/bestanden/1071293/B-B7-07-G_ Vergunningen en regelgeving _05_PDF_toegankelijkheid toilet - en doucheruimten_2016-12-14.pdf | 8 Minimale afmeting ('Een rolstoeltoegankelijke douche'); heading 'Toegankelijke doucheruimte' | 
+shower control | element | BE | douchekraan | TRANSLATION | code_term | instrument | https://codex.vlaanderen.be/portals/codex/documenten/1018282.html | art. 31, 3° g | 
+sign | element | NL,BE | bord | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sink | element | NL,BE | gootsteen | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sip-and-puff interface | element | NL,BE | zuig-blaasbediening | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sling | element | NL,BE | hijsdoek | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] also tilzeil
+smart lock | element | NL,BE | slim slot | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+soap and shampoo dispenser | element | NL | zeepdispenser | TRANSLATION | colloquial | other_source | https://maken.wikiwijs.nl/bestanden/1071293/B-B7-07-G_ Vergunningen en regelgeving _05_PDF_toegankelijkheid toilet - en doucheruimten_2016-12-14.pdf | 5.8 Zeepdispensers | shampoo variant not in source
+solar shading | element | NL,BE | zonwering | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sound field system | element | NL,BE | soundfieldsysteem | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+staff contact point | element | NL,BE | meldpunt voor personeel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+stair nosing | element | NL,BE | trapneus | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+stairlift | element | NL,BE | traplift | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+stairwell pressurisation | element | NL,BE | overdrukventilatie van het trappenhuis | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] COD art. 24 uses 'trappenhal'
+supplemental radiant heating | element | NL,BE | aanvullende stralingsverwarming | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile building map station | element | NL,BE | tactiele plattegrondzuil | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+tactile departure board | element | NL,BE | tactiel vertrekbord | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+tactile map | element | NL,BE | tactiele plattegrond | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] also tactiele kaart
+tactile model | element | NL,BE | tactiele maquette | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile texture variety | element | NL,BE | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] [gloss] afwisseling van voelbare oppervlaktetexturen; no established Dutch term known
+tactile transition strip | element | NL,BE | tactiele overgangsstrook | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BAT 11.15 'voelbare waarschuwingsmarkering'
+tap | element | NL,BE | kraan | TRANSLATION | code_term | other_source | https://maken.wikiwijs.nl/bestanden/1071293/B-B7-07-G_ Vergunningen en regelgeving _05_PDF_toegankelijkheid toilet - en doucheruimten_2016-12-14.pdf | 5.7 Wastafel ('mengkraan', 'hendelkraan') | COD art. 31 'kraan'
+task lighting | element | NL,BE | taakverlichting | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermal envelope | element | NL,BE | thermische schil | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermal mass | element | NL,BE | thermische massa | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermal zoning | element | NL,BE | thermische zonering | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermostat | element | NL,BE | thermostaat | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+through-floor lift | element | NL,BE | woonhuislift | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+toilet | element | NL,BE | toilet | TRANSLATION | code_term | instrument | https://codex.vlaanderen.be/portals/codex/documenten/1018282.html | art. 31 ('toilet', 'toiletpot'); INT heading 'Toegankelijk publiek sanitair' | 
+toilet door | element | NL | toiletdeur | TRANSLATION | code_term | other_source | https://maken.wikiwijs.nl/bestanden/1071293/B-B7-07-G_ Vergunningen en regelgeving _05_PDF_toegankelijkheid toilet - en doucheruimten_2016-12-14.pdf | 4.2 Toiletdeur | 
+toilet roll holder | element | BE | toiletrolhouder | TRANSLATION | code_term | other_source | https://www.vlaanderen.be/inter/overheden-en-professionelen/iedereenoveral/toegankelijk-publiek-sanitair | heading 'Aangepast toilet' ('toiletrolhouder') | 
+toilet roll holder | element | NL | closetrolhouder | TRANSLATION | regional_variant | other_source | https://maken.wikiwijs.nl/bestanden/1071293/B-B7-07-G_ Vergunningen en regelgeving _05_PDF_toegankelijkheid toilet - en doucheruimten_2016-12-14.pdf | 5.5 Closetrolhouder | 
+toilet seat | element | NL | wc-bril | TRANSLATION | colloquial | other_source | https://maken.wikiwijs.nl/bestanden/1071293/B-B7-07-G_ Vergunningen en regelgeving _05_PDF_toegankelijkheid toilet - en doucheruimten_2016-12-14.pdf | 5.2 Closetpot ('wc-bril') | 
+toilet seat | element | NL,BE | toiletbril | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] SYNONYM; BE usage likely
+towel hook | element | NL,BE | handdoekhaak | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BAT 12.13 uses 'kledinghaken'
+transition zone | element | NL,BE | overgangszone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tunable white luminaire | element | NL,BE | tunable white-armatuur | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+uninterruptible power supply | element | NL,BE | ononderbroken stroomvoorziening (UPS) | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vibrating wake-up alarm | element | NL,BE | trillende wekker | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vibration isolation pad | element | NL,BE | trillingsdempende onderlegger | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+vibrotactile floor panel | element | NL,BE | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] [gloss] vloerpaneel dat trillingen als voelbaar signaal afgeeft; no established Dutch term known
+visual intercom | element | NL,BE | videofoon | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+view to nature | element | NL,BE | uitzicht op de natuur | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vision panel | element | NL,BE | kijkruit | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+visual paging display | element | NL,BE | visueel oproepscherm | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+visual schedule board | element | NL,BE | planbord met pictogrammen | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wall surface | element | NL,BE | wandafwerking | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wardrobe | element | NL,BE | kleerkast | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wardrobe door | element | NL,BE | kastdeur | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wardrobe rail | element | NL,BE | kledingstang | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wash basin | element | NL,BE | wastafel | TRANSLATION | code_term | other_source | https://maken.wikiwijs.nl/bestanden/1071293/B-B7-07-G_ Vergunningen en regelgeving _05_PDF_toegankelijkheid toilet - en doucheruimten_2016-12-14.pdf | 5.7 Wastafel | COD art. 31 'wastafel'
+water feature | element | NL,BE | waterpartij | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wet room | element | NL,BE | natte ruimte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wheelchair position | element | NL,BE | plaats voor een rolstoel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+window | element | NL | raam | TRANSLATION | code_term | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 5 Ramen (section heading) | 
+window operator | element | NL | bediening van de ramen | TRANSLATION | colloquial | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 12 Inrichtingselementen > Bedieningelementen (list: 'de bediening van de ramen'); 5.02 Bediening | 
+window sill | element | NL,BE | vensterbank | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+window stay | element | NL | raamuitzetter | TRANSLATION | code_term | other_source | https://iplo.nl/regelgeving/regels-voor-activiteiten/technische-bouwactiviteit/nieuwbouw/rijksregels/ventilatie/ | heading 'Ventilatievoorziening moet regelbaar zijn' ('raamuitzetter') | 
+wireless pendant | element | NL,BE | alarmhanger | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+work surface | element | NL,BE | werkblad | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+workstation | element | NL,BE | werkplek | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+zero-threshold shower | element | NL,BE | drempelloze douche | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] TOIL 9.3 states 'geen drempels in de douche'
+clear width | parameter | NL | vrije breedte | TRANSLATION | code_term | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 9.03 Vrije breedte; 8.06 Breedte | BE: COD art. 1, 26° 'vrije en vlakke doorgangsbreedte'
+provision proportion | parameter | NL,BE | percentage van de voorzieningen | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BAT 12.04 expresses a share of seats as a percentage
+run length | parameter | NL,BE | looplengte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+spacing | parameter | NL,BE | onderlinge afstand | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+notice period | parameter | NL,BE | aanzegtermijn | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+temperature variation over time | parameter | NL,BE | temperatuurverloop in de tijd | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+response time | parameter | NL,BE | responstijd | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+signal sound level | parameter | NL,BE | geluidsniveau van het signaal | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+air temperature | parameter | NL,BE | luchttemperatuur | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+auto-shutoff delay | parameter | NL,BE | uitschakelvertraging | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+backup power duration | parameter | NL,BE | duur van de noodstroomvoorziening | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+grip diameter | parameter | NL,BE | diameter van de handgreep | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BAT 11.11 discusses leuning diameter without a fixed term
+inclination angle | parameter | NL | hellingshoek | TRANSLATION | code_term | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 8 Hellingen > Hellingshoek (8.02); 2.03 | 
+height above finish floor or ground | parameter | NL,BE | hoogte boven de vloer | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BAT states heights as 'mm boven de vloer' (e.g. 5.02); full phrase is a seed
+travel distance | parameter | NL | loopafstand | TRANSLATION | code_term | other_source | https://maken.wikiwijs.nl/bestanden/1071293/B-B7-07-G_ Vergunningen en regelgeving _05_PDF_toegankelijkheid toilet - en doucheruimten_2016-12-14.pdf | 2. Aantal & locatie toegankelijke toiletruimten ('loopafstand') | 
+clear floor area | parameter | NL | obstakelvrije ruimte | TRANSLATION | code_term | other_source | https://maken.wikiwijs.nl/bestanden/1071293/B-B7-07-G_ Vergunningen en regelgeving _05_PDF_toegankelijkheid toilet - en doucheruimten_2016-12-14.pdf | 4.1 Manoeuvreerruimte ('obstakelvrije ruimte') | 
+clearance | parameter | NL | vrije ruimte | TRANSLATION | code_term | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 4.06 ('vrije ruimte'); 4 Deuren > Vrije hoogte | 
+placement offset | parameter | NL,BE | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] [gloss] afstand van een voorziening tot de wand of een ander referentiepunt; no established general term known
+depth | parameter | NL | diepte | TRANSLATION | colloquial | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 9.02 Vrije diepte; 10.01 | 
+component size | parameter | NL,BE | afmeting van het onderdeel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+captioning accuracy | parameter | NL,BE | nauwkeurigheid van ondertiteling | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+carbon dioxide concentration | parameter | NL,BE | CO2-concentratie | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] IPLO ventilatie uses 'kooldioxide'
+coverage proportion | parameter | NL,BE | dekkingsgraad | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+character height | parameter | NL,BE | letterhoogte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+count | parameter | NL,BE | aantal | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+chroma | parameter | NL,BE | chroma | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+colour rendering index | parameter | NL,BE | kleurweergave-index | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+level difference | parameter | NL | hoogteverschil | TRANSLATION | code_term | other_source | https://iplo.nl/regelgeving/regels-voor-activiteiten/technische-bouwactiviteit/nieuwbouw/rijksregels/hellingbaan/ | heading 'Meer dan 21 cm hoogteverschil tussen vloeren' | BAT section 7 'Hoogteverschillen'
+level difference | parameter | BE | niveauverschil | TRANSLATION | regional_variant | instrument | https://codex.vlaanderen.be/portals/codex/documenten/1018282.html | art. 18 | 
+daylight availability | parameter | NL,BE | beschikbaarheid van daglicht | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+illuminance | parameter | NL,BE | verlichtingssterkte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door hold-open time | parameter | NL,BE | openhoudtijd van de deur | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door opening time | parameter | NL,BE | openingstijd van de deur | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+operating travel | parameter | NL,BE | bedieningsslag | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+duct velocity | parameter | NL,BE | luchtsnelheid in het kanaal | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] IPLO ventilatie uses 'luchtsnelheid'
+wait duration | parameter | NL,BE | wachttijd | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sight distance | parameter | NL,BE | zichtafstand | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+loop field strength | parameter | NL,BE | veldsterkte van de ringleiding | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+filtration efficiency | parameter | NL,BE | filterrendement | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+luminous intensity | parameter | NL,BE | lichtsterkte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+flash rate | parameter | NL,BE | flitsfrequentie | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+flicker frequency | parameter | NL,BE | flikkerfrequentie | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+flicker modulation depth | parameter | NL,BE | modulatiediepte van de flikkering | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+room area | parameter | NL | vloeroppervlakte | TRANSLATION | code_term | other_source | https://iplo.nl/regelgeving/regels-voor-activiteiten/technische-bouwactiviteit/nieuwbouw/rijksregels/ventilatie/ | heading 'Ventilatie in verblijfsgebied en verblijfsruimte van een woonfunctie' ('vloeroppervlakte') | 
+surface gradient | parameter | BE | hellingspercentage | TRANSLATION | code_term | instrument | https://codex.vlaanderen.be/portals/codex/documenten/1018282.html | art. 19 ('hellingspercentage') | NL code usage is 'helling' / 'steilheid' (HEL, TOEG)
+surface temperature | parameter | NL,BE | oppervlaktetemperatuur | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+frequency response | parameter | NL,BE | frequentierespons | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ventilation rate | parameter | NL | ventilatiecapaciteit | TRANSLATION | code_term | other_source | https://iplo.nl/regelgeving/regels-voor-activiteiten/technische-bouwactiviteit/nieuwbouw/rijksregels/ventilatie/ | heading 'Ventilatie in verblijfsgebied en verblijfsruimte van een woonfunctie' ('ventilatiecapaciteit') | 
+surface gloss | parameter | NL,BE | glansgraad | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BAT 2.02 warns against 'glimmende vloeren'
+grating gap width | parameter | NL,BE | spleetbreedte van het rooster | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BAT 2.05 'Openingen in roosters en sleuven'
+illuminance ratio | parameter | NL,BE | verlichtingssterkteverhouding | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+indoor ambient noise level | parameter | NL,BE | omgevingsgeluidsniveau binnen | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sound insulation rating | parameter | NL,BE | geluidsisolatiewaarde | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+inter-room temperature difference | parameter | NL,BE | temperatuurverschil tussen ruimten | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+light transmission | parameter | NL,BE | lichtdoorlating | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+load rating | parameter | NL,BE | belastbaarheid | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BAT 10.15 uses 'hefvermogen' for platform lifts
+cable cross-section | parameter | NL,BE | kabeldoorsnede | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+luminaire cutoff angle | parameter | NL,BE | afschermingshoek van de armatuur | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+maintenance interval | parameter | NL,BE | onderhoudsinterval | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+melanopic illuminance | parameter | NL,BE | melanopische verlichtingssterkte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+luminance contrast | parameter | NL,BE | luminantiecontrast | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BAT uses 'contrast' generally
+material density | parameter | NL,BE | materiaaldichtheid | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+outlet water temperature | parameter | NL,BE | watertemperatuur aan het tappunt | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pattern spatial frequency | parameter | NL,BE | ruimtelijke frequentie van het patroon | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+detection range | parameter | NL,BE | detectiebereik | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ingress protection rating | parameter | NL,BE | IP-beschermingsgraad | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+planting density | parameter | NL,BE | beplantingsdichtheid | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pre-heating lead time | parameter | NL,BE | voorverwarmingstijd | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pressure differential | parameter | NL,BE | drukverschil | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ramp run length | parameter | NL,BE | lengte van het hellingdeel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BAT 8.05 uses 'hellingdeel'
+rise | parameter | NL | optrede | TRANSLATION | code_term | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 11.04 Op- en aantrede ('optrede') | COD art. 20 'optrede'
+operating torque | parameter | NL,BE | bedieningsmoment | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+signal-to-noise ratio | parameter | NL,BE | signaal-ruisverhouding | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+size of graphical symbols | parameter | NL,BE | grootte van pictogrammen | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+slip resistance | parameter | NL | stroefheid | TRANSLATION | code_term | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 2 Vloeren > Stroefheid (2.02) | 
+solar heat gain coefficient | parameter | NL,BE | zontoetredingsfactor | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+speed | parameter | NL,BE | snelheid | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile character relief height | parameter | NL,BE | reliëfhoogte van tactiele tekens | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile dome height | parameter | NL,BE | noppenhoogte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BAT 11.15 'voelbare noppen'
+tactile rib height | parameter | NL,BE | ribbelhoogte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermal transmittance | parameter | NL,BE | warmtedoorgangscoëfficiënt (U-waarde) | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermostat setpoint range | parameter | NL,BE | instelbereik van de thermostaat | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+volatile organic compound concentration | parameter | NL,BE | concentratie vluchtige organische stoffen | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+travel time | parameter | NL,BE | looptijd | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+unified glare rating | parameter | NL,BE | UGR-waarde | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vibration magnitude | parameter | NL,BE | trillingsamplitude | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vibration frequency | parameter | NL,BE | trillingsfrequentie | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+visual character height | parameter | NL,BE | letterhoogte van zichtbare tekens | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+window-to-wall ratio | parameter | NL,BE | glasaandeel van de gevel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+engineering discipline coordination | method | NL,BE | coördinatie van technische disciplines | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+spatial change protocol | method | NL,BE | protocol voor ruimtelijke wijzigingen | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+commissioning and compliance testing | method | NL,BE | inbedrijfstelling en conformiteitstoetsing | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+periodic testing and maintenance | method | NL,BE | periodieke keuring en onderhoud | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+attention restoration criteria | method | NL,BE | criteria voor aandachtsherstel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+fragrance-free policy and compliance | method | NL,BE | geurvrij beleid en naleving | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+cleaning specification preserving surface performance | method | NL,BE | schoonmaakspecificatie die de prestaties van het oppervlak behoudt | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] paraphrase
+person-centred practice | method | NL,BE | persoonsgerichte werkwijze | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+conflict register | method | NL,BE | conflictenregister | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+design-stage gate and brief | method | NL,BE | toetsmoment en programma van eisen in de ontwerpfase | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BAT intro mentions 'programma van eisen'
+evacuation and emergency planning | method | NL,BE | ontruiming en noodplanning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+specialist consultant engagement | method | NL,BE | inschakeling van een gespecialiseerde adviseur | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+occupational therapy assessment | method | NL,BE | ergotherapeutische beoordeling | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+workplace | space | NL,BE | werkomgeving | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+hospitality building | space | NL,BE | horecagebouw | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+entry or reception | space | NL,BE | entree of receptie | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+assembly space | space | NL,BE | bijeenkomstruimte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] IPLO uses function 'bijeenkomstfunctie'
+supported residential setting | space | NL,BE | begeleide woonvorm | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+bathroom | space | NL,BE | badkamer | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] IPLO ventilatie code term is 'badruimte'
+bedroom | space | NL,BE | slaapkamer | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+education building | space | NL,BE | onderwijsgebouw | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] IPLO uses function 'onderwijsfunctie'
+meeting space | space | NL,BE | vergaderruimte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+healthcare building | space | NL | gezondheidszorgfunctie | TRANSLATION | code_term | other_source | https://iplo.nl/regelgeving/regels-voor-activiteiten/technische-bouwactiviteit/nieuwbouw/rijksregels/ventilatie/ | heading 'Ventilatie in verblijfsruimte en verblijfsruimte van een andere gebruiksfunctie' ('gezondheidszorgfunctie') | use-function label rather than building noun; 'zorggebouw' is the seed noun
+cultural building | space | NL,BE | cultureel gebouw | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] INT verordening page names 'cultuurcentra'
+entry | space | NL,BE | entree | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fitting room | space | NL | paskamer | TRANSLATION | code_term | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 12.14 Paskamers | 
+fitting room | space | BE | pashokje | TRANSLATION | regional_variant | instrument | https://codex.vlaanderen.be/portals/codex/documenten/1018282.html | art. 7 ('kleedruimte, pashokje'); art. 29/1 | 
+quiet or sensory space | space | NL,BE | stille of prikkelarme ruimte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+garage and vehicle space | space | NL | stallingsruimte voor motorvoertuigen | TRANSLATION | code_term | other_source | https://iplo.nl/regelgeving/regels-voor-activiteiten/technische-bouwactiviteit/nieuwbouw/rijksregels/ventilatie/ | heading 'Stallingsruimte voor motorvoertuigen' | garage = 'garage'
+hallway and internal circulation | space | NL,BE | gang en verkeersruimte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BAT 'Gangen'; IPLO 'gemeenschappelijke verkeersruimte'
+kitchen | space | NL,BE | keuken | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+transport building | space | NL,BE | gebouw voor openbaar vervoer | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+living room | space | NL,BE | woonkamer | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+retail and commercial building | space | NL | winkelfunctie | TRANSLATION | code_term | other_source | https://iplo.nl/regelgeving/regels-voor-activiteiten/technische-bouwactiviteit/nieuwbouw/rijksregels/ventilatie/ | heading 'Ventilatie in verblijfsruimte en verblijfsruimte van een andere gebruiksfunctie' ('winkelfunctie') | use-function label; commercial buildings not covered
+plant room | space | BE,NL | technische ruimte | TRANSLATION | code_term | instrument | https://codex.vlaanderen.be/portals/codex/documenten/1018282.html | art. 1, 20° 'technische ruimte' | 
+primary occupied space | space | NL | verblijfsruimte | TRANSLATION | code_term | other_source | https://iplo.nl/regelgeving/regels-voor-activiteiten/technische-bouwactiviteit/nieuwbouw/rijksregels/ventilatie/ | heading 'Ventilatie in verblijfsgebied en verblijfsruimte van een woonfunctie' | 
+staircase | space | NL,BE | trappenhuis | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+staircase | space | BE | trappenhal | TRANSLATION | regional_variant | instrument | https://codex.vlaanderen.be/portals/codex/documenten/1018282.html | art. 1, 7° 'gesloten trappenhal' | 
+waiting area | space | NL,BE | wachtruimte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+stair | element | NL,BE | trap | TRANSLATION | code_term | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 11 Trappen (section heading) | COD art. 20 'trap'
+step | element | BE | trede | TRANSLATION | code_term | instrument | https://codex.vlaanderen.be/portals/codex/documenten/1018282.html | art. 20 ('trede', 'optrede', 'aantrede') | BAT uses 'traptreden'
+kerb ramp | element | NL,BE | verlaagde stoeprand | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+kerb ramp | element | BE | verlaagde boordsteen | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Flemish usage assumed
+accessible route | element | NL,BE | toegankelijke route | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BAT definition 'Looproute'
+pedestrian crossing | element | NL,BE | oversteekplaats | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] also zebrapad
+paved surface | element | NL | bestrating | TRANSLATION | code_term | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 1 Bestratingen (section heading) | IPLO: 'verhard pad'
+bollard | element | NL,BE | afzetpaal | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+protruding object | element | NL,BE | uitstekend voorwerp | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+passenger drop-off zone | element | NL,BE | in- en uitstapplaats | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+parking access aisle | element | NL,BE | uitstapstrook | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+ticket or payment machine | element | NL,BE | kaartverkoop- of betaalautomaat | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BAT 12 lists 'alle soorten automaten'
+revolving door | element | BE | draaideur | TRANSLATION | code_term | instrument | https://codex.vlaanderen.be/portals/codex/documenten/1018282.html | art. 23 ('draaideur', 'tourniquetdeur', 'draaikruisdeur') | in NL BAT uses 'draaideur' also for hinged doors
+revolving door | element | NL | tourniquetdeur | TRANSLATION | regional_variant | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 4.07 and 4 Deuren > Tourniquet | 
+power-assisted door operator | element | NL | deurautomaat | TRANSLATION | code_term | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 4 Deuren > Deurautomaat | 
+door viewer | element | NL,BE | deurspion | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+escalator and moving walkway | element | NL,BE | roltrap en rolpad | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wheelchair space in assembly seating | element | NL | rolstoelplaats | TRANSLATION | code_term | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 12 Inrichtingselementen > Zitplaatsen & tribunes (12.08) | 
+wheelchair space in assembly seating | element | BE | voorbehouden plaats | TRANSLATION | regional_variant | instrument | https://codex.vlaanderen.be/portals/codex/documenten/1018282.html | art. 29 ('zitplaats, voorbehouden plaats') | 
+stage and platform access | element | NL,BE | toegang tot podium en verhoging | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+drinking fountain | element | NL,BE | drinkfontein | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vending machine | element | NL,BE | verkoopautomaat | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BAT uses 'automaten'
+power outlet | element | NL | stopcontact | TRANSLATION | code_term | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 12 Inrichtingselementen > Bedieningelementen (list: 'de stopcontacten') | 
+emergency lighting | element | NL,BE | noodverlichting | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+emergency exit signage | element | NL,BE | vluchtwegaanduiding | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BAT 6.02 'Nooduitgang'
+evacuation chair | element | NL,BE | evacuatiestoel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+evacuation chair | element | NL | Evacchair | SYNONYM | product_name | other_source | https://assets.vlaanderen.be/image/upload/v1694433008/Toegankelijk_bouwen_NDL_2019_2_wgpfrs.pdf | 6.05 Noodhulpmiddelen; 11.05 | 
+fire exit route | element | NL | vluchtroute | TRANSLATION | code_term | other_source | https://iplo.nl/regelgeving/regels-voor-activiteiten/technische-bouwactiviteit/nieuwbouw/rijksregels/hellingbaan/ | heading 'Afwijkende minimale breedte' (term 'vluchtroute') | 
+hand dryer and towel dispenser | element | NL,BE | handdroger en handdoekdispenser | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] TOIL 5.9 mentions 'automatische handdroger'
+baby change table | element | BE | babyverzorgingstafel | TRANSLATION | code_term | other_source | https://www.vlaanderen.be/inter/overheden-en-professionelen/iedereenoveral/toegankelijk-publiek-sanitair | heading 'Andere voorzieningen' ('babyverzorgingstafel', 'luiertafel') | 
+changing room bench | element | NL,BE | bank in de kleedruimte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+shower seat | element | BE,NL | douchezitje | TRANSLATION | code_term | instrument | https://codex.vlaanderen.be/portals/codex/documenten/1018282.html | art. 31 ('douchezitje') | TOIL 7.1 also 'douchezitje'
+glass manifestation | element | NL,BE | glasmarkering | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+directory board | element | NL,BE | wegwijsbord | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+direction sign | element | NL,BE | richtingbord | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+infrared listening system | element | NL,BE | infraroodluistersysteem | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+FM listening system | element | NL,BE | FM-luistersysteem | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+emergency voice communication | element | NL,BE | spraakverbinding voor noodgevallen | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+text relay and video relay point | element | NL,BE | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] [gloss] voorziening voor communicatie via teksttelefoon of videotolk; no established Dutch term for the point known
+balcony threshold | element | NL,BE | balkondrempel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] IPLO toegankelijkheid page names 'balkon' and 'drempel'
+mailbox and parcel locker | element | NL,BE | brievenbus en pakketkluis | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+protrusion | parameter | NL,BE | uitsteeksel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+crossing time | parameter | NL,BE | oversteektijd | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+walking speed | parameter | NL,BE | loopsnelheid | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+surface firmness and stability | parameter | NL,BE | vastheid en stabiliteit van het oppervlak | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BAT 2.01 'berijdbaar'
+stair flight length | parameter | NL,BE | lengte van de trapvlucht | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+co-design with disabled people | method | NL,BE | co-ontwerp met mensen met een beperking | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wayfinding walk-through audit | method | NL,BE | bewegwijzeringsaudit met rondgang | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]

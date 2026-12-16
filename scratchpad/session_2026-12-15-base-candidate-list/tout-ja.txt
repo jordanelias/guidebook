@@ -1,0 +1,462 @@
+# JA | translator: model | date: 2026-12-15
+concept_en | type | jurisdictions | form | alias_type | usage_type | attestation | source_url | locator | notes
+access control point|element|JP|入退室管理ポイント|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 通過点を指す説明的な語、定訳は未確認
+access control reader|element|JP|入退室管理用カードリーダー|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+door|element|JP|戸|TRANSLATION|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第十九条第２項第二号ロ「戸を設ける場合には、自動的に開閉する構造」|
+door|element|JP|ドア|SYNONYM|colloquial|model_seed|||[UNVERIFIED-TERMS] 口語、建築設計標準でも「自動ドア」等の複合語で使用
+accessible garden|element|JP|バリアフリー庭園|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 定訳なし、説明的な語
+seating|element|JP|座席|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+accessible switch|element|JP|操作しやすいスイッチ|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 記述的な言い方、定着した専門語は未確認
+accessible toilet|element|JP|車椅子使用者用便房|TRANSLATION|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第十四条第２項「車椅子使用者用便房」|法令用語
+accessible toilet|element|JP|多機能便房|SYNONYM|outdated_or_disfavoured|other_source|https://www.mlit.go.jp/jutakukentiku/content/001402840.pdf|建築設計標準 主旨と今回の改正について［主な改正内容］②「多機能便房の機能分散化」|令和3年版建築設計標準；通称は多機能トイレ、標準は機能分散の方向で、現在は推奨されない
+accessible toilet|element|JP|バリアフリートイレ|SYNONYM|colloquial|model_seed|||[UNVERIFIED-TERMS] 通称
+acoustic buffer zone|element|JP|音響緩衝ゾーン|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 定訳は未確認
+acoustic ceiling panel|element|JP|吸音天井パネル|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+acoustic door|element|JP|防音ドア|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+acoustic paging system|element|JP|音声呼出しシステム|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+acoustic partition|element|JP|防音パーティション|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+acoustic pod|element|JP|防音ブース|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+acoustic sub-division|element|JP|遮音区画|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 定訳は未確認
+acoustic wall panel|element|JP|吸音壁パネル|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+acoustic zone|element|JP|音響ゾーン|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 定訳は未確認
+address numeral|element|JP|住居番号表示|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+air filtration|element|JP|空気清浄|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+air handling unit filter|element|JP|空調機用フィルター|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+air terminal device|element|JP|吹出口|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 吸込口を含む場合は「吹出口・吸込口」
+aisle|element|JP|通路|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 客席内では「客席通路」とも
+appliance pedestal|element|JP|家電用かさ上げ台|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 定訳は未確認、説明的な語
+audio beacon|element|JP|音声誘導装置|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+audio description button|element|JP|音声解説ボタン|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+audio description infrastructure|element|JP|音声解説設備|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+auditory alert|element|JP|警報音|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+auracast transmitter|element|JP|Auracast送信機|TRANSLATION|product_name|model_seed|||[UNVERIFIED-TERMS] 製品・規格名はそのまま用いる
+automatic door|element|JP|自動ドア|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|建築設計標準 本文の用例「JISA4722:2022準拠歩行者用自動ドアセット＜引き戸＞安全ガイドブック」|令和7年版建築設計標準の草案（刊行月は空欄）
+automatic door|element|JP|自動式引き戸|SYNONYM|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|見出し「自動式引き戸」（建築物の出入口の章、3.2.3.1.2）|令和7年版建築設計標準（刊行月が空欄の公開草案）；引き戸形式の自動ドアを指す
+bass trap|element|JP|バストラップ|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] カタカナ語
+bath|element|JP|浴槽|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文の用例「車椅子使用者が利用できる洗い場・浴槽、車椅子使用者のための脱衣スペースを設ける」|令和7年版建築設計標準の草案
+bathroom pre-heating|element|JP|浴室暖房|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+beacon navigation|element|JP|ビーコン誘導|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+bed|element|JP|ベッド|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+bed-exit sensor|element|JP|離床センサー|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+bedside control panel|element|JP|ベッドサイド操作パネル|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+blackout blind|element|JP|遮光ブラインド|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+blind or solar shading|element|JP|日射遮蔽装置（ブラインド等）|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+tactile signage|element|JP|触知サイン|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 建築設計標準は「点字を併記」「文字を浮き彫り」と記述（客室の室名表示）
+breakout alcove|element|JP|ブレイクアウトスペース|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] オフィス用語
+building entrance|element|JP|建築物の出入口|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/content/001402840.pdf|第２部第２章 ２．３「建築物の出入口」|令和3年版建築設計標準の目次
+building management system|element|JP|ビル管理システム（BMS）|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+cabinet latch|element|JP|キャビネットラッチ|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+cabinet pull|element|JP|戸棚の取っ手|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 「取っ手」は建築設計標準でも使用
+call point|element|JP|呼出しボタン|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「呼出しボタンは、腰掛便座及び車椅子に座った状態で手が届く範囲」|令和7年版建築設計標準（刊行月が空欄の公開草案）；便房内の呼出し設備の意。火災報知の手動発信機は別語「発信機」
+call indicator light|element|JP|呼出し表示灯|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+canopy|element|JP|庇|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|見出し「屋根、庇（平置きの駐車施設の場合）」（駐車場の章）|令和7年版建築設計標準（刊行月が空欄の公開草案）
+canopy|element|JP|キャノピー|SYNONYM|colloquial|model_seed|||[UNVERIFIED-TERMS] カタカナ語
+visual caption display|element|JP|字幕表示装置|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+visual caption display|element|JP|電光表示板|SYNONYM|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「呼び出しを行う受付には、文字情報を表示する電光表示板等を設ける」|令和7年版建築設計標準（刊行月が空欄の公開草案）；文字情報の表示板として用いられる
+carpet|element|JP|カーペット|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文 留意点「カーペット」|令和7年版建築設計標準の草案
+ceiling hoist|element|JP|天井走行式リフト|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 福祉用具の用語
+ceiling hoist track|element|JP|天井走行式リフトのレール|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+chemical fume extraction|element|JP|局所排気装置|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+clerestory|element|JP|ハイサイドライト|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 「高窓」とも
+colour-coded wayfinding zone|element|JP|色分けゾーン表示|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 記述的な語
+contrast strip at level change|element|JP|NO-EQUIVALENT|TRANSLATION||model_seed|||[UNVERIFIED-TERMS] 段差部に明度差のある帯を設けることを指す説明（定訳なし）。法令は「明度、色相又は彩度の差が大きい」と表現
+user-operated control|element|JP|操作部|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+convex mirror|element|JP|凸面鏡|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+cooktop|element|JP|コンロ|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+cooktop|element|JP|クックトップ|SYNONYM|colloquial|model_seed|||[UNVERIFIED-TERMS] カタカナ語
+corner cabinet carousel|element|JP|回転式コーナー収納|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+corridor|element|JP|廊下|TRANSLATION|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第十一条「廊下等」|
+corridor junction|element|JP|廊下の交差部|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+countertop|element|JP|ワークトップ|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 台所用語
+defensible seating|element|JP|NO-EQUIVALENT|TRANSLATION||model_seed|||[UNVERIFIED-TERMS] 背面や側面が守られ見通しのきく座席配置の意。定訳なし
+desk|element|JP|机|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+desk|element|JP|事務机|SYNONYM|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|見出し「カウンター・記載台・作業台・事務机等の設計標準」|令和7年版建築設計標準の草案
+diffuse lighting|element|JP|拡散照明|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+dimming control|element|JP|調光器|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+dining table|element|JP|ダイニングテーブル|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+dining table|element|JP|食卓|SYNONYM|colloquial|model_seed|||[UNVERIFIED-TERMS]
+directional speaker|element|JP|指向性スピーカー|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+dishwasher|element|JP|食器洗い機|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+door closer|element|JP|ドアクローザー|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「ドアクローザーは、閉めはじめはゆっくり閉」|令和7年版建築設計標準の草案
+door frame|element|JP|戸枠|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+door hardware|element|JP|建具金物|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+door identification plate|element|JP|室名表示|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「客室の室名表示は、文字を浮き彫りとする、又は点字を併記する等」|令和7年版建築設計標準の草案
+door lock|element|JP|錠|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|見出し「10.2.3.2.3 自動式引き戸」本文「施錠の操作がしやすいものとし、緊急の場合は外部からも解錠できる」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+door lock|element|JP|鍵|SYNONYM|colloquial|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「手動式引き戸の鍵は、指の不自由な人でも施錠の操作がしやすいもの」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+door mat|element|JP|ドアマット|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 建築設計標準は「雨用マット」と記述
+drain|element|JP|排水口|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+drain cover|element|JP|溝蓋|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|見出し「溝蓋」本文「排水溝等の蓋には、高低差を設けない」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+drainage channel|element|JP|排水溝|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|見出し「溝蓋」本文「通路や傾斜路と、それらを横断する排水溝等の蓋」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+duct|element|JP|ダクト|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+electric vehicle charge point|element|JP|充電施設|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「電動車のための公共用充電施設における充電器や充電施設」|令和7年版建築設計標準（刊行月が空欄の公開草案）；電気自動車用充電設備とも
+emergency pull cord|element|JP|緊急呼出しひも|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 建築設計標準は浴室の「緊急通報ボタン」と記述
+entrance door|element|JP|玄関ドア|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+entrance door|element|JP|出入口の戸|SYNONYM|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第十九条第２項第二号ロ「戸を設ける場合」（出入口）|
+entrance landing|element|JP|玄関ポーチ|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「屋外の通路（玄関ポーチ）～建築物の出入口～屋内の通路に連続して手すりを設ける」|令和7年版建築設計標準（刊行月が空欄の公開草案）；landing の定訳ではなく近似語
+entrance luminaire|element|JP|玄関照明器具|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+entrance vestibule|element|JP|風除室|TRANSLATION|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第二十二条第２項第一号「風除室内」|
+entry activation control|element|JP|ドア開閉盤|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文 留意点「ドア開閉盤」、「戸の開閉盤（開閉スイッチ）」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+entry atrium|element|JP|エントランスアトリウム|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+environmental control unit|element|JP|環境制御装置|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 福祉機器の用語
+escalator|element|JP|エスカレーター|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/content/001402840.pdf|第２部第２章 ２．６「エレベーター・エスカレーター」|令和3年版建築設計標準の目次
+evacuation lift|element|JP|避難用エレベーター|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+external keypad|element|JP|屋外用テンキー|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+extract fan|element|JP|換気扇|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「便房内の照明・換気扇等が停止しない機能を有するものとする」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+extract ventilation|element|JP|排気設備|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+eye-gaze screen|element|JP|視線入力装置|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+fire alarm panel|element|JP|火災受信機|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+fire door|element|JP|防火戸|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|見出し「通路上に設ける戸」（屋内の通路）本文「防火戸を設ける場合は、戸の前後に高低差がないものとし」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+fixed storage|element|JP|造り付け収納|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+floating plant room|element|JP|浮き床式機械室|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+floor surface|element|JP|床面|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 法令は「表面」「床の仕上げ」
+flush control|element|JP|洗浄ボタン|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|見出し「10.2.3.4.5 紙巻器、洗浄ボタン等」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+focus room|element|JP|集中ブース|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] オフィス用語
+fold-down seat|element|JP|跳ね上げ式腰掛|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+fold-down shower seat|element|JP|跳ね上げ式シャワーいす|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+fragrance-free zone|element|JP|無香料エリア|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 「香害」への配慮に関する語、定訳は未確認
+furniture layout|element|JP|家具配置|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+garage door|element|JP|ガレージドア|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+garage interior door|element|JP|車庫内ドア|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+garden path|element|JP|園路|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+gate|element|JP|門扉|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+glazing|element|JP|ガラス|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「出入口付近の壁面全面をガラスとする場合には、衝突防止シールや横桟等の衝突防止対策」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+gradual lighting transition zone|element|JP|明るさの段階的移行ゾーン|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 定訳は未確認
+green wall|element|JP|壁面緑化|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+handrail|element|JP|手すり|TRANSLATION|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第十二条第一号「手すりを設けること」|
+hanging rod|element|JP|ハンガーパイプ|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「ハンガーパイプやフックの高さは、床から」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+haptic communication clear floor zone|element|JP|NO-EQUIVALENT|TRANSLATION||model_seed|||[UNVERIFIED-TERMS] 触覚による対話（触手話・指点字等）のために確保する床の余白の意。定訳なし
+hard floor strip|element|JP|NO-EQUIVALENT|TRANSLATION||model_seed|||[UNVERIFIED-TERMS] 周囲と硬さの異なる床材の帯の意。定訳なし
+heated floor|element|JP|床暖房|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+heated towel rail|element|JP|タオルウォーマー|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+height-adjustable base unit|element|JP|昇降式ベースキャビネット|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+height-adjustable changing bench|element|JP|昇降式着替え台|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+height-adjustable desk|element|JP|昇降式デスク|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+hepa filtration|element|JP|HEPAフィルター|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 略語はそのまま
+hoist motor unit|element|JP|リフトのモーターユニット|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+horizontal rail or ledge|element|JP|水平手すり・手掛かり|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+hvac system|element|JP|空調設備|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「室内の温度が適切なものとなるよう、必要に応じて、空調設備を設置する」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+hydrotherapy pool|element|JP|水治療用プール|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+indirect lighting|element|JP|間接照明|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+individual environmental control|element|JP|個別環境制御|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+indoor air quality|element|JP|室内空気質|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+interior planting|element|JP|室内緑化|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+induction cooktop|element|JP|IHクッキングヒーター|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 通称
+intercom|element|JP|インターホン|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「建築物の出入口等に設けるインターホン」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+intermediate landing|element|JP|踊場|TRANSLATION|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第十二条第五号「踊場」|
+internal partition|element|JP|間仕切壁|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+interpreter position|element|JP|通訳者の位置|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 建築設計標準に「手話通訳」の記述あり
+intervenor adjacency zone|element|JP|NO-EQUIVALENT|TRANSLATION||model_seed|||[UNVERIFIED-TERMS] 盲ろう者の通訳・介助員が隣接して位置するための空間の意。定訳なし
+kickplate|element|JP|キックプレート|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+kiosk|element|JP|キオスク端末|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+landmark|element|JP|ランドマーク|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 「目印」とも
+laundry appliance|element|JP|洗濯機|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+laundry chute|element|JP|ランドリーシュート|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+level entry|element|JP|段差のない出入口|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 令第十九条第２項第一号は「階段又は段を設けないこと」
+lift car|element|JP|籠|TRANSLATION|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第十九条第２項第五号イ「籠（人を乗せ昇降する部分をいう。」|
+lift car|element|JP|かご|SYNONYM|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「かご床面積2.25㎡以下」|令和7年版建築設計標準（刊行月が空欄の公開草案）；平仮名表記
+lift control|element|JP|制御装置|TRANSLATION|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第十九条第２項第五号ホ「籠内及び乗降ロビーには、…制御装置を設ける」|
+lift control|element|JP|エレベーター操作盤|SYNONYM|colloquial|model_seed|||[UNVERIFIED-TERMS]
+lift door|element|JP|籠及び昇降路の出入口の戸|TRANSLATION|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第十九条第２項第五号リ(1)「籠及び昇降路の出入口の戸の閉鎖」|法令の句
+lift shaft|element|JP|昇降路|TRANSLATION|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第十九条第２項第五号ロ「籠及び昇降路の出入口の幅」|
+light switch|element|JP|照明スイッチ|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+light well|element|JP|光庭|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+lighting transition zone|element|JP|照明の移行ゾーン|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+low surface temperature radiator|element|JP|低表面温度放熱器|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+lowered counter section|element|JP|ローカウンター|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「受付には、車椅子使用者が利用できるローカウンターや記載台を設ける」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+luminaire|element|JP|照明器具|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+luminaire control|element|JP|照明制御|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+mechanical plant|element|JP|機械設備|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+medication storage|element|JP|薬品保管庫|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+memory box|element|JP|メモリーボックス|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 認知症ケアの用語（「思い出ボックス」とも）
+menu|element|JP|メニュー|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+microwave|element|JP|電子レンジ|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「ミルク調乳用のお湯と電子レンジが利用可能」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+mirror|element|JP|鏡|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「ストーマ装具の装着や身だしなみを確認するための鏡を設ける」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+motion-activated night lighting|element|JP|人感センサー式夜間照明|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+natural lighting|element|JP|自然採光|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+noise-absorbing floor|element|JP|吸音床|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+nurse call|element|JP|ナースコール|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+operable partition|element|JP|可動間仕切り|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+oven|element|JP|オーブン|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+overhead hoist|element|JP|天井走行式リフト|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+overnight pathway lighting|element|JP|夜間足元灯|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+pager charging station|element|JP|ページャー充電台|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+panic hardware|element|JP|パニックバー|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+passing bay|element|JP|すれ違いスペース|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 法令は「車椅子の転回に支障がない場所」
+peninsular wc|element|JP|NO-EQUIVALENT|TRANSLATION||model_seed|||[UNVERIFIED-TERMS] 便器の三方が空いている半島形の便房の意。定訳なし
+perch stool|element|JP|NO-EQUIVALENT|TRANSLATION||model_seed|||[UNVERIFIED-TERMS] 立位に近い姿勢で寄り掛かる腰掛の意。定訳なし
+personal cooling|element|JP|パーソナル空調|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+personal listening receiver|element|JP|個人用受信機|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+personal pager system|element|JP|個人用呼出しシステム|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+planter|element|JP|プランター|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+platform lift|element|JP|段差解消機|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|見出し「段差解消機の設計標準」（造作・機器）|令和7年版建築設計標準（刊行月が空欄の公開草案）
+pool hoist|element|JP|プール用リフト|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+portable floor hoist|element|JP|床走行式リフト|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 福祉用具の用語
+property boundary|element|JP|敷地境界|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+proximal stabilisation surface|element|JP|NO-EQUIVALENT|TRANSLATION||model_seed|||[UNVERIFIED-TERMS] 体幹・上肢の近位部を支えて安定させる面の意。定訳なし
+public address system|element|JP|館内放送設備|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+pull-out drawer|element|JP|引き出し|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+push-pad|element|JP|押しボタン|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「押しボタン式を避け、感知式とする等」|令和7年版建築設計標準（刊行月が空欄の公開草案）；パッド形状の定訳ではなく近似語
+queue system|element|JP|順番待ちシステム|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 建築設計標準に「番号札発券機」の記述あり
+quiet room|element|JP|静かな部屋|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+quiet zone|element|JP|静かなエリア|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+radiant heating panel|element|JP|放射暖房パネル|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+ramp|element|JP|傾斜路|TRANSLATION|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第十三条「傾斜路（階段に代わり、又はこれに併設するものに限る。）」|
+ramp|element|JP|スロープ|SYNONYM|colloquial|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「スロープ・リフトによる乗降が可能な車寄せ・スペース」|令和7年版建築設計標準（刊行月が空欄の公開草案）；通称
+range hood|element|JP|レンジフード|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+reception counter|element|JP|受付カウンター|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「案内所（受付カウンター）を設ける」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+recumbent rest surface|element|JP|NO-EQUIVALENT|TRANSLATION||model_seed|||[UNVERIFIED-TERMS] 横になって休める面の意。定訳なし
+refrigerator|element|JP|冷蔵庫|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「ミニバー（冷蔵庫）を近くに設け」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+refuge area|element|JP|一時待避スペース|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「安全に救助を待つための一時待避スペースを設置する」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+refuge intercom|element|JP|非常用インターホン|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+remote captioning network connection|element|JP|遠隔情報保障のためのネットワーク接続|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 「遠隔情報保障」は聴覚障害分野の通称
+remote door release|element|JP|遠隔解錠装置|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+switch|element|JP|スイッチ|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|見出し「コンセント・スイッチ類の設計標準」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+rooflight|element|JP|トップライト|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+safe|element|JP|金庫|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+scene controller|element|JP|シーンコントローラー|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+seated task provision|element|JP|NO-EQUIVALENT|TRANSLATION||model_seed|||[UNVERIFIED-TERMS] 座って作業できるよう設ける設備の意。定訳なし
+seating alcove|element|JP|NO-EQUIVALENT|TRANSLATION||model_seed|||[UNVERIFIED-TERMS] 壁面の凹みに設けた腰掛け場所の意。定訳なし
+sensory activity zone|element|JP|NO-EQUIVALENT|TRANSLATION||model_seed|||[UNVERIFIED-TERMS] 感覚を使う活動のための区域の意。定訳なし
+sensory gradient|element|JP|NO-EQUIVALENT|TRANSLATION||model_seed|||[UNVERIFIED-TERMS] 感覚刺激の強さを段階的に変えることの意。定訳なし
+sensory retreat|element|JP|カームダウン室|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「一人で静かに過ごせる場（外部からの音や光が」「カームダウン室」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+sensory transition buffer|element|JP|NO-EQUIVALENT|TRANSLATION||model_seed|||[UNVERIFIED-TERMS] 刺激の強さが異なる空間の間の緩衝部の意。定訳なし
+sensory-reduced workstation|element|JP|NO-EQUIVALENT|TRANSLATION||model_seed|||[UNVERIFIED-TERMS] 刺激を抑えた作業席の意。定訳なし
+service counter|element|JP|窓口カウンター|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+shelf|element|JP|棚|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「低いカウンターや棚等の設置（車椅子使用者）」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+shelf unit|element|JP|収納棚|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+shower|element|JP|シャワー|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「浴槽、シャワー、手すり等を適切に配置する」|令和7年版建築設計標準（刊行月が空欄の公開草案）；法令は「シャワー室」（第十六条）
+shower control|element|JP|シャワーの水栓金具|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「ホ浴槽及びシャワーの水栓金具」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+sign|element|JP|案内表示|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/content/001402840.pdf|第２部第２章 ２．14「Ｇ．案内表示」|令和3年版建築設計標準の目次
+sign|element|JP|標識|SYNONYM|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第二十条「標識」|法令用語
+sink|element|JP|シンク|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+sink|element|JP|流し台|SYNONYM|colloquial|model_seed|||[UNVERIFIED-TERMS]
+sip-and-puff interface|element|JP|呼気スイッチ|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 福祉機器の用語
+sling|element|JP|スリング|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+smart lock|element|JP|スマートロック|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+soap and shampoo dispenser|element|JP|石けん・シャンプーディスペンサー|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+solar shading|element|JP|日射遮蔽|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+sound field system|element|JP|音場システム|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+staff contact point|element|JP|従業員呼出しインターホン|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「出入口に設けられた従業員呼出しインターホン」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+stair nosing|element|JP|段鼻|TRANSLATION|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第十二条第四号「段鼻の突き出しその他のつまずきの原因となるものを設けない構造」|
+stairlift|element|JP|階段昇降機|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+stairwell pressurisation|element|JP|加圧防排煙|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+supplemental radiant heating|element|JP|補助放射暖房|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+tactile building map station|element|JP|触知案内図|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「触知案内図は、床から中心までの高さが140cm程度となるよう設置する」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+tactile departure board|element|JP|NO-EQUIVALENT|TRANSLATION||model_seed|||[UNVERIFIED-TERMS] 手で触れて読み取る発車案内板の意。定訳なし
+tactile map|element|JP|触地図|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 視覚障害分野の用語
+tactile map|element|JP|触知案内図|SYNONYM|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「触知案内図は、床から中心までの高さが140cm程度となるよう設置する」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+tactile model|element|JP|触知模型|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+tactile texture variety|element|JP|NO-EQUIVALENT|TRANSLATION||model_seed|||[UNVERIFIED-TERMS] 触感の種類を変えることの意。定訳なし
+tactile transition strip|element|JP|NO-EQUIVALENT|TRANSLATION||model_seed|||[UNVERIFIED-TERMS] 手足で境目が分かる触覚の帯の意。点状ブロック等とは別
+tap|element|JP|水栓|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「水栓金具は、レバー式、センサー式等、操作の容易なものとする」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+task lighting|element|JP|手元照明|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+thermal envelope|element|JP|外皮|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+thermal mass|element|JP|蓄熱体|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+thermal zoning|element|JP|空調ゾーニング|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+thermostat|element|JP|サーモスタット|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 建築設計標準では混合水栓の「サーモスタット（自動温度調節器）付き」で使用
+through-floor lift|element|JP|ホームエレベーター|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+toilet|element|JP|便所|TRANSLATION|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第十四条「便所」|
+toilet|element|JP|トイレ|SYNONYM|colloquial|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「トイレ・浴室：手すり」|令和7年版建築設計標準（刊行月が空欄の公開草案）；通称
+toilet door|element|JP|便房の戸|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 令第十六条は「便房…の出入口…戸」
+toilet roll holder|element|JP|紙巻器|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|見出し「10.2.3.4.5 紙巻器、洗浄ボタン等」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+toilet seat|element|JP|便座|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「紙巻器、洗浄ボタン等は、腰掛便座及び車椅子に座った状態で手が届く範囲」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+towel hook|element|JP|タオル掛け|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 建築設計標準は「フック」と記述
+transition zone|element|JP|移行ゾーン|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+tunable white luminaire|element|JP|調光調色照明器具|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+uninterruptible power supply|element|JP|無停電電源装置|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] UPSとも
+vibrating wake-up alarm|element|JP|振動式目覚まし|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+vibration isolation pad|element|JP|防振パッド|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+vibrotactile floor panel|element|JP|NO-EQUIVALENT|TRANSLATION||model_seed|||[UNVERIFIED-TERMS] 振動で知らせる床パネルの意。定訳なし
+visual intercom|element|JP|モニター付きインターホン|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+view to nature|element|JP|自然への眺望|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+vision panel|element|JP|視認窓|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+visual paging display|element|JP|電光表示板|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「呼び出しを行う受付には、文字情報を表示する電光表示板等を設ける」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+visual schedule board|element|JP|視覚的スケジュール|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 自閉症支援の用語
+wall surface|element|JP|壁面|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+wardrobe|element|JP|クローゼット|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+wardrobe door|element|JP|クローゼットの扉|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+wardrobe rail|element|JP|ハンガーパイプ|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「ハンガーパイプやフックの高さは、床から」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+wash basin|element|JP|洗面器|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|見出し「10.2.3.4.6 洗面器、鏡」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+water feature|element|JP|水景|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+wet room|element|JP|ウェットルーム|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+wheelchair position|element|JP|車椅子使用者用部分|TRANSLATION|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第十五条「車椅子使用者用部分」|
+window|element|JP|窓|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+window operator|element|JP|窓開閉装置|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+window sill|element|JP|窓台|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+window stay|element|JP|窓ステー|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+wireless pendant|element|JP|ワイヤレスペンダント|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+work surface|element|JP|作業台|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|見出し「カウンター・記載台・作業台・事務机等の設計標準」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+workstation|element|JP|作業席|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+zero-threshold shower|element|JP|段差のないシャワー|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+clear width|parameter|JP|有効幅員|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「手動式開き戸（親子扉、合計の有効幅員140cm）」|令和7年版建築設計標準（刊行月が空欄の公開草案）；法令は「幅」（第十九条）。「有効幅」とも
+provision proportion|parameter|JP|設置割合|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 令第十六条は「客室の総数に百分の一を乗じて得た数」と表現
+run length|parameter|JP|水平長さ|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+spacing|parameter|JP|間隔|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「高さ・脚の間隔・奥行のテーブル・カウンター」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+notice period|parameter|JP|予告期間|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+temperature variation over time|parameter|JP|温度変動|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+response time|parameter|JP|応答時間|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+signal sound level|parameter|JP|信号音の音量|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+air temperature|parameter|JP|空気温度|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 「室温」とも
+auto-shutoff delay|parameter|JP|自動停止までの時間|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+backup power duration|parameter|JP|予備電源の稼働時間|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+grip diameter|parameter|JP|握り径|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 手すりの太さの意。建築設計標準は「握りやすい形状」と記述
+inclination angle|parameter|JP|傾斜角|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+height above finish floor or ground|parameter|JP|床面からの高さ|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 建築設計標準は「床から中心までの高さ」と記述
+travel distance|parameter|JP|歩行距離|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+clear floor area|parameter|JP|NO-EQUIVALENT|TRANSLATION||model_seed|||[UNVERIFIED-TERMS] 障害物のない床面積の意。定訳なし
+clearance|parameter|JP|クリアランス|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+placement offset|parameter|JP|オフセット寸法|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+depth|parameter|JP|奥行き|TRANSLATION|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第十九条第２項第五号ハ「籠の奥行きは、百三十五センチメートル以上」|
+component size|parameter|JP|部材寸法|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+captioning accuracy|parameter|JP|字幕の精度|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+carbon dioxide concentration|parameter|JP|二酸化炭素濃度|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+coverage proportion|parameter|JP|被覆率|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+character height|parameter|JP|文字の高さ|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+count|parameter|JP|数|TRANSLATION|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第十五条「当該各号に定める数以上の車椅子使用者用部分」|
+chroma|parameter|JP|彩度|TRANSLATION|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第十二条第三号「明度、色相又は彩度の差が大きい」|
+colour rendering index|parameter|JP|演色評価数|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+level difference|parameter|JP|高低差|TRANSLATION|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第十九条第２項第二号ロ「その前後に高低差がないこと」|
+level difference|parameter|JP|段差|SYNONYM|colloquial|model_seed|||[UNVERIFIED-TERMS] 通称
+daylight availability|parameter|JP|昼光利用|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+illuminance|parameter|JP|照度|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+door hold-open time|parameter|JP|開放保持時間|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+door opening time|parameter|JP|ドア開放所要時間|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 建築設計標準は開速度・閉速度で規定
+operating travel|parameter|JP|操作ストローク|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+duct velocity|parameter|JP|ダクト内風速|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+wait duration|parameter|JP|待ち時間|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+sight distance|parameter|JP|視距離|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+loop field strength|parameter|JP|ループ磁界強度|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+filtration efficiency|parameter|JP|捕集率|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+luminous intensity|parameter|JP|光度|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+flash rate|parameter|JP|点滅頻度|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+flicker frequency|parameter|JP|フリッカー周波数|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+flicker modulation depth|parameter|JP|フリッカー変調度|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+room area|parameter|JP|室面積|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 令は「床面積」
+surface gradient|parameter|JP|勾配|TRANSLATION|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第十三条第一号「勾配が十二分の一を超え」|
+surface temperature|parameter|JP|表面温度|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+frequency response|parameter|JP|周波数特性|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+ventilation rate|parameter|JP|換気量|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+surface gloss|parameter|JP|光沢度|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+grating gap width|parameter|JP|スリット幅|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 建築設計標準は溝蓋の「スリット」と記述
+illuminance ratio|parameter|JP|照度比|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+indoor ambient noise level|parameter|JP|室内騒音レベル|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+sound insulation rating|parameter|JP|遮音等級|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+inter-room temperature difference|parameter|JP|室間温度差|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+light transmission|parameter|JP|可視光透過率|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+load rating|parameter|JP|耐荷重|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+cable cross-section|parameter|JP|電線の断面積|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+luminaire cutoff angle|parameter|JP|遮光角|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+maintenance interval|parameter|JP|点検周期|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+melanopic illuminance|parameter|JP|メラノピック照度|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+luminance contrast|parameter|JP|輝度比|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文 留意点「輝度比」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+luminance contrast|parameter|JP|輝度コントラスト|SYNONYM|colloquial|model_seed|||[UNVERIFIED-TERMS]
+material density|parameter|JP|密度|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+outlet water temperature|parameter|JP|吐水温度|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+pattern spatial frequency|parameter|JP|模様の空間周波数|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+detection range|parameter|JP|検知範囲|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+ingress protection rating|parameter|JP|保護等級（IPコード）|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+planting density|parameter|JP|植栽密度|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+pre-heating lead time|parameter|JP|予熱時間|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+pressure differential|parameter|JP|差圧|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+ramp run length|parameter|JP|傾斜路の長さ|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 令第十九条は傾斜路の「踏幅」と「高さ」を規定
+rise|parameter|JP|蹴上げ|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「留意点：蹴上げ、踏面の寸法」|令和7年版建築設計標準（刊行月が空欄の公開草案）；階段の蹴上げ、傾斜路の高さは法令では「高さ」
+operating torque|parameter|JP|操作トルク|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+signal-to-noise ratio|parameter|JP|SN比|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+size of graphical symbols|parameter|JP|図記号の大きさ|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 建築設計標準は「図記号（ピクトグラム）」と記述
+slip resistance|parameter|JP|滑り抵抗|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 令第十一条は「滑りにくい材料」
+solar heat gain coefficient|parameter|JP|日射熱取得率|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+speed|parameter|JP|速度|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+tactile character relief height|parameter|JP|浮き彫り文字の高さ|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 建築設計標準は「文字の浮き彫り」と記述
+tactile dome height|parameter|JP|点状突起の高さ|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 令第十一条は「点状の突起」
+tactile rib height|parameter|JP|線状突起の高さ|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 令第二十二条は「線状の突起」
+thermal transmittance|parameter|JP|熱貫流率|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+thermostat setpoint range|parameter|JP|設定温度範囲|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+volatile organic compound concentration|parameter|JP|揮発性有機化合物濃度（VOC濃度）|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+travel time|parameter|JP|移動時間|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+unified glare rating|parameter|JP|統一グレア評価値（UGR）|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+vibration magnitude|parameter|JP|振動の大きさ|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+vibration frequency|parameter|JP|振動数|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+visual character height|parameter|JP|文字の高さ|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+window-to-wall ratio|parameter|JP|窓面積比|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+engineering discipline coordination|method|JP|設計各分野の調整|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+spatial change protocol|method|JP|NO-EQUIVALENT|TRANSLATION||model_seed|||[UNVERIFIED-TERMS] 空間を変更する際の手順の意。定訳なし
+commissioning and compliance testing|method|JP|コミッショニングおよび適合検査|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+periodic testing and maintenance|method|JP|定期点検・保守|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+attention restoration criteria|method|JP|NO-EQUIVALENT|TRANSLATION||model_seed|||[UNVERIFIED-TERMS] 「注意回復理論」に基づく基準の意。定訳なし
+fragrance-free policy and compliance|method|JP|無香料方針および遵守確認|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 定訳は未確認
+cleaning specification preserving surface performance|method|JP|表面性能を保つ清掃仕様|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 建築設計標準は誘導用ブロック等の「継続的・定期的」な維持管理に言及
+person-centred practice|method|JP|パーソン・センタード・ケア|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 認知症ケア分野の語。実践全般の定訳は未確認
+conflict register|method|JP|NO-EQUIVALENT|TRANSLATION||model_seed|||[UNVERIFIED-TERMS] 要求の相反を記録する一覧の意。定訳なし
+design-stage gate and brief|method|JP|NO-EQUIVALENT|TRANSLATION||model_seed|||[UNVERIFIED-TERMS] 設計段階ごとの承認関門と設計条件書の意。定訳なし
+evacuation and emergency planning|method|JP|避難・防災計画|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 建築設計標準に「避難計画」「防災」の記述あり
+specialist consultant engagement|method|JP|専門家の関与|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+occupational therapy assessment|method|JP|作業療法評価|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+workplace|space|JP|職場|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+hospitality building|space|JP|ホテル又は旅館|TRANSLATION|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第十六条「ホテル又は旅館」|宿泊施設とも
+entry or reception|space|JP|玄関・受付|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+assembly space|space|JP|集会場|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|見出し「集会場又は公会堂、劇場、観覧場、…」（建築物の用途別の計画・設計の考え方）|令和7年版建築設計標準（刊行月が空欄の公開草案）
+supported residential setting|space|JP|グループホーム|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 「共同生活援助」が制度上の名称
+bathroom|space|JP|浴室|TRANSLATION|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第十六条第２項第二号「浴室又はシャワー室」|
+bedroom|space|JP|寝室|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+education building|space|JP|学校|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/content/001402840.pdf|第１部 1.2 建築物におけるバリアフリー法への対応（特定建築物の例）「学校」|令和3年版建築設計標準
+meeting space|space|JP|会議室|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+healthcare building|space|JP|医療施設|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+cultural building|space|JP|文化施設|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+entry|space|JP|玄関|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「屋外の通路（玄関ポーチ）～建築物の出入口～屋内の通路」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+fitting room|space|JP|試着室|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「車椅子使用者が利用できる試着室」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+quiet or sensory space|space|JP|静かに過ごせる場|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「一人で静かに過ごせる場（外部からの音や光が」「カームダウン室」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+garage and vehicle space|space|JP|駐車場|TRANSLATION|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第十八条「駐車場」|「車庫」を含む場合は別語
+hallway and internal circulation|space|JP|廊下等|TRANSLATION|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第十一条「廊下等」|
+kitchen|space|JP|台所|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+kitchen|space|JP|キッチン|SYNONYM|colloquial|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「キッチンに車椅子の回転スペースを確保」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+transport building|space|JP|旅客施設|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/content/001402840.pdf|第１部 1.1(2)②「駅･バスターミナルなどの旅客施設」|令和3年版建築設計標準
+living room|space|JP|居間|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+retail and commercial building|space|JP|店舗|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|見出し「物販店舗の設計標準」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+plant room|space|JP|機械室|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+primary occupied space|space|JP|利用居室|TRANSLATION|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第十九条第１項第一号「利用居室」|「不特定かつ多数の者が利用し、又は主として高齢者、障害者等が利用する居室」の略称
+staircase|space|JP|階段|TRANSLATION|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第十二条「階段」|
+waiting area|space|JP|待合|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「受付の待合には、車椅子使用者に配…」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+stair|element|JP|階段|TRANSLATION|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第十二条「階段」|
+step|element|JP|段|TRANSLATION|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第十九条第２項第一号「階段又は段を設けないこと」|
+kerb ramp|element|JP|縁石の切下げ|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 建築設計標準は「縁石の立ち上がり部分の切下げ」と記述
+accessible route|element|JP|移動等円滑化経路|TRANSLATION|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第十九条「移動等円滑化経路」|
+pedestrian crossing|element|JP|横断歩道|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+paved surface|element|JP|舗装面|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+bollard|element|JP|ボラード|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「車止め（ボラード：歩行者の保護や車両の進入禁止等を目的として」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+protruding object|element|JP|突出物|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「廊下等には突出物を設けない」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+passenger drop-off zone|element|JP|車寄せ|TRANSLATION|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第十九条第３項「当該建築物の車寄せ」|
+parking access aisle|element|JP|乗降スペース|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+ticket or payment machine|element|JP|券売機・精算機|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|見出し「券売機、精算機等」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+revolving door|element|JP|回転ドア|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+power-assisted door operator|element|JP|自動開閉装置|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|見出し「自動式引き戸」本文「自動開閉装置は、車椅子使用者や視覚障害…」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+door viewer|element|JP|ドアスコープ|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+escalator and moving walkway|element|JP|エスカレーターと動く歩道|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+wheelchair space in assembly seating|element|JP|車椅子使用者用部分|TRANSLATION|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第十五条「劇場等の客席には…車椅子使用者用部分」|
+stage and platform access|element|JP|舞台への通路|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「から舞台への通路には、段を設けない」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+drinking fountain|element|JP|水飲み器|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|見出し「水飲み器･自動販売機、発券機（番号札、食券等）、ATMの設計標準」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+vending machine|element|JP|自動販売機|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|見出し「水飲み器･自動販売機、発券機（番号札、食券等）、ATMの設計標準」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+power outlet|element|JP|コンセント|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|見出し「コンセント・スイッチ類の設計標準」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+emergency lighting|element|JP|非常用照明|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+emergency exit signage|element|JP|誘導灯|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|見出し「誘導灯、避難方向を示す装置」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+evacuation chair|element|JP|階段避難車|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+fire exit route|element|JP|避難経路|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「避難経路の案内表示や誘導用設備は」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+hand dryer and towel dispenser|element|JP|ハンドドライヤー・ペーパータオルディスペンサー|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+baby change table|element|JP|おむつ交換台|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「乳幼児用おむつ交換台を設ける場合には」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+changing room bench|element|JP|更衣室のベンチ|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+shower seat|element|JP|シャワーチェア|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 福祉用具の用語
+glass manifestation|element|JP|衝突防止シール|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「衝突防止シールや横桟等の衝突防止対策を講じることが望ましい」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+directory board|element|JP|案内板|TRANSLATION|code_term|instrument|https://laws.e-gov.go.jp/api/2/law_data/418CO0000000379|第二十一条第１項「案内板その他の設備」|
+direction sign|element|JP|誘導サイン|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+infrared listening system|element|JP|赤外線補聴システム|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「聴覚障害者用集団補聴装置（磁気ループシステム、ＦＭ補聴装置（無線式）、赤外線補聴システム）」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+FM listening system|element|JP|ＦＭ補聴装置|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「聴覚障害者用集団補聴装置（磁気ループシステム、ＦＭ補聴装置（無線式）、赤外線補聴システム）」|令和7年版建築設計標準（刊行月が空欄の公開草案）；原文は全角「ＦＭ」
+emergency voice communication|element|JP|緊急通話装置|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 建築設計標準は「緊急通報ボタン」と記述
+text relay and video relay point|element|JP|電話リレーサービス|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] サービス名であり、設置箇所を指す定訳は未確認
+balcony threshold|element|JP|バルコニーの敷居|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+mailbox and parcel locker|element|JP|郵便受け・宅配ボックス|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+protrusion|parameter|JP|突出量|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 建築設計標準は「突出物」と記述
+crossing time|parameter|JP|横断時間|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+walking speed|parameter|JP|歩行速度|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+surface firmness and stability|parameter|JP|表面の硬さと安定性|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+stair flight length|parameter|JP|一続きの階段の長さ|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS]
+co-design with disabled people|method|JP|当事者参画|TRANSLATION|code_term|other_source|https://www.mlit.go.jp/jutakukentiku/build/content/s15525070801.pdf|本文「建築プロジェクトの当事者参画ガイドライン（別冊）」|令和7年版建築設計標準（刊行月が空欄の公開草案）
+wayfinding walk-through audit|method|JP|まち歩き点検|TRANSLATION|colloquial|model_seed|||[UNVERIFIED-TERMS] 街路全般の点検手法の通称、移動案内に特化した定訳は未確認
