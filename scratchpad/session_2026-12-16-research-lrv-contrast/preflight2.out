@@ -1,0 +1,321 @@
+===== preflight: registry selftest =====
+==============================================================================
+run_checks --selftest
+==============================================================================
+  [PASS] C1 check ids are unique
+  [PASS] C1b no id is both active and quarantined
+  [PASS] C2 every referenced battery is declared
+  [PASS] C3 every registered executable exists on disk
+  [PASS] C4 data/guidebook.db -> data
+  [PASS] C4 schemas/enums.py -> schema
+  [PASS] C4 scripts/migrations/013_x.sql -> schema
+  [PASS] C4 governance/mission-and-epistemics.md -> governance
+  [PASS] C4 decisions/DR-2026-08-01-x.md -> governance
+  [PASS] C4 references/project-standards.md -> governance
+  [PASS] C4 references/bpc/x.md -> synthesis
+  [PASS] C4 references/connection-reasoning/CON-1.md -> synthesis
+  [PASS] C4 sessions/LATEST -> synthesis
+  [PASS] C4 parts/x/part04.md -> render
+  [PASS] C4 index.html -> render
+  [PASS] C4 scripts/db.py -> tooling
+  [PASS] C4 .github/workflows/ci.yml -> tooling
+  [PASS] C4 requirements.txt -> tooling
+  [PASS] C4 README.md -> no kind (docs-only)
+  [PASS] C4 a single `*` does not cross '/' (glob_to_re)
+  [PASS] C5 empty kind set selects exactly the always-on checks
+  [PASS] C5 kind 'data' selects the reproducibility gate
+  [PASS] C5 kind 'data' selects none of the 32 checks that declare neither 'data' nor 'always'
+  [PASS] C5 kind 'synthesis' selects validate_evidence_state (2026-07-23 plan F2)
+  [PASS] C5 kind 'synthesis' selects the attestation checks
+  [PASS] C5 battery filter narrows to one battery
+  [PASS] C5 --all selects every active check
+  [PASS] C5 quarantined checks are unreachable by --all
+  [PASS] C5 every level is one of blocking/advisory/informational
+  [PASS] C6 --kinds '' is the docs-only case, not a usage error
+  [PASS] C6 --kinds '' still plans the always-on checks
+  [PASS] C6 omitting all selectors is still a usage error
+  [PASS] C6 --kinds with --changed-from is refused, not silently resolved
+  [PASS] C6 --kinds auto still takes the classify path
+  [PASS] C7 every check declares a basis
+  [PASS] C7 every contract basis resolves to a real criterion
+  [INFO] contract criteria with no check claiming them: 7 of 31
+           base/base-direction-from-source
+           cross_stage/attestation-doctrine-binding
+           judgment/comparator-recorded
+           judgment/convergence-independence
+           render/register-invariants
+           specification/regulatory-stratum-never-full-marker
+           synthesis/opus-routing
+  [PASS] C8 every check declares min_items or no_floor
+  [PASS] C8 no check declares both a floor and no_floor
+  [PASS] C8 every no_floor states a reason, not a bare true
+  [PASS] C8 every min_items is a positive integer
+  [PASS] C9 the registry declares a no_floor vocabulary
+  [PASS] C9 every no_floor opens with a declared kind
+  [PASS] C9 every no_floor kind states asserts_empty as a boolean
+  [INFO] checks with a real floor: 50 of 90 — every no_floor is a corpus that cannot yet falsify its check; ratchet this up as the corpus fills
+  [PASS] C10 every session_pointer is a key of SESSION_POINTERS
+  [PASS] C11 every declared 'compares' is one of record-artefact/record-record/shape
+  [INFO] C11 what checks compare: record-artefact=4, undeclared=86
+  [INFO] no_floor checks: 40 — any that print no line-anchored 'EXAMINED: <n>' are invisible to both the vacuity guard and the stale-claim detector; the NO-EXAMINED summary line of a run names them
+  [PASS] C12 T075-01 `@BASE@` becomes the base, `@SESSION@` still the session; no base gives the default
+  [PASS] C12 T075-02 every registered check that diffs a base is given `@BASE@`
+  [PASS] C12 T075-02 the derivation has a subject (5 check(s) carry `@BASE@`)
+  [PASS] C12 T075-02 a witness stays the literal ref and never takes `@BASE@` (a ratchet its own branch could satisfy)
+  [PASS] C12 T075-02 every exemption still names a base-taking check
+  [PASS] C12 T075-02 seeded: the default base written as a literal into any carrier turns the case red
+  [PASS] C12 T075-02 seeded: `@BASE@` removed from any of the 5 entries whose script declares --base turns the case red
+  [PASS] C12 T075-02 DEFAULT_BASE is the default every --base-declaring script carries
+  [PASS] C12 T075-03 only a check that RAN with no readable count is listed (a mid-sentence 'examined' does not count)
+  [PASS] C12 T075-04 --changed-from REF reaches every registered cmd as `@BASE@`, and the header says which
+  [PASS] C12 T075-04 --base REF alone reaches them too (preflight --all / --kinds)
+  [PASS] C12 T075-04 no base given: the default
+  [PASS] C12 T075-04 two different bases are refused, for that reason
+  [PASS] C12 T075-05 the run names the check that printed no count, and only it
+  [PASS] C12 T075-05 and prints nothing when every check printed one
+  [PASS] C12 T075-06 a misspelt --battery is refused (it used to select 0 and print PASS)
+  [PASS] C12 T075-06 a misspelt --level is refused
+  [PASS] C12 T075-06 a real battery is not refused
+  [PASS] C12 T075-07 a selection that selects nothing exits 2 and says NOTHING-SELECTED, not PASS
+  [PASS] C12 T075-07 a dry run of it reports the same and exits 0
+  [PASS] C12 T075-08 each of the 3 run_checks.py invocations in preflight.sh carries the base
+  [PASS] C12 T075-08 preflight.sh says NOT RUN when run_checks.py refused the selection (exit 2)
+  [INFO] checks with no stated authority: 21 of 90 — ratchet this down, do not invent authorities
+==============================================================================
+EXAMINED: 67 case(s)
+SELFTEST: PASS — registry coherent, classifier and selector behave as documented.
+
+==============================================================================
+run_checks: 53 changed file(s) vs origin/main
+  work kinds: data, governance, schema
+    (unclassified)   retrieval-log/session_2026-12-16-research-lrv-contrast/0576a55e85a700c2.json, retrieval-log/session_2026-12-16-research-lrv-contrast/06f8556e0bbe7d04.html, retrieval-log/session_2026-12-16-research-lrv-contrast/0bd2318516e7d7c2.xml, +45 more
+    data             data/guidebook.db
+    governance       governance/context-map.yaml
+    schema           scripts/migrations/data_20261216023527_2026-12-16-research-lrv-contrast.sql, scripts/migrations/data_20261216030220_2026-12-16-research-lrv-contrast.sql, scripts/migrations/data_20261216030409_2026-12-16-research-lrv-contrast.sql
+  base for changeset-scoped checks (@BASE@): origin/main
+  selected 80 of 90 registered checks  (0 quarantined, never selected)
+==============================================================================
+[PASS] check_utf8_md                             0.3s
+[PASS] check_json                                0.2s
+[PASS] check_yaml                                0.9s
+[PASS] validate_cross_refs                       0.1s
+[PASS] test_db_integrity                         0.7s
+[PASS] migration_reproducibility                 0.1s
+[PASS] migration_reproducibility_deep            0.2s  (advisory)
+[PASS] source_slug_links_duplicates              0.0s
+[PASS] validate_parameters                       0.1s  (advisory)
+[PASS] readonly_db_open_audit                    0.8s  (advisory)
+[PASS] db_path_env_audit                         0.6s
+[PASS] alias_provenance_audit                    0.0s
+[PASS] observation_verbatim_audit                7.3s  (advisory)
+[FAIL] scan_debt                                 0.1s  (advisory)
+           parameter 17 (Character Height): 82 not read, 6 read only partially -- REF-00078, REF-00468, REF-00522, REF-00570, REF-00578, REF-00589, REF-00977, REF-00979, REF-00980, REF-00983, REF-00984, REF-00985, REF-00986, REF-00988, REF-00989, REF-00990, REF-00991, REF-00992, REF-00993, REF-00994 ...
+           parameter 18 (Dome Spacing): 85 not read, 3 read only partially -- REF-00078, REF-00468, REF-00522, REF-00570, REF-00578, REF-00589, REF-00977, REF-00979, REF-00980, REF-00983, REF-00984, REF-00985, REF-00986, REF-00988, REF-00989, REF-00990, REF-00991, REF-00992, REF-00993, REF-00994 ...
+           parameter 19 (tactile rib height): 84 not read, 4 read only partially -- REF-00078, REF-00139, REF-00468, REF-00522, REF-00570, REF-00578, REF-00589, REF-00977, REF-00979, REF-00980, REF-00983, REF-00984, REF-00985, REF-00986, REF-00987, REF-00988, REF-00989, REF-00990, REF-00991, REF-00992 ...
+           parameter 20 (tactile dome height): 85 not read, 0 read only partially -- REF-00078, REF-00468, REF-00522, REF-00570, REF-00578, REF-00589, REF-00977, REF-00979, REF-00980, REF-00983, REF-00984, REF-00985, REF-00986, REF-00988, REF-00989, REF-00990, REF-00991, REF-00992, REF-00993, REF-00994 ...
+           parameter 21 (Pictogram Field): 91 not read, 0 read only partially -- REF-00078, REF-00139, REF-00468, REF-00522, REF-00570, REF-00578, REF-00589, REF-00977, REF-00979, REF-00980, REF-00983, REF-00984, REF-00985, REF-00986, REF-00988, REF-00989, REF-00990, REF-00991, REF-00992, REF-00993 ...
+           parameter 22 (size of graphical symbols): 91 not read, 0 read only partially -- REF-00078, REF-00468, REF-00522, REF-00570, REF-00578, REF-00589, REF-00977, REF-00979, REF-00980, REF-00983, REF-00984, REF-00985, REF-00986, REF-00987, REF-00988, REF-00989, REF-00990, REF-00991, REF-00992, REF-00993 ...
+           parameter 23 (tactile character relief height): 89 not read, 0 read only partially -- REF-00078, REF-00468, REF-00522, REF-00570, REF-00578, REF-00589, REF-00977, REF-00979, REF-00980, REF-00983, REF-00984, REF-00985, REF-00986, REF-00988, REF-00989, REF-00990, REF-00991, REF-00992, REF-00993, REF-00994 ...
+         DEBT: 1532 pair(s). Read each source against the whole list and record it (db.py record-scan; scripts/research/full_text.py derives a held PDF's text), or a targeted reading for one new parameter (record-scan --mode targeted).
+[FAIL] verified_scan_integrity                   0.0s  (advisory)
+             REF-01027: 3 row(s) (parameter or provision, extraction): [(3, 98), (3, 99), (12, 141)]
+             REF-01030: 2 row(s) (parameter or provision, extraction): [(12, 145), (12, 146)]
+             REF-01070: 3 row(s) (parameter or provision, extraction): [(20, 407), (20, 409), (20, 411)]
+             REF-01072: 2 row(s) (parameter or provision, extraction): [(20, 415), (20, 416)]
+             REF-01084: 1 row(s) (parameter or provision, extraction): [(23, 445)]
+             REF-01085: 2 row(s) (parameter or provision, extraction): [(23, 440), (23, 441)]
+             remedy: record the reading (db.py record-scan)
+         FAIL: 122 (row, class) pair(s) across 415 live extraction(s); each class above names its remedy.
+[NONE] extraction_follow_up_audit                0.1s  (advisory)
+         PASS: no live determination rests on an open follow-up or a skimmed figure
+[FAIL] citation_mining_session                   0.0s  (advisory)
+           REF-01061    T1 session_2026-12-06-acoustics-research    VERIFIED     Cueille R; Lavandier M; Grim     2022
+           REF-00570    T2 session_2026-12-06-acoustics-research    VERIFIED     Murgia S; Webster J; Cutiva      2023
+           REF-01057    T2 session_2026-12-06-acoustics-research    VERIFIED     Janus S; Kosters J; van den      2021
+           REF-01058    T2 session_2026-12-06-acoustics-research    VERIFIED     Van Reenen C; Karusseit C        2017
+         
+           PROTOCOL VIOLATION per GAP-283. RULE 124 mandates mining for confirmed Tier 1-2 sources.
+           Remediate: invoke citation-miner skill INLINE for each REF-ID above, OR
+           write a citation_mining row with deferred_reason set if mining is legitimately blocked.
+[FAIL] citation_mining_backlog_t2                0.0s  (informational)
+           REF-01057    T2 session_2026-12-06-acoustics-research    VERIFIED     Janus S; Kosters J; van den      2021
+           REF-01058    T2 session_2026-12-06-acoustics-research    VERIFIED     Van Reenen C; Karusseit C        2017
+           REF-01068    T2 session_2026-12-06-visual-aids-wayfind   VERIFIED     Aveugles de France; Jammes T     2021
+           REF-01069    T2 session_2026-12-06-visual-aids-wayfind   VERIFIED     Deutscher Blinden- und Sehbe     2016
+         
+           PROTOCOL VIOLATION per GAP-283. RULE 124 mandates mining for confirmed Tier 1-2 sources.
+           Remediate: invoke citation-miner skill INLINE for each REF-ID above, OR
+           write a citation_mining row with deferred_reason set if mining is legitimately blocked.
+[PASS] migration_reproducibility_selftest        0.2s  (advisory)
+[PASS] readonly_db_open_audit_selftest           0.0s  (advisory)
+[PASS] provenance_artefact_audit                25.0s
+[PASS] provenance_attribution_audit              0.1s  (advisory)
+[PASS] claude_skills_loadable                    0.0s  (advisory)
+[PASS] claude_md_spine                           0.1s
+[PASS] schema_reference_audit                    0.4s
+[PASS] validate_evidence_state                   0.2s
+[PASS] jurisdiction_db_vocabulary                0.2s
+[PASS] validate_jurisdiction                     0.1s
+[PASS] validate_verification_consistency         0.1s
+[PASS] audit_evidence_metadata                   0.0s  (advisory)
+[PASS] audit_adversarial_use                     0.2s
+[FAIL] author_fidelity                           6.3s  (advisory)
+           ✗ REF-01085 NOT FOUND in the bytes retrieved for it: title 'National Construction Code 2022, Volume One, Specification 15 Braille and tactile signs' (every word is in the bytes, but not in this order)
+         
+           NOT-DETECTABLE -- 55 source(s) checked by presence only: every stored surname and the title occur in the bytes, but an OMITTED author cannot be seen without a JSON byline:
+               REF-00078 REF-00139 REF-00468 REF-00987 REF-00988 REF-00989 REF-00990 REF-00991 REF-00992 REF-00993 REF-00995 REF-00996 REF-00998 REF-01002 REF-01008 REF-01010 REF-01012 REF-01013 REF-01014 REF-01015 REF-01017 REF-01018 REF-01019 REF-01020 REF-01021 REF-01022 REF-01023 REF-01024 REF-01025 REF-01026 REF-01027 REF-01028 REF-01029 REF-01030 REF-01031 REF-01032 REF-01037 REF-01038 REF-01039 REF-01040 REF-01042 REF-01043 REF-01045 REF-01046 REF-01047 REF-01048 REF-01052 REF-01053 REF-01054 REF-01055 REF-01068 REF-01069 REF-01070 REF-01072 REF-01083
+         
+           NO RETRIEVAL LOGGED -- 1 UNVERIFIED source(s): REF-00997
+         
+         EXAMINED: 96 of 97 source(s) with a logged retrieval -- 34 author-diffed against a JSON byline, 55 NOT-DETECTABLE (presence only: an omitted author cannot be seen), 7 with a name or title absent, 0 unreadable; 0 VERIFIED and 1 UNVERIFIED with none
+[PASS] doctrine_recheck                          0.2s
+[FAIL] skill_vocabulary_audit                    0.8s  (advisory)
+           skills/citation-verifier_SKILL.md: ADA-2010-S404, BS8300-2018
+           skills/functional-deficit-researcher_SKILL.md: COMPOUND-CONFLICTS, COMPOUND-NOVEL, COMPOUND-REFINES, FDR-RRC-01, TIER-0-CANDIDATE, connection-scout, functional_deficit_pass, item-specification-writer
+           skills/gap-driven-mining_SKILL.md: CLOSED-FIXED, FIRED, THIN-BASE, candidate-dois, co1_zero_jurisdictions, cross_population_invisibility, evidence_path, numerical_spec_uncited, qualitative_uncited, rules_in_scope, standards_not_promoted, thin_base_primary_clinical, web_fetch
+           skills/integrity-protocol_SKILL.md: DEVIATION-LOGGED, PREDICTED
+           skills/multilingual-research_SKILL.md: DISCARDED, INTEGRATED, best_practice_synthesis, co1_pass_summary, jurisdiction_coverage, native_aliases, not-run
+           skills/run-pipeline_SKILL.md: CO1-NOT-APPLICABLE
+           skills/session-consolidator_SKILL.md: concurrent_sessions, connection-scout, last_searched, multilingual_research_adaptations, multilingual_research_run_count, next_action, session_, session_083.md, session_084.md
+         FAIL: 42 token(s) in 7 file(s) name a value, column or code the repository holds nowhere. Correct the sentence (rule 4: prose is a caller), or give the value a typed home first.
+[FAIL] retired_vocabulary                        7.4s  (advisory)
+         
+           ok    RV-017  [stale-pointer]  'db_meta.schema_version' (0 occurrence(s))
+         
+         RESULTS: 63 occurrence(s) of retired vocabulary on the live surface.
+         Each is a wrong answer waiting for whoever greps next. Fix the text, or —
+         if the occurrence is a licensed mention rather than a use — add the path to
+         that entry's exempt_paths, or append [RETIRED-VOCAB-OK] to the line.
+         EXAMINED: 27 register entr(ies) + 0 dead exemption(s)
+[PASS] matrix_consistency                        0.0s  (advisory)
+[PASS] pipeline_contract_audit                   0.3s  (advisory)
+[PASS] claims_docket                             0.0s  (advisory)
+[NONE] attestation_presence                      0.1s
+         ============================================================
+[NONE] attestation_schema                        0.1s
+         ============================================================
+[PASS] attestation_evidence                      0.1s  (advisory)
+[NONE] attestation_verdict                       0.1s  (informational)
+         ============================================================
+[PASS] research_contract_baseline_ratchet        0.1s
+[PASS] research_contract_sync                    0.1s
+[PASS] research_dod_selftest                     0.2s
+[FAIL] research_dod                              0.1s  (advisory)
+         ------------------------------------------------------------------------------
+           ✗ R12: 2 search(es) carry economic findings in prose but only 1 economics_entries row(s) exist. Economic/case-study/value data belongs in economics_entries / case_studies / research_code_leads, not in prose notes.
+         ------------------------------------------------------------------------------
+           NON-COMPLIANT: 1 rule(s) unmet.
+           Per owner directive 2026-07-24: RESEARCH IS INVALID IF IT IS NOT COMPLIANT WITH
+           OUR GOVERNANCE AND VERIFICATION TOOLS AND RULES AND ETHOS.
+           Remediate, or record an explicit reasoned waiver in the PR before merge.
+         ==============================================================================
+[PASS] research_dod_session                      0.1s
+[PASS] adversarial_pass_recorded                 0.1s  (advisory)
+[NONE] search_log_completeness                   0.1s  (advisory)
+         VERDICT: NOTHING-IN-SCOPE — no search or WebFetch line in this session's ledger, so no search can be shown unlogged.
+[PASS] research_tooling_separation               0.1s  (advisory)
+[PASS] supersession_backpointer_audit            0.2s  (advisory)
+[PASS] owner_rulings_guide_audit                 1.1s
+[PASS] retired_vocabulary_audit_selftest         0.1s  (advisory)
+[FAIL] research_protocol_audit                   0.0s  (advisory)
+         [CHECK 8] Verified citations lacking search_queries_used: 2
+           ⚠ REF-00987: 2010 ADA Standards for Accessible Design
+           ⚠ REF-01010: The Building Control (Accessibility Standards For Persons With Disabil
+         
+         --- TOTAL ISSUES: 28 ---
+         EXAMINED: 642
+         Reminder: protocol creates audit trails, not truth.
+         Human spot-check remains the control mechanism even on clean audits.
+[FAIL] metadata_integrity_audit                  0.0s  (advisory)
+         [3] INFO: Owner-review queue (metadata_integrity_status NOT IN ('OK','RESOLVED',NULL))
+             Total: 73 rows
+               CORRECTED                 73
+         
+         ======================================================================
+         VERDICT: FAIL
+         EXAMINED: 97
+         ======================================================================
+[PASS] gap_mining_audit                          0.0s  (advisory)
+[PASS] graph_audit                               2.7s  (advisory)
+[PASS] test_state_graph_instrument              44.6s  (advisory)
+[PASS] test_pipeline_contract                    0.6s  (advisory)
+[FAIL] test_run_pipeline_refusals              140.2s  (advisory)
+         PROPOSALS (add-extraction): the groups identity_icf_map ties to ICF [] and needs []. Aids for your judgment, never a list: write a group the clause serves, leave out one it does not, add one no map proposes; a proposal is never written because it was proposed.
+           (none: no live map row ties a group to these codes; judge the groups the clause serves)
+         PROPOSALS (add-extraction): the groups identity_icf_map ties to ICF [] and needs []. Aids for your judgment, never a list: write a group the clause serves, leave out one it does not, add one no map proposes; a proposal is never written because it was proposed.
+           (none: no live map row ties a group to these codes; judge the groups the clause serves)
+         PROPOSALS (add-extraction): the groups identity_icf_map ties to ICF [] and needs []. Aids for your judgment, never a list: write a group the clause serves, leave out one it does not, add one no map proposes; a proposal is never written because it was proposed.
+           (none: no live map row ties a group to these codes; judge the groups the clause serves)
+         PROPOSALS (add-extraction): the groups identity_icf_map ties to ICF [] and needs []. Aids for your judgment, never a list: write a group the clause serves, leave out one it does not, add one no map proposes; a proposal is never written because it was proposed.
+           (none: no live map row ties a group to these codes; judge the groups the clause serves)
+[FAIL] test_scan_contract                       18.3s  (advisory)
+         PROPOSALS (add-extraction): the groups identity_icf_map ties to ICF [] and needs []. Aids for your judgment, never a list: write a group the clause serves, leave out one it does not, add one no map proposes; a proposal is never written because it was proposed.
+           (none: no live map row ties a group to these codes; judge the groups the clause serves)
+         owner_browser_build: table with no gloss: base_jurisdictions
+         owner_browser_build: table with no gloss: base_quantity_kinds
+         owner_browser_build: table with no gloss: base_units
+         NOTE: REF-00468 already carries 3 extraction(s) for parameter 27 ([462, 463, 465]). Writing another — evidence to judgment is 1:N (D-0168), and a divergent reading is a contest (DR-2026-08-19 §7), not an error.
+         PROPOSALS (add-extraction): the groups identity_icf_map ties to ICF [] and needs []. Aids for your judgment, never a list: write a group the clause serves, leave out one it does not, add one no map proposes; a proposal is never written because it was proposed.
+           (none: no live map row ties a group to these codes; judge the groups the clause serves)
+[PASS] test_assess_cell_pilot                    7.9s  (advisory)
+[PASS] test_evidence_cell_state_2_3              0.2s  (advisory)
+[PASS] test_validate_evidence_state_2_4          2.2s  (advisory)
+[PASS] test_directness_2_2                       0.0s  (advisory)
+[PASS] column_vocabulary_audit                   0.0s
+[PASS] context_map_fresh                         0.5s  (advisory)
+[PASS] judgment_handoff_shape                    0.0s
+[PASS] extraction_relations_integrity            0.0s
+[PASS] derived_not_curated_audit                 7.8s
+[PASS] identifier_floor_audit                    0.4s
+[PASS] derivation_handshake_integrity            0.2s  (advisory)
+[FAIL] code_value_identity_audit                 0.1s  (advisory)
+         code_value_identity_audit -- a code value whose codes the maps tie to a group, with no identity written, is listed
+         EXAMINED: 322
+         queue (derived, not a failure): 138 of these figures carry no identity link that is judged (basis other than carried) and not ALL; the one-time lens pass over stored code values (T-127) works this queue
+         (i) figures with ICF or need links, no identity link but the scope marker, and a proposal: 1
+           extraction 269: maps propose LMB (via d445; moderate_contextual, fda-skill-2026-09-13 via crosswalk (owner ruling 2026-09-13))
+         (ii) live identities no map row proposes (information): ADHD, BAR, DEAFBLIND, EPI, ID, LPA, MOVE, MS, TALL, VES
+         (iii) figures a map row newer than their newest live link proposes a group for (information): 0
+         (iv) figures with no ICF or need link (information, the lens passes' queue): 34 carry no identity but ALL, so reach no group cell: 169, 170, 171, 172, 173, 174, 175, 176, 184, 186, 187, 188, 189, 190, 191, 192, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 212, 213, 214, 221, 222; 102 are reached only through carried (unjudged) identity links: 17, 18, 19, 22, 23, 24, 25, 26, 28, 29, 30, 34, 35, 36, 70, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 90, 98, 99, 100, 103, 105, 107, 108, 109, 110, 111, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 168, 177, 178, 179, 180, 181, 182, 183, 185, 211, 215, 223, 224, 225, 226, 227
+[PASS] adjudication_integrity                    0.0s
+[PASS] column_vocabulary_audit_selftest          0.0s  (advisory)
+[PASS] validate_verification_consistency_selftest    0.0s  (advisory)
+[PASS] translation_pointer_audit                 0.1s  (advisory)
+[PASS] test_identity_need_icf                    0.2s  (advisory)
+[PASS] test_icf_hierarchy                        2.2s  (advisory)
+[PASS] test_translations                         5.6s  (advisory)
+==============================================================================
+NOTHING-IN-SCOPE (5): extraction_follow_up_audit, attestation_presence, attestation_schema, attestation_verdict, search_log_completeness
+  These ran clean and examined nothing. They are not evidence of anything.
+  BLOCKING and vacuous (2): attestation_presence, attestation_schema — a gate that examined nothing gated nothing.
+NO-EXAMINED (3): attestation_evidence, research_dod, research_dod_session
+  These ran and printed no 'EXAMINED: <n>' line, so the vacuity guard and the stale-claim detector cannot see them.
+FLOORLESS WITH A LIVE SUBJECT (22): not a failure — these kinds make no claim a count can refute.
+  validate_cross_refs is floorless as `not-instrumented` and examined 200 item(s). That kind makes no claim a count can refute, so this is not a failure — but a floorless check with a live subject is where the last eleven stale claims came from.
+  citation_mining_session is floorless as `session-scoped` and examined 7 item(s). That kind makes no claim a count can refute, so this is not a failure — but a floorless check with a live subject is where the last eleven stale claims came from.
+  migration_reproducibility_selftest is floorless as `selftest` and examined 16 item(s). That kind makes no claim a count can refute, so this is not a failure — but a floorless check with a live subject is where the last eleven stale claims came from.
+  readonly_db_open_audit_selftest is floorless as `selftest` and examined 11 item(s). That kind makes no claim a count can refute, so this is not a failure — but a floorless check with a live subject is where the last eleven stale claims came from.
+  doctrine_recheck is floorless as `not-instrumented` and examined 9 item(s). That kind makes no claim a count can refute, so this is not a failure — but a floorless check with a live subject is where the last eleven stale claims came from.
+  research_dod_selftest is floorless as `selftest` and examined 23 item(s). That kind makes no claim a count can refute, so this is not a failure — but a floorless check with a live subject is where the last eleven stale claims came from.
+  adversarial_pass_recorded is floorless as `session-scoped` and examined 29 item(s). That kind makes no claim a count can refute, so this is not a failure — but a floorless check with a live subject is where the last eleven stale claims came from.
+  research_tooling_separation is floorless as `changeset-scoped` and examined 53 item(s). That kind makes no claim a count can refute, so this is not a failure — but a floorless check with a live subject is where the last eleven stale claims came from.
+  retired_vocabulary_audit_selftest is floorless as `selftest` and examined 23 item(s). That kind makes no claim a count can refute, so this is not a failure — but a floorless check with a live subject is where the last eleven stale claims came from.
+  test_state_graph_instrument is floorless as `selftest` and examined 35 item(s). That kind makes no claim a count can refute, so this is not a failure — but a floorless check with a live subject is where the last eleven stale claims came from.
+  test_pipeline_contract is floorless as `selftest` and examined 4 item(s). That kind makes no claim a count can refute, so this is not a failure — but a floorless check with a live subject is where the last eleven stale claims came from.
+  test_run_pipeline_refusals is floorless as `selftest` and examined 631 item(s). That kind makes no claim a count can refute, so this is not a failure — but a floorless check with a live subject is where the last eleven stale claims came from.
+  test_scan_contract is floorless as `selftest` and examined 237 item(s). That kind makes no claim a count can refute, so this is not a failure — but a floorless check with a live subject is where the last eleven stale claims came from.
+  test_assess_cell_pilot is floorless as `selftest` and examined 302 item(s). That kind makes no claim a count can refute, so this is not a failure — but a floorless check with a live subject is where the last eleven stale claims came from.
+  test_evidence_cell_state_2_3 is floorless as `selftest` and examined 36 item(s). That kind makes no claim a count can refute, so this is not a failure — but a floorless check with a live subject is where the last eleven stale claims came from.
+  test_validate_evidence_state_2_4 is floorless as `selftest` and examined 19 item(s). That kind makes no claim a count can refute, so this is not a failure — but a floorless check with a live subject is where the last eleven stale claims came from.
+  test_directness_2_2 is floorless as `selftest` and examined 41 item(s). That kind makes no claim a count can refute, so this is not a failure — but a floorless check with a live subject is where the last eleven stale claims came from.
+  column_vocabulary_audit_selftest is floorless as `selftest` and examined 3 item(s). That kind makes no claim a count can refute, so this is not a failure — but a floorless check with a live subject is where the last eleven stale claims came from.
+  validate_verification_consistency_selftest is floorless as `selftest` and examined 6 item(s). That kind makes no claim a count can refute, so this is not a failure — but a floorless check with a live subject is where the last eleven stale claims came from.
+  test_identity_need_icf is floorless as `selftest` and examined 39 item(s). That kind makes no claim a count can refute, so this is not a failure — but a floorless check with a live subject is where the last eleven stale claims came from.
+  test_icf_hierarchy is floorless as `selftest` and examined 26 item(s). That kind makes no claim a count can refute, so this is not a failure — but a floorless check with a live subject is where the last eleven stale claims came from.
+  test_translations is floorless as `selftest` and examined 67 item(s). That kind makes no claim a count can refute, so this is not a failure — but a floorless check with a live subject is where the last eleven stale claims came from.
+NON-BLOCKING failures (13): scan_debt, verified_scan_integrity, citation_mining_session, citation_mining_backlog_t2, author_fidelity, skill_vocabulary_audit, retired_vocabulary, research_dod, research_protocol_audit, metadata_integrity_audit, test_run_pipeline_refusals, test_scan_contract, code_value_identity_audit
+RESULT: PASS — 62 check(s) green, 5 nothing-in-scope, 13 advisory failure(s)
+
+PREFLIGHT: PASS — safe to push.
+  (gated on your diff — run 'scripts/preflight.sh --all' for the full battery.)
+done
