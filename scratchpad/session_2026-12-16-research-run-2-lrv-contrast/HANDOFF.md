@@ -73,7 +73,7 @@ Run 1 is `scratchpad/session_2026-12-16-research-lrv-contrast/HANDOFF.md`.
     OpenAlex, which the hook does not record as search lines.
 
 12. **Second independent review (this commit's own repairs).** A fresh reviewer attacked the RNIB admission and the repairs
-    (recorded as pass 20). Repaired: the Guide Dogs lead, the candidate page lists, the abstract-less citing works, the
+    (NOT recorded as an adversarial pass: the writer allows one pass per batch and pass 19 exists, so these findings are in no table; the reviewer's transcript is `transcripts/harness_72731884/subagents/2026-12-16T05-08-45_adversarial_af548b51.jsonl`). Repaired: the Guide Dogs lead, the candidate page lists, the abstract-less citing works, the
     tier warrant, the forward pass for REF-01092, the 200 lux conflict (GAP-435), the pub-year caveat (in
     `verification_note`, since `pub_year_note` has no writer). **Not repairable by any verb and still wrong in the rows:**
     the slug-link note calling REF-01092 "the first source ... to state" the LRV points; adjudication 210 saying the document
