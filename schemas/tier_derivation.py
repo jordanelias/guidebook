@@ -42,14 +42,6 @@ SCOPE_NATIONAL = "national"
 SCOPE_INTERNATIONAL = "international"
 SCOPE_INTRINSIC = "intrinsic"
 
-ALL_SCOPES = frozenset({
-    SCOPE_HIGH_CONTROL,
-    SCOPE_LOWER_CONTROL,
-    SCOPE_NATIONAL,
-    SCOPE_INTERNATIONAL,
-    SCOPE_INTRINSIC,
-})
-
 # --- (evidence_type, scope) -> tier : the ratified ladder as a total function
 #     over the valid pairs. ---
 TIER_MAP = {

@@ -407,8 +407,7 @@ checks:
   no_floor: session-scoped — RELABELLED 2026-09-16. This read "empty-by-decision — instrumented
     and examining 0" and both halves were wrong. It examined slug-linked T1-2 sources under the pointer of the day,
     and that count was invisible to the runner until the same change fixed the output line
-    it prints. DERIVE the count, never quote it (rule 7a) -- the figure originally typed
-    here was 4 and is 0 under the current pointer; the SELECT that computes it is in note. The KIND was the more consequential error, because this check is scoped to
+    it prints. DERIVE the count, never quote it (rule 7a). The KIND was the more consequential error, because this check is scoped to
     LATEST-RESEARCH, so its subject is whatever THAT session admitted, and zero is an honest
     result for a session that admitted nothing. That is why it keeps no_floor while its repo-wide
     sibling citation_mining_backlog_t2 — same script, no --session — was ratcheted to a floor in
@@ -484,24 +483,6 @@ checks:
   basis: evidence/discovery-provenance
   cost: fast
   min_items: 1
-# DELETED 2026-09-10 (P7): the `validate_schema` id that ran `scripts/validate_schema.py --verbose`
-# (no `--cross-check`). ENTITY_REGISTRY = {} (scripts/validate_schema.py:63) is iterated at :101 and
-# :149 with nothing else gating the `--verbose` path, so this examined ENTITY_REGISTRY's zero entries
-# on every possible input, not merely today's corpus -- vacuous by construction, not by decision, and
-# it was registered BLOCKING. CLAUDE.md §5(a): "a blocking gate that can never examine anything gates
-# nothing while appearing to gate everything."
-#
-# THE SCRIPT AND ITS `base/base-schema-validates` BASIS ARE NOT ORPHANED, so nothing below was
-# repointed or unclaimed. `scripts/validate_schema.py` was NOT deleted, and this is the reason the
-# task brief's premise (delete the file; then decide the criterion's fate) does not hold here:
-#   1. `validate_schema_cross_check` below is a SEPARATE registered entry running the SAME file with
-#      `--cross-check`, a code path independent of ENTITY_REGISTRY (it reconciles
-#      research_code_leads against _archived/data/jurisdictional_values on (jurisdiction,
-#      standard_name)). It is demonstrably non-vacuous -- its floor_basis (deleted in plan step 1.8,
-#      still in git history) recorded "examines 83 leads and was proven to fire by deleting one" -- and it ALREADY claims
-#      `basis: base/base-schema-validates`, so that criterion stays claimed without any edit here.
-# Net effect: only the genuinely-vacuous blocking entry is gone. The file, `validate_schema_cross_check`,
-# and the `base-schema-validates` criterion (governance/pipeline-contract.yaml) are all untouched.
 - id: claude_skills_loadable
   cmd: ['python3', 'scripts/sync_claude_skills.py', '--check']
   battery: governance
@@ -529,19 +510,6 @@ checks:
   - governance
   level: blocking
   basis: base/base-names-resolve
-  cost: fast
-  min_items: 1
-- id: validate_schema_cross_check
-  cmd:
-  - python3
-  - scripts/validate_schema.py
-  - --cross-check
-  battery: schema
-  kinds:
-  - schema
-  - data
-  level: advisory
-  basis: base/base-schema-validates
   cost: fast
   min_items: 1
 - id: validate_evidence_state

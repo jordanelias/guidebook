@@ -352,9 +352,10 @@ try:
         "SELECT 1 FROM sqlite_master WHERE name='source_scans'") else None
     expect_refusal("S01", "a typed catalogue version is refused (it is computed)",
                    "COMPUTED", scan, sc(catalogue_version=3), S)
-    msg = refusal(scan, sc(ref_id=TOMB), S) if TOMB else "no tombstone in the copy"
+    msg = refusal(scan, sc(ref_id=TOMB), S) if TOMB else None
     record("S02", "a superseded source (a tombstone) is refused",
-           msg and ("superseded" in msg or "tombstone" in msg), msg)
+           bool(msg and ("superseded" in msg or "tombstone" in msg)),
+           msg or "no tombstone in the copy: widen the fixture, do not skip")
     expect_refusal("S03", "a file saved for ANOTHER source is refused, listing what this one holds",
                    ("no file saved for", "fixture3pages"), scan, sc(file_sha256=OTHER_SHA), S)
     expect_refusal("S04", "'full' over a PDF is refused and names full_text.py",

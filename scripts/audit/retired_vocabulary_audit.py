@@ -52,7 +52,7 @@ from pathlib import Path
 try:
     import yaml
 except ImportError:                                          # pragma: no cover
-    sys.exit("retired_vocabulary_audit.py: needs PyYAML (pip install -r requirements.txt)")
+    sys.exit("retired_vocabulary_audit.py: needs PyYAML (pip install PyYAML; never pip install -r requirements.txt, CLAUDE.md §1)")
 
 REPO = Path(__file__).resolve().parent.parent.parent
 REGISTER = REPO / "governance" / "retired-vocabulary.yaml"

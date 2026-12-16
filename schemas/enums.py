@@ -51,13 +51,6 @@ class EvidenceTier(int, Enum):
     TIER_6 = 6
 
 
-class ValueType(str, Enum):
-    """Specification value types."""
-    FIXED = "fixed"
-    RANGE = "range"
-    QUALITATIVE = "qualitative"  # presence-only, no numeric value
-
-
 class RecommendationStrength(str, Enum):
     """Recommendation strength per evidence synthesis.
 
@@ -70,16 +63,6 @@ class RecommendationStrength(str, Enum):
     STRONG_UNIVERSAL = "STRONG_UNIVERSAL"
     CONDITIONAL_POPULATION = "CONDITIONAL_POPULATION"
     CONDITIONAL = "CONDITIONAL"
-
-
-class ItemAssignmentStatus(str, Enum):
-    """Item code assignment state.
-
-    Replaces sentinel strings [UNASSIGNED] and [CROSS-CUTTING] in spec-db.
-    """
-    ASSIGNED = "ASSIGNED"
-    UNASSIGNED = "UNASSIGNED"
-    CROSS_CUTTING = "CROSS_CUTTING"
 
 
 class EvidenceMarker(str, Enum):

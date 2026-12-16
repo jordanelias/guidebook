@@ -582,8 +582,6 @@ writers:
     - specification_extraction_links
     - specification_source_links
     - specifications
-    scripts/audit/column_vocabulary_audit.py:
-    - data_migrations
     scripts/audit/graph_audit.py:
     - base_taxonomy_identity
     - connection_targets
@@ -1933,14 +1931,6 @@ checks:
     - schema
     min_items: 1
     cmd: python3 scripts/validate_parameters.py
-  - id: validate_schema_cross_check
-    level: advisory
-    battery: schema
-    kinds:
-    - schema
-    - data
-    min_items: 1
-    cmd: python3 scripts/validate_schema.py --cross-check
   - id: validate_verification_consistency_selftest
     level: advisory
     battery: schema

@@ -82,26 +82,6 @@ ROLES = {
     },
 }
 
-#: Spellings that look like drift and are NOT: a second column recording a
-#: genuinely different event on the same row. Named so the audit cannot quietly
-#: start demanding they be merged, which would destroy a fact.
-NOT_DRIFT = {
-    # EXEMPT BY BOOTSTRAP, not by preference. `data_migrations.applied_at` and
-    # `.applied_by_session` are drift by this audit's own definition, and they are
-    # unrenameable: `migrate_db.py` writes `INSERT INTO data_migrations
-    # (migration_id, applied_at, ...)` at three call sites DURING the run that
-    # would apply the rename, so the run cannot record itself; and updating the
-    # writer first breaks it before the migration exists. Migration 085 records
-    # the same reasoning.
-    "applied_at", "applied_by_session",
-    "raised_by_session", "resolved_by_session", "raised_at", "resolved_at",
-    "retired_by_session", "retired_at", "updated_by_session",
-    "started_at", "completed_at", "last_verified_at", "verified_at",
-    "code_currency_verified_at", "code_currency_verified_by_session",
-    "decision_date", "pmp_last_walk_at",
-}
-
-
 def connect_ro(db: Path) -> sqlite3.Connection:
     return sqlite3.connect(f"file:{db}?mode=ro", uri=True)
 
@@ -124,8 +104,6 @@ def audit(cols_by_table: dict) -> list[dict]:
     for role, spec in ROLES.items():
         canon = spec["canonical"]
         for dev, why in sorted(spec["same_fact"].items()):
-            if dev in NOT_DRIFT:
-                continue
             for t in sorted(where.get(dev, [])):
                 findings.append({
                     "table": t, "column": dev, "role": role,

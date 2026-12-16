@@ -1294,9 +1294,7 @@ def run_checks(db_path):
 
     REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-    # jurisdictional_values has a YAML mirror too, held equal by
-    # validate_schema.py --cross-check. Asserted here as well because that
-    # check runs in a different battery and a data-only PR may not select it.
+    # The research-code-lead archive is held against its table here, and only here.
     # L02 REPOINTED 2026-09-02. It compared data/jurisdictional_values/ against the
     # jurisdictional_values table. The owner ruled that corpus restored as
     # research_code_leads (D-0185); the YAML moved to _archived/ and the old table is

@@ -24,7 +24,7 @@ import os, re, sqlite3, sys, argparse, json
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 DB = os.environ.get("GUIDEBOOK_DB_PATH", os.path.join(ROOT, "data", "guidebook.db"))
 
-SCAN = ("scripts/", "tools/", "schemas/", "governance/", "skills/", ".github/workflows/")
+SCAN = ("scripts/", "schemas/", "governance/", "skills/", ".claude/", ".github/workflows/")
 SKIP = ("scripts/migrations/", "_archived/", "versions/",
         "audits/", "sessions/", "scratchpad/", "workplan/", "working/")
 EXTS = (".py", ".sh", ".yaml", ".yml", ".md", ".sql")

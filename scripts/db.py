@@ -6337,28 +6337,10 @@ def reattribute_candidate(candidate_id: int, exec_id: int, reason: str, session:
                    f"{row['exec_id']} to exec {exec_id} by {session}: {reason}")
         merged = "\n\n".join([x for x in ((row["notes"] or "").strip() or None,
                                            carried) if x])
-        # search_candidates carries created_at/created_by_session and NO updated_*
-        # pair, so the reattribution's date and author live in the carried note -- which
-        # is why `carried` above stamps both. Do not "tidy" this into an updated_at:
-        # the column does not exist, and adding one to record a repair would be a
-        # second home for a fact the note already holds.
-        #
-        # SUPERSEDED IN PART 2026-09-28 BY OWNER RULING (references/project-standards.md;
-        # GAP-053) -- appended, not rewritten, because the paragraph above is why this
-        # comment stood for as long as it did and a superseded record is evidence of what
-        # was true when. The tidiness objection above is still correct on its own terms:
-        # `updated_at`/`updated_by_session` would restate what `carried` already narrates
-        # for a HUMAN reader. GAP-053's need is a different one -- a MACHINE reader.
-        # `adversarial_pass_audit.py` scopes a session's subject rows by matching every
-        # column ending `_by_session` on the RULE's named tables (CLAUDE.md rule 8:
-        # derived, not curated), and `search_candidates` carrying only
-        # `created_by_session` made every UPDATE this function issues invisible to it --
-        # EXAMINED: 0 over rows a session had, in fact, touched. Migration 100 adds the
-        # pair; this function now stamps it below, alongside the narrative note, not
-        # instead of it. Two homes of the same fact for two different readers is not the
-        # drift rule 5 forbids -- both are written by this one call, from this one
-        # `stamp`, so they cannot disagree.
-        # BY: `The fix folds into phase 2b's tooling PR (DR-2026-09-26 §7) when that lands.`
+        # The reattribution is narrated in `carried` (for a human reader) and stamped in
+        # updated_at/updated_by_session (for a machine reader: adversarial_pass_audit.py
+        # scopes a session's rows by the `_by_session` columns, GAP-053, migration 100).
+        # Both come from the one `stamp`, so they cannot disagree.
         conn.execute("UPDATE search_candidates SET exec_id=?, notes=?, updated_at=?, "
                      "updated_by_session=? WHERE candidate_id=?",
                      [exec_id, merged, stamp["updated_at"], stamp["updated_by_session"],
@@ -6904,16 +6886,9 @@ def resolve_candidate(candidate_id: int, disposition: str, redescription: str,
         # `resolved_ref_id`; writing it here is what lets integrity check S01 compare a
         # candidate's exec_id against the exec that actually admitted its source. The
         # line still names it too -- that is the human-readable record, not the edge.
-        # search_candidates has no updated_* pair, so the dated, attributed line IS the
-        # audit record of the resolution (the literal RESOLVED is R15's predicate).
-        #
-        # SUPERSEDED IN PART 2026-09-28 BY OWNER RULING (references/project-standards.md;
-        # GAP-053) -- appended, not rewritten, per the paragraph immediately above. The
-        # pair now exists, for a different reader than the one that paragraph addressed:
-        # see reattribute_candidate's own SUPERSEDED note for the full reasoning (same
-        # fact, same fix, sibling function). Both the note and the pair are written below,
-        # from one stamp, so they cannot disagree.
-        # BY: `The fix folds into phase 2b's tooling PR (DR-2026-09-26 §7) when that lands.`
+        # The dated, attributed note line is the human record (the literal RESOLVED is
+        # R15's predicate); updated_at/updated_by_session, from the same stamp below,
+        # are the machine record (GAP-053, migration 100).
         stamp = dbcore.upd(session)
         conn.execute("UPDATE search_candidates SET disposition=?, notes=?, "
                      "resolved_ref_id=COALESCE(?, resolved_ref_id), suggested_slug=?, "
@@ -8659,7 +8634,7 @@ def insert_parameter(term_id: str, session: str, notes: str = None,
     DELIBERATELY NOT REFUSED: a term with no adjudication. The first cut of this writer
     demanded a NAMES-NEW/NAMES-EXISTING row, on the reasoning that a parameter is the
     output of judgment (D-0173). Exercised against a scratch copy, that refusal blocked
-    all 88 live terms, because `term_adjudications` holds 0 rows and the vocabulary was
+    every term then live, because `term_adjudications` held no row and the vocabulary was
     seeded by dedicated sessions in May and July — before observe/adjudicate existed.
     Two provenances are both legitimate: a term MINTED from an observation carries
     NAMES-NEW by construction, and a term that IS the base vocabulary has no observation
@@ -12905,8 +12880,8 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
       difference because the row is still there. `assess_cell.validate_parameter()`
       refuses the same thing at the other end; both ends refuse or neither does.
 
-    * FK-INTO-EMPTY-PARENT, refused EARLY and by name. `base_parameters` holds 0 rows
-      today, so a bare INSERT dies with `FOREIGN KEY constraint failed` at INSERT and
+    * FK-INTO-EMPTY-PARENT, refused EARLY and by name. While `base_parameters` is empty
+      a bare INSERT dies with `FOREIGN KEY constraint failed` at INSERT and
       never at migration time — the exact failure CLAUDE.md §4 says "makes a broken
       table look healthy": the schema parses, a rebuild reproduces it exactly, and
       every gate stays green over a table that cannot accept a row. The refusal here
@@ -12917,11 +12892,11 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
       absence. `--identity ""` is normalised to None before anything reads it:
       assess_cell records the live incident where a blank skipped validation (falsy),
       satisfied the at-least-one test at the NEXT lens (truthy), was INSERTed as '',
-      and produced a `PRAGMA foreign_key_check` violation against `populations`.
+      and produced a `PRAGMA foreign_key_check` violation against `base_taxonomy_identity`.
 
-    * NO LENS AT ALL. D-0182: absence in a lens is fine, absence in all four is not.
+    * NO LENS AT ALL. D-0182: absence in a lens is fine, absence in all three is not (the medical lens was deleted, migration 138).
       A value attached to no lens is a value about nobody. Since migration 131 (OR-1c) the lens
-      is a set of LINKS, not the figure's four columns (held NULL): each lens key of `data`
+      is a set of LINKS, not the figure's three columns (held NULL): each lens key of `data`
       takes one code or a list, `lens_basis` / `lens_basis_text` (not columns) are the warrant of
       every link the call writes, and the figure and its links land in one transaction.
 

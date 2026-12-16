@@ -38,15 +38,8 @@ PRE_SESSION_LITERAL = "pre-session"
 PRE_SESSION_NORMALISED = "2026-03-15 00:00"
 
 VERSION_TAG_PATTERN = re.compile(r"^v(\d+)\.(\d+)$")
-VERSION_FILENAME_PATTERN = re.compile(
-    r"^Guidebook_for_Accessible_Design_v\d+-\d+(_\d{4}-\d{2}-\d{2})?(-prep)?\.md$"
-)
-
 RULE_ID_PATTERN = re.compile(r"^RULE-[a-z0-9-]+-\d+$")
 SUPERSEDENCE_ID_PATTERN = re.compile(r"^SUP-[a-z]+-\d{4}$")
-SESSION_ID_PATTERN = re.compile(r"^session_\d{4}-\d{2}-\d{2}-[a-z0-9-]+\.md$")
-
-
 def _validate_datetime_str(value: str, *, allow_date_only: bool = False) -> str:
     """Shared validator: YYYY-MM-DD HH:MM, optionally YYYY-MM-DD."""
     if value == PRE_SESSION_LITERAL:
@@ -64,78 +57,6 @@ def _validate_datetime_str(value: str, *, allow_date_only: bool = False) -> str:
 
 
 # --- Helper types ---
-
-class VersionTag(BaseModel):
-    """Parsed v{MAJOR}.{MINOR} version tag.
-
-    Filesystem-friendly form replaces '.' with '-'.
-    """
-
-    model_config = ConfigDict(extra="forbid")
-
-    major: int
-    minor: int
-
-    @field_validator("major", "minor")
-    @classmethod
-    def non_negative(cls, v: int) -> int:
-        if v < 0:
-            raise ValueError(f"version component must be ≥0, got: {v}")
-        return v
-
-    @classmethod
-    def from_string(cls, s: str) -> "VersionTag":
-        """Parse 'v9.0' or '9.0' or '8.10' into a VersionTag."""
-        s = s.strip()
-        if not s.startswith("v"):
-            s = "v" + s
-        m = VERSION_TAG_PATTERN.match(s)
-        if not m:
-            raise ValueError(f"invalid version tag: '{s}' (expected vMAJOR.MINOR)")
-        return cls(major=int(m.group(1)), minor=int(m.group(2)))
-
-    def __str__(self) -> str:
-        return f"v{self.major}.{self.minor}"
-
-    def to_filename_component(self) -> str:
-        """Filesystem-friendly form: v9.0 → v9-0."""
-        return f"v{self.major}-{self.minor}"
-
-
-class EffectiveDateRange(BaseModel):
-    """Closed or open-ended date range.
-
-    until_date=None means open-ended (still in effect).
-    """
-
-    model_config = ConfigDict(extra="forbid")
-
-    from_date: str  # YYYY-MM-DD HH:MM or YYYY-MM-DD
-    until_date: Optional[str] = None
-
-    @field_validator("from_date")
-    @classmethod
-    def valid_from(cls, v: str) -> str:
-        return _validate_datetime_str(v, allow_date_only=True)
-
-    @field_validator("until_date")
-    @classmethod
-    def valid_until(cls, v: Optional[str]) -> Optional[str]:
-        if v is None:
-            return None
-        return _validate_datetime_str(v, allow_date_only=True)
-
-    @model_validator(mode="after")
-    def until_after_from(self) -> "EffectiveDateRange":
-        if self.until_date is not None:
-            # Lexical comparison works because YYYY-MM-DD format is sortable
-            if self.until_date < self.from_date:
-                raise ValueError(
-                    f"until_date ({self.until_date}) must be ≥ "
-                    f"from_date ({self.from_date})"
-                )
-        return self
-
 
 # --- Entity types ---
 
