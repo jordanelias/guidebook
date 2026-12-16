@@ -1,0 +1,25 @@
+This systematic literature review investigated the impact of indoor lighting and color on persons with ASD, encompassing both children and adults, as well as their caregivers. The methodology adhered to the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines as outlined by Page et al. (2021).
+
+An extensive literature search was conducted across seven databases: PubMed, CINAHL, SveMed+, and four library databases including Oria, Regina, the British National Bibliography, and the Royal Danish Library. The selection of search terms for each database was guided by the PICO framework. Medical Subject Headings (MeSH) were utilized to identify appropriate keywords and relevant MeSH terms for the searches (Supplemental Appendix A). Supplemental Table 1 presents some specific English keywords employed in alignment with the PICO components.
+
+The inclusion criteria were: Research involving participants diagnosed with ASD, autism, or Asperger's Syndrome, inclusive persons with concurrent visual impairments aged 0 to 100 years, as well as caregivers or educational and residential staff.Studies examining the influence of lighting, color schemes, and contrast variations in interior spaces, focusing on their relationship to behavior (such as spatial navigation and daily activities) as well as user experiences and preferences.Peer-reviewed journal articles published in English, Norwegian, Swedish, or Danish from 1980 onwards, corresponding to autism's formal recognition as a diagnostic category (World Health Organization, 2022).Descriptive, experimental, and observational studies, using both quantitative and qualitative approaches, including self-report surveys or objective measurements.
+
+Research involving participants diagnosed with ASD, autism, or Asperger's Syndrome, inclusive persons with concurrent visual impairments aged 0 to 100 years, as well as caregivers or educational and residential staff.
+
+Studies examining the influence of lighting, color schemes, and contrast variations in interior spaces, focusing on their relationship to behavior (such as spatial navigation and daily activities) as well as user experiences and preferences.
+
+Peer-reviewed journal articles published in English, Norwegian, Swedish, or Danish from 1980 onwards, corresponding to autism's formal recognition as a diagnostic category (World Health Organization, 2022).
+
+Descriptive, experimental, and observational studies, using both quantitative and qualitative approaches, including self-report surveys or objective measurements.
+
+The initial search identified 2814 articles. After removing duplicates, screening process and eligibility evaluation, this systematic review resulted in a total of 11 original articles (Figure 1 and Supplemental Table 2).
+
+Only the results from seven studies with either low or moderate risk of bias (high and moderate quality, Supplemental Table 3) were included in further analysis.
+
+The aim of this study was to systematically review published research on how indoor lighting and color affect persons with ASD, specifically to critically assess the quality, identify relevant lighting and color parameters, and, if possible, to extract measurable values useful for practical application by designers.
+
+This review provided significant insights into the sensitivity of autistic individuals to various lighting conditions. Four of the seven studies meeting quality criteria identified specific lighting attributes, such as intensity, luminance, glare, daylight, flicker, and especially type of light source (fluorescent, incandescent, and LED), as triggers for hypersensitivity. However, a critical limitation across these studies was the lack of precise, objective measurement of lighting parameters. Consequently, it is impossible to determine the exact levels of light intensity or glare that triggered negative reactions. While standard classroom light levels might be inferred, reconstructing the light conditions in residential settings is impractical. The only clearly identified and consistently problematic parameter was fluorescent lighting.
+
+Supplemental material, sj-docx-1-her-10.1177_19375867251373096 for Systematic Literature Review: Indoor Lighting and Color Effects on Persons With ASD by Veronika Zaikina, PhD, Hanne-Mari Schiøtz Thorud, PhD, Susanne Færdi Rustad, MSc, and Helle Kristine Falkenberg, PhD in HERD: Health Environments Research & Design Journal
+
+Supplemental material, sj-docx-2-her-10.1177_19375867251373096 for Systematic Literature Review: Indoor Lighting and Color Effects on Persons With ASD by Veronika Zaikina, PhD, Hanne-Mari Schiøtz Thorud, PhD, Susanne Færdi Rustad, MSc, and Helle Kristine Falkenberg, PhD in HERD: Health Environments Research & Design Journal
