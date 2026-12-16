@@ -14,3 +14,4 @@ search_log_completeness                rc=0 level=advisory
 test_search_log_completeness           rc=0 level=advisory
 test_saturation                        rc=0 level=advisory
 test_scan_contract                     rc=1 level=advisory
+test_run_pipeline_refusals             rc=1 level=advisory
