@@ -1,0 +1,26 @@
+# canonical<TAB>kind (residential|non-residential)<TAB>regex over raw lower-case space names; first match wins
+entry	residential	^entry$
+garage and vehicle space	residential	garage
+laundry and utility room	residential	laundry
+bedroom	residential	^bedroom$
+bathroom	residential	^(bathroom|en-suite)$
+living room	residential	(living room|primary habitable room|residential room)
+kitchen	residential	^kitchen$
+hallway and internal circulation	residential	hallway
+staircase	residential	staircase
+supported residential setting	residential	(assisted living|residential care|supported living)
+education building	non-residential	(education building|classroom|science or specialist)
+healthcare building	non-residential	(healthcare|patient ward|nursing station|imaging or treatment|pharmacy|consult|therapy room|lie-down)
+workplace	non-residential	(workplace|workspace|open-plan office|private office|accessible desk)
+retail and commercial building	non-residential	(retail|service counter or till)
+cultural building	non-residential	(cultural|gallery|library|place of worship)
+hospitality building	non-residential	(hospitality|hotel|restaurant|cafe|break room|pool or leisure)
+transport building	non-residential	(transport|platform or boarding|lifts and escalators)
+assembly space	non-residential	(assembly|auditorium)
+entry or reception	non-residential	(arrival|entry or|main entry|information or wayfinding)
+meeting space	non-residential	(meeting|conference)
+quiet or sensory space	non-residential	(focus or quiet|sensory room)
+waiting area	non-residential	waiting area
+fitting room	non-residential	fitting room
+plant room	non-residential	plant room
+primary occupied space	non-residential	primary occupied space

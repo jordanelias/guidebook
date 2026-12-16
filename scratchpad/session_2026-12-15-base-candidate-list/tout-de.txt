@@ -1,0 +1,476 @@
+# DE | translator: model | date: 2026-12-15
+concept_en | type | jurisdictions | form | alias_type | usage_type | attestation | source_url | locator | notes
+access control point | element | DE,CH,BE,EU | Zutrittskontrollstelle | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+access control reader | element | DE,CH,BE,EU | Zutrittskontrollleser | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+door | element | DE,CH,BE,EU | Tür | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.5, wording "Türen" | retrieved from DE source
+accessible garden | element | DE,CH,BE,EU | barrierefreier Garten | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+seating | element | DE,CH,BE,EU | Sitzgelegenheit | TRANSLATION | colloquial | other_source | https://bfu.ch/sites/assets/Shop/bfu_2.007.01_Treppen.pdf | PDF p.13, wording "Sitzgelegenheit" | retrieved from CH source; usage in DE/BE/EU not checked
+accessible switch | element | DE,CH,BE,EU | barrierefreier Schalter | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+accessible toilet | element | DE,BE,EU | barrierefreie Toilette | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.26, wording "barrierefreie Toiletten" | retrieved from DE source
+accessible toilet | element | CH | rollstuhlgerechte Toilette | SYNONYM | regional_variant | other_source | https://www.bwo.admin.ch/dam/de/sd-web/gvTyU1D-s94Z/gestaltung_von_altersgerechtenwohnbauten.pdf | PDF p.6, wording "rollstuhlgerechte Toilette" | retrieved from CH source
+accessible toilet | element | DE,CH,BE,EU | barrierefreies WC | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] recognised synonym
+acoustic buffer zone | element | DE,CH,BE,EU | akustische Pufferzone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+acoustic ceiling panel | element | DE,CH,BE,EU | Akustik-Deckenplatte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+acoustic door | element | DE,CH,BE,EU | Schallschutztür | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+acoustic paging system | element | DE,CH,BE,EU | akustische Personenrufanlage | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+acoustic partition | element | DE,CH,BE,EU | akustische Trennwand | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+acoustic pod | element | DE,CH,BE,EU | Akustikkabine | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+acoustic sub-division | element | DE,CH,BE,EU | akustische Raumunterteilung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+acoustic wall panel | element | DE,CH,BE,EU | Akustik-Wandpaneel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+acoustic zone | element | DE,CH,BE,EU | Akustikzone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+address numeral | element | DE,CH,BE,EU | Hausnummer | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-2 text, PDF p.52, wording "Hausnummer" | retrieved from DE source
+air filtration | element | DE,CH,BE,EU | Luftfilterung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+air handling unit filter | element | DE,CH,BE,EU | Filter des RLT-Geräts | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+air terminal device | element | DE,CH,BE,EU | Luftdurchlass | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+aisle | element | DE,CH,BE,EU | Gang | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+appliance pedestal | element | DE,CH,BE,EU | Gerätesockel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+audio beacon | element | DE,CH,BE,EU | Audio-Beacon | TRANSLATION | product_name | model_seed |  |  | [UNVERIFIED-TERMS] Bluetooth-beacon style product term
+audio description button | element | DE,CH,BE,EU | Taste für Audiodeskription | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+audio description infrastructure | element | DE,CH,BE,EU | technische Ausstattung für Audiodeskription | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+auditory alert | element | DE,CH,BE,EU | akustisches Warnsignal | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+auracast transmitter | element | DE,CH,BE,EU | Auracast-Sender | TRANSLATION | product_name | model_seed |  |  | [UNVERIFIED-TERMS] 
+automatic door | element | DE,CH,BE,EU | automatische Tür | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.5, wording "Automatische Tür" | retrieved from DE source
+bass trap | element | DE,CH,BE,EU | Bassabsorber | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+bath | element | DE,CH,BE,EU | Badewanne | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.26, wording "Badewanne" | retrieved from DE source
+bathroom pre-heating | element | DE,CH,BE,EU | Vorheizen des Badezimmers | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+beacon navigation | element | DE,CH,BE,EU | Beacon-Navigation | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+bed | element | DE,CH,BE,EU | Bett | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-2 text, PDF p.57, wording "Bett" | retrieved from DE source
+bed-exit sensor | element | DE,CH,BE,EU | Bettausstiegssensor | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+bedside control panel | element | DE,CH,BE,EU | Bedieneinheit am Bett | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+blackout blind | element | DE,CH,BE,EU | Verdunkelungsrollo | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+blind or solar shading | element | DE,CH,BE,EU | Sonnen- und Blendschutz | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+tactile signage | element | DE,CH,BE,EU | taktile Beschilderung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+breakout alcove | element | DE,CH,BE,EU | Rückzugsnische | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+building entrance | element | DE,CH,BE,EU | Gebäudeeingang | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.10, wording "Gebäudeeingänge" | retrieved from DE source
+building management system | element | DE,CH,BE,EU | Gebäudeleittechnik | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+cabinet latch | element | DE,CH,BE,EU | Schrankverschluss | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+cabinet pull | element | DE,CH,BE,EU | Möbelgriff | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+call point | element | DE,CH,BE,EU | Rufstelle | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+call indicator light | element | DE,CH,BE,EU | Rufleuchte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+canopy | element | DE,CH,BE,EU | Vordach | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+visual caption display | element | DE,CH,BE,EU | Untertitelanzeige | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+carpet | element | DE,CH,BE,EU | Teppichboden | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+ceiling hoist | element | DE,CH,BE,EU | Deckenlifter | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+ceiling hoist track | element | DE,CH,BE,EU | Deckenschiene für Lifter | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+chemical fume extraction | element | DE,CH,BE,EU | Absaugung von Chemikaliendämpfen | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+clerestory | element | DE,CH,BE,EU | Obergaden | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+colour-coded wayfinding zone | element | DE,CH,BE,EU | farbcodierte Orientierungszone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+contrast strip at level change | element | DE,CH,BE,EU | Kontraststreifen am Niveauwechsel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+user-operated control | element | DE,CH,BE,EU | Bedienelement | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.6, wording "Bedienelement" | retrieved from DE source
+convex mirror | element | DE,CH,BE,EU | Konvexspiegel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+cooktop | element | DE,CH,BE,EU | Kochfeld | TRANSLATION | colloquial | other_source | https://www.bwo.admin.ch/dam/de/sd-web/gvTyU1D-s94Z/gestaltung_von_altersgerechtenwohnbauten.pdf | PDF p.4, wording "Kochfeld" | retrieved from CH source; usage in DE/BE/EU not checked
+corner cabinet carousel | element | DE,CH,BE,EU | Eckschrank-Karussell | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+corridor | element | DE,BE,EU | Flur | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.7, wording "Flure" | retrieved from DE source
+corridor | element | CH | Korridor | SYNONYM | regional_variant | other_source | https://www.bwo.admin.ch/dam/de/sd-web/gvTyU1D-s94Z/gestaltung_von_altersgerechtenwohnbauten.pdf | PDF p.3, wording "Korridor" | retrieved from CH source
+corridor junction | element | DE,BE,EU | Flurkreuzung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+corridor junction | element | CH | Korridorkreuzung | SYNONYM | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Swiss usage
+countertop | element | DE,CH,BE,EU | Arbeitsplatte | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-2 text, PDF p.58, wording "Arbeitsplatte" | retrieved from DE source
+defensible seating | element | DE,CH,BE,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] sitting place with a protected back and an overview of the room, chosen by people who need to feel safe; no established German building term
+desk | element | DE,CH,BE,EU | Schreibtisch | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+diffuse lighting | element | DE,CH,BE,EU | diffuse Beleuchtung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+dimming control | element | DE,CH,BE,EU | Dimmer | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+dining table | element | DE,CH,BE,EU | Esstisch | TRANSLATION | colloquial | other_source | https://www.bwo.admin.ch/dam/de/sd-web/gvTyU1D-s94Z/gestaltung_von_altersgerechtenwohnbauten.pdf | PDF p.4, wording "Esstisch" | retrieved from CH source; usage in DE/BE/EU not checked
+directional speaker | element | DE,CH,BE,EU | Richtlautsprecher | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+dishwasher | element | DE,BE,EU | Geschirrspüler | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+dishwasher | element | CH | Geschirrspülmaschine | SYNONYM | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Swiss usage
+door closer | element | DE,BE,EU | Türschließer | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.12, wording "Türschließer" | retrieved from DE source
+door closer | element | CH | Türschliesser | SYNONYM | regional_variant | other_source | https://www.bwo.admin.ch/dam/de/sd-web/gvTyU1D-s94Z/gestaltung_von_altersgerechtenwohnbauten.pdf | PDF p.3, wording "Türschliesser" | retrieved from CH source
+door frame | element | DE,CH,BE,EU | Türzarge | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+door hardware | element | DE,CH,BE,EU | Türbeschläge | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+door identification plate | element | DE,CH,BE,EU | Türschild | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+door lock | element | DE,CH,BE,EU | Türschloss | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+door mat | element | DE,BE,EU | Fußmatte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+door mat | element | CH | Fussmatte | SYNONYM | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Swiss usage
+drain | element | DE,CH,BE,EU | Ablauf | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+drain cover | element | DE,CH,BE,EU | Ablaufabdeckung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+drainage channel | element | DE,CH,BE,EU | Entwässerungsrinne | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+duct | element | DE,CH,BE,EU | Lüftungskanal | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+electric vehicle charge point | element | DE,CH,BE,EU | Ladepunkt für Elektrofahrzeuge | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+emergency pull cord | element | DE,CH,BE,EU | Notruf-Zugschalter | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+entrance door | element | DE,CH,BE,EU | Eingangstür | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.10, wording "Eingangstür" | retrieved from DE source
+entrance landing | element | DE,CH,BE,EU | Eingangspodest | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+entrance luminaire | element | DE,CH,BE,EU | Eingangsleuchte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+entrance vestibule | element | DE,CH,BE,EU | Windfang | TRANSLATION | colloquial | other_source | https://www.bwo.admin.ch/dam/de/sd-web/gvTyU1D-s94Z/gestaltung_von_altersgerechtenwohnbauten.pdf | PDF p.3, wording "Windfang" | retrieved from CH source; usage in DE/BE/EU not checked
+entry activation control | element | DE,CH,BE,EU | Türtaster | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+entry atrium | element | DE,CH,BE,EU | Atrium im Eingangsbereich | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+environmental control unit | element | DE,CH,BE,EU | Umfeldsteuerung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+escalator | element | DE,CH,BE,EU | Fahrtreppe | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.10, wording "Fahrtreppe" | retrieved from DE source
+escalator | element | DE,CH,BE,EU | Rolltreppe | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] recognised synonym
+evacuation lift | element | DE,BE,EU | Evakuierungsaufzug | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+evacuation lift | element | CH | Evakuierungslift | SYNONYM | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Swiss usage
+external keypad | element | DE,CH,BE,EU | Außentastatur | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+extract fan | element | DE,CH,BE,EU | Abluftventilator | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+extract ventilation | element | DE,CH,BE,EU | Abluftanlage | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+eye-gaze screen | element | DE,CH,BE,EU | Bildschirm mit Blicksteuerung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+fire alarm panel | element | DE,CH,BE,EU | Brandmeldezentrale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+fire door | element | DE,CH,BE,EU | Brandschutztür | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+fixed storage | element | DE,CH,BE,EU | fest eingebauter Stauraum | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+floating plant room | element | DE,CH,BE,EU | entkoppelter Technikraum | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+floor surface | element | DE,CH,BE,EU | Bodenbelag | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.6, wording "Bodenbeläge" | retrieved from DE source
+flush control | element | DE,CH,BE,EU | Spülauslösung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+focus room | element | DE,CH,BE,EU | Konzentrationsraum | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+fold-down seat | element | DE,CH,BE,EU | Klappsitz | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.29, wording "Klappsitz" | retrieved from DE source
+fold-down shower seat | element | DE,CH,BE,EU | Duschklappsitz | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+fragrance-free zone | element | DE,CH,BE,EU | duftstofffreie Zone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+furniture layout | element | DE,CH,BE,EU | Möblierung | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-2 text, PDF p.57, wording "Möblierung" | retrieved from DE source
+garage door | element | DE,CH,BE,EU | Garagentor | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-2 text, PDF p.41, wording "Garagentor" | retrieved from DE source
+garage interior door | element | DE,CH,BE,EU | Garageninnentür | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+garden path | element | DE,CH,BE,EU | Gartenweg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+gate | element | DE,CH,BE,EU | Tor | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+glazing | element | DE,CH,BE,EU | Verglasung | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.24, wording "Verglasung" | retrieved from DE source
+gradual lighting transition zone | element | DE,CH,BE,EU | Lichtübergangszone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] same form used for lighting transition zone; no separate term for "gradual"
+green wall | element | DE,CH,BE,EU | Wandbegrünung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+handrail | element | DE,CH,BE,EU | Handlauf | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.16, wording "Handläufe" | retrieved from DE source
+hanging rod | element | DE,CH,BE,EU | Kleiderstange | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+haptic communication clear floor zone | element | DE,CH,BE,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] free floor area kept clear for haptic (touch-based) communication with a deafblind person; no established German term
+hard floor strip | element | DE,CH,BE,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] narrow strip of hard floor covering within softer flooring; described as Streifen mit hartem Bodenbelag, not an established term
+heated floor | element | DE,CH,BE,EU | Fußbodenheizung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+heated towel rail | element | DE,CH,BE,EU | Handtuchheizkörper | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+height-adjustable base unit | element | DE,CH,BE,EU | höhenverstellbarer Unterschrank | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+height-adjustable changing bench | element | DE,CH,BE,EU | höhenverstellbare Pflegeliege | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] adult changing bench context (Changing-Places style)
+height-adjustable desk | element | DE,CH,BE,EU | höhenverstellbarer Schreibtisch | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+hepa filtration | element | DE,CH,BE,EU | HEPA-Filterung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+hoist motor unit | element | DE,CH,BE,EU | Antriebseinheit des Lifters | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+horizontal rail or ledge | element | DE,CH,BE,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] horizontal rail or ledge usable for support or leaning; paraphrase: waagerechte Haltestange oder Ablage; no established single term
+hvac system | element | DE,BE,EU | Heizungs-, Lüftungs- und Klimaanlage | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+hvac system | element | CH | HLK-Anlage | SYNONYM | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Swiss usage
+hydrotherapy pool | element | DE,CH,BE,EU | Therapiebecken | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.30, wording "Therapiebecken" | retrieved from DE source
+indirect lighting | element | DE,CH,BE,EU | indirekte Beleuchtung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+individual environmental control | element | DE,CH,BE,EU | individuelle Umfeldsteuerung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+indoor air quality | element | DE,CH,BE,EU | Raumluftqualität | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+interior planting | element | DE,CH,BE,EU | Innenraumbegrünung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+induction cooktop | element | DE,CH,BE,EU | Induktionskochfeld | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+intercom | element | DE,CH,BE,EU | Gegensprechanlage | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.23, wording "Gegensprechanlagen" | retrieved from DE source
+intermediate landing | element | DE,CH,BE,EU | Zwischenpodest | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.9, wording "Zwischenpodeste" | retrieved from DE source
+internal partition | element | DE,CH,BE,EU | Trennwand | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.29, wording "Trennwände" | retrieved from DE source
+interpreter position | element | DE,CH,BE,EU | Dolmetscherplatz | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+intervenor adjacency zone | element | DE,CH,BE,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] zone beside a deafblind person reserved for the intervenor/communication assistant; German uses Taubblindenassistenz for the role, no term for the zone
+kickplate | element | DE,CH,BE,EU | Trittschutzblech | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+kiosk | element | DE,CH,BE,EU | Kiosk | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+landmark | element | DE,CH,BE,EU | Orientierungspunkt | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+laundry appliance | element | DE,CH,BE,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] collective for Waschmaschine and Wäschetrockner; no single established term
+laundry chute | element | DE,CH,BE,EU | Wäscheabwurf | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+level entry | element | DE,CH,BE,EU | stufenloser Zugang | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+lift car | element | DE,BE,EU | Aufzugskabine | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+lift car | element | CH | Liftkabine | SYNONYM | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Swiss usage
+lift control | element | DE,BE,EU | Aufzugssteuerung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+lift control | element | CH | Liftsteuerung | SYNONYM | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Swiss usage
+lift door | element | DE,BE,EU | Aufzugstür | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.15, wording "Aufzugstür" | retrieved from DE source
+lift door | element | CH | Lifttür | SYNONYM | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Swiss usage
+lift shaft | element | DE,BE,EU | Aufzugsschacht | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+lift shaft | element | CH | Liftschacht | SYNONYM | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Swiss usage
+light switch | element | DE,CH,BE,EU | Lichtschalter | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.22, wording "Lichtschalter" | retrieved from DE source
+light well | element | DE,CH,BE,EU | Lichtschacht | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+lighting transition zone | element | DE,CH,BE,EU | Lichtübergangszone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+low surface temperature radiator | element | DE,CH,BE,EU | Heizkörper mit niedriger Oberflächentemperatur | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+lowered counter section | element | DE,CH,BE,EU | abgesenkter Tresenbereich | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+luminaire | element | DE,CH,BE,EU | Leuchte | TRANSLATION | colloquial | other_source | https://bfu.ch/sites/assets/Shop/bfu_2.007.01_Treppen.pdf | PDF p.19, wording "Leuchten" | retrieved from CH source; usage in DE/BE/EU not checked
+luminaire control | element | DE,CH,BE,EU | Leuchtensteuerung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+mechanical plant | element | DE,CH,BE,EU | Haustechnikanlage | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+medication storage | element | DE,CH,BE,EU | Medikamentenaufbewahrung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+memory box | element | DE,CH,BE,EU | Erinnerungsbox | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+menu | element | DE,CH,BE,EU | Speisekarte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+microwave | element | DE,CH,BE,EU | Mikrowellengerät | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+mirror | element | DE,CH,BE,EU | Spiegel | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.28, wording "Spiegel" | retrieved from DE source
+motion-activated night lighting | element | DE,CH,BE,EU | bewegungsgesteuerte Nachtbeleuchtung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+natural lighting | element | DE,CH,BE,EU | Tageslichtbeleuchtung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+noise-absorbing floor | element | DE,CH,BE,EU | schallabsorbierender Bodenbelag | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+nurse call | element | DE,CH,BE,EU | Patientenrufanlage | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+nurse call | element | DE,CH,BE,EU | Schwesternruf | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] recognised synonym
+operable partition | element | DE,CH,BE,EU | mobile Trennwand | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+oven | element | DE,CH,BE,EU | Backofen | TRANSLATION | colloquial | other_source | https://www.bwo.admin.ch/dam/de/sd-web/gvTyU1D-s94Z/gestaltung_von_altersgerechtenwohnbauten.pdf | PDF p.4, wording "Backofen" | retrieved from CH source; usage in DE/BE/EU not checked
+overhead hoist | element | DE,CH,BE,EU | Deckenlifter | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+overnight pathway lighting | element | DE,CH,BE,EU | Nachtorientierungslicht | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+pager charging station | element | DE,CH,BE,EU | Ladestation für Pager | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+panic hardware | element | DE,CH,BE,EU | Panikverschluss | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+passing bay | element | DE,CH,BE,EU | Ausweichstelle | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+peninsular wc | element | DE,CH,BE,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] WC compartment with the toilet pan set free of the wall so it can be approached from both sides; no established German term
+perch stool | element | DE,CH,BE,EU | Stehhilfe | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+personal cooling | element | DE,CH,BE,EU | individuelle Kühlung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+personal listening receiver | element | DE,CH,BE,EU | Hörempfänger | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+personal pager system | element | DE,CH,BE,EU | Personenrufanlage | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+planter | element | DE,CH,BE,EU | Pflanzkübel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+platform lift | element | DE,CH,BE,EU | Plattformaufzug | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+platform lift | element | DE,CH,BE,EU | Hebebühne | SYNONYM | colloquial | other_source | https://bfu.ch/sites/assets/Shop/bfu_2.007.01_Treppen.pdf | PDF p.9, wording "Hebebühne" | retrieved from CH source; usage in DE/BE/EU not checked
+pool hoist | element | DE,CH,BE,EU | Beckenlifter | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+portable floor hoist | element | DE,CH,BE,EU | mobiler Patientenlifter | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+property boundary | element | DE,CH,BE,EU | Grundstücksgrenze | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+proximal stabilisation surface | element | DE,CH,BE,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] support surface (e.g. forearm or trunk rest) that stabilises the body near its centre for fine hand use; no established German term
+public address system | element | DE,CH,BE,EU | Beschallungsanlage | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.26, wording "Beschallungsanlage" | retrieved from DE source
+public address system | element | DE,CH,BE,EU | Lautsprecheranlage | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] recognised synonym
+pull-out drawer | element | DE,CH,BE,EU | Auszugsschublade | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+push-pad | element | DE,CH,BE,EU | Flächentaster | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+queue system | element | DE,CH,BE,EU | Aufrufsystem | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+quiet room | element | DE,CH,BE,EU | Ruheraum | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+quiet zone | element | DE,CH,BE,EU | Ruhezone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+radiant heating panel | element | DE,CH,BE,EU | Strahlungsheizplatte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+ramp | element | DE,CH,BE,EU | Rampe | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.17, wording "Rampe" | retrieved from DE source
+range hood | element | DE,CH,BE,EU | Dunstabzugshaube | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+reception counter | element | DE,CH,BE,EU | Empfangstresen | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+recumbent rest surface | element | DE,CH,BE,EU | Liegefläche | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+refrigerator | element | DE,CH,BE,EU | Kühlschrank | TRANSLATION | colloquial | other_source | https://www.bwo.admin.ch/dam/de/sd-web/gvTyU1D-s94Z/gestaltung_von_altersgerechtenwohnbauten.pdf | PDF p.4, wording "Kühlschrank" | retrieved from CH source; usage in DE/BE/EU not checked
+refuge area | element | DE,CH,BE,EU | brandgesicherter Bereich | TRANSLATION | colloquial | other_source | https://www.wheelchair.ch/fra/auto/images/docs/hindernisfrei_bauen.pdf | section 1.11 (PDF p.2), wording "brandgesicherten Bereich" | retrieved from CH source; usage in DE/BE/EU not checked
+refuge intercom | element | DE,CH,BE,EU | Gegensprechanlage im Rettungsbereich | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+remote captioning network connection | element | DE,CH,BE,EU | Netzwerkanschluss für Live-Untertitelung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+remote door release | element | DE,CH,BE,EU | Fernentriegelung der Tür | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+switch | element | DE,CH,BE,EU | Schalter | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.6, wording "Schalter" | retrieved from DE source
+rooflight | element | DE,CH,BE,EU | Oberlicht | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+safe | element | DE,CH,BE,EU | Tresor | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+scene controller | element | DE,CH,BE,EU | Szenensteuerung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+seated task provision | element | DE,CH,BE,EU | Sitzmöglichkeit für Tätigkeiten im Sitzen | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+seating alcove | element | DE,CH,BE,EU | Sitznische | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+sensory activity zone | element | DE,CH,BE,EU | Zone für sensorische Aktivitäten | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+sensory gradient | element | DE,CH,BE,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] gradual change in sensory stimulation across spaces; no established German term
+sensory retreat | element | DE,CH,BE,EU | sensorischer Rückzugsraum | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+sensory transition buffer | element | DE,CH,BE,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] intermediate space that eases the change between high and low stimulation; no established German term
+sensory-reduced workstation | element | DE,CH,BE,EU | reizreduzierter Arbeitsplatz | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+service counter | element | DE,CH,BE,EU | Service-Schalter | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.24, wording "Service-Schalter" | retrieved from DE source
+shelf | element | DE,CH,BE,EU | Regalboden | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+shelf unit | element | DE,CH,BE,EU | Regal | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+shower | element | DE,CH,BE,EU | Dusche | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-2 text, PDF p.58, wording "Dusche" | retrieved from DE source
+shower control | element | DE,CH,BE,EU | Duscharmatur | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.29, wording "Duscharmatur" | retrieved from DE source
+sign | element | DE,CH,BE,EU | Schild | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.23, wording "Schilder" | retrieved from DE source
+sink | element | DE,BE,EU | Spüle | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-2 text, PDF p.58, wording "Spüle" | retrieved from DE source
+sink | element | CH | Spülbecken | SYNONYM | regional_variant | other_source | https://www.bwo.admin.ch/dam/de/sd-web/gvTyU1D-s94Z/gestaltung_von_altersgerechtenwohnbauten.pdf | PDF p.4, wording "Spülbecken" | retrieved from CH source
+sip-and-puff interface | element | DE,CH,BE,EU | Saug-Blas-Steuerung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+sling | element | DE,CH,BE,EU | Hebetuch | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+smart lock | element | DE,CH,BE,EU | elektronisches Türschloss | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+soap and shampoo dispenser | element | DE,CH,BE,EU | Seifenspender | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.28, wording "Seifenspender" | retrieved from DE source; concept also covers shampoo; source term names soap dispenser only
+solar shading | element | DE,CH,BE,EU | Sonnenschutz | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+sound field system | element | DE,CH,BE,EU | Schallfeldanlage | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+staff contact point | element | DE,CH,BE,EU | Ansprechstelle für Personal | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+stair nosing | element | DE,CH,BE,EU | Stufenvorderkante | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.16, wording "Stufenvorderkante" | retrieved from DE source
+stairlift | element | DE,CH,BE,EU | Treppenlift | TRANSLATION | colloquial | other_source | https://bfu.ch/sites/assets/Shop/bfu_2.007.01_Treppen.pdf | PDF p.4, wording "Treppenlift" | retrieved from CH source; usage in DE/BE/EU not checked
+stairwell pressurisation | element | DE,CH,BE,EU | Rauchschutz-Druckanlage | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+supplemental radiant heating | element | DE,CH,BE,EU | ergänzende Strahlungsheizung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+tactile building map station | element | DE,CH,BE,EU | taktiler Gebäudeplan | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+tactile departure board | element | DE,CH,BE,EU | taktile Abfahrtstafel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+tactile map | element | DE,CH,BE,EU | taktiler Plan | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+tactile model | element | DE,CH,BE,EU | taktiles Modell | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+tactile model | element | DE,CH,BE,EU | Tastmodell | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] recognised synonym
+tactile texture variety | element | DE,CH,BE,EU | Vielfalt taktiler Oberflächen | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+tactile transition strip | element | DE,CH,BE,EU | taktiler Übergangsstreifen | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+tap | element | DE,CH,BE,EU | Armatur | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.27, wording "Armaturen" | retrieved from DE source
+tap | element | DE,CH,BE,EU | Wasserhahn | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] recognised synonym
+task lighting | element | DE,BE,EU | Arbeitsplatzbeleuchtung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+task lighting | element | CH | Arbeitsbeleuchtung | SYNONYM | regional_variant | other_source | https://www.bwo.admin.ch/dam/de/sd-web/gvTyU1D-s94Z/gestaltung_von_altersgerechtenwohnbauten.pdf | PDF p.6, wording "Arbeitsbeleuchtung" | retrieved from CH source
+thermal envelope | element | DE,CH,BE,EU | Gebäudehülle | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+thermal mass | element | DE,CH,BE,EU | Speichermasse | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+thermal zoning | element | DE,CH,BE,EU | thermische Zonierung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+thermostat | element | DE,CH,BE,EU | Thermostat | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+through-floor lift | element | DE,CH,BE,EU | Homelift | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+toilet | element | DE,CH,BE,EU | Toilette | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.28, wording "Toilette" | retrieved from DE source
+toilet | element | DE,CH,BE,EU | WC | SYNONYM | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.21, wording "WC" | retrieved from DE source
+toilet door | element | DE,CH,BE,EU | Toilettentür | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+toilet roll holder | element | DE,CH,BE,EU | Toilettenpapierhalter | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.28, wording "Toilettenpapierhalter" | retrieved from DE source
+toilet seat | element | DE,CH,BE,EU | WC-Sitz | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+towel hook | element | DE,CH,BE,EU | Handtuchhaken | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+transition zone | element | DE,CH,BE,EU | Übergangszone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+tunable white luminaire | element | DE,CH,BE,EU | Tunable-White-Leuchte | TRANSLATION | product_name | model_seed |  |  | [UNVERIFIED-TERMS] 
+uninterruptible power supply | element | DE,CH,BE,EU | unterbrechungsfreie Stromversorgung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+vibrating wake-up alarm | element | DE,CH,BE,EU | Vibrationswecker | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+vibration isolation pad | element | DE,CH,BE,EU | Schwingungsdämpfer | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+vibrotactile floor panel | element | DE,CH,BE,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] floor panel that transmits vibration as a tactile cue; no established German term
+visual intercom | element | DE,CH,BE,EU | Videogegensprechanlage | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+view to nature | element | DE,CH,BE,EU | Ausblick auf die Natur | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+vision panel | element | DE,CH,BE,EU | Sichtfenster | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+visual paging display | element | DE,CH,BE,EU | visuelle Rufanzeige | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+visual schedule board | element | DE,CH,BE,EU | visueller Tagesplan | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+wall surface | element | DE,CH,BE,EU | Wandoberfläche | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+wardrobe | element | DE,CH,BE,EU | Kleiderschrank | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+wardrobe door | element | DE,CH,BE,EU | Kleiderschranktür | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+wardrobe rail | element | DE,CH,BE,EU | Kleiderstange | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+wash basin | element | DE,CH,BE,EU | Waschtisch | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.27, wording "Waschtisch" | retrieved from DE source
+wash basin | element | DE,CH,BE,EU | Handwaschbecken | SYNONYM | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.28, wording "Handwaschbecken" | retrieved from DE source
+water feature | element | DE,CH,BE,EU | Wasserspiel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+wet room | element | DE,CH,BE,EU | Nassraum | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+wheelchair position | element | DE,CH,BE,EU | Rollstuhlplatz | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.25, wording "Rollstuhlplatz" | retrieved from DE source
+window | element | DE,CH,BE,EU | Fenster | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-2 text, PDF p.36, wording "Fenster" | retrieved from DE source
+window operator | element | DE,CH,BE,EU | Fensterantrieb | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+window sill | element | DE,CH,BE,EU | Fensterbank | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+window stay | element | DE,CH,BE,EU | Fensterfeststeller | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+wireless pendant | element | DE,CH,BE,EU | Funk-Notrufsender | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+work surface | element | DE,CH,BE,EU | Arbeitsfläche | TRANSLATION | colloquial | other_source | https://www.bwo.admin.ch/dam/de/sd-web/gvTyU1D-s94Z/gestaltung_von_altersgerechtenwohnbauten.pdf | PDF p.4, wording "Arbeitsfläche" | retrieved from CH source; usage in DE/BE/EU not checked
+workstation | element | DE,CH,BE,EU | Arbeitsplatz | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+zero-threshold shower | element | DE,CH,BE,EU | bodengleiche Dusche | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+clear width | parameter | DE,CH,BE,EU | lichte Breite | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.12, wording "lichte Breite" | retrieved from DE source
+provision proportion | parameter | DE,CH,BE,EU | Anteil | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] generic word; the term for the share of provisions required is not fixed in German usage
+run length | parameter | DE,CH,BE,EU | Lauflänge | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+spacing | parameter | DE,CH,BE,EU | Abstand | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.12, wording "Abstand" | retrieved from DE source
+notice period | parameter | DE,CH,BE,EU | Vorlaufzeit | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+temperature variation over time | parameter | DE,CH,BE,EU | zeitliche Temperaturschwankung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+response time | parameter | DE,CH,BE,EU | Ansprechzeit | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+signal sound level | parameter | DE,CH,BE,EU | Signalpegel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+air temperature | parameter | DE,CH,BE,EU | Lufttemperatur | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+auto-shutoff delay | parameter | DE,CH,BE,EU | Abschaltverzögerung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+backup power duration | parameter | DE,CH,BE,EU | Überbrückungszeit | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+grip diameter | parameter | DE,CH,BE,EU | Griffdurchmesser | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+inclination angle | parameter | DE,CH,BE,EU | Neigungswinkel | TRANSLATION | colloquial | other_source | https://www.bwo.admin.ch/dam/de/sd-web/gvTyU1D-s94Z/gestaltung_von_altersgerechtenwohnbauten.pdf | PDF p.3, wording "Neigungswinkel" | retrieved from CH source; usage in DE/BE/EU not checked
+height above finish floor or ground | parameter | DE,CH,BE,EU | Höhe über Oberkante Fertigfußboden | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+travel distance | parameter | DE,CH,BE,EU | Weglänge | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+clear floor area | parameter | DE,CH,BE,EU | Bewegungsfläche | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.6, wording "Bewegungsfläche" | retrieved from DE source
+clearance | parameter | DE,CH,BE,EU | Freiraum | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-2 text, PDF p.54, wording "Freiraum" | retrieved from DE source
+placement offset | parameter | DE,CH,BE,EU | Versatz | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+depth | parameter | DE,CH,BE,EU | Tiefe | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.12, wording "Tiefe" | retrieved from DE source
+component size | parameter | DE,CH,BE,EU | Bauteilabmessung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+captioning accuracy | parameter | DE,CH,BE,EU | Genauigkeit der Untertitelung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+carbon dioxide concentration | parameter | DE,CH,BE,EU | Kohlendioxidkonzentration | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+carbon dioxide concentration | parameter | DE,CH,BE,EU | CO2-Konzentration | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] recognised synonym
+coverage proportion | parameter | DE,CH,BE,EU | Abdeckungsgrad | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+character height | parameter | DE,CH,BE,EU | Schrifthöhe | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+count | parameter | DE,CH,BE,EU | Anzahl | TRANSLATION | colloquial | other_source | https://www.bwo.admin.ch/dam/de/sd-web/gvTyU1D-s94Z/gestaltung_von_altersgerechtenwohnbauten.pdf | PDF p.6, wording "Anzahl" | retrieved from CH source; usage in DE/BE/EU not checked
+chroma | parameter | DE,CH,BE,EU | Buntheit | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+colour rendering index | parameter | DE,CH,BE,EU | Farbwiedergabeindex | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+level difference | parameter | DE,CH,BE,EU | Höhenunterschied | TRANSLATION | colloquial | other_source | https://bfu.ch/sites/assets/Shop/bfu_2.007.01_Treppen.pdf | PDF p.19, wording "Höhenunterschied" | retrieved from CH source; usage in DE/BE/EU not checked
+level difference | parameter | DE,CH,BE,EU | Niveauunterschied | SYNONYM | colloquial | other_source | https://bfu.ch/sites/assets/Shop/bfu_2.007.01_Treppen.pdf | PDF p.10, wording "Niveauunterschied" | retrieved from CH source; usage in DE/BE/EU not checked
+daylight availability | parameter | DE,CH,BE,EU | Tageslichtverfügbarkeit | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+illuminance | parameter | DE,CH,BE,EU | Beleuchtungsstärke | TRANSLATION | colloquial | other_source | https://www.bwo.admin.ch/dam/de/sd-web/gvTyU1D-s94Z/gestaltung_von_altersgerechtenwohnbauten.pdf | PDF p.6, wording "Beleuchtungsstärke" | retrieved from CH source; usage in DE/BE/EU not checked
+door hold-open time | parameter | DE,CH,BE,EU | Offenhaltezeit | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+door opening time | parameter | DE,CH,BE,EU | Öffnungszeit | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+operating travel | parameter | DE,CH,BE,EU | Betätigungsweg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+duct velocity | parameter | DE,CH,BE,EU | Strömungsgeschwindigkeit im Kanal | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+wait duration | parameter | DE,CH,BE,EU | Wartezeit | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+sight distance | parameter | DE,CH,BE,EU | Sichtweite | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+loop field strength | parameter | DE,CH,BE,EU | Feldstärke der Induktionsschleife | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+filtration efficiency | parameter | DE,CH,BE,EU | Abscheidegrad | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+luminous intensity | parameter | DE,CH,BE,EU | Lichtstärke | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+flash rate | parameter | DE,CH,BE,EU | Blitzfrequenz | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+flicker frequency | parameter | DE,CH,BE,EU | Flimmerfrequenz | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+flicker modulation depth | parameter | DE,CH,BE,EU | Modulationstiefe | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+room area | parameter | DE,CH,BE,EU | Raumfläche | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+surface gradient | parameter | DE,CH,BE,EU | Gefälle | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.9, wording "Gefälle" | retrieved from DE source
+surface temperature | parameter | DE,CH,BE,EU | Oberflächentemperatur | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+frequency response | parameter | DE,CH,BE,EU | Frequenzgang | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+ventilation rate | parameter | DE,CH,BE,EU | Luftwechselrate | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+surface gloss | parameter | DE,CH,BE,EU | Glanzgrad | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+grating gap width | parameter | DE,CH,BE,EU | Spaltbreite des Gitterrosts | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+illuminance ratio | parameter | DE,CH,BE,EU | Beleuchtungsstärkeverhältnis | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+indoor ambient noise level | parameter | DE,CH,BE,EU | Störschallpegel | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.21, wording "Störschallpegel" | retrieved from DE source; DIN term for interfering noise level; Grundgeräuschpegel is a close alternative
+sound insulation rating | parameter | DE,CH,BE,EU | Schalldämmmaß | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+inter-room temperature difference | parameter | DE,CH,BE,EU | Temperaturdifferenz zwischen Räumen | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+light transmission | parameter | DE,CH,BE,EU | Lichttransmissionsgrad | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+load rating | parameter | DE,CH,BE,EU | Tragfähigkeit | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+cable cross-section | parameter | DE,CH,BE,EU | Kabelquerschnitt | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+luminaire cutoff angle | parameter | DE,CH,BE,EU | Abschirmwinkel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+maintenance interval | parameter | DE,CH,BE,EU | Wartungsintervall | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+melanopic illuminance | parameter | DE,CH,BE,EU | melanopische Beleuchtungsstärke | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+luminance contrast | parameter | DE,CH,BE,EU | Leuchtdichtekontrast | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.6, wording "Leuchtdichtekontrast" | retrieved from DE source
+material density | parameter | DE,CH,BE,EU | Dichte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+outlet water temperature | parameter | DE,CH,BE,EU | Auslauftemperatur | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+pattern spatial frequency | parameter | DE,CH,BE,EU | Ortsfrequenz des Musters | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+detection range | parameter | DE,CH,BE,EU | Erfassungsbereich | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+ingress protection rating | parameter | DE,CH,BE,EU | Schutzart (IP-Code) | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+planting density | parameter | DE,CH,BE,EU | Pflanzdichte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+pre-heating lead time | parameter | DE,CH,BE,EU | Vorheizzeit | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+pressure differential | parameter | DE,CH,BE,EU | Druckdifferenz | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+ramp run length | parameter | DE,CH,BE,EU | Rampenlänge | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+rise | parameter | DE,CH,BE,EU | Stufenhöhe | TRANSLATION | colloquial | other_source | https://www.bwo.admin.ch/dam/de/sd-web/gvTyU1D-s94Z/gestaltung_von_altersgerechtenwohnbauten.pdf | PDF p.3, wording "Stufenhöhe" | retrieved from CH source; stair rise; Steigungshöhe is the technical alternative; usage in DE/BE/EU not checked
+operating torque | parameter | DE,CH,BE,EU | Betätigungsmoment | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+signal-to-noise ratio | parameter | DE,CH,BE,EU | Signal-Rausch-Verhältnis | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+size of graphical symbols | parameter | DE,CH,BE,EU | Größe von Piktogrammen | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+slip resistance | parameter | DE,BE,EU | Rutschhemmung | TRANSLATION | colloquial | other_source | https://bfu.ch/sites/assets/Shop/bfu_2.007.01_Treppen.pdf | PDF p.4, wording "Rutschhemmung" | retrieved from CH source
+slip resistance | parameter | CH | Gleitfestigkeit | SYNONYM | regional_variant | other_source | https://bfu.ch/sites/assets/Shop/bfu_2.007.01_Treppen.pdf | PDF p.20, wording "Gleitfestigkeit" | retrieved from CH source
+solar heat gain coefficient | parameter | DE,CH,BE,EU | Gesamtenergiedurchlassgrad (g-Wert) | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+speed | parameter | DE,CH,BE,EU | Geschwindigkeit | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.17, wording "Geschwindigkeit" | retrieved from DE source
+tactile character relief height | parameter | DE,CH,BE,EU | Reliefhöhe der Zeichen | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+tactile dome height | parameter | DE,CH,BE,EU | Noppenhöhe | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+tactile rib height | parameter | DE,CH,BE,EU | Rippenhöhe | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+thermal transmittance | parameter | DE,CH,BE,EU | Wärmedurchgangskoeffizient (U-Wert) | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+thermostat setpoint range | parameter | DE,CH,BE,EU | Sollwertbereich des Thermostats | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+volatile organic compound concentration | parameter | DE,CH,BE,EU | VOC-Konzentration | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+travel time | parameter | DE,CH,BE,EU | Fahrzeit | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+unified glare rating | parameter | DE,CH,BE,EU | UGR-Wert | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+vibration magnitude | parameter | DE,CH,BE,EU | Schwingungsamplitude | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+vibration frequency | parameter | DE,CH,BE,EU | Schwingungsfrequenz | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+window-to-wall ratio | parameter | DE,CH,BE,EU | Fensterflächenanteil | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+engineering discipline coordination | method | DE,CH,BE,EU | Koordination der Fachplanung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+spatial change protocol | method | DE,CH,BE,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] documented procedure for handling changes to the layout of a space; paraphrase: Verfahren bei räumlichen Änderungen
+commissioning and compliance testing | method | DE,CH,BE,EU | Inbetriebnahme und Abnahmeprüfung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+periodic testing and maintenance | method | DE,CH,BE,EU | wiederkehrende Prüfung und Wartung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+attention restoration criteria | method | DE,CH,BE,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] criteria drawn from attention restoration theory (Aufmerksamkeitserholungstheorie); no established term for the criteria set
+fragrance-free policy and compliance | method | DE,CH,BE,EU | Regelung zur Duftstofffreiheit und deren Einhaltung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+cleaning specification preserving surface performance | method | DE,CH,BE,EU | Reinigungsvorgaben zum Erhalt der Oberflächeneigenschaften | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+person-centred practice | method | DE,CH,BE,EU | personenzentrierter Ansatz | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+conflict register | method | DE,CH,BE,EU | Konfliktregister | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+design-stage gate and brief | method | DE,CH,BE,EU | Bedarfsplanung und Planungsfreigabe | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+evacuation and emergency planning | method | DE,CH,BE,EU | Evakuierungs- und Notfallplanung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+specialist consultant engagement | method | DE,CH,BE,EU | Einbindung von Fachberatern | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+occupational therapy assessment | method | DE,BE,EU | ergotherapeutisches Assessment | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+occupational therapy assessment | method | CH | ergotherapeutische Abklärung | SYNONYM | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Swiss usage
+workplace | space | DE,CH,BE,EU | Arbeitsstätte | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.4, wording "Arbeitsstätte" | retrieved from DE source
+hospitality building | space | DE,CH,BE,EU | Beherbergungsstätte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+entry or reception | space | DE,CH,BE,EU | Eingangs- und Empfangsbereich | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+assembly space | space | DE,CH,BE,EU | Versammlungsraum | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+supported residential setting | space | DE,CH,BE,EU | betreute Wohnform | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+bathroom | space | DE,CH,BE,EU | Badezimmer | TRANSLATION | colloquial | other_source | https://www.bwo.admin.ch/dam/de/sd-web/gvTyU1D-s94Z/gestaltung_von_altersgerechtenwohnbauten.pdf | PDF p.6, wording "Badezimmer" | retrieved from CH source; usage in DE/BE/EU not checked
+bedroom | space | DE,CH,BE,EU | Schlafzimmer | TRANSLATION | colloquial | other_source | https://www.wheelchair.ch/fra/auto/images/docs/hindernisfrei_bauen.pdf | section 2.5.6 (PDF p.4), wording "Schlafzimmer" | retrieved from CH source; usage in DE/BE/EU not checked
+education building | space | DE,CH,BE,EU | Bildungsgebäude | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+meeting space | space | DE,CH,BE,EU | Besprechungsraum | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+healthcare building | space | DE,CH,BE,EU | Gebäude des Gesundheitswesens | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+cultural building | space | DE,CH,BE,EU | Kulturbau | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+entry | space | DE,CH,BE,EU | Eingang | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.24, wording "Eingang" | retrieved from DE source
+fitting room | space | DE,CH,BE,EU | Umkleidekabine | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.30, wording "Umkleidekabine" | retrieved from DE source
+quiet or sensory space | space | DE,CH,BE,EU | Ruhe- und Rückzugsraum | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+garage and vehicle space | space | DE,CH,BE,EU | Garage und Stellplatz | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+hallway and internal circulation | space | DE,CH,BE,EU | Flure und sonstige Verkehrsflächen | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.10, wording "Flure und sonstige Verkehrsflächen" | retrieved from DE source
+kitchen | space | DE,CH,BE,EU | Küche | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-2 text, PDF p.58, wording "Küche" | retrieved from DE source
+transport building | space | DE,CH,BE,EU | Verkehrsgebäude | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+living room | space | DE,CH,BE,EU | Wohnzimmer | TRANSLATION | colloquial | other_source | https://www.wheelchair.ch/fra/auto/images/docs/hindernisfrei_bauen.pdf | section 2.4 (PDF p.3), wording "Wohnzimmer" | retrieved from CH source; usage in DE/BE/EU not checked
+retail and commercial building | space | DE,CH,BE,EU | Geschäfts- und Handelsgebäude | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+plant room | space | DE,CH,BE,EU | Technikraum | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+primary occupied space | space | DE,CH,BE,EU | Aufenthaltsraum | TRANSLATION | colloquial | other_source | https://www.bwo.admin.ch/dam/de/sd-web/gvTyU1D-s94Z/gestaltung_von_altersgerechtenwohnbauten.pdf | PDF p.6, wording "Aufenthaltsraum" | retrieved from CH source; usage in DE/BE/EU not checked
+staircase | space | DE,CH,BE,EU | Treppenhaus | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.16, wording "Treppenhäuser" | retrieved from DE source
+waiting area | space | DE,CH,BE,EU | Wartebereich | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+stair | element | DE,CH,BE,EU | Treppe | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.16, wording "Treppe" | retrieved from DE source
+step | element | DE,CH,BE,EU | Stufe | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.16, wording "Stufe" | retrieved from DE source
+kerb ramp | element | DE,BE,EU | Bordsteinabsenkung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+kerb ramp | element | CH | abgesenkter Randstein | SYNONYM | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Swiss usage
+accessible route | element | DE,BE,EU | barrierefreier Weg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+accessible route | element | CH | hindernisfreier Weg | SYNONYM | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Swiss usage
+pedestrian crossing | element | DE,BE,EU | Fußgängerüberweg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+pedestrian crossing | element | CH | Fussgängerstreifen | SYNONYM | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] Swiss usage
+paved surface | element | DE,CH,BE,EU | befestigte Fläche | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+bollard | element | DE,CH,BE,EU | Poller | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+protruding object | element | DE,CH,BE,EU | hineinragendes Bauteil | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+passenger drop-off zone | element | DE,CH,BE,EU | Haltebereich zum Ein- und Aussteigen | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+parking access aisle | element | DE,CH,BE,EU | Bewegungsfläche neben dem Stellplatz | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+ticket or payment machine | element | DE,CH,BE,EU | Kassenautomat | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+ticket or payment machine | element | DE,CH,BE,EU | Fahrkartenautomat | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] recognised synonym
+revolving door | element | DE,CH,BE,EU | Karusselltür | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.11, wording "Karusselltür" | retrieved from DE source
+power-assisted door operator | element | DE,CH,BE,EU | Türantrieb | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+door viewer | element | DE,CH,BE,EU | Türspion | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+escalator and moving walkway | element | DE,CH,BE,EU | Fahrtreppe und Fahrsteig | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.10, wording "Fahrtreppen und geneigte Fahrsteige" | retrieved from DE source; DIN heading reads: Fahrtreppen und geneigte Fahrsteige (plural)
+wheelchair space in assembly seating | element | DE,CH,BE,EU | Rollstuhlplatz | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.25, wording "Rollstuhlplatz" | retrieved from DE source
+stage and platform access | element | DE,CH,BE,EU | Bühnenzugang | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+drinking fountain | element | DE,CH,BE,EU | Trinkbrunnen | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+vending machine | element | DE,CH,BE,EU | Verkaufsautomat | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+power outlet | element | DE,CH,BE,EU | Steckdose | TRANSLATION | colloquial | other_source | https://www.bwo.admin.ch/dam/de/sd-web/gvTyU1D-s94Z/gestaltung_von_altersgerechtenwohnbauten.pdf | PDF p.6, wording "Steckdose" | retrieved from CH source; usage in DE/BE/EU not checked
+emergency lighting | element | DE,BE,EU | Sicherheitsbeleuchtung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+emergency lighting | element | CH | Notbeleuchtung | SYNONYM | regional_variant | other_source | https://bfu.ch/sites/assets/Shop/bfu_2.007.01_Treppen.pdf | PDF p.14, wording "Notbeleuchtung" | retrieved from CH source
+emergency exit signage | element | DE,CH,BE,EU | Rettungszeichen | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.24, wording "Rettungszeichen" | retrieved from DE source
+evacuation chair | element | DE,CH,BE,EU | Evakuierungsstuhl | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+fire exit route | element | DE,BE,EU | Rettungsweg | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.24, wording "Rettungsweg" | retrieved from DE source
+fire exit route | element | CH | Fluchtweg | SYNONYM | regional_variant | other_source | https://bfu.ch/sites/assets/Shop/bfu_2.007.01_Treppen.pdf | PDF p.9, wording "Fluchtweg" | retrieved from CH source
+hand dryer and towel dispenser | element | DE,CH,BE,EU | Handtrockner und Papierhandtuchspender | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.28, wording "Papierhandtuchspender" | retrieved from DE source
+baby change table | element | DE,CH,BE,EU | Wickeltisch | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+changing room bench | element | DE,CH,BE,EU | Umkleidebank | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+shower seat | element | DE,CH,BE,EU | Duschsitz | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.29, wording "Duschsitz" | retrieved from DE source
+glass manifestation | element | DE,CH,BE,EU | Sicherheitsmarkierung | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.11, wording "Sicherheitsmarkierung" | retrieved from DE source
+directory board | element | DE,CH,BE,EU | Übersichtstafel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+direction sign | element | DE,CH,BE,EU | Wegweiser | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+infrared listening system | element | DE,CH,BE,EU | Infrarot-Höranlage | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+FM listening system | element | DE,CH,BE,EU | FM-Höranlage | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+emergency voice communication | element | DE,CH,BE,EU | Notrufanlage | TRANSLATION | code_term | instrument | https://www.bauministerium.bayern.de/assets/stmi/buw/baurechtundtechnik/planungsgrundlagen_barrierefreies_bauen.pdf | DIN 18040-1 text, PDF p.23, wording "Notrufanlage" | retrieved from DE source
+text relay and video relay point | element | DE,CH,BE,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] service point connecting deaf or speech-impaired users to telephone relay by text or video; relay service not an established term for a built point
+balcony threshold | element | DE,CH,BE,EU | Balkontürschwelle | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+mailbox and parcel locker | element | DE,CH,BE,EU | Briefkasten und Paketfach | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+protrusion | parameter | DE,CH,BE,EU | Vorsprung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+crossing time | parameter | DE,CH,BE,EU | Querungszeit | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+walking speed | parameter | DE,CH,BE,EU | Gehgeschwindigkeit | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+surface firmness and stability | parameter | DE,CH,BE,EU | Festigkeit und Stabilität der Oberfläche | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+stair flight length | parameter | DE,CH,BE,EU | Länge des Treppenlaufs | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+co-design with disabled people | method | DE,CH,BE,EU | Co-Design mit Menschen mit Behinderungen | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+wayfinding walk-through audit | method | DE,CH,BE,EU | Begehung zur Überprüfung der Orientierung | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] 
+toilet | element | EU | Toiletten und Sanitäreinrichtungen | SYNONYM | code_term | instrument | https://gesetze.legal/eu/rl_2019_882_eu/anhang_iii | Anhang III Buchstabe h | text of Directive (EU) 2019/882 as shown on a third-party mirror, not the official EUR-Lex page
+entry | space | EU | Eingang | SYNONYM | code_term | instrument | https://gesetze.legal/eu/rl_2019_882_eu/anhang_iii | Anhang III Buchstabe c | Directive (EU) 2019/882 text via third-party mirror; phrase there is Nutzung von Eingängen
+fire exit route | element | EU | Fluchtweg | SYNONYM | code_term | instrument | https://gesetze.legal/eu/rl_2019_882_eu/anhang_iii | Anhang III Buchstabe i | Directive (EU) 2019/882 text via third-party mirror; phrase there is Ausgängen, Fluchtwegen und Notfallkonzepten

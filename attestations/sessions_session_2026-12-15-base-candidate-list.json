@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "session": "session_2026-12-15-base-candidate-list",
+  "artifact": "sessions/session_2026-12-15-base-candidate-list.md",
+  "doctrine_sha": "2518e1b",
+  "rules_in_scope": [
+    "adherence-logging-and-attestation"
+  ],
+  "per_rule_status": {
+    "adherence-logging-and-attestation": {
+      "status": "FIRED",
+      "evidence_path": "attestations/sessions_session_2026-12-15-base-candidate-list.json",
+      "reason": "One attestation for this one record."
+    }
+  },
+  "deviations": [],
+  "bias_direction": "Toward folding parameters to a coarse grain and toward trusting translators' sourced claims after a string-level re-check; both could hide distinctions the owner wants kept. Folds are listed so each can be reversed.",
+  "independent_reviewer_counterclaim": "No antagonist pass was run. A reviewer could hold that a stem match against a cited page does not verify a translation, and that provisions carrying prior-version answers should have been withheld rather than marked.",
+  "verdict": "CLEAN"
+}

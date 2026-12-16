@@ -441,19 +441,39 @@ def ledger_entry_names(heading: str, token: str) -> bool:
     `US-CA` or `USA`, and a code is not found inside a longer word. Case-sensitive: codes
     are upper case. A heading found other than once names nothing (False).
     """
+    body = _ledger_entry_body(heading)
+    return body is not None and _names_token("\n".join(body), token)
+
+
+def ledger_quote_line_names(heading: str, *tokens: str) -> bool:
+    """Does ONE quoted line (`> `, the owner's own words) of the ledger entry under `## <heading>` name every one of
+    `tokens` as a whole token (ledger_entry_names's rule)? An owner's table puts a code in a group on one line
+    (`> P1, Core<TAB>US, UK, ...`); an entry that names a code in one place and a group in another, or only in the
+    recorder's readings, places nothing. A heading found other than once names nothing (False)."""
+    body = _ledger_entry_body(heading)
+    return body is not None and any(
+        l.startswith(">") and all(_names_token(l, t) for t in tokens) for l in body)
+
+
+def _names_token(text: str, token: str) -> bool:
+    return re.search(r"(?<![A-Za-z0-9-])%s(?![A-Za-z0-9-])" % re.escape(token), text) is not None
+
+
+def _ledger_entry_body(heading: str):
+    """The lines of the ledger entry under `## <heading>` (to the next `## `), or None unless the heading is found
+    exactly once."""
     want = normalise_quote_text(heading)
     lines = LEDGER_PATH.read_text(encoding="utf-8").splitlines()
     starts = [i for i, l in enumerate(lines)
               if l.startswith("## ") and normalise_quote_text(l[3:]) == want]
     if len(starts) != 1:
-        return False
+        return None
     body = []
     for l in lines[starts[0] + 1:]:
         if l.startswith("## "):
             break
         body.append(l)
-    return re.search(r"(?<![A-Za-z0-9-])%s(?![A-Za-z0-9-])" % re.escape(token),
-                     "\n".join(body)) is not None
+    return body
 
 
 def require_ledger_quote_once(quote: str, subject: str, hint: str = "") -> None:

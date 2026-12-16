@@ -1,0 +1,503 @@
+SRC v10pre:L1805
+EL | memory box | wayfinding
+SP | residential room | residential
+SP | private office | non-residential
+PAR | memory box size | length | memory box
+PAR | Height Above Finish Floor or Ground =TERM-099 | length | memory box
+PAR | LRV contrast =TERM-011 | luminous_reflectance | memory box
+PRV | placement beside room entrance door frame | memory box
+PRV | illumination | memory box
+PRV | occupant personal objects displayed | memory box
+PRV | plain contrasting backing | memory box
+PRV | non-reflective glass | memory box
+NOTE | skipped: Applicable Groups line (population statement), here and in every item below
+NOTE | skipped: purpose statement (room identification independent of room number or signage); backing contrast best-practice versus code-minimum remark and its CON/C cross-reference
+NOTE | memory box size holds both dimensions of the shadow box; mounting height is a position, kept as the existing height-above-floor parameter
+
+SRC v10pre:L1847
+EL | corridor junction | circulation
+EL | convex mirror | circulation
+EL | vision panel | circulation
+PRV | no blind right-angle corner | circulation route =TERM-048
+PRV | splayed corner at junction | corridor junction
+PRV | convex mirror at corner | corridor junction
+PRV | vision-panel corner | corridor junction
+PAR | convex mirror diameter | length | convex mirror
+PRV | mirror positioned for sightline along each leg | convex mirror
+PAR | sightline approach distance | length | convex mirror
+PRV | safety glazing | vision panel
+PRV | obscure glazing where privacy required | vision panel
+NOTE | glazing class and any standard named for it skipped (class and standard reference are values)
+NOTE | description line on where the treatment applies (all corridor junctions on primary accessible routes) recorded as the PRV on circulation route
+
+SRC v10pre:L1881
+EL | pictogram signage =TERM-019 | wayfinding
+EL | tactile signage | wayfinding
+PRV | pictogram with single word | pictogram signage =TERM-019
+PRV | no multi-line text | pictogram signage =TERM-019
+PRV | no symbol-dense information panel | pictogram signage =TERM-019
+PRV | pictogram above or left of word | pictogram signage =TERM-019
+PRV | sentence case | pictogram signage =TERM-019
+PRV | consistent typeface | pictogram signage =TERM-019
+PRV | rounded sans-serif typeface | pictogram signage =TERM-019
+PAR | visual character height =TERM-098 | length | pictogram signage =TERM-019
+PAR | size of graphical symbols =TERM-105 | length | pictogram signage =TERM-019
+PAR | LRV contrast =TERM-011 | luminous_reflectance | pictogram signage =TERM-019
+PRV | sign panel contrasting with adjacent wall | pictogram signage =TERM-019
+PRV | braille equivalent at directional and room identification signs | tactile signage
+PAR | Height Above Finish Floor or Ground =TERM-099 | length | tactile signage
+PAR | tactile character relief height =TERM-106 | length | tactile signage
+PRV | tactile raised lettering | tactile signage
+NOTE | skipped: example typefaces (Arial, Frutiger); viewing distance paired with character height is a condition, not a second parameter; evidence citations
+NOTE | interpretation: contrast is stated for text against panel and for panel against wall; both recorded under the one contrast parameter with the second as a PRV
+
+SRC v10pre:L1934
+EL | furniture layout | wayfinding
+PRV | consistent furniture arrangement | furniture layout
+PRV | permanent or semi-permanent arrangement | furniture layout
+MTH | furniture rearrangement consultation with primary users
+MTH | furniture rearrangement notification to users
+PAR | rearrangement notice period | time | furniture layout
+MTH | furniture position marking on floor plan maintained by facilities management
+PRV | no ad-hoc event furniture in wayfinding corridor | circulation route =TERM-048
+NOTE | skipped: statement on which populations and care or specialist environments the item applies to
+
+SRC v10pre:L1967
+EL | vision panel | circulation
+EL | internal partition | circulation
+SP | meeting room | non-residential
+SP | consulting room | non-residential
+PAR | vision panel size | length | vision panel
+PAR | Height Above Finish Floor or Ground =TERM-099 | length | vision panel
+PRV | full-height glazed alternative where privacy not required | internal partition
+PRV | safety glazing | vision panel
+PRV | obscure glazing where privacy required | vision panel
+PRV | sightline from seated position to corridor approach | vision panel
+PRV | vision panel at corridor and meeting room partition | internal partition
+NOTE | skipped: glazing class and standard reference; DeafSpace principle remark (rationale)
+
+SRC v10pre:L2021
+EL | accessible garden | NEW:outdoor
+EL | garden path | circulation
+EL | rest point seating =TERM-052 | circulation
+EL | ramp =TERM-089 | circulation
+PRV | secured perimeter with no unsupervised exit | accessible garden
+PRV | loop path without dead ends | garden path
+PRV | hard surface throughout | garden path
+PAR | slip resistance | NEW:coefficient | garden path
+PAR | seating interval | length | rest point seating =TERM-052
+PAR | seat height | length | rest point seating =TERM-052
+PRV | armrests | rest point seating =TERM-052
+PRV | covered seating option | rest point seating =TERM-052
+PRV | planting within reach of path | accessible garden
+PRV | non-toxic planting | accessible garden
+PRV | planting without thorns | accessible garden
+PAR | shade coverage | NEW:percentage | garden path
+PRV | continuous shade over path | garden path
+PRV | level or ramped entry | accessible garden
+PAR | ramp gradient =TERM-001 | gradient | ramp =TERM-089
+NOTE | skipped: heat-intolerance rationale, statement that no standard specifies shade coverage, gap and evidence tag
+NOTE | the dead-end rule is cross-referenced to another item as a dementia principle; recorded here as stated
+
+SRC v10pre:L2074
+EL | accessible lift =TERM-014 | circulation
+EL | lift car | circulation
+EL | lift door | circulation
+EL | lift control | hardware
+PRV | service to all occupied floors | accessible lift =TERM-014
+PAR | lift car size | length | lift car
+PAR | door width =TERM-021 | length | lift door
+PAR | door open time | time | lift door
+PRV | adjustable door open time | lift door
+PAR | Height Above Finish Floor or Ground =TERM-099 | length | lift control
+PAR | push pad size | length | lift control
+PRV | braille and tactile numerals | lift control
+PRV | audible floor announcement | accessible lift =TERM-014
+PRV | visual floor display | accessible lift =TERM-014
+PRV | visual floor indicator outside lift at every floor | accessible lift =TERM-014
+NOTE | skipped: cross-reference to bariatric-accessible routes (reference text missing); parenthetical on temporal accessibility
+
+SRC v10pre:L2129
+EL | platform lift | circulation
+PAR | platform size | length | platform lift
+PAR | travel distance | length | platform lift
+PAR | speed | NEW:speed | platform lift
+PRV | safety enclosure | platform lift
+PRV | use only where a full passenger lift cannot be provided | platform lift
+NOTE | skipped: preference statement relative to the accessible lift and cross-reference; listed building and structural constraint are conditions
+
+SRC v10pre:L2176
+EL | ramp =TERM-089 | circulation
+EL | intermediate landing =TERM-092 | circulation
+EL | handrail | hardware
+PAR | ramp gradient =TERM-001 | gradient | ramp =TERM-089
+PAR | ramp run length =TERM-091 | length | ramp =TERM-089
+PRV | intermediate landing between ramp runs | ramp =TERM-089
+PAR | landing size | length | intermediate landing =TERM-092
+PRV | handrail on both sides of ramp | ramp =TERM-089
+PRV | continuous handrail | handrail
+PAR | Height Above Finish Floor or Ground =TERM-099 | length | handrail
+PAR | handrail extension length | length | handrail
+PAR | slip resistance | NEW:coefficient | ramp =TERM-089
+PRV | non-slip aggregate or profiled surface | ramp =TERM-089
+NOTE | interpretation: source says rest platform; mapped to the existing intermediate landing term
+NOTE | skipped: energy-expenditure and fatigue rationale
+
+SRC v10pre:L2225
+EL | accessible parking =TERM-027 | circulation
+PAR | parking bay width | length | accessible parking =TERM-027
+PRV | location closest to accessible entry | accessible parking =TERM-027
+PAR | distance to entry | length | accessible parking =TERM-027
+PAR | surface gradient | gradient | accessible parking =TERM-027
+PAR | slip resistance | NEW:coefficient | accessible parking =TERM-027
+PRV | weather protection over bay | accessible parking =TERM-027
+PAR | accessible parking proportion | NEW:percentage | accessible parking =TERM-027
+PRV | International Symbol of Access marking | accessible parking =TERM-027
+PRV | tactile indicator at bay boundary | accessible parking =TERM-027
+NOTE | standard-width and wider-bay variants both recorded under the one bay width parameter; local code remark skipped
+
+SRC v10pre:L2279
+EL | entrance canopy | circulation
+PAR | canopy size | length | entrance canopy
+PAR | canopy height | length | entrance canopy
+PAR | acoustic absorption =TERM-049 | NEW:coefficient | entrance canopy
+PRV | acoustic-absorbent canopy soffit | entrance canopy
+PAR | surface gradient | gradient | entrance canopy
+PRV | drainage to perimeter without central drain | entrance canopy
+PAR | illuminance | NEW:illuminance | entrance canopy
+PRV | night-activated lighting | entrance canopy
+NOTE | skipped: noise and speech-intelligibility rationale, evidence citation and single-source flag
+NOTE | interpretation: absorption coefficient mapped to existing acoustic absorption term; no description line in source
+
+SRC v10pre:L2323
+EL | level entry | circulation
+EL | level threshold =TERM-022 | circulation
+EL | ramp =TERM-089 | circulation
+EL | door mat | circulation
+PRV | no stepped entry at accessible entrance | level entry
+PRV | single level entry flush with finished floor | level entry
+PAR | threshold height | length | level threshold =TERM-022
+PRV | ramped approach where site requires raised threshold | level entry
+PAR | ramp gradient =TERM-001 | gradient | ramp =TERM-089
+PRV | door mat flush with floor | door mat
+PRV | recessed mat well | door mat
+PAR | level area size inside entry | length | level entry
+PRV | provision for future level approach in new residential building | level entry
+NOTE | DAR is not expanded in the text lines read; PRV worded from the sentence
+NOTE | skipped: reduced-barrier variant remark and its evidence note; tolerance claim
+
+SRC v10pre:L2377
+EL | floor surface | circulation
+PAR | slip resistance | NEW:coefficient | floor surface
+MTH | pendulum slip resistance test
+MTH | cleaning regime that preserves slip resistance specified in cleaning contract
+MTH | post-occupancy slip resistance re-test
+PRV | slip-resistant floor throughout circulation and entry | floor surface
+NOTE | wet and dry conditions, climate class and location list (external approaches, entry vestibules, bathrooms, kitchens, ramps) are conditions on one parameter, not separate parameters
+NOTE | skipped: standard and tier governance remarks; guidance-source attributions
+
+SRC v10pre:L2434
+EL | corridor | circulation
+EL | passing bay | circulation
+EL | kickplate | hardware
+EL | contrast strip at level change | wayfinding
+PAR | corridor width =TERM-002 | length | corridor
+PAR | passing bay size | length | passing bay
+PAR | passing bay interval | length | passing bay
+PRV | passing bay where continuous clear width not achievable | corridor
+PRV | no furniture, equipment or signage projecting into corridor | corridor
+PRV | kickplate on wheelchair routes | kickplate
+PAR | Height Above Finish Floor or Ground =TERM-099 | length | kickplate
+PRV | full-width contrast strip at level changes | contrast strip at level change
+PAR | LRV contrast =TERM-011 | luminous_reflectance | contrast strip at level change
+PAR | contrast strip depth | length | contrast strip at level change
+PRV | acoustic treatment of wide corridors | corridor
+NOTE | skipped: code-minimum comparison, evidence and cross-references; the description sentence on a wider-route variant is cut in the source
+NOTE | interpretation: level changes listed (ramp terminations, threshold strips, door sills); acoustic remark is a hazard statement, worded as a PRV
+
+SRC v10pre:L2487
+EL | tactile walking surface indicator =TERM-010 | wayfinding
+PRV | domed profile at stair heads, platform edges, road crossings and escalator heads | tactile walking surface indicator =TERM-010
+PRV | bar profile for directional guidance on primary accessible routes | tactile walking surface indicator =TERM-010
+PAR | tactile dome height =TERM-103 | length | tactile walking surface indicator =TERM-010
+PAR | tactile rib height =TERM-102 | length | tactile walking surface indicator =TERM-010
+PAR | LRV contrast =TERM-011 | luminous_reflectance | tactile walking surface indicator =TERM-010
+PRV | durable slip-resistant material suited to climate zone | tactile walking surface indicator =TERM-010
+PRV | same colour as adjacent floor in dementia environments | tactile walking surface indicator =TERM-010
+PRV | tactile hazard cue at stair head | tactile walking surface indicator =TERM-010
+NOTE | interpretation: profile height stated once for the indicator; recorded as dome height and rib height. A separate reduced dome height for dementia environments is a condition on the same parameter
+NOTE | skipped: stair-descent fall-risk and riser-irregularity evidence (implies a riser variation quantity, not recorded); handrail cross-reference; standard reference; colour evidence tag
+
+SRC v10pre:L2560
+EL | rest point seating =TERM-052 | circulation
+PAR | seating interval | length | rest point seating =TERM-052
+PAR | seat height | length | rest point seating =TERM-052
+PRV | armrests on both sides | rest point seating =TERM-052
+NOTE | source lines contain only a jurisdiction comparison table (interval, seat height, armrests columns) and a divergence remark; the canonical specification it points to is not in these lines. Jurisdiction rows, standard names and comparison remarks skipped
+
+SRC v10pre:L2584
+EL | automatic door | hardware
+PRV | automatic operation on all primary route doors | automatic door
+PAR | operating force =TERM-005 | force | automatic door
+PAR | hold-open time | time | automatic door
+PRV | hold-open time adjustable from accessible control | automatic door
+PAR | door opening time | time | automatic door
+PRV | slow-open profile | automatic door
+PRV | presence detection on both sides of door | automatic door
+PRV | proximity sensor or motion-triggered activation as primary mechanism | automatic door
+PRV | push plate not the only trigger | automatic door
+PAR | sensor detection range | length | automatic door
+PRV | threshold-level sensor activation, not floor-level sensor alone | automatic door
+PRV | voice control as secondary activation | automatic door
+PAR | reverberation time =TERM-007 | time | automatic door
+NOTE | skipped: jurisdiction and tier governance remarks; SCI evidence and clinical-consensus remarks; manual operation fallback is the same force parameter
+NOTE | interpretation: reverberation time is stated as a room requirement for reliable voice activation; attached to the door only because no element is named
+
+SRC v10pre:L2636
+EL | Changing Places toilet =TERM-058 | bathroom
+EL | height-adjustable changing bench | bathroom
+EL | overhead hoist | bathroom
+EL | peninsular WC | bathroom
+EL | wash basin | bathroom
+EL | emergency pull cord | communication
+SP | transport hub | non-residential
+SP | supported living residence | residential
+SP | residential care home | residential
+PAR | floor area | NEW:area | Changing Places toilet =TERM-058
+PAR | ceiling height | length | Changing Places toilet =TERM-058
+PAR | bench size | length | height-adjustable changing bench
+PAR | Height Above Finish Floor or Ground =TERM-099 | length | height-adjustable changing bench, peninsular WC, wash basin
+PAR | load rating | force | height-adjustable changing bench, overhead hoist
+PRV | height-adjustable bench | height-adjustable changing bench
+PRV | wall-mounted fold-flat or fixed bench | height-adjustable changing bench
+PRV | anti-slip wipe-clean bench surface | height-adjustable changing bench
+PRV | continuous ceiling track covering bench, WC transfer position and door arc | overhead hoist
+MTH | hoist commissioning load test before occupation
+MTH | structural engineer coordination for ceiling reinforcement
+PAR | clear space beside WC | length | peninsular WC
+PRV | clear space on both sides of WC | peninsular WC
+PRV | bilateral grab bars | peninsular WC
+PAR | clear floor zone size | length | Changing Places toilet =TERM-058
+PRV | clear floor zone outside parked hoist footprint | Changing Places toilet =TERM-058
+PAR | carer circulation width | length | Changing Places toilet =TERM-058
+PRV | carer circulation route around bench, WC and door | Changing Places toilet =TERM-058
+PRV | lever-operated basin tap | wash basin
+PRV | knee clearance beneath basin | wash basin
+PRV | basin reachable from hoist-user position without detaching hoist | wash basin
+PAR | slip resistance | NEW:coefficient | Changing Places toilet =TERM-058
+PRV | non-porous floor surface | Changing Places toilet =TERM-058
+PRV | emergency pull cord at floor level and standard height | emergency pull cord
+PRV | vibrotactile alert integration where occupants are DeafBlind | Changing Places toilet =TERM-058
+PRV | location within accessible travel circuit | Changing Places toilet =TERM-058
+PRV | not routed through gendered-access facility | Changing Places toilet =TERM-058
+PRV | not requiring lift access where level-access alternative exists | Changing Places toilet =TERM-058
+NOTE | skipped: design-stage lock remark; evidence basis, markers, citations; retrofit cost and cost multiplier remarks; cross-references to grab bars, wet room, nurse call, vibrotactile alert and structural engineer
+NOTE | interpretation: typology list gave retail threshold area (a value, dropped); the hoist, bench and WC are elements inside the facility
+NOTE | the section's own Specification heading is empty in the dump; the lines were read from the original file
+
+SRC v10pre:L2712
+EL | sensory gradient | sensory
+PRV | sensory load decreasing from entry to occupied space | sensory gradient
+PRV | no abrupt step-change in sensory load | sensory gradient
+PAR | noise criterion | sound_level | sensory gradient
+PAR | colour chroma | NEW:chroma | sensory gradient
+PAR | illuminance | NEW:illuminance | sensory gradient
+PAR | step change in noise criterion between zones | sound_level | sensory gradient
+PRV | restorative element at each transition | sensory gradient
+NOTE | zones (entry, transition, primary occupied) carry separate figures; zone is a condition on one parameter each. Muted palette is the descriptive form of the chroma parameter
+NOTE | skipped: cross-references to biophilic items
+
+SRC v10pre:L2786
+EL | fragrance-free zone | sensory
+MTH | fragrance-free policy =TERM-085
+PRV | no scent diffusers, aerosol air fresheners or strongly scented candles | fragrance-free zone
+MTH | fragrance-free cleaning product specification in cleaning contract
+PRV | no scent injection at air handling units | fragrance-free zone
+PRV | policy signage at entry | fragrance-free zone
+MTH | fragrance-free compliance audit
+NOTE | skipped: description restatement of the above and the sensory-sensitive and CFS/ME space designation (population remark)
+
+SRC v10pre:L2826
+EL | sensory room =TERM-012 | sensory
+EL | transition zone | sensory
+PAR | transition zone depth | length | transition zone
+PAR | noise criterion | sound_level | transition zone
+PAR | illuminance | NEW:illuminance | transition zone
+PRV | graduated zone between sensory room and general circulation | transition zone
+PRV | seating in transition zone | transition zone
+PRV | no high-contrast or high-stimulation element near sensory room exit | sensory room =TERM-012
+PAR | exclusion distance from sensory room exit | length | sensory room =TERM-012
+NOTE | skipped: cross-reference to the sensory room item; quiet room is named in the description as an alternative origin space (not recorded as a space)
+NOTE | muted palette is the descriptive form of low chroma; not recorded as a separate term
+
+SRC v10pre:L2865
+EL | indoor air quality | NEW:air_quality
+EL | indoor planting | NEW:air_quality
+EL | air handling unit filter | NEW:air_quality
+PAR | filter efficiency rating | NEW:rating | air handling unit filter
+PAR | fresh air supply rate | NEW:airflow | indoor air quality
+PAR | total VOC concentration | NEW:concentration | indoor air quality
+PRV | low-VOC finishes, adhesives, sealants, flooring, ceilings and furniture | indoor air quality
+MTH | low-fragrance low-VOC cleaning product specification
+PRV | no aerosol sprays during occupied hours | indoor air quality
+PAR | temperature drift rate | NEW:temperature | thermal comfort =TERM-063
+PAR | inter-room temperature differential | NEW:temperature | thermal comfort =TERM-063
+PAR | ambient temperature | NEW:temperature | thermal comfort =TERM-063
+MTH | air quality test at practical completion and after occupation, documented in building log
+PRV | no electronic, passive or HVAC-integrated fragrance diffusion | indoor air quality
+PRV | low-VOC low-pollen planting, no strongly scented flowering plants | indoor planting
+NOTE | skipped: item-history remark (added in a prior version), cross-references, population and PTSD remarks, test-method standard
+NOTE | interpretation: zone and entry-vestibule temperature differences both mapped to inter-room temperature differential; fresh-air figures differ by occupant group, a condition
+
+SRC v10pre:L2946
+EL | seated task provision | NEW:service_point
+EL | service counter | NEW:service_point
+EL | kiosk | NEW:service_point
+EL | workstation | NEW:service_point
+EL | queue system | NEW:service_point
+EL | waiting seating | circulation
+SP | waiting area | non-residential
+PRV | every primary task achievable without sustained standing | seated task provision
+PAR | standing duration limit | time | seated task provision
+PRV | seated transaction at lowered counter section | service counter
+PAR | Height Above Finish Floor or Ground =TERM-099 | length | service counter, kiosk, workstation
+PRV | seating within queue area | queue system
+PRV | take-a-number or digital queue as alternative to standing | queue system
+PRV | kiosk interaction elements within reach range | kiosk
+PAR | knee clearance | length | kiosk
+PRV | seating or perching support at kiosk | kiosk
+PRV | height-adjustable or seated-height workstation | workstation
+PRV | seated waiting in all waiting areas, no standing-only option | waiting seating
+PAR | accessible seating ratio | NEW:ratio | waiting seating
+PRV | seated task provisions not visually distinct from standard provisions | seated task provision
+NOTE | item title says content moved to another item; lines still present here and recorded
+NOTE | skipped: cross-references to the lowered counter and other items; dignity and non-clinical-aesthetics rationale
+
+SRC v10pre:L3026
+MTH | fragrance-free policy =TERM-085
+EL | indoor air quality | NEW:air_quality
+EL | indoor planting | NEW:air_quality
+PRV | no fragrance diffusers in occupied spaces | indoor air quality
+MTH | low-fragrance low-VOC cleaning product specification
+PRV | no aerosol sprays during occupied hours | indoor air quality
+MTH | written fragrance-free policy embedded in FM brief, occupancy agreements, staff handbook and cleaning specification
+MTH | fragrance-free policy scope covering occupants, staff, contractors and cleaning operatives
+PRV | low-VOC low-pollen planting, no strongly scented flowering plants | indoor planting
+MTH | post-installation VOC clearance hold point before occupancy
+PAR | total VOC concentration | NEW:concentration | indoor air quality
+NOTE | skipped: design-stage remark, evidence markers, reference tags, statement that no architectural intervention substitutes for the policy
+NOTE | interpretation: source calls the policy an operational requirement, not a design element, so it is MTH
+
+SRC v10pre:L3061
+EL | thermal zoning | thermal
+EL | thermostat | thermal
+EL | radiant heating panel | thermal
+EL | HVAC system | thermal
+EL | building management system | thermal
+EL | glazing | thermal
+EL | door hardware | hardware
+EL | handrail | hardware
+EL | grab bar =TERM-008 | bathroom
+EL | accessible bathroom =TERM-009 | bathroom
+EL | low surface temperature radiator | thermal
+EL | heated towel rail | thermal
+EL | overhead hoist | bathroom
+PAR | ambient temperature | NEW:temperature | thermal zoning
+PAR | inter-room temperature differential | NEW:temperature | thermal zoning
+PRV | individually controllable room thermostat | thermostat
+PAR | thermostat control range | NEW:temperature | thermostat
+PRV | individual supplemental radiant heating at fixed seating positions | radiant heating panel
+PRV | wall-mounted or portable radiant panel | radiant heating panel
+PAR | radiant panel output temperature | NEW:temperature | radiant heating panel
+PRV | insulated coating | grab bar =TERM-008, handrail, door hardware
+PRV | passive cooling where mechanical cooling is absent | thermal zoning
+PAR | solar heat gain coefficient | NEW:coefficient | glazing
+PRV | radiant panel clear of hoist track path | radiant heating panel
+PRV | radiant heating preferred over forced air | HVAC system
+PAR | noise criterion | sound_level | HVAC system
+PRV | afternoon ambient temperature reduction by building management schedule | building management system
+PAR | afternoon temperature reduction | NEW:temperature | building management system
+PRV | building management schedule configurable by occupant or care team | building management system
+PRV | bathroom pre-heating by timer or presence sensor | accessible bathroom =TERM-009
+PAR | pre-heating lead time | time | accessible bathroom =TERM-009
+PAR | surface temperature | NEW:temperature | low surface temperature radiator, heated towel rail
+PRV | insulated pipework | low surface temperature radiator
+NOTE | skipped: quantified-threshold evidence bullets, jurisdiction comparison table, retrofit penalty, design-stage remark, population-conflict resolution text, evidence and CON connection lines, draft-required remarks
+NOTE | interpretation: ambient, differential and surface temperatures are one parameter each; population, climate and building type (care, residential, tropical) are conditions; unpopulated placeholders ignored
+NOTE | interpretation: bathroom pre-heating target temperature mapped to ambient temperature; heating-system terms (HVAC system, radiant panel) are elements so that temperature parameters attach somewhere
+
+SRC v10pre:L3134
+EL | thermal envelope | thermal
+EL | thermal mass | thermal
+EL | HVAC system | thermal
+EL | entry vestibule | thermal
+EL | accessible door | circulation
+PAR | thermal transmittance | NEW:coefficient | thermal envelope
+PAR | daily temperature swing | NEW:temperature | thermal mass
+PRV | exposed thermal mass in slab or wall | thermal mass
+PAR | HVAC response time | time | HVAC system
+PRV | entry vestibule as thermal buffer at primary accessible entrances | entry vestibule
+PAR | vestibule depth | length | entry vestibule
+PRV | inner and outer vestibule doors accessible | entry vestibule
+PRV | level threshold at both vestibule doors | entry vestibule
+PRV | lighting continuous through vestibule | entry vestibule
+PRV | entrance rest seating within or immediately after vestibule | entry vestibule
+MTH | vestibule coordination items shown on same drawing set at schematic design
+MTH | fragrance-free policy =TERM-085
+MTH | fragrance-free policy document in FM brief, cleaning contract and occupancy agreement
+MTH | staff instruction on no personal fragrance, stated at recruitment and induction
+MTH | fragrance-free cleaning specification for whole building
+MTH | contractor fragrance-free requirement in site induction and works specification
+MTH | visitor fragrance-free guidance and signage at entries
+MTH | fragrance policy compliance audit with recorded actions
+MTH | fragrance-free policy review
+NOTE | the last Description line and seven Specifications lines of this item belong to a whole-building fragrance-free policy, not to thermal transition; source has run two items together. Recorded here under this locator, not interpreted
+NOTE | skipped: climate threshold on vestibule; retrofit penalty, design-stage remark, cross-reference to thermal-mass acoustic coordination, placeholder text, evidence and CON lines, DAR thermal-bridge note
+NOTE | audit frequency, response period and review interval are values and omitted; accessible-door and level-entry coordination refer to other items by label, reworded without codes
+
+SRC v10pre:L3203
+EL | defensible seating | sensory
+SP | waiting area | non-residential
+PRV | back-to-wall seating with sightline to room entries | defensible seating
+PAR | defensible seating proportion | NEW:percentage | defensible seating
+PRV | no seating with back to open or unobserved space | defensible seating
+PRV | multiple sightline options without requesting special seating | defensible seating
+PRV | co-located with general seating, not segregated | defensible seating
+NOTE | description mentions communal spaces besides waiting areas; recorded as the same element
+
+SRC v10pre:L3244
+EL | seating | circulation
+PAR | seat height | length | seating
+PAR | number of seating types | NEW:count | seating
+PRV | multiple seating types co-located in every primary seating area | seating
+PRV | standard chair with armrests | seating
+PRV | higher chair or stool with footrest available | seating
+PRV | soft padded lower chair | seating
+PRV | upholstered options | seating
+PRV | no disabled-seating label | seating
+NOTE | the three types are given as height bands under one seat height parameter; type-specific features recorded as PRV
+
+SRC v10pre:L3283
+EL | grab bar =TERM-008 | bathroom
+EL | toilet | bathroom
+EL | shower | bathroom
+PRV | bilateral horizontal bars either side of WC centre line | grab bar =TERM-008
+PAR | Height Above Finish Floor or Ground =TERM-099 | length | grab bar =TERM-008
+PRV | angled bar at cistern wall | grab bar =TERM-008
+PAR | bar diameter | length | grab bar =TERM-008
+PRV | circular or oval bar section | grab bar =TERM-008
+PAR | load rating | force | grab bar =TERM-008
+PRV | structural blocking behind each bar position | grab bar =TERM-008
+PAR | blocking size | length | grab bar =TERM-008
+PAR | wall clearance | length | grab bar =TERM-008
+PAR | LRV contrast =TERM-011 | luminous_reflectance | grab bar =TERM-008
+PRV | fold-down horizontal bar in shower | grab bar =TERM-008
+PRV | vertical entry bar in shower | grab bar =TERM-008
+PRV | insulated coating where chronic-pain occupants are primary | grab bar =TERM-008
+PRV | additional horizontal bar at standing grip height | grab bar =TERM-008
+PRV | satin or brushed finish in wet areas | grab bar =TERM-008
+MTH | occupational therapy assessment of lower bar position
+NOTE | skipped: evidence, surface-traction test details, price remark, retrofit cost note, key citations, jurisdiction comparison table and divergence remark, load-rating adequacy flag against a named standard, cross-references, population-specific rationale
+NOTE | interpretation: Mode P / Mode S are source terms for positioning (median and assessed positions); not recorded as terms. Contrast is stated against wall and floor, kept under the one contrast parameter
+NOTE | DeafBlind dual-function paragraph (bars as tactile wayfinding landmarks with consistent positioning across all bathrooms) recorded as PRV below
+PRV | consistent bilateral bar positioning across all bathrooms | grab bar =TERM-008

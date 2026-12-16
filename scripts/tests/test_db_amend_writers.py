@@ -726,15 +726,15 @@ try:
                f"rc={r.returncode},{r2.returncode} {r.stderr[-200:]!r}")
         r = run_cli("log-search", "--results-found", "1", "--slug", plain, "--language", "EN", "--query-text", "fixture zero-yield",
                     "--engine", "manual", "--depth-method", "scoping", "--prior-expectation", "none",
-                    "--results-found", "0", "--absence-class", "genuine_absence", "--session", S)
+                    "--results-found", "0", "--absence-class", "query_shape_failure", "--session", S)
         r2 = run_cli("log-search", "--results-found", "1", "--slug", plain, "--language", "EN", "--query-text", "fixture found",
                      "--engine", "manual", "--depth-method", "scoping", "--prior-expectation", "some",
-                     "--results-found", "3", "--absence-class", "genuine_absence", "--session", S)
+                     "--results-found", "3", "--absence-class", "query_shape_failure", "--session", S)
         record("S13", "log-search --absence-class lands on a zero-yield search and is refused on one that "
                "found something",
                r.returncode == 0 and r2.returncode == 1 and q(
                    "SELECT COUNT(*) FROM search_executions WHERE query_text='fixture zero-yield' "
-                   "AND absence_class='genuine_absence'")[0][0] == 1,
+                   "AND absence_class='query_shape_failure'")[0][0] == 1,
                f"rc={r.returncode},{r2.returncode} {r.stderr[-200:]!r} {r2.stderr[-200:]!r}")
         # S14: only a `finding` extraction can carry the harm flag (the CHECK and the writer agree).
         con = sqlite3.connect(DB)
@@ -3189,12 +3189,19 @@ try:
                    "db.add_jurisdiction)", False, "absent in this tree")
     else:
         DECL0 = dbcore.declared_jurisdictions()
+        # The two probe codes are pairs of lang_jur_map that base_jurisdictions does not hold. Every pair the live map
+        # names is now admitted (2026-12-15), so the fixture writes its own two, in its own copy only: codes of the
+        # country shape that no row holds, each paired with a language the map holds (lang_jur_map has no foreign key).
+        _fx = sqlite3.connect(DB)
+        _lang24 = _fx.execute("SELECT min(language) FROM lang_jur_map").fetchone()[0]
+        for _c in [a + b for a in "QXZ" for b in "ABCDEFGHIJKLMNOPQRSTUVWXYZ" if a + b not in DECL0][:2]:
+            _fx.execute("INSERT OR IGNORE INTO lang_jur_map (language, jurisdiction, role) VALUES (?, ?, 'SECONDARY')",
+                        (_lang24, _c))
+        _fx.commit()
         MAP24 = sorted({j for (j,) in q("SELECT DISTINCT jurisdiction FROM lang_jur_map")})
         UNHELD = [j for j in MAP24 if j not in DECL0]
         ADM, OTHER = (UNHELD + [None, None])[:2]
-        # The two probe codes must be OWED (scope_status NULL) for coverage to list them unreachable. The live map
-        # scopes every unheld pair out (2026-12-02), so the fixture re-owes the two it uses, in its own copy only.
-        _fx = sqlite3.connect(DB)
+        # The two probe codes must be OWED (scope_status NULL) for coverage to list them unreachable.
         _fx.execute("UPDATE lang_jur_map SET scope_status=NULL WHERE jurisdiction IN (?,?)", (ADM, OTHER))
         _fx.commit()
         _fx.close()
@@ -3230,8 +3237,10 @@ try:
         FIXL = pathlib.Path(TMP) / "ledger-t024.md"
         # Every row the live table already holds with a pointer keeps its heading in the fixture ledger, naming
         # its code, so a real admission never reads as an unanswered pointer (derived, never listed).
-        REAL_ADM = "".join(f"## {ref}\n{code}\n\n" for code, ref in q(
-            "SELECT jurisdiction_code, admission_ref FROM base_jurisdictions WHERE admission_ref IS NOT NULL"))
+        # One entry per heading naming all its codes: one owner entry admits several (2026-12-14 (sixth) admits 17).
+        REAL_ADM = "".join(f"## {ref}\n{codes}\n\n" for ref, codes in q(
+            "SELECT admission_ref, group_concat(jurisdiction_code, ' ') FROM base_jurisdictions "
+            "WHERE admission_ref IS NOT NULL GROUP BY admission_ref"))
         FIXL.write_text(
             f"## {H_OK}\nThe owner admits {ADM}, {SUB24} and {HELD24}, and the fixture codes "
             f"{DASHED} {META}-T024 {ADM}-T024.\n\n## {H_NONAME}\nNothing about jurisdictions.\n\n"

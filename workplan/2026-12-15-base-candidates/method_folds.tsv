@@ -1,0 +1,15 @@
+# canonical<TAB>regex over raw lower-case method names; first match wins
+fragrance-free policy and compliance	(fragrance|cleaning product|low-voc)
+cleaning specification preserving surface performance	(cleaning regime|cleaning specification)
+post-occupancy evaluation	^post-occupancy evaluation$
+spatial change protocol	(spatial change|furniture|tactile walkthrough|tactile building map update)
+occupational therapy assessment	(occupational therapy|clinical temperature|predicted mean vote|thermal comfort assessment)
+specialist consultant engagement	(deafblind specialist|deafblind design advisory|specialist review of tactile map)
+evacuation and emergency planning	(evacuation|personal emergency|life-safety|refuge)
+person-centred practice	(communication passport|consistent staff approach|staff awareness|reasonable adjustment|focus room booking)
+conflict register	(conflict register|conflict scope)
+commissioning and compliance testing	(commissioning|certificate of conformity|compliance certificate|compliance confirmation|ready-for-occupancy|post-installation|pendulum slip|noise measurement|air quality test|manufacturer structural certification|load test|visual fire alarm flash rate)
+periodic testing and maintenance	(monthly test|servicing|re-test|battery and signal|anti-vibration mount|blocking load-bearing|photographic record|operations and maintenance|planting maintenance|hearing loop performance test|temperature test)
+engineering discipline coordination	(engineering coordination|engineer coordination|acoustic brief|acoustic consultant|acoustic targets|simultaneous issue|joint resolution|parallel specification|single authoritative|integrated thermal|coordinated design|mechanical brief|structural accessibility provisions|acoustic adjacency)
+design-stage gate and brief	(consultant brief|design gate|schematic checklist|drawing confirmation|risk register|value engineering|vestibule coordination|engineering dependency|stage sequencing|flagging of items|design for adaptability|technical design)
+attention restoration criteria	attention restoration

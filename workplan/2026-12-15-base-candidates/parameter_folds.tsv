@@ -1,0 +1,100 @@
+# canonical<TAB>kind<TAB>existing term (or -)<TAB>regex over the raw lower-case names; first matching row wins. One home for every parameter fold.
+corridor width	length	TERM-002	^corridor width$
+door width	length	TERM-021	^door width$
+ramp gradient	gradient	TERM-001	^ramp gradient$
+ramp run length	length	TERM-091	^ramp run length$
+rise	length	TERM-095	^rise$
+turning circle	length	TERM-003	^turning circle$
+operating force	force	TERM-005	^operating force$
+reverberation time	time	TERM-007	^reverberation time$
+indoor ambient noise level	sound_level	TERM-096	^(indoor ambient noise level|noise criterion|step change in noise criterion between zones|noise level step between adjacent zones)$
+acoustic absorption	NEW:coefficient	TERM-049	^(acoustic absorption|noise reduction coefficient)$
+speech intelligibility	NEW:index	TERM-050	^speech intelligibility$
+LRV contrast	luminous_reflectance	TERM-011	^(lrv contrast|light reflectance value)$
+colour temperature	colour_temperature	TERM-024	^colour temperature$
+character height	length	TERM-100	^character height$
+visual character height	length	TERM-098	^visual character height$
+size of graphical symbols	length	TERM-105	^size of graphical symbols$
+tactile rib height	length	TERM-102	^(tactile rib height|tactile guide line profile height)$
+tactile dome height	length	TERM-103	^tactile dome height$
+tactile character relief height	length	TERM-106	^tactile character relief height$
+height above finish floor or ground	length	TERM-099	^(height above finish floor or ground|counter height|desk height range|seat height|bed height|sill height|work surface height|mounting height|mounting height range|canopy height|ceiling height|drum opening height)$
+level difference	length	TERM-090	^(level difference|threshold height|transition strip height|nosing flushness|countertop perimeter lip height)$
+clear width	length	-	(access path width|^bay width|parking bay width|lowered counter section width|drainage channel width|transfer zone width|carer circulation width|^seat width|hard floor strip width|tactile guide line width|stripe width|seating alcove width)
+depth	length	-	(buffer zone depth|cavity depth|drawer depth|lobby depth|vestibule depth|shelf depth|transition zone depth|sensor zone depth|^recess depth|seating alcove recess depth|plain flooring depth|contrast strip depth|warning strip depth|^seat depth|nosing depth|floor void depth|tread depth|pile depth|pile height|stud depth|panel thickness|plasterboard thickness)
+clearance	length	-	(clear space beside|knee clearance|knuckle clearance|latch-side clearance|^wall clearance|grab bar wall clearance|forward reach clearance|hoist base clearance|lateral communication clearance|blocking extent|^clearance$)
+clear floor area	NEW:area	-	(clear floor space|clear floor zone size|level area size|landing size|platform size|lift car|lift shaft|lift zone|bench size|rest surface size|tactile map field size|shower clear area|passing bay size|canopy size|blocking size|vibrotactile panel area)
+room area	NEW:area	-	^(room area|floor area|open-plan zone area)$
+cable cross-section	NEW:area	-	loop cable cross-section
+grip diameter	length	-	(^bar diameter|grab bar diameter|handrail diameter|lever grip diameter)
+component size	length	-	(button size|push pad size|push-pad diameter|display size|memory box size|vision panel size|convex mirror diameter|pull inside dimension|conduit diameter|plant height)
+travel distance	length	-	(bedroom-to-bathroom|bedroom-to-toilet|distance to accessible bathroom|distance to entry|distance from sensory room to accessible toilet|^travel distance|station distance from principal|waiting seating distance|seat distance from lowered)
+placement offset	length	-	(switch distance from feature|luminaire control distance|bracing surface distance|drain distance|exclusion distance|planter setback|distance between parallel hard surfaces|reach distance from bed|sip-and-puff distance|eye-gaze screen distance|motion detection approach)
+sight distance	length	-	(landmark visibility distance|sightline approach distance|viewing distance|face-to-face communication distance)
+detection range	length	-	(sensor detection range|pendant range)
+spacing	length	TERM-101	^(dome spacing|rest seating interval|seating interval|passing bay interval|bracing rail interval|restorative element interval|acoustic low-point spacing)$
+run length	length	-	(acoustic lining length|duct lining length|hoist track run length|counter section length|dead-end corridor length|transition zone length|handrail extension)
+operating travel	length	-	(handle throw|drawer extension|seat arm extension)
+grating gap width	length	-	grating gap width
+protrusion	length	-	^protrusion
+vibration magnitude	NEW:acceleration	-	(vibration amplitude|vibration velocity|weighted rms vibration)
+vibration frequency	NEW:frequency	-	vibration frequency
+inclination angle	NEW:angle	-	(bed head elevation angle|recline angle|seat tilt angle|tactile map tilt angle|bevel angle)
+luminaire cutoff angle	NEW:angle	-	luminaire cutoff angle
+surface gradient	gradient	-	(floor slope|surface gradient)
+pattern spatial frequency	NEW:spatial_frequency	-	pattern spatial frequency
+ingress protection rating	NEW:rating	-	water ingress protection
+slip resistance	NEW:coefficient	-	slip resistance
+load rating	NEW:load	-	(load rating|seat load rating|structural load rating|structural floor loading)
+operating torque	NEW:torque	-	rotational torque
+response time	time	-	(response time|alert latency|caption lag|hvac response time)
+door opening time	time	-	(door opening time|door opening travel time)
+door hold-open time	time	-	(hold-open time|door open time)
+maintenance interval	time	-	(maintenance interval|map update interval|tactile map update interval|maintenance contract duration)
+notice period	time	-	(advance notice period|rearrangement notice period)
+backup power duration	time	-	(backup battery duration|battery backup duration|uninterruptible power endurance)
+wait duration	time	-	(expected queue wait|standing duration limit)
+travel time	time	-	^travel time$
+pre-heating lead time	time	-	pre-heating lead time
+auto-shutoff delay	time	-	auto-shutoff delay
+signal sound level	sound_level	-	(alert sound level|announcement level above ambient|sound pressure level|water feature sound level|ambient natural sound level|equipment noise level)
+sound insulation rating	NEW:index	-	(sound transmission class|speech privacy index|insertion loss|vibration isolation insertion loss)
+frequency response	NEW:frequency	-	frequency response
+signal-to-noise ratio	NEW:ratio	-	signal-to-noise ratio
+loop field strength	NEW:field_strength	-	(loop field strength|^field strength|loop spill)
+illuminance	NEW:illuminance	-	^(illuminance|dimming range)$
+illuminance ratio	NEW:ratio	-	illuminance ratio
+luminance contrast	NEW:ratio	-	michelson contrast
+colour rendering index	NEW:index	-	(colour rendering index|saturated red colour rendering)
+melanopic illuminance	NEW:illuminance	-	melanopic
+flicker frequency	NEW:frequency	-	flicker frequency
+flicker modulation depth	NEW:percentage	-	(flicker modulation depth|flicker percentage|flicker index|stroboscopic visibility)
+flash rate	NEW:frequency	-	flash rate
+luminous intensity	NEW:luminous_intensity	-	(luminous intensity|flash intensity)
+unified glare rating	NEW:index	-	unified glare rating
+daylight availability	NEW:ratio	-	(daylight factor|spatial daylight autonomy)
+surface gloss	NEW:index	-	(^gloss$|surface gloss)
+chroma	NEW:index	-	(^chroma$|colour chroma)
+light transmission	NEW:percentage	-	light transmission
+window-to-wall ratio	NEW:ratio	-	window-to-wall ratio
+solar heat gain coefficient	NEW:coefficient	-	solar heat gain coefficient
+thermal transmittance	NEW:coefficient	-	thermal transmittance
+air temperature	NEW:temperature	-	(ambient temperature|temperature limit)
+thermostat setpoint range	NEW:temperature	-	thermostat
+inter-room temperature difference	NEW:temperature	-	inter-room temperature
+temperature variation over time	NEW:temperature	-	(daily temperature swing|diurnal internal|internal surface temperature variation|afternoon temperature reduction|temperature drift)
+surface temperature	NEW:temperature	-	(floor surface temperature|^surface temperature|radiant panel output)
+outlet water temperature	NEW:temperature	-	outlet water temperature
+ventilation rate	NEW:airflow	-	(ventilation rate|fresh air supply)
+duct velocity	NEW:speed	-	duct velocity
+pressure differential	NEW:pressure	-	pressure differential
+carbon dioxide concentration	NEW:concentration	-	carbon dioxide
+volatile organic compound concentration	NEW:concentration	-	(volatile organic|total voc)
+filtration efficiency	NEW:index	-	(filter efficiency|filtration efficiency)
+material density	NEW:density	-	mineral wool quilt density
+planting density	NEW:ratio	-	planting density
+speed	NEW:speed	-	^speed$
+coverage proportion	NEW:percentage	-	(ceiling coverage|ceiling panel coverage|shade coverage)
+provision proportion	NEW:percentage	-	(proportion|provision ratio|seating ratio|parking proportion)
+captioning accuracy	NEW:percentage	-	captioning accuracy
+count	NEW:count	-	(choices per junction|number of|route decisions|seat count|stripe count)

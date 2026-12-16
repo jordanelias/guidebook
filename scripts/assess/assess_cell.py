@@ -2488,7 +2488,7 @@ def main():
             gid = next_gap_id(conn)
             cols = ("gap_id", "category", "priority", "status", "description", "created_at",
                     "created_by_session", "updated_at", "updated_by_session") + tuple(c for c, _ in keyed)
-            gvals = (gid, "EG", "P2", "OPEN", desc, STAMP, SESSION, STAMP, SESSION) + tuple(v for _, v in keyed)
+            gvals = (gid, db.RESEARCH_GAP_CATEGORY, "P2", "OPEN", desc, STAMP, SESSION, STAMP, SESSION) + tuple(v for _, v in keyed)
             conn.execute(f"INSERT INTO gaps ({', '.join(cols)}) VALUES ({','.join('?' * len(cols))})", gvals)
             sql_lines.append(f"INSERT INTO gaps ({', '.join(cols)}) VALUES (" +
                              ", ".join(q(v) for v in gvals) + ");")

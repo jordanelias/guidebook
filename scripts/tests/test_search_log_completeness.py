@@ -20,6 +20,9 @@ old hook, E01 is red: the old hook writes no line for a WebSearch payload, so th
 NOTHING-IN-SCOPE where E01 requires a FAIL. Against the first version of the audit (cea5ec1),
 D01 (a dead witness read as a quiet session), F04 (a remedy that omitted --backfill 1 and let a
 post-hoc prior pass as a prior) and P05 (a PASS silent on the engines it cannot witness) are red.
+Against the audit before 2026-12-15 (DESIGN.md 6.1 ranks 3 and 4), O01-O03 (no plan witnessed before
+the search), K01-K03 and E03 (a connector search line not read as a search) and P05 (rows no search
+line matches, by engine) are red; O04-O06 guard the plan rule against over-reach and pass on both.
 """
 import json
 import os
@@ -95,6 +98,18 @@ def bash(command, tool=True):
     return rec
 
 
+def plan(query, prior=True):
+    """The Bash ledger line of the plan: `log-search --dry-run` carrying the prior (DESIGN.md §2.2 G1)."""
+    return bash("python3 scripts/db.py log-search --dry-run --language EN --engine web "
+                + ('--prior-expectation "expect two national codes" ' if prior else "")
+                + f'--query-text "{query}" --session {S}')
+
+
+def cs(query, tool="mcp__PubMed__search_articles"):
+    """A connector search ledger line, as the hook writes one (rank 4)."""
+    return {"ts": "2026-10-01T00:00:03Z", "tool": tool, "query": query, "session_id": "SID"}
+
+
 if not AUDIT.exists():
     print(f"  [✗] AUDIT MISSING: {AUDIT}")
     print("EXAMINED: 0 assertion(s)")
@@ -145,7 +160,8 @@ try:
     # ── P: the passing shape ─────────────────────────────────────────────────
     log_search("Ramp  Gradient TEK17   Norway")                    # equal after the fold
     log_search("site:dibk.no kerb ramp 1:15 max gradient regulation")  # contains the next
-    two = ledger("all-logged", [ws("ramp gradient TEK17 Norway"),
+    two = ledger("all-logged", [plan("Ramp  Gradient TEK17   Norway"), ws("ramp gradient TEK17 Norway"),
+                                plan("site:dibk.no kerb ramp 1:15 max gradient regulation"),
                                 ws("kerb ramp 1:15 max gradient")])
     rc, out = audit(two)
     record("P01", "every query logged (equal after casefold/whitespace, or contained) PASSes",
@@ -169,21 +185,70 @@ try:
     record("D01", "web rows logged + a Bash-only ledger: REPORTED, still NOTHING-IN-SCOPE",
            rc == 0 and "VERDICT: NOTHING-IN-SCOPE" in out
            and "2 web search row(s) logged" in out and "may not have fired" in out, out)
+    _v = next((l for l in out.splitlines() if l.startswith("VERDICT:")), "")
+    record("D03", "...and its verdict counts the logged searches whose plan no ledger line let it check (a curl or "
+           "fetch search is never read as planned; 2026-12-15 adversarial pass, finding 7)",
+           "3 logged search(es) held to the plan rule had no ledger line" in _v and "NOT checked" in _v, _v)
     rc, out = audit(TMP / "does-not-exist.jsonl")
     record("D02", "an absent ledger raises no dead-witness line (it already says 'absent')",
            rc == 0 and "absent" in out and "may not have fired" not in out, out)
 
     rc, out = audit(two)
-    record("P05", "a PASS names the engines no WebSearch/WebFetch line can witness",
-           rc == 0 and "VERDICT: PASS" in out and "Witnessed: WebSearch and WebFetch only" in out
-           and "engine(s) consensus" in out, out)
+    record("P05", "a PASS names the logged rows no search line on the ledger witnesses, by engine",
+           rc == 0 and "VERDICT: PASS" in out and "match no search line" in out
+           and "consensus=1" in out and "web=" not in out.split("match no search line")[1].split("\n")[0], out)
+    record("P06", "...and its PASS says the plan of that row was not checked",
+           "1 logged search(es) held to the plan rule had no ledger line" in out, out)
+
+    # ── O: the plan is witnessed before the search (rank 3; DESIGN.md §2.2 G1, §2.3) ──
+    # A row of this session, not backfilled and run, whose first matching search line has no earlier
+    # Bash line carrying `log-search`, `--dry-run`, `--prior-expectation` and the row's folded query.
+    q = "rampe stigning byggteknisk forskrift"
+    log_search(q)
+    rc, out = audit(ledger("no-plan", [ws(q)]))
+    record("O01", "a logged search with no dry-run line before it FAILs and is named",
+           rc == 1 and "no plan" in out and q in out, out)
+    rc, out = audit(ledger("plan-after", [ws(q), plan(q)]))
+    record("O02", "a dry-run line AFTER the search's first ledger line does not witness the plan",
+           rc == 1 and "no plan" in out, out)
+    rc, out = audit(ledger("plan-no-prior", [plan(q, prior=False), ws(q)]))
+    record("O03", "a dry-run line that carries no --prior-expectation does not witness the plan",
+           rc == 1 and "no plan" in out, out)
+    rc, out = audit(ledger("plan-first", [plan(q), ws(q), ws(q)]))
+    record("O04", "a dry-run line before the first search line witnesses the plan: PASS",
+           rc == 0 and "VERDICT: PASS" in out, out)
+    nonascii = "tillgänglighet ramp lutning vilplan BBR"
+    log_search(nonascii)
+    rc, out = audit(ledger("plan-nonascii", [plan("Tillgänglighet ramp  lutning vilplan BBR"), ws(nonascii)]))
+    record("O05", "a non-ASCII query quoted in the dry-run line folds to the same query (DESIGN.md §2.3 [GAP])",
+           rc == 0 and "VERDICT: PASS" in out, out)
+    r = subprocess.run([sys.executable, str(REPO / "scripts" / "db.py"), "log-search", "--slug", SLUG,
+                        "--language", "EN", "--query-text", "backfilled ramp query", "--engine", "web",
+                        "--depth-method", "scoping", "--results-found", "1", "--session", S,
+                        "--backfill", "1", "--prior-expectation", "post hoc: written after the results"],
+                       cwd=REPO, env=ENV, capture_output=True, text=True, timeout=120)
+    rc, out = audit(ledger("backfilled", [ws("backfilled ramp query")]))
+    record("O06", "a backfilled row is not held to the plan rule (its prior is post hoc by its own flag)",
+           r.returncode == 0 and rc == 0 and "VERDICT: PASS" in out, (r.stderr, out))
+
+    # ── K: a connector search is a search line (rank 4; CRITIQUE-1 C12) ──────────
+    rc, out = audit(ledger("connector-unlogged", [cs("wheelchair ramp gradient propulsion")]))
+    record("K01", "a connector search line whose query no row logs FAILs, like a WebSearch",
+           rc == 1 and "wheelchair ramp gradient propulsion" in out and "EXAMINED: 1" in out, out)
+    log_search("wheelchair ramp gradient propulsion effort", engine="pubmed")
+    rc, out = audit(ledger("connector-logged", [plan("wheelchair ramp gradient propulsion effort"),
+                                                cs("wheelchair ramp gradient propulsion")]))
+    record("K02", "a connector search planned and logged PASSes", rc == 0 and "VERDICT: PASS" in out, out)
+    rc, out = audit(ledger("connector-unplanned", [cs("wheelchair ramp gradient propulsion", "mcp__Consensus__search")]))
+    record("K03", "a connector search with no dry-run line before it FAILs the plan rule",
+           rc == 1 and "no plan" in out, out)
 
     # ── R: the REPORTED rules never fail ─────────────────────────────────────
     (LOGROOT / S).mkdir(parents=True)
     (LOGROOT / S / "manifest.jsonl").write_text(
         json.dumps({"url": "https://www.dibk.no/regelverk/tek17/12-16",
                     "artefact": "a.html"}) + "\n", encoding="utf-8")
-    rc, out = audit(ledger("fetches", [ws("ramp gradient TEK17 Norway"),
+    rc, out = audit(ledger("fetches", [plan("Ramp  Gradient TEK17   Norway"), ws("ramp gradient TEK17 Norway"),
                                        wf("https://www.dibk.no/regelverk/tek17/12-16/"),
                                        wf("https://unpersisted.example.org/page")]))
     record("R01", "a WebFetch URL absent from manifest and query_text is REPORTED, exit 0",
@@ -213,20 +278,32 @@ try:
     (proj / "scratchpad" / stem).mkdir(parents=True)
     (proj / "sessions").mkdir()
     (proj / "scratchpad" / "CURRENT").write_text(stem + "\n")
-    payload = {"session_id": "SID-E2E", "tool_name": "WebSearch",
-               "tool_input": {"query": "tactile paving spacing Japan JIS T 9251"},
-               "tool_response": {"query": "tactile paving spacing Japan JIS T 9251",
-                                 "results": []}}
-    subprocess.run([sys.executable, str(HOOK)], input=json.dumps(payload), text=True,
-                   env=dict(os.environ, CLAUDE_PROJECT_DIR=str(proj)), timeout=60)
+    def hook(payload):
+        subprocess.run([sys.executable, str(HOOK)], input=json.dumps(payload), text=True,
+                       env=dict(os.environ, CLAUDE_PROJECT_DIR=str(proj)), timeout=60)
+    jq = "tactile paving spacing Japan JIS T 9251"
+    # The plan, as the hook records the Bash call that carries it, BEFORE the search.
+    hook({"session_id": "SID-E2E", "tool_name": "Bash",
+          "tool_input": {"command": "python3 scripts/db.py log-search --dry-run --language JA --engine web "
+                                    f"--prior-expectation 'JIS sets the dot spacing' --query-text '{jq}'"},
+          "tool_response": {"stdout": "", "stderr": "", "interrupted": False}})
+    hook({"session_id": "SID-E2E", "tool_name": "WebSearch", "tool_input": {"query": jq},
+          "tool_response": {"query": jq, "results": []}})
     written = proj / "scratchpad" / stem / "commands.jsonl"
     rc, out = audit(written, session=stem)
     record("E01", "a WebSearch the hook recorded and nobody logged FAILs",
            rc == 1 and "tactile paving spacing japan jis t 9251" in out, out)
-    log_search("tactile paving spacing Japan JIS T 9251", session=stem)
+    log_search(jq, session=stem)
     rc, out = audit(written, session=stem)
-    record("E02", "and PASSes once db.py log-search records it",
+    record("E02", "and PASSes once db.py log-search records it, the hook's dry-run line witnessing the plan",
            rc == 0 and "VERDICT: PASS" in out, out)
+    # Rank 4 end to end: a connector call the hook records is a search line the audit reads.
+    cq = "ramp gradient wheelchair propulsion"
+    hook({"session_id": "SID-E2E", "tool_name": "mcp__PubMed__search_articles",
+          "tool_input": {"query": cq, "max_results": 20}, "tool_response": [{"type": "text", "text": "[]"}]})
+    rc, out = audit(written, session=stem)
+    record("E03", "a PubMed connector search the hook recorded and nobody logged FAILs",
+           rc == 1 and cq in out, out)
     # ── C: what a search found is read from what it found (premise check F41, F42) ──
     # A search that found results and admitted none was screened, not "examined, empty"; a search whose query failed
     # (`query_shape_failure`, `wrong_index`) has not searched its pair, which stays owed in cell-status and in
@@ -238,8 +315,12 @@ try:
     PID = c.execute("SELECT parameter_id FROM base_parameters WHERE status='active' AND parameter_id NOT IN "
                     "(SELECT parameter_id FROM search_executions WHERE parameter_id IS NOT NULL) "
                     "ORDER BY parameter_id LIMIT 1").fetchone()[0]
+    # a language with an attested form: a genuine absence fires one, in the query (G2, G2a)
     LANG, JUR = c.execute("SELECT language, jurisdiction FROM v_research_scope WHERE jurisdiction IN "
-                          "(SELECT jurisdiction_code FROM base_jurisdictions) ORDER BY 1, 2 LIMIT 1").fetchone()
+                          "(SELECT jurisdiction_code FROM base_jurisdictions) AND language IN "
+                          "(SELECT language FROM v_attested_term_forms) ORDER BY 1, 2 LIMIT 1").fetchone()
+    FORM, ALIAS = c.execute("SELECT form_id, alias FROM v_attested_term_forms WHERE language=? ORDER BY form_id LIMIT 1",
+                            (LANG,)).fetchone()
     VIEW_PAIR = c.execute("SELECT language, jurisdiction FROM v_coverage_priority WHERE slug=? AND jurisdiction IN "
                           "(SELECT jurisdiction_code FROM base_jurisdictions) ORDER BY 1, 2 LIMIT 1", (SLUG,)).fetchone()
     c.close()
@@ -248,8 +329,8 @@ try:
                              results_found=2, results_screened=2, **kw)
     failed = db.log_search(None, LANG, "C fixture: the query was malformed", parameter_id=PID, jurisdiction=JUR,
                            results_found=0, absence_class="query_shape_failure", **kw)
-    empty = db.log_search(None, LANG, "C fixture: ran and found nothing", parameter_id=PID, jurisdiction=JUR,
-                          results_found=0, absence_class="genuine_absence", **kw)
+    empty = db.log_search(None, LANG, f"C fixture: ran and found nothing: {ALIAS}", parameter_id=PID, jurisdiction=JUR,
+                          results_found=0, absence_class="genuine_absence", form_ids=[FORM], **kw)
     r = db.cell_status(PID)["stages"]["research"]
     record("C01", "cell-status reads a search that found results and admitted none as held (screened), not examined, empty",
            screened in r["held"] and screened in r.get("found_none_admitted", []) and screened not in r["examined_empty"], r)

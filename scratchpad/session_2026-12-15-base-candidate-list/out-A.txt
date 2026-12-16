@@ -1,0 +1,488 @@
+SRC v10pre:L56
+EL | acoustic buffer zone | acoustic
+PAR | buffer zone depth | length | acoustic buffer zone
+PAR | noise reduction coefficient | NEW:coefficient | acoustic ceiling panel
+PAR | indoor ambient noise level =TERM-096 | sound_level | acoustic buffer zone
+PRV | acoustic buffer between noise-generating adjacency and sensitive space | acoustic buffer zone
+PRV | acoustic ceiling panel in buffer zone | acoustic buffer zone
+PRV | carpet or acoustic vinyl floor in buffer zone | acoustic buffer zone
+PRV | no parallel hard surfaces in buffer zone | acoustic buffer zone
+NOTE | interpreted: the background noise target is a noise-criterion limit in the sensitive space, recorded under the existing ambient noise level term and attached to the buffer zone
+NOTE | skipped: statement of which user populations the item applies to
+
+SRC v10pre:L103
+EL | acoustic ceiling panel | acoustic
+EL | corridor | circulation
+PAR | noise reduction coefficient | NEW:coefficient | acoustic ceiling panel
+PAR | reverberation time =TERM-007 | time | acoustic ceiling panel
+PAR | ceiling panel coverage | NEW:percentage | acoustic ceiling panel
+PRV | acoustic ceiling panel in corridor | corridor
+MTH | post-installation reverberation time measurement
+SP | open-plan office | non-residential
+SP | classroom | non-residential
+SP | therapy room | non-residential
+NOTE | interpreted: corridor and population-specific noise reduction coefficient values are the same parameter at different conditions, so one parameter is recorded
+NOTE | skipped: statement that coverage is not spot treatment is carried by the coverage parameter; communal areas listed in the text are not typed as residential or non-residential
+NOTE | skipped: statement of which occupant population requires the higher coefficient; reference to a measurement standard
+
+SRC v10pre:L144
+EL | acoustic door | acoustic
+EL | door closer | hardware
+PAR | sound transmission class | NEW:rating | acoustic door, acoustic partition
+PRV | solid-core door leaf | acoustic door
+PRV | acoustic perimeter seal on four sides | acoustic door
+PRV | acoustic threshold seal | acoustic door
+PRV | no letter box or undercut in acoustic door | acoustic door
+PRV | hydraulic door closer on acoustic door | door closer
+NOTE | interpreted: laboratory rating and field target are one parameter at two conditions
+
+SRC v10pre:L181
+EL | acoustic zone | acoustic
+PAR | indoor ambient noise level =TERM-096 | sound_level | acoustic zone
+PAR | noise level step between adjacent zones | sound_level | acoustic zone
+PAR | acoustic low-point spacing | length | circulation route =TERM-048
+PRV | graduated acoustic zoning from arrival to primary occupied space | acoustic zone
+PRV | no abrupt acoustic step-change between zones | acoustic zone
+PRV | acoustic low-point along primary journey | circulation route =TERM-048
+NOTE | interpreted: the two broken lines "No single zone transition / NC-10 change" are read as a limit on the noise-criterion step between adjacent zones
+NOTE | the source itself flags the low-point interval as unsupported by empirical derivation
+
+SRC v10pre:L236
+EL | carpet | acoustic
+EL | seating | NEW:furniture
+EL | hard floor strip | wayfinding
+PAR | noise reduction coefficient | NEW:coefficient | carpet
+PAR | pile height | length | carpet
+PAR | slip resistance | NEW:coefficient | carpet, floor finish
+PAR | hard floor strip width | length | hard floor strip
+PRV | flush transition between carpet and hard floor | carpet
+PRV | rubber or felt chair foot pad | seating
+PRV | hard floor strip at corridor junction | corridor
+NOTE | interpreted: pendulum test value recorded as slip resistance
+NOTE | skipped: cross-reference to acoustic differentiation item; the caution that slip resistance be confirmed with the manufacturer is a process remark
+
+SRC v10pre:L275
+EL | acoustic wall panel | acoustic
+PAR | noise reduction coefficient | NEW:coefficient | acoustic wall panel
+PAR | panel thickness | length | acoustic wall panel
+PAR | mounting height range | length | acoustic wall panel
+PRV | acoustic wall panel at primary acoustic reflection point | acoustic wall panel
+PRV | mineral wool core | acoustic wall panel
+PRV | low-VOC fabric facing | acoustic wall panel
+PRV | fire-rated fabric facing | acoustic wall panel
+NOTE | interpreted: reflection points named in the text are corridor end walls, walls opposite windows and the reception desk wall
+
+SRC v10pre:L313
+EL | wall surface | NEW:finish
+PAR | noise reduction coefficient | NEW:coefficient | wall surface
+PAR | distance between parallel hard surfaces | length | wall surface
+PRV | no untreated parallel hard surfaces | wall surface
+PRV | acoustic panel or splayed geometry at corridor end wall | corridor
+MTH | acoustic consultant review at design stage
+NOTE | skipped: statement of why flutter echo is aversive to particular populations
+
+SRC v10pre:L349
+EL | HVAC system | thermal
+EL | air terminal device | thermal
+EL | duct | thermal
+EL | mechanical plant | NEW:mechanical
+PAR | indoor ambient noise level =TERM-096 | sound_level | air terminal device
+PAR | duct velocity | NEW:speed | duct
+PAR | acoustic lining length | length | duct
+PRV | low-velocity duct design | duct
+PRV | acoustic lining in rectangular supply duct near air handling unit | duct
+PRV | vibration isolation pad under mechanical plant | mechanical plant
+NOTE | interpreted: the noise-criterion limits for sensitive and general spaces are one parameter at two conditions
+NOTE | skipped: statement of complaint frequency in the description
+
+SRC v10pre:L405
+EL | vibration isolation pad | acoustic
+EL | mechanical plant | NEW:mechanical
+EL | floor | NEW:structure
+PAR | insertion loss | NEW:level_difference | vibration isolation pad
+PAR | weighted RMS vibration acceleration | NEW:acceleration | floor
+PRV | vibration isolation pad under rotating plant | mechanical plant
+PRV | floating slab on spring isolators beside sensitive space | mechanical plant
+PRV | flexible pipe connection at mechanical plant | mechanical plant
+MTH | post-installation vibration measurement at sensitive space floor
+SP | plant room | non-residential
+NOTE | skipped: the correction remark about an earlier incorrect unit
+
+SRC v10pre:L449
+EL | hearing loop =TERM-006 | acoustic
+EL | service counter | communication
+PAR | field strength | NEW:magnetic_field_strength | hearing loop =TERM-006
+PAR | frequency response | NEW:frequency | hearing loop =TERM-006
+PRV | hearing loop at service counter | hearing loop =TERM-006
+PRV | hearing loop at reception desk, ticket office and triage point | hearing loop =TERM-006
+PRV | hearing loop concealed under counter surface | hearing loop =TERM-006
+PRV | hearing loop symbol at counter | hearing loop =TERM-006
+NOTE | interpreted: a counter loop is recorded as a hearing loop placed at a service counter, not as a separate element
+
+SRC v10pre:L502
+EL | hydrotherapy pool | NEW:aquatic
+PAR | reverberation time =TERM-007 | time | hydrotherapy pool
+PRV | moisture-resistant acoustic absorption product | acoustic absorption =TERM-049
+MTH | post-installation reverberation time measurement
+NOTE | interpreted: "hydrotherapy pools and wet therapy environments" recorded as the hydrotherapy pool element; wet therapy rooms not typed
+
+SRC v10pre:L527
+EL | hearing loop =TERM-006 | acoustic
+PAR | field strength | NEW:magnetic_field_strength | hearing loop =TERM-006
+PAR | loop cable cross-section | NEW:area | hearing loop =TERM-006
+PAR | loop spill | NEW:level_difference | hearing loop =TERM-006
+PRV | hearing loop in assembly space | hearing loop =TERM-006
+PRV | hearing loop in consultation or interview room | hearing loop =TERM-006
+PRV | hearing loop cable in floor screed or under flooring | hearing loop =TERM-006
+PRV | hearing loop symbol at entrance to looped space | hearing loop =TERM-006
+MTH | certificate of conformity from qualified loop engineer after commissioning
+SP | assembly space | non-residential
+SP | consultation room | non-residential
+NOTE | skipped: capacity trigger for provision is a value; recorded only as the provision
+NOTE | skipped: jurisdictional comparison with a French standard
+
+SRC v10pre:L585
+EL | Auracast transmitter | communication
+PAR | conduit diameter | length | Auracast transmitter
+PRV | conduit to ceiling or high-wall position for future Auracast transmitter | Auracast transmitter
+PRV | power supply at Auracast transmitter position | Auracast transmitter
+PRV | data network connection at Auracast transmitter position | Auracast transmitter
+SP | assembly space | non-residential
+NOTE | skipped: statement that the provision does not replace the hearing loop (cross-reference)
+
+SRC v10pre:L625
+PRV | no sound masking in sensitive space | sound masking =TERM-029
+PRV | acoustic partition in place of sound masking for privacy | acoustic partition
+NOTE | skipped: cross-references to acoustic zoning and focus room items for open offices
+NOTE | skipped: key-evidence statement about a care-village evaluation (evidence, not specification)
+NOTE | skipped: statement of populations for which masking is contraindicated
+
+SRC v10pre:L663
+EL | acoustic partition | acoustic
+PAR | sound transmission class | NEW:rating | acoustic partition, acoustic door
+PAR | cavity depth | length | acoustic partition
+PAR | stud depth | length | acoustic partition
+PAR | plasterboard thickness | length | acoustic partition
+PAR | mineral wool quilt density | NEW:density | acoustic partition
+PRV | double-leaf partition with independent leaves | acoustic partition
+PRV | acoustic plasterboard lining | acoustic partition
+PRV | resilient bar on one leaf | acoustic partition
+PRV | no mechanical connection between leaves | acoustic partition
+PRV | flanking seal at ceiling and floor junctions | acoustic partition
+NOTE | interpreted: laboratory and field targets are one parameter at two conditions; the unfilled cavity and layer count are stated by the source and left as construction description
+
+SRC v10pre:L703
+EL | entry atrium | circulation
+PAR | reverberation time =TERM-007 | time | entry atrium
+PRV | distinct acoustic character between circulation route and room | circulation route =TERM-048
+PRV | no full acoustic treatment of primary circulation route | circulation route =TERM-048
+PRV | hard floor strip at corridor junction | corridor
+NOTE | skipped: cross-reference to the carpet item as the tension to resolve
+
+SRC v10pre:L739
+EL | sensory room =TERM-012 | sensory
+EL | dimmer | lighting
+EL | blackout blind | lighting
+EL | acoustic partition | acoustic
+EL | acoustic door | acoustic
+PAR | floor area | NEW:area | sensory room =TERM-012
+PAR | sound transmission class | NEW:rating | acoustic partition, acoustic door
+PAR | reverberation time =TERM-007 | time | sensory room =TERM-012
+PAR | noise reduction coefficient | NEW:coefficient | sensory room =TERM-012
+PAR | dimming range | NEW:illuminance | dimmer
+PAR | colour temperature =TERM-024 | colour_temperature | sensory room =TERM-012
+PAR | indoor ambient noise level =TERM-096 | sound_level | sensory room =TERM-012
+PAR | distance from sensory room to accessible toilet | length | sensory room =TERM-012
+PRV | dedicated enclosed room | sensory room =TERM-012
+PRV | no fluorescent lighting in sensory room | sensory room =TERM-012
+PRV | individually controlled HVAC | sensory room =TERM-012
+PRV | blackout blind | blackout blind
+PRV | no external window | sensory room =TERM-012
+PRV | comfortable seating | sensory room =TERM-012
+PRV | sensory room adjacent to primary circulation | sensory room =TERM-012
+PRV | no access via another occupied space | sensory room =TERM-012
+PRV | accessible toilet near sensory room | sensory room =TERM-012
+PRV | sensory room on each floor plate | sensory room =TERM-012
+PRV | sensory room available on demand without booking or staff permission | sensory room =TERM-012
+PRV | high-rated partition where sensory room shares a wall with a noise source | acoustic partition
+NOTE | interpreted: the one-per-floor-plate, no-booking and shared-wall provisions come from the anti-token criteria and convergence paragraphs, not the specification list
+NOTE | interpreted: "no external windows or blackout blinds" is read as windowless or blackout; both recorded
+NOTE | skipped: cross-population convergence evidence, citations and tier remarks; statement of which populations need the toilet distance
+
+SRC v10pre:L798
+EL | seating | NEW:furniture
+PAR | noise reduction coefficient | NEW:coefficient | seating
+PRV | upholstered seat and back | seating
+PRV | padded armrest | seating
+PRV | rubber or felt chair foot pad | seating
+PRV | upholstered cushion on fixed seating | seating
+PRV | wipe-clean upholstery in hygiene context | seating
+NOTE | the item is marked absorbed into another item in the source heading
+
+SRC v10pre:L834
+EL | circadian lighting =TERM-018 | lighting
+EL | natural lighting | lighting
+PAR | melanopic equivalent daylight illuminance | NEW:illuminance | circadian lighting =TERM-018
+PAR | colour temperature =TERM-024 | colour_temperature | circadian lighting =TERM-018
+PRV | evening shift to warm colour temperature | circadian lighting =TERM-018
+PRV | reduced evening light intensity | circadian lighting =TERM-018
+PRV | natural light not substituted by electric light | natural lighting
+PRV | low-light opt-out space within reach of primary occupied space | sensory room =TERM-012
+NOTE | skipped: measurement plane (eye level height), time-of-day schedule and legacy equivalent-melanopic-lux values, superseded per the source
+NOTE | skipped: statement that circadian lighting is a clinical requirement for one population; correction remark
+NOTE | interpreted: opt-out provision comes from the cross-population interaction paragraph
+
+SRC v10pre:L889
+EL | diffuse lighting | lighting
+EL | luminaire | lighting
+PAR | illuminance | NEW:illuminance | diffuse lighting
+PRV | shadow-free face illumination from multiple directions | diffuse lighting
+PRV | no backlit window behind speaker or signer | diffuse lighting
+PRV | multiple ceiling luminaire positions | luminaire
+PRV | no single high-intensity downlight | luminaire
+PRV | indirect or semi-indirect luminaire supplemented by wall-wash | luminaire
+NOTE | interpreted: horizontal and vertical illuminance are one parameter; the plane and height are conditions
+
+SRC v10pre:L942
+EL | luminaire | lighting
+PAR | flicker frequency | NEW:frequency | luminaire
+PAR | flicker modulation depth | NEW:percentage | luminaire
+PAR | stroboscopic visibility measure | NEW:coefficient | luminaire
+PRV | no fluorescent luminaire | luminaire
+PRV | flicker-free LED luminaire | luminaire
+PRV | new luminaire with compliant driver in heritage retrofit | luminaire
+NOTE | interpreted: PWM dimming frequency is recorded as flicker frequency; the evidence remark about commercial drivers is skipped (evidence, not specification)
+
+SRC v10pre:L984
+EL | luminaire | lighting
+PAR | flicker modulation depth | NEW:percentage | luminaire
+PAR | flicker index | NEW:coefficient | luminaire
+PAR | flicker frequency | NEW:frequency | luminaire
+PRV | flicker-free LED luminaire | luminaire
+MTH | flicker compliance certificate before installation
+NOTE | interpreted: "flicker percentage" is the same quantity as modulation depth; low-risk at all dimming levels is a condition
+NOTE | the source heading marks this item merged into another item
+
+SRC v10pre:L1020
+EL | lighting transition zone | lighting
+EL | entrance vestibule | circulation
+PAR | transition zone depth | length | lighting transition zone
+PAR | illuminance ratio between adjacent spaces | NEW:ratio | lighting transition zone
+PRV | gradual illuminance ramp across transition zone | lighting transition zone
+PRV | supplementary electric lighting in entrance vestibule | entrance vestibule
+NOTE | the source flags the preferred depth as unsupported by empirical testing
+
+SRC v10pre:L1056
+EL | dimmer | lighting
+EL | scene controller | lighting
+PAR | dimming range | NEW:illuminance | dimmer
+PAR | mounting height | length | dimmer
+PRV | trailing-edge electronic dimmer compatible with flicker-free LED | dimmer
+PRV | occupant-controlled dimmer | dimmer
+PRV | lever or rocker control | dimmer
+PRV | preset minimum-light scene | scene controller
+PRV | dimmer on bedroom and living room circuit | dimmer
+NOTE | skipped: statement of the clinical relevance of the lowest light level
+
+SRC v10pre:L1106
+EL | indirect lighting | lighting
+EL | luminaire | lighting
+PAR | unified glare rating | NEW:rating | indirect lighting
+PAR | illuminance | NEW:illuminance | indirect lighting
+PAR | luminaire cutoff angle | NEW:angle | luminaire
+PRV | indirect or cove lighting as primary lighting strategy | indirect lighting
+PRV | light source not in direct view from seated or lying position | indirect lighting
+PRV | supplementary downlight deep recessed with diffuse lens | luminaire
+
+SRC v10pre:L1140
+EL | floor finish | NEW:finish
+PAR | gloss | NEW:gloss | floor finish
+PAR | slip resistance | NEW:coefficient | carpet, floor finish
+PRV | no polished or high-gloss floor finish | floor finish
+MTH | cleaning specification that maintains matte floor finish
+NOTE | interpreted: wet-room line read as slip resistance taking priority over matte finish
+
+SRC v10pre:L1188
+EL | natural lighting | lighting
+EL | window | hardware
+EL | solar shading | lighting
+EL | rooflight | lighting
+EL | clerestory window | lighting
+EL | light well | lighting
+PAR | window-to-wall ratio | NEW:ratio | window
+PAR | daylight factor | NEW:ratio | natural lighting
+PAR | sill height | length | window
+PRV | building orientation for natural light | natural lighting
+PRV | direct natural light in primary occupied space | natural lighting
+PRV | natural light at circulation decision point | natural lighting
+PRV | solar shading on south and west elevations | solar shading
+PRV | external or mid-pane solar shading preferred over internal | solar shading
+NOTE | skipped: statement of which populations need reclined or seated views
+
+SRC v10pre:L1231
+EL | visual fire alarm =TERM-013 | fire_safety
+EL | vibrotactile alert =TERM-026 | communication
+EL | handrail | circulation
+PAR | luminous intensity | NEW:luminous_intensity | visual fire alarm =TERM-013
+PAR | flash rate | NEW:frequency | visual fire alarm =TERM-013
+PAR | alert latency | time | vibrotactile alert =TERM-026
+PAR | backup battery duration | time | vibrotactile alert =TERM-026
+PRV | visual fire alarm in sleeping area, bathroom, meeting room and assembly area | visual fire alarm =TERM-013
+PRV | synchronised visual alarm devices | visual fire alarm =TERM-013
+PRV | visual alarm on circuit independent of audio alarm | visual fire alarm =TERM-013
+PRV | visual alarm visible from any point in room | visual fire alarm =TERM-013
+PRV | vibrotactile alert connected to fire alarm in sleeping area | vibrotactile alert =TERM-026
+PRV | vibration intensity sufficient to wake a sleeping person | vibrotactile alert =TERM-026
+PRV | vibrotactile alert in place of strobe where photosensitive occupants share sleeping area | vibrotactile alert =TERM-026
+PRV | continuous handrail from private room door to building exit | handrail
+PRV | raised characters and braille on handrail underside at landing and decision point | handrail
+PRV | tactile marker at exit floor | handrail
+MTH | monthly test of visual alarm with logged visual confirmation
+NOTE | interpreted: the lower flash rate for photosensitive co-occupants is a condition of the same flash-rate parameter
+NOTE | skipped: standard, category and certification references; life-safety rationale and source attributions
+
+SRC v10pre:L1290
+EL | circadian lighting =TERM-018 | lighting
+PAR | colour temperature =TERM-024 | colour_temperature | circadian lighting =TERM-018
+PAR | melanopic equivalent daylight illuminance | NEW:illuminance | circadian lighting =TERM-018
+PRV | evening shift to warm colour temperature | circadian lighting =TERM-018
+PRV | reduced evening light intensity | circadian lighting =TERM-018
+PRV | automated evening shift through building management system | circadian lighting =TERM-018
+PRV | manual override for non-standard sleep schedule | circadian lighting =TERM-018
+NOTE | interpreted: the source states the evening intensity in a legacy melanopic unit; recorded under the same melanopic parameter as the daytime item
+
+SRC v10pre:L1330
+EL | wall surface | NEW:finish
+EL | ceiling | NEW:finish
+EL | floor finish | NEW:finish
+PAR | chroma | NEW:chroma | wall surface, floor finish
+PAR | light reflectance value | luminous_reflectance | ceiling
+PRV | no saturated or primary hue as dominant wall colour | wall surface
+PRV | accent colour only at designated wayfinding landmark | wall surface
+PRV | plain low-chroma floor | floor finish
+NOTE | skipped: cross-references to other items
+
+SRC v10pre:L1369
+EL | colour-coded wayfinding zone | wayfinding
+EL | door frame | circulation
+PAR | chroma | NEW:chroma | colour-coded wayfinding zone
+PAR | light reflectance value | luminous_reflectance | colour-coded wayfinding zone
+PAR | LRV contrast =TERM-011 | luminous_reflectance | door frame
+PAR | number of zone colours | NEW:count | colour-coded wayfinding zone
+PRV | distinct warm colour per zone | colour-coded wayfinding zone
+PRV | zone colour applied consistently throughout zone | colour-coded wayfinding zone
+PRV | zone colour on one accent wall per corridor bay | colour-coded wayfinding zone
+PRV | zone colour on door frame | door frame
+PRV | zone colour accent strip in floor | colour-coded wayfinding zone
+PRV | colour coding layered on a clear plan | colour-coded wayfinding zone
+NOTE | skipped: cross-reference to the contrast item
+
+SRC v10pre:L1406
+EL | floor finish | NEW:finish
+EL | wall surface | NEW:finish
+EL | building entrance | circulation
+PAR | plain flooring depth inside entry door | length | building entrance
+PAR | stripe width | length | floor finish
+PAR | stripe count per zone | NEW:count | floor finish
+PAR | pattern spatial frequency | NEW:spatial_frequency | wall surface, floor finish
+PRV | plain uniform floor finish without tessellated or geometric pattern | floor finish
+PRV | plain flooring in building entrance zone | building entrance
+PRV | no diagonal, spiral or optical illusion pattern on wall | wall surface
+PRV | no high-contrast regular pattern on large surface | wall surface
+NOTE | interpreted: the entrance-zone and seizure-prevention paragraphs are specification lines in the source; area trigger for the pattern rule omitted as a value
+NOTE | skipped: cross-reference to a dementia-specific caution; evidence statements and tier remarks
+
+SRC v10pre:L1458
+EL | stair nosing | circulation
+EL | door frame | circulation
+EL | grab bar =TERM-008 | bathroom
+EL | toilet seat | bathroom
+EL | sign | wayfinding
+EL | level threshold =TERM-022 | circulation
+PAR | LRV contrast =TERM-011 | luminous_reflectance | stair nosing, door frame, grab bar =TERM-008, toilet seat, sign, floor finish
+PAR | contrast strip depth | length | stair nosing, level threshold =TERM-022
+PAR | Michelson contrast | NEW:ratio | stair nosing
+PRV | contrast between floor and wall base | floor finish
+PRV | full-width contrast strip on stair nosing | stair nosing
+PRV | contrast strip at entrance threshold level change | level threshold =TERM-022
+PRV | contrast between sign background and adjacent wall | sign
+NOTE | interpreted: the several contrast levels for general, dementia and aged-care settings are one parameter at different conditions
+NOTE | skipped: gait-cueing rationale for one population; trigger value for level change; cross-references to other items; evidence and citation tags
+
+SRC v10pre:L1522
+EL | floor finish | NEW:finish
+EL | tactile transition strip | circulation
+PAR | LRV contrast =TERM-011 | luminous_reflectance | floor finish
+PAR | transition strip height | length | tactile transition strip
+PRV | no sudden colour change at floor material transition | floor finish
+PRV | tactile transition strip at floor transition | tactile transition strip
+NOTE | interpreted: LRV contrast is kept as one parameter though the item states the opposite direction of benefit from the main contrast item (low differential between floor materials versus high elsewhere); if direction of benefit is judged to differ, this would be a second parameter
+NOTE | skipped: floor-to-wall requirement cross-references the contrast item
+
+SRC v10pre:L1559
+EL | floor finish | NEW:finish
+PAR | chroma | NEW:chroma | floor finish
+PAR | gloss | NEW:gloss | floor finish
+PRV | plain uniform floor finish without tessellated, geometric or optical-illusion pattern | floor finish
+PRV | single-colour carpet, plain resilient floor or plain polished concrete floor permitted | floor finish
+NOTE | the source heading marks this item merged into another item
+NOTE | skipped: cross-reference to a dementia-specific caution
+
+SRC v10pre:L1601
+EL | corridor | circulation
+PAR | dead-end corridor length | length | corridor
+PRV | no dead-end corridor | corridor
+PRV | loop circulation from entry through primary spaces | circulation route =TERM-048
+PRV | loop or T-junction circulation configuration | circulation route =TERM-048
+PRV | landmark at dead-end termination | corridor
+PRV | return signage at dead-end termination | corridor
+PRV | toilet door visible from primary loop position | toilet door
+NOTE | skipped: cross-reference to the toilet visibility item
+
+SRC v10pre:L1638
+PRV | single legible primary route from entry to destination | circulation route =TERM-048
+PRV | wayfinding signage at every route decision point | wayfinding =TERM-028
+PRV | primary route shortest and most direct, not a hidden accessible route | circulation route =TERM-048
+PRV | destination visible from decision point | circulation route =TERM-048
+PAR | route decisions per journey | NEW:count | circulation route =TERM-048
+NOTE | skipped: definition of a decision point; statement of which populations the item serves
+
+SRC v10pre:L1684
+EL | toilet door | circulation
+PAR | LRV contrast =TERM-011 | luminous_reflectance | toilet door
+PAR | travel distance to nearest toilet | length | toilet door
+PRV | toilet door visible from primary occupied space | toilet door
+PRV | unobstructed sightline to toilet door | toilet door
+NOTE | skipped: statement of the clinical reason for the distance limit
+
+SRC v10pre:L1718
+EL | landmark | wayfinding
+PAR | landmark visibility distance | length | landmark
+PRV | permanent landmark at every decision point | landmark
+PRV | landmark in fixed position, no removable element | landmark
+PRV | acoustic landmark | landmark
+NOTE | the source lists landmark types: artwork, planted element, water feature, distinct material, colour zone change, distinctive floor pattern; not recorded as separate elements
+
+SRC v10pre:L1758
+EL | focus room | sensory
+EL | breakout alcove | sensory
+EL | acoustic sub-division | acoustic
+EL | acoustic partition | acoustic
+EL | dimmer | lighting
+PAR | floor area | NEW:area | focus room, breakout alcove
+PAR | sound transmission class | NEW:rating | acoustic partition
+PAR | reverberation time =TERM-007 | time | focus room
+PAR | noise reduction coefficient | NEW:coefficient | breakout alcove
+PAR | dimming range | NEW:illuminance | dimmer
+PAR | focus room provision ratio | NEW:ratio | focus room
+PAR | open-plan zone area | NEW:area | acoustic sub-division
+PRV | no transparent panel to open-plan area | focus room
+PRV | no visual connection from focus room to open-plan area | focus room
+PRV | three-wall enclosure with open or acoustic-curtain front | breakout alcove
+PRV | breakout alcove accessible without passing through occupied space | breakout alcove
+PRV | breakout alcove of equal design quality to surrounding area | breakout alcove
+PRV | alcove and sub-room in large open-plan area | acoustic sub-division
+PRV | acoustic partition around sub-room | acoustic partition
+MTH | focus room booking or first-come access
+SP | open-plan office | non-residential
+NOTE | interpreted: focus room and breakout alcove recorded as elements, following how the existing term list treats the sensory room; the absorbed alcove and compartmentalisation text is included because it sits in this item

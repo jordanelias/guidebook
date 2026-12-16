@@ -1,0 +1,463 @@
+# IT | translator: model | date: 2026-12-15
+concept_en | type | jurisdictions | form | alias_type | usage_type | attestation | source_url | locator | notes
+access control point | element | IT,CH | varco di controllo degli accessi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DPR art. 9 comma 4 usa 'varchi di accesso con selezione del traffico pedonale'
+access control reader | element | IT,CH | lettore di controllo accessi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door | element | IT,CH | porta | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.1 Porte | 
+accessible garden | element | IT,CH | giardino accessibile | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+seating | element | IT | posti a sedere | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.4 Arredi fissi | 
+seating | element | IT,CH | sedute | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+accessible switch | element | IT,CH | interruttore accessibile | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 8.0.1 usa 'apparecchi di comando, interruttori, prese, pulsanti' senza qualificarli
+accessible toilet | element | IT | servizio igienico accessibile | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.4 Strutture sociali | 
+accessible toilet | element | CH | locale sanitario | TRANSLATION | regional_variant | other_source | https://www.inclusione-andicap-ticino.ch/wp-content/uploads/2020/01/norma-sia-500-in-sintesi.pdf | diapositiva 'Locale sanitario' | Termine svizzero per il WC accessibile nel riassunto della norma SIA 500 (Inclusione Andicap Ticino)
+acoustic buffer zone | element | IT,CH | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Zona di separazione tra ambiente rumoroso e ambiente silenzioso; nessun termine consolidato in italiano. Gloss: zona cuscinetto interposta tra sorgenti sonore e ambienti sensibili
+acoustic ceiling panel | element | IT,CH | pannello acustico a soffitto | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic door | element | IT,CH | porta fonoisolante | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic paging system | element | IT,CH | sistema di chiamata sonora | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DPR art. 1 comma 5 usa 'sistema di chiamata' per l'assistenza
+acoustic partition | element | IT,CH | parete divisoria fonoisolante | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DPCM 5/12/1997 art. 2 comma 2 usa 'partizioni orizzontali e verticali'
+acoustic pod | element | IT,CH | cabina acustica | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic sub-division | element | IT,CH | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Suddivisione di un ambiente in parti acusticamente distinte; nessun termine consolidato
+acoustic wall panel | element | IT,CH | pannello fonoassorbente a parete | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic zone | element | IT,CH | zona acustica | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Attenzione: 'zona acustica' in uso italiano indica spesso la zonizzazione acustica del territorio
+address numeral | element | IT | numero civico | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.3 Segnaletica ('numeri civici') | 
+air filtration | element | IT,CH | filtrazione dell'aria | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+air handling unit filter | element | IT,CH | filtro dell'unità di trattamento aria | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+air terminal device | element | IT,CH | diffusore d'aria | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+aisle | element | IT,CH | corsia | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+appliance pedestal | element | IT,CH | basamento per elettrodomestici | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+audio beacon | element | IT,CH | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Emettitore sonoro per l'orientamento di persone cieche; DM 236/1989 punto 4.3 parla genericamente di 'apparecchi fonici' per le indicazioni
+audio description button | element | IT,CH | pulsante per l'audiodescrizione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+audio description infrastructure | element | IT,CH | infrastruttura per l'audiodescrizione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+auditory alert | element | IT | segnalazione sonora | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.1.12 Ascensore | 
+auracast transmitter | element | IT,CH | trasmettitore Auracast | TRANSLATION | product_name | model_seed |  |  | [UNVERIFIED-TERMS] Nome di prodotto/tecnologia mantenuto in forma originale
+automatic door | element | IT | porta ad azionamento automatico | TRANSLATION | code_term | instrument | https://www.unipr.it/sites/default/files/2023-11/DM_03_08_2015_Codice_Prevenzione_Incendi.pdf | Tabella S.4-7 nota [2] | 
+automatic door | element | IT,CH | porta automatica | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+bass trap | element | IT,CH | trappola per bassi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Anglicismo 'bass trap' molto usato nella pratica
+bath | element | IT | vasca da bagno | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.1.6 Servizi igienici | 
+bathroom pre-heating | element | IT,CH | preriscaldamento del bagno | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+beacon navigation | element | IT,CH | navigazione indoor tramite beacon | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+bed | element | IT,CH | letto | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+bed-exit sensor | element | IT,CH | sensore di uscita dal letto | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+bedside control panel | element | IT,CH | pannello di comando al letto | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+blackout blind | element | IT,CH | tenda oscurante | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+blind or solar shading | element | IT,CH | tenda o schermatura solare | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile signage | element | IT,CH | segnaletica tattile | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile signage | element | IT | tabelle integrative con scritte in Braille | SYNONYM | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.3 Segnaletica | Formulazione del DM 236/1989 per le indicazioni destinate ai non vedenti
+breakout alcove | element | IT,CH | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Piccola nicchia di decompressione adiacente a uno spazio principale; nessun termine consolidato
+building entrance | element | IT | accesso all'edificio | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1996_0503.htm | art. 13 comma 3 | 
+building entrance | element | IT,CH | ingresso dell'edificio | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+building management system | element | IT,CH | sistema di gestione dell'edificio (BMS) | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+cabinet latch | element | IT,CH | chiusura per ante di mobili | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+cabinet pull | element | IT,CH | maniglia per mobili | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+call point | element | IT,CH | punto di chiamata | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DPR art. 1 comma 5 e art. 2 comma 3 usano 'sistema di chiamata'
+call indicator light | element | IT,CH | spia luminosa di chiamata | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 4.1.12 prevede un 'segnale luminoso' di conferma della chiamata d'allarme in ascensore
+canopy | element | IT,CH | pensilina | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+visual caption display | element | IT,CH | schermo per sottotitoli | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+carpet | element | IT,CH | moquette | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ceiling hoist | element | IT,CH | sollevatore a soffitto | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ceiling hoist track | element | IT,CH | binario del sollevatore a soffitto | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+chemical fume extraction | element | IT,CH | aspirazione dei fumi chimici | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+clerestory | element | IT,CH | claristorio | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+colour-coded wayfinding zone | element | IT,CH | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Zona di orientamento identificata da un codice cromatico; nessun termine consolidato
+contrast strip at level change | element | IT,CH | fascia a contrasto cromatico al cambio di livello | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 4.1.2: il dislivello si segnala 'con variazioni cromatiche'
+user-operated control | element | IT | apparecchio di comando | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.0.1 Modalità di misura | 
+convex mirror | element | IT,CH | specchio convesso | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+cooktop | element | IT,CH | piano cottura | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 8.1.7 usa 'apparecchio di cottura'
+corner cabinet carousel | element | IT,CH | cestello girevole per mobile angolare | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+corridor | element | IT,CH | corridoio | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.9 Percorsi orizzontali e corridoi | 
+corridor | element | CH | corridoio | TRANSLATION | code_term | other_source | https://www.inclusione-andicap-ticino.ch/wp-content/uploads/2020/01/norma-sia-500-in-sintesi.pdf | diapositiva 'Corridoi e percorsi' | 
+corridor junction | element | IT,CH | incrocio di corridoi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+countertop | element | IT | piano di lavoro | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.1.7 Cucine | 
+defensible seating | element | IT,CH | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Seduta con spazio personale protetto (angolo, schienale alto); nessun termine consolidato
+desk | element | IT | scrivania | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.4 Arredi fissi ('tavoli o scrivanie') | 
+diffuse lighting | element | IT,CH | illuminazione diffusa | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+dimming control | element | IT,CH | regolatore di luminosità (dimmer) | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+dining table | element | IT,CH | tavolo da pranzo | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+directional speaker | element | IT,CH | altoparlante direzionale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+dishwasher | element | IT,CH | lavastoviglie | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door closer | element | IT,CH | chiudiporta | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door frame | element | IT,CH | telaio della porta | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door hardware | element | IT,CH | ferramenta per porte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door identification plate | element | IT,CH | targa identificativa della porta | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 4.3 cita 'targhe'
+door lock | element | IT,CH | serratura | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door mat | element | IT | zerbino | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.1.2 Pavimenti ('zerbini') | 
+drain | element | IT,CH | scarico a pavimento | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+drain cover | element | IT,CH | griglia di scarico | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+drainage channel | element | IT,CH | canaletta di scolo | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+duct | element | IT,CH | condotto dell'aria | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+electric vehicle charge point | element | IT,CH | punto di ricarica per veicoli elettrici | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+emergency pull cord | element | IT,CH | cordone di allarme | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 4.1.6 prevede un 'campanello di emergenza' presso tazza e vasca
+entrance door | element | IT | porta di accesso | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.1 Porte | 
+entrance landing | element | IT,CH | pianerottolo d'ingresso | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+entrance luminaire | element | IT,CH | apparecchio illuminante all'ingresso | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+entrance vestibule | element | IT | bussola | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.1.4 Arredi fissi ('bussole') | 
+entrance vestibule | element | IT,CH | vestibolo d'ingresso | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+entry activation control | element | IT,CH | comando di apertura della porta | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+entry atrium | element | IT,CH | atrio d'ingresso | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+environmental control unit | element | IT,CH | sistema di controllo ambientale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+escalator | element | IT,CH | scala mobile | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+evacuation lift | element | IT | ascensore antincendio | TRANSLATION | code_term | instrument | https://www.unipr.it/sites/default/files/2023-11/DM_03_08_2015_Codice_Prevenzione_Incendi.pdf | G.1.20 Ascensori, comma 1 (nota: evacuazione assistita) | Il Codice usa anche 'ascensore di soccorso' (G.1.20 comma 2)
+external keypad | element | IT,CH | tastiera esterna | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+extract fan | element | IT,CH | aspiratore | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+extract ventilation | element | IT,CH | ventilazione per estrazione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+eye-gaze screen | element | IT,CH | schermo con controllo oculare | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fire alarm panel | element | IT,CH | centrale di allarme incendio | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fire door | element | IT | porta resistente al fuoco | TRANSLATION | code_term | instrument | https://www.unipr.it/sites/default/files/2023-11/DM_03_08_2015_Codice_Prevenzione_Incendi.pdf | Capitolo G.1, Tabella dei simboli grafici (G.1.23) | 
+fixed storage | element | IT,CH | armadiature fisse | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 4.1.4 usa 'arredi fissi'
+floating plant room | element | IT,CH | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Locale tecnico poggiante su supporti antivibranti; nessun termine consolidato
+floor surface | element | IT | pavimento | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.1.2 Pavimenti | 
+flush control | element | IT,CH | comando di scarico | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+focus room | element | IT,CH | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Stanza per attività di concentrazione, a bassa stimolazione; nessun termine consolidato
+fold-down seat | element | IT | sedile ribaltabile | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.12 Ascensore | 
+fold-down shower seat | element | IT | sedile ribaltabile della doccia | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.6 Servizi igienici ('doccia ... dotata di sedile ribaltabile') | 
+fragrance-free zone | element | IT,CH | zona libera da profumi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+furniture layout | element | IT | disposizione degli arredi | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.1.4 Arredi fissi | 
+garage door | element | IT,CH | porta del garage | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+garage interior door | element | IT,CH | porta interna del garage | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+garden path | element | IT,CH | vialetto del giardino | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+gate | element | IT,CH | cancello | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 4.1.4 cita 'cancelletti a spinta'
+glazing | element | IT,CH | vetrata | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+gradual lighting transition zone | element | IT,CH | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Zona con variazione graduale del livello di luce tra ambienti; nessun termine consolidato
+green wall | element | IT,CH | giardino verticale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+handrail | element | IT | corrimano | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.1.10 Scale | 
+hanging rod | element | IT,CH | barra appendiabiti | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+haptic communication clear floor zone | element | IT,CH | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Area libera a pavimento per la comunicazione tattile (es. persone sordocieche); nessun termine consolidato
+hard floor strip | element | IT,CH | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Fascia di pavimento duro come segnale percepibile al piede/bastone; DM 236/1989 punto 8.1.10 parla di 'fascia di materiale diverso'
+heated floor | element | IT,CH | riscaldamento a pavimento | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+heated towel rail | element | IT,CH | scaldasalviette | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+height-adjustable base unit | element | IT,CH | mobile base regolabile in altezza | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+height-adjustable changing bench | element | IT,CH | panca per il cambio regolabile in altezza | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+height-adjustable desk | element | IT,CH | scrivania regolabile in altezza | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+hepa filtration | element | IT,CH | filtrazione HEPA | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+hoist motor unit | element | IT,CH | unità motore del sollevatore | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+horizontal rail or ledge | element | IT,CH | barra o mensola orizzontale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+hvac system | element | IT | impianto di climatizzazione | TRANSLATION | code_term | instrument | https://www.unipr.it/sites/default/files/2023-11/DM_03_08_2015_Codice_Prevenzione_Incendi.pdf | S.10.6.10 Impianti di climatizzazione e condizionamento | 
+hydrotherapy pool | element | IT,CH | piscina per idroterapia | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+indirect lighting | element | IT,CH | illuminazione indiretta | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+individual environmental control | element | IT,CH | controllo ambientale individuale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+indoor air quality | element | IT,CH | qualità dell'aria interna | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+interior planting | element | IT,CH | verde interno | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+induction cooktop | element | IT,CH | piano cottura a induzione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+intercom | element | IT | citofono | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.5 Terminali degli impianti | 
+intermediate landing | element | IT,CH | pianerottolo intermedio | TRANSLATION | code_term | other_source | https://www.inclusione-andicap-ticino.ch/wp-content/uploads/2020/01/norma-sia-500-in-sintesi.pdf | diapositiva 'Rampe' ('con pianerottolo intermedio') | 
+intermediate landing | element | IT | ripiano orizzontale di riposo | SYNONYM | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.1.11 Rampe | 
+internal partition | element | IT,CH | parete divisoria interna | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DPCM 5/12/1997 art. 2 comma 2 usa 'partizioni'
+interpreter position | element | IT,CH | postazione dell'interprete | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+intervenor adjacency zone | element | IT,CH | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Zona accanto alla persona sordocieca per l'intervenor; nessun termine consolidato
+kickplate | element | IT,CH | piastra paracolpi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+kiosk | element | IT,CH | chiosco | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+landmark | element | IT | punto di riferimento | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.3 Segnaletica | 
+laundry appliance | element | IT,CH | elettrodomestico per il bucato | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 8.1.6 cita 'lavatrice'
+laundry chute | element | IT,CH | scivolo per la biancheria | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+level entry | element | IT,CH | ingresso a livello | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+lift car | element | IT,CH | cabina dell'ascensore | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.1.12 Ascensore ('cabina') | 
+lift control | element | IT | bottoniera di comando | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.1.12 Ascensore | 
+lift door | element | IT | porte di cabina e di piano | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.1.12 Ascensore | 
+lift shaft | element | IT | vano corsa | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.13 Servoscala e piattaforme elevatrici | Nel DM il termine compare per le piattaforme elevatrici
+light switch | element | IT,CH | interruttore della luce | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 8.0.1 usa 'interruttori'
+light well | element | IT,CH | pozzo di luce | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+lighting transition zone | element | IT,CH | zona di transizione luminosa | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+low surface temperature radiator | element | IT,CH | radiatore a bassa temperatura superficiale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+lowered counter section | element | IT,CH | porzione di bancone abbassata | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 8.1.4 prescrive 'una parte' del bancone con piano a 0,90 m
+luminaire | element | IT,CH | apparecchio illuminante | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+luminaire control | element | IT,CH | comando dell'apparecchio illuminante | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+mechanical plant | element | IT,CH | impianto meccanico | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+medication storage | element | IT,CH | armadio per i farmaci | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+memory box | element | IT,CH | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Contenitore a parete con oggetti personali per l'orientamento di persone con demenza; nessun termine consolidato
+menu | element | IT,CH | menù | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+microwave | element | IT,CH | forno a microonde | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+mirror | element | IT,CH | specchio | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+motion-activated night lighting | element | IT,CH | illuminazione notturna a rilevamento di movimento | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+natural lighting | element | IT | illuminazione naturale | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.1.10 Scale ('illuminazione naturale laterale') | 
+natural lighting | element | CH | illuminazione naturale | TRANSLATION | code_term | other_source | https://www.seco.admin.ch/dam/it/sd-web/ktZXeNk5bDQi/ArGV3-Artikel-15-SECO-AB-2018-IT.pdf | Art. 15 Illuminazione, comma 2 | 
+noise-absorbing floor | element | IT,CH | pavimento fonoassorbente | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+nurse call | element | IT,CH | chiamata infermiere | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+operable partition | element | IT,CH | parete mobile | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+oven | element | IT,CH | forno | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+overhead hoist | element | IT,CH | sollevatore a binario aereo | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+overnight pathway lighting | element | IT,CH | illuminazione notturna del percorso | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pager charging station | element | IT,CH | stazione di ricarica per cercapersone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+panic hardware | element | IT,CH | maniglione antipanico | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+panic hardware | element | IT | dispositivo di apertura manuale UNI EN 1125 | SYNONYM | code_term | instrument | https://www.unipr.it/sites/default/files/2023-11/DM_03_08_2015_Codice_Prevenzione_Incendi.pdf | Tabella S.4-7 (porte lungo le vie d'esodo) | 
+passing bay | element | IT,CH | piazzola di incrocio | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 8.1.9 prevede 'allargamenti' per l'inversione di marcia
+peninsular wc | element | IT,CH | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] WC raggiungibile da entrambi i lati; DM 236/1989 punto 8.1.6 prescrive l'accostamento laterale senza nominare la disposizione
+perch stool | element | IT,CH | sgabello di appoggio | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+personal cooling | element | IT,CH | raffrescamento personale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+personal listening receiver | element | IT,CH | ricevitore personale per l'ascolto | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+personal pager system | element | IT,CH | sistema di cercapersone personale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+planter | element | IT,CH | fioriera | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+platform lift | element | IT | piattaforma elevatrice | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.13 Servoscala e piattaforme elevatrici | 
+pool hoist | element | IT,CH | sollevatore per piscina | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+portable floor hoist | element | IT,CH | sollevatore mobile | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+property boundary | element | IT,CH | confine di proprietà | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+proximal stabilisation surface | element | IT,CH | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Superficie d'appoggio vicina al corpo per stabilizzare la postura; nessun termine consolidato
+public address system | element | IT,CH | impianto di diffusione sonora | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] CPI G.1 definisce il 'sistema di allarme vocale per scopi di emergenza (EVAC)', che è un caso particolare
+pull-out drawer | element | IT,CH | cassetto estraibile | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+push-pad | element | IT,CH | pulsante a placca | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+queue system | element | IT,CH | sistema eliminacode | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+quiet room | element | IT,CH | sala tranquilla | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+quiet zone | element | IT,CH | zona silenziosa | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+radiant heating panel | element | IT,CH | pannello radiante | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ramp | element | IT,CH | rampa | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.1.11 Rampe | 
+ramp | element | CH | rampa | TRANSLATION | code_term | other_source | https://www.inclusione-andicap-ticino.ch/wp-content/uploads/2020/01/norma-sia-500-in-sintesi.pdf | diapositiva 'Rampe' | 
+range hood | element | IT,CH | cappa aspirante | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+reception counter | element | IT,CH | bancone di accoglienza | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+recumbent rest surface | element | IT,CH | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Superficie su cui riposare distesi; nessun termine consolidato come elemento di progetto
+refrigerator | element | IT,CH | frigorifero | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+refuge area | element | IT | spazio calmo | TRANSLATION | code_term | instrument | https://www.unipr.it/sites/default/files/2023-11/DM_03_08_2015_Codice_Prevenzione_Incendi.pdf | G.1.9 Esodo, comma 4 (definizione); S.4.9.1 Spazio calmo | Definito come luogo sicuro temporaneo ove attendere assistenza
+refuge intercom | element | IT | sistema di comunicazione bidirezionale | TRANSLATION | code_term | instrument | https://www.unipr.it/sites/default/files/2023-11/DM_03_08_2015_Codice_Prevenzione_Incendi.pdf | S.4.9.1 Spazio calmo, comma 2 lett. a | 
+remote captioning network connection | element | IT,CH | collegamento di rete per sottotitolazione da remoto | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+remote door release | element | IT,CH | apriporta elettrico | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+switch | element | IT | interruttore | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.0.1 Modalità di misura ('apparecchi di comando, interruttori, prese, pulsanti') | 
+rooflight | element | IT,CH | lucernario | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+safe | element | IT,CH | cassaforte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+scene controller | element | IT,CH | controllore di scenari | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+seated task provision | element | IT,CH | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Predisposizione per svolgere un compito da seduti; nessun termine consolidato
+seating alcove | element | IT,CH | nicchia con sedute | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sensory activity zone | element | IT,CH | zona di attività sensoriale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sensory gradient | element | IT,CH | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Variazione graduale dell'intensità degli stimoli sensoriali tra spazi; nessun termine consolidato
+sensory retreat | element | IT,CH | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Spazio di ritiro a bassa stimolazione per ridurre il sovraccarico sensoriale; nessun termine consolidato
+sensory transition buffer | element | IT,CH | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Zona intermedia che attenua il passaggio tra ambienti con stimoli molto diversi; nessun termine consolidato
+sensory-reduced workstation | element | IT,CH | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Postazione di lavoro con stimoli sensoriali ridotti; nessun termine consolidato
+service counter | element | IT | bancone | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.1.4 Arredi fissi ('banconi') | 
+shelf | element | IT,CH | mensola | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+shelf unit | element | IT,CH | scaffale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+shower | element | IT | doccia | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.6 Servizi igienici | 
+shower control | element | IT,CH | miscelatore della doccia | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 4.1.6 cita 'miscelatori termostatici'
+sign | element | IT | cartello | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.3 Segnaletica | 
+sink | element | IT | lavello | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.7 Cucine | 
+sip-and-puff interface | element | IT,CH | comando a soffio e aspirazione (sip-and-puff) | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sling | element | IT,CH | imbracatura | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+smart lock | element | IT,CH | serratura intelligente | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+soap and shampoo dispenser | element | IT,CH | dispenser di sapone e shampoo | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+solar shading | element | IT,CH | schermatura solare | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sound field system | element | IT,CH | sistema di amplificazione a campo sonoro | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+staff contact point | element | IT,CH | punto di contatto con il personale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+stair nosing | element | IT,CH | bordo del gradino | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 8.1.10 descrive il 'profilo del gradino' e l'aggetto del grado
+stairlift | element | IT | servoscala | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.13 Servoscala e piattaforme elevatrici | 
+stairlift | element | IT | montascale | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+stairwell pressurisation | element | IT,CH | pressurizzazione del vano scala | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] CPI usa la formulazione 'mantenuto in sovrappressione'
+supplemental radiant heating | element | IT,CH | riscaldamento radiante integrativo | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile building map station | element | IT,CH | postazione con mappa tattile dell'edificio | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile departure board | element | IT,CH | tabellone tattile delle partenze | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile map | element | IT,CH | mappa tattile | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile model | element | IT,CH | plastico tattile | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile texture variety | element | IT,CH | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Varietà di texture percepibili al tatto; nessun termine consolidato
+tactile transition strip | element | IT,CH | fascia tattile di segnalazione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 8.1.10 prescrive un 'segnale al pavimento (fascia di materiale diverso ...)'
+tap | element | IT | rubinetto | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.1.6 Servizi igienici | 
+task lighting | element | IT,CH | illuminazione localizzata del posto di lavoro | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermal envelope | element | IT,CH | involucro edilizio | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermal mass | element | IT,CH | massa termica | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermal zoning | element | IT,CH | zonizzazione termica | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermostat | element | IT,CH | termostato | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+through-floor lift | element | IT | piattaforma elevatrice | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.13 Servoscala e piattaforme elevatrici | Il DM non distingue la variante tra piani
+toilet | element | IT | tazza w.c. | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.6 Servizi igienici | 
+toilet door | element | IT,CH | porta del servizio igienico | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+toilet roll holder | element | IT,CH | portarotolo | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+toilet seat | element | IT,CH | sedile del w.c. | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+towel hook | element | IT,CH | gancio per asciugamani | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+transition zone | element | IT,CH | zona di transizione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tunable white luminaire | element | IT,CH | apparecchio illuminante a bianco variabile | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+uninterruptible power supply | element | IT,CH | gruppo di continuità (UPS) | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vibrating wake-up alarm | element | IT,CH | sveglia a vibrazione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vibration isolation pad | element | IT,CH | supporto antivibrante | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vibrotactile floor panel | element | IT,CH | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Pannello a pavimento che trasmette segnali vibratori; nessun termine consolidato
+visual intercom | element | IT,CH | videocitofono | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+view to nature | element | IT,CH | vista sul verde | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vision panel | element | IT,CH | vetro di visione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+visual paging display | element | IT,CH | display di chiamata visiva | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+visual schedule board | element | IT,CH | agenda visiva | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wall surface | element | IT,CH | superficie delle pareti | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wardrobe | element | IT,CH | armadio | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wardrobe door | element | IT,CH | anta dell'armadio | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wardrobe rail | element | IT,CH | barra appendiabiti dell'armadio | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wash basin | element | IT | lavabo | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.6 Servizi igienici | 
+water feature | element | IT,CH | elemento d'acqua | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wet room | element | IT,CH | bagno con doccia a filo pavimento | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 8.1.6 prescrive 'la doccia deve essere a pavimento'
+wheelchair position | element | IT,CH | postazione per sedia a ruote | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wheelchair position | element | CH | postazione per carrozzella | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] La norma SIA 500 (riassunto Inclusione Andicap Ticino, diapositiva 'Tipi di andicap considerati') usa 'carrozzella'; la forma completa è composta e non attestata
+window | element | IT | finestra | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.1.3 Infissi esterni | 
+window operator | element | IT,CH | meccanismo di apertura della finestra | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 4.1.3 parla di 'meccanismi di apertura e chiusura'
+window sill | element | IT,CH | davanzale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+window stay | element | IT,CH | fermafinestra | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wireless pendant | element | IT,CH | ciondolo di allarme senza fili | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+work surface | element | IT | piano di lavoro | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.4 Arredi fissi ('piano di lavoro dello sportello') | 
+workstation | element | IT,CH | postazione di lavoro | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+zero-threshold shower | element | IT | doccia a pavimento | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.6 Servizi igienici | 
+clear width | parameter | IT | luce netta | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.0.1 Modalità di misura ('Luce netta porta') | Nel DM riferita alle porte; per corridoi e rampe il DM usa 'larghezza minima'
+clear width | parameter | IT | larghezza utile di passaggio | SYNONYM | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.0.1 Modalità di misura | 
+clear width | parameter | CH | larghezza in luce | TRANSLATION | regional_variant | other_source | https://www.inclusione-andicap-ticino.ch/wp-content/uploads/2020/01/norma-sia-500-in-sintesi.pdf | diapositiva 'Porte e passaggi' | 
+provision proportion | parameter | IT,CH | quota di dotazione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 8.2.3 esprime la proporzione come 'nella misura minima di 1 ogni 50'
+run length | parameter | IT | sviluppo lineare | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.9 Percorsi orizzontali e corridoi ('ogni 10 m di sviluppo lineare') | 
+spacing | parameter | IT,CH | interasse | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+notice period | parameter | IT,CH | periodo di preavviso | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+temperature variation over time | parameter | IT,CH | variazione della temperatura nel tempo | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+response time | parameter | IT,CH | tempo di risposta | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+signal sound level | parameter | IT,CH | livello sonoro del segnale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+air temperature | parameter | IT,CH | temperatura dell'aria | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+auto-shutoff delay | parameter | IT,CH | ritardo di spegnimento automatico | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+backup power duration | parameter | IT,CH | autonomia dell'alimentazione di emergenza | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 8.1.12 usa 'autonomia minima' per la luce d'emergenza dell'ascensore
+grip diameter | parameter | IT,CH | diametro di presa | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 8.1.6 indica il 'diametro' del corrimano
+inclination angle | parameter | IT,CH | angolo di inclinazione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+height above finish floor or ground | parameter | IT | altezza dal piano di calpestio | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.0.1 Modalità di misura | 
+travel distance | parameter | IT,CH | distanza di percorrenza | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+clear floor area | parameter | IT | spazio libero | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.4 Arredi fissi ('adeguato spazio libero') | Il DM usa anche 'spazi di manovra' (punto 8.0.2) per la sedia a ruote
+clearance | parameter | IT | spazio di rispetto | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | art. 9 punto 9.1.1 Percorsi orizzontali ('Spazio laterale di rispetto') | 
+placement offset | parameter | IT,CH | scostamento di posizione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+depth | parameter | IT | profondità | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.6 Servizi igienici ('profondità minima') | 
+component size | parameter | IT,CH | dimensione del componente | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+captioning accuracy | parameter | IT,CH | accuratezza dei sottotitoli | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+carbon dioxide concentration | parameter | IT,CH | concentrazione di anidride carbonica | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+coverage proportion | parameter | IT,CH | proporzione di copertura | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+character height | parameter | IT,CH | altezza dei caratteri | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+count | parameter | IT,CH | numero | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+chroma | parameter | IT,CH | croma | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+colour rendering index | parameter | IT,CH | indice di resa cromatica | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+colour rendering index | parameter | CH | resa dei colori | TRANSLATION | regional_variant | other_source | https://www.seco.admin.ch/dam/it/sd-web/ktZXeNk5bDQi/ArGV3-Artikel-15-SECO-AB-2018-IT.pdf | sezione 'Resa dei colori' (Art. 15 Illuminazione) | Titolo di sezione della guida SECO
+level difference | parameter | IT,CH | dislivello | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.2 Pavimenti | 
+daylight availability | parameter | IT,CH | disponibilità di luce naturale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] SECO Art. 15 usa 'luce naturale'
+illuminance | parameter | IT,CH | illuminamento | TRANSLATION | code_term | other_source | https://www.seco.admin.ch/dam/it/sd-web/ktZXeNk5bDQi/ArGV3-Artikel-15-SECO-AB-2018-IT.pdf | Art. 15 Illuminazione, tabella 315-1 ('Illuminamento') | 
+door hold-open time | parameter | IT,CH | tempo di mantenimento dell'apertura della porta | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 8.1.12: le porte restano aperte 'per almeno 8 secondi'
+door opening time | parameter | IT | tempo di apertura delle porte | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.1.12 Ascensore ('tempi di apertura e chiusura delle porte') | 
+operating travel | parameter | IT,CH | corsa di azionamento | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+duct velocity | parameter | IT,CH | velocità dell'aria nel condotto | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wait duration | parameter | IT,CH | tempo di attesa | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sight distance | parameter | IT,CH | distanza di visibilità | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+loop field strength | parameter | IT,CH | intensità del campo magnetico dell'anello a induzione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+filtration efficiency | parameter | IT,CH | efficienza di filtrazione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+luminous intensity | parameter | IT,CH | intensità luminosa | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+flash rate | parameter | IT,CH | frequenza di lampeggio | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+flicker frequency | parameter | IT,CH | frequenza di sfarfallio | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] SECO Art. 15 usa 'sfarfallio'
+flicker modulation depth | parameter | IT,CH | profondità di modulazione dello sfarfallio | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+room area | parameter | IT,CH | superficie del locale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+surface gradient | parameter | IT,CH | pendenza | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.11 Rampe ('La pendenza delle rampe') | 
+surface temperature | parameter | IT,CH | temperatura superficiale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+frequency response | parameter | IT,CH | risposta in frequenza | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ventilation rate | parameter | IT,CH | portata di ventilazione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+surface gloss | parameter | IT,CH | lucentezza della superficie | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+grating gap width | parameter | IT,CH | larghezza delle maglie del grigliato | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 8.2.2 parla di 'maglie' dei grigliati
+illuminance ratio | parameter | IT,CH | rapporto di illuminamento | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] SECO usa 'coefficiente di uniformità' per un rapporto affine
+indoor ambient noise level | parameter | IT,CH | livello di rumore ambientale interno | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sound insulation rating | parameter | IT | indice di valutazione del potere fonoisolante apparente | TRANSLATION | code_term | instrument | https://www.anit.it/wp-content/uploads/2015/02/DPCM-5-dicembre-1997.pdf | Allegato A, indici di valutazione (R'w) | 
+inter-room temperature difference | parameter | IT,CH | differenza di temperatura tra i locali | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+light transmission | parameter | IT,CH | trasmissione luminosa | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+load rating | parameter | IT | portata | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.13 Servoscala e piattaforme elevatrici ('Portata') | 
+cable cross-section | parameter | IT,CH | sezione del cavo | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+luminaire cutoff angle | parameter | IT,CH | angolo di schermatura dell'apparecchio illuminante | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+maintenance interval | parameter | IT,CH | intervallo di manutenzione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+melanopic illuminance | parameter | IT,CH | illuminamento melanopico | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+luminance contrast | parameter | IT,CH | contrasto di luminanza | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+material density | parameter | IT,CH | densità del materiale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+outlet water temperature | parameter | IT,CH | temperatura dell'acqua erogata | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pattern spatial frequency | parameter | IT,CH | frequenza spaziale del motivo | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+detection range | parameter | IT,CH | raggio di rilevamento | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ingress protection rating | parameter | IT,CH | grado di protezione IP | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+planting density | parameter | IT,CH | densità di piantumazione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pre-heating lead time | parameter | IT,CH | anticipo di preriscaldamento | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pressure differential | parameter | IT,CH | differenza di pressione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ramp run length | parameter | IT | lunghezza della rampa | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.0.1 Modalità di misura ('Lunghezza di una rampa') | 
+rise | parameter | IT | alzata | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.10 Scale ('rapporto tra alzata e pedata') | 
+operating torque | parameter | IT,CH | coppia di azionamento | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 8.1.1 esprime lo sforzo come 'pressione non superiore a 8 kg'
+signal-to-noise ratio | parameter | IT,CH | rapporto segnale/rumore | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+size of graphical symbols | parameter | IT,CH | dimensione dei simboli grafici | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+slip resistance | parameter | IT,CH | resistenza allo scivolamento | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+slip resistance | parameter | IT | coefficiente di attrito | SYNONYM | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.2.2 Pavimentazioni | Il DM definisce 'antisdrucciolevole' tramite il coefficiente di attrito
+solar heat gain coefficient | parameter | IT,CH | fattore solare | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+speed | parameter | IT | velocità | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.13 Servoscala e piattaforme elevatrici ('Velocità') | 
+tactile character relief height | parameter | IT,CH | altezza del rilievo dei caratteri tattili | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile dome height | parameter | IT,CH | altezza delle cupole tattili | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile rib height | parameter | IT,CH | altezza delle nervature tattili | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermal transmittance | parameter | IT,CH | trasmittanza termica | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermostat setpoint range | parameter | IT,CH | intervallo di regolazione del termostato | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+volatile organic compound concentration | parameter | IT,CH | concentrazione di composti organici volatili (COV) | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+travel time | parameter | IT,CH | tempo di percorrenza | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+unified glare rating | parameter | IT,CH | indice unificato di abbagliamento (UGR) | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] SECO Art. 15 usa 'abbagliamento'
+vibration magnitude | parameter | IT,CH | ampiezza della vibrazione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vibration frequency | parameter | IT,CH | frequenza di vibrazione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+visual character height | parameter | IT,CH | altezza dei caratteri visivi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+window-to-wall ratio | parameter | IT,CH | rapporto tra superficie finestrata e parete | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+engineering discipline coordination | method | IT,CH | coordinamento delle discipline impiantistiche | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+spatial change protocol | method | IT,CH | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Procedura per gestire le modifiche degli spazi in modo coordinato; nessun termine consolidato
+commissioning and compliance testing | method | IT,CH | collaudo e verifiche di conformità | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 art. 11 e DPR 503/1996 art. 21 intitolati 'Verifiche'
+periodic testing and maintenance | method | IT,CH | controlli periodici e manutenzione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+attention restoration criteria | method | IT,CH | criteri per il recupero dell'attenzione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fragrance-free policy and compliance | method | IT,CH | politica senza profumi e verifica del rispetto | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+cleaning specification preserving surface performance | method | IT,CH | capitolato di pulizia che preserva le prestazioni delle superfici | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+person-centred practice | method | IT,CH | pratica centrata sulla persona | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+conflict register | method | IT,CH | registro dei conflitti | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+design-stage gate and brief | method | IT,CH | verifica di fase progettuale e documento di indirizzo alla progettazione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+evacuation and emergency planning | method | EU,IT | pianificazione delle emergenze | TRANSLATION | code_term | instrument | https://www.edizionieuropee.it/law/html/214/eu3_03_001015.html | Allegato III, lettera i) ('vie d'evacuazione e ... pianificazione delle emergenze') | 
+specialist consultant engagement | method | IT,CH | coinvolgimento di consulenti specialistici | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+occupational therapy assessment | method | IT,CH | valutazione di terapia occupazionale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+workplace | space | IT,CH | luogo di lavoro | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] SECO Art. 15 usa 'locali di lavoro' e 'posti di lavoro'
+hospitality building | space | IT,CH | struttura ricettiva | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] CPI capitolo V.5 intitolato 'Attività ricettive turistico-alberghiere'
+entry or reception | space | IT,CH | ingresso o accoglienza | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+assembly space | space | IT,CH | luogo di riunione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DPR 503/1996 art. 2 comma 4 cita 'sale per riunioni, conferenze o spettacoli'
+supported residential setting | space | IT,CH | struttura residenziale assistita | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+bathroom | space | IT,CH | bagno | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 4.1.6 usa 'servizi igienici' per il locale
+bathroom | space | CH | locale bagno | TRANSLATION | regional_variant | other_source | https://www.inclusione-andicap-ticino.ch/wp-content/uploads/2020/01/norma-sia-500-in-sintesi.pdf | diapositiva 'Locale bagno' | 
+bedroom | space | IT,CH | camera da letto | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+education building | space | IT | edificio scolastico | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1996_0503.htm | art. 23 Edifici scolastici | 
+meeting space | space | IT,CH | spazio per riunioni | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+healthcare building | space | IT | struttura sanitaria | TRANSLATION | code_term | instrument | https://www.unipr.it/sites/default/files/2023-11/DM_03_08_2015_Codice_Prevenzione_Incendi.pdf | capitolo V.11 Strutture sanitarie | 
+cultural building | space | IT,CH | edificio culturale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 4.4 cita 'strutture destinate ad attività ... culturali'
+entry | space | IT,CH | ingresso | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fitting room | space | IT,CH | camerino di prova | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+quiet or sensory space | space | IT,CH | spazio tranquillo o sensoriale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+garage and vehicle space | space | IT | autorimessa e spazi per veicoli | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.14 Autorimesse ('autorimesse') | Il DM usa solo 'autorimessa'; 'spazi per veicoli' è aggiunto
+hallway and internal circulation | space | IT | percorsi orizzontali e corridoi | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.9 Percorsi orizzontali e corridoi | 
+kitchen | space | IT | cucina | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.7 Cucine | 
+transport building | space | IT,CH | edificio per il trasporto dei passeggeri | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DPR 503/1996 art. 25 e 28 trattano 'stazioni' e 'aerostazioni'
+living room | space | IT,CH | soggiorno | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+retail and commercial building | space | IT,CH | edificio commerciale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] CPI capitolo V.8 intitolato 'Attività commerciali'
+plant room | space | IT | locale tecnico | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | art. 7 punto 7.4 ('locali tecnici') | 
+primary occupied space | space | IT,CH | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Ambiente in cui le persone si trattengono principalmente; nessun termine consolidato come categoria
+staircase | space | IT,CH | vano scala | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+waiting area | space | IT | spazio d'attesa | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.1.4 Arredi fissi ('spazio d'attesa') | 
+stair | element | IT | scala | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.1.10 Scale | 
+step | element | IT | gradino | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.10 Scale | 
+kerb ramp | element | IT | raccordo tra marciapiede e spazio carrabile | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1996_0503.htm | art. 5 Marciapiedi comma 1 | Forma del regolamento al plurale ('raccordi')
+accessible route | element | IT | percorso accessibile | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1996_0503.htm | art. 4 Spazi pedonali comma 1 | 
+pedestrian crossing | element | IT | attraversamento pedonale | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1996_0503.htm | art. 6 Attraversamenti pedonali | 
+paved surface | element | IT | pavimentazione | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.2.2 Pavimentazioni | 
+bollard | element | IT | dissuasore | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1996_0503.htm | art. 10 Parcheggi comma 3 | 
+protruding object | element | IT | elemento sporgente | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.2.1 Percorsi ('elementi sporgenti dai fabbricati') | 
+passenger drop-off zone | element | IT,CH | area di fermata per salita e discesa dei passeggeri | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+parking access aisle | element | IT,CH | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Fascia libera a fianco del posto auto per il trasferimento; la guida SIA 500 (Ticino) parla di 'superficie libera' di fianco al 'posteggio'
+ticket or payment machine | element | EU,IT | macchina per l'emissione di biglietti | TRANSLATION | code_term | instrument | https://www.edizionieuropee.it/law/html/214/eu3_03_001015.html | art. 2 paragrafo 1 lettera b) | 
+ticket or payment machine | element | EU,IT | terminale di pagamento | SYNONYM | code_term | instrument | https://www.edizionieuropee.it/law/html/214/eu3_03_001015.html | art. 2 paragrafo 1 lettera b) | 
+revolving door | element | IT | porta girevole | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.1.1 Porte | 
+power-assisted door operator | element | IT,CH | automazione per porte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door viewer | element | IT,CH | spioncino | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+escalator and moving walkway | element | IT,CH | scale mobili e marciapiedi mobili | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wheelchair space in assembly seating | element | IT,CH | posto per sedia a ruote tra i posti a sedere | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wheelchair space in assembly seating | element | CH | posto per carrozzella tra i posti a sedere | TRANSLATION | regional_variant | model_seed |  |  | [UNVERIFIED-TERMS] 'carrozzella' attestato nella guida SIA 500 (Ticino); la forma completa non è attestata
+stage and platform access | element | IT,CH | accesso a palcoscenico e pedane | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+drinking fountain | element | IT,CH | fontanella d'acqua potabile | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vending machine | element | IT,CH | distributore automatico | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 8.1.4 parla di 'apparecchiature automatiche di qualsiasi genere ad uso del pubblico'
+power outlet | element | IT,CH | presa di corrente | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 8.0.1 usa 'prese'
+emergency lighting | element | IT | illuminazione di sicurezza | TRANSLATION | code_term | instrument | https://www.unipr.it/sites/default/files/2023-11/DM_03_08_2015_Codice_Prevenzione_Incendi.pdf | S.4.5.10 Illuminazione di sicurezza | 
+emergency lighting | element | CH | illuminazione di emergenza | SYNONYM | code_term | other_source | https://www.seco.admin.ch/dam/it/sd-web/ktZXeNk5bDQi/ArGV3-Artikel-15-SECO-AB-2018-IT.pdf | sezione 'Illuminazione di emergenza' (Art. 15) | 
+emergency exit signage | element | IT | segnaletica d'esodo ed orientamento | TRANSLATION | code_term | instrument | https://www.unipr.it/sites/default/files/2023-11/DM_03_08_2015_Codice_Prevenzione_Incendi.pdf | S.4.5.9 Segnaletica d'esodo ed orientamento | 
+evacuation chair | element | IT | sedia d'evacuazione | TRANSLATION | code_term | instrument | https://www.unipr.it/sites/default/files/2023-11/DM_03_08_2015_Codice_Prevenzione_Incendi.pdf | Tabella S.4-8 (segnale UNI EN ISO 7010 E060); S.4.9.1 comma 2 lett. b | 
+fire exit route | element | IT | via d'esodo | TRANSLATION | code_term | instrument | https://www.unipr.it/sites/default/files/2023-11/DM_03_08_2015_Codice_Prevenzione_Incendi.pdf | Tabella S.4-8 (segnale E001) e S.4.5.9 | 
+hand dryer and towel dispenser | element | IT,CH | asciugamani elettrico e distributore di asciugamani | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+baby change table | element | IT,CH | fasciatoio | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+changing room bench | element | IT,CH | panca dello spogliatoio | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DPR 503/1996 art. 23 comma 3 cita 'spogliatoi'
+shower seat | element | IT,CH | sedile per doccia | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 8.1.6 prescrive 'sedile ribaltabile'
+glass manifestation | element | IT,CH | segnalazione delle superfici vetrate | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 4.1.1: le porte vetrate vanno individuate con 'opportuni segnali'
+directory board | element | IT,CH | pannello di orientamento | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+direction sign | element | IT | cartello di indicazione | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.3 Segnaletica | 
+infrared listening system | element | IT,CH | sistema di ascolto a infrarossi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+FM listening system | element | IT,CH | sistema di ascolto FM | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+emergency voice communication | element | IT,CH | comunicazione vocale di emergenza | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] CPI usa 'sistema di comunicazione bidirezionale' (S.4.9.1) e 'sistema di allarme vocale per scopi di emergenza (EVAC)' (G.1)
+text relay and video relay point | element | IT,CH | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Punto da cui si usa un servizio di relè testuale o video per comunicare con persone sorde; nessun termine consolidato
+balcony threshold | element | IT | soglia del balcone | TRANSLATION | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 4.1.8 Balconi e terrazze | 
+mailbox and parcel locker | element | IT,CH | cassetta postale e armadietto per pacchi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 8.1.4 usa 'cassette per la posta'
+mailbox and parcel locker | element | IT | cassette per la posta | SYNONYM | code_term | instrument | https://www.bosettiegatti.eu/info/norme/statali/1989_0236.htm | punto 8.1.4 Arredi fissi | Attesta solo la parte cassetta postale
+protrusion | parameter | IT,CH | sporgenza | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 8.2.1 cita 'elementi sporgenti'
+crossing time | parameter | IT,CH | tempo di attraversamento | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DPR 503/1996 art. 6 comma 4 parla di 'tempi sufficienti per l'attraversamento'
+walking speed | parameter | IT,CH | velocità di deambulazione | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+surface firmness and stability | parameter | IT,CH | compattezza e stabilità della superficie | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+stair flight length | parameter | IT,CH | lunghezza della rampa di scale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DM 236/1989 punto 4.1.10 comma 2: 'la lunghezza delle rampe deve essere contenuta'
+co-design with disabled people | method | IT,CH | co-progettazione con persone con disabilità | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wayfinding walk-through audit | method | IT,CH | sopralluogo di verifica dell'orientamento (wayfinding) | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]

@@ -1245,14 +1245,17 @@ else:
     _n0 = _cnt()
     d_none, e1 = ok(db.cell_status, _P_none)
     d_fig, e2 = ok(db.cell_status, _P_fig)
+    # A pair is owed until its unit is saturated (db.unit_state, DESIGN.md 2026-12-15 §3.4), searched or not.
+    with db.connect(readonly=True) as _c:
+        _term = _c.execute("SELECT term_id FROM base_parameters WHERE parameter_id=?", (_P_none,)).fetchone()[0]
+        _owed = sorted(f"{a}/{b}" for a, b in _c.execute("SELECT language, jurisdiction FROM v_research_scope").fetchall()
+                       if db.unit_state(_c, _term, a, b, db.research_config())["state"] != "saturated")
     record("T034-01", "a parameter with no figures reports nothing held at judgment and evidence and no determination, and its owed pairs are read "
-           "from the scope",
+           "from the scope and the unit state",
            e1 is None and d_none["stages"]["judgment"]["held"] == [] and d_none["stages"]["evidence"]["held"] == []
            and d_none["stages"]["specification"]["held"] == []
            and sorted(d_none["stages"]["research"]["owed"]["scope_unrecorded"] + d_none["stages"]["research"]["owed"]["pairs_in_scope"])
-           == sorted(f"{a}/{b}" for a, b in q("SELECT language, jurisdiction FROM lang_jur_map WHERE COALESCE(scope_status, 'in-scope') <> 'scoped-out' "
-                                              "AND NOT (language, jurisdiction) IN (SELECT UPPER(language), jurisdiction FROM search_executions "
-                                              "WHERE parameter_id = ? AND deferred_reason IS NULL)", _P_none)), e1)
+           == _owed, e1)
     _judged = [r[0] for r in q("SELECT extraction_id FROM source_value_extractions WHERE parameter_id=? AND retired_at IS NULL ORDER BY extraction_id", _P_fig)]
     _led = {st: [r[0] for r in q("SELECT ref_id FROM v_scan_ledger WHERE parameter_id=? AND status=? ORDER BY ref_id", _P_fig, st)]
             for st in ("EXTRACTED", "STATED-ABSENT", "READ-NOTHING-FOUND", "NOT-READ", "READ-PARTIAL")}
@@ -1497,7 +1500,8 @@ else:
                all(e is None and now == v for v, (e, now) in _out.items()) and bool(_bad) and "power_chair" in _bad, (_out, _bad))
 
 print("Section T080: a search that found nothing states its cause, or was not run")
-_cls80 = sorted(dbcore.schema_choices("search_executions", "absence_class"))
+# genuine_absence last: it alone needs an attested fired form (G2a, RD1), so the generic cases take another class
+_cls80 = sorted(dbcore.schema_choices("search_executions", "absence_class"), key=lambda c: (c == "genuine_absence", c))
 _r0 = refusal(db.log_search, **search(results_found=0))
 _r0b = refusal(db.log_search, **search(results_found=0, backfill=1))
 record("T080-01", "log-search refuses a zero-result search with no cause, backfill included, naming every value of the column's CHECK and the deferral for a request that returned no result list",
@@ -1522,9 +1526,9 @@ record("T080-05", "through the CLI, a search that states no count (so 0) and no 
        _cli80.returncode != 0 and _cli80.stderr.lstrip().startswith("REFUSING") and "--results-found 0 needs" in _cli80.stderr,
        (_cli80.returncode, _cli80.stderr[:200]))
 with scratch() as c:
-    _cell = c.execute("SELECT slug, language, jurisdiction FROM v_coverage_priority WHERE jurisdiction IN (SELECT jurisdiction_code FROM base_jurisdictions) AND language IN (SELECT language FROM lang_jur_map) ORDER BY priority_score DESC, slug LIMIT 1").fetchone()
+    _cell = c.execute("SELECT slug, language, jurisdiction FROM v_coverage_priority WHERE jurisdiction IN (SELECT jurisdiction_code FROM base_jurisdictions) AND language IN (SELECT language FROM lang_jur_map) AND language IN (SELECT language FROM v_attested_term_forms) ORDER BY priority_score DESC, slug LIMIT 1").fetchone()
     if _cell is None:
-        skip("T080-06", "no owed cell on the live database")
+        skip("T080-06", "no owed cell in a language with an attested form on the live database")
     else:
         _q = lambda: c.execute("SELECT COUNT(*) FROM v_coverage_priority WHERE slug=? AND language=? AND jurisdiction=?", tuple(_cell)).fetchone()[0]
         _n0 = _q()
@@ -1532,8 +1536,11 @@ with scratch() as c:
                                             deferred_reason="TASK-FIXTURE the request returned 403", dry_run=False))
         c.commit()
         _n1 = _q()
+        _f80, _a80 = c.execute("SELECT form_id, alias FROM v_attested_term_forms WHERE language=? ORDER BY form_id LIMIT 1",
+                               (_cell[1],)).fetchone()     # a search that ran: a genuine absence fires an attested form (G2a)
         _o2, _e2 = ok(db.log_search, **search(slug=_cell[0], language=_cell[1], jurisdiction=_cell[2], results_found=0,
-                                              absence_class=_cls80[0], dry_run=False))
+                                              absence_class="genuine_absence", form_ids=[_f80], query_text=_a80,
+                                              dry_run=False))
         c.commit()
         _n2 = _q()
         record("T080-06", "a deferred search (not run) leaves its cell on the owed list and a search that ran takes it off (migration 137)",
@@ -1574,7 +1581,7 @@ else:
                    (_err, _res, (_dr, _ac), _before["examined_empty"], _after["never_examined"]["deferred_searches"], _listed))
     if feature("T081A-02", "--set-deferred-reason refuses a blank reason, a found, classed, already-deferred or admitting row, "
                "and both flags in one call, writing nothing", _has81, "amend_search(set_deferred_reason=...)"):
-        _cls81 = sorted(dbcore.schema_choices("search_executions", "absence_class"))
+        _cls81 = _cls80                                   # genuine_absence last (G2a)
         _out81 = {}
         with scratch() as c:
             _found = c.execute("SELECT exec_id FROM search_executions WHERE results_found > 0 ORDER BY exec_id LIMIT 1").fetchone()
@@ -5316,6 +5323,119 @@ else:
     record("OD146-01", "REF-00993 (DPI日本会議, Co-1) is credited from its logged page: its corporate name without the "
            "parenthetical gloss occurs in the bytes", len(_cr993) == len(_p993) > 0, (_m993, _u993))
 _c993.close()
+
+# ───── Research design 2026-12-15, §6.1 rank 1: a fired form is in the query (G2); genuine_absence needs an attested
+# fired form (G2a); the typed saturation signal is no longer written. Forms are chosen live, never typed.
+print("Section RD1: log-search ties each fired form to the query, and an absence to an attested form")
+def _ok(fn, *a, **k):
+    """`ok`, which a section above rebinds to a bool at module level."""
+    try:
+        return fn(*a, **k), None
+    except Exception as exc:  # noqa: BLE001
+        return None, f"{type(exc).__name__}: {exc}"
+
+
+_att = q("SELECT form_id, alias FROM v_attested_term_forms WHERE language='EN' ORDER BY form_id LIMIT 1")
+_unatt = q("SELECT form_id, alias FROM term_aliases WHERE upper(language)='EN' AND form_id NOT IN "
+           "(SELECT form_id FROM v_attested_term_forms) ORDER BY form_id LIMIT 1")
+if not (_att and _unatt):
+    skip("RD1", "no live English form both attested and unattested")
+else:
+    (_fa, _aa), (_fu, _au) = tuple(_att[0]), tuple(_unatt[0])
+    _en = lambda **o: search(language="EN", jurisdiction=None, **o)      # noqa: E731
+    _r = refusal(db.log_search, **_en(query_text="TASK-FIXTURE zzqueryword", form_ids=[_fa]))
+    record("RD1-01", "G2: a --form-id whose form does not occur in the query is refused, naming the form and the query",
+           bool(_r) and repr(_aa) in _r and "zzqueryword" in _r, _r)
+    _res, _err = _ok(db.log_search, **_en(query_text=f'"{_aa.upper()}"  TASK-FIXTURE', form_ids=[_fa]))
+    record("RD1-02", "control: the form inside the query, in another case and in quotes, is accepted (the fold of "
+           "retrieval_log.normalise_quote)", _err is None, _err)
+    _zero = dict(results_found=0, absence_class="genuine_absence")
+    _rs = {"no form": refusal(db.log_search, **_en(query_text="TASK-FIXTURE", **_zero)),
+           "unattested only": refusal(db.log_search, **_en(query_text=f"{_au} TASK-FIXTURE", form_ids=[_fu], **_zero))}
+    record("RD1-03", "G2a: genuine_absence with no fired form, or with only an unattested one, is refused by name",
+           all(_rs.values()) and all("v_attested_term_forms" in v for v in _rs.values()), _rs)
+    _oks = [_ok(db.log_search, **_en(query_text=f"{_aa} TASK-FIXTURE", form_ids=[_fa], **_zero))[1],
+            _ok(db.log_search, **_en(query_text="TASK-FIXTURE", results_found=0, absence_class="query_shape_failure"))[1]]
+    record("RD1-04", "control: genuine_absence with an attested fired form in the query, and a query_shape_failure with "
+           "no form, are accepted", _oks == [None, None], _oks)
+    _bare = scalar("SELECT exec_id FROM search_executions WHERE results_found=0 AND deferred_reason IS NULL AND "
+                   "absence_class IS NULL AND exec_id NOT IN (SELECT f.exec_id FROM search_execution_forms f JOIN "
+                   "v_attested_term_forms USING (form_id)) ORDER BY exec_id LIMIT 1")
+    if _bare is None:
+        skip("RD1-05", "no live unclassed empty search without an attested form")
+    else:
+        _r = refusal(db.amend_search, _bare, "TASK-FIXTURE RD1", session=S, dry_run=True,
+                     set_absence_class="genuine_absence")
+        record("RD1-05", "G2a holds on amend-search --set-absence-class too (a row with no attested fired form)",
+               bool(_r) and "v_attested_term_forms" in _r, _r)
+_cli_sat = cli("log-search", "--results-found", "1", "--slug", SLUG, "--language", LANG, "--query-text", "q", "--engine",
+               "web", "--depth-method", "scoping", "--prior-expectation", "nothing", "--session", S, "--dry-run",
+               "--saturation-signal", "saturated")
+record("RD1-06", "log-search no longer accepts --saturation-signal (saturation is computed from the search log)",
+       _cli_sat.returncode != 0 and "saturation" in _cli_sat.stderr
+       and "saturation_signal" not in inspect.signature(db.log_search).parameters, (_cli_sat.returncode, _cli_sat.stderr[-200:]))
+
+# ───── §6.1 rank 5: the owner's research-priority group of a jurisdiction, written by a verb citing an owner entry.
+print("Section RD5: set-research-priority writes base_jurisdictions.research_priority and its warrant")
+_rp_ok = feature("RD5-01", "set-research-priority exists", hasattr(db, "set_research_priority"), "db.set_research_priority")
+_rp_vals = sorted(dbcore.schema_choices("base_jurisdictions", "research_priority") or [])
+# The warrant must place the code in the group (dbcore.ledger_quote_line_names): the owner entry that names every group
+# value of the CHECK and places a held code on a group's quoted line, a held code it places, and a held code it does
+# not name (derived from the ledger, never typed).
+_rp_codes = [r[0] for r in q("SELECT jurisdiction_code FROM base_jurisdictions WHERE kind <> 'sub-national' ORDER BY 1")]
+_RP_H = next((h for h in _dated if h.startswith(dbcore.LEDGER_OWNER_PREFIX) and _rp_vals
+              and all(dbcore.ledger_entry_names(h, v) for v in _rp_vals)
+              and any(dbcore.ledger_quote_line_names(h, j, v) for j in _rp_codes for v in _rp_vals)), None)
+_rp_code = next((j for j in _rp_codes if _RP_H and any(dbcore.ledger_quote_line_names(_RP_H, j, v) for v in _rp_vals)),
+                None)
+_rp_unnamed = next((j for j in _rp_codes if _RP_H and not dbcore.ledger_entry_names(_RP_H, j)), None)
+if _rp_ok and _rp_vals and _RP_H and _rp_code and _rp_unnamed and _OWNER_H and _DELEG_H and _OTHER_H:
+    with scratch() as c:
+        _was = c.execute("SELECT research_priority FROM base_jurisdictions WHERE jurisdiction_code=?", (_rp_code,)).fetchone()[0]
+        _new = next(v for v in _rp_vals if v != _was and dbcore.ledger_quote_line_names(_RP_H, _rp_code, v))
+        _rs4 = {"code not named": refusal(db.set_research_priority, _rp_unnamed, _new, _RP_H, session=S, dry_run=True),
+                "group not named": None}
+        # An owner entry that names the code and no group: a fixture ledger, swapped in for this one call.
+        _fx_h = "Owner ruling 2026-12-15 — TASK-FIXTURE RD5 names a code and no group"
+        _fx_l = pathlib.Path(tempfile.mkdtemp(prefix="rd5-")) / "ledger.md"
+        _fx_l.write_text(f"## {_fx_h}\nThe code {_rp_code} is named here.\n", encoding="utf-8")
+        _real_l, dbcore.LEDGER_PATH = dbcore.LEDGER_PATH, _fx_l
+        try:
+            _rs4["group not named"] = refusal(db.set_research_priority, _rp_code, _new, _fx_h, session=S, dry_run=True)
+        finally:
+            dbcore.LEDGER_PATH = _real_l
+        record("RD5-04", "it refuses an owner entry that does not name the code (a held code outside the owner's table) or "
+               "does not name the group, saying which (2026-12-15 adversarial pass: TZ was set to P1 on an entry about "
+               "code length)", all(v and "does not name the" in v for v in _rs4.values())
+               and "jurisdiction code" in _rs4["code not named"] and "group" in _rs4["group not named"], _rs4)
+        # The entry names the code and a group that its own line does not give it (FR on P2's line, set to P3), or a code
+        # it names off any group's line (TW in the recorder's readings, UN in "include UN and ISO"): derived pairs.
+        _misplaced = [(j, v) for j in _rp_codes for v in _rp_vals if dbcore.ledger_entry_names(_RP_H, j)
+                      and not dbcore.ledger_quote_line_names(_RP_H, j, v)][:4]
+        _rs5 = {f"{j} {v}": refusal(db.set_research_priority, j, v, _RP_H, session=S, dry_run=True) for j, v in _misplaced}
+        record("RD5-05", "it refuses an owner entry that names the code and the group apart: the group must be on the code's "
+               "own quoted line, as the owner's table places it (2026-12-15 re-attack: TZ P1 citing the statement that "
+               "excludes Tanzania, TW P1 and FR P3 citing the table)",
+               bool(_misplaced) and all(v and "does not place" in v for v in _rs5.values()), _rs5)
+        _OWNER_H_RP, _OWNER_H = _OWNER_H, _RP_H
+        res, err = _ok(db.set_research_priority, _rp_code, _new, _OWNER_H, session=S, dry_run=False)
+        _row = c.execute("SELECT research_priority, research_priority_ref FROM base_jurisdictions WHERE jurisdiction_code=?",
+                         (_rp_code,)).fetchone()
+        record("RD5-02", "set-research-priority sets one held jurisdiction's group and stores the owner heading beside it",
+               err is None and tuple(_row) == (_new, _OWNER_H) and res["research_priority_was"] == _was, (err, tuple(_row)))
+        _rs = {"same": refusal(db.set_research_priority, _rp_code, _new, _OWNER_H, session=S, dry_run=True),
+               "not held": refusal(db.set_research_priority, "ZZNOTHELD", _new, _OWNER_H, session=S, dry_run=True),
+               "outside CHECK": refusal(db.set_research_priority, _rp_code, "P9", _OWNER_H, session=S, dry_run=True),
+               "delegated": refusal(db.set_research_priority, _rp_code, _new, _DELEG_H, session=S, dry_run=True),
+               "not owner": refusal(db.set_research_priority, _rp_code, _new, _OTHER_H, session=S, dry_run=True)}
+        record("RD5-03", "it refuses the value already held, a code not held, a value outside the column's CHECK, a delegated "
+               "resolution and an entry that is not the owner's",
+               all(_rs.values()) and "already" in _rs["same"] and "not held" in _rs["not held"]
+               and "CHECK" in _rs["outside CHECK"] and "delegated" in _rs["delegated"]
+               and "not an entry that records the owner" in _rs["not owner"], _rs)
+        _OWNER_H = _OWNER_H_RP
+elif _rp_ok:
+    skip("RD5-02", "the column's CHECK, or an owner, delegated or other ledger heading, is not found")
 
 
 finish()

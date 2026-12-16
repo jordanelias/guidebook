@@ -1,0 +1,449 @@
+# DA | translator: model | date: 2026-12-15
+concept_en | type | jurisdictions | form | alias_type | usage_type | attestation | source_url | locator | notes
+access control point | element | DK,EU | adgangskontrolpunkt | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DH text uses adgangspaneler (access panels) at entrances but no term for the point itself
+access control reader | element | DK,EU | kortlæser | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door | element | DK | dør | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/eweiw2o4/krav.pdf | § 56 nr. 5 (Døre i fælles adgangsveje) | 
+accessible garden | element | DK,EU | tilgængelig have | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] descriptive; no established garden-design term confirmed
+seating | element | DK,EU | siddemøbler | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] alternative: siddepladser (for fixed seats)
+accessible switch | element | DK,EU | tilgængelig kontakt | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] assistive-technology switch; Danish AT usage may say kontakt only
+accessible toilet | element | DK | handicaptoilet | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/eweiw2o4/krav.pdf | § 62 stk. 2 (handicaptoiletter) | 
+acoustic buffer zone | element | DK,EU | akustisk bufferzone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic ceiling panel | element | DK,EU | akustikloftplade | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic door | element | DK,EU | lyddør | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic paging system | element | DK,EU | akustisk personsøgningsanlæg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic partition | element | DK,EU | akustisk skillevæg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic pod | element | DK,EU | akustisk pod | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence; loan use in office-furnishing trade
+acoustic sub-division | element | DK,EU | akustisk opdeling | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+acoustic wall panel | element | DK,EU | akustikpanel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+acoustic zone | element | DK,EU | akustisk zone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+address numeral | element | DK,EU | husnummer | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] house number as displayed on the building
+air filtration | element | DK,EU | luftfiltrering | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+air handling unit filter | element | DK,EU | ventilationsfilter | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BR18 ch. 22 uses aggregat for the unit but not this filter term
+air terminal device | element | DK,EU | luftfordelingsarmatur | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+aisle | element | DK,EU | midtergang | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] in seating context; gang is the general word for a passage
+appliance pedestal | element | DK,EU | hvidevaresokkel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+audio beacon | element | DK,EU | lydfyr | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+audio description button | element | DK,EU | knap til lydbeskrivelse | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+audio description infrastructure | element | DK,EU | infrastruktur til lydbeskrivelse | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] descriptive
+auditory alert | element | DK,EU | lydsignal | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+auracast transmitter | element | DK,EU | Auracast-sender | TRANSLATION | product_name | model_seed |  |  | [UNVERIFIED-TERMS] product name kept as used; sender = transmitter
+automatic door | element | DK,EU | automatisk dør | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+bass trap | element | DK,EU | basabsorbent | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence; basfælde also heard
+bath | element | DK,EU | badekar | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+bathroom pre-heating | element | DK,EU | forvarmning af badeværelse | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+beacon navigation | element | DK,EU | beacon-navigation | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] loan term
+bed | element | DK,EU | seng | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+bed-exit sensor | element | DK,EU | sengesensor | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+bedside control panel | element | DK,EU | betjeningspanel ved sengen | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] descriptive
+blackout blind | element | DK,EU | mørklægningsgardin | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+blind or solar shading | element | DK,EU | solafskærmning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] covers solar shading; blind alone is persienne/rullegardin
+tactile signage | element | DK,EU | taktil skiltning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BR18 § 62 stk. 3 names the means: punktskrift, piktogrammer, skrift og grafik i relief
+tactile signage | element | DK | skrift og grafik i relief | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/eweiw2o4/krav.pdf | § 62 stk. 3 | 
+breakout alcove | element | DK,EU | pauseniche | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+building entrance | element | DK | indgang | TRANSLATION | code_term | other_source | https://godadgang.dk/filer/DH_Publikation_Brug_af_Universel_Design_i_kommunen.pdf | section Stier og adgangsveje, p. 17 (frem til de forskellige indgange til bygningen) | 
+building management system | element | DK,EU | CTS-anlæg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] CTS = central tilstandskontrol og styring; Danish trade term
+cabinet latch | element | DK,EU | skabslukke | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+cabinet pull | element | DK,EU | skabsgreb | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+call point | element | DK,EU | brandalarmtryk | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] fire-alarm manual call point; low confidence on form
+call indicator light | element | DK,EU | kaldelys | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+canopy | element | DK,EU | halvtag | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] overdækning also used
+visual caption display | element | DK,EU | tekstdisplay | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] descriptive
+carpet | element | DK,EU | tæppe | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ceiling hoist | element | DK,EU | loftlift | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ceiling hoist track | element | DK,EU | skinne til loftlift | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+chemical fume extraction | element | DK,EU | punktudsugning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] punktudsugning = local extraction; stinkskab for fume cupboard
+clerestory | element | DK,EU | højtsiddende vinduesbånd | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] descriptive; no established Danish term confirmed
+colour-coded wayfinding zone | element | DK,EU | farvekodet orienteringszone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+contrast strip at level change | element | DK,EU | kontrastmarkering ved niveauskift | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BR18 § 49 stk. 2 nr. 7 describes belægningsskift i farve og følbarhed and markering med kontrastfarve before stairs
+user-operated control | element | DK,EU | betjeningselement | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+convex mirror | element | DK,EU | konveks spejl | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+cooktop | element | DK | kogeplade | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/mw2pfpya/krav.pdf | § 443 stk. 3 (kogepladerne) | 
+corner cabinet carousel | element | DK,EU | karrusel til hjørneskab | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+corridor | element | DK | gang | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/w1ibczw3/krav.pdf | § 209 (gange) | 
+corridor junction | element | DK,EU | gangkrydsning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+countertop | element | DK,EU | bordplade | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+defensible seating | element | DK,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Concept is an English design notion (seat placed to give back protection and view); no established Danish term known
+desk | element | DK,EU | skrivebord | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+diffuse lighting | element | DK,EU | diffus belysning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+dimming control | element | DK,EU | lysdæmper | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+dining table | element | DK,EU | spisebord | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+directional speaker | element | DK,EU | retningsbestemt højttaler | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+dishwasher | element | DK,EU | opvaskemaskine | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door closer | element | DK,EU | dørpumpe | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door frame | element | DK,EU | dørkarm | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door hardware | element | DK,EU | dørbeslag | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door identification plate | element | DK,EU | dørskilt | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door lock | element | DK,EU | dørlås | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door mat | element | DK,EU | dørmåtte | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door mat | element | DK | skraberist | SYNONYM | colloquial | other_source | https://godadgang.dk/filer/DH_Publikation_Brug_af_Universel_Design_i_kommunen.pdf | section Stier og adgangsveje, p. 18 (skraberist as opmærksomhedsfelt) | recessed scraper grate, narrower than a mat
+drain | element | DK | afløb | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/w1ibczw3/krav.pdf | § 214 stk. 2 nr. 8 (afløb under vask) | 
+drain cover | element | DK,EU | afløbsrist | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+drainage channel | element | DK,EU | afløbsrende | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+duct | element | DK,EU | ventilationskanal | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BR18 ch. 22 § 435 uses kanalsystem
+electric vehicle charge point | element | DK | el-ladestander | TRANSLATION | code_term | other_source | https://godadgang.dk/filer/DH_Publikation_Brug_af_Universel_Design_i_kommunen.pdf | section Det der ikke omtales, p. 18 (el-ladestandere) | 
+emergency pull cord | element | DK,EU | nødsnor | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+entrance door | element | DK | yderdør | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/eweiw2o4/krav.pdf | § 51 stk. 2 nr. 1 | 
+entrance landing | element | DK,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BR18 § 51 stk. 2 nr. 2 describes it only as vandret, fast og plant areal uden for yderdøre; no noun for it confirmed
+entrance luminaire | element | DK,EU | armatur ved indgang | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] descriptive
+entrance vestibule | element | DK | vindfang | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/eweiw2o4/krav.pdf | § 56 (vindfang) | 
+entry activation control | element | DK,EU | åbneknap | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+entry atrium | element | DK,EU | indgangsatrium | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+environmental control unit | element | DK,EU | omgivelseskontrol | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] assistive-technology term; low confidence
+escalator | element | DK,EU | rulletrappe | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+evacuation lift | element | DK,EU | evakueringselevator | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BR18 § 90 and § 132 name the brandmandselevator (firefighters' lift), a different concept
+external keypad | element | DK,EU | kodepanel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+extract fan | element | DK,EU | udsugningsventilator | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+extract ventilation | element | DK | udsugning | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/mw2pfpya/krav.pdf | § 443 (udsugning i bad, wc-rum, køkken og bryggers) | 
+eye-gaze screen | element | DK,EU | skærm med øjenstyring | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fire alarm panel | element | DK,EU | brandcentral | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fire door | element | DK,EU | branddør | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fixed storage | element | DK,EU | indbygget opbevaring | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+floating plant room | element | DK,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Concept (plant room isolated on resilient mounts); Danish would paraphrase as teknikrum på vibrationsisolering
+floor surface | element | DK,EU | gulvbelægning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+flush control | element | DK,EU | skylleknap | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+focus room | element | DK,EU | fokusrum | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fold-down seat | element | DK,EU | klapsæde | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fold-down shower seat | element | DK,EU | opklappeligt brusesæde | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BR18 § 214 uses opklappelige armstøtter for fold-down grab arms
+fragrance-free zone | element | DK,EU | parfumefri zone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+furniture layout | element | DK,EU | møblering | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BR18 § 199 names the document møbleringsplan
+furniture layout | element | DK | møbleringsplan | SYNONYM | code_term | instrument | https://www.bygningsreglementet.dk/media/w1ibczw3/krav.pdf | § 199 | document noun rather than the layout itself
+garage door | element | DK,EU | garageport | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+garage interior door | element | DK,EU | dør mellem garage og bolig | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] descriptive
+garden path | element | DK,EU | havesti | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+gate | element | DK | låge | TRANSLATION | code_term | other_source | https://godadgang.dk/filer/DH_Publikation_Brug_af_Universel_Design_i_kommunen.pdf | section Stier og adgangsveje, p. 18 (porte og låger) | port is the larger vehicle/service gate
+glazing | element | DK | glaspartier | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/w1ibczw3/krav.pdf | § 238 (større glaspartier) | plural noun used for large glazed areas
+gradual lighting transition zone | element | DK,EU | overgangszone for belysning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+green wall | element | DK,EU | grøn væg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+handrail | element | DK | håndliste | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/eweiw2o4/krav.pdf | § 61 (Håndlister) | 
+hanging rod | element | DK,EU | bøjlestang | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+haptic communication clear floor zone | element | DK,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Concept tied to deafblind tactile communication; no Danish building term known
+hard floor strip | element | DK,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Descriptive: a strip of hard flooring within a softer floor; no established term
+heated floor | element | DK,EU | gulvvarme | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+heated towel rail | element | DK,EU | håndklædetørrer | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+height-adjustable base unit | element | DK,EU | højdejusterbart underskab | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+height-adjustable changing bench | element | DK,EU | højdejusterbart puslebord | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] puslebord is a baby changing table; adult changing bench may be skiftebriks
+height-adjustable desk | element | DK,EU | hæve-sænkebord | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+hepa filtration | element | DK,EU | HEPA-filtrering | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+hoist motor unit | element | DK,EU | motorenhed til loftlift | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+horizontal rail or ledge | element | DK,EU | vandret rækværksliste | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence; descriptive
+hvac system | element | DK,EU | ventilations-, varme- og køleanlæg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] components attested separately: ventilationsanlæg (BR18 § 435) and varme- og køleanlæg (BR18 § 385 ff.)
+hydrotherapy pool | element | DK,EU | varmtvandsbassin | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+indirect lighting | element | DK,EU | indirekte belysning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+individual environmental control | element | DK,EU | individuel regulering af indeklima | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+indoor air quality | element | DK | luftkvalitet | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/mw2pfpya/krav.pdf | § 420 (tilfredsstillende luftkvalitet) | 
+induction cooktop | element | DK,EU | induktionskogeplade | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+intercom | element | DK,EU | dørtelefon | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+intermediate landing | element | DK | repos | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/eweiw2o4/krav.pdf | § 49 stk. 2 nr. 4 (reposer) | 
+internal partition | element | DK,EU | indvendig skillevæg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+interpreter position | element | DK,EU | tolkeplads | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+intervenor adjacency zone | element | DK,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Intervenor is a deafblind support role not named in Danish building usage; no term known
+kickplate | element | DK,EU | sparkeplade | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+kiosk | element | DK,EU | kiosk | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+landmark | element | DK,EU | pejlemærke | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] orientation sense
+laundry appliance | element | DK,EU | vaskemaskine | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] narrower (washer); dryer is tørretumbler; BR18 § 213 speaks of faciliteter til vask og tørring af tøj
+laundry chute | element | DK,EU | tøjskakt | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+level entry | element | DK | niveaufri adgang | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/eweiw2o4/krav.pdf | § 51 stk. 2 nr. 1 | 
+lift car | element | DK | elevatorstol | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/zkddg1ej/krav.pdf | § 248 stk. 2 (mærkelast af elevatorstol) | 
+lift car | element | DK,EU | elevatorkurv | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+lift control | element | DK,EU | elevatorbetjening | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+lift door | element | DK,EU | elevatordør | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+lift shaft | element | DK | elevatorskakt | TRANSLATION | code_term | instrument | https://bygningsreglementet.dk/media/hgub24i3/krav.pdf | § 116 (elevatorskakte) | 
+light switch | element | DK,EU | lyskontakt | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+light well | element | DK,EU | lysskakt | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+lighting transition zone | element | DK,EU | overgangszone for belysning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+low surface temperature radiator | element | DK,EU | radiator med lav overfladetemperatur | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+lowered counter section | element | DK,EU | sænket skrankedel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+luminaire | element | DK,EU | armatur | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+luminaire control | element | DK,EU | armaturstyring | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+mechanical plant | element | DK,EU | teknisk anlæg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+medication storage | element | DK,EU | medicinopbevaring | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+memory box | element | DK,EU | mindeboks | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+menu | element | DK,EU | menukort | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+microwave | element | DK,EU | mikrobølgeovn | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+mirror | element | DK,EU | spejl | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+motion-activated night lighting | element | DK,EU | bevægelsesstyret natbelysning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+natural lighting | element | DK | dagslys | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/w1ibczw3/krav.pdf | § 205 (dagslys i rummet) | 
+noise-absorbing floor | element | DK,EU | lyddæmpende gulv | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+nurse call | element | DK,EU | sygeplejerskekald | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+operable partition | element | DK,EU | flytbar skillevæg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+oven | element | DK,EU | ovn | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+overhead hoist | element | DK,EU | loftlift | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+overnight pathway lighting | element | DK,EU | natbelysning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pager charging station | element | DK,EU | opladestation til personsøgere | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+panic hardware | element | DK,EU | panikbeslag | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+passing bay | element | DK,EU | mødested | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence; descriptive
+peninsular wc | element | DK,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Layout term (WC reached with transfer space on one side); no established Danish term known
+perch stool | element | DK,EU | støttestol | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+personal cooling | element | DK,EU | personlig køling | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+personal listening receiver | element | DK,EU | personlig modtager til lytteanlæg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] descriptive
+personal pager system | element | DK,EU | personsøgeranlæg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+planter | element | DK,EU | plantekasse | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+platform lift | element | DK,EU | løfteplatform | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BR18 § 215 uses the general word lift (elevator, lift eller lignende)
+pool hoist | element | DK,EU | badelift | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+portable floor hoist | element | DK,EU | mobil personløfter | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+property boundary | element | DK,EU | skel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BR18 and DH speak of matrikel for the parcel
+proximal stabilisation surface | element | DK,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Concept from seating ergonomics (forearm support surface); no Danish term known
+public address system | element | DK,EU | højttaleranlæg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pull-out drawer | element | DK,EU | udtræksskuffe | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+push-pad | element | DK,EU | trykkontakt | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+queue system | element | DK,EU | kønummersystem | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+quiet room | element | DK,EU | stillerum | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+quiet zone | element | DK,EU | stillezone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+radiant heating panel | element | DK,EU | strålevarmepanel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ramp | element | DK | rampe | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/eweiw2o4/krav.pdf | § 49 stk. 2 nr. 3 and 4 | 
+range hood | element | DK | emhætte | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/mw2pfpya/krav.pdf | § 443 stk. 3 | 
+reception counter | element | DK,EU | receptionsskranke | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+recumbent rest surface | element | DK,EU | hvileleje | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence; descriptive
+refrigerator | element | DK,EU | køleskab | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+refuge area | element | DK,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Danish fire rules (BR18 ch. 5) were searched for a matching noun and none was found in the document read
+refuge intercom | element | DK,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Follows refuge area: no established term confirmed
+remote captioning network connection | element | DK,EU | netforbindelse til fjerntekstning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] descriptive
+remote door release | element | DK,EU | elektrisk døråbner | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+switch | element | DK,EU | kontakt | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+rooflight | element | DK,EU | ovenlys | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+safe | element | DK,EU | pengeskab | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+scene controller | element | DK,EU | scenestyring | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+seated task provision | element | DK,EU | siddearbejdsplads | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+seating alcove | element | DK,EU | siddenisje | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sensory activity zone | element | DK,EU | sanseaktivitetszone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+sensory gradient | element | DK,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Design notion; no established Danish term known
+sensory retreat | element | DK,EU | sanserum | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] sanserum is a sensory room; close but not identical
+sensory transition buffer | element | DK,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Design notion; no established Danish term known
+sensory-reduced workstation | element | DK,EU | arbejdsplads med reduceret sanseindtryk | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] descriptive
+service counter | element | DK,EU | serviceskranke | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+shelf | element | DK,EU | hylde | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+shelf unit | element | DK,EU | reol | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+shower | element | DK,EU | bruser | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] brusebad for the act; BR18 § 226 speaks of brusepladser
+shower control | element | DK,EU | brusearmatur | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sign | element | DK,EU | skilt | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] borger.dk and BR18 use skiltning for signage generally
+sink | element | DK | vask | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/w1ibczw3/krav.pdf | § 225 nr. 2 (forsynes med vask) | 
+sip-and-puff interface | element | DK,EU | sug-og-puste-styring | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sling | element | DK,EU | løftesejl | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+smart lock | element | DK,EU | smartlås | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+soap and shampoo dispenser | element | DK,EU | sæbedispenser | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+solar shading | element | DK,EU | solafskærmning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sound field system | element | DK,EU | lydfeltanlæg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+staff contact point | element | DK,EU | kontaktpunkt til personale | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] descriptive; low confidence
+stair nosing | element | DK | trinkant | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/eweiw2o4/krav.pdf | § 49 stk. 2 nr. 7 (trinkanter) | 
+stairlift | element | DK,EU | trappelift | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+stairwell pressurisation | element | DK,EU | tryksætning af trapperum | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BR18 § 90 nr. 4 names automatisk tryksætningsanlæg
+supplemental radiant heating | element | DK,EU | supplerende strålevarme | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile building map station | element | DK,EU | taktilt bygningskort | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] descriptive
+tactile departure board | element | DK,EU | taktil afgangstavle | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] descriptive
+tactile map | element | DK,EU | taktilt kort | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile model | element | DK,EU | taktil model | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile texture variety | element | DK,EU | variation i taktile overflader | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] descriptive
+tactile transition strip | element | DK | opmærksomhedsfelt | TRANSLATION | code_term | other_source | https://godadgang.dk/filer/DH_Publikation_Brug_af_Universel_Design_i_kommunen.pdf | section Stier og adgangsveje, p. 17-18 (opmærksomhedsfelter) | nearest established term: attention/warning field, taktilt og visuelt adskilt fra belægningen
+tap | element | DK,EU | vandhane | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+task lighting | element | DK,EU | arbejdsbelysning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermal envelope | element | DK,EU | klimaskærm | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermal mass | element | DK,EU | termisk masse | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermal zoning | element | DK,EU | termisk zoneopdeling | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermostat | element | DK,EU | termostat | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+through-floor lift | element | DK,EU | lodret løfteplatform | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+toilet | element | DK | wc | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/w1ibczw3/krav.pdf | § 214 stk. 2 nr. 3 (wc'et) | wc is the code term for the fixture; wc-rum for the room
+toilet | element | DK,EU | toilet | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] colloquial
+toilet door | element | DK | dør til wc-rum | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/w1ibczw3/krav.pdf | § 214 stk. 2 nr. 2 | 
+toilet roll holder | element | DK,EU | toiletpapirholder | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+toilet seat | element | DK | toiletsæde | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/w1ibczw3/krav.pdf | § 214 stk. 2 nr. 6 | 
+towel hook | element | DK,EU | knage | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+transition zone | element | DK,EU | overgangszone | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tunable white luminaire | element | DK,EU | armatur med justerbar farvetemperatur | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] descriptive
+uninterruptible power supply | element | DK,EU | UPS-anlæg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vibrating wake-up alarm | element | DK,EU | vibrerende vækkeur | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vibration isolation pad | element | DK,EU | vibrationsdæmpende underlag | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vibrotactile floor panel | element | DK,EU | vibrotaktilt gulvpanel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] descriptive
+visual intercom | element | DK,EU | videodørtelefon | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+view to nature | element | DK,EU | udsyn til natur | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BR18 § 225 nr. 2 uses udsyn til omgivelserne
+vision panel | element | DK,EU | dørrude | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+visual paging display | element | DK,EU | visuelt kaldedisplay | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] descriptive
+visual schedule board | element | DK,EU | visuel dagsplan | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wall surface | element | DK,EU | vægoverflade | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wardrobe | element | DK,EU | klædeskab | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wardrobe door | element | DK | skabsdør | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/w1ibczw3/krav.pdf | § 210 (skabsdøre) | generic cabinet door
+wardrobe rail | element | DK,EU | garderobestang | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wash basin | element | DK | håndvask | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/w1ibczw3/krav.pdf | § 214 stk. 2 nr. 3 | 
+water feature | element | DK,EU | vandelement | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+wet room | element | DK,EU | vådrum | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wheelchair position | element | DK | kørestolsplads | TRANSLATION | code_term | other_source | https://www.borger.dk/handicap/tilgaengelighed-og-handicap/fysisk-tilgaengelighed | page section Tilgængelighed i byggeri (kørestolspladser) | plural form on page; wheelchair space
+window | element | DK | vindue | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/w1ibczw3/krav.pdf | § 241 (vinduer) | 
+window operator | element | DK,EU | vinduesåbner | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+window sill | element | DK,EU | vindueskarm | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+window stay | element | DK,EU | vinduesholder | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wireless pendant | element | DK,EU | trådløs nødkaldsknap | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] descriptive
+work surface | element | DK,EU | arbejdsflade | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+zero-threshold shower | element | DK,EU | niveaufri bruseniche | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] descriptive
+interior planting | element | DK,EU | indendørs beplantning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+workstation | element | DK | arbejdsplads | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/w1ibczw3/krav.pdf | § 221 (arbejdspladser) | in the building-code sense: place of work; furniture-level workstation is arbejdsstation
+clear width | parameter | DK | fri bredde | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/eweiw2o4/krav.pdf | § 56 nr. 2 (Den fri bredde) | 
+clear width | parameter | DK | fri passagebredde | SYNONYM | code_term | instrument | https://www.bygningsreglementet.dk/media/eweiw2o4/krav.pdf | § 52 (fri passagebredde, doors) | door-specific
+provision proportion | parameter | DK,EU | andel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] generic word; no fixed code term (BR18 § 235 expresses proportion as for hver tyvende sengeplads)
+run length | parameter | DK,EU | løbelængde | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] trappeløb = stair flight
+spacing | parameter | DK,EU | afstand | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BR18 § 59 uses indbyrdes afstand for baluster spacing
+notice period | parameter | DK,EU | varselstid | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+temperature variation over time | parameter | DK,EU | temperaturvariation over tid | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+response time | parameter | DK,EU | responstid | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+signal sound level | parameter | DK,EU | signallydniveau | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+air temperature | parameter | DK,EU | lufttemperatur | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+auto-shutoff delay | parameter | DK,EU | forsinkelse ved automatisk slukning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+backup power duration | parameter | DK,EU | driftstid ved nødstrøm | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+grip diameter | parameter | DK,EU | gribediameter | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BR18 § 49 uses gribeegnede håndlister
+inclination angle | parameter | DK | hældning | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/eweiw2o4/krav.pdf | § 49 stk. 2 nr. 4 (hældning på 1:20) | 
+height above finish floor or ground | parameter | DK,EU | højde over færdigt gulv eller terræn | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BR18 uses højde (e.g. § 214 nr. 6) without this reference phrase
+travel distance | parameter | DK,EU | gangafstand | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+clear floor area | parameter | DK | frit manøvreareal | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/w1ibczw3/krav.pdf | § 214 stk. 2 nr. 5 | maneuvering area clear of door swing; borger.dk also uses manøvreareal
+clearance | parameter | DK | fri afstand | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/w1ibczw3/krav.pdf | § 214 stk. 2 nr. 4 | 
+placement offset | parameter | DK,EU | forskydning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+depth | parameter | DK,EU | dybde | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+component size | parameter | DK,EU | komponentstørrelse | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+captioning accuracy | parameter | DK,EU | tekstningsnøjagtighed | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+carbon dioxide concentration | parameter | DK | CO2-indhold | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/mw2pfpya/krav.pdf | § 447 (maksimale CO2-indhold i indeluften) | 
+coverage proportion | parameter | DK,EU | dækningsgrad | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+character height | parameter | DK,EU | tegnhøjde | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+count | parameter | DK,EU | antal | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+chroma | parameter | DK,EU | farvemætning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+colour rendering index | parameter | DK,EU | farvegengivelsesindeks | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+level difference | parameter | DK | niveauforskel | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/eweiw2o4/krav.pdf | § 49 stk. 2 nr. 3 (Niveauforskelle) | 
+daylight availability | parameter | DK,EU | dagslysforhold | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+illuminance | parameter | DK,EU | belysningsstyrke | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door hold-open time | parameter | DK,EU | åbenholdetid for dør | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door opening time | parameter | DK,EU | åbningstid for dør | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+operating travel | parameter | DK,EU | slaglængde | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+duct velocity | parameter | DK,EU | lufthastighed i kanal | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wait duration | parameter | DK,EU | ventetid | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sight distance | parameter | DK,EU | sigtelængde | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+loop field strength | parameter | DK,EU | feltstyrke i teleslynge | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BR18 § 218 uses teleslyngeanlæg for the installation
+filtration efficiency | parameter | DK,EU | filtreringseffektivitet | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+luminous intensity | parameter | DK,EU | lysstyrke | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+flash rate | parameter | DK,EU | blinkfrekvens | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+flicker frequency | parameter | DK,EU | flimmerfrekvens | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+flicker modulation depth | parameter | DK,EU | modulationsdybde for flimmer | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+room area | parameter | DK,EU | rumareal | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BR18 § 229 uses gulvareal
+surface gradient | parameter | DK,EU | overfladehældning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+surface temperature | parameter | DK | overfladetemperatur | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/0elp24q5/krav.pdf | § 389 nr. 9 | 
+frequency response | parameter | DK,EU | frekvensgang | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ventilation rate | parameter | DK | luftskifte | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/w1ibczw3/krav.pdf | § 205 (naturligt luftskifte) | air change; luftmængde and luftydelse used in BR18 ch. 22 (https://www.bygningsreglementet.dk/media/mw2pfpya/krav.pdf § 420 ff.)
+surface gloss | parameter | DK,EU | overfladeglans | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+grating gap width | parameter | DK,EU | spaltebredde i rist | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DH gives a hole size limit for skraberist but no named term
+illuminance ratio | parameter | DK,EU | belysningsstyrkeforhold | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+indoor ambient noise level | parameter | DK,EU | baggrundsstøjniveau i rum | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+sound insulation rating | parameter | DK,EU | lydisolation | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] classification is lydklasse
+inter-room temperature difference | parameter | DK,EU | temperaturforskel mellem rum | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+light transmission | parameter | DK,EU | lystransmission | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+load rating | parameter | DK | mærkelast | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/zkddg1ej/krav.pdf | § 248 stk. 2 (mærkelast) | lift-specific rated load
+cable cross-section | parameter | DK,EU | kabeltværsnit | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+luminaire cutoff angle | parameter | DK,EU | afskærmningsvinkel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+maintenance interval | parameter | DK,EU | vedligeholdelsesinterval | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BR18 § 392 stk. 2 speaks of hvor ofte vedligeholdelsen skal ske
+melanopic illuminance | parameter | DK,EU | melanopisk belysningsstyrke | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+luminance contrast | parameter | DK,EU | luminanskontrast | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+material density | parameter | DK,EU | densitet | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+outlet water temperature | parameter | DK,EU | vandtemperatur ved tappested | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pattern spatial frequency | parameter | DK,EU | mønsters rumlige frekvens | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+detection range | parameter | DK,EU | detektionsrækkevidde | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ingress protection rating | parameter | DK,EU | kapslingsklasse | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] IP code is also used as IP-kode
+planting density | parameter | DK,EU | plantetæthed | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pre-heating lead time | parameter | DK,EU | forvarmningstid | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+pressure differential | parameter | DK,EU | trykforskel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+ramp run length | parameter | DK,EU | rampelængde | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BR18 § 49 stk. 2 nr. 4 sets landings by distance but names no length term
+rise | parameter | DK | stigning | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/eweiw2o4/krav.pdf | § 57 nr. 2 (Trappens stigning) | 
+operating torque | parameter | DK,EU | betjeningsmoment | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+signal-to-noise ratio | parameter | DK,EU | signal-støj-forhold | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+size of graphical symbols | parameter | DK,EU | symbolstørrelse | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+slip resistance | parameter | DK,EU | skridsikkerhed | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+solar heat gain coefficient | parameter | DK,EU | g-værdi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+speed | parameter | DK,EU | hastighed | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+tactile character relief height | parameter | DK,EU | reliefhøjde for taktile tegn | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+thermal transmittance | parameter | DK,EU | varmegennemgangskoefficient | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] U-værdi in common use
+thermostat setpoint range | parameter | DK,EU | indstillingsområde for termostat | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+volatile organic compound concentration | parameter | DK,EU | koncentration af flygtige organiske forbindelser | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] VOC used as abbreviation
+travel time | parameter | DK,EU | rejsetid | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] køretid for lifts
+unified glare rating | parameter | DK,EU | UGR-værdi | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vibration magnitude | parameter | DK,EU | vibrationsniveau | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vibration frequency | parameter | DK,EU | vibrationsfrekvens | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+visual character height | parameter | DK,EU | tegnhøjde | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] same wording as character height
+window-to-wall ratio | parameter | DK,EU | vinduesandel | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+engineering discipline coordination | method | DK,EU | fagkoordinering | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+spatial change protocol | method | DK,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Project method; no established Danish term known; BR18 § 197 speaks only of ombygning
+commissioning and compliance testing | method | DK | funktionsafprøvning | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/zkddg1ej/krav.pdf | § 249 (funktionsafprøvning før ibrugtagning) | BR18 term for pre-use functional testing; also § 391
+periodic testing and maintenance | method | DK | drift og vedligehold | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/0elp24q5/krav.pdf | § 392 (Drift og vedligehold) | heading term; periodic eftersyn not confirmed in sources read
+attention restoration criteria | method | DK,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Environmental-psychology method (attention restoration theory); no Danish built-environment term known
+fragrance-free policy and compliance | method | DK,EU | parfumefri politik | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] parfumefri zone also in use
+cleaning specification preserving surface performance | method | DK,EU | rengøringsspecifikation | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] descriptive
+person-centred practice | method | DK,EU | personcentreret praksis | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+conflict register | method | DK,EU | konfliktregister | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] project-specific method; low confidence
+design-stage gate and brief | method | DK,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Combines byggeprogram (brief) with a stage-gate review; no single Danish term known
+evacuation and emergency planning | method | DK | evakuerings- og beredskabsplaner | TRANSLATION | code_term | instrument | https://bygningsreglementet.dk/media/hgub24i3/krav.pdf | § 154 nr. 1 (evakueringsplaner og beredskabsplaner) | plural plan documents
+specialist consultant engagement | method | DK,EU | inddragelse af specialrådgiver | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+occupational therapy assessment | method | DK,EU | ergoterapeutisk vurdering | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+workplace | space | DK | arbejdsplads | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/w1ibczw3/krav.pdf | § 221 (Indretning af bygninger med arbejdspladser) | 
+hospitality building | space | DK | hotel, kro og lignende bygninger | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/w1ibczw3/krav.pdf | § 232 (Hoteller, kroer og lignende bygninger) | plural in the regulation
+entry or reception | space | DK,EU | indgang eller reception | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+assembly space | space | DK | forsamlingslokale | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/w1ibczw3/krav.pdf | § 218 (forsamlingslokaler) | 
+supported residential setting | space | DK,EU | botilbud | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] social-services term
+bathroom | space | DK | baderum | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/w1ibczw3/krav.pdf | § 226 (baderum) | bade- og wc-rum in § 200
+bathroom | space | DK,EU | badeværelse | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] colloquial
+bedroom | space | DK,EU | soveværelse | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BR18 § 205 uses the wider beboelsesrum
+education building | space | DK,EU | undervisningsbygning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BR18 § 219 speaks of undervisningslokaler
+meeting space | space | DK | mødelokale | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/w1ibczw3/krav.pdf | § 218 and § 219 (mødelokaler) | 
+healthcare building | space | DK,EU | sundhedsbyggeri | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+cultural building | space | DK,EU | kulturbygning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+entry | space | DK | forstue | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/w1ibczw3/krav.pdf | § 208 (forstuer) | dwelling entry space
+entry | space | DK,EU | entré | SYNONYM | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] colloquial
+fitting room | space | DK,EU | prøverum | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+quiet or sensory space | space | DK,EU | stille- eller sanserum | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+garage and vehicle space | space | DK,EU | garage og parkeringsareal | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BR18 § 48 uses parkeringsarealer
+hallway and internal circulation | space | DK | gang | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/w1ibczw3/krav.pdf | § 209 (gange) | internal circulation: fælles adgangsveje (BR18 § 55 ff.)
+kitchen | space | DK | køkken | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/w1ibczw3/krav.pdf | § 200 | 
+transport building | space | DK,EU | transportbygning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+living room | space | DK,EU | stue | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+retail and commercial building | space | DK,EU | butiks- og erhvervsbygning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+plant room | space | DK,EU | teknikrum | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+primary occupied space | space | DK | opholdsrum | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/w1ibczw3/krav.pdf | § 229 (Opholdsrum i skoler og daginstitutioner) | BR18 also uses beboelsesrum for dwellings
+staircase | space | DK | trapperum | TRANSLATION | code_term | instrument | https://bygningsreglementet.dk/media/hgub24i3/krav.pdf | § 116 (trapperum) | stairwell as a space
+staircase | space | DK | trappe | SYNONYM | code_term | instrument | https://www.bygningsreglementet.dk/media/eweiw2o4/krav.pdf | § 57 (Trapper) | the stair as an element
+waiting area | space | DK,EU | venteareal | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+stair | element | DK | trappe | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/eweiw2o4/krav.pdf | § 57 (Trapper) | 
+step | element | DK | trin | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/eweiw2o4/krav.pdf | § 49 stk. 2 nr. 3 (trin) | 
+kerb ramp | element | DK | nedsænket kantsten | TRANSLATION | code_term | other_source | https://godadgang.dk/filer/DH_Publikation_Brug_af_Universel_Design_i_kommunen.pdf | section Stier og adgangsveje, p. 18 (kantsten ... nedsænket) | descriptive code usage
+accessible route | element | DK | adgangsvej | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/eweiw2o4/krav.pdf | § 49 and § 55-56 (adgangsveje) | DK usage: adgangsforhold/adgangsveje; accessibility is stated by the requirement
+pedestrian crossing | element | DK,EU | fodgængerovergang | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+paved surface | element | DK | belægning | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/eweiw2o4/krav.pdf | § 49 stk. 2 nr. 2 (jævn fast belægning) | 
+bollard | element | DK,EU | pullert | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+protruding object | element | DK,EU | fremspringende genstand | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+passenger drop-off zone | element | DK,EU | afsætningsplads | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+parking access aisle | element | DK,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Danish usage speaks of handicapparkeringsplads (borger.dk) and plads til af- og påstigning; no confirmed noun for the aisle
+ticket or payment machine | element | DK,EU | billet- og betalingsautomat | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+revolving door | element | DK,EU | karrusseldør | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+power-assisted door operator | element | DK,EU | automatisk døråbner | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+door viewer | element | DK,EU | dørspion | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+escalator and moving walkway | element | DK,EU | rulletrappe og rullende fortov | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wheelchair space in assembly seating | element | DK | kørestolsplads | TRANSLATION | code_term | other_source | https://www.borger.dk/handicap/tilgaengelighed-og-handicap/fysisk-tilgaengelighed | page section Tilgængelighed i byggeri (kørestolspladser) | BR18 § 220 words it as pladser for personer med særlige pladsbehov, eksempelvis kørestolsbrugere
+stage and platform access | element | DK,EU | adgang til scene og podie | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+drinking fountain | element | DK,EU | drikkevandsfontæne | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+vending machine | element | DK,EU | salgsautomat | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+power outlet | element | DK,EU | stikkontakt | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+emergency lighting | element | DK | flugtvejs- og panikbelysning | TRANSLATION | code_term | instrument | https://bygningsreglementet.dk/media/hgub24i3/krav.pdf | § 96 (flugtvejs- og panikbelysning) | also nødbelysning, as in DS/EN 1838 title cited in § 90
+emergency lighting | element | DK | nødbelysning | SYNONYM | code_term | instrument | https://bygningsreglementet.dk/media/hgub24i3/krav.pdf | § 90 nr. 10 (DS/EN 1838 Belysning - Nødbelysning) | 
+emergency exit signage | element | DK,EU | flugtvejsskiltning | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] BR18 § 94 deals with flugtveje but no signage noun was confirmed
+evacuation chair | element | DK,EU | evakueringsstol | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+fire exit route | element | DK | flugtvej | TRANSLATION | code_term | instrument | https://bygningsreglementet.dk/media/hgub24i3/krav.pdf | § 94 (Udformning af flugtveje) | 
+hand dryer and towel dispenser | element | DK,EU | håndtørrer og papirhåndklædedispenser | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+baby change table | element | DK,EU | puslebord | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+changing room bench | element | DK,EU | bænk i omklædningsrum | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] omklædningsrum appears in BR18 § 226
+shower seat | element | DK,EU | brusesæde | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+glass manifestation | element | DK | markering på glas | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/w1ibczw3/krav.pdf | § 238 stk. 2 nr. 3 (markering på glasset) | 
+directory board | element | DK,EU | vejviser | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] orienteringstavle also possible
+direction sign | element | DK,EU | vejvisningsskilt | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+infrared listening system | element | DK,EU | infrarødt lytteanlæg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+FM listening system | element | DK,EU | FM-anlæg | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+emergency voice communication | element | DK,EU | nødtelefon | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] low confidence
+text relay and video relay point | element | DK,EU | NO-EQUIVALENT | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] Telecom relay services exist in Denmark but no building-level term for the point is known
+balcony threshold | element | DK,EU | dørtrin ved altan | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] dørtrin attested in BR18 § 51 and § 56; altandøre in § 53
+mailbox and parcel locker | element | DK,EU | postkasse og pakkeboks | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] DH text mentions postkasser at entrances; compound not attested
+protrusion | parameter | DK,EU | fremspring | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+crossing time | parameter | DK,EU | krydsningstid | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+walking speed | parameter | DK,EU | ganghastighed | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+surface firmness and stability | parameter | DK | fast og jævn belægning | TRANSLATION | code_term | instrument | https://www.bygningsreglementet.dk/media/eweiw2o4/krav.pdf | § 49 stk. 2 nr. 2 (jævn fast belægning) | 
+stair flight length | parameter | DK,EU | trappeløbets længde | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] trappeløb = stair flight
+co-design with disabled people | method | DK,EU | co-design med mennesker med handicap | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS]
+wayfinding walk-through audit | method | DK,EU | wayfinding-gennemgang | TRANSLATION | colloquial | model_seed |  |  | [UNVERIFIED-TERMS] wayfinding used as loan word; DH text uses Wayfinding as a heading
