@@ -1,0 +1,1548 @@
+[PDF page 1 of 20]
+Zurich Open Repository and Archive
+University of Zurich
+University Library
+Strickhofstrasse 39
+CH-8057 Zurich
+www.zora.uzh.ch 
+Year: 2024
+The impact of microscale street elements on active transport of mobility-
+restricted individuals: A systematic review
+Georgescu, Alexandra-Ioana; Allahbakhshi, Hoda; Weibel, Robert
+DOI: https://doi.org/10.1016/j.jth.2024.101842
+Posted at the Zurich Open Repository and Archive, University of Zurich 
+ZORA URL: https://www.zora.uzh.ch/handle/20.500.14742/220379
+Journal Article
+Published Version
+The following work is licensed under a Creative Commons: Attribution 4.0 International (CC BY 4.0)
+License.
+Originally published at:
+Georgescu, A.-I., Allahbakhshi, H., & Weibel, R. (2024). The impact of microscale street elements on active
+transport of mobility-restricted individuals: A systematic review. Journal of Transport & Health, 38,
+101842. https://doi.org/10.1016/j.jth.2024.101842 
+DOI: https://doi.org/10.1016/j.jth.2024.101842
+
+[PDF page 2 of 20]
+Journal of Transport & Health 38 (2024) 101842
+Available online 9 July 2024
+2214-1405/©
+2024
+The
+Authors.
+Published
+by
+Elsevier
+Ltd.
+This
+is
+an
+open
+access
+article
+under
+the
+CC
+BY
+license
+(http://creativecommons.org/licenses/by/4.0/).
+The impact of microscale street elements on active transport of 
+mobility-restricted individuals: A systematic review 
+Alexandra-Ioana Georgescu a,b,*, Hoda Allahbakhshi a,b,c, Robert Weibel b,c 
+a Digital Society Initiative, University of Zurich, R¨amistrasse 69, CH-8001, Zurich, Switzerland 
+b Department of Geography, University of Zurich, Winterthurerstrasse 190, CH-8057, Zurich, Switzerland 
+c University Research Priority Program “Dynamics of Healthy Aging”, University of Zurich, Stampfenbachstrasse 73, CH-8006, Zurich, Switzerland   
+A R T I C L E I N F O  
+Keywords: 
+Spatial accessibility 
+Microscale elements 
+Mobility restriction 
+Urban environments 
+Sidewalk 
+A B S T R A C T  
+Background: Ensuring adequate spatial accessibility to diverse facilities is essential to shaping 
+sustainable, inclusive cities and increasing the well-being of citizens. However, mobility- 
+restricted individuals are found to have lower spatial accessibility in urban areas due to 
+contextual factors, such as physical barriers. Most accessibility assessments focus on the general 
+population and use the road network, due to the lack of data on how contextual factors influence 
+different individuals and lack of geographical data representing pedestrian infrastructure or 
+accessibility features. 
+Methods: We searched three databases: Scopus, Web of Science and PubMed. After filtering for 
+eligibility, we examined the remaining 20 studies to understand the perceptions mobility- 
+restricted individuals (i.e., mobility-impaired, visually impaired, or older adults) have of micro­
+scale street elements present in urban environments. Data regarding target population groups, 
+data collection methods used and mentioned street elements were extracted. 
+Results: The included works tend to focus on a single population group, and disregard within- 
+group differences regarding mobility capacities. Qualitative methods, such as interviews, focus 
+groups and questionnaires, are most frequently used to investigate individual perceptions. To a 
+great extent, individuals perceive microscale street elements differently depending on their 
+mobility capacities. Even if partial overlap exists between population groups, when considering 
+the frequency with which the street elements were mentioned, the impact on their individual 
+accessibility may differ drastically. Certain street elements were highlighted, which can have a 
+twofold effect, acting as barriers for some individuals and facilitators for others. 
+Conclusion: The results show that contradicting needs stemming from between- and within-group 
+heterogeneities, together with the highly contextual character of spatial accessibility, pose 
+extensive challenges for designing a barrier-free space for everyone. The results of this review 
+provide a basis for urban planners and policymakers to design the urban infrastructure from a 
+more inclusive perspective, based on comprehensive knowledge.   
+* Corresponding author. Digital Society Initiative, University of Zurich, R¨amistrasse 69, CH-8001, Zurich, Switzerland. 
+E-mail address: alexandra-ioana.georgescu@geo.uzh.ch (A.-I. Georgescu).  
+Contents lists available at ScienceDirect 
+Journal of Transport & Health 
+journal homepage: www.elsevier.com/locate/jth 
+https://doi.org/10.1016/j.jth.2024.101842 
+Received 1 February 2024; Received in revised form 16 May 2024; Accepted 31 May 2024   
+
+[PDF page 3 of 20]
+Journal of Transport & Health 38 (2024) 101842
+2
+1. Introduction 
+The anticipated global shift towards urban environments, with 68% of the world’s population expected to reside in urban areas by 
+2050 (United Nations, 2019), coupled with the expected doubling of the worldwide population over 65 from 9% in 2019 to 16% in 
+2050 (United Nations, 2020) and with an increase of people experiencing mobility-restricting impairments, calls for a renewed 
+consideration of the accessibility and social inclusion of urban spaces (World Health Organization, 2015). People with different 
+mobility restrictions encounter numerous barriers that hinder their mobility in urban environments, thus making certain areas or 
+services inaccessible (Hammel et al., 2015), which in turn can potentially lead to social exclusion (Svensson, 2010). This is especially 
+important since 16% of the world’s population lives with significant disabilities (World Health Organization, 2022), impairments that 
+can impact their movement through space. With these facts and trends in mind, there is a clear need to assess and adapt our cities to 
+create more inclusive environments and eliminate accessibility bias (i.e., an unequal possibility of interacting with the physical and 
+social environment). 
+Reducing inequalities, focusing on the well-being of all individuals, and constructing more inclusive and sustainable cities are 
+essential targets included in the Sustainable Development Goals (SDG) 3, 10, and 11 published by the United Nations (2022). While 
+sustainability initially focused on environmental concerns, it has evolved to also include the social dimension, considering the social 
+equity and the quality of life of individuals (Dempsey et al., 2011). Furthermore, literature highlights the importance of resilient cities 
+– cities that can adapt and respond to different shocks such as natural disasters, economic crises, population growth or rapid de­
+mographic shifts (Desouza and Flanery, 2013). Social resilience, which is concerned with the overall well-being of individuals, can be 
+fostered and improved by working to reduce social isolation (Martin, 2015). Improving pedestrian infrastructure is one strategy to 
+promote this resilience and enhance city sustainability, eliminating dependencies of individuals on vehicles or other individuals, while 
+at the same time reducing social isolation and improving the physical and mental health of individuals. However, pedestrian infra­
+structure has been largely overlooked (Rhoads et al., 2023), leading to various challenges associated with sidewalks, such as their poor 
+condition and maintenance, street furniture blocking the path, or sidewalks not existing altogether. These issues not only hinder in­
+dividual’s movement (Nú˜nez et al., 2022), but also jeopardise the road safety of pedestrians (Corazza et al., 2016). 
+Going more in detail, microscale street elements are more significant factors for pedestrians’ satisfaction with walking when 
+compared to mesoscale factors such as land use diversity and street density (Bivina et al., 2020). Microscale street elements are details 
+of the built environment belonging to sidewalks, crosswalks, or pedestrian areas that can be represented by sidewalk material (e.g. 
+cobblestones) and condition (e.g., cracks, manholes), by street furniture (e.g., benches, utility panels, bollards), by height difference 
+elements (e.g., stairs, ramps), by crosswalk infrastructure (e.g., kerb ramps, visual and audio signals) or by design characteristics (e.g., 
+architectural structures limiting the width or height of the sidewalk) (Millstein et al., 2013). Furthermore, several studies have shown 
+the negative impact that different microscale street elements and the lack of pedestrian infrastructure have on the movement through 
+the urban environment of people with different mobility restrictions (Achuthan et al., 2010; Bhuiya et al., 2024; Lid and Solvang, 2016; 
+Mao and Chen, 2022; Mohiuddin et al., 2024; Orellana et al., 2020; Vale et al., 2017). Ramps with steep slopes and uneven surfaces full 
+of cracks force individuals with mobility restrictions not only to depend on the support offered by other individuals, such as family 
+members but also to rely on more expensive travel modes than they would otherwise choose (Bhuiya et al., 2022). Moreover, studies 
+have shown that the risks of pedestrian accidents are notably higher for pedestrians with some form of disability when compared to 
+individuals with no disability (Schwartz et al., 2022). Older adults with declining mobility capacities are more likely to have a 
+pedestrian fall-related injury that involves a sidewalk microscale element such as kerbs (Naumann et al., 2011). Thus, their perceptions 
+of the built environment and how this should be changed could provide valuable insights and critically inform city and infrastructure 
+design. 
+Spatial accessibility (or short: accessibility in this article) refers to how easily different opportunities can be reached from a certain 
+geospatial location through movement in physical space, taking into consideration the spatial distribution of activities, the abilities of 
+the individuals, and their desires (Hansen, 1959). There is a plethora of contextual factors that can influence spatial accessibility, 
+starting from internal ones, such as personal mobility capacities, and ending with external ones, such as the built environment (Lid and 
+Solvang, 2016), weather conditions, or attractiveness and comfort of the urban design (Ortega et al., 2021). What represents an 
+obstacle for a particular individual on a particular day may not restrict another individual or the same individual under different 
+conditions. For an accurate representation, the skillset and capacities that an individual has in order to make use of the accessible 
+opportunities have to be considered. However, this skill set must also be matched by the surrounding environment. Combined with the 
+mobility capacities, the existing street elements in the built environment can impede or facilitate movement for individuals. 
+There is a vast body of literature that studied the effects of microscale street elements on the accessibility of mobility restricted 
+individuals (Beale et al., 2006; Gharebaghi et al., 2018, 2021; Matthews et al., 2003; Meyers et al., 2002; Orellana et al., 2020; Sobek 
+and Miller, 2006; Wennberg et al., 2009). When encountered in the urban environment, such a microscale element can become a 
+physical barrier and cause an individual to slow down, take an alternative route, or halt completely. Examples of how internal and 
+external factors can impact spatial accessibility are: wheelchair users not being able to use narrow sidewalks (Kasemsuppakorn and 
+Karimi, 2009); visually impaired people struggling with making their way through news-stands, advertisements and tables on the 
+sidewalk (Lid and Solvang, 2016); or older adults experiencing fatigue faster and having no seats available to rest (Koon et al., 2020). 
+The presence of barriers to mobility can impact both the physical and mental health of mobility restricted individuals, decreasing their 
+participation in social life (Gamache et al., 2019) and increasing their feelings of loneliness (Lid and Solvang, 2016; Portegijs et al., 
+2020; Rantakokko et al., 2014). 
+The interplay between internal and external factors when discussing individuals’ movement through space is still not fully un­
+derstood, especially when considering microscale street elements. This can have critical implications, for example, policies and 
+A.-I. Georgescu et al.                                                                                                                                                                                                  
+
+[PDF page 4 of 20]
+Journal of Transport & Health 38 (2024) 101842
+3
+regulations not addressing frequently encountered barriers by mobility-restricted individuals (Wennberg et al., 2010). While the 
+mapping review of Gamache et al. (2019) summarises the accessible features that different sidewalk elements exhibit in the included 
+literature, there is insufficient information to understand what the characteristics of the microscale street elements are that hinder or 
+facilitate spatial accessibility and how they differ with different mobility capacities. 
+Although the fields of accessibility and urban planning are considerably broad, few studies consider between- and within-group 
+heterogeneities when performing accessibility assessments or when designing public pedestrian spaces. Most studies that focus on 
+the impact of microscale elements on the accessibility of different individuals (Achuthan et al., 2010; Beale et al., 2006; Kasemsup­
+pakorn et al., 2015; Matthews et al., 2003; Wennberg et al., 2009) as well as recent review articles that have discussed the impact that 
+the built environment has on the social participation and accessibility of individuals, (Figueiredo et al., 2023; Kapsalis et al., 2022; 
+Townsend et al., 2021) consider only one population group. This makes the conclusions and design recommendations drawn from such 
+studies susceptible to error, as they could negatively impact the accessibility of individuals not included in these studies. 
+Therefore, there is a need to study the perceptions of individuals with varying mobility capacities of the built environment, focusing 
+on between- and within-group heterogeneities, to understand how various street elements shape spatial accessibility more accurately 
+and how the needs of different individuals overlap or contradict. By systematically analysing and comparing the related literature, we 
+seek to provide a comprehensive overview across various population groups. This will lead to relevant insights that will allow us to 
+make recommendations on how sidewalk accessibility in the urban environment can be adjusted to fit the needs of all population 
+groups. A more inclusive pedestrian infrastructure can lead to an increase in active mobility, which, in turn, can lead to improved levels 
+of physical health and well-being of individuals. Furthermore, the findings of this review can inform city planning and design, as well 
+as simulation models of planning and intervention scenarios using microsimulation or agent-based models. 
+2. Methodology 
+2.1. Research questions 
+The aim of this systematic literature review is to provide a comprehensive and structured state of knowledge concerning internal 
+and external factors that impact spatial accessibility in urban areas. For each of the studies identified by the methodology described 
+below, the following research questions are answered.  
+(1) What are the characteristics of the participants who took part in the spatial accessibility related studies?  
+(2) What methods are used to capture different individuals’ perceptions of the street elements present in the urban environment?  
+(3) How do different population groups perceive the street elements in the urban environment?  
+(4) What is the frequency with which the street elements are mentioned? 
+2.2. Literature search 
+Based on discussions with leading experts and already existing literature, we used the following query: (“differently abled" OR 
+“physical* disab*" OR “mobility disab*" OR “mobility restrict*" OR “mobility impair*" OR “mobility limit*" OR “visual disab*" OR 
+“visually impair*" OR blind OR “older adults" OR “older people" OR “older population" OR elderly OR “mobility aid*" OR wheelchair*) 
+AND (sidewalk* OR footpath* OR pathway* OR pavement* OR “built environment" OR barrier* OR facilitator*) AND (accessibility OR 
+walkability) AND NOT (patient* OR rehab*), to search for articles in three different databases, Scopus, Web of Science and PubMed. 
+The search was applied to the title and abstract of the documents. 
+2.3. Eligibility criteria 
+The main selection criteria when screening the documents were that the study must have focused on urban areas and considered at 
+least one street element of interest and the perception of at least one target population group regarding it. Other inclusion criteria were:  
+• Journal articles published between 2012 and 2022 in English. Other review articles were excluded.  
+• Studies including participants older than 18 years old.  
+• Studies including real-world data. 
+Studies focusing on developing mobility aids or focusing exclusively on public transport and its associated facilitators and barriers 
+were excluded. The reason behind this is that public transportation has a different set of elements that can impede or facilitate the 
+movement of individuals, such as the attitude of the driver, the attitude of other people present, inaccessible stops, gaps or steps to the 
+vehicle, narrow spaces in the vehicle, lack of handrails and accessible seating, sudden brakes and acceleration, etc. (Bezyak et al., 2017; 
+Fasina et al., 2020; Mogaji et al., 2023; Mwaka et al., 2024). Furthermore, studies that usually focus on public transportation only 
+mention generally that the poor condition of the sidewalk to reach the stops impedes their mobility, however, without further 
+specifying specific sidewalk microscale elements (Fasina et al., 2020), which are the focus of this study. 
+A.-I. Georgescu et al.                                                                                                                                                                                                  
+
+[PDF page 5 of 20]
+Journal of Transport & Health 38 (2024) 101842
+4
+2.4. Article selection 
+The complete workflow used to select the articles included in this review is summarised in Fig. 1. A total of 2782 candidate articles 
+were identified: 1036 from Scopus, 1347 from Web of Science, and 399 from PubMed. After removing duplicates, 1765 articles 
+remained. The title and abstract of these 1765 articles were screened based on the main inclusion criteria, after which 248 articles 
+remained. For these 248 articles, the whole text was screened, taking into consideration all inclusion criteria, and in the end, 20 articles 
+were included: 14 from Scopus and 6 from Web of Science. Zero articles were included from the PubMed database. 
+While studies focusing exclusively on accessibility by public transport were excluded, the paper by Park and Chowdhury (2018), 
+which focused on the participants’ typical journey by public transit was still included, as it examined the “door-to-door” journey, also 
+considering the trip to and from the public transport stop through the environment. Furthermore, all included studies focused on urban 
+environments; however, one paper included both rural and urban environments (Aldersey et al., 2018). As the authors did not 
+distinguish between the two areas, and the barriers and facilitators observed in that study were in accordance with all other included 
+studies, the study was considered for this review. 
+2.5. Data extraction 
+While assessing the included articles, data regarding four main features were extracted for each study, and summarised in a 
+spreadsheet: the participants and their characteristics, documenting key factors such as the type of mobility restrictions, the type of 
+mobility assistive devices, the sample size and the age groups (RQ 1); the data collection methodologies used to collect the participants’ 
+perception of street elements in the built environment (RQ 2); the street elements mentioned in the studies together with their 
+characteristic as a barrier or facilitator for each population group (RQ 3); and the frequency with which the street elements were 
+mentioned across the selected studies was manually counted (RQ 4). As several studies focused on more than one population group, a 
+study mentioning one element can be counted multiple times if individuals from multiple population groups mentioned the respective 
+microscale street element as a barrier or facilitator. 
+Fig. 1. Flow diagram of the systematic review process.  
+A.-I. Georgescu et al.                                                                                                                                                                                                  
+
+[PDF page 6 of 20]
+Journal of Transport & Health 38 (2024) 101842
+5
+3. Results 
+The 20 articles examined in this study were conducted in various locations across the globe. The highest number of studies (n = 7, 
+35%) were conducted in North America, specifically in countries like the United States, Mexico and Canada. In Europe, the included 
+studies (n = 4, 20%) took place in Belgium, Italy, Croatia, and Ireland. The remainder of the studies concentrated on South America (n 
+= 2, 10%), focusing on Ecuador and Chile; on Asia (n = 4, 20%), focusing on China, Malaysia, Taiwan, and South Korea; and in Oceania 
+(n = 1, 5%) in New Zeeland. It is important to note that spatial accessibility is highly contextual, and infrastructure in urban envi­
+ronments can vary significantly between countries. However, considering the wide range of locations covered in the articles, they can 
+be assumed to collectively provide a comprehensive overview. 
+3.1. Participants and their characteristic 
+Sample size and age groups: The sample size chosen to conduct the included studies varies greatly, with seven studies including 
+less than 20 participants, eight studies between 20 and 60 participants, and five studies with more than 60 participants. The smallest 
+sample size was used in the study of Cushley et al. (2022), where the perception of three visually impaired people was recorded. The 
+largest sample size of 385 participants was recorded in the study of Harris et al. (2015), which used a web-based survey to capture the 
+differences in the difficulty level of 50 barriers that wheelchair users encounter in the environment. Regarding the age range of the 
+participants, five of the studies included adults of all ages, three of the studies included younger adults only (i.e., below 65 years old), 
+eight of the studies included older adults, and four of the studies did not specify the ages of their participants. It can be observed that, 
+apart from the studies focusing on older adults, the rest did not target a specific age group and focused more on mobility restrictions 
+and assistive device use when selecting participants. 
+Type of mobility restrictions: Although the keywords used to search for articles included specific target population groups, this 
+review focuses more on the diversity of individuals included in the eligible studies and how individuals were categorised. The par­
+ticipants of the included studies were divided into four main groups: mobility-impaired individuals (MI), visually impaired individuals 
+(VI), older adults (OA), and individuals with situational mobility restrictions, i.e., individuals using strollers (SMR). Individuals with 
+situational mobility impairments are individuals who find themselves in a temporary situation, and, as a result, their mobility is 
+restricted; otherwise, it would not be. This may include people who had an accident and have now their mobility restricted or may 
+include parents with pushchairs and caregivers. Although the individuals themselves are not mobility restricted, because of having a 
+pushchair, for example, it becomes more important if there exist kerb ramps at crosswalks; the presence of stairs can make that segment 
+completely inaccessible, or a steep sidewalk could make pushing the stroller quite difficult. Furthermore, being a caregiver, for 
+example, helping a family member by pushing their wheelchair, can be physically demanding (Bhuiya et al., 2022), and thus, the 
+caregiver also becomes susceptible to the barriers the wheelchair user experiences. Table 1 shows what population groups are included 
+in each respective article. The majority of papers, 15 out of 20, focus on only one population group, with only two articles portraying 
+the perception of a variety of individuals (Han et al., 2020; Wazani et al., 2021), including three different population groups. Both 
+articles also include individuals with hearing impairments, which are outside the scope of this review. 
+Type of mobility assistive devices: To move independently through the environment despite their restrictions, individuals 
+frequently make use of mobility assistive devices. As these devices differ in size, characteristics, and functionality, certain street el­
+ements will be perceived differently depending on the device used. While a slight incline of the sidewalk may not pose a barrier for 
+someone using a powered wheelchair, it can significantly impede an individual using a manual wheelchair due to the increased effort 
+required, thus creating a barrier. Therefore, the mobility-impaired individuals’ group can be further categorised as manual wheelchair 
+users (MWC), powered wheelchair users (PWC), scooter users (S) and users of walking assistive devices (WAD), such as walkers, rollators, 
+crutches or walking sticks. For the studies where it was not clear if the participants were using a manual or powered wheelchair, the 
+authors of the studies were contacted and asked. For the study of Park and Chowdhury (2018), the authors were not interested in 
+whether the participants were using either manual or powered wheelchair and thus, it was assumed both devices were used. Further, in 
+the study of Wazani et al. (2021), the authors did not differentiate between the barriers perceived by manual or powered wheelchair 
+users and thus, all barriers mentioned were assumed to apply to both categories. The study of McMullan and Butler (2019) studied the 
+perception of visually impaired scooter users, and upon inspecting the discussed street elements and perceptions, they were cat­
+egorised along the visually impaired individuals. 
+Table 1 
+Population groups included in the studies. (MI – mobility-impaired; OA – older adults; VI – visually impaired individuals; SMR – individuals with 
+situational mobility restriction; HI – hearing impaired individuals).  
+References 
+Population 
+Group 
+Wazani et al. (2021) 
+MI, VI, OA 
+Han et al. (2020) 
+MI, VI, SMR 
+Park and Chowdhury (2018) 
+MI, VI 
+Orellana et al. (2020) 
+MI, SMR 
+Rosenberg et al. (2013); Prescott et al. (2021); Sakaja et al., 2020; Harris et al. (2015); Aldersey et al. (2018) 
+MI 
+Gao and Nagai (2021); Klicnik and Dogra (2019); Herrmann-Lunecke et al. (2022); Van Cauwenberg et al. (2014); Ottoni et al. (2016); Chen 
+et al. (2015) 
+OA 
+Cushley et al. (2022); Campisi et al. (2021); McMullan and Butler (2019); Jenkins et al. (2015); Rey-Galindo et al. (2020) 
+VI  
+A.-I. Georgescu et al.                                                                                                                                                                                                  
+
+[PDF page 7 of 20]
+Journal of Transport & Health 38 (2024) 101842
+6
+Fig. 2 summarises the exact classification of the mentioned population groups present in the eligible studies, together with the 
+number of studies they are included in. The most frequently used assistive devices were found to be the manual and powered 
+wheelchairs. Only two studies reported participants using walkers, rollators, crutches, walking sticks or canes (Park and Chowdhury, 
+2018; Rosenberg et al., 2013). Further, in the study of Rosenberg et al. (2013), participants also reported using non-conventional 
+mobility assistive devices such as rocker-soled shoes, a bicycle, a guide dog, and a specially adapted walker. 
+3.2. Data collection methods 
+The data collection methods used in the included studies are summarised in Table 2. Overall, most of the studies relied on using 
+qualitative data collection methods to understand how individuals perceive the built environment and how it affects their mobility 
+abilities. Although most studies used interviews to conduct their data collection, methods such as questionnaires and focus groups were 
+also used to extract individual perception. When using web-based questionnaires, tools such as Survey Monkey or Survey Gizmo were 
+used to ask participants either open-ended questions (Jenkins et al., 2015) or close-ended ones (Harris et al., 2015), regrading par­
+ticipants’ experience in the environment and the difficulty level of different street elements. For focus groups, depending on the 
+number of participants, studies either conducted one focus group (Sakaja et al., 2020), or multiple (Klicnik and Dogra, 2019). When 
+multiple focus groups were conducted, the groups formed were homogenous in terms of participants characteristics, considering not 
+only mobility restrictions but also their cultural and socioeconomic backgrounds, to allow for a more comprehensive understanding of 
+the perceptions of each group (Klicnik and Dogra, 2019). For capturing detail, most studies relied on a mixed-methods approach, 
+examples including combining sit-down and walk-along interviews, combining focus groups and field studies, or combined sit-down 
+interviews and field studies. 
+The most frequently used data collection method was interviews, with 12 out of 20 included studies conducting various types of 
+interviews. Some studies combined sit-down and walk-along interviews, not only to collect different types of data but also to be able to 
+include more participants, as walk-along interviews may prove challenging for mobility-restricted individuals. Further, during sit-down 
+interviews, multiple tools were used for data collection apart from questionnaires, such as activity mapping (Han et al., 2020) and 
+manipulated images (Van Cauwenberg et al., 2014; Gao and Nagai, 2021). In studies using walk-along interviews, participants were 
+asked to comment about walking and the aspects that facilitate or hinder its practice while the researchers observed the participants’ 
+behaviour during walks. Through walk-along interviews, researchers could obtain contextualised perspectives by walking (or wheeling, 
+in some cases) through the environment with the participants, observing their behaviour and asking them questions about their de­
+cisions and experiences in the moment. Further, these interviews were usually participant-led, with the researcher exerting minimal 
+intervention. Regarding the routes chosen for the interviews, in most studies participants were free to choose the route they wanted to 
+travel, being prompted to select a familiar route (Herrmann-Lunecke et al., 2022; McMullan and Butler, 2019; Ottoni et al., 2016). 
+Conversely, in the study of Prescott et al. (2021), the researchers chose the routes beforehand, to maximise the variety of routes and 
+street elements encountered. 
+A small number of included works also conducted field studies, where researchers not only collected the perception of individuals on 
+different street elements but also their location in the environment, being able to create different maps related to the accessibility of the 
+study area. Han et al. (2020) conducted an observation experiment where participants were free to move between a predefined origin 
+and destination to examine the interactions between the participants and the built environment. Furthermore, Orellana et al. (2020) 
+and Sakaja et al. (2020) conducted field assessment studies where study participants were asked to evaluate street segments indi­
+vidually, record barriers present and judge the accessibility of the segments. 
+3.3. Street elements 
+The included studies mentioned numerous street elements that impact participants’ spatial accessibility and active mobility, which 
+were grouped and aggregated and are presented in Table A1 and Table A2 in the Appendix. Note that even if different studies used 
+Fig. 2. Number of studies that included a particular population group. Note that the first four groups are sub-groups of mobility-impaired in­
+dividuals (MI). 
+A.-I. Georgescu et al.                                                                                                                                                                                                  
+
+[PDF page 8 of 20]
+Journal of Transport & Health 38 (2024) 101842
+7
+different terms for the same element, the street elements were grouped based on their meaning under an umbrella term. For example, 
+the term kerb is used as a synonym for curb, and the term lowered kerb is used as a synonym for dropped kerb, kerb ramp or curb cut. 
+3.3.1. Barriers 
+Table A1 shows that the movement through space is hindered in different ways by different street elements for individuals belonging 
+to distinct population groups. However, there is some overlap between the groups. Elements such as narrow or steep sidewalks, stairs, 
+and permanent obstacles such as tree roots or overgrowth vegetation are perceived as barriers by all groups. Nonetheless, some barriers 
+are specific for certain population groups, such as having low headroom because of tree branches or low-lying objects, and no high 
+contrast between the sidewalk and the street for visually impaired individuals; having the sidewalk paved with cobblestones or pavers 
+that are either rough or have large uneven joints for mobility-impaired individuals; hard sidewalk materials for older adults; and drain 
+grates for individuals that use wheeled mobility assistive devices. The individuals who use a powered wheelchair and the visually 
+impaired individuals were the groups that mentioned the most barriers across all included studies. In contrast, the individuals who 
+experience situational mobility restrictions, such as parents with pushchairs, mentioned the least barriers. 
+Additionally, Table A1 shows that given the wide range of mobility capacities, some barriers may reveal a twofold effect, that is, the 
+different characteristics of the same street element can make it a barrier or a facilitator, respectively, for different population groups. For 
+example, the height of a kerb is a barrier for wheelchair users as it makes it challenging to traverse the kerb and the wheels of the wheelchair 
+can get stuck (Aldersey et al., 2018; Harris et al., 2015; Rosenberg et al., 2013; Sakaja et al., 2020; Wazani et al., 2021). However, visually 
+impaired individuals prefer high kerbs and perceive lowered kerbs as barriers, as they use the height of the kerb for navigation to sense the 
+end of the sidewalk (Han et al., 2020). Furthermore, this effect of street elements can also be observed between individuals who belong to 
+the same group. In some studies, older adults state that sidewalks with softer surfaces, such as rubber tiles, represent a barrier and limit their 
+spatial activity as they are too soft and unstable to walk safely (Chen et al., 2015). In comparison, in other studies, older adults state that 
+harder surfaces represent a barrier as they have a greater impact on their joints (Herrmann-Lunecke et al., 2022). 
+When looking at the street elements that were considered obstacles, two main categories arise: permanent obstacles, street elements 
+that block or restrict pedestrian mobility on the sidewalk for an indefinite period and would require a particular intervention to remove 
+such as stairs or cobblestones, and temporary obstacles that block or restrict traffic on the sidewalk for a limited amount of time. Overall, 
+more permanent obstacles were mentioned when considering all population groups, although some individuals stated that temporary 
+obstacles, such as parked vehicles, are sometimes more troubling (Cushley et al., 2022). 
+Furthermore, it can be observed that some street elements are perceived as barriers although their initial purpose was to serve as a 
+facilitator for active mobility. Examples of this would be the ramps or kerb ramps. As mentioned by the participants in the included 
+studies, it frequently happens that the mentioned street elements are designed improperly, too narrow, too steep or without enough 
+landing space, and thus, they become barriers (Aldersey et al., 2018; Harris et al., 2015; Rosenberg et al., 2013). Similarly, signals at 
+crossings, such as visual, audio and accessible pedestrian signals (APS), were also mentioned as a barrier by wheelchair users and 
+visually impaired individuals not only when absent but also when they were not working (Cushley et al., 2022; Harris et al., 2015; Park 
+and Chowdhury, 2018; Wazani et al., 2021). The push button placement at crosswalks was also mentioned as a barrier, even if its 
+existence is meant to facilitate crossing the street, as when it is placed too high or too low, it can become inaccessible for wheelchair 
+users, for example (Park and Chowdhury, 2018; Prescott et al., 2021; Wazani et al., 2021). 
+3.3.2. Facilitators 
+The number of street elements perceived as facilitators for movement and accessibility is far lower than the ones perceived as 
+barriers. Not all included studies mention facilitators, however. There is one work that focused solely on one facilitator for older adults, 
+namely the role of benches (Ottoni et al., 2016). The authors of the study concluded that not only do benches serve as a mobility aid for 
+older adults, allowing them to complete longer trips with some individuals even planning their route based on the locations of benches 
+along the route, but they also facilitate social interaction, providing a sociable environment (Ottoni et al., 2016). Furthermore, 
+Table A2 shows that there are a considerable number of facilitators particular to visually impaired individuals. Contrary to most 
+perceptions, one study mentioned gaps in the sidewalk as a facilitator for visually impaired individuals as they represent a source of 
+information for orientation (Rey-Galindo et al., 2020). Beyond the street elements illustrated in Table A2, people with visual im­
+pairments also mentioned wind direction, smells, sounds, having a mental map or asking people for directions as their own facilitators 
+to help them orient and navigate through the environment (Rey-Galindo et al., 2020). 
+Table 2 
+Summary of the data collection methods used to capture individuals’ perception of the built environment concerning their spatial accessibility.  
+Methods 
+References 
+Interview 
+Sit down & walk 
+along 
+Rosenberg et al. (2013); Ottoni et al. (2016); McMullan and Butler (2019); 
+Sit-down 
+Chen et al. (2015); Van Cauwenberg et al. (2014); Han et al. (2020); Park and Chowdhury (2018); Aldersey et al. (2018);  
+Cushley et al. (2022); Rey-Galindo et al. (2020); 
+Walk along 
+Prescott et al. (2021); Herrmann-Lunecke et al. (2022); Campisi et al. (2021); 
+Questionnaire 
+In person 
+Wazani et al. (2021); 
+Web-based 
+Harris et al. (2015); Gao and Nagai (2021); Jenkins et al. (2015); 
+Focus group 
+Sakaja et al., 2020; Klicnik and Dogra (2019); 
+Field study 
+Han et al. (2020); Sakaja et al., 2020; Orellana et al. (2020);  
+A.-I. Georgescu et al.                                                                                                                                                                                                  
+
+[PDF page 9 of 20]
+Journal of Transport & Health 38 (2024) 101842
+8
+Table 3 
+Sidewalk characteristics categorised by how frequently they were mentioned as barriers in the included studies by population 
+group considered. (MWC – manual wheelchair user; PWC – powered wheelchair user; S – scooter user; WAD – walking assistive 
+devices user including walker, rollator, walking stick and crutches; OA – older adults; VI – visually impaired individuals; SMR – 
+individuals with situational mobility restriction; No. – the number of studies that mention the respective element, irrespective 
+of its relation to a particular population group). 
+A.-I. Georgescu et al.                                                                                                                                                                                                  
+
+[PDF page 10 of 20]
+Journal of Transport & Health 38 (2024) 101842
+9
+3.4. Street element frequency 
+The included studies highlighted different street elements as barriers or facilitators to spatial accessibility, depending on a variety 
+of factors from the study area, the characteristics of the included participants, or the sample size of the study. However, many street 
+elements keep reoccurring throughout the studies, suggesting they might have a higher impact. Based on how many times they were 
+mentioned, the most frequently mentioned barriers, irrespective of the target group that mentioned them, were the width and the 
+unevenness of the sidewalk. As for facilitators, some of the most mentioned ones were the presence of benches, wide and good sidewalk 
+conditions and ramps designed properly. In order to try to understand if individuals perceive various street elements to have different 
+degrees of difficulty or facilitation, heatmap tables were created based on the frequency with which the elements were mentioned in the 
+included works (Table 3 and Table 4). 
+Barrier 
+MWC
+PWC
+S
+WAD
+OA
+VI
+SMR
+No.
+Pedestrian Crosswalks
+High kerbs 
+4
+4
+2
+1
+2
+2
+7
+Inappropriate kerb ramps
+5
+3
+2
+2
+1
+2
+7
+Lowered sidewalk curb 
+1
+1
+Difficult features of crosswalks 
+4
+a. Short crossing time
+2
+2
+1
+1
+1
+2
+b. Poor marking
+3
+2
+1
+1
+1
+2
+c. High speed traffic
+2
+2
+1
+1
+1
+2
+d. Too long
+1
+1
+e. Intersection corners with multiple directions of traffic
+1
+1
+f. Crossing side roads 
+1
+1
+1
+1
+Push button placement at crosswalks (too high or too low)
+3
+3
+1
+1
+3
+Signals at crosswalks
+3
+a. No audio signal
+3
+3
+b. No visual signal
+2
+1
+1
+c. No accessible pedestrian signals (ASP)
+1
+1
+No high contrast between sidewalk and street
+2
+2
+Overpass 
+1
+1
+1
+Pedestrian areas / Open spaces
+Squares / open pedestrian spaces
+2
+2
+Extreme sensory background
+1
+1
+Shared spaces between pedestrians and other travel modes
+1
+1
+1
+1
+4
+1
+7
+Lack of…
+Lack of sidewalk 
+4
+2
+2
+1
+1
+5
+Lack of shelter and covered areas 
+2
+2
+1
+1
+1
+1
+2
+Lack of places to rest 
+2
+2
+1
+1
+4
+1
+5
+Lack of paving block and tactile waning 
+1
+1
+Lack of pedestrian crosswalks
+3
+3
+1
+2
+2
+2
+4
+A.-I. Georgescu et al.                                                                                                                                                                                                  
+
+[PDF page 11 of 20]
+Journal of Transport & Health 38 (2024) 101842
+10
+Table 4 
+Street elements categorised by how frequently they were mentioned as a facilitator in the included studies by 
+population group considered. (MWC – manual wheelchair user; PWC – powered wheelchair user; S – scooter 
+user; WAD – walking assistive devices user including walker, rollator, walking stick and crutches; OA – older 
+adults; VI – visually impaired individuals; SMR – individuals with situational mobility restriction; No. – the 
+number of studies that mention the respective element, irrespective of its relation to a particular population 
+group). 
+A.-I. Georgescu et al.                                                                                                                                                                                                  
+
+[PDF page 12 of 20]
+Journal of Transport & Health 38 (2024) 101842
+11
+Although the same street element was mentioned by multiple population groups, the frequency of mentioning varies significantly 
+depending on the mobility capacities of individuals. For example, all included target groups mentioned the (narrow) width of the 
+sidewalk as a barrier, however, out of the 11 studies this element was mentioned in, 6 were in relation to powered wheelchair users. 
+Another example can be the frequency with which inappropriate kerb ramps were mentioned as a barrier for manual wheelchair users, 
+with 5 out of 7 included works mentioning it. While these elements still represent barriers for other individuals as well, based on these 
+results, it can be hypothesised that given the heterogeneities of individual mobility capacities, different street elements could have a 
+more significant impact on some individuals compared to others. In the case of facilitators, the majority were mentioned only once, 
+which could be a direct consequence of studies focusing more on what elements hinder movement and accessibility. However, one 
+interesting result is that some facilitators mirror the barriers mentioned and are also most significant for the same population groups. 
+For example, the barrier lack of places to rest is most mentioned in the studies by older adults, and the facilitator benches are again most 
+mentioned by older adults. Thus, the results suggest a close relationship between barriers and facilitators, hence further stressing the 
+importance of certain elements for some population groups. 
+4. Discussion 
+4.1. Participants and their characteristics 
+Due to the variation of individual needs and preferences persons with different mobility restrictions exhibit, the diversity and size of 
+the study sample can have a direct impact on the results of the study. The recommendations and conclusions derived from accessibility 
+studies that exclusively focus on a single target population should be considered cautiously. Given the twofold effect of street elements 
+formerly mentioned, the results of studies focusing on a particular population group are not immediately transferable to all individuals 
+with mobility restrictions. Thus, this might lead to inadequate recommendations for individuals with differing disabilities (Vale et al., 
+2017). Improving accessibility for one population group might impact it negatively for another one if not considered simultaneously. 
+Furthermore, the sample size used to conduct accessibility studies should also be carefully selected, as a smaller sample size may result 
+in a lower diversity and, thus, fewer street elements reported. For example, the study of Wazani et al. (2021) included 321 participants 
+and reported significantly more street elements than the study of Prescott et al. (2021), which included 14 participants. However, the 
+diversity of results is influenced not only by the sample size but also by the data collection method used. For instance, the study of 
+Rosenberg et al. (2013) included only 35 participants, but used in-depth interviews to extract a comprehensive list of barriers and 
+facilitators for a range of mobility restricted individuals. 
+Individuals with similar characteristics regarding age or walking impairment are highly heterogeneous (Wennberg et al., 2009). 
+There is a plethora of factors that can make mobility restrictions highly variable and context-dependent, such as age, severity level, or 
+assistive device used, creating a large spectrum of capacities even within a specific population group. For example, within the group of 
+wheelchair users, the capacity to move through space can vary with age (i.e., an older adult with a wheelchair could experience fatigue 
+faster) or with the type of device used (i.e., manual wheelchair, powered wheelchair, or a hybrid between the two). Although most of 
+the included studies acknowledged between-group heterogeneities across different population groups, future research should also 
+consider more thoroughly the within-group heterogeneities of individuals. While studies tended to differentiate which barriers or 
+facilitators apply to which mobility-impaired individual based on the mobility device used, there was no differentiation for the groups 
+of visually impaired individuals or older adults. Older adults also exhibit a wide spread of mobility capacities, ranging from highly 
+mobile individuals without restrictions to those with declining capacities and finally those who experience more severe mobility 
+restrictions and hence fall into the categories of mobility-impaired individuals. However, the majority of included studies that focused 
+on the perception of older adults have yet to make a within-group differentiation or classification regarding their mobility capacities 
+and perceptions of the environment. Through their study, which investigated significant barriers for wheelchair users, Harris et al. 
+(2015) found a significant difference in how young and old wheelchair users perceive the environment, with older adults mentioning 
+more barriers, some of which were not significant for younger participants. This finding suggests the need for further examination of 
+greater within-group variability among individuals who experience mobility restrictions. 
+Along the same lines, further categorisation for individuals experiencing visual impairment was not possible due to the need for 
+more details regarding individual capacities in the included articles. Although some articles specify the different levels of visual 
+impairment their participants exhibit, results are reported for the whole group. One article specifically addressed visually impaired 
+individuals who utilise scooters as mobility assistive devices (McMullan and Butler, 2019). However, because it was the only study and 
+the barriers mentioned aligned more with the ones mentioned by visually impaired individuals than the ones mentioned by scooter 
+users, they were grouped into the same category in this article. 
+4.2. Data collection methods 
+Summarising the included works, it becomes apparent that studies either conducted their data collection on-site (e.g., in the urban 
+area), off-site (e.g., at the participants’ home), or a combination of both. As individuals’ perceptions are inherently subjective, a 
+potential misalignment might exist between what they say and how they act when facing the built environment. Thus, collecting data 
+in situ allows for capturing participants’ perspectives in real-time (Prescott et al., 2021), gaining a more detailed picture of the in­
+teractions between the individual, the street elements, and the strategies they employ to move through the environment (Ottoni et al., 
+2016). Existing literature has also demonstrated that participants engaged in walking or go-along interviews have a higher tendency to 
+discuss the environmental features surrounding them and their use than the ones engaged in sit-down interviews where the focus of the 
+A.-I. Georgescu et al.                                                                                                                                                                                                  
+
+[PDF page 13 of 20]
+Journal of Transport & Health 38 (2024) 101842
+12
+narratives shifts towards people (Evans and Jones, 2011). Further, it can make it easier for individuals to express their challenges as 
+they are not relying only on recollection but are rather stimulated by the surrounding environment (King and Woodroffe, 2017). On the 
+other hand, particularly when collecting data on the barriers individuals with mobility restrictions encounter in the environment, 
+on-site data collection could restrict the number of people participating, as it might require more effort and cause frustration to 
+encounter and overcome different challenges during the study. As street elements can make certain streets and areas inaccessible to 
+certain individuals, on-site data collection may limit the discussion to the present street elements, leaving areas unexplored and of­
+fering an incomplete overview. 
+Thus, off-site data collection methodologies such as sit-down interviews might be preferred in certain cases. Examples of studies 
+that combined the two approaches in order to maximise the amount of data collected and number of participants are studies such as 
+Rosenberg et al. (2013) or Campisi et al. (2021) where they conducted sit-down interviews with all participants and offered them the 
+choice to participate in a walk-along interview if they were interested and not at risk. Trying to counter the challenges imposed by 
+on-site data collection, a growing body of literature started using images and web-based tools to overcome some of these challenges 
+(Gao and Nagai, 2021; Saha et al., 2019; Van Cauwenberg et al., 2014). This way, participants with mobility restrictions are not at risk 
+and can identify problems even in inaccessible areas. Among the included works, two studies used similar techniques, namely 
+manipulated images, to study the perception of the built environment by individuals (Gao and Nagai, 2021; Van Cauwenberg et al., 
+2014). Other examples from the literature are studies using street view imagery to collect accessibility data (Saha et al., 2019). These 
+approaches make data collection more manageable, accessible, faster and scalable. Nonetheless, collecting data on-site can produce 
+high-quality data integrating local knowledge. Hence, the two approaches should be used complementarily. 
+Beyond interviews and field studies, included works also used questionnaires and focus groups to collect data from their partici­
+pants. The studies that used questionnaires tended to include more participants and a wider variety of population groups (Harris et al., 
+2015; Wazani et al., 2021). This allowed researchers to get a better overview of the issues and challenges individuals encounter in 
+urban environments. Using web-based questionnaires is a cost-effective methodology to collect large amounts of data in a relatively 
+short timeframe and with few resources. Yet, the responses to a questionnaire are of limited depth, compared to other methods such as 
+focus groups and interviews. The latter methods offer a more controlled setting, where researchers can obtain rich data and ask 
+follow-up questions. Compared to the use of interviews, focus groups allow for the inclusion of more participants in a shorter time­
+frame. However, if interested in the individual needs and challenges, attention should be given to the way data are collected and 
+documented. If not audio recorded and transcribed, the data generated from focus groups can be challenging to analyse, being hard to 
+distinguish an individual opinion from the group opinion. Furthermore, it can also happen that individuals participating in the same 
+group influence each other’s opinion. Thus, in the context of accessibility research, focus groups can highlight between-group het­
+erogeneities, but for individual perceptions coupling with other methods should be considered. 
+4.3. Street elements and their frequency 
+The results of this review suggest that there is no one-size-fits-all solution to enable spatial accessibility. Building an urban 
+environment serving all individuals equally is complex and challenging. From Tables 3 and 4, it became apparent that most barriers 
+that apply to one population group will apply to others as well. Still, the different characteristics of particular street elements can 
+facilitate mobility for some individuals and hinder it for others. Table 5 summarises such twofold effects. 
+The twofold effect of street elements can be observed not only between population groups but also within groups, supporting the 
+aforementioned idea that individuals with similar characteristics are highly heterogeneous (Wennberg et al., 2009). Examples of this 
+variety can be seen when looking at the perception of hard or soft sidewalk surfaces by older adults and of high kerbs or gaps in the 
+sidewalk by visually impaired individuals. The highest contrast in how the environment is perceived is between the mobility-impaired 
+and the visually impaired individuals. These results accentuate how different mobility capacities have different needs: Even if the 
+magnitude of this twofold effect is context-dependent and could be minimal in certain situations, it should still not be ignored. Reasons 
+for this twofold effect for individuals from the same population group could stem from different levels of mobility capacity. As shown 
+in Table 5, different studies, including older adults, reported hard sidewalk surfaces as either a facilitator or a barrier. This difference 
+could stem from the older adults included having different levels of mobility capacities. However, none of the corresponding studies 
+report the level of impairment of the participant exactly, they just state that the participants are walking regularly without assistance, 
+not giving further information about their physical health (Chen et al., 2015; Herrmann-Lunecke et al., 2022). Nonetheless, the results 
+Table 5 
+Street elements with a twofold effect for the spatial accessibility of different population groups. (MWC – manual wheelchair 
+user; PWC – powered wheelchair user; S – scooter user; WAD – walking assistive devices user including walker, rollator, 
+walking stick and crutches; OA – older adults; VI – visually impaired individuals; SMR – individuals with situational 
+mobility restriction).  
+Street element 
+Barrier for: 
+Facilitator for: 
+High kerbs 
+MWC, PWC, S, WAD, OA, VI 
+VI 
+Gaps in the sidewalk 
+MWC, PWC, S, WAD, OA, VI, SMR 
+VI 
+Hard sidewalk surfaces 
+OA 
+OA 
+Soft sidewalk surfaces 
+OA 
+OA 
+Tactile paving 
+MWC, PWC, WAD 
+VI  
+A.-I. Georgescu et al.                                                                                                                                                                                                  
+
+[PDF page 14 of 20]
+Journal of Transport & Health 38 (2024) 101842
+13
+indicate that the same street elements impact the spatial accessibility of individuals differently depending on the target group and 
+individuals’ mobility capacities. 
+Due to the great variety of mobility capacities among individuals, it seems that there will hardly be any urban design solution that 
+will fully satisfy all individuals and, thus, a universal design. That is, designing environments in a way that all people can use it without 
+needing adaptation or specialised design (The Centre for Universal Design, 1997), seems hard to attain. Hence, some trade-offs and 
+compromises have to be made. In the example of the high kerbs that are perceived as barriers for wheelchair users but facilitators for 
+visually impaired individuals, one option could be to provide another type of separation between sidewalk and road accessible for both 
+groups. One could use tactile paving to signal the end of a sidewalk, making sure that the paving is smooth enough for wheelchair users 
+but still detectable with a walking stick. Although tactile paving has been stated as a barrier for wheelchair users, Table 3 shows that it 
+has been stated only once, while high kerbs have been stated four times by manual wheelchair users and powered wheelchair users 
+individually, making it a more significant barrier based on the frequency of mentions. Hence, the results suggest that a potential 
+balance could be found. However, subsequent research should delve deeper into what this balance might look like. 
+Information such as the frequency with which certain elements are encountered in the environment or the impact they have on 
+one’s active mobility might be beneficial for design recommendations and making decisions that will enhance the spatial accessibility 
+of the urban environment and sidewalk infrastructure. Tables 3 and 4 show that when mentioning street elements that impact one’s 
+movement and spatial accessibility, some elements are mentioned more frequently depending on individual mobility capacity. Indeed, 
+encountering a barrier more frequently does not imply that specific barrier poses a higher degree of difficulty. However, when 
+encountering several minor barriers consecutively, the effort required to overcome them can significantly increase for people who 
+experience mobility restrictions (Wennberg et al., 2009). The study of Orellana et al. (2020) that looked at both the percentage of 
+occurrence and percentage of the impact of barriers for wheelchair users found that even if the order of barriers for the two lists was not 
+the same, some of the most occurring barriers were also some of the most impactful ones. Thus, looking at the frequency with which 
+street elements were mentioned in the included studies indicates how these elements are perceived differently by population groups. 
+For example, the lack of places to rest was mentioned by all population groups except individuals with situational mobility restrictions. 
+However, it was mostly mentioned by older adults, highlighting that this barrier is more significant for this population group. 
+Moreover, this was also confirmed by the study of Ottoni et al. (2016), which looked at the different roles benches have for the 
+experience of mobility and well-being of older adults. 
+Mentions of street elements that facilitate movement through space were relatively infrequent, which is understandable given the 
+fact that most articles were primarily focused on investigating the presence of barriers that hinder movement through the environment 
+for individuals. Looking at Table A2, the results indicate that most facilitators mentioned are, in fact, the opposite of the mentioned 
+barriers (e.g., narrow vs. wide sidewalk; uneven vs. paved, smooth sidewalk). Hence, this suggests that tackling and eliminating the 
+mentioned barriers could be enough to facilitate movement in some instances. However, this is not the case with all facilitators, where 
+particular actions beyond simple removal of barriers should be taken, such as adding places to rest and tactile paving. 
+Practical relevance: The results of this systematic review, as well as the recommendations made below in the Conclusion, can be 
+used as a basis for urban planners and policymakers to understand, assess and initiate action, to create a more inclusive environment 
+for different population groups. Although most countries have developed their own accessibility regulations and guidelines, empirical 
+studies, as the ones summarised in this review, have established that at times these regulatory documents do not incorporate the entire 
+needs of mobility-restricted individuals (Orellana et al., 2020). Furthermore, studies have also found that certain barriers which hinder 
+active mobility are sometimes not considered in accessibility policies (Wennberg et al., 2010). Thus, this systematic review can help 
+address these gaps, and provide a consolidated basis to complete or amend existing accessibility guidelines and regulations. 
+Furthermore, the information extracted from the heatmap tables (Tables 3 and 4) is relevant not only to differentiate the impact of the 
+built environment on individual spatial accessibility but could also aid urban planners to prioritise interventions based on what 
+barriers have a higher frequency. 
+4.4. Limitations 
+Although this review includes studies focusing on four different population groups, the main limitation is its lack of a more 
+comprehensive classification for older adults, visually impaired and situational mobility restricted individuals. As it is the case for 
+mobility-impaired individuals, where the impact of street elements can differ based on the mobility assistive device used, also older 
+adults can have varying mobility capacities and based on these could perceive the environment differently. Likewise, there exists a 
+spectrum of impairments for visually impaired individuals (e.g., mild or moderate vision loss) as well as a variety of assistive devices 
+that could influence the movement through the environment of an individual and bring new perspectives on what street elements 
+would prove to be barriers or facilitators. However, none of the included studies considered these within-group heterogeneities, and 
+thus, they could not be represented in the results of this study. 
+Another limitation of this study is that only a limited number of included studies present their perspectives for some particular 
+population groups. This is the case with individuals using rollators, walkers, crutches, and walking sticks, as well as individuals with situ­
+ational mobility restrictions, each of which was covered by only two articles. Thus, the results of this study may not represent a sig­
+nificant part of the perceptions of these population groups. Furthermore, there is no difference in perceptions considered between the 
+users of different mobility aid devices, although it could be that for a rollator user, an uneven sidewalk could represent a significant 
+barrier (as it is the case for wheelchair or scooter users) but not for individuals with a walking stick. Nonetheless, the results of this 
+study can be used to understand the interaction between the built environment and mobility-impaired individuals using different 
+mobility assistive devices. 
+A.-I. Georgescu et al.                                                                                                                                                                                                  
+
+[PDF page 15 of 20]
+Journal of Transport & Health 38 (2024) 101842
+14
+Finally, the search query, combined with the eligibility criteria used, resulted in 20 studies included in the final review. In this 
+review, only the street elements mentioned by participants in the selected studies are considered. Thus, other studies might reveal 
+more street elements, and the results and significance of the ones presented in this study might change. However, this review includes 
+studies from around the world, and the number of studies covering each population group separately is sufficient to assume that at least 
+the street elements that significantly impact spatial accessibility were mentioned. Furthermore, this study did not actively include 
+public transportation when searching for articles, for reasons explained in Section 2.3. Thus, it is possible that the search missed out on 
+articles that focus on the elements that impede or facilitate movement for different individuals within the public transportation 
+context. However, the search query was broad enough to be able to catch these types of articles if they were also focusing on microscale 
+street elements. Moreover, two of the included articles have a focus on public transportation (Klicnik and Dogra, 2019; Park and 
+Chowdhury, 2018), but were included because they also have a significant focus on microscale street elements. 
+5. Conclusion 
+The aim of this systematic literature review was to understand how individuals with various mobility restrictions perceive different 
+microscale street elements that impact their movement through the city. Over a ten-year period, we identified 20 studies and extracted 
+information regarding the population groups included, the data collection methods used, and the street elements mentioned in each 
+study. The analysis of the included works according to the four research questions mentioned in Section 2.1 revealed the following 
+results.  
+• Participants and their characteristics. The included works tend to focus on a single population group and consider within-group 
+differences only with respect to mobility-impaired individuals and the different mobility assistive devices used within that group. 
+The sample size used for such accessibility studies varied greatly, influencing the diversity of perspectives that were included.  
+• Data collection methods. Generally, qualitative research methods are used to extract the individuals’ perceptions of the built 
+environment. The most frequently used data collection method are interviews, both sit-down and walk-along, although other 
+methods such as questionnaires; field studies and focus groups are also used. To be able to include more participants and capture 
+mode details, studies tend to use a mixed-methods approach, combining sit-down and walk-along interviews, or focus groups and 
+field studies.  
+• Perception of street elements. The amount of microscale street elements mentioned to hinder or facilitate movement through 
+space varied greatly between the included works. Numerous elements were perceived similarly across multiple population groups, 
+however several studies showed that, given the different characteristics of an element (e.g., the height of a kerb), certain street 
+elements can be, both, a barrier for one individual and a facilitator for another. In general, fewer street elements that act as a 
+facilitator for movement were mentioned when compared to barriers. Elements that were meant to be facilitators, but are inap­
+propriately constructed (e.g., ramps that are too steep, kerb ramps that are too narrow) or are not working (e.g. pedestrian signals at 
+crosswalks), were also mentioned as barriers.  
+• Frequency of street elements. An analysis of the frequency with which street elements were mentioned across the studies 
+revealed that even if the same element was identified as a barrier by multiple population groups, its impact on their individual 
+accessibility may differ drastically. Overall, the included studies show that when considering the diversity of mobility capacities 
+that individuals have, focusing on between- and within-population group heterogeneities, street elements can have a twofold impact 
+on spatial accessibility and designing a barrier-free space for anyone is a challenging task. 
+Based on the results of this review, the following recommendations can be made.  
+• Studies concerned with the accessibility of the built environment should focus more on the varying mobility capacities that exist 
+within a population group, especially regarding the groups of visually impaired individuals and older adults, respectively, which so 
+far have been treated as homogenous. The majority of included works that focus on the group of mobility-impaired individuals have 
+shown that depending on the mobility capacity or assistive device used the individual perception of the environment changes. 
+Thus, this should also be investigated and considered for other population groups.  
+• Depending on the goal, the study design used to investigate the perception of individuals of the built environment should allow for 
+capturing detailed individual information, while making sure to include a representative sample of the respective target population 
+group.  
+• Regarding the microscale street elements, future studies should not only highlight whether a street element hinders or facilitates 
+movement for an individual, but also focus on the underlying reasons. Considering not only the street elements, but also their 
+characteristics that make them barriers or facilitators for movement, is essential for assessing accessibility and finding solutions to 
+change the environment to make it more inclusive. 
+• Collecting data on the perceived difficulty of the street elements or the frequency with which they are encountered in the envi­
+ronment can offer further insights into how and what infrastructure interventions should be prioritised. 
+Future research can build on this literature study and use such detailed information regarding individual perception for person­
+alised routing or accessibility modelling, helping to parametrise models such as microsimulations or agent-based models. These 
+methods can facilitate simulating the effects of planning interventions, such as physical barrier removal and implementation of fa­
+cilitators. Furthermore, the results of this work — possibly implemented in simulation studies — can serve as a basis for civil engineers 
+A.-I. Georgescu et al.                                                                                                                                                                                                  
+
+[PDF page 16 of 20]
+Journal of Transport & Health 38 (2024) 101842
+15
+and urban planners to identify inaccessible areas, prioritise tackling physical barriers and develop new design solutions that will make 
+the urban built environment more accessible and inclusive. There is an urgent need to find solutions that satisfy the conflicting 
+accessibility needs of different individuals by considering the high variation in mobility capacities of the population. 
+CRediT authorship contribution statement 
+Alexandra-Ioana Georgescu: Writing – original draft, Methodology, Formal analysis, Conceptualization. Hoda Allahbakhshi: 
+Writing – review & editing, Conceptualization, Methodology, Supervision. Robert Weibel: Writing – review & editing, Conceptual­
+ization, Methodology, Supervision. 
+Declaration of competing interest 
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to 
+influence the work reported in this paper. 
+Acknowledgements 
+We thank the University of Zurich and the Digital Society Initiative for partially financing this research. 
+Appendix  
+Table A1 
+Street elements perceived as barriers by different population groups, as reported in the included studies. (MWC – manual wheelchair user; PWC – 
+powered wheelchair user; S – scooter user; WAD – walking assistive devices user including walker, rollator, walking stick and crutches; OA – older 
+adults; VI – visually impaired individuals; SMR – individuals with situational mobility restriction including people using pushchairs)  
+Barrier 
+MWC 
+PWC 
+S 
+WAD 
+OA 
+VI 
+SMR 
+References 
+Sidewalk 
+Width 
+✓ 
+✓ 
+✓ 
+✓ 
+✓ 
+✓ 
+✓ 
+(Prescott et al., 2021; Sakaja et al., 2020; Harris et al., 2015; Han 
+et al., 2020; Wazani et al., 2021; Rosenberg et al., 2013; Campisi 
+et al., 2021; Klicnik and Dogra, 2019; Herrmann-Lunecke et al., 
+2022; Orellana et al., 2020; Gao and Nagai, 2021) 
+Slope 
+✓ 
+✓ 
+✓ 
+✓ 
+✓ 
+✓ 
+✓ 
+(Prescott et al., 2021; Han et al., 2020; Park and Chowdhury, 
+2018; Rosenberg et al., 2013; Campisi et al., 2021; 
+Herrmann-Lunecke et al., 2022; Harris et al., 2015) 
+Cross-slope 
+✓ 
+✓ 
+✓ 
+✓  
+✓  
+(Prescott et al., 2021; Park and Chowdhury, 2018; Orellana 
+et al., 2020) 
+Steps/Stairs 
+✓ 
+✓ 
+✓ 
+✓ 
+✓ 
+✓ 
+✓ 
+(Sakaja et al., 2020; Harris et al., 2015; Han et al., 2020; 
+Rosenberg et al., 2013; Campisi et al., 2021; Chen et al., 2015) 
+Obstacles: 
+Permanent 
+a. Height: tree branches, low-lying 
+obstacles such as signs      
+✓  
+(Jenkins et al., 2015; Park and Chowdhury, 2018) 
+b. Vegetation 
+✓ 
+✓ 
+✓ 
+✓ 
+✓ 
+✓ 
+✓ 
+(Park and Chowdhury, 2018; Rosenberg et al., 2013; McMullan 
+and Butler, 2019; Han et al., 2020; Jenkins et al., 2015; Van 
+Cauwenberg et al., 2014) 
+c. Street infrastructure/street 
+furniture 
+✓ 
+✓ 
+✓ 
+✓ 
+✓ 
+✓  
+(Wazani et al., 2021; Park and Chowdhury, 2018; Rosenberg 
+et al., 2013; Cushley et al., 2022; Rey-Galindo et al., 2020; 
+Campisi et al., 2021) 
+d. Architectural features (i.e. 
+buildings facades, windows)      
+✓  
+Rey-Galindo et al. (2020) 
+e. Street vendors     
+✓ 
+✓  
+(Herrmann-Lunecke et al., 2022; Rey-Galindo et al., 2020) 
+Temporary 
+f. Parked vehicles 
+✓ 
+✓ 
+✓ 
+✓ 
+✓ 
+✓  
+(Wazani et al., 2021; Park and Chowdhury, 2018; Rosenberg 
+et al., 2013; Herrmann-Lunecke et al., 2022; Chen et al., 2015; 
+Cushley et al., 2022) 
+g. Garbage 
+✓ 
+✓   
+✓ 
+✓  
+Wazani et al. (2021) 
+h. Construction 
+✓ 
+✓  
+✓ 
+✓ 
+✓  
+(McMullan and Butler, 2019; Park and Chowdhury, 2018; 
+Klicnik and Dogra, 2019) 
+Sidewalk smoothness 
+a. Uneven sidewalk 
+✓ 
+✓ 
+✓ 
+✓ 
+✓ 
+✓ 
+✓ 
+(Jenkins et al., 2015; Campisi et al., 2021; Park and Chowdhury, 
+2018; Han et al., 2020; Aldersey et al., 2018; Rosenberg et al., 
+2013; Van Cauwenberg et al., 2014; Harris et al., 2015; Prescott 
+et al., 2021; Chen et al., 2015; Wazani et al., 2021; Orellana 
+et al., 2020; Rey-Galindo et al., 2020) 
+b. Lack of maintenance      
+✓  
+(Campisi et al., 2021), 
+(continued on next page) 
+A.-I. Georgescu et al.                                                                                                                                                                                                  
+
+[PDF page 17 of 20]
+Journal of Transport & Health 38 (2024) 101842
+16
+Table A1 (continued) 
+Barrier 
+MWC 
+PWC 
+S 
+WAD 
+OA 
+VI 
+SMR 
+References 
+c. Grass, soiling on sidewalk, debris 
+✓ 
+✓ 
+✓ 
+✓ 
+✓ 
+✓  
+(Cushley et al., 2022; Rosenberg et al., 2013; Herrmann-Lunecke 
+et al., 2022) 
+Sidewalk material 
+a. Brick or other pavers that are either 
+rough or have large uneven joints 
+(e.g. cobblestone) 
+✓ 
+✓ 
+✓ 
+✓    
+(Rosenberg et al., 2013; Harris et al., 2015) 
+b. Unpaved 
+✓ 
+✓ 
+✓ 
+✓    
+(Rosenberg et al., 2013; Harris et al., 2015) 
+c. Hard surfaces     
+✓   
+Herrmann-Lunecke et al. (2022) 
+d. Soft surfaces (rubber tiles)     
+✓   
+Chen et al. (2015) 
+Ramps improperly designed 
+✓ 
+✓ 
+✓ 
+✓    
+(Harris et al., 2015; Aldersey et al., 2018; Rosenberg et al., 2013) 
+Drain grates (with wide gaps) 
+✓ 
+✓ 
+✓     
+Harris et al. (2015) 
+Tactile paving 
+✓ 
+✓  
+✓    
+Park and Chowdhury (2018) 
+Undulating footpath 
+✓ 
+✓ 
+✓ 
+✓  
+✓  
+(Park and Chowdhury, 2018; Rosenberg et al., 2013) 
+Poor street lighting 
+✓ 
+✓ 
+✓ 
+✓ 
+✓ 
+✓  
+(Park and Chowdhury, 2018; Cushley et al., 2022; Jenkins et al., 
+2015; Rosenberg et al., 2013) 
+Pavement congestion  
+✓   
+✓ 
+✓  
+(Sakaja et al., 2020; Herrmann-Lunecke et al., 2022; McMullan 
+and Butler, 2019; Rey-Galindo et al., 2020) 
+Crosswalk 
+High kerbs 
+✓ 
+✓ 
+✓ 
+✓ 
+✓ 
+✓  
+(Sakaja et al., 2020; Harris et al., 2015; Aldersey et al., 2018; 
+Wazani et al., 2021; Rosenberg et al., 2013; Klicnik and Dogra, 
+2019; McMullan and Butler, 2019) 
+Inappropriate kerb ramps 
+✓ 
+✓ 
+✓ 
+✓ 
+✓ 
+✓  
+(Prescott et al., 2021; Orellana et al., 2020; Harris et al., 2015; 
+Park and Chowdhury, 2018; Wazani et al., 2021; Rosenberg 
+et al., 2013; Jenkins et al., 2015) 
+Lowered sidewalk kerbs      
+✓  
+Han et al. (2020) 
+Difficult features of crosswalks 
+a. Crossing time too short 
+✓ 
+✓ 
+✓ 
+✓ 
+✓   
+(Wazani et al., 2021; Rosenberg et al., 2013) 
+b. Poor marking/not marked 
+✓ 
+✓ 
+✓ 
+✓ 
+✓   
+(Wazani et al., 2021; Rosenberg et al., 2013; Harris et al., 2015) 
+c. Traffic moving at high speeds 
+✓ 
+✓ 
+✓ 
+✓ 
+✓   
+(Wazani et al., 2021; Rosenberg et al., 2013) 
+d. Too long 
+✓       
+Harris et al. (2015) 
+e. Intersection corners with multiple 
+directions of traffic      
+✓  
+McMullan and Butler (2019) 
+f. Crossing side roads 
+✓ 
+✓  
+✓    
+Park and Chowdhury (2018) 
+Push button placement at crosswalks 
+(cannot be reached) 
+✓ 
+✓ 
+✓ 
+✓    
+(Prescott et al., 2021; Park and Chowdhury, 2018; Wazani et al., 
+2021) 
+Signals at crossings 
+a. No audio or not working      
+✓  
+(Park and Chowdhury, 2018; Cushley et al., 2022; Wazani et al., 
+2021) 
+b. No visual or not working 
+✓ 
+✓      
+(Wazani et al., 2021; Harris et al., 2015) 
+c. No accessible signals or not working 
+(APS)      
+✓  
+Cushley et al. (2022) 
+No high contrast between sidewalk 
+and street      
+✓  
+(Cushley et al., 2022; McMullan and Butler, 2019) 
+Overpass  
+✓     
+✓ 
+Han et al. (2020) 
+Pedestrian Areas/Open Areas 
+Squares/open pedestrian spaces      
+✓  
+(Jenkins et al., 2015; Campisi et al., 2021) 
+Extreme sensory background      
+✓  
+Jenkins et al. (2015) 
+Shared spaces between pedestrians 
+and other travel modes 
+✓ 
+✓ 
+✓ 
+✓ 
+✓ 
+✓  
+(Cushley et al., 2022; Chen et al., 2015; Herrmann-Lunecke et al., 
+2022; Han et al., 2020; Van Cauwenberg et al., 2014; Gao and 
+Nagai, 2021; Rosenberg et al., 2013) 
+Lack of … 
+Lack of sidewalk 
+✓ 
+✓ 
+✓ 
+✓  
+✓  
+(Orellana et al., 2020; Harris et al., 2015; Park and Chowdhury, 
+2018; Aldersey et al., 2018; Rosenberg et al., 2013) 
+Lack of shelter and covered areas 
+✓ 
+✓ 
+✓ 
+✓ 
+✓ 
+✓  
+(Wazani et al., 2021; Rosenberg et al., 2013) 
+Lack of places to rest 
+✓ 
+✓ 
+✓ 
+✓ 
+✓ 
+✓  
+(Wazani et al., 2021; Rosenberg et al., 2013; Klicnik and Dogra, 
+2019; Herrmann-Lunecke et al., 2022; Gao and Nagai, 2021) 
+Lack of paving block and tactile 
+waning      
+✓  
+Wazani et al. (2021) 
+Lack of pedestrian crossings 
+✓ 
+✓ 
+✓ 
+✓ 
+✓ 
+✓  
+(Park and Chowdhury, 2018; Wazani et al., 2021; Rosenberg 
+et al., 2013; Klicnik and Dogra, 2019)   
+A.-I. Georgescu et al.                                                                                                                                                                                                  
+
+[PDF page 18 of 20]
+Journal of Transport & Health 38 (2024) 101842
+17
+Table A2 
+Street elements perceived as facilitators by different population groups, as reported in the included studies. (MWC – manual wheelchair user; PWC – 
+powered wheelchair user; S – scooter user; WAD – walking assistive devices user including walker, rollator, walking stick and crutches; OA – older 
+adults; VI – visually impaired individuals; SMR – individuals with situational mobility restriction including people using pushchairs)    
+Facilitator 
+MWC 
+PWC 
+S 
+WAD 
+OA 
+VI 
+SMR 
+References 
+Sidewalk 
+Presence of sidewalk 
+✓ 
+✓ 
+✓ 
+✓    
+Rosenberg et al. (2013) 
+Wide sidewalks 
+✓ 
+✓ 
+✓ 
+✓ 
+✓   
+(Rosenberg et al., 2013; Herrmann-Lunecke et al., 2022; Gao 
+and Nagai, 2021) 
+Good sidewalk conditions (paved, 
+smooth paths, concrete) 
+✓ 
+✓ 
+✓ 
+✓ 
+✓   
+(Aldersey et al., 2018; Rosenberg et al., 2013; Gao and Nagai, 
+2021) 
+Flat sidewalk or gentle slope 
+✓ 
+✓ 
+✓ 
+✓  
+✓  
+(Rosenberg et al., 2013; McMullan and Butler, 2019) 
+Separation between traffic (cyclists/cars) 
+and pedestrian areas  
+✓   
+✓ 
+✓ 
+✓ 
+(Van Cauwenberg et al., 2014; Gao and Nagai, 2021; Han 
+et al., 2020) 
+Hedged footpath     
+✓   
+(Gao and Nagai, 2021; Van Cauwenberg et al., 2014) 
+Clean     
+✓   
+Herrmann-Lunecke et al. (2022) 
+Ramps (designed accordingly) 
+✓ 
+✓ 
+✓ 
+✓   
+✓ 
+(Rosenberg et al., 2013; Han et al., 2020; Aldersey et al., 
+2018) 
+No parked cars     
+✓   
+Gao and Nagai (2021) 
+Benches 
+✓ 
+✓ 
+✓ 
+✓ 
+✓   
+(Rosenberg et al., 2013; Ottoni et al., 2016; 
+Herrmann-Lunecke et al., 2022; Van Cauwenberg et al., 2014; 
+Gao and Nagai, 2021) 
+Covered/Sheltered areas 
+✓ 
+✓ 
+✓ 
+✓    
+Rosenberg et al. (2013) 
+Adequate lighting 
+✓ 
+✓ 
+✓ 
+✓    
+Rosenberg et al. (2013) 
+Textured landmarks      
+✓  
+Jenkins et al. (2015) 
+Handrails with braille on stairs      
+✓  
+Han et al. (2020) 
+Echoes from buildings and other objects, 
+and landmark sounds (e.g., fountains 
+or traffic)      
+✓  
+Jenkins et al. (2015) 
+Tactile paving      
+✓  
+Han et al. (2020) 
+Tactile and auditory information on signs 
+and kiosk      
+✓  
+Han et al. (2020) 
+Gaps in sidewalk      
+✓  
+Rey-Galindo et al. (2020) 
+Crosswalks 
+Lowered kerb ramps 
+✓ 
+✓ 
+✓ 
+✓  
+✓ 
+✓ 
+(Rosenberg et al., 2013; Han et al., 2020; McMullan and 
+Butler, 2019) 
+Kerbs      
+✓  
+Rey-Galindo et al. (2020) 
+Lots of crosswalks 
+✓ 
+✓ 
+✓ 
+✓    
+Rosenberg et al. (2013) 
+Clearly marked and adequately equipped 
+crosswalks 
+✓ 
+✓ 
+✓ 
+✓  
+✓  
+(Rosenberg et al., 2013; McMullan and Butler, 2019) 
+Shared pathways with minimal road 
+crossings      
+✓  
+McMullan and Butler (2019) 
+Underpasses      
+✓  
+McMullan and Butler (2019) 
+Accessible pedestrian signal (APS)      
+✓  
+(Han et al., 2020; Jenkins et al., 2015)  
+References 
+Achuthan, K., Titheridge, H., Mackett, R.L., 2010. Mapping accessibility differences for the whole journey and for socially excluded groups of people. J. Maps 6 (1), 
+220–229. https://doi.org/10.4113/jom.2010.1077. 
+Aldersey, H., Quadir, M.M., Akter, S., Mozumder, R.H., Nazneen, N., Nuri, R.P., 2018. Barriers and facilitators for wheelchair users in Bangladesh: a participatory 
+action research Project. Disability, CBR & Inclusive Development 29 (2), 24. https://doi.org/10.5463/dcid.v29i2.730. 
+Beale, L., Field, K., Briggs, D., Picton, P., Matthews, H., 2006. Mapping for wheelchair users: route navigation in urban spaces. Cartogr. J. 43 (1), 68–81. https://doi. 
+org/10.1179/000870406X93517. 
+Bezyak, J.L., Sabella, S.A., Gattis, R.H., 2017. Public transportation: an investigation of barriers for people with disabilities. J. Disabil. Pol. Stud. 28 (1), 52–60. 
+https://doi.org/10.1177/1044207317702070. 
+Bhuiya, M.M.R., Hasan, M.M.U., Jones, S., 2022. Accessibility of movement challenged persons and challenges faced by their escorting family members–A Case Study 
+of Dhaka, Bangladesh. J. Transport Health 24, 101323. https://doi.org/10.1016/j.jth.2021.101323. 
+Bhuiya, M.M.R., Hasan, M.M.U., Mohiuddin, H., Anni, A.H., Chen, Z., Jones, S., 2024. Inequalities within mobility inequalities: a case study of mode specific problems 
+faced by movement challenged persons of Dhaka, Bangladesh. J. Transport Geogr. 114, 103784 https://doi.org/10.1016/j.jtrangeo.2023.103784. 
+Bivina, G.R., Gupta, A., Parida, M., 2020. Walk accessibility to Metro Stations: an analysis based on Meso- or Micro-scale built environment factors. Sustain. Cities Soc. 
+55, 102047 https://doi.org/10.1016/j.scs.2020.102047. 
+Campisi, T., Ignaccolo, M., Inturri, G., Tesoriere, G., Torrisi, V., 2021. Evaluation of walkability and mobility requirements of visually impaired people in urban 
+spaces. Research in Transportation Business & Management 40, 100592. https://doi.org/10.1016/j.rtbm.2020.100592. 
+Chen, Y.-J., Matsuoka, R.H., Tsai, K.-C., 2015. Spatial Measurement of mobility barriers: improving the environment of Community-Dwelling older adults in Taiwan. 
+J. Aging Phys. Activ 23 (2), 286–297. https://doi.org/10.1123/japa.2014-0004. 
+Corazza, M.V., Di Mascio, P., Moretti, L., 2016. Managing sidewalk pavement maintenance: a case study to increase pedestrian safety. J. Traffic Transport. Eng. 3 (3), 
+203–214. https://doi.org/10.1016/j.jtte.2016.04.001. 
+A.-I. Georgescu et al.                                                                                                                                                                                                  
+
+[PDF page 19 of 20]
+Journal of Transport & Health 38 (2024) 101842
+18
+Cushley, L.N., Galway, N., Curran, K., Peto, T., 2022. Navigating the Unseen city: Town planners, Architects, Ophthalmic Professionals, and Charity opinions on 
+navigating of the built environment with a visual impairment. Int. J. Environ. Res. Publ. Health 19 (12), 7299. https://doi.org/10.3390/ijerph19127299. 
+Dempsey, N., Bramley, G., Power, S., Brown, C., 2011. The social dimension of sustainable Development: Defining urban social sustainability. Sustain. Dev. 19, 
+289–300. https://doi.org/10.1002/sd.417. 
+Desouza, K.C., Flanery, T.H., 2013. Designing, planning, and managing resilient cities: a conceptual framework. Cities 35, 89–99. https://doi.org/10.1016/j. 
+cities.2013.06.003. 
+Evans, J., Jones, P., 2011. The walking interview: methodology, mobility and place. Appl. Geogr. 31 (2), 849–858. https://doi.org/10.1016/j.apgeog.2010.09.005. 
+Applied Geography, 31(2), 849–858.  
+Fasina, S.O., Salisu, U.O., Odufuwa, B.O., Akanmu, A., 2020. Travel behaviour and mobility challenges of disabled elderly in selected cities of Ogun State, Nigeria. 
+LOGI–Scientific Journal on Transport and Logistics 11 (1), 25–36. https://doi.org/10.2478/logi-2020-0003. 
+Figueiredo, M., Eloy, S., Marques, S., Dias, L., 2023. Older people perceptions on the built environment: a scoping review. Appl. Ergon. 108, 103951 https://doi.org/ 
+10.1016/j.apergo.2022.103951. 
+Gamache, S., Routhier, F., Morales, E., Vandersmissen, M.-H., Boucher, N., 2019. Mapping review of accessible pedestrian infrastructures for individuals with physical 
+disabilities. Disabil. Rehabil. Assist. Technol. 14 (4), 410–422. https://doi.org/10.1080/17483107.2018.1449018. 
+Gao, W., Nagai, Y., 2021. The influence of street Microenvironment on the walking activities of older adults: a Longitudinal study based on the structural Equation 
+model and manipulated Photos. Soc. Sci. 10 (12), 451. https://doi.org/10.3390/socsci10120451. 
+Gharebaghi, A., Mostafavi, M.A., Chavoshi, S.H., Edwards, G., Fougeyrollas, P., 2018. The role of social factors in the accessibility of urban areas for people with 
+motor disabilities. ISPRS Int. J. Geo-Inf. 7 (4), 131. https://doi.org/10.3390/ijgi7040131. 
+Gharebaghi, A., Mostafavi, M., Edwards, G., Fougeyrollas, P., 2021. User-specific route planning for people with motor disabilities: a Fuzzy approach. ISPRS Int. J. 
+Geo-Inf. 10 (2), 65. https://doi.org/10.3390/ijgi10020065. 
+Hammel, J., Otr, L., Magasi, S., Heinemann, A., Gray, D.B., Stark, S., Otr, L., Kisala, P., Carlozzi, N.E., Tulsky, D., Garcia, S.F., Hahn, E.A., 2015. Environmental 
+barriers and supports to Everyday participation: a qualitative Insider perspective from people with disabilities. Arch. Phys. Med. Rehabil. 96 (4), 578–588. 
+https://doi.org/10.1016/j.apmr.2014.12.008. 
+Han, S.R., Yoon, S., Cho, S., 2020. Smart accessibility: design process of integrated geospatial data models to present user-Customized universal design information. 
+Front. Psychol. 10, 2951. https://doi.org/10.3389/fpsyg.2019.02951. 
+Hansen, W.G., 1959. How accessibility shapes land Use. J. Am. Inst. Plan. 25 (2), 73–76. https://doi.org/10.1080/01944365908978307. 
+Harris, F., Yang, H.-Y., Sanford, J., 2015. Physical environmental barriers to Community mobility in older and younger wheelchair users. Top. Geriatr. Rehabil. 31 (1), 
+42–51. https://doi.org/10.1097/TGR.0000000000000043. 
+Herrmann-Lunecke, M.G., Figueroa-Martínez, C., Parra Huerta, F., Mora, R., 2022. The Disabling City: Older Persons Walking in Central Neighbourhoods of Santiago 
+de Chile. Sustainability 14 (17), 11085. https://doi.org/10.3390/su141711085. 
+Jenkins, G., Yuen, H., Vogtle, L., 2015. Experience of Multisensory environments in public space among people with visual impairment. Int. J. Environ. Res. Publ. 
+Health 12 (8), 8644–8657. https://doi.org/10.3390/ijerph120808644. 
+Kapsalis, E., Jaeger, N., Hale, J., 2022. Disabled-by-design: effects of inaccessible urban public spaces on users of mobility assistive devices–a systematic review. 
+Disabil. Rehabil. Assist. Technol. 1–19. https://doi.org/10.1080/17483107.2022.2111723. 
+Kasemsuppakorn, P., Karimi, H.A., 2009. Personalised routing for wheelchair navigation. J. Locat. Based Serv. 3 (1) https://doi.org/10.1080/17489720902837936. 
+Kasemsuppakorn, P., Karimi, H.A., Ding, D., Ojeda, M.A., 2015. Understanding route choices for wheelchair navigation. Disabil. Rehabil. Assist. Technol. 10 (3), 
+198–210. https://doi.org/10.3109/17483107.2014.898160. 
+King, A.C., Woodroffe, J., 2017. Walking interviews. In: Liamputtong, P. (Ed.), Handbook of Research Methods in Health Social Sciences. Springer, pp. 1–22. https:// 
+doi.org/10.1007/978-981-10-2779-6_28-1. 
+Klicnik, I., Dogra, S., 2019. Perspectives on active transportation in a Mid-Sized age-Friendly city: “You Stay home”. Int. J. Environ. Res. Publ. Health 16 (24), 4916. 
+https://doi.org/10.3390/ijerph16244916. 
+Koon, L.M., Remillard, E.T., Mitzner, T.L., Rogers, W.A., 2020. Aging concerns , challenges , and Everyday solution strategies (ACCESS) for adults aging with a long- 
+term mobility disability. Disability and Health Journal 13 (4), 100936. https://doi.org/10.1016/j.dhjo.2020.100936. 
+Lid, I.M., Solvang, P.K., 2016. (Dis)ability and the experience of accessibility in the urban environment. Alter 10 (2), 181–194. https://doi.org/10.1016/j. 
+alter.2015.11.003. 
+Mao, X., Chen, L., 2022. “To go, or not to go, that is the question”: perceived inaccessibility among individuals with disabilities in Shanghai. Disabil. Soc. 37 (10), 
+1659–1677. https://doi.org/10.1080/09687599.2021.1899897. 
+Martin, S.A., 2015. A framework to understand the relationship between social factors that reduce resilience in cities: Application to the City of Boston. Int. J. Disaster 
+Risk Reduc. 12, 53–80. https://doi.org/10.1016/j.ijdrr.2014.12.001. 
+Matthews, H., Beale, L., Picton, P., Briggs, D., 2003. Modelling Access with GIS in Urban Systems the experiences users wheelchair of (MAGUS): capturing the 
+experiences of wheelchair users. Area 35 (1), 34–45. https://doi.org/10.1111/1475-4762.00108. 
+McMullan, K., Butler, M., 2019. Self-regulation when using a mobility scooter: the experiences of older adults with visual impairments. Br. J. Occup. Ther. 82 (8), 
+512–521. https://doi.org/10.1177/0308022619853528. 
+Meyers, A.R., Anderson, J.J., Miller, D.R., Shipp, K., Hoenig, H., 2002. Barriers , facilitators , and access for wheelchair users: Substantive and methodologic lessons 
+from a pilot study of environmental effects. Soc. Sci. Med. 55 (8), 1435–1446. https://doi.org/10.1016/S0277-9536(01)00269-6. 
+Millstein, R.A., Cain, K.L., Sallis, J.F., Conway, T.L., Geremia, C., Frank, L.D., Chapman, J., Van Dyck, D., Dipzinski, L.R., Kerr, J., Glanz, K., Saelens, B.E., 2013. 
+Development, scoring, and reliability of the microscale Audit of pedestrian Streetscapes (MAPS). BMC Publ. Health 13, 1–15. https://doi.org/10.1186/1471- 
+2458-13-403. 
+Mogaji, E., Bosah, G., Nguyen, N.P., 2023. Transport and mobility decisions of consumers with disabilities. J. Consum. Behav. 22 (2), 422–438. https://doi.org/ 
+10.1002/cb.2089. 
+Mohiuddin, H., Bhuiya, M.M.R., Hasan, M.M.U., Jamme, H.T., 2024. How individual perceptions of transportation systems influence mode choice for mobility- 
+challenged people: a case study in Dhaka using an integrated choice and latent variable model. Transport Pol. 147, 259–270. https://doi.org/10.1016/j. 
+tranpol.2023.12.017. 
+Mwaka, C.R., Best, K.L., Cunningham, C., Gagnon, M., Routhier, F., 2024. Barriers and facilitators of public transport use among people with disabilities: a scoping 
+review. Frontiers in Rehabilitation Sciences 4, 1336514. https://doi.org/10.3389/fresc.2023.1336514. 
+Naumann, R.B., Dellinger, A.M., Haileyesus, T., Ryan, G.W., 2011. Older adult pedestrian injuries in the United States: causes and contributing circumstances. Int. J. 
+Inj. Control Saf. Promot. 18 (1), 65–73. https://doi.org/10.1080/17457300.2010.517321. 
+Nú˜nez, F., Albornoz, E., Le´on, J., Zumelzu, A., 2022. Socially sustainable mobility: Strategic analysis to identify accessibility barriers. Sustain. Cities Soc. 76, 103420 
+https://doi.org/10.1016/j.scs.2021.103420. 
+Orellana, D., Bustos, M.E., Marín-Palacios, M., Cabrera-Jara, N., Hermida, M.A., 2020. Walk’n’roll: mapping street-level accessibility for different mobility conditions 
+in Cuenca, Ecuador. J. Transport Health 16, 100821. https://doi.org/10.1016/j.jth.2020.100821. 
+Ortega, E., Martín, B., L´opez-lambas, M.E., Soria-lara, J.A., 2021. Evaluating the impact of urban design scenarios on walking accessibility: the case of the Madrid 
+‘Centro’ district. Sustain. Cities Soc. 74, 103156 https://doi.org/10.1016/j.scs.2021.103156. 
+Ottoni, C.A., Sims-Gould, J., Winters, M., Heijnen, M., McKay, H.A., 2016. “Benches become like porches”: built and social environment influences on older adults’ 
+experiences of mobility and well-being. Soc. Sci. Med. 169, 33–41. https://doi.org/10.1016/j.socscimed.2016.08.044. 
+Park, J., Chowdhury, S., 2018. Investigating the barriers in a typical journey by public transport users with disabilities. J. Transport Health 10, 361–368. https://doi. 
+org/10.1016/j.jth.2018.05.008. 
+Portegijs, E., Keskinen, K.E., Eronen, J., Saajanaho, M., Rantakokko, M., Rantanen, T., 2020. Older adults’ physical activity and the relevance of Distances to 
+Neighborhood destinations and barriers to outdoor mobility. Front. Public Health 8, 335. https://doi.org/10.3389/fpubh.2020.00335. 
+A.-I. Georgescu et al.                                                                                                                                                                                                  
+
+[PDF page 20 of 20]
+Journal of Transport & Health 38 (2024) 101842
+19
+Prescott, M., Miller, W.C., Borisoff, J., Tan, P., Garside, N., Feick, R., Mortenson, W.B., 2021. An exploration of the navigational behaviours of people who use wheeled 
+mobility devices in unfamiliar pedestrian environments. J. Transport Health 20, 100975. https://doi.org/10.1016/j.jth.2020.100975. 
+Rantakokko, M., Iwarsson, S., Vahaluoto, S., Portegijs, E., Viljanen, A., Rantanen, T., 2014. Perceived environmental barriers to outdoor mobility and feelings of 
+loneliness among Community-Dwelling older people. The Journals of Gerontology Series A: Biological Sciences and Medical Sciences 69 (12), 1562–1568. 
+https://doi.org/10.1093/gerona/glu069. 
+Rey-Galindo, J.A., Rizo-Corona, L., Gonz´alez-Mu˜noz, E.L., Aceves-Gonz´alez, C., 2020. Environmental information for people with visual impairment in Mexico—or 
+what they need and how they use it. Appl. Ergon. 85, 103079 https://doi.org/10.1016/j.apergo.2020.103079. 
+Rhoads, D., Rames, C., Sol´e-Ribalta, A., Gonz´alez, M.C., Szell, M., Borge-Holthoefer, J., 2023. Sidewalk networks: review and outlook. Comput. Environ. Urban Syst. 
+106, 102031 https://doi.org/10.1016/j.compenvurbsys.2023.102031. 
+Rosenberg, D.E., Huang, D.L., Simonovich, S.D., Belza, B., 2013. Outdoor built environment barriers and facilitators to activity among Midlife and older adults with 
+mobility disabilities. Gerontol. 53 (2), 268–279. https://doi.org/10.1093/geront/gns119. 
+Saha, M., Saugstad, M., Maddali, H.T., Zeng, A., Holland, R., Bower, S., Dash, A., Chen, S., Li, A., Hara, K., Froehlich, J., 2019. Project sidewalk: a web-based 
+Crowdsourcing tool for collecting sidewalk accessibility data at scale. In: Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems, 
+pp. 1–14. https://doi.org/10.1145/3290605.3300292. 
+Sakaja, L., Baˇsi´c, K., Vuk, R., Stiperski, Z., Horvat, A., 2020. Accessibility in Zagreb for power wheelchair users. Hrvat. Geogr. Glas. 81 (2), 43–68. https://doi.org/ 
+10.21861/HGG.2019.81.02.02. 
+Schwartz, N., Buliung, R., Daniel, A., Rothman, L., 2022. Disability and pedestrian road traffic injury: a scoping review. Health Place 77, 102896. https://doi.org/ 
+10.1016/j.healthplace.2022.102896. 
+Sobek, A.D., Miller, H.J., 2006. U-Access: a web-based system for routing pedestrians of differing abilities. J. Geogr. Syst. 8, 269–287. https://doi.org/10.1007/ 
+s10109-006-0021-1. 
+Svensson, J., 2010. Accessibility in urban areas for citizens with impairments: using GIS to map and measure accessibility in Swedish cities. In: Maisel, J.L. (Ed.), The 
+Universal Design: Emerging Research and Developments. Bentham Publishing House, New York, pp. 122–131. https://doi.org/10.2174/ 
+978160805063511001010122. 
+The Center for Universal Design, 1997. The Principles of Universal Design. NC State University, Version 2.0 (4/1/97. https://design.ncsu.edu/wp-content/uploads/ 
+2022/11/principles-of-universal-design.pdf. 
+Townsend, B.G., Chen, J.T.-H., Wuthrich, V.M., 2021. Barriers and facilitators to social participation in older adults: a systematic literature review. Clin. Gerontol. 44 
+(4), 359–380. https://doi.org/10.1080/07317115.2020.1863890. 
+United Nations, Department of Economic and Social Affairs, Population Division, 2019. World Urbanization Prospects 2018: Highlights (ST/ESA/SER.A/421). 
+United Nations Department of Economic and Social Affairs, Population Division, 2020. World Population Ageing 2020 Highlights: Living Arrangements of Older 
+Persons. ST/ESA/SER.A/451. 
+United Nations, 2022. Department of economic and social Affairs. The Sustainable Development Goals: Report 2022. UN. 
+Vale, D.S., Ascens˜ao, F., Raposo, N., Figueiredo, A.P., 2017. Comparing access for all: disability-induced accessibility disparity in Lisbon. J. Geogr. Syst. 19 (1), 43–64. 
+https://doi.org/10.1007/s10109-016-0240-z. 
+Van Cauwenberg, J., Van Holle, V., De Bourdeaudhuij, I., Clarys, P., Nasar, J., Salmon, J., Goubert, L., Deforche, B., 2014. Using manipulated Photographs to identify 
+features of Streetscapes that may Encourage older adults to walk for transport. PLoS One 9 (11), e112107. https://doi.org/10.1371/journal.pone.0112107. 
+Wazani, I.A., Mohamad, D., Jaafar, M., 2021. Accessibility for persons with disabilities in built environment of urban area: case study of George Town, Penang. 
+PLANNING MALAYSIA 19. https://doi.org/10.21837/pm.v19i19.1059. 
+Wennberg, H., Hyd´en, C., Ståhl, A., 2010. Barrier-free outdoor environments: older peoples’ perceptions before and after implementation of legislative directives. 
+Transport Pol. 17 (6), 464–474. https://doi.org/10.1016/j.tranpol.2010.04.013. 
+Wennberg, H., Ståhl, A., Hyd´en, C., 2009. Older pedestrians’ perceptions of the outdoor environment in a year-round perspective. Eur. J. Ageing 6, 277–290. https:// 
+doi.org/10.1007/s10433-009-0123-y. 
+World Health Organization, 2015. Measuring the Age-Friendliness of Cities: A Guide to Using Core Indicators. 
+World Health Organization, 2022. Global Report on Health Equity for Persons with Disabilities. World Health Organization. 
+A.-I. Georgescu et al.                                                                                                                                                                                                  

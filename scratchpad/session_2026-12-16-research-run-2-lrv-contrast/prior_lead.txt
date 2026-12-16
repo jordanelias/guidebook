@@ -1,0 +1,1 @@
+Expect the DOI to resolve to one journal article by Georgescu, Allahbakhshi and Weibel (2024), a systematic review of microscale street elements. Its full text is expected to be open access (OpenAlex says hybrid); I expect a qualitative statement that lack of contrast between pavement and street is a barrier for visually impaired people, and no contrast figure.

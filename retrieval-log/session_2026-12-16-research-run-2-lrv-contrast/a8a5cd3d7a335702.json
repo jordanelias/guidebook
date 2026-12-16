@@ -1,0 +1,103 @@
+{
+  "_links" : {
+    "self" : {
+      "href" : "https://www.zora.uzh.ch/server/api/core/items/02045f6c-46eb-4887-98d2-f272bae0b974/bundles"
+    }
+  },
+  "_embedded" : {
+    "bundles" : [ {
+      "uuid" : "92293d7d-2686-44db-9ca7-394932c576a2",
+      "name" : "ORIGINAL",
+      "handle" : null,
+      "metadata" : {
+        "dc.title" : [ {
+          "value" : "ORIGINAL",
+          "language" : null,
+          "authority" : null,
+          "confidence" : -1,
+          "place" : 0
+        } ]
+      },
+      "type" : "bundle",
+      "uniqueType" : "core.bundle",
+      "_links" : {
+        "item" : {
+          "href" : "https://www.zora.uzh.ch/server/api/core/bundles/92293d7d-2686-44db-9ca7-394932c576a2/item"
+        },
+        "bitstreams" : {
+          "href" : "https://www.zora.uzh.ch/server/api/core/bundles/92293d7d-2686-44db-9ca7-394932c576a2/bitstreams"
+        },
+        "primaryBitstream" : {
+          "href" : "https://www.zora.uzh.ch/server/api/core/bundles/92293d7d-2686-44db-9ca7-394932c576a2/primaryBitstream"
+        },
+        "self" : {
+          "href" : "https://www.zora.uzh.ch/server/api/core/bundles/92293d7d-2686-44db-9ca7-394932c576a2"
+        }
+      }
+    }, {
+      "uuid" : "cf2dd012-6526-4df3-9115-c5e334160f66",
+      "name" : "THUMBNAIL",
+      "handle" : null,
+      "metadata" : {
+        "dc.title" : [ {
+          "value" : "THUMBNAIL",
+          "language" : null,
+          "authority" : null,
+          "confidence" : -1,
+          "place" : 0
+        } ]
+      },
+      "type" : "bundle",
+      "uniqueType" : "core.bundle",
+      "_links" : {
+        "item" : {
+          "href" : "https://www.zora.uzh.ch/server/api/core/bundles/cf2dd012-6526-4df3-9115-c5e334160f66/item"
+        },
+        "bitstreams" : {
+          "href" : "https://www.zora.uzh.ch/server/api/core/bundles/cf2dd012-6526-4df3-9115-c5e334160f66/bitstreams"
+        },
+        "primaryBitstream" : {
+          "href" : "https://www.zora.uzh.ch/server/api/core/bundles/cf2dd012-6526-4df3-9115-c5e334160f66/primaryBitstream"
+        },
+        "self" : {
+          "href" : "https://www.zora.uzh.ch/server/api/core/bundles/cf2dd012-6526-4df3-9115-c5e334160f66"
+        }
+      }
+    }, {
+      "uuid" : "e860216a-a6b3-4c02-b3ab-d7961f19da2a",
+      "name" : "ZORA_HISTORY",
+      "handle" : null,
+      "metadata" : {
+        "dc.title" : [ {
+          "value" : "ZORA_HISTORY",
+          "language" : null,
+          "authority" : null,
+          "confidence" : -1,
+          "place" : 0
+        } ]
+      },
+      "type" : "bundle",
+      "uniqueType" : "core.bundle",
+      "_links" : {
+        "item" : {
+          "href" : "https://www.zora.uzh.ch/server/api/core/bundles/e860216a-a6b3-4c02-b3ab-d7961f19da2a/item"
+        },
+        "bitstreams" : {
+          "href" : "https://www.zora.uzh.ch/server/api/core/bundles/e860216a-a6b3-4c02-b3ab-d7961f19da2a/bitstreams"
+        },
+        "primaryBitstream" : {
+          "href" : "https://www.zora.uzh.ch/server/api/core/bundles/e860216a-a6b3-4c02-b3ab-d7961f19da2a/primaryBitstream"
+        },
+        "self" : {
+          "href" : "https://www.zora.uzh.ch/server/api/core/bundles/e860216a-a6b3-4c02-b3ab-d7961f19da2a"
+        }
+      }
+    } ]
+  },
+  "page" : {
+    "number" : 0,
+    "size" : 20,
+    "totalPages" : 1,
+    "totalElements" : 3
+  }
+}
