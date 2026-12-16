@@ -545,6 +545,12 @@ a lens multiplier on units (S10).
 | C8 | Start as any session does: `ensure-deps.sh`, `/session-open`, scratch copy, the batch gate, `/adversarial` by a fresh instance, `/batch-done`, then the pull request, opened last and unsubscribed at once (rule 9) |
 | C9 | The hand-off reports by stage, table and row (2026-09-28) and lists: units moved to `saturated`, each with its final run; units `stopped_at_cap`; every `genuine_absence`; every audit FAIL line of rank 3; every new term and form with its **reviewed** English rendering; every off-list search; every hand fix |
 | C10 | Before a unit closes, the counter-search of condition A is run by a different instance, plan first, logged `--origin adversarial-pass` with its pass id |
+| C21 | **Order.** In each run, before any admission (a candidate carried from an earlier run included), fire the unit's R1 strata not yet searched, each planned first with `log-search --dry-run`. The query is written literally, the same string, in the dry-run and in the command that fires it (no file or variable); `query_text` holds only the query or URL fired, and notes go in `--findings-note`. A prior is written before any call that prints a count for that search, a cited-by lookup included |
+| C22 | **Reading.** Derive text only with `full_text.py`. A scan's `text_scope` and notes describe that derived text and what was read of it; "searched for" lists the strings searched; a page in a note is copied from the derived text's page marker; a figure read is said, and so is one not read |
+| C23 | **Mining.** Log a citation pass with `--mined-ref-id` and `--mining-direction`. `log-mining --backward` only after every entry of the reference list is read |
+| C24 | **Review.** One critic per batch, on its committed state; its sustained findings are repaired by verb, a second adjudication or a logged spot repair, or disputed with a reason, in the same batch; the repair is not reviewed again; the next batch's critic takes the previous batch's repair migrations into its subject (`.claude/commands/adversarial.md`) |
+
+C21 to C24 are numbered past the reconciliation log's C1 to C20 so that no number has two meanings.
 
 Supervision in the pilot means the owner merges each pull request before the next run starts (C7). Nothing else waits
 on him. (S8.)

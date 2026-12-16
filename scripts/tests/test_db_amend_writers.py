@@ -328,14 +328,41 @@ try:
            refusal(db.amend_population_match, mid, "SORT-OF", "r", S) is not None)
     record("P02", "refuses a blank reason",
            refusal(db.amend_population_match, mid, "PARTIAL", " ", S) is not None)
-    record("P03", "the same grade is a no-op",
-           db.amend_population_match(mid, "PROXY", "r", S)["changed"] is False)
+    p03 = db.amend_population_match(mid, "PROXY", "kept after re-reading the table", S)
+    grade, mnote = q("SELECT match_grade, mismatch_note FROM evidence_population_match WHERE match_id=?", mid)[0]
+    record("P03", "the same grade is not dropped: its reason is appended as a NOTE, the grade unchanged",
+           p03["changed"] is True and grade == "PROXY" and mnote.startswith("fixture")
+           and "NOTE" in mnote and "kept after re-reading the table" in mnote and "REGRADED" not in mnote,
+           f"{p03} {grade} {mnote!r}")
     db.amend_population_match(mid, "PARTIAL", "fixture ruling", S)
     grade, mnote = q("SELECT match_grade, mismatch_note FROM evidence_population_match "
                      "WHERE match_id=?", mid)[0]
     record("P04", "re-grades and keeps the replaced grade in mismatch_note",
            grade == "PARTIAL" and "REGRADED" in mnote and "PROXY -> PARTIAL" in mnote
            and mnote.startswith("fixture"), f"{grade} {mnote!r}")
+
+    # ── R9 at staging: a held DOI is not a new candidate ─────────────────────
+    HREF, HDOI = q("SELECT ref_id, doi FROM evidence_sources WHERE doi LIKE '10.%' AND superseded_by_ref_id IS NULL "
+                   "AND doi NOT LIKE '% %' ORDER BY ref_id LIMIT 1")[0]
+    held_loc = f"deposited reference in {HDOI.upper()}'s Crossref record"
+    n_before = counts("search_candidates")
+    # The surfaced-in check (RC1) wants the DOI inside a tracked transcript; it is not what these cases hold, so it is
+    # stood in for here and restored after them.
+    _surfaced_check, db._check_surfaced_in = db._check_surfaced_in, lambda *a, **k: None
+    msg = refusal(candidate, E1, "held doi pending", locator=held_loc)
+    record("D01", "a held DOI staged PENDING is refused, naming the ref_id and the next call",
+           msg is not None and HREF in msg and "link-admission" in msg and "--ref-id " + HREF in msg
+           and counts("search_candidates") == n_before, f"{msg!r}")
+    msg2 = refusal(candidate, E1, "held doi exhausted", disposition="EXHAUSTED", locator=held_loc,
+                   why_not_admitted="fixture")
+    record("D02", "a held DOI staged EXHAUSTED is refused too", msg2 is not None and HREF in msg2, f"{msg2!r}")
+    cid = candidate(E1, "held doi admitted", disposition="ADMITTED", locator=held_loc, locator_status="RESOLVED")
+    record("D03", "a held DOI staged ADMITTED fills resolved_ref_id itself",
+           q("SELECT resolved_ref_id FROM search_candidates WHERE candidate_id=?", cid) == [(HREF,)])
+    cid = candidate(E1, "unheld doi", locator="see 10.9999/not-a-held-doi-fixture")
+    record("D04", "a DOI no live source holds is staged as before, with no resolved_ref_id",
+           q("SELECT resolved_ref_id FROM search_candidates WHERE candidate_id=?", cid) == [(None,)])
+    db._check_surfaced_in = _surfaced_check
 
     # ── T: amend-term ────────────────────────────────────────────────────────
     record("T01", "refuses canonical_en (a vocabulary decision, not a wording fix)",

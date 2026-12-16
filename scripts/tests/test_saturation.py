@@ -29,7 +29,9 @@ with a fabricated, borrowed or relabelled second hand and a reused page saturate
 counted, a formless pre-design search capped a unit, a search naming a gap's jurisdiction addressed it, and a junk
 form pinned a unit open.
 """
+import contextlib
 import hashlib
+import io
 import json
 import os
 import pathlib
@@ -633,6 +635,24 @@ record("W03", "ordered by open gaps first, then fewest counted, then the owner's
 nv = [u for u in wl["offered"] if u["state"] == "no_vocabulary"]
 record("W04", "a unit with no attested vocabulary is offered a seed or label search AND a vocabulary task",
        nv and all("seed_or_label_search" in u["next"] and "vocabulary_task" in u["next"] for u in nv), nv[:1])
+
+# F01: a query holding two forms of one term, logged with one --form-id, records both (and only forms of that term, in
+# the search's language, that the query contains).
+tid_f, f_one = term("zorbellerampe")
+f_two = alias(tid_f, "quixonnepente")
+f_out = alias(tid_f, "wuvarkaabsente")                      # the same term, not in the query
+_, f_other = term("yelmothertermel")                        # another term, in the query
+q_f = "zorbellerampe quixonnepente yelmothertermel"
+err = io.StringIO()
+with contextlib.redirect_stderr(err):
+    db.log_search(SLUG, "FR", q_f, "web", "scoping", S, jurisdiction="FRA", results_found=1, results_screened=1,
+                  prior_expectation="fixture", form_ids=[f_one])
+ef = raw().execute("SELECT max(exec_id) FROM search_executions WHERE query_text = ?", (q_f,)).fetchone()[0]
+got = sorted(r[0] for r in raw().execute("SELECT form_id FROM search_execution_forms WHERE exec_id = ?", (ef,)))
+record("F01", "a query holding two forms of one term, logged with one --form-id, records both, prints the added id, "
+       "and records no form of another term or one the query lacks",
+       got == sorted([f_one, f_two]) and f_out not in got and f_other not in got
+       and str(f_two) in err.getvalue() and str(f_out) not in err.getvalue(), (got, err.getvalue()[-300:]))
 
 shutil.rmtree(TMP, ignore_errors=True)
 print(f"EXAMINED: {len(results)}")

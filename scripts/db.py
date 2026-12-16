@@ -1275,6 +1275,19 @@ def log_search(slug: str, language: str, query_text: str, engine: str,
                               f"names only the forms its query contains; an inflected, truncated or other-script "
                               f"variant is its own term_aliases row if a source attests it. Nothing was written.")
             forms[frow["form_id"]] = None
+        # A query that holds another form of a term this search names fired that form too: record it, so V and the
+        # forms record do not understate what the search fired (same term_id, the search's language, the same
+        # matching rule as above). No flag: the query text is the evidence.
+        if forms:
+            added = [r["form_id"] for r in conn.execute(
+                "SELECT form_id, alias FROM term_aliases WHERE UPPER(language) = ? AND term_id IN "
+                f"(SELECT term_id FROM term_aliases WHERE form_id IN ({','.join('?' * len(forms))})) "
+                "ORDER BY form_id", [language, *forms]).fetchall()
+                if r["form_id"] not in forms and _form_in_query(r["alias"], query_text)]
+            forms.update(dict.fromkeys(added))
+            if added:
+                print(f"log-search: also recorded the forms of the same term the query contains: form_id "
+                      f"{', '.join(map(str, added))}", file=sys.stderr)
         if absence_class == "genuine_absence":
             _absence_needs_attested_form(conn, list(forms), "log-search")
         if mined_ref_id and not conn.execute(
@@ -7156,7 +7169,12 @@ def amend_population_match(match_id: str, match_grade: str, reason: str, session
         dbcore.check_vocab(conn, "evidence_population_match", "match_grade",
                            match_grade, "--match-grade")
         if row["match_grade"] == match_grade:
-            return {"match_id": match_id, "changed": False, "match_grade": match_grade}
+            # An unchanged grade still takes the reason (a reason for keeping a grade is warrant text too), so no
+            # caller re-grades to another value and back to leave it.
+            conn.execute("UPDATE evidence_population_match SET mismatch_note=? WHERE match_id=?",
+                         [dbcore.append_dated_note(row["mismatch_note"], "NOTE", session,
+                                                   f"grade {match_grade} unchanged. {reason}"), match_id])
+            return {"match_id": match_id, "changed": True, "match_grade": match_grade}
         conn.execute("UPDATE evidence_population_match SET match_grade=?, "
                      "mismatch_note=? WHERE match_id=?",
                      [match_grade,
@@ -14941,6 +14959,19 @@ def insert_search_candidate(data: dict, session: str, dry_run: bool = False) -> 
                 "candidate description is a hypothesis, and admitting one whose locator "
                 "was never resolved is how a guess becomes a fact.")
         row = dict(data)
+        # R9 at staging: a locator that is a held source's DOI is that source, not a new find. The writer holds the
+        # rule and derives the edge, so no convention has to (the same duplicate-identity rule insert_locator applies).
+        doi = dbcore.norm_doi(dbcore.single_doi_in(data.get("locator")))
+        held = conn.execute("SELECT ref_id FROM evidence_sources WHERE LOWER(TRIM(doi))=? "
+                            "AND superseded_by_ref_id IS NULL ORDER BY ref_id", [doi]).fetchone() if doi else None
+        if held and data.get("disposition") != "ADMITTED":
+            raise Refusal(
+                f"add-candidate: the locator's DOI {doi} is already held as {held[0]}, so this is not a new find "
+                f"(R9). Stage it --disposition ADMITTED (it resolves to {held[0]}), then record the edge with "
+                f"`db.py link-admission --exec-id {data.get('exec_id')} --ref-id {held[0]} --reason ...`; a held "
+                f"source is never set aside as {data.get('disposition')}. Nothing was written.")
+        if held:
+            row["resolved_ref_id"] = held[0]
         # `row["session"] = session` stood here until migration 085 renamed the
         # column to `created_by_session`. The stamp_for call on the next line
         # already supplied the right name from the live schema, so the literal

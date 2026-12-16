@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Derive the WHOLE text of a source's held PDF or web page, registered under its ref_id.
+"""Derive the WHOLE text of a source's held PDF, web page or XML (JATS) file, registered under its ref_id.
 
 WHY THIS EXISTS (catalogue-plan-v2 section 3.3 step 1; tooling T1, owner approval D8,
 2026-10-09). The scan contract reads every admitted source against the whole parameter
@@ -19,7 +19,7 @@ read from it verify SCOPED (`retrieval_log.locate_quote`) -- which is what lets
 `observe-term` refuse a quote found only in some other source's bytes.
 
 NO NETWORK. It reads bytes already persisted under retrieval-log/. A source with no held
-PDF or HTML has nothing to derive from, and the reading is recorded as partial, fragment
+PDF, HTML or XML has nothing to derive from, and the reading is recorded as partial, fragment
 or abstract (or the document is retrieved first, R10).
 
     python3 scripts/research/full_text.py --ref-id REF-01027 --session <session>
@@ -46,9 +46,9 @@ sys.path.insert(0, str(HERE.parent))
 import retrieval_log                                                  # noqa: E402
 import dbcore                                                         # noqa: E402
 
-_DERIVABLE = (".pdf", ".html")
+_DERIVABLE = (".pdf", ".html", ".xml")
 _SCRIPT_STYLE = re.compile(r"<(script|style|noscript)\b[^>]*>.*?</\1\s*>", re.I | re.S)
-_BLOCK = re.compile(r"<\s*(br|/p|/div|/li|/tr|/h[1-6]|/td|/th|/section|/article)\b[^>]*>",
+_BLOCK = re.compile(r"<\s*(br|/p|/div|/li|/tr|/h[1-6]|/td|/th|/section|/article|/title|/sec|/caption|/list-item|/ref)\b[^>]*>",
                     re.I)
 _TAGS = re.compile(r"<[^>]+>")
 
@@ -72,7 +72,7 @@ def pdf_text(path):
 
 
 def html_text(path, content_type=None):
-    """Visible text of a saved web page (scripts and styles dropped, tags stripped)."""
+    """Visible text of saved markup: a web page or a JATS/Europe PMC XML file (scripts and styles dropped, tags stripped)."""
     body, enc = retrieval_log.decode_artefact(Path(path).read_bytes(), content_type)
     if body is None:
         raise ValueError(f"{path.name}: bytes not decodable ({enc})")
@@ -97,7 +97,7 @@ def main():
     ap.add_argument("--ref-id", required=True)
     ap.add_argument("--session", required=True,
                     help="the reading session; the derived text is written into its log")
-    ap.add_argument("--artefact", help="which held PDF/HTML to derive from, by file name")
+    ap.add_argument("--artefact", help="which held PDF/HTML/XML to derive from, by file name")
     ap.add_argument("--dry-run", action="store_true",
                     help="derive and report, write nothing")
     args = ap.parse_args()
@@ -118,19 +118,19 @@ def main():
     if args.artefact:
         pick = [h for h in cands if h["artefact"] == args.artefact]
         if not pick:
-            return _refuse(args, f"--artefact {args.artefact!r} is not a PDF or HTML file saved "
+            return _refuse(args, f"--artefact {args.artefact!r} is not a PDF, HTML or XML file saved "
                            f"for {ref}. Saved for it: "
                            f"{[h['artefact'] for h in held] or 'nothing'}")
         src = pick[0]
     else:
         pdfs = [h for h in cands if h["path"].suffix.lower() == ".pdf"]
-        pages = [h for h in cands if h["path"].suffix.lower() == ".html"]
+        pages = [h for h in cands if h["path"].suffix.lower() != ".pdf"]
         if len(pdfs) == 1:
             src = pdfs[0]
         elif not pdfs and len(pages) == 1:
             src = pages[0]
         elif not cands:
-            print(f"NOTHING TO DERIVE: no PDF or HTML is saved for {ref} "
+            print(f"NOTHING TO DERIVE: no PDF, HTML or XML is saved for {ref} "
                   f"(saved: {[h['artefact'] for h in held] or 'nothing'}). Record the "
                   f"reading at the scope the bytes allow, or retrieve the document (R10).",
                   file=sys.stderr)
@@ -153,7 +153,7 @@ def main():
                f"'[PDF page N of M]' (scripts/research/full_text.py)")
     else:
         text, total, empty = html_text(src["path"]), None, []
-        how = ("HTML visible-text extraction, whole page (scripts/research/full_text.py: "
+        how = ("markup visible-text extraction, whole document (scripts/research/full_text.py: "
                "script/style dropped, tags stripped, html.unescape)")
 
     body = text.encode("utf-8")
@@ -178,7 +178,7 @@ def main():
                   + " -- render them (scripts/research/page_image.py) and read the "
                     "images; a missing text layer is a fact about the layer, not the page")
     else:
-        print("pages read:  not paged (a web page is read whole)")
+        print("pages read:  not paged (a web page or XML document is read whole)")
     print(f"sha256:      {sha}")
     print(f"derived:     {dest}")
     if args.dry_run:

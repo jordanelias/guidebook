@@ -400,17 +400,6 @@ def _built_full():
     return ref, out["catalogue_version"], pid, m.group(0).strip(), m.group(1), sha
 
 
-def _live_abstract():
-    """A VERIFIED, DOI-bearing source read only at abstract scope that holds a fetched HTML page."""
-    for s in q("SELECT ref_id FROM source_scans WHERE text_scope='abstract' AND ref_id IN "
-               "(SELECT ref_id FROM evidence_sources WHERE verification_status='VERIFIED' "
-               "AND doi IS NOT NULL)"):
-        for h in retrieval_log.artefacts_for_source(s["ref_id"]):
-            if h["exists"] and not h["derived"] and str(h["path"]).endswith(".html"):
-                return s["ref_id"], h["sha256"]
-    return None
-
-
 def _built_abstract():
     """HAND: a VERIFIED, DOI-bearing fixture source with one abstract reading of a held HTML page and
     one extraction (the shape V05 amends)."""
@@ -418,14 +407,14 @@ def _built_abstract():
     sha = put(ref, f"{ref}-abstract.html", b"<html><body><p>" + QUOTE.encode() + b"</p></body></html>",
               content_type="text/html")
     db.record_scan(scan(ref, sha, "abstract"), session=S)
-    other = next(p for p in P_ACTIVE if p != P_FULL)       # the live source holds none for P_FULL (D02)
+    other = next(p for p in P_ACTIVE if p != P_FULL)       # the built source holds none for P_FULL (D02)
     db.insert_extraction(extraction(ref, other), S, dry_run=False, relations=[])
     return ref, sha
 
 
 _f = _live_full() or _built_full()
 FULL_REF, FULL_CV, P_FULL, QUOTE, VALUE, FULL_SHA = _f
-ABSTRACT_REF, HTML_SHA = _live_abstract() or _built_abstract()
+ABSTRACT_REF, HTML_SHA = _built_abstract()
 UNVERIFIED_REF = scalar("SELECT ref_id FROM evidence_sources WHERE verification_status='UNVERIFIED' "
                         "ORDER BY ref_id LIMIT 1") or new_source()
 NOSCAN_REF = scalar("SELECT e.ref_id FROM evidence_sources e WHERE verification_status='VERIFIED' "

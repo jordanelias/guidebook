@@ -12,6 +12,7 @@ python3 scripts/audit/research_batch_dod.py --session "$(cat scratchpad/CURRENT)
 python3 scripts/audit/adversarial_pass_audit.py --session "$(cat scratchpad/CURRENT)"
 python3 scripts/audit/search_log_completeness.py --session "$(cat scratchpad/CURRENT)"
 python3 scripts/audit/refusal_register.py classes --session "$(cat scratchpad/CURRENT)"
+python3 scripts/research/retrieval_log.py --verify-authors --session "$(cat scratchpad/CURRENT)"
 ```
 
 The second line is RC4 (advisory): it FAILs if this session wrote to any of the 2026-08-19
@@ -22,20 +23,21 @@ close pass 1; LED-192 holds it open (`/adversarial` step 3). Run it on `scratchp
 which names the PREVIOUS session for the whole life of this one. (`author_fidelity` reads
 every source against every session's retrievals, so it does see this batch.)
 
-The third line is I5, also on `scratchpad/CURRENT`: it reads the WebSearch/WebFetch ledger the
-harness hook wrote and FAILs a WebSearch query that no `search_executions.query_text` of
-this session contains — a search you ran and did not log (R8). Log it with
-`db.py log-search --backfill 1`: the row is a reconstruction, not a log made as the search
-ran, and the `--prior-expectation` it still requires is written after the results, so it
-is post hoc and must say so. Its REPORTED lines (unpersisted WebFetch URLs, bare curl/wget
-hosts, and web rows logged with no web line on the ledger — a hook that may not have
-fired) belong in the session record; they do not fail, and a NOTHING-IN-SCOPE verdict does
-not clear them. It witnesses the tools `.claude/hooks/record-command.py`'s WEB_TOOLS names
-(WebSearch, WebFetch and the search connectors listed there); a search run any other way (a curl
-call, a fetch through the retrieval log, a connector outside that list) leaves no search line, its plan is not
-checked, and the verdict counts those rows rather than passing them. R8 still
-owes each of them a `log-search` row, and `retrieval_log.py`'s record_file its result (DR-2026-09-26 §2.2b); the
-gate can check neither.
+The third line is I5, also on `scratchpad/CURRENT`: it reads the ledger the harness hook wrote and FAILs
+a WebSearch query that no `search_executions.query_text` of this session contains — a search you ran and did not
+log (R8). Log it with `db.py log-search --backfill 1`: the row is a reconstruction, not a log made as the search
+ran, and the `--prior-expectation` it still requires is written after the results, so it is post hoc and must say
+so. It also FAILs a held row (a search that ran, not a backfill) whose plan is not on the ledger before the search,
+and a held row that **no ledger line carries literally**: the line is a search line the hook wrote (WebSearch and the
+search connectors in `.claude/hooks/record-command.py`'s WEB_TOOLS) or, for a search fired from the command line, the
+first Bash line that is not a `log-search` command and holds the row's `query_text` (percent-escapes and `+` read as
+the characters they stand for). Write the query or URL out in the command that fires it, after its
+`log-search --dry-run`; a query read from a file or a variable is on no line and the row is unwitnessed. Keep
+`query_text` to the query or URL fired; notes go in `--findings-note`. Its REPORTED lines (unpersisted WebFetch URLs,
+bare curl/wget hosts, and web rows logged with no web line on the ledger — a hook that may not have fired) belong in
+the session record; they do not fail, and a NOTHING-IN-SCOPE verdict does not clear them. R8 still owes every search a
+`log-search` row, and `retrieval_log.py`'s record_file its result (DR-2026-09-26 §2.2b); the gate can check
+neither.
 
 The fourth line groups every writer refusal this batch met (by signature, verb, stage and cited rule id) and exits 1 while any is undisposed, and a PROBLEM line (an unreadable, foreign, duplicated or orphan line) and a REFUSING exit (the state graph's `build_graph.py` missing, for example) are red too, not only an undisposed refusal; `refusal_register.py list --session "$(cat scratchpad/CURRENT)"` prints each one with its id. Each is kept in
 `scratchpad/<session>/refusals.jsonl` when it was made under the running `--session`: a refusal, a usage error
@@ -52,6 +54,8 @@ with `db.py add-gap`, typed by its subject, and keep the refused argv, which is 
 `refusal_register.py dispose --session S --id K --as retried|parked|waived [--gap-id G] [--reason R]`, K being the id
 `list` prints. `list` checks every disposition again each time it runs: a parked gap that has since been closed puts
 the refusal back to UNDISPOSED. An undisposed refusal is a batch that is not done.
+
+The fifth line diffs each source this session stored against its logged payload. Exit 1 means a source is stamped COMPLETE over a field its payload supplies; repair it with `db.py correct-source`.
 
 For each CUE line the fourth line prints, run the named checks once and re-read the named skill section before calling the batch done; say in the pull request what each showed. A refusal in a batch is the sign that the stage it names may not have been performed as the skill says.
 
