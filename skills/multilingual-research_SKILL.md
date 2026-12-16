@@ -34,8 +34,8 @@ This skill operates on two axes that are NOT equivalent and cannot substitute fo
 **Axis 1 — Language (19):** SV · NO · DA · FI · FR · DE · ZH · JA · NL · ES · PT · KO · IT · EN · AR · HI · ID · SW · BN
 *(AR/HI/ID/SW/BN added CO-0005 2026-04-05 — UNVERIFIED terms; flag all retrieval [UNVERIFIED-TERMS] until keyword compendium verification recorded)*  
 
-**Axis 2 — Jurisdiction (46):** DE · BE · NO · FR · BR · JP · CA · CH · AU · UK · US · EU · ISO · SG · SE · DK · FI · CN · IE · NZ · KR · ES · NL · IT · IN · ZA · MX · CL · CR · ID · BD · NG · PH · EG · KE · TH · CO · AR · PE · GT · EC · UY · MA · GH · TZ · ET
-*(22 added CO-0005 2026-04-05 — Tier A: IN/ZA/MX/CL/CR/ID/BD/NG/PH/EG; Tier B: KE/TH/CO/AR/PE/GT/EC/UY/MA/GH/TZ/ET)*
+**Axis 2 — Jurisdiction (46):** DEU · BEL · NOR · FRA · BRA · JPN · CAN · CHE · AUS · GBR · USA · EU · ISO · SGP · SWE · DNK · FIN · CHN · IRL · NZL · KOR · ESP · NLD · ITA · IND · ZAF · MEX · CHL · CRI · IDN · BGD · NGA · PHL · EGY · KEN · THA · COL · ARG · PER · GTM · ECU · URY · MAR · GHA · TZA · ETH
+*(22 added CO-0005 2026-04-05 — Tier A: IND/ZAF/MEX/CHL/CRI/IDN/BGD/NGA/PHL/EGY; Tier B: KEN/THA/COL/ARG/PER/GTM/ECU/URY/MAR/GHA/TZA/ETH)*
 
 A completed language pass does not satisfy jurisdiction coverage. EN covers USA, UK, Canada, Australia, Ireland, New Zealand, Singapore — each must be tracked separately. FR covers France, Belgium (FR), Switzerland (FR). DE covers Germany, Switzerland (DE). NL covers Netherlands, Belgium (NL). PT covers Brazil and Portugal. Each jurisdiction must have its own recorded status in the search-log.
 
@@ -69,51 +69,51 @@ Co-2 OT CPG targets by jurisdiction (minimum):
 
 |---|---|
 
-| US | AOTA — position statements, CPGs, home modification resources |
+| USA | AOTA — position statements, CPGs, home modification resources |
 
-| UK | RCOT · RCOTSSH — Housing Adaptations Without Delay; GenHOME project |
+| GBR | RCOT · RCOTSSH — Housing Adaptations Without Delay; GenHOME project |
 
-| CA | CAOT — CPGs, housing OT resources |
+| CAN | CAOT — CPGs, housing OT resources |
 
-| AU | OT Australia — practice standards, position papers |
+| AUS | OT Australia — practice standards, position papers |
 
-| IE | AOTI |
+| IRL | AOTI |
 
-| NZ | OTNZ-WNA |
+| NZL | OTNZ-WNA |
 
-| SG | SAOT |
+| SGP | SAOT |
 
-| DE | DVE |
+| DEU | DVE |
 
-| CH | EVS (ErgotherapeutInnen-Verband Schweiz) |
+| CHE | EVS (ErgotherapeutInnen-Verband Schweiz) |
 
-| FR | ANFE |
+| FRA | ANFE |
 
-| BE | VVBE / FMBE |
+| BEL | VVBE / FMBE |
 
-| NL | Ergotherapie Nederland |
+| NLD | Ergotherapie Nederland |
 
-| SE | FSA |
+| SWE | FSA |
 
-| NO | Ergoterapeutene |
+| NOR | Ergoterapeutene |
 
-| DK | Ergoterapeutforeningen |
+| DNK | Ergoterapeutforeningen |
 
-| FI | Suomen Toimintaterapeuttiliitto |
+| FIN | Suomen Toimintaterapeuttiliitto |
 
-| JP | 日本作業療法士協会 (JAOT) |
+| JPN | 日本作業療法士協会 (JAOT) |
 
-| KR | 대한작업치료사협회 (KAOT) |
+| KOR | 대한작업치료사협회 (KAOT) |
 
-| CN | 中国康复医学会作业治疗专业委员会 |
+| CHN | 中国康复医学会作业治疗专业委员会 |
 
-| BR | COFFITO |
+| BRA | COFFITO |
 
-| ES | APETO / COTOE |
+| ESP | APETO / COTOE |
 
-| PT | ATOP |
+| PRT | ATOP |
 
-| IT | AITO |
+| ITA | AITO |
 
 | EU/ISO | COTEC · WFOT |
 
@@ -123,51 +123,51 @@ Co-1 / Tier 2 targets by jurisdiction (minimum — add population-specific orgs 
 
 |---|---|
 
-| US | DREDF · Disability Rights Advocates · ADAPT · IL movement publications · PVA (mobility) · AFB (vision) |
+| USA | DREDF · Disability Rights Advocates · ADAPT · IL movement publications · PVA (mobility) · AFB (vision) |
 
-| UK | Scope · Disability Rights UK · RNID · RNIB · Leonard Cheshire · Muscular Dystrophy UK · DeafBlind UK |
+| GBR | Scope · Disability Rights UK · RNID · RNIB · Leonard Cheshire · Muscular Dystrophy UK · DeafBlind UK |
 
-| CA | CADS · ARCH Disability Law · DisAbled Women's Network · BCACL · CNIB · CHHA |
+| CAN | CADS · ARCH Disability Law · DisAbled Women's Network · BCACL · CNIB · CHHA |
 
-| AU | Physical Disability Australia · Deaf Australia · Vision Australia · Summer Foundation · Blind Citizens Australia |
+| AUS | Physical Disability Australia · Deaf Australia · Vision Australia · Summer Foundation · Blind Citizens Australia |
 
-| IE | Disability Federation of Ireland · DeafHear · NCBI · Independent Living Movement Ireland |
+| IRL | Disability Federation of Ireland · DeafHear · NCBI · Independent Living Movement Ireland |
 
-| NZ | Disabled Persons Assembly NZ · Blind Foundation NZ · Deaf Aotearoa |
+| NZL | Disabled Persons Assembly NZ · Blind Foundation NZ · Deaf Aotearoa |
 
-| SG | SgEnable · SADeaf · SAVH · SPD |
+| SGP | SgEnable · SADeaf · SAVH · SPD |
 
-| DE | BAG Selbsthilfe · BVKM · Deutscher Blinden- und Sehbehindertenverband · Bundesverband der Gehörlosen |
+| DEU | BAG Selbsthilfe · BVKM · Deutscher Blinden- und Sehbehindertenverband · Bundesverband der Gehörlosen |
 
-| CH | Pro Infirmis · SZB (Schweizerischer Zentralverein für das Blindenwesen) · SGB-FSS |
+| CHE | Pro Infirmis · SZB (Schweizerischer Zentralverein für das Blindenwesen) · SGB-FSS |
 
-| FR | APF France Handicap · CFPSAA · FNSF · UNISDA |
+| FRA | APF France Handicap · CFPSAA · FNSF · UNISDA |
 
-| BE | GRIP · Fevlado · Ligue Braille |
+| BEL | GRIP · Fevlado · Ligue Braille |
 
-| NL | Ieder(in) · Dovenschap · Bartiméus · Koninklijke Visio |
+| NLD | Ieder(in) · Dovenschap · Bartiméus · Koninklijke Visio |
 
-| SE | Förbundet Rörelsehindrade · HRF · SDR |
+| SWE | Förbundet Rörelsehindrade · HRF · SDR |
 
-| NO | Funksjonshemmedes Fellesorganisasjon · Norges Blindeforbund · Norges Døveforbund |
+| NOR | Funksjonshemmedes Fellesorganisasjon · Norges Blindeforbund · Norges Døveforbund |
 
-| DK | DH (Danske Handicaporganisationer) · Danmarks Blindesamfund · Danmarks Døveforbund |
+| DNK | DH (Danske Handicaporganisationer) · Danmarks Blindesamfund · Danmarks Døveforbund |
 
-| FI | Vammaisfoorumi · Näkövammaisliitto · Kuuloliitto |
+| FIN | Vammaisfoorumi · Näkövammaisliitto · Kuuloliitto |
 
-| JP | DPI Japan · 日本障害者協議会 · 日本視覚障害者団体連合 · 全日本ろうあ連盟 |
+| JPN | DPI Japan · 日本障害者協議会 · 日本視覚障害者団体連合 · 全日本ろうあ連盟 |
 
-| KR | 한국장애인단체총연합회 · 한국시각장애인연합회 · 한국농아인협회 |
+| KOR | 한국장애인단체총연합회 · 한국시각장애인연합회 · 한국농아인협회 |
 
-| CN | 中国残疾人联合会 (CDPF) · 中国盲人协会 · 中国聋人协会 |
+| CHN | 中国残疾人联合会 (CDPF) · 中国盲人协会 · 中国聋人协会 |
 
-| BR | FENASP · ABRADEF · Movimento de Vida Independente Brasil |
+| BRA | FENASP · ABRADEF · Movimento de Vida Independente Brasil |
 
-| ES | CERMI · ONCE · FIAPAS · Confederación FEDER |
+| ESP | CERMI · ONCE · FIAPAS · Confederación FEDER |
 
-| PT | INR · APCB · SNRIPD |
+| PRT | INR · APCB · SNRIPD |
 
-| IT | FISH · ENS · UICI · ANFFAS |
+| ITA | FISH · ENS · UICI · ANFFAS |
 
 | EU/ISO | Disability Europe / EDF · European Disability Forum (as Tier 2 supranational) |
 
@@ -181,51 +181,51 @@ For each jurisdiction, retrieve the primary statutory code. Record tier6_attempt
 
 |---|---|
 
-| US | ADA 2010 Standards; ICC A117.1-2017 (note: ICC is Tier 5, not Tier 6) |
+| USA | ADA 2010 Standards; ICC A117.1-2017 (note: ICC is Tier 5, not Tier 6) |
 
-| UK | Building Regulations Part M (England); Technical Handbooks (Scotland); Technical Guidance (Wales); Part R (NI) |
+| GBR | Building Regulations Part M (England); Technical Handbooks (Scotland); Technical Guidance (Wales); Part R (NI) |
 
-| CA | NBC 2020 Part 3.8; provincial building codes (OBC, BCBC); CAN/ASC B651/B652 |
+| CAN | NBC 2020 Part 3.8; provincial building codes (OBC, BCBC); CAN/ASC B651/B652 |
 
-| AU | NCC 2022 Section D / Livable Housing; AS 1428.1:2021 |
+| AUS | NCC 2022 Section D / Livable Housing; AS 1428.1:2021 |
 
-| IE | Building Regulations Part M:2010; BS 8300 (adopted by reference) |
+| IRL | Building Regulations Part M:2010; BS 8300 (adopted by reference) |
 
-| NZ | NZS 4121:2001 (Design for access and mobility); NZBC D1 |
+| NZL | NZS 4121:2001 (Design for access and mobility); NZBC D1 |
 
-| SG | BCA Accessibility Code 2019 |
+| SGP | BCA Accessibility Code 2019 |
 
-| DE | DIN 18040-1/2/3; Landesbauordnungen |
+| DEU | DIN 18040-1/2/3; Landesbauordnungen |
 
-| CH | SIA 500:2009 (Hindernisfreies Bauen); Behindertengleichstellungsgesetz |
+| CHE | SIA 500:2009 (Hindernisfreies Bauen); Behindertengleichstellungsgesetz |
 
-| FR | Arrêté du 8 décembre 2014; Code de la Construction (CCH) |
+| FRA | Arrêté du 8 décembre 2014; Code de la Construction (CCH) |
 
-| BE | Toegankelijkheidsverordening (Flanders); Brussels COBAT Title IV; Walloon Code |
+| BEL | Toegankelijkheidsverordening (Flanders); Brussels COBAT Title IV; Walloon Code |
 
-| NL | NEN 9120:2025; Besluit bouwwerken leefomgeving (Bbl) |
+| NLD | NEN 9120:2025; Besluit bouwwerken leefomgeving (Bbl) |
 
-| SE | BBR / BFS 2024:12; ALM 2 |
+| SWE | BBR / BFS 2024:12; ALM 2 |
 
-| NO | TEK17; NS 11001-1:2018; NS 11005 |
+| NOR | TEK17; NS 11001-1:2018; NS 11005 |
 
-| DK | BR18; DS 3028; SBi-anvisning 230 |
+| DNK | BR18; DS 3028; SBi-anvisning 230 |
 
-| FI | Accessibility Decree 241/2017; ESKEH protocol |
+| FIN | Accessibility Decree 241/2017; ESKEH protocol |
 
-| JP | MLIT Barrier-Free Law; Housing Performance Indication System |
+| JPN | MLIT Barrier-Free Law; Housing Performance Indication System |
 
-| KR | 편의증진법 시행규칙 별표1; Welfare Facilities Standard |
+| KOR | 편의증진법 시행규칙 별표1; Welfare Facilities Standard |
 
-| CN | GB 50763-2012; GB/T 37239 |
+| CHN | GB 50763-2012; GB/T 37239 |
 
-| BR | NBR 9050:2020; ABNT NBR 16537:2024 |
+| BRA | NBR 9050:2020; ABNT NBR 16537:2024 |
 
-| ES | CTE DB SUA; UNE 41500 series |
+| ESP | CTE DB SUA; UNE 41500 series |
 
-| PT | DL 163/2006; INR acessibilidade guides |
+| PRT | DL 163/2006; INR acessibilidade guides |
 
-| IT | DM 236/89; Legge 13/1989; UNI EN 17210 |
+| ITA | DM 236/89; Legge 13/1989; UNI EN 17210 |
 
 | EU | EN 17210:2021; EAA (European Accessibility Act) transpositions |
 
@@ -239,51 +239,51 @@ For each jurisdiction, retrieve the primary beyond-code framework if one exists.
 
 |---|---|
 
-| US | ICC A117.1-2017; IDeA Center / Wheeled Mobility Database; Kelsey Inclusive Design Standards; ADA Best Practices Tool Kit |
+| USA | ICC A117.1-2017; IDeA Center / Wheeled Mobility Database; Kelsey Inclusive Design Standards; ADA Best Practices Tool Kit |
 
-| UK | BS 8300:2018; Lifetime Homes (Habinteg 2010/2024); Wheelchair Housing Design Guide 3rd ed.; RCOTSS-Housing Adaptations Without Delay 2019; Inclusive Housing Design Guide (Habinteg 2024) |
+| GBR | BS 8300:2018; Lifetime Homes (Habinteg 2010/2024); Wheelchair Housing Design Guide 3rd ed.; RCOTSS-Housing Adaptations Without Delay 2019; Inclusive Housing Design Guide (Habinteg 2024) |
 
-| CA | RHFAC v4.2 (Rick Hansen Foundation); CMHC Universal Design Guide; CAN/ASC 2.8:2025 (DAR standard) |
+| CAN | RHFAC v4.2 (Rick Hansen Foundation); CMHC Universal Design Guide; CAN/ASC 2.8:2025 (DAR standard) |
 
-| AU | Livable Housing Design Guidelines 4th ed. (Silver/Gold); ABCB Voluntary Standard; UNSW Home Modification Clearinghouse |
+| AUS | Livable Housing Design Guidelines 4th ed. (Silver/Gold); ABCB Voluntary Standard; UNSW Home Modification Clearinghouse |
 
-| IE | CEUD Building for Everyone series (NDA) |
+| IRL | CEUD Building for Everyone series (NDA) |
 
-| NZ | Universal Design guidelines (IHC/CCS Disability Action) |
+| NZL | Universal Design guidelines (IHC/CCS Disability Action) |
 
-| SG | BCA Universal Design Mark; Dementia-Friendly Neighbourhood Design Guide (AIC/CLC) |
+| SGP | BCA Universal Design Mark; Dementia-Friendly Neighbourhood Design Guide (AIC/CLC) |
 
-| DE | VDI 6008; nullbarriere.de guidance; KDA publications |
+| DEU | VDI 6008; nullbarriere.de guidance; KDA publications |
 
-| CH | SIA 500 commentary; Procap design guides |
+| CHE | SIA 500 commentary; Procap design guides |
 
-| FR | CEREMA Accessibilité guides |
+| FRA | CEREMA Accessibilité guides |
 
-| BE | Inter Handboek Toegankelijkheid (Flanders); CAWaB guide (Wallonia) |
+| BEL | Inter Handboek Toegankelijkheid (Flanders); CAWaB guide (Wallonia) |
 
-| NL | toegankelijkbouwen.nl (NEN 9120:2025 companion) |
+| NLD | toegankelijkbouwen.nl (NEN 9120:2025 companion) |
 
-| SE | Boverket guidance; SPSM (Specialpedagogiska skolmyndigheten) for NDV |
+| SWE | Boverket guidance; SPSM (Specialpedagogiska skolmyndigheten) for NDV |
 
-| NO | Husbanken veiledere; SINTEF accessibility research |
+| NOR | Husbanken veiledere; SINTEF accessibility research |
 
-| DK | SBi-anvisning 230; BUILD (formerly SBi) research |
+| DNK | SBi-anvisning 230; BUILD (formerly SBi) research |
 
-| FI | Invalidiliitto ESKEH; Asumisen rahoitus- ja kehittämiskeskus (ARA) |
+| FIN | Invalidiliitto ESKEH; Asumisen rahoitus- ja kehittämiskeskus (ARA) |
 
-| JP | Housing Performance Indication System Elderly Care Grades 1-5; MLIT 建築設計標準 |
+| JPN | Housing Performance Indication System Elderly Care Grades 1-5; MLIT 建築設計標準 |
 
-| KR | Seoul Universal Design Guidelines 2022; Ministry of Welfare design guides |
+| KOR | Seoul Universal Design Guidelines 2022; Ministry of Welfare design guides |
 
-| CN | 住房城乡建设部 beyond-code guidance |
+| CHN | 住房城乡建设部 beyond-code guidance |
 
-| BR | NUTAU/USP APO research; IBDD guides |
+| BRA | NUTAU/USP APO research; IBDD guides |
 
-| ES | DALCO criteria; ONCE design guides |
+| ESP | DALCO criteria; ONCE design guides |
 
-| PT | INR Acessibilidade e Mobilidade para Todos (280-page guide) |
+| PRT | INR Acessibilidade e Mobilidade para Todos (280-page guide) |
 
-| IT | CNR-ICAR publications; CNAPPC guides |
+| ITA | CNR-ICAR publications; CNAPPC guides |
 
 | EU | EIDD Design for All principles; EDF built environment guides |
 
@@ -451,110 +451,110 @@ Co-1 and Tier 1 are co-primary in authority. Search order: Co-1/Tier 2/Co-2 firs
 
 | Jurisdiction | Primary Co-1 / Tier 2 targets |
 |---|---|
-| IN | NCPEDP · Disability Rights India · Mobility India · NAB India (vision) · Deaf Way India · CRD India |
-| ZA | Disability SA · NAD South Africa · SANCB · Blind SA · DeafSA |
-| MX | COPARMEX Inclusión · Instituto de Accesibilidad y Diseño Universal Mexico · CONAPRED |
-| CL | SENADIS · Inclusión Chile · Red de Organizaciones de PcD · Teletón (with caution — medical model) |
-| CR | CONAPDIS · ASOPIECR (VIS) · Asociación de Personas con Discapacidad Auditiva de CR |
-| ID | Gerakan Difabel Indonesia · PERTUNI (visual) · GERKATIN (Deaf) · DPO Indonesia |
-| BD | CDD Bangladesh · NFOWD · BPHC |
-| NG | JONAPWD · NBTS · Nigeria Association of the Deaf |
-| PH | KAMPI · National Federation of Disability Organizations · NAD Philippines |
-| EG | Egyptian Society for Supporting People with Disabilities · EFOD |
+| IND | NCPEDP · Disability Rights India · Mobility India · NAB India (vision) · Deaf Way India · CRD India |
+| ZAF | Disability SA · NAD South Africa · SANCB · Blind SA · DeafSA |
+| MEX | COPARMEX Inclusión · Instituto de Accesibilidad y Diseño Universal Mexico · CONAPRED |
+| CHL | SENADIS · Inclusión Chile · Red de Organizaciones de PcD · Teletón (with caution — medical model) |
+| CRI | CONAPDIS · ASOPIECR (VIS) · Asociación de Personas con Discapacidad Auditiva de CR |
+| IDN | Gerakan Difabel Indonesia · PERTUNI (visual) · GERKATIN (Deaf) · DPO Indonesia |
+| BGD | CDD Bangladesh · NFOWD · BPHC |
+| NGA | JONAPWD · NBTS · Nigeria Association of the Deaf |
+| PHL | KAMPI · National Federation of Disability Organizations · NAD Philippines |
+| EGY | Egyptian Society for Supporting People with Disabilities · EFOD |
 
 ### Co-1 / Tier 2 targets — Tier B new jurisdictions
 
 | Jurisdiction | Primary Co-1 / Tier 2 targets |
 |---|---|
-| KE | APDK · Kenya National Association of the Deaf · Deaf Plus Kenya · Kenya Union of the Blind |
-| TH | Disabled Peoples' Organizations Thailand · NAD Thailand · Foundation for the Blind Thailand |
-| CO | Consejo Nacional de Discapacidad · Fundación Saldarriaga Concha · Colombia Incluyente · FENASCOL (Deaf) |
-| AR | ANDIS Argentina · REDI · CILSA · Asociación Argentina de Sordos |
-| PE | CONADIS Peru · SODIS · Alter Vida · FEVISH (vision) |
-| GT | CONADI Guatemala · Red Nacional de OPcD · AGSOR (Deaf) |
-| EC | CONADIS Ecuador · Federación Nacional de Ciegos del Ecuador · FENASEC (Deaf) |
-| UY | Comisión Nacional Honoraria de la Discapacidad · Vida Independiente Uruguay |
-| MA | FNAPH Morocco · UNPH · Union Nationale des Aveugles du Maroc |
-| GH | Ghana Federation of Disability Organisations (GFD) · Ghana Association of the Deaf |
-| TZ | CCBRT · Tanzania Association of the Deaf · Blindness Society Tanzania |
-| ET | ECDD · Ethiopian National Association of the Blind · Ethiopian National Association of the Deaf |
+| KEN | APDK · Kenya National Association of the Deaf · Deaf Plus Kenya · Kenya Union of the Blind |
+| THA | Disabled Peoples' Organizations Thailand · NAD Thailand · Foundation for the Blind Thailand |
+| COL | Consejo Nacional de Discapacidad · Fundación Saldarriaga Concha · Colombia Incluyente · FENASCOL (Deaf) |
+| ARG | ANDIS Argentina · REDI · CILSA · Asociación Argentina de Sordos |
+| PER | CONADIS Peru · SODIS · Alter Vida · FEVISH (vision) |
+| GTM | CONADI Guatemala · Red Nacional de OPcD · AGSOR (Deaf) |
+| ECU | CONADIS Ecuador · Federación Nacional de Ciegos del Ecuador · FENASEC (Deaf) |
+| URY | Comisión Nacional Honoraria de la Discapacidad · Vida Independiente Uruguay |
+| MAR | FNAPH Morocco · UNPH · Union Nationale des Aveugles du Maroc |
+| GHA | Ghana Federation of Disability Organisations (GFD) · Ghana Association of the Deaf |
+| TZA | CCBRT · Tanzania Association of the Deaf · Blindness Society Tanzania |
+| ETH | ECDD · Ethiopian National Association of the Blind · Ethiopian National Association of the Deaf |
 
 ### Co-2 OT body targets — new jurisdictions
 
 | Jurisdiction | Primary Co-2 targets |
 |---|---|
-| IN | All India Occupational Therapists' Association (AIOTA) |
-| ZA | Occupational Therapy Association of South Africa (OTASA) |
-| MX | Asociación Mexicana de Terapia Ocupacional (AMTO) |
-| CL | Colegio de Terapeutas Ocupacionales de Chile (COTOCH) |
-| CR | Asociación Costarricense de Terapia Ocupacional (ACTO-CR) |
-| ID | Ikatan Okupasi Terapis Indonesia (IOTI) |
-| BD | Bangladesh Occupational Therapy Association (BOTA) |
-| NG | Nigerian Institute of Occupational Therapy (NIOT) |
-| PH | Occupational Therapy Association of the Philippines (OTAP) |
-| EG | Egyptian Society of Occupational Therapy (ESOT) |
-| KE | Kenya Occupational Therapy Association |
-| TH | Thai Occupational Therapy Association |
-| CO | Asociación Colombiana de Terapia Ocupacional (ACTO) |
-| AR | Asociación Argentina de Terapeutas Ocupacionales (AATO) |
-| PE | Colegio de Tecnólogos Médicos del Perú (OT division) |
-| EC | Federación Ecuatoriana de Terapeutas Ocupacionales |
-| UY | Asociación de Terapeutas Ocupacionales del Uruguay (ATOU) |
+| IND | All India Occupational Therapists' Association (AIOTA) |
+| ZAF | Occupational Therapy Association of South Africa (OTASA) |
+| MEX | Asociación Mexicana de Terapia Ocupacional (AMTO) |
+| CHL | Colegio de Terapeutas Ocupacionales de Chile (COTOCH) |
+| CRI | Asociación Costarricense de Terapia Ocupacional (ACTO-CR) |
+| IDN | Ikatan Okupasi Terapis Indonesia (IOTI) |
+| BGD | Bangladesh Occupational Therapy Association (BOTA) |
+| NGA | Nigerian Institute of Occupational Therapy (NIOT) |
+| PHL | Occupational Therapy Association of the Philippines (OTAP) |
+| EGY | Egyptian Society of Occupational Therapy (ESOT) |
+| KEN | Kenya Occupational Therapy Association |
+| THA | Thai Occupational Therapy Association |
+| COL | Asociación Colombiana de Terapia Ocupacional (ACTO) |
+| ARG | Asociación Argentina de Terapeutas Ocupacionales (AATO) |
+| PER | Colegio de Tecnólogos Médicos del Perú (OT division) |
+| ECU | Federación Ecuatoriana de Terapeutas Ocupacionales |
+| URY | Asociación de Terapeutas Ocupacionales del Uruguay (ATOU) |
 | LAC/Global | WFOT LAC regional committee; WFOT Africa regional committee; WFOT Asia-Pacific regional committee |
 
 ### Tier 6 statutory standards — new jurisdictions
 
 | Jurisdiction | Primary statutory standard |
 |---|---|
-| IN | Rights of Persons with Disabilities Act 2016; Harmonised Guidelines and Space Standards 2021 (MoHUA); NBC 2016 Part 12 |
-| ZA | SANS 10400-S:2011 (Facilities for persons with disabilities); National Building Regulations Part S |
-| MX | NMX-R-050-SCFI-2006; CONAVI accessibility guidelines; Reglamento de Construcciones CDMX |
-| CL | DS 50/2015 (Ordenanza General Urbanismo y Construcciones); Ley 20.422 |
-| CR | Ley 7600 (Igualdad de Oportunidades para las Personas con Discapacidad) + Reglamento; INTE C90 series |
-| ID | SNI 03-1746-2000; Peraturan Menteri PUPR No. 14/PRT/M/2017 |
-| BD | Bangladesh National Building Code 2020 (BNBC 2020) — Part 3 Chapter 1 accessibility provisions |
-| NG | National Building Code 2006 accessibility provisions; Federal Ministry of Works standards |
-| PH | Batas Pambansa Blg. 344 (BP 344) + Implementing Rules and Regulations; RA 7277 |
-| EG | Egyptian Code for Accessible Design (ECP 301) |
-| KE | Physical Planning Act + accessibility provisions; Public Health Act |
-| TH | Building Control Act + Ministerial Regulation on Disabled Persons' Facilities |
-| CO | NTC 4141 (ICONTEC); NTC 4142; NTC 4143; NTC 4279; NTC 4695; Ley 1618/2013 |
-| AR | IRAM 11600 series; Ley 22.431; Ley 24.314 |
-| PE | Norma A.120 (Accesibilidad Universal en Edificaciones); Ley 29973 |
-| GT | Decreto 135-96 (Ley de Atención a las Personas con Discapacidad) + Reglamento |
-| EC | NTE INEN 2 239; NTE INEN 2 240; NTE INEN 2 241; NTE INEN 2 293; NTE INEN 2 854; Ley Orgánica de Discapacidades 2012 |
-| UY | Ley 18.651 (Protección Integral de Personas con Discapacidad); UNIT 200 series |
-| MA | Code de la Construction (RGAB); Loi 10-03 relative aux personnes handicapées |
-| GH | Ghana Building Regulations 2022 (LI 2465) |
-| TZ | Building (Standards) Regulations — accessibility provisions |
-| ET | Building Proclamation accessibility provisions; ECDD design guidelines |
+| IND | Rights of Persons with Disabilities Act 2016; Harmonised Guidelines and Space Standards 2021 (MoHUA); NBC 2016 Part 12 |
+| ZAF | SANS 10400-S:2011 (Facilities for persons with disabilities); National Building Regulations Part S |
+| MEX | NMX-R-050-SCFI-2006; CONAVI accessibility guidelines; Reglamento de Construcciones CDMX |
+| CHL | DS 50/2015 (Ordenanza General Urbanismo y Construcciones); Ley 20.422 |
+| CRI | Ley 7600 (Igualdad de Oportunidades para las Personas con Discapacidad) + Reglamento; INTE C90 series |
+| IDN | SNI 03-1746-2000; Peraturan Menteri PUPR No. 14/PRT/M/2017 |
+| BGD | Bangladesh National Building Code 2020 (BNBC 2020) — Part 3 Chapter 1 accessibility provisions |
+| NGA | National Building Code 2006 accessibility provisions; Federal Ministry of Works standards |
+| PHL | Batas Pambansa Blg. 344 (BP 344) + Implementing Rules and Regulations; RA 7277 |
+| EGY | Egyptian Code for Accessible Design (ECP 301) |
+| KEN | Physical Planning Act + accessibility provisions; Public Health Act |
+| THA | Building Control Act + Ministerial Regulation on Disabled Persons' Facilities |
+| COL | NTC 4141 (ICONTEC); NTC 4142; NTC 4143; NTC 4279; NTC 4695; Ley 1618/2013 |
+| ARG | IRAM 11600 series; Ley 22.431; Ley 24.314 |
+| PER | Norma A.120 (Accesibilidad Universal en Edificaciones); Ley 29973 |
+| GTM | Decreto 135-96 (Ley de Atención a las Personas con Discapacidad) + Reglamento |
+| ECU | NTE INEN 2 239; NTE INEN 2 240; NTE INEN 2 241; NTE INEN 2 293; NTE INEN 2 854; Ley Orgánica de Discapacidades 2012 |
+| URY | Ley 18.651 (Protección Integral de Personas con Discapacidad); UNIT 200 series |
+| MAR | Code de la Construction (RGAB); Loi 10-03 relative aux personnes handicapées |
+| GHA | Ghana Building Regulations 2022 (LI 2465) |
+| TZA | Building (Standards) Regulations — accessibility provisions |
+| ETH | Building Proclamation accessibility provisions; ECDD design guidelines |
 
 ### Tier 5 beyond-code sources — new jurisdictions
 
 | Jurisdiction | Primary Tier 5 source |
 |---|---|
-| IN | GRIHA accessibility supplement; HUDCO accessible housing guides; NBC 2016 Part 12 commentary |
-| ZA | SABS accessibility design guidance; NDoH Norms and Standards (health facilities) |
-| MX | SEDUVI Mexico City accessible design manual; IMSS accessible facility design |
-| CL | SENADIS Guía de Accesibilidad Universal (2016); Ministerio de Vivienda accessible housing guides |
-| CR | INTECO INTE C90 series; CEPAD guides; UCR research publications |
-| ID | Kemen PUPR universal design companion guidance; DPO Indonesia design advocacy publications |
-| BD | CBR Network Bangladesh housing guidelines; BRAC accessible design resources |
-| NG | JONAPWD design guides; CBR Nigeria network publications |
-| PH | NCDA design standards; Universal Design Center Philippines; AITECH accessible design manuals |
-| EG | NCD Egypt accessible design manual; CAHR research publications |
-| KE | APDK accessible design guides; Kenya Institute of Planners disability inclusion resources |
-| TH | Ministry of Social Development and Human Security design guides; Mahidol University rehabilitation research |
-| CO | ICONTEC NTC series commentary; Fundación Saldarriaga Concha design publications |
-| AR | ANDIS ministerial guidance; IRAM standards commentary |
-| PE | CONADIS Peru design guides; PUCP accessibility research |
-| GT | CONADI accessible design resources; CBR Guatemala publications |
-| EC | CONADIS Ecuador guides; FLACSO Ecuador disability research |
-| UY | PRONADIS accessibility guidance; UDELAR Faculty of Architecture research |
-| MA | INH (Institut National d'Hygiène) accessible facility standards; FNAPH advocacy guides |
-| GH | GFD design advocacy publications; KNUST accessibility research |
-| TZ | CCBRT housing accessibility programme publications; UDSM research |
-| ET | ECDD design and construction guides; AASTU (Addis Ababa Science & Technology University) research |
+| IND | GRIHA accessibility supplement; HUDCO accessible housing guides; NBC 2016 Part 12 commentary |
+| ZAF | SABS accessibility design guidance; NDoH Norms and Standards (health facilities) |
+| MEX | SEDUVI Mexico City accessible design manual; IMSS accessible facility design |
+| CHL | SENADIS Guía de Accesibilidad Universal (2016); Ministerio de Vivienda accessible housing guides |
+| CRI | INTECO INTE C90 series; CEPAD guides; UCR research publications |
+| IDN | Kemen PUPR universal design companion guidance; DPO Indonesia design advocacy publications |
+| BGD | CBR Network Bangladesh housing guidelines; BRAC accessible design resources |
+| NGA | JONAPWD design guides; CBR Nigeria network publications |
+| PHL | NCDA design standards; Universal Design Center Philippines; AITECH accessible design manuals |
+| EGY | NCD Egypt accessible design manual; CAHR research publications |
+| KEN | APDK accessible design guides; Kenya Institute of Planners disability inclusion resources |
+| THA | Ministry of Social Development and Human Security design guides; Mahidol University rehabilitation research |
+| COL | ICONTEC NTC series commentary; Fundación Saldarriaga Concha design publications |
+| ARG | ANDIS ministerial guidance; IRAM standards commentary |
+| PER | CONADIS Peru design guides; PUCP accessibility research |
+| GTM | CONADI accessible design resources; CBR Guatemala publications |
+| ECU | CONADIS Ecuador guides; FLACSO Ecuador disability research |
+| URY | PRONADIS accessibility guidance; UDELAR Faculty of Architecture research |
+| MAR | INH (Institut National d'Hygiène) accessible facility standards; FNAPH advocacy guides |
+| GHA | GFD design advocacy publications; KNUST accessibility research |
+| TZA | CCBRT housing accessibility programme publications; UDSM research |
+| ETH | ECDD design and construction guides; AASTU (Addis Ababa Science & Technology University) research |
 
 ### Additional databases — new jurisdictions
 

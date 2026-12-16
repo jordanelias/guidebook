@@ -18,7 +18,7 @@ GET + SHA before writing. Append or update entries. PUT back. Never overwrite ot
 
 Storage entry:
 ```yaml
-jurisdiction: DE
+jurisdiction: DEU
 standard_cited: "DIN 18040-2:2011"
 current_version: ""
 status: CURRENT|UPDATED|SUPERSEDED|WITHDRAWN

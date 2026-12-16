@@ -8,7 +8,7 @@
 ## Entry format
 
 ```yaml
-jurisdiction: [2-letter code or full name]
+jurisdiction: [ISO 3166-1 alpha-3 code]
 standard_cited: "[Standard identifier and year as cited in guidebook]"
 current_version: "[Current version identifier]"
 status: CURRENT|UPDATED|SUPERSEDED|WITHDRAWN
@@ -42,7 +42,7 @@ source_url: "https://accessible-eu-centre.ec.europa.eu/content-corner/digital-li
 ```
 
 ```yaml
-jurisdiction: "UK"
+jurisdiction: "GBR"
 standard_cited: "BS 8300-1:2018"
 current_version: "BS 8300-1:2018 (current)"
 status: "CURRENT"
@@ -52,7 +52,7 @@ source_url: "https://knowledge.bsigroup.com/products/design-of-an-accessible-and
 ```
 
 ```yaml
-jurisdiction: "UK"
+jurisdiction: "GBR"
 standard_cited: "BS 8300-2:2018"
 current_version: "BS 8300-2:2018 (current)"
 status: "CURRENT"
@@ -62,7 +62,7 @@ source_url: "https://knowledge.bsigroup.com/products/design-of-an-accessible-and
 ```
 
 ```yaml
-jurisdiction: "UK"
+jurisdiction: "GBR"
 standard_cited: "PAS 6463:2022"
 current_version: "PAS 6463:2022 (current)"
 status: "CURRENT"
@@ -72,7 +72,7 @@ source_url: "https://knowledge.bsigroup.com"
 ```
 
 ```yaml
-jurisdiction: "UK"
+jurisdiction: "GBR"
 standard_cited: "Approved Document M (2015/2024 amendment)"
 current_version: "Approved Document M Volume 2 — 2024 amendment (effective 1 October 2024, integrating Approved Document T)"
 status: "UPDATED"
@@ -82,7 +82,7 @@ source_url: "https://www.gov.uk/government/publications/access-to-and-use-of-bui
 ```
 
 ```yaml
-jurisdiction: "DE"
+jurisdiction: "DEU"
 standard_cited: "DIN 18040-1"
 current_version: "DIN 18040-1 (2010/2018 editions) — harmonised revision pending; E DIN 18040-1:2023-02 draft issued; final publication delayed beyond 2024; publication date unconfirmed as of early 2026"
 status: "UPDATED"
@@ -92,7 +92,7 @@ source_url: "https://www.bfb-barrierefrei-bauen.de/din-18040-update"
 ```
 
 ```yaml
-jurisdiction: "DE"
+jurisdiction: "DEU"
 standard_cited: "DIN 18040-2"
 current_version: "DIN 18040-2:2011 — revision pending (E DIN 18040-2:2023-02 draft); same status as Part 1"
 status: "UPDATED"
@@ -102,7 +102,7 @@ source_url: "https://www.bfb-barrierefrei-bauen.de/din-18040-update"
 ```
 
 ```yaml
-jurisdiction: "DE"
+jurisdiction: "DEU"
 standard_cited: "DIN 18040-3"
 current_version: "DIN 18040-3 — revision (E DIN 18040-3:2023-01 draft) described as 'nearly complete'"
 status: "UPDATED"
@@ -112,7 +112,7 @@ source_url: "https://www.bfb-barrierefrei-bauen.de/din-18040-update"
 ```
 
 ```yaml
-jurisdiction: "NL"
+jurisdiction: "NLD"
 standard_cited: "NEN 1814:2001"
 current_version: "NEN 9120:2025 (supersedes NEN 1814:2001)"
 status: "SUPERSEDED"
@@ -122,7 +122,7 @@ source_url: "https://www.nen.nl/en/nen-en-17210-2021-en-279091"
 ```
 
 ```yaml
-jurisdiction: "NL"
+jurisdiction: "NLD"
 standard_cited: "NEN 9120:2025"
 current_version: "NEN 9120:2025 (current — published February 2025)"
 status: "CURRENT"
@@ -132,7 +132,7 @@ source_url: "https://www.nen.nl/en/nen-en-17210-2021-en-279091"
 ```
 
 ```yaml
-jurisdiction: "SE"
+jurisdiction: "SWE"
 standard_cited: "BFS 2024:12"
 current_version: "BFS 2024:12 (current — in force 1 July 2025)"
 status: "CURRENT"
@@ -142,7 +142,7 @@ source_url: "https://www.boverket.se"
 ```
 
 ```yaml
-jurisdiction: "NO"
+jurisdiction: "NOR"
 standard_cited: "TEK17"
 current_version: "TEK17 (current)"
 status: "CURRENT"
@@ -152,7 +152,7 @@ source_url: "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/"
 ```
 
 ```yaml
-jurisdiction: "NO"
+jurisdiction: "NOR"
 standard_cited: "NS 11001-1:2018"
 current_version: "NS 11001-1:2018 (current)"
 status: "CURRENT"
@@ -162,7 +162,7 @@ source_url: "https://www.standard.no"
 ```
 
 ```yaml
-jurisdiction: "NO"
+jurisdiction: "NOR"
 standard_cited: "NS 11001-2:2018"
 current_version: "NS 11001-2:2018 (current)"
 status: "CURRENT"
@@ -172,7 +172,7 @@ source_url: "https://www.standard.no"
 ```
 
 ```yaml
-jurisdiction: "DK"
+jurisdiction: "DNK"
 standard_cited: "BR18"
 current_version: "BR18 (current — ongoing amendments; most recent accessibility-relevant update not identified in this search)"
 status: "CURRENT"
@@ -182,7 +182,7 @@ source_url: "https://bygningsreglementet.dk"
 ```
 
 ```yaml
-jurisdiction: "AU"
+jurisdiction: "AUS"
 standard_cited: "AS 1428.1:2021"
 current_version: "AS 1428.1:2021 (current — NCC 2022 Amendment 2 now references 2021 edition; Premises Standards amended 29 July 2025 to reference 2021 edition)"
 status: "CURRENT"
@@ -192,7 +192,7 @@ source_url: "https://www.abcb.gov.au/news/2025/amended-premises-standards-and-nc
 ```
 
 ```yaml
-jurisdiction: "AU"
+jurisdiction: "AUS"
 standard_cited: "NCC 2022"
 current_version: "NCC 2022 (current; Amendment 2 issued July 2025). NCC 2025 released February 2026 — state adoption dates unconfirmed for most states."
 status: "UPDATED"
@@ -202,7 +202,7 @@ source_url: "https://hia.com.au/national-construction-code-2025"
 ```
 
 ```yaml
-jurisdiction: "CA"
+jurisdiction: "CAN"
 standard_cited: "CSA/ASC B651"
 current_version: "CSA/ASC B651:23 (sixth edition, published 27 January 2023; includes Errata 2023 and Errata 2025)"
 status: "UPDATED"
@@ -212,7 +212,7 @@ source_url: "https://www.csagroup.org/store/product/CSA-ASC%20B651:23/"
 ```
 
 ```yaml
-jurisdiction: "CA"
+jurisdiction: "CAN"
 standard_cited: "CAN/ASC 2.8:2025"
 current_version: "CAN/ASC 2.8:2025 (current — published May 2025)"
 status: "CURRENT"
@@ -222,7 +222,7 @@ source_url: "https://accessible.canada.ca"
 ```
 
 ```yaml
-jurisdiction: "CA"
+jurisdiction: "CAN"
 standard_cited: "RHFAC v4.2"
 current_version: "RHFAC v4.2 (current — released June 2024)"
 status: "CURRENT"
@@ -232,7 +232,7 @@ source_url: "https://www.rickhansen.com"
 ```
 
 ```yaml
-jurisdiction: "US"
+jurisdiction: "USA"
 standard_cited: "ADA Standards for Accessible Design (2010)"
 current_version: "2010 ADA Standards for Accessible Design (current — no revision since 2010)"
 status: "CURRENT"
@@ -242,7 +242,7 @@ source_url: "https://www.ada.gov/law-and-regs/design-standards/"
 ```
 
 ```yaml
-jurisdiction: "US"
+jurisdiction: "USA"
 standard_cited: "ICC A117.1-2017"
 current_version: "ICC A117.1-2017 (current published edition); ICC A117.1-2025 in final ballot — public comment closed Nov 2025; publication expected 2026"
 status: "UPDATED"
@@ -252,7 +252,7 @@ source_url: "https://www.iccsafe.org/icc-asc-a117-1/"
 ```
 
 ```yaml
-jurisdiction: "BR"
+jurisdiction: "BRA"
 standard_cited: "NBR 9050:2020"
 current_version: "ABNT NBR 9050:2020 (current — freely available by TAC agreement with MPF)"
 status: "CURRENT"
@@ -262,7 +262,7 @@ source_url: "https://www.abnt.org.br"
 ```
 
 ```yaml
-jurisdiction: "FI"
+jurisdiction: "FIN"
 standard_cited: "Accessibility Decree 241/2017"
 current_version: "Decree 241/2017 (current)"
 status: "CURRENT"
@@ -284,7 +284,7 @@ source_url: "https://www.ohchr.org/en/instruments-mechanisms/instruments/convent
 
 
 ```yaml
-jurisdiction: "SG"
+jurisdiction: "SGP"
 standard_cited: "BCA Accessibility Code 2019"
 current_version: "BCA Accessibility Code 2025 (effective 1 January 2025)"
 status: "SUPERSEDED"
@@ -294,7 +294,7 @@ source_url: "https://www1.bca.gov.sg/regulatory-info/accessibility/accessibility
 ```
 
 ```yaml
-jurisdiction: "NL"
+jurisdiction: "NLD"
 standard_cited: "NEN 9120:2024"
 current_version: "NEN 9120:2025 (published January 2025)"
 status: "SUPERSEDED"
@@ -304,7 +304,7 @@ source_url: "https://www.nen.nl/nen-9120-2025-nl-334706"
 ```
 
 ```yaml
-jurisdiction: "SE"
+jurisdiction: "SWE"
 standard_cited: "BBR (BFS 2011:6 and amendments)"
 current_version: "BFS 2024:12 — ALM 2 (Boverkets allmänna råd 2024:12) in force from 1 September 2024"
 status: "SUPERSEDED"
@@ -340,7 +340,7 @@ source_url: "https://webstore.iec.ch/publication/32448"
 ```
 
 ```yaml
-jurisdiction: "DE"
+jurisdiction: "DEU"
 standard_cited: "DIN 18041:2016-03"
 current_version: "DIN 18041:2016-03"
 status: "CURRENT"
@@ -350,7 +350,7 @@ source_url: "https://www.din.de/en/getting-involved/standards-committees/nabau/p
 ```
 
 ```yaml
-jurisdiction: "UK"
+jurisdiction: "GBR"
 standard_cited: "BB93:2015"
 current_version: "BB93:2015"
 status: "CURRENT"
@@ -360,7 +360,7 @@ source_url: "https://www.gov.uk/government/publications/bb93-acoustic-design-of-
 ```
 
 ```yaml
-jurisdiction: "US"
+jurisdiction: "USA"
 standard_cited: "ANSI/ASA S12.60-2010/Part 1"
 current_version: "ANSI/ASA S12.60-2010/Part 1 (reaffirmed)"
 status: "CURRENT"
@@ -370,7 +370,7 @@ source_url: "https://acousticalsociety.org/standards/"
 ```
 
 ```yaml
-jurisdiction: "IT"
+jurisdiction: "ITA"
 standard_cited: "UNI 11532-2:2020"
 current_version: "UNI 11532-2:2020"
 status: "CURRENT"
@@ -380,7 +380,7 @@ source_url: "https://www.uni.com/en/"
 ```
 
 ```yaml
-jurisdiction: "NO"
+jurisdiction: "NOR"
 standard_cited: "NS 8175:2019"
 current_version: "NS 8175:2019"
 status: "CURRENT"
@@ -390,7 +390,7 @@ source_url: "https://standard.no/"
 ```
 
 ```yaml
-jurisdiction: "AU"
+jurisdiction: "AUS"
 standard_cited: "AS/NZS 2107:2016"
 current_version: "AS/NZS 2107:2016"
 status: "CURRENT"
@@ -410,7 +410,7 @@ source_url: "https://cie.co.at/publications/cie-system-metrology-optical-radiati
 ```
 
 ```yaml
-jurisdiction: "DE"
+jurisdiction: "DEU"
 standard_cited: "DIN/TS 67600:2022"
 current_version: "DIN/TS 67600:2022"
 status: "CURRENT"
@@ -440,7 +440,7 @@ source_url: "https://www.bsigroup.com/"
 ```
 
 ```yaml
-jurisdiction: "US"
+jurisdiction: "USA"
 standard_cited: "NFPA 72:2022"
 current_version: "NFPA 72:2022"
 status: "CURRENT"
@@ -450,7 +450,7 @@ source_url: "https://www.nfpa.org/codes-and-standards/all-codes-and-standards/li
 ```
 
 ```yaml
-jurisdiction: "FR"
+jurisdiction: "FRA"
 standard_cited: "Arrêté du 20 avril 2017 (ERP)"
 current_version: "Arrêté du 8 décembre 2014 + 2017 amendment"
 status: "CURRENT"
@@ -460,7 +460,7 @@ source_url: "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000029925726"
 ```
 
 ```yaml
-jurisdiction: "JP"
+jurisdiction: "JPN"
 standard_cited: "MLIT Barrier-Free Law 2018–2024"
 current_version: "建築物移動等円滑化誘導基準 (2024 revision)"
 status: "CURRENT"
@@ -470,7 +470,7 @@ source_url: "https://www.mlit.go.jp/jutakukentiku/build/barrier-free.html"
 ```
 
 ```yaml
-jurisdiction: "KR"
+jurisdiction: "KOR"
 standard_cited: "편의증진법 (Act on Convenience Promotion) 2024"
 current_version: "2024 major revision"
 status: "UPDATED"
@@ -480,7 +480,7 @@ source_url: "https://www.law.go.kr/"
 ```
 
 ```yaml
-jurisdiction: "CN"
+jurisdiction: "CHN"
 standard_cited: "GB 50763-2012"
 current_version: "GB 50763-2012"
 status: "CURRENT"
@@ -490,7 +490,7 @@ source_url: "https://www.mohurd.gov.cn/gongkai/fdzdgknr/tzgg/201205/20120514_209
 ```
 
 ```yaml
-jurisdiction: "PT"
+jurisdiction: "PRT"
 standard_cited: "Decreto-Lei 163/2006"
 current_version: "Decreto-Lei 163/2006"
 status: "CURRENT"
@@ -500,7 +500,7 @@ source_url: "https://dre.pt/dre/detalhe/decreto-lei/163-2006-540296"
 ```
 
 ```yaml
-jurisdiction: "IT"
+jurisdiction: "ITA"
 standard_cited: "DM 236/89"
 current_version: "DM 236/89 (1989; under review)"
 status: "CURRENT"
@@ -510,7 +510,7 @@ source_url: "https://www.gazzettaufficiale.it/eli/gu/1989/06/23/145/so/47/sg/pdf
 ```
 
 ```yaml
-jurisdiction: "BR"
+jurisdiction: "BRA"
 standard_cited: "ABNT NBR 9050:2020"
 current_version: "ABNT NBR 9050:2020"
 status: "CURRENT"
@@ -520,7 +520,7 @@ source_url: "https://www.abntcatalogo.com.br/norma.aspx?ID=000000000002500"
 ```
 
 ```yaml
-jurisdiction: "NZ"
+jurisdiction: "NZL"
 standard_cited: "NZS 4121:2001"
 current_version: "NZS 4121:2001 (under revision)"
 status: "CURRENT"
@@ -530,7 +530,7 @@ source_url: "https://www.standards.govt.nz/"
 ```
 
 ```yaml
-jurisdiction: "CH"
+jurisdiction: "CHE"
 standard_cited: "SIA 500:2009"
 current_version: "SIA 500:2009"
 status: "CURRENT"
@@ -540,7 +540,7 @@ source_url: "https://www.sia.ch/de/dienstleistungen/sia-norm/sia-500/"
 ```
 
 ```yaml
-jurisdiction: "IE"
+jurisdiction: "IRL"
 standard_cited: "Part M (Ireland) 2010"
 current_version: "Technical Guidance Document M: Access and Use (2010)"
 status: "CURRENT"
@@ -550,7 +550,7 @@ source_url: "https://www.gov.ie/en/publication/ef0f3-technical-guidance-document
 ```
 
 ```yaml
-jurisdiction: "SG"
+jurisdiction: "SGP"
 standard_cited: "BCA Code on Accessibility 2025"
 current_version: "Code on Accessibility in the Built Environment 2025"
 status: "UPDATED"
@@ -570,7 +570,7 @@ source_url: "https://www.iso.org/standard/66862.html"
 ```
 
 ```yaml
-jurisdiction: "JP"
+jurisdiction: "JPN"
 standard_cited: "JIS T 9251:2001"
 current_version: "JIS T 9251:2001"
 status: "CURRENT"
@@ -580,7 +580,7 @@ source_url: "https://www.jisc.go.jp/"
 ```
 
 ```yaml
-jurisdiction: "DE"
+jurisdiction: "DEU"
 standard_cited: "DIN 32984:2011-10"
 current_version: "DIN 32984:2011-10"
 status: "CURRENT"
@@ -590,7 +590,7 @@ source_url: "https://www.din.de/"
 ```
 
 ```yaml
-jurisdiction: "BR"
+jurisdiction: "BRA"
 standard_cited: "ABNT NBR 16537:2024"
 current_version: "ABNT NBR 16537:2024"
 status: "UPDATED"
@@ -620,7 +620,7 @@ source_url: "https://www.iso.org/standard/39155.html"
 ```
 
 ```yaml
-jurisdiction: "CA"
+jurisdiction: "CAN"
 standard_cited: "CAN/ASC 2.8:2025"
 current_version: "CAN/ASC 2.8:2025"
 status: "CURRENT"
@@ -630,7 +630,7 @@ source_url: "https://accessible.canada.ca/advancing-accessibility-canada/accessi
 ```
 
 ```yaml
-jurisdiction: "AU"
+jurisdiction: "AUS"
 standard_cited: "AS 1428.2:1992"
 current_version: "AS 1428.2:1992"
 status: "CURRENT"
@@ -650,7 +650,7 @@ source_url: "https://www.bsigroup.com/"
 ```
 
 ```yaml
-jurisdiction: "DE"
+jurisdiction: "DEU"
 standard_cited: "DIN 18040-2:2011"
 current_version: "DIN 18040-2:2011 + Draft E 2023"
 status: "UPDATED"
@@ -660,7 +660,7 @@ source_url: "https://www.din.de/en/getting-involved/standards-committees/nabau/p
 ```
 
 ```yaml
-jurisdiction: "FI"
+jurisdiction: "FIN"
 standard_cited: "Maankäyttö- ja rakennuslaki Decree 241/2017 (F1)"
 current_version: "Decree 241/2017"
 status: "CURRENT"
@@ -670,7 +670,7 @@ source_url: "https://www.finlex.fi/fi/laki/alkup/2017/20170241"
 ```
 
 ```yaml
-jurisdiction: "DK"
+jurisdiction: "DNK"
 standard_cited: "BR18"
 current_version: "BR18 (Bygningsreglement 2018)"
 status: "CURRENT"
@@ -680,7 +680,7 @@ source_url: "https://bygningsreglementet.dk/"
 ```
 
 ```yaml
-jurisdiction: "NL"
+jurisdiction: "NLD"
 standard_cited: "NEN 9120:2025"
 current_version: "NEN 9120:2025"
 status: "UPDATED"
@@ -700,7 +700,7 @@ source_url: "https://www.en-standard.eu/"
 ```
 
 ```yaml
-jurisdiction: "UK"
+jurisdiction: "GBR"
 standard_cited: "PAS 6463:2022"
 current_version: "PAS 6463:2022"
 status: "CURRENT"
@@ -730,7 +730,7 @@ source_url: "https://v2.wellcertified.com/"
 ```
 
 ```yaml
-jurisdiction: "ES"
+jurisdiction: "ESP"
 standard_cited: "UNE 41500:2020"
 current_version: "UNE 41500:2020"
 status: "CURRENT"
@@ -740,7 +740,7 @@ source_url: "https://www.une.org/"
 ```
 
 ```yaml
-jurisdiction: "ES"
+jurisdiction: "ESP"
 standard_cited: "CTE DB SUA"
 current_version: "Código Técnico de la Edificación — DB SUA (current)"
 status: "CURRENT"
@@ -770,7 +770,7 @@ source_url: "https://www.ashrae.org/technical-resources/bookstore/52-2"
 ```
 
 ```yaml
-jurisdiction: "US"
+jurisdiction: "USA"
 standard_cited: "FGI Guidelines 2022"
 current_version: "FGI Guidelines for Design and Construction of Hospitals 2022"
 status: "CURRENT"
@@ -820,7 +820,7 @@ source_url: "https://www.iso.org/standard/35900.html"
 ```
 
 ```yaml
-jurisdiction: "CA"
+jurisdiction: "CAN"
 standard_cited: "RHFAC Rating Survey v4.0"
 current_version: "RHFAC Rating Survey v4.0 (2024)"
 status: "UPDATED"
@@ -834,7 +834,7 @@ source_url: "https://www.rickhansen.com/make-change/accessibility-certification-
 <!-- Phase 1A updates + Phase 1B/1C new entries — jurisdiction-tracker 2026-04-23 -->
 
 ```yaml
-jurisdiction: "US"
+jurisdiction: "USA"
 standard_cited: "ICC A117.1-2017"
 current_version: "ICC A117.1-2017 (current published edition); ICC A117.1-2026 in ANSI approval — publication expected late summer/early fall 2026"
 status: "UPDATED"
@@ -844,7 +844,7 @@ source_url: "https://www.iccsafe.org/icc-asc-a117-1/"
 ```
 
 ```yaml
-jurisdiction: "DE"
+jurisdiction: "DEU"
 standard_cited: "DIN 18040-1:2010"
 current_version: "DIN 18040-1:2010 (current; legally binding). E DIN 18040-1:2023-02 draft issued; 570+ objections. Revision NOT published as of April 2026."
 status: "UPDATED"
@@ -864,7 +864,7 @@ source_url: "https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight
 ```
 
 ```yaml
-jurisdiction: "AU"
+jurisdiction: "AUS"
 standard_cited: "NCC 2022"
 current_version: "NCC 2022 Amendment 2 (effective 29 July 2025; aligns with updated Disability Access to Premises Standards). NCC 2025 published preview 1 Feb 2026; adoption from 1 May 2026 varies by jurisdiction."
 status: "UPDATED"
@@ -874,7 +874,7 @@ source_url: "https://www.abcb.gov.au/faq/general-ncc"
 ```
 
 ```yaml
-jurisdiction: "UK"
+jurisdiction: "GBR"
 standard_cited: "Approved Document M (2015/2024 amendment)"
 current_version: "Approved Document M Volume 1 (2015 with 2016 amendments) and Volume 2 (2024 amendment effective 1 Oct 2024). M4(2) still NOT mandatory nationally — remains optional requirement via planning conditions."
 status: "UPDATED"
@@ -884,7 +884,7 @@ source_url: "https://www.planningportal.co.uk/applications/building-control-appl
 ```
 
 ```yaml
-jurisdiction: "BE"
+jurisdiction: "BEL"
 standard_cited: "Flemish Accessibility Regulation (Besluit 5 juni 2009)"
 current_version: "Besluit van de Vlaamse Regering tot vaststelling van een gewestelijke stedenbouwkundige verordening betreffende toegankelijkheid (5 June 2009; effective 1 March 2010; fully in force since Sept 2011). Update concept note approved by Flemish Government 17 Feb 2023."
 status: "CURRENT"
@@ -894,7 +894,7 @@ source_url: "https://www.toegankelijkgebouw.be/Eng/tabid/371/Default.aspx"
 ```
 
 ```yaml
-jurisdiction: "BE"
+jurisdiction: "BEL"
 standard_cited: "Brussels RRU Title IV (Accessibility)"
 current_version: "Règlement Régional d'Urbanisme (RRU) — Title IV: Accessibility of buildings for people with reduced mobility. Brussels-Capital Region."
 status: "CURRENT"
@@ -904,7 +904,7 @@ source_url: "https://www.vlaanderen.be/en/inter/toolbox-design-education/accessi
 ```
 
 ```yaml
-jurisdiction: "BE"
+jurisdiction: "BEL"
 standard_cited: "Walloon Accessibility Decree"
 current_version: "Walloon decree regulating construction works of public spaces and buildings for accessibility. Walloon Accessibility Plan 2022-2024 adopted Jan 2023 (AVIQ + CAWaB collaboration)."
 status: "CURRENT"
@@ -914,7 +914,7 @@ source_url: "https://accessible-eu-centre.ec.europa.eu/content-corner/news/intro
 ```
 
 ```yaml
-jurisdiction: "IN"
+jurisdiction: "IND"
 standard_cited: "MoHUA Harmonised Guidelines 2021"
 current_version: "Harmonised Guidelines and Space Standards for Universal Accessibility in India 2021 (MoHUA). Amended via RPwD (Amendment) Rules 2023, G.S.R. 413(E) dated 05.06.2023."
 status: "CURRENT"
@@ -924,7 +924,7 @@ source_url: "https://depwd.gov.in/en/rpwd-amendment-rules2023-harmonised-guideli
 ```
 
 ```yaml
-jurisdiction: "IN"
+jurisdiction: "IND"
 standard_cited: "National Building Code of India 2016"
 current_version: "National Building Code of India 2016 (BIS — Bureau of Indian Standards). Accessibility provisions in Part 3."
 status: "CURRENT"
@@ -934,7 +934,7 @@ source_url: "https://www.cabefoundation.com/p/resources.html"
 ```
 
 ```yaml
-jurisdiction: "ZA"
+jurisdiction: "ZAF"
 standard_cited: "SANS 10400-S:2011"
 current_version: "SANS 10400-S:2011 — The application of the National Building Regulations Part S: Facilities for persons with disabilities (published April 2011)."
 status: "CURRENT"
@@ -948,7 +948,7 @@ source_url: "https://sans10400.org.za/en/facilities-for-disabled-people/"
 <!-- Phase 1C continued — Tier A jurisdictions (MX, CL, CR, ID, BD, NG, PH, EG) — 2026-04-23 -->
 
 ```yaml
-jurisdiction: "MX"
+jurisdiction: "MEX"
 standard_cited: "NMX-R-050-SCFI-2006"
 current_version: "NMX-R-050-SCFI-2006 (voluntary Mexican standard). NMX-R-050-SCFI-2016 update available via ONNCCE. Federal Acuerdo Jan 2022 mandates accessibility criteria for federal government buildings referencing NMX-R-050."
 status: "CURRENT"
@@ -958,7 +958,7 @@ source_url: "https://onncce.org.mx/?view=article&id=901&catid=84"
 ```
 
 ```yaml
-jurisdiction: "CL"
+jurisdiction: "CHL"
 standard_cited: "DS 50/2015 (OGUC modification)"
 current_version: "Decreto Supremo 50/2015 (published Diario Oficial 4 March 2016). Modified by DS 30/2023 (published May 2023). Implements Ley 20.422 (2010) accessibility requirements in Ordenanza General de Urbanismo y Construcciones (OGUC)."
 status: "UPDATED"
@@ -968,7 +968,7 @@ source_url: "https://www.ciudadaccesible.cl/oguc-ilustrada-accesibilidad/"
 ```
 
 ```yaml
-jurisdiction: "CR"
+jurisdiction: "CRI"
 standard_cited: "Ley 7600 (1996) + Reglamento D 26831"
 current_version: "Ley 7600 Ley de Igualdad de Oportunidades para las Personas con Discapacidad (1996). Reglamento D 26831. Amended by Act 9207 (Feb 2014) aligning definitions with CRPD. INTECO technical standards complement."
 status: "CURRENT"
@@ -978,7 +978,7 @@ source_url: "https://conapdis.go.cr/download/ley-7600-y-su-reglamento/"
 ```
 
 ```yaml
-jurisdiction: "ID"
+jurisdiction: "IDN"
 standard_cited: "Permen PUPR No. 14/PRT/M/2017"
 current_version: "Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat No. 14/PRT/M/2017 — Persyaratan Kemudahan Bangunan Gedung (Building Ease Requirements). Gazetted 21 Aug 2017."
 status: "CURRENT"
@@ -988,7 +988,7 @@ source_url: "https://peraturan.bpk.go.id/Details/104477/permen-pupr-no-14prtm201
 ```
 
 ```yaml
-jurisdiction: "BD"
+jurisdiction: "BGD"
 standard_cited: "Bangladesh National Building Code (BNBC) 2020"
 current_version: "BNBC 2020 — accessibility provisions included. Details of accessibility chapter scope require verification from full text."
 status: "CURRENT"
@@ -998,7 +998,7 @@ source_url: "https://maftabur.weebly.com/uploads/1/0/6/0/10606953/5._bnbc_2020.p
 ```
 
 ```yaml
-jurisdiction: "NG"
+jurisdiction: "NGA"
 standard_cited: "National Building Code 2006 + Disability Act 2018"
 current_version: "National Building Code (NBC) 2006 Section 4.8 (building classification; limited accessibility provisions). Discrimination Against Persons with Disabilities (Prohibition) Act 2018/2019. Person with Disability (Accessibility) Regulations 2023."
 status: "CURRENT"
@@ -1008,7 +1008,7 @@ source_url: "https://disabilityin.org/country/nigeria/"
 ```
 
 ```yaml
-jurisdiction: "PH"
+jurisdiction: "PHL"
 standard_cited: "Batas Pambansa Blg. 344 (BP 344)"
 current_version: "BP 344 Accessibility Law (1982). IRR revised 2024 (2024 Revised Implementing Rules and Regulations). Also: RA 7277 Magna Carta for Persons with Disability (as amended by RA 9442 and RA 10754). PD 1096 National Building Code integrates BP 344 compliance."
 status: "UPDATED"
@@ -1018,7 +1018,7 @@ source_url: "https://ncda.gov.ph/revised-2024-rules-and-regulations-implementing
 ```
 
 ```yaml
-jurisdiction: "EG"
+jurisdiction: "EGY"
 standard_cited: "Egyptian Building Code (accessibility chapter)"
 current_version: "THIN — no standalone accessibility building standard identified. Egyptian Code for Architectural Works includes accessibility provisions but detailed scope not verified from available sources."
 status: "CURRENT"
@@ -1032,7 +1032,7 @@ source_url: ""
 <!-- Phase 1D — Tier B jurisdictions (12 entries) — 2026-04-23 -->
 
 ```yaml
-jurisdiction: "CO"
+jurisdiction: "COL"
 standard_cited: "NTC 6047:2013"
 current_version: "NTC 6047:2013 — Accesibilidad al medio físico. Espacios de servicio al ciudadano en la administración pública. Requisitos. Ratified by ICONTEC 2013-12-11. Also: NTC 4143 (ramps), NTC 4145 (stairs), NTC 4201 (handrails), NTC 4279 (external spaces), NTC 5610 (tactile signage), NTC 6304 (HE accessibility)."
 status: "CURRENT"
@@ -1042,7 +1042,7 @@ source_url: "https://colaboracion.dnp.gov.co/CDT/Programa%20Nacional%20del%20Ser
 ```
 
 ```yaml
-jurisdiction: "AR"
+jurisdiction: "ARG"
 standard_cited: "Ley 24.314 + Decreto 914/97"
 current_version: "Ley 24.314 (1994) modifying Ley 22.431 — Accesibilidad de personas con movilidad reducida. Decreto Reglamentario 914/97. Also: IRAM 111102 series (accessibility standards)."
 status: "CURRENT"
@@ -1052,7 +1052,7 @@ source_url: "https://www.argentina.gob.ar/normativa/nacional/ley-24314-713/texto
 ```
 
 ```yaml
-jurisdiction: "PE"
+jurisdiction: "PER"
 standard_cited: "Norma A.120 (RNE)"
 current_version: "Norma A.120 Accesibilidad Universal en Edificaciones del Reglamento Nacional de Edificaciones (RNE). Updated by DS 011-2006-VIVIENDA and subsequent modifications. Ley 29973 (2012) General Law on Persons with Disabilities."
 status: "CURRENT"
@@ -1062,7 +1062,7 @@ source_url: ""
 ```
 
 ```yaml
-jurisdiction: "GT"
+jurisdiction: "GTM"
 standard_cited: "Reglamento de Construcción (Guatemala City)"
 current_version: "THIN — no standalone national accessibility building standard identified. Decreto 135-96 Ley de Atención a las Personas con Discapacidad provides general framework. Guatemala City Reglamento de Construcción includes some accessibility provisions. CONADI oversees disability policy."
 status: "CURRENT"
@@ -1072,7 +1072,7 @@ source_url: ""
 ```
 
 ```yaml
-jurisdiction: "EC"
+jurisdiction: "ECU"
 standard_cited: "NEC + Ley Orgánica de Discapacidades"
 current_version: "Norma Ecuatoriana de Construcción (NEC). Ley Orgánica de Discapacidades (2012). NTE INEN 2239:2000 (accessibility) and NTE INEN 2247:2000 (ramps and walkways) — national technical standards."
 status: "CURRENT"
@@ -1082,7 +1082,7 @@ source_url: ""
 ```
 
 ```yaml
-jurisdiction: "UY"
+jurisdiction: "URY"
 standard_cited: "Ley 18.651 + UNIT 200"
 current_version: "Ley 18.651 (2010) Protección Integral de Personas con Discapacidad. UNIT 200:2019 — accessible built environment standard (Instituto Uruguayo de Normas Técnicas)."
 status: "CURRENT"
@@ -1092,7 +1092,7 @@ source_url: ""
 ```
 
 ```yaml
-jurisdiction: "KE"
+jurisdiction: "KEN"
 standard_cited: "Kenya Building Code (accessibility provisions)"
 current_version: "THIN — Building Code of Kenya includes accessibility provisions but standalone accessibility standard not identified. Persons with Disabilities Act 2003. Kenya ratified CRPD 2008."
 status: "CURRENT"
@@ -1102,7 +1102,7 @@ source_url: ""
 ```
 
 ```yaml
-jurisdiction: "TH"
+jurisdiction: "THA"
 standard_cited: "Ministerial Regulation on Facilities for Disabled Persons (2005)"
 current_version: "Ministerial Regulation B.E. 2548 (2005) issued under Building Control Act B.E. 2522 (1979). Persons with Disabilities Empowerment Act B.E. 2550 (2007)."
 status: "CURRENT"
@@ -1112,7 +1112,7 @@ source_url: ""
 ```
 
 ```yaml
-jurisdiction: "MA"
+jurisdiction: "MAR"
 standard_cited: "Loi 10-03 relative à l'accessibilité (2003)"
 current_version: "Loi 10-03 relative à l'accessibilité des personnes à mobilité réduite. Implemented by regulatory decrees. Morocco ratified CRPD 2009."
 status: "CURRENT"
@@ -1122,7 +1122,7 @@ source_url: ""
 ```
 
 ```yaml
-jurisdiction: "GH"
+jurisdiction: "GHA"
 standard_cited: "Ghana Building Code (accessibility provisions)"
 current_version: "THIN — Ghana Building Code (Ghana Standards Authority GS 1207:2018) includes accessibility provisions. Persons with Disability Act 715 (2006)."
 status: "CURRENT"
@@ -1132,7 +1132,7 @@ source_url: ""
 ```
 
 ```yaml
-jurisdiction: "TZ"
+jurisdiction: "TZA"
 standard_cited: "No standalone standard identified"
 current_version: "NO-DATA — no standalone accessibility building standard identified. Persons with Disabilities Act 2010. Tanzania ratified CRPD 2009."
 status: "CURRENT"
@@ -1142,7 +1142,7 @@ source_url: ""
 ```
 
 ```yaml
-jurisdiction: "ET"
+jurisdiction: "ETH"
 standard_cited: "Ethiopian Building Proclamation (accessibility provisions)"
 current_version: "THIN — Building Proclamation No. 624/2009 includes general construction requirements. National Plan of Action of Persons with Disabilities 2012-2021. Ethiopia ratified CRPD 2010."
 status: "CURRENT"

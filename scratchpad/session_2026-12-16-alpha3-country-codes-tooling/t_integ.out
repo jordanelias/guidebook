@@ -1,0 +1,83 @@
+
+[A] Foreign key referential integrity
+  [✓] A01: source_slug_links → evidence_sources  (103 examined)
+  [✓] A05: evidence_population_match → evidence_sources  (104 examined)
+  [✓] A14: evidence_population_match.target_population → base_taxonomy_identity  (104 examined)
+  [✓] A07: citation_mining global_ref_id resolves as a ref_id identity  (45 examined)
+  [✓] A09: evidence_sources.superseded_by_ref_id → evidence_sources  (2 examined)
+  [✓] A10: specification_source_links.specification_id → specifications  (38 examined)
+  [✓] A11: specification_source_links.ref_id → evidence_sources  (38 examined)
+  [✓] A12: search_admissions.exec_id → search_executions  (100 examined)
+  [✓] A13: search_admissions.ref_id → evidence_sources  (100 examined)
+
+[B] Enum column validation
+  [✓] B01: verification_status matches the column's own CHECK  (97 examined)
+  [✓] B02: metadata_quality matches the column's own CHECK  (97 examined)
+  [✓] B03: doi_resolution_outcome matches the column's own CHECK  (52 examined)
+  [✓] B04: url_resolution_outcome matches the column's own CHECK  [examined 0 — NOTHING IN SCOPE]
+  [✓] B05: source_type matches the column's own CHECK  (72 examined)
+  [✓] B06: gaps.status matches the column's own CHECK  (440 examined)
+  [✓] S01: a candidate and its admission AGREE on which search (agreement, not truth -- RC1, DR-2026-09-26 2.2f: this compares two typed pointers, not either against the bytes a search actually returned, which is what provenance_artefact_audit.py is for)  (20 examined)
+  [✓] B10: evidence_sources.tier lower bound (>=1, NULL permitted)  (97 examined)
+  [✓] B11: evidence_sources.tier upper bound (<=6, NULL permitted)  (97 examined)
+  [✓] I1: no source is VERIFIED with effort still owed  (89 examined)
+  [✓] I2: a VERIFIED source records at least one attempt  (89 examined)
+  [✓] I3: closure is earned and reasoned  [examined 0 — NOTHING IN SCOPE]
+  [✓] I3b: closure rests on at least two recorded attempts  [examined 0 — NOTHING IN SCOPE]
+  [✓] I4: VERIFIED is reachable only by a method that obtains the artefact  (89 examined)
+  [✓] I4b: method='tool' names the tool that established it  (44 examined)
+  [✓] B07: verification_disposition values  (97 examined)
+  [✓] B08: verification_method values  (92 examined)
+  [✓] B09: verification_closure_reason values  [examined 0 — NOTHING IN SCOPE]
+
+[C] Consistency invariants
+  [✓] C01: VERIFIED rows all have an audit trail (doi/url/pmid or verified_by_tool)  (89 examined)
+  [✓] C02: All DOI rows have doi_resolution_outcome set (pre-pipeline backfill applied)  (34 examined)
+  [✓] C03: COMPLETE rows all have author rows (v_evidence_authors)  (48 examined)
+  [✓] C04: COMPLETE rows: either have doi, or co1-verified, or NO-MATCH on record  (48 examined)
+  [✓] C08: citation_mining_status='mined' ⟺ a non-deferred mining row resolves to it  (97 examined)
+  [✓] C10: no published cell rests on an unretrieved source without a route, or wholly on unverified or grey sources under a circle (OD-99 interim)  [examined 0 — NOTHING IN SCOPE]
+  [✓] C07: value columns hold values, not placeholder states  (479 examined)
+  [✓] C09: a source marked mining-deferred has a deferred mining row  (97 examined)
+
+[D] Duplicate and collision detection
+  [✓] D01: No unexpected duplicate DOIs (known IEC 60118-4 triple excluded)  (34 examined)
+  [✓] D04: No duplicate DOI-less sources (author+year+title collision)  (61 examined)
+  [✓] D05: Every DOI-less source has a computable dedup key  (63 examined)
+
+[E] Schema contract
+  [✓] E01: evidence_sources has all required columns (20 checked)  (20 examined)
+  [✓] E04: data_migrations log non-empty (536 entries)  (536 examined)
+  [✓] E05: Required backfill migrations recorded  (2 examined)
+  [✓] E06: SQLite PRAGMA integrity_check = ok  (1 examined)
+  [✓] E07: PRAGMA foreign_key_check reports no violation  (120 examined)
+
+[G] Evidence chain integrity
+  [✓] G01: evidence_source_authors → evidence_sources (no orphan author rows)  (252 examined)
+  [✓] G02: COMPLETE person-authored sources have ≥1 author row  (38 examined)
+  [✓] G03: ORCID values stored as plain identifier (no URL prefix)  [examined 0 — NOTHING IN SCOPE]
+  [✓] T018-05: every live figure has at least one live lens link (D-0182, held by v_live_lens_links; a retired figure's links are history, migration 158)  (417 examined)
+
+[H] JSON-array ↔ junction parity — RETIRED, see below
+
+[K] Determination attestation
+  [✓] K01: every recorded derivation_sha verifies against its own row  [examined 0 — NOTHING IN SCOPE]
+  [✓] K02: every determination written since migration 077 accounts for every extraction of its parameter  [examined 0 — NOTHING IN SCOPE]
+
+[L] Shadow-store parity
+  [✓] L02: every archived code lead is still in research_code_leads  (185 examined)
+  [✓] L04: sessions/LATEST-RESEARCH gives citation_mining_session a subject  (1 examined)
+
+[M] dbcore.check_values() vocabulary parsing
+  [✓] M01: check_values() never returns a comment fragment as a value  (973 examined)
+  [✓] M02: every hand-writable field named in db.py is a live column  (29 examined)
+  [✓] M03: _AMENDABLE and _CORRECTABLE are disjoint  (29 examined)
+  [✓] M04: evidence_sources hand-writer classification coverage  (96 examined)
+
+======================================================================
+RESULTS: 55/55 checks passed
+
+PASSED HAVING EXAMINED NOTHING (8): B04, I3, I3b, B09, C10, G03, K01, K02
+  Their scope is empty. They are not evidence that the thing they check is true.
+EXAMINED: 5855 subject-inspections across 47 instrumented check(s) of 55
+======================================================================

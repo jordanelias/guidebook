@@ -119,7 +119,7 @@ def page(query, session=S):
     return f"retrieval-log/{session}/{name}"
 
 
-def term(word, jur="FR"):
+def term(word, jur="FRA"):
     """A fresh term with one attested FR form `word` (base route); returns (term_id, form_id)."""
     _n[0] += 1
     out = db.insert_term(None, "saturation fixture concept " + "".join(chr(97 + int(d)) for d in str(_n[0])) + "q",
@@ -134,7 +134,7 @@ def form(tid, word):
     return raw().execute("SELECT max(form_id) FROM term_aliases WHERE term_id = ? AND alias = ?", (tid, word)).fetchone()[0]
 
 
-def alias(tid, word, jur="FR"):
+def alias(tid, word, jur="FRA"):
     db.add_alias(tid, None, "SYNONYM", S, alias=word, language="FR", jurisdiction=jur,
                  source_url="https://example.org/fixture", source_page="2", attestation="other_source")
     return form(tid, word)
@@ -149,7 +149,7 @@ def stage(exec_id, disposition="OUT-OF-SCOPE", locator=None):
     c.commit()
 
 
-def search(words, forms, target=None, jur="FR", found=1, origin="planned", pass_id=None, absence=None,
+def search(words, forms, target=None, jur="FRA", found=1, origin="planned", pass_id=None, absence=None,
            admitted=(), deferred=None, saved=True, staged=True, query=None, session=S, screened=None, art=None,
            gap_id=None):
     """One search whose query names its own stratum or origin (so each stratum has its own query), saving its result
@@ -187,7 +187,7 @@ def adversarial_pass(reviewer, author, subject=S):
     return pid
 
 
-def state(tid, jur="FR", cfg=CFG):
+def state(tid, jur="FRA", cfg=CFG):
     with db.connect(readonly=True) as c:
         return db.unit_state(c, tid, "FR", jur, cfg)
 
@@ -290,7 +290,7 @@ record("U07", "an OUT-OF-SCOPE candidate resets nothing; a new PENDING-VERIFICAT
 tid9, f9 = saturating("dallage eta")
 new_form = alias(tid9, "dallage eta prime")
 reopen = state(tid9)
-other = alias(tid9, "dallage eta suisse", jur="CH")
+other = alias(tid9, "dallage eta suisse", jur="CHE")
 record("U08", "a new required form reopens a saturated unit; a form of another jurisdiction is not required",
        reopen["state"] == "open" and new_form in reopen["unfired"] and other not in state(tid9)["attested_forms_required"],
        reopen)
@@ -400,8 +400,8 @@ record("U13", "the configuration changed changes the result: a longer run_length
 
 tid14, f14 = term("dallage mu")
 record("U14", "an attested form with no search is `unsearched`; a term with no attested form in the unit is "
-       "`no_vocabulary`", state(tid14)["state"] == "unsearched" and state(tid14, jur="BE")["state"] == "no_vocabulary",
-       state(tid14, jur="BE"))
+       "`no_vocabulary`", state(tid14)["state"] == "unsearched" and state(tid14, jur="BEL")["state"] == "no_vocabulary",
+       state(tid14, jur="BEL"))
 
 u = lambda gaps, n, g, role="PRIMARY", j="XX", st="open", a=0: {   # noqa: E731
     "open_gaps": gaps, "counted": n, "research_priority": g, "role": role, "term_id": "T", "language": "L",
@@ -420,7 +420,7 @@ record("K02", "units that can progress come first; vocabulary-less units follow,
        [db.worklist_key(x, groups) for x in want2])
 
 print("vocabulary-less units stop at the cap; formless searches attach by their query")
-tid_n, _ = term("dallage nu", jur="CH")
+tid_n, _ = term("dallage nu", jur="CHE")
 c = raw()
 c.execute("INSERT INTO term_aliases (term_id, alias, language, alias_type, attestation, created_at, created_by_session, "
           "updated_at, updated_by_session) VALUES (?, 'graine nu', 'FR', 'SYNONYM', 'model_seed', ?, ?, ?, ?)",
@@ -489,7 +489,7 @@ gap("GAP-T-SW", "SW")
 g_sw = state(tid_r)
 record("G01", "a tooling gap (SW) on the parameter neither leads the list nor reopens a saturated unit",
        g_sw["open_gaps"] == [] and g_sw["state"] == "saturated", g_sw)
-gap("GAP-T-EG", "EG", jur="FR", language="FR")
+gap("GAP-T-EG", "EG", jur="FRA", language="FR")
 g_eg = state(tid_r)
 search(["dallage rho"], [f_r], "grey", query="dallage rho grey fr")
 g_jur = state(tid_r)
@@ -607,7 +607,7 @@ c = raw()
 pid = c.execute("SELECT parameter_id FROM base_parameters WHERE status = 'active' ORDER BY parameter_id LIMIT 1").fetchone()[0]
 pair = c.execute("SELECT language, jurisdiction FROM v_research_scope ORDER BY language, jurisdiction LIMIT 1").fetchone()
 c.execute("UPDATE lang_jur_map SET scope_status = 'scoped-out' WHERE language = ? AND jurisdiction = ?", tuple(pair))
-c.execute("UPDATE base_jurisdictions SET research_priority = 'P1' WHERE jurisdiction_code IN ('FR', 'DE')")
+c.execute("UPDATE base_jurisdictions SET research_priority = 'P1' WHERE jurisdiction_code IN ('FRA', 'DEU')")
 c.commit()
 wl = db.worklist(pid, config=CFG)
 keys = [(u["language"], u["jurisdiction"]) for u in wl["offered"]]

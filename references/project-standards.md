@@ -10309,3 +10309,69 @@ Readings, each the recorder's and unratified:
 CONDITION: any session designing a navigation or index, a membership table for categories, rooms, typologies or phases, or a render surface's filters.
 ACTION: Build nothing now (the entry above stands: "Eventually"). When taken up: memberships as link tables allowing several per item; three directories as the entry point; filtering and sorting by the four settings in the page's own code, reading the database.
 DATE: 2026-12-15 — owner answers, in session.
+
+
+## Applied 2026-12-16 — country codes renamed to ISO 3166-1 alpha-3 (OD-163)
+
+The recorder's account of what migration `179_country_codes_alpha3.sql` did under the owner's answers of 2026-12-15 ("just use ISO 3166"; "alpha-3", OD-163; "Owner answers 2026-12-15 (sixth)"). **Not the owner's words.** Recorded per `CLAUDE.md` rule 0 and rule 3: the old codes stay readable to a reader of history through this table and the migration's own `_country_code_rename`, one-to-one.
+
+Every `kind = 'country'` code in `base_jurisdictions`, and every `jurisdiction` cell of the other tables that held one, became its ISO 3166-1 alpha-3 code. The map was read from logged payloads, not typed: the UN M49 table (`retrieval-log/session_2026-12-14-lang-jur-map-codes/`) for 49 codes, `UK` through its `GB` row, and the GeoNames country table (`retrieval-log/session_2026-12-16-alpha3-country-codes-tooling/`) for `TW`, which M49 omits; Wikipedia's ISO 3166-1 alpha-3 list, fetched into the same folder, also holds `TWN`. The meta codes `EU`, `UN`, `INT`, `ISO` are unchanged.
+
+- `AR` → `ARG`
+- `AT` → `AUT`
+- `AU` → `AUS`
+- `BD` → `BGD`
+- `BE` → `BEL`
+- `BR` → `BRA`
+- `CA` → `CAN`
+- `CH` → `CHE`
+- `CL` → `CHL`
+- `CN` → `CHN`
+- `CO` → `COL`
+- `CR` → `CRI`
+- `CY` → `CYP`
+- `DE` → `DEU`
+- `DK` → `DNK`
+- `EC` → `ECU`
+- `EG` → `EGY`
+- `ES` → `ESP`
+- `ET` → `ETH`
+- `FI` → `FIN`
+- `FR` → `FRA`
+- `GH` → `GHA`
+- `GT` → `GTM`
+- `HR` → `HRV`
+- `ID` → `IDN`
+- `IE` → `IRL`
+- `IN` → `IND`
+- `IT` → `ITA`
+- `JP` → `JPN`
+- `KE` → `KEN`
+- `KR` → `KOR`
+- `MA` → `MAR`
+- `MX` → `MEX`
+- `NG` → `NGA`
+- `NL` → `NLD`
+- `NO` → `NOR`
+- `NZ` → `NZL`
+- `PE` → `PER`
+- `PH` → `PHL`
+- `PT` → `PRT`
+- `SE` → `SWE`
+- `SG` → `SGP`
+- `TH` → `THA`
+- `TW` → `TWN`
+- `TZ` → `TZA`
+- `UG` → `UGA`
+- `UK` → `GBR`
+- `US` → `USA`
+- `UY` → `URY`
+- `ZA` → `ZAF`
+
+Readings, each the recorder's and unratified:
+1. **The admission pointers moved.** `base_jurisdictions.admission_ref` of the 18 rows that held one pointed to an owner entry that names the old code, and the at-rest check `jurisdiction_db_vocabulary` requires the entry to name the row's code as a whole token. The rows now point here, which names every new code. The owner entries they pointed to are unchanged and still the warrant of the admission: `Owner answer 2026-12-14 (sixth) — the 17 countries are admitted and scoped out (OD-143)`; `Owner statement 2026-12-02 — Taiwan (TW) is added to the base jurisdictions`. The 17 countries were admitted under the first; `TW` under the second.
+2. **`UK, never GB` is superseded**, as the adjudication recorded (`workplan/2026-12-15-jurisdiction-code-convention/ADJUDICATION.md` section 1): the United Kingdom is `GBR`. The ledger entry of 2026-09-18 and `governance/jurisdiction-philosophy.md` section 3.3 are revised to say so.
+3. **An owner table that names the old codes places no new code.** The P1, P2, P3 table of "Owner answer 2026-12-15 (third)" names `US`, `UK` and the rest; `db.py set-research-priority` requires a quoted line naming the code, so it cannot place `USA` on that entry as written. No row holds a `research_priority_ref` today. This is filed as a gap, not patched here.
+CONDITION: any session writing or reading a jurisdiction code, or reading a record that names a country by its two-letter code.
+ACTION: Read an old code through the table above; write the alpha-3 code; the sub-national form, when the first is admitted, is `<alpha-3>-<ISO 3166-2 part>` [ASSUMPTION: the adjudication's, unratified].
+DATE: 2026-12-16 — applied in session `session_2026-12-16-alpha3-country-codes-tooling`.

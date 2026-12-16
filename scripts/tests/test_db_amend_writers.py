@@ -1564,14 +1564,13 @@ try:
     jdv = importlib.util.module_from_spec(_spec)
     _spec.loader.exec_module(jdv)
     DECLARED = getattr(dbcore, "declared_jurisdictions", set)()     # empty on a tree without the registry
-    REJECTED = jdv.rejected_spellings()
     check_jur = getattr(dbcore, "check_jurisdiction", None)
     UNDECLARED = "XX"
-    record("J00", "the fixture code is undeclared and a rejected spelling is parsed",
-           UNDECLARED not in DECLARED and bool(REJECTED), f"rejected={REJECTED}")
-    BAD, GOOD = next(iter(REJECTED.items()))
+    BAD = "UK"          # a country's former two-letter code (migration 179): no row holds it now
+    record("J00", "the fixture code and a country's former two-letter code are undeclared",
+           UNDECLARED not in DECLARED and BAD not in DECLARED, f"declared={sorted(DECLARED)}")
     # A declared code admitted in the same change, so J03 also shows the enum was widened.
-    NEW = next((c for c in ("PT", "FI", "UN", "UG") if c in DECLARED), None)
+    NEW = next((c for c in ("PRT", "FIN", "UN", "UGA") if c in DECLARED), None)
     J_TABLES = ("evidence_sources", "evidence_source_authors")
 
     def jur_of(ref_id):
@@ -1590,15 +1589,16 @@ try:
            and counts(*J_TABLES) == before and jur_of(RJ) == "<no row>",
            f"rc={r.returncode} {r.stderr[-300:]!r} {before} -> {counts(*J_TABLES)}")
     r = add_source(RJ, "--jurisdiction", BAD)
-    record("J02", f"add-source --jurisdiction {BAD} refuses and names {GOOD}",
-           r.returncode == 1 and f"write '{GOOD}'" in r.stderr and jur_of(RJ) == "<no row>",
+    record("J02", f"add-source --jurisdiction {BAD} (the former code) refuses and lists the declared codes",
+           r.returncode == 1 and "not held by base_jurisdictions" in r.stderr and "'GBR'" in r.stderr
+           and jur_of(RJ) == "<no row>",
            f"rc={r.returncode} {r.stderr[-300:]!r}")
-    r = add_source(RJ, "--jurisdiction", NEW.lower() if NEW else "pt")
+    r = add_source(RJ, "--jurisdiction", NEW.lower() if NEW else "prt")
     record("J03", "a case variant of a declared code refuses, naming the declared "
            "spelling (stored codes are compared exactly, so it is not folded)",
            r.returncode == 1 and NEW and f"write '{NEW}'" in r.stderr
            and jur_of(RJ) == "<no row>", f"rc={r.returncode} {r.stderr[-300:]!r}")
-    r = add_source(RJ, "--jurisdiction", NEW or "PT")
+    r = add_source(RJ, "--jurisdiction", NEW or "PRT")
     record("J04", f"add-source --jurisdiction {NEW} (admitted 2026-10-01) is accepted",
            r.returncode == 0 and NEW and jur_of(RJ) == NEW,
            f"rc={r.returncode} {r.stderr[-300:]!r} stored={jur_of(RJ)!r}")
@@ -1625,7 +1625,7 @@ try:
     msg = refusal(db.amend_source, RJ, "jurisdiction", UNDECLARED, "fixture: wrong code", S)
     record("J08", "amend-source --field jurisdiction refuses an undeclared code",
            msg and "base_jurisdictions" in msg and jur_of(RJ) == NEW, f"got {msg!r}")
-    OTHER_NEW = next((c for c in ("FI", "UG", "UN", "PT") if c in DECLARED and c != NEW),
+    OTHER_NEW = next((c for c in ("FIN", "UGA", "UN", "PRT") if c in DECLARED and c != NEW),
                      None)
     out, msg = None, None
     try:
@@ -1640,7 +1640,7 @@ try:
            "vocabulary", msg and "base_jurisdictions" in msg, f"got {msg!r}")
 
     # Mirror, not stricter: every value LIVE in a table the audit gates passes the
-    # writers' refusal, so a real batch writing UK, EU, ISO, INT ... is never blocked by
+    # writers' refusal, so a real batch writing GBR, EU, ISO, INT ... is never blocked by
     # it. Read from the canonical database (read-only), on the audit's own table set.
     canon = sqlite3.connect(f"file:{REPO / 'data' / 'guidebook.db'}?mode=ro", uri=True)
     try:
@@ -3127,7 +3127,7 @@ try:
             amendment meets no other refusal first (the fixture sources are CLOSED, so a
             verification_status demotion would be refused for that instead)."""
             cur = q("SELECT jurisdiction FROM evidence_sources WHERE ref_id=?", ref)[0][0]
-            return refusal(db.amend_source, ref, "jurisdiction", "INT" if cur != "INT" else "US",
+            return refusal(db.amend_source, ref, "jurisdiction", "INT" if cur != "INT" else "USA",
                            "fixture", S, dry_run=True)
 
         msg_vs = source_flip(ref_gov)
@@ -3194,7 +3194,7 @@ try:
         # country shape that no row holds, each paired with a language the map holds (lang_jur_map has no foreign key).
         _fx = sqlite3.connect(DB)
         _lang24 = _fx.execute("SELECT min(language) FROM lang_jur_map").fetchone()[0]
-        for _c in [a + b for a in "QXZ" for b in "ABCDEFGHIJKLMNOPQRSTUVWXYZ" if a + b not in DECL0][:2]:
+        for _c in [a + b + "X" for a in "QXZ" for b in "ABCDEFGHIJKLMNOPQRSTUVWXYZ" if a + b + "X" not in DECL0][:2]:
             _fx.execute("INSERT OR IGNORE INTO lang_jur_map (language, jurisdiction, role) VALUES (?, ?, 'SECONDARY')",
                         (_lang24, _c))
         _fx.commit()
@@ -3233,7 +3233,8 @@ try:
         H_DELEG = "Delegated resolution 2026-11-13 — TASK-FIXTURE T024 names a code"
         H_DUP = "Owner ruling 2026-11-13 — TASK-FIXTURE T024 heading found twice"
         H_SESS = "Session note 2026-11-13 — TASK-FIXTURE T024 names a code"
-        named = " ".join([ADM, OTHER, SUB24, DASHED, META + "-T024", ADM + "-T024", COUNTRY24])
+        TWO24 = "QX"                    # a country-shaped code of two letters: refused, whichever entry names it
+        named = " ".join([ADM, OTHER, SUB24, DASHED, META + "-T024", ADM + "-T024", COUNTRY24, TWO24])
         FIXL = pathlib.Path(TMP) / "ledger-t024.md"
         # Every row the live table already holds with a pointer keeps its heading in the fixture ledger, naming
         # its code, so a real admission never reads as an unanswered pointer (derived, never listed).
@@ -3243,7 +3244,7 @@ try:
             "WHERE admission_ref IS NOT NULL GROUP BY admission_ref"))
         FIXL.write_text(
             f"## {H_OK}\nThe owner admits {ADM}, {SUB24} and {HELD24}, and the fixture codes "
-            f"{DASHED} {META}-T024 {ADM}-T024.\n\n## {H_NONAME}\nNothing about jurisdictions.\n\n"
+            f"{DASHED} {META}-T024 {ADM}-T024 {TWO24}.\n\n## {H_NONAME}\nNothing about jurisdictions.\n\n"
             f"{REAL_ADM}## {H_DELEG}\n{named}\n\n## {H_DUP}\n{named}\n\n## {H_DUP}\n{named}\n\n## {H_SESS}\n{named}\n",
             encoding="utf-8")
         REAL_LEDGER, dbcore.LEDGER_PATH = dbcore.LEDGER_PATH, FIXL
@@ -3275,8 +3276,8 @@ try:
                    "the code (_owner_approval)", refused(verb(ADM, "country", ref=H_SESS), "not an entry"))
             record("T024-07", "refuses a code already held",
                    refused(verb(HELD24, "country", ref=H_OK), "already held"))
-            record("T024-08", "refuses a GB-prefixed code",
-                   refused(verb(BAD, "country"), "GB"))
+            record("T024-08", "refuses a country code that is not three letters (alpha-3)",
+                   refused(verb(TWO24, "country"), "alpha-3"))
             shapes = [ADM.lower(), ADM[0] + " " + ADM[1:], "-", "123", ADM + "-", "-" + ADM,
                       ADM + "-A-B", ADM + "_X", COUNTRY24 + "-"]
             bad = [c for c in shapes if not refused(verb(c, "country"), "must be upper-case")]
@@ -3408,12 +3409,12 @@ try:
                     ADM + "-Q", "sub-national", COUNTRY24),
                 "an empty subdivision": raw_insert(COUNTRY24 + "-", "sub-national", COUNTRY24),
                 "a second dash": raw_insert(COUNTRY24 + "-A-B", "sub-national", COUNTRY24),
-                "a parent on a country": raw_insert(ADM + "P", "country", COUNTRY24),
+                "a parent on a country": raw_insert(ADM[:2] + "P", "country", COUNTRY24),
                 "no parent on a sub-national": raw_insert(COUNTRY24 + "-NP", "sub-national"),
-                "lower case": raw_insert(ADM.lower() + "L", "country"),
-                "a digit first": raw_insert("1" + ADM, "country"),
-                "a space": raw_insert(ADM + " S", "country"),
-                "a GB prefix": raw_insert(BAD + "X", "country"),
+                "lower case": raw_insert((ADM[:2] + "L").lower(), "country"),
+                "a digit first": raw_insert("1" + ADM[:2], "country"),
+                "a space": raw_insert(ADM[:2] + " ", "country"),
+                "a two-letter country": raw_insert(TWO24, "country"),
             }
             missed = [k for k, v in hurt.items() if not (v and "CHECK constraint failed" in v)]
             record("T024-27", "the table's CHECKs refuse each malformed row and accept a well-formed "

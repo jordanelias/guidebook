@@ -83,11 +83,9 @@ The jurisdiction-tracker skill (run once per edition) performs the currency chec
 | SUPERSEDED | Must update citation and check for value changes before publication |
 | WITHDRAWN | Author decision: find replacement standard or remove citation with rationale |
 
-### 3.3 UK convention
+### 3.3 Country codes
 
-The project uses `UK` instead of `GB` (ISO 3166-1 alpha-2) per project convention. This is documented here and enforced by two checks: `validate_jurisdiction.py` over the standards-registry and source YAML, and `scripts/audit/jurisdiction_db_vocabulary.py` over the DATABASE.
-
-*(Corrected 2026-09-18. This sentence previously said "enforced by the validator", singular, and that was false of the database: `validate_jurisdiction.py` globs files and never reads a table, so it passed with 0 errors while 27 rows across five tables held the rejected `GB` code — two of them written the same day. A rule stated at ERROR level with no gate on the data is a rule the corpus can violate silently, and this document asserting enforcement is what made it invisible. The second check closes that, derives its tables from the live schema, and parses the rejected spellings out of the table below rather than carrying its own copy.)*
+A country's code is its ISO 3166-1 alpha-3 code (owner, 2026-12-15: "just use ISO 3166", then "alpha-3", OD-163): `USA`, `GBR`, `KOR`. The table `base_jurisdictions` holds the shape in its own CHECK, and its meta codes (`EU`, `UN`, `INT`, `ISO`) are not countries and keep their own. This replaced the earlier convention of `UK` for the United Kingdom and two-letter codes; the old code of each country, and where the change was recorded, are in the ledger entry "Applied 2026-12-16 — country codes renamed to ISO 3166-1 alpha-3 (OD-163)" (`references/project-standards.md`). It is enforced by two checks: `validate_jurisdiction.py` over the standards-registry and source YAML, and `scripts/audit/jurisdiction_db_vocabulary.py` over the DATABASE, where every value of every `jurisdiction` column must be a code the table holds.
 
 ---
 
@@ -98,7 +96,6 @@ The project uses `UK` instead of `GB` (ISO 3166-1 alpha-2) per project conventio
 | Check | Severity | Description |
 |---|---|---|
 | Valid code | ERROR | Every jurisdiction code resolves to a `base_jurisdictions` row |
-| UK not GB | ERROR | `GB` appearing as a jurisdiction code is rejected; must be `UK` |
 | Standards-registry format | ERROR | Each entry in standards-registry.md has all required fields |
 | Standards-registry status | WARNING | SUPERSEDED entries flagged for author action |
 | BPC jurisdiction coverage | WARNING | BPC files with fewer jurisdiction records than the in-scope set (§1.1) flagged |
@@ -109,7 +106,7 @@ The project uses `UK` instead of `GB` (ISO 3166-1 alpha-2) per project conventio
 Converts jurisdiction data from standards-registry.md YAML entries into validated entity records under `data/jurisdictions/`. Each record:
 
 ```yaml
-jurisdiction: "AU"
+jurisdiction: "AUS"
 standards:
   - standard_cited: "AS 1428.1:2021"
     current_version: "AS 1428.1:2021"

@@ -1,31 +1,23 @@
 #!/usr/bin/env python3
 """scripts/audit/jurisdiction_db_vocabulary.py — jurisdiction codes IN THE DATABASE.
 
-WHY THIS EXISTS. `governance/jurisdiction-philosophy.md` states the UK/GB rule at
-ERROR level -- "GB appearing as a jurisdiction code is rejected; must be UK" -- and
-says on line 116 that it is "enforced by the validator". It was not enforced on the
-database. `validate_jurisdiction.py` globs source YAML and the standards-registry
-markdown; it never reads a table. So it passed with 0 errors over a corpus holding
-27 rows of the rejected code across five tables, two of which were written the same
-day by the session that then found this.
+WHY THIS EXISTS. Every writer once accepted any string as a jurisdiction, and `validate_jurisdiction.py` globs
+source YAML and the standards-registry markdown and never reads a table, so a code no row of `base_jurisdictions`
+held (the rejected `GB`, in 27 rows across five tables, 2026-09-18) passed with 0 errors. This reads the DATABASE:
+every value of every `jurisdiction` column must be a code `base_jurisdictions` holds, and every admission row must
+answer for itself against the ledger.
 
-That is CLAUDE.md failure mode (b) inverted: not prose contradicting the database,
-but prose CLAIMING an enforcement the database never had.
-
-The tables are DERIVED from the live schema, never listed here (rule 8): any table
-with a `jurisdiction` column is in scope the moment it is created. The rejected
-spellings are read from the governance document that rules on them, so this file
-holds no vocabulary of its own.
+The tables are DERIVED from the live schema, never listed here (rule 8): any table with a `jurisdiction` column is
+in scope the moment it is created. The vocabulary is the table; this file holds none of its own. A country's code is
+its ISO 3166-1 alpha-3 code (owner, 2026-12-15, OD-163), held by the table's own CHECK.
 """
 import os
-import re
 import sqlite3
 import sys
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent.parent
 DEFAULT_DB = Path(os.environ.get("GUIDEBOOK_DB_PATH", REPO_ROOT / "data" / "guidebook.db"))
-PHILOSOPHY = REPO_ROOT / "governance" / "jurisdiction-philosophy.md"
 
 # Columns that are named `jurisdiction` but are not one. source_locators.jurisdiction
 # holds free text -- cost figures, percentages, prose -- across most of its populated
@@ -51,34 +43,12 @@ CANDIDATE_TABLES = {"lang_jur_map"}
 # records where an alias is USED, so it reaches places the corpus holds no
 # evidence for. An undeclared value here is a question for the owner -- admit the
 # jurisdiction, or fix a mis-filed value -- and not a reason to block a push on
-# work that did not cause it. The GB rule still FAILS everywhere, because that
-# one is ruled.
+# work that did not cause it.
 REPORT_ONLY = {"term_aliases"}
-
-
-def rejected_spellings() -> dict:
-    """{bad: good} read from the governance table that rules on it, not hardcoded."""
-    out = {}
-    if not PHILOSOPHY.exists():
-        return out
-    for line in PHILOSOPHY.read_text(encoding="utf-8").splitlines():
-        # e.g. "| UK not GB | ERROR | `GB` ... is rejected; must be `UK` |"
-        m = re.search(r"`([A-Z]{2,4})`[^|]*rejected[^|]*must be\s+`([A-Z]{2,4})`", line)
-        if m:
-            out[m.group(1)] = m.group(2)
-    return out
 
 
 def main() -> int:
     conn = sqlite3.connect(f"file:{DEFAULT_DB}?mode=ro", uri=True)
-    bad_map = rejected_spellings()
-    if not bad_map:
-        print("[ERROR] no rejected-spelling rule parsed from "
-              f"{PHILOSOPHY.relative_to(REPO_ROOT)} -- the rule moved or the table "
-              "changed shape. Refusing to pass by finding nothing to check.")
-        print("EXAMINED: 0")
-        return 1
-
     tables = []
     for (t,) in conn.execute(
             "SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%' "
@@ -89,15 +59,6 @@ def main() -> int:
             tables.append(t)
 
     findings, reported, examined = [], [], 0
-    for t in tables:
-        for bad, good in bad_map.items():
-            n = conn.execute(
-                f'SELECT COUNT(*) FROM "{t}" WHERE jurisdiction = ?', (bad,)).fetchone()[0]
-            examined += 1
-            if n:
-                findings.append(f"  {t}.jurisdiction: {n} row(s) hold '{bad}' "
-                                f"-- rejected, must be '{good}'")
-
     # Every corpus value must be a DECLARED code, one a row of base_jurisdictions holds.
     # With no table (a database below the migration that creates base_jurisdictions) dbcore raises a Refusal, and with an
     # empty one there is no vocabulary: either way this check examined no code, which is
@@ -149,7 +110,6 @@ def main() -> int:
             findings.append(f"  base_jurisdictions.{code}: the ledger entry {ref!r} does not name "
                             f"{code!r}")
 
-    print(f"Rejected spellings, read from {PHILOSOPHY.relative_to(REPO_ROOT)}: {bad_map}")
     print(f"Declared codes in base_jurisdictions: {len(declared)}")
     print(f"Tables with a jurisdiction column (derived, {len(EXEMPT)} exempt, "
           f"{len(CANDIDATE_TABLES)} candidate-only): {len(tables)}")
@@ -158,7 +118,7 @@ def main() -> int:
         print("\n".join(reported))
     if findings:
         print("\n".join(findings))
-    print(f"EXAMINED: {examined} (table x rejected-spelling pair, declared value, admission row)")
+    print(f"EXAMINED: {examined} (declared value, admission row)")
     print(f"VERDICT: {'FAIL' if findings else 'PASS'}")
     return 1 if findings else 0
 

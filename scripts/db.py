@@ -2347,7 +2347,7 @@ def main():
     p_rcl = sub.add_parser("add-code-lead",
                            help="Record a code/standard lead (research_code_leads)")
     p_rcl.add_argument("--jurisdiction", required=True,
-                       help="e.g. GB, DE, ISO. NOT NULL: a lead that cannot say where it "
+                       help="e.g. GBR, DEU, ISO. NOT NULL: a lead that cannot say where it "
                             "applies is not retrievable.")
     p_rcl.add_argument("--standard-name", required=True,
                        help="e.g. 'BS 8300-2:2018'. Keyed with --jurisdiction; restating "
@@ -3099,7 +3099,7 @@ def main():
                           help="Admit a jurisdiction code to base_jurisdictions, pointing at the "
                                "ledger entry that records the owner's approval")
     p_aj.add_argument("--code", required=True,
-                      help="upper case; not GB-prefixed (UK is the project's code). A "
+                      help="upper case; a country's code is its ISO 3166-1 alpha-3 code. A "
                            "sub-national code is <parent>-<subdivision>")
     p_aj.add_argument("--kind", required=True,
                       help="a value of base_jurisdictions.kind's own CHECK")
@@ -10333,9 +10333,6 @@ def add_jurisdiction(code: str, kind: str, parent: str, approval_ref: str,
     if not name:
         raise Refusal("add-jurisdiction: --name is required and may not be blank; the owner reads "
                       "English, and a code alone says nothing about which jurisdiction it is.")
-    if code.startswith("GB"):
-        raise Refusal(f"add-jurisdiction: --code {code!r} starts 'GB'; the project writes UK for "
-                      f"the United Kingdom (governance/jurisdiction-philosophy.md section 3.3).")
     if not re.fullmatch(r"[A-Z][A-Z0-9]*(-[A-Z0-9]+)?", code):
         raise Refusal(f"add-jurisdiction: --code {code!r} must be upper-case letters and digits, "
                       f"a letter first, with at most one dash that is followed by a "
@@ -10370,6 +10367,9 @@ def add_jurisdiction(code: str, kind: str, parent: str, approval_ref: str,
             if "-" in code:
                 raise Refusal(f"add-jurisdiction: a dash belongs to a sub-national code only; "
                               f"{code!r} is kind {kind!r}.")
+            if kind == "country" and not re.fullmatch(r"[A-Z]{3}", code):
+                raise Refusal(f"add-jurisdiction: a country's code is its ISO 3166-1 alpha-3 code, "
+                              f"three letters (owner, 2026-12-15, OD-163); {code!r} is not.")
         row = {"jurisdiction_code": code, "kind": kind, "parent_code": parent or None,
                "name_en": name, "admission_ref": approval_ref}
         row.update(dbcore.stamp_for(conn, "base_jurisdictions", session))
