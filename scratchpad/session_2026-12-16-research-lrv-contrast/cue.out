@@ -1,0 +1,17 @@
+alias_provenance_audit                 rc=0 level=blocking
+author_fidelity                        rc=1 level=advisory
+dbcore_selftest                        rc=0 level=advisory
+derived_not_curated_audit              rc=0 level=blocking
+emit_batch_sql_selftest                rc=0 level=advisory
+provenance_artefact_audit              rc=0 level=blocking
+provenance_attribution_audit           rc=0 level=advisory
+research_contract_baseline_ratchet     rc=0 level=blocking
+research_dod                           rc=1 level=advisory
+research_dod_selftest                  rc=0 level=blocking
+research_dod_session                   rc=1 level=blocking
+research_protocol_audit                rc=1 level=advisory
+search_log_completeness                rc=0 level=advisory
+test_search_log_completeness           rc=0 level=advisory
+test_saturation                        rc=0 level=advisory
+test_scan_contract                     rc=1 level=advisory
+test_run_pipeline_refusals             rc=1 level=advisory
