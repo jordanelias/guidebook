@@ -3,6 +3,9 @@
 Proposed 2026-12-23. Nothing here is built. Figures were read that day; re-run the command beside one before relying on it.
 The owner's words this answers: `references/project-standards.md`, "Owner statement 2026-12-23".
 
+**Economics is out** (owner, 2026-12-23: "Ignore all economic findings at this time."). The routine does not search the
+economics topics, records no economic finding, and repairs nothing that exists only to hold one.
+
 ## 1. Where things stand
 
 **The research tools exist; the walk through all topics does not.**
@@ -23,8 +26,9 @@ The owner's words this answers: `references/project-standards.md`, "Owner statem
 
 **Failing now** (run 2026-12-23):
 
-- The research gate over all data (`research_batch_dod.py --all`): two searches carry economic findings in prose and
-  there is one economics row.
+- The research gate over all data (`research_batch_dod.py --all`), on its economics rule only: two searches carry
+  economic findings in prose and there is one economics row. The finding is left alone; the rule is switched off in
+  step 2 so that the gate can pass.
 - Merging two duplicate parameters is refused when either has gaps; two of 238 tests fail on it
   (`scripts/tests/test_scan_contract.py`).
 - The author check over all sessions fails: 7 sources have a stored name or title not found in what was fetched
@@ -38,10 +42,11 @@ The owner's words this answers: `references/project-standards.md`, "Owner statem
 | Work | One item | Count | What it yields |
 |---|---|---|---|
 | **Jurisdiction** | One jurisdiction: its disabled people's organisations and occupational therapy bodies first, then its standards and codes, each read once against every parameter | 26 | Current instruments, their figures, and the local words for each concept, which unlocks the 942 units that have none |
-| **Topic** | One topic in one language: lived experience and co-production, reviews, standards evidence, professional guidance, controlled research | 103 × 14 = 1,442 | Sources, new concepts, new parameters |
+| **Topic** | One topic in one language: lived experience and co-production, reviews, standards evidence, professional guidance, controlled research | 96 × 14 = 1,344 | Sources, new concepts, new parameters |
 | **Parameter** | One parameter in one language and jurisdiction, searched until it stops finding anything new (the rule already built) | 966, growing with each new parameter | A defensible statement that research is exhausted there |
 
 One cycle is: one jurisdiction, then topics in its language or languages, then parameter units that now have words.
+The topic count leaves out the 7 economics topics of the 103.
 Jurisdiction work goes first because it needs no earlier find. No kind of work waits for another to be complete.
 
 **Order of jurisdictions** (the owner's groups, 2026-12-15): first USA, GBR, AUS, CAN, DEU, NOR, SWE, ISO, EU; then
@@ -144,7 +149,7 @@ path and confirm the next step picks it up. Each failure becomes a register row.
 | Step | What | Done when |
 |---|---|---|
 | 1 | Register: two tables, a view, a loader, capture in the five silent scripts, backfill | A known repeated refusal shows one line with its true count |
-| 2 | Repair the failing items in section 1, and write the owner's priority groups into the database (no jurisdiction holds one yet) | The gate and tests pass, so a new failure means something |
+| 2 | Repair the failing items in section 1, switch off the economics rule of the gate, and write the owner's priority groups into the database (no jurisdiction holds one yet) | The gate and tests pass, so a new failure means something |
 | 3 | Queue: add jurisdiction items and topic-by-language items; show sources awaiting judgment, skimmed figures and follow-ups | One command says what is next, for all three kinds of work |
 | 4 | Rehearse every path (section 5) | Each row written is read by the next step |
 | 5 | Three supervised runs started by hand, one of each kind, the jurisdiction one in a language other than English | Run size, time and register contents are known |
@@ -162,7 +167,7 @@ should confirm it with a manually triggered run of the task.
 
 ## 7. Scale
 
-There are 26 jurisdiction items, 1,442 topic items and at least 966 parameter units, and a finished unit needs about
+There are 26 jurisdiction items, 1,344 topic items and at least 966 parameter units, and a finished unit needs about
 eight counted searches at the least. At one unit per run, as in the trials, the whole is well over a thousand runs.
 Runs must therefore carry many items each, and the pace is set by how often pull requests are merged, since only one
 research pull request is open at a time.

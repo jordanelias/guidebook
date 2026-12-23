@@ -10403,3 +10403,19 @@ Readings, each the recorder's and unratified:
 CONDITION: any session planning or running research, meeting a tool failure, or fixing a row by hand.
 ACTION: (1) Log every machinery problem in a register: one row per distinct problem, with each occurrence pointing to its session, the count computed from them. (2) A hand fix is made by an Opus-class instance and logged in a table pointing to the register row. (3) The pipeline is to carry work back as well as forward. Until the register is built, log refusals and hand fixes as the 2026-11-28 and 2026-12-07 entries require.
 DATE: 2026-12-23 — owner instruction (typed words, quoted above).
+
+## Owner statement 2026-12-23 (second) — economic findings are ignored for now
+
+Given in session `session_2026-12-23-research-routine-plan` (https://claude.ai/code/session_01Ub36iPZwcXHwLF5MxvSCQS), while the session was finishing the research-routine plan. Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> "Ignore all economic findings at this time."
+
+Readings, each the recorder's and unratified:
+- [ASSUMPTION: it covers searching the economics topics, recording economic findings, and repairing checks that fail only for want of an economic row; rows already held are left as they are.]
+- [ASSUMPTION: "at this time" makes it a suspension, not a removal; nothing is deleted.]
+
+This suspends, for economic findings only, the research contract's R12 ("Economics -> economics_entries") and the gate rule that enforces it. The contract text and the gate are changed in a tooling pull request, not by this entry.
+
+CONDITION: any session researching, recording or gating an economic finding.
+ACTION: Do not search for, record or repair economic findings until the owner says otherwise.
+DATE: 2026-12-23 — owner instruction (typed words, quoted above).
