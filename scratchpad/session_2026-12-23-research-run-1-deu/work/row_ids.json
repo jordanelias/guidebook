@@ -1,0 +1,798 @@
+{
+"REF-01120|5|1.50|>=|movement space at a workplace for transferring from a wheelchair to a work chair; a square, side length": {
+"id": 459,
+"n": 0,
+"tag": null,
+"tr": 409
+},
+"REF-01120|5|1.50|>=|transfer space from an outdoor to an indoor wheelchair at a wheelchair parking place outside the workroom; the shorter side": {
+"id": 460,
+"n": 1,
+"tag": null,
+"tr": 410
+},
+"REF-01120|5|1.80|>=|transfer space from an outdoor to an indoor wheelchair at a wheelchair parking place outside the workroom; the longer side": {
+"id": 461,
+"n": 2,
+"tag": null,
+"tr": 411
+},
+"REF-01120|5|1.50|>=|movement space at a workplace where equipment and furniture cannot be rolled under; a square, side length": {
+"id": 462,
+"n": 3,
+"tag": null,
+"tr": 412
+},
+"REF-01120|5|1.20|>=|movement space at a workplace where equipment and furniture can be rolled under; the shorter side, in front of the furniture (the drawing adds at least 30 cm rolled under)": {
+"id": 463,
+"n": 4,
+"tag": null,
+"tr": 413
+},
+"REF-01120|5|1.20|>=|width of the movement space at adjoining workplaces with no partition between them, provided the workplace can still be reached": {
+"id": 464,
+"n": 5,
+"tag": null,
+"tr": 414
+},
+"REF-01120|@crush|0.90|>=|safety distance at a workplace approached from the side, to prevent crushing of the whole body": {
+"id": 472,
+"n": 6,
+"tag": null,
+"tr": 422
+},
+"REF-01120|@kneed|30|>=|depth rolled under equipment or furniture at a workplace, overlapping the movement space": {
+"id": 473,
+"n": 7,
+"tag": null,
+"tr": 423
+},
+"REF-01120|@mesh|10|<=|floor grating at a workplace; stated in a note as easing use for people inhibited by looking down through an open grating, not as a limit": {
+"id": 474,
+"n": 8,
+"tag": null,
+"tr": 424
+},
+"REF-01120|@reachh|0.85 to 1.05|between|controls of windows and rooflights": {
+"id": 475,
+"n": 9,
+"tag": null,
+"links": [
+"MOB",
+"d465",
+"LMB",
+"d440"
+],
+"tr": 425
+},
+"REF-01120|4|0.90|>=|aisle beside window controls approached from the side": {
+"id": 465,
+"n": 10,
+"tag": null,
+"tr": 415
+},
+"REF-01120|6|30|<=|opening or closing a hand-operated window or rooflight": {
+"id": 466,
+"n": 11,
+"tag": null,
+"links": [
+"MOB",
+"d450",
+"d465"
+],
+"tr": 416
+},
+"REF-01120|6|5|<=|switches and push buttons of powered windows and rooflights": {
+"id": 467,
+"n": 12,
+"tag": null,
+"tr": 417
+},
+"REF-01120|@gmw|8|=|marking of transparent walls, given as an example": {
+"id": 476,
+"n": 13,
+"tag": null,
+"links": [
+"LPA",
+"d445"
+],
+"tr": 426
+},
+"REF-01120|@gmh|40 to 70|between|marking of transparent walls, visible from the eye height of wheelchair users and people of short stature; given as an example": {
+"id": 477,
+"n": 14,
+"tag": null,
+"links": [
+"LPA",
+"d445"
+],
+"tr": 427
+},
+"REF-01120|5|150|>=|movement space on the side of a hinged door into which it does not open, where a facing wall bounds it (A1.7 (3))": {
+"id": 468,
+"n": 15,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 418
+},
+"REF-01120|5|150|>=|movement spaces in front of a sliding door, where facing walls bound them (A1.7 (4))": {
+"id": 469,
+"n": 16,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 419
+},
+"REF-01120|5|150|>=|movement space on the side into which a hinged door opens; the square's width and depth are both given as this figure": {
+"id": 478,
+"n": 17,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 428
+},
+"REF-01120|5|120|>=|depth of the movement space on the side of a hinged door into which it does not open; its width is at least 150 cm": {
+"id": 479,
+"n": 18,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 429
+},
+"REF-01120|5|120|>=|depth of the movement space on each side of a sliding door": {
+"id": 480,
+"n": 19,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 430
+},
+"REF-01120|@latch|50|>=|beside the handle of a hinged door, both sides of the door": {
+"id": 481,
+"n": 20,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 431
+},
+"REF-01120|@latch|50|>=|beside the handle of a sliding door, both sides of the door and both positions of the handle": {
+"id": 482,
+"n": 21,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 432
+},
+"REF-01120|5|1.30|>=|length of the movement space at every point of the passage through a powered revolving door": {
+"id": 470,
+"n": 22,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 420
+},
+"REF-01120|5|1.00|>=|width of the movement space at every point of the passage through a powered revolving door": {
+"id": 471,
+"n": 23,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 421
+},
+"REF-01120|@reachh|0.85|=|controls of doors and gates (handles, switches, card readers, emergency stops), as the general rule": {
+"id": 483,
+"n": 24,
+"tag": null,
+"links": [
+"MOB",
+"d465",
+"LMB",
+"d440"
+],
+"tr": 433
+},
+"REF-01120|5|1.50|>=|movement space at door controls approached from the front; a square, side length": {
+"id": 484,
+"n": 25,
+"tag": null,
+"tr": 434
+},
+"REF-01120|5|1.20|>=|movement space at door controls approached from the side; the shorter side (the longer is 1.50 m)": {
+"id": 485,
+"n": 26,
+"tag": null,
+"tr": 435
+},
+"REF-01120|@ctrld|2.50|>=|controls of powered hinged doors and gates, on the side into which the door opens": {
+"id": 486,
+"n": 27,
+"tag": null,
+"tr": 436
+},
+"REF-01120|@ctrld|1.50|>=|controls of powered hinged doors and gates, on the side away from the opening leaf": {
+"id": 487,
+"n": 28,
+"tag": null,
+"tr": 437
+},
+"REF-01120|@ctrld|1.50|>=|controls of powered sliding doors approached from the front, both sides": {
+"id": 488,
+"n": 29,
+"tag": null,
+"tr": 438
+},
+"REF-01120|6|5.0|<=|switches and push buttons of doors and gates": {
+"id": 489,
+"n": 30,
+"tag": null,
+"tr": 439
+},
+"REF-01120|6|25|<=|starting to move a hand-operated door or gate, and operating its handle; above this a powered door is to be provided": {
+"id": 490,
+"n": 31,
+"tag": null,
+"links": [
+"MOB",
+"d450",
+"d465"
+],
+"tr": 440
+},
+"REF-01120|@thr|20|<=|lower door stops and thresholds, which are to be avoided and only where technically necessary; the difference to be evened out by a bevel": {
+"id": 491,
+"n": 32,
+"tag": null,
+"links": [
+"d450"
+],
+"tr": 441
+},
+"REF-01120|@thr|4|<=|upright edge left at the foot of the bevel on a door threshold of up to 20 mm (the bevel's angle, 25 degrees, waits on a unit)": {
+"id": 492,
+"n": 33,
+"tag": null,
+"links": [
+"d450"
+],
+"tr": 442
+},
+"REF-01120|9|0.90|>=|clear opening of doors and gates; the text marks it as departing from the general rule ASR A1.7": {
+"id": 493,
+"n": 34,
+"tag": null,
+"tr": 443
+},
+"REF-01120|6|25|<=|opening a powered door or gate by hand when its power fails, also on escape routes": {
+"id": 494,
+"n": 35,
+"tag": null,
+"tr": 444
+},
+"REF-01120|@gmw|8|=|safety marking on door leaves more than three quarters transparent, given as an example": {
+"id": 495,
+"n": 36,
+"tag": null,
+"links": [
+"MOB",
+"d465",
+"LPA",
+"d445"
+],
+"tr": 445
+},
+"REF-01120|@gmh|40 to 70|between|lower safety marking on door leaves more than three quarters transparent, given as an example": {
+"id": 496,
+"n": 37,
+"tag": null,
+"links": [
+"MOB",
+"d465",
+"LPA",
+"d445"
+],
+"tr": 446
+},
+"REF-01120|@gmh|120 to 160|between|upper safety marking on door leaves more than three quarters transparent, given as an example": {
+"id": 497,
+"n": 38,
+"tag": null,
+"links": [
+"MOB",
+"d465",
+"LPA",
+"d445"
+],
+"tr": 447
+},
+"REF-01120|@crush|900|>=|between the rear edges of powered sliding door leaves and fixed parts, where crushing is not otherwise ruled out": {
+"id": 498,
+"n": 39,
+"tag": null,
+"tr": 448
+},
+"REF-01120|@crush|900|>=|behind the leaf of a powered hinged or folding door at its widest opening": {
+"id": 499,
+"n": 40,
+"tag": null,
+"tr": 449
+},
+"REF-01120|@cross|2.5|<=|traffic routes in workplaces used with a rollator or wheelchair": {
+"id": 500,
+"n": 41,
+"tag": null,
+"tr": 450
+},
+"REF-01120|3|6|<=|sloped traffic route in a workplace; the text says a ramp under DIN 18040-1 4.3.8 is a separate structure this rule does not treat": {
+"id": 501,
+"n": 42,
+"tag": null,
+"tr": 451
+},
+"REF-01120|3|3|>|slope of a traffic route above which landings are required; a condition, not a limit": {
+"id": 502,
+"n": 43,
+"tag": "c3",
+"tr": 452
+},
+"REF-01120|12|10|<=|length of a sloped traffic route from which landings are required, where the slope is more than 3 %": {
+"id": 503,
+"n": 44,
+"tag": "r10",
+"tr": 453
+},
+"REF-01120|@landl|1.50|>=|landing on a sloped traffic route longer than 10 m with a slope of more than 3 %": {
+"id": 504,
+"n": 45,
+"tag": "l15",
+"tr": 454
+},
+"REF-01120|@thr|20|<=|thresholds on traffic routes, which must otherwise have none; the difference to be evened out by a bevel": {
+"id": 505,
+"n": 46,
+"tag": null,
+"links": [
+"d450"
+],
+"tr": 455
+},
+"REF-01120|@edge|0.10|>=|side of a sloped traffic route and its landings, as one way to stop rolling off, tipping or falling": {
+"id": 506,
+"n": 47,
+"tag": null,
+"tr": 456
+},
+"REF-01120|4|1.50|>=|traffic route in a workplace where a wheelchair user and another person must pass": {
+"id": 507,
+"n": 48,
+"tag": null,
+"tr": 457
+},
+"REF-01120|4|1.80|>=|traffic route in a workplace where two wheelchair users must pass": {
+"id": 508,
+"n": 49,
+"tag": null,
+"tr": 458
+},
+"REF-01120|4|1.00|>=|traffic route in a workplace that can be seen along as far as the next passing space": {
+"id": 509,
+"n": 50,
+"tag": null,
+"tr": 459
+},
+"REF-01120|5|1.50|>=|passing space on a narrower route for a wheelchair user and another person; a square, side length": {
+"id": 510,
+"n": 51,
+"tag": null,
+"tr": 460
+},
+"REF-01120|5|1.80|>=|passing space on a narrower route for two wheelchair users; a square, side length": {
+"id": 511,
+"n": 52,
+"tag": null,
+"tr": 461
+},
+"REF-01120|4|0.90|>=|aisles to assigned workplaces, maintenance aisles and aisles to equipment used now and then": {
+"id": 512,
+"n": 53,
+"tag": null,
+"tr": 462
+},
+"REF-01120|5|1.50|>=|turning space at a dead-end aisle; the alternative is a reversing distance of at most 3 m": {
+"id": 513,
+"n": 54,
+"tag": null,
+"tr": 463
+},
+"REF-01120|@revers|3|<=|dead-end aisle with no turning space": {
+"id": 514,
+"n": 55,
+"tag": null,
+"tr": 464
+},
+"REF-01120|@randz|0.90|>=|route shared with vehicles in a workplace": {
+"id": 515,
+"n": 56,
+"tag": null,
+"tr": 465
+},
+"REF-01120|@randz|0.50|>=|route for vehicles only, where speed is held to 6 km/h and stepping aside is possible, or the vehicle detects people": {
+"id": 516,
+"n": 57,
+"tag": null,
+"tr": 466
+},
+"REF-01120|11|2.10|>=|space beneath a stair: below this clear height it must be guarded so that nobody can walk under it": {
+"id": 517,
+"n": 58,
+"tag": null,
+"tr": 467
+},
+"REF-01120|11|2.10|>=|space beneath an escalator or moving walk: below this clear height it must be guarded so that nobody can walk under it": {
+"id": 518,
+"n": 59,
+"tag": null,
+"tr": 468
+},
+"REF-01120|@under|2|<=|closed stair steps with sloping risers; undercutting is otherwise not permitted, except on stairs used only as a downward escape route": {
+"id": 519,
+"n": 60,
+"tag": null,
+"tr": 469
+},
+"REF-01120|@hrh|0.80 to 0.90|between|stair handrails on both sides": {
+"id": 520,
+"n": 61,
+"tag": null,
+"tr": 470
+},
+"REF-01120|@hrh|0.65|=|additional stair handrail for people of short stature": {
+"id": 521,
+"n": 62,
+"tag": null,
+"tr": 471
+},
+"REF-01120|@reachh|0.85 to 1.05|between|controls of manual fire call points, wall-mounted or on call columns": {
+"id": 522,
+"n": 63,
+"tag": null,
+"links": [
+"MOB",
+"d465"
+],
+"tr": 472
+},
+"REF-01120|@reachh|0.80 to 1.05|between|fire extinguishing equipment": {
+"id": 523,
+"n": 64,
+"tag": null,
+"links": [
+"LPA",
+"d445"
+],
+"tr": 473
+},
+"REF-01120|4|1.00|>=|escape route used in the direction of escape without meeting anyone": {
+"id": 524,
+"n": 65,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 474
+},
+"REF-01120|4|0.90|>=|local narrowing of an escape route by fittings, equipment or doors (up to 5 people) or by doors (up to 20 people)": {
+"id": 525,
+"n": 66,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 475
+},
+"REF-01120|4|1.50|>=|escape route on which people with disabilities meet others moving the other way": {
+"id": 526,
+"n": 67,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 476
+},
+"REF-01120|@wall|0.26|>|doors on escape routes: wall thickness above which it must be checked that the handle can be reached; a trigger, not a limit": {
+"id": 527,
+"n": 68,
+"tag": null,
+"tr": 477
+},
+"REF-01120|5|150|>=|movement space on the side into which a hinged door on an escape route opens; width and depth are both given as this figure": {
+"id": 528,
+"n": 69,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 478
+},
+"REF-01120|@latch|50|>=|beside the handle of a hinged door on an escape route, both sides of the door": {
+"id": 529,
+"n": 70,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 479
+},
+"REF-01120|@reachh|0.85|<=|controls and unlocking devices of doors on escape routes, for wheelchair users whose hand and arm movement is restricted; other heights allowed in justified single cases": {
+"id": 530,
+"n": 71,
+"tag": null,
+"links": [
+"LMB",
+"d440",
+"d445"
+],
+"tr": 480
+},
+"REF-01120|6|25|<=|controls and unlocking devices of doors on escape routes; otherwise electric unlocking": {
+"id": 531,
+"n": 72,
+"tag": null,
+"links": [
+"LMB",
+"d440",
+"d445"
+],
+"tr": 481
+},
+"REF-01120|@ctrld|2.50|>=|emergency-open button of an electrically unlocked escape door, on the side into which the door opens": {
+"id": 532,
+"n": 73,
+"tag": null,
+"links": [
+"LMB",
+"d440",
+"d445"
+],
+"tr": 482
+},
+"REF-01120|@ctrld|1.50|>=|emergency-open button of an electrically unlocked escape door, on the side away from the opening leaf": {
+"id": 533,
+"n": 74,
+"tag": null,
+"links": [
+"LMB",
+"d440",
+"d445"
+],
+"tr": 483
+},
+"REF-01120|5|1.50|>=|break rooms: transferring from a wheelchair to another seat; a square, side length": {
+"id": 534,
+"n": 75,
+"tag": null,
+"tr": 484
+},
+"REF-01120|5|1.20|>=|break rooms: movement space where furniture can be rolled under; the shorter side (1.50 m x 1.50 m where it cannot)": {
+"id": 535,
+"n": 76,
+"tag": null,
+"tr": 485
+},
+"REF-01120|@reachh|120|<=|break rooms: appliances for warming and cooling food, frontal approach; upper limit of reach": {
+"id": 536,
+"n": 77,
+"tag": null,
+"tr": 486
+},
+"REF-01120|@kneeh|36|>=|break rooms: toe space under an appliance approached from the front (the canteen drawing and text give 35 cm for the same space)": {
+"id": 537,
+"n": 78,
+"tag": null,
+"tr": 487
+},
+"REF-01120|@kneed|15|>=|break rooms: depth of the toe space under an appliance approached from the front": {
+"id": 538,
+"n": 79,
+"tag": null,
+"tr": 488
+},
+"REF-01120|@surfh|80|<=|break rooms: top of a surface a wheelchair user rolls under": {
+"id": 539,
+"n": 80,
+"tag": null,
+"tr": 489
+},
+"REF-01120|@kneeh|67|>=|break rooms: knee space under a surface, over a depth of at least 30 cm from its front edge": {
+"id": 540,
+"n": 81,
+"tag": null,
+"tr": 490
+},
+"REF-01120|@kneeh|35|>=|break rooms: toe space under a surface, at a depth of at least 55 cm from its front edge": {
+"id": 541,
+"n": 82,
+"tag": null,
+"tr": 491
+},
+"REF-01120|@kneed|30|>=|break rooms: depth over which the knee space keeps its full height": {
+"id": 542,
+"n": 83,
+"tag": null,
+"tr": 492
+},
+"REF-01120|@kneed|55|>=|break rooms: whole depth of the space under a surface, at toe height": {
+"id": 543,
+"n": 84,
+"tag": null,
+"tr": 493
+},
+"REF-01120|@breakt|300|<=|break rooms and break areas, on foot, with aids or with transport the employer provides; the source states 5 minutes": {},
+"REF-01120|@reachh|0.85 to 1.05|between|first-aid boxes": {
+"id": 544,
+"n": 86,
+"tag": null,
+"links": [
+"LPA",
+"d445"
+],
+"tr": 494
+},
+"REF-01120|@reachh|0.85 to 1.05|between|controls of emergency reporting devices, wall-mounted or on call columns": {
+"id": 545,
+"n": 87,
+"tag": null,
+"links": [
+"MOB",
+"d465"
+],
+"tr": 495
+},
+"REF-01120|5|1.50|>=|staff accommodation: every room except the porch, for a wheelchair user; a square, side length": {
+"id": 546,
+"n": 88,
+"tag": null,
+"tr": 496
+},
+"REF-01120|5|1.20|>=|staff accommodation: rooms for people who use a walking aid or rollator; a square, side length": {
+"id": 547,
+"n": 89,
+"tag": null,
+"tr": 497
+},
+"REF-01120|5|1.50|>=|canteens: transferring from a wheelchair to another seat; a square, side length": {
+"id": 548,
+"n": 90,
+"tag": null,
+"tr": 498
+},
+"REF-01120|5|1.20|>=|canteens: space for a rollator or walking aid; a square, side length": {
+"id": 549,
+"n": 91,
+"tag": null,
+"tr": 499
+},
+"REF-01120|5|1.20|>=|canteens: movement space where furniture can be rolled under; the shorter side (1.50 m x 1.50 m where it cannot)": {
+"id": 550,
+"n": 92,
+"tag": null,
+"tr": 500
+},
+"REF-01120|@reachh|40 to 120|between|canteens: reach from a wheelchair; also applied to people of short stature (item 3)": {
+"id": 551,
+"n": 93,
+"tag": null,
+"links": [
+"LPA",
+"d445"
+],
+"tr": 501
+},
+"REF-01120|@reachh|85|=|canteens: the best reach height from a wheelchair, within the range of 40 to 120 cm; also applied to people of short stature (item 3)": {
+"id": 552,
+"n": 94,
+"tag": null,
+"links": [
+"LPA",
+"d445"
+],
+"tr": 502
+},
+"REF-01120|@kneeh|35|>=|canteens: toe space under a counter or appliance approached from the front; also applied to people of short stature (item 3)": {
+"id": 553,
+"n": 95,
+"tag": null,
+"tr": 503
+},
+"REF-01120|@kneed|15|>=|canteens: depth of the toe space under a counter or appliance approached from the front": {
+"id": 554,
+"n": 96,
+"tag": null,
+"tr": 504
+},
+"REF-01120|@reachd|40|<=|canteens: reach from a wheelchair, frontal or side approach; also applied to people of short stature (item 3)": {
+"id": 555,
+"n": 97,
+"tag": null,
+"links": [
+"LPA",
+"d445"
+],
+"tr": 505
+},
+"REF-01120|4|80|>=|canteens: way to cutlery, self-service counter, tray return and food warming, for people who use a rollator or walking aid": {
+"id": 556,
+"n": 98,
+"tag": null,
+"links": [
+"d450"
+],
+"tr": 506
+},
+"REF-01120|5|1.20|>=|canteens: additional space where a rollator or walking-aid user must turn; a square, side length": {
+"id": 557,
+"n": 99,
+"tag": null,
+"links": [
+"d450"
+],
+"tr": 507
+},
+"REF-01120|4|90|>=|canteens: way to cutlery, self-service counter, tray return and food warming, for wheelchair users": {
+"id": 558,
+"n": 100,
+"tag": null,
+"tr": 508
+},
+"REF-01120|5|1.50|>=|canteens: additional space where a wheelchair user must turn; a square, side length": {
+"id": 559,
+"n": 101,
+"tag": null,
+"tr": 509
+},
+"REF-01120|@reachw|80|<=|canteens: kettle, microwave and the like on a work surface, wheelchair user approaching from the front": {
+"id": 560,
+"n": 102,
+"tag": null,
+"tr": 510
+},
+"REF-01120|@reachd|40|<=|canteens: kettle, microwave and the like on a work surface, wheelchair user approaching from the front": {
+"id": 561,
+"n": 103,
+"tag": null,
+"tr": 511
+},
+"REF-01120|@surfh|80|<=|canteens: top of a surface a wheelchair user rolls under": {
+"id": 562,
+"n": 104,
+"tag": null,
+"tr": 512
+},
+"REF-01120|@kneeh|67|>=|canteens: knee space under a surface, over a depth of at least 30 cm from its front edge; toe space is at least 35 cm high to a depth of 55 cm": {
+"id": 563,
+"n": 105,
+"tag": null,
+"tr": 513
+},
+"REF-01120|@kneed|55|>=|canteens: whole depth of the space under a surface, at toe height": {
+"id": 564,
+"n": 106,
+"tag": null,
+"tr": 514
+},
+"REF-01120|@kneeh|35|>=|canteens: toe space under a surface, at a depth of at least 55 cm from its front edge": {
+"id": 565,
+"n": 107,
+"tag": null,
+"tr": 515
+}
+}
