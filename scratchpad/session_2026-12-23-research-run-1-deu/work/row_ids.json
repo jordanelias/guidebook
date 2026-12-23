@@ -1,22 +1,4 @@
 {
-"REF-01120|5|1.50|>=|movement space at a workplace for transferring from a wheelchair to a work chair; a square, side length": {
-"id": 459,
-"n": 0,
-"tag": null,
-"tr": 409
-},
-"REF-01120|5|1.50|>=|transfer space from an outdoor to an indoor wheelchair at a wheelchair parking place outside the workroom; the shorter side": {
-"id": 460,
-"n": 1,
-"tag": null,
-"tr": 410
-},
-"REF-01120|5|1.80|>=|transfer space from an outdoor to an indoor wheelchair at a wheelchair parking place outside the workroom; the longer side": {
-"id": 461,
-"n": 2,
-"tag": null,
-"tr": 411
-},
 "REF-01120|5|1.50|>=|movement space at a workplace where equipment and furniture cannot be rolled under; a square, side length": {
 "id": 462,
 "n": 3,
@@ -28,12 +10,6 @@
 "n": 4,
 "tag": null,
 "tr": 413
-},
-"REF-01120|5|1.20|>=|width of the movement space at adjoining workplaces with no partition between them, provided the workplace can still be reached": {
-"id": 464,
-"n": 5,
-"tag": null,
-"tr": 414
 },
 "REF-01120|@crush|0.90|>=|safety distance at a workplace approached from the side, to prevent crushing of the whole body": {
 "id": 472,
@@ -108,51 +84,6 @@
 ],
 "tr": 427
 },
-"REF-01120|5|150|>=|movement space on the side of a hinged door into which it does not open, where a facing wall bounds it (A1.7 (3))": {
-"id": 468,
-"n": 15,
-"tag": null,
-"links": [
-"d465"
-],
-"tr": 418
-},
-"REF-01120|5|150|>=|movement spaces in front of a sliding door, where facing walls bound them (A1.7 (4))": {
-"id": 469,
-"n": 16,
-"tag": null,
-"links": [
-"d465"
-],
-"tr": 419
-},
-"REF-01120|5|150|>=|movement space on the side into which a hinged door opens; the square's width and depth are both given as this figure": {
-"id": 478,
-"n": 17,
-"tag": null,
-"links": [
-"d465"
-],
-"tr": 428
-},
-"REF-01120|5|120|>=|depth of the movement space on the side of a hinged door into which it does not open; its width is at least 150 cm": {
-"id": 479,
-"n": 18,
-"tag": null,
-"links": [
-"d465"
-],
-"tr": 429
-},
-"REF-01120|5|120|>=|depth of the movement space on each side of a sliding door": {
-"id": 480,
-"n": 19,
-"tag": null,
-"links": [
-"d465"
-],
-"tr": 430
-},
 "REF-01120|@latch|50|>=|beside the handle of a hinged door, both sides of the door": {
 "id": 481,
 "n": 20,
@@ -171,24 +102,6 @@
 ],
 "tr": 432
 },
-"REF-01120|5|1.30|>=|length of the movement space at every point of the passage through a powered revolving door": {
-"id": 470,
-"n": 22,
-"tag": null,
-"links": [
-"d465"
-],
-"tr": 420
-},
-"REF-01120|5|1.00|>=|width of the movement space at every point of the passage through a powered revolving door": {
-"id": 471,
-"n": 23,
-"tag": null,
-"links": [
-"d465"
-],
-"tr": 421
-},
 "REF-01120|@reachh|0.85|=|controls of doors and gates (handles, switches, card readers, emergency stops), as the general rule": {
 "id": 483,
 "n": 24,
@@ -200,18 +113,6 @@
 "d440"
 ],
 "tr": 433
-},
-"REF-01120|5|1.50|>=|movement space at door controls approached from the front; a square, side length": {
-"id": 484,
-"n": 25,
-"tag": null,
-"tr": 434
-},
-"REF-01120|5|1.20|>=|movement space at door controls approached from the side; the shorter side (the longer is 1.50 m)": {
-"id": 485,
-"n": 26,
-"tag": null,
-"tr": 435
 },
 "REF-01120|@ctrld|2.50|>=|controls of powered hinged doors and gates, on the side into which the door opens": {
 "id": 486,
@@ -389,18 +290,6 @@
 "tag": null,
 "tr": 459
 },
-"REF-01120|5|1.50|>=|passing space on a narrower route for a wheelchair user and another person; a square, side length": {
-"id": 510,
-"n": 51,
-"tag": null,
-"tr": 460
-},
-"REF-01120|5|1.80|>=|passing space on a narrower route for two wheelchair users; a square, side length": {
-"id": 511,
-"n": 52,
-"tag": null,
-"tr": 461
-},
 "REF-01120|4|0.90|>=|aisles to assigned workplaces, maintenance aisles and aisles to equipment used now and then": {
 "id": 512,
 "n": 53,
@@ -508,21 +397,6 @@
 ],
 "tr": 476
 },
-"REF-01120|@wall|0.26|>|doors on escape routes: wall thickness above which it must be checked that the handle can be reached; a trigger, not a limit": {
-"id": 527,
-"n": 68,
-"tag": null,
-"tr": 477
-},
-"REF-01120|5|150|>=|movement space on the side into which a hinged door on an escape route opens; width and depth are both given as this figure": {
-"id": 528,
-"n": 69,
-"tag": null,
-"links": [
-"d465"
-],
-"tr": 478
-},
 "REF-01120|@latch|50|>=|beside the handle of a hinged door on an escape route, both sides of the door": {
 "id": 529,
 "n": 70,
@@ -575,12 +449,6 @@
 "d445"
 ],
 "tr": 483
-},
-"REF-01120|5|1.50|>=|break rooms: transferring from a wheelchair to another seat; a square, side length": {
-"id": 534,
-"n": 75,
-"tag": null,
-"tr": 484
 },
 "REF-01120|5|1.20|>=|break rooms: movement space where furniture can be rolled under; the shorter side (1.50 m x 1.50 m where it cannot)": {
 "id": 535,
@@ -656,30 +524,6 @@
 "d465"
 ],
 "tr": 495
-},
-"REF-01120|5|1.50|>=|staff accommodation: every room except the porch, for a wheelchair user; a square, side length": {
-"id": 546,
-"n": 88,
-"tag": null,
-"tr": 496
-},
-"REF-01120|5|1.20|>=|staff accommodation: rooms for people who use a walking aid or rollator; a square, side length": {
-"id": 547,
-"n": 89,
-"tag": null,
-"tr": 497
-},
-"REF-01120|5|1.50|>=|canteens: transferring from a wheelchair to another seat; a square, side length": {
-"id": 548,
-"n": 90,
-"tag": null,
-"tr": 498
-},
-"REF-01120|5|1.20|>=|canteens: space for a rollator or walking aid; a square, side length": {
-"id": 549,
-"n": 91,
-"tag": null,
-"tr": 499
 },
 "REF-01120|5|1.20|>=|canteens: movement space where furniture can be rolled under; the shorter side (1.50 m x 1.50 m where it cannot)": {
 "id": 550,
@@ -1031,41 +875,17 @@
 "tag": null,
 "tr": 547
 },
-"REF-01119|@rw|45|>=|partition between the office of a hard-of-hearing employee and its neighbours, as weighted apparent sound reduction index; more where needed, because the person may unknowingly speak louder": {
-"id": 612,
-"n": 139,
-"tag": null,
-"tr": 562
-},
-"REF-01119|@rw|42|>=|partition between the office of a hard-of-hearing employee and its neighbours, as weighted apparent sound reduction index; the lesser alternative to 45 dB": {
-"id": 613,
-"n": 140,
-"tag": null,
-"tr": 563
-},
 "REF-01119|14|35|<=|sound pressure level from building services in the office of a hard-of-hearing employee, A-weighted; the page prints L p ≤ 35 dB(A), and its text layer drops the sign": {
 "id": 598,
 "n": 142,
 "tag": null,
 "tr": 548
 },
-"REF-01119|7|0.35|=|single office of about 50 cubic metres for a hard-of-hearing employee; target value calculated with the equation of DIN 18041, and the text asks for as short a time as possible": {
-"id": 614,
-"n": 142,
-"tag": null,
-"tr": 564
-},
 "REF-01119|7|so kurz wie möglich|None|office of a hard-of-hearing employee; the reason given is the poor time resolution of the impaired ear": {
 "id": 599,
 "n": 144,
 "tag": "dir7",
 "tr": 549
-},
-"REF-01119|7|0,8 (0,32 lg V/m³ - 0,17) s|None|office of a hard-of-hearing employee: ceiling on the mean reverberation time as a function of room volume V; the page prints the sign for at most, and its text layer drops it": {
-"id": 600,
-"n": 145,
-"tag": null,
-"tr": 550
 },
 "REF-01119|@absh|0.8 to 2.0|between|wall absorption placed at the mouth and ear level of seated and standing people; about": {
 "id": 601,
@@ -1144,12 +964,6 @@
 "n": 157,
 "tag": null,
 "tr": 569
-},
-"REF-01121|14|60|>|level at which an app or noise light warns a class that it is too loud; the handbook takes it from Reichel 2018 in its literature part, not from the autistic respondents; a trigger, not a limit for the room": {
-"id": 609,
-"n": 159,
-"tag": null,
-"tr": 559
 },
 "REF-01121|@rw|schallisolierte Fenster|None|classrooms, against noise from outside; no value is given": {
 "id": 620,
@@ -1321,5 +1135,257 @@
 "d465"
 ],
 "tr": 612
+},
+"REF-01120|@move|1.50|>=|movement space at a workplace for transferring from a wheelchair to a work chair; a square, side length": {
+"id": 646,
+"n": 0,
+"tag": null,
+"tr": 613
+},
+"REF-01120|@move|1.50|>=|transfer space from an outdoor to an indoor wheelchair at a wheelchair parking place outside the workroom; the shorter side": {
+"id": 647,
+"n": 1,
+"tag": null,
+"tr": 614
+},
+"REF-01120|@move|1.80|>=|transfer space from an outdoor to an indoor wheelchair at a wheelchair parking place outside the workroom; the longer side": {
+"id": 648,
+"n": 2,
+"tag": null,
+"tr": 615
+},
+"REF-01120|@move|1.20|>=|width of the movement space at adjoining workplaces with no partition between them, provided the workplace can still be reached": {
+"id": 649,
+"n": 5,
+"tag": null,
+"tr": 616
+},
+"REF-01120|@move|150|>=|movement space on the side of a hinged door into which it does not open, where a facing wall bounds it (A1.7 (3))": {
+"id": 650,
+"n": 15,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 617
+},
+"REF-01120|@move|150|>=|movement spaces in front of a sliding door, where facing walls bound them (A1.7 (4))": {
+"id": 651,
+"n": 16,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 618
+},
+"REF-01120|@move|150|>=|movement space on the side into which a hinged door opens; the square's width and depth are both given as this figure": {
+"id": 652,
+"n": 17,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 619
+},
+"REF-01120|@move|120|>=|depth of the movement space on the side of a hinged door into which it does not open; its width is at least 150 cm": {
+"id": 653,
+"n": 18,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 620
+},
+"REF-01120|@move|120|>=|depth of the movement space on each side of a sliding door": {
+"id": 654,
+"n": 19,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 621
+},
+"REF-01120|@move|1.30|>=|length of the movement space at every point of the passage through a powered revolving door": {
+"id": 655,
+"n": 22,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 622
+},
+"REF-01120|@move|1.00|>=|width of the movement space at every point of the passage through a powered revolving door": {
+"id": 656,
+"n": 23,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 623
+},
+"REF-01120|@move|1.50|>=|movement space at door controls approached from the front; a square, side length": {
+"id": 657,
+"n": 25,
+"tag": null,
+"tr": 624
+},
+"REF-01120|@move|1.20|>=|movement space at door controls approached from the side; the shorter side (the longer is 1.50 m)": {
+"id": 658,
+"n": 26,
+"tag": null,
+"tr": 625
+},
+"REF-01120|@move|1.50|>=|passing space on a narrower route for a wheelchair user and another person; a square, side length": {
+"id": 659,
+"n": 51,
+"tag": null,
+"tr": 626
+},
+"REF-01120|@move|1.80|>=|passing space on a narrower route for two wheelchair users; a square, side length": {
+"id": 660,
+"n": 52,
+"tag": null,
+"tr": 627
+},
+"REF-01120|@wall|größer als 0,26 m|None|doors on escape routes: wall thickness above which it must be checked that the handle can be reached; a trigger, not a limit": {
+"id": 661,
+"n": 68,
+"tag": null,
+"tr": 628
+},
+"REF-01120|@move|150|>=|movement space on the side into which a hinged door on an escape route opens; width and depth are both given as this figure": {
+"id": 662,
+"n": 69,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 629
+},
+"REF-01120|@move|1.50|>=|break rooms: transferring from a wheelchair to another seat; a square, side length": {
+"id": 663,
+"n": 75,
+"tag": null,
+"tr": 630
+},
+"REF-01120|@move|1.50|>=|staff accommodation: every room except the porch, for a wheelchair user; a square, side length": {
+"id": 664,
+"n": 87,
+"tag": null,
+"tr": 631
+},
+"REF-01120|@move|1.20|>=|staff accommodation: rooms for people who use a walking aid or rollator; a square, side length": {
+"id": 665,
+"n": 88,
+"tag": null,
+"tr": 632
+},
+"REF-01120|@move|1.50|>=|canteens: transferring from a wheelchair to another seat; a square, side length": {
+"id": 666,
+"n": 89,
+"tag": null,
+"tr": 633
+},
+"REF-01120|@move|1.20|>=|canteens: space for a rollator or walking aid; a square, side length": {
+"id": 667,
+"n": 90,
+"tag": null,
+"tr": 634
+},
+"REF-01119|@rw|45|>=|partition between the office of a hard-of-hearing employee and its neighbours, as weighted apparent sound reduction index; more where needed, because the person may unknowingly speak louder": {
+"id": 668,
+"n": 139,
+"tag": null,
+"tr": 635
+},
+"REF-01119|@rw|42|>=|partition between the office of a hard-of-hearing employee and its neighbours, as weighted apparent sound reduction index; the lesser alternative to 45 dB": {
+"id": 669,
+"n": 140,
+"tag": null,
+"tr": 636
+},
+"REF-01119|7|0.35|=|single office of about 50 cubic metres for a hard-of-hearing employee; target value calculated with the equation of DIN 18041, and the text asks for as short a time as possible": {
+"id": 670,
+"n": 142,
+"tag": null,
+"tr": 637
+},
+"REF-01119|7|0,8 (0,32 lg V/m³ - 0,17) s|None|office of a hard-of-hearing employee: ceiling on the mean reverberation time as a function of room volume V; the page prints the sign for at most, and its text layer drops it": {
+"id": 671,
+"n": 144,
+"tag": null,
+"tr": 638
+},
+"REF-01120|@kneed|30|>=|break rooms: depth rolled under furniture, overlapping the movement space": {
+"id": 672,
+"n": 184,
+"tag": null,
+"tr": 639
+},
+"REF-01120|@kneed|30|>=|canteens: depth rolled under furniture, overlapping the movement space": {
+"id": 673,
+"n": 185,
+"tag": null,
+"tr": 640
+},
+"REF-01120|@reachh|0.85|=|emergency-open button of a door on an escape route, where the door has electric unlocking because the force limits cannot be kept": {
+"id": 674,
+"n": 186,
+"tag": null,
+"tr": 641
+},
+"REF-01119|V:TERM-049|keine geschlossenen Schränke, sondern offene Regale für die Akten vorsehen|None|office of a hard-of-hearing employee where files take up the walls that would carry absorbent material; perforated cupboard fronts with absorbent filling are the alternative": {
+"id": 675,
+"n": 187,
+"tag": null,
+"tr": 642
+},
+"REF-01119|V:floorc|dass die auf harten Böden häufigen Störgeräusche auf Teppich nicht oder nur sehr stark vermindert entstehen|None|office of a hard-of-hearing employee; the guide says carpet absorbs less sound than is commonly thought": {
+"id": 676,
+"n": 188,
+"tag": null,
+"tr": 643
+},
+"REF-01119|V:visitsig|Eine Blitzleuchte kann man mit einem Bewegungsmelder (oder einer Kontakt-Fußmatte) koppeln|None|office of a hard-of-hearing employee, for people entering; flash lamps for calls and faxes are named too": {
+"id": 677,
+"n": 189,
+"tag": null,
+"tr": 644
+},
+"REF-01119|V:TERM-150|dass er näher am Fenster liegt, als alle anderen Sitzplätze|None|meeting room, for lipreading by natural daylight; elsewhere the guide asks for a round or oval table and the back to the window": {
+"id": 678,
+"n": 190,
+"tag": null,
+"tr": 645
+},
+"REF-01119|V:quietside|ein anderer – der Lärmquelle abgewandter – Raum|None|office building exposed to outside noise": {
+"id": 679,
+"n": 191,
+"tag": null,
+"tr": 646
+},
+"REF-01119|V:quietside|keine Türen in den Trennwänden zu Nachbarräumen|None|office of a hard-of-hearing employee": {
+"id": 680,
+"n": 192,
+"tag": null,
+"tr": 647
+},
+"REF-01121|V:daylight|natürliches Licht unter Umständen als zu hell empfunden|None|classrooms; stands against the wish of other respondents for natural light where possible": {
+"id": 681,
+"n": 193,
+"tag": null,
+"tr": 648
+},
+"REF-01121|V:lightchange|den starken Wechsel unterschiedlicher Lichtverhältnisse als belastend|None|schools; said by some respondents, where others object to brightness itself": {
+"id": 682,
+"n": 194,
+"tag": null,
+"tr": 649
+},
+"REF-01121|V:daylight|sowohl gegen zu helles als auch gegen diffuses Licht|None|schools; said of light in general, natural and artificial, so that indirect or diffuse light does not suit every respondent": {
+"id": 683,
+"n": 195,
+"tag": null,
+"tr": 650
 }
 }

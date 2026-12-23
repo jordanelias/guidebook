@@ -47,6 +47,7 @@ for i, (ref, tgt, typ, val, unit, comp, quote, setting, who, en, ex) in enumerat
         a += (["--identity", idn] if idn else []) + [y for z in icf for y in ("--icf", z)] + [y for z in ex["needs"] for y in ("--needs", z)]
         if who[0] == "aut": a += ["--lens-basis", "heading", "--lens-basis-text", "Vorschläge von Autist:innen"]
         else: a += ["--lens-basis", "named_in_text", "--lens-basis-text", bt]
+        if "echo" in ex: a += ["--echo-of", ex["echo"]]
         if "rel" in ex:
             r, l, kd, st, q = ex["rel"]; a += ["--relation", r, "--to-label", l, "--to-kind", kd, "--stated", st, "--quote", q]
         else: a += ["--relation", "none"]
@@ -64,6 +65,9 @@ for i, (ref, tgt, typ, val, unit, comp, quote, setting, who, en, ex) in enumerat
             if err: fails.append((i, "LINK " + code, err[:400])); continue
             d.setdefault("links", []).append(code); json.dump(done, open(P, "w"), ensure_ascii=False, indent=0)
     if "tr" not in d:
+        # a refiled row keeps the English a second instance already passed for the same German
+        q = sqlite3.connect(f"file:{DB}?mode=ro", uri=True).execute("select t.translated_text from translations t join source_value_extractions x on x.extraction_id=t.source_row_key where t.source_table='source_value_extractions' and t.source_column='claim_text' and t.status='reviewed' and x.claim_text=? order by t.translation_id desc", (quote,)).fetchone()
+        en = q[0] if q else en
         out, err = db("record-translation", "--source-table", "source_value_extractions", "--source-column", "claim_text", "--source-row-id", str(d["id"]), "--target-language", "EN", "--stage", "judgment", "--text", en, "--translator-kind", "model", "--translator-name", "claude-opus-5-6")
         if err: fails.append((i, "TR", err[:500])); continue
         d["tr"] = out.get("translation_id"); json.dump(done, open(P, "w"), ensure_ascii=False, indent=0)

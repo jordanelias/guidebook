@@ -1,0 +1,62 @@
+[
+ {
+  "translation_id": 639,
+  "verdict": "reviewed",
+  "reason": "caption has furnishings only, no 'equipment', as printed on page 22; drawing shows ≥30 cm under the furniture"
+ },
+ {
+  "translation_id": 640,
+  "verdict": "reviewed",
+  "reason": "caption and ≥30 cm match the canteen drawing on page 27"
+ },
+ {
+  "translation_id": 641,
+  "verdict": "reviewed",
+  "reason": "'must'; height 0.85 m, at least 2.50 m before the door, 1.50 m opposite; emergency-open, not emergency-stop"
+ },
+ {
+  "translation_id": 642,
+  "verdict": "reviewed",
+  "reason": "'sollte man' as one should; open shelves for, closed cupboards against"
+ },
+ {
+  "translation_id": 643,
+  "verdict": "reviewed",
+  "reason": "both outcomes kept: noises do not arise, or only much reduced; hard floor against carpet"
+ },
+ {
+  "translation_id": 644,
+  "verdict": "reviewed",
+  "reason": "'kann' as can; motion sensor or contact floor mat; signals people entering"
+ },
+ {
+  "translation_id": 645,
+  "verdict": "reviewed",
+  "reason": "'should'; nearer the window than all other seats; good-hearing and hard-of-hearing groups not swapped; Absehen is lipreading"
+ },
+ {
+  "translation_id": 646,
+  "verdict": "reviewed",
+  "reason": "'should' governs both checking and choosing; 'ggf.' as where appropriate; room faces away from the noise"
+ },
+ {
+  "translation_id": 647,
+  "verdict": "reviewed",
+  "reason": "'should'; only the corridor door; no doors in the partitions to neighbouring rooms"
+ },
+ {
+  "translation_id": 648,
+  "verdict": "reviewed",
+  "reason": "'unter Umständen' as in some circumstances; 'should accordingly be avoided'; direct sunlight only"
+ },
+ {
+  "translation_id": 649,
+  "verdict": "reviewed",
+  "reason": "the change between lighting conditions, not brightness, is the strain; the wish to avoid it kept"
+ },
+ {
+  "translation_id": 650,
+  "verdict": "reviewed",
+  "reason": "'manche' as some respondents; both objections, too bright and diffuse, kept"
+ }
+]

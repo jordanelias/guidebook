@@ -192,4 +192,14 @@ T = [
   dict(definition="How a surface that must be touched, such as a seat or handle, feels to the hand or skin.", domain="sensory", decline="No figure is stated.", why="Touch as comfort or aversion; TERM-069 is touch as information.")),
  ("maske", C, "K.O.-Muster", "S. 63 (Barriere 9)", "K.O.-Muster als Barriere für einige Autist:innen festgestellt", "EX", "@pattern", "NARROWER"),
  ("kabsp", C, "Autistic SPACE", "S. 131 (7.2)", "Das „Autistic SPACE“-Konzept ist ein Ansatz", "NO", "The name of a framework by other authors (Doherty et al. 2023), which the handbook uses to order its barriers; it names no quantity or provision.", None),
+ # ---- added after the independent critic
+ ("move", A, "freie Bewegungsfläche", "Anhang A1.7 (3)", "eine freie Bewegungsfläche sowie eine seitliche", "NEW-P", "movement space",
+  dict(definition="Clear floor space in which a person, with the mobility aid they use, transfers to a seat, operates or passes a door, or meets another person, as its length or its width.", domain="circulation", kind="length", kq="ist eine Bewegungsfläche von mindestens 1,50 m x 1,50 m erforderlich", kc="Anhang A1.2 (5)",
+       distinct=["TERM-003", "TERM-113", "TERM-142"], why="The rule uses the phrase for spaces to transfer, to open a door and to pass, and speaks of turning (Wendemöglichkeit) apart. TERM-003 is the space for a turn on the spot, TERM-113 the clearance beside a door handle, TERM-142 space beyond the usual allowance.")),
+ ("lightchange", C, "Wechsel unterschiedlicher Lichtverhältnisse", "S. 125 (Barriere 24)", "den starken Wechsel unterschiedlicher Lichtverhältnisse als belastend", "NEW-V", "change between lighting conditions",
+  dict(definition="Difference in brightness or kind of light met in passing from one place or moment to another.", domain="lighting", decline="No figure is stated.", why="Some respondents object to the change and not to the brightness; no held term names it.")),
+ ("visitsig", D, "Blitzleuchte", "S. 14", "Eine Blitzleuchte kann", "NEW-V", "visual signal of a visitor or call",
+  dict(definition="A light that shows a person that someone is entering, at the door or calling.", domain="communication", decline="An element, not a quantity; no figure is stated.", distinct=["TERM-013"], why="TERM-013 is the visual alarm for fire; this signal is for everyday information.")),
+ ("quietside", D, "der Lärmquelle abgewandter", "S. 9", "ein anderer – der Lärmquelle abgewandter – Raum", "NEW-V", "room position away from noise",
+  dict(definition="Where a room lies and which rooms it opens to, chosen so that less noise reaches it.", domain="acoustic", decline="A layout decision, not a quantity.", distinct=["TERM-145", "TERM-148"], why="The guide asks for another room or for no connecting door, not for a better wall or vent.")),
 ]

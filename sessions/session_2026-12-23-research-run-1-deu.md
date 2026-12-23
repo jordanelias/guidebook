@@ -16,13 +16,23 @@ A research session: rows only, no code, schema or check changes. Scope and metho
 
 - **ASR V3a.2 is filed at T5, not T6.** The rule says an employer who keeps to it may assume the workplace ordinance is met and may choose
   another solution of equal safety, so it is guidance with legal effect, not itself the ordinance.
-- **Movement spaces share one parameter.** Turning, transfer, passing and door-side movement spaces all went to the parameter "turning
-  circle", because the held German forms put `Bewegungsfläche` there. Each row's setting says which space it is. A determination must
-  read the settings before it picks a value.
-- **Autistic proposals carry no figure.** The handbook's two numbers that touch a room (60 dB, 3300 kelvin) come from other authors. The
-  first is a reported finding; the second waits on a unit.
-- **Two conflicts are proposed, not settled:** contrast for people with a visual impairment against calm colour for autistic people, and
-  short reverberation for hard-of-hearing people against audible room cues for blind people.
+- **Movement space is a parameter of its own.** Spaces to transfer, to open a door or to pass were first filed under "turning circle",
+  as earlier sessions had done. The critic objected and they were refiled. Spaces that the rule or its drawing shows as turning stayed.
+  Earlier sessions' rows still mix the two; a gap says so.
+- **Autistic proposals carry no figure.** The handbook's numbers (60 dB, 3300 kelvin, 3 kHz) come from other authors. The first is an
+  example of a warning level and was withdrawn; the other two wait on a unit.
+- **One conflict is proposed, not settled:** short reverberation for hard-of-hearing people against audible room cues for blind people.
+  A second one, contrast against calm colour for autistic people, was withdrawn: the handbook speaks there of coloured text, not of building
+  surfaces.
+- **The direction "wider is better" for door width is an inference.** The rule states only a least width.
+
+## The independent critic
+
+One critic read the first migration's rows against the German. It sustained seventeen objections; all were repaired in the second
+migration or in this record, and none was disputed. The chief ones: the two just named; German words recorded as synonyms of English terms
+they are wider than; three pages of drawings not looked at before the workplace rule was called read whole; DIN's figures counted as the
+hard-of-hearing association's own; and statements missed, among them that autistic respondents disagree with one another about light. The
+findings and what was done with each are in `adversarial_findings`. The repairs were not reviewed again; the next run's critic takes them.
 
 ## What was not done, and why
 
@@ -30,9 +40,12 @@ A research session: rows only, no code, schema or check changes. Scope and metho
   2010 edition, and its figures were not extracted further in this run. Filed as a gap at the highest priority.
 - The hard-of-hearing association's own building guide could not be retrieved from its site, a university copy or the Internet Archive.
 - DIN 18041, DIN 32975, DIN 32984 and DIN 4109 are sold and were not retrieved. The model building code was located and not retrieved.
-- Nothing from the occupational therapy association or from Deaf signers' own organisation was found; both are gaps, not absences.
+- Nothing on building from the occupational therapy association or from Deaf signers' own organisation was found; both are gaps, not
+  proven absences.
 - No determination was computed and no page rendered. Economics was not searched or recorded.
-- No cell was fixed by hand, so there is no `spot-repairs.jsonl`.
+- What no tool could correct was corrected by hand by an Opus subagent, one line per cell in `spot-repairs.jsonl`: labels of handbook
+  clauses, types of German word forms, two search records' fields, and editions and an ISBN.
+- Statements of position (Stellungnahmen) of the Deutscher Gehörlosen-Bund were listed but their PDFs were not opened.
 
 ## Returns to an earlier stage
 
@@ -42,7 +55,7 @@ A research session: rows only, no code, schema or check changes. Scope and metho
 
 ## Next for Germany
 
-The federal guide "Barrierefreies Bauen 2.0" (BBSR, December 2025, free) first; then the Enthinderungsselbsthilfe text; then the 2027
+The federal guide "Barrierefreies Bauen 2.0" (BBSR, as of May 2025 by its own page, free) first; then the Enthinderungsselbsthilfe text; then the 2027
 edition of DIN 18040-1 when it can be had.
 
 ## Where the counts are

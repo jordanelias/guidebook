@@ -2721,5 +2721,131 @@
 "quantity_kind_quote": "muss eine Unterfahrbarkeit von mindestens 35 cm Höhe und 15 cm Tiefe gegeben sein",
 "dry_run": false
 }
+},
+"move": {
+"obs": {
+"observation_id": 327,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-168",
+"canonical_en": "movement space",
+"adjudication_id": 324,
+"from_surface_form": "freie Bewegungsfläche",
+"from_ref_id": "REF-01120",
+"form_id": 2509,
+"form": "freie Bewegungsfläche",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"param": {
+"parameter_id": 48,
+"term_id": "TERM-168",
+"canonical_en": "movement space",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 324,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.baua.de/DE/Angebote/Regelwerk/ASR/pdf/ASR-V3a-2.pdf?__blob=publicationFile",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "Anhang A1.2 (5)",
+"quantity_kind_ref_id": "REF-01120",
+"quantity_kind_quote": "ist eine Bewegungsfläche von mindestens 1,50 m x 1,50 m erforderlich",
+"dry_run": false
+}
+},
+"lightchange": {
+"obs": {
+"observation_id": 329,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-170",
+"canonical_en": "change between lighting conditions",
+"adjudication_id": 326,
+"from_surface_form": "Wechsel unterschiedlicher Lichtverhältnisse",
+"from_ref_id": "REF-01121",
+"form_id": 2511,
+"form": "Wechsel unterschiedlicher Lichtverhältnisse",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-170",
+"canonical_en": "change between lighting conditions",
+"declined": true,
+"reason": "No figure is stated.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"visitsig": {
+"obs": {
+"observation_id": 328,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-169",
+"canonical_en": "visual signal of a visitor or call",
+"adjudication_id": 325,
+"from_surface_form": "Blitzleuchte",
+"from_ref_id": "REF-01119",
+"form_id": 2510,
+"form": "Blitzleuchte",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [
+{
+"term_id": "TERM-013",
+"form_id": 190
+}
+],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-169",
+"canonical_en": "visual signal of a visitor or call",
+"declined": true,
+"reason": "An element, not a quantity; no figure is stated.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"quietside": {
+"obs": {
+"observation_id": 330,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-171",
+"canonical_en": "room position away from noise",
+"adjudication_id": 327,
+"from_surface_form": "der Lärmquelle abgewandter",
+"from_ref_id": "REF-01119",
+"form_id": 2512,
+"form": "der Lärmquelle abgewandter",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-171",
+"canonical_en": "room position away from noise",
+"declined": true,
+"reason": "A layout decision, not a quantity.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
 }
 }
