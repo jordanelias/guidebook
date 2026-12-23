@@ -10434,3 +10434,17 @@ Readings, each the recorder's and unratified:
 CONDITION: any session starting, ordering or scheduling a research run.
 ACTION: Three runs started by hand, then daily; cover once before deepening.
 DATE: 2026-12-23 — owner instruction (typed words, quoted above).
+
+## Owner instruction 2026-12-23 (fourth) — do the fixes and merges in order, then spawn the next sessions
+
+Given in session `session_2026-12-23-research-routine-plan` (https://claude.ai/code/session_01Ub36iPZwcXHwLF5MxvSCQS), after research run 1 (pull request #283) finished. Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> "Execute the required fixes and merge steps across the sessions in order in methodical and careful fashion then spawn new sessions accordingly"
+
+Readings, each the recorder's and unratified:
+- [ASSUMPTION: this session may merge the pull requests of this sequence after checking them: #282, #283, the repair pull requests and those of research runs 2 and 3. It does not reach the daily scheduled runs.]
+- [ASSUMPTION: "required fixes" are the plan's steps 1 and 2 (register; failing checks, economics rule, priority groups) and the faults run 1 met that would recur. Steps 3 and 4 come before the daily schedule.]
+
+CONDITION: the session carrying out this sequence.
+ACTION: Repair, merge, then start the next research session; one database-changing session at a time.
+DATE: 2026-12-23 — owner instruction (typed words, quoted above).
