@@ -1,0 +1,175 @@
+{
+"s1": {
+"exec_id": 379,
+"slug": "neurodivergent-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 0,
+"dry_run": false
+},
+"s2": {
+"exec_id": 380,
+"slug": "ot-built-environment-interface",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 0,
+"dry_run": false
+},
+"s3": {
+"exec_id": 381,
+"slug": "jurisdiction-matrix-accessibility-standards",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 0,
+"dry_run": false
+},
+"s4": {
+"exec_id": 382,
+"slug": "neurodivergent-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 0,
+"dry_run": false
+},
+"m1": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"m2": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"l1": {
+"ref_id": "REF-01122",
+"dry_run": false
+},
+"l3": {
+"ref_id": "REF-01123",
+"dry_run": false
+},
+"l4": {
+"ref_id": "REF-01124",
+"dry_run": false
+},
+"l5": {
+"ref_id": "REF-01125",
+"dry_run": false
+},
+"a1": {
+"candidate_id": "244",
+"dry_run": false
+},
+"a1r": {
+"candidate_id": 244,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01121",
+"suggested_slug": "neurodivergent-built-environment"
+},
+"a2": {
+"candidate_id": "245",
+"dry_run": false
+},
+"a2r": {
+"candidate_id": 245,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01119",
+"suggested_slug": "deaf-acoustic-built-environment"
+},
+"a3": {
+"candidate_id": "246",
+"dry_run": false
+},
+"a3r": {
+"candidate_id": 246,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01120",
+"suggested_slug": "jurisdiction-matrix-accessibility-standards"
+},
+"c1": {
+"candidate_id": "247",
+"dry_run": false
+},
+"c2": {
+"candidate_id": "248",
+"dry_run": false
+},
+"c3": {
+"candidate_id": "249",
+"dry_run": false
+},
+"c4": {
+"candidate_id": "250",
+"dry_run": false
+},
+"c5": {
+"candidate_id": "251",
+"dry_run": false
+},
+"c6": {
+"candidate_id": "252",
+"dry_run": false
+},
+"c7": {
+"candidate_id": "253",
+"dry_run": false
+},
+"c8": {
+"candidate_id": "254",
+"dry_run": false
+},
+"c9": {
+"candidate_id": "255",
+"dry_run": false
+},
+"a1l": {
+"exec_id": 378,
+"ref_id": "REF-01121",
+"changed": true,
+"edge_added": true,
+"candidates": [
+244
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"a2l": {
+"exec_id": 364,
+"ref_id": "REF-01119",
+"changed": true,
+"edge_added": true,
+"candidates": [
+245
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"a3l": {
+"exec_id": 374,
+"ref_id": "REF-01120",
+"changed": true,
+"edge_added": true,
+"candidates": [
+246
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+}
+}

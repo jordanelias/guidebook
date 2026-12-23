@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "started": "2026-12-23T06:01:06",
+    "role": "other",
+    "bytes": 2022000,
+    "agent_id_prefix": "ae57c4df",
+    "file": "2026-12-23T06-01-06_other_ae57c4df.jsonl"
+  }
+]

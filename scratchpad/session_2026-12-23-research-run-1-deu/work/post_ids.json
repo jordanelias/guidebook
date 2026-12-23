@@ -1,0 +1,362 @@
+{
+"cond r10": {
+"relation_id": 92,
+"from_extraction_id": 503,
+"relation": "condition_on",
+"dry_run": false
+},
+"cond l15 slope": {
+"relation_id": 93,
+"from_extraction_id": 504,
+"relation": "condition_on",
+"dry_run": false
+},
+"pm A MOB": {
+"match_id": "session_2026-12-23-resea-REF-01120-MOB",
+"dry_run": false
+},
+"pm A BLIND": {
+"match_id": "session_2026-12-23-resea-REF-01120-BLIND",
+"dry_run": false
+},
+"pm A LPA": {
+"match_id": "session_2026-12-23-resea-REF-01120-LPA",
+"dry_run": false
+},
+"pm A LMB": {
+"match_id": "session_2026-12-23-resea-REF-01120-LMB",
+"dry_run": false
+},
+"pm A DEAF": {
+"match_id": "session_2026-12-23-resea-REF-01120-DEAF",
+"dry_run": false
+},
+"pm A AUT": {
+"match_id": "session_2026-12-23-resea-REF-01120-AUT",
+"dry_run": false
+},
+"pm A MH": {
+"match_id": "session_2026-12-23-resea-REF-01120-MH",
+"dry_run": false
+},
+"pm A ID": {
+"match_id": "session_2026-12-23-resea-REF-01120-ID",
+"dry_run": false
+},
+"pm D": {
+"match_id": "session_2026-12-23-resea-REF-01119-DEAF",
+"dry_run": false
+},
+"pm C": {
+"match_id": "session_2026-12-23-resea-REF-01121-AUT",
+"dry_run": false
+},
+"slug REF-01121 neurodivergent-built-environment": {
+"ref_id": "REF-01121",
+"slug": "neurodivergent-built-environment",
+"local_ref_id": "1",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Autistic respondents' proposals on noise, light, pattern, smell, vibration, floors and places to withdraw to.",
+"dry_run": false
+},
+"slug REF-01121 school-environment-autism": {
+"ref_id": "REF-01121",
+"slug": "school-environment-autism",
+"local_ref_id": "1",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "The whole handbook concerns barriers for autistic pupils in inclusive schools and how the school building and rooms can lower them.",
+"dry_run": false
+},
+"slug REF-01121 sensory-relief-space-design": {
+"ref_id": "REF-01121",
+"slug": "sensory-relief-space-design",
+"local_ref_id": "1",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Quiet rooms and calmed zones: that they exist, that pupils may use them, and that they be free of vibration.",
+"dry_run": false
+},
+"slug REF-01119 deaf-acoustic-built-environment": {
+"ref_id": "REF-01119",
+"slug": "deaf-acoustic-built-environment",
+"local_ref_id": "1",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Sound insulation, building-services noise, reverberation and absorption for offices of hard-of-hearing employees.",
+"dry_run": false
+},
+"slug REF-01119 assistive-listening-systems": {
+"ref_id": "REF-01119",
+"slug": "assistive-listening-systems",
+"local_ref_id": "1",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Inductive or FM hearing system at the preferred seat of a hard-of-hearing person in a meeting room.",
+"dry_run": false
+},
+"slug REF-01119 visual-alerting-and-wayfinding-light": {
+"ref_id": "REF-01119",
+"slug": "visual-alerting-and-wayfinding-light",
+"local_ref_id": "1",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Optical alarm in every room where a person with a hearing impairment may be alone, and flash signals for calls and visitors.",
+"dry_run": false
+},
+"slug REF-01120 jurisdiction-matrix-accessibility-standards": {
+"ref_id": "REF-01120",
+"slug": "jurisdiction-matrix-accessibility-standards",
+"local_ref_id": "1",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "The in-force German workplace rule on accessibility, with values for doors, routes, controls, stairs and escape routes.",
+"dry_run": false
+},
+"slug REF-01120 reach-range-and-accessible-controls": {
+"ref_id": "REF-01120",
+"slug": "reach-range-and-accessible-controls",
+"local_ref_id": "1",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Heights, depths and operating forces of controls for wheelchair users, people of short stature and people with limited hand and arm movement.",
+"dry_run": false
+},
+"slug REF-01120 threshold-door-hardware": {
+"ref_id": "REF-01120",
+"slug": "threshold-door-hardware",
+"local_ref_id": "1",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Threshold height, opening force, handles, closers and setback of door controls.",
+"dry_run": false
+},
+"slug REF-01120 visual-impairment-built-environment": {
+"ref_id": "REF-01120",
+"slug": "visual-impairment-built-environment",
+"local_ref_id": "4",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Contrast of steps, handrails, doors and floors, tactile marking and the clear height under stairs, without contrast values.",
+"dry_run": false
+},
+"title REF-01121": {
+"translation_id": 594,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"title REF-01119": {
+"translation_id": 595,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"title REF-01120": {
+"translation_id": 596,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"dir thr": {
+"parameter_id": 24,
+"canonical_en": "threshold height",
+"accessibility_direction": "lower_is_better",
+"direction_rationale": "The rule says thresholds are to be avoided for people who use a rollator or wheelchair or have foot drop, and caps them only where technically necessary; a lower one is less to roll or step over.",
+"direction_ref_id": "REF-01120",
+"dry_run": false
+},
+"dir force": {
+"parameter_id": 6,
+"canonical_en": "operating force",
+"accessibility_direction": "lower_is_better",
+"direction_rationale": "The rule caps the force for people whose hand and arm movement is restricted and for people using a walking aid or wheelchair, and asks for powered operation where the cap cannot be kept; less force is usable by more of them.",
+"direction_ref_id": "REF-01120",
+"dry_run": false
+},
+"dir door": {
+"parameter_id": 9,
+"canonical_en": "door width",
+"accessibility_direction": "higher_is_better",
+"direction_rationale": "The rule sets a least clear width so that wheelchair users can pass; a wider opening admits more users and devices.",
+"direction_ref_id": "REF-01120",
+"dry_run": false
+},
+"dir route": {
+"parameter_id": 4,
+"canonical_en": "corridor width",
+"accessibility_direction": "higher_is_better",
+"direction_rationale": "The rule asks for more width as more has to pass (1.00 m with sight to a passing place, 1.50 m with another person, 1.80 m for two wheelchair users); a wider route serves more encounters.",
+"direction_ref_id": "REF-01120",
+"dry_run": false
+},
+"gap contrast": {
+"gap_id": "GAP-446",
+"dry_run": false
+},
+"conf contrast": {
+"conflict_id": "CONF-0001",
+"dry_run": false
+},
+"conf reverb": {
+"conflict_id": "CONF-0002",
+"dry_run": false
+},
+"con knee": {
+"con_id": "CON-0001",
+"dry_run": false
+},
+"con door": {
+"con_id": "CON-0002",
+"dry_run": false
+},
+"con slope": {
+"con_id": "CON-0003",
+"dry_run": false
+},
+"con reach": {
+"con_id": "CON-0004",
+"dry_run": false
+},
+"gap units": {
+"gap_id": "GAP-447",
+"dry_run": false
+},
+"gap alias": {
+"gap_id": "GAP-448",
+"dry_run": false
+},
+"gap knee": {
+"gap_id": "GAP-449",
+"dry_run": false
+},
+"gap deafsign": {
+"gap_id": "GAP-450",
+"dry_run": false
+},
+"gap contrastval": {
+"gap_id": "GAP-451",
+"dry_run": false
+},
+"gap schaut-n": {
+"gap_id": "GAP-452",
+"dry_run": false
+},
+"gap autfig": {
+"gap_id": "GAP-453",
+"dry_run": false
+},
+"gap source-basis": {
+"gap_id": "GAP-454",
+"dry_run": false
+},
+"lead DIN 18040-1:2027-01": {
+"lead_id": 109,
+"dry_run": false
+},
+"lead DIN EN 17210:2021-08": {
+"lead_id": 110,
+"dry_run": false
+},
+"lead DIN 32984:2023-04": {
+"lead_id": 111,
+"dry_run": false
+},
+"lead DIN 4109:2016-07": {
+"lead_id": 112,
+"dry_run": false
+},
+"lead VDI 2569:2016-02": {
+"lead_id": 113,
+"dry_run": false
+},
+"lead Musterbauordnung (MBO) § 50": {
+"lead_id": 114,
+"dry_run": false
+},
+"lead ASR V3a.2": {
+"lead_id": 115,
+"dry_run": false
+},
+"ulead 54": {
+"lead_id": 54,
+"changed": true,
+"jurisdiction": "DEU",
+"standard_name": "DIN 32984:2020",
+"moves": [
+"status 'REFERENCE-ONLY' -> 'SUPERSEDED'"
+],
+"status": "SUPERSEDED",
+"clause": null,
+"appended": "status 'REFERENCE-ONLY' -> 'SUPERSEDED'. DIN Media lists DIN 32984:2023-04 as replacing the 2020-12 edition (page retrieved 2026-12-23).",
+"dry_run": false
+},
+"ulead 101": {
+"lead_id": 101,
+"changed": true,
+"jurisdiction": "DEU",
+"standard_name": "DIN 32984:2020-12",
+"moves": [
+"status 'REFERENCE-ONLY' -> 'SUPERSEDED'"
+],
+"status": "SUPERSEDED",
+"clause": null,
+"appended": "status 'REFERENCE-ONLY' -> 'SUPERSEDED'. DIN Media lists DIN 32984:2023-04 as replacing the 2020-12 edition (page retrieved 2026-12-23).",
+"dry_run": false
+},
+"ulead 24": {
+"lead_id": 24,
+"changed": true,
+"jurisdiction": "DEU",
+"standard_name": "DIN 18040-1",
+"moves": [],
+"status": "REFERENCE-ONLY",
+"clause": null,
+"appended": "The 2010-10 edition is reproduced in REF-01040. DIN Media (retrieved 2026-12-23) plans its withdrawal for 2027-01, replaced by DIN 18040-1:2027-01 and DIN EN 17210:2021-08.",
+"dry_run": false
+},
+"ulead 27": {
+"lead_id": 27,
+"changed": true,
+"jurisdiction": "DEU",
+"standard_name": "DIN 18041:2016",
+"moves": [],
+"status": "REFERENCE-ONLY",
+"clause": null,
+"appended": "Searched 2026-12-23: 2016-03 is the current edition by DIN's listing; sold, not retrieved. DSB refeRATgeber 3 (REF-01119) restates its equation for offices of hard-of-hearing employees.",
+"dry_run": false
+},
+"ulead 74": {
+"lead_id": 74,
+"changed": true,
+"jurisdiction": "DEU",
+"standard_name": "DIN 32975:2009",
+"moves": [],
+"status": "REFERENCE-ONLY",
+"clause": null,
+"appended": "Searched 2026-12-23 with DIN 32984: nothing returned on DIN 32975, so its current edition is not established.",
+"dry_run": false
+},
+"slug REF-01120 accessible-circulation-geometry": {
+"ref_id": "REF-01120",
+"slug": "accessible-circulation-geometry",
+"local_ref_id": "DE-01",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Route widths, passing and movement spaces, slopes and landings in workplaces.",
+"dry_run": false
+},
+"gap reverb": {
+"gap_id": "GAP-455",
+"dry_run": false
+},
+"gap din2027": {
+"gap_id": "GAP-456",
+"dry_run": false
+},
+"gap ot": {
+"gap_id": "GAP-457",
+"dry_run": false
+}
+}

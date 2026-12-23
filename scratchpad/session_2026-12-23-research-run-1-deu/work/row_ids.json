@@ -794,5 +794,532 @@
 "n": 107,
 "tag": null,
 "tr": 515
+},
+"REF-01120|@kneed|30|>=|canteens: depth over which the knee space keeps its full height": {
+"id": 566,
+"n": 108,
+"tag": null,
+"tr": 516
+},
+"REF-01120|V:twosense|Alarmierung von Beschäftigten mit Seh- oder Hörbehinderungen erfordert die Berücksichtigung des Zwei-Sinne-Prinzips|None|alarms in workplaces with fire detection and fire-fighting equipment": {
+"id": 567,
+"n": 109,
+"tag": null,
+"links": [
+"BLIND",
+"b210"
+],
+"tr": 517
+},
+"REF-01120|V:TERM-026|ersatzweise taktile oder visuelle Alarmsignale, z. B. Vibrationsalarm mit mobilen Endgeräten, Funkmelder, digitale Melder oder Anzeige auf Bildschirmen|None|alarms for employees who cannot perceive acoustic signals": {
+"id": 568,
+"n": 110,
+"tag": null,
+"tr": 518
+},
+"REF-01120|V:TERM-010|taktile Kennzeichnungen in einem ausreichenden Abstand von Hindernissen und Gefahrenstellen|None|floor markings before obstacles and hazards such as stairs that can be walked under; the distance is not given": {
+"id": 569,
+"n": 111,
+"tag": null,
+"tr": 519
+},
+"REF-01120|V:eyelevel|aus ihrer Augenhöhe erkennbar|None|safety signs; no height is given": {
+"id": 570,
+"n": 112,
+"tag": null,
+"links": [
+"LPA",
+"d445"
+],
+"tr": 520
+},
+"REF-01120|V:floorc|sollen ebenmäßig und kurzflorig sein|None|carpets, carpet tiles and entrance matting at workplaces; no pile height is given": {
+"id": 571,
+"n": 113,
+"tag": null,
+"tr": 521
+},
+"REF-01120|V:grating|wenn sie keine Stolperstellen darstellen und das Hängenbleiben z. B. von Gehstöcken, Langstöcken und Hundepfoten (Assistenzhund) vermieden wird|None|floor gratings at workplaces": {
+"id": 572,
+"n": 114,
+"tag": null,
+"links": [
+"BLIND",
+"b210"
+],
+"tr": 522
+},
+"REF-01120|V:lowrefl|aus reflexionsarmem Material|None|floors at workplaces, for people with a visual impairment": {
+"id": 573,
+"n": 115,
+"tag": null,
+"tr": 523
+},
+"REF-01120|8|zur besseren Orientierung visuell kontrastierend von anderen Bauteilen, z. B. Wänden und Türen, abheben|None|floors against walls and doors; no contrast value is given": {
+"id": 574,
+"n": 116,
+"tag": null,
+"tr": 524
+},
+"REF-01120|8|Kontrast zwischen Wand und Tür sowie zwischen Bedienelement und Türflügel|None|doors against walls and door handles against leaves; no contrast value is given": {
+"id": 575,
+"n": 117,
+"tag": null,
+"tr": 525
+},
+"REF-01120|8|mindestens an der Stufenvorderkante visuell kontrastierend|None|first and last step of a stair flight, at least at the nosing; no contrast value is given": {
+"id": 576,
+"n": 118,
+"tag": null,
+"tr": 526
+},
+"REF-01120|8|sollen Handläufe sich visuell kontrastierend vom Hintergrund abheben|None|stair handrails against their background; no contrast value is given": {
+"id": 577,
+"n": 119,
+"tag": null,
+"tr": 527
+},
+"REF-01120|V:TERM-069|an Handläufen taktile Informationen zur Orientierung|None|stair handrails, for example the storey": {
+"id": 578,
+"n": 120,
+"tag": null,
+"tr": 528
+},
+"REF-01120|V:TERM-010|über die gesamte Treppenbreite taktil erfassbar|None|top step of a stair flight, across the whole width": {
+"id": 579,
+"n": 121,
+"tag": null,
+"tr": 529
+},
+"REF-01120|V:karus|eine Drehflügel- oder eine Schiebetür anzuordnen|None|beside a manual revolving door; blind employees need the second door beside powered revolving doors too": {
+"id": 580,
+"n": 122,
+"tag": null,
+"links": [
+"d465",
+"BLIND",
+"b210"
+],
+"tr": 530
+},
+"REF-01120|V:power|sind kraftbetätigte Türen und Tore vorzusehen|None|where the force of 25 N or the torque of 2.5 Nm cannot be kept": {
+"id": 581,
+"n": 123,
+"tag": null,
+"tr": 531
+},
+"REF-01120|V:TERM-004|Drehgriffe (z. B. Knäufe) oder eingelassene Griffe sollen nicht verwendet werden|None|door handles; the clause asks for handles shaped to the hand and for no combined turning and pressing": {
+"id": 582,
+"n": 124,
+"tag": null,
+"tr": 532
+},
+"REF-01120|V:pullbar|eine horizontale Griffstange als Schließhilfe geeignet|None|pulling a door shut from a wheelchair; no height or length is given": {
+"id": 583,
+"n": 125,
+"tag": null,
+"tr": 533
+},
+"REF-01120|V:control|Für sehbehinderte und blinde Beschäftigte sind Sensortasten nicht zulässig|None|controls of doors and gates": {
+"id": 584,
+"n": 126,
+"tag": null,
+"tr": 534
+},
+"REF-01120|V:closer|durch die Einstellung der Schließverzögerung|None|doors that close by themselves must not endanger these employees; no delay is given": {
+"id": 585,
+"n": 127,
+"tag": null,
+"links": [
+"d465",
+"LMB",
+"d440"
+],
+"tr": 535
+},
+"REF-01120|V:sensor|die Belange von kleinwüchsigen (Unterlaufen), blinden (Tastbereich des Langstockes) und gehbehinderten (Gehgeschwindigkeit) Beschäftigten zu berücksichtigen|None|motion sensors that open doors: detecting short people, the reach of a long cane, and slow walking": {
+"id": 586,
+"n": 128,
+"tag": null,
+"links": [
+"BLIND",
+"b210",
+"MOB",
+"d450"
+],
+"tr": 536
+},
+"REF-01120|V:handrail|müssen Treppen beidseitig Handläufe haben, die nicht unterbrochen sind|None|stairs, for example for a person with paralysis of one arm": {
+"id": 587,
+"n": 129,
+"tag": null,
+"tr": 537
+},
+"REF-01120|V:handrail|die Enden der wandseitigen Handläufe am Anfang und Ende von Treppen um das Maß des Auftritts|None|wall-side stair handrails run on at the top and bottom by the depth of one tread; the sentence ends on the next page": {
+"id": 588,
+"n": 130,
+"tag": null,
+"tr": 538
+},
+"REF-01120|V:closedr|müssen Treppen geschlossene Stufen haben|None|stairs, except those used only as a downward escape route": {
+"id": 589,
+"n": 131,
+"tag": null,
+"tr": 539
+},
+"REF-01120|V:stairalt|sind an Treppen alternative Maßnahmen zu treffen, z. B. Schrägrampen, Treppensteighilfen, Treppenlifte, Plattformaufzüge oder Aufzüge|None|stairs in workplaces": {
+"id": 590,
+"n": 132,
+"tag": null,
+"tr": 540
+},
+"REF-01120|V:turnst|ein alternativer Verkehrsweg|None|where a turnstile stands at a route junction; the escape-route clause asks the same": {
+"id": 591,
+"n": 133,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 541
+},
+"REF-01120|V:aidspace|zusätzliche Flächen notwendig, z. B. für persönliche Assistenz, Assistenzhund (z. B. Blindenführhund), medizinische Hilfsmittel oder Elektrorollstuhl|None|workrooms, decided case by case; no area is given": {
+"id": 592,
+"n": 134,
+"tag": null,
+"links": [
+"BLIND",
+"b210"
+],
+"tr": 542
+},
+"REF-01120|V:remote|sollen Fernsteuerungen (z. B. Fernbedienungen) eingesetzt werden|None|windows and rooflights whose controls cannot otherwise be made usable": {
+"id": 593,
+"n": 135,
+"tag": null,
+"links": [
+"LMB",
+"d440",
+"d445"
+],
+"tr": 543
+},
+"REF-01120|V:TERM-074|wenn Beschäftigte mit psychischer Behinderung, Echter Migräne oder Tinnitus eine Rückzugsmöglichkeit benötigen|None|a break room or break area is to be provided whatever the number of employees when a disability requires it": {
+"id": 594,
+"n": 136,
+"tag": null,
+"tr": 544
+},
+"REF-01120|V:TERM-074|durch Bereitstellung eines ruhigen Bereichs oder durch raumakustische Maßnahmen|None|canteens, where the disability requires it (the clause names migraine, autism spectrum and hearing impairment)": {
+"id": 595,
+"n": 137,
+"tag": null,
+"links": [
+"DEAF",
+"b230"
+],
+"tr": 545
+},
+"REF-01120|V:lowseat|müssen Tische und Sitzgelegenheiten nutzbar sein, z. B. durch Anpassen der Sitzhöhe sowie Bereitstellen einer Fußstütze und Aufstiegshilfe|None|break rooms and canteens; no height is given": {
+"id": 596,
+"n": 138,
+"tag": null,
+"tr": 546
+},
+"REF-01120|V:TERM-086|ist auf die verständliche Übermittlung zu achten, z. B. durch Leichte Sprache|None|fire safety rules and conduct in case of fire": {
+"id": 597,
+"n": 139,
+"tag": null,
+"tr": 547
+},
+"REF-01119|@rw|45|>=|partition between the office of a hard-of-hearing employee and its neighbours, as weighted apparent sound reduction index; more where needed, because the person may unknowingly speak louder": {
+"id": 612,
+"n": 139,
+"tag": null,
+"tr": 562
+},
+"REF-01119|@rw|42|>=|partition between the office of a hard-of-hearing employee and its neighbours, as weighted apparent sound reduction index; the lesser alternative to 45 dB": {
+"id": 613,
+"n": 140,
+"tag": null,
+"tr": 563
+},
+"REF-01119|14|35|<=|sound pressure level from building services in the office of a hard-of-hearing employee, A-weighted; the page prints L p ≤ 35 dB(A), and its text layer drops the sign": {
+"id": 598,
+"n": 142,
+"tag": null,
+"tr": 548
+},
+"REF-01119|7|0.35|=|single office of about 50 cubic metres for a hard-of-hearing employee; target value calculated with the equation of DIN 18041, and the text asks for as short a time as possible": {
+"id": 614,
+"n": 142,
+"tag": null,
+"tr": 564
+},
+"REF-01119|7|so kurz wie möglich|None|office of a hard-of-hearing employee; the reason given is the poor time resolution of the impaired ear": {
+"id": 599,
+"n": 144,
+"tag": "dir7",
+"tr": 549
+},
+"REF-01119|7|0,8 (0,32 lg V/m³ - 0,17) s|None|office of a hard-of-hearing employee: ceiling on the mean reverberation time as a function of room volume V; the page prints the sign for at most, and its text layer drops it": {
+"id": 600,
+"n": 145,
+"tag": null,
+"tr": 550
+},
+"REF-01119|@absh|0.8 to 2.0|between|wall absorption placed at the mouth and ear level of seated and standing people; about": {
+"id": 601,
+"n": 146,
+"tag": null,
+"tr": 551
+},
+"REF-01119|V:TERM-049|nicht nur an der Decke hochgradig wirksame Schallabsorptionsmaterialien vorzusehen, sondern zusätzlich auch an zwei (senkrecht zueinander stehenden) Wänden|None|single office of a hard-of-hearing employee": {
+"id": 602,
+"n": 147,
+"tag": null,
+"tr": 552
+},
+"REF-01119|V:single|Einzelbüros vorteilhaft|None|offices of hard-of-hearing employees, who cannot well shut out colleagues' noise; personal preference and need for security also count": {
+"id": 603,
+"n": 148,
+"tag": null,
+"tr": 553
+},
+"REF-01119|V:vent|schallgedämmte Lüftungsöffnungen|None|ventilation of the office of a hard-of-hearing employee while outside noise is kept out": {
+"id": 604,
+"n": 149,
+"tag": null,
+"tr": 554
+},
+"REF-01119|V:TERM-013|muss in allen Räumen, in denen sich eine hörgeschädigte Person allein aufhält oder aufhalten kann, auch eine unmissverständliche optische Signalisierung erfolgen|None|office buildings with an acoustic alarm; toilets are named as such rooms": {
+"id": 605,
+"n": 150,
+"tag": null,
+"tr": 555
+},
+"REF-01119|V:visdoor|wenn die Flurtür eine zumindest transluzente Verglasung aufweist|None|door from the corridor to the office of a hard-of-hearing employee; clear glass only if every door in the building has it, so that the person does not feel watched": {
+"id": 606,
+"n": 151,
+"tag": null,
+"tr": 556
+},
+"REF-01119|V:lipread|dass die Tür (zumindest aus dem Augenwinkel heraus) im Blickfeld liegt|None|desk of a person with severe hearing loss, to avoid being startled and to light the face of the person entering": {
+"id": 607,
+"n": 152,
+"tag": null,
+"tr": 557
+},
+"REF-01119|V:TERM-006|Höranlage kleinerer Bauart installiert oder eine FM-Anlage verfügbar sein|None|meeting room, at the preferred seat of the hard-of-hearing person, at a round or oval table with the back to the window; an inductive system": {
+"id": 608,
+"n": 153,
+"tag": null,
+"tr": 558
+},
+"REF-01121|V:TERM-012|die Einrichtung beruhigter Bereiche, insbesondere in Form von Ruheräumen oder eigenen Zonen im Schulbereich|None|schools; asked for under the barrier of loudness and repeated for many others": {
+"id": 615,
+"n": 153,
+"tag": null,
+"tr": 565
+},
+"REF-01121|V:TERM-012|dass diese möglichst erschütterungsarm sind|None|low-stimulus rooms in schools": {
+"id": 616,
+"n": 154,
+"tag": null,
+"tr": 566
+},
+"REF-01121|V:TERM-074|dass dies sowohl eine Frage des Vorhandenseins solcher Rückzugsorte ist als auch der Erlaubnis, solche Orte überhaupt benutzen zu dürfen|None|places to withdraw to in schools: a quiet room, the library, or staying in the classroom at break": {
+"id": 617,
+"n": 155,
+"tag": null,
+"tr": 567
+},
+"REF-01121|V:TERM-049|bauliche Maßnahmen, wie schallschluckende Bodenbeläge, Enthallung, Wandbehang|None|classrooms": {
+"id": 618,
+"n": 156,
+"tag": null,
+"tr": 568
+},
+"REF-01121|14|Vermeidung entsprechender Töne durch Verwendung geräuscharmer Hardware und Geräte|None|classrooms: sounds others do not hear, from computers, fluorescent tubes, ticking clocks, radiators and smartboards": {
+"id": 619,
+"n": 157,
+"tag": null,
+"tr": 569
+},
+"REF-01121|14|60|>|level at which an app or noise light warns a class that it is too loud; the handbook takes it from Reichel 2018 in its literature part, not from the autistic respondents; a trigger, not a limit for the room": {
+"id": 609,
+"n": 159,
+"tag": null,
+"tr": 559
+},
+"REF-01121|@rw|schallisolierte Fenster|None|classrooms, against noise from outside; no value is given": {
+"id": 620,
+"n": 159,
+"tag": null,
+"tr": 570
+},
+"REF-01121|V:signal|einem tieftönigen Gong statt einer hohen und schrillen Klingel|None|school bell and whistle; visual signals are named as another way": {
+"id": 621,
+"n": 160,
+"tag": null,
+"tr": 571
+},
+"REF-01121|V:TERM-028|dass es „Schnellstraßen“ und „Schneckenwege“ gibt|None|school corridors and stairs": {
+"id": 622,
+"n": 161,
+"tag": null,
+"tr": 572
+},
+"REF-01121|V:TERM-028|klare Hinweise zu den Räumen in Form klarer Raumbeschriftungen und farblicher Hinweise|None|schools where pupils must change rooms": {
+"id": 623,
+"n": 162,
+"tag": null,
+"tr": 573
+},
+"REF-01121|V:const|die Lernumgebung möglichst unverändert zu lassen|None|classrooms: seating plan, tables and appearance": {
+"id": 624,
+"n": 163,
+"tag": null,
+"tr": 574
+},
+"REF-01121|V:pattern|auf Bodenmuster gänzlich zu verzichten|None|floors in schools; ordered patterns that one does not step on the lines of come second": {
+"id": 625,
+"n": 164,
+"tag": null,
+"tr": 575
+},
+"REF-01121|V:sparse|Generell kann eine sparsame Einrichtung und Gestaltung ebenfalls helfen|None|classrooms": {
+"id": 626,
+"n": 165,
+"tag": null,
+"tr": 576
+},
+"REF-01121|V:colour|eine ruhige Gestaltung mit Vermeidung bestimmter, zumeist starker, greller oder kontrastierender Farben|None|colour in texts, boards and markings in classrooms, not stated for building surfaces": {
+"id": 627,
+"n": 166,
+"tag": null,
+"tr": 577
+},
+"REF-01121|V:TERM-085|die generelle Vermeidung von Gerüchen|None|schools: deodorant, perfume, cleaning agents, drains, soap": {
+"id": 628,
+"n": 167,
+"tag": null,
+"tr": 578
+},
+"REF-01121|V:sepeat|Essens- und Lernräume gut voneinander zu trennen|None|schools": {
+"id": 629,
+"n": 168,
+"tag": null,
+"tr": 579
+},
+"REF-01121|4|Generell sollte in Räumen und Fluren ausreichend Platz vorhanden sein|None|classrooms and corridors, so that people do not come too close; space between tables is named too; no width is given": {
+"id": 630,
+"n": 169,
+"tag": null,
+"tr": 580
+},
+"REF-01121|V:vibr|indem sie etwa von Schwingungsquellen wie Straßen entfernt gebaut werden|None|siting of school buildings; floors that absorb vibration are named next": {
+"id": 631,
+"n": 170,
+"tag": null,
+"tr": 581
+},
+"REF-01121|V:floorc|Bodenunebenheiten zu vermeiden und gegebenenfalls schnell zu reparieren|None|floors, stairs and yards of schools": {
+"id": 632,
+"n": 171,
+"tag": null,
+"tr": 582
+},
+"REF-01121|V:floorc|dass die Bodenbeschaffenheit einheitlich bleibt|None|floors of schools: material and pattern of paving and tiles; floors should also not be slippery": {
+"id": 633,
+"n": 172,
+"tag": null,
+"tr": 583
+},
+"REF-01121|V:TERM-010|Haptische Signale, zum Beispiel Leitstreifen, sind davon explizit ausgenommen|None|uneven floors as a barrier: guiding strips are excepted; the handbook takes it from the autistic self-help group Enthinderungsselbsthilfe (2008)": {
+"id": 610,
+"n": 174,
+"tag": null,
+"tr": 560
+},
+"REF-01121|V:storage|dezidierte Ablageorte und -flächen bereitgestellt werden|None|classrooms; personal hooks in cloakrooms are named too": {
+"id": 634,
+"n": 174,
+"tag": null,
+"tr": 584
+},
+"REF-01121|V:dimm|LED-Lampen, gegebenenfalls auch dimmbare Lampen|None|classrooms, in place of fluorescent tubes": {
+"id": 635,
+"n": 175,
+"tag": null,
+"tr": 585
+},
+"REF-01121|V:daylight|Möglichst natürliches Licht zu bevorzugen|None|classrooms; some prefer indirect lighting": {
+"id": 636,
+"n": 176,
+"tag": null,
+"tr": 586
+},
+"REF-01121|V:tasklight|Eine Individualisierung der Beleuchtung, durch Schreibtischlampen an den einzelnen Arbeitsplätzen|None|classrooms": {
+"id": 637,
+"n": 177,
+"tag": null,
+"tr": 587
+},
+"REF-01121|V:flicker|Ein Flackern der Lampen ist zudem zu vermeiden|None|school lighting; from the handbook's literature part": {
+"id": 611,
+"n": 179,
+"tag": null,
+"tr": 561
+},
+"REF-01121|V:shade|Vorhänge, Jalousien und ähnliches werden als Entlastungsmöglichkeit wahrgenommen|None|classrooms, against direct sunlight on a person or on the board": {
+"id": 638,
+"n": 179,
+"tag": null,
+"tr": 588
+},
+"REF-01121|V:lowrefl|sollten glänzende Bodenmaterialien vermieden bzw. nicht auf Hochglanz gereinigt werden|None|school floors": {
+"id": 639,
+"n": 180,
+"tag": null,
+"tr": 589
+},
+"REF-01121|V:lowrefl|allgemein flächiges Glas, auch an Gebäudefassaden oder an Türen, zu vermeiden|None|school windows, doors and facades": {
+"id": 640,
+"n": 181,
+"tag": null,
+"tr": 590
+},
+"REF-01121|V:draught|Bessere Abdichtungen (zum Beispiel der Fenster)|None|classrooms; steady ventilation and airing during breaks are named too": {
+"id": 641,
+"n": 182,
+"tag": null,
+"tr": 591
+},
+"REF-01121|V:TERM-063|möglichst konstante Temperaturen|None|schools: heating, cooling, insulation, shutters and timed airing; no temperature is given": {
+"id": 642,
+"n": 183,
+"tag": null,
+"tr": 592
+},
+"REF-01121|V:texture|möglichst glatte Holz- oder Kunststoffoberflächen|None|chairs in schools": {
+"id": 643,
+"n": 184,
+"tag": null,
+"tr": 593
+},
+"REF-01120|@landl|1.50|>=|landing on a sloped traffic route of 10 m or more with a slope of more than 3 %": {
+"id": 644,
+"n": 45,
+"tag": "l15",
+"tr": 611
+},
+"REF-01120|4|1.50|>=|escape route on which people with disabilities meet other people with disabilities": {
+"id": 645,
+"n": 67,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 612
 }
 }

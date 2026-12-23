@@ -10,12 +10,14 @@ c = sqlite3.connect(f"file:{DB}?mode=ro", uri=True)
 CL = {}
 for ref, cid, part, para, txt in c.execute("select s.ref_id,l.clause_id,l.loc_part,l.loc_paragraph,l.clause_text from source_clauses l join source_scans s using(scan_id)"):
     CL.setdefault(ref, []).append((cid, (part or "").replace("Anhang ", "") + " " + (para or ""), norm(txt)))
+HEAD = {i: f"{(a or '').replace('6, ', '')}, {n}" for i, a, n in c.execute("select clause_id,loc_section,loc_note from source_clauses")}
 c.close(); fails = []
 def db(*a):
     p = subprocess.run([sys.executable, "scripts/db.py", *a, "--session", S], cwd=R, capture_output=True, text=True)
     if p.returncode: return None, (p.stderr or p.stdout).strip()
     m = re.search(r"\{.*\}", p.stdout, re.S); return (json.loads(m.group(0)) if m else {}), None
-def LOC(ref, h, text, ex):
+def LOC(ref, h, text, ex, w=None):
+    if w == "aut": return ["--source-section", HEAD[h[0]] + ": Vorschläge von Autist:innen zur barrieresensiblen Gestaltung – Ergebnis einer qualitativen Befragung"]
     if "draw" not in ex: return ["--clause-id", str(h[0])]
     return ["--locator-scheme", "section", "--loc-part", "Anhang " + h[1].split()[0], "--loc-section", text.split(":")[0], "--loc-note", f"PDF page {ex['draw']+1}, dimensioned drawing"]
 lo, hi = (int(x) for x in (sys.argv[1:3] if len(sys.argv) > 2 else (0, len(X))))
@@ -32,7 +34,7 @@ for i, (ref, tgt, typ, val, unit, comp, quote, setting, who, en, ex) in enumerat
         if t is None and tgt.startswith("@"): t = ["--parameter-id", str(ids[tgt[1:]]["param"]["parameter_id"])]
         if t is None: x = tgt[2:]; t = ["--provision-term-id", x if x.startswith("TERM") else ids[x]["term"]["term_id"]]
         a = ["add-extraction", "--ref-id", ref, *t, "--claim-type", typ, "--claimed-value", val, "--claim-text", quote, "--setting", setting, "--jurisdiction", "DEU",
-             *LOC(ref, hit[0], text, ex), "--extraction-method", "full-read", "--figure-role", ex.get("role", "claim"), "--measurement-paradigm", "stated_unmeasured", "--device-class", "not_device_scoped",
+             *LOC(ref, hit[0], text, ex, who[0]), "--extraction-method", "full-read", "--figure-role", ex.get("role", "claim"), "--measurement-paradigm", "stated_unmeasured", "--device-class", "not_device_scoped",
              "--root-type", ex.get("root", "participatory_finding" if ref == C else "committee_assertion"), "--root-ref-id", ref]
         if t[0] == "--parameter-id": a += ["--extraction-status", "verified"]
         if unit: a += ["--claimed-unit", unit]
@@ -43,7 +45,7 @@ for i, (ref, tgt, typ, val, unit, comp, quote, setting, who, en, ex) in enumerat
         if "draw" in ex: a += ["--verbatim-exempt", f"the figure stands only in the drawing; read from the page render efd0b35345a96a8b.p{ex['draw']:04d}.png (PDF page {ex['draw']+1})"]
         idn, icf, bt = WHO[who[0]]
         a += (["--identity", idn] if idn else []) + [y for z in icf for y in ("--icf", z)] + [y for z in ex["needs"] for y in ("--needs", z)]
-        if who[0] == "aut": a += ["--lens-basis", "heading", "--lens-basis-text", "Vorschläge von Autist:innen zur barrieresensiblen Gestaltung"]
+        if who[0] == "aut": a += ["--lens-basis", "heading", "--lens-basis-text", "Vorschläge von Autist:innen"]
         else: a += ["--lens-basis", "named_in_text", "--lens-basis-text", bt]
         if "rel" in ex:
             r, l, kd, st, q = ex["rel"]; a += ["--relation", r, "--to-label", l, "--to-kind", kd, "--stated", st, "--quote", q]
