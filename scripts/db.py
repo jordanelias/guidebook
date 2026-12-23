@@ -11130,7 +11130,8 @@ def set_research_priority(code: str, priority: str, approval_ref: str, session: 
     tokens (dbcore.ledger_quote_line_names), as the owner's table does ("Owner answer 2026-12-15 (third)": `> P1,
     Core<TAB>US, UK, ...`). An entry that names the code and the group apart (TZ in the seventh statement, which
     excludes it), names the code only in the recorder's readings (TW in the third), or puts it on another group's line
-    (FR, P2, set to P3) sets nothing. A code the owner named with no group (UN: "include UN and ISO") cannot be given
+    (FR, P2, set to P3) sets nothing. An entry older than the three-letter codes names a country by the code it had then
+    (US for USA): that is read through the ledger's table of the rename (dbcore.former_code). A code the owner named with no group (UN: "include UN and ISO") cannot be given
     one and stays NULL; the work list sorts it after the last group. There is no clear to NULL: a group withdrawn is a
     new owner entry, and the verb that writes it is built when one exists."""
     heading = _owner_approval(approval_ref, "set-research-priority")
@@ -11140,12 +11141,13 @@ def set_research_priority(code: str, priority: str, approval_ref: str, session: 
         raise Refusal(missing)
     with connect(readonly=True) as conn:
         dbcore.check_declared(conn, "base_jurisdictions", "research_priority", priority, "set-research-priority --priority")
-    for token, what in ((code, "jurisdiction code"), (priority, "group")):
+    named = next((c for c in (code, dbcore.former_code(code)) if c and dbcore.ledger_entry_names(heading, c)), code)
+    for token, what in ((named, "jurisdiction code"), (priority, "group")):
         if not dbcore.ledger_entry_names(heading, token):
             raise Refusal(f"set-research-priority: the ledger entry {heading!r} does not name the {what} {token!r} as a "
                           f"whole token. The owner's group of a jurisdiction is set only from an owner entry that names "
                           f"the code and the group. Nothing was written.")
-    if not dbcore.ledger_quote_line_names(heading, code, priority):
+    if not dbcore.ledger_quote_line_names(heading, named, priority):
         raise Refusal(f"set-research-priority: the ledger entry {heading!r} names {code!r} and {priority!r} but no "
                       f"quoted line of the owner's words (`> `) names both, so it does not place {code} in {priority}. "
                       f"The owner's table puts a code on its group's line. Nothing was written.")

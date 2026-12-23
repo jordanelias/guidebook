@@ -5403,6 +5403,14 @@ if _rp_ok and _rp_vals and _RP_H and _rp_code and _rp_unnamed and _OWNER_H and _
                "own quoted line, as the owner's table places it (2026-12-15 re-attack: TZ P1 citing the statement that "
                "excludes Tanzania, TW P1 and FR P3 citing the table)",
                bool(_misplaced) and all(v and "does not place" in v for v in _rs5.values()), _rs5)
+        # An entry older than the three-letter codes places a country by the code it had then, through the ledger's own table.
+        _old = [(j, v) for j in _rp_codes for v in _rp_vals if (f := dbcore.former_code(j)) and dbcore.ledger_quote_line_names(_RP_H, f, v)]
+        _wrong = [(j, w) for j, v in _old for w in _rp_vals if w != v]
+        record("RD5-06", "a country the owner's table names by its former two-letter code is placed in that group and in no other",
+               bool(_old) and dbcore.former_code(_rp_code) is None
+               and all(_ok(db.set_research_priority, j, v, _RP_H, session=S, dry_run=True)[1] is None for j, v in _old if v != c.execute(
+                   "SELECT research_priority FROM base_jurisdictions WHERE jurisdiction_code=?", (j,)).fetchone()[0])
+               and all(refusal(db.set_research_priority, j, w, _RP_H, session=S, dry_run=True) for j, w in _wrong), (_old, _wrong[:3]))
         _OWNER_H_RP, _OWNER_H = _OWNER_H, _RP_H
         res, err = _ok(db.set_research_priority, _rp_code, _new, _OWNER_H, session=S, dry_run=False)
         _row = c.execute("SELECT research_priority, research_priority_ref FROM base_jurisdictions WHERE jurisdiction_code=?",

@@ -10375,6 +10375,7 @@ Readings, each the recorder's and unratified:
 CONDITION: any session writing or reading a jurisdiction code, or reading a record that names a country by its two-letter code.
 ACTION: Read an old code through the table above; write the alpha-3 code; the sub-national form, when the first is admitted, is `<alpha-3>-<ISO 3166-2 part>` [ASSUMPTION: the adjudication's, unratified].
 DATE: 2026-12-16 — applied in session `session_2026-12-16-alpha3-country-codes-tooling`.
+STATUS 2026-12-23: reading 3 is repaired. `db.py set-research-priority` reads the table above, so the owner's table places `USA` through `US`.
 
 ## Delegated resolution 2026-12-16 — OD-170 (research-stage grades by a below-floor author)
 
