@@ -5377,6 +5377,7 @@ _rp_code = next((j for j in _rp_codes if _RP_H and any(dbcore.ledger_quote_line_
 _rp_unnamed = next((j for j in _rp_codes if _RP_H and not dbcore.ledger_entry_names(_RP_H, j)), None)
 if _rp_ok and _rp_vals and _RP_H and _rp_code and _rp_unnamed and _OWNER_H and _DELEG_H and _OTHER_H:
     with scratch() as c:
+        hand("UPDATE base_jurisdictions SET research_priority=NULL, research_priority_ref=NULL")     # main holds the owner's groups
         _was = c.execute("SELECT research_priority FROM base_jurisdictions WHERE jurisdiction_code=?", (_rp_code,)).fetchone()[0]
         _new = next(v for v in _rp_vals if v != _was and dbcore.ledger_quote_line_names(_RP_H, _rp_code, v))
         _rs4 = {"code not named": refusal(db.set_research_priority, _rp_unnamed, _new, _RP_H, session=S, dry_run=True),
