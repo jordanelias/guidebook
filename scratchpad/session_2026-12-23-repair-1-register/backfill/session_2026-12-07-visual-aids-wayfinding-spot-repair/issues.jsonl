@@ -1,0 +1,1 @@
+{"issue_key": "adversarial-pass-not-amendable", "ts": "2026-12-07T01:32:26Z", "session": "session_2026-12-07-visual-aids-wayfinding-spot-repair", "tool": "scripts/db.py", "message": "No db.py verb amends a recorded adversarial pass", "command": null, "held_back": null}
