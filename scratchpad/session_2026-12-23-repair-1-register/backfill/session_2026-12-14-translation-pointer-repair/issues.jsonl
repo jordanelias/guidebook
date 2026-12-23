@@ -1,0 +1,1 @@
+{"issue_key": "translation-not-repointable", "ts": "2026-12-14T03:13:00Z", "session": "session_2026-12-14-translation-pointer-repair", "tool": "scripts/db.py", "message": "No db.py verb re-points a translation whose source row was renumbered (GAP-428)", "command": null, "held_back": null}
