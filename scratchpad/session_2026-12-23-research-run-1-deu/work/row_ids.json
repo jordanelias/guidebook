@@ -1,0 +1,1391 @@
+{
+"REF-01120|5|1.50|>=|movement space at a workplace where equipment and furniture cannot be rolled under; a square, side length": {
+"id": 462,
+"n": 3,
+"tag": null,
+"tr": 412
+},
+"REF-01120|5|1.20|>=|movement space at a workplace where equipment and furniture can be rolled under; the shorter side, in front of the furniture (the drawing adds at least 30 cm rolled under)": {
+"id": 463,
+"n": 4,
+"tag": null,
+"tr": 413
+},
+"REF-01120|@crush|0.90|>=|safety distance at a workplace approached from the side, to prevent crushing of the whole body": {
+"id": 472,
+"n": 6,
+"tag": null,
+"tr": 422
+},
+"REF-01120|@kneed|30|>=|depth rolled under equipment or furniture at a workplace, overlapping the movement space": {
+"id": 473,
+"n": 7,
+"tag": null,
+"tr": 423
+},
+"REF-01120|@mesh|10|<=|floor grating at a workplace; stated in a note as easing use for people inhibited by looking down through an open grating, not as a limit": {
+"id": 474,
+"n": 8,
+"tag": null,
+"tr": 424
+},
+"REF-01120|@reachh|0.85 to 1.05|between|controls of windows and rooflights": {
+"id": 475,
+"n": 9,
+"tag": null,
+"links": [
+"MOB",
+"d465",
+"LMB",
+"d440"
+],
+"tr": 425
+},
+"REF-01120|4|0.90|>=|aisle beside window controls approached from the side": {
+"id": 465,
+"n": 10,
+"tag": null,
+"tr": 415
+},
+"REF-01120|6|30|<=|opening or closing a hand-operated window or rooflight": {
+"id": 466,
+"n": 11,
+"tag": null,
+"links": [
+"MOB",
+"d450",
+"d465"
+],
+"tr": 416
+},
+"REF-01120|6|5|<=|switches and push buttons of powered windows and rooflights": {
+"id": 467,
+"n": 12,
+"tag": null,
+"tr": 417
+},
+"REF-01120|@gmw|8|=|marking of transparent walls, given as an example": {
+"id": 476,
+"n": 13,
+"tag": null,
+"links": [
+"LPA",
+"d445"
+],
+"tr": 426
+},
+"REF-01120|@gmh|40 to 70|between|marking of transparent walls, visible from the eye height of wheelchair users and people of short stature; given as an example": {
+"id": 477,
+"n": 14,
+"tag": null,
+"links": [
+"LPA",
+"d445"
+],
+"tr": 427
+},
+"REF-01120|@latch|50|>=|beside the handle of a hinged door, both sides of the door": {
+"id": 481,
+"n": 20,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 431
+},
+"REF-01120|@latch|50|>=|beside the handle of a sliding door, both sides of the door and both positions of the handle": {
+"id": 482,
+"n": 21,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 432
+},
+"REF-01120|@reachh|0.85|=|controls of doors and gates (handles, switches, card readers, emergency stops), as the general rule": {
+"id": 483,
+"n": 24,
+"tag": null,
+"links": [
+"MOB",
+"d465",
+"LMB",
+"d440"
+],
+"tr": 433
+},
+"REF-01120|@ctrld|2.50|>=|controls of powered hinged doors and gates, on the side into which the door opens": {
+"id": 486,
+"n": 27,
+"tag": null,
+"tr": 436
+},
+"REF-01120|@ctrld|1.50|>=|controls of powered hinged doors and gates, on the side away from the opening leaf": {
+"id": 487,
+"n": 28,
+"tag": null,
+"tr": 437
+},
+"REF-01120|@ctrld|1.50|>=|controls of powered sliding doors approached from the front, both sides": {
+"id": 488,
+"n": 29,
+"tag": null,
+"tr": 438
+},
+"REF-01120|6|5.0|<=|switches and push buttons of doors and gates": {
+"id": 489,
+"n": 30,
+"tag": null,
+"tr": 439
+},
+"REF-01120|6|25|<=|starting to move a hand-operated door or gate, and operating its handle; above this a powered door is to be provided": {
+"id": 490,
+"n": 31,
+"tag": null,
+"links": [
+"MOB",
+"d450",
+"d465"
+],
+"tr": 440
+},
+"REF-01120|@thr|20|<=|lower door stops and thresholds, which are to be avoided and only where technically necessary; the difference to be evened out by a bevel": {
+"id": 491,
+"n": 32,
+"tag": null,
+"links": [
+"d450"
+],
+"tr": 441
+},
+"REF-01120|@thr|4|<=|upright edge left at the foot of the bevel on a door threshold of up to 20 mm (the bevel's angle, 25 degrees, waits on a unit)": {
+"id": 492,
+"n": 33,
+"tag": null,
+"links": [
+"d450"
+],
+"tr": 442
+},
+"REF-01120|9|0.90|>=|clear opening of doors and gates; the text marks it as departing from the general rule ASR A1.7": {
+"id": 493,
+"n": 34,
+"tag": null,
+"tr": 443
+},
+"REF-01120|6|25|<=|opening a powered door or gate by hand when its power fails, also on escape routes": {
+"id": 494,
+"n": 35,
+"tag": null,
+"tr": 444
+},
+"REF-01120|@gmw|8|=|safety marking on door leaves more than three quarters transparent, given as an example": {
+"id": 495,
+"n": 36,
+"tag": null,
+"links": [
+"MOB",
+"d465",
+"LPA",
+"d445"
+],
+"tr": 445
+},
+"REF-01120|@gmh|40 to 70|between|lower safety marking on door leaves more than three quarters transparent, given as an example": {
+"id": 496,
+"n": 37,
+"tag": null,
+"links": [
+"MOB",
+"d465",
+"LPA",
+"d445"
+],
+"tr": 446
+},
+"REF-01120|@gmh|120 to 160|between|upper safety marking on door leaves more than three quarters transparent, given as an example": {
+"id": 497,
+"n": 38,
+"tag": null,
+"links": [
+"MOB",
+"d465",
+"LPA",
+"d445"
+],
+"tr": 447
+},
+"REF-01120|@crush|900|>=|between the rear edges of powered sliding door leaves and fixed parts, where crushing is not otherwise ruled out": {
+"id": 498,
+"n": 39,
+"tag": null,
+"tr": 448
+},
+"REF-01120|@crush|900|>=|behind the leaf of a powered hinged or folding door at its widest opening": {
+"id": 499,
+"n": 40,
+"tag": null,
+"tr": 449
+},
+"REF-01120|@cross|2.5|<=|traffic routes in workplaces used with a rollator or wheelchair": {
+"id": 500,
+"n": 41,
+"tag": null,
+"tr": 450
+},
+"REF-01120|3|6|<=|sloped traffic route in a workplace; the text says a ramp under DIN 18040-1 4.3.8 is a separate structure this rule does not treat": {
+"id": 501,
+"n": 42,
+"tag": null,
+"tr": 451
+},
+"REF-01120|3|3|>|slope of a traffic route above which landings are required; a condition, not a limit": {
+"id": 502,
+"n": 43,
+"tag": "c3",
+"tr": 452
+},
+"REF-01120|12|10|<=|length of a sloped traffic route from which landings are required, where the slope is more than 3 %": {
+"id": 503,
+"n": 44,
+"tag": "r10",
+"tr": 453
+},
+"REF-01120|@landl|1.50|>=|landing on a sloped traffic route longer than 10 m with a slope of more than 3 %": {
+"id": 504,
+"n": 45,
+"tag": "l15",
+"tr": 454
+},
+"REF-01120|@thr|20|<=|thresholds on traffic routes, which must otherwise have none; the difference to be evened out by a bevel": {
+"id": 505,
+"n": 46,
+"tag": null,
+"links": [
+"d450"
+],
+"tr": 455
+},
+"REF-01120|@edge|0.10|>=|side of a sloped traffic route and its landings, as one way to stop rolling off, tipping or falling": {
+"id": 506,
+"n": 47,
+"tag": null,
+"tr": 456
+},
+"REF-01120|4|1.50|>=|traffic route in a workplace where a wheelchair user and another person must pass": {
+"id": 507,
+"n": 48,
+"tag": null,
+"tr": 457
+},
+"REF-01120|4|1.80|>=|traffic route in a workplace where two wheelchair users must pass": {
+"id": 508,
+"n": 49,
+"tag": null,
+"tr": 458
+},
+"REF-01120|4|1.00|>=|traffic route in a workplace that can be seen along as far as the next passing space": {
+"id": 509,
+"n": 50,
+"tag": null,
+"tr": 459
+},
+"REF-01120|4|0.90|>=|aisles to assigned workplaces, maintenance aisles and aisles to equipment used now and then": {
+"id": 512,
+"n": 53,
+"tag": null,
+"tr": 462
+},
+"REF-01120|5|1.50|>=|turning space at a dead-end aisle; the alternative is a reversing distance of at most 3 m": {
+"id": 513,
+"n": 54,
+"tag": null,
+"tr": 463
+},
+"REF-01120|@revers|3|<=|dead-end aisle with no turning space": {
+"id": 514,
+"n": 55,
+"tag": null,
+"tr": 464
+},
+"REF-01120|@randz|0.90|>=|route shared with vehicles in a workplace": {
+"id": 515,
+"n": 56,
+"tag": null,
+"tr": 465
+},
+"REF-01120|@randz|0.50|>=|route for vehicles only, where speed is held to 6 km/h and stepping aside is possible, or the vehicle detects people": {
+"id": 516,
+"n": 57,
+"tag": null,
+"tr": 466
+},
+"REF-01120|11|2.10|>=|space beneath a stair: below this clear height it must be guarded so that nobody can walk under it": {
+"id": 517,
+"n": 58,
+"tag": null,
+"tr": 467
+},
+"REF-01120|11|2.10|>=|space beneath an escalator or moving walk: below this clear height it must be guarded so that nobody can walk under it": {
+"id": 518,
+"n": 59,
+"tag": null,
+"tr": 468
+},
+"REF-01120|@under|2|<=|closed stair steps with sloping risers; undercutting is otherwise not permitted, except on stairs used only as a downward escape route": {
+"id": 519,
+"n": 60,
+"tag": null,
+"tr": 469
+},
+"REF-01120|@hrh|0.80 to 0.90|between|stair handrails on both sides": {
+"id": 520,
+"n": 61,
+"tag": null,
+"tr": 470
+},
+"REF-01120|@hrh|0.65|=|additional stair handrail for people of short stature": {
+"id": 521,
+"n": 62,
+"tag": null,
+"tr": 471
+},
+"REF-01120|@reachh|0.85 to 1.05|between|controls of manual fire call points, wall-mounted or on call columns": {
+"id": 522,
+"n": 63,
+"tag": null,
+"links": [
+"MOB",
+"d465"
+],
+"tr": 472
+},
+"REF-01120|@reachh|0.80 to 1.05|between|fire extinguishing equipment": {
+"id": 523,
+"n": 64,
+"tag": null,
+"links": [
+"LPA",
+"d445"
+],
+"tr": 473
+},
+"REF-01120|4|1.00|>=|escape route used in the direction of escape without meeting anyone": {
+"id": 524,
+"n": 65,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 474
+},
+"REF-01120|4|0.90|>=|local narrowing of an escape route by fittings, equipment or doors (up to 5 people) or by doors (up to 20 people)": {
+"id": 525,
+"n": 66,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 475
+},
+"REF-01120|4|1.50|>=|escape route on which people with disabilities meet others moving the other way": {
+"id": 526,
+"n": 67,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 476
+},
+"REF-01120|@latch|50|>=|beside the handle of a hinged door on an escape route, both sides of the door": {
+"id": 529,
+"n": 70,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 479
+},
+"REF-01120|@reachh|0.85|<=|controls and unlocking devices of doors on escape routes, for wheelchair users whose hand and arm movement is restricted; other heights allowed in justified single cases": {
+"id": 530,
+"n": 71,
+"tag": null,
+"links": [
+"LMB",
+"d440",
+"d445"
+],
+"tr": 480
+},
+"REF-01120|6|25|<=|controls and unlocking devices of doors on escape routes; otherwise electric unlocking": {
+"id": 531,
+"n": 72,
+"tag": null,
+"links": [
+"LMB",
+"d440",
+"d445"
+],
+"tr": 481
+},
+"REF-01120|@ctrld|2.50|>=|emergency-open button of an electrically unlocked escape door, on the side into which the door opens": {
+"id": 532,
+"n": 73,
+"tag": null,
+"links": [
+"LMB",
+"d440",
+"d445"
+],
+"tr": 482
+},
+"REF-01120|@ctrld|1.50|>=|emergency-open button of an electrically unlocked escape door, on the side away from the opening leaf": {
+"id": 533,
+"n": 74,
+"tag": null,
+"links": [
+"LMB",
+"d440",
+"d445"
+],
+"tr": 483
+},
+"REF-01120|5|1.20|>=|break rooms: movement space where furniture can be rolled under; the shorter side (1.50 m x 1.50 m where it cannot)": {
+"id": 535,
+"n": 76,
+"tag": null,
+"tr": 485
+},
+"REF-01120|@reachh|120|<=|break rooms: appliances for warming and cooling food, frontal approach; upper limit of reach": {
+"id": 536,
+"n": 77,
+"tag": null,
+"tr": 486
+},
+"REF-01120|@kneeh|36|>=|break rooms: toe space under an appliance approached from the front (the canteen drawing and text give 35 cm for the same space)": {
+"id": 537,
+"n": 78,
+"tag": null,
+"tr": 487
+},
+"REF-01120|@kneed|15|>=|break rooms: depth of the toe space under an appliance approached from the front": {
+"id": 538,
+"n": 79,
+"tag": null,
+"tr": 488
+},
+"REF-01120|@surfh|80|<=|break rooms: top of a surface a wheelchair user rolls under": {
+"id": 539,
+"n": 80,
+"tag": null,
+"tr": 489
+},
+"REF-01120|@kneeh|67|>=|break rooms: knee space under a surface, over a depth of at least 30 cm from its front edge": {
+"id": 540,
+"n": 81,
+"tag": null,
+"tr": 490
+},
+"REF-01120|@kneeh|35|>=|break rooms: toe space under a surface, at a depth of at least 55 cm from its front edge": {
+"id": 541,
+"n": 82,
+"tag": null,
+"tr": 491
+},
+"REF-01120|@kneed|30|>=|break rooms: depth over which the knee space keeps its full height": {
+"id": 542,
+"n": 83,
+"tag": null,
+"tr": 492
+},
+"REF-01120|@kneed|55|>=|break rooms: whole depth of the space under a surface, at toe height": {
+"id": 543,
+"n": 84,
+"tag": null,
+"tr": 493
+},
+"REF-01120|@breakt|300|<=|break rooms and break areas, on foot, with aids or with transport the employer provides; the source states 5 minutes": {},
+"REF-01120|@reachh|0.85 to 1.05|between|first-aid boxes": {
+"id": 544,
+"n": 86,
+"tag": null,
+"links": [
+"LPA",
+"d445"
+],
+"tr": 494
+},
+"REF-01120|@reachh|0.85 to 1.05|between|controls of emergency reporting devices, wall-mounted or on call columns": {
+"id": 545,
+"n": 87,
+"tag": null,
+"links": [
+"MOB",
+"d465"
+],
+"tr": 495
+},
+"REF-01120|5|1.20|>=|canteens: movement space where furniture can be rolled under; the shorter side (1.50 m x 1.50 m where it cannot)": {
+"id": 550,
+"n": 92,
+"tag": null,
+"tr": 500
+},
+"REF-01120|@reachh|40 to 120|between|canteens: reach from a wheelchair; also applied to people of short stature (item 3)": {
+"id": 551,
+"n": 93,
+"tag": null,
+"links": [
+"LPA",
+"d445"
+],
+"tr": 501
+},
+"REF-01120|@reachh|85|=|canteens: the best reach height from a wheelchair, within the range of 40 to 120 cm; also applied to people of short stature (item 3)": {
+"id": 552,
+"n": 94,
+"tag": null,
+"links": [
+"LPA",
+"d445"
+],
+"tr": 502
+},
+"REF-01120|@kneeh|35|>=|canteens: toe space under a counter or appliance approached from the front; also applied to people of short stature (item 3)": {
+"id": 553,
+"n": 95,
+"tag": null,
+"tr": 503
+},
+"REF-01120|@kneed|15|>=|canteens: depth of the toe space under a counter or appliance approached from the front": {
+"id": 554,
+"n": 96,
+"tag": null,
+"tr": 504
+},
+"REF-01120|@reachd|40|<=|canteens: reach from a wheelchair, frontal or side approach; also applied to people of short stature (item 3)": {
+"id": 555,
+"n": 97,
+"tag": null,
+"links": [
+"LPA",
+"d445"
+],
+"tr": 505
+},
+"REF-01120|4|80|>=|canteens: way to cutlery, self-service counter, tray return and food warming, for people who use a rollator or walking aid": {
+"id": 556,
+"n": 98,
+"tag": null,
+"links": [
+"d450"
+],
+"tr": 506
+},
+"REF-01120|5|1.20|>=|canteens: additional space where a rollator or walking-aid user must turn; a square, side length": {
+"id": 557,
+"n": 99,
+"tag": null,
+"links": [
+"d450"
+],
+"tr": 507
+},
+"REF-01120|4|90|>=|canteens: way to cutlery, self-service counter, tray return and food warming, for wheelchair users": {
+"id": 558,
+"n": 100,
+"tag": null,
+"tr": 508
+},
+"REF-01120|5|1.50|>=|canteens: additional space where a wheelchair user must turn; a square, side length": {
+"id": 559,
+"n": 101,
+"tag": null,
+"tr": 509
+},
+"REF-01120|@reachw|80|<=|canteens: kettle, microwave and the like on a work surface, wheelchair user approaching from the front": {
+"id": 560,
+"n": 102,
+"tag": null,
+"tr": 510
+},
+"REF-01120|@reachd|40|<=|canteens: kettle, microwave and the like on a work surface, wheelchair user approaching from the front": {
+"id": 561,
+"n": 103,
+"tag": null,
+"tr": 511
+},
+"REF-01120|@surfh|80|<=|canteens: top of a surface a wheelchair user rolls under": {
+"id": 562,
+"n": 104,
+"tag": null,
+"tr": 512
+},
+"REF-01120|@kneeh|67|>=|canteens: knee space under a surface, over a depth of at least 30 cm from its front edge; toe space is at least 35 cm high to a depth of 55 cm": {
+"id": 563,
+"n": 105,
+"tag": null,
+"tr": 513
+},
+"REF-01120|@kneed|55|>=|canteens: whole depth of the space under a surface, at toe height": {
+"id": 564,
+"n": 106,
+"tag": null,
+"tr": 514
+},
+"REF-01120|@kneeh|35|>=|canteens: toe space under a surface, at a depth of at least 55 cm from its front edge": {
+"id": 565,
+"n": 107,
+"tag": null,
+"tr": 515
+},
+"REF-01120|@kneed|30|>=|canteens: depth over which the knee space keeps its full height": {
+"id": 566,
+"n": 108,
+"tag": null,
+"tr": 516
+},
+"REF-01120|V:twosense|Alarmierung von Beschäftigten mit Seh- oder Hörbehinderungen erfordert die Berücksichtigung des Zwei-Sinne-Prinzips|None|alarms in workplaces with fire detection and fire-fighting equipment": {
+"id": 567,
+"n": 109,
+"tag": null,
+"links": [
+"BLIND",
+"b210"
+],
+"tr": 517
+},
+"REF-01120|V:TERM-026|ersatzweise taktile oder visuelle Alarmsignale, z. B. Vibrationsalarm mit mobilen Endgeräten, Funkmelder, digitale Melder oder Anzeige auf Bildschirmen|None|alarms for employees who cannot perceive acoustic signals": {
+"id": 568,
+"n": 110,
+"tag": null,
+"tr": 518
+},
+"REF-01120|V:TERM-010|taktile Kennzeichnungen in einem ausreichenden Abstand von Hindernissen und Gefahrenstellen|None|floor markings before obstacles and hazards such as stairs that can be walked under; the distance is not given": {
+"id": 569,
+"n": 111,
+"tag": null,
+"tr": 519
+},
+"REF-01120|V:eyelevel|aus ihrer Augenhöhe erkennbar|None|safety signs; no height is given": {
+"id": 570,
+"n": 112,
+"tag": null,
+"links": [
+"LPA",
+"d445"
+],
+"tr": 520
+},
+"REF-01120|V:floorc|sollen ebenmäßig und kurzflorig sein|None|carpets, carpet tiles and entrance matting at workplaces; no pile height is given": {
+"id": 571,
+"n": 113,
+"tag": null,
+"tr": 521
+},
+"REF-01120|V:grating|wenn sie keine Stolperstellen darstellen und das Hängenbleiben z. B. von Gehstöcken, Langstöcken und Hundepfoten (Assistenzhund) vermieden wird|None|floor gratings at workplaces": {
+"id": 572,
+"n": 114,
+"tag": null,
+"links": [
+"BLIND",
+"b210"
+],
+"tr": 522
+},
+"REF-01120|V:lowrefl|aus reflexionsarmem Material|None|floors at workplaces, for people with a visual impairment": {
+"id": 573,
+"n": 115,
+"tag": null,
+"tr": 523
+},
+"REF-01120|8|zur besseren Orientierung visuell kontrastierend von anderen Bauteilen, z. B. Wänden und Türen, abheben|None|floors against walls and doors; no contrast value is given": {
+"id": 574,
+"n": 116,
+"tag": null,
+"tr": 524
+},
+"REF-01120|8|Kontrast zwischen Wand und Tür sowie zwischen Bedienelement und Türflügel|None|doors against walls and door handles against leaves; no contrast value is given": {
+"id": 575,
+"n": 117,
+"tag": null,
+"tr": 525
+},
+"REF-01120|8|mindestens an der Stufenvorderkante visuell kontrastierend|None|first and last step of a stair flight, at least at the nosing; no contrast value is given": {
+"id": 576,
+"n": 118,
+"tag": null,
+"tr": 526
+},
+"REF-01120|8|sollen Handläufe sich visuell kontrastierend vom Hintergrund abheben|None|stair handrails against their background; no contrast value is given": {
+"id": 577,
+"n": 119,
+"tag": null,
+"tr": 527
+},
+"REF-01120|V:TERM-069|an Handläufen taktile Informationen zur Orientierung|None|stair handrails, for example the storey": {
+"id": 578,
+"n": 120,
+"tag": null,
+"tr": 528
+},
+"REF-01120|V:TERM-010|über die gesamte Treppenbreite taktil erfassbar|None|top step of a stair flight, across the whole width": {
+"id": 579,
+"n": 121,
+"tag": null,
+"tr": 529
+},
+"REF-01120|V:karus|eine Drehflügel- oder eine Schiebetür anzuordnen|None|beside a manual revolving door; blind employees need the second door beside powered revolving doors too": {
+"id": 580,
+"n": 122,
+"tag": null,
+"links": [
+"d465",
+"BLIND",
+"b210"
+],
+"tr": 530
+},
+"REF-01120|V:power|sind kraftbetätigte Türen und Tore vorzusehen|None|where the force of 25 N or the torque of 2.5 Nm cannot be kept": {
+"id": 581,
+"n": 123,
+"tag": null,
+"tr": 531
+},
+"REF-01120|V:TERM-004|Drehgriffe (z. B. Knäufe) oder eingelassene Griffe sollen nicht verwendet werden|None|door handles; the clause asks for handles shaped to the hand and for no combined turning and pressing": {
+"id": 582,
+"n": 124,
+"tag": null,
+"tr": 532
+},
+"REF-01120|V:pullbar|eine horizontale Griffstange als Schließhilfe geeignet|None|pulling a door shut from a wheelchair; no height or length is given": {
+"id": 583,
+"n": 125,
+"tag": null,
+"tr": 533
+},
+"REF-01120|V:control|Für sehbehinderte und blinde Beschäftigte sind Sensortasten nicht zulässig|None|controls of doors and gates": {
+"id": 584,
+"n": 126,
+"tag": null,
+"tr": 534
+},
+"REF-01120|V:closer|durch die Einstellung der Schließverzögerung|None|doors that close by themselves must not endanger these employees; no delay is given": {
+"id": 585,
+"n": 127,
+"tag": null,
+"links": [
+"d465",
+"LMB",
+"d440"
+],
+"tr": 535
+},
+"REF-01120|V:sensor|die Belange von kleinwüchsigen (Unterlaufen), blinden (Tastbereich des Langstockes) und gehbehinderten (Gehgeschwindigkeit) Beschäftigten zu berücksichtigen|None|motion sensors that open doors: detecting short people, the reach of a long cane, and slow walking": {
+"id": 586,
+"n": 128,
+"tag": null,
+"links": [
+"BLIND",
+"b210",
+"MOB",
+"d450"
+],
+"tr": 536
+},
+"REF-01120|V:handrail|müssen Treppen beidseitig Handläufe haben, die nicht unterbrochen sind|None|stairs, for example for a person with paralysis of one arm": {
+"id": 587,
+"n": 129,
+"tag": null,
+"tr": 537
+},
+"REF-01120|V:handrail|die Enden der wandseitigen Handläufe am Anfang und Ende von Treppen um das Maß des Auftritts|None|wall-side stair handrails run on at the top and bottom by the depth of one tread; the sentence ends on the next page": {
+"id": 588,
+"n": 130,
+"tag": null,
+"tr": 538
+},
+"REF-01120|V:closedr|müssen Treppen geschlossene Stufen haben|None|stairs, except those used only as a downward escape route": {
+"id": 589,
+"n": 131,
+"tag": null,
+"tr": 539
+},
+"REF-01120|V:stairalt|sind an Treppen alternative Maßnahmen zu treffen, z. B. Schrägrampen, Treppensteighilfen, Treppenlifte, Plattformaufzüge oder Aufzüge|None|stairs in workplaces": {
+"id": 590,
+"n": 132,
+"tag": null,
+"tr": 540
+},
+"REF-01120|V:turnst|ein alternativer Verkehrsweg|None|where a turnstile stands at a route junction; the escape-route clause asks the same": {
+"id": 591,
+"n": 133,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 541
+},
+"REF-01120|V:aidspace|zusätzliche Flächen notwendig, z. B. für persönliche Assistenz, Assistenzhund (z. B. Blindenführhund), medizinische Hilfsmittel oder Elektrorollstuhl|None|workrooms, decided case by case; no area is given": {
+"id": 592,
+"n": 134,
+"tag": null,
+"links": [
+"BLIND",
+"b210"
+],
+"tr": 542
+},
+"REF-01120|V:remote|sollen Fernsteuerungen (z. B. Fernbedienungen) eingesetzt werden|None|windows and rooflights whose controls cannot otherwise be made usable": {
+"id": 593,
+"n": 135,
+"tag": null,
+"links": [
+"LMB",
+"d440",
+"d445"
+],
+"tr": 543
+},
+"REF-01120|V:TERM-074|wenn Beschäftigte mit psychischer Behinderung, Echter Migräne oder Tinnitus eine Rückzugsmöglichkeit benötigen|None|a break room or break area is to be provided whatever the number of employees when a disability requires it": {
+"id": 594,
+"n": 136,
+"tag": null,
+"tr": 544
+},
+"REF-01120|V:TERM-074|durch Bereitstellung eines ruhigen Bereichs oder durch raumakustische Maßnahmen|None|canteens, where the disability requires it (the clause names migraine, autism spectrum and hearing impairment)": {
+"id": 595,
+"n": 137,
+"tag": null,
+"links": [
+"DEAF",
+"b230"
+],
+"tr": 545
+},
+"REF-01120|V:lowseat|müssen Tische und Sitzgelegenheiten nutzbar sein, z. B. durch Anpassen der Sitzhöhe sowie Bereitstellen einer Fußstütze und Aufstiegshilfe|None|break rooms and canteens; no height is given": {
+"id": 596,
+"n": 138,
+"tag": null,
+"tr": 546
+},
+"REF-01120|V:TERM-086|ist auf die verständliche Übermittlung zu achten, z. B. durch Leichte Sprache|None|fire safety rules and conduct in case of fire": {
+"id": 597,
+"n": 139,
+"tag": null,
+"tr": 547
+},
+"REF-01119|14|35|<=|sound pressure level from building services in the office of a hard-of-hearing employee, A-weighted; the page prints L p ≤ 35 dB(A), and its text layer drops the sign": {
+"id": 598,
+"n": 142,
+"tag": null,
+"tr": 548
+},
+"REF-01119|7|so kurz wie möglich|None|office of a hard-of-hearing employee; the reason given is the poor time resolution of the impaired ear": {
+"id": 599,
+"n": 144,
+"tag": "dir7",
+"tr": 549
+},
+"REF-01119|@absh|0.8 to 2.0|between|wall absorption placed at the mouth and ear level of seated and standing people; about": {
+"id": 601,
+"n": 146,
+"tag": null,
+"tr": 551
+},
+"REF-01119|V:TERM-049|nicht nur an der Decke hochgradig wirksame Schallabsorptionsmaterialien vorzusehen, sondern zusätzlich auch an zwei (senkrecht zueinander stehenden) Wänden|None|single office of a hard-of-hearing employee": {
+"id": 602,
+"n": 147,
+"tag": null,
+"tr": 552
+},
+"REF-01119|V:single|Einzelbüros vorteilhaft|None|offices of hard-of-hearing employees, who cannot well shut out colleagues' noise; personal preference and need for security also count": {
+"id": 603,
+"n": 148,
+"tag": null,
+"tr": 553
+},
+"REF-01119|V:vent|schallgedämmte Lüftungsöffnungen|None|ventilation of the office of a hard-of-hearing employee while outside noise is kept out": {
+"id": 604,
+"n": 149,
+"tag": null,
+"tr": 554
+},
+"REF-01119|V:TERM-013|muss in allen Räumen, in denen sich eine hörgeschädigte Person allein aufhält oder aufhalten kann, auch eine unmissverständliche optische Signalisierung erfolgen|None|office buildings with an acoustic alarm; toilets are named as such rooms": {
+"id": 605,
+"n": 150,
+"tag": null,
+"tr": 555
+},
+"REF-01119|V:visdoor|wenn die Flurtür eine zumindest transluzente Verglasung aufweist|None|door from the corridor to the office of a hard-of-hearing employee; clear glass only if every door in the building has it, so that the person does not feel watched": {
+"id": 606,
+"n": 151,
+"tag": null,
+"tr": 556
+},
+"REF-01119|V:lipread|dass die Tür (zumindest aus dem Augenwinkel heraus) im Blickfeld liegt|None|desk of a person with severe hearing loss, to avoid being startled and to light the face of the person entering": {
+"id": 607,
+"n": 152,
+"tag": null,
+"tr": 557
+},
+"REF-01119|V:TERM-006|Höranlage kleinerer Bauart installiert oder eine FM-Anlage verfügbar sein|None|meeting room, at the preferred seat of the hard-of-hearing person, at a round or oval table with the back to the window; an inductive system": {
+"id": 608,
+"n": 153,
+"tag": null,
+"tr": 558
+},
+"REF-01121|V:TERM-012|die Einrichtung beruhigter Bereiche, insbesondere in Form von Ruheräumen oder eigenen Zonen im Schulbereich|None|schools; asked for under the barrier of loudness and repeated for many others": {
+"id": 615,
+"n": 153,
+"tag": null,
+"tr": 565
+},
+"REF-01121|V:TERM-012|dass diese möglichst erschütterungsarm sind|None|low-stimulus rooms in schools": {
+"id": 616,
+"n": 154,
+"tag": null,
+"tr": 566
+},
+"REF-01121|V:TERM-074|dass dies sowohl eine Frage des Vorhandenseins solcher Rückzugsorte ist als auch der Erlaubnis, solche Orte überhaupt benutzen zu dürfen|None|places to withdraw to in schools: a quiet room, the library, or staying in the classroom at break": {
+"id": 617,
+"n": 155,
+"tag": null,
+"tr": 567
+},
+"REF-01121|V:TERM-049|bauliche Maßnahmen, wie schallschluckende Bodenbeläge, Enthallung, Wandbehang|None|classrooms": {
+"id": 618,
+"n": 156,
+"tag": null,
+"tr": 568
+},
+"REF-01121|14|Vermeidung entsprechender Töne durch Verwendung geräuscharmer Hardware und Geräte|None|classrooms: sounds others do not hear, from computers, fluorescent tubes, ticking clocks, radiators and smartboards": {
+"id": 619,
+"n": 157,
+"tag": null,
+"tr": 569
+},
+"REF-01121|@rw|schallisolierte Fenster|None|classrooms, against noise from outside; no value is given": {
+"id": 620,
+"n": 159,
+"tag": null,
+"tr": 570
+},
+"REF-01121|V:signal|einem tieftönigen Gong statt einer hohen und schrillen Klingel|None|school bell and whistle; visual signals are named as another way": {
+"id": 621,
+"n": 160,
+"tag": null,
+"tr": 571
+},
+"REF-01121|V:TERM-028|dass es „Schnellstraßen“ und „Schneckenwege“ gibt|None|school corridors and stairs": {
+"id": 622,
+"n": 161,
+"tag": null,
+"tr": 572
+},
+"REF-01121|V:TERM-028|klare Hinweise zu den Räumen in Form klarer Raumbeschriftungen und farblicher Hinweise|None|schools where pupils must change rooms": {
+"id": 623,
+"n": 162,
+"tag": null,
+"tr": 573
+},
+"REF-01121|V:const|die Lernumgebung möglichst unverändert zu lassen|None|classrooms: seating plan, tables and appearance": {
+"id": 624,
+"n": 163,
+"tag": null,
+"tr": 574
+},
+"REF-01121|V:pattern|auf Bodenmuster gänzlich zu verzichten|None|floors in schools; ordered patterns that one does not step on the lines of come second": {
+"id": 625,
+"n": 164,
+"tag": null,
+"tr": 575
+},
+"REF-01121|V:sparse|Generell kann eine sparsame Einrichtung und Gestaltung ebenfalls helfen|None|classrooms": {
+"id": 626,
+"n": 165,
+"tag": null,
+"tr": 576
+},
+"REF-01121|V:colour|eine ruhige Gestaltung mit Vermeidung bestimmter, zumeist starker, greller oder kontrastierender Farben|None|colour in texts, boards and markings in classrooms, not stated for building surfaces": {
+"id": 627,
+"n": 166,
+"tag": null,
+"tr": 577
+},
+"REF-01121|V:TERM-085|die generelle Vermeidung von Gerüchen|None|schools: deodorant, perfume, cleaning agents, drains, soap": {
+"id": 628,
+"n": 167,
+"tag": null,
+"tr": 578
+},
+"REF-01121|V:sepeat|Essens- und Lernräume gut voneinander zu trennen|None|schools": {
+"id": 629,
+"n": 168,
+"tag": null,
+"tr": 579
+},
+"REF-01121|4|Generell sollte in Räumen und Fluren ausreichend Platz vorhanden sein|None|classrooms and corridors, so that people do not come too close; space between tables is named too; no width is given": {
+"id": 630,
+"n": 169,
+"tag": null,
+"tr": 580
+},
+"REF-01121|V:vibr|indem sie etwa von Schwingungsquellen wie Straßen entfernt gebaut werden|None|siting of school buildings; floors that absorb vibration are named next": {
+"id": 631,
+"n": 170,
+"tag": null,
+"tr": 581
+},
+"REF-01121|V:floorc|Bodenunebenheiten zu vermeiden und gegebenenfalls schnell zu reparieren|None|floors, stairs and yards of schools": {
+"id": 632,
+"n": 171,
+"tag": null,
+"tr": 582
+},
+"REF-01121|V:floorc|dass die Bodenbeschaffenheit einheitlich bleibt|None|floors of schools: material and pattern of paving and tiles; floors should also not be slippery": {
+"id": 633,
+"n": 172,
+"tag": null,
+"tr": 583
+},
+"REF-01121|V:TERM-010|Haptische Signale, zum Beispiel Leitstreifen, sind davon explizit ausgenommen|None|uneven floors as a barrier: guiding strips are excepted; the handbook takes it from the autistic self-help group Enthinderungsselbsthilfe (2008)": {
+"id": 610,
+"n": 174,
+"tag": null,
+"tr": 560
+},
+"REF-01121|V:storage|dezidierte Ablageorte und -flächen bereitgestellt werden|None|classrooms; personal hooks in cloakrooms are named too": {
+"id": 634,
+"n": 174,
+"tag": null,
+"tr": 584
+},
+"REF-01121|V:dimm|LED-Lampen, gegebenenfalls auch dimmbare Lampen|None|classrooms, in place of fluorescent tubes": {
+"id": 635,
+"n": 175,
+"tag": null,
+"tr": 585
+},
+"REF-01121|V:daylight|Möglichst natürliches Licht zu bevorzugen|None|classrooms; some prefer indirect lighting": {
+"id": 636,
+"n": 176,
+"tag": null,
+"tr": 586
+},
+"REF-01121|V:tasklight|Eine Individualisierung der Beleuchtung, durch Schreibtischlampen an den einzelnen Arbeitsplätzen|None|classrooms": {
+"id": 637,
+"n": 177,
+"tag": null,
+"tr": 587
+},
+"REF-01121|V:flicker|Ein Flackern der Lampen ist zudem zu vermeiden|None|school lighting; from the handbook's literature part": {
+"id": 611,
+"n": 179,
+"tag": null,
+"tr": 561
+},
+"REF-01121|V:shade|Vorhänge, Jalousien und ähnliches werden als Entlastungsmöglichkeit wahrgenommen|None|classrooms, against direct sunlight on a person or on the board": {
+"id": 638,
+"n": 179,
+"tag": null,
+"tr": 588
+},
+"REF-01121|V:lowrefl|sollten glänzende Bodenmaterialien vermieden bzw. nicht auf Hochglanz gereinigt werden|None|school floors": {
+"id": 639,
+"n": 180,
+"tag": null,
+"tr": 589
+},
+"REF-01121|V:lowrefl|allgemein flächiges Glas, auch an Gebäudefassaden oder an Türen, zu vermeiden|None|school windows, doors and facades": {
+"id": 640,
+"n": 181,
+"tag": null,
+"tr": 590
+},
+"REF-01121|V:draught|Bessere Abdichtungen (zum Beispiel der Fenster)|None|classrooms; steady ventilation and airing during breaks are named too": {
+"id": 641,
+"n": 182,
+"tag": null,
+"tr": 591
+},
+"REF-01121|V:TERM-063|möglichst konstante Temperaturen|None|schools: heating, cooling, insulation, shutters and timed airing; no temperature is given": {
+"id": 642,
+"n": 183,
+"tag": null,
+"tr": 592
+},
+"REF-01121|V:texture|möglichst glatte Holz- oder Kunststoffoberflächen|None|chairs in schools": {
+"id": 643,
+"n": 184,
+"tag": null,
+"tr": 593
+},
+"REF-01120|@landl|1.50|>=|landing on a sloped traffic route of 10 m or more with a slope of more than 3 %": {
+"id": 644,
+"n": 45,
+"tag": "l15",
+"tr": 611
+},
+"REF-01120|4|1.50|>=|escape route on which people with disabilities meet other people with disabilities": {
+"id": 645,
+"n": 67,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 612
+},
+"REF-01120|@move|1.50|>=|movement space at a workplace for transferring from a wheelchair to a work chair; a square, side length": {
+"id": 646,
+"n": 0,
+"tag": null,
+"tr": 613
+},
+"REF-01120|@move|1.50|>=|transfer space from an outdoor to an indoor wheelchair at a wheelchair parking place outside the workroom; the shorter side": {
+"id": 647,
+"n": 1,
+"tag": null,
+"tr": 614
+},
+"REF-01120|@move|1.80|>=|transfer space from an outdoor to an indoor wheelchair at a wheelchair parking place outside the workroom; the longer side": {
+"id": 648,
+"n": 2,
+"tag": null,
+"tr": 615
+},
+"REF-01120|@move|1.20|>=|width of the movement space at adjoining workplaces with no partition between them, provided the workplace can still be reached": {
+"id": 649,
+"n": 5,
+"tag": null,
+"tr": 616
+},
+"REF-01120|@move|150|>=|movement space on the side of a hinged door into which it does not open, where a facing wall bounds it (A1.7 (3))": {
+"id": 650,
+"n": 15,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 617
+},
+"REF-01120|@move|150|>=|movement spaces in front of a sliding door, where facing walls bound them (A1.7 (4))": {
+"id": 651,
+"n": 16,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 618
+},
+"REF-01120|@move|150|>=|movement space on the side into which a hinged door opens; the square's width and depth are both given as this figure": {
+"id": 652,
+"n": 17,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 619
+},
+"REF-01120|@move|120|>=|depth of the movement space on the side of a hinged door into which it does not open; its width is at least 150 cm": {
+"id": 653,
+"n": 18,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 620
+},
+"REF-01120|@move|120|>=|depth of the movement space on each side of a sliding door": {
+"id": 654,
+"n": 19,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 621
+},
+"REF-01120|@move|1.30|>=|length of the movement space at every point of the passage through a powered revolving door": {
+"id": 655,
+"n": 22,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 622
+},
+"REF-01120|@move|1.00|>=|width of the movement space at every point of the passage through a powered revolving door": {
+"id": 656,
+"n": 23,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 623
+},
+"REF-01120|@move|1.50|>=|movement space at door controls approached from the front; a square, side length": {
+"id": 657,
+"n": 25,
+"tag": null,
+"tr": 624
+},
+"REF-01120|@move|1.20|>=|movement space at door controls approached from the side; the shorter side (the longer is 1.50 m)": {
+"id": 658,
+"n": 26,
+"tag": null,
+"tr": 625
+},
+"REF-01120|@move|1.50|>=|passing space on a narrower route for a wheelchair user and another person; a square, side length": {
+"id": 659,
+"n": 51,
+"tag": null,
+"tr": 626
+},
+"REF-01120|@move|1.80|>=|passing space on a narrower route for two wheelchair users; a square, side length": {
+"id": 660,
+"n": 52,
+"tag": null,
+"tr": 627
+},
+"REF-01120|@wall|größer als 0,26 m|None|doors on escape routes: wall thickness above which it must be checked that the handle can be reached; a trigger, not a limit": {
+"id": 661,
+"n": 68,
+"tag": null,
+"tr": 628
+},
+"REF-01120|@move|150|>=|movement space on the side into which a hinged door on an escape route opens; width and depth are both given as this figure": {
+"id": 662,
+"n": 69,
+"tag": null,
+"links": [
+"d465"
+],
+"tr": 629
+},
+"REF-01120|@move|1.50|>=|break rooms: transferring from a wheelchair to another seat; a square, side length": {
+"id": 663,
+"n": 75,
+"tag": null,
+"tr": 630
+},
+"REF-01120|@move|1.50|>=|staff accommodation: every room except the porch, for a wheelchair user; a square, side length": {
+"id": 664,
+"n": 87,
+"tag": null,
+"tr": 631
+},
+"REF-01120|@move|1.20|>=|staff accommodation: rooms for people who use a walking aid or rollator; a square, side length": {
+"id": 665,
+"n": 88,
+"tag": null,
+"tr": 632
+},
+"REF-01120|@move|1.50|>=|canteens: transferring from a wheelchair to another seat; a square, side length": {
+"id": 666,
+"n": 89,
+"tag": null,
+"tr": 633
+},
+"REF-01120|@move|1.20|>=|canteens: space for a rollator or walking aid; a square, side length": {
+"id": 667,
+"n": 90,
+"tag": null,
+"tr": 634
+},
+"REF-01119|@rw|45|>=|partition between the office of a hard-of-hearing employee and its neighbours, as weighted apparent sound reduction index; more where needed, because the person may unknowingly speak louder": {
+"id": 668,
+"n": 139,
+"tag": null,
+"tr": 635
+},
+"REF-01119|@rw|42|>=|partition between the office of a hard-of-hearing employee and its neighbours, as weighted apparent sound reduction index; the lesser alternative to 45 dB": {
+"id": 669,
+"n": 140,
+"tag": null,
+"tr": 636
+},
+"REF-01119|7|0.35|=|single office of about 50 cubic metres for a hard-of-hearing employee; target value calculated with the equation of DIN 18041, and the text asks for as short a time as possible": {
+"id": 670,
+"n": 142,
+"tag": null,
+"tr": 637
+},
+"REF-01119|7|0,8 (0,32 lg V/m³ - 0,17) s|None|office of a hard-of-hearing employee: ceiling on the mean reverberation time as a function of room volume V; the page prints the sign for at most, and its text layer drops it": {
+"id": 671,
+"n": 144,
+"tag": null,
+"tr": 638
+},
+"REF-01120|@kneed|30|>=|break rooms: depth rolled under furniture, overlapping the movement space": {
+"id": 672,
+"n": 184,
+"tag": null,
+"tr": 639
+},
+"REF-01120|@kneed|30|>=|canteens: depth rolled under furniture, overlapping the movement space": {
+"id": 673,
+"n": 185,
+"tag": null,
+"tr": 640
+},
+"REF-01120|@reachh|0.85|=|emergency-open button of a door on an escape route, where the door has electric unlocking because the force limits cannot be kept": {
+"id": 674,
+"n": 186,
+"tag": null,
+"tr": 641
+},
+"REF-01119|V:TERM-049|keine geschlossenen Schränke, sondern offene Regale für die Akten vorsehen|None|office of a hard-of-hearing employee where files take up the walls that would carry absorbent material; perforated cupboard fronts with absorbent filling are the alternative": {
+"id": 675,
+"n": 187,
+"tag": null,
+"tr": 642
+},
+"REF-01119|V:floorc|dass die auf harten Böden häufigen Störgeräusche auf Teppich nicht oder nur sehr stark vermindert entstehen|None|office of a hard-of-hearing employee; the guide says carpet absorbs less sound than is commonly thought": {
+"id": 676,
+"n": 188,
+"tag": null,
+"tr": 643
+},
+"REF-01119|V:visitsig|Eine Blitzleuchte kann man mit einem Bewegungsmelder (oder einer Kontakt-Fußmatte) koppeln|None|office of a hard-of-hearing employee, for people entering; flash lamps for calls and faxes are named too": {
+"id": 677,
+"n": 189,
+"tag": null,
+"tr": 644
+},
+"REF-01119|V:TERM-150|dass er näher am Fenster liegt, als alle anderen Sitzplätze|None|meeting room, for lipreading by natural daylight; elsewhere the guide asks for a round or oval table and the back to the window": {
+"id": 678,
+"n": 190,
+"tag": null,
+"tr": 645
+},
+"REF-01119|V:quietside|ein anderer – der Lärmquelle abgewandter – Raum|None|office building exposed to outside noise": {
+"id": 679,
+"n": 191,
+"tag": null,
+"tr": 646
+},
+"REF-01119|V:quietside|keine Türen in den Trennwänden zu Nachbarräumen|None|office of a hard-of-hearing employee": {
+"id": 680,
+"n": 192,
+"tag": null,
+"tr": 647
+},
+"REF-01121|V:daylight|natürliches Licht unter Umständen als zu hell empfunden|None|classrooms; stands against the wish of other respondents for natural light where possible": {
+"id": 681,
+"n": 193,
+"tag": null,
+"tr": 648
+},
+"REF-01121|V:lightchange|den starken Wechsel unterschiedlicher Lichtverhältnisse als belastend|None|schools; said by some respondents, where others object to brightness itself": {
+"id": 682,
+"n": 194,
+"tag": null,
+"tr": 649
+},
+"REF-01121|V:daylight|sowohl gegen zu helles als auch gegen diffuses Licht|None|schools; said of light in general, natural and artificial, so that indirect or diffuse light does not suit every respondent": {
+"id": 683,
+"n": 195,
+"tag": null,
+"tr": 650
+}
+}

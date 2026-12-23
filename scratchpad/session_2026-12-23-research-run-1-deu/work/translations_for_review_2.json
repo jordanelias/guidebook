@@ -1,0 +1,86 @@
+[
+ {
+  "translation_id": 639,
+  "ref_id": "REF-01120",
+  "german": "Abb. 2: Überlagerung von Stell- und Bewegungsflächen bei Unterfahrbarkeit von Ausstattungselementen (Maße in cm): ≥30",
+  "english": "Fig. 2: Overlap of furniture and movement spaces where furnishings can be rolled under (dimensions in cm): ≥30",
+  "setting_note": "break rooms: depth rolled under furniture, overlapping the movement space"
+ },
+ {
+  "translation_id": 640,
+  "ref_id": "REF-01120",
+  "german": "Abb. 2: Überlagerung von Stell- und Bewegungsflächen bei Unterfahrbarkeit von Ausstattungselementen (Maße in cm): ≥30",
+  "english": "Fig. 2: Overlap of furniture and movement spaces where furnishings can be rolled under (dimensions in cm): ≥30",
+  "setting_note": "canteens: depth rolled under furniture, overlapping the movement space"
+ },
+ {
+  "translation_id": 641,
+  "ref_id": "REF-01120",
+  "german": "Dabei muss die Not-Auf-Taste in einer Höhe von 0,85 m und mindestens 2,50 m vor der aufschlagenden Tür und 1,50 m in Gegenrichtung angebracht sein.",
+  "english": "The emergency-open button must then be fitted at a height of 0.85 m and at least 2.50 m in front of the opening door and 1.50 m in the opposite direction.",
+  "setting_note": "emergency-open button of a door on an escape route, where the door has electric unlocking because the force limits cannot be kept"
+ },
+ {
+  "translation_id": 642,
+  "ref_id": "REF-01119",
+  "german": "so sollte man keine geschlossenen Schränke, sondern offene Regale für die Akten vorsehen.",
+  "english": "one should provide open shelves for the files, not closed cupboards.",
+  "setting_note": "office of a hard-of-hearing employee where files take up the walls that would carry absorbent material; perforated cupboard fronts with absorbent filling are the alternative"
+ },
+ {
+  "translation_id": 643,
+  "ref_id": "REF-01119",
+  "german": "dass die auf harten Böden häufigen Störgeräusche auf Teppich nicht oder nur sehr stark vermindert entstehen, so dass der Raum auf diese Weise ruhiger wird.",
+  "english": "that the disturbing noises frequent on hard floors do not arise on carpet, or only in much reduced form, so that the room becomes quieter in this way.",
+  "setting_note": "office of a hard-of-hearing employee; the guide says carpet absorbs less sound than is commonly thought"
+ },
+ {
+  "translation_id": 644,
+  "ref_id": "REF-01119",
+  "german": "Eine Blitzleuchte kann man mit einem Bewegungsmelder (oder einer Kontakt-Fußmatte) koppeln und damit das Eintreten von Personen signalisieren.",
+  "english": "A flash light can be linked to a motion sensor (or a contact floor mat) and so signal that people are entering.",
+  "setting_note": "office of a hard-of-hearing employee, for people entering; flash lamps for calls and faxes are named too"
+ },
+ {
+  "translation_id": 645,
+  "ref_id": "REF-01119",
+  "german": "sollte der Sitzplatz einer hörgeschädigten Person in einem Besprechungsraum so angeordnet werden, dass er näher am Fenster liegt, als alle anderen Sitzplätze, weil die guthörenden Besprechungsteilnehmer leichter auf das Absehen verzichten können als schwerhörende Personen.",
+  "english": "the seat of a person with a hearing impairment in a meeting room should be placed nearer the window than all other seats, because participants with good hearing can more easily do without lipreading than people who are hard of hearing.",
+  "setting_note": "meeting room, for lipreading by natural daylight; elsewhere the guide asks for a round or oval table and the back to the window"
+ },
+ {
+  "translation_id": 646,
+  "ref_id": "REF-01119",
+  "german": "Auch sollte die Lage des Büroraumes im Gebäude geprüft und ggf. für einen Mitarbeiter mit Hörschädigung ein anderer – der Lärmquelle abgewandter – Raum gewählt werden.",
+  "english": "The position of the office in the building should also be checked and, where appropriate, another room, facing away from the noise source, chosen for an employee with a hearing impairment.",
+  "setting_note": "office building exposed to outside noise"
+ },
+ {
+  "translation_id": 647,
+  "ref_id": "REF-01119",
+  "german": "Auch sollte der Büroraum nur über die Flurtür erschlossen sein, aber keine Türen in den Trennwänden zu Nachbarräumen aufweisen.",
+  "english": "The office should also be entered only by the corridor door and have no doors in the partitions to neighbouring rooms.",
+  "setting_note": "office of a hard-of-hearing employee"
+ },
+ {
+  "translation_id": 648,
+  "ref_id": "REF-01121",
+  "german": "Neben künstlichen Lichtquellen wird aber auch natürliches Licht unter Umständen als zu hell empfunden. Direkte Sonneneinstrahlung sollte entsprechend vermieden werden.",
+  "english": "Besides artificial light sources, however, natural light too is in some circumstances felt to be too bright. Direct sunlight should accordingly be avoided.",
+  "setting_note": "classrooms; stands against the wish of other respondents for natural light where possible"
+ },
+ {
+  "translation_id": 649,
+  "ref_id": "REF-01121",
+  "german": "Wiederum andere finden eher den starken Wechsel unterschiedlicher Lichtverhältnisse als belastend und wünschen sich, dass dies vermieden wird.",
+  "english": "Others again find rather the strong change between different lighting conditions a strain and want it avoided.",
+  "setting_note": "schools; said by some respondents, where others object to brightness itself"
+ },
+ {
+  "translation_id": 650,
+  "ref_id": "REF-01121",
+  "german": "Schließlich gibt es auch manche Befragte, die sich sowohl gegen zu helles als auch gegen diffuses Licht wenden.",
+  "english": "Finally, there are also some respondents who object both to light that is too bright and to diffuse light.",
+  "setting_note": "schools; said of light in general, natural and artificial, so that indirect or diffuse light does not suit every respondent"
+ }
+]

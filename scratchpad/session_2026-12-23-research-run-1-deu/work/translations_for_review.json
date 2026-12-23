@@ -1,0 +1,1506 @@
+[
+ {
+  "translation_id": 409,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Wenn sich Beschäftigte am Arbeitsplatz von einem Rollstuhl auf einen Arbeitsstuhl umsetzen müssen, ist eine Bewegungsfläche von mindestens 1,50 m x 1,50 m erforderlich.",
+  "english": "If employees must transfer from a wheelchair to a work chair at the workplace, a movement space of at least 1.50 m x 1.50 m is required.",
+  "setting_note": "movement space at a workplace for transferring from a wheelchair to a work chair; a square, side length"
+ },
+ {
+  "translation_id": 410,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "ist für das Umsetzen von einem Außen- auf einen Innenrollstuhl eine Umsetzfläche von mindestens 1,50 m x 1,80 m notwendig.",
+  "english": "for transferring from an outdoor to an indoor wheelchair, a transfer space of at least 1.50 m x 1.80 m is necessary.",
+  "setting_note": "transfer space from an outdoor to an indoor wheelchair at a wheelchair parking place outside the workroom; the shorter side"
+ },
+ {
+  "translation_id": 411,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "ist für das Umsetzen von einem Außen- auf einen Innenrollstuhl eine Umsetzfläche von mindestens 1,50 m x 1,80 m notwendig.",
+  "english": "for transferring from an outdoor to an indoor wheelchair, a transfer space of at least 1.50 m x 1.80 m is necessary.",
+  "setting_note": "transfer space from an outdoor to an indoor wheelchair at a wheelchair parking place outside the workroom; the longer side"
+ },
+ {
+  "translation_id": 412,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "muss die Bewegungsfläche bei Nichtunterfahrbarkeit von Ausrüstungs- und Ausstattungselementen mindestens 1,50 m x 1,50 m und bei Unterfahrbarkeit mindestens 1,50 m x 1,20 m (siehe Abbildung 2) betragen.",
+  "english": "the movement space must be at least 1.50 m x 1.50 m where equipment and furnishings cannot be rolled under, and at least 1.50 m x 1.20 m where they can (see Figure 2).",
+  "setting_note": "movement space at a workplace where equipment and furniture cannot be rolled under; a square, side length"
+ },
+ {
+  "translation_id": 413,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "muss die Bewegungsfläche bei Nichtunterfahrbarkeit von Ausrüstungs- und Ausstattungselementen mindestens 1,50 m x 1,50 m und bei Unterfahrbarkeit mindestens 1,50 m x 1,20 m (siehe Abbildung 2) betragen.",
+  "english": "the movement space must be at least 1.50 m x 1.50 m where equipment and furnishings cannot be rolled under, and at least 1.50 m x 1.20 m where they can (see Figure 2).",
+  "setting_note": "movement space at a workplace where equipment and furniture can be rolled under; the shorter side, in front of the furniture (the drawing adds at least 30 cm rolled under)"
+ },
+ {
+  "translation_id": 414,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Sind Trennwände nicht vorhanden, reicht eine Breite der Bewegungsfläche von 1,20 m aus, wenn dabei die Erreichbarkeit des Arbeitsplatzes gewährleistet ist.",
+  "english": "Where there are no partitions, a movement-space width of 1.20 m is sufficient if the workplace can still be reached.",
+  "setting_note": "width of the movement space at adjoining workplaces with no partition between them, provided the workplace can still be reached"
+ },
+ {
+  "translation_id": 415,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "dass bei seitlicher Anfahrbarkeit ein Gang mit einer Breite von mindestens 0,90 m vorhanden ist",
+  "english": "that with side approach there is an aisle at least 0.90 m wide",
+  "setting_note": "aisle beside window controls approached from the side"
+ },
+ {
+  "translation_id": 416,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "darf der maximale Kraftaufwand für das Öffnen oder Schließen von handbetätigten Fenstern oder Oberlichtern nicht mehr als 30 N betragen.",
+  "english": "the maximum force for opening or closing hand-operated windows or rooflights must be no more than 30 N.",
+  "setting_note": "opening or closing a hand-operated window or rooflight"
+ },
+ {
+  "translation_id": 417,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "die aufzubringende Kraft für die Bedienung der Schalter und Taster 5 N nicht überschreitet.",
+  "english": "the force needed to operate the switches and push buttons does not exceed 5 N.",
+  "setting_note": "switches and push buttons of powered windows and rooflights"
+ },
+ {
+  "translation_id": 418,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "muss die Breite der Bewegungsfläche von 120 cm auf 150 cm erhöht werden.",
+  "english": "the width of the movement space must be increased from 120 cm to 150 cm.",
+  "setting_note": "movement space on the side of a hinged door into which it does not open, where a facing wall bounds it (A1.7 (3))"
+ },
+ {
+  "translation_id": 419,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "muss die Breite der Bewegungsflächen von 120 cm auf 150 cm erhöht werden.",
+  "english": "the width of the movement spaces must be increased from 120 cm to 150 cm.",
+  "setting_note": "movement spaces in front of a sliding door, where facing walls bound them (A1.7 (4))"
+ },
+ {
+  "translation_id": 420,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "eine ausreichend große Bewegungsfläche von 1,30 m Länge x 1,00 m Breite gewährleistet ist.",
+  "english": "a sufficiently large movement space 1.30 m long x 1.00 m wide is ensured.",
+  "setting_note": "length of the movement space at every point of the passage through a powered revolving door"
+ },
+ {
+  "translation_id": 421,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "eine ausreichend große Bewegungsfläche von 1,30 m Länge x 1,00 m Breite gewährleistet ist.",
+  "english": "a sufficiently large movement space 1.30 m long x 1.00 m wide is ensured.",
+  "setting_note": "width of the movement space at every point of the passage through a powered revolving door"
+ },
+ {
+  "translation_id": 422,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "muss zur Vermeidung von Ganzkörperquetschungen bei seitlicher Anfahrbarkeit der Sicherheitsabstand mindestens 0,90 m betragen.",
+  "english": "to prevent whole-body crushing where the approach is from the side, the safety distance must be at least 0.90 m.",
+  "setting_note": "safety distance at a workplace approached from the side, to prevent crushing of the whole body"
+ },
+ {
+  "translation_id": 423,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Abb. 2: Überlagerung von Stell- und Bewegungsflächen bei Unterfahrbarkeit von Ausrüstungs- und Ausstattungselementen (Maße in cm): ≥30",
+  "english": "Fig. 2: Overlap of furniture and movement spaces where equipment and furnishings can be rolled under (dimensions in cm): ≥30",
+  "setting_note": "depth rolled under equipment or furniture at a workplace, overlapping the movement space"
+ },
+ {
+  "translation_id": 424,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Gitterroste, deren Maschen in einer Richtung die lichte Weite von 10 mm nicht überschreiten oder aus schräggestellten Lamellen bestehen, erschweren auch den Durchblick",
+  "english": "Gratings whose openings do not exceed a clear width of 10 mm in one direction, or that consist of slanted slats, also make it harder to see through",
+  "setting_note": "floor grating at a workplace; stated in a note as easing use for people inhibited by looking down through an open grating, not as a limit"
+ },
+ {
+  "translation_id": 425,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Bedienelemente in einer Höhe von 0,85 bis 1,05 m angeordnet sind.",
+  "english": "controls are placed at a height of 0.85 to 1.05 m.",
+  "setting_note": "controls of windows and rooflights"
+ },
+ {
+  "translation_id": 426,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Diese Kennzeichnung kann z. B. aus 8 cm breiten durchgehenden Streifen bestehen, die in einer Höhe von 40 bis 70 cm über dem Fußboden angebracht sind.",
+  "english": "This marking can consist, for example, of continuous strips 8 cm wide placed at a height of 40 to 70 cm above the floor.",
+  "setting_note": "marking of transparent walls, given as an example"
+ },
+ {
+  "translation_id": 427,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Diese Kennzeichnung kann z. B. aus 8 cm breiten durchgehenden Streifen bestehen, die in einer Höhe von 40 bis 70 cm über dem Fußboden angebracht sind.",
+  "english": "This marking can consist, for example, of continuous strips 8 cm wide placed at a height of 40 to 70 cm above the floor.",
+  "setting_note": "marking of transparent walls, visible from the eye height of wheelchair users and people of short stature; given as an example"
+ },
+ {
+  "translation_id": 428,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Abb. 1: Freie Bewegungsfläche sowie seitliche Anfahrbarkeit vor Drehflügeltüren (Maße in cm): ≥150",
+  "english": "Fig. 1: Clear movement space and side approach in front of hinged doors (dimensions in cm): ≥150",
+  "setting_note": "movement space on the side into which a hinged door opens; the square's width and depth are both given as this figure"
+ },
+ {
+  "translation_id": 429,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Abb. 1: Freie Bewegungsfläche sowie seitliche Anfahrbarkeit vor Drehflügeltüren (Maße in cm): ≥120",
+  "english": "Fig. 1: Clear movement space and side approach in front of hinged doors (dimensions in cm): ≥120",
+  "setting_note": "depth of the movement space on the side of a hinged door into which it does not open; its width is at least 150 cm"
+ },
+ {
+  "translation_id": 430,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Abb. 2: Freie Bewegungsfläche sowie seitliche Anfahrbarkeit vor Schiebetüren (Maße in cm): ≥120",
+  "english": "Fig. 2: Clear movement space and side approach in front of sliding doors (dimensions in cm): ≥120",
+  "setting_note": "depth of the movement space on each side of a sliding door"
+ },
+ {
+  "translation_id": 431,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Abb. 1: Freie Bewegungsfläche sowie seitliche Anfahrbarkeit vor Drehflügeltüren (Maße in cm): ≥50",
+  "english": "Fig. 1: Clear movement space and side approach in front of hinged doors (dimensions in cm): ≥50",
+  "setting_note": "beside the handle of a hinged door, both sides of the door"
+ },
+ {
+  "translation_id": 432,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Abb. 2: Freie Bewegungsfläche sowie seitliche Anfahrbarkeit vor Schiebetüren (Maße in cm): ≥50",
+  "english": "Fig. 2: Clear movement space and side approach in front of sliding doors (dimensions in cm): ≥50",
+  "setting_note": "beside the handle of a sliding door, both sides of the door and both positions of the handle"
+ },
+ {
+  "translation_id": 433,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "wenn Bedienelemente grundsätzlich in einer Höhe von 0,85 m angeordnet sind.",
+  "english": "when controls are, as a general rule, placed at a height of 0.85 m.",
+  "setting_note": "controls of doors and gates (handles, switches, card readers, emergency stops), as the general rule"
+ },
+ {
+  "translation_id": 434,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "dass eine freie Bewegungsfläche bei frontaler Anfahrbarkeit von mindestens 1,50 m x 1,50 m und bei seitlicher Anfahrbarkeit von mindestens 1,50 m x 1,20 m vorhanden ist",
+  "english": "that there is a clear movement space of at least 1.50 m x 1.50 m for frontal approach and at least 1.50 m x 1.20 m for side approach",
+  "setting_note": "movement space at door controls approached from the front; a square, side length"
+ },
+ {
+  "translation_id": 435,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "dass eine freie Bewegungsfläche bei frontaler Anfahrbarkeit von mindestens 1,50 m x 1,50 m und bei seitlicher Anfahrbarkeit von mindestens 1,50 m x 1,20 m vorhanden ist",
+  "english": "that there is a clear movement space of at least 1.50 m x 1.50 m for frontal approach and at least 1.50 m x 1.20 m for side approach",
+  "setting_note": "movement space at door controls approached from the side; the shorter side (the longer is 1.50 m)"
+ },
+ {
+  "translation_id": 436,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "mindestens 2,50 m vor der in den Bewegungsraum aufschlagenden Tür und 1,50 m in der Gegenrichtung angebracht sein.",
+  "english": "must be fitted at least 2.50 m in front of the door that opens into the movement space and 1.50 m in the opposite direction.",
+  "setting_note": "controls of powered hinged doors and gates, on the side into which the door opens"
+ },
+ {
+  "translation_id": 437,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "mindestens 2,50 m vor der in den Bewegungsraum aufschlagenden Tür und 1,50 m in der Gegenrichtung angebracht sein.",
+  "english": "must be fitted at least 2.50 m in front of the door that opens into the movement space and 1.50 m in the opposite direction.",
+  "setting_note": "controls of powered hinged doors and gates, on the side away from the opening leaf"
+ },
+ {
+  "translation_id": 438,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Bedienelemente von kraftbetätigten Schiebetüren müssen sich bei frontaler Anfahrt mindestens 1,50 m vor und hinter der Schiebetür befinden.",
+  "english": "Controls of powered sliding doors must, with frontal approach, be at least 1.50 m in front of and behind the sliding door.",
+  "setting_note": "controls of powered sliding doors approached from the front, both sides"
+ },
+ {
+  "translation_id": 439,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "die maximal aufzuwendende Kraft zur Bedienung von Schaltern und Tastern 5,0 N beträgt.",
+  "english": "the maximum force to be applied to operate switches and push buttons is 5.0 N.",
+  "setting_note": "switches and push buttons of doors and gates"
+ },
+ {
+  "translation_id": 440,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "darf der maximale Kraftaufwand für das Öffnen von handbetätigten Türen und Toren zur Einleitung einer Bewegung, z. B. des Türblatts, und für die Bedienung handbetätigter Beschläge, z. B. des Drückers, nicht mehr als 25 N betragen.",
+  "english": "the maximum force for opening hand-operated doors and gates, to start a movement such as that of the leaf, and for operating manual fittings such as the handle, must be no more than 25 N.",
+  "setting_note": "starting to move a hand-operated door or gate, and operating its handle; above this a powered door is to be provided"
+ },
+ {
+  "translation_id": 441,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Sind diese technisch erforderlich, dürfen sie nicht höher als 20 mm sein.",
+  "english": "If these are technically necessary, they must not be higher than 20 mm.",
+  "setting_note": "lower door stops and thresholds, which are to be avoided and only where technically necessary; the difference to be evened out by a bevel"
+ },
+ {
+  "translation_id": 442,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Abb. 3: Schräge an einer Tür- oder Torschwelle (Maße in mm): ≤ 4",
+  "english": "Fig. 3: Bevel at a door or gate threshold (dimensions in mm): ≤ 4",
+  "setting_note": "upright edge left at the foot of the bevel on a door threshold of up to 20 mm (the bevel's angle, 25 degrees, waits on a unit)"
+ },
+ {
+  "translation_id": 443,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "ist eine lichte Durchgangsbreite von Türen und Toren von mindestens 0,90 m erforderlich.",
+  "english": "a clear passage width of doors and gates of at least 0.90 m is required.",
+  "setting_note": "clear opening of doors and gates; the text marks it as departing from the general rule ASR A1.7"
+ },
+ {
+  "translation_id": 444,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "der Kraftaufwand zum manuellen Öffnen kraftbetätigter Türen und Tore zur Einleitung einer Bewegung und ebenso für die Bedienung handbetätigter Beschläge nicht mehr als 25 N betragen.",
+  "english": "the force for manually opening powered doors and gates, to start a movement, and likewise for operating manual fittings, must be no more than 25 N.",
+  "setting_note": "opening a powered door or gate by hand when its power fails, also on escape routes"
+ },
+ {
+  "translation_id": 445,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Sicherheitsmarkierungen können z. B. aus 8 cm breiten durchgehenden Streifen bestehen, die in einer Höhe von 40-70 cm und 120-160 cm angebracht sind.",
+  "english": "Safety markings can consist, for example, of continuous strips 8 cm wide placed at heights of 40-70 cm and 120-160 cm.",
+  "setting_note": "safety marking on door leaves more than three quarters transparent, given as an example"
+ },
+ {
+  "translation_id": 446,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Sicherheitsmarkierungen können z. B. aus 8 cm breiten durchgehenden Streifen bestehen, die in einer Höhe von 40-70 cm und 120-160 cm angebracht sind.",
+  "english": "Safety markings can consist, for example, of continuous strips 8 cm wide placed at heights of 40-70 cm and 120-160 cm.",
+  "setting_note": "lower safety marking on door leaves more than three quarters transparent, given as an example"
+ },
+ {
+  "translation_id": 447,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Sicherheitsmarkierungen können z. B. aus 8 cm breiten durchgehenden Streifen bestehen, die in einer Höhe von 40-70 cm und 120-160 cm angebracht sind.",
+  "english": "Safety markings can consist, for example, of continuous strips 8 cm wide placed at heights of 40-70 cm and 120-160 cm.",
+  "setting_note": "upper safety marking on door leaves more than three quarters transparent, given as an example"
+ },
+ {
+  "translation_id": 448,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "müssen Sicherheitsabstände von ≥ 900 mm nach Abb. 4 eingehalten werden.",
+  "english": "safety distances of ≥ 900 mm as in Fig. 4 must be kept.",
+  "setting_note": "between the rear edges of powered sliding door leaves and fixed parts, where crushing is not otherwise ruled out"
+ },
+ {
+  "translation_id": 449,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "über seine gesamte Tiefe eine lichte Weite von mindestens 900 mm aufweisen",
+  "english": "must have a clear width of at least 900 mm over its whole depth",
+  "setting_note": "behind the leaf of a powered hinged or folding door at its widest opening"
+ },
+ {
+  "translation_id": 450,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Die Querneigung von Verkehrswegen, die von Beschäftigten mit einem Rollator oder einem Rollstuhl benutzt werden, darf nicht mehr als 2,5 % betragen.",
+  "english": "The cross slope of traffic routes used by employees with a rollator or a wheelchair must not be more than 2.5%.",
+  "setting_note": "traffic routes in workplaces used with a rollator or wheelchair"
+ },
+ {
+  "translation_id": 451,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Schrägrampen (geneigte Verkehrswege nach ASR A1.8 Punkt 3.23), die von Beschäftigten mit einem Rollator oder einem Rollstuhl benutzt werden, dürfen eine Längsneigung von 6 % nicht überschreiten.",
+  "english": "Sloped ramps (inclined traffic routes under ASR A1.8 point 3.23) used by employees with a rollator or a wheelchair must not exceed a longitudinal slope of 6%.",
+  "setting_note": "sloped traffic route in a workplace; the text says a ramp under DIN 18040-1 4.3.8 is a separate structure this rule does not treat"
+ },
+ {
+  "translation_id": 452,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Bei einer Längsneigung von mehr als 3 % sind ab 10 m Länge Podeste mit einer nutzbaren Länge von mindestens 1,50 m vorzusehen.",
+  "english": "With a longitudinal slope of more than 3%, landings with a usable length of at least 1.50 m are to be provided from a length of 10 m.",
+  "setting_note": "slope of a traffic route above which landings are required; a condition, not a limit"
+ },
+ {
+  "translation_id": 453,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Bei einer Längsneigung von mehr als 3 % sind ab 10 m Länge Podeste mit einer nutzbaren Länge von mindestens 1,50 m vorzusehen.",
+  "english": "With a longitudinal slope of more than 3%, landings with a usable length of at least 1.50 m are to be provided from a length of 10 m.",
+  "setting_note": "length of a sloped traffic route from which landings are required, where the slope is more than 3 %"
+ },
+ {
+  "translation_id": 454,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Bei einer Längsneigung von mehr als 3 % sind ab 10 m Länge Podeste mit einer nutzbaren Länge von mindestens 1,50 m vorzusehen.",
+  "english": "With a longitudinal slope of more than 3%, landings with a usable length of at least 1.50 m are to be provided from a length of 10 m.",
+  "setting_note": "landing on a sloped traffic route longer than 10 m with a slope of more than 3 %"
+ },
+ {
+  "translation_id": 455,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Sind Schwellen technisch unabdingbar, dürfen sie nicht höher als 20 mm sein.",
+  "english": "If thresholds are technically unavoidable, they must not be higher than 20 mm.",
+  "setting_note": "thresholds on traffic routes, which must otherwise have none; the difference to be evened out by a bevel"
+ },
+ {
+  "translation_id": 456,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "wie einem Radabweiser (Höhe mindestens 0,10 m) oder einer Wand erfolgen.",
+  "english": "by means of a wheel guard (height at least 0.10 m) or a wall.",
+  "setting_note": "side of a sloped traffic route and its landings, as one way to stop rolling off, tipping or falling"
+ },
+ {
+  "translation_id": 457,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "mit anderen Personen ist eine Verkehrswegbreite von 1,50 m,",
+  "english": "with other persons, a traffic-route width of 1.50 m",
+  "setting_note": "traffic route in a workplace where a wheelchair user and another person must pass"
+ },
+ {
+  "translation_id": 458,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "mit anderen Personen, die einen Rollstuhl benutzen, ist eine Verkehrswegbreite von 1,80 m",
+  "english": "with other persons who use a wheelchair, a traffic-route width of 1.80 m",
+  "setting_note": "traffic route in a workplace where two wheelchair users must pass"
+ },
+ {
+  "translation_id": 459,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Abweichend davon ist eine Verkehrswegbreite von 1,00 m ausreichend, wenn der Verkehrsweg bis zur nächsten Begegnungsfläche einsehbar ist.",
+  "english": "By way of exception, a traffic-route width of 1.00 m is sufficient if the route can be seen along as far as the next passing space.",
+  "setting_note": "traffic route in a workplace that can be seen along as far as the next passing space"
+ },
+ {
+  "translation_id": 460,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "mit anderen Personen mindestens 1,50 m x 1,50 m und",
+  "english": "with other persons at least 1.50 m x 1.50 m and",
+  "setting_note": "passing space on a narrower route for a wheelchair user and another person; a square, side length"
+ },
+ {
+  "translation_id": 461,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "mit anderen Personen, die einen Rollstuhl benutzen, mindestens 1,80 m x 1,80 m",
+  "english": "with other persons who use a wheelchair, at least 1.80 m x 1.80 m",
+  "setting_note": "passing space on a narrower route for two wheelchair users; a square, side length"
+ },
+ {
+  "translation_id": 462,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "müssen Gänge zu persönlich zugewiesenen Arbeitsplätzen, Wartungsgänge und Gänge zu gelegentlich benutzten Betriebseinrichtungen mindestens 0,90 m breit sein.",
+  "english": "aisles to personally assigned workplaces, maintenance aisles and aisles to equipment used occasionally must be at least 0.90 m wide.",
+  "setting_note": "aisles to assigned workplaces, maintenance aisles and aisles to equipment used now and then"
+ },
+ {
+  "translation_id": 463,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "ist eine Wendemöglichkeit (mindestens 1,50 m x 1,50 m) einzurichten oder",
+  "english": "a turning space (at least 1.50 m x 1.50 m) is to be provided, or",
+  "setting_note": "turning space at a dead-end aisle; the alternative is a reversing distance of at most 3 m"
+ },
+ {
+  "translation_id": 464,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "soll die Länge für das Rückwärtsfahren 3 m nicht überschreiten.",
+  "english": "the length to be driven in reverse should not exceed 3 m.",
+  "setting_note": "dead-end aisle with no turning space"
+ },
+ {
+  "translation_id": 465,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "muss der Randzuschlag mindestens Z1 = 0,90 m betragen.",
+  "english": "the edge allowance must be at least Z1 = 0.90 m.",
+  "setting_note": "route shared with vehicles in a workplace"
+ },
+ {
+  "translation_id": 466,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Abweichend davon kann der Randzuschlag für den ausschließlichen Fahrzeugverkehr auf bis zu 0,50 m reduziert werden",
+  "english": "By way of exception, the edge allowance for vehicle-only traffic may be reduced to as little as 0.50 m",
+  "setting_note": "route for vehicles only, where speed is held to 6 km/h and stepping aside is possible, or the vehicle detects people"
+ },
+ {
+  "translation_id": 467,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "dass Treppen unterhalb einer lichten Höhe von 2,10 m nicht unterlaufen werden können.",
+  "english": "that stairs cannot be walked under where the clear height is below 2.10 m.",
+  "setting_note": "space beneath a stair: below this clear height it must be guarded so that nobody can walk under it"
+ },
+ {
+  "translation_id": 468,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "dass Fahrtreppen und Fahr-steige unterhalb einer lichten Höhe von 2,10 m nicht unterlaufen werden können.",
+  "english": "that escalators and moving walks cannot be walked under where the clear height is below 2.10 m.",
+  "setting_note": "space beneath an escalator or moving walk: below this clear height it must be guarded so that nobody can walk under it"
+ },
+ {
+  "translation_id": 469,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Abweichend davon ist bei geschlossenen Stufen mit schrägen Setzstufen eine Unterschneidung (u) von maximal 2 cm zulässig",
+  "english": "By way of exception, an undercut (u) of at most 2 cm is permitted on closed steps with sloping risers",
+  "setting_note": "closed stair steps with sloping risers; undercutting is otherwise not permitted, except on stairs used only as a downward escape route"
+ },
+ {
+  "translation_id": 470,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Die Handläufe sollen in einer Höhe von 0,80 m bis 0,90 m angeordnet sein, gemessen lotrecht von der Oberkante des Handlaufs zur Stufenvorderkante.",
+  "english": "The handrails should be placed at a height of 0.80 m to 0.90 m, measured vertically from the top of the handrail to the stair nosing.",
+  "setting_note": "stair handrails on both sides"
+ },
+ {
+  "translation_id": 471,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Für kleinwüchsige Beschäftigte sind zusätzliche Handläufe in einer Höhe von 0,65 m vorzusehen.",
+  "english": "For employees of short stature, additional handrails are to be provided at a height of 0.65 m.",
+  "setting_note": "additional stair handrail for people of short stature"
+ },
+ {
+  "translation_id": 472,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "in einer Höhe von 0,85 m bis 1,05 m angeordnet sind.",
+  "english": "are placed at a height of 0.85 m to 1.05 m.",
+  "setting_note": "controls of manual fire call points, wall-mounted or on call columns"
+ },
+ {
+  "translation_id": 473,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "die Benutzung der Feuerlöscheinrichtungen in einer Griffhöhe von 0,80 m bis 1,05 m möglich ist",
+  "english": "the fire extinguishing equipment can be used at a grip height of 0.80 m to 1.05 m",
+  "setting_note": "fire extinguishing equipment"
+ },
+ {
+  "translation_id": 474,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "eine lichte Mindestbreite für Fluchtwege von 1,00 m erforderlich.",
+  "english": "a minimum clear width of 1.00 m is required for escape routes.",
+  "setting_note": "escape route used in the direction of escape without meeting anyone"
+ },
+ {
+  "translation_id": 475,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "auf nicht weniger als 0,90 m reduziert werden.",
+  "english": "be reduced to no less than 0.90 m.",
+  "setting_note": "local narrowing of an escape route by fittings, equipment or doors (up to 5 people) or by doors (up to 20 people)"
+ },
+ {
+  "translation_id": 476,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "ist eine Mindestbreite für Fluchtwege von 1,50 m erforderlich.",
+  "english": "a minimum width of 1.50 m is required for escape routes.",
+  "setting_note": "escape route on which people with disabilities meet others moving the other way"
+ },
+ {
+  "translation_id": 477,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "ist zu prüfen, ob bei Wandstärken größer als 0,26 m eine Betätigung des Türdrückers möglich ist.",
+  "english": "it must be checked whether the door handle can be operated where the wall is thicker than 0.26 m.",
+  "setting_note": "doors on escape routes: wall thickness above which it must be checked that the handle can be reached; a trigger, not a limit"
+ },
+ {
+  "translation_id": 478,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Abb. 1: Freie Bewegungsfläche sowie seitliche Anfahrbarkeit vor Drehflügeltüren im Fluchtweg (Maße in cm): ≥150",
+  "english": "Fig. 1: Clear movement space and side approach in front of hinged doors on the escape route (dimensions in cm): ≥150",
+  "setting_note": "movement space on the side into which a hinged door on an escape route opens; width and depth are both given as this figure"
+ },
+ {
+  "translation_id": 479,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Abb. 1: Freie Bewegungsfläche sowie seitliche Anfahrbarkeit vor Drehflügeltüren im Fluchtweg (Maße in cm): ≥50",
+  "english": "Fig. 1: Clear movement space and side approach in front of hinged doors on the escape route (dimensions in cm): ≥50",
+  "setting_note": "beside the handle of a hinged door on an escape route, both sides of the door"
+ },
+ {
+  "translation_id": 480,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "maximal eine Höhe von 0,85 m haben.",
+  "english": "have a height of at most 0.85 m.",
+  "setting_note": "controls and unlocking devices of doors on escape routes, for wheelchair users whose hand and arm movement is restricted; other heights allowed in justified single cases"
+ },
+ {
+  "translation_id": 481,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Der maximale Kraftaufwand darf nicht mehr als 25 N oder 2,5 Nm betragen.",
+  "english": "The maximum force must be no more than 25 N or 2.5 Nm.",
+  "setting_note": "controls and unlocking devices of doors on escape routes; otherwise electric unlocking"
+ },
+ {
+  "translation_id": 482,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "mindestens 2,50 m vor der aufschlagenden Tür und 1,50 m in Gegenrichtung angebracht sein.",
+  "english": "be fitted at least 2.50 m in front of the opening door and 1.50 m in the opposite direction.",
+  "setting_note": "emergency-open button of an electrically unlocked escape door, on the side into which the door opens"
+ },
+ {
+  "translation_id": 483,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "mindestens 2,50 m vor der aufschlagenden Tür und 1,50 m in Gegenrichtung angebracht sein.",
+  "english": "be fitted at least 2.50 m in front of the opening door and 1.50 m in the opposite direction.",
+  "setting_note": "emergency-open button of an electrically unlocked escape door, on the side away from the opening leaf"
+ },
+ {
+  "translation_id": 484,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Für das Umsetzen vom Rollstuhl auf eine andere Sitzgelegenheit ist eine Bewegungsfläche von mindestens 1,50 m x 1,50 m erforderlich",
+  "english": "For transferring from the wheelchair to another seat, a movement space of at least 1.50 m x 1.50 m is required",
+  "setting_note": "break rooms: transferring from a wheelchair to another seat; a square, side length"
+ },
+ {
+  "translation_id": 485,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "muss die Bewegungsfläche bei Nichtunterfahrbarkeit von Ausstattungselementen mindestens 1,50 m x 1,50 m und bei Unterfahrbarkeit mindestens 1,50 m x 1,20 m betragen (siehe Abbildung 2).",
+  "english": "the movement space must be at least 1.50 m x 1.50 m where furnishings cannot be rolled under, and at least 1.50 m x 1.20 m where they can (see Figure 2).",
+  "setting_note": "break rooms: movement space where furniture can be rolled under; the shorter side (1.50 m x 1.50 m where it cannot)"
+ },
+ {
+  "translation_id": 486,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Abb. 3: Greifhöhe (Maße in cm): ≤120",
+  "english": "Fig. 3: Reach height (dimensions in cm): ≤120",
+  "setting_note": "break rooms: appliances for warming and cooling food, frontal approach; upper limit of reach"
+ },
+ {
+  "translation_id": 487,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Abb. 3: Greifhöhe (Maße in cm): ≥36",
+  "english": "Fig. 3: Reach height (dimensions in cm): ≥36",
+  "setting_note": "break rooms: toe space under an appliance approached from the front (the canteen drawing and text give 35 cm for the same space)"
+ },
+ {
+  "translation_id": 488,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Abb. 3: Greifhöhe (Maße in cm): ≥15",
+  "english": "Fig. 3: Reach height (dimensions in cm): ≥15",
+  "setting_note": "break rooms: depth of the toe space under an appliance approached from the front"
+ },
+ {
+  "translation_id": 489,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Abb. 4: Unterfahrbarkeit Nutzungsfläche (Maße in cm): ≤80",
+  "english": "Fig. 4: Rolling under a work surface (dimensions in cm): ≤80",
+  "setting_note": "break rooms: top of a surface a wheelchair user rolls under"
+ },
+ {
+  "translation_id": 490,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Abb. 4: Unterfahrbarkeit Nutzungsfläche (Maße in cm): ≥67",
+  "english": "Fig. 4: Rolling under a work surface (dimensions in cm): ≥67",
+  "setting_note": "break rooms: knee space under a surface, over a depth of at least 30 cm from its front edge"
+ },
+ {
+  "translation_id": 491,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Abb. 4: Unterfahrbarkeit Nutzungsfläche (Maße in cm): ≥35",
+  "english": "Fig. 4: Rolling under a work surface (dimensions in cm): ≥35",
+  "setting_note": "break rooms: toe space under a surface, at a depth of at least 55 cm from its front edge"
+ },
+ {
+  "translation_id": 492,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Abb. 4: Unterfahrbarkeit Nutzungsfläche (Maße in cm): ≥30",
+  "english": "Fig. 4: Rolling under a work surface (dimensions in cm): ≥30",
+  "setting_note": "break rooms: depth over which the knee space keeps its full height"
+ },
+ {
+  "translation_id": 493,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Abb. 4: Unterfahrbarkeit Nutzungsfläche (Maße in cm): ≥55",
+  "english": "Fig. 4: Rolling under a work surface (dimensions in cm): ≥55",
+  "setting_note": "break rooms: whole depth of the space under a surface, at toe height"
+ },
+ {
+  "translation_id": 494,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "die Benutzung der Verbandkästen in einer Höhe von 0,85 m bis 1,05 m möglich ist",
+  "english": "the first-aid boxes can be used at a height of 0.85 m to 1.05 m",
+  "setting_note": "first-aid boxes"
+ },
+ {
+  "translation_id": 495,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "einen Rollstuhl benutzen, in einer Höhe von 0,85 m bis 1,05 m angeordnet sind.",
+  "english": "use a wheelchair, are placed at a height of 0.85 m to 1.05 m.",
+  "setting_note": "controls of emergency reporting devices, wall-mounted or on call columns"
+ },
+ {
+  "translation_id": 496,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "eine freie Bewegungsfläche von mindestens 1,50 x 1,50 m vorhanden sein.",
+  "english": "there must be a clear movement space of at least 1.50 x 1.50 m.",
+  "setting_note": "staff accommodation: every room except the porch, for a wheelchair user; a square, side length"
+ },
+ {
+  "translation_id": 497,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "ist eine freie Bewegungsfläche von mindestens 1,20 x 1,20 m vorzusehen.",
+  "english": "a clear movement space of at least 1.20 x 1.20 m is to be provided.",
+  "setting_note": "staff accommodation: rooms for people who use a walking aid or rollator; a square, side length"
+ },
+ {
+  "translation_id": 498,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Dafür ist eine Bewegungsfläche von mindestens 1,50 m x 1,50 m erforderlich (siehe Abbildung 1).",
+  "english": "For this a movement space of at least 1.50 m x 1.50 m is required (see Figure 1).",
+  "setting_note": "canteens: transferring from a wheelchair to another seat; a square, side length"
+ },
+ {
+  "translation_id": 499,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Für Rollatoren und Gehhilfen ist eine Bewegungsfläche von mindestens 1,20 m x 1,20 m ausreichend.",
+  "english": "For rollators and walking aids a movement space of at least 1.20 m x 1.20 m is sufficient.",
+  "setting_note": "canteens: space for a rollator or walking aid; a square, side length"
+ },
+ {
+  "translation_id": 500,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "mindestens 1,50 m x 1,50 m und bei Unterfahrbarkeit mindestens 1,50 m x 1,20 m betragen (siehe Abbildung 2).",
+  "english": "at least 1.50 m x 1.50 m, and at least 1.50 m x 1.20 m where furnishings can be rolled under (see Figure 2).",
+  "setting_note": "canteens: movement space where furniture can be rolled under; the shorter side (1.50 m x 1.50 m where it cannot)"
+ },
+ {
+  "translation_id": 501,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "die Greifhöhe im Bereich zwischen 40 cm und 120 cm liegt.",
+  "english": "the reach height lies in the range between 40 cm and 120 cm.",
+  "setting_note": "canteens: reach from a wheelchair; also applied to people of short stature (item 3)"
+ },
+ {
+  "translation_id": 502,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Die optimale Greifhöhe liegt bei 85 cm.",
+  "english": "The optimal reach height is 85 cm.",
+  "setting_note": "canteens: the best reach height from a wheelchair, within the range of 40 to 120 cm; also applied to people of short stature (item 3)"
+ },
+ {
+  "translation_id": 503,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Ist eine frontale Anfahrt erforderlich, muss eine Unterfahrbarkeit von mindestens 35 cm Höhe und 15 cm Tiefe gegeben sein.",
+  "english": "If a frontal approach is required, it must be possible to roll under to at least 35 cm in height and 15 cm in depth.",
+  "setting_note": "canteens: toe space under a counter or appliance approached from the front; also applied to people of short stature (item 3)"
+ },
+ {
+  "translation_id": 504,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Ist eine frontale Anfahrt erforderlich, muss eine Unterfahrbarkeit von mindestens 35 cm Höhe und 15 cm Tiefe gegeben sein.",
+  "english": "If a frontal approach is required, it must be possible to roll under to at least 35 cm in height and 15 cm in depth.",
+  "setting_note": "canteens: depth of the toe space under a counter or appliance approached from the front"
+ },
+ {
+  "translation_id": 505,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Die Erreichbarkeit ist bei einer Greiftiefe von maximal 40 cm bei frontaler oder seitlicher Anfahrt gewährleistet",
+  "english": "Reachability is ensured with a reach depth of at most 40 cm with frontal or side approach",
+  "setting_note": "canteens: reach from a wheelchair, frontal or side approach; also applied to people of short stature (item 3)"
+ },
+ {
+  "translation_id": 506,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "sowie zu Zubereitungs- und Aufwärmmöglichkeiten für Speisen mindestens 80 cm breit ist.",
+  "english": "and to facilities for preparing and warming food is at least 80 cm wide.",
+  "setting_note": "canteens: way to cutlery, self-service counter, tray return and food warming, for people who use a rollator or walking aid"
+ },
+ {
+  "translation_id": 507,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Wird ein Wendevorgang erforderlich, ist eine zusätzliche Fläche von 1,20 m x 1,20 m vorzusehen.",
+  "english": "If a turning manoeuvre is needed, an additional space of 1.20 m x 1.20 m is to be provided.",
+  "setting_note": "canteens: additional space where a rollator or walking-aid user must turn; a square, side length"
+ },
+ {
+  "translation_id": 508,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "sowie zu Zubereitungs- und Aufwärmmöglichkeiten für Speisen mindestens 90 cm breit ist.",
+  "english": "and to facilities for preparing and warming food is at least 90 cm wide.",
+  "setting_note": "canteens: way to cutlery, self-service counter, tray return and food warming, for wheelchair users"
+ },
+ {
+  "translation_id": 509,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Wird ein Wendevorgang erforderlich, ist eine zusätzliche Fläche von 1,50 m x 1,50 m vorzusehen.",
+  "english": "If a turning manoeuvre is needed, an additional space of 1.50 m x 1.50 m is to be provided.",
+  "setting_note": "canteens: additional space where a wheelchair user must turn; a square, side length"
+ },
+ {
+  "translation_id": 510,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "innerhalb einer Fläche von maximal 80 cm Breite x 40 cm Tiefe zu gewährleisten",
+  "english": "must be ensured within an area at most 80 cm wide x 40 cm deep",
+  "setting_note": "canteens: kettle, microwave and the like on a work surface, wheelchair user approaching from the front"
+ },
+ {
+  "translation_id": 511,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "innerhalb einer Fläche von maximal 80 cm Breite x 40 cm Tiefe zu gewährleisten",
+  "english": "must be ensured within an area at most 80 cm wide x 40 cm deep",
+  "setting_note": "canteens: kettle, microwave and the like on a work surface, wheelchair user approaching from the front"
+ },
+ {
+  "translation_id": 512,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Abb. 4: Unterfahrbarkeit der Nutzungsfläche (Maße in cm): ≤80",
+  "english": "Fig. 4: Rolling under the work surface (dimensions in cm): ≤80",
+  "setting_note": "canteens: top of a surface a wheelchair user rolls under"
+ },
+ {
+  "translation_id": 513,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Abb. 4: Unterfahrbarkeit der Nutzungsfläche (Maße in cm): ≥67",
+  "english": "Fig. 4: Rolling under the work surface (dimensions in cm): ≥67",
+  "setting_note": "canteens: knee space under a surface, over a depth of at least 30 cm from its front edge; toe space is at least 35 cm high to a depth of 55 cm"
+ },
+ {
+  "translation_id": 514,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Abb. 4: Unterfahrbarkeit der Nutzungsfläche (Maße in cm): ≥55",
+  "english": "Fig. 4: Rolling under the work surface (dimensions in cm): ≥55",
+  "setting_note": "canteens: whole depth of the space under a surface, at toe height"
+ },
+ {
+  "translation_id": 515,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Abb. 4: Unterfahrbarkeit der Nutzungsfläche (Maße in cm): ≥35",
+  "english": "Fig. 4: Rolling under the work surface (dimensions in cm): ≥35",
+  "setting_note": "canteens: toe space under a surface, at a depth of at least 55 cm from its front edge"
+ },
+ {
+  "translation_id": 516,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Abb. 4: Unterfahrbarkeit der Nutzungsfläche (Maße in cm): ≥30",
+  "english": "Fig. 4: Rolling under the work surface (dimensions in cm): ≥30",
+  "setting_note": "canteens: depth over which the knee space keeps its full height"
+ },
+ {
+  "translation_id": 517,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Die Alarmierung von Beschäftigten mit Seh- oder Hörbehinderungen erfordert die Berücksichtigung des Zwei-Sinne-Prinzips.",
+  "english": "Alerting employees with visual or hearing impairments requires the two-senses principle to be observed.",
+  "setting_note": "alarms in workplaces with fire detection and fire-fighting equipment"
+ },
+ {
+  "translation_id": 518,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "ersatzweise taktile oder visuelle Alarmsignale, z. B. Vibrationsalarm mit mobilen Endgeräten, Funkmelder, digitale Melder oder Anzeige auf Bildschirmen",
+  "english": "tactile or visual alarm signals instead, e.g. vibration alarm on mobile devices, radio pagers, digital pagers or display on screens",
+  "setting_note": "alarms for employees who cannot perceive acoustic signals"
+ },
+ {
+  "translation_id": 519,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Für blinde Beschäftigte müssen taktile Kennzeichnungen in einem ausreichenden Abstand von Hindernissen und Gefahrenstellen vorhanden sein",
+  "english": "For blind employees there must be tactile markings at a sufficient distance from obstacles and hazard points",
+  "setting_note": "floor markings before obstacles and hazards such as stairs that can be walked under; the distance is not given"
+ },
+ {
+  "translation_id": 520,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Sicherheitszeichen müssen für Rollstuhlbenutzer und Kleinwüchsige aus ihrer Augenhöhe erkennbar sein.",
+  "english": "Safety signs must be recognisable by wheelchair users and people of short stature from their eye level.",
+  "setting_note": "safety signs; no height is given"
+ },
+ {
+  "translation_id": 521,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Bodenbeläge (z. B. Teppiche, Teppichfliesen, Sauberlaufzonen) sollen ebenmäßig und kurzflorig sein, um Beschäftigten, die einen Rollator oder einen Rollstuhl benutzen, eine Fortbewegung mit minimalem Rollwiderstand und guter Rangierfähigkeit zu ermöglichen.",
+  "english": "Floor coverings (e.g. carpets, carpet tiles, entrance matting) should be even and short-piled so that employees who use a rollator or a wheelchair can move with minimal rolling resistance and good manoeuvrability.",
+  "setting_note": "carpets, carpet tiles and entrance matting at workplaces; no pile height is given"
+ },
+ {
+  "translation_id": 522,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Nutzbarkeit von Gitterrosten ist gegeben, wenn sie keine Stolperstellen darstellen und das Hängenbleiben z. B. von Gehstöcken, Langstöcken und Hundepfoten (Assistenzhund) vermieden wird.",
+  "english": "Gratings are usable if they are not a tripping hazard and if walking sticks, long canes and dogs' paws (assistance dog), for example, do not get caught.",
+  "setting_note": "floor gratings at workplaces"
+ },
+ {
+  "translation_id": 523,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Fußböden aus reflexionsarmem Material bestehen.",
+  "english": "floors consist of low-reflection material.",
+  "setting_note": "floors at workplaces, for people with a visual impairment"
+ },
+ {
+  "translation_id": 524,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "sich Fußböden zur besseren Orientierung visuell kontrastierend von anderen Bauteilen, z. B. Wänden und Türen, abheben",
+  "english": "floors stand out in visual contrast from other building elements, e.g. walls and doors, for better orientation",
+  "setting_note": "floors against walls and doors; no contrast value is given"
+ },
+ {
+  "translation_id": 525,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Hierbei ist insbesondere auf den Kontrast zwischen Wand und Tür sowie zwischen Bedienelement und Türflügel zu achten.",
+  "english": "Particular attention is to be paid here to the contrast between wall and door and between control and door leaf.",
+  "setting_note": "doors against walls and door handles against leaves; no contrast value is given"
+ },
+ {
+  "translation_id": 526,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Für Beschäftigte mit Sehbehinderung müssen die erste und letzte Stufe des Treppenlaufs mindestens an der Stufenvorderkante visuell kontrastierend gestaltet und erkennbar sein.",
+  "english": "For employees with a visual impairment, the first and last step of the flight of stairs must be designed in visual contrast and be recognisable at least at the nosing.",
+  "setting_note": "first and last step of a stair flight, at least at the nosing; no contrast value is given"
+ },
+ {
+  "translation_id": 527,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Für Beschäftigte mit Sehbehinderung sollen Handläufe sich visuell kontrastierend vom Hintergrund abheben.",
+  "english": "For employees with a visual impairment, handrails should stand out in visual contrast from the background.",
+  "setting_note": "stair handrails against their background; no contrast value is given"
+ },
+ {
+  "translation_id": 528,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Für blinde Beschäftigte sollen an Handläufen taktile Informationen zur Orientierung angebracht sein, z. B. die Stockwerkbezeichnung.",
+  "english": "For blind employees, tactile information for orientation should be placed on handrails, e.g. the storey designation.",
+  "setting_note": "stair handrails, for example the storey"
+ },
+ {
+  "translation_id": 529,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Für blinde Beschäftigte ist die oberste Stufe von Treppenläufen am Beginn der Antrittsfläche (siehe Abb. 2) über die gesamte Treppenbreite taktil erfassbar zu gestalten, z. B. durch unterschiedliche Bodenstrukturen.",
+  "english": "For blind employees, the top step of flights of stairs is to be made tactilely detectable at the start of the approach area (see Fig. 2) over the whole width of the stair, e.g. by different floor textures.",
+  "setting_note": "top step of a stair flight, across the whole width"
+ },
+ {
+  "translation_id": 530,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Neben manuell betätigten Karusselltüren ist für Beschäftigte, die eine Gehhilfe oder einen Rollstuhl benutzen und für blinde Beschäftigte eine Drehflügel- oder eine Schiebetür anzuordnen.",
+  "english": "Beside manually operated revolving doors, a hinged or sliding door is to be provided for employees who use a walking aid or a wheelchair and for blind employees.",
+  "setting_note": "beside a manual revolving door; blind employees need the second door beside powered revolving doors too"
+ },
+ {
+  "translation_id": 531,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "nicht eingehalten werden, sind kraftbetätigte Türen und Tore vorzusehen.",
+  "english": "cannot be kept, power-operated doors and gates are to be provided.",
+  "setting_note": "where the force of 25 N or the torque of 2.5 Nm cannot be kept"
+ },
+ {
+  "translation_id": 532,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Drehgriffe (z. B. Knäufe) oder eingelassene Griffe sollen nicht verwendet werden.",
+  "english": "Rotary handles (e.g. knobs) or recessed handles should not be used.",
+  "setting_note": "door handles; the clause asks for handles shaped to the hand and for no combined turning and pressing"
+ },
+ {
+  "translation_id": 533,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Für das Zuziehen von Türen ist für Beschäftigte, die einen Rollstuhl benutzen, eine horizontale Griffstange als Schließhilfe geeignet.",
+  "english": "For pulling doors shut, a horizontal grab bar is suitable as a closing aid for employees who use a wheelchair.",
+  "setting_note": "pulling a door shut from a wheelchair; no height or length is given"
+ },
+ {
+  "translation_id": 534,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Für sehbehinderte und blinde Beschäftigte sind Sensortasten nicht zulässig.",
+  "english": "Touch-sensitive keys are not permitted for visually impaired and blind employees.",
+  "setting_note": "controls of doors and gates"
+ },
+ {
+  "translation_id": 535,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Dies kann z. B. durch die Einstellung der Schließverzögerung erreicht werden.",
+  "english": "This can be achieved, for example, by setting the closing delay.",
+  "setting_note": "doors that close by themselves must not endanger these employees; no delay is given"
+ },
+ {
+  "translation_id": 536,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Werden Bewegungsmelder als Türöffner verwendet, sind bei deren Betrieb die Belange von kleinwüchsigen (Unterlaufen), blinden (Tastbereich des Langstockes) und gehbehinderten (Gehgeschwindigkeit) Beschäftigten zu berücksichtigen.",
+  "english": "If motion detectors are used as door openers, their operation must take account of the needs of employees of short stature (passing beneath), blind employees (reach of the long cane) and employees with walking impairments (walking speed).",
+  "setting_note": "motion sensors that open doors: detecting short people, the reach of a long cane, and slow walking"
+ },
+ {
+  "translation_id": 537,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "müssen Treppen beidseitig Handläufe haben, die nicht unterbrochen sind.",
+  "english": "stairs must have handrails on both sides that are not interrupted.",
+  "setting_note": "stairs, for example for a person with paralysis of one arm"
+ },
+ {
+  "translation_id": 538,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Für blinde Beschäftigte und Beschäftigte mit Sehbehinderung müssen die Enden der wandseitigen Handläufe am Anfang und Ende von Treppen um das Maß des Auftritts an der",
+  "english": "For blind employees and employees with a visual impairment, the ends of the wall-side handrails at the beginning and end of stairs must be continued by the depth of the tread at the",
+  "setting_note": "wall-side stair handrails run on at the top and bottom by the depth of one tread; the sentence ends on the next page"
+ },
+ {
+  "translation_id": 539,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Für Beschäftigte mit Gehbehinderung, z. B. mit einer Fußhebeschwäche, müssen Treppen geschlossene Stufen haben.",
+  "english": "For employees with a walking impairment, e.g. with foot drop, stairs must have closed steps.",
+  "setting_note": "stairs, except those used only as a downward escape route"
+ },
+ {
+  "translation_id": 540,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Für Beschäftigte, die einen Rollator oder einen Rollstuhl benutzen, sind an Treppen alternative Maßnahmen zu treffen, z. B. Schrägrampen, Treppensteighilfen, Treppenlifte, Plattformaufzüge oder Aufzüge.",
+  "english": "For employees who use a rollator or a wheelchair, alternative measures are to be taken at stairs, e.g. sloped ramps, stair-climbing aids, stairlifts, platform lifts or lifts.",
+  "setting_note": "stairs in workplaces"
+ },
+ {
+  "translation_id": 541,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "ist für Beschäftigte, die eine Gehhilfe oder einen Rollstuhl benutzen, ein alternativer Verkehrsweg einzurichten.",
+  "english": "an alternative route is to be provided for employees who use a walking aid or a wheelchair.",
+  "setting_note": "where a turnstile stands at a route junction; the escape-route clause asks the same"
+ },
+ {
+  "translation_id": 542,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "In Abhängigkeit von den individuellen Erfordernissen der Beschäftigten mit Behinderungen sind zusätzliche Flächen notwendig, z. B. für persönliche Assistenz, Assistenzhund (z. B. Blindenführhund), medizinische Hilfsmittel oder Elektrorollstuhl.",
+  "english": "Depending on the individual needs of the employees with disabilities, additional space is necessary, e.g. for personal assistance, an assistance dog (e.g. guide dog), medical aids or a power wheelchair.",
+  "setting_note": "workrooms, decided case by case; no area is given"
+ },
+ {
+  "translation_id": 543,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "sollen Fernsteuerungen (z. B. Fernbedienungen) eingesetzt werden.",
+  "english": "remote controls (e.g. hand-held remotes) should be used.",
+  "setting_note": "windows and rooflights whose controls cannot otherwise be made usable"
+ },
+ {
+  "translation_id": 544,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Das kann der Fall sein, wenn Beschäftigte mit psychischer Behinderung, Echter Migräne oder Tinnitus eine Rückzugsmöglichkeit benötigen.",
+  "english": "This may be the case when employees with a mental health disability, migraine or tinnitus need a place to withdraw to.",
+  "setting_note": "a break room or break area is to be provided whatever the number of employees when a disability requires it"
+ },
+ {
+  "translation_id": 545,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "sind Beschäftigte vor störendem oder belästigendem Lärm zu schützen, z. B. durch Bereitstellung eines ruhigen Bereichs oder durch raumakustische Maßnahmen.",
+  "english": "employees are to be protected from disturbing or annoying noise, e.g. by providing a quiet area or by room-acoustic measures.",
+  "setting_note": "canteens, where the disability requires it (the clause names migraine, autism spectrum and hearing impairment)"
+ },
+ {
+  "translation_id": 546,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Für kleinwüchsige Beschäftigte müssen Tische und Sitzgelegenheiten nutzbar sein, z. B. durch Anpassen der Sitzhöhe sowie Bereitstellen einer Fußstütze und Aufstiegshilfe.",
+  "english": "For employees of short stature, tables and seats must be usable, e.g. by adjusting the seat height and providing a footrest and climbing aid.",
+  "setting_note": "break rooms and canteens; no height is given"
+ },
+ {
+  "translation_id": 547,
+  "ref_id": "REF-01120",
+  "column": "claim_text",
+  "german": "Bei Beschäftigten mit kognitiven Behinderungen ist auf die verständliche Übermittlung zu achten, z. B. durch Leichte Sprache.",
+  "english": "For employees with cognitive disabilities, care must be taken that the information is conveyed intelligibly, e.g. through Easy Language.",
+  "setting_note": "fire safety rules and conduct in case of fire"
+ },
+ {
+  "translation_id": 548,
+  "ref_id": "REF-01119",
+  "column": "claim_text",
+  "german": "Schutz gegen Schall technischer Anlagen Lp 35 dB(A)",
+  "english": "Protection against sound from technical installations Lp 35 dB(A)",
+  "setting_note": "sound pressure level from building services in the office of a hard-of-hearing employee, A-weighted; the page prints L p ≤ 35 dB(A), and its text layer drops the sign"
+ },
+ {
+  "translation_id": 549,
+  "ref_id": "REF-01119",
+  "column": "claim_text",
+  "german": "Deshalb sollte die Nachhallzeit im Büroraum eines hörgeschädigten Mitarbeiters so kurz wie möglich sein.",
+  "english": "The reverberation time in the office of an employee with a hearing impairment should therefore be as short as possible.",
+  "setting_note": "office of a hard-of-hearing employee; the reason given is the poor time resolution of the impaired ear"
+ },
+ {
+  "translation_id": 550,
+  "ref_id": "REF-01119",
+  "column": "claim_text",
+  "german": "Tm 0,8 (0,32 lg V/m³ - 0,17) s",
+  "english": "Tm [at most] 0.8 (0.32 lg V/m³ - 0.17) s",
+  "setting_note": "office of a hard-of-hearing employee: ceiling on the mean reverberation time as a function of room volume V; the page prints the sign for at most, and its text layer drops it"
+ },
+ {
+  "translation_id": 551,
+  "ref_id": "REF-01119",
+  "column": "claim_text",
+  "german": "im Höhenbereich zwischen etwa 0,8 m und 2,0 m",
+  "english": "in the height range between about 0.8 m and 2.0 m",
+  "setting_note": "wall absorption placed at the mouth and ear level of seated and standing people; about"
+ },
+ {
+  "translation_id": 552,
+  "ref_id": "REF-01119",
+  "column": "claim_text",
+  "german": "nicht nur an der Decke hochgradig wirksame Schallabsorptionsmaterialien vorzusehen, sondern zusätzlich auch an zwei (senkrecht zueinander stehenden) Wänden.",
+  "english": "to provide highly effective sound-absorbing materials not only on the ceiling but also on two walls (at right angles to each other).",
+  "setting_note": "single office of a hard-of-hearing employee"
+ },
+ {
+  "translation_id": 553,
+  "ref_id": "REF-01119",
+  "column": "claim_text",
+  "german": "Deshalb sind für diese Personen aus akustischer Sicht Einzelbüros vorteilhaft.",
+  "english": "From an acoustic point of view, single offices are therefore advantageous for these people.",
+  "setting_note": "offices of hard-of-hearing employees, who cannot well shut out colleagues' noise; personal preference and need for security also count"
+ },
+ {
+  "translation_id": 554,
+  "ref_id": "REF-01119",
+  "column": "claim_text",
+  "german": "gegebenenfalls schallgedämmte Lüftungsöffnungen vorzusehen.",
+  "english": "sound-attenuated ventilation openings to be provided where appropriate.",
+  "setting_note": "ventilation of the office of a hard-of-hearing employee while outside noise is kept out"
+ },
+ {
+  "translation_id": 555,
+  "ref_id": "REF-01119",
+  "column": "claim_text",
+  "german": "muss in allen Räumen, in denen sich eine hörgeschädigte Person allein aufhält oder aufhalten kann, auch eine unmissverständliche optische Signalisierung erfolgen.",
+  "english": "there must also be unmistakable optical signalling in every room in which a person with a hearing impairment is or may be alone.",
+  "setting_note": "office buildings with an acoustic alarm; toilets are named as such rooms"
+ },
+ {
+  "translation_id": 556,
+  "ref_id": "REF-01119",
+  "column": "claim_text",
+  "german": "ist es hilfreich, wenn die Flurtür eine zumindest transluzente Verglasung aufweist.",
+  "english": "it is helpful if the corridor door has at least translucent glazing.",
+  "setting_note": "door from the corridor to the office of a hard-of-hearing employee; clear glass only if every door in the building has it, so that the person does not feel watched"
+ },
+ {
+  "translation_id": 557,
+  "ref_id": "REF-01119",
+  "column": "claim_text",
+  "german": "den Büroarbeitsplatz so anzuordnen, dass die Tür (zumindest aus dem Augenwinkel heraus) im Blickfeld liegt.",
+  "english": "to arrange the office workplace so that the door is in the field of view (at least from the corner of the eye).",
+  "setting_note": "desk of a person with severe hearing loss, to avoid being startled and to light the face of the person entering"
+ },
+ {
+  "translation_id": 558,
+  "ref_id": "REF-01119",
+  "column": "claim_text",
+  "german": "Höranlage kleinerer Bauart installiert oder eine FM-Anlage verfügbar sein.",
+  "english": "a smaller [inductive] hearing system installed or an FM system be available.",
+  "setting_note": "meeting room, at the preferred seat of the hard-of-hearing person, at a round or oval table with the back to the window; an inductive system"
+ },
+ {
+  "translation_id": 559,
+  "ref_id": "REF-01121",
+  "column": "claim_text",
+  "german": "bei Überschreitung eines Richtwerts (bspw. 60db, ab hier sind erste Hörbeeinträchtigungen auch bei neurotypischen Personen nachweisbar (Reichel, 2018)) an die Klasse rückgemeldet werden.",
+  "english": "be fed back to the class when a guide value is exceeded (e.g. 60 dB; from this level first hearing impairments are detectable even in neurotypical persons (Reichel, 2018)).",
+  "setting_note": "level at which an app or noise light warns a class that it is too loud; the handbook takes it from Reichel 2018 in its literature part, not from the autistic respondents; a trigger, not a limit for the room"
+ },
+ {
+  "translation_id": 560,
+  "ref_id": "REF-01121",
+  "column": "claim_text",
+  "german": "Haptische Signale, zum Beispiel Leitstreifen, sind davon explizit ausgenommen, da diese eine Orientierungshilfe im Raum darstellen und so den Raum sinnvoll unterteilen und damit entlastend wirken können (Enthinderungsselbsthilfe, 2008).",
+  "english": "Haptic signals, for example guiding strips, are explicitly excepted from this, since they are an aid to orientation in space and so divide the space meaningfully and can thereby bring relief (Enthinderungsselbsthilfe, 2008).",
+  "setting_note": "uneven floors as a barrier: guiding strips are excepted; the handbook takes it from the autistic self-help group Enthinderungsselbsthilfe (2008)"
+ },
+ {
+  "translation_id": 561,
+  "ref_id": "REF-01121",
+  "column": "claim_text",
+  "german": "Ein Flackern der Lampen ist zudem zu vermeiden.",
+  "english": "Flickering of the lamps is also to be avoided.",
+  "setting_note": "school lighting; from the handbook's literature part"
+ },
+ {
+  "translation_id": 562,
+  "ref_id": "REF-01119",
+  "column": "claim_text",
+  "german": "Empfehlungen nach DIN 4109 für Büroräume mit Anforderungen an die Vertraulichkeit von empf. R’w 45 dB zu berücksichtigen",
+  "english": "the DIN 4109 recommendations for offices with confidentiality requirements, recommended R'w 45 dB, are to be taken into account",
+  "setting_note": "partition between the office of a hard-of-hearing employee and its neighbours, as weighted apparent sound reduction index; more where needed, because the person may unknowingly speak louder"
+ },
+ {
+  "translation_id": 563,
+  "ref_id": "REF-01119",
+  "column": "claim_text",
+  "german": "zumindest aber die Empfehlungen für einen erhöhten Schallschutz von Standardbüros von empf. R’w 42 dB.",
+  "english": "but at least the recommendations for increased sound insulation of standard offices, recommended R'w 42 dB.",
+  "setting_note": "partition between the office of a hard-of-hearing employee and its neighbours, as weighted apparent sound reduction index; the lesser alternative to 45 dB"
+ },
+ {
+  "translation_id": 564,
+  "ref_id": "REF-01119",
+  "column": "claim_text",
+  "german": "errechnet sich nach der in DIN 18041 angegebenen Gleichung eine Soll-Nachhallzeit von Tsoll = 0,35 s.",
+  "english": "the equation given in DIN 18041 yields a target reverberation time of Ttarget = 0.35 s.",
+  "setting_note": "single office of about 50 cubic metres for a hard-of-hearing employee; target value calculated with the equation of DIN 18041, and the text asks for as short a time as possible"
+ },
+ {
+  "translation_id": 565,
+  "ref_id": "REF-01121",
+  "column": "claim_text",
+  "german": "Ein wichtiges Thema ist in diesem Zusammenhang die Einrichtung beruhigter Bereiche, insbesondere in Form von Ruheräumen oder eigenen Zonen im Schulbereich.",
+  "english": "An important topic in this connection is the provision of calmed areas, particularly in the form of quiet rooms or separate zones within the school.",
+  "setting_note": "schools; asked for under the barrier of loudness and repeated for many others"
+ },
+ {
+  "translation_id": 566,
+  "ref_id": "REF-01121",
+  "column": "claim_text",
+  "german": "Schließlich sollte bei der Gestaltung reizarmer Räume, die hinsichtlich zahlreicher Barrieren wichtig sind, auch darauf geachtet werden, dass diese möglichst erschütterungsarm sind.",
+  "english": "Finally, in the design of low-stimulus rooms, which are important with regard to many barriers, care should also be taken that they are as free of vibration as possible.",
+  "setting_note": "low-stimulus rooms in schools"
+ },
+ {
+  "translation_id": 567,
+  "ref_id": "REF-01121",
+  "column": "claim_text",
+  "german": "Die Antworten verweisen darauf, dass dies sowohl eine Frage des Vorhandenseins solcher Rückzugsorte ist als auch der Erlaubnis, solche Orte überhaupt benutzen zu dürfen.",
+  "english": "The answers indicate that this is a question both of whether such places of retreat exist and of permission to use such places at all.",
+  "setting_note": "places to withdraw to in schools: a quiet room, the library, or staying in the classroom at break"
+ },
+ {
+  "translation_id": 568,
+  "ref_id": "REF-01121",
+  "column": "claim_text",
+  "german": "Weitere Formen der generellen Lärmreduktion betreffen bauliche Maßnahmen, wie schallschluckende Bodenbeläge, Enthallung, Wandbehang etc.",
+  "english": "Further forms of general noise reduction concern building measures such as sound-absorbing floor coverings, reduction of reverberation, wall hangings, etc.",
+  "setting_note": "classrooms"
+ },
+ {
+  "translation_id": 569,
+  "ref_id": "REF-01121",
+  "column": "claim_text",
+  "german": "Viele Lösungsvorschläge beziehen sich auf die Vermeidung entsprechender Töne durch Verwendung geräuscharmer Hardware und Geräte.",
+  "english": "Many proposed solutions concern avoiding such sounds by using low-noise hardware and devices.",
+  "setting_note": "classrooms: sounds others do not hear, from computers, fluorescent tubes, ticking clocks, radiators and smartboards"
+ },
+ {
+  "translation_id": 570,
+  "ref_id": "REF-01121",
+  "column": "claim_text",
+  "german": "das Geschlossenhalten von Fenstern, um Lärm von draußen zu blockieren; schallisolierte Fenster;",
+  "english": "keeping windows closed to block noise from outside; soundproofed windows;",
+  "setting_note": "classrooms, against noise from outside; no value is given"
+ },
+ {
+  "translation_id": 571,
+  "ref_id": "REF-01121",
+  "column": "claim_text",
+  "german": "Hier kann durch Veränderungen von Klang und Ton eine Erleichterung erzielt werden, wie zum Beispiel einem tieftönigen Gong statt einer hohen und schrillen Klingel. Möglich sind auch visuelle Signale.",
+  "english": "Relief can be achieved here by changing the sound and tone, for example a low-pitched gong instead of a high and shrill bell. Visual signals are also possible.",
+  "setting_note": "school bell and whistle; visual signals are named as another way"
+ },
+ {
+  "translation_id": 572,
+  "ref_id": "REF-01121",
+  "column": "claim_text",
+  "german": "regen einige Befragte Formen von Wegeleitung an, die an Straßenverkehr erinnern, etwa dass alle auf der rechten Seite in ihre jeweilige Richtung laufen oder dass es „Schnellstraßen“ und „Schneckenwege“ gibt.",
+  "english": "some respondents suggest forms of route guidance reminiscent of road traffic, for instance that everyone walks on the right in their direction or that there are \"express lanes\" and \"snail paths\".",
+  "setting_note": "school corridors and stairs"
+ },
+ {
+  "translation_id": 573,
+  "ref_id": "REF-01121",
+  "column": "claim_text",
+  "german": "Auch klare Hinweise zu den Räumen in Form klarer Raumbeschriftungen und farblicher Hinweise etc. können hilfreich sein.",
+  "english": "Clear indications of the rooms in the form of clear room labels and colour cues etc. can also be helpful.",
+  "setting_note": "schools where pupils must change rooms"
+ },
+ {
+  "translation_id": 574,
+  "ref_id": "REF-01121",
+  "column": "claim_text",
+  "german": "Viele Lösungsvorschläge beziehen sich darauf, die Lernumgebung möglichst unverändert zu lassen.",
+  "english": "Many proposed solutions concern leaving the learning environment as unchanged as possible.",
+  "setting_note": "classrooms: seating plan, tables and appearance"
+ },
+ {
+  "translation_id": 575,
+  "ref_id": "REF-01121",
+  "column": "claim_text",
+  "german": "Unproblematischer ist es dagegen noch, auf Bodenmuster gänzlich zu verzichten.",
+  "english": "It is less problematic still to do without floor patterns altogether.",
+  "setting_note": "floors in schools; ordered patterns that one does not step on the lines of come second"
+ },
+ {
+  "translation_id": 576,
+  "ref_id": "REF-01121",
+  "column": "claim_text",
+  "german": "Generell kann eine sparsame Einrichtung und Gestaltung ebenfalls helfen, die Barrierelast zu verringern.",
+  "english": "In general, sparse furnishing and decoration can also help to reduce the burden of barriers.",
+  "setting_note": "classrooms"
+ },
+ {
+  "translation_id": 577,
+  "ref_id": "REF-01121",
+  "column": "claim_text",
+  "german": "eine ruhige Gestaltung mit Vermeidung bestimmter, zumeist starker, greller oder kontrastierender Farben oder die Verwendung nur weniger Farben und Markierungen empfehlen.",
+  "english": "recommend a calm design avoiding certain, mostly strong, glaring or contrasting colours, or using only a few colours and markings.",
+  "setting_note": "colour in texts, boards and markings in classrooms, not stated for building surfaces"
+ },
+ {
+  "translation_id": 578,
+  "ref_id": "REF-01121",
+  "column": "claim_text",
+  "german": "Außerdem wird hier die generelle Vermeidung von Gerüchen wiederkehrend genannt, insbesondere in Form von Deodorants oder Parfum, aber auch Reinigungsmitteln oder Abfluss, Erkältungssalben, Seife und Duschgel etc.",
+  "english": "The general avoidance of smells is also named repeatedly here, particularly deodorants or perfume, but also cleaning agents or drains, cold ointments, soap and shower gel, etc.",
+  "setting_note": "schools: deodorant, perfume, cleaning agents, drains, soap"
+ },
+ {
+  "translation_id": 579,
+  "ref_id": "REF-01121",
+  "column": "claim_text",
+  "german": "Zu diesem Zweck kann es auch sinnvoll sein, Essens- und Lernräume gut voneinander zu trennen, so dass es zu keinen Geruchsübertragungen kommt.",
+  "english": "For this purpose it can also make sense to separate eating and learning rooms well from each other so that no smells are carried over.",
+  "setting_note": "schools"
+ },
+ {
+  "translation_id": 580,
+  "ref_id": "REF-01121",
+  "column": "claim_text",
+  "german": "Generell sollte in Räumen und Fluren ausreichend Platz vorhanden sein.",
+  "english": "In general, there should be sufficient space in rooms and corridors.",
+  "setting_note": "classrooms and corridors, so that people do not come too close; space between tables is named too; no width is given"
+ },
+ {
+  "translation_id": 581,
+  "ref_id": "REF-01121",
+  "column": "claim_text",
+  "german": "Teilweise sollten solche Erwägungen bereits in die Planung von Schulgebäuden einfließen, indem sie etwa von Schwingungsquellen wie Straßen entfernt gebaut werden.",
+  "english": "In part, such considerations should already enter into the planning of school buildings, for instance by building them away from sources of vibration such as roads.",
+  "setting_note": "siting of school buildings; floors that absorb vibration are named next"
+ },
+ {
+  "translation_id": 582,
+  "ref_id": "REF-01121",
+  "column": "claim_text",
+  "german": "In diesem Zusammenhang kommt es in erster Linie darauf an, Bodenunebenheiten zu vermeiden und gegebenenfalls schnell zu reparieren.",
+  "english": "In this connection it is above all important to avoid unevenness in floors and, where it occurs, to repair it quickly.",
+  "setting_note": "floors, stairs and yards of schools"
+ },
+ {
+  "translation_id": 583,
+  "ref_id": "REF-01121",
+  "column": "claim_text",
+  "german": "Ebenso kann es wichtig sein, dass die Bodenbeschaffenheit einheitlich bleibt.",
+  "english": "It can likewise be important that the nature of the floor stays uniform.",
+  "setting_note": "floors of schools: material and pattern of paving and tiles; floors should also not be slippery"
+ },
+ {
+  "translation_id": 584,
+  "ref_id": "REF-01121",
+  "column": "claim_text",
+  "german": "Generell sollte der Klassenraum gut strukturiert sein und dezidierte Ablageorte und -flächen bereitgestellt werden, die auch gegebenenfalls außerhalb der Hauptsichtachsen anzuordnen sind.",
+  "english": "In general, the classroom should be well structured and dedicated storage places and surfaces should be provided, which may also be placed outside the main lines of sight.",
+  "setting_note": "classrooms; personal hooks in cloakrooms are named too"
+ },
+ {
+  "translation_id": 585,
+  "ref_id": "REF-01121",
+  "column": "claim_text",
+  "german": "Eine Reihe von Befragten sprechen sich dabei auch gegen Neonröhren aus und schlagen entsprechend LED-Lampen, gegebenenfalls auch dimmbare Lampen vor.",
+  "english": "A number of respondents also speak out against fluorescent tubes and accordingly propose LED lamps, where appropriate dimmable ones too.",
+  "setting_note": "classrooms, in place of fluorescent tubes"
+ },
+ {
+  "translation_id": 586,
+  "ref_id": "REF-01121",
+  "column": "claim_text",
+  "german": "Möglichst natürliches Licht zu bevorzugen, wird von anderen Befragten angeregt.",
+  "english": "Other respondents suggest preferring natural light as far as possible.",
+  "setting_note": "classrooms; some prefer indirect lighting"
+ },
+ {
+  "translation_id": 587,
+  "ref_id": "REF-01121",
+  "column": "claim_text",
+  "german": "Eine Individualisierung der Beleuchtung, durch Schreibtischlampen an den einzelnen Arbeitsplätzen wird als Vorschlag genannt.",
+  "english": "Individualising the lighting, by desk lamps at the individual workplaces, is named as a proposal.",
+  "setting_note": "classrooms"
+ },
+ {
+  "translation_id": 588,
+  "ref_id": "REF-01121",
+  "column": "claim_text",
+  "german": "Vorhänge, Jalousien und ähnliches werden als Entlastungsmöglichkeit wahrgenommen.",
+  "english": "Curtains, blinds and the like are perceived as a means of relief.",
+  "setting_note": "classrooms, against direct sunlight on a person or on the board"
+ },
+ {
+  "translation_id": 589,
+  "ref_id": "REF-01121",
+  "column": "claim_text",
+  "german": "Entsprechend sollten glänzende Bodenmaterialien vermieden bzw. nicht auf Hochglanz gereinigt werden.",
+  "english": "Accordingly, shiny floor materials should be avoided or not cleaned to a high gloss.",
+  "setting_note": "school floors"
+ },
+ {
+  "translation_id": 590,
+  "ref_id": "REF-01121",
+  "column": "claim_text",
+  "german": "Grundsätzlicher sind Vorschläge, allgemein flächiges Glas, auch an Gebäudefassaden oder an Türen, zu vermeiden.",
+  "english": "More fundamental are proposals to avoid large areas of glass generally, including on building facades or doors.",
+  "setting_note": "school windows, doors and facades"
+ },
+ {
+  "translation_id": 591,
+  "ref_id": "REF-01121",
+  "column": "claim_text",
+  "german": "Bessere Abdichtungen (zum Beispiel der Fenster) können ebenfalls dazu beitragen, Zugluft zu vermeiden.",
+  "english": "Better sealing (for example of the windows) can also help to avoid draughts.",
+  "setting_note": "classrooms; steady ventilation and airing during breaks are named too"
+ },
+ {
+  "translation_id": 592,
+  "ref_id": "REF-01121",
+  "column": "claim_text",
+  "german": "Eine weitere Möglichkeit besteht in einem angepassten Temperaturmanagement, um so für möglichst konstante Temperaturen zu sorgen.",
+  "english": "A further possibility is adapted temperature management, so as to ensure temperatures that are as constant as possible.",
+  "setting_note": "schools: heating, cooling, insulation, shutters and timed airing; no temperature is given"
+ },
+ {
+  "translation_id": 593,
+  "ref_id": "REF-01121",
+  "column": "claim_text",
+  "german": "Dies bezieht sich zum Beispiel auf möglichst glatte Holz- oder Kunststoffoberflächen und hat mit dem subjektiven Gefühl von Sauberkeit bei solchen Oberflächen zu tun.",
+  "english": "This refers, for example, to wooden or plastic surfaces that are as smooth as possible, and has to do with the subjective feeling of cleanliness of such surfaces.",
+  "setting_note": "chairs in schools"
+ },
+ {
+  "translation_id": 594,
+  "ref_id": "REF-01121",
+  "column": "pub_title",
+  "german": "Schule & Autismus – schAUT: Barrieresensible Gestaltung inklusiver Schulen. Eine Handreichung",
+  "english": "School & Autism – schAUT: Barrier-sensitive design of inclusive schools. A handbook",
+  "setting_note": null
+ },
+ {
+  "translation_id": 595,
+  "ref_id": "REF-01119",
+  "column": "pub_title",
+  "german": "Büroräume für hörgeschädigte Mitarbeiter: Hinweise zur Ausstattung",
+  "english": "Office rooms for employees with a hearing impairment: Notes on equipment",
+  "setting_note": null
+ },
+ {
+  "translation_id": 596,
+  "ref_id": "REF-01120",
+  "column": "pub_title",
+  "german": "Barrierefreie Gestaltung von Arbeitsstätten",
+  "english": "Accessible design of workplaces",
+  "setting_note": null
+ }
+]

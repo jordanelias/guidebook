@@ -1,0 +1,2851 @@
+{
+"laengs": {
+"obs": {
+"observation_id": 233,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 230,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alias": {
+"term_id": "TERM-001",
+"alias": "Längsneigung",
+"language": "de",
+"route": "observation",
+"form_id": 2420,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+},
+"vkbreite": {
+"obs": {
+"observation_id": 234,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 231,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alias": {
+"term_id": "TERM-002",
+"alias": "Verkehrswegbreite",
+"language": "de",
+"route": "observation",
+"form_id": 2421,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+},
+"durchgang": {
+"obs": {
+"observation_id": 235,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 232,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alias": {
+"term_id": "TERM-021",
+"alias": "lichte Durchgangsbreite",
+"language": "de",
+"route": "observation",
+"form_id": 285,
+"promoted": true,
+"alias_type_kept": "SYNONYM",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+},
+"bewfl": {
+"obs": {
+"observation_id": 236,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 233,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alias": {
+"term_id": "TERM-003",
+"alias": "Bewegungsfläche",
+"language": "de",
+"route": "observation",
+"form_id": 49,
+"promoted": true,
+"alias_type_kept": "SYNONYM",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+},
+"wende": {
+"obs": {
+"observation_id": 237,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 234,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alias": {
+"term_id": "TERM-003",
+"alias": "Wendemöglichkeit",
+"language": "de",
+"route": "observation",
+"form_id": 2422,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+},
+"kraft": {
+"obs": {
+"observation_id": 238,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 235,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alias": {
+"term_id": "TERM-005",
+"alias": "Kraftaufwand",
+"language": "de",
+"route": "observation",
+"form_id": 2423,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+},
+"lhoehe": {
+"obs": {
+"observation_id": 239,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 236,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alias": {
+"term_id": "TERM-061",
+"alias": "lichten Höhe",
+"language": "de",
+"route": "observation",
+"form_id": 2424,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+},
+"podeste": {
+"obs": {
+"observation_id": 240,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 237,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alias": {
+"term_id": "TERM-092",
+"alias": "Podeste",
+"language": "de",
+"route": "observation",
+"form_id": 2425,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+},
+"viskon": {
+"obs": {
+"observation_id": 241,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 238,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alias": {
+"term_id": "TERM-011",
+"alias": "visuell kontrastierend",
+"language": "de",
+"route": "observation",
+"form_id": 2426,
+"alias_type": "BROADER",
+"jurisdiction": "DEU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+},
+"taktil": {
+"obs": {
+"observation_id": 242,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 239,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alias": {
+"term_id": "TERM-069",
+"alias": "taktil erfassbar",
+"language": "de",
+"route": "observation",
+"form_id": 2427,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+},
+"bodenmark": {
+"obs": {
+"observation_id": 243,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 240,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alias": {
+"term_id": "TERM-010",
+"alias": "Bodenmarkierungen",
+"language": "de",
+"route": "observation",
+"form_id": 2428,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+},
+"vibra": {
+"obs": {
+"observation_id": 244,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 241,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alias": {
+"term_id": "TERM-026",
+"alias": "Vibrationsalarm",
+"language": "de",
+"route": "observation",
+"form_id": 367,
+"promoted": true,
+"alias_type_kept": "SYNONYM",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+},
+"rueckzug": {
+"obs": {
+"observation_id": 245,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 242,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alias": {
+"term_id": "TERM-074",
+"alias": "Rückzugsmöglichkeit",
+"language": "de",
+"route": "observation",
+"form_id": 2429,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+},
+"leichte": {
+"obs": {
+"observation_id": 246,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 243,
+"outcome": "NAMES-EXISTING",
+"contested": false
+}
+},
+"tuergriff": {
+"obs": {
+"observation_id": 247,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 244,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alias": {
+"term_id": "TERM-004",
+"alias": "Türgriffen",
+"language": "de",
+"route": "observation",
+"form_id": 2430,
+"alias_type": "BROADER",
+"jurisdiction": "DEU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+},
+"thr": {
+"obs": {
+"observation_id": 248,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-107",
+"canonical_en": "threshold height",
+"adjudication_id": 245,
+"from_surface_form": "Schwellen",
+"from_ref_id": "REF-01120",
+"form_id": 2431,
+"form": "Schwellen",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"param": {
+"parameter_id": 24,
+"term_id": "TERM-107",
+"canonical_en": "threshold height",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 245,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.baua.de/DE/Angebote/Regelwerk/ASR/pdf/ASR-V3a-2.pdf?__blob=publicationFile",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "Anhang A1.7 (12)",
+"quantity_kind_ref_id": "REF-01120",
+"quantity_kind_quote": "Sind diese technisch erforderlich, dürfen sie nicht höher als 20 mm sein.",
+"dry_run": false
+}
+},
+"reachh": {
+"obs": {
+"observation_id": 249,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-108",
+"canonical_en": "reach height",
+"adjudication_id": 246,
+"from_surface_form": "Greifhöhe",
+"from_ref_id": "REF-01120",
+"form_id": 2432,
+"form": "Greifhöhe",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"param": {
+"parameter_id": 25,
+"term_id": "TERM-108",
+"canonical_en": "reach height",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 246,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.baua.de/DE/Angebote/Regelwerk/ASR/pdf/ASR-V3a-2.pdf?__blob=publicationFile",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "Anhang A4 (12)",
+"quantity_kind_ref_id": "REF-01120",
+"quantity_kind_quote": "die Greifhöhe im Bereich zwischen 40 cm und 120 cm liegt",
+"dry_run": false
+}
+},
+"griffh": {
+"obs": {
+"observation_id": 250,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 247,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alias": {
+"term_id": "TERM-108",
+"alias": "Griffhöhe",
+"language": "de",
+"route": "observation",
+"form_id": 2433,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+},
+"reachd": {
+"obs": {
+"observation_id": 251,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-109",
+"canonical_en": "reach depth",
+"adjudication_id": 248,
+"from_surface_form": "Greiftiefe",
+"from_ref_id": "REF-01120",
+"form_id": 2434,
+"form": "Greiftiefe",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"param": {
+"parameter_id": 26,
+"term_id": "TERM-109",
+"canonical_en": "reach depth",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 248,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.baua.de/DE/Angebote/Regelwerk/ASR/pdf/ASR-V3a-2.pdf?__blob=publicationFile",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "Anhang A4 (12)",
+"quantity_kind_ref_id": "REF-01120",
+"quantity_kind_quote": "bei einer Greiftiefe von maximal 40 cm bei frontaler oder seitlicher Anfahrt gewährleistet",
+"dry_run": false
+}
+},
+"reachw": {
+"obs": {
+"observation_id": 252,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-110",
+"canonical_en": "reach width",
+"adjudication_id": 249,
+"from_surface_form": "Greifbereich",
+"from_ref_id": "REF-01120",
+"form_id": 2435,
+"form": "Greifbereich",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"param": {
+"parameter_id": 27,
+"term_id": "TERM-110",
+"canonical_en": "reach width",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 249,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.baua.de/DE/Angebote/Regelwerk/ASR/pdf/ASR-V3a-2.pdf?__blob=publicationFile",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "Anhang A4 (13)",
+"quantity_kind_ref_id": "REF-01120",
+"quantity_kind_quote": "innerhalb einer Fläche von maximal 80 cm Breite x 40 cm Tiefe",
+"dry_run": false
+}
+},
+"kneeh": {
+"obs": {
+"observation_id": 253,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-111",
+"canonical_en": "knee and toe clearance height",
+"adjudication_id": 250,
+"from_surface_form": "Unterfahrbarkeit",
+"from_ref_id": "REF-01120",
+"form_id": 2436,
+"form": "Unterfahrbarkeit",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"param": {
+"parameter_id": 28,
+"term_id": "TERM-111",
+"canonical_en": "knee and toe clearance height",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 250,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.baua.de/DE/Angebote/Regelwerk/ASR/pdf/ASR-V3a-2.pdf?__blob=publicationFile",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "Anhang A4 (12)",
+"quantity_kind_ref_id": "REF-01120",
+"quantity_kind_quote": "muss eine Unterfahrbarkeit von mindestens 35 cm Höhe und 15 cm Tiefe gegeben sein",
+"dry_run": false
+}
+},
+"surfh": {
+"obs": {
+"observation_id": 254,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-112",
+"canonical_en": "work surface height",
+"adjudication_id": 251,
+"from_surface_form": "Nutzungsfläche",
+"from_ref_id": "REF-01120",
+"form_id": 2437,
+"form": "Nutzungsfläche",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"param": {
+"parameter_id": 29,
+"term_id": "TERM-112",
+"canonical_en": "work surface height",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 251,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.baua.de/DE/Angebote/Regelwerk/ASR/pdf/ASR-V3a-2.pdf?__blob=publicationFile",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "Anhang A4, Abb. 4",
+"quantity_kind_ref_id": "REF-01120",
+"quantity_kind_quote": "Abb. 4: Unterfahrbarkeit der Nutzungsfläche (Maße in cm): ≤80",
+"dry_run": false
+}
+},
+"latch": {
+"obs": {
+"observation_id": 255,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-113",
+"canonical_en": "handle-side door clearance",
+"adjudication_id": 252,
+"from_surface_form": "seitliche Anfahrbarkeit",
+"from_ref_id": "REF-01120",
+"form_id": 2438,
+"form": "seitliche Anfahrbarkeit",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"param": {
+"parameter_id": 30,
+"term_id": "TERM-113",
+"canonical_en": "handle-side door clearance",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 252,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.baua.de/DE/Angebote/Regelwerk/ASR/pdf/ASR-V3a-2.pdf?__blob=publicationFile",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "Anhang A1.7, Abb. 1",
+"quantity_kind_ref_id": "REF-01120",
+"quantity_kind_quote": "Abb. 1: Freie Bewegungsfläche sowie seitliche Anfahrbarkeit vor Drehflügeltüren (Maße in cm): ≥50",
+"dry_run": false
+}
+},
+"ctrld": {
+"obs": {
+"observation_id": 256,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-114",
+"canonical_en": "door control setback",
+"adjudication_id": 253,
+"from_surface_form": "Bedienelemente von kraftbetätigten Schiebetüren",
+"from_ref_id": "REF-01120",
+"form_id": 2439,
+"form": "Bedienelemente von kraftbetätigten Schiebetüren",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"param": {
+"parameter_id": 31,
+"term_id": "TERM-114",
+"canonical_en": "door control setback",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 253,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.baua.de/DE/Angebote/Regelwerk/ASR/pdf/ASR-V3a-2.pdf?__blob=publicationFile",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "Anhang A1.7 (9)",
+"quantity_kind_ref_id": "REF-01120",
+"quantity_kind_quote": "bei frontaler Anfahrt mindestens 1,50 m vor und hinter der Schiebetür",
+"dry_run": false
+}
+},
+"hrh": {
+"obs": {
+"observation_id": 257,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-115",
+"canonical_en": "handrail height",
+"adjudication_id": 254,
+"from_surface_form": "Oberkante des Handlaufs",
+"from_ref_id": "REF-01120",
+"form_id": 2440,
+"form": "Oberkante des Handlaufs",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"param": {
+"parameter_id": 32,
+"term_id": "TERM-115",
+"canonical_en": "handrail height",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 254,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.baua.de/DE/Angebote/Regelwerk/ASR/pdf/ASR-V3a-2.pdf?__blob=publicationFile",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "Anhang A1.8 (24)",
+"quantity_kind_ref_id": "REF-01120",
+"quantity_kind_quote": "Die Handläufe sollen in einer Höhe von 0,80 m bis 0,90 m angeordnet sein",
+"dry_run": false
+}
+},
+"under": {
+"obs": {
+"observation_id": 258,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-116",
+"canonical_en": "stair nosing undercut",
+"adjudication_id": 255,
+"from_surface_form": "Unterschneidung",
+"from_ref_id": "REF-01120",
+"form_id": 2441,
+"form": "Unterschneidung",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"param": {
+"parameter_id": 33,
+"term_id": "TERM-116",
+"canonical_en": "stair nosing undercut",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 255,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.baua.de/DE/Angebote/Regelwerk/ASR/pdf/ASR-V3a-2.pdf?__blob=publicationFile",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "Anhang A1.8 (23)",
+"quantity_kind_ref_id": "REF-01120",
+"quantity_kind_quote": "eine Unterschneidung (u) von maximal 2 cm zulässig",
+"dry_run": false
+}
+},
+"cross": {
+"obs": {
+"observation_id": 259,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-117",
+"canonical_en": "cross slope",
+"adjudication_id": 256,
+"from_surface_form": "Querneigung",
+"from_ref_id": "REF-01120",
+"form_id": 2442,
+"form": "Querneigung",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"param": {
+"parameter_id": 34,
+"term_id": "TERM-117",
+"canonical_en": "cross slope",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 256,
+"outcome": "NAMES-NEW",
+"quantity_kind": "gradient",
+"quantity_kind_source_url": "https://www.baua.de/DE/Angebote/Regelwerk/ASR/pdf/ASR-V3a-2.pdf?__blob=publicationFile",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "Anhang A1.8 (2)",
+"quantity_kind_ref_id": "REF-01120",
+"quantity_kind_quote": "darf nicht mehr als 2,5 % betragen",
+"dry_run": false
+}
+},
+"landl": {
+"obs": {
+"observation_id": 260,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-118",
+"canonical_en": "landing length",
+"adjudication_id": 257,
+"from_surface_form": "nutzbaren Länge",
+"from_ref_id": "REF-01120",
+"form_id": 2443,
+"form": "nutzbaren Länge",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"param": {
+"parameter_id": 35,
+"term_id": "TERM-118",
+"canonical_en": "landing length",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 257,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.baua.de/DE/Angebote/Regelwerk/ASR/pdf/ASR-V3a-2.pdf?__blob=publicationFile",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "Anhang A1.8 (3)",
+"quantity_kind_ref_id": "REF-01120",
+"quantity_kind_quote": "Podeste mit einer nutzbaren Länge von mindestens 1,50 m",
+"dry_run": false
+}
+},
+"edge": {
+"obs": {
+"observation_id": 261,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-119",
+"canonical_en": "edge protection height",
+"adjudication_id": 258,
+"from_surface_form": "Radabweiser",
+"from_ref_id": "REF-01120",
+"form_id": 2444,
+"form": "Radabweiser",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"param": {
+"parameter_id": 36,
+"term_id": "TERM-119",
+"canonical_en": "edge protection height",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 258,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.baua.de/DE/Angebote/Regelwerk/ASR/pdf/ASR-V3a-2.pdf?__blob=publicationFile",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "Anhang A1.8 (5)",
+"quantity_kind_ref_id": "REF-01120",
+"quantity_kind_quote": "wie einem Radabweiser (Höhe mindestens 0,10 m)",
+"dry_run": false
+}
+},
+"gmw": {
+"obs": {
+"observation_id": 262,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-120",
+"canonical_en": "glazing marking strip width",
+"adjudication_id": 259,
+"from_surface_form": "Sicherheitsmarkierungen",
+"from_ref_id": "REF-01120",
+"form_id": 2445,
+"form": "Sicherheitsmarkierungen",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"param": {
+"parameter_id": 37,
+"term_id": "TERM-120",
+"canonical_en": "glazing marking strip width",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 259,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.baua.de/DE/Angebote/Regelwerk/ASR/pdf/ASR-V3a-2.pdf?__blob=publicationFile",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "Anhang A1.7 (16)",
+"quantity_kind_ref_id": "REF-01120",
+"quantity_kind_quote": "aus 8 cm breiten durchgehenden Streifen",
+"dry_run": false
+}
+},
+"gmh": {
+"obs": {
+"observation_id": 263,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-121",
+"canonical_en": "glazing marking height",
+"adjudication_id": 260,
+"from_surface_form": "Kennzeichnung durchsichtiger, nicht strukturierter Flächen",
+"from_ref_id": "REF-01120",
+"form_id": 2446,
+"form": "Kennzeichnung durchsichtiger, nicht strukturierter Flächen",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"param": {
+"parameter_id": 38,
+"term_id": "TERM-121",
+"canonical_en": "glazing marking height",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 260,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.baua.de/DE/Angebote/Regelwerk/ASR/pdf/ASR-V3a-2.pdf?__blob=publicationFile",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "Anhang A1.6 (10)",
+"quantity_kind_ref_id": "REF-01120",
+"quantity_kind_quote": "in einer Höhe von 40 bis 70 cm über dem Fußboden",
+"dry_run": false
+}
+},
+"mesh": {
+"obs": {
+"observation_id": 264,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-122",
+"canonical_en": "grating opening width",
+"adjudication_id": 261,
+"from_surface_form": "Maschen",
+"from_ref_id": "REF-01120",
+"form_id": 2447,
+"form": "Maschen",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"param": {
+"parameter_id": 39,
+"term_id": "TERM-122",
+"canonical_en": "grating opening width",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 261,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.baua.de/DE/Angebote/Regelwerk/ASR/pdf/ASR-V3a-2.pdf?__blob=publicationFile",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "Anhang A1.5 (4)",
+"quantity_kind_ref_id": "REF-01120",
+"quantity_kind_quote": "in einer Richtung die lichte Weite von 10 mm nicht überschreiten",
+"dry_run": false
+}
+},
+"crush": {
+"obs": {
+"observation_id": 265,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-123",
+"canonical_en": "crush-avoidance clearance",
+"adjudication_id": 262,
+"from_surface_form": "Sicherheitsabstand",
+"from_ref_id": "REF-01120",
+"form_id": 2448,
+"form": "Sicherheitsabstand",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"param": {
+"parameter_id": 40,
+"term_id": "TERM-123",
+"canonical_en": "crush-avoidance clearance",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 262,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.baua.de/DE/Angebote/Regelwerk/ASR/pdf/ASR-V3a-2.pdf?__blob=publicationFile",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "Anhang A1.2 (9)",
+"quantity_kind_ref_id": "REF-01120",
+"quantity_kind_quote": "der Sicherheitsabstand mindestens 0,90 m betragen",
+"dry_run": false
+}
+},
+"revers": {
+"obs": {
+"observation_id": 266,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-124",
+"canonical_en": "reversing distance",
+"adjudication_id": 263,
+"from_surface_form": "Rückwärtsfahren",
+"from_ref_id": "REF-01120",
+"form_id": 2449,
+"form": "Rückwärtsfahren",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"param": {
+"parameter_id": 41,
+"term_id": "TERM-124",
+"canonical_en": "reversing distance",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 263,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.baua.de/DE/Angebote/Regelwerk/ASR/pdf/ASR-V3a-2.pdf?__blob=publicationFile",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "Anhang A1.8 (11)",
+"quantity_kind_ref_id": "REF-01120",
+"quantity_kind_quote": "soll die Länge für das Rückwärtsfahren 3 m nicht überschreiten",
+"dry_run": false
+}
+},
+"breakt": {
+"obs": {
+"observation_id": 267,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-125",
+"canonical_en": "travel time to a break area",
+"adjudication_id": 264,
+"from_surface_form": "Entfernung",
+"from_ref_id": "REF-01120",
+"form_id": 2450,
+"form": "Entfernung",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"param": {
+"parameter_id": 42,
+"term_id": "TERM-125",
+"canonical_en": "travel time to a break area",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 264,
+"outcome": "NAMES-NEW",
+"quantity_kind": "time",
+"quantity_kind_source_url": "https://www.baua.de/DE/Angebote/Regelwerk/ASR/pdf/ASR-V3a-2.pdf?__blob=publicationFile",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "Anhang A4.2 (13)",
+"quantity_kind_ref_id": "REF-01120",
+"quantity_kind_quote": "innerhalb von 5 Minuten erreichbar",
+"dry_run": false
+}
+},
+"randz": {
+"obs": {
+"observation_id": 268,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-126",
+"canonical_en": "edge allowance beside a vehicle route",
+"adjudication_id": 265,
+"from_surface_form": "Randzuschlag",
+"from_ref_id": "REF-01120",
+"form_id": 2451,
+"form": "Randzuschlag",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"param": {
+"parameter_id": 43,
+"term_id": "TERM-126",
+"canonical_en": "edge allowance beside a vehicle route",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 265,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.baua.de/DE/Angebote/Regelwerk/ASR/pdf/ASR-V3a-2.pdf?__blob=publicationFile",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "Anhang A1.8 (14)",
+"quantity_kind_ref_id": "REF-01120",
+"quantity_kind_quote": "muss der Randzuschlag mindestens Z1 = 0,90 m betragen",
+"dry_run": false
+}
+},
+"wall": {
+"obs": {
+"observation_id": 269,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-127",
+"canonical_en": "door reveal depth",
+"adjudication_id": 266,
+"from_surface_form": "Wandstärken",
+"from_ref_id": "REF-01120",
+"form_id": 2452,
+"form": "Wandstärken",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"param": {
+"parameter_id": 44,
+"term_id": "TERM-127",
+"canonical_en": "door reveal depth",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 266,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.baua.de/DE/Angebote/Regelwerk/ASR/pdf/ASR-V3a-2.pdf?__blob=publicationFile",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "Anhang A2.3 (3)",
+"quantity_kind_ref_id": "REF-01120",
+"quantity_kind_quote": "bei Wandstärken größer als 0,26 m eine Betätigung des Türdrückers möglich ist",
+"dry_run": false
+}
+},
+"twosense": {
+"obs": {
+"observation_id": 270,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-128",
+"canonical_en": "two-senses principle",
+"adjudication_id": 267,
+"from_surface_form": "Zwei-Sinne-Prinzip",
+"from_ref_id": "REF-01120",
+"form_id": 2453,
+"form": "Zwei-Sinne-Prinzip",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-128",
+"canonical_en": "two-senses principle",
+"declined": true,
+"reason": "A rule about the channels information is given through; it is met or not met and has no value to determine.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"karus": {
+"obs": {
+"observation_id": 271,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-129",
+"canonical_en": "revolving door",
+"adjudication_id": 268,
+"from_surface_form": "Karusselltüren",
+"from_ref_id": "REF-01120",
+"form_id": 2454,
+"form": "Karusselltüren",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-129",
+"canonical_en": "revolving door",
+"declined": true,
+"reason": "An element. Its quantities (speed, compartment size) are separate; the statement recorded on it is that another door stands beside it.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"power": {
+"obs": {
+"observation_id": 272,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-130",
+"canonical_en": "power-operated door",
+"adjudication_id": 269,
+"from_surface_form": "kraftbetätigte Türen und Tore",
+"from_ref_id": "REF-01120",
+"form_id": 2455,
+"form": "kraftbetätigte Türen und Tore",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-130",
+"canonical_en": "power-operated door",
+"declined": true,
+"reason": "An element that is provided or not; the force it replaces is parameter 6.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"pullbar": {
+"obs": {
+"observation_id": 273,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-131",
+"canonical_en": "door pull bar",
+"adjudication_id": 270,
+"from_surface_form": "Griffstange",
+"from_ref_id": "REF-01120",
+"form_id": 2456,
+"form": "Griffstange",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-131",
+"canonical_en": "door pull bar",
+"declined": true,
+"reason": "An element; the source gives it no dimension.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"closer": {
+"obs": {
+"observation_id": 274,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-132",
+"canonical_en": "door closer",
+"adjudication_id": 271,
+"from_surface_form": "Türschließern",
+"from_ref_id": "REF-01120",
+"form_id": 2457,
+"form": "Türschließern",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-132",
+"canonical_en": "door closer",
+"declined": true,
+"reason": "An element; the source asks for a closing delay and gives it no value.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"sensor": {
+"obs": {
+"observation_id": 275,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-133",
+"canonical_en": "door motion sensor",
+"adjudication_id": 272,
+"from_surface_form": "Bewegungsmelder",
+"from_ref_id": "REF-01120",
+"form_id": 2458,
+"form": "Bewegungsmelder",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-133",
+"canonical_en": "door motion sensor",
+"declined": true,
+"reason": "An element; the source gives it no value.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"control": {
+"obs": {
+"observation_id": 276,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-167",
+"canonical_en": "operable control",
+"adjudication_id": 323,
+"from_surface_form": "Bedienelemente",
+"from_ref_id": "REF-01120",
+"form_id": 2508,
+"form": "Bedienelemente",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-167",
+"canonical_en": "operable control",
+"declined": true,
+"reason": "An element; its height, operating force and setback are separate parameters.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"handrail": {
+"obs": {
+"observation_id": 277,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-134",
+"canonical_en": "handrail",
+"adjudication_id": 273,
+"from_surface_form": "Handläufe",
+"from_ref_id": "REF-01120",
+"form_id": 2459,
+"form": "Handläufe",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-134",
+"canonical_en": "handrail",
+"declined": true,
+"reason": "An element; its height is the parameter handrail height.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"closedr": {
+"obs": {
+"observation_id": 278,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-135",
+"canonical_en": "closed stair risers",
+"adjudication_id": 274,
+"from_surface_form": "geschlossene Stufen",
+"from_ref_id": "REF-01120",
+"form_id": 2460,
+"form": "geschlossene Stufen",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-135",
+"canonical_en": "closed stair risers",
+"declined": true,
+"reason": "Present or absent; no value to determine.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"turnst": {
+"obs": {
+"observation_id": 279,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-136",
+"canonical_en": "turnstile",
+"adjudication_id": 275,
+"from_surface_form": "Drehkreuz",
+"from_ref_id": "REF-01120",
+"form_id": 2461,
+"form": "Drehkreuz",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-136",
+"canonical_en": "turnstile",
+"declined": true,
+"reason": "An element; the statement recorded on it is that another route be provided.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"floorc": {
+"obs": {
+"observation_id": 280,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-137",
+"canonical_en": "floor covering",
+"adjudication_id": 276,
+"from_surface_form": "Bodenbeläge",
+"from_ref_id": "REF-01120",
+"form_id": 2462,
+"form": "Bodenbeläge",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-137",
+"canonical_en": "floor covering",
+"declined": true,
+"reason": "An element described by several properties (evenness, pile, uniformity, slip); no figure is stated for it.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"grating": {
+"obs": {
+"observation_id": 281,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-138",
+"canonical_en": "floor grating",
+"adjudication_id": 277,
+"from_surface_form": "Gitterrosten",
+"from_ref_id": "REF-01120",
+"form_id": 2463,
+"form": "Gitterrosten",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-138",
+"canonical_en": "floor grating",
+"declined": true,
+"reason": "An element; its opening width is the parameter grating opening width.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"lowrefl": {
+"obs": {
+"observation_id": 282,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-139",
+"canonical_en": "low-reflection surface",
+"adjudication_id": 278,
+"from_surface_form": "reflexionsarmem Material",
+"from_ref_id": "REF-01120",
+"form_id": 2464,
+"form": "reflexionsarmem Material",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-139",
+"canonical_en": "low-reflection surface",
+"declined": true,
+"reason": "The sources state no gloss or reflectance figure for it. LRV is another quantity and is parameter 8.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"stairalt": {
+"obs": {
+"observation_id": 283,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-140",
+"canonical_en": "step-free alternative to stairs",
+"adjudication_id": 279,
+"from_surface_form": "alternative Maßnahmen",
+"from_ref_id": "REF-01120",
+"form_id": 2465,
+"form": "alternative Maßnahmen",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-140",
+"canonical_en": "step-free alternative to stairs",
+"declined": true,
+"reason": "Provided or not; no value to determine.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"eyelevel": {
+"obs": {
+"observation_id": 284,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-141",
+"canonical_en": "legibility from seated or low eye level",
+"adjudication_id": 280,
+"from_surface_form": "Augenhöhe",
+"from_ref_id": "REF-01120",
+"form_id": 2466,
+"form": "Augenhöhe",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-141",
+"canonical_en": "legibility from seated or low eye level",
+"declined": true,
+"reason": "The source gives no eye height or mounting height; when one does, it is a figure for a height parameter.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"aidspace": {
+"obs": {
+"observation_id": 285,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-142",
+"canonical_en": "additional space for aids and assistance",
+"adjudication_id": 281,
+"from_surface_form": "Stellflächen",
+"from_ref_id": "REF-01120",
+"form_id": 2467,
+"form": "Stellflächen",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-142",
+"canonical_en": "additional space for aids and assistance",
+"declined": true,
+"reason": "The source requires the space case by case and gives no figure for it.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"lowseat": {
+"obs": {
+"observation_id": 286,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-143",
+"canonical_en": "tables and seats usable by people of short stature",
+"adjudication_id": 282,
+"from_surface_form": "Tische und Sitzgelegenheiten",
+"from_ref_id": "REF-01120",
+"form_id": 2468,
+"form": "Tische und Sitzgelegenheiten",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-143",
+"canonical_en": "tables and seats usable by people of short stature",
+"declined": true,
+"reason": "No figure is stated.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"remote": {
+"obs": {
+"observation_id": 287,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-144",
+"canonical_en": "remote operation of windows",
+"adjudication_id": 283,
+"from_surface_form": "Fernsteuerungen",
+"from_ref_id": "REF-01120",
+"form_id": 2469,
+"form": "Fernsteuerungen",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-144",
+"canonical_en": "remote operation of windows",
+"declined": true,
+"reason": "Provided or not; no value to determine.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"nachhall": {
+"obs": {
+"observation_id": 288,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 284,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alias": {
+"term_id": "TERM-007",
+"alias": "Soll-Nachhallzeit",
+"language": "de",
+"route": "observation",
+"form_id": 2470,
+"alias_type": "NARROWER",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+},
+"stoer": {
+"obs": {
+"observation_id": 289,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 285,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alias": {
+"term_id": "TERM-096",
+"alias": "Störgeräusche",
+"language": "de",
+"route": "observation",
+"form_id": 2471,
+"alias_type": "BROADER",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+},
+"loop": {
+"obs": {
+"observation_id": 290,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 286,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alias": {
+"term_id": "TERM-006",
+"alias": "Höranlage",
+"language": "de",
+"route": "observation",
+"form_id": 2472,
+"alias_type": "BROADER",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+},
+"optsig": {
+"obs": {
+"observation_id": 291,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 287,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alias": {
+"term_id": "TERM-013",
+"alias": "optische Signalisierung",
+"language": "de",
+"route": "observation",
+"form_id": 2473,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+},
+"absorb": {
+"obs": {
+"observation_id": 292,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 288,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alias": {
+"term_id": "TERM-049",
+"alias": "hochgradig schallabsorbierende Decke",
+"language": "de",
+"route": "observation",
+"form_id": 2474,
+"alias_type": "NARROWER",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+},
+"rw": {
+"obs": {
+"observation_id": 293,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-145",
+"canonical_en": "airborne sound insulation",
+"adjudication_id": 289,
+"from_surface_form": "Schutz gegen Schall aus den Nachbarbüros",
+"from_ref_id": "REF-01119",
+"form_id": 2475,
+"form": "Schutz gegen Schall aus den Nachbarbüros",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"param": {
+"parameter_id": 45,
+"term_id": "TERM-145",
+"canonical_en": "airborne sound insulation",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 289,
+"outcome": "NAMES-NEW",
+"quantity_kind": "sound_level",
+"quantity_kind_source_url": "https://www.schwerhoerigen-netz.de/fileadmin/user_upload/dsb/Dokumente/Information/Service/Ratgeber/refeRATgeber3_Bueroraeume.pdf",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "Kapitel 2, S. 8",
+"quantity_kind_ref_id": "REF-01119",
+"quantity_kind_quote": "empf. R’w 42 dB",
+"dry_run": false
+}
+},
+"absh": {
+"obs": {
+"observation_id": 294,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-146",
+"canonical_en": "height of wall sound absorption",
+"adjudication_id": 290,
+"from_surface_form": "Höhenbereich",
+"from_ref_id": "REF-01119",
+"form_id": 2476,
+"form": "Höhenbereich",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"param": {
+"parameter_id": 46,
+"term_id": "TERM-146",
+"canonical_en": "height of wall sound absorption",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 290,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.schwerhoerigen-netz.de/fileadmin/user_upload/dsb/Dokumente/Information/Service/Ratgeber/refeRATgeber3_Bueroraeume.pdf",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "Kapitel 3, S. 11",
+"quantity_kind_ref_id": "REF-01119",
+"quantity_kind_quote": "Höhenbereich zwischen etwa 0,8 m und 2,0 m",
+"dry_run": false
+}
+},
+"single": {
+"obs": {
+"observation_id": 295,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-147",
+"canonical_en": "single-occupancy office",
+"adjudication_id": 291,
+"from_surface_form": "Einzelbüros",
+"from_ref_id": "REF-01119",
+"form_id": 2477,
+"form": "Einzelbüros",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-147",
+"canonical_en": "single-occupancy office",
+"declined": true,
+"reason": "A type of room; no value to determine.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"vent": {
+"obs": {
+"observation_id": 296,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-148",
+"canonical_en": "sound-attenuated ventilation opening",
+"adjudication_id": 292,
+"from_surface_form": "schallgedämmte Lüftungsöffnungen",
+"from_ref_id": "REF-01119",
+"form_id": 2478,
+"form": "schallgedämmte Lüftungsöffnungen",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-148",
+"canonical_en": "sound-attenuated ventilation opening",
+"declined": true,
+"reason": "Provided or not; the source gives no attenuation figure.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"visdoor": {
+"obs": {
+"observation_id": 297,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-149",
+"canonical_en": "glazed panel in a door",
+"adjudication_id": 293,
+"from_surface_form": "transluzente Verglasung",
+"from_ref_id": "REF-01119",
+"form_id": 2479,
+"form": "transluzente Verglasung",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-149",
+"canonical_en": "glazed panel in a door",
+"declined": true,
+"reason": "An element; no size is stated.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"lipread": {
+"obs": {
+"observation_id": 298,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-150",
+"canonical_en": "seat position for lipreading",
+"adjudication_id": 294,
+"from_surface_form": "Absehen",
+"from_ref_id": "REF-01119",
+"form_id": 2480,
+"form": "Absehen",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-150",
+"canonical_en": "seat position for lipreading",
+"declined": true,
+"reason": "An arrangement; no value to determine.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"ruhe": {
+"obs": {
+"observation_id": 299,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 295,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alias": {
+"term_id": "TERM-012",
+"alias": "Ruheräumen",
+"language": "de",
+"route": "observation",
+"form_id": 2481,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+},
+"rueckz2": {
+"obs": {
+"observation_id": 300,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 296,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alias": {
+"term_id": "TERM-074",
+"alias": "Rückzugsmöglichkeiten",
+"language": "de",
+"route": "observation",
+"form_id": 2482,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+},
+"bodabs": {
+"obs": {
+"observation_id": 301,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 297,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alias": {
+"term_id": "TERM-049",
+"alias": "schallschluckende Bodenbeläge",
+"language": "de",
+"route": "observation",
+"form_id": 2483,
+"alias_type": "NARROWER",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+},
+"wegel": {
+"obs": {
+"observation_id": 302,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 298,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alias": {
+"term_id": "TERM-028",
+"alias": "Wegeleitung",
+"language": "de",
+"route": "observation",
+"form_id": 2484,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+},
+"leitstr": {
+"obs": {
+"observation_id": 303,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 299,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alias": {
+"term_id": "TERM-010",
+"alias": "Leitstreifen",
+"language": "de",
+"route": "observation",
+"form_id": 2485,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+},
+"geruch": {
+"obs": {
+"observation_id": 304,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 300,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alias": {
+"term_id": "TERM-085",
+"alias": "Vermeidung von Gerüchen",
+"language": "de",
+"route": "observation",
+"form_id": 2486,
+"alias_type": "BROADER",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+},
+"ktemp": {
+"obs": {
+"observation_id": 305,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 301,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alias": {
+"term_id": "TERM-063",
+"alias": "konstante Temperaturen",
+"language": "de",
+"route": "observation",
+"form_id": 2487,
+"alias_type": "NARROWER",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+},
+"warmw": {
+"obs": {
+"observation_id": 306,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 302,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alias": {
+"term_id": "TERM-024",
+"alias": "warmweißen Spektrum",
+"language": "de",
+"route": "observation",
+"form_id": 2488,
+"alias_type": "NARROWER",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+},
+"laut": {
+"obs": {
+"observation_id": 307,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 303,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alias": {
+"term_id": "TERM-096",
+"alias": "Lautstärke",
+"language": "de",
+"route": "observation",
+"form_id": 2489,
+"alias_type": "BROADER",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+},
+"signal": {
+"obs": {
+"observation_id": 308,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-151",
+"canonical_en": "audible signal tone",
+"adjudication_id": 304,
+"from_surface_form": "Signaltöne",
+"from_ref_id": "REF-01121",
+"form_id": 2490,
+"form": "Signaltöne",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-151",
+"canonical_en": "audible signal tone",
+"declined": true,
+"reason": "The source asks for a low-pitched sound in place of a shrill one and gives no figure.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"const": {
+"obs": {
+"observation_id": 309,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-152",
+"canonical_en": "constancy of room layout",
+"adjudication_id": 305,
+"from_surface_form": "Lernumgebung möglichst unverändert",
+"from_ref_id": "REF-01121",
+"form_id": 2491,
+"form": "Lernumgebung möglichst unverändert",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-152",
+"canonical_en": "constancy of room layout",
+"declined": true,
+"reason": "A practice; no value to determine.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"pattern": {
+"obs": {
+"observation_id": 310,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-153",
+"canonical_en": "surface pattern",
+"adjudication_id": 306,
+"from_surface_form": "Muster",
+"from_ref_id": "REF-01121",
+"form_id": 2492,
+"form": "Muster",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-153",
+"canonical_en": "surface pattern",
+"declined": true,
+"reason": "The source states no scale or contrast of pattern.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"sparse": {
+"obs": {
+"observation_id": 311,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-154",
+"canonical_en": "sparse furnishing",
+"adjudication_id": 307,
+"from_surface_form": "sparsame Einrichtung",
+"from_ref_id": "REF-01121",
+"form_id": 2493,
+"form": "sparsame Einrichtung",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-154",
+"canonical_en": "sparse furnishing",
+"declined": true,
+"reason": "A manner of furnishing; no value to determine.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"colour": {
+"obs": {
+"observation_id": 312,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-155",
+"canonical_en": "calm colour scheme",
+"adjudication_id": 308,
+"from_surface_form": "greller oder kontrastierender Farben",
+"from_ref_id": "REF-01121",
+"form_id": 2494,
+"form": "greller oder kontrastierender Farben",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-155",
+"canonical_en": "calm colour scheme",
+"declined": true,
+"reason": "No colour value is stated.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"sepeat": {
+"obs": {
+"observation_id": 313,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-156",
+"canonical_en": "separation of eating and learning rooms",
+"adjudication_id": 309,
+"from_surface_form": "Essens- und Lernräume",
+"from_ref_id": "REF-01121",
+"form_id": 2495,
+"form": "Essens- und Lernräume",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-156",
+"canonical_en": "separation of eating and learning rooms",
+"declined": true,
+"reason": "An arrangement; no distance is stated.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"vibr": {
+"obs": {
+"observation_id": 314,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-157",
+"canonical_en": "building vibration",
+"adjudication_id": 310,
+"from_surface_form": "Erschütterungen",
+"from_ref_id": "REF-01121",
+"form_id": 2496,
+"form": "Erschütterungen",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-157",
+"canonical_en": "building vibration",
+"declined": true,
+"reason": "Measurable, but no admitted source states a figure for it. Revoke when one does.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"storage": {
+"obs": {
+"observation_id": 315,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-158",
+"canonical_en": "designated storage place",
+"adjudication_id": 311,
+"from_surface_form": "Ablageorte",
+"from_ref_id": "REF-01121",
+"form_id": 2497,
+"form": "Ablageorte",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-158",
+"canonical_en": "designated storage place",
+"declined": true,
+"reason": "Provided or not; no value to determine.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"dimm": {
+"obs": {
+"observation_id": 316,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-159",
+"canonical_en": "dimmable lighting",
+"adjudication_id": 312,
+"from_surface_form": "dimmbare Lampen",
+"from_ref_id": "REF-01121",
+"form_id": 2498,
+"form": "dimmbare Lampen",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-159",
+"canonical_en": "dimmable lighting",
+"declined": true,
+"reason": "Provided or not; no range is stated.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"tasklight": {
+"obs": {
+"observation_id": 317,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-160",
+"canonical_en": "individual task lighting",
+"adjudication_id": 313,
+"from_surface_form": "Schreibtischlampen",
+"from_ref_id": "REF-01121",
+"form_id": 2499,
+"form": "Schreibtischlampen",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-160",
+"canonical_en": "individual task lighting",
+"declined": true,
+"reason": "Provided or not; no value to determine.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"daylight": {
+"obs": {
+"observation_id": 318,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-161",
+"canonical_en": "daylight",
+"adjudication_id": 314,
+"from_surface_form": "natürliches Licht",
+"from_ref_id": "REF-01121",
+"form_id": 2500,
+"form": "natürliches Licht",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-161",
+"canonical_en": "daylight",
+"declined": true,
+"reason": "Measurable, but no admitted source states a figure for it. Revoke when one does.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"flicker": {
+"obs": {
+"observation_id": 319,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-162",
+"canonical_en": "lamp flicker",
+"adjudication_id": 315,
+"from_surface_form": "Flackern",
+"from_ref_id": "REF-01121",
+"form_id": 2501,
+"form": "Flackern",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-162",
+"canonical_en": "lamp flicker",
+"declined": true,
+"reason": "Measurable, but no admitted source states a frequency or modulation limit. Revoke when one does.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"shade": {
+"obs": {
+"observation_id": 320,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-163",
+"canonical_en": "sun shading",
+"adjudication_id": 316,
+"from_surface_form": "Vorhänge, Jalousien",
+"from_ref_id": "REF-01121",
+"form_id": 2502,
+"form": "Vorhänge, Jalousien",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-163",
+"canonical_en": "sun shading",
+"declined": true,
+"reason": "Provided or not; no value to determine.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"glaze": {
+"obs": {
+"observation_id": 321,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 317,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alias": {
+"term_id": "TERM-139",
+"alias": "Spiegelungen und Reflexionen",
+"language": "de",
+"route": "observation",
+"form_id": 2503,
+"alias_type": "BROADER",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+},
+"draught": {
+"obs": {
+"observation_id": 322,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-164",
+"canonical_en": "draught",
+"adjudication_id": 318,
+"from_surface_form": "Zugluft",
+"from_ref_id": "REF-01121",
+"form_id": 2504,
+"form": "Zugluft",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-164",
+"canonical_en": "draught",
+"declined": true,
+"reason": "Measurable, but no admitted source states an air speed. Revoke when one does.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"texture": {
+"obs": {
+"observation_id": 323,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-165",
+"canonical_en": "feel of touched surfaces",
+"adjudication_id": 319,
+"from_surface_form": "Holz- oder Kunststoffoberflächen",
+"from_ref_id": "REF-01121",
+"form_id": 2505,
+"form": "Holz- oder Kunststoffoberflächen",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-165",
+"canonical_en": "feel of touched surfaces",
+"declined": true,
+"reason": "No figure is stated.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"maske": {
+"obs": {
+"observation_id": 324,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 320,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alias": {
+"term_id": "TERM-153",
+"alias": "K.O.-Muster",
+"language": "de",
+"route": "observation",
+"form_id": 2506,
+"alias_type": "NARROWER",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+},
+"kabsp": {
+"obs": {
+"observation_id": 325,
+"created": true,
+"verbatim": "scoped"
+},
+"adj": {
+"adjudication_id": 321,
+"outcome": "NOT-OURS",
+"contested": false
+}
+},
+"kneed": {
+"obs": {
+"observation_id": 326,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-166",
+"canonical_en": "knee and toe clearance depth",
+"adjudication_id": 322,
+"from_surface_form": "Unterfahrbarkeit der Nutzungsfläche",
+"from_ref_id": "REF-01120",
+"form_id": 2507,
+"form": "Unterfahrbarkeit der Nutzungsfläche",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"param": {
+"parameter_id": 47,
+"term_id": "TERM-166",
+"canonical_en": "knee and toe clearance depth",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 322,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.baua.de/DE/Angebote/Regelwerk/ASR/pdf/ASR-V3a-2.pdf?__blob=publicationFile",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "Anhang A4 (12)",
+"quantity_kind_ref_id": "REF-01120",
+"quantity_kind_quote": "muss eine Unterfahrbarkeit von mindestens 35 cm Höhe und 15 cm Tiefe gegeben sein",
+"dry_run": false
+}
+},
+"move": {
+"obs": {
+"observation_id": 327,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-168",
+"canonical_en": "movement space",
+"adjudication_id": 324,
+"from_surface_form": "freie Bewegungsfläche",
+"from_ref_id": "REF-01120",
+"form_id": 2509,
+"form": "freie Bewegungsfläche",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"param": {
+"parameter_id": 48,
+"term_id": "TERM-168",
+"canonical_en": "movement space",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 324,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.baua.de/DE/Angebote/Regelwerk/ASR/pdf/ASR-V3a-2.pdf?__blob=publicationFile",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "Anhang A1.2 (5)",
+"quantity_kind_ref_id": "REF-01120",
+"quantity_kind_quote": "ist eine Bewegungsfläche von mindestens 1,50 m x 1,50 m erforderlich",
+"dry_run": false
+}
+},
+"lightchange": {
+"obs": {
+"observation_id": 329,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-170",
+"canonical_en": "change between lighting conditions",
+"adjudication_id": 326,
+"from_surface_form": "Wechsel unterschiedlicher Lichtverhältnisse",
+"from_ref_id": "REF-01121",
+"form_id": 2511,
+"form": "Wechsel unterschiedlicher Lichtverhältnisse",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-170",
+"canonical_en": "change between lighting conditions",
+"declined": true,
+"reason": "No figure is stated.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"visitsig": {
+"obs": {
+"observation_id": 328,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-169",
+"canonical_en": "visual signal of a visitor or call",
+"adjudication_id": 325,
+"from_surface_form": "Blitzleuchte",
+"from_ref_id": "REF-01119",
+"form_id": 2510,
+"form": "Blitzleuchte",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [
+{
+"term_id": "TERM-013",
+"form_id": 190
+}
+],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-169",
+"canonical_en": "visual signal of a visitor or call",
+"declined": true,
+"reason": "An element, not a quantity; no figure is stated.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+},
+"quietside": {
+"obs": {
+"observation_id": 330,
+"created": true,
+"verbatim": "scoped"
+},
+"term": {
+"term_id": "TERM-171",
+"canonical_en": "room position away from noise",
+"adjudication_id": 327,
+"from_surface_form": "der Lärmquelle abgewandter",
+"from_ref_id": "REF-01119",
+"form_id": 2512,
+"form": "der Lärmquelle abgewandter",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"decl": {
+"term_id": "TERM-171",
+"canonical_en": "room position away from noise",
+"declined": true,
+"reason": "A layout decision, not a quantity.",
+"created_by_session": "session_2026-12-23-research-run-1-deu",
+"dry_run": false
+}
+}
+}

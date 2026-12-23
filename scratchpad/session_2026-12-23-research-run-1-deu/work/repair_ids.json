@@ -1,0 +1,161 @@
+{
+"conf": {
+"updated": "CONF-0001"
+},
+"g446": {
+"closed": "GAP-446",
+"status": "CLOSED-INVALID",
+"resolved_at": "2026-12-23 06:27",
+"resolved_by_session": "session_2026-12-23-research-run-1-deu",
+"resolution_kind": "reason",
+"resolution_ref": "The conflict it was filed for (CONF-0001) was withdrawn: the autistic statement is about colour in texts and markings on worksheets and boards, not about building surfaces. No source held raises the question.",
+"dry_run": false
+},
+"term155": {
+"term_id": "TERM-155",
+"field": "definition",
+"changed": true
+},
+"obs155": {
+"observation_id": 331,
+"created": true,
+"verbatim": "scoped"
+},
+"adj155": {
+"adjudication_id": 329,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alias155": {
+"term_id": "TERM-155",
+"alias": "ruhige Gestaltung",
+"language": "de",
+"route": "observation",
+"form_id": 2513,
+"alias_type": "BROADER",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"tsoll": {
+"gap_id": "GAP-458",
+"dry_run": false
+},
+"g450": {
+"gap_id": "GAP-450",
+"appended": true,
+"status": "OPEN",
+"chars": 760
+},
+"g447": {
+"gap_id": "GAP-447",
+"appended": true,
+"status": "OPEN",
+"chars": 1321
+},
+"e379": {
+"exec_id": 379,
+"appended": true,
+"chars": 436,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"e372": {
+"exec_id": 372,
+"appended": true,
+"chars": 387,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"e365": {
+"exec_id": 365,
+"appended": true,
+"chars": 375,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"e381": {
+"exec_id": 381,
+"appended": true,
+"chars": 386,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"lead": {
+"lead_id": 116,
+"dry_run": false
+},
+"s1": {
+"exec_id": 383,
+"slug": "deaf-spatial-design",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false
+},
+"light": {
+"gap_id": "GAP-459",
+"dry_run": false
+},
+"move": {
+"gap_id": "GAP-460",
+"dry_run": false
+},
+"s2": {
+"exec_id": 384,
+"slug": "neurodivergent-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false
+},
+"dir9": {
+"parameter_id": 9,
+"annotated": true,
+"dry_run": false
+},
+"con2x": {
+"retired": "CON-0002",
+"dry_run": false
+},
+"con2": {
+"con_id": "CON-0005",
+"dry_run": false
+},
+"handfix": {
+"gap_id": "GAP-461",
+"dry_run": false
+}
+}

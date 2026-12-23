@@ -1,0 +1,45 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-23-research-run-1-deu",
+ "artifact": "sessions/session_2026-12-23-research-run-1-deu.md",
+ "doctrine_sha": "0dee9aa",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-23-research-run-1-deu.md",
+   "reason": "The record covers one research run on Germany: searches planned before they were fired, three sources read and judged, translations reviewed by a second instance, and one independent critic (adversarial pass 22) whose findings are recorded in the database with their dispositions."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The first two PubMed searches ran through a connector the command log does not witness; they were fired again with the query written out, so the later line, not the first run, is the witness."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The readings of the three sources were recorded twice: once before the new parameters existed and once after, on the same reading; the second record rests on going through the clause inventory again, not on a second reading of each document from the first page."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Rows on the autistic respondents' proposals carry their heading and page in one locator cell instead of a pointer to the clause inventory, because the writer does not take the heading as warrant together with the pointer."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The workplace rule was recorded as read whole before three of its pages with drawings had been looked at. The critic found this; the pages were then rendered and read, two missing figures were added, and the reading was recorded again."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Two searches were run after the critic had run them; their prior expectations say that they were informed by its results."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The repairs made after the critic were not reviewed by a second critic; the translations among them were."
+  }
+ ],
+ "bias_direction": "The run favours what is free and online: the technical rule for workplaces stands in for the sold DIN standards, and the co-produced source is about schools. Wheelchair users are the group most figures name, because the rule dimensions space for them and gives blind, Deaf, autistic and cognitively disabled people mostly provisions without values.",
+ "independent_reviewer_counterclaim": "The strongest objection is that one rule supplies most of the figures and cites no evidence, so the number of rows overstates what the run learned. The critic also showed that an autistic statement about coloured text had been read as one about buildings; the conflict built on it was withdrawn.",
+ "verdict": "DEVIATION-LOGGED"
+}

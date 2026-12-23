@@ -1,0 +1,958 @@
+[
+ {
+  "translation_id": 409,
+  "verdict": "reviewed",
+  "reason": "1.50 m x 1.50 m, 'at least', 'müssen' as must; chair-to-chair transfer right"
+ },
+ {
+  "translation_id": 410,
+  "verdict": "reviewed",
+  "reason": "outdoor to indoor wheelchair in the right direction; 1.50 m x 1.80 m and 'at least' kept"
+ },
+ {
+  "translation_id": 411,
+  "verdict": "reviewed",
+  "reason": "same sentence as 410: 1.50 m x 1.80 m, 'at least', 'necessary' kept"
+ },
+ {
+  "translation_id": 412,
+  "verdict": "reviewed",
+  "reason": "cannot/can be rolled under not swapped: 1.50 x 1.50 and 1.50 x 1.20; 'must', 'at least' kept"
+ },
+ {
+  "translation_id": 413,
+  "verdict": "reviewed",
+  "reason": "same sentence as 412: 1.50 x 1.20 stays with the can-be-rolled-under case"
+ },
+ {
+  "translation_id": 414,
+  "verdict": "reviewed",
+  "reason": "1.20 m sufficient, the no-partition condition and the reachability proviso kept"
+ },
+ {
+  "translation_id": 415,
+  "verdict": "reviewed",
+  "reason": "side approach, aisle at least 0.90 m"
+ },
+ {
+  "translation_id": 416,
+  "verdict": "reviewed",
+  "reason": "'darf nicht mehr als' as must be no more than; 30 N; opening or closing; rooflights"
+ },
+ {
+  "translation_id": 417,
+  "verdict": "reviewed",
+  "reason": "5 N 'not exceed'; switches and push buttons"
+ },
+ {
+  "translation_id": 418,
+  "verdict": "reviewed",
+  "reason": "120 cm to 150 cm, 'must'; singular movement space"
+ },
+ {
+  "translation_id": 419,
+  "verdict": "reviewed",
+  "reason": "120 cm to 150 cm, 'must'; plural movement spaces"
+ },
+ {
+  "translation_id": 420,
+  "verdict": "reviewed",
+  "reason": "1.30 m long x 1.00 m wide, not swapped; no 'at least' in the German and none added"
+ },
+ {
+  "translation_id": 421,
+  "verdict": "reviewed",
+  "reason": "same sentence as 420: 1.00 m is the width"
+ },
+ {
+  "translation_id": 422,
+  "verdict": "reviewed",
+  "reason": "0.90 m 'at least', 'must', whole-body crushing, side approach"
+ },
+ {
+  "translation_id": 423,
+  "verdict": "reviewed",
+  "reason": "caption checked: overlap of furniture and movement spaces; ≥30 cm"
+ },
+ {
+  "translation_id": 424,
+  "verdict": "reviewed",
+  "reason": "10 mm clear width 'not exceed' in one direction; 'or' slanted slats; 'also' kept"
+ },
+ {
+  "translation_id": 425,
+  "verdict": "reviewed",
+  "reason": "0.85 to 1.05 m; statement form, no 'must' added"
+ },
+ {
+  "translation_id": 426,
+  "verdict": "reviewed",
+  "reason": "'kann z. B.' as can, for example; 8 cm strips at 40 to 70 cm above floor"
+ },
+ {
+  "translation_id": 427,
+  "verdict": "reviewed",
+  "reason": "same sentence as 426: height 40 to 70 cm, example status kept"
+ },
+ {
+  "translation_id": 428,
+  "verdict": "reviewed",
+  "reason": "hinged doors, clear movement space, side approach; ≥150 cm"
+ },
+ {
+  "translation_id": 429,
+  "verdict": "reviewed",
+  "reason": "hinged-door caption; ≥120 cm"
+ },
+ {
+  "translation_id": 430,
+  "verdict": "reviewed",
+  "reason": "Fig. 2 and sliding doors; ≥120 cm"
+ },
+ {
+  "translation_id": 431,
+  "verdict": "reviewed",
+  "reason": "Fig. 1 hinged doors; ≥50 cm"
+ },
+ {
+  "translation_id": 432,
+  "verdict": "reviewed",
+  "reason": "Fig. 2 sliding doors; ≥50 cm"
+ },
+ {
+  "translation_id": 433,
+  "verdict": "reviewed",
+  "reason": "'grundsätzlich' as general rule, not as absolute; 0.85 m"
+ },
+ {
+  "translation_id": 434,
+  "verdict": "reviewed",
+  "reason": "frontal 1.50 x 1.50 and side 1.50 x 1.20 not swapped; both 'at least'"
+ },
+ {
+  "translation_id": 435,
+  "verdict": "reviewed",
+  "reason": "same sentence as 434: 1.20 m stays with side approach"
+ },
+ {
+  "translation_id": 436,
+  "verdict": "rejected",
+  "reason": "'must' is not in the German fragment (it stands before it in the source, 'müssen'); supplied word is not bracketed. Figures 2.50 m and 1.50 m are right",
+  "corrected": "[must] be fitted at least 2.50 m in front of the door that opens into the movement space and 1.50 m in the opposite direction."
+ },
+ {
+  "translation_id": 437,
+  "verdict": "rejected",
+  "reason": "'must' is not in the German fragment (it stands before it in the source, 'müssen'); supplied word is not bracketed. Figures 2.50 m and 1.50 m are right",
+  "corrected": "[must] be fitted at least 2.50 m in front of the door that opens into the movement space and 1.50 m in the opposite direction."
+ },
+ {
+  "translation_id": 438,
+  "verdict": "reviewed",
+  "reason": "frontal approach, 1.50 m 'at least', in front of and behind; 'müssen' kept"
+ },
+ {
+  "translation_id": 439,
+  "verdict": "reviewed",
+  "reason": "'maximal' force 5.0 N; switches and push buttons"
+ },
+ {
+  "translation_id": 440,
+  "verdict": "reviewed",
+  "reason": "25 N ceiling, both cases (starting movement, operating fittings), both examples kept"
+ },
+ {
+  "translation_id": 441,
+  "verdict": "reviewed",
+  "reason": "condition of technical necessity; 'must not' be higher than 20 mm"
+ },
+ {
+  "translation_id": 442,
+  "verdict": "reviewed",
+  "reason": "millimetres, not centimetres; ≤ 4; bevel and threshold"
+ },
+ {
+  "translation_id": 443,
+  "verdict": "reviewed",
+  "reason": "clear passage width, at least 0.90 m, 'required'; doors and gates"
+ },
+ {
+  "translation_id": 444,
+  "verdict": "rejected",
+  "reason": "the modal 'darf' stands before the fragment, so 'must' is supplied but not bracketed. 25 N and both cases are right",
+  "corrected": "the force for manually opening powered doors and gates, to start a movement, and likewise for operating manual fittings, [must] be no more than 25 N."
+ },
+ {
+  "translation_id": 445,
+  "verdict": "reviewed",
+  "reason": "two bands 40-70 and 120-160 cm, 8 cm strips; 'can, for example'"
+ },
+ {
+  "translation_id": 446,
+  "verdict": "reviewed",
+  "reason": "same sentence as 445: lower band 40-70 cm"
+ },
+ {
+  "translation_id": 447,
+  "verdict": "reviewed",
+  "reason": "same sentence as 445: upper band 120-160 cm"
+ },
+ {
+  "translation_id": 448,
+  "verdict": "reviewed",
+  "reason": "'must', ≥ 900 mm and the figure reference kept"
+ },
+ {
+  "translation_id": 449,
+  "verdict": "rejected",
+  "reason": "the modal 'muss' stands before the fragment, so 'must' is supplied but not bracketed. 900 mm and 'at least' are right",
+  "corrected": "[must] have a clear width of at least 900 mm over its whole depth"
+ },
+ {
+  "translation_id": 450,
+  "verdict": "reviewed",
+  "reason": "cross slope (Querneigung), not longitudinal; 2.5%; rollator or wheelchair"
+ },
+ {
+  "translation_id": 451,
+  "verdict": "reviewed",
+  "reason": "longitudinal slope, 6% 'must not exceed'; ASR A1.8 point 3.23 reference kept"
+ },
+ {
+  "translation_id": 452,
+  "verdict": "reviewed",
+  "reason": "over 3%, from 10 m, landings at least 1.50 m usable; 'vorzusehen' as to be provided"
+ },
+ {
+  "translation_id": 453,
+  "verdict": "reviewed",
+  "reason": "same sentence as 452: 'ab 10 m' as from a length of 10 m"
+ },
+ {
+  "translation_id": 454,
+  "verdict": "reviewed",
+  "reason": "same sentence as 452: usable landing length at least 1.50 m",
+  "setting_problem": "The note says 'longer than 10 m'; the German says 'ab 10 m Länge', from 10 m on, so a 10 m route is included."
+ },
+ {
+  "translation_id": 455,
+  "verdict": "reviewed",
+  "reason": "'technisch unabdingbar' as unavoidable; must not exceed 20 mm"
+ },
+ {
+  "translation_id": 456,
+  "verdict": "reviewed",
+  "reason": "wheel guard at least 0.10 m high 'or' a wall"
+ },
+ {
+  "translation_id": 457,
+  "verdict": "reviewed",
+  "reason": "fragment: 1.50 m, other persons; no force added"
+ },
+ {
+  "translation_id": 458,
+  "verdict": "reviewed",
+  "reason": "1.80 m tied to other persons who use a wheelchair"
+ },
+ {
+  "translation_id": 459,
+  "verdict": "reviewed",
+  "reason": "exception wording, 1.00 m sufficient, see-along condition to next passing space"
+ },
+ {
+  "translation_id": 460,
+  "verdict": "reviewed",
+  "reason": "fragment: 1.50 x 1.50 m, 'at least', other persons"
+ },
+ {
+  "translation_id": 461,
+  "verdict": "reviewed",
+  "reason": "1.80 x 1.80 m, 'at least', other wheelchair users"
+ },
+ {
+  "translation_id": 462,
+  "verdict": "reviewed",
+  "reason": "all three aisle kinds present; 'must', at least 0.90 m"
+ },
+ {
+  "translation_id": 463,
+  "verdict": "reviewed",
+  "reason": "turning space at least 1.50 x 1.50 m; trailing 'or' keeps it an alternative"
+ },
+ {
+  "translation_id": 464,
+  "verdict": "reviewed",
+  "reason": "'soll' as should; 3 m not exceeded; driving in reverse"
+ },
+ {
+  "translation_id": 465,
+  "verdict": "reviewed",
+  "reason": "edge allowance (Randzuschlag) Z1 = 0.90 m, 'must', 'at least'"
+ },
+ {
+  "translation_id": 466,
+  "verdict": "reviewed",
+  "reason": "'kann ... bis zu' as may, as little as 0.50 m; vehicle-only traffic"
+ },
+ {
+  "translation_id": 467,
+  "verdict": "reviewed",
+  "reason": "negation right: cannot be walked under below 2.10 m clear height"
+ },
+ {
+  "translation_id": 468,
+  "verdict": "reviewed",
+  "reason": "escalators and moving walks both named; 2.10 m clear height"
+ },
+ {
+  "translation_id": 469,
+  "verdict": "reviewed",
+  "reason": "at most 2 cm, permitted; only closed steps with sloping risers"
+ },
+ {
+  "translation_id": 470,
+  "verdict": "reviewed",
+  "reason": "'sollen' as should; 0.80 to 0.90 m; vertical, top of rail to nosing"
+ },
+ {
+  "translation_id": 471,
+  "verdict": "reviewed",
+  "reason": "short stature, additional rails, 0.65 m, to be provided"
+ },
+ {
+  "translation_id": 472,
+  "verdict": "reviewed",
+  "reason": "0.85 m to 1.05 m, statement form kept"
+ },
+ {
+  "translation_id": 473,
+  "verdict": "reviewed",
+  "reason": "grip height 0.80 m (not 0.85) to 1.05 m; fire extinguishing equipment"
+ },
+ {
+  "translation_id": 474,
+  "verdict": "reviewed",
+  "reason": "minimum clear width 1.00 m, escape routes, 'required'"
+ },
+ {
+  "translation_id": 475,
+  "verdict": "reviewed",
+  "reason": "double negative kept: reduced to no less than 0.90 m"
+ },
+ {
+  "translation_id": 476,
+  "verdict": "reviewed",
+  "reason": "minimum width 1.50 m; no 'clear' added where the German has none",
+  "setting_problem": "The note says 'meet others moving the other way'; the source clause says meeting 'anderen Personen mit Behinderung', other people with disabilities, and does not state the direction of the others."
+ },
+ {
+  "translation_id": 477,
+  "verdict": "reviewed",
+  "reason": "a duty to check, not a limit; wall thicker than 0.26 m"
+ },
+ {
+  "translation_id": 478,
+  "verdict": "reviewed",
+  "reason": "'im Fluchtweg' carried into the caption; ≥150 cm"
+ },
+ {
+  "translation_id": 479,
+  "verdict": "reviewed",
+  "reason": "'im Fluchtweg' carried into the caption; ≥50 cm"
+ },
+ {
+  "translation_id": 480,
+  "verdict": "reviewed",
+  "reason": "ceiling: at most 0.85 m"
+ },
+ {
+  "translation_id": 481,
+  "verdict": "reviewed",
+  "reason": "25 N 'or' 2.5 Nm, units distinct; must be no more than"
+ },
+ {
+  "translation_id": 482,
+  "verdict": "reviewed",
+  "reason": "2.50 m before the opening door, 1.50 m opposite; no force added to the fragment"
+ },
+ {
+  "translation_id": 483,
+  "verdict": "reviewed",
+  "reason": "same sentence as 482: 1.50 m belongs to the opposite direction"
+ },
+ {
+  "translation_id": 484,
+  "verdict": "reviewed",
+  "reason": "from wheelchair to another seat; at least 1.50 x 1.50 m, required"
+ },
+ {
+  "translation_id": 485,
+  "verdict": "reviewed",
+  "reason": "furnishings only, no 'equipment' as in 412; 1.50 x 1.20 m with rolling under"
+ },
+ {
+  "translation_id": 486,
+  "verdict": "reviewed",
+  "reason": "reach height; ≤120 cm, upper bound, as on the drawing"
+ },
+ {
+  "translation_id": 487,
+  "verdict": "reviewed",
+  "reason": "≥36 cm as on the break-room drawing"
+ },
+ {
+  "translation_id": 488,
+  "verdict": "reviewed",
+  "reason": "≥15 cm as on the drawing"
+ },
+ {
+  "translation_id": 489,
+  "verdict": "reviewed",
+  "reason": "≤80 cm; the drawing shows the top of the surface"
+ },
+ {
+  "translation_id": 490,
+  "verdict": "reviewed",
+  "reason": "≥67 cm, lower bound, as on the drawing"
+ },
+ {
+  "translation_id": 491,
+  "verdict": "reviewed",
+  "reason": "≥35 cm, lower bound, as on the drawing"
+ },
+ {
+  "translation_id": 492,
+  "verdict": "reviewed",
+  "reason": "≥30 cm, lower bound, as on the drawing"
+ },
+ {
+  "translation_id": 493,
+  "verdict": "reviewed",
+  "reason": "≥55 cm, lower bound, as on the drawing"
+ },
+ {
+  "translation_id": 494,
+  "verdict": "reviewed",
+  "reason": "first-aid boxes; 0.85 m to 1.05 m; 'can be used'"
+ },
+ {
+  "translation_id": 495,
+  "verdict": "reviewed",
+  "reason": "broken start of the fragment kept; 0.85 m to 1.05 m"
+ },
+ {
+  "translation_id": 496,
+  "verdict": "rejected",
+  "reason": "the modal 'muss' stands before the fragment, so 'must' is supplied but not bracketed. 1.50 x 1.50 m is right",
+  "corrected": "a clear movement space of at least 1.50 x 1.50 m [must] be present."
+ },
+ {
+  "translation_id": 497,
+  "verdict": "reviewed",
+  "reason": "1.20 x 1.20 m, 'at least', 'is to be provided'"
+ },
+ {
+  "translation_id": 498,
+  "verdict": "reviewed",
+  "reason": "1.50 x 1.50 m, 'at least', required; Figure 1"
+ },
+ {
+  "translation_id": 499,
+  "verdict": "reviewed",
+  "reason": "'ausreichend' as sufficient; rollators and walking aids; 1.20 x 1.20 m"
+ },
+ {
+  "translation_id": 500,
+  "verdict": "reviewed",
+  "reason": "two sizes in order, 1.20 m side with rolling under; 'furnishings' only names what the clause is about"
+ },
+ {
+  "translation_id": 501,
+  "verdict": "reviewed",
+  "reason": "range 40 cm to 120 cm"
+ },
+ {
+  "translation_id": 502,
+  "verdict": "reviewed",
+  "reason": "'optimale' kept as optimal, not a requirement; 85 cm"
+ },
+ {
+  "translation_id": 503,
+  "verdict": "reviewed",
+  "reason": "35 cm height and 15 cm depth not swapped; 'must', frontal-approach condition"
+ },
+ {
+  "translation_id": 504,
+  "verdict": "reviewed",
+  "reason": "same sentence as 503: 15 cm is the depth"
+ },
+ {
+  "translation_id": 505,
+  "verdict": "reviewed",
+  "reason": "reach depth, not height; at most 40 cm; frontal or side"
+ },
+ {
+  "translation_id": 506,
+  "verdict": "reviewed",
+  "reason": "80 cm (not the 90 cm of the wheelchair clause), at least; preparing and warming food"
+ },
+ {
+  "translation_id": 507,
+  "verdict": "reviewed",
+  "reason": "additional space 1.20 x 1.20 m, only if turning is needed"
+ },
+ {
+  "translation_id": 508,
+  "verdict": "reviewed",
+  "reason": "90 cm, at least; preparing and warming food"
+ },
+ {
+  "translation_id": 509,
+  "verdict": "reviewed",
+  "reason": "additional space 1.50 x 1.50 m, only if turning is needed"
+ },
+ {
+  "translation_id": 510,
+  "verdict": "reviewed",
+  "reason": "80 cm wide x 40 cm deep, 'at most'; 'zu gewährleisten' carries the duty"
+ },
+ {
+  "translation_id": 511,
+  "verdict": "reviewed",
+  "reason": "same sentence as 510: 40 cm is the depth"
+ },
+ {
+  "translation_id": 512,
+  "verdict": "reviewed",
+  "reason": "≤80 cm, upper bound, as on the canteen drawing"
+ },
+ {
+  "translation_id": 513,
+  "verdict": "reviewed",
+  "reason": "≥67 cm, lower bound, as on the canteen drawing"
+ },
+ {
+  "translation_id": 514,
+  "verdict": "reviewed",
+  "reason": "≥55 cm, lower bound, as on the canteen drawing"
+ },
+ {
+  "translation_id": 515,
+  "verdict": "reviewed",
+  "reason": "≥35 cm, lower bound, as on the canteen drawing"
+ },
+ {
+  "translation_id": 516,
+  "verdict": "reviewed",
+  "reason": "≥30 cm, lower bound, as on the canteen drawing"
+ },
+ {
+  "translation_id": 517,
+  "verdict": "reviewed",
+  "reason": "visual or hearing impairments; 'erfordert' as requires; two-senses principle"
+ },
+ {
+  "translation_id": 518,
+  "verdict": "reviewed",
+  "reason": "substitute signals, tactile or visual; all four examples present"
+ },
+ {
+  "translation_id": 519,
+  "verdict": "reviewed",
+  "reason": "blind employees; 'müssen'; sufficient distance, no figure invented"
+ },
+ {
+  "translation_id": 520,
+  "verdict": "reviewed",
+  "reason": "both groups, 'must', their eye level"
+ },
+ {
+  "translation_id": 521,
+  "verdict": "reviewed",
+  "reason": "'sollen' as should; even and short-piled; rollator and wheelchair; both purposes"
+ },
+ {
+  "translation_id": 522,
+  "verdict": "reviewed",
+  "reason": "both conditions kept; walking stick, long cane and dog's paw distinguished"
+ },
+ {
+  "translation_id": 523,
+  "verdict": "reviewed",
+  "reason": "low-reflection material, statement form"
+ },
+ {
+  "translation_id": 524,
+  "verdict": "reviewed",
+  "reason": "visual contrast with other elements, walls and doors as examples"
+ },
+ {
+  "translation_id": 525,
+  "verdict": "reviewed",
+  "reason": "both contrast pairs: wall/door and control/door leaf"
+ },
+ {
+  "translation_id": 526,
+  "verdict": "reviewed",
+  "reason": "first and last step, 'at least at the nosing', 'must'"
+ },
+ {
+  "translation_id": 527,
+  "verdict": "reviewed",
+  "reason": "handrails 'should' (sollen) contrast with background; visual impairment"
+ },
+ {
+  "translation_id": 528,
+  "verdict": "reviewed",
+  "reason": "'sollen' as should; blind employees; storey as example"
+ },
+ {
+  "translation_id": 529,
+  "verdict": "reviewed",
+  "reason": "top step only, whole stair width, to be made tactile; approach area fits the drawing"
+ },
+ {
+  "translation_id": 530,
+  "verdict": "reviewed",
+  "reason": "beside manual revolving doors; walking aid, wheelchair and blind users all named"
+ },
+ {
+  "translation_id": 531,
+  "verdict": "rejected",
+  "reason": "'cannot' comes from 'Können', which stands before the fragment; supplied but not bracketed",
+  "corrected": "[cannot] be kept, power-operated doors and gates are to be provided."
+ },
+ {
+  "translation_id": 532,
+  "verdict": "reviewed",
+  "reason": "'sollen nicht' as should not, not must not; knobs, recessed handles"
+ },
+ {
+  "translation_id": 533,
+  "verdict": "rejected",
+  "reason": "'grab bar' is the building term for a body-support bar (Haltegriff); a Griffstange for pulling a door shut is a pull bar",
+  "corrected": "For pulling doors shut, a horizontal pull bar is suitable as a closing aid for employees who use a wheelchair."
+ },
+ {
+  "translation_id": 534,
+  "verdict": "reviewed",
+  "reason": "'nicht zulässig' as not permitted; both groups; touch-sensitive keys"
+ },
+ {
+  "translation_id": 535,
+  "verdict": "reviewed",
+  "reason": "closing delay; 'can, for example'"
+ },
+ {
+  "translation_id": 536,
+  "verdict": "reviewed",
+  "reason": "three groups matched to beneath / cane reach / walking speed"
+ },
+ {
+  "translation_id": 537,
+  "verdict": "reviewed",
+  "reason": "both sides, uninterrupted, 'must'"
+ },
+ {
+  "translation_id": 538,
+  "verdict": "rejected",
+  "reason": "'be continued' (fortgeführt werden) stands on the next page, outside the quotation; supplied but not bracketed",
+  "corrected": "For blind employees and employees with a visual impairment, the ends of the wall-side handrails at the beginning and end of stairs must [be continued] by the depth of the tread at the"
+ },
+ {
+  "translation_id": 539,
+  "verdict": "reviewed",
+  "reason": "foot drop is the right term; closed steps, 'must'"
+ },
+ {
+  "translation_id": 540,
+  "verdict": "reviewed",
+  "reason": "rollator or wheelchair; all five alternatives present and distinct"
+ },
+ {
+  "translation_id": 541,
+  "verdict": "reviewed",
+  "reason": "alternative route to be provided; walking aid or wheelchair"
+ },
+ {
+  "translation_id": 542,
+  "verdict": "reviewed",
+  "reason": "'notwendig' kept; four examples incl. guide dog and power wheelchair"
+ },
+ {
+  "translation_id": 543,
+  "verdict": "reviewed",
+  "reason": "'sollen' as should; remote controls"
+ },
+ {
+  "translation_id": 544,
+  "verdict": "rejected",
+  "reason": "'Echter' dropped: the German names genuine (true) migraine as a defined condition",
+  "corrected": "This may be the case when employees with a mental health disability, genuine migraine or tinnitus need a place to withdraw to."
+ },
+ {
+  "translation_id": 545,
+  "verdict": "reviewed",
+  "reason": "to be protected; disturbing or annoying; quiet area or room-acoustic measures"
+ },
+ {
+  "translation_id": 546,
+  "verdict": "reviewed",
+  "reason": "'must be usable'; seat height, footrest and climbing aid as examples"
+ },
+ {
+  "translation_id": 547,
+  "verdict": "reviewed",
+  "reason": "cognitive disabilities; intelligible conveying; Easy Language is Leichte Sprache"
+ },
+ {
+  "translation_id": 548,
+  "verdict": "rejected",
+  "reason": "limit lost: page 18 prints Lp ≤ 35 dB(A); without the sign the English gives no direction. Row 550 marks the same loss with [at most]",
+  "corrected": "Protection against sound from technical installations Lp [at most] 35 dB(A)"
+ },
+ {
+  "translation_id": 549,
+  "verdict": "reviewed",
+  "reason": "reverberation time, 'should', as short as possible"
+ },
+ {
+  "translation_id": 550,
+  "verdict": "reviewed",
+  "reason": "formula 0.8 (0.32 lg V/m³ - 0.17) s intact; [at most] warranted, page 18 prints ≤"
+ },
+ {
+  "translation_id": 551,
+  "verdict": "reviewed",
+  "reason": "'etwa' as about; 0.8 m to 2.0 m"
+ },
+ {
+  "translation_id": 552,
+  "verdict": "reviewed",
+  "reason": "ceiling plus two walls at right angles; highly effective absorbers"
+ },
+ {
+  "translation_id": 553,
+  "verdict": "reviewed",
+  "reason": "'vorteilhaft' as advantageous, not required; acoustic viewpoint; single offices"
+ },
+ {
+  "translation_id": 554,
+  "verdict": "reviewed",
+  "reason": "'gegebenenfalls' as where appropriate; sound-attenuated openings"
+ },
+ {
+  "translation_id": 555,
+  "verdict": "reviewed",
+  "reason": "'muss', 'is or may be alone', every room; optical and unmistakable"
+ },
+ {
+  "translation_id": 556,
+  "verdict": "reviewed",
+  "reason": "'hilfreich' as helpful; at least translucent; corridor door"
+ },
+ {
+  "translation_id": 557,
+  "verdict": "reviewed",
+  "reason": "field of view, 'at least from the corner of the eye'"
+ },
+ {
+  "translation_id": 558,
+  "verdict": "reviewed",
+  "reason": "[inductive] warranted: the word stands just before the fragment; FM system; 'or'"
+ },
+ {
+  "translation_id": 559,
+  "verdict": "reviewed",
+  "reason": "60 dB as an example guide value; exceeded; neurotypical persons; citation kept"
+ },
+ {
+  "translation_id": 560,
+  "verdict": "reviewed",
+  "reason": "exception for guiding strips kept; 'can' bring relief; citation kept"
+ },
+ {
+  "translation_id": 561,
+  "verdict": "reviewed",
+  "reason": "'ist zu vermeiden' as to be avoided; flicker"
+ },
+ {
+  "translation_id": 562,
+  "verdict": "rejected",
+  "reason": "limit lost: page 8 prints R'w ≥ 45 dB; without the sign a reader cannot tell floor from ceiling",
+  "corrected": "the DIN 4109 recommendations for offices with confidentiality requirements, recommended R'w [at least] 45 dB, are to be taken into account"
+ },
+ {
+  "translation_id": 563,
+  "verdict": "rejected",
+  "reason": "limit lost: page 8 prints R'w ≥ 42 dB; 'at least' in the sentence belongs to the recommendations, not to the figure",
+  "corrected": "but at least the recommendations for increased sound insulation of standard offices, recommended R'w [at least] 42 dB."
+ },
+ {
+  "translation_id": 564,
+  "verdict": "reviewed",
+  "reason": "0.35 s, target value, DIN 18041; subscript 'soll' as target"
+ },
+ {
+  "translation_id": 565,
+  "verdict": "reviewed",
+  "reason": "calmed areas, quiet rooms or separate zones"
+ },
+ {
+  "translation_id": 566,
+  "verdict": "reviewed",
+  "reason": "'should'; low-stimulus rooms; vibration-free as possible"
+ },
+ {
+  "translation_id": 567,
+  "verdict": "reviewed",
+  "reason": "both existence of and permission for retreats"
+ },
+ {
+  "translation_id": 568,
+  "verdict": "reviewed",
+  "reason": "three building measures; Enthallung as reduction of reverberation"
+ },
+ {
+  "translation_id": 569,
+  "verdict": "reviewed",
+  "reason": "'viele Lösungsvorschläge' as many proposals; low-noise hardware and devices"
+ },
+ {
+  "translation_id": 570,
+  "verdict": "reviewed",
+  "reason": "windows kept closed; soundproofed windows; both items present"
+ },
+ {
+  "translation_id": 571,
+  "verdict": "reviewed",
+  "reason": "low-pitched gong for high shrill bell; visual signals 'also possible'"
+ },
+ {
+  "translation_id": 572,
+  "verdict": "reviewed",
+  "reason": "'einige' as some respondents; walk on the right; both named lanes"
+ },
+ {
+  "translation_id": 573,
+  "verdict": "reviewed",
+  "reason": "'can be helpful'; clear labels and colour cues"
+ },
+ {
+  "translation_id": 574,
+  "verdict": "reviewed",
+  "reason": "many proposals; as unchanged as possible"
+ },
+ {
+  "translation_id": 575,
+  "verdict": "reviewed",
+  "reason": "no floor patterns at all, ranked less problematic; only the connective 'dagegen' is lost"
+ },
+ {
+  "translation_id": 576,
+  "verdict": "reviewed",
+  "reason": "'can also help'; sparse; decoration fits, the text before is about furniture and walls"
+ },
+ {
+  "translation_id": 577,
+  "verdict": "reviewed",
+  "reason": "avoid strong, glaring or contrasting colours 'or' use few; 'mostly' kept"
+ },
+ {
+  "translation_id": 578,
+  "verdict": "rejected",
+  "reason": "'cold ointments' reads as chilled ointments; Erkältungssalben are rubs for the common cold",
+  "corrected": "The general avoidance of smells is also named repeatedly here, particularly deodorants or perfume, but also cleaning agents or drains, ointments for the common cold, soap and shower gel, etc."
+ },
+ {
+  "translation_id": 579,
+  "verdict": "reviewed",
+  "reason": "'can make sense'; eating and learning rooms; no smells carried over"
+ },
+ {
+  "translation_id": 580,
+  "verdict": "reviewed",
+  "reason": "'sollte' as should; rooms and corridors; no width invented"
+ },
+ {
+  "translation_id": 581,
+  "verdict": "reviewed",
+  "reason": "'teilweise' and 'should' kept; away from vibration sources such as roads"
+ },
+ {
+  "translation_id": 582,
+  "verdict": "reviewed",
+  "reason": "avoid unevenness, repair quickly; 'in erster Linie' as above all"
+ },
+ {
+  "translation_id": 583,
+  "verdict": "reviewed",
+  "reason": "'can be important'; uniform floor"
+ },
+ {
+  "translation_id": 584,
+  "verdict": "rejected",
+  "reason": "force weakened: 'gegebenenfalls ... anzuordnen sind' is 'are to be placed, where appropriate', not 'may be placed'",
+  "corrected": "In general, the classroom should be well structured and dedicated storage places and surfaces should be provided, which are also, where appropriate, to be placed outside the main lines of sight."
+ },
+ {
+  "translation_id": 585,
+  "verdict": "reviewed",
+  "reason": "a number of respondents; against fluorescent tubes; dimmable where appropriate"
+ },
+ {
+  "translation_id": 586,
+  "verdict": "reviewed",
+  "reason": "other respondents; natural light preferred as far as possible"
+ },
+ {
+  "translation_id": 587,
+  "verdict": "reviewed",
+  "reason": "a proposal only; desk lamps at individual places"
+ },
+ {
+  "translation_id": 588,
+  "verdict": "reviewed",
+  "reason": "perceived as relief; curtains, blinds and the like"
+ },
+ {
+  "translation_id": 589,
+  "verdict": "reviewed",
+  "reason": "'should'; avoid 'or' not clean to a high gloss"
+ },
+ {
+  "translation_id": 590,
+  "verdict": "reviewed",
+  "reason": "proposals only; large areas of glass, facades or doors"
+ },
+ {
+  "translation_id": 591,
+  "verdict": "reviewed",
+  "reason": "'can also help'; sealing, draughts"
+ },
+ {
+  "translation_id": 592,
+  "verdict": "reviewed",
+  "reason": "a possibility; temperatures as constant as possible"
+ },
+ {
+  "translation_id": 593,
+  "verdict": "reviewed",
+  "reason": "smooth wood or plastic surfaces; subjective feeling of cleanliness"
+ },
+ {
+  "translation_id": 594,
+  "verdict": "reviewed",
+  "reason": "title and acronym kept; barrier-sensitive, not barrier-free"
+ },
+ {
+  "translation_id": 595,
+  "verdict": "reviewed",
+  "reason": "title: employees with a hearing impairment; notes on equipment"
+ },
+ {
+  "translation_id": 596,
+  "verdict": "reviewed",
+  "reason": "title: accessible design of workplaces"
+ }
+]
