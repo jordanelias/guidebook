@@ -12,6 +12,8 @@ description: >
   "QS data", "construction economics", or any task involving numeric economic claims
   about accessible design. Always consult before producing any cost figure or funding detail.
 ---
+
+**SUSPENDED (owner, 2026-12-23: "Ignore all economic findings at this time.").** Do not run this skill until the owner lifts that.
 > **SQLite integration (C2 overhaul 2026-05-05):** All slug lookups use `python3 scripts/db.py coverage --slug {slug}` instead of reading SQLite slugs table. Citation mining tracking uses `db.py is-mined` / `log-mining`. Gap register operations use SQLite gaps table. Evidence sources added to evidence_sources SQLite table.
 
 

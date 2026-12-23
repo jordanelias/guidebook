@@ -93,13 +93,13 @@ record("IR-01", "two refusals of one shape and an issue line repeating them are 
        and len(one["problems"]) == 1 and "ir-unknown" in one["problems"][0], one)
 record("IR-02", "loading the same folder again adds nothing",
        (again["occurrences_added"], again["gaps_opened"], again["handfixes_added"]) == (0, [], 0), again)
-shape_gap = q("SELECT gap_id FROM gap_occurrences WHERE session=? AND message LIKE '%refused%' LIMIT 1", A)[0][0]
+shape_gap = q("SELECT gap_id FROM gap_occurrences WHERE occurred_in_session=? AND message LIKE '%refused%' LIMIT 1", A)[0][0]
 two = db.load_issues(folder(B, [MSG.format("REF-00077", 5)]), S)
 row = q("SELECT occurrences, session_count, sessions, first_at, last_at FROM v_issue_register WHERE gap_id=?", shape_gap)[0]
 record("IR-03", "the same shape in another session files under the same row, and the view counts 3 in 2 sessions",
        two["gaps_opened"] == [] and row[:2] == (3, 2) and {A, B} == set(row[2].split(",")) and row[3] < row[4], (two, row))
 label_gap = q("SELECT DISTINCT gap_id FROM gap_occurrences WHERE issue_key='ir-label'")[0][0]
-hf = q("SELECT gap_id, occurrence_id, value_before, value_after FROM gap_handfixes WHERE session=? ORDER BY 1", A)
+hf = q("SELECT gap_id, occurrence_id, value_before, value_after FROM gap_handfixes WHERE fixed_in_session=? ORDER BY 1", A)
 record("IR-04", "a hand fix points at its problem and at the occurrence in its own session, and holds before and after",
        len(hf) == 2 and all(h[0] == label_gap and h[1] and h[2:] == ("6", None) for h in hf), hf)
 db.close_gap(label_gap, "CLOSED-DUPLICATE", shape_gap, S, resolution_kind="duplicate")
@@ -107,10 +107,10 @@ C = "session_2026-01-03-ir-c"
 db.load_issues(folder(C, (), [{"issue_key": "ir-label", "ts": "2026-01-03T00:00:00Z", "message": "TASK-FIXTURE again"}]), S)
 record("IR-05", "a new occurrence of a problem closed as a duplicate files under the original, and what the duplicate "
        "holds stays with it",
-       q("SELECT gap_id FROM gap_occurrences WHERE session=?", C) == [(shape_gap,)]
+       q("SELECT gap_id FROM gap_occurrences WHERE occurred_in_session=?", C) == [(shape_gap,)]
        and q("SELECT COUNT(*) FROM gap_occurrences WHERE gap_id=?", label_gap) == [(1,)])
 db.close_gap(shape_gap, "CLOSED-INVALID", "TASK-FIXTURE the refusal was right", S, resolution_kind="reason")
-hand("UPDATE gap_occurrences SET occurred_at='2999-01-01 00:00' WHERE session=?", C)
+hand("UPDATE gap_occurrences SET occurred_at='2999-01-01 00:00' WHERE occurred_in_session=?", C)
 record("IR-06", "a problem met again after it was closed says so",
        q("SELECT since_closed FROM v_issue_register WHERE gap_id=?", shape_gap) == [(1,)])
 D = "session_2026-01-04-ir-d"
@@ -124,6 +124,20 @@ with db.connect(readonly=True) as conn:
     order = dbcore.writable_tables(conn)
 record("IR-08", "both tables are in the capture set, parents first",
        order.index("gaps") < order.index("gap_occurrences") < order.index("gap_handfixes"))
+
+E = "session_2026-01-06-ir-f"
+odd = folder(E, (), [{"issue_key": "ir-two", "ts": "2026-01-06T00:00:00Z", "message": m} for m in ("TASK-FIXTURE one", "TASK-FIXTURE two")]
+             + [{"issue_key": "ir-bad", "ts": "10:05 today", "message": "x"}],
+             [{**fix, "issue_key": "ir-two", "before": a, "after": b} for a, b in (("a", "b"), ("b", "c"))])
+(odd / "refusals.jsonl").write_text("".join(json.dumps({"ts": "2026-01-06 10:00:00", "session": s, "script": "scripts/db.py", "verb": v,
+    "argv": [], "sentence": m}) + "\n" for s, v, m in ((E, "v1", "KeyError: 'ref_id'"), (E, "v2", "KeyError: 'slug'"),
+    ("session_2026-01-07-ir-elsewhere", "v1", "TASK-FIXTURE elsewhere"))) + json.dumps({"session": E, "sentence": "no time"}) + "\n", encoding="utf-8")
+got, more = db.load_issues(odd, S), db.load_issues(odd, S)
+record("IR-24", "lines that share a time are kept apart; two crashes are two problems; a line that names another session is filed "
+       "under it; a cell changed twice is two fixes; a line with no time is reported and stops nothing",
+       got["occurrences_added"] == 5 and got["handfixes_added"] == 2 and len(got["problems"]) == 2 and len(got["gaps_opened"]) == 4
+       and q("SELECT COUNT(*) FROM gap_occurrences WHERE occurred_in_session='session_2026-01-07-ir-elsewhere'") == [(1,)]
+       and more["occurrences_added"] == more["handfixes_added"] == 0, (got, more))
 
 # ---- capture: the scripts that kept nothing --------------------------------------------------------------------------
 tree = TMP / "tree"
@@ -195,9 +209,11 @@ db.correct_cell("search_executions", zero, {"absence_class": "query_shape_failur
 record("IR-15", "a search's absence class is corrected; refused: a class on a search that found something, a slug its "
        "candidates do not share, genuine_absence with no attested form fired, an unknown language or slug",
        q("SELECT absence_class FROM search_executions WHERE exec_id=?", zero) == [("query_shape_failure",)]
-       and all(w in (s or "") for w, s in zip(("ran and found nothing", "found under", "genuine_absence", "XX", "no-such-slug"), said)), said)
+       and all(w in (s or "") for w, s in zip(("ran and found nothing", "found under", "genuine_absence", "XX", "no-such-slug"), said))
+       and "states why" in (refusal(db.correct_cell, "search_executions", zero, {"absence_class": None}, "r", S) or ""), said)
 record("IR-16", "an edition not in the text logged for the source is refused, one that is there lands",
        "not in the text logged" in (refusal(db.correct_cell, "evidence_sources", "REF-01121", {"edition": "99. Auflage"}, "r", S) or "")
+       and "too short" in (refusal(db.correct_cell, "evidence_sources", "REF-01121", {"edition": "2"}, "r", S) or "")
        and refusal(db.correct_cell, "evidence_sources", "REF-01121", {"edition": "2. Auflage 05/2024"}, "r", S) is None)
 
 # ---- the smaller writer repairs ---------------------------------------------------------------------------------------
@@ -233,9 +249,12 @@ with db.connect() as conn:
     clause = conn.execute("SELECT clause_id, loc_section FROM source_clauses WHERE clause_id=?", (cl[0],)).fetchone()
     head = db._clause_heading(conn, clause["clause_id"])
     ok = refusal(db._require_lens_warrant, conn, "heading", "TASK-FIXTURE section", "REF-1", "q", head, "t")
+    typed = refusal(db._require_lens_warrant, conn, "heading", "TASK-FIXTURE section", "REF-01121", "q", head, "t", from_clause=True)
+    read = refusal(db._require_lens_warrant, conn, "heading", "Autist:innen", "REF-01121", "q", "Vorschläge von Autist:innen", "t", from_clause=True)
     no = refusal(db._require_lens_warrant, conn, "heading", "absent words", "REF-1", "q", head, "t")
-record("IR-20", "the heading basis reads the labels of the figure's clause, and still refuses words that are not there",
-       ok is None and "absent words" in (no or ""), (head, ok, no))
+record("IR-20", "the heading basis reads the labels of the figure's clause, and refuses words that are not there or that only "
+       "a session typed into the label",
+       ok is None and typed and read is None and "absent words" in (no or ""), (head, ok, no))
 record("IR-21", "minutes and kelvin are units", {"min": "time", "kelvin": "colour_temperature"}.items()
        <= dict(q("SELECT unit, kind_id FROM base_units")).items())
 
@@ -261,7 +280,9 @@ raw = json.dumps({"t": "a\nsome.one+x@example.co.uk \u001bz@example.org q%40exam
 out = preserve_transcripts.masked(raw)
 record("IR-23", "a transcript copy masks every address, keeps its length and stays JSON; a version number is not an address",
        len(out) == len(raw) and b"example" not in out and json.loads(out)["t"].endswith("pkg@1.2.3")
-       and json.loads(out)["t"].startswith("a\n*"), out)
+       and json.loads(out)["t"].startswith("a\n*")
+       and json.loads(json.loads(preserve_transcripts.masked(json.dumps(json.dumps("a\nb@example.org")).encode()))) == "a\n" + "*" * 13
+       and preserve_transcripts.masked(b"a" * 3000000) == b"a" * 3000000, out)
 
 shutil.rmtree(TMP, ignore_errors=True)
 print(f"\nEXAMINED: {len(results)} assertion(s)")

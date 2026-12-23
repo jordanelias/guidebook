@@ -4,7 +4,7 @@ Audit query for adversarial research protocol compliance.
 
 Flags:
 1. Closed gaps lacking required protocol fields
-2. Verified citations of tier 1 to 3 without population match records (a code studies nobody; R13 asks it of those tiers)
+2. Verified citations of tier 1 to 3 without population match records (the gate's R13 asks it of those tiers, not of the regulatory stratum)
 3. Population match grade distribution suspicious (>70% EXACT)
 4. Confidence intervals using narrative instead of numerical ranges
 5. "Topic-evidence vs claim-evidence" pattern (per strict-review session)
@@ -15,7 +15,7 @@ Per DR-2026-05-09 (CHECK 1-6) and Stage B.5 audit findings 2026-05-10 (CHECK 7).
 Run before each session close.
 
 REPAIRED 2026-12-23: it was red by construction. It read closed software gaps as research because their text says
-"research"; it asked codes for a study population; it counted the same missing admission edge under CHECK 7 and again
+"research"; it asked the regulatory stratum for a study population, which the gate (R13) does not; it counted the same missing admission edge under CHECK 7 and again
 under CHECK 8 (query_text is NOT NULL, so a source lacks a query only when it lacks the edge; CHECK 8 is gone); and it
 counted two things no later act can change: a backfilled search, which is a sanctioned record, and an admission with
 no search behind it, which research_batch_dod R17 already holds to a baseline. Those two are still named, not counted.

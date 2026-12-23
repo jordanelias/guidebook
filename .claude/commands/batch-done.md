@@ -46,7 +46,7 @@ and prints `NOT RUN` when `scratchpad/CURRENT` does not name an existing `sessio
 misspelt name, a branch slug, a folder never made): nothing could have been kept there, so nothing was examined, and
 that is not a pass. The gate does not run until `scratchpad/CURRENT` is fixed as `/session-open` sets it. An existing folder
 with no `refusals.jsonl` is a batch that met none (`EXAMINED: 0`). `emit_batch_sql.py`, `migrate_db.py`, `page_image.py`,
-`full_text.py` and `retrieval_log.py` are kept there too; those that take no `--session` record under
+`full_text.py` and `retrieval_log.py` are kept there too, by what they write to stderr when they fail; those that take no `--session` record under
 `scratchpad/CURRENT`. Every writer refusal this batch met is disposed before the batch is
 done: **retried** (the writer was right; the corrected call succeeded), **parked** (its content waits: file a gap
 with `db.py add-gap`, typed by its subject, and keep the refused argv, which is the replay command), or **waived**

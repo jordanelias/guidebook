@@ -207,7 +207,7 @@ def first_line(lines, t):
             return i
     for i, r in enumerate(lines):
         c = r.get("command")
-        if r.get("tool", "Bash") == "Bash" and "log-search" not in fold(c) and (t in literal(c) or literal(t) in literal(c)):
+        if r.get("tool", "Bash") == "Bash" and "log-search" not in fold(c) and (t in literal(c) or literal(t) and literal(t) in literal(c)):
             return i
     return None
 

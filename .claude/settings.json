@@ -59,7 +59,7 @@
         ]
       },
       {
-        "matcher": "WebSearch|WebFetch|mcp__PubMed__search_articles|mcp__Consensus__search|mcp__Scholar_Gateway__semanticSearch|mcp__[0-9a-f]{8}-[0-9a-f-]{27}__(search_articles|search|semanticSearch)",
+        "matcher": "WebSearch|WebFetch|mcp__PubMed__search_articles|mcp__Consensus__search|mcp__Scholar_Gateway__semanticSearch|mcp__[0-9a-f]{8}-[0-9a-f-]{27}__(search_articles|semanticSearch)",
         "hooks": [
           {
             "type": "command",

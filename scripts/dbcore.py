@@ -1262,7 +1262,7 @@ def run_recorded(script, main):
             session = _flag_value(sys.argv[1:], "--session")
             current = REPO_ROOT / "scratchpad" / "CURRENT"
             if session is None and current.is_file():
-                session = current.read_text(encoding="utf-8-sig").strip()
+                session = current.read_text(encoding="utf-8-sig", errors="replace").strip()
             record_refusal(script, sys.argv[1:], said.strip(), session=session)
 
 

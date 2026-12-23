@@ -23,7 +23,7 @@ CREATE TABLE gap_occurrences (
     occurrence_id       INTEGER PRIMARY KEY AUTOINCREMENT,
     gap_id              TEXT NOT NULL REFERENCES gaps(gap_id),
     issue_key           TEXT NOT NULL CHECK (trim(issue_key) <> ''),
-    session             TEXT NOT NULL CHECK (session GLOB 'session_?*' AND session NOT GLOB '*.md'),
+    occurred_in_session TEXT NOT NULL CHECK (occurred_in_session GLOB 'session_?*' AND occurred_in_session NOT GLOB '*.md'),
     occurred_at         TEXT NOT NULL CHECK (occurred_at GLOB '[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]*'),
     tool                TEXT,       -- the script and verb, or the outside tool, that said it
     message             TEXT NOT NULL CHECK (trim(message) <> ''),
@@ -32,7 +32,7 @@ CREATE TABLE gap_occurrences (
     source_key          TEXT NOT NULL,
     created_at          TEXT NOT NULL,
     created_by_session  TEXT NOT NULL,
-    UNIQUE (session, source_key)
+    UNIQUE (occurred_in_session, source_key)
 );
 CREATE INDEX ix_gap_occurrences_gap ON gap_occurrences(gap_id);
 CREATE INDEX ix_gap_occurrences_key ON gap_occurrences(issue_key);
@@ -41,7 +41,7 @@ CREATE TABLE gap_handfixes (
     handfix_id          INTEGER PRIMARY KEY AUTOINCREMENT,
     gap_id              TEXT NOT NULL REFERENCES gaps(gap_id),
     occurrence_id       INTEGER REFERENCES gap_occurrences(occurrence_id),
-    session             TEXT NOT NULL CHECK (session GLOB 'session_?*' AND session NOT GLOB '*.md'),
+    fixed_in_session    TEXT NOT NULL CHECK (fixed_in_session GLOB 'session_?*' AND fixed_in_session NOT GLOB '*.md'),
     model               TEXT,
     table_name          TEXT NOT NULL,
     row_key             TEXT NOT NULL,
@@ -52,16 +52,17 @@ CREATE TABLE gap_handfixes (
     reason              TEXT NOT NULL CHECK (trim(reason) <> ''),
     recheck             TEXT,
     created_at          TEXT NOT NULL,
-    created_by_session  TEXT NOT NULL,
-    UNIQUE (session, table_name, row_key, column_name, statement)
+    created_by_session  TEXT NOT NULL
 );
+CREATE UNIQUE INDEX ux_gap_handfixes_change ON gap_handfixes
+    (fixed_in_session, table_name, row_key, column_name, statement, COALESCE(value_before, ''), COALESCE(value_after, ''));
 CREATE INDEX ix_gap_handfixes_gap ON gap_handfixes(gap_id);
 
 CREATE VIEW v_issue_register AS
 SELECT g.gap_id, g.priority, g.status, g.description,
        COUNT(*) AS occurrences,
-       COUNT(DISTINCT o.session) AS session_count,
-       GROUP_CONCAT(DISTINCT o.session) AS sessions,
+       COUNT(DISTINCT o.occurred_in_session) AS session_count,
+       GROUP_CONCAT(DISTINCT o.occurred_in_session) AS sessions,
        MIN(o.occurred_at) AS first_at, MAX(o.occurred_at) AS last_at,
        SUM(g.resolved_at IS NOT NULL AND o.occurred_at > g.resolved_at) AS since_closed,
        (SELECT COUNT(*) FROM gap_handfixes h WHERE h.gap_id = g.gap_id) AS handfixes

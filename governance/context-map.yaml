@@ -1992,7 +1992,7 @@ checks:
     cmd: python3 scripts/tests/test_identity_need_icf.py
   - id: test_issue_register
     level: advisory
-    battery: tests
+    battery: research
     kinds:
     - tooling
     - schema

@@ -39,13 +39,14 @@ ROOT = Path(os.environ.get("GUIDEBOOK_TRANSCRIPT_ROOT",
 OUT = Path(__file__).resolve().parents[1] / "transcripts"
 
 
-# A JSON escape is read whole first, so that masking an address after a "\\n" never leaves half an escape behind.
-_ESCAPE_OR_ADDRESS = re.compile(rb"(\\(?:u[0-9A-Fa-f]{4}|.))|[\w.+-]+(?:@|%40)(?:[\w-]+\.)+[A-Za-z]{2,}")
+# A JSON escape is read whole first (nested ones too), so that masking an address after a "\\n" never leaves half an escape
+# behind; a run of word characters is read whole whether or not an address follows, so the scan stays linear.
+_ESCAPE_OR_ADDRESS = re.compile(rb"\\+(?:u[0-9A-Fa-f]{4}|.)|[\w.+-]+((?:@|%40)(?:[\w-]+\.)+[A-Za-z]{2,})?")
 
 
 def masked(raw):
     """`raw` (the bytes of a transcript) with every e-mail address overwritten, the same number of bytes long."""
-    return _ESCAPE_OR_ADDRESS.sub(lambda m: m.group(1) or b"*" * len(m.group(0)), raw)
+    return _ESCAPE_OR_ADDRESS.sub(lambda m: b"*" * len(m.group(0)) if m.group(1) else m.group(0), raw)
 
 
 def _role_of(path):

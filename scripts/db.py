@@ -323,8 +323,9 @@ def load_issues(folder, session: str, dry_run: bool = False) -> dict:
       spot-repairs.jsonl  one line per cell changed by hand: {issue_key, model, table, row_key, column, before, after,
                           statement, reason, recheck}; its issue_key names a line of issues.jsonl.
 
-    The folder's name is the session the problems belong to; `session` is the one doing the loading. One problem is one
-    software gap: a line whose key (for a refusal, the shape of its message: refusal_register.signature) or message
+    A line belongs to the session it names, else to the one the folder is named for; `session` is the one doing the loading. One problem is one
+    software gap: a line whose key (for a refusal, the shape of its message: refusal_register.signature; for a crash, the
+    tool and the message as it stands, since a bare KeyError has no other subject) or message
     shape is already in gap_occurrences files under that gap, or under the original of a gap closed as its duplicate;
     otherwise a P3 gap is opened. An issue line that only repeats a refusal of the same folder is that refusal, not a
     second occurrence. A line that cannot be loaded is reported in `problems`, never dropped in silence."""
@@ -344,56 +345,69 @@ def load_issues(folder, session: str, dry_run: bool = False) -> dict:
     except ValueError as exc:
         raise Refusal(f"load-issues: {folder}: a line is not JSON ({exc}). Nothing was written.")
 
-    def shape(message):
-        return rr.signature(re.sub(r"^REFUSING: ", "", str(message)))
-    def when(ts):      # one form, so that a time sorts against gaps.resolved_at
-        return str(ts).replace("T", " ").rstrip("Z")
+    def shape(message, tool):
+        message = re.sub(r"^REFUSING: ", "", str(message))
+        return f"{tool}: {message}" if re.match(r"\w+(Error|Exception)\b", message) else rr.signature(message)
+
+    def when(ts):      # one form, so that a time sorts against gaps.resolved_at; None when it is not a time
+        text = str(ts or "").replace("T", " ").rstrip("Z")
+        return text if re.match(r"\d{4}-\d\d-\d\d \d\d:\d\d", text) else None
+
+    def named(r, *needs):      # the line's session, or None when the line cannot be a row
+        owner = r.get("session") or stem
+        return owner if dbcore.SESSION_STEM.fullmatch(owner) and all(str(r.get(k) or "").strip() for k in needs) else None
+
+    def digest(*parts):
+        return hashlib.sha256("\0".join(map(str, parts)).encode("utf-8")).hexdigest()[:12]
     lines, shapes, same_as = [], {}, {}
     for n, r in refusals:
-        if r.get("session") != stem or not (r.get("sentence") or "").strip():
-            problems.append(f"refusals.jsonl line {n}: not a refusal of {stem}")
+        if not named(r, "sentence") or not when(r.get("ts")):
+            problems.append(f"refusals.jsonl line {n}: needs a sentence, a time and a session stem")
             continue
-        lines.append({"issue_key": shape(r["sentence"]), "occurred_at": when(r["ts"]), "message": r["sentence"],
-                      "tool": f"{r.get('script')} {r.get('verb')}", "command": " ".join(map(str, r.get("argv") or [])),
-                      "held_back": None, "source_key": r.get("refusal_id") or r["ts"]})
-        shapes.setdefault(shape(r["sentence"]), lines[-1])
+        tool = f"{r.get('script')} {r.get('verb')}"
+        lines.append({"session": named(r), "issue_key": shape(r["sentence"], tool), "occurred_at": when(r["ts"]),
+                      "message": r["sentence"], "tool": tool, "command": " ".join(map(str, r.get("argv") or [])),
+                      "held_back": None, "source_key": r.get("refusal_id")
+                      or f"{r['ts']}#{digest(r.get('argv'), r['sentence'])}"})
+        shapes.setdefault(shape(r["sentence"], tool), lines[-1])
     for n, r in issues:
-        if r.get("session", stem) != stem or not all(str(r.get(k) or "").strip() for k in ("issue_key", "ts", "message")):
-            problems.append(f"issues.jsonl line {n}: needs issue_key, ts and message, and this folder's session")
+        if not named(r, "issue_key", "message") or not when(r.get("ts")):
+            problems.append(f"issues.jsonl line {n}: needs issue_key, message, a time in ts, and a session stem")
             continue
         key, text = r["issue_key"], {k: None if r.get(k) is None else dbcore._scrub(r[k])
                                      for k in ("message", "tool", "command", "held_back")}
-        if shape(r["message"]) in shapes:
-            same_as[key] = shape(r["message"])
+        if shape(r["message"], r.get("tool")) in shapes:
+            same_as[key] = shape(r["message"], r.get("tool"))
             shapes[same_as[key]]["held_back"] = text["held_back"]
             continue
-        lines.append({"issue_key": key, "occurred_at": when(r["ts"]), "source_key": f"{key}@{r['ts']}", **text})
+        lines.append({"session": named(r), "issue_key": key, "occurred_at": when(r["ts"]),
+                      "source_key": f"{key}@{r['ts']}#{digest(r['message'], r.get('command'))}", **text})
     stamp, added, opened, fixed = audit(session), 0, [], 0
     with connect(dry_run) as conn:
         original = {g: ref for g, ref in conn.execute(
             "SELECT gap_id, resolution_ref FROM gaps WHERE resolution_kind = 'duplicate'")}
         known = {}
-        for key, message, gap in conn.execute("SELECT issue_key, message, gap_id FROM gap_occurrences ORDER BY occurrence_id"):
+        for key, message, tool, gap in conn.execute("SELECT issue_key, message, tool, gap_id FROM gap_occurrences ORDER BY occurrence_id"):
             seen = {gap}
             while gap in original and original[gap] not in seen:
                 gap = original[gap]
                 seen.add(gap)
-            known[key] = known[shape(message)] = gap
+            known[key] = known[shape(message, tool)] = gap
         for o in lines:
-            if conn.execute("SELECT 1 FROM gap_occurrences WHERE session=? AND source_key=?",
-                            (stem, o["source_key"])).fetchone():
+            if conn.execute("SELECT 1 FROM gap_occurrences WHERE occurred_in_session=? AND source_key=?",
+                            (o["session"], o["source_key"])).fetchone():
                 continue
-            gap = known.get(o["issue_key"]) or known.get(shape(o["message"]))
+            gap = known.get(o["issue_key"]) or known.get(shape(o["message"], o["tool"]))
             if gap is None:
                 gap = insert_gap({"gap_id": next_gap_id(conn), "category": "SW", "priority": "P3", "status": "OPEN",
                                   "section": o["tool"], "description": f"{o['tool']}: {o['message']}"},
                                  session, conn=conn)
                 opened.append(gap)
-            known[o["issue_key"]] = known[shape(o["message"])] = gap
+            known[o["issue_key"]] = known[shape(o["message"], o["tool"])] = gap
             conn.execute(
-                "INSERT INTO gap_occurrences (gap_id, issue_key, session, occurred_at, tool, message, command, held_back, "
+                "INSERT INTO gap_occurrences (gap_id, issue_key, occurred_in_session, occurred_at, tool, message, command, held_back, "
                 "source_key, created_at, created_by_session) VALUES (?,?,?,?,?,?,?,?,?,?,?)",
-                (gap, o["issue_key"], stem, o["occurred_at"], o["tool"], o["message"], o["command"], o["held_back"],
+                (gap, o["issue_key"], o["session"], o["occurred_at"], o["tool"], o["message"], o["command"], o["held_back"],
                  o["source_key"], stamp["created_at"], stamp["created_by_session"]))
             added += 1
         for n, f in fixes:
@@ -403,17 +417,18 @@ def load_issues(folder, session: str, dry_run: bool = False) -> dict:
                 problems.append(f"spot-repairs.jsonl line {n}: " + (f"no {', '.join(lacks)}" if lacks else
                                 f"issue_key {f.get('issue_key')!r} names no logged problem"))
                 continue
+            values = [None if f.get(k) is None else str(f[k]) for k in ("before", "after")]
             cell = (stem, f["table"], str(f["row_key"]), f["column"], f["statement"])
-            if conn.execute("SELECT 1 FROM gap_handfixes WHERE session=? AND table_name=? AND row_key=? AND column_name=? "
-                            "AND statement=?", cell).fetchone():
+            if conn.execute("SELECT 1 FROM gap_handfixes WHERE fixed_in_session=? AND table_name=? AND row_key=? AND column_name=? "
+                            "AND statement=? AND value_before IS ? AND value_after IS ?", (*cell, *values)).fetchone():
                 continue
-            occ = conn.execute("SELECT MIN(occurrence_id) FROM gap_occurrences WHERE gap_id=? AND session=?",
+            occ = conn.execute("SELECT MIN(occurrence_id) FROM gap_occurrences WHERE gap_id=? AND occurred_in_session=?",
                                (gap, stem)).fetchone()[0]
             conn.execute(
-                "INSERT INTO gap_handfixes (gap_id, occurrence_id, session, table_name, row_key, column_name, statement, "
+                "INSERT INTO gap_handfixes (gap_id, occurrence_id, fixed_in_session, table_name, row_key, column_name, statement, "
                 "model, value_before, value_after, reason, recheck, created_at, created_by_session) "
                 "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
-                (gap, occ, *cell, f.get("model"), *(None if f.get(k) is None else str(f[k]) for k in ("before", "after")),
+                (gap, occ, *cell, f.get("model"), *values,
                  f["reason"], f.get("recheck"), stamp["created_at"], stamp["created_by_session"]))
             fixed += 1
     return {"session": stem, "occurrences_added": added, "gaps_opened": opened, "handfixes_added": fixed,
@@ -437,10 +452,10 @@ def print_issues(match: str = None, open_only: bool = False, gap_id: str = None)
                   + f"\n      {text}")
         if gap_id:
             for o in conn.execute("SELECT * FROM gap_occurrences WHERE gap_id=? ORDER BY occurred_at", (gap_id,)):
-                print(f"  {o['occurred_at']}  {o['session']}  {o['command'] or o['tool']}\n      {o['message']}"
+                print(f"  {o['occurred_at']}  {o['occurred_in_session']}  {o['command'] or o['tool']}\n      {o['message']}"
                       + (f"\n      held back: {o['held_back']}" if o["held_back"] else ""))
             for h in conn.execute("SELECT * FROM gap_handfixes WHERE gap_id=? ORDER BY handfix_id", (gap_id,)):
-                print(f"  HAND FIX {h['session']}  {h['table_name']}.{h['column_name']} [{h['row_key']}]: "
+                print(f"  HAND FIX {h['fixed_in_session']}  {h['table_name']}.{h['column_name']} [{h['row_key']}]: "
                       f"{h['value_before']!r} -> {h['value_after']!r}: {h['reason']}")
         print(f"EXAMINED: {len(rows)} problem(s)")
 
@@ -495,6 +510,18 @@ def correct_cell(table: str, row_key: str, sets: dict, reason: str, session: str
         if sets.get("alias_type") in ("TRANSLATION", "DEPRECATED", "DOMAIN"):
             raise Refusal(f"{ctx}: alias type {sets['alias_type']} is one no writer gives a form (add-alias says why). "
                           f"Nothing was written.")
+        if table == "source_clauses":
+            after = _labels({**dict(row), **sets})
+            for ext, words in conn.execute(
+                    "SELECT x.extraction_id, l.basis_text FROM v_live_lens_links l JOIN source_value_extractions x "
+                    "USING (extraction_id) WHERE x.clause_id=? AND x.source_section IS NULL AND l.basis='heading'", (row_key,)):
+                if not _as_whole_words(words, after):
+                    raise Refusal(f"{ctx}: extraction {ext} is stated in a group on the words {words!r} of this clause's "
+                                  f"heading, which the new labels drop. Retire that link first (retire-lens-link). "
+                                  f"Nothing was written.")
+        if sets.get("absence_class", "") is None:
+            raise Refusal(f"{ctx}: a search that found nothing states why (R14): give the class that is true of it. "
+                          f"Nothing was written.")
         if table == "search_executions":
             if "slug" in sets and conn.execute("SELECT 1 FROM search_candidates WHERE exec_id=? AND found_under_slug IS NOT ?",
                                                (row_key, sets["slug"])).fetchone():
@@ -516,15 +543,14 @@ def correct_cell(table: str, row_key: str, sets: dict, reason: str, session: str
                 if row["doi"] and col in _CORRECTABLE:
                     raise Refusal(f"{ctx}: {col} of a source with a DOI comes from its payload (db.py correct-source). "
                                   f"Nothing was written.")
-                if value is None or not _saved_text_has(value, row["ref_id"]):
-                    raise Refusal(f"{ctx}: {col} {value!r} is not in the text logged for this source. A bibliographic field "
+                if value is None or len(_retrieval_log().normalise_quote(value)) < 4 or not _saved_text_has(value, row["ref_id"]):
+                    raise Refusal(f"{ctx}: {col} {value!r} is not in the text logged for this source, or is too short to be "
+                                  f"found there for certain (copy it as printed: '2. Auflage', not '2'). A bibliographic field "
                                   f"is copied from the bytes, never from memory (CLAUDE.md 5(c)). Nothing was written.")
         stamp = dbcore.now()
         line = "; ".join(f"{c} {row[c]!r} -> {v!r}" for c, v in sets.items()) + f": {reason}"
         new = {**sets, trail: dbcore.append_dated_note(row[trail], "CORRECTED", session, line, stamp),
                **_updated(conn, table, session, stamp)}
-        if table == "evidence_sources":
-            new["metadata_integrity_status"] = "CORRECTED"
         try:
             conn.execute(f'UPDATE "{table}" SET ' + ", ".join(f'"{c}" = ?' for c in new) + f' WHERE "{pk}" = ?',
                          [*new.values(), row_key])
@@ -12934,11 +12960,15 @@ def _clause_heading(conn, clause_id):
     if clause_id is None:
         return ""
     row = conn.execute("SELECT * FROM source_clauses WHERE clause_id=?", (clause_id,)).fetchone()
-    return " | ".join(str(row[c]) for c in row.keys() if c.startswith("loc_") and row[c]) if row else ""
+    return _labels(row) if row else ""
+
+
+def _labels(row):
+    return " | ".join(str(row[c]) for c in row.keys() if c.startswith("loc_") and row[c])
 
 
 def _require_lens_warrant(conn, basis, basis_text, ref_id, claim_text, source_section, context,
-                          basis_reason=None):
+                          basis_reason=None, from_clause=False):
     """A link's warrant: a basis from the column's own CHECK (not `carried`) and the exact words that warrant it,
     which must be found on word boundaries, in the place the basis names:
 
@@ -12990,8 +13020,11 @@ def _require_lens_warrant(conn, basis, basis_text, ref_id, claim_text, source_se
         found = (_as_whole_words(text, claim_text) or _as_whole_words(text, source_section)
                  or _saved_text_has(text, ref_id))
     elif basis == "heading":
-        where = "the figure's source_section (its heading)"
+        where = "the figure's source_section (its heading), or its clause's labels and a file saved for its source"
         found = _as_whole_words(text, source_section)
+        # A clause's labels were typed by a session, so the words must be the source's own as well.
+        if found and from_clause:
+            found = _saved_text_has(text, ref_id)
     else:
         where = f"the study_population of an evidence_population_match row for {ref_id}"
         found = any(_as_whole_words(text, r[0]) for r in conn.execute(
@@ -13463,7 +13496,7 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
         lens_basis_text, lens_basis_reason = _require_lens_warrant(
             conn, lens_basis, lens_basis_text, ref, row.get("claim_text"),
             row.get("source_section") or _clause_heading(conn, row.get("clause_id")),
-            "add-extraction", basis_reason=lens_basis_reason)
+            "add-extraction", basis_reason=lens_basis_reason, from_clause=not row.get("source_section"))
         lens_connection_ref = _require_connection_ref(conn, lens_basis, lens_connection_ref, "add-extraction")
         _refuse_all_by_context(lens_basis, lens["identity_code"], "add-extraction")
 
@@ -13759,7 +13792,8 @@ def add_lens_link(extraction_id: int, session: str, *, identity: str = None, icf
         _require_lens_code(conn, col, code)
         text, reason = _require_lens_warrant(conn, basis, basis_text, fig["ref_id"], fig["claim_text"],
                                              fig["source_section"] or _clause_heading(conn, fig["clause_id"]),
-                                             "add-lens-link", basis_reason=basis_reason)
+                                             "add-lens-link", basis_reason=basis_reason,
+                                             from_clause=not fig["source_section"])
         connection_ref = _require_connection_ref(conn, basis, connection_ref, "add-lens-link")
         _refuse_all_by_context(basis, [code] if col == "identity_code" else [], "add-lens-link")
         held = conn.execute(
