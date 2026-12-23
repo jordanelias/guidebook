@@ -36,6 +36,7 @@ That relative hop is the one piece of boilerplate consolidation cannot remove. I
 
 import argparse
 import functools
+import io
 import json
 import math
 import os
@@ -1183,7 +1184,7 @@ def append_line(path, text):
         fh.write(lead + text.encode("utf-8", "backslashreplace") + b"\n")
 
 
-def record_refusal(script, argv, sentence, session=None, db=None):
+def record_refusal(script, argv, sentence, session=None, db=None, issue_key=None):
     """Keep one writer refusal in `scratchpad/<running session>/refusals.jsonl`; never raises.
 
     Called at every place a writer says no, before it exits, so the sentence (the only record of what the batch held
@@ -1199,6 +1200,9 @@ def record_refusal(script, argv, sentence, session=None, db=None):
     (db.py's subcommand, else the script's own name), `argv` and `sentence` (both through `_scrub`) and `db` (a
     repository-relative path, else `<outside-repo>/<file name>`). No output, no environment, no user name. The stage,
     tables, rule ids and signature of a refusal are derived by its reader, never stored (rule 8).
+
+    With `issue_key`, what happened is not a writer's refusal and owes no disposition (a retrieval that came back
+    blocked): the line goes to `issues.jsonl` beside it, in the shape db.py load-issues reads.
     """
     try:
         argv = [str(a) for a in argv]
@@ -1206,7 +1210,14 @@ def record_refusal(script, argv, sentence, session=None, db=None):
         given = session if session is not None else _flag_value(argv, "--session")
         if not SESSION_STEM.fullmatch(stem) or session_stem(str(given)) != stem:
             return
-        secrets, shown = _secrets(argv), db if db is not None else (_flag_value(argv, "--db") or db_path())
+        secrets = _secrets(argv)
+        if issue_key:
+            line = {"issue_key": issue_key, "ts": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.%fZ"),
+                    "session": stem, "tool": script, "message": _scrub(sentence, secrets),
+                    "command": " ".join(_scrub(a, secrets) for a in argv), "held_back": None}
+            append_line(REPO_ROOT / "scratchpad" / stem / "issues.jsonl", json.dumps(line, ensure_ascii=False))
+            return
+        shown = db if db is not None else (_flag_value(argv, "--db") or db_path())
         try:
             shown = Path(str(shown)).resolve().relative_to(REPO_ROOT).as_posix()
         except (ValueError, OSError):
@@ -1218,6 +1229,41 @@ def record_refusal(script, argv, sentence, session=None, db=None):
         append_line(REPO_ROOT / "scratchpad" / stem / "refusals.jsonl", json.dumps(line, ensure_ascii=False))
     except Exception:   # noqa: BLE001 -- the refusal's own message and exit are the product; the record is a courtesy
         return
+
+
+def run_recorded(script, main):
+    """Run `main()` and keep, through `record_refusal`, what the script said when it failed: the message it exited with,
+    or the last unindented line it wrote to stderr before a non-zero exit, or the exception. Then it fails exactly as it
+    would have. For a script that says no in many places and takes no --session of its own (migrate_db.py often gets
+    none, emit_batch_sql.py has none): without the flag, the running session (`scratchpad/CURRENT`) is the one that met
+    it. A --selftest is not a failure met."""
+    real, kept = sys.stderr, io.StringIO()
+
+    class Tee:
+        def write(self, text):
+            kept.write(text)
+            return real.write(text)
+
+        def __getattr__(self, name):
+            return getattr(real, name)
+    said, sys.stderr = None, Tee()
+    try:
+        return main()
+    except SystemExit as exc:
+        lines = [ln for ln in kept.getvalue().splitlines() if ln[:1].strip()]
+        said = exc.code if isinstance(exc.code, str) else lines[-1] if exc.code and lines else None
+        raise
+    except Exception as exc:
+        said = f"{type(exc).__name__}: {exc}"
+        raise
+    finally:
+        sys.stderr = real
+        if said and "--selftest" not in sys.argv:
+            session = _flag_value(sys.argv[1:], "--session")
+            current = REPO_ROOT / "scratchpad" / "CURRENT"
+            if session is None and current.is_file():
+                session = current.read_text(encoding="utf-8-sig", errors="replace").strip()
+            record_refusal(script, sys.argv[1:], said.strip(), session=session)
 
 
 class RecordingArgumentParser(argparse.ArgumentParser):

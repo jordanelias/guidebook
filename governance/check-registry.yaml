@@ -1379,6 +1379,18 @@ checks:
   basis: hygiene
   no_floor: selftest — subject is its own fixtures (a scratch copy of the database and the persisted WHO payload read through
     import-icf-tree); a floor would count the wrong thing
+- id: test_issue_register
+  cmd:
+  - python3
+  - scripts/tests/test_issue_register.py
+  battery: research
+  kinds:
+  - tooling
+  - schema
+  level: advisory
+  basis: hygiene
+  no_floor: selftest — subject is its own fixtures (a scratch copy of the database, session folders and a retrieval log in a
+    temporary tree); a floor would count the wrong thing
 - id: test_translations
   cmd:
   - python3

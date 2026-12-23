@@ -158,4 +158,4 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    retrieval_log.dbcore_module().run_recorded("scripts/research/page_image.py", lambda: sys.exit(main()))

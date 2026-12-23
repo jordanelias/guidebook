@@ -267,11 +267,17 @@ rules:
     phase: when-filing
     title: "Structured homes used"
     hook: >-
-      Case studies -> case_studies. Economics -> economics_entries. Code values ->
-      research_code_leads. Never leave them in prose notes.
+      Case studies -> case_studies. Code values -> research_code_leads. Never leave
+      them in prose notes. Economic findings are ignored for now (owner, 2026-12-23):
+      do not search for, record or repair one.
     anchor: "scripts/migrations/066_research_code_leads.sql"
     enforcer: R12
     resolution: >-
+      SUSPENDED IN PART 2026-12-23. The clause "Economics -> economics_entries" is off
+      until the owner says otherwise ("Ignore all economic findings at this time.";
+      references/project-standards.md, Owner statement 2026-12-23 (second)). The gate's
+      R12 tested that clause only, so it now reports the suspension and fails nothing;
+      git history of research_batch_dod.py holds the test to restore.
       CORRECTED 2026-09-02. The clause read "Code values -> jurisdictional_values",
       which instructed a write that CANNOT SUCCEED and, before 2026-09-01, one that
       was forbidden. Two separate defects had accumulated on one line.

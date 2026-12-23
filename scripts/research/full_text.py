@@ -83,12 +83,13 @@ def html_text(path, content_type=None):
     return "\n".join(ln for ln in lines if ln) + "\n"
 
 
-def _refuse(args, sentence):
+def _refuse(args, sentence, lead="REFUSING: ", code=2):
     """Say a refusal as `REFUSING: <sentence>` on stderr and keep it (T-088); the exit code is 2. `args` is the parsed
-    namespace: argparse takes abbreviations of any length, so the session is read from it."""
+    namespace: argparse takes abbreviations of any length, so the session is read from it. What is not a refusal (nothing
+    to derive, several files, no reader) is said without the lead and kept the same way."""
     dbcore.record_refusal("scripts/research/full_text.py", sys.argv[1:], sentence, session=args.session)
-    print(f"REFUSING: {sentence}", file=sys.stderr)
-    return 2
+    print(f"{lead}{sentence}", file=sys.stderr)
+    return code
 
 
 def main():
@@ -130,25 +131,19 @@ def main():
         elif not pdfs and len(pages) == 1:
             src = pages[0]
         elif not cands:
-            print(f"NOTHING TO DERIVE: no PDF, HTML or XML is saved for {ref} "
-                  f"(saved: {[h['artefact'] for h in held] or 'nothing'}). Record the "
-                  f"reading at the scope the bytes allow, or retrieve the document (R10).",
-                  file=sys.stderr)
-            return 1
+            return _refuse(args, f"NOTHING TO DERIVE: no PDF, HTML or XML is saved for {ref} "
+                           f"(saved: {[h['artefact'] for h in held] or 'nothing'}). Record the "
+                           f"reading at the scope the bytes allow, or retrieve the document (R10).", lead="", code=1)
         else:
-            print(f"AMBIGUOUS: {ref} holds several derivable files; name one with "
-                  f"--artefact:", file=sys.stderr)
-            for h in cands:
-                print(f"  {h['artefact']}  ({h['via']}, {h['session']})", file=sys.stderr)
-            return 2
+            return _refuse(args, f"AMBIGUOUS: {ref} holds several derivable files; name one with --artefact:"
+                           + "".join(f"\n  {h['artefact']}  ({h['via']}, {h['session']})" for h in cands), lead="")
 
     if src["path"].suffix.lower() == ".pdf":
         try:
             text, total, empty = pdf_text(src["path"])
         except ImportError:
-            print("pymupdf is not installed: run .claude/hooks/ensure-deps.sh (it is the "
-                  "research battery's declared reader).", file=sys.stderr)
-            return 2
+            return _refuse(args, "pymupdf is not installed: run .claude/hooks/ensure-deps.sh (it is the "
+                           "research battery's declared reader).", lead="")
         how = (f"PyMuPDF text extraction, all {total} page(s), each headed "
                f"'[PDF page N of M]' (scripts/research/full_text.py)")
     else:

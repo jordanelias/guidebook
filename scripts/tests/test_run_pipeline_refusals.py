@@ -1491,8 +1491,8 @@ else:
 print("Section T080: a search that found nothing states its cause, or was not run")
 # genuine_absence last: it alone needs an attested fired form (G2a, RD1), so the generic cases take another class
 _cls80 = sorted(dbcore.schema_choices("search_executions", "absence_class"), key=lambda c: (c == "genuine_absence", c))
-_r0 = refusal(db.log_search, **search(results_found=0))
-_r0b = refusal(db.log_search, **search(results_found=0, backfill=1))
+_r0 = refusal(db.log_search, **search(results_found=0, dry_run=False))
+_r0b = refusal(db.log_search, **search(results_found=0, backfill=1, dry_run=False))
 record("T080-01", "log-search refuses a zero-result search with no cause, backfill included, naming every value of the column's CHECK and the deferral for a request that returned no result list",
        all(_r0) and all(c in _r0 for c in _cls80) and "--deferred-reason" in _r0 and _r0b and all(c in _r0b for c in _cls80), (_r0, _r0b))
 _ok0, _e0 = ok(db.log_search, **search(results_found=0, absence_class=_cls80[0]))
@@ -1502,7 +1502,7 @@ record("T080-02", "a zero-result search carrying a cause, a deferred search, and
        _e0 is None and _e1 is None and _e2 is None, (_e0, _e1, _e2))
 _r3 = refusal(db.log_search, **search(results_found=2, absence_class=_cls80[0]))
 record("T080-03", "an absence class on a search that found something is still refused", bool(_r3) and "only a search that found nothing" in _r3, _r3)
-_rb = refusal(db.log_search, **search(results_found=0, deferred_reason="  "))
+_rb = refusal(db.log_search, **search(results_found=0, deferred_reason="  ", dry_run=False))
 _rn = refusal(db.log_search, **search(results_found=-1))
 _rs = refusal(db.log_search, **search(results_found="0"))
 _rboth = refusal(db.log_search, **search(results_found=0, absence_class=_cls80[0], deferred_reason="TASK-FIXTURE not run"))
@@ -1510,7 +1510,7 @@ record("T080-04", "a blank deferral, a negative count, a count that is not a who
        bool(_rb) and "--results-found 0 needs" in _rb and bool(_rn) and "whole number" in _rn and bool(_rs) and "whole number" in _rs
        and bool(_rboth) and "cannot assert both" in _rboth, (_rb, _rn, _rs, _rboth))
 _cli80 = cli("log-search", "--slug", SLUG, "--language", LANG, "--jurisdiction", JUR, "--query-text", "q", "--engine", "web",
-             "--depth-method", "scoping", "--prior-expectation", "nothing", "--session", S, "--dry-run")
+             "--depth-method", "scoping", "--prior-expectation", "nothing", "--session", S)
 record("T080-05", "through the CLI, a search that states no count (so 0) and no cause is refused with the REFUSING prefix",
        _cli80.returncode != 0 and _cli80.stderr.lstrip().startswith("REFUSING") and "--results-found 0 needs" in _cli80.stderr,
        (_cli80.returncode, _cli80.stderr[:200]))
@@ -4788,13 +4788,10 @@ if feature("T088-07", "the capture exists", HAS88, "dbcore.record_refusal"):
     # places that say no and are not routed, with how many there are, who judged them not a writer's refusal, and the phrase the docs name them by
     # (a count that moves, or a place that is gone, fails: this list cannot go stale)
     EXEMPT88 = {("scripts/db.py", "main", "sys.exit(1)"): (1, "no subcommand given: prints the usage and exits 1", None),
-                ("scripts/emit_data_migration.py", "selftest", "return 1"): (1, "the selftest's own verdict", None),
-                ("scripts/research/full_text.py", "main", "return 1"): (1, "exit 1 is `NOTHING TO DERIVE`: a state of the reader, not a refusal to write", "NOTHING TO DERIVE"),
-                ("scripts/research/full_text.py", "main", "return 2"): (2, "`AMBIGUOUS` (several derivable files: a choice for the operator) and the missing PDF reader (the environment)", "several-derivable-files")}
-    # whole scripts whose errors are not routed: infrastructure or reader errors, named in /batch-done and the skill
-    NOT_ROUTED88 = {"scripts/migrate_db.py": "applies migrations: its errors are the runner's, and a failed one is rolled back",
-                    "scripts/research/page_image.py": "renders a page to an image: a reader",
-                    "scripts/research/retrieval_log.py": "the retrieval ledger: errors are returned codes of fetch/verify helpers"}
+                ("scripts/emit_data_migration.py", "selftest", "return 1"): (1, "the selftest's own verdict", None)}
+    # whole scripts kept at one place, not at each place that says no: dbcore.run_recorded wraps their main() (test_issue_register IR-09, IR-10)
+    NOT_ROUTED88 = {r: "dbcore.run_recorded" for r in ("scripts/migrate_db.py", "scripts/research/page_image.py", "scripts/research/retrieval_log.py")}
+    unwrapped = [r for r in [*NOT_ROUTED88, "scripts/research/emit_batch_sql.py"] if f'run_recorded("{r}"' not in (REPO / r).read_text(encoding="utf-8")]
     found88, seen88 = {}, collections.Counter()
     for rel, src in writers88():
         left = []
@@ -4812,7 +4809,7 @@ if feature("T088-07", "the capture exists", HAS88, "dbcore.record_refusal"):
     clean = unrouted88("def _rec(s):\n    dbcore.record_refusal('x', [], s)\n\ndef main():\n    _rec('x')\n    sys.exit('REFUSING: x')\n")
     record("T088-09", "every place a writer script says no is preceded by a call that keeps it (derived from the syntax: sys.exit with a message or code, a REFUSING/ERROR print, "
            "a JSON error print, a non-zero return, a plain ArgumentParser); the scripts left out are exactly the named ones, and the exemptions are all still real",
-           set(found88) == set(NOT_ROUTED88) and used88 == set(EXEMPT88) and len(seeded) == 7 and not clean,
+           not unwrapped and set(found88) == set(NOT_ROUTED88) and used88 == set(EXEMPT88) and len(seeded) == 7 and not clean,
            ({k: v[:2] for k, v in found88.items() if k not in NOT_ROUTED88}, set(NOT_ROUTED88) - set(found88), set(EXEMPT88) - used88, seeded, clean))
 
 # T088-10..: the disposition.
@@ -5008,7 +5005,7 @@ except NameError:
 _names_ok = bool(_named) and bool(_nosession) and all(pathlib.Path(n).name in _bd and pathlib.Path(n).name in _sk for n in _named | set(_nosession)) \
     and all(v[2] in _bd and v[2] in _sk for v in EXEMPT88.values() if v[2])
 record("T088-17", "/batch-done runs `refusal_register.py classes` on CURRENT, says it exits 2 / NOT RUN when CURRENT's folder is missing, says an undisposed refusal is a batch not done, "
-       "and names the scripts that keep nothing (derived: the ones the T088-09 sweep leaves out, and a script with no --session); the skill's resume section says what to do when a writer refuses",
+       "and names the scripts kept through dbcore.run_recorded (derived: the ones the T088-09 sweep leaves out, and a script with no --session); the skill's resume section says what to do when a writer refuses",
        _line in _bd and "An undisposed refusal is a batch that is not done" in _bd and "NOT RUN" in _bd and "exits 2" in _bd and "--id K" in _bd
        and "When a writer refuses" in _sk and "refusal_register.py list" in _sk and "NOT RUN" in _sk and "worktree" in _sk and "usage error" in _sk and _names_ok
        and all(w in _sk and w in _bd for w in ("retried", "parked", "waived")), (_line in _bd, "When a writer refuses" in _sk, _names_ok))

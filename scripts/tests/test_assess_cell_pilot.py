@@ -1478,7 +1478,7 @@ def main():
     _PIN = {"mm": Fraction(1), "cm": Fraction(10), "m": Fraction(1000), "in": Fraction(254, 10), "ft": Fraction(3048, 10),
             "%": Fraction(1), "rise:run ratio": Fraction(100),
             # migration 174 (F27): each the only unit, so the canonical one, of its kind
-            "N": Fraction(1), "s": Fraction(1), "dB": Fraction(1), "points": Fraction(1)}
+            "N": Fraction(1), "s": Fraction(1), "dB": Fraction(1), "points": Fraction(1), "min": Fraction(60), "kelvin": Fraction(1)}
     _PIN_READ = [("30", "in", Fraction(762)), ("1", "ft", Fraction(3048, 10)), ("1", "cm", Fraction(10)), ("1", "m", Fraction(1000)),
                  ("1:12", "rise:run ratio", Fraction(100, 12)), ("1:20", "rise:run ratio", Fraction(5)), ("5", "%", Fraction(5))]
 
@@ -2089,7 +2089,7 @@ def main():
             f"WHERE x.parameter_id = ? AND l.identity_code IN ({','.join('?' * len(fam))})", (pid, *fam))}
     _pairs = _live.execute("SELECT DISTINCT x.parameter_id, l.identity_code FROM v_live_lens_links l "
                            "JOIN source_value_extractions x USING (extraction_id) "
-                           "WHERE l.identity_code IS NOT NULL ORDER BY 1, 2").fetchall() if _live else []
+                           "WHERE l.identity_code IS NOT NULL AND x.parameter_id IS NOT NULL ORDER BY 1, 2").fetchall() if _live else []
     if not _pairs:
         print("      SKIPPED-NO-FIXTURE: T019-13..15 need the live database with identity links on figures")
     else:
