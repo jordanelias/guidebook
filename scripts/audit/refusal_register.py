@@ -98,11 +98,12 @@ def _not_text(rec, names):
     return None
 
 
-def _read(stem):
+def _read(stem, folder=None):
     """(refusals, dispositions, unreadable) of the session's file: three lists of (line number, record). A file that
     does not exist is three empty lists, not an error. A line that is not a JSON object, or has an unknown `kind`,
-    is unreadable and is reported, never skipped. A byte-order mark and CRLF line ends are read."""
-    path = dbcore.REPO_ROOT / "scratchpad" / stem / "refusals.jsonl"
+    is unreadable and is reported, never skipped. A byte-order mark and CRLF line ends are read. `folder` is where the
+    session's files are when not under this checkout's scratchpad/ (db.py load-issues)."""
+    path = (folder or dbcore.REPO_ROOT / "scratchpad" / stem) / "refusals.jsonl"
     refusals, dispositions, bad = [], [], []
     if not path.is_file():
         return refusals, dispositions, bad
@@ -247,6 +248,7 @@ def signature(sentence):
     function, so every class is computed the same way."""
     s = SIG_QUOTED.sub("<Q>", str(sentence))
     s = SIG_NUM.sub("<N>", SIG_ID.sub("<ID>", s))
+    s = re.sub(r"(<\w+>)(?:, \1)+", r"\1", s)      # a list of values is one shape whatever its length
     return re.sub(r"\s+", " ", s).strip()
 
 

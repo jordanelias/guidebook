@@ -457,4 +457,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    dbcore.run_recorded("scripts/research/emit_batch_sql.py", main)

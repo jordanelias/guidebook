@@ -237,6 +237,14 @@ try:
     got = run_hook({"session_id": "SID-W", "tool_name": "mcp__PubMed__find_related_articles",
                     "tool_input": {"pmids": ["1"]}, "tool_response": []})
     record("H08", "a connector tool that is not a query search writes nothing", got == [], f"got {got!r}")
+    _uuid = "mcp__c1104884-ff76-428d-a0a4-aaf804ff7eab__"
+    got = run_hook({"session_id": "SID-W", "tool_name": _uuid + "search_articles",
+                    "tool_input": {"query": "ramp gradient wheelchair"}, "tool_response": []})
+    got2 = run_hook({"session_id": "SID-W", "tool_name": _uuid + "find_related_articles",
+                     "tool_input": {"pmids": ["1"]}, "tool_response": []}) + run_hook(
+                    {"session_id": "SID-W", "tool_name": _uuid + "search", "tool_input": {"query": "private"}, "tool_response": []})
+    record("H09", "a connector named by its id leaves a line for a research search and none for a lookup or a bare `search`",
+           len(got) == 1 and got[0]["query"] == "ramp gradient wheelchair" and got2 == [], f"got {got!r} {got2!r}")
 
     # Correction 13: a `Bash|WebSearch|WebFetch` matcher beside the `Bash` one fires the
     # hook twice per Bash call. Matcher semantics are the harness's and were not measured
@@ -249,7 +257,7 @@ try:
              if any("record-command.py" in x.get("command", "") for x in h.get("hooks", []))]
     fires = {tool: (sum(bool(re.fullmatch(m, tool)) for m in wired),
                     sum(bool(re.search(m, tool)) for m in wired))
-             for tool in ("Bash",) + web_tools}
+             for tool in ("Bash",) + web_tools + (_uuid + "search_articles", _uuid + "semanticSearch")}
     record("H05", "settings.json wires the hook exactly ONCE for Bash and for each tool in the "
            "hook's WEB_TOOLS", "WebSearch" in web_tools and all(v == (1, 1) for v in fires.values()),
            f"(fullmatch, search) counts per tool: {fires}; matchers {wired}")

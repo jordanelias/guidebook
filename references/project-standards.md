@@ -10418,6 +10418,7 @@ This suspends, for economic findings only, the research contract's R12 ("Economi
 
 CONDITION: any session researching, recording or gating an economic finding.
 ACTION: Do not search for, record or repair economic findings until the owner says otherwise.
+STATUS 2026-12-23: the contract text and the gate are changed (`governance/research-contract.yaml` R12; `scripts/audit/research_batch_dod.py` tests nothing under R12 while this stands).
 DATE: 2026-12-23 — owner instruction (typed words, quoted above).
 
 ## Owner answers 2026-12-23 (third) — three research runs by hand, then daily; cover everything once first (OD-161, OD-171)

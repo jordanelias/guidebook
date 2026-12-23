@@ -1,6 +1,6 @@
 # A research routine, an issue register and logged hand fixes
 
-Proposed 2026-12-23. Nothing here is built. Figures were read that day; re-run the command beside one before relying on it.
+Proposed 2026-12-23. The code of steps 1 and 2 of section 6 is built (migration 180); their rows (the backfill, the priority groups) follow in a data pull request, and the author check of section 1 is not repaired. Nothing else here is built. Figures were read that day; re-run the command beside one before relying on it.
 The owner's words this answers: `references/project-standards.md`, "Owner statement 2026-12-23".
 
 **Economics is out** (owner, 2026-12-23: "Ignore all economic findings at this time."). The routine does not search the

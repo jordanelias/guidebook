@@ -93,7 +93,8 @@ CHECKS (each maps to a documented rule and to the observed violation that motiva
       must carry its authoritative in-language source basis, else [UNVERIFIED-TERMS].
 
   R12 STRUCTURED HOMES USED.  Case-study, economics and jurisdictional VALUE data belong in
-      case_studies / economics_entries / research_code_leads — not in prose notes.
+      case_studies / economics_entries / research_code_leads — not in prose notes. Its one test, economics, is
+      suspended (owner, 2026-12-23).
 
   --- Added 2026-07-25, derived from the remediation pass itself. ---
 
@@ -1197,21 +1198,9 @@ def audit(session=None, allmode=False, capture=None, use_baseline=True):
 
 
     # --- R12 structured homes used ----------------------------------------------------------
-    econ_words = _rows(cx, f"SELECT COUNT(*) FROM search_executions WHERE ("
-                           f"LOWER(COALESCE(findings_note,'')) LIKE '%cost%' OR "
-                           f"LOWER(COALESCE(findings_note,'')) LIKE '%grant%' OR "
-                           f"LOWER(COALESCE(findings_note,'')) LIKE '%bcr%'){scope}", sargs)[0][0]
-    # HARDENED: threshold was "table is empty", so ONE row satisfied it permanently while any
-    # amount of economic data stayed in prose. Now proportionate to the prose findings observed.
-    econ_rows = _rows(cx, "SELECT COUNT(*) FROM economics_entries")[0][0]
-    if econ_words and econ_rows < econ_words:
-        fail("R12", f"{econ_words} search(es) carry economic findings in prose but only "
-                    f"{econ_rows} economics_entries row(s) exist. Economic/case-study/value data "
-                    f"belongs in economics_entries / case_studies / research_code_leads, not "
-                    f"in prose notes.", econ_words)
-    else:
-        ok("R12", f"structured homes used (economics_entries={econ_rows} for {econ_words} "
-                  f"prose findings)")
+    # The only clause tested here, economics, is suspended (owner 2026-12-23: "Ignore all economic findings at this
+    # time."; references/project-standards.md). Restore the test from git history when the owner lifts it.
+    ok("R12", "NOT TESTED: the economics clause is suspended (owner, 2026-12-23)")
 
     # --- R13 POPULATION-OF-STUDY vs POPULATION-SERVED ---------------------------------------
     # LESSON (2026-07-25): the highest-frequency silent error in this session was admitting a
@@ -1444,9 +1433,8 @@ def selftest():
     # of R10 above, which is the whole point -- R10 cannot see this condition, R10b must.
     cx.execute("INSERT INTO evidence_sources (ref_id,tier,evidence_type,url,"
                "created_by_session) VALUES ('REF-ST7',6,'code','https://example.org/doc',?)", (T,))
-    # R12: an economic finding left in prose with economics_entries empty. findings_note is the
-    # correct channel (R6 forbids using deferred_reason for it), and results_found > 0 keeps it
-    # out of R14's zero-yield check. exec_id 4 preserves the exec_id-2 gap that R8 detects.
+    # exec_id 4 preserves the exec_id-2 gap that R8 detects; results_found > 0 keeps it out of R14's zero-yield check.
+    # Its note is an economic finding in prose, which R12 failed on until its economics clause was suspended (2026-12-23).
     cx.execute("INSERT INTO search_executions (exec_id,slug,language,query_text,engine,"
                "depth_method,mining_direction,results_found,results_screened,results_admitted,"
                "findings_note,backfill,created_by_session,created_at) VALUES (4,'s','en','q','web',"
@@ -1689,7 +1677,7 @@ def selftest():
     # R16-scan and R17 added 2026-10-09 with the rules (tooling T1), with count assertions.
     expected = {"R1", "R2", "R3", "R4", "R5", "R6", "R7", "R8",
                 "R9", "R9a", "R9b", "R10", "R10b", "R11", "R11-harvest",
-                "R12", "R13", "R14", "R15", "R16", "R16-adjudicate", "R16-scan", "R17"}
+                "R13", "R14", "R15", "R16", "R16-adjudicate", "R16-scan", "R17"}
     fired = {c for c, n in caught.items() if n}
     missed = expected - fired
     print()

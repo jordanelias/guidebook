@@ -188,7 +188,7 @@ def is_plan(command, query):
     folded query (DESIGN.md 2.2 G1). It proves the command was issued, not that it succeeded."""
     c = fold(command)
     return ("log-search" in c and "--dry-run" in c and "--prior-expectation" in c
-            and fold(query) in c)
+            and (fold(query) in c or literal(query) in literal(command)))
 
 
 def literal(s):
@@ -200,13 +200,14 @@ def literal(s):
 def first_line(lines, t):
     """Index of the first ledger line that witnesses a search of folded query `t`: a search line whose query it
     contains; failing that, the first Bash line that is not a `log-search` command and carries `t` literally (a search
-    fired by a curl or a Python call, which leaves no search line). None when no line carries the query."""
+    fired by a curl or a Python call, which leaves no search line). The row is unescaped as the command is: a row holding
+    the URL that was fired carries the same escapes. None when no line carries the query."""
     for i, r in enumerate(lines):
         if "query" in r and fold(r.get("query")) and fold(r.get("query")) in t:
             return i
     for i, r in enumerate(lines):
         c = r.get("command")
-        if r.get("tool", "Bash") == "Bash" and "log-search" not in fold(c) and t in literal(c):
+        if r.get("tool", "Bash") == "Bash" and "log-search" not in fold(c) and (t in literal(c) or literal(t) and literal(t) in literal(c)):
             return i
     return None
 

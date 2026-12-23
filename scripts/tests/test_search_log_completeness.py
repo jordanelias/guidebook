@@ -257,6 +257,14 @@ try:
     record("K03", "a connector search with no dry-run line before it FAILs the plan rule",
            rc == 1 and "no plan" in out, out)
 
+    # a row that holds the URL as it was fired carries the same + and percent-escapes as the command (run 1, 2026-12-23)
+    _url, SE = "https://example.org/s?q=barrierefrei+bauen%5Bla%5D", S + "-escaped-url"
+    log_search(_url, session=SE)
+    rc, out = audit(ledger("escaped-url", [plan(_url), bash(f"retrieval_log.fetch('{_url}')")]), session=SE)
+    rc2, out2 = audit(ledger("escaped-url-other", [plan(_url), bash("retrieval_log.fetch('https://example.org/s?q=other')")]), session=SE)
+    record("K05", "a logged URL with + and percent-escapes is witnessed by the command that fired it, and by no other",
+           rc == 0 and rc2 == 1 and "unwitnessed" in out2, (out, out2))
+
     # ── R: the REPORTED rules never fail ─────────────────────────────────────
     (LOGROOT / SR).mkdir(parents=True)
     log_search("Ramp  Gradient TEK17   Norway", session=SR)

@@ -4,16 +4,21 @@ Audit query for adversarial research protocol compliance.
 
 Flags:
 1. Closed gaps lacking required protocol fields
-2. Verified citations without population match records
+2. Verified citations of tier 1 to 3 without population match records (the gate's R13 asks it of those tiers, not of the regulatory stratum)
 3. Population match grade distribution suspicious (>70% EXACT)
 4. Confidence intervals using narrative instead of numerical ranges
 5. "Topic-evidence vs claim-evidence" pattern (per strict-review session)
 6. NONE FOUND dissenter entries that lack logged search queries
 7. Verified citations lacking prior_expectation (added 2026-05-10 Stage B.5)
-8. Verified citations lacking search_queries_used (added 2026-05-10 Stage B.5)
 
-Per DR-2026-05-09 (CHECK 1-6) and Stage B.5 audit findings 2026-05-10 (CHECK 7-8).
+Per DR-2026-05-09 (CHECK 1-6) and Stage B.5 audit findings 2026-05-10 (CHECK 7).
 Run before each session close.
+
+REPAIRED 2026-12-23: it was red by construction. It read closed software gaps as research because their text says
+"research"; it asked the regulatory stratum for a study population, which the gate (R13) does not; it counted the same missing admission edge under CHECK 7 and again
+under CHECK 8 (query_text is NOT NULL, so a source lacks a query only when it lacks the edge; CHECK 8 is gone); and it
+counted two things no later act can change: a backfilled search, which is a sanctioned record, and an admission with
+no search behind it, which research_batch_dod R17 already holds to a baseline. Those two are still named, not counted.
 """
 import os
 import sqlite3
@@ -22,6 +27,8 @@ import re
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent.parent
+sys.path.insert(0, str(REPO / "scripts"))
+import dbcore                                                          # noqa: E402
 DB = Path(os.environ.get("GUIDEBOOK_DB_PATH", REPO / "data" / "guidebook.db"))
 
 
@@ -33,8 +40,8 @@ def audit():
     research_closed = db.execute("""
         SELECT gap_id, category, section, status FROM gaps
         WHERE status IN ('CLOSED-FIXED', 'CLOSED-RESOLVED')
-        AND (category = 'RP' OR description LIKE '%research%' 
-             OR description LIKE '%FDR%' OR description LIKE '%THIN-BASE%')
+        AND (category = 'RP' OR (category <> 'SW' AND (description LIKE '%research%'
+             OR description LIKE '%FDR%' OR description LIKE '%THIN-BASE%')))
     """).fetchall()
 
     deficient = []
@@ -49,7 +56,8 @@ def audit():
 
     # CHECK 2: Verified citations without population match (uses ref_id FK)
     verified_refs = set(r[0] for r in db.execute(
-        "SELECT ref_id FROM evidence_sources WHERE verification_status='VERIFIED'"))
+        "SELECT ref_id FROM evidence_sources WHERE verification_status='VERIFIED' AND tier < ?",
+        (dbcore.REGULATORY_FROM_TIER,)))
     matched_refs = set(r[0] for r in db.execute(
         "SELECT DISTINCT ref_id FROM evidence_population_match WHERE ref_id IS NOT NULL"))
     unmatched_verified = verified_refs - matched_refs
@@ -180,25 +188,6 @@ def audit():
     verified_no_prior = [r for r in _no_prior
                          if (r[2] or "").strip() and r[2] >= PRIOR_REFUSAL_LANDED]
 
-    # CHECK 8 (added 2026-05-10; REPOINTED 2026-08-25).
-    #
-    # The query that surfaced a source is a RESEARCH-stage fact. It was being read off
-    # evidence_sources.search_queries_used -- a research fact copied onto an evidence
-    # row, which is the §2.2 violation the stage ruling forbids. The pointer is
-    # v_source_admission, which reaches search_executions.query_text through
-    # search_admissions on the shared reference id.
-    #
-    # Verified before repointing: all 10 rows holding the copy are reachable through
-    # the pointer WITH a non-empty query_text, so this check loses no subject.
-    verified_no_queries = db.execute("""
-        SELECT e.ref_id, e.pub_title AS title
-        FROM evidence_sources e
-        LEFT JOIN v_source_admission v ON v.ref_id = e.ref_id
-        WHERE e.verification_status = 'VERIFIED'
-        GROUP BY e.ref_id
-        HAVING COALESCE(MAX(NULLIF(TRIM(v.query_text), '')), '') = ''
-    """).fetchall()
-
     # Report
     print("=" * 60)
     print("ADVERSARIAL RESEARCH PROTOCOL — COMPLIANCE AUDIT")
@@ -245,10 +234,10 @@ def audit():
         for ref_id, title, _ in pre_writer[:5]:
             print(f"      · {ref_id}: {(title or '')[:60]}")
     if no_admitting_search:
-        # A REAL ISSUE, AND A DIFFERENT ONE FROM A MISSING PRIOR. These sources have no
+        # A DIFFERENT THING FROM A MISSING PRIOR. These sources have no
         # search_admissions edge at all, so there is no path from the source back to the
         # search that admitted it -- db.py:646 calls that edge "the only carrier of it".
-        # They are counted below; until 2026-09-18 they were silently sorted into the
+        # They are named here and counted by research_batch_dod R17 (a baseline that may not rise); until 2026-09-18 they were silently sorted into the
         # legacy exemption above because their empty admitted_at sorted before the cutoff.
         print(f"  ⚠ {len(no_admitting_search)} source(s) have NO ADMITTING SEARCH at all "
               f"-- not a missing prior but a missing edge: nothing links them to the "
@@ -282,19 +271,13 @@ def audit():
         for ref_id, title, _ in _backfilled_only[:5]:
             print(f"      · {ref_id}: {(title or '')[:60]}")
 
-    print(f"\n[CHECK 8] Verified citations lacking search_queries_used: {len(verified_no_queries)}")
-    for ref_id, title in verified_no_queries[:5]:
-        print(f"  ⚠ {ref_id}: {(title or '')[:70]}")
-
     # Summary
     total_issues = (len(deficient) + len(unmatched_verified) + 
                     (1 if suspicious_grades else 0) + len(narrative_ci) + 
                     len(topic_evidence_pattern) + len(unlogged_none_found) +
-                    len(verified_no_prior) + len(no_admitting_search) +
-                    len(_backfilled_only) +
-                    len(verified_no_queries))
+                    len(verified_no_prior))
     
-    # EXAMINED: the corpus rows actually queried across checks 1-9, not the
+    # EXAMINED: the corpus rows actually queried across checks 1-7, not the
     # issue counts above (an issue count of 0 is ambiguous between "checked
     # and clean" and "nothing to check" — this disambiguates). Four source
     # tables feed these checks; summing their row counts is unambiguous

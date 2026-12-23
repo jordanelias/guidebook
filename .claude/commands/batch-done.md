@@ -45,15 +45,21 @@ The fourth line groups every writer refusal this batch met (by signature, verb, 
 and prints `NOT RUN` when `scratchpad/CURRENT` does not name an existing `session_YYYY-MM-DD-...` folder** (a
 misspelt name, a branch slug, a folder never made): nothing could have been kept there, so nothing was examined, and
 that is not a pass. The gate does not run until `scratchpad/CURRENT` is fixed as `/session-open` sets it. An existing folder
-with no `refusals.jsonl` is a batch that met none (`EXAMINED: 0`). Not kept: a refusal of a script that takes no
-`--session` (`emit_batch_sql.py`) or whose errors are not routed (`migrate_db.py`, `retrieval_log.py`,
-`page_image.py`, and `full_text.py`'s `NOTHING TO DERIVE` exit, its several-derivable-files exit and its missing-reader exit): read those on the terminal. Every writer refusal this batch met is disposed before the batch is
+with no `refusals.jsonl` is a batch that met none (`EXAMINED: 0`). `emit_batch_sql.py`, `migrate_db.py`, `page_image.py`,
+`full_text.py` and `retrieval_log.py` are kept there too, by what they write to stderr when they fail; those that take no `--session` record under
+`scratchpad/CURRENT`. Every writer refusal this batch met is disposed before the batch is
 done: **retried** (the writer was right; the corrected call succeeded), **parked** (its content waits: file a gap
 with `db.py add-gap`, typed by its subject, and keep the refused argv, which is the replay command), or **waived**
 (with a reason of at least ten characters). Record each with
 `refusal_register.py dispose --session S --id K --as retried|parked|waived [--gap-id G] [--reason R]`, K being the id
 `list` prints. `list` checks every disposition again each time it runs: a parked gap that has since been closed puts
 the refusal back to UNDISPOSED. An undisposed refusal is a batch that is not done.
+
+Problems nothing refused (a tool denied or missing, a check that fails wrongly, a fault the critic finds in a tool) are
+written to `scratchpad/<session>/issues.jsonl` when they are met, and each cell changed by hand to `spot-repairs.jsonl`;
+a retrieval that came back blocked or empty is written to `issues.jsonl` by itself;
+`db.py load-issues --help` gives the shape of both. Load the folder into the register with the batch's other rows:
+`GUIDEBOOK_DB_PATH=<scratch> python3 scripts/db.py load-issues --folder scratchpad/<session> --session <session>`.
 
 The fifth line diffs each source this session stored against its logged payload. Exit 1 means a source is stamped COMPLETE over a field its payload supplies; repair it with `db.py correct-source`.
 

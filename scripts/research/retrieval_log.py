@@ -278,7 +278,7 @@ def fetch(url, session, purpose="", timeout=40, stamp=None, ref_id=None):
     artefact = f"{sha[:16]}{_extension_for(body)}"
     (d / artefact).write_bytes(body)
     with open(d / "manifest.jsonl", "a", encoding="utf-8") as fh:
-        fh.write(json.dumps({
+        fh.write(json.dumps(rec := {
             "retrieved_at": stamp or _now(), "url": url, "purpose": purpose,
             # STRUCTURED ref_id, added 2026-09-13. Every ref_id the manifest carried
             # before this was free text inside `purpose`, so nothing downstream could
@@ -293,6 +293,12 @@ def fetch(url, session, purpose="", timeout=40, stamp=None, ref_id=None):
             # below must still work from the bytes alone.
             "content_type": content_type,
         }, ensure_ascii=False) + "\n")
+    why = _failure_reason(rec) or (None if body.strip() else "an empty body")
+    if why:
+        # Kept in the running session's issues.jsonl, so what the network or a publisher withholds is counted in the
+        # issue register: one status is one problem, whatever host it came from.
+        dbcore_module().record_refusal("scripts/research/retrieval_log.py", ["fetch", url], f"{why} for {url}",
+                                       session=session, issue_key=f"retrieval: {why}")
     if r.returncode != 0 or not body.strip():
         return None
     if status is None or not (200 <= status < 300):
@@ -608,6 +614,10 @@ _TAG = re.compile(r"<[^>]{0,200}>")
 # ---------------------------------------------------------------------------
 
 
+_ASCII_RUN = re.compile(r"[\x00-\x7f]+|[^\x00-\x7f]")
+_ASCII_NOISE = re.compile(r"[^0-9A-Za-z]+")
+
+
 @functools.lru_cache(maxsize=65536)
 def _quote_char(ch):
     """(kind, kept text) of one character for `normalise_quote`. Kind says what a following combining
@@ -674,7 +684,16 @@ def normalise_quote(text):
     """
     s = unicodedata.normalize("NFKD", unicodedata.normalize("NFKC", _TAG.sub(" ", text or "")).lower())
     out, marks, word = [], [], False
-    for ch in s:
+    for ch in _ASCII_RUN.findall(s):
+        if ch.isascii():
+            # A run of ASCII holds no mark, so it is read at once, by the same rule as the characters below (a space
+            # is ignored; anything else closes the marks before it). Most saved text is ASCII, and reading it one
+            # character at a time made each search of the whole log take seconds.
+            if ch.strip(" "):
+                out.extend(sorted(marks))
+                marks, word = [], False
+                out.append(_ASCII_NOISE.sub("", ch))
+            continue
         kind, kept = _quote_char(ch)
         if kind == "mark":
             # Kept only on a letter of a script other than Latin, Greek and Cyrillic (an Indic vowel
@@ -1949,9 +1968,16 @@ def _row_haystacks(row, manifest, session=None):
             continue
         raw = p.read_bytes()
         if raw.lstrip()[:5] == b"%PDF-":
-            # PDF syntax can be ASCII and so "decode"; its text is still compressed
-            # streams. Only a text extraction child reads what the page says.
-            unread.append(f"{m['artefact']} (PDF bytes; no text extraction logged)")
+            # PDF syntax can be ASCII and so "decode"; its text is still compressed streams. Where no extraction of this
+            # file is logged its text layer is read here, by the reader full_text.py uses: full_text.py takes an admitted
+            # source, so a Co-1 PDF, admitted only on the names in its text, could otherwise never be admitted.
+            if any(x.get("derived_from") == m["artefact"] for x in lines):
+                continue
+            pages = (pdf_text_pages(p) or ([],))[0]
+            if any(normalise_quote(t) for t in pages):
+                hays.append((m["artefact"], _presence_haystack("\n".join(pages))))
+            else:
+                unread.append(f"{m['artefact']} (PDF bytes; no text extraction logged, and no text layer read)")
             continue
         text, why = decode_artefact(raw, m.get("content_type"))
         if text is None:
@@ -2486,4 +2512,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    dbcore_module().run_recorded("scripts/research/retrieval_log.py", main)
