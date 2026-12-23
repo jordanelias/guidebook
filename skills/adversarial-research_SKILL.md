@@ -68,24 +68,18 @@ the field.
 List the queries you actually ran. This lets the reviewer audit whether queries were genuinely adversarial.
 
 ### 3. Confidence interval + shift conditions
-```sql
-UPDATE gaps SET 
-    confidence_interval = '60-80%',
-    shift_conditions = 'Drops to X if Y. Rises to Z if W.'
-WHERE gap_id = ?;
+```
+python3 scripts/db.py correct-cell --table gaps --row GAP-NNN --set "confidence_interval=60-80%" \
+    --set "shift_conditions=Drops to X if Y. Rises to Z if W." --reason "..." --session <session>
 ```
 Numerical range, not narrative ("moderate," "strong"). Specify both directions.
 
 ### 4. Named dissenter
-```sql
-UPDATE gaps SET named_dissenter = ? WHERE gap_id = ?;
-```
+`correct-cell --table gaps --row GAP-NNN --set "named_dissenter=..."`
 Specific researcher/paper/institution with contrary or qualifying view. If absent, "NONE FOUND — searched [list queries]". The "NONE FOUND" is honest signal — either consensus is genuine or the search failed.
 
 ### 5. Falsification condition
-```sql
-UPDATE gaps SET falsification_condition = ? WHERE gap_id = ?;
-```
+`correct-cell --table gaps --row GAP-NNN --set "falsification_condition=..."`
 Specific finding that would invalidate the recommendation. Multiple disjunctive conditions OK. Vague conditions ("better evidence") are not acceptable.
 
 ## Standing subjects of every adversarial pass
@@ -327,7 +321,7 @@ If the answer is "speaks to the topic," the gap stays open OR closes with low co
 
 The audit query (scripts/audit/research_protocol_audit.py) flags:
 - CHECK 5: Closed gaps with NONE FOUND dissenter that lack review markers
-- CHECK 2: Verified citations without population_match record (forces "what specifically does this support" question)
+- CHECK 2: Verified citations of tier 1 to 3 without population_match record (forces "what specifically does this support" question)
 - CHECK 3: Population match grade distribution >70% EXACT (real evidence rarely perfectly matches)
 
 ## What this means for application

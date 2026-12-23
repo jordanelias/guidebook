@@ -2748,8 +2748,8 @@ try:
              "AND revoked_at IS NULL LIMIT 1", S)
     if DCAN:
         attempt(revoke, DCAN[0][0], "fixture: capture of a revocation", DR, S)
-    n_moved = q("SELECT COUNT(*) FROM source_value_extractions WHERE parameter_id=?",
-                PCAN)[0][0]
+    n_moved = q("SELECT COUNT(*) FROM source_value_extractions WHERE parameter_id=? AND retired_at IS NULL",
+                PCAN)[0][0]        # a retired figure is history and stays where it was read
     c_m = attempt(merge, PCAN, P["B"], "fixture: capture of a merge of canonical rows", S)
     record("C01b", "merge-parameter re-points every canonical extraction of the folded "
            "parameter", c_m.get("re_pointed", {}).get(

@@ -169,9 +169,7 @@ stages:
       pass''s yield is found via `mined_ref_id` joined to `search_candidates.exec_id`,
       never via this column, from here on.'
     references: 'DR-2026-09-26-recurring-defect-shapes-remediation.md sections 2, 5 and
-      5.2(a); project-shape-audit F-06; evidence-architecture G1 provenance;
-      research_protocol_audit CHECK 8, which reads search_queries_used and is the only
-      committed reader of that still-unreachable column'
+      5.2(a); project-shape-audit F-06; evidence-architecture G1 provenance'
     check: scripts/audit/provenance_artefact_audit.py
   re_entry:
   - id: evidence-from-specification-skim

@@ -38,6 +38,9 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import dbcore                                                      # noqa: E402
+
 MIGRATIONS_DIR = Path(os.environ.get("GUIDEBOOK_MIGRATIONS_DIR",
                                      str(Path(__file__).parent / "migrations")))
 DB_PATH = Path(os.environ.get("GUIDEBOOK_DB_PATH", "data/guidebook.db"))
@@ -590,4 +593,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    dbcore.run_recorded("scripts/migrate_db.py", main)

@@ -19,12 +19,17 @@ measured 2026-09-03, when exactly that happened and the run then reported two wr
 three actions. Re-running converges, so the remedy is to run it again rather than to reason
 about what a half-run left behind.
 
+E-MAIL ADDRESSES ARE MASKED IN THE COPY. The repository is public and a harness transcript holds the owner's address
+(its opening context carries it), so every address is overwritten with asterisks of the same length: --check compares
+sizes, and an equal length keeps it true. A copy made before 2026-12-23 is not rewritten unless its transcript grew.
+
     python3 scripts/preserve_transcripts.py            # copy, print what changed
     python3 scripts/preserve_transcripts.py --check    # report only, exit 1 if stale
 """
 import argparse
 import json
 import os
+import re
 import shutil
 import sys
 from pathlib import Path
@@ -32,6 +37,15 @@ from pathlib import Path
 ROOT = Path(os.environ.get("GUIDEBOOK_TRANSCRIPT_ROOT",
                            Path.home() / ".claude" / "projects"))
 OUT = Path(__file__).resolve().parents[1] / "transcripts"
+
+
+# A JSON escape is read whole first, so that masking an address after a "\\n" never leaves half an escape behind.
+_ESCAPE_OR_ADDRESS = re.compile(rb"(\\(?:u[0-9A-Fa-f]{4}|.))|[\w.+-]+(?:@|%40)(?:[\w-]+\.)+[A-Za-z]{2,}")
+
+
+def masked(raw):
+    """`raw` (the bytes of a transcript) with every e-mail address overwritten, the same number of bytes long."""
+    return _ESCAPE_OR_ADDRESS.sub(lambda m: m.group(1) or b"*" * len(m.group(0)), raw)
 
 
 def _role_of(path):
@@ -158,7 +172,8 @@ def main():
                     stale.append(str(dst))
                     if not args.check:
                         dst.parent.mkdir(parents=True, exist_ok=True)
-                        shutil.copy2(src, dst)
+                        dst.write_bytes(masked(src.read_bytes()))
+                        shutil.copystat(src, dst)
                         written.append(str(dst))
                 if dst.name != "main.jsonl":
                     index.append({"started": _started(src), "role": _role_of(src),

@@ -29,7 +29,7 @@ Co-1-tiered rows is the same defect class as a citation written from memory —
 see workplan/2026-08-20-adversarial-adjudication-a18-aut.md §4.
 """
 
-import sys,json,os,hashlib,datetime,pathlib
+import sys,json,os,re,hashlib,datetime,pathlib
 
 
 def open_session(root, sid=None):
@@ -180,6 +180,9 @@ def append_line(root, sid, rec):
 # 2026-12-15); bioRxiv's search_preprints takes no query and PubMed's other tools are lookups.
 WEB_TOOLS=("WebSearch","WebFetch","mcp__PubMed__search_articles","mcp__Consensus__search",
            "mcp__Scholar_Gateway__semanticSearch")
+# In a cloud session a connector is named by its id, not its service (measured 2026-12-23: a PubMed search left no line
+# and its logged row read as never run). The tool's own name is the same, so it is matched under any id.
+_BY_ID=re.compile(r"mcp__[0-9a-f]{8}-[0-9a-f-]{27}__(\w+)")
 
 
 def web_record(d, ts):
@@ -198,7 +201,8 @@ def web_record(d, ts):
     rather than passing it, so the mismatch is loud on the first real search.
     """
     tool=d.get("tool_name")
-    if tool not in WEB_TOOLS:
+    by_id=_BY_ID.fullmatch(tool or "")
+    if tool not in WEB_TOOLS and not (by_id and by_id.group(1) in {w.split("__")[-1] for w in WEB_TOOLS if "__" in w}):
         return None
     # Not `or {}`: a non-dict tool_input (a string, a list) is truthy, and `.get` on it
     # raised inside the module try, so no line landed at all -- the opposite of the
