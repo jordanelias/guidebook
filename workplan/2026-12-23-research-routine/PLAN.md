@@ -37,7 +37,7 @@ economics topics, records no economic finding, and repairs nothing that exists o
 
 ## 2. The routine
 
-### 2.1 Three kinds of work, in rotation
+### 2.1 Three kinds of work: cover once, then deepen
 
 | Work | One item | Count | What it yields |
 |---|---|---|---|
@@ -45,9 +45,10 @@ economics topics, records no economic finding, and repairs nothing that exists o
 | **Topic** | One topic in one language: lived experience and co-production, reviews, standards evidence, professional guidance, controlled research | 96 × 14 = 1,344 | Sources, new concepts, new parameters |
 | **Parameter** | One parameter in one language and jurisdiction, searched until it stops finding anything new (the rule already built) | 966, growing with each new parameter | A defensible statement that research is exhausted there |
 
-One cycle is: one jurisdiction, then topics in its language or languages, then parameter units that now have words.
+Coverage comes first (owner, 2026-12-23): runs alternate a jurisdiction with topics in its language or languages
+until every jurisdiction and every topic-language item has been done once. Parameter work to exhaustion starts after that.
 The topic count leaves out the 7 economics topics of the 103.
-Jurisdiction work goes first because it needs no earlier find. No kind of work waits for another to be complete.
+Jurisdiction work goes first because it needs no earlier find.
 
 **Order of jurisdictions** (the owner's groups, 2026-12-15): first USA, GBR, AUS, CAN, DEU, NOR, SWE, ISO, EU; then
 FRA, CHE, NLD, DNK, FIN, BEL, IRL, ESP, ITA, PRT; then JPN, SGP, NZL, KOR, CHN; then UN and TWN (their place is a
@@ -172,12 +173,11 @@ eight counted searches at the least. At one unit per run, as in the trials, the 
 Runs must therefore carry many items each, and the pace is set by how often pull requests are merged, since only one
 research pull request is open at a time.
 
-## 8. Decisions for the owner
+## 8. Decided
 
-- **OD-161. Scheduled or started by hand, and who merges?** Recommended: three runs by hand, then scheduled daily, the
-  owner merging each before the next. Consequence: an unmerged run pauses the routine. The alternative, a run merging
-  its own work once checks and critic pass, is faster and removes the one human check before evidence is kept.
-- **OD-171. Cover everything once, or finish one parameter at a time?** Recommended: cover every topic in every
-  language once, deepening in the same rotation. Consequence: broad and shallow early, and no parameter can be called
-  exhausted for a long time. Finishing one at a time gives a few defensible answers sooner and leaves most topics
-  untouched.
+- **OD-161** (owner, 2026-12-23): three runs by hand, then daily. Sessions may be spawned for those runs.
+  `[ASSUMPTION: the owner merges each run's pull request before the next starts — the question of who merges was not answered]`
+- **OD-171** (owner, 2026-12-23): cover everything once first.
+
+The three runs by hand start before steps 1 to 4 are built. What they meet is kept in the session files that the
+register will be loaded from, so nothing is lost by the order.

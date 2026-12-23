@@ -10419,3 +10419,18 @@ This suspends, for economic findings only, the research contract's R12 ("Economi
 CONDITION: any session researching, recording or gating an economic finding.
 ACTION: Do not search for, record or repair economic findings until the owner says otherwise.
 DATE: 2026-12-23 — owner instruction (typed words, quoted above).
+
+## Owner answers 2026-12-23 (third) — three research runs by hand, then daily; cover everything once first (OD-161, OD-171)
+
+Given in session `session_2026-12-23-research-routine-plan` (https://claude.ai/code/session_01Ub36iPZwcXHwLF5MxvSCQS), in answer to OD-161 and OD-171 as `workplan/2026-12-23-research-routine/PLAN.md` put them. Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> "three runs by hand, then daily; cover everything once first. you are allowed to spawn sessions for those runs"
+
+Readings, each the recorder's and unratified:
+- [ASSUMPTION: "cover everything once first" puts every jurisdiction and every topic-by-language item ahead of parameter work to exhaustion.]
+- [ASSUMPTION: who merges was not answered; the owner merges each run's pull request before the next starts.]
+- [ASSUMPTION: "those runs" is the research runs; a session may spawn a session for each. The daily schedule is the owner's to create.]
+
+CONDITION: any session starting, ordering or scheduling a research run.
+ACTION: Three runs started by hand, then daily; cover once before deepening.
+DATE: 2026-12-23 — owner instruction (typed words, quoted above).
