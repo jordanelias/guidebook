@@ -10388,3 +10388,49 @@ OD-170 CHECK: pending
 CONDITION: any session in which a below-floor instance writes a tier, a population-match grade or a term adjudication.
 ACTION: Carry on as in (1) to (4); put nothing to the owner. The hand-offs of runs 1 to 3 are frozen records: their OD-170 line is answered here.
 DATE: 2026-12-16 — delegated resolution, check pending; not an owner statement.
+
+## Owner statement 2026-12-23 — a research routine across jurisdictions and topics, an issue register, and Opus hand fixes
+
+Given in session `session_2026-12-23-research-routine-plan` (https://claude.ai/code/session_01Ub36iPZwcXHwLF5MxvSCQS), as the opening request. Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> "I would like to carefully plan a routine to perform research in a methodical way where we make our way through all the different jurisdictions and slugs/topics. I want us to be carefully logging all issues encountered with machinery into a register for future fixing, and we can file the same issues repeated across different sessions into the same log row with a count of how many times it has occurred and a pointer to the session where it occurred. I want us to enable handfixing errors/issues/blocks using Opus carefully for that part, and I want the in-session solution to be logged and registered in a table with a pointer to the relevant row in issue register. I want the pipeline to be working all directions such that the research can be performed, evidence logged, and everything judged and sorted out for use in future content curation sessions."
+
+Readings, each the recorder's and unratified:
+- [ASSUMPTION: "plan" asks for a plan and builds nothing; it is `workplan/2026-12-23-research-routine/PLAN.md`.]
+- [ASSUMPTION: "errors/issues/blocks" is read within the standing rulings on failed writes (2026-12-02, 2026-12-07), and does not allow writing past a rule correctly enforced.]
+- [ASSUMPTION: "routine" does not by itself answer OD-161 (scheduled or started by hand), which stays open.]
+
+CONDITION: any session planning or running research, meeting a tool failure, or fixing a row by hand.
+ACTION: (1) Log every machinery problem in a register: one row per distinct problem, with each occurrence pointing to its session, the count computed from them. (2) A hand fix is made by an Opus-class instance and logged in a table pointing to the register row. (3) The pipeline is to carry work back as well as forward. Until the register is built, log refusals and hand fixes as the 2026-11-28 and 2026-12-07 entries require.
+DATE: 2026-12-23 — owner instruction (typed words, quoted above).
+
+## Owner statement 2026-12-23 (second) — economic findings are ignored for now
+
+Given in session `session_2026-12-23-research-routine-plan` (https://claude.ai/code/session_01Ub36iPZwcXHwLF5MxvSCQS), while the session was finishing the research-routine plan. Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> "Ignore all economic findings at this time."
+
+Readings, each the recorder's and unratified:
+- [ASSUMPTION: it covers searching the economics topics, recording economic findings, and repairing checks that fail only for want of an economic row; rows already held are left as they are.]
+- [ASSUMPTION: "at this time" makes it a suspension, not a removal; nothing is deleted.]
+
+This suspends, for economic findings only, the research contract's R12 ("Economics -> economics_entries") and the gate rule that enforces it. The contract text and the gate are changed in a tooling pull request, not by this entry.
+
+CONDITION: any session researching, recording or gating an economic finding.
+ACTION: Do not search for, record or repair economic findings until the owner says otherwise.
+DATE: 2026-12-23 — owner instruction (typed words, quoted above).
+
+## Owner answers 2026-12-23 (third) — three research runs by hand, then daily; cover everything once first (OD-161, OD-171)
+
+Given in session `session_2026-12-23-research-routine-plan` (https://claude.ai/code/session_01Ub36iPZwcXHwLF5MxvSCQS), in answer to OD-161 and OD-171 as `workplan/2026-12-23-research-routine/PLAN.md` put them. Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> "three runs by hand, then daily; cover everything once first. you are allowed to spawn sessions for those runs"
+
+Readings, each the recorder's and unratified:
+- [ASSUMPTION: "cover everything once first" puts every jurisdiction and every topic-by-language item ahead of parameter work to exhaustion.]
+- [ASSUMPTION: who merges was not answered; the owner merges each run's pull request before the next starts.]
+- [ASSUMPTION: "those runs" is the research runs; a session may spawn a session for each. The daily schedule is the owner's to create.]
+
+CONDITION: any session starting, ordering or scheduling a research run.
+ACTION: Three runs started by hand, then daily; cover once before deepening.
+DATE: 2026-12-23 — owner instruction (typed words, quoted above).
