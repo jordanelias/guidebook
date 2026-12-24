@@ -56,7 +56,8 @@ The adjudicator and the author are the same class of model; the critic is not. T
 
 ## Problems with the machinery
 
-In the register (`python3 scripts/db.py issues --open`). New: lengths such as "3m30" are read as two numbers (GAP-815), so eleven rows were written with the reading corrected for that call alone; and several cells have no verb
+In the register (`python3 scripts/db.py issues --open`). New: lengths such as "3m30" are read as two numbers (GAP-815), so eleven rows were written with the reading corrected for that call alone. The check on
+translations read them the same way and went red; the English of those rows now says "3 m 30", as the French does, and the check passes (fourth migration). Besides, several cells have no verb
 that corrects them. Every cell changed by hand is in `spot-repairs.jsonl` with its reason, most of them only naming who is restated.
 
 ## Returns to an earlier stage
