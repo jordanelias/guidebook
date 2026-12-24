@@ -1,0 +1,18 @@
+{
+"note": {
+"ref_id": "REF-01176",
+"field": "notes",
+"changed": true,
+"was_chars": 0,
+"now_chars": 169
+},
+"g892": {
+"closed": "GAP-892",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 18:33",
+"resolved_by_session": "session_2026-12-24-research-run-9-topics-sv",
+"resolution_kind": "reason",
+"resolution_ref": "The writer is right: a year is needed to tell sources without DOI apart. An undated source takes the date of the file, and its note says so (REF-01126, REF-01176).",
+"dry_run": false
+}
+}

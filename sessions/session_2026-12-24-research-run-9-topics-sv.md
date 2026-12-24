@@ -33,17 +33,17 @@ No new one. OD-177 to OD-180 are unanswered; the grades of REF-01140, REF-01147,
 
 One critic of another model (adversarial pass 33) read this run's first migration and the repairs that no critic had read: `data_20261224152006` and `data_20261224152022` (run 8), `data_20261224162806` and commit `7480d12` (the repair session). It sustained thirteen objections, found six claims to hold and withheld one for the owner (the grades that wait on OD-177 to OD-180). No figure differed from its source. The gravest: requirements for any listening system had been filed as requirements for hearing loops, and rows of the ADA Standards were marked verified though only their writer had read them. Others: harms in advice notes left out, a device's own noise mixed with the noise of a room, and reasons that said more than the clause.
 
-A further Opus instance, which had written none of the rows, decided each: **nine accepted, four accepted in part, none rejected; all led to repairs.** It read all the rows of the ADA Standards against the text and found no wrong value, unit or clause. It wrote 47 rows, 16 of them in place of the 16 it withdrew. 28 cells were changed by hand by the adjudicator and one by the author, each logged. Its report is `scratchpad/session_2026-12-24-research-run-9-topics-sv/qc-report.md`.
+A further Opus instance, which had written none of the rows, decided each: **nine accepted, four accepted in part, none rejected; all led to repairs.** It read all the rows of the ADA Standards against the text and found no wrong value, unit or clause. It wrote 47 rows, 16 of them in place of the 16 it withdrew. 28 cells were changed by hand by the adjudicator, each logged. The author changed one twice: the year of the door sheet was emptied, which the adjudicator approved, and put back when the database check rejected a source without a year. Its report is `scratchpad/session_2026-12-24-research-run-9-topics-sv/qc-report.md`.
 
 **The earlier repairs** held but for two rows of REF-01173 (2240 and 2241), which claimed to know whose figure they repeat; their origin is untraced again. The critic's pass 32, left open by the repair session, was closed: nothing held it open.
 
-Every English text was read by an instance that had not written it: 40 were corrected before the first migration, and the nine new ones of the adjudication stand. The author, the adjudicator and the reader are the same class of model; the critic is not. **The repairs were not read by a second critic**: the next run's critic takes `data_20261224182439` and `data_20261224182443`.
+Every English text was read by an instance that had not written it: 40 were corrected before the first migration, and the nine new ones of the adjudication stand. The author, the adjudicator and the reader are the same class of model; the critic is not. **The repairs were not read by a second critic**: the next run's critic takes the three migrations of this session after its first.
 
 ## What was not done, and why
 
 - **To read next in Swedish on these topics:** the hard of hearing association's survey of universities (2011) and its advice of 2014 (candidate 551); then "Riv hindren", retrieved, 128 pages (candidate 106).
 - Measures of the ADA Standards that no parameter holds are named in GAP-882. Rows of earlier runs filed as hearing loops though their sources speak of any listening system are in GAP-885, unchanged.
-- The search for the year of the door sheet has no plan on the ledger, so the check of the search log stays red for it. The year was not found and the cell is empty.
+- The search for the year of the door sheet has no plan on the ledger, so the check of the search log stays red for it. The year was not found; the source carries the date of its scan (2018), as REF-01126 does, and its note says that the sheet is older.
 - The check of authors against retrieved records could verify nothing: neither new source has a DOI. Titles, bodies and years were read from the documents.
 - No determination was computed and no page rendered. Economics was not searched or recorded.
 - The last part of the main transcript is not committed: a command that was refused held part of the owner's e-mail address, and the repository is public. The transcripts of the subagents are complete.
@@ -52,7 +52,7 @@ Every English text was read by an instance that had not written it: 40 were corr
 
 ## Problems with the machinery
 
-In the register (`python3 scripts/db.py issues --open`). New: a source without a year cannot be admitted without inventing one; a setting already filled cannot be completed with a condition; the section heading of a row, the note on a mined reference list and the warrant of a parameter's kind cannot be corrected.
+In the register (`python3 scripts/db.py issues --open`). New: a setting already filled cannot be completed with a condition; the section heading of a row, the note on a mined reference list and the warrant of a parameter's kind cannot be corrected.
 
 ## Returns to an earlier stage
 
