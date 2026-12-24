@@ -1,0 +1,145 @@
+[
+{
+"key": "m.s20",
+"row": [
+"20",
+"dB",
+"=",
+"Har det hörselskadade barnet/ungdomen annat hemspråk skall man lägga till 5 dB, alltså upp till 20 dB S/N (Gustafsson 2009).",
+"children with hearing loss who speak another language at home: how much more they need, at the most, than adults with normal hearing",
+"Title: Minska bullret!; 1 Inledning, PDF p. 3",
+"finding"
+],
+"english": "If the child/young person with hearing loss has another home language, 5 dB is to be added, that is up to 20 dB S/N (Gustafsson 2009)."
+},
+{
+"key": "m.low",
+"row": [
+"Ju lägre SNR ju svårare blir det att uppfatta tal",
+null,
+null,
+"Ju lägre SNR ju svårare blir det att uppfatta tal.",
+"speech in noise",
+"Title: Minska bullret!; Bilaga 2 Normer och mätenheter, PDF p. 13",
+"finding"
+],
+"english": "The lower the SNR, the harder it becomes to perceive speech."
+},
+{
+"key": "m.ventok",
+"row": [
+"Det är lägre (= bättre) i alla våra rum",
+null,
+null,
+"Bullret från ventilationen i rummen är lågt. Akustiknormen (ljudklass B) säger att bullret inte får vara högre än 30 dB(A) och 50 dB(C) i utrymmen för undervisning upp till 50 personer. Det är lägre (= bättre) i alla våra rum.",
+"ventilation noise in the three rooms of the clinic; the levels measured are not given",
+"Title: Minska bullret!; Bilaga 2 Normer och mätenheter, PDF p. 12",
+"finding"
+],
+"english": "The noise from the ventilation in the rooms is low. The acoustic standard (sound class B) says that the noise may not be higher than 30 dB(A) and 50 dB(C) in spaces for teaching of up to 50 people. It is lower (= better) in all our rooms."
+},
+{
+"key": "m.follow",
+"row": [
+"Så långt som möjligt skall den nya akustiknormen Svensk standard SS 25268:2007 följas",
+null,
+null,
+"Så långt som möjligt skall den nya akustiknormen Svensk standard SS 25268:2007 följas, se bilaga 2.",
+"rooms used by children with hearing loss; the report's own recommendation",
+"Title: Minska bullret!; 1 Inledning, PDF p. 3",
+"claim"
+],
+"english": "As far as possible the new acoustic standard, Swedish standard SS 25268:2007, is to be followed, see annex 2."
+},
+{
+"key": "m.lamp",
+"row": [
+"Utan solljus men med alla lamporna tända och uppvridna på max blir det 760 lux",
+null,
+null,
+"Utan solljus men med alla lamporna tända och uppvridna på max blir det 760 lux",
+"small children's room, meter towards the table; 33 lux with the lamps dimmed to the least",
+"Title: Minska bullret!; 4.10 Ljus, PDF p. 9",
+"finding"
+],
+"english": "Without sunlight but with all the lamps lit and turned up to the maximum it becomes 760 lux"
+},
+{
+"key": "h.noneed",
+"row": [
+"behövs inget utrymme runt dörren för att personer som använder rullstol ska kunna nå dörrhandtaget eller vända för att stänga dörren",
+null,
+null,
+"Vid dörrar med dörröppnare/dörrstängare behövs inget utrymme runt dörren för att personer som använder rullstol ska kunna nå dörrhandtaget eller vända för att stänga dörren. Ett utrymme för att vända kan ändå behövas.",
+"door with an opener or closer; room to turn can still be needed",
+"Title: Tillgängliga dörrar; Ytan som behövs för att STÄNGA dörren, p. 4",
+"finding"
+],
+"english": "At doors with a door opener/door closer no space is needed around the door for people who use a wheelchair to be able to reach the door handle or turn to close the door. A space to turn can still be needed."
+},
+{
+"key": "h.handle",
+"row": [
+"Dörrens handtag ska kunna nås från en rullstol",
+null,
+null,
+"Dörrens handtag ska kunna nås från en rullstol.",
+"door handle",
+"Title: Tillgängliga dörrar; Ytan som behövs för att ÖPPNA dörren, p. 3",
+"claim"
+],
+"english": "The handle of the door shall be reachable from a wheelchair."
+},
+{
+"key": "h.lobby",
+"row": [
+"Kan vara problem i små avgränsade utrymmen",
+null,
+null,
+"(Kan vara problem i små avgränsade utrymmen, till exempel förrum till toalett, vilplan och framför hiss med slagdörr.)",
+"opening a hinged door with a wheelchair standing clear of its swing, in a lobby before a toilet, on a landing or before a lift with a hinged door",
+"Title: Tillgängliga dörrar; Ytan som behövs för att ÖPPNA dörren, p. 3",
+"finding"
+],
+"english": "(Can be a problem in small confined spaces, for example a lobby to a toilet, a landing and in front of a lift with a hinged door.)"
+},
+{
+"key": "h.trade",
+"row": [
+"det kompenseras genom att dörröppningen görs bredare",
+null,
+null,
+"Om ytan framför dörren är liten (till exempel i en befintlig byggnad eller på grund av inredningen i rummet) kan det kompenseras genom att dörröppningen görs bredare.",
+"door with little floor before it, in an existing building or a furnished room",
+"Title: Tillgängliga dörrar; Ytan som behövs för att PASSERA dörren, p. 4",
+"claim"
+],
+"english": "If the area in front of the door is small (for example in an existing building or because of the furnishing of the room) this can be compensated for by making the door opening wider."
+},
+{
+"key": "h.b7",
+"row": [
+"0.7",
+"m",
+">=",
+"Bild 7: min 0,7 helst 1,0",
+"control of a door opener on the wall beside the door, from the opening; preferably 1.0 m",
+"Title: Tillgängliga dörrar; Ytan som behövs vid ett MANÖVERDON, p. 5",
+"claim"
+],
+"english": "Figure 7: at least 0.7 preferably 1.0"
+},
+{
+"key": "h.open90",
+"row": [
+"inte placeras alltför nära hörnet så att handtaget hindrar dörren",
+null,
+null,
+"90 grader. Den får därför inte placeras alltför nära hörnet så att handtaget hindrar dörren",
+"entrance door beside a corner; it is to open at least 90 degrees",
+"Title: Tillgängliga dörrar; Ytan som behövs vid exempelvis entredörrar, p. 6",
+"claim"
+],
+"english": "90 degrees. It may therefore not be placed too near the corner so that the handle hinders the door"
+}
+]

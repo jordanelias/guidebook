@@ -1,0 +1,82 @@
+{
+"s1": {
+"exec_id": 492,
+"slug": "accessible-circulation-geometry",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-9-topics-sv/65300b2c986b0c0c.json"
+},
+"s2": {
+"exec_id": 493,
+"slug": "accessible-circulation-geometry",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-9-topics-sv/80988752b710a68f.json"
+},
+"s3": {
+"exec_id": 494,
+"slug": "accessible-circulation-geometry",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-9-topics-sv/d726bec58b6e800f.json"
+},
+"s4": {
+"exec_id": 495,
+"slug": "accessible-circulation-geometry",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-9-topics-sv/73c55a790311fa6f.json"
+},
+"s5": {
+"exec_id": 496,
+"slug": "acoustics-speech-intelligibility-disability",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-9-topics-sv/c9c4e0b6c77aff02.json"
+},
+"s6": {
+"exec_id": 497,
+"slug": "acoustics-speech-intelligibility-disability",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-9-topics-sv/93e7a91134fb1052.json"
+},
+"s7": {
+"exec_id": 498,
+"slug": "acoustics-speech-intelligibility-disability",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-9-topics-sv/8a64a28f91ab2cb1.json"
+},
+"s8": {
+"exec_id": 499,
+"slug": "acoustics-speech-intelligibility-disability",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-9-topics-sv/77c2787b82d2b077.json"
+}
+}

@@ -1,0 +1,135 @@
+{
+"h.lift90": {
+"s": "automatic sliding door of a lift"
+},
+"h.lift80": {
+"s": "existing door of a lift; accepted"
+},
+"h.liftbbr": {
+"s": "door of a lift; the building rules as the sheet gives them"
+},
+"h.liftstd": {
+"s": "door of a lift; the lift standard as the sheet gives it"
+},
+"h.liftrec": {
+"s": "door of a lift with a car of 1.1 by 1.4 m; recommendation of the lift standard as the sheet gives it"
+},
+"h.pairh": {
+"s": "double door; the reason one leaf alone must give 80 cm"
+},
+"h.pairo": {
+"s": "existing double door in which neither leaf alone gives a clear passage of 80 cm"
+},
+"h.niche": {
+"s": "door whose handle people with limited reach are to be able to reach"
+},
+"h.b5a": {
+"s": "hinged door opening towards the wheelchair; width beside the clear opening on the handle side, wheelchair along the wall, the free floor 1.3 m deep; for a wheelchair of 0.7 by 1.3 m clear of the door's swing; example"
+},
+"h.b5b": {
+"s": "hinged door opening towards the wheelchair; depth of the free floor out from the wall, which reaches 1.2 m beside the clear opening on the handle side; for a wheelchair of 0.7 by 1.3 m clear of the door's swing; example"
+},
+"h.b5c": {
+"s": "hinged door opening towards the wheelchair; width beside the clear opening on the handle side, wheelchair along the wall, the free floor 1.5 m deep; for a wheelchair of 0.7 by 1.3 m clear of the door's swing; example"
+},
+"h.b5d": {
+"s": "hinged door opening towards the wheelchair; depth of the free floor out from the wall, which reaches 1.0 m beside the clear opening on the handle side; for a wheelchair of 0.7 by 1.3 m clear of the door's swing; example"
+},
+"h.b5e": {
+"s": "hinged door opening towards the wheelchair; width beside the clear opening on the handle side, wheelchair at right angles to the wall, the free floor 1.7 m deep; for a wheelchair of 0.7 by 1.3 m clear of the door's swing; example"
+},
+"h.b5f": {
+"s": "hinged door opening towards the wheelchair; depth of the free floor out from the wall, which reaches 0.7 m beside the clear opening on the handle side; for a wheelchair of 0.7 by 1.3 m clear of the door's swing; example"
+},
+"h.noback": {
+"s": "in front of a locked door that has a door opener or closer; above all entrance doors and doors to toilets for people with impaired mobility"
+},
+"h.depends": {
+"e": "It is therefore not possible to say anything general about what area is needed.",
+"s": "free area in front of, for example, an entrance door; it depends on the direction of approach, the kind of door, whether it opens automatically and where the opener's control then sits, and whether there are other controls by the door"
+},
+"h.b8a": {
+"s": "in front of an entrance door, hinged and opened automatically by a control on the wall beside it, swinging out over the area, reached from the side; width along the wall, the depth being 1.5 m; example, the size changes with where the control sits"
+},
+"h.b8b": {
+"s": "in front of an entrance door, hinged and opened automatically by a control on the wall beside it, swinging out over the area, reached from the side; depth, the width being about 2.4 m; example, the size changes with where the control sits"
+},
+"h.b8c": {
+"s": "in front of an entrance door, hinged and opened automatically by a control at the side of the area, 1.0 m from the door's swing, the door swinging out over the area, reached from the front; width and depth, each; example, the size changes with where the control sits"
+},
+"m.s6": {
+"s": "adults with normal hearing: what they need; annex 2 adds that it is to have the energy to listen for a longer time with good understanding, and to memorise wholly or partly unknown speech"
+},
+"m.loopk": {
+"e": "The advantages of loops of this type, compared with ordinary loops, are first that the magnetic crosstalk between the rooms becomes low and second that the loop field is not so sensitive to direction.",
+"s": "hearing loops of the uncorrelated type, in several rooms of the clinic"
+},
+"m.long": {
+"s": "the clinic's large conference room and the rooms meant for group activities for children of preschool age, found soon after moving in to the renovated premises"
+},
+"m.pot1": {
+"s": "wooden pot with plastic and wooden utensils, by the picture caption with a piece of camping mat in the bottom, measured 50 cm away; what was done with it is not said; dB(A)"
+},
+"m.pot0": {
+"s": "ceramic pot with metal cutlery, measured 50 cm away; what was done with it is not said; dB(A)"
+},
+"m.cup0": {
+"s": "kitchen cupboard door without damping strip, measured 50 cm away; what was done with the door is not said; dB(A)"
+},
+"m.cup1": {
+"s": "kitchen cupboard door with damping strip, measured 50 cm away; what was done with the door is not said; dB(A)"
+},
+"m.floor": {
+"e": "This means that from the point of view of noise one should have as much soft \"damping matting\" as possible.",
+"s": "floor; above all where children play with hard materials; for noise only"
+},
+"m.floor2": {
+"s": "floor; rubber and foam-backed coverings beside a soft mat, for damping; no measurement is given"
+},
+"m.cheap": {
+"s": "sound environment in general; stated as a hope of the authors, not as a result"
+},
+"m.notopt": {
+"s": "room built to sound class C or better, class C being the least that meets the building rules; the standard as the report quotes it"
+},
+"m.m125": {
+"s": "large children's room of the clinic; the table the report cites for the too long reverberation at low frequencies that the curtains and wall absorbers were bought to remedy; date of measuring not stated; octave band 125 Hz, T20"
+},
+"m.m250": {
+"s": "large children's room of the clinic; the table the report cites for the too long reverberation at low frequencies that the curtains and wall absorbers were bought to remedy; date of measuring not stated; octave band 250 Hz, T20"
+},
+"m.m500": {
+"s": "large children's room of the clinic; the table the report cites for the too long reverberation at low frequencies that the curtains and wall absorbers were bought to remedy; date of measuring not stated; octave band 500 Hz, T20"
+},
+"m.m1000": {
+"s": "large children's room of the clinic; the table the report cites for the too long reverberation at low frequencies that the curtains and wall absorbers were bought to remedy; date of measuring not stated; octave band 1000 Hz, T20"
+},
+"m.m2000": {
+"s": "large children's room of the clinic; the table the report cites for the too long reverberation at low frequencies that the curtains and wall absorbers were bought to remedy; date of measuring not stated; octave band 2000 Hz, T20"
+},
+"m.m4000": {
+"s": "large children's room of the clinic; the table the report cites for the too long reverberation at low frequencies that the curtains and wall absorbers were bought to remedy; date of measuring not stated; octave band 4000 Hz, T20"
+},
+"m.vent": {
+"s": "teaching rooms for up to 50 people, sound class B, noise from ventilation, dB(A); the standard as the report gives it"
+},
+"m.ventc": {
+"s": "teaching rooms for up to 50 people, sound class B, noise from ventilation, dB(C); the standard as the report gives it"
+},
+"m.field": {
+"s": "strength of the interfering magnetic field in a room where a hearing loop or other hearing equipment is to be used; the standard as the report gives it"
+},
+"m.half": {
+"s": "gain in signal-to-noise ratio when the speaker goes nearer to the child with hearing loss; the report then says that going from 8 m to 1 m would in theory gain 18 dB"
+},
+"m.ventok": {
+"s": "ventilation noise in the clinic's rooms; the levels measured are not given"
+},
+"h.trade": {
+"v": "kan det kompenseras genom att dörröppningen görs bredare",
+"s": "turning and passing through a door with a wheelchair where the floor before it is small, for example in an existing building or because of the room's furnishing"
+},
+"h.b7": {
+"s": "control of an opener for a hinged door, on the wall beside the door, on the side the door swings towards; from the edge of the opening; preferably 1.0 m"
+}
+}
