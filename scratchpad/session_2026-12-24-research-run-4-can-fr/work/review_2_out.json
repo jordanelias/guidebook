@@ -1,0 +1,16 @@
+{
+ "read": 95,
+ "corrections": [
+  {
+   "translation_id": 1258,
+   "corrected_english": "Avoid coverings that can create confusion, such as floor coverings and wallpapers with large patterns, paintwork overloaded with colours, etc.",
+   "reason": "'peintures' is listed among surface coverings (revêtements): paint finishes, not pictures"
+  },
+  {
+   "translation_id": 1256,
+   "corrected_english": "Fluorescent lighting (fluorescent tubes) is recommended for general lighting: - the \"daylight\" and \"cool white\" types are suggested; - fluorescent lighting must always be covered by a diffuser.",
+   "reason": "'néon' is the everyday French word for a fluorescent tube; English 'neon' names a different lamp"
+  }
+ ],
+ "setting_problems": []
+}

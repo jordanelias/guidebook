@@ -1,0 +1,74 @@
+{
+ "537": {
+  "disposition": "REPAIRED",
+  "reason": "The ten heights were withdrawn and written again under visual character height (parameter 15), extractions 1252 to 1261; observation 426 was judged again to name that term, and its French phrase was moved there as a broader phrase. The two rows for characters read by sight and touch (1192, 1204) and the tactile range (1220) are right where they are."
+ },
+ "538": {
+  "disposition": "REPAIRED",
+  "reason": "The seven rows that held several amounts of light were withdrawn and written again, one value to a row (38 rows), with the lighting society's amounts apart from the source's own and the stair and lift lines of the table added. Light stays declined as a parameter only because its kind of quantity needs the owner's entry; GAP-447 says so."
+ },
+ "540": {
+  "disposition": "REPAIRED",
+  "reason": "The six rows on fittings were written again with a setting that says they come from a list of what the therapist's part generally includes, with no criterion and no ground given; the row on colour contrast was withdrawn, since the sentence only says that therapists inform clients. The type stays Co-2: the tier table names this association, and the other type open to it (a professional body's guidance) has the same tier."
+ },
+ "541": {
+  "disposition": "REPAIRED",
+  "reason": "The grade is now PARTIAL, for the reasons the critic gives, all of which the report's own tables and method section show."
+ },
+ "542": {
+  "disposition": "REPAIRED",
+  "reason": "The note was reworded and GAP-778 corrected. The critic is right that the limits paragraph does not name these groups, but the report does say elsewhere (p. 29) that no participant lives in a group setting; only the part on intellectual disability was the recorder's reading, and it is now marked as that."
+ },
+ "543": {
+  "disposition": "REPAIRED",
+  "reason": "The three rows were written again with the harm mark and what falls short (extractions 1265, 1266, 1267), and the introduction's sentence that the Quebec code is not sufficient has a row (1268). Five of the added rows from REF-01140 carry the mark too."
+ },
+ "544": {
+  "disposition": "REPAIRED",
+  "reason": "Both rows were withdrawn and written again with the harm mark: the danger of tipping (1269) and the helpers' strength (1270)."
+ },
+ "545": {
+  "disposition": "REPAIRED",
+  "reason": "The direction of corridor width was unset by hand, as run 3 did for four parameters with the same kind of rationale, and the connection that leaned on it was filed again without it. Parameters 3 and 12 were left: the skill keeps directions set before the rule as history, and whether they are backfilled is an open question to the owner."
+ },
+ "547": {
+  "disposition": "REPAIRED",
+  "reason": "Twenty-two forms were retyped (18 broader, 4 narrower), the critic's fourteen among them. Not followed for 'barrier-free path of travel' and 'accessible route': a barrier-free route is a kind of route, so NARROWER is the right type."
+ },
+ "548": {
+  "disposition": "REPAIRED",
+  "reason": "The two index lookups were made again and saved, and the row now says what was seen: an automated request refused by the publisher, two indexes that list the article as closed, and an archived copy that the run was not permitted to fetch. The mark stays, because the text could not be had; GAP-794 stays open for it."
+ },
+ "549": {
+  "disposition": "REPAIRED",
+  "reason": "The source was read whole again and 100 rows were added for statements on held terms and parameters, the critic's list among them; the four missed phrases were observed: three became terms and one names a term already held. 17 statements on homes in REF-01140 that had no row were added as well."
+ },
+ "550": {
+  "disposition": "REPAIRED",
+  "reason": "Extraction 1126 is now at least 1200 mm, as the drawing on the same page prints, and 1187 is approximately 1070 mm."
+ },
+ "554": {
+  "disposition": "REPAIRED",
+  "reason": "The publisher of REF-01140 was emptied by hand and the office is named as funder in the reason for its grade. For REF-01133 and REF-01134 the field was left: the federal office put both reports out on its own site, and their grade does not turn on it."
+ },
+ "556": {
+  "disposition": "REPAIRED",
+  "reason": "The six links to wheelchair users were withdrawn from the two rows; they stay filed as the clear height and width under a fitting, which is what they measure. The horizontal bars at 680 mm have a row of their own."
+ },
+ "557": {
+  "disposition": "REPAIRED",
+  "reason": "The search for REF-01141 was made and logged, the answer for REF-01139 was fetched again with the source's id and linked, and the notes now say that a phrase search is not a search of citing works; the count of 26 references was corrected to 24."
+ },
+ "559": {
+  "disposition": "PROVISIONAL-DISPUTED",
+  "reason": "The order of the times is as the critic says, and no row is wrong because of it: the searches were logged before the sources were admitted, and each candidate points at its search. The times are the record of what happened and are not changed. The next run should stage a source before admitting it."
+ },
+ "560": {
+  "disposition": "PROVISIONAL-DISPUTED",
+  "reason": "The words are the title printed at the head of every sheet, and the place of a figure under title, sheet, section and page is one place, given from the outside in. The rule that a group named in a heading must be found in that cell asks for exactly this. GAP-783 was closed as a right refusal."
+ },
+ "562": {
+  "disposition": "PROVISIONAL-DISPUTED",
+  "reason": "All four corrections stand in the database (extractions 1014, 1015, 1037, 1057). Only the brief given to the critic named the wrong migration; no row or file is to be changed."
+ }
+}

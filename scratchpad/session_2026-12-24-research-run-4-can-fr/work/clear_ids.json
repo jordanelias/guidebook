@@ -1,0 +1,112 @@
+{
+"adj64": {
+"adjudication_id": 412,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"adj66": {
+"adjudication_id": 413,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"adj69": {
+"adjudication_id": 414,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"adj67": {
+"adjudication_id": 415,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"al67": {
+"term_id": "TERM-001",
+"alias": "stigning",
+"language": "no",
+"route": "observation",
+"form_id": 2586,
+"alias_type": "BROADER",
+"jurisdiction": "NOR",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"adj68": {
+"adjudication_id": 416,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"al68": {
+"term_id": "TERM-048",
+"alias": "barrier-free path of travel",
+"language": "en",
+"route": "observation",
+"form_id": 2587,
+"alias_type": "NARROWER",
+"jurisdiction": "CAN",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"adj71": {
+"adjudication_id": 417,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"al71": {
+"term_id": "TERM-048",
+"alias": "accessible route",
+"language": "en",
+"route": "observation",
+"form_id": 987,
+"promoted": true,
+"alias_type_kept": "NARROWER",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"adj72": {
+"adjudication_id": 418,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"adj74": {
+"adjudication_id": 419,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"cell1021": {
+"table": "term_aliases",
+"form_id": 1021,
+"was": {
+"alias_type": "TRANSLATION"
+},
+"now": {
+"alias_type": "SYNONYM"
+},
+"dry_run": false
+},
+"al74": {
+"term_id": "TERM-048",
+"alias": "kulkuväylä",
+"language": "fi",
+"route": "observation",
+"form_id": 1021,
+"promoted": true,
+"alias_type_kept": "SYNONYM",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"block570": {
+"ref_id": "REF-00570",
+"field": "processing_blocked_reason",
+"changed": true,
+"was_chars": 0,
+"now_chars": 9
+}
+}

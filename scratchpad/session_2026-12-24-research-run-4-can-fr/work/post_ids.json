@@ -1,0 +1,479 @@
+{
+"ls REF-01139 visual-impairment-built-environment": {
+"ref_id": "REF-01139",
+"slug": "visual-impairment-built-environment",
+"local_ref_id": "7",
+"slug_status": "ACTIVE",
+"action": "backfilled",
+"relevance_note": "Criteria for routes, doors, stairs, lifts, signs, light and contrast inside public buildings, for blind and partially sighted people.",
+"dry_run": false
+},
+"ls REF-01139 luminance-contrast-lrv-evidence-base": {
+"ref_id": "REF-01139",
+"slug": "luminance-contrast-lrv-evidence-base",
+"local_ref_id": "9",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Asks for a contrast of at least 70 percent between surfaces and says how it calculates it.",
+"dry_run": false
+},
+"ls REF-01139 fall-risk-flooring-handrail-design": {
+"ref_id": "REF-01139",
+"slug": "fall-risk-flooring-handrail-design",
+"local_ref_id": "1",
+"slug_status": "STUB",
+"action": "inserted",
+"relevance_note": "Dimensions of steps, nosings, handrails and warning surfaces at stairs.",
+"dry_run": false
+},
+"ls REF-01140 ndv-aut-built-environment-quantified-thresholds": {
+"ref_id": "REF-01140",
+"slug": "ndv-aut-built-environment-quantified-thresholds",
+"local_ref_id": "1",
+"slug_status": "ACTIVE",
+"action": "backfilled",
+"relevance_note": "What 42 autistic adults say of sound, light, smell, temperature and order at home; no threshold.",
+"dry_run": false
+},
+"ls REF-01140 stimulus-density-control-turn-it-down": {
+"ref_id": "REF-01140",
+"slug": "stimulus-density-control-turn-it-down",
+"local_ref_id": "1",
+"slug_status": "STUB",
+"action": "inserted",
+"relevance_note": "Dimmers, thermostats and rooms to withdraw to, as asked for by autistic adults.",
+"dry_run": false
+},
+"ls REF-01141 ot-cpg-built-environment": {
+"ref_id": "REF-01141",
+"slug": "ot-cpg-built-environment",
+"local_ref_id": "1",
+"slug_status": "ACTIVE",
+"action": "backfilled",
+"relevance_note": "What occupational therapists recommend when they adapt a home.",
+"dry_run": false
+},
+"ls REF-01141 ot-built-environment-interface": {
+"ref_id": "REF-01141",
+"slug": "ot-built-environment-interface",
+"local_ref_id": "1",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "The part of the occupational therapist in changing a home.",
+"dry_run": false
+},
+"ti REF-01139": {
+"translation_id": 1267,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"ti REF-01140": {
+"translation_id": 1268,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"ti REF-01141": {
+"translation_id": 1269,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"con1": {
+"con_id": "CON-0016",
+"dry_run": false
+},
+"con2": {
+"con_id": "CON-0017",
+"dry_run": false
+},
+"mAb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mAf": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mBb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mBf": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mCb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mCf": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"l1": {
+"ref_id": "REF-01142",
+"dry_run": false
+},
+"l2": {
+"ref_id": "REF-01143",
+"dry_run": false
+},
+"l3": {
+"ref_id": "REF-01144",
+"dry_run": false
+},
+"l4": {
+"ref_id": "REF-01145",
+"dry_run": false
+},
+"l5": {
+"ref_id": "REF-01146",
+"dry_run": false
+},
+"g1": {
+"gap_id": "GAP-775",
+"dry_run": false
+},
+"g404": {
+"gap_id": "GAP-404",
+"appended": true,
+"status": "OPEN",
+"chars": 3129
+},
+"g447": {
+"gap_id": "GAP-447",
+"appended": true,
+"status": "OPEN",
+"chars": 2609
+},
+"g4": {
+"gap_id": "GAP-776",
+"dry_run": false
+},
+"g5": {
+"gap_id": "GAP-777",
+"dry_run": false
+},
+"g6": {
+"gap_id": "GAP-778",
+"dry_run": false
+},
+"close GAP-684": {
+"closed": "GAP-684",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 07:36",
+"resolved_by_session": "session_2026-12-24-research-run-4-can-fr",
+"resolution_kind": "reason",
+"resolution_ref": "Tried again after the merge of #298: 'Steigung < 6 % und Breite > 90 cm ist gut' now keeps both figures when normalised. Commit 807ca62.",
+"dry_run": false
+},
+"close GAP-751": {
+"closed": "GAP-751",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 07:36",
+"resolved_by_session": "session_2026-12-24-research-run-4-can-fr",
+"resolution_kind": "reason",
+"resolution_ref": "After the merge of #298 a finding withheld for the owner takes OWNER-RULED; tried on a throwaway copy, where every other disposition is still refused. Commit 807ca62.",
+"dry_run": false
+},
+"close GAP-768": {
+"closed": "GAP-768",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 07:36",
+"resolved_by_session": "session_2026-12-24-research-run-4-can-fr",
+"resolution_kind": "reason",
+"resolution_ref": "After the merge of #298 the queue counts for a country only the searches of the session that began it and later ones under the standards topic; read in next_run and covered by scripts/tests/test_saturation.py, which passes. Commit 807ca62.",
+"dry_run": false
+},
+"close GAP-769": {
+"closed": "GAP-769",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 07:36",
+"resolved_by_session": "session_2026-12-24-research-run-4-can-fr",
+"resolution_kind": "reason",
+"resolution_ref": "After the merge of #298 two short messages of two tools ('HTTP 403', 'HTTP 500') were filed as two rows on a throwaway copy. Commit 807ca62.",
+"dry_run": false
+},
+"close GAP-770": {
+"closed": "GAP-770",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 07:36",
+"resolved_by_session": "session_2026-12-24-research-run-4-can-fr",
+"resolution_kind": "reason",
+"resolution_ref": "After the merge of #298 issues --open lists GAP-478, closed as fixed and met again since. Commit 807ca62.",
+"dry_run": false
+},
+"close GAP-772": {
+"closed": "GAP-772",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 07:36",
+"resolved_by_session": "session_2026-12-24-research-run-4-can-fr",
+"resolution_kind": "reason",
+"resolution_ref": "After the merge of #298 amend-source, retyping a source to grey, answers with what is still owed (grey_reason, grey_flag); tried without writing. Commit 807ca62.",
+"dry_run": false
+},
+"close GAP-773": {
+"closed": "GAP-773",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 07:36",
+"resolved_by_session": "session_2026-12-24-research-run-4-can-fr",
+"resolution_kind": "reason",
+"resolution_ref": "After the merge of #298 correct-cell refuses a merged topic and names the one that stands; tried without writing. Commit 807ca62.",
+"dry_run": false
+},
+"close GAP-774": {
+"closed": "GAP-774",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 07:36",
+"resolved_by_session": "session_2026-12-24-research-run-4-can-fr",
+"resolution_kind": "reason",
+"resolution_ref": "After the merge of #298 next-run lists the leads without a topic (leads_without_topic). Commit 807ca62.",
+"dry_run": false
+},
+"n0": {
+"candidate_id": "452",
+"dry_run": false
+},
+"n1": {
+"candidate_id": "453",
+"dry_run": false
+},
+"n2": {
+"candidate_id": "454",
+"dry_run": false
+},
+"n3": {
+"candidate_id": "455",
+"dry_run": false
+},
+"n4": {
+"candidate_id": "456",
+"dry_run": false
+},
+"n5": {
+"candidate_id": "457",
+"dry_run": false
+},
+"n6": {
+"candidate_id": "458",
+"dry_run": false
+},
+"n7": {
+"candidate_id": "459",
+"dry_run": false
+},
+"n8": {
+"candidate_id": "460",
+"dry_run": false
+},
+"n9": {
+"candidate_id": "461",
+"dry_run": false
+},
+"n10": {
+"candidate_id": "462",
+"dry_run": false
+},
+"n11": {
+"candidate_id": "463",
+"dry_run": false
+},
+"n12": {
+"candidate_id": "464",
+"dry_run": false
+},
+"n13": {
+"candidate_id": "465",
+"dry_run": false
+},
+"n14": {
+"candidate_id": "466",
+"dry_run": false
+},
+"n15": {
+"candidate_id": "467",
+"dry_run": false
+},
+"n16": {
+"candidate_id": "468",
+"dry_run": false
+},
+"n17": {
+"candidate_id": "469",
+"dry_run": false
+},
+"n18": {
+"candidate_id": "470",
+"dry_run": false
+},
+"n19": {
+"candidate_id": "471",
+"dry_run": false
+},
+"n20": {
+"candidate_id": "472",
+"dry_run": false
+},
+"n21": {
+"candidate_id": "473",
+"dry_run": false
+},
+"n22": {
+"candidate_id": "474",
+"dry_run": false
+},
+"n23": {
+"candidate_id": "475",
+"dry_run": false
+},
+"n24": {
+"candidate_id": "476",
+"dry_run": false
+},
+"n25": {
+"candidate_id": "477",
+"dry_run": false
+},
+"n26": {
+"candidate_id": "478",
+"dry_run": false
+},
+"n27": {
+"candidate_id": "479",
+"dry_run": false
+},
+"n28": {
+"candidate_id": "480",
+"dry_run": false
+},
+"fB": {
+"exec_id": 444,
+"slug": null,
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false
+},
+"g2": {
+"gap_id": "GAP-779",
+"dry_run": false
+},
+"g3": {
+"gap_id": "GAP-780",
+"dry_run": false
+},
+"cA": {
+"candidate_id": "481",
+"dry_run": false
+},
+"cA.r": {
+"candidate_id": 481,
+"was": "ADMITTED",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01139",
+"suggested_slug": "visual-impairment-built-environment"
+},
+"cA.l": {
+"exec_id": 432,
+"ref_id": "REF-01139",
+"changed": true,
+"edge_added": true,
+"candidates": [
+481
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"cB": {
+"candidate_id": "482",
+"dry_run": false
+},
+"cB.r": {
+"candidate_id": 482,
+"was": "ADMITTED",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01140",
+"suggested_slug": "ndv-aut-built-environment-quantified-thresholds"
+},
+"cB.l": {
+"exec_id": 434,
+"ref_id": "REF-01140",
+"changed": true,
+"edge_added": true,
+"candidates": [
+482
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"cC": {
+"candidate_id": "483",
+"dry_run": false
+},
+"cC.r": {
+"candidate_id": 483,
+"was": "ADMITTED",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01141",
+"suggested_slug": "ot-cpg-built-environment"
+},
+"cC.l": {
+"exec_id": 436,
+"ref_id": "REF-01141",
+"changed": true,
+"edge_added": true,
+"candidates": [
+483
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"ls REF-01139 accessible-circulation-geometry": {
+"ref_id": "REF-01139",
+"slug": "accessible-circulation-geometry",
+"local_ref_id": "CAN-01",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Widths of routes and doors, headroom, and how far objects may stand out.",
+"dry_run": false
+},
+"con3": {
+"con_id": "CON-0018",
+"dry_run": false
+},
+"fA": {
+"exec_id": 445,
+"slug": null,
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 0,
+"dry_run": false
+},
+"decl048": {
+"term_id": "TERM-048",
+"canonical_en": "circulation route",
+"declined": true,
+"reason": "An element, not a quantity: its width, slope, headroom and the objects beside it are parameters of their own (corridor width, path slope, headroom clearance, protrusion of an object into a route).",
+"created_by_session": "session_2026-12-24-research-run-4-can-fr",
+"dry_run": false
+}
+}

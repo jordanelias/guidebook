@@ -1,0 +1,2047 @@
+{
+"zone.obs": {
+"observation_id": 412,
+"created": true,
+"verbatim": "scoped"
+},
+"zone.adj": {
+"adjudication_id": 420,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"zone.alias": {
+"term_id": "TERM-048",
+"alias": "zone de déplacement",
+"language": "fr",
+"route": "observation",
+"form_id": 2588,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"chemin.obs": {
+"observation_id": 413,
+"created": true,
+"verbatim": "scoped"
+},
+"chemin.adj": {
+"adjudication_id": 421,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"chemin.alias": {
+"term_id": "TERM-048",
+"alias": "chemin d’accès",
+"language": "fr",
+"route": "observation",
+"form_id": 2589,
+"alias_type": "NARROWER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"larg.obs": {
+"observation_id": 414,
+"created": true,
+"verbatim": "scoped"
+},
+"larg.adj": {
+"adjudication_id": 422,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"larg.alias": {
+"term_id": "TERM-002",
+"alias": "largeur libre",
+"language": "fr",
+"route": "observation",
+"form_id": 2590,
+"alias_type": "BROADER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"pente.obs": {
+"observation_id": 415,
+"created": true,
+"verbatim": "scoped"
+},
+"pente.adj": {
+"adjudication_id": 423,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"pente.alias": {
+"term_id": "TERM-199",
+"alias": "pente",
+"language": "fr",
+"route": "observation",
+"form_id": 2591,
+"alias_type": "BROADER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"seuil.obs": {
+"observation_id": 416,
+"created": true,
+"verbatim": "scoped"
+},
+"seuil.adj": {
+"adjudication_id": 424,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"seuil.alias": {
+"term_id": "TERM-107",
+"alias": "seuil",
+"language": "fr",
+"route": "observation",
+"form_id": 2592,
+"alias_type": "BROADER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"force.obs": {
+"observation_id": 417,
+"created": true,
+"verbatim": "scoped"
+},
+"force.adj": {
+"adjudication_id": 425,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"force.alias": {
+"term_id": "TERM-005",
+"alias": "force",
+"language": "fr",
+"route": "observation",
+"form_id": 2593,
+"alias_type": "BROADER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"degag.obs": {
+"observation_id": 418,
+"created": true,
+"verbatim": "scoped"
+},
+"degag.adj": {
+"adjudication_id": 426,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"degag.alias": {
+"term_id": "TERM-113",
+"alias": "dégagement latéral, côté poignée",
+"language": "fr",
+"route": "observation",
+"form_id": 2594,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"hlibre.obs": {
+"observation_id": 419,
+"created": true,
+"verbatim": "scoped"
+},
+"hlibre.adj": {
+"adjudication_id": 427,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"main.obs": {
+"observation_id": 420,
+"created": true,
+"verbatim": "scoped"
+},
+"main.adj": {
+"adjudication_id": 428,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"main.alias": {
+"term_id": "TERM-134",
+"alias": "Mains courantes",
+"language": "fr",
+"route": "observation",
+"form_id": 2595,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"contr.obs": {
+"observation_id": 421,
+"created": true,
+"verbatim": "scoped"
+},
+"contr.adj": {
+"adjudication_id": 429,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"contr.alias": {
+"term_id": "TERM-011",
+"alias": "contraste",
+"language": "fr",
+"route": "observation",
+"form_id": 2596,
+"alias_type": "BROADER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"nez.obs": {
+"observation_id": 422,
+"created": true,
+"verbatim": "scoped"
+},
+"nez.adj": {
+"adjudication_id": 430,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"nez.alias": {
+"term_id": "TERM-116",
+"alias": "saillie du nez de marche",
+"language": "fr",
+"route": "observation",
+"form_id": 2597,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"diam.obs": {
+"observation_id": 423,
+"created": true,
+"verbatim": "scoped"
+},
+"diam.adj": {
+"adjudication_id": 431,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"diam.alias": {
+"term_id": "TERM-174",
+"alias": "diamètre",
+"language": "fr",
+"route": "observation",
+"form_id": 2598,
+"alias_type": "BROADER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"surf.obs": {
+"observation_id": 424,
+"created": true,
+"verbatim": "scoped"
+},
+"surf.adj": {
+"adjudication_id": 432,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"surf.alias": {
+"term_id": "TERM-010",
+"alias": "surface avertissante tactile",
+"language": "fr",
+"route": "observation",
+"form_id": 2599,
+"alias_type": "NARROWER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"bouton.obs": {
+"observation_id": 425,
+"created": true,
+"verbatim": "scoped"
+},
+"bouton.adj": {
+"adjudication_id": 433,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"bouton.alias": {
+"term_id": "TERM-167",
+"alias": "boutons de commande",
+"language": "fr",
+"route": "observation",
+"form_id": 2600,
+"alias_type": "NARROWER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"hcar.obs": {
+"observation_id": 426,
+"created": true,
+"verbatim": "scoped"
+},
+"hcar.adj": {
+"adjudication_id": 434,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"hcar.alias": {
+"term_id": "TERM-100",
+"alias": "hauteur des caractères",
+"language": "fr",
+"route": "observation",
+"form_id": 2601,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"relief.obs": {
+"observation_id": 427,
+"created": true,
+"verbatim": "scoped"
+},
+"relief.adj": {
+"adjudication_id": 435,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"relief.alias": {
+"term_id": "TERM-106",
+"alias": "relief",
+"language": "fr",
+"route": "observation",
+"form_id": 2602,
+"alias_type": "BROADER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"ferme.obs": {
+"observation_id": 428,
+"created": true,
+"verbatim": "scoped"
+},
+"ferme.adj": {
+"adjudication_id": 436,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"ferme.alias": {
+"term_id": "TERM-132",
+"alias": "ferme-porte",
+"language": "fr",
+"route": "observation",
+"form_id": 2603,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"levier.obs": {
+"observation_id": 429,
+"created": true,
+"verbatim": "scoped"
+},
+"levier.adj": {
+"adjudication_id": 437,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"levier.alias": {
+"term_id": "TERM-004",
+"alias": "à levier",
+"language": "fr",
+"route": "observation",
+"form_id": 2604,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"mat.obs": {
+"observation_id": 430,
+"created": true,
+"verbatim": "scoped"
+},
+"mat.adj": {
+"adjudication_id": 438,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"mat.alias": {
+"term_id": "TERM-139",
+"alias": "fini mat",
+"language": "fr",
+"route": "observation",
+"form_id": 2605,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"regard.obs": {
+"observation_id": 431,
+"created": true,
+"verbatim": "scoped"
+},
+"regard.adj": {
+"adjudication_id": 439,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"regard.alias": {
+"term_id": "TERM-149",
+"alias": "regard vitré",
+"language": "fr",
+"route": "observation",
+"form_id": 2606,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"revet.obs": {
+"observation_id": 432,
+"created": true,
+"verbatim": "scoped"
+},
+"revet.adj": {
+"adjudication_id": 440,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"revet.alias": {
+"term_id": "TERM-137",
+"alias": "revêtement de sol",
+"language": "fr",
+"route": "observation",
+"form_id": 2607,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"escal.obs": {
+"observation_id": 433,
+"created": true,
+"verbatim": "scoped"
+},
+"escal.adj": {
+"adjudication_id": 441,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"escal.alias": {
+"term_id": "TERM-198",
+"alias": "escalier",
+"language": "fr",
+"route": "observation",
+"form_id": 2608,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"motifs.obs": {
+"observation_id": 434,
+"created": true,
+"verbatim": "scoped"
+},
+"motifs.adj": {
+"adjudication_id": 442,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"motifs.alias": {
+"term_id": "TERM-153",
+"alias": "gros motifs",
+"language": "fr",
+"route": "observation",
+"form_id": 2609,
+"alias_type": "NARROWER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"gradA.obs": {
+"observation_id": 435,
+"created": true,
+"verbatim": "scoped"
+},
+"gradA.adj": {
+"adjudication_id": 443,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"gradA.alias": {
+"term_id": "TERM-159",
+"alias": "gradateur",
+"language": "fr",
+"route": "observation",
+"form_id": 2610,
+"alias_type": "NARROWER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"lumn.obs": {
+"observation_id": 436,
+"created": true,
+"verbatim": "scoped"
+},
+"lumn.adj": {
+"adjudication_id": 444,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"lumn.alias": {
+"term_id": "TERM-161",
+"alias": "lumière naturelle",
+"language": "fr",
+"route": "observation",
+"form_id": 2611,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"porta.obs": {
+"observation_id": 437,
+"created": true,
+"verbatim": "scoped"
+},
+"porta.adj": {
+"adjudication_id": 445,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"porta.alias": {
+"term_id": "TERM-130",
+"alias": "portes coulissantes automatisées",
+"language": "fr",
+"route": "observation",
+"form_id": 2612,
+"alias_type": "NARROWER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"tourn.obs": {
+"observation_id": 438,
+"created": true,
+"verbatim": "scoped"
+},
+"tourn.adj": {
+"adjudication_id": 446,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"tourn.alias": {
+"term_id": "TERM-129",
+"alias": "porte tournante",
+"language": "fr",
+"route": "observation",
+"form_id": 2613,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"eblou.obs": {
+"observation_id": 439,
+"created": true,
+"verbatim": "scoped"
+},
+"eblou.adj": {
+"adjudication_id": 447,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"aire.obs": {
+"observation_id": 440,
+"created": true,
+"verbatim": "scoped"
+},
+"aire.adj": {
+"adjudication_id": 448,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"aire.alias": {
+"term_id": "TERM-168",
+"alias": "aire libre",
+"language": "fr",
+"route": "observation",
+"form_id": 2614,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"palier.obs": {
+"observation_id": 441,
+"created": true,
+"verbatim": "scoped"
+},
+"palier.adj": {
+"adjudication_id": 449,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"palier.alias": {
+"term_id": "TERM-092",
+"alias": "palier",
+"language": "fr",
+"route": "observation",
+"form_id": 2615,
+"alias_type": "BROADER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"variation.obs": {
+"observation_id": 442,
+"created": true,
+"verbatim": "scoped"
+},
+"variation.adj": {
+"adjudication_id": 450,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"variation.alias": {
+"term_id": "TERM-170",
+"alias": "variations d’éclairage",
+"language": "fr",
+"route": "observation",
+"form_id": 2616,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"asc.obs": {
+"observation_id": 443,
+"created": true,
+"verbatim": "scoped"
+},
+"asc.adj": {
+"adjudication_id": 451,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"asc.alias": {
+"term_id": "TERM-014",
+"alias": "ascenseur",
+"language": "fr",
+"route": "observation",
+"form_id": 2617,
+"alias_type": "BROADER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"protr.obs": {
+"observation_id": 444,
+"created": true,
+"verbatim": "scoped"
+},
+"lowedge.obs": {
+"observation_id": 445,
+"created": true,
+"verbatim": "scoped"
+},
+"hrwall.obs": {
+"observation_id": 446,
+"created": true,
+"verbatim": "scoped"
+},
+"hrwall.term": {
+"term_id": "TERM-205",
+"canonical_en": "handrail clearance from the wall",
+"adjudication_id": 452,
+"from_surface_form": "distance",
+"from_ref_id": "REF-01139",
+"form_id": 2618,
+"form": "distance",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"hrwall.param": {
+"parameter_id": 69,
+"term_id": "TERM-205",
+"canonical_en": "handrail clearance from the wall",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 452,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://santemonteregie.qc.ca/sites/default/files/2022/04/amenagements_interieurs.pdf",
+"quantity_kind_source_page": "26",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01139",
+"quantity_kind_quote": "être à une distance d’au moins 40 mm du mur",
+"dry_run": false
+},
+"tread.obs": {
+"observation_id": 447,
+"created": true,
+"verbatim": "scoped"
+},
+"tread.term": {
+"term_id": "TERM-206",
+"canonical_en": "stair tread depth",
+"adjudication_id": 453,
+"from_surface_form": "profondeur des marches",
+"from_ref_id": "REF-01139",
+"form_id": 2619,
+"form": "profondeur des marches",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"tread.param": {
+"parameter_id": 70,
+"term_id": "TERM-206",
+"canonical_en": "stair tread depth",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 453,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://santemonteregie.qc.ca/sites/default/files/2022/04/amenagements_interieurs.pdf",
+"quantity_kind_source_page": "24",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01139",
+"quantity_kind_quote": "La profondeur des marches doit être d’au moins 280 mm et d’au plus 355 mm",
+"dry_run": false
+},
+"riser.obs": {
+"observation_id": 448,
+"created": true,
+"verbatim": "scoped"
+},
+"riser.term": {
+"term_id": "TERM-207",
+"canonical_en": "stair riser height",
+"adjudication_id": 454,
+"from_surface_form": "hauteur des contremarches",
+"from_ref_id": "REF-01139",
+"form_id": 2620,
+"form": "hauteur des contremarches",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"riser.param": {
+"parameter_id": 71,
+"term_id": "TERM-207",
+"canonical_en": "stair riser height",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 454,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://santemonteregie.qc.ca/sites/default/files/2022/04/amenagements_interieurs.pdf",
+"quantity_kind_source_page": "24",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01139",
+"quantity_kind_quote": "La hauteur des contremarches doit être d’au moins 125 mm et d’au plus 180 mm",
+"dry_run": false
+},
+"flight.obs": {
+"observation_id": 449,
+"created": true,
+"verbatim": "scoped"
+},
+"flight.term": {
+"term_id": "TERM-208",
+"canonical_en": "stair flight width",
+"adjudication_id": 455,
+"from_surface_form": "volées de marches",
+"from_ref_id": "REF-01139",
+"form_id": 2621,
+"form": "volées de marches",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"flight.param": {
+"parameter_id": 72,
+"term_id": "TERM-208",
+"canonical_en": "stair flight width",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 455,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://santemonteregie.qc.ca/sites/default/files/2022/04/amenagements_interieurs.pdf",
+"quantity_kind_source_page": "24",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01139",
+"quantity_kind_quote": "La largeur minimale des volées de marches doit être de 1020 mm, mur à mur",
+"dry_run": false
+},
+"tacset.obs": {
+"observation_id": 450,
+"created": true,
+"verbatim": "scoped"
+},
+"tacset.term": {
+"term_id": "TERM-209",
+"canonical_en": "setback of a tactile field from the step edge",
+"adjudication_id": 456,
+"from_surface_form": "débutant",
+"from_ref_id": "REF-01139",
+"form_id": 2622,
+"form": "débutant",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"tacset.param": {
+"parameter_id": 73,
+"term_id": "TERM-209",
+"canonical_en": "setback of a tactile field from the step edge",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 456,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://santemonteregie.qc.ca/sites/default/files/2022/04/amenagements_interieurs.pdf",
+"quantity_kind_source_page": "25",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01139",
+"quantity_kind_quote": "débutant à 300 mm de la première marche",
+"dry_run": false
+},
+"btn.obs": {
+"observation_id": 451,
+"created": true,
+"verbatim": "scoped"
+},
+"btn.term": {
+"term_id": "TERM-210",
+"canonical_en": "control button size",
+"adjudication_id": 457,
+"from_surface_form": "dimensions",
+"from_ref_id": "REF-01139",
+"form_id": 2623,
+"form": "dimensions",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"btn.param": {
+"parameter_id": 74,
+"term_id": "TERM-210",
+"canonical_en": "control button size",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 457,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://santemonteregie.qc.ca/sites/default/files/2022/04/amenagements_interieurs.pdf",
+"quantity_kind_source_page": "29",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01139",
+"quantity_kind_quote": "avoir un diamètre ou des dimensions d’au moins 19 mm",
+"dry_run": false
+},
+"btnr.obs": {
+"observation_id": 452,
+"created": true,
+"verbatim": "scoped"
+},
+"btnr.term": {
+"term_id": "TERM-211",
+"canonical_en": "control button projection",
+"adjudication_id": 458,
+"from_surface_form": "surélevés",
+"from_ref_id": "REF-01139",
+"form_id": 2624,
+"form": "surélevés",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"btnr.param": {
+"parameter_id": 75,
+"term_id": "TERM-211",
+"canonical_en": "control button projection",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 458,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://santemonteregie.qc.ca/sites/default/files/2022/04/amenagements_interieurs.pdf",
+"quantity_kind_source_page": "30",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01139",
+"quantity_kind_quote": "être surélevés d’au moins 1,5 mm",
+"dry_run": false
+},
+"topen.obs": {
+"observation_id": 453,
+"created": true,
+"verbatim": "scoped"
+},
+"topen.term": {
+"term_id": "TERM-212",
+"canonical_en": "automatic door opening time",
+"adjudication_id": 459,
+"from_surface_form": "temps d’ouverture",
+"from_ref_id": "REF-01139",
+"form_id": 2625,
+"form": "temps d’ouverture",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"topen.param": {
+"parameter_id": 76,
+"term_id": "TERM-212",
+"canonical_en": "automatic door opening time",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 459,
+"outcome": "NAMES-NEW",
+"quantity_kind": "time",
+"quantity_kind_source_url": "https://santemonteregie.qc.ca/sites/default/files/2022/04/amenagements_interieurs.pdf",
+"quantity_kind_source_page": "14",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01139",
+"quantity_kind_quote": "avoir un temps d’ouverture entre 10 et 15 secondes",
+"dry_run": false
+},
+"illum.obs": {
+"observation_id": 454,
+"created": true,
+"verbatim": "scoped"
+},
+"illum.term": {
+"term_id": "TERM-213",
+"canonical_en": "illuminance",
+"adjudication_id": 460,
+"from_surface_form": "intensité lumineuse",
+"from_ref_id": "REF-01139",
+"form_id": 2626,
+"form": "intensité lumineuse",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"illum.decl": {
+"term_id": "TERM-213",
+"canonical_en": "illuminance",
+"declined": true,
+"reason": "BLOCKED ON A UNIT, not a judgment that it is not a quantity: lux and a quantity kind for it are not in the unit table (GAP-447). Until they are, its figures are recorded in words. Revoke when the unit is added.",
+"created_by_session": "session_2026-12-24-research-run-4-can-fr",
+"dry_run": false
+},
+"linear.obs": {
+"observation_id": 455,
+"created": true,
+"verbatim": "scoped"
+},
+"linear.term": {
+"term_id": "TERM-214",
+"canonical_en": "lights placed in a line as a guide",
+"adjudication_id": 461,
+"from_surface_form": "placé de façon linéaire",
+"from_ref_id": "REF-01139",
+"form_id": 2627,
+"form": "placé de façon linéaire",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"linear.decl": {
+"term_id": "TERM-214",
+"canonical_en": "lights placed in a line as a guide",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-4-can-fr",
+"dry_run": false
+},
+"alcove.obs": {
+"observation_id": 456,
+"created": true,
+"verbatim": "scoped"
+},
+"alcove.term": {
+"term_id": "TERM-215",
+"canonical_en": "alcove for equipment or a door leaf",
+"adjudication_id": 462,
+"from_surface_form": "alcôve",
+"from_ref_id": "REF-01139",
+"form_id": 2628,
+"form": "alcôve",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"alcove.decl": {
+"term_id": "TERM-215",
+"canonical_en": "alcove for equipment or a door leaf",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-4-can-fr",
+"dry_run": false
+},
+"ligne.obs": {
+"observation_id": 457,
+"created": true,
+"verbatim": "scoped"
+},
+"ligne.term": {
+"term_id": "TERM-216",
+"canonical_en": "contrasting line on the floor as a guide",
+"adjudication_id": 463,
+"from_surface_form": "ligne contrastante au sol",
+"from_ref_id": "REF-01139",
+"form_id": 2629,
+"form": "ligne contrastante au sol",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"ligne.decl": {
+"term_id": "TERM-216",
+"canonical_en": "contrasting line on the floor as a guide",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-4-can-fr",
+"dry_run": false
+},
+"longer.obs": {
+"observation_id": 458,
+"created": true,
+"verbatim": "scoped"
+},
+"longer.term": {
+"term_id": "TERM-217",
+"canonical_en": "continuous edge that can be followed",
+"adjudication_id": 464,
+"from_surface_form": "pouvant être longé et servir de repère",
+"from_ref_id": "REF-01139",
+"form_id": 2630,
+"form": "pouvant être longé et servir de repère",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"longer.decl": {
+"term_id": "TERM-217",
+"canonical_en": "continuous edge that can be followed",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-4-can-fr",
+"dry_run": false
+},
+"unif.obs": {
+"observation_id": 459,
+"created": true,
+"verbatim": "scoped"
+},
+"unif.term": {
+"term_id": "TERM-218",
+"canonical_en": "same position of stairs, lifts and signs on every floor",
+"adjudication_id": 465,
+"from_surface_form": "uniforme d’un étage à l’autre",
+"from_ref_id": "REF-01139",
+"form_id": 2631,
+"form": "uniforme d’un étage à l’autre",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"unif.decl": {
+"term_id": "TERM-218",
+"canonical_en": "same position of stairs, lifts and signs on every floor",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-4-can-fr",
+"dry_run": false
+},
+"synth.obs": {
+"observation_id": 460,
+"created": true,
+"verbatim": "scoped"
+},
+"synth.term": {
+"term_id": "TERM-219",
+"canonical_en": "spoken floor announcement in a lift",
+"adjudication_id": 466,
+"from_surface_form": "synthèse vocale",
+"from_ref_id": "REF-01139",
+"form_id": 2632,
+"form": "synthèse vocale",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"synth.decl": {
+"term_id": "TERM-219",
+"canonical_en": "spoken floor announcement in a lift",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-4-can-fr",
+"dry_run": false
+},
+"sonore.obs": {
+"observation_id": 461,
+"created": true,
+"verbatim": "scoped"
+},
+"sonore.term": {
+"term_id": "TERM-220",
+"canonical_en": "audible and visible signal of a lift's arrival",
+"adjudication_id": 467,
+"from_surface_form": "signal sonore",
+"from_ref_id": "REF-01139",
+"form_id": 2633,
+"form": "signal sonore",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"sonore.decl": {
+"term_id": "TERM-220",
+"canonical_en": "audible and visible signal of a lift's arrival",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-4-can-fr",
+"dry_run": false
+},
+"braille.obs": {
+"observation_id": 462,
+"created": true,
+"verbatim": "scoped"
+},
+"braille.term": {
+"term_id": "TERM-221",
+"canonical_en": "braille on signs and controls",
+"adjudication_id": 468,
+"from_surface_form": "braille intégral",
+"from_ref_id": "REF-01139",
+"form_id": 2634,
+"form": "braille intégral",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"braille.decl": {
+"term_id": "TERM-221",
+"canonical_en": "braille on signs and controls",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-4-can-fr",
+"dry_run": false
+},
+"plan.obs": {
+"observation_id": 463,
+"created": true,
+"verbatim": "scoped"
+},
+"plan.term": {
+"term_id": "TERM-222",
+"canonical_en": "tactile plan or model of a building",
+"adjudication_id": 469,
+"from_surface_form": "accessible en mode tactile",
+"from_ref_id": "REF-01139",
+"form_id": 2635,
+"form": "accessible en mode tactile",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"plan.decl": {
+"term_id": "TERM-222",
+"canonical_en": "tactile plan or model of a building",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-4-can-fr",
+"dry_run": false
+},
+"jaune.obs": {
+"observation_id": 464,
+"created": true,
+"verbatim": "scoped"
+},
+"jaune.term": {
+"term_id": "TERM-223",
+"canonical_en": "safety yellow marking",
+"adjudication_id": 470,
+"from_surface_form": "jaune sécurité",
+"from_ref_id": "REF-01139",
+"form_id": 2636,
+"form": "jaune sécurité",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"jaune.decl": {
+"term_id": "TERM-223",
+"canonical_en": "safety yellow marking",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-4-can-fr",
+"dry_run": false
+},
+"miroir.obs": {
+"observation_id": 465,
+"created": true,
+"verbatim": "scoped"
+},
+"miroir.term": {
+"term_id": "TERM-224",
+"canonical_en": "full-height mirror",
+"adjudication_id": 471,
+"from_surface_form": "miroirs pleine hauteur",
+"from_ref_id": "REF-01139",
+"form_id": 2637,
+"form": "miroirs pleine hauteur",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"miroir.decl": {
+"term_id": "TERM-224",
+"canonical_en": "full-height mirror",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-4-can-fr",
+"dry_run": false
+},
+"police.obs": {
+"observation_id": 466,
+"created": true,
+"verbatim": "scoped"
+},
+"police.term": {
+"term_id": "TERM-225",
+"canonical_en": "plain letterform",
+"adjudication_id": 472,
+"from_surface_form": "polices de caractères simples",
+"from_ref_id": "REF-01139",
+"form_id": 2638,
+"form": "polices de caractères simples",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"police.decl": {
+"term_id": "TERM-225",
+"canonical_en": "plain letterform",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-4-can-fr",
+"dry_run": false
+},
+"compt.obs": {
+"observation_id": 467,
+"created": true,
+"verbatim": "scoped"
+},
+"compt.term": {
+"term_id": "TERM-226",
+"canonical_en": "reception counter",
+"adjudication_id": 473,
+"from_surface_form": "comptoir d’accueil",
+"from_ref_id": "REF-01139",
+"form_id": 2639,
+"form": "comptoir d’accueil",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"compt.decl": {
+"term_id": "TERM-226",
+"canonical_en": "reception counter",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-4-can-fr",
+"dry_run": false
+},
+"inson.obs": {
+"observation_id": 468,
+"created": true,
+"verbatim": "scoped"
+},
+"inson.adj": {
+"adjudication_id": 474,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"inson.alias": {
+"term_id": "TERM-145",
+"alias": "insonorisation",
+"language": "fr",
+"route": "observation",
+"form_id": 2640,
+"alias_type": "BROADER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"gradB.obs": {
+"observation_id": 469,
+"created": true,
+"verbatim": "scoped"
+},
+"gradB.adj": {
+"adjudication_id": 475,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"gradB.alias": {
+"term_id": "TERM-159",
+"alias": "gradateurs de lumière",
+"language": "fr",
+"route": "observation",
+"form_id": 2641,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"lumB.obs": {
+"observation_id": 470,
+"created": true,
+"verbatim": "scoped"
+},
+"lumB.adj": {
+"adjudication_id": 476,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"lumB.alias": {
+"term_id": "TERM-161",
+"alias": "lumière naturelle",
+"language": "fr",
+"route": "observation",
+"form_id": 2642,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"retrait.obs": {
+"observation_id": 471,
+"created": true,
+"verbatim": "scoped"
+},
+"retrait.adj": {
+"adjudication_id": 477,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"retrait.alias": {
+"term_id": "TERM-074",
+"alias": "un espace à soi ou une pièce fermée",
+"language": "fr",
+"route": "observation",
+"form_id": 2643,
+"alias_type": "NARROWER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"bois.obs": {
+"observation_id": 472,
+"created": true,
+"verbatim": "scoped"
+},
+"bois.adj": {
+"adjudication_id": 478,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"bois.alias": {
+"term_id": "TERM-082",
+"alias": "matériaux de construction naturels",
+"language": "fr",
+"route": "observation",
+"form_id": 2644,
+"alias_type": "NARROWER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"thermo.obs": {
+"observation_id": 473,
+"created": true,
+"verbatim": "scoped"
+},
+"thermo.term": {
+"term_id": "TERM-227",
+"canonical_en": "control of room temperature by the occupant",
+"adjudication_id": 479,
+"from_surface_form": "contrôle des thermostats",
+"from_ref_id": "REF-01140",
+"form_id": 2645,
+"form": "contrôle des thermostats",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"thermo.decl": {
+"term_id": "TERM-227",
+"canonical_en": "control of room temperature by the occupant",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-4-can-fr",
+"dry_run": false
+},
+"fluo.obs": {
+"observation_id": 474,
+"created": true,
+"verbatim": "scoped"
+},
+"fluo.term": {
+"term_id": "TERM-228",
+"canonical_en": "fluorescent lighting",
+"adjudication_id": 480,
+"from_surface_form": "éclairage fluorescent",
+"from_ref_id": "REF-01140",
+"form_id": 2646,
+"form": "éclairage fluorescent",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"fluo.decl": {
+"term_id": "TERM-228",
+"canonical_en": "fluorescent lighting",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-4-can-fr",
+"dry_run": false
+},
+"vue.obs": {
+"observation_id": 475,
+"created": true,
+"verbatim": "scoped"
+},
+"vue.term": {
+"term_id": "TERM-229",
+"canonical_en": "view of nature from a home",
+"adjudication_id": 481,
+"from_surface_form": "vue de chez soi sur l’extérieur",
+"from_ref_id": "REF-01140",
+"form_id": 2647,
+"form": "vue de chez soi sur l’extérieur",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"vue.decl": {
+"term_id": "TERM-229",
+"canonical_en": "view of nature from a home",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-4-can-fr",
+"dry_run": false
+},
+"verts.obs": {
+"observation_id": 476,
+"created": true,
+"verbatim": "scoped"
+},
+"verts.term": {
+"term_id": "TERM-230",
+"canonical_en": "access to green space near a home",
+"adjudication_id": 482,
+"from_surface_form": "espaces verts",
+"from_ref_id": "REF-01140",
+"form_id": 2648,
+"form": "espaces verts",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"verts.decl": {
+"term_id": "TERM-230",
+"canonical_en": "access to green space near a home",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-4-can-fr",
+"dry_run": false
+},
+"odeur.obs": {
+"observation_id": 477,
+"created": true,
+"verbatim": "scoped"
+},
+"odeur.term": {
+"term_id": "TERM-231",
+"canonical_en": "smells that enter or linger in a place",
+"adjudication_id": 483,
+"from_surface_form": "odeurs",
+"from_ref_id": "REF-01140",
+"form_id": 2649,
+"form": "odeurs",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"odeur.decl": {
+"term_id": "TERM-231",
+"canonical_en": "smells that enter or linger in a place",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-4-can-fr",
+"dry_run": false
+},
+"previs.obs": {
+"observation_id": 478,
+"created": true,
+"verbatim": "scoped"
+},
+"previs.term": {
+"term_id": "TERM-232",
+"canonical_en": "predictable and legible layout",
+"adjudication_id": 484,
+"from_surface_form": "Prévisibilité et lisibilité des lieux",
+"from_ref_id": "REF-01140",
+"form_id": 2650,
+"form": "Prévisibilité et lisibilité des lieux",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"previs.decl": {
+"term_id": "TERM-232",
+"canonical_en": "predictable and legible layout",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-4-can-fr",
+"dry_run": false
+},
+"visuel.obs": {
+"observation_id": 479,
+"created": true,
+"verbatim": "scoped"
+},
+"visuel.term": {
+"term_id": "TERM-233",
+"canonical_en": "visual cue to the use of a space",
+"adjudication_id": 485,
+"from_surface_form": "supports visuels",
+"from_ref_id": "REF-01140",
+"form_id": 2651,
+"form": "supports visuels",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"visuel.decl": {
+"term_id": "TERM-233",
+"canonical_en": "visual cue to the use of a space",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-4-can-fr",
+"dry_run": false
+},
+"pieces.obs": {
+"observation_id": 480,
+"created": true,
+"verbatim": "scoped"
+},
+"pieces.term": {
+"term_id": "TERM-234",
+"canonical_en": "number and size of rooms in a home",
+"adjudication_id": 486,
+"from_surface_form": "grandeur des pièces",
+"from_ref_id": "REF-01140",
+"form_id": 2652,
+"form": "grandeur des pièces",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"pieces.decl": {
+"term_id": "TERM-234",
+"canonical_en": "number and size of rooms in a home",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-4-can-fr",
+"dry_run": false
+},
+"intim.obs": {
+"observation_id": 481,
+"created": true,
+"verbatim": "scoped"
+},
+"intim.term": {
+"term_id": "TERM-235",
+"canonical_en": "home screened from view",
+"adjudication_id": 487,
+"from_surface_form": "à l’abri des regards",
+"from_ref_id": "REF-01140",
+"form_id": 2653,
+"form": "à l’abri des regards",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"intim.decl": {
+"term_id": "TERM-235",
+"canonical_en": "home screened from view",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-4-can-fr",
+"dry_run": false
+},
+"entret.obs": {
+"observation_id": 482,
+"created": true,
+"verbatim": "scoped"
+},
+"entret.term": {
+"term_id": "TERM-236",
+"canonical_en": "durable materials that are easy to clean",
+"adjudication_id": 488,
+"from_surface_form": "faciles à entretenir et à nettoyer",
+"from_ref_id": "REF-01140",
+"form_id": 2654,
+"form": "faciles à entretenir et à nettoyer",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"entret.decl": {
+"term_id": "TERM-236",
+"canonical_en": "durable materials that are easy to clean",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-4-can-fr",
+"dry_run": false
+},
+"trott.obs": {
+"observation_id": 483,
+"created": true,
+"verbatim": "scoped"
+},
+"trott.term": {
+"term_id": "TERM-237",
+"canonical_en": "footway free of obstacles",
+"adjudication_id": 489,
+"from_surface_form": "trottoirs",
+"from_ref_id": "REF-01140",
+"form_id": 2655,
+"form": "trottoirs",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"trott.decl": {
+"term_id": "TERM-237",
+"canonical_en": "footway free of obstacles",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-4-can-fr",
+"dry_run": false
+},
+"commun.obs": {
+"observation_id": 484,
+"created": true,
+"verbatim": "scoped"
+},
+"commun.term": {
+"term_id": "TERM-238",
+"canonical_en": "shared room beside private homes",
+"adjudication_id": 490,
+"from_surface_form": "lieu de rencontre",
+"from_ref_id": "REF-01140",
+"form_id": 2656,
+"form": "lieu de rencontre",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"commun.decl": {
+"term_id": "TERM-238",
+"canonical_en": "shared room beside private homes",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-4-can-fr",
+"dry_run": false
+},
+"barre.obs": {
+"observation_id": 485,
+"created": true,
+"verbatim": "scoped"
+},
+"barre.adj": {
+"adjudication_id": 491,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"barre.alias": {
+"term_id": "TERM-008",
+"alias": "barres d’appui",
+"language": "fr",
+"route": "observation",
+"form_id": 2657,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"mainC.obs": {
+"observation_id": 486,
+"created": true,
+"verbatim": "scoped"
+},
+"mainC.adj": {
+"adjudication_id": 492,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"mainC.alias": {
+"term_id": "TERM-134",
+"alias": "mains courantes",
+"language": "fr",
+"route": "observation",
+"form_id": 2658,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"rampeC.obs": {
+"observation_id": 487,
+"created": true,
+"verbatim": "scoped"
+},
+"rampeC.adj": {
+"adjudication_id": 493,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"rampeC.alias": {
+"term_id": "TERM-089",
+"alias": "rampes",
+"language": "fr",
+"route": "observation",
+"form_id": 2659,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"siege.obs": {
+"observation_id": 488,
+"created": true,
+"verbatim": "scoped"
+},
+"siege.term": {
+"term_id": "TERM-239",
+"canonical_en": "raised toilet seat",
+"adjudication_id": 494,
+"from_surface_form": "sièges de toilette surélevés",
+"from_ref_id": "REF-01141",
+"form_id": 2660,
+"form": "sièges de toilette surélevés",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"siege.decl": {
+"term_id": "TERM-239",
+"canonical_en": "raised toilet seat",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-4-can-fr",
+"dry_run": false
+},
+"contrC.obs": {
+"observation_id": 489,
+"created": true,
+"verbatim": "scoped"
+},
+"contrC.adj": {
+"adjudication_id": 495,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"contrC.alias": {
+"term_id": "TERM-011",
+"alias": "contraste des couleurs",
+"language": "fr",
+"route": "observation",
+"form_id": 2661,
+"alias_type": "BROADER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"dform.obs": {
+"observation_id": 490,
+"created": true,
+"verbatim": "scoped"
+},
+"dform.term": {
+"term_id": "TERM-240",
+"canonical_en": "D-shaped cabinet handle",
+"adjudication_id": 496,
+"from_surface_form": "poignées d’armoire en forme de D",
+"from_ref_id": "REF-01141",
+"form_id": 2662,
+"form": "poignées d’armoire en forme de D",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"dform.decl": {
+"term_id": "TERM-240",
+"canonical_en": "D-shaped cabinet handle",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-4-can-fr",
+"dry_run": false
+},
+"robin.obs": {
+"observation_id": 491,
+"created": true,
+"verbatim": "scoped"
+},
+"robin.term": {
+"term_id": "TERM-241",
+"canonical_en": "hands-free tap",
+"adjudication_id": 497,
+"from_surface_form": "robinets mains libres",
+"from_ref_id": "REF-01141",
+"form_id": 2663,
+"form": "robinets mains libres",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"robin.decl": {
+"term_id": "TERM-241",
+"canonical_en": "hands-free tap",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-4-can-fr",
+"dry_run": false
+},
+"cell1486": {
+"table": "term_aliases",
+"form_id": 1486,
+"was": {
+"alias_type": "TRANSLATION"
+},
+"now": {
+"alias_type": "SYNONYM"
+},
+"dry_run": false
+},
+"hlibre.alias": {
+"term_id": "TERM-061",
+"alias": "hauteur libre",
+"language": "fr",
+"route": "observation",
+"form_id": 1486,
+"promoted": true,
+"alias_type_kept": "SYNONYM",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"protr.term": {
+"term_id": "TERM-242",
+"canonical_en": "protrusion of an object into a route",
+"adjudication_id": 498,
+"from_surface_form": "saillie",
+"from_ref_id": "REF-01139",
+"form_id": 2664,
+"form": "saillie",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"protr.param": {
+"parameter_id": 77,
+"term_id": "TERM-242",
+"canonical_en": "protrusion of an object into a route",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 498,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://santemonteregie.qc.ca/sites/default/files/2022/04/amenagements_interieurs.pdf",
+"quantity_kind_source_page": "21",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01139",
+"quantity_kind_quote": "ne pas faire saillie de plus de 100 mm dans la zone de déplacement",
+"dry_run": false
+},
+"lowedge.term": {
+"term_id": "TERM-243",
+"canonical_en": "height of the lowest edge of a protruding object",
+"adjudication_id": 499,
+"from_surface_form": "se prolonger",
+"from_ref_id": "REF-01139",
+"form_id": 2665,
+"form": "se prolonger",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"lowedge.param": {
+"parameter_id": 78,
+"term_id": "TERM-243",
+"canonical_en": "height of the lowest edge of a protruding object",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 499,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://santemonteregie.qc.ca/sites/default/files/2022/04/amenagements_interieurs.pdf",
+"quantity_kind_source_page": "21",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01139",
+"quantity_kind_quote": "se prolonger jusqu’à au moins 680 mm du sol (C)",
+"dry_run": false
+}
+}

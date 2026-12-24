@@ -1,0 +1,632 @@
+[
+{
+"translation_id": 1366,
+"source_row_key": "1342",
+"french": "par un revêtement de sol distinctif (texture différente, couleur contrastant avec l’environnement, etc.)",
+"english": "by a distinctive floor covering (different texture, colour that contrasts with the surroundings, etc.)",
+"setting": "open spaces without walls, where the area of movement must be marked off; an element that can be followed is the other way named; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1367,
+"source_row_key": "1343",
+"french": "Un espace d’attente et de repos doit être aménagé près de l’entrée (chaises, bancs, etc.).",
+"english": "A waiting and rest area must be provided near the entrance (chairs, benches, etc.).",
+"setting": "entrance hall of a building; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1368,
+"source_row_key": "1344",
+"french": "Éviter tout changement brusque de niveau dans la zone de déplacement.",
+"english": "Avoid any abrupt change of level in the area of movement.",
+"setting": "space in which people walk inside a building; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1369,
+"source_row_key": "1345",
+"french": "Limiter les obstacles dans la zone de déplacement, en aménageant, par exemple, les aires d’attente en retrait.",
+"english": "Limit obstacles in the area of movement, for example by setting waiting areas back.",
+"setting": "routes inside a building; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1370,
+"source_row_key": "1346",
+"french": "La présence de quelques objets détectables par la canne blanche peut toutefois servir de repère et faciliter l’orientation",
+"english": "The presence of a few objects that can be detected with a white cane can nevertheless serve as a landmark and make orientation easier",
+"setting": "routes inside a building: said beside the rule that obstacles are to be limited; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1371,
+"source_row_key": "1347",
+"french": "Favoriser les portes s’ouvrant vers l’intérieur des pièces.",
+"english": "Favour doors that open towards the inside of the rooms.",
+"setting": "doors along a corridor; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1372,
+"source_row_key": "1348",
+"french": "Limiter l’éblouissement et les contre-jours causés par une fenêtre située à l’extrémité d’un corridor par l’ajout de stores, l’utilisation de verre teinté, un traitement antireflet, etc.",
+"english": "Limit the glare and backlighting caused by a window at the end of a corridor by adding blinds, using tinted glass, an anti-reflective treatment, etc.",
+"setting": "window at the end of a corridor; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1373,
+"source_row_key": "1349",
+"french": "Prévoir un éclairage général suffisant qui facilite l’orientation ainsi qu’un éclairage dirigé soulignant la signalisation, l’emplacement des équipements, l’accès aux pièces, etc.",
+"english": "Provide sufficient general lighting that makes orientation easier, as well as directed lighting that highlights the signage, the location of equipment, access to rooms, etc.",
+"setting": "corridors; sheet 7 gives the amounts of light; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1374,
+"source_row_key": "1350",
+"french": "Dans le cas d’un ensemble de portes vitrées, le pourtour de chaque élément vitré doit être rendu visuellement détectable par une couleur contrastante.",
+"english": "In the case of a set of glazed doors, the edge of each glazed element must be made visually detectable by a contrasting colour.",
+"setting": "edge of each pane in a set of glazed doors; sheet 8 (8.2) says the same of glazed surfaces; no figure is given for the contrast; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1375,
+"source_row_key": "1351",
+"french": "Autrement, ils doivent être détectables par la canne blanche pour ne pas constituer un danger.",
+"english": "Otherwise, they must be detectable with a white cane so as not to be a danger.",
+"setting": "objects that stand out more than 100 mm into a route; the sheet prints no level beside this paragraph"
+},
+{
+"translation_id": 1376,
+"source_row_key": "1352",
+"french": "Les objets placés dans la zone de déplacement doivent être bien éclairés et de couleur contrastant avec l’environnement.",
+"english": "Objects placed in the area of movement must be well lit and of a colour that contrasts with the surroundings.",
+"setting": "objects that stand in a route inside a building; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1377,
+"source_row_key": "1353",
+"french": "Les revêtements des murs et du plafond doivent avoir un fini mat et être de couleur pâle. Éviter les peintures murales et les papiers peints à gros motifs ou surchargés de couleurs.",
+"english": "The coverings of the walls and the ceiling must have a matt finish and be pale in colour. Avoid murals and wallpapers with large patterns or overloaded with colours.",
+"setting": "walls and ceiling along the routes of a building; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1378,
+"source_row_key": "1354",
+"french": "être d’une couleur contrastant avec la couleur du mur adjacent; - avoir des extrémités recourbées jusqu’au mur",
+"english": "be of a colour that contrasts with the colour of the wall beside it; - have ends that curve back to the wall",
+"setting": "handrails in a corridor, where they are required; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1379,
+"source_row_key": "1355",
+"french": "Les carpettes et les tapis doivent être de type haute densité et être solidement fixés.",
+"english": "Rugs and carpets must be of the high-density type and be firmly fixed.",
+"setting": "rugs and carpets on the routes of a building; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1380,
+"source_row_key": "1356",
+"french": "être détectable par la canne blanche, s’il est placé dans la zone de déplacement",
+"english": "be detectable with a white cane, if it is placed in the area of movement",
+"setting": "furniture in a route; sheet 2 (2.4) says the same of furniture and decoration in an entrance hall; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1381,
+"source_row_key": "1357",
+"french": "de préférence, être placé hors de la zone de déplacement; - être placé perpendiculairement ou parallèlement à la zone de déplacement; - être visuellement repérable (forme, couleur, contraste)",
+"english": "preferably, be placed outside the area of movement; - be placed perpendicular or parallel to the area of movement; - be easy to locate by sight (shape, colour, contrast)",
+"setting": "furniture beside a route; that it stand outside the route is a preference; the source also asks for unbreakable materials and rounded corners; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1382,
+"source_row_key": "1358",
+"french": "Concevoir l’escalier cloisonné de façon à ce que les portes s’ouvrent vers des marches montantes plutôt que vers des marches descendantes.",
+"english": "Design the enclosed stair so that the doors open towards steps going up rather than towards steps going down.",
+"setting": "enclosed stair; minimum criterion in new buildings"
+},
+{
+"translation_id": 1383,
+"source_row_key": "1359",
+"french": "Éviter de concevoir des escaliers de forme irrégulière, arrondie ou en spirale.",
+"english": "Avoid designing stairs that are irregular, rounded or spiral in shape.",
+"setting": "stairs of a building; minimum criterion in new buildings"
+},
+{
+"translation_id": 1384,
+"source_row_key": "1360",
+"french": "Des revêtements mats et antidérapants doivent être utilisés pour les marches et les paliers.",
+"english": "Matt and slip-resistant coverings must be used for the steps and the landings.",
+"setting": "steps and landings of a stair; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1385,
+"source_row_key": "1361",
+"french": "être d’une couleur permettant un contraste d’au moins 70% avec la couleur des marches et des contremarches.",
+"english": "be of a colour that gives a contrast of at least 70% with the colour of the steps and of the risers.",
+"setting": "nosing of a new stair, and of an existing one where possible, against treads and risers; contrast as the source defines it, (B1 - B2) x 100 / B1, not a difference of reflectance points; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1386,
+"source_row_key": "1362",
+"french": "être d’une couleur permettant un contraste d’au moins 70% avec la couleur des marches; - de préférence, être de couleur « jaune sécurité »",
+"english": "be of a colour that gives a contrast of at least 70% with the colour of the steps; - preferably, be “safety yellow” in colour",
+"setting": "warning strip on the steps of an existing stair, a means of escape included; safety yellow is preferred; contrast as the source defines it, (B1 - B2) x 100 / B1, not a difference of reflectance points; minimum criterion in existing buildings"
+},
+{
+"translation_id": 1387,
+"source_row_key": "1363",
+"french": "Pour une longue volée de marches, favoriser l’utilisation de la couleur « jaune sécurité » sur le nez ou le bord de la première et de la dernière marche de la volée, une bande de couleur contrastante étant installée sur les autres marches.",
+"english": "For a long flight of steps, favour the use of the colour “safety yellow” on the nosing or the edge of the first and last step of the flight, a band of contrasting colour being installed on the other steps.",
+"setting": "long flight of a stair; recommended criterion, new buildings and renovation"
+},
+{
+"translation_id": 1388,
+"source_row_key": "1364",
+"french": "avoir une surface lisse et exempte d’obstacles",
+"english": "have a surface that is smooth and free of obstacles",
+"setting": "handrails of a stair; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1389,
+"source_row_key": "1365",
+"french": "Si l’espace entre la main courante et le mur est de plus de 100 mm (présence d’une rigole), bloquer l’accès à cet espace",
+"english": "If the space between the handrail and the wall is more than 100 mm (where there is a gutter), block access to this space",
+"setting": "handrail of a stair beside a gutter: the gap beyond which access to it is to be barred; a dividing line, not a recommended clearance; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1390,
+"source_row_key": "1366",
+"french": "Les éléments architecturaux (fenêtre, puits de lumière) et les revêtements (mur, sol, etc.) ne doivent pas causer d’éblouissement ni créer d’ombrages",
+"english": "Architectural elements (window, skylight) and coverings (wall, floor, etc.) must not cause glare or create shadows",
+"setting": "stair; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1391,
+"source_row_key": "1367",
+"french": "Les peignes doivent être peints de couleur « jaune sécurité » sur toute leur largeur",
+"english": "The combs must be painted “safety yellow” across their whole width",
+"setting": "combs at the ends of an escalator or moving walk; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1392,
+"source_row_key": "1368",
+"french": "Lorsque les escaliers sont hors d’usage, leur accès doit être bloqué en installant une barrière de sécurité repérable visuellement et détectable par la canne blanche.",
+"english": "When stairs are out of use, access to them must be blocked by installing a safety barrier that can be located by sight and detected with a white cane.",
+"setting": "stair out of use during repairs; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1393,
+"source_row_key": "1369",
+"french": "Prévoir un parcours simple et direct de l’entrée principale vers l’ascenseur. Le parcours doit (Fiche 3 : Circulation horizontale intérieure): - être libre de tout obstacle ou d’objet en saillie",
+"english": "Provide a simple and direct route from the main entrance to the lift. The route must (Sheet 3: Interior horizontal circulation): - be free of any obstacle or protruding object",
+"setting": "route from the main entrance to a lift; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1394,
+"source_row_key": "1370",
+"french": "Prévoir, près de chacune des entrées du bâtiment, une signalisation indiquant le parcours à suivre pour se rendre à l’ascenseur",
+"english": "Provide, near each of the entrances of the building, signage indicating the route to follow to reach the lift",
+"setting": "entrances of a building with a lift; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1395,
+"source_row_key": "1371",
+"french": "Choisir un ascenseur ayant une cabine profonde plutôt qu’une cabine large.",
+"english": "Choose a lift with a deep car rather than a wide car.",
+"setting": "lift in a building; recommended criterion, new buildings and renovation"
+},
+{
+"translation_id": 1396,
+"source_row_key": "1372",
+"french": "Appliquer les exigences de la norme CSA-B44 « Code de sécurité des ascenseurs et monte- charge », Appendice E «Exigences relatives aux ascenseurs pour personnes handicapées », pour tous les ascenseurs.",
+"english": "Apply the requirements of standard CSA-B44, “Safety code for elevators”, Appendix E, “Requirements for elevators for persons with physical disabilities”, to all lifts.",
+"setting": "lifts of a building; the source's criteria come on top of this Canadian standard, which is not held; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1397,
+"source_row_key": "1373",
+"french": "La porte de l’ascenseur doit être d’une couleur contrastant avec celle des murs adjacents",
+"english": "The door of the lift must be of a colour that contrasts with that of the walls beside it",
+"setting": "lift door against the walls beside it; no figure is given for the contrast here; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1398,
+"source_row_key": "1374",
+"french": "être situés à droite de la porte s’il n’y a qu’un seul ascenseur ou être centrés entre les ascenseurs, s’il y en a plusieurs",
+"english": "be located to the right of the door if there is only one lift or be centred between the lifts, if there are several",
+"setting": "call buttons of a lift, on the landing; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1399,
+"source_row_key": "1375",
+"french": "être marqués d’une flèche correspondant au sens de déplacement de l’ascenseur. Cette flèche doit être en relief, placée sur le bouton ou à sa gauche, d’une couleur contrastant avec le bouton.",
+"english": "be marked with an arrow corresponding to the direction of travel of the lift. This arrow must be raised, placed on the button or to its left, in a colour that contrasts with the button.",
+"setting": "call buttons of a lift, on the landing; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1400,
+"source_row_key": "1376",
+"french": "être d’une intensité lumineuse semblable à celle de la zone de circulation. Éviter les variations importantes entre des aménagements contigus.",
+"english": "be of a luminous intensity similar to that of the circulation area. Avoid large variations between adjoining spaces.",
+"setting": "landing in front of a lift; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1401,
+"source_row_key": "1377",
+"french": "Les surfaces réfléchissantes (miroirs, portes métalliques, etc.) ainsi que les luminaires mal dirigés constituent des sources potentielles d’éblouissement. Ils doivent être évités.",
+"english": "Reflective surfaces (mirrors, metal doors, etc.) and poorly aimed luminaires are potential sources of glare. They must be avoided.",
+"setting": "landing in front of a lift; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1402,
+"source_row_key": "1378",
+"french": "La signalisation au palier, devant l’ascenseur, doit comporter une identification de l’étage, une liste des activités ou des occupants ainsi que des informations directionnelles.",
+"english": "The signage on the landing, in front of the lift, must include an identification of the floor, a list of the activities or occupants, and directional information.",
+"setting": "landing in front of a lift; the signs are placed facing its door; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1403,
+"source_row_key": "1379",
+"french": "Le revêtement des surfaces intérieures (sol, murs, plafond) doit avoir un fini mat et (Fiche 8 : Couleur/Contraste): - les murs doivent être de couleur pâle, permettant de rehausser l’éclairage général",
+"english": "The covering of the interior surfaces (floor, walls, ceiling) must have a matt finish and (Sheet 8: Colour/Contrast): - the walls must be pale in colour, which enhances the general lighting",
+"setting": "inside of a lift car; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1404,
+"source_row_key": "1380",
+"french": "le revêtement du plancher doit être antidérapant",
+"english": "the floor covering must be slip-resistant",
+"setting": "floor of a lift car; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1405,
+"source_row_key": "1381",
+"french": "être d’une couleur contrastant avec la couleur de la paroi",
+"english": "be of a colour that contrasts with the colour of the wall of the car",
+"setting": "handrail in a lift car; no figure is given for the contrast; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1406,
+"source_row_key": "1382",
+"french": "en braille intégral (C), placés sous les symboles et les caractères visuels ou directement à gauche de ceux-ci",
+"english": "in uncontracted braille (C), placed under the visual symbols and characters or directly to the left of them",
+"setting": "buttons in a lift car; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1407,
+"source_row_key": "1383",
+"french": "Un système de communication en cas d’urgence est requis (norme CSA-B44, appendice « E »).",
+"english": "An emergency communication system is required (standard CSA-B44, Appendix “E”).",
+"setting": "lift car; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1408,
+"source_row_key": "1384",
+"french": "avoir des caractères d’une couleur contrastant d’au moins 70% avec la couleur de l’indicateur. Les caractères blancs ou pâles sur fond foncé offrent une meilleure visibilité.",
+"english": "have characters of a colour that contrasts by at least 70% with the colour of the indicator. White or pale characters on a dark background are easier to see.",
+"setting": "characters of the floor display in a lift car; contrast as the source defines it, (B1 - B2) x 100 / B1, not a difference of reflectance points; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1409,
+"source_row_key": "1385",
+"french": "émettre une tonalité au passage de chaque étage, indiquant le sens de déplacement de l’ascenseur : un coup de timbre pour la montée et deux coups pour la descente ou indiquer verbalement que l’appareil monte ou descend",
+"english": "emit a tone as each floor is passed, indicating the direction of travel of the lift: one chime for up and two chimes for down, or state verbally that the lift is going up or down",
+"setting": "lift car as it passes each floor; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1410,
+"source_row_key": "1386",
+"french": "favoriser les informations simples, brèves, claires et cohérentes",
+"english": "favour information that is simple, brief, clear and consistent",
+"setting": "signs seen, felt or heard in a building; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1411,
+"source_row_key": "1387",
+"french": "Identifier certaines installations (escalier, téléphone, toilette, etc.) par leur pictogramme accompagné de la dénomination",
+"english": "Identify certain facilities (stair, telephone, toilet, etc.) by their pictogram accompanied by the name",
+"setting": "facilities in a building; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1412,
+"source_row_key": "1388",
+"french": "Fournir un éclairage suffisant et uniforme, sans contre-jour, ombrage ni éblouissement",
+"english": "Provide sufficient and uniform lighting, without backlighting, shadow or glare",
+"setting": "signs in a building; 6.5 repeats it for a plan of the building; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1413,
+"source_row_key": "1389",
+"french": "choisir des couleurs distinctes pour identifier les zones ou les étages d'un bâtiment",
+"english": "choose distinct colours to identify the zones or the floors of a building",
+"setting": "zones and floors of a building; recommended criterion, new buildings and renovation"
+},
+{
+"translation_id": 1414,
+"source_row_key": "1390",
+"french": "Le fini du panneau doit être mat (coquille d'œuf), sans reflet.",
+"english": "The finish of the panel must be matt (eggshell), without reflections.",
+"setting": "panel of a sign; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1415,
+"source_row_key": "1391",
+"french": "Les polices ayant un espacement large entre les caractères offrent une meilleure lisibilité.",
+"english": "Typefaces with wide spacing between the characters are easier to read.",
+"setting": "signs in a building; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1416,
+"source_row_key": "1392",
+"french": "La hauteur des caractères doit être déterminée en fonction de la distance prévue entre le lecteur et la signalisation (distance de lecture).",
+"english": "The height of the characters must be determined according to the expected distance between the reader and the sign (reading distance).",
+"setting": "signs in a building; table 1 and the examples give the figures; sheets 2 and 5 repeat it for a reception counter and for the floor display of a lift; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1417,
+"source_row_key": "1393",
+"french": "Lorsque l’affichage est électronique, la hauteur minimale des caractères doit être augmentée d’au moins 35%.",
+"english": "When the display is electronic, the minimum height of the characters must be increased by at least 35%.",
+"setting": "electronic signs; an addition to the heights of table 1; sheet 5 repeats it for the floor display of a lift; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1418,
+"source_row_key": "1394",
+"french": "Les caractères « Helvetica», gras, sansérifs ou bâtons offrent une bonne lisibilité, à la fois tactile et visuelle.",
+"english": "“Helvetica” characters, bold, sans serif or block, are easy to read, both by touch and by sight.",
+"setting": "signs read by sight and touch; recommended criterion, new buildings and renovation"
+},
+{
+"translation_id": 1419,
+"source_row_key": "1395",
+"french": "Une transcription braille de la signalisation visuelle peut être ajoutée. Elle doit être alignée à gauche, sous les caractères en relief",
+"english": "A braille transcription of the visual signage may be added. It must be aligned to the left, under the raised characters",
+"setting": "signs read by sight and touch; uncontracted for 1 to 10 words, contracted for 10 words and more; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1420,
+"source_row_key": "1396",
+"french": "La signalisation sonore peut compléter la signalisation visuelle et la signalisation tactile.",
+"english": "Audible signage can complement visual signage and tactile signage.",
+"setting": "signs in a building; recommended criterion, new buildings and renovation"
+},
+{
+"translation_id": 1421,
+"source_row_key": "1397",
+"french": "L'information reliée à l'orientation générale (plan d’ensemble, répertoire d’étage) doit être placée près de l’entrée principale et, à chaque étage, à proximité de l’ascenseur ou de l’escalier",
+"english": "Information relating to general orientation (overall plan, floor directory) must be placed near the main entrance and, on each floor, close to the lift or the stair",
+"setting": "plans and directories of a building; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1422,
+"source_row_key": "1398",
+"french": "L'information concernant la direction doit se retrouver à tout endroit stratégique, tels qu’aux points de décision le long d’un parcours. Elle doit être répétée à intervalles réguliers pour les longs parcours",
+"english": "Information about direction must be found at every strategic place, such as decision points along a route. It must be repeated at regular intervals on long routes",
+"setting": "direction signs along a route; no interval is given; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1423,
+"source_row_key": "1399",
+"french": "au mur côté poignée, à 150 mm du cadre de la porte, le centre du panneau à une hauteur de 1500 mm du sol (Illustration 10); - sur la porte s’il est impossible de la placer au mur; - au mur à droite, pour une porte à deux vantaux",
+"english": "on the wall on the handle side, 150 mm from the door frame, the centre of the panel at a height of 1500 mm from the floor (Illustration 10); - on the door if it is impossible to place it on the wall; - on the wall to the right, for a double-leaf door",
+"setting": "sign that names a room or floor: on which side of its door it hangs; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1424,
+"source_row_key": "1400",
+"french": "Éviter l’éblouissement pouvant être causé par : - une surface vitrée (porte, fenêtre, puits de lumière), en installant un écran, un store, etc.; - un luminaire mal dirigé, en modifiant son orientation; - une surface réfléchissante ou brillante, en favorisant un fini mat.",
+"english": "Avoid the glare that may be caused by: - a glazed surface (door, window, skylight), by installing a screen, a blind, etc.; - a poorly aimed luminaire, by changing its direction; - a reflective or shiny surface, by favouring a matt finish.",
+"setting": "all rooms and routes of a building; the next sentence asks the same of any light source in a stair or corridor; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1425,
+"source_row_key": "1401",
+"french": "Éviter la formation de zones d’ombre. Aucun obstacle, objet ou personne ne doit obstruer la diffusion d’une source lumineuse.",
+"english": "Avoid the formation of areas of shadow. No obstacle, object or person must obstruct the spread of a light source.",
+"setting": "all rooms and routes of a building; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1426,
+"source_row_key": "1402",
+"french": "les variations importantes d’éclairage entre la lumière naturelle et la lumière artificielle doivent être réduites en prévoyant un éclairage de soir, un auvent, un pare-soleil dans le puits de lumière, etc.",
+"english": "large variations in lighting between natural light and artificial light must be reduced by providing evening lighting, a canopy, a sunshade in the skylight, etc.",
+"setting": "between natural and artificial light in a building; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1427,
+"source_row_key": "1403",
+"french": "les types « daylight » et « cool white » sont suggérés",
+"english": "the “daylight” and “cool white” types are suggested",
+"setting": "fluorescent lamps for the general lighting of a building; trade names of lamp colours, no colour temperature is given; recommended criterion, new buildings and renovation"
+},
+{
+"translation_id": 1428,
+"source_row_key": "1404",
+"french": "Comme éclairage dirigé, l’éclairage incandescent de type halogène offre une meilleure performance en termes d’intensité lumineuse, mais son utilisation doit faire l’objet d’une attention particulière pour éviter l’éblouissement et le dégagement de chaleur.",
+"english": "As directed lighting, halogen incandescent lighting performs better in terms of luminous intensity, but particular care must be taken in its use to avoid glare and the release of heat.",
+"setting": "directed lighting; the sheet marks this sentence neither minimum nor recommended"
+},
+{
+"translation_id": 1429,
+"source_row_key": "1405",
+"french": "Un contraste entre la couleur des murs et celle du plafond favorise une meilleure perception des dimensions d’une pièce.",
+"english": "A contrast between the colour of the walls and that of the ceiling helps in perceiving the dimensions of a room better.",
+"setting": "walls against ceiling; no figure is given for the contrast; recommended criterion, new buildings and renovation"
+},
+{
+"translation_id": 1430,
+"source_row_key": "1406",
+"french": "Des éléments de couleur contrastante peuvent aider à l’orientation et aux déplacements : plinthe murale, tapis (chemin de sol), revêtement de sol avec bordure contrastante, boiseries, main courante fixée au mur du corridor, etc.",
+"english": "Elements of contrasting colour can help with orientation and movement: skirting board, carpet (runner), floor covering with a contrasting border, woodwork, handrail fixed to the wall of the corridor, etc.",
+"setting": "routes inside a building; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1431,
+"source_row_key": "1407",
+"french": "un contraste d’au moins 70% entre la partie inférieure et le sol",
+"english": "a contrast of at least 70% between the lower part and the floor",
+"setting": "wall in two colours: its lower part against the floor; the upper part is to have sufficient contrast with the ceiling; contrast as the source defines it, (B1 - B2) x 100 / B1, not a difference of reflectance points; recommended criterion, new buildings and renovation"
+},
+{
+"translation_id": 1432,
+"source_row_key": "1408",
+"french": "Les couleurs à indice élevé de réflexion de la lumière doivent être utilisées pour les murs et les plafonds",
+"english": "Colours with a high light reflectance index must be used for the walls and the ceilings",
+"setting": "walls and ceilings inside a building; table 1 of the sheet gives the index of twelve named colours and the source sets no limit; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1433,
+"source_row_key": "1409",
+"french": "La couleur du mobilier et des objets décoratifs doit contraster avec la couleur de l’environnement (fauteuils foncés contre un mur pâle).",
+"english": "The colour of the furniture and the decorative objects must contrast with the colour of the surroundings (dark armchairs against a pale wall).",
+"setting": "furniture and decoration against what surrounds them; no figure is given for the contrast; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1434,
+"source_row_key": "1410",
+"french": "S’il s’agit d’un poteau, l’extrémité recourbée doit également se prolonger verticalement : . jusqu’à 680 mm du sol",
+"english": "If it is a post, the curved end must also extend vertically: . down to 680 mm from the floor",
+"setting": "end of a stair handrail that turns down along a post; it reaches down to this height; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1435,
+"source_row_key": "1411",
+"french": "de préférence, jusqu’à 300 mm du sol",
+"english": "preferably, down to 300 mm from the floor",
+"setting": "end of a stair handrail that turns down along a post; it reaches down to this height; recommended criterion, new buildings and renovation"
+},
+{
+"translation_id": 1436,
+"source_row_key": "1412",
+"french": "ajouter un tubulaire, tout le long de l’escalier, à 300 mm du sol, recourbé aux extrémités comme la main courante",
+"english": "add a tube, along the whole length of the stair, at 300 mm from the floor, curved back at the ends like the handrail",
+"setting": "tube along a stair whose handrail stands more than 100 mm from the wall, to bar the gap; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1437,
+"source_row_key": "1413",
+"french": "la barre inférieure étant au plus à 40 mm du sol",
+"english": "the lower bar being at most 40 mm from the floor",
+"setting": "lower bar of a barrier that closes a stair during repairs, where the barrier is made of two horizontal bars; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1438,
+"source_row_key": "1414",
+"french": "avoir une base repérable par la canne blanche (barres horizontales à au plus 680 mm du sol)",
+"english": "have a base that can be located with a white cane (horizontal bars at no more than 680 mm from the floor)",
+"setting": "horizontal bars at the base of a sloping panel that carries the plan of a building; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1439,
+"source_row_key": "1415",
+"french": "une large proportion de participants font valoir l’inconfort lié aux bruits forts et/ou non contrôlés et/ou répétitifs et/ou intermittents (ex. trafic, voisinage, appareil ménager, système de ventilation)",
+"english": "a large share of participants point to the discomfort linked to noises that are loud and/or not controlled and/or repetitive and/or intermittent (e.g. traffic, neighbourhood, household appliance, ventilation system)",
+"setting": "homes; no sound level is given; interviews with 42 autistic adults in Quebec"
+},
+{
+"translation_id": 1440,
+"source_row_key": "1416",
+"french": "C’est vraiment important que les maisons soient isolées du bruit, parce que si je suis en train de lire, regarder la télé ou même travailler, un simple petit tic tic tic va me rendre complètement fou.",
+"english": "It is really important that houses are insulated from noise, because if I am reading, watching television or even working, one simple little tick tick tick will drive me completely mad.",
+"setting": "homes; words of one autistic man, quoted in the report"
+},
+{
+"translation_id": 1441,
+"source_row_key": "1417",
+"french": "plusieurs participants ont mentionné l’importance que les systèmes mis en place permettent à la personne de contrôler les ambiances sensorielles du lieu d’habitation",
+"english": "several participants mentioned the importance of the systems put in place allowing the person to control the sensory atmosphere of the dwelling",
+"setting": "homes; table 6 gives control of the spaces as raised by 34 of 42; interviews with 42 autistic adults in Quebec"
+},
+{
+"translation_id": 1442,
+"source_row_key": "1418",
+"french": "plusieurs souhaitent un espace privé à même le chez soi, qui permet de se retirer ou de ressourcer au besoin, d’autant plus lorsque la personne partage son lieu de vie avec d’autres personnes",
+"english": "several would like a private space within the home, which makes it possible to withdraw or recover when needed, all the more when the person shares the place where they live with other people",
+"setting": "homes shared with others; interviews with 42 autistic adults in Quebec"
+},
+{
+"translation_id": 1443,
+"source_row_key": "1419",
+"french": "L’organisation des espaces peut être source de confusion et d’anxiété pour plusieurs personnes autistes.",
+"english": "The way spaces are organized can be a source of confusion and anxiety for several autistic people.",
+"setting": "homes and neighbourhoods; interviews with 42 autistic adults in Quebec"
+},
+{
+"translation_id": 1444,
+"source_row_key": "1420",
+"french": "que la cuisine soit vraiment une cuisine, que le séjour soit vraiment un séjour et la salle à manger soit vraiment une salle à manger",
+"english": "that the kitchen really be a kitchen, that the living room really be a living room and that the dining room really be a dining room",
+"setting": "homes: each room has one clear use; words of one participant, given as the example for a theme that all 42 raise"
+},
+{
+"translation_id": 1445,
+"source_row_key": "1421",
+"french": "les participants font ressortir l’importance que l’information sur l’usage des lieux soit facilement perçue, comprise et sans ambiguïté",
+"english": "the participants bring out how important it is that information on the use of places be easily perceived, understood and unambiguous",
+"setting": "homes, shared places to live and neighbourhoods; interviews with 42 autistic adults in Quebec"
+},
+{
+"translation_id": 1446,
+"source_row_key": "1422",
+"french": "les participants évoquent des idées comme la grandeur et la quantité des pièces pour supporter l’expression de leurs intérêts",
+"english": "the participants bring up ideas such as the size and the number of rooms to support the expression of their interests",
+"setting": "homes: room for the activities that a person cares about; interviews with 42 autistic adults in Quebec"
+},
+{
+"translation_id": 1447,
+"source_row_key": "1423",
+"french": "des logements qui proposent souvent une seule chambre",
+"english": "dwellings that often offer only one bedroom",
+"setting": "dwellings meant for autistic people, seen by those who live as a couple or are parents; interviews with 42 autistic adults in Quebec"
+},
+{
+"translation_id": 1448,
+"source_row_key": "1424",
+"french": "certains voient la cohabitation comme un irritant et ne veulent pas un espace trop grand",
+"english": "some see living with others as an irritant and do not want too large a space",
+"setting": "very small houses near nature, one of the kinds of home that participants propose; interviews with 42 autistic adults in Quebec"
+},
+{
+"translation_id": 1449,
+"source_row_key": "1425",
+"french": "plusieurs personnes souhaitent avoir un lieu qui s’adapte afin de répondre à leurs besoins au long cours",
+"english": "several people would like to have a place that adapts in order to meet their needs over the long term",
+"setting": "homes, as needs change over a life; table 6 gives flexible and adaptable surroundings as raised by 28 of 42; interviews with 42 autistic adults in Quebec"
+},
+{
+"translation_id": 1450,
+"source_row_key": "1426",
+"french": "Un logement inadapté entraîne des répercussions à différents égards (anxiété, fatigue, etc.) qui pour plusieurs freinent le déploiement de leurs capacités au travail.",
+"english": "An unsuitable dwelling has repercussions in various respects (anxiety, fatigue, etc.) which, for several, hold back the use of their abilities at work.",
+"setting": "homes; interviews with 42 autistic adults in Quebec"
+},
+{
+"translation_id": 1451,
+"source_row_key": "1427",
+"french": "Plusieurs participants mentionnent vivre dans un logement insalubre ou en mauvais état (qualité des matériaux de construction, qualité des portes et fenêtres, présence de moisissure)",
+"english": "Several participants mention living in a dwelling that is unhealthy or in poor condition (quality of the building materials, quality of the doors and windows, presence of mould)",
+"setting": "homes of the participants, above all rented ones; interviews with 42 autistic adults in Quebec"
+},
+{
+"translation_id": 1452,
+"source_row_key": "1428",
+"french": "Le logement est bien souvent mal insonorisé, mal isolé et souvent peu climatisé.",
+"english": "The home is very often poorly soundproofed, poorly insulated and often has little air conditioning.",
+"setting": "homes of the participants, above all rented ones; heat troubles half of them; interviews with 42 autistic adults in Quebec"
+},
+{
+"translation_id": 1453,
+"source_row_key": "1429",
+"french": "Le toucher aussi, des comptoirs qui sont doux",
+"english": "Touch as well, worktops that are smooth",
+"setting": "worktops at home; words of one participant, given as the example for touch, a theme that 11 of 42 raise"
+},
+{
+"translation_id": 1454,
+"source_row_key": "1430",
+"french": "près du tiers souhaite pouvoir avoir un espace de partage/ d’échange/de rencontre à proximité du lieu d’habitation (p. ex. salle à même la bâtisse",
+"english": "nearly a third would like to be able to have a space for sharing, exchange or meeting close to where they live (e.g. a room within the building",
+"setting": "residential buildings and neighbourhoods; the person chooses when to meet others; the report numbers this section 3.3.2 a second time; interviews with 42 autistic adults in Quebec"
+},
+{
+"translation_id": 1455,
+"source_row_key": "1431",
+"french": "la possibilité d’adapter et de personnaliser les espaces permet, par exemple, d’exprimer son identité",
+"english": "the possibility of adapting and personalizing the spaces makes it possible, for example, to express one's identity",
+"setting": "homes; table 6 gives making the place one's own as raised by 31 of 42; interviews with 42 autistic adults in Quebec"
+}
+]

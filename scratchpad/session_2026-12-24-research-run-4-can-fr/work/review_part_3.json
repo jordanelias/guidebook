@@ -1,0 +1,632 @@
+[
+{
+"translation_id": 1276,
+"source_row_key": "1252",
+"french": "un corridor: entre 50 et 100 mm",
+"english": "a corridor: between 50 and 100 mm",
+"setting": "signs in a corridor; the source gives the figure as an example and lets the reading distance decide; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1277,
+"source_row_key": "1253",
+"french": "un répertoire d’étage: entre 15 et 25 mm",
+"english": "a floor directory: between 15 and 25 mm",
+"setting": "directory of a floor; the source gives the figure as an example and lets the reading distance decide; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1278,
+"source_row_key": "1254",
+"french": "l’entrée principale du bâtiment: au moins 150 mm",
+"english": "the main entrance of the building: at least 150 mm",
+"setting": "main entrance of a building; the source gives the figure as an example and lets the reading distance decide; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1279,
+"source_row_key": "1255",
+"french": "9,00 m (30') 300 mm (12\")",
+"english": "9.00 m (30') 300 mm (12\")",
+"setting": "sign read from up to 9.00 m; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1280,
+"source_row_key": "1256",
+"french": "6,00 m (20') 200 mm (8\")",
+"english": "6.00 m (20') 200 mm (8\")",
+"setting": "sign read from up to 6.00 m; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1281,
+"source_row_key": "1257",
+"french": "4,60 m (15') 150 mm (6\")",
+"english": "4.60 m (15') 150 mm (6\")",
+"setting": "sign read from up to 4.60 m; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1282,
+"source_row_key": "1258",
+"french": "3,00 m (10') 100 mm (4\")",
+"english": "3.00 m (10') 100 mm (4\")",
+"setting": "sign read from up to 3.00 m; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1283,
+"source_row_key": "1259",
+"french": "2,30 m (7'6\") 75 mm (3\")",
+"english": "2.30 m (7'6\") 75 mm (3\")",
+"setting": "sign read from up to 2.30 m; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1284,
+"source_row_key": "1260",
+"french": "1,50 m (5') 50 mm (2\")",
+"english": "1.50 m (5') 50 mm (2\")",
+"setting": "sign read from up to 1.50 m; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1285,
+"source_row_key": "1261",
+"french": "0,76 m (30\") 25 mm (1\")",
+"english": "0.76 m (30\") 25 mm (1\")",
+"setting": "sign read from up to 0.76 m; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1286,
+"source_row_key": "1262",
+"french": "être placées sur le jambage de la porte, à une hauteur de 1830 mm ou être centrées au-dessus de la porte, entre 2000 et 2400 mm de hauteur",
+"english": "be placed on the jamb of the door at a height of 1830 mm, or be centred above the door, between 2000 and 2400 mm high",
+"setting": "light signal of a lift's arrival, on the jamb of the door; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1287,
+"source_row_key": "1263",
+"french": "être placées sur le jambage de la porte, à une hauteur de 1830 mm ou être centrées au-dessus de la porte, entre 2000 et 2400 mm de hauteur",
+"english": "be placed on the jamb of the door at a height of 1830 mm, or be centred above the door, between 2000 and 2400 mm high",
+"setting": "light signal of a lift's arrival, centred above the door; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1288,
+"source_row_key": "1264",
+"french": "Les objets devraient être placés en alcôve et ne pas faire saillie de plus de 100 mm dans la zone de déplacement.",
+"english": "Objects should be placed in an alcove and not stand out more than 100 mm into the area of movement.",
+"setting": "objects on a wall beside a route; one that stands out further must be detectable with a white cane; the sheet prints no level beside this sentence, which is worded as advice (should)"
+},
+{
+"translation_id": 1289,
+"source_row_key": "1265",
+"french": "Une zone de déplacement très large peut nuire à l’orientation.",
+"english": "A very wide area of movement can hinder orientation.",
+"setting": "space in which people walk inside a building: more width is not always better for a person who cannot see its edges; no figure is given; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1290,
+"source_row_key": "1266",
+"french": "Un environnement sensoriel inadapté constitue une source importante d’inconfort et d’anxiété dans le contexte du chez-soi, pouvant mener pour certains à une hausse de l’anxiété, à la détresse, aux crises autistiques ou à une rupture de fonctionnement.",
+"english": "An unsuitable sensory environment is a major source of discomfort and anxiety in the context of the home, which for some can lead to a rise in anxiety, to distress, to autistic crises or to a breakdown in functioning.",
+"setting": "homes; interviews with 42 autistic adults in Quebec"
+},
+{
+"translation_id": 1291,
+"source_row_key": "1267",
+"french": "mais qui n’inclut pas des aménagements pour les personnes autistes (ex. contrôle du bruit)",
+"english": "but which does not include arrangements for autistic people (e.g. noise control)",
+"setting": "programmes for adapting homes, which make it easier to get into a building; interviews with 42 autistic adults in Quebec"
+},
+{
+"translation_id": 1292,
+"source_row_key": "1268",
+"french": "Le Code de construction du Québec, qui contient des exigences minimales de conception sans obstacles, n’est pas suffisant pour aménager des environnements pouvant être fréquentés aisément par les personnes ayant une déficience visuelle.",
+"english": "The Quebec Construction Code, which contains minimum requirements for barrier-free design, is not sufficient for laying out environments that people with a visual impairment can use with ease.",
+"setting": "buildings and public places in Quebec; the code meant is that in force since 7 November 2000 (glossary of the source)"
+},
+{
+"translation_id": 1293,
+"source_row_key": "1269",
+"french": "Bei allfälligen Vorwärtsfahrten abwärts in Perronbereichen mit Längsneigung zwischen 12 % ≤ 18 % sind abrupte Richtungswechsel von 90° infolge Kippgefahr* zu vermeiden.",
+"english": "If travelling forwards downhill in platform areas with a longitudinal slope between 12 % ≤ 18 %, abrupt changes of direction of 90° are to be avoided because of the danger of tipping.",
+"setting": "railway platform sloping along its length, electric wheelchairs driven by the user: the range in which a sharp turn while going downhill forwards may tip the wheelchair; a condition, not a recommended slope"
+},
+{
+"translation_id": 1294,
+"source_row_key": "1270",
+"french": "Das Gesamtgewicht von max. 300 kg für Elektrorollstühle kann durch die Kraft von Hilfspersonen auf den zur Diskussion stehenden Perronlängsneigungen nicht bewegt oder gesichert werden.",
+"english": "The total weight of max. 300 kg for electric wheelchairs cannot be moved or secured by the strength of helpers on the longitudinal platform slopes under discussion.",
+"setting": "platforms sloping more than 6 and up to 18 % along their length"
+},
+{
+"translation_id": 1295,
+"source_row_key": "1271",
+"french": "Recommander des équipements adaptés et des modifications physiques, notamment des barres d’appui, des mains courantes, des rampes, des sièges de toilette surélevés et d’autres équipements adaptés dans tout le domicile.",
+"english": "Recommend adapted equipment and physical modifications, in particular grab bars, handrails, ramps, raised toilet seats and other adapted equipment throughout the home.",
+"setting": "homes: named in the paper's list of what the occupational therapist's part generally includes, after an assessment of the person and the home; the paper sets no criterion for it and gives no ground"
+},
+{
+"translation_id": 1296,
+"source_row_key": "1272",
+"french": "Recommander des équipements adaptés et des modifications physiques, notamment des barres d’appui, des mains courantes, des rampes, des sièges de toilette surélevés et d’autres équipements adaptés dans tout le domicile.",
+"english": "Recommend adapted equipment and physical modifications, in particular grab bars, handrails, ramps, raised toilet seats and other adapted equipment throughout the home.",
+"setting": "homes: named in the paper's list of what the occupational therapist's part generally includes, after an assessment of the person and the home; the paper sets no criterion for it and gives no ground"
+},
+{
+"translation_id": 1297,
+"source_row_key": "1273",
+"french": "Recommander des équipements adaptés et des modifications physiques, notamment des barres d’appui, des mains courantes, des rampes, des sièges de toilette surélevés et d’autres équipements adaptés dans tout le domicile.",
+"english": "Recommend adapted equipment and physical modifications, in particular grab bars, handrails, ramps, raised toilet seats and other adapted equipment throughout the home.",
+"setting": "homes: named in the paper's list of what the occupational therapist's part generally includes, after an assessment of the person and the home; the paper sets no criterion for it and gives no ground"
+},
+{
+"translation_id": 1298,
+"source_row_key": "1274",
+"french": "Recommander des équipements adaptés et des modifications physiques, notamment des barres d’appui, des mains courantes, des rampes, des sièges de toilette surélevés et d’autres équipements adaptés dans tout le domicile.",
+"english": "Recommend adapted equipment and physical modifications, in particular grab bars, handrails, ramps, raised toilet seats and other adapted equipment throughout the home.",
+"setting": "homes: named in the paper's list of what the occupational therapist's part generally includes, after an assessment of the person and the home; the paper sets no criterion for it and gives no ground"
+},
+{
+"translation_id": 1299,
+"source_row_key": "1275",
+"french": "Recommander des accessoires ergonomiques, tels que des poignées d’armoire en forme de D et des robinets mains libres, réglables et dotés d’un contrôle de la température.",
+"english": "Recommend ergonomic accessories, such as D-shaped cabinet handles and hands-free taps that are adjustable and have a temperature control.",
+"setting": "homes: named in the paper's list of what the occupational therapist's part generally includes, after an assessment of the person and the home; the paper sets no criterion for it and gives no ground"
+},
+{
+"translation_id": 1300,
+"source_row_key": "1276",
+"french": "Recommander des accessoires ergonomiques, tels que des poignées d’armoire en forme de D et des robinets mains libres, réglables et dotés d’un contrôle de la température.",
+"english": "Recommend ergonomic accessories, such as D-shaped cabinet handles and hands-free taps that are adjustable and have a temperature control.",
+"setting": "homes: named in the paper's list of what the occupational therapist's part generally includes, after an assessment of the person and the home; the paper sets no criterion for it and gives no ground"
+},
+{
+"translation_id": 1301,
+"source_row_key": "1277",
+"french": "d’au moins 200 lux; - de préférence, 400 lux",
+"english": "at least 200 lux; - preferably, 400 lux",
+"setting": "general lighting of a stair; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1302,
+"source_row_key": "1278",
+"french": "d’au moins 200 lux; - de préférence, 400 lux",
+"english": "at least 200 lux; - preferably, 400 lux",
+"setting": "general lighting of a stair; recommended criterion, new buildings and renovation"
+},
+{
+"translation_id": 1303,
+"source_row_key": "1279",
+"french": "d’au moins 300 lux; - de préférence, 600 lux",
+"english": "at least 300 lux; - preferably, 600 lux",
+"setting": "directed lighting on the steps of a stair; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1304,
+"source_row_key": "1280",
+"french": "d’au moins 300 lux; - de préférence, 600 lux",
+"english": "at least 300 lux; - preferably, 600 lux",
+"setting": "directed lighting on the steps of a stair; recommended criterion, new buildings and renovation"
+},
+{
+"translation_id": 1305,
+"source_row_key": "1281",
+"french": "être d’au moins 200 lux; - de préférence, être de 400 lux",
+"english": "be at least 200 lux; - preferably, be 400 lux",
+"setting": "landing in front of a lift; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1306,
+"source_row_key": "1282",
+"french": "être d’au moins 200 lux; - de préférence, être de 400 lux",
+"english": "be at least 200 lux; - preferably, be 400 lux",
+"setting": "landing in front of a lift; recommended criterion, new buildings and renovation"
+},
+{
+"translation_id": 1307,
+"source_row_key": "1283",
+"french": "être d’au moins 200 lux; - de préférence, être de 400 lux",
+"english": "be at least 200 lux; - preferably, be 400 lux",
+"setting": "general lighting inside a lift car; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1308,
+"source_row_key": "1284",
+"french": "être d’au moins 200 lux; - de préférence, être de 400 lux",
+"english": "be at least 200 lux; - preferably, be 400 lux",
+"setting": "general lighting inside a lift car; recommended criterion, new buildings and renovation"
+},
+{
+"translation_id": 1309,
+"source_row_key": "1285",
+"french": "- Extérieur - chemins d’accès - escaliers et rampes - entrée principale - portes d'entrée 50 100 100 100 100 200 200 200",
+"english": "- Outdoors - access paths - stairs and ramps - main entrance - entrance doors 50 100 100 100 100 200 200 200",
+"setting": "paths to a building, outdoors, in lux: the amount that the source suggests for people with a visual impairment; the quoted line of the table holds the other amounts too"
+},
+{
+"translation_id": 1310,
+"source_row_key": "1286",
+"french": "- Extérieur - chemins d’accès - escaliers et rampes - entrée principale - portes d'entrée 50 100 100 100 100 200 200 200",
+"english": "- Outdoors - access paths - stairs and ramps - main entrance - entrance doors 50 100 100 100 100 200 200 200",
+"setting": "paths to a building, outdoors, in lux: the amount of the lighting society's standard (IES), as the source reports it; the source suggests twice as much for people with a visual impairment, so this is not its own criterion"
+},
+{
+"translation_id": 1311,
+"source_row_key": "1287",
+"french": "- Extérieur - chemins d’accès - escaliers et rampes - entrée principale - portes d'entrée 50 100 100 100 100 200 200 200",
+"english": "- Outdoors - access paths - stairs and ramps - main entrance - entrance doors 50 100 100 100 100 200 200 200",
+"setting": "stairs and ramps outdoors, in lux: the amount that the source suggests for people with a visual impairment; the quoted line of the table holds the other amounts too"
+},
+{
+"translation_id": 1312,
+"source_row_key": "1288",
+"french": "- Extérieur - chemins d’accès - escaliers et rampes - entrée principale - portes d'entrée 50 100 100 100 100 200 200 200",
+"english": "- Outdoors - access paths - stairs and ramps - main entrance - entrance doors 50 100 100 100 100 200 200 200",
+"setting": "stairs and ramps outdoors, in lux: the amount of the lighting society's standard (IES), as the source reports it; the source suggests twice as much for people with a visual impairment, so this is not its own criterion"
+},
+{
+"translation_id": 1313,
+"source_row_key": "1289",
+"french": "- Extérieur - chemins d’accès - escaliers et rampes - entrée principale - portes d'entrée 50 100 100 100 100 200 200 200",
+"english": "- Outdoors - access paths - stairs and ramps - main entrance - entrance doors 50 100 100 100 100 200 200 200",
+"setting": "main entrance, outdoors, in lux: the amount that the source suggests for people with a visual impairment; the quoted line of the table holds the other amounts too"
+},
+{
+"translation_id": 1314,
+"source_row_key": "1290",
+"french": "- Extérieur - chemins d’accès - escaliers et rampes - entrée principale - portes d'entrée 50 100 100 100 100 200 200 200",
+"english": "- Outdoors - access paths - stairs and ramps - main entrance - entrance doors 50 100 100 100 100 200 200 200",
+"setting": "main entrance, outdoors, in lux: the amount of the lighting society's standard (IES), as the source reports it; the source suggests twice as much for people with a visual impairment, so this is not its own criterion"
+},
+{
+"translation_id": 1315,
+"source_row_key": "1291",
+"french": "- Extérieur - chemins d’accès - escaliers et rampes - entrée principale - portes d'entrée 50 100 100 100 100 200 200 200",
+"english": "- Outdoors - access paths - stairs and ramps - main entrance - entrance doors 50 100 100 100 100 200 200 200",
+"setting": "entrance doors, outdoors, in lux: the amount that the source suggests for people with a visual impairment; the quoted line of the table holds the other amounts too"
+},
+{
+"translation_id": 1316,
+"source_row_key": "1292",
+"french": "- Extérieur - chemins d’accès - escaliers et rampes - entrée principale - portes d'entrée 50 100 100 100 100 200 200 200",
+"english": "- Outdoors - access paths - stairs and ramps - main entrance - entrance doors 50 100 100 100 100 200 200 200",
+"setting": "entrance doors, outdoors, in lux: the amount of the lighting society's standard (IES), as the source reports it; the source suggests twice as much for people with a visual impairment, so this is not its own criterion"
+},
+{
+"translation_id": 1317,
+"source_row_key": "1293",
+"french": "sur l'interphone, le kiosque d’information, le panneau indicateur, la signalisation, l’aire d’attente et les équipements (boîte aux lettres, téléphone, distributrices). 100 200 200 400",
+"english": "on the intercom, the information kiosk, the indicator panel, the signage, the waiting area and the equipment (letter box, telephone, vending machines). 100 200 200 400",
+"setting": "general lighting of a vestibule or entrance hall, in lux: the amount that the source suggests for people with a visual impairment; the quoted line of the table holds the other amounts too"
+},
+{
+"translation_id": 1318,
+"source_row_key": "1294",
+"french": "sur l'interphone, le kiosque d’information, le panneau indicateur, la signalisation, l’aire d’attente et les équipements (boîte aux lettres, téléphone, distributrices). 100 200 200 400",
+"english": "on the intercom, the information kiosk, the indicator panel, the signage, the waiting area and the equipment (letter box, telephone, vending machines). 100 200 200 400",
+"setting": "general lighting of a vestibule or entrance hall, in lux: the amount of the lighting society's standard (IES), as the source reports it; the source suggests twice as much for people with a visual impairment, so this is not its own criterion"
+},
+{
+"translation_id": 1319,
+"source_row_key": "1295",
+"french": "sur l'interphone, le kiosque d’information, le panneau indicateur, la signalisation, l’aire d’attente et les équipements (boîte aux lettres, téléphone, distributrices). 100 200 200 400",
+"english": "on the intercom, the information kiosk, the indicator panel, the signage, the waiting area and the equipment (letter box, telephone, vending machines). 100 200 200 400",
+"setting": "directed lighting in a vestibule or entrance hall, on intercom, information desk, signs, waiting area and equipment, in lux: the amount that the source suggests for people with a visual impairment; the quoted line of the table holds the other amounts too"
+},
+{
+"translation_id": 1320,
+"source_row_key": "1296",
+"french": "sur l'interphone, le kiosque d’information, le panneau indicateur, la signalisation, l’aire d’attente et les équipements (boîte aux lettres, téléphone, distributrices). 100 200 200 400",
+"english": "on the intercom, the information kiosk, the indicator panel, the signage, the waiting area and the equipment (letter box, telephone, vending machines). 100 200 200 400",
+"setting": "directed lighting in a vestibule or entrance hall, on intercom, information desk, signs, waiting area and equipment, in lux: the amount of the lighting society's standard (IES), as the source reports it; the source suggests twice as much for people with a visual impairment, so this is not its own criterion"
+},
+{
+"translation_id": 1321,
+"source_row_key": "1297",
+"french": "sur les portes, la signalisation et les équipements. 100 150 200 300",
+"english": "on the doors, the signage and the equipment. 100 150 200 300",
+"setting": "general lighting of corridors, in lux: the amount that the source suggests for people with a visual impairment; the quoted line of the table holds the other amounts too"
+},
+{
+"translation_id": 1322,
+"source_row_key": "1298",
+"french": "sur les portes, la signalisation et les équipements. 100 150 200 300",
+"english": "on the doors, the signage and the equipment. 100 150 200 300",
+"setting": "general lighting of corridors, in lux: the amount of the lighting society's standard (IES), as the source reports it; the source suggests twice as much for people with a visual impairment, so this is not its own criterion"
+},
+{
+"translation_id": 1323,
+"source_row_key": "1299",
+"french": "sur les portes, la signalisation et les équipements. 100 150 200 300",
+"english": "on the doors, the signage and the equipment. 100 150 200 300",
+"setting": "directed lighting in corridors, on doors, signs and equipment, in lux: the amount that the source suggests for people with a visual impairment; the quoted line of the table holds the other amounts too"
+},
+{
+"translation_id": 1324,
+"source_row_key": "1300",
+"french": "sur les portes, la signalisation et les équipements. 100 150 200 300",
+"english": "on the doors, the signage and the equipment. 100 150 200 300",
+"setting": "directed lighting in corridors, on doors, signs and equipment, in lux: the amount of the lighting society's standard (IES), as the source reports it; the source suggests twice as much for people with a visual impairment, so this is not its own criterion"
+},
+{
+"translation_id": 1325,
+"source_row_key": "1301",
+"french": "- Escaliers - éclairage général - éclairage dirigé : . sur les marches et paliers. 200 300 400 600",
+"english": "- Stairs - general lighting - directed lighting: . on the steps and landings. 200 300 400 600",
+"setting": "general lighting of stairs, in lux: the amount that the source suggests for people with a visual impairment; the quoted line of the table holds the other amounts too"
+},
+{
+"translation_id": 1326,
+"source_row_key": "1302",
+"french": "- Escaliers - éclairage général - éclairage dirigé : . sur les marches et paliers. 200 300 400 600",
+"english": "- Stairs - general lighting - directed lighting: . on the steps and landings. 200 300 400 600",
+"setting": "general lighting of stairs, in lux: the amount of the lighting society's standard (IES), as the source reports it; the source suggests twice as much for people with a visual impairment, so this is not its own criterion"
+},
+{
+"translation_id": 1327,
+"source_row_key": "1303",
+"french": "- Escaliers - éclairage général - éclairage dirigé : . sur les marches et paliers. 200 300 400 600",
+"english": "- Stairs - general lighting - directed lighting: . on the steps and landings. 200 300 400 600",
+"setting": "directed lighting on the steps and landings of stairs, in lux: the amount that the source suggests for people with a visual impairment; the quoted line of the table holds the other amounts too"
+},
+{
+"translation_id": 1328,
+"source_row_key": "1304",
+"french": "- Escaliers - éclairage général - éclairage dirigé : . sur les marches et paliers. 200 300 400 600",
+"english": "- Stairs - general lighting - directed lighting: . on the steps and landings. 200 300 400 600",
+"setting": "directed lighting on the steps and landings of stairs, in lux: the amount of the lighting society's standard (IES), as the source reports it; the source suggests twice as much for people with a visual impairment, so this is not its own criterion"
+},
+{
+"translation_id": 1329,
+"source_row_key": "1305",
+"french": "éclairage général à l'intérieur de la cabine - éclairage général à l'extérieur de la cabine - éclairage dirigé : . sur les boutons de commande. 200 200 200 400 400 400",
+"english": "general lighting inside the car - general lighting outside the car - directed lighting: . on the control buttons. 200 200 200 400 400 400",
+"setting": "general lighting inside a lift car, in lux: the amount that the source suggests for people with a visual impairment; the quoted line of the table holds the other amounts too"
+},
+{
+"translation_id": 1330,
+"source_row_key": "1306",
+"french": "éclairage général à l'intérieur de la cabine - éclairage général à l'extérieur de la cabine - éclairage dirigé : . sur les boutons de commande. 200 200 200 400 400 400",
+"english": "general lighting inside the car - general lighting outside the car - directed lighting: . on the control buttons. 200 200 200 400 400 400",
+"setting": "general lighting inside a lift car, in lux: the amount of the lighting society's standard (IES), as the source reports it; the source suggests twice as much for people with a visual impairment, so this is not its own criterion"
+},
+{
+"translation_id": 1331,
+"source_row_key": "1307",
+"french": "éclairage général à l'intérieur de la cabine - éclairage général à l'extérieur de la cabine - éclairage dirigé : . sur les boutons de commande. 200 200 200 400 400 400",
+"english": "general lighting inside the car - general lighting outside the car - directed lighting: . on the control buttons. 200 200 200 400 400 400",
+"setting": "general lighting outside a lift car, in lux: the amount that the source suggests for people with a visual impairment; the quoted line of the table holds the other amounts too"
+},
+{
+"translation_id": 1332,
+"source_row_key": "1308",
+"french": "éclairage général à l'intérieur de la cabine - éclairage général à l'extérieur de la cabine - éclairage dirigé : . sur les boutons de commande. 200 200 200 400 400 400",
+"english": "general lighting inside the car - general lighting outside the car - directed lighting: . on the control buttons. 200 200 200 400 400 400",
+"setting": "general lighting outside a lift car, in lux: the amount of the lighting society's standard (IES), as the source reports it; the source suggests twice as much for people with a visual impairment, so this is not its own criterion"
+},
+{
+"translation_id": 1333,
+"source_row_key": "1309",
+"french": "éclairage général à l'intérieur de la cabine - éclairage général à l'extérieur de la cabine - éclairage dirigé : . sur les boutons de commande. 200 200 200 400 400 400",
+"english": "general lighting inside the car - general lighting outside the car - directed lighting: . on the control buttons. 200 200 200 400 400 400",
+"setting": "directed lighting on the control buttons of a lift, in lux: the amount that the source suggests for people with a visual impairment; the quoted line of the table holds the other amounts too"
+},
+{
+"translation_id": 1334,
+"source_row_key": "1310",
+"french": "éclairage général à l'intérieur de la cabine - éclairage général à l'extérieur de la cabine - éclairage dirigé : . sur les boutons de commande. 200 200 200 400 400 400",
+"english": "general lighting inside the car - general lighting outside the car - directed lighting: . on the control buttons. 200 200 200 400 400 400",
+"setting": "directed lighting on the control buttons of a lift, in lux: the amount of the lighting society's standard (IES), as the source reports it; the source suggests twice as much for people with a visual impairment, so this is not its own criterion"
+},
+{
+"translation_id": 1335,
+"source_row_key": "1311",
+"french": "sur la surface de travail. 300 500 600 1000",
+"english": "on the work surface. 300 500 600 1000",
+"setting": "general lighting of an office, in lux: the amount that the source suggests for people with a visual impairment; the quoted line of the table holds the other amounts too"
+},
+{
+"translation_id": 1336,
+"source_row_key": "1312",
+"french": "sur la surface de travail. 300 500 600 1000",
+"english": "on the work surface. 300 500 600 1000",
+"setting": "general lighting of an office, in lux: the amount of the lighting society's standard (IES), as the source reports it; the source suggests twice as much for people with a visual impairment, so this is not its own criterion"
+},
+{
+"translation_id": 1337,
+"source_row_key": "1313",
+"french": "sur la surface de travail. 300 500 600 1000",
+"english": "on the work surface. 300 500 600 1000",
+"setting": "directed lighting on the work surface of an office, in lux: the amount that the source suggests for people with a visual impairment; the quoted line of the table holds the other amounts too"
+},
+{
+"translation_id": 1338,
+"source_row_key": "1314",
+"french": "sur la surface de travail. 300 500 600 1000",
+"english": "on the work surface. 300 500 600 1000",
+"setting": "directed lighting on the work surface of an office, in lux: the amount of the lighting society's standard (IES), as the source reports it; the source suggests twice as much for people with a visual impairment, so this is not its own criterion"
+},
+{
+"translation_id": 1339,
+"source_row_key": "1315",
+"french": "Implanter le bâtiment de telle sorte que les entrées et les chemins d’accès soient au même niveau (plain-pied).",
+"english": "Site the building in such a way that the entrances and the access paths are at the same level (at grade).",
+"setting": "entrances of a building and the paths to them; recommended criterion, new buildings and renovation"
+},
+{
+"translation_id": 1340,
+"source_row_key": "1316",
+"french": "Faciliter l’orientation en évitant les espaces vastes et uniformes.",
+"english": "Make orientation easier by avoiding vast and uniform spaces.",
+"setting": "outside a building; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1341,
+"source_row_key": "1317",
+"french": "Pour être facile à repérer, l’entrée principale du bâtiment doit (Illustration 1): - être en retrait ou en saillie; - être ni à angle, ni trop près du coin du bâtiment",
+"english": "To be easy to locate, the main entrance of the building must (Illustration 1): - be set back or project; - be neither at an angle nor too close to the corner of the building",
+"setting": "main entrance of a building; the source also asks for columns, plants or a canopy to mark it off; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1342,
+"source_row_key": "1318",
+"french": "avoir un chemin d’accès distinct, muni d’un revêtement de sol contrastant visuellement et tactilement avec l’environnement",
+"english": "have a distinct access path, provided with a ground covering that contrasts visually and to the touch with its surroundings",
+"setting": "path to the main entrance of a building; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1343,
+"source_row_key": "1319",
+"french": "Placer le numéro civique et le nom du bâtiment (Fiche 6 : Signalisation): - à un endroit prévisible, visible de la voie publique",
+"english": "Place the civic number and the name of the building (Sheet 6: Signage): - in a predictable place, visible from the public road",
+"setting": "house number and name of a building; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1344,
+"source_row_key": "1320",
+"french": "Éclairer adéquatement les chemins d’accès, les entrées du bâtiment et la signalisation",
+"english": "Light the access paths, the entrances of the building and the signage adequately",
+"setting": "outside a building; that no excessive areas of shadow result is asked for beside it; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1345,
+"source_row_key": "1321",
+"french": "Un chemin d’accès doit relier le trottoir public et les entrées du bâtiment. Il doit : - être uniquement piétonnier, aménagé hors de la zone de stationnement; - être perpendiculaire au trottoir public",
+"english": "An access path must connect the public footway and the entrances of the building. It must: - be for pedestrians only, laid out away from the parking area; - be perpendicular to the public footway",
+"setting": "path from the public footway to the entrances of a building; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1346,
+"source_row_key": "1322",
+"french": "Si le chemin d’accès est très large, placer un élément visuellement et tactilement contrastant sur toute sa longueur (gazon, bordure, muret, bac à fleurs, etc.).",
+"english": "If the access path is very wide, place an element that contrasts visually and to the touch along its whole length (grass, edging, low wall, planter, etc.).",
+"setting": "very wide path to a building; no width is given; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1347,
+"source_row_key": "1323",
+"french": "Une rampe d’accès conforme à la réglementation de construction doit également être aménagée, si possible à proximité immédiate de l’escalier",
+"english": "An access ramp that complies with the building regulations must also be provided, if possible in the immediate vicinity of the stair",
+"setting": "path to a building that has steps or abrupt changes of level; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1348,
+"source_row_key": "1324",
+"french": "ne pas générer d’éblouissement ni d’ombrage",
+"english": "not cause glare or shadow",
+"setting": "lighting of the path to a building and of its entrances; sheet 7 (7.1) repeats it; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1349,
+"source_row_key": "1325",
+"french": "L’escalier extérieur doit être placé à angle droit et doit desservir directement le palier devant l’entrée du bâtiment. Éviter de le placer en diagonale ou au milieu du chemin d’accès.",
+"english": "The outdoor stair must be placed at a right angle and must lead directly to the landing in front of the entrance of the building. Avoid placing it diagonally or in the middle of the access path.",
+"setting": "outdoor stair at the entrance of a building; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1350,
+"source_row_key": "1326",
+"french": "être sécurisé par un garde-corps ou un élément détectable par la canne blanche, sur tout le pourtour",
+"english": "be made safe by a guard or an element that can be detected with a white cane, around the whole perimeter",
+"setting": "landing of an outdoor stair; no height is given; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1351,
+"source_row_key": "1327",
+"french": "Des marches profondes offrent un meilleur confort dans des conditions hivernales.",
+"english": "Deep steps are more comfortable in winter conditions.",
+"setting": "outdoor stair in winter; the source adds that the ratio of riser to tread is still to be kept, and gives no depth here; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1352,
+"source_row_key": "1328",
+"french": "Le revêtement des marches et du palier doit être antidérapant.",
+"english": "The covering of the steps and of the landing must be slip-resistant.",
+"setting": "steps and landing of an outdoor stair; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1353,
+"source_row_key": "1329",
+"french": "être d’une couleur permettant un contraste d’au moins 70% avec la couleur du revêtement",
+"english": "be of a colour that gives a contrast of at least 70% with the colour of the covering",
+"setting": "nosing of the first and last step of an outdoor stair against a covering, such as a mat, laid on it for winter; contrast as the source defines it, (B1 - B2) x 100 / B1, not a difference of reflectance points; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1354,
+"source_row_key": "1330",
+"french": "de préférence, être de couleur « jaune sécurité »",
+"english": "preferably, be “safety yellow” in colour",
+"setting": "warning strip on the steps of an outdoor stair; the same is preferred for the nosings when a winter covering is laid; recommended criterion, new buildings and renovation"
+},
+{
+"translation_id": 1355,
+"source_row_key": "1331",
+"french": "Regrouper près de l’entrée les principaux services du bâtiment (comptoir d’accueil, ascenseur, escalier, toilettes, etc.).",
+"english": "Group the main services of the building near the entrance (reception counter, lift, stair, toilets, etc.).",
+"setting": "entrance hall of a building; sheets 3, 4 and 5 repeat it for corridors, stairs and lifts; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1356,
+"source_row_key": "1332",
+"french": "être munie d’un dispositif d’arrêt en cas d’obstacles",
+"english": "be fitted with a device that stops it if there is an obstacle",
+"setting": "automatic hinged entrance door that opens into a route; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1357,
+"source_row_key": "1333",
+"french": "avoir des boutons de commande d’une couleur contrastant avec l’environnement",
+"english": "have control buttons of a colour that contrasts with the surroundings",
+"setting": "push buttons of an automatic hinged entrance door; no figure is given for the contrast; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1358,
+"source_row_key": "1334",
+"french": "être d’une couleur contrastant avec le mur adjacent; - être muni d’un éclairage dirigé d’intensité suffisante",
+"english": "be of a colour that contrasts with the wall beside it; - be provided with directed lighting of sufficient intensity",
+"setting": "intercom in a vestibule; no figure is given for the contrast or the light; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1359,
+"source_row_key": "1335",
+"french": "avoir un fini mat (non-réfléchissant ou brillant) et d’une couleur contrastant avec l’environnement immédiat",
+"english": "have a matt finish (not reflective or shiny) and be of a colour that contrasts with its immediate surroundings",
+"setting": "reception counter in an entrance hall; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1360,
+"source_row_key": "1336",
+"french": "avoir, lorsque le comptoir d’accueil est vitré, une bande de couleur contrastante autour de l’ouverture de communication",
+"english": "have, where the reception counter is glazed, a band of contrasting colour around the opening for communication",
+"setting": "glazed reception counter; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1361,
+"source_row_key": "1337",
+"french": "avoir un éclairage général et/ou dirigé d’une intensité lumineuse suffisante",
+"english": "have general and/or directed lighting of sufficient luminous intensity",
+"setting": "reception counter in an entrance hall; sheet 7 gives the amounts of light; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1362,
+"source_row_key": "1338",
+"french": "une maquette ou un plan indiquant les principaux occupants et services du bâtiment doit (Illustration 6) : . être placé à un endroit facile à repérer; . être placé de façon à correspondre à l’orientation géographique des lieux",
+"english": "a model or a plan showing the main occupants and services of the building must (Illustration 6): . be placed where it is easy to locate; . be placed so as to correspond to the geographical orientation of the premises",
+"setting": "plan or model in an entrance hall; sheet 6 (6.1, 6.5) repeats that it matches the lie of the building; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1363,
+"source_row_key": "1339",
+"french": "de préférence, être accessible en mode tactile",
+"english": "preferably, be accessible by touch",
+"setting": "plan or model in the entrance hall of a building; recommended criterion, new buildings and renovation"
+},
+{
+"translation_id": 1364,
+"source_row_key": "1340",
+"french": "un plan détaillé de l’étage doit : . être placé à proximité de l’escalier ou de l’ascenseur; . être placé au même endroit à chaque étage",
+"english": "a detailed plan of the floor must: . be placed close to the stair or the lift; . be placed in the same location on each floor",
+"setting": "plan of a floor; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1365,
+"source_row_key": "1341",
+"french": "être uniformes pour tout le bâtiment (forme, emplacement, symboles, lettrage, etc)",
+"english": "be uniform throughout the building (shape, location, symbols, lettering, etc.)",
+"setting": "signs in a building; sheet 6 (6.1) repeats it; minimum criterion, new buildings and renovation"
+}
+]

@@ -1,0 +1,41 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-24-research-run-4-can-fr",
+ "artifact": "sessions/session_2026-12-24-research-run-4-can-fr.md",
+ "doctrine_sha": "9bdbbfa",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-24-research-run-4-can-fr.md",
+   "reason": "The record covers one research run on Canada in French: searches planned before they were fired, three sources read whole and judged, translations reviewed by other instances, one independent critic (adversarial pass 26), and an adjudication by an instance that wrote none of the first rows, with every decision recorded."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The three admitted sources were staged as candidates and tied to their searches after they had been admitted and extracted; the searches themselves were logged before. The next run should stage first."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The first migration filed ten heights of visual characters as raised characters, left many statements without a row and typed general French words as synonyms; they were withdrawn, written again or retyped."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Seven cells that no verb reaches were changed by hand on the scratch copy, one logged line per cell, and reached the database by migration; one of them unsets a direction an earlier run had set."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Two index lookups for REF-00570 had been made outside the retrieval log; they were made again through it. An archived copy was not fetched because the permission system denied it."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Three findings of the critic stand as disputed, one waits for the owner (OD-177), and the repairs were not read by a second critic."
+  }
+ ],
+ "bias_direction": "Most rows come from one Quebec guide of 2003 for people with a visual impairment, written by specialists; its criteria outnumber everything else the run found. Wheelchair users, deaf people and people with an intellectual disability hardly appear, and the codes in force were located and not read.",
+ "independent_reviewer_counterclaim": "The strongest objection is that a report made with two autistic team members was first filed as disabled people's own evidence although a government office paid for it and no outside review is stated. It is graded grey until the owner decides, which some would call an erasure of the co-production; the two are credited by name.",
+ "verdict": "DEVIATION-LOGGED"
+}
