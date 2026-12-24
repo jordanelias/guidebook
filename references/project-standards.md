@@ -10462,3 +10462,25 @@ OD-172 STATUS: REFERRED BACK TO THE OWNER
 - **OD-173: what pace for covering everything once?** `python3 scripts/db.py next-run` prints what is left. At its run size (one jurisdiction or two topics) a daily schedule takes nearly two years; the jurisdiction items alternate with topic items and are done within about two months. Choices: keep one run a day; run more often, which needs each pull request merged before the next run starts; or cover fewer topics or languages in the first pass. Until answered, the size stands. Recorder's recommendation: one a day for two weeks, then decide on measured run times.
 
 OD-173 STATUS: REFERRED BACK TO THE OWNER
+
+## Owner answers 2026-12-24 — research runs once an hour; an unreviewed commissioned report is grey unless from a disability institute (OD-173, OD-172)
+
+Given in session `session_2026-12-23-research-routine-plan` (https://claude.ai/code/session_01Ub36iPZwcXHwLF5MxvSCQS), in answer to the two questions of "Registration 2026-12-24". Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> "173: once an hour."
+> "172: grey unless it's a disability institute"
+
+Readings, each the recorder's and unratified:
+- [ASSUMPTION: OD-173 sets the schedule to one run an hour. It does not say who merges each run's pull request (asked as OD-174).]
+- [ASSUMPTION: OD-172 answers the question asked: a commissioned report that nothing outside its authors reviewed is grey, unless its publisher is a body whose own subject is disability (a disability research institute, or a disabled people's organisation). It reaches sources already held as well as new ones.]
+
+OD-172 STATUS: ANSWERED BY THE OWNER
+OD-173 STATUS: ANSWERED BY THE OWNER
+
+CONDITION: any session grading a commissioned or unreviewed report, or scheduling research runs.
+ACTION: Grade such a report `grey` unless a disability institute published it, and regrade those held; schedule runs hourly.
+DATE: 2026-12-24 — owner answers (typed words, quoted above).
+
+- **OD-174: who merges each hourly run's pull request?** A run stops while an earlier one is unmerged, so hourly runs advance only as fast as merging. Choices: the run merges its own pull request once the tests pass and its critic's findings are repaired; or the owner merges each. Recorder's recommendation: the run merges its own.
+
+OD-174 STATUS: REFERRED BACK TO THE OWNER
