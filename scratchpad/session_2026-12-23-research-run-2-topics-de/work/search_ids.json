@@ -1,0 +1,182 @@
+{
+"a1": {
+"exec_id": 385,
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"forms": 1,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 0,
+"dry_run": false
+},
+"a2": {
+"exec_id": 386,
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"forms": 2,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 0,
+"dry_run": false
+},
+"a3": {
+"exec_id": 387,
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"forms": 2,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 0,
+"dry_run": false
+},
+"a4": {
+"exec_id": 388,
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"forms": 1,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 0,
+"dry_run": false
+},
+"a5": {
+"exec_id": 389,
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"forms": 1,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 0,
+"dry_run": false
+},
+"a6": {
+"exec_id": 390,
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"forms": 2,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 0,
+"dry_run": false
+},
+"a7": {
+"exec_id": 391,
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"forms": 2,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 0,
+"dry_run": false
+},
+"a8": {
+"exec_id": 392,
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 0,
+"dry_run": false
+},
+"a9": {
+"exec_id": 393,
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 0,
+"dry_run": false
+},
+"a10": {
+"exec_id": 394,
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"forms": 1,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 0,
+"dry_run": false
+},
+"b1": {
+"exec_id": 395,
+"slug": "accessible-design-failures-poor-performance",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 0,
+"dry_run": false
+},
+"b2": {
+"exec_id": 396,
+"slug": "accessible-design-failures-poor-performance",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 0,
+"dry_run": false
+},
+"b3": {
+"exec_id": 397,
+"slug": "accessible-design-failures-poor-performance",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 0,
+"dry_run": false
+},
+"b4": {
+"exec_id": 398,
+"slug": "accessible-design-failures-poor-performance",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 0,
+"dry_run": false
+},
+"b5": {
+"exec_id": 399,
+"slug": "accessible-design-failures-poor-performance",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 0,
+"dry_run": false
+},
+"b6": {
+"exec_id": 400,
+"slug": "accessible-design-failures-poor-performance",
+"forms": 1,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 0,
+"dry_run": false
+},
+"b7": {
+"exec_id": 401,
+"slug": "accessible-design-failures-poor-performance",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 0,
+"dry_run": false
+},
+"b8": {
+"exec_id": 402,
+"slug": "accessible-design-failures-poor-performance",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 0,
+"dry_run": false
+},
+"p1": {
+"exec_id": 403,
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 0,
+"dry_run": false
+},
+"p2": {
+"exec_id": 404,
+"slug": "accessible-design-failures-poor-performance",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 0,
+"dry_run": false
+}
+}

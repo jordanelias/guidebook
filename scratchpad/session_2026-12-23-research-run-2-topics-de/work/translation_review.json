@@ -1,0 +1,857 @@
+[
+ {
+  "translation_id": 651,
+  "verdict": "reviewed",
+  "reason": "Querneigung/Längsneigung = cross/longitudinal slope; both maxima (2.5 %, 3 %) and \"nur\" (only) kept; drainage tied to the cross slope as in the German"
+ },
+ {
+  "translation_id": 652,
+  "verdict": "reviewed",
+  "reason": "max 6 % and landings after max 10 m kept; Zwischenpodeste = intermediate landings"
+ },
+ {
+  "translation_id": 653,
+  "verdict": "reviewed",
+  "reason": "max 6 % and landings after max 10 m kept; Zwischenpodeste = intermediate landings"
+ },
+ {
+  "translation_id": 654,
+  "verdict": "reviewed",
+  "reason": "Querneigung/Längsneigung = cross/longitudinal slope; both maxima (2.5 %, 3 %) and \"nur\" (only) kept; drainage tied to the cross slope as in the German"
+ },
+ {
+  "translation_id": 655,
+  "verdict": "reviewed",
+  "reason": "stufenlos = step-free, ramp slope max 6 % kept"
+ },
+ {
+  "translation_id": 656,
+  "verdict": "reviewed",
+  "reason": "mindestens 1.50 m, passing space 1.80 x 1.80 m after 15 m of path; Begegnungsfläche = passing space"
+ },
+ {
+  "translation_id": 657,
+  "verdict": "reviewed",
+  "reason": "15 m interval and 1.80 x 1.80 m kept; Begegnungsfläche = passing space"
+ },
+ {
+  "translation_id": 658,
+  "verdict": "reviewed",
+  "reason": "15 m interval and 1.80 x 1.80 m kept; Begegnungsfläche = passing space"
+ },
+ {
+  "translation_id": 659,
+  "verdict": "reviewed",
+  "reason": "taktil wahrnehmbar = can be felt; 3 cm edge kept as an example, not a requirement"
+ },
+ {
+  "translation_id": 660,
+  "verdict": "reviewed",
+  "reason": "lichte Durchgangsbreite = clear passage width; 90 cm without a limit word, none added"
+ },
+ {
+  "translation_id": 661,
+  "verdict": "reviewed",
+  "reason": "both upper limits (30 N, 5 Nm) kept; Moment = torque"
+ },
+ {
+  "translation_id": 662,
+  "verdict": "reviewed",
+  "reason": "Drückerhöhe = handle height; range 85 to 105 cm kept"
+ },
+ {
+  "translation_id": 663,
+  "verdict": "reviewed",
+  "reason": "the odd \"max.\" before the range 85 to 105 cm is kept as printed; loudspeaker and microphone right"
+ },
+ {
+  "translation_id": 664,
+  "verdict": "reviewed",
+  "reason": "height range 85 to 105 cm kept, nothing added"
+ },
+ {
+  "translation_id": 665,
+  "verdict": "reviewed",
+  "reason": "Laibungstiefe = reveal depth, strict < 26 cm kept; handle range kept"
+ },
+ {
+  "translation_id": 666,
+  "verdict": "reviewed",
+  "reason": "85 or 90 cm; Stufenvorderkante = front edge of the step, OFF = finished floor level, measured to the top of the handrail"
+ },
+ {
+  "translation_id": 667,
+  "verdict": "reviewed",
+  "reason": "mindestens 30 cm beyond both ends, waagerecht = horizontal, abgerundet = rounded, all kept"
+ },
+ {
+  "translation_id": 668,
+  "verdict": "reviewed",
+  "reason": "diameter range 3 to 4.50 cm kept"
+ },
+ {
+  "translation_id": 669,
+  "verdict": "reviewed",
+  "reason": "4 to 5 cm on the front edge of the tread (Trittstufenvorderkante) correct"
+ },
+ {
+  "translation_id": 670,
+  "verdict": "reviewed",
+  "reason": "Setzstufen = risers; 1 to 2 cm at the top edge kept"
+ },
+ {
+  "translation_id": 671,
+  "verdict": "reviewed",
+  "reason": "An- und Austritt = first and last step; full stair width and the sign ≥ 60-90 cm depth kept"
+ },
+ {
+  "translation_id": 672,
+  "verdict": "reviewed",
+  "reason": "mindestens 220 cm clear height; source context is head-height obstacles, so \"cannot be walked under\" fits nicht begehbar; \"oder\" kept"
+ },
+ {
+  "translation_id": 673,
+  "verdict": "reviewed",
+  "reason": "three minimum squares kept; \"Ausreichend\" = sufficient; the bracket matches the three group columns of the source table"
+ },
+ {
+  "translation_id": 674,
+  "verdict": "reviewed",
+  "reason": "three minimum squares kept; \"Ausreichend\" = sufficient; the bracket matches the three group columns of the source table"
+ },
+ {
+  "translation_id": 675,
+  "verdict": "reviewed",
+  "reason": "notwendige Bewegungsfläche = necessary movement space, 1.85 x 1.85 m; HMG 3 = group 3"
+ },
+ {
+  "translation_id": 676,
+  "verdict": "reviewed",
+  "reason": "notwendig and angenommen (assumed) kept; 0.75 by 0.75 m; Hilfsperson = helper"
+ },
+ {
+  "translation_id": 677,
+  "verdict": "reviewed",
+  "reason": "range 1.50 to 1.70 m and dependence on user abilities and construction kept; both genders covered by \"user\""
+ },
+ {
+  "translation_id": 678,
+  "verdict": "reviewed",
+  "reason": "Pflegerollstuhl mit Hilfsperson = care wheelchair with helper; range 1.85 to 2.10 m and diameter kept"
+ },
+ {
+  "translation_id": 679,
+  "verdict": "reviewed",
+  "reason": "strict > 1.20 x 1.20 m kept; all rooms listed, Freisitz = outdoor seating area"
+ },
+ {
+  "translation_id": 680,
+  "verdict": "reviewed",
+  "reason": "strict > 1.50 x 1.50 m kept; all rooms listed, Freisitz = outdoor seating area"
+ },
+ {
+  "translation_id": 681,
+  "verdict": "reviewed",
+  "reason": "> 1.85 x 1.85 m plus 0.75 x 0.75 m for the helper kept; all rooms listed"
+ },
+ {
+  "translation_id": 682,
+  "verdict": "reviewed",
+  "reason": "mindestens 90 cm by 1.50 m deep, in front of furniture, kept with mixed units as printed"
+ },
+ {
+  "translation_id": 683,
+  "verdict": "reviewed",
+  "reason": "mindestens 90 cm by 1.50 m deep, in front of furniture, kept with mixed units as printed"
+ },
+ {
+  "translation_id": 684,
+  "verdict": "reviewed",
+  "reason": "1.85 m deep, no limit word in the German and none added"
+ },
+ {
+  "translation_id": 685,
+  "verdict": "reviewed",
+  "reason": "≥ 120 cm, ist vorzusehen = is to be provided, \"mindestens an allen Türdurchgängen\" and \"ausreichend breit\" kept"
+ },
+ {
+  "translation_id": 686,
+  "verdict": "reviewed",
+  "reason": "≥ 120 cm passage, and at least once > 1.50 x 1.50 m, both limits kept"
+ },
+ {
+  "translation_id": 687,
+  "verdict": "reviewed",
+  "reason": "Wendefläche = turning space, once, > 1.85 x 1.85 m; ≥ 120 cm passage kept"
+ },
+ {
+  "translation_id": 688,
+  "verdict": "reviewed",
+  "reason": "at least 1.20 m passage, 1.85 m at the dining table, once a turning space > 1.85 x 1.85 m; no limit added to the middle item"
+ },
+ {
+  "translation_id": 689,
+  "verdict": "reviewed",
+  "reason": "mindestens stays with 1.20 x 1.20 m; 90 cm in front of the dining table without an added limit"
+ },
+ {
+  "translation_id": 690,
+  "verdict": "reviewed",
+  "reason": "width at least 120 cm; 1.50 m in front of the dining table without an added limit"
+ },
+ {
+  "translation_id": 691,
+  "verdict": "reviewed",
+  "reason": "at least 1.20 m passage, 1.85 m at the dining table, once a turning space > 1.85 x 1.85 m; no limit added to the middle item"
+ },
+ {
+  "translation_id": 692,
+  "verdict": "reviewed",
+  "reason": "≥ 120 cm one side, ≥ 90 cm the other side; assignment and limits kept"
+ },
+ {
+  "translation_id": 693,
+  "verdict": "reviewed",
+  "reason": "≥ 120 cm one side, ≥ 90 cm the other side; assignment and limits kept"
+ },
+ {
+  "translation_id": 694,
+  "verdict": "reviewed",
+  "reason": "≥ 1.50 m one side, ≥ 1.20 m the other side; assignment and limits kept"
+ },
+ {
+  "translation_id": 695,
+  "verdict": "reviewed",
+  "reason": "≥ 1.50 m one side, ≥ 1.20 m the other side; assignment and limits kept"
+ },
+ {
+  "translation_id": 696,
+  "verdict": "reviewed",
+  "reason": "≥ 1.85 m one side, ≥ 1.20 m the other side; assignment and limits kept"
+ },
+ {
+  "translation_id": 697,
+  "verdict": "reviewed",
+  "reason": "≥ 1.85 m one side, ≥ 1.20 m the other side; assignment and limits kept"
+ },
+ {
+  "translation_id": 698,
+  "verdict": "reviewed",
+  "reason": "both minima (70 x 90 cm, 70 x 30 cm) on the right sides; the second \"Bewegungsfläche\" is understood from the first"
+ },
+ {
+  "translation_id": 699,
+  "verdict": "reviewed",
+  "reason": "both minima (70 x 90 cm, 70 x 30 cm) on the right sides; the second \"Bewegungsfläche\" is understood from the first"
+ },
+ {
+  "translation_id": 700,
+  "verdict": "reviewed",
+  "reason": "both minima (70 x 90 cm, 70 x 30 cm) on the right sides; the second \"Bewegungsfläche\" is understood from the first"
+ },
+ {
+  "translation_id": 701,
+  "verdict": "reviewed",
+  "reason": "DB = Durchgangsbreite (source abbreviation list) = passage width 1200; seitlich = beside; no aid, with helper"
+ },
+ {
+  "translation_id": 702,
+  "verdict": "reviewed",
+  "reason": "Unterarmstützen = forearm crutches, gloss (Gehstöcke) kept; DB = passage width 900"
+ },
+ {
+  "translation_id": 703,
+  "verdict": "reviewed",
+  "reason": "rollator with helper beside; DB = passage width 1300 kept"
+ },
+ {
+  "translation_id": 704,
+  "verdict": "reviewed",
+  "reason": "turning circle/movement space 1400 x 1500 kept; the gloss \"Gehwagen\" is only a synonym of rollator, its omission loses no meaning"
+ },
+ {
+  "translation_id": 705,
+  "verdict": "reviewed",
+  "reason": "electric wheelchair, 2250 x 2250, turning circle/movement space heading correct"
+ },
+ {
+  "translation_id": 706,
+  "verdict": "reviewed",
+  "reason": "electric wheelchair, 1850 x 1850, turning circle/movement space heading correct"
+ },
+ {
+  "translation_id": 707,
+  "verdict": "reviewed",
+  "reason": "manual wheelchair, 2000 x 1590, order of the sides kept"
+ },
+ {
+  "translation_id": 708,
+  "verdict": "reviewed",
+  "reason": "users with helper, manual wheelchair, 1900 x 1900 kept"
+ },
+ {
+  "translation_id": 709,
+  "verdict": "reviewed",
+  "reason": "users with helper, Pflegerollstuhl = care wheelchair, 2100 x 2100 kept"
+ },
+ {
+  "translation_id": 710,
+  "verdict": "reviewed",
+  "reason": "inkl. Sitz = with seat; range 46 to 48 cm kept"
+ },
+ {
+  "translation_id": 711,
+  "verdict": "reviewed",
+  "reason": "depth 70 cm and height with seat 46 to 48 cm kept"
+ },
+ {
+  "translation_id": 712,
+  "verdict": "reviewed",
+  "reason": "Rückenstütze = backrest, 55 cm behind the front edge (Vorderkante); negation \"kein WC-Deckel\" kept"
+ },
+ {
+  "translation_id": 713,
+  "verdict": "reviewed",
+  "reason": "lichter Abstand = clear distance; 65 to 70 cm between the rails kept"
+ },
+ {
+  "translation_id": 714,
+  "verdict": "reviewed",
+  "reason": "15 cm beyond the Vorderkante (front edge) of the toilet, direction right"
+ },
+ {
+  "translation_id": 715,
+  "verdict": "reviewed",
+  "reason": "Oberkante = top edge, 28 cm above seat height kept"
+ },
+ {
+  "translation_id": 716,
+  "verdict": "reviewed",
+  "reason": "hochklappbare Stützgriffe = folding support rails, nachrüstbar = can be fitted later, both sides, +28 cm above the seat"
+ },
+ {
+  "translation_id": 717,
+  "verdict": "reviewed",
+  "reason": "Armatur = tap; at most 40 cm from the front edge kept"
+ },
+ {
+  "translation_id": 718,
+  "verdict": "reviewed",
+  "reason": "Vorderkantenhöhe = height of the front edge; at most 80 cm kept"
+ },
+ {
+  "translation_id": 719,
+  "verdict": "reviewed",
+  "reason": "Unterfahrbarkeit = space to roll under; at least 55 cm deep kept"
+ },
+ {
+  "translation_id": 720,
+  "verdict": "reviewed",
+  "reason": "90 cm needed width to roll under; axial angeordnet = centred"
+ },
+ {
+  "translation_id": 721,
+  "verdict": "reviewed",
+  "reason": "≥ 20 cm applies to wall or other fittings; the reordering keeps the sense"
+ },
+ {
+  "translation_id": 722,
+  "verdict": "reviewed",
+  "reason": "the 100 cm minimum is the mirror's own height, starting at the top edge of the basin; not mistaken for a mounting height"
+ },
+ {
+  "translation_id": 723,
+  "verdict": "reviewed",
+  "reason": "Brüstungshöhe = sill height, ≤ 60 cm; seated view right"
+ },
+ {
+  "translation_id": 724,
+  "verdict": "reviewed",
+  "reason": "transparent from a height of ≤ 60 cm up (\"ab\"), seated view; parapet right"
+ },
+ {
+  "translation_id": 725,
+  "verdict": "reviewed",
+  "reason": "limits 30 N and 5 Nm kept; handle height range 85 to 105 cm kept"
+ },
+ {
+  "translation_id": 726,
+  "verdict": "reviewed",
+  "reason": "limits 30 N and 5 Nm kept; handle height range 85 to 105 cm kept"
+ },
+ {
+  "translation_id": 727,
+  "verdict": "reviewed",
+  "reason": "band \"40 cm ≤ 140 cm\" reproduced as printed; Geräte = appliances, erreichbar = within reach"
+ },
+ {
+  "translation_id": 728,
+  "verdict": "reviewed",
+  "reason": "sign height range 120 to 140 cm kept"
+ },
+ {
+  "translation_id": 729,
+  "verdict": "reviewed",
+  "reason": "Namenschilder = name plates; 130 cm without limit word, none added"
+ },
+ {
+  "translation_id": 730,
+  "verdict": "reviewed",
+  "reason": "sign height range 85 to 105 cm kept"
+ },
+ {
+  "translation_id": 731,
+  "verdict": "reviewed",
+  "reason": "negations kept: no steps, no thresholds, no lower door stops (untere Türanschläge)"
+ },
+ {
+  "translation_id": 732,
+  "verdict": "reviewed",
+  "reason": "both sides, uninterrupted, at least 30 cm horizontally beyond both ends, rounded: complete"
+ },
+ {
+  "translation_id": 733,
+  "verdict": "reviewed",
+  "reason": "griffsicher, umgreifbar and \"vorzugsweise rund oder oval\" (preference, not duty) kept"
+ },
+ {
+  "translation_id": 734,
+  "verdict": "reviewed",
+  "reason": "Setzstufen = risers, nicht vorkragen = do not project, Aufkantung = upstand at open ends: all terms right"
+ },
+ {
+  "translation_id": 735,
+  "verdict": "reviewed",
+  "reason": "gut erkennbar = easy to make out; visual contrast with the background kept"
+ },
+ {
+  "translation_id": 736,
+  "verdict": "reviewed",
+  "reason": "beginning and end of the ramp, visual contrast; both sentences complete"
+ },
+ {
+  "translation_id": 737,
+  "verdict": "reviewed",
+  "reason": "K > 0.4 strict and 250 lx kept; ausreichend beleuchtet and deutlich wahrnehmbar both present"
+ },
+ {
+  "translation_id": 738,
+  "verdict": "reviewed",
+  "reason": "\"sollten\" = should; farblich kontrastierend = contrast by colour; three fittings listed"
+ },
+ {
+  "translation_id": 739,
+  "verdict": "reviewed",
+  "reason": "tastbare Leitelemente = guiding elements that can be felt; Verkehrsfläche given as street, which fits the public circulation area meant here"
+ },
+ {
+  "translation_id": 740,
+  "verdict": "reviewed",
+  "reason": "example status (z.B.) kept; tactile information on floor and ways complete"
+ },
+ {
+  "translation_id": 741,
+  "verdict": "reviewed",
+  "reason": "glare negation kept; even, indirect lighting where surfaces are smooth and shiny"
+ },
+ {
+  "translation_id": 742,
+  "verdict": "reviewed",
+  "reason": "negation kept; Spiegelungen und Blendungen = reflections and dazzle, to be avoided"
+ },
+ {
+  "translation_id": 743,
+  "verdict": "reviewed",
+  "reason": "\"oder\" between electric wheelchair and helper kept; nicht vollumfänglich = not fully covered"
+ },
+ {
+  "translation_id": 744,
+  "verdict": "reviewed",
+  "reason": "87.8 % is of dwellings; \"nicht oder nur teilweise\" and ten MUSS criteria kept; motor impairments right"
+ },
+ {
+  "translation_id": 745,
+  "verdict": "reviewed",
+  "reason": "58.3 % is of people with sensory impairments; seven MUSS criteria, \"nicht oder nur teilweise\" kept"
+ },
+ {
+  "translation_id": 746,
+  "verdict": "reviewed",
+  "reason": "removal of thresholds was the most frequent measure in all three groups; Veranlassung = having it done"
+ },
+ {
+  "translation_id": 747,
+  "verdict": "reviewed",
+  "reason": "as-built 8.5 % and 1 m against at most 6 % and at least 1.20 m; direction of both limits right"
+ },
+ {
+  "translation_id": 748,
+  "verdict": "reviewed",
+  "reason": "as-built 8.5 % and 1 m against at most 6 % and at least 1.20 m; direction of both limits right"
+ },
+ {
+  "translation_id": 749,
+  "verdict": "reviewed",
+  "reason": "75 cm instead of at least 85 cm kept; fehlerhaft = faulty"
+ },
+ {
+  "translation_id": 750,
+  "verdict": "reviewed",
+  "reason": "seitlich fehlende Radabweiser = missing wheel guards at the sides; 75 against at least 85 cm kept"
+ },
+ {
+  "translation_id": 751,
+  "verdict": "reviewed",
+  "reason": "ungeplant = unplanned; steps and thresholds, entrance, new building"
+ },
+ {
+  "translation_id": 752,
+  "verdict": "reviewed",
+  "reason": "unplanned thresholds to balconies and terraces; Neu- und Altbau = new and old buildings"
+ },
+ {
+  "translation_id": 753,
+  "verdict": "reviewed",
+  "reason": "nicht befahr- oder begehbar = cannot be rolled or walked on; three causes and new building kept"
+ },
+ {
+  "translation_id": 754,
+  "verdict": "reviewed",
+  "reason": "both defects (door width, movement space) and both sides of the door; Modernisierung right"
+ },
+ {
+  "translation_id": 755,
+  "verdict": "reviewed",
+  "reason": "both defects (door width, movement space) and both sides of the door; Modernisierung right"
+ },
+ {
+  "translation_id": 756,
+  "verdict": "reviewed",
+  "reason": "nicht nutzbar negation kept; Kraftaufwand = force needed; adaptation of an existing building"
+ },
+ {
+  "translation_id": 757,
+  "verdict": "reviewed",
+  "reason": "the 80 % is a share of expert reports, not of dwellings; private and court reports, last three years kept"
+ },
+ {
+  "translation_id": 758,
+  "verdict": "reviewed",
+  "reason": "\"weder ... noch\" and \"üblicherweise\" (usually) kept; all four terms listed"
+ },
+ {
+  "translation_id": 759,
+  "verdict": "reviewed",
+  "reason": "1.50 x 1.50 m, 2 grab bars, turning and sliding seat, bodeneben = flush; approved plan kept"
+ },
+ {
+  "translation_id": 760,
+  "verdict": "reviewed",
+  "reason": "\"konnte nicht ausgeführt werden\" kept; flat tray with low edge as the compromise"
+ },
+ {
+  "translation_id": 761,
+  "verdict": "reviewed",
+  "reason": "fragment ends at the page break as in the source; 3 cm, \"bereits\" (even) and the compromise clause right"
+ },
+ {
+  "translation_id": 762,
+  "verdict": "reviewed",
+  "reason": "\"beispielsweise 3 cm\" stays an example, bis zu 6 % = up to; greater difficulty assigned to rollator users"
+ },
+ {
+  "translation_id": 763,
+  "verdict": "reviewed",
+  "reason": "\"beispielsweise 3 cm\" stays an example, bis zu 6 % = up to; greater difficulty assigned to rollator users"
+ },
+ {
+  "translation_id": 764,
+  "verdict": "reviewed",
+  "reason": "blind and stark sehbehindert (severe visual impairment) both named; \"gerade noch\" = only just, \"viele\" = many"
+ },
+ {
+  "translation_id": 765,
+  "verdict": "reviewed",
+  "reason": "sowohl/als auch kept; zero lowering for gehbehindert (walking impairment), raised kerb for sehbehindert"
+ },
+ {
+  "translation_id": 766,
+  "verdict": "reviewed",
+  "reason": "blinde Menschen only, negation kept; border between road and pavement"
+ },
+ {
+  "translation_id": 767,
+  "verdict": "reviewed",
+  "reason": "nur schwer = hardly; Bodenindikatoren = tactile surface indicators; \"annähernd\" = nearly the same colour"
+ },
+ {
+  "translation_id": 768,
+  "verdict": "reviewed",
+  "reason": "both groups named, negation kept, Richtungsfelder = direction fields as the missing cause"
+ },
+ {
+  "translation_id": 769,
+  "verdict": "reviewed",
+  "reason": "sinnvoll, \"insbesondere\", \"sollten ... eher sparsam\" and \"nicht unnötig\" all kept at the right strength"
+ },
+ {
+  "translation_id": 770,
+  "verdict": "reviewed",
+  "reason": "\"müssen\" = must; both conditions (contrast and size, \"nicht nur ... sondern auch\") kept"
+ },
+ {
+  "translation_id": 771,
+  "verdict": "reviewed",
+  "reason": "\"sollten\" = should and \"obligatorisch\" = obligatory kept apart; stair and ramp as alternatives"
+ },
+ {
+  "translation_id": 772,
+  "verdict": "reviewed",
+  "reason": "\"sollte\", \"u. U.\" (may be) and \"mindestens auf Hauptrouten\" kept; Räumzeiten = clearance times"
+ },
+ {
+  "translation_id": 773,
+  "verdict": "reviewed",
+  "reason": "\"sollten möglichst häufig\" kept; Mittelinseln = refuge islands, or equivalent aids"
+ },
+ {
+  "translation_id": 774,
+  "verdict": "reviewed",
+  "reason": "limited sight (not blind only); Zwei-Sinne-Prinzip and \"besonders angewiesen\" kept"
+ },
+ {
+  "translation_id": 775,
+  "verdict": "reviewed",
+  "reason": "\"gewährleistet\" = ensures, \"könnten\" = could, lückenlos = without gaps"
+ },
+ {
+  "translation_id": 776,
+  "verdict": "reviewed",
+  "reason": "title: bedarfsgerecht barrierefrei = accessible as needed; Saxony, housing"
+ },
+ {
+  "translation_id": 777,
+  "verdict": "reviewed",
+  "reason": "title: Mängel = defects, Verbraucher = consumers; complete"
+ },
+ {
+  "translation_id": 778,
+  "verdict": "reviewed",
+  "reason": "title: \"uns älter werdende Menschen\" kept as us growing older; Straßenräume = streets"
+ },
+ {
+  "translation_id": 779,
+  "verdict": "reviewed",
+  "reason": "0.70 m washbasin, 0.75 m toilet and shower seat, over the whole depth: assignment right"
+ },
+ {
+  "translation_id": 780,
+  "verdict": "reviewed",
+  "reason": "0.70 m washbasin, 0.75 m toilet and shower seat, over the whole depth: assignment right"
+ },
+ {
+  "translation_id": 781,
+  "verdict": "reviewed",
+  "reason": "table row, statement and \"(eher) nicht\" negation; overall and three group percentages with counts match; stufenlos and schwellenlos both kept"
+ },
+ {
+  "translation_id": 782,
+  "verdict": "reviewed",
+  "reason": "table row, statement and \"(eher) nicht\" negation; overall and three group percentages with counts match; eben und fest = even and firm; easily and safely"
+ },
+ {
+  "translation_id": 783,
+  "verdict": "reviewed",
+  "reason": "table row, statement and \"(eher) nicht\" negation; overall and three group percentages with counts match; ausreichend Platz, freely, with my aid"
+ },
+ {
+  "translation_id": 784,
+  "verdict": "reviewed",
+  "reason": "table row, statement and \"(eher) nicht\" negation; overall and three group percentages with counts match; comfortably with my aid, \"nicht viel rangieren\" negation kept"
+ },
+ {
+  "translation_id": 785,
+  "verdict": "reviewed",
+  "reason": "table row, statement and \"(eher) nicht\" negation; overall and three group percentages with counts match; opens easily, pass through before it closes; durchfahren covers wheelchair passage"
+ },
+ {
+  "translation_id": 786,
+  "verdict": "reviewed",
+  "reason": "table row, statement and \"(eher) nicht\" negation; overall and three group percentages with counts match; hall wide enough for all doors \"ohne Rangieren\""
+ },
+ {
+  "translation_id": 787,
+  "verdict": "reviewed",
+  "reason": "table row, statement and \"(eher) nicht\" negation; overall and three group percentages with counts match; durchgehend = continuous, sicherer Halt = safe hold"
+ },
+ {
+  "translation_id": 788,
+  "verdict": "reviewed",
+  "reason": "table row, statement and \"(eher) nicht\" negation; overall and three group percentages with counts match; \"Stolper- oder Rutschgefahr\" both kept with the negation"
+ },
+ {
+  "translation_id": 789,
+  "verdict": "reviewed",
+  "reason": "table row, statement and \"(eher) nicht\" negation; overall and three group percentages with counts match; sit down and get up without problems"
+ },
+ {
+  "translation_id": 790,
+  "verdict": "reviewed",
+  "reason": "table row, statement and \"(eher) nicht\" negation; overall and three group percentages with counts match; Armatur = tap, one hand"
+ },
+ {
+  "translation_id": 791,
+  "verdict": "reviewed",
+  "reason": "table row, statement and \"(eher) nicht\" negation; overall and three group percentages with counts match; terrace or balcony, no thresholds or steps"
+ },
+ {
+  "translation_id": 792,
+  "verdict": "reviewed",
+  "reason": "table row, statement and \"(eher) nicht\" negation; overall and three group percentages with counts match; abstellen = leave the aid, entrance area"
+ },
+ {
+  "translation_id": 793,
+  "verdict": "reviewed",
+  "reason": "table row, statement and \"(eher) nicht\" negation; overall and three group percentages with counts match; near the entrance and without obstacles"
+ },
+ {
+  "translation_id": 794,
+  "verdict": "reviewed",
+  "reason": "table row, statement and \"(eher) nicht\" negation; overall and three group percentages with counts match; Aufzug = lift, present in the building"
+ },
+ {
+  "translation_id": 795,
+  "verdict": "reviewed",
+  "reason": "table row, statement and \"(eher) nicht\" negation; overall and three group percentages with counts match; auch bei Nässe = even when wet, without danger"
+ },
+ {
+  "translation_id": 796,
+  "verdict": "reviewed",
+  "reason": "table row, statement and \"(eher) nicht\" negation; overall and three group percentages with counts match; ramp to reach the entrance"
+ },
+ {
+  "translation_id": 797,
+  "verdict": "reviewed",
+  "reason": "table row, statement and \"(eher) nicht\" negation; overall and three group percentages with counts match; unterfahrbar = one can roll under"
+ },
+ {
+  "translation_id": 798,
+  "verdict": "reviewed",
+  "reason": "table row, statement and \"(eher) nicht\" negation; overall and three group percentages with counts match; cooker, worktop and sink, all to roll under"
+ },
+ {
+  "translation_id": 799,
+  "verdict": "reviewed",
+  "reason": "table row, statement and \"(eher) nicht\" negation; overall and three group percentages with counts match; nach außen = outwards"
+ },
+ {
+  "translation_id": 800,
+  "verdict": "reviewed",
+  "reason": "table row, statement and \"(eher) nicht\" negation; overall and three group percentages with counts match; durchgängig abstützen = support oneself throughout"
+ },
+ {
+  "translation_id": 801,
+  "verdict": "reviewed",
+  "reason": "table row with \"(eher) nicht\" negation; sehbehindert = low vision, gehörlos = deaf, GdB >80 = above 80, figures and counts match; door easy to make out"
+ },
+ {
+  "translation_id": 802,
+  "verdict": "reviewed",
+  "reason": "table row with \"(eher) nicht\" negation; sehbehindert = low vision, gehörlos = deaf, GdB >80 = above 80, figures and counts match; beginning and end of the stair, clearly"
+ },
+ {
+  "translation_id": 803,
+  "verdict": "reviewed",
+  "reason": "table row with \"(eher) nicht\" negation; sehbehindert = low vision, gehörlos = deaf, GdB >80 = above 80, figures and counts match; steps, going up and down"
+ },
+ {
+  "translation_id": 804,
+  "verdict": "reviewed",
+  "reason": "table row with \"(eher) nicht\" negation; sehbehindert = low vision, gehörlos = deaf, GdB >80 = above 80, figures and counts match; handrails continuous, safe hold"
+ },
+ {
+  "translation_id": 805,
+  "verdict": "reviewed",
+  "reason": "table row with \"(eher) nicht\" negation; sehbehindert = low vision, gehörlos = deaf, GdB >80 = above 80, figures and counts match; handrails easy to make out"
+ },
+ {
+  "translation_id": 806,
+  "verdict": "reviewed",
+  "reason": "table row with \"(eher) nicht\" negation; sehbehindert = low vision, gehörlos = deaf, GdB >80 = above 80, figures and counts match; zum Öffnen freigegeben = released for opening"
+ },
+ {
+  "translation_id": 807,
+  "verdict": "reviewed",
+  "reason": "table row with \"(eher) nicht\" negation; sehbehindert = low vision, gehörlos = deaf, GdB >80 = above 80, figures and counts match; both Schwerhörige and Gehörlose named as hard-of-hearing and deaf"
+ },
+ {
+  "translation_id": 808,
+  "verdict": "reviewed",
+  "reason": "table row with \"(eher) nicht\" negation; sehbehindert = low vision, gehörlos = deaf, GdB >80 = above 80, figures and counts match; light signal when someone rings"
+ },
+ {
+  "translation_id": 809,
+  "verdict": "reviewed",
+  "reason": "table row with \"(eher) nicht\" negation; sehbehindert = low vision, gehörlos = deaf, GdB >80 = above 80, figures and counts match; \"stören nicht\" negation kept, noises from outside"
+ },
+ {
+  "translation_id": 810,
+  "verdict": "reviewed",
+  "reason": "table row with \"(eher) nicht\" negation; sehbehindert = low vision, gehörlos = deaf, GdB >80 = above 80, figures and counts match; lit brightly enough, even in rain"
+ },
+ {
+  "translation_id": 811,
+  "verdict": "reviewed",
+  "reason": "table row with \"(eher) nicht\" negation; sehbehindert = low vision, gehörlos = deaf, GdB >80 = above 80, figures and counts match; \"keine\" negation kept; thresholds, projections, edges"
+ },
+ {
+  "translation_id": 812,
+  "verdict": "reviewed",
+  "reason": "table row with \"(eher) nicht\" negation; sehbehindert = low vision, gehörlos = deaf, GdB >80 = above 80, figures and counts match; Haltegriffe = grab bars, getting in and out of the bathtub"
+ },
+ {
+  "translation_id": 813,
+  "verdict": "reviewed",
+  "reason": "three percentages with counts in order; schwellen- und stufenlos = without thresholds or steps"
+ },
+ {
+  "translation_id": 814,
+  "verdict": "reviewed",
+  "reason": "three percentages with counts in order; Haltegriffe = grab bars, \"gut benutzen\" kept"
+ },
+ {
+  "translation_id": 815,
+  "verdict": "reviewed",
+  "reason": "im und am Fahrstuhl = in and at the lift; two percentages with counts in order; make out and work both kept"
+ },
+ {
+  "translation_id": 816,
+  "verdict": "reviewed",
+  "reason": "lediglich 23 % = only, of respondents; komplett zutreffend = fully met; ten criteria, 4 of category A kept"
+ },
+ {
+  "translation_id": 817,
+  "verdict": "reviewed",
+  "reason": "table cell: access to the building, verständlich = understandable symbols"
+ },
+ {
+  "translation_id": 818,
+  "verdict": "reviewed",
+  "reason": "as-built 8.5 % and 1 m against at most 6 % and at least 1.20 m; direction of both limits right"
+ },
+ {
+  "translation_id": 819,
+  "verdict": "reviewed",
+  "reason": "as-built 8.5 % and 1 m against at most 6 % and at least 1.20 m; direction of both limits right"
+ },
+ {
+  "translation_id": 820,
+  "verdict": "reviewed",
+  "reason": "75 cm instead of at least 85 cm kept; fehlerhaft = faulty"
+ },
+ {
+  "translation_id": 821,
+  "verdict": "reviewed",
+  "reason": "from 15 cm to 6 cm, direction right; im Bestand = before the work"
+ }
+]

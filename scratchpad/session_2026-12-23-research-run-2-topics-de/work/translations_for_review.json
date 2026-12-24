@@ -1,0 +1,1199 @@
+[
+{
+"translation_id": 651,
+"ref_id": "REF-01126",
+"german": "Querneigung maximal 2,5 %, nur zur Abführung von Oberflächenwasser Längsneigung maximal 3 %",
+"english": "Cross slope at most 2.5 %, only to drain surface water; longitudinal slope at most 3 %.",
+"setting_note": "path to a dwelling, along its length; the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; U 2, S. 159"
+},
+{
+"translation_id": 652,
+"ref_id": "REF-01126",
+"german": "Teile mit maximal 6 % mit Zwischenpodesten nach maximal 10 m Länge",
+"english": "Sections at most 6 %, with intermediate landings after at most 10 m of length.",
+"setting_note": "sections of the path to a dwelling, with intermediate landings after at most 10 m; the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; U 2, S. 159"
+},
+{
+"translation_id": 653,
+"ref_id": "REF-01126",
+"german": "Teile mit maximal 6 % mit Zwischenpodesten nach maximal 10 m Länge",
+"english": "Sections at most 6 %, with intermediate landings after at most 10 m of length.",
+"setting_note": "length between intermediate landings on path sections of up to 6 %; the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; U 2, S. 159"
+},
+{
+"translation_id": 654,
+"ref_id": "REF-01126",
+"german": "Querneigung maximal 2,5 %, nur zur Abführung von Oberflächenwasser Längsneigung maximal 3 %",
+"english": "Cross slope at most 2.5 %, only to drain surface water; longitudinal slope at most 3 %.",
+"setting_note": "path to a dwelling, only to drain surface water; the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; U 2, S. 159"
+},
+{
+"translation_id": 655,
+"ref_id": "REF-01126",
+"german": "stufenloser Zugang zum Haus über Rampe Neigung max. 6 %",
+"english": "Step-free access to the house by a ramp; slope at most 6 %.",
+"setting_note": "ramp to the entrance of a dwelling; listed as desirable for people who walk with an aid, and as indispensable, without a figure, for wheelchair users @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; W 8, S. 167"
+},
+{
+"translation_id": 656,
+"ref_id": "REF-01126",
+"german": "mindestens 1,50 m breit nach 15 m Wegelänge folgt eine Begegnungsfläche von 1,80 m × 1,80 m",
+"english": "At least 1.50 m wide; after 15 m of path there follows a passing space of 1.80 m × 1.80 m.",
+"setting_note": "path in front of a dwelling, so that two wheelchair users can pass; the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; W 13, S. 168"
+},
+{
+"translation_id": 657,
+"ref_id": "REF-01126",
+"german": "nach 15 m Wegelänge folgt eine Begegnungsfläche von 1,80 m × 1,80 m",
+"english": "After 15 m of path there follows a passing space of 1.80 m × 1.80 m.",
+"setting_note": "path in front of a dwelling; the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; W 13, S. 168"
+},
+{
+"translation_id": 658,
+"ref_id": "REF-01126",
+"german": "nach 15 m Wegelänge folgt eine Begegnungsfläche von 1,80 m × 1,80 m",
+"english": "After 15 m of path there follows a passing space of 1.80 m × 1.80 m.",
+"setting_note": "passing space on a path in front of a dwelling; a square, side length; the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; W 13, S. 168"
+},
+{
+"translation_id": 659,
+"ref_id": "REF-01126",
+"german": "taktil wahrnehmbare Begrenzung, z. B. Kante mit 3 cm Höhe",
+"english": "Border that can be felt, for example an edge 3 cm high.",
+"setting_note": "edge that marks a hazard or the side of a path in front of a dwelling, given as an example of a border a cane can find @ Kriterienkatalog, Sehbehindert/Blind; U 10, S. 195"
+},
+{
+"translation_id": 660,
+"ref_id": "REF-01126",
+"german": "lichte Durchgangsbreite von 90 cm",
+"english": "Clear passage width of 90 cm.",
+"setting_note": "entrance door of a building with dwellings; the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; U 7, S. 160"
+},
+{
+"translation_id": 661,
+"ref_id": "REF-01126",
+"german": "leicht zu öffnen und schließen und sicher zu passieren ≤ 30 N, Moment ≤5Nm",
+"english": "Easy to open and close and safe to pass through; ≤ 30 N, torque ≤ 5 Nm.",
+"setting_note": "opening and closing the entrance door of a building with dwellings (the torque beside it waits on a unit); the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; U 7, S. 160"
+},
+{
+"translation_id": 662,
+"ref_id": "REF-01126",
+"german": "Drückerhöhe 85 cm – 105 cm",
+"english": "Handle height 85 cm to 105 cm.",
+"setting_note": "door handle at the entrance of a dwelling; the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; N 3, S. 162"
+},
+{
+"translation_id": 663,
+"ref_id": "REF-01126",
+"german": "Lautsprecher und Mikrofon max. 85 cm – 105 cm hoch",
+"english": "Loudspeaker and microphone at most 85 cm to 105 cm high.",
+"setting_note": "loudspeaker and microphone of the bell and intercom at the entrance @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; N 4, S. 162"
+},
+{
+"translation_id": 664,
+"ref_id": "REF-01126",
+"german": "in einer Höhe von 85 cm bis 105 cm",
+"english": "At a height of 85 cm to 105 cm.",
+"setting_note": "letterbox; the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; N 5, S. 162"
+},
+{
+"translation_id": 665,
+"ref_id": "REF-01126",
+"german": "Drückerhöhe 85 cm – 105 cm Laibungstiefe <26 cm",
+"english": "Handle height 85 cm to 105 cm; reveal depth < 26 cm.",
+"setting_note": "entrance door, so that the handle or door opener can be reached from a wheelchair; the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 2, mechanischer Rollstuhl; N 10, S. 175"
+},
+{
+"translation_id": 666,
+"ref_id": "REF-01126",
+"german": "85 cm bzw. 90 cm über Stufenvorderkante OFF bis Oberkante des Handlaufes",
+"english": "85 cm or 90 cm from the front edge of the step (finished floor level) to the top of the handrail.",
+"setting_note": "stair handrail in a building with dwellings, from the front edge of the step to the top of the rail; the report writes the two ends of the standard's range as alternatives; the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; U 6, S. 160"
+},
+{
+"translation_id": 667,
+"ref_id": "REF-01126",
+"german": "mindestens 30 cm über Anfang und Ende waagerecht weiterführend und abgerundet abschließend",
+"english": "Continuing horizontally at least 30 cm beyond the beginning and the end, with rounded ends.",
+"setting_note": "stair handrails in a building with dwellings; the same line stands in the catalogues for all three mobility-aid groups, for deaf and hard-of-hearing people and for blind people and people with low vision @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; U 4, S. 159"
+},
+{
+"translation_id": 668,
+"ref_id": "REF-01126",
+"german": "Durchmesser 3 cm bis 4,50 cm",
+"english": "Diameter 3 cm to 4.50 cm.",
+"setting_note": "stair handrail in a building with dwellings, preferably round or oval; the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; U 6, S. 160"
+},
+{
+"translation_id": 669,
+"ref_id": "REF-01126",
+"german": "Stufenmarkierungen (4 cm bis 5 cm auf der Trittstufenvorderkante)",
+"english": "Step markings (4 cm to 5 cm on the front edge of the tread).",
+"setting_note": "contrasting marking on the front edge of the tread, stairs in a building with dwellings; the same line stands in the catalogue for deaf and hard-of-hearing people @ Kriterienkatalog, Sehbehindert/Blind; U 4, S. 194"
+},
+{
+"translation_id": 670,
+"ref_id": "REF-01126",
+"german": "Stufenmarkierungen (1 cm bis 2 cm an der Oberkante der Setzstufen)",
+"english": "Step markings (1 cm to 2 cm at the top edge of the risers).",
+"setting_note": "contrasting marking at the top edge of the riser, stairs in a building with dwellings; the same line stands in the catalogue for deaf and hard-of-hearing people @ Kriterienkatalog, Sehbehindert/Blind; U 4, S. 194"
+},
+{
+"translation_id": 671,
+"ref_id": "REF-01126",
+"german": "Treppenbreite taktil erfassbare Felder an An- und Austritt ≥60–90 cm tief",
+"english": "Fields across the width of the stair that can be felt, at the first and last step, ≥ 60–90 cm deep.",
+"setting_note": "field that can be felt, across the width of the stair, at its first and last step, in a building with dwellings; the same line stands in the catalogue for deaf and hard-of-hearing people @ Kriterienkatalog, Sehbehindert/Blind; U 5, S. 194"
+},
+{
+"translation_id": 672,
+"ref_id": "REF-01126",
+"german": "Lichte Höhe mindestens 220 cm taktile oder akustische Erfassbarkeit niedrigerer nicht begehbarer Bereiche",
+"english": "Clear height at least 220 cm; lower areas that cannot be walked under can be found by touch or hearing.",
+"setting_note": "places in front of a dwelling where a person could strike their head @ Kriterienkatalog, Sehbehindert/Blind; U 15, S. 196"
+},
+{
+"translation_id": 673,
+"ref_id": "REF-01126",
+"german": "Ausreichend ist eine Mindestfläche von... 1,20 m x 1,20 m 1,50 m x 1,50 m 1,85 m x 1,85 m",
+"english": "A minimum area of … is sufficient: 1.20 m × 1.20 m; 1.50 m × 1.50 m; 1.85 m × 1.85 m [for the three groups in order].",
+"setting_note": "in front of each bathroom fitting and in the shower, for people who walk with an aid (group 1); a square, side length @ Kapitel 6.1, Tabelle 19, S. 90"
+},
+{
+"translation_id": 674,
+"ref_id": "REF-01126",
+"german": "Ausreichend ist eine Mindestfläche von... 1,20 m x 1,20 m 1,50 m x 1,50 m 1,85 m x 1,85 m",
+"english": "A minimum area of … is sufficient: 1.20 m × 1.20 m; 1.50 m × 1.50 m; 1.85 m × 1.85 m [for the three groups in order].",
+"setting_note": "in front of each bathroom fitting and in the shower, for users of a manual wheelchair (group 2); a square, side length @ Kapitel 6.1, Tabelle 19, S. 90"
+},
+{
+"translation_id": 675,
+"ref_id": "REF-01126",
+"german": "Daraus ergibt sich für diese Benutzung (HMG 3) notwendige Bewegungsfläche von 1,85 m x 1,85 m.",
+"english": "From this follows for this use (group 3) a necessary movement space of 1.85 m × 1.85 m.",
+"setting_note": "movement space for users of an electric wheelchair or of a wheelchair with a helper (group 3); a square, side length. The authors scale the standard's 1.50 m by the ratio of the turning circles @ Kapitel 6.1, S. 89"
+},
+{
+"translation_id": 676,
+"ref_id": "REF-01126",
+"german": "Der notwendige Freiraum für die Hilfsperson wurde hier mit 0,75 m mal 0,75 m angenommen.",
+"english": "The clear space needed for the helper was here assumed as 0.75 m by 0.75 m.",
+"setting_note": "clear space for a helper beside the wheelchair user, assumed by the authors after the literature; a square, side length @ Kapitel 6.1, S. 89"
+},
+{
+"translation_id": 677,
+"ref_id": "REF-01126",
+"german": "beträgt je nach Fähigkeiten des Benutzers / der Benutzerin und der Konstruktion zwischen 1,50 m und 1,70 m.",
+"english": "is between 1.50 m and 1.70 m, depending on the abilities of the user and the construction.",
+"setting_note": "diameter of the turning circle of a standard manual wheelchair, depending on the user's abilities and the chair @ Kapitel 6.1, S. 89"
+},
+{
+"translation_id": 678,
+"ref_id": "REF-01126",
+"german": "Der Durchmesser des Wendekreises von Elektro-Rollstühlen und Pflegerollstühlen mit Hilfsperson beträgt je nach Konstruktion 1,85 m bis 2,10 m.",
+"english": "The diameter of the turning circle of electric wheelchairs and of care wheelchairs with a helper is 1.85 m to 2.10 m, depending on the construction.",
+"setting_note": "diameter of the turning circle of electric wheelchairs and of care wheelchairs with a helper, depending on the chair @ Kapitel 6.1, S. 89"
+},
+{
+"translation_id": 679,
+"ref_id": "REF-01126",
+"german": ">1,20 m × 1,20 m in Wohn- und Schlafräumen, Küche und Freisitz, Flur",
+"english": "> 1.20 m × 1.20 m in living rooms and bedrooms, kitchen and outdoor seating area, hall.",
+"setting_note": "living rooms, bedrooms, kitchen, balcony or terrace and hall of a dwelling; a square, side length @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; N 2, S. 162"
+},
+{
+"translation_id": 680,
+"ref_id": "REF-01126",
+"german": "> 1,50 m × 1,50 m in Wohn- und Schlafräumen, Küche und Freisitz, Flur",
+"english": "> 1.50 m × 1.50 m in living rooms and bedrooms, kitchen and outdoor seating area, hall.",
+"setting_note": "living rooms, bedrooms, kitchen, balcony or terrace and hall of a dwelling; a square, side length @ Kriterienkatalog, Hilfsmittelgruppe 2, mechanischer Rollstuhl; U 3, S. 169"
+},
+{
+"translation_id": 681,
+"ref_id": "REF-01126",
+"german": "> 1,85 m × 1,85 m und 0,75 m x 0,75 m Platz für Hilfsperson in Wohn- und Schlafräumen, Küche und Freisitz, Flur",
+"english": "> 1.85 m × 1.85 m and 0.75 m × 0.75 m of space for a helper in living rooms and bedrooms, kitchen and outdoor seating area, hall.",
+"setting_note": "living rooms, bedrooms, kitchen, balcony or terrace and hall of a dwelling; a square, side length; a helper's space of 0.75 m by 0.75 m is added @ Kriterienkatalog, Hilfsmittelgruppe 3, Elektro-Rollstuhl, Hilfsperson; U 2, S. 179"
+},
+{
+"translation_id": 682,
+"ref_id": "REF-01126",
+"german": "mindestens 90 cm x 1,50 m tief vor Möbeln",
+"english": "at least 90 cm × 1.50 m deep in front of furniture.",
+"setting_note": "in front of furniture in a dwelling; width of the space, whose depth is 1.50 m. For people who walk with an aid the catalogue gives 90 cm by 1.20, with 'cm' printed for metres @ Kriterienkatalog, Hilfsmittelgruppe 2, mechanischer Rollstuhl; U 3, S. 169"
+},
+{
+"translation_id": 683,
+"ref_id": "REF-01126",
+"german": "mindestens 90 cm x 1,50 m tief vor Möbeln",
+"english": "at least 90 cm × 1.50 m deep in front of furniture.",
+"setting_note": "in front of furniture in a dwelling; depth of the space, whose width is 90 cm @ Kriterienkatalog, Hilfsmittelgruppe 2, mechanischer Rollstuhl; U 3, S. 169"
+},
+{
+"translation_id": 684,
+"ref_id": "REF-01126",
+"german": "1,85 m tief vor Möbeln",
+"english": "1.85 m deep in front of furniture.",
+"setting_note": "in front of furniture in a dwelling; depth of the space @ Kriterienkatalog, Hilfsmittelgruppe 3, Elektro-Rollstuhl, Hilfsperson; U 2, S. 179"
+},
+{
+"translation_id": 685,
+"ref_id": "REF-01126",
+"german": "im Flur ist eine Durchgangsbreite von ≥ 120 cm vorzusehen, mindestens an allen Türdurchgängen, ausreichend breit",
+"english": "In the hall a passage width of ≥ 120 cm is to be provided, at least at all doorways, sufficiently wide.",
+"setting_note": "hall inside a dwelling, wide enough to go through every door without manoeuvring; the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; N 6, S. 162"
+},
+{
+"translation_id": 686,
+"ref_id": "REF-01126",
+"german": "im Flur ist eine Durchgangsbreite von ≥ 120 cm vorzusehen, mindestens ein Mal > 1,50 m × 1,50 m",
+"english": "In the hall a passage width of ≥ 120 cm is to be provided, and at least once > 1.50 m × 1.50 m.",
+"setting_note": "hall inside a dwelling, at least once; a square for turning, side length, not a circle @ Kriterienkatalog, Hilfsmittelgruppe 2, mechanischer Rollstuhl; U 6, S. 170"
+},
+{
+"translation_id": 687,
+"ref_id": "REF-01126",
+"german": "im Flur ist eine Durchgangsbreite von ≥ 120 cm vorzusehen ein Mal Wendefläche > 1,85 m × 1,85 m",
+"english": "In the hall a passage width of ≥ 120 cm is to be provided, and once a turning space > 1.85 m × 1.85 m.",
+"setting_note": "hall inside a dwelling, once; a square turning space, side length, not a circle. The kitchen has the same line @ Kriterienkatalog, Hilfsmittelgruppe 3, Elektro-Rollstuhl, Hilfsperson; U 10, S. 180"
+},
+{
+"translation_id": 688,
+"ref_id": "REF-01126",
+"german": "mindestens Durchgang 1,20 m 1,85m vor dem Esstisch ein Mal Wendefläche > 1,85 m × 1,85 m",
+"english": "at least a passage of 1.20 m; 1.85 m in front of the dining table; once a turning space > 1.85 m × 1.85 m.",
+"setting_note": "passage through a kitchen @ Kriterienkatalog, Hilfsmittelgruppe 3, Elektro-Rollstuhl, Hilfsperson; U 13, S. 181"
+},
+{
+"translation_id": 689,
+"ref_id": "REF-01126",
+"german": "mindestens 1,20 m x 1,20 m 90 cm vor dem Esstisch",
+"english": "at least 1.20 m × 1.20 m; 90 cm in front of the dining table.",
+"setting_note": "depth in front of the dining table in a kitchen @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; N 12, S. 163"
+},
+{
+"translation_id": 690,
+"ref_id": "REF-01126",
+"german": "Breite mindestens 120 cm 1,50 m vor dem Esstisch",
+"english": "Width at least 120 cm; 1.50 m in front of the dining table.",
+"setting_note": "depth in front of the dining table in a kitchen @ Kriterienkatalog, Hilfsmittelgruppe 2, mechanischer Rollstuhl; U 8, S. 170"
+},
+{
+"translation_id": 691,
+"ref_id": "REF-01126",
+"german": "mindestens Durchgang 1,20 m 1,85m vor dem Esstisch ein Mal Wendefläche > 1,85 m × 1,85 m",
+"english": "at least a passage of 1.20 m; 1.85 m in front of the dining table; once a turning space > 1.85 m × 1.85 m.",
+"setting_note": "depth in front of the dining table in a kitchen @ Kriterienkatalog, Hilfsmittelgruppe 3, Elektro-Rollstuhl, Hilfsperson; U 13, S. 181"
+},
+{
+"translation_id": 692,
+"ref_id": "REF-01126",
+"german": "≥ 120 cm entlang der einen und ≥ 90 cm entlang der anderen Seite",
+"english": "≥ 120 cm along one side and ≥ 90 cm along the other.",
+"setting_note": "along one long side of a bed @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; W 16, S. 168"
+},
+{
+"translation_id": 693,
+"ref_id": "REF-01126",
+"german": "≥ 120 cm entlang der einen und ≥ 90 cm entlang der anderen Seite",
+"english": "≥ 120 cm along one side and ≥ 90 cm along the other.",
+"setting_note": "along the other long side of a bed @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; W 16, S. 168"
+},
+{
+"translation_id": 694,
+"ref_id": "REF-01126",
+"german": "≥1,50 m entlang der einen und ≥ 1,20 m entlang der anderen Seite",
+"english": "≥ 1.50 m along one side and ≥ 1.20 m along the other.",
+"setting_note": "along one long side of a bed @ Kriterienkatalog, Hilfsmittelgruppe 2, mechanischer Rollstuhl; W 16, S. 178"
+},
+{
+"translation_id": 695,
+"ref_id": "REF-01126",
+"german": "≥1,50 m entlang der einen und ≥ 1,20 m entlang der anderen Seite",
+"english": "≥ 1.50 m along one side and ≥ 1.20 m along the other.",
+"setting_note": "along the other long side of a bed @ Kriterienkatalog, Hilfsmittelgruppe 2, mechanischer Rollstuhl; W 16, S. 178"
+},
+{
+"translation_id": 696,
+"ref_id": "REF-01126",
+"german": "≥1,85m entlang der einen und ≥ 1,20m entlang der anderen Seite",
+"english": "≥ 1.85 m along one side and ≥ 1.20 m along the other.",
+"setting_note": "along one long side of a bed @ Kriterienkatalog, Hilfsmittelgruppe 3, Elektro-Rollstuhl, Hilfsperson; W 16, S. 188"
+},
+{
+"translation_id": 697,
+"ref_id": "REF-01126",
+"german": "≥1,85m entlang der einen und ≥ 1,20m entlang der anderen Seite",
+"english": "≥ 1.85 m along one side and ≥ 1.20 m along the other.",
+"setting_note": "along the other long side of a bed @ Kriterienkatalog, Hilfsmittelgruppe 3, Elektro-Rollstuhl, Hilfsperson; W 16, S. 188"
+},
+{
+"translation_id": 698,
+"ref_id": "REF-01126",
+"german": "einseitig mit mindestens 70 cm × 90 cm Bewegungsfläche andere Seite mindestens 70 cm × 30 cm Bewegungsfläche",
+"english": "on one side at least 70 cm × 90 cm of movement space, on the other side at least 70 cm × 30 cm.",
+"setting_note": "beside a toilet, width on the side of transfer; the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 2, mechanischer Rollstuhl; U 13, S. 171"
+},
+{
+"translation_id": 699,
+"ref_id": "REF-01126",
+"german": "einseitig mit mindestens 70 cm × 90 cm Bewegungsfläche andere Seite mindestens 70 cm × 30 cm Bewegungsfläche",
+"english": "on one side at least 70 cm × 90 cm of movement space, on the other side at least 70 cm × 30 cm.",
+"setting_note": "beside a toilet, width on the side away from transfer; the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 2, mechanischer Rollstuhl; U 13, S. 171"
+},
+{
+"translation_id": 700,
+"ref_id": "REF-01126",
+"german": "einseitig mit mindestens 70 cm × 90 cm Bewegungsfläche andere Seite mindestens 70 cm × 30 cm Bewegungsfläche",
+"english": "on one side at least 70 cm × 90 cm of movement space, on the other side at least 70 cm × 30 cm.",
+"setting_note": "beside a toilet, depth of the space on both sides; the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 2, mechanischer Rollstuhl; U 13, S. 171"
+},
+{
+"translation_id": 701,
+"ref_id": "REF-01126",
+"german": "Tabelle 1 – Flächenbedarf verschiedener Nutzer mit und ohne Hilfsmittel/Hilfsperson: ohne Hilfsmittel, mit Hilfsperson (seitlich) DB 1200",
+"english": "Table 1 – Space needed by different users with and without aid or helper: without aid, with helper (beside) passage width 1200.",
+"setting_note": "passage width for a person without an aid and a helper beside them; the table cites the Swiss office for barrier-free building and Arjo-Huntleigh @ Kapitel 3.2.1, Tabelle 1, S. 17"
+},
+{
+"translation_id": 702,
+"ref_id": "REF-01126",
+"german": "Tabelle 1 – Flächenbedarf verschiedener Nutzer mit und ohne Hilfsmittel/Hilfsperson: mit 2 Unterarmstützen (Gehstöcken) DB 900",
+"english": "Table 1 – Space needed by different users with and without aid or helper: with 2 forearm crutches (walking sticks) passage width 900.",
+"setting_note": "passage width for a person with two forearm crutches; the table cites the Swiss office for barrier-free building @ Kapitel 3.2.1, Tabelle 1, S. 17"
+},
+{
+"translation_id": 703,
+"ref_id": "REF-01126",
+"german": "Tabelle 1 – Flächenbedarf verschiedener Nutzer mit und ohne Hilfsmittel/Hilfsperson: Rollator, Hilfsperson (seitlich) DB 1300",
+"english": "Table 1 – Space needed by different users with and without aid or helper: rollator, helper (beside) passage width 1300.",
+"setting_note": "passage width for a person with a rollator and a helper beside them; the table cites Arjo-Huntleigh @ Kapitel 3.2.1, Tabelle 1, S. 17"
+},
+{
+"translation_id": 704,
+"ref_id": "REF-01126",
+"german": "Tabelle 1 – Flächenbedarf verschiedener Nutzer mit und ohne Hilfsmittel/Hilfsperson, Wendekreis/Bewegungsfläche: mit Rollator (Gehwagen) 1400 x 1500",
+"english": "Table 1 – Space needed by different users with and without aid or helper, turning circle/movement space: with rollator 1400 × 1500.",
+"setting_note": "turning with a rollator, longer side of a rectangle of 1400 by 1500 mm, not a circle; the table cites the Swiss office for barrier-free building; Pressalit is cited for 1300 by 1300 mm @ Kapitel 3.2.1, Tabelle 1, S. 17"
+},
+{
+"translation_id": 705,
+"ref_id": "REF-01126",
+"german": "Tabelle 1 – Flächenbedarf verschiedener Nutzer mit und ohne Hilfsmittel/Hilfsperson, Wendekreis/Bewegungsfläche: im elektrischen Rollstuhl 2250 x 2250",
+"english": "Table 1 – Space needed by different users with and without aid or helper, turning circle/movement space: in an electric wheelchair 2250 × 2250.",
+"setting_note": "turning in an electric wheelchair; a square, side length; the table cites a guide to barrier-free building, and for the same use 1850 by 1850 mm (Pressalit) and 1700 by 1400 mm (the Swiss office) @ Kapitel 3.2.1, Tabelle 1, S. 17"
+},
+{
+"translation_id": 706,
+"ref_id": "REF-01126",
+"german": "Tabelle 1 – Flächenbedarf verschiedener Nutzer mit und ohne Hilfsmittel/Hilfsperson, Wendekreis/Bewegungsfläche: im elektrischen Rollstuhl 1850 x 1850",
+"english": "Table 1 – Space needed by different users with and without aid or helper, turning circle/movement space: in an electric wheelchair 1850 × 1850.",
+"setting_note": "turning in an electric wheelchair; a square, side length; the table cites Pressalit @ Kapitel 3.2.1, Tabelle 1, S. 17"
+},
+{
+"translation_id": 707,
+"ref_id": "REF-01126",
+"german": "Tabelle 1 – Flächenbedarf verschiedener Nutzer mit und ohne Hilfsmittel/Hilfsperson, Wendekreis/Bewegungsfläche: im manuellen Rollstuhl 2000 x 1590",
+"english": "Table 1 – Space needed by different users with and without aid or helper, turning circle/movement space: in a manual wheelchair 2000 × 1590.",
+"setting_note": "turning in a manual wheelchair, longer side of a rectangle of 2000 by 1590 mm; the table cites a guide to barrier-free building, and 1500 by 1500 mm for DIN 18040, Pressalit and Arjo-Huntleigh @ Kapitel 3.2.1, Tabelle 1, S. 17"
+},
+{
+"translation_id": 708,
+"ref_id": "REF-01126",
+"german": "Tabelle 1 – Flächenbedarf verschiedener Nutzer mit und ohne Hilfsmittel/Hilfsperson, Benutzer/-innen mit Helfer: im manuellen Rollstuhl 1900 x 1900",
+"english": "Table 1 – Space needed by different users with and without aid or helper, users with helper: in a manual wheelchair 1900 × 1900.",
+"setting_note": "turning in a manual wheelchair with a helper; a square, side length; the table cites Arjo-Huntleigh, and Pressalit for 1750 by 1750 mm @ Kapitel 3.2.1, Tabelle 1, S. 17"
+},
+{
+"translation_id": 709,
+"ref_id": "REF-01126",
+"german": "Tabelle 1 – Flächenbedarf verschiedener Nutzer mit und ohne Hilfsmittel/Hilfsperson, Benutzer/-innen mit Helfer: im Pflegerollstuhl 2100 x 2100",
+"english": "Table 1 – Space needed by different users with and without aid or helper, users with helper: in a care wheelchair 2100 × 2100.",
+"setting_note": "turning in a care wheelchair with a helper; a square, side length; the table cites Pressalit @ Kapitel 3.2.1, Tabelle 1, S. 17"
+},
+{
+"translation_id": 710,
+"ref_id": "REF-01126",
+"german": "Höhe (inkl. Sitz) von 46 cm bis 48 cm",
+"english": "Height (with seat) of 46 cm to 48 cm.",
+"setting_note": "toilet in a dwelling; the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; N 7, S. 163"
+},
+{
+"translation_id": 711,
+"ref_id": "REF-01126",
+"german": "Tiefe von 70 cm Höhe (inkl. Sitz) von 46 cm bis 48 cm",
+"english": "Depth of 70 cm; height (with seat) of 46 cm to 48 cm.",
+"setting_note": "toilet in a dwelling, for wheelchair users with and without a helper @ Kriterienkatalog, Hilfsmittelgruppe 2, mechanischer Rollstuhl; U 7, S. 170"
+},
+{
+"translation_id": 712,
+"ref_id": "REF-01126",
+"german": "Rückenstütze 55 cm hinter der Vorderkante (kein WC-Deckel als Rückenstütze)",
+"english": "Backrest 55 cm behind the front edge (no toilet lid as backrest).",
+"setting_note": "toilet in a dwelling, for wheelchair users with and without a helper @ Kriterienkatalog, Hilfsmittelgruppe 2, mechanischer Rollstuhl; W 15, S. 178"
+},
+{
+"translation_id": 713,
+"ref_id": "REF-01126",
+"german": "lichter Abstand zwischen den Griffen 65 bis 70 cm",
+"english": "Clear distance between the rails 65 to 70 cm.",
+"setting_note": "folding rails on both sides of a toilet; the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; W 12, S. 167"
+},
+{
+"translation_id": 714,
+"ref_id": "REF-01126",
+"german": "15 cm über Vorderkante des WC-Beckens hinausragend",
+"english": "Reaching 15 cm beyond the front edge of the toilet.",
+"setting_note": "folding rails on both sides of a toilet; the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; W 12, S. 167"
+},
+{
+"translation_id": 715,
+"ref_id": "REF-01126",
+"german": "Oberkante bei 28 cm über der Sitzhöhe",
+"english": "Top edge 28 cm above the height of the seat.",
+"setting_note": "top of the folding rails beside a toilet, above the seat; the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; W 12, S. 167"
+},
+{
+"translation_id": 716,
+"ref_id": "REF-01126",
+"german": "beidseitig nachrüstbare, hochklappbare Stützgriffe, Oberkante +28 cm über Sitz",
+"english": "Folding support rails that can be fitted later on both sides, top edge +28 cm above the seat.",
+"setting_note": "folding rails in a shower, above the shower seat; the same line stands in the catalogue for blind people and people with low vision @ Kriterienkatalog, Hörbehindert/Gehörlos; U 15, S. 191"
+},
+{
+"translation_id": 717,
+"ref_id": "REF-01126",
+"german": "Abstand der Armatur vom vorderen Rand max. 40 cm",
+"english": "Distance of the tap from the front edge at most 40 cm.",
+"setting_note": "tap of a washbasin, so that it can be reached while seated; the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; U 16, S. 161"
+},
+{
+"translation_id": 718,
+"ref_id": "REF-01126",
+"german": "Vorderkantenhöhe des Waschtisches von max. 80 cm",
+"english": "Height of the front edge of the washbasin of at most 80 cm.",
+"setting_note": "front edge of a washbasin, for use while seated; the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 2, mechanischer Rollstuhl; N 2, S. 173"
+},
+{
+"translation_id": 719,
+"ref_id": "REF-01126",
+"german": "Unterfahrbarkeit von mindestens 55 cm Tiefe",
+"english": "Space to roll under at least 55 cm deep.",
+"setting_note": "beneath a washbasin; the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 2, mechanischer Rollstuhl; N 2, S. 173"
+},
+{
+"translation_id": 720,
+"ref_id": "REF-01126",
+"german": "90 cm benötigte unterfahrbare Breite, axial angeordnet",
+"english": "90 cm of width to roll under needed, centred.",
+"setting_note": "beneath a washbasin, centred on it; the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 2, mechanischer Rollstuhl; N 2, S. 173"
+},
+{
+"translation_id": 721,
+"ref_id": "REF-01126",
+"german": "seitlicher Abstand zur Wand ≥ 20 cm oder zu anderen Ausstattungselementen",
+"english": "Distance at the side to the wall, or to other fittings, ≥ 20 cm.",
+"setting_note": "washbasin in a dwelling; the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; N 11, S. 163"
+},
+{
+"translation_id": 722,
+"ref_id": "REF-01126",
+"german": "mindestens 100 cm hoher Spiegel ab Oberkante des Waschbeckens beginnend",
+"english": "Mirror at least 100 cm high, beginning at the top edge of the washbasin.",
+"setting_note": "mirror above a washbasin, beginning at the top edge of the basin, to see oneself seated and standing; the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; W 3, S. 166"
+},
+{
+"translation_id": 723,
+"ref_id": "REF-01126",
+"german": "Brüstungshöhe ≤ 60 cm (aus sitzender Position Durchblick in die Umgebung möglich)",
+"english": "Sill height ≤ 60 cm (view of the surroundings possible from a seated position).",
+"setting_note": "at least one window of a dwelling, so that a seated person can look out; the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; W 4, S. 166"
+},
+{
+"translation_id": 724,
+"ref_id": "REF-01126",
+"german": "Balkonbrüstung ab Höhe ≤ 60 cm durchsichtig (aus sitzender Position Durchblick in die Umgebung möglich)",
+"english": "Balcony parapet transparent from a height of ≤ 60 cm (view of the surroundings possible from a seated position).",
+"setting_note": "balcony parapet, transparent from this height up; the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; W 11, S. 167"
+},
+{
+"translation_id": 725,
+"ref_id": "REF-01126",
+"german": "≤ 30 N, Moment ≤5Nm Griffhöhe 85 cm - 105 cm",
+"english": "≤ 30 N, torque ≤ 5 Nm; handle height 85 cm to 105 cm.",
+"setting_note": "opening and closing a window in a dwelling (the torque beside it waits on a unit); the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; W 1, S. 166"
+},
+{
+"translation_id": 726,
+"ref_id": "REF-01126",
+"german": "≤ 30 N, Moment ≤5Nm Griffhöhe 85 cm - 105 cm",
+"english": "≤ 30 N, torque ≤ 5 Nm; handle height 85 cm to 105 cm.",
+"setting_note": "window handle in a dwelling; the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; W 1, S. 166"
+},
+{
+"translation_id": 727,
+"ref_id": "REF-01126",
+"german": "Höhe von Griffe von Geräten erreichbar (40 cm ≤ 140 cm)",
+"english": "Height of the handles of appliances within reach (40 cm ≤ 140 cm).",
+"setting_note": "handles of kitchen appliances; the report gives the same band for kitchen and other storage; the same line stands in the catalogues for all three mobility-aid groups @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; N 13, S. 164"
+},
+{
+"translation_id": 728,
+"ref_id": "REF-01126",
+"german": "Beschilderung Höhe 120 cm - 140 cm",
+"english": "Signs at a height of 120 cm to 140 cm.",
+"setting_note": "house number and other signs at the entrance @ Kriterienkatalog, Sehbehindert/Blind; N 3, S. 197"
+},
+{
+"translation_id": 729,
+"ref_id": "REF-01126",
+"german": "Namenschilder in einer Höhe von 130 cm",
+"english": "Name plates at a height of 130 cm.",
+"setting_note": "name plates at the entrance @ Kriterienkatalog, Sehbehindert/Blind; N 3, S. 197"
+},
+{
+"translation_id": 730,
+"ref_id": "REF-01126",
+"german": "Beschilderung Höhe 85 cm - 105 cm",
+"english": "Signs at a height of 85 cm to 105 cm.",
+"setting_note": "bell plates at the entrance @ Kriterienkatalog, Sehbehindert/Blind; N 4, S. 197"
+},
+{
+"translation_id": 731,
+"ref_id": "REF-01126",
+"german": "Der Hauseingang ist stufenlos und schwellenlos erreichbar. stufen- und schwellenlos ohne Schwellen oder untere Türanschläge",
+"english": "The entrance to the building can be reached without steps or thresholds: without steps and thresholds, without thresholds or lower door stops.",
+"setting_note": "entrance of a building with dwellings; first among the indispensable criteria for wheelchair users @ Kriterienkatalog, Hilfsmittelgruppe 2, mechanischer Rollstuhl; U 1, S. 169"
+},
+{
+"translation_id": 732,
+"ref_id": "REF-01126",
+"german": "beidseitig und ohne Unterbrechung mindestens 30 cm über Anfang und Ende waagerecht weiterführend und abgerundet abschließend",
+"english": "on both sides and without interruption, continuing horizontally at least 30 cm beyond the beginning and the end, with rounded ends",
+"setting_note": "stair handrails in a building with dwellings; also in the catalogues for wheelchair users, deaf and hard-of-hearing people, and blind people and people with low vision @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; U 4, S. 159"
+},
+{
+"translation_id": 733,
+"ref_id": "REF-01126",
+"german": "Die Handläufe sind gut zu greifen und ich kann sicher daran gehen. griffsicher und gut umgreifbar vorzugsweise rund oder oval",
+"english": "The handrails are easy to grip and I can walk safely by them: safe to grip and easy to close the hand around, preferably round or oval.",
+"setting_note": "stair handrails in a building with dwellings @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; U 6, S. 160"
+},
+{
+"translation_id": 734,
+"ref_id": "REF-01126",
+"german": "geradläufig und rechtwinklig zu den Treppenstufenkanten mit Setzstufen mit Trittstufen, die nicht vorkragen an freien seitlichen Stufenenden Aufkantung",
+"english": "straight and at right angles to the edges of the steps, with risers, with treads that do not project, with an upstand at open ends of the steps",
+"setting_note": "stairs in a building with dwellings; also in the catalogues for the other groups @ Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; U 5, S. 160"
+},
+{
+"translation_id": 735,
+"ref_id": "REF-01126",
+"german": "Die Handläufe im Haus sind gut erkennbar. visuell kontrastierend zum Hintergrund",
+"english": "The handrails in the building are easy to make out: contrasting visually with the background.",
+"setting_note": "stair handrails against their background, in a building with dwellings @ Kriterienkatalog, Sehbehindert/Blind; U 11, S. 195"
+},
+{
+"translation_id": 736,
+"ref_id": "REF-01126",
+"german": "Der Anfang und das Ende der Rampe sind gut und sicher zu erkennen. Anfang und Ende optisch kontrastierend gestaltet",
+"english": "The beginning and the end of the ramp can be made out well and safely: beginning and end designed with visual contrast.",
+"setting_note": "beginning and end of a ramp at the entrance; where needed also its sides @ Kriterienkatalog, Sehbehindert/Blind; U 13, S. 195"
+},
+{
+"translation_id": 737,
+"ref_id": "REF-01126",
+"german": "visuell kontrastierend gestalteter Eingangsbereich, Kontrast K > 0,4 ausreichend beleuchtet, 250 lx deutlich wahrnehmbar",
+"english": "entrance area designed with visual contrast, contrast K > 0.4; sufficiently lit, 250 lx; clearly perceptible",
+"setting_note": "entrance of a building with dwellings; the contrast value K and the illuminance wait on units @ Kriterienkatalog, Sehbehindert/Blind; U 1, S. 193"
+},
+{
+"translation_id": 738,
+"ref_id": "REF-01126",
+"german": "Ausstattungselemente wie WC, Dusche und Waschbecken heben sich farblich kontrastierend von ihrer Umgebung ab. Ausstattungselemente sollten sich kontrastierend von ihrer Umgebung abheben",
+"english": "Fittings such as toilet, shower and washbasin stand out in colour from their surroundings: fittings should contrast with their surroundings.",
+"setting_note": "toilet, shower and washbasin in a dwelling @ Kriterienkatalog, Sehbehindert/Blind; W 7, S. 199"
+},
+{
+"translation_id": 739,
+"ref_id": "REF-01126",
+"german": "Man kann den Hauseingang gut finden, weil es am Weg Begrenzungen gibt, an denen man entlang tasten kann. tastbare Leitelemente von der Verkehrsfläche zum Eingang",
+"english": "One can find the entrance well because the path has borders along which one can feel one's way: guiding elements that can be felt, from the street to the entrance.",
+"setting_note": "path from the street to the entrance of a building with dwellings @ Kriterienkatalog, Sehbehindert/Blind; U 14, S. 196"
+},
+{
+"translation_id": 740,
+"ref_id": "REF-01126",
+"german": "Im Treppenhaus ist die jeweilige Etage für mich gut erkennbar. z.B. taktile Informationen, zum Stockwerk und zu Wegebeziehungen",
+"english": "In the stairwell I can easily tell which floor I am on: e.g. tactile information on the floor and on the ways.",
+"setting_note": "stairwell of a building with dwellings @ Kriterienkatalog, Sehbehindert/Blind; N 9, S. 198"
+},
+{
+"translation_id": 741,
+"ref_id": "REF-01126",
+"german": "Die Beleuchtung ist ausreichend hell und blendet nicht. gleichmäßige, indirekte Beleuchtung bei glatten, glänzenden Oberflächen",
+"english": "The lighting is bright enough and does not dazzle: even, indirect lighting where surfaces are smooth and shiny.",
+"setting_note": "kitchen and other rooms of a dwelling @ Kriterienkatalog, Sehbehindert/Blind; N 2, S. 196"
+},
+{
+"translation_id": 742,
+"ref_id": "REF-01126",
+"german": "Das Licht spiegelt sich nicht im Bodenbelag. Vermeidung von Spiegelungen und Blendungen",
+"english": "The light is not mirrored in the floor covering: avoiding reflections and dazzle.",
+"setting_note": "floor of a dwelling @ Kriterienkatalog, Sehbehindert/Blind; W 11, S. 200"
+},
+{
+"translation_id": 743,
+"ref_id": "REF-01126",
+"german": "Menschen mit Behinderung, die einen Elektro-Rollstuhl benutzen oder auf eine Hilfsperson angewiesen sind, haben Anforderungen die von DIN 18040-2 nicht vollumfänglich erfasst werden.",
+"english": "Disabled people who use an electric wheelchair or depend on a helper have requirements that DIN 18040-2 does not fully cover.",
+"setting_note": "dwellings; the authors say the difficulties these residents report rest presumably on their greater need of movement space @ Kapitel 10, S. 143"
+},
+{
+"translation_id": 744,
+"ref_id": "REF-01126",
+"german": "87,8 % der Wohnungen, die Menschen mit motorischen Behinderungen heute bewohnen, erfüllen die zehn definierten MUSS-Kriterien für bedarfsgerecht barrierefreie Bestandsbauten nicht oder nur teilweise.",
+"english": "87.8 % of the dwellings in which people with motor impairments live today do not meet, or only partly meet, the ten criteria defined as a must for existing buildings that are accessible as needed.",
+"setting_note": "existing dwellings in Saxony, judged by their residents against ten criteria on entrance, stairs and bathroom; the authors call the estimate uncertain @ Kapitel 10, S. 145"
+},
+{
+"translation_id": 745,
+"ref_id": "REF-01126",
+"german": "Menschen mit sensorischen Behinderungen leben heute zu 58,3 % in Wohnungen, die die sieben für diese Zielgruppe definierten MUSS-Kriterien nicht oder nur teilweise erfüllen.",
+"english": "58.3 % of people with sensory impairments live today in dwellings that do not meet, or only partly meet, the seven criteria defined as a must for this group.",
+"setting_note": "existing dwellings in Saxony, judged by their residents against seven criteria on entrance, stairs and bathroom @ Kapitel 10, S. 145"
+},
+{
+"translation_id": 746,
+"ref_id": "REF-01126",
+"german": "Eine Auswertung bezogen auf die Hilfsmittelgruppen zeigte, dass die Veranlassung der Entfernung von Schwellen in allen drei HMG die häufigste Maßnahme war.",
+"english": "An analysis by mobility-aid group showed that having thresholds removed was the most frequent measure in all three groups.",
+"setting_note": "changes made in the general living area of the respondents' dwellings @ Kapitel 5.1.3, S. 53"
+},
+{
+"translation_id": 747,
+"ref_id": "REF-01127",
+"german": "Mangelhaft waren das Gefälle (8,5% statt max. 6%), die ausgeführte Breite (1 m statt mind. 1,20m)",
+"english": "Defective were the slope (8.5 % instead of at most 6 %), the width as built (1 m instead of at least 1.20 m)",
+"setting_note": "ramp to a block of flats, the limit agreed by reference to DIN 18040-2 @ 3.2, Fallbeispiel 2, S. 13"
+},
+{
+"translation_id": 748,
+"ref_id": "REF-01127",
+"german": "Mangelhaft waren das Gefälle (8,5% statt max. 6%), die ausgeführte Breite (1 m statt mind. 1,20m)",
+"english": "Defective were the slope (8.5 % instead of at most 6 %), the width as built (1 m instead of at least 1.20 m)",
+"setting_note": "width of a ramp to a block of flats, the limit agreed by reference to DIN 18040-2 @ 3.2, Fallbeispiel 2, S. 13"
+},
+{
+"translation_id": 749,
+"ref_id": "REF-01127",
+"german": "fehlerhafte Handläufe (75 cm statt mind. 85 cm)",
+"english": "faulty handrails (75 cm instead of at least 85 cm)",
+"setting_note": "handrails of a ramp to a block of flats, the limit agreed by reference to DIN 18040-2 @ 3.2, Fallbeispiel 2, S. 13"
+},
+{
+"translation_id": 750,
+"ref_id": "REF-01127",
+"german": "sowie seitlich fehlende Radabweiser und fehlerhafte Handläufe (75 cm statt mind. 85 cm)",
+"english": "and missing wheel guards at the sides and faulty handrails (75 cm instead of at least 85 cm)",
+"setting_note": "ramp as built in the renovation of a block of flats; judged defective @ 3.2, Fallbeispiel 2, S. 13"
+},
+{
+"translation_id": 751,
+"ref_id": "REF-01127",
+"german": "ungeplante Stufen und Schwellen am Gebäudeeingang (Neubau)",
+"english": "unplanned steps and thresholds at the entrance of the building (new building)",
+"setting_note": "defects named in expert reports on barrier-free building, 2011 and 2012; new buildings @ 3.2, S. 9"
+},
+{
+"translation_id": 752,
+"ref_id": "REF-01127",
+"german": "ungeplante Schwellen zu Balkonen und Terrassen (Neu- und Altbau)",
+"english": "unplanned thresholds to balconies and terraces (new and old buildings)",
+"setting_note": "defects named in expert reports on barrier-free building, 2011 and 2012; new and old buildings @ 3.2, S. 9"
+},
+{
+"translation_id": 753,
+"ref_id": "REF-01127",
+"german": "Ausführung nicht befahr- oder begehbarer Rampen (Gefälle, Breite, Radius) (Neubau)",
+"english": "ramps built so that they cannot be rolled or walked on (slope, width, radius) (new building)",
+"setting_note": "defects named in expert reports on barrier-free building, 2011 and 2012; new buildings @ 3.2, S. 9"
+},
+{
+"translation_id": 754,
+"ref_id": "REF-01127",
+"german": "unzureichende Türbreiten und zu geringe Bewegungsflächen vor / hinter Türen (Neubau und Modernisierung)",
+"english": "insufficient door widths and movement spaces too small in front of and behind doors (new building and modernisation)",
+"setting_note": "defects named in expert reports on barrier-free building, 2011 and 2012; new and modernised buildings @ 3.2, S. 9"
+},
+{
+"translation_id": 755,
+"ref_id": "REF-01127",
+"german": "unzureichende Türbreiten und zu geringe Bewegungsflächen vor / hinter Türen (Neubau und Modernisierung)",
+"english": "insufficient door widths and movement spaces too small in front of and behind doors (new building and modernisation)",
+"setting_note": "defects named in expert reports on barrier-free building, 2011 and 2012; new and modernised buildings @ 3.2, S. 9"
+},
+{
+"translation_id": 756,
+"ref_id": "REF-01127",
+"german": "nicht nutzbare Bedienelemente an Türen (Kraftaufwand) (Anpassung eines Bestandsgebäudes)",
+"english": "controls on doors that cannot be used (force needed) (adaptation of an existing building)",
+"setting_note": "defect named in expert reports on barrier-free building, 2011 and 2012; adaptation of an existing building @ 3.2, S. 9"
+},
+{
+"translation_id": 757,
+"ref_id": "REF-01127",
+"german": "ergab mit etwa 80% der erstatteten Privat- und Gerichtsgutachten der letzten drei Jahre Mängel im Zusammenhang mit der Zugängigkeit zu Räumen, Wohnungs- und Gebäudeteilen.",
+"english": "found, in about 80 % of the private and court expert reports issued in the last three years, defects connected with access to rooms and to parts of dwellings and buildings.",
+"setting_note": "dwellings built or altered to be barrier-free that became the subject of an expert report, as 50 surveyors recalled them; the share says nothing about dwellings without a dispute @ 3.2, S. 9"
+},
+{
+"translation_id": 758,
+"ref_id": "REF-01127",
+"german": "Begriffe, wie z.B. „barrierearm“, barrierefreundlich“, „altengerecht“ oder „seniorengerecht“ sind nicht definiert und bilden üblicherweise weder einen verbindlichen Standard noch ein Vertragsziel ab.",
+"english": "Terms such as 'low-barrier', 'barrier-friendly', 'suited to old age' or 'suited to seniors' are not defined and usually represent neither a binding standard nor an aim of the contract.",
+"setting_note": "contracts and sales descriptions of dwellings; the study finds undefined work in over 90 % of the disputes @ 2.1, S. 6"
+},
+{
+"translation_id": 759,
+"ref_id": "REF-01127",
+"german": "bodengleicher Dusche 1,50 m x 1,50 m mit bodenebener Duschrinne, dreh- und verschiebbarem Duschsitz und 2 Haltegriffen gemäß freigegebener Planung",
+"english": "level-access shower 1.50 m × 1.50 m with a channel flush with the floor, a shower seat that turns and slides, and 2 grab bars, according to the approved plan",
+"setting_note": "level-access shower as planned in a bathroom to be made barrier-free under DIN 18040-2; a square, side length @ 3.2, Fallbeispiel 3, S. 15"
+},
+{
+"translation_id": 760,
+"ref_id": "REF-01127",
+"german": "die geplante Variante konnte nicht ausgeführt werden als Kompromissvariante wurde eine flache Duschwanne mit geringem Wannenrand eingebaut",
+"english": "the planned version could not be carried out; as a compromise a flat shower tray with a low edge was fitted",
+"setting_note": "bathroom of an existing house where the drain could not be laid low enough; found out only while the pipes were being laid @ 3.2, Fallbeispiel 3, S. 15"
+},
+{
+"translation_id": 761,
+"ref_id": "REF-01128",
+"german": "Denn insbesondere mit dem Rollator sind bereits niedrige Bordsteinkanten von 3 cm Höhe, die bisher als Kompromiss zwischen den Belangen von",
+"english": "For with a rollator in particular, even low kerbs 3 cm high, which have so far counted as a compromise between the needs of",
+"setting_note": "kerb at a street crossing, for people who walk with a rollator; the sentence runs on over the page break: 'Rollstuhlnutzern und sehbehinderten Menschen gelten, nur schwer zu überwinden [9]' (of wheelchair users and people with a visual impairment, are hard to get over); its source [9] is a journal of the self-help federation BAG Selbsthilfe @ 3, S. 6 f."
+},
+{
+"translation_id": 762,
+"ref_id": "REF-01128",
+"german": "Rollstuhlnutzer können Kanten von beispielsweise 3 cm und Neigungen von bis zu 6 % überwinden – Rollatornutzer haben damit größere Schwierigkeiten.",
+"english": "Wheelchair users can get over edges of, for example, 3 cm and slopes of up to 6 % – rollator users have greater difficulties with these.",
+"setting_note": "edges on streets and paths, for wheelchair users; rollator users are said to have more difficulty with the same edge @ 2, S. 4"
+},
+{
+"translation_id": 763,
+"ref_id": "REF-01128",
+"german": "Rollstuhlnutzer können Kanten von beispielsweise 3 cm und Neigungen von bis zu 6 % überwinden – Rollatornutzer haben damit größere Schwierigkeiten.",
+"english": "Wheelchair users can get over edges of, for example, 3 cm and slopes of up to 6 % – rollator users have greater difficulties with these.",
+"setting_note": "slopes on streets and paths, for wheelchair users; rollator users are said to have more difficulty with the same slope; no source is given @ 2, S. 4"
+},
+{
+"translation_id": 764,
+"ref_id": "REF-01128",
+"german": "Blinde und stark sehbehinderte Menschen sind auf mit dem Langstock ertastbare Kanten angewiesen; die 3 cm sind gerade noch ertastbar und für viele Rollstuhlnutzer noch überfahrbar.",
+"english": "Blind people and people with severe visual impairment depend on edges they can feel with the long cane; the 3 cm can only just be felt, and many wheelchair users can still roll over them.",
+"setting_note": "kerb at a street crossing, as found with a long cane; 'only just' found @ 3, S. 7, footnote 3"
+},
+{
+"translation_id": 765,
+"ref_id": "REF-01128",
+"german": "Diese weisen im Überquerungsbereich sowohl eine Nullabsenkung für gehbehinderte Menschen als auch einen Hochbord für sehbehinderte Nutzer aufweisen",
+"english": "In the crossing area these have both a part lowered to zero for people with a walking impairment and a raised kerb for users with a visual impairment",
+"setting_note": "street crossing @ 3, S. 7"
+},
+{
+"translation_id": 766,
+"ref_id": "REF-01128",
+"german": "In dem einen Fall (Abbildung 3) können blinde Menschen nicht ertasten, wo die Grenze zwischen Fahrbahn und Gehweg ist",
+"english": "In the one case (figure 3) blind people cannot feel where the border between road and pavement is",
+"setting_note": "newly rebuilt street crossing lowered to zero with no measure for people with a visual impairment @ 3, S. 7"
+},
+{
+"translation_id": 767,
+"ref_id": "REF-01128",
+"german": "können sehbehinderte Menschen die Bodenindikatoren nur schwer wahrnehmen, da die an die Bodenindikatoren angrenzenden Gehwegplatten in annähernd gleicher Farbe ausgeführt wurden.",
+"english": "people with a visual impairment can hardly make out the tactile surface indicators, because the paving slabs next to them were laid in nearly the same colour.",
+"setting_note": "newly rebuilt street crossing with tactile surface indicators and 3 cm kerbs @ 3, S. 7"
+},
+{
+"translation_id": 768,
+"ref_id": "REF-01128",
+"german": "In beiden Fällen können sich blinde und sehbehinderte Menschen aufgrund fehlender Richtungsfelder nicht ausrichten, um die gegenüberliegende Fahrbahnseite gefahrlos zu erreichen.",
+"english": "In both cases blind people and people with a visual impairment cannot orient themselves, for want of direction fields, so as to reach the other side of the road without danger.",
+"setting_note": "two newly rebuilt street crossings @ 3, S. 7"
+},
+{
+"translation_id": 769,
+"ref_id": "REF-01128",
+"german": "Taktile Bodeninformationen sind insbesondere in komplexen Situationen sinnvoll, z. B. an Überquerungsstellen und auf Platzflächen (Abbildung 7). Sie sollten insgesamt aber eher sparsam eingesetzt werden, um die Komplexität bei der Orientierung nicht unnötig zu erhöhen.",
+"english": "Tactile information on the ground makes sense above all in complex situations, e.g. at crossings and on squares (figure 7). Overall, however, it should be used rather sparingly, so as not to make orientation needlessly complex.",
+"setting_note": "streets and squares; said of people who lose their sight in old age @ 3, S. 10"
+},
+{
+"translation_id": 770,
+"ref_id": "REF-01128",
+"german": "Damit sehbehinderte Menschen Objekte und Hindernisse erkennen können, müssen sie demnach nicht nur kontrastreich gestaltet, sondern auch ausreichend groß sein.",
+"english": "For people with a visual impairment to be able to recognise objects and obstacles, these must accordingly not only be designed with strong contrast but also be large enough.",
+"setting_note": "streets and squares: objects and obstacles @ 3, S. 10"
+},
+{
+"translation_id": 771,
+"ref_id": "REF-01128",
+"german": "Je nach Art der Behinderung ist es einfacher eine Treppe zu bewältigen oder über eine Rampe zu laufen. Daher sollten bei Niveauunterschieden beide Elemente alternativ angeboten werden (Abbildung 1); eine sichere Ausstattung mit Handläufen, kontrastreicher Markierung usw. ist obligatorisch.",
+"english": "Depending on the kind of impairment it is easier to manage a stair or to walk over a ramp. At level differences both elements should therefore be offered as alternatives (figure 1); safe fittings with handrails, contrasting markings etc. are obligatory.",
+"setting_note": "level differences on streets and squares, for people with a walking impairment @ 3, S. 6"
+},
+{
+"translation_id": 772,
+"ref_id": "REF-01128",
+"german": "Die u. U. stark verringerte Gehgeschwindigkeit (Abbildung 5) sollte bei der Berechnung von Räumzeiten an signalisierten Überquerungsstellen mindestens auf Hauptrouten älterer Menschen – beispielsweise durch die Ermöglichung der Anforderung einer verlängerten Grün- bzw. Zwischenzeit – stärker berücksichtigt werden.",
+"english": "The walking speed, which may be much reduced (figure 5), should be given more weight in calculating clearance times at crossings with signals, at least on the main routes of older people – for example by letting people request a longer green or intermediate time.",
+"setting_note": "street crossings with signals, on the main routes of older people; the authors give 1.0 m/s for wheelchair users and down to 0.6 m/s for others, figures that wait on a unit @ 3, S. 8"
+},
+{
+"translation_id": 773,
+"ref_id": "REF-01128",
+"german": "Zudem sollten an Überquerungsstellen möglichst häufig Mittelinseln oder dementsprechende Überquerungshilfen eingebaut werden, um Schutzräume für Fußgänger in Straßenmitte zu schaffen",
+"english": "In addition, refuge islands or equivalent crossing aids should be built at crossings as often as possible, to give pedestrians protected places in the middle of the road",
+"setting_note": "street crossings; the chapter section is headed wheelchair and rollator users and other people with a walking impairment @ 3, S. 8"
+},
+{
+"translation_id": 774,
+"ref_id": "REF-01128",
+"german": "Menschen mit Einschränkungen der Sehfähigkeit sind daher bei der Gestaltung des Verkehrsraums besonders auf die Einhaltung eines Zwei-Sinne-Prinzips angewiesen.",
+"english": "People with limited sight therefore depend especially, in the design of streets, on a two-senses principle being kept.",
+"setting_note": "streets and public transport @ 3, S. 9"
+},
+{
+"translation_id": 775,
+"ref_id": "REF-01128",
+"german": "Auch in diesem Fall gewährleistet das Zwei-Sinne-Prinzip, dass relevante Informationen von uns lückenlos aufgenommen werden könnten.",
+"english": "In this case too the two-senses principle ensures that we could take in relevant information without gaps.",
+"setting_note": "streets and public transport, for people who become hard of hearing in old age @ 3, S. 11"
+},
+{
+"translation_id": 776,
+"ref_id": "REF-01126",
+"german": "Bedarfsgerecht barrierefreier Wohnraum in Sachsen",
+"english": "Housing in Saxony that is accessible as needed",
+"setting_note": "title"
+},
+{
+"translation_id": 777,
+"ref_id": "REF-01127",
+"german": "Mängel beim barrierefreien Bauen und Auswirkungen auf Verbraucher",
+"english": "Defects in accessible building and their effects on consumers",
+"setting_note": "title"
+},
+{
+"translation_id": 778,
+"ref_id": "REF-01128",
+"german": "Beeinträchtigungen im Alter und Empfehlungen zur Gestaltung von Straßenräumen für uns älter werdende Menschen",
+"english": "Impairments in old age and recommendations for the design of streets for those of us who are growing older",
+"setting_note": "title"
+},
+{
+"translation_id": 779,
+"ref_id": "REF-01126",
+"german": "gibt Pressalit (Pressalit Care GmbH (Hg.) (2015)) 0,70 m lichten Freiraum neben dem Waschtisch und 0,75 m neben WC und Duschsitz, über die ganze Tiefe des Sanitärobjektes, an.",
+"english": "Pressalit (Pressalit Care GmbH (ed.) (2015)) gives 0.70 m of clear space beside the washbasin and 0.75 m beside the toilet and shower seat, over the whole depth of the fitting.",
+"setting_note": "clear space for a helper beside a washbasin, over its whole depth; cited from a manufacturer's guide @ Kapitel 6.1, S. 89"
+},
+{
+"translation_id": 780,
+"ref_id": "REF-01126",
+"german": "gibt Pressalit (Pressalit Care GmbH (Hg.) (2015)) 0,70 m lichten Freiraum neben dem Waschtisch und 0,75 m neben WC und Duschsitz, über die ganze Tiefe des Sanitärobjektes, an.",
+"english": "Pressalit (Pressalit Care GmbH (ed.) (2015)) gives 0.70 m of clear space beside the washbasin and 0.75 m beside the toilet and shower seat, over the whole depth of the fitting.",
+"setting_note": "clear space for a helper beside a toilet and a shower seat, over the whole depth of the fitting; cited from a manufacturer's guide @ Kapitel 6.1, S. 89"
+},
+{
+"translation_id": 781,
+"ref_id": "REF-01126",
+"german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Der Hauseingang ist stufenlos und schwellenlos erreichbar. 25,3 % gesamt; HMG 1 32,0 (227); HMG 2 43,6 (68); HMG 3 43,9 (72)",
+"english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of impaired persons: The entrance to the building can be reached without steps or thresholds. 25.3 % overall; group 1 32.0 (227); group 2 43.6 (68); group 3 43.9 (72)",
+"setting_note": "entrance of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper @ Kapitel 5.2.2, Tabelle 9, S. 71"
+},
+{
+"translation_id": 782,
+"ref_id": "REF-01126",
+"german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Der Gehweg vor dem Haus ist eben und fest, so dass er leicht und sicher passierbar ist. 41,6 % gesamt; HMG 1 46,1 (101); HMG 2 47,6 (39); HMG 3 45,5 (35)",
+"english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of impaired persons: The path in front of the building is even and firm, so that it can be passed easily and safely. 41.6 % overall; group 1 46.1 (101); group 2 47.6 (39); group 3 45.5 (35)",
+"setting_note": "path in front of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper @ Kapitel 5.2.2, Tabelle 9, S. 71"
+},
+{
+"translation_id": 783,
+"ref_id": "REF-01126",
+"german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Insgesamt bietet die Wohnung ausreichend Platz, damit ich mich (mit meinem Hilfsmittel) frei bewegen kann. 26,6 % gesamt; HMG 1 31,2 (88); HMG 2 41,1 (30); HMG 3 43,9 (43)",
+"english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of impaired persons: Overall the dwelling offers enough space for me to move freely (with my aid). 26.6 % overall; group 1 31.2 (88); group 2 41.1 (30); group 3 43.9 (43)",
+"setting_note": "whole dwelling; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper @ Kapitel 5.2.2, Tabelle 9, S. 71"
+},
+{
+"translation_id": 784,
+"ref_id": "REF-01126",
+"german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Das Bad bietet ausreichend Platz, damit ich mich mit meinem Hilfsmittel bequem bewegen kann. Ich muss dafür nicht viel rangieren. 21,5 % gesamt; HMG 1 24,3 (150); HMG 2 29,2 (45); HMG 3 37,9 (67)",
+"english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of impaired persons: The bathroom offers enough space for me to move comfortably with my aid. I do not have to manoeuvre much. 21.5 % overall; group 1 24.3 (150); group 2 29.2 (45); group 3 37.9 (67)",
+"setting_note": "bathroom of a dwelling; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper @ Kapitel 5.2.2, Tabelle 9, S. 71"
+},
+{
+"translation_id": 785,
+"ref_id": "REF-01126",
+"german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Die Haustür lässt sich leicht öffnen und ich kann sicher durchfahren, bevor sie sich wieder schließt. 22,2 % gesamt; HMG 1 23,7 (122); HMG 2 34,4 (52); HMG 3 36,7 (61)",
+"english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of impaired persons: The entrance door opens easily and I can pass through safely before it closes again. 22.2 % overall; group 1 23.7 (122); group 2 34.4 (52); group 3 36.7 (61)",
+"setting_note": "entrance door of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper @ Kapitel 5.2.2, Tabelle 9, S. 71"
+},
+{
+"translation_id": 786,
+"ref_id": "REF-01126",
+"german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Der Flur ist breit genug, um ohne Rangieren durch alle Türen zu gelangen. 20,1 % gesamt; HMG 1 24,5 (95); HMG 2 30,8 (32); HMG 3 32,3 (42)",
+"english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of impaired persons: The hall is wide enough to get through all doors without manoeuvring. 20.1 % overall; group 1 24.5 (95); group 2 30.8 (32); group 3 32.3 (42)",
+"setting_note": "hall inside a dwelling; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper @ Kapitel 5.2.2, Tabelle 9, S. 71"
+},
+{
+"translation_id": 787,
+"ref_id": "REF-01126",
+"german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Die Handläufe sind durchgehend und ermöglichen einen sicheren Halt beim Benutzen der Treppe. 21,9 % gesamt; HMG 1 29,0 (56); HMG 2 22,2 (19); HMG 3 17,9 (15)",
+"english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of impaired persons: The handrails are continuous and give a safe hold when using the stair. 21.9 % overall; group 1 29.0 (56); group 2 22.2 (19); group 3 17.9 (15)",
+"setting_note": "stairs in a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper @ Kapitel 5.2.2, Tabelle 9, S. 71"
+},
+{
+"translation_id": 788,
+"ref_id": "REF-01126",
+"german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Die Stufen der Treppen sind bequem und gefahrlos begehbar ohne Stolper- oder Rutschgefahr. 21,2 % gesamt; HMG 1 28,7 (70); HMG 2 27,8 (25); HMG 3 28,6 (26)",
+"english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of impaired persons: The steps of the stairs can be walked comfortably and without danger of tripping or slipping. 21.2 % overall; group 1 28.7 (70); group 2 27.8 (25); group 3 28.6 (26)",
+"setting_note": "stairs in a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper @ Kapitel 5.2.2, Tabelle 9, S. 71"
+},
+{
+"translation_id": 789,
+"ref_id": "REF-01126",
+"german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Ich kann mich problemlos auf das WC setzen und wieder aufstehen. 23,6 % gesamt; HMG 1 24,5 (56); HMG 2 23,5 (23); HMG 3 34,5 (38)",
+"english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of impaired persons: I can sit down on the toilet and get up again without problems. 23.6 % overall; group 1 24.5 (56); group 2 23.5 (23); group 3 34.5 (38)",
+"setting_note": "toilet in a dwelling; the catalogue answers it with something to hold on to and a seat height of 46 to 48 cm; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper @ Kapitel 5.2.2, Tabelle 9, S. 71"
+},
+{
+"translation_id": 790,
+"ref_id": "REF-01126",
+"german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Die Armatur ist mit einer Hand zu bedienen. 27,9 % gesamt; HMG 1 23,9 (17); HMG 2 29,6 (8); HMG 3 50,0 (13)",
+"english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of impaired persons: The tap can be worked with one hand. 27.9 % overall; group 1 23.9 (17); group 2 29.6 (8); group 3 50.0 (13)",
+"setting_note": "bathroom of a dwelling; few answers; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper @ Kapitel 5.2.2, Tabelle 9, S. 71"
+},
+{
+"translation_id": 791,
+"ref_id": "REF-01126",
+"german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Es gibt eine Terrasse/Balkon, die/der schwellen- und stufenlos erreichbar ist. 17,3 % gesamt; HMG 1 20,1 (147); HMG 2 25,1 (47); HMG 3 27,1 (55)",
+"english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of impaired persons: There is a terrace or balcony that can be reached without thresholds or steps. 17.3 % overall; group 1 20.1 (147); group 2 25.1 (47); group 3 27.1 (55)",
+"setting_note": "balcony or terrace of a dwelling; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper @ Kapitel 5.2.2, Tabelle 9, S. 71"
+},
+{
+"translation_id": 792,
+"ref_id": "REF-01126",
+"german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Im Eingangsbereich besteht die Möglichkeit, das Hilfsmittel abzustellen. 16,4 % gesamt; HMG 1 18,7 (70); HMG 2 27,3 (30); HMG 3 30,1 (40)",
+"english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of impaired persons: In the entrance area there is a possibility of leaving the aid. 16.4 % overall; group 1 18.7 (70); group 2 27.3 (30); group 3 30.1 (40)",
+"setting_note": "entrance area of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper @ Kapitel 5.2.2, Tabelle 9, S. 71"
+},
+{
+"translation_id": 793,
+"ref_id": "REF-01126",
+"german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Es gibt einen Parkplatz für meine Wohnung, der sich in der Nähe des Hauseingangs befindet und ohne Hindernisse erreichbar ist. 16,4 % gesamt; HMG 1 20,2 (65); HMG 2 22,2 (20); HMG 3 18,4 (16)",
+"english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of impaired persons: There is a parking space for my dwelling, near the entrance and reachable without obstacles. 16.4 % overall; group 1 20.2 (65); group 2 22.2 (20); group 3 18.4 (16)",
+"setting_note": "parking space of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper @ Kapitel 5.2.2, Tabelle 9, S. 71"
+},
+{
+"translation_id": 794,
+"ref_id": "REF-01126",
+"german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Im Haus ist ein Aufzug vorhanden. 15,0 % gesamt; HMG 1 17,9 (134); HMG 2 24,8 (41); HMG 3 23,6 (41)",
+"english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of impaired persons: There is a lift in the building. 15.0 % overall; group 1 17.9 (134); group 2 24.8 (41); group 3 23.6 (41)",
+"setting_note": "building with dwellings; the report adds that ground-floor residents did not find it relevant, and that counting them out makes a lift the first priority; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper @ Kapitel 5.2.2, Tabelle 9, S. 72"
+},
+{
+"translation_id": 795,
+"ref_id": "REF-01126",
+"german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Der Bodenbelag ist auch bei Nässe gefahrlos begehbar. 15,4 % gesamt; HMG 1 17,5 (86); HMG 2 26,4 (31); HMG 3 25,0 (34)",
+"english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of impaired persons: The floor covering can be walked on without danger even when wet. 15.4 % overall; group 1 17.5 (86); group 2 26.4 (31); group 3 25.0 (34)",
+"setting_note": "bathroom of a dwelling; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper @ Kapitel 5.2.2, Tabelle 9, S. 72"
+},
+{
+"translation_id": 796,
+"ref_id": "REF-01126",
+"german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Es ist eine Rampe vorhanden, um den Hauseingang zu erreichen. 9,3 % gesamt; HMG 1 11,1 (106); HMG 2 19,6 (41); HMG 3 21,5 (47)",
+"english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of impaired persons: There is a ramp to reach the entrance. 9.3 % overall; group 1 11.1 (106); group 2 19.6 (41); group 3 21.5 (47)",
+"setting_note": "entrance of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper @ Kapitel 5.2.2, Tabelle 9, S. 72"
+},
+{
+"translation_id": 797,
+"ref_id": "REF-01126",
+"german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Das Waschbecken ist unterfahrbar. 8,7 % gesamt; HMG 1 9,1 (52); HMG 2 19,5 (25); HMG 3 26,4 (37)",
+"english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of impaired persons: One can roll under the washbasin. 8.7 % overall; group 1 9.1 (52); group 2 19.5 (25); group 3 26.4 (37)",
+"setting_note": "bathroom of a dwelling; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper @ Kapitel 5.2.2, Tabelle 9, S. 72"
+},
+{
+"translation_id": 798,
+"ref_id": "REF-01126",
+"german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: In der Küche sind Herd, Arbeitsfläche und Spüle unterfahrbar. 8,1 % gesamt; HMG 1 8,1 (68); HMG 2 16,3 (37); HMG 3 16,3 (42)",
+"english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of impaired persons: In the kitchen one can roll under cooker, worktop and sink. 8.1 % overall; group 1 8.1 (68); group 2 16.3 (37); group 3 16.3 (42)",
+"setting_note": "kitchen of a dwelling; the lowest-ranked of the kitchen questions, yet placed among the indispensable criteria for wheelchair users because its absence shuts them out of use; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper @ Kapitel 5.2.2, Tabelle 9, S. 72"
+},
+{
+"translation_id": 799,
+"ref_id": "REF-01126",
+"german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Die Badtür lässt sich nach außen öffnen. 10,6 % gesamt; HMG 1 11,4 (49); HMG 2 17,0 (18); HMG 3 22,6 (24)",
+"english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of impaired persons: The bathroom door opens outwards. 10.6 % overall; group 1 11.4 (49); group 2 17.0 (18); group 3 22.6 (24)",
+"setting_note": "bathroom of a dwelling; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper @ Kapitel 5.2.2, Tabelle 9, S. 72"
+},
+{
+"translation_id": 800,
+"ref_id": "REF-01126",
+"german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Beim Gehen in der Küche kann man sich durchgängig abstützen. 9,7 % gesamt; HMG 1 12,1 (26); HMG 2 11,4 (12); HMG 3 13,8 (15)",
+"english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of impaired persons: When walking in the kitchen one can support oneself throughout. 9.7 % overall; group 1 12.1 (26); group 2 11.4 (12); group 3 13.8 (15)",
+"setting_note": "kitchen of a dwelling; the catalogue answers it with a handrail along worktop, cooker and sink; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper @ Kapitel 5.2.2, Tabelle 9, S. 72"
+},
+{
+"translation_id": 801,
+"ref_id": "REF-01126",
+"german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Die Tür ist gut zu erkennen. 25,4 % gesamt; sehbehindert GdB >80 33,3 (11); gehörlos GdB >80 22,2 (4)",
+"english": "it does (rather) not apply and that impairs me, in per cent with the number of impaired persons: The door is easy to make out. 25.4 % overall; low vision, degree of disability above 80, 33.3 (11); deaf, degree of disability above 80, 22.2 (4)",
+"setting_note": "entrance door of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them @ Kapitel 5.3.2, Tabelle 15, S. 83"
+},
+{
+"translation_id": 802,
+"ref_id": "REF-01126",
+"german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Ich kann den Anfang und das Ende der Treppe deutlich erkennen. 21,7 % gesamt; sehbehindert GdB >80 25,0 (44); gehörlos GdB >80 29,7 (22)",
+"english": "it does (rather) not apply and that impairs me, in per cent with the number of impaired persons: I can clearly make out the beginning and the end of the stair. 21.7 % overall; low vision, degree of disability above 80, 25.0 (44); deaf, degree of disability above 80, 29.7 (22)",
+"setting_note": "stairs in a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them @ Kapitel 5.3.2, Tabelle 15, S. 83"
+},
+{
+"translation_id": 803,
+"ref_id": "REF-01126",
+"german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Die Stufen im Haus sind beim Hoch- und Runtergehen für mich gut erkennbar. 20,1 % gesamt; sehbehindert GdB >80 18,6 (18); gehörlos GdB >80 23,4 (11)",
+"english": "it does (rather) not apply and that impairs me, in per cent with the number of impaired persons: The steps in the building are easy for me to make out when going up and down. 20.1 % overall; low vision, degree of disability above 80, 18.6 (18); deaf, degree of disability above 80, 23.4 (11)",
+"setting_note": "stairs in a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them @ Kapitel 5.3.2, Tabelle 15, S. 83"
+},
+{
+"translation_id": 804,
+"ref_id": "REF-01126",
+"german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Die Handläufe sind durchgehend und ermöglichen einen sicheren Halt beim Benutzen der Treppe. 15,6 % gesamt; sehbehindert GdB >80 23,0 (14); gehörlos GdB >80 18,2 (8)",
+"english": "it does (rather) not apply and that impairs me, in per cent with the number of impaired persons: The handrails are continuous and give a safe hold when using the stair. 15.6 % overall; low vision, degree of disability above 80, 23.0 (14); deaf, degree of disability above 80, 18.2 (8)",
+"setting_note": "stairs in a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them @ Kapitel 5.3.2, Tabelle 15, S. 83"
+},
+{
+"translation_id": 805,
+"ref_id": "REF-01126",
+"german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Die Handläufe im Haus sind gut erkennbar. 14,1 % gesamt; sehbehindert GdB >80 14,3 (10); gehörlos GdB >80 23,1 (6)",
+"english": "it does (rather) not apply and that impairs me, in per cent with the number of impaired persons: The handrails in the building are easy to make out. 14.1 % overall; low vision, degree of disability above 80, 14.3 (10); deaf, degree of disability above 80, 23.1 (6)",
+"setting_note": "stairs in a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them @ Kapitel 5.3.2, Tabelle 15, S. 83"
+},
+{
+"translation_id": 806,
+"ref_id": "REF-01126",
+"german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Man erkennt an der Tür, wenn sie zum Öffnen freigegeben ist. 20,1 % gesamt; sehbehindert GdB >80 26,9 (18); gehörlos GdB >80 27,7 (44)",
+"english": "it does (rather) not apply and that impairs me, in per cent with the number of impaired persons: One can tell at the door when it is released for opening. 20.1 % overall; low vision, degree of disability above 80, 26.9 (18); deaf, degree of disability above 80, 27.7 (44)",
+"setting_note": "electrically released entrance door of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them @ Kapitel 5.3.2, Tabelle 15, S. 83"
+},
+{
+"translation_id": 807,
+"ref_id": "REF-01126",
+"german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Die Gegensprechanlage ist auch für Schwerhörige und Gehörlose geeignet. 18,0 % gesamt; sehbehindert GdB >80 10,7 (16); gehörlos GdB >80 22,7 (58)",
+"english": "it does (rather) not apply and that impairs me, in per cent with the number of impaired persons: The intercom is also suitable for hard-of-hearing and deaf people. 18.0 % overall; low vision, degree of disability above 80, 10.7 (16); deaf, degree of disability above 80, 22.7 (58)",
+"setting_note": "intercom at the entrance of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them @ Kapitel 5.3.2, Tabelle 15, S. 83"
+},
+{
+"translation_id": 808,
+"ref_id": "REF-01126",
+"german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Es gibt ein Lichtsignal, wenn jemand an der Tür klingelt. 12,3 % gesamt; sehbehindert GdB >80 7,6 (13); gehörlos GdB >80 20,1 (32)",
+"english": "it does (rather) not apply and that impairs me, in per cent with the number of impaired persons: There is a light signal when someone rings at the door. 12.3 % overall; low vision, degree of disability above 80, 7.6 (13); deaf, degree of disability above 80, 20.1 (32)",
+"setting_note": "dwelling; share of the respondents whose home lacks it who say the lack impairs them @ Kapitel 5.3.2, Tabelle 15, S. 84"
+},
+{
+"translation_id": 809,
+"ref_id": "REF-01126",
+"german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Geräusche von außen stören in meiner Wohnung nicht. 16,0 % gesamt; sehbehindert GdB >80 13,9 (11); gehörlos GdB >80 20,2 (19)",
+"english": "it does (rather) not apply and that impairs me, in per cent with the number of impaired persons: Noises from outside do not disturb in my dwelling. 16.0 % overall; low vision, degree of disability above 80, 13.9 (11); deaf, degree of disability above 80, 20.2 (19)",
+"setting_note": "dwelling; answered by people registered as deaf as well; share of the respondents whose home lacks it who say the lack impairs them @ Kapitel 5.3.2, Tabelle 15, S. 83"
+},
+{
+"translation_id": 810,
+"ref_id": "REF-01126",
+"german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Der Hauseingang ist hell genug beleuchtet, auch bei Regen. 23,2 % gesamt; sehbehindert GdB >80 26,7 (23); gehörlos GdB >80 15,9 (7)",
+"english": "it does (rather) not apply and that impairs me, in per cent with the number of impaired persons: The entrance is lit brightly enough, even in rain. 23.2 % overall; low vision, degree of disability above 80, 26.7 (23); deaf, degree of disability above 80, 15.9 (7)",
+"setting_note": "entrance of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them @ Kapitel 5.3.2, Tabelle 15, S. 83"
+},
+{
+"translation_id": 811,
+"ref_id": "REF-01126",
+"german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: In meinem Bad gibt es keine schwer erkennbaren Schwellen, Vorsprünge und Kanten an denen ich mich verletzen könnte. 17,7 % gesamt; sehbehindert GdB >80 20,0 (16); gehörlos GdB >80 24,6 (15)",
+"english": "it does (rather) not apply and that impairs me, in per cent with the number of impaired persons: In my bathroom there are no thresholds, projections or edges that are hard to make out and on which I could hurt myself. 17.7 % overall; low vision, degree of disability above 80, 20.0 (16); deaf, degree of disability above 80, 24.6 (15)",
+"setting_note": "bathroom of a dwelling; share of the respondents whose home lacks it who say the lack impairs them @ Kapitel 5.3.2, Tabelle 15, S. 83"
+},
+{
+"translation_id": 812,
+"ref_id": "REF-01126",
+"german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: An der Badewanne sind Haltegriffe, die beim Ein- und Aussteigen helfen. 13,0 % gesamt; sehbehindert GdB >80 14,0 (25); gehörlos GdB >80 14,2 (22)",
+"english": "it does (rather) not apply and that impairs me, in per cent with the number of impaired persons: On the bathtub there are grab bars that help with getting in and out. 13.0 % overall; low vision, degree of disability above 80, 14.0 (25); deaf, degree of disability above 80, 14.2 (22)",
+"setting_note": "bathtub in a dwelling; share of the respondents whose home lacks it who say the lack impairs them @ Kapitel 5.3.2, Tabelle 15, S. 84"
+},
+{
+"translation_id": 813,
+"ref_id": "REF-01126",
+"german": "Die Dusche ist schwellen- und stufenlos erreichbar. 21,8 % (75) 30,0 % (24) 35,0 % (28)",
+"english": "The shower can be reached without thresholds or steps. 21.8 % (75); 30.0 % (24); 35.0 % (28)",
+"setting_note": "shower in a dwelling; share of the respondents whose shower lacks it who say the lack impairs them, for people who walk with an aid, use a manual wheelchair, and use an electric wheelchair or a helper @ Kapitel 5.2.2, Tabelle 10, S. 73"
+},
+{
+"translation_id": 814,
+"ref_id": "REF-01126",
+"german": "In der Dusche befinden sich Haltegriffe, die ich gut benutzen kann. 13,4 % (34) 16,9 % (14) 20,7 % (18)",
+"english": "In the shower there are grab bars that I can use well. 13.4 % (34); 16.9 % (14); 20.7 % (18)",
+"setting_note": "shower in a dwelling; share of the respondents whose shower lacks them who say the lack impairs them, for the three mobility-aid groups in order @ Kapitel 5.2.2, Tabelle 10, S. 73"
+},
+{
+"translation_id": 815,
+"ref_id": "REF-01126",
+"german": "Ich kann alle Tasten im und am Fahrstuhl gut erkennen und bedienen. 30,0 % (9) 38,9 % (7)",
+"english": "I can easily make out and work all the buttons in and at the lift. 30.0 % (9); 38.9 % (7)",
+"setting_note": "lift in a building with dwellings; share of the respondents whose lift lacks it who say the lack impairs them, people with low vision first, deaf people second; very few answers @ Kapitel 5.3.2, Tabelle 14, S. 81"
+},
+{
+"translation_id": 816,
+"ref_id": "REF-01126",
+"german": "Ein Gestaltungsschwerpunkt im Rahmen der zehn definierten MUSS-Kriterien bezieht sich auf den Eingangsbereich (4 Kategorie-A-Kriterien), wo lediglich 23 % der Befragten die MUSS-Kriterien als komplett zutreffend beurteilten.",
+"english": "One focus for design among the ten defined must criteria is the entrance area (4 category A criteria), where only 23 % of the respondents judged the must criteria to be fully met.",
+"setting_note": "entrance of the respondents' own buildings: bins, step-free entrance, letterbox and door together; the bathroom criteria are met for 34 %, the stair criteria for 73 % @ Kapitel 8.1.5, S. 122"
+},
+{
+"translation_id": 817,
+"ref_id": "REF-01126",
+"german": "Zugang zum Gebäude verständliche Symbole",
+"english": "Access to the building: understandable symbols",
+"setting_note": "access to the building, for people with an intellectual disability who go out alone (group A); said by carers and parents, since none of the people concerned was interviewed. The cell reads on: 'leichte Sprache' (easy language) @ Kapitel 7.2.4, Tabelle 24, S. 105 f."
+},
+{
+"translation_id": 818,
+"ref_id": "REF-01127",
+"german": "Mangelhaft waren das Gefälle (8,5% statt max. 6%), die ausgeführte Breite (1 m statt mind. 1,20m)",
+"english": "Defective were the slope (8.5 % instead of at most 6 %), the width as built (1 m instead of at least 1.20 m)",
+"setting_note": "ramp as built in the renovation of a block of flats; an expert found that it did not allow barrier-free use, and it was rebuilt @ 3.2, Fallbeispiel 2, S. 13"
+},
+{
+"translation_id": 819,
+"ref_id": "REF-01127",
+"german": "Mangelhaft waren das Gefälle (8,5% statt max. 6%), die ausgeführte Breite (1 m statt mind. 1,20m)",
+"english": "Defective were the slope (8.5 % instead of at most 6 %), the width as built (1 m instead of at least 1.20 m)",
+"setting_note": "width of the ramp as built in the renovation of a block of flats; judged defective and rebuilt @ 3.2, Fallbeispiel 2, S. 13"
+},
+{
+"translation_id": 820,
+"ref_id": "REF-01127",
+"german": "fehlerhafte Handläufe (75 cm statt mind. 85 cm)",
+"english": "faulty handrails (75 cm instead of at least 85 cm)",
+"setting_note": "handrails of the ramp as built in the renovation of a block of flats; judged defective and rebuilt @ 3.2, Fallbeispiel 2, S. 13"
+},
+{
+"translation_id": 821,
+"ref_id": "REF-01127",
+"german": "die vorhandene Schwelle wurde von 15 cm im Bestand auf 6 cm im sanierten Zustand verringert",
+"english": "the existing threshold was reduced from 15 cm before the work to 6 cm after the renovation",
+"setting_note": "terrace door converted into a barrier-free entrance of a one-family house; the report says a barrier-free entrance was not achieved, and the door was replaced again @ 3.2, Fallbeispiel 1, S. 11"
+}
+]

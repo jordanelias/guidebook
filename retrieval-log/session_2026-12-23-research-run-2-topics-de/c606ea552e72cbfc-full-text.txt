@@ -1,0 +1,585 @@
+[PDF page 1 of 19]
+Institut für Bauforschung e.V.
+Kurzstudie
+Mängel beim barrierefreien Bauen 
+und Auswirkungen auf Verbraucher
+Gemeinsame Untersuchung vom Institut für Bauforschung e.V. 
+und dem Bauherren-Schutzbund e.V.
+IFB 
+13559 / 2013
+Stand:
+31.05.2013
+
+[PDF page 2 of 19]
+IFB-13559 – Abschlussbericht, Stand: 31.05.2013
+Auftraggeber:
+Bauherren-Schutzbund e.V. (BSB)
+Kleine Alexanderstr. 9/10
+10178 Berlin
+Bearbeitung:
+Institut für Bauforschung e.V. 
+An der Markuskirche 1, 30163 Hannover
+Dipl.-Ing. Heike Böhmer, Institutsleitung
+Dipl.-Ing. Janet Simon, wiss. Mitarbeiterin
+Abschlussbericht :
+31.05.2013
+IFB-13559 / 2013
+1
+Institut für Bauforschung e.V.
+Kurzstudie
+Mängel beim barrierefreien Bauen 
+und Auswirkungen auf Verbraucher
+Gemeinsame Untersuchung vom Institut für Bauforschung e.V. 
+und dem Bauherren-Schutzbund e.V.
+
+[PDF page 3 of 19]
+IFB-13559 – Abschlussbericht, Stand: 31.05.2013
+Inhalt 
+1. Einleitung
+3
+1.1 Aufgabenstellung und Ziele
+3
+1.2 Hintergrund
+3
+1.3 Problematik
+4
+1.4 Durchführung
+4
+2. Grundlage
+5
+2.1 Definition „Barrierefreies Bauen“
+5
+2.2 Barrieren und Bedarf
+6
+2.3 Gültigkeit der DIN-Normen
+6
+2.4 Erwartungen und Vereinbarungen
+6
+3. Ergebnis der Untersuchung
+8
+3.1 Mängel und deren Folgen
+8
+3.2 Mangelschwerpunkte
+Fallbeispiel 1
+            11
+Fallbeispiel 2
+            13
+Fallbeispiel 3
+            15
+4. Fazit
+17
+2
+
+[PDF page 4 of 19]
+IFB-13559 – Abschlussbericht, Stand: 31.05.2013
+1
+Einleitung
+1.1
+Aufgabenstellung und Ziele der gemeinsamen Untersuchung
+Bisherige Erfahrungen aus der Baupraxis und Forschung sowohl des Bauherren-Schutzbund 
+e.V.  als auch des Institut für Bauforschung e.V. zeigen, dass die Anzahl von Mängeln beim 
+barrierefreien Bauen und Umbauen steigen und die Kosten für die entsprechende Mängel- bzw. 
+Schadenbeseitigung nicht unerheblich sind. 
+Vor diesem Hintergrund sahen das Institut für Bauforschung e.V. und der Bauherren-Schutz-
+bund e.V. die Notwendigkeit, sich dieser Problematik anzunehmen und die Ursachen, Zusam-
+menhänge und Folgen an Beispielen zu analysieren. Im November 2012 wurde dem Institut für 
+Bauforschung e.V. der Auftrag erteilt, auf der Grundlage einer Sachverständigenumfrage und 
+entsprechenden Recherche die Daten mangelhafter Bauvorhaben auszuwerten. Der Schwer-
+punkt liegt dabei auf der Anzahl, der Art und dem Umfang der Mängel, der Abweichung von 
+den vertraglichen Vorgaben und den daraus resultierenden Folgen bzw. Kosten für die Mangel-
+beseitigung.
+Mit diesem Projekt verfolgt der Bauherren-Schutzbund e.V. das Ziel, grundsätzliche Schlussfol-
+gerungen für die Verbraucherberatung privater Bauherren und Immobilienerwerber und die Ver-
+breitung bauorientierter Verbraucherinformationen abzuleiten, bzw. die bisherigen Schlussfol-
+gerungen auf deren aktuelle Richtigkeit hin zu überprüfen. Das Institut für Bauforschung e.V. 
+und der Bauherren-Schutzbund e.V. sind darüber hinaus weiterhin gemeinsam bestrebt, den 
+Dialog mit allen am Bau Beteiligten zum Thema Barrierefreies Bauen und Umbauen zu fördern 
+und damit einen Beitrag zur Schaden- und Kostenvermeidung im diesem Bereich zu leisten. 
+1.2
+Hintergrund
+Die demografischen Veränderungen in unserer Gesellschaft bedingen neue Anforderungen an 
+das Bauen und Wohnen. Neben der kontinuierlich ansteigenden Lebenserwartung der Bevölke-
+rung, die vor dem Hintergrund multipler Erkrankungen und Einschränkungen verschiedene An-
+forderungen an die Wohngebäude, das Wohnumfeld und den öffentlichen Raum stellt, spielen 
+die Wohnwünsche und -ziele der Bewohner eine entscheidende Rolle. Eine Studie des Instituts 
+für Bauforschung e.V. für den Bauherren-Schutzbund e.V. und den Verband Wohneigentum 
+3
+
+[PDF page 5 of 19]
+IFB-13559 – Abschlussbericht, Stand: 31.05.2013
+e.V. /vgl. Anlage 1/ hatte hierzu eindeutige Aussagen zum Ergebnis, worin von etwa 78% der 
+befragten Hauseigentümer ein möglichst langer Verbleib im eigenen Haus bzw. in der eigenen 
+Wohnung präferiert wird. Diesen Wünschen und Lebensplanungen wird zunehmend in Zielset-
+zungen beim Planen und Bauen sowohl im Neubaubereich als auch bei der Modernisierung im 
+Gebäudebestand Rechnung getragen. 
+1.3
+Problematik
+Vertragsziele, wie z.B. eine „Badmodernisierung mit barrierefreier Dusche“, ein „Umbau zum 
+barrierefreien Haus“ oder der „Bau einer barrierefreien Eigentumswohnung“ finden sich immer 
+häufiger in Bauverträgen bzw. Baubeschreibungen, seltener dagegen detaillierte Beschreibun-
+gen der im Einzelnen zu erbringenden Leistungen, die für das Erreichen dieser Ziele erforder-
+lich sind. Nicht selten spielen dabei auch Notfall- oder Akutsituationen eine Rolle, die kurzfristi-
+ge Entscheidungen und Auftragsvergaben erfordern. 
+An diesem Punkt beginnt häufig die Problematik, wenn es um die rechtliche und technische Be-
+wertung von Leistungen im Rahmen des barrierefreien Bauens geht. Und an diesem Punkt be-
+ginnen fachkundige Sachverständige mit der Ursachenermittlung zu potenziellen Mängeln, 
+wenn es z.B. um eine mögliche fehlende Gebrauchstauglichkeit des Vertragsgegenstandes 
+geht. Dies wäre beispielsweise der Fall, wenn Räume, Raumteile, Gebäude oder Gebäudebe-
+reiche auf Grund ihrer hergestellten Beschaffenheit von Verbrauchern nicht oder nicht in vollem 
+Umfang genutzt bzw. nicht erreicht werden können. Die Beschreibungen der vertraglich verein-
+barten Beschaffenheiten sind dann eine wesentliche Grundlage der Beurteilung. 
+1.4
+Durchführung
+Die Untersuchung wurde auf der Basis einer umfangreichen Recherche bei durchgeführten 
+Bauvorhaben, zu denen seitens des IFB im Rahmen von Beratungen Kontakt bestand, bzw. auf 
+der Grundlage einer Befragung von 50 Sachverständigen durchgeführt, die im Bereich des 
+barrierefreien Bauens, Umbauens und Anpassens tätig sind. Anonym ausgewertet wurden Pri-
+vat- und Gerichtsgutachten aus den Jahren 2011 und 2012.
+4
+
+[PDF page 6 of 19]
+IFB-13559 – Abschlussbericht, Stand: 31.05.2013
+2
+Grundlage
+2.1
+Definition „Barrierefreies Bauen“
+Grundsätzlich wird in Gesetzen, wie dem Grundgesetz und dem Allgemeinen Gleichbehand-
+lungsgesetz, mit einem so genannten Diskriminierungsverbot die Benachteiligung behinderter 
+Menschen ausdrücklich verboten. Beim barrierefreien Bauen geht es jedoch nicht ausschließ-
+lich um die Bedürfnisse von Menschen mit Behinderungen. Die Definition des in diesem Zu-
+sammenhang relevanten Begriffs „Barrierefreiheit“, der als Grundlage für rechtliche Bewertun-
+gen herangezogen wird, ist in Konventionen, Gesetzen und Normen beschrieben:
+Barrierefreiheit wird z.B. im Behindertengleichstellungsgesetz (§4 BGG) wie folgt definiert: „Bar-
+rierefrei sind bauliche und sonstige Anlagen..., sowie andere gestaltete Lebensbereiche, wenn 
+sie für behinderte Menschen in der allgemein üblichen Weise, ohne besondere Erschwernis 
+und grundsätzlich ohne fremde Hilfe zugänglich und nutzbar sind.“ 
+Diese Definition findet sich in ähnlicher Formulierung in der geltenden Norm für das barriere-
+freie Bauen, der DIN 18040 „Barrierefreies Planen und Bauen – Planungsgrundlagen“: „Ziel 
+dieser Norm ist es, durch die barrierefreie Gestaltung des gebauten Lebensraums weitgehend 
+allen Menschen seine Nutzung in der allgemein üblichen Weise, ohne besondere Erschwernis 
+und grundsätzlich ohne fremde Hilfe zu ermöglichen. Die Norm stellt dar, unter welchen techni-
+schen Voraussetzungen Gebäude und bauliche Anlagen barrierefrei sind.“
+Zielsetzung aller rechtlichen Grundlagen und definierten Begriffe ist Inklusion, d.h. die Benach-
+teiligung von behinderten Menschen zu beseitigen und zu verhindern, indem die gleichberech-
+tigte Teilhabe von behinderten und nicht behinderten Menschen am Leben in der Gesellschaft 
+gewährleistet und Allen eine selbstbestimmte Lebensführung ermöglicht wird. Als Zielgruppe 
+des barrierefreien Bauens werden somit alle Menschen definiert! Dazu gehören Nichtbehinder-
+te, Sehbehinderte und Blinde, Hörgeschädigte und Taube, Gehbehinderte und Rollstuhlbenut-
+zer, Kinder und ältere Menschen, Kleine und große Menschen sowie Menschen mit (auch 
+mehrfachen oder temporären) Einschränkungen der Mobilität, Kondition, Feinmotorik und Sen-
+sorik – jeweils mit unterschiedlichsten Anforderungen. 
+Die Inklusion geht von der Besonderheit eines jeden Menschen und seinen individuellen Be-
+dürfnissen aus, denen beim Planen und Bauen Rechnung getragen werden muss. Welcher Art 
+diese sind, inwieweit sie jeweils besondere (planerische und bauliche) Maßnahmen erforderlich 
+5
+
+[PDF page 7 of 19]
+IFB-13559 – Abschlussbericht, Stand: 31.05.2013
+machen, ist sehr individuell. Aus Verbraucherschutzgründen sollte deshalb aus der allgemeinen 
+Beschreibung „barrierefrei“ nicht die allumfassende (Be-)Nutzbarkeit von Räumen, Raumteilen, 
+Gebäuden und Gebäudeteilen abgeleitet werden, sondern eine vertragliche Verknüpfung mit 
+technischen Regelwerken und Details sichergestellt werden.
+Begriffe, wie z.B. „barrierearm“, barrierefreundlich“, „altengerecht“ oder „seniorengerecht“ sind 
+nicht definiert und bilden üblicherweise weder einen verbindlichen Standard noch ein Vertrags-
+ziel ab. In der Regel handelt es sich dabei um Marketinginstrumente ohne jegliche Aussage-
+kraft.
+2.2
+Barrieren und Bedarf
+So individuell die Bedürfnisse und Anforderungen der Menschen sind, so unterschiedlich sind 
+die Barrieren, die einer (Be-)Nutzung von Räumen, Raumteilen, Gebäuden und Gebäudeteilen 
+entgegen stehen. In der Regel leitet sich der Bedarf aus bestehenden oder zu erwartenden Ein-
+schränkungen ab; zunehmend gehören jedoch auch Komfort- und Wohnwünsche dazu. Zu den 
+Barrieren zählen z.B. Stufen, Treppen, Schwellen, zu geringe Türbreiten, zu kleine Bewegungs-
+flächen, fehlende Ausstattungen und Hilfen sowie eine fehlerhafte Beleuchtung. 
+Insofern können als Maßnahmen zur Herstellung barrierefreier Nutzung sowohl Aufzüge und 
+Rampen, ausreichende Bewegungsflächen, Abstände und Durchgangsbreiten, aber auch die 
+Ausstattung mit Höranlagen, Blindenleitsystemen, einfachsten Hilfsmitteln und Sonderausstat-
+tungen dienen. Je detaillierter die entsprechende Leistungsbeschreibung im Vertrag ist, desto 
+sicherer ist das Erreichen des gewünschten Ziels bzw. die Feststellung eines Mangels im Falle 
+der Nichterfüllung.
+2.3 
+Gültigkeit von DIN-Normen
+Bei der Vertragsgestaltung und Formulierung der Bau- und Leistungsbeschreibung ist insbe-
+sondere im Zusammenhang mit der Zielsetzung, der Planung und Umsetzung des Bau- oder 
+Modernisierungsvorhabens zu beachten, dass die technischen Regelwerke, wie z.B. DIN-Nor-
+men zum barrierefreien Bauen, in ihrer Verbindlichkeit richtig und eindeutig eingeordnet wer-
+den. 
+6
+
+[PDF page 8 of 19]
+IFB-13559 – Abschlussbericht, Stand: 31.05.2013
+Grundsätzlich stehen DIN-Normen jedermann zur Anwendung frei, ohne zunächst rechtlich ver-
+bindlich zu sein. Rechtsverbindlich werden sie erst durch die Bezugnahme oder Einführung in 
+Gesetze und Verordnungen, z.B. als Bestandteil einer Landesbauordnung. Darüber hinaus kön-
+nen sie die allgemein anerkannten Regeln der Technik darstellen, deren Einhaltung z.B. 
+Werkunternehmen grundsätzlich schulden. Dies zu beurteilen, ist insbesondere bei neu veröf-
+fentlichten Normen nicht ganz einfach und nicht selten Gegenstand sachverständiger Diskus-
+sionen. 
+Die in diesem Zusammenhang wesentliche Norm für das barrierefreie Bauen, die DIN 18040 
+„Barrierefreies Planen und Bauen – Planungsgrundlagen“, ist seit 2010 (Teil 1 „Öffentlich zu-
+gängliche Gebäude“) bzw. 2011 (Teil 2 „Wohnungen“) in Kraft, jedoch noch nicht in allen Bun-
+desländern Bestandteil der geltenden Landesbauordnung. Insofern sollte die Gültigkeit dieser 
+Norm geprüft und zur Absicherung die Norm insgesamt oder Teile daraus vertraglich vereinbart 
+werden. Eine durch Vertrag verbindlich vereinbarte Norm schafft Klarheit und kann Rechtsstrei-
+tigkeiten von vornherein vermeiden. Ergänzend sollte planungs- und baubegleitend die Umset-
+zung überprüft werden.
+2.4
+Erwartungen und Vereinbarungen 
+Die eindeutige und detaillierte Beschreibung des Vertragsziels mit allen dafür erforderlichen 
+Leistungen bietet allen an Planung und Bau Beteiligten Sicherheit und Transparenz. Sie bildet 
+die Grundlage sachlicher, technisch und rechtlich klarer Kommunikation. Abweichungen, Ände-
+rungen und Fehler auf der Auftragnehmerseite (Planer, Bauausführung) können ebenso ein-
+deutig identifiziert werden wie falsche Erwartungen auf der Auftraggeberseite (Bauherr). 
+Eine unabhängige fachliche planungs- und baubegleitende Beratung und Begleitung ist inso-
+fern immer zu empfehlen. Die Ergebnisse der vorliegenden Umfrage und Recherche belegen 
+dies.
+7
+
+[PDF page 9 of 19]
+IFB-13559 – Abschlussbericht, Stand: 31.05.2013
+3
+Ergebnis der Untersuchung
+3.1
+Mängel und deren Folgen 
+Eine Leistung ist gemäß dem 3-stufigen Mangelbegriff dann mit einem (Sach-)Mangel behaftet, 
+wenn sie: 
+●
+nicht die vereinbarte Beschaffenheit aufweist oder
+●
+ nicht die nach dem Vertrag vorausgesetzte Beschaffenheit hat oder 
+●
+sich nicht für die gewöhnliche Verwendung eignet bzw.
+●
+nicht eine Beschaffenheit aufweist, die bei Werken gleicher Art üblich ist und die nach 
+Art der  Leistung vom Besteller erwartet werden kann. 
+Je nach Art und Umfang der Abweichung sowie Zeitpunkt der Feststellung können Mängel 
+beim barrierefreien Bauen umfangreiche Folgen nach sich ziehen. Diese können von Komfor-
+teinbußen, über finanzielle oder wirtschaftliche Nachteile bis hin zur Nichtnutzbarkeit eines Ob-
+jekts oder Teilen davon reichen und haben nicht selten langandauernde Rechtsstreitigkeiten 
+zur Folge. Als mögliche Auswirkungen und Folgen von Planungs- und / oder Ausführungsfeh-
+lern im Bereich Barrierefreiheit / Wohnanpassung wurden identifiziert:
+●
+Rechtsstreit wegen Nichterfüllung von vertraglichen Vereinbarungen / Beschaffenheiten
+●
+keine oder eingeschränkte (Be-) Nutzbarkeit vorhanden / geplante Verbesserung nicht 
+erreicht (Folgen: Mangelbeseitigung / Nachrüstungen – keine Nutzung möglich / 
+Umzug)
+●
+Nichterreichen von Fördervoraussetzungen (Verlust von Fördermitteln)
+●
+Wertminderung des Gebäudes
+●
+Bauschäden als Mangelfolgeschäden
+●
+Nichterreichen vereinbarter Behaglichkeits- und Komfortkriterien.
+3.2
+Mangelschwerpunkte 
+Die IFB-Recherche bei 50 in diesem Sachgebiet tätigen, überwiegend öffentlich bestellten und 
+vereidigten Sachverständigen ergab folgende Mangelschwerpunkte, die nachfolgend rechtli-
+chen und technischen Ursachen / Hintergründen zugeordnet werden.
+8
+
+[PDF page 10 of 19]
+IFB-13559 – Abschlussbericht, Stand: 31.05.2013
+Bei der Mangelzuordnung nach rechtlichen Gesichtspunkten liegt der Mangelschwerpunkt bei 
+den erstatteten Privat- und Gerichtsgutachten der letzten drei Jahre mit über 90% eindeutig bei 
+nicht definierten Leistungen bzw. nicht detailliert beschriebenen Leistungsbeschreibungen. Da-
+bei spielen insbesondere fehlende Vereinbarungen von normativen Grundlagen eine wesentli-
+che Rolle. In der Mehrzahl der behandelten Sachverhalte wurden dabei Leistungen, Qualitäten 
+und Bauergebnisse erwartet, die vom Bauherren als selbstverständlich vorausgesetzt und des-
+halb nicht explizit vertraglich vereinbart wurden. In diesem Zusammenhang spielten überpro-
+portional häufig Werbetexte, undefinierte  Marketingbegriffe und allgemeingültige Beschreibun-
+gen eine Rolle. 
+Beispielhafte Formulierungen aus Verträgen bzw. Bau- und Leistungsbeschreibungen, die Ge-
+genstand von Streitigkeiten im Sinne der möglichen Ableitung von zu erwartenden Leistungen 
+waren, sind:
+●
+„Hochwertige Immobilie in einer seniorengerechten Wohnanlage“
+●
+ „Wohnwertverbesserung durch den Anbau von barrierefreien Balkonen und Terrassen“
+●
+„SeniorenServiceWohnung mit Betreuungskonzept in weitgehend barrierefreier 
+Residenz“
+●
+„Ausführung als hochwertige, behindertenfreundliche Duschwanne“ sowie
+●
+„Die Wohnungen besitzen überwiegend einen ebenerdigen Zugang.“ .
+Die Analyse der recherchierten Mängel im Hinblick auf technische Ursachen ergab mit etwa 
+80% der erstatteten Privat- und Gerichtsgutachten der letzten drei Jahre Mängel im Zusam-
+menhang mit der Zugängigkeit zu Räumen, Wohnungs- und Gebäudeteilen. Dabei spielten fol-
+gende Problematiken eine wesentliche Rolle:
+●
+ungeplante Stufen und Schwellen am Gebäudeeingang (Neubau)
+●
+Ausführung nicht befahr- oder begehbarer Rampen (Gefälle, Breite, Radius) (Neubau)
+●
+ ungeplante Schwellen zu Balkonen und Terrassen (Neu- und Altbau)
+●
+barrierefrei zugängig geplante Wohnungen, die technisch / konstruktiv nicht realisierbar 
+sind (Modernisierung)
+●
+unzureichende Türbreiten und zu geringe Bewegungsflächen vor / hinter Türen (Neubau 
+und Modernisierung) 
+●
+nicht nutzbare Bedienelemente an Türen (Kraftaufwand) (Anpassung eines Bestands-
+gebäudes).
+9
+
+[PDF page 11 of 19]
+IFB-13559 – Abschlussbericht, Stand: 31.05.2013
+Die übrigen Mängel verteilten sich auf Mangelschwerpunkte in den Bereichen Ausstattung (ins-
+besondere im Sanitär- und Küchenbereich), Hilfsmittel (insbesondere bei Ruf- und Sicherheits-
+einrichtungen bzw. Griffhilfen) sowie Mängel, die zwar die vereinbarten Beschaffenheiten des 
+barrierefreien Bauens erfüllten, jedoch den allgemein anerkannten Regeln der Technik in ande-
+ren konstruktiven Bereichen nicht entsprachen. Hier betrafen die Mängel überwiegend die Be-
+reiche Wärme- und Feuchteschutz / Abdichtung sowie dauerhafte Wind- und Luftdichtheit. 
+Die recherchierten Mängel betrafen gleichermaßen den Neubau- als auch den Modernisie-
+rungs- bzw. Wohnungsanpassungsbereich. Die Folgen bewegten sich in einem Schadensum-
+menbereich zwischen ca. 2.500 € und 60.000 €.
+Nachfolgend sind 3 Fallbeispiele ausführlicher dargestellt:
+10
+
+[PDF page 12 of 19]
+IFB-13559 – Abschlussbericht, Stand: 31.05.2013
+Fallbeispiel 1: Mangelhafter Gebäudezugang
+Der Umbau eines Einfamilienhauses sollte den langfristigen Verbleib eines Ehepaares in den 
+eigenen vier Wänden sicherstellen. Da im Verwandten- und Bekanntenkreis bereits mehrere 
+Personen mit körperlichen Einschränkungen leben, wurde besonderer Wert auf einen „breiten, 
+ebenerdigen Zugang“ gelegt. Da sich im Bereich des Hauseingangs mehrere Stufen konstruktiv 
+nicht vermeiden lassen, sollte der Austausch der Terrassentür im rückwärtigen Teil des Hauses 
+genutzt werden, um den gewünschten Zugang herzustellen. Mit den Arbeiten wurde ein den Ei-
+gentümern bekanntes Handwerksunternehmen beauftragt. Ein Planer oder ein unabhängiger 
+Sachverständiger wurde, nach Aussage, aus Kostengründen nicht eingeschaltet.
+Fallbeispiel 1: Mangelhafter Gebäudezugang
+Persönliche Bedürfnisse /
+Technische Anforderungen
+(SOLL)
+Vertragliche Vereinbarungen /
+Bau- und Leistungsbeschreibung 
+(VERTRAGSSOLL)
+Ergebnis / 
+Mangelbeschreibung 
+(IST)
+Schwellenloser Zugang zum Haus 
+über eine Nebeneingangstür
+Austausch / Umbau des
+Terrasseneingangs
+- Barrierefeier Zugang
+  gemäß DIN 18040 und
+  relevanter Begleitnormen
+- Ausbau, Lieferung und Einbau der
+  rückwärtigen Terrassentür (Angabe
+  der Maße und technischen Daten)
+  gemäß den anerkannten Regeln der
+  Technik
+- Verbreiterung der Türöffnung auf
+  1,50m Durchgangsbreite
+- Absenken der vorhandenen Schwelle
+- Anarbeitung bzw. Wiederherstellung
+  der Beläge innen und außen
+  entsprechend den erforderlichen
+  Höhen
+- eingebaut wurde eine neue
+  Standard-Terrassentür mit 
+  einer lichten Durchgangsbreite
+  von 1,50m
+- die Tür ist lediglich von innen
+  abschließbar
+- die vorhandene Schwelle
+  wurde von 15 cm im Bestand
+  auf 6 cm im sanierten Zustand
+  verringert
+- Kosten incl. Aller
+  erforderlichen Bauneben-
+  kosten: 6.500 €
+Fazit: 
+Das vereinbarte Vertragsziel wurde erfüllt; ein barrierefreier Zugang / barrierefrei nutzbarer Nebeneingang
+wurde nicht geschaffen, war aber auch nicht explizit vereinbart worden. Um einen Rechtsstreit zu vermeiden, 
+einigten sich die Parteien einvernehmlich darauf, die zusätzlich anfallenden Kosten von 5.200 € zur Herstellung 
+eines barrierefrei nutzbaren Nebeneingangs aufzuteilen: 25% übernahm der ausführende Handwerksun-
+ternehmer, 75% verblieben beim Eigentümer. Die Terrassentür wurde nochmals ausgetauscht, mit einem ent-
+sprechenden Schließsystem versehen und ein schwellenloser Zugang fachgerecht hergestellt. Zur Sicherstel-
+lung des Abdichtungs- und Feuchteschutzkonzepts wurde zusätzlich ein Vordach als Wetterschutz installiert.
+11
+
+[PDF page 13 of 19]
+IFB-13559 – Abschlussbericht, Stand: 31.05.2013
+Abb.1: Beispiel einer nicht barrierefreien Terrassentür
+12
+
+[PDF page 14 of 19]
+IFB-13559 – Abschlussbericht, Stand: 31.05.2013
+Fallbeispiel 2: Mangelhafte Ausführung einer Rampe
+Eine alleinstehende Frau erwog den Kauf einer Eigentumswohnung in einem Mehrfamilien-
+haus. Da sie an einer fortschreitenden Erkrankung leidet, die die körperliche Bewegungsfähig-
+keit zunehmend einschränken wird, legte sie Wert auf einen barrierefreien Zugang zum Gebäu-
+de und eine barrierefreie Ausstattung. Dies wurde in einem Exposé, in der die Wohnung als be-
+hinderten- und rollstuhlgerecht beschrieben wurde, von einem Makler zugesagt. 
+Die Kaufinteressentin ließ ihre Anforderungen und die vorhandenen Gegebenheiten von einer 
+Sachverständigen überprüfen. Diese kam zu dem Ergebnis, dass der Gebäudezugang, der im 
+Zuge einer Sanierung kürzlich mit einer Rampe versehen wurde, die Anforderungen an eine 
+barrierefreie Nutzung nicht erfüllt. Die Gebäudeeigentümerin zeigte dem verantwortlichen Pla-
+ner die Mängel an der Immobilie an. Der Haftpflichtschaden umfasste eine Schadensumme in 
+Höhe der ursprünglichen Herstellungskosten. Erst nach erfolgreich erfolgter Mängelbeseitigung 
+erwarb die Kaufinteressentin das Objekt. 
+Fallbeispiel 2: Mangelhafte Ausführung einer Rampe
+Persönliche Bedürfnisse /
+Technische Anforderungen
+(SOLL)
+Vertragliche Vereinbarungen /
+Bau- und Leistungs-
+beschreibung 
+(VERTRAGSSOLL)
+Ergebnis / 
+Mangelbeschreibung 
+(IST)
+- Barrierefreier Zugang und
+  Ausstattung der Immobilie, um
+  eine Rollstuhlnutzung zu
+  ermöglichen
+- Barrierefeier Zugang und Woh-
+  nungsausstattung gemäß DIN
+  18040 - 2
+- Barrierefreier Zugang und
+  Ausstattung der Immobilie, um
+  eine Rollstuhlnutzung zu
+  ermöglichen
+-  Barrierefeier Zugang und 
+  Wohnungsausstattung gemäß 
+  DIN 18040 - 2
+- die im Rahmen der Sanierung
+  errichtete Rampe erfüllte nicht die
+  Anforderungen und die vertraglich
+  vereinbarten Beschaffenheiten
+- Mangelhaft waren das Gefälle
+  (8,5% statt max. 6%), die
+  ausgeführte Breite (1 m statt mind.
+  1,20m) sowie seitlich fehlende
+  Radabweiser und fehlerhafte
+  Handläufe (75 cm statt mind. 
+  85 cm).
+- Kosten incl. aller erforderlichen
+  Baunebenkosten: 14.000 €
+Fazit: 
+Das vereinbarte Vertragsziel wurde nicht erfüllt; ein barrierefreier Zugang war nicht vorhanden. Im Rahmen der 
+Mangelbeseitigung wurde die Rampe weitgehend neu und nunmehr fachgerecht erstellt. Der entstandene Haft-
+pflichtschaden wurde gemäß Verantwortlichkeit zwischen den Planungs- und Baubeteiligten (Architektin, Bau-
+leiter und ausführende Firma) gequotelt. Der Kaufinteressentin entstand kein materieller Schaden.
+13
+
+[PDF page 15 of 19]
+IFB-13559 – Abschlussbericht, Stand: 31.05.2013
+Abb. 2. Beispiel einer nicht normgerecht ausgeführten Rampe
+14
+
+[PDF page 16 of 19]
+IFB-13559 – Abschlussbericht, Stand: 31.05.2013
+Fallbeispiel 3: Konstruktiv nicht herstellbares barrierefreies Badezimmer
+Ein Ehepaar plante, die notwendige Sanierung des Badezimmers dazu zu nutzen, den Raum 
+barrierefrei herstellen zu lassen. Dabei sollten die Entfernung und der Austausch  vorhandener 
+Objekte insbesondere dazu dienen, mehr Bewegungsfläche und mehr Wohnkomfort zu schaf-
+fen. 
+Ein beauftragter Architekt plante und leitete die Umbaumaßnahme. Beim Verlegen der erfor-
+derlichen Sanitärleitungen für den Einbau der geplanten barrierefreien Duschwanne stellte sich 
+heraus, dass aufgrund der baulichen Gegebenheiten in dem Bestandsgebäude (Aufbauhöhen) 
+die erforderliche flache Entwässerung nicht möglich war. 
+Die Ausführung in der geplanten und vereinbarten Form war technisch nicht ausführbar, statt-
+dessen einigten sich die Beteiligten während der Maßnahmendurchführung mittels Kompro-
+miss, Honorarkürzung und Wertminderung.
+Fallbeispiel 3: Mangelhafte Bestandsanalyse und Planung
+Persönliche Bedürfnisse /
+Technische Anforderungen
+(SOLL)
+Vertragliche Vereinbarungen /
+Bau- und Leistungsbeschreibung 
+(VERTRAGSSOLL)
+Ergebnis / 
+Mangelbeschreibung 
+(IST)
+- Barrierefreies Badezimmer
+  gemäß DIN 18040-2 und
+  relevanter Begleitnormen
+- Barrierefreies Badezimmer gemäß
+  DIN 18040-2 mit
+- bodengleicher Dusche 1,50 m x 1,50 m
+  mit bodenebener Duschrinne, dreh-
+  und verschiebbarem Duschsitz und 2
+  Haltegriffen gemäß freigegebener
+  Planung
+- die geplante Variante konnte
+  nicht ausgeführt werden
+- als Kompromissvariante wurde
+  eine flache Duschwanne mit
+  geringem Wannenrand
+  eingebaut
+Fazit: 
+Das vereinbarte Vertragsziel wurde nicht erfüllt und konnte aus technischen Gründen auch nicht hergestellt 
+werden. Die beteiligten Vertragsparteien einigten sich im Zuge der Maßnahmendurchführung unter Zuhilfenahme 
+eines sachverständigen Mediators auf eine „barrierearme“ Kompromisslösung, die aus sachverständiger Sicht 
+eine nachhaltige, wenn auch nicht vollständig barrierefreie Nutzung möglich macht.
+Eine gerichtliche Klärung war nicht notwendig. Die Einigung schloss die Minderung des Architektenhonorars und 
+des Objektwertes ein.
+15
+
+[PDF page 17 of 19]
+IFB-13559 – Abschlussbericht, Stand: 31.05.2013
+Abb. 3: Beispiel einer nicht barrierefrei nutzbaren Duschwanne
+16
+
+[PDF page 18 of 19]
+IFB-13559 – Abschlussbericht, Stand: 31.05.2013
+4
+Fazit
+Die zunehmende Anzahl von Aktivitäten, die mit der Planung und Umsetzung barrierefreier 
+Maßnahmen im Neubaubereich und im Rahmen von Bestandsmodernisierungen einhergehen, 
+bedingt die Notwendigkeit, sich auch im Rahmen der Qualitätssicherung mit diesem Thema 
+auseinanderzusetzen, um Verbraucher vor Mängeln und Schäden zu schützen. 
+Vor dem Hintergrund des demografischen Wandels, der damit einhergehenden Anforderungen 
+und Bedürfnisse an das Wohnen sowie der Bereitstellung finanzieller Fördermittel werden bar-
+rierefreie Zielsetzungen bei Räumen, Wohnungen, Gebäuden und auch beim Wohnumfeld zu-
+nehmen. Dies hat jedoch nicht zwangsläufig mangelfreie Qualitäten zum Ergebnis. 
+Die Recherche des IFB zeigt deutlich, dass Mängel aufgrund unterschiedlichster Ursachen und 
+Randbedingungen entstehen können, auch wenn die Anzahl explizit dokumentierter Schaden-
+fälle (in bearbeiteten Streitfällen) derzeit noch überschaubar ist. 
+Identifiziert werden konnten gewisse Mängelschwerpunkte, die im rechtlichen Bereich eindeutig 
+bei der Vertragsgestaltung und Bau- und Leistungsbeschreibung sowie im technischen Bereich 
+bei der Zugängigkeit von Objekten, Räumen und Gebäuden liegen.
+Insofern sind zusammenfassend folgende Empfehlungen zum barrierefreien Planen und Bauen 
+im Sinne des Verbraucherschutzes abzuleiten:
+●
+Ermittlung der derzeitigen (und ggf. zukünftigen) persönlichen Bedürfnisse
+●
+Ableitung der kurz-, mittel- und langfristigen Anforderungen an das Objekt 
+●
+Festlegung des finanziellen Budgets unter Berücksichtigung von Eigenkapital, 
+Fremdkapital und Fördermitteln 
+●
+Einbinden eines unabhängigen Beraters zur Begleitung von Zielsetzung, 
+Vertragsgestaltung, Planungs- und Bauausführung, Zeit- und Kostenmanagement (auch 
+in Akutsituationen!) 
+●
+Detaillierte Bau- und Leistungsbeschreibung im Vertrag 
+●
+Fachgerechte Planung (auf der Grundlage einer detaillierten Gebäudeanamnese im 
+Bestand)
+●
+Vergabe an erfahrene und qualifizierte Fachfirmen (Qualifikation, Referenzen!)
+●
+Prüfung der vertragsgemäßen Ausführung und Qualität (Vergleich des Ist- und 
+Sollzustands).
+17
+
+[PDF page 19 of 19]
+IFB-13559 – Abschlussbericht, Stand: 31.05.2013
+Bei der Berücksichtigung dieses Ablaufschemas können Mängel- und Schäden beim barriere-
+freien Planen und Bauen nicht vollständig ausgeschlossen werden, jedoch durch das gezielte, 
+strukturierte und prüfbare Vorgehen minimiert und somit die erforderlichen Qualitäten optimiert 
+werden.  
+Die Verfasser
+IFB, Hannover, 31.05.2013
+Anlage 1: Weiterführende Studie:
+Wohnwünsche und barrierearmer Wohnkomfort
+Meinungsumfrage unter Wohneigentümern; Gemeinschaftsprojekt Bauherren-Schutzbund e.V., 
+Verband Wohneigentum e.V. und Institut für Bauforschung e.V.
+(https://www.bsb-ev.de/aktuell/aktuelle_studien) 
+18
