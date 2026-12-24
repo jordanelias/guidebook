@@ -1,0 +1,142 @@
+{
+"v120": {
+"extraction_id": 120,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v149": {
+"extraction_id": 149,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v3325": {
+"extraction_id": 3325,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v3702": {
+"extraction_id": 3702,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v4086": {
+"extraction_id": 4086,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v4132": {
+"extraction_id": 4132,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v4133": {
+"extraction_id": 4133,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v4135": {
+"extraction_id": 4135,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v4162": {
+"extraction_id": 4162,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v4213": {
+"extraction_id": 4213,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v4214": {
+"extraction_id": 4214,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v4215": {
+"extraction_id": 4215,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v4250": {
+"extraction_id": 4250,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v4252": {
+"extraction_id": 4252,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v4256": {
+"extraction_id": 4256,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv2872": {
+"translation_id": 2872,
+"status": "reviewed",
+"dry_run": false
+},
+"rv2873": {
+"translation_id": 2873,
+"status": "reviewed",
+"dry_run": false
+},
+"rv2874": {
+"translation_id": 2874,
+"status": "reviewed",
+"dry_run": false
+},
+"rv2875": {
+"translation_id": 2875,
+"status": "reviewed",
+"dry_run": false
+}
+}

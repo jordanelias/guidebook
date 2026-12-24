@@ -1,0 +1,303 @@
+[
+ {
+  "id": 120,
+  "measure_or_provision": "ramp gradient: Slope of an accessible ramp expressed as ratio or percentage",
+  "value": "1:12",
+  "unit": "rise:run ratio",
+  "comparator": "<=",
+  "role": "condition",
+  "setting": "ramp with a run of not more than 6000 mm between level landings; a rise of 175 mm or less may be steeper (Table 4)",
+  "where": "Code on Accessibility 2025, 4.6.5.2(b), Table 5",
+  "quote": "Gradient of ramp Maximum run of ramp (mm) Provision of colour contrast, handrails and edge protection 1:12 6000 Mandatory 1:14 9000 1:16 12000 1:20 15000 1:24 18000 1:25 or gentler Non-mandatory",
+  "groups": [
+   "MOB (carried): "
+  ],
+  "what": "changed",
+  "ref": "REF-00139"
+ },
+ {
+  "id": 149,
+  "measure_or_provision": "corridor width: Clear width of accessible circulation route",
+  "value": "1800",
+  "unit": "mm",
+  "comparator": ">=",
+  "role": "claim",
+  "setting": "main accessible route of every building not named in the row above it in Table 3; the Code says 'all other uses'",
+  "where": "Code on Accessibility in the Built Environment 2025, 4.2.1.1(a), Table 3",
+  "quote": "All other uses 1800 mm",
+  "groups": [
+   "MOB (carried): "
+  ],
+  "what": "changed",
+  "ref": "REF-00139"
+ },
+ {
+  "id": 3702,
+  "measure_or_provision": "clear distance between toilet grab rails: Distance between the two support rails on either side of a toilet or urinal, clear of the rails unless the row says that the source does not say so.",
+  "value": "500 to 650",
+  "unit": "mm",
+  "comparator": "between",
+  "role": "claim",
+  "setting": "upright rails on both sides of a urinal for people who walk with difficulty; the Code says spacing and does not say whether it is measured clear of the rails",
+  "where": "5.5.2, PDF p. 71",
+  "quote": "be positioned with the lower point of the grab bars no higher than 800 mm from the floor level; (b) extend to a minimum height of 1400 mm from the floor level; (c) have a minimum clear space of 150 mm from internal corners or obstructions such as privacy shields; (d) be mounted 120 mm from the wall surface; and (e) be mounted at the same height with 500 mm to 650 mm spacing between the two grab bars.",
+  "groups": [
+   "MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+  ],
+  "what": "changed",
+  "ref": "REF-00139"
+ },
+ {
+  "id": 4255,
+  "measure_or_provision": "urinal: A urinal, by whether it stands on the floor or hangs, and what it has beside it.",
+  "value": "extend to a minimum height of 1400 mm from the floor level",
+  "role": "claim",
+  "setting": "upright rails on both sides of a urinal for people who walk with difficulty: how far up they reach; their lower end is at most 800 mm above the floor (extraction 3699)",
+  "where": "5.5.2, PDF p. 71",
+  "quote": "be positioned with the lower point of the grab bars no higher than 800 mm from the floor level; (b) extend to a minimum height of 1400 mm from the floor level; (c) have a minimum clear space of 150 mm from internal corners or obstructions such as privacy shields; (d) be mounted 120 mm from the wall surface; and (e) be mounted at the same height with 500 mm to 650 mm spacing between the two grab bars.",
+  "groups": [
+   "MOB (context): Typically concerns people who walk with difficulty or with an aid and need a hold while standing"
+  ],
+  "what": "new",
+  "ref": "REF-00139"
+ },
+ {
+  "id": 4086,
+  "key": "a.t360u",
+  "measure_or_provision": "turning circle: Space for wheelchair 360° rotation",
+  "value": "4200",
+  "unit": "mm",
+  "comparator": "approx",
+  "role": "finding",
+  "setting": "full turn in the open, no side blocked; largest need among 41 people with powered chairs or scooters in Winnipeg, one of whom most likely had a trailer on the wheelchair; the table on the next page (figure 3-13) gives 3622 mm, not 4200, as the largest value of these people",
+  "where": "3.3.13, PDF p. 65 (report p. 61)",
+  "quote": "A diameter of about 4200 mm (165 in.) would be needed to accommodate their entire sample.",
+  "groups": [
+   "MOB (study_participants): wheeled mobility device"
+  ],
+  "what": "changed",
+  "ref": "REF-00468"
+ },
+ {
+  "id": 4132,
+  "key": "a.rsh",
+  "measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+  "value": "1220",
+  "unit": "mm",
+  "comparator": "<=",
+  "role": "claim",
+  "setting": "highest control within reach to the side with nothing in the way; reached by 99, 95 and 96 percent of manual wheelchair, powered wheelchair and scooter users, so the report would keep it (its words for that are extraction 4250, on the next page). The shares are of the 371 people (235 manual, 110 powered, 26 scooter) of the 495 who could do the reach task at all.",
+  "where": "4.3.6, PDF p. 104 to 105 (report p. 100 to 101)",
+  "quote": "The upper height limit in the current ADA-ABA standard for unobstructed side reach, 1220 mm (48 in.) will accommodate the 99th, 95th and 96th percentile of manual wheelchair,",
+  "groups": [
+   "MOB (study_participants): wheeled mobility device"
+  ],
+  "what": "changed",
+  "ref": "REF-00468"
+ },
+ {
+  "id": 4133,
+  "key": "a.rsmall",
+  "measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+  "value": "this may result in limitations for people of small stature",
+  "role": "finding",
+  "setting": "highest control within reach to the side, above the 1220 mm of the American standard",
+  "where": "4.3.6, PDF p. 105 (report p. 101)",
+  "quote": "Our results also indicate that the upper limit of reach could be increased for wheeled mobility users but this may result in limitations for people of small stature.",
+  "groups": [
+   "LPA (named_in_text): people of small stature"
+  ],
+  "what": "changed",
+  "ref": "REF-00468"
+ },
+ {
+  "id": 4135,
+  "key": "a.rob",
+  "measure_or_provision": "reach depth: Horizontal distance over a surface or into a fitting across which a person must reach.",
+  "value": "610",
+  "unit": "mm",
+  "role": "finding",
+  "setting": "reach to the side across an obstacle 610 mm deep, at about the 1170 mm above the floor that the American standard allows: most could not do it. The text says 31 percent of manual, 24 percent of powered wheelchair and 13 percent of scooter users could; the report's own figure 3-17 (next page) gives 24, 12 and 31 percent at 1100 to 1200 mm. The shares are of the 371 people (235 manual, 110 powered, 26 scooter) of the 495 who could do the reach task at all.",
+  "where": "3.3.15.3 and figure 3-17, PDF p. 74 to 75 (report p. 70 to 71)",
+  "quote": "only 31% of the manual wheelchair users, 24% of the power wheelchair users and 13% of the scooter users could reach 610 mm (24 in.) beyond the most lateral point of the WhMD.",
+  "groups": [
+   "MOB (study_participants): wheeled mobility device"
+  ],
+  "what": "changed",
+  "ref": "REF-00468"
+ },
+ {
+  "id": 4162,
+  "key": "a.trm",
+  "measure_or_provision": "Transfer Height: Height above the floor of a seat, bench, wall or platform onto which a person moves over from a wheelchair.",
+  "value": "495 to 549",
+  "unit": "mm",
+  "comparator": "between",
+  "role": "finding",
+  "setting": "seat to which a wheelchair or scooter user moves over, level with the average seat of each kind of device; the report calls this range likely to be more accommodating (the last word stands on the next page) than the American 430 to 485 mm",
+  "where": "4.3.2, PDF p. 89 to 90 (report p. 85 to 86)",
+  "quote": "If the goal is to accommodate the mean seat height for each of the WhMD user groups, a range of 495 mm – 549 mm (19.5 in. - 21.6 in.) is likely to be more",
+  "groups": [
+   "MOB (study_participants): wheeled mobility device"
+  ],
+  "what": "changed",
+  "ref": "REF-00468"
+ },
+ {
+  "id": 4250,
+  "measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+  "value": "there is no need to change that dimension",
+  "role": "claim",
+  "setting": "highest control within reach to the side with nothing in the way: the 1220 mm of the American standard, which the report would keep; the beginning of the sentence is extraction 4132",
+  "where": "4.3.6, PDF p. 105 (report p. 101)",
+  "quote": "power chair and scooter users in our sample. Thus, there is no need to change that dimension.",
+  "groups": [
+   "MOB (study_participants): wheeled mobility device"
+  ],
+  "what": "new",
+  "ref": "REF-00468"
+ },
+ {
+  "id": 4251,
+  "measure_or_provision": "room to come close in a wheelchair: That there is floor space before a bath, counter or machine, or inside a room, in which a wheelchair user comes close or turns; no size is given.",
+  "value": "requiring either side reach access to all targets within the scope of standards or limiting front reach to locations where knee clearance is provided beyond the plane on which the target is located",
+  "role": "claim",
+  "setting": "controls and other things on a wall: put forward for the makers of standards to consider",
+  "where": "4.3.6, PDF p. 105 (report p. 101)",
+  "quote": "Standards developers should consider requiring either side reach access to all targets within the scope of standards or limiting front reach to locations where knee clearance is provided beyond the plane on which the target is located.",
+  "groups": [
+   "MOB (study_participants): wheeled mobility device"
+  ],
+  "what": "new",
+  "ref": "REF-00468"
+ },
+ {
+  "id": 3325,
+  "measure_or_provision": "grab bar height: The height above the floor at which a support rail beside a toilet or urinal, or in a shower or bath, is fixed. Of an upright rail it is the height of the lower end, unless the row says otherwise; how far up such a rail reaches is not filed here.",
+  "value": "1.1 to 1.2",
+  "unit": "m",
+  "comparator": "between",
+  "role": "claim",
+  "setting": "upright grab rails beside a urinal; the annex does not say to which point of the rail the height is measured",
+  "where": "별표 1, 13.다.(2)(다), PDF p. 14",
+  "quote": "수직손잡이의 높이는 바닥면으로부터 1.1미터 이상 1.2미터 이하, 돌출폭은 벽면으로부터 0.25미터 내외로 하여야 하며,",
+  "english": "The upright grab rails shall be at least 1.1 m and at most 1.2 m above the floor, and stand out about 0.25 m from the wall,",
+  "groups": [
+   "MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+  ],
+  "what": "changed",
+  "ref": "REF-01031"
+ },
+ {
+  "id": 4213,
+  "key": "w.din",
+  "measure_or_provision": "reverberation time: Time for sound to decay 60 dB (RT60)",
+  "value": "1.2",
+  "unit": "s",
+  "comparator": "<=",
+  "role": "finding",
+  "setting": "lecture hall of 3520 m³, for speech and lectures: the longest mean reverberation time that the German standard DIN 18041 allows, as the study reports it. It is not a result of the study, which tested 350 and 500 ms and found speech in noise harder to understand already there. For teaching the standard is stricter, 900 ms (extraction 4214)",
+  "where": "Material und Methoden, PDF p. 1 (p. 327)",
+  "quote": "Beide Konditionen unterschritten die nach DIN 18041 [4] bei dem Raumvolumen geforderte maximale mittlere Nachhallzeit von 900 ms für Unterricht/Kommunikation bzw. 1,2 s für Sprache/Vortrag.",
+  "english": "Both conditions were below the maximum mean reverberation time of 900 ms for teaching/communication, or 1.2 s for speech/lecture, required by DIN 18041 [4] at this room volume.",
+  "groups": [
+   "DEAF (context): The limit of DIN 18041, quoted in a study of cochlear implant users; it was not tested on them"
+  ],
+  "what": "changed",
+  "ref": "REF-01194"
+ },
+ {
+  "id": 4214,
+  "key": "w.din9",
+  "measure_or_provision": "reverberation time: Time for sound to decay 60 dB (RT60)",
+  "value": "maximale mittlere Nachhallzeit von 900 ms für Unterricht/Kommunikation",
+  "role": "finding",
+  "setting": "lecture hall of 3520 m³, for teaching and communication: the longest mean reverberation time that the German standard DIN 18041 allows, as the study reports it. It is not a result of the study, which tested 350 and 500 ms and found speech in noise harder to understand already there.",
+  "where": "Material und Methoden, PDF p. 1 (p. 327)",
+  "quote": "Beide Konditionen unterschritten die nach DIN 18041 [4] bei dem Raumvolumen geforderte maximale mittlere Nachhallzeit von 900 ms für Unterricht/Kommunikation bzw. 1,2 s für Sprache/Vortrag.",
+  "english": "Both conditions were below the maximum mean reverberation time of 900 ms for teaching/communication, or 1.2 s for speech/lecture, required by DIN 18041 [4] at this room volume.",
+  "groups": [
+   "DEAF (context): The limit of DIN 18041, quoted in a study of cochlear implant users; it was not tested on them"
+  ],
+  "what": "changed",
+  "ref": "REF-01194"
+ },
+ {
+  "id": 4215,
+  "key": "w.snr",
+  "measure_or_provision": "signal-to-noise ratio: How far the level of speech or another wanted sound lies above the level of the noise around it.",
+  "value": "-3 to 0",
+  "unit": "dB",
+  "comparator": "between",
+  "role": "finding",
+  "setting": "a threshold measured in a test, not a level at which people understand well: how far speech must lie above steady noise of 65 dB for cochlear implant users to understand half of it. The source says 'about'. Averages of four groups (38 users in all), from no echo to an echo of 500 ms in a simulated empty lecture hall; single users needed more or less; hearing people, who were much younger, needed about 4.5 dB less",
+  "where": "Ergebnisse, PDF p. 2 (p. 328)",
+  "quote": "Die CI-Gruppen hatten mittlere SVS zwischen etwa -3 und 0 dB SNR.",
+  "english": "The CI groups had mean speech reception thresholds between about -3 and 0 dB SNR.",
+  "groups": [
+   "DEAF (study_participants): cochlear implants"
+  ],
+  "what": "changed",
+  "ref": "REF-01194"
+ },
+ {
+  "id": 4252,
+  "measure_or_provision": "reverberation time: Time for sound to decay 60 dB (RT60)",
+  "value": "selbst bei geringen Nachhallzeiten bereits ein störender Effekt auf das Sprachverstehen, der sich mit zunehmender Nachhallzeit weiter verstärkte",
+  "role": "finding",
+  "setting": "simulated empty lecture hall of 3520 m³ with an echo of 350 and 500 ms, against none; cochlear implant users and hearing people alike; no longer echo was tested",
+  "where": "Diskussion, PDF p. 2 (p. 328)",
+  "quote": "Für alle Probandengruppen zeigte sich selbst bei geringen Nachhallzeiten bereits ein störender Effekt auf das Sprachverstehen, der sich mit zunehmender Nachhallzeit weiter verstärkte.",
+  "english": "In all groups of participants, even at short reverberation times there was already a disturbing effect on speech understanding, which grew stronger still as the reverberation time increased.",
+  "groups": [
+   "DEAF (study_participants): cochlear implants"
+  ],
+  "what": "new",
+  "ref": "REF-01194"
+ },
+ {
+  "id": 4256,
+  "measure_or_provision": "signal-to-noise ratio: How far the level of speech or another wanted sound lies above the level of the noise around it.",
+  "value": "etwa 4,5 dB",
+  "role": "finding",
+  "setting": "how much more speech over steady noise of 65 dB the 38 cochlear implant users needed than 17 hearing people to understand half of it, at every amount of echo tested; the hearing people were much younger (mean 26.7 years against 49.9 to 64.6), so the difference may not be owed to hearing alone",
+  "where": "Ergebnisse, PDF p. 2 (p. 328)",
+  "quote": "Der Unterschied betrug etwa 4,5 dB.",
+  "english": "The difference was about 4.5 dB.",
+  "groups": [
+   "DEAF (study_participants): cochlear implants"
+  ],
+  "what": "new",
+  "ref": "REF-01194"
+ },
+ {
+  "id": 4253,
+  "measure_or_provision": "visual fire alarm: Strobe/flashing light fire alarm for deaf/HoH users",
+  "value": "hörbehinderte Personen hören ihn nicht",
+  "role": "claim",
+  "setting": "fire alarm that can only be heard; an example with which the brochure warns, not a report of something that happened",
+  "where": "Notrufe und Alarmierungen für alle, PDF p. 4",
+  "quote": "Unvorstellbar: Der Feueralarm schrillt – und hörbehinderte Personen hören ihn nicht.",
+  "english": "Unimaginable: the fire alarm shrills – and people with a hearing disability do not hear it.",
+  "groups": [
+   "DEAF (named_in_text): hörbehinderte Personen"
+  ],
+  "what": "new",
+  "ref": "REF-01195"
+ },
+ {
+  "id": 4254,
+  "measure_or_provision": "alarm in a lift: The device in a lift car with which a person who is stuck calls for help.",
+  "value": "verstehen die Anweisungen nicht, die vom Notdienst aus dem Lautsprecher kommen",
+  "role": "claim",
+  "setting": "lift that is stuck, with a loudspeaker as the only contact; an example with which the brochure warns, not a report of something that happened",
+  "where": "Notrufe und Alarmierungen für alle, PDF p. 4",
+  "quote": "Unvorstellbar: Der Feueralarm schrillt – und hörbehinderte Personen hören ihn nicht. Ein Aufzug bleibt stecken, und Menschen mit Hörbehinderung verstehen die Anweisungen nicht, die vom Notdienst aus dem Lautsprecher kommen.",
+  "english": "Unimaginable: the fire alarm shrills – and people with a hearing disability do not hear it. A lift gets stuck, and people with a hearing disability do not understand the instructions of the emergency service that come from the loudspeaker.",
+  "groups": [
+   "DEAF (named_in_text): hörbehinderte Personen"
+  ],
+  "what": "new",
+  "ref": "REF-01195"
+ }
+]

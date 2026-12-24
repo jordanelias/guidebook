@@ -1,0 +1,19 @@
+# Brief for the adjudicator of research run 13
+
+You wrote none of the run's rows. Decide each of the critic's points (`critic-report.md` in the session folder), and check the run yourself. Nothing is merged before you have done it (`.claude/commands/research-run.md`, step 7b). The owner decides doctrine; his rulings are in `governance/owner-rulings-guide.md`.
+
+**Where to work.** The scratch copy `/tmp/claude-0/s/928623963222/scratchpad/g.db` only (`. scratchpad/session_2026-12-24-research-run-13-topics-de/work/env.sh` sets GUIDEBOOK_DB_PATH, S and W). It equals the real database plus the recorded critic's pass. Never write `data/guidebook.db`, never emit a migration, commit or push. No code of the project is changed. Never type anyone's e-mail address.
+
+**How to correct.** Through `scripts/db.py` verbs where one exists. By hand only within `workplan/2026-12-23-research-routine/PLAN.md` section 4 (the content is right and no verb can write it; never a tier, a code, an author, title or figure not in something fetched), with `hand()` of `work/hand.py`, which logs each cell to `spot-repairs.jsonl`; its issue_key must have a line in `issues.jsonl` (`work/issue.py`; keys there already: setting-not-correctable, claim-text-not-correctable). Put all your corrections in one resumable script `work/qc_apply.py`, built on `Run` and `call` of `work/lib.py` (runs db.py in process, keeps what succeeded in `work/qc_ids.json`); `work/load_rows.py` and `work/quotes.py` show how rows are written and quotes found. A wrong row is withdrawn (`retire-extraction`) and written again when no verb corrects it. New or rewritten figures are left `preliminary`: another instance reads them after you. A sentence that crosses a page cannot be quoted whole (GAP-760, known).
+
+**What to decide.**
+1. Each point of the report: accepted, accepted in part, or disputed, with the reason, and what was done. Points on run 12's repairs included. On the merged height of support rails: judge by what would mislead a page that lists the rows under that name; names and definitions can be changed by `rename-term` (needs the source's own words) and `amend-term`, rows moved by withdrawing and writing again; splitting back a merged parameter only if you find it needed and possible.
+2. On the grade of REF-01194: is it for the owner? If the rulings settle it, say which and apply it; if not, choose the more cautious grade that can be undone, and draft the question as OD-182 (what the choice changes for a reader, options, your recommendation).
+3. Your own checks: draw at least 30 rows of this run over all three sources and read them against the texts (`/tmp/claude-0/s/928623963222/scratchpad/txt/`), every hand fix in `spot-repairs.jsonl`, translations you doubt, the connections, conflict and gaps, and what the sources say that no row holds.
+
+**What to hand back.**
+- `qc-report.md` in the session folder, like `scratchpad/session_2026-12-24-research-run-12-eu-de/qc-report.md`: verdict, a table of decisions by point with the finding numbers, your own findings, documents and questions left open.
+- `work/qc_dispositions.json`: {"<finding_id>": {"disposition": "REPAIRED|REJECTED|PROVISIONAL-DISPUTED", "reason": "..."}} for every finding of the pass whose verdict is SUSTAINED (REPAIRED where anything was changed for it; REJECTED where the critic is wrong).
+- `work/qc_rows.json`: the rows you wrote or changed, in the shape `work/export.py` `out()` gives (id, quote, english and so on), for the last reader.
+- The run of `qc_apply.py` with no failures.
+Final message: decisions by count, the gravest thing you corrected, anything only the owner can answer, in under 150 words. Plain language in every text a reader may see. You have about 15 minutes; leave out what does not matter to a reader of the guidebook.

@@ -1,0 +1,96 @@
+{
+ "checked": 19,
+ "faults": [
+  {
+   "id": 4252,
+   "key": "",
+   "field": "setting",
+   "problem": "The steady noise is left out. All thresholds of the study, the ones without echo included, were measured in noise of 65 dB; read alone, the row says that echo disturbs speech in a quiet hall, which was not tested.",
+   "correct": "simulated empty lecture hall of 3520 m³ with steady noise of 65 dB and an echo of 350 and 500 ms, against none; cochlear implant users and hearing people alike; no longer echo and no quiet hall was tested"
+  },
+  {
+   "id": 4133,
+   "key": "a.rsmall",
+   "field": "notes",
+   "problem": "The unproven sentence still stands at the head of the note ('no person of small stature was tested as such'); only the status was changed. The report does not say whether any was, and CONF-0007 now says so.",
+   "correct": "A remark of the authors; the report does not say whether anybody of small stature was among those tested."
+  },
+  {
+   "id": 4133,
+   "key": "a.rsmall",
+   "field": "setting",
+   "problem": "The value begins with 'this', and the setting does not say what it is: raising the limit. As it stands the row can be read as if the 1220 mm themselves were the limitation.",
+   "correct": "if the highest control within reach to the side were set higher than the 1220 mm of the American standard, as wheelchair and scooter users could reach; a remark of the authors, without a figure"
+  },
+  {
+   "id": 149,
+   "key": "",
+   "field": "setting",
+   "problem": "Cannot be read without the source: 'the row above it in Table 3' names no building. Extraction 148 already has the list in plain words.",
+   "correct": "main accessible route of every building other than homes, offices, hotels, serviced flats, hostels, schools below college, factories and warehouses, and workers' dormitories (for these see extraction 148); the Code says 'all other uses'"
+  },
+  {
+   "id": 4215,
+   "key": "w.snr",
+   "field": "setting",
+   "problem": "'How far speech must lie above steady noise' does not fit a value of -3: a minus means that the speech was quieter than the noise, and nothing says so.",
+   "correct": "a threshold measured in a test, not a level at which people understand well: how far speech lay above steady noise of 65 dB when cochlear implant users understood half of it; a minus means that the speech was quieter than the noise. The source says 'about'. Averages of four groups (38 users in all), from no echo to an echo of 500 ms in a simulated empty lecture hall; single users needed more or less; hearing people, who were much younger, needed about 4.5 dB less"
+  },
+  {
+   "id": 4086,
+   "key": "a.t360u",
+   "field": "setting",
+   "problem": "The report does not say that one of the 41 most likely had a trailer. It says that at least one powered wheelchair user needed much more room than the others, and that this was most likely the person with the trailer. As written the reader is not told that the largest need may be that one person's.",
+   "correct": "full turn in the open, no side blocked; largest need among 41 people with powered chairs or scooters in Winnipeg; the report says that at least one powered wheelchair user needed much more room than the others, most likely a person with a trailer on the wheelchair; the table on the next page (figure 3-13) gives 3622 mm, not 4200, as the largest value of these people"
+  },
+  {
+   "id": 4250,
+   "key": "",
+   "field": "setting",
+   "problem": "The quote begins with the end of the sentence of 4132; the words of the value are a new sentence ('Thus, ...'), not the end of that one.",
+   "correct": "highest control within reach to the side with nothing in the way: the 1220 mm of the American standard, which the report would keep; the quote begins with the end of the sentence held in extraction 4132"
+  },
+  {
+   "id": 4256,
+   "key": "",
+   "field": "setting",
+   "problem": "Unclear English: 'how much more speech over steady noise' reads as an amount of speech. Extraction 4216 of the same study has the clear form, 'how much louder speech had to be'.",
+   "correct": "how much louder speech had to be over steady noise of 65 dB for the 38 cochlear implant users than for 17 hearing people to understand half of it, at every amount of echo tested and with none; the hearing people were much younger (mean 26.7 years against 49.9 to 64.6), so the difference may not be owed to hearing alone"
+  },
+  {
+   "id": 4255,
+   "key": "",
+   "field": "groups",
+   "problem": "The basis is given as context, 'typically concerns'. The source names the group itself: section 5.5 is headed 'Urinals for Persons with Ambulant Mobility Impairment'. MOB is right.",
+   "correct": "MOB (named_in_text): Persons with Ambulant Mobility Impairment"
+  },
+  {
+   "id": 3702,
+   "key": "",
+   "field": "groups",
+   "problem": "Same as 4255; besides, 'an even step, a firm floor' has nothing to do with rails at a urinal. MOB is right.",
+   "correct": "MOB (named_in_text): Persons with Ambulant Mobility Impairment"
+  },
+  {
+   "id": "GAP-954",
+   "key": "",
+   "field": "notes",
+   "problem": "'The study gives no figure for 350 ms' is wrong: its figure 2 (PDF p. 2) plots the results of every group at 80 % absorption, which is 350 ms. Only the text gives no number.",
+   "correct": "The text of the study gives no number for 350 ms; its figure 2 shows the results there, for every group between those without echo and those at 500 ms. The text says in words that speech was already harder to understand at the short echoes tested (350 and 500 ms), for implant users and hearing people about alike."
+  },
+  {
+   "id": "GAP-957",
+   "key": "",
+   "field": "notes",
+   "problem": "'All rows on reverberation time that name a need are filed so' is not true: extraction 1551 (REF-01060), a live row of the same parameter, is filed under A-NOSIGHT.",
+   "correct": "All rows on reverberation time that name a need are filed so, in earlier runs too, except extraction 1551, which is filed under A-NOSIGHT."
+  },
+  {
+   "id": "CON-0060",
+   "key": "",
+   "field": "notes",
+   "problem": "Unclear English, as in 4256: '2 to 3 dB more speech over the noise'. The facts are right.",
+   "correct": "Echo and noise add up for people with cochlear implants. With an echo of half a second speech had to be 2 to 3 dB louder over the noise than with no echo for them to understand half of it, about the same worsening as for hearing people; but with every amount of echo, and with none, speech had to be about 4.5 dB louder for them than for the hearing people, who were also much younger. A limit for noise and a limit for echo cannot be judged apart."
+  }
+ ]
+}

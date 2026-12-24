@@ -22,10 +22,24 @@
   },
   {
     "started": "2026-12-24T23:29:54",
+    "role": "other",
+    "bytes": 2171226,
+    "agent_id_prefix": "a36966ca",
+    "file": "2026-12-24T23-29-54_other_a36966ca.jsonl"
+  },
+  {
+    "started": "2026-12-24T23:29:54",
     "role": "antagonist",
     "bytes": 1005891,
     "agent_id_prefix": "a40fc774",
     "file": "2026-12-24T23-29-54_antagonist_a40fc774.jsonl"
+  },
+  {
+    "started": "2026-12-24T23:29:54",
+    "role": "other",
+    "bytes": 1089122,
+    "agent_id_prefix": "aa5c2a95",
+    "file": "2026-12-24T23-29-54_other_aa5c2a95.jsonl"
   },
   {
     "started": "2026-12-24T23:29:54",

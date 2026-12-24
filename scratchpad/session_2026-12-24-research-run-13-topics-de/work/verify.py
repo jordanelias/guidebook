@@ -1,4 +1,4 @@
-"""Marks what the second readers checked: parts 1 to 5 every row, parts 6 and 7 every row that changed after that; what 6 and 7 asked for was taken word for word (fix3.py). Figures as verified, English as reviewed. Statements about a provision stay preliminary: the tool cannot mark them. Resumable: verify_ids.json."""
+"""Run once, after the four second readers had read every row and every row changed for them (parts 1 to 4) and their corrections were taken word for word, except where a sentence crosses a page. Figures are marked verified, English as reviewed. It does not itself look at the readers' files. Statements about a provision stay preliminary: the tool cannot mark them. Resumable: verify_ids.json."""
 import sqlite3
 from lib import *
 c = sqlite3.connect(f"file:{os.environ['GUIDEBOOK_DB_PATH']}?mode=ro", uri=True); r = Run("verify_ids")

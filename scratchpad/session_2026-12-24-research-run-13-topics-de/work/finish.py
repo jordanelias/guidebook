@@ -2,11 +2,11 @@
 from lib import *
 r = Run("finish_ids")
 if sys.argv[1] == "gaps":
-    for g, why in {940: "The gaps were filed as distinct from the others.", 942: "A trial call of the quality control; the finding was disposed with the real path.", 943: "The link was withdrawn and written again on the right ground.", 944: "A note was added to the gap instead.", 945: "The English of the row that took its place was reviewed."}.items():
+    for g, why in {958: "The path of the transcript was empty; the call was made again with the right one.", 959: "The numeral was written once in the right column.", 961: "The form was written first and the name then taken from it."}.items():
         r(f"close{g}", "close-gap", "--gap-id", f"GAP-{g}", "--status", "CLOSED-FIXED", "--resolution-kind", "reason", "--resolution-ref", "A right refusal. " + why)
-    for g, o in ((938, 946), (941, 947), (950, 734)): r(f"close{g}", "close-gap", "--gap-id", f"GAP-{g}", "--status", "CLOSED-DUPLICATE", "--resolution-kind", "duplicate", "--resolution-ref", f"GAP-{o}")
+    r("close960", "close-gap", "--gap-id", "GAP-960", "--status", "CLOSED-DUPLICATE", "--resolution-kind", "duplicate", "--resolution-ref", "GAP-964")
 else:
     for f, d in json.load(open(W + "/qc_dispositions.json")).items():
         r("d" + f, "dispose-adversarial-finding", "--finding-id", f, "--disposition", d["disposition"], *(["--ref", sys.argv[2]] if d["disposition"] == "REPAIRED" else []), "--reason", d["reason"])
-    r("close", "close-adversarial-pass", "--pass-id", 36)
+    r("close", "close-adversarial-pass", "--pass-id", 37)
 r.end()

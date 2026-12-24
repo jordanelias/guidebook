@@ -1,0 +1,24 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-24-research-run-13-topics-de",
+ "artifact": "sessions/session_2026-12-24-research-run-13-topics-de.md",
+ "doctrine_sha": "f6d6e7b",
+ "rules_in_scope": ["adherence-logging-and-attestation"],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-24-research-run-13-topics-de.md",
+   "reason": "The record covers one research run on two topics in German: eleven web searches and one index search, each planned before it was fired, three sources read whole and judged, two of them newly admitted, every figure and translation read by another instance, one independent critic (adversarial pass 37), and an adjudication by an instance that wrote none of the first rows, with every decision recorded."
+  }
+ },
+ "deviations": [
+  {"rule": "adherence-logging-and-attestation", "reason": "Three rows were marked as checked although a correction asked for by their reader had not been made; they were corrected, read again and marked anew."},
+  {"rule": "adherence-logging-and-attestation", "reason": "An unreviewed conference study was first graded tier 1, and a relation made it say that a German limit for echo is too lax; it is held as grey, tier 3, pending OD-182, and the relation is withdrawn."},
+  {"rule": "adherence-logging-and-attestation", "reason": "Cells that no verb reaches were changed by hand on the scratch copy, one logged line per cell, and reached the database by migration."},
+  {"rule": "adherence-logging-and-attestation", "reason": "All searches used one general web engine and were judged from titles; the unread leads of both topics were not settled before searching."},
+  {"rule": "adherence-logging-and-attestation", "reason": "The repairs were read by another instance but not by a second critic."}
+ ],
+ "bias_direction": "Most rows come from one American study of people in wheelchairs and on scooters, with many powered chairs; people who walk with difficulty were not in it. The two German sources concern people who hear with implants, not Deaf people who sign.",
+ "independent_reviewer_counterclaim": "The strongest objection is that rows were marked as checked by a step that does not read what the readers answered, and that a pilot study stood as the strongest kind of evidence.",
+ "verdict": "DEVIATION-LOGGED"
+}
