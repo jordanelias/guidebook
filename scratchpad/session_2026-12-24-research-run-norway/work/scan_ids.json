@@ -1,0 +1,81 @@
+{
+"pm REF-01156 MOB": {
+"match_id": "session_2026-12-24-resea-REF-01156-MOB",
+"dry_run": false
+},
+"pm REF-01155 DEAF": {
+"match_id": "session_2026-12-24-resea-REF-01155-DEAF",
+"dry_run": false
+},
+"REF-01156.1": {
+"scan_id": 189,
+"ref_id": "REF-01156",
+"catalogue_version": 89,
+"file": "session_2026-12-24-research-run-norway/00950201a9d5d0aa-full-text.txt",
+"pages_read": 8,
+"pages_total": 8,
+"text_scope": "full",
+"dry_run": false,
+"clause_ids": [
+1200,
+1201,
+1202,
+1203,
+1204,
+1205,
+1206,
+1207
+]
+},
+"REF-01155.1": {
+"scan_id": 190,
+"ref_id": "REF-01155",
+"catalogue_version": 89,
+"file": "session_2026-12-24-research-run-norway/70c7d9400c74757e-full-text.txt",
+"pages_read": 4,
+"pages_total": 4,
+"text_scope": "full",
+"dry_run": false,
+"clause_ids": [
+1208,
+1209,
+1210,
+1211
+]
+},
+"REF-01105.1": {
+"scan_id": 191,
+"ref_id": "REF-01105",
+"catalogue_version": 89,
+"file": "session_2026-12-16-research-run-3-lrv-contrast/857495d89c2c4c1a-full-text.txt",
+"pages_read": 23,
+"pages_total": 23,
+"text_scope": "full",
+"dry_run": false,
+"clause_ids": [
+1212,
+1213,
+1214,
+1215,
+1216,
+1217,
+1218,
+1219,
+1220,
+1221,
+1222,
+1223,
+1224,
+1225,
+1226,
+1227,
+1228,
+1229,
+1230,
+1231,
+1232,
+1233,
+1234
+]
+}
+}

@@ -1,0 +1,7672 @@
+{
+"c.glass": {
+"extraction_id": 1630,
+"ref_id": "REF-01155",
+"parameter_id": null,
+"provision_term_id": "TERM-296",
+"lens": [
+{
+"link_id": 5157,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 5158,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 5159,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Må redusere bruken av glassvegger/vinduer",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.glass.tr": {
+"translation_id": 1645,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.panel": {
+"extraction_id": 1631,
+"ref_id": "REF-01155",
+"parameter_id": null,
+"provision_term_id": "TERM-297",
+"lens": [
+{
+"link_id": 5160,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 5161,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 5162,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Panelgardin eller en stiv panelvegg",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.panel.tr": {
+"translation_id": 1646,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.paneldark": {
+"extraction_id": 1632,
+"ref_id": "REF-01155",
+"parameter_id": null,
+"provision_term_id": "TERM-298",
+"lens": [
+{
+"link_id": 5163,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 5164,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 5165,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "mørk ensfarget bakgrunn. Ikke hvit eller andre lyse farger",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.paneldark.tr": {
+"translation_id": 1647,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.absorb": {
+"extraction_id": 1633,
+"ref_id": "REF-01155",
+"parameter_id": null,
+"provision_term_id": "TERM-049",
+"lens": [
+{
+"link_id": 5166,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 5167,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 5168,
+"lens": "icf_code",
+"code": "d310"
+},
+{
+"link_id": 5169,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Det akustiske må ivaretas av et lyddempende material",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.absorb.tr": {
+"translation_id": 1648,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.reverb": {
+"extraction_id": 1634,
+"ref_id": "REF-01155",
+"parameter_id": 7,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5170,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 5171,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 5172,
+"lens": "icf_code",
+"code": "d310"
+},
+{
+"link_id": 5173,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "bokhyller og gardiner minsker etterklangen i rommet",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.reverb.tr": {
+"translation_id": 1649,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.nopattern": {
+"extraction_id": 1635,
+"ref_id": "REF-01155",
+"parameter_id": null,
+"provision_term_id": "TERM-153",
+"lens": [
+{
+"link_id": 5174,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 5175,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 5176,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "må ikke ha mønster eller trespiler",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.nopattern.tr": {
+"translation_id": 1650,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.plain": {
+"extraction_id": 1636,
+"ref_id": "REF-01155",
+"parameter_id": null,
+"provision_term_id": "TERM-298",
+"lens": [
+{
+"link_id": 5177,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 5178,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 5179,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Ensfarget rolig bakgrunn i passe mørk farge, trengs for å snakke tegnspråk",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c.plain.tr": {
+"translation_id": 1651,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.floor": {
+"extraction_id": 1637,
+"ref_id": "REF-01155",
+"parameter_id": null,
+"provision_term_id": "TERM-153",
+"lens": [
+{
+"link_id": 5180,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 5181,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 5182,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "ikke ha mønster, rene flater",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c.floor.tr": {
+"translation_id": 1652,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.chairlegs": {
+"extraction_id": 1638,
+"ref_id": "REF-01155",
+"parameter_id": null,
+"provision_term_id": "TERM-299",
+"lens": [
+{
+"link_id": 5183,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 5184,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5185,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "loddrette ben, ikke ben som spriker ut",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.chairlegs.tr": {
+"translation_id": 1653,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.caps": {
+"extraction_id": 1639,
+"ref_id": "REF-01155",
+"parameter_id": null,
+"provision_term_id": "TERM-300",
+"lens": [
+{
+"link_id": 5186,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 5187,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 5188,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "gummiknotter/tennisballer på stolben",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.caps.tr": {
+"translation_id": 1654,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.interp": {
+"extraction_id": 1640,
+"ref_id": "REF-01155",
+"parameter_id": null,
+"provision_term_id": "TERM-305",
+"lens": [
+{
+"link_id": 5189,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 5190,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 5191,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Viktig at det tenkes igjennom plassering av tolker",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.interp.tr": {
+"translation_id": 1655,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.overview": {
+"extraction_id": 1641,
+"ref_id": "REF-01155",
+"parameter_id": null,
+"provision_term_id": "TERM-301",
+"lens": [
+{
+"link_id": 5192,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 5193,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 5194,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "best mulig oversikt visuelt",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.overview.tr": {
+"translation_id": 1656,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.ear": {
+"extraction_id": 1642,
+"ref_id": "REF-01155",
+"parameter_id": null,
+"provision_term_id": "TERM-150",
+"lens": [
+{
+"link_id": 5195,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 5196,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 5197,
+"lens": "icf_code",
+"code": "d310"
+},
+{
+"link_id": 5198,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Det beste øret bør være plassert mot lydkilden",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.ear.tr": {
+"translation_id": 1657,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.face": {
+"extraction_id": 1643,
+"ref_id": "REF-01155",
+"parameter_id": null,
+"provision_term_id": "TERM-302",
+"lens": [
+{
+"link_id": 5199,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 5200,
+"lens": "icf_code",
+"code": "d310"
+},
+{
+"link_id": 5201,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Munnen skal være synlig og ansiktet skal være godt belyst",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.face.tr": {
+"translation_id": 1658,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.horseshoe": {
+"extraction_id": 1644,
+"ref_id": "REF-01155",
+"parameter_id": null,
+"provision_term_id": "TERM-303",
+"lens": [
+{
+"link_id": 5202,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 5203,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 5204,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+},
+{
+"link_id": 5205,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"DEAF",
+"MS",
+"PAIN"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "best å sitte i hestesko form, da kan alle se hverandre og snakke tegnspråk uanstrengt",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.horseshoe.tr": {
+"translation_id": 1659,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.stage": {
+"extraction_id": 1645,
+"ref_id": "REF-01155",
+"parameter_id": null,
+"provision_term_id": "TERM-304",
+"lens": [
+{
+"link_id": 5206,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 5207,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 5208,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "En scene når møteansvarlige/ foredragsholdere skal snakke må være tilgjengelig",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.stage.tr": {
+"translation_id": 1660,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.stagelight": {
+"extraction_id": 1646,
+"ref_id": "REF-01155",
+"parameter_id": null,
+"provision_term_id": "TERM-302",
+"lens": [
+{
+"link_id": 5209,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 5210,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 5211,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Eget og et godt lys til messeveggen og scenen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c.stagelight.tr": {
+"translation_id": 1661,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.roundtable": {
+"extraction_id": 1647,
+"ref_id": "REF-01155",
+"parameter_id": null,
+"provision_term_id": "TERM-306",
+"lens": [
+{
+"link_id": 5212,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 5213,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 5214,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Det aller beste er å sitte ved runde bord",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.roundtable.tr": {
+"translation_id": 1662,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.tablelight": {
+"extraction_id": 1648,
+"ref_id": "REF-01155",
+"parameter_id": null,
+"provision_term_id": "TERM-159",
+"lens": [
+{
+"link_id": 5215,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 5216,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 5217,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "godt belyst, aller helst kunne dimmes",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.tablelight.tr": {
+"translation_id": 1663,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.alarm": {
+"extraction_id": 1649,
+"ref_id": "REF-01155",
+"parameter_id": null,
+"provision_term_id": "TERM-013",
+"lens": [
+{
+"link_id": 5218,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 5219,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 5220,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Visuell og vibrering varsling som blinklysanlegg",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.alarm.tr": {
+"translation_id": 1664,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.vibrate": {
+"extraction_id": 1650,
+"ref_id": "REF-01155",
+"parameter_id": null,
+"provision_term_id": "TERM-026",
+"lens": [
+{
+"link_id": 5221,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 5222,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 5223,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+},
+{
+"link_id": 5224,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"DEAF",
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Visuell og vibrering varsling",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.vibrate.tr": {
+"translation_id": 1665,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.loop": {
+"extraction_id": 1651,
+"ref_id": "REF-01155",
+"parameter_id": null,
+"provision_term_id": "TERM-006",
+"lens": [
+{
+"link_id": 5225,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 5226,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 5227,
+"lens": "icf_code",
+"code": "d310"
+},
+{
+"link_id": 5228,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+},
+{
+"link_id": 5229,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Offentlige lokaler kan ha felles teleslynge",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.loop.tr": {
+"translation_id": 1666,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.loopneeds": {
+"extraction_id": 1652,
+"ref_id": "REF-01155",
+"parameter_id": null,
+"provision_term_id": "TERM-006",
+"lens": [
+{
+"link_id": 5230,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 5231,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 5232,
+"lens": "icf_code",
+"code": "d310"
+},
+{
+"link_id": 5233,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+},
+{
+"link_id": 5234,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "må vedkommende ha telespoleprogram i høreapparatet, eller annen slyngemottaker",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c.loopneeds.tr": {
+"translation_id": 1667,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.pillow": {
+"extraction_id": 1653,
+"ref_id": "REF-01155",
+"parameter_id": null,
+"provision_term_id": "TERM-026",
+"lens": [
+{
+"link_id": 5235,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 5236,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 5237,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+},
+{
+"link_id": 5238,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"DEAF",
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Vekkerklokke til å ha under puten",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c.pillow.tr": {
+"translation_id": 1668,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.stageinterp": {
+"extraction_id": 1654,
+"ref_id": "REF-01155",
+"parameter_id": null,
+"provision_term_id": "TERM-305",
+"lens": [
+{
+"link_id": 5239,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 5240,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 5241,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "på scenen, på samme siden som den døve personen sitter, og at tolken er i synsfeltet",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c.stageinterp.tr": {
+"translation_id": 1669,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"a.heavydoor": {
+"extraction_id": 1655,
+"ref_id": "REF-01105",
+"parameter_id": 6,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5242,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5243,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5244,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"LMB",
+"MS",
+"PAIN"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "the doors are very heavy",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+192
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.widefire": {
+"extraction_id": 1656,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-310",
+"lens": [
+{
+"link_id": 5245,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5246,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5247,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"LMB",
+"MS",
+"PAIN"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "sometimes too heavy for occupants to open",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+193
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.widedoor": {
+"extraction_id": 1657,
+"ref_id": "REF-01105",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5248,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5249,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5250,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5251,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "he appreciated the beneﬁt of wider doorways for his visual and physical impairments",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.doorfine": {
+"extraction_id": 1658,
+"ref_id": "REF-01105",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5252,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5253,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5254,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "they are ﬁne, they are adequate",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.sliding": {
+"extraction_id": 1659,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-250",
+"lens": [
+{
+"link_id": 5255,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5256,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5257,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "sliding doors, carports and higher switches",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.doorplan": {
+"extraction_id": 1660,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-250",
+"lens": [
+{
+"link_id": 5258,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5259,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5260,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5261,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "internal doors should be of a sliding nature or opening into the room",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.displayheat": {
+"extraction_id": 1661,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-311",
+"lens": [
+{
+"link_id": 5262,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5263,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5264,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "I can’t see it to read it",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+194
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.helpmeter": {
+"extraction_id": 1662,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-323",
+"lens": [
+{
+"link_id": 5265,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5266,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5267,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5268,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"LMB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "They are all down in corners. Awkward",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+195
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.askfamily": {
+"extraction_id": 1663,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-311",
+"lens": [
+{
+"link_id": 5269,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5270,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5271,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "asking sighted family members to input information into meters for them",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+196
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.crit16": {
+"extraction_id": 1664,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-311",
+"lens": [
+{
+"link_id": 5272,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5273,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5274,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Criteria 14 and 16 make need to be revised to take digital controls alongside ventilation into consideration",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a.onelevel": {
+"extraction_id": 1665,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-140",
+"lens": [
+{
+"link_id": 5275,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5276,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5277,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5278,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "satisﬁed with a simple design excluding steps in his home",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.singlestorey": {
+"extraction_id": 1666,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-140",
+"lens": [
+{
+"link_id": 5279,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5280,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5281,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5282,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "chose a single storey house",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.nosteps": {
+"extraction_id": 1667,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-140",
+"lens": [
+{
+"link_id": 5283,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5284,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5285,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5286,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "simple design, level access and no steps",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a.simple": {
+"extraction_id": 1668,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-232",
+"lens": [
+{
+"link_id": 5287,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5288,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5289,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5290,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "recommended simple layouts in the homes of visually impaired people",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.avoidstairs": {
+"extraction_id": 1669,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-198",
+"lens": [
+{
+"link_id": 5291,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5292,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5293,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5294,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "tried to avoid stairs as much as possible",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+197
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.noramp": {
+"extraction_id": 1670,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-140",
+"lens": [
+{
+"link_id": 5295,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5296,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5297,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "on a ﬂat site eliminating the need for a ramp",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"a.space": {
+"extraction_id": 1671,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-142",
+"lens": [
+{
+"link_id": 5298,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5299,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5300,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "extra space needed to house his belongings, for example, his quadrant, computer, Braille machine and guide dogs",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.poorspace": {
+"extraction_id": 1672,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-142",
+"lens": [
+{
+"link_id": 5301,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5302,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5303,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "no allowance for the equipment or technology used by some visually impaired occupants",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+198
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.showerwide": {
+"extraction_id": 1673,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-009",
+"lens": [
+{
+"link_id": 5304,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5305,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 5306,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5307,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "the extra shower room that accommodated his wheelchair could also be used by other able-bodied members of his family",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.switches": {
+"extraction_id": 1674,
+"ref_id": "REF-01105",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5308,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5309,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5310,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5311,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"LMB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "you are…kind of…not feeling around the walls to ﬁnd out where they are",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.switchfan": {
+"extraction_id": 1675,
+"ref_id": "REF-01105",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5312,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5313,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5314,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "felt that the switch for his bathroom fan was too high",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+199
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.tonal": {
+"extraction_id": 1676,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 5315,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5316,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5317,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "recommendations for switch or socket height and tonal contrast on controls",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.carport": {
+"extraction_id": 1677,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-312",
+"lens": [
+{
+"link_id": 5318,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5319,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5320,
+"lens": "needs_code",
+"code": "A-TIME"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "you haven’t to rush to get into your car if it is raining",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.garden": {
+"extraction_id": 1678,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-313",
+"lens": [
+{
+"link_id": 5321,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5322,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5323,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5324,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "not having direct access to the rear garden from their house",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+200
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.gardensafe": {
+"extraction_id": 1679,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-313",
+"lens": [
+{
+"link_id": 5325,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5326,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5327,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5328,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "you have more control over your back garden and what’s about and where you are putting your feet",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.rearramp": {
+"extraction_id": 1680,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-089",
+"lens": [
+{
+"link_id": 5329,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5330,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5331,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "unable to open it fully due to an access ramp that was built to minimum access standards",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+201
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.rampmin": {
+"extraction_id": 1681,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-089",
+"lens": [
+{
+"link_id": 5332,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5333,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5334,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "ramps that can be built to minimum standards that are inadequate for individual participants’ needs",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+202
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.guestroom": {
+"extraction_id": 1682,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-234",
+"lens": [
+{
+"link_id": 5335,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5336,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5337,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "I would like to have two rooms… having family to come round and see me, if you were ill",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.ensuite": {
+"extraction_id": 1683,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-314",
+"lens": [
+{
+"link_id": 5338,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5339,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 5340,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5341,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "his main bedroom was a large distance away from his shower room",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+203
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.showersmall": {
+"extraction_id": 1684,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-142",
+"lens": [
+{
+"link_id": 5342,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5343,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 5344,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "the shower was too small to accommodate his carers when he needed aid",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+204
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a.showermin": {
+"extraction_id": 1685,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-142",
+"lens": [
+{
+"link_id": 5345,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5346,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 5347,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "some shower room spaces were described as too small to facilitate carers, indicating that minimum standards are still not good enough",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+205
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"a.vent": {
+"extraction_id": 1686,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-315",
+"lens": [
+{
+"link_id": 5348,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5349,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 5350,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "led to internal condensation despite the use of an extractor fan",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+206
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.ventcrit": {
+"extraction_id": 1687,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-315",
+"lens": [
+{
+"link_id": 5351,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5352,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 5353,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "it does not include ventilation which in this study was sometimes found to be inadequate",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+207
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.worktop": {
+"extraction_id": 1688,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-265",
+"lens": [
+{
+"link_id": 5354,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5355,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5356,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Participant L3 did not use that facility",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.window": {
+"extraction_id": 1689,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-316",
+"lens": [
+{
+"link_id": 5357,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5358,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5359,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "you can’t do it",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+208
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.lowwin": {
+"extraction_id": 1690,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-316",
+"lens": [
+{
+"link_id": 5360,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5361,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5362,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "kitchen design and lower windows are not useful for someone with visual impairment",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+209
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.tallrail": {
+"extraction_id": 1691,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-008",
+"lens": [
+{
+"link_id": 5363,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5364,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5365,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "the standard rails that they have, are terribly low",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+210
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.lightvaries": {
+"extraction_id": 1692,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-213",
+"lens": [
+{
+"link_id": 5366,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5367,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5368,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "lighting needs varied between individuals",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.dislikes": {
+"extraction_id": 1693,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-213",
+"lens": [
+{
+"link_id": 5369,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5370,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5371,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BLIND",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "I don’t like the light. I don’t put that light on",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.glare": {
+"extraction_id": 1694,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-195",
+"lens": [
+{
+"link_id": 5372,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5373,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5374,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BLIND",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "used blinds to prevent glare",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.daylight": {
+"extraction_id": 1695,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-161",
+"lens": [
+{
+"link_id": 5375,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5376,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5377,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Not to bring in enough natural light",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+211
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.autolight": {
+"extraction_id": 1696,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-269",
+"lens": [
+{
+"link_id": 5378,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5379,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5380,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5381,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "something…like…that comes on as you move through the area",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.dimmer": {
+"extraction_id": 1697,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-159",
+"lens": [
+{
+"link_id": 5382,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5383,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5384,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "He rarely used dimmer switches",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.bulbs": {
+"extraction_id": 1698,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-317",
+"lens": [
+{
+"link_id": 5385,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5386,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5387,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "It’s such a huge, huge problem. I worry about it every day",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+212
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.bulbs5": {
+"extraction_id": 1699,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-317",
+"lens": [
+{
+"link_id": 5388,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5389,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5390,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "her light bulbs were not bright enough for her needs",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+213
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.fluowant": {
+"extraction_id": 1700,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-228",
+"lens": [
+{
+"link_id": 5391,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5392,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5393,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "wanted ﬂorescent lighting in her kitchen",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.fluounhappy": {
+"extraction_id": 1701,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-228",
+"lens": [
+{
+"link_id": 5394,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5395,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5396,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "partially sighted occupants are unhappy with energy efﬁcient and ﬂorescent lighting in their homes",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+214
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.bright": {
+"extraction_id": 1702,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-213",
+"lens": [
+{
+"link_id": 5397,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5398,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5399,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "it is necessary to ensure that replacement lighting is sufﬁciently bright",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a.adjust": {
+"extraction_id": 1703,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-159",
+"lens": [
+{
+"link_id": 5400,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5401,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5402,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "adjustable lighting needs to be considered in current guidelines",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.extracare": {
+"extraction_id": 1704,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-213",
+"lens": [
+{
+"link_id": 5403,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5404,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5405,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "illuminance could improve in lounges and bedrooms",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"a.storage": {
+"extraction_id": 1705,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-158",
+"lens": [
+{
+"link_id": 5406,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5407,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5408,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5409,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "provision of adequate storage is beneﬁcial",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.cord": {
+"extraction_id": 1706,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-318",
+"lens": [
+{
+"link_id": 5410,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5411,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5412,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "most had pull cord care-line systems installed at home to alert help in emergencies",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.cordshort": {
+"extraction_id": 1707,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-318",
+"lens": [
+{
+"link_id": 5413,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5414,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5415,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "shortened the cords to keep them out of his grandchildren’s’ reach",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.consult": {
+"extraction_id": 1708,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-322",
+"lens": [
+{
+"link_id": 5416,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5417,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5418,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "the architect he doesn’t know our lives really",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.radiators": {
+"extraction_id": 1709,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-319",
+"lens": [
+{
+"link_id": 5419,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5420,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5421,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5422,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "radiators acted as obstacles in his previous home",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+215
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.mindmap": {
+"extraction_id": 1710,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-152",
+"lens": [
+{
+"link_id": 5423,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5424,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5425,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5426,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "a mind map of their home",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.feelwall": {
+"extraction_id": 1711,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-217",
+"lens": [
+{
+"link_id": 5427,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5428,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5429,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5430,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEAFBLIND",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "I just walk across until I feel another corner of the wall",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.winhandle": {
+"extraction_id": 1712,
+"ref_id": "REF-01105",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5431,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5432,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5433,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "If they were at the top I couldn’t reach them at all",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+216
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a.swingfire": {
+"extraction_id": 1713,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-310",
+"lens": [
+{
+"link_id": 5434,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5435,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5436,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "used ﬁre doors as these were the only wide-swing doors available",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.contrast": {
+"extraction_id": 1714,
+"ref_id": "REF-01105",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5437,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5438,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5439,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5440,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "colour contrast around steps and light switches were important for partially sighted people",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.sticker": {
+"extraction_id": 1715,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-320",
+"lens": [
+{
+"link_id": 5441,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5442,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5443,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"DEAFBLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "on my oven I would use…wee markers, wee bump-ons",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.smoke": {
+"extraction_id": 1716,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-321",
+"lens": [
+{
+"link_id": 5444,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5445,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5446,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "participants viewed lower level smoke alarms as beneﬁcial",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.battery": {
+"extraction_id": 1717,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-321",
+"lens": [
+{
+"link_id": 5447,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5448,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5449,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "lacked a pull down system to retrieve dead batteries from his smoke alarm",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+217
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.view": {
+"extraction_id": 1718,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-229",
+"lens": [
+{
+"link_id": 5450,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5451,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5452,
+"lens": "needs_code",
+"code": "A-CALM"
+}
+],
+"identities_proposed": [
+"AUT",
+"BLIND",
+"MH",
+"NDV"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "important for partially sighted people with less mobility",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.oppress": {
+"extraction_id": 1719,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-161",
+"lens": [
+{
+"link_id": 5453,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5454,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5455,
+"lens": "needs_code",
+"code": "A-CALM"
+}
+],
+"identities_proposed": [
+"AUT",
+"BLIND",
+"MH",
+"NDV"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "A paucity of windows is oppressive for occupants",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+218
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.physicalfocus": {
+"extraction_id": 1720,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-068",
+"lens": [
+{
+"link_id": 5456,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5457,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5458,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "LTHS focus more on the needs of those with physical impairment than the requirements of people with sensory impairment",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+219
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.parked": {
+"extraction_id": 1721,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-237",
+"lens": [
+{
+"link_id": 5459,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5460,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5461,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5462,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "her dog had to walk onto the road due to parked cars on the footpath",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+220
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.turn16": {
+"extraction_id": 1722,
+"ref_id": "REF-01156",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5463,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5464,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5465,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1.6",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [
+221
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.turn16.tr": {
+"translation_id": 1670,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.areal": {
+"extraction_id": 1723,
+"ref_id": "REF-01156",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5466,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5467,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5468,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "tilstrekkelig for bruk av manuell og elektrisk rullestol",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b.areal.tr": {
+"translation_id": 1671,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.proj85": {
+"extraction_id": 1724,
+"ref_id": "REF-01156",
+"parameter_id": 55,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5469,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5470,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5471,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "0.85",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [
+222
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.proj85.tr": {
+"translation_id": 1672,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.seat": {
+"extraction_id": 1725,
+"ref_id": "REF-01156",
+"parameter_id": 54,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5472,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5473,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5474,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "0.48 to 0.50",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.seat.tr": {
+"translation_id": 1673,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.armheight": {
+"extraction_id": 1726,
+"ref_id": "REF-01156",
+"parameter_id": 87,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5475,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5476,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5477,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "0.8",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.armheight.tr": {
+"translation_id": 1674,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.armboth": {
+"extraction_id": 1727,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-008",
+"lens": [
+{
+"link_id": 5478,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5479,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5480,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Armstøtter på begge sider, montert i bakvegg",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.armboth.tr": {
+"translation_id": 1675,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.paper": {
+"extraction_id": 1728,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-309",
+"lens": [
+{
+"link_id": 5481,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5482,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5483,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Toalettpapir på støttene",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.paper.tr": {
+"translation_id": 1676,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.sidespace": {
+"extraction_id": 1729,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-142",
+"lens": [
+{
+"link_id": 5484,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5485,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5486,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Fri plass foran og på begge sider av toalettet til rullestol",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.sidespace.tr": {
+"translation_id": 1677,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.operate": {
+"extraction_id": 1730,
+"ref_id": "REF-01156",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5487,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5488,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5489,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "0.9 to 1.1",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.operate.tr": {
+"translation_id": 1678,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.flush": {
+"extraction_id": 1731,
+"ref_id": "REF-01156",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5490,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5491,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5492,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "0.9 to 1.1",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b.flush.tr": {
+"translation_id": 1679,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.corner": {
+"extraction_id": 1732,
+"ref_id": "REF-01156",
+"parameter_id": 89,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5493,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5494,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5495,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "0.5",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.corner.tr": {
+"translation_id": 1680,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.swingout": {
+"extraction_id": 1733,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-130",
+"lens": [
+{
+"link_id": 5496,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5497,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5498,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "plassert utenfor dørens slagradius",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.swingout.tr": {
+"translation_id": 1681,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.showerw": {
+"extraction_id": 1734,
+"ref_id": "REF-01156",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5499,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5500,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 5501,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5502,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1.5",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.showerw.tr": {
+"translation_id": 1682,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.showerd": {
+"extraction_id": 1735,
+"ref_id": "REF-01156",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5503,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5504,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 5505,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5506,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1.8",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [
+223
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b.showerd.tr": {
+"translation_id": 1683,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.slip": {
+"extraction_id": 1736,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-263",
+"lens": [
+{
+"link_id": 5507,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5508,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 5509,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "sklisikker",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.slip.tr": {
+"translation_id": 1684,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.seat50": {
+"extraction_id": 1737,
+"ref_id": "REF-01156",
+"parameter_id": 88,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5510,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5511,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 5512,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5513,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "0.5",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.seat50.tr": {
+"translation_id": 1685,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.head": {
+"extraction_id": 1738,
+"ref_id": "REF-01156",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5514,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5515,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 5516,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5517,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "range",
+"claimed_value": "0.9 to 2.1",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"b.head.tr": {
+"translation_id": 1686,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.curtain": {
+"extraction_id": 1739,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-291",
+"lens": [
+{
+"link_id": 5518,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5519,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 5520,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Dusjforheng",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.curtain.tr": {
+"translation_id": 1687,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.grabshower": {
+"extraction_id": 1740,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-008",
+"lens": [
+{
+"link_id": 5521,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5522,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 5523,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5524,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Veggmonterte støttehåndtak loddrett og vannrett",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b.grabshower.tr": {
+"translation_id": 1688,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.thermo": {
+"extraction_id": 1741,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-191",
+"lens": [
+{
+"link_id": 5525,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5526,
+"lens": "icf_code",
+"code": "d440"
+},
+{
+"link_id": 5527,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Ettgreps armatur med termostat",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.thermo.tr": {
+"translation_id": 1689,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.samefloor": {
+"extraction_id": 1742,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-189",
+"lens": [
+{
+"link_id": 5528,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5529,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 5530,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5531,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Gulv i toalett- og dusjsone i samme nivå uten kanter",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.samefloor.tr": {
+"translation_id": 1690,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.nothresh": {
+"extraction_id": 1743,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-022",
+"lens": [
+{
+"link_id": 5532,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5533,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5534,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 5535,
+"lens": "needs_code",
+"code": "A-REACH"
+},
+{
+"link_id": 5536,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "terskelfritt og med samme gulvnivå i toalett- og dusjsone for bruk av hjelpemidler som dusjstol og personløfter",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.nothresh.tr": {
+"translation_id": 1691,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.sink": {
+"extraction_id": 1744,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-190",
+"lens": [
+{
+"link_id": 5537,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5538,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5539,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Det må være fri plass under vasken for å komme inntil i sittende stilling",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.sink.tr": {
+"translation_id": 1692,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.lever": {
+"extraction_id": 1745,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-191",
+"lens": [
+{
+"link_id": 5540,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5541,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5542,
+"lens": "icf_code",
+"code": "d440"
+},
+{
+"link_id": 5543,
+"lens": "needs_code",
+"code": "A-REACH"
+},
+{
+"link_id": 5544,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Ettgreps armatur der både vann og hendel er lett å nå og betjene",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b.lever.tr": {
+"translation_id": 1693,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.mirror": {
+"extraction_id": 1746,
+"ref_id": "REF-01156",
+"parameter_id": 62,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5545,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5546,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5547,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"BLIND",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Bør gå helt ned til vasken. Høyde for både sittende og stående",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.mirror.tr": {
+"translation_id": 1694,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.mirrorfull": {
+"extraction_id": 1747,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-224",
+"lens": [
+{
+"link_id": 5548,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5549,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5550,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"BLIND",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Helfigurspeil på vegg i tillegg kan være nyttig for mange",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.mirrorfull.tr": {
+"translation_id": 1695,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.doorout": {
+"extraction_id": 1748,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-192",
+"lens": [
+{
+"link_id": 5551,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5552,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5553,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Utadslående dør i kontrastfarge til vegg",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.doorout.tr": {
+"translation_id": 1696,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.doorseen": {
+"extraction_id": 1749,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 5554,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5555,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5556,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5557,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Dør må være lett å se og bruke",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.doorseen.tr": {
+"translation_id": 1697,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.doorside": {
+"extraction_id": 1750,
+"ref_id": "REF-01156",
+"parameter_id": 30,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5558,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5559,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5560,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Plass på begge sider til å åpne/lukke fra rullestol",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.doorside.tr": {
+"translation_id": 1698,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.pull": {
+"extraction_id": 1751,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-131",
+"lens": [
+{
+"link_id": 5561,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5562,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5563,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Lukkebøyle på innside dør, diagonalt fra hengslesiden",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.pull.tr": {
+"translation_id": 1699,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.lock": {
+"extraction_id": 1752,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 5564,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5565,
+"lens": "icf_code",
+"code": "d440"
+},
+{
+"link_id": 5566,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Lett å betjene låsen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.lock.tr": {
+"translation_id": 1700,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.locksign": {
+"extraction_id": 1753,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-294",
+"lens": [
+{
+"link_id": 5567,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5568,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5569,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Låst posisjon må være tydelig",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.locksign.tr": {
+"translation_id": 1701,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.sign": {
+"extraction_id": 1754,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 5570,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5571,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5572,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"ID",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Tydelig skilting i fellesarealer og på toalettdør",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b.sign.tr": {
+"translation_id": 1702,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.symbol": {
+"extraction_id": 1755,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-019",
+"lens": [
+{
+"link_id": 5573,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5574,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5575,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"ID",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Tilgjengelighetssymbol",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.symbol.tr": {
+"translation_id": 1703,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.corridor": {
+"extraction_id": 1756,
+"ref_id": "REF-01156",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5576,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5577,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5578,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "God plass i korridor for å sikre adkomst til toalett med rullestol",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.corridor.tr": {
+"translation_id": 1704,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.contrast": {
+"extraction_id": 1757,
+"ref_id": "REF-01156",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5579,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5580,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5581,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5582,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Gulv i kontrast til vegger. Utstyr i kontrast til vegg",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.contrast.tr": {
+"translation_id": 1705,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.light": {
+"extraction_id": 1758,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-195",
+"lens": [
+{
+"link_id": 5583,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5584,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5585,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "God belysning uten blending",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.light.tr": {
+"translation_id": 1706,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.health": {
+"extraction_id": 1759,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-295",
+"lens": [
+{
+"link_id": 5586,
+"lens": "needs_code",
+"code": "A-TRIGGER"
+}
+],
+"identities_proposed": [
+"COM",
+"EPI"
+],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "Helsevennlige materialer og rengjøringsprodukter",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.health.tr": {
+"translation_id": 1707,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.soap": {
+"extraction_id": 1760,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-085",
+"lens": [
+{
+"link_id": 5587,
+"lens": "needs_code",
+"code": "A-TRIGGER"
+}
+],
+"identities_proposed": [
+"COM",
+"EPI"
+],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "Parfymefri såpe",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.soap.tr": {
+"translation_id": 1708,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.autodoor": {
+"extraction_id": 1761,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-130",
+"lens": [
+{
+"link_id": 5588,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5589,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5590,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Jevnlig kontroll av automatiske dører for sikker drift",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b.autodoor.tr": {
+"translation_id": 1709,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.many": {
+"extraction_id": 1762,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-072",
+"lens": [
+{
+"link_id": 5591,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5592,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 5593,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "flest mulig toaletter skal være universelt utformet fordi mange har nytte av store toaletter",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.many.tr": {
+"translation_id": 1710,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.pergender": {
+"extraction_id": 1763,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-072",
+"lens": [
+{
+"link_id": 5594,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5595,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 5596,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "minst ett toalett for hvert kjønn være universelt utformet",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b.pergender.tr": {
+"translation_id": 1711,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.queue": {
+"extraction_id": 1764,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-072",
+"lens": [
+{
+"link_id": 5597,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5598,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 5599,
+"lens": "needs_code",
+"code": "A-TIME"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "må flere rom være universelt utformet for å unngå kø",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"b.queue.tr": {
+"translation_id": 1712,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.bench": {
+"extraction_id": 1765,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-289",
+"lens": [
+{
+"link_id": 5600,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5601,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 5602,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5603,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "høyderegulerbar stellebenk for voksne personer",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.bench.tr": {
+"translation_id": 1713,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.benchfold": {
+"extraction_id": 1766,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-289",
+"lens": [
+{
+"link_id": 5604,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5605,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 5606,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5607,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Benken må kunne felles mot veggen når den ikke er i bruk",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b.benchfold.tr": {
+"translation_id": 1714,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.dimension": {
+"extraction_id": 1767,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-009",
+"lens": [
+{
+"link_id": 5608,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5609,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5610,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5611,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Rullestol er dimensjonerende for areal og stiller krav til betjeningshøyde fra sittende stilling",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.dimension.tr": {
+"translation_id": 1715,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.random": {
+"extraction_id": 1768,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-009",
+"lens": [
+{
+"link_id": 5612,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5613,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 5614,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "utstyr ofte er tilfeldig plassert, slik at rommene ikke fungerer i praksis",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+224
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b.random.tr": {
+"translation_id": 1716,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.floorwc": {
+"extraction_id": 1769,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-292",
+"lens": [
+{
+"link_id": 5615,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5616,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5617,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Toalettet er trukket fram fra veggen slik at det er plass til rullestol parallelt med toalettet og plass til assistent",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.floorwc.tr": {
+"translation_id": 1717,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.reinforce": {
+"extraction_id": 1770,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-270",
+"lens": [
+{
+"link_id": 5618,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5619,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5620,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "montert i forsterket bakvegg slik at de tåler stor belastning",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.reinforce.tr": {
+"translation_id": 1718,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.foldup": {
+"extraction_id": 1771,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-008",
+"lens": [
+{
+"link_id": 5621,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5622,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5623,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Mulig å komme helt inntil toalettet når støttene felles opp mot veggen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"b.foldup.tr": {
+"translation_id": 1719,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.trap": {
+"extraction_id": 1772,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-190",
+"lens": [
+{
+"link_id": 5624,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5625,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5626,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Vannlås trukket mot bakvegg slik at det er plass til bena",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b.trap.tr": {
+"translation_id": 1720,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.tapfwd": {
+"extraction_id": 1773,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-191",
+"lens": [
+{
+"link_id": 5627,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5628,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5629,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Armatur trukket fram slik at det er enkelt å nå både hendel og vann",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"b.tapfwd.tr": {
+"translation_id": 1721,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.within": {
+"extraction_id": 1774,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 5630,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5631,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5632,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Såpe, håndtørker og løs papirkurv innen rekkevidde",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b.within.tr": {
+"translation_id": 1722,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.besidesink": {
+"extraction_id": 1775,
+"ref_id": "REF-01156",
+"parameter_id": 61,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5633,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5634,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5635,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Plass ved siden av vasken til å komme til med rullestol",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.besidesink.tr": {
+"translation_id": 1723,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.grabseat": {
+"extraction_id": 1776,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-008",
+"lens": [
+{
+"link_id": 5636,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5637,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 5638,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5639,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Støttehåndtak vannrett ved dusjsete for overflytting fra rullestol. I tillegg loddrett håndtak som støtte når man står",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"b.grabseat.tr": {
+"translation_id": 1724,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.foldseat": {
+"extraction_id": 1777,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-254",
+"lens": [
+{
+"link_id": 5640,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5641,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 5642,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5643,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Klappsete montert på vegg i riktig høyde; dypt og bredt nok til å sitte stabilt",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.foldseat.tr": {
+"translation_id": 1725,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.showerreach": {
+"extraction_id": 1778,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 5644,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5645,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5646,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "innen rekkevidde fra sittende og stående stilling",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"b.showerreach.tr": {
+"translation_id": 1726,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.pullhead": {
+"extraction_id": 1779,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-290",
+"lens": [
+{
+"link_id": 5647,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5648,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5649,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "mulig å trekke til seg dusjhodet fra sittende dersom det er høyt plassert",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.pullhead.tr": {
+"translation_id": 1727,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.store": {
+"extraction_id": 1780,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-308",
+"lens": [
+{
+"link_id": 5650,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5651,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5652,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5653,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "hindrer tilgang til vask og til begge sider av toalettet med rullestol",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+225
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.store.tr": {
+"translation_id": 1728,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.norails": {
+"extraction_id": 1781,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-008",
+"lens": [
+{
+"link_id": 5654,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5655,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5656,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "armstøttene ikke kan felles opp mot vegg",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+226
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"b.norails.tr": {
+"translation_id": 1729,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.roll": {
+"extraction_id": 1782,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-309",
+"lens": [
+{
+"link_id": 5657,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5658,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5659,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Toalettrullen på bakveggen er utenfor rekkevidde",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+227
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b.roll.tr": {
+"translation_id": 1730,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.hungshort": {
+"extraction_id": 1783,
+"ref_id": "REF-01156",
+"parameter_id": 55,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5660,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5661,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5662,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "det ikke er nok plass til å rygge rullestol inn ved siden av toalettet",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+228
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b.hungshort.tr": {
+"translation_id": 1731,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.hungwc": {
+"extraction_id": 1784,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-307",
+"lens": [
+{
+"link_id": 5663,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5664,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5665,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "ofte kortere enn mange rullestoler",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+229
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.hungwc.tr": {
+"translation_id": 1732,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.cistern": {
+"extraction_id": 1785,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-307",
+"lens": [
+{
+"link_id": 5666,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5667,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5668,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Bygge sisternekassen ut i samme bredde som toalettskålen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b.cistern.tr": {
+"translation_id": 1733,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.noback": {
+"extraction_id": 1786,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-293",
+"lens": [
+{
+"link_id": 5669,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5670,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5671,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Ryggstøtte mangler når dolokket felles bakover",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+230
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.noback.tr": {
+"translation_id": 1734,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.flushhigh": {
+"extraction_id": 1787,
+"ref_id": "REF-01156",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5672,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5673,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5674,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Spyleknapp for høyt plassert",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+231
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"b.flushhigh.tr": {
+"translation_id": 1735,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.hotelside": {
+"extraction_id": 1788,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-142",
+"lens": [
+{
+"link_id": 5675,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5676,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5677,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Ikke tilstrekkelig plass på begge sider av toalettet",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+232
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b.hotelside.tr": {
+"translation_id": 1736,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.hotelmove": {
+"extraction_id": 1789,
+"ref_id": "REF-01156",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5678,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5679,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5680,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 5681,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+},
+{
+"link_id": 5682,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "For liten plass til å bevege seg mellom toalett- og dusjsone med hjelpemidler",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+233
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"b.hotelmove.tr": {
+"translation_id": 1737,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.hotelbars": {
+"extraction_id": 1790,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-008",
+"lens": [
+{
+"link_id": 5683,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5684,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 5685,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5686,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Dusjplass med støttehåndtak vilkårlig plassert",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+234
+],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"b.hotelbars.tr": {
+"translation_id": 1738,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.hotelstool": {
+"extraction_id": 1791,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-254",
+"lens": [
+{
+"link_id": 5687,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5688,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 5689,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5690,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Ustabil dusjkrakk med liten sitteflate",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+235
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b.hotelstool.tr": {
+"translation_id": 1739,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.hotelhead": {
+"extraction_id": 1792,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-290",
+"lens": [
+{
+"link_id": 5691,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5692,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5693,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "utenfor rekkevidde fra sittende stilling",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+236
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b.hotelhead.tr": {
+"translation_id": 1740,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.sinkcorner": {
+"extraction_id": 1793,
+"ref_id": "REF-01156",
+"parameter_id": 61,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5694,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5695,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5696,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Vask i hjørne uten fri adkomst",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+237
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b.sinkcorner.tr": {
+"translation_id": 1741,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.toohigh": {
+"extraction_id": 1794,
+"ref_id": "REF-01156",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5697,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5698,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5699,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Vask, tørkerull og speil for høyt plassert",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+238
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"b.toohigh.tr": {
+"translation_id": 1742,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.apron": {
+"extraction_id": 1795,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-190",
+"lens": [
+{
+"link_id": 5700,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5701,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5702,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "vanskelig hvis sargen hindrer plass til bena i sittende stilling",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+239
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"b.apron.tr": {
+"translation_id": 1743,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.setback": {
+"extraction_id": 1796,
+"ref_id": "REF-01156",
+"parameter_id": 26,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5703,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5704,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5705,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "gjør det vanskelig å rekke vannet fra sittende",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+240
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.setback.tr": {
+"translation_id": 1744,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.law15": {
+"extraction_id": 1797,
+"ref_id": "REF-01156",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5706,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5707,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5708,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1.5",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"b.law15.tr": {
+"translation_id": 1745,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.lawside": {
+"extraction_id": 1798,
+"ref_id": "REF-01156",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5709,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5710,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5711,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "0.9",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"b.lawside.tr": {
+"translation_id": 1746,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.lawpass": {
+"extraction_id": 1799,
+"ref_id": "REF-01156",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5712,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5713,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5714,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "0.9",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"b.lawpass.tr": {
+"translation_id": 1747,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.lawproj": {
+"extraction_id": 1800,
+"ref_id": "REF-01156",
+"parameter_id": 55,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5715,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5716,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5717,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "0.7",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"b.lawproj.tr": {
+"translation_id": 1748,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.lawknee": {
+"extraction_id": 1801,
+"ref_id": "REF-01156",
+"parameter_id": 28,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5718,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5719,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5720,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "0.67",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.lawknee.tr": {
+"translation_id": 1749,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.lawsh1": {
+"extraction_id": 1802,
+"ref_id": "REF-01156",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5721,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5722,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 5723,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5724,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1.6",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"b.lawsh1.tr": {
+"translation_id": 1750,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.lawsh2": {
+"extraction_id": 1803,
+"ref_id": "REF-01156",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5725,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5726,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 5727,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5728,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1.3",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"b.lawsh2.tr": {
+"translation_id": 1751,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.lawone": {
+"extraction_id": 1804,
+"ref_id": "REF-01156",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5729,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5730,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5731,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "0.9",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"b.lawone.tr": {
+"translation_id": 1752,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.drawdoor": {
+"extraction_id": 1805,
+"ref_id": "REF-01156",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5732,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5733,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5734,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "0.9",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.drawsink": {
+"extraction_id": 1806,
+"ref_id": "REF-01156",
+"parameter_id": 29,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5735,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5736,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5737,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "0.85",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.drawrails": {
+"extraction_id": 1807,
+"ref_id": "REF-01156",
+"parameter_id": 56,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5738,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5739,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5740,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "0.6",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+}
+}

@@ -1,0 +1,122 @@
+{
+"s1": {
+"exec_id": 459,
+"slug": "visual-impairment-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-norway/8f23aa293e5cefda.json"
+},
+"s2": {
+"exec_id": 460,
+"slug": "visual-impairment-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-norway/08f58366fbc86f46.json"
+},
+"s3": {
+"exec_id": 461,
+"slug": "mobility-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-norway/4f35a6a899a79092.json"
+},
+"s4": {
+"exec_id": 462,
+"slug": "accessible-bathroom-and-grab-bar",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-norway/bcdff4b15df13a4a.json"
+},
+"s5": {
+"exec_id": 463,
+"slug": "deaf-acoustic-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-norway/5cf77f53d82cf188.json"
+},
+"s6": {
+"exec_id": 464,
+"slug": "neurodivergent-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-norway/658b7574efd74d48.json"
+},
+"s7": {
+"exec_id": 465,
+"slug": "ot-cpg-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-norway/c8c9737d71032ded.json"
+},
+"s8": {
+"exec_id": 466,
+"slug": "jurisdiction-matrix-accessibility-standards",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-norway/2195c734a3bb0885.json"
+},
+"s9": {
+"exec_id": 467,
+"slug": "jurisdiction-matrix-accessibility-standards",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-norway/c085be9d77b17ca1.json"
+},
+"s10": {
+"exec_id": 468,
+"slug": "accessible-circulation-geometry",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-norway/7977010e1ceaeb2f.json"
+},
+"s11": {
+"exec_id": 469,
+"slug": "accessible-circulation-geometry",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-norway/d18a6f23063c6414.json"
+},
+"s6b": {
+"exec_id": 470,
+"slug": "ot-built-environment-interface",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-norway/eacd0e4a70fd2809.json"
+}
+}

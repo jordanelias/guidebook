@@ -1,0 +1,880 @@
+[
+{
+"translation_id": 1645,
+"ref": "REF-01155",
+"norwegian": "Må redusere bruken av glassvegger/vinduer.",
+"english": "The use of glass walls and windows must be reduced.",
+"setting": "buildings, homes and hotels",
+"section": "Bygg, boliger, hoteller, p. 1 (PDF p. 1)"
+},
+{
+"translation_id": 1646,
+"ref": "REF-01155",
+"norwegian": "Panelgardin eller en stiv panelvegg, som kan da tas i bruk for skjerming.",
+"english": "A panel curtain or a rigid panel wall, which can then be used as a screen.",
+"setting": "buildings, homes and hotels: in front of glass walls and windows",
+"section": "Bygg, boliger, hoteller, p. 1 (PDF p. 1)"
+},
+{
+"translation_id": 1647,
+"ref": "REF-01155",
+"norwegian": "Disse flatene må ha mørk ensfarget bakgrunn. Ikke hvit eller andre lyse farger.",
+"english": "These surfaces must have a dark background in a single colour. Not white or other light colours.",
+"setting": "buildings, homes and hotels: panel curtains and panel walls",
+"section": "Bygg, boliger, hoteller, p. 1 (PDF p. 1)"
+},
+{
+"translation_id": 1648,
+"ref": "REF-01155",
+"norwegian": "Det akustiske må ivaretas av et lyddempende material. Spesielt viktig for dem som har høreapparat eller CI (Cochleaimplantat).",
+"english": "The acoustics must be seen to with a sound-absorbing material. This is especially important for those who have a hearing aid or a CI (cochlear implant).",
+"setting": "buildings, homes and hotels",
+"section": "Bygg, boliger, hoteller, p. 1 (PDF p. 1)"
+},
+{
+"translation_id": 1649,
+"ref": "REF-01155",
+"norwegian": "F.eks. bokhyller og gardiner minsker etterklangen i rommet.",
+"english": "Bookshelves and curtains, for example, lessen the reverberation in the room.",
+"setting": "buildings, homes and hotels",
+"section": "Bygg, boliger, hoteller, p. 1 (PDF p. 1)"
+},
+{
+"translation_id": 1650,
+"ref": "REF-01155",
+"norwegian": "Skillevegger/bakgrunn/messevegg må ikke ha mønster eller trespiler.",
+"english": "Partitions, backgrounds and exhibition walls must not have a pattern or wooden slats.",
+"setting": "partitions, exhibition walls and what stands behind a person who signs",
+"section": "Bygg, boliger, hoteller, p. 1 (PDF p. 1)"
+},
+{
+"translation_id": 1651,
+"ref": "REF-01155",
+"norwegian": "Ensfarget rolig bakgrunn i passe mørk farge, trengs for å snakke tegnspråk.",
+"english": "A calm background in one suitably dark colour is needed for talking in sign language.",
+"setting": "partitions, exhibition walls and what stands behind a person who signs",
+"section": "Bygg, boliger, hoteller, p. 1 (PDF p. 1)"
+},
+{
+"translation_id": 1652,
+"ref": "REF-01155",
+"norwegian": "Gulv og/eller gulvteppe ikke ha mønster, rene flater",
+"english": "Floors and/or carpets not to have a pattern; plain surfaces",
+"setting": "buildings, homes and hotels: floor and carpet",
+"section": "Bygg, boliger, hoteller, p. 1 (PDF p. 1)"
+},
+{
+"translation_id": 1653,
+"ref": "REF-01155",
+"norwegian": "Stoler bør ha loddrette ben, ikke ben som spriker ut.",
+"english": "Chairs should have upright legs, not legs that splay out.",
+"setting": "inside a room; the guide gives no reason",
+"section": "Innvendig forhold, p. 2 (PDF p. 2)"
+},
+{
+"translation_id": 1654,
+"ref": "REF-01155",
+"norwegian": "Hvis hardt gulv, ha på gummiknotter/tennisballer på stolben.",
+"english": "If the floor is hard, put rubber caps or tennis balls on the chair legs.",
+"setting": "inside a room with a hard floor",
+"section": "Innvendig forhold, p. 2 (PDF p. 2)"
+},
+{
+"translation_id": 1655,
+"ref": "REF-01155",
+"norwegian": "Viktig at det tenkes igjennom plassering av tolker (lyssetting, plassering i forhold til lerret/skjermer og så videre).",
+"english": "It is important to think through where interpreters are placed (lighting, position in relation to the projection screen or displays, and so on).",
+"setting": "inside a room where interpreters work",
+"section": "Innvendig forhold, p. 2 (PDF p. 2)"
+},
+{
+"translation_id": 1656,
+"ref": "REF-01155",
+"norwegian": "Plasseringen i rommet bør gi best mulig oversikt visuelt.",
+"english": "One's place in the room should give the best possible visual overview.",
+"setting": "inside a room",
+"section": "Innvendig forhold, p. 2 (PDF p. 2)"
+},
+{
+"translation_id": 1657,
+"ref": "REF-01155",
+"norwegian": "Det beste øret bør være plassert mot lydkilden.",
+"english": "The better ear should be placed towards the source of the sound.",
+"setting": "inside a room",
+"section": "Innvendig forhold, p. 2 (PDF p. 2)"
+},
+{
+"translation_id": 1658,
+"ref": "REF-01155",
+"norwegian": "Munnen skal være synlig og ansiktet skal være godt belyst.",
+"english": "The mouth must be visible and the face well lit.",
+"setting": "inside a room: the person who speaks to a deaf or hard-of-hearing person",
+"section": "Innvendig forhold, p. 2 (PDF p. 2)"
+},
+{
+"translation_id": 1659,
+"ref": "REF-01155",
+"norwegian": "Ved møter så er det best å sitte i hestesko form, da kan alle se hverandre og snakke tegnspråk uanstrengt.",
+"english": "At meetings it is best to sit in a horseshoe; then all can see one another and talk in sign language without strain.",
+"setting": "meeting",
+"section": "Innvendig forhold, p. 2 (PDF p. 2)"
+},
+{
+"translation_id": 1660,
+"ref": "REF-01155",
+"norwegian": "En scene når møteansvarlige/ foredragsholdere skal snakke må være tilgjengelig.",
+"english": "A stage must be available for when those who lead the meeting or give a talk are to speak.",
+"setting": "meeting or lecture",
+"section": "Innvendig forhold, p. 2 (PDF p. 2)"
+},
+{
+"translation_id": 1661,
+"ref": "REF-01155",
+"norwegian": "Eget og et godt lys til messeveggen og scenen.",
+"english": "Separate and good light for the exhibition wall and the stage.",
+"setting": "meeting or lecture: exhibition wall and stage",
+"section": "Innvendig forhold, p. 2 (PDF p. 2)"
+},
+{
+"translation_id": 1662,
+"ref": "REF-01155",
+"norwegian": "Restaurant: Det aller beste er å sitte ved runde bord.",
+"english": "Restaurant: best of all is to sit at round tables.",
+"setting": "restaurant",
+"section": "Innvendig forhold, p. 2 (PDF p. 2)"
+},
+{
+"translation_id": 1663,
+"ref": "REF-01155",
+"norwegian": "Lyset over bordene må være godt belyst, aller helst kunne dimmes.",
+"english": "The light over the tables must be good and, best of all, be possible to dim.",
+"setting": "restaurant: light over the tables",
+"section": "Innvendig forhold, p. 2 (PDF p. 2)"
+},
+{
+"translation_id": 1664,
+"ref": "REF-01155",
+"norwegian": "Visuell og vibrering varsling som blinklysanlegg i tilfelle brann eller annen evakuering.",
+"english": "Visual and vibrating warning, such as a flashing-light system, in case of fire or other evacuation.",
+"setting": "fire or other evacuation",
+"section": "Tekniske hjelpemidler, p. 2 (PDF p. 2)"
+},
+{
+"translation_id": 1665,
+"ref": "REF-01155",
+"norwegian": "Visuell og vibrering varsling som blinklysanlegg i tilfelle brann eller annen evakuering.",
+"english": "Visual and vibrating warning, such as a flashing-light system, in case of fire or other evacuation.",
+"setting": "fire or other evacuation",
+"section": "Tekniske hjelpemidler, p. 2 (PDF p. 2)"
+},
+{
+"translation_id": 1666,
+"ref": "REF-01155",
+"norwegian": "Offentlige lokaler kan ha felles teleslynge. Flere høreapparatbrukere kan lytte på slyngen samtidig.",
+"english": "Premises open to the public can have a shared hearing loop. Several hearing-aid users can listen to the loop at the same time.",
+"setting": "premises open to the public",
+"section": "Tekniske hjelpemidler, p. 2 (PDF p. 2)"
+},
+{
+"translation_id": 1667,
+"ref": "REF-01155",
+"norwegian": "For at det skal fungere må vedkommende ha telespoleprogram i høreapparatet, eller annen slyngemottaker (streamer).",
+"english": "For it to work, the person must have a telecoil programme in the hearing aid, or another loop receiver (streamer).",
+"setting": "premises open to the public",
+"section": "Tekniske hjelpemidler, p. 2 (PDF p. 2)"
+},
+{
+"translation_id": 1668,
+"ref": "REF-01155",
+"norwegian": "Vekkerklokke til å ha under puten.",
+"english": "An alarm clock to have under the pillow.",
+"setting": "bedroom, for example in a hotel",
+"section": "Tekniske hjelpemidler, p. 2 (PDF p. 2)"
+},
+{
+"translation_id": 1669,
+"ref": "REF-01155",
+"norwegian": "Tegnspråktolken må stå på scenen, på samme siden som den døve personen sitter, og at tolken er i synsfeltet.",
+"english": "The sign language interpreter must stand on the stage, on the same side as where the deaf person sits, and be in the field of view.",
+"setting": "theatre",
+"section": "Kultur, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1670,
+"ref": "REF-01156",
+"norwegian": "Snusirkel med diameter minst 1,6 m foran toalett og vask.",
+"english": "A turning circle at least 1.6 m in diameter in front of the toilet and the washbasin.",
+"setting": "toilet and bathroom in a building for the public or a workplace: in front of the toilet and the washbasin; room for a manual and a powered wheelchair",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1671,
+"ref": "REF-01156",
+"norwegian": "Dybden og bredden i rommet må være tilstrekkelig for bruk av manuell og elektrisk rullestol.",
+"english": "The depth and width of the room must be enough for the use of a manual and a powered wheelchair.",
+"setting": "toilet and bathroom in a building for the public or a workplace",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1672,
+"ref": "REF-01156",
+"norwegian": "Avstand fra vegg til forkant toalett 0,85 m.",
+"english": "Distance from the wall to the front edge of the toilet 0.85 m.",
+"setting": "toilet and bathroom in a building for the public or a workplace",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1673,
+"ref": "REF-01156",
+"norwegian": "Sittehøyde 0,48-0,50 m.",
+"english": "Seat height 0.48-0.50 m.",
+"setting": "toilet and bathroom in a building for the public or a workplace",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1674,
+"ref": "REF-01156",
+"norwegian": "Armstøtter på begge sider, montert i bakvegg i 0,8 m høyde.",
+"english": "Support rails on both sides, fixed to the wall behind at a height of 0.8 m.",
+"setting": "toilet and bathroom in a building for the public or a workplace: folding rails on both sides of the toilet",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1675,
+"ref": "REF-01156",
+"norwegian": "Armstøtter på begge sider, montert i bakvegg i 0,8 m høyde.",
+"english": "Support rails on both sides, fixed to the wall behind at a height of 0.8 m.",
+"setting": "toilet and bathroom in a building for the public or a workplace: beside the toilet",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1676,
+"ref": "REF-01156",
+"norwegian": "Toalettpapir på støttene.",
+"english": "Toilet paper on the support rails.",
+"setting": "toilet and bathroom in a building for the public or a workplace",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1677,
+"ref": "REF-01156",
+"norwegian": "Fri plass foran og på begge sider av toalettet til rullestol.",
+"english": "Clear space for a wheelchair in front of the toilet and on both sides of it.",
+"setting": "toilet and bathroom in a building for the public or a workplace",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1678,
+"ref": "REF-01156",
+"norwegian": "Høyde 0,9-1,1 m passer både stående og sittende stilling; lysbryter, stikkontakt, såpedispenser, håndtørker, knagger osv.",
+"english": "A height of 0.9-1.1 m suits both a standing and a sitting position; light switch, socket outlet, soap dispenser, hand dryer, hooks and so on.",
+"setting": "toilet and bathroom in a building for the public or a workplace: light switch, socket outlet, soap dispenser, hand dryer, hooks",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1679,
+"ref": "REF-01156",
+"norwegian": "Spyleknapp i høyde 0,9-1,1 m.",
+"english": "Flush button at a height of 0.9-1.1 m.",
+"setting": "toilet and bathroom in a building for the public or a workplace: flush button of a wall-hung toilet",
+"section": "5 Vanlige feil, p. 7 (PDF p. 7)"
+},
+{
+"translation_id": 1680,
+"ref": "REF-01156",
+"norwegian": "Døråpner plassert utenfor dørens slagradius ved automatisk dør og med god avstand fra hjørnet (minst 0,5 m).",
+"english": "Door opener placed outside the swing of the door where the door is automatic, and well away from the corner (at least 0.5 m).",
+"setting": "toilet and bathroom in a building for the public or a workplace: opener of an automatic door",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1681,
+"ref": "REF-01156",
+"norwegian": "Døråpner plassert utenfor dørens slagradius ved automatisk dør og med god avstand fra hjørnet (minst 0,5 m).",
+"english": "Door opener placed outside the swing of the door where the door is automatic, and well away from the corner (at least 0.5 m).",
+"setting": "toilet and bathroom in a building for the public or a workplace: opener of an automatic door",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1682,
+"ref": "REF-01156",
+"norwegian": "Dusjsonen må være minst 1,5x1,8 m (bxd) og sklisikker.",
+"english": "The shower zone must be at least 1.5 x 1.8 m (width x depth) and slip-resistant.",
+"setting": "toilet and bathroom in a building for the public or a workplace: width of the shower zone",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1683,
+"ref": "REF-01156",
+"norwegian": "Dusjsonen må være minst 1,5x1,8 m (bxd) og sklisikker.",
+"english": "The shower zone must be at least 1.5 x 1.8 m (width x depth) and slip-resistant.",
+"setting": "toilet and bathroom in a building for the public or a workplace: depth of the shower zone",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1684,
+"ref": "REF-01156",
+"norwegian": "Dusjsonen må være minst 1,5x1,8 m (bxd) og sklisikker.",
+"english": "The shower zone must be at least 1.5 x 1.8 m (width x depth) and slip-resistant.",
+"setting": "toilet and bathroom in a building for the public or a workplace: shower zone",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1685,
+"ref": "REF-01156",
+"norwegian": "Veggmontert dusjsete i høyde 0,5 m.",
+"english": "Wall-mounted shower seat at a height of 0.5 m.",
+"setting": "toilet and bathroom in a building for the public or a workplace: seat fixed to the wall of the shower",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1686,
+"ref": "REF-01156",
+"norwegian": "Dusjhode reguleres i høyde 0,9-2,1 m.",
+"english": "The shower head can be set at a height of 0.9-2.1 m.",
+"setting": "toilet and bathroom in a building for the public or a workplace: range over which the shower head can be set",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1687,
+"ref": "REF-01156",
+"norwegian": "Dusjforheng.",
+"english": "Shower curtain.",
+"setting": "toilet and bathroom in a building for the public or a workplace: shower zone",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1688,
+"ref": "REF-01156",
+"norwegian": "Veggmonterte støttehåndtak loddrett og vannrett.",
+"english": "Wall-mounted grab bars, vertical and horizontal.",
+"setting": "toilet and bathroom in a building for the public or a workplace: shower zone",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1689,
+"ref": "REF-01156",
+"norwegian": "Ettgreps armatur med termostat.",
+"english": "Single-lever tap with a thermostat.",
+"setting": "toilet and bathroom in a building for the public or a workplace: shower",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1690,
+"ref": "REF-01156",
+"norwegian": "Gulv i toalett- og dusjsone i samme nivå uten kanter.",
+"english": "Floor in the toilet and shower zones at the same level, without edges.",
+"setting": "toilet and bathroom in a building for the public or a workplace",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1691,
+"ref": "REF-01156",
+"norwegian": "Baderom må være terskelfritt og med samme gulvnivå i toalett- og dusjsone for bruk av hjelpemidler som dusjstol og personløfter.",
+"english": "A bathroom must be without a threshold and have the same floor level in the toilet and shower zones, so that aids such as a shower chair and a hoist can be used.",
+"setting": "toilet and bathroom in a building for the public or a workplace",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1692,
+"ref": "REF-01156",
+"norwegian": "Det må være fri plass under vasken for å komme inntil i sittende stilling.",
+"english": "There must be clear space under the washbasin so that one can come right up to it when seated.",
+"setting": "toilet and bathroom in a building for the public or a workplace: washbasin",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1693,
+"ref": "REF-01156",
+"norwegian": "Ettgreps armatur der både vann og hendel er lett å nå og betjene.",
+"english": "A single-lever tap where both the water and the lever are easy to reach and work.",
+"setting": "toilet and bathroom in a building for the public or a workplace: washbasin",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1694,
+"ref": "REF-01156",
+"norwegian": "Bør gå helt ned til vasken. Høyde for både sittende og stående.",
+"english": "It should go right down to the washbasin. A height for both those who sit and those who stand.",
+"setting": "toilet and bathroom in a building for the public or a workplace: mirror at the washbasin",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1695,
+"ref": "REF-01156",
+"norwegian": "Helfigurspeil på vegg i tillegg kan være nyttig for mange.",
+"english": "A full-length mirror on the wall as well can be useful for many.",
+"setting": "toilet and bathroom in a building for the public or a workplace",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1696,
+"ref": "REF-01156",
+"norwegian": "Trinnfritt. Utadslående dør i kontrastfarge til vegg.",
+"english": "Step-free. A door that opens outward, in a colour that contrasts with the wall.",
+"setting": "toilet and bathroom in a building for the public or a workplace: door",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1697,
+"ref": "REF-01156",
+"norwegian": "Dør må være lett å se og bruke.",
+"english": "The door must be easy to see and use.",
+"setting": "toilet and bathroom in a building for the public or a workplace: door",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1698,
+"ref": "REF-01156",
+"norwegian": "Plass på begge sider til å åpne/lukke fra rullestol.",
+"english": "Space on both sides for opening and closing it from a wheelchair.",
+"setting": "toilet and bathroom in a building for the public or a workplace: on both sides of the door",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1699,
+"ref": "REF-01156",
+"norwegian": "Lukkebøyle på innside dør, diagonalt fra hengslesiden.",
+"english": "A pull bar for closing on the inside of the door, set diagonally from the hinge side.",
+"setting": "toilet and bathroom in a building for the public or a workplace: door",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1700,
+"ref": "REF-01156",
+"norwegian": "Lett å betjene låsen.",
+"english": "A lock that is easy to work.",
+"setting": "toilet and bathroom in a building for the public or a workplace: lock of the door",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1701,
+"ref": "REF-01156",
+"norwegian": "Låst posisjon må være tydelig.",
+"english": "It must be plain when it is locked.",
+"setting": "toilet and bathroom in a building for the public or a workplace: lock of the door",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1702,
+"ref": "REF-01156",
+"norwegian": "Tydelig skilting i fellesarealer og på toalettdør.",
+"english": "Clear signs in the shared areas and on the toilet door.",
+"setting": "building for the public or a workplace: finding the toilet",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1703,
+"ref": "REF-01156",
+"norwegian": "Tydelig skilting i fellesarealer og på toalettdør. Tilgjengelighetssymbol.",
+"english": "Clear signs in the shared areas and on the toilet door. The symbol of accessibility.",
+"setting": "building for the public or a workplace: finding the toilet",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1704,
+"ref": "REF-01156",
+"norwegian": "God plass i korridor for å sikre adkomst til toalett med rullestol.",
+"english": "Ample room in the corridor, so that the toilet can be reached with a wheelchair.",
+"setting": "corridor that leads to a toilet in a building for the public or a workplace",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1705,
+"ref": "REF-01156",
+"norwegian": "Gulv i kontrast til vegger. Utstyr i kontrast til vegg.",
+"english": "Floor in contrast to the walls. Fittings in contrast to the wall.",
+"setting": "toilet and bathroom in a building for the public or a workplace",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1706,
+"ref": "REF-01156",
+"norwegian": "God belysning uten blending.",
+"english": "Good lighting without glare.",
+"setting": "toilet and bathroom in a building for the public or a workplace",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1707,
+"ref": "REF-01156",
+"norwegian": "Helsevennlige materialer og rengjøringsprodukter.",
+"english": "Materials and cleaning products that do not harm health.",
+"setting": "toilet and bathroom in a building for the public or a workplace",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1708,
+"ref": "REF-01156",
+"norwegian": "Parfymefri såpe.",
+"english": "Unscented soap.",
+"setting": "toilet and bathroom in a building for the public or a workplace",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1709,
+"ref": "REF-01156",
+"norwegian": "Jevnlig kontroll av automatiske dører for sikker drift.",
+"english": "Regular checks of automatic doors, so that they work safely.",
+"setting": "toilet and bathroom in a building for the public or a workplace: automatic door",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1710,
+"ref": "REF-01156",
+"norwegian": "NHF mener at flest mulig toaletter skal være universelt utformet fordi mange har nytte av store toaletter.",
+"english": "NHF holds that as many toilets as possible should be of universal design, because many people benefit from large toilets.",
+"setting": "toilets in buildings for the public and workplaces",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1711,
+"ref": "REF-01156",
+"norwegian": "Dersom det er separate toaletter, må minst ett toalett for hvert kjønn være universelt utformet.",
+"english": "Where there are separate toilets, at least one toilet for each sex must be of universal design.",
+"setting": "toilets in buildings for the public and workplaces, where men and women have separate ones",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1712,
+"ref": "REF-01156",
+"norwegian": "Dersom toalettet kombineres med stellerom, må flere rom være universelt utformet for å unngå kø.",
+"english": "If the toilet is combined with a baby-changing room, several rooms must be of universal design, to avoid a queue.",
+"setting": "accessible toilet that is also a room for changing babies",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1713,
+"ref": "REF-01156",
+"norwegian": "Ved viktige reiseknutepunkt må kombinertrom ha høyderegulerbar stellebenk for voksne personer.",
+"english": "At important transport hubs the combined room must have a height-adjustable changing bench for adults.",
+"setting": "combined toilet and changing room at an important transport hub",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1714,
+"ref": "REF-01156",
+"norwegian": "Benken må kunne felles mot veggen når den ikke er i bruk.",
+"english": "It must be possible to fold the bench against the wall when it is not in use.",
+"setting": "combined toilet and changing room at an important transport hub",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1715,
+"ref": "REF-01156",
+"norwegian": "Rullestol er dimensjonerende for areal og stiller krav til betjeningshøyde fra sittende stilling.",
+"english": "The wheelchair sets the dimensions of the floor area, and requires heights of controls that suit a seated position.",
+"setting": "toilet and bathroom in a building for the public or a workplace",
+"section": "2 Grunnprinsipper, p. 3 (PDF p. 3)"
+},
+{
+"translation_id": 1716,
+"ref": "REF-01156",
+"norwegian": "Erfaring viser at utstyr ofte er tilfeldig plassert, slik at rommene ikke fungerer i praksis.",
+"english": "Experience shows that fittings are often placed at random, so that the rooms do not work in practice.",
+"setting": "toilets and bathrooms open to the public",
+"section": "1 Tilgjengelig og brukbart for alle, p. 2 (PDF p. 2)"
+},
+{
+"translation_id": 1717,
+"ref": "REF-01156",
+"norwegian": "Toalettet er trukket fram fra veggen slik at det er plass til rullestol parallelt med toalettet og plass til assistent.",
+"english": "The toilet is brought forward from the wall so that there is room for a wheelchair parallel to the toilet and room for an assistant.",
+"setting": "toilet standing on the floor, shown as a good solution",
+"section": "3 Toalett - gode løsninger, p. 5 (PDF p. 5)"
+},
+{
+"translation_id": 1718,
+"ref": "REF-01156",
+"norwegian": "Armstøtter montert i forsterket bakvegg slik at de tåler stor belastning.",
+"english": "Support rails fixed to a reinforced wall behind, so that they bear a heavy load.",
+"setting": "toilet, shown as a good solution",
+"section": "3 Toalett - gode løsninger, p. 5 (PDF p. 5)"
+},
+{
+"translation_id": 1719,
+"ref": "REF-01156",
+"norwegian": "Mulig å komme helt inntil toalettet når støttene felles opp mot veggen.",
+"english": "It is possible to come right up to the toilet when the supports are folded up against the wall.",
+"setting": "toilet, shown as a good solution",
+"section": "3 Toalett - gode løsninger, p. 5 (PDF p. 5)"
+},
+{
+"translation_id": 1720,
+"ref": "REF-01156",
+"norwegian": "Vannlås trukket mot bakvegg slik at det er plass til bena.",
+"english": "The trap is drawn back to the wall behind, so that there is room for the legs.",
+"setting": "washbasin, shown as a good solution",
+"section": "3 Toalett - gode løsninger, p. 5 (PDF p. 5)"
+},
+{
+"translation_id": 1721,
+"ref": "REF-01156",
+"norwegian": "Armatur trukket fram slik at det er enkelt å nå både hendel og vann.",
+"english": "The tap is brought forward so that it is easy to reach both the lever and the water.",
+"setting": "washbasin, shown as a good solution",
+"section": "3 Toalett - gode løsninger, p. 5 (PDF p. 5)"
+},
+{
+"translation_id": 1722,
+"ref": "REF-01156",
+"norwegian": "Såpe, håndtørker og løs papirkurv innen rekkevidde. Plass ved siden av vasken til å komme til med rullestol.",
+"english": "Soap, hand dryer and loose waste bin within reach. Space beside the washbasin to come up to it with a wheelchair.",
+"setting": "washbasin, shown as a good solution",
+"section": "3 Toalett - gode løsninger, p. 5 (PDF p. 5)"
+},
+{
+"translation_id": 1723,
+"ref": "REF-01156",
+"norwegian": "Såpe, håndtørker og løs papirkurv innen rekkevidde. Plass ved siden av vasken til å komme til med rullestol.",
+"english": "Soap, hand dryer and loose waste bin within reach. Space beside the washbasin to come up to it with a wheelchair.",
+"setting": "washbasin, shown as a good solution",
+"section": "3 Toalett - gode løsninger, p. 5 (PDF p. 5)"
+},
+{
+"translation_id": 1724,
+"ref": "REF-01156",
+"norwegian": "Støttehåndtak vannrett ved dusjsete for overflytting fra rullestol. I tillegg loddrett håndtak som støtte når man står.",
+"english": "A horizontal grab bar at the shower seat for moving over from a wheelchair. In addition a vertical bar as a support when one stands.",
+"setting": "shower, shown as a good solution",
+"section": "4 Dusj - gode løsninger, p. 6 (PDF p. 6)"
+},
+{
+"translation_id": 1725,
+"ref": "REF-01156",
+"norwegian": "Klappsete montert på vegg i riktig høyde; dypt og bredt nok til å sitte stabilt.",
+"english": "A folding seat fixed to the wall at the right height, deep and wide enough to sit steadily.",
+"setting": "shower, shown as a good solution",
+"section": "4 Dusj - gode løsninger, p. 6 (PDF p. 6)"
+},
+{
+"translation_id": 1726,
+"ref": "REF-01156",
+"norwegian": "Armatur, dusjhode og såpe innen rekkevidde fra sittende og stående stilling.",
+"english": "Tap, shower head and soap within reach whether sitting or standing.",
+"setting": "shower, shown as a good solution",
+"section": "4 Dusj - gode løsninger, p. 6 (PDF p. 6)"
+},
+{
+"translation_id": 1727,
+"ref": "REF-01156",
+"norwegian": "Det må være mulig å trekke til seg dusjhodet fra sittende dersom det er høyt plassert.",
+"english": "It must be possible to draw the shower head towards oneself when seated, if it is placed high.",
+"setting": "shower, shown as a good solution",
+"section": "4 Dusj - gode løsninger, p. 6 (PDF p. 6)"
+},
+{
+"translation_id": 1728,
+"ref": "REF-01156",
+"norwegian": "Kombinert toalett, stellerom og lager hindrer tilgang til vask og til begge sider av toalettet med rullestol.",
+"english": "A toilet that is also a baby-changing room and a store keeps a wheelchair from the washbasin and from both sides of the toilet.",
+"setting": "large toilet used as a store and for changing babies",
+"section": "5 Vanlige feil, p. 7 (PDF p. 7)"
+},
+{
+"translation_id": 1729,
+"ref": "REF-01156",
+"norwegian": "Kan ikke rygge helt inntil toalettet for sideveis overflytting fordi armstøttene ikke kan felles opp mot vegg. Ustabilt når man belaster armstøttene med full kroppsvekt.",
+"english": "One cannot back right up to the toilet to move over sideways, because the support rails cannot be folded up to the wall. They are unsteady when one puts one's full weight on them.",
+"setting": "toilet whose support rails do not fold up to the wall",
+"section": "5 Vanlige feil, p. 7 (PDF p. 7)"
+},
+{
+"translation_id": 1730,
+"ref": "REF-01156",
+"norwegian": "Toalettrullen på bakveggen er utenfor rekkevidde.",
+"english": "The toilet roll on the wall behind is out of reach.",
+"setting": "toilet paper on the wall behind the toilet",
+"section": "5 Vanlige feil, p. 7 (PDF p. 7)"
+},
+{
+"translation_id": 1731,
+"ref": "REF-01156",
+"norwegian": "Man treffer ikke toalettsetet fordi det ikke er nok plass til å rygge rullestol inn ved siden av toalettet. Dette gir fare for fall ved overflytting.",
+"english": "One misses the toilet seat, because there is not enough space to back a wheelchair in beside the toilet. This brings a danger of falling when moving over.",
+"setting": "wall-hung toilet, which the booklet says is often shorter than many wheelchairs",
+"section": "5 Vanlige feil, p. 7 (PDF p. 7)"
+},
+{
+"translation_id": 1732,
+"ref": "REF-01156",
+"norwegian": "Toalettet er ofte kortere enn mange rullestoler.",
+"english": "The toilet is often shorter than many wheelchairs.",
+"setting": "wall-hung toilet",
+"section": "5 Vanlige feil, p. 7 (PDF p. 7)"
+},
+{
+"translation_id": 1733,
+"ref": "REF-01156",
+"norwegian": "Løsning: Bygge sisternekassen ut i samme bredde som toalettskålen, slik at avstanden fra vegg til forkant toalett blir 0, 85 cm og man kommer helt inntil toalettet med rullestol.",
+"english": "Solution: build the cistern box out to the same width as the toilet bowl, so that the distance from the wall to the front edge of the toilet is 0, 85 cm and one can come right up to the toilet with a wheelchair.",
+"setting": "wall-hung toilet; the page prints '0, 85 cm', an evident misprint for the 0,85 m of page 3",
+"section": "5 Vanlige feil, p. 7 (PDF p. 7)"
+},
+{
+"translation_id": 1734,
+"ref": "REF-01156",
+"norwegian": "Ryggstøtte mangler når dolokket felles bakover.",
+"english": "There is no backrest when the toilet lid is folded back.",
+"setting": "wall-hung toilet",
+"section": "5 Vanlige feil, p. 7 (PDF p. 7)"
+},
+{
+"translation_id": 1735,
+"ref": "REF-01156",
+"norwegian": "Spyleknapp for høyt plassert.",
+"english": "Flush button placed too high.",
+"setting": "flush button of a wall-hung toilet",
+"section": "5 Vanlige feil, p. 7 (PDF p. 7)"
+},
+{
+"translation_id": 1736,
+"ref": "REF-01156",
+"norwegian": "Ikke tilstrekkelig plass på begge sider av toalettet.",
+"english": "Not enough space on both sides of the toilet.",
+"setting": "combined toilet and bathroom, for example in a hotel",
+"section": "5 Vanlige feil, p. 7 (PDF p. 7)"
+},
+{
+"translation_id": 1737,
+"ref": "REF-01156",
+"norwegian": "For liten plass til å bevege seg mellom toalett- og dusjsone med hjelpemidler samt sikre tørr plassering av hjelpemidler utenfor dusj.",
+"english": "Too little space to move between the toilet and shower zones with aids, and to keep aids dry outside the shower.",
+"setting": "combined toilet and bathroom, for example in a hotel",
+"section": "5 Vanlige feil, p. 7 (PDF p. 7)"
+},
+{
+"translation_id": 1738,
+"ref": "REF-01156",
+"norwegian": "Dusjplass med støttehåndtak vilkårlig plassert.",
+"english": "A shower place with grab bars placed at random.",
+"setting": "combined toilet and bathroom, for example in a hotel",
+"section": "5 Vanlige feil, p. 7 (PDF p. 7)"
+},
+{
+"translation_id": 1739,
+"ref": "REF-01156",
+"norwegian": "Ustabil dusjkrakk med liten sitteflate.",
+"english": "An unsteady shower stool with a small seat.",
+"setting": "combined toilet and bathroom, for example in a hotel",
+"section": "5 Vanlige feil, p. 7 (PDF p. 7)"
+},
+{
+"translation_id": 1740,
+"ref": "REF-01156",
+"norwegian": "Dusjstang med dusjhode utenfor rekkevidde fra sittende stilling.",
+"english": "A shower rail with the shower head out of reach from a seated position.",
+"setting": "combined toilet and bathroom, for example in a hotel",
+"section": "5 Vanlige feil, p. 7 (PDF p. 7)"
+},
+{
+"translation_id": 1741,
+"ref": "REF-01156",
+"norwegian": "Vask i hjørne uten fri adkomst.",
+"english": "A washbasin in a corner, without clear access.",
+"setting": "washbasin in a corner of a toilet",
+"section": "5 Vanlige feil, p. 7 (PDF p. 7)"
+},
+{
+"translation_id": 1742,
+"ref": "REF-01156",
+"norwegian": "Vask, tørkerull og speil for høyt plassert.",
+"english": "Washbasin, paper roll and mirror placed too high.",
+"setting": "washbasin, paper roll and mirror of a toilet",
+"section": "5 Vanlige feil, p. 7 (PDF p. 7)"
+},
+{
+"translation_id": 1743,
+"ref": "REF-01156",
+"norwegian": "Adkomsten er vanskelig hvis sargen hindrer plass til bena i sittende stilling.",
+"english": "Access is difficult if the apron under the top takes the room for the legs when one is seated.",
+"setting": "washbasin built into a worktop",
+"section": "5 Vanlige feil, p. 7 (PDF p. 7)"
+},
+{
+"translation_id": 1744,
+"ref": "REF-01156",
+"norwegian": "Vask trukket inn på benkeplaten gjør det vanskelig å rekke vannet fra sittende. Dette gjelder også vask med sensor der det kan bli lang avstand fra vaskens forkant til vannet.",
+"english": "A washbasin set back on the worktop makes it hard to reach the water when seated. The same goes for a washbasin with a sensor, where it can be far from the front edge of the basin to the water.",
+"setting": "washbasin set back on a worktop, or with a sensor tap",
+"section": "5 Vanlige feil, p. 7 (PDF p. 7)"
+},
+{
+"translation_id": 1745,
+"ref": "REF-01156",
+"norwegian": "Fri gulvplass til snusirkel med diameter minimum 1,5 m foran toalett og minimum 0,9 m fri sideplass på begge sider av toalettet.",
+"english": "Clear floor space for a turning circle at least 1.5 m in diameter in front of the toilet, and at least 0.9 m clear at the side on both sides of the toilet.",
+"setting": "toilet and bathroom in a building for the public or a workplace; the building rules as the booklet quotes them in 2012: in front of the toilet",
+"section": "1 Tilgjengelig og brukbart for alle, p. 2 (PDF p. 2)"
+},
+{
+"translation_id": 1746,
+"ref": "REF-01156",
+"norwegian": "Fri gulvplass til snusirkel med diameter minimum 1,5 m foran toalett og minimum 0,9 m fri sideplass på begge sider av toalettet.",
+"english": "Clear floor space for a turning circle at least 1.5 m in diameter in front of the toilet, and at least 0.9 m clear at the side on both sides of the toilet.",
+"setting": "toilet and bathroom in a building for the public or a workplace; the building rules as the booklet quotes them in 2012: clear width on each side of the toilet",
+"section": "1 Tilgjengelig og brukbart for alle, p. 2 (PDF p. 2)"
+},
+{
+"translation_id": 1747,
+"ref": "REF-01156",
+"norwegian": "Fri passasjebredde på 0,9 m fram til toalett.",
+"english": "A clear passage 0.9 m wide up to the toilet.",
+"setting": "toilet and bathroom in a building for the public or a workplace; the building rules as the booklet quotes them in 2012: width of the way to the toilet",
+"section": "1 Tilgjengelig og brukbart for alle, p. 2 (PDF p. 2)"
+},
+{
+"translation_id": 1748,
+"ref": "REF-01156",
+"norwegian": "Avstand fra vegg til forkant toalett minimum 0,7 m.",
+"english": "Distance from the wall to the front edge of the toilet at least 0.7 m.",
+"setting": "toilet and bathroom in a building for the public or a workplace; the building rules as the booklet quotes them in 2012",
+"section": "1 Tilgjengelig og brukbart for alle, p. 2 (PDF p. 2)"
+},
+{
+"translation_id": 1749,
+"ref": "REF-01156",
+"norwegian": "Fri høyde under servant minimum 0,67 m.",
+"english": "Clear height under the washbasin at least 0.67 m.",
+"setting": "toilet and bathroom in a building for the public or a workplace; the building rules as the booklet quotes them in 2012: under the washbasin",
+"section": "1 Tilgjengelig og brukbart for alle, p. 2 (PDF p. 2)"
+},
+{
+"translation_id": 1750,
+"ref": "REF-01156",
+"norwegian": "Trinnfri dusjsone, minimum 1,6 x 1,3 m.",
+"english": "Step-free shower zone, at least 1.6 x 1.3 m.",
+"setting": "toilet and bathroom in a building for the public or a workplace; the building rules as the booklet quotes them in 2012: step-free shower zone, one side",
+"section": "1 Tilgjengelig og brukbart for alle, p. 2 (PDF p. 2)"
+},
+{
+"translation_id": 1751,
+"ref": "REF-01156",
+"norwegian": "Trinnfri dusjsone, minimum 1,6 x 1,3 m.",
+"english": "Step-free shower zone, at least 1.6 x 1.3 m.",
+"setting": "toilet and bathroom in a building for the public or a workplace; the building rules as the booklet quotes them in 2012: step-free shower zone, the other side",
+"section": "1 Tilgjengelig og brukbart for alle, p. 2 (PDF p. 2)"
+},
+{
+"translation_id": 1752,
+"ref": "REF-01156",
+"norwegian": "er det tilstrekkelig med 0,9 m fri plass på den ene siden av toalettet, forutsatt speilvendt utforming i annet toalett",
+"english": "it is enough to have 0.9 m of clear space on one side of the toilet, provided that another toilet is laid out as its mirror image",
+"setting": "toilet and bathroom in a building for the public or a workplace; the building rules as the booklet quotes them in 2012: on one side only, where another toilet nearby on the same floor is laid out the other way round",
+"section": "1 Tilgjengelig og brukbart for alle, p. 2 (PDF p. 2)"
+},
+{
+"translation_id": 1753,
+"ref": "REF-01156",
+"norwegian": "Toalett og bad - detaljer som teller",
+"english": "Toilets and bathrooms - details that matter",
+"setting": "title"
+},
+{
+"translation_id": 1754,
+"ref": "REF-01155",
+"norwegian": "Veileder i universell utforming",
+"english": "Guide to universal design",
+"setting": "title"
+}
+]
