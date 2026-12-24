@@ -1,0 +1,594 @@
+[
+ {
+  "translation_id": 822,
+  "row": "852",
+  "german": "im Flur ist eine Durchgangsbreite von ≥ 120 cm vorzusehen, mindestens ein Mal > 1,50 m × 1,50 m",
+  "english": "In the hall a passage width of ≥ 120 cm is to be provided, and at least once > 1.50 m × 1.50 m.",
+  "setting": "hall inside a dwelling, at least once; a square for turning, side length, not a circle",
+  "same_as_reviewed": 686
+ },
+ {
+  "translation_id": 823,
+  "row": "853",
+  "german": "leicht zu öffnen und schließen und sicher zu passieren ≤ 30 N, Moment ≤5Nm",
+  "english": "Easy to open and close and safe to pass through; ≤ 30 N, torque ≤ 5 Nm.",
+  "setting": "opening and closing the entrance door of a building with dwellings (the torque beside it waits on a unit); the same line stands in the catalogues for all three mobility-aid groups",
+  "same_as_reviewed": 661
+ },
+ {
+  "translation_id": 824,
+  "row": "854",
+  "german": "beidseitig nachrüstbare, hochklappbare Stützgriffe, Oberkante +28 cm über Sitz",
+  "english": "Folding support rails that can be fitted later on both sides, top edge +28 cm above the seat.",
+  "setting": "folding rails in a shower, above the shower seat; the same line stands in the catalogue for deaf and hard-of-hearing people, though it does not concern hearing",
+  "same_as_reviewed": 716
+ },
+ {
+  "translation_id": 825,
+  "row": "855",
+  "german": "Ein Gestaltungsschwerpunkt im Rahmen der zehn definierten MUSS-Kriterien bezieht sich auf den Eingangsbereich (4 Kategorie-A-Kriterien), wo lediglich 23 % der Befragten die MUSS-Kriterien als komplett zutreffend beurteilten.",
+  "english": "One focus for design among the ten defined must criteria is the entrance area (4 category A criteria), where only 23 % of the respondents judged the must criteria to be fully met.",
+  "setting": "entrance of the respondents' own buildings: bins, step-free entrance, letterbox and door together; the bathroom criteria are met for 34 %, the stair criteria for 73 %",
+  "same_as_reviewed": 816
+ },
+ {
+  "translation_id": 826,
+  "row": "856",
+  "german": "Zugang zum Gebäude verständliche Symbole",
+  "english": "Access to the building: understandable symbols",
+  "setting": "access to the building, for people with an intellectual disability who go out alone (group A); said by carers and parents, since none of the people concerned was interviewed. The cell reads on: 'leichte Sprache' (easy language)",
+  "same_as_reviewed": 817
+ },
+ {
+  "translation_id": 827,
+  "row": "857",
+  "german": "Wohnumfeld leichte Orientierung",
+  "english": "Surroundings of the dwelling: easy orientation",
+  "setting": "surroundings of the dwelling, for people with an intellectual disability who go out alone (group A); said by carers and parents",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 828,
+  "row": "858",
+  "german": "Aufzüge leichte Bedienbarkeit (z.B. eigener Schlüssel)",
+  "english": "[Stairs and] lifts: easy to work (e.g. a key of one's own)",
+  "setting": "stairs and lifts, for people with an intellectual disability who go out alone (group A); easy to work, for example with a key of one's own; said by carers and parents",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 829,
+  "row": "859",
+  "german": "Büro für Betreuer, Raum für Nachtdienst",
+  "english": "Office for carers, room for the night shift",
+  "setting": "group C, people who are never out alone: rooms for the staff who support them; an office alone is named for group B; said by carers and parents",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 830,
+  "row": "860",
+  "german": "Ausführung nicht befahr- oder begehbarer Rampen (Gefälle, Breite, Radius) (Neubau)",
+  "english": "ramps built so that they cannot be rolled or walked on (slope, width, radius) (new building)",
+  "setting": "defects named in expert reports on barrier-free building, 2011 and 2012; new buildings",
+  "same_as_reviewed": 753
+ },
+ {
+  "translation_id": 831,
+  "row": "861",
+  "german": "unzureichende Türbreiten und zu geringe Bewegungsflächen vor / hinter Türen (Neubau und Modernisierung)",
+  "english": "insufficient door widths and movement spaces too small in front of and behind doors (new building and modernisation)",
+  "setting": "defects named in expert reports on barrier-free building, 2011 and 2012; new and modernised buildings",
+  "same_as_reviewed": 754
+ },
+ {
+  "translation_id": 832,
+  "row": "862",
+  "german": "unzureichende Türbreiten und zu geringe Bewegungsflächen vor / hinter Türen (Neubau und Modernisierung)",
+  "english": "insufficient door widths and movement spaces too small in front of and behind doors (new building and modernisation)",
+  "setting": "defects named in expert reports on barrier-free building, 2011 and 2012; new and modernised buildings",
+  "same_as_reviewed": 754
+ },
+ {
+  "translation_id": 833,
+  "row": "863",
+  "german": "nicht nutzbare Bedienelemente an Türen (Kraftaufwand) (Anpassung eines Bestandsgebäudes)",
+  "english": "controls on doors that cannot be used (force needed) (adaptation of an existing building)",
+  "setting": "defect named in expert reports on barrier-free building, 2011 and 2012; adaptation of an existing building",
+  "same_as_reviewed": 756
+ },
+ {
+  "translation_id": 834,
+  "row": "864",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Ich kann leicht und erschütterungsarm mit dem Rollstuhl/Rollator auf dem Gehweg fahren. 28,9 % gesamt; HMG 1 35,9 (115); HMG 2 42,0 (50); HMG 3 38,7 (46)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: I can move easily and with little jolting on the pavement with the wheelchair or rollator. 28.9 % overall; group 1 35.9 (115); group 2 42.0 (50); group 3 38.7 (46)",
+  "setting": "path in front of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 835,
+  "row": "865",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Die Türklinke ist für mich gut erreichbar. 18,9 % gesamt; HMG 1 29,2 (26); HMG 2 16,4 (9); HMG 3 20,3 (14)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: The door handle is easy for me to reach. 18.9 % overall; group 1 29.2 (26); group 2 16.4 (9); group 3 20.3 (14)",
+  "setting": "entrance of a dwelling; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 836,
+  "row": "866",
+  "german": "Querneigung maximal 2,5 %, nur zur Abführung von Oberflächenwasser Längsneigung maximal 3 %",
+  "english": "Cross slope at most 2.5 %, only to drain surface water; longitudinal slope at most 3 %.",
+  "setting": "path to a dwelling, along its length; the same line stands in the catalogues for all three mobility-aid groups",
+  "same_as_reviewed": 651
+ },
+ {
+  "translation_id": 837,
+  "row": "867",
+  "german": "Teile mit maximal 6 % mit Zwischenpodesten nach maximal 10 m Länge",
+  "english": "Sections at most 6 %, with intermediate landings after at most 10 m of length.",
+  "setting": "sections of the path to a dwelling, with intermediate landings after at most 10 m; the same line stands in the catalogues for all three mobility-aid groups",
+  "same_as_reviewed": 652
+ },
+ {
+  "translation_id": 838,
+  "row": "868",
+  "german": "Teile mit maximal 6 % mit Zwischenpodesten nach maximal 10 m Länge",
+  "english": "Sections at most 6 %, with intermediate landings after at most 10 m of length.",
+  "setting": "length between intermediate landings on path sections of up to 6 %; the same line stands in the catalogues for all three mobility-aid groups",
+  "same_as_reviewed": 652
+ },
+ {
+  "translation_id": 839,
+  "row": "869",
+  "german": "Rollstuhlnutzer können Kanten von beispielsweise 3 cm und Neigungen von bis zu 6 % überwinden – Rollatornutzer haben damit größere Schwierigkeiten.",
+  "english": "Wheelchair users can get over edges of, for example, 3 cm and slopes of up to 6 % – rollator users have greater difficulties with these.",
+  "setting": "slopes on streets and paths, for wheelchair users; rollator users are said to have more difficulty with the same slope; no source is given",
+  "same_as_reviewed": 762
+ },
+ {
+  "translation_id": 840,
+  "row": "870",
+  "german": "In dem einen Fall (Abbildung 3) können blinde Menschen nicht ertasten, wo die Grenze zwischen Fahrbahn und Gehweg ist",
+  "english": "In the one case (figure 3) blind people cannot feel where the border between road and pavement is",
+  "setting": "newly rebuilt street crossing lowered to zero with no measure for people with a visual impairment",
+  "same_as_reviewed": 766
+ },
+ {
+  "translation_id": 841,
+  "row": "871",
+  "german": "können sehbehinderte Menschen die Bodenindikatoren nur schwer wahrnehmen, da die an die Bodenindikatoren angrenzenden Gehwegplatten in annähernd gleicher Farbe ausgeführt wurden.",
+  "english": "people with a visual impairment can hardly make out the tactile surface indicators, because the paving slabs next to them were laid in nearly the same colour.",
+  "setting": "newly rebuilt street crossing with tactile surface indicators and 3 cm kerbs",
+  "same_as_reviewed": 767
+ },
+ {
+  "translation_id": 842,
+  "row": "872",
+  "german": "In beiden Fällen können sich blinde und sehbehinderte Menschen aufgrund fehlender Richtungsfelder nicht ausrichten, um die gegenüberliegende Fahrbahnseite gefahrlos zu erreichen.",
+  "english": "In both cases blind people and people with a visual impairment cannot orient themselves, for want of direction fields, so as to reach the other side of the road without danger.",
+  "setting": "two newly rebuilt street crossings",
+  "same_as_reviewed": 768
+ },
+ {
+  "translation_id": 843,
+  "row": "873",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Klingel und Gegensprechanlage sind für mich gut erreichbar. 20,6 % gesamt; HMG 1 25,6 (42); HMG 2 29,7 (27); HMG 3 29,1 (32)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: Bell and intercom are easy for me to reach. 20.6 % overall; group 1 25.6 (42); group 2 29.7 (27); group 3 29.1 (32)",
+  "setting": "entrance of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 844,
+  "row": "874",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Der Briefkasten ist für mich ohne Hindernisse erreichbar und zu benutzen. 22,6 % gesamt; HMG 1 25,1 (58); HMG 2 29,2 (31); HMG 3 32,5 (37)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: I can reach and use the letterbox without obstacles. 22.6 % overall; group 1 25.1 (58); group 2 29.2 (31); group 3 32.5 (37)",
+  "setting": "letterbox of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 845,
+  "row": "875",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Stauräume und Griffe der Geräte sind problemlos erreichbar. 16,0 % gesamt; HMG 1 20,6 (44); HMG 2 19,8 (21); HMG 3 22,5 (27)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: Storage and the handles of appliances can be reached without problems. 16.0 % overall; group 1 20.6 (44); group 2 19.8 (21); group 3 22.5 (27)",
+  "setting": "kitchen of a dwelling; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 846,
+  "row": "876",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Die Küche bietet ausreichend Platz, um sich mit dem Hilfsmittel frei zu bewegen. 18,8 % gesamt; HMG 1 21,8 (83); HMG 2 29,1 (34); HMG 3 29,0 (40)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: The kitchen offers enough space to move freely with the aid. 18.8 % overall; group 1 21.8 (83); group 2 29.1 (34); group 3 29.0 (40)",
+  "setting": "kitchen of a dwelling; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 847,
+  "row": "877",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Die Fläche vor und neben dem WC ist ausreichend, um mich mit meinem Hilfsmittel frei zu bewegen und es gegebenenfalls abzustellen. 16,3 % gesamt; HMG 1 19,4 (118); HMG 2 24,7 (39); HMG 3 29,4 (53)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: The space in front of and beside the toilet is enough for me to move freely with my aid and to leave it there if need be. 16.3 % overall; group 1 19.4 (118); group 2 24.7 (39); group 3 29.4 (53)",
+  "setting": "toilet in a dwelling; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 848,
+  "row": "878",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Es ist genug Platz vorhanden, um mit dem Rollstuhl oder einem anderen Hilfsmittel zu wenden. 13,6 % gesamt; HMG 1 19,4 (32); HMG 2 26,2 (11); HMG 3 26,8 (11)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: There is enough space to turn with the wheelchair or another aid. 13.6 % overall; group 1 19.4 (32); group 2 26.2 (11); group 3 26.8 (11)",
+  "setting": "dwelling; the table does not name the room; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 849,
+  "row": "879",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Die Fenster kann ich leicht öffnen und schließen. 15,6 % gesamt; HMG 1 13,3 (27); HMG 2 16,8 (22); HMG 3 20,8 (30)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: I can open and close the windows easily. 15.6 % overall; group 1 13.3 (27); group 2 16.8 (22); group 3 20.8 (30)",
+  "setting": "windows of a dwelling; the last figure is printed '30)' without its opening bracket; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 850,
+  "row": "880",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Ich kann den Wasserhahn auch im Sitzen gut erreichen. 14,8 % gesamt; HMG 1 16,1 (31); HMG 2 24,4 (11); HMG 3 33,3 (20)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: I can reach the tap well while seated too. 14.8 % overall; group 1 16.1 (31); group 2 24.4 (11); group 3 33.3 (20)",
+  "setting": "washbasin in a dwelling; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 851,
+  "row": "881",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Es ist ausreichend Platz neben dem Bett, um sich mit dem Hilfsmittel zu bewegen und bei Bedarf umzusetzen. 12,4 % gesamt; HMG 1 14,8 (50); HMG 2 17,6 (13); HMG 3 18,9 (18)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: There is enough space beside the bed to move with the aid and to transfer if need be. 12.4 % overall; group 1 14.8 (50); group 2 17.6 (13); group 3 18.9 (18)",
+  "setting": "bedroom of a dwelling; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 852,
+  "row": "882",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Das Bett ist für mich von mindestens zwei Seiten problemlos erreichbar. 6,7 % gesamt; HMG 1 7,6 (44); HMG 2 8,9 (17); HMG 3 9,3 (19)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: I can reach the bed from at least two sides without problems. 6.7 % overall; group 1 7.6 (44); group 2 8.9 (17); group 3 9.3 (19)",
+  "setting": "bedroom of a dwelling; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 853,
+  "row": "883",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Ich kann mich im Sitzen und im Stehen im Spiegel über dem Waschbecken sehen. 11,3 % gesamt; HMG 1 12,6 (72); HMG 2 21,2 (32); HMG 3 20,2 (36)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: I can see myself seated and standing in the mirror above the washbasin. 11.3 % overall; group 1 12.6 (72); group 2 21.2 (32); group 3 20.2 (36)",
+  "setting": "bathroom of a dwelling; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 854,
+  "row": "884",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Ich kann auch im Sitzen über die Brüstung sehen. 8,7 % gesamt; HMG 1 10,0 (40); HMG 2 11,7 (13); HMG 3 15,2 (19)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: I can see over the parapet while seated too. 8.7 % overall; group 1 10.0 (40); group 2 11.7 (13); group 3 15.2 (19)",
+  "setting": "balcony or terrace of a dwelling; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 855,
+  "row": "885",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Aus einem Fenster meiner Wohnung kann ich auch sitzend heraussehen. 9,7 % gesamt; HMG 1 12,5 (40); HMG 2 16,4 (12); HMG 3 17,1 (14)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: I can look out of one window of my dwelling while seated too. 9.7 % overall; group 1 12.5 (40); group 2 16.4 (12); group 3 17.1 (14)",
+  "setting": "windows of a dwelling; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 856,
+  "row": "886",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Der Weg vor dem Haus ist ausreichend breit, so dass sich auch zwei Rollstuhlfahrer begegnen können. 9,2 % gesamt; HMG 1 9,1 (26); HMG 2 15,6 (14); HMG 3 13,7 (13)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: The path in front of the building is wide enough for two wheelchair users to pass each other. 9.2 % overall; group 1 9.1 (26); group 2 15.6 (14); group 3 13.7 (13)",
+  "setting": "path in front of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 857,
+  "row": "887",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: An der Toilette befinden sich Stützklappgriffe, die ich gut benutzen kann. 8,8 % gesamt; HMG 1 9,7 (74); HMG 2 12,1 (19); HMG 3 15,3 (27)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: At the toilet there are folding support rails that I can use well. 8.8 % overall; group 1 9.7 (74); group 2 12.1 (19); group 3 15.3 (27)",
+  "setting": "toilet in a dwelling; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 858,
+  "row": "888",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Der Gehweg vor dem Haus ist eben und fest, so dass er leicht und sicher passierbar ist. 25,0 % gesamt; sehbehindert GdB >80 30,1 (22); gehörlos GdB >80 15,0 (9)",
+  "english": "it does (rather) not apply and that impairs me, in per cent with the number of persons affected: The path in front of the building is even and firm, so that it can be passed easily and safely. 25.0 % overall; people with a visual impairment, degree of disability above 80, 30.1 (22); deaf, degree of disability above 80, 15.0 (9)",
+  "setting": "path in front of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 859,
+  "row": "889",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Die Stufen der Treppen im Haus sind bequem und gefahrlos begehbar. 20,7 % gesamt; sehbehindert GdB >80 26,9 (18); gehörlos GdB >80 23,4 (11)",
+  "english": "it does (rather) not apply and that impairs me, in per cent with the number of persons affected: The steps of the stairs in the building can be walked comfortably and without danger. 20.7 % overall; people with a visual impairment, degree of disability above 80, 26.9 (18); deaf, degree of disability above 80, 23.4 (11)",
+  "setting": "stairs in a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 860,
+  "row": "890",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Die Klingelschilder sind kontrastreich gestaltet und ohne Blendung durch Licht gut zu erkennen. 21,1 % gesamt; sehbehindert GdB >80 25,0 (40); gehörlos GdB >80 16,3 (13)",
+  "english": "it does (rather) not apply and that impairs me, in per cent with the number of persons affected: The bell plates are designed with strong contrast and easy to make out without dazzle from light. 21.1 % overall; people with a visual impairment, degree of disability above 80, 25.0 (40); deaf, degree of disability above 80, 16.3 (13)",
+  "setting": "entrance of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 861,
+  "row": "891",
+  "german": "Tabelle 1 – Flächenbedarf verschiedener Nutzer mit und ohne Hilfsmittel/Hilfsperson: Rollator DB 700",
+  "english": "Table 1 – Space needed by different users with and without aid or helper: rollator passage width 700.",
+  "setting": "passage width for a person with a rollator; the table cites the Swiss office for barrier-free building",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 862,
+  "row": "892",
+  "german": "Tabelle 1 – Flächenbedarf verschiedener Nutzer mit und ohne Hilfsmittel/Hilfsperson: manueller Rollstuhl, Hilfsperson (hinten) DB 700",
+  "english": "Table 1 – Space needed by different users with and without aid or helper: manual wheelchair, helper (behind) passage width 700.",
+  "setting": "passage width for a manual wheelchair with a helper behind; the table cites the Swiss office for barrier-free building",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 863,
+  "row": "811",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Der Hauseingang ist stufenlos und schwellenlos erreichbar. 25,3 % gesamt; HMG 1 32,0 (227); HMG 2 43,6 (68); HMG 3 43,9 (72)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: The entrance to the building can be reached without steps or thresholds. 25.3 % overall; group 1 32.0 (227); group 2 43.6 (68); group 3 43.9 (72)",
+  "setting": "entrance of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 864,
+  "row": "812",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Der Gehweg vor dem Haus ist eben und fest, so dass er leicht und sicher passierbar ist. 41,6 % gesamt; HMG 1 46,1 (101); HMG 2 47,6 (39); HMG 3 45,5 (35)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: The path in front of the building is even and firm, so that it can be passed easily and safely. 41.6 % overall; group 1 46.1 (101); group 2 47.6 (39); group 3 45.5 (35)",
+  "setting": "path in front of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 865,
+  "row": "813",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Insgesamt bietet die Wohnung ausreichend Platz, damit ich mich (mit meinem Hilfsmittel) frei bewegen kann. 26,6 % gesamt; HMG 1 31,2 (88); HMG 2 41,1 (30); HMG 3 43,9 (43)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: Overall the dwelling offers enough space for me to move freely (with my aid). 26.6 % overall; group 1 31.2 (88); group 2 41.1 (30); group 3 43.9 (43)",
+  "setting": "whole dwelling; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 866,
+  "row": "814",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Das Bad bietet ausreichend Platz, damit ich mich mit meinem Hilfsmittel bequem bewegen kann. Ich muss dafür nicht viel rangieren. 21,5 % gesamt; HMG 1 24,3 (150); HMG 2 29,2 (45); HMG 3 37,9 (67)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: The bathroom offers enough space for me to move comfortably with my aid. I do not have to manoeuvre much. 21.5 % overall; group 1 24.3 (150); group 2 29.2 (45); group 3 37.9 (67)",
+  "setting": "bathroom of a dwelling; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 867,
+  "row": "815",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Die Haustür lässt sich leicht öffnen und ich kann sicher durchfahren, bevor sie sich wieder schließt. 22,2 % gesamt; HMG 1 23,7 (122); HMG 2 34,4 (52); HMG 3 36,7 (61)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: The entrance door opens easily and I can pass through safely before it closes again. 22.2 % overall; group 1 23.7 (122); group 2 34.4 (52); group 3 36.7 (61)",
+  "setting": "entrance door of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 868,
+  "row": "816",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Der Flur ist breit genug, um ohne Rangieren durch alle Türen zu gelangen. 20,1 % gesamt; HMG 1 24,5 (95); HMG 2 30,8 (32); HMG 3 32,3 (42)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: The hall is wide enough to get through all doors without manoeuvring. 20.1 % overall; group 1 24.5 (95); group 2 30.8 (32); group 3 32.3 (42)",
+  "setting": "hall inside a dwelling; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 869,
+  "row": "817",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Die Handläufe sind durchgehend und ermöglichen einen sicheren Halt beim Benutzen der Treppe. 21,9 % gesamt; HMG 1 29,0 (56); HMG 2 22,2 (19); HMG 3 17,9 (15)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: The handrails are continuous and give a safe hold when using the stair. 21.9 % overall; group 1 29.0 (56); group 2 22.2 (19); group 3 17.9 (15)",
+  "setting": "stairs in a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 870,
+  "row": "818",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Die Stufen der Treppen sind bequem und gefahrlos begehbar ohne Stolper- oder Rutschgefahr. 21,2 % gesamt; HMG 1 28,7 (70); HMG 2 27,8 (25); HMG 3 28,6 (26)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: The steps of the stairs can be walked comfortably and without danger of tripping or slipping. 21.2 % overall; group 1 28.7 (70); group 2 27.8 (25); group 3 28.6 (26)",
+  "setting": "stairs in a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 871,
+  "row": "819",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Ich kann mich problemlos auf das WC setzen und wieder aufstehen. 23,6 % gesamt; HMG 1 24,5 (56); HMG 2 23,5 (23); HMG 3 34,5 (38)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: I can sit down on the toilet and get up again without problems. 23.6 % overall; group 1 24.5 (56); group 2 23.5 (23); group 3 34.5 (38)",
+  "setting": "toilet in a dwelling; the catalogue answers it with something to hold on to and a seat height of 46 to 48 cm; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 872,
+  "row": "820",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Die Armatur ist mit einer Hand zu bedienen. 27,9 % gesamt; HMG 1 23,9 (17); HMG 2 29,6 (8); HMG 3 50,0 (13)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: The tap can be worked with one hand. 27.9 % overall; group 1 23.9 (17); group 2 29.6 (8); group 3 50.0 (13)",
+  "setting": "bathroom of a dwelling; few answers; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 873,
+  "row": "821",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Es gibt eine Terrasse/Balkon, die/der schwellen- und stufenlos erreichbar ist. 17,3 % gesamt; HMG 1 20,1 (147); HMG 2 25,1 (47); HMG 3 27,1 (55)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: There is a terrace or balcony that can be reached without thresholds or steps. 17.3 % overall; group 1 20.1 (147); group 2 25.1 (47); group 3 27.1 (55)",
+  "setting": "balcony or terrace of a dwelling; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 874,
+  "row": "822",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Im Eingangsbereich besteht die Möglichkeit, das Hilfsmittel abzustellen. 16,4 % gesamt; HMG 1 18,7 (70); HMG 2 27,3 (30); HMG 3 30,1 (40)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: In the entrance area there is a possibility of leaving the aid. 16.4 % overall; group 1 18.7 (70); group 2 27.3 (30); group 3 30.1 (40)",
+  "setting": "entrance area of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 875,
+  "row": "823",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Es gibt einen Parkplatz für meine Wohnung, der sich in der Nähe des Hauseingangs befindet und ohne Hindernisse erreichbar ist. 16,4 % gesamt; HMG 1 20,2 (65); HMG 2 22,2 (20); HMG 3 18,4 (16)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: There is a parking space for my dwelling, near the entrance and reachable without obstacles. 16.4 % overall; group 1 20.2 (65); group 2 22.2 (20); group 3 18.4 (16)",
+  "setting": "parking space of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 876,
+  "row": "824",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Im Haus ist ein Aufzug vorhanden. 15,0 % gesamt; HMG 1 17,9 (134); HMG 2 24,8 (41); HMG 3 23,6 (41)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: There is a lift in the building. 15.0 % overall; group 1 17.9 (134); group 2 24.8 (41); group 3 23.6 (41)",
+  "setting": "building with dwellings; the report adds that ground-floor residents did not find it relevant, and that counting them out makes a lift the first priority; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 877,
+  "row": "825",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Der Bodenbelag ist auch bei Nässe gefahrlos begehbar. 15,4 % gesamt; HMG 1 17,5 (86); HMG 2 26,4 (31); HMG 3 25,0 (34)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: The floor covering can be walked on without danger even when wet. 15.4 % overall; group 1 17.5 (86); group 2 26.4 (31); group 3 25.0 (34)",
+  "setting": "bathroom of a dwelling; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 878,
+  "row": "826",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Es ist eine Rampe vorhanden, um den Hauseingang zu erreichen. 9,3 % gesamt; HMG 1 11,1 (106); HMG 2 19,6 (41); HMG 3 21,5 (47)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: There is a ramp to reach the entrance. 9.3 % overall; group 1 11.1 (106); group 2 19.6 (41); group 3 21.5 (47)",
+  "setting": "entrance of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 879,
+  "row": "827",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Das Waschbecken ist unterfahrbar. 8,7 % gesamt; HMG 1 9,1 (52); HMG 2 19,5 (25); HMG 3 26,4 (37)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: One can roll under the washbasin. 8.7 % overall; group 1 9.1 (52); group 2 19.5 (25); group 3 26.4 (37)",
+  "setting": "bathroom of a dwelling; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 880,
+  "row": "828",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: In der Küche sind Herd, Arbeitsfläche und Spüle unterfahrbar. 8,1 % gesamt; HMG 1 8,1 (68); HMG 2 16,3 (37); HMG 3 16,3 (42)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: In the kitchen one can roll under cooker, worktop and sink. 8.1 % overall; group 1 8.1 (68); group 2 16.3 (37); group 3 16.3 (42)",
+  "setting": "kitchen of a dwelling; the lowest-ranked of the kitchen questions, yet placed among the indispensable criteria for wheelchair users because its absence shuts them out of use; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 881,
+  "row": "829",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Die Badtür lässt sich nach außen öffnen. 10,6 % gesamt; HMG 1 11,4 (49); HMG 2 17,0 (18); HMG 3 22,6 (24)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: The bathroom door opens outwards. 10.6 % overall; group 1 11.4 (49); group 2 17.0 (18); group 3 22.6 (24)",
+  "setting": "bathroom of a dwelling; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 882,
+  "row": "830",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Beim Gehen in der Küche kann man sich durchgängig abstützen. 9,7 % gesamt; HMG 1 12,1 (26); HMG 2 11,4 (12); HMG 3 13,8 (15)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: When walking in the kitchen one can support oneself throughout. 9.7 % overall; group 1 12.1 (26); group 2 11.4 (12); group 3 13.8 (15)",
+  "setting": "kitchen of a dwelling; the catalogue answers it with a handrail along worktop, cooker and sink; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 883,
+  "row": "831",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Die Tür ist gut zu erkennen. 25,4 % gesamt; sehbehindert GdB >80 33,3 (11); gehörlos GdB >80 22,2 (4)",
+  "english": "it does (rather) not apply and that impairs me, in per cent with the number of persons affected: The door is easy to make out. 25.4 % overall; people with a visual impairment, degree of disability above 80, 33.3 (11); deaf, degree of disability above 80, 22.2 (4)",
+  "setting": "entrance door of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 884,
+  "row": "832",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Ich kann den Anfang und das Ende der Treppe deutlich erkennen. 21,7 % gesamt; sehbehindert GdB >80 25,0 (44); gehörlos GdB >80 29,7 (22)",
+  "english": "it does (rather) not apply and that impairs me, in per cent with the number of persons affected: I can clearly make out the beginning and the end of the stair. 21.7 % overall; people with a visual impairment, degree of disability above 80, 25.0 (44); deaf, degree of disability above 80, 29.7 (22)",
+  "setting": "stairs in a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 885,
+  "row": "833",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Die Stufen im Haus sind beim Hoch- und Runtergehen für mich gut erkennbar. 20,1 % gesamt; sehbehindert GdB >80 18,6 (18); gehörlos GdB >80 23,4 (11)",
+  "english": "it does (rather) not apply and that impairs me, in per cent with the number of persons affected: The steps in the building are easy for me to make out when going up and down. 20.1 % overall; people with a visual impairment, degree of disability above 80, 18.6 (18); deaf, degree of disability above 80, 23.4 (11)",
+  "setting": "stairs in a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 886,
+  "row": "834",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Die Handläufe sind durchgehend und ermöglichen einen sicheren Halt beim Benutzen der Treppe. 15,6 % gesamt; sehbehindert GdB >80 23,0 (14); gehörlos GdB >80 18,2 (8)",
+  "english": "it does (rather) not apply and that impairs me, in per cent with the number of persons affected: The handrails are continuous and give a safe hold when using the stair. 15.6 % overall; people with a visual impairment, degree of disability above 80, 23.0 (14); deaf, degree of disability above 80, 18.2 (8)",
+  "setting": "stairs in a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 887,
+  "row": "835",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Die Handläufe im Haus sind gut erkennbar. 14,1 % gesamt; sehbehindert GdB >80 14,3 (10); gehörlos GdB >80 23,1 (6)",
+  "english": "it does (rather) not apply and that impairs me, in per cent with the number of persons affected: The handrails in the building are easy to make out. 14.1 % overall; people with a visual impairment, degree of disability above 80, 14.3 (10); deaf, degree of disability above 80, 23.1 (6)",
+  "setting": "stairs in a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 888,
+  "row": "836",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Man erkennt an der Tür, wenn sie zum Öffnen freigegeben ist. 20,1 % gesamt; sehbehindert GdB >80 26,9 (18); gehörlos GdB >80 27,7 (44)",
+  "english": "it does (rather) not apply and that impairs me, in per cent with the number of persons affected: One can tell at the door when it is released for opening. 20.1 % overall; people with a visual impairment, degree of disability above 80, 26.9 (18); deaf, degree of disability above 80, 27.7 (44)",
+  "setting": "electrically released entrance door of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 889,
+  "row": "837",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Die Gegensprechanlage ist auch für Schwerhörige und Gehörlose geeignet. 18,0 % gesamt; sehbehindert GdB >80 10,7 (16); gehörlos GdB >80 22,7 (58)",
+  "english": "it does (rather) not apply and that impairs me, in per cent with the number of persons affected: The intercom is also suitable for hard-of-hearing and deaf people. 18.0 % overall; people with a visual impairment, degree of disability above 80, 10.7 (16); deaf, degree of disability above 80, 22.7 (58)",
+  "setting": "intercom at the entrance of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 890,
+  "row": "838",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Es gibt ein Lichtsignal, wenn jemand an der Tür klingelt. 12,3 % gesamt; sehbehindert GdB >80 7,6 (13); gehörlos GdB >80 20,1 (32)",
+  "english": "it does (rather) not apply and that impairs me, in per cent with the number of persons affected: There is a light signal when someone rings at the door. 12.3 % overall; people with a visual impairment, degree of disability above 80, 7.6 (13); deaf, degree of disability above 80, 20.1 (32)",
+  "setting": "dwelling; share of the respondents whose home lacks it who say the lack impairs them",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 891,
+  "row": "839",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Geräusche von außen stören in meiner Wohnung nicht. 16,0 % gesamt; sehbehindert GdB >80 13,9 (11); gehörlos GdB >80 20,2 (19)",
+  "english": "it does (rather) not apply and that impairs me, in per cent with the number of persons affected: Noises from outside do not disturb in my dwelling. 16.0 % overall; people with a visual impairment, degree of disability above 80, 13.9 (11); deaf, degree of disability above 80, 20.2 (19)",
+  "setting": "dwelling; answered by people registered as deaf as well; share of the respondents whose home lacks it who say the lack impairs them",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 892,
+  "row": "840",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Der Hauseingang ist hell genug beleuchtet, auch bei Regen. 23,2 % gesamt; sehbehindert GdB >80 26,7 (23); gehörlos GdB >80 15,9 (7)",
+  "english": "it does (rather) not apply and that impairs me, in per cent with the number of persons affected: The entrance is lit brightly enough, even in rain. 23.2 % overall; people with a visual impairment, degree of disability above 80, 26.7 (23); deaf, degree of disability above 80, 15.9 (7)",
+  "setting": "entrance of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 893,
+  "row": "841",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: In meinem Bad gibt es keine schwer erkennbaren Schwellen, Vorsprünge und Kanten an denen ich mich verletzen könnte. 17,7 % gesamt; sehbehindert GdB >80 20,0 (16); gehörlos GdB >80 24,6 (15)",
+  "english": "it does (rather) not apply and that impairs me, in per cent with the number of persons affected: In my bathroom there are no thresholds, projections or edges that are hard to make out and on which I could hurt myself. 17.7 % overall; people with a visual impairment, degree of disability above 80, 20.0 (16); deaf, degree of disability above 80, 24.6 (15)",
+  "setting": "bathroom of a dwelling; share of the respondents whose home lacks it who say the lack impairs them",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 894,
+  "row": "842",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: An der Badewanne sind Haltegriffe, die beim Ein- und Aussteigen helfen. 13,0 % gesamt; sehbehindert GdB >80 14,0 (25); gehörlos GdB >80 14,2 (22)",
+  "english": "it does (rather) not apply and that impairs me, in per cent with the number of persons affected: On the bathtub there are grab bars that help with getting in and out. 13.0 % overall; people with a visual impairment, degree of disability above 80, 14.0 (25); deaf, degree of disability above 80, 14.2 (22)",
+  "setting": "bathtub in a dwelling; share of the respondents whose home lacks it who say the lack impairs them",
+  "same_as_reviewed": null
+ },
+ {
+  "translation_id": 895,
+  "row": "705",
+  "german": "Lichte Höhe mindestens 220 cm taktile oder akustische Erfassbarkeit niedrigerer nicht begehbarer Bereiche",
+  "english": "Clear height at least 220 cm; lower areas, which cannot be walked through, can be detected by touch or hearing.",
+  "setting": "places in front of a dwelling where a person could strike their head",
+  "same_as_reviewed": null
+ }
+]

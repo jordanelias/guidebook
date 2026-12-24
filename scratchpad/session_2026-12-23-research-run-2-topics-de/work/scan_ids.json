@@ -507,5 +507,35 @@
 894,
 895
 ]
+},
+"REF-011262": {
+"scan_id": 173,
+"ref_id": "REF-01126",
+"catalogue_version": 67,
+"file": "session_2026-12-23-research-run-2-topics-de/df8c04fbf53ffc69-full-text.txt",
+"pages_read": 201,
+"pages_total": 201,
+"text_scope": "full",
+"dry_run": false
+},
+"REF-011272": {
+"scan_id": 174,
+"ref_id": "REF-01127",
+"catalogue_version": 67,
+"file": "session_2026-12-23-research-run-2-topics-de/c606ea552e72cbfc-full-text.txt",
+"pages_read": 19,
+"pages_total": 19,
+"text_scope": "full",
+"dry_run": false
+},
+"REF-011282": {
+"scan_id": 175,
+"ref_id": "REF-01128",
+"catalogue_version": 67,
+"file": "session_2026-12-23-research-run-2-topics-de/bd0a50393d7878ac-full-text.txt",
+"pages_read": 20,
+"pages_total": 20,
+"text_scope": "full",
+"dry_run": false
 }
 }

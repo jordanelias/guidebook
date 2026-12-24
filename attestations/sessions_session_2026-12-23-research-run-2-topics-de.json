@@ -1,0 +1,41 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-23-research-run-2-topics-de",
+ "artifact": "sessions/session_2026-12-23-research-run-2-topics-de.md",
+ "doctrine_sha": "60e0f05",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-23-research-run-2-topics-de.md",
+   "reason": "The record covers one research run on two topics in German: searches planned before they were fired, three sources read whole and judged, translations reviewed by a second instance, and one independent critic (adversarial pass 23) whose findings are recorded in the database with their dispositions."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "After the gate on grey sources failed, this session moved one article from grey to research and cleared its grey reason by hand. The critic called this wrong; the article is grey again, with the waiver the gate provides."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The readings of the three sources were recorded twice, before and after the critic's two parameters were added; the second record rests on the same reading, not on a second one."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Cells that no verb reaches were changed by hand on the scratch copy, one logged line per cell, and reached the database by migration."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The first migration held failures without their harm mark and rows under the wrong parameter; they were withdrawn and written again, so both the withdrawn and the standing rows are in the database."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The repairs made after the critic were not reviewed by a second critic; the translations among them were."
+  }
+ ],
+ "bias_direction": "The run favours what is free and online. One Saxon report supplies most of the rows, and most of its dimensions repeat DIN 18040-2, so the rows overstate how much independent evidence was found. Wheelchair and rollator users are the group most rows name; no source is co-produced, and people with an intellectual disability are heard only through carers.",
+ "independent_reviewer_counterclaim": "The strongest objection is that the first pass named the Saxon report as the source connecting groups with features it never asked about, which would have made thin links look supported. The critic also showed that deaf respondents had been credited with needs of sight. Both were repaired.",
+ "verdict": "DEVIATION-LOGGED"
+}

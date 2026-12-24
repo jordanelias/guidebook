@@ -1,0 +1,750 @@
+{
+"pslope.obs": {
+"observation_id": 392,
+"created": true,
+"verbatim": "scoped"
+},
+"pslope.term": {
+"term_id": "TERM-199",
+"canonical_en": "path slope along its length",
+"adjudication_id": 390,
+"from_surface_form": "Längsneigung",
+"from_ref_id": "REF-01126",
+"form_id": 2569,
+"form": "Längsneigung",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"pslope.param": {
+"parameter_id": 66,
+"term_id": "TERM-199",
+"canonical_en": "path slope along its length",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 390,
+"outcome": "NAMES-NEW",
+"quantity_kind": "gradient",
+"quantity_kind_source_url": "https://www.bauen-wohnen.sachsen.de/download/ENDBERICHT_Barrierefreies_Dokument.pdf",
+"quantity_kind_source_page": "169",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01126",
+"quantity_kind_quote": "Längsneigung maximal 3 %",
+"dry_run": false
+},
+"plen.obs": {
+"observation_id": 393,
+"created": true,
+"verbatim": "scoped"
+},
+"alias2515": {
+"table": "term_aliases",
+"form_id": 2515,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"alias2517": {
+"table": "term_aliases",
+"form_id": 2517,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"alias2518": {
+"table": "term_aliases",
+"form_id": 2518,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"alias2519": {
+"table": "term_aliases",
+"form_id": 2519,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"alias2521": {
+"table": "term_aliases",
+"form_id": 2521,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"alias2524": {
+"table": "term_aliases",
+"form_id": 2524,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"alias2525": {
+"table": "term_aliases",
+"form_id": 2525,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"alias2531": {
+"table": "term_aliases",
+"form_id": 2531,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"alias2535": {
+"table": "term_aliases",
+"form_id": 2535,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"alias2541": {
+"table": "term_aliases",
+"form_id": 2541,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"alias2563": {
+"table": "term_aliases",
+"form_id": 2563,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "NARROWER"
+},
+"dry_run": false
+},
+"alias2564": {
+"table": "term_aliases",
+"form_id": 2564,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"alias2566": {
+"table": "term_aliases",
+"form_id": 2566,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"ret686": {
+"extraction_id": 686,
+"retired": true,
+"retired_at": "2026-12-24 00:35",
+"dry_run": false
+},
+"ret684": {
+"extraction_id": 684,
+"retired": true,
+"retired_at": "2026-12-24 00:35",
+"dry_run": false
+},
+"ret685": {
+"extraction_id": 685,
+"retired": true,
+"retired_at": "2026-12-24 00:35",
+"dry_run": false
+},
+"ret798": {
+"extraction_id": 798,
+"retired": true,
+"retired_at": "2026-12-24 00:35",
+"dry_run": false
+},
+"ret721": {
+"extraction_id": 721,
+"retired": true,
+"retired_at": "2026-12-24 00:35",
+"dry_run": false
+},
+"ret694": {
+"extraction_id": 694,
+"retired": true,
+"retired_at": "2026-12-24 00:35",
+"dry_run": false
+},
+"ret751": {
+"extraction_id": 751,
+"retired": true,
+"retired_at": "2026-12-24 00:35",
+"dry_run": false
+},
+"ret846": {
+"extraction_id": 846,
+"retired": true,
+"retired_at": "2026-12-24 00:35",
+"dry_run": false
+},
+"ret847": {
+"extraction_id": 847,
+"retired": true,
+"retired_at": "2026-12-24 00:35",
+"dry_run": false
+},
+"ret788": {
+"extraction_id": 788,
+"retired": true,
+"retired_at": "2026-12-24 00:35",
+"dry_run": false
+},
+"ret789": {
+"extraction_id": 789,
+"retired": true,
+"retired_at": "2026-12-24 00:35",
+"dry_run": false
+},
+"ret790": {
+"extraction_id": 790,
+"retired": true,
+"retired_at": "2026-12-24 00:35",
+"dry_run": false
+},
+"ret791": {
+"extraction_id": 791,
+"retired": true,
+"retired_at": "2026-12-24 00:35",
+"dry_run": false
+},
+"ret801": {
+"extraction_id": 801,
+"retired": true,
+"retired_at": "2026-12-24 00:35",
+"dry_run": false
+},
+"ret802": {
+"extraction_id": 802,
+"retired": true,
+"retired_at": "2026-12-24 00:35",
+"dry_run": false
+},
+"ret803": {
+"extraction_id": 803,
+"retired": true,
+"retired_at": "2026-12-24 00:35",
+"dry_run": false
+},
+"root785": {
+"extraction_id": 785,
+"field": "root_type",
+"old": "measurement_primary",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"root786": {
+"extraction_id": 786,
+"field": "root_type",
+"old": "measurement_primary",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"root787": {
+"extraction_id": 787,
+"field": "root_type",
+"old": "measurement_primary",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"root792": {
+"extraction_id": 792,
+"field": "root_type",
+"old": "measurement_primary",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"root795": {
+"extraction_id": 795,
+"field": "root_type",
+"old": "measurement_primary",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"root848": {
+"extraction_id": 848,
+"field": "root_type",
+"old": "measurement_primary",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"root849": {
+"extraction_id": 849,
+"field": "root_type",
+"old": "measurement_primary",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"root850": {
+"extraction_id": 850,
+"field": "root_type",
+"old": "measurement_primary",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"root851": {
+"extraction_id": 851,
+"field": "root_type",
+"old": "measurement_primary",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"root778": {
+"extraction_id": 778,
+"field": "root_type",
+"old": "derived_calculation",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"root756": {
+"extraction_id": 756,
+"field": "root_type",
+"old": "committee_assertion",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"rref703": {
+"extraction_id": 703,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-01040",
+"changed": true,
+"dry_run": false
+},
+"root703": {
+"extraction_id": 703,
+"field": "root_type",
+"old": "untraced",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"rref732": {
+"extraction_id": 732,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-01040",
+"changed": true,
+"dry_run": false
+},
+"root732": {
+"extraction_id": 732,
+"field": "root_type",
+"old": "untraced",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"cmp797": {
+"extraction_id": 797,
+"field": "comparator",
+"old": "<=",
+"new": "=",
+"changed": true,
+"dry_run": false
+},
+"root598": {
+"extraction_id": 598,
+"field": "root_type",
+"old": "committee_assertion",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"root668": {
+"extraction_id": 668,
+"field": "root_type",
+"old": "committee_assertion",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"root669": {
+"extraction_id": 669,
+"field": "root_type",
+"old": "committee_assertion",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"root670": {
+"extraction_id": 670,
+"field": "root_type",
+"old": "committee_assertion",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"root671": {
+"extraction_id": 671,
+"field": "root_type",
+"old": "committee_assertion",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"ll1708": {
+"link_id": 1708,
+"extraction_id": 700,
+"retired": true,
+"dry_run": false
+},
+"ll1719": {
+"link_id": 1719,
+"extraction_id": 702,
+"retired": true,
+"dry_run": false
+},
+"ll1725": {
+"link_id": 1725,
+"extraction_id": 703,
+"retired": true,
+"dry_run": false
+},
+"ll1731": {
+"link_id": 1731,
+"extraction_id": 704,
+"retired": true,
+"dry_run": false
+},
+"ll1977": {
+"link_id": 1977,
+"extraction_id": 767,
+"retired": true,
+"dry_run": false
+},
+"ll1986": {
+"link_id": 1986,
+"extraction_id": 769,
+"retired": true,
+"dry_run": false
+},
+"ll1991": {
+"link_id": 1991,
+"extraction_id": 770,
+"retired": true,
+"dry_run": false
+},
+"ll1997": {
+"link_id": 1997,
+"extraction_id": 771,
+"retired": true,
+"dry_run": false
+},
+"ll2004": {
+"link_id": 2004,
+"extraction_id": 773,
+"retired": true,
+"dry_run": false
+},
+"ll2018": {
+"link_id": 2018,
+"extraction_id": 776,
+"retired": true,
+"dry_run": false
+},
+"ll2241": {
+"link_id": 2241,
+"extraction_id": 831,
+"retired": true,
+"dry_run": false
+},
+"ll2247": {
+"link_id": 2247,
+"extraction_id": 832,
+"retired": true,
+"dry_run": false
+},
+"ll2253": {
+"link_id": 2253,
+"extraction_id": 833,
+"retired": true,
+"dry_run": false
+},
+"ll2258": {
+"link_id": 2258,
+"extraction_id": 834,
+"retired": true,
+"dry_run": false
+},
+"ll2262": {
+"link_id": 2262,
+"extraction_id": 835,
+"retired": true,
+"dry_run": false
+},
+"ll2284": {
+"link_id": 2284,
+"extraction_id": 840,
+"retired": true,
+"dry_run": false
+},
+"ll2290": {
+"link_id": 2290,
+"extraction_id": 841,
+"retired": true,
+"dry_run": false
+},
+"ll2295": {
+"link_id": 2295,
+"extraction_id": 842,
+"retired": true,
+"dry_run": false
+},
+"ll2308": {
+"link_id": 2308,
+"extraction_id": 845,
+"retired": true,
+"dry_run": false
+},
+"ll2268": {
+"link_id": 2268,
+"extraction_id": 837,
+"retired": true,
+"dry_run": false
+},
+"ll2276": {
+"link_id": 2276,
+"extraction_id": 839,
+"retired": true,
+"dry_run": false
+},
+"m.deaf": {
+"match_id": "session_2026-12-23-resea-REF-01126-DEAF",
+"changed": true,
+"match_grade": "PARTIAL"
+},
+"m.mob": {
+"match_id": "session_2026-12-23-resea-REF-01126-MOB",
+"changed": true,
+"match_grade": "PARTIAL"
+},
+"src.grey": {
+"ref_id": "REF-01128",
+"field": "evidence_type",
+"changed": true,
+"was_chars": 8,
+"now_chars": 4,
+"type_was": "clinical",
+"type_now": "grey",
+"scope_was": "lower_control",
+"scope_now": "intrinsic",
+"tier_was": 3,
+"tier_now": 3,
+"nulled": [],
+"ledger_segment": "2026-12-24 evidence_type CORRECTED (Critic, pass 23: a narrative article in a trade journal, no measurements of its own, peer review not established; rule R5 is met by a waiver with its reason, not by another class.). Replaced text was: 'clinical'. scope 'lower_control' -> 'intrinsic'; tier 3 -> 3, derived from (evidence_type, scope) by the ratified ladder in the same statement as the type."
+},
+"lang403": {
+"table": "search_executions",
+"exec_id": 403,
+"was": {
+"language": "DE"
+},
+"now": {
+"language": "EN"
+},
+"dry_run": false
+},
+"lang404": {
+"table": "search_executions",
+"exec_id": 404,
+"was": {
+"language": "DE"
+},
+"now": {
+"language": "EN"
+},
+"dry_run": false
+},
+"lang384": {
+"table": "search_executions",
+"exec_id": 384,
+"was": {
+"language": "DE"
+},
+"now": {
+"language": "EN"
+},
+"dry_run": false
+},
+"s379": {
+"exec_id": 379,
+"appended": true,
+"chars": 670,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"plen.term": {
+"term_id": "TERM-200",
+"canonical_en": "length of a sloped path section between landings",
+"adjudication_id": 391,
+"from_surface_form": "Zwischenpodesten",
+"from_ref_id": "REF-01126",
+"form_id": 2570,
+"form": "Zwischenpodesten",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"plen.param": {
+"parameter_id": 67,
+"term_id": "TERM-200",
+"canonical_en": "length of a sloped path section between landings",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 391,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.bauen-wohnen.sachsen.de/download/ENDBERICHT_Barrierefreies_Dokument.pdf",
+"quantity_kind_source_page": "91",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01126",
+"quantity_kind_quote": "Zwischenpodesten nach maximal 10 m Länge",
+"dry_run": false
+},
+"del CON-0009": {
+"retired": "CON-0009",
+"dry_run": false
+},
+"con path": {
+"con_id": "CON-0010",
+"dry_run": false
+},
+"del CON-0006": {
+"retired": "CON-0006",
+"dry_run": false
+},
+"con space": {
+"con_id": "CON-0011",
+"dry_run": false
+},
+"g.asr": {
+"gap_id": "GAP-681",
+"dry_run": false
+},
+"nGAP-674": {
+"gap_id": "GAP-674",
+"appended": true,
+"status": "OPEN",
+"chars": 1314
+},
+"nGAP-675": {
+"gap_id": "GAP-675",
+"appended": true,
+"status": "OPEN",
+"chars": 735
+},
+"nGAP-676": {
+"gap_id": "GAP-676",
+"appended": true,
+"status": "OPEN",
+"chars": 448
+},
+"nGAP-677": {
+"gap_id": "GAP-677",
+"appended": true,
+"status": "OPEN",
+"chars": 488
+},
+"nGAP-678": {
+"gap_id": "GAP-678",
+"appended": true,
+"status": "OPEN",
+"chars": 525
+},
+"c262": {
+"candidate_id": 262,
+"was": "PENDING-VERIFICATION",
+"now": "PENDING-VERIFICATION",
+"admitted_ref_id": null,
+"suggested_slug": "stair-ramp-threshold-biomechanics-accessibility"
+},
+"cand trier": {
+"candidate_id": "270",
+"dry_run": false
+},
+"cand bremen": {
+"candidate_id": "271",
+"dry_run": false
+},
+"cand schmucker": {
+"candidate_id": "272",
+"dry_run": false
+},
+"cand konieczny": {
+"candidate_id": "273",
+"dry_run": false
+}
+}
