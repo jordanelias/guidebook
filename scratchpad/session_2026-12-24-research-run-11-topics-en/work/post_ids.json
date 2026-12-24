@@ -1,0 +1,875 @@
+{
+"ln107d465": {
+"link_id": 11183,
+"extraction_id": 107,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln107A-EFFORT": {
+"link_id": 11184,
+"extraction_id": 107,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln108d465": {
+"link_id": 11185,
+"extraction_id": 108,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln108A-EFFORT": {
+"link_id": 11186,
+"extraction_id": 108,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"am207": {
+"extraction_id": 207,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"ln207MOB": {
+"link_id": 11187,
+"extraction_id": 207,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln207d465": {
+"link_id": 11188,
+"extraction_id": 207,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln207A-REACH": {
+"link_id": 11189,
+"extraction_id": 207,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"am208": {
+"extraction_id": 208,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"ln208MOB": {
+"link_id": 11190,
+"extraction_id": 208,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln208d465": {
+"link_id": 11191,
+"extraction_id": 208,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln208A-REACH": {
+"link_id": 11192,
+"extraction_id": 208,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"am210": {
+"extraction_id": 210,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"ln210BLIND": {
+"link_id": 11193,
+"extraction_id": 210,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ALL",
+"BLIND"
+],
+"dry_run": false
+},
+"ln210b210": {
+"link_id": 11194,
+"extraction_id": 210,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"ALL",
+"BLIND"
+],
+"dry_run": false
+},
+"ln210A-NOSIGHT": {
+"link_id": 11195,
+"extraction_id": 210,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"ALL",
+"BLIND"
+],
+"dry_run": false
+},
+"am211": {
+"extraction_id": 211,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"ln211d465": {
+"link_id": 11196,
+"extraction_id": 211,
+"lens": "icf_code",
+"code": "d465",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln211A-REACH": {
+"link_id": 11197,
+"extraction_id": 211,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"am223": {
+"extraction_id": 223,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"ln223BLIND": {
+"link_id": 11198,
+"extraction_id": 223,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"ln223b210": {
+"link_id": 11199,
+"extraction_id": 223,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"ln223A-NOSIGHT": {
+"link_id": 11200,
+"extraction_id": 223,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"MOB",
+"BLIND"
+],
+"dry_run": false
+},
+"am224": {
+"extraction_id": 224,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"ln224d465": {
+"link_id": 11201,
+"extraction_id": 224,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln224A-REACH": {
+"link_id": 11202,
+"extraction_id": 224,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"am225": {
+"extraction_id": 225,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"ln225d465": {
+"link_id": 11203,
+"extraction_id": 225,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln225A-REACH": {
+"link_id": 11204,
+"extraction_id": 225,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"am251": {
+"extraction_id": 251,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"ln251d465": {
+"link_id": 11205,
+"extraction_id": 251,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln251A-EFFORT": {
+"link_id": 11206,
+"extraction_id": 251,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"am389": {
+"extraction_id": 389,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am399": {
+"extraction_id": 399,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am400": {
+"extraction_id": 400,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"rl192": {
+"link_id": 192,
+"extraction_id": 207,
+"retired": true,
+"dry_run": false
+},
+"rl193": {
+"link_id": 193,
+"extraction_id": 208,
+"retired": true,
+"dry_run": false
+},
+"rl195": {
+"link_id": 195,
+"extraction_id": 210,
+"retired": true,
+"dry_run": false
+},
+"rl208": {
+"link_id": 208,
+"extraction_id": 223,
+"retired": true,
+"dry_run": false
+},
+"st107": {
+"extraction_id": 107,
+"field": "setting",
+"old": null,
+"new": "ramp",
+"changed": true,
+"dry_run": false
+},
+"st108": {
+"extraction_id": 108,
+"field": "setting",
+"old": null,
+"new": "ramp in an existing building, at most 1 m high, whose structure makes 1:12 difficult, and only where staff are always there to help; a relaxation",
+"changed": true,
+"dry_run": false
+},
+"st251": {
+"extraction_id": 251,
+"field": "setting",
+"old": null,
+"new": "ramp",
+"changed": true,
+"dry_run": false
+},
+"un107": {
+"extraction_id": 107,
+"field": "claimed_unit",
+"old": "rise:run ratio (maximum; the rule writes 12분의 1)",
+"new": "rise:run ratio",
+"changed": true,
+"dry_run": false
+},
+"un108": {
+"extraction_id": 108,
+"field": "claimed_unit",
+"old": "rise:run ratio (conditional relaxation ceiling; all three conditions required)",
+"new": "rise:run ratio",
+"changed": true,
+"dry_run": false
+},
+"sec211": {
+"extraction_id": 211,
+"field": "source_section",
+"old": "Enforcement Rule of the Act on the Promotion of Convenience for Persons with Disabilities, Seniors and Pregnant Women, Annex 1, item 8(나)(1)(가)",
+"new": "별표 1, 13.나.(1)(가), PDF p. 11",
+"changed": true,
+"dry_run": false
+},
+"rt209": {
+"extraction_id": 209,
+"retired": true,
+"retired_at": "2026-12-24 20:40",
+"dry_run": false
+},
+"rt215": {
+"extraction_id": 215,
+"retired": true,
+"retired_at": "2026-12-24 20:40",
+"dry_run": false
+},
+"tr207": {
+"translation_id": 2667,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"tr208": {
+"translation_id": 2668,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g090": {
+"closed": "GAP-090",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 20:40",
+"resolved_by_session": "session_2026-12-24-research-run-11-topics-en",
+"resolution_kind": "reason",
+"resolution_ref": "The check never needed a cut quote. Both fragments are withdrawn and their sentences written whole: extractions 3401 and 3400.",
+"dry_run": false
+},
+"l1": {
+"ref_id": "REF-01187",
+"dry_run": false
+},
+"l2": {
+"ref_id": "REF-01188",
+"dry_run": false
+},
+"l3": {
+"ref_id": "REF-01189",
+"dry_run": false
+},
+"l4": {
+"ref_id": "REF-01190",
+"dry_run": false
+},
+"l5": {
+"ref_id": "REF-01191",
+"dry_run": false
+},
+"mHb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mHf": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mBb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mBf": {
+"logged": true,
+"status_set": "deferred",
+"dry_run": false
+},
+"ls REF-01031 accessible-bathroom-and-grab-bar": {
+"ref_id": "REF-01031",
+"slug": "accessible-bathroom-and-grab-bar",
+"local_ref_id": "KR-80",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Toilets, urinals, washbasins, baths, showers and their grab rails (items 13 to 15).",
+"dry_run": false
+},
+"ls REF-01031 reach-range-and-accessible-controls": {
+"ref_id": "REF-01031",
+"slug": "reach-range-and-accessible-controls",
+"local_ref_id": "KR-80",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Heights of handles, switches, bells, machines and telephones.",
+"dry_run": false
+},
+"ls REF-01031 visual-impairment-built-environment": {
+"ref_id": "REF-01031",
+"slug": "visual-impairment-built-environment",
+"local_ref_id": "KR-80",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Tactile paving, braille signs, tactile plans, voice guides, objects that stand into a way (items 6 to 9, 16, 17).",
+"dry_run": false
+},
+"ls REF-01031 stair-ramp-threshold-biomechanics-accessibility": {
+"ref_id": "REF-01031",
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "KR-80",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Ramps, stairs, handrails and entrances without steps (items 1, 5, 8, 12).",
+"dry_run": false
+},
+"ls REF-01031 threshold-and-level-access": {
+"ref_id": "REF-01031",
+"slug": "threshold-and-level-access",
+"local_ref_id": "KR-80",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Level entrances and the 2 cm allowed (items 1, 5, 6).",
+"dry_run": false
+},
+"ls REF-01031 assistive-listening-systems": {
+"ref_id": "REF-01031",
+"slug": "assistive-listening-systems",
+"local_ref_id": "KR-80",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Hearing equipment in halls (item 20).",
+"dry_run": false
+},
+"ls REF-01031 visual-alerting-and-wayfinding-light": {
+"ref_id": "REF-01031",
+"slug": "visual-alerting-and-wayfinding-light",
+"local_ref_id": "KR-80",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Flashing alarms and door lights for deaf people (items 18, 19).",
+"dry_run": false
+},
+"ls REF-01031 jurisdiction-matrix-accessibility-standards": {
+"ref_id": "REF-01031",
+"slug": "jurisdiction-matrix-accessibility-standards",
+"local_ref_id": "KR-80",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Annex 1 of the Korean rule, read whole.",
+"dry_run": false
+},
+"ls REF-01186 threshold-and-level-access": {
+"ref_id": "REF-01186",
+"slug": "threshold-and-level-access",
+"local_ref_id": "DK-80",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "A threshold of 2.5 cm tried by users of wheelchairs and rollators.",
+"dry_run": false
+},
+"ls REF-01186 residential-kitchen-and-task-surfaces": {
+"ref_id": "REF-01186",
+"slug": "residential-kitchen-and-task-surfaces",
+"local_ref_id": "DK-80",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Shelves, counter, legroom and floor of a kitchen tried by thirty older people.",
+"dry_run": false
+},
+"ls REF-01186 reach-range-and-accessible-controls": {
+"ref_id": "REF-01186",
+"slug": "reach-range-and-accessible-controls",
+"local_ref_id": "DK-80",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "What wheelchair and rollator users reached in cupboards.",
+"dry_run": false
+},
+"ls REF-01186 accessible-design-failures-poor-performance": {
+"ref_id": "REF-01186",
+"slug": "accessible-design-failures-poor-performance",
+"local_ref_id": "DK-80",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "A kitchen built to standard that did not serve many of those it was meant for.",
+"dry_run": false
+},
+"ls REF-01185 deaf-classroom-reverberation-time": {
+"ref_id": "REF-01185",
+"slug": "deaf-classroom-reverberation-time",
+"local_ref_id": "GB-80",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Reverberation, noise and signal-to-noise ratio for classrooms of deaf children.",
+"dry_run": false
+},
+"ls REF-01185 deaf-acoustic-built-environment": {
+"ref_id": "REF-01185",
+"slug": "deaf-acoustic-built-environment",
+"local_ref_id": "GB-80",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Reverberation, noise and signal-to-noise ratio for classrooms of deaf children.",
+"dry_run": false
+},
+"con1": {
+"con_id": "CON-0047",
+"dry_run": false
+},
+"con2": {
+"con_id": "CON-0048",
+"dry_run": false
+},
+"con3": {
+"con_id": "CON-0049",
+"dry_run": false
+},
+"con4": {
+"con_id": "CON-0050",
+"dry_run": false
+},
+"g1": {
+"gap_id": "GAP-916",
+"dry_run": false
+},
+"g2": {
+"gap_id": "GAP-917",
+"dry_run": false
+},
+"fwd": {
+"exec_id": 520,
+"slug": null,
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false
+},
+"n1": {
+"candidate_id": "664",
+"dry_run": false
+},
+"n2": {
+"candidate_id": "665",
+"dry_run": false
+},
+"n3": {
+"candidate_id": "666",
+"dry_run": false
+},
+"n4": {
+"candidate_id": "667",
+"dry_run": false
+},
+"g3": {
+"gap_id": "GAP-918",
+"dry_run": false
+}
+}

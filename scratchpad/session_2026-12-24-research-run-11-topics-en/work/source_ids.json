@@ -1,0 +1,218 @@
+{
+"B.c": {
+"candidate_id": "641",
+"dry_run": false
+},
+"H.c": {
+"candidate_id": "642",
+"dry_run": false
+},
+"bs.c": {
+"candidate_id": "643",
+"dry_run": false
+},
+"tp1.c": {
+"candidate_id": "644",
+"dry_run": false
+},
+"tp2.c": {
+"candidate_id": "645",
+"dry_run": false
+},
+"tp3.c": {
+"candidate_id": "646",
+"dry_run": false
+},
+"ssd.c": {
+"candidate_id": "647",
+"dry_run": false
+},
+"whar.c": {
+"candidate_id": "648",
+"dry_run": false
+},
+"arise.c": {
+"candidate_id": "649",
+"dry_run": false
+},
+"edw.c": {
+"candidate_id": "650",
+"dry_run": false
+},
+"jac.c": {
+"candidate_id": "651",
+"dry_run": false
+},
+"auc.c": {
+"candidate_id": "652",
+"dry_run": false
+},
+"uw.c": {
+"candidate_id": "653",
+"dry_run": false
+},
+"aaa.c": {
+"candidate_id": "654",
+"dry_run": false
+},
+"asha.c": {
+"candidate_id": "655",
+"dry_run": false
+},
+"hr1.c": {
+"candidate_id": "656",
+"dry_run": false
+},
+"hr2.c": {
+"candidate_id": "657",
+"dry_run": false
+},
+"scot.c": {
+"candidate_id": "658",
+"dry_run": false
+},
+"gron.c": {
+"candidate_id": "659",
+"dry_run": false
+},
+"naap.c": {
+"candidate_id": "660",
+"dry_run": false
+},
+"paj.c": {
+"candidate_id": "661",
+"dry_run": false
+},
+"kin.c": {
+"candidate_id": "662",
+"dry_run": false
+},
+"asp.c": {
+"candidate_id": "663",
+"dry_run": false
+},
+"res621": {
+"candidate_id": 621,
+"was": "PENDING-VERIFICATION",
+"now": "EXHAUSTED",
+"admitted_ref_id": null,
+"suggested_slug": "acoustics-speech-intelligibility-disability"
+},
+"res370": {
+"candidate_id": 370,
+"was": "PENDING-VERIFICATION",
+"now": "EXHAUSTED",
+"admitted_ref_id": null,
+"suggested_slug": "stair-ramp-threshold-biomechanics-accessibility"
+},
+"res431": {
+"candidate_id": 431,
+"was": "PENDING-VERIFICATION",
+"now": "EXHAUSTED",
+"admitted_ref_id": null,
+"suggested_slug": "stair-ramp-threshold-biomechanics-accessibility"
+},
+"res589": {
+"candidate_id": 589,
+"was": "PENDING-VERIFICATION",
+"now": "EXHAUSTED",
+"admitted_ref_id": null,
+"suggested_slug": "acoustics-speech-intelligibility-disability"
+},
+"res504": {
+"candidate_id": 504,
+"was": "PENDING-VERIFICATION",
+"now": "PENDING-VERIFICATION",
+"admitted_ref_id": null,
+"suggested_slug": "acoustics-speech-intelligibility-disability"
+},
+"res451": {
+"candidate_id": 451,
+"was": "PENDING-VERIFICATION",
+"now": "PENDING-VERIFICATION",
+"admitted_ref_id": null,
+"suggested_slug": "stair-ramp-threshold-biomechanics-accessibility"
+},
+"res173": {
+"candidate_id": 173,
+"was": "PENDING-VERIFICATION",
+"now": "PENDING-VERIFICATION",
+"admitted_ref_id": null,
+"suggested_slug": null
+},
+"res587": {
+"candidate_id": 587,
+"was": "PENDING-VERIFICATION",
+"now": "PENDING-VERIFICATION",
+"admitted_ref_id": null,
+"suggested_slug": "acoustics-speech-intelligibility-disability"
+},
+"B": {
+"ref_id": "REF-01185",
+"linked_slug": "acoustics-speech-intelligibility-disability",
+"local_ref_id": "GB-80",
+"dry_run": false
+},
+"H": {
+"ref_id": "REF-01186",
+"linked_slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "DK-80",
+"dry_run": false
+},
+"Bn": {
+"ref_id": "REF-01185",
+"field": "notes",
+"changed": true,
+"was_chars": 0,
+"now_chars": 427
+},
+"Hn": {
+"ref_id": "REF-01186",
+"field": "notes",
+"changed": true,
+"was_chars": 0,
+"now_chars": 199
+},
+"B.r": {
+"candidate_id": 641,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01185",
+"suggested_slug": "acoustics-speech-intelligibility-disability"
+},
+"B.l": {
+"exec_id": 514,
+"ref_id": "REF-01185",
+"changed": true,
+"edge_added": true,
+"candidates": [
+641
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"H.r": {
+"candidate_id": 642,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01186",
+"suggested_slug": "stair-ramp-threshold-biomechanics-accessibility"
+},
+"H.l": {
+"exec_id": 518,
+"ref_id": "REF-01186",
+"changed": true,
+"edge_added": true,
+"candidates": [
+642
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+}
+}
