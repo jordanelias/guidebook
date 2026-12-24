@@ -95,6 +95,5 @@ for Bremen and Lower Saxony, then the kerb report V 242 at its new address, whic
 
 `SELECT count(*) FROM <table> WHERE created_by_session = 'session_2026-12-24-research-run-3-parameter'` for any table (withdrawn figures carry
 `retired_at`). The unit: `python3 scripts/db.py worklist --parameter 3`. Problems and hand fixes: `issues.jsonl`, `refusals.jsonl` and
-`spot-repairs.jsonl` in `scratchpad/session_2026-12-24-research-run-3-parameter/`, loaded into the register (`db.py issues`). One problem met
-after the last load, `emitted-update-order-breaks-unique`, stands in `issues.jsonl` only. A migration that could not apply for that reason was
-committed locally, never applied or pushed, and removed in the next commit.
+`spot-repairs.jsonl` in `scratchpad/session_2026-12-24-research-run-3-parameter/`, loaded into the register (`db.py issues`). A migration that could
+not apply was committed locally, never applied or pushed, and removed in the next commit.
