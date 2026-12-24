@@ -173,7 +173,7 @@
   "--category",
   "EG",
   "--priority",
-  "P1",
+  "P2",
   "--parameter",
   "3",
   "--identity",
@@ -181,6 +181,6 @@
   "--distinct-from",
   "GAP-268",
   "--description",
-  "TWO TIER 2 FIGURES FOR RAMP SLOPE CANNOT BE READ BY THE ENGINE, SO THE CELL WOULD SHOW A FULL CIRCLE AND NO VALUE. Since the owner put REF-01025 and REF-01029 at tier 2 (OD-176, 2026-12-24), extractions 94 (1:20) and 101 (8%) are the governing figures of ramp gradient for MOB; before, the engine answered at most 6 percent, half circle, from tier 3. WHY: 94 has prose beside its unit in claimed_unit; 101 has the percent sign inside claimed_value ('8%'), and prose in its unit too. Tried on copies: 94's unit reduced to 'rise:run ratio' gives at most 5 percent; 101 is read only once its value is '8'. Extractions 98, 99, 100, 103 and 105 have 101's fault. JUDGMENTS OWED BEFORE THE CELL IS DETERMINED: (1) once readable, 94 sets the value at 5 percent, full circle, and it is a requested standard, not a measurement, from an organisation for people with intellectual disability (population match PROXY for MOB); (2) 101 holds one of two limits by ramp length, and by its own note echoes a Spanish order since repealed, which only the note says: echo_of is empty and the engine does not read it, and the presumption of an echo (OR-19) was given for grey sources; (3) both sources keep metadata_quality GREY, and which column makes a basis grey is open (glossary section 7, item 15), so the full circle rests on evidence_type alone. The state is held at provisional only by determination gate 1, which concerns REF-01002."
+  "TWO OF THREE GOVERNING TIER 2 FIGURES FOR RAMP SLOPE CANNOT BE READ BY THE ENGINE. The owner put REF-01025 and REF-01029 at tier 2 (OD-176, 2026-12-24), so extractions 94 (1:20) and 101 (8%) govern ramp gradient for MOB beside extraction 1464 (5 percent, REF-01147). Run on a copy, the engine answers at most 5 percent, full circle, 'composed from 1 of 3 governing claims'. WHY: 94 has prose beside its unit in claimed_unit; 101 has the percent sign inside claimed_value ('8%'), and prose in its unit too. Tried on copies: 94 is read once its unit is 'rise:run ratio' (1:20 is 5 percent, the same value), 101 once its value is '8' and its unit '%'; changing its value alone makes the units disagree and the cell loses its figure. With both done the answer is still 5 percent. Extractions 98, 99, 100, 103 and 105 have 101's fault. TO WEIGH AT JUDGMENT: (1) 94 is a requested standard, not a measurement, from an organisation for people with intellectual disability (population match PROXY for MOB); (2) 101 holds one of two limits by ramp length, and by its own note echoes a Spanish order since repealed, which only the note says: echo_of is empty and the engine does not read it, and the presumption of an echo (OR-19) was given for grey sources; (3) both sources keep metadata_quality GREY, and which column makes a basis grey is open (glossary section 7, item 15). The state is held at provisional only by determination gate 1, which concerns REF-01002."
  ]
 ]

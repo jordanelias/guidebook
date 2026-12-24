@@ -1,0 +1,33 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-24-od-176-organisations",
+ "artifact": "sessions/session_2026-12-24-od-176-organisations.md",
+ "doctrine_sha": "f6d6e7b",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-24-od-176-organisations.md",
+   "reason": "The record gives the owner's words, each source changed, what the engine answers before and after, and one independent critic (adversarial pass 28) with its findings and their dispositions."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The owner's answer was applied before it stood in the ledger, which another session writes; the words are in the session record and on each source."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The rows were written a second time on a newer main after the critic had read the first writing; no second critic read the result."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The owner was not reminded, before answering OD-175, that a ruling of 2026-11-06 had kept REF-00468 grey. The supersession is now recorded on the source and in GAP-075, and the owner has been told."
+  }
+ ],
+ "bias_direction": "Letters, a policy statement and a method now stand at the full circle beside syntheses and guidance. Two of them carry ramp slope figures that are a request and a repeated code value, so the marker says more about who speaks than about how the figure was found.",
+ "independent_reviewer_counterclaim": "The strongest objection is that the full circle rests on the source's type alone, while the same rows still carry a grey metadata quality and the owner has not ruled which column makes a basis grey. It is written into GAP-821.",
+ "verdict": "DEVIATION-LOGGED"
+}

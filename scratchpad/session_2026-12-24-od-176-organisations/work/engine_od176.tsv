@@ -1,2 +1,2 @@
 parameter	lens	code	before	after	before, direction supplied	after, direction supplied	differs
-3	identity_code	MOB	('provisional', '◐', None, 6.0, '%', 0)	('provisional', '●', None, None, None, 0)	('provisional', '◐', None, 6.0, '%', 0)	('provisional', '●', None, None, None, 0)	today
+3	identity_code	MOB	('provisional', '●', None, 5.0, '%', 0)	('provisional', '●', None, 5.0, '%', 0)	('provisional', '●', None, 5.0, '%', 0)	('provisional', '●', None, 5.0, '%', 0)	no
