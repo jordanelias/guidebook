@@ -226,6 +226,32 @@ def web_record(d, ts):
     return rec
 
 
+def save_result_list(root, stem, d, ts):
+    """Save a WebSearch's own list of results (titles and addresses, never the model-written summary beside them) as a
+    payload of the running session, so that the logged search can name it (`log-search --result-artefact`) and count
+    towards the stopping rule (GAP-729). Its manifest line carries the query, which retrieval_log.check_artefact_link
+    compares with the logged one; its `url` names no address, so it can never pass for the retrieval of a source.
+    Returns the artefact path, or None for any other tool, no running session, or a response that holds no list."""
+    tr=d.get("tool_response")
+    q=(d.get("tool_input") or {}).get("query") if isinstance(d.get("tool_input"),dict) else None
+    if d.get("tool_name")!="WebSearch" or not stem or not q or not isinstance(tr,dict):
+        return None
+    lists=[r["content"] for r in tr.get("results") or [] if isinstance(r,dict) and isinstance(r.get("content"),list)]
+    if not lists:
+        return None                       # an engine error comes back as text: no list, so nothing to count
+    body=json.dumps({"query":q,"results":[{"title":x.get("title"),"url":x.get("url")} for l in lists for x in l]},
+                    ensure_ascii=False,indent=1).encode("utf-8")
+    sha=hashlib.sha256(body).hexdigest()
+    p=root/"retrieval-log"/stem
+    p.mkdir(parents=True,exist_ok=True)
+    (p/f"{sha[:16]}.json").write_bytes(body)
+    with open(p/"manifest.jsonl","a",encoding="utf-8") as fh:
+        fh.write(json.dumps({"retrieved_at":ts,"url":f"websearch:{sha[:16]}","query":q,"purpose":"web search result list",
+                             "ref_id":None,"sha256":sha,"bytes":len(body),"exit":0,"status":None,
+                             "artefact":f"{sha[:16]}.json","content_type":"application/json"},ensure_ascii=False)+"\n")
+    return f"retrieval-log/{stem}/{sha[:16]}.json"
+
+
 try:
     d=json.load(sys.stdin)
     # WebSearch / WebFetch first: neither carries tool_input.command, so the
@@ -233,8 +259,14 @@ try:
     # for them -- the git and commit-log skips are about Bash commands.
     w=web_record(d, now_ts())
     if w is not None:
-        append_line(pathlib.Path(os.environ.get("CLAUDE_PROJECT_DIR") or "."),
-                    d.get("session_id"), w)
+        root=pathlib.Path(os.environ.get("CLAUDE_PROJECT_DIR") or ".")
+        try:
+            w["result_artefact"]=save_result_list(root,open_session(root,d.get("session_id")),d,w["ts"])
+        except Exception as exc:          # the ledger line lands whatever happens to the list, and says so
+            w["result_artefact"]=None; w["result_error"]=f"{type(exc).__name__}: {exc}"
+        if w["tool"]=="WebSearch" and not w["result_artefact"]:
+            w.setdefault("result_error","no running session (scratchpad/CURRENT), or the response held no list")
+        append_line(root, d.get("session_id"), w)
         sys.exit(0)
     ti=d.get("tool_input") or {}
     c=ti.get("command")

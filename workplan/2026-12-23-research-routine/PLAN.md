@@ -1,6 +1,9 @@
 # A research routine, an issue register and logged hand fixes
 
-Proposed 2026-12-23. The code of steps 1 and 2 of section 6 is built (migration 180); their rows (the backfill, the priority groups) follow in a data pull request, and the author check of section 1 is not repaired. Nothing else here is built. Figures were read that day; re-run the command beside one before relying on it.
+Proposed 2026-12-23. **Built:** steps 1 and 2 of section 6 (migration 180 and its rows), step 3 (`python3 scripts/db.py next-run`), step 4
+(rehearsed 2026-12-24; section 5 says what each path showed) and the standing instructions of a run (`.claude/commands/research-run.md`). Step 5's three runs
+are done. **Not built:** the schedule (step 6), which is the owner's to create. Section 1 describes 2026-12-23. Figures were read on the day they
+were written; re-run the command beside one before relying on it.
 The owner's words this answers: `references/project-standards.md`, "Owner statement 2026-12-23".
 
 **Economics is out** (owner, 2026-12-23: "Ignore all economic findings at this time."). The routine does not search the
@@ -41,13 +44,15 @@ economics topics, records no economic finding, and repairs nothing that exists o
 
 | Work | One item | Count | What it yields |
 |---|---|---|---|
-| **Jurisdiction** | One jurisdiction: its disabled people's organisations and occupational therapy bodies first, then its standards and codes, each read once against every parameter | 26 | Current instruments, their figures, and the local words for each concept, which unlocks the 942 units that have none |
-| **Topic** | One topic in one language: lived experience and co-production, reviews, standards evidence, professional guidance, controlled research | 96 × 14 = 1,344 | Sources, new concepts, new parameters |
+| **Jurisdiction** | One jurisdiction: its disabled people's organisations and occupational therapy bodies first, then its standards and codes, each read once against every parameter | `next-run`, "left" | Current instruments, their figures, and the local words for each concept, which unlocks the 942 units that have none |
+| **Topic** | One topic in one language: lived experience and co-production, reviews, standards evidence, professional guidance, controlled research | `next-run`, "left" | Sources, new concepts, new parameters |
 | **Parameter** | One parameter in one language and jurisdiction, searched until it stops finding anything new (the rule already built) | 966, growing with each new parameter | A defensible statement that research is exhausted there |
 
 Coverage comes first (owner, 2026-12-23): runs alternate a jurisdiction with topics in its language or languages
 until every jurisdiction and every topic-language item has been done once. Parameter work to exhaustion starts after that.
 The topic count leaves out the 7 economics topics of the 103.
+As built, a jurisdiction is done once in each of its primary languages (Canada in English and in French), so there are more jurisdiction items than
+jurisdictions, and one more topic is left out because it is about grants. `db.py next-run` prints what is left of each.
 Jurisdiction work goes first because it needs no earlier find.
 
 **Order of jurisdictions** (the owner's groups, 2026-12-15): first USA, GBR, AUS, CAN, DEU, NOR, SWE, ISO, EU; then
@@ -132,18 +137,15 @@ merged before further rows (the existing rule). Suggested rhythm: after every fi
 
 ## 5. Working in every direction
 
-| What turns up | Goes back to | Has it happened? |
+| What turns up | Goes back to | The next step that reads it (rehearsed on a scratch copy, 2026-12-24) |
 |---|---|---|
-| A new word in a source | Vocabulary, by adjudication | Yes |
-| A word in a standard's definitions | Vocabulary, with its address | Yes |
-| A source's reference list, or who cites it | Search | Yes (`citation_mining`) |
-| A gap, or a thinly supported figure | Search, naming the gap | Once; the gap-mining table is empty |
-| "Absent" with no tested value | Search, by follow-up | Never (`extraction_follow_ups` is empty) |
-| A figure only skimmed | Full reading | 170 figures marked skimmed; no queue offers them |
-| Figures that depend on or contradict each other | Links and conflicts | Never (`connections`, `conflicts` are empty; no code reads them) |
-
-A path never used is unproven. Before the first scheduled run, rehearse on a scratch copy: push one item along each
-path and confirm the next step picks it up. Each failure becomes a register row.
+| A new word in a source | Vocabulary, by adjudication | `next-run`: a phrase no one has adjudicated is listed until it is |
+| A word in a standard's definitions | Vocabulary, with its address | `worklist`: an attested form gives the unit a word to search with |
+| A source's reference list, or who cites it | Search | `next-run`: a lead is listed with the topic it was sent to, `REHOME` included |
+| A gap, or a thinly supported figure | Search, naming the gap | `worklist` names the gap and drops it once a counted search has named it. A gap with no parameter is listed only beside its topic or jurisdiction while that is owed: **open problem** |
+| "Absent" with no tested value | Search, by follow-up | `next-run`: listed until resolved |
+| A figure only skimmed | Full reading | `next-run`: listed by source until its method is amended, which now needs a full reading on record |
+| Figures that depend on or contradict each other | Links and conflicts | `cell-status`, at synthesis |
 
 ## 6. Order of building
 
@@ -168,7 +170,7 @@ should confirm it with a manually triggered run of the task.
 
 ## 7. Scale
 
-There are 26 jurisdiction items, 1,344 topic items and at least 966 parameter units, and a finished unit needs about
+There are 26 jurisdictions, some in more than one language, over 1,300 topic items (`next-run` prints both) and at least 966 parameter units, and a finished unit needs about
 eight counted searches at the least. At one unit per run, as in the trials, the whole is well over a thousand runs.
 Runs must therefore carry many items each, and the pace is set by how often pull requests are merged, since only one
 research pull request is open at a time.

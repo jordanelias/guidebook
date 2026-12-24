@@ -763,6 +763,8 @@ writers:
     - adversarial_passes
     - base_jurisdictions
     - base_parameters
+    - evidence_sources
+    - extraction_follow_ups
     - gaps
     - lang_jur_map
     - search_candidates
