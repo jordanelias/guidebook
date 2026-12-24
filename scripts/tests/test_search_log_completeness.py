@@ -230,6 +230,11 @@ try:
     rc, out = _a(ledger("plan-first", [plan(q), ws(q), ws(q)]))
     record("O04", "a dry-run line before the first search line witnesses the plan: PASS",
            rc == 0 and "VERDICT: PASS" in out, out)
+    rc, out = _a(ledger("plan-by-function", [bash(f"P --slug s --query-text '{q}' --prior-expectation 'x' --dry-run"), ws(q)]))
+    record("O06", "a plan written through a shell function that holds `log-search` witnesses the plan by its flags (GAP-869)",
+           rc == 0 and "VERDICT: PASS" in out, out)
+    rc, out = _a(ledger("log-by-function", [bash(f"P --query-text '{q}' --prior-expectation 'x'"), ws(q)]))
+    record("O07", "the same call without --dry-run is the log, not the plan", rc == 1 and "no plan" in out, out)
     nonascii = "tillgänglighet ramp lutning vilplan BBR"
     log_search(nonascii, session=SO5)
     rc, out = audit(ledger("plan-nonascii", [plan("Tillgänglighet ramp  lutning vilplan BBR"), ws(nonascii)]), session=SO5)

@@ -474,16 +474,26 @@ _CORRECTABLE_CELLS = {
     "search_executions": ("findings_note", ("slug", "language", "absence_class")),
     "evidence_sources": ("metadata_integrity_detail", ("edition", "isbn")),
     "gaps": ("description", ("falsification_condition", "confidence_interval", "shift_conditions", "named_dissenter")),
+    # What a recorder wrote about a row, corrected by hand SQL until now (GAP-841, 818, 087, 842, 761, 669, 670, 856, 819, 843, 816, 874).
+    "search_candidates": ("notes", ("notes", "locator_status", "harm_finding")),
+    "source_scans": ("notes", ("notes",)),
+    "extraction_lens_links": ("basis_reason", ("basis_reason",)),
+    "observed_terms": ("notes", ("locator",)),
+    "extraction_relations": ("notes", ("to_kind", "to_label")),
+    "evidence_population_match": ("mismatch_note", ("sample_size", "mismatch_note")),
+    "connections": ("description", ("description",)),
 }
 
 
 def correct_cell(table: str, row_key: str, sets: dict, reason: str, session: str, dry_run: bool = False) -> dict:
-    """Correct a recorded label or class in place, keeping the value it replaces in the row's own dated notes.
+    """Correct a recorded label, class or recorder's note in place, keeping the value it replaces in the row's own dated
+    notes (of a note that is itself rewritten only the reason is kept; its old text stands in the migration that wrote it).
 
     `sets` is {column: new value, or None to empty it}; several cells of one row move in one statement, since a clause's
     place is unique as a whole. The vocabulary is the column's own CHECK and foreign key. REFUSES: a table or column
     outside `_CORRECTABLE_CELLS`; an unknown row; no reason; a value already held; an alias type add-alias refuses; a
-    search's slug or language while candidates or fired forms rest on the old one; an absence class on a search that was
+    search's slug or language while candidates or fired forms rest on the old one; taking a candidate's harm flag away (R7:
+    this verb raises it only); an absence class on a search that was
     not run, or `genuine_absence` with no attested form fired; an edition or ISBN not in the text logged for the source,
     or one a DOI payload states (correct-source)."""
     ctx = f"correct-cell {table} {row_key}"
@@ -506,7 +516,7 @@ def correct_cell(table: str, row_key: str, sets: dict, reason: str, session: str
         if sets.get("language"):
             sets["language"] = _check_language(conn, sets["language"], "search", "--set language")
         for col, value in sets.items():
-            if value == row[col]:
+            if value == (None if row[col] is None else str(row[col])):
                 raise Refusal(f"{ctx}: {col} is already {value!r}. Nothing was written.")
             if value is not None:
                 dbcore.check_declared(conn, table, col, value, ctx)
@@ -523,6 +533,9 @@ def correct_cell(table: str, row_key: str, sets: dict, reason: str, session: str
                     raise Refusal(f"{ctx}: extraction {ext} is stated in a group on the words {words!r} of this clause's "
                                   f"heading, which the new labels drop. Retire that link first (retire-lens-link). "
                                   f"Nothing was written.")
+        if sets.get("harm_finding") == "0":
+            raise Refusal(f"{ctx}: a candidate's harm flag is raised here, never taken away (R7). Write what was misread in "
+                          f"its notes. Nothing was written.")
         if sets.get("absence_class", "") is None:
             raise Refusal(f"{ctx}: a search that found nothing states why (R14): give the class that is true of it. "
                           f"Nothing was written.")
@@ -554,8 +567,9 @@ def correct_cell(table: str, row_key: str, sets: dict, reason: str, session: str
                                   f"found there for certain (copy it as printed: '2. Auflage', not '2'). A bibliographic field "
                                   f"is copied from the bytes, never from memory (CLAUDE.md 5(c)). Nothing was written.")
         stamp = dbcore.now()
-        line = "; ".join(f"{c} {row[c]!r} -> {v!r}" for c, v in sets.items()) + f": {reason}"
-        new = {**sets, trail: dbcore.append_dated_note(row[trail], "CORRECTED", session, line, stamp),
+        # A note that is itself rewritten keeps the reason, not the wrong text beside the right one; the migration holds that.
+        line = "; ".join("rewritten" if c == trail else f"{c} {row[c]!r} -> {v!r}" for c, v in sets.items()) + f": {reason}"
+        new = {**sets, trail: dbcore.append_dated_note(sets.get(trail, row[trail]), "CORRECTED", session, line, stamp),
                **_updated(conn, table, session, stamp)}
         try:
             conn.execute(f'UPDATE "{table}" SET ' + ", ".join(f'"{c}" = ?' for c in new) + f' WHERE "{pk}" = ?',
@@ -2912,7 +2926,8 @@ def main():
     p_is.add_argument("--open", action="store_true", dest="open_only")
     p_is.add_argument("--gap-id", help="one problem in full, with its occurrences and the hand fixes made for it")
     p_cc = sub.add_parser("correct-cell", help="Correct a recorded label or class in place (an alias type, a clause label, "
-                                               "a search's slug, language or absence class, an edition or ISBN), keeping "
+                                               "a search's slug, language or absence class, an edition or ISBN, the note on "
+                                               "a candidate, reading, lens link, match or connection), keeping "
                                                "the replaced value in the row's dated notes")
     p_cc.add_argument("--table", required=True, choices=sorted(_CORRECTABLE_CELLS))
     p_cc.add_argument("--row", required=True, help="the row's primary key")
@@ -4016,7 +4031,9 @@ def main():
                             "lists them). claimed_value, claimed_unit and setting take a reformat "
                             "only (same numbers; a unit already in the cell, or a row of base_units that spells it out; an empty setting; OR-3). "
                             "A different figure is a SECOND ROW and a contest (D-0168).")
-    p_amx.add_argument("--value", required=True)
+    p_amx_v = p_amx.add_mutually_exclusive_group(required=True)
+    p_amx_v.add_argument("--value")
+    p_amx_v.add_argument("--clear", action="store_true", help=f"empty the field; only {', '.join(_CLEARABLE_SVE)}")
     p_amx.add_argument("--reason", required=True,
                        help="Why. Appended to notes, never overwriting it.")
     p_amx.add_argument("--session", required=True)
@@ -8660,7 +8677,7 @@ def _require_scoped_verbatim(text, ref_id, field, context, exempt_reason=None):
             if kind == "unscoped" else ""
         # The same refusal add-extraction applies: a held decodable body means the quote was
         # typed from memory or read off pages never persisted (R10), not undecodable (R2-6).
-        tail += _refuse_exempt_with_body(ref_id, field, context)
+        tail += _refuse_exempt_with_body(ref_id, field, context, exempt_reason)
         return retrieval_log.exempt_marker(exempt_reason, tail)
     if kind == "scoped":
         return None
@@ -12392,7 +12409,7 @@ def _require_full_scan_for_verified(conn, ref_id: str, parameter_id, context: st
             f"was written.")
 
 
-def _refuse_exempt_with_body(ref_id: str, field: str, context: str) -> str:
+def _refuse_exempt_with_body(ref_id: str, field: str, context: str, reason: str) -> str:
     """`--verbatim-exempt` is for a quote read off a PERSISTED PAGE IMAGE, or for a source with
     nothing decodable held. Returns the marker tail to append: the page renders it rests on
     (`" (page renders held: a; b)"`), or "" when the source holds no decodable body.
@@ -12408,7 +12425,13 @@ def _refuse_exempt_with_body(ref_id: str, field: str, context: str) -> str:
     rl = _retrieval_log()
     renders = rl.page_render_artefacts(ref_id)
     if renders:
-        return f" (page renders held: {'; '.join(renders[:3])})"
+        # The render the quote was READ from, never the first ones held (GAP-871, GAP-706): named in the reason, or the only one.
+        read = [r for r in renders if r.split("/")[-1] in (reason or "")] or (renders if len(renders) == 1 else [])
+        if not read:
+            raise Refusal(f"{context}: {ref_id} holds {len(renders)} page renders and the exemption's reason names none of "
+                          f"them. Name the file {field} was read from, one of: "
+                          f"{'; '.join(r.split('/')[-1] for r in renders)}. Nothing was written.")
+        return f" (page renders held: {'; '.join(read)})"
     bodies = rl.decodable_body_artefacts(ref_id)
     if not bodies:
         return ""
@@ -12484,6 +12507,12 @@ def _verbatim(text: str, ref_id: str = None):
     return _retrieval_log().quote_in_artefacts(text, ref_id=ref_id)
 
 
+class RedundantWording(Refusal):
+    """A wording given for a figure the quote states as a numeral. `add-extraction` leaves the wording out and says so
+    (GAP-477: the only remedy was to run the same call without it); `amend-extraction` refuses, since there the wording
+    is the whole request."""
+
+
 def _require_stated_numbers(text, claimed_value, claim_type, value_as_written, field, context):
     """Every number in `claimed_value` is one `text` states -- compared as a number, not as digits.
 
@@ -12553,6 +12582,10 @@ def _require_stated_numbers(text, claimed_value, claim_type, value_as_written, f
                 f"thousands group. Enter the unambiguous form (1200 or 1.2), and if the source "
                 f"writes it the ambiguous way give that in --value-as-written. Nothing was written.")
     quote = [t for t in rl.number_tokens(_cjk_to_arabic(text), quote_side=True) if len(t[1]) == 1]
+    # A length written the French way, `1m30`, `1 M 05`: the metres and the centimetres are one number (GAP-815). A spaced
+    # small `m` is not read so: `3 m 10 places` states two numbers.
+    quote += [("num", frozenset({rl.Decimal(f"{a}.{b}")}), False)
+              for a, b in re.findall(r"(?<![\d.,])(\d+)(?:[mM]|\sM\s)(\d{2})(?!\d|[.,]\d|\s?(?:mm|%))", text)]
 
     def stated(kind, reading):
         if kind == "num":
@@ -12570,7 +12603,7 @@ def _require_stated_numbers(text, claimed_value, claim_type, value_as_written, f
     unstated = [next(iter(r)) for k, r, _ in claim if not stated(k, next(iter(r)))]
     if not unstated:
         if wording:
-            raise Refusal(
+            raise RedundantWording(
                 f"{context}: --value-as-written was given, but the quote states every claimed "
                 f"number as a numeral. The column holds the source's wording of a figure it "
                 f"does not write as a numeral; it is not for copying one. Drop it. Nothing was "
@@ -12645,7 +12678,7 @@ def _require_verbatim(text: str, ref_id: str, field: str, context: str,
                 f"persisted artefact ({where}). Drop the exemption -- it is for text no "
                 f"retrieval artefact can carry, not for text that verifies.")
         return _retrieval_log().exempt_marker(
-            exempt_reason, _refuse_exempt_with_body(ref_id, field, context))
+            exempt_reason, _refuse_exempt_with_body(ref_id, field, context, exempt_reason))
 
     found, where = _verbatim(text, ref_id)
     if not found:
@@ -12999,7 +13032,7 @@ def _write_relation_edge(conn, *, from_id: int, from_ref_id: str,
                 f"its bytes cannot be decoded -- a scanned PDF's text layer, say -- pass "
                 f"--verbatim-exempt with the reason, which is ledgered on the row. "
                 f"Nothing was written.")
-        _tail = _refuse_exempt_with_body(from_ref_id, "--quote", context)
+        _tail = _refuse_exempt_with_body(from_ref_id, "--quote", context, verbatim_exempt)
         notes = ((notes + " || ") if notes else "") + (
             "VERBATIM-EXEMPT: " + verbatim_exempt.strip() + _tail)
 
@@ -13661,10 +13694,15 @@ def insert_extraction(data: dict, session: str, dry_run: bool = False,
         # `--verbatim-exempt` is the ledgered escape for text no artefact can carry, and
         # is itself refused when the text would have verified.
         if figure_role != "derived":
-            _exempt_note = _require_verbatim(
-                str(row["claim_text"]), row.get("ref_id"), "--claim-text",
-                "add-extraction", exempt_reason=verbatim_exempt, claimed_value=value,
-                claim_type=claim_type, value_as_written=row.get("value_as_written"))
+            try:
+                _exempt_note = _require_verbatim(
+                    str(row["claim_text"]), row.get("ref_id"), "--claim-text",
+                    "add-extraction", exempt_reason=verbatim_exempt, claimed_value=value,
+                    claim_type=claim_type, value_as_written=row.get("value_as_written"))
+            except RedundantWording:      # raised last, when every other rule of the quote and the figure has passed
+                _exempt_note = None
+                print(f"add-extraction: --value-as-written {row.pop('value_as_written')!r} left out: the quote states "
+                      f"the figure as a numeral.", file=sys.stderr)
             if _exempt_note:
                 row["notes"] = ((row.get("notes") or "") + " " + _exempt_note).strip()
             _refuse_gloss_as_value(conn, ref, claim_type, value, row["claim_text"], "add-extraction")
@@ -14315,20 +14353,24 @@ _NOT_AMENDABLE_SVE = {
                     "the row's key: a figure about another source, slug, parameter or provision is another row"),
     **dict.fromkeys(("identity_code", "icf_code", "needs_code"),
                     "the lens is a set of links (migration 131): db.py add-lens-link / retire-lens-link"),
-    **dict.fromkeys(("claim_type", "claim_text", "source_section"),
-                    "the claim and the place the source says it: a different one is a SECOND ROW and a contest (D-0168)"),
+    **dict.fromkeys(("claim_type", "claim_text"),
+                    "the claim: a different one is a SECOND ROW and a contest (D-0168)"),
     **dict.fromkeys(("file_anchor", "locator_scheme", "loc_note", "clause_id",
                      *(f"loc_{k}{end}" for k in ("division", "part", "section", "subsection", "paragraph", "clause",
                                                  "subclause") for end in ("", "_end"))),
                     "where in the held file the quote stands: checked against the file when the row was written"),
-    **dict.fromkeys(("echo_of", "measurement_paradigm", "root_population_note", "root_classification_basis",
-                     "contested", "harm_finding", "promoted_to_rdc_id"),
+    **dict.fromkeys(("contested", "harm_finding", "promoted_to_rdc_id"),
                     "set with the row (or its promotion) by the writer that grades it; no ruling opens it to amendment"),
     **dict.fromkeys(("notes", "created_at", "created_by_session", "updated_at", "updated_by_session"),
                     "the ledger the writer keeps: amend_extraction appends to it and stamps it"),
     **dict.fromkeys(("retired_at", "retired_by_session", "retirement_reason"),
                     "set once by db.py retire-extraction (migration 158) and never cleared"),
 }
+
+
+#: What `amend-extraction --clear` may empty: the pointers at a figure's origin, which can prove to name the wrong work
+#: with no right one held (GAP-840, GAP-690). Every other column either is required or, empty, says less than was read.
+_CLEARABLE_SVE = ("echo_of", "root_id", "root_ref_id")
 
 
 def _sve_locator_fields():
@@ -14496,9 +14538,10 @@ def amend_extraction(extraction_id: int, field: str, value: str, reason: str,
             raise Refusal(
                 "amend-extraction: --reason is required. An amendment that cannot say "
                 "why cannot be contested.")
-        value = (value or "").strip()
-        if not value:
-            raise Refusal("amend-extraction: --value is required and must not be blank.")
+        value = None if value is None else value.strip()
+        if not value and (value == "" or field not in _CLEARABLE_SVE):
+            raise Refusal(f"amend-extraction: --value is required and must not be blank. Only {list(_CLEARABLE_SVE)} "
+                          f"may be emptied (--clear).")
         # SELECT * rather than a hand-listed column set. The list here was
         # "extraction_id, ref_id, figure_role, comparator, claim_type, notes" and
         # broke with IndexError the moment the amendable set grew -- a second
@@ -14519,10 +14562,11 @@ def amend_extraction(extraction_id: int, field: str, value: str, reason: str,
         # forbids and which this very commit had just criticised. fk_declared reads
         # PRAGMA foreign_key_list, so it is a no-op where no FK is declared and covers
         # every amendable reference the day one becomes amendable.
-        dbcore.fk_declared(conn, "source_value_extractions", field, value,
-                           f"amend-extraction --field {field}")
-        dbcore.check_declared(conn, "source_value_extractions", field, value,
-                              "amend-extraction")
+        if value is not None:
+            dbcore.fk_declared(conn, "source_value_extractions", field, value,
+                               f"amend-extraction --field {field}")
+            dbcore.check_declared(conn, "source_value_extractions", field, value,
+                                  "amend-extraction")
         if field == "jurisdiction":
             # No CHECK or FK on the column; the declared vocabulary is base_jurisdictions (I7),
             # checked exactly as amend-source --field jurisdiction checks it.
@@ -14534,6 +14578,17 @@ def amend_extraction(extraction_id: int, field: str, value: str, reason: str,
             # brought into line without touching either. (The quote was verified when written.)
             _require_stated_numbers(row["claim_text"] or "", row["claimed_value"], row["claim_type"],
                                     value, "--claim-text", "amend-extraction")
+        if field == "source_section":
+            # The quote stands where it stood; only the address of it was wrong (GAP-855). A figure's words are never
+            # moved here, so nothing is contested. A link that rests on words of the old heading would lose its warrant.
+            lost = [w for (w,) in conn.execute("SELECT basis_text FROM v_live_lens_links WHERE extraction_id=? AND "
+                                               "basis='heading'", (extraction_id,)) if not _as_whole_words(w, value)]
+            if row["clause_id"] is not None or lost:
+                raise Refusal(f"amend-extraction --field source_section: extraction {extraction_id} "
+                              + (f"is placed by its clause (db.py correct-cell --table source_clauses --row "
+                                 f"{row['clause_id']})" if row["clause_id"] is not None else
+                                 f"is stated in a group on the words {lost} of its heading, which the new one drops; "
+                                 f"retire that link first (retire-lens-link)") + ". Nothing was written.")
         if field == "extraction_status" and value == "verified":
             _require_full_scan_for_verified(conn, row["ref_id"], row["parameter_id"],
                                             "amend-extraction")
@@ -14584,7 +14639,7 @@ def amend_extraction(extraction_id: int, field: str, value: str, reason: str,
             # result and often a more useful one than a change, because it is the only
             # trace that the checking happened at all.
             stamp = dbcore.now()
-            marker = f" || {stamp[:10]} {field} CONFIRMED {value} ({reason})"
+            marker = f" || {stamp[:10]} {field} CONFIRMED {'NULL' if value is None else value} ({reason})"
             conn.execute(
                 "UPDATE source_value_extractions SET notes=?, updated_at=?, "
                 "updated_by_session=? WHERE extraction_id=?",
@@ -14649,7 +14704,7 @@ def amend_extraction(extraction_id: int, field: str, value: str, reason: str,
 
         stamp = dbcore.now()
         old_disp = "NULL" if old is None else old
-        marker = f" || {stamp[:10]} {field} SET {old_disp} -> {value} ({reason})"
+        marker = f" || {stamp[:10]} {field} SET {old_disp} -> {'NULL' if value is None else value} ({reason})"
         merged = (row["notes"] or "").rstrip() + marker
         conn.execute(
             f"UPDATE source_value_extractions SET {field}=?, notes=?, "

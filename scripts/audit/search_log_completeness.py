@@ -53,8 +53,8 @@ RULES
             and the `--prior-expectation` log-search requires is then written after the
             results, so it is post hoc and must say so.
   FAIL      A row of this session that ran and is not a backfill, whose first matching search
-            line (the same containment) has no EARLIER Bash ledger line carrying `log-search`,
-            `--dry-run`, `--prior-expectation` and the row's folded query_text: the prior was not
+            line (the same containment) has no EARLIER Bash ledger line carrying `log-search` (or its
+            flags, `is_log_search`), `--dry-run`, `--prior-expectation` and the row's folded query_text: the prior was not
             witnessed before the search (DESIGN.md 2.2 G1, 2.3; R8). "First matching search line"
             includes the Bash line described above. Earlier is the hook's append
             order. Accepted, not closed (DESIGN.md 2.3): a peek by a variant query; a ledger file a
@@ -183,11 +183,18 @@ def session_rows(stem):
 WITNESSED_ENGINE = "web"
 
 
+def is_log_search(command):
+    """The command calls `log-search`: by name, or through a shell function or alias that holds the name (run 8 wrote its
+    plans as `P --query-text ... --prior-expectation ...`). The two flags stand for it: no other `db.py` verb takes either."""
+    c = fold(command)
+    return "log-search" in c or ("--query-text" in c and "--prior-expectation" in c)
+
+
 def is_plan(command, query):
     """True when a Bash command is the plan of `query`: `log-search --dry-run` carrying the prior and the
     folded query (DESIGN.md 2.2 G1). It proves the command was issued, not that it succeeded."""
     c = fold(command)
-    return ("log-search" in c and "--dry-run" in c and "--prior-expectation" in c
+    return (is_log_search(command) and "--dry-run" in c and "--prior-expectation" in c
             and (fold(query) in c or literal(query) in literal(command)))
 
 
@@ -207,7 +214,7 @@ def first_line(lines, t):
             return i
     for i, r in enumerate(lines):
         c = r.get("command")
-        if r.get("tool", "Bash") == "Bash" and "log-search" not in fold(c) and (t in literal(c) or literal(t) and literal(t) in literal(c)):
+        if r.get("tool", "Bash") == "Bash" and not is_log_search(c) and (t in literal(c) or literal(t) and literal(t) in literal(c)):
             return i
     return None
 

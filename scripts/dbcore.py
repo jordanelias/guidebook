@@ -548,7 +548,7 @@ ABSENCE_FOLLOW_UP_REASON = "absence-needs-tested-value"
 ENGINE_SOURCE_COLUMNS = ("tier", "evidence_type", "co1_source_type", "verification_status",
                          "verification_disposition", "scope", "jurisdiction")
 ENGINE_EXTRACTION_COLUMNS = ("figure_role", "claim_type", "extraction_method", "claimed_value",
-                             "claimed_unit", "comparator")
+                             "claimed_unit", "comparator", "echo_of", "root_type")
 
 #: The `source_value_extractions.claim_type` values that state a QUANTITY, so a `claimed_value` of
 #: that type must contain a number. A JUDGED rule, not a derived one: no CHECK says which claim

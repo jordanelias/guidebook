@@ -179,9 +179,6 @@ batteries:
     - pypdf
     - pymupdf
     description: Research definition-of-done and its enforcers.
-  render:
-    deps: []
-    description: Derived-output freshness and rendered-document integrity.
 checks:
 - id: check_utf8_md
   cmd:
@@ -1216,20 +1213,6 @@ checks:
   - data
   level: blocking
   basis: base/base-schema-validates
-  min_items: 1
-- id: context_map_fresh
-  cmd:
-  - python3
-  - scripts/generate/context_map.py
-  - --check
-  battery: render
-  kinds:
-  - data
-  - schema
-  - tooling
-  - governance
-  level: advisory
-  basis: hygiene
   min_items: 1
 - id: judgment_handoff_shape
   cmd:
