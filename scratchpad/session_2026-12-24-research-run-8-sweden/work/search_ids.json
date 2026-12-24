@@ -1,0 +1,112 @@
+{
+"s1": {
+"exec_id": 481,
+"slug": "accessible-circulation-geometry",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-8-sweden/ea405c0d76a5e3a9.json"
+},
+"s2": {
+"exec_id": 482,
+"slug": "visual-impairment-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-8-sweden/91731f8aa246ccf4.json"
+},
+"s3": {
+"exec_id": 483,
+"slug": "deaf-spatial-design",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-8-sweden/7b7e028ef3f87887.json"
+},
+"s4": {
+"exec_id": 484,
+"slug": "acoustics-speech-intelligibility-disability",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-8-sweden/4d3830065c05358b.json"
+},
+"s5": {
+"exec_id": 485,
+"slug": "neurodivergent-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-8-sweden/b3651dab08b1cfbe.json"
+},
+"s6": {
+"exec_id": 486,
+"slug": "residential-accessible-home-case-studies",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-8-sweden/e87d82c5f4e04d5f.json"
+},
+"s7": {
+"exec_id": 487,
+"slug": "ot-cpg-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-8-sweden/a8e14f885b7a4b05.json"
+},
+"s8": {
+"exec_id": 488,
+"slug": "ot-built-environment-interface",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-8-sweden/67b3c9a9157d3031.json"
+},
+"s9": {
+"exec_id": 489,
+"slug": "jurisdiction-matrix-accessibility-standards",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-8-sweden/5f9cf9a285c855f9.json"
+},
+"s10": {
+"exec_id": 490,
+"slug": "jurisdiction-matrix-accessibility-standards",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-8-sweden/dbaf60c015c79ec7.json"
+},
+"s11": {
+"exec_id": 491,
+"slug": "residential-accessible-home-case-studies",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-8-sweden/e7673264e06a4bd9.json"
+}
+}
