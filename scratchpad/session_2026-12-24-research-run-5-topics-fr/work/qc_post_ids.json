@@ -1,0 +1,146 @@
+{
+"ryhl13": {
+"ref_id": "REF-01154",
+"dry_run": false
+},
+"mCb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"s452": {
+"exec_id": 452,
+"appended": true,
+"chars": 611,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"s453": {
+"exec_id": 453,
+"appended": true,
+"chars": 932,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"s454": {
+"exec_id": 454,
+"appended": true,
+"chars": 686,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"s455": {
+"exec_id": 455,
+"appended": true,
+"chars": 688,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"s456": {
+"exec_id": 456,
+"appended": true,
+"chars": 789,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"g805": {
+"gap_id": "GAP-805",
+"appended": true,
+"status": "OPEN",
+"chars": 858
+},
+"g803": {
+"gap_id": "GAP-803",
+"appended": true,
+"status": "OPEN",
+"chars": 1594
+},
+"g804": {
+"gap_id": "GAP-804",
+"appended": true,
+"status": "OPEN",
+"chars": 669
+},
+"g806": {
+"gap_id": "GAP-806",
+"appended": true,
+"status": "OPEN",
+"chars": 1269
+},
+"g779": {
+"gap_id": "GAP-779",
+"appended": true,
+"status": "OPEN",
+"chars": 1499
+},
+"d21": {
+"retired": "CON-0021",
+"dry_run": false
+},
+"d22": {
+"retired": "CON-0022",
+"dry_run": false
+},
+"d23": {
+"retired": "CON-0023",
+"dry_run": false
+},
+"c21": {
+"con_id": "CON-0024",
+"dry_run": false
+},
+"c22": {
+"con_id": "CON-0025",
+"dry_run": false
+},
+"c23": {
+"con_id": "CON-0026",
+"dry_run": false
+},
+"cell2700": {
+"table": "term_aliases",
+"form_id": 2700,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "NARROWER"
+},
+"dry_run": false
+}
+}

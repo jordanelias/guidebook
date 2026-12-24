@@ -1,0 +1,10 @@
+{
+ "read": 27,
+ "corrections": [],
+ "setting_problems": [
+  {
+   "translation_id": 1627,
+   "problem": "\"a test of speech recognition by telephone\" can be read as speech heard over a phone line. The source (6.3) tested automatic speech recognition, Google Live Transcribe, running on a smartphone in the room; say \"a test of automatic speech recognition on a smartphone\"."
+  }
+ ]
+}

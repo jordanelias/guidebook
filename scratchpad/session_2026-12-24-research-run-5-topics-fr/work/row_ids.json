@@ -1,0 +1,6898 @@
+{
+"a.trig": {
+"extraction_id": 1432,
+"ref_id": "REF-01104",
+"parameter_id": null,
+"provision_term_id": "TERM-228",
+"lens": [
+{
+"link_id": 4601,
+"lens": "identity_code",
+"code": "AUT"
+},
+{
+"link_id": 4602,
+"lens": "icf_code",
+"code": "b156"
+},
+{
+"link_id": 4603,
+"lens": "needs_code",
+"code": "A-TRIGGER"
+}
+],
+"identities_proposed": [
+"COM",
+"EPI"
+],
+"identities_written": [
+"AUT"
+],
+"claim_type": "qualitative",
+"claimed_value": "fluorescent lighting, glare, brightness, flicker, and distracting windows as common sensory triggers",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+144
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.strip": {
+"extraction_id": 1433,
+"ref_id": "REF-01104",
+"parameter_id": null,
+"provision_term_id": "TERM-228",
+"lens": [
+{
+"link_id": 4604,
+"lens": "identity_code",
+"code": "AUT"
+},
+{
+"link_id": 4605,
+"lens": "icf_code",
+"code": "b156"
+},
+{
+"link_id": 4606,
+"lens": "needs_code",
+"code": "A-TRIGGER"
+}
+],
+"identities_proposed": [
+"COM",
+"EPI"
+],
+"identities_written": [
+"AUT"
+],
+"claim_type": "qualitative",
+"claimed_value": "discomfort associated with bright, flickering, fluorescent “strip,” and “spot” lighting",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+145
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.onlyfluo": {
+"extraction_id": 1434,
+"ref_id": "REF-01104",
+"parameter_id": null,
+"provision_term_id": "TERM-228",
+"lens": [
+{
+"link_id": 4607,
+"lens": "identity_code",
+"code": "AUT"
+},
+{
+"link_id": 4608,
+"lens": "icf_code",
+"code": "b156"
+},
+{
+"link_id": 4609,
+"lens": "needs_code",
+"code": "A-TRIGGER"
+}
+],
+"identities_proposed": [
+"COM",
+"EPI"
+],
+"identities_written": [
+"AUT"
+],
+"claim_type": "qualitative",
+"claimed_value": "The only clearly identified and consistently problematic parameter was fluorescent lighting",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+146
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a.flicker": {
+"extraction_id": 1435,
+"ref_id": "REF-01104",
+"parameter_id": null,
+"provision_term_id": "TERM-162",
+"lens": [
+{
+"link_id": 4610,
+"lens": "identity_code",
+"code": "AUT"
+},
+{
+"link_id": 4611,
+"lens": "icf_code",
+"code": "b156"
+},
+{
+"link_id": 4612,
+"lens": "needs_code",
+"code": "A-TRIGGER"
+}
+],
+"identities_proposed": [
+"COM",
+"EPI"
+],
+"identities_written": [
+"AUT"
+],
+"claim_type": "qualitative",
+"claimed_value": "subvisible flicker from these sources can cause agitation, eye strain, and headaches among children with ASD",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+147
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.share": {
+"extraction_id": 1436,
+"ref_id": "REF-01104",
+"parameter_id": null,
+"provision_term_id": "TERM-213",
+"lens": [
+{
+"link_id": 4613,
+"lens": "identity_code",
+"code": "AUT"
+},
+{
+"link_id": 4614,
+"lens": "icf_code",
+"code": "b156"
+},
+{
+"link_id": 4615,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"claim_type": "qualitative",
+"claimed_value": "perceived quite frequently among their respondents",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.intensity": {
+"extraction_id": 1437,
+"ref_id": "REF-01104",
+"parameter_id": null,
+"provision_term_id": "TERM-213",
+"lens": [
+{
+"link_id": 4616,
+"lens": "identity_code",
+"code": "AUT"
+},
+{
+"link_id": 4617,
+"lens": "icf_code",
+"code": "b156"
+},
+{
+"link_id": 4618,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"claim_type": "qualitative",
+"claimed_value": "light intensity having the strongest effect",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.lower": {
+"extraction_id": 1438,
+"ref_id": "REF-01104",
+"parameter_id": null,
+"provision_term_id": "TERM-213",
+"lens": [
+{
+"link_id": 4619,
+"lens": "identity_code",
+"code": "AUT"
+},
+{
+"link_id": 4620,
+"lens": "icf_code",
+"code": "b156"
+},
+{
+"link_id": 4621,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"claim_type": "qualitative",
+"claimed_value": "reducing light levels, enhanced participants’ ability to function",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a.toolow": {
+"extraction_id": 1439,
+"ref_id": "REF-01104",
+"parameter_id": null,
+"provision_term_id": "TERM-213",
+"lens": [
+{
+"link_id": 4622,
+"lens": "identity_code",
+"code": "AUT"
+},
+{
+"link_id": 4623,
+"lens": "icf_code",
+"code": "b156"
+},
+{
+"link_id": 4624,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN"
+],
+"identities_written": [
+"AUT"
+],
+"claim_type": "qualitative",
+"claimed_value": "had trouble perceiving surroundings in low light conditions",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+148
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"a.nolevel": {
+"extraction_id": 1440,
+"ref_id": "REF-01104",
+"parameter_id": null,
+"provision_term_id": "TERM-213",
+"lens": [
+{
+"link_id": 4625,
+"lens": "identity_code",
+"code": "AUT"
+},
+{
+"link_id": 4626,
+"lens": "icf_code",
+"code": "b156"
+},
+{
+"link_id": 4627,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"claim_type": "qualitative",
+"claimed_value": "it is impossible to determine the exact levels of light intensity or glare that triggered negative reactions",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"a.homes": {
+"extraction_id": 1441,
+"ref_id": "REF-01104",
+"parameter_id": null,
+"provision_term_id": "TERM-159",
+"lens": [
+{
+"link_id": 4628,
+"lens": "identity_code",
+"code": "AUT"
+},
+{
+"link_id": 4629,
+"lens": "icf_code",
+"code": "b152"
+},
+{
+"link_id": 4630,
+"lens": "needs_code",
+"code": "A-CALM"
+}
+],
+"identities_proposed": [
+"AUT",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"claim_type": "qualitative",
+"claimed_value": "calmer behavior, better sleep, reduced irritability, and fewer meltdowns",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.lamps": {
+"extraction_id": 1442,
+"ref_id": "REF-01104",
+"parameter_id": null,
+"provision_term_id": "TERM-281",
+"lens": [
+{
+"link_id": 4631,
+"lens": "identity_code",
+"code": "AUT"
+},
+{
+"link_id": 4632,
+"lens": "icf_code",
+"code": "b156"
+},
+{
+"link_id": 4633,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"claim_type": "qualitative",
+"claimed_value": "freestanding lamps instead of overhead lighting",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.natural": {
+"extraction_id": 1443,
+"ref_id": "REF-01104",
+"parameter_id": null,
+"provision_term_id": "TERM-161",
+"lens": [
+{
+"link_id": 4634,
+"lens": "identity_code",
+"code": "AUT"
+},
+{
+"link_id": 4635,
+"lens": "icf_code",
+"code": "b156"
+},
+{
+"link_id": 4636,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"claim_type": "qualitative",
+"claimed_value": "over half of respondents favored natural light",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.window": {
+"extraction_id": 1444,
+"ref_id": "REF-01104",
+"parameter_id": null,
+"provision_term_id": "TERM-285",
+"lens": [
+{
+"link_id": 4637,
+"lens": "identity_code",
+"code": "AUT"
+},
+{
+"link_id": 4638,
+"lens": "icf_code",
+"code": "b140"
+},
+{
+"link_id": 4639,
+"lens": "needs_code",
+"code": "A-LOWLOAD"
+}
+],
+"identities_proposed": [
+"ADHD",
+"BRAIN",
+"COM",
+"DEM",
+"ID",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"claim_type": "qualitative",
+"claimed_value": "windows could also be a distraction for students with ASD",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+149
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.indirect": {
+"extraction_id": 1445,
+"ref_id": "REF-01104",
+"parameter_id": null,
+"provision_term_id": "TERM-195",
+"lens": [
+{
+"link_id": 4640,
+"lens": "identity_code",
+"code": "AUT"
+},
+{
+"link_id": 4641,
+"lens": "icf_code",
+"code": "b156"
+},
+{
+"link_id": 4642,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"claim_type": "qualitative",
+"claimed_value": "indirect natural lighting to minimize glare and distractions",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.blackout": {
+"extraction_id": 1446,
+"ref_id": "REF-01104",
+"parameter_id": null,
+"provision_term_id": "TERM-282",
+"lens": [
+{
+"link_id": 4643,
+"lens": "identity_code",
+"code": "AUT"
+},
+{
+"link_id": 4644,
+"lens": "icf_code",
+"code": "b156"
+},
+{
+"link_id": 4645,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"claim_type": "qualitative",
+"claimed_value": "often using window treatments, including blackout curtains",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.dimind": {
+"extraction_id": 1447,
+"ref_id": "REF-01104",
+"parameter_id": null,
+"provision_term_id": "TERM-280",
+"lens": [
+{
+"link_id": 4646,
+"lens": "identity_code",
+"code": "AUT"
+},
+{
+"link_id": 4647,
+"lens": "icf_code",
+"code": "b156"
+},
+{
+"link_id": 4648,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"claim_type": "qualitative",
+"claimed_value": "indirect lighting options (e.g., overhead lighting that is not directly visible) are preferred",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.dimmable": {
+"extraction_id": 1448,
+"ref_id": "REF-01104",
+"parameter_id": null,
+"provision_term_id": "TERM-159",
+"lens": [
+{
+"link_id": 4649,
+"lens": "identity_code",
+"code": "AUT"
+},
+{
+"link_id": 4650,
+"lens": "icf_code",
+"code": "b156"
+},
+{
+"link_id": 4651,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"claim_type": "qualitative",
+"claimed_value": "Dimmable and indirect lighting options",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.switches": {
+"extraction_id": 1449,
+"ref_id": "REF-01104",
+"parameter_id": null,
+"provision_term_id": "TERM-284",
+"lens": [
+{
+"link_id": 4652,
+"lens": "identity_code",
+"code": "AUT"
+},
+{
+"link_id": 4653,
+"lens": "icf_code",
+"code": "b156"
+},
+{
+"link_id": 4654,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"claim_type": "qualitative",
+"claimed_value": "control switches tailored to user-specific lighting needs",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.led": {
+"extraction_id": 1450,
+"ref_id": "REF-01104",
+"parameter_id": null,
+"provision_term_id": "TERM-228",
+"lens": [
+{
+"link_id": 4655,
+"lens": "identity_code",
+"code": "AUT"
+},
+{
+"link_id": 4656,
+"lens": "icf_code",
+"code": "b156"
+},
+{
+"link_id": 4657,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"claim_type": "qualitative",
+"claimed_value": "LED lights are preferred over fluorescent ones",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"a.warm": {
+"extraction_id": 1451,
+"ref_id": "REF-01104",
+"parameter_id": 10,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4658,
+"lens": "identity_code",
+"code": "AUT"
+},
+{
+"link_id": 4659,
+"lens": "icf_code",
+"code": "b156"
+},
+{
+"link_id": 4660,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"claim_type": "qualitative",
+"claimed_value": "natural and warmer color temperatures",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.daycct": {
+"extraction_id": 1452,
+"ref_id": "REF-01104",
+"parameter_id": 10,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4661,
+"lens": "identity_code",
+"code": "AUT"
+},
+{
+"link_id": 4662,
+"lens": "icf_code",
+"code": "b156"
+},
+{
+"link_id": 4663,
+"lens": "needs_code",
+"code": "A-CALM"
+}
+],
+"identities_proposed": [
+"AUT",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"claim_type": "qualitative",
+"claimed_value": "Natural daylight color temperatures were described as comforting and calming",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.neutralcct": {
+"extraction_id": 1453,
+"ref_id": "REF-01104",
+"parameter_id": 10,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4664,
+"lens": "identity_code",
+"code": "AUT"
+},
+{
+"link_id": 4665,
+"lens": "icf_code",
+"code": "b156"
+},
+{
+"link_id": 4666,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"claim_type": "qualitative",
+"claimed_value": "Neutral-coloured lights are generally preferred",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a.contrast": {
+"extraction_id": 1454,
+"ref_id": "REF-01104",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4667,
+"lens": "identity_code",
+"code": "AUT"
+},
+{
+"link_id": 4668,
+"lens": "icf_code",
+"code": "b156"
+},
+{
+"link_id": 4669,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"claim_type": "qualitative",
+"claimed_value": "fewer than 7% of survey participants identified color and tonal contrasts",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.contrastbeh": {
+"extraction_id": 1455,
+"ref_id": "REF-01104",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4670,
+"lens": "identity_code",
+"code": "AUT"
+},
+{
+"link_id": 4671,
+"lens": "icf_code",
+"code": "b152"
+},
+{
+"link_id": 4672,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"claim_type": "qualitative",
+"claimed_value": "certain colors or contrasts could adversely affect the behavior of students with ASD",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+150
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.intense": {
+"extraction_id": 1456,
+"ref_id": "REF-01104",
+"parameter_id": null,
+"provision_term_id": "TERM-155",
+"lens": [
+{
+"link_id": 4673,
+"lens": "identity_code",
+"code": "AUT"
+},
+{
+"link_id": 4674,
+"lens": "icf_code",
+"code": "b156"
+},
+{
+"link_id": 4675,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"claim_type": "qualitative",
+"claimed_value": "environments with intense colors (e.g., combinations of blue, red, and purple) can be distracting and uncomfortable",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+151
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.dark": {
+"extraction_id": 1457,
+"ref_id": "REF-01104",
+"parameter_id": null,
+"provision_term_id": "TERM-155",
+"lens": [
+{
+"link_id": 4676,
+"lens": "identity_code",
+"code": "AUT"
+},
+{
+"link_id": 4677,
+"lens": "icf_code",
+"code": "b152"
+},
+{
+"link_id": 4678,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"claim_type": "qualitative",
+"claimed_value": "were linked to agitation and distress among autistic children",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+152
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.calmcol": {
+"extraction_id": 1458,
+"ref_id": "REF-01104",
+"parameter_id": null,
+"provision_term_id": "TERM-155",
+"lens": [
+{
+"link_id": 4679,
+"lens": "identity_code",
+"code": "AUT"
+},
+{
+"link_id": 4680,
+"lens": "icf_code",
+"code": "b156"
+},
+{
+"link_id": 4681,
+"lens": "needs_code",
+"code": "A-CALM"
+}
+],
+"identities_proposed": [
+"AUT",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"claim_type": "qualitative",
+"claimed_value": "a preference for calming colors in classroom settings, specifically shades of brown and white",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"a.softcol": {
+"extraction_id": 1459,
+"ref_id": "REF-01104",
+"parameter_id": null,
+"provision_term_id": "TERM-155",
+"lens": [
+{
+"link_id": 4682,
+"lens": "identity_code",
+"code": "AUT"
+},
+{
+"link_id": 4683,
+"lens": "icf_code",
+"code": "b156"
+},
+{
+"link_id": 4684,
+"lens": "needs_code",
+"code": "A-CALM"
+}
+],
+"identities_proposed": [
+"AUT",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"claim_type": "qualitative",
+"claimed_value": "soft, natural colors like blue and green",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"a.pastel": {
+"extraction_id": 1460,
+"ref_id": "REF-01104",
+"parameter_id": null,
+"provision_term_id": "TERM-155",
+"lens": [
+{
+"link_id": 4685,
+"lens": "identity_code",
+"code": "AUT"
+},
+{
+"link_id": 4686,
+"lens": "icf_code",
+"code": "b156"
+},
+{
+"link_id": 4687,
+"lens": "needs_code",
+"code": "A-CALM"
+}
+],
+"identities_proposed": [
+"AUT",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"claim_type": "qualitative",
+"claimed_value": "pastel, muted, neutral shades",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"a.markers": {
+"extraction_id": 1461,
+"ref_id": "REF-01104",
+"parameter_id": null,
+"provision_term_id": "TERM-233",
+"lens": [
+{
+"link_id": 4688,
+"lens": "identity_code",
+"code": "AUT"
+},
+{
+"link_id": 4689,
+"lens": "icf_code",
+"code": "b140"
+},
+{
+"link_id": 4690,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"AUT"
+],
+"claim_type": "qualitative",
+"claimed_value": "visual markers (e.g., a red poster or yellow floor tape) clearly guided actions and organized space",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.summer": {
+"extraction_id": 1462,
+"ref_id": "REF-01104",
+"parameter_id": null,
+"provision_term_id": "TERM-161",
+"lens": [
+{
+"link_id": 4691,
+"lens": "identity_code",
+"code": "AUT"
+},
+{
+"link_id": 4692,
+"lens": "icf_code",
+"code": "b156"
+},
+{
+"link_id": 4693,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"claim_type": "qualitative",
+"claimed_value": "sleeping difficulties experienced during summer months was likely due to prolonged daylight hours",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+153
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b.run10": {
+"extraction_id": 1463,
+"ref_id": "REF-01147",
+"parameter_id": 12,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4694,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4695,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4696,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "10",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.run10.tr": {
+"translation_id": 1457,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.slope5": {
+"extraction_id": 1464,
+"ref_id": "REF-01147",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4697,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4698,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4699,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "5",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.slope5.tr": {
+"translation_id": 1458,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.nosteps": {
+"extraction_id": 1465,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-140",
+"lens": [
+{
+"link_id": 4700,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4701,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4702,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "proscrire les portails étroits, les marches, ressauts",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.nosteps.tr": {
+"translation_id": 1459,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.approach": {
+"extraction_id": 1466,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-048",
+"lens": [
+{
+"link_id": 4703,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4704,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4705,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "les accès, plats larges et dégagés ainsi que les rampes d’accès",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.approach.tr": {
+"translation_id": 1460,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.liftcost": {
+"extraction_id": 1467,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-014",
+"lens": [
+{
+"link_id": 4706,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4707,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4708,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "demande un temps supplémentaire pour se déplacer",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.liftcost.tr": {
+"translation_id": 1461,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.entdoor": {
+"extraction_id": 1468,
+"ref_id": "REF-01147",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4709,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4710,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4711,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "la porte d’entrée devra être large et facile à manœuvrer",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.entdoor.tr": {
+"translation_id": 1462,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.entdoor83": {
+"extraction_id": 1469,
+"ref_id": "REF-01147",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4712,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4713,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4714,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "83",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b.entdoor83.tr": {
+"translation_id": 1463,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.standard": {
+"extraction_id": 1470,
+"ref_id": "REF-01147",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4715,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4716,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4717,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "une norme standard qu'il faut adapter en fonction de ses besoins",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"b.standard.tr": {
+"translation_id": 1464,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.thresh": {
+"extraction_id": 1471,
+"ref_id": "REF-01147",
+"parameter_id": 24,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4718,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4719,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4720,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Faire attention à tous les seuils (y compris les plus petits)",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+154
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.thresh.tr": {
+"translation_id": 1465,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.shelter": {
+"extraction_id": 1472,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-259",
+"lens": [
+{
+"link_id": 4721,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4722,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4723,
+"lens": "needs_code",
+"code": "A-TIME"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "abriter l’entrée afin d’éviter d’être mouillé",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.shelter.tr": {
+"translation_id": 1466,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.keypad": {
+"extraction_id": 1473,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-260",
+"lens": [
+{
+"link_id": 4724,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4725,
+"lens": "icf_code",
+"code": "d440"
+},
+{
+"link_id": 4726,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "claviers numériques accessibles pour code d’accès et/ou avec télécommandes",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.keypad.tr": {
+"translation_id": 1467,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.intercom": {
+"extraction_id": 1474,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-261",
+"lens": [
+{
+"link_id": 4727,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4728,
+"lens": "icf_code",
+"code": "d440"
+},
+{
+"link_id": 4729,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "clavier numérique, visiophone, sons sur les touches",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.intercom.tr": {
+"translation_id": 1468,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.rail": {
+"extraction_id": 1475,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-022",
+"lens": [
+{
+"link_id": 4730,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4731,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4732,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "un rail intégré dans le bâti",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.rail.tr": {
+"translation_id": 1469,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.samelevel": {
+"extraction_id": 1476,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-022",
+"lens": [
+{
+"link_id": 4733,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4734,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4735,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "du même niveau que le seuil des portes et portes-fenêtres",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b.samelevel.tr": {
+"translation_id": 1470,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.widepath": {
+"extraction_id": 1477,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-048",
+"lens": [
+{
+"link_id": 4736,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4737,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4738,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "des allées, des trottoirs et/ou des terrasses larges et plats",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b.widepath.tr": {
+"translation_id": 1471,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.slip": {
+"extraction_id": 1478,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-263",
+"lens": [
+{
+"link_id": 4739,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4740,
+"lens": "icf_code",
+"code": "d455"
+},
+{
+"link_id": 4741,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "éviter les sols glissants, comme le carrelage par exemple",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.slip.tr": {
+"translation_id": 1472,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.outlight": {
+"extraction_id": 1479,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-262",
+"lens": [
+{
+"link_id": 4742,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4743,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 4744,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "primordial en cas de sorties le soir",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.outlight.tr": {
+"translation_id": 1473,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.car80": {
+"extraction_id": 1480,
+"ref_id": "REF-01147",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4745,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4746,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4747,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "80",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.car80.tr": {
+"translation_id": 1474,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.garback": {
+"extraction_id": 1481,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-027",
+"lens": [
+{
+"link_id": 4748,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4749,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4750,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "prévoir une sur-longueur",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.garback.tr": {
+"translation_id": 1475,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.carspace": {
+"extraction_id": 1482,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-027",
+"lens": [
+{
+"link_id": 4751,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4752,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4753,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "en toute sécurité et sans aucune gêne",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b.carspace.tr": {
+"translation_id": 1476,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.corr90": {
+"extraction_id": 1483,
+"ref_id": "REF-01147",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4754,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4755,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4756,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "90",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.corr90.tr": {
+"translation_id": 1477,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.corrwider": {
+"extraction_id": 1484,
+"ref_id": "REF-01147",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4757,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4758,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4759,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "il vaut mieux prévoir un passage utile plus large",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+155
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b.corrwider.tr": {
+"translation_id": 1478,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.corraid": {
+"extraction_id": 1485,
+"ref_id": "REF-01147",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4760,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4761,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4762,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "adapter la largeur des circulations en fonction notamment des aides techniques au déplacement",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"b.corraid.tr": {
+"translation_id": 1479,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.tcorr": {
+"extraction_id": 1486,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-249",
+"lens": [
+{
+"link_id": 4763,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4764,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4765,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Eviter les couloirs en « T », les angles droits",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.tcorr.tr": {
+"translation_id": 1480,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.floors": {
+"extraction_id": 1487,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-137",
+"lens": [
+{
+"link_id": 4766,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4767,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4768,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "de préférence en parquet ou carrelage",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.floors.tr": {
+"translation_id": 1481,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.indoor83": {
+"extraction_id": 1488,
+"ref_id": "REF-01147",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4769,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4770,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4771,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "83",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"b.indoor83.tr": {
+"translation_id": 1482,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.swing": {
+"extraction_id": 1489,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-251",
+"lens": [
+{
+"link_id": 4772,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4773,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4774,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "ne devra pas gêner l’ouverture ou la fermeture",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.swing.tr": {
+"translation_id": 1483,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.sliding": {
+"extraction_id": 1490,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-250",
+"lens": [
+{
+"link_id": 4775,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4776,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4777,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "peuvent être une bonne alternative",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.sliding.tr": {
+"translation_id": 1484,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.lockreach": {
+"extraction_id": 1491,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 4778,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4779,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 4780,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Les poignées et les serrures doivent être accessibles aisément",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.lockreach.tr": {
+"translation_id": 1485,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.force50": {
+"extraction_id": 1492,
+"ref_id": "REF-01147",
+"parameter_id": 6,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4781,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4782,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 4783,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"LMB",
+"MS",
+"PAIN"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "50",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.force50.tr": {
+"translation_id": 1486,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.grip": {
+"extraction_id": 1493,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-004",
+"lens": [
+{
+"link_id": 4784,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4785,
+"lens": "icf_code",
+"code": "d440"
+},
+{
+"link_id": 4786,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "facilement préhensiles et manœuvrables en position « debout » comme « assis »",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.grip.tr": {
+"translation_id": 1487,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.knob": {
+"extraction_id": 1494,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-004",
+"lens": [
+{
+"link_id": 4787,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4788,
+"lens": "icf_code",
+"code": "d440"
+},
+{
+"link_id": 4789,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "évitez les poignées de porte en forme de gros bouton arrondi",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+156
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b.knob.tr": {
+"translation_id": 1488,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.glass": {
+"extraction_id": 1495,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-253",
+"lens": [
+{
+"link_id": 4790,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4791,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 4792,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "éléments visuels contrastés par rapport à l'environnement immédiat",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.glass.tr": {
+"translation_id": 1489,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.closebehind": {
+"extraction_id": 1496,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-252",
+"lens": [
+{
+"link_id": 4793,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4794,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4795,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "refermer la porte derrière soi une fois entré",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.closebehind.tr": {
+"translation_id": 1490,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.shutter": {
+"extraction_id": 1497,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-248",
+"lens": [
+{
+"link_id": 4796,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4797,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 4798,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "volets roulants électriques avec télécommande mais aussi manœuvrables manuellement",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.shutter.tr": {
+"translation_id": 1491,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.window": {
+"extraction_id": 1498,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-144",
+"lens": [
+{
+"link_id": 4799,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4800,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 4801,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "facilement accessibles depuis un fauteuil",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.window.tr": {
+"translation_id": 1492,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.bedL": {
+"extraction_id": 1499,
+"ref_id": "REF-01147",
+"parameter_id": 84,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4802,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4803,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4804,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "4.50",
+"figure_role": "claim",
+"comparator": "approx",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.bedL.tr": {
+"translation_id": 1493,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.bedl": {
+"extraction_id": 1500,
+"ref_id": "REF-01147",
+"parameter_id": 86,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4805,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4806,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4807,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "3.50",
+"figure_role": "claim",
+"comparator": "approx",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.bedl.tr": {
+"translation_id": 1494,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.bed90": {
+"extraction_id": 1501,
+"ref_id": "REF-01147",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4808,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4809,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4810,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "90",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b.bed90.tr": {
+"translation_id": 1495,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.cupboard": {
+"extraction_id": 1502,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-264",
+"lens": [
+{
+"link_id": 4811,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4812,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4813,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "privilégier les placards intégrés dans le but de libérer de l’espace",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.cupboard.tr": {
+"translation_id": 1496,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.furnheight": {
+"extraction_id": 1503,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-265",
+"lens": [
+{
+"link_id": 4814,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4815,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 4816,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "mobilier à hauteur accessible et si nécessaire, prévoir du mobilier adaptable en hauteur",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.furnheight.tr": {
+"translation_id": 1497,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.openkitchen": {
+"extraction_id": 1504,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-266",
+"lens": [
+{
+"link_id": 4817,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4818,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4819,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "évite des obstacles, comme le passage de porte",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.openkitchen.tr": {
+"translation_id": 1498,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.floorguide": {
+"extraction_id": 1505,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-233",
+"lens": [
+{
+"link_id": 4820,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4821,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 4822,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "des repères spécifiques pour un meilleur repérage",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.floorguide.tr": {
+"translation_id": 1499,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.pantry": {
+"extraction_id": 1506,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-267",
+"lens": [
+{
+"link_id": 4823,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4824,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4825,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "un cellier le plus proche possible de la cuisine",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.pantry.tr": {
+"translation_id": 1500,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.ceiling": {
+"extraction_id": 1507,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-195",
+"lens": [
+{
+"link_id": 4826,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4827,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 4828,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "des plafonniers qui évitent le maximum de zones d’ombre",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.ceiling.tr": {
+"translation_id": 1501,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.autolight": {
+"extraction_id": 1508,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-269",
+"lens": [
+{
+"link_id": 4829,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4830,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 4831,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "des systèmes de déclenchement automatique",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.autolight.tr": {
+"translation_id": 1502,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.sockets": {
+"extraction_id": 1509,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-268",
+"lens": [
+{
+"link_id": 4832,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4833,
+"lens": "icf_code",
+"code": "d410"
+},
+{
+"link_id": 4834,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "des rehausses de prises électriques",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.sockets.tr": {
+"translation_id": 1503,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.showerseat": {
+"extraction_id": 1510,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-254",
+"lens": [
+{
+"link_id": 4835,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4836,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 4837,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "un siège fixé au mur rabattable",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.showerseat.tr": {
+"translation_id": 1504,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.showerhead": {
+"extraction_id": 1511,
+"ref_id": "REF-01147",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4838,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4839,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 4840,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "à une hauteur permettant à toutes les personnes de l'utiliser",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.showerhead.tr": {
+"translation_id": 1505,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.showerbar": {
+"extraction_id": 1512,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-008",
+"lens": [
+{
+"link_id": 4841,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4842,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 4843,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "de manière à ce que la personne assise sur un de ses fauteuils puisse s’appuyer dessus",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.showerbar.tr": {
+"translation_id": 1506,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.showersize": {
+"extraction_id": 1513,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-189",
+"lens": [
+{
+"link_id": 4844,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4845,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 4846,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "suffisamment grande pour y mettre un siège adapté à vos besoins",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.showersize.tr": {
+"translation_id": 1507,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.wcL": {
+"extraction_id": 1514,
+"ref_id": "REF-01147",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4847,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4848,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4849,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1.30",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"b.wcL.tr": {
+"translation_id": 1508,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.wcl": {
+"extraction_id": 1515,
+"ref_id": "REF-01147",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4850,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4851,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4852,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "0.80",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"b.wcl.tr": {
+"translation_id": 1509,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.wcbar": {
+"extraction_id": 1516,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-008",
+"lens": [
+{
+"link_id": 4853,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4854,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 4855,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "si besoin, en mettre sur les deux côtés",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b.wcbar.tr": {
+"translation_id": 1510,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.axis60": {
+"extraction_id": 1517,
+"ref_id": "REF-01147",
+"parameter_id": 81,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4856,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4857,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 4858,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "60",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.axis60.tr": {
+"translation_id": 1511,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.wcwall": {
+"extraction_id": 1518,
+"ref_id": "REF-01147",
+"parameter_id": 55,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4859,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4860,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 4861,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "aligné avec le bord extérieur de la cuvette",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.wcwall.tr": {
+"translation_id": 1512,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.wcheight": {
+"extraction_id": 1519,
+"ref_id": "REF-01147",
+"parameter_id": 54,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4862,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4863,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 4864,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "pensez à vos transferts",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.wcheight.tr": {
+"translation_id": 1513,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.tap": {
+"extraction_id": 1520,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-191",
+"lens": [
+{
+"link_id": 4865,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4866,
+"lens": "icf_code",
+"code": "d440"
+},
+{
+"link_id": 4867,
+"lens": "needs_code",
+"code": "A-PRECISION"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "privilégier la commande à manette plutôt que les boutons poussoirs",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.tap.tr": {
+"translation_id": 1514,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.clear": {
+"extraction_id": 1521,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-158",
+"lens": [
+{
+"link_id": 4868,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4869,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4870,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "ne gênent pas la circulation",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.clear.tr": {
+"translation_id": 1515,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.showerfall": {
+"extraction_id": 1522,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-189",
+"lens": [
+{
+"link_id": 4871,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4872,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 4873,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "les pentes de la douche commencent après le rectangle d’usage",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b.showerfall.tr": {
+"translation_id": 1516,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.niched": {
+"extraction_id": 1523,
+"ref_id": "REF-01147",
+"parameter_id": 47,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4874,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4875,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4876,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "50",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [
+157
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.niched.tr": {
+"translation_id": 1517,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.nichew": {
+"extraction_id": 1524,
+"ref_id": "REF-01147",
+"parameter_id": 60,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4877,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4878,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4879,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "80",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [
+158
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.nichew.tr": {
+"translation_id": 1518,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.basinl": {
+"extraction_id": 1525,
+"ref_id": "REF-01147",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4880,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4881,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 4882,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "80",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"b.reinf": {
+"extraction_id": 1526,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-270",
+"lens": [
+{
+"link_id": 4883,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4884,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 4885,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "des renforts sur les parties où peuvent être installées des barres de soutien",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.reinf.tr": {
+"translation_id": 1519,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.hoist": {
+"extraction_id": 1527,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-270",
+"lens": [
+{
+"link_id": 4886,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4887,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 4888,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "l’aménagement de système de rail, donc les renforts au plafond",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b.hoist.tr": {
+"translation_id": 1520,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.domot": {
+"extraction_id": 1528,
+"ref_id": "REF-01147",
+"parameter_id": null,
+"provision_term_id": "TERM-271",
+"lens": [
+{
+"link_id": 4889,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 4890,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 4891,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "piloter vos équipements à distance",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.domot.tr": {
+"translation_id": 1521,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.lect39": {
+"extraction_id": 1529,
+"ref_id": "REF-01060",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4892,
+"lens": "icf_code",
+"code": "d160"
+},
+{
+"link_id": 4893,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [],
+"claim_type": "numerical",
+"claimed_value": "39",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.lect39.tr": {
+"translation_id": 1522,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.lib": {
+"extraction_id": 1530,
+"ref_id": "REF-01060",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4894,
+"lens": "icf_code",
+"code": "d160"
+},
+{
+"link_id": 4895,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [],
+"claim_type": "range",
+"claimed_value": "42 to 50",
+"figure_role": "finding",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c.lib.tr": {
+"translation_id": 1523,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.lib55": {
+"extraction_id": 1531,
+"ref_id": "REF-01060",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4896,
+"lens": "icf_code",
+"code": "d160"
+},
+{
+"link_id": 4897,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [],
+"claim_type": "numerical",
+"claimed_value": "55",
+"figure_role": "finding",
+"comparator": "approx",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"c.lib55.tr": {
+"translation_id": 1524,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.wc45": {
+"extraction_id": 1532,
+"ref_id": "REF-01060",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4898,
+"lens": "icf_code",
+"code": "d160"
+},
+{
+"link_id": 4899,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [],
+"claim_type": "numerical",
+"claimed_value": "45",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"c.wc45.tr": {
+"translation_id": 1525,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.dry90": {
+"extraction_id": 1533,
+"ref_id": "REF-01060",
+"parameter_id": 85,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4900,
+"lens": "icf_code",
+"code": "b152"
+},
+{
+"link_id": 4901,
+"lens": "needs_code",
+"code": "A-TRIGGER"
+}
+],
+"identities_proposed": [
+"COM",
+"EPI"
+],
+"identities_written": [],
+"claim_type": "numerical",
+"claimed_value": "90",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.dry90.tr": {
+"translation_id": 1526,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.dry97": {
+"extraction_id": 1534,
+"ref_id": "REF-01060",
+"parameter_id": 85,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4902,
+"lens": "icf_code",
+"code": "b152"
+},
+{
+"link_id": 4903,
+"lens": "needs_code",
+"code": "A-TRIGGER"
+}
+],
+"identities_proposed": [
+"COM",
+"EPI"
+],
+"identities_written": [],
+"claim_type": "numerical",
+"claimed_value": "97",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c.dry97.tr": {
+"translation_id": 1527,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.tun60": {
+"extraction_id": 1535,
+"ref_id": "REF-01060",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4904,
+"lens": "icf_code",
+"code": "b152"
+},
+{
+"link_id": 4905,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [],
+"claim_type": "numerical",
+"claimed_value": "60",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"c.tun60.tr": {
+"translation_id": 1528,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.tun70": {
+"extraction_id": 1536,
+"ref_id": "REF-01060",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4906,
+"lens": "icf_code",
+"code": "b152"
+},
+{
+"link_id": 4907,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [],
+"claim_type": "numerical",
+"claimed_value": "70",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"c.tun70.tr": {
+"translation_id": 1529,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.food70": {
+"extraction_id": 1537,
+"ref_id": "REF-01060",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4908,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 4909,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [],
+"claim_type": "numerical",
+"claimed_value": "70",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"c.food70.tr": {
+"translation_id": 1530,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.food65": {
+"extraction_id": 1538,
+"ref_id": "REF-01060",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4910,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 4911,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [],
+"claim_type": "numerical",
+"claimed_value": "65",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"c.iso48": {
+"extraction_id": 1539,
+"ref_id": "REF-01060",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4912,
+"lens": "icf_code",
+"code": "d160"
+},
+{
+"link_id": 4913,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [],
+"claim_type": "numerical",
+"claimed_value": "48",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"c.iso48.tr": {
+"translation_id": 1531,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.iso52": {
+"extraction_id": 1540,
+"ref_id": "REF-01060",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4914,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 4915,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [],
+"claim_type": "numerical",
+"claimed_value": "52",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"c.iso52.tr": {
+"translation_id": 1532,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.isogap": {
+"extraction_id": 1541,
+"ref_id": "REF-01060",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4916,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 4917,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 4918,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "dérivées d’études sur l’intelligibilité de la parole pour les personnes sans handicap auditif",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+159
+],
+"siblings_for_this_subject": 10,
+"dry_run": false
+},
+"c.isogap.tr": {
+"translation_id": 1533,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.notloud": {
+"extraction_id": 1542,
+"ref_id": "REF-01060",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4919,
+"lens": "icf_code",
+"code": "d160"
+},
+{
+"link_id": 4920,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "les bruits n’ont pas besoin d’être forts pour être un obstacle acoustique",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 11,
+"dry_run": false
+},
+"c.notloud.tr": {
+"translation_id": 1534,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.sudden": {
+"extraction_id": 1543,
+"ref_id": "REF-01060",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4921,
+"lens": "identity_code",
+"code": "MH"
+},
+{
+"link_id": 4922,
+"lens": "icf_code",
+"code": "b152"
+},
+{
+"link_id": 4923,
+"lens": "needs_code",
+"code": "A-CALM"
+}
+],
+"identities_proposed": [
+"AUT",
+"MH",
+"NDV"
+],
+"identities_written": [
+"MH"
+],
+"claim_type": "qualitative",
+"claimed_value": "Les sons forts et soudains, ou l’anticipation de tels sons, peuvent déclencher des réactions négatives",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 12,
+"dry_run": false
+},
+"c.sudden.tr": {
+"translation_id": 1535,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.speech": {
+"extraction_id": 1544,
+"ref_id": "REF-01060",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4924,
+"lens": "icf_code",
+"code": "d160"
+},
+{
+"link_id": 4925,
+"lens": "needs_code",
+"code": "A-LOWLOAD"
+}
+],
+"identities_proposed": [
+"ADHD",
+"BRAIN",
+"COM",
+"DEM",
+"ID",
+"NDV"
+],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "Même à faible niveau, la parole et les autres signaux qui contiennent des informations ont fortement tendance à distraire",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 13,
+"dry_run": false
+},
+"c.speech.tr": {
+"translation_id": 1536,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.chairs": {
+"extraction_id": 1545,
+"ref_id": "REF-01060",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4926,
+"lens": "icf_code",
+"code": "d160"
+},
+{
+"link_id": 4927,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "les claquements de la porte et les bruits de chaises sont plus forts que la voix du locuteur(trice)",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 14,
+"dry_run": false
+},
+"c.chairs.tr": {
+"translation_id": 1537,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.leave": {
+"extraction_id": 1546,
+"ref_id": "REF-01060",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4928,
+"lens": "icf_code",
+"code": "d160"
+},
+{
+"link_id": 4929,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "évitent ou quittent par conséquent les lieux qu’ils(elles) ne peuvent pas supporter",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+160
+],
+"siblings_for_this_subject": 15,
+"dry_run": false
+},
+"c.leave.tr": {
+"translation_id": 1538,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.dbA": {
+"extraction_id": 1547,
+"ref_id": "REF-01060",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4930,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 4931,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "elle sous-estime le rôle des bruits de basse fréquence",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+161
+],
+"siblings_for_this_subject": 16,
+"dry_run": false
+},
+"c.dbA.tr": {
+"translation_id": 1539,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.lowfreq": {
+"extraction_id": 1548,
+"ref_id": "REF-01060",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4932,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 4933,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 4934,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "les bruits de basse fréquence peuvent avoir un effet substantiel sur la reconnaissance de la parole",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 17,
+"dry_run": false
+},
+"c.lowfreq.tr": {
+"translation_id": 1540,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.atr16": {
+"extraction_id": 1549,
+"ref_id": "REF-01060",
+"parameter_id": 7,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4935,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 4936,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 4937,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "numerical",
+"claimed_value": "1.6",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"c.atr16.tr": {
+"translation_id": 1541,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.atr13": {
+"extraction_id": 1550,
+"ref_id": "REF-01060",
+"parameter_id": 7,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4938,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 4939,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 4940,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "numerical",
+"claimed_value": "1.3",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"c.atr13.tr": {
+"translation_id": 1542,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.short": {
+"extraction_id": 1551,
+"ref_id": "REF-01060",
+"parameter_id": 7,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4941,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 4942,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 4943,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "ce n’est pas tout à fait vrai",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"c.short.tr": {
+"translation_id": 1543,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.hardware": {
+"extraction_id": 1552,
+"ref_id": "REF-01060",
+"parameter_id": null,
+"provision_term_id": "TERM-049",
+"lens": [
+{
+"link_id": 4944,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 4945,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 4946,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "les surfaces trop absorbantes peuvent rendre difficile l’évaluation des distances",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.hardware.tr": {
+"translation_id": 1544,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.lesshard": {
+"extraction_id": 1553,
+"ref_id": "REF-01060",
+"parameter_id": null,
+"provision_term_id": "TERM-049",
+"lens": [
+{
+"link_id": 4947,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 4948,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "Une réduction des surfaces dures pour améliorer l’acoustique",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c.lesshard.tr": {
+"translation_id": 1545,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.treat": {
+"extraction_id": 1554,
+"ref_id": "REF-01060",
+"parameter_id": null,
+"provision_term_id": "TERM-049",
+"lens": [
+{
+"link_id": 4949,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 4950,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "Une optimisation acoustique des murs, des plafonds et des revêtements",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"c.treat.tr": {
+"translation_id": 1546,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.clean": {
+"extraction_id": 1555,
+"ref_id": "REF-01060",
+"parameter_id": null,
+"provision_term_id": "TERM-049",
+"lens": [
+{
+"link_id": 4951,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 4952,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "Ce besoin entre souvent en conflit avec la nécessité de disposer de surfaces nettoyables et hygiéniques",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"c.clean.tr": {
+"translation_id": 1547,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.stairnoise": {
+"extraction_id": 1556,
+"ref_id": "REF-01060",
+"parameter_id": 45,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4953,
+"lens": "identity_code",
+"code": "ADHD"
+},
+{
+"link_id": 4954,
+"lens": "icf_code",
+"code": "d160"
+},
+{
+"link_id": 4955,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"ADHD"
+],
+"claim_type": "qualitative",
+"claimed_value": "j’entendais souvent des bruits dans la cage d’escalier à côté de ma chambre",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+162
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.stairnoise.tr": {
+"translation_id": 1548,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.insul": {
+"extraction_id": 1557,
+"ref_id": "REF-01060",
+"parameter_id": 45,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 4956,
+"lens": "icf_code",
+"code": "d160"
+},
+{
+"link_id": 4957,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "elle empêche les sons des activités d’un environnement de se transformer en bruits dans un autre",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c.insul.tr": {
+"translation_id": 1549,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.transit": {
+"extraction_id": 1558,
+"ref_id": "REF-01060",
+"parameter_id": null,
+"provision_term_id": "TERM-171",
+"lens": [
+{
+"link_id": 4958,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 4959,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "Concevoir des espaces de transitions, tels que des couloirs",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.transit.tr": {
+"translation_id": 1550,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.site": {
+"extraction_id": 1559,
+"ref_id": "REF-01060",
+"parameter_id": null,
+"provision_term_id": "TERM-171",
+"lens": [
+{
+"link_id": 4960,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 4961,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "Attribuer et aménager les espaces en tenant compte des activités et des bruits associés à chacune d’entre elles",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c.site.tr": {
+"translation_id": 1551,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.quiet": {
+"extraction_id": 1560,
+"ref_id": "REF-01060",
+"parameter_id": null,
+"provision_term_id": "TERM-074",
+"lens": [
+{
+"link_id": 4962,
+"lens": "icf_code",
+"code": "b152"
+},
+{
+"link_id": 4963,
+"lens": "needs_code",
+"code": "A-CALM"
+}
+],
+"identities_proposed": [
+"AUT",
+"MH",
+"NDV"
+],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "Les zones calmes sont un élément d’accessibilité important",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.quiet.tr": {
+"translation_id": 1552,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.quietco": {
+"extraction_id": 1561,
+"ref_id": "REF-01060",
+"parameter_id": null,
+"provision_term_id": "TERM-074",
+"lens": [
+{
+"link_id": 4964,
+"lens": "icf_code",
+"code": "b152"
+},
+{
+"link_id": 4965,
+"lens": "needs_code",
+"code": "A-CALM"
+}
+],
+"identities_proposed": [
+"AUT",
+"MH",
+"NDV"
+],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "Locaux silencieux et accessibles pour équilibrer les endroits bruyants",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c.quietco.tr": {
+"translation_id": 1553,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.range": {
+"extraction_id": 1562,
+"ref_id": "REF-01060",
+"parameter_id": null,
+"provision_term_id": "TERM-275",
+"lens": [
+{
+"link_id": 4966,
+"lens": "icf_code",
+"code": "d160"
+},
+{
+"link_id": 4967,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "la diversité permet aux individus de rechercher l’environnement qu’ils préfèrent",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.range.tr": {
+"translation_id": 1554,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.control": {
+"extraction_id": 1563,
+"ref_id": "REF-01060",
+"parameter_id": null,
+"provision_term_id": "TERM-274",
+"lens": [
+{
+"link_id": 4968,
+"lens": "icf_code",
+"code": "b152"
+},
+{
+"link_id": 4969,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "Possibilité de contrôler, d’annuler et d’éviter chacun des bruits dans un environnement",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.control.tr": {
+"translation_id": 1555,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.natural": {
+"extraction_id": 1564,
+"ref_id": "REF-01060",
+"parameter_id": null,
+"provision_term_id": "TERM-277",
+"lens": [
+{
+"link_id": 4970,
+"lens": "icf_code",
+"code": "b152"
+},
+{
+"link_id": 4971,
+"lens": "needs_code",
+"code": "A-CALM"
+}
+],
+"identities_proposed": [
+"AUT",
+"MH",
+"NDV"
+],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "l’accès à des sons naturels et désirables",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.natural.tr": {
+"translation_id": 1556,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.music": {
+"extraction_id": 1565,
+"ref_id": "REF-01060",
+"parameter_id": null,
+"provision_term_id": "TERM-276",
+"lens": [
+{
+"link_id": 4972,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 4973,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 4974,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "je ne pouvais pas les entendre avec la musique",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+163
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.music.tr": {
+"translation_id": 1557,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.cues": {
+"extraction_id": 1566,
+"ref_id": "REF-01060",
+"parameter_id": null,
+"provision_term_id": "TERM-272",
+"lens": [
+{
+"link_id": 4975,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 4976,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 4977,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Ces signaux doivent donc refléter fidèlement l’espace physique",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.cues.tr": {
+"translation_id": 1558,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.echo": {
+"extraction_id": 1567,
+"ref_id": "REF-01060",
+"parameter_id": null,
+"provision_term_id": "TERM-272",
+"lens": [
+{
+"link_id": 4978,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 4979,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 4980,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Les échos dans un couloir m’aident à localiser les toilettes",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c.echo.tr": {
+"translation_id": 1559,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.gym": {
+"extraction_id": 1568,
+"ref_id": "REF-01060",
+"parameter_id": null,
+"provision_term_id": "TERM-272",
+"lens": [
+{
+"link_id": 4981,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 4982,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 4983,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Il n’y a aucun moyen de savoir où l’on se trouve, si ce n’est grâce au toucher",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+164
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"c.gym.tr": {
+"translation_id": 1560,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.bigspace": {
+"extraction_id": 1569,
+"ref_id": "REF-01060",
+"parameter_id": null,
+"provision_term_id": "TERM-028",
+"lens": [
+{
+"link_id": 4984,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 4985,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 4986,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "un moyen physique ou technologique pour aider les personnes qui doivent s’orienter grâce aux sons",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.bigspace.tr": {
+"translation_id": 1561,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.visual": {
+"extraction_id": 1570,
+"ref_id": "REF-01060",
+"parameter_id": null,
+"provision_term_id": "TERM-128",
+"lens": [
+{
+"link_id": 4987,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 4988,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 4989,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "séparer l’information du son et de la présenter autrement",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.visual.tr": {
+"translation_id": 1562,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.visalarm": {
+"extraction_id": 1571,
+"ref_id": "REF-01060",
+"parameter_id": null,
+"provision_term_id": "TERM-013",
+"lens": [
+{
+"link_id": 4990,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 4991,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 4992,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Représentation visuelle de l’alarme auditive",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.visalarm.tr": {
+"translation_id": 1563,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.oral": {
+"extraction_id": 1572,
+"ref_id": "REF-01060",
+"parameter_id": null,
+"provision_term_id": "TERM-050",
+"lens": [
+{
+"link_id": 4993,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 4994,
+"lens": "icf_code",
+"code": "d310"
+},
+{
+"link_id": 4995,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "avec un volume et une clarté suffisante, ainsi qu’avec un minimum de bruits concurrents et de réverbération",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.oral.tr": {
+"translation_id": 1564,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.amp": {
+"extraction_id": 1573,
+"ref_id": "REF-01060",
+"parameter_id": null,
+"provision_term_id": "TERM-273",
+"lens": [
+{
+"link_id": 4996,
+"lens": "icf_code",
+"code": "d310"
+},
+{
+"link_id": 4997,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "Les systèmes d’amplification sonore seule ne semblent pas suffisants",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+165
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.amp.tr": {
+"translation_id": 1565,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.loopbest": {
+"extraction_id": 1574,
+"ref_id": "REF-01060",
+"parameter_id": null,
+"provision_term_id": "TERM-006",
+"lens": [
+{
+"link_id": 4998,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 4999,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 5000,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "fait des boucles auditives le choix privilégié en matière d’ASA",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.loopbest.tr": {
+"translation_id": 1566,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.loopacou": {
+"extraction_id": 1575,
+"ref_id": "REF-01060",
+"parameter_id": null,
+"provision_term_id": "TERM-006",
+"lens": [
+{
+"link_id": 5001,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 5002,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 5003,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "un système d’écoute ne remplace pas une bonne acoustique",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+166
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c.loopacou.tr": {
+"translation_id": 1567,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.loopint": {
+"extraction_id": 1576,
+"ref_id": "REF-01060",
+"parameter_id": null,
+"provision_term_id": "TERM-006",
+"lens": [
+{
+"link_id": 5004,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 5005,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 5006,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "systèmes de boucle dans les pièces adjacentes, du câblage électrique ou des systèmes d’éclairage",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"c.loopint.tr": {
+"translation_id": 1568,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.fmalone": {
+"extraction_id": 1577,
+"ref_id": "REF-01060",
+"parameter_id": null,
+"provision_term_id": "TERM-273",
+"lens": [
+{
+"link_id": 5007,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 5008,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 5009,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Je ne pouvais entendre que le professeur et ses réponses aux questions des étudiant(e)s",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+167
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c.fmalone.tr": {
+"translation_id": 1569,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.caption": {
+"extraction_id": 1578,
+"ref_id": "REF-01060",
+"parameter_id": null,
+"provision_term_id": "TERM-025",
+"lens": [
+{
+"link_id": 5010,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 5011,
+"lens": "icf_code",
+"code": "d310"
+},
+{
+"link_id": 5012,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "les sous-titres améliorent la compréhension des informations qui sont communiquées oralement",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.caption.tr": {
+"translation_id": 1570,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.screen": {
+"extraction_id": 1579,
+"ref_id": "REF-01060",
+"parameter_id": null,
+"provision_term_id": "TERM-226",
+"lens": [
+{
+"link_id": 5013,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 5014,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "les masques et les écrans en plexiglas présentaient un défi supplémentaire",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+168
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.screen.tr": {
+"translation_id": 1571,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.dryharm": {
+"extraction_id": 1580,
+"ref_id": "REF-01060",
+"parameter_id": 85,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5015,
+"lens": "icf_code",
+"code": "b152"
+},
+{
+"link_id": 5016,
+"lens": "needs_code",
+"code": "A-TRIGGER"
+}
+],
+"identities_proposed": [
+"COM",
+"EPI"
+],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "des sons dont les caractéristiques et le niveau peuvent être angoissants",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+169
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"c.dryharm.tr": {
+"translation_id": 1572,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.measure": {
+"extraction_id": 1581,
+"ref_id": "REF-01060",
+"parameter_id": null,
+"provision_term_id": "TERM-060",
+"lens": [
+{
+"link_id": 5017,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 5018,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "Mesurer les performances après la construction pour vérifier que les objectifs sont atteints",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"c.measure.tr": {
+"translation_id": 1573,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.measure2": {
+"extraction_id": 1582,
+"ref_id": "REF-01060",
+"parameter_id": null,
+"provision_term_id": "TERM-060",
+"lens": [
+{
+"link_id": 5019,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 5020,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "Évaluer les performances acoustiques de l’espace fini et meublé",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"c.measure2.tr": {
+"translation_id": 1574,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.rest10": {
+"extraction_id": 1583,
+"ref_id": "REF-01147",
+"parameter_id": 67,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5021,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5022,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5023,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "10",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.rest10.tr": {
+"translation_id": 1575,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.wc150": {
+"extraction_id": 1584,
+"ref_id": "REF-01147",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5024,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5025,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5026,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1.50",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.wc150.tr": {
+"translation_id": 1576,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.food65.tr": {
+"translation_id": 1577,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.still": {
+"extraction_id": 1585,
+"ref_id": "REF-01060",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5027,
+"lens": "icf_code",
+"code": "d160"
+},
+{
+"link_id": 5028,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "de nombreux répondant(e)s à l’enquête ont déclaré avoir rencontré des difficultés",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+170
+],
+"siblings_for_this_subject": 18,
+"dry_run": false
+},
+"c.still.tr": {
+"translation_id": 1578,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c.meetbad": {
+"extraction_id": 1586,
+"ref_id": "REF-01060",
+"parameter_id": 7,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5029,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 5030,
+"lens": "icf_code",
+"code": "d350"
+},
+{
+"link_id": 5031,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "la communication dans les salles était difficile",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+171
+],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"c.meetbad.tr": {
+"translation_id": 1579,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.land140": {
+"extraction_id": 1587,
+"ref_id": "REF-01147",
+"parameter_id": 35,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5032,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5033,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5034,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1.40",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.land140.tr": {
+"translation_id": 1580,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.garw": {
+"extraction_id": 1588,
+"ref_id": "REF-01147",
+"parameter_id": 82,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5035,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5036,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5037,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "3.30",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.garw.tr": {
+"translation_id": 1581,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.garl": {
+"extraction_id": 1589,
+"ref_id": "REF-01147",
+"parameter_id": 83,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5038,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5039,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5040,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "6.20",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.garl.tr": {
+"translation_id": 1582,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.corner105": {
+"extraction_id": 1590,
+"ref_id": "REF-01147",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5041,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5042,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5043,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1.05",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"b.corner105.tr": {
+"translation_id": 1583,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.door220": {
+"extraction_id": 1591,
+"ref_id": "REF-01147",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5044,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5045,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5046,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "2.20",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"b.door220.tr": {
+"translation_id": 1584,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.door120": {
+"extraction_id": 1592,
+"ref_id": "REF-01147",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5047,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5048,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5049,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1.20",
+"figure_role": "condition",
+"comparator": "approx",
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"b.door120.tr": {
+"translation_id": 1585,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.bed150": {
+"extraction_id": 1593,
+"ref_id": "REF-01147",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5050,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5051,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5052,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1.50",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b.bed150.tr": {
+"translation_id": 1586,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.bed120": {
+"extraction_id": 1594,
+"ref_id": "REF-01147",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5053,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5054,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5055,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1.20",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"b.bed120.tr": {
+"translation_id": 1587,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.bath150": {
+"extraction_id": 1595,
+"ref_id": "REF-01147",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5056,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5057,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5058,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1.50",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"b.bath150.tr": {
+"translation_id": 1588,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.basinL": {
+"extraction_id": 1596,
+"ref_id": "REF-01147",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5059,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5060,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5061,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1.30",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"b.basinL.tr": {
+"translation_id": 1589,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.basinl.tr": {
+"translation_id": 1590,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"b.hook": {
+"extraction_id": 1597,
+"ref_id": "REF-01147",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5062,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5063,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5064,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1.10",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"b.hook.tr": {
+"translation_id": 1591,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+}
+}

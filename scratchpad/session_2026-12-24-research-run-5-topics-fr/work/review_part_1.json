@@ -1,0 +1,562 @@
+[
+{
+"translation_id": 1457,
+"ref": "REF-01147",
+"french": "La longueur de la pente n’excède pas 10 m",
+"english": "The length of the slope does not exceed 10 m",
+"setting": "ramp to a house, with a slope of up to 5 %"
+},
+{
+"translation_id": 1458,
+"ref": "REF-01147",
+"french": "La pente doit être inférieure ou égale à 5 %",
+"english": "The slope must be less than or equal to 5 %",
+"setting": "ramp to a house"
+},
+{
+"translation_id": 1459,
+"ref": "REF-01147",
+"french": "il faudra proscrire les portails étroits, les marches, ressauts, etc…",
+"english": "narrow gates, steps, raised edges and so on must be ruled out",
+"setting": "way from the street to a house"
+},
+{
+"translation_id": 1460,
+"ref": "REF-01147",
+"french": "Il faut privilégier les accès, plats larges et dégagés ainsi que les rampes d’accès.",
+"english": "Level, wide and clear approaches, and access ramps, are to be preferred.",
+"setting": "way from the street to a house"
+},
+{
+"translation_id": 1461,
+"ref": "REF-01147",
+"french": "Mettre des ascenseurs ou des monte-escaliers est souvent coûteux et demande un temps supplémentaire pour se déplacer.",
+"english": "Putting in lifts or stairlifts is often costly and takes extra time to get about.",
+"setting": "way into a house: lifts and stairlifts compared with level approaches and ramps"
+},
+{
+"translation_id": 1462,
+"ref": "REF-01147",
+"french": "la porte d’entrée devra être large et facile à manœuvrer, l’entrée suffisamment grande pour pouvoir se mouvoir ou manœuvrer",
+"english": "the entrance door should be wide and easy to work, the entrance large enough to move or manoeuvre in",
+"setting": "entrance of a house"
+},
+{
+"translation_id": 1463,
+"ref": "REF-01147",
+"french": "la norme handicapé pour une porte d'entrée précise une largeur minimum de 90 cm pour un passage de 83 cm lorsque le vantail est ouvert à 90%",
+"english": "the disability standard for an entrance door specifies a minimum width of 90 cm for a passage of 83 cm when the leaf is open at 90 % [so printed; the angle of 90 degrees is meant]",
+"setting": "entrance door of a house: clear passage with a leaf 90 cm wide; the memento cites the French standard and says that one's own needs decide"
+},
+{
+"translation_id": 1464,
+"ref": "REF-01147",
+"french": "Il s'agit là d'une norme standard qu'il faut adapter en fonction de ses besoins et donc prendre en considération ce passage utile qui est celui qui vous permet de passer la porte sans frotter sur l'encadrement",
+"english": "This is a standard norm which must be adapted to one's needs; so consider the clear passage, which is what lets you go through the door without rubbing against the frame",
+"setting": "entrance door of a house: on the width of 83 cm that the standard gives"
+},
+{
+"translation_id": 1465,
+"ref": "REF-01147",
+"french": "Faire attention à tous les seuils (y compris les plus petits) de portes, en fonction notamment des contraintes techniques, et des systèmes d’ancrage dans les véhicules situés sous les fauteuils roulants car cela peut modifier la hauteur libre sous le fauteuil et accrocher un petit seuil ou le sommet d’une rampe même légère.",
+"english": "Watch every door threshold (the smallest included), given technical constraints and the anchoring systems for vehicles that sit under wheelchairs, because these can change the clearance under the wheelchair and catch on a small threshold or on the top of even a slight ramp.",
+"setting": "doors of a house; a wheelchair with the fitting that anchors it in a vehicle has less clearance beneath"
+},
+{
+"translation_id": 1466,
+"ref": "REF-01147",
+"french": "prévoir d’abriter l’entrée afin d’éviter d’être mouillé le temps d’ouvrir la porte en cas de pluie",
+"english": "plan to shelter the entrance, so as not to get wet in the time it takes to open the door when it rains",
+"setting": "entrance of a house; if possible"
+},
+{
+"translation_id": 1467,
+"ref": "REF-01147",
+"french": "En cas de besoin, peuvent être prévus des claviers numériques accessibles pour code d’accès et/ou avec télécommandes",
+"english": "If needed, accessible number keypads for an entry code, and/or with remote controls, may be provided",
+"setting": "entrance of a house"
+},
+{
+"translation_id": 1468,
+"ref": "REF-01147",
+"french": "mettre en place un système de communication adapté pour ouvrir aux visiteur – clavier numérique, visiophone, sons sur les touches",
+"english": "put in place a suitable communication system for opening to visitors: number keypad, video intercom, sounds on the keys",
+"setting": "letting in carers, nurses and other visitors"
+},
+{
+"translation_id": 1469,
+"ref": "REF-01147",
+"french": "Pour les portes extérieures donnant accès aux balcons, terrasses, entrées, … privilégiez un rail intégré dans le bâti pour une meilleure qualité d’usage.",
+"english": "For outer doors giving on balconies, terraces, entrances and so on, prefer a rail built into the structure, for better quality of use.",
+"setting": "outer doors to balconies, terraces and entrances"
+},
+{
+"translation_id": 1470,
+"ref": "REF-01147",
+"french": "Pour faciliter l'accès, ils devront être du même niveau que le seuil des portes et portes-fenêtres de la maison.",
+"english": "To make access easier, they should be at the same level as the sill of the doors and French windows of the house.",
+"setting": "paths, footways and terraces around a house"
+},
+{
+"translation_id": 1471,
+"ref": "REF-01147",
+"french": "Pour les extérieurs, il faut privilégier des allées, des trottoirs et/ou des terrasses larges et plats de préférence.",
+"english": "Outdoors, prefer paths, footways and/or terraces that are wide and, preferably, flat.",
+"setting": "outdoors, around a house"
+},
+{
+"translation_id": 1472,
+"ref": "REF-01147",
+"french": "Il faut aussi éviter les sols glissants, comme le carrelage par exemple, et privilégier du dallage qui accroche et évacue l’eau.",
+"english": "Slippery surfaces, such as tiles for example, should also be avoided, and paving that grips and drains water preferred.",
+"setting": "outdoors, around a house"
+},
+{
+"translation_id": 1473,
+"ref": "REF-01147",
+"french": "l’éclairage extérieur est une chose importante à penser et est primordial en cas de sorties le soir",
+"english": "outdoor lighting is an important thing to think of and is essential for going out in the evening",
+"setting": "outdoors, around a house"
+},
+{
+"translation_id": 1474,
+"ref": "REF-01147",
+"french": "Il est prévu communément une circulation pour un fauteuil roulant équivalent à 80 cm autour de la voiture",
+"english": "A way for a wheelchair equivalent to 80 cm around the car is commonly provided",
+"setting": "garage: way for a wheelchair around the car"
+},
+{
+"translation_id": 1475,
+"ref": "REF-01147",
+"french": "Il faut adapter la disposition de son garage en fonction du type d’aménagement du véhicule et notamment prévoir une sur-longueur (place pour le hayon et le fauteuil) du garage en cas de sortie par l’arrière du véhicule.",
+"english": "The layout of one's garage must be adapted to how the vehicle is fitted, and in particular extra length (room for the tailgate and the wheelchair) provided if one gets out at the back of the vehicle.",
+"setting": "garage of a house, when the wheelchair user leaves the vehicle at the back"
+},
+{
+"translation_id": 1476,
+"ref": "REF-01147",
+"french": "L’espace réservé à la voiture doit être dimensionné de telle sorte que l’on puisse y accéder en toute sécurité et sans aucune gêne avec les débattements nécessaires pour monter ou descendre du véhicule (cf. place PMR), et faire les manœuvres nécessaires pour faire demi-tour.",
+"english": "The space kept for the car must be sized so that one can reach it in full safety and without any hindrance, with the clearances needed to get in or out of the vehicle (compare the parking space for people of reduced mobility), and make the manoeuvres needed to turn round.",
+"setting": "parking space at a house"
+},
+{
+"translation_id": 1477,
+"ref": "REF-01147",
+"french": "Le couloir doit faire au minimum 90 cm de large.",
+"english": "The corridor must be at least 90 cm wide.",
+"setting": "corridor inside a house; the same page says that wider is better"
+},
+{
+"translation_id": 1478,
+"ref": "REF-01147",
+"french": "Les couloirs doivent être larges. Même si on dit que 90 cm sont suffisants, il vaut mieux prévoir un passage utile plus large par exemple pour pouvoir opérer un demi-tour facilement ou croiser quelqu’un.",
+"english": "Corridors must be wide. Even if 90 cm is said to be enough, it is better to provide a wider clear passage, for example to be able to turn round easily or to pass somebody.",
+"setting": "corridor inside a house"
+},
+{
+"translation_id": 1479,
+"ref": "REF-01147",
+"french": "Il faut adapter la largeur des circulations en fonction notamment des aides techniques au déplacement dont on a besoin ou dont on pourrait avoir besoin à l’avenir.",
+"english": "The width of the routes must be adapted in particular to the mobility aids that one needs or might need in the future.",
+"setting": "routes inside a house"
+},
+{
+"translation_id": 1480,
+"ref": "REF-01147",
+"french": "Eviter les couloirs en « T », les angles droits ne facilitant pas les manœuvres. Si c’est le cas, prévoir des pans coupés au niveau des angles.",
+"english": "Avoid T-shaped corridors, since right angles do not make manoeuvring easy. Where there are any, provide cut-off corners at the angles.",
+"setting": "corridors inside a house"
+},
+{
+"translation_id": 1481,
+"ref": "REF-01147",
+"french": "Les sols seront de préférence en parquet ou carrelage pour des raisons de facilité de circulation en fauteuil plutôt que de la moquette ou des tapis qui freinent la progression.",
+"english": "Floors will preferably be of wood or tiles, for ease of moving in a wheelchair, rather than fitted carpet or rugs, which slow one down.",
+"setting": "floors inside a house"
+},
+{
+"translation_id": 1482,
+"ref": "REF-01147",
+"french": "Les portes intérieures doivent avoir au minimum 83 cm de passage utile pour une dimension de 90 cm.",
+"english": "Inner doors must have at least 83 cm of clear passage for a size of 90 cm.",
+"setting": "doors inside a house: clear passage of a door 90 cm wide"
+},
+{
+"translation_id": 1483,
+"ref": "REF-01147",
+"french": "Le débattement ne devra pas gêner l’ouverture ou la fermeture une fois dans la pièce.",
+"english": "The swing of the door should not hinder opening or closing it once one is in the room.",
+"setting": "doors inside a house"
+},
+{
+"translation_id": 1484,
+"ref": "REF-01147",
+"french": "Les portes coulissantes (dites à galandage) peuvent être une bonne alternative.",
+"english": "Sliding doors (the kind that goes into the wall) can be a good alternative.",
+"setting": "doors inside a house"
+},
+{
+"translation_id": 1485,
+"ref": "REF-01147",
+"french": "Les poignées et les serrures doivent être accessibles aisément.",
+"english": "Handles and locks must be easy to reach.",
+"setting": "doors inside a house"
+},
+{
+"translation_id": 1486,
+"ref": "REF-01147",
+"french": "L'effort nécessaire pour ouvrir la porte est inférieur ou égal à 50 N, que la porte soit ou non équipée d'un dispositif de fermeture automatique.",
+"english": "The effort needed to open the door is less than or equal to 50 N, whether or not the door has an automatic closing device.",
+"setting": "doors inside a house, with or without a closer"
+},
+{
+"translation_id": 1487,
+"ref": "REF-01147",
+"french": "Les poignées de porte devront être facilement préhensiles et manœuvrables en position « debout » comme « assis », ainsi que par une personne ayant des difficultés à saisir et à faire un geste de rotation du poignet.",
+"english": "Door handles should be easy to grasp and work whether standing or sitting, and by a person who has difficulty grasping and turning the wrist.",
+"setting": "door handles in a house"
+},
+{
+"translation_id": 1488,
+"ref": "REF-01147",
+"french": "évitez les poignées de porte en forme de gros bouton arrondi car ils sont moins préhensibles",
+"english": "avoid door handles in the shape of a large round knob, because they are harder to grasp",
+"setting": "door handles in a house"
+},
+{
+"translation_id": 1489,
+"ref": "REF-01147",
+"french": "Les portes comportant une partie vitrée importante doivent être repérables ouvertes comme fermées à l'aide d'éléments visuels contrastés par rapport à l'environnement immédiat, et visibles de part et d'autre de la paroi vitrée.",
+"english": "Doors with a large glazed part must be noticeable, open or closed, by means of visual elements that contrast with the immediate surroundings and are visible from both sides of the glazing.",
+"setting": "doors with a large glazed part"
+},
+{
+"translation_id": 1490,
+"ref": "REF-01147",
+"french": "Prévoir un dispositif permettant de refermer la porte derrière soi une fois entré dans l’espace considéré.",
+"english": "Provide a device that makes it possible to close the door behind oneself once one has entered the space in question.",
+"setting": "doors inside a house"
+},
+{
+"translation_id": 1491,
+"ref": "REF-01147",
+"french": "Pour les volets, prévoir des volets roulants électriques avec télécommande mais aussi manœuvrables manuellement.",
+"english": "For shutters, provide electric roller shutters with a remote control that can also be worked by hand.",
+"setting": "windows of a house"
+},
+{
+"translation_id": 1492,
+"ref": "REF-01147",
+"french": "Les ouvertures des fenêtres devront être facilement accessibles depuis un fauteuil. En cas de nécessité, il existe des fenêtres à commande électrique.",
+"english": "The openings of windows should be easy to reach from a wheelchair. If necessary, there are electrically operated windows.",
+"setting": "windows of a house"
+},
+{
+"translation_id": 1493,
+"ref": "REF-01147",
+"french": "Les chambres, ou au moins une, devront avoir des dimensions suffisantes pour pouvoir y accéder et manœuvrer aisément avec un fauteuil : dimensions ~4,50 m x 3,50 m.",
+"english": "The bedrooms, or at least one, should be large enough to enter and manoeuvre easily with a wheelchair: dimensions about 4.50 m x 3.50 m.",
+"setting": "at least one bedroom of a house"
+},
+{
+"translation_id": 1494,
+"ref": "REF-01147",
+"french": "Les chambres, ou au moins une, devront avoir des dimensions suffisantes pour pouvoir y accéder et manœuvrer aisément avec un fauteuil : dimensions ~4,50 m x 3,50 m.",
+"english": "The bedrooms, or at least one, should be large enough to enter and manoeuvre easily with a wheelchair: dimensions about 4.50 m x 3.50 m.",
+"setting": "at least one bedroom of a house"
+},
+{
+"translation_id": 1495,
+"ref": "REF-01147",
+"french": "Autour du lit l'espace minimum entre le mur et le lit doit être de 90 cm.",
+"english": "Around the bed, the minimum space between the wall and the bed must be 90 cm.",
+"setting": "bedroom of a house: between the bed and the wall"
+},
+{
+"translation_id": 1496,
+"ref": "REF-01147",
+"french": "Autant que faire se peut, éviter les armoires, bahuts, commodes, meubles encombrants, pour privilégier les placards intégrés dans le but de libérer de l’espace. Cela permettra aussi de se mouvoir plus aisément et d’éviter les obstacles qui représentent autant de chutes potentielles.",
+"english": "As far as possible, avoid wardrobes, sideboards, chests of drawers and bulky furniture, and prefer built-in cupboards so as to free up space. This will also make it possible to move more easily and to avoid obstacles, which are so many possible falls.",
+"setting": "bedroom of a house"
+},
+{
+"translation_id": 1497,
+"ref": "REF-01147",
+"french": "Prévoir de positionner le mobilier à hauteur accessible et si nécessaire, prévoir du mobilier adaptable en hauteur.",
+"english": "Plan to place the furniture at an accessible height and, if necessary, provide height-adjustable furniture.",
+"setting": "kitchen of a house"
+},
+{
+"translation_id": 1498,
+"ref": "REF-01147",
+"french": "La cuisine ouverte sur le salon / salle à manger, ainsi que sur l’entrée, évite des obstacles, comme le passage de porte, et réduit au minimum la manutention et le transfert d’objets ou d’éléments",
+"english": "A kitchen open to the living and dining room, and to the entrance, avoids obstacles such as going through a door, and reduces to a minimum the handling and moving of objects or items",
+"setting": "kitchen of a house"
+},
+{
+"translation_id": 1499,
+"ref": "REF-01147",
+"french": "Si besoin, les espaces peuvent être matérialisés par des repères spécifiques pour un meilleur repérage (bandes ou dalles podotactiles, couleurs très contrastées…)",
+"english": "If needed, the spaces can be marked out by specific cues for finding one's way better (tactile strips or tiles, strongly contrasting colours and so on)",
+"setting": "open kitchen and living room of a house"
+},
+{
+"translation_id": 1500,
+"ref": "REF-01147",
+"french": "Positionner un cellier le plus proche possible de la cuisine permet de disposer des réserves facilement.",
+"english": "Placing a pantry as close as possible to the kitchen makes supplies easy to get at.",
+"setting": "kitchen of a house"
+},
+{
+"translation_id": 1501,
+"ref": "REF-01147",
+"french": "Ce dernier sera diffusé tant que faire se peut par des plafonniers qui évitent le maximum de zones d’ombre.",
+"english": "This [electric lighting] will be spread, as far as possible, by ceiling lights, which avoid as many areas of shadow as they can.",
+"setting": "electric lighting inside a house"
+},
+{
+"translation_id": 1502,
+"ref": "REF-01147",
+"french": "Il existe également des éclairages avec des systèmes de déclenchement automatique qui peuvent être intéressants.",
+"english": "There are also lights with automatic switching systems, which can be of interest.",
+"setting": "lighting inside a house"
+},
+{
+"translation_id": 1503,
+"ref": "REF-01147",
+"french": "pour éviter de se baisser, il existe des rehausses de prises électriques afin que celles-ci soient à bonne hauteur et accessibles",
+"english": "to avoid bending down, there are extensions for socket outlets so that these are at a good height and accessible",
+"setting": "socket outlets in a house"
+},
+{
+"translation_id": 1504,
+"ref": "REF-01147",
+"french": "Une douche à l'italienne avec un siège fixé au mur rabattable.",
+"english": "A level-access shower with a fold-down seat fixed to the wall.",
+"setting": "bathroom of a house, according to one's needs"
+},
+{
+"translation_id": 1505,
+"ref": "REF-01147",
+"french": "Faire en sorte que la douchette soit à une hauteur permettant à toutes les personnes de l'utiliser et soit réglable également en hauteur.",
+"english": "Make sure that the hand shower is at a height that lets everyone use it, and that its height can also be adjusted.",
+"setting": "hand shower in the bathroom of a house"
+},
+{
+"translation_id": 1506,
+"ref": "REF-01147",
+"french": "Prévoir la barre d’appui de manière à ce que la personne assise sur un de ses fauteuils puisse s’appuyer dessus.",
+"english": "Place the grab bar so that a person seated in one of their wheelchairs can lean on it.",
+"setting": "shower in the bathroom of a house"
+},
+{
+"translation_id": 1507,
+"ref": "REF-01147",
+"french": "Une douche à l’italienne de plain-pied est souvent le plus confortable. Néanmoins, il est nécessaire de la prévoir suffisamment grande pour y mettre un siège adapté à vos besoins.",
+"english": "A level-access shower is often the most comfortable. It is nevertheless necessary to make it large enough to take a seat suited to your needs.",
+"setting": "bathroom of a house"
+},
+{
+"translation_id": 1508,
+"ref": "REF-01147",
+"french": "Dans un sanitaire, un espace d'usage d’au moins 1,30 m x 0,80 m avec un espace de manœuvre de diamètre de 1,50 est conseillé",
+"english": "In a toilet room, a space for use of at least 1.30 m x 0.80 m, with a manoeuvring space 1.50 in diameter, is advised",
+"setting": "toilet room of a house: length of the space for use beside the toilet"
+},
+{
+"translation_id": 1509,
+"ref": "REF-01147",
+"french": "Dans un sanitaire, un espace d'usage d’au moins 1,30 m x 0,80 m avec un espace de manœuvre de diamètre de 1,50 est conseillé",
+"english": "In a toilet room, a space for use of at least 1.30 m x 0.80 m, with a manoeuvring space 1.50 in diameter, is advised",
+"setting": "toilet room of a house: width of the space for use beside the toilet"
+},
+{
+"translation_id": 1510,
+"ref": "REF-01147",
+"french": "ainsi que la pause d’une barre d'appui (si besoin, en mettre sur les deux côtés ; il existe aussi des barres escamotables)",
+"english": "as well as the fitting of a grab bar (if needed, put them on both sides; there are also bars that fold away)",
+"setting": "toilet of a house"
+},
+{
+"translation_id": 1511,
+"ref": "REF-01147",
+"french": "Quand l’axe de la cuvette est à 60 cm du mur c'est mieux.",
+"english": "It is better when the axis of the bowl is 60 cm from the wall.",
+"setting": "toilet of a house; given as better, without saying than what"
+},
+{
+"translation_id": 1512,
+"ref": "REF-01147",
+"french": "Il est aussi très important que le mur (ou le coffret) qui est bâti derrière le WC soit aligné avec le bord extérieur de la cuvette afin que le fauteuil puisse être positionné parallèlement aux WC.",
+"english": "It is also very important that the wall (or casing) built behind the toilet be aligned with the outer edge of the bowl, so that the wheelchair can be placed parallel to the toilet.",
+"setting": "toilet of a house"
+},
+{
+"translation_id": 1513,
+"ref": "REF-01147",
+"french": "Réfléchir aussi à la hauteur des toilettes : pensez à vos transferts, ou alors peut-être y aller vous avec un siège douche.",
+"english": "Think too about the height of the toilet: think of your transfers, or perhaps you go there with a shower chair.",
+"setting": "toilet of a house"
+},
+{
+"translation_id": 1514,
+"ref": "REF-01147",
+"french": "Lors du choix de la robinetterie, privilégier la commande à manette plutôt que les boutons poussoirs.",
+"english": "When choosing taps, prefer a lever control to push buttons.",
+"setting": "taps in the toilet room of a house"
+},
+{
+"translation_id": 1515,
+"ref": "REF-01147",
+"french": "Pensez à prévoir des espaces de rangement accessibles qui ne gênent pas la circulation à l’intérieur des sanitaires. Ne pas mettre de poubelle dans l’espace d’usage",
+"english": "Remember to provide accessible storage spaces that do not hinder moving about inside the toilet room. Do not put a bin in the space for use",
+"setting": "toilet room of a house"
+},
+{
+"translation_id": 1516,
+"ref": "REF-01147",
+"french": "Dans les pièces comprenant un WC et une douche à l’italienne, demander que les pentes de la douche commencent après le rectangle d’usage (positionné à côté du WC). Ainsi, pour faire le transfert vers le WC, les usagers ne se retrouvent pas en contre pente.",
+"english": "In rooms with a toilet and a level-access shower, ask that the falls of the shower floor begin beyond the rectangle for use (placed beside the toilet). In this way users transferring to the toilet do not find themselves on an opposing slope.",
+"setting": "room with a toilet and a level-access shower"
+},
+{
+"translation_id": 1517,
+"ref": "REF-01147",
+"french": "recommandations concernant les niches d’accueil : qu’elles fassent 50 cm de profondeur et 80 cm de largeur, là où la réglementation ne demande que 30 cm et 60 cm",
+"english": "recommendations concerning reception recesses: that they be 50 cm deep and 80 cm wide, where the regulation asks for only 30 cm and 60 cm",
+"setting": "recess at a reception counter; the regulation is said to ask for 30 cm"
+},
+{
+"translation_id": 1518,
+"ref": "REF-01147",
+"french": "recommandations concernant les niches d’accueil : qu’elles fassent 50 cm de profondeur et 80 cm de largeur, là où la réglementation ne demande que 30 cm et 60 cm",
+"english": "recommendations concerning reception recesses: that they be 50 cm deep and 80 cm wide, where the regulation asks for only 30 cm and 60 cm",
+"setting": "recess at a reception counter; the regulation is said to ask for 60 cm"
+},
+{
+"translation_id": 1519,
+"ref": "REF-01147",
+"french": "Pour les murs, avec des renforts sur les parties où peuvent être installées des barres de soutien (toilettes, salle d’eau, éventuellement chambre)",
+"english": "For the walls, with reinforcement on the parts where support bars may be installed (toilet, bathroom, possibly bedroom)",
+"setting": "house fitted in advance for later needs"
+},
+{
+"translation_id": 1520,
+"ref": "REF-01147",
+"french": "Prévoir l’aménagement de système de rail, donc les renforts au plafond.",
+"english": "Provide for the fitting of a rail system, and so for reinforcement in the ceiling.",
+"setting": "house fitted in advance for later needs"
+},
+{
+"translation_id": 1521,
+"ref": "REF-01147",
+"french": "De plus, la domotique permet de piloter vos équipements à distance : porte de garage, portail, portes, lumière, chauffage, climatisation, TV, machine à laver",
+"english": "Home automation also makes it possible to work your equipment from a distance: garage door, gate, doors, light, heating, air conditioning, television, washing machine",
+"setting": "house"
+},
+{
+"translation_id": 1575,
+"ref": "REF-01147",
+"french": "En cas de pente supérieure ou égale à 4%, un palier de repos est nécessaire tous les 10 m.",
+"english": "Where the slope is 4 % or more, a level resting place is necessary every 10 m.",
+"setting": "ramp or path to a house with a slope of 4 % or more: distance between level resting places"
+},
+{
+"translation_id": 1576,
+"ref": "REF-01147",
+"french": "Dans un sanitaire, un espace d'usage d’au moins 1,30 m x 0,80 m avec un espace de manœuvre de diamètre de 1,50 est conseillé",
+"english": "In a toilet room, a space for use of at least 1.30 m x 0.80 m, with a manoeuvring space 1.50 in diameter, is advised",
+"setting": "toilet room of a house; the text gives no unit after 1,50, and metres are meant, as in the same sentence"
+},
+{
+"translation_id": 1580,
+"ref": "REF-01147",
+"french": "Les paliers de repos sont de longueur de 1m40",
+"english": "The resting places are 1.40 m long",
+"setting": "level resting place of a ramp to a house"
+},
+{
+"translation_id": 1581,
+"ref": "REF-01147",
+"french": "Prévoir au minimum à l'intérieur des murs 3m30 de largeur sur 6m20 de longueur minimum.",
+"english": "Provide at least 3.30 m of width by 6.20 m of length, as a minimum, inside the walls.",
+"setting": "garage for one car from which a wheelchair user gets out at the side; inside the walls"
+},
+{
+"translation_id": 1582,
+"ref": "REF-01147",
+"french": "Prévoir au minimum à l'intérieur des murs 3m30 de largeur sur 6m20 de longueur minimum.",
+"english": "Provide at least 3.30 m of width by 6.20 m of length, as a minimum, inside the walls.",
+"setting": "garage for one car from which a wheelchair user gets out at the side; inside the walls. More is needed for getting out at the back"
+},
+{
+"translation_id": 1583,
+"ref": "REF-01147",
+"french": "En cas d'angle droit prévoir des pans coupés au niveau des angles sur 20 cm de hauteur permettant un passage de 1 M 05 au sol et sur une hauteur de 20 cm",
+"english": "Where there is a right angle, provide cut-off corners at the angles over a height of 20 cm, giving a passage of 1.05 m at floor level and over a height of 20 cm",
+"setting": "corridor inside a house at a right-angled corner, at floor level and up to 20 cm above it"
+},
+{
+"translation_id": 1584,
+"ref": "REF-01147",
+"french": "lorsque l'on doit ouvrir une porte pour sortir dans un espace d'une largeur de 1m20 environ il faut prévoir la possibilité de manœuvre sur une longueur, entre la porte et l'arrière du fauteuil, de 2m20",
+"english": "when a door has to be opened to go out in a space about 1.20 m wide, room to manoeuvre must be provided over a length, between the door and the back of the wheelchair, of 2.20 m",
+"setting": "in front of a door opened towards the person, in a space about 1.20 m wide; length from the door to the back of the wheelchair"
+},
+{
+"translation_id": 1585,
+"ref": "REF-01147",
+"french": "lorsque l'on doit ouvrir une porte pour sortir dans un espace d'une largeur de 1m20 environ il faut prévoir la possibilité de manœuvre sur une longueur, entre la porte et l'arrière du fauteuil, de 2m20",
+"english": "when a door has to be opened to go out in a space about 1.20 m wide, room to manoeuvre must be provided over a length, between the door and the back of the wheelchair, of 2.20 m",
+"setting": "in front of a door opened towards the person: width of the space where 2.20 m of length is needed"
+},
+{
+"translation_id": 1586,
+"ref": "REF-01147",
+"french": "prévoir à l'intérieur de la chambre un espace de manœuvre d'un diamètre de 1m50",
+"english": "provide inside the bedroom a manoeuvring space 1.50 m in diameter",
+"setting": "bedroom of a house"
+},
+{
+"translation_id": 1587,
+"ref": "REF-01147",
+"french": "Entre le lit et la porte d'entrée il faut prévoir au minimum une distance de 1m20.",
+"english": "Between the bed and the door, a distance of at least 1.20 m must be provided.",
+"setting": "bedroom of a house: between the bed and the door"
+},
+{
+"translation_id": 1588,
+"ref": "REF-01147",
+"french": "un espace de manœuvre pour un fauteuil roulant équivalent à 1m50 de diamètre",
+"english": "a manoeuvring space for a wheelchair equivalent to 1.50 m in diameter",
+"setting": "bathroom of a house, according to one's needs"
+},
+{
+"translation_id": 1589,
+"ref": "REF-01147",
+"french": "Il est prévu un espace de 1m30 de longueur sur 80 cm de largeur pour l'utilisation du lavabo.",
+"english": "A space 1.30 m long by 80 cm wide is provided for the use of the washbasin.",
+"setting": "example of a bathroom with shower, toilet and washbasin: length of the space at the washbasin"
+},
+{
+"translation_id": 1590,
+"ref": "REF-01147",
+"french": "Il est prévu un espace de 1m30 de longueur sur 80 cm de largeur pour l'utilisation du lavabo.",
+"english": "A space 1.30 m long by 80 cm wide is provided for the use of the washbasin.",
+"setting": "example of a bathroom with shower, toilet and washbasin: width of the space at the washbasin"
+},
+{
+"translation_id": 1591,
+"ref": "REF-01147",
+"french": "Des patères sont situées à 1m10 du sol maxi.",
+"english": "Coat hooks are placed at 1.10 m from the floor at most.",
+"setting": "coat hooks in an example of a bathroom"
+},
+{
+"translation_id": 1592,
+"ref": "REF-01147",
+"french": "Memento - Construction Maison Individuelle pour personne à mobilité réduite",
+"english": "Memento - Building a detached house for a person with reduced mobility",
+"setting": ""
+}
+]

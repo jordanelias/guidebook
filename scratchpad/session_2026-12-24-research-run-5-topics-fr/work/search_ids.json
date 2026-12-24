@@ -1,0 +1,112 @@
+{
+"ac1": {
+"exec_id": 447,
+"slug": "acoustics-speech-intelligibility-disability",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-5-topics-fr/15625cc8f601c656.json"
+},
+"ac2": {
+"exec_id": 448,
+"slug": "acoustics-speech-intelligibility-disability",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-5-topics-fr/802b6ae3d893bc3a.json"
+},
+"ac3": {
+"exec_id": 449,
+"slug": "acoustics-speech-intelligibility-disability",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-5-topics-fr/74c99fb2c716dffa.json"
+},
+"ac4": {
+"exec_id": 450,
+"slug": "acoustics-speech-intelligibility-disability",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-5-topics-fr/cedb861c03436ad6.json"
+},
+"ac5": {
+"exec_id": 451,
+"slug": "acoustics-speech-intelligibility-disability",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-5-topics-fr/762b6b88d98acd2f.json"
+},
+"ge1": {
+"exec_id": 452,
+"slug": "accessible-circulation-geometry",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-5-topics-fr/d66678828bf6d8a7.json"
+},
+"ge2": {
+"exec_id": 453,
+"slug": "accessible-circulation-geometry",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-5-topics-fr/1e315b1ecfa16186.json"
+},
+"ge3": {
+"exec_id": 454,
+"slug": "accessible-circulation-geometry",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-5-topics-fr/c6abafa9979ef775.json"
+},
+"ge4": {
+"exec_id": 455,
+"slug": "accessible-circulation-geometry",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-5-topics-fr/70014dec45a7cde9.json"
+},
+"ge5": {
+"exec_id": 456,
+"slug": "accessible-circulation-geometry",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-5-topics-fr/03cf9f86f7c3054d.json"
+},
+"ac6": {
+"exec_id": 457,
+"slug": "acoustics-speech-intelligibility-disability",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-5-topics-fr/e9312da3a871345f.json"
+}
+}

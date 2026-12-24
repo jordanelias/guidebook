@@ -10559,3 +10559,20 @@ OD-176 STATUS: REFERRED BACK TO THE OWNER
 - **OD-177: what grade does REF-01140 take?** A study of the homes of autistic adults (interviews with 42), paid for by a government office, no outside review stated, with two autistic people among the eight on its team. Co-produced evidence is tier 1; a commissioned report without outside review is grey, tier 3, unless a disability institute published it (OD-172, OD-175). The rulings require co-production to be named and proven, which it is, and do not say that this is enough. Held as grey meanwhile. Recorder's recommendation: keep it grey, since two members of eight shows participation and not that autistic people led the work.
 
 OD-177 STATUS: REFERRED BACK TO THE OWNER
+
+## Owner answer 2026-12-24 (sixth) — the four documents of disability organisations are tier 2 (OD-176)
+
+Given in session `session_2026-12-24-od-172-regrade` (https://claude.ai/code/session_01Ub36iM2j6Ldxu1Nbog3dZ9). Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> "Move all four to tier 2"
+
+"All four" are REF-01022, REF-01025, REF-01029 and REF-01052, as the question named them.
+
+Readings, each the recorder's and unratified:
+- [ASSUMPTION: the same holds for a like document met later: a letter, policy statement or method of a disability organisation is tier 2, not grey, on the ground that it is that organisation's work (OD-175, OD-176). It does not make any of them co-produced evidence, which still needs co-production named and proven.]
+
+OD-176 STATUS: ANSWERED BY THE OWNER
+
+CONDITION: any session grading a letter, policy statement or method of a disability organisation.
+ACTION: Grade it tier 2. The four named are regraded in the database by the next data pull request.
+DATE: 2026-12-24 — owner answer (typed words, quoted above).
