@@ -1,0 +1,64 @@
+{
+"cF": {
+"candidate_id": "553",
+"dry_run": false
+},
+"cS": {
+"candidate_id": "554",
+"dry_run": false
+},
+"S": {
+"ref_id": "REF-01172",
+"linked_slug": "visual-impairment-built-environment",
+"local_ref_id": "SE-01",
+"dry_run": false
+},
+"F": {
+"ref_id": "REF-01173",
+"linked_slug": "visitability-residential-accessibility-minimum-standards",
+"local_ref_id": "SE-01",
+"dry_run": false
+},
+"F.r": {
+"candidate_id": 553,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01173",
+"suggested_slug": "visitability-residential-accessibility-minimum-standards"
+},
+"F.l": {
+"exec_id": 481,
+"ref_id": "REF-01173",
+"changed": true,
+"edge_added": true,
+"candidates": [
+553
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"S.r": {
+"candidate_id": 554,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01172",
+"suggested_slug": "visual-impairment-built-environment"
+},
+"S.l": {
+"exec_id": 482,
+"ref_id": "REF-01172",
+"changed": true,
+"edge_added": true,
+"candidates": [
+554
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+}
+}

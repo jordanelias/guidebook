@@ -1,0 +1,45 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-24-research-run-8-sweden",
+ "artifact": "sessions/session_2026-12-24-research-run-8-sweden.md",
+ "doctrine_sha": "5ac63f5",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-24-research-run-8-sweden.md",
+   "reason": "The record covers one research run on Sweden: eleven searches planned before they were fired, three sources read whole and judged, two of them newly admitted, translations reviewed by other instances, one independent critic (adversarial pass 31), and an adjudication by an instance that wrote none of the first rows, with every decision recorded."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The first migration filed figures that a federation of disabled people only repeats from a standard as the federation's own claims; they are reported findings now."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The note of the reading of REF-00992 said that all its drawings had been read on kept page renders; five had been looked at only on temporary images. The renders were made and kept."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Ten search plans were written through a shell shortcut, so the check of the search log does not count them as plans."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Two withheld findings of the critic have no disposition: one waits on OD-178, the other rests on an unratified reading of OD-175."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Cells that no verb reaches were changed by hand on the scratch copy, one logged line per cell, and reached the database by migration."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The adjudicator did not check again the 22 older rows of REF-00992, which the critic did, and the repairs were not read by a second critic."
+  }
+ ],
+ "bias_direction": "Sweden rests on two organisations, one of blind and one of mobility-impaired people, both writing to press a demand; deaf, autistic and intellectually disabled people and occupational therapists are not heard, and the answers to the rules now in force could not be read. The many figures of the English document are a government's and tested by no one in it.",
+ "independent_reviewer_counterclaim": "The strongest objection is that the voice of disabled people was made to carry figures it calls too small, because a repeated standard counted as the repeater's own. It is repaired for this run and run 7 and stands in rows of earlier runs.",
+ "verdict": "DEVIATION-LOGGED"
+}

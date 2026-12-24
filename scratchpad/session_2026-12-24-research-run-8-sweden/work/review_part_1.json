@@ -1,0 +1,370 @@
+[
+{
+"translation_id": 1921,
+"swedish": "Alla övergångsställen ska ha en kantsten som är 6 - 8 cm hög samt vara försedda med en nedfasad kant på 90 cm för rullstolar på ena sidan av stolpen/pollaren.",
+"english": "All crossings shall have a kerb that is 6 - 8 cm high and be provided with a lowered edge of 90 cm for wheelchairs on one side of the post/bollard.",
+"setting": "a street crossing; a requirement of the association; a kerb that a cane or foot finds, with a lowered part beside it",
+"claimed_value": "6 to 8",
+"ref": "REF-01172"
+},
+{
+"translation_id": 1922,
+"swedish": "Alla övergångsställen ska ha en kantsten som är 6 - 8 cm hög samt vara försedda med en nedfasad kant på 90 cm för rullstolar på ena sidan av stolpen/pollaren.",
+"english": "All crossings shall have a kerb that is 6 - 8 cm high and be provided with a lowered edge of 90 cm for wheelchairs on one side of the post/bollard.",
+"setting": "a street crossing; a requirement of the association; the lowered part beside a kerb of 6 to 8 cm",
+"claimed_value": "90",
+"ref": "REF-01172"
+},
+{
+"translation_id": 1923,
+"swedish": "Alla övergångsställen ska ha en kantsten som är 6 - 8 cm hög samt vara försedda med en nedfasad kant på 90 cm för rullstolar på ena sidan av stolpen/pollaren.",
+"english": "All crossings shall have a kerb that is 6 - 8 cm high and be provided with a lowered edge of 90 cm for wheelchairs on one side of the post/bollard.",
+"setting": "a street crossing; a requirement of the association",
+"claimed_value": "en kantsten som är 6 - 8 cm hög samt vara försedda med en nedfasad kant på 90 cm för rullstolar på ena sidan av stolpen/pollaren",
+"ref": "REF-01172"
+},
+{
+"translation_id": 1924,
+"swedish": "Det ska bland annat finnas en kantsten som är 4-6 cm hög och en del av denna ska vara utan hindrande ni- våskillnad.",
+"english": "Among other things there shall be a kerb that is 4-6 cm high, and a part of it shall be without a difference in level that hinders.",
+"setting": "a street crossing; the road authority's advice as the report states it, binding only on the state's own roads",
+"claimed_value": "4 to 6",
+"ref": "REF-01172"
+},
+{
+"translation_id": 1925,
+"swedish": "anser SRF att övergångsställen i så stor utsträckning som möjligt ska vara ljud- och ljusreglerade.",
+"english": "SRF considers that crossings should to as great an extent as possible be controlled by sound and light signals.",
+"setting": "a street crossing; a requirement of the association",
+"claimed_value": "övergångsställen i så stor utsträckning som möjligt ska vara ljud- och ljusreglerade",
+"ref": "REF-01172"
+},
+{
+"translation_id": 1926,
+"swedish": "Av de 318 övergångsställen som SRF inventerade var 80 stycken ljud- och ljusreglerade, det vill säga ungefär en fjärdedel.",
+"english": "Of the 318 crossings that SRF surveyed, 80 were controlled by sound and light signals, that is to say about a quarter.",
+"setting": "318 street crossings in at least 24 municipalities in the southern half of Sweden, autumn 2014, looked at by local groups of the association; not a representative choice",
+"claimed_value": "80 stycken ljud- och ljusreglerade, det vill säga ungefär en fjärdedel",
+"ref": "REF-01172"
+},
+{
+"translation_id": 1927,
+"swedish": "vid omkring en tredjedel av de ljud- och ljusreglerade övergångställena upplevdes ljudstyrkan för låg samt att en taktil riktningspil saknades på omkring en tredjedel av de in- venterade ticksignalslådorna.",
+"english": "at about a third of the crossings controlled by sound and light signals the sound was felt to be too low, and a tactile direction arrow was missing on about a third of the ticking signal boxes surveyed.",
+"setting": "318 street crossings in at least 24 municipalities in the southern half of Sweden, autumn 2014, looked at by local groups of the association; not a representative choice; the 80 with signals, some groups having left the question unanswered",
+"claimed_value": "vid omkring en tredjedel av de ljud- och ljusreglerade övergångställena upplevdes ljudstyrkan för låg",
+"ref": "REF-01172"
+},
+{
+"translation_id": 1928,
+"swedish": "vid omkring en tredjedel av de ljud- och ljusreglerade övergångställena upplevdes ljudstyrkan för låg samt att en taktil riktningspil saknades på omkring en tredjedel av de in- venterade ticksignalslådorna.",
+"english": "at about a third of the crossings controlled by sound and light signals the sound was felt to be too low, and a tactile direction arrow was missing on about a third of the ticking signal boxes surveyed.",
+"setting": "318 street crossings in at least 24 municipalities in the southern half of Sweden, autumn 2014, looked at by local groups of the association; not a representative choice; the 80 with signals, some groups having left the question unanswered",
+"claimed_value": "en taktil riktningspil saknades på omkring en tredjedel",
+"ref": "REF-01172"
+},
+{
+"translation_id": 1929,
+"swedish": "fanns till exempel övergångsställen med ljussignal och en tryck- knapp för gångtrafikanter men utan ljudsignal.",
+"english": "there were for example crossings with a light signal and a push button for people on foot but without a sound signal.",
+"setting": "street crossings in the town of Ronneby",
+"claimed_value": "utan ljudsignal",
+"ref": "REF-01172"
+},
+{
+"translation_id": 1930,
+"swedish": "Vid ljud- och ljusreglerade övergångsställen skall knatterboxarna förses med vibration, oavsett trafikintensitet.",
+"english": "At crossings controlled by sound and light signals the ticking boxes shall be provided with vibration, whatever the density of traffic.",
+"setting": "a street crossing; a requirement of the association",
+"claimed_value": "knatterboxarna förses med vibration, oavsett trafikintensitet",
+"ref": "REF-01172"
+},
+{
+"translation_id": 1931,
+"swedish": "Ljudnivån ska vara flexibel utifrån trafiktäthet.",
+"english": "The sound level shall adapt to the density of traffic.",
+"setting": "a street crossing; a requirement of the association",
+"claimed_value": "Ljudnivån ska vara flexibel utifrån trafiktäthet",
+"ref": "REF-01172"
+},
+{
+"translation_id": 1932,
+"swedish": "En riktningsvisare i form av en pil ska finnas på knatterboxen, på pollaren",
+"english": "A direction indicator in the form of an arrow shall be on the ticking box, on the bollard",
+"setting": "a street crossing; a requirement of the association",
+"claimed_value": "En riktningsvisare i form av en pil ska finnas på knatterboxen",
+"ref": "REF-01172"
+},
+{
+"translation_id": 1933,
+"swedish": "SRF anser att det alltid måste finnas en stolpe eller pollare som markerar övergångsstället och det är viktigt att dessa placeras på ett enhetligt sätt.",
+"english": "SRF considers that there must always be a post or bollard that marks the crossing, and it is important that these are placed in a uniform way.",
+"setting": "a street crossing; a requirement of the association",
+"claimed_value": "det alltid måste finnas en stolpe eller pollare som markerar övergångsstället",
+"ref": "REF-01172"
+},
+{
+"translation_id": 1934,
+"swedish": "Det viktigaste är inte att det finns en rikstäckande standard för hur över- gångställen ska utformas och var stolpen vid övergångsstället ska vara placerad, utan att det ser likadant ut lokalt.",
+"english": "What matters most is not that there is a nationwide standard for how crossings are to be designed and where the post at the crossing is to stand, but that it looks the same locally.",
+"setting": "a street crossing; a requirement of the association",
+"claimed_value": "att det ser likadant ut lokalt",
+"ref": "REF-01172"
+},
+{
+"translation_id": 1935,
+"swedish": "En tydlig majoritet av de som angav svar här ansåg dock att det inte fanns en enhetlig placering på de eventuella stolpar och pollare som fanns",
+"english": "A clear majority of those who gave an answer here considered, however, that the posts and bollards there were had no uniform placing",
+"setting": "318 street crossings in at least 24 municipalities in the southern half of Sweden, autumn 2014, looked at by local groups of the association; not a representative choice; only about half of the groups answered this question",
+"claimed_value": "inte fanns en enhetlig placering på de eventuella stolpar och pollare",
+"ref": "REF-01172"
+},
+{
+"translation_id": 1936,
+"swedish": "Om pollare används i samband med övergångsställen ska de vara runda och försedda med ljud och ljus för att underlätta orientering och möjlighet att kunna ta sig rakt över med hjälp av ljudet.",
+"english": "If bollards are used at crossings they shall be round and provided with sound and light, so as to ease orientation and make it possible to get straight across with the help of the sound.",
+"setting": "a street crossing; a requirement of the association",
+"claimed_value": "runda och försedda med ljud och ljus",
+"ref": "REF-01172"
+},
+{
+"translation_id": 1937,
+"swedish": "Det innebär att övergångsstället ska ligga en bit in ifrån korsningen. Det ska alltid utgå från en rak kant.",
+"english": "This means that the crossing shall lie a little way in from the junction. It shall always start from a straight edge.",
+"setting": "a street crossing; a requirement of the association",
+"claimed_value": "övergångsstället ska ligga en bit in ifrån korsningen. Det ska alltid utgå från en rak kant",
+"ref": "REF-01172"
+},
+{
+"translation_id": 1938,
+"swedish": "I inventeringsmaterialet finns exempel på att övergångsställen lig- ger för nära korsningar, inte utgår rakt från trottoaren och inte om- fattar eventuell cykelbana.",
+"english": "In the survey material there are examples of crossings that lie too close to junctions, do not start straight from the pavement and do not include a cycle path where there is one.",
+"setting": "318 street crossings in at least 24 municipalities in the southern half of Sweden, autumn 2014, looked at by local groups of the association; not a representative choice; examples only, most crossings at a junction did lie set back",
+"claimed_value": "övergångsställen lig- ger för nära korsningar, inte utgår rakt från trottoaren",
+"ref": "REF-01172"
+},
+{
+"translation_id": 1939,
+"swedish": "Övergångsställen ska även omfatta eventuell cykelbana.",
+"english": "Crossings shall also include a cycle path where there is one.",
+"setting": "a street crossing; a requirement of the association",
+"claimed_value": "Övergångsställen ska även omfatta eventuell cykelbana",
+"ref": "REF-01172"
+},
+{
+"translation_id": 1940,
+"swedish": "att gångtrafikanter behöver korsa cykelbanan innan de kommer fram till själva övergångsstället.",
+"english": "that people on foot have to cross the cycle path before they reach the crossing itself.",
+"setting": "318 street crossings in at least 24 municipalities in the southern half of Sweden, autumn 2014, looked at by local groups of the association; not a representative choice; how many is not said",
+"claimed_value": "gångtrafikanter behöver korsa cykelbanan innan de kommer fram till själva övergångsstället",
+"ref": "REF-01172"
+},
+{
+"translation_id": 1941,
+"swedish": "Beläggningen vid övergångsstället ska vara i avvikande färg och struktur och omfatta hela övergångsställets bredd.",
+"english": "The paving at the crossing shall be of a differing colour and texture and cover the whole width of the crossing.",
+"setting": "a street crossing; a requirement of the association",
+"claimed_value": "avvikande färg och struktur och omfatta hela övergångsställets bredd",
+"ref": "REF-01172"
+},
+{
+"translation_id": 1942,
+"swedish": "Betydligt mindre än hälften av de inventerade övergångsställena hade en beläggning på intilliggande trottoar där både färg och struktur var avvikande.",
+"english": "Considerably fewer than half of the crossings surveyed had a paving on the adjoining pavement of which both colour and texture differed.",
+"setting": "318 street crossings in at least 24 municipalities in the southern half of Sweden, autumn 2014, looked at by local groups of the association; not a representative choice; often only the colour or only the texture differed",
+"claimed_value": "Betydligt mindre än hälften av de inventerade övergångsställena hade en beläggning på intilliggande trottoar där både färg och struktur var avvikande",
+"ref": "REF-01172"
+},
+{
+"translation_id": 1943,
+"swedish": "En kartillustration av gatupassagen ska vara placerad i horisontellt läge på ovansidan av knatterbox, pollare o dyl. Kartillustrationen ska innehålla antalet körfält samt om det finns refug.",
+"english": "A map illustration of the street crossing shall be placed level on the top of the ticking box, bollard or the like. The map illustration shall contain the number of lanes and whether there is a refuge.",
+"setting": "a street crossing; a requirement of the association",
+"claimed_value": "En kartillustration av gatupassagen ska vara placerad i horisontellt läge på ovansidan av knatterbox, pollare",
+"ref": "REF-01172"
+},
+{
+"translation_id": 1944,
+"swedish": "Gångtiderna vid ljud- och ljusreglerade övergångsställen ska anpassas så att gångtrafikanter hinner över, även vid bredare gator.",
+"english": "The walking times at crossings controlled by sound and light signals shall be adapted so that people on foot have time to get across, also at wider streets.",
+"setting": "a street crossing; a requirement of the association",
+"claimed_value": "ska anpassas så att gångtrafikanter hinner över, även vid bredare gator",
+"ref": "REF-01172"
+},
+{
+"translation_id": 1945,
+"swedish": "Minst tre femtedelar av de inventerade övergångsställena hade en kant- sten.",
+"english": "At least three fifths of the crossings surveyed had a kerb.",
+"setting": "318 street crossings in at least 24 municipalities in the southern half of Sweden, autumn 2014, looked at by local groups of the association; not a representative choice; how many kerbs were 6 to 8 cm high cannot be told from the material",
+"claimed_value": "Minst tre femtedelar av de inventerade övergångsställena",
+"ref": "REF-01172"
+},
+{
+"translation_id": 1946,
+"swedish": "På något enstaka ställe har det också noterats att kantstenen upplevdes för hög.",
+"english": "At one or two places it was also noted that the kerb was felt to be too high.",
+"setting": "318 street crossings in at least 24 municipalities in the southern half of Sweden, autumn 2014, looked at by local groups of the association; not a representative choice; one or two places, height not given",
+"claimed_value": "kantstenen upplevdes för hög",
+"ref": "REF-01172"
+},
+{
+"translation_id": 1947,
+"swedish": "Många personer med en synnedsättning upplever stor otrygghet när de vistas i trafikmiljö.",
+"english": "Many people with a visual impairment feel very unsafe when they are in traffic.",
+"setting": "streets with traffic; the association's own statement, not a result of the survey",
+"claimed_value": "upplever stor otrygghet när de vistas i trafikmiljö",
+"ref": "REF-01172"
+},
+{
+"translation_id": 1948,
+"swedish": "man varit noga med att påpeka att det fria passagemåttet i dörröppningen avses när dörren är öppen 90 grader.",
+"english": "care has been taken to point out that the clear passage in the doorway is meant with the door open at 90 degrees.",
+"setting": "doors in a dwelling; how the passage is to be measured, as Swedish rules have had it since 1970",
+"claimed_value": "det fria passagemåttet i dörröppningen avses när dörren är öppen 90 grader",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1949,
+"swedish": "Att sittande i rullstol vara tvungen att dra igen en dörr, t ex toalettdörr, som är öppnad i en vinkel mer än 90 grader är oerhört tungt och kräver både precision och styrka – alltså inte användbart.",
+"english": "To be forced, seated in a wheelchair, to pull shut a door, for instance a toilet door, that has been opened to an angle of more than 90 degrees is extremely heavy and demands both precision and strength – thus not usable.",
+"setting": "a door in a dwelling, for instance of the toilet, opened beyond 90 degrees",
+"claimed_value": "oerhört tungt och kräver både precision och styrka",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1950,
+"swedish": "Måtten i illustration 1 har minskats med mellan 10 och 20 cm i flera olika ledder.",
+"english": "The measures in illustration 1 have been reduced by between 10 and 20 cm in several directions.",
+"setting": "floor space to open and close a door from a wheelchair, home of a proposal of 2019 that the federation opposes, set against the housing standard",
+"claimed_value": "Måtten i illustration 1 har minskats med mellan 10 och 20 cm",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1951,
+"swedish": "Plats för hjälpare ska finnas vid en sängplats i bostaden och då behöver friytan på ena sidan av sängen vara 1200 mm och på andra sidan sängen 600 mm vid enkelsäng och 700 mm vid dubbelsäng.",
+"english": "Room for a helper shall be found at one sleeping place in the dwelling, and then the free floor on one side of the bed needs to be 1200 mm and on the other side of the bed 600 mm for a single bed and 700 mm for a double bed.",
+"setting": "one side of a bed in a dwelling, where a helper is needed",
+"claimed_value": "1200",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1952,
+"swedish": "Plats för hjälpare ska finnas vid en sängplats i bostaden och då behöver friytan på ena sidan av sängen vara 1200 mm och på andra sidan sängen 600 mm vid enkelsäng och 700 mm vid dubbelsäng.",
+"english": "Room for a helper shall be found at one sleeping place in the dwelling, and then the free floor on one side of the bed needs to be 1200 mm and on the other side of the bed 600 mm for a single bed and 700 mm for a double bed.",
+"setting": "the other side of a single bed in a dwelling, where a helper stands",
+"claimed_value": "600",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1953,
+"swedish": "Plats för hjälpare ska finnas vid en sängplats i bostaden och då behöver friytan på ena sidan av sängen vara 1200 mm och på andra sidan sängen 600 mm vid enkelsäng och 700 mm vid dubbelsäng.",
+"english": "Room for a helper shall be found at one sleeping place in the dwelling, and then the free floor on one side of the bed needs to be 1200 mm and on the other side of the bed 600 mm for a single bed and 700 mm for a double bed.",
+"setting": "the other side of a double bed in a dwelling, where a helper stands",
+"claimed_value": "700",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1954,
+"swedish": "Då krävs de 130 centimetrarna – minst.",
+"english": "Then the 130 centimetres are required – at least.",
+"setting": "beside a bed in a dwelling, for a person in a wheelchair who must manoeuvre with their back to the bed",
+"claimed_value": "130",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1955,
+"swedish": "Dels beroende på i vilken höjd över golvet fotstöden måste ha för att fungera för den berörda personen och dels beroende på utformningen av sängens underrede kan man inte räkna med denna möjlighet.",
+"english": "Partly because of the height above the floor at which the footrests must be to work for the person concerned, and partly because of the design of the bed's underframe, one cannot count on this possibility.",
+"setting": "beside a bed in a dwelling; the possibility is that of driving the footrests in under the bed",
+"claimed_value": "kan man inte räkna med denna möjlighet",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1956,
+"swedish": "så ska man gå ut i det angränsande utrymmet (oftast samvaroutrymmet) och in igen i sovrummet på parsängens andra sida.",
+"english": "one is to go out into the adjoining space (mostly the living room) and in again to the bedroom on the other side of the double bed.",
+"setting": "a bedroom with two doors and no way round the foot of the bed, home of a proposal of 2019 that the federation opposes",
+"claimed_value": "ska man gå ut i det angränsande utrymmet (oftast samvaroutrymmet) och in igen i sovrummet på parsängens andra sida",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1957,
+"swedish": "I samtliga bostäder kommer par, där den ena parten har rörelsenedsättning, inte att kunna dela sovrum eftersom dagens rekommendation om tillgänglig parsäng utgår.",
+"english": "In all dwellings, couples of whom one has a mobility impairment will not be able to share a bedroom, since today's recommendation of an accessible double bed is dropped.",
+"setting": "a home of a proposal of 2019 that the federation opposes; the federation's judgement of what would follow",
+"claimed_value": "kommer par, där den ena parten har rörelsenedsättning, inte att kunna dela sovrum",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1958,
+"swedish": "Vidare behöver det finnas friyta på andra sidan diskhon och på andra sidan spishällen för att man ska kunna ställa ifrån sig saker.",
+"english": "Further there needs to be free surface on the other side of the sink and on the other side of the hob so that one can set things down.",
+"setting": "kitchen of a dwelling",
+"claimed_value": "friyta på andra sidan diskhon och på andra sidan spishällen",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1959,
+"swedish": "Avställningsytan mellan kyl/frys-skåpet och spishällen är endast 20 cm viket innebär en säkerhetsrisk.",
+"english": "The set-down surface between the refrigerator/freezer cupboard and the hob is only 20 cm, which is a safety risk.",
+"setting": "kitchen of 3.4 m in a drawn flat of 56 m2 that the federation examined",
+"claimed_value": "endast 20 cm viket innebär en säkerhetsrisk",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1960,
+"swedish": "Det ska vidare finnas en fri golvyta intill kökslängden för att vid behov kunna placera ugnen i högskåp när man inte kan använda den nere vid golvet under spishällen.",
+"english": "There shall further be a free floor area beside the kitchen run, so that where needed the oven can be placed in a tall cupboard when one cannot use it down at the floor under the hob.",
+"setting": "kitchen of a dwelling: free floor beside the run of fittings, so that a tall cupboard can be added",
+"claimed_value": "placera ugnen i högskåp när man inte kan använda den nere vid golvet under spishällen",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1961,
+"swedish": "ugnen finns oanvändbar under spishällen",
+"english": "the oven is there, unusable, under the hob",
+"setting": "an oven below the hob in a drawn flat that the federation examined; no height given",
+"claimed_value": "ugnen finns oanvändbar under spishällen",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1962,
+"swedish": "kyl/frys är svår att nå i eftersom hyllorna antingen är för högt upp eller för långt ner mot golvet.",
+"english": "the refrigerator/freezer is hard to reach into, since the shelves are either too high up or too far down towards the floor.",
+"setting": "a refrigerator above a freezer in one cupboard, in a drawn flat that the federation examined; no height given",
+"claimed_value": "hyllorna antingen är för högt upp eller för långt ner mot golvet",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1963,
+"swedish": "Om man vinklar kökslängden får schakt inte alls inkräkta på bänkytan i hörnet i hörnet eftersom man ska kunna dra en kastrull från vask till spishäll på ytan utan att behöva lyfta bl a beroende på liten kraft i händer eller armar.",
+"english": "If the kitchen run is turned at an angle, a duct may not at all encroach on the worktop in the corner, since one is to be able to slide a pan from sink to hob on the surface without having to lift, among other things because of little strength in hands or arms.",
+"setting": "kitchen of a dwelling with fittings round a corner",
+"claimed_value": "dra en kastrull från vask till spishäll på ytan utan att behöva lyfta",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1964,
+"swedish": "Man kan inte dra en kastrull eller annat kärl längs ytan vilket gör den oanvändbar för alla med nedsatt kraft i armar och händer.",
+"english": "One cannot slide a pan or other vessel along the surface, which makes it unusable for everyone with reduced strength in arms and hands.",
+"setting": "a corner kitchen with a duct of 60 by 60 cm between hob and sink, in a drawn flat that the federation examined",
+"claimed_value": "oanvändbar för alla med nedsatt kraft i armar och händer",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1965,
+"swedish": "Det finns inget användbart – nåbart- förvaringsutrymme för ”förvaring av torrvaror, husgeråd och porslin” för personer som måste sitta in under arbetsbänken – personer med rollator eller rullstol - vilket dessa minimala kökslängder leder till.",
+"english": "There is no usable – reachable – storage for “storage of dry goods, household utensils and crockery” for people who have to sit in under the worktop – people with a rollator or wheelchair – which is what these minimal kitchen runs lead to.",
+"setting": "a kitchen run of 340 cm in a drawn flat that the federation examined",
+"claimed_value": "vilket dessa minimala kökslängder leder till",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1966,
+"swedish": "Det finns inga förvaringsutrymmen för köksredskap nåbara för en person i rullstol,",
+"english": "There is no storage for kitchen utensils reachable for a person in a wheelchair,",
+"setting": "a kitchen run of 1.8 m on the entrance floor of a drawn home of 16 m2 that the federation examined",
+"claimed_value": "inga förvaringsutrymmen för köksredskap nåbara för en person i rullstol",
+"ref": "REF-01173"
+}
+]

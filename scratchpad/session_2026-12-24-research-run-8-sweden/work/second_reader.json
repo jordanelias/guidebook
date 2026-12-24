@@ -1,0 +1,78 @@
+{
+ "s.kerb": {
+  "s": "a street crossing; a requirement of the association; a kerb with a bevelled part 90 cm wide beside it",
+  "e": "All crossings shall have a kerb that is 6 - 8 cm high and be provided with a bevelled edge of 90 cm for wheelchairs on one side of the post/bollard."
+ },
+ "s.ramp": {
+  "s": "a street crossing; a requirement of the association; the width of the bevelled part for wheelchairs, on one side of the post or bollard, beside a kerb of 6 to 8 cm",
+  "e": "All crossings shall have a kerb that is 6 - 8 cm high and be provided with a bevelled edge of 90 cm for wheelchairs on one side of the post/bollard."
+ },
+ "s.nosound": {
+  "s": "street crossings in Ronneby, autumn 2014, as a local survey report has it; how many is not said"
+ },
+ "s.arrow": {
+  "s": "a street crossing; a requirement of the association; the arrow on the ticking box, on the bollard or on another horizontal surface"
+ },
+ "s.plain": {
+  "s": "318 street crossings in at least 24 municipalities in the southern half of Sweden, autumn 2014, looked at by local groups of the association; not a representative choice; often only the colour or only the texture differed; the body of the report says only that this is probably so, perhaps as few as a third"
+ },
+ "s.noramp": {
+  "s": "18 street crossings in Klarälvdalen, autumn 2014, looked at by a local group of the association; not a representative choice; in the whole survey about three fifths of 318 crossings had a bevelled edge, and whether it was 90 cm or the whole width is unclear",
+  "e": "In Klarälvdalen, for example, none of the 18 crossings surveyed had a bevelled ramp"
+ },
+ "f.bedopen": {
+  "s": "one side of a bed in a dwelling, at the one sleeping place with room for a helper; as the housing standard SS 91 42 21 has it, to which the building rules then in force referred; the federation holds that a wheelchair user needs at least 1300 mm"
+ },
+ "f.bed600": {
+  "s": "the other side of a single bed in a dwelling, where a helper stands; as the housing standard SS 91 42 21 has it, to which the building rules then in force referred; the federation holds that a helper needs at least 0.8 m"
+ },
+ "f.bed700": {
+  "s": "the other side of a double bed in a dwelling, where a helper stands; as the housing standard SS 91 42 21 has it, to which the building rules then in force referred; the federation holds that a helper needs at least 0.8 m"
+ },
+ "f.bed130": {
+  "s": "beside a bed in a dwelling, for a person in a wheelchair who, in manoeuvring round it, may have their back to the bed"
+ },
+ "f.table80": {
+  "s": "one long side of a dining table in a dwelling; as the housing standard SS 91 42 21 has it, to which the building rules then in force referred"
+ },
+ "f.table120": {
+  "s": "the other long side of a dining table in a dwelling; as the housing standard SS 91 42 21 has it, to which the building rules then in force referred"
+ },
+ "f.filler": {
+  "s": "handle of a cupboard beside a corner in a dwelling; a filler of 200 mm lets the door open to about 120 degrees; as the housing standard SS 91 42 21 has it, to which the building rules then in force referred"
+ },
+ "f.bench80": {
+  "s": "kitchen of a dwelling, worktop with free space beneath; as the housing standard SS 91 42 21 has it, to which the building rules then in force referred"
+ },
+ "f.swivelgood": {
+  "s": "a toilet with a seat that turns, in old residential buildings whose bathrooms cannot be made larger; the source goes on that it might perhaps make them somewhat easier to use",
+  "e": "The product can be usable in various settings, for instance in old residential buildings, where in a conversion there is no possibility of enlarging areas that"
+ },
+ "f.storeall": {
+  "s": "storage in the drawn floor plans of the inquiry that the federation examined, nine in all"
+ },
+ "f.seven": {
+  "s": "entrance floor of a home on two floors, for a person in a wheelchair; the aim of the Swedish building law of 1978, as the federation tells it"
+ },
+ "f.lund": {
+  "s": "drawings of the alteration and extension of the public library in Lund, examined by an accessibility adviser, as a municipal audit report of 1999 tells it; in a follow-up review about three months later the adviser made four comments"
+ },
+ "s.beside": {
+  "e": "All crossings shall have a kerb that is 6 - 8 cm high and be provided with a bevelled edge of 90 cm for wheelchairs on one side of the post/bollard."
+ },
+ "s.vibrate": {
+  "e": "At crossings controlled by sound and light signals the ticking boxes shall be provided with vibration, whatever the volume of traffic."
+ },
+ "f.clear90": {
+  "e": "care has been taken to point out that the clear passage width in the doorway is meant with the door open at 90 degrees."
+ },
+ "f.door80": {
+  "e": "The entrance door of the dwelling and at least one door to each balcony, terrace and patio shall have a passage width of at least 0.8 metres. Other doors in a dwelling shall have a passage width of at least 0.76 metres."
+ },
+ "f.door76": {
+  "e": "The entrance door of the dwelling and at least one door to each balcony, terrace and patio shall have a passage width of at least 0.8 metres. Other doors in a dwelling shall have a passage width of at least 0.76 metres."
+ },
+ "f.run340": {
+  "v": "inget användbart – nåbart- förvaringsutrymme"
+ }
+}

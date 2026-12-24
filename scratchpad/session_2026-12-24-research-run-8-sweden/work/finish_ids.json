@@ -1,0 +1,139 @@
+{
+"close866": {
+"closed": "GAP-866",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 15:20",
+"resolved_by_session": "session_2026-12-24-research-run-8-sweden",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal. The call used a kind that does not exist; the letter was filed as one.",
+"dry_run": false
+},
+"close867": {
+"closed": "GAP-867",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 15:20",
+"resolved_by_session": "session_2026-12-24-research-run-8-sweden",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal. The link stood already; the links that were wrong were withdrawn first.",
+"dry_run": false
+},
+"d650": {
+"finding_id": 650,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224152006_2026-12-24-research-run-8-sweden.sql",
+"disposed_by_session": "session_2026-12-24-research-run-8-sweden",
+"disposed_at": "2026-12-24 15:20"
+},
+"d651": {
+"finding_id": 651,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224152006_2026-12-24-research-run-8-sweden.sql",
+"disposed_by_session": "session_2026-12-24-research-run-8-sweden",
+"disposed_at": "2026-12-24 15:20"
+},
+"d652": {
+"finding_id": 652,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224152006_2026-12-24-research-run-8-sweden.sql",
+"disposed_by_session": "session_2026-12-24-research-run-8-sweden",
+"disposed_at": "2026-12-24 15:20"
+},
+"d653": {
+"finding_id": 653,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224152006_2026-12-24-research-run-8-sweden.sql",
+"disposed_by_session": "session_2026-12-24-research-run-8-sweden",
+"disposed_at": "2026-12-24 15:20"
+},
+"d654": {
+"finding_id": 654,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224152006_2026-12-24-research-run-8-sweden.sql",
+"disposed_by_session": "session_2026-12-24-research-run-8-sweden",
+"disposed_at": "2026-12-24 15:20"
+},
+"d655": {
+"finding_id": 655,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224152006_2026-12-24-research-run-8-sweden.sql",
+"disposed_by_session": "session_2026-12-24-research-run-8-sweden",
+"disposed_at": "2026-12-24 15:20"
+},
+"d656": {
+"finding_id": 656,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224152006_2026-12-24-research-run-8-sweden.sql",
+"disposed_by_session": "session_2026-12-24-research-run-8-sweden",
+"disposed_at": "2026-12-24 15:20"
+},
+"d657": {
+"finding_id": 657,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "True on the day, and no fault of a row: the session record and its attestation are written when the run is closed, after the adjudication. The author must write them before the pull request.",
+"disposed_by_session": "session_2026-12-24-research-run-8-sweden",
+"disposed_at": "2026-12-24 15:20"
+},
+"d658": {
+"finding_id": 658,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "True on this branch. Pull request 308 entered OD-179 in the ledger and was merged at 14:43 UTC on 2026-12-24; no row to repair.",
+"disposed_by_session": "session_2026-12-24-research-run-8-sweden",
+"disposed_at": "2026-12-24 15:20"
+},
+"d659": {
+"finding_id": 659,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224152006_2026-12-24-research-run-8-sweden.sql",
+"disposed_by_session": "session_2026-12-24-research-run-8-sweden",
+"disposed_at": "2026-12-24 15:20"
+},
+"d660": {
+"finding_id": 660,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224152006_2026-12-24-research-run-8-sweden.sql",
+"disposed_by_session": "session_2026-12-24-research-run-8-sweden",
+"disposed_at": "2026-12-24 15:20"
+},
+"d661": {
+"finding_id": 661,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224152006_2026-12-24-research-run-8-sweden.sql",
+"disposed_by_session": "session_2026-12-24-research-run-8-sweden",
+"disposed_at": "2026-12-24 15:20"
+},
+"d662": {
+"finding_id": 662,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224152006_2026-12-24-research-run-8-sweden.sql",
+"disposed_by_session": "session_2026-12-24-research-run-8-sweden",
+"disposed_at": "2026-12-24 15:20"
+},
+"d663": {
+"finding_id": 663,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224152006_2026-12-24-research-run-8-sweden.sql",
+"disposed_by_session": "session_2026-12-24-research-run-8-sweden",
+"disposed_at": "2026-12-24 15:20"
+},
+"d664": {
+"finding_id": 664,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224152006_2026-12-24-research-run-8-sweden.sql",
+"disposed_by_session": "session_2026-12-24-research-run-8-sweden",
+"disposed_at": "2026-12-24 15:20"
+},
+"d665": {
+"finding_id": 665,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "True: 52 log lines, not 49. A closed record of another run; the figure is corrected in this run's quality-control report and no row depends on it.",
+"disposed_by_session": "session_2026-12-24-research-run-8-sweden",
+"disposed_at": "2026-12-24 15:20"
+},
+"close": {
+"pass_id": 31,
+"closed_at": "2026-12-24 15:20",
+"findings": 26,
+"unresolved": {},
+"database_only": {}
+}
+}

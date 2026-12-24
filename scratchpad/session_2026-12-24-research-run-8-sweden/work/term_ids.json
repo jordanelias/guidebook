@@ -1,0 +1,1150 @@
+{
+"kerb.obs": {
+"observation_id": 694,
+"created": true,
+"verbatim": "scoped"
+},
+"kerb.adj": {
+"adjudication_id": 711,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"kerb.alias": {
+"term_id": "TERM-172",
+"alias": "kantsten",
+"language": "sv",
+"route": "observation",
+"form_id": 2851,
+"alias_type": "SYNONYM",
+"jurisdiction": "SWE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"ramp90.obs": {
+"observation_id": 695,
+"created": true,
+"verbatim": "scoped"
+},
+"ramp90.term": {
+"term_id": "TERM-335",
+"canonical_en": "dropped kerb width",
+"adjudication_id": 712,
+"from_surface_form": "nedfasad kant",
+"from_ref_id": "REF-01172",
+"form_id": 2852,
+"form": "nedfasad kant",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"ramp90.par": {
+"parameter_id": 90,
+"term_id": "TERM-335",
+"canonical_en": "dropped kerb width",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 712,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.srf.nu/media/nbqlvs0w/inventering-av-overgangsstallen-2014_januari-2015.pdf",
+"quantity_kind_source_page": "PDF p. 15",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01172",
+"quantity_kind_quote": "Alla övergångsställen ska ha en kantsten som är 6 - 8 cm hög samt vara försedda med en nedfasad kant på 90 cm för rullstolar på ena sidan av stolpen/pollaren.",
+"dry_run": false
+},
+"signal.obs": {
+"observation_id": 696,
+"created": true,
+"verbatim": "scoped"
+},
+"signal.term": {
+"term_id": "TERM-336",
+"canonical_en": "street crossing with sound and light signals",
+"adjudication_id": 713,
+"from_surface_form": "ljud- och ljusreglerade",
+"from_ref_id": "REF-01172",
+"form_id": 2853,
+"form": "ljud- och ljusreglerade",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"signal.decl": {
+"term_id": "TERM-336",
+"canonical_en": "street crossing with sound and light signals",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-8-sweden",
+"dry_run": false
+},
+"arrow.obs": {
+"observation_id": 697,
+"created": true,
+"verbatim": "scoped"
+},
+"arrow.term": {
+"term_id": "TERM-337",
+"canonical_en": "tactile arrow showing the direction of a crossing",
+"adjudication_id": 714,
+"from_surface_form": "riktningsvisare i form av en pil",
+"from_ref_id": "REF-01172",
+"form_id": 2854,
+"form": "riktningsvisare i form av en pil",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"arrow.decl": {
+"term_id": "TERM-337",
+"canonical_en": "tactile arrow showing the direction of a crossing",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-8-sweden",
+"dry_run": false
+},
+"post.obs": {
+"observation_id": 698,
+"created": true,
+"verbatim": "scoped"
+},
+"post.term": {
+"term_id": "TERM-338",
+"canonical_en": "post or bollard that marks a crossing",
+"adjudication_id": 715,
+"from_surface_form": "stolpe eller pollare som markerar övergångsstället",
+"from_ref_id": "REF-01172",
+"form_id": 2855,
+"form": "stolpe eller pollare som markerar övergångsstället",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"post.decl": {
+"term_id": "TERM-338",
+"canonical_en": "post or bollard that marks a crossing",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-8-sweden",
+"dry_run": false
+},
+"offset.obs": {
+"observation_id": 699,
+"created": true,
+"verbatim": "scoped"
+},
+"offset.term": {
+"term_id": "TERM-339",
+"canonical_en": "crossing set back from the junction",
+"adjudication_id": 716,
+"from_surface_form": "förskjutna övergångsställen",
+"from_ref_id": "REF-01172",
+"form_id": 2856,
+"form": "förskjutna övergångsställen",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"offset.decl": {
+"term_id": "TERM-339",
+"canonical_en": "crossing set back from the junction",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-8-sweden",
+"dry_run": false
+},
+"cycle.obs": {
+"observation_id": 700,
+"created": true,
+"verbatim": "scoped"
+},
+"cycle.term": {
+"term_id": "TERM-340",
+"canonical_en": "crossing that includes the cycle path",
+"adjudication_id": 717,
+"from_surface_form": "omfatta eventuell cykelbana",
+"from_ref_id": "REF-01172",
+"form_id": 2857,
+"form": "omfatta eventuell cykelbana",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"cycle.decl": {
+"term_id": "TERM-340",
+"canonical_en": "crossing that includes the cycle path",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-8-sweden",
+"dry_run": false
+},
+"paving.obs": {
+"observation_id": 701,
+"created": true,
+"verbatim": "scoped"
+},
+"paving.adj": {
+"adjudication_id": 718,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"paving.alias": {
+"term_id": "TERM-010",
+"alias": "avvikande färg och struktur",
+"language": "sv",
+"route": "observation",
+"form_id": 2858,
+"alias_type": "BROADER",
+"jurisdiction": "SWE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"map.obs": {
+"observation_id": 702,
+"created": true,
+"verbatim": "scoped"
+},
+"map.term": {
+"term_id": "TERM-341",
+"canonical_en": "map of a street crossing to be felt at the signal post",
+"adjudication_id": 719,
+"from_surface_form": "kartillustration av gatupassagen",
+"from_ref_id": "REF-01172",
+"form_id": 2859,
+"form": "kartillustration av gatupassagen",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"map.decl": {
+"term_id": "TERM-341",
+"canonical_en": "map of a street crossing to be felt at the signal post",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-8-sweden",
+"dry_run": false
+},
+"green.obs": {
+"observation_id": 703,
+"created": true,
+"verbatim": "scoped"
+},
+"green.term": {
+"term_id": "TERM-342",
+"canonical_en": "time given to cross a street",
+"adjudication_id": 720,
+"from_surface_form": "Gångtiderna",
+"from_ref_id": "REF-01172",
+"form_id": 2860,
+"form": "Gångtiderna",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"green.decl": {
+"term_id": "TERM-342",
+"canonical_en": "time given to cross a street",
+"declined": true,
+"reason": "The source gives no figure for it, so nothing can be recorded against a parameter yet; a source that states seconds would call for one.",
+"created_by_session": "session_2026-12-24-research-run-8-sweden",
+"dry_run": false
+},
+"sign.obs": {
+"observation_id": 704,
+"created": true,
+"verbatim": "scoped"
+},
+"sign.adj": {
+"adjudication_id": 721,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"clear.obs": {
+"observation_id": 705,
+"created": true,
+"verbatim": "scoped"
+},
+"clear.adj": {
+"adjudication_id": 722,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"clear.alias": {
+"term_id": "TERM-021",
+"alias": "fria passagemåttet i dörröppningen",
+"language": "sv",
+"route": "observation",
+"form_id": 2861,
+"alias_type": "SYNONYM",
+"jurisdiction": "SWE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"move.obs": {
+"observation_id": 706,
+"created": true,
+"verbatim": "scoped"
+},
+"move.adj": {
+"adjudication_id": 723,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"move.alias": {
+"term_id": "TERM-168",
+"alias": "rörelseutrymme",
+"language": "sv",
+"route": "observation",
+"form_id": 2862,
+"alias_type": "SYNONYM",
+"jurisdiction": "SWE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"turn.obs": {
+"observation_id": 707,
+"created": true,
+"verbatim": "scoped"
+},
+"turn.adj": {
+"adjudication_id": 724,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"turn.alias": {
+"term_id": "TERM-003",
+"alias": "vänddiameter",
+"language": "sv",
+"route": "observation",
+"form_id": 2863,
+"alias_type": "SYNONYM",
+"jurisdiction": "SWE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"bath.obs": {
+"observation_id": 708,
+"created": true,
+"verbatim": "scoped"
+},
+"bath.term": {
+"term_id": "TERM-343",
+"canonical_en": "dimensions of a bathroom or toilet room",
+"adjudication_id": 725,
+"from_surface_form": "måtten på hygienutrymmet",
+"from_ref_id": "REF-01173",
+"form_id": 2864,
+"form": "måtten på hygienutrymmet",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"bath.par": {
+"parameter_id": 91,
+"term_id": "TERM-343",
+"canonical_en": "dimensions of a bathroom or toilet room",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 725,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.regeringen.se/contentassets/a1c8dc33b2a34db5aa56a88c1622d24f/forbundet-for-delaktighet-och-jamlikhet.pdf",
+"quantity_kind_source_page": "p. 19",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01173",
+"quantity_kind_quote": "Enligt gällande bostadsstandard är det minsta hygienrum som är tillgängligt för rörliga rullstolsburna utan behov av hjälp 1900 x 1700 mm.",
+"dry_run": false
+},
+"bench.obs": {
+"observation_id": 709,
+"created": true,
+"verbatim": "scoped"
+},
+"bench.term": {
+"term_id": "TERM-344",
+"canonical_en": "worktop length between cooker and sink",
+"adjudication_id": 726,
+"from_surface_form": "arbetsytan mellan spis och diskho",
+"from_ref_id": "REF-01173",
+"form_id": 2865,
+"form": "arbetsytan mellan spis och diskho",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"bench.par": {
+"parameter_id": 92,
+"term_id": "TERM-344",
+"canonical_en": "worktop length between cooker and sink",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 726,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.regeringen.se/contentassets/a1c8dc33b2a34db5aa56a88c1622d24f/forbundet-for-delaktighet-och-jamlikhet.pdf",
+"quantity_kind_source_page": "p. 18",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01173",
+"quantity_kind_quote": "behöver arbetsytan mellan spis och diskho vara minst 0,8 meter för att en person i rullstol ska kunna sitta in under",
+"dry_run": false
+},
+"run.obs": {
+"observation_id": 710,
+"created": true,
+"verbatim": "scoped"
+},
+"run.term": {
+"term_id": "TERM-345",
+"canonical_en": "length of a kitchen run",
+"adjudication_id": 727,
+"from_surface_form": "Kökslängden",
+"from_ref_id": "REF-01173",
+"form_id": 2866,
+"form": "Kökslängden",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"run.par": {
+"parameter_id": 93,
+"term_id": "TERM-345",
+"canonical_en": "length of a kitchen run",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 727,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.regeringen.se/contentassets/a1c8dc33b2a34db5aa56a88c1622d24f/forbundet-for-delaktighet-och-jamlikhet.pdf",
+"quantity_kind_source_page": "p. 24",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01173",
+"quantity_kind_quote": "Kökslängden är den minimala med 340 cm",
+"dry_run": false
+},
+"setdown.obs": {
+"observation_id": 711,
+"created": true,
+"verbatim": "scoped"
+},
+"setdown.term": {
+"term_id": "TERM-346",
+"canonical_en": "surface beside the cooker to set things down",
+"adjudication_id": 728,
+"from_surface_form": "Avställningsytan",
+"from_ref_id": "REF-01173",
+"form_id": 2867,
+"form": "Avställningsytan",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"setdown.decl": {
+"term_id": "TERM-346",
+"canonical_en": "surface beside the cooker to set things down",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-8-sweden",
+"dry_run": false
+},
+"oven.obs": {
+"observation_id": 712,
+"created": true,
+"verbatim": "scoped"
+},
+"oven.term": {
+"term_id": "TERM-347",
+"canonical_en": "oven at working height in a tall cupboard",
+"adjudication_id": 729,
+"from_surface_form": "ugnen i högskåp",
+"from_ref_id": "REF-01173",
+"form_id": 2868,
+"form": "ugnen i högskåp",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"oven.decl": {
+"term_id": "TERM-347",
+"canonical_en": "oven at working height in a tall cupboard",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-8-sweden",
+"dry_run": false
+},
+"duct.obs": {
+"observation_id": 713,
+"created": true,
+"verbatim": "scoped"
+},
+"duct.term": {
+"term_id": "TERM-348",
+"canonical_en": "unbroken worktop on which a pan can be slid",
+"adjudication_id": 730,
+"from_surface_form": "schakt",
+"from_ref_id": "REF-01173",
+"form_id": 2869,
+"form": "schakt",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"duct.decl": {
+"term_id": "TERM-348",
+"canonical_en": "unbroken worktop on which a pan can be slid",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-8-sweden",
+"dry_run": false
+},
+"store.obs": {
+"observation_id": 714,
+"created": true,
+"verbatim": "scoped"
+},
+"store.term": {
+"term_id": "TERM-349",
+"canonical_en": "storage reached from a wheelchair",
+"adjudication_id": 731,
+"from_surface_form": "tillgänglig förvaring",
+"from_ref_id": "REF-01173",
+"form_id": 2870,
+"form": "tillgänglig förvaring",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"store.decl": {
+"term_id": "TERM-349",
+"canonical_en": "storage reached from a wheelchair",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-8-sweden",
+"dry_run": false
+},
+"double.obs": {
+"observation_id": 715,
+"created": true,
+"verbatim": "scoped"
+},
+"double.term": {
+"term_id": "TERM-350",
+"canonical_en": "double bed that a wheelchair user can share",
+"adjudication_id": 732,
+"from_surface_form": "tillgänglig parsäng",
+"from_ref_id": "REF-01173",
+"form_id": 2871,
+"form": "tillgänglig parsäng",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"double.decl": {
+"term_id": "TERM-350",
+"canonical_en": "double bed that a wheelchair user can share",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-8-sweden",
+"dry_run": false
+},
+"alcove.obs": {
+"observation_id": 716,
+"created": true,
+"verbatim": "scoped"
+},
+"alcove.term": {
+"term_id": "TERM-351",
+"canonical_en": "sleeping place shut off on the entrance floor",
+"adjudication_id": 733,
+"from_surface_form": "avskiljbar sängplats",
+"from_ref_id": "REF-01173",
+"form_id": 2872,
+"form": "avskiljbar sängplats",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"alcove.decl": {
+"term_id": "TERM-351",
+"canonical_en": "sleeping place shut off on the entrance floor",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-8-sweden",
+"dry_run": false
+},
+"floorhome.obs": {
+"observation_id": 717,
+"created": true,
+"verbatim": "scoped"
+},
+"floorhome.term": {
+"term_id": "TERM-352",
+"canonical_en": "complete home on the entrance floor",
+"adjudication_id": 734,
+"from_surface_form": "fullvärdig bostad på entréplanet",
+"from_ref_id": "REF-01173",
+"form_id": 2873,
+"form": "fullvärdig bostad på entréplanet",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"floorhome.decl": {
+"term_id": "TERM-352",
+"canonical_en": "complete home on the entrance floor",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-8-sweden",
+"dry_run": false
+},
+"shared.obs": {
+"observation_id": 718,
+"created": true,
+"verbatim": "scoped"
+},
+"shared.term": {
+"term_id": "TERM-353",
+"canonical_en": "bathroom or kitchen shared with strangers",
+"adjudication_id": 735,
+"from_surface_form": "dela hygienrum",
+"from_ref_id": "REF-01173",
+"form_id": 2874,
+"form": "dela hygienrum",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"shared.decl": {
+"term_id": "TERM-353",
+"canonical_en": "bathroom or kitchen shared with strangers",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-8-sweden",
+"dry_run": false
+},
+"swivel.obs": {
+"observation_id": 719,
+"created": true,
+"verbatim": "scoped"
+},
+"swivel.term": {
+"term_id": "TERM-354",
+"canonical_en": "toilet seat that turns",
+"adjudication_id": 736,
+"from_surface_form": "vridbara toalettsitsar",
+"from_ref_id": "REF-01173",
+"form_id": 2875,
+"form": "vridbara toalettsitsar",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"swivel.decl": {
+"term_id": "TERM-354",
+"canonical_en": "toilet seat that turns",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-8-sweden",
+"dry_run": false
+},
+"expert.obs": {
+"observation_id": 720,
+"created": true,
+"verbatim": "scoped"
+},
+"expert.term": {
+"term_id": "TERM-355",
+"canonical_en": "accessibility expert who checks the plans",
+"adjudication_id": 737,
+"from_surface_form": "sakkunniga i tillgänglighet",
+"from_ref_id": "REF-01173",
+"form_id": 2876,
+"form": "sakkunniga i tillgänglighet",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"expert.decl": {
+"term_id": "TERM-355",
+"canonical_en": "accessibility expert who checks the plans",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-8-sweden",
+"dry_run": false
+},
+"adapt.obs": {
+"observation_id": 721,
+"created": true,
+"verbatim": "scoped"
+},
+"adapt.adj": {
+"adjudication_id": 738,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"adapt.alias": {
+"term_id": "TERM-071",
+"alias": "bostadsanpassa",
+"language": "sv",
+"route": "observation",
+"form_id": 2877,
+"alias_type": "NARROWER",
+"jurisdiction": "SWE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"lift.obs": {
+"observation_id": 722,
+"created": true,
+"verbatim": "scoped"
+},
+"lift.term": {
+"term_id": "TERM-356",
+"canonical_en": "dimensions of the lift cars",
+"adjudication_id": 739,
+"from_surface_form": "dimensions of the lift cars",
+"from_ref_id": "REF-00992",
+"form_id": 2878,
+"form": "dimensions of the lift cars",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"lift.par": {
+"parameter_id": 94,
+"term_id": "TERM-356",
+"canonical_en": "dimensions of the lift cars",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 739,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://assets.publishing.service.gov.uk/media/66f6c5eec71e42688b65ee11/ADM__V2_with_2024_amendments.pdf",
+"quantity_kind_source_page": "printed p. 34 (PDF p. 36)",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-00992",
+"quantity_kind_quote": "the minimum dimensions of the lift cars are 1100mm wide and 1400mm deep (see Diagram 11);",
+"dry_run": false
+},
+"platform.obs": {
+"observation_id": 723,
+"created": true,
+"verbatim": "scoped"
+},
+"platform.term": {
+"term_id": "TERM-357",
+"canonical_en": "clear dimensions of the platform",
+"adjudication_id": 740,
+"from_surface_form": "clear dimensions of the platform",
+"from_ref_id": "REF-00992",
+"form_id": 2879,
+"form": "clear dimensions of the platform",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"platform.par": {
+"parameter_id": 95,
+"term_id": "TERM-357",
+"canonical_en": "clear dimensions of the platform",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 740,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://assets.publishing.service.gov.uk/media/66f6c5eec71e42688b65ee11/ADM__V2_with_2024_amendments.pdf",
+"quantity_kind_source_page": "printed p. 35 (PDF p. 37)",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-00992",
+"quantity_kind_quote": "the minimum clear dimensions of the platform are: i. 800mm wide and 1250mm deep, where the lifting platform is not enclosed",
+"dry_run": false
+},
+"bay.obs": {
+"observation_id": 724,
+"created": true,
+"verbatim": "scoped"
+},
+"bay.term": {
+"term_id": "TERM-358",
+"canonical_en": "dimensions of the designated parking bays",
+"adjudication_id": 741,
+"from_surface_form": "dimensions of the designated parking bays",
+"from_ref_id": "REF-00992",
+"form_id": 2880,
+"form": "dimensions of the designated parking bays",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"bay.par": {
+"parameter_id": 96,
+"term_id": "TERM-358",
+"canonical_en": "dimensions of the designated parking bays",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 741,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://assets.publishing.service.gov.uk/media/66f6c5eec71e42688b65ee11/ADM__V2_with_2024_amendments.pdf",
+"quantity_kind_source_page": "printed p. 18 (PDF p. 20)",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-00992",
+"quantity_kind_quote": "with a 1200mm accessibility zone between, and a 1200mm safety zone on the vehicular side of, the parking bays",
+"dry_run": false
+},
+"zone.obs": {
+"observation_id": 725,
+"created": true,
+"verbatim": "scoped"
+},
+"zone.term": {
+"term_id": "TERM-359",
+"canonical_en": "accessibility zone",
+"adjudication_id": 742,
+"from_surface_form": "accessibility zone",
+"from_ref_id": "REF-00992",
+"form_id": 2881,
+"form": "accessibility zone",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"zone.par": {
+"parameter_id": 97,
+"term_id": "TERM-359",
+"canonical_en": "accessibility zone",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 742,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://assets.publishing.service.gov.uk/media/66f6c5eec71e42688b65ee11/ADM__V2_with_2024_amendments.pdf",
+"quantity_kind_source_page": "printed p. 18 (PDF p. 20)",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-00992",
+"quantity_kind_quote": "(with a 1200mm accessibility zone between, and a 1200mm safety zone on the vehicular side of, the parking bays",
+"dry_run": false
+},
+"level.obs": {
+"observation_id": 726,
+"created": true,
+"verbatim": "scoped"
+},
+"level.adj": {
+"adjudication_id": 743,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"level.alias": {
+"term_id": "TERM-048",
+"alias": "level approach",
+"language": "en",
+"route": "observation",
+"form_id": 2882,
+"alias_type": "NARROWER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"corduroy.obs": {
+"observation_id": 727,
+"created": true,
+"verbatim": "scoped"
+},
+"corduroy.adj": {
+"adjudication_id": 744,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"corduroy.alias": {
+"term_id": "TERM-010",
+"alias": "‘corduroy’ hazard warning surface",
+"language": "en",
+"route": "observation",
+"form_id": 2883,
+"alias_type": "NARROWER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"leading.obs": {
+"observation_id": 728,
+"created": true,
+"verbatim": "scoped"
+},
+"leading.adj": {
+"adjudication_id": 745,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"entry.obs": {
+"observation_id": 729,
+"created": true,
+"verbatim": "scoped"
+},
+"entry.term": {
+"term_id": "TERM-360",
+"canonical_en": "door entry systems",
+"adjudication_id": 746,
+"from_surface_form": "door entry systems",
+"from_ref_id": "REF-00992",
+"form_id": 2884,
+"form": "door entry systems",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"entry.decl": {
+"term_id": "TERM-360",
+"canonical_en": "door entry systems",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-8-sweden",
+"dry_run": false
+},
+"mirror.obs": {
+"observation_id": 730,
+"created": true,
+"verbatim": "scoped"
+},
+"mirror.term": {
+"term_id": "TERM-361",
+"canonical_en": "mirror",
+"adjudication_id": 747,
+"from_surface_form": "mirror is provided in the lift car",
+"from_ref_id": "REF-00992",
+"form_id": 2885,
+"form": "mirror is provided in the lift car",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"mirror.decl": {
+"term_id": "TERM-361",
+"canonical_en": "mirror",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-8-sweden",
+"dry_run": false
+},
+"heat.obs": {
+"observation_id": 731,
+"created": true,
+"verbatim": "scoped"
+},
+"heat.term": {
+"term_id": "TERM-362",
+"canonical_en": "heat emitters",
+"adjudication_id": 748,
+"from_surface_form": "heat emitters",
+"from_ref_id": "REF-00992",
+"form_id": 2886,
+"form": "heat emitters",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"heat.decl": {
+"term_id": "TERM-362",
+"canonical_en": "heat emitters",
+"declined": true,
+"reason": "A temperature is stated, but no kind of quantity for temperature and no unit of it is held; the figure stands in the quoted words until one is added.",
+"created_by_session": "session_2026-12-24-research-run-8-sweden",
+"dry_run": false
+},
+"viewers.obs": {
+"observation_id": 732,
+"created": true,
+"verbatim": "scoped"
+},
+"viewers.term": {
+"term_id": "TERM-363",
+"canonical_en": "wide angle viewers",
+"adjudication_id": 749,
+"from_surface_form": "wide angle viewers",
+"from_ref_id": "REF-00992",
+"form_id": 2887,
+"form": "wide angle viewers",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"viewers.decl": {
+"term_id": "TERM-363",
+"canonical_en": "wide angle viewers",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-8-sweden",
+"dry_run": false
+},
+"seating.obs": {
+"observation_id": 733,
+"created": true,
+"verbatim": "scoped"
+},
+"seating.term": {
+"term_id": "TERM-364",
+"canonical_en": "wheelchair spaces",
+"adjudication_id": 750,
+"from_surface_form": "wheelchair spaces",
+"from_ref_id": "REF-00992",
+"form_id": 2888,
+"form": "wheelchair spaces",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"seating.decl": {
+"term_id": "TERM-364",
+"canonical_en": "wheelchair spaces",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-8-sweden",
+"dry_run": false
+},
+"podium.obs": {
+"observation_id": 734,
+"created": true,
+"verbatim": "scoped"
+},
+"podium.adj": {
+"adjudication_id": 751,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"podium.alias": {
+"term_id": "TERM-304",
+"alias": "podium or stage",
+"language": "en",
+"route": "observation",
+"form_id": 2889,
+"alias_type": "SYNONYM",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"knee.obs": {
+"observation_id": 735,
+"created": true,
+"verbatim": "scoped"
+},
+"knee.adj": {
+"adjudication_id": 752,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"knee.alias": {
+"term_id": "TERM-166",
+"alias": "knee recess",
+"language": "en",
+"route": "observation",
+"form_id": 2890,
+"alias_type": "NARROWER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"bolts.obs": {
+"observation_id": 736,
+"created": true,
+"verbatim": "scoped"
+},
+"bolts.adj": {
+"adjudication_id": 753,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"bolts.alias": {
+"term_id": "TERM-167",
+"alias": "light action privacy bolts",
+"language": "en",
+"route": "observation",
+"form_id": 2891,
+"alias_type": "NARROWER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"loop.obs": {
+"observation_id": 737,
+"created": true,
+"verbatim": "scoped"
+},
+"loop.adj": {
+"adjudication_id": 754,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"loop.alias": {
+"term_id": "TERM-006",
+"alias": "hearing enhancement system",
+"language": "en",
+"route": "observation",
+"form_id": 2892,
+"alias_type": "BROADER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+}

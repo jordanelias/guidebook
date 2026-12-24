@@ -1,0 +1,1943 @@
+{
+"am168extraction_method": {
+"extraction_id": 168,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am168extraction_status": {
+"extraction_id": 168,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"ln168MOB": {
+"link_id": 7299,
+"extraction_id": 168,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": 153,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln168d465": {
+"link_id": 7300,
+"extraction_id": 168,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln168A-REACH": {
+"link_id": 7301,
+"extraction_id": 168,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"am187extraction_method": {
+"extraction_id": 187,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am187extraction_status": {
+"extraction_id": 187,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"ln187MOB": {
+"link_id": 7302,
+"extraction_id": 187,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln187d465": {
+"link_id": 7303,
+"extraction_id": 187,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln187A-REACH": {
+"link_id": 7304,
+"extraction_id": 187,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"am188extraction_method": {
+"extraction_id": 188,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am188extraction_status": {
+"extraction_id": 188,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"ln188BLIND": {
+"link_id": 7305,
+"extraction_id": 188,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ALL",
+"BLIND"
+],
+"dry_run": false
+},
+"ln188b210": {
+"link_id": 7306,
+"extraction_id": 188,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"ALL",
+"BLIND"
+],
+"dry_run": false
+},
+"ln188A-NOSIGHT": {
+"link_id": 7307,
+"extraction_id": 188,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"ALL",
+"BLIND"
+],
+"dry_run": false
+},
+"am189extraction_method": {
+"extraction_id": 189,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am189extraction_status": {
+"extraction_id": 189,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"ln189MOB": {
+"link_id": 7308,
+"extraction_id": 189,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln189d465": {
+"link_id": 7309,
+"extraction_id": 189,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln189A-REACH": {
+"link_id": 7310,
+"extraction_id": 189,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"am190extraction_method": {
+"extraction_id": 190,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am190extraction_status": {
+"extraction_id": 190,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"ln190MOB": {
+"link_id": 7311,
+"extraction_id": 190,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln190d465": {
+"link_id": 7312,
+"extraction_id": 190,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln190A-REACH": {
+"link_id": 7313,
+"extraction_id": 190,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"am191extraction_method": {
+"extraction_id": 191,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am191extraction_status": {
+"extraction_id": 191,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"ln191MOB": {
+"link_id": 7314,
+"extraction_id": 191,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln191d465": {
+"link_id": 7315,
+"extraction_id": 191,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln191A-REACH": {
+"link_id": 7316,
+"extraction_id": 191,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"am169extraction_method": {
+"extraction_id": 169,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am169extraction_status": {
+"extraction_id": 169,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"ln169MOB": {
+"link_id": 7317,
+"extraction_id": 169,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln169d465": {
+"link_id": 7318,
+"extraction_id": 169,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln169A-REACH": {
+"link_id": 7319,
+"extraction_id": 169,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"am170extraction_method": {
+"extraction_id": 170,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am170extraction_status": {
+"extraction_id": 170,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"ln170MOB": {
+"link_id": 7320,
+"extraction_id": 170,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln170d465": {
+"link_id": 7321,
+"extraction_id": 170,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln170A-REACH": {
+"link_id": 7322,
+"extraction_id": 170,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"am171extraction_method": {
+"extraction_id": 171,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am171extraction_status": {
+"extraction_id": 171,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"ln171MOB": {
+"link_id": 7323,
+"extraction_id": 171,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln171d465": {
+"link_id": 7324,
+"extraction_id": 171,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln171A-REACH": {
+"link_id": 7325,
+"extraction_id": 171,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"am172extraction_method": {
+"extraction_id": 172,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am172extraction_status": {
+"extraction_id": 172,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"ln172MOB": {
+"link_id": 7326,
+"extraction_id": 172,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln172d465": {
+"link_id": 7327,
+"extraction_id": 172,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln172A-REACH": {
+"link_id": 7328,
+"extraction_id": 172,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"am173extraction_method": {
+"extraction_id": 173,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am173extraction_status": {
+"extraction_id": 173,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"ln173MOB": {
+"link_id": 7329,
+"extraction_id": 173,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln173d465": {
+"link_id": 7330,
+"extraction_id": 173,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln173A-REACH": {
+"link_id": 7331,
+"extraction_id": 173,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"am174extraction_method": {
+"extraction_id": 174,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am174extraction_status": {
+"extraction_id": 174,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"ln174MOB": {
+"link_id": 7332,
+"extraction_id": 174,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln174d465": {
+"link_id": 7333,
+"extraction_id": 174,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln174A-REACH": {
+"link_id": 7334,
+"extraction_id": 174,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"am175extraction_method": {
+"extraction_id": 175,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am175extraction_status": {
+"extraction_id": 175,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"ln175MOB": {
+"link_id": 7335,
+"extraction_id": 175,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln175d465": {
+"link_id": 7336,
+"extraction_id": 175,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln175A-REACH": {
+"link_id": 7337,
+"extraction_id": 175,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"am176extraction_method": {
+"extraction_id": 176,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am176extraction_status": {
+"extraction_id": 176,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"ln176MOB": {
+"link_id": 7338,
+"extraction_id": 176,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln176d465": {
+"link_id": 7339,
+"extraction_id": 176,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln176A-REACH": {
+"link_id": 7340,
+"extraction_id": 176,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"am177extraction_method": {
+"extraction_id": 177,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am177extraction_status": {
+"extraction_id": 177,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"ln177MOB": {
+"link_id": 7341,
+"extraction_id": 177,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": 162,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln177d445": {
+"link_id": 7342,
+"extraction_id": 177,
+"lens": "icf_code",
+"code": "d445",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln177A-REACH": {
+"link_id": 7343,
+"extraction_id": 177,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"am178extraction_method": {
+"extraction_id": 178,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am178extraction_status": {
+"extraction_id": 178,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"ln178MOB": {
+"link_id": 7344,
+"extraction_id": 178,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": 163,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln178d445": {
+"link_id": 7345,
+"extraction_id": 178,
+"lens": "icf_code",
+"code": "d445",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln178A-REACH": {
+"link_id": 7346,
+"extraction_id": 178,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"am179extraction_method": {
+"extraction_id": 179,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am179extraction_status": {
+"extraction_id": 179,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"ln179BLIND": {
+"link_id": 7347,
+"extraction_id": 179,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": 164,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"ln179b210": {
+"link_id": 7348,
+"extraction_id": 179,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"ln179A-NOSIGHT": {
+"link_id": 7349,
+"extraction_id": 179,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"am180extraction_method": {
+"extraction_id": 180,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am180extraction_status": {
+"extraction_id": 180,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"ln180BLIND": {
+"link_id": 7350,
+"extraction_id": 180,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": 165,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"ln180b210": {
+"link_id": 7351,
+"extraction_id": 180,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"ln180A-NOSIGHT": {
+"link_id": 7352,
+"extraction_id": 180,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"am181extraction_method": {
+"extraction_id": 181,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am181extraction_status": {
+"extraction_id": 181,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"ln181BLIND": {
+"link_id": 7353,
+"extraction_id": 181,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": 166,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"ln181b210": {
+"link_id": 7354,
+"extraction_id": 181,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"ln181A-NOSIGHT": {
+"link_id": 7355,
+"extraction_id": 181,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"dry_run": false
+},
+"am228extraction_method": {
+"extraction_id": 228,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am228extraction_status": {
+"extraction_id": 228,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"am232extraction_method": {
+"extraction_id": 232,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am232extraction_status": {
+"extraction_id": 232,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"am233extraction_method": {
+"extraction_id": 233,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am233extraction_status": {
+"extraction_id": 233,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rl154": {
+"link_id": 154,
+"extraction_id": 169,
+"retired": true,
+"dry_run": false
+},
+"rl155": {
+"link_id": 155,
+"extraction_id": 170,
+"retired": true,
+"dry_run": false
+},
+"rl156": {
+"link_id": 156,
+"extraction_id": 171,
+"retired": true,
+"dry_run": false
+},
+"rl157": {
+"link_id": 157,
+"extraction_id": 172,
+"retired": true,
+"dry_run": false
+},
+"rl158": {
+"link_id": 158,
+"extraction_id": 173,
+"retired": true,
+"dry_run": false
+},
+"rl159": {
+"link_id": 159,
+"extraction_id": 174,
+"retired": true,
+"dry_run": false
+},
+"rl160": {
+"link_id": 160,
+"extraction_id": 175,
+"retired": true,
+"dry_run": false
+},
+"rl161": {
+"link_id": 161,
+"extraction_id": 176,
+"retired": true,
+"dry_run": false
+},
+"rl172": {
+"link_id": 172,
+"extraction_id": 187,
+"retired": true,
+"dry_run": false
+},
+"rl173": {
+"link_id": 173,
+"extraction_id": 188,
+"retired": true,
+"dry_run": false
+},
+"rl174": {
+"link_id": 174,
+"extraction_id": 189,
+"retired": true,
+"dry_run": false
+},
+"rl175": {
+"link_id": 175,
+"extraction_id": 190,
+"retired": true,
+"dry_run": false
+},
+"rl176": {
+"link_id": 176,
+"extraction_id": 191,
+"retired": true,
+"dry_run": false
+},
+"cg84": {
+"closed": "GAP-084",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 14:52",
+"resolved_by_session": "session_2026-12-24-research-run-8-sweden",
+"resolution_kind": "reason",
+"resolution_ref": "The diagrams were read as page renders on 2026-12-24. Diagram 11 names the 1500 by 1500 mm before a lift an unobstructed wheelchair turning space, and Diagrams 16, 17, 18 and 22 to 25 name squares of the same size so; filed under parameter 5. The landing before an entrance (2.7(d)) is named a landing only and is filed as movement space.",
+"dry_run": false
+},
+"ti REF-01172": {
+"translation_id": 2011,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"ti REF-01173": {
+"translation_id": 2012,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"n0": {
+"candidate_id": "555",
+"dry_run": false
+},
+"n1": {
+"candidate_id": "556",
+"dry_run": false
+},
+"n2": {
+"candidate_id": "557",
+"dry_run": false
+},
+"n3": {
+"candidate_id": "558",
+"dry_run": false
+},
+"n4": {
+"candidate_id": "559",
+"dry_run": false
+},
+"n5": {
+"candidate_id": "560",
+"dry_run": false
+},
+"n6": {
+"candidate_id": "561",
+"dry_run": false
+},
+"n7": {
+"candidate_id": "562",
+"dry_run": false
+},
+"n8": {
+"candidate_id": "563",
+"dry_run": false
+},
+"n9": {
+"candidate_id": "564",
+"dry_run": false
+},
+"n10": {
+"candidate_id": "565",
+"dry_run": false
+},
+"n11": {
+"candidate_id": "566",
+"dry_run": false
+},
+"n12": {
+"candidate_id": "567",
+"dry_run": false
+},
+"n13": {
+"candidate_id": "568",
+"dry_run": false
+},
+"n14": {
+"candidate_id": "569",
+"dry_run": false
+},
+"n15": {
+"candidate_id": "570",
+"dry_run": false
+},
+"n16": {
+"candidate_id": "571",
+"dry_run": false
+},
+"n17": {
+"candidate_id": "572",
+"dry_run": false
+},
+"n18": {
+"candidate_id": "573",
+"dry_run": false
+},
+"n19": {
+"candidate_id": "574",
+"dry_run": false
+},
+"n20": {
+"candidate_id": "575",
+"dry_run": false
+},
+"n21": {
+"candidate_id": "576",
+"dry_run": false
+},
+"n22": {
+"candidate_id": "577",
+"dry_run": false
+},
+"n23": {
+"candidate_id": "578",
+"dry_run": false
+},
+"n24": {
+"candidate_id": "579",
+"dry_run": false
+},
+"n25": {
+"candidate_id": "580",
+"dry_run": false
+},
+"n26": {
+"candidate_id": "581",
+"dry_run": false
+},
+"n27": {
+"candidate_id": "582",
+"dry_run": false
+},
+"n28": {
+"candidate_id": "583",
+"dry_run": false
+},
+"n29": {
+"candidate_id": "584",
+"dry_run": false
+},
+"n30": {
+"candidate_id": "585",
+"dry_run": false
+},
+"n31": {
+"candidate_id": "586",
+"dry_run": false
+},
+"l1": {
+"ref_id": "REF-01174",
+"dry_run": false
+},
+"cl1": {
+"lead_id": 120,
+"dry_run": false
+},
+"cl2": {
+"lead_id": 121,
+"dry_run": false
+},
+"ls REF-00992 accessible-bathroom-and-grab-bar": {
+"ref_id": "REF-00992",
+"slug": "accessible-bathroom-and-grab-bar",
+"local_ref_id": "GB-0192",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Diagrams 18 to 26 and section 5: sizes of toilets, shower rooms and bathrooms, seat, rails, washbasins.",
+"dry_run": false
+},
+"ls REF-00992 reach-range-and-accessible-controls": {
+"ref_id": "REF-00992",
+"slug": "reach-range-and-accessible-controls",
+"local_ref_id": "GB-0292",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "4.30: heights of switches, sockets, alarm cords, lift buttons.",
+"dry_run": false
+},
+"ls REF-00992 stair-ramp-threshold-biomechanics-accessibility": {
+"ref_id": "REF-00992",
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "GB-0392",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Ramps, landings, steps and handrails outside a building; threshold.",
+"dry_run": false
+},
+"ls REF-00992 visual-impairment-built-environment": {
+"ref_id": "REF-00992",
+"slug": "visual-impairment-built-environment",
+"local_ref_id": "GB-0492",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Hazard warning surfaces, marked nosings, contrast of doors and walls.",
+"dry_run": false
+},
+"ls REF-00992 assistive-listening-systems": {
+"ref_id": "REF-00992",
+"slug": "assistive-listening-systems",
+"local_ref_id": "GB-0592",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Where a hearing enhancement system is to be installed.",
+"dry_run": false
+},
+"ls REF-01172 cross-population-conflict-resolutions": {
+"ref_id": "REF-01172",
+"slug": "cross-population-conflict-resolutions",
+"local_ref_id": "SE-0172",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "A kerb of 6 to 8 cm for people who do not see beside a lowered part for wheelchairs.",
+"dry_run": false
+},
+"ls REF-01172 wayfinding-cognitive-science-spatial-design": {
+"ref_id": "REF-01172",
+"slug": "wayfinding-cognitive-science-spatial-design",
+"local_ref_id": "SE-0272",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Posts, arrows, maps and paving by which a crossing is found and crossed without sight.",
+"dry_run": false
+},
+"ls REF-01172 accessible-design-failures-poor-performance": {
+"ref_id": "REF-01172",
+"slug": "accessible-design-failures-poor-performance",
+"local_ref_id": "SE-0372",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "How far 318 crossings fell short of what blind people ask.",
+"dry_run": false
+},
+"ls REF-01173 accessible-bathroom-and-grab-bar": {
+"ref_id": "REF-01173",
+"slug": "accessible-bathroom-and-grab-bar",
+"local_ref_id": "SE-0273",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Least sizes of a bathroom at home, with and without a helper or a washing machine.",
+"dry_run": false
+},
+"ls REF-01173 residential-kitchen-and-task-surfaces": {
+"ref_id": "REF-01173",
+"slug": "residential-kitchen-and-task-surfaces",
+"local_ref_id": "SE-0373",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Worktop, set-down surface, oven and storage for a person who works seated.",
+"dry_run": false
+},
+"ls REF-01173 accessible-circulation-geometry": {
+"ref_id": "REF-01173",
+"slug": "accessible-circulation-geometry",
+"local_ref_id": "SE-0473",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Doors, passages and free floor beside beds, tables and cupboards at home.",
+"dry_run": false
+},
+"ls REF-01173 accessible-design-failures-poor-performance": {
+"ref_id": "REF-01173",
+"slug": "accessible-design-failures-poor-performance",
+"local_ref_id": "SE-0573",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Nine drawn flats gone through for what a wheelchair user could not use.",
+"dry_run": false
+},
+"ls REF-01173 residential-dar-provisions-priority-register": {
+"ref_id": "REF-01173",
+"slug": "residential-dar-provisions-priority-register",
+"local_ref_id": "SE-0673",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Sizes below which a home cannot be adapted later.",
+"dry_run": false
+},
+"con1": {
+"con_id": "CON-0035",
+"dry_run": false
+},
+"con2": {
+"con_id": "CON-0036",
+"dry_run": false
+},
+"con3": {
+"con_id": "CON-0037",
+"dry_run": false
+},
+"con4": {
+"con_id": "CON-0038",
+"dry_run": false
+},
+"con5": {
+"con_id": "CON-0039",
+"dry_run": false
+},
+"conf1": {
+"updated": "CONF-0003"
+},
+"mCb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mCf": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mFb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mFf": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"g1": {
+"gap_id": "GAP-858",
+"dry_run": false
+},
+"g2": {
+"gap_id": "GAP-859",
+"dry_run": false
+},
+"g3": {
+"gap_id": "GAP-860",
+"dry_run": false
+},
+"g4": {
+"gap_id": "GAP-861",
+"dry_run": false
+},
+"g5": {
+"gap_id": "GAP-862",
+"dry_run": false
+},
+"g6": {
+"gap_id": "GAP-863",
+"dry_run": false
+},
+"tiredMS": {
+"link_id": 7356,
+"extraction_id": 2097,
+"lens": "identity_code",
+"code": "MS",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MS"
+],
+"dry_run": false
+},
+"tiredPAIN": {
+"link_id": 7357,
+"extraction_id": 2097,
+"lens": "identity_code",
+"code": "PAIN",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MS",
+"PAIN"
+],
+"dry_run": false
+},
+"besideMOB": {
+"link_id": 7358,
+"extraction_id": 2179,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"besided465": {
+"link_id": 7359,
+"extraction_id": 2179,
+"lens": "icf_code",
+"code": "d465",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"besideA-REACH": {
+"link_id": 7360,
+"extraction_id": 2179,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+}
+}
