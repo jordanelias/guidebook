@@ -1,0 +1,200 @@
+{
+"v_entry": {
+"translation_id": 863,
+"status": "translated",
+"supersedes": 781,
+"dry_run": false
+},
+"v_firm": {
+"translation_id": 864,
+"status": "translated",
+"supersedes": 782,
+"dry_run": false
+},
+"v_space": {
+"translation_id": 865,
+"status": "translated",
+"supersedes": 783,
+"dry_run": false
+},
+"v_bathspace": {
+"translation_id": 866,
+"status": "translated",
+"supersedes": 784,
+"dry_run": false
+},
+"v_door": {
+"translation_id": 867,
+"status": "translated",
+"supersedes": 785,
+"dry_run": false
+},
+"v_hall": {
+"translation_id": 868,
+"status": "translated",
+"supersedes": 786,
+"dry_run": false
+},
+"v_hrcont": {
+"translation_id": 869,
+"status": "translated",
+"supersedes": 787,
+"dry_run": false
+},
+"v_stair": {
+"translation_id": 870,
+"status": "translated",
+"supersedes": 788,
+"dry_run": false
+},
+"v_wcsit": {
+"translation_id": 871,
+"status": "translated",
+"supersedes": 789,
+"dry_run": false
+},
+"v_tap1": {
+"translation_id": 872,
+"status": "translated",
+"supersedes": 790,
+"dry_run": false
+},
+"v_balc": {
+"translation_id": 873,
+"status": "translated",
+"supersedes": 791,
+"dry_run": false
+},
+"v_store": {
+"translation_id": 874,
+"status": "translated",
+"supersedes": 792,
+"dry_run": false
+},
+"v_park": {
+"translation_id": 875,
+"status": "translated",
+"supersedes": 793,
+"dry_run": false
+},
+"v_lift": {
+"translation_id": 876,
+"status": "translated",
+"supersedes": 794,
+"dry_run": false
+},
+"v_slip": {
+"translation_id": 877,
+"status": "translated",
+"supersedes": 795,
+"dry_run": false
+},
+"v_ramp": {
+"translation_id": 878,
+"status": "translated",
+"supersedes": 796,
+"dry_run": false
+},
+"v_basinu": {
+"translation_id": 879,
+"status": "translated",
+"supersedes": 797,
+"dry_run": false
+},
+"v_kitchu": {
+"translation_id": 880,
+"status": "translated",
+"supersedes": 798,
+"dry_run": false
+},
+"v_bathdoor": {
+"translation_id": 881,
+"status": "translated",
+"supersedes": 799,
+"dry_run": false
+},
+"v_ksupport": {
+"translation_id": 882,
+"status": "translated",
+"supersedes": 800,
+"dry_run": false
+},
+"v_doorsee": {
+"translation_id": 883,
+"status": "translated",
+"supersedes": 801,
+"dry_run": false
+},
+"v_stairends": {
+"translation_id": 884,
+"status": "translated",
+"supersedes": 802,
+"dry_run": false
+},
+"v_stepsee": {
+"translation_id": 885,
+"status": "translated",
+"supersedes": 803,
+"dry_run": false
+},
+"v_hrs": {
+"translation_id": 886,
+"status": "translated",
+"supersedes": 804,
+"dry_run": false
+},
+"v_hrsee": {
+"translation_id": 887,
+"status": "translated",
+"supersedes": 805,
+"dry_run": false
+},
+"v_release": {
+"translation_id": 888,
+"status": "translated",
+"supersedes": 806,
+"dry_run": false
+},
+"v_intercom": {
+"translation_id": 889,
+"status": "translated",
+"supersedes": 807,
+"dry_run": false
+},
+"v_bell": {
+"translation_id": 890,
+"status": "translated",
+"supersedes": 808,
+"dry_run": false
+},
+"v_noise": {
+"translation_id": 891,
+"status": "translated",
+"supersedes": 809,
+"dry_run": false
+},
+"v_entrylight": {
+"translation_id": 892,
+"status": "translated",
+"supersedes": 810,
+"dry_run": false
+},
+"v_bathedge": {
+"translation_id": 893,
+"status": "translated",
+"supersedes": 811,
+"dry_run": false
+},
+"v_bathgrab": {
+"translation_id": 894,
+"status": "translated",
+"supersedes": 812,
+"dry_run": false
+},
+"head": {
+"translation_id": 895,
+"status": "translated",
+"supersedes": 672,
+"dry_run": false
+}
+}

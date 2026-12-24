@@ -1,0 +1,272 @@
+{
+"pm REF-01126 MOB": {
+"match_id": "session_2026-12-23-resea-REF-01126-MOB",
+"dry_run": false
+},
+"pm REF-01126 BLIND": {
+"match_id": "session_2026-12-23-resea-REF-01126-BLIND",
+"dry_run": false
+},
+"pm REF-01126 DEAF": {
+"match_id": "session_2026-12-23-resea-REF-01126-DEAF",
+"dry_run": false
+},
+"pm REF-01126 ID": {
+"match_id": "session_2026-12-23-resea-REF-01126-ID",
+"dry_run": false
+},
+"pm REF-01127 MOB": {
+"match_id": "session_2026-12-23-resea-REF-01127-MOB",
+"dry_run": false
+},
+"pm REF-01128 MOB": {
+"match_id": "session_2026-12-23-resea-REF-01128-MOB",
+"dry_run": false
+},
+"pm REF-01128 BLIND": {
+"match_id": "session_2026-12-23-resea-REF-01128-BLIND",
+"dry_run": false
+},
+"pm REF-01128 DEAF": {
+"match_id": "session_2026-12-23-resea-REF-01128-DEAF",
+"dry_run": false
+},
+"slug REF-01126 accessible-design-failures-poor-performance": {
+"ref_id": "REF-01126",
+"slug": "accessible-design-failures-poor-performance",
+"local_ref_id": "4",
+"slug_status": "ACTIVE",
+"action": "backfilled",
+"relevance_note": "What about 2,400 disabled residents say is missing in their homes and impairs them, by mobility aid and sense, and how few homes meet the criteria drawn from it.",
+"dry_run": false
+},
+"slug REF-01127 accessible-design-failures-poor-performance": {
+"ref_id": "REF-01127",
+"slug": "accessible-design-failures-poor-performance",
+"local_ref_id": "5",
+"slug_status": "ACTIVE",
+"action": "backfilled",
+"relevance_note": "Defects in dwellings sold or altered as barrier-free, from expert reports and 50 surveyors: steps and thresholds at entrances, unusable ramps, narrow doors, stiff controls, a shower that could not be built.",
+"dry_run": false
+},
+"slug REF-01128 stair-ramp-threshold-biomechanics-accessibility": {
+"ref_id": "REF-01128",
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "10",
+"slug_status": "ACTIVE",
+"action": "backfilled",
+"relevance_note": "Kerbs of 3 cm and slopes of 6 percent for people who use a rollator, a wheelchair or a cane, and ramps and stairs offered side by side.",
+"dry_run": false
+},
+"slug REF-01126 stair-ramp-threshold-biomechanics-accessibility": {
+"ref_id": "REF-01126",
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "11",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Entrance without steps, path slope and landings, handrail height, extension and diameter, closed risers and step markings, weighted by residents' answers.",
+"dry_run": false
+},
+"slug REF-01127 stair-ramp-threshold-biomechanics-accessibility": {
+"ref_id": "REF-01127",
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "12",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "A ramp built at 8.5 instead of 6 percent and a threshold lowered only to 6 cm, both judged not barrier-free.",
+"dry_run": false
+},
+"slug REF-01126 accessible-circulation-geometry": {
+"ref_id": "REF-01126",
+"slug": "accessible-circulation-geometry",
+"local_ref_id": "DE-02",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Movement spaces for three groups by mobility aid, among them 1.85 m for electric wheelchairs and helpers, turning circles, halls and doors in dwellings.",
+"dry_run": false
+},
+"slug REF-01126 accessible-bathroom-and-grab-bar": {
+"ref_id": "REF-01126",
+"slug": "accessible-bathroom-and-grab-bar",
+"local_ref_id": "1",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Toilet, grab rails, washbasin and shower in dwellings, with residents' answers on what impairs them.",
+"dry_run": false
+},
+"slug REF-01126 residential-kitchen-and-task-surfaces": {
+"ref_id": "REF-01126",
+"slug": "residential-kitchen-and-task-surfaces",
+"local_ref_id": "1",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Reach of storage and appliances, space and roll-under fittings in kitchens.",
+"dry_run": false
+},
+"slug REF-01126 residential-entry-and-threshold": {
+"ref_id": "REF-01126",
+"slug": "residential-entry-and-threshold",
+"local_ref_id": "1",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Step-free entrance, entrance door, bell, letterbox and storage for the aid in blocks of flats.",
+"dry_run": false
+},
+"slug REF-01126 visual-impairment-built-environment": {
+"ref_id": "REF-01126",
+"slug": "visual-impairment-built-environment",
+"local_ref_id": "5",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Criteria for dwellings of blind people and people with low vision: contrast, step markings, tactile fields, lighting, signs.",
+"dry_run": false
+},
+"slug REF-01126 manoeuvring-footprint-vs-turning-radius-methodology": {
+"ref_id": "REF-01126",
+"slug": "manoeuvring-footprint-vs-turning-radius-methodology",
+"local_ref_id": "1",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Says that the standard's 1.50 m square assumes turning in several moves and cannot be compared directly with a turning circle, and compares published values for both.",
+"dry_run": false
+},
+"slug REF-01128 cross-population-conflict-resolutions": {
+"ref_id": "REF-01128",
+"slug": "cross-population-conflict-resolutions",
+"local_ref_id": "1",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "The kerb as a conflict between people who roll and people who feel for the edge, and the split crossing as an answer to it.",
+"dry_run": false
+},
+"slug REF-01128 timed-access-and-pacing-built-environment": {
+"ref_id": "REF-01128",
+"slug": "timed-access-and-pacing-built-environment",
+"local_ref_id": "1",
+"slug_status": "STUB",
+"action": "inserted",
+"relevance_note": "Reduced walking speed and longer clearance times at crossings.",
+"dry_run": false
+},
+"slug REF-01128 visual-impairment-built-environment": {
+"ref_id": "REF-01128",
+"slug": "visual-impairment-built-environment",
+"local_ref_id": "6",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Contrast and tactile indicators at crossings, blind people and people with low vision kept apart.",
+"dry_run": false
+},
+"title REF-01126": {
+"translation_id": 776,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"title REF-01127": {
+"translation_id": 777,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"title REF-01128": {
+"translation_id": 778,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"dir move": {
+"parameter_id": 48,
+"canonical_en": "movement space",
+"accessibility_direction": "higher_is_better",
+"direction_rationale": "The survey's authors find that residents who use an electric wheelchair or have a helper report the most difficulty, which they put down to their greater need of movement space; more space serves more aids and helpers.",
+"direction_ref_id": "REF-01126",
+"dry_run": false
+},
+"dir turn": {
+"parameter_id": 5,
+"canonical_en": "turning circle",
+"accessibility_direction": "higher_is_better",
+"direction_rationale": "The report gives turning circles of 1.50 to 1.70 m for manual and 1.85 to 2.10 m for electric and care wheelchairs; a larger clear space admits more of them.",
+"direction_ref_id": "REF-01126",
+"dry_run": false
+},
+"dir sill": {
+"parameter_id": 63,
+"canonical_en": "height of a solid window or balcony parapet",
+"accessibility_direction": "lower_is_better",
+"direction_rationale": "The criterion exists so that a person can look out from a seated position; a lower solid part lets more people, at lower eye heights, see out.",
+"direction_ref_id": "REF-01126",
+"dry_run": false
+},
+"dir kerb": {
+"parameter_id": 49,
+"canonical_en": "kerb or raised edge height",
+"accessibility_direction": "contested",
+"direction_rationale": "The authors say that a 3 cm kerb is hard to get over with a rollator and only just found with a long cane: people who roll need it lower, people who feel for the edge need it kept or higher.",
+"direction_ref_id": "REF-01128",
+"dry_run": false
+},
+"gap kerb": {
+"gap_id": "GAP-674",
+"dry_run": false
+},
+"conf kerb": {
+"conflict_id": "CONF-0003",
+"dry_run": false
+},
+"con space": {
+"con_id": "CON-0006",
+"dry_run": false
+},
+"con rail": {
+"con_id": "CON-0007",
+"dry_run": false
+},
+"con basin": {
+"con_id": "CON-0008",
+"dry_run": false
+},
+"con path": {
+"con_id": "CON-0009",
+"dry_run": false
+},
+"units": {
+"gap_id": "GAP-447",
+"appended": true,
+"status": "OPEN",
+"chars": 2078
+},
+"gap coprod": {
+"gap_id": "GAP-675",
+"dry_run": false
+},
+"gap measure": {
+"gap_id": "GAP-676",
+"dry_run": false
+},
+"gap idown": {
+"gap_id": "GAP-677",
+"dry_run": false
+},
+"gap stairgeo": {
+"gap_id": "GAP-678",
+"dry_run": false
+},
+"lead RASt 06": {
+"lead_id": 117,
+"dry_run": false
+},
+"lead BGI/GUV-I 561 Treppen": {
+"lead_id": 118,
+"dry_run": false
+},
+"gap nodim": {
+"gap_id": "GAP-679",
+"dry_run": false
+},
+"gap elturn": {
+"gap_id": "GAP-680",
+"dry_run": false
+}
+}

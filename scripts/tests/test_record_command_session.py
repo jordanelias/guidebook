@@ -207,6 +207,44 @@ try:
            len(got) == 1 and got[0].get("tool") == "WebFetch"
            and got[0].get("url") == "https://example.org/a", f"got {got!r}")
 
+    # GAP-729: a web search counts towards the stopping rule only if its result list is saved, and the harness is the only
+    # place that sees the list. The saved list must link to the query that ran and to no other, and must hold no summary.
+    def saved(payload):
+        t = build(pathlib.Path(tempfile.mkdtemp()), {"session_2026-10-01-ledger": (None, OPEN)})
+        (t / "scratchpad" / "CURRENT").write_text("session_2026-10-01-ledger")
+        subprocess.run([sys.executable, str(HOOK)], input=json.dumps(payload), text=True,
+                       env=dict(os.environ, CLAUDE_PROJECT_DIR=str(t)), timeout=60)
+        line = json.loads((t / "scratchpad" / "session_2026-10-01-ledger" / "commands.jsonl").read_text())
+        return t, line.get("result_artefact")
+
+    SEARCH = {"session_id": "SID-W", "tool_name": "WebSearch", "tool_input": {"query": "Rampe Rollstuhl 10.1/x"},
+              "tool_response": {"query": "Rampe Rollstuhl 10.1/x", "results": [
+                  {"tool_use_id": "u", "content": [{"title": "T", "url": "https://example.org/t"}]}, "SUMMARY-TEXT"]}}
+    t, art = saved(SEARCH)
+    sys.path.insert(0, str(HOOK.parents[2] / "scripts" / "research"))
+    import retrieval_log                                                    # noqa: E402
+    retrieval_log.dbcore_module().REPO_ROOT = t.resolve()
+    retrieval_log.LOG_ROOT = t.resolve() / "retrieval-log"
+
+    def links(query):
+        try:
+            return bool(retrieval_log.check_artefact_link(art, query_text=query))
+        except ValueError:
+            return False
+    n_held = retrieval_log.check_artefact_link(art, query_text="Rampe Rollstuhl 10.1/x").get("results")
+    record("H10", "a WebSearch's result list is saved under the running session, without the summary, and named on its line",
+           bool(art) and json.loads((t / art).read_text())["results"] == [{"title": "T", "url": "https://example.org/t"}]
+           and "SUMMARY-TEXT" not in (t / art).read_text(), f"got {art!r}")
+    record("H11", "the saved list links to the query that ran, and to no other",
+           links("rampe rollstuhl 10.1/x") and not links("Rampe Rollstuhl") and not links("Rampe Rollstuhl 10.1/x Neigung"))
+    record("H12", "a saved list is never the retrieval of a source whose DOI or address was in the query",
+           not retrieval_log.manifest_lines_for(doi="10.1/x") and not retrieval_log.manifest_lines_for(url="https://example.org/t"))
+    shutil.rmtree(t, ignore_errors=True)
+    t, art = saved({**SEARCH, "tool_response": {"query": "q", "results": ["Web search error: unavailable"]}})
+    record("H13", "a search the engine refused saves no list", art is None and not (t / "retrieval-log").exists())
+    record("H14", "the link reports how many results the list holds, which log-search compares with the row", n_held == 1)
+    shutil.rmtree(t, ignore_errors=True)
+
     # The Bash line keeps every key it had and gains exactly one: `tool`.
     BASH_KEYS = {"ts", "cwd", "command", "exit", "is_error", "session_id", "interrupted",
                  "response_keys", "stdout_sha256", "bytes", "stderr_sha256", "stderr_bytes"}

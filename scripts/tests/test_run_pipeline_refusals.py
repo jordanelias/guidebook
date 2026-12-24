@@ -362,7 +362,8 @@ def lens_of(text):
 
 def _live_full():
     """The newest full-scope catalogue reading whose derived text carries a quotable figure, for a
-    source that holds an extraction on an active, direction-less parameter; None when none does."""
+    source that holds an extraction on an active, direction-less parameter and no page render (a held page picture
+    makes --verbatim-exempt legitimate, so X01 could not refuse it); None when none does."""
     for s in q("SELECT s.ref_id, s.catalogue_version FROM source_scans s JOIN evidence_sources e "
                "USING (ref_id) WHERE s.text_scope='full' AND s.mode='catalogue' "
                "ORDER BY (e.tier < 4) DESC, s.scan_id DESC"):
@@ -370,7 +371,7 @@ def _live_full():
                  "parameter_id<=? AND accessibility_direction IS NULL AND parameter_id IN "
                  "(SELECT parameter_id FROM source_value_extractions WHERE ref_id=?) LIMIT 1",
                  s["catalogue_version"], s["ref_id"])
-        if not pids:
+        if not pids or retrieval_log.page_render_artefacts(s["ref_id"]):
             continue
         for h in retrieval_log.artefacts_for_source(s["ref_id"]):
             if h["derived"] and h["exists"]:
@@ -575,6 +576,10 @@ else:
                 dry_run=True)
     record("V05", "amend-extraction refuses verified with no full-scope covering reading",
            r and "full" in r, r)
+    hand("UPDATE source_value_extractions SET extraction_method='skim' WHERE extraction_id=?", ab_row)
+    r = refusal(db.amend_extraction, ab_row, "extraction_method", "full-read", "probe", session=S, dry_run=True)
+    record("V05b", "amend-extraction refuses to call a skimmed figure read when only an abstract was (skimmed values are "
+           "not publishable)", r and "only skimmed" in r, r)
 full_row = scalar("SELECT extraction_id FROM source_value_extractions WHERE ref_id=? AND "
                   "parameter_id<=? AND extraction_status<>'verified' AND retired_at IS NULL LIMIT 1", FULL_REF, FULL_CV)
 if full_row is None:
@@ -584,6 +589,13 @@ else:
                   session=S, dry_run=True)
     record("V06", "amend-extraction accepts verified over a full-scope covering reading",
            res is not None, err)
+any_row = scalar("SELECT extraction_id FROM source_value_extractions WHERE ref_id=? AND parameter_id<=? AND "
+                 "retired_at IS NULL LIMIT 1", FULL_REF, FULL_CV)
+held = scalar("SELECT extraction_method FROM source_value_extractions WHERE extraction_id=?", any_row)
+hand("UPDATE source_value_extractions SET extraction_method='skim' WHERE extraction_id=?", any_row)
+res, err = ok(db.amend_extraction, any_row, "extraction_method", "full-read", "probe", session=S, dry_run=True)
+record("V06b", "amend-extraction calls a skimmed figure read once a full reading covers it", res is not None, err)
+hand("UPDATE source_value_extractions SET extraction_method=? WHERE extraction_id=?", held, any_row)
 
 print("Section A3: --verbatim-exempt only where no decodable body is held")
 r = refusal(db.insert_extraction, extraction(FULL_REF, P_FULL, claim_text="fabricated clause",
@@ -5377,6 +5389,7 @@ _rp_code = next((j for j in _rp_codes if _RP_H and any(dbcore.ledger_quote_line_
 _rp_unnamed = next((j for j in _rp_codes if _RP_H and not dbcore.ledger_entry_names(_RP_H, j)), None)
 if _rp_ok and _rp_vals and _RP_H and _rp_code and _rp_unnamed and _OWNER_H and _DELEG_H and _OTHER_H:
     with scratch() as c:
+        hand("UPDATE base_jurisdictions SET research_priority=NULL, research_priority_ref=NULL")     # main holds the owner's groups
         _was = c.execute("SELECT research_priority FROM base_jurisdictions WHERE jurisdiction_code=?", (_rp_code,)).fetchone()[0]
         _new = next(v for v in _rp_vals if v != _was and dbcore.ledger_quote_line_names(_RP_H, _rp_code, v))
         _rs4 = {"code not named": refusal(db.set_research_priority, _rp_unnamed, _new, _RP_H, session=S, dry_run=True),
@@ -5403,6 +5416,14 @@ if _rp_ok and _rp_vals and _RP_H and _rp_code and _rp_unnamed and _OWNER_H and _
                "own quoted line, as the owner's table places it (2026-12-15 re-attack: TZ P1 citing the statement that "
                "excludes Tanzania, TW P1 and FR P3 citing the table)",
                bool(_misplaced) and all(v and "does not place" in v for v in _rs5.values()), _rs5)
+        # An entry older than the three-letter codes places a country by the code it had then, through the ledger's own table.
+        _old = [(j, v) for j in _rp_codes for v in _rp_vals if (f := dbcore.former_code(j)) and dbcore.ledger_quote_line_names(_RP_H, f, v)]
+        _wrong = [(j, w) for j, v in _old for w in _rp_vals if w != v]
+        record("RD5-06", "a country the owner's table names by its former two-letter code is placed in that group and in no other",
+               bool(_old) and dbcore.former_code(_rp_code) is None
+               and all(_ok(db.set_research_priority, j, v, _RP_H, session=S, dry_run=True)[1] is None for j, v in _old if v != c.execute(
+                   "SELECT research_priority FROM base_jurisdictions WHERE jurisdiction_code=?", (j,)).fetchone()[0])
+               and all(refusal(db.set_research_priority, j, w, _RP_H, session=S, dry_run=True) for j, w in _wrong), (_old, _wrong[:3]))
         _OWNER_H_RP, _OWNER_H = _OWNER_H, _RP_H
         res, err = _ok(db.set_research_priority, _rp_code, _new, _OWNER_H, session=S, dry_run=False)
         _row = c.execute("SELECT research_priority, research_priority_ref FROM base_jurisdictions WHERE jurisdiction_code=?",

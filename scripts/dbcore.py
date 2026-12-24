@@ -456,6 +456,13 @@ def ledger_quote_line_names(heading: str, *tokens: str) -> bool:
         l.startswith(">") and all(_names_token(l, t) for t in tokens) for l in body)
 
 
+def former_code(code: str):
+    """The two-letter code `code` replaced (OD-163, alpha-3), or None. Read from the ledger's own table of the rename
+    (lines like "- `US` → `USA`"), the record a reader of an older entry uses; never typed here."""
+    was = re.findall(r"^- `([A-Z]{2})` → `%s`$" % re.escape(code), LEDGER_PATH.read_text(encoding="utf-8"), re.M)
+    return was[0] if len(was) == 1 else None
+
+
 def _names_token(text: str, token: str) -> bool:
     return re.search(r"(?<![A-Za-z0-9-])%s(?![A-Za-z0-9-])" % re.escape(token), text) is not None
 

@@ -1,0 +1,1657 @@
+{
+"kerb.obs": {
+"observation_id": 332,
+"created": true,
+"verbatim": "scoped"
+},
+"kerb.term": {
+"term_id": "TERM-172",
+"canonical_en": "kerb or raised edge height",
+"adjudication_id": 330,
+"from_surface_form": "Bordsteinkanten",
+"from_ref_id": "REF-01128",
+"form_id": 2515,
+"form": "Bordsteinkanten",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"kerb.param": {
+"parameter_id": 49,
+"term_id": "TERM-172",
+"canonical_en": "kerb or raised edge height",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 330,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.svpt.uni-wuppertal.de/fileadmin/bauing/svpt/Publikationen/Boe_Ger_Beeintraechtigungen_im_Alter.pdf",
+"quantity_kind_source_page": "6",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01128",
+"quantity_kind_quote": "bereits niedrige Bordsteinkanten von 3 cm Höhe",
+"dry_run": false
+},
+"hrext.obs": {
+"observation_id": 333,
+"created": true,
+"verbatim": "scoped"
+},
+"hrext.term": {
+"term_id": "TERM-173",
+"canonical_en": "handrail extension",
+"adjudication_id": 331,
+"from_surface_form": "waagerecht weiterführend",
+"from_ref_id": "REF-01126",
+"form_id": 2516,
+"form": "waagerecht weiterführend",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"hrext.param": {
+"parameter_id": 50,
+"term_id": "TERM-173",
+"canonical_en": "handrail extension",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 331,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.bauen-wohnen.sachsen.de/download/ENDBERICHT_Barrierefreies_Dokument.pdf",
+"quantity_kind_source_page": "159",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01126",
+"quantity_kind_quote": "mindestens 30 cm über Anfang und Ende waagerecht weiterführend",
+"dry_run": false
+},
+"hrdia.obs": {
+"observation_id": 334,
+"created": true,
+"verbatim": "scoped"
+},
+"hrdia.term": {
+"term_id": "TERM-174",
+"canonical_en": "handrail diameter",
+"adjudication_id": 332,
+"from_surface_form": "Durchmesser",
+"from_ref_id": "REF-01126",
+"form_id": 2517,
+"form": "Durchmesser",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"hrdia.param": {
+"parameter_id": 51,
+"term_id": "TERM-174",
+"canonical_en": "handrail diameter",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 332,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.bauen-wohnen.sachsen.de/download/ENDBERICHT_Barrierefreies_Dokument.pdf",
+"quantity_kind_source_page": "160",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01126",
+"quantity_kind_quote": "Durchmesser 3 cm bis 4,50 cm",
+"dry_run": false
+},
+"stepmark.obs": {
+"observation_id": 335,
+"created": true,
+"verbatim": "scoped"
+},
+"stepmark.term": {
+"term_id": "TERM-175",
+"canonical_en": "step marking width",
+"adjudication_id": 333,
+"from_surface_form": "Stufenmarkierungen",
+"from_ref_id": "REF-01126",
+"form_id": 2518,
+"form": "Stufenmarkierungen",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"stepmark.param": {
+"parameter_id": 52,
+"term_id": "TERM-175",
+"canonical_en": "step marking width",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 333,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.bauen-wohnen.sachsen.de/download/ENDBERICHT_Barrierefreies_Dokument.pdf",
+"quantity_kind_source_page": "194",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01126",
+"quantity_kind_quote": "Stufenmarkierungen (4 cm bis 5 cm auf der Trittstufenvorderkante)",
+"dry_run": false
+},
+"tacfield.obs": {
+"observation_id": 336,
+"created": true,
+"verbatim": "scoped"
+},
+"tacfield.term": {
+"term_id": "TERM-176",
+"canonical_en": "depth of the tactile field at a stair",
+"adjudication_id": 334,
+"from_surface_form": "taktil erfassbare Felder",
+"from_ref_id": "REF-01126",
+"form_id": 2519,
+"form": "taktil erfassbare Felder",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"tacfield.param": {
+"parameter_id": 53,
+"term_id": "TERM-176",
+"canonical_en": "depth of the tactile field at a stair",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 334,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.bauen-wohnen.sachsen.de/download/ENDBERICHT_Barrierefreies_Dokument.pdf",
+"quantity_kind_source_page": "194",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01126",
+"quantity_kind_quote": "taktil erfassbare Felder an An- und Austritt ≥60–90 cm tief",
+"dry_run": false
+},
+"wch.obs": {
+"observation_id": 337,
+"created": true,
+"verbatim": "scoped"
+},
+"wch.term": {
+"term_id": "TERM-177",
+"canonical_en": "toilet seat height",
+"adjudication_id": 335,
+"from_surface_form": "Höhe (inkl. Sitz)",
+"from_ref_id": "REF-01126",
+"form_id": 2520,
+"form": "Höhe (inkl. Sitz)",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"wch.param": {
+"parameter_id": 54,
+"term_id": "TERM-177",
+"canonical_en": "toilet seat height",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 335,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.bauen-wohnen.sachsen.de/download/ENDBERICHT_Barrierefreies_Dokument.pdf",
+"quantity_kind_source_page": "163",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01126",
+"quantity_kind_quote": "Höhe (inkl. Sitz) von 46 cm bis 48 cm",
+"dry_run": false
+},
+"wcd.obs": {
+"observation_id": 338,
+"created": true,
+"verbatim": "scoped"
+},
+"wcd.term": {
+"term_id": "TERM-178",
+"canonical_en": "toilet projection",
+"adjudication_id": 336,
+"from_surface_form": "Tiefe",
+"from_ref_id": "REF-01126",
+"form_id": 2521,
+"form": "Tiefe",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"wcd.param": {
+"parameter_id": 55,
+"term_id": "TERM-178",
+"canonical_en": "toilet projection",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 336,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.bauen-wohnen.sachsen.de/download/ENDBERICHT_Barrierefreies_Dokument.pdf",
+"quantity_kind_source_page": "170",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01126",
+"quantity_kind_quote": "Tiefe von 70 cm",
+"dry_run": false
+},
+"railgap.obs": {
+"observation_id": 339,
+"created": true,
+"verbatim": "scoped"
+},
+"railgap.term": {
+"term_id": "TERM-179",
+"canonical_en": "clear distance between toilet grab rails",
+"adjudication_id": 337,
+"from_surface_form": "lichter Abstand zwischen den Griffen",
+"from_ref_id": "REF-01126",
+"form_id": 2522,
+"form": "lichter Abstand zwischen den Griffen",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"railgap.param": {
+"parameter_id": 56,
+"term_id": "TERM-179",
+"canonical_en": "clear distance between toilet grab rails",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 337,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.bauen-wohnen.sachsen.de/download/ENDBERICHT_Barrierefreies_Dokument.pdf",
+"quantity_kind_source_page": "167",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01126",
+"quantity_kind_quote": "lichter Abstand zwischen den Griffen 65 bis 70 cm",
+"dry_run": false
+},
+"railproj.obs": {
+"observation_id": 340,
+"created": true,
+"verbatim": "scoped"
+},
+"railproj.term": {
+"term_id": "TERM-180",
+"canonical_en": "grab rail projection beyond the toilet",
+"adjudication_id": 338,
+"from_surface_form": "über Vorderkante des WC-Beckens hinausragend",
+"from_ref_id": "REF-01126",
+"form_id": 2523,
+"form": "über Vorderkante des WC-Beckens hinausragend",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"railproj.param": {
+"parameter_id": 57,
+"term_id": "TERM-180",
+"canonical_en": "grab rail projection beyond the toilet",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 338,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.bauen-wohnen.sachsen.de/download/ENDBERICHT_Barrierefreies_Dokument.pdf",
+"quantity_kind_source_page": "167",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01126",
+"quantity_kind_quote": "15 cm über Vorderkante des WC-Beckens hinausragend",
+"dry_run": false
+},
+"railh.obs": {
+"observation_id": 341,
+"created": true,
+"verbatim": "scoped"
+},
+"railh.term": {
+"term_id": "TERM-181",
+"canonical_en": "grab rail height above the seat",
+"adjudication_id": 339,
+"from_surface_form": "Oberkante",
+"from_ref_id": "REF-01126",
+"form_id": 2524,
+"form": "Oberkante",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"railh.param": {
+"parameter_id": 58,
+"term_id": "TERM-181",
+"canonical_en": "grab rail height above the seat",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 339,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.bauen-wohnen.sachsen.de/download/ENDBERICHT_Barrierefreies_Dokument.pdf",
+"quantity_kind_source_page": "167",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01126",
+"quantity_kind_quote": "Oberkante bei 28 cm über der Sitzhöhe",
+"dry_run": false
+},
+"back.obs": {
+"observation_id": 342,
+"created": true,
+"verbatim": "scoped"
+},
+"back.term": {
+"term_id": "TERM-182",
+"canonical_en": "toilet backrest distance",
+"adjudication_id": 340,
+"from_surface_form": "Rückenstütze",
+"from_ref_id": "REF-01126",
+"form_id": 2525,
+"form": "Rückenstütze",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"back.param": {
+"parameter_id": 59,
+"term_id": "TERM-182",
+"canonical_en": "toilet backrest distance",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 340,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.bauen-wohnen.sachsen.de/download/ENDBERICHT_Barrierefreies_Dokument.pdf",
+"quantity_kind_source_page": "178",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01126",
+"quantity_kind_quote": "Rückenstütze 55 cm hinter der Vorderkante",
+"dry_run": false
+},
+"kneew.obs": {
+"observation_id": 343,
+"created": true,
+"verbatim": "scoped"
+},
+"kneew.term": {
+"term_id": "TERM-183",
+"canonical_en": "knee and toe clearance width",
+"adjudication_id": 341,
+"from_surface_form": "unterfahrbare Breite",
+"from_ref_id": "REF-01126",
+"form_id": 2526,
+"form": "unterfahrbare Breite",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"kneew.param": {
+"parameter_id": 60,
+"term_id": "TERM-183",
+"canonical_en": "knee and toe clearance width",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 341,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.bauen-wohnen.sachsen.de/download/ENDBERICHT_Barrierefreies_Dokument.pdf",
+"quantity_kind_source_page": "168",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01126",
+"quantity_kind_quote": "90 cm benötigte unterfahrbare Breite, axial angeordnet",
+"dry_run": false
+},
+"basinside.obs": {
+"observation_id": 344,
+"created": true,
+"verbatim": "scoped"
+},
+"basinside.term": {
+"term_id": "TERM-184",
+"canonical_en": "washbasin side clearance",
+"adjudication_id": 342,
+"from_surface_form": "seitlicher Abstand zur Wand",
+"from_ref_id": "REF-01126",
+"form_id": 2527,
+"form": "seitlicher Abstand zur Wand",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"basinside.param": {
+"parameter_id": 61,
+"term_id": "TERM-184",
+"canonical_en": "washbasin side clearance",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 342,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.bauen-wohnen.sachsen.de/download/ENDBERICHT_Barrierefreies_Dokument.pdf",
+"quantity_kind_source_page": "163",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01126",
+"quantity_kind_quote": "seitlicher Abstand zur Wand ≥ 20 cm oder zu anderen Ausstattungselementen",
+"dry_run": false
+},
+"mirror.obs": {
+"observation_id": 345,
+"created": true,
+"verbatim": "scoped"
+},
+"mirror.term": {
+"term_id": "TERM-185",
+"canonical_en": "mirror height",
+"adjudication_id": 343,
+"from_surface_form": "hoher Spiegel",
+"from_ref_id": "REF-01126",
+"form_id": 2528,
+"form": "hoher Spiegel",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"mirror.param": {
+"parameter_id": 62,
+"term_id": "TERM-185",
+"canonical_en": "mirror height",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 343,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.bauen-wohnen.sachsen.de/download/ENDBERICHT_Barrierefreies_Dokument.pdf",
+"quantity_kind_source_page": "166",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01126",
+"quantity_kind_quote": "mindestens 100 cm hoher Spiegel ab Oberkante des Waschbeckens beginnend",
+"dry_run": false
+},
+"sill.obs": {
+"observation_id": 346,
+"created": true,
+"verbatim": "scoped"
+},
+"sill.term": {
+"term_id": "TERM-186",
+"canonical_en": "height of a solid window or balcony parapet",
+"adjudication_id": 344,
+"from_surface_form": "Brüstungshöhe",
+"from_ref_id": "REF-01126",
+"form_id": 2529,
+"form": "Brüstungshöhe",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"sill.param": {
+"parameter_id": 63,
+"term_id": "TERM-186",
+"canonical_en": "height of a solid window or balcony parapet",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 344,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.bauen-wohnen.sachsen.de/download/ENDBERICHT_Barrierefreies_Dokument.pdf",
+"quantity_kind_source_page": "166",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01126",
+"quantity_kind_quote": "Brüstungshöhe ≤ 60 cm (aus sitzender Position Durchblick in die Umgebung möglich)",
+"dry_run": false
+},
+"signh.obs": {
+"observation_id": 347,
+"created": true,
+"verbatim": "scoped"
+},
+"signh.term": {
+"term_id": "TERM-187",
+"canonical_en": "sign mounting height",
+"adjudication_id": 345,
+"from_surface_form": "Beschilderung Höhe",
+"from_ref_id": "REF-01126",
+"form_id": 2530,
+"form": "Beschilderung Höhe",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"signh.param": {
+"parameter_id": 64,
+"term_id": "TERM-187",
+"canonical_en": "sign mounting height",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 345,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.bauen-wohnen.sachsen.de/download/ENDBERICHT_Barrierefreies_Dokument.pdf",
+"quantity_kind_source_page": "197",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01126",
+"quantity_kind_quote": "Beschilderung Höhe 120 cm - 140 cm",
+"dry_run": false
+},
+"passint.obs": {
+"observation_id": 348,
+"created": true,
+"verbatim": "scoped"
+},
+"passint.term": {
+"term_id": "TERM-188",
+"canonical_en": "interval between passing places",
+"adjudication_id": 346,
+"from_surface_form": "Wegelänge",
+"from_ref_id": "REF-01126",
+"form_id": 2531,
+"form": "Wegelänge",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"passint.param": {
+"parameter_id": 65,
+"term_id": "TERM-188",
+"canonical_en": "interval between passing places",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 346,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.bauen-wohnen.sachsen.de/download/ENDBERICHT_Barrierefreies_Dokument.pdf",
+"quantity_kind_source_page": "168",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01126",
+"quantity_kind_quote": "nach 15 m Wegelänge folgt eine Begegnungsfläche",
+"dry_run": false
+},
+"shower.obs": {
+"observation_id": 349,
+"created": true,
+"verbatim": "scoped"
+},
+"shower.term": {
+"term_id": "TERM-189",
+"canonical_en": "level-access shower",
+"adjudication_id": 347,
+"from_surface_form": "bodengleiche Dusche",
+"from_ref_id": "REF-01126",
+"form_id": 2532,
+"form": "bodengleiche Dusche",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"shower.decl": {
+"term_id": "TERM-189",
+"canonical_en": "level-access shower",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-23-research-run-2-topics-de",
+"dry_run": false
+},
+"rollunder.obs": {
+"observation_id": 350,
+"created": true,
+"verbatim": "scoped"
+},
+"rollunder.term": {
+"term_id": "TERM-190",
+"canonical_en": "roll-under cooker, worktop and sink",
+"adjudication_id": 348,
+"from_surface_form": "Unterfahrbarkeit von Herd, Arbeitsfläche und Spüle",
+"from_ref_id": "REF-01126",
+"form_id": 2533,
+"form": "Unterfahrbarkeit von Herd, Arbeitsfläche und Spüle",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"rollunder.decl": {
+"term_id": "TERM-190",
+"canonical_en": "roll-under cooker, worktop and sink",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-23-research-run-2-topics-de",
+"dry_run": false
+},
+"tap.obs": {
+"observation_id": 351,
+"created": true,
+"verbatim": "scoped"
+},
+"tap.term": {
+"term_id": "TERM-191",
+"canonical_en": "single-lever tap",
+"adjudication_id": 349,
+"from_surface_form": "Einhebelarmaturen",
+"from_ref_id": "REF-01126",
+"form_id": 2534,
+"form": "Einhebelarmaturen",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"tap.decl": {
+"term_id": "TERM-191",
+"canonical_en": "single-lever tap",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-23-research-run-2-topics-de",
+"dry_run": false
+},
+"bathdoor.obs": {
+"observation_id": 352,
+"created": true,
+"verbatim": "scoped"
+},
+"bathdoor.term": {
+"term_id": "TERM-192",
+"canonical_en": "bathroom door that opens outward and unlocks from outside",
+"adjudication_id": 350,
+"from_surface_form": "von außen entriegelbar",
+"from_ref_id": "REF-01126",
+"form_id": 2535,
+"form": "von außen entriegelbar",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"bathdoor.decl": {
+"term_id": "TERM-192",
+"canonical_en": "bathroom door that opens outward and unlocks from outside",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-23-research-run-2-topics-de",
+"dry_run": false
+},
+"release.obs": {
+"observation_id": 353,
+"created": true,
+"verbatim": "scoped"
+},
+"release.term": {
+"term_id": "TERM-193",
+"canonical_en": "visible or tactile sign that a door is released",
+"adjudication_id": 351,
+"from_surface_form": "Anzeige der Türfreigabe",
+"from_ref_id": "REF-01126",
+"form_id": 2536,
+"form": "Anzeige der Türfreigabe",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"release.decl": {
+"term_id": "TERM-193",
+"canonical_en": "visible or tactile sign that a door is released",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-23-research-run-2-topics-de",
+"dry_run": false
+},
+"firm.obs": {
+"observation_id": 354,
+"created": true,
+"verbatim": "scoped"
+},
+"firm.term": {
+"term_id": "TERM-194",
+"canonical_en": "firm and even path surface",
+"adjudication_id": 352,
+"from_surface_form": "fest und eben",
+"from_ref_id": "REF-01126",
+"form_id": 2537,
+"form": "fest und eben",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"firm.decl": {
+"term_id": "TERM-194",
+"canonical_en": "firm and even path surface",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-23-research-run-2-topics-de",
+"dry_run": false
+},
+"glare.obs": {
+"observation_id": 355,
+"created": true,
+"verbatim": "scoped"
+},
+"glare.term": {
+"term_id": "TERM-195",
+"canonical_en": "glare-free lighting",
+"adjudication_id": 353,
+"from_surface_form": "blendfreie, flächige Beleuchtung",
+"from_ref_id": "REF-01126",
+"form_id": 2538,
+"form": "blendfreie, flächige Beleuchtung",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"glare.decl": {
+"term_id": "TERM-195",
+"canonical_en": "glare-free lighting",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-23-research-run-2-topics-de",
+"dry_run": false
+},
+"stair.obs": {
+"observation_id": 356,
+"created": true,
+"verbatim": "scoped"
+},
+"split.obs": {
+"observation_id": 357,
+"created": true,
+"verbatim": "scoped"
+},
+"split.term": {
+"term_id": "TERM-196",
+"canonical_en": "crossing with a level part and a raised kerb side by side",
+"adjudication_id": 354,
+"from_surface_form": "Überquerungsstellen mit differenzierten Bordhöhen",
+"from_ref_id": "REF-01128",
+"form_id": 2539,
+"form": "Überquerungsstellen mit differenzierten Bordhöhen",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"split.decl": {
+"term_id": "TERM-196",
+"canonical_en": "crossing with a level part and a raised kerb side by side",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-23-research-run-2-topics-de",
+"dry_run": false
+},
+"island.obs": {
+"observation_id": 358,
+"created": true,
+"verbatim": "scoped"
+},
+"island.term": {
+"term_id": "TERM-197",
+"canonical_en": "refuge island",
+"adjudication_id": 355,
+"from_surface_form": "Mittelinseln",
+"from_ref_id": "REF-01128",
+"form_id": 2540,
+"form": "Mittelinseln",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"island.decl": {
+"term_id": "TERM-197",
+"canonical_en": "refuge island",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-23-research-run-2-topics-de",
+"dry_run": false
+},
+"laengs.obs": {
+"observation_id": 359,
+"created": true,
+"verbatim": "scoped"
+},
+"laengs.adj": {
+"adjudication_id": 356,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"laengs.alias": {
+"term_id": "TERM-001",
+"alias": "Längsneigung",
+"language": "de",
+"route": "observation",
+"form_id": 2541,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"gefaelle.obs": {
+"observation_id": 360,
+"created": true,
+"verbatim": "scoped"
+},
+"gefaelle.adj": {
+"adjudication_id": 357,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"gefaelle.alias": {
+"term_id": "TERM-001",
+"alias": "Gefälle",
+"language": "de",
+"route": "observation",
+"form_id": 6,
+"promoted": true,
+"alias_type_kept": "SYNONYM",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"quer.obs": {
+"observation_id": 361,
+"created": true,
+"verbatim": "scoped"
+},
+"quer.adj": {
+"adjudication_id": 358,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"quer.alias": {
+"term_id": "TERM-117",
+"alias": "Querneigung",
+"language": "de",
+"route": "observation",
+"form_id": 2542,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"podest.obs": {
+"observation_id": 362,
+"created": true,
+"verbatim": "scoped"
+},
+"podest.adj": {
+"adjudication_id": 359,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"podest.alias": {
+"term_id": "TERM-092",
+"alias": "Zwischenpodesten",
+"language": "de",
+"route": "observation",
+"form_id": 2543,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"wendekreis.obs": {
+"observation_id": 363,
+"created": true,
+"verbatim": "scoped"
+},
+"wendekreis.adj": {
+"adjudication_id": 360,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"wendekreis.alias": {
+"term_id": "TERM-003",
+"alias": "Durchmesser des Wendekreises",
+"language": "de",
+"route": "observation",
+"form_id": 2544,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"bewfl.obs": {
+"observation_id": 364,
+"created": true,
+"verbatim": "scoped"
+},
+"bewfl.adj": {
+"adjudication_id": 361,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"bewfl.alias": {
+"term_id": "TERM-168",
+"alias": "Bewegungsfläche",
+"language": "de",
+"route": "observation",
+"form_id": 2545,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [
+"TERM-003"
+],
+"seed_matches": [
+{
+"term_id": "TERM-003",
+"form_id": 49
+}
+],
+"dry_run": false
+},
+"bzg.obs": {
+"observation_id": 365,
+"created": true,
+"verbatim": "scoped"
+},
+"bzg.adj": {
+"adjudication_id": 362,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"bzg.alias": {
+"term_id": "TERM-002",
+"alias": "Durchgangsbreite",
+"language": "de",
+"route": "observation",
+"form_id": 34,
+"promoted": true,
+"alias_type_kept": "SYNONYM",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"ldb.obs": {
+"observation_id": 366,
+"created": true,
+"verbatim": "scoped"
+},
+"ldb.adj": {
+"adjudication_id": 363,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"ldb.alias": {
+"term_id": "TERM-021",
+"alias": "lichte Durchgangsbreite",
+"language": "de",
+"route": "observation",
+"form_id": 2546,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"schwelle.obs": {
+"observation_id": 367,
+"created": true,
+"verbatim": "scoped"
+},
+"schwelle.adj": {
+"adjudication_id": 364,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"schwelle.alias": {
+"term_id": "TERM-022",
+"alias": "schwellenlos",
+"language": "de",
+"route": "observation",
+"form_id": 2547,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"schwelle2.obs": {
+"observation_id": 368,
+"created": true,
+"verbatim": "scoped"
+},
+"schwelle2.adj": {
+"adjudication_id": 365,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"schwelle2.alias": {
+"term_id": "TERM-107",
+"alias": "Schwelle",
+"language": "de",
+"route": "observation",
+"form_id": 2548,
+"alias_type": "BROADER",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"leib.obs": {
+"observation_id": 369,
+"created": true,
+"verbatim": "scoped"
+},
+"leib.adj": {
+"adjudication_id": 366,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"leib.alias": {
+"term_id": "TERM-127",
+"alias": "Laibungstiefe",
+"language": "de",
+"route": "observation",
+"form_id": 2549,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"drueck.obs": {
+"observation_id": 370,
+"created": true,
+"verbatim": "scoped"
+},
+"drueck.adj": {
+"adjudication_id": 367,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"drueck.alias": {
+"term_id": "TERM-108",
+"alias": "Drückerhöhe",
+"language": "de",
+"route": "observation",
+"form_id": 2550,
+"alias_type": "NARROWER",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"hlauf.obs": {
+"observation_id": 371,
+"created": true,
+"verbatim": "scoped"
+},
+"hlauf.adj": {
+"adjudication_id": 368,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"hlauf.alias": {
+"term_id": "TERM-134",
+"alias": "Handläufe",
+"language": "de",
+"route": "observation",
+"form_id": 2551,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"setz.obs": {
+"observation_id": 372,
+"created": true,
+"verbatim": "scoped"
+},
+"setz.adj": {
+"adjudication_id": 369,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"setz.alias": {
+"term_id": "TERM-135",
+"alias": "mit Setzstufen",
+"language": "de",
+"route": "observation",
+"form_id": 2552,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"aufzug.obs": {
+"observation_id": 373,
+"created": true,
+"verbatim": "scoped"
+},
+"aufzug.adj": {
+"adjudication_id": 370,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"aufzug.alias": {
+"term_id": "TERM-014",
+"alias": "Aufzug",
+"language": "de",
+"route": "observation",
+"form_id": 203,
+"promoted": true,
+"alias_type_kept": "BROADER",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"park.obs": {
+"observation_id": 374,
+"created": true,
+"verbatim": "scoped"
+},
+"park.adj": {
+"adjudication_id": 371,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"park.alias": {
+"term_id": "TERM-027",
+"alias": "barrierefreier Parkplatz",
+"language": "de",
+"route": "observation",
+"form_id": 2553,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"abst.obs": {
+"observation_id": 375,
+"created": true,
+"verbatim": "scoped"
+},
+"abst.adj": {
+"adjudication_id": 372,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"abst.alias": {
+"term_id": "TERM-142",
+"alias": "Abstellplatz für Hilfsmittel",
+"language": "de",
+"route": "observation",
+"form_id": 2554,
+"alias_type": "NARROWER",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"rutsch.obs": {
+"observation_id": 376,
+"created": true,
+"verbatim": "scoped"
+},
+"rutsch.adj": {
+"adjudication_id": 373,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"rutsch.alias": {
+"term_id": "TERM-137",
+"alias": "rutschhemmender Bodenbelag",
+"language": "de",
+"route": "observation",
+"form_id": 2555,
+"alias_type": "NARROWER",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"griffe.obs": {
+"observation_id": 377,
+"created": true,
+"verbatim": "scoped"
+},
+"griffe.adj": {
+"adjudication_id": 374,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"griffe.alias": {
+"term_id": "TERM-008",
+"alias": "Haltegriffe",
+"language": "de",
+"route": "observation",
+"form_id": 2556,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"rampe.obs": {
+"observation_id": 378,
+"created": true,
+"verbatim": "scoped"
+},
+"rampe.adj": {
+"adjudication_id": 375,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"rampe.alias": {
+"term_id": "TERM-089",
+"alias": "Rampe",
+"language": "de",
+"route": "observation",
+"form_id": 2557,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"zwei.obs": {
+"observation_id": 379,
+"created": true,
+"verbatim": "scoped"
+},
+"zwei.adj": {
+"adjudication_id": 376,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"zwei.alias": {
+"term_id": "TERM-128",
+"alias": "2-Sinne-Prinzip",
+"language": "de",
+"route": "observation",
+"form_id": 2558,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"klingel.obs": {
+"observation_id": 380,
+"created": true,
+"verbatim": "scoped"
+},
+"klingel.adj": {
+"adjudication_id": 377,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"klingel.alias": {
+"term_id": "TERM-169",
+"alias": "Lichtsignal",
+"language": "de",
+"route": "observation",
+"form_id": 2559,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"leit.obs": {
+"observation_id": 381,
+"created": true,
+"verbatim": "scoped"
+},
+"leit.adj": {
+"adjudication_id": 378,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"leit.alias": {
+"term_id": "TERM-010",
+"alias": "tastbare Leitelemente",
+"language": "de",
+"route": "observation",
+"form_id": 2560,
+"alias_type": "BROADER",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"lhoehe.obs": {
+"observation_id": 382,
+"created": true,
+"verbatim": "scoped"
+},
+"lhoehe.adj": {
+"adjudication_id": 379,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"lhoehe.alias": {
+"term_id": "TERM-061",
+"alias": "Lichte Höhe",
+"language": "de",
+"route": "observation",
+"form_id": 2561,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"kontr.obs": {
+"observation_id": 383,
+"created": true,
+"verbatim": "scoped"
+},
+"kontr.adj": {
+"adjudication_id": 380,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"kontr.alias": {
+"term_id": "TERM-011",
+"alias": "visuell kontrastierend",
+"language": "de",
+"route": "observation",
+"form_id": 2562,
+"alias_type": "BROADER",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"bfwohn.obs": {
+"observation_id": 384,
+"created": true,
+"verbatim": "scoped"
+},
+"bfwohn.adj": {
+"adjudication_id": 381,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"bfwohn.alias": {
+"term_id": "TERM-068",
+"alias": "bedarfsgerecht barrierefreien Wohnungen",
+"language": "de",
+"route": "observation",
+"form_id": 2563,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"radab.obs": {
+"observation_id": 385,
+"created": true,
+"verbatim": "scoped"
+},
+"radab.adj": {
+"adjudication_id": 382,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"radab.alias": {
+"term_id": "TERM-119",
+"alias": "Radabweiser",
+"language": "de",
+"route": "observation",
+"form_id": 2564,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"hlpers.obs": {
+"observation_id": 386,
+"created": true,
+"verbatim": "scoped"
+},
+"hlpers.adj": {
+"adjudication_id": 383,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"kant.obs": {
+"observation_id": 387,
+"created": true,
+"verbatim": "scoped"
+},
+"kant.adj": {
+"adjudication_id": 384,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"kant.alias": {
+"term_id": "TERM-128",
+"alias": "Zwei-Sinne-Prinzip",
+"language": "de",
+"route": "observation",
+"form_id": 2565,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"bind.obs": {
+"observation_id": 388,
+"created": true,
+"verbatim": "scoped"
+},
+"bind.adj": {
+"adjudication_id": 385,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"altern.obs": {
+"observation_id": 389,
+"created": true,
+"verbatim": "scoped"
+},
+"altern.adj": {
+"adjudication_id": 386,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"altern.alias": {
+"term_id": "TERM-140",
+"alias": "beide Elemente alternativ",
+"language": "de",
+"route": "observation",
+"form_id": 2566,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"gehg.obs": {
+"observation_id": 390,
+"created": true,
+"verbatim": "scoped"
+},
+"gehg.adj": {
+"adjudication_id": 387,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"stair.term": {
+"term_id": "TERM-198",
+"canonical_en": "stair",
+"adjudication_id": 388,
+"from_surface_form": "Stufen der Treppen",
+"from_ref_id": "REF-01126",
+"form_id": 2567,
+"form": "Stufen der Treppen",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"stair.decl": {
+"term_id": "TERM-198",
+"canonical_en": "stair",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-23-research-run-2-topics-de",
+"dry_run": false
+},
+"lsprache.obs": {
+"observation_id": 391,
+"created": true,
+"verbatim": "scoped"
+},
+"lsprache.adj": {
+"adjudication_id": 389,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"lsprache.alias": {
+"term_id": "TERM-086",
+"alias": "leichte Sprache",
+"language": "de",
+"route": "observation",
+"form_id": 2568,
+"alias_type": "NARROWER",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"bind.alias": {
+"term_id": "TERM-010",
+"alias": "Bodenindikatoren",
+"language": "de",
+"route": "observation",
+"form_id": 145,
+"promoted": true,
+"alias_type_kept": "SYNONYM",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"pslope.term": {
+"term_id": "TERM-199",
+"canonical_en": "path slope along its length",
+"adjudication_id": 390,
+"from_surface_form": "Längsneigung",
+"from_ref_id": "REF-01126",
+"form_id": 2569,
+"form": "Längsneigung",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"pslope.param": {
+"parameter_id": 66,
+"term_id": "TERM-199",
+"canonical_en": "path slope along its length",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 390,
+"outcome": "NAMES-NEW",
+"quantity_kind": "gradient",
+"quantity_kind_source_url": "https://www.bauen-wohnen.sachsen.de/download/ENDBERICHT_Barrierefreies_Dokument.pdf",
+"quantity_kind_source_page": "169",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01126",
+"quantity_kind_quote": "Längsneigung maximal 3 %",
+"dry_run": false
+},
+"plen.term": {
+"term_id": "TERM-200",
+"canonical_en": "length of a sloped path section between landings",
+"adjudication_id": 391,
+"from_surface_form": "Zwischenpodesten",
+"from_ref_id": "REF-01126",
+"form_id": 2570,
+"form": "Zwischenpodesten",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"plen.param": {
+"parameter_id": 67,
+"term_id": "TERM-200",
+"canonical_en": "length of a sloped path section between landings",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 391,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.bauen-wohnen.sachsen.de/download/ENDBERICHT_Barrierefreies_Dokument.pdf",
+"quantity_kind_source_page": "91",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01126",
+"quantity_kind_quote": "Zwischenpodesten nach maximal 10 m Länge",
+"dry_run": false
+}
+}
