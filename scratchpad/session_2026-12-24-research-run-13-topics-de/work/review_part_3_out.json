@@ -1,0 +1,135 @@
+{
+ "checked": 34,
+ "faults": [
+  {
+   "id": 4192,
+   "key": "w.d5",
+   "field": "setting",
+   "problem": "The 2 to 3 dB is the change from free field to 60 % absorption (500 ms) only (Ergebnisse, p. 328). The row gives it for both 350 ms and 500 ms; at 350 ms the text gives no figure and the chart (Abbildung 2) shows a smaller loss. \"Needed more speech\" also does not say for what.",
+   "correct": "simulated empty lecture hall of 3520 m³, speaker 5 m away, tested at 350 ms and at 500 ms with 38 cochlear implant users and 17 hearing people in steady noise of 65 dB; at 500 ms speech had to be 2 to 3 dB louder than with no echo for them to understand half of it"
+  },
+  {
+   "id": 4194,
+   "key": "w.din",
+   "field": "setting",
+   "problem": "Does not say that this is the limit of DIN 18041, reported by the study and not tested or proposed by it; read alone it looks like a finding of the trial.",
+   "correct": "lecture hall of 3520 m³; for speech and lectures; longest mean reverberation time that the German standard DIN 18041 allows, as reported by the study"
+  },
+  {
+   "id": 4195,
+   "key": "w.din9",
+   "field": "setting",
+   "problem": "Same as w.din: the setting does not name DIN 18041 as the source of the limit.",
+   "correct": "lecture hall of 3520 m³; for teaching and communication; longest mean reverberation time that the German standard DIN 18041 allows, as reported by the study"
+  },
+  {
+   "id": 4194,
+   "key": "w.din",
+   "field": "groups",
+   "problem": "The basis study_participants is wrong: the limit is quoted from DIN 18041 by room volume and use. It was not measured on the cochlear implant users, and the sentence names no group.",
+   "correct": "DEAF (context): limit of DIN 18041 quoted in a study of cochlear implant users; the standard's figure was not tested on them"
+  },
+  {
+   "id": 4195,
+   "key": "w.din9",
+   "field": "groups",
+   "problem": "The basis study_participants is wrong: the limit is quoted from DIN 18041 by room volume and use. It was not measured on the cochlear implant users, and the sentence names no group.",
+   "correct": "DEAF (context): limit of DIN 18041 quoted in a study of cochlear implant users; the standard's figure was not tested on them"
+  },
+  {
+   "id": 4198,
+   "key": "w.dist",
+   "field": "groups",
+   "problem": "The basis study_participants is wrong: that lecture halls can put 10 m and more between speaker and listener is a general remark of the authors; only 5 m was tested.",
+   "correct": "DEAF (context): remark of the authors in a study of cochlear implant users; only 5 m was tested"
+  },
+  {
+   "id": 4196,
+   "key": "w.snr",
+   "field": "setting",
+   "problem": "The figures are group means (quote: \"mittlere SVS\"), not what any one user needs; in Abbildung 2 single users lie well outside -3 to 0 dB (up to almost 5 dB). The setting says \"for a cochlear implant user\" and leaves out the sample and the simulated room.",
+   "correct": "how far speech must lie above steady noise of 65 dB for cochlear implant users to understand half of it, as the averages of four groups (38 users in all), from no echo to an echo of 500 ms in a simulated empty lecture hall; single users needed more or less; hearing people needed about 4.5 dB less"
+  },
+  {
+   "id": 4197,
+   "key": "w.snrd",
+   "field": "setting",
+   "problem": "The value speaks of \"die SVS\", which the setting never explains, and the sample and noise are missing, so the 2-3 dB cannot be read without the source.",
+   "correct": "how much louder speech had to be over steady noise of 65 dB for people to understand half of it, at an echo of 500 ms compared with no echo; simulated empty lecture hall; 38 cochlear implant users and 17 hearing people, all groups about alike"
+  },
+  {
+   "id": 4154,
+   "key": "c.lipl",
+   "field": "value",
+   "problem": "\"Vermeidung von Spiegelungen\" is about reflections in the glazing, not light on the face; the definition of \"light on the face of the speaker\" does not cover it.",
+   "correct": "durch geeignete Beleuchtung"
+  },
+  {
+   "id": 4161,
+   "key": "c.felt",
+   "field": "subject",
+   "problem": "The definition covers only \"rubber caps or tennis balls\" on chairs on a hard floor; the source asks for felt glides and names no floor.",
+   "correct": "caps on chair legs against noise: Rubber caps, felt glides or tennis balls on the legs of chairs, so that they make less noise when moved."
+  },
+  {
+   "id": 4167,
+   "key": "c.alsr",
+   "field": "subject",
+   "problem": "The passage asks for counters or rooms that are especially good to hear in to be designated and marked. It names no listening equipment, so \"Assistive listening systems\" does not cover it.",
+   "correct": "counter or room marked as good to hear in: A counter or room set aside as especially suited to people who hear badly, and clearly marked as such."
+  },
+  {
+   "id": 4165,
+   "key": "c.scr",
+   "field": "setting",
+   "problem": "The source limits the claim to what data protection allows; neither value nor setting carries the condition.",
+   "correct": "public offices, workplaces where visitors are served, as far as data protection allows"
+  },
+  {
+   "id": 4174,
+   "key": "c.btn",
+   "field": "subject",
+   "problem": "The source speaks of \"Notrufknöpfe\" in general and does not name lifts in this sentence; \"alarm in a lift\" is defined as the device in a lift car only.",
+   "correct": "emergency call button: A button with which a person calls for help in an emergency, in a lift or elsewhere in a building."
+  },
+  {
+   "id": 4175,
+   "key": "c.liftr",
+   "field": "subject",
+   "problem": "The source asks for optical instructions or replies to emergency calls generally, \"z.B. in Aufzügen\"; the lift is only an example, and the definition covers only the lift car.",
+   "correct": "answer to an emergency call: What tells a person who has called for help, in a lift or elsewhere, that the call was heard and what to do."
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Der Eingangsbereich",
+   "page": "PDF p. 2",
+   "quote": "Sorgen Sie außerdem bei einer Verglasung für die gute Sichtbarkeit des Mundbildes des Personals, etwa durch geeignete Beleuchtung und Vermeidung von Spiegelungen.",
+   "what": "low-reflection surface (TERM-139, covers glass); value \"Vermeidung von Spiegelungen\"; no unit or comparator; claim; entrance area of a public office, glazing of a counter (split off from c.lipl)"
+  },
+  {
+   "clause": "Material und Methoden",
+   "page": "PDF p. 1 (p. 327)",
+   "quote": "Die Raumsimulation wurde jeweils für Absorptionsgrade von 80 % und 60 % durchgeführt. Die mittlere Nachhallzeit betrug 350 ms bzw. 500 ms.",
+   "what": "acoustic absorption; 80 % and 60 %; no comparator (tested figures); finding; simulated empty lecture hall of 3520 m³: 80 % absorption gave 350 ms, 60 % gave 500 ms; speech in noise was harder to understand at 60 %"
+  },
+  {
+   "clause": "Diskussion",
+   "page": "PDF p. 2 (p. 328)",
+   "quote": "In der Realität werden in solchen Hörsituationen eher längere Nachhallzeiten vorherrschen, sodass hier noch drastischere Verschlechterungen zu erwarten sind.",
+   "what": "reverberation time; value in words \"eher längere Nachhallzeiten\"; no unit or comparator; finding (expectation of the authors, not measured); real lecture halls, compared with the 350 and 500 ms tested"
+  },
+  {
+   "clause": "Diskussion",
+   "page": "PDF p. 2 (p. 328)",
+   "quote": "Da die Sprachverständlichkeitsschwellen aber bereits in Freifeldbedingungen um fast 5 dB schlechter sind, wirkt sich die zusätzliche Verschlechterung durch den Nachhall im Alltag umso dramatischer aus.",
+   "what": "speech intelligibility (TERM-050); value in words \"wirkt sich die zusätzliche Verschlechterung durch den Nachhall im Alltag umso dramatischer aus\"; finding; cochlear implant users, who start almost 5 dB worse than hearing people even with no echo (printed \"Freifeld-bedingungen\" across a line break)"
+  },
+  {
+   "clause": "Was kann ich für Sie tun?",
+   "page": "PDF p. 3",
+   "quote": "Sensibilisieren Sie Ihr Personal dafür, auch die evtl. mitgebrachten Übertragungsanlagen der Besucher*innen zu verwenden.",
+   "what": "Assistive listening systems; value in words \"auch die evtl. mitgebrachten Übertragungsanlagen der Besucher*innen zu verwenden\"; no unit or comparator; claim; public offices, staff who serve visitors use the listening equipment a visitor brings along"
+  }
+ ]
+}

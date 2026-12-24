@@ -1,0 +1,356 @@
+{
+ "checked": 58,
+ "faults": [
+  {
+   "id": 195,
+   "key": null,
+   "field": "setting",
+   "problem": "Does not say for whom the width holds; by the same section and figure 4-4 it does not serve 95 percent of scooter users, who need 1100 mm.",
+   "correct": "width of a passage at a right-angled turn, enough for at least 95 percent of all 368 people tested taken together; 95 percent of scooter users alone need 1100 mm; more is needed for two-way traffic and for escape"
+  },
+  {
+   "id": 196,
+   "key": null,
+   "field": "setting",
+   "problem": "Leaves out the shares the quote gives, so the figure reads as a need of everybody.",
+   "correct": "width between two parallel walls, or in a dead-end passage, for turning back (180 degrees); 95 percent of manual and powered wheelchair users and 90 percent of scooter users"
+  },
+  {
+   "id": 196,
+   "key": null,
+   "field": "notes",
+   "problem": "The report contradicts itself on the scooter share and the row does not say so: figure 4-5 gives 182 cm for 90 percent of scooter users (170 cm for 75 percent), while the text and the table under figure 3-11 give 1700 mm for 90 percent.",
+   "correct": "The table in figure 4-5 (PDF p. 99) gives 182 cm, not 1700 mm, for 90 percent of the 16 scooter users, and 170 cm for 75 percent; the text of 4.3.5.2 and the table under figure 3-11 (PDF p. 63) give 1700 mm for 90 percent."
+  },
+  {
+   "id": 197,
+   "key": null,
+   "field": "setting",
+   "problem": "Does not say what \"uniform\" covers (both aisles and the depth of the turning place), nor for whom it holds.",
+   "correct": "turn of 180 degrees round the end of a wall or shelf, both aisles and the depth of the turning place all of this width; more than 95 percent of all wheelchair and scooter users tested; the wall in the test was 11 cm thick"
+  },
+  {
+   "id": 219,
+   "key": null,
+   "field": "setting",
+   "problem": "Leaves out the shares; the width fails more than a fifth of the scooter users, which the setting hides.",
+   "correct": "turn of 180 degrees round the end of a wall or shelf, both aisles and the depth of the turning place all of this width; more than 90 percent of manual and more than 95 percent of powered wheelchair users, but less than 80 percent of scooter users"
+  },
+  {
+   "id": 220,
+   "key": null,
+   "field": "setting",
+   "problem": "The table in figure 4-4 marks this figure \"due to small sample size, x = maximum value observed\"; it is not a true 95th percentile, and the size of the sample is not given.",
+   "correct": "width of a passage at a right-angled turn; 95 percent of the 19 scooter users (the figure is the widest need seen, as the sample was small)"
+  },
+  {
+   "id": 4082,
+   "key": "a.t360s",
+   "field": "setting",
+   "problem": "The table in figure 4-7 marks this figure \"due to small sample size, x = maximum value observed\"; the setting gives it as a plain 95 percent figure.",
+   "correct": "full turn in a closed square space, several short turns allowed; side of the square that 95 percent of the 15 scooter users needed (the figure is the widest need seen, as the sample was small)"
+  },
+  {
+   "id": 4092,
+   "key": "a.t180s",
+   "field": "setting",
+   "problem": "The table in figure 4-5 marks this figure \"due to small sample size, x = maximum value observed\"; the setting gives it as a plain 95 percent figure.",
+   "correct": "width between walls for turning back in a dead-end passage; 95 percent of the 16 scooter users (the figure is the widest need seen, as the sample was small)"
+  },
+  {
+   "id": 4085,
+   "key": "a.t360u",
+   "field": "setting",
+   "problem": "States as fact that one of the 41 had a trailer; the report only says \"most likely the person with the trailer\".",
+   "correct": "full turn in the open, no side blocked; largest need among 41 people with powered chairs or scooters in Winnipeg, one of whom most likely had a trailer on the wheelchair"
+  },
+  {
+   "id": 4093,
+   "key": "a.t180m",
+   "field": "where",
+   "problem": "The quote stands under section 4.3.5.2 on this page, not in Appendix 2 (whose copy is on PDF p. 167).",
+   "correct": "4.3.5.2, figure 4-5, PDF p. 99 (report p. 95)"
+  },
+  {
+   "id": 4095,
+   "key": "a.land",
+   "field": "setting",
+   "problem": "The value names a clearance without its size, so it cannot be read without the source.",
+   "correct": "landing where a ramp turns back on itself; that clearance is 1095 mm for both ramps and for the depth of the landing (4.3.5.3)"
+  },
+  {
+   "id": 4098,
+   "key": "a.cfm.1",
+   "field": "quote",
+   "problem": "A fragment: it bears neither \"minimum\", nor \"recommended\", nor the 95 percent, on which comparator, role and setting rest.",
+   "correct": "the minimum clear floor area dimensions recommended for accommodating 95% of the WhMD users based on a bi-variate analysis are: 820 mm x 1420 mm (32 in. x 56 in.) for manual chair users, 850 mm x 1480 mm (33.5 in. x 58 in.) for powered chair users, and 860 mm x 1440 mm (34 in. x 57 in.) for scooter users."
+  },
+  {
+   "id": 4099,
+   "key": "a.cfm.2",
+   "field": "quote",
+   "problem": "A fragment: it bears neither \"minimum\", nor \"recommended\", nor the 95 percent, on which comparator, role and setting rest.",
+   "correct": "the minimum clear floor area dimensions recommended for accommodating 95% of the WhMD users based on a bi-variate analysis are: 820 mm x 1420 mm (32 in. x 56 in.) for manual chair users, 850 mm x 1480 mm (33.5 in. x 58 in.) for powered chair users, and 860 mm x 1440 mm (34 in. x 57 in.) for scooter users."
+  },
+  {
+   "id": 4100,
+   "key": "a.cfp.1",
+   "field": "quote",
+   "problem": "A fragment: it bears neither \"minimum\", nor \"recommended\", nor the 95 percent, on which comparator, role and setting rest.",
+   "correct": "the minimum clear floor area dimensions recommended for accommodating 95% of the WhMD users based on a bi-variate analysis are: 820 mm x 1420 mm (32 in. x 56 in.) for manual chair users, 850 mm x 1480 mm (33.5 in. x 58 in.) for powered chair users, and 860 mm x 1440 mm (34 in. x 57 in.) for scooter users."
+  },
+  {
+   "id": 4101,
+   "key": "a.cfp.2",
+   "field": "quote",
+   "problem": "A fragment: it bears neither \"minimum\", nor \"recommended\", nor the 95 percent, on which comparator, role and setting rest.",
+   "correct": "the minimum clear floor area dimensions recommended for accommodating 95% of the WhMD users based on a bi-variate analysis are: 820 mm x 1420 mm (32 in. x 56 in.) for manual chair users, 850 mm x 1480 mm (33.5 in. x 58 in.) for powered chair users, and 860 mm x 1440 mm (34 in. x 57 in.) for scooter users."
+  },
+  {
+   "id": 4102,
+   "key": "a.cfs.1",
+   "field": "quote",
+   "problem": "A fragment: it bears neither \"minimum\", nor \"recommended\", nor the 95 percent, on which comparator, role and setting rest.",
+   "correct": "the minimum clear floor area dimensions recommended for accommodating 95% of the WhMD users based on a bi-variate analysis are: 820 mm x 1420 mm (32 in. x 56 in.) for manual chair users, 850 mm x 1480 mm (33.5 in. x 58 in.) for powered chair users, and 860 mm x 1440 mm (34 in. x 57 in.) for scooter users."
+  },
+  {
+   "id": 4103,
+   "key": "a.cfs.2",
+   "field": "quote",
+   "problem": "A fragment: it bears neither \"minimum\", nor \"recommended\", nor the 95 percent, on which comparator, role and setting rest.",
+   "correct": "the minimum clear floor area dimensions recommended for accommodating 95% of the WhMD users based on a bi-variate analysis are: 820 mm x 1420 mm (32 in. x 56 in.) for manual chair users, 850 mm x 1480 mm (33.5 in. x 58 in.) for powered chair users, and 860 mm x 1440 mm (34 in. x 57 in.) for scooter users."
+  },
+  {
+   "id": 4115,
+   "key": "a.kw",
+   "field": "setting",
+   "problem": "Leaves out that the depth is measured from the wall; the definition of the measure says from the front edge.",
+   "correct": "under workstations, lunch counters and dining tables, measured from the wall; for 95 percent of the manual and powered wheelchair users measured (scooter users were not measured for depth)"
+  },
+  {
+   "id": 4116,
+   "key": "a.td",
+   "field": "setting",
+   "problem": "Leaves out that the depth is measured from the wall; the definition of the measure says from the front edge.",
+   "correct": "under a counter, table or basin: the low part for the feet alone may be no deeper than this, measured from the wall; at the feet"
+  },
+  {
+   "id": 4111,
+   "key": "a.th",
+   "field": "setting",
+   "problem": "\"95 percent of the sample\" takes in scooter users, but the report measured this only for manual and powered wheelchair users (2.3.3, PDF p. 31).",
+   "correct": "under a counter, table or basin approached from the front; for 95 percent of the manual and powered wheelchair users measured (scooter users were not measured for this); at the feet"
+  },
+  {
+   "id": 4113,
+   "key": "a.kd.1",
+   "field": "setting",
+   "problem": "\"95 percent of the sample\" takes in scooter users, but the report measured this only for manual and powered wheelchair users (2.3.3, PDF p. 31).",
+   "correct": "under a counter or basin approached from the front; for 95 percent of the manual and powered wheelchair users measured (scooter users were not measured for this); at the knees, from the front edge of the space for the feet"
+  },
+  {
+   "id": 4114,
+   "key": "a.kd.2",
+   "field": "setting",
+   "problem": "\"95 percent of the sample\" takes in scooter users, but the report measured this only for manual and powered wheelchair users (2.3.3, PDF p. 31).",
+   "correct": "under a counter or basin approached from the front; for 95 percent of the manual and powered wheelchair users measured (scooter users were not measured for this); at the knees, from the wall, where there is no separate space for the feet"
+  },
+  {
+   "id": 4146,
+   "key": "a.trm",
+   "field": "quote",
+   "problem": "Broken off before its verb: the main clause \"is likely to be more accommodating\" runs on to PDF p. 90.",
+   "correct": "If the goal is to accommodate the mean seat height for each of the WhMD user groups, a range of 495 mm – 549 mm (19.5 in. - 21.6 in.) is likely to be more accommodating."
+  },
+  {
+   "id": 4146,
+   "key": "a.trm",
+   "field": "where",
+   "problem": "The whole sentence runs over the page.",
+   "correct": "4.3.2, PDF pp. 89-90 (report pp. 85-86)"
+  },
+  {
+   "id": 4147,
+   "key": "a.trr",
+   "field": "quote",
+   "problem": "Leaves out the condition (5th percentile manual to 95th percentile scooter) on which the setting rests.",
+   "correct": "If the goal is to accommodate the 5th percentile occupied manual chair user seat height and the 95th percentile scooter user seat height, a range of 430 mm - 635 mm (17 in. - 25 in.) is needed."
+  },
+  {
+   "id": 4148,
+   "key": "a.trwalk",
+   "field": "groups",
+   "problem": "The note adds what the report does not say. It speaks of \"ambulatory individuals ... the vast majority of the population\"; nothing about people who walk with difficulty, nor that they find a high seat unsafe.",
+   "correct": "MOB (context): Said of people who walk in general (the report: ambulatory individuals, the vast majority of the population), as against wheelchair and scooter users"
+  },
+  {
+   "id": 4176,
+   "key": "a.t360a",
+   "field": "setting",
+   "problem": "Does not say that 1525 mm is the size the American standard asks for; without that it reads as a tested need.",
+   "correct": "turning diameter the American standard asks for; full turn tested in a closed square space, 339 people; no scooter user and fewer than half of the wheelchair users managed it in this size"
+  },
+  {
+   "id": 4178,
+   "key": "a.t180h",
+   "field": "setting",
+   "problem": "Does not say that 1525 mm is the size the American standard asks for.",
+   "correct": "width between walls for turning back in a dead-end passage, at the size the American standard asks for; just over 80 percent of wheelchair users and fewer than half of scooter users managed"
+  },
+  {
+   "id": 4179,
+   "key": "a.cfh.1",
+   "field": "setting",
+   "problem": "760 mm is the size of the current American standard, which the report rejects (\"should be increased\"). The setting says neither, so the row reads as the space a wheelchair user needs.",
+   "correct": "place where a wheelchair or scooter user stays: size the American standard asks for, which the report finds too small for the larger devices and wants increased; width"
+  },
+  {
+   "id": 4180,
+   "key": "a.cfh.2",
+   "field": "setting",
+   "problem": "1220 mm is the size of the current American standard, which the report rejects (\"should be increased\"). The setting says neither, so the row reads as the space a wheelchair user needs.",
+   "correct": "place where a wheelchair or scooter user stays: size the American standard asks for, which the report finds too small for the larger devices and wants increased; length"
+  },
+  {
+   "id": 4183,
+   "key": "a.toeh",
+   "field": "notes",
+   "problem": "The table under figure 3-7 does not bear the sentence out for the American figure either: the mean toe height is 230 mm and the 80th percentile for manual chairs 276 mm, so roughly half of the sample fits at 230 mm.",
+   "correct": "The table under figure 3-7 is milder than the sentence: the mean is 230 mm, so about half of the sample would fit under the American figure, and at 300 mm about four in five."
+  }
+ ],
+ "missing": [
+  {
+   "clause": "3.3.9",
+   "page": "PDF p. 59 (report p. 55)",
+   "quote": "While the Canadian standard accommodates over 85% of our WhMD users, the U.S. standard accommodates fewer than 50% of our sample.",
+   "what": "knee and toe clearance depth at the feet, finding, text value: the American 150 mm fits fewer than half, the Canadian 230 mm over 85 percent of manual and powered wheelchair users. The counterpart to 4182 and 4183; bears on 4116."
+  },
+  {
+   "clause": "3.3.6",
+   "page": "PDF p. 54 (report p. 50)",
+   "quote": "In the case of the U.S. and Canadian standards, however, the level of accommodation drops to 80% in relation to measured knee heights among wheelchair users in their respective countries.",
+   "what": "knee and toe clearance height at the knees, 685 mm, finding, no comparator: height the American standard asks for, enough for about 80 percent of wheelchair users measured (the counterpart to 4182 and 4183)"
+  },
+  {
+   "clause": "4.3.2",
+   "page": "PDF p. 89 (report p. 85)",
+   "quote": "Keeping the height of a transfer surface close to the height of a wheelchair seat reduces the effort necessary to transfer and provides a safer environment, especially in bathing and toilet rooms.",
+   "what": "Transfer Height, claim, text value: close to the height of the wheelchair seat; seats and surfaces onto which a person moves over, bath and toilet rooms above all"
+  },
+  {
+   "clause": "4.3.4",
+   "page": "PDF p. 93 (report p. 89)",
+   "quote": "Adequate space without an obstruction under a design element to the floor is essential for WhMD users to approach sufficiently close in a forward direction to access equipment, controls, goods and other items, and to participate effectively in activities such as eating and work.",
+   "what": "room to come close in a wheelchair (or knee and toe clearance), claim, text value: clear space beneath, down to the floor; bathroom sinks, drinking fountains, kitchen worktops, information kiosks, cash machines, places to eat and work"
+  },
+  {
+   "clause": "4.3.4",
+   "page": "PDF p. 94 (report p. 90)",
+   "quote": "Overlap of toe clearance and turning clearances can be allowed.",
+   "what": "turning circle, claim, text value: the turning space may reach into the clear space for the feet beneath a fitting"
+  },
+  {
+   "clause": "4.1",
+   "page": "PDF p. 85 (report p. 81)",
+   "quote": "Policy makers have to make a decision about who should be accommodated by knee and toe clearances or identify alternative solutions like providing side access as well as front access or at least one fully accessible unit in a building or department.",
+   "what": "room to come close in a wheelchair, claim offered as an option, text value: side access as well as front access, or at least one fully accessible unit in a building or department; counters and drinking fountains, for those who need the highest knee room"
+  },
+  {
+   "clause": "4.3.5.1",
+   "page": "PDF p. 97 (report p. 93)",
+   "quote": "The width of circulation spaces should be wider to accommodate two- way traffic and egress requirements.",
+   "what": "corridor width, claim, text value: wider than the turning width where people pass in both directions or escape"
+  },
+  {
+   "clause": "4.3.5",
+   "page": "PDF p. 97 (report p. 93)",
+   "quote": "T shaped space is not included here because it can be derived from the 90-degree turn to establish the width of the arms of the T and the clear floor space to determine the length of each arm. The overall width should be the same in both arms.",
+   "what": "movement space, claim, text value: length of each arm of a T-shaped turning space taken from the clear floor space, both arms of one width (4091 holds the width only)"
+  },
+  {
+   "clause": "4.3.5.1",
+   "page": "PDF p. 97 (report p. 93)",
+   "quote": "The mean values for scooters in our sample are in excess of the current standards.",
+   "what": "corridor width at a right-angled turn, finding, text value: the average need of the 19 scooter users (942 mm, figure 3-10) is more than the 915 mm of the American standard; 4177 speaks of wheelchair users only"
+  },
+  {
+   "clause": "3.3.11",
+   "page": "PDF p. 62 (report p. 58)",
+   "quote": "Again, there are some manual chair users, power chair users and scooter users who require much larger spaces than the 95th percentile values, exceeding 500 mm (almost 20 in.) beyond the current U.S. standards!",
+   "what": "corridor width, 2300 mm (Max, figure 3-11, PDF p. 63), finding: widest need of any of the 354 people who turned back in a dead-end passage, a manual wheelchair user"
+  },
+  {
+   "clause": "4.3.5.4",
+   "page": "PDF p. 102 (report p. 98)",
+   "quote": "A second strategy is to provide a turning space in all covered public spaces like toilet rooms, laundries and shared kitchenettes to accommodate the 50th or 75th percentile and, in addition, require at least one of each type of space somewhere in a building to be large enough to accommodate the largest devices.",
+   "what": "turning circle, claim offered as an option, text value: a turning space in every such public room, and one room of each kind in the building large enough for the largest devices (4089 holds only the toilet example)"
+  },
+  {
+   "clause": "4.3.5.4",
+   "page": "PDF p. 102 (report p. 98)",
+   "quote": "The largest turning space could also be required in places where the impact of increasing turning spaces is insignificant, for example, in a lobby or outdoors.",
+   "what": "turning circle, claim offered as an option, text value: the largest turning space in lobbies and outdoors"
+  },
+  {
+   "clause": "4.3.5.4",
+   "page": "PDF p. 102 (report p. 98)",
+   "quote": "Obviously, better space planning can also be used to avoid dead end spaces entirely but that cannot be mandated in a standard.",
+   "what": "reversing distance / dead ends, claim, text value: plan so that there are no dead-end spaces"
+  },
+  {
+   "clause": "4.3.5.4",
+   "page": "PDF p. 102 (report p. 98)",
+   "quote": "In spaces in which turning around is not critical for usability, another basis for determining the minimum floor area can be used as in the Fair Housing Accessibility Guidelines which only require a clear floor space outside the arc of a swinging door.",
+   "what": "movement space, claim offered as an option, text value: only a clear floor space outside the swing of the door, in rooms where a person need not turn round"
+  },
+  {
+   "clause": "4.3.3",
+   "page": "PDF p. 90 (report p. 86)",
+   "quote": "requires a minimum clear floor area dimensions of 786 mm x 1362 mm (31 in. x 54 in.) for manual chairs, 827 mm x 1415 mm (33 in. x 56 in.) for powered chairs, 837 mm x 1435 mm (33 in. x 56 in.) for scooters.",
+   "what": "movement space, >=, finding: six values, width and length by device, for 95 percent on one dimension only, as in a niche beside an open space where width does not matter; the figure (PDF pp. 92, 143) writes 1414 mm for powered chairs"
+  },
+  {
+   "clause": "4.3.3",
+   "page": "PDF p. 91 (report p. 87)",
+   "quote": "Requiring some rear or front entry seating areas in each facility could be an alternative strategy.",
+   "what": "wheelchair spaces, claim offered as an option, text value: only some of the places in a hall, those entered from front or back, made deeper"
+  },
+  {
+   "clause": "3.3.3",
+   "page": "PDF p. 48 (report p. 44)",
+   "quote": "The U.K. standard accommodates the occupied widths of most everyone in all of the studies, except for a small sample of the largest widths measured in our study.",
+   "what": "movement space, width, 900 mm, finding: place where a wheelchair or scooter user stays, size the British standard asks for; nearly everyone fits"
+  },
+  {
+   "clause": "3.3.4",
+   "page": "PDF p. 50 (report p. 46)",
+   "quote": "The largest occupied lengths reported in all the anthropometric studies exceed the current standards, even the U.K. BS8300 standard of 1350 mm (53 in.).",
+   "what": "movement space, length, 1350 mm, finding: place where a wheelchair or scooter user stays; the British standard, the longest compared, is still too short for the longest devices in every study"
+  },
+  {
+   "clause": "Appendix 2, clear floor space for forward and side approach (table in the figure)",
+   "page": "PDF pp. 162-164 (report pp. 153-155)",
+   "quote": "2C 1982 [78] 2071 [82] 2178 [86] 2369 [93]",
+   "what": "movement space, >=, finding, 95 percent: floor before a switch or other thing to be reached with either hand, centred on it. Coming alongside: 2106 mm long for manual, 2126 powered, 2369 scooter. Head on: 1229 mm wide for manual, 1278 powered, 1269 scooter. The table is a picture and is not in the text file; the quote is read from the scooter page (PDF p. 164). 4108 and 4109 lean on it without the figures."
+  },
+  {
+   "clause": "Appendix 2, table 3; use stated in 4.3.1",
+   "page": "PDF pp. 142 and 89 (report pp. 133 and 85)",
+   "quote": "The height of armrests on WhMD is useful for design of work stations, dining areas and other equipment and furnishings that WhMD users approach as close as possible.",
+   "what": "armrest height as a basis for the underside of tables and worktops, finding: 95th percentile 757 mm manual, 816 powered, 838 scooter, 801 all 445 devices with an armrest; above the 711 mm knee height the report recommends (4110), so many armrests would meet the table edge (my inference, not a statement of the report)"
+  },
+  {
+   "clause": "Appendix 2, table 2; use stated in 4.3.1",
+   "page": "PDF pp. 142 and 89 (report pp. 133 and 85)",
+   "quote": "Basic data on eye height is needed in the standard to help designers determine whether lines of sight are adequate.",
+   "what": "sight lines / eye height of a seated wheelchair or scooter user, finding: 1021 mm (5th percentile), 1152 mean, 1269 (95th percentile), 495 people"
+  },
+  {
+   "clause": "4.3.2",
+   "page": "PDF p. 90 (report p. 86)",
+   "quote": "This finding suggests that the solution to the problem should be sought in technology rather than building standards, just like it has with ergonomic office chairs. The findings could be applied to establish the range of height adjustable seat and support surfaces.",
+   "what": "height-adjustable furniture (seats), claim, text value: seats and support surfaces adjustable in height in place of one fixed height; with it the seat riser for guest rooms, which stands only inside the quotes of 4144 and 4145"
+  }
+ ]
+}

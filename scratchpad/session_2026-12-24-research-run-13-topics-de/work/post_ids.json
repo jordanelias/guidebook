@@ -40,7 +40,7 @@
 "dry_run": false
 },
 "ln193MOB": {
-"link_id": 13955,
+"link_id": 14112,
 "extraction_id": 193,
 "lens": "identity_code",
 "code": "MOB",
@@ -56,7 +56,7 @@
 "dry_run": false
 },
 "ln193d465": {
-"link_id": 13956,
+"link_id": 14113,
 "extraction_id": 193,
 "lens": "icf_code",
 "code": "d465",
@@ -75,7 +75,7 @@
 "dry_run": false
 },
 "ln193A-REACH": {
-"link_id": 13957,
+"link_id": 14114,
 "extraction_id": 193,
 "lens": "needs_code",
 "code": "A-REACH",
@@ -134,7 +134,7 @@
 "dry_run": false
 },
 "ln194MOB": {
-"link_id": 13958,
+"link_id": 14115,
 "extraction_id": 194,
 "lens": "identity_code",
 "code": "MOB",
@@ -150,7 +150,7 @@
 "dry_run": false
 },
 "ln194d465": {
-"link_id": 13959,
+"link_id": 14116,
 "extraction_id": 194,
 "lens": "icf_code",
 "code": "d465",
@@ -169,7 +169,7 @@
 "dry_run": false
 },
 "ln194A-REACH": {
-"link_id": 13960,
+"link_id": 14117,
 "extraction_id": 194,
 "lens": "needs_code",
 "code": "A-REACH",
@@ -228,7 +228,7 @@
 "dry_run": false
 },
 "ln195MOB": {
-"link_id": 13961,
+"link_id": 14118,
 "extraction_id": 195,
 "lens": "identity_code",
 "code": "MOB",
@@ -244,7 +244,7 @@
 "dry_run": false
 },
 "ln195d465": {
-"link_id": 13962,
+"link_id": 14119,
 "extraction_id": 195,
 "lens": "icf_code",
 "code": "d465",
@@ -263,7 +263,7 @@
 "dry_run": false
 },
 "ln195A-REACH": {
-"link_id": 13963,
+"link_id": 14120,
 "extraction_id": 195,
 "lens": "needs_code",
 "code": "A-REACH",
@@ -322,7 +322,7 @@
 "dry_run": false
 },
 "ln196MOB": {
-"link_id": 13964,
+"link_id": 14121,
 "extraction_id": 196,
 "lens": "identity_code",
 "code": "MOB",
@@ -338,7 +338,7 @@
 "dry_run": false
 },
 "ln196d465": {
-"link_id": 13965,
+"link_id": 14122,
 "extraction_id": 196,
 "lens": "icf_code",
 "code": "d465",
@@ -357,7 +357,7 @@
 "dry_run": false
 },
 "ln196A-REACH": {
-"link_id": 13966,
+"link_id": 14123,
 "extraction_id": 196,
 "lens": "needs_code",
 "code": "A-REACH",
@@ -416,7 +416,7 @@
 "dry_run": false
 },
 "ln197MOB": {
-"link_id": 13967,
+"link_id": 14124,
 "extraction_id": 197,
 "lens": "identity_code",
 "code": "MOB",
@@ -432,7 +432,7 @@
 "dry_run": false
 },
 "ln197d465": {
-"link_id": 13968,
+"link_id": 14125,
 "extraction_id": 197,
 "lens": "icf_code",
 "code": "d465",
@@ -451,7 +451,7 @@
 "dry_run": false
 },
 "ln197A-REACH": {
-"link_id": 13969,
+"link_id": 14126,
 "extraction_id": 197,
 "lens": "needs_code",
 "code": "A-REACH",
@@ -510,7 +510,7 @@
 "dry_run": false
 },
 "ln219MOB": {
-"link_id": 13970,
+"link_id": 14127,
 "extraction_id": 219,
 "lens": "identity_code",
 "code": "MOB",
@@ -526,7 +526,7 @@
 "dry_run": false
 },
 "ln219d465": {
-"link_id": 13971,
+"link_id": 14128,
 "extraction_id": 219,
 "lens": "icf_code",
 "code": "d465",
@@ -545,7 +545,7 @@
 "dry_run": false
 },
 "ln219A-REACH": {
-"link_id": 13972,
+"link_id": 14129,
 "extraction_id": 219,
 "lens": "needs_code",
 "code": "A-REACH",
@@ -604,7 +604,7 @@
 "dry_run": false
 },
 "ln220MOB": {
-"link_id": 13973,
+"link_id": 14130,
 "extraction_id": 220,
 "lens": "identity_code",
 "code": "MOB",
@@ -620,7 +620,7 @@
 "dry_run": false
 },
 "ln220d465": {
-"link_id": 13974,
+"link_id": 14131,
 "extraction_id": 220,
 "lens": "icf_code",
 "code": "d465",
@@ -639,7 +639,7 @@
 "dry_run": false
 },
 "ln220A-REACH": {
-"link_id": 13975,
+"link_id": 14132,
 "extraction_id": 220,
 "lens": "needs_code",
 "code": "A-REACH",
@@ -698,7 +698,7 @@
 "dry_run": false
 },
 "ln216MOB": {
-"link_id": 13976,
+"link_id": 14133,
 "extraction_id": 216,
 "lens": "identity_code",
 "code": "MOB",
@@ -714,7 +714,7 @@
 "dry_run": false
 },
 "ln216d465": {
-"link_id": 13977,
+"link_id": 14134,
 "extraction_id": 216,
 "lens": "icf_code",
 "code": "d465",
@@ -733,7 +733,7 @@
 "dry_run": false
 },
 "ln216A-REACH": {
-"link_id": 13978,
+"link_id": 14135,
 "extraction_id": 216,
 "lens": "needs_code",
 "code": "A-REACH",
@@ -792,7 +792,7 @@
 "dry_run": false
 },
 "ln217MOB": {
-"link_id": 13979,
+"link_id": 14136,
 "extraction_id": 217,
 "lens": "identity_code",
 "code": "MOB",
@@ -808,7 +808,7 @@
 "dry_run": false
 },
 "ln217d440": {
-"link_id": 13980,
+"link_id": 14137,
 "extraction_id": 217,
 "lens": "icf_code",
 "code": "d440",
@@ -827,7 +827,7 @@
 "dry_run": false
 },
 "ln217A-PRECISION": {
-"link_id": 13981,
+"link_id": 14138,
 "extraction_id": 217,
 "lens": "needs_code",
 "code": "A-PRECISION",
@@ -886,7 +886,7 @@
 "dry_run": false
 },
 "ln218MOB": {
-"link_id": 13982,
+"link_id": 14139,
 "extraction_id": 218,
 "lens": "identity_code",
 "code": "MOB",
@@ -902,7 +902,7 @@
 "dry_run": false
 },
 "ln218d445": {
-"link_id": 13983,
+"link_id": 14140,
 "extraction_id": 218,
 "lens": "icf_code",
 "code": "d445",
@@ -920,7 +920,7 @@
 "dry_run": false
 },
 "ln218A-REACH": {
-"link_id": 13984,
+"link_id": 14141,
 "extraction_id": 218,
 "lens": "needs_code",
 "code": "A-REACH",
@@ -962,8 +962,8 @@
 "dry_run": false
 },
 "blk": {
-"relation_id": 542,
-"from_extraction_id": 4088,
+"relation_id": 548,
+"from_extraction_id": 4089,
 "relation": "condition_on",
 "dry_run": false
 },
@@ -1030,6 +1030,15 @@
 "relevance_note": "Grip strength and the force of controls (3.3.14, 4.3.8).",
 "dry_run": false
 },
+"ls REF-01194 deaf-acoustic-built-environment": {
+"ref_id": "REF-01194",
+"slug": "deaf-acoustic-built-environment",
+"local_ref_id": "DAGA-01",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "How echo in a hall worsens speech understanding with cochlear implants.",
+"dry_run": false
+},
 "ls REF-01194 room-acoustic-performance": {
 "ref_id": "REF-01194",
 "slug": "room-acoustic-performance",
@@ -1037,6 +1046,15 @@
 "slug_status": "ACTIVE",
 "action": "inserted",
 "relevance_note": "A hall that keeps the German standard still disturbs speech understanding.",
+"dry_run": false
+},
+"ls REF-01195 deaf-acoustic-built-environment": {
+"ref_id": "REF-01195",
+"slug": "deaf-acoustic-built-environment",
+"local_ref_id": "DCIG-01",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Advice of people with cochlear implants for public offices.",
 "dry_run": false
 },
 "ls REF-01195 counter-intercom-communication-access": {
@@ -1067,15 +1085,44 @@
 "dry_run": false
 },
 "tiREF-01194": {
-"translation_id": 2865,
+"translation_id": 2870,
 "status": "translated",
 "supersedes": null,
 "dry_run": false
 },
 "tiREF-01195": {
-"translation_id": 2866,
+"translation_id": 2871,
 "status": "translated",
 "supersedes": null,
+"dry_run": false
+},
+"fwd": {
+"exec_id": 545,
+"slug": "accessible-circulation-geometry",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false
+},
+"f1": {
+"candidate_id": "710",
+"dry_run": false
+},
+"f2": {
+"candidate_id": "711",
+"dry_run": false
+},
+"f3": {
+"candidate_id": "712",
+"dry_run": false
+},
+"f4": {
+"candidate_id": "713",
+"dry_run": false
+},
+"f5": {
+"candidate_id": "714",
 "dry_run": false
 },
 "l1": {
@@ -1166,63 +1213,20 @@
 "gap_id": "GAP-952",
 "dry_run": false
 },
-"g5": {
+"g3": {
 "gap_id": "GAP-953",
 "dry_run": false
 },
-"ls REF-01194 deaf-acoustic-built-environment": {
-"ref_id": "REF-01194",
-"slug": "deaf-acoustic-built-environment",
-"local_ref_id": "DAGA-01",
-"slug_status": "ACTIVE",
-"action": "inserted",
-"relevance_note": "How echo in a hall worsens speech understanding with cochlear implants.",
-"dry_run": false
-},
-"ls REF-01195 deaf-acoustic-built-environment": {
-"ref_id": "REF-01195",
-"slug": "deaf-acoustic-built-environment",
-"local_ref_id": "DCIG-01",
-"slug_status": "ACTIVE",
-"action": "inserted",
-"relevance_note": "Advice of people with cochlear implants for public offices.",
-"dry_run": false
-},
-"fwd": {
-"exec_id": 545,
-"slug": "accessible-circulation-geometry",
-"forms": 0,
-"in_research_scope": true,
-"admitted": 0,
-"linked_artefacts": 1,
-"dry_run": false
-},
-"f1": {
-"candidate_id": "710",
-"dry_run": false
-},
-"f2": {
-"candidate_id": "711",
-"dry_run": false
-},
-"f3": {
-"candidate_id": "712",
-"dry_run": false
-},
-"f4": {
-"candidate_id": "713",
-"dry_run": false
-},
-"f5": {
-"candidate_id": "714",
-"dry_run": false
-},
-"g3": {
+"g4": {
 "gap_id": "GAP-954",
 "dry_run": false
 },
-"g4": {
+"g6": {
 "gap_id": "GAP-955",
+"dry_run": false
+},
+"g5": {
+"gap_id": "GAP-956",
 "dry_run": false
 }
 }

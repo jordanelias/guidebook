@@ -3,7 +3,7 @@ from lib import *
 from quotes import *
 from rows import AMR, DAR, DCR
 eid = lambda tag: (r.d.get(tag) or {}).get("extraction_id")
-r = Run("row_ids")
+r = Run("row_ids"); terms = json.load(open(W + "/term_ids.json"))
 SM, SC = "wheeled mobility device", "cochlear implants"
 G = { # identity, ICF, needs, reason when the group is read from the context
  "W": ("MOB", ["d465"], ["A-REACH"], "Concerns people who move in a wheelchair or on a scooter and need room to stand, pass and turn"),
@@ -11,15 +11,20 @@ G = { # identity, ICF, needs, reason when the group is read from the context
  "K": ("MOB", ["d465"], ["A-REACH"], "Concerns wheelchair users, whose knees and feet go under a surface"),
  "T": ("MOB", ["d530"], ["A-SELFCARE"], "Concerns wheelchair users who move over to a toilet"),
  "TR": ("MOB", ["d420"], ["A-REACH"], "Concerns people who move over from a wheelchair or scooter to a seat"),
- "TW": ("MOB", ["d410"], ["A-STABLE"], "Said of people who walk, among them those who walk with difficulty and find a high seat unsafe"),
+ "TW": ("MOB", ["d410"], ["A-STABLE"], "Said of people who walk in general, the vast majority of the population, as against wheelchair and scooter users"),
+ "VW": ("MOB", ["d465"], ["A-REACH"], None),
  "H": ("MOB", ["d440"], ["A-PRECISION"], "Concerns people with little strength or fine use of the hands"),
+ "DX": ("DEAF", ["b230"], ["A-NOSOUND"], "The limit of DIN 18041, quoted in a study of cochlear implant users; it was not tested on them"),
+ "DY": ("DEAF", ["b230"], ["A-NOSOUND"], "A remark of the authors in a study of cochlear implant users; only a distance of 5 m and echoes up to 500 ms were tested"),
+ **{k: ("LMB", ["d440"], ["A-PRECISION"], None) for k in ("LG0", "LG1", "LG2", "LG3")},
  "HL": ("LPA", ["d445"], ["A-SIZE"], None),
  "D": ("DEAF", ["b230"], ["A-NOSOUND"], "Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"),
 }
 SECOND = json.load(open(W + "/second_reader.json")) if os.path.exists(W + "/second_reader.json") else {}
 def warrant(ref, g, q):
-    if g == "TW": return "context", " ".join(q.split()[:8]), G[g][3]
+    if g in ("TW", "DX", "DY"): return "context", " ".join(q.split()[:8]), G[g][3]
     if g == "HL": return "named_in_text", "people of small stature", None
+    if g[:2] == "LG": return "named_in_text", {"0": "lack of finger dexterity, motor control or pinching capabilities", "1": "lack of finger dexterity, motor control or pinching capabilities", "2": "Individuals with limited finger dexterity and strength", "3": "people with limitations of grip"}[g[2]], None
     if ref == AM:
         return "study_participants", SM, None
     if ref == DA: return "study_participants", SC, None
@@ -30,8 +35,8 @@ def write(ref, pre, x):
     q0, page = find(ref, q, o.get("pg")); vals = val if isinstance(val, list) else [val]
     for i, v in enumerate(vals, 1):
         key = f"{pre}.{tag}" + (f".{i}" if len(vals) > 1 else ""); z = SECOND.get(key, {}); gs = (z.get("g") or grp).split()
-        num = isinstance(v, tuple); st = z.get("s") or setting + (f"; {v[3]}" if num and len(v) > 3 else "")
-        a = ["add-extraction", "--ref-id", ref, "--parameter-id" if sub[0] == "P" else "--provision-term-id", sub[1:] if sub[0] == "P" else "TERM-" + sub[1:],
+        num = isinstance(v, tuple); st = z.get("s") or setting + (f"; {v[3]}" if num and len(v) > 3 and v[3] else "")
+        a = ["add-extraction", "--ref-id", ref, "--parameter-id" if sub[0] == "P" else "--provision-term-id", sub[1:] if sub[0] == "P" else terms[sub[2:] + ".term"]["term_id"] if sub[:2] == "V:" else "TERM-" + sub[1:],
              "--claim-type", "qualitative" if not num else "range" if v[2] == "between" else "numerical", "--claimed-value", v[0] if num else v, "--claim-text", q0, "--setting", st, "--extraction-method", "full-read", "--figure-role", o.get("role", "claim"),
              "--measurement-paradigm", o.get("par", "stated_unmeasured"), "--device-class", o.get("dev", "mixed" if ref == AM else "not_device_scoped"), "--jurisdiction", "USA" if ref == AM else "DEU",
              "--source-section", f"{sec}, PDF p. {page}" + (f" (report p. {page - 4})" if ref == AM and page < 140 else f" (p. {page + 326})" if ref == DA else "")]
@@ -41,6 +46,7 @@ def write(ref, pre, x):
         if num: a += ["--claimed-unit", v[1]] + (["--comparator", v[2]] if v[2] else [])
         if num and len(v) > 4: a += ["--value-as-written", v[4]]
         if o.get("notes"): a += ["--notes", o["notes"]]
+        if key == "a.cu.4": a += ["--notes", "The caption of figure 4-1 writes 1414 mm for powered chairs."]
         idn, icf, nd, _ = G[gs[0]]; b, bt, br = warrant(ref, gs[0], q0)
         a += ["--identity", idn] + [w for c in icf for w in ("--icf", c)] + [w for c in nd for w in ("--needs", c)] + ["--lens-basis", b, "--lens-basis-text", bt] + (["--lens-basis-reason", br] if br else [])
         if o.get("harm"): a += ["--harm-finding", "--relation", "insufficient", "--to-label", o["harm"][0], "--to-kind", o["harm"][1], "--stated", o["harm"][2], "--quote", q0]

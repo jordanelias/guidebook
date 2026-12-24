@@ -1,0 +1,368 @@
+{
+ "checked": 36,
+ "faults": [
+  {
+   "id": 4185,
+   "key": "a.rob",
+   "field": "setting",
+   "problem": "The quote's percentages do not agree with the report's own figure 3-17 (PDF p. 75): at 1100-1200 mm it gives 24 percent of manual, 12 percent of powered wheelchair users and 31 percent of scooter users, so the text on p. 74 has put the groups in the wrong order. The setting also does not say how few managed the 610 mm, so the bare value reads as a workable depth, nor that people who could not do the reach task are left out.",
+   "correct": "reach to the side across an obstacle 610 mm deep, at about the 1170 mm above the floor that the American standard allows: most could not do it. The text says 31 percent of manual, 24 percent of powered wheelchair and 13 percent of scooter users could; the report's own figure 3-17 gives 24, 12 and 31 percent at 1100 to 1200 mm. Shares are of the 371 people, of 495, who could do the reach task at all"
+  },
+  {
+   "id": 4185,
+   "key": "a.rob",
+   "field": "where",
+   "problem": "The figure that contradicts the text is on the next page and is to be named.",
+   "correct": "3.3.15.3 and figure 3-17, PDF p. 74 to 75 (report p. 70 to 71)"
+  },
+  {
+   "id": 4122,
+   "key": "a.rsl",
+   "field": "setting",
+   "problem": "'needed for the service of a building' misreads the source: it says 'business services' and gives as example a recharging station for phones or wheelchairs. Building service controls are another thing.",
+   "correct": "lowest control within reach to the side; to be asked only of controls and devices that people need for the services of a business, such as a place to recharge a phone or a wheelchair"
+  },
+  {
+   "id": 4122,
+   "key": "a.rsl",
+   "field": "quote",
+   "problem": "The quote does not carry the limit that the setting states.",
+   "correct": "The lower limit of side reach should be increased to 700 mm (28 in.). We recommend that the lower limit only be applied to controls and devices that are needed for business services (e.g. recharging station for mobile phones or wheelchairs)."
+  },
+  {
+   "id": 216,
+   "key": "",
+   "field": "setting",
+   "problem": "The claim that 860 mm takes in the widest occupied devices is contradicted by the report's own tables: the widest of the 495 measured 1008 mm (figure 3-3, PDF p. 49; row 4104), and the widest in the door trials 932 mm (table 3-5, PDF p. 77). The setting passes this over.",
+   "correct": "clear opening of a doorway for wheelchair and scooter users; the report says it takes in the widest of its sample, but its own tables give widths up to 1008 mm (95 percent of the sample are no wider than 818 mm)"
+  },
+  {
+   "id": 218,
+   "key": "",
+   "field": "quote",
+   "problem": "The setting rests on the next sentence, which the quote leaves out.",
+   "correct": "The 5 lbf (22.2 N) maximum force could be retained for operating forces for opening doors. This limit was based on the limitations of door closer technology."
+  },
+  {
+   "id": 4108,
+   "key": "a.cfr",
+   "field": "setting",
+   "problem": "Leaves out that this is for reach tasks other than those where reaching is critical (row 4109), that the space is square, so that the one figure is both width and length, and that it serves both ways of approach.",
+   "correct": "side of a square floor space before a switch, socket or other thing to be reached, centred on it, for reaching to the front or to the side; not for places where reaching is critical to the task, such as a cash machine, which need more"
+  },
+  {
+   "id": 4109,
+   "key": "a.cfb",
+   "field": "quote",
+   "problem": "Leaves out the size asked for, which the next sentence gives.",
+   "correct": "Where reaching is critical for completing a task, e.g. an ATM machine, the universal clear floor space for reach (see accommodation model) should be provided and centered on the target. The size of the space should accommodate the 95th percentile of scooter users to accommodate the full range WhMD users."
+  },
+  {
+   "id": 4120,
+   "key": "a.rf",
+   "field": "setting",
+   "problem": "Does not say that the shares are only of the people who could do the reach task, a quarter of the sample being left out (PDF p. 70); 'beyond their feet' should be beyond feet or device.",
+   "correct": "lowest height for reach to the front with nothing in the way; at 600 to 700 mm 71 percent of manual, 52 percent of powered wheelchair users and 38 percent of scooter users still reached beyond their feet or device. The shares are of the 371 people (235 manual, 110 powered, 26 scooter) of the 495 who could do the reach task at all."
+  },
+  {
+   "id": 4121,
+   "key": "a.rs",
+   "field": "setting",
+   "problem": "Does not say whose shares: only people who could do the reach task were counted (PDF p. 72).",
+   "correct": "lowest to highest height for reach to the side with nothing in the way; over 90 percent of wheelchair users and over 80 percent of scooter users. The shares are of the 371 people (235 manual, 110 powered, 26 scooter) of the 495 who could do the reach task at all."
+  },
+  {
+   "id": 4123,
+   "key": "a.rsh",
+   "field": "setting",
+   "problem": "Does not say that the shares are only of people with a working reach; the report says so on the same page ('only a subset').",
+   "correct": "highest control within reach to the side with nothing in the way; reached by 99, 95 and 96 percent of manual wheelchair, powered wheelchair and scooter users, so the report would keep it. The shares are of the 371 people (235 manual, 110 powered, 26 scooter) of the 495 who could do the reach task at all."
+  },
+  {
+   "id": 4123,
+   "key": "a.rsh",
+   "field": "quote",
+   "problem": "Cut off in the middle of the sentence, and without the sentence that makes it the report's own claim.",
+   "correct": "The upper height limit in the current ADA-ABA standard for unobstructed side reach, 1220 mm (48 in.) will accommodate the 99th, 95th and 96th percentile of manual wheelchair, power chair and scooter users in our sample. Thus, there is no need to change that dimension."
+  },
+  {
+   "id": 4123,
+   "key": "a.rsh",
+   "field": "where",
+   "problem": "The sentence runs over to the next page.",
+   "correct": "4.3.6, PDF p. 104 to 105 (report p. 100 to 101)"
+  },
+  {
+   "id": 4124,
+   "key": "a.rlow",
+   "field": "setting",
+   "problem": "The report's figure 3-16 (PDF p. 73) gives 23 percent for scooter users, not 22, and the shares are only of people who could do the reach task.",
+   "correct": "reach to the side at 500 to 600 mm above the floor, a height the American standard allows; figure 3-16 of the report gives 23 percent, not 22, for scooter users. The shares are of the 371 people (235 manual, 110 powered, 26 scooter) of the 495 who could do the reach task at all."
+  },
+  {
+   "id": 4125,
+   "key": "a.robr",
+   "field": "role",
+   "problem": "The report infers this from its results ('The results suggest that'); it is in the results section and not among the recommendations of 4.3.6. The sentences of the same kind in rows 4120 and 4121 are filed as findings.",
+   "correct": "finding"
+  },
+  {
+   "id": 4125,
+   "key": "a.robr",
+   "field": "quote",
+   "problem": "Leaves out the opening that shows it to be an inference.",
+   "correct": "The results suggest that the recommended maximum depth of 610 mm (24 in.) obstruction would need to be reduced significantly in order to accommodate a majority of our study’s WhMD users."
+  },
+  {
+   "id": 4127,
+   "key": "a.rknee",
+   "field": "subject",
+   "problem": "Knee clearance is the space under a surface, not floor space before it. The passage asks for room beneath, deep enough for legs and front of the wheelchair; row 4117 files a statement of this kind under the depth.",
+   "correct": "knee and toe clearance depth"
+  },
+  {
+   "id": 4128,
+   "key": "a.rlift",
+   "field": "subject",
+   "problem": "The definition covers wardrobes, cupboards and rails in a home; the source speaks of any environment where things are lifted and states a height not to be passed.",
+   "correct": "reach height"
+  },
+  {
+   "id": 4128,
+   "key": "a.rlift",
+   "field": "setting",
+   "problem": "'shelves and cupboards' is not in the source sentence; it speaks of tasks in which objects are lifted.",
+   "correct": "highest place, in any building, from which a person has to lift things: no higher than a counter"
+  },
+  {
+   "id": 4129,
+   "key": "a.rstor",
+   "field": "subject",
+   "problem": "The definition is limited to a home; the source says 'building occupants', of any building, and what it asks for is that the units can be adjusted.",
+   "correct": "height-adjustable furniture"
+  },
+  {
+   "id": 4132,
+   "key": "a.fclo",
+   "field": "quote",
+   "problem": "'they' has nothing to refer to.",
+   "correct": "Their impact on passage through the door indicates that they must be set to the lowest operating force possible to insure that they accommodate the broadest population."
+  },
+  {
+   "id": 4133,
+   "key": "a.cla",
+   "field": "quote",
+   "problem": "'they' has nothing to refer to.",
+   "correct": "Closers are not necessarily bad for accessibility. In fact, they reduce the difficulty of the most difficult maneuvering tasks, i.e. closing maneuver and closing tasks."
+  },
+  {
+   "id": 4134,
+   "key": "a.gprec",
+   "field": "groups",
+   "problem": "The passage names people without finger dexterity, motor control or pinch strength; none of them is recorded.",
+   "correct": "add LMB (named_in_text): lack of finger dexterity, motor control or pinching capabilities"
+  },
+  {
+   "id": 4136,
+   "key": "a.glat",
+   "field": "groups",
+   "problem": "The passage names 'Individuals with limited finger dexterity and strength' (PDF p. 112); they are not recorded.",
+   "correct": "add LMB (named_in_text): individuals with limited finger dexterity and strength"
+  },
+  {
+   "id": 4138,
+   "key": "a.gone",
+   "field": "groups",
+   "problem": "The one-hand requirement is explained on PDF p. 112 by 'people with limitations of grip'; they are not recorded.",
+   "correct": "add LMB (named_in_text): people with limitations of grip"
+  },
+  {
+   "id": 4138,
+   "key": "a.gone",
+   "field": "setting",
+   "problem": "With 'controls' alone the value can be read as a wish that people use only one hand.",
+   "correct": "controls and hardware: they are to be workable with one hand alone, as the American standard already asks"
+  },
+  {
+   "id": 4141,
+   "key": "a.daut",
+   "field": "setting",
+   "problem": "'public' is not in the source.",
+   "correct": "main entrances of buildings"
+  },
+  {
+   "id": 4186,
+   "key": "a.fpih",
+   "field": "setting",
+   "problem": "The shares are only of those who could do a power grip; 77 to 100 percent of each group could (PDF p. 67).",
+   "correct": "controls worked with a pinch grip, where the American standard allows 5 lbf (22 N); shares of the wheelchair and scooter users who could close their hand in a power grip at all"
+  },
+  {
+   "id": 4186,
+   "key": "a.fpih",
+   "field": "quote",
+   "problem": "Cuts off the opening words that say whose shares these are.",
+   "correct": "For the WhMD users who were able to perform a power grip in this study, approximately 25% of the WhMD users could not exert a maximum lateral pinch force that exceeded 5 lbf. About 25% of male WhMD users and 50% of female WhMD users could not exert a thumb-forefinger grip that exceeded 5 lbf."
+  },
+  {
+   "id": 4188,
+   "key": "a.dw",
+   "field": "setting",
+   "problem": "Nothing says that 815 mm is what the American standard asks for and that the report finds it too narrow; the bare row reads as an endorsement.",
+   "correct": "clear opening of a doorway that the American standard asks for; the report says a wider one would be easier to use"
+  },
+  {
+   "id": 4190,
+   "key": "a.dlath",
+   "field": "setting",
+   "problem": "Does not say which door, which side or what was found. Table 2-3 (PDF p. 29) gives the 76 mm (3 in.) for the push side only; on the pull side this door had 800 mm, more than the 406 mm of the door it is compared with.",
+   "correct": "beside the latch on the push side of a tested door of 825 mm clear opening without a closer. Shutting it behind oneself took least effort in 37 percent of trials when pushing and 13 percent when pulling, against 42 and 23 percent at a door of 1040 mm (table 3-6 f); the report lays this to the small clearance, though its table 2-3 gives 800 mm on the pull side of the first door and 406 mm on that of the second"
+  }
+ ],
+ "missing": [
+  {
+   "clause": "4.3.7, figure 4-9",
+   "page": 109,
+   "quote": "The accompanying table provides dimensions values for clear floor area to accommodate 95% of manual chair (n=276), power chair (n=189), and scooter (n=30) users",
+   "what": "movement space, finding, >=, the size behind row 4109: T-shaped floor space centred on the thing to be reached, for left and right hand and for front and side approach; along the wall 2369 mm wide (2C) to a depth of 837 mm (A), then 1278 mm wide (2D) to a depth of 1435 mm (B). 95th percentiles; largest over the devices (2D is from powered chairs, scooters have 1269 mm). Manual 2106, 780, 1229, 1362; powered 2126, 827, 1278, 1414; scooter 2369, 837, 1269, 1435 mm. Read from the rendered table."
+  },
+  {
+   "clause": "4.3.7",
+   "page": 110,
+   "quote": "This means that the clear floor space would be offset, from the target, a distance of 175 mm (7 in.) to the right for a right-handed approach and 175 mm (7 in.) to the left for a left-handed approach.",
+   "what": "movement space (place of the floor space relative to the thing to be reached), 175 mm, claim, no comparator: approach to the front, where only room for one hand is given; the thing to be reached is 175 mm in from the side edge of the floor space"
+  },
+  {
+   "clause": "4.3.7",
+   "page": 110,
+   "quote": "Offsetting the anterior most edge of the space by 1193 mm (45 in.) from the target will accommodate the 95th percentile of scooter users and, thus, provide sufficient room for everyone else to optimize their reach.",
+   "what": "movement space (place of the floor space relative to the thing to be reached), 1193 mm, claim: approach from the side; front edge of the floor space lies this far past the thing to be reached. Note: 45 in. is 1143 mm, so the two units disagree"
+  },
+  {
+   "clause": "4.3.8",
+   "page": 112,
+   "quote": "Adequate clear floor space should be provided to access controls and switches from either the left or the right",
+   "what": "room to come close in a wheelchair, text value, claim: controls and switches"
+  },
+  {
+   "clause": "4.3.8",
+   "page": 111,
+   "quote": "This can be achieved by designs that allow operation using alternate grip configurations such as a flat hand, fist or a more convenient power grip or hook grip.",
+   "what": "operable control, text value, claim: controls, handles and hardware workable with a flat hand, a fist or the whole hand. Groups MOB and LMB"
+  },
+  {
+   "clause": "4.3.8",
+   "page": 113,
+   "quote": "Not allowing such grips at all may create usability problems for even more building users than it helps.",
+   "what": "operable control, text value, claim: controls worked with a pinch grip are not to be forbidden outright, but another way of working them is to be given (bullet 'alternative gripping options without precluding pinch grips')"
+  },
+  {
+   "clause": "4.3.8",
+   "page": 112,
+   "quote": "a sizeable proportion of WhMD users (approx. 12% in our sample) have very limited or no grasping ability",
+   "what": "operating force or operable control, finding: about 12 percent of the wheelchair and scooter users; the 22 N limit of rows 218 and 4131 does not serve them (PDF p. 113: 'this still does not address the needs of many WhMD users having very limited or no grasping ability')"
+  },
+  {
+   "clause": "4.3.8",
+   "page": 112,
+   "quote": "many drawers or cabinets require tight pinching to open but adding a more ergonomically designed handle and rollers to the bottom of the drawer allows it to open with ease",
+   "what": "operable control, text value, claim: drawers and cupboards, a handle that needs no pinch and rollers under the drawer"
+  },
+  {
+   "clause": "4.3.6",
+   "page": 105,
+   "quote": "Devices like sliding shelves that reduce the length of reach tasks are another beneficial strategy.",
+   "what": "reach depth, text value, claim: shelves and cupboards that slide out; now only in the quote of row 4129, not in its value"
+  },
+  {
+   "clause": "4.3.6",
+   "page": 105,
+   "quote": "For long term use in work sites, power strips should be used to provide access to outlets.",
+   "what": "raised socket outlet, text value, claim: workplaces used for a long time, sockets brought within reach by a power strip"
+  },
+  {
+   "clause": "4.3.6",
+   "page": 105,
+   "quote": "a large percentage of the sub-sample of individuals who had functional reach could not safely reach to the lower limit of 380 mm (15 in.)",
+   "what": "reach height, 380 mm, finding, no comparator: lowest height the American standard allows for reach to the side; figure 3-16 (PDF p. 73) shows none of the three groups reaching at 300 to 400 mm and 9, 4 and 4 percent at 400 to 500 mm"
+  },
+  {
+   "clause": "3.3.15.1",
+   "page": 70,
+   "quote": "only 78% of the manual chair users, 55% of the power chair users and 48% of the scooter users could reach beyond their mobility device or foot for at least one point between 600 mm (23.6 in.) and 1100 mm (43.3 in.) from the floor",
+   "what": "reach height, 600 to 1100 mm, finding, between: reach to the front with nothing in the way, the best band of heights, among the 371 of 495 who could do the reach task. Figure 3-15 gives scooter users 50 percent at 900 to 1000 mm"
+  },
+  {
+   "clause": "3.3.15.1",
+   "page": 70,
+   "quote": "Only 32% of our study’s manual wheelchair users, 22% of power chair users and 8% of the scooter users could complete forward reaches beyond the mobility device or foot at heights of 500-600 mm (19.7-23.6 in.).",
+   "what": "reach height, text value, finding: reach to the front at 500 to 600 mm above the floor, a height the American standard allows; the counterpart of row 4124; same 371 people"
+  },
+  {
+   "clause": "4.3.6",
+   "page": 104,
+   "quote": "we found that 20-25% of all three WhMD users could not reach to the same heights as to the no-weight condition",
+   "what": "reach height, text value, finding: lifting more than 56 g instead of an empty cylinder; warrants row 4128 and different limits for storage"
+  },
+  {
+   "clause": "4.3.9",
+   "page": 114,
+   "quote": "a 90 cm door is slightly smaller than a 91 cm door but is standard elsewhere in the world and would accommodate our entire sample",
+   "what": "door width, 90 cm, claim, >=: width of the door leaf, not the clear opening; the report's widest occupied device is 1008 mm (figure 3-3), so 'entire sample' does not agree with its table"
+  },
+  {
+   "clause": "4.3.9",
+   "page": 114,
+   "quote": "The lack of differences between the findings for the passage task on the pull sides of Doors 1, 800 mm (31.5 in.) latch clearance, and Door 2, 406 mm (16 in.) latch clearance",
+   "what": "handle-side door clearance, 406 mm, finding, no comparator: pull side of a door without closer, 1040 mm wide; going through was no harder than at a door with 800 mm; the ground for row 4140"
+  },
+  {
+   "clause": "3.3.16",
+   "page": 78,
+   "quote": "Forty percent of the pulling trials were rated at “maximal effort” or “impossible” for door 3, as compared to 13% for door 1and 27% for door 2.",
+   "what": "door closer, text value, finding: opening by pulling a door with a closer (31 to 36 N), against two doors without; row 4187 holds only the pushing trials"
+  },
+  {
+   "clause": "3.3.16",
+   "page": 78,
+   "quote": "The presence of the closer requires the user to continue to apply pressure to the door while passing through the opening.",
+   "what": "door closer, text value, finding: going through a door that has a closer"
+  },
+  {
+   "clause": "3.3.16",
+   "page": 78,
+   "quote": "door 3 had a 6 mm (1/4 in.) threshold, and was the narrowest of the three doors (755 mm or 29.75 in.)",
+   "what": "threshold height, 6 mm, finding, no comparator: one of three causes the report names (closer, threshold, narrow opening) why going through was hardest at this door: 44 percent of pushing trials at maximal effort or impossible, against 11 percent (3 mm threshold) and 6 percent (none)"
+  },
+  {
+   "clause": "3.3.16, table 3-6 e",
+   "page": 78,
+   "quote": "“Closing Maneuver” was rated at “maximal effort” or “impossible” for 36%, 26% and 100% of the pushing trials and 57%, 42%, and 100% of the pulling trials for doors 1, 2 and 3, respectively (Table 3-6 e).",
+   "what": "device to close a door behind oneself, text value, finding: coming round to shut a door without a closer (doors 1 and 2). Leave out the 100 percent for door 3 or give its warning: with the unseen trials counted as easy it is 19 percent pushing and 4 percent pulling (PDF p. 79)"
+  },
+  {
+   "clause": "4.3.9",
+   "page": 114,
+   "quote": "the closing maneuver is the most difficult aspect of door use for wheelchair users",
+   "what": "device to close a door behind oneself, text value, finding: hinged doors"
+  },
+  {
+   "clause": "4.3.9",
+   "page": 115,
+   "quote": "with proper placement of an activator to open the door, it eliminates the need for a latch side clearance",
+   "what": "power-operated door, text value, claim: automatic doors, the control that opens them well placed"
+  },
+  {
+   "clause": "4.3.9",
+   "page": 115,
+   "quote": "This would increase usability for more than 10% of the wheelchair users in our sample and have multiple benefits for all building users:",
+   "what": "power-operated door, text value, finding: at least one automatic door at main entrances; the ground for row 4141"
+  },
+  {
+   "clause": "4.1",
+   "page": 85,
+   "quote": "providing side access as well as front access or at least one fully accessible unit in a building or department",
+   "what": "room to come close in a wheelchair, text value, claim, offered as an option: counters, drinking fountains and the like, for people whose knees need more height than the clearance gives"
+  }
+ ]
+}
