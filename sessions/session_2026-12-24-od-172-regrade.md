@@ -65,8 +65,8 @@ the others is a commissioned report, whatever its empty journal column says. One
 rendered value does. None was computed or stored in this session.
 
 **Future determinations would differ in 8 cells.** The engine was run on throwaway copies, with the rows of `main` and with this branch's, for each of the 21 single lens codes and parameters under which REF-01133 holds a
-figure (`engine_compare.py` and `engine_ref01133_only.tsv` in the folder above). In all 8 the answer goes from provisional, with the warning triangle, to pending, so it would not be rendered (owner, 2026-12-15): the raised edge
-of a ramp or platform (parameter 36, three cells), the gap between platform and vehicle (parameter 49, four) and path slope for maintaining a position (d415; parameter 66, one, which loses its 12
+figure (`engine_compare.py` and `engine_ref01133_only.tsv` in the folder above). In all 8 the answer goes from provisional, with the warning triangle, to pending, so it would not be rendered (owner, 2026-12-15): the height of edge
+protection (parameter 36, three cells), the height of a kerb or raised edge (parameter 49, four) and path slope for maintaining a position (d415; parameter 66, one, which loses its 12
 percent). The other 13 keep their answer. With a placeholder direction supplied where none is recorded, the same 8 differ and no others. Cells combining lenses were not tried.
 
 `engine_before_after.tsv` and `engine_with_direction_supplied.py` are the earlier comparison, with both sources grey, which the critic read. It reached 155 of 175 cells, nearly all through REF-01126. **It no longer describes this branch.**
