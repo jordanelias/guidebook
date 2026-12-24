@@ -1,0 +1,210 @@
+[
+ {
+  "translation_id": 1758,
+  "extraction_id": 1808,
+  "ref": "REF-01156",
+  "original": "Snusirkel med diameter minst 1,6 m foran toalett og vask.",
+  "english": "A turning circle at least 1.6 m in diameter in front of the toilet and the washbasin.",
+  "setting": "toilet and bathroom in a building for the public or a workplace: in front of the toilet and the washbasin; room for a manual and a powered wheelchair. The building rule quoted on page 2 has 1.5 m (extraction 1797)"
+ },
+ {
+  "translation_id": 1759,
+  "extraction_id": 1809,
+  "ref": "REF-01156",
+  "original": "Avstand fra vegg til forkant toalett 0,85 m.",
+  "english": "Distance from the wall to the front edge of the toilet 0.85 m.",
+  "setting": "toilet and bathroom in a building for the public or a workplace. The building rule quoted on page 2 has at least 0.7 m (extraction 1800)"
+ },
+ {
+  "translation_id": 1760,
+  "extraction_id": 1810,
+  "ref": "REF-01156",
+  "original": "Dusjsonen må være minst 1,5x1,8 m (bxd) og sklisikker.",
+  "english": "The shower zone must be at least 1.5 x 1.8 m (width x depth) and slip-resistant.",
+  "setting": "toilet and bathroom in a building for the public or a workplace: depth of the shower zone. The building rule quoted on page 2 has 1.6 x 1.3 m, so the booklet asks for more on one side and for less on the other (extractions 1802 and 1803)"
+ },
+ {
+  "translation_id": 1761,
+  "extraction_id": 1811,
+  "ref": "REF-01037",
+  "original": "un lavabo accessible présentant un vide en partie inférieure d'au moins 0,30 m de profondeur, 0,60 m de largeur et 0,70 m de hauteur permettant le passage des pieds et des genoux d'une personne en fauteuil roulant",
+  "english": "an accessible washbasin with a clear space beneath it at least 0.30 m deep, 0.60 m wide and 0.70 m high, letting the feet and knees of a person in a wheelchair pass",
+  "setting": "washbasin in the bathroom of an adapted room for sleeping, in a new building open to the public; depth of the space beneath. The rule gives the same for the washbasin of a toilet and for tables and counters"
+ },
+ {
+  "translation_id": 1762,
+  "extraction_id": 1812,
+  "ref": "REF-01037",
+  "original": "un lavabo accessible présentant un vide en partie inférieure d'au moins 0,30 m de profondeur, 0,60 m de largeur et 0,70 m de hauteur permettant le passage des pieds et des genoux d'une personne en fauteuil roulant",
+  "english": "an accessible washbasin with a clear space beneath it at least 0.30 m deep, 0.60 m wide and 0.70 m high, letting the feet and knees of a person in a wheelchair pass",
+  "setting": "washbasin in the bathroom of an adapted room for sleeping, in a new building open to the public; width of the space beneath. The rule gives the same for the washbasin of a toilet and for tables and counters"
+ },
+ {
+  "translation_id": 1763,
+  "extraction_id": 1813,
+  "ref": "REF-01037",
+  "original": "un lavabo accessible présentant un vide en partie inférieure d'au moins 0,30 m de profondeur, 0,60 m de largeur et 0,70 m de hauteur permettant le passage des pieds et des genoux d'une personne en fauteuil roulant",
+  "english": "an accessible washbasin with a clear space beneath it at least 0.30 m deep, 0.60 m wide and 0.70 m high, letting the feet and knees of a person in a wheelchair pass",
+  "setting": "washbasin in the bathroom of an adapted room for sleeping, in a new building open to the public; height of the space beneath. The rule gives the same for the washbasin of a toilet and for tables and counters"
+ },
+ {
+  "translation_id": 1764,
+  "extraction_id": 1814,
+  "ref": "REF-01147",
+  "original": "recommandations concernant les niches d’accueil : qu’elles fassent 50 cm de profondeur et 80 cm de largeur, là où la réglementation ne demande que 30 cm et 60 cm",
+  "english": "recommendations concerning the recesses [niches d’accueil; the page does not say under what]: that they be 50 cm deep and 80 cm wide, where the regulation asks for only 30 cm and 60 cm",
+  "setting": "clear space for feet and knees, by the figures that the memento sets against the rule; it stands under the heading on toilet rooms and does not say under what fitting; what the memento says of the rule"
+ },
+ {
+  "translation_id": 1765,
+  "extraction_id": 1815,
+  "ref": "REF-01147",
+  "original": "recommandations concernant les niches d’accueil : qu’elles fassent 50 cm de profondeur et 80 cm de largeur, là où la réglementation ne demande que 30 cm et 60 cm",
+  "english": "recommendations concerning the recesses [niches d’accueil; the page does not say under what]: that they be 50 cm deep and 80 cm wide, where the regulation asks for only 30 cm and 60 cm",
+  "setting": "clear space for feet and knees, by the figures that the memento sets against the rule; it stands under the heading on toilet rooms and does not say under what fitting; what the memento says of the rule"
+ },
+ {
+  "translation_id": 1766,
+  "extraction_id": 1816,
+  "ref": "REF-01060",
+  "original": "L’exposition prolongée au bruit, même si elle est régulière et de faible intensité, peut aggraver les problèmes de santé mentale.",
+  "english": "Prolonged exposure to noise, even if it is steady and of low intensity, can make mental health problems worse.",
+  "setting": "built environment; the report gives no level and no duration"
+ },
+ {
+  "translation_id": 1767,
+  "extraction_id": 1817,
+  "ref": "REF-01155",
+  "original": "Det beste øret bør være plassert mot lydkilden.",
+  "english": "The better ear should be placed towards the source of the sound.",
+  "setting": "inside a room"
+ },
+ {
+  "translation_id": 1768,
+  "extraction_id": 1818,
+  "ref": "REF-01156",
+  "original": "Ustabil dusjkrakk med liten sitteflate.",
+  "english": "An unsteady shower stool with a small seat.",
+  "setting": "combined toilet and bathroom, for example in a hotel"
+ },
+ {
+  "translation_id": 1769,
+  "extraction_id": 1819,
+  "ref": "REF-01156",
+  "original": "Det må være fri plass under vasken for å komme inntil i sittende stilling.",
+  "english": "There must be clear space under the washbasin so that one can come right up to it when seated.",
+  "setting": "toilet and bathroom in a building for the public or a workplace: washbasin"
+ },
+ {
+  "translation_id": 1770,
+  "extraction_id": 1820,
+  "ref": "REF-01156",
+  "original": "Vannlås trukket mot bakvegg slik at det er plass til bena.",
+  "english": "The trap is drawn back to the wall behind, so that there is room for the legs.",
+  "setting": "washbasin, shown as a good solution"
+ },
+ {
+  "translation_id": 1771,
+  "extraction_id": 1821,
+  "ref": "REF-01156",
+  "original": "Adkomsten er vanskelig hvis sargen hindrer plass til bena i sittende stilling.",
+  "english": "Access is difficult if the apron under the top takes the room for the legs when one is seated.",
+  "setting": "washbasin built into a worktop"
+ },
+ {
+  "translation_id": 1772,
+  "extraction_id": 1822,
+  "ref": "REF-01156",
+  "original": "Plass på begge sider til å åpne/lukke fra rullestol.",
+  "english": "Space on both sides for opening and closing it from a wheelchair.",
+  "setting": "toilet and bathroom in a building for the public or a workplace: on both sides of the door"
+ },
+ {
+  "translation_id": 1773,
+  "extraction_id": 1823,
+  "ref": "REF-01156",
+  "original": "I etasjer som har bad og toalett skal 1/10 og minst ett av disse være universelt utformet",
+  "english": "On storeys that have a bathroom and toilet, 1/10 and at least one of these must be of universal design",
+  "setting": "toilet and bathroom in a building for the public or a workplace; the building rules as the booklet quotes them in 2012: how many on a storey"
+ },
+ {
+  "translation_id": 1774,
+  "extraction_id": 1824,
+  "ref": "REF-01156",
+  "original": "På steder med kun ett toalett må dette være universelt utformet.",
+  "english": "In places with only one toilet, it must be of universal design.",
+  "setting": "toilet and bathroom in a building for the public or a workplace; the building rules as the booklet quotes them in 2012: a place with a single toilet"
+ },
+ {
+  "translation_id": 1775,
+  "extraction_id": 1825,
+  "ref": "REF-01156",
+  "original": "Håndstøtte på begge sider av toalettet.",
+  "english": "A hand support on both sides of the toilet.",
+  "setting": "toilet and bathroom in a building for the public or a workplace; the building rules as the booklet quotes them in 2012: beside the toilet; no height or distance is given"
+ },
+ {
+  "translation_id": 1776,
+  "extraction_id": 1826,
+  "ref": "REF-01156",
+  "original": "Røropplegg inntil vegg slik at fri plass under vasken.",
+  "english": "Pipes close to the wall, so that there is clear space under the washbasin.",
+  "setting": "toilet and bathroom in a building for the public or a workplace; the building rules as the booklet quotes them in 2012: washbasin"
+ },
+ {
+  "translation_id": 1777,
+  "extraction_id": 1827,
+  "ref": "REF-01156",
+  "original": "Såpedispenser, håndtørker og speil må kunne betjenes fra både sittende og stående stilling.",
+  "english": "It must be possible to use the soap dispenser, hand dryer and mirror from both a sitting and a standing position.",
+  "setting": "toilet and bathroom in a building for the public or a workplace; the building rules as the booklet quotes them in 2012: soap dispenser, hand dryer and mirror"
+ },
+ {
+  "translation_id": 1778,
+  "extraction_id": 1828,
+  "ref": "REF-01156",
+  "original": "Fargekontrast på gulv og vegg. Utstyr skal ha fargekontrast til gulv/vegg.",
+  "english": "Contrast of colour on floor and wall. Fittings must have a contrast of colour with the floor/wall.",
+  "setting": "toilet and bathroom in a building for the public or a workplace; the building rules as the booklet quotes them in 2012: floor, wall and fittings; no figure is given"
+ },
+ {
+  "translation_id": 1779,
+  "extraction_id": 1829,
+  "ref": "REF-01156",
+  "original": "Kunne vært bedre: Kontrast mellom utstyr og vegg. Sterkere kontrast mellom gulv og vegg. Speil helt ned til vask.",
+  "english": "Could have been better: contrast between the fittings and the wall. Stronger contrast between floor and wall. A mirror right down to the washbasin.",
+  "setting": "toilet photographed as a good solution: what the booklet itself says could have been better"
+ },
+ {
+  "translation_id": 1780,
+  "extraction_id": 1830,
+  "ref": "REF-01156",
+  "original": "Kunne vært bedre: Kontrast mellom utstyr og vegg. Sterkere kontrast mellom gulv og vegg. Speil helt ned til vask.",
+  "english": "Could have been better: contrast between the fittings and the wall. Stronger contrast between floor and wall. A mirror right down to the washbasin.",
+  "setting": "toilet photographed as a good solution: what the booklet itself says could have been better"
+ },
+ {
+  "translation_id": 1781,
+  "extraction_id": 1645,
+  "ref": "REF-01155",
+  "original": "En scene når møteansvarlige/ foredragsholdere skal snakke må være tilgjengelig.",
+  "english": "A stage must be available [or: accessible; the Norwegian word can mean either] when those who lead the meeting or give a talk are to speak.",
+  "setting": "meeting or lecture"
+ },
+ {
+  "translation_id": 1782,
+  "extraction_id": 1764,
+  "ref": "REF-01156",
+  "original": "Dersom toalettet kombineres med stellerom, må flere rom være universelt utformet for å unngå kø.",
+  "english": "If the toilet is combined with a changing room, several rooms must be of universal design, to avoid a queue.",
+  "setting": "accessible toilet that is also a changing room ('stellerom'); the next sentence of the booklet speaks of a changing bench for adults"
+ },
+ {
+  "translation_id": 1783,
+  "extraction_id": 1780,
+  "ref": "REF-01156",
+  "original": "Kombinert toalett, stellerom og lager hindrer tilgang til vask og til begge sider av toalettet med rullestol.",
+  "english": "A combined toilet, changing room and store hinders access with a wheelchair to the washbasin and to both sides of the toilet.",
+  "setting": "large toilet used as a store and as a changing room"
+ }
+]

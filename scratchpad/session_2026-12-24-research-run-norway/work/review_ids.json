@@ -566,5 +566,147 @@
 "translation_id": 1757,
 "status": "reviewed",
 "dry_run": false
+},
+"new1782": {
+"translation_id": 1784,
+"status": "translated",
+"supersedes": 1782,
+"dry_run": false
+},
+"new1783": {
+"translation_id": 1785,
+"status": "translated",
+"supersedes": 1783,
+"dry_run": false
+},
+"rv1758": {
+"translation_id": 1758,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1759": {
+"translation_id": 1759,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1760": {
+"translation_id": 1760,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1761": {
+"translation_id": 1761,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1762": {
+"translation_id": 1762,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1763": {
+"translation_id": 1763,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1764": {
+"translation_id": 1764,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1765": {
+"translation_id": 1765,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1766": {
+"translation_id": 1766,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1767": {
+"translation_id": 1767,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1768": {
+"translation_id": 1768,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1769": {
+"translation_id": 1769,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1770": {
+"translation_id": 1770,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1771": {
+"translation_id": 1771,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1772": {
+"translation_id": 1772,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1773": {
+"translation_id": 1773,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1774": {
+"translation_id": 1774,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1775": {
+"translation_id": 1775,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1776": {
+"translation_id": 1776,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1777": {
+"translation_id": 1777,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1778": {
+"translation_id": 1778,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1779": {
+"translation_id": 1779,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1780": {
+"translation_id": 1780,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1781": {
+"translation_id": 1781,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1784": {
+"translation_id": 1784,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1785": {
+"translation_id": 1785,
+"status": "reviewed",
+"dry_run": false
 }
 }

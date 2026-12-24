@@ -1,0 +1,66 @@
+{
+ "604": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The 0.85 m, 0.48 to 0.50 m and 0.8 m also stand in SINTEF Byggforsk 879.201 or NS 11001-1:2009, as ruling 41/2012 quotes them, and the booklet says that its requirements agree in the main with the standard. Rows 1809 (for 1724), 1725 and 1726 now have no root and name that document as what they repeat, so they do not count as a voice of their own. The documents are not held; GAP-828 says so and lists which other figures may stand in them. Row 1807 was withdrawn already. CON-0028 is filed anew."
+ },
+ "605": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted, each figure checked in the saved texts. 1588 and 1594 have the rule of 2017 (REF-01037) as their root, 1589 and 1480 the state's guide of 2019 (REF-01030). The 0.30, 0.60 and 0.70 m for feet and knees are now rows of REF-01037 (1811 to 1813), and the rows on what the memento finds too little point at them (1814, 1815). GAP-803 lists what is still the group's own."
+ },
+ "606": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The candidate, its list and the admission now stand on search 461, whose written answer names the booklet and its address; the edge on search 462 is withdrawn."
+ },
+ "608": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted as to the order; it did no harm. The six copies in /tmp/w that the log also holds, of the four leads and the two admitted sources, were compared with the logged files: they are the same bytes, so what was read is what was logged. Two things are in no line of the manifest and their notes now say so: the association of the deaf's web page (reading 190; its text is in the transcript and does say the same but for a few words) and the municipal leaflet of candidate 515."
+ },
+ "609": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The contents come from the search tool's written answers, read again in the transcript, and agree with the notes. Nine search notes, eight candidate notes, GAP-826 and GAP-827 now say so."
+ },
+ "610": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted but for 1748. 1642 has a term of its own (1817), 1791 likewise (1818), the three washbasin rows stand under the clear space for feet and knees (1819 to 1821), 1750 under movement space (1822). 1748 stays: the project files the outward swing alone under that term already (829); the term's scope note now says that a row can state one of the two."
+ },
+ "611": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The six forms are BROADER, and seven more were retyped. Fourteen definitions were reworded, most to take out reasons or details that the sources do not give; TERM-315 now covers any room; the word 'raised' in TERM-304, which no verb can take out of a name, is explained in the scope note."
+ },
+ "612": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. Six rows for the rest of the regulation's text (1823 to 1828), two for the booklet's own criticism of its photograph (1829, 1830), the location of homes and the switch heights in REF-01105 (1832, 1835). The statement of page 3 and the remaining drawing figures are in GAP-828, and the note of reading 189 says so."
+ },
+ "613": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted, and all three edges were wrong, not one: 'exceeds' says that the rule's figure is more than needed. Rows 1722, 1724 and 1735 are written again without it (1808 to 1810). Seven rows name the work they repeat, and edges 198 and 218 point at an earlier work."
+ },
+ "614": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted, and not filed anew: the rule gives the space in front of a door the width of the corridor, so the conclusion that the corridor has to widen does not hold."
+ },
+ "616": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted in part. The ISBN is entered from page 8. Positions run separately for authors and contributors, so nothing collides, and the writer of the text is rightly a contributor where the association is the author. Photographer and designer are not needed."
+ },
+ "619": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted in part. Nine rows have the mobility identity or, for 1691, tall people beside BLIND, on the source's words or with a reason. The BLIND links stay: all six people interviewed are blind or partially sighted. The 26 reasons on the regulation's rows now give the regulation's own purpose."
+ },
+ "621": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The links to needs and functions of 1638 and 1630 are withdrawn, and those of 1637 for the same reason; the definition of TERM-299 no longer gives a reason."
+ },
+ "623": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. Rows 1831 (hilltop, snow), 1833 (changes opposed by the housing association) and 1834 (walking into a wall) carry the mark and an edge; so does 1816, written again for 1620."
+ },
+ "625": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. TERM-286 no longer says that the rails fold; the settings of 1631, 1764 and 1780 and the English of 1764 and 1780 no longer say more than the booklet."
+ },
+ "626": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. Row 1590 has '=', and 1620 is written again with the harm mark. The count in the run 5 report should read 59 and not 58; that report is a closed record and was left."
+ }
+}

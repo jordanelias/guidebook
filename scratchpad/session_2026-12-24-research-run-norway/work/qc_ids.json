@@ -1,0 +1,2470 @@
+{
+"links turn16": [
+[
+"context",
+"Snusirkel med diameter minst 1,6 m foran toalett og vask.",
+"The booklet says that its details rest on the experience of members who use manual and powered wheelchairs, and that the wheelchair sets the space and the heights of controls",
+[
+[
+"--identity",
+"MOB"
+],
+[
+"--icf",
+"d465"
+],
+[
+"--needs",
+"A-REACH"
+]
+]
+]
+],
+"ret turn16": {
+"extraction_id": 1722,
+"retired": true,
+"retired_at": "2026-12-24 12:30",
+"dry_run": false
+},
+"turn16": {
+"extraction_id": 1808,
+"ref_id": "REF-01156",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5741,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5742,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5743,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1.6",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"turn16.tr": {
+"translation_id": 1758,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"links proj85": [
+[
+"context",
+"Avstand fra vegg til forkant toalett 0,85 m.",
+"The booklet says that its details rest on the experience of members who use manual and powered wheelchairs, and that the wheelchair sets the space and the heights of controls",
+[
+[
+"--identity",
+"MOB"
+],
+[
+"--icf",
+"d420"
+],
+[
+"--needs",
+"A-SELFCARE"
+]
+]
+]
+],
+"ret proj85": {
+"extraction_id": 1724,
+"retired": true,
+"retired_at": "2026-12-24 12:30",
+"dry_run": false
+},
+"proj85": {
+"extraction_id": 1809,
+"ref_id": "REF-01156",
+"parameter_id": 55,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5744,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5745,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5746,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "0.85",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"proj85.tr": {
+"translation_id": 1759,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"links shower18": [
+[
+"context",
+"Dusjsonen må være minst 1,5x1,8 m (bxd) og sklisikker.",
+"The booklet says that its details rest on the experience of members who use manual and powered wheelchairs, and that the wheelchair sets the space and the heights of controls",
+[
+[
+"--identity",
+"MOB"
+],
+[
+"--icf",
+"d510"
+],
+[
+"--icf",
+"d420"
+],
+[
+"--needs",
+"A-SELFCARE"
+]
+]
+]
+],
+"ret shower18": {
+"extraction_id": 1735,
+"retired": true,
+"retired_at": "2026-12-24 12:30",
+"dry_run": false
+},
+"shower18": {
+"extraction_id": 1810,
+"ref_id": "REF-01156",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5747,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5748,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 5749,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5750,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1.8",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"shower18.tr": {
+"translation_id": 1760,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"root1725": {
+"extraction_id": 1725,
+"field": "root_type",
+"old": "committee_assertion",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"root1726": {
+"extraction_id": 1726,
+"field": "root_type",
+"old": "committee_assertion",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"root1588": {
+"extraction_id": 1588,
+"field": "root_ref_id",
+"old": "REF-01147",
+"new": "REF-01037",
+"changed": true,
+"dry_run": false
+},
+"root1589": {
+"extraction_id": 1589,
+"field": "root_ref_id",
+"old": "REF-01147",
+"new": "REF-01030",
+"changed": true,
+"dry_run": false
+},
+"root1480": {
+"extraction_id": 1480,
+"field": "root_ref_id",
+"old": "REF-01147",
+"new": "REF-01030",
+"changed": true,
+"dry_run": false
+},
+"root1594": {
+"extraction_id": 1594,
+"field": "root_ref_id",
+"old": "REF-01147",
+"new": "REF-01037",
+"changed": true,
+"dry_run": false
+},
+"root1592": {
+"extraction_id": 1592,
+"field": "root_ref_id",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"cmp1590": {
+"extraction_id": 1590,
+"field": "comparator",
+"old": ">=",
+"new": "=",
+"changed": true,
+"dry_run": false
+},
+"scankn30": {
+"scan_id": 192,
+"ref_id": "REF-01037",
+"catalogue_version": 89,
+"file": "session_2026-12-02-ccr-ca753641-j4c63c/4c39f5a610b9b2dc.pdf",
+"pages_read": null,
+"pages_total": 19,
+"text_scope": "fragment",
+"dry_run": false
+},
+"kn30": {
+"extraction_id": 1811,
+"ref_id": "REF-01037",
+"parameter_id": 47,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5751,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5752,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5753,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "0.30",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"kn30.tr": {
+"translation_id": 1761,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"scankn60": {
+"scan_id": 193,
+"ref_id": "REF-01037",
+"catalogue_version": 89,
+"file": "session_2026-12-02-ccr-ca753641-j4c63c/4c39f5a610b9b2dc.pdf",
+"pages_read": null,
+"pages_total": 19,
+"text_scope": "fragment",
+"dry_run": false
+},
+"kn60": {
+"extraction_id": 1812,
+"ref_id": "REF-01037",
+"parameter_id": 60,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5754,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5755,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5756,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "0.60",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"kn60.tr": {
+"translation_id": 1762,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"scankn70": {
+"scan_id": 194,
+"ref_id": "REF-01037",
+"catalogue_version": 89,
+"file": "session_2026-12-02-ccr-ca753641-j4c63c/4c39f5a610b9b2dc.pdf",
+"pages_read": null,
+"pages_total": 19,
+"text_scope": "fragment",
+"dry_run": false
+},
+"kn70": {
+"extraction_id": 1813,
+"ref_id": "REF-01037",
+"parameter_id": 28,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5757,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5758,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5759,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "0.70",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"kn70.tr": {
+"translation_id": 1763,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"links less30": [
+[
+"heading",
+"personne à mobilité réduite",
+null,
+[
+[
+"--identity",
+"MOB"
+],
+[
+"--icf",
+"d465"
+],
+[
+"--needs",
+"A-REACH"
+]
+]
+]
+],
+"ret less30": {
+"extraction_id": 1606,
+"retired": true,
+"retired_at": "2026-12-24 12:30",
+"dry_run": false
+},
+"less30": {
+"extraction_id": 1814,
+"ref_id": "REF-01147",
+"parameter_id": 47,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5760,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5761,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5762,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "la réglementation ne demande que 30 cm et 60 cm",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+241
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"less30.tr": {
+"translation_id": 1764,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"links less60": [
+[
+"heading",
+"personne à mobilité réduite",
+null,
+[
+[
+"--identity",
+"MOB"
+],
+[
+"--icf",
+"d465"
+],
+[
+"--needs",
+"A-REACH"
+]
+]
+]
+],
+"ret less60": {
+"extraction_id": 1607,
+"retired": true,
+"retired_at": "2026-12-24 12:30",
+"dry_run": false
+},
+"less60": {
+"extraction_id": 1815,
+"ref_id": "REF-01147",
+"parameter_id": 60,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5763,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5764,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5765,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "la réglementation ne demande que 30 cm et 60 cm",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+242
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"less60.tr": {
+"translation_id": 1765,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"links long": [
+[
+"context",
+"les problèmes de santé mentale",
+"The sentence is about people who have mental health problems, which noise can make worse",
+[
+[
+"--identity",
+"MH"
+],
+[
+"--icf",
+"b152"
+],
+[
+"--needs",
+"A-STIMULUS"
+]
+]
+]
+],
+"ret long": {
+"extraction_id": 1620,
+"retired": true,
+"retired_at": "2026-12-24 12:30",
+"dry_run": false
+},
+"long": {
+"extraction_id": 1816,
+"ref_id": "REF-01060",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5766,
+"lens": "identity_code",
+"code": "MH"
+},
+{
+"link_id": 5767,
+"lens": "icf_code",
+"code": "b152"
+},
+{
+"link_id": 5768,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"MH"
+],
+"claim_type": "qualitative",
+"claimed_value": "peut aggraver les problèmes de santé mentale",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+243
+],
+"siblings_for_this_subject": 23,
+"dry_run": false
+},
+"long.tr": {
+"translation_id": 1766,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"rea505": {
+"candidate_id": 505,
+"changed": true,
+"from_exec": 462,
+"exec_id": 461,
+"surfaced": null
+},
+"unl462": {
+"exec_id": 462,
+"ref_id": "REF-01156",
+"changed": true,
+"results_admitted": {
+"was": 1,
+"now": 0
+},
+"candidates_still_naming_this_search": []
+},
+"lnk461": {
+"exec_id": 461,
+"ref_id": "REF-01156",
+"changed": true,
+"edge_added": true,
+"candidates": [
+505
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"s459": {
+"exec_id": 459,
+"appended": true,
+"chars": 605,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"s461": {
+"exec_id": 461,
+"appended": true,
+"chars": 990,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"s463": {
+"exec_id": 463,
+"appended": true,
+"chars": 865,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"s464": {
+"exec_id": 464,
+"appended": true,
+"chars": 528,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"s465": {
+"exec_id": 465,
+"appended": true,
+"chars": 529,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"s466": {
+"exec_id": 466,
+"appended": true,
+"chars": 475,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"s468": {
+"exec_id": 468,
+"appended": true,
+"chars": 533,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"s469": {
+"exec_id": 469,
+"appended": true,
+"chars": 611,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"s470": {
+"exec_id": 470,
+"appended": true,
+"chars": 677,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"g826": {
+"gap_id": "GAP-826",
+"appended": true,
+"status": "OPEN",
+"chars": 577
+},
+"g827": {
+"gap_id": "GAP-827",
+"appended": true,
+"status": "OPEN",
+"chars": 595
+},
+"ear.obs": {
+"observation_id": 652,
+"created": true,
+"verbatim": "scoped"
+},
+"ear.term": {
+"term_id": "TERM-324",
+"canonical_en": "better ear towards the sound source",
+"adjudication_id": 665,
+"from_surface_form": "øret bør være plassert mot lydkilden",
+"from_ref_id": "REF-01155",
+"form_id": 2814,
+"form": "øret bør være plassert mot lydkilden",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"links ear": [
+[
+"context",
+"Det beste øret bør være plassert mot lydkilden",
+"The guide is the Norwegian Association of the Deaf's advice on what deaf and hard-of-hearing people need",
+[
+[
+"--identity",
+"DEAF"
+],
+[
+"--icf",
+"b230"
+],
+[
+"--icf",
+"d310"
+],
+[
+"--needs",
+"A-NOSOUND"
+]
+]
+]
+],
+"ret ear": {
+"extraction_id": 1642,
+"retired": true,
+"retired_at": "2026-12-24 12:30",
+"dry_run": false
+},
+"ear": {
+"extraction_id": 1817,
+"ref_id": "REF-01155",
+"parameter_id": null,
+"provision_term_id": "TERM-324",
+"lens": [
+{
+"link_id": 5769,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 5770,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 5771,
+"lens": "icf_code",
+"code": "d310"
+},
+{
+"link_id": 5772,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Det beste øret bør være plassert mot lydkilden",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"ear.tr": {
+"translation_id": 1767,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"stool.obs": {
+"observation_id": 653,
+"created": true,
+"verbatim": "scoped"
+},
+"stool.term": {
+"term_id": "TERM-325",
+"canonical_en": "shower stool",
+"adjudication_id": 666,
+"from_surface_form": "dusjkrakk",
+"from_ref_id": "REF-01156",
+"form_id": 2815,
+"form": "dusjkrakk",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"links stool": [
+[
+"context",
+"Ustabil dusjkrakk med liten sitteflate",
+"The booklet says that its details rest on the experience of members who use manual and powered wheelchairs, and that the wheelchair sets the space and the heights of controls",
+[
+[
+"--identity",
+"MOB"
+],
+[
+"--icf",
+"d510"
+],
+[
+"--icf",
+"d420"
+],
+[
+"--needs",
+"A-STABLE"
+]
+]
+]
+],
+"ret stool": {
+"extraction_id": 1791,
+"retired": true,
+"retired_at": "2026-12-24 12:30",
+"dry_run": false
+},
+"stool": {
+"extraction_id": 1818,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-325",
+"lens": [
+{
+"link_id": 5773,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5774,
+"lens": "icf_code",
+"code": "d510"
+},
+{
+"link_id": 5775,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5776,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Ustabil dusjkrakk med liten sitteflate",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+244
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"stool.tr": {
+"translation_id": 1768,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"links sinkfree": [
+[
+"context",
+"Det må være fri plass under vasken for å komme inntil i sittende stilling",
+"The booklet says that its details rest on the experience of members who use manual and powered wheelchairs, and that the wheelchair sets the space and the heights of controls",
+[
+[
+"--identity",
+"MOB"
+],
+[
+"--icf",
+"d465"
+],
+[
+"--needs",
+"A-REACH"
+]
+]
+]
+],
+"ret sinkfree": {
+"extraction_id": 1744,
+"retired": true,
+"retired_at": "2026-12-24 12:30",
+"dry_run": false
+},
+"sinkfree": {
+"extraction_id": 1819,
+"ref_id": "REF-01156",
+"parameter_id": 28,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5777,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5778,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5779,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Det må være fri plass under vasken for å komme inntil i sittende stilling",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"sinkfree.tr": {
+"translation_id": 1769,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"links sinktrap": [
+[
+"context",
+"Vannlås trukket mot bakvegg slik at det er plass til bena",
+"The booklet says that its details rest on the experience of members who use manual and powered wheelchairs, and that the wheelchair sets the space and the heights of controls",
+[
+[
+"--identity",
+"MOB"
+],
+[
+"--icf",
+"d465"
+],
+[
+"--needs",
+"A-REACH"
+]
+]
+]
+],
+"ret sinktrap": {
+"extraction_id": 1772,
+"retired": true,
+"retired_at": "2026-12-24 12:30",
+"dry_run": false
+},
+"sinktrap": {
+"extraction_id": 1820,
+"ref_id": "REF-01156",
+"parameter_id": 47,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5780,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5781,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5782,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Vannlås trukket mot bakvegg slik at det er plass til bena",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"sinktrap.tr": {
+"translation_id": 1770,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"links sinkapron": [
+[
+"context",
+"vanskelig hvis sargen hindrer plass til bena i sittende stilling",
+"The booklet says that its details rest on the experience of members who use manual and powered wheelchairs, and that the wheelchair sets the space and the heights of controls",
+[
+[
+"--identity",
+"MOB"
+],
+[
+"--icf",
+"d465"
+],
+[
+"--needs",
+"A-REACH"
+]
+]
+]
+],
+"ret sinkapron": {
+"extraction_id": 1795,
+"retired": true,
+"retired_at": "2026-12-24 12:30",
+"dry_run": false
+},
+"sinkapron": {
+"extraction_id": 1821,
+"ref_id": "REF-01156",
+"parameter_id": 28,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5783,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5784,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5785,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "vanskelig hvis sargen hindrer plass til bena i sittende stilling",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+245
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"sinkapron.tr": {
+"translation_id": 1771,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"links doorboth": [
+[
+"named_in_text",
+"rullestol",
+null,
+[
+[
+"--identity",
+"MOB"
+],
+[
+"--icf",
+"d465"
+],
+[
+"--needs",
+"A-REACH"
+]
+]
+]
+],
+"ret doorboth": {
+"extraction_id": 1750,
+"retired": true,
+"retired_at": "2026-12-24 12:30",
+"dry_run": false
+},
+"doorboth": {
+"extraction_id": 1822,
+"ref_id": "REF-01156",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5786,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5787,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5788,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Plass på begge sider til å åpne/lukke fra rullestol",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"doorboth.tr": {
+"translation_id": 1772,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"adj575": {
+"adjudication_id": 667,
+"outcome": "NAMES-EXISTING",
+"contested": true
+},
+"cell2744": {
+"table": "term_aliases",
+"form_id": 2744,
+"was": {
+"alias_type": "NARROWER"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"cell2780": {
+"table": "term_aliases",
+"form_id": 2780,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"cell2773": {
+"table": "term_aliases",
+"form_id": 2773,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"cell2775": {
+"table": "term_aliases",
+"form_id": 2775,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"cell2763": {
+"table": "term_aliases",
+"form_id": 2763,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"cell2760": {
+"table": "term_aliases",
+"form_id": 2760,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"cell2759": {
+"table": "term_aliases",
+"form_id": 2759,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"cell2761": {
+"table": "term_aliases",
+"form_id": 2761,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"cell2766": {
+"table": "term_aliases",
+"form_id": 2766,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"cell2767": {
+"table": "term_aliases",
+"form_id": 2767,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"cell2768": {
+"table": "term_aliases",
+"form_id": 2768,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "NARROWER"
+},
+"dry_run": false
+},
+"cell2769": {
+"table": "term_aliases",
+"form_id": 2769,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "BROADER"
+},
+"dry_run": false
+},
+"cell2770": {
+"table": "term_aliases",
+"form_id": 2770,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "NARROWER"
+},
+"dry_run": false
+},
+"cell2798": {
+"table": "term_aliases",
+"form_id": 2798,
+"was": {
+"alias_type": "SYNONYM"
+},
+"now": {
+"alias_type": "NARROWER"
+},
+"dry_run": false
+},
+"def286": {
+"term_id": "TERM-286",
+"field": "definition",
+"changed": true
+},
+"def288": {
+"term_id": "TERM-288",
+"field": "definition",
+"changed": true
+},
+"def291": {
+"term_id": "TERM-291",
+"field": "definition",
+"changed": true
+},
+"def292": {
+"term_id": "TERM-292",
+"field": "definition",
+"changed": true
+},
+"def297": {
+"term_id": "TERM-297",
+"field": "definition",
+"changed": true
+},
+"def298": {
+"term_id": "TERM-298",
+"field": "definition",
+"changed": true
+},
+"def299": {
+"term_id": "TERM-299",
+"field": "definition",
+"changed": true
+},
+"def306": {
+"term_id": "TERM-306",
+"field": "definition",
+"changed": true
+},
+"def302": {
+"term_id": "TERM-302",
+"field": "definition",
+"changed": true
+},
+"def304": {
+"term_id": "TERM-304",
+"field": "definition",
+"changed": true
+},
+"sco304": {
+"term_id": "TERM-304",
+"field": "scope_note",
+"changed": true
+},
+"sco300": {
+"term_id": "TERM-300",
+"field": "scope_note",
+"changed": true
+},
+"sco308": {
+"term_id": "TERM-308",
+"field": "scope_note",
+"changed": true
+},
+"sco192": {
+"term_id": "TERM-192",
+"field": "scope_note",
+"changed": true
+},
+"def310": {
+"term_id": "TERM-310",
+"field": "definition",
+"changed": true
+},
+"def315": {
+"term_id": "TERM-315",
+"field": "definition",
+"changed": true
+},
+"def316": {
+"term_id": "TERM-316",
+"field": "definition",
+"changed": true
+},
+"def317": {
+"term_id": "TERM-317",
+"field": "definition",
+"changed": true
+},
+"lawtenth": {
+"extraction_id": 1823,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-072",
+"lens": [
+{
+"link_id": 5789,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5790,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 5791,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "1/10 og minst ett av disse være universelt utformet",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"lawtenth.tr": {
+"translation_id": 1773,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"lawonly": {
+"extraction_id": 1824,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-072",
+"lens": [
+{
+"link_id": 5792,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5793,
+"lens": "icf_code",
+"code": "d530"
+},
+{
+"link_id": 5794,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "På steder med kun ett toalett må dette være universelt utformet",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"lawonly.tr": {
+"translation_id": 1774,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"lawrails": {
+"extraction_id": 1825,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-008",
+"lens": [
+{
+"link_id": 5795,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5796,
+"lens": "icf_code",
+"code": "d420"
+},
+{
+"link_id": 5797,
+"lens": "needs_code",
+"code": "A-SELFCARE"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Håndstøtte på begge sider av toalettet",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"lawrails.tr": {
+"translation_id": 1775,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"lawpipes": {
+"extraction_id": 1826,
+"ref_id": "REF-01156",
+"parameter_id": 28,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5798,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5799,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5800,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Røropplegg inntil vegg slik at fri plass under vasken",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"lawpipes.tr": {
+"translation_id": 1776,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"lawreach": {
+"extraction_id": 1827,
+"ref_id": "REF-01156",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 5801,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5802,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5803,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "må kunne betjenes fra både sittende og stående stilling",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"lawreach.tr": {
+"translation_id": 1777,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"lawcolour": {
+"extraction_id": 1828,
+"ref_id": "REF-01156",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5804,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5805,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5806,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5807,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Fargekontrast på gulv og vegg. Utstyr skal ha fargekontrast til gulv/vegg",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"lawcolour.tr": {
+"translation_id": 1778,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"bettercontrast": {
+"extraction_id": 1829,
+"ref_id": "REF-01156",
+"parameter_id": 8,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5808,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5809,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5810,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5811,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Kontrast mellom utstyr og vegg. Sterkere kontrast mellom gulv og vegg",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+246
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"bettercontrast.tr": {
+"translation_id": 1779,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"bettermirror": {
+"extraction_id": 1830,
+"ref_id": "REF-01156",
+"parameter_id": 62,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5812,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5813,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5814,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"BLIND",
+"LPA",
+"TALL"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Speil helt ned til vask",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+247
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"bettermirror.tr": {
+"translation_id": 1780,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"loc.obs": {
+"observation_id": 654,
+"created": true,
+"verbatim": "scoped"
+},
+"loc.term": {
+"term_id": "TERM-326",
+"canonical_en": "home’s location",
+"adjudication_id": 668,
+"from_surface_form": "home’s location",
+"from_ref_id": "REF-01105",
+"form_id": 2816,
+"form": "home’s location",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"hilltop": {
+"extraction_id": 1831,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-326",
+"lens": [
+{
+"link_id": 5815,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5816,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5817,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "socially isolated and conﬁned indoors due to snowfalls",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+248
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"location": {
+"extraction_id": 1832,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-326",
+"lens": [
+{
+"link_id": 5818,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5819,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5820,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Consideration should be taken into the location of lifetime homes at design stage",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"chg.obs": {
+"observation_id": 655,
+"created": true,
+"verbatim": "scoped"
+},
+"chg.term": {
+"term_id": "TERM-327",
+"canonical_en": "support to make changes",
+"adjudication_id": 669,
+"from_surface_form": "support to make changes",
+"from_ref_id": "REF-01105",
+"form_id": 2817,
+"form": "support to make changes",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"refused": {
+"extraction_id": 1833,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-327",
+"lens": [
+{
+"link_id": 5821,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5822,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5823,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "requested changes were sometimes opposed by HAs",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+249
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"wall": {
+"extraction_id": 1834,
+"ref_id": "REF-01105",
+"parameter_id": null,
+"provision_term_id": "TERM-232",
+"lens": [
+{
+"link_id": 5824,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5825,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5826,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5827,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "sometimes even could result in minor injuries for participants",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+250
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"sockets": {
+"extraction_id": 1835,
+"ref_id": "REF-01105",
+"parameter_id": 25,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5828,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5829,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5830,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "praised his switch and socket heights",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"sockets+MOB": {
+"link_id": 5831,
+"extraction_id": 1835,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"link1657MOB": {
+"link_id": 5832,
+"extraction_id": 1657,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"link1673MOB": {
+"link_id": 5833,
+"extraction_id": 1673,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"link1691TALL": {
+"link_id": 5834,
+"extraction_id": 1691,
+"lens": "identity_code",
+"code": "TALL",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"BLIND",
+"TALL"
+],
+"dry_run": false
+},
+"link1683MOB": {
+"link_id": 5835,
+"extraction_id": 1683,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"link1684MOB": {
+"link_id": 5836,
+"extraction_id": 1684,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"link1675MOB": {
+"link_id": 5837,
+"extraction_id": 1675,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"link1712MOB": {
+"link_id": 5838,
+"extraction_id": 1712,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"link1713MOB": {
+"link_id": 5839,
+"extraction_id": 1713,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"link1717MOB": {
+"link_id": 5840,
+"extraction_id": 1717,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"BLIND",
+"MOB"
+],
+"dry_run": false
+},
+"link5158": {
+"link_id": 5158,
+"extraction_id": 1630,
+"retired": true,
+"dry_run": false
+},
+"link5159": {
+"link_id": 5159,
+"extraction_id": 1630,
+"retired": true,
+"dry_run": false
+},
+"link5184": {
+"link_id": 5184,
+"extraction_id": 1638,
+"retired": true,
+"dry_run": false
+},
+"link5185": {
+"link_id": 5185,
+"extraction_id": 1638,
+"retired": true,
+"dry_run": false
+},
+"link5181": {
+"link_id": 5181,
+"extraction_id": 1637,
+"retired": true,
+"dry_run": false
+},
+"link5182": {
+"link_id": 5182,
+"extraction_id": 1637,
+"retired": true,
+"dry_run": false
+},
+"tr1645": {
+"translation_id": 1781,
+"status": "translated",
+"supersedes": 1660,
+"dry_run": false
+},
+"tr1764": {
+"translation_id": 1782,
+"status": "translated",
+"supersedes": 1712,
+"dry_run": false
+},
+"tr1780": {
+"translation_id": 1783,
+"status": "translated",
+"supersedes": 1728,
+"dry_run": false
+},
+"d24": {
+"retired": "CON-0024",
+"dry_run": false
+},
+"d27": {
+"retired": "CON-0027",
+"dry_run": false
+},
+"d28": {
+"retired": "CON-0028",
+"dry_run": false
+},
+"c27": {
+"con_id": "CON-0029",
+"dry_run": false
+},
+"c28": {
+"con_id": "CON-0030",
+"dry_run": false
+},
+"isbn": {
+"table": "evidence_sources",
+"ref_id": "REF-01156",
+"was": {
+"isbn": null
+},
+"now": {
+"isbn": "978-82-7651-040-9"
+},
+"dry_run": false
+},
+"g828": {
+"gap_id": "GAP-828",
+"appended": true,
+"status": "OPEN",
+"chars": 2591
+},
+"g803": {
+"gap_id": "GAP-803",
+"appended": true,
+"status": "OPEN",
+"chars": 2295
+}
+}

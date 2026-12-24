@@ -1,0 +1,175 @@
+{
+"close833": {
+"closed": "GAP-833",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 12:33",
+"resolved_by_session": "session_2026-12-24-research-run-norway",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal or no fault. The page renders were written; only the printing was cut off by the author's own shell command.",
+"dry_run": false
+},
+"close834": {
+"closed": "GAP-834",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 12:33",
+"resolved_by_session": "session_2026-12-24-research-run-norway",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal or no fault. The form was given its type first, and the alias was then written.",
+"dry_run": false
+},
+"close835": {
+"closed": "GAP-835",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 12:33",
+"resolved_by_session": "session_2026-12-24-research-run-norway",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal or no fault. The call used a type that does not exist; the phrases were typed anew or judged again.",
+"dry_run": false
+},
+"close837": {
+"closed": "GAP-837",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 12:33",
+"resolved_by_session": "session_2026-12-24-research-run-norway",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal or no fault. Another matter; the gap was filed with --distinct-from.",
+"dry_run": false
+},
+"close838": {
+"closed": "GAP-838",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 12:33",
+"resolved_by_session": "session_2026-12-24-research-run-norway",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal or no fault. Nothing in the machinery failed; the search was logged, and its plan stood on the ledger before it was fired.",
+"dry_run": false
+},
+"close839": {
+"closed": "GAP-839",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 12:33",
+"resolved_by_session": "session_2026-12-24-research-run-norway",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal or no fault. The candidate was moved by naming the search, which is the way the writer asks for.",
+"dry_run": false
+},
+"d604": {
+"finding_id": 604,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224123305_2026-12-24-research-run-norway.sql",
+"disposed_by_session": "session_2026-12-24-research-run-norway",
+"disposed_at": "2026-12-24 12:33"
+},
+"d605": {
+"finding_id": 605,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224123305_2026-12-24-research-run-norway.sql",
+"disposed_by_session": "session_2026-12-24-research-run-norway",
+"disposed_at": "2026-12-24 12:33"
+},
+"d606": {
+"finding_id": 606,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224123305_2026-12-24-research-run-norway.sql",
+"disposed_by_session": "session_2026-12-24-research-run-norway",
+"disposed_at": "2026-12-24 12:33"
+},
+"d608": {
+"finding_id": 608,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224123305_2026-12-24-research-run-norway.sql",
+"disposed_by_session": "session_2026-12-24-research-run-norway",
+"disposed_at": "2026-12-24 12:33"
+},
+"d609": {
+"finding_id": 609,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224123305_2026-12-24-research-run-norway.sql",
+"disposed_by_session": "session_2026-12-24-research-run-norway",
+"disposed_at": "2026-12-24 12:33"
+},
+"d610": {
+"finding_id": 610,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224123305_2026-12-24-research-run-norway.sql",
+"disposed_by_session": "session_2026-12-24-research-run-norway",
+"disposed_at": "2026-12-24 12:33"
+},
+"d611": {
+"finding_id": 611,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224123305_2026-12-24-research-run-norway.sql",
+"disposed_by_session": "session_2026-12-24-research-run-norway",
+"disposed_at": "2026-12-24 12:33"
+},
+"d612": {
+"finding_id": 612,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224123305_2026-12-24-research-run-norway.sql",
+"disposed_by_session": "session_2026-12-24-research-run-norway",
+"disposed_at": "2026-12-24 12:33"
+},
+"d613": {
+"finding_id": 613,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224123305_2026-12-24-research-run-norway.sql",
+"disposed_by_session": "session_2026-12-24-research-run-norway",
+"disposed_at": "2026-12-24 12:33"
+},
+"d614": {
+"finding_id": 614,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224123305_2026-12-24-research-run-norway.sql",
+"disposed_by_session": "session_2026-12-24-research-run-norway",
+"disposed_at": "2026-12-24 12:33"
+},
+"d616": {
+"finding_id": 616,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224123305_2026-12-24-research-run-norway.sql",
+"disposed_by_session": "session_2026-12-24-research-run-norway",
+"disposed_at": "2026-12-24 12:33"
+},
+"d619": {
+"finding_id": 619,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224123305_2026-12-24-research-run-norway.sql",
+"disposed_by_session": "session_2026-12-24-research-run-norway",
+"disposed_at": "2026-12-24 12:33"
+},
+"d621": {
+"finding_id": 621,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224123305_2026-12-24-research-run-norway.sql",
+"disposed_by_session": "session_2026-12-24-research-run-norway",
+"disposed_at": "2026-12-24 12:33"
+},
+"d623": {
+"finding_id": 623,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224123305_2026-12-24-research-run-norway.sql",
+"disposed_by_session": "session_2026-12-24-research-run-norway",
+"disposed_at": "2026-12-24 12:33"
+},
+"d625": {
+"finding_id": 625,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224123305_2026-12-24-research-run-norway.sql",
+"disposed_by_session": "session_2026-12-24-research-run-norway",
+"disposed_at": "2026-12-24 12:33"
+},
+"d626": {
+"finding_id": 626,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224123305_2026-12-24-research-run-norway.sql",
+"disposed_by_session": "session_2026-12-24-research-run-norway",
+"disposed_at": "2026-12-24 12:33"
+},
+"close": {
+"pass_id": 29,
+"closed_at": "2026-12-24 12:33",
+"findings": 23,
+"unresolved": {},
+"database_only": {}
+}
+}
