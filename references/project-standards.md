@@ -10484,3 +10484,35 @@ DATE: 2026-12-24 — owner answers (typed words, quoted above).
 - **OD-174: who merges each hourly run's pull request?** A run stops while an earlier one is unmerged, so hourly runs advance only as fast as merging. Choices: the run merges its own pull request once the tests pass and its critic's findings are repaired; or the owner merges each. Recorder's recommendation: the run merges its own.
 
 OD-174 STATUS: REFERRED BACK TO THE OWNER
+
+## Owner answer 2026-12-24 (second) — each run merges its own once tests pass; an Opus adjudication and quality-control check, hand fixes logged to the register (OD-174)
+
+Given in session `session_2026-12-23-research-routine-plan` (https://claude.ai/code/session_01Ub36iPZwcXHwLF5MxvSCQS), in answer to OD-174. Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> "yes, let each run merge its own once tests pass. ensure that you have run an opus adjudication and quality control check with allowance for hand editing for error correction complete with logging of what the solution is and relating it to the register of encountered issues"
+
+Readings, each the recorder's and unratified:
+- [ASSUMPTION: the check is owed twice: now, over the work merged since 2026-12-23, and in every run before it merges.]
+- [ASSUMPTION: hand editing stays within the standing limits (2026-12-02, 2026-12-07): never a tier, an identifier, a vocabulary value, a finding, or a bibliographic fact not in something fetched.]
+
+OD-174 STATUS: ANSWERED BY THE OWNER
+
+CONDITION: any research run, and the work merged since 2026-12-23.
+ACTION: An Opus instance that wrote none of the rows adjudicates and checks before the merge; every correction is filed under its register row; then the run merges its own pull request if its tests pass.
+DATE: 2026-12-24 — owner answer (typed words, quoted above).
+
+## Owner statement 2026-12-24 (third) — one session orchestrates and does all merging
+
+Given in session `session_2026-12-23-research-routine-plan` (https://claude.ai/code/session_01Ub36iPZwcXHwLF5MxvSCQS), after the OD-174 answer above. Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> "This session to orchestrate and handle all merging"
+
+This replaces one part of the OD-174 answer: a run no longer merges its own pull request. The rest of that answer stands (tests must pass; the Opus adjudication and quality-control check; hand fixes filed to the register).
+
+Readings, each the recorder's and unratified:
+- [ASSUMPTION: "this session" starts the runs as well as merging them, one after another, each when the one before is merged; no scheduled task is created.]
+- [ASSUMPTION: "all merging" covers every pull request of the research routine, repairs included.]
+
+CONDITION: any research run, and the orchestrating session.
+ACTION: A run opens its pull request and reports; the orchestrating session checks, merges, and starts the next.
+DATE: 2026-12-24 — owner statement (typed words, quoted above).

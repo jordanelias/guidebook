@@ -1,12 +1,12 @@
 ---
-description: One research run, start to finish — what a scheduled task runs. Takes its work from the queue, judges what it admits, opens one pull request
+description: One research run, start to finish — what each research session runs. Takes its work from the queue, judges what it admits, opens one pull request
 ---
 
 Run this whole, without asking whether to continue. It says what a run does and in what order; how each step is done is in
 the skill or command it names, read there. Use an Opus-class model throughout. The contract the harness prints at the start holds on every row.
 
-**0. May this run start?** Two research runs at once would give two sources one number. Runs are scheduled hourly (owner,
-2026-12-24) and can take longer than that, so look for both an unmerged run and one still working:
+**0. May this run start?** Two research runs at once would give two sources one number. The owner wants a run
+about once an hour (2026-12-24) and a run can take longer than that, so look for both an unmerged run and one still working:
 
 ```
 git fetch -q origin main && for n in $(gh api 'repos/jordanelias/guidebook/pulls?state=open&per_page=100' -q '.[].number'); do
@@ -79,15 +79,26 @@ python3 -c "import sqlite3; c=sqlite3.connect('file:data/guidebook.db?mode=ro',u
 FROM adversarial_findings f JOIN adversarial_passes p USING (pass_id) WHERE f.disposition='REPAIRED' AND p.pass_id=(SELECT max(pass_id) FROM adversarial_passes WHERE subject_session LIKE '%-research-run-%')''').fetchall())"
 ```
 
-Run it before this run's own pass is recorded. Repair what the critic sustains in a second migration, or record the dispute with its reason.
+Run it before this run's own pass is recorded.
+
+**7b. Opus adjudication and quality control, before anything is merged** (owner, 2026-12-24). A further Opus instance
+(a subagent, `model: opus`) that wrote none of the rows decides each of the critic's findings, sustained or disputed with its
+reason, and checks the run's rows itself: figures against the source text, the translations it has reason to doubt, the
+grades, and every hand fix. It corrects what it finds wrong, through a verb where one exists and otherwise by hand within
+section 4 of the plan. Repairs go in a second migration. **Every correction is tied to the register:** the problem is a line
+in `issues.jsonl`, each cell changed by hand a line in `spot-repairs.jsonl` with the same `issue_key`, its `reason` saying
+what the solution is, and `load-issues` files both, so that `db.py issues` shows the fix under its row.
 
 **8. Close.** `/batch-done`, with `load-issues` for this session's folder. Write `sessions/<session>.md` and its attestation as the last run did: what was admitted, the judgments the
 owner may want to look at, the critic's findings, what was not done and why, returns to an earlier stage. Commit transcripts and logs with the work. Run `scripts/preflight.sh`.
 Run `db.py next-run` once more on the migrated database: the item just done must be gone from it, or the record says what it still owes.
 
-**9. One pull request,** titled `research run: <item>`, ready for review, opened last. Unsubscribe from it at once (unsubscribe_pr_activity) and do not
-watch it. It holds rows and records only. The owner, or the session the owner names, merges it. In its text give what was admitted, the coverage reads `/batch-done`
-prints, open questions by OD-n, and what `next-run` names next.
+**9. One pull request, merged by the session that started the run** (owner, 2026-12-24: "This session to orchestrate and
+handle all merging"). Titled `research run: <item>`, ready for review, opened last. Unsubscribe from it at once
+(unsubscribe_pr_activity) and schedule no check-in. It holds rows and records only. **Do not merge it.** In its text give
+what was admitted, the coverage reads `/batch-done` prints, the adjudication's outcome, open questions by OD-n, and what
+`next-run` names next. Then `send_message` to the session your brief names with the pull request number and those points,
+and end. That session checks the tests and merges.
 
 **The repository is public.** Everything committed can be read by anyone, transcripts and command logs included. Never type the owner's e-mail address into a
 command, a query or a file, nor give one to a service that asks for contact details. Do not commit a large PDF or page: the retrieval log says where it came from.
