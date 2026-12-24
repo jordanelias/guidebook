@@ -597,7 +597,9 @@ _TITLE_COLS = ("pub_title", "original_title", "chapter_title", "book_title")
 # Is an asserted quote actually in the bytes we received?
 # ---------------------------------------------------------------------------
 
-_TAG = re.compile(r"<[^>]{0,200}>")
+#: A tag's "<" is followed by a letter, "/", "!" or "?". A bare "<" is a sign: "Neigung < 6 %, Breite > 90 cm" lost
+#: everything between its two signs, so the clause was not found in its own file (GAP-684).
+_TAG = re.compile(r"<[/!?A-Za-z][^>]{0,200}>")
 # RETIRED 2026-09-16: `[^0-9a-z]+`. It kept ASCII letters and digits and deleted
 # everything else, which meant it deleted EVERY CHARACTER OF EVERY NON-LATIN SCRIPT.
 # Measured on the Japanese Co-1 source admitted this session (REF-00989): the

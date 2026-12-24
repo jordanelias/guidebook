@@ -347,7 +347,10 @@ def load_issues(folder, session: str, dry_run: bool = False) -> dict:
 
     def shape(message, tool):
         message = re.sub(r"^REFUSING: ", "", str(message))
-        return f"{tool}: {message}" if re.match(r"\w+(Error|Exception)\b", message) else rr.signature(message)
+        text = rr.signature(message)
+        if re.match(r"\w+(Error|Exception)\b", message):
+            return f"{tool}: {message}"
+        return text if len(text) >= 40 else f"{tool}: {text}"      # 'HTTP <N>' alone names no problem: its tool does
 
     def when(ts):      # one form, so that a time sorts against gaps.resolved_at; None when it is not a time
         text = str(ts or "").replace("T", " ").rstrip("Z")
@@ -440,7 +443,8 @@ def print_issues(match: str = None, open_only: bool = False, gap_id: str = None)
     """The register, most frequent first (v_issue_register); with a gap, its occurrences and the hand fixes made for it."""
     with connect(readonly=True) as conn:
         rows = conn.execute(
-            "SELECT * FROM v_issue_register r WHERE (? IS NULL OR gap_id = ?) AND (NOT ? OR " + _OPEN_GAP + ") "
+            "SELECT * FROM v_issue_register r WHERE (? IS NULL OR gap_id = ?) AND (NOT ? OR " + _OPEN_GAP
+            + " OR (status = 'CLOSED-FIXED' AND since_closed > 0)) "
             "AND (? IS NULL OR instr(lower(description), lower(?)) > 0 OR EXISTS (SELECT 1 FROM gap_occurrences o "
             "WHERE o.gap_id = r.gap_id AND instr(lower(COALESCE(o.tool, '') || ' ' || o.issue_key), lower(?)) > 0)) "
             "ORDER BY occurrences DESC, gap_id", (gap_id, gap_id, open_only, match, match, match)).fetchall()
@@ -523,6 +527,8 @@ def correct_cell(table: str, row_key: str, sets: dict, reason: str, session: str
             raise Refusal(f"{ctx}: a search that found nothing states why (R14): give the class that is true of it. "
                           f"Nothing was written.")
         if table == "search_executions":
+            if sets.get("slug"):
+                _check_slug_filable(conn, sets["slug"])
             if "slug" in sets and conn.execute("SELECT 1 FROM search_candidates WHERE exec_id=? AND found_under_slug IS NOT ?",
                                                (row_key, sets["slug"])).fetchone():
                 raise Refusal(f"{ctx}: candidates of this search are filed as found under {row['slug']!r}. A candidate is "
@@ -2059,7 +2065,7 @@ def next_run(contract: dict = None) -> dict:
     Cover once first: a jurisdiction in one of its primary languages, then topics in that language, in turn, until every
     one has been done once; a parameter unit (`worklist`) only after that. A search counts when it ran (_SEARCH_RAN) and
     was planned. A jurisdiction's searches count from the session that first searched its instruments under the configured
-    slug, and from any later one: an earlier search for one parameter that named the country did not cover the country.
+    slug; a later one finishes it under that slug, since a topic's or a parameter's search that names the country does not cover it.
 
     Nothing holds the queue up: an item whose every owed kind of search was logged and failed (deferred, or classed as a
     failed query) goes behind the untried ones and counts as a turn taken; after `max_tries` sessions have failed on it, it
@@ -2100,7 +2106,7 @@ def next_run(contract: dict = None) -> dict:
             row = (r["exec_id"], r["run"], r["stratum"], r["ok"])
             by_topic.setdefault((r["slug"], r["lang"]), []).append(row)
             first, run = begun.get((r["jur"], r["lang"]), (None, None))
-            if first and (r["exec_id"] >= first or r["run"] == run) and (
+            if first and (r["run"] == run or r["exec_id"] >= first and r["slug"] == cfg["jurisdiction_slug"]) and (
                     r["stratum"] not in cfg["jurisdiction_strata"][-1] or instruments(r)):
                 by_jur.setdefault((r["jur"], r["lang"]), []).append(row)
         marks = lambda xs: ",".join("?" * len(xs))                          # noqa: E731
@@ -2118,6 +2124,8 @@ def next_run(contract: dict = None) -> dict:
                              "v_research_scope v LEFT JOIN base_jurisdictions b ON b.jurisdiction_code = v.jurisdiction"
                              ).fetchall()
         backlog = _backlog(conn)
+        homeless = [r[0] for r in conn.execute("SELECT candidate_id FROM search_candidates WHERE disposition = 'PENDING-VERIFICATION' "
+                                               "AND COALESCE(suggested_slug, found_under_slug) IS NULL ORDER BY 1")]
     done_in, topics_owed, last_topic = {s["language"]: 0 for s in scope}, [], 0
     for lang in done_in:
         for t in topics:
@@ -2157,6 +2165,7 @@ def next_run(contract: dict = None) -> dict:
     return {"clear_first": phrases + reading[:size["backlog_sources"]], "kind": kind, "items": items[:spare],
             "if_blocked": items[spare:2 * spare], "given_up": given_up, "run_size": size,
             "left": {"backlog": {w: sum(b["why"] == w for b in backlog) for w in dict.fromkeys(b["why"] for b in backlog)},
+                     "leads_without_topic": homeless,
                      "jurisdictions": f"{n_jur} of {len(primary)}",
                      "topics": f"{n_top} of {len(topics) * len(done_in)}"}}
 
@@ -7046,7 +7055,8 @@ def record_adversarial_pass(subject_session: str, subject_commit: str,
 def dispose_adversarial_finding(finding_id: int, disposition: str, ref: str, session: str,
                                 reason: str = None, dry_run: bool = False) -> dict:
     """Set a finding's disposition (RC4). Disposition resolves a CONFIRMED defect, so it
-    applies only to a SUSTAINED finding, and only once -- a second call is refused rather
+    applies only to a SUSTAINED finding (or, as OWNER-RULED, to one WITHHELD-FOR-OWNER that the
+    owner has since answered), and only once -- a second call is refused rather
     than silently overwriting the first judge's record (CLAUDE.md rule 8: name who judged
     it, permanently, not whoever called last).
 
@@ -7064,10 +7074,11 @@ def dispose_adversarial_finding(finding_id: int, disposition: str, ref: str, ses
             "WHERE finding_id=?", [finding_id]).fetchone()
         if row is None:
             raise Refusal(f"finding {finding_id}: no such finding.")
-        if row["verdict"] != "SUSTAINED":
+        if row["verdict"] != "SUSTAINED" and (row["verdict"], disposition) != ("WITHHELD-FOR-OWNER", "OWNER-RULED"):
             raise Refusal(
                 f"finding {finding_id}: verdict is {row['verdict']!r}, not SUSTAINED. "
-                f"Disposition resolves a confirmed defect; nothing to dispose here.")
+                f"Disposition resolves a confirmed defect; a finding withheld for the owner takes OWNER-RULED, "
+                f"once the owner has answered it. Nothing to dispose here.")
         if row["disposition"] is not None:
             raise Refusal(
                 f"finding {finding_id}: already disposed as {row['disposition']!r}. "
@@ -8391,6 +8402,9 @@ def amend_source(ref_id: str, field: str, replacement: str, reason: str,
             out["tier_was"], out["tier_now"] = old_tier, new_tier
         if retype is not None:
             out.update(retype["out"])
+            if replacement == "grey" and not conn.execute("SELECT grey_flag FROM evidence_sources WHERE ref_id=?",
+                                                          [ref_id]).fetchone()[0]:
+                out["still_owed"] = "grey_flag is 0 on a grey source: amend --field grey_reason, then --field grey_flag 1"
         return out
 
 

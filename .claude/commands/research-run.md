@@ -38,7 +38,7 @@ hours is taken for abandoned. Read `db.py issues --open`, so that a problem met 
 - **A jurisdiction:** its disabled people's organisations (`co1`) and occupational therapy bodies (`co2`), each search under the topic it
   serves; then its standards and codes (`code`, `national_fw`) **under the slug `jurisdiction-matrix-accessibility-standards`**. All name the
   jurisdiction. Log the search for standards even if the run must stop early: from that session on, the queue counts what was searched for the
-  jurisdiction, and a later run does only what strata_owed still names.
+  jurisdiction, and a later run does only what strata_owed still names, logging each of those searches (`co1`, `co2` too) under that same slug.
 - **A topic:** one search at least of each kind in strata_owed, under the topic's slug.
 - **A parameter unit:** offered only when everything has been covered once; `db.py worklist` gives its next search.
 - A search that finds nothing counts here only as a true absence, which needs an attested word (R14). Otherwise put it again in other words; if it

@@ -739,6 +739,7 @@ writers:
     scripts/tests/test_issue_register.py:
     - gap_occurrences
     scripts/tests/test_run_pipeline_refusals.py:
+    - adversarial_findings
     - base_jurisdictions
     - base_parameters
     - base_taxonomy_identity

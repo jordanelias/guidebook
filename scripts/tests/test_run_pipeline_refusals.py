@@ -965,6 +965,19 @@ for _need, _label in ((_a_exec and _a_ref, "unlink-admission"), (_a_term, "decli
     if not _need:
         skip("T043", f"{_label}: the live database offers no row to build the refusal on")
 
+# GAP-751: a finding withheld for the owner is closed by his answer, and by nothing else.
+with scratch() as _sc:
+    _wf = _sc.execute("SELECT finding_id FROM adversarial_findings WHERE disposition IS NULL AND severity IS NULL LIMIT 1").fetchone()
+    if _wf:
+        hand("UPDATE adversarial_findings SET verdict='WITHHELD-FOR-OWNER' WHERE finding_id=?", _wf[0])                        # HAND
+        _lq = 'references/project-standards.md :: "172: grey unless it\'s a disability institute"'
+        _wm = refusal(db.dispose_adversarial_finding, _wf[0], "REJECTED", None, session=S, reason="a reason long enough")
+        _wr, _we = ok(db.dispose_adversarial_finding, _wf[0], "OWNER-RULED", _lq, session=S)
+        record("GAP751", "a WITHHELD-FOR-OWNER finding refuses REJECTED and takes OWNER-RULED with the owner's words",
+               bool(_wm) and _we is None and _wr["disposition"] == "OWNER-RULED", _wm or _we)
+    else:
+        skip("GAP751", "no finding without a disposition to build the case on")
+
 # T-079: `defer-reading`'s refusals name the way forward too. Each state is built on a scratch copy (HAND where no writer
 # builds it) and every message must also say that nothing was written.
 _dr_msgs = {}
@@ -3419,6 +3432,8 @@ import unicodedata  # noqa: E402
 _PROBES = REPO / "scratchpad/session_2026-11-12-pipeline-bidirectional-audit/stress/results3/probes/log.jsonl"
 _NUMERIC = ("dec", "indian", "swiss", "german")                 # the probe keys that are numbers, not words
 _nq, _L = retrieval_log.normalise_quote, unicodedata.lookup
+record("GAP684", "text between a 'less than' and a 'greater than' sign is not dropped as a tag, and markup still is",
+       _nq("Neigung < 6 % und Breite > 90 cm") == "neigung6undbreite90cm" and _nq('<b class="x">a</b><br/><!-- c -->d') == "ad")
 try:
     _per = json.loads(json.loads(_PROBES.read_text(encoding="utf-8").splitlines()[0])["argv"][-1])
 except Exception as _exc:  # noqa: BLE001
