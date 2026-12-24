@@ -231,6 +231,7 @@ try:
             return bool(retrieval_log.check_artefact_link(art, query_text=query))
         except ValueError:
             return False
+    n_held = retrieval_log.check_artefact_link(art, query_text="Rampe Rollstuhl 10.1/x").get("results")
     record("H10", "a WebSearch's result list is saved under the running session, without the summary, and named on its line",
            bool(art) and json.loads((t / art).read_text())["results"] == [{"title": "T", "url": "https://example.org/t"}]
            and "SUMMARY-TEXT" not in (t / art).read_text(), f"got {art!r}")
@@ -241,6 +242,7 @@ try:
     shutil.rmtree(t, ignore_errors=True)
     t, art = saved({**SEARCH, "tool_response": {"query": "q", "results": ["Web search error: unavailable"]}})
     record("H13", "a search the engine refused saves no list", art is None and not (t / "retrieval-log").exists())
+    record("H14", "the link reports how many results the list holds, which log-search compares with the row", n_held == 1)
     shutil.rmtree(t, ignore_errors=True)
 
     # The Bash line keeps every key it had and gains exactly one: `tool`.

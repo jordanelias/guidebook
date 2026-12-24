@@ -1090,7 +1090,10 @@ def _link_result_artefacts(conn, exec_id, artefacts, *, mined_ref_id, query_text
             if mined_ref_id:
                 retrieval_log.check_artefact_link(artefact, mined_ref_id=mined_ref_id)
             else:
-                retrieval_log.check_artefact_link(artefact, query_text=query_text)
+                held = retrieval_log.check_artefact_link(artefact, query_text=query_text).get("results")
+                found = conn.execute("SELECT results_found FROM search_executions WHERE exec_id = ?", (exec_id,)).fetchone()[0]
+                if held is not None and held != found:
+                    raise ValueError(f"the web search's saved list holds {held} result(s), and the row says {found} found.")
         except ValueError as e:
             raise Refusal(f"--result-artefact {artefact}: {e}")
         conn.execute(
@@ -2055,8 +2058,12 @@ def next_run(contract: dict = None) -> dict:
 
     Cover once first: a jurisdiction in one of its primary languages, then topics in that language, in turn, until every
     one has been done once; a parameter unit (`worklist`) only after that. A search counts when it ran (_SEARCH_RAN) and
-    was planned. A jurisdiction's searches count only from a session that also searched its instruments under the
-    configured slug: an earlier search for one parameter that named the country did not cover the country.
+    was planned. A jurisdiction's searches count from the session that first searched its instruments under the configured
+    slug, and from any later one: an earlier search for one parameter that named the country did not cover the country.
+
+    Nothing holds the queue up: an item whose every owed kind of search was logged and failed (deferred, or classed as a
+    failed query) goes behind the untried ones and counts as a turn taken; after `max_tries` sessions have failed on it, it
+    is offered no more and is listed under `given_up`.
 
     Order, delegated: jurisdictions by the owner's group, then the language with the fewest topics done (no language leads,
     T11), then code; topics by sources held, then open gaps naming them, then slug."""
@@ -2069,27 +2076,33 @@ def next_run(contract: dict = None) -> dict:
                                 *cfg["topic_also_strata"]]]
 
     def item(need, searches):
-        """(the strata still owed, the exec_id that completed the item or None)."""
-        first = [min((e for e, st in searches if st in group), default=None) for group in need]
-        owed = ["/".join(g) for g, e in zip(need, first) if e is None]
-        return owed, None if owed else max(first)
+        """What an item still owes, how often every owed kind has failed, and the search that ended its last turn."""
+        ran_at = [[e for e, _, st, ok in searches if ok and st in g] for g in need]
+        failed = [[(e, run) for e, run, st, ok in searches if not ok and st in g] for g in need]
+        owed = [i for i, done in enumerate(ran_at) if not done]
+        tries = min((len({run for _, run in failed[i]}) for i in owed), default=0)
+        turn = (max(e for i in owed for e, _ in failed[i]) if tries else 0) if owed else max(min(x) for x in ran_at)
+        return ["/".join(need[i]) for i in owed], tries, turn
 
     with connect(readonly=True) as conn:
-        by_topic, by_jur, instrument_runs = {}, {}, set()
-        ran = conn.execute(
-            "SELECT se.exec_id, se.created_by_session AS run, upper(se.language) AS lang, se.target_evidence_type AS stratum, "
+        by_topic, by_jur, begun = {}, {}, {}
+        logged = conn.execute(
+            f"SELECT se.exec_id, {_SEARCH_RAN} AS ok, se.created_by_session AS run, upper(se.language) AS lang, se.target_evidence_type AS stratum, "
             "COALESCE(s.merged_into, se.slug) AS slug, COALESCE(b.parent_code, se.jurisdiction) AS jur "
             "FROM search_executions se LEFT JOIN slugs s ON s.slug = se.slug "
             "LEFT JOIN base_jurisdictions b ON b.jurisdiction_code = se.jurisdiction "
-            f"WHERE {_SEARCH_RAN} AND se.origin = 'planned' AND se.mined_ref_id IS NULL").fetchall()
-        for r in ran:
-            if r["slug"] == cfg["jurisdiction_slug"] and r["stratum"] in cfg["jurisdiction_strata"][-1]:
-                instrument_runs.add((r["run"], r["jur"], r["lang"]))
-        for r in ran:
-            by_topic.setdefault((r["slug"], r["lang"]), []).append((r["exec_id"], r["stratum"]))
-            if (r["run"], r["jur"], r["lang"]) in instrument_runs and (
-                    r["stratum"] not in cfg["jurisdiction_strata"][-1] or r["slug"] == cfg["jurisdiction_slug"]):
-                by_jur.setdefault((r["jur"], r["lang"]), []).append((r["exec_id"], r["stratum"]))
+            "WHERE se.origin = 'planned' AND se.mined_ref_id IS NULL ORDER BY se.exec_id").fetchall()
+        instruments = lambda r: r["slug"] == cfg["jurisdiction_slug"] and r["stratum"] in cfg["jurisdiction_strata"][-1]  # noqa: E731
+        for r in logged:
+            if instruments(r):
+                begun.setdefault((r["jur"], r["lang"]), (r["exec_id"], r["run"]))
+        for r in logged:
+            row = (r["exec_id"], r["run"], r["stratum"], r["ok"])
+            by_topic.setdefault((r["slug"], r["lang"]), []).append(row)
+            first, run = begun.get((r["jur"], r["lang"]), (None, None))
+            if first and (r["exec_id"] >= first or r["run"] == run) and (
+                    r["stratum"] not in cfg["jurisdiction_strata"][-1] or instruments(r)):
+                by_jur.setdefault((r["jur"], r["lang"]), []).append(row)
         marks = lambda xs: ",".join("?" * len(xs))                          # noqa: E731
         topics = conn.execute(
             "SELECT s.slug, (SELECT count(*) FROM source_slug_links l JOIN evidence_sources e USING (ref_id) "
@@ -2108,26 +2121,30 @@ def next_run(contract: dict = None) -> dict:
     done_in, topics_owed, last_topic = {s["language"]: 0 for s in scope}, [], 0
     for lang in done_in:
         for t in topics:
-            owed, end = item(topic_need, by_topic.get((t["slug"], lang), []))
+            owed, tries, end = item(topic_need, by_topic.get((t["slug"], lang), []))
+            last_topic = max(last_topic, end)
+            done_in[lang] += not owed
             if owed:
-                topics_owed.append({**dict(t), "language": lang, "strata_owed": owed})
-            else:
-                done_in[lang] += 1
-                last_topic = max(last_topic, end)
+                topics_owed.append({**dict(t), "language": lang, "strata_owed": owed, "failed_tries": tries})
     groups = list(dbcore.schema_choices("base_jurisdictions", "research_priority") or [])
     jurs_owed, last_jur, turn = [], 0, None
     primary = [s for s in scope if s["role"] == "PRIMARY"]
     for s in primary:
-        owed, end = item(cfg["jurisdiction_strata"], by_jur.get((s["jurisdiction"], s["language"]), []))
-        if owed:
-            jurs_owed.append({"jurisdiction": s["jurisdiction"], "language": s["language"],
-                              "group": s["research_priority"], "strata_owed": owed, "open_gaps": s["open_gaps"]})
-        elif end > last_jur:
+        owed, tries, end = item(cfg["jurisdiction_strata"], by_jur.get((s["jurisdiction"], s["language"]), []))
+        if end > last_jur:
             last_jur, turn = end, s["language"]
-    jurs_owed.sort(key=lambda j: (groups.index(j["group"]) if j["group"] in groups else len(groups),
+        if owed:
+            jurs_owed.append({"jurisdiction": s["jurisdiction"], "language": s["language"], "group": s["research_priority"],
+                              "strata_owed": owed, "failed_tries": tries, "open_gaps": s["open_gaps"]})
+    jurs_owed.sort(key=lambda j: (j["failed_tries"], groups.index(j["group"]) if j["group"] in groups else len(groups),
                                   done_in[j["language"]], j["jurisdiction"], j["language"]))
-    topics_owed.sort(key=lambda t: done_in[t["language"]])                 # stable: the query's order holds within one
-    here = [t for t in topics_owed if t["language"] == turn] if jurs_owed else topics_owed
+    topics_owed.sort(key=lambda t: (t["failed_tries"], done_in[t["language"]]))  # stable: the query's order holds within one
+    n_jur, n_top = len(jurs_owed), len(topics_owed)
+    given_up = [i for i in jurs_owed + topics_owed if i["failed_tries"] >= cfg["max_tries"]]
+    jurs_owed = [j for j in jurs_owed if j["failed_tries"] < cfg["max_tries"]]
+    topics_owed = [t for t in topics_owed if t["failed_tries"] < cfg["max_tries"]]
+    fresh = [t for t in topics_owed if t["language"] == turn and not t["failed_tries"]]
+    here = fresh if jurs_owed else topics_owed
     if jurs_owed and (last_topic > last_jur or not here):
         kind, items, spare = "jurisdiction", jurs_owed, size["jurisdictions"]
     elif here:
@@ -2138,10 +2155,10 @@ def next_run(contract: dict = None) -> dict:
     phrases = [b for b in backlog if b["why"] == "phrases not adjudicated"]     # judged without reading a source again
     reading = [b for b in backlog if b not in phrases]
     return {"clear_first": phrases + reading[:size["backlog_sources"]], "kind": kind, "items": items[:spare],
-            "if_blocked": items[spare:2 * spare], "run_size": size,
+            "if_blocked": items[spare:2 * spare], "given_up": given_up, "run_size": size,
             "left": {"backlog": {w: sum(b["why"] == w for b in backlog) for w in dict.fromkeys(b["why"] for b in backlog)},
-                     "jurisdictions": f"{len(jurs_owed)} of {len(primary)}",
-                     "topics": f"{len(topics_owed)} of {len(topics) * len(done_in)}"}}
+                     "jurisdictions": f"{n_jur} of {len(primary)}",
+                     "topics": f"{n_top} of {len(topics) * len(done_in)}"}}
 
 
 def cell_status(parameter_id: int, identity: str = None, icf: str = None, needs: str = None,

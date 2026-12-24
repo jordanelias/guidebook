@@ -81,6 +81,8 @@ coverage:
   # Economics is out for now (owner, 2026-12-23, second statement). The slug is about grants, filed under another directory.
   excluded_directories: [economics]
   excluded_slugs: [jurisdiction-grant-programmes-comprehensive]
+  # After this many sessions have failed on every kind of search an item owes, the queue stops offering it and lists it.
+  max_tries: 3
   # One run's limits; why these numbers: .claude/commands/research-run.md.
   run_size: {jurisdictions: 1, topics: 2, parameter_units: 1, sources: 3, backlog_sources: 1, searches: 25}
 

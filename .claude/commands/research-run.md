@@ -24,23 +24,26 @@ call (`CLAUDE.md` section 4). Read `db.py issues --open`, so that a problem met 
   read against every parameter (`/run-pipeline from-evidence <ref_id>`): figures `only skimmed` are checked against the full text and their method amended,
   an open follow-up is resolved. A text that cannot be had takes `amend-source --field processing_blocked_reason`, and leaves the list.
 - `items`: the run's own work. unread_leads are candidates already found for a topic; settle those before searching for more.
-  An item that no engine will serve is logged as deferred with the reason, and the first of if_blocked is taken in its place.
+  A kind of search that no engine will serve is logged as deferred with the reason, and work from if_blocked is taken in its place; the
+  queue then puts the item behind the others and tries it again later. Name anything under given_up in the record.
 
 **3. Search** (`run-pipeline` section 2; `multilingual-research`), in the item's language, disabled people's own work first.
 
 - **A jurisdiction:** its disabled people's organisations (`co1`) and occupational therapy bodies (`co2`), each search under the topic it
   serves; then its standards and codes (`code`, `national_fw`) **under the slug `jurisdiction-matrix-accessibility-standards`**. All name the
-  jurisdiction, and all are logged in this session: that is how the queue knows the jurisdiction was covered.
+  jurisdiction. Log the search for standards even if the run must stop early: from that session on, the queue counts what was searched for the
+  jurisdiction, and a later run does only what strata_owed still names.
 - **A topic:** one search at least of each kind in strata_owed, under the topic's slug.
 - **A parameter unit:** offered only when everything has been covered once; `db.py worklist` gives its next search.
-- A search that finds nothing counts here only when it is a true absence (R14). A query badly put, or put to the wrong index, is put again in other words.
+- A search that finds nothing counts here only as a true absence, which needs an attested word (R14). Otherwise put it again in other words; if it
+  still finds nothing, log it with its class and go on, and the queue will try the item again later.
 - **Use the WebSearch tool for the web.** The harness saves its result list, and the search's line in `scratchpad/<session>/commands.jsonl` names the file
-  (result_artefact): pass that to `log-search --result-artefact`, with the query exactly as fired. Web engines fetched from the command line
+  (result_artefact): pass that to `log-search --result-artefact`, with the query exactly as fired and `--results-found` the number of results in the file. Web engines fetched from the command line
   refuse or answer with unrelated pages.
 - Plan (`log-search --dry-run`), search, and log in separate commands, one search at a time, before anything is admitted from it.
 
-**4. Size.** The limits are run_size in what `next-run` prints: one jurisdiction in one language, or two topics; at most 25 searches; at most **three
-sources read whole, the one from clear_first included**. The three runs by hand (2026-12-23 and 24) each admitted three sources with 20 to 25 searches
+**4. Size.** The limits are run_size in what `next-run` prints: items of one kind, searches, and
+**sources read whole, the one from clear_first included**. The three runs by hand (2026-12-23 and 24) each admitted three sources with 20 to 25 searches
 and took 55 to 70 minutes, most of it judging: three sources gave between 81 and 225 recorded statements, each needing a translation and a second
 reader. At that size every run finished; none had room for more. Stop searching at either limit. Leads beyond it are staged as candidates with their
 topic, not read.
@@ -65,7 +68,7 @@ hand fixes, **and the previous run's repairs, which nobody has read since they w
 
 ```
 python3 -c "import sqlite3; c=sqlite3.connect('file:data/guidebook.db?mode=ro',uri=True); print(c.execute('''SELECT DISTINCT p.subject_session, f.disposition_ref
-FROM adversarial_findings f JOIN adversarial_passes p USING (pass_id) WHERE f.disposition='REPAIRED' AND p.pass_id=(SELECT max(pass_id) FROM adversarial_passes)''').fetchall())"
+FROM adversarial_findings f JOIN adversarial_passes p USING (pass_id) WHERE f.disposition='REPAIRED' AND p.pass_id=(SELECT max(pass_id) FROM adversarial_passes WHERE subject_session LIKE '%-research-run-%')''').fetchall())"
 ```
 
 Run it before this run's own pass is recorded. Repair what the critic sustains in a second migration, or record the dispute with its reason.

@@ -264,6 +264,8 @@ try:
             w["result_artefact"]=save_result_list(root,open_session(root,d.get("session_id")),d,w["ts"])
         except Exception as exc:          # the ledger line lands whatever happens to the list, and says so
             w["result_artefact"]=None; w["result_error"]=f"{type(exc).__name__}: {exc}"
+        if w["tool"]=="WebSearch" and not w["result_artefact"]:
+            w.setdefault("result_error","no running session (scratchpad/CURRENT), or the response held no list")
         append_line(root, d.get("session_id"), w)
         sys.exit(0)
     ti=d.get("tool_input") or {}

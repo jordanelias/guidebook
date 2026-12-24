@@ -44,8 +44,8 @@ economics topics, records no economic finding, and repairs nothing that exists o
 
 | Work | One item | Count | What it yields |
 |---|---|---|---|
-| **Jurisdiction** | One jurisdiction: its disabled people's organisations and occupational therapy bodies first, then its standards and codes, each read once against every parameter | 26 | Current instruments, their figures, and the local words for each concept, which unlocks the 942 units that have none |
-| **Topic** | One topic in one language: lived experience and co-production, reviews, standards evidence, professional guidance, controlled research | 96 × 14 = 1,344 | Sources, new concepts, new parameters |
+| **Jurisdiction** | One jurisdiction: its disabled people's organisations and occupational therapy bodies first, then its standards and codes, each read once against every parameter | `next-run`, "left" | Current instruments, their figures, and the local words for each concept, which unlocks the 942 units that have none |
+| **Topic** | One topic in one language: lived experience and co-production, reviews, standards evidence, professional guidance, controlled research | `next-run`, "left" | Sources, new concepts, new parameters |
 | **Parameter** | One parameter in one language and jurisdiction, searched until it stops finding anything new (the rule already built) | 966, growing with each new parameter | A defensible statement that research is exhausted there |
 
 Coverage comes first (owner, 2026-12-23): runs alternate a jurisdiction with topics in its language or languages
@@ -170,7 +170,7 @@ should confirm it with a manually triggered run of the task.
 
 ## 7. Scale
 
-There are 26 jurisdiction items, 1,344 topic items and at least 966 parameter units, and a finished unit needs about
+There are 26 jurisdictions, some in more than one language, over 1,300 topic items (`next-run` prints both) and at least 966 parameter units, and a finished unit needs about
 eight counted searches at the least. At one unit per run, as in the trials, the whole is well over a thousand runs.
 Runs must therefore carry many items each, and the pace is set by how often pull requests are merged, since only one
 research pull request is open at a time.

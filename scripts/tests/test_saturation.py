@@ -695,10 +695,13 @@ record("Q02", "searches that name the country but never sought its instruments u
 other = next(x for x in ("EN", "DE", "FR") if x != L)
 ran("mobility-built-environment", "co1", L, J, "session_2026-01-02-jur")
 ran(JSLUG, "code", L, J, "session_2026-01-02-jur")
+owed_strata = next(i for i in db.next_run()["items"] if (i["jurisdiction"], i["language"]) == (J, L))["strata_owed"]
 ran("mobility-built-environment", "co2", L, J, "session_2026-01-02-jur", deferred_reason="the engine refused")
 ran("mobility-built-environment", "co2", other, J, "session_2026-01-02-jur")
 record("Q03", "a refused search, and one in another language, leave the jurisdiction owed", owed() == ALL_OWED)
-ran("mobility-built-environment", "co2", L, J, "session_2026-01-02-jur")
+ran("mobility-built-environment", "co2", L, J, "session_2026-01-03-resumed")
+record("Q03b", "a jurisdiction begun in one session is finished by another that runs only what was still owed",
+       owed_strata == ["co2"] and owed() == ALL_OWED - 1, owed_strata)
 q1 = db.next_run()
 record("Q04", "once its three kinds of search have run the jurisdiction is done and topics in its language are next",
        owed() == ALL_OWED - 1 and q1["kind"] == "topics" and {i["language"] for i in q1["items"]} == {L}
@@ -714,6 +717,19 @@ q3 = db.next_run()
 record("Q06", "when the topic is done the next run takes another jurisdiction, and the topic is not offered again",
        q3["kind"] == "jurisdiction" and (q3["items"][0]["jurisdiction"], q3["items"][0]["language"]) != (J, L)
        and int(q3["left"]["topics"].split()[0]) == int(q0["left"]["topics"].split()[0]) - 1, q3)
+
+# An item no engine will serve must not hold the queue: it gives way, is tried again, and is given up in the open.
+stuck = q3["items"][0]
+name = lambda i: (i["jurisdiction"], i["language"])                                                     # noqa: E731
+for n in range(1, COV["max_tries"] + 1):
+    for st in ("co1", "co2", "code"):
+        ran(JSLUG, st, stuck["language"], stuck["jurisdiction"], f"session_2026-01-1{n}-stuck", deferred_reason="refused")
+    q4 = db.next_run()
+    if n == 1:
+        record("Q06b", "after one failed run on a jurisdiction the queue takes topics in its language, not the same item again",
+               q4["kind"] == "topics" and q4["items"][0]["language"] == stuck["language"] and not q4["given_up"], q4)
+record("Q06c", "after the last allowed try the item is listed as given up and is still counted as owed",
+       [name(i) for i in q4["given_up"]] == [name(stuck)] and owed() == ALL_OWED - 1, q4["given_up"])
 
 # The end of the coverage stage, on one language and jurisdiction and the topics of one directory.
 conn = raw()

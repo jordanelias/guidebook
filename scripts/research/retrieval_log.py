@@ -1431,7 +1431,8 @@ def check_artefact_link(rel_path, *, mined_ref_id=None, query_text=None):
                 if normalise_quote(root_rec["query"]) != normalise_quote(query_text):
                     raise ValueError(f"{rel_path!r}: is the result list of the web search {root_rec['query']!r}, not of "
                                      f"this query.")
-                return {"root": f"{root_session}/{root_rec['artefact']}", "query": root_rec["query"]}
+                return {"root": f"{root_session}/{root_rec['artefact']}", "query": root_rec["query"],
+                        "results": len(json.loads(read_artefact_bytes(rel_path))["results"])}
             host, value = identifying_locator(root_rec.get("url"))
             # query_text is prose that often embeds the verbatim, still percent-encoded
             # URL (log-search's own `--query-text` on batch 19: "...%22Templer%22...").
