@@ -580,7 +580,7 @@ A Status may add the standing of one part (`; the columns: DERIVED`) and, once, 
 - **Status:** RULED
 
 ### grey
-- **Means:** Grey-literature basis; how it is marked is held in `governance/tier-system.md` §5 (read it there). `derive_tier` computes `evidence_type = 'grey'` to its tier. A commissioned report that nothing outside its authors reviewed is grey unless a disability institute published it ("grey unless it's a disability institute", owner, 2026-12-24, OD-172).
+- **Means:** Grey-literature basis; how it is marked is held in `governance/tier-system.md` §5 (read it there). `derive_tier` computes `evidence_type = 'grey'` to its tier. A commissioned report that nothing outside its authors reviewed is grey unless a disability institute published it ("grey unless it's a disability institute", owner, 2026-12-24, OD-172); REF-01126 is the one exception ("make it an exception, tier 3 research", owner, 2026-12-24).
 - **Authority:** `governance/tier-system.md` §5; "Owner correction 2026-11-14 (last) — the warning triangle replaces the circle for a value from a grey or unverified source"; `derive_tier`.
 - **Not:** a quasi-tier beside the ladder — `governance/functional-taxonomy.md:359` — superseded; ○ for grey — the stale marker carriers (see **marker**). Which stored fact (`evidence_type`, `source_type`, `grey_flag`, `metadata_quality`) makes a basis grey at another tier is not ruled.
 - **Status:** OWNER DECISION NEEDED; open: section 7 item 15
