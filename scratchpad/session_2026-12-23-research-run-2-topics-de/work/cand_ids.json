@@ -43,5 +43,124 @@
 "l4": {
 "ref_id": "REF-01132",
 "dry_run": false
+},
+"d1": {
+"candidate_id": "256",
+"dry_run": false
+},
+"d1r": {
+"candidate_id": 256,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01126",
+"suggested_slug": "accessible-design-failures-poor-performance"
+},
+"d1l": {
+"exec_id": 397,
+"ref_id": "REF-01126",
+"changed": true,
+"edge_added": true,
+"candidates": [
+256
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"d2": {
+"candidate_id": "257",
+"dry_run": false
+},
+"d2r": {
+"candidate_id": 257,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01127",
+"suggested_slug": "accessible-design-failures-poor-performance"
+},
+"d2l": {
+"exec_id": 399,
+"ref_id": "REF-01127",
+"changed": true,
+"edge_added": true,
+"candidates": [
+257
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"d3": {
+"candidate_id": "258",
+"dry_run": false
+},
+"d3r": {
+"candidate_id": 258,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01128",
+"suggested_slug": "stair-ramp-threshold-biomechanics-accessibility"
+},
+"d3l": {
+"exec_id": 392,
+"ref_id": "REF-01128",
+"changed": true,
+"edge_added": true,
+"candidates": [
+258
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"c1": {
+"candidate_id": "259",
+"dry_run": false
+},
+"c2": {
+"candidate_id": "260",
+"dry_run": false
+},
+"c3": {
+"candidate_id": "261",
+"dry_run": false
+},
+"c4": {
+"candidate_id": "262",
+"dry_run": false
+},
+"c5": {
+"candidate_id": "263",
+"dry_run": false
+},
+"c6": {
+"candidate_id": "264",
+"dry_run": false
+},
+"c7": {
+"candidate_id": "265",
+"dry_run": false
+},
+"c8": {
+"candidate_id": "266",
+"dry_run": false
+},
+"c9": {
+"candidate_id": "267",
+"dry_run": false
+},
+"c10": {
+"candidate_id": "268",
+"dry_run": false
+},
+"c11": {
+"candidate_id": "269",
+"dry_run": false
 }
 }
