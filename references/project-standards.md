@@ -10596,3 +10596,9 @@ OD-178 STATUS: REFERRED BACK TO THE OWNER
 - **OD-179: what grade does REF-01162 take?** A report by the Institute of Transport Economics (2023) on sound at home and hearing loss, from a project made with the association of hard-of-hearing people, reviewed by a named colleague inside the institute. A commissioned report that nothing outside its authors reviewed is grey unless a disability institute published it (OD-172, OD-175); the colleague is not an author but is inside the publisher. Held as grey meanwhile. Recorder's recommendation: keep it grey, since a review inside the publishing house is not an outside review.
 
 OD-179 STATUS: REFERRED BACK TO THE OWNER
+
+## Registration 2026-12-24 — OD-180: whose grade does a figure carry when a source takes it from a rule and asks for it as its own?
+
+- **OD-180: the source's grade or the rule's?** Example: an institute for blind people asks for a door threshold of at most 13 mm and marks it as taken from the Quebec building code. It shows the institute's full circle; read in the code itself it would show the code's weaker mark. The 2026-12-07 answer ("T2") graded such publications and did not say where their figures originate. Options: (a) the source's grade, as now; (b) the rule's grade unless a study confirms the figure; (c) the source's grade for disability organisations and institutes, the rule's for everyone else. The repair session's computation on a scratch copy: (b) changes the state, marker or value of 44 of 605 cells. Recommendation of the adjudicator and the recorder: (b). Until answered, (a) stands, and each such row names its rule so that any answer can be applied without rereading the sources. Full draft: `scratchpad/session_2026-12-24-repair-run-4-to-8/qc-report.md`.
+
+OD-180 STATUS: REFERRED BACK TO THE OWNER
