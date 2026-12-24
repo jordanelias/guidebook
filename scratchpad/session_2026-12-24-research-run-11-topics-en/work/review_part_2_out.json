@@ -1,0 +1,529 @@
+{
+ "checked": [
+  3229,
+  3230,
+  3231,
+  3232,
+  3233,
+  3234,
+  3235,
+  3236,
+  3237,
+  3238,
+  3239,
+  3240,
+  3241,
+  3242,
+  3243,
+  3244,
+  3245,
+  3246,
+  3247,
+  3248,
+  3249,
+  3250,
+  3251,
+  3252,
+  3253,
+  3254,
+  3255,
+  3256,
+  3257,
+  3258,
+  3259,
+  3260,
+  3261,
+  3262,
+  3263,
+  3264,
+  3265,
+  3266,
+  3267,
+  3268,
+  3269,
+  3270,
+  3271,
+  3272,
+  3273,
+  3274,
+  3275,
+  3276,
+  3277,
+  3278,
+  3279,
+  3280,
+  3281,
+  3282,
+  3283,
+  3284,
+  3285,
+  3286,
+  3287,
+  3288,
+  3289,
+  3290,
+  3291,
+  3292,
+  3293,
+  3294,
+  3295,
+  3296,
+  3297,
+  3298,
+  3299,
+  3300,
+  3301,
+  3302,
+  3303,
+  3304,
+  3305,
+  3306,
+  3307,
+  3308,
+  3309,
+  3310,
+  3311,
+  3312,
+  3313,
+  3314,
+  3315,
+  3316,
+  3317,
+  3318,
+  3319,
+  3320,
+  3321,
+  3322,
+  3323,
+  3324,
+  3325,
+  3326,
+  3327,
+  3328,
+  3329,
+  3330,
+  3331,
+  3332,
+  3333,
+  3334,
+  3335,
+  3336,
+  3337,
+  3338,
+  3339,
+  3340,
+  3341,
+  3342,
+  3343,
+  3344,
+  3345,
+  3346,
+  3347,
+  3348,
+  3349,
+  3350,
+  3351,
+  3352,
+  3353,
+  3354,
+  3355,
+  3356,
+  3357,
+  3358,
+  3359,
+  3360,
+  3361,
+  3362,
+  3363,
+  3364,
+  3365,
+  3366,
+  3367,
+  3400,
+  3401
+ ],
+ "corrections": [
+  {
+   "id": 3232,
+   "field": "subject",
+   "now": "level threshold",
+   "should_be": "Changes in level",
+   "why": "the clause bars any step on the floor of the room, not a zero-step entry at a doorway; 3148 in part 1 has the same mismatch"
+  },
+  {
+   "id": 3326,
+   "field": "subject",
+   "now": "level threshold",
+   "should_be": "Changes in level",
+   "why": "the clause bars any step on the floor of the guest room, not a zero-step entry at a doorway"
+  },
+  {
+   "id": 3234,
+   "field": "quote",
+   "now": "의 0.3미터 전면에는 점형블록을 설치하거나 시각장애인이 감지할 수 있도록 바닥재의 질감 등을 달리하여야 한다.",
+   "should_be": "화장실(장애인용 변기·세면대가 설치된 화장실이 일반 화장실과 별도로 설치된 경우에는 일반 화장실을 말한다)의 0.3미터 전면에는 점형블록을 설치하거나 시각장애인이 감지할 수 있도록 바닥재의 질감 등을 달리하여야 한다.",
+   "why": "quote starts at the particle 의; the place it speaks of, and the general-toilet proviso, are cut off"
+  },
+  {
+   "id": 3234,
+   "field": "english",
+   "now": "Dot blocks shall be laid 0.3 m in front, or the texture of the floor or the like shall be made different so that people with visual disabilities can detect it.",
+   "should_be": "Dot blocks shall be laid 0.3 m in front of the toilet room (where a toilet room with a toilet and washbasin for disabled people is provided separately from the general toilet room, this means the general toilet room), or the texture of the floor or the like shall be made different so that people with visual disabilities can detect it.",
+   "why": "to match the whole quote"
+  },
+  {
+   "id": 3234,
+   "field": "setting",
+   "now": "before a toilet room",
+   "should_be": "before a toilet room; where the toilet for disabled people is separate, this means the general toilet room",
+   "why": "condition of the clause dropped"
+  },
+  {
+   "id": 3235,
+   "field": "setting",
+   "now": "braille sign that tells the men's from the women's toilet, on the wall beside the door",
+   "should_be": "braille sign that tells the men's from the women's toilet, on the wall beside the door; where the toilet for disabled people is separate, this means the general toilet room",
+   "why": "condition of the clause dropped"
+  },
+  {
+   "id": 3236,
+   "field": "setting",
+   "now": "door of a toilet room",
+   "should_be": "door of a toilet room; where the toilet for disabled people is separate, this means the general toilet room",
+   "why": "condition of the clause dropped; without it the row reads as the door of the separate accessible toilet"
+  },
+  {
+   "id": 3237,
+   "field": "setting",
+   "now": "door of a toilet room for users of sports wheelchairs in a sports building",
+   "should_be": "door of a toilet room for users of sports wheelchairs in a sports building; where the toilet for disabled people is in the general toilet room, this means the general toilet room",
+   "why": "condition of the clause dropped (here 함께 설치된 경우, not 별도로)"
+  },
+  {
+   "id": 3239,
+   "field": "quote",
+   "now": "의 위치를 쉽게 알 수 있도록 하기 위하여 안내표시와 함께 음성유도장치를 설치하여야 한다.",
+   "should_be": "장애인복지시설은 시각장애인이 화장실(장애인용 변기·세면대가 설치된 화장실이 일반 화장실과 별도로 설치된 경우에는 일반 화장실을 말한다)의 위치를 쉽게 알 수 있도록 하기 위하여 안내표시와 함께 음성유도장치를 설치하여야 한다.",
+   "why": "quote starts at the particle 의; who must do it, for whom and of what place are cut off"
+  },
+  {
+   "id": 3239,
+   "field": "english",
+   "now": "so that its place can easily be known, a device that guides by voice shall be fitted together with the sign.",
+   "should_be": "Welfare buildings for disabled people shall fit a device that guides by voice together with the sign, so that people with visual disabilities can easily know where the toilet room is (where a toilet room with a toilet and washbasin for disabled people is provided separately from the general toilet room, this means the general toilet room).",
+   "why": "to match the whole quote"
+  },
+  {
+   "id": 3239,
+   "field": "setting",
+   "now": "toilet in a welfare building for disabled people",
+   "should_be": "toilet in a welfare building for disabled people; where the toilet for disabled people is separate, this means the general toilet room",
+   "why": "condition of the clause dropped"
+  },
+  {
+   "id": 3260,
+   "field": "setting",
+   "now": "upright grab rail beside a toilet",
+   "should_be": "upright grab rail beside a toilet; fixed to the floor instead where the safety of the rail or the like makes the wall difficult",
+   "why": "the 다만 exception on fixing is in neither setting nor quote"
+  },
+  {
+   "id": 3261,
+   "field": "setting",
+   "now": "upright grab rail beside a toilet; its lower end",
+   "should_be": "upright grab rail beside a toilet; its lower end; where it is joined to the level rail, its lower end is at the height of that rail instead",
+   "why": "13.나.(3)(라) replaces the 0.6 m when the two rails are joined"
+  },
+  {
+   "id": 3282,
+   "field": "subject",
+   "now": "full-height mirror",
+   "should_be": "mirror over a washbasin",
+   "why": "전면거울 is drawn on PDF p. 15 as a mirror covering the wall above the basin, starting at about 0.9 m; it does not reach the floor and is not on a wall along which people walk. No subject in parts 1 and 2 fits (part 1 mirror is defined as inside a lift car)"
+  },
+  {
+   "id": 3282,
+   "field": "english",
+   "now": "the upper part of the mirror may lean forward by about 15 degrees, or a full-length mirror may be fitted.",
+   "should_be": "the upper part of the mirror may lean forward by about 15 degrees, or a mirror over the whole front wall may be fitted.",
+   "why": "전면거울 is not a full-length mirror; the figure on PDF p. 15 shows a wall-wide mirror above the basin"
+  },
+  {
+   "id": 3284,
+   "field": "english",
+   "now": "In front of the bath an activity space shall be kept that a person can enter seated in a wheelchair.",
+   "should_be": "In front of the bath an activity space shall be kept in which a person can come close while seated in a wheelchair.",
+   "why": "접근 is to approach the bath, not to enter the space"
+  },
+  {
+   "id": 3344,
+   "field": "english",
+   "now": "In front of the reception counter or worktop an activity space shall be kept that a person can enter seated in a wheelchair.",
+   "should_be": "In front of the reception counter or worktop an activity space shall be kept in which a person can come close while seated in a wheelchair.",
+   "why": "접근 is to approach, not to enter"
+  },
+  {
+   "id": 3348,
+   "field": "english",
+   "now": "In front of the ticket office, vending machine or drinking fountain an activity space shall be kept that a person can enter seated in a wheelchair.",
+   "should_be": "In front of the ticket office, vending machine or drinking fountain an activity space shall be kept in which a person can come close while seated in a wheelchair.",
+   "why": "접근 is to approach, not to enter"
+  },
+  {
+   "id": 3290,
+   "field": "groups",
+   "now": "LMB d440 A-PRECISION BLIND b210 A-NOSIGHT",
+   "should_be": "LMB d440 A-PRECISION",
+   "why": "this row is the easy-to-use form of the tap; the braille half is row 3291 (compare 3238)"
+  },
+  {
+   "id": 3291,
+   "field": "groups",
+   "now": "LMB d440 A-PRECISION BLIND b210 A-NOSIGHT",
+   "should_be": "BLIND b210 A-NOSIGHT",
+   "why": "this row is the braille; fine hand use belongs to 3290 (compare 3279)"
+  },
+  {
+   "id": 3292,
+   "field": "subject",
+   "now": "adjustable shower head",
+   "should_be": "reach height",
+   "why": "the clause asks for a place reached while seated and an easy form such as a lever; it does not say that the height of the shower can be set"
+  },
+  {
+   "id": 3301,
+   "field": "subject",
+   "now": "adjustable shower head",
+   "should_be": "reach height",
+   "why": "the clause asks for a place reached while seated and an easy form such as a lever; it does not say that the height of the shower can be set"
+  },
+  {
+   "id": 3305,
+   "field": "subject",
+   "now": "storage reached from a wheelchair",
+   "should_be": "knee and toe clearance height",
+   "why": "the value is the room for knees and footrest beneath the storage; the present subject is about storage in a home and reaching into it"
+  },
+  {
+   "id": 3308,
+   "field": "subject",
+   "now": "contrast with their background",
+   "should_be": "tactile walking surface indicator",
+   "why": "the present definition is about letters or symbols of a sign, key or screen; the clause is about the colour of paving blocks"
+  },
+  {
+   "id": 3308,
+   "field": "role",
+   "now": "claim",
+   "should_be": "condition",
+   "why": "the clause is an exception (other colour allowed) to yellow in principle"
+  },
+  {
+   "id": 3308,
+   "field": "setting",
+   "now": "tactile paving",
+   "should_be": "tactile paving where yellow is like the colour of the floor and hard to tell from it; an exception",
+   "why": "condition missing from the setting"
+  },
+  {
+   "id": 3310,
+   "field": "value",
+   "now": "햇빛이나 불빛 등에 반사되거나",
+   "should_be": "햇빛이나 불빛 등에 반사되거나 눈, 비 등에 미끄러지기 쉬운 재질을 사용하여서는 아니 된다",
+   "why": "the cut value says only \"reflects\"; the prohibition is lost, so it reads the wrong way round"
+  },
+  {
+   "id": 3310,
+   "field": "groups",
+   "now": "BLIND b210 A-NOSIGHT MOB d450 A-STABLE",
+   "should_be": "BLIND b210 A-NOSIGHT",
+   "why": "walking stability belongs to the slip half, row 3309"
+  },
+  {
+   "id": 3313,
+   "field": "setting",
+   "now": "tactile paving",
+   "should_be": "tactile paving; may be stuck on where the structure of the building or the floor material makes setting in impossible or plainly difficult",
+   "why": "the 다만 exception is in neither setting nor quote"
+  },
+  {
+   "id": 3319,
+   "field": "quote",
+   "now": "청각장애인을 위하여 비상벨설비 주변에는 점멸형태",
+   "should_be": "청각장애인을 위하여 비상벨설비 주변에는 점멸형태의 비상경보등을 함께 설치하고,",
+   "why": "quote stops at the page break before its noun and verb"
+  },
+  {
+   "id": 3319,
+   "field": "value",
+   "now": "비상벨설비 주변에는 점멸형태",
+   "should_be": "점멸형태의 비상경보등",
+   "why": "the value names no device; the lights are what is required"
+  },
+  {
+   "id": 3319,
+   "field": "english",
+   "now": "for people with hearing disabilities, beside the emergency bell, [emergency lights] of a flashing kind",
+   "should_be": "for people with hearing disabilities, flashing emergency alarm lights shall be fitted together around the emergency bell,",
+   "why": "to match the whole quote, with the duty kept"
+  },
+  {
+   "id": 3319,
+   "field": "section",
+   "now": "별표 1, 18, PDF p. 17",
+   "should_be": "별표 1, 18, PDF p. 17-18",
+   "why": "the clause runs over the page"
+  },
+  {
+   "id": 3321,
+   "field": "subject",
+   "now": "accessible housing",
+   "should_be": "accessible guest room",
+   "why": "a guest room or bedroom of a lodging is not a dwelling for full use by disabled occupants; no subject in parts 1 and 2 fits"
+  },
+  {
+   "id": 3337,
+   "field": "value",
+   "now": "시야를 가리지 않도록",
+   "should_be": "앞 좌석과의 거리는 일반 좌석의 1.5배 이상으로 하여",
+   "why": "the measure, at least 1.5 times the distance of ordinary seats, is left out of the value"
+  }
+ ],
+ "missed": [
+  {
+   "item": "13.나.(1)(마), PDF p. 11",
+   "quote": "다만, 휠체어사용자를 위하여 충분한 활동공간을 확보한 경우에는 안쪽으로 개폐되도록 할 수 있다.",
+   "what": "exception: a hinged cubicle door may open inwards; held only in the setting of 3251"
+  },
+  {
+   "item": "13.나.(3)(다), PDF p. 12",
+   "quote": "다만, 손잡이의 안전성 등 부득이한 사유로 벽에 설치하는 것이 곤란한 경우에는 바닥에 고정하여 설치하되, 손잡이의 아랫부분이 휠체어의 이동에 방해가 되지 아니하도록 하여야 한다.",
+   "what": "upright toilet rail fixed to the floor where the wall is difficult; its foot must not hinder a wheelchair"
+  },
+  {
+   "item": "13.나.(3)(라), PDF p. 12",
+   "quote": "장애인등의 이용편의를 위하여 수평손잡이와 수직손잡이는 이를 연결하여 설치할 수 있다. 이 경우 (다)의 수직손잡이의 제일 아랫부분의 높이는 연결되는 수평손잡이의 높이로 한다.",
+   "what": "level and upright toilet rails may be joined; lower end then at the height of the level rail"
+  },
+  {
+   "item": "13.나.(4)(다), PDF p. 13",
+   "quote": "공공업무시설, 병원, 문화 및 집회시설, 장애인복지시설, 휴게소 등은 대변기 칸막이 내부에 세면기와 샤워기를 설치할 수 있다. 이 경우 세면기는 변기의 앞쪽에 최소 규모로 설치하여 대변기 칸막이 내부에서 휠체어가 회전하는데 불편이 없도록 하여야 하며,",
+   "what": "washbasin and shower inside the cubicle (recommended); basin of the smallest size in front of the toilet so that a wheelchair can turn"
+  },
+  {
+   "item": "13.다.(2)(다), PDF p. 14",
+   "quote": "하단부가 휠체어의 이동에 방해가 되지 아니하도록 하여야 한다.",
+   "what": "lower part of the upright urinal rail must not hinder a wheelchair"
+  },
+  {
+   "item": "13.라.(1)(나), PDF p. 14",
+   "quote": "세면대의 하부는 무릎 및 휠체어의 발판이 들어갈 수 있도록 하여야 한다.",
+   "what": "knees and footrest fit beneath the washbasin"
+  },
+  {
+   "item": "14.가, PDF p. 15",
+   "quote": "욕실은 장애인등의 접근이 가능한 통로에 연결하여 설치하여야 한다.",
+   "what": "bathroom joined to an accessible way (13.가.(1)(가) has row 3230)"
+  },
+  {
+   "item": "15.가, PDF p. 15",
+   "quote": "샤워실 및 탈의실은 장애인등의 접근이 가능한 통로에 연결하여 설치하여야 한다.",
+   "what": "shower and changing rooms joined to an accessible way"
+  },
+  {
+   "item": "15.마.(1), PDF p. 16",
+   "quote": "수도꼭지는 광감지식·누름버튼식·레버식 등 사용하기 쉬운 형태로 설치하여야 하며, 냉·온수의 구분은 점자로 표시할 수 있다.",
+   "what": "shower-room tap: easy form required; braille for hot and cold only recommended, unlike the bathroom (14.마.(1))"
+  },
+  {
+   "item": "16.가.(2), PDF p. 16",
+   "quote": "그 높이는 바닥재의 높이와 동일하게 하여야 한다.",
+   "what": "tactile block level with the floor around it"
+  },
+  {
+   "item": "16.나.(3), PDF p. 17",
+   "quote": "다만, 건축물의 구조 또는 바닥재의 재질 등을 고려해볼 때 매립식으로 설치하는 것이 불가능하거나 현저히 곤란한 경우에는 부착식으로 설치할 수 있다.",
+   "what": "exception: stuck-on tactile blocks"
+  },
+  {
+   "item": "17.가.(2), PDF p. 17",
+   "quote": "일반안내도가 설치되어 있는 경우에는 점자를 병기하여 점자안내판에 갈음할 수 있다.",
+   "what": "braille added to a general plan may stand in for a braille board"
+  },
+  {
+   "item": "17.다, PDF p. 17",
+   "quote": "시각장애인용 유도신호장치는 음향·시각·음색 등을 고려하여 설치하여야 하고,",
+   "what": "guiding signal for people with visual disabilities: sound, sight and tone to be considered (required)"
+  },
+  {
+   "item": "18, PDF p. 17",
+   "quote": "시각 및 청각 장애인 경보ㆍ피난 설비는 「소방시설 설치 및 관리에 관한 법률」에 따른다.",
+   "what": "alarm and escape equipment follows the fire-fighting facilities Act"
+  },
+  {
+   "item": "19.가, PDF p. 18",
+   "quote": "승강기가 가동되지 아니할 때에도 접근이 가능하도록 주출입층에 설치할 수 있다.",
+   "what": "guest room on the main entrance floor, reachable when the lift is out of use; recommended, not required"
+  },
+  {
+   "item": "19.다.(2), PDF p. 18",
+   "quote": "바닥표면은 미끄러지지 아니하는 재질로 평탄하게 마감하여야 한다.",
+   "what": "slip-resistant, flat floor of a guest room"
+  },
+  {
+   "item": "19.라.(2), PDF p. 18",
+   "quote": "객실등에 화장실 및 욕실을 설치하는 경우에는 제13호가목(2)(가)ㆍ(3)(나), 나목(1)부터 (3)까지ㆍ(4)(가), 라목 및 제14호나목부터 마목까지의 규정을 적용한다.",
+   "what": "named toilet and bathroom rules apply to the toilet and bathroom of a guest room"
+  },
+  {
+   "item": "20.나.(1), PDF p. 18-19",
+   "quote": "휠체어사용자를 위한 관람석은 이동식 좌석 또는 접이식 좌석을 사용하여 마련하여야 한다.",
+   "what": "wheelchair places made with movable or folding seats"
+  },
+  {
+   "item": "27.가, PDF p. 21",
+   "quote": "임산부 등을 위한 휴게시설은 휠체어 사용자 및 유모차가 접근가능한 위치에 설치하여야 한다.",
+   "what": "rest room for pregnant women and others where wheelchairs and pushchairs can come"
+  },
+  {
+   "item": "27.나.(1), PDF p. 21",
+   "quote": "임산부 등을 위한 휴게시설에는 수유실로 사용할 수 있는 장소를 별도로 마련하되, 기저귀교환대, 세면대 등의 설비를 갖추어야 한다.",
+   "what": "separate place for nursing, with changing table and washbasin"
+  },
+  {
+   "item": "27.나.(2), PDF p. 21",
+   "quote": "하부에는 휠체어의 발판이 들어갈 수 있도록 설치하여야 한다.",
+   "what": "footrest of a wheelchair fits beneath changing table and washbasin"
+  },
+  {
+   "item": "27.나.(3), PDF p. 21",
+   "quote": "공간의 효율적인 이용을 위하여 기저귀교환대는 접이식으로 설치할 수 있다.",
+   "what": "folding changing table; recommended, not required"
+  },
+  {
+   "item": "28.가, PDF p. 21",
+   "quote": "공중전화는 장애인 등의 접근이 가능한 보도 또는 통로에 설치하여야 한다.",
+   "what": "public telephone on an accessible footway or passage"
+  },
+  {
+   "item": "29.가, PDF p. 21",
+   "quote": "우체통은 장애인등의 접근이 가능한 보도 또는 통로에 설치하여야 한다.",
+   "what": "post box on an accessible footway or passage"
+  },
+  {
+   "item": "13.나 figures, PDF p. 13",
+   "quote": "0.3m; 0.6m; 0.8m",
+   "what": "figure only: fixed level rail begins 0.3 m from the back wall and is 0.6 m long; door opening 0.8 m drawn for the existing-building cubicle, which conflicts with the 0.9 m of (1)(다)"
+  },
+  {
+   "item": "13.다 figure, PDF p. 14",
+   "quote": "0.3m",
+   "what": "figure only: 0.3 m from the cross rail to the front end of the level urinal rails"
+  },
+  {
+   "item": "15.마.(3) figure, PDF p. 16",
+   "quote": "1m; 0.35m",
+   "what": "figure only: shower tap at a height of 1 m, and the upright rail 0.35 m from the corner"
+  }
+ ]
+}

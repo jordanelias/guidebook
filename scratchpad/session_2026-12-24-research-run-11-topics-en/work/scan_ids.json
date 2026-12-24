@@ -30,7 +30,7 @@
 "REF-01031.1": {
 "scan_id": 214,
 "ref_id": "REF-01031",
-"catalogue_version": 127,
+"catalogue_version": 129,
 "file": "session_2026-10-01-research-batch-23/b71c64f1a9b3125f-text.txt",
 "pages_read": 22,
 "pages_total": 22,
@@ -63,7 +63,7 @@
 "REF-01185.1": {
 "scan_id": 215,
 "ref_id": "REF-01185",
-"catalogue_version": 127,
+"catalogue_version": 129,
 "file": "session_2026-12-24-research-run-11-topics-en/f8eefdfef9ed9d5c-full-text.txt",
 "pages_read": 3,
 "pages_total": 3,
@@ -78,7 +78,7 @@
 "REF-01186.1": {
 "scan_id": 216,
 "ref_id": "REF-01186",
-"catalogue_version": 127,
+"catalogue_version": 129,
 "file": "session_2026-12-24-research-run-11-topics-en/56452fb0e3a3e91e-full-text.txt",
 "pages_read": 29,
 "pages_total": 29,

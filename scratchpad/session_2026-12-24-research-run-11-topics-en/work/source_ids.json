@@ -1,11 +1,79 @@
 {
+"B": {
+"ref_id": "REF-01185",
+"linked_slug": "acoustics-speech-intelligibility-disability",
+"local_ref_id": "GB-80",
+"dry_run": false
+},
+"H": {
+"ref_id": "REF-01186",
+"linked_slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "DK-80",
+"dry_run": false
+},
+"Bn": {
+"ref_id": "REF-01185",
+"field": "notes",
+"changed": true,
+"was_chars": 0,
+"now_chars": 427
+},
+"Hn": {
+"ref_id": "REF-01186",
+"field": "notes",
+"changed": true,
+"was_chars": 0,
+"now_chars": 199
+},
 "B.c": {
 "candidate_id": "641",
 "dry_run": false
 },
+"B.r": {
+"candidate_id": 641,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01185",
+"suggested_slug": "acoustics-speech-intelligibility-disability"
+},
+"B.l": {
+"exec_id": 514,
+"ref_id": "REF-01185",
+"changed": true,
+"edge_added": true,
+"candidates": [
+641
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
 "H.c": {
 "candidate_id": "642",
 "dry_run": false
+},
+"H.r": {
+"candidate_id": 642,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01186",
+"suggested_slug": "stair-ramp-threshold-biomechanics-accessibility"
+},
+"H.l": {
+"exec_id": 518,
+"ref_id": "REF-01186",
+"changed": true,
+"edge_added": true,
+"candidates": [
+642
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
 },
 "bs.c": {
 "candidate_id": "643",
@@ -146,73 +214,5 @@
 "now": "PENDING-VERIFICATION",
 "admitted_ref_id": null,
 "suggested_slug": "acoustics-speech-intelligibility-disability"
-},
-"B": {
-"ref_id": "REF-01185",
-"linked_slug": "acoustics-speech-intelligibility-disability",
-"local_ref_id": "GB-80",
-"dry_run": false
-},
-"H": {
-"ref_id": "REF-01186",
-"linked_slug": "stair-ramp-threshold-biomechanics-accessibility",
-"local_ref_id": "DK-80",
-"dry_run": false
-},
-"Bn": {
-"ref_id": "REF-01185",
-"field": "notes",
-"changed": true,
-"was_chars": 0,
-"now_chars": 427
-},
-"Hn": {
-"ref_id": "REF-01186",
-"field": "notes",
-"changed": true,
-"was_chars": 0,
-"now_chars": 199
-},
-"B.r": {
-"candidate_id": 641,
-"was": "PENDING-VERIFICATION",
-"now": "ADMITTED",
-"admitted_ref_id": "REF-01185",
-"suggested_slug": "acoustics-speech-intelligibility-disability"
-},
-"B.l": {
-"exec_id": 514,
-"ref_id": "REF-01185",
-"changed": true,
-"edge_added": true,
-"candidates": [
-641
-],
-"results_admitted": {
-"was": 0,
-"now": 1
-},
-"other_admitting_execs": []
-},
-"H.r": {
-"candidate_id": 642,
-"was": "PENDING-VERIFICATION",
-"now": "ADMITTED",
-"admitted_ref_id": "REF-01186",
-"suggested_slug": "stair-ramp-threshold-biomechanics-accessibility"
-},
-"H.l": {
-"exec_id": 518,
-"ref_id": "REF-01186",
-"changed": true,
-"edge_added": true,
-"candidates": [
-642
-],
-"results_admitted": {
-"was": 0,
-"now": 1
-},
-"other_admitting_execs": []
 }
 }

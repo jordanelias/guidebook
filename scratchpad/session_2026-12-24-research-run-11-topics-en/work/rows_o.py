@@ -245,3 +245,87 @@ X = [
  ("apw", "1.가.(1)", "휠체어사용자가 통행할|하여야 한다.", "approach path on a site", "W", "The effective width of the approach path shall be at least 1.2 m so that wheelchair users can pass.", [(4, "1.2", "m", ">=")], {}),
  ("cow15", "7.가", "복도의 양옆에|할 수 있다.", "corridor with rooms on both sides", "W", "where there are rooms on both sides of the corridor, it may be at least 1.5 m.", [(4, "1.5", "m", ">=")], r),
 ]
+# What the second readers corrected before anything was written for good (review_part_1_out.json, review_part_2_out.json)
+def ed(tag, **k):
+    i = [n for n, x in enumerate(X) if x[0] == tag]; assert len(i) == 1, tag; x = list(X[i[0]])
+    for f, v in k.items(): x[["tag", "it", "q", "st", "g", "en", "tg", "o"].index(f)] = v
+    X[i[0]] = tuple(x)
+GT = "; where the toilet for disabled people is separate, this means the general toilet room"
+FD = "; it may be left out only over the part that a fire door or the like takes up"
+PV = "(where a toilet room with a toilet and washbasin for disabled people is provided separately from the general toilet room, this means the general toilet room)"
+CW = "an activity space shall be kept in which a person can come close while seated in a wheelchair."
+ed("pksize", st="parking bay for disabled people, not parallel to the way", tg=[("N:baywz", "3.3", "m", ">=", "width; the drawing on p. 2 counts a hatched zone of 1.0 m and a bay of 2.3 m in it"), (96, "5", "m", ">=", "length")])
+ed("rastr", o=dict(role="condition")); ed("drsill", o=dict(role="condition"))
+ed("pkway", tg=[(4, "1.2", "m", ">="), ("TERM-332", "자동차가 다니는 길과 분리하여"), (112, "높이차이를 없애고")])
+ed("pkflat", tg=[(112, "승하차에 지장을 주는 높이차이가 없어야")]); ed("colev", tg=[(112, "높이차이를 두어서는 아니된다")]); ed("gflat", tg=[(112, "높이차이를 두어서는 아니된다")]); ed("phlev", tg=[(112, "높이차이를 두어서는 아니된다")]); ed("bfl", tg=[(112, "탈의실의 바닥면과 동일하게")])
+ed("tfloor", tg=[(112, "높이차이를 두어서는 아니되며"), ("TERM-263", "물에 젖어도 미끄러지지 아니하는 재질")])
+ed("apgrate", tg=[(39, "2", "cm", "<="), (112, "그 표면은 접근로와 동일한 높이가 되도록")])
+ed("kerbc", tg=[("V:surf", "색상과 질감은 접근로의 바닥재와 다르게")])
+ed("pkcross", tg=[("V:surf", "색상과 질감은 바닥재와 다르게")], st="place where the way on foot crosses the way of the cars in a car park; colour alone where another texture cannot be laid, or only with marked difficulty, in the underground car park of an existing building")
+ed("stedge", tg=[("N:sfoot", "2", "cm", ">=")])
+ed("livoice", tg=[("V:liftv", "점멸등이 켜짐과 동시에 음성으로 선택된 층수를 안내")]); ed("lidir", tg=[("V:liftv", "음성으로 출입구의 방향을 알려주어야 한다")])
+ed("cosoft", st="floor of a corridor, for a person who falls")
+ed("pkloc", q="건축물의 부설주차장과|설치하여야 한다.", st="car park attached to a building, and car park under item 2 하(1) of Annex 1 of the Decree", en="In a car park attached to a building and in a car park under item 2 하(1) of Annex 1 of the Decree, the parking area for disabled people shall be placed closest to the entrance of the building that disabled people and others can use or to the lift for disabled people.")
+ed("corail", q="「장애인복지법」 제58조에|설치하여야 한다.", st="corridor of a welfare building for disabled or old people or of a hospital" + FD, en="In welfare facilities for disabled people under Article 58 of the Act on Welfare of Persons with Disabilities, in medical institutions of hospital level under Article 3 of the Medical Service Act and in welfare facilities for older people under Article 31 of the Welfare of Older Persons Act, a handrail shall run without a break along both sides of the corridor.")
+ed("strail", st="stair" + FD)
+LP = "The control panel for wheelchair users inside the lift shall be fitted as a horizontal panel on the right side as one enters, at a height of about 0.85 m above the floor, and so that it does not overlap the level handrail."
+ed("lipan", en=LP, st="control panel for wheelchair users in a lift car; the left side is allowed where the car has a floor of at least 1.4 m by 1.4 m")
+ed("cokick", st="wall of a corridor, from 0.15 m to 0.35 m above the floor")
+ed("wlland", st="landing of a wheelchair lift, one at the top and one at the foot of the stair", tg=[(48, "1.4", "m", ">=", "side of the square"), ("TERM-140", "탑승자 스스로 휠체어리프트를 사용할 수 있는 설비")])
+ed("rest30", tg=[(67, "30", "m", "="), (35, "1.5", "m", ">=", "side of the square")]); ed("raland", st="beginning, end, turns and landings of a ramp; side of the square")
+ed("raw9", st="ramp where a building is extended, reconstructed, rebuilt, moved, thoroughly repaired or put to another use and 1.2 m is hard to get; a relaxation", en="where a building is extended, reconstructed, rebuilt, moved, thoroughly repaired or put to another use and it is difficult to obtain an effective width of at least 1.2 m, this may be relaxed to 0.9 m.")
+ed("escst", tg=[("TERM-418", "3매 이상 수평상태로 이용할 수 있게")])
+ed("tdots", q="화장실(장애인용 변기·세면대가|달리하여야 한다.", st="before a toilet room" + GT, en=f"Dot blocks shall be laid 0.3 m in front of the toilet room {PV}, or the texture of the floor or the like shall be made different so that people with visual disabilities can detect it.")
+ed("tsign", st="braille sign that tells the men's from the women's toilet, on the wall beside the door" + GT); ed("tdoor", st="door of a toilet room" + GT)
+ed("tdoors", st="door of a toilet room for users of sports wheelchairs in a sports building; where the toilet for disabled people is in the general toilet room, this means the general toilet room")
+ed("tvoice", q="장애인복지시설은 시각장애인이|설치하여야 한다.", st="toilet in a welfare building for disabled people" + GT, en=f"Welfare buildings for disabled people shall fit a device that guides by voice together with the sign, so that people with visual disabilities can easily know where the toilet room is {PV}.")
+ed("tvert", st="upright grab rail beside a toilet; fixed to the floor instead where the safety of the rail or the like makes the wall difficult", tg=[("N:gblen", "0.9", "m", ">="), (87, "0.6", "m", "approx", "its lower end; where it is joined to the level rail, its lower end is at the height of that rail instead")])
+ed("wbtilt", tg=[("V:wmir", "전면거울을 설치할 수 있다")], en="the upper part of the mirror may lean forward by about 15 degrees, or a mirror over the whole front wall may be fitted.")
+ed("bspace", en="In front of the bath " + CW); ed("ctsp", en="In front of the reception counter or worktop " + CW); ed("tksp", en="In front of the ticket office, vending machine or drinking fountain " + CW)
+ed("btap", q="수도꼭지는 광감지식|설치 하여야 하며,", g="H", en="The tap shall be of a form that is easy to use, such as light-sensing, push-button or lever,", tg=[("TERM-167", "사용하기 쉬운 형태")])
+ed("bshow", tg=[(25, "앉은 채 손이 도달할 수 있는 위치")]); ed("sshow", tg=[(25, "앉은 채 손이 도달할 수 있는 위치")])
+ed("slock", tg=[(25, "0.4 to 1.2", "m", "between"), (28, "하부는 무릎 및 휠체어의 발판이 들어갈 수 있도록")])
+ed("tbcol", q="점자블록의 색상은|사용하되,", tg=[("TERM-223", "원칙적으로 황색으로 사용하되")], en="The colour of the tactile blocks shall in principle be yellow,")
+ed("tbout", g="B", tg=[("TERM-139", "햇빛이나 불빛 등에 반사되거나 눈, 비 등에 미끄러지기 쉬운 재질을 사용하여서는 아니 된다"), ("TERM-263", "눈, 비 등에 미끄러지기 쉬운 재질을 사용하여서는 아니 된다")])
+ed("tbset", st="tactile paving; may be stuck on where the structure of the building or the floor material makes setting in impossible or plainly difficult")
+ed("alflash", st="around the emergency bell of a building; the sentence runs on over the page and names what is to be fitted, emergency lights")
+ed("groom", tg=[("V:guest", "식당·로비 등 공용공간에 접근하기 쉬운 곳")])
+ed("serow", tg=[("TERM-364", "앞 좌석과의 거리는 일반 좌석의 1.5배 이상으로 하여")])
+X += [
+ ("dome", "16.가.(4)", "돌출점의 높이는|하여야 한다.", "dots of a dot block; the annex allows 0.1 cm more or less", "B", "the height of the raised dots shall be 0.6 ± 0.1 cm.", [(20, "0.6", "cm", "=")], {}),
+ ("bar", "16.가.(6)", "돌출선의 높이는|하여야 한다.", "lines of a line block; the annex allows 0.1 cm more or less", "B", "the height of the raised lines shall be 0.5 ± 0.1 cm.", [(19, "0.5", "cm", "=")], {}),
+ ("ofsign", "6.다.(2)", "건축물안의 공중의|하여야 한다.", "braille sign with the name of the room beside the door of an office or the like that is mainly for use by the public", "B", "On the wall beside the door of offices and the like in a building that are mainly for use by the public, a braille sign with the name of the room shall be fixed at a height of 1.5 m.", [(16, "1.5", "m", "=")], {}),
+ ("btapbr", "14.마.(1)", "냉·온수의 구분은 점자로|하여야 한다.", "tap in a bathroom", "B", "cold and hot water shall be told apart in braille.", [("TERM-221", "점자로 표시하여야 한다")], dict(pg=15)),
+ ("tbcol2", "16.가.(7)", "바닥재의 색상과 비슷하여|할 수 있다.", "tactile paving where yellow is like the colour of the floor and hard to tell from it; an exception", "B", "where it is like the colour of the floor and hard to tell from it, another colour may be used.", [("V:surf", "다른 색상으로 할 수 있다")], dict(role="condition")),
+ ("pkcol", "4.다.(1)", "장애인전용주차구역의 바닥면과|하여야 한다.", "mark for disabled people on the floor and line of a parking bay", "PK", "On the floor and the line of the parking area for disabled people the mark for disabled people shall be made, as in the figure below, in a colour that is easy for drivers to recognise.", [("TERM-027", "운전자가 식별하기 쉬운 색상으로")], {}),
+ ("pkplace", "4.다.(2)", "장애인전용주차구역 안내표지는|않아야 한다.", "sign of a parking area for disabled people", "PK B", "The sign of the parking area for disabled people shall be fixed or set up in a place in the car park that is easy to notice, and shall not hinder the passage of people on foot.", [("TERM-027", "주차장 안의 식별하기 쉬운 장소에"), ("TERM-237", "보행자의 통행을 방해하지 않아야 한다")], {}),
+ ("wlinst", "11.가.(2)", "작동설명서를|부착하여야 한다.", "landing of a wheelchair lift", "W", "instructions for use shall be put up.", [("V:instr", "작동설명서를 부착하여야 한다")], {}),
+ ("libtn", "9.다.(3)", "조작설비의 형태는|시각장애인 등이 감지할 수 있도", "controls of a lift; the sentence runs on over the page: the floor and so on in braille", "B", "The controls shall be of the button kind, [marked in braille] so that people with visual disabilities and others can detect", [("TERM-167", "조작설비의 형태는 버튼식으로 하되")], {}),
+ ("litog", "9.라.(8)", "층수선택버튼이 토글방식인|하여야 한다.", "floor buttons inside a lift that switch on and off", "B D", "Where the buttons that choose the floor are of the toggle kind, at the first press the light shall go on and a voice shall say the floor chosen, and at the second press the light shall go out and a voice shall say that it is cancelled.", [("V:liftv", "점멸등이 꺼지면서 취소라는 음성안내가 나오도록")], {}),
+ ("tdin", "13.나.(1)(마)", "휠체어사용자를 위하여 충분한|할 수 있다.", "hinged door of a toilet cubicle with room enough for a wheelchair user inside; an exception", "W", "where enough activity space is kept for a wheelchair user, it may open inwards.", [("TERM-251", "안쪽으로 개폐되도록 할 수 있다")], dict(role="condition")),
+ ("tvfl", "13.나.(3)(다)", "손잡이의 안전성 등|하여야 한다.", "upright grab rail beside a toilet where the wall cannot take it", "T", "where it is difficult to fit it to the wall for unavoidable reasons such as the safety of the rail, it shall be fixed to the floor, and the lower part of the rail shall not hinder the movement of a wheelchair.", [("TERM-008", "손잡이의 아랫부분이 휠체어의 이동에 방해가 되지 아니하도록")], {}),
+ ("tjoin", "13.나.(3)(라)", "장애인등의 이용편의를 위하여 수평|할 수 있다.|", "level and upright grab rails beside a toilet", "T", "For the convenience of disabled people and others the level and the upright grab rail may be joined.", [("TERM-008", "이를 연결하여 설치할 수 있다")], r),
+ ("tcomb", "13.나.(4)(다)", "공공업무시설, 병원|할 수 있다.", "toilet cubicle of an office of public service, hospital, hall for culture or gatherings, welfare building for disabled people or rest area", "T", "In public offices, hospitals, buildings for culture and gatherings, welfare buildings for disabled people, rest areas and the like a washbasin and a shower may be fitted inside the toilet cubicle.", [("TERM-009", "대변기 칸막이 내부에 세면기와 샤워기를 설치할 수 있다")], r),
+ ("tcomb2", "13.나.(4)(다)", "세면기는 변기의|하여야 하며,", "washbasin inside a toilet cubicle", "W", "the washbasin shall be of the smallest size and fitted in front of the toilet, so that a wheelchair can turn inside the cubicle without trouble,", [("V:room", "휠체어가 회전하는데 불편이 없도록")], {}),
+ ("ulow", "13.다.(2)(다)", "하단부가 휠체어의|하여야 한다.", "upright grab rails beside a urinal", "T", "their lower part shall not hinder the movement of a wheelchair.", [("TERM-008", "하단부가 휠체어의 이동에 방해가 되지 아니하도록")], {}),
+ ("wbk", "13.라.(1)(나)", "세면대의 하부는|하여야 한다.", "beneath a washbasin; for the footrest too", "K", "Beneath the washbasin there shall be room for the knees and the footrest of a wheelchair.", [(28, "무릎 및 휠체어의 발판이 들어갈 수 있도록")], {}),
+ ("bway", "14.가", "욕실은 장애인등의|하여야 한다.", "bathroom", "SH", "The bathroom shall be joined to a way that disabled people and others can reach.", [("TERM-009", "장애인등의 접근이 가능한 통로에 연결하여")], {}),
+ ("sway", "15.가", "샤워실 및 탈의실은|한다.", "shower room and changing room", "SH", "The shower room and the changing room shall be joined to a way that disabled people and others can reach.", [("TERM-009", "장애인등의 접근이 가능한 통로에 연결하여")], {}),
+ ("stap", "15.마.(1)", "수도꼭지는 광감지식|하여야 하며,", "tap in a shower room", "H", "The tap shall be of a form that is easy to use, such as light-sensing, push-button or lever,", [("TERM-167", "사용하기 쉬운 형태")], dict(pg=16)),
+ ("stapbr", "15.마.(1)", "냉·온수의 구분은 점자로|할 수 있다.", "tap in a shower room", "B", "cold and hot water may be told apart in braille.", [("TERM-221", "점자로 표시할 수 있다")], dict(rec=1, pg=16)),
+ ("tblev", "16.가.(2)", "그 높이는 바닥재의|하여야 한다.", "tactile paving", "B W", "its height shall be the same as the height of the floor.", [(112, "바닥재의 높이와 동일하게")], dict(pg=16)),
+ ("mapalt", "17.가.(2)", "일반안내도가 설치되어|할 수 있다.", "building with a general plan on the wall", "B", "Where a general guide plan is fitted, braille may be added to it in place of a braille guide board.", [("TERM-222", "점자를 병기하여 점자안내판에 갈음할 수 있다")], r),
+ ("spsig", "17.다", "시각장애인용 유도신호장치는|하여야 하고,", "guiding signal for people with visual disabilities", "B", "A guiding signal for people with visual disabilities shall be fitted with thought for sound, sight and tone,", [("TERM-272", "음향·시각·음색 등을 고려하여")], {}),
+ ("gmain", "19.가", "승강기가 가동되지|할 수 있다.", "guest room or bedroom for disabled people", "W", "they may be placed on the floor of the main entrance so that they can be reached also when the lift is out of use.", [("V:guest", "주출입층에 설치할 수 있다")], r),
+ ("gslip", "19.다.(2)", "바닥표면은 미끄러지지|하여야 한다.", "floor of a guest room", "P", "The surface of the floor shall be finished flat in a material that is not slippery.", [("TERM-263", "미끄러지지 아니하는 재질로 평탄하게")], dict(pg=18)),
+ ("nway", "27.가", "임산부 등을 위한|하여야 한다.", "rest room for pregnant women and others", "W", "The rest room for pregnant women and others shall be placed where wheelchair users and pushchairs can come.", [("V:nurs", "휠체어 사용자 및 유모차가 접근가능한 위치에")], dict(pg=21)),
+ ("nfoot", "27.나.(2)", "하부에는 휠체어의 발판이|한다.", "beneath the changing table and washbasin in the rest room for pregnant women and others", "K", "beneath them there shall be room for the footrest of a wheelchair.", [(28, "하부에는 휠체어의 발판이 들어갈 수 있도록")], dict(pg=21)),
+ ("phway", "28.가", "공중전화는 장애인|하여야 한다.", "public telephone", "W", "A public telephone shall be placed on a footway or passage that disabled people and others can reach.", [("V:phone", "장애인 등의 접근이 가능한 보도 또는 통로에")], {}),
+ ("poway", "29.가", "우체통은 장애인등의|하여야 한다.", "post box", "W", "A post box shall be placed on a footway or passage that disabled people and others can reach.", [("V:phone", "장애인등의 접근이 가능한 보도 또는 통로에")], {}),
+]
+ed("tjoin", q="장애인등의 이용편의를 위하여 수평|설치할 수 있다.")
+# the reading of the changed rows (review_part_4_out.json)
+ed("pkplace", g="PK", tg=[("TERM-027", "주차장 안의 식별하기 쉬운 장소에")])
+X.append(("pkpass", "4.다.(2)", "보행자의 통행을|않아야 한다.", "sign of a parking area for disabled people", "B W", "it shall not hinder the passage of people on foot.", [("TERM-237", "보행자의 통행을 방해하지 않아야 한다")], {}))
+ed("mapalt", st="building where a general guide plan is fitted; an exception: the plan with braille added may stand in for the braille guide board", o=dict(role="condition"), tg=[("TERM-221", "점자를 병기하여 점자안내판에 갈음할 수 있다")])
+ed("nway", q="임산부 등을 위한 휴게시설은|하여야 한다.")

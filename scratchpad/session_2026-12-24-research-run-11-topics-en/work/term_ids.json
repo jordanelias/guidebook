@@ -338,272 +338,323 @@
 "created_by_session": "session_2026-12-24-research-run-11-topics-en",
 "dry_run": false
 },
-"k 접근로의 기울기.obs": {
+"surf.obs": {
 "observation_id": 918,
 "created": true,
 "verbatim": "scoped"
 },
-"k 접근로의 기울기.adj": {
+"surf.term": {
+"term_id": "TERM-450",
+"canonical_en": "contrast of a surface or edge with the floor beside it",
 "adjudication_id": 935,
+"from_surface_form": "색상과 질감",
+"from_ref_id": "REF-01031",
+"form_id": 3068,
+"form": "색상과 질감",
+"form_language": "ko",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"surf.decl": {
+"term_id": "TERM-450",
+"canonical_en": "contrast of a surface or edge with the floor beside it",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-11-topics-en",
+"dry_run": false
+},
+"baywz.obs": {
+"observation_id": 919,
+"created": true,
+"verbatim": "scoped"
+},
+"baywz.term": {
+"term_id": "TERM-451",
+"canonical_en": "width of a parking bay with the zone beside it",
+"adjudication_id": 936,
+"from_surface_form": "장애인전용주차구역의 크기",
+"from_ref_id": "REF-01031",
+"form_id": 3069,
+"form": "장애인전용주차구역의 크기",
+"form_language": "ko",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"baywz.par": {
+"parameter_id": 128,
+"term_id": "TERM-451",
+"canonical_en": "width of a parking bay with the zone beside it",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 936,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162983711",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "별표 1, 4.나.(1)",
+"quantity_kind_ref_id": "REF-01031",
+"quantity_kind_quote": "장애인전용주차구역의 크기는 주차대수 1대에 대하여 폭 3.3미터 이상, 길이 5미터 이상으로 하여야 한다.",
+"dry_run": false
+},
+"sfoot.obs": {
+"observation_id": 920,
+"created": true,
+"verbatim": "scoped"
+},
+"sfoot.term": {
+"term_id": "TERM-452",
+"canonical_en": "height of an edge at the foot of a stair railing",
+"adjudication_id": 937,
+"from_surface_form": "추락방지턱",
+"from_ref_id": "REF-01031",
+"form_id": 3070,
+"form": "추락방지턱",
+"form_language": "ko",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"sfoot.par": {
+"parameter_id": 129,
+"term_id": "TERM-452",
+"canonical_en": "height of an edge at the foot of a stair railing",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 937,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162983711",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "별표 1, 8.바.(1)",
+"quantity_kind_ref_id": "REF-01031",
+"quantity_kind_quote": "계단의 측면에 난간을 설치하는 경우에는 난간하부에 바닥면으로부터 높이 2센티미터 이상의 추락방지턱을 설치할 수 있다.",
+"dry_run": false
+},
+"liftv.obs": {
+"observation_id": 921,
+"created": true,
+"verbatim": "scoped"
+},
+"liftv.term": {
+"term_id": "TERM-453",
+"canonical_en": "voice that confirms a choice or a direction in a lift",
+"adjudication_id": 938,
+"from_surface_form": "음성으로 선택된 층수를 안내",
+"from_ref_id": "REF-01031",
+"form_id": 3071,
+"form": "음성으로 선택된 층수를 안내",
+"form_language": "ko",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"liftv.decl": {
+"term_id": "TERM-453",
+"canonical_en": "voice that confirms a choice or a direction in a lift",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-11-topics-en",
+"dry_run": false
+},
+"wmir.obs": {
+"observation_id": 922,
+"created": true,
+"verbatim": "scoped"
+},
+"wmir.term": {
+"term_id": "TERM-454",
+"canonical_en": "mirror over the whole wall or leaning forward at a washbasin",
+"adjudication_id": 939,
+"from_surface_form": "전면거울",
+"from_ref_id": "REF-01031",
+"form_id": 3072,
+"form": "전면거울",
+"form_language": "ko",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"wmir.decl": {
+"term_id": "TERM-454",
+"canonical_en": "mirror over the whole wall or leaning forward at a washbasin",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-11-topics-en",
+"dry_run": false
+},
+"guest.obs": {
+"observation_id": 923,
+"created": true,
+"verbatim": "scoped"
+},
+"guest.term": {
+"term_id": "TERM-455",
+"canonical_en": "guest room for disabled people",
+"adjudication_id": 940,
+"from_surface_form": "장애인용 객실",
+"from_ref_id": "REF-01031",
+"form_id": 3073,
+"form": "장애인용 객실",
+"form_language": "ko",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"guest.decl": {
+"term_id": "TERM-455",
+"canonical_en": "guest room for disabled people",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-11-topics-en",
+"dry_run": false
+},
+"instr.obs": {
+"observation_id": 924,
+"created": true,
+"verbatim": "scoped"
+},
+"instr.term": {
+"term_id": "TERM-456",
+"canonical_en": "instructions for use beside a lift",
+"adjudication_id": 941,
+"from_surface_form": "작동설명서",
+"from_ref_id": "REF-01031",
+"form_id": 3074,
+"form": "작동설명서",
+"form_language": "ko",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"instr.decl": {
+"term_id": "TERM-456",
+"canonical_en": "instructions for use beside a lift",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-11-topics-en",
+"dry_run": false
+},
+"nurs.obs": {
+"observation_id": 925,
+"created": true,
+"verbatim": "scoped"
+},
+"nurs.term": {
+"term_id": "TERM-457",
+"canonical_en": "rest room for pregnant women and parents",
+"adjudication_id": 942,
+"from_surface_form": "임산부 등을 위한 휴게시설",
+"from_ref_id": "REF-01031",
+"form_id": 3075,
+"form": "임산부 등을 위한 휴게시설",
+"form_language": "ko",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"nurs.decl": {
+"term_id": "TERM-457",
+"canonical_en": "rest room for pregnant women and parents",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-11-topics-en",
+"dry_run": false
+},
+"phone.obs": {
+"observation_id": 926,
+"created": true,
+"verbatim": "scoped"
+},
+"phone.term": {
+"term_id": "TERM-458",
+"canonical_en": "public telephone or post box on an accessible way",
+"adjudication_id": 943,
+"from_surface_form": "장애인 등의 접근이 가능한 보도 또는 통로",
+"from_ref_id": "REF-01031",
+"form_id": 3076,
+"form": "장애인 등의 접근이 가능한 보도 또는 통로",
+"form_language": "ko",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"phone.decl": {
+"term_id": "TERM-458",
+"canonical_en": "public telephone or post box on an accessible way",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-11-topics-en",
+"dry_run": false
+},
+"lean.obs": {
+"observation_id": 927,
+"created": true,
+"verbatim": "scoped"
+},
+"lean.term": {
+"term_id": "TERM-459",
+"canonical_en": "leaning against the kitchen counter",
+"adjudication_id": 944,
+"from_surface_form": "leaning against the kitchen counter",
+"from_ref_id": "REF-01186",
+"form_id": 3077,
+"form": "leaning against the kitchen counter",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"lean.decl": {
+"term_id": "TERM-459",
+"canonical_en": "leaning against the kitchen counter",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-11-topics-en",
+"dry_run": false
+},
+"view.obs": {
+"observation_id": 928,
+"created": true,
+"verbatim": "scoped"
+},
+"view.term": {
+"term_id": "TERM-460",
+"canonical_en": "visual access to speech",
+"adjudication_id": 945,
+"from_surface_form": "visual access to speech",
+"from_ref_id": "REF-01185",
+"form_id": 3078,
+"form": "visual access to speech",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"view.decl": {
+"term_id": "TERM-460",
+"canonical_en": "visual access to speech",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-11-topics-en",
+"dry_run": false
+},
+"k 접근로의 기울기.obs": {
+"observation_id": 929,
+"created": true,
+"verbatim": "scoped"
+},
+"k 접근로의 기울기.adj": {
+"adjudication_id": 946,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
 "k 접근로의 기울기.alias": {
 "term_id": "TERM-199",
 "alias": "접근로의 기울기",
-"language": "ko",
-"route": "observation",
-"form_id": 3068,
-"alias_type": "SYNONYM",
-"jurisdiction": "KOR",
-"attestation": "instrument",
-"also_an_alias_of": [],
-"seed_matches": [],
-"dry_run": false
-},
-"k 복도의 유효폭.obs": {
-"observation_id": 919,
-"created": true,
-"verbatim": "scoped"
-},
-"k 복도의 유효폭.adj": {
-"adjudication_id": 936,
-"outcome": "NAMES-EXISTING",
-"contested": false
-},
-"k 복도의 유효폭.alias": {
-"term_id": "TERM-002",
-"alias": "복도의 유효폭",
-"language": "ko",
-"route": "observation",
-"form_id": 3069,
-"alias_type": "SYNONYM",
-"jurisdiction": "KOR",
-"attestation": "instrument",
-"also_an_alias_of": [],
-"seed_matches": [],
-"dry_run": false
-},
-"k 경사로의 유효폭.obs": {
-"observation_id": 920,
-"created": true,
-"verbatim": "scoped"
-},
-"k 경사로의 유효폭.adj": {
-"adjudication_id": 937,
-"outcome": "NAMES-EXISTING",
-"contested": false
-},
-"k 경사로의 유효폭.alias": {
-"term_id": "TERM-002",
-"alias": "경사로의 유효폭",
-"language": "ko",
-"route": "observation",
-"form_id": 3070,
-"alias_type": "NARROWER",
-"jurisdiction": "KOR",
-"attestation": "instrument",
-"also_an_alias_of": [],
-"seed_matches": [],
-"dry_run": false
-},
-"k 경사로의 기울기.obs": {
-"observation_id": 921,
-"created": true,
-"verbatim": "scoped"
-},
-"k 경사로의 기울기.adj": {
-"adjudication_id": 938,
-"outcome": "NAMES-EXISTING",
-"contested": false
-},
-"k 경사로의 기울기.alias": {
-"term_id": "TERM-001",
-"alias": "경사로의 기울기",
-"language": "ko",
-"route": "observation",
-"form_id": 3071,
-"alias_type": "SYNONYM",
-"jurisdiction": "KOR",
-"attestation": "instrument",
-"also_an_alias_of": [],
-"seed_matches": [],
-"dry_run": false
-},
-"k 통과유효폭.obs": {
-"observation_id": 922,
-"created": true,
-"verbatim": "scoped"
-},
-"k 통과유효폭.adj": {
-"adjudication_id": 939,
-"outcome": "NAMES-EXISTING",
-"contested": false
-},
-"k 통과유효폭.alias": {
-"term_id": "TERM-021",
-"alias": "통과유효폭",
-"language": "ko",
-"route": "observation",
-"form_id": 3072,
-"alias_type": "SYNONYM",
-"jurisdiction": "KOR",
-"attestation": "instrument",
-"also_an_alias_of": [],
-"seed_matches": [],
-"dry_run": false
-},
-"k 문턱이나 높이차이.obs": {
-"observation_id": 923,
-"created": true,
-"verbatim": "scoped"
-},
-"k 문턱이나 높이차이.adj": {
-"adjudication_id": 940,
-"outcome": "NAMES-EXISTING",
-"contested": false
-},
-"k 문턱이나 높이차이.alias": {
-"term_id": "TERM-107",
-"alias": "문턱이나 높이차이",
-"language": "ko",
-"route": "observation",
-"form_id": 3073,
-"alias_type": "BROADER",
-"jurisdiction": "KOR",
-"attestation": "instrument",
-"also_an_alias_of": [],
-"seed_matches": [],
-"dry_run": false
-},
-"k 높이 차이.obs": {
-"observation_id": 924,
-"created": true,
-"verbatim": "scoped"
-},
-"k 높이 차이.adj": {
-"adjudication_id": 941,
-"outcome": "NAMES-EXISTING",
-"contested": false
-},
-"k 높이 차이.alias": {
-"term_id": "TERM-402",
-"alias": "높이 차이",
-"language": "ko",
-"route": "observation",
-"form_id": 3074,
-"alias_type": "SYNONYM",
-"jurisdiction": "KOR",
-"attestation": "instrument",
-"also_an_alias_of": [],
-"seed_matches": [],
-"dry_run": false
-},
-"k 연석의 높이.obs": {
-"observation_id": 925,
-"created": true,
-"verbatim": "scoped"
-},
-"k 연석의 높이.adj": {
-"adjudication_id": 942,
-"outcome": "NAMES-EXISTING",
-"contested": false
-},
-"k 연석의 높이.alias": {
-"term_id": "TERM-172",
-"alias": "연석의 높이",
-"language": "ko",
-"route": "observation",
-"form_id": 3075,
-"alias_type": "NARROWER",
-"jurisdiction": "KOR",
-"attestation": "instrument",
-"also_an_alias_of": [],
-"seed_matches": [],
-"dry_run": false
-},
-"k 수평면으로된 참.obs": {
-"observation_id": 926,
-"created": true,
-"verbatim": "scoped"
-},
-"k 수평면으로된 참.adj": {
-"adjudication_id": 943,
-"outcome": "NAMES-EXISTING",
-"contested": false
-},
-"k 수평면으로된 참.alias": {
-"term_id": "TERM-092",
-"alias": "수평면으로된 참",
-"language": "ko",
-"route": "observation",
-"form_id": 3076,
-"alias_type": "SYNONYM",
-"jurisdiction": "KOR",
-"attestation": "instrument",
-"also_an_alias_of": [],
-"seed_matches": [],
-"dry_run": false
-},
-"k 격자구멍 또는 틈새.obs": {
-"observation_id": 927,
-"created": true,
-"verbatim": "scoped"
-},
-"k 격자구멍 또는 틈새.adj": {
-"adjudication_id": 944,
-"outcome": "NAMES-EXISTING",
-"contested": false
-},
-"k 격자구멍 또는 틈새.alias": {
-"term_id": "TERM-122",
-"alias": "격자구멍 또는 틈새",
-"language": "ko",
-"route": "observation",
-"form_id": 3077,
-"alias_type": "SYNONYM",
-"jurisdiction": "KOR",
-"attestation": "instrument",
-"also_an_alias_of": [],
-"seed_matches": [],
-"dry_run": false
-},
-"k 장애인전용주차구역.obs": {
-"observation_id": 928,
-"created": true,
-"verbatim": "scoped"
-},
-"k 장애인전용주차구역.adj": {
-"adjudication_id": 945,
-"outcome": "NAMES-EXISTING",
-"contested": false
-},
-"k 장애인전용주차구역.alias": {
-"term_id": "TERM-027",
-"alias": "장애인전용주차구역",
-"language": "ko",
-"route": "observation",
-"form_id": 3078,
-"alias_type": "SYNONYM",
-"jurisdiction": "KOR",
-"attestation": "instrument",
-"also_an_alias_of": [],
-"seed_matches": [],
-"dry_run": false
-},
-"k 회전문.obs": {
-"observation_id": 929,
-"created": true,
-"verbatim": "scoped"
-},
-"k 회전문.adj": {
-"adjudication_id": 946,
-"outcome": "NAMES-EXISTING",
-"contested": false
-},
-"k 회전문.alias": {
-"term_id": "TERM-129",
-"alias": "회전문",
 "language": "ko",
 "route": "observation",
 "form_id": 3079,
@@ -614,19 +665,19 @@
 "seed_matches": [],
 "dry_run": false
 },
-"k 미닫이문.obs": {
+"k 복도의 유효폭.obs": {
 "observation_id": 930,
 "created": true,
 "verbatim": "scoped"
 },
-"k 미닫이문.adj": {
+"k 복도의 유효폭.adj": {
 "adjudication_id": 947,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"k 미닫이문.alias": {
-"term_id": "TERM-250",
-"alias": "미닫이문",
+"k 복도의 유효폭.alias": {
+"term_id": "TERM-002",
+"alias": "복도의 유효폭",
 "language": "ko",
 "route": "observation",
 "form_id": 3080,
@@ -637,42 +688,42 @@
 "seed_matches": [],
 "dry_run": false
 },
-"k 자동문.obs": {
+"k 경사로의 유효폭.obs": {
 "observation_id": 931,
 "created": true,
 "verbatim": "scoped"
 },
-"k 자동문.adj": {
+"k 경사로의 유효폭.adj": {
 "adjudication_id": 948,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"k 자동문.alias": {
-"term_id": "TERM-130",
-"alias": "자동문",
+"k 경사로의 유효폭.alias": {
+"term_id": "TERM-002",
+"alias": "경사로의 유효폭",
 "language": "ko",
 "route": "observation",
 "form_id": 3081,
-"alias_type": "SYNONYM",
+"alias_type": "NARROWER",
 "jurisdiction": "KOR",
 "attestation": "instrument",
 "also_an_alias_of": [],
 "seed_matches": [],
 "dry_run": false
 },
-"k 도어체크.obs": {
+"k 경사로의 기울기.obs": {
 "observation_id": 932,
 "created": true,
 "verbatim": "scoped"
 },
-"k 도어체크.adj": {
+"k 경사로의 기울기.adj": {
 "adjudication_id": 949,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"k 도어체크.alias": {
-"term_id": "TERM-132",
-"alias": "도어체크",
+"k 경사로의 기울기.alias": {
+"term_id": "TERM-001",
+"alias": "경사로의 기울기",
 "language": "ko",
 "route": "observation",
 "form_id": 3082,
@@ -683,19 +734,19 @@
 "seed_matches": [],
 "dry_run": false
 },
-"k 문이 닫히는 시간.obs": {
+"k 통과유효폭.obs": {
 "observation_id": 933,
 "created": true,
 "verbatim": "scoped"
 },
-"k 문이 닫히는 시간.adj": {
+"k 통과유효폭.adj": {
 "adjudication_id": 950,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"k 문이 닫히는 시간.alias": {
-"term_id": "TERM-367",
-"alias": "문이 닫히는 시간",
+"k 통과유효폭.alias": {
+"term_id": "TERM-021",
+"alias": "통과유효폭",
 "language": "ko",
 "route": "observation",
 "form_id": 3083,
@@ -706,22 +757,45 @@
 "seed_matches": [],
 "dry_run": false
 },
-"k 레버형.obs": {
+"k 문턱이나 높이차이.obs": {
 "observation_id": 934,
 "created": true,
 "verbatim": "scoped"
 },
-"k 레버형.adj": {
+"k 문턱이나 높이차이.adj": {
 "adjudication_id": 951,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"k 레버형.alias": {
-"term_id": "TERM-004",
-"alias": "레버형",
+"k 문턱이나 높이차이.alias": {
+"term_id": "TERM-107",
+"alias": "문턱이나 높이차이",
 "language": "ko",
 "route": "observation",
 "form_id": 3084,
+"alias_type": "BROADER",
+"jurisdiction": "KOR",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"k 높이 차이.obs": {
+"observation_id": 935,
+"created": true,
+"verbatim": "scoped"
+},
+"k 높이 차이.adj": {
+"adjudication_id": 952,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"k 높이 차이.alias": {
+"term_id": "TERM-402",
+"alias": "높이 차이",
+"language": "ko",
+"route": "observation",
+"form_id": 3085,
 "alias_type": "SYNONYM",
 "jurisdiction": "KOR",
 "attestation": "instrument",
@@ -729,42 +803,19 @@
 "seed_matches": [],
 "dry_run": false
 },
-"k 점형블록.obs": {
-"observation_id": 935,
-"created": true,
-"verbatim": "scoped"
-},
-"k 점형블록.adj": {
-"adjudication_id": 952,
-"outcome": "NAMES-EXISTING",
-"contested": false
-},
-"k 점형블록.alias": {
-"term_id": "TERM-010",
-"alias": "점형블록",
-"language": "ko",
-"route": "observation",
-"form_id": 3085,
-"alias_type": "NARROWER",
-"jurisdiction": "KOR",
-"attestation": "instrument",
-"also_an_alias_of": [],
-"seed_matches": [],
-"dry_run": false
-},
-"k 선형블록.obs": {
+"k 연석의 높이.obs": {
 "observation_id": 936,
 "created": true,
 "verbatim": "scoped"
 },
-"k 선형블록.adj": {
+"k 연석의 높이.adj": {
 "adjudication_id": 953,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"k 선형블록.alias": {
-"term_id": "TERM-010",
-"alias": "선형블록",
+"k 연석의 높이.alias": {
+"term_id": "TERM-172",
+"alias": "연석의 높이",
 "language": "ko",
 "route": "observation",
 "form_id": 3086,
@@ -775,29 +826,19 @@
 "seed_matches": [],
 "dry_run": false
 },
-"k 점자블록.obs": {
+"k 수평면으로된 참.obs": {
 "observation_id": 937,
 "created": true,
 "verbatim": "scoped"
 },
-"k 점자블록.adj": {
+"k 수평면으로된 참.adj": {
 "adjudication_id": 954,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"k 손잡이의 높이.obs": {
-"observation_id": 938,
-"created": true,
-"verbatim": "scoped"
-},
-"k 손잡이의 높이.adj": {
-"adjudication_id": 955,
-"outcome": "NAMES-EXISTING",
-"contested": false
-},
-"k 손잡이의 높이.alias": {
-"term_id": "TERM-115",
-"alias": "손잡이의 높이",
+"k 수평면으로된 참.alias": {
+"term_id": "TERM-092",
+"alias": "수평면으로된 참",
 "language": "ko",
 "route": "observation",
 "form_id": 3087,
@@ -808,19 +849,19 @@
 "seed_matches": [],
 "dry_run": false
 },
-"k 손잡이의 지름.obs": {
-"observation_id": 939,
+"k 격자구멍 또는 틈새.obs": {
+"observation_id": 938,
 "created": true,
 "verbatim": "scoped"
 },
-"k 손잡이의 지름.adj": {
-"adjudication_id": 956,
+"k 격자구멍 또는 틈새.adj": {
+"adjudication_id": 955,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"k 손잡이의 지름.alias": {
-"term_id": "TERM-174",
-"alias": "손잡이의 지름",
+"k 격자구멍 또는 틈새.alias": {
+"term_id": "TERM-122",
+"alias": "격자구멍 또는 틈새",
 "language": "ko",
 "route": "observation",
 "form_id": 3088,
@@ -831,19 +872,19 @@
 "seed_matches": [],
 "dry_run": false
 },
-"k 벽과 손잡이의 간격.obs": {
-"observation_id": 940,
+"k 장애인전용주차구역.obs": {
+"observation_id": 939,
 "created": true,
 "verbatim": "scoped"
 },
-"k 벽과 손잡이의 간격.adj": {
-"adjudication_id": 957,
+"k 장애인전용주차구역.adj": {
+"adjudication_id": 956,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"k 벽과 손잡이의 간격.alias": {
-"term_id": "TERM-205",
-"alias": "벽과 손잡이의 간격",
+"k 장애인전용주차구역.alias": {
+"term_id": "TERM-027",
+"alias": "장애인전용주차구역",
 "language": "ko",
 "route": "observation",
 "form_id": 3089,
@@ -854,42 +895,42 @@
 "seed_matches": [],
 "dry_run": false
 },
-"k 점자표지판.obs": {
-"observation_id": 941,
+"k 회전문.obs": {
+"observation_id": 940,
 "created": true,
 "verbatim": "scoped"
 },
-"k 점자표지판.adj": {
-"adjudication_id": 958,
+"k 회전문.adj": {
+"adjudication_id": 957,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"k 점자표지판.alias": {
-"term_id": "TERM-221",
-"alias": "점자표지판",
+"k 회전문.alias": {
+"term_id": "TERM-129",
+"alias": "회전문",
 "language": "ko",
 "route": "observation",
 "form_id": 3090,
-"alias_type": "NARROWER",
+"alias_type": "SYNONYM",
 "jurisdiction": "KOR",
 "attestation": "instrument",
 "also_an_alias_of": [],
 "seed_matches": [],
 "dry_run": false
 },
-"k 돌출폭.obs": {
-"observation_id": 942,
+"k 미닫이문.obs": {
+"observation_id": 941,
 "created": true,
 "verbatim": "scoped"
 },
-"k 돌출폭.adj": {
-"adjudication_id": 959,
+"k 미닫이문.adj": {
+"adjudication_id": 958,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"k 돌출폭.alias": {
-"term_id": "TERM-242",
-"alias": "돌출폭",
+"k 미닫이문.alias": {
+"term_id": "TERM-250",
+"alias": "미닫이문",
 "language": "ko",
 "route": "observation",
 "form_id": 3091,
@@ -900,19 +941,19 @@
 "seed_matches": [],
 "dry_run": false
 },
-"k 유효높이.obs": {
-"observation_id": 943,
+"k 자동문.obs": {
+"observation_id": 942,
 "created": true,
 "verbatim": "scoped"
 },
-"k 유효높이.adj": {
-"adjudication_id": 960,
+"k 자동문.adj": {
+"adjudication_id": 959,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"k 유효높이.alias": {
-"term_id": "TERM-061",
-"alias": "유효높이",
+"k 자동문.alias": {
+"term_id": "TERM-130",
+"alias": "자동문",
 "language": "ko",
 "route": "observation",
 "form_id": 3092,
@@ -923,19 +964,19 @@
 "seed_matches": [],
 "dry_run": false
 },
-"k 디딤판의 너비.obs": {
-"observation_id": 944,
+"k 도어체크.obs": {
+"observation_id": 943,
 "created": true,
 "verbatim": "scoped"
 },
-"k 디딤판의 너비.adj": {
-"adjudication_id": 961,
+"k 도어체크.adj": {
+"adjudication_id": 960,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"k 디딤판의 너비.alias": {
-"term_id": "TERM-206",
-"alias": "디딤판의 너비",
+"k 도어체크.alias": {
+"term_id": "TERM-132",
+"alias": "도어체크",
 "language": "ko",
 "route": "observation",
 "form_id": 3093,
@@ -946,19 +987,19 @@
 "seed_matches": [],
 "dry_run": false
 },
-"k 챌면의 높이.obs": {
-"observation_id": 945,
+"k 문이 닫히는 시간.obs": {
+"observation_id": 944,
 "created": true,
 "verbatim": "scoped"
 },
-"k 챌면의 높이.adj": {
-"adjudication_id": 962,
+"k 문이 닫히는 시간.adj": {
+"adjudication_id": 961,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"k 챌면의 높이.alias": {
-"term_id": "TERM-207",
-"alias": "챌면의 높이",
+"k 문이 닫히는 시간.alias": {
+"term_id": "TERM-367",
+"alias": "문이 닫히는 시간",
 "language": "ko",
 "route": "observation",
 "form_id": 3094,
@@ -969,19 +1010,19 @@
 "seed_matches": [],
 "dry_run": false
 },
-"k 승강기내부의 유효바닥면적.obs": {
-"observation_id": 946,
+"k 레버형.obs": {
+"observation_id": 945,
 "created": true,
 "verbatim": "scoped"
 },
-"k 승강기내부의 유효바닥면적.adj": {
-"adjudication_id": 963,
+"k 레버형.adj": {
+"adjudication_id": 962,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"k 승강기내부의 유효바닥면적.alias": {
-"term_id": "TERM-356",
-"alias": "승강기내부의 유효바닥면적",
+"k 레버형.alias": {
+"term_id": "TERM-004",
+"alias": "레버형",
 "language": "ko",
 "route": "observation",
 "form_id": 3095,
@@ -992,65 +1033,88 @@
 "seed_matches": [],
 "dry_run": false
 },
-"k 승강장바닥과 승강기바닥의 틈.obs": {
+"k 점형블록.obs": {
+"observation_id": 946,
+"created": true,
+"verbatim": "scoped"
+},
+"k 점형블록.adj": {
+"adjudication_id": 963,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"k 점형블록.alias": {
+"term_id": "TERM-010",
+"alias": "점형블록",
+"language": "ko",
+"route": "observation",
+"form_id": 3096,
+"alias_type": "NARROWER",
+"jurisdiction": "KOR",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"k 선형블록.obs": {
 "observation_id": 947,
 "created": true,
 "verbatim": "scoped"
 },
-"k 승강장바닥과 승강기바닥의 틈.adj": {
+"k 선형블록.adj": {
 "adjudication_id": 964,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"k 승강장바닥과 승강기바닥의 틈.alias": {
-"term_id": "TERM-368",
-"alias": "승강장바닥과 승강기바닥의 틈",
+"k 선형블록.alias": {
+"term_id": "TERM-010",
+"alias": "선형블록",
 "language": "ko",
 "route": "observation",
-"form_id": 3096,
-"alias_type": "SYNONYM",
+"form_id": 3097,
+"alias_type": "NARROWER",
 "jurisdiction": "KOR",
 "attestation": "instrument",
 "also_an_alias_of": [],
 "seed_matches": [],
 "dry_run": false
 },
-"k 되열림장치.obs": {
+"k 점자블록.obs": {
 "observation_id": 948,
 "created": true,
 "verbatim": "scoped"
 },
-"k 되열림장치.adj": {
+"k 점자블록.adj": {
 "adjudication_id": 965,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"k 되열림장치.alias": {
-"term_id": "TERM-382",
-"alias": "되열림장치",
+"k 점자블록.alias": {
+"term_id": "TERM-010",
+"alias": "점자블록",
 "language": "ko",
 "route": "observation",
-"form_id": 3097,
-"alias_type": "SYNONYM",
-"jurisdiction": "KOR",
+"form_id": 152,
+"promoted": true,
+"alias_type_kept": "SYNONYM",
 "attestation": "instrument",
 "also_an_alias_of": [],
 "seed_matches": [],
 "dry_run": false
 },
-"k 장애인용 승강기.obs": {
+"k 손잡이의 높이.obs": {
 "observation_id": 949,
 "created": true,
 "verbatim": "scoped"
 },
-"k 장애인용 승강기.adj": {
+"k 손잡이의 높이.adj": {
 "adjudication_id": 966,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"k 장애인용 승강기.alias": {
-"term_id": "TERM-014",
-"alias": "장애인용 승강기",
+"k 손잡이의 높이.alias": {
+"term_id": "TERM-115",
+"alias": "손잡이의 높이",
 "language": "ko",
 "route": "observation",
 "form_id": 3098,
@@ -1061,68 +1125,22 @@
 "seed_matches": [],
 "dry_run": false
 },
-"k 장애인용 에스컬레이터.obs": {
+"k 손잡이의 지름.obs": {
 "observation_id": 950,
 "created": true,
 "verbatim": "scoped"
 },
-"k 장애인용 에스컬레이터.adj": {
+"k 손잡이의 지름.adj": {
 "adjudication_id": 967,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"k 장애인용 에스컬레이터.alias": {
-"term_id": "TERM-418",
-"alias": "장애인용 에스컬레이터",
+"k 손잡이의 지름.alias": {
+"term_id": "TERM-174",
+"alias": "손잡이의 지름",
 "language": "ko",
 "route": "observation",
 "form_id": 3099,
-"alias_type": "NARROWER",
-"jurisdiction": "KOR",
-"attestation": "instrument",
-"also_an_alias_of": [],
-"seed_matches": [],
-"dry_run": false
-},
-"k 휠체어받침판의 유효면적.obs": {
-"observation_id": 951,
-"created": true,
-"verbatim": "scoped"
-},
-"k 휠체어받침판의 유효면적.adj": {
-"adjudication_id": 968,
-"outcome": "NAMES-EXISTING",
-"contested": false
-},
-"k 휠체어받침판의 유효면적.alias": {
-"term_id": "TERM-357",
-"alias": "휠체어받침판의 유효면적",
-"language": "ko",
-"route": "observation",
-"form_id": 3100,
-"alias_type": "NARROWER",
-"jurisdiction": "KOR",
-"attestation": "instrument",
-"also_an_alias_of": [],
-"seed_matches": [],
-"dry_run": false
-},
-"k 좌대의 높이.obs": {
-"observation_id": 952,
-"created": true,
-"verbatim": "scoped"
-},
-"k 좌대의 높이.adj": {
-"adjudication_id": 969,
-"outcome": "NAMES-EXISTING",
-"contested": false
-},
-"k 좌대의 높이.alias": {
-"term_id": "TERM-177",
-"alias": "좌대의 높이",
-"language": "ko",
-"route": "observation",
-"form_id": 3101,
 "alias_type": "SYNONYM",
 "jurisdiction": "KOR",
 "attestation": "instrument",
@@ -1130,19 +1148,65 @@
 "seed_matches": [],
 "dry_run": false
 },
-"k 등받이.obs": {
+"k 벽과 손잡이의 간격.obs": {
+"observation_id": 951,
+"created": true,
+"verbatim": "scoped"
+},
+"k 벽과 손잡이의 간격.adj": {
+"adjudication_id": 968,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"k 벽과 손잡이의 간격.alias": {
+"term_id": "TERM-205",
+"alias": "벽과 손잡이의 간격",
+"language": "ko",
+"route": "observation",
+"form_id": 3100,
+"alias_type": "SYNONYM",
+"jurisdiction": "KOR",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"k 점자표지판.obs": {
+"observation_id": 952,
+"created": true,
+"verbatim": "scoped"
+},
+"k 점자표지판.adj": {
+"adjudication_id": 969,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"k 점자표지판.alias": {
+"term_id": "TERM-221",
+"alias": "점자표지판",
+"language": "ko",
+"route": "observation",
+"form_id": 3101,
+"alias_type": "NARROWER",
+"jurisdiction": "KOR",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"k 돌출폭.obs": {
 "observation_id": 953,
 "created": true,
 "verbatim": "scoped"
 },
-"k 등받이.adj": {
+"k 돌출폭.adj": {
 "adjudication_id": 970,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"k 등받이.alias": {
-"term_id": "TERM-293",
-"alias": "등받이",
+"k 돌출폭.alias": {
+"term_id": "TERM-242",
+"alias": "돌출폭",
 "language": "ko",
 "route": "observation",
 "form_id": 3102,
@@ -1153,19 +1217,19 @@
 "seed_matches": [],
 "dry_run": false
 },
-"k 비상용 벨.obs": {
+"k 유효높이.obs": {
 "observation_id": 954,
 "created": true,
 "verbatim": "scoped"
 },
-"k 비상용 벨.adj": {
+"k 유효높이.adj": {
 "adjudication_id": 971,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"k 비상용 벨.alias": {
-"term_id": "TERM-417",
-"alias": "비상용 벨",
+"k 유효높이.alias": {
+"term_id": "TERM-061",
+"alias": "유효높이",
 "language": "ko",
 "route": "observation",
 "form_id": 3103,
@@ -1176,19 +1240,19 @@
 "seed_matches": [],
 "dry_run": false
 },
-"k 휴지걸이.obs": {
+"k 디딤판의 너비.obs": {
 "observation_id": 955,
 "created": true,
 "verbatim": "scoped"
 },
-"k 휴지걸이.adj": {
+"k 디딤판의 너비.adj": {
 "adjudication_id": 972,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"k 휴지걸이.alias": {
-"term_id": "TERM-424",
-"alias": "휴지걸이",
+"k 디딤판의 너비.alias": {
+"term_id": "TERM-206",
+"alias": "디딤판의 너비",
 "language": "ko",
 "route": "observation",
 "form_id": 3104,
@@ -1199,19 +1263,19 @@
 "seed_matches": [],
 "dry_run": false
 },
-"k 세면대의 상단높이.obs": {
+"k 챌면의 높이.obs": {
 "observation_id": 956,
 "created": true,
 "verbatim": "scoped"
 },
-"k 세면대의 상단높이.adj": {
+"k 챌면의 높이.adj": {
 "adjudication_id": 973,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"k 세면대의 상단높이.alias": {
-"term_id": "TERM-365",
-"alias": "세면대의 상단높이",
+"k 챌면의 높이.alias": {
+"term_id": "TERM-207",
+"alias": "챌면의 높이",
 "language": "ko",
 "route": "observation",
 "form_id": 3105,
@@ -1222,42 +1286,42 @@
 "seed_matches": [],
 "dry_run": false
 },
-"k 욕조의 높이.obs": {
+"k 승강기내부의 유효바닥면적.obs": {
 "observation_id": 957,
 "created": true,
 "verbatim": "scoped"
 },
-"k 욕조의 높이.adj": {
+"k 승강기내부의 유효바닥면적.adj": {
 "adjudication_id": 974,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"k 욕조의 높이.alias": {
-"term_id": "TERM-371",
-"alias": "욕조의 높이",
+"k 승강기내부의 유효바닥면적.alias": {
+"term_id": "TERM-356",
+"alias": "승강기내부의 유효바닥면적",
 "language": "ko",
 "route": "observation",
 "form_id": 3106,
-"alias_type": "NARROWER",
+"alias_type": "SYNONYM",
 "jurisdiction": "KOR",
 "attestation": "instrument",
 "also_an_alias_of": [],
 "seed_matches": [],
 "dry_run": false
 },
-"k 샤워용 접이식의자.obs": {
+"k 승강장바닥과 승강기바닥의 틈.obs": {
 "observation_id": 958,
 "created": true,
 "verbatim": "scoped"
 },
-"k 샤워용 접이식의자.adj": {
+"k 승강장바닥과 승강기바닥의 틈.adj": {
 "adjudication_id": 975,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"k 샤워용 접이식의자.alias": {
-"term_id": "TERM-254",
-"alias": "샤워용 접이식의자",
+"k 승강장바닥과 승강기바닥의 틈.alias": {
+"term_id": "TERM-368",
+"alias": "승강장바닥과 승강기바닥의 틈",
 "language": "ko",
 "route": "observation",
 "form_id": 3107,
@@ -1268,19 +1332,19 @@
 "seed_matches": [],
 "dry_run": false
 },
-"k 촉지도식 안내판.obs": {
+"k 되열림장치.obs": {
 "observation_id": 959,
 "created": true,
 "verbatim": "scoped"
 },
-"k 촉지도식 안내판.adj": {
+"k 되열림장치.adj": {
 "adjudication_id": 976,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"k 촉지도식 안내판.alias": {
-"term_id": "TERM-222",
-"alias": "촉지도식 안내판",
+"k 되열림장치.alias": {
+"term_id": "TERM-382",
+"alias": "되열림장치",
 "language": "ko",
 "route": "observation",
 "form_id": 3108,
@@ -1291,19 +1355,19 @@
 "seed_matches": [],
 "dry_run": false
 },
-"k 청각장애인용 초인등.obs": {
+"k 장애인용 승강기.obs": {
 "observation_id": 960,
 "created": true,
 "verbatim": "scoped"
 },
-"k 청각장애인용 초인등.adj": {
+"k 장애인용 승강기.adj": {
 "adjudication_id": 977,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"k 청각장애인용 초인등.alias": {
-"term_id": "TERM-169",
-"alias": "청각장애인용 초인등",
+"k 장애인용 승강기.alias": {
+"term_id": "TERM-014",
+"alias": "장애인용 승강기",
 "language": "ko",
 "route": "observation",
 "form_id": 3109,
@@ -1314,65 +1378,65 @@
 "seed_matches": [],
 "dry_run": false
 },
-"k 휠체어사용자를 위한 관람석.obs": {
+"k 장애인용 에스컬레이터.obs": {
 "observation_id": 961,
 "created": true,
 "verbatim": "scoped"
 },
-"k 휠체어사용자를 위한 관람석.adj": {
+"k 장애인용 에스컬레이터.adj": {
 "adjudication_id": 978,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"k 휠체어사용자를 위한 관람석.alias": {
-"term_id": "TERM-364",
-"alias": "휠체어사용자를 위한 관람석",
+"k 장애인용 에스컬레이터.alias": {
+"term_id": "TERM-418",
+"alias": "장애인용 에스컬레이터",
 "language": "ko",
 "route": "observation",
 "form_id": 3110,
-"alias_type": "SYNONYM",
+"alias_type": "NARROWER",
 "jurisdiction": "KOR",
 "attestation": "instrument",
 "also_an_alias_of": [],
 "seed_matches": [],
 "dry_run": false
 },
-"k 집단보청장치.obs": {
+"k 휠체어받침판의 유효면적.obs": {
 "observation_id": 962,
 "created": true,
 "verbatim": "scoped"
 },
-"k 집단보청장치.adj": {
+"k 휠체어받침판의 유효면적.adj": {
 "adjudication_id": 979,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"k 집단보청장치.alias": {
-"term_id": "TERM-399",
-"alias": "집단보청장치",
+"k 휠체어받침판의 유효면적.alias": {
+"term_id": "TERM-357",
+"alias": "휠체어받침판의 유효면적",
 "language": "ko",
 "route": "observation",
 "form_id": 3111,
-"alias_type": "SYNONYM",
+"alias_type": "NARROWER",
 "jurisdiction": "KOR",
 "attestation": "instrument",
 "also_an_alias_of": [],
 "seed_matches": [],
 "dry_run": false
 },
-"k 휠체어가 회전할 수 있는 공간.obs": {
+"k 좌대의 높이.obs": {
 "observation_id": 963,
 "created": true,
 "verbatim": "scoped"
 },
-"k 휠체어가 회전할 수 있는 공간.adj": {
+"k 좌대의 높이.adj": {
 "adjudication_id": 980,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"k 휠체어가 회전할 수 있는 공간.alias": {
-"term_id": "TERM-003",
-"alias": "휠체어가 회전할 수 있는 공간",
+"k 좌대의 높이.alias": {
+"term_id": "TERM-177",
+"alias": "좌대의 높이",
 "language": "ko",
 "route": "observation",
 "form_id": 3112,
@@ -1383,13 +1447,266 @@
 "seed_matches": [],
 "dry_run": false
 },
-"REF-01185 Reverberation Time.obs": {
+"k 등받이.obs": {
 "observation_id": 964,
 "created": true,
 "verbatim": "scoped"
 },
-"REF-01185 Reverberation Time.adj": {
+"k 등받이.adj": {
 "adjudication_id": 981,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"k 등받이.alias": {
+"term_id": "TERM-293",
+"alias": "등받이",
+"language": "ko",
+"route": "observation",
+"form_id": 3113,
+"alias_type": "SYNONYM",
+"jurisdiction": "KOR",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"k 비상용 벨.obs": {
+"observation_id": 965,
+"created": true,
+"verbatim": "scoped"
+},
+"k 비상용 벨.adj": {
+"adjudication_id": 982,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"k 비상용 벨.alias": {
+"term_id": "TERM-417",
+"alias": "비상용 벨",
+"language": "ko",
+"route": "observation",
+"form_id": 3114,
+"alias_type": "SYNONYM",
+"jurisdiction": "KOR",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"k 휴지걸이.obs": {
+"observation_id": 966,
+"created": true,
+"verbatim": "scoped"
+},
+"k 휴지걸이.adj": {
+"adjudication_id": 983,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"k 휴지걸이.alias": {
+"term_id": "TERM-424",
+"alias": "휴지걸이",
+"language": "ko",
+"route": "observation",
+"form_id": 3115,
+"alias_type": "SYNONYM",
+"jurisdiction": "KOR",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"k 세면대의 상단높이.obs": {
+"observation_id": 967,
+"created": true,
+"verbatim": "scoped"
+},
+"k 세면대의 상단높이.adj": {
+"adjudication_id": 984,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"k 세면대의 상단높이.alias": {
+"term_id": "TERM-365",
+"alias": "세면대의 상단높이",
+"language": "ko",
+"route": "observation",
+"form_id": 3116,
+"alias_type": "SYNONYM",
+"jurisdiction": "KOR",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"k 욕조의 높이.obs": {
+"observation_id": 968,
+"created": true,
+"verbatim": "scoped"
+},
+"k 욕조의 높이.adj": {
+"adjudication_id": 985,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"k 욕조의 높이.alias": {
+"term_id": "TERM-371",
+"alias": "욕조의 높이",
+"language": "ko",
+"route": "observation",
+"form_id": 3117,
+"alias_type": "NARROWER",
+"jurisdiction": "KOR",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"k 샤워용 접이식의자.obs": {
+"observation_id": 969,
+"created": true,
+"verbatim": "scoped"
+},
+"k 샤워용 접이식의자.adj": {
+"adjudication_id": 986,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"k 샤워용 접이식의자.alias": {
+"term_id": "TERM-254",
+"alias": "샤워용 접이식의자",
+"language": "ko",
+"route": "observation",
+"form_id": 3118,
+"alias_type": "SYNONYM",
+"jurisdiction": "KOR",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"k 촉지도식 안내판.obs": {
+"observation_id": 970,
+"created": true,
+"verbatim": "scoped"
+},
+"k 촉지도식 안내판.adj": {
+"adjudication_id": 987,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"k 촉지도식 안내판.alias": {
+"term_id": "TERM-222",
+"alias": "촉지도식 안내판",
+"language": "ko",
+"route": "observation",
+"form_id": 3119,
+"alias_type": "SYNONYM",
+"jurisdiction": "KOR",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"k 청각장애인용 초인등.obs": {
+"observation_id": 971,
+"created": true,
+"verbatim": "scoped"
+},
+"k 청각장애인용 초인등.adj": {
+"adjudication_id": 988,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"k 청각장애인용 초인등.alias": {
+"term_id": "TERM-169",
+"alias": "청각장애인용 초인등",
+"language": "ko",
+"route": "observation",
+"form_id": 3120,
+"alias_type": "SYNONYM",
+"jurisdiction": "KOR",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"k 휠체어사용자를 위한 관람석.obs": {
+"observation_id": 972,
+"created": true,
+"verbatim": "scoped"
+},
+"k 휠체어사용자를 위한 관람석.adj": {
+"adjudication_id": 989,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"k 휠체어사용자를 위한 관람석.alias": {
+"term_id": "TERM-364",
+"alias": "휠체어사용자를 위한 관람석",
+"language": "ko",
+"route": "observation",
+"form_id": 3121,
+"alias_type": "SYNONYM",
+"jurisdiction": "KOR",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"k 집단보청장치.obs": {
+"observation_id": 973,
+"created": true,
+"verbatim": "scoped"
+},
+"k 집단보청장치.adj": {
+"adjudication_id": 990,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"k 집단보청장치.alias": {
+"term_id": "TERM-399",
+"alias": "집단보청장치",
+"language": "ko",
+"route": "observation",
+"form_id": 3122,
+"alias_type": "SYNONYM",
+"jurisdiction": "KOR",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"k 휠체어가 회전할 수 있는 공간.obs": {
+"observation_id": 974,
+"created": true,
+"verbatim": "scoped"
+},
+"k 휠체어가 회전할 수 있는 공간.adj": {
+"adjudication_id": 991,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"k 휠체어가 회전할 수 있는 공간.alias": {
+"term_id": "TERM-003",
+"alias": "휠체어가 회전할 수 있는 공간",
+"language": "ko",
+"route": "observation",
+"form_id": 3123,
+"alias_type": "SYNONYM",
+"jurisdiction": "KOR",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"REF-01185 Reverberation Time.obs": {
+"observation_id": 975,
+"created": true,
+"verbatim": "scoped"
+},
+"REF-01185 Reverberation Time.adj": {
+"adjudication_id": 992,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
@@ -1398,7 +1715,7 @@
 "alias": "Reverberation Time",
 "language": "en",
 "route": "observation",
-"form_id": 3113,
+"form_id": 3124,
 "alias_type": "SYNONYM",
 "jurisdiction": "GBR",
 "attestation": "other_source",
@@ -1407,12 +1724,12 @@
 "dry_run": false
 },
 "REF-01185 Unoccupied ambient noise levels.obs": {
-"observation_id": 965,
+"observation_id": 976,
 "created": true,
 "verbatim": "scoped"
 },
 "REF-01185 Unoccupied ambient noise levels.adj": {
-"adjudication_id": 982,
+"adjudication_id": 993,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
@@ -1421,7 +1738,7 @@
 "alias": "Unoccupied ambient noise levels",
 "language": "en",
 "route": "observation",
-"form_id": 3114,
+"form_id": 3125,
 "alias_type": "SYNONYM",
 "jurisdiction": "GBR",
 "attestation": "other_source",
@@ -1430,12 +1747,12 @@
 "dry_run": false
 },
 "REF-01185 signal-to-noise ratio.obs": {
-"observation_id": 966,
+"observation_id": 977,
 "created": true,
 "verbatim": "scoped"
 },
 "REF-01185 signal-to-noise ratio.adj": {
-"adjudication_id": 983,
+"adjudication_id": 994,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
@@ -1444,7 +1761,7 @@
 "alias": "signal-to-noise ratio",
 "language": "en",
 "route": "observation",
-"form_id": 3115,
+"form_id": 3126,
 "alias_type": "SYNONYM",
 "jurisdiction": "GBR",
 "attestation": "other_source",
@@ -1460,12 +1777,12 @@
 "dry_run": false
 },
 "REF-01185 acoustic self-evaluation.obs": {
-"observation_id": 967,
+"observation_id": 978,
 "created": true,
 "verbatim": "scoped"
 },
 "REF-01185 acoustic self-evaluation.adj": {
-"adjudication_id": 984,
+"adjudication_id": 995,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
@@ -1474,7 +1791,7 @@
 "alias": "acoustic self-evaluation",
 "language": "en",
 "route": "observation",
-"form_id": 3116,
+"form_id": 3127,
 "alias_type": "NARROWER",
 "jurisdiction": "GBR",
 "attestation": "other_source",
@@ -1483,12 +1800,12 @@
 "dry_run": false
 },
 "REF-01185 remote microphone systems.obs": {
-"observation_id": 968,
+"observation_id": 979,
 "created": true,
 "verbatim": "scoped"
 },
 "REF-01185 remote microphone systems.adj": {
-"adjudication_id": 985,
+"adjudication_id": 996,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
@@ -1497,7 +1814,7 @@
 "alias": "remote microphone systems",
 "language": "en",
 "route": "observation",
-"form_id": 3117,
+"form_id": 3128,
 "alias_type": "NARROWER",
 "jurisdiction": "GBR",
 "attestation": "other_source",
@@ -1506,12 +1823,12 @@
 "dry_run": false
 },
 "REF-01186 Threshold.obs": {
-"observation_id": 969,
+"observation_id": 980,
 "created": true,
 "verbatim": "scoped"
 },
 "REF-01186 Threshold.adj": {
-"adjudication_id": 986,
+"adjudication_id": 997,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
@@ -1520,7 +1837,7 @@
 "alias": "Threshold",
 "language": "en",
 "route": "observation",
-"form_id": 3118,
+"form_id": 3129,
 "alias_type": "SYNONYM",
 "jurisdiction": "DNK",
 "attestation": "other_source",
@@ -1529,12 +1846,12 @@
 "dry_run": false
 },
 "REF-01186 Floor space where turning is necessary.obs": {
-"observation_id": 970,
+"observation_id": 981,
 "created": true,
 "verbatim": "scoped"
 },
 "REF-01186 Floor space where turning is necessary.adj": {
-"adjudication_id": 987,
+"adjudication_id": 998,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
@@ -1543,7 +1860,7 @@
 "alias": "Floor space where turning is necessary",
 "language": "en",
 "route": "observation",
-"form_id": 3119,
+"form_id": 3130,
 "alias_type": "SYNONYM",
 "jurisdiction": "DNK",
 "attestation": "other_source",
@@ -1552,12 +1869,12 @@
 "dry_run": false
 },
 "REF-01186 Door width.obs": {
-"observation_id": 971,
+"observation_id": 982,
 "created": true,
 "verbatim": "scoped"
 },
 "REF-01186 Door width.adj": {
-"adjudication_id": 988,
+"adjudication_id": 999,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
@@ -1566,7 +1883,7 @@
 "alias": "Door width",
 "language": "en",
 "route": "observation",
-"form_id": 3120,
+"form_id": 3131,
 "alias_type": "SYNONYM",
 "jurisdiction": "DNK",
 "attestation": "other_source",
@@ -1575,12 +1892,12 @@
 "dry_run": false
 },
 "REF-01186 Kitchen counter height.obs": {
-"observation_id": 972,
+"observation_id": 983,
 "created": true,
 "verbatim": "scoped"
 },
 "REF-01186 Kitchen counter height.adj": {
-"adjudication_id": 989,
+"adjudication_id": 1000,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
@@ -1589,7 +1906,7 @@
 "alias": "Kitchen counter height",
 "language": "en",
 "route": "observation",
-"form_id": 3121,
+"form_id": 3132,
 "alias_type": "NARROWER",
 "jurisdiction": "DNK",
 "attestation": "other_source",
@@ -1598,12 +1915,12 @@
 "dry_run": false
 },
 "REF-01186 Legroom beneath kitchen counter.obs": {
-"observation_id": 973,
+"observation_id": 984,
 "created": true,
 "verbatim": "scoped"
 },
 "REF-01186 Legroom beneath kitchen counter.adj": {
-"adjudication_id": 990,
+"adjudication_id": 1001,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
@@ -1612,7 +1929,7 @@
 "alias": "Legroom beneath kitchen counter",
 "language": "en",
 "route": "observation",
-"form_id": 3122,
+"form_id": 3133,
 "alias_type": "BROADER",
 "jurisdiction": "DNK",
 "attestation": "other_source",
@@ -1621,12 +1938,12 @@
 "dry_run": false
 },
 "REF-01186 Kitchen counter depth.obs": {
-"observation_id": 974,
+"observation_id": 985,
 "created": true,
 "verbatim": "scoped"
 },
 "REF-01186 Kitchen counter depth.adj": {
-"adjudication_id": 991,
+"adjudication_id": 1002,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
@@ -1635,7 +1952,7 @@
 "alias": "Kitchen counter depth",
 "language": "en",
 "route": "observation",
-"form_id": 3123,
+"form_id": 3134,
 "alias_type": "NARROWER",
 "jurisdiction": "DNK",
 "attestation": "other_source",
@@ -1644,12 +1961,12 @@
 "dry_run": false
 },
 "REF-01186 rollator.obs": {
-"observation_id": 975,
+"observation_id": 986,
 "created": true,
 "verbatim": "scoped"
 },
 "REF-01186 rollator.adj": {
-"adjudication_id": 992,
+"adjudication_id": 1003,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
@@ -1662,19 +1979,6 @@
 "promoted": true,
 "alias_type_kept": "NARROWER",
 "attestation": "other_source",
-"also_an_alias_of": [],
-"seed_matches": [],
-"dry_run": false
-},
-"k 점자블록.alias": {
-"term_id": "TERM-010",
-"alias": "점자블록",
-"language": "ko",
-"route": "observation",
-"form_id": 152,
-"promoted": true,
-"alias_type_kept": "SYNONYM",
-"attestation": "instrument",
 "also_an_alias_of": [],
 "seed_matches": [],
 "dry_run": false

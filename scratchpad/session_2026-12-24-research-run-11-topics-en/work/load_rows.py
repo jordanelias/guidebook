@@ -6,7 +6,7 @@ terms = json.load(open(W + "/term_ids.json")); r = Run("row_ids")
 eid = lambda tag: (r.d.get(tag) or {}).get("extraction_id")
 WH = r"휠체어\s?사용자|휠체어"
 CV = r"시각장애인|시각 및 청각 장애인|점자|저시력인"
-Hh = "of the thirty people tested; the counts are in figures 1 to 3 and the notes"
+Hh = "of the thirty people tested, all with limited movement; the counts are in figures 1 to 3 and the notes"
 G = { # identity, ICF, needs, words that name the group, reason when the clause does not name it
  "W": ("MOB", ["d465"], ["A-REACH"], WH, "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"),
  "WE": ("MOB", ["d465"], ["A-EFFORT"], WH, "Concerns the effort of moving a wheelchair or of walking with difficulty over a slope"),
@@ -30,6 +30,7 @@ G = { # identity, ICF, needs, words that name the group, reason when the clause 
  "HWk": ("MOB", ["d465"], ["A-REACH"], r"$^", "Tested with the ten wheelchair users " + Hh),
  "HR": ("MOB", ["d465"], ["A-REACH"], r"$^", "Tested with the ten rollator users " + Hh),
  "HRr": ("MOB", ["d445"], ["A-REACH"], r"$^", "Tested with the ten rollator users " + Hh),
+ "HA": ("MOB", ["d445"], ["A-REACH"], r"$^", "Said of participants of all three groups, " + Hh),
  "HN": ("MOB", ["d450"], ["A-STABLE"], r"$^", "Tested with the ten people who had limited movement and used no aid, " + Hh),
  "HNp": ("MOB", ["d450"], ["A-STABLE"], r"$^", "Said of people who walked through the door holding on to its frame, " + Hh),
  "HNr": ("MOB", ["d445"], ["A-REACH"], r"$^", "Tested with the ten people who had limited movement and used no aid, " + Hh),
@@ -67,7 +68,7 @@ def write(ref, pre, tag, item, q, setting, grp, en, tgs, o):
                 if (idn, c) and not any(c in ([G[h][0]] + G[h][1] + G[h][2]) for h in gs[:gs.index(g)]):
                     r(f"{key}.{g}.{c}", "add-lens-link", "--extraction-id", eid(key), f, c, "--basis", b, "--basis-text", bt, *(["--basis-reason", br] if br else []), *(["--connection-ref", ref] if ref == HE and b == "context" else []))
         if en: r(key + ".tr", "record-translation", "--source-table", "source_value_extractions", "--source-column", "claim_text", "--source-row-id", eid(key), "--target-language", "EN", "--stage", "judgment", "--text", SECOND.get(f"{pre}.{tag}", {}).get("e", en), "--translator-kind", "model", "--translator-name", "claude-opus-5-6")
-COND = [("o.apsl12", "o.apsl"), ("o.stwout", "o.stw"), ("o.lictl2", "o.lictl"), ("o.raw9", 225), ("o.raext2", "o.raext"), ("o.maph2", "o.maph")]
+COND = [("o.apsl12", "o.apsl"), ("o.stwout", "o.stw"), ("o.lictl2", "o.lictl"), ("o.raw9", 225), ("o.raext2", "o.raext"), ("o.maph2", "o.maph"), ("o.drsill", "o.drnosill"), ("o.rastr", "o.raland"), ("o.tdin", "o.tdout"), ("o.tbcol2", "o.tbcol")]
 def main():
     for tag, item, q, st, g, tg, o in rows_b.B: write(BA, "b", tag, item, q, st, g, None, tg, o)
     for tag, item, q, st, g, tg, o in rows_b.H: write(HE, "h", tag, item, q, st, g, None, tg, o)

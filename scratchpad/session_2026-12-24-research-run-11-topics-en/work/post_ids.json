@@ -1,6 +1,6 @@
 {
 "ln107d465": {
-"link_id": 11183,
+"link_id": 11324,
 "extraction_id": 107,
 "lens": "icf_code",
 "code": "d465",
@@ -19,7 +19,7 @@
 "dry_run": false
 },
 "ln107A-EFFORT": {
-"link_id": 11184,
+"link_id": 11325,
 "extraction_id": 107,
 "lens": "needs_code",
 "code": "A-EFFORT",
@@ -41,7 +41,7 @@
 "dry_run": false
 },
 "ln108d465": {
-"link_id": 11185,
+"link_id": 11326,
 "extraction_id": 108,
 "lens": "icf_code",
 "code": "d465",
@@ -60,7 +60,7 @@
 "dry_run": false
 },
 "ln108A-EFFORT": {
-"link_id": 11186,
+"link_id": 11327,
 "extraction_id": 108,
 "lens": "needs_code",
 "code": "A-EFFORT",
@@ -90,7 +90,7 @@
 "dry_run": false
 },
 "ln207MOB": {
-"link_id": 11187,
+"link_id": 11328,
 "extraction_id": 207,
 "lens": "identity_code",
 "code": "MOB",
@@ -107,7 +107,7 @@
 "dry_run": false
 },
 "ln207d465": {
-"link_id": 11188,
+"link_id": 11329,
 "extraction_id": 207,
 "lens": "icf_code",
 "code": "d465",
@@ -127,7 +127,7 @@
 "dry_run": false
 },
 "ln207A-REACH": {
-"link_id": 11189,
+"link_id": 11330,
 "extraction_id": 207,
 "lens": "needs_code",
 "code": "A-REACH",
@@ -155,7 +155,7 @@
 "dry_run": false
 },
 "ln208MOB": {
-"link_id": 11190,
+"link_id": 11331,
 "extraction_id": 208,
 "lens": "identity_code",
 "code": "MOB",
@@ -172,7 +172,7 @@
 "dry_run": false
 },
 "ln208d465": {
-"link_id": 11191,
+"link_id": 11332,
 "extraction_id": 208,
 "lens": "icf_code",
 "code": "d465",
@@ -192,7 +192,7 @@
 "dry_run": false
 },
 "ln208A-REACH": {
-"link_id": 11192,
+"link_id": 11333,
 "extraction_id": 208,
 "lens": "needs_code",
 "code": "A-REACH",
@@ -220,7 +220,7 @@
 "dry_run": false
 },
 "ln210BLIND": {
-"link_id": 11193,
+"link_id": 11334,
 "extraction_id": 210,
 "lens": "identity_code",
 "code": "BLIND",
@@ -237,7 +237,7 @@
 "dry_run": false
 },
 "ln210b210": {
-"link_id": 11194,
+"link_id": 11335,
 "extraction_id": 210,
 "lens": "icf_code",
 "code": "b210",
@@ -256,7 +256,7 @@
 "dry_run": false
 },
 "ln210A-NOSIGHT": {
-"link_id": 11195,
+"link_id": 11336,
 "extraction_id": 210,
 "lens": "needs_code",
 "code": "A-NOSIGHT",
@@ -283,7 +283,7 @@
 "dry_run": false
 },
 "ln211d465": {
-"link_id": 11196,
+"link_id": 11337,
 "extraction_id": 211,
 "lens": "icf_code",
 "code": "d465",
@@ -302,7 +302,7 @@
 "dry_run": false
 },
 "ln211A-REACH": {
-"link_id": 11197,
+"link_id": 11338,
 "extraction_id": 211,
 "lens": "needs_code",
 "code": "A-REACH",
@@ -329,7 +329,7 @@
 "dry_run": false
 },
 "ln223BLIND": {
-"link_id": 11198,
+"link_id": 11339,
 "extraction_id": 223,
 "lens": "identity_code",
 "code": "BLIND",
@@ -346,7 +346,7 @@
 "dry_run": false
 },
 "ln223b210": {
-"link_id": 11199,
+"link_id": 11340,
 "extraction_id": 223,
 "lens": "icf_code",
 "code": "b210",
@@ -365,7 +365,7 @@
 "dry_run": false
 },
 "ln223A-NOSIGHT": {
-"link_id": 11200,
+"link_id": 11341,
 "extraction_id": 223,
 "lens": "needs_code",
 "code": "A-NOSIGHT",
@@ -392,7 +392,7 @@
 "dry_run": false
 },
 "ln224d465": {
-"link_id": 11201,
+"link_id": 11342,
 "extraction_id": 224,
 "lens": "icf_code",
 "code": "d465",
@@ -411,7 +411,7 @@
 "dry_run": false
 },
 "ln224A-REACH": {
-"link_id": 11202,
+"link_id": 11343,
 "extraction_id": 224,
 "lens": "needs_code",
 "code": "A-REACH",
@@ -438,7 +438,7 @@
 "dry_run": false
 },
 "ln225d465": {
-"link_id": 11203,
+"link_id": 11344,
 "extraction_id": 225,
 "lens": "icf_code",
 "code": "d465",
@@ -457,7 +457,7 @@
 "dry_run": false
 },
 "ln225A-REACH": {
-"link_id": 11204,
+"link_id": 11345,
 "extraction_id": 225,
 "lens": "needs_code",
 "code": "A-REACH",
@@ -484,7 +484,7 @@
 "dry_run": false
 },
 "ln251d465": {
-"link_id": 11205,
+"link_id": 11346,
 "extraction_id": 251,
 "lens": "icf_code",
 "code": "d465",
@@ -503,7 +503,7 @@
 "dry_run": false
 },
 "ln251A-EFFORT": {
-"link_id": 11206,
+"link_id": 11347,
 "extraction_id": 251,
 "lens": "needs_code",
 "code": "A-EFFORT",
@@ -522,30 +522,6 @@
 "identities_written": [
 "MOB"
 ],
-"dry_run": false
-},
-"am389": {
-"extraction_id": 389,
-"field": "extraction_method",
-"old": "skim",
-"new": "full-read",
-"changed": true,
-"dry_run": false
-},
-"am399": {
-"extraction_id": 399,
-"field": "extraction_method",
-"old": "skim",
-"new": "full-read",
-"changed": true,
-"dry_run": false
-},
-"am400": {
-"extraction_id": 400,
-"field": "extraction_method",
-"old": "skim",
-"new": "full-read",
-"changed": true,
 "dry_run": false
 },
 "rl192": {
@@ -620,26 +596,100 @@
 "changed": true,
 "dry_run": false
 },
+"pg207": {
+"extraction_id": 207,
+"field": "source_section",
+"old": "Enforcement Rule of the Act on the Promotion of Convenience for Persons with Disabilities, Seniors and Pregnant Women, Annex 1, item 6(a)(1)",
+"new": "Enforcement Rule of the Act on the Promotion of Convenience for Persons with Disabilities, Seniors and Pregnant Women, Annex 1, item 6(a)(1), PDF p. 3",
+"changed": true,
+"dry_run": false
+},
+"pg208": {
+"extraction_id": 208,
+"field": "source_section",
+"old": "Enforcement Rule of the Act on the Promotion of Convenience for Persons with Disabilities, Seniors and Pregnant Women, Annex 1, item 7(a)",
+"new": "Enforcement Rule of the Act on the Promotion of Convenience for Persons with Disabilities, Seniors and Pregnant Women, Annex 1, item 7(a), PDF p. 4",
+"changed": true,
+"dry_run": false
+},
+"pg210": {
+"extraction_id": 210,
+"field": "source_section",
+"old": "Enforcement Rule of the Act on the Promotion of Convenience for Persons with Disabilities, Seniors and Pregnant Women, Annex 1, item 7(라)(3)",
+"new": "Enforcement Rule of the Act on the Promotion of Convenience for Persons with Disabilities, Seniors and Pregnant Women, Annex 1, item 7(라)(3), PDF p. 5",
+"changed": true,
+"dry_run": false
+},
+"pg223": {
+"extraction_id": 223,
+"field": "source_section",
+"old": "Enforcement Rule (Korea), Annex 1, item 1(마)(2)",
+"new": "Enforcement Rule (Korea), Annex 1, item 1(마)(2), PDF p. 1",
+"changed": true,
+"dry_run": false
+},
+"pg224": {
+"extraction_id": 224,
+"field": "source_section",
+"old": "Enforcement Rule (Korea), Annex 1, item 13(나)(1)(다)",
+"new": "Enforcement Rule (Korea), Annex 1, item 13(나)(1)(다), PDF p. 11",
+"changed": true,
+"dry_run": false
+},
+"pg225": {
+"extraction_id": 225,
+"field": "source_section",
+"old": "Enforcement Rule (Korea), Annex 1, item 12(가)(1)",
+"new": "Enforcement Rule (Korea), Annex 1, item 12(가)(1), PDF p. 9",
+"changed": true,
+"dry_run": false
+},
+"pg251": {
+"extraction_id": 251,
+"field": "source_section",
+"old": "Enforcement Rule, Annex 1 item 12 가(2)",
+"new": "Enforcement Rule, Annex 1 item 12 가(2), PDF p. 9",
+"changed": true,
+"dry_run": false
+},
 "rt209": {
 "extraction_id": 209,
 "retired": true,
-"retired_at": "2026-12-24 20:40",
+"retired_at": "2026-12-24 20:50",
 "dry_run": false
 },
 "rt215": {
 "extraction_id": 215,
 "retired": true,
-"retired_at": "2026-12-24 20:40",
+"retired_at": "2026-12-24 20:50",
+"dry_run": false
+},
+"rt389": {
+"extraction_id": 389,
+"retired": true,
+"retired_at": "2026-12-24 20:50",
+"dry_run": false
+},
+"rt399": {
+"extraction_id": 399,
+"retired": true,
+"retired_at": "2026-12-24 20:50",
+"dry_run": false
+},
+"rt400": {
+"extraction_id": 400,
+"retired": true,
+"retired_at": "2026-12-24 20:50",
 "dry_run": false
 },
 "tr207": {
-"translation_id": 2667,
+"translation_id": 2696,
 "status": "translated",
 "supersedes": null,
 "dry_run": false
 },
 "tr208": {
-"translation_id": 2668,
+"translation_id": 2697,
 "status": "translated",
 "supersedes": null,
 "dry_run": false
@@ -647,10 +697,35 @@
 "g090": {
 "closed": "GAP-090",
 "status": "CLOSED-FIXED",
-"resolved_at": "2026-12-24 20:40",
+"resolved_at": "2026-12-24 20:50",
 "resolved_by_session": "session_2026-12-24-research-run-11-topics-en",
 "resolution_kind": "reason",
-"resolution_ref": "The check never needed a cut quote. Both fragments are withdrawn and their sentences written whole: extractions 3401 and 3400.",
+"resolution_ref": "The check never needed a cut quote. Both fragments are withdrawn and their sentences written whole: extractions 3418 and 3417.",
+"dry_run": false
+},
+"fwd": {
+"exec_id": 520,
+"slug": null,
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false
+},
+"n1": {
+"candidate_id": "664",
+"dry_run": false
+},
+"n2": {
+"candidate_id": "665",
+"dry_run": false
+},
+"n3": {
+"candidate_id": "666",
+"dry_run": false
+},
+"n4": {
+"candidate_id": "667",
 "dry_run": false
 },
 "l1": {
@@ -691,6 +766,14 @@
 "mBf": {
 "logged": true,
 "status_set": "deferred",
+"dry_run": false
+},
+"d079": {
+"term_id": "TERM-079",
+"canonical_en": "mobility aid",
+"declined": true,
+"reason": "A mobility aid is what a person uses, not a quantity of the building.",
+"created_by_session": "session_2026-12-24-research-run-11-topics-en",
 "dry_run": false
 },
 "ls REF-01031 accessible-bathroom-and-grab-bar": {
@@ -843,33 +926,12 @@
 "gap_id": "GAP-917",
 "dry_run": false
 },
-"fwd": {
-"exec_id": 520,
-"slug": null,
-"forms": 0,
-"in_research_scope": false,
-"admitted": 0,
-"linked_artefacts": 1,
-"dry_run": false
-},
-"n1": {
-"candidate_id": "664",
-"dry_run": false
-},
-"n2": {
-"candidate_id": "665",
-"dry_run": false
-},
-"n3": {
-"candidate_id": "666",
-"dry_run": false
-},
-"n4": {
-"candidate_id": "667",
-"dry_run": false
-},
 "g3": {
 "gap_id": "GAP-918",
+"dry_run": false
+},
+"g4": {
+"gap_id": "GAP-919",
 "dry_run": false
 }
 }

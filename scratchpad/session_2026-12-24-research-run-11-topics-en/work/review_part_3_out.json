@@ -1,0 +1,185 @@
+{
+ "checked": [
+  3090,
+  3091,
+  3092,
+  3093,
+  3094,
+  3095,
+  3096,
+  3097,
+  3098,
+  3099,
+  3100,
+  3101,
+  3368,
+  3369,
+  3370,
+  3371,
+  3372,
+  3373,
+  3374,
+  3375,
+  3376,
+  3377,
+  3378,
+  3379,
+  3380,
+  3381,
+  3382,
+  3383,
+  3384,
+  3385,
+  3386,
+  3387,
+  3388,
+  3389,
+  3390,
+  3391,
+  3392,
+  3393,
+  3394,
+  3395,
+  3396,
+  3397,
+  3398,
+  3399
+ ],
+ "corrections": [
+  {
+   "id": 3398,
+   "field": "subject",
+   "now": "reach height",
+   "should_be": "reach depth",
+   "why": "The value held, \"only if objects were placed at the very front\", is how far into the shelf a person reaches, not the height of the shelf; the vocabulary has \"reach depth\" for it. The height half of the sentence (\"the two lower shelves\") is listed under missed."
+  },
+  {
+   "id": 3097,
+   "field": "quote",
+   "now": "management of occupant noise, • correct use of remote microphone systems, • maintenance of visual access to speech.",
+   "should_be": "All teaching staff should receive proportionate training in noise-aware classroom practice, including: • management of occupant noise, • correct use of remote microphone systems, • maintenance of visual access to speech.",
+   "why": "The quote starts inside a list; who must do what (teaching staff, should receive training) is cut off."
+  },
+  {
+   "id": 3396,
+   "field": "section",
+   "now": "Table V, participant comments; manuscript PDF p. 26",
+   "should_be": "Table V, observation notes and participant comments; manuscript PDF p. 26",
+   "why": "On the page the value sentence stands in the column Observation notes; only \"I could not bring my coffee and lunch...\" is a participant comment."
+  },
+  {
+   "id": 3399,
+   "field": "groups",
+   "now": "MOB d465 A-REACH",
+   "should_be": "MOB d445 A-REACH",
+   "why": "The source notes this of participants in general, in kitchen work at the counter, and names no wheelchair or rollator; d465 (moving with equipment) narrows it to device users."
+  }
+ ],
+ "missed": [
+  {
+   "ref": "REF-01186",
+   "quote": "Kitchen counter depth 60 cm",
+   "what": "No row for the ten people with no mobility aid (Figure 1, PDF p. 27): observed 8 no problem, 1 minor, 1 severe; self-reported 10 no problem."
+  },
+  {
+   "ref": "REF-01186",
+   "quote": "Wall cupboards’ lower shelves 30 cm depth, 140 cm above the floor",
+   "what": "No row for the ten people with no mobility aid (Figure 1): observed 9 no problem, 1 minor; self-reported 8 no problem, 2 minor."
+  },
+  {
+   "ref": "REF-01186",
+   "quote": "Base units’ upper shelves 30 cm depth, 42 cm above the floor",
+   "what": "No row for the ten people with no mobility aid (Figure 1): observed 7 no problem, 3 minor; self-reported 9 no problem, 1 minor."
+  },
+  {
+   "ref": "REF-01186",
+   "quote": "Legroom beneath kitchen counter3 60 cm depth, 80 cm width, 72cm height",
+   "what": "No rows for the five rollator users who sat (Figure 2, PDF p. 28): observed 2 no problem, 1 minor, 2 severe, 5 not relevant; self-reported 4 no problem, 1 minor, 5 not relevant."
+  },
+  {
+   "ref": "REF-01186",
+   "quote": "Those using rollator/wheelchair bumped into the sides of the legroom and/or placing one-self to obtain a good working position required re- maneuverings",
+   "what": "Harm: legroom 80 cm wide beneath the counter too tight (Table V, observation notes, PDF p. 26)."
+  },
+  {
+   "ref": "REF-01186",
+   "quote": "Limited floor space necessitated opening and closing doors. Placing themselves to obtain a good working position required re-maneuverings.",
+   "what": "Harm: floor space of 130 cm not enough (Table V, observation notes, PDF p. 25)."
+  },
+  {
+   "ref": "REF-01186",
+   "quote": "Although I could get about in the kitchen, I felt scantly of space.",
+   "what": "Harm in participants' own words on the floor space (Table V, participant comments, PDF p. 25)."
+  },
+  {
+   "ref": "REF-01186",
+   "quote": "Slowly reaching, looked concentrated and sounded slightly exhausted to reach for objects placed rearmost of the kitchen counter",
+   "what": "Harm: reach to the back of a counter 60 cm deep (Table V, observation notes, PDF p. 26)."
+  },
+  {
+   "ref": "REF-01186",
+   "quote": "Slowly reaching, looked concentrated and sounded slightly exhausted when reaching for objects. Stood on toes/difficult to reach when seated.",
+   "what": "Harm: wall cupboards, shelves at 140 and 165 cm (Table V, observation notes, PDF p. 25)."
+  },
+  {
+   "ref": "REF-01186",
+   "quote": "I could only reach objects placed at the two lower shelves and only if objects were placed at the very front.",
+   "what": "The height half: only the two lower shelves of the wall cupboards could be reached (Table V, participant comments, PDF p. 25). Row 3398 holds only the depth half."
+  },
+  {
+   "ref": "REF-01186",
+   "quote": "I could only reach objects placed at the very front of the shelves.",
+   "what": "Harm: base units, shelves 30 cm deep (Table V, participant comments, PDF p. 25)."
+  },
+  {
+   "ref": "REF-01186",
+   "quote": "Slowly reaching, looked concentrated and sounded slightly exhausted to reach for objects. Participants bumped into the base units.",
+   "what": "Harm: base units, shelves at 42 and 2.5 cm (Table V, observation notes, PDF p. 25)."
+  },
+  {
+   "ref": "REF-01186",
+   "quote": "I had to sit sideward and use the domestic appliances laterally, because there was no leg room/space for my rollator/wheelchair.",
+   "what": "Harm in participants' own words, legroom at appliances; row 3099 holds only the observers' note (Table V, PDF p. 25)."
+  },
+  {
+   "ref": "REF-01186",
+   "quote": "One example is the standard definition for floor space positing 130 cm in front of the domestic appliances, which the study participants did not use. Instead, an accessibility problem appeared in terms of lack of legroom beneath or next to the domestic appliances",
+   "what": "Finding: the floor space the standard gives in front of appliances was not used; legroom beneath or beside them was what lacked (Discussion, PDF p. 14)."
+  },
+  {
+   "ref": "REF-01186",
+   "quote": "More than 25% of the participants used the physical environment to compensate for their functional limitations, e.g. by holding on to the door frame while walking through the door or leaning against the kitchen counter during kitchen work and when walking along it.",
+   "what": "Finding: counter and door frame serve as support for standing and walking; row 3101 holds only the door frame at the threshold (Results, PDF p. 12; Table V, PDF p. 26)."
+  },
+  {
+   "ref": "REF-01186",
+   "quote": "half of those using a rollator sat on the device during parts of the activity performance",
+   "what": "Finding: rollator users too need room for the legs beneath the counter (Discussion, PDF p. 13)."
+  },
+  {
+   "ref": "REF-01186",
+   "quote": "for specific design features such as the base units’ lower shelves, those using a rollator had the most frequent and severe accessibility problems. Hence, we cannot take for granted the widespread reasoning that if environments are accessible to those using a wheelchair they will also be so to others.",
+   "what": "Finding: a kitchen that suits wheelchair users does not by that suit rollator users (Discussion, PDF p. 13)."
+  },
+  {
+   "ref": "REF-01186",
+   "quote": "The study showed that the overall validity of the housing standards examined is poor",
+   "what": "Harm: the standard as a whole is not enough. Self-reported summary for the whole kitchen: wheelchair users 8 severe, 2 impossible (Figure 3); rollator users 1 no problem, 6 minor, 3 severe (Figure 2); no aid 3 no problem, 7 minor (Figure 1). Conclusions, PDF p. 15."
+  },
+  {
+   "ref": "REF-01185",
+   "quote": "maintenance of visual access to speech",
+   "what": "Provision: keeping the speaker's face in view; it stands in the quote of row 3097 but no row holds it (Section B, 5, p. 3)."
+  },
+  {
+   "ref": "REF-01185",
+   "quote": "identify deterioration in acoustic performance (e.g. failed door seals, increased mechanical noise)",
+   "what": "Door seals as part of a room's acoustic performance that fails over time; only in the quote of row 3095 (Section B, 4, p. 2)."
+  },
+  {
+   "ref": "REF-01185",
+   "quote": "The Traffic Light Classroom Acoustic Audit is intended as a structured triage tool to support early identification of classrooms that present barriers to access.",
+   "what": "Provision: audit tool for classrooms, which does not replace measurement (Appendix, p. 3)."
+  }
+ ]
+}
