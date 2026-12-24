@@ -27,7 +27,7 @@ The type's name reads as "standard", which none of them is; each source's notes 
 
 **One future answer would, and it needs work first.** The engine was run on throwaway copies for each single lens code under which one of the four holds a figure (`scratchpad/session_2026-12-24-od-176-organisations/work/engine_od176.tsv`). There
 is one such cell: ramp slope for wheelchair users (MOB). Before, the engine answered at most 6 percent, half circle. Now the Swedish letter's 1:20 and the Madrid method's 8 percent outrank that figure, and it would show **a full circle
-and no value**: the unit cells of both hold explanations beside the unit, and the engine cannot read them. By its own note the Madrid figure also repeats a Spanish order since repealed. This is filed as a P1 gap (`db.py gaps`,
+and no value**: the unit cells of both hold explanations beside the unit, and the engine cannot read them. By its own note the Madrid figure also repeats a Spanish order since repealed. This is filed as GAP-802 (P1,
 parameter 3, MOB) and must be settled before that cell is determined. The figures were not touched.
 
 ## A correction to the record of the session before
