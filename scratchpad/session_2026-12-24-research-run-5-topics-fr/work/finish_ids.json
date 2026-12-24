@@ -1,0 +1,193 @@
+{
+"close807": {
+"closed": "GAP-807",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 09:53",
+"resolved_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal. The report was held already (REF-01060) and was read whole there.",
+"dry_run": false
+},
+"close808": {
+"closed": "GAP-808",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 09:53",
+"resolved_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal. The new term was written once the call said how it differs from TERM-210.",
+"dry_run": false
+},
+"close810": {
+"closed": "GAP-810",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 09:53",
+"resolved_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal. The edge was written as inferred.",
+"dry_run": false
+},
+"close811": {
+"closed": "GAP-811",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 09:53",
+"resolved_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal. Another matter; the gap was filed with --distinct-from.",
+"dry_run": false
+},
+"close812": {
+"closed": "GAP-812",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 09:53",
+"resolved_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal. The path was empty in the call; the pass was recorded with the right one.",
+"dry_run": false
+},
+"close813": {
+"closed": "GAP-813",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 09:53",
+"resolved_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal. The call lacked two arguments; it was made again.",
+"dry_run": false
+},
+"close809": {
+"closed": "GAP-809",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 09:53",
+"resolved_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"resolution_kind": "duplicate",
+"resolution_ref": "GAP-815",
+"dry_run": false
+},
+"close817": {
+"closed": "GAP-817",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 09:53",
+"resolved_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"resolution_kind": "duplicate",
+"resolution_ref": "GAP-528",
+"dry_run": false
+},
+"d566": {
+"finding_id": 566,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224095314_2026-12-24-research-run-5-topics-fr.sql",
+"disposed_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"disposed_at": "2026-12-24 09:53"
+},
+"d567": {
+"finding_id": 567,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224095314_2026-12-24-research-run-5-topics-fr.sql",
+"disposed_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"disposed_at": "2026-12-24 09:53"
+},
+"d568": {
+"finding_id": 568,
+"disposition": "REJECTED",
+"disposition_ref": "The facts are as the critic says, but no rule was got round. The rule is that the quote must state the number; '1m40' states 1.40 m, and the reader of numbers wrongly takes it for two numbers. That is a faulty check over right content, which section 4 of the plan allows to be fixed by hand on the scratch copy. Every other check of the verb ran, all eleven values are right, each cell has a line in the log, and the fault is registered as metre-notation-not-read. That amend-extraction would refuse the values again is the same fault and waits for its correction.",
+"disposed_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"disposed_at": "2026-12-24 09:53"
+},
+"d569": {
+"finding_id": 569,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224095314_2026-12-24-research-run-5-topics-fr.sql",
+"disposed_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"disposed_at": "2026-12-24 09:53"
+},
+"d570": {
+"finding_id": 570,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224095314_2026-12-24-research-run-5-topics-fr.sql",
+"disposed_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"disposed_at": "2026-12-24 09:53"
+},
+"d571": {
+"finding_id": 571,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224095314_2026-12-24-research-run-5-topics-fr.sql",
+"disposed_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"disposed_at": "2026-12-24 09:53"
+},
+"d572": {
+"finding_id": 572,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224095314_2026-12-24-research-run-5-topics-fr.sql",
+"disposed_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"disposed_at": "2026-12-24 09:53"
+},
+"d573": {
+"finding_id": 573,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224095314_2026-12-24-research-run-5-topics-fr.sql",
+"disposed_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"disposed_at": "2026-12-24 09:53"
+},
+"d574": {
+"finding_id": 574,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224095314_2026-12-24-research-run-5-topics-fr.sql",
+"disposed_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"disposed_at": "2026-12-24 09:53"
+},
+"d575": {
+"finding_id": 575,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224095314_2026-12-24-research-run-5-topics-fr.sql",
+"disposed_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"disposed_at": "2026-12-24 09:53"
+},
+"d576": {
+"finding_id": 576,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224095314_2026-12-24-research-run-5-topics-fr.sql",
+"disposed_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"disposed_at": "2026-12-24 09:53"
+},
+"d577": {
+"finding_id": 577,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224095314_2026-12-24-research-run-5-topics-fr.sql",
+"disposed_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"disposed_at": "2026-12-24 09:53"
+},
+"d578": {
+"finding_id": 578,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224095314_2026-12-24-research-run-5-topics-fr.sql",
+"disposed_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"disposed_at": "2026-12-24 09:53"
+},
+"d586": {
+"finding_id": 586,
+"disposition": "REJECTED",
+"disposition_ref": "The figures have no row because no parameter holds them, and run 4 said so: GAP-779, open since that run, lists every one of the figures named here with its page. The critic searched the rows and not the gaps. A note in the gap says so.",
+"disposed_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"disposed_at": "2026-12-24 09:53"
+},
+"d587": {
+"finding_id": 587,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224095314_2026-12-24-research-run-5-topics-fr.sql",
+"disposed_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"disposed_at": "2026-12-24 09:53"
+},
+"d588": {
+"finding_id": 588,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224095314_2026-12-24-research-run-5-topics-fr.sql",
+"disposed_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"disposed_at": "2026-12-24 09:53"
+},
+"close": {
+"pass_id": 27,
+"closed_at": "2026-12-24 09:53",
+"findings": 25,
+"unresolved": {},
+"database_only": {}
+}
+}

@@ -1,0 +1,1743 @@
+{
+"pente.obs": {
+"observation_id": 497,
+"created": true,
+"verbatim": "scoped"
+},
+"pente.adj": {
+"adjudication_id": 506,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"pente.alias": {
+"term_id": "TERM-001",
+"alias": "pente",
+"language": "fr",
+"route": "observation",
+"form_id": 2671,
+"alias_type": "BROADER",
+"jurisdiction": "FRA",
+"attestation": "other_source",
+"also_an_alias_of": [
+"TERM-199"
+],
+"seed_matches": [],
+"dry_run": false
+},
+"lpente.obs": {
+"observation_id": 498,
+"created": true,
+"verbatim": "scoped"
+},
+"lpente.adj": {
+"adjudication_id": 507,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"lpente.alias": {
+"term_id": "TERM-091",
+"alias": "longueur de la pente",
+"language": "fr",
+"route": "observation",
+"form_id": 2672,
+"alias_type": "SYNONYM",
+"jurisdiction": "FRA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"palier.obs": {
+"observation_id": 499,
+"created": true,
+"verbatim": "scoped"
+},
+"palier.adj": {
+"adjudication_id": 508,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"palier.alias": {
+"term_id": "TERM-092",
+"alias": "paliers de repos",
+"language": "fr",
+"route": "observation",
+"form_id": 2673,
+"alias_type": "SYNONYM",
+"jurisdiction": "FRA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"seuils.obs": {
+"observation_id": 500,
+"created": true,
+"verbatim": "scoped"
+},
+"seuils.adj": {
+"adjudication_id": 509,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"seuils.alias": {
+"term_id": "TERM-107",
+"alias": "seuils",
+"language": "fr",
+"route": "observation",
+"form_id": 2674,
+"alias_type": "BROADER",
+"jurisdiction": "FRA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"passage.obs": {
+"observation_id": 501,
+"created": true,
+"verbatim": "scoped"
+},
+"passage.adj": {
+"adjudication_id": 510,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"passage.alias": {
+"term_id": "TERM-021",
+"alias": "passage utile",
+"language": "fr",
+"route": "observation",
+"form_id": 2675,
+"alias_type": "SYNONYM",
+"jurisdiction": "FRA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"rail.obs": {
+"observation_id": 502,
+"created": true,
+"verbatim": "scoped"
+},
+"rail.adj": {
+"adjudication_id": 511,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"rail.alias": {
+"term_id": "TERM-022",
+"alias": "rail intégré dans le bâti",
+"language": "fr",
+"route": "observation",
+"form_id": 2676,
+"alias_type": "NARROWER",
+"jurisdiction": "FRA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"manoeuvre.obs": {
+"observation_id": 503,
+"created": true,
+"verbatim": "scoped"
+},
+"manoeuvre.adj": {
+"adjudication_id": 512,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"manoeuvre.alias": {
+"term_id": "TERM-003",
+"alias": "espace de manœuvre",
+"language": "fr",
+"route": "observation",
+"form_id": 2677,
+"alias_type": "BROADER",
+"jurisdiction": "FRA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"usage.obs": {
+"observation_id": 504,
+"created": true,
+"verbatim": "scoped"
+},
+"usage.adj": {
+"adjudication_id": 513,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"usage.alias": {
+"term_id": "TERM-168",
+"alias": "espace d'usage",
+"language": "fr",
+"route": "observation",
+"form_id": 2678,
+"alias_type": "NARROWER",
+"jurisdiction": "FRA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"ital.obs": {
+"observation_id": 505,
+"created": true,
+"verbatim": "scoped"
+},
+"ital.adj": {
+"adjudication_id": 514,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"ital.alias": {
+"term_id": "TERM-189",
+"alias": "douche à l'italienne",
+"language": "fr",
+"route": "observation",
+"form_id": 2679,
+"alias_type": "SYNONYM",
+"jurisdiction": "FRA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"effort.obs": {
+"observation_id": 506,
+"created": true,
+"verbatim": "scoped"
+},
+"effort.adj": {
+"adjudication_id": 515,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"effort.alias": {
+"term_id": "TERM-005",
+"alias": "effort nécessaire pour ouvrir la porte",
+"language": "fr",
+"route": "observation",
+"form_id": 2680,
+"alias_type": "SYNONYM",
+"jurisdiction": "FRA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"poignee.obs": {
+"observation_id": 507,
+"created": true,
+"verbatim": "scoped"
+},
+"poignee.adj": {
+"adjudication_id": 516,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"poignee.alias": {
+"term_id": "TERM-004",
+"alias": "poignées de porte",
+"language": "fr",
+"route": "observation",
+"form_id": 2681,
+"alias_type": "BROADER",
+"jurisdiction": "FRA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"manette.obs": {
+"observation_id": 508,
+"created": true,
+"verbatim": "scoped"
+},
+"manette.adj": {
+"adjudication_id": 517,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"manette.alias": {
+"term_id": "TERM-191",
+"alias": "commande à manette",
+"language": "fr",
+"route": "observation",
+"form_id": 2682,
+"alias_type": "BROADER",
+"jurisdiction": "FRA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"niche.obs": {
+"observation_id": 509,
+"created": true,
+"verbatim": "scoped"
+},
+"niche.adj": {
+"adjudication_id": 518,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"niche.alias": {
+"term_id": "TERM-226",
+"alias": "niches d’accueil",
+"language": "fr",
+"route": "observation",
+"form_id": 2683,
+"alias_type": "BROADER",
+"jurisdiction": "FRA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"place.obs": {
+"observation_id": 510,
+"created": true,
+"verbatim": "scoped"
+},
+"place.adj": {
+"adjudication_id": 519,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"place.alias": {
+"term_id": "TERM-027",
+"alias": "place PMR",
+"language": "fr",
+"route": "observation",
+"form_id": 2684,
+"alias_type": "SYNONYM",
+"jurisdiction": "FRA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"domoeq.obs": {
+"observation_id": 511,
+"created": true,
+"verbatim": "scoped"
+},
+"domoeq.term": {
+"term_id": "TERM-248",
+"canonical_en": "motorised roller shutter",
+"adjudication_id": 520,
+"from_surface_form": "volets roulants électriques avec télécommande",
+"from_ref_id": "REF-01147",
+"form_id": 2685,
+"form": "volets roulants électriques avec télécommande",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"domoeq.decl": {
+"term_id": "TERM-248",
+"canonical_en": "motorised roller shutter",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"dry_run": false
+},
+"pans.obs": {
+"observation_id": 512,
+"created": true,
+"verbatim": "scoped"
+},
+"pans.term": {
+"term_id": "TERM-249",
+"canonical_en": "splayed corner in a corridor",
+"adjudication_id": 521,
+"from_surface_form": "pans coupés",
+"from_ref_id": "REF-01147",
+"form_id": 2686,
+"form": "pans coupés",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"pans.decl": {
+"term_id": "TERM-249",
+"canonical_en": "splayed corner in a corridor",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"dry_run": false
+},
+"couliss.obs": {
+"observation_id": 513,
+"created": true,
+"verbatim": "scoped"
+},
+"couliss.term": {
+"term_id": "TERM-250",
+"canonical_en": "sliding door",
+"adjudication_id": 522,
+"from_surface_form": "portes coulissantes",
+"from_ref_id": "REF-01147",
+"form_id": 2687,
+"form": "portes coulissantes",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"couliss.decl": {
+"term_id": "TERM-250",
+"canonical_en": "sliding door",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"dry_run": false
+},
+"debat.obs": {
+"observation_id": 514,
+"created": true,
+"verbatim": "scoped"
+},
+"debat.term": {
+"term_id": "TERM-251",
+"canonical_en": "door swing clear of the room's use",
+"adjudication_id": 523,
+"from_surface_form": "débattement",
+"from_ref_id": "REF-01147",
+"form_id": 2688,
+"form": "débattement",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"debat.decl": {
+"term_id": "TERM-251",
+"canonical_en": "door swing clear of the room's use",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"dry_run": false
+},
+"referm.obs": {
+"observation_id": 515,
+"created": true,
+"verbatim": "scoped"
+},
+"referm.term": {
+"term_id": "TERM-252",
+"canonical_en": "device to close a door behind oneself",
+"adjudication_id": 524,
+"from_surface_form": "refermer la porte derrière soi",
+"from_ref_id": "REF-01147",
+"form_id": 2689,
+"form": "refermer la porte derrière soi",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"referm.decl": {
+"term_id": "TERM-252",
+"canonical_en": "device to close a door behind oneself",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"dry_run": false
+},
+"vitre.obs": {
+"observation_id": 516,
+"created": true,
+"verbatim": "scoped"
+},
+"vitre.term": {
+"term_id": "TERM-253",
+"canonical_en": "contrasting mark on glass",
+"adjudication_id": 525,
+"from_surface_form": "éléments visuels contrastés",
+"from_ref_id": "REF-01147",
+"form_id": 2690,
+"form": "éléments visuels contrastés",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"vitre.decl": {
+"term_id": "TERM-253",
+"canonical_en": "contrasting mark on glass",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"dry_run": false
+},
+"siegem.obs": {
+"observation_id": 517,
+"created": true,
+"verbatim": "scoped"
+},
+"siegem.term": {
+"term_id": "TERM-254",
+"canonical_en": "fold-down shower seat",
+"adjudication_id": 526,
+"from_surface_form": "siège fixé au mur rabattable",
+"from_ref_id": "REF-01147",
+"form_id": 2691,
+"form": "siège fixé au mur rabattable",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"siegem.decl": {
+"term_id": "TERM-254",
+"canonical_en": "fold-down shower seat",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"dry_run": false
+},
+"axe.obs": {
+"observation_id": 518,
+"created": true,
+"verbatim": "scoped"
+},
+"axe.term": {
+"term_id": "TERM-255",
+"canonical_en": "distance of the toilet axis from the side wall",
+"adjudication_id": 527,
+"from_surface_form": "l’axe de la cuvette",
+"from_ref_id": "REF-01147",
+"form_id": 2692,
+"form": "l’axe de la cuvette",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"axe.param": {
+"parameter_id": 81,
+"term_id": "TERM-255",
+"canonical_en": "distance of the toilet axis from the side wall",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 527,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://haute-garonne.apf-francehandicap.org/sites/default/files/documents/M%C3%A9mento%20construction%20maison%20individuelle%20pour%20PSH_0.pdf",
+"quantity_kind_source_page": "13",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01147",
+"quantity_kind_quote": "Quand l’axe de la cuvette est à 60 cm du mur c'est mieux",
+"dry_run": false
+},
+"gl.obs": {
+"observation_id": 519,
+"created": true,
+"verbatim": "scoped"
+},
+"gl.term": {
+"term_id": "TERM-256",
+"canonical_en": "garage width",
+"adjudication_id": 528,
+"from_surface_form": "largeur",
+"from_ref_id": "REF-01147",
+"form_id": 2693,
+"form": "largeur",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"gl.param": {
+"parameter_id": 82,
+"term_id": "TERM-256",
+"canonical_en": "garage width",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 528,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://haute-garonne.apf-francehandicap.org/sites/default/files/documents/M%C3%A9mento%20construction%20maison%20individuelle%20pour%20PSH_0.pdf",
+"quantity_kind_source_page": "8",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01147",
+"quantity_kind_quote": "à l'intérieur des murs 3m30 de largeur",
+"dry_run": false
+},
+"gL.obs": {
+"observation_id": 520,
+"created": true,
+"verbatim": "scoped"
+},
+"gL.term": {
+"term_id": "TERM-257",
+"canonical_en": "garage length",
+"adjudication_id": 529,
+"from_surface_form": "longueur minimum",
+"from_ref_id": "REF-01147",
+"form_id": 2694,
+"form": "longueur minimum",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"gL.param": {
+"parameter_id": 83,
+"term_id": "TERM-257",
+"canonical_en": "garage length",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 529,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://haute-garonne.apf-francehandicap.org/sites/default/files/documents/M%C3%A9mento%20construction%20maison%20individuelle%20pour%20PSH_0.pdf",
+"quantity_kind_source_page": "8",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01147",
+"quantity_kind_quote": "3m30 de largeur sur 6m20 de longueur minimum",
+"dry_run": false
+},
+"chL.obs": {
+"observation_id": 521,
+"created": true,
+"verbatim": "scoped"
+},
+"chL.term": {
+"term_id": "TERM-258",
+"canonical_en": "bedroom length",
+"adjudication_id": 530,
+"from_surface_form": "dimensions suffisantes",
+"from_ref_id": "REF-01147",
+"form_id": 2695,
+"form": "dimensions suffisantes",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"chL.param": {
+"parameter_id": 84,
+"term_id": "TERM-258",
+"canonical_en": "bedroom length",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 530,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://haute-garonne.apf-francehandicap.org/sites/default/files/documents/M%C3%A9mento%20construction%20maison%20individuelle%20pour%20PSH_0.pdf",
+"quantity_kind_source_page": "11",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01147",
+"quantity_kind_quote": "dimensions ~4,50 m x 3,50 m",
+"dry_run": false
+},
+"chl.obs": {
+"observation_id": 522,
+"created": true,
+"verbatim": "scoped"
+},
+"abri.obs": {
+"observation_id": 523,
+"created": true,
+"verbatim": "scoped"
+},
+"abri.term": {
+"term_id": "TERM-259",
+"canonical_en": "sheltered entrance",
+"adjudication_id": 531,
+"from_surface_form": "abriter l’entrée",
+"from_ref_id": "REF-01147",
+"form_id": 2696,
+"form": "abriter l’entrée",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"abri.decl": {
+"term_id": "TERM-259",
+"canonical_en": "sheltered entrance",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"dry_run": false
+},
+"clavier.obs": {
+"observation_id": 524,
+"created": true,
+"verbatim": "scoped"
+},
+"clavier.term": {
+"term_id": "TERM-260",
+"canonical_en": "entry keypad or remote control",
+"adjudication_id": 532,
+"from_surface_form": "claviers numériques accessibles",
+"from_ref_id": "REF-01147",
+"form_id": 2697,
+"form": "claviers numériques accessibles",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"clavier.decl": {
+"term_id": "TERM-260",
+"canonical_en": "entry keypad or remote control",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"dry_run": false
+},
+"visio.obs": {
+"observation_id": 525,
+"created": true,
+"verbatim": "scoped"
+},
+"visio.term": {
+"term_id": "TERM-261",
+"canonical_en": "video intercom",
+"adjudication_id": 533,
+"from_surface_form": "visiophone",
+"from_ref_id": "REF-01147",
+"form_id": 2698,
+"form": "visiophone",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"visio.decl": {
+"term_id": "TERM-261",
+"canonical_en": "video intercom",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"dry_run": false
+},
+"ecext.obs": {
+"observation_id": 526,
+"created": true,
+"verbatim": "scoped"
+},
+"ecext.term": {
+"term_id": "TERM-262",
+"canonical_en": "outdoor lighting at a home",
+"adjudication_id": 534,
+"from_surface_form": "éclairage extérieur",
+"from_ref_id": "REF-01147",
+"form_id": 2699,
+"form": "éclairage extérieur",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"ecext.decl": {
+"term_id": "TERM-262",
+"canonical_en": "outdoor lighting at a home",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"dry_run": false
+},
+"gliss.obs": {
+"observation_id": 527,
+"created": true,
+"verbatim": "scoped"
+},
+"gliss.term": {
+"term_id": "TERM-263",
+"canonical_en": "slip-resistant surface",
+"adjudication_id": 535,
+"from_surface_form": "sols glissants",
+"from_ref_id": "REF-01147",
+"form_id": 2700,
+"form": "sols glissants",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"gliss.decl": {
+"term_id": "TERM-263",
+"canonical_en": "slip-resistant surface",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"dry_run": false
+},
+"dur.obs": {
+"observation_id": 528,
+"created": true,
+"verbatim": "scoped"
+},
+"dur.adj": {
+"adjudication_id": 536,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"dur.alias": {
+"term_id": "TERM-137",
+"alias": "sols durs",
+"language": "fr",
+"route": "observation",
+"form_id": 2701,
+"alias_type": "NARROWER",
+"jurisdiction": "FRA",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"placard.obs": {
+"observation_id": 529,
+"created": true,
+"verbatim": "scoped"
+},
+"placard.term": {
+"term_id": "TERM-264",
+"canonical_en": "built-in cupboard",
+"adjudication_id": 537,
+"from_surface_form": "placards intégrés",
+"from_ref_id": "REF-01147",
+"form_id": 2702,
+"form": "placards intégrés",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"placard.decl": {
+"term_id": "TERM-264",
+"canonical_en": "built-in cupboard",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"dry_run": false
+},
+"hautmob.obs": {
+"observation_id": 530,
+"created": true,
+"verbatim": "scoped"
+},
+"hautmob.term": {
+"term_id": "TERM-265",
+"canonical_en": "height-adjustable furniture",
+"adjudication_id": 538,
+"from_surface_form": "mobilier adaptable en hauteur",
+"from_ref_id": "REF-01147",
+"form_id": 2703,
+"form": "mobilier adaptable en hauteur",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"hautmob.decl": {
+"term_id": "TERM-265",
+"canonical_en": "height-adjustable furniture",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"dry_run": false
+},
+"ouverte.obs": {
+"observation_id": 531,
+"created": true,
+"verbatim": "scoped"
+},
+"ouverte.term": {
+"term_id": "TERM-266",
+"canonical_en": "open-plan kitchen",
+"adjudication_id": 539,
+"from_surface_form": "cuisine ouverte",
+"from_ref_id": "REF-01147",
+"form_id": 2704,
+"form": "cuisine ouverte",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"ouverte.decl": {
+"term_id": "TERM-266",
+"canonical_en": "open-plan kitchen",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"dry_run": false
+},
+"cellier.obs": {
+"observation_id": 532,
+"created": true,
+"verbatim": "scoped"
+},
+"cellier.term": {
+"term_id": "TERM-267",
+"canonical_en": "pantry near the kitchen",
+"adjudication_id": 540,
+"from_surface_form": "cellier",
+"from_ref_id": "REF-01147",
+"form_id": 2705,
+"form": "cellier",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"cellier.decl": {
+"term_id": "TERM-267",
+"canonical_en": "pantry near the kitchen",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"dry_run": false
+},
+"prises.obs": {
+"observation_id": 533,
+"created": true,
+"verbatim": "scoped"
+},
+"prises.term": {
+"term_id": "TERM-268",
+"canonical_en": "raised socket outlet",
+"adjudication_id": 541,
+"from_surface_form": "rehausses de prises électriques",
+"from_ref_id": "REF-01147",
+"form_id": 2706,
+"form": "rehausses de prises électriques",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"prises.decl": {
+"term_id": "TERM-268",
+"canonical_en": "raised socket outlet",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"dry_run": false
+},
+"autoec.obs": {
+"observation_id": 534,
+"created": true,
+"verbatim": "scoped"
+},
+"autoec.term": {
+"term_id": "TERM-269",
+"canonical_en": "automatic light switching",
+"adjudication_id": 542,
+"from_surface_form": "déclenchement automatique",
+"from_ref_id": "REF-01147",
+"form_id": 2707,
+"form": "déclenchement automatique",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"autoec.decl": {
+"term_id": "TERM-269",
+"canonical_en": "automatic light switching",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"dry_run": false
+},
+"renf.obs": {
+"observation_id": 535,
+"created": true,
+"verbatim": "scoped"
+},
+"renf.term": {
+"term_id": "TERM-270",
+"canonical_en": "reinforced wall for later fittings",
+"adjudication_id": 543,
+"from_surface_form": "renforts",
+"from_ref_id": "REF-01147",
+"form_id": 2708,
+"form": "renforts",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"renf.decl": {
+"term_id": "TERM-270",
+"canonical_en": "reinforced wall for later fittings",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"dry_run": false
+},
+"domot.obs": {
+"observation_id": 536,
+"created": true,
+"verbatim": "scoped"
+},
+"domot.term": {
+"term_id": "TERM-271",
+"canonical_en": "home automation",
+"adjudication_id": 544,
+"from_surface_form": "domotique",
+"from_ref_id": "REF-01147",
+"form_id": 2709,
+"form": "domotique",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"domot.decl": {
+"term_id": "TERM-271",
+"canonical_en": "home automation",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"dry_run": false
+},
+"calme.obs": {
+"observation_id": 537,
+"created": true,
+"verbatim": "scoped"
+},
+"calme.adj": {
+"adjudication_id": 545,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"calme.alias": {
+"term_id": "TERM-074",
+"alias": "zones calmes",
+"language": "fr",
+"route": "observation",
+"form_id": 2710,
+"alias_type": "BROADER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"isol.obs": {
+"observation_id": 538,
+"created": true,
+"verbatim": "scoped"
+},
+"isol.adj": {
+"adjudication_id": 546,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"isol.alias": {
+"term_id": "TERM-145",
+"alias": "isolation acoustique",
+"language": "fr",
+"route": "observation",
+"form_id": 2711,
+"alias_type": "BROADER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"boucles.obs": {
+"observation_id": 539,
+"created": true,
+"verbatim": "scoped"
+},
+"boucles.adj": {
+"adjudication_id": 547,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"boucles.alias": {
+"term_id": "TERM-006",
+"alias": "boucles auditives",
+"language": "fr",
+"route": "observation",
+"form_id": 2712,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"alarme.obs": {
+"observation_id": 540,
+"created": true,
+"verbatim": "scoped"
+},
+"alarme.adj": {
+"adjudication_id": 548,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alarme.alias": {
+"term_id": "TERM-013",
+"alias": "alertes visuelles",
+"language": "fr",
+"route": "observation",
+"form_id": 2713,
+"alias_type": "BROADER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"dures.obs": {
+"observation_id": 541,
+"created": true,
+"verbatim": "scoped"
+},
+"dures.adj": {
+"adjudication_id": 549,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"absorb.obs": {
+"observation_id": 542,
+"created": true,
+"verbatim": "scoped"
+},
+"absorb.adj": {
+"adjudication_id": 550,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"absorb.alias": {
+"term_id": "TERM-049",
+"alias": "matériaux absorbant les sons",
+"language": "fr",
+"route": "observation",
+"form_id": 2714,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"mesperf.obs": {
+"observation_id": 543,
+"created": true,
+"verbatim": "scoped"
+},
+"mesperf.adj": {
+"adjudication_id": 551,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"mesperf.alias": {
+"term_id": "TERM-060",
+"alias": "Mesurer les performances après la construction",
+"language": "fr",
+"route": "observation",
+"form_id": 2715,
+"alias_type": "NARROWER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"soustit.obs": {
+"observation_id": 544,
+"created": true,
+"verbatim": "scoped"
+},
+"soustit.adj": {
+"adjudication_id": 552,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"soustit.alias": {
+"term_id": "TERM-025",
+"alias": "sous-titres",
+"language": "fr",
+"route": "observation",
+"form_id": 2716,
+"alias_type": "BROADER",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"indices.obs": {
+"observation_id": 545,
+"created": true,
+"verbatim": "scoped"
+},
+"indices.term": {
+"term_id": "TERM-272",
+"canonical_en": "sound cue for orientation",
+"adjudication_id": 553,
+"from_surface_form": "indices sonores",
+"from_ref_id": "REF-01060",
+"form_id": 2717,
+"form": "indices sonores",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"indices.decl": {
+"term_id": "TERM-272",
+"canonical_en": "sound cue for orientation",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"dry_run": false
+},
+"ampli.obs": {
+"observation_id": 546,
+"created": true,
+"verbatim": "scoped"
+},
+"ampli.term": {
+"term_id": "TERM-273",
+"canonical_en": "sound amplification system",
+"adjudication_id": 554,
+"from_surface_form": "système d’amplification sonore",
+"from_ref_id": "REF-01060",
+"form_id": 2718,
+"form": "système d’amplification sonore",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"ampli.decl": {
+"term_id": "TERM-273",
+"canonical_en": "sound amplification system",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"dry_run": false
+},
+"ctrlson.obs": {
+"observation_id": 547,
+"created": true,
+"verbatim": "scoped"
+},
+"ctrlson.term": {
+"term_id": "TERM-274",
+"canonical_en": "individual control of sound",
+"adjudication_id": 555,
+"from_surface_form": "Contrôle individuel des sons",
+"from_ref_id": "REF-01060",
+"form_id": 2719,
+"form": "Contrôle individuel des sons",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"ctrlson.decl": {
+"term_id": "TERM-274",
+"canonical_en": "individual control of sound",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"dry_run": false
+},
+"divac.obs": {
+"observation_id": 548,
+"created": true,
+"verbatim": "scoped"
+},
+"divac.term": {
+"term_id": "TERM-275",
+"canonical_en": "range of acoustic environments",
+"adjudication_id": 556,
+"from_surface_form": "diversité acoustique",
+"from_ref_id": "REF-01060",
+"form_id": 2720,
+"form": "diversité acoustique",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"divac.decl": {
+"term_id": "TERM-275",
+"canonical_en": "range of acoustic environments",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"dry_run": false
+},
+"fond.obs": {
+"observation_id": 549,
+"created": true,
+"verbatim": "scoped"
+},
+"fond.term": {
+"term_id": "TERM-276",
+"canonical_en": "background music",
+"adjudication_id": 557,
+"from_surface_form": "musique forte",
+"from_ref_id": "REF-01060",
+"form_id": 2721,
+"form": "musique forte",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"fond.decl": {
+"term_id": "TERM-276",
+"canonical_en": "background music",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"dry_run": false
+},
+"natur.obs": {
+"observation_id": 550,
+"created": true,
+"verbatim": "scoped"
+},
+"natur.term": {
+"term_id": "TERM-277",
+"canonical_en": "natural and pleasant sound",
+"adjudication_id": 558,
+"from_surface_form": "sons naturels et désirables",
+"from_ref_id": "REF-01060",
+"form_id": 2722,
+"form": "sons naturels et désirables",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"natur.decl": {
+"term_id": "TERM-277",
+"canonical_en": "natural and pleasant sound",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"dry_run": false
+},
+"seche.obs": {
+"observation_id": 551,
+"created": true,
+"verbatim": "scoped"
+},
+"seche.term": {
+"term_id": "TERM-278",
+"canonical_en": "sound level of a hand dryer",
+"adjudication_id": 559,
+"from_surface_form": "sèche-mains",
+"from_ref_id": "REF-01060",
+"form_id": 2723,
+"form": "sèche-mains",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"seche.param": {
+"parameter_id": 85,
+"term_id": "TERM-278",
+"canonical_en": "sound level of a hand dryer",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 559,
+"outcome": "NAMES-NEW",
+"quantity_kind": "sound_level",
+"quantity_kind_source_url": "https://carleton.ca/accessibility-institute/wp-content/uploads/sites/141/2023-06-14_ASC_Final-Research-Report_FR.pdf",
+"quantity_kind_source_page": "29",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01060",
+"quantity_kind_quote": "Le niveau sonore de base du sèche-mains a été mesuré à 90 dBA",
+"dry_run": false
+},
+"orl.obs": {
+"observation_id": 552,
+"created": true,
+"verbatim": "scoped"
+},
+"orl.term": {
+"term_id": "TERM-279",
+"canonical_en": "acoustic capacity of a room",
+"adjudication_id": 560,
+"from_surface_form": "capacité acoustique",
+"from_ref_id": "REF-01060",
+"form_id": 2724,
+"form": "capacité acoustique",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"orl.decl": {
+"term_id": "TERM-279",
+"canonical_en": "acoustic capacity of a room",
+"declined": true,
+"reason": "A quantity, but the source names it and states no value; to be made a parameter when a source gives one.",
+"created_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"dry_run": false
+},
+"fluo.obs": {
+"observation_id": 553,
+"created": true,
+"verbatim": "scoped"
+},
+"fluo.adj": {
+"adjudication_id": 561,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"fluo.alias": {
+"term_id": "TERM-228",
+"alias": "fluorescent lighting",
+"language": "en",
+"route": "observation",
+"form_id": 2725,
+"alias_type": "SYNONYM",
+"jurisdiction": "INT",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"flick.obs": {
+"observation_id": 554,
+"created": true,
+"verbatim": "scoped"
+},
+"flick.adj": {
+"adjudication_id": 562,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"flick.alias": {
+"term_id": "TERM-162",
+"alias": "flicker",
+"language": "en",
+"route": "observation",
+"form_id": 2726,
+"alias_type": "SYNONYM",
+"jurisdiction": "INT",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"glare.obs": {
+"observation_id": 555,
+"created": true,
+"verbatim": "scoped"
+},
+"glare.adj": {
+"adjudication_id": 563,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"nat.obs": {
+"observation_id": 556,
+"created": true,
+"verbatim": "scoped"
+},
+"nat.adj": {
+"adjudication_id": 564,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"nat.alias": {
+"term_id": "TERM-161",
+"alias": "natural light",
+"language": "en",
+"route": "observation",
+"form_id": 2727,
+"alias_type": "SYNONYM",
+"jurisdiction": "INT",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"dim.obs": {
+"observation_id": 557,
+"created": true,
+"verbatim": "scoped"
+},
+"dim.adj": {
+"adjudication_id": 565,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"dim.alias": {
+"term_id": "TERM-159",
+"alias": "Dimmable",
+"language": "en",
+"route": "observation",
+"form_id": 2728,
+"alias_type": "BROADER",
+"jurisdiction": "INT",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"level.obs": {
+"observation_id": 558,
+"created": true,
+"verbatim": "scoped"
+},
+"level.adj": {
+"adjudication_id": 566,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"level.alias": {
+"term_id": "TERM-213",
+"alias": "light levels",
+"language": "en",
+"route": "observation",
+"form_id": 2729,
+"alias_type": "BROADER",
+"jurisdiction": "INT",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"neutr.obs": {
+"observation_id": 559,
+"created": true,
+"verbatim": "scoped"
+},
+"neutr.adj": {
+"adjudication_id": 567,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"neutr.alias": {
+"term_id": "TERM-155",
+"alias": "calming and neutral palettes",
+"language": "en",
+"route": "observation",
+"form_id": 2730,
+"alias_type": "SYNONYM",
+"jurisdiction": "INT",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"indir.obs": {
+"observation_id": 560,
+"created": true,
+"verbatim": "scoped"
+},
+"indir.term": {
+"term_id": "TERM-280",
+"canonical_en": "indirect lighting",
+"adjudication_id": 568,
+"from_surface_form": "indirect lighting",
+"from_ref_id": "REF-01104",
+"form_id": 2731,
+"form": "indirect lighting",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"indir.decl": {
+"term_id": "TERM-280",
+"canonical_en": "indirect lighting",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"dry_run": false
+},
+"ctrlect.obs": {
+"observation_id": 561,
+"created": true,
+"verbatim": "scoped"
+},
+"lamps.obs": {
+"observation_id": 562,
+"created": true,
+"verbatim": "scoped"
+},
+"lamps.term": {
+"term_id": "TERM-281",
+"canonical_en": "freestanding lamp",
+"adjudication_id": 569,
+"from_surface_form": "freestanding lamps",
+"from_ref_id": "REF-01104",
+"form_id": 2732,
+"form": "freestanding lamps",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"lamps.decl": {
+"term_id": "TERM-281",
+"canonical_en": "freestanding lamp",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"dry_run": false
+},
+"black.obs": {
+"observation_id": 563,
+"created": true,
+"verbatim": "scoped"
+},
+"black.term": {
+"term_id": "TERM-282",
+"canonical_en": "blackout curtain",
+"adjudication_id": 570,
+"from_surface_form": "blackout curtains",
+"from_ref_id": "REF-01104",
+"form_id": 2733,
+"form": "blackout curtains",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"black.decl": {
+"term_id": "TERM-282",
+"canonical_en": "blackout curtain",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"dry_run": false
+},
+"distr.obs": {
+"observation_id": 564,
+"created": true,
+"verbatim": "scoped"
+},
+"marker.obs": {
+"observation_id": 565,
+"created": true,
+"verbatim": "scoped"
+},
+"marker.adj": {
+"adjudication_id": 571,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"marker.alias": {
+"term_id": "TERM-233",
+"alias": "visual markers",
+"language": "en",
+"route": "observation",
+"form_id": 2734,
+"alias_type": "SYNONYM",
+"jurisdiction": "INT",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"intense.obs": {
+"observation_id": 566,
+"created": true,
+"verbatim": "scoped"
+},
+"intense.adj": {
+"adjudication_id": 572,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"chl.term": {
+"term_id": "TERM-283",
+"canonical_en": "bedroom width",
+"adjudication_id": 573,
+"from_surface_form": "dimensions",
+"from_ref_id": "REF-01147",
+"form_id": 2735,
+"form": "dimensions",
+"form_language": "fr",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"chl.param": {
+"parameter_id": 86,
+"term_id": "TERM-283",
+"canonical_en": "bedroom width",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 573,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://haute-garonne.apf-francehandicap.org/sites/default/files/documents/M%C3%A9mento%20construction%20maison%20individuelle%20pour%20PSH_0.pdf",
+"quantity_kind_source_page": "11",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01147",
+"quantity_kind_quote": "dimensions ~4,50 m x 3,50 m",
+"dry_run": false
+},
+"ctrlect.term": {
+"term_id": "TERM-284",
+"canonical_en": "control switches",
+"adjudication_id": 574,
+"from_surface_form": "control switches tailored to user-specific lighting needs",
+"from_ref_id": "REF-01104",
+"form_id": 2736,
+"form": "control switches tailored to user-specific lighting needs",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"ctrlect.decl": {
+"term_id": "TERM-284",
+"canonical_en": "control switches",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"dry_run": false
+},
+"distr.term": {
+"term_id": "TERM-285",
+"canonical_en": "distracting windows",
+"adjudication_id": 575,
+"from_surface_form": "distracting windows",
+"from_ref_id": "REF-01104",
+"form_id": 2737,
+"form": "distracting windows",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"distr.decl": {
+"term_id": "TERM-285",
+"canonical_en": "distracting windows",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-5-topics-fr",
+"dry_run": false
+}
+}

@@ -1,0 +1,191 @@
+[
+ {
+  "translation_id": 1606,
+  "ref": "REF-01147",
+  "french": "En cas de pente supérieure ou égale à 4%, un palier de repos est nécessaire tous les 10 m.",
+  "english": "Where the slope is 4 % or more, a level resting place is necessary every 10 m.",
+  "setting": "ramp to a house with a slope of 4 % or more: distance between level resting places"
+ },
+ {
+  "translation_id": 1607,
+  "ref": "REF-01147",
+  "french": "Les couloirs doivent être larges. Même si on dit que 90 cm sont suffisants, il vaut mieux prévoir un passage utile plus large par exemple pour pouvoir opérer un demi-tour facilement ou croiser quelqu’un.",
+  "english": "Corridors must be wide. Even if 90 cm is said to be enough, it is better to provide a wider clear passage, for example to be able to turn round easily or to pass somebody.",
+  "setting": "corridor inside a house"
+ },
+ {
+  "translation_id": 1608,
+  "ref": "REF-01147",
+  "french": "Il faut aussi éviter les sols glissants, comme le carrelage par exemple, et privilégier du dallage qui accroche et évacue l’eau.",
+  "english": "Slippery surfaces, such as tiles for example, must also be avoided, and paving that grips and drains water preferred.",
+  "setting": "outdoors, around a house"
+ },
+ {
+  "translation_id": 1609,
+  "ref": "REF-01147",
+  "french": "Eviter les couloirs en « T », les angles droits ne facilitant pas les manœuvres. Si c’est le cas, prévoir des pans coupés au niveau des angles.",
+  "english": "Avoid T-shaped corridors, since right angles do not make manoeuvring easy. Where there are any, provide cut-off corners at the angles.",
+  "setting": "corridors inside a house"
+ },
+ {
+  "translation_id": 1610,
+  "ref": "REF-01147",
+  "french": "Les sols seront de préférence en parquet ou carrelage pour des raisons de facilité de circulation en fauteuil plutôt que de la moquette ou des tapis qui freinent la progression.",
+  "english": "Floors will preferably be of wood or tiles, for ease of moving in a wheelchair, rather than fitted carpet or rugs, which slow one down.",
+  "setting": "floors inside a house"
+ },
+ {
+  "translation_id": 1611,
+  "ref": "REF-01147",
+  "french": "Autant que faire se peut, éviter les armoires, bahuts, commodes, meubles encombrants, pour privilégier les placards intégrés dans le but de libérer de l’espace. Cela permettra aussi de se mouvoir plus aisément et d’éviter les obstacles qui représentent autant de chutes potentielles.",
+  "english": "As far as possible, avoid wardrobes, sideboards, chests of drawers and bulky furniture, and prefer built-in cupboards so as to free up space. This will also make it possible to move more easily and to avoid obstacles, which are so many possible falls.",
+  "setting": "bedroom of a house"
+ },
+ {
+  "translation_id": 1612,
+  "ref": "REF-01147",
+  "french": "recommandations concernant les niches d’accueil : qu’elles fassent 50 cm de profondeur et 80 cm de largeur, là où la réglementation ne demande que 30 cm et 60 cm",
+  "english": "recommendations concerning the recesses [niches d’accueil; the page does not say under what]: that they be 50 cm deep and 80 cm wide, where the regulation asks for only 30 cm and 60 cm",
+  "setting": "clear space for feet and knees, by the figures that the memento sets against the rule; it stands under the heading on toilet rooms and does not say under what fitting"
+ },
+ {
+  "translation_id": 1613,
+  "ref": "REF-01147",
+  "french": "recommandations concernant les niches d’accueil : qu’elles fassent 50 cm de profondeur et 80 cm de largeur, là où la réglementation ne demande que 30 cm et 60 cm",
+  "english": "recommendations concerning the recesses [niches d’accueil; the page does not say under what]: that they be 50 cm deep and 80 cm wide, where the regulation asks for only 30 cm and 60 cm",
+  "setting": "clear space for feet and knees, by the figures that the memento sets against the rule; it stands under the heading on toilet rooms and does not say under what fitting"
+ },
+ {
+  "translation_id": 1614,
+  "ref": "REF-01147",
+  "french": "recommandations concernant les niches d’accueil : qu’elles fassent 50 cm de profondeur et 80 cm de largeur, là où la réglementation ne demande que 30 cm et 60 cm",
+  "english": "recommendations concerning the recesses [niches d’accueil; the page does not say under what]: that they be 50 cm deep and 80 cm wide, where the regulation asks for only 30 cm and 60 cm",
+  "setting": "clear space for feet and knees, by the figures that the memento sets against the rule; it stands under the heading on toilet rooms and does not say under what fitting; what the memento says of the rule"
+ },
+ {
+  "translation_id": 1615,
+  "ref": "REF-01147",
+  "french": "recommandations concernant les niches d’accueil : qu’elles fassent 50 cm de profondeur et 80 cm de largeur, là où la réglementation ne demande que 30 cm et 60 cm",
+  "english": "recommendations concerning the recesses [niches d’accueil; the page does not say under what]: that they be 50 cm deep and 80 cm wide, where the regulation asks for only 30 cm and 60 cm",
+  "setting": "clear space for feet and knees, by the figures that the memento sets against the rule; it stands under the heading on toilet rooms and does not say under what fitting; what the memento says of the rule"
+ },
+ {
+  "translation_id": 1616,
+  "ref": "REF-01060",
+  "french": "Plus de 40 % des participant(e)s pensent qu’il n’y a pas de solution viable aux problèmes qu’ils(elles) rencontrent sur le campus et évitent ou quittent par conséquent les lieux qu’ils(elles) ne peuvent pas supporter.",
+  "english": "More than 40 % of the participants think that there is no workable solution to the problems they meet on campus and therefore avoid or leave the places that they cannot bear.",
+  "setting": "university campus; survey of 212 disabled students on sound and noise"
+ },
+ {
+  "translation_id": 1617,
+  "ref": "REF-01060",
+  "french": "Malgré ces caractéristiques de conception et ces niveaux de bruit, de nombreux répondant(e)s à l’enquête ont déclaré avoir rencontré des difficultés dans les zones d’étude du campus",
+  "english": "In spite of these design features and these noise levels, many respondents to the survey said that they had met difficulties in the study areas of the campus",
+  "setting": "library study areas at 42 to 55 dBA, levels that the report calls in line with ISO 22955; disabled students"
+ },
+ {
+  "translation_id": 1618,
+  "ref": "REF-01060",
+  "french": "les surfaces trop absorbantes peuvent rendre difficile l’évaluation des distances par rapport aux murs et aux portes",
+  "english": "surfaces that absorb too much can make it difficult to judge distances from walls and doors",
+  "setting": "rooms and routes used by blind and partially sighted people; restated from Ryhl 2013"
+ },
+ {
+  "translation_id": 1619,
+  "ref": "REF-01133",
+  "french": "Perrons in Längsneigung mit einer maximalen Neigung der Falllinie > 180‰ sind für Rollstühle nicht benutzbar.",
+  "english": "Platforms sloping along their length with a maximum fall-line slope of > 180‰ are not usable for wheelchairs.",
+  "setting": "railway platform whose steepest slope is more than 180 per mille, in the terms of reference set by the Swiss Federal Office of Transport"
+ },
+ {
+  "translation_id": 1620,
+  "ref": "REF-01133",
+  "french": "Es muss aber davon ausgegangen werden, dass bei erforderlichen Haftreibungswerten grösser als 0,5 die Gefahr von Gleitbeginn besteht.",
+  "english": "It must be assumed, however, that where the required static friction values are greater than 0,5 there is a danger of sliding beginning.",
+  "setting": "a wheelchair standing on a slope; by table 6 of the report the friction needed is 0,46 at 15 % and 0,51 at 16 %, calculated for its reference wheelchair, and no attested friction values for wheelchair tyres exist"
+ },
+ {
+  "translation_id": 1621,
+  "ref": "REF-01133",
+  "french": "Die Variante C hat eine geringe Sicherheit, die allenfalls durch am Rollstuhl rückseitig angehängtes Gepäck beansprucht oder gar überschritten werden kann.",
+  "english": "Variant C has a small margin of safety, which may be used up or even exceeded by luggage hung on the back of the wheelchair.",
+  "setting": "reference manual wheelchair standing on a slope of 18 %, facing uphill (variant C of the report's figure 3); a calculation"
+ },
+ {
+  "translation_id": 1622,
+  "ref": "REF-01139",
+  "french": "Les surfaces réfléchissantes (miroirs, portes métalliques, etc.) ainsi que les luminaires mal dirigés constituent des sources potentielles d’éblouissement. Ils doivent être évités.",
+  "english": "Reflective surfaces (mirrors, metal doors, etc.) and poorly aimed luminaires are potential sources of glare. They must be avoided.",
+  "setting": "landing in front of a lift; minimum criterion, new buildings and renovation"
+ },
+ {
+  "translation_id": 1623,
+  "ref": "REF-01060",
+  "french": "Plusieurs personnes interrogées ont fait part d’expériences sonores négatives dans l’espace réverbérant des tunnels, en particulier à cause du bruit des chariots, qui est décrit comme fort et anxiogène.",
+  "english": "Several of the people questioned told of negative sound experiences in the reverberant space of the tunnels, in particular because of the noise of the carts, which is described as loud and as causing anxiety.",
+  "setting": "pedestrian tunnels of concrete between buildings, in which service carts drive and sound their horns; disabled students"
+ },
+ {
+  "translation_id": 1624,
+  "ref": "REF-01060",
+  "french": "la plupart des personnes interrogées ont déclaré que leur principale stratégie consistait à éviter les espaces communs, ce qui a conduit certaines d’entre elles à s’inquiéter de l’isolement social",
+  "english": "most of the people questioned said that their main strategy was to avoid the shared spaces, which led some of them to worry about social isolation",
+  "setting": "study areas and other shared rooms of a university; disabled students on how they deal with noise"
+ },
+ {
+  "translation_id": 1625,
+  "ref": "REF-01060",
+  "french": "L’exposition prolongée au bruit, même si elle est régulière et de faible intensité, peut aggraver les problèmes de santé mentale.",
+  "english": "Prolonged exposure to noise, even if it is steady and of low intensity, can make mental health problems worse.",
+  "setting": "built environment; the report gives no level and no duration"
+ },
+ {
+  "translation_id": 1626,
+  "ref": "REF-01060",
+  "french": "Deux étages au-dessus du piano, dans une zone d’étude, le piano était encore clairement audible et son niveau sonore était de 65 - 70 dBA.",
+  "english": "Two storeys above the piano, in a study area, the piano could still be clearly heard and its sound level was 65 - 70 dBA.",
+  "setting": "study area two storeys above a piano, in a building of concrete and metal with an open atrium, A-weighted; study of the campus of Carleton University, sound level meter. Some respondents found it hard to follow a conversation while somebody played; one person read better with it"
+ },
+ {
+  "translation_id": 1627,
+  "ref": "REF-01060",
+  "french": "Le bruit ambiant de base dans la pièce était de 35 à 40 dBA",
+  "english": "The basic ambient noise in the room was 35 to 40 dBA",
+  "setting": "meeting room built in 2020 at Carleton University, before noise was added for a test of speech recognition by telephone, A-weighted"
+ },
+ {
+  "translation_id": 1628,
+  "ref": "REF-01060",
+  "french": "lorsque le(la) professeur(e) fait face au tableau, l’auditoire ne peut plus lire sur les lèvres et ne dispose plus d’autres repères visuels",
+  "english": "when the teacher faces the board, the audience can no longer read lips and no longer has other visual cues",
+  "setting": "classroom, teacher facing the board; the report adds that the high frequencies of the voice drop sharply then, which carry most of the consonants"
+ },
+ {
+  "translation_id": 1629,
+  "ref": "REF-01060",
+  "french": "Les participant(e)s ont indiqué que moins de 40 % de leurs professeur(e)s utilisent les microphones mis à leur disposition dans les grands amphithéâtres.",
+  "english": "The participants reported that fewer than 40 % of their teachers use the microphones provided for them in the large lecture theatres.",
+  "setting": "large lecture theatres of a university; survey of 212 disabled students; a share of teachers, as the students report it"
+ },
+ {
+  "translation_id": 1630,
+  "ref": "REF-01139",
+  "french": "Une hauteur libre insuffisante constitue un danger, particulièrement sous un escalier.",
+  "english": "Insufficient headroom is a danger, particularly under a stair.",
+  "setting": "open space under a stair; sheet 3 (3.4) says the same of routes inside a building; the height asked for is 1980 mm"
+ },
+ {
+  "translation_id": 1631,
+  "ref": "REF-01139",
+  "french": "Une porte ou une surface vitrée pleine hauteur constitue un danger.",
+  "english": "A full-height glazed door or surface is a danger.",
+  "setting": "glazed doors and walls inside a building; sheet 8 (8.2) repeats it; the source asks for a band of contrasting colour across them"
+ },
+ {
+  "translation_id": 1632,
+  "ref": "REF-01140",
+  "french": "Le toucher aussi, des comptoirs qui sont doux",
+  "english": "Touch as well, worktops that are soft to the touch",
+  "setting": "worktops at home; words of one participant, given as the example for touch, a theme that 11 of 42 raise"
+ }
+]

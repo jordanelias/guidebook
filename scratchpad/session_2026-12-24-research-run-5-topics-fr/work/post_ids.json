@@ -1,0 +1,324 @@
+{
+"cB": {
+"candidate_id": "484",
+"dry_run": false
+},
+"cB.r": {
+"candidate_id": 484,
+"was": "ADMITTED",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01147",
+"suggested_slug": "accessible-circulation-geometry"
+},
+"cB.l": {
+"exec_id": 453,
+"ref_id": "REF-01147",
+"changed": true,
+"edge_added": true,
+"candidates": [
+484
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"L0": {
+"candidate_id": "485",
+"dry_run": false
+},
+"L1": {
+"candidate_id": "486",
+"dry_run": false
+},
+"L2": {
+"candidate_id": "487",
+"dry_run": false
+},
+"L3": {
+"candidate_id": "488",
+"dry_run": false
+},
+"L4": {
+"candidate_id": "489",
+"dry_run": false
+},
+"L5": {
+"candidate_id": "490",
+"dry_run": false
+},
+"L6": {
+"candidate_id": "491",
+"dry_run": false
+},
+"L7": {
+"candidate_id": "492",
+"dry_run": false
+},
+"L8": {
+"candidate_id": "493",
+"dry_run": false
+},
+"L9": {
+"candidate_id": "494",
+"dry_run": false
+},
+"L10": {
+"candidate_id": "495",
+"dry_run": false
+},
+"L11": {
+"candidate_id": "496",
+"dry_run": false
+},
+"L12": {
+"candidate_id": "497",
+"dry_run": false
+},
+"L13": {
+"candidate_id": "498",
+"dry_run": false
+},
+"L14": {
+"candidate_id": "499",
+"dry_run": false
+},
+"L15": {
+"candidate_id": "500",
+"dry_run": false
+},
+"L16": {
+"candidate_id": "501",
+"dry_run": false
+},
+"L17": {
+"candidate_id": "502",
+"dry_run": false
+},
+"L18": {
+"candidate_id": "503",
+"dry_run": false
+},
+"L19": {
+"candidate_id": "504",
+"dry_run": false
+},
+"noteG5": {
+"exec_id": 456,
+"appended": true,
+"chars": 378,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"fw": {
+"exec_id": 458,
+"slug": null,
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false
+},
+"mCb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mCf": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mBb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mBf": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"l1": {
+"ref_id": "REF-01148",
+"dry_run": false
+},
+"l2": {
+"ref_id": "REF-01149",
+"dry_run": false
+},
+"l3": {
+"ref_id": "REF-01150",
+"dry_run": false
+},
+"l4": {
+"ref_id": "REF-01151",
+"dry_run": false
+},
+"l5": {
+"ref_id": "REF-01152",
+"dry_run": false
+},
+"l6": {
+"ref_id": "REF-01153",
+"dry_run": false
+},
+"ls REF-01147 accessible-circulation-geometry": {
+"ref_id": "REF-01147",
+"slug": "accessible-circulation-geometry",
+"local_ref_id": "FR-02",
+"slug_status": "ACTIVE",
+"action": "backfilled",
+"relevance_note": "Widths of corridors, doors and corners, the space in front of a door, around a bed, a car and a toilet, and the ramp to a house, as an association of disabled people advises them; it says that a corridor of 90 cm, called enough, is better made wider.",
+"dry_run": false
+},
+"ls REF-01147 accessible-bathroom-and-grab-bar": {
+"ref_id": "REF-01147",
+"slug": "accessible-bathroom-and-grab-bar",
+"local_ref_id": "2",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Space beside the toilet, distance of its axis from the wall, shower seat, grab bars and the fall of the shower floor, in a house.",
+"dry_run": false
+},
+"ls REF-01147 threshold-and-level-access": {
+"ref_id": "REF-01147",
+"slug": "threshold-and-level-access",
+"local_ref_id": "3",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Every threshold counts, the smallest included, because fittings under a wheelchair catch on it; rails of outer doors built into the floor.",
+"dry_run": false
+},
+"ls REF-01060 acoustics-speech-intelligibility-disability": {
+"ref_id": "REF-01060",
+"slug": "acoustics-speech-intelligibility-disability",
+"local_ref_id": "ASI-15",
+"slug_status": "ACTIVE",
+"action": "backfilled",
+"relevance_note": "Read whole in 2026: reverberation, noise, loops, quiet areas and sound as a guide, from a review, a survey of disabled students and a co-creation; levels measured in rooms where disabled students still had difficulty.",
+"dry_run": false
+},
+"ls REF-01060 sensory-relief-space-design": {
+"ref_id": "REF-01060",
+"slug": "sensory-relief-space-design",
+"local_ref_id": "2",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Quiet areas as a refuge, asked for by the groups of the co-creation and recommended by the authors.",
+"dry_run": false
+},
+"ls REF-01060 wayfinding-cognitive-science-spatial-design": {
+"ref_id": "REF-01060",
+"slug": "wayfinding-cognitive-science-spatial-design",
+"local_ref_id": "1",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Echoes and sounds as cues by which blind people find doors, rooms and counters, and music or vast rooms that take them away.",
+"dry_run": false
+},
+"ls REF-01104 therapeutic-lighting-design": {
+"ref_id": "REF-01104",
+"slug": "therapeutic-lighting-design",
+"local_ref_id": "1",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "What seven studies say of fluorescent light, flicker, dimming, daylight and colours for autistic people; it finds no measured level in any of them.",
+"dry_run": false
+},
+"ls REF-01104 ndv-aut-built-environment-quantified-thresholds": {
+"ref_id": "REF-01104",
+"slug": "ndv-aut-built-environment-quantified-thresholds",
+"local_ref_id": "2",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "States that no study of light and autistic people measured the light, so that no level can be given.",
+"dry_run": false
+},
+"ti REF-01147": {
+"translation_id": 1592,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"ti REF-01060": {
+"translation_id": 1593,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"rel door": {
+"relation_id": 172,
+"from_extraction_id": 1591,
+"relation": "condition_on",
+"dry_run": false
+},
+"con1": {
+"con_id": "CON-0021",
+"dry_run": false
+},
+"con2": {
+"con_id": "CON-0022",
+"dry_run": false
+},
+"con3": {
+"con_id": "CON-0023",
+"dry_run": false
+},
+"old62": {
+"candidate_id": 62,
+"was": "REHOME",
+"now": "OUT-OF-SCOPE",
+"admitted_ref_id": null,
+"suggested_slug": null
+},
+"old100": {
+"candidate_id": 100,
+"was": "PENDING-VERIFICATION",
+"now": "OUT-OF-SCOPE",
+"admitted_ref_id": null,
+"suggested_slug": null
+},
+"old103": {
+"candidate_id": 103,
+"was": "PENDING-VERIFICATION",
+"now": "EXHAUSTED",
+"admitted_ref_id": null,
+"suggested_slug": null
+},
+"old120": {
+"candidate_id": 120,
+"was": "PENDING-VERIFICATION",
+"now": "OUT-OF-SCOPE",
+"admitted_ref_id": null,
+"suggested_slug": null
+},
+"g2": {
+"gap_id": "GAP-802",
+"dry_run": false
+},
+"g4": {
+"gap_id": "GAP-803",
+"dry_run": false
+},
+"g5": {
+"gap_id": "GAP-804",
+"dry_run": false
+},
+"g1": {
+"gap_id": "GAP-805",
+"dry_run": false
+},
+"g3": {
+"gap_id": "GAP-806",
+"dry_run": false
+}
+}

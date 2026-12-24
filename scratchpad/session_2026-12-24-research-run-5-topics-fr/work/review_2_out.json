@@ -1,0 +1,16 @@
+{
+ "read": 57,
+ "corrections": [
+  {
+   "translation_id": 1546,
+   "corrected_english": "Acoustic optimisation of walls, ceilings and finishes, so as to limit reverberation, the passage of sound and background noise in rooms",
+   "why": "'Optimisation acoustique' is optimising the acoustics of the surfaces; 'acoustic treatment' is a narrower term of the trade (adding absorbing or diffusing material) that the French does not state."
+  },
+  {
+   "translation_id": 1550,
+   "corrected_english": "Design transition spaces, such as corridors, to ensure the conduction of sound and the insulation between rooms.",
+   "why": "'Assurer la conduction du son' says to ensure it; 'handle the passage of sound' reads as controlling or limiting it, which is an interpretation of an odd French sentence."
+  }
+ ],
+ "setting_problems": []
+}

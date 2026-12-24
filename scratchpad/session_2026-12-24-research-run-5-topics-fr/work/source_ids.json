@@ -1,0 +1,29 @@
+{
+"B": {
+"ref_id": "REF-01147",
+"linked_slug": "accessible-circulation-geometry",
+"local_ref_id": "FR-02",
+"dry_run": false
+},
+"Ac": {
+"ref_id": "REF-01060",
+"corrected": [
+{
+"field": "contributor",
+"was": null,
+"now": "Inclusive Design Research Centre"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Fondation Rick Hansen"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Centre Paul Menton"
+}
+],
+"dry_run": false
+}
+}

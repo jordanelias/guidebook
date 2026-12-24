@@ -1,0 +1,45 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-24-research-run-5-topics-fr",
+ "artifact": "sessions/session_2026-12-24-research-run-5-topics-fr.md",
+ "doctrine_sha": "9bdbbfa",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-24-research-run-5-topics-fr.md",
+   "reason": "The record covers one research run on two topics in French: searches planned before they were fired, three sources read whole and judged, one of them newly admitted, translations reviewed by other instances, one independent critic (adversarial pass 27), and an adjudication by an instance that wrote none of the first rows, with every decision recorded."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The first migration typed general French words as synonyms of narrow terms and rooted figures of the French rules in the association that repeats them; both were repaired."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Eleven lengths written the French way (1m40) were entered through the writer with its reader of numbers adapted in the loader's own process, one logged line each; the critic objected and the adjudicator held it to be within the plan."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Cells that no verb reaches were changed by hand on the scratch copy, one logged line per cell, and reached the database by migration."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "A fourth document, the Lorient specification, was read nearly to its end although the run may read three; it was not admitted and is staged as the first lead."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The admitted source was staged as a candidate after it had been admitted, as in run 4."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Two findings of the critic were rejected and one waits for the owner (OD-178); the repairs were not read by a second critic."
+  }
+ ],
+ "bias_direction": "The figures on circulation come from one memento for wheelchair users in private houses and largely repeat the French rules; the acoustics come from one Canadian report whose sample is university students. No study with wheelchair users was found in French, and only the web was searched, not an index of studies.",
+ "independent_reviewer_counterclaim": "The strongest objection is that an association's memento was first counted as a voice of its own for figures that are the French rules repeated, so that one norm looked like two sources. Those rows now name the rule as their root, but the rule for private houses is not held and further echoes may stand unseen.",
+ "verdict": "DEVIATION-LOGGED"
+}

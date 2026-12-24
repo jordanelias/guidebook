@@ -1,0 +1,401 @@
+[
+{
+"translation_id": 1522,
+"ref": "REF-01060",
+"french": "ambiant (projecteur vidéo et CVC) 39",
+"english": "ambient (video projector and heating, ventilation and air conditioning) 39",
+"setting": "lecture room for about 100 people, projector and ventilation running, A-weighted; study of the campus of Carleton University, sound level meter. More than two thirds of the students surveyed had trouble concentrating on the teacher because of other conversations"
+},
+{
+"translation_id": 1523,
+"ref": "REF-01060",
+"french": "Les niveaux de bruit mesurés allaient de 42 dBA, dans l’espace le plus isolé, à 50 dBA dans l’espace le plus proche d’un comptoir de service.",
+"english": "The noise levels measured ran from 42 dBA, in the most secluded space, to 50 dBA in the space nearest a service desk.",
+"setting": "library study areas, A-weighted; study of the campus of Carleton University, sound level meter. Many respondents still met difficulties there"
+},
+{
+"translation_id": 1524,
+"ref": "REF-01060",
+"french": "Avec le murmure des conversations des groupes d’étude voisins, le niveau de tous les espaces était environ de 55 dBA.",
+"english": "With the murmur of conversation from neighbouring study groups, the level of all the spaces was about 55 dBA.",
+"setting": "library study areas with groups talking nearby, A-weighted; study of the campus of Carleton University, sound level meter"
+},
+{
+"translation_id": 1525,
+"ref": "REF-01060",
+"french": "Une bouche d’aération au plafond produit un bruit de cliquetis audible au-dessus des toilettes, ce qui crée un niveau de bruit ambiant de 45 dBA.",
+"english": "An air vent in the ceiling makes a rattling noise that can be heard above the toilet, which creates an ambient noise level of 45 dBA.",
+"setting": "universal toilet room, air vent, A-weighted; study of the campus of Carleton University, sound level meter"
+},
+{
+"translation_id": 1526,
+"ref": "REF-01060",
+"french": "Le niveau sonore de base du sèche-mains a été mesuré à 90 dBA",
+"english": "The base sound level of the hand dryer was measured at 90 dBA",
+"setting": "jet hand dryer in a tiled universal toilet room, before hands are put under it, A-weighted; study of the campus of Carleton University, sound level meter"
+},
+{
+"translation_id": 1527,
+"ref": "REF-01060",
+"french": "les turbulences ajoutent un sifflement chaotique qui varie en temps et en fréquence en fonction du mouvement des mains; le niveau de ce son a été mesuré à 97 dBA",
+"english": "the turbulence adds a chaotic whistling that varies in time and frequency with the movement of the hands; the level of this sound was measured at 97 dBA",
+"setting": "jet hand dryer in a tiled universal toilet room, with hands under the jet, A-weighted; study of the campus of Carleton University, sound level meter"
+},
+{
+"translation_id": 1528,
+"ref": "REF-01060",
+"french": "un niveau de bruit ambiant relativement élevé de 60 dBA qui émane des bruits mécaniques et de la ventilation, qui monte à 70 dBA lorsque des groupes de personnes passent",
+"english": "a relatively high ambient noise level of 60 dBA, coming from mechanical and ventilation noise, which rises to 70 dBA when groups of people pass",
+"setting": "pedestrian tunnels of concrete between buildings, machines and ventilation only, A-weighted; study of the campus of Carleton University, sound level meter"
+},
+{
+"translation_id": 1529,
+"ref": "REF-01060",
+"french": "un niveau de bruit ambiant relativement élevé de 60 dBA qui émane des bruits mécaniques et de la ventilation, qui monte à 70 dBA lorsque des groupes de personnes passent",
+"english": "a relatively high ambient noise level of 60 dBA, coming from mechanical and ventilation noise, which rises to 70 dBA when groups of people pass",
+"setting": "pedestrian tunnels of concrete between buildings, when groups pass, A-weighted; study of the campus of Carleton University, sound level meter"
+},
+{
+"translation_id": 1530,
+"ref": "REF-01060",
+"french": "Lors d’une heure de pointe (midi), environ 15 personnes (y compris les membres du personnel) se trouvaient dans l’air de repas et le niveau sonore a été mesuré à 70 dBA.",
+"english": "At a peak hour (noon), about 15 people (staff included) were in the eating area and the sound level was measured at 70 dBA.",
+"setting": "food court with open kitchens and steel surfaces, about 15 people, noon, A-weighted; study of the campus of Carleton University, sound level meter. Respondents had trouble hearing, being heard and understanding there"
+},
+{
+"translation_id": 1531,
+"ref": "REF-01060",
+"french": "Ces niveaux sont conformes au niveau de bruit recommandé pour les bureaux ouverts dédiés au travail individuel (48 dBA) et à la collaboration en petits groupes (52 dBA) (ISO, 2021).",
+"english": "These levels are in line with the noise level recommended for open offices given to individual work (48 dBA) and to collaboration in small groups (52 dBA) (ISO, 2021).",
+"setting": "open offices, individual work, A-weighted; the level of ISO 22955:2021 as the report restates it. The report says elsewhere that these levels come from studies of people without hearing impairment"
+},
+{
+"translation_id": 1532,
+"ref": "REF-01060",
+"french": "Ces niveaux sont conformes au niveau de bruit recommandé pour les bureaux ouverts dédiés au travail individuel (48 dBA) et à la collaboration en petits groupes (52 dBA) (ISO, 2021).",
+"english": "These levels are in line with the noise level recommended for open offices given to individual work (48 dBA) and to collaboration in small groups (52 dBA) (ISO, 2021).",
+"setting": "open offices, small groups working together, A-weighted; the level of ISO 22955:2021 as the report restates it. The report says elsewhere that these levels come from studies of people without hearing impairment"
+},
+{
+"translation_id": 1533,
+"ref": "REF-01060",
+"french": "les recommandations relatives au niveau de bruit de la norme ISO 22955 sont dérivées d’études sur l’intelligibilité de la parole pour les personnes sans handicap auditif",
+"english": "the recommendations on noise level of the ISO 22955 standard are derived from studies of speech intelligibility for people without hearing impairment",
+"setting": "open offices: what the levels of ISO 22955 rest on"
+},
+{
+"translation_id": 1534,
+"ref": "REF-01060",
+"french": "les bruits n’ont pas besoin d’être forts pour être un obstacle acoustique ou pour avoir des répercussions négatives sur la concentration, le stress et la santé mentale",
+"english": "noises do not need to be loud to be an acoustic barrier or to have negative effects on concentration, stress and mental health",
+"setting": "built environment; drawn from the literature and from what participants said"
+},
+{
+"translation_id": 1535,
+"ref": "REF-01060",
+"french": "Les sons forts et soudains, ou l’anticipation de tels sons, peuvent déclencher des réactions négatives, en particulier chez les personnes anxieuses, stressées ou hypersensibles.",
+"english": "Loud and sudden sounds, or the anticipation of such sounds, can set off negative reactions, particularly in people who are anxious, stressed or hypersensitive.",
+"setting": "built environment"
+},
+{
+"translation_id": 1536,
+"ref": "REF-01060",
+"french": "Même à faible niveau, la parole et les autres signaux qui contiennent des informations ont fortement tendance à distraire et peuvent donc constituer un obstacle à la concentration.",
+"english": "Even at a low level, speech and other signals that carry information strongly tend to distract and can therefore be a barrier to concentration.",
+"setting": "built environment"
+},
+{
+"translation_id": 1537,
+"ref": "REF-01060",
+"french": "les claquements de la porte et les bruits de chaises sont plus forts que la voix du locuteur(trice) et qu’ils se produisent soudainement et de manière imprévisible, ce qui les rend plus pénibles et perturbants",
+"english": "the slamming of the door and the noises of chairs are louder than the speaker's voice and occur suddenly and unpredictably, which makes them more trying and more disturbing",
+"setting": "two classrooms with a vinyl floor; door 68 dBA, chairs dragged on the floor 85 dBA, teacher 50 to 65 dBA; study of the campus of Carleton University, sound level meter"
+},
+{
+"translation_id": 1538,
+"ref": "REF-01060",
+"french": "Plus de 40 % des participant(e)s pensent qu’il n’y a pas de solution viable aux problèmes qu’ils(elles) rencontrent sur le campus et évitent ou quittent par conséquent les lieux qu’ils(elles) ne peuvent pas supporter.",
+"english": "More than 40 % of the participants think that there is no workable solution to the problems they meet on campus and therefore avoid or leave the places that they cannot bear.",
+"setting": "university campus; survey of 212 disabled students on sound and noise"
+},
+{
+"translation_id": 1539,
+"ref": "REF-01060",
+"french": "la pondération A est critiqué parce qu’elle utilise une pondération indépendante du niveau sonore et qu’elle sous-estime le rôle des bruits de basse fréquence",
+"english": "A-weighting is criticised because it uses a weighting that does not depend on the sound level and because it underestimates the part played by low-frequency noise",
+"setting": "how noise is measured, in any building; restated from Nilsson 2007"
+},
+{
+"translation_id": 1540,
+"ref": "REF-01060",
+"french": "pour de nombreuses personnes qui ont des besoins auditifs particuliers, les bruits de basse fréquence peuvent avoir un effet substantiel sur la reconnaissance de la parole, et masquer les sons importants de la voix d’une manière que les personnes qui ont une audition normale ne peuvent pas percevoir",
+"english": "for many people who have special hearing needs, low-frequency noise can have a substantial effect on speech recognition, and mask the important sounds of the voice in a way that people with normal hearing cannot perceive",
+"setting": "schools; quoted from the British design guide (Canning and others 2015)"
+},
+{
+"translation_id": 1541,
+"ref": "REF-01060",
+"french": "Pour l’atrium central de cinq étages, la spécification prévoyait un temps de réverbération maximal de 1,6 seconde.",
+"english": "For the central atrium, five storeys high, the specification called for a maximum reverberation time of 1.6 seconds.",
+"setting": "five-storey atrium of the headquarters of Danish disability organisations; restated from Ryhl 2016b"
+},
+{
+"translation_id": 1542,
+"ref": "REF-01060",
+"french": "La mesure du temps de réverbération qui en résulte est de 1,3 seconde et les utilisateur(trice)s avec différentes capacités soulignent une expérience acoustique positive de l’atrium.",
+"english": "The reverberation time measured as a result is 1.3 seconds, and users of different abilities stress a positive acoustic experience of the atrium.",
+"setting": "the same atrium as built, with uneven surfaces and plants that diffuse and absorb sound; restated from Ryhl 2016b"
+},
+{
+"translation_id": 1543,
+"ref": "REF-01060",
+"french": "on suppose souvent que des temps de réverbération plus courts sont toujours préférables, mais ce n’est pas tout à fait vrai",
+"english": "it is often assumed that shorter reverberation times are always preferable, but this is not quite true",
+"setting": "any room for speech: early reflections strengthen the voice (after Bradley 2009), and echoes tell the size of a room (after Ryhl 2013)"
+},
+{
+"translation_id": 1544,
+"ref": "REF-01060",
+"french": "les surfaces trop absorbantes peuvent rendre difficile l’évaluation des distances par rapport aux murs et aux portes",
+"english": "surfaces that absorb too much can make it difficult to judge distances from walls and doors",
+"setting": "rooms and routes used by blind and partially sighted people; restated from Ryhl 2013"
+},
+{
+"translation_id": 1545,
+"ref": "REF-01060",
+"french": "Une réduction des surfaces dures pour améliorer l’acoustique",
+"english": "Fewer hard surfaces, to improve the acoustics",
+"setting": "buildings; asked for by the groups of the co-creation"
+},
+{
+"translation_id": 1546,
+"ref": "REF-01060",
+"french": "Une optimisation acoustique des murs, des plafonds et des revêtements afin de limiter la réverbération, la transmission du son et les bruits de fond dans les pièces",
+"english": "Acoustic treatment of walls, ceilings and finishes, so as to limit reverberation, the passage of sound and background noise in rooms",
+"setting": "rooms; asked for by the groups of the co-creation"
+},
+{
+"translation_id": 1547,
+"ref": "REF-01060",
+"french": "Ce besoin entre souvent en conflit avec la nécessité de disposer de surfaces nettoyables et hygiéniques, non poreuses, dures et lisses.",
+"english": "This need often conflicts with the need to have surfaces that can be cleaned and are hygienic: non-porous, hard and smooth.",
+"setting": "health buildings and toilet rooms: soft absorbent materials against hard surfaces that are easy to clean"
+},
+{
+"translation_id": 1548,
+"ref": "REF-01060",
+"french": "j’entendais souvent des bruits dans la cage d’escalier à côté de ma chambre (portes qui s’ouvrent et se ferment, bruits de pas qui montent et descendent les escaliers). Il était alors incroyablement difficile pour moi de me concentrer et, chaque fois que ça se produisait, j’étais de plus en plus irritable.",
+"english": "I often heard noises in the stairwell next to my room (doors opening and closing, footsteps going up and down the stairs). It was then incredibly difficult for me to concentrate and, every time it happened, I grew more and more irritable.",
+"setting": "a room next to a stairwell, at night; words of one person with ADHD in the co-creation. Doors and footsteps, so noise through the structure as well as through the air"
+},
+{
+"translation_id": 1549,
+"ref": "REF-01060",
+"french": "Elle est essentielle à la protection de la vie privée et au confort acoustique, car elle empêche les sons des activités d’un environnement de se transformer en bruits dans un autre.",
+"english": "It is essential to the protection of privacy and to acoustic comfort, because it keeps the sounds of the activities of one environment from becoming noise in another.",
+"setting": "buildings; on sound insulation"
+},
+{
+"translation_id": 1550,
+"ref": "REF-01060",
+"french": "Concevoir des espaces de transitions, tels que des couloirs, pour assurer la conduction du son et l’isolation entre les pièces.",
+"english": "Design transition spaces, such as corridors, to handle the passage of sound and the insulation between rooms.",
+"setting": "design stage of a building"
+},
+{
+"translation_id": 1551,
+"ref": "REF-01060",
+"french": "Attribuer et aménager les espaces en tenant compte des activités et des bruits associés à chacune d’entre elles, ainsi que des bruits d’entrée, de sortie et de mouvement à travers et entre les pièces.",
+"english": "Allot and arrange spaces with regard to the activities and to the noise that goes with each of them, and to the noise of coming in, going out and moving through and between rooms.",
+"setting": "planning stage of a building"
+},
+{
+"translation_id": 1552,
+"ref": "REF-01060",
+"french": "Les zones calmes sont un élément d’accessibilité important dans les espaces aux environnements acoustiques bruyants et complexes. Elles constituent un refuge où les personnes atteintes d’hypersensibilité peuvent se reposer.",
+"english": "Quiet areas are an important element of accessibility in spaces whose acoustic environment is noisy and complex. They are a refuge where people with hypersensitivity can rest.",
+"setting": "noisy and complex buildings"
+},
+{
+"translation_id": 1553,
+"ref": "REF-01060",
+"french": "Locaux silencieux et accessibles pour équilibrer les endroits bruyants",
+"english": "Silent, accessible rooms to balance noisy places",
+"setting": "buildings; asked for by the groups of the co-creation, who name closed offices or cubicles"
+},
+{
+"translation_id": 1554,
+"ref": "REF-01060",
+"french": "Lorsqu’il n’existe pas un paysage sonore parfait pour tout le monde, la diversité permet aux individus de rechercher l’environnement qu’ils préfèrent.",
+"english": "Where there is no soundscape that is perfect for everybody, diversity lets individuals look for the environment that they prefer.",
+"setting": "shared spaces of a university: some students cannot concentrate in great quiet, others are overloaded even in calm places"
+},
+{
+"translation_id": 1555,
+"ref": "REF-01060",
+"french": "Possibilité de contrôler, d’annuler et d’éviter chacun des bruits dans un environnement",
+"english": "Being able to control, cancel and avoid each of the noises in an environment",
+"setting": "buildings; asked for by the groups of the co-creation"
+},
+{
+"translation_id": 1556,
+"ref": "REF-01060",
+"french": "La recherche souligne l’importance de l’accès à des sons naturels et désirables pour créer un environnement accueillant et familial",
+"english": "Research stresses the importance of access to natural and desirable sounds for creating a welcoming, homelike environment",
+"setting": "long-term care homes, many of whose residents have a hearing disability; restated from Graham 2020"
+},
+{
+"translation_id": 1557,
+"ref": "REF-01060",
+"french": "Sans musique, j’aurais pu me servir des bips produits par les lecteurs de codes-barres comme outil de repérage, mais je ne pouvais pas les entendre avec la musique.",
+"english": "Without music, I could have used the beeps of the barcode readers as a means of finding my way, but I could not hear them with the music.",
+"setting": "a shop with loud music on loudspeakers; words of one blind person with a guide dog, looking for the checkouts"
+},
+{
+"translation_id": 1558,
+"ref": "REF-01060",
+"french": "Les indices sonores peuvent fournir des informations d’orientation et de localisation aux personnes malvoyantes. Ces signaux doivent donc refléter fidèlement l’espace physique.",
+"english": "Sound cues can give partially sighted people information on direction and location. These signals must therefore reflect the physical space faithfully.",
+"setting": "built environment"
+},
+{
+"translation_id": 1559,
+"ref": "REF-01060",
+"french": "Les échos dans un couloir m’aident à localiser les toilettes. Les sons qui viennent de l’extérieur m’aident à trouver les portes. Les sons qui proviennent du sol m’aident à suivre les mouvements des autres.",
+"english": "Echoes in a corridor help me locate the toilets. Sounds from outside help me find the doors. Sounds from the floor help me follow the movements of others.",
+"setting": "corridor; words of one person in the co-creation, whose disability the report does not state here"
+},
+{
+"translation_id": 1560,
+"ref": "REF-01060",
+"french": "Dans une salle d’entraînement, l’environnement est vaste. Il n’y a aucun moyen de savoir où l’on se trouve, si ce n’est grâce au toucher.",
+"english": "In a gym, the environment is vast. There is no way of knowing where one is, other than by touch.",
+"setting": "gym, a large open room; words of one person who cannot see"
+},
+{
+"translation_id": 1561,
+"ref": "REF-01060",
+"french": "les grands espaces peuvent avoir besoin d’un moyen physique ou technologique pour aider les personnes qui doivent s’orienter grâce aux sons",
+"english": "large spaces may need a physical or technological means of helping people who have to find their way by sound",
+"setting": "large open spaces; asked for by the groups of the co-creation"
+},
+{
+"translation_id": 1562,
+"ref": "REF-01060",
+"french": "Il faut donc envisager de séparer l’information du son et de la présenter autrement, par exemple sous forme d’alertes visuelles.",
+"english": "It must therefore be considered whether to separate the information from the sound and present it otherwise, for example as visual alerts.",
+"setting": "announcements, alarms and notices in complex environments, where louder sound is not enough"
+},
+{
+"translation_id": 1563,
+"ref": "REF-01060",
+"french": "Représentation visuelle de l’alarme auditive",
+"english": "Visual representation of the auditory alarm",
+"setting": "buildings; asked for by the groups of the co-creation"
+},
+{
+"translation_id": 1564,
+"ref": "REF-01060",
+"french": "La communication orale exige qu’un signal de parole parvienne à l’auditeur(trice) avec un volume et une clarté suffisante, ainsi qu’avec un minimum de bruits concurrents et de réverbération.",
+"english": "Spoken communication requires that a speech signal reach the listener with enough volume and clarity, and with a minimum of competing noise and reverberation.",
+"setting": "rooms for speech"
+},
+{
+"translation_id": 1565,
+"ref": "REF-01060",
+"french": "Les systèmes d’amplification sonore seule ne semblent pas suffisants pour surmonter ces obstacles, car dans la plupart des cas où des difficultés à entendre les locuteur(trice)s ont été signalées, le(la) professeur(e) utilisait un microphone.",
+"english": "Sound amplification alone does not seem enough to overcome these barriers, because in most of the cases where difficulty in hearing the speaker was reported, the teacher was using a microphone.",
+"setting": "lecture rooms; survey of disabled students"
+},
+{
+"translation_id": 1566,
+"ref": "REF-01060",
+"french": "Cette accommodation invisible qui utilise l’appareil de l’auditeur(trice), sans qu’il(elle) ait besoin d’emprunter du matériel ou même de révéler son handicap, fait des boucles auditives le choix privilégié en matière d’ASA",
+"english": "This invisible accommodation, which uses the listener's own device without their having to borrow equipment or even reveal their disability, makes hearing loops the preferred choice among assistive listening systems",
+"setting": "public places; systems of assistive listening compared, after a 2019 statement of audiologists"
+},
+{
+"translation_id": 1567,
+"ref": "REF-01060",
+"french": "Bien qu’une ASA soit en mesure de réduire considérablement les obstacles à la communication, un système d’écoute ne remplace pas une bonne acoustique. Dans les environnements plus complexes, le microphone du système d’écoute peut capter et transmettre le bruit et la réverbération, ce qui réduit les avantages de l’ASA",
+"english": "Although an assistive listening system can greatly reduce the barriers to communication, a listening system does not replace good acoustics. In more complex environments, the system's microphone can pick up and transmit noise and reverberation, which reduces the benefits of the system",
+"setting": "rooms with an assistive listening system; the second sentence after Heylighen and others 2008"
+},
+{
+"translation_id": 1568,
+"ref": "REF-01060",
+"french": "la transmission par ondes électromagnétiques est moins sensible aux bruits acoustiques, mais l’est plus aux signaux électromagnétiques tels que ceux qui émanent des systèmes de boucle dans les pièces adjacentes, du câblage électrique ou des systèmes d’éclairage",
+"english": "transmission by electromagnetic waves is less sensitive to acoustic noise, but more so to electromagnetic signals such as those coming from loop systems in adjoining rooms, electrical wiring or lighting systems",
+"setting": "where a hearing loop is installed: what interferes with it"
+},
+{
+"translation_id": 1569,
+"ref": "REF-01060",
+"french": "Je me souviens de l’isolement que j’ai ressenti lors de mon cours de psychométrie, alors que j’étais connecté à un système MF. Je ne pouvais entendre que le professeur et ses réponses aux questions des étudiant(e)s.",
+"english": "I remember the isolation I felt in my psychometrics course, when I was connected to an FM system. I could hear only the teacher and his answers to the students' questions.",
+"setting": "classroom with a radio (FM) listening system; words of one person in the co-creation, who gave the system up"
+},
+{
+"translation_id": 1570,
+"ref": "REF-01060",
+"french": "il a été montré que les sous-titres améliorent la compréhension des informations qui sont communiquées oralement pour des personnes ayant un large éventail de handicaps auditifs et cognitifs",
+"english": "captions have been shown to improve the understanding of information given orally for people with a wide range of hearing and cognitive disabilities",
+"setting": "events and screens in buildings; after Gernsbacher 2015"
+},
+{
+"translation_id": 1571,
+"ref": "REF-01060",
+"french": "Plusieurs répondant(e)s ont fait remarquer que les précautions prises pour la COVID-19 concernant les masques et les écrans en plexiglas présentaient un défi supplémentaire.",
+"english": "Several respondents pointed out that the precautions taken for COVID-19, with masks and plexiglass screens, were a further challenge.",
+"setting": "service counters with transparent screens; disabled students"
+},
+{
+"translation_id": 1572,
+"ref": "REF-01060",
+"french": "les équipements des toilettes, tels que les chasses d’eau automatiques puissantes et les sèche-mains, produisent des sons dont les caractéristiques et le niveau peuvent être angoissants, en particulier pour les personnes atteintes d’hypersensibilité sensorielle",
+"english": "toilet-room equipment, such as powerful automatic flushes and hand dryers, makes sounds whose characteristics and level can be distressing, particularly for people with sensory hypersensitivity",
+"setting": "toilet rooms, with powerful automatic flushes and hand dryers; after Drever 2017"
+},
+{
+"translation_id": 1573,
+"ref": "REF-01060",
+"french": "Mesurer les performances après la construction pour vérifier que les objectifs sont atteints.",
+"english": "Measure performance after construction, to check that the aims are met.",
+"setting": "once a building is built"
+},
+{
+"translation_id": 1574,
+"ref": "REF-01060",
+"french": "Évaluer les performances acoustiques de l’espace fini et meublé pour vérifier qu’il répond aux besoins des activités qui s’y déroulent.",
+"english": "Assess the acoustic performance of the finished and furnished space, to check that it meets the needs of the activities that take place in it.",
+"setting": "a building in use; again when activities, equipment or furniture change"
+},
+{
+"translation_id": 1577,
+"ref": "REF-01060",
+"french": "Pendant une période plus calme (15 h 30), il y avait environ huit personnes (y compris les membres du personnel) et le niveau sonore est tombé à 65 dBA.",
+"english": "At a quieter time (15 h 30), there were about eight people (staff included) and the sound level fell to 65 dBA.",
+"setting": "food court with open kitchens and steel surfaces, about eight people, A-weighted; study of the campus of Carleton University, sound level meter"
+},
+{
+"translation_id": 1578,
+"ref": "REF-01060",
+"french": "Malgré ces caractéristiques de conception et ces niveaux de bruit, de nombreux répondant(e)s à l’enquête ont déclaré avoir rencontré des difficultés dans les zones d’étude du campus",
+"english": "In spite of these design features and these noise levels, many respondents to the survey said that they had met difficulties in the study areas of the campus",
+"setting": "library study areas at 42 to 55 dBA, levels in line with ISO 22955; disabled students"
+},
+{
+"translation_id": 1579,
+"ref": "REF-01060",
+"french": "Des entrevues avec les utilisateur(trice)s ont d’ailleurs révélé que la communication dans les salles était difficile et que la bonne performance des boucles auditives était mitigée.",
+"english": "Interviews with users moreover showed that communication in the rooms was difficult and that the performance of the hearing loops was mixed.",
+"setting": "meeting rooms of the same building, specified at 0.6 s and measured at about 1 s, with hearing loops; restated from Ryhl 2016b"
+},
+{
+"translation_id": 1593,
+"ref": "REF-01060",
+"french": "Établir des normes relatives à l’acoustique de l’environnement bâti : Rapport de recherche final",
+"english": "Establishing standards for the acoustics of the built environment: Final research report",
+"setting": ""
+}
+]
