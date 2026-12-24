@@ -2,7 +2,7 @@
  "schema_version": "1.0",
  "session": "session_2026-12-24-research-run-4-can-fr",
  "artifact": "sessions/session_2026-12-24-research-run-4-can-fr.md",
- "doctrine_sha": "9bdbbfa2",
+ "doctrine_sha": "9bdbbfa",
  "rules_in_scope": [
   "adherence-logging-and-attestation"
  ],
