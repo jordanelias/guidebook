@@ -1,0 +1,481 @@
+[
+{
+"id": 4192,
+"key": "w.d5",
+"measure_or_provision": "reverberation time: Time for sound to decay 60 dB (RT60)",
+"value": "350 ms bzw. 500 ms",
+"role": "finding",
+"setting": "simulated empty lecture hall of 3520 m³, speaker 5 m away; 38 cochlear implant users and 17 hearing people in steady noise of 65 dB needed 2 to 3 dB more speech than with no echo",
+"where": "Material und Methoden, PDF p. 1 (p. 327)",
+"quote": "Die mittlere Nachhallzeit betrug 350 ms bzw. 500 ms.",
+"english": "The mean reverberation time was 350 ms and 500 ms respectively.",
+"groups": [
+"DEAF (study_participants): cochlear implants"
+]
+},
+{
+"id": 4193,
+"key": "w.dh",
+"measure_or_provision": "reverberation time: Time for sound to decay 60 dB (RT60)",
+"value": "selbst bei geringen Nachhallzeiten bereits ein störender Effekt auf das Sprachverstehen, der sich mit zunehmender Nachhallzeit weiter verstärkte",
+"role": "finding",
+"setting": "simulated empty lecture hall of 3520 m³ with an echo of 350 and 500 ms, both far below the 900 ms that DIN 18041 allows for teaching in such a hall",
+"where": "Diskussion, PDF p. 2 (p. 328)",
+"quote": "Für alle Probandengruppen zeigte sich selbst bei geringen Nachhallzeiten bereits ein störender Effekt auf das Sprachverstehen, der sich mit zunehmender Nachhallzeit weiter verstärkte.",
+"english": "In all groups of participants, even at short reverberation times there was already a disturbing effect on speech understanding, which grew stronger still as the reverberation time increased.",
+"groups": [
+"DEAF (study_participants): cochlear implants"
+]
+},
+{
+"id": 4194,
+"key": "w.din",
+"measure_or_provision": "reverberation time: Time for sound to decay 60 dB (RT60)",
+"value": "1.2",
+"unit": "s",
+"comparator": "<=",
+"role": "finding",
+"setting": "lecture hall of 3520 m³; for speech and lectures",
+"where": "Material und Methoden, PDF p. 1 (p. 327)",
+"quote": "Beide Konditionen unterschritten die nach DIN 18041 [4] bei dem Raumvolumen geforderte maximale mittlere Nachhallzeit von 900 ms für Unterricht/Kommunikation bzw. 1,2 s für Sprache/Vortrag.",
+"english": "Both conditions were below the maximum mean reverberation time of 900 ms for teaching/communication, or 1.2 s for speech/lecture, required by DIN 18041 [4] at this room volume.",
+"groups": [
+"DEAF (study_participants): cochlear implants"
+]
+},
+{
+"id": 4195,
+"key": "w.din9",
+"measure_or_provision": "reverberation time: Time for sound to decay 60 dB (RT60)",
+"value": "maximale mittlere Nachhallzeit von 900 ms für Unterricht/Kommunikation",
+"role": "finding",
+"setting": "lecture hall of 3520 m³",
+"where": "Material und Methoden, PDF p. 1 (p. 327)",
+"quote": "Beide Konditionen unterschritten die nach DIN 18041 [4] bei dem Raumvolumen geforderte maximale mittlere Nachhallzeit von 900 ms für Unterricht/Kommunikation bzw. 1,2 s für Sprache/Vortrag.",
+"english": "Both conditions were below the maximum mean reverberation time of 900 ms for teaching/communication, or 1.2 s for speech/lecture, required by DIN 18041 [4] at this room volume.",
+"groups": [
+"DEAF (study_participants): cochlear implants"
+]
+},
+{
+"id": 4196,
+"key": "w.snr",
+"measure_or_provision": "signal-to-noise ratio: How far the level of speech or another wanted sound lies above the level of the noise around it.",
+"value": "-3 to 0",
+"unit": "dB",
+"comparator": "between",
+"role": "finding",
+"setting": "how far speech must lie above steady noise of 65 dB for a cochlear implant user to understand half of it, from no echo to an echo of 500 ms; hearing people needed about 4.5 dB less",
+"where": "Ergebnisse, PDF p. 2 (p. 328)",
+"quote": "Die CI-Gruppen hatten mittlere SVS zwischen etwa -3 und 0 dB SNR.",
+"english": "The CI groups had mean speech reception thresholds between about -3 and 0 dB SNR.",
+"groups": [
+"DEAF (study_participants): cochlear implants"
+]
+},
+{
+"id": 4197,
+"key": "w.snrd",
+"measure_or_provision": "signal-to-noise ratio: How far the level of speech or another wanted sound lies above the level of the noise around it.",
+"value": "verschlechterte sich die SVS mit zunehmender Nachhallzeit etwa ähnlich um 2-3 dB",
+"role": "finding",
+"setting": "simulated empty lecture hall; from no echo to an echo of 500 ms",
+"where": "Ergebnisse, PDF p. 2 (p. 328)",
+"quote": "In allen Gruppen verschlechterte sich die SVS mit zunehmender Nachhallzeit etwa ähnlich um 2-3 dB (Freifeld zu 60 % Absorption).",
+"english": "In all groups the speech reception threshold worsened with increasing reverberation time by roughly the same amount, 2-3 dB (free field to 60 % absorption).",
+"groups": [
+"DEAF (study_participants): cochlear implants"
+]
+},
+{
+"id": 4198,
+"key": "w.dist",
+"measure_or_provision": "distance between speaker and listener: How near the person who speaks is to the person who listens.",
+"value": "kann die Entfernung in Hörsälen 10 m und mehr betragen, was ein ungünstigeres Verhältnis von Direkt- und Diffusschall zur Folge hat",
+"role": "finding",
+"setting": "lecture halls; the test placed the listener 5 m from the speaker",
+"where": "Diskussion, PDF p. 2 (p. 328)",
+"quote": "Während in dieser Arbeit die Simulation für eine Entfernung von 5 m simuliert wurde, kann die Entfernung in Hörsälen 10 m und mehr betragen, was ein ungünstigeres Verhältnis von Direkt- und Diffusschall zur Folge hat.",
+"english": "While in this work the simulation was made for a distance of 5 m, the distance in lecture halls can be 10 m and more, which results in a less favourable ratio of direct to diffuse sound.",
+"groups": [
+"DEAF (study_participants): cochlear implants"
+]
+},
+{
+"id": 4149,
+"key": "c.open",
+"measure_or_provision": "reception counter: The counter near an entrance where a visitor is received.",
+"value": "gestalten Sie ihn offen und ohne störende Verglasung",
+"role": "claim",
+"setting": "entrance area of a public office",
+"where": "Der Eingangsbereich, PDF p. 2",
+"quote": "Wenn es eine Rezeption oder einen Informationstresen im Eingangsbereich gibt, gestalten Sie ihn offen und ohne störende Verglasung.",
+"english": "If there is a reception or an information counter in the entrance area, make it open and without disturbing glazing.",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 4150,
+"key": "c.loopg",
+"measure_or_provision": "hearing loop: Audio frequency induction loop system for hearing aid users",
+"value": "statten Sie diesen Bereich mit einer Induktionsschleife aus",
+"role": "claim",
+"setting": "entrance area of a public office, counter behind glass with an intercom",
+"where": "Der Eingangsbereich, PDF p. 2",
+"quote": "Falls eine Verglasung und eine Gegensprechanlage nötig sind, statten Sie diesen Bereich mit einer Induktionsschleife aus.",
+"english": "If glazing and an intercom are necessary, equip this area with an induction loop.",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 4151,
+"key": "c.loopn",
+"measure_or_provision": "hearing loop: Audio frequency induction loop system for hearing aid users",
+"value": "Eine Induktionsschleife ist auch sinnvoll",
+"role": "claim",
+"setting": "entrance area of a public office, information counter in a noisy place",
+"where": "Der Eingangsbereich, PDF p. 2",
+"quote": "Eine Induktionsschleife ist auch sinnvoll, wenn sich der Informationstresen in einem Bereich mit viel Störlärm befindet (z.B. großes Treppenhaus, offene Tür zur Straße, Raum mit viel Nachhall).",
+"english": "An induction loop also makes sense if the information counter is in an area with much disturbing noise (e.g. a large stairwell, an open door to the street, a room with much reverberation).",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 4152,
+"key": "c.loops",
+"measure_or_provision": "hearing loop: Audio frequency induction loop system for hearing aid users",
+"value": "Kennzeichnen Sie Bereiche mit Induktionsschleife",
+"role": "claim",
+"setting": "places with a hearing loop",
+"where": "Der Eingangsbereich, PDF p. 2",
+"quote": "Kennzeichnen Sie Bereiche mit Induktionsschleife mit einem entsprechenden Hinweis.",
+"english": "Mark areas with an induction loop with an appropriate notice.",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 4153,
+"key": "c.lip",
+"measure_or_provision": "visual access to speech: That a person who lip-reads or watches signing can see the face and hands of the person who speaks or signs.",
+"value": "gute Sichtbarkeit des Mundbildes des Personals",
+"role": "claim",
+"setting": "entrance area of a public office, counter behind glass",
+"where": "Der Eingangsbereich, PDF p. 2",
+"quote": "Sorgen Sie außerdem bei einer Verglasung für die gute Sichtbarkeit des Mundbildes des Personals, etwa durch geeignete Beleuchtung und Vermeidung von Spiegelungen.",
+"english": "With glazing, also make sure that the lip movements of the staff can be seen well, for instance by suitable lighting and by avoiding reflections.",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 4154,
+"key": "c.lipl",
+"measure_or_provision": "light on the face of the speaker: Light on the face of a person who speaks or signs, or on the stage or wall where that person stands.",
+"value": "durch geeignete Beleuchtung und Vermeidung von Spiegelungen",
+"role": "claim",
+"setting": "entrance area of a public office, counter behind glass",
+"where": "Der Eingangsbereich, PDF p. 2",
+"quote": "Sorgen Sie außerdem bei einer Verglasung für die gute Sichtbarkeit des Mundbildes des Personals, etwa durch geeignete Beleuchtung und Vermeidung von Spiegelungen.",
+"english": "With glazing, also make sure that the lip movements of the staff can be seen well, for instance by suitable lighting and by avoiding reflections.",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 4155,
+"key": "c.call",
+"measure_or_provision": "two-senses principle: Every item of information is given to at least two of hearing, sight and touch, so that a person without one of them still receives it.",
+"value": "nicht nur aufzurufen, sondern auch visuell darauf aufmerksam zu machen, dass sie an der Reihe sind",
+"role": "claim",
+"setting": "waiting room of a public office",
+"where": "Der Eingangsbereich, PDF p. 2",
+"quote": "Denken Sie daran, Besucher im Warteraum nicht nur aufzurufen, sondern auch visuell darauf aufmerksam zu machen, dass sie an der Reihe sind - etwa mit einer Nummern-Anzeige.",
+"english": "Remember not only to call visitors in the waiting room but also to draw their attention visually to its being their turn - with a number display, for instance.",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 4156,
+"key": "c.nois",
+"value": "können sich mit ihren technischen Hörhilfen schlechter gegen Geräusche abschirmen",
+"role": "finding",
+"setting": "public rooms",
+"where": "Hörgerechte Behörden, PDF p. 2",
+"quote": "Menschen mit Hörbehinderung können sich mit ihren technischen Hörhilfen schlechter gegen Geräusche abschirmen.",
+"english": "People with a hearing disability are less able to shield themselves from noise with their hearing devices.",
+"groups": [
+"DEAF (named_in_text): Menschen mit Hörbehinderung"
+]
+},
+{
+"id": 4157,
+"key": "c.win",
+"measure_or_provision": "airborne sound insulation: How far a wall, door or window reduces airborne sound passing between two spaces, as a weighted sound reduction index.",
+"value": "Reduzieren Sie Störlärm, etwa durch schalldämmende Fenster und Türen",
+"role": "claim",
+"setting": "public offices, workplaces where visitors are served",
+"where": "Was kann ich für Sie tun?, PDF p. 3",
+"quote": "Reduzieren Sie Störlärm, etwa durch schalldämmende Fenster und Türen.",
+"english": "Reduce disturbing noise, for instance by sound-insulating windows and doors.",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 4158,
+"key": "c.wall",
+"measure_or_provision": "airborne sound insulation: How far a wall, door or window reduces airborne sound passing between two spaces, as a weighted sound reduction index.",
+"value": "müssen mit ausreichendem Schallschutz versehen sein",
+"role": "claim",
+"setting": "public offices, workplaces where visitors are served; walls to the next rooms and to corridors",
+"where": "Was kann ich für Sie tun?, PDF p. 3",
+"quote": "Auch Wände zu Nachbarräumen und Fluren müssen mit ausreichendem Schallschutz versehen sein.",
+"english": "Walls to neighbouring rooms and corridors must also be provided with sufficient sound insulation.",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 4159,
+"key": "c.absr",
+"measure_or_provision": "acoustic absorption: Conversion of incident sound energy within a material rather than reflection back into the room",
+"value": "Reduzieren Sie Nachhall und Echo durch hochgradig wirksame Schallabsorptionsmaterialien",
+"role": "claim",
+"setting": "public offices, workplaces where visitors are served; ceilings, walls, free-standing objects and cupboard fronts",
+"where": "Was kann ich für Sie tun?, PDF p. 3",
+"quote": "Reduzieren Sie Nachhall und Echo durch hochgradig wirksame Schallabsorptionsmaterialien. Akustikabsorber für Decken- und Wandmontage sowie freistehende Objekte oder auch akustisch wirksame Schrankfronten etc. sind in vielen Farben, Formen und Materialien erhältlich.",
+"english": "Reduce reverberation and echo with highly effective sound-absorbing materials. Acoustic absorbers for ceilings and walls, as well as free-standing objects or acoustically effective cupboard fronts etc., are available in many colours, shapes and materials.",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 4160,
+"key": "c.abso",
+"measure_or_provision": "acoustic absorption: Conversion of incident sound energy within a material rather than reflection back into the room",
+"value": "nutzen Sie zusätzlich zu Decken- und Wandabsorbern lärmabsorbierende Stellwände, Tischaufsätze oder Raumtrenner",
+"role": "claim",
+"setting": "open-plan offices",
+"where": "Was kann ich für Sie tun?, PDF p. 3",
+"quote": "Falls es sich um ein Großraumbüro handelt, nutzen Sie zusätzlich zu Decken- und Wandabsorbern lärmabsorbierende Stellwände, Tischaufsätze oder Raumtrenner.",
+"english": "If it is an open-plan office, use noise-absorbing partitions, desk screens or room dividers in addition to ceiling and wall absorbers.",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 4161,
+"key": "c.felt",
+"measure_or_provision": "caps on chair legs against noise: Rubber caps or tennis balls on the legs of chairs that stand on a hard floor.",
+"value": "Filzgleiter unter Stühlen",
+"role": "claim",
+"setting": "public offices, workplaces where visitors are served",
+"where": "Was kann ich für Sie tun?, PDF p. 3",
+"quote": "Reduzieren Sie Geräusche, wo es möglich ist, z. B. durch Filzgleiter unter Stühlen und Schreibunterlagen auf Tischen.",
+"english": "Reduce noises where possible, e.g. by felt glides under chairs and desk pads on tables.",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 4162,
+"key": "c.pad",
+"measure_or_provision": "table with a sound-damping top: A table whose top gives little noise when something is set down or dropped on it.",
+"value": "Schreibunterlagen auf Tischen",
+"role": "claim",
+"setting": "public offices, workplaces where visitors are served",
+"where": "Was kann ich für Sie tun?, PDF p. 3",
+"quote": "Reduzieren Sie Geräusche, wo es möglich ist, z. B. durch Filzgleiter unter Stühlen und Schreibunterlagen auf Tischen.",
+"english": "Reduce noises where possible, e.g. by felt glides under chairs and desk pads on tables.",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 4163,
+"key": "c.carp",
+"measure_or_provision": "floor covering: The finished surface of a floor, considered for how it is walked on, rolled over, seen and heard.",
+"value": "Teppichboden, falls möglich, dämpft die Geräuschentwicklung am Boden",
+"role": "claim",
+"setting": "public offices, workplaces where visitors are served",
+"where": "Was kann ich für Sie tun?, PDF p. 3",
+"quote": "Teppichboden, falls möglich, dämpft die Geräuschentwicklung am Boden.",
+"english": "Carpet, if possible, dampens the noise made on the floor.",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 4164,
+"key": "c.face",
+"measure_or_provision": "visual access to speech: That a person who lip-reads or watches signing can see the face and hands of the person who speaks or signs.",
+"value": "dass die Besucherin oder der Besucher das Mundbild aller Sprecher gut sehen kann",
+"role": "claim",
+"setting": "public offices, workplaces where visitors are served and meeting areas",
+"where": "Was kann ich für Sie tun?, PDF p. 3",
+"quote": "Gestalten Sie den Arbeitsplatz Ihrer Mitarbeiter und Besprechungsbereiche so, dass die Besucherin oder der Besucher das Mundbild aller Sprecher gut sehen kann.",
+"english": "Arrange your staff's workplace and meeting areas so that the visitor can see the lip movements of all speakers well.",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 4165,
+"key": "c.scr",
+"measure_or_provision": "two-senses principle: Every item of information is given to at least two of hearing, sight and touch, so that a person without one of them still receives it.",
+"value": "Ermöglichen Sie Ihren Besuchern das Mitverfolgen der Bearbeitung ihrer Anliegen auf dem Bildschirm",
+"role": "claim",
+"setting": "public offices, workplaces where visitors are served",
+"where": "Was kann ich für Sie tun?, PDF p. 3",
+"quote": "Ermöglichen Sie Ihren Besuchern das Mitverfolgen der Bearbeitung ihrer Anliegen auf dem Bildschirm (sofern datenschutzrechtlich zulässig).",
+"english": "Allow your visitors to follow the handling of their business on the screen (where data protection allows it).",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 4166,
+"key": "c.als",
+"measure_or_provision": "Assistive listening systems: Equipment that carries a wanted sound past the noise and echo of a room to the person who listens, by hearing loop, radio, infrared light or wire.",
+"value": "Statten Sie die Bearbeitungsplätze mit technischen Übertragungsanlagen (Induktionsschleife, drahtloses Übertragungssystem etc.) aus",
+"role": "claim",
+"setting": "public offices, workplaces where visitors are served, where the room cannot otherwise be made easy to hear in",
+"where": "Was kann ich für Sie tun?, PDF p. 3",
+"quote": "Statten Sie die Bearbeitungsplätze mit technischen Übertragungsanlagen (Induktionsschleife, drahtloses Übertragungssystem etc.) aus, wenn sich trotz anderer Maßnahmen keine entspannte Raumakustik herstellen lässt.",
+"english": "Equip the workplaces with technical transmission systems (induction loop, wireless transmission system etc.) if a relaxed room acoustic cannot be achieved despite other measures.",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 4167,
+"key": "c.alsr",
+"measure_or_provision": "Assistive listening systems: Equipment that carries a wanted sound past the noise and echo of a room to the person who listens, by hearing loop, radio, infrared light or wire.",
+"value": "Kennzeichnen Sie diese Schalter oder Räume deutlich",
+"role": "claim",
+"setting": "public offices, workplaces where visitors are served; an option",
+"where": "Was kann ich für Sie tun?, PDF p. 3",
+"quote": "Weisen Sie optional bestimmte Schalter oder Räume als besonders hörgerecht für Menschen mit Hörbehinderung aus. Kennzeichnen Sie diese Schalter oder Räume deutlich.",
+"english": "As an option, designate certain counters or rooms as especially suited to people with a hearing disability. Mark these counters or rooms clearly.",
+"groups": [
+"DEAF (named_in_text): hörgerecht für Menschen mit Hörbehinderung"
+]
+},
+{
+"id": 4168,
+"key": "c.writ",
+"measure_or_provision": "cognitive accessibility and easy read: Making information and environments usable without high literacy or processing demand",
+"value": "schriftlich und in leichter, allgemein verständlicher Sprache",
+"role": "claim",
+"setting": "public offices, workplaces where visitors are served",
+"where": "Was kann ich für Sie tun?, PDF p. 3",
+"quote": "Stellen Sie alle wichtigen Informationen schriftlich und in leichter, allgemein verständlicher Sprache zur Verfügung.",
+"english": "Provide all important information in writing and in easy, generally understandable language.",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 4169,
+"key": "c.fire",
+"measure_or_provision": "visual fire alarm: Strobe/flashing light fire alarm for deaf/HoH users",
+"value": "Statten Sie alle Alarmsysteme wie Rauch- oder Brandalarm mit einer optischen Signalfunktion aus",
+"role": "claim",
+"setting": "alarms of public buildings",
+"where": "Notrufe und Alarmierungen für alle, PDF p. 4",
+"quote": "Statten Sie alle Alarmsysteme wie Rauch- oder Brandalarm mit einer optischen Signalfunktion aus.",
+"english": "Equip all alarm systems such as smoke or fire alarms with an optical signal.",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 4170,
+"key": "c.firew",
+"measure_or_provision": "visual fire alarm: Strobe/flashing light fire alarm for deaf/HoH users",
+"value": "Denken Sie dabei auch an Waschräume, Toiletten und andere Räume, wo sich Menschen mit Hörbehinderung allein aufhalten",
+"role": "claim",
+"setting": "alarms in washrooms, toilets and other rooms where a person is alone",
+"where": "Notrufe und Alarmierungen für alle, PDF p. 4",
+"quote": "Denken Sie dabei auch an Waschräume, Toiletten und andere Räume, wo sich Menschen mit Hörbehinderung allein aufhalten.",
+"english": "In doing so, also think of washrooms, toilets and other rooms where people with a hearing disability are alone.",
+"groups": [
+"DEAF (named_in_text): Menschen mit Hörbehinderung"
+]
+},
+{
+"id": 4171,
+"key": "c.fireh",
+"measure_or_provision": "visual fire alarm: Strobe/flashing light fire alarm for deaf/HoH users",
+"value": "hörbehinderte Personen hören ihn nicht",
+"role": "finding",
+"setting": "alarms of public buildings that can only be heard",
+"where": "Notrufe und Alarmierungen für alle, PDF p. 4",
+"quote": "Der Feueralarm schrillt – und hörbehinderte Personen hören ihn nicht.",
+"english": "The fire alarm shrills – and people with a hearing disability do not hear it.",
+"groups": [
+"DEAF (named_in_text): hörbehinderte Personen"
+]
+},
+{
+"id": 4172,
+"key": "c.two",
+"measure_or_provision": "two-senses principle: Every item of information is given to at least two of hearing, sight and touch, so that a person without one of them still receives it.",
+"value": "Das oberste Prinzip in Sachen Sicherheit ist das Zwei-Sinne-Prinzip",
+"role": "claim",
+"setting": "alarms and calls for help",
+"where": "Notrufe und Alarmierungen für alle, PDF p. 4",
+"quote": "Das oberste Prinzip in Sachen Sicherheit ist das Zwei-Sinne-Prinzip.",
+"english": "The highest principle in matters of safety is the two-senses principle.",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 4173,
+"key": "c.lifth",
+"measure_or_provision": "alarm in a lift: The device in a lift car with which a person who is stuck calls for help.",
+"value": "verstehen die Anweisungen nicht, die vom Notdienst aus dem Lautsprecher kommen",
+"role": "finding",
+"setting": "lift that is stuck, with a loudspeaker as the only contact",
+"where": "Notrufe und Alarmierungen für alle, PDF p. 4",
+"quote": "Ein Aufzug bleibt stecken, und Menschen mit Hörbehinderung verstehen die Anweisungen nicht, die vom Notdienst aus dem Lautsprecher kommen.",
+"english": "A lift gets stuck, and people with a hearing disability do not understand the instructions of the emergency service that come from the loudspeaker.",
+"groups": [
+"DEAF (named_in_text): Menschen mit Hörbehinderung"
+]
+},
+{
+"id": 4174,
+"key": "c.btn",
+"measure_or_provision": "alarm in a lift: The device in a lift car with which a person who is stuck calls for help.",
+"value": "taktil erfassbar, beleuchtet oder nachleuchtend",
+"role": "claim",
+"setting": "buttons to call for help, in lifts and elsewhere",
+"where": "Notrufe und Alarmierungen für alle, PDF p. 4",
+"quote": "Gestalten Sie Notrufknöpfe taktil erfassbar, beleuchtet oder nachleuchtend.",
+"english": "Design emergency call buttons so that they can be felt, are lit or glow in the dark.",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 4175,
+"key": "c.liftr",
+"measure_or_provision": "alarm in a lift: The device in a lift car with which a person who is stuck calls for help.",
+"value": "zusätzliche optische Anweisungen bzw. Rückmeldungen des Hilfspersonals",
+"role": "claim",
+"setting": "answer to a call for help, in lifts for instance",
+"where": "Notrufe und Alarmierungen für alle, PDF p. 4",
+"quote": "Sorgen Sie für zusätzliche optische Anweisungen bzw. Rückmeldungen des Hilfspersonals z.B. in Aufzügen („bitte sprechen!“, „Hilfe kommt!“)",
+"english": "Provide additional optical instructions or feedback from the helpers, e.g. in lifts (“please speak!”, “help is coming!”).",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+}
+]

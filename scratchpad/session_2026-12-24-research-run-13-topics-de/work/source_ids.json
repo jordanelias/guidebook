@@ -1,0 +1,114 @@
+{
+"W.c": {
+"candidate_id": "699",
+"dry_run": false
+},
+"C.c": {
+"candidate_id": "700",
+"dry_run": false
+},
+"hst.c": {
+"candidate_id": "701",
+"dry_run": false
+},
+"r6.c": {
+"candidate_id": "702",
+"dry_run": false
+},
+"elb.c": {
+"candidate_id": "703",
+"dry_run": false
+},
+"ggs.c": {
+"candidate_id": "704",
+"dry_run": false
+},
+"sel.c": {
+"candidate_id": "705",
+"dry_run": false
+},
+"bmk.c": {
+"candidate_id": "706",
+"dry_run": false
+},
+"pla.c": {
+"candidate_id": "707",
+"dry_run": false
+},
+"hue.c": {
+"candidate_id": "708",
+"dry_run": false
+},
+"erg.c": {
+"candidate_id": "709",
+"dry_run": false
+},
+"W": {
+"ref_id": "REF-01194",
+"linked_slug": "acoustics-speech-intelligibility-disability",
+"local_ref_id": "DAGA-01",
+"dry_run": false
+},
+"C": {
+"ref_id": "REF-01195",
+"linked_slug": "acoustics-speech-intelligibility-disability",
+"local_ref_id": "DCIG-01",
+"dry_run": false
+},
+"Wn": {
+"ref_id": "REF-01194",
+"field": "notes",
+"changed": true,
+"was_chars": 0,
+"now_chars": 475
+},
+"Cn": {
+"ref_id": "REF-01195",
+"field": "notes",
+"changed": true,
+"was_chars": 0,
+"now_chars": 466
+},
+"W.r": {
+"candidate_id": 699,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01194",
+"suggested_slug": "acoustics-speech-intelligibility-disability"
+},
+"W.l": {
+"exec_id": 539,
+"ref_id": "REF-01194",
+"changed": true,
+"edge_added": true,
+"candidates": [
+699
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"C.r": {
+"candidate_id": 700,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01195",
+"suggested_slug": "acoustics-speech-intelligibility-disability"
+},
+"C.l": {
+"exec_id": 537,
+"ref_id": "REF-01195",
+"changed": true,
+"edge_added": true,
+"candidates": [
+700
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+}
+}
