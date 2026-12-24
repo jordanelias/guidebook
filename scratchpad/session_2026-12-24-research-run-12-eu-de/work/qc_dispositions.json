@@ -1,0 +1,58 @@
+{
+ "768": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The 18 % of 5.3.1.2 (1) is the range for which a movable ramp into a train is designed and tested, not a slope asked for. Row 3974 is withdrawn; 4066 says it in words under the ramp as a thing (TERM-089), where the other demands on this ramp stand. The widths of that ramp and of a lift's plate, 760 mm, leave corridor width too: 3975 and 3981 are withdrawn, 4067 and 4068 take their place. The European Union now has no figure under ramp gradient, as GAP-933 says. CON-0054 is closed and written again as CON-0056 on the new row."
+ },
+ "769": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted in part. Right: the note to Figure 18 states a limit for finding an object with a cane and does not say that less is better, and a coat hook is not a protrusion into a route. Not right: that the direction is only the run's extrapolation. The Code says in Figure 16 (p. 32) 'Projections into the clear width of accessible route must be avoided' and in 4.2.3.1 that the clear width must be free of protrusions; the first now has a row (4027). The direction stays, its rationale rests on those words and names the limit and the exception of 4.2.3.3 for objects a cane meets. Row 3893 is withdrawn; 4063 stands under coat hooks (TERM-514)."
+ },
+ "770": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted in part. Right: 5.1.3, the one storey of 4.10.3.1, 4.6.8.1(d), 4.4.5.4, the advertising and the spoken information of 4.4.1, and 5.3.1.3 (16) had no row (now 4047, 4046, 4038, 4031, 4072, 4073, 4079); note 1 to Table 4 stood in a gap only (now 4075 and the setting of 3958). Not right: the relaxation of 5.1.9 stands in the setting of row 3884, as that of 5.1.2 does in 3667. All that the second readers had listed as missing was gone through: 57 rows for the Singapore Code, 10 for the regulation and 2 for the position paper were written in all, those that replace a withdrawn row included; what still has none is named in GAP-931 and GAP-932, and the notes of scans 217 and 218 say so. Point 13 of the report: 40 mm was an example and row 3953 is replaced by the rule (4069); the standards behind 3917, 3947, 3954 and 3987 are named in their settings; figures kept in words are named in the two gaps."
+ },
+ "771": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The bands share 145 to 150 cm, and they are of different things. CON-0055 now says both."
+ },
+ "772": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted in part. Right: the verb of duty of 20.나.(1) stood in English only; it stands at the top of page 19 and has a row now (4078), which the setting of 3455 names; 3452 stopped before its duty too and is written again as 4081. Right too: the links of 3450, 3451 and 3452 did not rest on the words that name the group; they now quote them from the other half of the sentence. Not right: 'flashing' and 'people with hearing disabilities' stand in Korean in row 3368, the first half of item 18, and the duty of item 9.다.(3) stands in 3451. A sentence over two pages still cannot be quoted whole (GAP-760, open), so halves are all that can be written. GAP-090 stays closed; since run 11 it says that its reason holds for line breaks only. Point 17 of the report: disputed. The six relations belong to rows that are withdrawn and kept as history; their successors carry the relation once each, no verb withdraws a relation, and nothing counts them as live."
+ },
+ "774": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted that the register held nothing when the critic looked; not a fault of the fixes. The run loads both files with load-issues at the close (step 8), after the critic. The dry run on 2026-12-24 takes all lines with no problem: 30 hand fixes, 22 of the run and 8 of this quality control, each under its problem. That settles the finding once the command has been run without --dry-run. The header of the second migration should name the hand fixes. All 22 settings of rows 119 to 157 were read again beside the Code and hold."
+ },
+ "777": {
+  "disposition": "REJECTED",
+  "reason": "The type and the scope are right, so nothing was moved. The ledger records, as an assumption under the owner's answer to OD-176, that a like document of a disability organisation met later is graded the same way, and .claude/commands/research-run.md step 5 says it as a rule. The scope is national because three national bodies wrote it; international is the scope of world standards, which this is not. The jurisdiction says which country the paper is for, and it is for three. The mark GREY with grey_flag 0 is the same on REF-01022, 01025, 01029 and 01052. The note of the source now says that the grade rests on that assumption and that a university signed too."
+ },
+ "778": {
+  "disposition": "PROVISIONAL-DISPUTED",
+  "reason": "A question for the owner, OD-181, open: tier 2 or tier 5 for a professional body's position statement that cites no study. The grade was moved in run 11 to the more cautious place, which one command can undo; the source says so. Left as it is until he answers."
+ },
+ "779": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted in part. Right: short stature and dementia had no grade for REF-00139 (now PROXY, with the note that the link is ours); the link of intellectual disability to the pictogram of a folding rail (3992) had no ground and is withdrawn; 'kognitive Einschränkungen' does not name intellectual disability, so that link of 4006 now rests on context; the reasons of 3944, 3950, 3951, 3952, 3991 and 4007 did not fit or did not say that the source names no group, and are rewritten. Not right: that a link by inference is a fault. The owner allows a link that the context warrants by judgment, marked as such (2026-12-14); 3916, 3581 and 3582 stay on that ground and now say that the source gives no reason. The grades for intellectual disability stay PROXY and their notes say that the link is ours."
+ },
+ "780": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. Search 531 did list a draft position of the European Disability Forum, in English, on standards under Directive (EU) 2019/882. It is candidate 697, not read; the note of the search and GAP-934 say so, and say that the rest is judged from titles and addresses. The Vienna document of search 525 is candidate 698, and the note no longer claims what the list does not show."
+ },
+ "781": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted in part. Right: four measures doubled held ones and are folded in: the field before a sign (138 into 121), the distance from a road (137 into 125), the rail in a shower (140 into 87), the distance between rails at a urinal (139 into 56); the definitions now say what is filed there. The length of the strip beside a car joins its width (3499 is now 4065). Two names are replaced by better words of the Code: 'urinal rim' and 'distance between the centreline of the fixture and the side wall'. Six names stay pieces of a sentence, because the tool takes no other (GAP-877, where they are listed). Not right: rails at a urinal are filed under the height of toilet rails since run 11, as is 3498 beside a strip of the American standard (2452); TERM-465, 466 and 513 are of doors, of furniture and of ramps, 378 and 450 of signs and floors; TERM-478 is a sound that a press was taken, 453 a voice that says which floor. Point 12 of the report: six aliases retyped; a general word typed BROADER is what that type is for."
+ },
+ "782": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The archive's own list was asked and saved: it holds copies of 687, 693, 694 and 695, and of 688 too; none of 691. At least two tries for each of the five were cut off on 2026-12-24, as was every address of web.archive.org, so nothing was read. The five are no longer marked dead and carry the address of the copy; the run's words that the archive could not be reached are replaced."
+ },
+ "783": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. Row 3536 is withdrawn and written again as 4064, a finding with the harm flag, for an overhang of more than 100 mm at 580 mm or higher; its setting says that the Code names no trial."
+ },
+ "784": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted, but for one part. GAP-936, the topic link, the note of the source, the note of scan 219 and the three mismatch notes now say what the paper says; the population figures are in the note of the source; the two demands of page 5 have rows (4076, 4077). Disputed: 4008 stays under TERM-071, whose definition speaks of later adaptation and names no building."
+ }
+}

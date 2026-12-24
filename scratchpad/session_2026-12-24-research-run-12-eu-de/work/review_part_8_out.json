@@ -1,0 +1,542 @@
+{
+ "rows": [
+  {
+   "id": 4009,
+   "ok": true
+  },
+  {
+   "id": 4010,
+   "ok": true
+  },
+  {
+   "id": 4011,
+   "ok": true
+  },
+  {
+   "id": 4012,
+   "ok": true
+  },
+  {
+   "id": 4013,
+   "ok": true
+  },
+  {
+   "id": 4014,
+   "ok": true
+  },
+  {
+   "id": 4015,
+   "ok": true
+  },
+  {
+   "id": 4016,
+   "ok": true
+  },
+  {
+   "id": 4017,
+   "ok": true,
+   "note": "Subject and 'must' stand in the opening words of 3.2.3, which row 3496 quotes; list items without their opening words are the practice throughout this source (also 4014, 4029, 4032-4035, 4037, 4038, 4041, 4043, 4050, 4056)."
+  },
+  {
+   "id": 4018,
+   "ok": true
+  },
+  {
+   "id": 4019,
+   "ok": true
+  },
+  {
+   "id": 4020,
+   "ok": true
+  },
+  {
+   "id": 4021,
+   "ok": false,
+   "field": "setting",
+   "fault": "wrong plural: 'parking bay for disabled peoples'",
+   "correct_text": "way from a parking bay for disabled people to the entrance of the building"
+  },
+  {
+   "id": 4022,
+   "ok": true
+  },
+  {
+   "id": 4023,
+   "ok": true
+  },
+  {
+   "id": 4024,
+   "ok": true
+  },
+  {
+   "id": 4025,
+   "ok": true
+  },
+  {
+   "id": 4026,
+   "ok": true
+  },
+  {
+   "id": 4027,
+   "ok": true,
+   "note": "The definition of the provision speaks of a pavement beside a street, the row of an indoor route; row 3533 is filed the same way, so this is a matter for the definition, not the row (also 4037)."
+  },
+  {
+   "id": 4028,
+   "ok": true,
+   "note": "Checked in the drawing, PDF p. 33: the line points to the control on the accessible gate; mm by clause 1.2.5."
+  },
+  {
+   "id": 4029,
+   "ok": true
+  },
+  {
+   "id": 4030,
+   "ok": true,
+   "note": "Checked in the drawing, PDF p. 35."
+  },
+  {
+   "id": 4031,
+   "ok": true
+  },
+  {
+   "id": 4032,
+   "ok": true
+  },
+  {
+   "id": 4033,
+   "ok": true
+  },
+  {
+   "id": 4034,
+   "ok": true
+  },
+  {
+   "id": 4035,
+   "ok": true,
+   "note": "Same quote as row 3601, which holds the figure 1500 mm; this row adds the width."
+  },
+  {
+   "id": 4036,
+   "ok": true
+  },
+  {
+   "id": 4037,
+   "ok": true
+  },
+  {
+   "id": 4038,
+   "ok": true
+  },
+  {
+   "id": 4039,
+   "ok": true,
+   "note": "'not inside a home' rests on Note 1 to 4.7.1.1, the clause that brings in 4.7.2."
+  },
+  {
+   "id": 4040,
+   "ok": false,
+   "field": "groups (basis of BLIND, b210, A-NOSIGHT; words and reason of DEAF, b230, A-NOSOUND)",
+   "fault": "'persons with sensory impairment' names neither blind nor deaf people but takes in both; blindness is entered as named_in_text and deafness as context, on other words. Sibling rows outside this batch carry the same fault: 3656.",
+   "correct_text": "BLIND, b210, A-NOSIGHT and DEAF, b230, A-NOSOUND: basis context; words 'persons with sensory impairment'; reason 'The Code names people with sensory impairment, which takes in people who are blind or see little and people who are deaf or hear badly; it does not name them one by one'. MOB, d450, A-STABLE stay named_in_text."
+  },
+  {
+   "id": 4041,
+   "ok": true
+  },
+  {
+   "id": 4042,
+   "ok": true
+  },
+  {
+   "id": 4043,
+   "ok": true
+  },
+  {
+   "id": 4044,
+   "ok": true
+  },
+  {
+   "id": 4045,
+   "ok": true,
+   "note": "Checked in the drawing, PDF p. 59: 800 - 900 belongs to the grab bar, 900 - 1200 to the control panel."
+  },
+  {
+   "id": 4046,
+   "ok": false,
+   "field": "setting",
+   "fault": "'can be built' is stronger than the Code's 'impracticable', and the limit of 4.10.1.1 (exceptional circumstances) is not said",
+   "correct_text": "existing building in which it is impracticable to provide a passenger lift, a ramp or a platform lift; to be considered only in exceptional circumstances (4.10.1.1)"
+  },
+  {
+   "id": 4047,
+   "ok": true
+  },
+  {
+   "id": 4048,
+   "ok": true
+  },
+  {
+   "id": 4049,
+   "ok": false,
+   "field": "setting",
+   "fault": "leaves out the 'accessible rooms' that the clause also names",
+   "correct_text": "signals of a call for help from toilet, changing and shower rooms and from accessible rooms"
+  },
+  {
+   "id": 4050,
+   "ok": true
+  },
+  {
+   "id": 4051,
+   "ok": true
+  },
+  {
+   "id": 4052,
+   "ok": true
+  },
+  {
+   "id": 4053,
+   "ok": true
+  },
+  {
+   "id": 4054,
+   "ok": true
+  },
+  {
+   "id": 4055,
+   "ok": true
+  },
+  {
+   "id": 4056,
+   "ok": true
+  },
+  {
+   "id": 4057,
+   "ok": true
+  },
+  {
+   "id": 4058,
+   "ok": true
+  },
+  {
+   "id": 4059,
+   "ok": true
+  },
+  {
+   "id": 4060,
+   "ok": true
+  },
+  {
+   "id": 4061,
+   "ok": true
+  },
+  {
+   "id": 4062,
+   "ok": true
+  },
+  {
+   "id": 4063,
+   "ok": true
+  },
+  {
+   "id": 4064,
+   "ok": true
+  },
+  {
+   "id": 4065,
+   "ok": true
+  },
+  {
+   "id": 4066,
+   "ok": true
+  },
+  {
+   "id": 4067,
+   "ok": true
+  },
+  {
+   "id": 4068,
+   "ok": true
+  },
+  {
+   "id": 4069,
+   "ok": true
+  },
+  {
+   "id": 4070,
+   "ok": true
+  },
+  {
+   "id": 4071,
+   "ok": true
+  },
+  {
+   "id": 4072,
+   "ok": true
+  },
+  {
+   "id": 4073,
+   "ok": true
+  },
+  {
+   "id": 4074,
+   "ok": false,
+   "field": "value",
+   "fault": "cut before the words that give the measure its sense (the marks contrast within themselves, not with the floor). Sibling rows outside this batch carry the same fault: 3998 (ramp), whose value should read the same.",
+   "correct_text": "über in sich selbst in Kontrast stehende Markierungen"
+  },
+  {
+   "id": 4075,
+   "ok": true
+  },
+  {
+   "id": 4076,
+   "ok": false,
+   "field": "groups (reason of BLIND, b210, A-NOSIGHT)",
+   "fault": "the reason speaks of a contrast, a surface, a sound or a clear way; the sentence is about choice when buying and instructions",
+   "correct_text": "The paper names people who are blind or see little among those shut out (p. 2) and says that instructions for use are not accessible to everyone and that the market leaves people with limitations no choice (p. 3)"
+  },
+  {
+   "id": 4077,
+   "ok": false,
+   "field": "groups",
+   "fault": "the reason of BLIND, b210, A-NOSIGHT does not fit the sentence, and people with cognitive limitations, linked on the sister demand (4007) on the same page, are not linked here",
+   "correct_text": "BLIND, b210, A-NOSIGHT: context, reason 'The paper names people who are blind or see little among those shut out (p. 2) and asks for accessibility as an aim of design'. Add ID, b164, A-PLAIN: context, words 'Einbeziehung der Barrierefreiheit als Zielsetzung in den Entwicklungs- und Designprozess', reason 'The paper names people with cognitive limitations among those shut out (p. 2), which is wider than intellectual disability, and asks for accessibility as an aim of design'"
+  },
+  {
+   "id": 4078,
+   "ok": true,
+   "note": "Page 19 of the annex; together with 3455 the sentence is whole."
+  },
+  {
+   "id": 3674,
+   "ok": false,
+   "field": "setting",
+   "fault": "clause 5.2.2 covers accessible changing rooms too, as the setting of 4063 (same clause) says",
+   "correct_text": "coat hooks in a toilet room or changing room for disabled people; upper hook, about"
+  },
+  {
+   "id": 3675,
+   "ok": false,
+   "field": "setting",
+   "fault": "clause 5.2.2 covers accessible changing rooms too, as the setting of 4063 (same clause) says",
+   "correct_text": "coat hooks in a toilet room or changing room for disabled people; lower hook, about"
+  },
+  {
+   "id": 3958,
+   "ok": true
+  },
+  {
+   "id": 3917,
+   "ok": true
+  },
+  {
+   "id": 3947,
+   "ok": true
+  },
+  {
+   "id": 3954,
+   "ok": true
+  },
+  {
+   "id": 3987,
+   "ok": true
+  },
+  {
+   "id": 3455,
+   "ok": true
+  },
+  {
+   "id": 3702,
+   "ok": true
+  },
+  {
+   "id": 3746,
+   "ok": true
+  },
+  {
+   "id": 3827,
+   "ok": true
+  },
+  {
+   "id": 3496,
+   "ok": true
+  },
+  {
+   "id": 3594,
+   "ok": true
+  },
+  {
+   "id": 3450,
+   "ok": true,
+   "note": "The duty stands on the next page (3451); it cannot be quoted here."
+  },
+  {
+   "id": 3451,
+   "ok": true
+  },
+  {
+   "id": 3452,
+   "ok": false,
+   "field": "quote and english",
+   "fault": "the quote stops at '설치하고,' before the duty (설치하여야 한다), which stands on the same page 18 and can be quoted; the English already says 'shall'",
+   "correct_text": "quote: 비상경보등을 함께 설치하고, 시각 및 청각 장애인용 피난구유도등은 화재 발생 시 점멸과 동시에 음성으로 출력될 수 있도록 설치하여야 한다. || english: emergency alarm lights shall be fitted together with it, and the emergency exit lights for people with visual and hearing disabilities shall be fitted so that in a fire they can flash and give out speech at the same time. || value stays 비상경보등을 함께 설치하고"
+  },
+  {
+   "id": 4006,
+   "ok": false,
+   "field": "groups (basis of LMB, d440, A-PRECISION)",
+   "fault": "'motorische Einschränkungen' names motor limitations in general, not upper-limb disability; the same reasoning that made ID context applies",
+   "correct_text": "LMB, d440, A-PRECISION: basis context; words 'motorische Einschränkungen'; reason 'The paper names motor limitations, which take in people with limited use of their hands and others; it does not name them'"
+  },
+  {
+   "id": 3992,
+   "ok": false,
+   "field": "groups (reason of b164, A-PLAIN)",
+   "fault": "the reason speaks of much or changing information at once; the sentence asks for a picture that shows how a rail folds",
+   "correct_text": "A picture that shows the rail folded in and folded out can be understood without reading; the regulation names no such group here"
+  }
+ ],
+ "translations": [
+  {
+   "translation_id": 2811,
+   "ok": true,
+   "correct_text": null,
+   "note": "Title agrees with the title page, p. 1; DACH is resolved to the three countries, which the signatories on p. 5 bear out."
+  },
+  {
+   "translation_id": 2812,
+   "ok": true,
+   "correct_text": null
+  },
+  {
+   "translation_id": 2813,
+   "ok": true,
+   "correct_text": null
+  },
+  {
+   "translation_id": 2814,
+   "ok": true,
+   "correct_text": null
+  },
+  {
+   "translation_id": 2815,
+   "ok": false,
+   "fault": "'laid out for' can be read as page layout; auszulegen is 'designed', as in translation 2812 and in the official English of the same sentence (5.3.1.1 (3) of the 2014 text)",
+   "correct_text": "Displays are to be designed for a maximum reading distance by the following formula: reading distance in mm divided by 250 = character height (example: 10 000 mm/250 = 40 mm)."
+  },
+  {
+   "translation_id": 2816,
+   "ok": true,
+   "correct_text": null
+  },
+  {
+   "translation_id": 2817,
+   "ok": true,
+   "correct_text": null
+  },
+  {
+   "translation_id": 2818,
+   "ok": false,
+   "fault": "'may not be combined' can be read as a possibility; 'dürfen nicht' forbids (official English: shall not)",
+   "correct_text": "Information that guides people on their way must not be combined with advertising."
+  },
+  {
+   "translation_id": 2819,
+   "ok": true,
+   "correct_text": null
+  },
+  {
+   "translation_id": 2820,
+   "ok": true,
+   "correct_text": null
+  },
+  {
+   "translation_id": 2821,
+   "ok": true,
+   "correct_text": null
+  },
+  {
+   "translation_id": 2822,
+   "ok": true,
+   "correct_text": null
+  },
+  {
+   "translation_id": 2823,
+   "ok": true,
+   "correct_text": null
+  },
+  {
+   "translation_id": 2824,
+   "ok": true,
+   "correct_text": null
+  },
+  {
+   "translation_id": 2825,
+   "ok": true,
+   "correct_text": null,
+   "note": "Word for word the title of the official English text (28185c05c600328a.xml); the German agrees with the title page, PDF p. 1, which prints the first words in capitals."
+  }
+ ],
+ "texts": [
+  {
+   "id": "base_parameters 77 direction_rationale",
+   "ok": true
+  },
+  {
+   "id": "topic link REF-01193 / residential-kitchen-and-task-surfaces",
+   "ok": false,
+   "fault": "'appliances for kitchens among the examples': the only kitchen appliance the paper names is a coffee machine (p. 4)",
+   "correct_text": "Household appliances that blind people and others cannot work by touch; the paper names no kitchen appliance but a coffee machine (p. 4)."
+  },
+  {
+   "id": "CON-0055",
+   "ok": true,
+   "note": "145-165, 120-150 to the middle and 90-150 all agree with rows 3920, 392/393, 383/384 and the sources; the overlap of 145 to 150 is right."
+  },
+  {
+   "id": "CON-0056",
+   "ok": false,
+   "fault": "every figure is a least width, but the text gives them as the width; the 80 cm holds for gates in stations that are renewed or upgraded",
+   "correct_text": "In a station of the European Union a barrier-free way is to be at least 160 cm wide, but a ramp beside stairs need be only 120, a door 90, a ticket gate in a renewed or upgraded station 80 and the movable ramp into the train 76. The clear width a wheelchair user can count on is that of the narrowest part. Takes the place of CON-0054, whose row for the movable ramp was withdrawn and written again."
+  },
+  {
+   "id": "GAP-931",
+   "ok": true,
+   "note": "Clauses and figures checked one by one against the Code; all agree."
+  },
+  {
+   "id": "GAP-932",
+   "ok": false,
+   "fault": "(1) Annex M adds 50 mm on EACH side for the hands (800 mm in all) and 50 mm in length for the feet; the text reads as 50 mm once. (2) 5.3.1.3 (12) and (14) are barriers that keep a wheelchair from rolling off the lift, which the text does not say; it lists them under other subjects",
+   "correct_text": "(1) replace 'Annex M: 700 by 1200 mm and 50 mm more for hands and feet, turning circle 1500 mm' by 'Annex M: 700 mm wide and 50 mm more on each side for the hands, 1200 mm long and 50 mm more for the feet, turning circle 1500 mm'. (2) replace 'ramps and lifts that work in a power failure, controls that must be held, and which way a wheelchair faces on a lift (5.3.1.2 (4), 5.3.1.3 (7), (8), (12), (14), (15))' by 'ramps and lifts that work in a power failure (5.3.1.2 (4), 5.3.1.3 (8)), controls that must be held (5.3.1.3 (7)), barriers that keep a wheelchair from rolling off the lift (5.3.1.3 (12), (14)) and which way a wheelchair faces on it (5.3.1.3 (15))'"
+  },
+  {
+   "id": "GAP-933",
+   "ok": true,
+   "note": "Judged against the rail regulation only; the text of EN 17210, CEN/TR 17621 and the agency's guide were not read."
+  },
+  {
+   "id": "GAP-934",
+   "ok": true,
+   "note": "Search and candidate numbers agree with the database; the documents themselves were not opened."
+  },
+  {
+   "id": "GAP-935",
+   "ok": true,
+   "note": "A statement on searches; there is no source text to compare it with, and the searches were not repeated."
+  },
+  {
+   "id": "GAP-936",
+   "ok": true,
+   "note": "The first sentence still says cookers and washing machines; the correction after it is right (p. 3-4)."
+  },
+  {
+   "id": "GAP-937",
+   "ok": true,
+   "note": "Rows 926, 970 and 3905 and the two definitions read; they agree."
+  }
+ ],
+ "read": "Read whole: qc_rows.json (88 rows), translations_for_review_qc.json (15), the live rows 4009-4078 (quote, value, unit, comparator, setting, role and harm flag are the same as in qc_rows.json), REF-01193 (5 pages). REF-00139: PDF pages 9, 11, 13-15, 17, 18, 21-24, 26-28, 30-35, 38-40, 44, 47-50, 52, 53, 56-61, 63, 64, 66, 71, 79-87, 94, 99-103, 105, 109-113, 115 in the text; other pages only by search for the figures named in GAP-931; drawings looked at: Figures 4, 17, 20, 41. Figure 16 (p. 32) and Figure 18 (p. 34) read in the text layer only. REF-01192: PDF pages 1, 19-25, 43, 49-51, and by search Table 3, 4.4.3, Appendix A index 1-14 and Annex M; the other pages, trains above all, not read, so 'more than fifty measures for trains' in GAP-932 is not checked. The official English is the 2014 text and lacks the later amendments (760 mm, 4066's 10.2 degrees), so 2813 and 2814 were judged on the German alone. REF-01031: read at the passages of rows 3450-3455, 3368 and 4078 (pages 7, 8, 17-19), in retrieval-log/session_2026-10-01-research-batch-23/b71c64f1a9b3125f-text.txt, because the run-11 folder holds no text of it, only a manifest entry for the same PDF (same sha256); 3453 and 3454 seen but not compared. All quotes of the 83 rows on the other three sources were compared by program with their page, spaces and end-of-line hyphens left out: all verbatim and on the page given."
+}

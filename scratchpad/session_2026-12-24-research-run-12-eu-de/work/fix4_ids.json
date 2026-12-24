@@ -1,0 +1,833 @@
+{
+"new4074": {
+"extraction_id": 4079,
+"ref_id": "REF-01192",
+"parameter_id": null,
+"provision_term_id": "TERM-513",
+"lens": [
+{
+"link_id": 13565,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 13566,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 13567,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "über in sich selbst in Kontrast stehende Markierungen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"ret4074": {
+"extraction_id": 4074,
+"retired": true,
+"retired_at": "2026-12-24 22:45",
+"dry_run": false
+},
+"tr4074": {
+"translation_id": 2826,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"new3998": {
+"extraction_id": 4080,
+"ref_id": "REF-01192",
+"parameter_id": null,
+"provision_term_id": "TERM-513",
+"lens": [
+{
+"link_id": 13568,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 13569,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 13570,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "über in sich selbst in Kontrast stehende Markierungen",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"ret3998": {
+"extraction_id": 3998,
+"retired": true,
+"retired_at": "2026-12-24 22:45",
+"dry_run": false
+},
+"tr3998": {
+"translation_id": 2827,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"new3452": {
+"extraction_id": 4081,
+"ref_id": "REF-01031",
+"parameter_id": null,
+"provision_term_id": "TERM-013",
+"lens": [
+{
+"link_id": 13571,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 13572,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 13573,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "비상경보등을 함께 설치하고",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"ret3452": {
+"extraction_id": 3452,
+"retired": true,
+"retired_at": "2026-12-24 22:45",
+"dry_run": false
+},
+"tr3452": {
+"translation_id": 2828,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"l13543": {
+"table": "extraction_lens_links",
+"link_id": 13543,
+"was": {
+"basis_reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+},
+"now": {
+"basis_reason": "The paper names people who are blind or see little among those shut out (p. 2) and says that instructions for use are not accessible to everyone and that the market leaves people with limitations no choice (p. 3)"
+},
+"dry_run": false
+},
+"l13544": {
+"table": "extraction_lens_links",
+"link_id": 13544,
+"was": {
+"basis_reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+},
+"now": {
+"basis_reason": "The paper names people who are blind or see little among those shut out (p. 2) and says that instructions for use are not accessible to everyone and that the market leaves people with limitations no choice (p. 3)"
+},
+"dry_run": false
+},
+"l13545": {
+"table": "extraction_lens_links",
+"link_id": 13545,
+"was": {
+"basis_reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+},
+"now": {
+"basis_reason": "The paper names people who are blind or see little among those shut out (p. 2) and says that instructions for use are not accessible to everyone and that the market leaves people with limitations no choice (p. 3)"
+},
+"dry_run": false
+},
+"l13549": {
+"table": "extraction_lens_links",
+"link_id": 13549,
+"was": {
+"basis_reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+},
+"now": {
+"basis_reason": "The paper names people who are blind or see little among those shut out (p. 2) and asks for accessibility as an aim of design"
+},
+"dry_run": false
+},
+"l13550": {
+"table": "extraction_lens_links",
+"link_id": 13550,
+"was": {
+"basis_reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+},
+"now": {
+"basis_reason": "The paper names people who are blind or see little among those shut out (p. 2) and asks for accessibility as an aim of design"
+},
+"dry_run": false
+},
+"l13551": {
+"table": "extraction_lens_links",
+"link_id": 13551,
+"was": {
+"basis_reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+},
+"now": {
+"basis_reason": "The paper names people who are blind or see little among those shut out (p. 2) and asks for accessibility as an aim of design"
+},
+"dry_run": false
+},
+"4077ID": {
+"link_id": 13574,
+"extraction_id": 4077,
+"lens": "identity_code",
+"code": "ID",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"ID"
+],
+"dry_run": false
+},
+"4077b164": {
+"link_id": 13575,
+"extraction_id": 4077,
+"lens": "icf_code",
+"code": "b164",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND",
+"ID"
+],
+"dry_run": false
+},
+"4077A-PLAIN": {
+"link_id": 13576,
+"extraction_id": 4077,
+"lens": "needs_code",
+"code": "A-PLAIN",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"BLIND",
+"ID"
+],
+"dry_run": false
+},
+"l13262": {
+"table": "extraction_lens_links",
+"link_id": 13262,
+"was": {
+"basis_reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+},
+"now": {
+"basis_reason": "The paper names people who are blind or see little among those shut out (p. 2) and asks for accessibility as an aim of design"
+},
+"dry_run": false
+},
+"l13263": {
+"table": "extraction_lens_links",
+"link_id": 13263,
+"was": {
+"basis_reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+},
+"now": {
+"basis_reason": "The paper names people who are blind or see little among those shut out (p. 2) and asks for accessibility as an aim of design"
+},
+"dry_run": false
+},
+"l13264": {
+"table": "extraction_lens_links",
+"link_id": 13264,
+"was": {
+"basis_reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+},
+"now": {
+"basis_reason": "The paper names people who are blind or see little among those shut out (p. 2) and asks for accessibility as an aim of design"
+},
+"dry_run": false
+},
+"l13266": {
+"table": "extraction_lens_links",
+"link_id": 13266,
+"was": {
+"basis_reason": "Concerns people for whom much or changing information at once is hard to take in"
+},
+"now": {
+"basis_reason": "The paper names people with cognitive limitations among those shut out (p. 2), which is wider than intellectual disability, and asks for accessibility as an aim of design"
+},
+"dry_run": false
+},
+"l13267": {
+"table": "extraction_lens_links",
+"link_id": 13267,
+"was": {
+"basis_reason": "Concerns people for whom much or changing information at once is hard to take in"
+},
+"now": {
+"basis_reason": "The paper names people with cognitive limitations among those shut out (p. 2), which is wider than intellectual disability, and asks for accessibility as an aim of design"
+},
+"dry_run": false
+},
+"l13203": {
+"table": "extraction_lens_links",
+"link_id": 13203,
+"was": {
+"basis_reason": "Concerns people for whom much or changing information at once is hard to take in"
+},
+"now": {
+"basis_reason": "A picture that shows the rail folded in and folded out can be understood without reading; the regulation names no such group here"
+},
+"dry_run": false
+},
+"l13204": {
+"table": "extraction_lens_links",
+"link_id": 13204,
+"was": {
+"basis_reason": "Concerns people for whom much or changing information at once is hard to take in"
+},
+"now": {
+"basis_reason": "A picture that shows the rail folded in and folded out can be understood without reading; the regulation names no such group here"
+},
+"dry_run": false
+},
+"t2815": {
+"translation_id": 2829,
+"status": "translated",
+"supersedes": 2815,
+"dry_run": false
+},
+"t2818": {
+"translation_id": 2830,
+"status": "translated",
+"supersedes": 2818,
+"dry_run": false
+},
+"con56": {
+"table": "connections",
+"con_id": "CON-0056",
+"was": {
+"description": "In a station of the European Union a barrier-free way is 160 cm wide, but a ramp beside stairs may be 120, a door 90, a renewed ticket gate 80 and the movable ramp into the train 76. The clear width a wheelchair user can count on is that of the narrowest part. Takes the place of CON-0054, whose row for the movable ramp was withdrawn and written again."
+},
+"now": {
+"description": "In a station of the European Union a barrier-free way is to be at least 160 cm wide, but a ramp beside stairs need be only 120, a door 90, a ticket gate in a renewed or upgraded station 80 and the movable ramp into the train 76. The clear width a wheelchair user can count on is that of the narrowest part. Takes the place of CON-0054, whose row for the movable ramp was withdrawn and written again."
+},
+"dry_run": false
+},
+"term237": {
+"term_id": "TERM-237",
+"field": "definition",
+"changed": true
+},
+"x13427": {
+"link_id": 13427,
+"extraction_id": 4040,
+"retired": true,
+"dry_run": false
+},
+"n13427": {
+"link_id": 13577,
+"extraction_id": 4040,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"DEAF",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"DEAF",
+"BLIND"
+],
+"dry_run": false
+},
+"x13428": {
+"link_id": 13428,
+"extraction_id": 4040,
+"retired": true,
+"dry_run": false
+},
+"n13428": {
+"link_id": 13578,
+"extraction_id": 4040,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"DEAF",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"DEAF",
+"BLIND"
+],
+"dry_run": false
+},
+"x13429": {
+"link_id": 13429,
+"extraction_id": 4040,
+"retired": true,
+"dry_run": false
+},
+"n13429": {
+"link_id": 13579,
+"extraction_id": 4040,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"DEAF",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"DEAF",
+"BLIND"
+],
+"dry_run": false
+},
+"x13430": {
+"link_id": 13430,
+"extraction_id": 4040,
+"retired": true,
+"dry_run": false
+},
+"n13430": {
+"link_id": 13580,
+"extraction_id": 4040,
+"lens": "identity_code",
+"code": "DEAF",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"DEAF",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND",
+"DEAF"
+],
+"dry_run": false
+},
+"x13431": {
+"link_id": 13431,
+"extraction_id": 4040,
+"retired": true,
+"dry_run": false
+},
+"n13431": {
+"link_id": 13581,
+"extraction_id": 4040,
+"lens": "icf_code",
+"code": "b230",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"DEAF",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND",
+"DEAF"
+],
+"dry_run": false
+},
+"x13432": {
+"link_id": 13432,
+"extraction_id": 4040,
+"retired": true,
+"dry_run": false
+},
+"n13432": {
+"link_id": 13582,
+"extraction_id": 4040,
+"lens": "needs_code",
+"code": "A-NOSOUND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"COM",
+"DEAF",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"BLIND",
+"DEAF"
+],
+"dry_run": false
+},
+"x12093": {
+"link_id": 12093,
+"extraction_id": 3656,
+"retired": true,
+"dry_run": false
+},
+"n12093": {
+"link_id": 13583,
+"extraction_id": 3656,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAF",
+"LMB"
+],
+"identities_written": [
+"MOB",
+"DEAF",
+"BLIND"
+],
+"dry_run": false
+},
+"x12094": {
+"link_id": 12094,
+"extraction_id": 3656,
+"retired": true,
+"dry_run": false
+},
+"n12094": {
+"link_id": 13584,
+"extraction_id": 3656,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAF",
+"LMB"
+],
+"identities_written": [
+"MOB",
+"DEAF",
+"BLIND"
+],
+"dry_run": false
+},
+"x12095": {
+"link_id": 12095,
+"extraction_id": 3656,
+"retired": true,
+"dry_run": false
+},
+"n12095": {
+"link_id": 13585,
+"extraction_id": 3656,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAF",
+"LMB"
+],
+"identities_written": [
+"MOB",
+"DEAF",
+"BLIND"
+],
+"dry_run": false
+},
+"x12096": {
+"link_id": 12096,
+"extraction_id": 3656,
+"retired": true,
+"dry_run": false
+},
+"n12096": {
+"link_id": 13586,
+"extraction_id": 3656,
+"lens": "identity_code",
+"code": "DEAF",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAF",
+"LMB"
+],
+"identities_written": [
+"MOB",
+"BLIND",
+"DEAF"
+],
+"dry_run": false
+},
+"x12097": {
+"link_id": 12097,
+"extraction_id": 3656,
+"retired": true,
+"dry_run": false
+},
+"n12097": {
+"link_id": 13587,
+"extraction_id": 3656,
+"lens": "icf_code",
+"code": "b230",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAF",
+"LMB"
+],
+"identities_written": [
+"MOB",
+"BLIND",
+"DEAF"
+],
+"dry_run": false
+},
+"x12098": {
+"link_id": 12098,
+"extraction_id": 3656,
+"retired": true,
+"dry_run": false
+},
+"n12098": {
+"link_id": 13588,
+"extraction_id": 3656,
+"lens": "needs_code",
+"code": "A-NOSOUND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"DEAF",
+"LMB"
+],
+"identities_written": [
+"MOB",
+"BLIND",
+"DEAF"
+],
+"dry_run": false
+},
+"x13256": {
+"link_id": 13256,
+"extraction_id": 4006,
+"retired": true,
+"dry_run": false
+},
+"n13256": {
+"link_id": 13589,
+"extraction_id": 4006,
+"lens": "identity_code",
+"code": "LMB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"ID",
+"LMB"
+],
+"identities_written": [
+"BLIND",
+"ID",
+"LMB"
+],
+"dry_run": false
+},
+"x13257": {
+"link_id": 13257,
+"extraction_id": 4006,
+"retired": true,
+"dry_run": false
+},
+"n13257": {
+"link_id": 13590,
+"extraction_id": 4006,
+"lens": "icf_code",
+"code": "d440",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"ID",
+"LMB"
+],
+"identities_written": [
+"BLIND",
+"ID",
+"LMB"
+],
+"dry_run": false
+},
+"x13258": {
+"link_id": 13258,
+"extraction_id": 4006,
+"retired": true,
+"dry_run": false
+},
+"n13258": {
+"link_id": 13591,
+"extraction_id": 4006,
+"lens": "needs_code",
+"code": "A-PRECISION",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"ID",
+"LMB"
+],
+"identities_written": [
+"BLIND",
+"ID",
+"LMB"
+],
+"dry_run": false
+},
+"g932": {
+"gap_id": "GAP-932",
+"appended": true,
+"status": "OPEN",
+"chars": 2473
+}
+}

@@ -1,0 +1,3526 @@
+[
+ {
+  "id": 4009,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "1.2.1",
+  "place": "1.2.1, PDF p. 9",
+  "quote": "This path must not incorporate any steps, stairways, turnstiles, revolving doors, escalators, or other impediments which would prevent it from being safely navigated by persons with disabilities.",
+  "parameter_or_provision": "circulation route",
+  "definition": "Continuous route through a building used for horizontal movement between spaces",
+  "value": "must not incorporate any steps, stairways, turnstiles, revolving doors, escalators, or other impediments",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "accessible route, as the Code defines it",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "This path must not incorporate any steps, stairways, turnstiles, revolving",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "This path must not incorporate any steps, stairways, turnstiles, revolving",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "This path must not incorporate any steps, stairways, turnstiles, revolving",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4010,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "1.3.1",
+  "place": "1.3.1, PDF p. 11",
+  "quote": "For larger wheelchairs and other mobility aids, additional space allowances will have to be considered according to the needs of the intended users.",
+  "parameter_or_provision": "additional space for aids and assistance",
+  "definition": "Floor space beyond the usual allowance for a wheelchair, rollator, personal assistant, assistance dog or medical device.",
+  "value": "additional space allowances will have to be considered according to the needs of the intended users",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "every figure of the Code for wheelchairs, which rests on commonly used sizes",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "named_in_text",
+    "words": "wheelchairs",
+    "reason": null
+   },
+   {
+    "code": "d465",
+    "basis": "named_in_text",
+    "words": "wheelchairs",
+    "reason": null
+   },
+   {
+    "code": "A-REACH",
+    "basis": "named_in_text",
+    "words": "wheelchairs",
+    "reason": null
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4011,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "2.4.1",
+  "place": "2.4.1, PDF p. 22",
+  "quote": "Accessibility must extend to all building interfaces, including connections between buildings and commuter facilities.",
+  "parameter_or_provision": "circulation route",
+  "definition": "Continuous route through a building used for horizontal movement between spaces",
+  "value": "must extend to all building interfaces, including connections between buildings and commuter facilities",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "building and what lies beside it",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "Accessibility must extend to all building interfaces, including connections between",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "Accessibility must extend to all building interfaces, including connections between",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "Accessibility must extend to all building interfaces, including connections between",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4012,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "3.1.2",
+  "place": "3.1.2, PDF p. 23",
+  "quote": "Where there are other entrances that connect to adjacent buildings, commuter facilities, park connectors or covered linkways, all such entrances and connections must be made accessible.",
+  "parameter_or_provision": "circulation route",
+  "definition": "Continuous route through a building used for horizontal movement between spaces",
+  "value": "all such entrances and connections must be made accessible",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "entrances other than the main one that lead to neighbouring buildings, stops, park connectors or covered walkways",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "Where there are other entrances that connect to adjacent buildings,",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "Where there are other entrances that connect to adjacent buildings,",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "Where there are other entrances that connect to adjacent buildings,",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4013,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "3.1.4",
+  "place": "3.1.4, PDF p. 23",
+  "quote": "Where alighting and boarding points, taxi shelters, bus shelters or accessible parking lots are provided, at least one accessible route leading to an accessible entrance of the building must be provided.",
+  "parameter_or_provision": "circulation route",
+  "definition": "Continuous route through a building used for horizontal movement between spaces",
+  "value": "at least one accessible route leading to an accessible entrance of the building",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "from places where people get in and out of cars, taxi and bus shelters and parking bays for disabled people",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "Where alighting and boarding points, taxi shelters, bus shelters or",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "Where alighting and boarding points, taxi shelters, bus shelters or",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "Where alighting and boarding points, taxi shelters, bus shelters or",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4014,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "3.2.1(b)",
+  "place": "3.2.1(b), PDF p. 24",
+  "quote": "accessible in accordance with clauses 3.2.3 or 3.2.4 and connected to an accessible route; and",
+  "parameter_or_provision": "circulation route",
+  "definition": "Continuous route through a building used for horizontal movement between spaces",
+  "value": "connected to an accessible route",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "at least one place where people get in and out of cars, taxi shelters included",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "accessible in accordance with clauses 3.2.3 or 3.2.4 and connected",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "accessible in accordance with clauses 3.2.3 or 3.2.4 and connected",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "accessible in accordance with clauses 3.2.3 or 3.2.4 and connected",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4015,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "Advisory to 3.2.1(c)",
+  "place": "Advisory to 3.2.1(c), PDF p. 24",
+  "quote": "Seating areas should include designated spaces for wheelchairs.",
+  "parameter_or_provision": "rest point seating",
+  "definition": "Seating provided at intervals along a route to permit recovery without leaving the route",
+  "value": "designated spaces for wheelchairs",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "seats at a place where people get in and out of cars; the same advice stands for homes (7.1.1(b)); recommended, not required",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "named_in_text",
+    "words": "wheelchairs",
+    "reason": null
+   },
+   {
+    "code": "d465",
+    "basis": "named_in_text",
+    "words": "wheelchairs",
+    "reason": null
+   },
+   {
+    "code": "A-REACH",
+    "basis": "named_in_text",
+    "words": "wheelchairs",
+    "reason": null
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4016,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "Advisory to 3.2.1(c)",
+  "place": "Advisory to 3.2.1(c), PDF p. 24",
+  "quote": "The colour of seats should contrast with their surroundings, avoid causing glare,",
+  "parameter_or_provision": "contrast of furniture and fittings with what is behind them",
+  "definition": "Furniture, posts, buttons and other objects differ in colour or lightness from what is behind them, so that they are found by sight and not walked into.",
+  "value": "contrast with their surroundings",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "seats at a place where people get in and out of cars; the same advice stands for homes (7.1.1(b)); recommended, not required",
+  "groups": [
+   {
+    "code": "BLIND",
+    "basis": "context",
+    "words": "The colour of seats should contrast with their surroundings, avoid",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "b210",
+    "basis": "context",
+    "words": "The colour of seats should contrast with their surroundings, avoid",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "A-NOSIGHT",
+    "basis": "context",
+    "words": "The colour of seats should contrast with their surroundings, avoid",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4017,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "3.2.3(a)",
+  "place": "3.2.3(a), PDF p. 24",
+  "quote": "extend across the full length of the passenger alighting and boarding point for a depth of 600 mm;",
+  "parameter_or_provision": "tactile walking surface indicator",
+  "definition": "Ground surface detectable by foot or cane for guidance/warning",
+  "value": "extend across the full length of the passenger alighting and boarding point",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "place where people get in and out of cars, level with the road",
+  "groups": [
+   {
+    "code": "BLIND",
+    "basis": "context",
+    "words": "extend across the full length of the passenger alighting and",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "b210",
+    "basis": "context",
+    "words": "extend across the full length of the passenger alighting and",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "A-NOSIGHT",
+    "basis": "context",
+    "words": "extend across the full length of the passenger alighting and",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4018,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "3.3.1.1, Note",
+  "place": "3.3.1.1, Note, PDF p. 26",
+  "quote": "Where 10 or fewer vehicle parking lots are provided, one lot must be designed and constructed in accordance with the requirements in this Code but without displaying the Symbol of Access.",
+  "parameter_or_provision": "accessible parking",
+  "definition": "Designated parking for disabled drivers/passengers",
+  "value": "one lot must be designed and constructed in accordance with the requirements in this Code but without displaying the Symbol of Access",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "car park of ten bays or fewer; the bay can be turned into one for disabled people later",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "Where 10 or fewer vehicle parking lots are provided, one",
+    "reason": "Typically concerns people who get out of a car into a wheelchair"
+   },
+   {
+    "code": "d470",
+    "basis": "context",
+    "words": "Where 10 or fewer vehicle parking lots are provided, one",
+    "reason": "Typically concerns people who get out of a car into a wheelchair"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "Where 10 or fewer vehicle parking lots are provided, one",
+    "reason": "Typically concerns people who get out of a car into a wheelchair"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4019,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "3.3.2.1(c)",
+  "place": "3.3.2.1(c), PDF p. 26",
+  "quote": "have the Symbol of Access in accordance with clause 8.1, painted or marked on the accessible parking lot",
+  "parameter_or_provision": "pictogram signage",
+  "definition": "Simplified graphic symbols for wayfinding",
+  "value": "painted or marked on the accessible parking lot",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "parking bay for disabled people",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "have the Symbol of Access in accordance with clause 8.1,",
+    "reason": "Typically concerns people who get out of a car into a wheelchair"
+   },
+   {
+    "code": "d470",
+    "basis": "context",
+    "words": "have the Symbol of Access in accordance with clause 8.1,",
+    "reason": "Typically concerns people who get out of a car into a wheelchair"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "have the Symbol of Access in accordance with clause 8.1,",
+    "reason": "Typically concerns people who get out of a car into a wheelchair"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4020,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "3.3.2.1(d)",
+  "place": "3.3.2.1(d), PDF p. 27",
+  "quote": "have the Symbol of Access in accordance with clause 8.1, on a vertical sign immediately adjacent to the accessible parking lot where it would not be obstructed by a vehicle parked in the lot.",
+  "parameter_or_provision": "pictogram signage",
+  "definition": "Simplified graphic symbols for wayfinding",
+  "value": "on a vertical sign immediately adjacent to the accessible parking lot where it would not be obstructed by a vehicle parked in the lot",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "parking bay for disabled people",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "have the Symbol of Access in accordance with clause 8.1,",
+    "reason": "Typically concerns people who get out of a car into a wheelchair"
+   },
+   {
+    "code": "d470",
+    "basis": "context",
+    "words": "have the Symbol of Access in accordance with clause 8.1,",
+    "reason": "Typically concerns people who get out of a car into a wheelchair"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "have the Symbol of Access in accordance with clause 8.1,",
+    "reason": "Typically concerns people who get out of a car into a wheelchair"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4021,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "3.3.3.3",
+  "place": "3.3.3.3, PDF p. 27",
+  "quote": "An accessible route leading to the entrance of the building must be level or have kerb ramps in accordance with clause 4.5.3.",
+  "parameter_or_provision": "step-free alternative to stairs",
+  "definition": "A ramp, lift, platform lift, stairlift or stair-climbing aid provided beside a stair or step.",
+  "value": "must be level or have kerb ramps",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "way from parking bay for disabled peoples to the entrance of the building",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "An accessible route leading to the entrance of the building",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "An accessible route leading to the entrance of the building",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "An accessible route leading to the entrance of the building",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4022,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "3.3.4.1",
+  "place": "3.3.4.1, PDF p. 28",
+  "quote": "Before approaching the vehicle park entrance, clear directional signs in accordance with clause 8.3 must be displayed at appropriate places to direct drivers with disabilities to the location of accessible vehicle parking lots.",
+  "parameter_or_provision": "wayfinding",
+  "definition": "System enabling navigation through built environment",
+  "value": "clear directional signs in accordance with clause 8.3 must be displayed at appropriate places to direct drivers with disabilities",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "road before the entrance of a car park",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "Before approaching the vehicle park entrance, clear directional signs in",
+    "reason": "Typically concerns people who get out of a car into a wheelchair"
+   },
+   {
+    "code": "d470",
+    "basis": "context",
+    "words": "Before approaching the vehicle park entrance, clear directional signs in",
+    "reason": "Typically concerns people who get out of a car into a wheelchair"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "Before approaching the vehicle park entrance, clear directional signs in",
+    "reason": "Typically concerns people who get out of a car into a wheelchair"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4023,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "3.3.4.2",
+  "place": "3.3.4.2, PDF p. 28",
+  "quote": "At entrances to vehicle parks, signage bearing the Symbol of Access in accordance with clause 8.2 must be displayed to indicate the provision of accessible vehicle parking lots within the parking facility.",
+  "parameter_or_provision": "pictogram signage",
+  "definition": "Simplified graphic symbols for wayfinding",
+  "value": "signage bearing the Symbol of Access",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "entrance of a car park",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "At entrances to vehicle parks, signage bearing the Symbol of",
+    "reason": "Typically concerns people who get out of a car into a wheelchair"
+   },
+   {
+    "code": "d470",
+    "basis": "context",
+    "words": "At entrances to vehicle parks, signage bearing the Symbol of",
+    "reason": "Typically concerns people who get out of a car into a wheelchair"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "At entrances to vehicle parks, signage bearing the Symbol of",
+    "reason": "Typically concerns people who get out of a car into a wheelchair"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4024,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "4.2.1.2",
+  "place": "4.2.1.2, PDF p. 31",
+  "quote": "Where the width of accessible routes is less than 1800 mm, at least one passing space must be provided",
+  "parameter_or_provision": "interval between passing places",
+  "definition": "Length of a path after which a space wide enough for two wheelchair users to pass is provided.",
+  "value": "at least one passing space must be provided",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "route narrower than 1800 mm",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "Where the width of accessible routes is less than 1800",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "Where the width of accessible routes is less than 1800",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "Where the width of accessible routes is less than 1800",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4025,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "Figure 16",
+  "place": "Figure 16, PDF p. 32",
+  "quote": "Outward-opening doors should be recessed from accessible routes",
+  "parameter_or_provision": "alcove for equipment or a door leaf",
+  "definition": "A recess beside a corridor that takes equipment, or a door that opens outward, out of the way of people walking.",
+  "value": "Outward-opening doors should be recessed",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "accessible route; recommended, not required",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "Outward-opening doors should be recessed from accessible routes",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "Outward-opening doors should be recessed from accessible routes",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "Outward-opening doors should be recessed from accessible routes",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "BLIND",
+    "basis": "context",
+    "words": "Outward-opening doors should be recessed from accessible routes",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "b210",
+    "basis": "context",
+    "words": "Outward-opening doors should be recessed from accessible routes",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "A-NOSIGHT",
+    "basis": "context",
+    "words": "Outward-opening doors should be recessed from accessible routes",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4026,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "Figure 16",
+  "place": "Figure 16, PDF p. 32",
+  "quote": "Splayed or rounded corners are recommended",
+  "parameter_or_provision": "splayed corner in a corridor",
+  "definition": "A corner of a corridor cut at an angle, so that a wheelchair can turn through it.",
+  "value": "Splayed or rounded corners",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "corners of an accessible route; recommended, not required",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "Splayed or rounded corners are recommended",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "Splayed or rounded corners are recommended",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "Splayed or rounded corners are recommended",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4027,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "Figure 16",
+  "place": "Figure 16, PDF p. 32",
+  "quote": "Projections into the clear width of accessible route must be avoided",
+  "parameter_or_provision": "footway free of obstacles",
+  "definition": "A pavement beside a street on which one can walk without going round things or crowds.",
+  "value": "Projections into the clear width of accessible route must be avoided",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "accessible route",
+  "groups": [
+   {
+    "code": "BLIND",
+    "basis": "context",
+    "words": "Projections into the clear width of accessible route must be",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "b210",
+    "basis": "context",
+    "words": "Projections into the clear width of accessible route must be",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "A-NOSIGHT",
+    "basis": "context",
+    "words": "Projections into the clear width of accessible route must be",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "Projections into the clear width of accessible route must be",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "Projections into the clear width of accessible route must be",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "Projections into the clear width of accessible route must be",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4028,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "Figure 17",
+  "place": "Figure 17, PDF p. 33",
+  "quote": "Controls at 900 – 1200 height",
+  "parameter_or_provision": "reach height",
+  "definition": "Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+  "value": "900 to 1200",
+  "unit": "mm",
+  "comparator": "between",
+  "role": "claim",
+  "harm": 0,
+  "setting": "controls at an accessible gate or gantry; read in the drawing",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "Controls at 900 – 1200 height",
+    "reason": "Typically concerns people who reach, press or open from a wheelchair or with little strength"
+   },
+   {
+    "code": "d445",
+    "basis": "context",
+    "words": "Controls at 900 – 1200 height",
+    "reason": "Typically concerns people who reach, press or open from a wheelchair or with little strength"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "Controls at 900 – 1200 height",
+    "reason": "Typically concerns people who reach, press or open from a wheelchair or with little strength"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4029,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "4.2.3.6(e)",
+  "place": "4.2.3.6(e), PDF p. 35",
+  "quote": "not have sharp or ornamental features protruding horizontally",
+  "parameter_or_provision": "rounded edges of furniture",
+  "definition": "Furniture and free-standing objects have no sharp edges.",
+  "value": "not have sharp or ornamental features protruding horizontally",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "bollards at the entrance to a walkway",
+  "groups": [
+   {
+    "code": "BLIND",
+    "basis": "context",
+    "words": "not have sharp or ornamental features protruding horizontally",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "b210",
+    "basis": "context",
+    "words": "not have sharp or ornamental features protruding horizontally",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "A-NOSIGHT",
+    "basis": "context",
+    "words": "not have sharp or ornamental features protruding horizontally",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4030,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "Figure 20",
+  "place": "Figure 20, PDF p. 35",
+  "quote": "Wheelchair seating space or space for parking of pram",
+  "parameter_or_provision": "rest point seating",
+  "definition": "Seating provided at intervals along a route to permit recovery without leaving the route",
+  "value": "Wheelchair seating space or space for parking of pram",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "resting area along an accessible route; example in a drawing",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "named_in_text",
+    "words": "Wheelchair",
+    "reason": null
+   },
+   {
+    "code": "d465",
+    "basis": "named_in_text",
+    "words": "Wheelchair",
+    "reason": null
+   },
+   {
+    "code": "A-REACH",
+    "basis": "named_in_text",
+    "words": "Wheelchair",
+    "reason": null
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4031,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "4.4.5.4",
+  "place": "4.4.5.4, PDF p. 38",
+  "quote": "Where each band zone consists of more than one band, the aggregate width of the bands in each zone must be 100 mm or more",
+  "parameter_or_provision": "glazing marking strip width",
+  "definition": "Width of the strip that makes a transparent door leaf or wall visible.",
+  "value": "100",
+  "unit": "mm",
+  "comparator": ">=",
+  "role": "claim",
+  "harm": 0,
+  "setting": "bands on glass doors and walls; all the bands of one zone together, where a zone is made of several",
+  "groups": [
+   {
+    "code": "BLIND",
+    "basis": "context",
+    "words": "Where each band zone consists of more than one band,",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "b210",
+    "basis": "context",
+    "words": "Where each band zone consists of more than one band,",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "A-NOSIGHT",
+    "basis": "context",
+    "words": "Where each band zone consists of more than one band,",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4032,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "4.4.8.1(a)",
+  "place": "4.4.8.1(a), PDF p. 39",
+  "quote": "be operable by one hand;",
+  "parameter_or_provision": "operable control",
+  "definition": "A handle, switch, button, card reader or other part by which a person operates a door, window or device.",
+  "value": "be operable by one hand",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "handles, pulls, latches and locks of doors",
+  "groups": [
+   {
+    "code": "LMB",
+    "basis": "context",
+    "words": "be operable by one hand;",
+    "reason": "Concerns people with limited use of their hands, who work a control with little force and no fine grip"
+   },
+   {
+    "code": "d440",
+    "basis": "context",
+    "words": "be operable by one hand;",
+    "reason": "Concerns people with limited use of their hands, who work a control with little force and no fine grip"
+   },
+   {
+    "code": "A-PRECISION",
+    "basis": "context",
+    "words": "be operable by one hand;",
+    "reason": "Concerns people with limited use of their hands, who work a control with little force and no fine grip"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4033,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "4.4.9.1(a)",
+  "place": "4.4.9.1(a), PDF p. 39",
+  "quote": "push-pull mechanisms that do not require grasping;",
+  "parameter_or_provision": "operable control",
+  "definition": "A handle, switch, button, card reader or other part by which a person operates a door, window or device.",
+  "value": "push-pull mechanisms that do not require grasping",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "door handles",
+  "groups": [
+   {
+    "code": "LMB",
+    "basis": "context",
+    "words": "push-pull mechanisms that do not require grasping;",
+    "reason": "Concerns people with limited use of their hands, who work a control with little force and no fine grip"
+   },
+   {
+    "code": "d440",
+    "basis": "context",
+    "words": "push-pull mechanisms that do not require grasping;",
+    "reason": "Concerns people with limited use of their hands, who work a control with little force and no fine grip"
+   },
+   {
+    "code": "A-PRECISION",
+    "basis": "context",
+    "words": "push-pull mechanisms that do not require grasping;",
+    "reason": "Concerns people with limited use of their hands, who work a control with little force and no fine grip"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4034,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "4.5.3.2(a), (b)",
+  "place": "4.5.3.2(a), (b), PDF p. 44",
+  "quote": "not project onto a vehicular access way; (b) be located or protected to prevent obstruction by parked vehicles;",
+  "parameter_or_provision": "footway free of obstacles",
+  "definition": "A pavement beside a street on which one can walk without going round things or crowds.",
+  "value": "not project onto a vehicular access way; (b) be located or protected to prevent obstruction by parked vehicles",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "kerb ramp",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "not project onto a vehicular access way; (b) be located",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "not project onto a vehicular access way; (b) be located",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "not project onto a vehicular access way; (b) be located",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4035,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "4.6.5.2(a)",
+  "place": "4.6.5.2(a), PDF p. 47",
+  "quote": "have a level platform with clear space of minimum 1500 mm depth and the width of the ramp;",
+  "parameter_or_provision": "intermediate landing",
+  "definition": "A level platform between successive ramp runs, sized to allow rest, turning or retreat.",
+  "value": "a level platform with clear space of minimum 1500 mm depth and the width of the ramp",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "landing of a ramp",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "have a level platform with clear space of minimum 1500",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "have a level platform with clear space of minimum 1500",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "have a level platform with clear space of minimum 1500",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4036,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "4.6.6.1(a)",
+  "place": "4.6.6.1(a), PDF p. 48",
+  "quote": "A ramp run with rise greater than 175 mm must have handrails that are: (a) on both sides;",
+  "parameter_or_provision": "handrail",
+  "definition": "A rail along a stair, ramp or route, held for support and guidance.",
+  "value": "on both sides",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "ramp that rises more than 175 mm and is steeper than 1:25",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "A ramp run with rise greater than 175 mm must",
+    "reason": "Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+   },
+   {
+    "code": "d450",
+    "basis": "context",
+    "words": "A ramp run with rise greater than 175 mm must",
+    "reason": "Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+   },
+   {
+    "code": "A-STABLE",
+    "basis": "context",
+    "words": "A ramp run with rise greater than 175 mm must",
+    "reason": "Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "A ramp run with rise greater than 175 mm must",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "A ramp run with rise greater than 175 mm must",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4037,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "4.6.6.2(b)",
+  "place": "4.6.6.2(b), PDF p. 48",
+  "quote": "not project into another path of travel;",
+  "parameter_or_provision": "footway free of obstacles",
+  "definition": "A pavement beside a street on which one can walk without going round things or crowds.",
+  "value": "not project into another path of travel",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "extension of the handrail of a ramp steeper than 1:25",
+  "groups": [
+   {
+    "code": "BLIND",
+    "basis": "context",
+    "words": "not project into another path of travel;",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "b210",
+    "basis": "context",
+    "words": "not project into another path of travel;",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "A-NOSIGHT",
+    "basis": "context",
+    "words": "not project into another path of travel;",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4038,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "4.6.8.1(d)",
+  "place": "4.6.8.1(d), PDF p. 48",
+  "quote": "where there is cross-fall, be in accordance with clause 4.1.4 and be towards the centre of curvature.",
+  "parameter_or_provision": "cross slope",
+  "definition": "Slope of a walking or wheeling surface at right angles to the direction of travel.",
+  "value": "be towards the centre of curvature",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "curved ramp; the slope across it is that of clause 4.1.4, at most 1:40",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "where there is cross-fall, be in accordance with clause 4.1.4",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "where there is cross-fall, be in accordance with clause 4.1.4",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "where there is cross-fall, be in accordance with clause 4.1.4",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4039,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "4.7.2.1",
+  "place": "4.7.2.1, PDF p. 50",
+  "quote": "Stair nosing must not project beyond the face of the riser",
+  "parameter_or_provision": "stair nosing undercut",
+  "definition": "Horizontal depth by which a stair tread overhangs, or a sloping riser runs back beneath, the edge of the step above.",
+  "value": "must not project beyond the face of the riser",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "stairs; not inside a home",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "Stair nosing must not project beyond the face of the",
+    "reason": "Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+   },
+   {
+    "code": "d450",
+    "basis": "context",
+    "words": "Stair nosing must not project beyond the face of the",
+    "reason": "Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+   },
+   {
+    "code": "A-STABLE",
+    "basis": "context",
+    "words": "Stair nosing must not project beyond the face of the",
+    "reason": "Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4040,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "4.8.1.1",
+  "place": "4.8.1.1, PDF p. 52",
+  "quote": "All passenger lifts provided in a building must include suitable provisions for persons with ambulant mobility impairment and persons with sensory impairment as a means of access from one level to another.",
+  "parameter_or_provision": "accessible lift",
+  "definition": "Elevator meeting accessibility standards",
+  "value": "must include suitable provisions for persons with ambulant mobility impairment and persons with sensory impairment",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "building with lifts",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "named_in_text",
+    "words": "persons with ambulant mobility impairment",
+    "reason": null
+   },
+   {
+    "code": "d450",
+    "basis": "named_in_text",
+    "words": "persons with ambulant mobility impairment",
+    "reason": null
+   },
+   {
+    "code": "A-STABLE",
+    "basis": "named_in_text",
+    "words": "persons with ambulant mobility impairment",
+    "reason": null
+   },
+   {
+    "code": "BLIND",
+    "basis": "named_in_text",
+    "words": "persons with sensory impairment",
+    "reason": null
+   },
+   {
+    "code": "b210",
+    "basis": "named_in_text",
+    "words": "persons with sensory impairment",
+    "reason": null
+   },
+   {
+    "code": "A-NOSIGHT",
+    "basis": "named_in_text",
+    "words": "persons with sensory impairment",
+    "reason": null
+   },
+   {
+    "code": "DEAF",
+    "basis": "context",
+    "words": "All passenger lifts provided in a building must include suitable",
+    "reason": "Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+   },
+   {
+    "code": "b230",
+    "basis": "context",
+    "words": "All passenger lifts provided in a building must include suitable",
+    "reason": "Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+   },
+   {
+    "code": "A-NOSOUND",
+    "basis": "context",
+    "words": "All passenger lifts provided in a building must include suitable",
+    "reason": "Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4041,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "4.8.2.3(a)",
+  "place": "4.8.2.3(a), PDF p. 53",
+  "quote": "have tactile and Braille markings provided on the buttons or to the left of the buttons",
+  "parameter_or_provision": "braille on signs and controls",
+  "definition": "Braille beside or under the printed characters of a sign or button.",
+  "value": "on the buttons or to the left of the buttons",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "lift buttons that answer to pressure",
+  "groups": [
+   {
+    "code": "BLIND",
+    "basis": "context",
+    "words": "have tactile and Braille markings provided on the buttons or",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "b210",
+    "basis": "context",
+    "words": "have tactile and Braille markings provided on the buttons or",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "A-NOSIGHT",
+    "basis": "context",
+    "words": "have tactile and Braille markings provided on the buttons or",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4042,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "4.9.1.2",
+  "place": "4.9.1.2, PDF p. 56",
+  "quote": "The lift must serve all levels intended for access by wheelchair users.",
+  "parameter_or_provision": "accessible lift",
+  "definition": "Elevator meeting accessibility standards",
+  "value": "must serve all levels intended for access by wheelchair users",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "lift for wheelchair users",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "named_in_text",
+    "words": "wheelchair users",
+    "reason": null
+   },
+   {
+    "code": "d465",
+    "basis": "named_in_text",
+    "words": "wheelchair users",
+    "reason": null
+   },
+   {
+    "code": "A-REACH",
+    "basis": "named_in_text",
+    "words": "wheelchair users",
+    "reason": null
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4043,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "4.9.2.2(b), (c)",
+  "place": "4.9.2.2(b), (c), PDF p. 56",
+  "quote": "the top edge of the mirror must be at least the height of the lift door; and (c) the mirror must be placed directly opposite and be at least the width of the lift door opening.",
+  "parameter_or_provision": "mirror",
+  "definition": "A mirror inside a lift car.",
+  "value": "the top edge of the mirror must be at least the height of the lift door; and (c) the mirror must be placed directly opposite and be at least the width of the lift door opening",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "car of a lift for wheelchair users, wall across from the door; not in a lift with doors on opposite sides that serves only two landings",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "the top edge of the mirror must be at least",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "the top edge of the mirror must be at least",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "the top edge of the mirror must be at least",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4044,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "4.9.6.1",
+  "place": "4.9.6.1, PDF p. 58",
+  "quote": "The Symbol of Access must be used to identify the location of such lifts",
+  "parameter_or_provision": "pictogram signage",
+  "definition": "Simplified graphic symbols for wayfinding",
+  "value": "must be used to identify the location of such lifts",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "lift for wheelchair users",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "The Symbol of Access must be used to identify the",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "The Symbol of Access must be used to identify the",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "The Symbol of Access must be used to identify the",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4045,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "4.10.2.6",
+  "place": "4.10.2.6, PDF p. 59",
+  "quote": "At least one grab bar in accordance with clause 9.4 must be placed on one side of the lift.",
+  "parameter_or_provision": "handrail",
+  "definition": "A rail along a stair, ramp or route, held for support and guidance.",
+  "value": "At least one grab bar",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "platform lift; the drawing (Figure 41) shows it 800 to 900 mm above the floor",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "At least one grab bar in accordance with clause 9.4",
+    "reason": "Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+   },
+   {
+    "code": "d450",
+    "basis": "context",
+    "words": "At least one grab bar in accordance with clause 9.4",
+    "reason": "Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+   },
+   {
+    "code": "A-STABLE",
+    "basis": "context",
+    "words": "At least one grab bar in accordance with clause 9.4",
+    "reason": "Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "At least one grab bar in accordance with clause 9.4",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "At least one grab bar in accordance with clause 9.4",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4046,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "4.10.3.1",
+  "place": "4.10.3.1, PDF p. 60",
+  "quote": "Where it is impracticable to provide a passenger lift, a ramp or platform lift in an existing building, a wheelchair stairlift may be considered to overcome a difference in level between spaces of up to one storey.",
+  "parameter_or_provision": "Platform lifts",
+  "definition": "Whether a platform lift or stairlift may stand in place of a ramp or passenger lift, and where.",
+  "value": "a wheelchair stairlift may be considered to overcome a difference in level between spaces of up to one storey",
+  "unit": null,
+  "comparator": null,
+  "role": "condition",
+  "harm": 0,
+  "setting": "existing building in which no lift, ramp or platform lift can be built",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "named_in_text",
+    "words": "wheelchair",
+    "reason": null
+   },
+   {
+    "code": "d465",
+    "basis": "named_in_text",
+    "words": "wheelchair",
+    "reason": null
+   },
+   {
+    "code": "A-REACH",
+    "basis": "named_in_text",
+    "words": "wheelchair",
+    "reason": null
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4047,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "5.1.3",
+  "place": "5.1.3, PDF p. 61",
+  "quote": "Where toilets are provided, at least one larger accessible individual washroom in accordance with clause 5.2 must be provided at every level in the following buildings: (a) shopping centres and multi-purpose complexes; (b) sports facilities and public swimming pools; (c) places of public resort; (d) place of worship; (e) markets, hawker or food centres; (f) transport terminals and stations; (g) colleges, universities and other institutions of learning; (h) hospitals; and (i) polyclinics, health-care centres and specialist outpatient clinics.",
+  "parameter_or_provision": "accessible bathroom",
+  "definition": "Bathroom designed for wheelchair users and people with disabilities",
+  "value": "at least one larger accessible individual washroom in accordance with clause 5.2 must be provided at every level",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "every floor with toilets of shopping centres, sports buildings and public pools, places of public resort, places of worship, markets and food centres, transport terminals and stations, colleges and universities, hospitals and clinics; the larger room is 1800 by 2100 mm (5.2.1)",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "Where toilets are provided, at least one larger accessible individual",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "Where toilets are provided, at least one larger accessible individual",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "Where toilets are provided, at least one larger accessible individual",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4048,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "Advisory to 5.8.1",
+  "place": "Advisory to 5.8.1, PDF p. 79",
+  "quote": "Control and operating devices for power-operated doors should feature tactile markings and Braille.",
+  "parameter_or_provision": "braille on signs and controls",
+  "definition": "Braille beside or under the printed characters of a sign or button.",
+  "value": "should feature tactile markings and Braille",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "power-operated toilet door; recommended, not required",
+  "groups": [
+   {
+    "code": "BLIND",
+    "basis": "context",
+    "words": "Control and operating devices for power-operated doors should feature tactile",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "b210",
+    "basis": "context",
+    "words": "Control and operating devices for power-operated doors should feature tactile",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "A-NOSIGHT",
+    "basis": "context",
+    "words": "Control and operating devices for power-operated doors should feature tactile",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4049,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "5.8.4.3",
+  "place": "5.8.4.3, PDF p. 81",
+  "quote": "The indicators must be: (a) installed outside the accessible individual washroom, accessible changing room, accessible shower and accessible rooms; and (b) connected to the management office, fire command centre or caregiver’s office.",
+  "parameter_or_provision": "help call in a toilet room",
+  "definition": "A button or cord in a toilet or changing room with which a person who has fallen or cannot get out calls for help.",
+  "value": "installed outside the accessible individual washroom, accessible changing room, accessible shower and accessible rooms; and (b) connected to the management office, fire command centre or caregiver’s office",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "signals of a call for help from toilet, changing and shower rooms",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "The indicators must be: (a) installed outside the accessible individual",
+    "reason": "Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+   },
+   {
+    "code": "d530",
+    "basis": "context",
+    "words": "The indicators must be: (a) installed outside the accessible individual",
+    "reason": "Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+   },
+   {
+    "code": "A-SELFCARE",
+    "basis": "context",
+    "words": "The indicators must be: (a) installed outside the accessible individual",
+    "reason": "Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4050,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "5.8.5.1(a)",
+  "place": "5.8.5.1(a), PDF p. 81",
+  "quote": "not interfere with the manoeuvring space of wheelchair users while transferring to the water closet;",
+  "parameter_or_provision": "accessible bathroom",
+  "definition": "Bathroom designed for wheelchair users and people with disabilities",
+  "value": "not interfere with the manoeuvring space of wheelchair users while transferring to the water closet",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "washbasin in a toilet room for disabled people",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "named_in_text",
+    "words": "wheelchair users",
+    "reason": null
+   },
+   {
+    "code": "d530",
+    "basis": "named_in_text",
+    "words": "wheelchair users",
+    "reason": null
+   },
+   {
+    "code": "A-SELFCARE",
+    "basis": "named_in_text",
+    "words": "wheelchair users",
+    "reason": null
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4051,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "5.8.11.1(c)",
+  "place": "5.8.11.1(c), PDF p. 85",
+  "quote": "where there is no wall space to the latch-side of the door including double-leaf doors, signs must be mounted on the nearest adjacent wall;",
+  "parameter_or_provision": "alongside the door at the latch side",
+  "definition": "A sign to be read by touch stands on the wall beside the door, on the side of the handle, where it is looked for and the door does not strike the reader.",
+  "value": "signs must be mounted on the nearest adjacent wall",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "signs to toilets, changing and shower rooms, where the wall beside the latch has no room, double doors included",
+  "groups": [
+   {
+    "code": "BLIND",
+    "basis": "context",
+    "words": "where there is no wall space to the latch-side of",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "b210",
+    "basis": "context",
+    "words": "where there is no wall space to the latch-side of",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "A-NOSIGHT",
+    "basis": "context",
+    "words": "where there is no wall space to the latch-side of",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4052,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "7.6.2",
+  "place": "7.6.2, PDF p. 101",
+  "quote": "In student hostels, halls of residence and dormitories, at least one in every 100 guestrooms or part thereof must be accessible, and accessible sanitary and shower/bath facilities must be provided in accordance with clauses 5.2 and 5.7.",
+  "parameter_or_provision": "guest room for disabled people",
+  "definition": "A room of a hotel, hostel or like building kept for disabled people: where it lies and how it is reached.",
+  "value": "at least one in every 100 guestrooms or part thereof must be accessible",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "student hostels, halls of residence and dormitories",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "In student hostels, halls of residence and dormitories, at least",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "In student hostels, halls of residence and dormitories, at least",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "In student hostels, halls of residence and dormitories, at least",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4053,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "7.7.2",
+  "place": "7.7.2, PDF p. 101",
+  "quote": "In purpose-built workers’ dormitories, at least one room must be accessible, and accessible sanitary and shower/bath facilities must be provided in accordance with clauses 5.2 and 5.7.",
+  "parameter_or_provision": "guest room for disabled people",
+  "definition": "A room of a hotel, hostel or like building kept for disabled people: where it lies and how it is reached.",
+  "value": "at least one room must be accessible",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "workers' dormitories",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "In purpose-built workers’ dormitories, at least one room must be",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "In purpose-built workers’ dormitories, at least one room must be",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "In purpose-built workers’ dormitories, at least one room must be",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4054,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "8.1.2.3",
+  "place": "8.1.2.3, PDF p. 102",
+  "quote": "The Symbol of Access must be displayed: (a) outside the building to identify buildings with accessible facilities; and (b) at areas where facilities are provided for persons with disabilities.",
+  "parameter_or_provision": "pictogram signage",
+  "definition": "Simplified graphic symbols for wayfinding",
+  "value": "outside the building to identify buildings with accessible facilities; and (b) at areas where facilities are provided for persons with disabilities",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "building with facilities for disabled people",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "The Symbol of Access must be displayed: (a) outside the",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "The Symbol of Access must be displayed: (a) outside the",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "The Symbol of Access must be displayed: (a) outside the",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4055,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "8.3.2",
+  "place": "8.3.2, PDF p. 103",
+  "quote": "Where the location of the designated facility is not obvious or is distant from the approach viewpoints, directional signs incorporating the Symbol of Access, as shown in Figure 71, must be placed along the route leading to the facility.",
+  "parameter_or_provision": "wayfinding",
+  "definition": "System enabling navigation through built environment",
+  "value": "directional signs incorporating the Symbol of Access, as shown in Figure 71, must be placed along the route leading to the facility",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "way to a facility for disabled people that is far off or not plain to see",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "Where the location of the designated facility is not obvious",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "Where the location of the designated facility is not obvious",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "Where the location of the designated facility is not obvious",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4056,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "8.5.2.2(a), (b)",
+  "place": "8.5.2.2(a), (b), PDF p. 105",
+  "quote": "be located directly below the text and arranged with left alignment; (b) where an arrow is used in the sign, provide a small arrow for Braille readers;",
+  "parameter_or_provision": "braille on signs and controls",
+  "definition": "Braille beside or under the printed characters of a sign or button.",
+  "value": "be located directly below the text and arranged with left alignment; (b) where an arrow is used in the sign, provide a small arrow for Braille readers",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "sign with braille",
+  "groups": [
+   {
+    "code": "BLIND",
+    "basis": "context",
+    "words": "be located directly below the text and arranged with left",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "b210",
+    "basis": "context",
+    "words": "be located directly below the text and arranged with left",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "A-NOSIGHT",
+    "basis": "context",
+    "words": "be located directly below the text and arranged with left",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4057,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "Advisory to 9.2",
+  "place": "Advisory to 9.2, PDF p. 109",
+  "quote": "Operating controls and devices should be designed and installed consistently to facilitate identification and use by persons with disabilities.",
+  "parameter_or_provision": "operable control",
+  "definition": "A handle, switch, button, card reader or other part by which a person operates a door, window or device.",
+  "value": "should be designed and installed consistently",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "switches, controls and other devices; recommended, not required",
+  "groups": [
+   {
+    "code": "BLIND",
+    "basis": "context",
+    "words": "Operating controls and devices should be designed and installed consistently",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "b210",
+    "basis": "context",
+    "words": "Operating controls and devices should be designed and installed consistently",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "A-NOSIGHT",
+    "basis": "context",
+    "words": "Operating controls and devices should be designed and installed consistently",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4058,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "Advisory to 9.2",
+  "place": "Advisory to 9.2, PDF p. 109",
+  "quote": "Manual controls for power-operated doors should be distinguishable against the background and should not be located such that a person, having used the control, needs to move to avoid contact with the door as it opens.",
+  "parameter_or_provision": "operable control",
+  "definition": "A handle, switch, button, card reader or other part by which a person operates a door, window or device.",
+  "value": "should not be located such that a person, having used the control, needs to move to avoid contact with the door as it opens",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "control worked by hand of a power-operated door; recommended, not required",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "Manual controls for power-operated doors should be distinguishable against the",
+    "reason": "Typically concerns people who reach, press or open from a wheelchair or with little strength"
+   },
+   {
+    "code": "d445",
+    "basis": "context",
+    "words": "Manual controls for power-operated doors should be distinguishable against the",
+    "reason": "Typically concerns people who reach, press or open from a wheelchair or with little strength"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "Manual controls for power-operated doors should be distinguishable against the",
+    "reason": "Typically concerns people who reach, press or open from a wheelchair or with little strength"
+   },
+   {
+    "code": "BLIND",
+    "basis": "context",
+    "words": "Manual controls for power-operated doors should be distinguishable against the",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "b210",
+    "basis": "context",
+    "words": "Manual controls for power-operated doors should be distinguishable against the",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "A-NOSIGHT",
+    "basis": "context",
+    "words": "Manual controls for power-operated doors should be distinguishable against the",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4059,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "9.5.1.3",
+  "place": "9.5.1.3, PDF p. 111",
+  "quote": "Directional signs in accordance with clause 8.3 must be clearly displayed to direct persons with disabilities to the seating spaces.",
+  "parameter_or_provision": "wheelchair spaces",
+  "definition": "Places in the seating of a hall, cinema or stadium kept for people who stay in their wheelchair.",
+  "value": "Directional signs in accordance with clause 8.3 must be clearly displayed",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "places for wheelchairs among fixed seats",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "Directional signs in accordance with clause 8.3 must be clearly",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "Directional signs in accordance with clause 8.3 must be clearly",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "Directional signs in accordance with clause 8.3 must be clearly",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4060,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "9.5.3.2",
+  "place": "9.5.3.2, PDF p. 113",
+  "quote": "The Symbol of Access in accordance with Chapter 8 must be conspicuously displayed on the tables intended for wheelchair users.",
+  "parameter_or_provision": "pictogram signage",
+  "definition": "Simplified graphic symbols for wayfinding",
+  "value": "must be conspicuously displayed on the tables intended for wheelchair users",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "food court or restaurant with fixed seats",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "named_in_text",
+    "words": "wheelchair users",
+    "reason": null
+   },
+   {
+    "code": "d465",
+    "basis": "named_in_text",
+    "words": "wheelchair users",
+    "reason": null
+   },
+   {
+    "code": "A-REACH",
+    "basis": "named_in_text",
+    "words": "wheelchair users",
+    "reason": null
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4061,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "9.3.1(b)",
+  "place": "9.3.1(b), PDF p. 110",
+  "quote": "Handrails must: (a) have adequate resistance to hand slippage; (b) be free of any sharp or abrasive elements;",
+  "parameter_or_provision": "handrail",
+  "definition": "A rail along a stair, ramp or route, held for support and guidance.",
+  "value": "be free of any sharp or abrasive elements",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "handrails",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "Handrails must: (a) have adequate resistance to hand slippage; (b)",
+    "reason": "Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+   },
+   {
+    "code": "d450",
+    "basis": "context",
+    "words": "Handrails must: (a) have adequate resistance to hand slippage; (b)",
+    "reason": "Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+   },
+   {
+    "code": "A-STABLE",
+    "basis": "context",
+    "words": "Handrails must: (a) have adequate resistance to hand slippage; (b)",
+    "reason": "Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4062,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "9.4.1(b)",
+  "place": "9.4.1(b), PDF p. 110",
+  "quote": "Grab bars must: (a) have adequate resistance to hand slippage; (b) be free of any sharp or abrasive elements;",
+  "parameter_or_provision": "grab bar",
+  "definition": "Support rail for transfer and balance in bathrooms",
+  "value": "be free of any sharp or abrasive elements",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "grab bars",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "Grab bars must: (a) have adequate resistance to hand slippage;",
+    "reason": "Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+   },
+   {
+    "code": "d450",
+    "basis": "context",
+    "words": "Grab bars must: (a) have adequate resistance to hand slippage;",
+    "reason": "Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+   },
+   {
+    "code": "A-STABLE",
+    "basis": "context",
+    "words": "Grab bars must: (a) have adequate resistance to hand slippage;",
+    "reason": "Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4063,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "5.2.2(g)",
+  "place": "5.2.2(g), PDF p. 63",
+  "quote": "The hooks must not project more than 40 mm from the wall;",
+  "parameter_or_provision": "coat hooks",
+  "definition": "Hooks for clothes and bags in a toilet or changing room: that there are any, and how they are made.",
+  "value": "must not project more than 40 mm from the wall",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "toilet room or changing room for disabled people",
+  "groups": [
+   {
+    "code": "BLIND",
+    "basis": "context",
+    "words": "The hooks must not project more than 40 mm from",
+    "reason": "Concerns people who do not see a hook on the wall and may strike it; the Code gives no reason"
+   },
+   {
+    "code": "b210",
+    "basis": "context",
+    "words": "The hooks must not project more than 40 mm from",
+    "reason": "Concerns people who do not see a hook on the wall and may strike it; the Code gives no reason"
+   },
+   {
+    "code": "A-NOSIGHT",
+    "basis": "context",
+    "words": "The hooks must not project more than 40 mm from",
+    "reason": "Concerns people who do not see a hook on the wall and may strike it; the Code gives no reason"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4064,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "Figure 18, note",
+  "place": "Figure 18, note, PDF p. 34",
+  "quote": "Overhangs from protruding objects cannot be detected by a person with visual impairment using a white cane if the protrusion is more than 100 mm from the wall and its leading edge is 580 mm or more from the floor level.",
+  "parameter_or_provision": "object detectable with a white cane",
+  "definition": "Furniture, barriers and other objects in or beside a route can be found with a white cane before a person walks into them.",
+  "value": "cannot be detected by a person with visual impairment using a white cane",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 1,
+  "setting": "object on a wall beside an accessible route; an observation the Code gives as the ground of its limit, with no trial named",
+  "groups": [
+   {
+    "code": "BLIND",
+    "basis": "named_in_text",
+    "words": "person with visual impairment",
+    "reason": null
+   },
+   {
+    "code": "b210",
+    "basis": "named_in_text",
+    "words": "person with visual impairment",
+    "reason": null
+   },
+   {
+    "code": "A-NOSIGHT",
+    "basis": "named_in_text",
+    "words": "person with visual impairment",
+    "reason": null
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4065,
+  "what": "new",
+  "ref": "REF-00139",
+  "clause": "3.2.4(a)",
+  "place": "3.2.4(a), PDF p. 24",
+  "quote": "provide an access aisle of at least 1200 mm wide by 4500 mm long adjacent and parallel to the vehicle pull-up space;",
+  "parameter_or_provision": "accessibility zone",
+  "definition": "Width or length of the strip beside or behind a parking bay for disabled people, or beside a place where people get in and out of a vehicle, in which a door opens and a wheelchair stands.",
+  "value": "4500",
+  "unit": "mm",
+  "comparator": ">=",
+  "role": "claim",
+  "harm": 0,
+  "setting": "strip beside a car at a place to get in and out, where there is a difference in level; length",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "provide an access aisle of at least 1200 mm wide",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "provide an access aisle of at least 1200 mm wide",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "provide an access aisle of at least 1200 mm wide",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 4066,
+  "what": "new",
+  "ref": "REF-01192",
+  "clause": "5.3.1.2 (1)",
+  "place": "Anhang, 5.3.1.2 (1), PDF p. 49",
+  "quote": "Rampen sind für einen Einsatzbereich auszulegen und zu bewerten, der durch den vertikalen Spalt bestimmt ist, der bei maximaler Neigung von 18 % überbrückt werden kann (10,2°).",
+  "parameter_or_provision": "ramp",
+  "definition": "An inclined walking or wheeling surface, built as a discrete element, that bridges a level difference on a route. Excludes the running slope of paths, walkways and trails.",
+  "value": "der durch den vertikalen Spalt bestimmt ist, der bei maximaler Neigung von 18 % überbrückt werden kann",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "movable ramp from a platform into a train; the greatest height it is designed and tested to bridge, not a slope asked for in a station",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "Rampen sind für einen Einsatzbereich auszulegen und zu bewerten, der",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "Rampen sind für einen Einsatzbereich auszulegen und zu bewerten, der",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "Rampen sind für einen Einsatzbereich auszulegen und zu bewerten, der",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   }
+  ],
+  "english": "Ramps are to be designed and assessed for a range of use determined by the vertical gap that can be bridged at a maximum slope of 18 % (10.2°).",
+  "status": "preliminary"
+ },
+ {
+  "id": 4067,
+  "what": "new",
+  "ref": "REF-01192",
+  "clause": "5.3.1.2 (5)",
+  "place": "Anhang, 5.3.1.2 (5), PDF p. 49",
+  "quote": "Die Rampenoberfläche muss rutschfest sein und eine feste Position mit einer nutzbaren lichten Breite von mindestens 760 mm bieten.",
+  "parameter_or_provision": "ramp",
+  "definition": "An inclined walking or wheeling surface, built as a discrete element, that bridges a level difference on a route. Excludes the running slope of paths, walkways and trails.",
+  "value": "eine feste Position mit einer nutzbaren lichten Breite von mindestens 760 mm",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "movable ramp from a platform into a train; its width",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "Die Rampenoberfläche muss rutschfest sein und eine feste Position mit",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "Die Rampenoberfläche muss rutschfest sein und eine feste Position mit",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "Die Rampenoberfläche muss rutschfest sein und eine feste Position mit",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   }
+  ],
+  "english": "The surface of the ramp must be slip-resistant and offer a fixed position with a usable clear width of at least 760 mm.",
+  "status": "preliminary"
+ },
+ {
+  "id": 4068,
+  "what": "new",
+  "ref": "REF-01192",
+  "clause": "5.3.1.3 (6)",
+  "place": "Anhang, 5.3.1.3 (6), PDF p. 50",
+  "quote": "Die Überfahrbrücke zur Überbrückung des Spalts zwischen dem Bahnsteig und dem Boden des Fahrzeugs muss eine feste Position haben und mindestens 760 mm breit sein.",
+  "parameter_or_provision": "clear dimensions of the platform",
+  "definition": "Clear width or depth of the platform of a lifting platform or a platform stairlift, or width of the plate over which a wheelchair rolls off it.",
+  "value": "760",
+  "unit": "mm",
+  "comparator": ">=",
+  "role": "claim",
+  "harm": 0,
+  "setting": "lift that raises a wheelchair from a platform into a train; plate over the gap between station platform and train, width",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "Die Überfahrbrücke zur Überbrückung des Spalts zwischen dem Bahnsteig und",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "Die Überfahrbrücke zur Überbrückung des Spalts zwischen dem Bahnsteig und",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "Die Überfahrbrücke zur Überbrückung des Spalts zwischen dem Bahnsteig und",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   }
+  ],
+  "english": "The bridging plate that spans the gap between the platform and the floor of the vehicle must have a fixed position and be at least 760 mm wide.",
+  "status": "preliminary"
+ },
+ {
+  "id": 4069,
+  "what": "new",
+  "ref": "REF-01192",
+  "clause": "4.2.1.10 (15)",
+  "place": "Anhang, 4.2.1.10 (15), PDF p. 24",
+  "quote": "Anzeigen sind für eine maximale Leseentfernung nach folgender Formel auszulegen: Leseentfernung in mm dividiert durch 250 = Zeichenhöhe (Beispiel: 10 000 mm/250 = 40 mm).",
+  "parameter_or_provision": "visual character height",
+  "definition": "Height of the uppercase letter I of the visual (printed, non-tactile) characters on a sign, measured from the baseline.",
+  "value": "Leseentfernung in mm dividiert durch 250 = Zeichenhöhe (Beispiel: 10 000 mm/250 = 40 mm)",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "display of a railway station",
+  "groups": [
+   {
+    "code": "BLIND",
+    "basis": "context",
+    "words": "Anzeigen sind für eine maximale Leseentfernung nach folgender Formel auszulegen:",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "b210",
+    "basis": "context",
+    "words": "Anzeigen sind für eine maximale Leseentfernung nach folgender Formel auszulegen:",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "A-NOSIGHT",
+    "basis": "context",
+    "words": "Anzeigen sind für eine maximale Leseentfernung nach folgender Formel auszulegen:",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   }
+  ],
+  "english": "Displays are to be laid out for a maximum reading distance by the following formula: reading distance in mm divided by 250 = character height (example: 10 000 mm/250 = 40 mm).",
+  "status": "preliminary"
+ },
+ {
+  "id": 4070,
+  "what": "new",
+  "ref": "REF-01192",
+  "clause": "4.2.1.2 (1)",
+  "place": "Anhang, 4.2.1.2 (1), PDF p. 19",
+  "quote": "Folgende öffentliche Bereiche der Infrastruktur müssen, soweit vorhanden, über hindernisfreie Wege miteinander verbunden sein",
+  "parameter_or_provision": "circulation route",
+  "definition": "Continuous route through a building used for horizontal movement between spaces",
+  "value": "müssen, soweit vorhanden, über hindernisfreie Wege miteinander verbunden sein",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "railway station: stops of taxis, buses, trams, underground trains and ferries within it, car parks, accessible entrances and exits, information desks, systems of visual and audible information, ticketing, customer help, waiting areas, toilets and platforms",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "Folgende öffentliche Bereiche der Infrastruktur müssen, soweit vorhanden, über hindernisfreie",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "Folgende öffentliche Bereiche der Infrastruktur müssen, soweit vorhanden, über hindernisfreie",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "Folgende öffentliche Bereiche der Infrastruktur müssen, soweit vorhanden, über hindernisfreie",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   }
+  ],
+  "english": "The following public areas of the infrastructure must, where present, be connected with one another by barrier-free ways",
+  "status": "preliminary"
+ },
+ {
+  "id": 4071,
+  "what": "new",
+  "ref": "REF-01192",
+  "clause": "4.2.1.2.3 (1)",
+  "place": "Anhang, 4.2.1.2.3 (1), PDF p. 20",
+  "quote": "Hindernisfreie Wege sind eindeutig durch visuelle Informationen gemäß Abschnitt 4.2.1.10 zu kennzeichnen.",
+  "parameter_or_provision": "wayfinding",
+  "definition": "System enabling navigation through built environment",
+  "value": "eindeutig durch visuelle Informationen gemäß Abschnitt 4.2.1.10 zu kennzeichnen",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "barrier-free ways of a railway station",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "Hindernisfreie Wege sind eindeutig durch visuelle Informationen gemäß Abschnitt 4.2.1.10",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "Hindernisfreie Wege sind eindeutig durch visuelle Informationen gemäß Abschnitt 4.2.1.10",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "Hindernisfreie Wege sind eindeutig durch visuelle Informationen gemäß Abschnitt 4.2.1.10",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   }
+  ],
+  "english": "Barrier-free ways are to be marked clearly by visual information under section 4.2.1.10.",
+  "status": "preliminary"
+ },
+ {
+  "id": 4072,
+  "what": "new",
+  "ref": "REF-01192",
+  "clause": "4.4.1",
+  "place": "Anhang, 4.4.1, PDF p. 43",
+  "quote": "Informationen zur Wegeleitung dürfen nicht mit Werbung kombiniert werden.",
+  "parameter_or_provision": "wayfinding",
+  "definition": "System enabling navigation through built environment",
+  "value": "dürfen nicht mit Werbung kombiniert werden",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "railway station; general information on public transport does not count as advertising",
+  "groups": [
+   {
+    "code": "ID",
+    "basis": "context",
+    "words": "Informationen zur Wegeleitung dürfen nicht mit Werbung kombiniert werden.",
+    "reason": "Advertising beside way signs is further information to be sorted out while finding the way; the regulation names no group"
+   },
+   {
+    "code": "b164",
+    "basis": "context",
+    "words": "Informationen zur Wegeleitung dürfen nicht mit Werbung kombiniert werden.",
+    "reason": "Advertising beside way signs is further information to be sorted out while finding the way; the regulation names no group"
+   },
+   {
+    "code": "A-PLAIN",
+    "basis": "context",
+    "words": "Informationen zur Wegeleitung dürfen nicht mit Werbung kombiniert werden.",
+    "reason": "Advertising beside way signs is further information to be sorted out while finding the way; the regulation names no group"
+   }
+  ],
+  "english": "Information that guides people on their way may not be combined with advertising.",
+  "status": "preliminary"
+ },
+ {
+  "id": 4073,
+  "what": "new",
+  "ref": "REF-01192",
+  "clause": "4.4.1",
+  "place": "Anhang, 4.4.1, PDF p. 43",
+  "quote": "Werden gesprochene Informationen auf einem Bahnhof nicht über eine Lautsprecheranlage verbreitet (siehe Abschnitt 4.2.1.11), so sind betriebliche Regelungen umzusetzen, die ein alternatives Informationssystem vorsehen, über das sich Reisende die gleichen Informationen auf dem Bahnhof ansagen lassen können (z. B. durch Personal oder automatische Telefoninformationsdienste).",
+  "parameter_or_provision": "two-senses principle",
+  "definition": "Every item of information is given to at least two of hearing, sight and touch, so that a person without one of them still receives it.",
+  "value": "ein alternatives Informationssystem vorsehen, über das sich Reisende die gleichen Informationen auf dem Bahnhof ansagen lassen können",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "railway station where spoken information is not given by loudspeaker",
+  "groups": [
+   {
+    "code": "BLIND",
+    "basis": "context",
+    "words": "Werden gesprochene Informationen auf einem Bahnhof nicht über eine Lautsprecheranlage",
+    "reason": "Concerns people who cannot read the displays of a station and so depend on hearing the same information; the regulation names no group here"
+   },
+   {
+    "code": "b210",
+    "basis": "context",
+    "words": "Werden gesprochene Informationen auf einem Bahnhof nicht über eine Lautsprecheranlage",
+    "reason": "Concerns people who cannot read the displays of a station and so depend on hearing the same information; the regulation names no group here"
+   },
+   {
+    "code": "A-NOSIGHT",
+    "basis": "context",
+    "words": "Werden gesprochene Informationen auf einem Bahnhof nicht über eine Lautsprecheranlage",
+    "reason": "Concerns people who cannot read the displays of a station and so depend on hearing the same information; the regulation names no group here"
+   }
+  ],
+  "english": "If spoken information in a station is not given over a loudspeaker system (see section 4.2.1.11), operating rules are to be put in place that provide for an alternative information system through which passengers can have the same information spoken to them in the station (e.g. by staff or automatic telephone information services).",
+  "status": "preliminary"
+ },
+ {
+  "id": 4074,
+  "what": "new",
+  "ref": "REF-01192",
+  "clause": "5.3.1.3 (16)",
+  "place": "Anhang, 5.3.1.3 (16), PDF p. 51",
+  "quote": "Der Hublift muss über in sich selbst in Kontrast stehende Markierungen verfügen.",
+  "parameter_or_provision": "contrasting markings on a ramp",
+  "definition": "A ramp or lifting platform carries light and dark marks, so that it is seen whatever the floor beside it.",
+  "value": "in Kontrast stehende Markierungen",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "lift that raises a wheelchair from a platform into a train",
+  "groups": [
+   {
+    "code": "BLIND",
+    "basis": "context",
+    "words": "Der Hublift muss über in sich selbst in Kontrast stehende",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "b210",
+    "basis": "context",
+    "words": "Der Hublift muss über in sich selbst in Kontrast stehende",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "A-NOSIGHT",
+    "basis": "context",
+    "words": "Der Hublift muss über in sich selbst in Kontrast stehende",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   }
+  ],
+  "english": "The lift must have markings that contrast within themselves.",
+  "status": "preliminary"
+ },
+ {
+  "id": 4075,
+  "what": "new",
+  "ref": "REF-01192",
+  "clause": "4.2.1.12 (4), Tabelle 4, Anmerkung 1",
+  "place": "Anhang, 4.2.1.12 (4), Tabelle 4, Anmerkung 1, PDF p. 24",
+  "quote": "Beträgt der Abstand zwischen zwei kleinen Hindernissen weniger als 2,4 m (parallel zur Bahnsteigkante gemessen), so gelten beide Hindernisse als ein großes Hindernis.",
+  "parameter_or_provision": "corridor width",
+  "definition": "Clear width of accessible circulation route",
+  "value": "gelten beide Hindernisse als ein großes Hindernis",
+  "unit": null,
+  "comparator": null,
+  "role": "condition",
+  "harm": 0,
+  "setting": "platform of a railway station; two obstacles, each shorter than 1 m, less than 2.4 m apart along the edge",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "Beträgt der Abstand zwischen zwei kleinen Hindernissen weniger als 2,4",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "Beträgt der Abstand zwischen zwei kleinen Hindernissen weniger als 2,4",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "Beträgt der Abstand zwischen zwei kleinen Hindernissen weniger als 2,4",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   }
+  ],
+  "english": "If the distance between two small obstacles is less than 2.4 m (measured parallel to the platform edge), both obstacles count as one large obstacle.",
+  "status": "preliminary"
+ },
+ {
+  "id": 4076,
+  "what": "new",
+  "ref": "REF-01193",
+  "clause": null,
+  "place": "p. 5",
+  "quote": "Teilhabe am technischen Fortschritt: Wahlfreiheit beim Kauf und verständliche Bedienungsanleitungen",
+  "parameter_or_provision": "cognitive accessibility and easy read",
+  "definition": "Making information and environments usable without high literacy or processing demand",
+  "value": "Wahlfreiheit beim Kauf und verständliche Bedienungsanleitungen",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "household appliances; demand on politicians and manufacturers",
+  "groups": [
+   {
+    "code": "BLIND",
+    "basis": "context",
+    "words": "Teilhabe am technischen Fortschritt: Wahlfreiheit beim Kauf und verständliche Bedienungsanleitungen",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "b210",
+    "basis": "context",
+    "words": "Teilhabe am technischen Fortschritt: Wahlfreiheit beim Kauf und verständliche Bedienungsanleitungen",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "A-NOSIGHT",
+    "basis": "context",
+    "words": "Teilhabe am technischen Fortschritt: Wahlfreiheit beim Kauf und verständliche Bedienungsanleitungen",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "ID",
+    "basis": "context",
+    "words": "Teilhabe am technischen Fortschritt: Wahlfreiheit beim Kauf und verständliche Bedienungsanleitungen",
+    "reason": "The paper names people with cognitive limitations among those shut out (p. 2), which is wider than intellectual disability; instructions that can be understood serve them"
+   },
+   {
+    "code": "b164",
+    "basis": "context",
+    "words": "Teilhabe am technischen Fortschritt: Wahlfreiheit beim Kauf und verständliche Bedienungsanleitungen",
+    "reason": "The paper names people with cognitive limitations among those shut out (p. 2), which is wider than intellectual disability; instructions that can be understood serve them"
+   },
+   {
+    "code": "A-PLAIN",
+    "basis": "context",
+    "words": "Teilhabe am technischen Fortschritt: Wahlfreiheit beim Kauf und verständliche Bedienungsanleitungen",
+    "reason": "The paper names people with cognitive limitations among those shut out (p. 2), which is wider than intellectual disability; instructions that can be understood serve them"
+   }
+  ],
+  "english": "Taking part in technical progress: freedom of choice when buying, and instructions for use that can be understood",
+  "status": "preliminary"
+ },
+ {
+  "id": 4077,
+  "what": "new",
+  "ref": "REF-01193",
+  "clause": null,
+  "place": "p. 5",
+  "quote": "Einbeziehung der Barrierefreiheit als Zielsetzung in den Entwicklungs- und Designprozess und als Kriterium in Warentests",
+  "parameter_or_provision": "universal design",
+  "definition": "Design usable by all people without adaptation",
+  "value": "als Zielsetzung in den Entwicklungs- und Designprozess und als Kriterium in Warentests",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "household appliances; demand on politicians and manufacturers",
+  "groups": [
+   {
+    "code": "BLIND",
+    "basis": "context",
+    "words": "Einbeziehung der Barrierefreiheit als Zielsetzung in den Entwicklungs- und Designprozess",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "b210",
+    "basis": "context",
+    "words": "Einbeziehung der Barrierefreiheit als Zielsetzung in den Entwicklungs- und Designprozess",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "A-NOSIGHT",
+    "basis": "context",
+    "words": "Einbeziehung der Barrierefreiheit als Zielsetzung in den Entwicklungs- und Designprozess",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   }
+  ],
+  "english": "Including accessibility as an aim in the process of development and design and as a criterion in product tests",
+  "status": "preliminary"
+ },
+ {
+  "id": 4078,
+  "what": "new",
+  "ref": "REF-01031",
+  "clause": "20.나.(1)",
+  "place": "별표 1, 20.나.(1), PDF p. 19",
+  "quote": "하여 마련하여야 한다.",
+  "parameter_or_provision": "wheelchair spaces",
+  "definition": "Places in the seating of a hall, cinema or stadium kept for people who stay in their wheelchair.",
+  "value": "마련하여야 한다",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "places for wheelchair users among the spectators; the end of the sentence whose beginning is extraction 3455, by the use of movable or folding seats",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "휠체어사용자를 위한 관람석은 이동식",
+    "reason": "The sentence is about the places for wheelchair users; its subject stands on the page before (GAP-760)"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "휠체어사용자를 위한 관람석은 이동식",
+    "reason": "The sentence is about the places for wheelchair users; its subject stands on the page before (GAP-760)"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "휠체어사용자를 위한 관람석은 이동식",
+    "reason": "The sentence is about the places for wheelchair users; its subject stands on the page before (GAP-760)"
+   }
+  ],
+  "english": "shall be provided.",
+  "status": "preliminary"
+ },
+ {
+  "id": 3674,
+  "what": "changed: comparator = to approx",
+  "ref": "REF-00139",
+  "clause": "5.2.2(g)",
+  "place": "5.2.2(g), PDF p. 63",
+  "quote": "be equipped with two coat hooks mounted on a side wall at two different heights of about 1500 mm and 1100 mm from the floor level. The hooks must not project more than 40 mm from the wall;",
+  "parameter_or_provision": "reach height",
+  "definition": "Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+  "value": "1500",
+  "unit": "mm",
+  "comparator": "approx",
+  "role": "claim",
+  "harm": 0,
+  "setting": "coat hooks in a toilet room for disabled people; upper hook, about",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "be equipped with two coat hooks mounted on a side",
+    "reason": "Typically concerns people who reach, press or open from a wheelchair or with little strength"
+   },
+   {
+    "code": "d445",
+    "basis": "context",
+    "words": "be equipped with two coat hooks mounted on a side",
+    "reason": "Typically concerns people who reach, press or open from a wheelchair or with little strength"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "be equipped with two coat hooks mounted on a side",
+    "reason": "Typically concerns people who reach, press or open from a wheelchair or with little strength"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 3675,
+  "what": "changed: comparator = to approx",
+  "ref": "REF-00139",
+  "clause": "5.2.2(g)",
+  "place": "5.2.2(g), PDF p. 63",
+  "quote": "be equipped with two coat hooks mounted on a side wall at two different heights of about 1500 mm and 1100 mm from the floor level. The hooks must not project more than 40 mm from the wall;",
+  "parameter_or_provision": "reach height",
+  "definition": "Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+  "value": "1100",
+  "unit": "mm",
+  "comparator": "approx",
+  "role": "claim",
+  "harm": 0,
+  "setting": "coat hooks in a toilet room for disabled people; lower hook, about",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "be equipped with two coat hooks mounted on a side",
+    "reason": "Typically concerns people who reach, press or open from a wheelchair or with little strength"
+   },
+   {
+    "code": "d445",
+    "basis": "context",
+    "words": "be equipped with two coat hooks mounted on a side",
+    "reason": "Typically concerns people who reach, press or open from a wheelchair or with little strength"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "be equipped with two coat hooks mounted on a side",
+    "reason": "Typically concerns people who reach, press or open from a wheelchair or with little strength"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 3958,
+  "what": "changed: setting",
+  "ref": "REF-01192",
+  "clause": "4.2.1.12 (4), Tabelle 4",
+  "place": "Anhang, 4.2.1.12 (4), Tabelle 4, PDF p. 24",
+  "quote": "< 1 m (siehe Anm. 1) — kleine Hindernisse 80 cm 1 m bis < 10 m — große Hindernisse 120 cm",
+  "parameter_or_provision": "corridor width",
+  "definition": "Clear width of accessible circulation route",
+  "value": "80",
+  "unit": "cm",
+  "comparator": ">=",
+  "role": "claim",
+  "harm": 0,
+  "setting": "platform of a railway station, between an obstacle and the zone of danger at the edge; obstacle shorter than 1 m; two such obstacles less than 2.4 m apart count as one large one (note 1), for which the distance is 120 cm",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "< 1 m (siehe Anm. 1) — kleine Hindernisse 80",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "< 1 m (siehe Anm. 1) — kleine Hindernisse 80",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "< 1 m (siehe Anm. 1) — kleine Hindernisse 80",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   }
+  ],
+  "english": "< 1 m (see note 1) — small obstacles 80 cm; 1 m to < 10 m — large obstacles 120 cm",
+  "status": "preliminary"
+ },
+ {
+  "id": 3917,
+  "what": "changed: setting",
+  "ref": "REF-01192",
+  "clause": "4.2.1.2.2 (5)",
+  "place": "Anhang, 4.2.1.2.2 (5), PDF p. 20",
+  "quote": "Sind keine Rampen vorhanden, müssen Aufzüge bereitgestellt werden, die mindestens Typ 2 gemäß der in Anlage A Index 1 genannten Spezifikation entsprechen. Aufzüge vom Typ 1 sind nur in Bahnhöfen zulässig, die erneuert oder umgerüstet werden.",
+  "parameter_or_provision": "accessible lift",
+  "definition": "Elevator meeting accessibility standards",
+  "value": "mindestens Typ 2",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "railway station without ramps; type as in EN 81-70:2021+A1:2022 (Appendix A, index 1)",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "Sind keine Rampen vorhanden, müssen Aufzüge bereitgestellt werden, die mindestens",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "d465",
+    "basis": "context",
+    "words": "Sind keine Rampen vorhanden, müssen Aufzüge bereitgestellt werden, die mindestens",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   },
+   {
+    "code": "A-REACH",
+    "basis": "context",
+    "words": "Sind keine Rampen vorhanden, müssen Aufzüge bereitgestellt werden, die mindestens",
+    "reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+   }
+  ],
+  "english": "If there are no ramps, lifts must be provided that correspond at least to type 2 under the specification named in Appendix A, index 1. Lifts of type 1 are permitted only in stations that are renewed or upgraded.",
+  "status": "preliminary"
+ },
+ {
+  "id": 3947,
+  "what": "changed: setting",
+  "ref": "REF-01192",
+  "clause": "4.2.1.10 (7)",
+  "place": "Anhang, 4.2.1.10 (7), PDF p. 23",
+  "quote": "An folgenden Orten sind taktile Zeichen anzubringen: — Toiletten (wenn angemessen Funktionsinformationen und Hilferufinformationen) — Aufzüge gemäß der in Anlage A Index 1 genannten Spezifikation.",
+  "parameter_or_provision": "tactile sign",
+  "definition": "A sign to be read by touch, in raised pictograms, raised letters or braille.",
+  "value": "taktile Zeichen",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "toilets and lifts of a railway station; for lifts as in EN 81-70:2021+A1:2022 (Appendix A, index 1)",
+  "groups": [
+   {
+    "code": "BLIND",
+    "basis": "context",
+    "words": "An folgenden Orten sind taktile Zeichen anzubringen: — Toiletten (wenn",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "b210",
+    "basis": "context",
+    "words": "An folgenden Orten sind taktile Zeichen anzubringen: — Toiletten (wenn",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "A-NOSIGHT",
+    "basis": "context",
+    "words": "An folgenden Orten sind taktile Zeichen anzubringen: — Toiletten (wenn",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   }
+  ],
+  "english": "Tactile signs are to be placed at the following places: — toilets (where appropriate, information on functions and on calling for help) — lifts under the specification named in Appendix A, index 1.",
+  "status": "preliminary"
+ },
+ {
+  "id": 3954,
+  "what": "changed: setting",
+  "ref": "REF-01192",
+  "clause": "4.2.1.11 (1)",
+  "place": "Anhang, 4.2.1.11 (1), PDF p. 24",
+  "quote": "Der STI-PA-Wert gesprochener Informationen muss gemäß der in Anlage A Ziffer 5 genannten Spezifikation mindestens 0,45 betragen.",
+  "parameter_or_provision": "speech intelligibility",
+  "definition": "Proportion of speech content correctly understood by a listener in a given acoustic environment",
+  "value": "STI-PA-Wert gesprochener Informationen muss gemäß der in Anlage A Ziffer 5 genannten Spezifikation mindestens 0,45 betragen",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "spoken announcements of a railway station; measured as in EN 60268-16:2020 (Appendix A, index 5)",
+  "groups": [
+   {
+    "code": "DEAF",
+    "basis": "context",
+    "words": "Der STI-PA-Wert gesprochener Informationen muss gemäß der in Anlage A",
+    "reason": "Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+   },
+   {
+    "code": "b230",
+    "basis": "context",
+    "words": "Der STI-PA-Wert gesprochener Informationen muss gemäß der in Anlage A",
+    "reason": "Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+   },
+   {
+    "code": "A-NOSOUND",
+    "basis": "context",
+    "words": "Der STI-PA-Wert gesprochener Informationen muss gemäß der in Anlage A",
+    "reason": "Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+   }
+  ],
+  "english": "The STI-PA value of spoken information must be at least 0.45 under the specification named in Appendix A, number 5.",
+  "status": "preliminary"
+ },
+ {
+  "id": 3987,
+  "what": "changed: setting",
+  "ref": "REF-01192",
+  "clause": "4.2.1.2.2 (6)",
+  "place": "Anhang, 4.2.1.2.2 (6), PDF p. 20",
+  "quote": "Fahrtreppen und Fahrsteige sind gemäß der in Anlage A Index 2 genannten Spezifikation zu gestalten.",
+  "parameter_or_provision": "moving walkway or escalator",
+  "definition": "A moving walkway or escalator beside an accessible way.",
+  "value": "gemäß der in Anlage A Index 2 genannten Spezifikation",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "escalators and moving walkways of a railway station; as in EN 115-1:2017 (Appendix A, index 2)",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "Fahrtreppen und Fahrsteige sind gemäß der in Anlage A Index",
+    "reason": "Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+   },
+   {
+    "code": "d450",
+    "basis": "context",
+    "words": "Fahrtreppen und Fahrsteige sind gemäß der in Anlage A Index",
+    "reason": "Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+   },
+   {
+    "code": "A-STABLE",
+    "basis": "context",
+    "words": "Fahrtreppen und Fahrsteige sind gemäß der in Anlage A Index",
+    "reason": "Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+   }
+  ],
+  "english": "Escalators and moving walkways are to be designed under the specification named in Appendix A, index 2.",
+  "status": "preliminary"
+ },
+ {
+  "id": 3455,
+  "what": "changed: setting",
+  "ref": "REF-01031",
+  "clause": "20.나.(1)",
+  "place": "별표 1, 20.나.(1), PDF p. 18",
+  "quote": "휠체어사용자를 위한 관람석은 이동식 좌석 또는 접이식 좌석을 사용",
+  "parameter_or_provision": "wheelchair spaces",
+  "definition": "Places in the seating of a hall, cinema or stadium kept for people who stay in their wheelchair.",
+  "value": "이동식 좌석 또는 접이식 좌석을 사용",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "places for wheelchair users among the spectators; the sentence ends on the next page, where its verb of duty is extraction 4078",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "named_in_text",
+    "words": "휠체어사용자",
+    "reason": null
+   },
+   {
+    "code": "d465",
+    "basis": "named_in_text",
+    "words": "휠체어사용자",
+    "reason": null
+   },
+   {
+    "code": "A-REACH",
+    "basis": "named_in_text",
+    "words": "휠체어사용자",
+    "reason": null
+   }
+  ],
+  "english": "The places for wheelchair users, by the use of movable or folding seats",
+  "status": "preliminary"
+ },
+ {
+  "id": 3702,
+  "what": "changed: parameter 139 to 56",
+  "ref": "REF-00139",
+  "clause": "5.5.2",
+  "place": "5.5.2, PDF p. 71",
+  "quote": "be positioned with the lower point of the grab bars no higher than 800 mm from the floor level; (b) extend to a minimum height of 1400 mm from the floor level; (c) have a minimum clear space of 150 mm from internal corners or obstructions such as privacy shields; (d) be mounted 120 mm from the wall surface; and (e) be mounted at the same height with 500 mm to 650 mm spacing between the two grab bars.",
+  "parameter_or_provision": "clear distance between toilet grab rails",
+  "definition": "Clear distance between the two support rails on either side of a toilet or urinal.",
+  "value": "500 to 650",
+  "unit": "mm",
+  "comparator": "between",
+  "role": "claim",
+  "harm": 0,
+  "setting": "upright rails on both sides of a urinal for people who walk with difficulty",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "be positioned with the lower point of the grab bars",
+    "reason": "Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+   },
+   {
+    "code": "d450",
+    "basis": "context",
+    "words": "be positioned with the lower point of the grab bars",
+    "reason": "Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+   },
+   {
+    "code": "A-STABLE",
+    "basis": "context",
+    "words": "be positioned with the lower point of the grab bars",
+    "reason": "Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 3746,
+  "what": "changed: parameter 140 to 87",
+  "ref": "REF-00139",
+  "clause": "5.8.2.2",
+  "place": "5.8.2.2, PDF p. 80",
+  "quote": "comprise of an L-shaped bar or two bars arranged in an L-shaped configuration, and be: (i) at least 750 mm high by 800 mm wide; (ii) mounted between 700 mm and 800 mm from the shower floor; and (iii) mounted not more than 450 mm from the edge of shower seat. (c) have a vertical bar: (i) of at least 750 mm;",
+  "parameter_or_provision": "toilet support rail height above the floor",
+  "definition": "The height above the floor at which the support rails beside a toilet or urinal, or in a shower or bath, are fixed, or of their lower or upper end.",
+  "value": "700 to 800",
+  "unit": "mm",
+  "comparator": "between",
+  "role": "claim",
+  "harm": 0,
+  "setting": "rails in a shower for wheelchair users; L-shaped rail, or two rails set in an L, to the middle of the rail",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "context",
+    "words": "comprise of an L-shaped bar or two bars arranged in",
+    "reason": "Typically concerns people who wash seated, most often wheelchair users"
+   },
+   {
+    "code": "d510",
+    "basis": "context",
+    "words": "comprise of an L-shaped bar or two bars arranged in",
+    "reason": "Typically concerns people who wash seated, most often wheelchair users"
+   },
+   {
+    "code": "A-SELFCARE",
+    "basis": "context",
+    "words": "comprise of an L-shaped bar or two bars arranged in",
+    "reason": "Typically concerns people who wash seated, most often wheelchair users"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 3827,
+  "what": "changed: parameter 138 to 121",
+  "ref": "REF-00139",
+  "clause": "Advisory to 8.5",
+  "place": "Advisory to 8.5, PDF p. 105",
+  "quote": "To inform persons with visual impairment of signs with tactile and Braille information, TGSI, measuring 600 mm wide by 300 mm deep, commencing 300 mm away from the edge of the wall surface, should be provided on the floor.",
+  "parameter_or_provision": "depth of a tactile strip at a crossing or lift",
+  "definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+  "value": "300",
+  "unit": "mm",
+  "comparator": "=",
+  "role": "claim",
+  "harm": 0,
+  "setting": "floor before a sign to be read by touch; recommended, not required",
+  "groups": [
+   {
+    "code": "BLIND",
+    "basis": "named_in_text",
+    "words": "persons with visual impairment",
+    "reason": null
+   },
+   {
+    "code": "b210",
+    "basis": "named_in_text",
+    "words": "persons with visual impairment",
+    "reason": null
+   },
+   {
+    "code": "A-NOSIGHT",
+    "basis": "named_in_text",
+    "words": "persons with visual impairment",
+    "reason": null
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 3496,
+  "what": "changed: parameter 137 to 125",
+  "ref": "REF-00139",
+  "clause": "3.2.3",
+  "place": "3.2.3, PDF p. 24",
+  "quote": "warning TGSI in accordance with clause 9.7 must be provided as shown in Figure 11 and must: (a) extend across the full length of the passenger alighting and boarding point for a depth of 600 mm; (b) be set back 300 mm away from the vehicular way; and (c) be contrasting in colour with the surrounding floor material.",
+  "parameter_or_provision": "distance of a tactile field from a door, lift or machine",
+  "definition": "Distance between a door, lift button, toilet room, ticket machine or like place, or the edge of a road or foot of a kerb ramp, and the tactile field laid on the floor before it.",
+  "value": "300",
+  "unit": "mm",
+  "comparator": "=",
+  "role": "claim",
+  "harm": 0,
+  "setting": "place where people get in and out of cars, level with the road",
+  "groups": [
+   {
+    "code": "BLIND",
+    "basis": "context",
+    "words": "warning TGSI in accordance with clause 9.7 must be provided",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "b210",
+    "basis": "context",
+    "words": "warning TGSI in accordance with clause 9.7 must be provided",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "A-NOSIGHT",
+    "basis": "context",
+    "words": "warning TGSI in accordance with clause 9.7 must be provided",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 3594,
+  "what": "changed: parameter 137 to 125",
+  "ref": "REF-00139",
+  "clause": "4.5.3.3",
+  "place": "4.5.3.3, PDF p. 44",
+  "quote": "Kerb ramps located along pedestrian crossings must be fitted with warning TGSI that: (a) spans the full width of the kerb ramp with a depth of 600 mm, starting 300 mm from the ramp’s lower edge; and (b) provides colour contrast with surrounding surfaces.",
+  "parameter_or_provision": "distance of a tactile field from a door, lift or machine",
+  "definition": "Distance between a door, lift button, toilet room, ticket machine or like place, or the edge of a road or foot of a kerb ramp, and the tactile field laid on the floor before it.",
+  "value": "300",
+  "unit": "mm",
+  "comparator": "=",
+  "role": "claim",
+  "harm": 0,
+  "setting": "kerb ramp at a pedestrian crossing; from the lower edge of the kerb ramp",
+  "groups": [
+   {
+    "code": "BLIND",
+    "basis": "context",
+    "words": "Kerb ramps located along pedestrian crossings must be fitted with",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "b210",
+    "basis": "context",
+    "words": "Kerb ramps located along pedestrian crossings must be fitted with",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   },
+   {
+    "code": "A-NOSIGHT",
+    "basis": "context",
+    "words": "Kerb ramps located along pedestrian crossings must be fitted with",
+    "reason": "Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+   }
+  ],
+  "english": null,
+  "status": "preliminary"
+ },
+ {
+  "id": 3450,
+  "what": "changed: group links",
+  "ref": "REF-01031",
+  "clause": "9.다.(3)",
+  "place": "별표 1, 9.다.(3), PDF p. 7",
+  "quote": "조작설비의 형태는 버튼식으로 하되,",
+  "parameter_or_provision": "operable control",
+  "definition": "A handle, switch, button, card reader or other part by which a person operates a door, window or device.",
+  "value": "버튼식으로 하되",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "controls of a lift; the sentence goes on over the page and asks for braille, which has a row of its own",
+  "groups": [
+   {
+    "code": "BLIND",
+    "basis": "context",
+    "words": "시각장애인 등이 감지할 수",
+    "reason": "The sentence itself asks for it so that people with visual disabilities and others can detect it. Those words stand at the foot of page 7, outside this quote, because the tool refuses a quote that crosses a page (GAP-760)"
+   },
+   {
+    "code": "b210",
+    "basis": "context",
+    "words": "시각장애인 등이 감지할 수",
+    "reason": "The sentence itself asks for it so that people with visual disabilities and others can detect it. Those words stand at the foot of page 7, outside this quote, because the tool refuses a quote that crosses a page (GAP-760)"
+   },
+   {
+    "code": "A-NOSIGHT",
+    "basis": "context",
+    "words": "시각장애인 등이 감지할 수",
+    "reason": "The sentence itself asks for it so that people with visual disabilities and others can detect it. Those words stand at the foot of page 7, outside this quote, because the tool refuses a quote that crosses a page (GAP-760)"
+   }
+  ],
+  "english": "The controls shall be of the button kind,",
+  "status": "preliminary"
+ },
+ {
+  "id": 3451,
+  "what": "changed: group links",
+  "ref": "REF-01031",
+  "clause": "9.다.(3)",
+  "place": "별표 1, 9.다.(3), PDF p. 8",
+  "quote": "층수 등을 점자로 표시하여야 한다.",
+  "parameter_or_provision": "braille on signs and controls",
+  "definition": "Braille beside or under the printed characters of a sign or button.",
+  "value": "층수 등을 점자로 표시하여야 한다",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "controls of a lift, so that people with visual disabilities and others can detect them; the sentence begins on the page before",
+  "groups": [
+   {
+    "code": "BLIND",
+    "basis": "context",
+    "words": "시각장애인 등이 감지할 수",
+    "reason": "The sentence itself asks for it so that people with visual disabilities and others can detect it. Those words stand at the foot of page 7, outside this quote, because the tool refuses a quote that crosses a page (GAP-760)"
+   },
+   {
+    "code": "b210",
+    "basis": "context",
+    "words": "시각장애인 등이 감지할 수",
+    "reason": "The sentence itself asks for it so that people with visual disabilities and others can detect it. Those words stand at the foot of page 7, outside this quote, because the tool refuses a quote that crosses a page (GAP-760)"
+   },
+   {
+    "code": "A-NOSIGHT",
+    "basis": "context",
+    "words": "시각장애인 등이 감지할 수",
+    "reason": "The sentence itself asks for it so that people with visual disabilities and others can detect it. Those words stand at the foot of page 7, outside this quote, because the tool refuses a quote that crosses a page (GAP-760)"
+   }
+  ],
+  "english": "the floor and so on shall be marked in braille.",
+  "status": "preliminary"
+ },
+ {
+  "id": 3452,
+  "what": "changed: group links",
+  "ref": "REF-01031",
+  "clause": "18",
+  "place": "별표 1, 18, PDF p. 18",
+  "quote": "비상경보등을 함께 설치하고,",
+  "parameter_or_provision": "visual fire alarm",
+  "definition": "Strobe/flashing light fire alarm for deaf/HoH users",
+  "value": "비상경보등을 함께 설치하고",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "beside the emergency bell of a building, for people with hearing disabilities; of a flashing kind. The sentence begins on the page before",
+  "groups": [
+   {
+    "code": "DEAF",
+    "basis": "context",
+    "words": "청각장애인을 위하여",
+    "reason": "The sentence itself names people with hearing disabilities, at the foot of page 17, outside this quote, because the tool refuses a quote that crosses a page (GAP-760); extraction 3368 holds that half"
+   },
+   {
+    "code": "b230",
+    "basis": "context",
+    "words": "청각장애인을 위하여",
+    "reason": "The sentence itself names people with hearing disabilities, at the foot of page 17, outside this quote, because the tool refuses a quote that crosses a page (GAP-760); extraction 3368 holds that half"
+   },
+   {
+    "code": "A-NOSOUND",
+    "basis": "context",
+    "words": "청각장애인을 위하여",
+    "reason": "The sentence itself names people with hearing disabilities, at the foot of page 17, outside this quote, because the tool refuses a quote that crosses a page (GAP-760); extraction 3368 holds that half"
+   }
+  ],
+  "english": "emergency alarm lights shall be fitted together with it,",
+  "status": "preliminary"
+ },
+ {
+  "id": 4006,
+  "what": "changed: group links",
+  "ref": "REF-01193",
+  "clause": null,
+  "place": "p. 2",
+  "quote": "Menschen mit dauerhaften oder temporären Einschränkungen (Sehbehinderung, Blindheit, motorische Einschränkungen, neurologische Einschränkungen wie z.B. Beeinträchtigung der Tastfähigkeit, kognitive Einschränkungen)",
+  "parameter_or_provision": "controls that can be felt",
+  "definition": "Knobs, keys and switches of an appliance or fitting that are found, told apart and worked by touch, and that answer when they are used.",
+  "value": "Beeinträchtigung der Tastfähigkeit",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "setting": "people shut out by present household appliances",
+  "groups": [
+   {
+    "code": "BLIND",
+    "basis": "named_in_text",
+    "words": "Sehbehinderung, Blindheit",
+    "reason": null
+   },
+   {
+    "code": "b210",
+    "basis": "named_in_text",
+    "words": "Sehbehinderung, Blindheit",
+    "reason": null
+   },
+   {
+    "code": "A-NOSIGHT",
+    "basis": "named_in_text",
+    "words": "Sehbehinderung, Blindheit",
+    "reason": null
+   },
+   {
+    "code": "LMB",
+    "basis": "named_in_text",
+    "words": "motorische Einschränkungen",
+    "reason": null
+   },
+   {
+    "code": "d440",
+    "basis": "named_in_text",
+    "words": "motorische Einschränkungen",
+    "reason": null
+   },
+   {
+    "code": "A-PRECISION",
+    "basis": "named_in_text",
+    "words": "motorische Einschränkungen",
+    "reason": null
+   },
+   {
+    "code": "b164",
+    "basis": "named_in_text",
+    "words": "kognitive Einschränkungen",
+    "reason": null
+   },
+   {
+    "code": "A-PLAIN",
+    "basis": "named_in_text",
+    "words": "kognitive Einschränkungen",
+    "reason": null
+   },
+   {
+    "code": "ID",
+    "basis": "context",
+    "words": "kognitive Einschränkungen",
+    "reason": "The paper names cognitive limitations, which take in people with intellectual disability and others; it does not name them"
+   }
+  ],
+  "english": "People with permanent or temporary limitations (visual impairment, blindness, motor limitations, neurological limitations such as impairment of the sense of touch, cognitive limitations)",
+  "status": "preliminary"
+ },
+ {
+  "id": 3992,
+  "what": "changed: group links",
+  "ref": "REF-01192",
+  "clause": "4.2.1.10 (11)",
+  "place": "Anhang, 4.2.1.10 (11), PDF p. 23",
+  "quote": "Sind in rollstuhlgerechten Toiletten klappbare Haltestangen vorhanden, so ist ein grafisches Symbol anzubringen, das die Haltestange sowohl in ein- wie auch in ausgeklappter Position zeigt.",
+  "parameter_or_provision": "pictogram signage",
+  "definition": "Simplified graphic symbols for wayfinding",
+  "value": "die Haltestange sowohl in ein- wie auch in ausgeklappter Position",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "setting": "wheelchair-accessible toilet of a railway station with folding rails",
+  "groups": [
+   {
+    "code": "MOB",
+    "basis": "named_in_text",
+    "words": "rollstuhlgerechten",
+    "reason": null
+   },
+   {
+    "code": "d530",
+    "basis": "named_in_text",
+    "words": "rollstuhlgerechten",
+    "reason": null
+   },
+   {
+    "code": "A-SELFCARE",
+    "basis": "named_in_text",
+    "words": "rollstuhlgerechten",
+    "reason": null
+   },
+   {
+    "code": "b164",
+    "basis": "context",
+    "words": "Sind in rollstuhlgerechten Toiletten klappbare Haltestangen vorhanden, so ist ein",
+    "reason": "Concerns people for whom much or changing information at once is hard to take in"
+   },
+   {
+    "code": "A-PLAIN",
+    "basis": "context",
+    "words": "Sind in rollstuhlgerechten Toiletten klappbare Haltestangen vorhanden, so ist ein",
+    "reason": "Concerns people for whom much or changing information at once is hard to take in"
+   }
+  ],
+  "english": "If there are folding support rails in wheelchair-accessible toilets, a graphic symbol is to be fitted that shows the rail in both the folded-in and the folded-out position.",
+  "status": "preliminary"
+ }
+]

@@ -1,0 +1,172 @@
+{
+"close940": {
+"closed": "GAP-940",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 22:46",
+"resolved_by_session": "session_2026-12-24-research-run-12-eu-de",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal. The gaps were filed as distinct from the others.",
+"dry_run": false
+},
+"close942": {
+"closed": "GAP-942",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 22:46",
+"resolved_by_session": "session_2026-12-24-research-run-12-eu-de",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal. A trial call of the quality control; the finding was disposed with the real path.",
+"dry_run": false
+},
+"close943": {
+"closed": "GAP-943",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 22:46",
+"resolved_by_session": "session_2026-12-24-research-run-12-eu-de",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal. The link was withdrawn and written again on the right ground.",
+"dry_run": false
+},
+"close944": {
+"closed": "GAP-944",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 22:46",
+"resolved_by_session": "session_2026-12-24-research-run-12-eu-de",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal. A note was added to the gap instead.",
+"dry_run": false
+},
+"close945": {
+"closed": "GAP-945",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 22:46",
+"resolved_by_session": "session_2026-12-24-research-run-12-eu-de",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal. The English of the row that took its place was reviewed.",
+"dry_run": false
+},
+"close938": {
+"closed": "GAP-938",
+"status": "CLOSED-DUPLICATE",
+"resolved_at": "2026-12-24 22:46",
+"resolved_by_session": "session_2026-12-24-research-run-12-eu-de",
+"resolution_kind": "duplicate",
+"resolution_ref": "GAP-946",
+"dry_run": false
+},
+"close941": {
+"closed": "GAP-941",
+"status": "CLOSED-DUPLICATE",
+"resolved_at": "2026-12-24 22:46",
+"resolved_by_session": "session_2026-12-24-research-run-12-eu-de",
+"resolution_kind": "duplicate",
+"resolution_ref": "GAP-947",
+"dry_run": false
+},
+"close950": {
+"closed": "GAP-950",
+"status": "CLOSED-DUPLICATE",
+"resolved_at": "2026-12-24 22:47",
+"resolved_by_session": "session_2026-12-24-research-run-12-eu-de",
+"resolution_kind": "duplicate",
+"resolution_ref": "GAP-734",
+"dry_run": false
+},
+"d768": {
+"finding_id": 768,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224224735_2026-12-24-research-run-12-eu-de.sql",
+"disposed_by_session": "session_2026-12-24-research-run-12-eu-de",
+"disposed_at": "2026-12-24 22:47"
+},
+"d769": {
+"finding_id": 769,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224224735_2026-12-24-research-run-12-eu-de.sql",
+"disposed_by_session": "session_2026-12-24-research-run-12-eu-de",
+"disposed_at": "2026-12-24 22:47"
+},
+"d770": {
+"finding_id": 770,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224224735_2026-12-24-research-run-12-eu-de.sql",
+"disposed_by_session": "session_2026-12-24-research-run-12-eu-de",
+"disposed_at": "2026-12-24 22:47"
+},
+"d771": {
+"finding_id": 771,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224224735_2026-12-24-research-run-12-eu-de.sql",
+"disposed_by_session": "session_2026-12-24-research-run-12-eu-de",
+"disposed_at": "2026-12-24 22:47"
+},
+"d772": {
+"finding_id": 772,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224224735_2026-12-24-research-run-12-eu-de.sql",
+"disposed_by_session": "session_2026-12-24-research-run-12-eu-de",
+"disposed_at": "2026-12-24 22:47"
+},
+"d774": {
+"finding_id": 774,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224224735_2026-12-24-research-run-12-eu-de.sql",
+"disposed_by_session": "session_2026-12-24-research-run-12-eu-de",
+"disposed_at": "2026-12-24 22:47"
+},
+"d777": {
+"finding_id": 777,
+"disposition": "REJECTED",
+"disposition_ref": "The type and the scope are right, so nothing was moved. The ledger records, as an assumption under the owner's answer to OD-176, that a like document of a disability organisation met later is graded the same way, and .claude/commands/research-run.md step 5 says it as a rule. The scope is national because three national bodies wrote it; international is the scope of world standards, which this is not. The jurisdiction says which country the paper is for, and it is for three. The mark GREY with grey_flag 0 is the same on REF-01022, 01025, 01029 and 01052. The note of the source now says that the grade rests on that assumption and that a university signed too.",
+"disposed_by_session": "session_2026-12-24-research-run-12-eu-de",
+"disposed_at": "2026-12-24 22:47"
+},
+"d779": {
+"finding_id": 779,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224224735_2026-12-24-research-run-12-eu-de.sql",
+"disposed_by_session": "session_2026-12-24-research-run-12-eu-de",
+"disposed_at": "2026-12-24 22:47"
+},
+"d780": {
+"finding_id": 780,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224224735_2026-12-24-research-run-12-eu-de.sql",
+"disposed_by_session": "session_2026-12-24-research-run-12-eu-de",
+"disposed_at": "2026-12-24 22:47"
+},
+"d781": {
+"finding_id": 781,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224224735_2026-12-24-research-run-12-eu-de.sql",
+"disposed_by_session": "session_2026-12-24-research-run-12-eu-de",
+"disposed_at": "2026-12-24 22:47"
+},
+"d782": {
+"finding_id": 782,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224224735_2026-12-24-research-run-12-eu-de.sql",
+"disposed_by_session": "session_2026-12-24-research-run-12-eu-de",
+"disposed_at": "2026-12-24 22:47"
+},
+"d783": {
+"finding_id": 783,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224224735_2026-12-24-research-run-12-eu-de.sql",
+"disposed_by_session": "session_2026-12-24-research-run-12-eu-de",
+"disposed_at": "2026-12-24 22:47"
+},
+"d784": {
+"finding_id": 784,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224224735_2026-12-24-research-run-12-eu-de.sql",
+"disposed_by_session": "session_2026-12-24-research-run-12-eu-de",
+"disposed_at": "2026-12-24 22:47"
+},
+"close": {
+"pass_id": 36,
+"closed_at": "2026-12-24 22:47",
+"findings": 20,
+"unresolved": {},
+"database_only": {}
+}
+}
