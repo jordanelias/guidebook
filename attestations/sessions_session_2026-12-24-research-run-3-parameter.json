@@ -1,0 +1,41 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-24-research-run-3-parameter",
+ "artifact": "sessions/session_2026-12-24-research-run-3-parameter.md",
+ "doctrine_sha": "5a3123a",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-24-research-run-3-parameter.md",
+   "reason": "The record covers one research run on one parameter in German: searches planned before they were fired, three sources read whole and judged, translations reviewed by a second instance, and one independent critic (adversarial pass 24) whose findings are recorded with their dispositions."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The searches were entered in the database after the admissions, though they had run before them. The scratch copy was rebuilt in the true order before the first migration; the ledger holds the times."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Five searches had been fired in the same command as their plan, which the audit cannot read as a search. They were run again alone, and the rows point at the second lists."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Cells that no verb reaches were changed by hand on the scratch copy, one logged line per cell, and reached the database by migration; four directions set by earlier runs were unset this way."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The first migration held platform forces under ramp slope, failures without their harm mark and a conflict the source does not show; they were withdrawn or written again."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Three findings of the critic stand as disputed, and the repairs were not read by a second critic."
+  }
+ ],
+ "bias_direction": "The run favours what a scholarly index and one lead already held could show. Two of three sources are Swiss and one author wrote both; most rows are about station platforms. Wheelchair users are the group nearly every row names, mostly as people pushed by a helper; people who walk with difficulty hardly appear.",
+ "independent_reviewer_counterclaim": "The strongest objection is that the statement of the disabled people's umbrella association is stored as the grey annex of the author who rebuts it. The rows now name its speakers, but the statement is not yet a source of its own.",
+ "verdict": "DEVIATION-LOGGED"
+}

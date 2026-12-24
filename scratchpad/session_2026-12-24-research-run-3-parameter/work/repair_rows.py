@@ -1,0 +1,44 @@
+"""Rows written again after the critic (pass 24), each built from its first form in rows.py, and the statements it found missing. OLD_ID: tag -> (extraction withdrawn, why)."""
+from rows import X as X0, WHO, R1, R2, R3, OLD, Q, N, G, RE, EF, NS, LIT, OWN, BAV, PL, AN
+import json, os
+B = {x[0]: x for x in X0}; ids = json.load(open(os.path.dirname(os.path.abspath(__file__)) + "/row_ids.json"))
+RED = "statement of Inclusion Handicap, the umbrella association of Swiss disabled people's organisations (its words, by Markus Koller, printed in red), 11 May 2016, on a planned station platform sloping 5 % along its whole length"
+BLUE = "words of the Swiss centre for barrier-free building (Fachstelle für Hindernisfreies Bauen, Beni Rüdisüli, printed in blue) added to a statement of Inclusion Handicap, 11 May 2016, on a planned station platform sloping 5 % along its whole length"
+MAP = "streets, stated without a test or source"
+WHO |= {"rfd": ("MOB", "named_in_text", "Der Rollstuhlfahrer", None), "cs": ("MOB", "context", "Hilfestellung durch eine Person des Unternehmens", "The terms of reference set out how a wheelchair user boards from a steep platform")}
+X, OLD_ID = [], {}
+def again(tag, why, par=None, setting=None, **extra):
+    t = list(B[tag]); ex = dict(t[14])
+    if par: t[2] = par
+    if setting: t[9] = setting
+    if tag in EN: t[13] = EN[tag]
+    ex.update(extra); t[14] = ex; t[0] = "2" + tag; X.append(tuple(t)); OLD_ID[tag] = (ids[tag]["extraction_id"], why)
+P = "Critic, pass 24: the same platforms stood under two parameters. A platform is not built as a ramp, so the forces stand under path slope with the rules for it."
+EN = {"force6": "6 %: 84 N in all uphill, 2 ∙ 42 N at the hands; 34 N in all downhill, 2 ∙ 17 N at the hands.", "force12": "12%: 142 N in all uphill, 2 ∙ 71 N at the hands; 92 N in all downhill, 2 ∙ 46 N at the hands.", "force18": "18%: 199 N in all uphill, 2 × 100 N at the hands (100 N at each)."}
+for k in ("force6", "force12", "force18", "push"): again(k, P, 66, B[k][9].replace("; the report treats platforms above 6 % as ramps", ""))
+again("trial", P + " The trial was on a street.", 66)
+W_ = "Critic, pass 24: the setting did not say whose words these are; the picture's colours do."
+for k in ("ihless", "ihzero", "ihgap", "slots", "level"): again(k, W_, setting=B[k][9].replace(B["ihless"][9], BLUE))
+for k in ("niche",): again(k, W_, setting=B[k][9].replace(B["ihless"][9], RED))
+again("ih5", W_, setting=RED + "; the office answers that the standard SIA 500 allows ramps of up to 6 %")
+again("wide2", W_, setting=RED + "; width of the platform")
+again("taper", W_, setting=RED + "; where a level area meets the slope")
+H = "Critic, pass 24: a failure recorded without its harm mark."
+again("ihdrift", W_ + " " + H, setting=RED, harm=1, rel=("insufficient", "the planned platform slope of 5 % at Sattel station", "unnamed", "unnamed"))
+again("ihno", W_ + " " + H, setting=RED + ", with two words of the centre for barrier-free building", role="finding", harm=1, rel=("insufficient", "the planned platform slope of 5 % at Sattel station", "unnamed", "unnamed"))
+for k in ("boshort", "boharm", "bomap"): again(k, H, harm=1, rel=("insufficient", "the slopes of existing streets", "unnamed", "unnamed"))
+again("try21", "Critic, pass 24: about 21 N is a calculated force, corrected from about 50 N; no instrument is named. What was observed is that the testers coped.", setting=AN + "; platform slopes of 2 and 6 % with a cross slope of 2 %; the force is calculated, and that it was no major problem is what the testers observed", root="derived_calculation", para="stated_unmeasured")
+IMG9, IMG10 = LIT | dict(img=9), LIT | dict(img=10)
+X += [
+ ("nbig", R2, 66, N, "5", "%", "=", "Das Längsgefälle von 5% über die ganze Perronlänge stellt insbesondere für Rollstuhlfahrer ein grosses Problem dar.", "Stellungnahme Inclusion Handicap, S. 5/6", RED, "rf", ["d465"], [EF, RE], "The longitudinal slope of 5% over the whole length of the platform is a big problem, especially for wheelchair users.", IMG9 | dict(role="finding", harm=1, rel=("insufficient", "the planned platform slope of 5 % at Sattel station", "unnamed", "unnamed"))),
+ ("nmech", R2, 66, Q, "muss dabei noch die gleichzeitig auftretenden Querkräfte kompensieren", None, None, "Der Rollstuhlfahrer benötigt dabei seine Kraft einerseits bereits zum Überwinden des Spaltes und der Nieveaudifferenz und muss dabei noch die gleichzeitig auftretenden Querkräfte kompensieren.", "Stellungnahme Inclusion Handicap, S. 5/6", RED + "; boarding the train", "rfd", ["d465", "d470"], [EF], "In doing so, the wheelchair user already needs their strength to get over the gap and the height difference, and must at the same time compensate for the lateral forces that arise.", IMG9 | dict(role="finding")),
+ ("nedge", R2, 36, Q, "die Absicherung auf der Perronaussenseite auf der gesamten Länge des Perrons", None, None, "Wichtig ist bei dieser Lösung die Absicherung auf der Perronaussenseite auf der gesamten Länge des Perrons", "Stellungnahme Inclusion Handicap, S. 4/6", RED + "; the platform was to stand on supports; no height is given", "cn", ["d465"], [RE], "With this solution, protection on the outer side of the platform along the whole length of the platform is important", LIT | dict(img=8)),
+ ("nmu", R1, 66, Q, "Gefahr von Gleitbeginn", None, None, "Es muss aber davon ausgegangen werden, dass bei erforderlichen Haftreibungswerten grösser als 0,5 die Gefahr von Gleitbeginn besteht.", "10.5, S. 23", "a wheelchair standing on a slope; by table 6 of the report the friction needed is 0,46 at 15 % and 0,51 at 16 %, calculated for its reference wheelchair, and no attested friction values for wheelchair tyres exist", "cx", ["d465"], [RE], "It must be assumed, however, that where the required static friction values are greater than 0,5 there is a danger of sliding beginning.", OWN | dict(role="finding", dev="manual_attendant")),
+ ("nfwd", R1, 66, N, "12", "%", "<=", "In Perronlängsbereichen ≤ 12 % darf der Rollstuhl abwärts vorwärts bewegt werden, wenn:", "3, S. 7", PL + ": the steepest section on which a helper may take a wheelchair downhill facing forwards, if the user agrees and the handles are fixed to the frame", "w", ["d465"], [RE], "In platform sections of ≤ 12 % along their length, the wheelchair may be moved downhill facing forwards if:", BAV | dict(role="finding", dev="manual_attendant")),
+ ("nback", R1, 66, G, "12 to 18", "%", "between", "Auf Perronlängsbereichen > 12 % ≤ 18 % sind der Rollstuhl immer mit dem Rücken talseitig zu befahren.", "3, S. 6", PL + ": the range in which a wheelchair is always to be moved with its back downhill", "w", ["d465"], [RE], "On platform sections of > 12 % ≤ 18 % along their length, the wheelchair is always to be moved with its back downhill.", BAV | dict(role="finding", dev="manual_attendant")),
+ ("nramp", R1, 49, N, "50", "mm", "<=", "zulässig, wenn diese Rampe der Spaltüberbrückung und der Überwindung einer Höhendifferenz zwischen Perron und Fahrzeug von max. 50 mm dienen.", "1 (Pflichtenheft 2.2), S. 3", "loose ramp between vehicle and platform where the steepest slope of the platform is more than 60 per mille; the greatest height difference it may bridge", "cs", ["d465", "d470"], [RE], "permissible if this ramp serves to bridge the gap and to overcome a height difference between platform and vehicle of max. 50 mm.", BAV),
+ ("nend", R2, 66, Q, "Das Rampenende soll die Längsneigung aufweisen und erst dann auf das Peron führen.", None, None, "Das Rampenende soll die Längsneigung aufweisen und erst dann auf das Peron führen.", "Stellungnahme Inclusion Handicap, S. 6/6", BLUE + "; where the access ramp meets the platform", "cn", ["d465"], [RE], "The end of the ramp should have the longitudinal slope and only then lead onto the platform.", IMG10),
+ ("nmap", R3, 66, Q, "6 bis 10 % 6439 19,6 %", None, None, "6 bis 10 % 6439 19,6 %", "7, Tabelle 2, S. 258", "streets of a hilly German town in 32 857 sections of 10 m, computed from terrain data: number and share of sections with a mean slope of 6 to 10 %; a further 5140 have 10 to 25 % and 235 more than 25 %", "cc", ["d465", "d450"], [RE, EF], "6 to 10 %: 6439, 19,6 %", OWN | dict(role="finding", para="route_metric")),
+ ("nover6", OLD, 66, Q, "ein Hublift oder ein Elektrorollstuhl, ggf. eine assistierende Person", None, None, "Geeignet sind z. B. ein Hublift oder ein Elektrorollstuhl, ggf. eine assistierende Person.", None, "sloped traffic route in a workplace steeper than 6 %, whose use must be made possible by suitable measures", "eo", ["d465"], [RE, EF], "Suitable are, for example, a platform lift or an electric wheelchair, if necessary an assisting person.", BAV | dict(clause=107, status="reviewed")),
+]
+WHO["eo"] = ("MOB", "named_in_text", "Elektrorollstuhl", None)

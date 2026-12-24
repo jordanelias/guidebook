@@ -1,0 +1,353 @@
+{
+"laengsA.obs": {
+"observation_id": 394,
+"created": true,
+"verbatim": "scoped"
+},
+"laengsA.adj": {
+"adjudication_id": 392,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"laengsA.alias": {
+"term_id": "TERM-199",
+"alias": "Längsneigung",
+"language": "de",
+"route": "observation",
+"form_id": 2571,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [
+"TERM-001"
+],
+"seed_matches": [],
+"dry_run": false
+},
+"gefA.obs": {
+"observation_id": 395,
+"created": true,
+"verbatim": "scoped"
+},
+"gefA.adj": {
+"adjudication_id": 393,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"gefA.alias": {
+"term_id": "TERM-199",
+"alias": "Gefälle",
+"language": "de",
+"route": "observation",
+"form_id": 2572,
+"alias_type": "BROADER",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [
+"TERM-001"
+],
+"seed_matches": [],
+"dry_run": false
+},
+"querA.obs": {
+"observation_id": 396,
+"created": true,
+"verbatim": "scoped"
+},
+"querA.adj": {
+"adjudication_id": 394,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"querA.alias": {
+"term_id": "TERM-117",
+"alias": "Quergefälle",
+"language": "de",
+"route": "observation",
+"form_id": 2573,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"fall.obs": {
+"observation_id": 397,
+"created": true,
+"verbatim": "scoped"
+},
+"fall.adj": {
+"adjudication_id": 395,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"rand.obs": {
+"observation_id": 398,
+"created": true,
+"verbatim": "scoped"
+},
+"rand.adj": {
+"adjudication_id": 396,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"rand.alias": {
+"term_id": "TERM-119",
+"alias": "Randaufbordung",
+"language": "de",
+"route": "observation",
+"form_id": 2574,
+"alias_type": "BROADER",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"hoehA.obs": {
+"observation_id": 399,
+"created": true,
+"verbatim": "scoped"
+},
+"hoehA.adj": {
+"adjudication_id": 397,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"hoehA.alias": {
+"term_id": "TERM-172",
+"alias": "Höhendifferenz",
+"language": "de",
+"route": "observation",
+"form_id": 2575,
+"alias_type": "BROADER",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"schub.obs": {
+"observation_id": 400,
+"created": true,
+"verbatim": "scoped"
+},
+"schub.adj": {
+"adjudication_id": 398,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"haft.obs": {
+"observation_id": 401,
+"created": true,
+"verbatim": "scoped"
+},
+"haft.adj": {
+"adjudication_id": 399,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"manoev.obs": {
+"observation_id": 402,
+"created": true,
+"verbatim": "scoped"
+},
+"manoev.adj": {
+"adjudication_id": 400,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"manoev.alias": {
+"term_id": "TERM-168",
+"alias": "Manövrierräume",
+"language": "de",
+"route": "observation",
+"form_id": 2576,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"wait.obs": {
+"observation_id": 403,
+"created": true,
+"verbatim": "scoped"
+},
+"wait.term": {
+"term_id": "TERM-201",
+"canonical_en": "marked waiting and boarding place for wheelchair users on a platform",
+"adjudication_id": 401,
+"from_surface_form": "Warteort",
+"from_ref_id": "REF-01133",
+"form_id": 2577,
+"form": "Warteort",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"wait.decl": {
+"term_id": "TERM-201",
+"canonical_en": "marked waiting and boarding place for wheelchair users on a platform",
+"declined": true,
+"reason": "A marked place is present or absent; its slope is held under path slope.",
+"created_by_session": "session_2026-12-24-research-run-3-parameter",
+"dry_run": false
+},
+"spalt.obs": {
+"observation_id": 404,
+"created": true,
+"verbatim": "scoped"
+},
+"spalt.term": {
+"term_id": "TERM-202",
+"canonical_en": "horizontal gap between platform and vehicle",
+"adjudication_id": 402,
+"from_surface_form": "Spaltbreite",
+"from_ref_id": "REF-01134",
+"form_id": 2578,
+"form": "Spaltbreite",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"spalt.param": {
+"parameter_id": 68,
+"term_id": "TERM-202",
+"canonical_en": "horizontal gap between platform and vehicle",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 402,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.bav.admin.ch/dam/en/sd-web/OxRqw4Vbi5A6/nachtrag-untersuchung-rollstuhlsicherheit-bei-bahnperrons-in-laengsneigung.pdf",
+"quantity_kind_source_page": "2",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01134",
+"quantity_kind_quote": "Spaltbreite maximal (≤) 75 mm",
+"dry_run": false
+},
+"niv.obs": {
+"observation_id": 405,
+"created": true,
+"verbatim": "scoped"
+},
+"niv.adj": {
+"adjudication_id": 403,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"niv.alias": {
+"term_id": "TERM-172",
+"alias": "Niveaudifferenz",
+"language": "de",
+"route": "observation",
+"form_id": 2579,
+"alias_type": "BROADER",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"laengsB.obs": {
+"observation_id": 406,
+"created": true,
+"verbatim": "scoped"
+},
+"laengsB.adj": {
+"adjudication_id": 404,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"laengsB.alias": {
+"term_id": "TERM-199",
+"alias": "Längsgefälle",
+"language": "de",
+"route": "observation",
+"form_id": 2580,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"rampn.obs": {
+"observation_id": 407,
+"created": true,
+"verbatim": "scoped"
+},
+"rampn.adj": {
+"adjudication_id": 405,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"rampn.alias": {
+"term_id": "TERM-001",
+"alias": "Rampenneigungen",
+"language": "de",
+"route": "observation",
+"form_id": 2581,
+"alias_type": "SYNONYM",
+"jurisdiction": "CHE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"nisch.obs": {
+"observation_id": 408,
+"created": true,
+"verbatim": "exempt"
+},
+"nisch.term": {
+"term_id": "TERM-203",
+"canonical_en": "recess along a platform",
+"adjudication_id": 406,
+"from_surface_form": "Nischen",
+"from_ref_id": "REF-01134",
+"form_id": 2582,
+"form": "Nischen",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"nisch.decl": {
+"term_id": "TERM-203",
+"canonical_en": "recess along a platform",
+"declined": true,
+"reason": "A recess is present or absent; the statement says what its presence does to orientation.",
+"created_by_session": "session_2026-12-24-research-run-3-parameter",
+"dry_run": false
+},
+"steig.obs": {
+"observation_id": 409,
+"created": true,
+"verbatim": "scoped"
+},
+"steig.adj": {
+"adjudication_id": 407,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"steig.alias": {
+"term_id": "TERM-199",
+"alias": "Steigungen",
+"language": "de",
+"route": "observation",
+"form_id": 2583,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+}

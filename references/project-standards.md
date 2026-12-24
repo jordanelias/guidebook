@@ -10436,3 +10436,51 @@ Readings, each the recorder's and unratified:
 CONDITION: any session starting, ordering or scheduling a research run.
 ACTION: Three runs started by hand, then daily; cover once before deepening.
 DATE: 2026-12-23 — owner instruction (typed words, quoted above).
+
+## Owner instruction 2026-12-23 (fourth) — do the fixes and merges in order, then spawn the next sessions
+
+Given in session `session_2026-12-23-research-routine-plan` (https://claude.ai/code/session_01Ub36iPZwcXHwLF5MxvSCQS), after research run 1 (pull request #283) finished. Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> "Execute the required fixes and merge steps across the sessions in order in methodical and careful fashion then spawn new sessions accordingly"
+
+Readings, each the recorder's and unratified:
+- [ASSUMPTION: this session may merge the pull requests of this sequence after checking them: #282, #283, the repair pull requests and those of research runs 2 and 3. It does not reach the daily scheduled runs.]
+- [ASSUMPTION: "required fixes" are the plan's steps 1 and 2 (register; failing checks, economics rule, priority groups) and the faults run 1 met that would recur. Steps 3 and 4 come before the daily schedule.]
+
+CONDITION: the session carrying out this sequence.
+ACTION: Repair, merge, then start the next research session; one database-changing session at a time.
+DATE: 2026-12-23 — owner instruction (typed words, quoted above).
+
+## Registration 2026-12-24 — OD-172 and OD-173: two questions the trial research runs leave to the owner
+
+Recorded by the session that merged the trial runs (`session_2026-12-23-research-routine-plan`). **Not the owner's words.**
+
+- **OD-172: is a commissioned report that nothing outside its authors has reviewed "grey" literature, or ordinary research?** Raised by run 2 (`sessions/session_2026-12-23-research-run-2-topics-de.md`): REF-01126 is filed as research and REF-01127, published in a like way, as grey; run 3 adds REF-01133. It turns on glossary section 7 item 15. A value from a grey source shows the warning triangle, and a cell whose sources are all grey is not rendered ("grey only answers means that the specification isn't rendered", 2026-12-15). Recorder's recommendation: grey.
+
+OD-172 STATUS: REFERRED BACK TO THE OWNER
+
+- **OD-173: what pace for covering everything once?** `python3 scripts/db.py next-run` prints what is left. At its run size (one jurisdiction or two topics) a daily schedule takes nearly two years; the jurisdiction items alternate with topic items and are done within about two months. Choices: keep one run a day; run more often, which needs each pull request merged before the next run starts; or cover fewer topics or languages in the first pass. Until answered, the size stands. Recorder's recommendation: one a day for two weeks, then decide on measured run times.
+
+OD-173 STATUS: REFERRED BACK TO THE OWNER
+
+## Owner answers 2026-12-24 — research runs once an hour; an unreviewed commissioned report is grey unless from a disability institute (OD-173, OD-172)
+
+Given in session `session_2026-12-23-research-routine-plan` (https://claude.ai/code/session_01Ub36iPZwcXHwLF5MxvSCQS), in answer to the two questions of "Registration 2026-12-24". Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> "173: once an hour."
+> "172: grey unless it's a disability institute"
+
+Readings, each the recorder's and unratified:
+- [ASSUMPTION: OD-173 sets the schedule to one run an hour. It does not say who merges each run's pull request (asked as OD-174).]
+- [ASSUMPTION: OD-172 answers the question asked: a commissioned report that nothing outside its authors reviewed is grey, unless its publisher is a body whose own subject is disability (a disability research institute, or a disabled people's organisation). It reaches sources already held as well as new ones.]
+
+OD-172 STATUS: ANSWERED BY THE OWNER
+OD-173 STATUS: ANSWERED BY THE OWNER
+
+CONDITION: any session grading a commissioned or unreviewed report, or scheduling research runs.
+ACTION: Grade such a report `grey` unless a disability institute published it, and regrade those held; schedule runs hourly.
+DATE: 2026-12-24 — owner answers (typed words, quoted above).
+
+- **OD-174: who merges each hourly run's pull request?** A run stops while an earlier one is unmerged, so hourly runs advance only as fast as merging. Choices: the run merges its own pull request once the tests pass and its critic's findings are repaired; or the owner merges each. Recorder's recommendation: the run merges its own.
+
+OD-174 STATUS: REFERRED BACK TO THE OWNER

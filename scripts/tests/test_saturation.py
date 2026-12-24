@@ -654,6 +654,121 @@ record("F01", "a query holding two forms of one term, logged with one --form-id,
        got == sorted([f_one, f_two]) and f_out not in got and f_other not in got
        and str(f_two) in err.getvalue() and str(f_out) not in err.getvalue(), (got, err.getvalue()[-300:]))
 
+# Q: db.py next-run, what a daily run does next. Without these a run can be told that a country or a topic was covered when
+# it was not (an earlier parameter search naming the country, a refused search, another language), and the book's silence
+# there would read as nothing found; or be sent to economics, or back to work already done.
+import yaml                                                                 # noqa: E402
+CONTRACT = yaml.safe_load((REPO / "governance" / "research-contract.yaml").read_text(encoding="utf-8"))
+COV = CONTRACT["coverage"]
+TOPIC_STRATA = [*next(r for r in CONTRACT["rules"] if r["id"] == "R1")["strata_order"], *COV["topic_also_strata"]]
+JSLUG = COV["jurisdiction_slug"]
+
+
+def ran(slug, stratum, language, jur, session, **kw):
+    db.log_search(slug, language, f"fixture {slug} {stratum}", "web", "scoping", session, jurisdiction=jur,
+                  target_evidence_type=stratum, prior_expectation="fixture",
+                  results_found=0 if "deferred_reason" in kw else 1, **kw)
+
+
+def owed():
+    """How many jurisdiction items are still owed."""
+    return int(db.next_run()["left"]["jurisdictions"].split()[0])
+
+
+conn = raw()
+for tbl in ("search_execution_forms", "search_execution_artefacts", "search_admissions", "search_candidates",
+            "search_executions"):
+    conn.execute(f"DELETE FROM {tbl}")                                      # foreign keys are off on this connection
+conn.commit()
+q0 = db.next_run()
+j0 = q0["items"][0]
+J, L = j0["jurisdiction"], j0["language"]
+ALL_OWED = owed()
+record("Q01", "with nothing searched the queue starts with a jurisdiction of the owner's first group, in a primary language",
+       q0["kind"] == "jurisdiction" and j0["group"] == dbcore.schema_choices("base_jurisdictions", "research_priority")[0]
+       and raw().execute("SELECT role FROM v_research_scope WHERE jurisdiction = ? AND language = ?", (J, L)).fetchone()[0]
+       == "PRIMARY", q0)
+for st in ("co1", "co2", "code"):
+    ran(SLUG, st, L, J, "session_2026-01-01-elsewhere")
+record("Q02", "searches that name the country but never sought its instruments under the jurisdiction slug do not cover it",
+       owed() == ALL_OWED)
+other = next(x for x in ("EN", "DE", "FR") if x != L)
+ran("mobility-built-environment", "co1", L, J, "session_2026-01-02-jur")
+ran(JSLUG, "code", L, J, "session_2026-01-02-jur")
+owed_strata = next(i for i in db.next_run()["items"] if (i["jurisdiction"], i["language"]) == (J, L))["strata_owed"]
+ran("mobility-built-environment", "co2", L, J, "session_2026-01-02-jur", deferred_reason="the engine refused")
+ran("mobility-built-environment", "co2", other, J, "session_2026-01-02-jur")
+record("Q03", "a refused search, and one in another language, leave the jurisdiction owed", owed() == ALL_OWED)
+ran("mobility-built-environment", "co2", L, J, "session_2026-01-03-resumed")
+record("Q03b", "a jurisdiction begun in one session is finished by another that runs only what was still owed",
+       owed_strata == ["co2"] and owed() == ALL_OWED - 1, owed_strata)
+q1 = db.next_run()
+record("Q04", "once its three kinds of search have run the jurisdiction is done and topics in its language are next",
+       owed() == ALL_OWED - 1 and q1["kind"] == "topics" and {i["language"] for i in q1["items"]} == {L}
+       and len(q1["items"]) == COV["run_size"]["topics"], q1)
+T = q1["items"][0]["slug"]
+for st in TOPIC_STRATA[:-1]:
+    ran(T, st, L, None, "session_2026-01-03-topic")
+q2 = db.next_run()
+record("Q05", "a topic with one kind of search missing is still next, naming what it owes",
+       q2["kind"] == "topics" and q2["items"][0]["slug"] == T and q2["items"][0]["strata_owed"] == TOPIC_STRATA[-1:], q2)
+ran(T, TOPIC_STRATA[-1], L, None, "session_2026-01-03-topic")
+q3 = db.next_run()
+record("Q06", "when the topic is done the next run takes another jurisdiction, and the topic is not offered again",
+       q3["kind"] == "jurisdiction" and (q3["items"][0]["jurisdiction"], q3["items"][0]["language"]) != (J, L)
+       and int(q3["left"]["topics"].split()[0]) == int(q0["left"]["topics"].split()[0]) - 1, q3)
+
+# An item no engine will serve must not hold the queue: it gives way, is tried again, and is given up in the open.
+stuck = q3["items"][0]
+name = lambda i: (i["jurisdiction"], i["language"])                                                     # noqa: E731
+for n in range(1, COV["max_tries"] + 1):
+    for st in ("co1", "co2", "code"):
+        ran(JSLUG, st, stuck["language"], stuck["jurisdiction"], f"session_2026-01-1{n}-stuck", deferred_reason="refused")
+    q4 = db.next_run()
+    if n == 1:
+        record("Q06b", "after one failed run on a jurisdiction the queue takes topics in its language, not the same item again",
+               q4["kind"] == "topics" and q4["items"][0]["language"] == stuck["language"] and not q4["given_up"], q4)
+record("Q06c", "after the last allowed try the item is listed as given up and is still counted as owed",
+       [name(i) for i in q4["given_up"]] == [name(stuck)] and owed() == ALL_OWED - 1, q4["given_up"])
+
+# The end of the coverage stage, on one language and jurisdiction and the topics of one directory.
+conn = raw()
+conn.execute("DELETE FROM lang_jur_map WHERE NOT (language = ? AND jurisdiction = ?)", (L, J))
+conn.commit()
+keep = raw().execute("SELECT topic_directory FROM slugs WHERE slug = ?", (T,)).fetchone()[0]
+left = {r[0] for r in raw().execute("SELECT slug FROM slugs WHERE status <> 'MERGED' AND topic_directory = ? AND slug <> ?",
+                                    (keep, T))} - set(COV["excluded_slugs"])
+small = {**CONTRACT, "coverage": {**COV, "excluded_directories": [
+    r[0] for r in raw().execute("SELECT DISTINCT topic_directory FROM slugs WHERE topic_directory <> ?", (keep,))]}}
+seen = set()
+while (q := db.next_run(small))["kind"] == "topics" and len(seen) <= len(left):
+    seen |= {i["slug"] for i in q["items"]}
+    for i in q["items"]:
+        for st in i["strata_owed"]:
+            ran(i["slug"], st, L, None, "session_2026-01-04-topics")
+record("Q07", "every topic is offered exactly until it is done, and only then does the queue turn to a parameter unit",
+       seen == left and q["kind"] == "parameter" and q["items"] and "term_id" in q["items"][0], (len(seen), len(left), q))
+offered = {i["slug"] for i in db.next_run({**CONTRACT, "coverage": {**COV, "run_size": {
+    **COV["run_size"], "topics": 10 ** 6}}})["items"]}
+econ = {r[0] for r in raw().execute("SELECT slug FROM slugs WHERE topic_directory = 'economics'")} | set(COV["excluded_slugs"])
+record("Q08", "no economics topic is ever offered", offered and econ and not offered & econ, sorted(offered & econ))
+
+every = {**CONTRACT, "coverage": {**COV, "run_size": {**COV["run_size"], "backlog_sources": 10 ** 6}}}
+back = lambda: {(b["ref_id"], b["why"]) for b in db.next_run(every)["clear_first"]}                      # noqa: E731
+skim = next((b for b in sorted(back()) if b[1] == "figures only skimmed"), None)
+if skim is None:
+    print("  [-] Q09: SKIPPED-NO-FIXTURE: no live figure is only skimmed")
+else:
+    conn = raw()
+    x = conn.execute("SELECT extraction_id FROM source_value_extractions WHERE ref_id = ? AND retired_at IS NULL",
+                     (skim[0],)).fetchone()[0]
+    conn.execute("INSERT INTO extraction_follow_ups (extraction_id, reason, warrant, raised_at, raised_by_session) VALUES "
+                 "(?, 'read-outside-admitting-purpose', 'fixture', '2026-01-01 00:00', ?)", (x, S))
+    conn.execute("UPDATE evidence_sources SET processing_blocked_reason = 'no-full-text' WHERE ref_id = ?", (skim[0],))
+    conn.commit()
+    record("Q09", "a source whose text cannot be had owes no reading, but its open follow-up is still listed",
+           skim not in back() and (skim[0], "open follow-ups") in back())
+
 shutil.rmtree(TMP, ignore_errors=True)
 print(f"EXAMINED: {len(results)}")
 print(f"{sum(results)}/{len(results)} passed")

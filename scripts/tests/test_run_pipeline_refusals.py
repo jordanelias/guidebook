@@ -362,7 +362,8 @@ def lens_of(text):
 
 def _live_full():
     """The newest full-scope catalogue reading whose derived text carries a quotable figure, for a
-    source that holds an extraction on an active, direction-less parameter; None when none does."""
+    source that holds an extraction on an active, direction-less parameter and no page render (a held page picture
+    makes --verbatim-exempt legitimate, so X01 could not refuse it); None when none does."""
     for s in q("SELECT s.ref_id, s.catalogue_version FROM source_scans s JOIN evidence_sources e "
                "USING (ref_id) WHERE s.text_scope='full' AND s.mode='catalogue' "
                "ORDER BY (e.tier < 4) DESC, s.scan_id DESC"):
@@ -370,7 +371,7 @@ def _live_full():
                  "parameter_id<=? AND accessibility_direction IS NULL AND parameter_id IN "
                  "(SELECT parameter_id FROM source_value_extractions WHERE ref_id=?) LIMIT 1",
                  s["catalogue_version"], s["ref_id"])
-        if not pids:
+        if not pids or retrieval_log.page_render_artefacts(s["ref_id"]):
             continue
         for h in retrieval_log.artefacts_for_source(s["ref_id"]):
             if h["derived"] and h["exists"]:
@@ -575,6 +576,10 @@ else:
                 dry_run=True)
     record("V05", "amend-extraction refuses verified with no full-scope covering reading",
            r and "full" in r, r)
+    hand("UPDATE source_value_extractions SET extraction_method='skim' WHERE extraction_id=?", ab_row)
+    r = refusal(db.amend_extraction, ab_row, "extraction_method", "full-read", "probe", session=S, dry_run=True)
+    record("V05b", "amend-extraction refuses to call a skimmed figure read when only an abstract was (skimmed values are "
+           "not publishable)", r and "only skimmed" in r, r)
 full_row = scalar("SELECT extraction_id FROM source_value_extractions WHERE ref_id=? AND "
                   "parameter_id<=? AND extraction_status<>'verified' AND retired_at IS NULL LIMIT 1", FULL_REF, FULL_CV)
 if full_row is None:
@@ -584,6 +589,13 @@ else:
                   session=S, dry_run=True)
     record("V06", "amend-extraction accepts verified over a full-scope covering reading",
            res is not None, err)
+any_row = scalar("SELECT extraction_id FROM source_value_extractions WHERE ref_id=? AND parameter_id<=? AND "
+                 "retired_at IS NULL LIMIT 1", FULL_REF, FULL_CV)
+held = scalar("SELECT extraction_method FROM source_value_extractions WHERE extraction_id=?", any_row)
+hand("UPDATE source_value_extractions SET extraction_method='skim' WHERE extraction_id=?", any_row)
+res, err = ok(db.amend_extraction, any_row, "extraction_method", "full-read", "probe", session=S, dry_run=True)
+record("V06b", "amend-extraction calls a skimmed figure read once a full reading covers it", res is not None, err)
+hand("UPDATE source_value_extractions SET extraction_method=? WHERE extraction_id=?", held, any_row)
 
 print("Section A3: --verbatim-exempt only where no decodable body is held")
 r = refusal(db.insert_extraction, extraction(FULL_REF, P_FULL, claim_text="fabricated clause",

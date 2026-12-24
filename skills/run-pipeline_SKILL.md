@@ -120,6 +120,8 @@ The catalogue every source is read against: `base_parameters` + `terms`/`term_al
 - Coverage is slug × bucket member, bounded by Scope above. In-language terms come from `term_aliases` and the source's
   own words (R11); never from memory or back-translation. Co-1 / T2 / Co-2 first (R1). Skills: `multilingual-research`,
   `functional-deficit-researcher`.
+- **What a scheduled run takes next: `db.py next-run`** (read-only; `/research-run`): every jurisdiction and every topic in every language once, before any
+  unit below.
 - **What to search next: `db.py worklist [--parameter N] [--limit K]`** (read-only). A unit is an active parameter's
   term × an in-scope `v_research_scope` row; its state is derived by the function unit_state in `scripts/db.py`, never stored: no_vocabulary
   (no attested form of the term for the unit), unsearched, open, saturated, stopped_at_cap. Which searches belong to a
@@ -155,8 +157,9 @@ The catalogue every source is read against: `base_parameters` + `terms`/`term_al
   is counted apart (searches_outside_scope), never refused (R8). `--result-artefact retrieval-log/<session>/<file>`
   (repeatable) links a persisted payload whose URL carries the query's host and identifying value; the path is the
   manifest's own pointer shape, resolved against the repository's `retrieval-log/` whatever `GUIDEBOOK_RETRIEVAL_LOG`
-  says. A WebSearch or a search connector (PubMed, Consensus, Scholar Gateway) has no payload, and
-  `scripts/audit/search_log_completeness.py --session <STEM>` reads the harness ledger for those. Keep empties. R14's class (query-shape / wrong index / genuine absence) is a column,
+  says. A WebSearch's result list is saved by the harness hook, and its line in `scratchpad/<STEM>/commands.jsonl` names the file
+  (result_artefact; the logged query must be the one fired). A search connector (PubMed, Consensus, Scholar Gateway) has no payload, and
+  `scripts/audit/search_log_completeness.py --session <STEM>` reads the harness ledger for it. Keep empties. R14's class (query-shape / wrong index / genuine absence) is a column,
   REQUIRED by `log-search` when `--results-found` is 0 (a request that returned no result list was not run: log it with
   `--deferred-reason` instead, T-080): `--absence-class`, where `genuine_absence` needs an attested fired form (both verbs refuse it otherwise) (or, for a row already written, `amend-search --exec-id N --append-note … --set-absence-class`; `--append-note` is
   required on every `amend-search`, the class is write-once, and only a search that found nothing takes it). A row

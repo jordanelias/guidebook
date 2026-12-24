@@ -1,0 +1,10 @@
+"""The three admissions. Resumable: source_ids.json."""
+from lib import *
+r = Run("source_ids")
+C = ["--url-accessed", "2026-12-24", "--verification-status", "VERIFIED", "--verification-method", "direct-render", "--lang-detected", "DE", "--lang-detection-method", "native_title_verified", "--slug", "stair-ramp-threshold-biomechanics-accessibility"]
+BAV = ["--jurisdiction", "CHE", "--institution", "Bundesamt für Verkehr (BAV)", "--publisher", "Bundesamt für Verkehr (BAV)", "--metadata-quality", "GREY", "--source-type", "report"]
+U = "https://www.bav.admin.ch/dam/en/sd-web/"
+r("A", "add-source", *C, *BAV, "--evidence-type", "clinical", "--scope", "lower_control", "--year", 2022, "--title", "Untersuchungsbericht zur Sicherheit Rollstuhlzugang bei Bahnperrons mit Längsneigungen", "--author", "Scheidegger|Anton", "--author", "Muser|Markus", "--pages", 42, "--url", U + "60Ul4p899fkg/rollstuhlsicherheit_bahnperrons_laengsneigung.pdf")
+r("B", "add-source", *C, *BAV, "--evidence-type", "grey", "--grey-flag", 1, "--grey-reason", "Commentary by the author of a commissioned report, with an office memorandum of a trial and a statement of a disabled people's umbrella organisation annexed; not peer-reviewed", "--year", 2023, "--title", "Untersuchungsbericht zur Sicherheit Rollstuhlzugang bei Bahnperrons mit Längsneigungen > 6% bis ≤18% Nachtrag", "--author", "Scheidegger|Anton", "--pages", 11, "--url", U + "OxRqw4Vbi5A6/nachtrag-untersuchung-rollstuhlsicherheit-bei-bahnperrons-in-laengsneigung.pdf")
+r("C", "add-source", *C, "--source-type", "conference_paper", "--evidence-type", "clinical", "--scope", "lower_control", "--year", 2017, "--jurisdiction", "DEU", "--title", "Identifizierung von Steigungen als Barrieren für mobilitätseingeschränkte Personen", "--author", "Kelm|Thorsten", "--author", "Beyel|Sven", "--author", "Müller|Christian", "--author", "Klein|Ulrike", "--institution", "Hochschule Bochum, Fachbereich Geodäsie", "--book-title", "REAL CORP 2017 Proceedings/Tagungsband", "--pages", "251-259", "--metadata-quality", "AUTHOR-TITLE-ONLY", "--url", "https://repository.corp.at/397/1/CORP2017_82.pdf")
+r.end()

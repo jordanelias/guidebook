@@ -19,6 +19,7 @@ Branches covered here, each against a synthetic in-memory DB:
 Run: python3 scripts/tests/test_assess_cell_pilot.py   (exit 1 on any failure)
 """
 import os
+import re
 import sqlite3
 import sys
 
@@ -2095,15 +2096,20 @@ def main():
     else:
         _bad, _reached, _open = [], 0, []
         for pid, code in _pairs:
-            # A cell refused on an owner question (T-117) is examined too: the refusal must name the questions the
-            # ledger says block it (OD-92, OD-99 and OD-100 Meanwhile), and the links it graded are checked as any other.
+            # A cell refused on an owner question (T-117) is examined too, and the links it graded are checked as any
+            # other. Which questions block it is read off the database, not assumed: a source the refusal names that is
+            # not VERIFIED brings OD-99 and OD-100, and a refusal over VERIFIED sources alone can only be OD-92.
             try:
                 d = determine(_live, pid, _mob(code), "syn-slug", "t019-live")
                 _links = d["links"]
             except OpenQuestion as _q:
                 _open.append((pid, code))
-                if not all(q in str(_q) for q in ("OD-92", "OD-99", "OD-100")):
-                    _bad.append((pid, code, "refusal does not name OD-92, OD-99 and OD-100"))
+                _named = {q for q in ("OD-92", "OD-99", "OD-100") if re.search(rf"\b{q}\b", str(_q))}
+                _std = [_live.execute("SELECT verification_status FROM evidence_sources WHERE ref_id = ?", (r,)).fetchone()[0]
+                        for r in sorted(set(re.findall(r"REF-\d+", str(_q))))]
+                _want = {"OD-99", "OD-100"} if any(s != "VERIFIED" for s in _std) else {"OD-92"}
+                if not _std or _named - {"OD-92"} != _want - {"OD-92"} or not _want <= _named:
+                    _bad.append((pid, code, f"refusal names {sorted(_named)}, its sources' standing calls for {sorted(_want)}"))
                 _links = _q.links
             inl = {l["extraction_id"] for l in _links if l["in_lens"]}
             _reached += len(inl)
@@ -2115,7 +2121,7 @@ def main():
                 _bad.append((pid, code))
         expect("T019-13 (AT-50): for every (parameter, identity code) the live links name, the figures "
                f"a cell reaches are exactly those carrying its code ({len(_pairs)} cells, {_reached} "
-               f"figures reached; {len(_open)} of them refused naming OD-92, OD-99 and OD-100, links checked: {_open}), "
+               f"figures reached; {len(_open)} of them refused naming the owner questions their sources' standing raises, links checked: {_open}), "
                "none is empty, and every other figure of the parameter is linked "
                "`excluded` with the lens reason", not _bad and _reached > 0, str(_bad))
 

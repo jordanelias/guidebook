@@ -1090,7 +1090,10 @@ def _link_result_artefacts(conn, exec_id, artefacts, *, mined_ref_id, query_text
             if mined_ref_id:
                 retrieval_log.check_artefact_link(artefact, mined_ref_id=mined_ref_id)
             else:
-                retrieval_log.check_artefact_link(artefact, query_text=query_text)
+                held = retrieval_log.check_artefact_link(artefact, query_text=query_text).get("results")
+                found = conn.execute("SELECT results_found FROM search_executions WHERE exec_id = ?", (exec_id,)).fetchone()[0]
+                if held is not None and held != found:
+                    raise ValueError(f"the web search's saved list holds {held} result(s), and the row says {found} found.")
         except ValueError as e:
             raise Refusal(f"--result-artefact {artefact}: {e}")
         conn.execute(
@@ -2019,6 +2022,143 @@ def worklist(parameter_id: int = None, limit: int = None, config: dict = None) -
         # keeps the parameter not exhausted, and a saturated unit is a stopping state, never a finding.
         out["exhausted"] = bool(units) and all(u["state"] == "saturated" for u in units)
     return out
+
+
+def _backlog(conn) -> list:
+    """What a run clears before it searches, one row per source and reason, oldest reason first: a verified source nothing
+    was judged from (never read whole, no live figure), phrases no one has adjudicated, figures only skimmed, open
+    follow-ups. A source v_scan_ledger reads BLOCKED (its text cannot be had) owes no reading, so none can hold up the
+    list; its phrases and follow-ups still wait."""
+    return [dict(r) for r in conn.execute("""
+        WITH owed AS (
+            SELECT 1 AS n, e.ref_id, 'awaiting judgment' AS why, 1 AS rows, NULL AS ids FROM evidence_sources e
+             WHERE e.verification_status = 'VERIFIED'
+               AND NOT EXISTS (SELECT 1 FROM source_value_extractions x WHERE x.ref_id = e.ref_id AND x.retired_at IS NULL)
+               AND NOT EXISTS (SELECT 1 FROM source_scans s WHERE s.ref_id = e.ref_id AND s.mode = 'catalogue'
+                               AND s.text_scope = 'full')
+            UNION ALL
+            SELECT 2, o.ref_id, 'phrases not adjudicated', count(*), group_concat(o.observation_id) FROM observed_terms o
+             WHERE NOT EXISTS (SELECT 1 FROM term_adjudications a WHERE a.observation_id = o.observation_id) GROUP BY 2
+            UNION ALL
+            SELECT 3, x.ref_id, 'open follow-ups', count(*), group_concat(f.follow_up_id) FROM extraction_follow_ups f
+              JOIN source_value_extractions x USING (extraction_id)
+             WHERE f.resolved_at IS NULL AND x.retired_at IS NULL GROUP BY 2
+            UNION ALL
+            SELECT 4, x.ref_id, 'figures only skimmed', count(*), group_concat(x.extraction_id)
+              FROM source_value_extractions x WHERE x.extraction_method = 'skim' AND x.retired_at IS NULL GROUP BY 2)
+        SELECT o.ref_id, o.why, o.rows, o.ids FROM owed o JOIN evidence_sources e USING (ref_id)
+         WHERE e.superseded_by_ref_id IS NULL
+           AND (o.n IN (2, 3) OR o.ref_id NOT IN (SELECT ref_id FROM v_scan_ledger WHERE status = 'BLOCKED'))
+         ORDER BY o.n, o.rows DESC, o.ref_id""")]
+
+
+def next_run(contract: dict = None) -> dict:
+    """What one research run does next (PLAN.md 2026-12-23 §2.1): the backlog it clears first, then one kind of work.
+    Read-only, and every part is derived from the search log, so a run counts as soon as its searches are logged.
+
+    Cover once first: a jurisdiction in one of its primary languages, then topics in that language, in turn, until every
+    one has been done once; a parameter unit (`worklist`) only after that. A search counts when it ran (_SEARCH_RAN) and
+    was planned. A jurisdiction's searches count from the session that first searched its instruments under the configured
+    slug, and from any later one: an earlier search for one parameter that named the country did not cover the country.
+
+    Nothing holds the queue up: an item whose every owed kind of search was logged and failed (deferred, or classed as a
+    failed query) goes behind the untried ones and counts as a turn taken; after `max_tries` sessions have failed on it, it
+    is offered no more and is listed under `given_up`.
+
+    Order, delegated: jurisdictions by the owner's group, then the language with the fewest topics done (no language leads,
+    T11), then code; topics by sources held, then open gaps naming them, then slug."""
+    import yaml                                                       # noqa: E402 (as research_config)
+    if contract is None:
+        contract = yaml.safe_load((dbcore.REPO_ROOT / "governance" / "research-contract.yaml").read_text(encoding="utf-8"))
+    cfg = contract["coverage"]
+    size = cfg["run_size"]
+    topic_need = [[x] for x in [*next(r for r in contract["rules"] if r["id"] == "R1")["strata_order"],
+                                *cfg["topic_also_strata"]]]
+
+    def item(need, searches):
+        """What an item still owes, how often every owed kind has failed, and the search that ended its last turn."""
+        ran_at = [[e for e, _, st, ok in searches if ok and st in g] for g in need]
+        failed = [[(e, run) for e, run, st, ok in searches if not ok and st in g] for g in need]
+        owed = [i for i, done in enumerate(ran_at) if not done]
+        tries = min((len({run for _, run in failed[i]}) for i in owed), default=0)
+        turn = (max(e for i in owed for e, _ in failed[i]) if tries else 0) if owed else max(min(x) for x in ran_at)
+        return ["/".join(need[i]) for i in owed], tries, turn
+
+    with connect(readonly=True) as conn:
+        by_topic, by_jur, begun = {}, {}, {}
+        logged = conn.execute(
+            f"SELECT se.exec_id, {_SEARCH_RAN} AS ok, se.created_by_session AS run, upper(se.language) AS lang, se.target_evidence_type AS stratum, "
+            "COALESCE(s.merged_into, se.slug) AS slug, COALESCE(b.parent_code, se.jurisdiction) AS jur "
+            "FROM search_executions se LEFT JOIN slugs s ON s.slug = se.slug "
+            "LEFT JOIN base_jurisdictions b ON b.jurisdiction_code = se.jurisdiction "
+            "WHERE se.origin = 'planned' AND se.mined_ref_id IS NULL ORDER BY se.exec_id").fetchall()
+        instruments = lambda r: r["slug"] == cfg["jurisdiction_slug"] and r["stratum"] in cfg["jurisdiction_strata"][-1]  # noqa: E731
+        for r in logged:
+            if instruments(r):
+                begun.setdefault((r["jur"], r["lang"]), (r["exec_id"], r["run"]))
+        for r in logged:
+            row = (r["exec_id"], r["run"], r["stratum"], r["ok"])
+            by_topic.setdefault((r["slug"], r["lang"]), []).append(row)
+            first, run = begun.get((r["jur"], r["lang"]), (None, None))
+            if first and (r["exec_id"] >= first or r["run"] == run) and (
+                    r["stratum"] not in cfg["jurisdiction_strata"][-1] or instruments(r)):
+                by_jur.setdefault((r["jur"], r["lang"]), []).append(row)
+        marks = lambda xs: ",".join("?" * len(xs))                          # noqa: E731
+        topics = conn.execute(
+            "SELECT s.slug, (SELECT count(*) FROM source_slug_links l JOIN evidence_sources e USING (ref_id) "
+            "WHERE l.slug = s.slug AND e.superseded_by_ref_id IS NULL) AS sources_held, "
+            f"(SELECT count(*) FROM gaps g WHERE g.{_OPEN_GAP} AND (g.section = s.slug OR instr(g.description, s.slug))) "
+            "AS open_gaps, (SELECT group_concat(c.candidate_id) FROM search_candidates c WHERE c.disposition IN "
+            "('PENDING-VERIFICATION', 'REHOME') AND COALESCE(c.suggested_slug, c.found_under_slug) = s.slug) AS unread_leads "
+            f"FROM slugs s WHERE s.status <> 'MERGED' AND s.topic_directory NOT IN ({marks(cfg['excluded_directories'])}) "
+            f"AND s.slug NOT IN ({marks(cfg['excluded_slugs'])}) ORDER BY 2 DESC, 3 DESC, 1",
+            [*cfg["excluded_directories"], *cfg["excluded_slugs"]]).fetchall()
+        scope = conn.execute("SELECT v.language, v.jurisdiction, v.role, b.research_priority, (SELECT group_concat(gap_id) "
+                             f"FROM gaps g WHERE g.{_OPEN_GAP} AND g.jurisdiction = v.jurisdiction) AS open_gaps FROM "
+                             "v_research_scope v LEFT JOIN base_jurisdictions b ON b.jurisdiction_code = v.jurisdiction"
+                             ).fetchall()
+        backlog = _backlog(conn)
+    done_in, topics_owed, last_topic = {s["language"]: 0 for s in scope}, [], 0
+    for lang in done_in:
+        for t in topics:
+            owed, tries, end = item(topic_need, by_topic.get((t["slug"], lang), []))
+            last_topic = max(last_topic, end)
+            done_in[lang] += not owed
+            if owed:
+                topics_owed.append({**dict(t), "language": lang, "strata_owed": owed, "failed_tries": tries})
+    groups = list(dbcore.schema_choices("base_jurisdictions", "research_priority") or [])
+    jurs_owed, last_jur, turn = [], 0, None
+    primary = [s for s in scope if s["role"] == "PRIMARY"]
+    for s in primary:
+        owed, tries, end = item(cfg["jurisdiction_strata"], by_jur.get((s["jurisdiction"], s["language"]), []))
+        if end > last_jur:
+            last_jur, turn = end, s["language"]
+        if owed:
+            jurs_owed.append({"jurisdiction": s["jurisdiction"], "language": s["language"], "group": s["research_priority"],
+                              "strata_owed": owed, "failed_tries": tries, "open_gaps": s["open_gaps"]})
+    jurs_owed.sort(key=lambda j: (j["failed_tries"], groups.index(j["group"]) if j["group"] in groups else len(groups),
+                                  done_in[j["language"]], j["jurisdiction"], j["language"]))
+    topics_owed.sort(key=lambda t: (t["failed_tries"], done_in[t["language"]]))  # stable: the query's order holds within one
+    n_jur, n_top = len(jurs_owed), len(topics_owed)
+    given_up = [i for i in jurs_owed + topics_owed if i["failed_tries"] >= cfg["max_tries"]]
+    jurs_owed = [j for j in jurs_owed if j["failed_tries"] < cfg["max_tries"]]
+    topics_owed = [t for t in topics_owed if t["failed_tries"] < cfg["max_tries"]]
+    fresh = [t for t in topics_owed if t["language"] == turn and not t["failed_tries"]]
+    here = fresh if jurs_owed else topics_owed
+    if jurs_owed and (last_topic > last_jur or not here):
+        kind, items, spare = "jurisdiction", jurs_owed, size["jurisdictions"]
+    elif here:
+        here = [t for t in here if t["language"] == here[0]["language"]]
+        kind, items, spare = "topics", here, size["topics"]
+    else:
+        kind, items, spare = "parameter", worklist(limit=2 * size["parameter_units"])["offered"], size["parameter_units"]
+    phrases = [b for b in backlog if b["why"] == "phrases not adjudicated"]     # judged without reading a source again
+    reading = [b for b in backlog if b not in phrases]
+    return {"clear_first": phrases + reading[:size["backlog_sources"]], "kind": kind, "items": items[:spare],
+            "if_blocked": items[spare:2 * spare], "given_up": given_up, "run_size": size,
+            "left": {"backlog": {w: sum(b["why"] == w for b in backlog) for w in dict.fromkeys(b["why"] for b in backlog)},
+                     "jurisdictions": f"{n_jur} of {len(primary)}",
+                     "topics": f"{n_top} of {len(topics) * len(done_in)}"}}
 
 
 def cell_status(parameter_id: int, identity: str = None, icf: str = None, needs: str = None,
@@ -3994,6 +4134,9 @@ def main():
     p_wl.add_argument("--parameter", type=int, help="one active parameter_id; adds `exhausted`")
     p_wl.add_argument("--limit", type=int, help="at most K offered units (the run's unit budget)")
 
+    sub.add_parser("next-run", help="Read-only: what one research run does next: the backlog it clears first, then a "
+                                    "jurisdiction, topics or a parameter unit, derived from the search log")
+
     # add-gap
     p_ag = sub.add_parser("add-gap", help="Insert a new gap record")
     p_ag.add_argument("--category", required=True,
@@ -4595,6 +4738,9 @@ def main():
 
     elif args.command == "worklist":
         _emit(worklist(args.parameter, args.limit))
+
+    elif args.command == "next-run":
+        _emit(next_run())
 
     elif args.command == "cell-status":
         _emit(cell_status(args.parameter_id, args.identity, args.icf, args.needs,
@@ -7680,6 +7826,9 @@ _AMENDABLE = (
     # could correct it after admission: rows admitted before add-source folded it (T-015) hold 'fr' beside 'FR', and
     # some hold none. It is folded to lang_jur_map's own spelling by _check_language, the one home add-source uses.
     "lang_detected",
+    # grey_flag, added 2026-12-24 (GAP-622, GAP-703: two runs met it and four cells were changed by hand). Whether a work
+    # is grey is a judgement; the flag and grey_reason agree, so 0 clears the reason and 1 needs one.
+    "grey_flag",
 )
 
 
@@ -8056,6 +8205,15 @@ def amend_source(ref_id: str, field: str, replacement: str, reason: str,
                     f"{ref_id}: --replacement {replacement!r} is not a member of "
                     f"schemas.enums.Co1SourceType: {sorted(m.value for m in Co1SourceType)}. "
                     f"Nothing was written.")
+        if field == "grey_flag":
+            _g = conn.execute("SELECT evidence_type, grey_reason FROM evidence_sources WHERE ref_id=?", [ref_id]).fetchone()
+            if replacement not in ("0", "1"):
+                raise Refusal(f"{ref_id}: grey_flag is 1 (grey literature) or 0. Nothing was written.")
+            if replacement == "1" and not (_g["grey_reason"] or "").strip():
+                raise Refusal(f"{ref_id}: grey_flag 1 needs its reason: amend --field grey_reason first. Nothing was written.")
+            if replacement == "0" and _g["evidence_type"] == "grey":
+                raise Refusal(f"{ref_id}: its evidence_type is 'grey', which grey_flag 0 would contradict; amend "
+                              f"--field evidence_type first. Nothing was written.")
         if field == "code_currency_status":
             _cv = dbcore.code_currency_vocabulary()
             if not _cv:
@@ -8137,7 +8295,7 @@ def amend_source(ref_id: str, field: str, replacement: str, reason: str,
                                     co1_source_type)
             if retype is None:
                 return {"ref_id": ref_id, "field": field, "changed": False}
-        elif (was or "").strip() == replacement:
+        elif str("" if was is None else was).strip() == replacement:
             return {"ref_id": ref_id, "field": field, "changed": False}
         if field == "scope":
             # BYPASS CLOSED 2026-09-10. `scope` is amendable, and amending it changes
@@ -8211,6 +8369,9 @@ def amend_source(ref_id: str, field: str, replacement: str, reason: str,
             _sets.append("tier=?"); _vals.append(new_tier)
         for col, value in (retype or {}).get("sets", {}).items():
             _sets.append(f"{col}=?"); _vals.append(value)
+        if field == "grey_flag" and replacement == "0":
+            _sets.append("grey_reason=NULL")
+            ledger += f" Its grey_reason, cleared with it, was: {_g['grey_reason']!r}"
         if field == "code_currency_status":
             _sets += ["code_currency_verified_at=?", "code_currency_verified_by_session=?"]
             _vals += [stamp["created_at"], stamp["created_by_session"]]
@@ -8223,7 +8384,7 @@ def amend_source(ref_id: str, field: str, replacement: str, reason: str,
                      ledger.lstrip(" |"),
                      stamp["created_at"], stamp["created_by_session"], ref_id])
         out = {"ref_id": ref_id, "field": field, "changed": True,
-               "was_chars": len(was or ""), "now_chars": len(replacement)}
+               "was_chars": len(str("" if was is None else was)), "now_chars": len(replacement)}
         if bytes_notes:
             out["bytes_check"] = bytes_notes
         if new_tier is not None:
@@ -14461,6 +14622,16 @@ def amend_extraction(extraction_id: int, field: str, value: str, reason: str,
                     f"change what that answer rests on without re-deciding it. Retire the "
                     f"specification first (db.py retire-specification), amend, then "
                     f"re-determine. Nothing was written.")
+        if field == "extraction_method" and old in dbcore.NOT_PUBLISHABLE_METHODS \
+                and value not in dbcore.NOT_PUBLISHABLE_METHODS:
+            # A skimmed value is not publishable (owner D1, 2026-10-09), and only a reading changes that: without this the
+            # word alone made a figure from an abstract publishable (rehearsal, 2026-12-24).
+            scan = _covering_scan(conn, row["ref_id"], row["parameter_id"])
+            if scan is None or scan["text_scope"] != "full" or scan["method"] != "full-read":
+                raise Refusal(f"amend-extraction: extraction {extraction_id} was only skimmed, and no full reading of "
+                              f"{row['ref_id']} that covers its subject is recorded. Read the whole text, record it (db.py "
+                              f"record-scan --text-scope full --method full-read), then amend the method. Nothing was "
+                              f"written.")
 
         stamp = dbcore.now()
         old_disp = "NULL" if old is None else old

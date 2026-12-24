@@ -1,0 +1,379 @@
+{
+"con1.del": {
+"retired": "CON-0012",
+"dry_run": false
+},
+"con2.del": {
+"retired": "CON-0013",
+"dry_run": false
+},
+"conf": {
+"updated": "CONF-0004"
+},
+"ret.force6": {
+"extraction_id": 893,
+"retired": true,
+"retired_at": "2026-12-24 01:39",
+"dry_run": false
+},
+"ret.force12": {
+"extraction_id": 894,
+"retired": true,
+"retired_at": "2026-12-24 01:39",
+"dry_run": false
+},
+"ret.force18": {
+"extraction_id": 895,
+"retired": true,
+"retired_at": "2026-12-24 01:39",
+"dry_run": false
+},
+"ret.push": {
+"extraction_id": 897,
+"retired": true,
+"retired_at": "2026-12-24 01:39",
+"dry_run": false
+},
+"ret.trial": {
+"extraction_id": 896,
+"retired": true,
+"retired_at": "2026-12-24 01:39",
+"dry_run": false
+},
+"ret.ihless": {
+"extraction_id": 912,
+"retired": true,
+"retired_at": "2026-12-24 01:39",
+"dry_run": false
+},
+"ret.ihzero": {
+"extraction_id": 927,
+"retired": true,
+"retired_at": "2026-12-24 01:39",
+"dry_run": false
+},
+"ret.ihgap": {
+"extraction_id": 928,
+"retired": true,
+"retired_at": "2026-12-24 01:39",
+"dry_run": false
+},
+"ret.slots": {
+"extraction_id": 932,
+"retired": true,
+"retired_at": "2026-12-24 01:39",
+"dry_run": false
+},
+"ret.level": {
+"extraction_id": 933,
+"retired": true,
+"retired_at": "2026-12-24 01:39",
+"dry_run": false
+},
+"ret.niche": {
+"extraction_id": 931,
+"retired": true,
+"retired_at": "2026-12-24 01:39",
+"dry_run": false
+},
+"ret.ih5": {
+"extraction_id": 911,
+"retired": true,
+"retired_at": "2026-12-24 01:39",
+"dry_run": false
+},
+"ret.wide2": {
+"extraction_id": 930,
+"retired": true,
+"retired_at": "2026-12-24 01:39",
+"dry_run": false
+},
+"ret.taper": {
+"extraction_id": 934,
+"retired": true,
+"retired_at": "2026-12-24 01:39",
+"dry_run": false
+},
+"ret.ihdrift": {
+"extraction_id": 913,
+"retired": true,
+"retired_at": "2026-12-24 01:39",
+"dry_run": false
+},
+"ret.ihno": {
+"extraction_id": 914,
+"retired": true,
+"retired_at": "2026-12-24 01:39",
+"dry_run": false
+},
+"ret.boshort": {
+"extraction_id": 937,
+"retired": true,
+"retired_at": "2026-12-24 01:39",
+"dry_run": false
+},
+"ret.boharm": {
+"extraction_id": 938,
+"retired": true,
+"retired_at": "2026-12-24 01:39",
+"dry_run": false
+},
+"ret.bomap": {
+"extraction_id": 939,
+"retired": true,
+"retired_at": "2026-12-24 01:39",
+"dry_run": false
+},
+"ret.try21": {
+"extraction_id": 916,
+"retired": true,
+"retired_at": "2026-12-24 01:39",
+"dry_run": false
+},
+"root907": {
+"extraction_id": 907,
+"field": "root_type",
+"old": "committee_assertion",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"un421": {
+"exec_id": 421,
+"ref_id": "REF-01135",
+"changed": true,
+"results_admitted": {
+"was": 1,
+"now": 0
+},
+"candidates_still_naming_this_search": [
+395
+]
+},
+"reco1.1": {
+"candidate_id": 275,
+"was": "OUT-OF-SCOPE",
+"now": "REHOME",
+"admitted_ref_id": null,
+"suggested_slug": "stair-ramp-threshold-biomechanics-accessibility"
+},
+"reco1.19": {
+"candidate_id": 293,
+"was": "OUT-OF-SCOPE",
+"now": "REHOME",
+"admitted_ref_id": null,
+"suggested_slug": "stair-ramp-threshold-biomechanics-accessibility"
+},
+"absdnbcl": {
+"table": "search_executions",
+"exec_id": 408,
+"was": {
+"absence_class": "genuine_absence"
+},
+"now": {
+"absence_class": "wrong_index"
+},
+"dry_run": false
+},
+"absdnbco1": {
+"table": "search_executions",
+"exec_id": 420,
+"was": {
+"absence_class": "genuine_absence"
+},
+"now": {
+"absence_class": "wrong_index"
+},
+"dry_run": false
+},
+"note429": {
+"exec_id": 409,
+"appended": true,
+"chars": 212,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"obs359": {
+"adjudication_id": 408,
+"outcome": "NAMES-EXISTING",
+"contested": true
+},
+"al359": {
+"term_id": "TERM-199",
+"alias": "Längsneigung",
+"language": "de",
+"route": "observation",
+"form_id": 2584,
+"alias_type": "SYNONYM",
+"jurisdiction": "DEU",
+"attestation": "other_source",
+"also_an_alias_of": [
+"TERM-001"
+],
+"seed_matches": [],
+"dry_run": false
+},
+"pm": {
+"match_id": "session_2026-12-24-resea-REF-01134-MOB",
+"changed": true,
+"match_grade": "PROXY"
+},
+"contrib": {
+"ref_id": "REF-01134",
+"corrected": [
+{
+"field": "contributor",
+"was": null,
+"now": "Inclusion Handicap"
+}
+],
+"dry_run": false
+},
+"counter": {
+"exec_id": 429,
+"slug": null,
+"forms": 1,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false
+},
+"cs0": {
+"candidate_id": "429",
+"dry_run": false
+},
+"cs1": {
+"candidate_id": "430",
+"dry_run": false
+},
+"cs2": {
+"candidate_id": "431",
+"dry_run": false
+},
+"cs3": {
+"candidate_id": "432",
+"dry_run": false
+},
+"cs4": {
+"candidate_id": "433",
+"dry_run": false
+},
+"cs5": {
+"candidate_id": "434",
+"dry_run": false
+},
+"cs6": {
+"candidate_id": "435",
+"dry_run": false
+},
+"cs7": {
+"candidate_id": "436",
+"dry_run": false
+},
+"cs8": {
+"candidate_id": "437",
+"dry_run": false
+},
+"cs9": {
+"candidate_id": "438",
+"dry_run": false
+},
+"cs10": {
+"candidate_id": "439",
+"dry_run": false
+},
+"cs11": {
+"candidate_id": "440",
+"dry_run": false
+},
+"cs12": {
+"candidate_id": "441",
+"dry_run": false
+},
+"cs13": {
+"candidate_id": "442",
+"dry_run": false
+},
+"cs14": {
+"candidate_id": "443",
+"dry_run": false
+},
+"cs15": {
+"candidate_id": "444",
+"dry_run": false
+},
+"cs16": {
+"candidate_id": "445",
+"dry_run": false
+},
+"cs17": {
+"candidate_id": "446",
+"dry_run": false
+},
+"cs18": {
+"candidate_id": "447",
+"dry_run": false
+},
+"cs19": {
+"candidate_id": "448",
+"dry_run": false
+},
+"bonote": {
+"ref_id": "REF-01135",
+"field": "notes",
+"changed": true,
+"was_chars": 0,
+"now_chars": 394
+},
+"con1": {
+"con_id": "CON-0014",
+"dry_run": false
+},
+"con2": {
+"con_id": "CON-0015",
+"dry_run": false
+},
+"scan": {
+"scan_id": 181,
+"ref_id": "REF-01120",
+"catalogue_version": 68,
+"file": "session_2026-12-23-research-run-1-deu/efd0b35345a96a8b-full-text.txt",
+"pages_read": 29,
+"pages_total": 29,
+"text_scope": "partial",
+"dry_run": false
+},
+"g711": {
+"gap_id": "GAP-711",
+"appended": true,
+"status": "OPEN",
+"chars": 1117
+},
+"g712": {
+"gap_id": "GAP-712",
+"appended": true,
+"status": "OPEN",
+"chars": 1180
+},
+"g714": {
+"gap_id": "GAP-714",
+"appended": true,
+"status": "OPEN",
+"chars": 494
+},
+"g5": {
+"gap_id": "GAP-715",
+"dry_run": false
+},
+"g6": {
+"gap_id": "GAP-716",
+"dry_run": false
+}
+}
