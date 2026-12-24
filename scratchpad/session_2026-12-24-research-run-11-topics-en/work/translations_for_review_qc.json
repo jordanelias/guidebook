@@ -1,0 +1,38 @@
+[
+ {
+  "translation_id": 2698,
+  "extraction_id": 3450,
+  "korean": "조작설비의 형태는 버튼식으로 하되,",
+  "english": "The controls shall be of the button kind,"
+ },
+ {
+  "translation_id": 2699,
+  "extraction_id": 3451,
+  "korean": "층수 등을 점자로 표시하여야 한다.",
+  "english": "the floor and so on shall be marked in braille."
+ },
+ {
+  "translation_id": 2700,
+  "extraction_id": 3452,
+  "korean": "비상경보등을 함께 설치하고,",
+  "english": "emergency alarm lights shall be fitted together with it,"
+ },
+ {
+  "translation_id": 2701,
+  "extraction_id": 3453,
+  "korean": "기존 건축물에 설치된 지하주차장의 경우 바닥재의 질감을 다르게 하기 불가능하거나 현저히 곤란한 경우에는 바닥재의 색상만을 다르게 할 수 있다.",
+  "english": "in the underground car park of an existing building, where it is impossible or plainly difficult to make the texture of the floor different, the colour alone may be made different."
+ },
+ {
+  "translation_id": 2702,
+  "extraction_id": 3454,
+  "korean": "건축물의 구조 또는 바닥재의 재질 등을 고려해볼 때 매립식으로 설치하는 것이 불가능하거나 현저히 곤란한 경우에는 부착식으로 설치할 수 있다.",
+  "english": "where, in view of the structure of the building or the material of the floor, setting them in is impossible or plainly difficult, they may be stuck on."
+ },
+ {
+  "translation_id": 2703,
+  "extraction_id": 3455,
+  "korean": "휠체어사용자를 위한 관람석은 이동식 좌석 또는 접이식 좌석을 사용",
+  "english": "The places for wheelchair users, by the use of movable or folding seats"
+ }
+]

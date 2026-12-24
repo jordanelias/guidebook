@@ -1,0 +1,62 @@
+{
+ "742": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. Row 3427 stopped inside a word at the foot of page 7 and left out the duty of braille. It is withdrawn; rows 3450 (button controls) and 3451 (floors in braille, page 8) hold the two halves, because the quoting tool refuses a quote that crosses a page (GAP-760, open). GAP-090 now says that its closing reason holds for line breaks only."
+ },
+ "743": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted in part. Right: 4.가.(3), 16.나.(3) and 20.나.(1) had no row (now 3453, 3454, 3455); the summary bars, the authors' warning and the audit tool had none (now 3461 to 3465 and 3456); the second half of item 18 on the flashing lights had none (3452); 27.나.(1) and (3) and the drawn measures were in no row and not named (now named in GAP-916, the drawings having been looked at). Not right: 10.나.(2) and the reference of item 18 to another law were named in GAP-916 already, and the exceptions of 4.가.(3) and 16.나.(3) stood in the settings of rows 3173 and 3362, in English."
+ },
+ "744": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The paper has one bar for the legroom and does not say which of three measures failed. Rows 3114, 3115, 3116, 3139, 3140 and 3141 are withdrawn; rows 3457 and 3458 hold the finding once a group, for the three measures together. That people bumped into the sides stays under the width in 3142."
+ },
+ "745": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. Page 1 says that the standards are 'intended to support inclusive education for deaf CYP'. The links of all rows of REF-01185 that stood on context alone are withdrawn and written again as named in the text, with those words."
+ },
+ "746": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. Page 7 of the manuscript says that objects stood at the very front of the shelves. Added to the setting of the twelve rows named and of 3146 and 3148, by hand, since no verb changes a setting."
+ },
+ "747": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The saved lists hold titles and addresses only. The seven works are candidates 668 to 674, not read; searches 510 and 516 and GAP-918 say what they were judged from and that the finding is thin, not proven absence."
+ },
+ "748": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted in part. The words are in the session's transcript, transcripts/harness_c9d53366/main.jsonl: 32-50 mm in line 191, 13 and 14 adults and 107 cm in 252, 11, 16 and 27 mm in 256, the co-researchers and the activists in 257, 1.11 s and 0.39 s in 297; that transcript was committed after the critic's copy of the repository was made. Right is that the notes named no file; all six now name it."
+ },
+ "749": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The description did not fit at least seven of the 25. Five more are candidates (675 to 679); search 520 now names what was left and why."
+ },
+ "750": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. CON-0047 now gives all three conditions for 1:8 and the 1:12 allowed on an approach path, and marks the 9 m as the project's own sum."
+ },
+ "751": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The counter height for rollator users has a row of its own (3459, without a height, because the paper gives none for them) and is out of the setting of 3111; the whole-kitchen answers are rows 3461 to 3463; the second posture of row 3134 is row 3460."
+ },
+ "752": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The rows were trimmed or split after the reading. I compared both pairs, which I had not written: both are right. The record now names this reading; changed by hand, since a reviewed text cannot be reviewed again by a verb."
+ },
+ "753": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted in part. The link stays: a link by context with its reason, marked thin, is how the rules provide for a project's inference, and every group linked needs a grade. Right is that the grade did not say so; it now says that the annex does not name people of short stature."
+ },
+ "754": {
+  "disposition": "REJECTED",
+  "reason": "Disputed. In this table a row is one occurrence of a word, and jurisdiction says where the source that attests it comes from; add-alias fills an empty one from that source and refuses to overwrite another. The cell was empty before (the verb cannot do otherwise), and REF-01186 is the attesting source. It does not say that the word is Danish usage. The one view that chooses by jurisdiction (v_term_names, for the name shown) leaves this row out, because it is a narrower word and attested by a study."
+ },
+ "755": {
+  "disposition": "REJECTED",
+  "reason": "Disputed. Item 18 holds the flashing light: its second sentence, across pages 17 and 18, asks for flashing emergency lights beside the emergency bell and for exit lights that flash and speak. Item 13 asks for an emergency bell in toilets and says nothing of a flashing light. Item 18 had two rows (3368, 3369). The topic link is right; the half on page 18 has a row of its own now (3452)."
+ },
+ "756": {
+  "disposition": "REJECTED",
+  "reason": "Disputed as to the marks. That the report names no ids is true and cannot be made good in a closed run's file. The rows hold: the critic read 3060 to 3089 again, and I read 3039 to 3059 again beside the Spanish order (value, unit, comparator, article, setting, English) and found no error. The marks (c) and (ii) stand in the saved text, which prints them after the words they belong to; a quote must be as the file has it, and value and clause of 3085 and 3086 are right."
+ }
+}

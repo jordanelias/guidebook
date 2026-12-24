@@ -33,5 +33,19 @@
     "bytes": 1707964,
     "agent_id_prefix": "a51dd2aa",
     "file": "2026-12-24T20-51-34_other_a51dd2aa.jsonl"
+  },
+  {
+    "started": "2026-12-24T21:02:17",
+    "role": "adversarial",
+    "bytes": 2915825,
+    "agent_id_prefix": "a955f34b",
+    "file": "2026-12-24T21-02-17_adversarial_a955f34b.jsonl"
+  },
+  {
+    "started": "2026-12-24T21:10:25",
+    "role": "other",
+    "bytes": 1242760,
+    "agent_id_prefix": "a0f909f2",
+    "file": "2026-12-24T21-10-25_other_a0f909f2.jsonl"
   }
 ]

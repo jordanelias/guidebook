@@ -1,0 +1,41 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-24-research-run-11-topics-en",
+ "artifact": "sessions/session_2026-12-24-research-run-11-topics-en.md",
+ "doctrine_sha": "5ac63f5",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-24-research-run-11-topics-en.md",
+   "reason": "The record covers one research run on two topics in English: eleven searches, each planned before it was fired, three sources read whole and judged, two of them newly admitted, every figure and translation read by another instance before it was marked, one independent critic (adversarial pass 35), and an adjudication by an instance that wrote none of the first rows, with every decision recorded."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "One Korean sentence that crosses a page was first stored without its second half, a duty of braille; it is written as two rows now."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The first notes of two searches said that nothing by disabled people was found, judged from titles alone; seven works are candidates now and the notes say what they rest on."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Three measures tried in one test were first written as three findings; they are one finding for each group now."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Cells that no verb reaches were changed by hand on the scratch copy, one logged line per cell, and reached the database by migration."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The repairs were read by a second instance but not by a second critic."
+  }
+ ],
+ "bias_direction": "Most rows of the run are figures of one Korean rule, centred on wheelchair users and blind people, for which nobody was tested. The Danish study speaks for older people who are cognitively well. Deaf children are spoken for by their teachers. No work by disabled people was admitted; the nearest, stories made by 25 disabled people on sound, waits to be read.",
+ "independent_reviewer_counterclaim": "The strongest objection is that a source called read whole still had provisions in no row, some of which the second readers had named, and that the run said no work by disabled people was found when it had only seen titles.",
+ "verdict": "DEVIATION-LOGGED"
+}

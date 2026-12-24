@@ -1,0 +1,177 @@
+{
+"close920": {
+"closed": "GAP-920",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 21:11",
+"resolved_by_session": "session_2026-12-24-research-run-11-topics-en",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal. The verb takes no note at admission; it was written after it.",
+"dry_run": false
+},
+"close921": {
+"closed": "GAP-921",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 21:11",
+"resolved_by_session": "session_2026-12-24-research-run-11-topics-en",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal. The verb takes no note at admission; it was written after it.",
+"dry_run": false
+},
+"close922": {
+"closed": "GAP-922",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 21:11",
+"resolved_by_session": "session_2026-12-24-research-run-11-topics-en",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal. The number was guessed before the source was admitted; the call was made again with the right one.",
+"dry_run": false
+},
+"close923": {
+"closed": "GAP-923",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 21:11",
+"resolved_by_session": "session_2026-12-24-research-run-11-topics-en",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal. The older form was typed first and the call made again.",
+"dry_run": false
+},
+"close924": {
+"closed": "GAP-924",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 21:11",
+"resolved_by_session": "session_2026-12-24-research-run-11-topics-en",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal. The gaps were filed as distinct from the others.",
+"dry_run": false
+},
+"close925": {
+"closed": "GAP-925",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 21:11",
+"resolved_by_session": "session_2026-12-24-research-run-11-topics-en",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal. The corrected text was written as the successor of the first.",
+"dry_run": false
+},
+"close928": {
+"closed": "GAP-928",
+"status": "CLOSED-DUPLICATE",
+"resolved_at": "2026-12-24 21:11",
+"resolved_by_session": "session_2026-12-24-research-run-11-topics-en",
+"resolution_kind": "duplicate",
+"resolution_ref": "GAP-528",
+"dry_run": false
+},
+"d742": {
+"finding_id": 742,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224211155_2026-12-24-research-run-11-topics-en.sql",
+"disposed_by_session": "session_2026-12-24-research-run-11-topics-en",
+"disposed_at": "2026-12-24 21:11"
+},
+"d743": {
+"finding_id": 743,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224211155_2026-12-24-research-run-11-topics-en.sql",
+"disposed_by_session": "session_2026-12-24-research-run-11-topics-en",
+"disposed_at": "2026-12-24 21:11"
+},
+"d744": {
+"finding_id": 744,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224211155_2026-12-24-research-run-11-topics-en.sql",
+"disposed_by_session": "session_2026-12-24-research-run-11-topics-en",
+"disposed_at": "2026-12-24 21:11"
+},
+"d745": {
+"finding_id": 745,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224211155_2026-12-24-research-run-11-topics-en.sql",
+"disposed_by_session": "session_2026-12-24-research-run-11-topics-en",
+"disposed_at": "2026-12-24 21:11"
+},
+"d746": {
+"finding_id": 746,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224211155_2026-12-24-research-run-11-topics-en.sql",
+"disposed_by_session": "session_2026-12-24-research-run-11-topics-en",
+"disposed_at": "2026-12-24 21:11"
+},
+"d747": {
+"finding_id": 747,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224211155_2026-12-24-research-run-11-topics-en.sql",
+"disposed_by_session": "session_2026-12-24-research-run-11-topics-en",
+"disposed_at": "2026-12-24 21:11"
+},
+"d748": {
+"finding_id": 748,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224211155_2026-12-24-research-run-11-topics-en.sql",
+"disposed_by_session": "session_2026-12-24-research-run-11-topics-en",
+"disposed_at": "2026-12-24 21:11"
+},
+"d749": {
+"finding_id": 749,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224211155_2026-12-24-research-run-11-topics-en.sql",
+"disposed_by_session": "session_2026-12-24-research-run-11-topics-en",
+"disposed_at": "2026-12-24 21:11"
+},
+"d750": {
+"finding_id": 750,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224211155_2026-12-24-research-run-11-topics-en.sql",
+"disposed_by_session": "session_2026-12-24-research-run-11-topics-en",
+"disposed_at": "2026-12-24 21:11"
+},
+"d751": {
+"finding_id": 751,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224211155_2026-12-24-research-run-11-topics-en.sql",
+"disposed_by_session": "session_2026-12-24-research-run-11-topics-en",
+"disposed_at": "2026-12-24 21:11"
+},
+"d752": {
+"finding_id": 752,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224211155_2026-12-24-research-run-11-topics-en.sql",
+"disposed_by_session": "session_2026-12-24-research-run-11-topics-en",
+"disposed_at": "2026-12-24 21:11"
+},
+"d753": {
+"finding_id": 753,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224211155_2026-12-24-research-run-11-topics-en.sql",
+"disposed_by_session": "session_2026-12-24-research-run-11-topics-en",
+"disposed_at": "2026-12-24 21:11"
+},
+"d754": {
+"finding_id": 754,
+"disposition": "REJECTED",
+"disposition_ref": "Disputed. In this table a row is one occurrence of a word, and jurisdiction says where the source that attests it comes from; add-alias fills an empty one from that source and refuses to overwrite another. The cell was empty before (the verb cannot do otherwise), and REF-01186 is the attesting source. It does not say that the word is Danish usage. The one view that chooses by jurisdiction (v_term_names, for the name shown) leaves this row out, because it is a narrower word and attested by a study.",
+"disposed_by_session": "session_2026-12-24-research-run-11-topics-en",
+"disposed_at": "2026-12-24 21:11"
+},
+"d755": {
+"finding_id": 755,
+"disposition": "REJECTED",
+"disposition_ref": "Disputed. Item 18 holds the flashing light: its second sentence, across pages 17 and 18, asks for flashing emergency lights beside the emergency bell and for exit lights that flash and speak. Item 13 asks for an emergency bell in toilets and says nothing of a flashing light. Item 18 had two rows (3368, 3369). The topic link is right; the half on page 18 has a row of its own now (3452).",
+"disposed_by_session": "session_2026-12-24-research-run-11-topics-en",
+"disposed_at": "2026-12-24 21:11"
+},
+"d756": {
+"finding_id": 756,
+"disposition": "REJECTED",
+"disposition_ref": "Disputed as to the marks. That the report names no ids is true and cannot be made good in a closed run's file. The rows hold: the critic read 3060 to 3089 again, and I read 3039 to 3059 again beside the Spanish order (value, unit, comparator, article, setting, English) and found no error. The marks (c) and (ii) stand in the saved text, which prints them after the words they belong to; a quote must be as the file has it, and value and clause of 3085 and 3086 are right.",
+"disposed_by_session": "session_2026-12-24-research-run-11-topics-en",
+"disposed_at": "2026-12-24 21:11"
+},
+"close": {
+"pass_id": 35,
+"closed_at": "2026-12-24 21:11",
+"findings": 26,
+"unresolved": {},
+"database_only": {}
+}
+}

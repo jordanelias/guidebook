@@ -1,0 +1,354 @@
+[
+{
+"id": 3450,
+"ref": "REF-01031",
+"subject": "operable control",
+"definition": "A handle, switch, button, card reader or other part by which a person operates a door, window or device.",
+"value": "버튼식으로 하되",
+"role": "claim",
+"harm": 0,
+"setting": "controls of a lift; the sentence goes on over the page and asks for braille, which has a row of its own",
+"section": "별표 1, 9.다.(3), PDF p. 7",
+"quote": "조작설비의 형태는 버튼식으로 하되,",
+"groups": "BLIND b210 A-NOSIGHT",
+"translation_id": 2698,
+"english": "The controls shall be of the button kind,"
+},
+{
+"id": 3451,
+"ref": "REF-01031",
+"subject": "braille on signs and controls",
+"definition": "Braille beside or under the printed characters of a sign or button.",
+"value": "층수 등을 점자로 표시하여야 한다",
+"role": "claim",
+"harm": 0,
+"setting": "controls of a lift, so that people with visual disabilities and others can detect them; the sentence begins on the page before",
+"section": "별표 1, 9.다.(3), PDF p. 8",
+"quote": "층수 등을 점자로 표시하여야 한다.",
+"groups": "BLIND b210 A-NOSIGHT",
+"translation_id": 2699,
+"english": "the floor and so on shall be marked in braille."
+},
+{
+"id": 3452,
+"ref": "REF-01031",
+"subject": "visual fire alarm",
+"definition": "Strobe/flashing light fire alarm for deaf/HoH users",
+"value": "비상경보등을 함께 설치하고",
+"role": "claim",
+"harm": 0,
+"setting": "beside the emergency bell of a building, for people with hearing disabilities; of a flashing kind. The sentence begins on the page before",
+"section": "별표 1, 18, PDF p. 18",
+"quote": "비상경보등을 함께 설치하고,",
+"groups": "DEAF b230 A-NOSOUND",
+"translation_id": 2700,
+"english": "emergency alarm lights shall be fitted together with it,"
+},
+{
+"id": 3453,
+"ref": "REF-01031",
+"subject": "contrast of a surface or edge with the floor beside it",
+"definition": "A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "바닥재의 색상만을 다르게 할 수 있다",
+"role": "condition",
+"harm": 0,
+"setting": "place where the way on foot crosses the way of the cars, in the underground car park of an existing building; an exception from a difference in colour and texture",
+"section": "별표 1, 4.가.(3), PDF p. 2",
+"quote": "기존 건축물에 설치된 지하주차장의 경우 바닥재의 질감을 다르게 하기 불가능하거나 현저히 곤란한 경우에는 바닥재의 색상만을 다르게 할 수 있다.",
+"groups": "BLIND b210 A-NOSIGHT",
+"translation_id": 2701,
+"english": "in the underground car park of an existing building, where it is impossible or plainly difficult to make the texture of the floor different, the colour alone may be made different."
+},
+{
+"id": 3454,
+"ref": "REF-01031",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "부착식으로 설치할 수 있다",
+"role": "condition",
+"harm": 0,
+"setting": "tactile paving where setting it into the floor is impossible or plainly difficult; an exception",
+"section": "별표 1, 16.나.(3), PDF p. 17",
+"quote": "건축물의 구조 또는 바닥재의 재질 등을 고려해볼 때 매립식으로 설치하는 것이 불가능하거나 현저히 곤란한 경우에는 부착식으로 설치할 수 있다.",
+"groups": "BLIND b210 A-NOSIGHT",
+"translation_id": 2702,
+"english": "where, in view of the structure of the building or the material of the floor, setting them in is impossible or plainly difficult, they may be stuck on."
+},
+{
+"id": 3455,
+"ref": "REF-01031",
+"subject": "wheelchair spaces",
+"definition": "Places in the seating of a hall, cinema or stadium kept for people who stay in their wheelchair.",
+"value": "이동식 좌석 또는 접이식 좌석을 사용",
+"role": "claim",
+"harm": 0,
+"setting": "places for wheelchair users among the spectators; the sentence ends on the next page: shall be provided",
+"section": "별표 1, 20.나.(1), PDF p. 18",
+"quote": "휠체어사용자를 위한 관람석은 이동식 좌석 또는 접이식 좌석을 사용",
+"groups": "MOB d465 A-REACH",
+"translation_id": 2703,
+"english": "The places for wheelchair users, by the use of movable or folding seats"
+},
+{
+"id": 3456,
+"ref": "REF-01185",
+"subject": "accessibility audit",
+"definition": "A structured on-site assessment of a building or facility against an accessibility checklist or standard.",
+"value": "a structured triage tool to support early identification of classrooms that present barriers to access",
+"role": "claim",
+"harm": 0,
+"setting": "classroom; a first look that does not take the place of measurement. The tool itself was not opened",
+"section": "Appendix, p. 3",
+"quote": "The Traffic Light Classroom Acoustic Audit is intended as a structured triage tool to support early identification of classrooms that present barriers to access.",
+"groups": "DEAF b230 A-NOSOUND"
+},
+{
+"id": 3457,
+"ref": "REF-01186",
+"subject": "roll-under cooker, worktop and sink",
+"definition": "Kitchen fittings with open space beneath, so that a person can work at them from a wheelchair.",
+"value": "60 cm depth, 80 cm width, 72cm height",
+"role": "finding",
+"harm": 1,
+"setting": "kitchen built to the standard, ten wheelchair users aged 60 to 77 making lunch; room for the legs beneath the counter, the three measures together",
+"section": "Table I; Figure 3, p. 29; manuscript PDF p. 19",
+"quote": "Legroom beneath kitchen counter3 60 cm depth, 80 cm width, 72cm height",
+"notes": "Of ten people, as observed: 4 no problem, 3 minor, 3 severe. As they said: 5 no problem, 5 minor. Read from the bars of the figure, which was looked at as a picture; the numbers are not in the text.",
+"groups": "MOB d465 A-REACH"
+},
+{
+"id": 3458,
+"ref": "REF-01186",
+"subject": "roll-under cooker, worktop and sink",
+"definition": "Kitchen fittings with open space beneath, so that a person can work at them from a wheelchair.",
+"value": "60 cm depth, 80 cm width, 72cm height",
+"role": "finding",
+"harm": 1,
+"setting": "kitchen built to the standard, ten rollator users aged 69 to 88 making lunch; room for the legs beneath the counter, the three measures together, for the five who sat",
+"section": "Table I; Figure 2, p. 28; manuscript PDF p. 19",
+"quote": "Legroom beneath kitchen counter3 60 cm depth, 80 cm width, 72cm height",
+"notes": "Of ten people, five of whom sat, as observed: of the five who sat: 2 no problem, 1 minor, 2 severe. As they said: of the five who sat: 4 no problem, 1 minor. Read from the bars of the figure, which was looked at as a picture; the numbers are not in the text.",
+"groups": "MOB d465 A-REACH"
+},
+{
+"id": 3459,
+"ref": "REF-01186",
+"subject": "work surface height",
+"definition": "Height of the top of a table, counter or work surface above the floor.",
+"value": "all 12 design features caused accessibility problems",
+"role": "finding",
+"harm": 1,
+"setting": "kitchen built to the standard, ten rollator users aged 69 to 88 making lunch; height of the counter. The paper gives 84 cm for those using a wheelchair and 85 cm for those not using a device, and does not say which the rollator users had",
+"section": "Results; Figure 2, p. 28; manuscript PDF p. 11",
+"quote": "For those using a rollator, all 12 design features caused accessibility problems.",
+"notes": "Of ten people, as observed: 6 no problem, 4 minor. As they said: 5 no problem, 5 minor. Read from the bars of the figure, which was looked at as a picture; the numbers are not in the text.",
+"groups": "MOB d445 A-REACH"
+},
+{
+"id": 3460,
+"ref": "REF-01186",
+"subject": "work surface height",
+"definition": "Height of the top of a table, counter or work surface above the floor.",
+"value": "Slightly bending to reach down to the work surface",
+"role": "finding",
+"harm": 1,
+"setting": "kitchen built to the standard; counter 84 cm high for wheelchair users, 85 cm for those with no aid. The paper does not say who bent and who raised the shoulders",
+"section": "Table V, observation notes; manuscript PDF p. 26",
+"quote": "Slightly bending to reach down to the work surface",
+"groups": "MOB d445 A-REACH"
+},
+{
+"id": 3461,
+"ref": "REF-01186",
+"subject": "kitchen designed according to current housing standards",
+"definition": "A kitchen that as a whole meets the accessibility measures of a housing standard, and whether the people it is meant for can then use it.",
+"value": "accessibility problems were found for at least five participants for each of the 12 design features",
+"role": "finding",
+"harm": 1,
+"setting": "kitchen built to the standard, ten wheelchair users aged 60 to 77 making lunch; the whole kitchen",
+"section": "Results; Figure 3, p. 29; manuscript PDF p. 11",
+"quote": "accessibility problems were found for at least five participants for each of the 12 design features. One exception was door width, which was only reported to cause accessibility problems by four participants.",
+"notes": "Of the ten people, asked about the kitchen as a whole: 8 a severe problem, 2 impossible. Read from the last bar of the figure, which was looked at as a picture; the numbers are not in the text.",
+"groups": "MOB d465 A-REACH"
+},
+{
+"id": 3462,
+"ref": "REF-01186",
+"subject": "kitchen designed according to current housing standards",
+"definition": "A kitchen that as a whole meets the accessibility measures of a housing standard, and whether the people it is meant for can then use it.",
+"value": "all 12 design features caused accessibility problems",
+"role": "finding",
+"harm": 1,
+"setting": "kitchen built to the standard, ten rollator users aged 69 to 88 making lunch; the whole kitchen",
+"section": "Results; Figure 2, p. 28; manuscript PDF p. 11",
+"quote": "For those using a rollator, all 12 design features caused accessibility problems.",
+"notes": "Of the ten people, asked about the kitchen as a whole: 1 no problem, 6 a minor one, 3 a severe one. Read from the last bar of the figure, which was looked at as a picture; the numbers are not in the text.",
+"groups": "MOB d465 A-REACH"
+},
+{
+"id": 3463,
+"ref": "REF-01186",
+"subject": "kitchen designed according to current housing standards",
+"definition": "A kitchen that as a whole meets the accessibility measures of a housing standard, and whether the people it is meant for can then use it.",
+"value": "the least frequent and least severe accessibility problems",
+"role": "finding",
+"harm": 1,
+"setting": "kitchen built to the standard, ten people aged 62 to 93 with limited movement and no mobility aid making lunch; the whole kitchen",
+"section": "Results; Figure 1, p. 27; manuscript PDF p. 11",
+"quote": "Participants who used no mobility device had the least frequent and least severe accessibility problems.",
+"notes": "Of the ten people, asked about the kitchen as a whole: 3 no problem, 7 a minor one. Read from the last bar of the figure, which was looked at as a picture; the numbers are not in the text.",
+"groups": "MOB d450 A-STABLE"
+},
+{
+"id": 3464,
+"ref": "REF-01186",
+"subject": "kitchen designed according to current housing standards",
+"definition": "A kitchen that as a whole meets the accessibility measures of a housing standard, and whether the people it is meant for can then use it.",
+"value": "the overall validity of the housing standards examined is poor",
+"role": "finding",
+"harm": 1,
+"setting": "kitchen built to the standard; thirty older people with limited movement, ten with a wheelchair, ten with a rollator, ten with no aid",
+"section": "Conclusions; manuscript PDF p. 15",
+"quote": "The study showed that the overall validity of the housing standards examined is poor, and it hence supports the need for a research-based revision of these standards.",
+"groups": "MOB d465 A-REACH d450 A-STABLE"
+},
+{
+"id": 3465,
+"ref": "REF-01186",
+"subject": "kitchen designed according to current housing standards",
+"definition": "A kitchen that as a whole meets the accessibility measures of a housing standard, and whether the people it is meant for can then use it.",
+"value": "we cannot take for granted the widespread reasoning that if environments are accessible to those using a wheelchair they will also be so to others",
+"role": "finding",
+"harm": 0,
+"setting": "kitchen built to the standard; rollator users beside wheelchair users",
+"section": "Discussion; manuscript PDF p. 13",
+"quote": "for specific design features such as the base units’ lower shelves, those using a rollator had the most frequent and severe accessibility problems. Hence, we cannot take for granted the widespread reasoning that if environments are accessible to those using a wheelchair they will also be so to others.",
+"groups": "MOB d465 A-REACH"
+},
+{
+"changed_setting_of": 3090,
+"before": "classroom used by deaf children and young people, empty; A-weighted, measured by the method of Building Bulletin 93",
+"after": "room for teaching deaf children and young people, from nursery to college, empty; A-weighted, measured by the method of Building Bulletin 93",
+"reason": "Critic, pass 35, on the settings of this statement: its section A names no room; it speaks of nurseries, schools and colleges. Classroom comes from the appendix."
+},
+{
+"changed_setting_of": 3091,
+"before": "classroom used by deaf children and young people",
+"after": "room for teaching deaf children and young people, from nursery to college",
+"reason": "Critic, pass 35, on the settings of this statement: its section A names no room; it speaks of nurseries, schools and colleges. Classroom comes from the appendix."
+},
+{
+"changed_setting_of": 3092,
+"before": "classroom used by deaf children and young people; no level is given for low frequencies",
+"after": "room for teaching deaf children and young people, from nursery to college; no level is given for low frequencies",
+"reason": "Critic, pass 35, on the settings of this statement: its section A names no room; it speaks of nurseries, schools and colleges. Classroom comes from the appendix."
+},
+{
+"changed_setting_of": 3093,
+"before": "classroom used by deaf children and young people; from 125 Hz to 4000 Hz",
+"after": "room for teaching deaf children and young people, from nursery to college; from 125 Hz to 4000 Hz",
+"reason": "Critic, pass 35, on the settings of this statement: its section A names no room; it speaks of nurseries, schools and colleges. Classroom comes from the appendix."
+},
+{
+"changed_setting_of": 3094,
+"before": "classroom in use, at the ear of a deaf learner or of another learner with special hearing or communication needs",
+"after": "room for teaching in use, at the ear of a deaf learner or of another learner with special hearing or communication needs",
+"reason": "Critic, pass 35, on the settings of this statement: its section A names no room; it speaks of nurseries, schools and colleges. Classroom comes from the appendix."
+},
+{
+"changed_setting_of": 3096,
+"before": "classroom used by deaf children and young people",
+"after": "room for teaching deaf children and young people, from nursery to college",
+"reason": "Critic, pass 35, on the settings of this statement: its section A names no room; it speaks of nurseries, schools and colleges. Classroom comes from the appendix."
+},
+{
+"changed_setting_of": 3117,
+"before": "kitchen built to the standard, ten wheelchair users aged 60 to 77 making lunch; upper shelf of a wall cupboard, 30 cm deep",
+"after": "kitchen built to the standard, ten wheelchair users aged 60 to 77 making lunch; upper shelf of a wall cupboard, 30 cm deep; objects stood at the very front of the shelves",
+"reason": "Critic, pass 35, finding 746: the test's condition (Setting, manuscript PDF p. 7) was missing; the result is a best case."
+},
+{
+"changed_setting_of": 3118,
+"before": "kitchen built to the standard, ten rollator users aged 69 to 88 making lunch; upper shelf of a wall cupboard, 30 cm deep",
+"after": "kitchen built to the standard, ten rollator users aged 69 to 88 making lunch; upper shelf of a wall cupboard, 30 cm deep; objects stood at the very front of the shelves",
+"reason": "Critic, pass 35, finding 746: the test's condition (Setting, manuscript PDF p. 7) was missing; the result is a best case."
+},
+{
+"changed_setting_of": 3119,
+"before": "kitchen built to the standard, ten people aged 62 to 93 with limited movement and no mobility aid making lunch; upper shelf of a wall cupboard, 30 cm deep",
+"after": "kitchen built to the standard, ten people aged 62 to 93 with limited movement and no mobility aid making lunch; upper shelf of a wall cupboard, 30 cm deep; objects stood at the very front of the shelves",
+"reason": "Critic, pass 35, finding 746: the test's condition (Setting, manuscript PDF p. 7) was missing; the result is a best case."
+},
+{
+"changed_setting_of": 3120,
+"before": "kitchen built to the standard, ten wheelchair users aged 60 to 77 making lunch; lower shelf of a wall cupboard, 30 cm deep",
+"after": "kitchen built to the standard, ten wheelchair users aged 60 to 77 making lunch; lower shelf of a wall cupboard, 30 cm deep; objects stood at the very front of the shelves",
+"reason": "Critic, pass 35, finding 746: the test's condition (Setting, manuscript PDF p. 7) was missing; the result is a best case."
+},
+{
+"changed_setting_of": 3121,
+"before": "kitchen built to the standard, ten rollator users aged 69 to 88 making lunch; lower shelf of a wall cupboard, 30 cm deep",
+"after": "kitchen built to the standard, ten rollator users aged 69 to 88 making lunch; lower shelf of a wall cupboard, 30 cm deep; objects stood at the very front of the shelves",
+"reason": "Critic, pass 35, finding 746: the test's condition (Setting, manuscript PDF p. 7) was missing; the result is a best case."
+},
+{
+"changed_setting_of": 3122,
+"before": "kitchen built to the standard, ten wheelchair users aged 60 to 77 making lunch; upper shelf of a base unit, 30 cm deep",
+"after": "kitchen built to the standard, ten wheelchair users aged 60 to 77 making lunch; upper shelf of a base unit, 30 cm deep; objects stood at the very front of the shelves",
+"reason": "Critic, pass 35, finding 746: the test's condition (Setting, manuscript PDF p. 7) was missing; the result is a best case."
+},
+{
+"changed_setting_of": 3123,
+"before": "kitchen built to the standard, ten rollator users aged 69 to 88 making lunch; upper shelf of a base unit, 30 cm deep",
+"after": "kitchen built to the standard, ten rollator users aged 69 to 88 making lunch; upper shelf of a base unit, 30 cm deep; objects stood at the very front of the shelves",
+"reason": "Critic, pass 35, finding 746: the test's condition (Setting, manuscript PDF p. 7) was missing; the result is a best case."
+},
+{
+"changed_setting_of": 3124,
+"before": "kitchen built to the standard, ten wheelchair users aged 60 to 77 making lunch; lower shelf of a base unit, 30 cm deep",
+"after": "kitchen built to the standard, ten wheelchair users aged 60 to 77 making lunch; lower shelf of a base unit, 30 cm deep; objects stood at the very front of the shelves",
+"reason": "Critic, pass 35, finding 746: the test's condition (Setting, manuscript PDF p. 7) was missing; the result is a best case."
+},
+{
+"changed_setting_of": 3125,
+"before": "kitchen built to the standard, ten rollator users aged 69 to 88 making lunch; lower shelf of a base unit, 30 cm deep",
+"after": "kitchen built to the standard, ten rollator users aged 69 to 88 making lunch; lower shelf of a base unit, 30 cm deep; objects stood at the very front of the shelves",
+"reason": "Critic, pass 35, finding 746: the test's condition (Setting, manuscript PDF p. 7) was missing; the result is a best case."
+},
+{
+"changed_setting_of": 3126,
+"before": "kitchen built to the standard, ten people aged 62 to 93 with limited movement and no mobility aid making lunch; lower shelf of a base unit, 30 cm deep",
+"after": "kitchen built to the standard, ten people aged 62 to 93 with limited movement and no mobility aid making lunch; lower shelf of a base unit, 30 cm deep; objects stood at the very front of the shelves",
+"reason": "Critic, pass 35, finding 746: the test's condition (Setting, manuscript PDF p. 7) was missing; the result is a best case."
+},
+{
+"changed_setting_of": 3137,
+"before": "kitchen built to the standard, ten people aged 62 to 93 with limited movement and no mobility aid making lunch; lower shelf of a wall cupboard, 30 cm deep",
+"after": "kitchen built to the standard, ten people aged 62 to 93 with limited movement and no mobility aid making lunch; lower shelf of a wall cupboard, 30 cm deep; objects stood at the very front of the shelves",
+"reason": "Critic, pass 35, finding 746: the test's condition (Setting, manuscript PDF p. 7) was missing; the result is a best case."
+},
+{
+"changed_setting_of": 3138,
+"before": "kitchen built to the standard, ten people aged 62 to 93 with limited movement and no mobility aid making lunch; upper shelf of a base unit, 30 cm deep",
+"after": "kitchen built to the standard, ten people aged 62 to 93 with limited movement and no mobility aid making lunch; upper shelf of a base unit, 30 cm deep; objects stood at the very front of the shelves",
+"reason": "Critic, pass 35, finding 746: the test's condition (Setting, manuscript PDF p. 7) was missing; the result is a best case."
+},
+{
+"changed_setting_of": 3146,
+"before": "kitchen built to the standard; wall cupboards with shelves 140 and 165 cm above the floor",
+"after": "kitchen built to the standard; wall cupboards with shelves 140 and 165 cm above the floor; objects stood at the very front of the shelves",
+"reason": "Critic, pass 35, finding 746: the test's condition (Setting, manuscript PDF p. 7) was missing; the result is a best case."
+},
+{
+"changed_setting_of": 3148,
+"before": "kitchen built to the standard; base units with shelves 42 and 2.5 cm above the floor",
+"after": "kitchen built to the standard; base units with shelves 42 and 2.5 cm above the floor; objects stood at the very front of the shelves",
+"reason": "Critic, pass 35, finding 746: the test's condition (Setting, manuscript PDF p. 7) was missing; the result is a best case."
+},
+{
+"changed_setting_of": 3111,
+"before": "kitchen built to the standard, ten people aged 62 to 93 with limited movement and no mobility aid making lunch; height of the counter. The table gives no height of its own for rollator users, four of whom were seen to have a minor problem with it",
+"after": "kitchen built to the standard, ten people aged 62 to 93 with limited movement and no mobility aid making lunch; height of the counter. The table gives no height of its own for rollator users",
+"reason": "Critic, pass 35, finding 751: the result of the rollator users has a row of its own now."
+}
+]
