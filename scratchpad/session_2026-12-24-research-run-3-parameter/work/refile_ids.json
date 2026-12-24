@@ -1,0 +1,26 @@
+{
+"retire644": {
+"extraction_id": 644,
+"retired": true,
+"retired_at": "2026-12-24 01:21",
+"dry_run": false
+},
+"retire503": {
+"extraction_id": 503,
+"retired": true,
+"retired_at": "2026-12-24 01:21",
+"dry_run": false
+},
+"retire502": {
+"extraction_id": 502,
+"retired": true,
+"retired_at": "2026-12-24 01:21",
+"dry_run": false
+},
+"retire501": {
+"extraction_id": 501,
+"retired": true,
+"retired_at": "2026-12-24 01:21",
+"dry_run": false
+}
+}

@@ -1,0 +1,711 @@
+{
+"co1.0": {
+"candidate_id": "274",
+"dry_run": false
+},
+"co1.1": {
+"candidate_id": "275",
+"dry_run": false
+},
+"co1.2": {
+"candidate_id": "276",
+"dry_run": false
+},
+"co1.3": {
+"candidate_id": "277",
+"dry_run": false
+},
+"co1.4": {
+"candidate_id": "278",
+"dry_run": false
+},
+"co1.5": {
+"candidate_id": "279",
+"dry_run": false
+},
+"co1.6": {
+"candidate_id": "280",
+"dry_run": false
+},
+"co1.7": {
+"candidate_id": "281",
+"dry_run": false
+},
+"co1.8": {
+"candidate_id": "282",
+"dry_run": false
+},
+"co1.9": {
+"candidate_id": "283",
+"dry_run": false
+},
+"co1.10": {
+"candidate_id": "284",
+"dry_run": false
+},
+"co1.11": {
+"candidate_id": "285",
+"dry_run": false
+},
+"co1.12": {
+"candidate_id": "286",
+"dry_run": false
+},
+"co1.13": {
+"candidate_id": "287",
+"dry_run": false
+},
+"co1.14": {
+"candidate_id": "288",
+"dry_run": false
+},
+"co1.15": {
+"candidate_id": "289",
+"dry_run": false
+},
+"co1.16": {
+"candidate_id": "290",
+"dry_run": false
+},
+"co1.17": {
+"candidate_id": "291",
+"dry_run": false
+},
+"co1.18": {
+"candidate_id": "292",
+"dry_run": false
+},
+"co1.19": {
+"candidate_id": "293",
+"dry_run": false
+},
+"sr.0": {
+"candidate_id": "294",
+"dry_run": false
+},
+"sr.1": {
+"candidate_id": "295",
+"dry_run": false
+},
+"sr.2": {
+"candidate_id": "296",
+"dry_run": false
+},
+"sr.3": {
+"candidate_id": "297",
+"dry_run": false
+},
+"sr.4": {
+"candidate_id": "298",
+"dry_run": false
+},
+"sr.5": {
+"candidate_id": "299",
+"dry_run": false
+},
+"sr.6": {
+"candidate_id": "300",
+"dry_run": false
+},
+"sr.7": {
+"candidate_id": "301",
+"dry_run": false
+},
+"sr.8": {
+"candidate_id": "302",
+"dry_run": false
+},
+"sr.9": {
+"candidate_id": "303",
+"dry_run": false
+},
+"sr.10": {
+"candidate_id": "304",
+"dry_run": false
+},
+"sr.11": {
+"candidate_id": "305",
+"dry_run": false
+},
+"sr.12": {
+"candidate_id": "306",
+"dry_run": false
+},
+"sr.13": {
+"candidate_id": "307",
+"dry_run": false
+},
+"sr.14": {
+"candidate_id": "308",
+"dry_run": false
+},
+"sr.15": {
+"candidate_id": "309",
+"dry_run": false
+},
+"sr.16": {
+"candidate_id": "310",
+"dry_run": false
+},
+"sr.17": {
+"candidate_id": "311",
+"dry_run": false
+},
+"sr.18": {
+"candidate_id": "312",
+"dry_run": false
+},
+"sr.19": {
+"candidate_id": "313",
+"dry_run": false
+},
+"sr.20": {
+"candidate_id": "314",
+"dry_run": false
+},
+"sr.21": {
+"candidate_id": "315",
+"dry_run": false
+},
+"sr.22": {
+"candidate_id": "316",
+"dry_run": false
+},
+"sr.23": {
+"candidate_id": "317",
+"dry_run": false
+},
+"sr.24": {
+"candidate_id": "318",
+"dry_run": false
+},
+"se.0": {
+"candidate_id": "319",
+"dry_run": false
+},
+"se.1": {
+"candidate_id": "320",
+"dry_run": false
+},
+"se.2": {
+"candidate_id": "321",
+"dry_run": false
+},
+"se.3": {
+"candidate_id": "322",
+"dry_run": false
+},
+"se.4": {
+"candidate_id": "323",
+"dry_run": false
+},
+"se.5": {
+"candidate_id": "324",
+"dry_run": false
+},
+"se.6": {
+"candidate_id": "325",
+"dry_run": false
+},
+"se.7": {
+"candidate_id": "326",
+"dry_run": false
+},
+"se.8": {
+"candidate_id": "327",
+"dry_run": false
+},
+"se.8.r": {
+"candidate_id": 327,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01135",
+"suggested_slug": "stair-ramp-threshold-biomechanics-accessibility"
+},
+"se.8.l": {
+"exec_id": 416,
+"ref_id": "REF-01135",
+"changed": true,
+"edge_added": true,
+"candidates": [
+327
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"se.9": {
+"candidate_id": "328",
+"dry_run": false
+},
+"se.10": {
+"candidate_id": "329",
+"dry_run": false
+},
+"se.11": {
+"candidate_id": "330",
+"dry_run": false
+},
+"se.12": {
+"candidate_id": "331",
+"dry_run": false
+},
+"se.13": {
+"candidate_id": "332",
+"dry_run": false
+},
+"se.14": {
+"candidate_id": "333",
+"dry_run": false
+},
+"se.15": {
+"candidate_id": "334",
+"dry_run": false
+},
+"se.16": {
+"candidate_id": "335",
+"dry_run": false
+},
+"se.17": {
+"candidate_id": "336",
+"dry_run": false
+},
+"se.18": {
+"candidate_id": "337",
+"dry_run": false
+},
+"se.19": {
+"candidate_id": "338",
+"dry_run": false
+},
+"se.20": {
+"candidate_id": "339",
+"dry_run": false
+},
+"se.21": {
+"candidate_id": "340",
+"dry_run": false
+},
+"se.22": {
+"candidate_id": "341",
+"dry_run": false
+},
+"se.23": {
+"candidate_id": "342",
+"dry_run": false
+},
+"se.24": {
+"candidate_id": "343",
+"dry_run": false
+},
+"co2.0": {
+"candidate_id": "344",
+"dry_run": false
+},
+"co2.1": {
+"candidate_id": "345",
+"dry_run": false
+},
+"co2.2": {
+"candidate_id": "346",
+"dry_run": false
+},
+"co2.3": {
+"candidate_id": "347",
+"dry_run": false
+},
+"co2.4": {
+"candidate_id": "348",
+"dry_run": false
+},
+"co2.5": {
+"candidate_id": "349",
+"dry_run": false
+},
+"co2.6": {
+"candidate_id": "350",
+"dry_run": false
+},
+"co2.7": {
+"candidate_id": "351",
+"dry_run": false
+},
+"co2.8": {
+"candidate_id": "352",
+"dry_run": false
+},
+"co2.9": {
+"candidate_id": "353",
+"dry_run": false
+},
+"co2.10": {
+"candidate_id": "354",
+"dry_run": false
+},
+"co2.11": {
+"candidate_id": "355",
+"dry_run": false
+},
+"co2.12": {
+"candidate_id": "356",
+"dry_run": false
+},
+"co2.13": {
+"candidate_id": "357",
+"dry_run": false
+},
+"co2.14": {
+"candidate_id": "358",
+"dry_run": false
+},
+"co2.15": {
+"candidate_id": "359",
+"dry_run": false
+},
+"co2.16": {
+"candidate_id": "360",
+"dry_run": false
+},
+"co2.17": {
+"candidate_id": "361",
+"dry_run": false
+},
+"co2.18": {
+"candidate_id": "362",
+"dry_run": false
+},
+"co2.19": {
+"candidate_id": "363",
+"dry_run": false
+},
+"co2.20": {
+"candidate_id": "364",
+"dry_run": false
+},
+"co2.21": {
+"candidate_id": "365",
+"dry_run": false
+},
+"co2.22": {
+"candidate_id": "366",
+"dry_run": false
+},
+"co2.23": {
+"candidate_id": "367",
+"dry_run": false
+},
+"co2.24": {
+"candidate_id": "368",
+"dry_run": false
+},
+"cl.0": {
+"candidate_id": "369",
+"dry_run": false
+},
+"cl.1": {
+"candidate_id": "370",
+"dry_run": false
+},
+"cl.2": {
+"candidate_id": "371",
+"dry_run": false
+},
+"cl.3": {
+"candidate_id": "372",
+"dry_run": false
+},
+"cl.4": {
+"candidate_id": "373",
+"dry_run": false
+},
+"cl.5": {
+"candidate_id": "374",
+"dry_run": false
+},
+"cl.6": {
+"candidate_id": "375",
+"dry_run": false
+},
+"cl.7": {
+"candidate_id": "376",
+"dry_run": false
+},
+"cl.8": {
+"candidate_id": "377",
+"dry_run": false
+},
+"cl.9": {
+"candidate_id": "378",
+"dry_run": false
+},
+"cl.10": {
+"candidate_id": "379",
+"dry_run": false
+},
+"cl.11": {
+"candidate_id": "380",
+"dry_run": false
+},
+"cl.12": {
+"candidate_id": "381",
+"dry_run": false
+},
+"cl.13": {
+"candidate_id": "382",
+"dry_run": false
+},
+"cl.14": {
+"candidate_id": "383",
+"dry_run": false
+},
+"cl.15": {
+"candidate_id": "384",
+"dry_run": false
+},
+"cl.16": {
+"candidate_id": "385",
+"dry_run": false
+},
+"cl.17": {
+"candidate_id": "386",
+"dry_run": false
+},
+"cl.18": {
+"candidate_id": "387",
+"dry_run": false
+},
+"cl.19": {
+"candidate_id": "388",
+"dry_run": false
+},
+"cl.20": {
+"candidate_id": "389",
+"dry_run": false
+},
+"cl.21": {
+"candidate_id": "390",
+"dry_run": false
+},
+"cl.22": {
+"candidate_id": "391",
+"dry_run": false
+},
+"cl.23": {
+"candidate_id": "392",
+"dry_run": false
+},
+"cl.24": {
+"candidate_id": "393",
+"dry_run": false
+},
+"code.0": {
+"candidate_id": "394",
+"dry_run": false
+},
+"code.1": {
+"candidate_id": "395",
+"dry_run": false
+},
+"code.1.r": {
+"candidate_id": 395,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01135",
+"suggested_slug": "stair-ramp-threshold-biomechanics-accessibility"
+},
+"code.1.l": {
+"exec_id": 421,
+"ref_id": "REF-01135",
+"changed": true,
+"edge_added": true,
+"candidates": [
+395
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": [
+416
+]
+},
+"code.2": {
+"candidate_id": "396",
+"dry_run": false
+},
+"code.3": {
+"candidate_id": "397",
+"dry_run": false
+},
+"code.4": {
+"candidate_id": "398",
+"dry_run": false
+},
+"code.5": {
+"candidate_id": "399",
+"dry_run": false
+},
+"code.6": {
+"candidate_id": "400",
+"dry_run": false
+},
+"code.7": {
+"candidate_id": "401",
+"dry_run": false
+},
+"code.8": {
+"candidate_id": "402",
+"dry_run": false
+},
+"code.9": {
+"candidate_id": "403",
+"dry_run": false
+},
+"code.10": {
+"candidate_id": "404",
+"dry_run": false
+},
+"code.11": {
+"candidate_id": "405",
+"dry_run": false
+},
+"code.12": {
+"candidate_id": "406",
+"dry_run": false
+},
+"code.13": {
+"candidate_id": "407",
+"dry_run": false
+},
+"code.14": {
+"candidate_id": "408",
+"dry_run": false
+},
+"code.15": {
+"candidate_id": "409",
+"dry_run": false
+},
+"code.16": {
+"candidate_id": "410",
+"dry_run": false
+},
+"code2.0": {
+"candidate_id": "411",
+"dry_run": false
+},
+"code2.1": {
+"candidate_id": "412",
+"dry_run": false
+},
+"code2.2": {
+"candidate_id": "413",
+"dry_run": false
+},
+"code2.3": {
+"candidate_id": "414",
+"dry_run": false
+},
+"code2.4": {
+"candidate_id": "415",
+"dry_run": false
+},
+"code2.5": {
+"candidate_id": "416",
+"dry_run": false
+},
+"epmc.0": {
+"candidate_id": "417",
+"dry_run": false
+},
+"epmc.1": {
+"candidate_id": "418",
+"dry_run": false
+},
+"epmc.2": {
+"candidate_id": "419",
+"dry_run": false
+},
+"co12.0": {
+"candidate_id": "420",
+"dry_run": false
+},
+"co12.1": {
+"candidate_id": "421",
+"dry_run": false
+},
+"c.rep": {
+"candidate_id": "422",
+"dry_run": false
+},
+"c.rep.r": {
+"candidate_id": 422,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01133",
+"suggested_slug": "stair-ramp-threshold-biomechanics-accessibility"
+},
+"c.rep.l": {
+"exec_id": 415,
+"ref_id": "REF-01133",
+"changed": true,
+"edge_added": true,
+"candidates": [
+422
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"c.add": {
+"candidate_id": "423",
+"dry_run": false
+},
+"c.add.r": {
+"candidate_id": 423,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01134",
+"suggested_slug": "stair-ramp-threshold-biomechanics-accessibility"
+},
+"c.add.l": {
+"exec_id": 415,
+"ref_id": "REF-01134",
+"changed": true,
+"edge_added": true,
+"candidates": [
+423
+],
+"results_admitted": {
+"was": 1,
+"now": 2
+},
+"other_admitting_execs": []
+},
+"c262": {
+"candidate_id": 262,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01133",
+"suggested_slug": "stair-ramp-threshold-biomechanics-accessibility"
+},
+"w1": {
+"candidate_id": "424",
+"dry_run": false
+},
+"w2": {
+"candidate_id": "425",
+"dry_run": false
+},
+"w3": {
+"candidate_id": "426",
+"dry_run": false
+},
+"w4": {
+"candidate_id": "427",
+"dry_run": false
+}
+}

@@ -1,0 +1,210 @@
+{
+"pm REF-01133 MOB": {
+"match_id": "session_2026-12-24-resea-REF-01133-MOB",
+"dry_run": false
+},
+"pm REF-01134 MOB": {
+"match_id": "session_2026-12-24-resea-REF-01134-MOB",
+"dry_run": false
+},
+"pm REF-01134 BLIND": {
+"match_id": "session_2026-12-24-resea-REF-01134-BLIND",
+"dry_run": false
+},
+"pm REF-01135 MOB": {
+"match_id": "session_2026-12-24-resea-REF-01135-MOB",
+"dry_run": false
+},
+"ls REF-01133 stair-ramp-threshold-biomechanics-accessibility": {
+"ref_id": "REF-01133",
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "13",
+"slug_status": "ACTIVE",
+"action": "backfilled",
+"relevance_note": "Forces to push a wheelchair up and down slopes of 6 to 18 percent, calculated and tried on a street of 15 to 16 percent, and rules for helpers.",
+"dry_run": false
+},
+"ls REF-01134 stair-ramp-threshold-biomechanics-accessibility": {
+"ref_id": "REF-01134",
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "14",
+"slug_status": "ACTIVE",
+"action": "backfilled",
+"relevance_note": "What disabled people's organisations object to in platform slopes of 3 and 5 percent, the federal office's trial at 2 and 6 percent, and limits of gap and height when boarding.",
+"dry_run": false
+},
+"ls REF-01135 stair-ramp-threshold-biomechanics-accessibility": {
+"ref_id": "REF-01135",
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "15",
+"slug_status": "ACTIVE",
+"action": "backfilled",
+"relevance_note": "Street slopes of over 3 and over 6 percent as barriers, mapped for one German town.",
+"dry_run": false
+},
+"ls REF-01133 mobility-built-environment": {
+"ref_id": "REF-01133",
+"slug": "mobility-built-environment",
+"local_ref_id": "5",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Movement of wheelchair users with helpers on steep station platforms.",
+"dry_run": false
+},
+"ls REF-01134 mobility-built-environment": {
+"ref_id": "REF-01134",
+"slug": "mobility-built-environment",
+"local_ref_id": "6",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Boarding from sloping platforms, platform width and gaps for wheelchair users.",
+"dry_run": false
+},
+"ls REF-01135 mobility-built-environment": {
+"ref_id": "REF-01135",
+"slug": "mobility-built-environment",
+"local_ref_id": "7",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Which streets of a hilly town exceed the slope a wheelchair user is assumed to manage.",
+"dry_run": false
+},
+"ls REF-01134 accessible-design-failures-poor-performance": {
+"ref_id": "REF-01134",
+"slug": "accessible-design-failures-poor-performance",
+"local_ref_id": "6",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Objections of disabled people's organisations to a new platform planned with a slope of 5 percent and a width of 2 m.",
+"dry_run": false
+},
+"ti REF-01133": {
+"translation_id": 947,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"ti REF-01134": {
+"translation_id": 948,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"ti REF-01135": {
+"translation_id": 949,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"dir66": {
+"parameter_id": 66,
+"canonical_en": "path slope along its length",
+"accessibility_direction": "lower_is_better",
+"direction_rationale": "The source states it: 'Jedes % weniger ist ein Gewinn!' (every % less is a gain), the Swiss centre for barrier-free building in the statement of Inclusion Handicap on a platform planned with a slope of 5 percent.",
+"direction_ref_id": "REF-01134",
+"dry_run": false
+},
+"dirgap": {
+"parameter_id": 68,
+"canonical_en": "horizontal gap between platform and vehicle",
+"accessibility_direction": "lower_is_better",
+"direction_rationale": "The source states it: 'Spaltbreiten sollen möglichst nahe Null sein' (gap widths should be as near to zero as possible), in the statement of Inclusion Handicap.",
+"direction_ref_id": "REF-01134",
+"dry_run": false
+},
+"conf": {
+"conflict_id": "CONF-0004",
+"dry_run": false
+},
+"con1": {
+"con_id": "CON-0012",
+"dry_run": false
+},
+"con2": {
+"con_id": "CON-0013",
+"dry_run": false
+},
+"g1": {
+"gap_id": "GAP-711",
+"dry_run": false
+},
+"g676": {
+"gap_id": "GAP-676",
+"appended": true,
+"status": "OPEN",
+"chars": 883
+},
+"g681": {
+"closed": "GAP-681",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 01:22",
+"resolved_by_session": "session_2026-12-24-research-run-3-parameter",
+"resolution_kind": "reason",
+"resolution_ref": "Extractions 501, 502 and 503 retired and written again as 940 and 941 under path slope (66) and 942 under length of a sloped path section (67), with their translations; the landing row 644, which hung on 502, was retired and written again as 943.",
+"dry_run": false
+},
+"g2": {
+"gap_id": "GAP-712",
+"dry_run": false
+},
+"g3": {
+"gap_id": "GAP-713",
+"dry_run": false
+},
+"g4": {
+"gap_id": "GAP-714",
+"dry_run": false
+},
+"fwd": {
+"exec_id": 428,
+"slug": null,
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false
+},
+"fwd.c": {
+"candidate_id": "428",
+"dry_run": false
+},
+"m1": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"m2": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"m3": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"m4": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"l1": {
+"ref_id": "REF-01136",
+"dry_run": false
+},
+"l2": {
+"ref_id": "REF-01137",
+"dry_run": false
+},
+"l3": {
+"ref_id": "REF-01138",
+"dry_run": false
+},
+"camp": {
+"candidate_id": 315,
+"was": "PENDING-VERIFICATION",
+"now": "PENDING-VERIFICATION",
+"admitted_ref_id": null,
+"suggested_slug": "accessible-design-failures-poor-performance"
+}
+}

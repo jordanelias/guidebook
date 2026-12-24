@@ -1,0 +1,380 @@
+[
+ {
+  "translation_id": 896,
+  "ref": "REF-01133",
+  "context": "calculated force in newtons for a helper to push a wheelchair and its user, together 100 kg, up a slope of 6 % at constant speed (first figure; the fourth is downhill); the report treats platforms above 6 % as ramps",
+  "german": "6 % 84 2 ∙ 42 34 2 ∙ 17",
+  "english": "6 %: 84 N in all uphill, 2 × 42 N by hand; 34 N in all downhill, 2 × 17 N by hand."
+ },
+ {
+  "translation_id": 897,
+  "ref": "REF-01133",
+  "context": "calculated force in newtons for a helper to push a wheelchair and its user, together 100 kg, up a slope of 12 % at constant speed (first figure; the fourth is downhill); the steepest slope the table gives to one helper",
+  "german": "12% 142 2 ∙ 71 92 2 ∙ 46",
+  "english": "12%: 142 N in all uphill, 2 × 71 N by hand; 92 N in all downhill, 2 × 46 N by hand."
+ },
+ {
+  "translation_id": 898,
+  "ref": "REF-01133",
+  "context": "one manual wheelchair of 17.2 kg with a test person of 78.1 kg, pushed by a helper on a street sloping about 15 to 16 %, force measured at one handle on 4 May 2022; the curves are printed without a table",
+  "german": "Messfahrten und entsprechende Rechnungen zeigen eine relativ gute Übereinstimmung",
+  "english": "Measured runs and the matching calculations agree relatively well."
+ },
+ {
+  "translation_id": 899,
+  "ref": "REF-01133",
+  "context": "a helper moving a wheelchair on a slope of more than 6 and up to 18 %",
+  "german": "Auf geneigten / schiefen Ebenen ist Schieben sicherer als Ziehen",
+  "english": "On inclined planes pushing is safer than pulling."
+ },
+ {
+  "translation_id": 900,
+  "ref": "REF-01133",
+  "context": "platforms sloping more than 6 and up to 18 % along their length",
+  "german": "Perron mit Längsgefällen > 6 % bis ≤ 18 % sind Rampen gleichzusetzen.",
+  "english": "Platforms with longitudinal slopes > 6 % up to ≤ 18 % are to be treated as ramps."
+ },
+ {
+  "translation_id": 901,
+  "ref": "REF-01133",
+  "context": "railway platform sloping along its length: the range in which a wheelchair user should move only with staff present; a condition, not a recommended slope",
+  "german": "Aus Sicherheitsgründen* sollen Personen im Rollstuhl die Perronbereiche mit Längsneigungen > 6 % bis ≤ 18 % nur in Anwesenheit und unter Aufsicht von Hilfspersonen der Transportunternehmung befahren.",
+  "english": "For safety reasons, people in wheelchairs should use platform areas with longitudinal slopes > 6 % up to ≤ 18 % only in the presence and under the supervision of helpers of the transport company."
+ },
+ {
+  "translation_id": 902,
+  "ref": "REF-01133",
+  "context": "railway platform sloping along its length: the range in which two helpers are needed and one never lets go; a condition, not a recommended slope",
+  "german": "In Perronlängsbereichen > 12 % ≤ 18 % hat eine der beiden Hilfspersonen auch beim Stillstehen beide Hände immer am Rollstuhl.",
+  "english": "In platform sections of > 12 % ≤ 18 % along their length, one of the two helpers always keeps both hands on the wheelchair, even when standing still."
+ },
+ {
+  "translation_id": 903,
+  "ref": "REF-01133",
+  "context": "railway platform whose steepest slope is more than 180 per mille, in the terms of reference set by the Swiss Federal Office of Transport",
+  "german": "Perrons in Längsneigung mit einer maximalen Neigung der Falllinie > 180‰ sind für Rollstühle nicht benutzbar.",
+  "english": "Sloping platforms with a maximum fall-line slope of > 180‰ are not usable for wheelchairs."
+ },
+ {
+  "translation_id": 904,
+  "ref": "REF-01133",
+  "context": "railway platform sloping along its length: the range in which a sharp turn while going downhill forwards may tip a wheelchair; a condition, not a recommended slope",
+  "german": "Bei allfälligen Vorwärtsfahrten abwärts in Perronbereichen mit Längsneigung zwischen 12 % ≤ 18 % sind abrupte Richtungswechsel von 90° infolge Kippgefahr* zu vermeiden.",
+  "english": "If travelling forwards downhill in platform areas with a longitudinal slope between 12 % ≤ 18 %, abrupt changes of direction of 90° are to be avoided because of the danger of tipping."
+ },
+ {
+  "translation_id": 905,
+  "ref": "REF-01133",
+  "context": "place on or beside a steep platform where a wheelchair user waits for staff; the slope is that of the steepest line",
+  "german": "Dieser Warteort kann auf oder ausserhalb der Perronzone angeordnet sein. Diese Fläche soll eine Falllinienneigung von max. 12 % aufweisen.",
+  "english": "This waiting place can be on or outside the platform zone. This area should have a fall-line slope of max. 12 %."
+ },
+ {
+  "translation_id": 906,
+  "ref": "REF-01133",
+  "context": "platform sloping more than 6 and up to 18 %",
+  "german": "Hierfür ist ein Warteort / Übernahmeort zu kennzeichnen, an welchem die Rollstuhlfahrenden auf das Hilfspersonal des Unternehmens warten oder beim Auslad geführt werden.",
+  "english": "For this a waiting place / handover place is to be marked, at which wheelchair users wait for the company's helpers or to which they are led when getting off."
+ },
+ {
+  "translation_id": 907,
+  "ref": "REF-01133",
+  "context": "platforms sloping more than 6 %, which have no raised edge; no height is given",
+  "german": "Solche müssten gemäss SIA 500 mit einer Randaufbordung als Absturzsicherung versehen sein.",
+  "english": "According to SIA 500, such [ramps] would have to be fitted with a raised edge as protection against falling off."
+ },
+ {
+  "translation_id": 908,
+  "ref": "REF-01133",
+  "context": "railway platform, slope across it for draining rain; said of common practice, not as a rule",
+  "german": "Aus Gründen des Ableitens von Meteowasser werden sie zusätzlich mit einem Quergefälle von max. 2% ausgeführt.",
+  "english": "To drain rainwater they are additionally built with a cross slope of max. 2%."
+ },
+ {
+  "translation_id": 909,
+  "ref": "REF-01133",
+  "context": "calculated force in newtons to push a wheelchair and its user, together 100 kg, up a slope of 18 % at constant speed (first figure; the fourth is downhill); from 13 % the table counts two helpers",
+  "german": "18% 199 2 ∙ 100 149 2 ∙ 75",
+  "english": "18%: 199, 2 ∙ 100 149, 2 ∙ 75 (table row in newtons: in all and by hand, uphill; then in all and by hand, downhill)"
+ },
+ {
+  "translation_id": 910,
+  "ref": "REF-01133",
+  "context": "difference in height between a platform and the entrance of a vehicle standing at it",
+  "german": "Die Fahrzeugeinstiegsskante und die Perronkante müssen als Geraden zueinander parallel verlaufen und dürfen eine maximale Höhendifferenz von 50 mm nicht überschreiten.",
+  "english": "The edge of the vehicle entrance and the platform edge must run as straight lines parallel to one another and must not exceed a maximum height difference of 50 mm."
+ },
+ {
+  "translation_id": 911,
+  "ref": "REF-01133",
+  "context": "passage from a sloping platform into a vehicle",
+  "german": "Die Schnittstelle Perron-Fahrzeug muss so beschaffen sein, dass deren Befahren kaum wahrgenommen wird und beide Antriebsräder immer kraftschlüssigen Bodenkontakt haben.",
+  "english": "The interface between platform and vehicle must be such that crossing it is hardly noticed and both drive wheels always have firm contact with the ground."
+ },
+ {
+  "translation_id": 912,
+  "ref": "REF-01133",
+  "context": "platforms and vehicles; no dimension is given",
+  "german": "Scooter benötigen gegenüber Rollstühlen wesentlich grössere Stand- und vor allem grössere Manövrierräume",
+  "english": "Compared with wheelchairs, scooters need considerably larger standing spaces and above all larger manoeuvring spaces."
+ },
+ {
+  "translation_id": 913,
+  "ref": "REF-01134",
+  "context": "statement of Inclusion Handicap, the umbrella association of Swiss disabled people's organisations, and the Swiss centre for barrier-free building, 11 May 2016, on a planned station platform sloping 5 % along its whole length",
+  "german": "Es ist sicher zu prüfen, ob die Steigung der Haltestelle noch verringert werden Kann. Jedes % weniger ist ein Gewinn!",
+  "english": "It should certainly be examined whether the slope of the stop can still be reduced. Every % less is a gain!"
+ },
+ {
+  "translation_id": 914,
+  "ref": "REF-01134",
+  "context": "statement of Inclusion Handicap, the umbrella association of Swiss disabled people's organisations, and the Swiss centre for barrier-free building, 11 May 2016, on a planned station platform sloping 5 % along its whole length",
+  "german": "Auch im Stillstand muss ein zur Längsneigung quergestellter Rollstuhl zwingend gesichert sein, sonst driftet er seitlich ab.",
+  "english": "Even at a standstill a wheelchair placed across the longitudinal slope must be secured, or it drifts off sideways."
+ },
+ {
+  "translation_id": 915,
+  "ref": "REF-01134",
+  "context": "statement of Inclusion Handicap, the umbrella association of Swiss disabled people's organisations, and the Swiss centre for barrier-free building, 11 May 2016, on a planned station platform sloping 5 % along its whole length",
+  "german": "Es wird vom Bau eines Perrons als Neubau mit einer Längsneigung von 5% auf der ganzen Länge des Perrons abgeraten, weil dies in der Praxis zu Problemen führen wird.",
+  "english": "We advise against building a new platform with a longitudinal slope of 5% over the whole length of the platform, because this will lead to problems in practice."
+ },
+ {
+  "translation_id": 916,
+  "ref": "REF-01134",
+  "context": "memorandum of the Swiss Federal Office of Transport, 29 June 2017, on a trial with two testers who were not practised wheelchair users, on a mobile rig; gap 75 mm, height difference 50 mm up and down; said of people with some experience of such entrances",
+  "german": "Das Ein- und Aussteigen für Rollstühle bei einer Perronlängsneigung von bis zu 6% unterscheidet sich nur unwesentlich von jener bei Perrons in einer horizontalen Ebene.",
+  "english": "Getting on and off with wheelchairs at a longitudinal platform slope of up to 6% differs only insignificantly from doing so at platforms on a horizontal plane."
+ },
+ {
+  "translation_id": 917,
+  "ref": "REF-01134",
+  "context": "memorandum of the Swiss Federal Office of Transport, 29 June 2017, on a trial with two testers who were not practised wheelchair users, on a mobile rig; platform slopes of 2 and 6 % with a cross slope of 2 %",
+  "german": "Ein Abdriften des Rollstuhls in die talseitige Richtung ist aufgrund des Hangabtriebs unumgänglich und muss mit ca. 21 N Gegenkraft aufgefangen werden. Dies stellt aber wider Erwarten kein grösseres Problem dar.",
+  "english": "Drifting of the wheelchair towards the downhill side is unavoidable because of the slope and must be countered with a force of about 21 N. Contrary to expectation, however, this is not a major problem."
+ },
+ {
+  "translation_id": 918,
+  "ref": "REF-01134",
+  "context": "ramps in buildings, as the office quotes the Swiss standard SIA 500",
+  "german": "hält in Ziffer 3.5.1.1 fest, dass Rampen zwar mit \"geringstmöglichen Gefälle\", aber mit max. 6% Neigung anzulegen sind.",
+  "english": "states in clause 3.5.1.1 that ramps are to be laid out with the \"smallest possible slope\", but with max. 6% inclination."
+ },
+ {
+  "translation_id": 919,
+  "ref": "REF-01134",
+  "context": "ramps in buildings, as the office quotes the Swiss standard SIA 500",
+  "german": "hält in Ziffer 3.5.1.1 fest, dass Rampen zwar mit \"geringstmöglichen Gefälle\", aber mit max. 6% Neigung anzulegen sind.",
+  "english": "states in clause 3.5.1.1 that ramps are to be laid out with the \"smallest possible slope\", but with max. 6% inclination."
+ },
+ {
+  "translation_id": 920,
+  "ref": "REF-01134",
+  "context": "ramps in buildings above 6 %, conditionally, as the office quotes the Swiss standard SIA 500; it says the same limit holds for ramps in stations over a rise of more than 1.50 m",
+  "german": "Über diesen Wert hinaus sind Neigungen von bis zu 12% gemäss der Norm bedingt zulässig",
+  "english": "Beyond this value, inclinations of up to 12% are conditionally permissible under the standard"
+ },
+ {
+  "translation_id": 921,
+  "ref": "REF-01134",
+  "context": "paths in public space, as the report's author quotes the Swiss standard SN 640 075, which was not read",
+  "german": "Ziff. 6.1 Längsneigung von Wegen - Neigung ≤ 6%:",
+  "english": "Clause 6.1 Longitudinal slope of paths - slope ≤ 6%:"
+ },
+ {
+  "translation_id": 922,
+  "ref": "REF-01134",
+  "context": "outdoor paths where space and construction require it, as the report's author quotes the Swiss standard SN 640 075, which was not read",
+  "german": "Wenn die räumlichen und baulichen Randbedingungen es erfordern, sind im Freien Neigungen bis 10%, bei überdachten Wegen bis 12% zulässig.",
+  "english": "Where the spatial and structural conditions require it, slopes of up to 10% are permissible outdoors and up to 12% on covered paths."
+ },
+ {
+  "translation_id": 923,
+  "ref": "REF-01134",
+  "context": "covered paths where space and construction require it, as the report's author quotes the Swiss standard SN 640 075, which was not read",
+  "german": "Wenn die räumlichen und baulichen Randbedingungen es erfordern, sind im Freien Neigungen bis 10%, bei überdachten Wegen bis 12% zulässig.",
+  "english": "Where the spatial and structural conditions require it, slopes of up to 10% are permissible outdoors and up to 12% on covered paths."
+ },
+ {
+  "translation_id": 924,
+  "ref": "REF-01134",
+  "context": "low kerbs that separate areas of a street, as the report's author quotes the Swiss standard SN 640 075, which was not read; he adds 5 mm of tolerance and calls 35 mm barrier-free at street slopes of up to 10 %",
+  "german": "Niedrige Randabschlüsse mit vertikalem Absatz von 30 mm Höhe",
+  "english": "Low edgings with a vertical step of 30 mm height"
+ },
+ {
+  "translation_id": 925,
+  "ref": "REF-01134",
+  "context": "level boarding at Swiss railway platforms; the limit is that of the European rule TSI PRM",
+  "german": "Spaltbreite maximal (≤) 75 mm",
+  "english": "Gap width at most (≤) 75 mm"
+ },
+ {
+  "translation_id": 926,
+  "ref": "REF-01134",
+  "context": "level boarding with a sliding step that extends to the platform edge, in everyday operation",
+  "german": "kann von einer Spaltbreite von rund 20 mm ausgegangen werden",
+  "english": "a gap width of about 20 mm can be assumed"
+ },
+ {
+  "translation_id": 927,
+  "ref": "REF-01134",
+  "context": "level boarding at Swiss railway platforms; the limit is that of the European rule TSI PRM",
+  "german": "Höhendifferenz maximal (≤) 50 mm",
+  "english": "Height difference at most (≤) 50 mm"
+ },
+ {
+  "translation_id": 928,
+  "ref": "REF-01134",
+  "context": "statement of Inclusion Handicap, the umbrella association of Swiss disabled people's organisations, and the Swiss centre for barrier-free building, 11 May 2016, on a planned station platform sloping 5 % along its whole length",
+  "german": "Die Nieveaudifferenzen Perron-Fahrzeug sollten daher möglichst gering sein und bestenfalls null sein.",
+  "english": "The height differences between platform and vehicle should therefore be as small as possible and at best zero."
+ },
+ {
+  "translation_id": 929,
+  "ref": "REF-01134",
+  "context": "statement of Inclusion Handicap, the umbrella association of Swiss disabled people's organisations, and the Swiss centre for barrier-free building, 11 May 2016, on a planned station platform sloping 5 % along its whole length",
+  "german": "Spaltbreiten sollen möglichst nahe Null sein.",
+  "english": "Gap widths should be as near to zero as possible."
+ },
+ {
+  "translation_id": 930,
+  "ref": "REF-01134",
+  "context": "memorandum of the Swiss Federal Office of Transport, 29 June 2017, on a trial with two testers who were not practised wheelchair users, on a mobile rig; the sign is a white wheelchair on blue overhead, the marking yellow on the platform",
+  "german": "sind auf dem Perron in Längsneigung eine Beschilderung und eine Markierung bei der Einstiegstelle bei der Fahrzeugtüre für den Rollstuhleinstieg gemäss Art. 7 VAböV zu realisieren.",
+  "english": "on the sloping platform a sign and a marking are to be provided at the boarding point by the vehicle door for wheelchair boarding, in accordance with Art. 7 VAböV."
+ },
+ {
+  "translation_id": 931,
+  "ref": "REF-01134",
+  "context": "statement of Inclusion Handicap, the umbrella association of Swiss disabled people's organisations, and the Swiss centre for barrier-free building, 11 May 2016, on a planned station platform sloping 5 % along its whole length; answer to a plan for recesses with benches",
+  "german": "Nischen erschweren das Zurechtfinden für Sehbehinderte und Blinde massgebend.",
+  "english": "Recesses make finding one's way considerably harder for people with low vision and blind people."
+ },
+ {
+  "translation_id": 932,
+  "ref": "REF-01134",
+  "context": "statement of Inclusion Handicap, the umbrella association of Swiss disabled people's organisations, and the Swiss centre for barrier-free building, 11 May 2016, on a planned station platform sloping 5 % along its whole length; surface of the platform",
+  "german": "Keine Materiale mit Lochungen oder Schlitzen, dies verschlechtert die Taktilität zu Sicherheitslinie und bedeutet Verletzungsgefahr für die Füsse der Führhunde.",
+  "english": "No materials with holes or slots; this makes the safety line harder to feel and means a risk of injury to the feet of guide dogs."
+ },
+ {
+  "translation_id": 933,
+  "ref": "REF-01134",
+  "context": "statement of Inclusion Handicap, the umbrella association of Swiss disabled people's organisations, and the Swiss centre for barrier-free building, 11 May 2016, on a planned station platform sloping 5 % along its whole length; ticket machine at the top of the ramp",
+  "german": "Vor den Automaten muss eine waagrechte Fläche siehe Norm SIA 500 Kap. 7.4.1 und 7.4.2 haben, die Bedienhöhen können sonst nicht eingehalten werden und das Handling ist sehr erschwert mit Steigung (u.a. erhöhte Kippgefahr!)",
+  "english": "In front of the machines there must be a level area, see standard SIA 500 sections 7.4.1 and 7.4.2; otherwise the operating heights cannot be kept, and handling is made very difficult by a slope (among other things a greater danger of tipping!)"
+ },
+ {
+  "translation_id": 934,
+  "ref": "REF-01134",
+  "context": "statement of Inclusion Handicap, the umbrella association of Swiss disabled people's organisations, and the Swiss centre for barrier-free building, 11 May 2016, on a planned station platform sloping 5 % along its whole length; where a level area meets the slope",
+  "german": "Ja, es gibt diverse Beispiele für auf Null auslaufende Stufen oder Absätze. Diese sind jedoch sowohl für Sehbehinderte und Blinde als auch für Rollstuhlfahrer keine optimale Lösung.",
+  "english": "Yes, there are various examples of steps or edges that run out to zero. These, however, are not an optimal solution either for people with low vision and blind people or for wheelchair users."
+ },
+ {
+  "translation_id": 935,
+  "ref": "REF-01135",
+  "context": "streets and paths; the authors cite DIN 18040-3, which was not read",
+  "german": "Bereits Steigungsveränderungen von über 3 % machen eine Route nur eingeschränkt oder gar nicht mehr nutzbar (DIN 18040-3).",
+  "english": "Even changes in slope of more than 3 % make a route usable only to a limited extent or no longer at all (DIN 18040-3)."
+ },
+ {
+  "translation_id": 936,
+  "ref": "REF-01135",
+  "context": "streets; limit of a class on a map, taken from DIN 18040-3, which was not read",
+  "german": "Die Klassifikation der Steigungen wurde in Anlehnung an die DIN 18040-3 für Rollstuhlfahrer (6 %)",
+  "english": "The classification of the slopes was based on DIN 18040-3 for wheelchair users (6 %)"
+ },
+ {
+  "translation_id": 937,
+  "ref": "REF-01135",
+  "context": "streets; said in giving a reason for mapping the greatest slope of each section as well as the mean, with no test or source",
+  "german": "Insbesondere für mobilitätseingeschränkte Personen sind selbst kurze und große Steigungen kaum zu bewältigen.",
+  "english": "For people with limited mobility in particular, even short, large slopes are hardly manageable."
+ },
+ {
+  "translation_id": 938,
+  "ref": "REF-01135",
+  "context": "streets; stated without a test or source",
+  "german": "Gerade Steigungen sind insbesondere für ältere und mobilitätseingeschränkte Menschen sowie Rollstuhlfahrer eine enorme Erschwernis.",
+  "english": "Slopes in particular are an enormous difficulty, especially for older people and people with limited mobility and for wheelchair users."
+ },
+ {
+  "translation_id": 939,
+  "ref": "REF-01135",
+  "context": "centre of a hilly German town, slopes computed from terrain data in sections of 10 m, against a limit of 6 % for wheelchair users; the authors checked only single streets on site and report large deviations within sections",
+  "german": "Es wird deutlich, dass selbst in dem kleinen Ausschnitt des Untersuchungsgebietes der Stadt Wetter sehr viele Straßen nicht passierbar sind.",
+  "english": "It becomes clear that even in the small extract of the study area of the town of Wetter very many streets are not passable."
+ },
+ {
+  "translation_id": 940,
+  "ref": "REF-01120",
+  "context": "sloped traffic route in a workplace; the text says a ramp under DIN 18040-1 4.3.8 is a separate structure this rule does not treat",
+  "german": "Schrägrampen (geneigte Verkehrswege nach ASR A1.8 Punkt 3.23), die von Beschäftigten mit einem Rollator oder einem Rollstuhl benutzt werden, dürfen eine Längsneigung von 6 % nicht überschreiten.",
+  "english": "Sloped ramps (inclined traffic routes under ASR A1.8 point 3.23) used by employees with a rollator or a wheelchair must not exceed a longitudinal slope of 6%."
+ },
+ {
+  "translation_id": 941,
+  "ref": "REF-01120",
+  "context": "slope of a traffic route above which landings are required; a condition, not a limit",
+  "german": "Bei einer Längsneigung von mehr als 3 % sind ab 10 m Länge Podeste mit einer nutzbaren Länge von mindestens 1,50 m vorzusehen.",
+  "english": "With a longitudinal slope of more than 3%, landings with a usable length of at least 1.50 m are to be provided from a length of 10 m."
+ },
+ {
+  "translation_id": 942,
+  "ref": "REF-01120",
+  "context": "length of a sloped traffic route from which landings are required, where the slope is more than 3 %",
+  "german": "Bei einer Längsneigung von mehr als 3 % sind ab 10 m Länge Podeste mit einer nutzbaren Länge von mindestens 1,50 m vorzusehen.",
+  "english": "With a longitudinal slope of more than 3%, landings with a usable length of at least 1.50 m are to be provided from a length of 10 m."
+ },
+ {
+  "translation_id": 943,
+  "ref": "REF-01134",
+  "context": "railway platform sloping along its length, boarding a train; objection of two organisations to a rule that offers help from 6 %, quoted by the report's author, who answers that they name no study",
+  "german": "Ein Längsgefälle von mehr als 3% kann aufgrund der Querneigung während des Manövers bereits erhebliche Schwierigkeiten beim Überbrücken von Resthöhen und Spalten verursachen, dieses Problem beginnt nicht erst bei 6%.",
+  "english": "A longitudinal slope of more than 3% can, because of the cross slope during the manoeuvre, already cause considerable difficulty in bridging remaining heights and gaps; this problem does not begin only at 6%."
+ },
+ {
+  "translation_id": 944,
+  "ref": "REF-01134",
+  "context": "statement of Inclusion Handicap, the umbrella association of Swiss disabled people's organisations, and the Swiss centre for barrier-free building, 11 May 2016, on a planned station platform sloping 5 % along its whole length; the office answers that the standard SIA 500 allows ramps of up to 6 %",
+  "german": "Insbesondere das Befahren der 5% als Steigung auf einer so grossen Länge ist für Handrollstuhlfahrer nur sehr schwer zu bewältigen; das Befahren der 5% als Gefälle stellt ein weniger grosses Problem dar.",
+  "english": "In particular, travelling up the 5% over such a great length is very hard for users of manual wheelchairs to manage; travelling down the 5% is less of a problem."
+ },
+ {
+  "translation_id": 945,
+  "ref": "REF-01134",
+  "context": "statement of Inclusion Handicap, the umbrella association of Swiss disabled people's organisations, and the Swiss centre for barrier-free building, 11 May 2016, on a planned station platform sloping 5 % along its whole length; width of the platform",
+  "german": "2m sind nicht nur wenig im Zusammenhang mit Rollstuhlfahrern. Schon ein mässiges Personenaufkommen wartender Fahrgäste kann bei einem 2m breiten Perron zu gefährlichen Situationen führen.",
+  "english": "2m are little not only in connection with wheelchair users. Even a moderate number of waiting passengers can lead to dangerous situations on a 2m wide platform."
+ },
+ {
+  "translation_id": 946,
+  "ref": "REF-01120",
+  "context": "landing on a sloped traffic route of 10 m or more with a slope of more than 3 %",
+  "german": "Bei einer Längsneigung von mehr als 3 % sind ab 10 m Länge Podeste mit einer nutzbaren Länge von mindestens 1,50 m vorzusehen.",
+  "english": "With a longitudinal slope of more than 3%, landings with a usable length of at least 1.50 m are to be provided from a length of 10 m."
+ },
+ {
+  "translation_id": 947,
+  "ref": "REF-01133",
+  "context": "title",
+  "german": "Untersuchungsbericht zur Sicherheit Rollstuhlzugang bei Bahnperrons mit Längsneigungen",
+  "english": "Investigation report on safety: wheelchair access at railway platforms with longitudinal slopes"
+ },
+ {
+  "translation_id": 948,
+  "ref": "REF-01134",
+  "context": "title",
+  "german": "Untersuchungsbericht zur Sicherheit Rollstuhlzugang bei Bahnperrons mit Längsneigungen > 6% bis ≤18% Nachtrag",
+  "english": "Investigation report on safety: wheelchair access at railway platforms with longitudinal slopes > 6% to ≤18%, addendum"
+ },
+ {
+  "translation_id": 949,
+  "ref": "REF-01135",
+  "context": "title",
+  "german": "Identifizierung von Steigungen als Barrieren für mobilitätseingeschränkte Personen",
+  "english": "Identifying slopes as barriers for people with limited mobility"
+ }
+]
