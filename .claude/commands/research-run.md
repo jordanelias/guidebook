@@ -79,15 +79,38 @@ python3 -c "import sqlite3; c=sqlite3.connect('file:data/guidebook.db?mode=ro',u
 FROM adversarial_findings f JOIN adversarial_passes p USING (pass_id) WHERE f.disposition='REPAIRED' AND p.pass_id=(SELECT max(pass_id) FROM adversarial_passes WHERE subject_session LIKE '%-research-run-%')''').fetchall())"
 ```
 
-Run it before this run's own pass is recorded. Repair what the critic sustains in a second migration, or record the dispute with its reason.
+Run it before this run's own pass is recorded.
+
+**7b. Opus adjudication and quality control, before anything is merged** (owner, 2026-12-24). A further Opus instance
+(a subagent, `model: opus`) that wrote none of the rows decides each of the critic's findings, sustained or disputed with its
+reason, and checks the run's rows itself: figures against the source text, the translations it has reason to doubt, the
+grades, and every hand fix. It corrects what it finds wrong, through a verb where one exists and otherwise by hand within
+section 4 of the plan. Repairs go in a second migration. **Every correction is tied to the register:** the problem is a line
+in `issues.jsonl`, each cell changed by hand a line in `spot-repairs.jsonl` with the same `issue_key`, its `reason` saying
+what the solution is, and `load-issues` files both, so that `db.py issues` shows the fix under its row.
 
 **8. Close.** `/batch-done`, with `load-issues` for this session's folder. Write `sessions/<session>.md` and its attestation as the last run did: what was admitted, the judgments the
 owner may want to look at, the critic's findings, what was not done and why, returns to an earlier stage. Commit transcripts and logs with the work. Run `scripts/preflight.sh`.
 Run `db.py next-run` once more on the migrated database: the item just done must be gone from it, or the record says what it still owes.
 
-**9. One pull request,** titled `research run: <item>`, ready for review, opened last. Unsubscribe from it at once (unsubscribe_pr_activity) and do not
-watch it. It holds rows and records only. The owner, or the session the owner names, merges it. In its text give what was admitted, the coverage reads `/batch-done`
-prints, open questions by OD-n, and what `next-run` names next.
+**9. One pull request, merged by the run** (owner, 2026-12-24: "let each run merge its own once tests pass"). Titled
+`research run: <item>`, ready for review, opened last. Unsubscribe from it at once (unsubscribe_pr_activity) and schedule no
+check-in. It holds rows and records only. In its text give what was admitted, the coverage reads `/batch-done` prints, the
+adjudication's outcome, open questions by OD-n, and what `next-run` names next. Then wait for its tests, in calls of under
+ten minutes each, and merge:
+
+```
+h=$(git rev-parse HEAD)
+until [ "$(gh api "repos/jordanelias/guidebook/actions/runs?head_sha=$h" -q '[.workflow_runs[].status]|unique|join(",")')" = completed ]; do sleep 30; done
+gh api "repos/jordanelias/guidebook/actions/runs?head_sha=$h" -q '.workflow_runs[].conclusion'
+git fetch -q origin main && git diff --name-only "$(git merge-base HEAD origin/main)" origin/main -- 'scripts/migrations/data_*'
+gh api -X PUT "repos/jordanelias/guidebook/pulls/<number>/merge" -f merge_method=merge -f sha="$h"
+```
+
+Merge only if every conclusion is `success`, the `git diff` line prints nothing and step 7b is done. If a test is red, repair
+the run's own rows by a further migration and wait again; never skip or weaken a test. If it cannot be made green, or `main`
+has gained data rows meanwhile, leave the pull request open, say why in it, and stop: no later run starts until it is dealt
+with.
 
 **The repository is public.** Everything committed can be read by anyone, transcripts and command logs included. Never type the owner's e-mail address into a
 command, a query or a file, nor give one to a service that asks for contact details. Do not commit a large PDF or page: the retrieval log says where it came from.

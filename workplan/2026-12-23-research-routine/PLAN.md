@@ -180,6 +180,9 @@ research pull request is open at a time.
 - **OD-161** (owner, 2026-12-23): three runs by hand, then daily. Sessions may be spawned for those runs.
   `[ASSUMPTION: the owner merges each run's pull request before the next starts — the question of who merges was not answered]`
 - **OD-171** (owner, 2026-12-23): cover everything once first.
+- **OD-173** (owner, 2026-12-24): one run an hour.
+- **OD-174** (owner, 2026-12-24): each run merges its own pull request once its tests pass, after an Opus adjudication and
+  quality-control pass whose fixes are filed under their register rows. This replaces the assumption under OD-161 above.
 
 The three runs by hand start before steps 1 to 4 are built. What they meet is kept in the session files that the
 register will be loaded from, so nothing is lost by the order.
