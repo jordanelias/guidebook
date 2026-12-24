@@ -1,0 +1,66 @@
+{
+ "650": {
+  "disposition": "REPAIRED",
+  "reason": "Right. 2210, 2211, 2212, 2220, 2221, 2223, 2226, 2233 to 2237, 2248 to 2250, 2254 and 2180 repeat a named standard or rule; all are findings now, and so are 2238, 2240 and 2241, presumed to repeat the standard. The engine names no governing source for parameter 92 any more. Rows of earlier runs: GAP-864."
+ },
+ "651": {
+  "disposition": "REPAIRED",
+  "reason": "Right. 2210 to 2212 are reported figures now; the federation's own (2213, 2214, 2216) stay its claims."
+ },
+ "652": {
+  "disposition": "REPAIRED",
+  "reason": "Right. 1856, 1870, 1899, 1925, 1927, 1928, 1929, 1968, 1969 and 1978 are findings; REF-01161 no longer governs parameter 5. The least corridor width in the same sentence stays out for the reason given in GAP-846."
+ },
+ "653": {
+  "disposition": "REPAIRED",
+  "reason": "Right about the trail; the figures are true. The five missing pages were rendered and looked at, the drawing rows name the render of their own page, and scan 200 lists all renders."
+ },
+ "654": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted in part. Rows added: 2267 to 2273, 2286 to 2293, 2294 to 2299. Not added: the rib of 6 mm, because parameter 19 is by its definition of a directional surface and this one warns; the mirror and the table space, which no parameter holds. GAP-863 and the note of scan 199 say so."
+ },
+ "655": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted but for one point. 2185, 2201, 2238, 2240, 2241, 2246, 2193, 2195, 2204 and observation 700 corrected; 2159 and 2160 written again as 2307 and 2308 under a new parameter, washbasin rim height. 2058 stays: more than 100 mm is not allowed without a guard rail, which is a limit, and its setting says the rest."
+ },
+ "656": {
+  "disposition": "REPAIRED",
+  "reason": "Right. Harm rows 2274, 2275, 2276, 2278, 2280 to 2285 added, and claims 2277 and 2279; the flags of searches 481 and 482 and of candidates 553, 554, 563, 567 and 585 raised."
+ },
+ "657": {
+  "disposition": "PROVISIONAL-DISPUTED",
+  "reason": "True on the day, and no fault of a row: the session record and its attestation are written when the run is closed, after the adjudication. The author must write them before the pull request."
+ },
+ "658": {
+  "disposition": "PROVISIONAL-DISPUTED",
+  "reason": "True on this branch. Pull request 308 entered OD-179 in the ledger and was merged at 14:43 UTC on 2026-12-24; no row to repair."
+ },
+ "659": {
+  "disposition": "REPAIRED",
+  "reason": "Right. Rows 2286, 2287, 2291 to 2293 and 2300 to 2305 added. The verdicts on tables have no row, because no term holds them; the note of scan 199 says so."
+ },
+ "660": {
+  "disposition": "REPAIRED",
+  "reason": "Right in the main. The fourth author of REF-01172 is spelt as in the byline, with the other spelling in the notes; the two signatories of REF-01173 are contributors; titles of candidates 563 and 584 corrected. The dates of 571, 574 and 577 are true to the search tool's written answers, and the notes say so."
+ },
+ "661": {
+  "disposition": "REPAIRED",
+  "reason": "Right that the saved lists do not bear the notes out; the search tool's written answers in the transcript do. The notes say where the words come from; five documents passed over are staged (587 to 591)."
+ },
+ "662": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted in part. Four definitions reworded. The names stay: a name first met in English must be a piece of the phrase the source uses (OR-17). TERM-360 stays beside TERM-261, which is one kind of it. Width and length in one parameter: GAP-865, to be split before any direction is set."
+ },
+ "663": {
+  "disposition": "REPAIRED",
+  "reason": "Right. CON-0036 says now what rows 2205 and 2206 say."
+ },
+ "664": {
+  "disposition": "REPAIRED",
+  "reason": "Right. The links to MS and PAIN are withdrawn; so is the like link to SCI on row 2144, for which the function of touch now stands."
+ },
+ "665": {
+  "disposition": "PROVISIONAL-DISPUTED",
+  "reason": "True: 52 log lines, not 49. A closed record of another run; the figure is corrected in this run's quality-control report and no row depends on it."
+ }
+}
