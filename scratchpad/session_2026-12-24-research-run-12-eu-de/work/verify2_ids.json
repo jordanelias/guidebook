@@ -1,0 +1,223 @@
+{
+"v3496": {
+"extraction_id": 3496,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v3594": {
+"extraction_id": 3594,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v3674": {
+"extraction_id": 3674,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v3675": {
+"extraction_id": 3675,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v3702": {
+"extraction_id": 3702,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v3746": {
+"extraction_id": 3746,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v3827": {
+"extraction_id": 3827,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v3958": {
+"extraction_id": 3958,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v4024": {
+"extraction_id": 4024,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v4028": {
+"extraction_id": 4028,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v4031": {
+"extraction_id": 4031,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v4038": {
+"extraction_id": 4038,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v4039": {
+"extraction_id": 4039,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v4065": {
+"extraction_id": 4065,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v4068": {
+"extraction_id": 4068,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v4069": {
+"extraction_id": 4069,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"v4075": {
+"extraction_id": 4075,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rv2811": {
+"translation_id": 2811,
+"status": "reviewed",
+"dry_run": false
+},
+"rv2812": {
+"translation_id": 2812,
+"status": "reviewed",
+"dry_run": false
+},
+"rv2813": {
+"translation_id": 2813,
+"status": "reviewed",
+"dry_run": false
+},
+"rv2814": {
+"translation_id": 2814,
+"status": "reviewed",
+"dry_run": false
+},
+"rv2816": {
+"translation_id": 2816,
+"status": "reviewed",
+"dry_run": false
+},
+"rv2817": {
+"translation_id": 2817,
+"status": "reviewed",
+"dry_run": false
+},
+"rv2819": {
+"translation_id": 2819,
+"status": "reviewed",
+"dry_run": false
+},
+"rv2821": {
+"translation_id": 2821,
+"status": "reviewed",
+"dry_run": false
+},
+"rv2822": {
+"translation_id": 2822,
+"status": "reviewed",
+"dry_run": false
+},
+"rv2823": {
+"translation_id": 2823,
+"status": "reviewed",
+"dry_run": false
+},
+"rv2824": {
+"translation_id": 2824,
+"status": "reviewed",
+"dry_run": false
+},
+"rv2825": {
+"translation_id": 2825,
+"status": "reviewed",
+"dry_run": false
+},
+"rv2826": {
+"translation_id": 2826,
+"status": "reviewed",
+"dry_run": false
+},
+"rv2827": {
+"translation_id": 2827,
+"status": "reviewed",
+"dry_run": false
+},
+"rv2828": {
+"translation_id": 2828,
+"status": "reviewed",
+"dry_run": false
+},
+"rv2829": {
+"translation_id": 2829,
+"status": "reviewed",
+"dry_run": false
+},
+"rv2830": {
+"translation_id": 2830,
+"status": "reviewed",
+"dry_run": false
+}
+}

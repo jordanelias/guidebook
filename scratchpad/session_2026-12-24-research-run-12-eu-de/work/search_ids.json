@@ -1,0 +1,122 @@
+{
+"s1": {
+"exec_id": 521,
+"slug": "jurisdiction-matrix-accessibility-standards",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-12-eu-de/e432c77556d33cee.json"
+},
+"s2": {
+"exec_id": 522,
+"slug": "visual-impairment-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-12-eu-de/ae75eff38ceaeb25.json"
+},
+"s3": {
+"exec_id": 523,
+"slug": "jurisdiction-matrix-accessibility-standards",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-12-eu-de/f7fb944cce352294.json"
+},
+"s4": {
+"exec_id": 524,
+"slug": "jurisdiction-matrix-accessibility-standards",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-12-eu-de/7a3066b0d4339cc4.json"
+},
+"s5": {
+"exec_id": 525,
+"slug": "jurisdiction-matrix-accessibility-standards",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-12-eu-de/d579dc126fee1454.json"
+},
+"s6": {
+"exec_id": 526,
+"slug": "acoustics-speech-intelligibility-disability",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-12-eu-de/04939349d4334a73.json"
+},
+"s7": {
+"exec_id": 527,
+"slug": "neurodivergent-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-12-eu-de/d3ecf092e0ba1527.json"
+},
+"s8": {
+"exec_id": 528,
+"slug": "jurisdiction-matrix-accessibility-standards",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-12-eu-de/0643eb9d68fb6e96.json"
+},
+"s9": {
+"exec_id": 529,
+"slug": "accessible-circulation-geometry",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-12-eu-de/dc23aa739df2f1cd.json"
+},
+"s10": {
+"exec_id": 530,
+"slug": "accessible-circulation-geometry",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-12-eu-de/920514d5bc8c4052.json"
+},
+"s11": {
+"exec_id": 531,
+"slug": "visual-impairment-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-12-eu-de/299c10946ca4b773.json"
+},
+"s12": {
+"exec_id": 532,
+"slug": "ot-built-environment-interface",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-12-eu-de/344fd1da20630cb2.json"
+}
+}

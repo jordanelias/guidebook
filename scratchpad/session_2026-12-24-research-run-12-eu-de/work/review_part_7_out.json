@@ -1,0 +1,167 @@
+{
+ "checked": 119,
+ "faults": [
+  {
+   "id": 3918,
+   "key": "t.nat",
+   "field": "setting",
+   "problem": "The German gives two alternatives joined by \"oder\": the way is clearly designed, OR it is laid out with natural elements. The setting takes the first as a precondition of the second, so the row reads as if both were needed. It also never says what the condition releases.",
+   "correct": "barrier-free ways of a railway station; one of two cases in which tactile floor indicators may be left out, the other being that the way is clearly designed"
+  },
+  {
+   "id": 3918,
+   "key": "t.nat",
+   "field": "value",
+   "problem": "The first alternative (\"eindeutig gestaltet\") is dropped and the relative clause that defines the edges and surfaces is cut.",
+   "correct": "eindeutig gestaltet oder mit natürlichen Elementen angelegt ist, wie Kanten und Oberflächen, die sich taktil und visuell verfolgen lassen"
+  },
+  {
+   "id": 3971,
+   "key": "t.xsafe",
+   "field": "value",
+   "problem": "The wording stops at \"müssen so betrieben werden\" (must be operated so) and loses what the operation must achieve; the third way of complying is left without content.",
+   "correct": "bewacht sein; andernfalls müssen unter Beachtung der nationalen Vorschriften Ausrüstungen vorhanden sein, die blinden oder sehbehinderten Menschen das sichere Überqueren ermöglichen, und/oder die niveaugleichen Überquerungen müssen so betrieben werden, dass sie von sehbehinderten Menschen sicher überquert werden können"
+  },
+  {
+   "id": 3944,
+   "key": "t.sgr",
+   "field": "measure",
+   "problem": "\"digital display: a control or meter that shows its state only on a screen\" is not what the clause is about: it is about departure information, printed or on a screen, that can be read from a height of 160 cm.",
+   "correct": "A measure for the height from which information can be read (departure information readable from 160 cm); not digital display."
+  },
+  {
+   "id": 3989,
+   "key": "t.ligw",
+   "field": "measure",
+   "problem": "The definition is of outdoor light that brings out steps, doors and entrances, which is paragraph (1) of 4.2.1.9. This row is paragraph (2): lighting along barrier-free ways, indoors as well as outdoors, adapted to the visual needs of passengers.",
+   "correct": "A measure for lighting along an accessible way suited to what people need to see; not lighting that brings out steps, doors and entrances outdoors."
+  },
+  {
+   "id": 3995,
+   "key": "t.both",
+   "field": "measure",
+   "problem": "The clause asks that visual and spoken information agree with each other; it does not ask that every item be given to two senses, as the definition says.",
+   "correct": "A measure for agreement between visual and spoken information; not two-senses principle."
+  },
+  {
+   "id": 3995,
+   "key": "t.both",
+   "field": "quote",
+   "problem": "The quote breaks off inside a bracket: \"(siehe\".",
+   "correct": "Es sind betriebliche Regelungen umzusetzen, die die Kohärenz zwischen wesentlichen visuellen und gesprochenen Informationen gewährleisten (siehe Abschnitte 4.2.1.10 und 4.2.1.11)."
+  },
+  {
+   "id": 3995,
+   "key": "t.both",
+   "field": "english",
+   "problem": "The translation breaks off inside a bracket: \"(see\".",
+   "correct": "Operating rules are to be put in place that ensure consistency between essential visual and spoken information (see sections 4.2.1.10 and 4.2.1.11)."
+  },
+  {
+   "id": 3988,
+   "key": "t.aud",
+   "field": "setting",
+   "problem": "The clause permits these devices; it does not require them. The row is a claim with a bare noun as value and nothing that says so, and it omits the next sentence of the clause: solutions used as an alternative are to be treated as innovative solutions.",
+   "correct": "guidance along barrier-free ways of a railway station; allowed, not required, in addition to or instead of tactile floor indicators; where used instead, to be treated as an innovative solution"
+  },
+  {
+   "id": 3997,
+   "key": "t.prct",
+   "field": "measure",
+   "problem": "The definition says the surface differs from the floor beside it. The clause asks for markings on the ramp that contrast within themselves (\"in sich selbst in Kontrast\"), whatever the floor beside it.",
+   "correct": "A measure for markings on a ramp that contrast within themselves; not contrast with the floor beside it."
+  },
+  {
+   "id": 3992,
+   "key": "t.xslo",
+   "field": "setting",
+   "problem": "The exception that limits the clause is missing: steep slopes are allowed for ramps over short distances.",
+   "correct": "crossing over the tracks in a railway station; steep slopes allowed only for ramps over short distances"
+  },
+  {
+   "id": 3979,
+   "key": "t.pls.2",
+   "field": "setting",
+   "problem": "1200 mm is not the whole length asked for: the same paragraph adds 50 mm of length for the feet from a height of 100 mm above the lift floor.",
+   "correct": "lift that raises a wheelchair from a platform into a train; length at floor level, with a further 50 mm for the feet from 100 mm above the lift floor"
+  },
+  {
+   "id": 3875,
+   "key": "s.flush",
+   "field": "measure",
+   "problem": "\"level threshold: zero-step entry at doorway\" is not what the clause is about: no doorway is involved, and \"ramped\" or \"blended\" satisfies it as well as \"flush\".",
+   "correct": "A measure for the transition between a vehicle surface and a footway (flush, ramped or blended); not level threshold."
+  },
+  {
+   "id": 3876,
+   "key": "s.lvwarn",
+   "field": "setting",
+   "problem": "The condition is missing: the bands or warning TGSI are required only where the level changes, not on floors along accessible routes in general.",
+   "correct": "floors along accessible routes, where there is a change in level"
+  },
+  {
+   "id": 3785,
+   "key": "s.encl",
+   "field": "value",
+   "problem": "The third prohibition, (c), is dropped although the list is given as the whole content of the clause.",
+   "correct": "must not: (a) obstruct controls; (b) interfere with a person transferring from a wheelchair; and (c) have tracks mounted on the bathtub rim or edges of shower pans or the shower area"
+  },
+  {
+   "id": 3785,
+   "key": "s.encl",
+   "field": "quote",
+   "problem": "Cut before (c); extend it to match the value.",
+   "correct": "Enclosures for bathtubs and showers must not: (a) obstruct controls; (b) interfere with a person transferring from a wheelchair; and (c) have tracks mounted on the bathtub rim or edges of shower pans or the shower area."
+  },
+  {
+   "id": 3882,
+   "key": "s.lgap",
+   "field": "setting",
+   "problem": "The Note to 4.8.3.1 that limits the clause is missing.",
+   "correct": "grab bar in a lift car, at a corner where it is not continuous; it need not extend across a vertical control panel if that would obstruct maintenance of the panel"
+  },
+  {
+   "id": 3884,
+   "key": "s.shn",
+   "field": "setting",
+   "problem": "The Note exempts more than is listed (children's toilets, homes for the aged and welfare homes are missing), and clause 5.1.9, which lets cubicles take the place of the individual room, is not mentioned.",
+   "correct": "groups of toilets with showers; not children's toilets, hospital wards, nursing homes, homes for the aged, welfare homes and living quarters of workers' dormitories; where one level has two or more groups of showers, cubicles in the men's and women's shower areas may replace it if one individual shower room remains on that level"
+  },
+  {
+   "id": 3885,
+   "key": "s.sgn1",
+   "field": "setting",
+   "problem": "The list of exempt buildings is given as complete but leaves out homes for the aged, welfare homes, warehouses, workshops and industrial buildings. The entrances to ordinary toilets that contain accessible cubicles are missing too.",
+   "correct": "toilet, changing and shower rooms for disabled people, and entrances to toilets that contain accessible toilet or shower cubicles; not in housing, schools below college with their hostels, nursing homes, homes for the aged, welfare homes, factories, workshops, warehouses, industrial buildings and purpose-built workers' dormitories"
+  },
+  {
+   "id": 3886,
+   "key": "s.sgn2",
+   "field": "setting",
+   "problem": "The list of exempt buildings is given as complete but leaves out homes for the aged, welfare homes, warehouses, workshops and industrial buildings.",
+   "correct": "ordinary toilets for men and women; not in housing, schools below college with their hostels, nursing homes, homes for the aged, welfare homes, factories, workshops, warehouses, industrial buildings and purpose-built workers' dormitories"
+  },
+  {
+   "id": 3893,
+   "key": "s.whookp",
+   "field": "setting",
+   "problem": "Clause 5.2.2 covers accessible changing rooms as well as toilet rooms.",
+   "correct": "coat hooks in a toilet room or changing room for disabled people"
+  },
+  {
+   "id": 4002,
+   "key": "h.shared",
+   "field": "value",
+   "problem": "The wording is only the second of two circumstances and states no finding; the shared equipment in blocks of flats, which the setting names first, is dropped.",
+   "correct": "Das Problem tritt auch dann auf, wenn Anlagen in Mehrparteienhäusern gemeinschaftlich zu nutzen sind und wenn Vermieter Geräte für Privathaushalte oder Ferienwohnungen auswählen"
+  },
+  {
+   "id": 4007,
+   "key": "h.late",
+   "field": "measure",
+   "problem": "The sentence is about adapting appliances in general after purchase, for everyone with an impairment; it says nothing of controls that can be felt.",
+   "correct": "A measure for later adaptation of an appliance; not controls that can be felt."
+  }
+ ],
+ "missing": []
+}

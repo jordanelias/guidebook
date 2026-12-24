@@ -1,0 +1,125 @@
+{
+ "checked": 118,
+ "faults": [
+  {
+   "id": 3667,
+   "key": "s.wcall",
+   "field": "setting",
+   "problem": "Leaves out two relaxations of 5.1.1. Clause 5.1.2: where two or more toilet clusters are on one level, the individual washroom may be replaced by an accessible cubicle in the male and female toilets if at least one individual washroom stays on that level. Clause 5.1.4: schools are released on conditions. The row reads as an unconditional rule for every cluster.",
+   "correct": "each group of toilets in a building; where one floor has two or more groups, a cubicle for wheelchair users in the men's and women's toilets may take its place if at least one such room stays on that floor (5.1.2); schools may be released on conditions (5.1.4); factories, workshops, warehouses and industrial buildings need one on every floor with toilets; not bathrooms in homes, guest rooms, hospital wards, nursing, aged and welfare homes and workers' living quarters"
+  },
+  {
+   "id": 3736,
+   "key": "s.grh",
+   "field": "measure",
+   "problem": "The definition says 'Height of the top of a grab rail', but the Note to 5.8.2 (PDF p. 80) takes every dimension from the centreline of the bar, as the row's own setting says. Definition and setting contradict each other.",
+   "correct": "Change the definition to 'Height of a grab rail above the seat of a toilet or shower seat' (reference point given in the setting), or use a measure defined to the centreline"
+  },
+  {
+   "id": 3689,
+   "key": "s.arail2.3",
+   "field": "measure",
+   "problem": "The definition says 'Height of the top of a grab rail'; 5.4.1(b)(iii) only says 'mounted between 280 mm and 300 mm above the seat' and names no reference point on the rail.",
+   "correct": "Same change of definition as row 3736: 'Height of a grab rail above the seat of a toilet or shower seat'"
+  },
+  {
+   "id": 3738,
+   "key": "s.grver.1",
+   "field": "measure",
+   "problem": "The definition is 'Length by which a folding rail reaches forward past the front edge of the toilet'. The clause places a fixed vertical bar on the side wall 350-450 mm in front of the seat edge: a position, not the reach of a folding rail.",
+   "correct": "Use a measure defined as: distance of an upright grab rail in front of the front edge of the toilet seat"
+  },
+  {
+   "id": 3737,
+   "key": "s.grlen",
+   "field": "measure",
+   "problem": "The definition speaks of a folding rail; the clause is about the fixed horizontal bar on the side wall (the flip-up bar is 5.8.2.1(e), which may extend NOT MORE than 100 mm past the seat).",
+   "correct": "Definition: 'Length by which a grab rail reaches forward past the front edge of the toilet'"
+  },
+  {
+   "id": 3690,
+   "key": "s.arail2.4",
+   "field": "measure",
+   "problem": "The definition speaks of a folding rail; the clause is about the fixed L-shaped bar, and the folding rail is the alternative (iv) to which the 200 mm does not apply.",
+   "correct": "Definition: 'Length by which a grab rail reaches forward past the front edge of the toilet'"
+  },
+  {
+   "id": 3723,
+   "key": "s.bslip",
+   "field": "setting",
+   "problem": "The clause's alternative is missing from value and setting: 'Where this is not possible, an anti-slip rubber mat must be provided.'",
+   "correct": "bath for wheelchair users, its base; where that is not possible, an anti-slip rubber mat must be provided"
+  },
+  {
+   "id": 3639,
+   "key": "s.lgrab.2",
+   "field": "setting",
+   "problem": "Value says the rail is continuous on all sides, and the quote stops before 4.8.3.1(c), which allows a break at the corners: 'where the grab bars are not continuous at corners, the gap between grab bars must not exceed 150 mm'.",
+   "correct": "rail in a lift car; a gap of up to 150 mm is allowed at a corner; it need not run across a vertical control panel where it would hinder upkeep of the panel"
+  },
+  {
+   "id": 3746,
+   "key": "s.shrail.3",
+   "field": "setting",
+   "problem": "Does not say which rail or from which point: the height belongs to the L-shaped bar (or two bars set in an L) of 5.8.2.2(b), not to the separate vertical bar of (c), and by the Note to 5.8.2 is taken from the centreline.",
+   "correct": "L-shaped rail, or two rails set in an L, in a shower for wheelchair users; measured to the middle of the rail"
+  },
+  {
+   "id": 3608,
+   "key": "s.redge.2",
+   "field": "measure",
+   "problem": "Defined as the clear width of the openings between the bars of a guard; the clause limits the gap between the ramp or landing surface and the lower edge of the raised barrier.",
+   "correct": "Use a measure defined as: height of the gap between the floor of a ramp or landing and the lower edge of the barrier or rail along its open side"
+  },
+  {
+   "id": 3609,
+   "key": "s.redge.3",
+   "field": "measure",
+   "problem": "Defined as the clear width of the openings between the bars of a guard; the clause limits the gap between the ramp or landing surface and the bottom edge of the rail.",
+   "correct": "Same measure as for row 3608"
+  },
+  {
+   "id": 3725,
+   "key": "s.tdout",
+   "field": "measure",
+   "problem": "The definition adds 'and can be unlocked from outside, so that a person who has fallen can be reached'. 5.8.1.1(a) requires only the outward swing or a sliding/folding door; opening from outside is only recommended (Advisory to 5.8.1, PDF p. 79).",
+   "correct": "Use a measure for the direction in which the door opens, or add to the setting: 'opening from outside is only recommended (Advisory to 5.8.1)'"
+  },
+  {
+   "id": 3728,
+   "key": "s.tdlock.2",
+   "field": "quote",
+   "problem": "Quote breaks off at 'and which does not require:', so the second half of the requirement on the control is lost from quote and value.",
+   "correct": "Extend the quote: '... and which does not require: (i) fine finger control; (ii) tight grasping; and (iii) pinching or twisting of the wrist.' and the page to PDF pp. 78-79; add to the setting 'and without fine finger control, tight grasping, pinching or twisting of the wrist'"
+  },
+  {
+   "id": 3619,
+   "key": "s.stgsi.1",
+   "field": "setting",
+   "problem": "This row is the 600 mm depth, but its setting says 'the distance may be slightly more where the blast door ... is in the way'. The Note relaxes only the 300 mm setback (row 3620), not the depth.",
+   "correct": "stairs, at the top, the bottom and landings that lead to another way; not in workers' dormitories; not inside a home"
+  },
+  {
+   "id": 3635,
+   "key": "s.lorder",
+   "field": "words",
+   "problem": "Gives only the first of three arrangements; (b) and (c) follow on PDF p. 54 and are left out of value and quote.",
+   "correct": "for a single horizontal row shall be from left to right; (b) for a single vertical row shall be from the bottom to the top; (c) for multiple vertical rows from left to right and then from bottom to the top; where: PDF pp. 53-54"
+  },
+  {
+   "id": 3670,
+   "key": "s.wcacr",
+   "field": "setting",
+   "problem": "Leaves out multi-purpose complexes, which 5.1.7(a) names beside shopping centres under the same 20,000 m2 floor area.",
+   "correct": "Replace 'shopping centres of 20,000 square metres or more' with 'shopping centres and multi-purpose complexes of 20,000 square metres or more in gross floor area'"
+  },
+  {
+   "id": 3481,
+   "key": "s.passp.2",
+   "field": "groups",
+   "problem": "The words cited for the group are those of drawing (g), crutches; this row is drawing (h).",
+   "correct": "MOB (named_in_text): Person using walking aid"
+  }
+ ],
+ "missing": []
+}

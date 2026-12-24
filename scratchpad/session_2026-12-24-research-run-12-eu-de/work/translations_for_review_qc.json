@@ -1,0 +1,107 @@
+[
+ {
+  "translation_id": 2811,
+  "table": "evidence_sources",
+  "row": "REF-01193",
+  "original": "Barrierefreie Haushaltsgeräte: Positionspapier der DACH Arbeitsgruppe zu barrierefreien Haushaltsgeräten",
+  "english": "Accessible household appliances: position paper of the working group of Germany, Austria and Switzerland on accessible household appliances"
+ },
+ {
+  "translation_id": 2812,
+  "table": "source_value_extractions",
+  "row": "4066",
+  "original": "Rampen sind für einen Einsatzbereich auszulegen und zu bewerten, der durch den vertikalen Spalt bestimmt ist, der bei maximaler Neigung von 18 % überbrückt werden kann (10,2°).",
+  "english": "Ramps are to be designed and assessed for a range of use determined by the vertical gap that can be bridged at a maximum slope of 18 % (10.2°)."
+ },
+ {
+  "translation_id": 2813,
+  "table": "source_value_extractions",
+  "row": "4067",
+  "original": "Die Rampenoberfläche muss rutschfest sein und eine feste Position mit einer nutzbaren lichten Breite von mindestens 760 mm bieten.",
+  "english": "The surface of the ramp must be slip-resistant and offer a fixed position with a usable clear width of at least 760 mm."
+ },
+ {
+  "translation_id": 2814,
+  "table": "source_value_extractions",
+  "row": "4068",
+  "original": "Die Überfahrbrücke zur Überbrückung des Spalts zwischen dem Bahnsteig und dem Boden des Fahrzeugs muss eine feste Position haben und mindestens 760 mm breit sein.",
+  "english": "The bridging plate that spans the gap between the platform and the floor of the vehicle must have a fixed position and be at least 760 mm wide."
+ },
+ {
+  "translation_id": 2815,
+  "table": "source_value_extractions",
+  "row": "4069",
+  "original": "Anzeigen sind für eine maximale Leseentfernung nach folgender Formel auszulegen: Leseentfernung in mm dividiert durch 250 = Zeichenhöhe (Beispiel: 10 000 mm/250 = 40 mm).",
+  "english": "Displays are to be laid out for a maximum reading distance by the following formula: reading distance in mm divided by 250 = character height (example: 10 000 mm/250 = 40 mm)."
+ },
+ {
+  "translation_id": 2816,
+  "table": "source_value_extractions",
+  "row": "4070",
+  "original": "Folgende öffentliche Bereiche der Infrastruktur müssen, soweit vorhanden, über hindernisfreie Wege miteinander verbunden sein",
+  "english": "The following public areas of the infrastructure must, where present, be connected with one another by barrier-free ways"
+ },
+ {
+  "translation_id": 2817,
+  "table": "source_value_extractions",
+  "row": "4071",
+  "original": "Hindernisfreie Wege sind eindeutig durch visuelle Informationen gemäß Abschnitt 4.2.1.10 zu kennzeichnen.",
+  "english": "Barrier-free ways are to be marked clearly by visual information under section 4.2.1.10."
+ },
+ {
+  "translation_id": 2818,
+  "table": "source_value_extractions",
+  "row": "4072",
+  "original": "Informationen zur Wegeleitung dürfen nicht mit Werbung kombiniert werden.",
+  "english": "Information that guides people on their way may not be combined with advertising."
+ },
+ {
+  "translation_id": 2819,
+  "table": "source_value_extractions",
+  "row": "4073",
+  "original": "Werden gesprochene Informationen auf einem Bahnhof nicht über eine Lautsprecheranlage verbreitet (siehe Abschnitt 4.2.1.11), so sind betriebliche Regelungen umzusetzen, die ein alternatives Informationssystem vorsehen, über das sich Reisende die gleichen Informationen auf dem Bahnhof ansagen lassen können (z. B. durch Personal oder automatische Telefoninformationsdienste).",
+  "english": "If spoken information in a station is not given over a loudspeaker system (see section 4.2.1.11), operating rules are to be put in place that provide for an alternative information system through which passengers can have the same information spoken to them in the station (e.g. by staff or automatic telephone information services)."
+ },
+ {
+  "translation_id": 2820,
+  "table": "source_value_extractions",
+  "row": "4074",
+  "original": "Der Hublift muss über in sich selbst in Kontrast stehende Markierungen verfügen.",
+  "english": "The lift must have markings that contrast within themselves."
+ },
+ {
+  "translation_id": 2821,
+  "table": "source_value_extractions",
+  "row": "4075",
+  "original": "Beträgt der Abstand zwischen zwei kleinen Hindernissen weniger als 2,4 m (parallel zur Bahnsteigkante gemessen), so gelten beide Hindernisse als ein großes Hindernis.",
+  "english": "If the distance between two small obstacles is less than 2.4 m (measured parallel to the platform edge), both obstacles count as one large obstacle."
+ },
+ {
+  "translation_id": 2822,
+  "table": "source_value_extractions",
+  "row": "4076",
+  "original": "Teilhabe am technischen Fortschritt: Wahlfreiheit beim Kauf und verständliche Bedienungsanleitungen",
+  "english": "Taking part in technical progress: freedom of choice when buying, and instructions for use that can be understood"
+ },
+ {
+  "translation_id": 2823,
+  "table": "source_value_extractions",
+  "row": "4077",
+  "original": "Einbeziehung der Barrierefreiheit als Zielsetzung in den Entwicklungs- und Designprozess und als Kriterium in Warentests",
+  "english": "Including accessibility as an aim in the process of development and design and as a criterion in product tests"
+ },
+ {
+  "translation_id": 2824,
+  "table": "source_value_extractions",
+  "row": "4078",
+  "original": "하여 마련하여야 한다.",
+  "english": "shall be provided."
+ },
+ {
+  "translation_id": 2825,
+  "table": "evidence_sources",
+  "row": "REF-01192",
+  "original": "Verordnung (EU) Nr. 1300/2014 der Kommission vom 18. November 2014 über die technischen Spezifikationen für die Interoperabilität bezüglich der Zugänglichkeit des Eisenbahnsystems der Union für Menschen mit Behinderungen und Menschen mit eingeschränkter Mobilität",
+  "english": "Commission Regulation (EU) No 1300/2014 of 18 November 2014 on the technical specifications for interoperability relating to accessibility of the Union's rail system for persons with disabilities and persons with reduced mobility"
+ }
+]

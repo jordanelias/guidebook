@@ -1,0 +1,487 @@
+{
+ "checked": 127,
+ "faults": [
+  {
+   "id": 3535,
+   "key": "s.prwhy",
+   "field": "words",
+   "problem": "The value says only that an object \"cannot be detected\", which is the fault and not the need, and neither value nor setting carries the \"if\" part, so the row reads as if no wall object could be found with a cane.",
+   "correct": "Setting: \"object on a wall beside an accessible route that stands out more than 100 mm, its leading edge 580 mm or more above the floor\". Keep the value only with that setting."
+  },
+  {
+   "id": 3542,
+   "key": "s.bollit",
+   "field": "words",
+   "problem": "The clause asks for two things, \"be well lit\" and no glare; the value holds only the second, though the provision is defined as bright enough AND not dazzling.",
+   "correct": "be well lit and the light fitting must be positioned in such a manner that will not cause glare"
+  },
+  {
+   "id": 3543,
+   "key": "s.rest",
+   "field": "setting",
+   "problem": "The Note to 4.2.4 takes passages of transport stations out of the whole clause; row 3544 says so, this row does not.",
+   "correct": "accessible route of 50 m or more; not the passages of transport stations"
+  },
+  {
+   "id": 3545,
+   "key": "s.walkcov",
+   "field": "setting",
+   "problem": "The duty holds only where a shelter is provided over the walkway; the setting reads as if every outdoor walkway must have a sheltered route.",
+   "correct": "outdoor walkway over which a shelter is provided"
+  },
+  {
+   "id": 3545,
+   "key": "s.walkcov",
+   "field": "groups",
+   "problem": "The reason given (lets a wheelchair pass, stand, turn or come close) is not what a roof does.",
+   "correct": "Keep MOB; reason: people who use a wheelchair or walk with difficulty move slowly and cannot easily hold an umbrella, so the sheltered way is to be one they can use"
+  },
+  {
+   "id": 3546,
+   "key": "s.walkarm",
+   "field": "setting",
+   "problem": "The sentence is the note inside Figure 20 \"Resting Areas\", which belongs to clause 4.2.4 (resting areas along accessible routes, inside and outside buildings), not to outdoor walkways.",
+   "correct": "seats in a resting area along an accessible route; recommended, not required"
+  },
+  {
+   "id": 3546,
+   "key": "s.walkarm",
+   "field": "where",
+   "problem": "Clause 4.2.5.1 is about shelter over exterior walkways and says nothing of seats; the text is the note in Figure 20.",
+   "correct": "Figure 20, note (to 4.2.4), PDF p. 35"
+  },
+  {
+   "id": 3547,
+   "key": "s.walkh",
+   "field": "setting",
+   "problem": "The sentence is the note inside Figure 20 \"Resting Areas\", which belongs to clause 4.2.4 (resting areas along accessible routes, inside and outside buildings), not to outdoor walkways.",
+   "correct": "seats in a resting area along an accessible route, height; recommended, not required"
+  },
+  {
+   "id": 3547,
+   "key": "s.walkh",
+   "field": "where",
+   "problem": "Clause 4.2.5.1 is about shelter over exterior walkways and says nothing of seats; the text is the note in Figure 20.",
+   "correct": "Figure 20, note (to 4.2.4), PDF p. 35"
+  },
+  {
+   "id": 3552,
+   "key": "s.drdet",
+   "field": "measure",
+   "problem": "\"door motion sensor\" is defined as a detector that OPENS a door when a person approaches. The clause is about a safety detector that keeps the door from closing on a person who stands in its way.",
+   "correct": "Another provision term, for example \"door safety sensor: a detector that keeps a power-operated door from closing on or striking a person in its path\", or widen the definition."
+  },
+  {
+   "id": 3582,
+   "key": "s.visaut",
+   "field": "measure",
+   "problem": "\"door motion sensor\" is defined as a detector that OPENS a door when a person approaches. The clause is about a safety detector that keeps the door from striking a person while it opens or closes.",
+   "correct": "Another provision term, for example \"door safety sensor: a detector that keeps a power-operated door from closing on or striking a person in its path\", or widen the definition."
+  },
+  {
+   "id": 3558,
+   "key": "s.drsl",
+   "field": "setting",
+   "problem": "The grip is asked for \"when the sliding/folding doors are fully open\"; neither value nor setting says so, and that is the point of the clause (the handle must not vanish into the wall).",
+   "correct": "sliding or folding door worked by hand, when fully open"
+  },
+  {
+   "id": 3580,
+   "key": "s.vis.1",
+   "field": "groups",
+   "problem": "Both reasons are untrue for a window in a door: it does not let a wheelchair pass, and it is not a contrast, surface or sound by which a blind person finds a place. DEAF, an obvious group, is missing: a person who does not hear someone coming behind the door has to see them.",
+   "correct": "MOB: a person seated in a wheelchair sees, and is seen, through the panel because it starts low. Add DEAF: sees a person coming whom they cannot hear. LPA is plausible for the same reason as MOB. Drop BLIND, or limit it to people who see little and could be struck by the door."
+  },
+  {
+   "id": 3581,
+   "key": "s.vis.2",
+   "field": "groups",
+   "problem": "Both reasons are untrue for a window in a door: it does not let a wheelchair pass, and it is not a contrast, surface or sound by which a blind person finds a place. DEAF, an obvious group, is missing: a person who does not hear someone coming behind the door has to see them.",
+   "correct": "MOB: a person seated in a wheelchair sees, and is seen, through the panel because it starts low. Add DEAF: sees a person coming whom they cannot hear. LPA is plausible for the same reason as MOB. Drop BLIND, or limit it to people who see little and could be struck by the door."
+  },
+  {
+   "id": 3586,
+   "key": "s.rband.1",
+   "field": "setting",
+   "problem": "Note 2 to 4.5.2 takes kerb ramps out; the setting gives only the 1:25 exception of Note 1.",
+   "correct": "ramp with a rise of 15 mm or more and steeper than 1:25, not a kerb ramp; one of two ways, the other being a ramp in a colour that contrasts with the landings"
+  },
+  {
+   "id": 3587,
+   "key": "s.rband.2",
+   "field": "setting",
+   "problem": "The value is way (a), the whole ramp in a contrasting colour, but the setting speaks of \"the band\", which is way (b). Note 2 (kerb ramps are excepted) is missing too.",
+   "correct": "ramp with a rise of 15 mm or more and steeper than 1:25, not a kerb ramp; one of two ways, the other being a contrasting band at its top and foot"
+  },
+  {
+   "id": 3593,
+   "key": "s.krt.2",
+   "field": "measure",
+   "problem": "The measure is defined from \"a door, lift button, toilet room, ticket machine or like place\"; here the 300 mm runs from the lower edge of a kerb ramp, i.e. the road edge.",
+   "correct": "Widen the definition to name the edge of a kerb or road, or use another term."
+  },
+  {
+   "id": 3601,
+   "key": "s.rsign",
+   "field": "setting",
+   "problem": "The Note excepts \"residential developments\", i.e. whole housing blocks with their shared ramps, not only homes.",
+   "correct": "ramp between storeys; not in residential developments (housing blocks and their shared parts), schools below college, factories, workshops, industrial buildings and workers’ dormitories"
+  },
+  {
+   "id": 3621,
+   "key": "s.ssign",
+   "field": "setting",
+   "problem": "The Note excepts \"residential developments\", i.e. whole housing blocks with their shared stairs, not only homes. For stairs the code keeps \"within residential units\" (Note 1) and \"residential developments\" (Note 3) apart.",
+   "correct": "stairs between storeys; not in residential developments (housing blocks and their shared parts), schools below college, factories, workshops, industrial buildings and workers’ dormitories"
+  },
+  {
+   "id": 3606,
+   "key": "s.redge.1",
+   "field": "setting",
+   "problem": "Table 5 (p. 47) makes edge protection \"Non-mandatory\" for a ramp of 1:25 or gentler; the setting leaves this out, while the handrail rows carry it.",
+   "correct": "open side of a ramp steeper than 1:25, or of its landing, one of three ways; kerb"
+  },
+  {
+   "id": 3607,
+   "key": "s.redge.2",
+   "field": "setting",
+   "problem": "Table 5 (p. 47) makes edge protection \"Non-mandatory\" for a ramp of 1:25 or gentler; the setting leaves this out, while the handrail rows carry it.",
+   "correct": "open side of a ramp steeper than 1:25, or of its landing, one of three ways; from the ramp to the lower edge of a raised barrier"
+  },
+  {
+   "id": 3608,
+   "key": "s.redge.3",
+   "field": "setting",
+   "problem": "Table 5 (p. 47) makes edge protection \"Non-mandatory\" for a ramp of 1:25 or gentler; the setting leaves this out, while the handrail rows carry it.",
+   "correct": "open side of a ramp steeper than 1:25, or of its landing, one of three ways; from the ramp to the lower edge of a rail"
+  },
+  {
+   "id": 3610,
+   "key": "s.snose",
+   "field": "setting",
+   "problem": "Note 1 to 4.7.1.1 (p. 50) says the staircase requirements (step profile, handrails, warning TGSI) do not apply within residential units; the setting does not say so.",
+   "correct": "stairs, slope of the riser backwards; not inside a home"
+  },
+  {
+   "id": 3611,
+   "key": "s.sstrip.1",
+   "field": "setting",
+   "problem": "Note 1 to 4.7.1.1 (p. 50) says the staircase requirements (step profile, handrails, warning TGSI) do not apply within residential units; the setting does not say so.",
+   "correct": "stairs; not inside a home"
+  },
+  {
+   "id": 3612,
+   "key": "s.sstrip.2",
+   "field": "setting",
+   "problem": "Note 1 to 4.7.1.1 (p. 50) says the staircase requirements (step profile, handrails, warning TGSI) do not apply within residential units; the setting does not say so.",
+   "correct": "stairs; not inside a home"
+  },
+  {
+   "id": 3613,
+   "key": "s.sncol",
+   "field": "setting",
+   "problem": "Note 1 to 4.7.1.1 (p. 50) says the staircase requirements (step profile, handrails, warning TGSI) do not apply within residential units; the setting does not say so.",
+   "correct": "stairs; not inside a home"
+  },
+  {
+   "id": 3614,
+   "key": "s.swall",
+   "field": "setting",
+   "problem": "Note 1 to 4.7.1.1 (p. 50) says the staircase requirements (step profile, handrails, warning TGSI) do not apply within residential units; the setting does not say so.",
+   "correct": "stairs, treads against walls; not inside a home"
+  },
+  {
+   "id": 3615,
+   "key": "s.srail",
+   "field": "setting",
+   "problem": "Note 1 to 4.7.1.1 (p. 50) says the staircase requirements (step profile, handrails, warning TGSI) do not apply within residential units; the setting does not say so.",
+   "correct": "handrail of a stair, from the pitch line; not inside a home"
+  },
+  {
+   "id": 3616,
+   "key": "s.sralc",
+   "field": "setting",
+   "problem": "Note 1 to 4.7.1.1 (p. 50) says the staircase requirements (step profile, handrails, warning TGSI) do not apply within residential units; the setting does not say so. Also lost: the clause's own limit \"where they do not lead to another path of travel\", and Note 1 to 4.7.3.1 (blast door of a storey shelter).",
+   "correct": "handrail of a stair; not where the landing leads to another path of travel, nor at the blast door of a storey shelter; not inside a home"
+  },
+  {
+   "id": 3617,
+   "key": "s.srext",
+   "field": "setting",
+   "problem": "Note 1 to 4.7.1.1 (p. 50) says the staircase requirements (step profile, handrails, warning TGSI) do not apply within residential units; the setting does not say so. Also lost: Note 2 to 4.7.3.1, 4.7.3.1(d) does not apply within purpose-built workers’ dormitories.",
+   "correct": "handrail of a stair; not in workers’ dormitories; not inside a home"
+  },
+  {
+   "id": 3618,
+   "key": "s.stgsi.1",
+   "field": "setting",
+   "problem": "Note 1 to 4.7.1.1 (p. 50) says the staircase requirements (step profile, handrails, warning TGSI) do not apply within residential units; the setting does not say so. Also lost: Note 2 (not within purpose-built workers’ dormitories) and 4.7.4.1(a) (which landings).",
+   "correct": "stairs, at the top, the bottom and landings that lead to another way; not in workers’ dormitories; not inside a home"
+  },
+  {
+   "id": 3619,
+   "key": "s.stgsi.2",
+   "field": "setting",
+   "problem": "Note 1 to 4.7.1.1 (p. 50) says the staircase requirements (step profile, handrails, warning TGSI) do not apply within residential units; the setting does not say so. Also lost: Note 2 (not within purpose-built workers’ dormitories), 4.7.4.1(a) (which landings) and the Note on p. 52 (slightly more than 300 mm at a storey shelter blast door).",
+   "correct": "stairs, at the top, the bottom and landings that lead to another way; not in workers’ dormitories; may be slightly more than 300 mm where the blast door of a storey shelter is in the way; not inside a home"
+  },
+  {
+   "id": 3620,
+   "key": "s.stgsc",
+   "field": "setting",
+   "problem": "Note 1 to 4.7.1.1 (p. 50) says the staircase requirements (step profile, handrails, warning TGSI) do not apply within residential units; the setting does not say so. Also lost: Note 2 (not within purpose-built workers’ dormitories).",
+   "correct": "paving that warns at the head, foot and landings of stairs; not in workers’ dormitories; not inside a home"
+  },
+  {
+   "id": 3628,
+   "key": "s.lbut.3",
+   "field": "measure",
+   "problem": "\"contrast with their background\" is defined for letters or symbols of a sign, key or screen. The clause is about the button itself against the panel or wall. The term used in row 3541 names buttons in its definition.",
+   "correct": "contrast of furniture and fittings with what is behind them"
+  },
+  {
+   "id": 3634,
+   "key": "s.lorder",
+   "field": "words",
+   "problem": "Value and quote stop at (a), a single horizontal row. The clause sets three orders; (b) and (c), the usual lift panels, are lost. They stand on the next page.",
+   "correct": "for a single horizontal row shall be from left to right; (b) for a single vertical row shall be from the bottom to the top; (c) for multiple vertical rows from left to right and then from bottom to the top. Where: 4.8.2.6, PDF pp. 53-54"
+  },
+  {
+   "id": 3635,
+   "key": "s.ldest",
+   "field": "groups",
+   "problem": "DEAF is missing although the clause asks for \"visual and voice announcements\".",
+   "correct": "Add DEAF: the visual announcement tells a person who does not hear which floor and lift was assigned."
+  },
+  {
+   "id": 3636,
+   "key": "s.lkey",
+   "field": "measure",
+   "problem": "The term is defined as a keypad with a code that opens a gate or door in place of a key; this is a keypad for choosing a floor in a lift.",
+   "correct": "Use a term for a lift keypad (for example \"Lift car control buttons\" with a wider definition), or widen this definition."
+  },
+  {
+   "id": 3638,
+   "key": "s.lgrab.2",
+   "field": "measure",
+   "problem": "\"grab bar\" is defined as a support rail \"in bathrooms\"; this is the rail in a lift car.",
+   "correct": "Use \"handrail\" (as row 3637 does with handrail height) with a definition that covers a lift car, or widen the definition of grab bar."
+  },
+  {
+   "id": 3638,
+   "key": "s.lgrab.2",
+   "field": "setting",
+   "problem": "The setting carries \"its top\", which belongs to the height row, and leaves out the Note: the bar need not run across a vertical control panel where it would obstruct panel maintenance.",
+   "correct": "rail in a lift car; it need not run across a vertical control panel where it would hinder upkeep of the panel"
+  },
+  {
+   "id": 3644,
+   "key": "s.lmir.1",
+   "field": "setting",
+   "problem": "The Note says 4.9.2.2 does not apply to a through-car lift that serves only two landings; and the clause is in 4.9, lifts designated for wheelchair users, not every lift.",
+   "correct": "car of a lift for wheelchair users, wall across from the door; not in a lift with doors on opposite sides that serves only two landings"
+  },
+  {
+   "id": 3645,
+   "key": "s.lmir.2",
+   "field": "setting",
+   "problem": "The Note says 4.9.2.2 does not apply to a through-car lift that serves only two landings; and the clause is in 4.9, lifts designated for wheelchair users, not every lift.",
+   "correct": "car of a lift for wheelchair users, wall across from the door; not in a lift with doors on opposite sides that serves only two landings"
+  },
+  {
+   "id": 3655,
+   "key": "s.lpan",
+   "field": "groups",
+   "problem": "\"persons with sensory impairment\" covers deaf people as well as people who see little; only BLIND is linked. ",
+   "correct": "Add DEAF (named in text: persons with sensory impairment)."
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Figure 16",
+   "page": 32,
+   "quote": "Outward-opening doors should be recessed from accessible routes",
+   "what": "doors that open outward set back from the route; recommended (\"should\")"
+  },
+  {
+   "clause": "Figure 16",
+   "page": 32,
+   "quote": "Splayed or rounded corners are recommended",
+   "what": "corners of corridors cut off or rounded; recommended"
+  },
+  {
+   "clause": "Figure 17",
+   "page": 33,
+   "quote": "Controls at 900 – 1200 height",
+   "what": "reach height of the controls at an accessible gate or gantry, 900 to 1200 mm (drawing)"
+  },
+  {
+   "clause": "4.2.3.6(e)",
+   "page": 35,
+   "quote": "not have sharp or ornamental features protruding horizontally",
+   "what": "bollards without sharp or projecting parts"
+  },
+  {
+   "clause": "Figure 20",
+   "page": 35,
+   "quote": "Wheelchair seating space or space for parking of pram",
+   "what": "space for a wheelchair beside the seats of a resting area (drawing)"
+  },
+  {
+   "clause": "4.4.5.4",
+   "page": 38,
+   "quote": "Where each band zone consists of more than one band, the aggregate width of the bands in each zone must be 100 mm or more",
+   "what": "glazing marking width when a zone has several bands: together >= 100 mm"
+  },
+  {
+   "clause": "4.4.8.1(a)",
+   "page": 39,
+   "quote": "be operable by one hand;",
+   "what": "door hardware worked with one hand: in the quote of 3572, not in any value"
+  },
+  {
+   "clause": "4.4.9.1(a)",
+   "page": 39,
+   "quote": "push-pull mechanisms that do not require grasping;",
+   "what": "door handles worked by push or pull without a grip: in the quote of 3574, not in any value"
+  },
+  {
+   "clause": "4.4.11.1(a), Figure 28",
+   "page": 42,
+   "quote": "from a height of 900 mm to 1500 mm",
+   "what": "upper edge of the vision panel >= 1500 mm (Figure 28, p. 43: \"1500 min\"); only the lower edge is held"
+  },
+  {
+   "clause": "4.4.11.1(b), Figure 28",
+   "page": 42,
+   "quote": "a width of 100 mm",
+   "what": "width of the vision panel >= 100 mm (Figure 28: \"100 min\")"
+  },
+  {
+   "clause": "4.5.3.2(a), (b)",
+   "page": 44,
+   "quote": "not project onto a vehicular access way; (b) be located or protected to prevent obstruction by parked vehicles;",
+   "what": "kerb ramp clear of the carriageway and of parked vehicles: in the quote of 3589, not in any value"
+  },
+  {
+   "clause": "4.5.3.2(f)",
+   "page": 44,
+   "quote": "be slip-resistant.",
+   "what": "slip-resistant kerb ramp"
+  },
+  {
+   "clause": "4.5.3.3(a)",
+   "page": 44,
+   "quote": "spans the full width of the kerb ramp",
+   "what": "warning TGSI present over the full width of a kerb ramp at a pedestrian crossing; only depth, distance and colour are held"
+  },
+  {
+   "clause": "4.6.5.2(a)",
+   "page": 47,
+   "quote": "have a level platform with clear space of minimum 1500 mm depth and the width of the ramp;",
+   "what": "landing as wide as the ramp"
+  },
+  {
+   "clause": "4.6.5.2(c)",
+   "page": 47,
+   "quote": "where served by a doorway, be in accordance with clause 4.4.6.",
+   "what": "door manoeuvring space on a ramp landing at a doorway"
+  },
+  {
+   "clause": "4.6.6.1(a)",
+   "page": 48,
+   "quote": "on both sides;",
+   "what": "handrails on both sides of a ramp run rising more than 175 mm: in the quote of 3602/3603, not in any value"
+  },
+  {
+   "clause": "4.6.6.2(b)",
+   "page": 48,
+   "quote": "not project into another path of travel;",
+   "what": "ramp handrail extension kept out of other ways"
+  },
+  {
+   "clause": "4.6.8.1(d)",
+   "page": 48,
+   "quote": "where there is cross-fall, be in accordance with clause 4.1.4 and be towards the centre of curvature.",
+   "what": "cross-fall of a curved ramp: <= 1:40 (4.1.4) and toward the centre of the curve"
+  },
+  {
+   "clause": "4.7.2.1",
+   "page": 50,
+   "quote": "Stair nosing must not project beyond the face of the riser",
+   "what": "no projection of the nosing; row 3610 holds only the splay of the riser"
+  },
+  {
+   "clause": "4.7.3.1(e)",
+   "page": 50,
+   "quote": "return to the wall, floor or post.",
+   "what": "ends of a stair handrail turned to the wall, floor or post; held for ramps (3605) but not for stairs"
+  },
+  {
+   "clause": "4.7.4.1(a), (b)",
+   "page": 51,
+   "quote": "be provided at the top, bottom and intermediate landings leading to another path of travel; (b) extend the full width of the stairs",
+   "what": "that warning TGSI be present at stairs, where, and over the full width; only depth, distance and colour are held"
+  },
+  {
+   "clause": "4.8.1.5",
+   "page": 53,
+   "quote": "Lift car must have visible signals indicating its position",
+   "what": "visible signal of the lift position in the car (for deaf people): in the quote of 3624, not in any value"
+  },
+  {
+   "clause": "4.8.2.1",
+   "page": 53,
+   "quote": "Lift landing call buttons must be mounted adjacent to the lift.",
+   "what": "place of the call buttons"
+  },
+  {
+   "clause": "4.8.2.3(a)",
+   "page": 53,
+   "quote": "have tactile and Braille markings provided on the buttons or to the left of the buttons",
+   "what": "place of the markings for pressure-activated buttons; held for touch buttons only (3630)"
+  },
+  {
+   "clause": "4.8.3.1(c)",
+   "page": 55,
+   "quote": "where the grab bars are not continuous at corners, the gap between grab bars must not exceed 150 mm.",
+   "what": "gap in the lift rail at corners <= 150 mm"
+  },
+  {
+   "clause": "4.9.1.2",
+   "page": 56,
+   "quote": "The lift must serve all levels intended for access by wheelchair users.",
+   "what": "levels served by the lift for wheelchair users"
+  },
+  {
+   "clause": "4.9.2.2(b), (c)",
+   "page": 56,
+   "quote": "the top edge of the mirror must be at least the height of the lift door; and (c) the mirror must be placed directly opposite and be at least the width of the lift door opening.",
+   "what": "height of the top edge and width of the lift mirror: in the quotes of 3644/3645, not in any value"
+  },
+  {
+   "clause": "4.9.4.1(d)",
+   "page": 57,
+   "quote": "dedicated to call the lift designated for wheelchair users.",
+   "what": "call button that calls the lift for wheelchair users"
+  },
+  {
+   "clause": "4.9.5.1(a)",
+   "page": 58,
+   "quote": "have its control panel placed on the side wall;",
+   "what": "lift car controls on the side wall"
+  },
+  {
+   "clause": "Advisory to 4.9.5.1",
+   "page": 58,
+   "quote": "and on the right-hand wall when entering the lift.",
+   "what": "controls on the right-hand wall; recommended: in the quote of 3654, not in its value"
+  },
+  {
+   "clause": "4.9.6.1",
+   "page": 58,
+   "quote": "The Symbol of Access must be used to identify the location of such lifts",
+   "what": "Symbol of Access at lifts for wheelchair users"
+  }
+ ]
+}

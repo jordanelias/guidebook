@@ -1,0 +1,45 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-24-research-run-12-eu-de",
+ "artifact": "sessions/session_2026-12-24-research-run-12-eu-de.md",
+ "doctrine_sha": "b005d0a",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-24-research-run-12-eu-de.md",
+   "reason": "The record covers one research run on the European Union in German: twelve web searches, each planned before it was fired, three sources read whole and judged, two of them newly admitted, every figure and translation read by another instance before it was marked, one independent critic (adversarial pass 36), and an adjudication by an instance that wrote none of the first rows, with every decision recorded."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The greatest slope at which a movable ramp into a train is tested was first filed as the European Union's ramp gradient; it is held in words under that device now."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The reason first given for a parameter's direction presented the run's own conclusion as the words of the Singapore code; it now rests on words the code does use."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "About sixty duties that the second readers had listed as missing were in no row when the critic looked; they were written by the adjudicator or named in a gap."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Documents were first called dead without asking the Internet Archive for its list; it lists copies of five, none of which could be opened from here."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Cells that no verb reaches were changed by hand on the scratch copy, one logged line per cell, and reached the database by migration."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The repairs were read by a second instance but not by a second critic. Five corrections of that last reading were taken word for word and not read again: three rows written again and two English texts."
+  }
+ ],
+ "bias_direction": "Most rows of the run are figures of one Singaporean code, centred on wheelchair users and blind people, for which nobody was tested. People with intellectual disability, dementia or short stature are linked mostly by our own inference, marked as such. The one work of disabled people's own associations gives demands and no measures, and five more could not be opened.",
+ "independent_reviewer_counterclaim": "The strongest objection is that two sources were called read whole while duties the second readers had named were in no row, and that a figure of a boarding device stood as the only European value for the slope of a ramp.",
+ "verdict": "DEVIATION-LOGGED"
+}

@@ -1,0 +1,147 @@
+{
+"inc": {
+"exec_id": 533,
+"slug": "visual-impairment-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false
+},
+"T": {
+"ref_id": "REF-01192",
+"linked_slug": "jurisdiction-matrix-accessibility-standards",
+"local_ref_id": "EU-80",
+"dry_run": false
+},
+"H": {
+"ref_id": "REF-01193",
+"linked_slug": "visual-impairment-built-environment",
+"local_ref_id": "EU-81",
+"dry_run": false
+},
+"Tn": {
+"ref_id": "REF-01192",
+"field": "notes",
+"changed": true,
+"was_chars": 0,
+"now_chars": 384
+},
+"Hn": {
+"ref_id": "REF-01193",
+"field": "notes",
+"changed": true,
+"was_chars": 0,
+"now_chars": 360
+},
+"T.c": {
+"candidate_id": "680",
+"dry_run": false
+},
+"T.r": {
+"candidate_id": 680,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01192",
+"suggested_slug": "jurisdiction-matrix-accessibility-standards"
+},
+"T.l": {
+"exec_id": 523,
+"ref_id": "REF-01192",
+"changed": true,
+"edge_added": true,
+"candidates": [
+680
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"H.c": {
+"candidate_id": "681",
+"dry_run": false
+},
+"H.r": {
+"candidate_id": 681,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01193",
+"suggested_slug": "visual-impairment-built-environment"
+},
+"H.l": {
+"exec_id": 533,
+"ref_id": "REF-01193",
+"changed": true,
+"edge_added": true,
+"candidates": [
+681
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"era.c": {
+"candidate_id": "682",
+"dry_run": false
+},
+"eaa.c": {
+"candidate_id": "683",
+"dry_run": false
+},
+"en1.c": {
+"candidate_id": "684",
+"dry_run": false
+},
+"en2.c": {
+"candidate_id": "685",
+"dry_run": false
+},
+"bak.c": {
+"candidate_id": "686",
+"dry_run": false
+},
+"bea.c": {
+"candidate_id": "687",
+"dry_run": false
+},
+"kms.c": {
+"candidate_id": "688",
+"dry_run": false
+},
+"bsv.c": {
+"candidate_id": "689",
+"dry_run": false
+},
+"dbsv.c": {
+"candidate_id": "690",
+"dry_run": false
+},
+"efh.c": {
+"candidate_id": "691",
+"dry_run": false
+},
+"dsb.c": {
+"candidate_id": "692",
+"dry_run": false
+},
+"au1.c": {
+"candidate_id": "693",
+"dry_run": false
+},
+"au2.c": {
+"candidate_id": "694",
+"dry_run": false
+},
+"au3.c": {
+"candidate_id": "695",
+"dry_run": false
+},
+"ot1.c": {
+"candidate_id": "696",
+"dry_run": false
+}
+}

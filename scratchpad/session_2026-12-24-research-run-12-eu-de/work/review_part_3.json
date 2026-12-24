@@ -1,0 +1,1211 @@
+[
+{
+"id": 3659,
+"key": "s.plsize.1",
+"measure_or_provision": "clear dimensions of the platform: Clear width or depth of the platform of a lifting platform or a platform stairlift.",
+"value": "1100",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "platform lift; width",
+"where": "4.10.2.2, PDF p. 59",
+"quote": "The minimum internal size of a platform lift must be 1100 mm wide by 1400 mm deep to allow a person in a wheelchair to enter and exit without turns.",
+"groups": [
+"MOB (named_in_text): person in a wheelchair"
+]
+},
+{
+"id": 3660,
+"key": "s.plsize.2",
+"measure_or_provision": "clear dimensions of the platform: Clear width or depth of the platform of a lifting platform or a platform stairlift.",
+"value": "1400",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "platform lift; depth",
+"where": "4.10.2.2, PDF p. 59",
+"quote": "The minimum internal size of a platform lift must be 1100 mm wide by 1400 mm deep to allow a person in a wheelchair to enter and exit without turns.",
+"groups": [
+"MOB (named_in_text): person in a wheelchair"
+]
+},
+{
+"id": 3661,
+"key": "s.slsize.1",
+"measure_or_provision": "clear dimensions of the platform: Clear width or depth of the platform of a lifting platform or a platform stairlift.",
+"value": "800",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "platform of a stairlift for wheelchairs, in an existing building; width",
+"where": "4.10.3.2, PDF p. 60",
+"quote": "The minimum internal size of the platform must be 800 mm wide by 1250 mm deep.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3662,
+"key": "s.slsize.2",
+"measure_or_provision": "clear dimensions of the platform: Clear width or depth of the platform of a lifting platform or a platform stairlift.",
+"value": "1250",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "platform of a stairlift for wheelchairs, in an existing building; depth",
+"where": "4.10.3.2, PDF p. 60",
+"quote": "The minimum internal size of the platform must be 800 mm wide by 1250 mm deep.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3663,
+"key": "s.slfloor",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1200",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "top and foot of a stairlift for wheelchairs; length and width alike",
+"where": "4.10.3.3, PDF p. 60",
+"quote": "A minimum clear floor space of 1200 mm by 1200 mm measured from the edge of the flip-up ramp of the wheelchair stairlift platform must be provided at the top and bottom landing, as shown in Figure 42.",
+"groups": [
+"MOB (named_in_text): wheelchair"
+]
+},
+{
+"id": 3664,
+"key": "s.slhelp",
+"measure_or_provision": "bell to call staff: A bell at a door or lift with which a person calls somebody of the building to help.",
+"value": "a means to contact the building management",
+"role": "claim",
+"setting": "platform lift or stairlift for wheelchairs",
+"where": "4.10.3.4(b), PDF p. 60",
+"quote": "provide information or a means to contact the building management, Town Council or the relevant authority for the purpose of requesting assistance to operate the platform lift or wheelchair stairlift.",
+"groups": [
+"MOB (named_in_text): wheelchair"
+]
+},
+{
+"id": 3665,
+"key": "s.slpark",
+"measure_or_provision": "footway free of obstacles: A pavement beside a street on which one can walk without going round things or crowds.",
+"value": "must not obstruct the required clear width of a stairway, pose a hazard for persons with visual impairment",
+"role": "claim",
+"setting": "stairlift for wheelchairs when it is not in use",
+"where": "4.10.3.4, Note, PDF p. 60",
+"quote": "When in a parked position, a wheelchair stairlift must not obstruct the required clear width of a stairway, pose a hazard for persons with visual impairment using the stairway or adjoining landings, or interfere with the use of handrails.",
+"groups": [
+"BLIND (named_in_text): persons with visual impairment",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3666,
+"key": "s.wcall",
+"measure_or_provision": "accessible bathroom: Bathroom designed for wheelchair users and people with disabilities",
+"value": "at least one accessible individual washroom",
+"role": "claim",
+"setting": "building with toilets",
+"where": "5.1.1, PDF p. 61",
+"quote": "Where toilets are provided, at least one accessible individual washroom in accordance with clause 5.2 must be provided at every toilet cluster.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3667,
+"key": "s.wcsch",
+"measure_or_provision": "accessible bathroom: Bathroom designed for wheelchair users and people with disabilities",
+"value": "50 m or less from each function area",
+"role": "claim",
+"setting": "school",
+"where": "5.1.4, PDF p. 61",
+"quote": "the accessible individual washroom is 50 m or less from each function area;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3668,
+"key": "s.wcamb",
+"measure_or_provision": "accessible bathroom: Bathroom designed for wheelchair users and people with disabilities",
+"value": "at least one water closet cubicle for persons with ambulant mobility impairment",
+"role": "claim",
+"setting": "rooms with toilet cubicles; not children's toilets or workers' dormitories",
+"where": "5.1.5, PDF p. 62",
+"quote": "Where water closet cubicles are provided, at least one water closet cubicle for persons with ambulant mobility impairment as described in clause 5.4 must be provided for every four numbers of water closet cubicles or part thereof.",
+"groups": [
+"MOB (named_in_text): persons with ambulant mobility impairment"
+]
+},
+{
+"id": 3669,
+"key": "s.wcacr",
+"measure_or_provision": "Changing Places toilet: Larger accessible toilet with height-adjustable adult bench, hoist and space for two assistants",
+"value": "At least one accessible changing room",
+"role": "claim",
+"setting": "large shopping centres, sports halls and pools, theme parks, large stations, hospitals and clinics",
+"where": "5.1.7, PDF p. 62",
+"quote": "At least one accessible changing room in accordance with clause 5.3 must be provided at an appropriate location within the following buildings:",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3670,
+"key": "s.wsize.1",
+"measure_or_provision": "dimensions of a bathroom or toilet room: Length or width of a bathroom or toilet room between its walls.",
+"value": "1750",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "toilet room for disabled people that stands by itself; length and width alike",
+"where": "5.2.1, PDF p. 63",
+"quote": "Accessible individual washrooms and larger accessible individual washrooms must have clear internal dimensions as shown in Figure 43 and Figure 44: (a) at least 1750 mm by 1750 mm for accessible individual washrooms; and (b) at least 1800 mm wide by 2100 mm deep for larger accessible individual washrooms.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3671,
+"key": "s.wsize.2",
+"measure_or_provision": "dimensions of a bathroom or toilet room: Length or width of a bathroom or toilet room between its walls.",
+"value": "1800",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "toilet room for disabled people that stands by itself; larger room, width",
+"where": "5.2.1, PDF p. 63",
+"quote": "Accessible individual washrooms and larger accessible individual washrooms must have clear internal dimensions as shown in Figure 43 and Figure 44: (a) at least 1750 mm by 1750 mm for accessible individual washrooms; and (b) at least 1800 mm wide by 2100 mm deep for larger accessible individual washrooms.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3672,
+"key": "s.wsize.3",
+"measure_or_provision": "dimensions of a bathroom or toilet room: Length or width of a bathroom or toilet room between its walls.",
+"value": "2100",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "toilet room for disabled people that stands by itself; larger room, depth",
+"where": "5.2.1, PDF p. 63",
+"quote": "Accessible individual washrooms and larger accessible individual washrooms must have clear internal dimensions as shown in Figure 43 and Figure 44: (a) at least 1750 mm by 1750 mm for accessible individual washrooms; and (b) at least 1800 mm wide by 2100 mm deep for larger accessible individual washrooms.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3673,
+"key": "s.whook.1",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "1500",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "coat hooks in a toilet room for disabled people; upper hook, about",
+"where": "5.2.2(g), PDF p. 63",
+"quote": "be equipped with two coat hooks mounted on a side wall at two different heights of about 1500 mm and 1100 mm from the floor level. The hooks must not project more than 40 mm from the wall;",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3674,
+"key": "s.whook.2",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "1100",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "coat hooks in a toilet room for disabled people; lower hook, about",
+"where": "5.2.2(g), PDF p. 63",
+"quote": "be equipped with two coat hooks mounted on a side wall at two different heights of about 1500 mm and 1100 mm from the floor level. The hooks must not project more than 40 mm from the wall;",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3675,
+"key": "s.whook.3",
+"measure_or_provision": "protrusion of an object into a route: Distance by which an object fixed to a wall or post stands out into the space where people walk.",
+"value": "40",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "coat hooks in a toilet room for disabled people; hook",
+"where": "5.2.2(g), PDF p. 63",
+"quote": "be equipped with two coat hooks mounted on a side wall at two different heights of about 1500 mm and 1100 mm from the floor level. The hooks must not project more than 40 mm from the wall;",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3676,
+"key": "s.wspray",
+"measure_or_provision": "water spray head: A small shower on a hose beside a toilet with which a person washes.",
+"value": "self-closing water spray head connected by a flexible hose",
+"role": "claim",
+"setting": "beside the toilet in a toilet room for disabled people",
+"where": "5.2.2(h), PDF p. 63",
+"quote": "be equipped with a self-closing water spray head connected by a flexible hose beside the water closet;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3677,
+"key": "s.wroll",
+"measure_or_provision": "toilet paper holder: Where the toilet paper hangs, and whether it can be taken with one hand by a person who sits and has little balance.",
+"value": "reachable and does not obstruct the use of grab bars",
+"role": "claim",
+"setting": "toilet room for disabled people",
+"where": "5.2.2(i), PDF p. 63",
+"quote": "have a toilet roll dispenser that is reachable and does not obstruct the use of grab bars.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3678,
+"key": "s.csize.1",
+"measure_or_provision": "dimensions of a bathroom or toilet room: Length or width of a bathroom or toilet room between its walls.",
+"value": "2600",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "toilet room with a changing bed for adults; width",
+"where": "5.3.1, PDF p. 66",
+"quote": "Accessible changing rooms must have clear internal dimensions of at least 2600 mm wide by 2300 mm deep.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3679,
+"key": "s.csize.2",
+"measure_or_provision": "dimensions of a bathroom or toilet room: Length or width of a bathroom or toilet room between its walls.",
+"value": "2300",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "toilet room with a changing bed for adults; depth",
+"where": "5.3.1, PDF p. 66",
+"quote": "Accessible changing rooms must have clear internal dimensions of at least 2600 mm wide by 2300 mm deep.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3680,
+"key": "s.cbed.1",
+"measure_or_provision": "height-adjustable bench or bed: Length or width of a changing bench for adults.",
+"value": "1800",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "toilet room with a changing bed for adults; length",
+"where": "5.3.2(b), PDF p. 66",
+"quote": "a height-adjustable bench or bed of a minimum size of 1800 mm long by 750 mm wide that is capable of supporting a safe working load of 200 kg;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3681,
+"key": "s.cbed.2",
+"measure_or_provision": "height-adjustable bench or bed: Length or width of a changing bench for adults.",
+"value": "750",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "toilet room with a changing bed for adults; width",
+"where": "5.3.2(b), PDF p. 66",
+"quote": "a height-adjustable bench or bed of a minimum size of 1800 mm long by 750 mm wide that is capable of supporting a safe working load of 200 kg;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3682,
+"key": "s.cbed.3",
+"measure_or_provision": "changing bench for adults: A bench, adjustable in height, on which an adult can be changed or dressed.",
+"value": "height-adjustable bench or bed",
+"role": "claim",
+"setting": "toilet room with a changing bed for adults",
+"where": "5.3.2(b), PDF p. 66",
+"quote": "a height-adjustable bench or bed of a minimum size of 1800 mm long by 750 mm wide that is capable of supporting a safe working load of 200 kg;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3683,
+"key": "s.choist",
+"measure_or_provision": "hoist system: A lifting device in a toilet or changing room that carries a person between wheelchair, bed and toilet.",
+"value": "hoist system",
+"role": "claim",
+"setting": "toilet room with a changing bed for adults; recommended, not required",
+"where": "Advisory to 5.3.2, PDF p. 66",
+"quote": "A hoist system should be provided in the accessible changing room for caregivers to assist persons with disabilities with less physical effort.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3684,
+"key": "s.awid",
+"measure_or_provision": "dimensions of a bathroom or toilet room: Length or width of a bathroom or toilet room between its walls.",
+"value": "900",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "toilet cubicle for people who walk with difficulty; width",
+"where": "5.4.1(a), PDF p. 68",
+"quote": "have internal dimensions of a minimum width of 900 mm;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3685,
+"key": "s.arail.1",
+"measure_or_provision": "centreline of the water closet: Distance of a support rail from the middle line of the toilet.",
+"value": "350 to 400",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "rails in a toilet cubicle for people who walk with difficulty, from the middle line of the toilet",
+"where": "5.4.1(b), PDF p. 68",
+"quote": "on both sides of the cubicle as shown in Figure 47; (ii) at a distance between 350 mm and 400 mm from the centreline of the water closet and be equidistant on both sides;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3686,
+"key": "s.arail.2",
+"measure_or_provision": "grab bar: Support rail for transfer and balance in bathrooms",
+"value": "on both sides of the cubicle",
+"role": "claim",
+"setting": "rails in a toilet cubicle for people who walk with difficulty, from the middle line of the toilet",
+"where": "5.4.1(b), PDF p. 68",
+"quote": "on both sides of the cubicle as shown in Figure 47; (ii) at a distance between 350 mm and 400 mm from the centreline of the water closet and be equidistant on both sides;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3687,
+"key": "s.arail2.1",
+"measure_or_provision": "length of a grab rail: Length of a grab rail, or how far it reaches out from the wall it is fixed to.",
+"value": "450",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "L-shaped rail in a toilet cubicle for people who walk with difficulty; upright part",
+"where": "5.4.1(b)(iii), PDF p. 68",
+"quote": "be provided in a L-shaped configuration of at least 450 mm high and 500 mm long, mounted between 280 mm and 300 mm above the seat of the water closet and not less than 200 mm from the front edge of the water closet;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3688,
+"key": "s.arail2.2",
+"measure_or_provision": "length of a grab rail: Length of a grab rail, or how far it reaches out from the wall it is fixed to.",
+"value": "500",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "L-shaped rail in a toilet cubicle for people who walk with difficulty; level part",
+"where": "5.4.1(b)(iii), PDF p. 68",
+"quote": "be provided in a L-shaped configuration of at least 450 mm high and 500 mm long, mounted between 280 mm and 300 mm above the seat of the water closet and not less than 200 mm from the front edge of the water closet;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3689,
+"key": "s.arail2.3",
+"measure_or_provision": "grab rail height above the seat: Height of the top of a grab rail above the seat of a toilet or shower seat.",
+"value": "280 to 300",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "L-shaped rail in a toilet cubicle for people who walk with difficulty",
+"where": "5.4.1(b)(iii), PDF p. 68",
+"quote": "be provided in a L-shaped configuration of at least 450 mm high and 500 mm long, mounted between 280 mm and 300 mm above the seat of the water closet and not less than 200 mm from the front edge of the water closet;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3690,
+"key": "s.arail2.4",
+"measure_or_provision": "grab rail projection beyond the toilet: Length by which a folding rail reaches forward past the front edge of the toilet.",
+"value": "200",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "L-shaped rail in a toilet cubicle for people who walk with difficulty",
+"where": "5.4.1(b)(iii), PDF p. 68",
+"quote": "be provided in a L-shaped configuration of at least 450 mm high and 500 mm long, mounted between 280 mm and 300 mm above the seat of the water closet and not less than 200 mm from the front edge of the water closet;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3691,
+"key": "s.adoor",
+"measure_or_provision": "door width: Clear opening width of accessible door",
+"value": "800",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "toilet cubicle for people who walk with difficulty",
+"where": "5.4.2, PDF p. 68",
+"quote": "Water closet cubicles for persons with ambulant mobility impairment must be equipped with a door that provides a clear opening of at least 800 mm.",
+"groups": [
+"MOB (named_in_text): persons with ambulant mobility impairment"
+]
+},
+{
+"id": 3692,
+"key": "s.aspace",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "500",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "toilet cubicle for people who walk with difficulty, between the toilet and the closed door",
+"where": "5.4.3(a), PDF p. 68",
+"quote": "swing outwards with a minimum clear space of 500 mm between the edge of the water closet and the closed door,",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3693,
+"key": "s.asign",
+"measure_or_provision": "pictogram signage: Simplified graphic symbols for wayfinding",
+"value": "an ambulant accessible sign, mounted on the outside of the door",
+"role": "claim",
+"setting": "door of a toilet cubicle for people who walk with difficulty",
+"where": "5.4.3(b), PDF p. 68",
+"quote": "have an ambulant accessible sign, mounted on the outside of the door to indicate that the cubicle is suitable for persons requiring grab bars as shown in the example Figure 48.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3694,
+"key": "s.urim.1",
+"measure_or_provision": "rim height: Height of the rim of a urinal above the floor.",
+"value": "500",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "urinal for people who walk with difficulty",
+"where": "5.5.1(a), PDF p. 71",
+"quote": "be of the wall-hung type with a rim height of 500 mm or less from the floor level;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3695,
+"key": "s.urim.2",
+"measure_or_provision": "urinal: A urinal, by whether it stands on the floor or hangs, and what it has beside it.",
+"value": "wall-hung type",
+"role": "claim",
+"setting": "urinal for people who walk with difficulty",
+"where": "5.5.1(a), PDF p. 71",
+"quote": "be of the wall-hung type with a rim height of 500 mm or less from the floor level;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3696,
+"key": "s.uspace.1",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "750",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "in front of a urinal for people who walk with difficulty; width",
+"where": "5.5.1(b), PDF p. 71",
+"quote": "have a minimum clear floor space of 750 mm wide by 1200 mm deep from the edge of the urinal and without steps in front of the urinal;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3697,
+"key": "s.uspace.2",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1200",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "in front of a urinal for people who walk with difficulty; depth",
+"where": "5.5.1(b), PDF p. 71",
+"quote": "have a minimum clear floor space of 750 mm wide by 1200 mm deep from the edge of the urinal and without steps in front of the urinal;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3698,
+"key": "s.uspace.3",
+"measure_or_provision": "urinal: A urinal, by whether it stands on the floor or hangs, and what it has beside it.",
+"value": "without steps in front of the urinal",
+"role": "claim",
+"setting": "in front of a urinal for people who walk with difficulty",
+"where": "5.5.1(b), PDF p. 71",
+"quote": "have a minimum clear floor space of 750 mm wide by 1200 mm deep from the edge of the urinal and without steps in front of the urinal;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3699,
+"key": "s.ubar.1",
+"measure_or_provision": "toilet support rail height above the floor: The height above the floor at which the support rails beside a toilet are fixed.",
+"value": "800",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "upright rails on both sides of a urinal for people who walk with difficulty; lower end",
+"where": "5.5.2, PDF p. 71",
+"quote": "be positioned with the lower point of the grab bars no higher than 800 mm from the floor level; (b) extend to a minimum height of 1400 mm from the floor level; (c) have a minimum clear space of 150 mm from internal corners or obstructions such as privacy shields; (d) be mounted 120 mm from the wall surface; and (e) be mounted at the same height with 500 mm to 650 mm spacing between the two grab bars.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3700,
+"key": "s.ubar.2",
+"measure_or_provision": "toilet support rail height above the floor: The height above the floor at which the support rails beside a toilet are fixed.",
+"value": "1400",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "upright rails on both sides of a urinal for people who walk with difficulty; upper end",
+"where": "5.5.2, PDF p. 71",
+"quote": "be positioned with the lower point of the grab bars no higher than 800 mm from the floor level; (b) extend to a minimum height of 1400 mm from the floor level; (c) have a minimum clear space of 150 mm from internal corners or obstructions such as privacy shields; (d) be mounted 120 mm from the wall surface; and (e) be mounted at the same height with 500 mm to 650 mm spacing between the two grab bars.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3701,
+"key": "s.ubar.3",
+"measure_or_provision": "space between the wall and the grab bar: Clear distance between a grab bar and the wall it is fixed to.",
+"value": "150",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "upright rails on both sides of a urinal for people who walk with difficulty; from an inside corner or privacy screen",
+"where": "5.5.2, PDF p. 71",
+"quote": "be positioned with the lower point of the grab bars no higher than 800 mm from the floor level; (b) extend to a minimum height of 1400 mm from the floor level; (c) have a minimum clear space of 150 mm from internal corners or obstructions such as privacy shields; (d) be mounted 120 mm from the wall surface; and (e) be mounted at the same height with 500 mm to 650 mm spacing between the two grab bars.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3702,
+"key": "s.ubar.4",
+"measure_or_provision": "space between the wall and the grab bar: Clear distance between a grab bar and the wall it is fixed to.",
+"value": "120",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "upright rails on both sides of a urinal for people who walk with difficulty; from the wall behind",
+"where": "5.5.2, PDF p. 71",
+"quote": "be positioned with the lower point of the grab bars no higher than 800 mm from the floor level; (b) extend to a minimum height of 1400 mm from the floor level; (c) have a minimum clear space of 150 mm from internal corners or obstructions such as privacy shields; (d) be mounted 120 mm from the wall surface; and (e) be mounted at the same height with 500 mm to 650 mm spacing between the two grab bars.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3703,
+"key": "s.ubar.5",
+"measure_or_provision": "clear distance between toilet grab rails: Clear distance between the two folding rails on either side of a toilet.",
+"value": "500 to 650",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "upright rails on both sides of a urinal for people who walk with difficulty",
+"where": "5.5.2, PDF p. 71",
+"quote": "be positioned with the lower point of the grab bars no higher than 800 mm from the floor level; (b) extend to a minimum height of 1400 mm from the floor level; (c) have a minimum clear space of 150 mm from internal corners or obstructions such as privacy shields; (d) be mounted 120 mm from the wall surface; and (e) be mounted at the same height with 500 mm to 650 mm spacing between the two grab bars.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3704,
+"key": "s.uflush",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "900 to 1200",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "flush control of a urinal for people who walk with difficulty",
+"where": "5.5.3, PDF p. 71",
+"quote": "be located at a height between 900 mm and 1200 mm or less from the floor level.",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3705,
+"key": "s.qsize.1",
+"measure_or_provision": "dimensions of a bathroom or toilet room: Length or width of a bathroom or toilet room between its walls.",
+"value": "1500",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "toilet cubicle for wheelchair users within a larger toilet room; one side",
+"where": "5.6.1(a), PDF p. 72",
+"quote": "have clear internal dimensions of at least 1500 mm by 1750 mm;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3706,
+"key": "s.qsize.2",
+"measure_or_provision": "dimensions of a bathroom or toilet room: Length or width of a bathroom or toilet room between its walls.",
+"value": "1750",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "toilet cubicle for wheelchair users within a larger toilet room; other side",
+"where": "5.6.1(a), PDF p. 72",
+"quote": "have clear internal dimensions of at least 1500 mm by 1750 mm;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3707,
+"key": "s.ssize",
+"measure_or_provision": "Shower Compartment Size: Inside width or depth of a shower compartment, or the width of its entry.",
+"value": "1500",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "shower for wheelchair users; length and width alike",
+"where": "5.7.1.1, PDF p. 74",
+"quote": "An accessible shower facility must have clear internal dimensions of at least 1500 mm by 1500 mm, as shown in Figure 51.",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 3708,
+"key": "s.swsize.1",
+"measure_or_provision": "dimensions of a bathroom or toilet room: Length or width of a bathroom or toilet room between its walls.",
+"value": "2000",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "toilet room for disabled people with a shower in it; one side",
+"where": "5.7.1.2, PDF p. 74",
+"quote": "the minimum internal dimensions must be 2000 mm by 1750 mm, as shown in Figure 52.",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 3709,
+"key": "s.swsize.2",
+"measure_or_provision": "dimensions of a bathroom or toilet room: Length or width of a bathroom or toilet room between its walls.",
+"value": "1750",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "toilet room for disabled people with a shower in it; other side",
+"where": "5.7.1.2, PDF p. 74",
+"quote": "the minimum internal dimensions must be 2000 mm by 1750 mm, as shown in Figure 52.",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 3710,
+"key": "s.sfloor.1",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "900",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "shower for wheelchair users; width",
+"where": "5.7.1.3, PDF p. 74",
+"quote": "have a minimum clear floor space of 900 mm by 1500 mm for transfer; (b) have floor that is slip-resistant;",
+"groups": [
+"MOB (context): Concerns people who move over from a wheelchair to a bath, bed or seat"
+]
+},
+{
+"id": 3711,
+"key": "s.sfloor.2",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1500",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "shower for wheelchair users; length",
+"where": "5.7.1.3, PDF p. 74",
+"quote": "have a minimum clear floor space of 900 mm by 1500 mm for transfer; (b) have floor that is slip-resistant;",
+"groups": [
+"MOB (context): Concerns people who move over from a wheelchair to a bath, bed or seat"
+]
+},
+{
+"id": 3712,
+"key": "s.sfloor.3",
+"measure_or_provision": "slip-resistant surface: A floor or paving that does not become slippery, wet or dry.",
+"value": "have floor that is slip-resistant",
+"role": "claim",
+"setting": "shower for wheelchair users",
+"where": "5.7.1.3, PDF p. 74",
+"quote": "have a minimum clear floor space of 900 mm by 1500 mm for transfer; (b) have floor that is slip-resistant;",
+"groups": [
+"MOB (context): Concerns people who move over from a wheelchair to a bath, bed or seat"
+]
+},
+{
+"id": 3713,
+"key": "s.sseat",
+"measure_or_provision": "fold-down shower seat: A seat fixed to the wall of a shower that folds up when not used.",
+"value": "has a rounded edge, is self-draining and is anti-slip",
+"role": "claim",
+"setting": "seat in a shower for wheelchair users",
+"where": "5.7.1.3(e), PDF p. 74",
+"quote": "has a rounded edge, is self-draining and is anti-slip; (ii) is installed on the wall nearest to the controls;",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 3714,
+"key": "s.sseatd.1",
+"measure_or_provision": "dimensions of a seat: Height, depth or width of the seat of a bench, or depth or width of a seat in a shower or changing room. The height of a shower seat has its own entry.",
+"value": "500",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "seat in a shower for wheelchair users; width",
+"where": "5.7.1.3(e), PDF p. 74",
+"quote": "has a minimum dimension of 500 mm wide; (iv) has a depth of between 400 mm and 500 mm from the wall to the front edge of the shower seat; (v) where it is a flip-up type, has seat depth of a minimum of 350 mm;",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 3715,
+"key": "s.sseatd.2",
+"measure_or_provision": "dimensions of a seat: Height, depth or width of the seat of a bench, or depth or width of a seat in a shower or changing room. The height of a shower seat has its own entry.",
+"value": "400 to 500",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "seat in a shower for wheelchair users; depth, from the wall to the front edge",
+"where": "5.7.1.3(e), PDF p. 74",
+"quote": "has a minimum dimension of 500 mm wide; (iv) has a depth of between 400 mm and 500 mm from the wall to the front edge of the shower seat; (v) where it is a flip-up type, has seat depth of a minimum of 350 mm;",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 3716,
+"key": "s.sseatd.3",
+"measure_or_provision": "dimensions of a seat: Height, depth or width of the seat of a bench, or depth or width of a seat in a shower or changing room. The height of a shower seat has its own entry.",
+"value": "350",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "seat in a shower for wheelchair users; depth of a seat that folds up",
+"where": "5.7.1.3(e), PDF p. 74",
+"quote": "has a minimum dimension of 500 mm wide; (iv) has a depth of between 400 mm and 500 mm from the wall to the front edge of the shower seat; (v) where it is a flip-up type, has seat depth of a minimum of 350 mm;",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 3717,
+"key": "s.sseath",
+"measure_or_provision": "shower seat height: The height of the top of a shower seat above the floor.",
+"value": "450 to 480",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "seat in a shower for wheelchair users",
+"where": "5.7.1.3(e)(vi), PDF p. 74",
+"quote": "has its top between 450 mm and 480 mm from the floor level;",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 3718,
+"key": "s.scall",
+"measure_or_provision": "help call in a toilet room: A button or cord in a toilet or changing room with which a person who has fallen or cannot get out calls for help.",
+"value": "can be reached by a person near the shower seat",
+"role": "claim",
+"setting": "shower for wheelchair users",
+"where": "5.7.1.3(f), PDF p. 74",
+"quote": "be equipped with an emergency push-button or pull-cord in accordance with clause 5.8.4 that can be reached by a person near the shower seat.",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 3719,
+"key": "s.bfloor.1",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "900",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "in front of a bath for wheelchair users; width",
+"where": "5.7.2.1, PDF p. 76",
+"quote": "There must be a clear floor space of at least 900 mm by 1500 mm in front of the bathtub.",
+"groups": [
+"MOB (context): Concerns people who move over from a wheelchair to a bath, bed or seat"
+]
+},
+{
+"id": 3720,
+"key": "s.bfloor.2",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1500",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "in front of a bath for wheelchair users; length",
+"where": "5.7.2.1, PDF p. 76",
+"quote": "There must be a clear floor space of at least 900 mm by 1500 mm in front of the bathtub.",
+"groups": [
+"MOB (context): Concerns people who move over from a wheelchair to a bath, bed or seat"
+]
+},
+{
+"id": 3721,
+"key": "s.bseat.1",
+"measure_or_provision": "dimensions of a seat: Height, depth or width of the seat of a bench, or depth or width of a seat in a shower or changing room. The height of a shower seat has its own entry.",
+"value": "250",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "seat of a bath for wheelchair users, one of two kinds; along the bath, width",
+"where": "5.7.2.2, PDF p. 77",
+"quote": "The bathtub must be provided with a seat of: (a) at least 250 mm wide along its entire length and at a height of between 450 mm and 480 mm; or (b) at least 400 mm deep, across its width and at the opposite end of the controls.",
+"groups": [
+"MOB (context): Concerns people who move over from a wheelchair to a bath, bed or seat"
+]
+},
+{
+"id": 3722,
+"key": "s.bseat.2",
+"measure_or_provision": "Transfer Height: Height above the floor of a seat, bench, wall or platform onto which a person moves over from a wheelchair.",
+"value": "450 to 480",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "seat of a bath for wheelchair users, one of two kinds; along the bath",
+"where": "5.7.2.2, PDF p. 77",
+"quote": "The bathtub must be provided with a seat of: (a) at least 250 mm wide along its entire length and at a height of between 450 mm and 480 mm; or (b) at least 400 mm deep, across its width and at the opposite end of the controls.",
+"groups": [
+"MOB (context): Concerns people who move over from a wheelchair to a bath, bed or seat"
+]
+},
+{
+"id": 3723,
+"key": "s.bseat.3",
+"measure_or_provision": "dimensions of a seat: Height, depth or width of the seat of a bench, or depth or width of a seat in a shower or changing room. The height of a shower seat has its own entry.",
+"value": "400",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "seat of a bath for wheelchair users, one of two kinds; across the end of the bath, depth",
+"where": "5.7.2.2, PDF p. 77",
+"quote": "The bathtub must be provided with a seat of: (a) at least 250 mm wide along its entire length and at a height of between 450 mm and 480 mm; or (b) at least 400 mm deep, across its width and at the opposite end of the controls.",
+"groups": [
+"MOB (context): Concerns people who move over from a wheelchair to a bath, bed or seat"
+]
+},
+{
+"id": 3724,
+"key": "s.bseat.4",
+"measure_or_provision": "bath seat to move over to: A seat at the end or side of a bath, level with its rim, onto which a person moves over from a wheelchair.",
+"value": "provided with a seat",
+"role": "claim",
+"setting": "seat of a bath for wheelchair users, one of two kinds",
+"where": "5.7.2.2, PDF p. 77",
+"quote": "The bathtub must be provided with a seat of: (a) at least 250 mm wide along its entire length and at a height of between 450 mm and 480 mm; or (b) at least 400 mm deep, across its width and at the opposite end of the controls.",
+"groups": [
+"MOB (context): Concerns people who move over from a wheelchair to a bath, bed or seat"
+]
+},
+{
+"id": 3725,
+"key": "s.bslip",
+"measure_or_provision": "slip-resistant surface: A floor or paving that does not become slippery, wet or dry.",
+"value": "must be anti-slip",
+"role": "claim",
+"setting": "bath for wheelchair users",
+"where": "5.7.2.3, PDF p. 77",
+"quote": "The base of the bathtub must be anti-slip. Where this is not possible, an anti-slip rubber mat must be provided.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3726,
+"key": "s.bcall",
+"measure_or_provision": "help call in a toilet room: A button or cord in a toilet or changing room with which a person who has fallen or cannot get out calls for help.",
+"value": "can be reached by a person in the bathtub",
+"role": "claim",
+"setting": "bath for wheelchair users",
+"where": "5.7.2.5, PDF p. 77",
+"quote": "The bathtub must be equipped with an emergency push-button or pull-cord in accordance with clause 5.8.4 that can be reached by a person in the bathtub.",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 3727,
+"key": "s.tdout",
+"measure_or_provision": "bathroom door that opens outward and unlocks from outside: A bathroom door that does not swing into the room and can be unlocked from outside, so that a person who has fallen can be reached.",
+"value": "swing outwards",
+"role": "claim",
+"setting": "doors of toilet, changing and shower rooms for disabled people",
+"where": "5.8.1.1(a), PDF p. 78",
+"quote": "swing outwards in accordance with clause 5.8.1.2, or be designed as a sliding/folding door in accordance with clause 4.4.4;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3728,
+"key": "s.tdw",
+"measure_or_provision": "door width: Clear opening width of accessible door",
+"value": "850",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "doors of toilet, changing and shower rooms for disabled people",
+"where": "5.8.1.1(b), PDF p. 78",
+"quote": "have a minimum clear opening of 850 mm when in the fully opened position in accordance with clause 4.4.2;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3729,
+"key": "s.tdlock.1",
+"measure_or_provision": "operating force: Force required to operate hardware",
+"value": "22",
+"unit": "N",
+"comparator": "<=",
+"role": "claim",
+"setting": "lock of toilet, changing and shower rooms for disabled people",
+"where": "5.8.1.1(c), PDF p. 78",
+"quote": "be capable of being locked from the inside by a device that is operable with one hand and activated by a force of not more than 22 N, and which does not require:",
+"groups": [
+"LMB (context): Concerns people with limited use of their hands, who work a control with little force and no fine grip"
+]
+},
+{
+"id": 3730,
+"key": "s.tdlock.2",
+"measure_or_provision": "operable control: A handle, switch, button, card reader or other part by which a person operates a door, window or device.",
+"value": "operable with one hand",
+"role": "claim",
+"setting": "lock of toilet, changing and shower rooms for disabled people",
+"where": "5.8.1.1(c), PDF p. 78",
+"quote": "be capable of being locked from the inside by a device that is operable with one hand and activated by a force of not more than 22 N, and which does not require:",
+"groups": [
+"LMB (context): Concerns people with limited use of their hands, who work a control with little force and no fine grip"
+]
+},
+{
+"id": 3731,
+"key": "s.tdbar.1",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "900 to 1100",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "swing door of a toilet, changing or shower room for disabled people, bar on the inside",
+"where": "5.8.1.2(a), PDF p. 79",
+"quote": "be provided with a horizontal pull-bar with a diameter of between 19 mm and 45 mm on the inside that is: (i) at least 600 mm long; (ii) located so that it is 130 mm or less from the hinged side of the door; and (iii) fixed at a height of between 900 mm and 1100 mm.",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3732,
+"key": "s.tdbar.2",
+"measure_or_provision": "handle length: Length of the handle or pull bar of a door.",
+"value": "600",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "swing door of a toilet, changing or shower room for disabled people, bar on the inside",
+"where": "5.8.1.2(a), PDF p. 79",
+"quote": "be provided with a horizontal pull-bar with a diameter of between 19 mm and 45 mm on the inside that is: (i) at least 600 mm long; (ii) located so that it is 130 mm or less from the hinged side of the door; and (iii) fixed at a height of between 900 mm and 1100 mm.",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3733,
+"key": "s.tdbar.3",
+"measure_or_provision": "door pull bar: A horizontal bar on a door leaf with which a wheelchair user pulls the door shut.",
+"value": "horizontal pull-bar",
+"role": "claim",
+"setting": "swing door of a toilet, changing or shower room for disabled people, bar on the inside",
+"where": "5.8.1.2(a), PDF p. 79",
+"quote": "be provided with a horizontal pull-bar with a diameter of between 19 mm and 45 mm on the inside that is: (i) at least 600 mm long; (ii) located so that it is 130 mm or less from the hinged side of the door; and (iii) fixed at a height of between 900 mm and 1100 mm.",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3734,
+"key": "s.tdpull.1",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "900 to 1100",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "swing door of a toilet, changing or shower room for disabled people, handle on the outside",
+"where": "5.8.1.2(b), PDF p. 79",
+"quote": "be provided with a vertical/horizontal pull-handle/bar with a diameter of between 19 mm and 45 mm on the outside that is: (i) at least 140 mm long; (ii) located so that the pull-handle is 130 mm or less from the latch side of the door; and (iii) placed at a height of between 900 mm and 1100 mm.",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3735,
+"key": "s.tdpull.2",
+"measure_or_provision": "handle length: Length of the handle or pull bar of a door.",
+"value": "140",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "swing door of a toilet, changing or shower room for disabled people, handle on the outside",
+"where": "5.8.1.2(b), PDF p. 79",
+"quote": "be provided with a vertical/horizontal pull-handle/bar with a diameter of between 19 mm and 45 mm on the outside that is: (i) at least 140 mm long; (ii) located so that the pull-handle is 130 mm or less from the latch side of the door; and (iii) placed at a height of between 900 mm and 1100 mm.",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3736,
+"key": "s.tdfall",
+"measure_or_provision": "bathroom door that opens outward and unlocks from outside: A bathroom door that does not swing into the room and can be unlocked from outside, so that a person who has fallen can be reached.",
+"value": "allow entry if someone falls behind the door",
+"role": "claim",
+"setting": "door of a toilet for disabled people; recommended, not required",
+"where": "Advisory to 5.8.1, PDF p. 79",
+"quote": "Accessible toilet doors should be designed to allow entry if someone falls behind the door. Use locks and latches that can be opened from the outside with simple devices for emergencies.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3737,
+"key": "s.tdvoice",
+"measure_or_provision": "clear sign that a door is locked: A lock that shows plainly whether it is shut.",
+"value": "Voice announcements should be provided to inform users when the door is locked, closing, or opening",
+"role": "claim",
+"setting": "power-operated toilet door; recommended, not required",
+"where": "Advisory to 5.8.1, PDF p. 79",
+"quote": "Control and operating devices for power-operated doors should feature tactile markings and Braille. Voice announcements should be provided to inform users when the door is locked, closing, or opening.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3738,
+"key": "s.grh",
+"measure_or_provision": "grab rail height above the seat: Height of the top of a grab rail above the seat of a toilet or shower seat.",
+"value": "280 to 300",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "rails beside a toilet for wheelchair users",
+"where": "5.8.2.1(b), PDF p. 79",
+"quote": "be mounted at a height of between 280 mm and 300 mm from the top of the water closet seat;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3739,
+"key": "s.grlen",
+"measure_or_provision": "grab rail projection beyond the toilet: Length by which a folding rail reaches forward past the front edge of the toilet.",
+"value": "450",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "level rail on the wall beside a toilet for wheelchair users",
+"where": "5.8.2.1(c), PDF p. 79",
+"quote": "have one horizontal grab bar to be mounted on the side wall closest to the water closet extending from the rear wall to at least 450 mm in front of the water closet seat;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3740,
+"key": "s.grver.1",
+"measure_or_provision": "grab rail projection beyond the toilet: Length by which a folding rail reaches forward past the front edge of the toilet.",
+"value": "350 to 450",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "upright rail on the wall beside a toilet for wheelchair users",
+"where": "5.8.2.1(d), PDF p. 79",
+"quote": "have one vertical grab bar to be mounted on the side wall closest to the water closet and: (i) located between 350 mm and 450 mm from the front edge of the water closet seat; and (ii) at least 450 mm in length.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3741,
+"key": "s.grver.2",
+"measure_or_provision": "length of a grab rail: Length of a grab rail, or how far it reaches out from the wall it is fixed to.",
+"value": "450",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "upright rail on the wall beside a toilet for wheelchair users",
+"where": "5.8.2.1(d), PDF p. 79",
+"quote": "have one vertical grab bar to be mounted on the side wall closest to the water closet and: (i) located between 350 mm and 450 mm from the front edge of the water closet seat; and (ii) at least 450 mm in length.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3742,
+"key": "s.grflip",
+"measure_or_provision": "grab bar: Support rail for transfer and balance in bathrooms",
+"value": "one flip-up grab bar",
+"role": "claim",
+"setting": "rail on the open side of a toilet for wheelchair users",
+"where": "5.8.2.1(e), PDF p. 79",
+"quote": "have one flip-up grab bar to be mounted on the wide side of the cubicle/washroom adjacent to the water closet and must be able to remain in a vertical position when not in use. When lowered, it must: (i) be at the same height as the grab bar mounted on the side wall closest to the water closet;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+}
+]

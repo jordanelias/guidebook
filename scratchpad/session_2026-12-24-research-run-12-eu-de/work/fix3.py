@@ -1,0 +1,43 @@
+"""The corrections of the second reading of changed rows (review_part_6 and 7), put into the row files. Run once."""
+from quotes import R, S
+W = f"{R}/scratchpad/{S}/work/"; F = {n: [l.split(" § ") for l in open(W + n, encoding="utf8").read().rstrip("\n").split("\n")] for n in ("rows_s.txt", "rows_t.txt", "rows_h.txt")}
+D = {l[0]: l for L in F.values() for l in L}; assert "lorde2" not in D, "already applied"
+def f(tag, s=None, t=None, q=None, e=None, sub=None, c=None):
+    l = D[tag]
+    for i, v in ((1, c), (2, q), (3, s), (5, t), (7, e)):
+        if v: l[i] = v
+    if sub: assert sub[0] in l[5], tag; l[5] = l[5].replace(*sub)
+f("wcall", "each group of toilets in a building; where one floor has two or more groups, a cubicle for wheelchair users in the men's and women's toilets may take its place if at least one such room stays on that floor (5.1.2); schools may be released on conditions (5.1.4); factories, workshops, warehouses and industrial buildings need one on every floor with toilets; not bathrooms in homes, guest rooms, hospital wards, nursing, aged and welfare homes and workers' living quarters")
+f("grlen", sub=("57>=450 mm", "57>=450 mm@fixed rail")); f("arail2", sub=("57>=200 mm", "57>=200 mm@fixed rail")); f("grver", sub=("57<>350 to 450 mm@from the front edge of the seat to the middle of the rail", "N:vpos<>350 to 450 mm@to the middle of the rail"))
+f("bslip", "bath for wheelchair users, its base; where that is not possible, an anti-slip rubber mat must be provided"); f("lgrab", "rail in a lift car; a gap of up to 150 mm is allowed at a corner; it need not run across a vertical control panel where it would hinder upkeep of the panel")
+f("shrail", sub=("N:shh<>700 to 800 mm", "N:shh<>700 to 800 mm@L-shaped rail, or two rails set in an L, to the middle of the rail"))
+l = D["redge"]; l[5] = l[5].replace("118<=75", "N:egap<=75")
+f("tdout", "doors of toilet, changing and shower rooms for disabled people; opening from outside is only recommended (Advisory to 5.8.1)"); f("tdlock", "lock of toilet, changing and shower rooms for disabled people, to be worked without fine finger control, tight grasping, pinching or twisting of the wrist")
+f("stgsi", "stairs, at the top, the bottom and landings that lead to another way; not in workers' dormitories; not inside a home", sub=("73=300 mm", "73=300 mm@may be slightly more where the blast door of a storey shelter is in the way"))
+f("wcacr", D["wcacr"][3].replace("shopping centres of 20,000 square metres or more", "shopping centres and multi-purpose complexes of 20,000 square metres or more in gross floor area"))
+f("nat", "barrier-free ways of a railway station; one of two cases in which tactile floor indicators may be left out, the other being that the way is clearly designed", "T217:eindeutig gestaltet oder mit natürlichen Elementen angelegt ist, wie Kanten und Oberflächen, die sich taktil und visuell verfolgen lassen")
+D["xsafe"][5] += ", dass sie von sehbehinderten Menschen sicher überquert werden können"
+f("sgr", sub=("T311", "V:hread")); f("ligw", sub=("V:lit", "V:ligv")); f("prct", sub=("T450", "V:rmark")); f("late", sub=("V:hap", "T071")); f("flush", sub=("T022", "T090"))
+f("both", t="V:agree:die Kohärenz zwischen wesentlichen visuellen und gesprochenen Informationen", q="Es sind betriebliche Regelungen umzusetzen, die die Kohärenz|4.2.1.11).", e="Operating rules are to be put in place that ensure consistency between essential visual and spoken information (see sections 4.2.1.10 and 4.2.1.11).")
+f("aud", "guidance along barrier-free ways of a railway station; allowed, not required, in addition to or instead of tactile floor indicators; where used instead, to be treated as an innovative solution")
+f("xslo", "crossing over the tracks in a railway station; steep slopes allowed only for ramps over short distances"); f("pls", sub=("@length", "@length at floor level, with a further 50 mm for the feet from 100 mm above the lift floor"))
+f("lvwarn", "floors along accessible routes, where there is a change in level"); f("encl", q="Enclosures for bathtubs and showers must not|shower area.", t="V:encl:must not: (a) obstruct controls; (b) interfere with a person transferring from a wheelchair; and (c) have tracks mounted on the bathtub rim or edges of shower pans or the shower area")
+f("lgap", "rail in a lift car, at a corner where it is not continuous; it need not run across a vertical control panel where it would hinder upkeep of the panel")
+f("shn", "groups of toilets with showers; not children's toilets, hospital wards, nursing homes, homes for the aged, welfare homes and living quarters of workers' dormitories; where one floor has two or more groups of showers, cubicles in the men's and women's shower areas may replace it if one such room stays on that floor")
+N = "; not in housing, schools below college with their hostels, nursing homes, homes for the aged, welfare homes, factories, workshops, warehouses, industrial buildings and workers' dormitories"
+f("sgn1", "toilet, changing and shower rooms for disabled people, and entrances to toilets that contain accessible toilet or shower cubicles" + N); f("sgn2", "ordinary toilets for men and women" + N); f("whookp", "coat hooks in a toilet room or changing room for disabled people")
+f("shared", t="V:hap:wenn Anlagen in Mehrparteienhäusern gemeinschaftlich zu nutzen sind und wenn Vermieter Geräte für Privathaushalte oder Ferienwohnungen auswählen")
+F["rows_s.txt"].append("lorde2 § 4.8.2.6 § for a single vertical row shall be from the bottom to the top;|to the top. § buttons for the floors in a lift, in one or more upright rows § B § V:lord:for a single vertical row shall be from the bottom to the top; (c) for multiple vertical rows from left to right and then from bottom to the top".split(" § "))
+for n, L in F.items(): open(W + n, "w", encoding="utf8").write("\n".join(" § ".join(l) for l in L) + "\n")
+t = open(W + "terms.py", encoding="utf8").read()
+t = t.replace(''']
+S1, NW, BR =''', ''' ("vpos", "grver", "from the front edge of the water closet seat", "from the front edge of the water closet seat", "P", "Distance of an upright grab rail in front of the front edge of the toilet seat.", "bathroom", "The projection beyond the toilet (TERM-180) is how far a level rail reaches; the distance from the middle line (centreline of the water closet) is sideways.", ["TERM-180"]),
+ ("egap", "redge", "from the ramp or landing surface", "from the ramp or landing surface", "P", "Height of the gap between the floor of a ramp or landing and the lower edge of the barrier or rail along its open side.", "circulation", "Edge protection height (TERM-119) is how high a kerb is; the opening in a guard (TERM-410) lies between bars.", ["TERM-119", "TERM-410"]),
+ ("hread", "sgr", "von einer Höhe von 160 cm aus lesbar", "information readable at standing eye level", "V", "Written information hangs or stands so that a person standing up can read it.", "communication", "Legibility from a seated or low eye level (TERM-141) is of people who sit or are short.", ["TERM-141"]),
+ ("ligv", "ligw", "visuellen Erfordernis der Reisenden angepasst", "lighting suited to what people need to see", "V", "The light along a way is matched to what people must see there: steps, counters, machines and signs.", "sensory", "Illuminance (TERM-213) is an amount in lux; glare-free lighting (TERM-195) is about dazzle.", ["TERM-213", "TERM-195"]),
+ ("agree", "both", "Kohärenz", "agreement of written and spoken information", "V", "What is announced and what is shown say the same.", "communication", "The two-senses principle (TERM-128) is that both are given.", ["TERM-128"]),
+ ("rmark", "prct", "in Kontrast stehende Markierungen", "contrasting markings on a ramp", "V", "A ramp carries light and dark marks, so that it is seen whatever the floor beside it.", "sensory", "The contrast of an edge with the floor beside it (TERM-450) depends on that floor.", ["TERM-450", "TERM-089"]),
+]
+S1, NW, BR =''', 1); open(W + "terms.py", "w", encoding="utf8").write(t)
+p = open(W + "post.py", encoding="utf8").read()
+p = p.replace("\nr.end()", '''\ngap("g7", "ST", "P3", "accessible-bathroom-and-grab-bar", "Two measures are defined more narrowly than they are used: the height of a rail above the toilet seat (TERM-181) says 'the top' of the rail, while Singapore measures to its middle; the projection of a rail beyond the toilet (TERM-180) says 'a folding rail', while fixed rails are filed there too. The rows say in their setting what was measured. Whether to widen the definitions or to part the measures is a question of vocabulary.", "--parameter", 58)\nr.end()'''); open(W + "post.py", "w", encoding="utf8").write(p)

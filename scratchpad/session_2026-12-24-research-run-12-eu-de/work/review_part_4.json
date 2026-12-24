@@ -1,0 +1,1956 @@
+[
+{
+"id": 3743,
+"key": "s.grflip2.1",
+"measure_or_provision": "grab rail projection beyond the toilet: Length by which a folding rail reaches forward past the front edge of the toilet.",
+"value": "100",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "rail that folds up on the open side of a toilet for wheelchair users",
+"where": "5.8.2.1(e), PDF p. 80",
+"quote": "extend not more than 100 mm from the front of the water closet seat; and (iii) be between 380 mm and 400 mm to the centreline of the water closet.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3744,
+"key": "s.grflip2.2",
+"measure_or_provision": "centreline of the water closet: Distance of a support rail from the middle line of the toilet.",
+"value": "380 to 400",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "rail that folds up on the open side of a toilet for wheelchair users",
+"where": "5.8.2.1(e), PDF p. 80",
+"quote": "extend not more than 100 mm from the front of the water closet seat; and (iii) be between 380 mm and 400 mm to the centreline of the water closet.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3745,
+"key": "s.grback",
+"measure_or_provision": "length of a grab rail: Length of a grab rail, or how far it reaches out from the wall it is fixed to.",
+"value": "700",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "rail on the wall behind a toilet for wheelchair users",
+"where": "5.8.2.1(f), PDF p. 80",
+"quote": "have one horizontal grab bar of at least 700 mm long to be mounted on the wall behind the water closet.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3746,
+"key": "s.shrail.1",
+"measure_or_provision": "length of a grab rail: Length of a grab rail, or how far it reaches out from the wall it is fixed to.",
+"value": "750",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "rails in a shower for wheelchair users; L-shaped rail, upright part",
+"where": "5.8.2.2, PDF p. 80",
+"quote": "comprise of an L-shaped bar or two bars arranged in an L-shaped configuration, and be: (i) at least 750 mm high by 800 mm wide; (ii) mounted between 700 mm and 800 mm from the shower floor; and (iii) mounted not more than 450 mm from the edge of shower seat. (c) have a vertical bar: (i) of at least 750 mm;",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 3747,
+"key": "s.shrail.2",
+"measure_or_provision": "length of a grab rail: Length of a grab rail, or how far it reaches out from the wall it is fixed to.",
+"value": "800",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "rails in a shower for wheelchair users; L-shaped rail, level part",
+"where": "5.8.2.2, PDF p. 80",
+"quote": "comprise of an L-shaped bar or two bars arranged in an L-shaped configuration, and be: (i) at least 750 mm high by 800 mm wide; (ii) mounted between 700 mm and 800 mm from the shower floor; and (iii) mounted not more than 450 mm from the edge of shower seat. (c) have a vertical bar: (i) of at least 750 mm;",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 3748,
+"key": "s.shrail.3",
+"measure_or_provision": "toilet support rail height above the floor: The height above the floor at which the support rails beside a toilet are fixed.",
+"value": "700 to 800",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "rails in a shower for wheelchair users; above the shower floor",
+"where": "5.8.2.2, PDF p. 80",
+"quote": "comprise of an L-shaped bar or two bars arranged in an L-shaped configuration, and be: (i) at least 750 mm high by 800 mm wide; (ii) mounted between 700 mm and 800 mm from the shower floor; and (iii) mounted not more than 450 mm from the edge of shower seat. (c) have a vertical bar: (i) of at least 750 mm;",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 3749,
+"key": "s.shrail.4",
+"measure_or_provision": "length of a grab rail: Length of a grab rail, or how far it reaches out from the wall it is fixed to.",
+"value": "750",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "rails in a shower for wheelchair users; upright rail beside the seat",
+"where": "5.8.2.2, PDF p. 80",
+"quote": "comprise of an L-shaped bar or two bars arranged in an L-shaped configuration, and be: (i) at least 750 mm high by 800 mm wide; (ii) mounted between 700 mm and 800 mm from the shower floor; and (iii) mounted not more than 450 mm from the edge of shower seat. (c) have a vertical bar: (i) of at least 750 mm;",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 3750,
+"key": "s.barail.1",
+"measure_or_provision": "length of a grab rail: Length of a grab rail, or how far it reaches out from the wall it is fixed to.",
+"value": "1200",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "rail along a bath for wheelchair users",
+"where": "5.8.2.3(b), PDF p. 80",
+"quote": "located horizontally along the length of the bathtub and be: (i) at least 1200 mm long; and (ii) between 180 mm and 280 mm above the bathtub rim;",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 3751,
+"key": "s.barail.2",
+"measure_or_provision": "above the bathtub rim: Height of a grab rail, or of its lower end, above the rim of a bath.",
+"value": "180 to 280",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "rail along a bath for wheelchair users",
+"where": "5.8.2.3(b), PDF p. 80",
+"quote": "located horizontally along the length of the bathtub and be: (i) at least 1200 mm long; and (ii) between 180 mm and 280 mm above the bathtub rim;",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 3752,
+"key": "s.barail2.1",
+"measure_or_provision": "length of a grab rail: Length of a grab rail, or how far it reaches out from the wall it is fixed to.",
+"value": "1200",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "upright rail at the tap end of a bath for wheelchair users, its lower end",
+"where": "5.8.2.3(c), PDF p. 80",
+"quote": "located vertically at the control end of the bathtub adjacent to the clear floor space and be: (i) at least 1200 mm long; and (ii) located with the lower end between 180 mm and 280 mm above the bathtub rim.",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 3753,
+"key": "s.barail2.2",
+"measure_or_provision": "above the bathtub rim: Height of a grab rail, or of its lower end, above the rim of a bath.",
+"value": "180 to 280",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "upright rail at the tap end of a bath for wheelchair users, its lower end",
+"where": "5.8.2.3(c), PDF p. 80",
+"quote": "located vertically at the control end of the bathtub adjacent to the clear floor space and be: (i) at least 1200 mm long; and (ii) located with the lower end between 180 mm and 280 mm above the bathtub rim.",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 3754,
+"key": "s.mirr",
+"measure_or_provision": "bottom edge of the reflecting surface: Height above the floor of the lower edge of a mirror.",
+"value": "1000",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "mirror in a toilet room for disabled people",
+"where": "5.8.3.1(a), PDF p. 80",
+"quote": "a mirror, with the bottom edge positioned at a height of 1000 mm or less from the floor level, as shown in Figure 55;",
+"groups": [
+"MOB (context): Typically concerns people who wash and look into a mirror from a wheelchair"
+]
+},
+{
+"id": 3755,
+"key": "s.acch",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "900 to 1200",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "towel, soap and hand-dryer units in a toilet room for disabled people",
+"where": "5.8.3.1(b), PDF p. 80",
+"quote": "be positioned such that the operable parts and controls are at a height of between 900 mm and 1200 mm from the floor level.",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3756,
+"key": "s.accc",
+"measure_or_provision": "contrast of furniture and fittings with what is behind them: Furniture, posts, buttons and other objects differ in colour or lightness from what is behind them, so that they are found by sight and not walked into.",
+"value": "contrast in colour and tone with the surrounding wall surfaces",
+"role": "claim",
+"setting": "towel, soap and hand-dryer units in a toilet room for disabled people",
+"where": "5.8.3.1(b), PDF p. 80",
+"quote": "paper towel dispensers or hand dryers, soap dispensers, litter bins and other washroom accessories must: (i) contrast in colour and tone with the surrounding wall surfaces;",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3757,
+"key": "s.accn",
+"measure_or_provision": "Soap dispensers: A soap dispenser that can be reached and worked from a wheelchair at the washbasin.",
+"value": "placed in close proximity to the accessible basin",
+"role": "claim",
+"setting": "toilet room for disabled people; recommended, not required",
+"where": "5.8.3, PDF p. 81",
+"quote": "Accessories should be placed in close proximity to the accessible basin to avoid having a person wheeling a chair with wet hands.",
+"groups": [
+"MOB (context): Typically concerns people who wash and look into a mirror from a wheelchair"
+]
+},
+{
+"id": 3758,
+"key": "s.callb",
+"measure_or_provision": "help call in a toilet room: A button or cord in a toilet or changing room with which a person who has fallen or cannot get out calls for help.",
+"value": "activated by a waterproof push- button or pull-cord",
+"role": "claim",
+"setting": "toilet, changing and shower rooms for disabled people",
+"where": "5.8.4.1, PDF p. 81",
+"quote": "The emergency assistance alarm system must be activated by a waterproof push- button or pull-cord.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3759,
+"key": "s.callh.1",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "400 to 600",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "button or cord for help in toilet, changing and shower rooms",
+"where": "5.8.4.2, PDF p. 81",
+"quote": "be located at a height of between 400 mm and 600 mm above the floor level; (b) have a colour that contrasts with the background; and (c) have a notice stating “Emergency Call” prominently affixed next to the push- button or pull-cord.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3760,
+"key": "s.callh.2",
+"measure_or_provision": "contrast of furniture and fittings with what is behind them: Furniture, posts, buttons and other objects differ in colour or lightness from what is behind them, so that they are found by sight and not walked into.",
+"value": "have a colour that contrasts with the background",
+"role": "claim",
+"setting": "button or cord for help in toilet, changing and shower rooms",
+"where": "5.8.4.2, PDF p. 81",
+"quote": "be located at a height of between 400 mm and 600 mm above the floor level; (b) have a colour that contrasts with the background; and (c) have a notice stating “Emergency Call” prominently affixed next to the push- button or pull-cord.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3761,
+"key": "s.callo",
+"measure_or_provision": "help call in a toilet room: A button or cord in a toilet or changing room with which a person who has fallen or cannot get out calls for help.",
+"value": "in the form of audible and/or visible signals",
+"role": "claim",
+"setting": "toilet, changing and shower rooms for disabled people",
+"where": "5.8.4.3, PDF p. 81",
+"quote": "Emergency assistance alarm indicators in the form of audible and/or visible signals must be provided to alert caregivers or responsible persons in a management office.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it",
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 3762,
+"key": "s.bside",
+"measure_or_provision": "washbasin side clearance: Clear distance from the side of a washbasin to the wall or the next fitting.",
+"value": "460",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "washbasin for disabled people, from its middle line to the wall",
+"where": "5.8.5.1(b), PDF p. 81",
+"quote": "be mounted such that the minimum distance between the centreline of the fixture and the side wall is 460 mm;",
+"groups": [
+"MOB (context): Typically concerns people who wash and look into a mirror from a wheelchair"
+]
+},
+{
+"id": 3763,
+"key": "s.bh",
+"measure_or_provision": "washbasin rim height: Height of the rim of a washbasin above the floor.",
+"value": "800 to 840",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "washbasin for disabled people",
+"where": "5.8.5.1(c), PDF p. 81",
+"quote": "be mounted such that the top edge is between 800 mm and 840 mm from the floor level;",
+"groups": [
+"MOB (context): Typically concerns people who wash and look into a mirror from a wheelchair"
+]
+},
+{
+"id": 3764,
+"key": "s.bknee.1",
+"measure_or_provision": "knee and toe clearance width: Width of the clear space beneath a surface or fitting that lets a wheelchair user's legs pass under it.",
+"value": "750",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "under a washbasin for disabled people; knees",
+"where": "5.8.5.1(d), PDF p. 82",
+"quote": "have a knee space of at least 750 mm wide by 200 mm deep by 700 mm high with an additional toe space of at least 750 mm wide by 230 mm deep by 230 mm high;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users, whose knees and feet go under a surface and who use it seated"
+]
+},
+{
+"id": 3765,
+"key": "s.bknee.2",
+"measure_or_provision": "knee and toe clearance depth: Depth, measured from the front edge, of the clear space beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+"value": "200",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "under a washbasin for disabled people; knees",
+"where": "5.8.5.1(d), PDF p. 82",
+"quote": "have a knee space of at least 750 mm wide by 200 mm deep by 700 mm high with an additional toe space of at least 750 mm wide by 230 mm deep by 230 mm high;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users, whose knees and feet go under a surface and who use it seated"
+]
+},
+{
+"id": 3766,
+"key": "s.bknee.3",
+"measure_or_provision": "knee and toe clearance height: Clear height beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+"value": "700",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "under a washbasin for disabled people; knees",
+"where": "5.8.5.1(d), PDF p. 82",
+"quote": "have a knee space of at least 750 mm wide by 200 mm deep by 700 mm high with an additional toe space of at least 750 mm wide by 230 mm deep by 230 mm high;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users, whose knees and feet go under a surface and who use it seated"
+]
+},
+{
+"id": 3767,
+"key": "s.bknee.4",
+"measure_or_provision": "knee and toe clearance width: Width of the clear space beneath a surface or fitting that lets a wheelchair user's legs pass under it.",
+"value": "750",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "under a washbasin for disabled people; feet",
+"where": "5.8.5.1(d), PDF p. 82",
+"quote": "have a knee space of at least 750 mm wide by 200 mm deep by 700 mm high with an additional toe space of at least 750 mm wide by 230 mm deep by 230 mm high;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users, whose knees and feet go under a surface and who use it seated"
+]
+},
+{
+"id": 3768,
+"key": "s.bknee.5",
+"measure_or_provision": "knee and toe clearance depth: Depth, measured from the front edge, of the clear space beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+"value": "230",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "under a washbasin for disabled people; feet",
+"where": "5.8.5.1(d), PDF p. 82",
+"quote": "have a knee space of at least 750 mm wide by 200 mm deep by 700 mm high with an additional toe space of at least 750 mm wide by 230 mm deep by 230 mm high;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users, whose knees and feet go under a surface and who use it seated"
+]
+},
+{
+"id": 3769,
+"key": "s.bknee.6",
+"measure_or_provision": "knee and toe clearance height: Clear height beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+"value": "230",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "under a washbasin for disabled people; feet",
+"where": "5.8.5.1(d), PDF p. 82",
+"quote": "have a knee space of at least 750 mm wide by 200 mm deep by 700 mm high with an additional toe space of at least 750 mm wide by 230 mm deep by 230 mm high;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users, whose knees and feet go under a surface and who use it seated"
+]
+},
+{
+"id": 3770,
+"key": "s.bfl.1",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "750",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "in front of a washbasin for disabled people; width",
+"where": "5.8.5.1(e), PDF p. 82",
+"quote": "have a minimum clear floor space of 750 mm wide by 1200 mm deep of which a maximum of 480 mm in depth may be under the wash basin;",
+"groups": [
+"MOB (context): Typically concerns people who wash and look into a mirror from a wheelchair"
+]
+},
+{
+"id": 3771,
+"key": "s.bfl.2",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1200",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "in front of a washbasin for disabled people; depth",
+"where": "5.8.5.1(e), PDF p. 82",
+"quote": "have a minimum clear floor space of 750 mm wide by 1200 mm deep of which a maximum of 480 mm in depth may be under the wash basin;",
+"groups": [
+"MOB (context): Typically concerns people who wash and look into a mirror from a wheelchair"
+]
+},
+{
+"id": 3772,
+"key": "s.btap",
+"measure_or_provision": "reach depth: Horizontal distance over a surface or into a fitting across which a person must reach.",
+"value": "300 to 400",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "washbasin for disabled people, from its front edge to the tap",
+"where": "5.8.5.1(f), PDF p. 82",
+"quote": "have a dimension of between 300 mm and 400 mm from the front edge of the basin to the centre of the tap.",
+"groups": [
+"MOB (context): Typically concerns people who wash and look into a mirror from a wheelchair"
+]
+},
+{
+"id": 3773,
+"key": "s.bhot",
+"measure_or_provision": "Exposed Pipes and Surfaces: Pipes and edges beneath a washbasin or sink are covered, so that legs that do not feel heat are not burned or cut.",
+"value": "must be properly insulated",
+"role": "claim",
+"setting": "under a washbasin for disabled people",
+"where": "5.8.5.2, PDF p. 82",
+"quote": "The hot water and drainpipes located within the knee or toe space must be properly insulated.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users, whose knees and feet go under a surface and who use it seated"
+]
+},
+{
+"id": 3774,
+"key": "s.blev",
+"measure_or_provision": "single-lever tap: A tap worked with one lever and one hand.",
+"value": "must have levers or be sensor-operated",
+"role": "claim",
+"setting": "washbasin for disabled people",
+"where": "5.8.5.3, PDF p. 82",
+"quote": "Taps and other controls provided must have levers or be sensor-operated",
+"groups": [
+"LMB (context): Concerns people with limited use of their hands, who work a control with little force and no fine grip"
+]
+},
+{
+"id": 3775,
+"key": "s.wax",
+"measure_or_provision": "distance of the toilet axis from the side wall: The distance from the centre line of a toilet to the wall, washbasin, cupboard or other fixed thing beside it.",
+"value": "460 to 480",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "toilet for wheelchair users",
+"where": "5.8.6.1(a), PDF p. 83",
+"quote": "be located between 460 mm and 480 mm from the centreline of the water closet to the adjacent wall;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3776,
+"key": "s.wproj",
+"measure_or_provision": "toilet projection: Distance from the wall behind a toilet to the front edge of the bowl.",
+"value": "750",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "toilet for wheelchair users, from its front edge to the wall behind",
+"where": "5.8.6.1(b), PDF p. 83",
+"quote": "have a minimum dimension of 750 mm from the front edge of the water closet to the rear wall;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3777,
+"key": "s.wfl.1",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "900",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "beside a toilet for wheelchair users; width",
+"where": "5.8.6.1(c), PDF p. 83",
+"quote": "have a minimum clear floor space of 900 mm by 1500 mm or more adjacent to the water closet;",
+"groups": [
+"MOB (context): Concerns people who move over from a wheelchair to a bath, bed or seat"
+]
+},
+{
+"id": 3778,
+"key": "s.wfl.2",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1500",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "beside a toilet for wheelchair users; length",
+"where": "5.8.6.1(c), PDF p. 83",
+"quote": "have a minimum clear floor space of 900 mm by 1500 mm or more adjacent to the water closet;",
+"groups": [
+"MOB (context): Concerns people who move over from a wheelchair to a bath, bed or seat"
+]
+},
+{
+"id": 3779,
+"key": "s.wseat",
+"measure_or_provision": "toilet seat height: Height of the top of a toilet seat above the floor.",
+"value": "450 to 480",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "toilet for wheelchair users",
+"where": "5.8.6.1(d), PDF p. 83",
+"quote": "the top of the water closet seat must be between 450 mm and 480 mm from the floor level;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3780,
+"key": "s.wspring",
+"measure_or_provision": "toilet seat: A toilet seat fixed so that it does not slide when a person leans on it to move over from a wheelchair.",
+"value": "have no spring-activated seats",
+"role": "claim",
+"setting": "toilet for wheelchair users",
+"where": "5.8.6.1(e), PDF p. 83",
+"quote": "have no spring-activated seats;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3781,
+"key": "s.wflush.1",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "800 to 1100",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "flush control of a toilet for wheelchair users",
+"where": "5.8.6.1(f), PDF p. 83",
+"quote": "that is located at a height of between 800 mm and 1100 mm from the floor level; and (iii) where it is hand-operated, must be located on the transfer side of the water closet.",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3782,
+"key": "s.wflush.2",
+"measure_or_provision": "flush valves and related plumbing: Valves and pipes behind a toilet, against which the back of a person who leans back can come to rest.",
+"value": "must be located on the transfer side of the water closet",
+"role": "claim",
+"setting": "flush control of a toilet for wheelchair users",
+"where": "5.8.6.1(f), PDF p. 83",
+"quote": "that is located at a height of between 800 mm and 1100 mm from the floor level; and (iii) where it is hand-operated, must be located on the transfer side of the water closet.",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3783,
+"key": "s.sens.1",
+"measure_or_provision": "illumination timers: Time for which a light with a motion sensor stays on.",
+"value": "30",
+"unit": "min",
+"comparator": ">=",
+"role": "claim",
+"setting": "motion-sensor lighting in toilet, changing and shower rooms for disabled people",
+"where": "5.8.7.1, PDF p. 84",
+"quote": "switch controllers are equipped for fail-safe operation; (b) illumination timers are set for a minimum duration of 30 minutes; and (c) sensors must be appropriately located and easily activated by any occupant movement in the toilet.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3784,
+"key": "s.sens.2",
+"measure_or_provision": "automatic light switching: Lights that go on by themselves when somebody is there.",
+"value": "easily activated by any occupant movement in the toilet",
+"role": "claim",
+"setting": "motion-sensor lighting in toilet, changing and shower rooms for disabled people",
+"where": "5.8.7.1, PDF p. 84",
+"quote": "switch controllers are equipped for fail-safe operation; (b) illumination timers are set for a minimum duration of 30 minutes; and (c) sensors must be appropriately located and easily activated by any occupant movement in the toilet.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3785,
+"key": "s.tapc.1",
+"measure_or_provision": "anti-scald valve: Thermostatic mixing valve limiting water temperature",
+"value": "a pressure-equalising valve or an automatic, thermostatically controlled valve",
+"role": "claim",
+"setting": "taps of showers and baths for disabled people",
+"where": "5.8.8.1, PDF p. 84",
+"quote": "have clearly visible colour contrast and embossed signs indicating hot and cold-water supply; and (e) have a pressure-equalising valve or an automatic, thermostatically controlled valve to control the temperature of hot water supply.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 3786,
+"key": "s.tapc.2",
+"measure_or_provision": "braille on signs and controls: Braille beside or under the printed characters of a sign or button.",
+"value": "clearly visible colour contrast and embossed signs indicating hot and cold-water supply",
+"role": "claim",
+"setting": "taps of showers and baths for disabled people",
+"where": "5.8.8.1, PDF p. 84",
+"quote": "have clearly visible colour contrast and embossed signs indicating hot and cold-water supply; and (e) have a pressure-equalising valve or an automatic, thermostatically controlled valve to control the temperature of hot water supply.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 3787,
+"key": "s.shhead",
+"measure_or_provision": "adjustable shower head: A shower head whose height can be set by a person sitting or standing.",
+"value": "be of the hand-held type",
+"role": "claim",
+"setting": "shower head for disabled people",
+"where": "5.8.9.1, PDF p. 84",
+"quote": "be of the hand-held type; (b) be provided with a hose of 1500 mm long or more; and (c) allow for use in a fixed position.",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 3788,
+"key": "s.shbar",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "900 to 1100",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "bar on which a shower head slides, its lower end",
+"where": "5.8.9.2, PDF p. 84",
+"quote": "be installed with the lower end located between 900 mm and 1100 mm above the floor level; and (c) be installed so as not to obstruct the use of grab bars.",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 3789,
+"key": "s.encl",
+"measure_or_provision": "Enclosures for bathtubs and showers: Screens or doors around a bath or shower, and whether they stand in the way of a person who moves over from a wheelchair.",
+"value": "interfere with a person transferring from a wheelchair",
+"role": "claim",
+"setting": "screens of baths and showers for disabled people",
+"where": "5.8.10.1, PDF p. 84",
+"quote": "Enclosures for bathtubs and showers must not: (a) obstruct controls; (b) interfere with a person transferring from a wheelchair; and (c) have tracks mounted on the bathtub rim or edges of shower pans or the shower area.",
+"groups": [
+"MOB (named_in_text): wheelchair"
+]
+},
+{
+"id": 3790,
+"key": "s.signd",
+"measure_or_provision": "alongside the door at the latch side: A sign to be read by touch stands on the wall beside the door, on the side of the handle, where it is looked for and the door does not strike the reader.",
+"value": "mounted on the wall next to the latch-side of the door",
+"role": "claim",
+"setting": "signs to toilets, changing and shower rooms",
+"where": "5.8.11.1(b), PDF p. 85",
+"quote": "be mounted on the wall next to the latch-side of the door at a distance between 50 mm and 100 mm from the door jamb to the side of the sign;",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3791,
+"key": "s.signt",
+"measure_or_provision": "braille on signs and controls: Braille beside or under the printed characters of a sign or button.",
+"value": "tactile characters in accordance with clause 8.5; and (c) corresponding Braille",
+"role": "claim",
+"setting": "signs to toilets, changing and shower rooms for disabled people",
+"where": "5.8.11.2, PDF p. 85",
+"quote": "a tactile Symbol of Access in accordance with clause 8.2; (b) tactile characters in accordance with clause 8.5; and (c) corresponding Braille",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3792,
+"key": "s.fampk.1",
+"measure_or_provision": "dimensions of the designated parking bays: Width or length of a parking bay for disabled people, without the zone beside it.",
+"value": "4800",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "parking bay for families, those with a wheelchair, walker or pram included; length",
+"where": "6.2.2, PDF p. 87",
+"quote": "A family car parking lot must be at least 4800 mm long by 3600 mm wide, as shown in Figure 60.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair"
+]
+},
+{
+"id": 3793,
+"key": "s.fampk.2",
+"measure_or_provision": "dimensions of the designated parking bays: Width or length of a parking bay for disabled people, without the zone beside it.",
+"value": "3600",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "parking bay for families, those with a wheelchair, walker or pram included; width",
+"where": "6.2.2, PDF p. 87",
+"quote": "A family car parking lot must be at least 4800 mm long by 3600 mm wide, as shown in Figure 60.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair"
+]
+},
+{
+"id": 3794,
+"key": "s.famsep",
+"measure_or_provision": "large toilet room kept free of storage: That the space of an accessible toilet is not used to store other things.",
+"value": "family-friendly facilities should not be integrated with accessible individual washrooms",
+"role": "claim",
+"setting": "toilet rooms for families",
+"where": "6.7.1, Note, PDF p. 90",
+"quote": "To safeguard access for persons with disabilities, family-friendly facilities should not be integrated with accessible individual washrooms, accessible changing rooms or accessible shower facilities.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3795,
+"key": "s.famcom.1",
+"measure_or_provision": "dimensions of a bathroom or toilet room: Length or width of a bathroom or toilet room between its walls.",
+"value": "2500",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "family toilet joined with one for disabled people when an old building is altered; width",
+"where": "6.7.2, PDF p. 90",
+"quote": "The clear internal dimensions of this combined facility must be at least 2500 mm by 2300 mm.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3796,
+"key": "s.famcom.2",
+"measure_or_provision": "dimensions of a bathroom or toilet room: Length or width of a bathroom or toilet room between its walls.",
+"value": "2300",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "family toilet joined with one for disabled people when an old building is altered; depth",
+"where": "6.7.2, PDF p. 90",
+"quote": "The clear internal dimensions of this combined facility must be at least 2500 mm by 2300 mm.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3797,
+"key": "s.hroof",
+"measure_or_provision": "roof over an outdoor way or waiting place: A cover against rain and sun over an outdoor way, a waiting place or a place to get in and out of a car, which disabled people can use too.",
+"value": "with direct sheltered access to every block of the residential development",
+"role": "claim",
+"setting": "place to get in and out of cars at a block of homes",
+"where": "7.1.1, PDF p. 94",
+"quote": "with direct sheltered access to every block of the residential development; and (b) with seats that do not impede the movement of the wheelchair user.",
+"groups": [
+"MOB (named_in_text): wheelchair user"
+]
+},
+{
+"id": 3798,
+"key": "s.hretro",
+"measure_or_provision": "bathroom for future retrofitting: A bathroom of an ordinary home laid out so that it can later be fitted for a wheelchair user without moving walls.",
+"value": "must be provided in every residential unit",
+"role": "claim",
+"setting": "every home in a block",
+"where": "7.1.6, PDF p. 94",
+"quote": "At least one bathroom for future retrofitting in accordance with clause 7.3 must be provided in every residential unit so that it can be easily retrofitted for the elderly and wheelchair users.",
+"groups": [
+"MOB (named_in_text): wheelchair users"
+]
+},
+{
+"id": 3799,
+"key": "s.hway",
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "1000",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "inside a home, from its entrance to the bathroom",
+"where": "7.1.7, PDF p. 94",
+"quote": "The clear width of the accessible route from the entrance of a residential unit to the bathroom for future retrofitting must be at least 1000 mm and must be in accordance with Table 7 where the route turns at doorways.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3800,
+"key": "s.hdoor",
+"measure_or_provision": "door width: Clear opening width of accessible door",
+"value": "850",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "entrance door of a home in a block",
+"where": "7.2.1, PDF p. 95",
+"quote": "The doorway of the entrance must be at least 850 mm for a single leaf door. If the doorway has two independently operated door leaves, at least one active leaf must provide a minimum clear width of 850 mm.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3801,
+"key": "s.hdsp.1",
+"measure_or_provision": "handle-side door clearance: Clear distance beside a door, on its handle side, from the handle to the nearest wall or obstacle.",
+"value": "450",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "entrance door of a home in a block; inside the home",
+"where": "7.2.2, PDF p. 95",
+"quote": "within the unit, have a minimum space of 450 mm adjacent to the leading edge of the door and a minimum clear floor space of 1250 mm wide by 1500 mm deep; (b) on the push side, have a minimum space of 300 mm adjacent to the leading edge of the door;",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3802,
+"key": "s.hdsp.2",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1250",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "entrance door of a home in a block; inside the home, width",
+"where": "7.2.2, PDF p. 95",
+"quote": "within the unit, have a minimum space of 450 mm adjacent to the leading edge of the door and a minimum clear floor space of 1250 mm wide by 1500 mm deep; (b) on the push side, have a minimum space of 300 mm adjacent to the leading edge of the door;",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3803,
+"key": "s.hdsp.3",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1500",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "entrance door of a home in a block; inside the home, depth",
+"where": "7.2.2, PDF p. 95",
+"quote": "within the unit, have a minimum space of 450 mm adjacent to the leading edge of the door and a minimum clear floor space of 1250 mm wide by 1500 mm deep; (b) on the push side, have a minimum space of 300 mm adjacent to the leading edge of the door;",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3804,
+"key": "s.hdsp.4",
+"measure_or_provision": "handle-side door clearance: Clear distance beside a door, on its handle side, from the handle to the nearest wall or obstacle.",
+"value": "300",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "entrance door of a home in a block; side on which it is pushed",
+"where": "7.2.2, PDF p. 95",
+"quote": "within the unit, have a minimum space of 450 mm adjacent to the leading edge of the door and a minimum clear floor space of 1250 mm wide by 1500 mm deep; (b) on the push side, have a minimum space of 300 mm adjacent to the leading edge of the door;",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3805,
+"key": "s.hlev",
+"measure_or_provision": "Changes in level: Height of a small step or ridge between two floor surfaces that a wheel or foot crosses on a way, a lift car and its landing included.",
+"value": "50",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "entrance of a home in a block",
+"where": "7.2.3, PDF p. 95",
+"quote": "The difference in levels between the floor of the entrance to the residential unit and the abutting common area must not exceed 50 mm.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3806,
+"key": "s.hlev2",
+"measure_or_provision": "Design for Adaptable Readiness (DAR): Designing so later accessibility adaptation is achievable without structural rework",
+"value": "non-structural elements that can be easily removed for ramp installation when required",
+"role": "claim",
+"setting": "entrance of a home in a block with a step of more than 25 mm",
+"where": "7.2.3, PDF p. 95",
+"quote": "Where the difference in level exceeds 25 mm, the raised level fronting the entrance must consist of non-structural elements that can be easily removed for ramp installation when required, as shown in Figure 67.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3807,
+"key": "s.hbsame",
+"measure_or_provision": "sanitary compartment located on the ground or entry level: A toilet on the floor by which a home is entered.",
+"value": "at the same level as the entrance of the unit",
+"role": "claim",
+"setting": "bathroom to be fitted later for a wheelchair user, in a home",
+"where": "7.3.2, PDF p. 97",
+"quote": "The bathroom must be located at the same level as the entrance of the unit.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3808,
+"key": "s.hbfl.1",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1000",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "in front of the bathroom door of a home, in the middle of the doorway; doorway of 900 mm or more, length and width alike",
+"where": "7.3.3, Table 7, PDF p. 97",
+"quote": "Clear width of doorway (mm) Minimum clear floor space outside door, centred to doorway (mm) 900 or wider 1000 x 1000 850 1100 x 1100 800 1200 x 1200",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3809,
+"key": "s.hbfl.2",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1100",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "in front of the bathroom door of a home, in the middle of the doorway; doorway of 850 mm, length and width alike",
+"where": "7.3.3, Table 7, PDF p. 97",
+"quote": "Clear width of doorway (mm) Minimum clear floor space outside door, centred to doorway (mm) 900 or wider 1000 x 1000 850 1100 x 1100 800 1200 x 1200",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3810,
+"key": "s.hbfl.3",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1200",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "in front of the bathroom door of a home, in the middle of the doorway; doorway of 800 mm, length and width alike",
+"where": "7.3.3, Table 7, PDF p. 97",
+"quote": "Clear width of doorway (mm) Minimum clear floor space outside door, centred to doorway (mm) 900 or wider 1000 x 1000 850 1100 x 1100 800 1200 x 1200",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3811,
+"key": "s.hblev",
+"measure_or_provision": "Changes in level: Height of a small step or ridge between two floor surfaces that a wheel or foot crosses on a way, a lift car and its landing included.",
+"value": "25",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "doorway of the bathroom of a home",
+"where": "7.3.4(a), PDF p. 97",
+"quote": "have no change in level of more than 25 mm at the doorway of the bathroom;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3812,
+"key": "s.hbway",
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "1000",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "in the bathroom of a home, from the door to toilet and washbasin",
+"where": "7.3.4(b), PDF p. 97",
+"quote": "have an unobstructed passageway with a minimum width of 1000 mm leading from the doorway to the water closet and wash basin;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3813,
+"key": "s.hbwc",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1000",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "in front of the toilet in the bathroom of a home; length and width alike",
+"where": "7.3.4(c), PDF p. 97",
+"quote": "have a clear floor space of at least 1000 mm by 1000 mm at the front edge of and centred to the water closet;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3814,
+"key": "s.hbax",
+"measure_or_provision": "distance of the toilet axis from the side wall: The distance from the centre line of a toilet to the wall, washbasin, cupboard or other fixed thing beside it.",
+"value": "450",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "toilet in the bathroom of a home, on one side",
+"where": "7.3.4(d), PDF p. 97",
+"quote": "provide at least 450 mm clear space on one side of the water closet, measured from its centre to any obstruction to accommodate future installation of grab bars.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3815,
+"key": "s.hbwall",
+"measure_or_provision": "reinforced wall for later fittings: A wall or ceiling strengthened when it is built, so that rails, furniture or a hoist can be fixed to it later.",
+"value": "so as to allow the installation and safe use of grab bars",
+"role": "claim",
+"setting": "walls of the bathroom of a home",
+"where": "7.3.5, PDF p. 97",
+"quote": "Provisions must be made in the bathroom walls so as to allow the installation and safe use of grab bars in accordance with clause 9.4.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 3816,
+"key": "s.hsw",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "450 to 1200",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "switches and sockets in homes and in rooms for disabled guests, their middle",
+"where": "7.4.1, PDF p. 98",
+"quote": "The switches and socket outlets must be provided at a height of between 450 mm and 1200 mm from the floor level to the centreline of the switches and socket outlets.",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3817,
+"key": "s.gshare",
+"measure_or_provision": "guest room for disabled people: A room of a hotel, hostel or like building kept for disabled people: where it lies and how it is reached.",
+"value": "at least one in every 100 guestrooms/serviced apartments or part thereof must be accessible",
+"role": "claim",
+"setting": "hotels and serviced flats",
+"where": "7.5.2, PDF p. 99",
+"quote": "at least one in every 100 guestrooms/serviced apartments or part thereof must be accessible in accordance with clauses 7.5.4 and 7.5.5.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3818,
+"key": "s.gold",
+"measure_or_provision": "grab bar: Support rail for transfer and balance in bathrooms",
+"value": "elder-friendly features such as grab bars adjacent to the water closet and shower or bathtub",
+"role": "claim",
+"setting": "hotels",
+"where": "7.5.3, PDF p. 99",
+"quote": "at least one in every 50 guestrooms or part thereof must be provided with elder-friendly features such as grab bars adjacent to the water closet and shower or bathtub.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3819,
+"key": "s.gfl",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1500",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "room for a disabled guest; length and width alike",
+"where": "7.5.6, PDF p. 99",
+"quote": "An unobstructed clear floor space of at least 1500 mm by 1500 mm must be provided for wheelchairs to manoeuvre within the accessible room, guestrooms or serviced apartment.",
+"groups": [
+"MOB (named_in_text): wheelchairs"
+]
+},
+{
+"id": 3820,
+"key": "s.gshow",
+"measure_or_provision": "level-access shower: A shower whose floor lies level with the bathroom floor, with no tray edge to step over.",
+"value": "it should include an accessible shower rather than a bath",
+"role": "claim",
+"setting": "hotel with one room for disabled guests; recommended, not required",
+"where": "Advisory to 7.5.5, PDF p. 99",
+"quote": "Where only one accessible room, guestroom and serviced apartment with en-suite facility is provided, it should include an accessible shower rather than a bath, as many persons with disabilities and the elderly can only independently use a shower.",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 3821,
+"key": "s.gchoice",
+"measure_or_provision": "guest room for disabled people: A room of a hotel, hostel or like building kept for disabled people: where it lies and how it is reached.",
+"value": "should offer a choice of locations and types",
+"role": "claim",
+"setting": "hotels and serviced flats; recommended, not required",
+"where": "Advisory to 7.5.2, PDF p. 99",
+"quote": "Accessible rooms, guestrooms or serviced apartments should offer a choice of locations and types, provide standard facilities equivalent to that of other rooms or units and be connectable to an adjoining room.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3822,
+"key": "s.isa",
+"measure_or_provision": "pictogram signage: Simplified graphic symbols for wayfinding",
+"value": "a white symbolised figure in a wheelchair and a plain blue square background",
+"role": "claim",
+"setting": "symbol of access",
+"where": "8.1.2.2, PDF p. 102",
+"quote": "it must consist of two elements, namely, a white symbolised figure in a wheelchair and a plain blue square background;",
+"groups": [
+"MOB (named_in_text): wheelchair"
+]
+},
+{
+"id": 3823,
+"key": "s.dirs",
+"measure_or_provision": "wayfinding: System enabling navigation through built environment",
+"value": "at points where there is a change of direction",
+"role": "claim",
+"setting": "lobbies and ways in a building",
+"where": "8.3.1, PDF p. 103",
+"quote": "Directional signs incorporating the Symbol of Access with indication of the facility, as shown in Figure 71, must be displayed at main lobbies or passageways and at points where there is a change of direction in order to direct persons with disabilities to the various facilities such as lifts, entrances, toilets, vehicle parks and the like.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3824,
+"key": "s.sgcon.1",
+"measure_or_provision": "contrast with their background: Letters or symbols of a sign, key or screen are light on dark or dark on light.",
+"value": "have colours and tones that contrast with the following background",
+"role": "claim",
+"setting": "signs",
+"where": "8.4.1, PDF p. 104",
+"quote": "be glare free; and (b) have colours and tones that contrast with the following background: (i) within the signs; and (ii) with the surrounding or substrate.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3825,
+"key": "s.sgcon.2",
+"measure_or_provision": "glare-free lighting: Lighting that is bright enough and does not dazzle, directly or by reflection.",
+"value": "be glare free",
+"role": "claim",
+"setting": "signs",
+"where": "8.4.1, PDF p. 104",
+"quote": "be glare free; and (b) have colours and tones that contrast with the following background: (i) within the signs; and (ii) with the surrounding or substrate.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3826,
+"key": "s.sgsimple",
+"measure_or_provision": "cognitive accessibility and easy read: Making information and environments usable without high literacy or processing demand",
+"value": "The content of signs should be simple, short and easy to understand",
+"role": "claim",
+"setting": "signs; recommended, not required",
+"where": "Advisory to 8.4, PDF p. 104",
+"quote": "The content of signs should be simple, short and easy to understand through consistent use of graphical symbols or pictograms and text throughout a building.",
+"groups": [
+"ID (context): Concerns people for whom much or changing information at once is hard to take in"
+]
+},
+{
+"id": 3827,
+"key": "s.sgfont",
+"measure_or_provision": "plain letterform: Letters without serifs and of even stroke on a sign.",
+"value": "should use sans serif font",
+"role": "claim",
+"setting": "signs; recommended, not required",
+"where": "Advisory to 8.4, PDF p. 104",
+"quote": "Letters and numbers on signs should use sans serif font and use Arabic numbers. Multi-word text should be arranged with left alignment, begin with an upper-case letter, continue with lower case letters for better readability.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3828,
+"key": "s.sgseat",
+"measure_or_provision": "legibility from seated or low eye level: A sign, plan, marking or menu can be read from the eye height of a wheelchair user or a person of short stature.",
+"value": "clearly visible to people who may be walking, standing or seated",
+"role": "claim",
+"setting": "signs; recommended, not required",
+"where": "Advisory to 8.4, PDF p. 104",
+"quote": "Consideration should also be given to the location of signs so that they are clearly visible to people who may be walking, standing or seated, or in a crowded situation.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3829,
+"key": "s.sgbr",
+"measure_or_provision": "braille on signs and controls: Braille beside or under the printed characters of a sign or button.",
+"value": "be duplicated in Braille",
+"role": "claim",
+"setting": "signs to be read by touch",
+"where": "8.5.1.1(b), PDF p. 104",
+"quote": "be duplicated in Braille in accordance with clause 8.5.2.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3830,
+"key": "s.sgloc",
+"measure_or_provision": "braille on signs and controls: Braille beside or under the printed characters of a sign or button.",
+"value": "a locator (e.g. semi-circular notch or tactile shape) must be located at the left-hand edge of the sign",
+"role": "claim",
+"setting": "sign with braille",
+"where": "8.5.2.1, PDF p. 105",
+"quote": "Where Braille forms a part of a sign, a locator (e.g. semi-circular notch or tactile shape) must be located at the left-hand edge of the sign to help locate the Braille message as shown in Figure 72.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3831,
+"key": "s.sgfloor.1",
+"measure_or_provision": "depth of a tactile strip at a crossing or lift: Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift or where guide strips meet.",
+"value": "300",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "floor before a sign to be read by touch; recommended, not required",
+"where": "Advisory to 8.5, PDF p. 105",
+"quote": "To inform persons with visual impairment of signs with tactile and Braille information, TGSI, measuring 600 mm wide by 300 mm deep, commencing 300 mm away from the edge of the wall surface, should be provided on the floor.",
+"groups": [
+"BLIND (named_in_text): persons with visual impairment"
+]
+},
+{
+"id": 3832,
+"key": "s.sgfloor.2",
+"measure_or_provision": "distance of a tactile field from a door, lift or machine: Distance between a door, lift button, toilet room, ticket machine or like place and the tactile field laid on the floor before it.",
+"value": "300",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "floor before a sign to be read by touch; from the wall; recommended, not required",
+"where": "Advisory to 8.5, PDF p. 105",
+"quote": "To inform persons with visual impairment of signs with tactile and Braille information, TGSI, measuring 600 mm wide by 300 mm deep, commencing 300 mm away from the edge of the wall surface, should be provided on the floor.",
+"groups": [
+"BLIND (named_in_text): persons with visual impairment"
+]
+},
+{
+"id": 3833,
+"key": "s.cnt.1",
+"measure_or_provision": "work surface height: Height of the top of a table, counter or work surface above the floor.",
+"value": "800",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "service counter, the part for wheelchair users; where people write on it",
+"where": "8.6.1, PDF p. 106",
+"quote": "have part of the counter catered for wheelchair users and: (i) where it serves as a writing surface, must not be more than 800 mm from the floor level and be provided with the required clear knee and toe space as shown in Figure 74; or (ii) where it does not serve as a writing surface, must not be more than 860 mm from the floor level;",
+"groups": [
+"MOB (named_in_text): wheelchair users"
+]
+},
+{
+"id": 3834,
+"key": "s.cnt.2",
+"measure_or_provision": "work surface height: Height of the top of a table, counter or work surface above the floor.",
+"value": "860",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "service counter, the part for wheelchair users; where people do not write on it",
+"where": "8.6.1, PDF p. 106",
+"quote": "have part of the counter catered for wheelchair users and: (i) where it serves as a writing surface, must not be more than 800 mm from the floor level and be provided with the required clear knee and toe space as shown in Figure 74; or (ii) where it does not serve as a writing surface, must not be more than 860 mm from the floor level;",
+"groups": [
+"MOB (named_in_text): wheelchair users"
+]
+},
+{
+"id": 3835,
+"key": "s.cnt.3",
+"measure_or_provision": "reception counter: The counter near an entrance where a visitor is received.",
+"value": "have part of the counter catered for wheelchair users",
+"role": "claim",
+"setting": "service counter, the part for wheelchair users",
+"where": "8.6.1, PDF p. 106",
+"quote": "have part of the counter catered for wheelchair users and: (i) where it serves as a writing surface, must not be more than 800 mm from the floor level and be provided with the required clear knee and toe space as shown in Figure 74; or (ii) where it does not serve as a writing surface, must not be more than 860 mm from the floor level;",
+"groups": [
+"MOB (named_in_text): wheelchair users"
+]
+},
+{
+"id": 3836,
+"key": "s.cnth",
+"measure_or_provision": "Assistive listening systems: Equipment that carries a wanted sound past the noise and echo of a room to the person who listens, by hearing loop, radio, infrared light or wire.",
+"value": "have a hearing enhancement system",
+"role": "claim",
+"setting": "service counter",
+"where": "8.6.1(b), PDF p. 106",
+"quote": "have a hearing enhancement system provided in accordance with clause 9.6.",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 3837,
+"key": "s.cntfl.1",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "900",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "in front of a service counter for wheelchair users; width",
+"where": "8.6.2, PDF p. 106",
+"quote": "A clear floor space of at least 900 mm by 1200 mm must be provided at counters catered for wheelchair users.",
+"groups": [
+"MOB (named_in_text): wheelchair users"
+]
+},
+{
+"id": 3838,
+"key": "s.cntfl.2",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1200",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "in front of a service counter for wheelchair users; length",
+"where": "8.6.2, PDF p. 106",
+"quote": "A clear floor space of at least 900 mm by 1200 mm must be provided at counters catered for wheelchair users.",
+"groups": [
+"MOB (named_in_text): wheelchair users"
+]
+},
+{
+"id": 3839,
+"key": "s.cntk.1",
+"measure_or_provision": "knee and toe clearance width: Width of the clear space beneath a surface or fitting that lets a wheelchair user's legs pass under it.",
+"value": "900",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "under a service counter that wheelchair users face",
+"where": "8.6.3, PDF p. 106",
+"quote": "Where a forward approach is used, a clear knee space of at least 900 mm wide, 480 mm deep and 700 mm high must be provided which may overlap the clear floor space by a maximum of 480 mm.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users, whose knees and feet go under a surface and who use it seated"
+]
+},
+{
+"id": 3840,
+"key": "s.cntk.2",
+"measure_or_provision": "knee and toe clearance depth: Depth, measured from the front edge, of the clear space beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+"value": "480",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "under a service counter that wheelchair users face",
+"where": "8.6.3, PDF p. 106",
+"quote": "Where a forward approach is used, a clear knee space of at least 900 mm wide, 480 mm deep and 700 mm high must be provided which may overlap the clear floor space by a maximum of 480 mm.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users, whose knees and feet go under a surface and who use it seated"
+]
+},
+{
+"id": 3841,
+"key": "s.cntk.3",
+"measure_or_provision": "knee and toe clearance height: Clear height beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+"value": "700",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "under a service counter that wheelchair users face",
+"where": "8.6.3, PDF p. 106",
+"quote": "Where a forward approach is used, a clear knee space of at least 900 mm wide, 480 mm deep and 700 mm high must be provided which may overlap the clear floor space by a maximum of 480 mm.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users, whose knees and feet go under a surface and who use it seated"
+]
+},
+{
+"id": 3842,
+"key": "s.liuni",
+"measure_or_provision": "change between lighting conditions: Difference in brightness or kind of light met in passing from one place or moment to another.",
+"value": "uniform with no extreme difference in the level of brightness",
+"role": "claim",
+"setting": "buildings",
+"where": "9.1.1, PDF p. 108",
+"quote": "Lighting must be uniform with no extreme difference in the level of brightness.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3843,
+"key": "s.ligl",
+"measure_or_provision": "glare-free lighting: Lighting that is bright enough and does not dazzle, directly or by reflection.",
+"value": "must not cause reflection, glare, or strong shadows",
+"role": "claim",
+"setting": "buildings",
+"where": "9.1.2, PDF p. 108",
+"quote": "Lighting must not cause reflection, glare, or strong shadows that would affect wayfinding, perception of hazards, or give rise to optical illusions.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3844,
+"key": "s.ctl.1",
+"measure_or_provision": "distance of a control from an inside corner: The horizontal distance from a corner of a room to a control such as a door opener.",
+"value": "350",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "switches, controls and other devices",
+"where": "9.2.2, PDF p. 108",
+"quote": "located at 350 mm or more from the internal corner of a space or any obstruction; (b) located at a height of between 450 mm and 1200 mm from the floor level; (c) located adjacent to a minimum clear floor space of 900 mm by 1200 mm; (d) operable with a force of 22 N or less;",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3845,
+"key": "s.ctl.2",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "450 to 1200",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "switches, controls and other devices",
+"where": "9.2.2, PDF p. 108",
+"quote": "located at 350 mm or more from the internal corner of a space or any obstruction; (b) located at a height of between 450 mm and 1200 mm from the floor level; (c) located adjacent to a minimum clear floor space of 900 mm by 1200 mm; (d) operable with a force of 22 N or less;",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3846,
+"key": "s.ctl.3",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "900",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "switches, controls and other devices; beside the control, width",
+"where": "9.2.2, PDF p. 108",
+"quote": "located at 350 mm or more from the internal corner of a space or any obstruction; (b) located at a height of between 450 mm and 1200 mm from the floor level; (c) located adjacent to a minimum clear floor space of 900 mm by 1200 mm; (d) operable with a force of 22 N or less;",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3847,
+"key": "s.ctl.4",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1200",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "switches, controls and other devices; beside the control, length",
+"where": "9.2.2, PDF p. 108",
+"quote": "located at 350 mm or more from the internal corner of a space or any obstruction; (b) located at a height of between 450 mm and 1200 mm from the floor level; (c) located adjacent to a minimum clear floor space of 900 mm by 1200 mm; (d) operable with a force of 22 N or less;",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3848,
+"key": "s.ctl.5",
+"measure_or_provision": "operating force: Force required to operate hardware",
+"value": "22",
+"unit": "N",
+"comparator": "<=",
+"role": "claim",
+"setting": "switches, controls and other devices",
+"where": "9.2.2, PDF p. 108",
+"quote": "located at 350 mm or more from the internal corner of a space or any obstruction; (b) located at a height of between 450 mm and 1200 mm from the floor level; (c) located adjacent to a minimum clear floor space of 900 mm by 1200 mm; (d) operable with a force of 22 N or less;",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3849,
+"key": "s.ctlh",
+"measure_or_provision": "operable control: A handle, switch, button, card reader or other part by which a person operates a door, window or device.",
+"value": "does not require tight grasping, pinching or twisting of the wrist",
+"role": "claim",
+"setting": "switches, controls and other devices",
+"where": "9.2.2, PDF p. 108",
+"quote": "operable by one hand; and (f) of a type that does not require tight grasping, pinching or twisting of the wrist.",
+"groups": [
+"LMB (context): Concerns people with limited use of their hands, who work a control with little force and no fine grip"
+]
+},
+{
+"id": 3850,
+"key": "s.ctld.1",
+"measure_or_provision": "distance of a control from an inside corner: The horizontal distance from a corner of a room to a control such as a door opener.",
+"value": "600",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "control of a power-operated swing door",
+"where": "9.2.3, PDF p. 108",
+"quote": "be located at least 600 mm from the internal corner of a room or obstruction; (c) have a clear 1000 mm minimum distance from the swing of the arc of the door;",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3851,
+"key": "s.ctld.2",
+"measure_or_provision": "door control setback: Horizontal distance between a powered door and the control that opens it.",
+"value": "1000",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "control of a power-operated swing door; from the swing of the door",
+"where": "9.2.3, PDF p. 108",
+"quote": "be located at least 600 mm from the internal corner of a room or obstruction; (c) have a clear 1000 mm minimum distance from the swing of the arc of the door;",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3852,
+"key": "s.ctlt",
+"measure_or_provision": "power-operated door: A door or gate opened or closed by a drive instead of by hand.",
+"value": "allow sufficient opening time for persons with mobility aids to pass through the door safely",
+"role": "claim",
+"setting": "power-operated swing door",
+"where": "9.2.3(d), PDF p. 108",
+"quote": "allow sufficient opening time for persons with mobility aids to pass through the door safely before it closes;",
+"groups": [
+"MOB (context): Concerns people who move slowly through a door"
+]
+},
+{
+"id": 3853,
+"key": "s.ctle",
+"measure_or_provision": "control switches: That the person in a room can switch and set its lights to their own need.",
+"value": "easy to understand without requiring specialist knowledge",
+"role": "claim",
+"setting": "switches and controls; recommended, not required",
+"where": "Advisory to 9.2, PDF p. 109",
+"quote": "All switches and controls should be easy to understand without requiring specialist knowledge.",
+"groups": [
+"ID (context): Concerns people for whom much or changing information at once is hard to take in"
+]
+},
+{
+"id": 3854,
+"key": "s.ctlv",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "800 to 1000",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "keypads, card readers and screens that wheelchair users look at and work; recommended, not required",
+"where": "Advisory to 9.2, PDF p. 109",
+"quote": "For devices that wheelchair users need to view and interact with, such as keypads, card readers, and touchscreen display, installation should be at a height between 800 mm and 1000 mm from the floor level.",
+"groups": [
+"MOB (named_in_text): wheelchair users"
+]
+},
+{
+"id": 3855,
+"key": "s.hrsec",
+"measure_or_provision": "handrail diameter: Outside diameter of a handrail or grab bar where the hand grips it.",
+"value": "32 to 50",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "handrails",
+"where": "9.3.1, PDF p. 110",
+"quote": "have a circular section of 32 mm to 50 mm in diameter or an equivalent gripping surface as shown in Figure 77(a);",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3856,
+"key": "s.hrgap.1",
+"measure_or_provision": "handrail clearance from the wall: Clear distance between a handrail and the wall beside it, in which the hand moves.",
+"value": "40",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "handrails; smooth wall",
+"where": "9.3.1(f), PDF p. 110",
+"quote": "have a clear space between the handrail and all wall surfaces as shown in Figure 77(b) of: (i) a minimum of 40 mm; or (ii) a minimum of 60 mm where the wall has a rough surface.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3857,
+"key": "s.hrgap.2",
+"measure_or_provision": "handrail clearance from the wall: Clear distance between a handrail and the wall beside it, in which the hand moves.",
+"value": "60",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "handrails; rough wall",
+"where": "9.3.1(f), PDF p. 110",
+"quote": "have a clear space between the handrail and all wall surfaces as shown in Figure 77(b) of: (i) a minimum of 40 mm; or (ii) a minimum of 60 mm where the wall has a rough surface.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3858,
+"key": "s.hrcont",
+"measure_or_provision": "handrail: A rail along a stair, ramp or route, held for support and guidance.",
+"value": "have adequate resistance to hand slippage",
+"role": "claim",
+"setting": "handrails",
+"where": "9.3.1, PDF p. 110",
+"quote": "have adequate resistance to hand slippage; (b) be free of any sharp or abrasive elements;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3859,
+"key": "s.hrrun",
+"measure_or_provision": "handrail: A rail along a stair, ramp or route, held for support and guidance.",
+"value": "have continuous gripping surfaces, without interruptions or obstructions",
+"role": "claim",
+"setting": "handrails",
+"where": "9.3.1(d), PDF p. 110",
+"quote": "have continuous gripping surfaces, without interruptions or obstructions that can break a hand hold;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3860,
+"key": "s.gbdia",
+"measure_or_provision": "handrail diameter: Outside diameter of a handrail or grab bar where the hand grips it.",
+"value": "32 to 45",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "grab bars",
+"where": "9.4.1(d), PDF p. 110",
+"quote": "have a diameter of between 32 mm and 45 mm or a shape that provides an equivalent gripping surface;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3861,
+"key": "s.gbgap.1",
+"measure_or_provision": "space between the wall and the grab bar: Clear distance between a grab bar and the wall it is fixed to.",
+"value": "40",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "grab bars; smooth wall",
+"where": "9.4.1(e), PDF p. 110",
+"quote": "have a clear space between the grab bar and all wall surfaces of: (i) a minimum of 40 mm; or (ii) a minimum of 60 mm where the wall has a rough surface.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3862,
+"key": "s.gbgap.2",
+"measure_or_provision": "space between the wall and the grab bar: Clear distance between a grab bar and the wall it is fixed to.",
+"value": "60",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "grab bars; rough wall",
+"where": "9.4.1(e), PDF p. 110",
+"quote": "have a clear space between the grab bar and all wall surfaces of: (i) a minimum of 40 mm; or (ii) a minimum of 60 mm where the wall has a rough surface.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3863,
+"key": "s.seatc",
+"measure_or_provision": "wheelchair spaces: Places in the seating of a hall, cinema or stadium kept for people who stay in their wheelchair.",
+"value": "access must be direct and unobstructed",
+"role": "claim",
+"setting": "places for wheelchairs among fixed seats",
+"where": "9.5.1.2, PDF p. 111",
+"quote": "Seating spaces must be connected to accessible routes and access must be direct and unobstructed.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3864,
+"key": "s.seatn",
+"measure_or_provision": "wheelchair spaces: Places in the seating of a hall, cinema or stadium kept for people who stay in their wheelchair.",
+"value": "at least two seating spaces for wheelchair users must be provided for the first 200 seats",
+"role": "claim",
+"setting": "cinemas, theatres, concert halls and stadiums",
+"where": "9.5.2.1, PDF p. 112",
+"quote": "at least two seating spaces for wheelchair users must be provided for the first 200 seats.",
+"groups": [
+"MOB (named_in_text): wheelchair users"
+]
+},
+{
+"id": 3865,
+"key": "s.seatd.1",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "900",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "place for a wheelchair among fixed seats; width",
+"where": "9.5.2.2, PDF p. 112",
+"quote": "have a clear floor space of not less than 900 mm wide by 1200 mm deep.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3866,
+"key": "s.seatd.2",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1200",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "place for a wheelchair among fixed seats; depth",
+"where": "9.5.2.2, PDF p. 112",
+"quote": "have a clear floor space of not less than 900 mm wide by 1200 mm deep.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3867,
+"key": "s.seatp",
+"measure_or_provision": "wheelchair spaces: Places in the seating of a hall, cinema or stadium kept for people who stay in their wheelchair.",
+"value": "at least two wheelchair spaces should be located side by side",
+"role": "claim",
+"setting": "places for wheelchairs among fixed seats; recommended, not required",
+"where": "Advisory to 9.5, PDF p. 112",
+"quote": "In addition, where two or more wheelchair spaces are provided, at least two wheelchair spaces should be located side by side to allow two wheelchair users to sit together and alongside fixed seats.",
+"groups": [
+"MOB (named_in_text): wheelchair"
+]
+},
+{
+"id": 3868,
+"key": "s.seats",
+"measure_or_provision": "sight lines: That a person sees stage, speaker, screen and sign language interpreter from their place, seated in a wheelchair included.",
+"value": "good sight lines from all seating positions",
+"role": "claim",
+"setting": "halls, cinemas and stadiums; recommended, not required",
+"where": "Advisory to 9.5, PDF p. 112",
+"quote": "There should be good sight lines from all seating positions so that viewers are able to see the speaker, a person assisting with sign language, the projection screen, and the presentation, performance, or sports event.",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly",
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3869,
+"key": "s.eat.1",
+"measure_or_provision": "work surface height: Height of the top of a table, counter or work surface above the floor.",
+"value": "800",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "table for wheelchair users in a food court or restaurant",
+"where": "9.5.3.3, PDF p. 113",
+"quote": "The height of the table provided for wheelchair users must not be higher than 800 mm with a minimum clear knee space of 700 mm high and 480 mm deep.",
+"groups": [
+"MOB (named_in_text): wheelchair users"
+]
+},
+{
+"id": 3870,
+"key": "s.eat.2",
+"measure_or_provision": "knee and toe clearance height: Clear height beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+"value": "700",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "table for wheelchair users in a food court or restaurant",
+"where": "9.5.3.3, PDF p. 113",
+"quote": "The height of the table provided for wheelchair users must not be higher than 800 mm with a minimum clear knee space of 700 mm high and 480 mm deep.",
+"groups": [
+"MOB (named_in_text): wheelchair users"
+]
+},
+{
+"id": 3871,
+"key": "s.eat.3",
+"measure_or_provision": "knee and toe clearance depth: Depth, measured from the front edge, of the clear space beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+"value": "480",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "table for wheelchair users in a food court or restaurant",
+"where": "9.5.3.3, PDF p. 113",
+"quote": "The height of the table provided for wheelchair users must not be higher than 800 mm with a minimum clear knee space of 700 mm high and 480 mm deep.",
+"groups": [
+"MOB (named_in_text): wheelchair users"
+]
+},
+{
+"id": 3872,
+"key": "s.eatw",
+"measure_or_provision": "knee and toe clearance width: Width of the clear space beneath a surface or fitting that lets a wheelchair user's legs pass under it.",
+"value": "750",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "place for a wheelchair at a table in a food court or restaurant",
+"where": "9.5.3.4, PDF p. 113",
+"quote": "A minimum clear space of 750 mm along the edge of the table must be provided where the seating space for wheelchair users is located.",
+"groups": [
+"MOB (named_in_text): wheelchair users"
+]
+},
+{
+"id": 3873,
+"key": "s.eatr",
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "1800",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "in front of the stalls of a food court",
+"where": "9.5.3.5, PDF p. 113",
+"quote": "An accessible route with a minimum clear width of 1800 mm must be provided in front of the stalls.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3874,
+"key": "s.eatr2",
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "900",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "from the main way to a table for wheelchair users in a food court",
+"where": "9.5.3.6, PDF p. 113",
+"quote": "An accessible route with a minimum clear width of 900 mm must be provided from the primary accessible route to the tables intended for wheelchair users.",
+"groups": [
+"MOB (named_in_text): wheelchair users"
+]
+},
+{
+"id": 3875,
+"key": "s.hear",
+"measure_or_provision": "Assistive listening systems: Equipment that carries a wanted sound past the noise and echo of a room to the person who listens, by hearing loop, radio, infrared light or wire.",
+"value": "used for conferences, meetings, lectures, classes, presentations, performances or films",
+"role": "claim",
+"setting": "rooms for meetings, lessons and shows above 75 square metres, and main counters; not in homes, schools below university, food courts and factories",
+"where": "9.6.1, PDF p. 114",
+"quote": "in any space or room with a floor area more than 75 m2 used for conferences, meetings, lectures, classes, presentations, performances or films and the like; and (b) at the main public information/service counters, including reception desk, information points and the like.",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 3876,
+"key": "s.hearc",
+"measure_or_provision": "hearing loop: Audio frequency induction loop system for hearing aid users",
+"value": "have an area of coverage not less than 75% of the floor area of the room",
+"role": "claim",
+"setting": "room with a hearing loop",
+"where": "9.6.2, PDF p. 114",
+"quote": "where an induction loop is used, have an area of coverage not less than 75% of the floor area of the room;",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 3877,
+"key": "s.hears",
+"measure_or_provision": "pictogram signage: Simplified graphic symbols for wayfinding",
+"value": "must be conspicuously displayed",
+"role": "claim",
+"setting": "place with a hearing system",
+"where": "9.6.3, PDF p. 114",
+"quote": "the International Symbol of Access for persons who are hard-of-hearing must be conspicuously displayed",
+"groups": [
+"DEAF (named_in_text): persons who are hard-of-hearing"
+]
+},
+{
+"id": 3878,
+"key": "s.hearpa",
+"measure_or_provision": "two-senses principle: Every item of information is given to at least two of hearing, sight and touch, so that a person without one of them still receives it.",
+"value": "equipped with a hearing enhancement system and visual information display systems",
+"role": "claim",
+"setting": "public address systems; recommended, not required",
+"where": "Advisory to 9.6, PDF p. 115",
+"quote": "Public address systems should be clearly audible and equipped with a hearing enhancement system and visual information display systems to show important messages.",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 3879,
+"key": "s.tgslip",
+"measure_or_provision": "tactile walking surface indicator: Ground surface detectable by foot or cane for guidance/warning",
+"value": "must comprise of truncated domes",
+"role": "claim",
+"setting": "paving that warns through the feet",
+"where": "9.7.1, PDF p. 115",
+"quote": "The warning TGSI must comprise of truncated domes that: (a) have a base diameter of 35 mm ± 1 mm; (b) have a top diameter of 25 mm ± 1 mm; (c) have a height of 5 mm ± 1 mm; (d) are spaced 50 mm apart, centre to centre; and (e) are slip-resistant.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+}
+]

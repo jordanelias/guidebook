@@ -1,0 +1,1390 @@
+[
+{
+"id": 119,
+"measure_or_provision": "ramp gradient: Slope of an accessible ramp expressed as ratio or percentage",
+"value": "1:12",
+"unit": "rise:run ratio",
+"comparator": "<=",
+"role": "claim",
+"setting": "ramp",
+"where": "Code on Accessibility 2025, 4.5.1, Table 4",
+"quote": "Changes in vertical rise (mm) Gradient not steeper than 0 to 15 1:2 More than 15 to 50 1:5 More than 50 to 175 1:10 Exceeding 175 1:12",
+"groups": [
+"MOB (carried): "
+]
+},
+{
+"id": 120,
+"measure_or_provision": "ramp gradient: Slope of an accessible ramp expressed as ratio or percentage",
+"value": "1:12",
+"unit": "rise:run ratio",
+"comparator": "<=",
+"role": "condition",
+"setting": "ramp",
+"where": "Code on Accessibility 2025, 4.6.5.2(b), Table 5",
+"quote": "Gradient of ramp Maximum run of ramp (mm) Provision of colour contrast, handrails and edge protection 1:12 6000 Mandatory 1:14 9000 1:16 12000 1:20 15000 1:24 18000 1:25 or gentler Non-mandatory",
+"groups": [
+"MOB (carried): "
+]
+},
+{
+"id": 121,
+"measure_or_provision": "ramp gradient: Slope of an accessible ramp expressed as ratio or percentage",
+"value": "1:14",
+"unit": "rise:run ratio",
+"comparator": "<=",
+"role": "condition",
+"setting": "ramp",
+"where": "Code on Accessibility 2025, 4.6.5.2(b), Table 5",
+"quote": "Gradient of ramp Maximum run of ramp (mm) Provision of colour contrast, handrails and edge protection 1:12 6000 Mandatory 1:14 9000 1:16 12000 1:20 15000 1:24 18000 1:25 or gentler Non-mandatory",
+"groups": [
+"MOB (carried): "
+]
+},
+{
+"id": 122,
+"measure_or_provision": "ramp gradient: Slope of an accessible ramp expressed as ratio or percentage",
+"value": "1:16",
+"unit": "rise:run ratio",
+"comparator": "<=",
+"role": "condition",
+"setting": "ramp",
+"where": "Code on Accessibility 2025, 4.6.5.2(b), Table 5",
+"quote": "Gradient of ramp Maximum run of ramp (mm) Provision of colour contrast, handrails and edge protection 1:12 6000 Mandatory 1:14 9000 1:16 12000 1:20 15000 1:24 18000 1:25 or gentler Non-mandatory",
+"groups": [
+"MOB (carried): "
+]
+},
+{
+"id": 123,
+"measure_or_provision": "ramp gradient: Slope of an accessible ramp expressed as ratio or percentage",
+"value": "1:20",
+"unit": "rise:run ratio",
+"comparator": "<=",
+"role": "condition",
+"setting": "ramp",
+"where": "Code on Accessibility 2025, 4.6.5.2(b), Table 5",
+"quote": "Gradient of ramp Maximum run of ramp (mm) Provision of colour contrast, handrails and edge protection 1:12 6000 Mandatory 1:14 9000 1:16 12000 1:20 15000 1:24 18000 1:25 or gentler Non-mandatory",
+"groups": [
+"MOB (carried): "
+]
+},
+{
+"id": 124,
+"measure_or_provision": "ramp gradient: Slope of an accessible ramp expressed as ratio or percentage",
+"value": "1:24",
+"unit": "rise:run ratio",
+"comparator": "<=",
+"role": "condition",
+"setting": "ramp",
+"where": "Code on Accessibility 2025, 4.6.5.2(b), Table 5",
+"quote": "Gradient of ramp Maximum run of ramp (mm) Provision of colour contrast, handrails and edge protection 1:12 6000 Mandatory 1:14 9000 1:16 12000 1:20 15000 1:24 18000 1:25 or gentler Non-mandatory",
+"groups": [
+"MOB (carried): "
+]
+},
+{
+"id": 135,
+"measure_or_provision": "ramp run length: The horizontal length of a single ramp flight between landings (the UK 'going of a flight').",
+"value": "6000",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "ramp",
+"where": "Code on Accessibility 2025, 4.6.5.2(b), Table 5",
+"quote": "Gradient of ramp Maximum run of ramp (mm) Provision of colour contrast, handrails and edge protection 1:12 6000 Mandatory 1:14 9000 1:16 12000 1:20 15000 1:24 18000 1:25 or gentler Non-mandatory",
+"groups": [
+"MOB (carried): "
+]
+},
+{
+"id": 136,
+"measure_or_provision": "ramp run length: The horizontal length of a single ramp flight between landings (the UK 'going of a flight').",
+"value": "9000",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "ramp",
+"where": "Code on Accessibility 2025, 4.6.5.2(b), Table 5",
+"quote": "Gradient of ramp Maximum run of ramp (mm) Provision of colour contrast, handrails and edge protection 1:12 6000 Mandatory 1:14 9000 1:16 12000 1:20 15000 1:24 18000 1:25 or gentler Non-mandatory",
+"groups": [
+"MOB (carried): "
+]
+},
+{
+"id": 137,
+"measure_or_provision": "ramp run length: The horizontal length of a single ramp flight between landings (the UK 'going of a flight').",
+"value": "12000",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "ramp",
+"where": "Code on Accessibility 2025, 4.6.5.2(b), Table 5",
+"quote": "Gradient of ramp Maximum run of ramp (mm) Provision of colour contrast, handrails and edge protection 1:12 6000 Mandatory 1:14 9000 1:16 12000 1:20 15000 1:24 18000 1:25 or gentler Non-mandatory",
+"groups": [
+"MOB (carried): "
+]
+},
+{
+"id": 138,
+"measure_or_provision": "ramp run length: The horizontal length of a single ramp flight between landings (the UK 'going of a flight').",
+"value": "15000",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "ramp",
+"where": "Code on Accessibility 2025, 4.6.5.2(b), Table 5",
+"quote": "Gradient of ramp Maximum run of ramp (mm) Provision of colour contrast, handrails and edge protection 1:12 6000 Mandatory 1:14 9000 1:16 12000 1:20 15000 1:24 18000 1:25 or gentler Non-mandatory",
+"groups": [
+"MOB (carried): "
+]
+},
+{
+"id": 139,
+"measure_or_provision": "ramp run length: The horizontal length of a single ramp flight between landings (the UK 'going of a flight').",
+"value": "18000",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "ramp",
+"where": "Code on Accessibility 2025, 4.6.5.2(b), Table 5",
+"quote": "Gradient of ramp Maximum run of ramp (mm) Provision of colour contrast, handrails and edge protection 1:12 6000 Mandatory 1:14 9000 1:16 12000 1:20 15000 1:24 18000 1:25 or gentler Non-mandatory",
+"groups": [
+"MOB (carried): "
+]
+},
+{
+"id": 147,
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "1200",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "accessible route other than the main one",
+"where": "Code on Accessibility in the Built Environment 2025, 4.2.1.1(b)",
+"quote": "be at least 1200 mm for all other accessible routes",
+"groups": [
+"MOB (carried): "
+]
+},
+{
+"id": 148,
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "1500",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "main accessible route of homes, offices, hotels, serviced flats, hostels, schools below college, factories and warehouses, and workers' dormitories, with passing spaces",
+"where": "Code on Accessibility in the Built Environment 2025, 4.2.1.1(a), Table 3",
+"quote": "Purpose-built workers’ dormitories 1500 mm* *Passing spaces in accordance with clause 4.2.1.2 must be provided.",
+"groups": [
+"MOB (carried): "
+]
+},
+{
+"id": 149,
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "1800",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "main accessible route of every building not named in the row above it in Table 3 (shops, hospitals, stations, colleges and others)",
+"where": "Code on Accessibility in the Built Environment 2025, 4.2.1.1(a), Table 3",
+"quote": "All other uses 1800 mm",
+"groups": [
+"MOB (carried): "
+]
+},
+{
+"id": 150,
+"measure_or_provision": "turning circle: Space for wheelchair 360° rotation",
+"value": "1800",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "wheelchair turning freely; the design basis of the code",
+"where": "Code on Accessibility in the Built Environment 2025, 1.3.4.1",
+"quote": "The minimum clear floor space for a wheelchair to turn freely is 1800 mm",
+"groups": [
+"MOB (carried): "
+]
+},
+{
+"id": 151,
+"measure_or_provision": "turning circle: Space for wheelchair 360° rotation",
+"value": "1500",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "wheelchair turning within a confined space; the design basis of the code",
+"where": "Code on Accessibility in the Built Environment 2025, 1.3.4.2",
+"quote": "The minimum clear floor space for a wheelchair to turn within a confined space is 1500 mm.",
+"groups": [
+"MOB (carried): "
+]
+},
+{
+"id": 152,
+"measure_or_provision": "operating force: Force required to operate hardware",
+"value": "30",
+"unit": "N",
+"comparator": "<=",
+"role": "claim",
+"setting": "swing door, force at its leading edge, closed (0 degrees)",
+"where": "Code on Accessibility in the Built Environment 2025, 4.4.10.1(a)",
+"quote": "The force, measured at the leading edge of the door to operate swing doors must not be more than: (a) 30 N at 0o; and (b) 20 N at 30o.",
+"groups": [
+"MOB (carried): "
+]
+},
+{
+"id": 153,
+"measure_or_provision": "operating force: Force required to operate hardware",
+"value": "20",
+"unit": "N",
+"comparator": "<=",
+"role": "claim",
+"setting": "swing door, force at its leading edge, open at 30 degrees",
+"where": "Code on Accessibility in the Built Environment 2025, 4.4.10.1(b)",
+"quote": "The force, measured at the leading edge of the door to operate swing doors must not be more than: (a) 30 N at 0o; and (b) 20 N at 30o.",
+"groups": [
+"MOB (carried): "
+]
+},
+{
+"id": 154,
+"measure_or_provision": "operating force: Force required to operate hardware",
+"value": "22",
+"unit": "N",
+"comparator": "<=",
+"role": "claim",
+"setting": "sliding or folding door; recommended, not required",
+"where": "Code on Accessibility in the Built Environment 2025, Advisory to 4.4.10",
+"quote": "The maximum force required to operate sliding or folding doors should be 22 N.",
+"groups": [
+"MOB (carried): "
+]
+},
+{
+"id": 155,
+"measure_or_provision": "LRV contrast: Light Reflectance Value difference between adjacent surfaces",
+"role": "finding",
+"setting": "doors along an accessible route",
+"where": "Code on Accessibility in the Built Environment 2025, 4.4.1.4",
+"quote": "The colour of the door must contrast with the door frame or the wall.",
+"groups": [
+"BLIND (context): Concerns people who see little and find a door by its colour"
+]
+},
+{
+"id": 156,
+"measure_or_provision": "door width: Clear opening width of accessible door",
+"value": "850",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "doorway, door open at 90 degrees",
+"where": "Code on Accessibility in the Built Environment 2025, 4.4.2.1",
+"quote": "The clear opening of doorways must be at least 850 mm measured between the face of the door and the face of the doorstop with the door opened at 90o.",
+"groups": [
+"MOB (carried): "
+]
+},
+{
+"id": 157,
+"measure_or_provision": "headroom clearance: Unobstructed vertical dimension above a route or usable floor area",
+"value": "2000",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "walkways, halls, corridors, passageways and aisles",
+"where": "Code on Accessibility in the Built Environment 2025, 4.3.1",
+"quote": "The minimum clear headroom in pedestrian areas such as walkways, halls, corridors, passageways or aisles must be 2000 mm.",
+"groups": [
+"BLIND (context): Concerns people who do not see what hangs over a way"
+]
+},
+{
+"id": 381,
+"measure_or_provision": "Character Height: Height of the uppercase letter I of raised (tactile) characters on a sign, measured from the baseline.",
+"value": "16",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "Raised tactile characters, graphical symbols or pictograms on tactile signs",
+"where": "8.5.1.1(a)(ii)",
+"quote": "are between 16 mm and 50 mm high",
+"groups": [
+"BLIND (named_in_text): to allow persons with visual impairment to easily identify accessible facilities"
+]
+},
+{
+"id": 382,
+"measure_or_provision": "Character Height: Height of the uppercase letter I of raised (tactile) characters on a sign, measured from the baseline.",
+"value": "50",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "Raised tactile characters, graphical symbols or pictograms on tactile signs",
+"where": "8.5.1.1(a)(ii)",
+"quote": "are between 16 mm and 50 mm high",
+"groups": [
+"BLIND (named_in_text): to allow persons with visual impairment to easily identify accessible facilities"
+]
+},
+{
+"id": 383,
+"measure_or_provision": "Height Above Finish Floor or Ground: Vertical position above the finish floor or ground of the tactile characters on a sign.",
+"value": "900",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "Stated as the comfortable reading height of tactile and Braille signs on walls, in the code's design-basis section on reach, not as an installation requirement",
+"where": "1.3.5.2",
+"quote": "The comfortable height for a person with visual impairment to read tactile and Braille signs on walls is between 900 mm and 1500 mm from the floor level.",
+"groups": [
+"BLIND (named_in_text): The comfortable height for a person with visual impairment to read tactile and Braille signs"
+]
+},
+{
+"id": 384,
+"measure_or_provision": "Height Above Finish Floor or Ground: Vertical position above the finish floor or ground of the tactile characters on a sign.",
+"value": "1500",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "Stated as the comfortable reading height of tactile and Braille signs on walls, in the code's design-basis section on reach, not as an installation requirement",
+"where": "1.3.5.2",
+"quote": "The comfortable height for a person with visual impairment to read tactile and Braille signs on walls is between 900 mm and 1500 mm from the floor level.",
+"groups": [
+"BLIND (named_in_text): The comfortable height for a person with visual impairment to read tactile and Braille signs"
+]
+},
+{
+"id": 385,
+"measure_or_provision": "Dome Spacing: Centre-to-centre distance between adjacent truncated domes of a detectable warning surface.",
+"value": "50",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "Truncated domes of a warning tactile ground surface indicator",
+"where": "9.7.1(d)",
+"quote": "are spaced 50 mm apart, centre to centre; and",
+"groups": [
+"BLIND (named_in_text): facilitate detection of hazards for persons with visual impairment"
+]
+},
+{
+"id": 392,
+"measure_or_provision": "Height Above Finish Floor or Ground: Vertical position above the finish floor or ground of the tactile characters on a sign.",
+"value": "1200",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "Tactile and Braille signs to sanitary facilities, measured to the centreline of the sign",
+"where": "5.8.11.1(d)",
+"quote": "be mounted at a height between 1200 mm and 1500 mm from the floor level to the centreline of the sign.",
+"groups": [
+"BLIND (context): A tactile and Braille sign to a sanitary facility typically concerns blind people reading by touch"
+]
+},
+{
+"id": 393,
+"measure_or_provision": "Height Above Finish Floor or Ground: Vertical position above the finish floor or ground of the tactile characters on a sign.",
+"value": "1500",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "Tactile and Braille signs to sanitary facilities, measured to the centreline of the sign",
+"where": "5.8.11.1(d)",
+"quote": "be mounted at a height between 1200 mm and 1500 mm from the floor level to the centreline of the sign.",
+"groups": [
+"BLIND (context): A tactile and Braille sign to a sanitary facility typically concerns blind people reading by touch"
+]
+},
+{
+"id": 398,
+"measure_or_provision": "tactile dome height: Height of the raised truncated domes, buttons or dots of a warning tactile surface indicator above its base surface.",
+"value": "5",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "Truncated domes of a warning TGSI; the code states a tolerance of plus or minus 1 mm",
+"where": "9.7.1(c)",
+"quote": "have a height of 5 mm ± 1 mm;",
+"groups": [
+"BLIND (named_in_text): facilitate detection of hazards for persons with visual impairment"
+]
+},
+{
+"id": 427,
+"measure_or_provision": "size of graphical symbols: Size of the graphical symbol or pictogram itself on a sign, measured along its shorter dimension.",
+"value": "60",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "Graphical symbols on signage; shorter dimension of the symbol; the Symbol of Access at 8.1.2.2 (b) carries the same 60 mm",
+"where": "8.4.2",
+"quote": "The size of graphical symbols on signage must be of a sufficient size for visibility, at least 60 mm along the shorter dimension.",
+"groups": [
+"BLIND (context): A minimum symbol size for visibility typically concerns people with low vision"
+]
+},
+{
+"id": 430,
+"measure_or_provision": "tactile character relief height: Height by which raised (tactile) characters and symbols stand above the sign surface behind them.",
+"value": "1",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "Raised tactile characters, graphical symbols or pictograms on tactile signs",
+"where": "8.5.1.1(a)(i)",
+"quote": "have a raised relief of at least 1 mm",
+"groups": [
+"BLIND (named_in_text): to allow persons with visual impairment to easily identify accessible facilities"
+]
+},
+{
+"id": 3466,
+"key": "s.fsp.1",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "750",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "floor space of one wheelchair that stands still, with its user; width",
+"where": "1.3.3.1, PDF p. 12",
+"quote": "The required floor space to accommodate a single, stationary wheelchair and occupant is 750 mm by 1200 mm.",
+"groups": [
+"MOB (named_in_text): wheelchair"
+]
+},
+{
+"id": 3467,
+"key": "s.fsp.2",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1200",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "floor space of one wheelchair that stands still, with its user; length",
+"where": "1.3.3.1, PDF p. 12",
+"quote": "The required floor space to accommodate a single, stationary wheelchair and occupant is 750 mm by 1200 mm.",
+"groups": [
+"MOB (named_in_text): wheelchair"
+]
+},
+{
+"id": 3468,
+"key": "s.mstr.1",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "900",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "wheelchair moving straight ahead; width",
+"where": "1.3.4.3, PDF p. 12",
+"quote": "The minimum clear floor space to accommodate a single manoeuvring wheelchair and occupant travelling in a straight path is 900 mm by 1200 mm, as shown in Figure 3(b).",
+"groups": [
+"MOB (named_in_text): wheelchair"
+]
+},
+{
+"id": 3469,
+"key": "s.mstr.2",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1200",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "wheelchair moving straight ahead; length",
+"where": "1.3.4.3, PDF p. 12",
+"quote": "The minimum clear floor space to accommodate a single manoeuvring wheelchair and occupant travelling in a straight path is 900 mm by 1200 mm, as shown in Figure 3(b).",
+"groups": [
+"MOB (named_in_text): wheelchair"
+]
+},
+{
+"id": 3470,
+"key": "s.mside.1",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "900",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "wheelchair coming alongside a seat to transfer; width",
+"where": "1.3.4.4, PDF p. 12",
+"quote": "The minimum clear floor space to accommodate a single wheelchair and occupant manoeuvring into a side transfer position is 900 mm by 1500 mm, as shown in Figure 3(c).",
+"groups": [
+"MOB (named_in_text): wheelchair"
+]
+},
+{
+"id": 3471,
+"key": "s.mside.2",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1500",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "wheelchair coming alongside a seat to transfer; length",
+"where": "1.3.4.4, PDF p. 12",
+"quote": "The minimum clear floor space to accommodate a single wheelchair and occupant manoeuvring into a side transfer position is 900 mm by 1500 mm, as shown in Figure 3(c).",
+"groups": [
+"MOB (named_in_text): wheelchair"
+]
+},
+{
+"id": 3472,
+"key": "s.mconf.1",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1200",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "wheelchair entering a confined space and working a control there; width",
+"where": "1.3.4.5, PDF p. 12",
+"quote": "The minimum clear floor space to accommodate a single wheelchair and occupant manoeuvring into a confined space and interacting with control and operating devices is 1200 mm by 1500 mm, as shown in Figure 3(d).",
+"groups": [
+"MOB (named_in_text): wheelchair"
+]
+},
+{
+"id": 3473,
+"key": "s.mconf.2",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1500",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "wheelchair entering a confined space and working a control there; length",
+"where": "1.3.4.5, PDF p. 12",
+"quote": "The minimum clear floor space to accommodate a single wheelchair and occupant manoeuvring into a confined space and interacting with control and operating devices is 1200 mm by 1500 mm, as shown in Figure 3(d).",
+"groups": [
+"MOB (named_in_text): wheelchair"
+]
+},
+{
+"id": 3474,
+"key": "s.passw.1",
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "1200",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "comfortable width of an accessible route; wheelchair and a person who stands sideways (drawing a)",
+"where": "Figure 4, PDF p. 14",
+"quote": "(a) Wheelchair and a person facing sideways (b) Wheelchair and a person passing (c) Two wheelchairs passing (d) Person with visual impairment using a white cane (e) Person with visual impairment accompanied by a sighted guide (f) Person with visual impairment accompanied by a guide dog 1200 1500 1800 1200 1100 (g) Person using crutches (i) Person with baby pram (h) Person using walking aid 1200 750 1200 Pace 900 - 1500 800",
+"groups": [
+"MOB (named_in_text): Wheelchair"
+]
+},
+{
+"id": 3475,
+"key": "s.passw.2",
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "1500",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "comfortable width of an accessible route; wheelchair and a person passing (drawing b)",
+"where": "Figure 4, PDF p. 14",
+"quote": "(a) Wheelchair and a person facing sideways (b) Wheelchair and a person passing (c) Two wheelchairs passing (d) Person with visual impairment using a white cane (e) Person with visual impairment accompanied by a sighted guide (f) Person with visual impairment accompanied by a guide dog 1200 1500 1800 1200 1100 (g) Person using crutches (i) Person with baby pram (h) Person using walking aid 1200 750 1200 Pace 900 - 1500 800",
+"groups": [
+"MOB (named_in_text): Wheelchair"
+]
+},
+{
+"id": 3476,
+"key": "s.passw.3",
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "1800",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "comfortable width of an accessible route; two wheelchairs passing (drawing c)",
+"where": "Figure 4, PDF p. 14",
+"quote": "(a) Wheelchair and a person facing sideways (b) Wheelchair and a person passing (c) Two wheelchairs passing (d) Person with visual impairment using a white cane (e) Person with visual impairment accompanied by a sighted guide (f) Person with visual impairment accompanied by a guide dog 1200 1500 1800 1200 1100 (g) Person using crutches (i) Person with baby pram (h) Person using walking aid 1200 750 1200 Pace 900 - 1500 800",
+"groups": [
+"MOB (named_in_text): Wheelchair"
+]
+},
+{
+"id": 3477,
+"key": "s.passb.1",
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "1200",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "comfortable width of an accessible route; person using a white cane (drawing d)",
+"where": "Figure 4, PDF p. 14",
+"quote": "(a) Wheelchair and a person facing sideways (b) Wheelchair and a person passing (c) Two wheelchairs passing (d) Person with visual impairment using a white cane (e) Person with visual impairment accompanied by a sighted guide (f) Person with visual impairment accompanied by a guide dog 1200 1500 1800 1200 1100 (g) Person using crutches (i) Person with baby pram (h) Person using walking aid 1200 750 1200 Pace 900 - 1500 800",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3478,
+"key": "s.passb.2",
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "1200",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "comfortable width of an accessible route; person with visual impairment and a sighted guide (drawing e)",
+"where": "Figure 4, PDF p. 14",
+"quote": "(a) Wheelchair and a person facing sideways (b) Wheelchair and a person passing (c) Two wheelchairs passing (d) Person with visual impairment using a white cane (e) Person with visual impairment accompanied by a sighted guide (f) Person with visual impairment accompanied by a guide dog 1200 1500 1800 1200 1100 (g) Person using crutches (i) Person with baby pram (h) Person using walking aid 1200 750 1200 Pace 900 - 1500 800",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3479,
+"key": "s.passb.3",
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "1100",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "comfortable width of an accessible route; person with visual impairment and a guide dog (drawing f)",
+"where": "Figure 4, PDF p. 14",
+"quote": "(a) Wheelchair and a person facing sideways (b) Wheelchair and a person passing (c) Two wheelchairs passing (d) Person with visual impairment using a white cane (e) Person with visual impairment accompanied by a sighted guide (f) Person with visual impairment accompanied by a guide dog 1200 1500 1800 1200 1100 (g) Person using crutches (i) Person with baby pram (h) Person using walking aid 1200 750 1200 Pace 900 - 1500 800",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3480,
+"key": "s.passp.1",
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "1200",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "comfortable width of an accessible route; person using crutches (drawing g)",
+"where": "Figure 4, PDF p. 14",
+"quote": "(a) Wheelchair and a person facing sideways (b) Wheelchair and a person passing (c) Two wheelchairs passing (d) Person with visual impairment using a white cane (e) Person with visual impairment accompanied by a sighted guide (f) Person with visual impairment accompanied by a guide dog 1200 1500 1800 1200 1100 (g) Person using crutches (i) Person with baby pram (h) Person using walking aid 1200 750 1200 Pace 900 - 1500 800",
+"groups": [
+"MOB (named_in_text): Person using crutches"
+]
+},
+{
+"id": 3481,
+"key": "s.passp.2",
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "800",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "comfortable width of an accessible route; person using a walking aid (drawing h)",
+"where": "Figure 4, PDF p. 14",
+"quote": "(a) Wheelchair and a person facing sideways (b) Wheelchair and a person passing (c) Two wheelchairs passing (d) Person with visual impairment using a white cane (e) Person with visual impairment accompanied by a sighted guide (f) Person with visual impairment accompanied by a guide dog 1200 1500 1800 1200 1100 (g) Person using crutches (i) Person with baby pram (h) Person using walking aid 1200 750 1200 Pace 900 - 1500 800",
+"groups": [
+"MOB (named_in_text): Person using crutches"
+]
+},
+{
+"id": 3482,
+"key": "s.rchs",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "450 to 1200",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "reach to the side of a person in a wheelchair; the design basis of the code",
+"where": "1.3.5.1, PDF p. 15",
+"quote": "The range of side reaches for a person in a wheelchair is as follows: (a) a maximum height of 1200 mm from the floor level; and (b) a minimum height of 450 mm from the floor level.",
+"groups": [
+"MOB (named_in_text): person in a wheelchair"
+]
+},
+{
+"id": 3483,
+"key": "s.rchc",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "750 to 1100",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "reach to the side of a person in a wheelchair, the part of it that is comfortable",
+"where": "Figure 5, PDF p. 15",
+"quote": "750 – 1100 Comfortable range",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3484,
+"key": "s.rchf",
+"measure_or_provision": "reach depth: Horizontal distance over a surface or into a fitting across which a person must reach.",
+"value": "400",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "reach to the front of a person in a wheelchair, measured from the front of the seat",
+"where": "1.3.5.3, PDF p. 15",
+"quote": "The forward reach for a person in a wheelchair is a maximum of 400 mm from the front of the wheelchair seat.",
+"groups": [
+"MOB (named_in_text): person in a wheelchair"
+]
+},
+{
+"id": 3485,
+"key": "s.rchk",
+"measure_or_provision": "distance of a control from an inside corner: The horizontal distance from a corner of a room to a control such as a door opener.",
+"value": "350",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "reach of a person in a wheelchair near an inside corner or obstruction",
+"where": "1.3.5.4, PDF p. 15",
+"quote": "The maximum reach for a person in a wheelchair in an area with obstruction is a minimum of 350 mm from an internal corner or obstruction.",
+"groups": [
+"MOB (named_in_text): person in a wheelchair"
+]
+},
+{
+"id": 3489,
+"key": "s.tempalt",
+"measure_or_provision": "accessible way round building works: A way that disabled people can use while works block the usual one, with barriers that can be seen and found by cane.",
+"value": "an alternative in accordance with the provisions of this Code must be provided",
+"role": "claim",
+"setting": "approach, entrance or route closed for a time in a pandemic or crisis",
+"where": "2.3.1, PDF p. 18",
+"quote": "During periods of pandemic or crisis where any existing accessible approach, entrance, route, feature or facility has to be temporarily closed, obstructed or altered, an alternative in accordance with the provisions of this Code must be provided. In addition, signage must be provided to direct users to this alternative.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3486,
+"key": "s.tempw.1",
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "1200",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "footpath that takes the place of one closed by building works",
+"where": "2.4.4, PDF p. 22",
+"quote": "an alternative accessible footpath with a minimum width of 1200 mm must be provided in addition to signage to direct users.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3487,
+"key": "s.tempw.2",
+"measure_or_provision": "accessible way round building works: A way that disabled people can use while works block the usual one, with barriers that can be seen and found by cane.",
+"value": "signage to direct users",
+"role": "claim",
+"setting": "footpath that takes the place of one closed by building works",
+"where": "2.4.4, PDF p. 22",
+"quote": "an alternative accessible footpath with a minimum width of 1200 mm must be provided in addition to signage to direct users.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3488,
+"key": "s.tempc",
+"measure_or_provision": "accessible way round building works: A way that disabled people can use while works block the usual one, with barriers that can be seen and found by cane.",
+"value": "kept barrier-free, unobstructed, and free of construction activities and equipment",
+"role": "claim",
+"setting": "footpath beside a building site",
+"where": "2.4.3, PDF p. 22",
+"quote": "Footpaths in the road reserve abutting a development under construction must be kept barrier-free, unobstructed, and free of construction activities and equipment. The footpath must be adequately protected from the debris of construction work.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3490,
+"key": "s.ment",
+"measure_or_provision": "main entrance: That the entrance most people use is the one a disabled person can use.",
+"value": "The main entrance of the building must be accessible",
+"role": "claim",
+"setting": "main entrance of a building",
+"where": "3.1.1, PDF p. 23",
+"quote": "The main entrance of the building must be accessible.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3491,
+"key": "s.diag",
+"measure_or_provision": "permanent floor diagram: A plan fixed to a wall of a building that shows the ways and facilities disabled people can use.",
+"value": "permanent floor diagram of durable material indicating the accessible routes and facilities",
+"role": "claim",
+"setting": "every storey of a building that is not residential, and the shared rooms of a residential one",
+"where": "3.1.6, PDF p. 23",
+"quote": "A permanent floor diagram of durable material indicating the accessible routes and facilities must be displayed at an appropriate location within the building: (a) in every storey of a non-residential building; and (b) where common facilities are provided in residential buildings.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3492,
+"key": "s.alshel.1",
+"measure_or_provision": "roof over an outdoor way or waiting place: A cover against rain and sun over an outdoor way, a waiting place or a place to get in and out of a car, which disabled people can use too.",
+"value": "sheltered",
+"role": "claim",
+"setting": "place where people get in and out of cars, taxi shelters included",
+"where": "3.2.1, PDF p. 24",
+"quote": "Where passenger alighting and boarding points are provided, at least one must be: (a) sheltered; (b) accessible in accordance with clauses 3.2.3 or 3.2.4 and connected to an accessible route; and (c) provided with seats that do not impede the movement of a wheelchair user.",
+"groups": [
+"MOB (named_in_text): wheelchair user"
+]
+},
+{
+"id": 3493,
+"key": "s.alshel.2",
+"measure_or_provision": "rest point seating: Seating provided at intervals along a route to permit recovery without leaving the route",
+"value": "provided with seats that do not impede the movement of a wheelchair user",
+"role": "claim",
+"setting": "place where people get in and out of cars, taxi shelters included",
+"where": "3.2.1, PDF p. 24",
+"quote": "Where passenger alighting and boarding points are provided, at least one must be: (a) sheltered; (b) accessible in accordance with clauses 3.2.3 or 3.2.4 and connected to an accessible route; and (c) provided with seats that do not impede the movement of a wheelchair user.",
+"groups": [
+"MOB (named_in_text): wheelchair user"
+]
+},
+{
+"id": 3494,
+"key": "s.alseat",
+"measure_or_provision": "rest point seating: Seating provided at intervals along a route to permit recovery without leaving the route",
+"value": "feature armrests and backrests to provide support for people whilst resting",
+"role": "claim",
+"setting": "seats at a place where people get in and out of cars; recommended, not required",
+"where": "Advisory to 3.2.1(c), PDF p. 24",
+"quote": "Seating areas should include designated spaces for wheelchairs. The colour of seats should contrast with their surroundings, avoid causing glare, and feature armrests and backrests to provide support for people whilst resting.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3495,
+"key": "s.altgsi.1",
+"measure_or_provision": "depth of a tactile strip at a crossing or lift: Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift or where guide strips meet.",
+"value": "600",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "place where people get in and out of cars, level with the road",
+"where": "3.2.3, PDF p. 24",
+"quote": "warning TGSI in accordance with clause 9.7 must be provided as shown in Figure 11 and must: (a) extend across the full length of the passenger alighting and boarding point for a depth of 600 mm; (b) be set back 300 mm away from the vehicular way; and (c) be contrasting in colour with the surrounding floor material.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3496,
+"key": "s.altgsi.2",
+"measure_or_provision": "distance of a tactile field from a door, lift or machine: Distance between a door, lift button, toilet room, ticket machine or like place and the tactile field laid on the floor before it.",
+"value": "300",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "place where people get in and out of cars, level with the road",
+"where": "3.2.3, PDF p. 24",
+"quote": "warning TGSI in accordance with clause 9.7 must be provided as shown in Figure 11 and must: (a) extend across the full length of the passenger alighting and boarding point for a depth of 600 mm; (b) be set back 300 mm away from the vehicular way; and (c) be contrasting in colour with the surrounding floor material.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3497,
+"key": "s.altgsi.3",
+"measure_or_provision": "contrast of a surface or edge with the floor beside it: A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "contrasting in colour with the surrounding floor material",
+"role": "claim",
+"setting": "place where people get in and out of cars, level with the road",
+"where": "3.2.3, PDF p. 24",
+"quote": "warning TGSI in accordance with clause 9.7 must be provided as shown in Figure 11 and must: (a) extend across the full length of the passenger alighting and boarding point for a depth of 600 mm; (b) be set back 300 mm away from the vehicular way; and (c) be contrasting in colour with the surrounding floor material.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3498,
+"key": "s.alaisle.1",
+"measure_or_provision": "accessibility zone: Width of the marked strip beside or behind a parking bay for disabled people, in which a door opens and a wheelchair stands.",
+"value": "1200",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "strip beside a car at a place to get in and out, where there is a difference in level; width",
+"where": "3.2.4(a), PDF p. 24",
+"quote": "provide an access aisle of at least 1200 mm wide by 4500 mm long adjacent and parallel to the vehicle pull-up space;",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair"
+]
+},
+{
+"id": 3499,
+"key": "s.alaisle.2",
+"measure_or_provision": "accessibility zone: Width of the marked strip beside or behind a parking bay for disabled people, in which a door opens and a wheelchair stands.",
+"value": "4500",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "strip beside a car at a place to get in and out, where there is a difference in level; length",
+"where": "3.2.4(a), PDF p. 24",
+"quote": "provide an access aisle of at least 1200 mm wide by 4500 mm long adjacent and parallel to the vehicle pull-up space;",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair"
+]
+},
+{
+"id": 3500,
+"key": "s.alband",
+"measure_or_provision": "contrast of a surface or edge with the floor beside it: A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "permanent contrasting colour band at the kerb",
+"role": "claim",
+"setting": "kerb at a place where people get in and out of cars",
+"where": "3.2.4(b), PDF p. 24",
+"quote": "have a permanent contrasting colour band at the kerb;",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3501,
+"key": "s.alramp",
+"measure_or_provision": "step-free alternative to stairs: A ramp, lift, platform lift, stairlift or stair-climbing aid provided beside a stair or step.",
+"value": "one kerb ramp in accordance with clause 4.5.3",
+"role": "claim",
+"setting": "place where people get in and out of cars, where there is a difference in level",
+"where": "3.2.4(c), PDF p. 24",
+"quote": "have at least: (i) one kerb ramp in accordance with clause 4.5.3; or (ii) two kerb ramps in accordance with clause 4.5.3 where it is a taxi shelter.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3502,
+"key": "s.pkbasis",
+"measure_or_provision": "accessible parking: Designated parking for disabled drivers/passengers",
+"value": "the number of accessible vehicle parking lots must be in accordance with Table 2",
+"role": "claim",
+"setting": "car park",
+"where": "3.3.1.1, PDF p. 26",
+"quote": "Where vehicle parks are provided, the number of accessible vehicle parking lots must be in accordance with Table 2 and be over and above the Land Transport Authority’s parking requirements.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair"
+]
+},
+{
+"id": 3503,
+"key": "s.pksurf",
+"measure_or_provision": "firm and even path surface: The surface of an outdoor path is solid and level enough to walk and roll over without jolts.",
+"value": "firm, level surface without aeration slabs",
+"role": "claim",
+"setting": "parking bay for disabled people",
+"where": "3.3.2.1(a), PDF p. 26",
+"quote": "have a firm, level surface without aeration slabs;",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair"
+]
+},
+{
+"id": 3504,
+"key": "s.pksize.1",
+"measure_or_provision": "dimensions of the designated parking bays: Width or length of a parking bay for disabled people, without the zone beside it.",
+"value": "4800",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "parking bay for disabled people; angled parking, length",
+"where": "3.3.2.1(b), PDF p. 26",
+"quote": "have the minimum dimensions of: (i) 4800 mm by 3600 mm for angled parking as shown in Figure 13; (ii) 5400 mm by 3600 mm for parallel parking as shown in Figure 14; and (iii) 7200 mm by 3600 mm for parallel parking where vehicles cannot be parked by reversing or where there are obstructions at the ends of the parking spaces as shown in Figure 14.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair"
+]
+},
+{
+"id": 3505,
+"key": "s.pksize.2",
+"measure_or_provision": "dimensions of the designated parking bays: Width or length of a parking bay for disabled people, without the zone beside it.",
+"value": "3600",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "parking bay for disabled people; angled parking, width",
+"where": "3.3.2.1(b), PDF p. 26",
+"quote": "have the minimum dimensions of: (i) 4800 mm by 3600 mm for angled parking as shown in Figure 13; (ii) 5400 mm by 3600 mm for parallel parking as shown in Figure 14; and (iii) 7200 mm by 3600 mm for parallel parking where vehicles cannot be parked by reversing or where there are obstructions at the ends of the parking spaces as shown in Figure 14.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair"
+]
+},
+{
+"id": 3506,
+"key": "s.pksize.3",
+"measure_or_provision": "dimensions of the designated parking bays: Width or length of a parking bay for disabled people, without the zone beside it.",
+"value": "5400",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "parking bay for disabled people; parallel parking, length",
+"where": "3.3.2.1(b), PDF p. 26",
+"quote": "have the minimum dimensions of: (i) 4800 mm by 3600 mm for angled parking as shown in Figure 13; (ii) 5400 mm by 3600 mm for parallel parking as shown in Figure 14; and (iii) 7200 mm by 3600 mm for parallel parking where vehicles cannot be parked by reversing or where there are obstructions at the ends of the parking spaces as shown in Figure 14.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair"
+]
+},
+{
+"id": 3507,
+"key": "s.pksize.4",
+"measure_or_provision": "dimensions of the designated parking bays: Width or length of a parking bay for disabled people, without the zone beside it.",
+"value": "3600",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "parking bay for disabled people; parallel parking, width",
+"where": "3.3.2.1(b), PDF p. 26",
+"quote": "have the minimum dimensions of: (i) 4800 mm by 3600 mm for angled parking as shown in Figure 13; (ii) 5400 mm by 3600 mm for parallel parking as shown in Figure 14; and (iii) 7200 mm by 3600 mm for parallel parking where vehicles cannot be parked by reversing or where there are obstructions at the ends of the parking spaces as shown in Figure 14.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair"
+]
+},
+{
+"id": 3508,
+"key": "s.pksize.5",
+"measure_or_provision": "dimensions of the designated parking bays: Width or length of a parking bay for disabled people, without the zone beside it.",
+"value": "7200",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "parking bay for disabled people; parallel parking where a car cannot reverse in or the ends are blocked, length",
+"where": "3.3.2.1(b), PDF p. 26",
+"quote": "have the minimum dimensions of: (i) 4800 mm by 3600 mm for angled parking as shown in Figure 13; (ii) 5400 mm by 3600 mm for parallel parking as shown in Figure 14; and (iii) 7200 mm by 3600 mm for parallel parking where vehicles cannot be parked by reversing or where there are obstructions at the ends of the parking spaces as shown in Figure 14.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair"
+]
+},
+{
+"id": 3509,
+"key": "s.pkmark",
+"measure_or_provision": "size of graphical symbols: Size of the graphical symbol or pictogram itself on a sign, measured along its shorter dimension.",
+"value": "1000 to 1500",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "symbol painted in the middle of a parking bay for disabled people",
+"where": "3.3.2.1(c), PDF p. 26",
+"quote": "comprises a white stylised figure with dimensions between 1000 mm and 1500 mm on a blue background;",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair"
+]
+},
+{
+"id": 3510,
+"key": "s.pksign",
+"measure_or_provision": "sign mounting height: Height above the floor or ground at which a sign, name plate or bell plate is fixed.",
+"value": "1500",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "upright sign beside a parking bay for disabled people, height of its centre",
+"where": "3.3.2.1(d), PDF p. 27",
+"quote": "be installed at a height of at least 1500 mm from the floor level to the centre of the sign;",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair"
+]
+},
+{
+"id": 3511,
+"key": "s.pkloc",
+"measure_or_provision": "accessible parking: Designated parking for disabled drivers/passengers",
+"value": "located close to an accessible entrance and/or lift lobby",
+"role": "claim",
+"setting": "car park of a building",
+"where": "3.3.3.1, PDF p. 27",
+"quote": "Accessible vehicle parking lots that serve a particular building must be located close to an accessible entrance and/or lift lobby.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair"
+]
+},
+{
+"id": 3512,
+"key": "s.pkwalk",
+"measure_or_provision": "pedestrian–vehicle segregation: A way for people on foot that vehicles do not enter or cross.",
+"value": "linked to an accessible walkway which must not be part of the driveway",
+"role": "claim",
+"setting": "car park that serves no one building",
+"where": "3.3.3.2, PDF p. 27",
+"quote": "accessible vehicle parking lots must be linked to an accessible walkway which must not be part of the driveway.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3513,
+"key": "s.pkcross",
+"measure_or_provision": "pedestrian–vehicle segregation: A way for people on foot that vehicles do not enter or cross.",
+"value": "should not cross vehicular paths",
+"role": "claim",
+"setting": "way from the parking bay to the entrance",
+"where": "3.3.3.3, PDF p. 27",
+"quote": "the accessible path from the accessible vehicle parking lot should not cross vehicular paths, including driveways and spaces where vehicles may be backing out, unless clearly designated as a pedestrian crossing.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3514,
+"key": "s.pkguide",
+"measure_or_provision": "wayfinding: System enabling navigation through built environment",
+"value": "directional signs in accordance with clause 8.3 must be displayed at points where there is a change of direction",
+"role": "claim",
+"setting": "car park",
+"where": "3.3.4.3, PDF p. 28",
+"quote": "Within the vehicle park, directional signs in accordance with clause 8.3 must be displayed at points where there is a change of direction to direct persons with disabilities to the accessible vehicle parking lots.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair"
+]
+},
+{
+"id": 3515,
+"key": "s.flslip",
+"measure_or_provision": "slip-resistant surface: A floor or paving that does not become slippery, wet or dry.",
+"value": "stable, firm, level and slip-resistant",
+"role": "claim",
+"setting": "floors along accessible routes",
+"where": "4.1.1(a), PDF p. 29",
+"quote": "be stable, firm, level and slip-resistant;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3516,
+"key": "s.fldrop",
+"measure_or_provision": "firm and even path surface: The surface of an outdoor path is solid and level enough to walk and roll over without jolts.",
+"value": "not have any drop or unexpected variations in levels",
+"role": "claim",
+"setting": "floors along accessible routes",
+"where": "4.1.1(b), PDF p. 29",
+"quote": "not have any drop or unexpected variations in levels;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3517,
+"key": "s.flwall",
+"measure_or_provision": "contrast of a surface or edge with the floor beside it: A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "contrast with the walls in tone and colour",
+"role": "claim",
+"setting": "floor against wall along accessible routes",
+"where": "4.1.1(c), PDF p. 29",
+"quote": "contrast with the walls in tone and colour, or have skirtings providing a clear distinction between the floor and wall;",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3518,
+"key": "s.carpet",
+"measure_or_provision": "floor covering: The finished surface of a floor, considered for how it is walked on, rolled over, seen and heard.",
+"value": "be securely fixed, have a firm cushion, pad or backing",
+"role": "claim",
+"setting": "carpets along accessible routes",
+"where": "4.1.2, PDF p. 29",
+"quote": "Where carpets or carpet tiles are used along accessible routes, they must be in accordance with clause 4.1.1 and be securely fixed, have a firm cushion, pad or backing and have any exposed edges fastened to the floor surfaces with trims in accordance with Table 4.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3519,
+"key": "s.grflush",
+"measure_or_provision": "floor grating: An open metal grid used as a walking surface.",
+"value": "set flush with the surrounding surface",
+"role": "claim",
+"setting": "gratings on accessible routes",
+"where": "4.1.3(a), PDF p. 29",
+"quote": "be set flush with the surrounding surface;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3520,
+"key": "s.grgap",
+"measure_or_provision": "grating opening width: Clear width of the openings of a floor grating, measured in one direction.",
+"value": "12",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "gratings on accessible routes",
+"where": "4.1.3(b), PDF p. 29",
+"quote": "have spaces/gaps/openings not greater than 12 mm wide;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3521,
+"key": "s.grdir",
+"measure_or_provision": "floor grating: An open metal grid used as a walking surface.",
+"value": "the long dimension is perpendicular to the dominant direction of travel",
+"role": "claim",
+"setting": "gratings on accessible routes",
+"where": "4.1.3(c), PDF p. 29",
+"quote": "be placed so that the long dimension is perpendicular to the dominant direction of travel.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3522,
+"key": "s.xfall",
+"measure_or_provision": "cross slope: Slope of a walking or wheeling surface at right angles to the direction of travel.",
+"value": "1:40",
+"unit": "rise:run ratio",
+"comparator": "<=",
+"role": "claim",
+"setting": "floor surfaces that drain water",
+"where": "4.1.4, PDF p. 29",
+"quote": "Any cross-fall gradient provided to allow drainage of surface water must not be steeper than 1:40.",
+"groups": [
+"MOB (context): Concerns the effort of moving a wheelchair or of walking with difficulty over a slope or a soft floor"
+]
+},
+{
+"id": 3523,
+"key": "s.flgloss",
+"measure_or_provision": "low-reflection surface: A floor, wall, furniture or glass surface that does not mirror images or throw back glare.",
+"value": "Highly polished or reflective surfaces should be avoided",
+"role": "claim",
+"setting": "floors along accessible routes; recommended, not required",
+"where": "Advisory to 4.1.1, PDF p. 29",
+"quote": "Highly polished or reflective surfaces should be avoided as they may cause visual discomfort.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3524,
+"key": "s.flpile",
+"measure_or_provision": "floor covering: The finished surface of a floor, considered for how it is walked on, rolled over, seen and heard.",
+"value": "High-pile carpets should be avoided",
+"role": "claim",
+"setting": "floors along accessible routes; recommended, not required",
+"where": "Advisory to 4.1.1, PDF p. 29",
+"quote": "High-pile carpets should be avoided as it is challenging for wheelchair users to manoeuvre.",
+"groups": [
+"MOB (context): Concerns the effort of moving a wheelchair or of walking with difficulty over a slope or a soft floor"
+]
+},
+{
+"id": 3525,
+"key": "s.psize",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1800",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "passing space on a route narrower than 1800 mm; length and width alike",
+"where": "4.2.1.2(a), PDF p. 31",
+"quote": "the passing space must have a minimum clear floor space of 1800 mm by 1800 mm;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3526,
+"key": "s.pint",
+"measure_or_provision": "interval between passing places: Length of a path after which a space wide enough for two wheelchair users to pass is provided.",
+"value": "25",
+"unit": "m",
+"comparator": "<=",
+"role": "claim",
+"setting": "route narrower than 1800 mm",
+"where": "4.2.1.2(b), PDF p. 31",
+"quote": "additional passing spaces must be provided at intervals of no more than 25 m.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3527,
+"key": "s.dead.1",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "2000",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "end of a corridor with no way out, where a wheelchair user turns back; in the direction of travel",
+"where": "4.2.1.3, PDF p. 31",
+"quote": "Where there is a dead-end corridor, a turning space of at least 2000 mm in the direction of travel and not less than 1500 mm wide must be provided to allow wheelchair users to make a 180o turn and travel back in the opposite direction.",
+"groups": [
+"MOB (named_in_text): wheelchair users"
+]
+},
+{
+"id": 3528,
+"key": "s.dead.2",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1500",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "end of a corridor with no way out, where a wheelchair user turns back; width",
+"where": "4.2.1.3, PDF p. 31",
+"quote": "Where there is a dead-end corridor, a turning space of at least 2000 mm in the direction of travel and not less than 1500 mm wide must be provided to allow wheelchair users to make a 180o turn and travel back in the opposite direction.",
+"groups": [
+"MOB (named_in_text): wheelchair users"
+]
+},
+{
+"id": 3529,
+"key": "s.gate.1",
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "900",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "gate beside turnstiles",
+"where": "4.2.2.1, PDF p. 31",
+"quote": "at least one accessible gate or gantry with a minimum width of 900 mm must be available as shown in Figure 17.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3530,
+"key": "s.gate.2",
+"measure_or_provision": "turnstile: A rotating barrier that lets one person through at a time.",
+"value": "at least one accessible gate or gantry",
+"role": "claim",
+"setting": "gate beside turnstiles",
+"where": "4.2.2.1, PDF p. 31",
+"quote": "at least one accessible gate or gantry with a minimum width of 900 mm must be available as shown in Figure 17.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3531,
+"key": "s.till",
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "900",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "checkout lane of a shop",
+"where": "4.2.2.2, PDF p. 31",
+"quote": "Where checkout lanes are provided, at least one accessible checkout lane with a minimum width of 900 mm must be provided as shown in Figure 17.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+}
+]
