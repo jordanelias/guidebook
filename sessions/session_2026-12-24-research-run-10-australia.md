@@ -51,7 +51,7 @@ Every English text was read by an instance that had not written it. Of the 220 i
 
 ## Problems with the machinery
 
-In the register (`python3 scripts/db.py issues --open`). New: no verb corrects the reason a source is filed under a topic, writes a note on a year, rewords who was studied, or replaces a candidate's address. A follow-up raised on an absent value puts its source back at the head of the queue; the two raised here were closed, and what is still to be found became gaps (GAP-902, GAP-903).
+In the register (`python3 scripts/db.py issues --open`). New: no verb corrects the reason a source is filed under a topic, writes a note on a year, rewords who was studied, or replaces a candidate's address. The entry of the check on follow-ups still says that its table is empty, so the check is reported red; a repair session has one line to change. A follow-up raised on an absent value puts its source back at the head of the queue; the two raised here were closed, and what is still to be found became gaps (GAP-902, GAP-903).
 
 ## Returns to an earlier stage
 
