@@ -10532,3 +10532,24 @@ Readings, each the recorder's and unratified:
 CONDITION: any session grading REF-01126 or regrading held reports under OD-172.
 ACTION: Keep REF-01126 at tier 3, `evidence_type` `clinical`, not grey. No row changes: it is stored so.
 DATE: 2026-12-24 — owner answer (typed words, quoted above).
+
+## Owner answer 2026-12-24 (fifth) — reports of disability institutes are tier 2 (OD-175)
+
+Given in session `session_2026-12-24-od-172-regrade` (https://claude.ai/code/session_01Ub36iM2j6Ldxu1Nbog3dZ9), when asked what makes a body a disability institute, about two such reports then graded grey. Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> "those should be t2, actually. institutes are basically formalized funded overseen advocacy groups"
+
+Readings, each the recorder's and unratified:
+- [ASSUMPTION: an institute whose subject is accessibility or inclusive design counts as a disability institute, and a new unreviewed report of one is tier 2. Applied to REF-00468 and REF-01060, filed `standard_eb`.]
+
+OD-175 STATUS: ANSWERED BY THE OWNER
+
+CONDITION: any session grading a report of a disability institute.
+ACTION: Grade it tier 2, not grey.
+DATE: 2026-12-24 — owner answer (typed words, quoted above).
+
+## Registration 2026-12-24 — OD-176: letters, policy statements and methods of disability organisations
+
+- **OD-176: do these follow the institutes to tier 2?** REF-01022, REF-01025, REF-01029 and REF-01052 are still graded grey. The tier rules put disabled people's organisations' guidance at tier 2 but do not name letters or policy statements. Recorder's recommendation: yes, tier 2, on the ground the owner gave for OD-175.
+
+OD-176 STATUS: REFERRED BACK TO THE OWNER
