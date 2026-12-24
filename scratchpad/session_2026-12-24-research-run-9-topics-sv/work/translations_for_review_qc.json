@@ -1,0 +1,92 @@
+[
+ {
+  "key": "m.q.fm",
+  "translation_id": 2146,
+  "extraction_id": 2689,
+  "swedish": "Tillgång till teleslinga eller FM-system underlättar lyssnande för såväl vuxna som för barn (Börjesson 2005).",
+  "english": "Access to a hearing loop or FM system makes listening easier for adults as well as for children (Börjesson 2005).",
+  "setting": "rooms for courses, talks and groups",
+  "claimed_value": "Tillgång till teleslinga eller FM-system underlättar lyssnande för såväl vuxna som för barn",
+  "ref": "REF-01175"
+ },
+ {
+  "key": "h.q.lev",
+  "translation_id": 2147,
+  "extraction_id": 2694,
+  "swedish": "På båda sidor om dörren behövs en plan yta (lutning högst 1:50) som är tillräckligt stor för att en person som använder rullstol ska kunna öppna, passera och stänga dörren.",
+  "english": "On both sides of the door a level surface (slope at most 1:50) is needed that is large enough for a person who uses a wheelchair to be able to open, pass and close the door.",
+  "setting": "floor on both sides of a door",
+  "claimed_value": "1:50 rise:run ratio",
+  "ref": "REF-01176"
+ },
+ {
+  "key": "m.q.c5",
+  "translation_id": 2148,
+  "extraction_id": 2727,
+  "swedish": "Forskning visar att barn bör ha upp till 5 dB bättre SNR jämfört med vuxna, om barnet/ungdomen har annat hemspråk skall man lägga till 5 dB.",
+  "english": "Research shows that children should have up to 5 dB better SNR compared with adults; if the child/young person has another home language, 5 dB is to be added.",
+  "setting": "children of any hearing: how much more they need, at the most, than adults; as much again with another language at home",
+  "claimed_value": "5 dB",
+  "ref": "REF-01175"
+ },
+ {
+  "key": "m.q.c10",
+  "translation_id": 2149,
+  "extraction_id": 2728,
+  "swedish": "Ytterligare 10 dB skall läggas till om barnet har en hörselnedsättning, alltså totalt upp till 20 dB bättre SNR jämfört med vuxna normalhörande.",
+  "english": "A further 10 dB is to be added if the child has a hearing loss, that is in all up to 20 dB better SNR compared with adults with normal hearing.",
+  "setting": "children with hearing loss: what is to be added for the hearing loss itself, on top of what children need",
+  "claimed_value": "10 dB",
+  "ref": "REF-01175"
+ },
+ {
+  "key": "h.q.o70",
+  "translation_id": 2150,
+  "extraction_id": 2729,
+  "swedish": "Andra manöverdon vid dörrar placeras också minst 70 centimeter och helst 1 meter från hörn eller annat hinder.",
+  "english": "Other controls at doors are also placed at least 70 centimetres and preferably 1 metre from a corner or other obstacle.",
+  "setting": "any other control at a door, from a corner or obstacle",
+  "claimed_value": "70 cm",
+  "ref": "REF-01176"
+ },
+ {
+  "key": "h.q.o100",
+  "translation_id": 2151,
+  "extraction_id": 2730,
+  "swedish": "Andra manöverdon vid dörrar placeras också minst 70 centimeter och helst 1 meter från hörn eller annat hinder.",
+  "english": "Other controls at doors are also placed at least 70 centimetres and preferably 1 metre from a corner or other obstacle.",
+  "setting": "any other control at a door, from a corner or obstacle; preferred",
+  "claimed_value": "1 m",
+  "ref": "REF-01176"
+ },
+ {
+  "key": "h.q.same",
+  "translation_id": 2152,
+  "extraction_id": 2731,
+  "swedish": "Alla manöverdon som används vid samma tillfälle måste placeras intill varandra.",
+  "english": "All controls that are used on the same occasion must be placed next to one another.",
+  "setting": "controls at a door",
+  "claimed_value": "Alla manöverdon som används vid samma tillfälle måste placeras intill varandra",
+  "ref": "REF-01176"
+ },
+ {
+  "key": "h.q.ang",
+  "translation_id": 2153,
+  "extraction_id": 2732,
+  "swedish": "öppnas minst 90 grader. Den får därför inte placeras alltför nära hörnet så att handtaget hindrar dörren",
+  "english": "be opened at least 90 degrees. It may therefore not be placed too near the corner so that the handle hinders the door",
+  "setting": "entrance door beside a corner",
+  "claimed_value": "öppnas minst 90 grader",
+  "ref": "REF-01176"
+ },
+ {
+  "key": "h.q.b6len",
+  "translation_id": 2154,
+  "extraction_id": 2733,
+  "swedish": "Bild 6: 1,0; 1,3; 1,1",
+  "english": "Figure 6: 1.0; 1.3; 1.1",
+  "setting": "narrow existing corridor: length of floor along the wall before a side door, where the wheelchair stands before it turns in; corridor 1.1 m and door 1.0 m wide; example",
+  "claimed_value": "1.3 m",
+  "ref": "REF-01176"
+ }
+]
