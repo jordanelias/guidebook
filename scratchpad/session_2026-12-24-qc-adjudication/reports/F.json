@@ -1,0 +1,355 @@
+{
+ "checked_in_full": [
+  "REF-01127: whole text, PDF pages 14 and 16 as pictures; live extractions 782-787, 792-795, 848-851, 860-863; translations, links, relations, observed terms 360, 368, 385, adjudications, aliases, population match, bibliographic fields",
+  "REF-01128: whole text, PDF page 7 as picture; live extractions 796, 797, 799, 800, 804-810, 869-872; translations, links, relations, observed terms 332, 357, 358, 387-390, adjudications, aliases, population matches, bibliographic fields",
+  "Run 2: gaps GAP-674 to GAP-681; CONF-0003; connections CON-0006 to CON-0011 against REF-01126 and DIN 18040-2; searches 385-404 (query, count of results, note, prior, language, harm flag); candidates 256-273; code leads 117, 118; locators REF-01129 to REF-01132; citation_mining of REF-01126 to REF-01128; repair migrations 20261224003914 (rows of these two sources and the rows above), 003959 (dispositions), 004320 (admission links)",
+  "Findings 467, 472, 477, 478, 479, 480, 481, 486"
+ ],
+ "sampled": [],
+ "not_reached": [
+  "Candidate 265's PDF is not held, so its description is unchecked",
+  "The software gaps (category SW) and the REF-01126 rows of the repair migrations were not in this share"
+ ],
+ "findings_adjudicated": [
+  {
+   "finding_id": 467,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "The article has no measurements of its own and the bytes say nothing of peer review, so moving it off grey to pass R5 was wrong. evidence_sources now reads evidence_type grey, grey_flag 1, an R5-GREY-WARRANTED reason, tier 3; that is correct."
+  },
+  {
+   "finding_id": 472,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "Section 1.4 says expert reports were evaluated and 50 surveyors asked; IFB measured nothing. 785-787, 792, 795, 848-851 and 778 all read root_type untraced now, and the refiled 860-863 too."
+  },
+  {
+   "finding_id": 477,
+   "objection_right": true,
+   "disposition_right": "partly",
+   "repair_present": true,
+   "still_open": true,
+   "reason": "788-791 and 801-803 were refiled correctly as 860-863 and 870-872 with the flag and an insufficient edge. But the same defect stands on 785 (missing wheel guards, in the very sentence whose other three defects 848-850 are flagged) and on 786 and 787 (two items of the same defect list as 860-863); see faults."
+  },
+  {
+   "finding_id": 478,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "'Kanten von beispielsweise 3 cm und Neigungen von bis zu 6 %': the 3 cm is an example, 'bis zu' governs only the slope. 797 now reads '=', and the slope row 869 keeps '<='; both right."
+  },
+  {
+   "finding_id": 479,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "The Trier guide was held (200) and says 6 cm / 0 cm / 3 cm. Candidates 270-273 stage the guide, the Bremen paper and the two theses, and GAP-674 and GAP-675 carry corrections. What the guide says of 3 cm and its real title are still not recorded (separate LOW fault)."
+  },
+  {
+   "finding_id": 480,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "None of V 242, Trescher or the Swiss report had been retrieved, and REF-01128 cites [9] for the 3 cm. GAP-674, 676 and 677 now say so, but by an appended sentence that contradicts the uncorrected one before it (separate LOW fault on GAP-674)."
+  },
+  {
+   "finding_id": 481,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "The queries are English words with german[la]. 403, 404 and 384 now read language EN, and no attested German form is linked to them; right."
+  },
+  {
+   "finding_id": 486,
+   "objection_right": false,
+   "disposition_right": true,
+   "repair_present": "n/a",
+   "still_open": false,
+   "reason": "Survived rightly: for all twenty searches the exact query and the exact stored prior stand in a dry-run command (23:43:32, 23:44:25, 23:49:51) that was issued before the search's results came back; checked one by one against commands.jsonl and the transcript."
+  }
+ ],
+ "faults": [
+  {
+   "table": "source_value_extractions",
+   "row": "785",
+   "severity": "MEDIUM",
+   "what": "Missing wheel guards are judged defective in the same sentence as the slope, width and handrails (848, 849, 850 carry harm_finding 1 and an insufficient edge); this row carries harm_finding 0 and no edge. A reader or query of failures misses it. Finding 477 not fully repaired.",
+   "source_quote": "'Mangelhaft waren das Gefälle (8,5% statt max. 6%), die ausgeführte Breite (1 m statt mind. 1,20m) sowie seitlich fehlende Radabweiser und fehlerhafte Handläufe' (c606ea552e72cbfc-full-text.txt, PDF page 14, S. 13)",
+   "fix": {
+    "action": "retire+replace",
+    "detail": "Same content (parameter 36, claimed_value 'seitlich fehlende Radabweiser', same claim_text, section, setting, links and basis, root_type untraced, figure_role finding), harm_finding 1, with relation insufficient, to_label 'seitlich fehlende Radabweiser', to_kind own_sample, stated named, quote = the claim_text. Carry translation 750 over."
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "786",
+   "severity": "MEDIUM",
+   "what": "One of the six listed defects that kept people from reaching rooms and buildings. The items beside it in the same list (860-863) are flagged as harm; this one is not, only because it is filed under a provision, yet 870 and 872 are provision rows and are flagged. Finding 477 not fully repaired.",
+   "source_quote": "'Mängel im Zusammenhang mit der Zugängigkeit … Dabei spielten folgende Problematiken eine wesentliche Rolle: … ungeplante Stufen und Schwellen am Gebäudeeingang (Neubau)' (c606ea552e72cbfc-full-text.txt, PDF page 10, S. 9)",
+   "fix": {
+    "action": "retire+replace",
+    "detail": "Same content, provision TERM-022, harm_finding 1, with relation insufficient, to_label 'ungeplante Stufen und Schwellen am Gebäudeeingang', to_kind own_sample, stated named, quote 'ungeplante Stufen und Schwellen am Gebäudeeingang (Neubau)'. Same links. Carry translation 751 over."
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "787",
+   "severity": "MEDIUM",
+   "what": "One of the six listed defects that kept people from reaching rooms and buildings. The items beside it in the same list (860-863) are flagged as harm; this one is not, only because it is filed under a provision, yet 870 and 872 are provision rows and are flagged. Finding 477 not fully repaired.",
+   "source_quote": "'Mängel im Zusammenhang mit der Zugängigkeit … Dabei spielten folgende Problematiken eine wesentliche Rolle: … ungeplante Schwellen zu Balkonen und Terrassen (Neu- und Altbau)' (c606ea552e72cbfc-full-text.txt, PDF page 10, S. 9)",
+   "fix": {
+    "action": "retire+replace",
+    "detail": "Same content, provision TERM-022, harm_finding 1, with relation insufficient, to_label 'ungeplante Schwellen zu Balkonen und Terrassen', to_kind own_sample, stated named, quote 'ungeplante Schwellen zu Balkonen und Terrassen (Neu- und Altbau)'. Same links. Carry translation 752 over."
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "796",
+   "severity": "MEDIUM",
+   "what": "The claim text stops at the page break, before the statement itself. The quote and its English end at 'a compromise between the needs of', so what a reader sees says only that 3 cm counts as a compromise; that it is hard to get over with a rollator stands only in the setting cell, partly in German.",
+   "source_quote": "'Denn insbesondere mit dem Rollator sind bereits niedrige Bordsteinkanten von 3 cm Höhe, die bisher als Kompromiss zwischen den Belangen von | [page 7] Rollstuhlnutzern und sehbehinderten Menschen3.gelten, nur schwer zu überwinden [9].' (bd0a50393d7878ac-full-text.txt, PDF pages 6-7)",
+   "fix": {
+    "action": "retire+replace",
+    "detail": "claim_text: 'Denn insbesondere mit dem Rollator sind bereits niedrige Bordsteinkanten von 3 cm Höhe, die bisher als Kompromiss zwischen den Belangen von Rollstuhlnutzern und sehbehinderten Menschen gelten, nur schwer zu überwinden [9].' (footnote mark 3 and its stray full stop left out). Value 3 cm, '=', finding, harm 1, device walker_rollator, links and edge as now. setting: 'kerb at a street crossing, for people who walk with a rollator; the article cites a journal of the self-help federation BAG Selbsthilfe, 1/2006 (REF-01129)'. Translation: 'For with a rollator in particular, even low kerbs 3 cm high, which have so far counted as a compromise between the needs of wheelchair users and people with a visual impairment, are hard to get over [9].' If the writer refuses a quote that crosses the page mark, log it as a failed write and repair by migration."
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "800",
+   "severity": "MEDIUM",
+   "what": "The row quotes only the description of the split crossing, not the authors' recommendation, which is the sentence just before it; nothing in the row shows that it is recommended or why. The link to blind and low-vision people (2111) also stands alone, with no ICF or access-need code, while the walking group has three.",
+   "source_quote": "'Um die Überwindung von Kanten beim Überqueren einer Fahrbahn unnötig zu machen und dennoch die Sicherheitsanforderungen sehgeschädigter Menschen zu berücksichtigen, sollten Überquerungsstellen mit differenzierten Bordhöhen errichtet werden.' (bd0a50393d7878ac-full-text.txt, PDF page 7)",
+   "fix": {
+    "action": "retire+replace",
+    "detail": "claim_text: 'Um die Überwindung von Kanten beim Überqueren einer Fahrbahn unnötig zu machen und dennoch die Sicherheitsanforderungen sehgeschädigter Menschen zu berücksichtigen, sollten Überquerungsstellen mit differenzierten Bordhöhen errichtet werden. Diese weisen im Überquerungsbereich sowohl eine Nullabsenkung für gehbehinderte Menschen als auch einen Hochbord für sehbehinderte Nutzer aufweisen'. claimed_value: 'sollten Überquerungsstellen mit differenzierten Bordhöhen errichtet werden'. Links as now, plus b210, d460, A-NOSIGHT, A-TACTILE, named_in_text, 'sehbehinderte Nutzer'. Translation: 'To make it unnecessary to get over edges when crossing a road, and still take account of the safety needs of people with a visual impairment, crossings with differentiated kerb heights should be built. In the crossing area these have both a part lowered to zero for people with a walking impairment and a raised kerb for users with a visual impairment'."
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "807",
+   "severity": "LOW",
+   "what": "claimed_value is cut off before its verb: 'The walking speed … should in calculating clearance times at crossings with signals' says nothing.",
+   "source_quote": "'… sollte bei der Berechnung von Räumzeiten an signalisierten Überquerungsstellen mindestens auf Hauptrouten älterer Menschen – beispielsweise durch die Ermöglichung der Anforderung einer verlängerten Grün- bzw. Zwischenzeit – stärker berücksichtigt werden.' (bd0a50393d7878ac-full-text.txt, PDF page 8)",
+   "fix": {
+    "action": "set",
+    "detail": "claimed_value = the whole of the present claim_text."
+   }
+  },
+  {
+   "table": "translations",
+   "row": "772",
+   "severity": "LOW",
+   "what": "'Zwischenzeit' is a fixed term of traffic signals, the intergreen time; 'intermediate time' means nothing to an English reader.",
+   "source_quote": "'einer verlängerten Grün- bzw. Zwischenzeit' (bd0a50393d7878ac-full-text.txt, PDF page 8)",
+   "fix": {
+    "action": "retranslate",
+    "detail": "The walking speed, which may be much reduced (figure 5), should be given more weight in calculating clearance times at crossings with signals, at least on the main routes of older people – for example by letting people request a longer green or intergreen time."
+   }
+  },
+  {
+   "table": "translations",
+   "row": "842",
+   "severity": "LOW",
+   "what": "'sich ausrichten' is to line oneself up with the crossing, not 'orient themselves' in general; the point of a direction field is lost.",
+   "source_quote": "'können sich blinde und sehbehinderte Menschen aufgrund fehlender Richtungsfelder nicht ausrichten, um die gegenüberliegende Fahrbahnseite gefahrlos zu erreichen' (bd0a50393d7878ac-full-text.txt, PDF page 7)",
+   "fix": {
+    "action": "retranslate",
+    "detail": "In both cases blind people and people with a visual impairment cannot line themselves up, because direction fields are missing, so as to reach the other side of the road without danger."
+   }
+  },
+  {
+   "table": "extraction_lens_links",
+   "row": "2373-2375 (extraction 863)",
+   "severity": "LOW",
+   "what": "Stiff door controls are credited only to people who use a wheelchair or walk with difficulty. The study's own list of groups names people with limited fine motor control, the group the need A-PRECISION and code d445 are about, and the held force rows of REF-01120 (466, 467, 489, 490) link LMB.",
+   "source_quote": "'Menschen mit (auch mehrfachen oder temporären) Einschränkungen der Mobilität, Kondition, Feinmotorik und Sensorik' (c606ea552e72cbfc-full-text.txt, PDF page 6, S. 5)",
+   "fix": {
+    "action": "relink",
+    "detail": "Add LMB, d440, d445 and A-PRECISION, basis context, basis_text 'Einschränkungen der Mobilität, Kondition, Feinmotorik', basis_reason 'A control that needs force typically stops people with limited hand or arm use'. Keep MOB."
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "792",
+   "severity": "LOW",
+   "what": "The setting says the share is 'as 50 surveyors recalled them' and speaks of dwellings only. The study analysed expert reports anonymously as well as asking 50 surveyors, nobody 'recalled' a share, and it speaks of rooms and parts of dwellings and buildings.",
+   "source_quote": "'Anonym ausgewertet wurden Privat- und Gerichtsgutachten aus den Jahren 2011 und 2012.' (c606ea552e72cbfc-full-text.txt, PDF page 5, S. 4); 'mit der Zugängigkeit zu Räumen, Wohnungs- und Gebäudeteilen' (PDF page 10, S. 9)",
+   "fix": {
+    "action": "set",
+    "detail": "setting: 'private and court expert reports on barrier-free building and conversion, gathered through 50 surveyors and evaluated anonymously; the study does not give their number, and the share says nothing about buildings without a dispute'"
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "851",
+   "severity": "LOW",
+   "what": "Setting and link reason add facts. The door was not 'converted into a barrier-free entrance': the study says none was agreed or achieved. And the couple does not 'receive friends and relatives with physical impairments': the source says only that several people in their circle have impairments, which is why they set store by a level entrance.",
+   "source_quote": "'Da im Verwandten- und Bekanntenkreis bereits mehrere Personen mit körperlichen Einschränkungen leben, wurde besonderer Wert auf einen „breiten, ebenerdigen Zugang“ gelegt.'; 'ein barrierefreier Zugang … wurde nicht geschaffen, war aber auch nicht explizit vereinbart worden' (c606ea552e72cbfc-full-text.txt, PDF page 12, S. 11)",
+   "fix": {
+    "action": "other",
+    "detail": "setting: 'terrace door of a one-family house, replaced to give a wide, level entrance; the study says that no barrier-free entrance was created, though none had been expressly agreed, and the door was replaced again'. basis_reason of links 2327-2330: 'The house was altered so that a couple could stay in it for the long term, and they wanted a level entrance because several people around them have physical impairments'."
+   }
+  },
+  {
+   "table": "term_aliases",
+   "row": "6",
+   "severity": "LOW",
+   "what": "'Gefälle' is typed SYNONYM of ramp gradient (TERM-001) and noted 'downhill'. It means slope of any surface; the same word is BROADER under path slope (TERM-199), and the critic had 'Längsneigung' retyped for the same reason.",
+   "source_quote": "'Mangelhaft waren das Gefälle (8,5% statt max. 6%)' (c606ea552e72cbfc-full-text.txt, PDF page 14, S. 13)",
+   "fix": {
+    "action": "set",
+    "detail": "alias_type BROADER; reason: the word names the slope of any surface, not of a ramp only."
+   }
+  },
+  {
+   "table": "search_executions",
+   "row": "403, 404",
+   "severity": "MEDIUM",
+   "what": "403's note says two of its records bear on buildings and are staged; 404 names two and 'No review'. The title lists the session printed hold more that bear on the topic and were not staged, among them a wheelchair user's own account, while GAP-675 says that the leads to disabled people's own words are the few it lists.",
+   "source_quote": "PubMed titles printed by the session at 2026-12-23T23:49:58 (transcripts/harness_b8a48410/main.jsonl; ids in fa4996dca54af0c4.json and e9f3980ceae0c638.json): 1837378 'Uber vier Jahrzehnte im Rollstuhl--Denkansätze aus Erfahrungen im Alltag und im Beruf' (1991); 6454313 'Bauliche Barrieren für Behinderte' (1980)",
+   "fix": {
+    "action": "add",
+    "detail": "search_candidates: PMID 1837378 under exec 403 (Rehabilitation (Stuttg) 1991; title suggests a wheelchair user's own account; not read) and PMID 6454313 under exec 404 (Soz Praventivmed 1980; not read), PENDING-VERIFICATION, UNVERIFIED. Append to GAP-675: 'A further lead by its title: PMID 1837378 (1991), forty years in a wheelchair, reflections from daily life and work; not read.'"
+   }
+  },
+  {
+   "table": "search_executions",
+   "row": "393",
+   "severity": "LOW",
+   "what": "The note names a Strathclyde thesis on stair gait of 84 older adults with and without a handrail, the nearest measured evidence the topic's searches returned, and no candidate row was written.",
+   "source_quote": "Web result: 'Hood (University of Strathclyde, 2012, englischsprachig): … 84 älteren Erwachsenen … mit Kraftmessplatten … mit und ohne Handlauf'; URL https://stax.strath.ac.uk/concern/theses/4j03d025k",
+   "fix": {
+    "action": "add",
+    "detail": "search_candidates under exec 393: title 'A biomechanical analysis of stair ascent and descent in older adults' (to be checked on the document), locator https://stax.strath.ac.uk/concern/theses/4j03d025k, PENDING-VERIFICATION, UNVERIFIED, note 'In English; 84 older adults, force plates, with and without a handrail, by the search page. Not read.'"
+   }
+  },
+  {
+   "table": "search_executions",
+   "row": "395",
+   "severity": "LOW",
+   "what": "harm_finding is 0, though the news report the note names is a failure: a new library whose door is an insurmountable obstacle for people in electric wheelchairs.",
+   "source_quote": "Web result of the search: 'dass eine Drehflügeltür für Menschen im Elektrorollstuhl ein unüberwindbares Hindernis sei' (https://www.vienna.at/brandschutztuer-als-hindernis/6515746)",
+   "fix": {
+    "action": "set",
+    "detail": "harm_finding 1 (amend-search --set-harm-finding)."
+   }
+  },
+  {
+   "table": "search_candidates",
+   "row": "270",
+   "severity": "LOW",
+   "what": "The title is made up; the document's own title, authors and date are not given. The note leaves out what the guide says of 3 cm for both groups, which bears on row 796 and GAP-674: rollator and wheelchair users can only just get over it.",
+   "source_quote": "'LEITFADEN FÜR DIE BARRIEREFREIE GESTALTUNG VON VERKEHRSFLÄCHEN, LANDESBETRIEB MOBILITÄT TRIER, Benedikt Bauch, Marc Kuhn, Juli 2020'; 'Dieser Bord kann von Rollstuhl- und Rollatornutzer gerade noch überwunden werden und ist gleichzeitig von Blinden und Sehbeeinträchtigten Menschen gerade noch zu ertasten.' (c08eb5d4b3504d71.pdf, page 1)",
+   "fix": {
+    "action": "set",
+    "detail": "title: 'Leitfaden für die barrierefreie Gestaltung von Verkehrsflächen (Landesbetrieb Mobilität Trier; Bauch, Kuhn; Juli 2020)'. Append to notes: 'Of 3 cm it says that wheelchair and rollator users can only just get over it and that blind people and people with a visual impairment can only just feel it; it allows it where there is no room for a split crossing.'"
+   }
+  },
+  {
+   "table": "gaps",
+   "row": "GAP-674",
+   "severity": "LOW",
+   "what": "The text still asserts that 'the German tests behind the figure are in … V 242 … with test persons', and an appended correction says this is unread and that REF-01128 cites another work. A reader meets the false sentence first. The Trier guide's statement on 3 cm is missing too.",
+   "source_quote": "'… nur schwer zu überwinden [9]' (bd0a50393d7878ac-full-text.txt, PDF page 7); [9] is the magazine Selbsthilfe 1/2006 (PDF page 19)",
+   "fix": {
+    "action": "set",
+    "detail": "description: 'Kerb height at crossings: 3 cm is hard to get over with a rollator, passable for many wheelchair users and only just found with a long cane (REF-01128, which measured nothing itself; for the rollator it cites the self-help magazine Selbsthilfe 1/2006). A road authority guide from Trier (candidate 270, held, names no source) says that wheelchair and rollator users can only just get over 3 cm and blind people only just feel it, that 6 cm is good to feel but nearly insurmountable for wheelchair users, and that 0 cm is ideal for people with a walking impairment. Two works may hold measurements and are unread: BASt report V 242 (candidate 259; that it holds tests is known from search pages only) and Manuel Beyen's diploma thesis at Wuppertal (candidate 260; its two-page summary says that nine kerb shapes were tested, with force and cane feedback measured). A paper on kerb height by the Bremen state commissioner for disabled people (candidate 271) was refused by its host. Until one is read, no height has a measurement behind it here.'"
+   }
+  }
+ ],
+ "missing_rows": [
+  {
+   "ref_id": "REF-01128",
+   "page": "PDF page 10, S. 10",
+   "quote": "Wenn wir unter einer starken Sehbehinderung leiden, dann werden wir (niedrige) Hindernisse oder Höhenunterschiede schlecht erkennen können, wenn sie nicht kontrastreich markiert sind. Dadurch ergibt sich eine besondere Gefahr, zu stolpern und zu stürzen.",
+   "parameter_or_term": "parameter 8 LRV contrast",
+   "value": "qualitative finding, harm_finding 1, 'wenn sie nicht kontrastreich markiert sind', with an insufficient edge",
+   "groups": "BLIND, b210, A-NOSIGHT; named_in_text 'starken Sehbehinderung'",
+   "translation": "If we have a severe visual impairment, we will be poorly able to make out (low) obstacles or level differences when they are not marked with strong contrast. This brings a particular danger of tripping and falling."
+  },
+  {
+   "ref_id": "REF-01128",
+   "page": "PDF page 11, S. 11",
+   "quote": "Bei manchen Sehbehinderungen besteht auch eine starke Einschränkung des Gesichtsfelds, so dass nur ein geringer Teil der Informationen zugleich aufgenommen werden kann. Das ist z. B. beim Überqueren einer Straße relevant. Auch hier kann eine Überquerungshilfe die Sicherheit erhöhen",
+   "parameter_or_term": "provision TERM-197 refuge island",
+   "value": "qualitative claim, 'kann eine Überquerungshilfe die Sicherheit erhöhen'",
+   "groups": "BLIND, b210, A-NOSIGHT, A-LOWLOAD; named_in_text 'manchen Sehbehinderungen' (808 credits the island to people with mobility needs only)",
+   "translation": "With some visual impairments there is also a severe restriction of the visual field, so that only a small part of the information can be taken in at once. This matters, for example, when crossing a street. Here too a crossing aid can increase safety"
+  },
+  {
+   "ref_id": "REF-01128",
+   "page": "PDF page 7, S. 7, footnote 3",
+   "quote": "die 3 cm sind gerade noch ertastbar und für viele Rollstuhlnutzer noch überfahrbar.",
+   "parameter_or_term": "parameter 49 kerb or raised edge height",
+   "value": "3 cm, '=', finding, harm 0",
+   "groups": "MOB, d465, A-REACH; named_in_text 'viele Rollstuhlnutzer' (799 holds the sentence for blind people only)",
+   "translation": "the 3 cm can only just be felt, and many wheelchair users can still roll over them."
+  },
+  {
+   "ref_id": "REF-01128",
+   "page": "PDF page 8, S. 8",
+   "quote": "Aufgrund der geringen Körperhöhe (Sitzposition) besteht für Rollstuhlnutzer zudem die Gefahr, zwischen abgestellten Fahrzeugen von herannahenden Kraftfahrern nicht rechtzeitig wahrgenommen zu werden (ähnlich wie bei Kindern). Die in den Richtlinien für die Anlage von Stadtstraßen [13] enthaltenen Sichtweiten sollten konsequent an allen Überquerungsstellen vorgehalten werden.",
+   "parameter_or_term": "no held term; a new provision, sight lines kept clear at a crossing",
+   "value": "qualitative claim",
+   "groups": "MOB, d465; named_in_text 'Rollstuhlnutzer'",
+   "translation": "Because of their low height (seated position) wheelchair users also run the risk of not being noticed in time by approaching drivers between parked vehicles (much as children do). The sight distances in the guidelines for the design of urban streets [13] should be kept consistently at all crossings."
+  },
+  {
+   "ref_id": "REF-01128",
+   "page": "PDF page 10, S. 10",
+   "quote": "akustische und taktile Freigabe- und Orientierungssignale an Lichtsignalanlagen",
+   "parameter_or_term": "no held term; a new provision, audible and tactile signals at traffic lights (named as one possible support)",
+   "value": "qualitative claim",
+   "groups": "BLIND, b210, d460, A-NOSIGHT, A-TACTILE; context 'Wenn wir erblinden sollten'",
+   "translation": "audible and tactile release and orientation signals at traffic lights"
+  },
+  {
+   "ref_id": "REF-01128",
+   "page": "PDF page 18, S. 18",
+   "quote": "gefordert sind beispielsweise kontrastierende Sicherheitstrennstreifen zwischen Geh- und Fahrwegen und zwischen niveaugleichen Geh- und Radwegen.",
+   "parameter_or_term": "parameter 8 LRV contrast (or a new provision, contrasting separating strip)",
+   "value": "qualitative claim, 'kontrastierende Sicherheitstrennstreifen'",
+   "groups": "BLIND, b210, A-NOSIGHT; context, 'optisch kontrastierende Elemente' / contrast is what the article says people with low vision need",
+   "translation": "what is called for is, for example, contrasting safety strips between footways and carriageways and between footways and cycle paths at the same level."
+  },
+  {
+   "ref_id": "REF-01127",
+   "page": "PDF page 10, S. 9",
+   "quote": "barrierefrei zugängig geplante Wohnungen, die technisch / konstruktiv nicht realisierbar sind (Modernisierung)",
+   "parameter_or_term": "provision TERM-068 accessible housing",
+   "value": "qualitative finding, harm_finding 1; the one item of the six-item defect list with no row",
+   "groups": "MOB, d465, d450, A-REACH; context as 786",
+   "translation": "dwellings planned with barrier-free access that cannot be built for technical or structural reasons (modernisation)"
+  },
+  {
+   "ref_id": "REF-01127",
+   "page": "PDF page 12, S. 11",
+   "quote": "eingebaut wurde eine neue Standard-Terrassentür mit einer lichten Durchgangsbreite von 1,50m",
+   "parameter_or_term": "parameter 9 door width",
+   "value": "1.50 m, '=', finding, harm 0 (as built; the width met the agreement, the threshold of 6 cm in row 851 did not let the entrance be used)",
+   "groups": "MOB, d465, A-REACH; context 'breiten, ebenerdigen Zugang'",
+   "translation": "a new standard terrace door with a clear passage width of 1.50 m was fitted"
+  }
+ ],
+ "doubts": [
+  "REF-01127 contradicts itself on the years of the expert reports: 'aus den Jahren 2011 und 2012' (S. 4) against 'der letzten drei Jahre' (S. 9). The settings of 786, 787, 860-863 give 2011 and 2012; right by S. 4, but the list itself stands under the other phrase.",
+  "786, 787, 792, 793, 860-863 rest on 'Gehbehinderte und Rollstuhlbenutzer', taken out of a list on S. 5 that names all groups (blind, deaf, older, small people too). For steps, ramps and doors that is a fair judgment. For 793 (sales words such as 'barrierearm' promise nothing) the statement serves every group on that list, so MOB alone is narrow.",
+  "795: the flat tray with a low edge is a failure of the plan, but the study says it allows 'eine nachhaltige, wenn auch nicht vollständig barrierefreie Nutzung'. I left harm 0 as it is.",
+  "797 and 869 are the wheelchair half of the sentence; that rollator users have 'größere Schwierigkeiten' with both stands only in the setting. A d450 link or a harm row for rollator users on the 6 percent slope would carry it; for the kerb, 796 does.",
+  "783 and 849: ramp width under corridor width follows existing practice in several other sources. GAP-709 justifies it by saying that REF-01040's ramp widths stand there too; no row of REF-01040 under parameter 4 exists. DIN 18040-2 itself gives 120 cm ramp width, 85 to 90 cm handrail height and 10 cm wheel guards on the page read, none held for REF-01040, so 783 and 784 rightly have a root but no echo.",
+  "870 and 872: the edge labels ('die Grenze zwischen Fahrbahn und Gehweg'; 'fehlender Richtungsfelder') name the missing thing, not the thing found insufficient (the crossing lowered to zero). Harmless while nothing reads them.",
+  "Finding 479's critic text also named the DGUV ramp page (fetched, 200); it has no candidate row. It is a page of minimum dimensions with a link to a leaflet.",
+  "Search 392 also returned a Swiss report on rollators in public transport with a practice test and an interview from the Bremen commissioner's site; neither is staged.",
+  "389 carries harm_finding 1 for a report on building damage from badly sealed level thresholds; that is damage to buildings, not harm to people.",
+  "Lead 117 says REF-01128 cites RASt for 'sight distances and crossings'; it cites it for sight distances at crossings and protected left turns.",
+  "Candidate 265 (157 pages) could not be checked: its PDF is not in the folder. The records behind the web searches are checked from the transcript, not from the logged payloads, because WebSearch output is not in the manifest."
+ ]
+}

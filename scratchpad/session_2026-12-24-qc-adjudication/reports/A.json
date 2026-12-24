@@ -1,0 +1,302 @@
+{
+ "checked_in_full": [
+  "Extractions 459-535 of REF-01120: all live rows, against the German text and, for figures from drawings, the page pictures of PDF pages 5, 10, 12, 20 and 22 (pages 8, 13 and 17 also looked at)",
+  "Extractions 940, 941, 942, 943, 973 and 661",
+  "GAP-681 and GAP-715, CON-0003, relations 113 and 114, term forms 49, 2420, 2541, adjudications 230, 356, 408",
+  "Every live claim_text of these rows compared by program with the text: all contiguous, except the five drawing rows (473, 481, 482, 492, 529), read from the pictures"
+ ],
+ "sampled": [
+  "Extractions 646-660 and 662-667: read against the text already open, to judge finding 440; no fault found in them, but not a full check of locators and links"
+ ],
+ "not_reached": [
+  "Full reading of REF-01119 and REF-01121 for their tiers (finding 456): only the stored basis and the foreword were looked at"
+ ],
+ "findings_adjudicated": [
+  {
+   "finding_id": 440,
+   "objection_right": true,
+   "disposition_right": "partly",
+   "repair_present": "partly",
+   "still_open": true,
+   "reason": "The rule keeps 'Wendemöglichkeit' apart from 'Bewegungsfläche', so the objection holds, and the transfer, door and passing rows were moved to movement space (646-667). The repair is incomplete: 463, 535 and 550 still give 1.20 m as a turning circle, and alias 49 still makes Bewegungsfläche a synonym of it. 462, 513, 557 and 559 may stay: turning is stated or drawn."
+  },
+  {
+   "finding_id": 442,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "'ist zu prüfen, ob bei Wandstärken größer als 0,26 m …' caps nothing. 527 is retired; 661 is a framework row with no comparator and a setting that says trigger, not limit. Its links still leave out walking-aid and wheelchair users (LOW fault above)."
+  },
+  {
+   "finding_id": 494,
+   "objection_right": true,
+   "disposition_right": false,
+   "repair_present": false,
+   "still_open": true,
+   "reason": "It is a ramp. The subject is 'Schrägrampen', which join levels, stand in for stairs and have landings and wheel guards; the Hinweis excludes only the DIN 18040-1 4.3.8 structure. The two readings are not equal, so 940, 941, 942 and 973 belong under parameters 3 and 12, with 943 re-hung and GAP-715 closed."
+  },
+  {
+   "finding_id": 495,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "The sentence across the page break had no row. 973 now holds it, scan 181 records the reading, and quote and translation are right. Only its parameter is wrong, which is finding 494."
+  },
+  {
+   "finding_id": 515,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "Form 2541 now stands under path slope; adjudication 408 re-judges observation 359 to TERM-199, so 356 is only the older record; parameters 5, 9, 48 and 63 no longer carry a direction source. Small rest: the note on 2541 says the type became BROADER, but the cell reads SYNONYM. Form 2420 and adjudication 230 (REF-01120) rightly stay on ramp gradient."
+  },
+  {
+   "finding_id": 456,
+   "objection_right": false,
+   "disposition_right": true,
+   "repair_present": "n/a",
+   "still_open": false,
+   "reason": "The critic's attack failed, and rightly for ASR V3a.2: its preamble gives a presumption of conformity and lets the employer choose another solution, so T5 national_fw fits. For the other two only the stored basis was checked: schAUT's foreword supports Co-1, and the DSB guide is an organisation's guide restating norms, T2 by the ruling of 2026-12-07."
+  }
+ ],
+ "faults": [
+  {
+   "table": "source_value_extractions",
+   "row": "940",
+   "severity": "HIGH",
+   "what": "The 6 % limit is filed under path slope (66), whose definition excludes a path 'built as a ramp'. The subject of the sentence is Schrägrampen, and the row's own translation reads 'Sloped ramps'. The rule uses them to join levels, as the alternative to stairs, with landings and wheel guards. That meets 'Slope of an accessible ramp' (TERM-001). The Hinweis only sets apart the ramp built to DIN 18040-1 4.3.8; it does not say a Schrägrampe is no ramp.",
+   "source_quote": "'Schrägrampen (geneigte Verkehrswege nach ASR A1.8 Punkt 3.23) … dürfen eine Längsneigung von 6 % nicht überschreiten' (retrieval-log/session_2026-12-23-research-run-1-deu/efd0b35345a96a8b-full-text.txt, PDF p. 13, A1.8 (3)); 'an Treppen alternative Maßnahmen zu treffen, z. B. Schrägrampen' (p. 16, (19)); 'Schrägrampen zum Ausgleich von Höhenunterschieden sind gemäß Absatz 3 Anhang A1.8 … zu gestalten' (p. 21-22, A4.2 (5); same in A4.3 (4), p. 25); 'an Schrägrampen, einschließlich deren Podesten' (p. 14, (5)); Hinweis: 'Eine Rampe gemäß DIN 18040-1 Nr. 4.3.8 ist eine spezielle bauliche Anlage, die nicht in dieser ASR behandelt wird.' (p. 14)",
+   "fix": {
+    "action": "retire+replace",
+    "detail": "New row: parameter_id 3 (ramp gradient), value 6, unit %, comparator <=, claim_type numerical, figure_role claim, relation none, clause_id 106 (Anhang A1.8 (3), S. 13), claim_text unchanged, extraction_status verified (full reading scan 162 covers parameter 3). setting: 'sloped ramp (Schrägrampe) in a workplace, which the rule defines as an inclined traffic route and uses to join levels, as an alternative to stairs; a note says a ramp under DIN 18040-1 4.3.8 is a separate structure this rule does not treat'. links, all named_in_text: MOB, d465, A-REACH, A-EFFORT with basis_text 'Rollator oder einem Rollstuhl' (as the row now has). Translation of 940 carried over unchanged."
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "941",
+   "severity": "HIGH",
+   "what": "Same misfiling: the 3 % that triggers landings is a slope of the Schrägrampe of the sentence before, not of a path 'not built as a ramp'.",
+   "source_quote": "Bei einer Längsneigung von mehr als 3 % sind ab 10 m Länge Podeste mit einer nutzbaren Länge von mindestens 1,50 m vorzusehen. (retrieval-log/session_2026-12-23-research-run-1-deu/efd0b35345a96a8b-full-text.txt, PDF p. 13, A1.8 (3))",
+   "fix": {
+    "action": "retire+replace",
+    "detail": "New row: parameter_id 3, value 3, unit %, no comparator, figure_role condition, clause_id 106, claim_text unchanged. setting: 'slope of a sloped ramp (Schrägrampe) in a workplace above which landings are required; a condition, not a limit'. links, all named_in_text: MOB, d465, A-REACH, A-EFFORT with basis_text 'Rollator oder einem Rollstuhl' (as the row now has). EN: 'With a longitudinal slope of more than 3%, landings with a usable length of at least 1.50 m are to be provided from a length of 10 m.'. Retire 942 and 943 (whose edges 113 and 114 point here) before 941."
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "942",
+   "severity": "HIGH",
+   "what": "Same misfiling: 10 m is the length of a Schrägrampe from which landings are due. It belongs under ramp run length (12, 'length of a single ramp flight between landings'), beside the 6 m of DIN 18040-1 (row 242), from which it differs and which it should be read against. Connection CON-0003 already targets parameters 3, 12 and 35.",
+   "source_quote": "Bei einer Längsneigung von mehr als 3 % sind ab 10 m Länge Podeste mit einer nutzbaren Länge von mindestens 1,50 m vorzusehen. (retrieval-log/session_2026-12-23-research-run-1-deu/efd0b35345a96a8b-full-text.txt, PDF p. 13, A1.8 (3))",
+   "fix": {
+    "action": "retire+replace",
+    "detail": "New row: parameter_id 12, value 10, unit m, comparator <=, figure_role claim, clause_id 106, claim_text unchanged, relation condition_on -> the new 3 % row (stated named, quote = claim_text). setting: 'length of a sloped ramp (Schrägrampe) in a workplace from which landings are required, where the slope is more than 3 %; the rule does not treat ramps under DIN 18040-1 4.3.8'. links, all named_in_text: MOB, d465, A-REACH, A-EFFORT with basis_text 'Rollator oder einem Rollstuhl' (as the row now has). EN: 'With a longitudinal slope of more than 3%, landings with a usable length of at least 1.50 m are to be provided from a length of 10 m.'"
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "943",
+   "severity": "MEDIUM",
+   "what": "Figure, parameter (35) and comparator are right. Its condition edge (114) points at 941, which must be retired, and its setting calls the ramp only a sloped traffic route.",
+   "source_quote": "Bei einer Längsneigung von mehr als 3 % sind ab 10 m Länge Podeste mit einer nutzbaren Länge von mindestens 1,50 m vorzusehen. (retrieval-log/session_2026-12-23-research-run-1-deu/efd0b35345a96a8b-full-text.txt, PDF p. 13)",
+   "fix": {
+    "action": "retire+replace",
+    "detail": "Same row again under parameter 35 (1.50 m, >=, claim, clause 106), relation condition_on -> the new 3 % row under parameter 3. setting: 'landing on a sloped ramp (Schrägrampe) of 10 m or more in a workplace, where the slope is more than 3 %'. links, all named_in_text: MOB, d465, A-REACH, A-EFFORT with basis_text 'Rollator oder einem Rollstuhl' (as the row now has). EN: 'With a longitudinal slope of more than 3%, landings with a usable length of at least 1.50 m are to be provided from a length of 10 m.'"
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "973",
+   "severity": "HIGH",
+   "what": "Same misfiling: the measures for more than 6 % are said of the Schrägrampe. The words and the translation are otherwise right.",
+   "source_quote": "'Bei mehr als 6 % Neigung ist die Nutzbarkeit des Verkehrsweges durch geeignete Maßnahmen herzustellen. Geeignet sind z. B. ein Hublift oder ein Elektrorollstuhl, ggf. eine assistierende Person.' (retrieval-log/session_2026-12-23-research-run-1-deu/efd0b35345a96a8b-full-text.txt, PDF p. 13-14)",
+   "fix": {
+    "action": "retire+replace",
+    "detail": "New row: parameter_id 3, claim_type qualitative, claimed_value, claim_text, clause_id 107, links and translation as in 973. setting: 'sloped ramp (Schrägrampe) in a workplace steeper than 6 %, whose use must be made possible by suitable measures; examples'"
+   }
+  },
+  {
+   "table": "gaps",
+   "row": "GAP-715",
+   "severity": "MEDIUM",
+   "what": "The gap calls the two readings 'equally documented'. They are not: five passages of the rule treat the Schrägrampe as a ramp between levels, and the Hinweis excludes only the DIN 18040-1 structure.",
+   "source_quote": "see rows 940 to 942",
+   "fix": {
+    "action": "other",
+    "detail": "Close when 940-943 and 973 are refiled. resolution: 'Judged a ramp: the rule's Schrägrampe joins levels, stands in for stairs, and has landings and wheel guards (A1.8 (3), (5), (19); A4.2 (5); A4.3 (4)). The Hinweis excludes only the DIN 18040-1 4.3.8 ramp, which the settings now say. Refiled under ramp gradient (3) and ramp run length (12).' Add to GAP-681 (closed) that its premise was wrong."
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "463",
+   "severity": "MEDIUM",
+   "what": "1.20 m is filed as a turning circle ('Space for wheelchair 360° rotation'). Nobody turns in 1.20 m here: Abb. 2 draws the turning circle at ≥150, made of ≥30 under the furniture and ≥120 in front. 1.20 m is the free strip in front of the furniture. Left out when the critic's finding 440 was repaired, although the like row 485 (1.50 x 1.20 m at door controls) was moved.",
+   "source_quote": "'bei Unterfahrbarkeit mindestens 1,50 m x 1,20 m (siehe Abbildung 2)' (PDF p. 5, A1.2 (6)); Abb. 2, efd0b35345a96a8b.p0004.png: circle with arrows, ≥150 across = ≥30 + ≥120",
+   "fix": {
+    "action": "retire+replace",
+    "detail": "(a) New row: parameter_id 48 (movement space), 1.20 m, >=, claim, clause_id 47, same claim_text, translation, setting and links (MOB, d465, A-REACH, named_in_text 'einen Rollstuhl benutzen'). (b) New row: parameter_id 5 (turning circle), 150 cm, >=, claim, locator Anhang A1.2, Abb. 2 (PDF page 5, dimensioned drawing; render p0004.png), claim_text 'Abb. 2: Überlagerung von Stell- und Bewegungsflächen bei Unterfahrbarkeit von Ausrüstungs- und Ausstattungselementen (Maße in cm): ≥150', setting 'turning circle drawn at a workplace whose furniture can be rolled under; at least 30 cm of it lie under the furniture and at least 120 cm in front', same links, EN 'Fig. 2: Overlap of furniture and movement spaces where equipment and furnishings can be rolled under (dimensions in cm): ≥150'"
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "535",
+   "severity": "MEDIUM",
+   "what": "Same fault as 463, for break rooms. (Row 550, canteens, has the same shape; it is in the other reader's share.)",
+   "source_quote": "'bei Unterfahrbarkeit mindestens 1,50 m x 1,20 m betragen (siehe Abbildung 2)' (PDF p. 22, A4.2 (8)); Abb. 2, efd0b35345a96a8b.p0021.png: circle ≥150 = ≥30 + ≥120",
+   "fix": {
+    "action": "retire+replace",
+    "detail": "(a) New row: parameter_id 48, 1.20 m, >=, claim, clause_id 171, same claim_text, setting, translation and links. (b) New row: parameter_id 5, 150 cm, >=, claim, locator Anhang A4.2, Abb. 2 (PDF page 22, dimensioned drawing; render p0021.png), claim_text 'Abb. 2: Überlagerung von Stell- und Bewegungsflächen bei Unterfahrbarkeit von Ausstattungselementen (Maße in cm): ≥150', setting 'break rooms: turning circle drawn where furniture can be rolled under; at least 30 cm of it lie under the furniture and at least 120 cm in front', links MOB, d465, A-REACH named_in_text 'einen Rollstuhl benutzen', EN 'Fig. 2: Overlap of furniture and movement spaces where furnishings can be rolled under (dimensions in cm): ≥150'"
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "474",
+   "severity": "MEDIUM",
+   "what": "The quote stops before the people and the purpose. Cut there, the English reads as a drawback of fine gratings ('also make it harder to see through'), when the text says it helps people who are held back by looking down. The words the links rest on ('beim Blick in die Tiefe') are not in the quote.",
+   "source_quote": "'… erschweren auch den Durchblick für die Beschäftigten, die beim Blick in die Tiefe durch offenere Strukturen von Gitterrosten gehemmt sind, diese zu benutzen.' (PDF p. 7, A1.5 (4), Hinweis)",
+   "fix": {
+    "action": "retire+replace",
+    "detail": "Same row (parameter 39, 10 mm, <=, clause 65, same setting and links) with claim_text 'Gitterroste, deren Maschen in einer Richtung die lichte Weite von 10 mm nicht überschreiten oder aus schräggestellten Lamellen bestehen, erschweren auch den Durchblick für die Beschäftigten, die beim Blick in die Tiefe durch offenere Strukturen von Gitterrosten gehemmt sind, diese zu benutzen.' EN: 'Gratings whose openings do not exceed a clear width of 10 mm in one direction, or that consist of slanted slats, also make it harder to see through them, for employees whom looking down through more open gratings inhibits from using them.'"
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "522",
+   "severity": "LOW",
+   "what": "The setting drops that the rule gives this height as one possible way to meet the requirement ('z. B.'), while comparable example rows (476, 477, 495-497) say so.",
+   "source_quote": "'Dies kann z. B. durch nachfolgend aufgeführte Maßnahmen erreicht werden.' (PDF p. 18, A2.2 (3))",
+   "fix": {
+    "action": "set",
+    "detail": "setting: 'controls of manual fire call points, wall-mounted or on call columns; given as an example of how to make them reachable'"
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "523",
+   "severity": "LOW",
+   "what": "Same: the height is one of three examples joined by 'oder'.",
+   "source_quote": "'Dies kann z. B. erreicht werden, wenn: … in einer Griffhöhe von 0,80 m bis 1,05 m möglich ist oder' (PDF p. 18-19, A2.2 (4))",
+   "fix": {
+    "action": "set",
+    "detail": "setting: 'fire extinguishing equipment, height at which it is gripped; given as an example of how to take account of employees with disabilities'"
+   }
+  },
+  {
+   "table": "extraction_lens_links",
+   "row": "extraction 520",
+   "severity": "MEDIUM",
+   "what": "The clause's only example is a person with one paralysed arm, for whom the rail must be on both sides. The row credits only MOB; people with upper-limb disabilities (LMB) are left out.",
+   "source_quote": "'Für Beschäftigte, deren motorische Einschränkungen es erfordern (z. B einseitige Armlähmung), müssen Treppen beidseitig Handläufe haben' (PDF p. 16, A1.8 (24))",
+   "fix": {
+    "action": "relink",
+    "detail": "Add to extraction 520: LMB and d445, basis named_in_text, basis_text 'einseitige Armlähmung'. Keep the present links."
+   }
+  },
+  {
+   "table": "extraction_lens_links",
+   "row": "extraction 661",
+   "severity": "LOW",
+   "what": "The check concerns people who use a walking aid or wheelchair and in addition have restricted hand or arm movement ('zusätzlichen'). Only LMB is linked; MOB is left out. (Row 530, a clause of the same shape, links both.)",
+   "source_quote": "'… Personen mit Behinderung, die eine Gehhilfe oder einen Rollstuhl benutzen … Bei einer zusätzlichen Einschränkung der Hand-/Arm-Motorik ist zu prüfen, ob bei Wandstärken größer als 0,26 m …' (PDF p. 19, A2.3 (3))",
+   "fix": {
+    "action": "relink",
+    "detail": "Add to extraction 661: MOB and d450, named_in_text, 'Gehhilfe'; d465, named_in_text, 'einen Rollstuhl benutzen'."
+   }
+  },
+  {
+   "table": "extraction_lens_links",
+   "row": "969, 976, 983 (extractions 495, 496, 497)",
+   "severity": "LOW",
+   "what": "A-SIZE (fit the range of bodies) is warranted by the word 'Sehbehinderung', and the need of people with low vision (A-NOSIGHT, which absorbs low vision) is missing.",
+   "source_quote": "'dass sie für Beschäftigte mit Sehbehinderung, Beschäftigte die einen Rollstuhl benutzen und für kleinwüchsige Beschäftigte aus deren Augenhöhe erkennbar sind' (PDF p. 12, A1.7 (16))",
+   "fix": {
+    "action": "relink",
+    "detail": "On 495, 496 and 497: retire the A-SIZE link; add A-SIZE named_in_text 'kleinwüchsige Beschäftigte' and A-NOSIGHT named_in_text 'Sehbehinderung'."
+   }
+  },
+  {
+   "table": "extraction_lens_links",
+   "row": "890, 895, 973, 980, 987 (extractions 476, 477, 495, 496, 497)",
+   "severity": "LOW",
+   "what": "d445 'Hand and arm use' is linked to a marking on glass because people of short stature are named. The clause is about seeing the marking from their eye height; no hand or arm is used.",
+   "source_quote": "'aus ihrer Augenhöhe erkennbar sein' (PDF p. 9, A1.6 (10)); 'aus deren Augenhöhe erkennbar' (p. 12, A1.7 (16))",
+   "fix": {
+    "action": "relink",
+    "detail": "Retire the five d445 links. On 476 and 477 add b210 named_in_text 'aus ihrer Augenhöhe erkennbar'. 495-497 already have b210."
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "506",
+   "severity": "LOW",
+   "what": "Follows from the ruling on 940: the setting calls the Schrägrampe only a sloped traffic route. Value and parameter are right.",
+   "source_quote": "'an Schrägrampen, einschließlich deren Podesten' (PDF p. 14, A1.8 (5))",
+   "fix": {
+    "action": "set",
+    "detail": "setting: 'side of a sloped ramp (Schrägrampe) and its landings, as one way to stop rolling off, tipping or falling'"
+   }
+  },
+  {
+   "table": "term_aliases",
+   "row": "49",
+   "severity": "LOW",
+   "what": "'Bewegungsfläche' still stands as a SYNONYM of turning circle (TERM-003), beside forms 2514 and 2545 that give it to movement space (TERM-168). That alias is what misfiled the rows of finding 440; the repair only took back its attestation.",
+   "source_quote": "'ist eine Wendemöglichkeit (mindestens 1,50 m x 1,50 m) einzurichten' (p. 15, A1.8 (11)) against 'Bewegungsfläche von 1,30 m Länge x 1,00 m Breite' in a revolving door (p. 10, A1.7 (6))",
+   "fix": {
+    "action": "set",
+    "detail": "alias_type: 'BROADER' on form 49 (or retire it when a verb exists)"
+   }
+  }
+ ],
+ "missing_rows": [
+  {
+   "ref_id": "REF-01120",
+   "page": "PDF p. 14 (A1.8 (10)) with p. 19 (A2.3 (2))",
+   "quote": "Die Mindestbreite von Verkehrswegen ergibt sich für Beschäftigte, die eine Gehhilfe oder einen Rollstuhl benutzen, aus den Breiten von Fluchtwegen nach Anhang A2.3 … Abs. 2.",
+   "parameter_or_term": "corridor width (4)",
+   "value": ">= 1.00 m, set by reference (the figure stands in row 524, which names only escape routes); so either a row, or in 524's setting 'also the least width of every traffic route, by A1.8 (10)'",
+   "groups": "MOB, d450 ('Gehhilfe'), d465 ('einen Rollstuhl benutzen'), A-REACH",
+   "translation": "For employees who use a walking aid or a wheelchair, the minimum width of traffic routes follows from the widths of escape routes in Annex A2.3 …, para. 2."
+  },
+  {
+   "ref_id": "REF-01120",
+   "page": "PDF p. 22, A4.2 (8)",
+   "quote": "muss die Bewegungsfläche bei Nichtunterfahrbarkeit von Ausstattungselementen mindestens 1,50 m x 1,50 m und bei Unterfahrbarkeit mindestens 1,50 m x 1,20 m betragen (siehe Abbildung 2).",
+   "parameter_or_term": "as row 462 (turning circle, 5), for break rooms where furniture cannot be rolled under",
+   "value": ">= 1.50 m",
+   "groups": "MOB, d465, A-REACH ('einen Rollstuhl benutzen')",
+   "translation": "the movement space must be at least 1.50 m x 1.50 m where furnishings cannot be rolled under, and at least 1.50 m x 1.20 m where they can (see Figure 2)."
+  },
+  {
+   "ref_id": "REF-01120",
+   "page": "PDF p. 20, A2.3 Abb. 1 (p0019.png)",
+   "quote": "Abb. 1: Freie Bewegungsfläche sowie seitliche Anfahrbarkeit vor Drehflügeltüren im Fluchtweg (Maße in cm): ≥120",
+   "parameter_or_term": "movement space (48): depth on the side into which the escape-route door does not open (row 662 holds only the 150)",
+   "value": ">= 120 cm",
+   "groups": "MOB, d450 ('Gehhilfe'), d465 ('einen Rollstuhl benutzen'), A-REACH",
+   "translation": "Fig. 1: Clear movement space and side approach in front of hinged doors on the escape route (dimensions in cm): ≥120"
+  },
+  {
+   "ref_id": "REF-01120",
+   "page": "PDF p. 20, A2.3 Abb. 1 (p0019.png)",
+   "quote": "Abb. 1: Freie Bewegungsfläche sowie seitliche Anfahrbarkeit vor Drehflügeltüren im Fluchtweg (Maße in cm): ≥90",
+   "parameter_or_term": "door width (9): clear opening of a hinged door on an escape route",
+   "value": ">= 90 cm",
+   "groups": "MOB, d450 ('Gehhilfe'), d465 ('einen Rollstuhl benutzen'), A-REACH",
+   "translation": "Fig. 1: Clear movement space and side approach in front of hinged doors on the escape route (dimensions in cm): ≥90"
+  }
+ ],
+ "doubts": [
+  "462 (1.50 x 1.50 m where furniture cannot be rolled under) stays under turning circle: the words say only Bewegungsfläche, but Abb. 2 of the same paragraph draws the 1.50 m as a turning circle.",
+  "474: the note describes which gratings help one group; the typed <= 10 mm reads as a limit. The setting says it is not one, and the parameter has no direction, so nothing computes from it today. No identity is linked; MH by context (inhibited by looking down) could be judged.",
+  "476 and 477: people with low vision are named in the same paragraph, but for contrast, not for strip width or height; not linking BLIND there is defensible, although 495-497 do.",
+  "512: the rule adds that 0.90 m 'kann auch für Beschäftigte, die Gehhilfen benutzen, notwendig sein'; the row has no d450. MOB covers the group.",
+  "516: 'ein Ausweichen möglich ist' may mean the vehicle or the person can give way; the setting's 'stepping aside' picks the person. 'giving way is possible' would be neutral.",
+  "494: the fallback where 25 N cannot be reached (second exit, assigned helpers) is not in the setting; 490 and 531 carry theirs.",
+  "500: A-REACH is the only need on cross slope; A-EFFORT or A-STABLE may fit as well. The clause gives no reason, so no fault is claimed.",
+  "Tier: Approved Document M (REF-00992) is T6 code while ASR V3a.2 (T5) has much the same standing, guidance that gives a presumption of conformity. The tier table names Document M as T6 itself; consistency is a doctrine question, not a fault of this run.",
+  "2.5 Nm, 5 Nm, the 25° bevel, 0.5 m/s and 6 km/h have no row; GAP-447 holds them for lack of a unit, so they are not listed as missing."
+ ]
+}

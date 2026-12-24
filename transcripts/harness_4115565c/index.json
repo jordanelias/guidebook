@@ -1,0 +1,72 @@
+[
+  {
+    "started": "2026-12-24T06:09:10",
+    "role": "other",
+    "bytes": 1301103,
+    "agent_id_prefix": "a134a77d",
+    "file": "2026-12-24T06-09-10_other_a134a77d.jsonl"
+  },
+  {
+    "started": "2026-12-24T06:09:10",
+    "role": "other",
+    "bytes": 2290025,
+    "agent_id_prefix": "a1cee807",
+    "file": "2026-12-24T06-09-10_other_a1cee807.jsonl"
+  },
+  {
+    "started": "2026-12-24T06:09:10",
+    "role": "other",
+    "bytes": 3716735,
+    "agent_id_prefix": "a3ba06d4",
+    "file": "2026-12-24T06-09-10_other_a3ba06d4.jsonl"
+  },
+  {
+    "started": "2026-12-24T06:09:10",
+    "role": "other",
+    "bytes": 2462865,
+    "agent_id_prefix": "a48f494e",
+    "file": "2026-12-24T06-09-10_other_a48f494e.jsonl"
+  },
+  {
+    "started": "2026-12-24T06:09:10",
+    "role": "other",
+    "bytes": 2749451,
+    "agent_id_prefix": "a73fabdb",
+    "file": "2026-12-24T06-09-10_other_a73fabdb.jsonl"
+  },
+  {
+    "started": "2026-12-24T06:09:10",
+    "role": "other",
+    "bytes": 1588210,
+    "agent_id_prefix": "a82e81ad",
+    "file": "2026-12-24T06-09-10_other_a82e81ad.jsonl"
+  },
+  {
+    "started": "2026-12-24T06:09:10",
+    "role": "other",
+    "bytes": 3193367,
+    "agent_id_prefix": "af423119",
+    "file": "2026-12-24T06-09-10_other_af423119.jsonl"
+  },
+  {
+    "started": "2026-12-24T06:09:10",
+    "role": "other",
+    "bytes": 2006340,
+    "agent_id_prefix": "afc0a104",
+    "file": "2026-12-24T06-09-10_other_afc0a104.jsonl"
+  },
+  {
+    "started": "2026-12-24T06:09:10",
+    "role": "other",
+    "bytes": 2855264,
+    "agent_id_prefix": "afe3bde5",
+    "file": "2026-12-24T06-09-10_other_afe3bde5.jsonl"
+  },
+  {
+    "started": "2026-12-24T06:26:15",
+    "role": "other",
+    "bytes": 4990486,
+    "agent_id_prefix": "a309505a",
+    "file": "2026-12-24T06-26-15_other_a309505a.jsonl"
+  }
+]

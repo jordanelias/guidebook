@@ -1,0 +1,4251 @@
+[
+ {
+  "translation_id": 989,
+  "extraction_id": 982,
+  "new_row": true,
+  "ref_id": "REF-01120",
+  "german": "muss die Bewegungsfläche bei Nichtunterfahrbarkeit von Ausstattungselementen mindestens 1,50 m x 1,50 m und bei Unterfahrbarkeit mindestens 1,50 m x 1,20 m betragen (siehe Abbildung 2).",
+  "english": "the movement space must be at least 1.50 m x 1.50 m where furnishings cannot be rolled under, and at least 1.50 m x 1.20 m where they can (see Figure 2).",
+  "subject": {
+   "canonical_en": "turning circle",
+   "definition": "Space for wheelchair 360° rotation"
+  },
+  "value": "1.50",
+  "unit": "m",
+  "comparator": ">=",
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "committee_assertion",
+   "REF-01120"
+  ],
+  "where": [
+   {
+    "loc_part": "Anhang A4.2",
+    "loc_section": null,
+    "loc_paragraph": "(8)",
+    "loc_clause": null
+   }
+  ],
+  "setting": "break rooms: movement space where furniture cannot be rolled under; a square, side length",
+  "links": [
+   [
+    "MOB",
+    "named_in_text",
+    "einen Rollstuhl benutzen",
+    null,
+    null
+   ],
+   [
+    "d465",
+    "named_in_text",
+    "einen Rollstuhl benutzen",
+    null,
+    null
+   ],
+   [
+    "A-REACH",
+    "named_in_text",
+    "einen Rollstuhl benutzen",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 990,
+  "extraction_id": 983,
+  "new_row": true,
+  "ref_id": "REF-01120",
+  "german": "mindestens 1,50 m x 1,50 m und bei Unterfahrbarkeit mindestens 1,50 m x 1,20 m betragen (siehe Abbildung 2).",
+  "english": "at least 1.50 m x 1.50 m, and at least 1.50 m x 1.20 m where furnishings can be rolled under (see Figure 2).",
+  "subject": {
+   "canonical_en": "turning circle",
+   "definition": "Space for wheelchair 360° rotation"
+  },
+  "value": "1.50",
+  "unit": "m",
+  "comparator": ">=",
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "committee_assertion",
+   "REF-01120"
+  ],
+  "where": [
+   {
+    "loc_part": "Anhang A4",
+    "loc_section": null,
+    "loc_paragraph": "(11)",
+    "loc_clause": null
+   }
+  ],
+  "setting": "canteens: movement space where furniture cannot be rolled under; a square, side length",
+  "links": [
+   [
+    "MOB",
+    "named_in_text",
+    "einen Rollstuhl benutzen",
+    null,
+    null
+   ],
+   [
+    "d465",
+    "named_in_text",
+    "einen Rollstuhl benutzen",
+    null,
+    null
+   ],
+   [
+    "A-REACH",
+    "named_in_text",
+    "einen Rollstuhl benutzen",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 991,
+  "extraction_id": 984,
+  "new_row": true,
+  "ref_id": "REF-01120",
+  "german": "Gitterroste, deren Maschen in einer Richtung die lichte Weite von 10 mm nicht überschreiten oder aus schräggestellten Lamellen bestehen, erschweren auch den Durchblick für die Beschäftigten, die beim Blick in die Tiefe durch offenere Strukturen von Gitterrosten gehemmt sind, diese zu benutzen.",
+  "english": "Gratings whose openings do not exceed a clear width of 10 mm in one direction, or that consist of slanted slats, also make it harder to see down through them, for employees whom the view into the depth through more open gratings holds back from using them.",
+  "subject": {
+   "canonical_en": "grating opening width",
+   "definition": "Clear width of the openings of a floor grating, measured in one direction."
+  },
+  "value": "10",
+  "unit": "mm",
+  "comparator": "<=",
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "committee_assertion",
+   "REF-01120"
+  ],
+  "where": [
+   {
+    "loc_part": "Anhang A1.5",
+    "loc_section": null,
+    "loc_paragraph": "(4)",
+    "loc_clause": null
+   }
+  ],
+  "setting": "floor grating at a workplace; stated in a note as easing use for people inhibited by looking down through an open grating, not as a limit",
+  "links": [
+   [
+    "b152",
+    "named_in_text",
+    "beim Blick in die Tiefe",
+    null,
+    null
+   ],
+   [
+    "A-STABLE",
+    "named_in_text",
+    "beim Blick in die Tiefe",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 992,
+  "extraction_id": 589,
+  "new_row": false,
+  "ref_id": "REF-01120",
+  "german": "Für Beschäftigte mit Gehbehinderung, z. B. mit einer Fußhebeschwäche, müssen Treppen geschlossene Stufen haben.",
+  "english": "For employees with a walking impairment, e.g. with foot drop, stairs must have closed risers.",
+  "subject": {
+   "canonical_en": "closed stair risers",
+   "definition": "Stair steps whose vertical face is filled in."
+  },
+  "value": "müssen Treppen geschlossene Stufen haben",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "committee_assertion",
+   "REF-01120"
+  ],
+  "where": [
+   {
+    "loc_part": "Anhang A1.8",
+    "loc_section": null,
+    "loc_paragraph": "(23)",
+    "loc_clause": null
+   }
+  ],
+  "setting": "stairs, except those used only as a downward escape route",
+  "links": [
+   [
+    "MOB",
+    "named_in_text",
+    "Gehbehinderung",
+    null,
+    null
+   ],
+   [
+    "d450",
+    "named_in_text",
+    "Gehbehinderung",
+    null,
+    null
+   ],
+   [
+    "A-STABLE",
+    "named_in_text",
+    "Gehbehinderung",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 993,
+  "extraction_id": 985,
+  "new_row": true,
+  "ref_id": "REF-01120",
+  "german": "Pausenräume und Pausenbereiche sollen unabhängig von der Entfernung innerhalb von 5 Minuten erreichbar sein (zu Fuß, mit Hilfsmitteln oder mit betrieblich zur Verfügung gestellten Verkehrsmitteln).",
+  "english": "Break rooms and break areas should be reachable within 5 minutes whatever the distance (on foot, with aids or with transport provided by the company).",
+  "subject": {
+   "canonical_en": "travel time to a break area",
+   "definition": "Time a person needs, with whatever aids or transport they use, to reach a break room or break area."
+  },
+  "value": "5",
+  "unit": "min",
+  "comparator": "<=",
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "committee_assertion",
+   "REF-01120"
+  ],
+  "where": [
+   {
+    "loc_part": "Anhang A4.2",
+    "loc_section": null,
+    "loc_paragraph": "(13)",
+    "loc_clause": null
+   }
+  ],
+  "setting": "break rooms and break areas, whatever the distance, on foot, with aids or with transport the company provides; a 'should'",
+  "links": [
+   [
+    "MOB",
+    "context",
+    "mit Hilfsmitteln",
+    "The annex sets out what is added for employees with disabilities, and the time is counted for people who move with aids",
+    null
+   ],
+   [
+    "d450",
+    "context",
+    "mit Hilfsmitteln",
+    "The annex sets out what is added for employees with disabilities, and the time is counted for people who move with aids",
+    null
+   ],
+   [
+    "A-TIME",
+    "context",
+    "mit Hilfsmitteln",
+    "The annex sets out what is added for employees with disabilities, and the time is counted for people who move with aids",
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 994,
+  "extraction_id": 986,
+  "new_row": true,
+  "ref_id": "REF-01120",
+  "german": "Die Enden der Handläufe sollen abgerundet sein und nach unten oder zur Wandseite auslaufen.",
+  "english": "The ends of the handrails should be rounded and run out downwards or towards the wall.",
+  "subject": {
+   "canonical_en": "handrail",
+   "definition": "A rail along a stair, ramp or route, held for support and guidance."
+  },
+  "value": "abgerundet sein und nach unten oder zur Wandseite auslaufen",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "committee_assertion",
+   "REF-01120"
+  ],
+  "where": [
+   {
+    "loc_part": "Anhang A1.8",
+    "loc_section": null,
+    "loc_paragraph": "(25)",
+    "loc_clause": null
+   }
+  ],
+  "setting": "ends of stair handrails; a 'should'",
+  "links": [
+   [
+    "BLIND",
+    "context",
+    "Handläufe",
+    "The paragraph sets out how handrails guide blind and visually impaired employees on stairs",
+    null
+   ],
+   [
+    "b210",
+    "context",
+    "Handläufe",
+    "The paragraph sets out how handrails guide blind and visually impaired employees on stairs",
+    null
+   ],
+   [
+    "A-NOSIGHT",
+    "context",
+    "Handläufe",
+    "The paragraph sets out how handrails guide blind and visually impaired employees on stairs",
+    null
+   ],
+   [
+    "A-TACTILE",
+    "context",
+    "Handläufe",
+    "The paragraph sets out how handrails guide blind and visually impaired employees on stairs",
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 995,
+  "extraction_id": 987,
+  "new_row": true,
+  "ref_id": "REF-01120",
+  "german": "Bei sensorisch gesteuerten Türen und Toren ist für sehbehinderte und blinde Beschäftigte sicherzustellen, dass keine Gefährdung durch das Öffnen des Flügels entsteht.",
+  "english": "For sensor-controlled doors and gates it must be ensured that visually impaired and blind employees are not endangered by the opening of the leaf.",
+  "subject": {
+   "canonical_en": "power-operated door",
+   "definition": "A door or gate opened or closed by a drive instead of by hand."
+  },
+  "value": "keine Gefährdung durch das Öffnen des Flügels",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "committee_assertion",
+   "REF-01120"
+  ],
+  "where": [
+   {
+    "loc_part": "Anhang A1.7",
+    "loc_section": null,
+    "loc_paragraph": "(10)",
+    "loc_clause": null
+   }
+  ],
+  "setting": "sensor-controlled doors and gates; the rule goes on with ways to reach this, such as opening the leaf in good time",
+  "links": [
+   [
+    "BLIND",
+    "named_in_text",
+    "sehbehinderte und blinde Beschäftigte",
+    null,
+    null
+   ],
+   [
+    "b210",
+    "named_in_text",
+    "sehbehinderte und blinde Beschäftigte",
+    null,
+    null
+   ],
+   [
+    "A-NOSIGHT",
+    "named_in_text",
+    "sehbehinderte und blinde Beschäftigte",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 996,
+  "extraction_id": 988,
+  "new_row": true,
+  "ref_id": "REF-01120",
+  "german": "Die Hauptschließkante von rahmenlosen Glas-Drehflügeltüren ist visuell kontrastierend zu gestalten.",
+  "english": "The main closing edge of frameless glass hinged doors is to be designed in visual contrast.",
+  "subject": {
+   "canonical_en": "LRV contrast",
+   "definition": "Light Reflectance Value difference between adjacent surfaces"
+  },
+  "value": "visuell kontrastierend",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "committee_assertion",
+   "REF-01120"
+  ],
+  "where": [
+   {
+    "loc_part": "Anhang A1.7",
+    "loc_section": null,
+    "loc_paragraph": "(16)",
+    "loc_clause": null
+   }
+  ],
+  "setting": "main closing edge of frameless glass hinged doors; no contrast value is given",
+  "links": [
+   [
+    "BLIND",
+    "context",
+    "Beschäftigte mit Sehbehinderung",
+    "The paragraph is about making glass doors recognisable to employees with a visual impairment among others",
+    null
+   ],
+   [
+    "b210",
+    "context",
+    "Beschäftigte mit Sehbehinderung",
+    "The paragraph is about making glass doors recognisable to employees with a visual impairment among others",
+    null
+   ],
+   [
+    "A-NOSIGHT",
+    "context",
+    "Beschäftigte mit Sehbehinderung",
+    "The paragraph is about making glass doors recognisable to employees with a visual impairment among others",
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 997,
+  "extraction_id": 989,
+  "new_row": true,
+  "ref_id": "REF-01120",
+  "german": "Für Beschäftigte mit Sehbehinderung müssen Ausgleichsstufen auf Verkehrswegen visuell kontrastierend und für blinde Beschäftigte durch taktil erfassbare Bodenstrukturen gestaltet sein.",
+  "english": "For employees with a visual impairment, single steps that even out a level change on traffic routes must be in visual contrast, and for blind employees they must be marked by floor textures that can be felt.",
+  "subject": {
+   "canonical_en": "LRV contrast",
+   "definition": "Light Reflectance Value difference between adjacent surfaces"
+  },
+  "value": "visuell kontrastierend",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "committee_assertion",
+   "REF-01120"
+  ],
+  "where": [
+   {
+    "loc_part": "Anhang A1.8",
+    "loc_section": null,
+    "loc_paragraph": "(13)",
+    "loc_clause": null
+   }
+  ],
+  "setting": "single steps on traffic routes; no contrast value is given",
+  "links": [
+   [
+    "BLIND",
+    "named_in_text",
+    "Sehbehinderung",
+    null,
+    null
+   ],
+   [
+    "b210",
+    "named_in_text",
+    "Sehbehinderung",
+    null,
+    null
+   ],
+   [
+    "A-NOSIGHT",
+    "named_in_text",
+    "Sehbehinderung",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 998,
+  "extraction_id": 990,
+  "new_row": true,
+  "ref_id": "REF-01120",
+  "german": "Für Beschäftigte mit Sehbehinderung müssen Ausgleichsstufen auf Verkehrswegen visuell kontrastierend und für blinde Beschäftigte durch taktil erfassbare Bodenstrukturen gestaltet sein.",
+  "english": "For employees with a visual impairment, single steps that even out a level change on traffic routes must be in visual contrast, and for blind employees they must be marked by floor textures that can be felt.",
+  "subject": {
+   "canonical_en": "tactile walking surface indicator",
+   "definition": "Ground surface detectable by foot or cane for guidance/warning"
+  },
+  "value": "taktil erfassbare Bodenstrukturen",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "committee_assertion",
+   "REF-01120"
+  ],
+  "where": [
+   {
+    "loc_part": "Anhang A1.8",
+    "loc_section": null,
+    "loc_paragraph": "(13)",
+    "loc_clause": null
+   }
+  ],
+  "setting": "single steps on traffic routes",
+  "links": [
+   [
+    "BLIND",
+    "named_in_text",
+    "blinde Beschäftigte",
+    null,
+    null
+   ],
+   [
+    "b210",
+    "named_in_text",
+    "blinde Beschäftigte",
+    null,
+    null
+   ],
+   [
+    "A-NOSIGHT",
+    "named_in_text",
+    "blinde Beschäftigte",
+    null,
+    null
+   ],
+   [
+    "A-TACTILE",
+    "named_in_text",
+    "blinde Beschäftigte",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 999,
+  "extraction_id": 991,
+  "new_row": true,
+  "ref_id": "REF-01120",
+  "german": "Für Beschäftigte mit Sehbehinderung muss der Übergang zwischen Stauraum und Fahrtreppe bzw. Fahrsteig visuell kontrastierend gestaltet sein",
+  "english": "For employees with a visual impairment, the transition between the waiting area and the escalator or moving walk must be designed in visual contrast",
+  "subject": {
+   "canonical_en": "LRV contrast",
+   "definition": "Light Reflectance Value difference between adjacent surfaces"
+  },
+  "value": "visuell kontrastierend",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "committee_assertion",
+   "REF-01120"
+  ],
+  "where": [
+   {
+    "loc_part": "Anhang A1.8",
+    "loc_section": null,
+    "loc_paragraph": "(31)",
+    "loc_clause": null
+   }
+  ],
+  "setting": "transition from the waiting area to an escalator or moving walk; no contrast value is given",
+  "links": [
+   [
+    "BLIND",
+    "named_in_text",
+    "Sehbehinderung",
+    null,
+    null
+   ],
+   [
+    "b210",
+    "named_in_text",
+    "Sehbehinderung",
+    null,
+    null
+   ],
+   [
+    "A-NOSIGHT",
+    "named_in_text",
+    "Sehbehinderung",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1000,
+  "extraction_id": 992,
+  "new_row": true,
+  "ref_id": "REF-01120",
+  "german": "für Beschäftigte, die einen Rollstuhl benutzen und für kleinwüchsige Beschäftigte die Speisepläne oder Preisangaben aus ihrer Augenhöhe erkennbar sind",
+  "english": "menus or price information can be recognised by employees who use a wheelchair and by employees of short stature from their eye level",
+  "subject": {
+   "canonical_en": "legibility from seated or low eye level",
+   "definition": "A sign, plan, marking or menu can be read from the eye height of a wheelchair user or a person of short stature."
+  },
+  "value": "die Speisepläne oder Preisangaben aus ihrer Augenhöhe erkennbar",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "committee_assertion",
+   "REF-01120"
+  ],
+  "where": [
+   {
+    "loc_part": "Anhang A4",
+    "loc_section": null,
+    "loc_paragraph": "(12)",
+    "loc_clause": null
+   }
+  ],
+  "setting": "canteens; no height is given; one of the listed examples of when a canteen is usable",
+  "links": [
+   [
+    "MOB",
+    "named_in_text",
+    "einen Rollstuhl benutzen",
+    null,
+    null
+   ],
+   [
+    "d465",
+    "named_in_text",
+    "einen Rollstuhl benutzen",
+    null,
+    null
+   ],
+   [
+    "LPA",
+    "named_in_text",
+    "kleinwüchsige Beschäftigte",
+    null,
+    null
+   ],
+   [
+    "A-SIZE",
+    "named_in_text",
+    "kleinwüchsige Beschäftigte",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1001,
+  "extraction_id": 993,
+  "new_row": true,
+  "ref_id": "REF-01120",
+  "german": "Sind Hoch- bzw. Stehtische vorhanden, müssen in deren räumlicher Nähe für kleinwüchsige Beschäftigte und für Beschäftigte, die einen Rollstuhl benutzen, für sie nutzbare Tische bereitgestellt werden, z. B. Stehtische mit zwei unterschiedlichen Ebenen.",
+  "english": "Where there are high or standing tables, tables usable by employees of short stature and by employees who use a wheelchair must be provided close to them, e.g. standing tables with two different levels.",
+  "subject": {
+   "canonical_en": "tables and seats usable by people of short stature",
+   "definition": "Tables and seats adapted for people of short stature by seat height, footrest or climbing aid."
+  },
+  "value": "für sie nutzbare Tische",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "committee_assertion",
+   "REF-01120"
+  ],
+  "where": [
+   {
+    "loc_part": "Anhang A4",
+    "loc_section": null,
+    "loc_paragraph": "(16)",
+    "loc_clause": null
+   }
+  ],
+  "setting": "canteens with high or standing tables; also said of wheelchair users",
+  "links": [
+   [
+    "LPA",
+    "named_in_text",
+    "kleinwüchsige Beschäftigte",
+    null,
+    null
+   ],
+   [
+    "A-SIZE",
+    "named_in_text",
+    "kleinwüchsige Beschäftigte",
+    null,
+    null
+   ],
+   [
+    "MOB",
+    "named_in_text",
+    "einen Rollstuhl benutzen",
+    null,
+    null
+   ],
+   [
+    "d465",
+    "named_in_text",
+    "einen Rollstuhl benutzen",
+    null,
+    null
+   ],
+   [
+    "A-REACH",
+    "named_in_text",
+    "einen Rollstuhl benutzen",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1002,
+  "extraction_id": 994,
+  "new_row": true,
+  "ref_id": "REF-01120",
+  "german": "Abb. 2: Überlagerung von Stell- und Bewegungsflächen bei Unterfahrbarkeit von Ausrüstungs- und Ausstattungselementen (Maße in cm): ≥150",
+  "english": "Fig. 2: Overlap of furniture and movement spaces where equipment and furnishings can be rolled under (dimensions in cm): ≥150",
+  "subject": {
+   "canonical_en": "turning circle",
+   "definition": "Space for wheelchair 360° rotation"
+  },
+  "value": "150",
+  "unit": "cm",
+  "comparator": ">=",
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "committee_assertion",
+   "REF-01120"
+  ],
+  "where": "Anhang A1.2, Abb. 2, S. 5",
+  "setting": "turning circle drawn at a workplace whose furniture can be rolled under; at least 30 cm of it lie under the furniture and at least 120 cm in front",
+  "links": [
+   [
+    "MOB",
+    "named_in_text",
+    "einen Rollstuhl benutzen",
+    null,
+    null
+   ],
+   [
+    "d465",
+    "named_in_text",
+    "einen Rollstuhl benutzen",
+    null,
+    null
+   ],
+   [
+    "A-REACH",
+    "named_in_text",
+    "einen Rollstuhl benutzen",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1003,
+  "extraction_id": 995,
+  "new_row": true,
+  "ref_id": "REF-01120",
+  "german": "Abb. 2: Überlagerung von Stell- und Bewegungsflächen bei Unterfahrbarkeit von Ausstattungselementen (Maße in cm): ≥150",
+  "english": "Fig. 2: Overlap of furniture and movement spaces where furnishings can be rolled under (dimensions in cm): ≥150",
+  "subject": {
+   "canonical_en": "turning circle",
+   "definition": "Space for wheelchair 360° rotation"
+  },
+  "value": "150",
+  "unit": "cm",
+  "comparator": ">=",
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "committee_assertion",
+   "REF-01120"
+  ],
+  "where": "Anhang A4.2, Abb. 2, S. 22",
+  "setting": "break rooms: turning circle drawn where furniture can be rolled under; at least 30 cm of it lie under the furniture and at least 120 cm in front",
+  "links": [
+   [
+    "MOB",
+    "named_in_text",
+    "einen Rollstuhl benutzen",
+    null,
+    null
+   ],
+   [
+    "d465",
+    "named_in_text",
+    "einen Rollstuhl benutzen",
+    null,
+    null
+   ],
+   [
+    "A-REACH",
+    "named_in_text",
+    "einen Rollstuhl benutzen",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1004,
+  "extraction_id": 996,
+  "new_row": true,
+  "ref_id": "REF-01120",
+  "german": "Abb. 2: Überlagerung von Stell- und Bewegungsflächen bei Unterfahrbarkeit von Ausstattungselementen (Maße in cm): ≥150",
+  "english": "Fig. 2: Overlap of furniture and movement spaces where furnishings can be rolled under (dimensions in cm): ≥150",
+  "subject": {
+   "canonical_en": "turning circle",
+   "definition": "Space for wheelchair 360° rotation"
+  },
+  "value": "150",
+  "unit": "cm",
+  "comparator": ">=",
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "committee_assertion",
+   "REF-01120"
+  ],
+  "where": "Anhang A4, Abb. 2, S. 27",
+  "setting": "canteens: turning circle drawn where furniture can be rolled under; at least 30 cm of it lie under the furniture and at least 120 cm in front",
+  "links": [
+   [
+    "MOB",
+    "named_in_text",
+    "einen Rollstuhl benutzen",
+    null,
+    null
+   ],
+   [
+    "d465",
+    "named_in_text",
+    "einen Rollstuhl benutzen",
+    null,
+    null
+   ],
+   [
+    "A-REACH",
+    "named_in_text",
+    "einen Rollstuhl benutzen",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1005,
+  "extraction_id": 997,
+  "new_row": true,
+  "ref_id": "REF-01120",
+  "german": "Abb. 1: Freie Bewegungsfläche sowie seitliche Anfahrbarkeit vor Drehflügeltüren im Fluchtweg (Maße in cm): ≥120",
+  "english": "Fig. 1: Clear movement space and side approach in front of hinged doors on the escape route (dimensions in cm): ≥120",
+  "subject": {
+   "canonical_en": "movement space",
+   "definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle."
+  },
+  "value": "120",
+  "unit": "cm",
+  "comparator": ">=",
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "committee_assertion",
+   "REF-01120"
+  ],
+  "where": "Anhang A2.3, Abb. 1, S. 20",
+  "setting": "escape route: depth of the movement space on the side of a hinged door into which it does not open",
+  "links": [
+   [
+    "MOB",
+    "named_in_text",
+    "Gehhilfe",
+    null,
+    null
+   ],
+   [
+    "d450",
+    "named_in_text",
+    "Gehhilfe",
+    null,
+    null
+   ],
+   [
+    "A-REACH",
+    "named_in_text",
+    "Gehhilfe",
+    null,
+    null
+   ],
+   [
+    "d465",
+    "named_in_text",
+    "einen Rollstuhl benutzen",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1006,
+  "extraction_id": 998,
+  "new_row": true,
+  "ref_id": "REF-01120",
+  "german": "Abb. 1: Freie Bewegungsfläche sowie seitliche Anfahrbarkeit vor Drehflügeltüren im Fluchtweg (Maße in cm): ≥90",
+  "english": "Fig. 1: Clear movement space and side approach in front of hinged doors on the escape route (dimensions in cm): ≥90",
+  "subject": {
+   "canonical_en": "door width",
+   "definition": "Clear opening width of accessible door"
+  },
+  "value": "90",
+  "unit": "cm",
+  "comparator": ">=",
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "committee_assertion",
+   "REF-01120"
+  ],
+  "where": "Anhang A2.3, Abb. 1, S. 20",
+  "setting": "clear opening of a hinged door on an escape route",
+  "links": [
+   [
+    "MOB",
+    "named_in_text",
+    "Gehhilfe",
+    null,
+    null
+   ],
+   [
+    "d450",
+    "named_in_text",
+    "Gehhilfe",
+    null,
+    null
+   ],
+   [
+    "A-REACH",
+    "named_in_text",
+    "Gehhilfe",
+    null,
+    null
+   ],
+   [
+    "d465",
+    "named_in_text",
+    "einen Rollstuhl benutzen",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1007,
+  "extraction_id": 999,
+  "new_row": true,
+  "ref_id": "REF-01120",
+  "german": "Für Beschäftigte, die einen Rollator oder einen Rollstuhl benutzen, sind zum Überwinden von nicht vermeidbaren Ausgleichsstufen alternative Maßnahmen zu treffen, z. B. Treppensteighilfen, Treppenlifte oder Plattformaufzüge.",
+  "english": "For employees who use a rollator or a wheelchair, alternative measures are to be taken to overcome unavoidable single steps at level changes, e.g. stair-climbing aids, stairlifts or platform lifts.",
+  "subject": {
+   "canonical_en": "step-free alternative to stairs",
+   "definition": "A ramp, lift, platform lift, stairlift or stair-climbing aid provided beside a stair or step."
+  },
+  "value": "alternative Maßnahmen zu treffen, z. B. Treppensteighilfen, Treppenlifte oder Plattformaufzüge",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "committee_assertion",
+   "REF-01120"
+  ],
+  "where": [
+   {
+    "loc_part": "Anhang A1.8",
+    "loc_section": null,
+    "loc_paragraph": "(12)",
+    "loc_clause": null
+   }
+  ],
+  "setting": "single steps on traffic routes that cannot be avoided",
+  "links": [
+   [
+    "MOB",
+    "named_in_text",
+    "einen Rollator oder einen Rollstuhl benutzen",
+    null,
+    null
+   ],
+   [
+    "d465",
+    "named_in_text",
+    "einen Rollator oder einen Rollstuhl benutzen",
+    null,
+    null
+   ],
+   [
+    "A-REACH",
+    "named_in_text",
+    "einen Rollator oder einen Rollstuhl benutzen",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1009,
+  "extraction_id": 1001,
+  "new_row": true,
+  "ref_id": "REF-01119",
+  "german": "Darüber hinaus sollte an dem bevorzugten Sitzplatz der oder des Schwerhörenden (möglichst an einem runden oder ovalen Tisch, mit dem Rücken zum Fenster) auch eine IndukTive Höranlage kleinerer Bauart installiert oder eine FM-Anlage verfügbar sein.",
+  "english": "In addition, at the preferred seat of the hard-of-hearing person (if possible at a round or oval table, with the back to the window), a smaller inductive hearing system should be installed or an FM system be available.",
+  "subject": {
+   "canonical_en": "hearing loop",
+   "definition": "Audio frequency induction loop system for hearing aid users"
+  },
+  "value": "eine IndukTive Höranlage kleinerer Bauart installiert oder eine FM-Anlage verfügbar sein",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "committee_assertion",
+   "REF-01119"
+  ],
+  "where": [
+   {
+    "loc_part": null,
+    "loc_section": "4",
+    "loc_paragraph": "S. 16",
+    "loc_clause": null
+   }
+  ],
+  "setting": "meeting room of an office",
+  "links": [
+   [
+    "DEAF",
+    "named_in_text",
+    "Schwerhörenden",
+    null,
+    null
+   ],
+   [
+    "d310",
+    "named_in_text",
+    "Schwerhörenden",
+    null,
+    null
+   ],
+   [
+    "A-NOSOUND",
+    "named_in_text",
+    "Schwerhörenden",
+    null,
+    null
+   ],
+   [
+    "A-AT",
+    "named_in_text",
+    "Schwerhörenden",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1010,
+  "extraction_id": 1002,
+  "new_row": true,
+  "ref_id": "REF-01121",
+  "german": "Es sind also Lichtquellen zu bevorzugen die eine gleichmäßige Beleuchtung im warmweißen Spektrum (< 3300 Kelvin) erzeugen (Bartenbach, Danler & Groß, 2022).",
+  "english": "Light sources that give even lighting in the warm-white spectrum (< 3300 kelvin) are therefore to be preferred (Bartenbach, Danler & Groß, 2022).",
+  "subject": {
+   "canonical_en": "colour temperature",
+   "definition": "Warmth/coolness of light measured in Kelvin"
+  },
+  "value": "3300",
+  "unit": "kelvin",
+  "comparator": "<",
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "untraced",
+   null
+  ],
+  "where": "Barriere 21, S. 111 (PDF page 56): Theoretische Grundlage",
+  "setting": "school lighting; from the handbook's literature part, taken from a work on lighting office workplaces; not proposed by autistic respondents",
+  "links": [
+   [
+    "AUT",
+    "context",
+    "Autist:innen",
+    "The handbook gives the figure in its chapter on lighting that burdens autistic pupils",
+    null
+   ],
+   [
+    "b156",
+    "context",
+    "Autist:innen",
+    "The handbook gives the figure in its chapter on lighting that burdens autistic pupils",
+    null
+   ],
+   [
+    "A-STIMULUS",
+    "context",
+    "Autist:innen",
+    "The handbook gives the figure in its chapter on lighting that burdens autistic pupils",
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1011,
+  "extraction_id": 1003,
+  "new_row": true,
+  "ref_id": "REF-01121",
+  "german": "Andere Strategien zielen darauf ab, zu helles Licht zu vermeiden. Dies bezieht sich einerseits auf künstliche Lichtquellen und hier insbesondere auf Neonröhren bzw. auf allgemein als kalt empfundene Lichtquellen.",
+  "english": "Other strategies aim to avoid light that is too bright. This refers on the one hand to artificial light sources, and here particularly to fluorescent tubes or to light sources generally felt to be cold.",
+  "subject": {
+   "canonical_en": "colour temperature",
+   "definition": "Warmth/coolness of light measured in Kelvin"
+  },
+  "value": "auf allgemein als kalt empfundene Lichtquellen",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01121"
+  ],
+  "where": "Barriere 24, S. 124 (PDF page 63): Vorschläge von Autist:innen zur barrieresensiblen Gestaltung – Ergebnis einer qualitativen Befragung",
+  "setting": "schools; what autistic respondents say they avoid; no colour temperature is given",
+  "links": [
+   [
+    "AUT",
+    "heading",
+    "Vorschläge von Autist:innen",
+    null,
+    null
+   ],
+   [
+    "b156",
+    "heading",
+    "Vorschläge von Autist:innen",
+    null,
+    null
+   ],
+   [
+    "A-STIMULUS",
+    "heading",
+    "Vorschläge von Autist:innen",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1012,
+  "extraction_id": 1004,
+  "new_row": true,
+  "ref_id": "REF-01121",
+  "german": "Spiegel sollten generell vermieden werden.",
+  "english": "Mirrors should generally be avoided.",
+  "subject": {
+   "canonical_en": "low-reflection surface",
+   "definition": "A floor, wall, furniture or glass surface that does not mirror images or throw back glare."
+  },
+  "value": "Spiegel sollten generell vermieden werden",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01121"
+  ],
+  "where": "Barriere 25, S. 128 (PDF page 65): Vorschläge von Autist:innen zur barrieresensiblen Gestaltung – Ergebnis einer qualitativen Befragung",
+  "setting": "schools",
+  "links": [
+   [
+    "AUT",
+    "heading",
+    "Vorschläge von Autist:innen",
+    null,
+    null
+   ],
+   [
+    "b156",
+    "heading",
+    "Vorschläge von Autist:innen",
+    null,
+    null
+   ],
+   [
+    "A-STIMULUS",
+    "heading",
+    "Vorschläge von Autist:innen",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1013,
+  "extraction_id": 1005,
+  "new_row": true,
+  "ref_id": "REF-01121",
+  "german": "Ein zentraler Wunsch ist Unregelmäßigkeiten und Asymmetrien zu vermeiden.",
+  "english": "A central wish is to avoid irregularities and asymmetries.",
+  "subject": {
+   "canonical_en": "surface pattern",
+   "definition": "A repeated visible figure on a floor, wall, grille, board or fabric."
+  },
+  "value": "Unregelmäßigkeiten und Asymmetrien zu vermeiden",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01121"
+  ],
+  "where": "Barriere 9, S. 63 (PDF page 32): Vorschläge von Autist:innen zur barrieresensiblen Gestaltung – Ergebnis einer qualitativen Befragung",
+  "setting": "schools; said above all of writing on squared or ruled backgrounds, and also of things arranged asymmetrically in a room",
+  "links": [
+   [
+    "AUT",
+    "heading",
+    "Vorschläge von Autist:innen",
+    null,
+    null
+   ],
+   [
+    "b156",
+    "heading",
+    "Vorschläge von Autist:innen",
+    null,
+    null
+   ],
+   [
+    "A-STIMULUS",
+    "heading",
+    "Vorschläge von Autist:innen",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1014,
+  "extraction_id": 1006,
+  "new_row": true,
+  "ref_id": "REF-01121",
+  "german": "Teilweise sind Böden auch durch ihre Geräuschverursachung beim Begehen eine Belastung oder aber durch Geruchsausströmung. Bodenmaterialien sollten entsprechend ausgewählt werden.",
+  "english": "Some floors are also a strain through the noise they cause when walked on, or through the smell they give off. Floor materials should be chosen accordingly.",
+  "subject": {
+   "canonical_en": "floor covering",
+   "definition": "The finished surface of a floor, considered for how it is walked on, rolled over, seen and heard."
+  },
+  "value": "Bodenmaterialien sollten entsprechend ausgewählt werden",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01121"
+  ],
+  "where": "Barriere 18, S. 100 (PDF page 51): Vorschläge von Autist:innen zur barrieresensiblen Gestaltung – Ergebnis einer qualitativen Befragung",
+  "setting": "school floors: noise when walked on, and smell",
+  "links": [
+   [
+    "AUT",
+    "heading",
+    "Vorschläge von Autist:innen",
+    null,
+    null
+   ],
+   [
+    "b156",
+    "heading",
+    "Vorschläge von Autist:innen",
+    null,
+    null
+   ],
+   [
+    "A-STIMULUS",
+    "heading",
+    "Vorschläge von Autist:innen",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1015,
+  "extraction_id": 1007,
+  "new_row": true,
+  "ref_id": "REF-01121",
+  "german": "Schließlich wird darauf verwiesen, dass Böden nicht rutschig sein sollten.",
+  "english": "Finally it is pointed out that floors should not be slippery.",
+  "subject": {
+   "canonical_en": "floor covering",
+   "definition": "The finished surface of a floor, considered for how it is walked on, rolled over, seen and heard."
+  },
+  "value": "dass Böden nicht rutschig sein sollten",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01121"
+  ],
+  "where": "Barriere 18, S. 100 (PDF page 51): Vorschläge von Autist:innen zur barrieresensiblen Gestaltung – Ergebnis einer qualitativen Befragung",
+  "setting": "school floors",
+  "links": [
+   [
+    "AUT",
+    "heading",
+    "Vorschläge von Autist:innen",
+    null,
+    null
+   ],
+   [
+    "A-STABLE",
+    "heading",
+    "Vorschläge von Autist:innen",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1016,
+  "extraction_id": 1008,
+  "new_row": true,
+  "ref_id": "REF-01119",
+  "german": "Zumindest eine hochgradig schallabsorbierende Decke sollte vorhanden sein",
+  "english": "At least a highly sound-absorbing ceiling should be present",
+  "subject": {
+   "canonical_en": "acoustic absorption",
+   "definition": "Conversion of incident sound energy within a material rather than reflection back into the room"
+  },
+  "value": "Zumindest eine hochgradig schallabsorbierende Decke sollte vorhanden sein",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "committee_assertion",
+   "REF-01119"
+  ],
+  "where": [
+   {
+    "loc_part": null,
+    "loc_section": "4",
+    "loc_paragraph": "S. 15",
+    "loc_clause": null
+   }
+  ],
+  "setting": "meeting room in which a hard-of-hearing employee takes part in larger discussions; the guide adds sound-absorbing linings on two walls at right angles to each other where possible",
+  "links": [
+   [
+    "DEAF",
+    "context",
+    "Schwerhörenden",
+    "The passage says how a meeting room is fitted out for a hard-of-hearing employee",
+    null
+   ],
+   [
+    "b230",
+    "context",
+    "Schwerhörenden",
+    "The passage says how a meeting room is fitted out for a hard-of-hearing employee",
+    null
+   ],
+   [
+    "A-NOSOUND",
+    "context",
+    "Schwerhörenden",
+    "The passage says how a meeting room is fitted out for a hard-of-hearing employee",
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1018,
+  "extraction_id": 843,
+  "new_row": false,
+  "ref_id": "REF-01126",
+  "german": "Die Dusche ist schwellen- und stufenlos erreichbar. 21,8 % (75) 30,0 % (24) 35,0 % (28)",
+  "english": "The shower can be reached without thresholds or steps. [does (rather) not apply and that impairs me, share of those whose home lacks it] 21.8 % (75), 30.0 % (24), 35.0 % (28), for the three groups by mobility aid in order",
+  "subject": {
+   "canonical_en": "level-access shower",
+   "definition": "A shower whose floor lies level with the bathroom floor, with no tray edge to step over."
+  },
+  "value": "Die Dusche ist schwellen- und stufenlos erreichbar.",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01126"
+  ],
+  "where": "Kapitel 5.2.2, Tabelle 10, S. 73",
+  "setting": "shower in a dwelling; share of the respondents whose shower lacks it who say the lack impairs them, for people who walk with an aid, use a manual wheelchair, and use an electric wheelchair or a helper",
+  "links": [
+   [
+    "MOB",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ],
+   [
+    "d510",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ],
+   [
+    "d450",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ],
+   [
+    "A-SELFCARE",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ],
+   [
+    "A-REACH",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1019,
+  "extraction_id": 844,
+  "new_row": false,
+  "ref_id": "REF-01126",
+  "german": "In der Dusche befinden sich Haltegriffe, die ich gut benutzen kann. 13,4 % (34) 16,9 % (14) 20,7 % (18)",
+  "english": "In the shower there are grab bars that I can use well. [does (rather) not apply and that impairs me, share of those whose home lacks it] 13.4 % (34), 16.9 % (14), 20.7 % (18), for the three groups by mobility aid in order",
+  "subject": {
+   "canonical_en": "grab bar",
+   "definition": "Support rail for transfer and balance in bathrooms"
+  },
+  "value": "In der Dusche befinden sich Haltegriffe, die ich gut benutzen kann.",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01126"
+  ],
+  "where": "Kapitel 5.2.2, Tabelle 10, S. 73",
+  "setting": "shower in a dwelling; share of the respondents whose shower lacks them who say the lack impairs them, for the three mobility-aid groups in order",
+  "links": [
+   [
+    "MOB",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ],
+   [
+    "d510",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ],
+   [
+    "A-SELFCARE",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ],
+   [
+    "A-STABLE",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1020,
+  "extraction_id": 845,
+  "new_row": false,
+  "ref_id": "REF-01126",
+  "german": "Ich kann alle Tasten im und am Fahrstuhl gut erkennen und bedienen. 30,0 % (9) 38,9 % (7)",
+  "english": "I can easily make out and work all the buttons in and at the lift. [does (rather) not apply and that impairs me, share of those whose home lacks it] 30.0 % (9) of respondents with a severe visual impairment, 38.9 % (7) of deaf respondents",
+  "subject": {
+   "canonical_en": "accessible lift",
+   "definition": "Elevator meeting accessibility standards"
+  },
+  "value": "Ich kann alle Tasten im und am Fahrstuhl gut erkennen und bedienen.",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01126"
+  ],
+  "where": "Kapitel 5.3.2, Tabelle 14, S. 81",
+  "setting": "lift in a building with dwellings; share of the respondents whose lift lacks it who say the lack impairs them, people with low vision first, deaf people second; very few answers",
+  "links": [
+   [
+    "BLIND",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "b210",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "A-NOSIGHT",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1021,
+  "extraction_id": 890,
+  "new_row": false,
+  "ref_id": "REF-01126",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Die Klingelschilder sind kontrastreich gestaltet und ohne Blendung durch Licht gut zu erkennen. 21,1 % gesamt; sehbehindert GdB >80 25,0 (40); gehörlos GdB >80 16,3 (13)",
+  "english": "it does (rather) not apply and that impairs me, in per cent with the number of persons affected: The name plates at the bells have strong contrast and are easy to make out without glare from light. 21.1 % overall; people with a visual impairment, degree of disability above 80, 25.0 (40); deaf, degree of disability above 80, 16.3 (13)",
+  "subject": {
+   "canonical_en": "LRV contrast",
+   "definition": "Light Reflectance Value difference between adjacent surfaces"
+  },
+  "value": "Die Klingelschilder sind kontrastreich gestaltet und ohne Blendung durch Licht gut zu erkennen.",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01126"
+  ],
+  "where": "Kapitel 5.3.2, Tabelle 15, S. 83",
+  "setting": "entrance of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them",
+  "links": [
+   [
+    "BLIND",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "b210",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "A-NOSIGHT",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1022,
+  "extraction_id": 705,
+  "new_row": false,
+  "ref_id": "REF-01126",
+  "german": "Lichte Höhe mindestens 220 cm taktile oder akustische Erfassbarkeit niedrigerer nicht begehbarer Bereiche",
+  "english": "Clear height at least 220 cm; lower areas, which cannot be walked through, to be detectable by touch or hearing.",
+  "subject": {
+   "canonical_en": "headroom clearance",
+   "definition": "Unobstructed vertical dimension above a route or usable floor area"
+  },
+  "value": "220",
+  "unit": "cm",
+  "comparator": ">=",
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "committee_assertion",
+   "REF-01040"
+  ],
+  "where": "Kriterienkatalog, Sehbehindert/Blind; U 15, S. 196",
+  "setting": "places in front of a dwelling where a person could strike their head",
+  "links": [
+   [
+    "BLIND",
+    "heading",
+    "Sehbehindert/Blind",
+    null,
+    null
+   ],
+   [
+    "b210",
+    "heading",
+    "Sehbehindert/Blind",
+    null,
+    null
+   ],
+   [
+    "A-NOSIGHT",
+    "heading",
+    "Sehbehindert/Blind",
+    null,
+    null
+   ],
+   [
+    "A-SIZE",
+    "heading",
+    "Sehbehindert/Blind",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1024,
+  "extraction_id": 1011,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Der Müllcontainer ist für mich ohne Hindernisse erreichbar und zu benutzen. 29,1 % gesamt; HMG 1 32,3 (123); HMG 2 32,1 (53); HMG 3 31,7 (60)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: I can reach and use the refuse container without obstacles. 29.1 % overall; group 1 32.3 (123); group 2 32.1 (53); group 3 31.7 (60)",
+  "subject": {
+   "canonical_en": "reach height",
+   "definition": "Height above the floor of a control, fitting or object that a person operates or takes hold of."
+  },
+  "value": "Der Müllcontainer ist für mich ohne Hindernisse erreichbar und zu benutzen.",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01126"
+  ],
+  "where": "Kapitel 5.2.2, Tabelle 9, S. 71",
+  "setting": "refuse container of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "links": [
+   [
+    "MOB",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ],
+   [
+    "d445",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ],
+   [
+    "d465",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ],
+   [
+    "A-REACH",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1025,
+  "extraction_id": 1012,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Das Waschbecken ist für mich gut mit meinem Hilfsmittel erreichbar. 19,1 % gesamt; HMG 1 22,3 (61); HMG 2 26,8 (22); HMG 3 34,4 (33)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: I can easily reach the washbasin with my aid. 19.1 % overall; group 1 22.3 (61); group 2 26.8 (22); group 3 34.4 (33)",
+  "subject": {
+   "canonical_en": "movement space",
+   "definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle."
+  },
+  "value": "Das Waschbecken ist für mich gut mit meinem Hilfsmittel erreichbar.",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01126"
+  ],
+  "where": "Kapitel 5.2.2, Tabelle 9, S. 71",
+  "setting": "bathroom of a dwelling: reaching the washbasin with a mobility aid; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "links": [
+   [
+    "MOB",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ],
+   [
+    "d465",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ],
+   [
+    "A-REACH",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1026,
+  "extraction_id": 1013,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Die Handläufe sind gut zu greifen und ich kann sicher daran gehen. 18,6 % gesamt; HMG 1 26,9 (47); HMG 2 21,1 (16); HMG 3 16,5 (14)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: The handrails are easy to grip and I can walk safely along them. 18.6 % overall; group 1 26.9 (47); group 2 21.1 (16); group 3 16.5 (14)",
+  "subject": {
+   "canonical_en": "handrail",
+   "definition": "A rail along a stair, ramp or route, held for support and guidance."
+  },
+  "value": "Die Handläufe sind gut zu greifen und ich kann sicher daran gehen.",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01126"
+  ],
+  "where": "Kapitel 5.2.2, Tabelle 9, S. 71",
+  "setting": "stairs of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "links": [
+   [
+    "MOB",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ],
+   [
+    "d450",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ],
+   [
+    "A-STABLE",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1027,
+  "extraction_id": 1014,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Der Türöffner ist für mich gut erreichbar. 16,4 % gesamt; HMG 1 18,5 (35); HMG 2 21,0 (17); HMG 3 25,0 (26)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: The door opener is easy for me to reach. 16.4 % overall; group 1 18.5 (35); group 2 21.0 (17); group 3 25.0 (26)",
+  "subject": {
+   "canonical_en": "reach height",
+   "definition": "Height above the floor of a control, fitting or object that a person operates or takes hold of."
+  },
+  "value": "Der Türöffner ist für mich gut erreichbar.",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01126"
+  ],
+  "where": "Kapitel 5.2.2, Tabelle 9, S. 71",
+  "setting": "door opener in a dwelling; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "links": [
+   [
+    "MOB",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ],
+   [
+    "d445",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ],
+   [
+    "d465",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ],
+   [
+    "A-REACH",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1028,
+  "extraction_id": 1015,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Ich kann auf dem WC sicher sitzen. 16,3 % gesamt; HMG 1 16,7 (11); HMG 2 11,1 (5); HMG 3 18,0 (9)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: I can sit safely on the toilet. 16.3 % overall; group 1 16.7 (11); group 2 11.1 (5); group 3 18.0 (9)",
+  "subject": {
+   "canonical_en": "grab bar",
+   "definition": "Support rail for transfer and balance in bathrooms"
+  },
+  "value": "Ich kann auf dem WC sicher sitzen.",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01126"
+  ],
+  "where": "Kapitel 5.2.2, Tabelle 9, S. 71",
+  "setting": "toilet of a dwelling; the catalogue answers the question with something to lean on; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "links": [
+   [
+    "MOB",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ],
+   [
+    "d530",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ],
+   [
+    "A-SELFCARE",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ],
+   [
+    "A-STABLE",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1029,
+  "extraction_id": 1016,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: In meiner Küche ist ausreichend Platz für einen Essplatz, den ich auch mit meinem Hilfsmittel gut nutzen kann. 13,8 % gesamt; HMG 1 15,9 (55); HMG 2 17,5 (18); HMG 3 19,0 (22)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: In my kitchen there is enough space for a place to eat that I can use well with my aid too. 13.8 % overall; group 1 15.9 (55); group 2 17.5 (18); group 3 19.0 (22)",
+  "subject": {
+   "canonical_en": "movement space",
+   "definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle."
+  },
+  "value": "In meiner Küche ist ausreichend Platz für einen Essplatz, den ich auch mit meinem Hilfsmittel gut nutzen kann.",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01126"
+  ],
+  "where": "Kapitel 5.2.2, Tabelle 9, S. 72",
+  "setting": "kitchen of a dwelling: a place to eat; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "links": [
+   [
+    "MOB",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ],
+   [
+    "d465",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ],
+   [
+    "A-REACH",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1030,
+  "extraction_id": 1017,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Der Balkon/Terrasse ist ausreichend groß, dass ich mich mit meinem Hilfsmittel problemlos bewegen kann. 12,9 % gesamt; HMG 1 16,7 (73); HMG 2 14,0 (17); HMG 3 20,3 (26)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: The balcony or terrace is large enough for me to move with my aid without problems. 12.9 % overall; group 1 16.7 (73); group 2 14.0 (17); group 3 20.3 (26)",
+  "subject": {
+   "canonical_en": "movement space",
+   "definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle."
+  },
+  "value": "Der Balkon/Terrasse ist ausreichend groß, dass ich mich mit meinem Hilfsmittel problemlos bewegen kann.",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01126"
+  ],
+  "where": "Kapitel 5.2.2, Tabelle 9, S. 72",
+  "setting": "balcony or terrace of a dwelling; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "links": [
+   [
+    "MOB",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ],
+   [
+    "d465",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ],
+   [
+    "A-REACH",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1031,
+  "extraction_id": 1018,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Der Wasserhahn an der Spüle kann mit einer Hand bedient werden. 10,5 % gesamt; HMG 1 10,2 (10); HMG 2 25,0 (6); HMG 3 21,6 (11)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: The tap at the sink can be worked with one hand. 10.5 % overall; group 1 10.2 (10); group 2 25.0 (6); group 3 21.6 (11)",
+  "subject": {
+   "canonical_en": "single-lever tap",
+   "definition": "A tap worked with one lever and one hand."
+  },
+  "value": "Der Wasserhahn an der Spüle kann mit einer Hand bedient werden.",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01126"
+  ],
+  "where": "Kapitel 5.2.2, Tabelle 9, S. 72",
+  "setting": "kitchen of a dwelling: tap at the sink; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "links": [
+   [
+    "MOB",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ],
+   [
+    "d445",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ],
+   [
+    "A-REACH",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1032,
+  "extraction_id": 1019,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent (%) mit Anzahl der beeinträchtigten Personen: Es gibt einen gesonderten Abstellplatz oder -raum für das Hilfsmittel. 9,8 % gesamt; HMG 1 10,2 (64); HMG 2 12,6 (22); HMG 3 15,4 (29)",
+  "english": "it does (rather) not apply and that impairs me, in per cent (%) with the number of persons affected: There is a separate place or room to leave the aid. 9.8 % overall; group 1 10.2 (64); group 2 12.6 (22); group 3 15.4 (29)",
+  "subject": {
+   "canonical_en": "additional space for aids and assistance",
+   "definition": "Floor space beyond the usual allowance for a wheelchair, rollator, personal assistant, assistance dog or medical device."
+  },
+  "value": "Es gibt einen gesonderten Abstellplatz oder -raum für das Hilfsmittel.",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01126"
+  ],
+  "where": "Kapitel 5.2.2, Tabelle 9, S. 72",
+  "setting": "building with dwellings: where the mobility aid is left; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "links": [
+   [
+    "MOB",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ],
+   [
+    "d465",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ],
+   [
+    "A-REACH",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1033,
+  "extraction_id": 1020,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Die Hausnummer und andere Schilder sind gut zu erkennen. 23,0 % gesamt; sehbehindert GdB >80 25,4 (35); gehörlos GdB >80 26,3 (15)",
+  "english": "it does (rather) not apply and that impairs me, in per cent with the number of persons affected: The house number and other signs are easy to make out. 23.0 % overall; people with a visual impairment, degree of disability above 80, 25.4 (35); deaf, degree of disability above 80, 26.3 (15)",
+  "subject": {
+   "canonical_en": "wayfinding",
+   "definition": "System enabling navigation through built environment"
+  },
+  "value": "Die Hausnummer und andere Schilder sind gut zu erkennen.",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01126"
+  ],
+  "where": "Kapitel 5.3.2, Tabelle 15, S. 83",
+  "setting": "entrance of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them",
+  "links": [
+   [
+    "BLIND",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "b210",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "d460",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "A-NOSIGHT",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1034,
+  "extraction_id": 1021,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Der Hauseingang ist gut zu erkennen und leicht zu finden. 20,0 % gesamt; sehbehindert GdB >80 20,0 (8); gehörlos GdB >80 9,1 (2)",
+  "english": "it does (rather) not apply and that impairs me, in per cent with the number of persons affected: The entrance to the building is easy to make out and easy to find. 20.0 % overall; people with a visual impairment, degree of disability above 80, 20.0 (8); deaf, degree of disability above 80, 9.1 (2)",
+  "subject": {
+   "canonical_en": "wayfinding",
+   "definition": "System enabling navigation through built environment"
+  },
+  "value": "Der Hauseingang ist gut zu erkennen und leicht zu finden.",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01126"
+  ],
+  "where": "Kapitel 5.3.2, Tabelle 15, S. 83",
+  "setting": "entrance of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them",
+  "links": [
+   [
+    "BLIND",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "b210",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "d460",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "A-NOSIGHT",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1035,
+  "extraction_id": 1022,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Die Beleuchtung ist ausreichend hell und blendet nicht. 19,6 % gesamt; sehbehindert GdB >80 25,7 (9); gehörlos GdB >80 17,4 (4)",
+  "english": "it does (rather) not apply and that impairs me, in per cent with the number of persons affected: The lighting is bright enough and does not dazzle. 19.6 % overall; people with a visual impairment, degree of disability above 80, 25.7 (9); deaf, degree of disability above 80, 17.4 (4)",
+  "subject": {
+   "canonical_en": "glare-free lighting",
+   "definition": "Lighting that is bright enough and does not dazzle, directly or by reflection."
+  },
+  "value": "Die Beleuchtung ist ausreichend hell und blendet nicht.",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01126"
+  ],
+  "where": "Kapitel 5.3.2, Tabelle 15, S. 83",
+  "setting": "kitchen of a dwelling; share of the respondents whose home lacks it who say the lack impairs them",
+  "links": [
+   [
+    "BLIND",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "b210",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "A-NOSIGHT",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1036,
+  "extraction_id": 1023,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Die Beleuchtung am Spiegel ist ausreichend hell und blendet nicht. 15,4 % gesamt; sehbehindert GdB >80 15,3 (9); gehörlos GdB >80 18,4 (7)",
+  "english": "it does (rather) not apply and that impairs me, in per cent with the number of persons affected: The lighting at the mirror is bright enough and does not dazzle. 15.4 % overall; people with a visual impairment, degree of disability above 80, 15.3 (9); deaf, degree of disability above 80, 18.4 (7)",
+  "subject": {
+   "canonical_en": "glare-free lighting",
+   "definition": "Lighting that is bright enough and does not dazzle, directly or by reflection."
+  },
+  "value": "Die Beleuchtung am Spiegel ist ausreichend hell und blendet nicht.",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01126"
+  ],
+  "where": "Kapitel 5.3.2, Tabelle 15, S. 83",
+  "setting": "bathroom of a dwelling; share of the respondents whose home lacks it who say the lack impairs them",
+  "links": [
+   [
+    "BLIND",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "b210",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "A-NOSIGHT",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1037,
+  "extraction_id": 1024,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Die Beleuchtung in der Wohnung ist für mich ausreichend und blendet nicht. 14,2 % gesamt; sehbehindert GdB >80 15,2 (7); gehörlos GdB >80 11,1 (3)",
+  "english": "it does (rather) not apply and that impairs me, in per cent with the number of persons affected: The lighting in the dwelling is sufficient for me and does not dazzle. 14.2 % overall; people with a visual impairment, degree of disability above 80, 15.2 (7); deaf, degree of disability above 80, 11.1 (3)",
+  "subject": {
+   "canonical_en": "glare-free lighting",
+   "definition": "Lighting that is bright enough and does not dazzle, directly or by reflection."
+  },
+  "value": "Die Beleuchtung in der Wohnung ist für mich ausreichend und blendet nicht.",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01126"
+  ],
+  "where": "Kapitel 5.3.2, Tabelle 15, S. 83",
+  "setting": "dwelling; share of the respondents whose home lacks it who say the lack impairs them",
+  "links": [
+   [
+    "BLIND",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "b210",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "A-NOSIGHT",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1038,
+  "extraction_id": 1025,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Stufen und Schwellen sind in meiner Wohnung nicht vorhanden bzw. sind leicht zu erkennen. 18,9 % gesamt; sehbehindert GdB >80 20,3 (16); gehörlos GdB >80 15,9 (11)",
+  "english": "it does (rather) not apply and that impairs me, in per cent with the number of persons affected: There are no steps or thresholds in my dwelling, or they are easy to make out. 18.9 % overall; people with a visual impairment, degree of disability above 80, 20.3 (16); deaf, degree of disability above 80, 15.9 (11)",
+  "subject": {
+   "canonical_en": "level threshold",
+   "definition": "Zero-step entry at doorway"
+  },
+  "value": "Stufen und Schwellen sind in meiner Wohnung nicht vorhanden bzw. sind leicht zu erkennen.",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01126"
+  ],
+  "where": "Kapitel 5.3.2, Tabelle 15, S. 83",
+  "setting": "dwelling; steps and thresholds that are absent or easy to make out; share of the respondents whose home lacks it who say the lack impairs them",
+  "links": [
+   [
+    "BLIND",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "b210",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "d450",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "A-NOSIGHT",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "A-STABLE",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1039,
+  "extraction_id": 1026,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Ich habe eine Gegensprechanlage mit Bild. Man erkennt wer an der Haustür steht. 13,2 % gesamt; sehbehindert GdB >80 7,5 (14); gehörlos GdB >80 19,7 (58)",
+  "english": "it does (rather) not apply and that impairs me, in per cent with the number of persons affected: I have an intercom with a picture. One can see who is at the entrance door. 13.2 % overall; people with a visual impairment, degree of disability above 80, 7.5 (14); deaf, degree of disability above 80, 19.7 (58)",
+  "subject": {
+   "canonical_en": "two-senses principle",
+   "definition": "Every item of information is given to at least two of hearing, sight and touch, so that a person without one of them still receives it."
+  },
+  "value": "Ich habe eine Gegensprechanlage mit Bild. Man erkennt wer an der Haustür steht.",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01126"
+  ],
+  "where": "Kapitel 5.3.2, Tabelle 15, S. 83",
+  "setting": "intercom at the entrance of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them",
+  "links": [
+   [
+    "DEAF",
+    "study_participants",
+    "registered as deaf, and hard-of-hearing people",
+    null,
+    null
+   ],
+   [
+    "b230",
+    "study_participants",
+    "registered as deaf, and hard-of-hearing people",
+    null,
+    null
+   ],
+   [
+    "A-NOSOUND",
+    "study_participants",
+    "registered as deaf, and hard-of-hearing people",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1040,
+  "extraction_id": 1027,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Die Klingelschilder sind auch durch Abtasten lesbar. 11,6 % gesamt; sehbehindert GdB >80 16,3 (37); gehörlos GdB >80 9,4 (13)",
+  "english": "it does (rather) not apply and that impairs me, in per cent with the number of persons affected: The name plates at the bells can also be read by touch. 11.6 % overall; people with a visual impairment, degree of disability above 80, 16.3 (37); deaf, degree of disability above 80, 9.4 (13)",
+  "subject": {
+   "canonical_en": "two-senses principle",
+   "definition": "Every item of information is given to at least two of hearing, sight and touch, so that a person without one of them still receives it."
+  },
+  "value": "Die Klingelschilder sind auch durch Abtasten lesbar.",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01126"
+  ],
+  "where": "Kapitel 5.3.2, Tabelle 15, S. 84",
+  "setting": "name plates at the bells of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them",
+  "links": [
+   [
+    "BLIND",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "b210",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "A-NOSIGHT",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "A-TACTILE",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1041,
+  "extraction_id": 1028,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Der Anfang und das Ende der Rampe sind gut und sicher zu erkennen. 9,1 % gesamt; sehbehindert GdB >80 12,3 (14); gehörlos GdB >80 10,0 (8)",
+  "english": "it does (rather) not apply and that impairs me, in per cent with the number of persons affected: The beginning and the end of the ramp can be made out well and safely. 9.1 % overall; people with a visual impairment, degree of disability above 80, 12.3 (14); deaf, degree of disability above 80, 10.0 (8)",
+  "subject": {
+   "canonical_en": "LRV contrast",
+   "definition": "Light Reflectance Value difference between adjacent surfaces"
+  },
+  "value": "Der Anfang und das Ende der Rampe sind gut und sicher zu erkennen.",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01126"
+  ],
+  "where": "Kapitel 5.3.2, Tabelle 15, S. 84",
+  "setting": "ramp of a building with dwellings; the catalogue answers the question with contrast; no contrast value is given; share of the respondents whose home lacks it who say the lack impairs them",
+  "links": [
+   [
+    "BLIND",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "b210",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "A-NOSIGHT",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1042,
+  "extraction_id": 1029,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Man kann den Hauseingang gut finden, weil es am Weg Begrenzungen gibt, an denen man entlangtasten kann. 9,1 % gesamt; sehbehindert GdB >80 11,4 (13); gehörlos GdB >80 9,5 (7)",
+  "english": "it does (rather) not apply and that impairs me, in per cent with the number of persons affected: One can find the entrance easily because there are edges along the path that one can feel one's way along. 9.1 % overall; people with a visual impairment, degree of disability above 80, 11.4 (13); deaf, degree of disability above 80, 9.5 (7)",
+  "subject": {
+   "canonical_en": "haptic affordance",
+   "definition": "Environmental feature conveying information or action possibility through touch"
+  },
+  "value": "Man kann den Hauseingang gut finden, weil es am Weg Begrenzungen gibt, an denen man entlangtasten kann.",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01126"
+  ],
+  "where": "Kapitel 5.3.2, Tabelle 15, S. 84",
+  "setting": "path to the entrance of a building with dwellings; share of the respondents whose home lacks it who say the lack impairs them",
+  "links": [
+   [
+    "BLIND",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "b210",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "d460",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "A-NOSIGHT",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "A-TACTILE",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1043,
+  "extraction_id": 1030,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Bereiche an denen man sich den Kopf stoßen kann, sind mit dem Langstock gut zu ertasten. 8,6 % gesamt; sehbehindert GdB >80 11,0 (15); gehörlos GdB >80 9,2 (9)",
+  "english": "it does (rather) not apply and that impairs me, in per cent with the number of persons affected: Places where one can hit one's head can easily be felt with the long cane. 8.6 % overall; people with a visual impairment, degree of disability above 80, 11.0 (15); deaf, degree of disability above 80, 9.2 (9)",
+  "subject": {
+   "canonical_en": "headroom clearance",
+   "definition": "Unobstructed vertical dimension above a route or usable floor area"
+  },
+  "value": "Bereiche an denen man sich den Kopf stoßen kann, sind mit dem Langstock gut zu ertasten.",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01126"
+  ],
+  "where": "Kapitel 5.3.2, Tabelle 15, S. 84",
+  "setting": "places in front of a dwelling where a person could strike their head; share of the respondents whose home lacks it who say the lack impairs them",
+  "links": [
+   [
+    "BLIND",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "b210",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "A-NOSIGHT",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "A-TACTILE",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1044,
+  "extraction_id": 1031,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Die Küchenmöbel sind kontrastreich zum Boden, zur Arbeitsfläche und zur Wand gestaltet. 5,9 % gesamt; sehbehindert GdB >80 3,4 (2); gehörlos GdB >80 4,7 (2)",
+  "english": "it does (rather) not apply and that impairs me, in per cent with the number of persons affected: The kitchen furniture contrasts strongly with the floor, the worktop and the wall. 5.9 % overall; people with a visual impairment, degree of disability above 80, 3.4 (2); deaf, degree of disability above 80, 4.7 (2)",
+  "subject": {
+   "canonical_en": "LRV contrast",
+   "definition": "Light Reflectance Value difference between adjacent surfaces"
+  },
+  "value": "Die Küchenmöbel sind kontrastreich zum Boden, zur Arbeitsfläche und zur Wand gestaltet.",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01126"
+  ],
+  "where": "Kapitel 5.3.2, Tabelle 15, S. 84",
+  "setting": "kitchen of a dwelling; no contrast value is given; share of the respondents whose home lacks it who say the lack impairs them",
+  "links": [
+   [
+    "BLIND",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "b210",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "A-NOSIGHT",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1045,
+  "extraction_id": 1032,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Ausstattungselemente wie WC, Dusche und Waschbecken heben sich farblich kontrastierend von ihrer Umgebung ab. 5,7 % gesamt; sehbehindert GdB >80 7,7 (13); gehörlos GdB >80 9,6 (11)",
+  "english": "it does (rather) not apply and that impairs me, in per cent with the number of persons affected: Fittings such as toilet, shower and washbasin stand out from their surroundings by contrasting colour. 5.7 % overall; people with a visual impairment, degree of disability above 80, 7.7 (13); deaf, degree of disability above 80, 9.6 (11)",
+  "subject": {
+   "canonical_en": "LRV contrast",
+   "definition": "Light Reflectance Value difference between adjacent surfaces"
+  },
+  "value": "Ausstattungselemente wie WC, Dusche und Waschbecken heben sich farblich kontrastierend von ihrer Umgebung ab.",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01126"
+  ],
+  "where": "Kapitel 5.3.2, Tabelle 15, S. 84",
+  "setting": "bathroom of a dwelling; no contrast value is given; share of the respondents whose home lacks it who say the lack impairs them",
+  "links": [
+   [
+    "BLIND",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "b210",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "A-NOSIGHT",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1046,
+  "extraction_id": 1033,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Türen und Türklinken sind kontrastreich gestaltet. 4,1 % gesamt; sehbehindert GdB >80 4,5 (5); gehörlos GdB >80 2,6 (2)",
+  "english": "it does (rather) not apply and that impairs me, in per cent with the number of persons affected: Doors and door handles are designed with strong contrast. 4.1 % overall; people with a visual impairment, degree of disability above 80, 4.5 (5); deaf, degree of disability above 80, 2.6 (2)",
+  "subject": {
+   "canonical_en": "LRV contrast",
+   "definition": "Light Reflectance Value difference between adjacent surfaces"
+  },
+  "value": "Türen und Türklinken sind kontrastreich gestaltet.",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01126"
+  ],
+  "where": "Kapitel 5.3.2, Tabelle 15, S. 84",
+  "setting": "dwelling; no contrast value is given; share of the respondents whose home lacks it who say the lack impairs them",
+  "links": [
+   [
+    "BLIND",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "b210",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "A-NOSIGHT",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1047,
+  "extraction_id": 1034,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "es trifft (eher) nicht zu und das beeinträchtigt mich in Prozent mit Anzahl der beeinträchtigten Personen: Die Sockelleisten bzw. Wände in der Wohnung sind kontrastierend zum Fußboden gestaltet. 2,8 % gesamt; sehbehindert GdB >80 2,8 (4); gehörlos GdB >80 2,2 (2)",
+  "english": "it does (rather) not apply and that impairs me, in per cent with the number of persons affected: The skirting boards or walls in the dwelling contrast with the floor. 2.8 % overall; people with a visual impairment, degree of disability above 80, 2.8 (4); deaf, degree of disability above 80, 2.2 (2)",
+  "subject": {
+   "canonical_en": "LRV contrast",
+   "definition": "Light Reflectance Value difference between adjacent surfaces"
+  },
+  "value": "Die Sockelleisten bzw. Wände in der Wohnung sind kontrastierend zum Fußboden gestaltet.",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01126"
+  ],
+  "where": "Kapitel 5.3.2, Tabelle 15, S. 84",
+  "setting": "dwelling; no contrast value is given; share of the respondents whose home lacks it who say the lack impairs them",
+  "links": [
+   [
+    "BLIND",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "b210",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "A-NOSIGHT",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1048,
+  "extraction_id": 1035,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "Der Bodenbelag in der Dusche ist gefahrlos begeh- und befahrbar durch einen rutschhemmenden Untergrund. 15,5 % (45) 18,8 % (16) 25,6 % (21)",
+  "english": "The floor covering in the shower can be walked and rolled on without danger thanks to a slip-resistant base. [does (rather) not apply and that impairs me, share of those whose home lacks it] 15.5 % (45), 18.8 % (16), 25.6 % (21), for the three groups by mobility aid in order",
+  "subject": {
+   "canonical_en": "floor covering",
+   "definition": "The finished surface of a floor, considered for how it is walked on, rolled over, seen and heard."
+  },
+  "value": "Der Bodenbelag in der Dusche ist gefahrlos begeh- und befahrbar durch einen rutschhemmenden Untergrund.",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01126"
+  ],
+  "where": "Kapitel 5.2.2, Tabelle 10, S. 73",
+  "setting": "shower in a dwelling; share of the respondents whose home lacks it who say the lack impairs them. HMG 1 walks with an aid, HMG 2 uses a manual wheelchair, HMG 3 an electric wheelchair or a helper",
+  "links": [
+   [
+    "MOB",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ],
+   [
+    "d510",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ],
+   [
+    "A-SELFCARE",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ],
+   [
+    "A-STABLE",
+    "study_participants",
+    "registered with a walking impairment",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1049,
+  "extraction_id": 1036,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "Ich kann die Beschriftung gut erkennen bzw. ertasten. 31,0 % (13) 24,6 % (7)",
+  "english": "I can easily make out or feel the lettering. [does (rather) not apply and that impairs me, share of those whose home lacks it] 31.0 % (13) of respondents with a severe visual impairment, 24.6 % (7) of deaf respondents",
+  "subject": {
+   "canonical_en": "accessible lift",
+   "definition": "Elevator meeting accessibility standards"
+  },
+  "value": "Ich kann die Beschriftung gut erkennen bzw. ertasten.",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "participatory_finding",
+   "REF-01126"
+  ],
+  "where": "Kapitel 5.3.2, Tabelle 14, S. 81",
+  "setting": "lift of a building with dwellings: the lettering; share of the respondents whose home lacks it who say the lack impairs them",
+  "links": [
+   [
+    "BLIND",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "b210",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "A-NOSIGHT",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ],
+   [
+    "A-TACTILE",
+    "study_participants",
+    "registered as blind or with severe visual impairment",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1050,
+  "extraction_id": 1037,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "Breite mindestens 120 cm",
+  "english": "Width at least 120 cm",
+  "subject": {
+   "canonical_en": "corridor width",
+   "definition": "Clear width of accessible circulation route"
+  },
+  "value": "120",
+  "unit": "cm",
+  "comparator": ">=",
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "untraced",
+   null
+  ],
+  "where": "Kriterienkatalog, Hilfsmittelgruppe 2, mechanischer Rollstuhl; U 8, S. 170",
+  "setting": "width of a kitchen in a dwelling, for users of a manual wheelchair",
+  "links": [
+   [
+    "MOB",
+    "heading",
+    "mechanischer Rollstuhl",
+    null,
+    null
+   ],
+   [
+    "d465",
+    "heading",
+    "mechanischer Rollstuhl",
+    null,
+    null
+   ],
+   [
+    "A-REACH",
+    "heading",
+    "mechanischer Rollstuhl",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1051,
+  "extraction_id": 1038,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "Rangierfläche von 150 cm x 150 cm vor Objekten aller Art",
+  "english": "Manoeuvring space of 150 cm × 150 cm in front of objects of any kind",
+  "subject": {
+   "canonical_en": "turning circle",
+   "definition": "Space for wheelchair 360° rotation"
+  },
+  "value": "150",
+  "unit": "cm",
+  "comparator": "=",
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "untraced",
+   null
+  ],
+  "where": "Kriterienkatalog, Hilfsmittelgruppe 2, mechanischer Rollstuhl; U 17, S. 171 f.",
+  "setting": "outdoors, immediate surroundings of the dwelling, in front of objects of any kind; a square for turning, side length",
+  "links": [
+   [
+    "MOB",
+    "heading",
+    "mechanischer Rollstuhl",
+    null,
+    null
+   ],
+   [
+    "d465",
+    "heading",
+    "mechanischer Rollstuhl",
+    null,
+    null
+   ],
+   [
+    "A-REACH",
+    "heading",
+    "mechanischer Rollstuhl",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1052,
+  "extraction_id": 1039,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "Rangierfläche von > 1,85 m × 1,85 m vor Objekten aller Art",
+  "english": "Manoeuvring space of > 1.85 m × 1.85 m in front of objects of any kind",
+  "subject": {
+   "canonical_en": "turning circle",
+   "definition": "Space for wheelchair 360° rotation"
+  },
+  "value": "1.85",
+  "unit": "m",
+  "comparator": ">",
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "derived_calculation",
+   "REF-01126"
+  ],
+  "where": "Kriterienkatalog, Hilfsmittelgruppe 3, Elektro-Rollstuhl, Hilfsperson; U 15, S. 181",
+  "setting": "outdoors, immediate surroundings of the dwelling, in front of objects of any kind; a square for turning, side length",
+  "links": [
+   [
+    "MOB",
+    "heading",
+    "Elektro-Rollstuhl, Hilfsperson",
+    null,
+    null
+   ],
+   [
+    "d465",
+    "heading",
+    "Elektro-Rollstuhl, Hilfsperson",
+    null,
+    null
+   ],
+   [
+    "A-REACH",
+    "heading",
+    "Elektro-Rollstuhl, Hilfsperson",
+    null,
+    null
+   ],
+   [
+    "A-SIZE",
+    "heading",
+    "Elektro-Rollstuhl, Hilfsperson",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1053,
+  "extraction_id": 1041,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "Optisches oder Vibrationssignal beim Klingeln",
+  "english": "A visible or vibrating signal when the bell is rung",
+  "subject": {
+   "canonical_en": "visual signal of a visitor or call",
+   "definition": "A light that shows a person that someone is entering, at the door or calling."
+  },
+  "value": "Optisches oder Vibrationssignal beim Klingeln",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "untraced",
+   null
+  ],
+  "where": "Kriterienkatalog, Hörbehindert/Gehörlos; U 8, S. 190",
+  "setting": "dwelling",
+  "links": [
+   [
+    "DEAF",
+    "heading",
+    "Hörbehindert/Gehörlos",
+    null,
+    null
+   ],
+   [
+    "b230",
+    "heading",
+    "Hörbehindert/Gehörlos",
+    null,
+    null
+   ],
+   [
+    "A-NOSOUND",
+    "heading",
+    "Hörbehindert/Gehörlos",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1054,
+  "extraction_id": 1042,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "optische oder fühlbare Anzeige der Türfreigabe",
+  "english": "A visible or tactile sign that the door has been released",
+  "subject": {
+   "canonical_en": "visible or tactile sign that a door is released",
+   "definition": "A light or vibration that shows that an electrically locked door can now be opened."
+  },
+  "value": "optische oder fühlbare Anzeige der Türfreigabe",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "untraced",
+   null
+  ],
+  "where": "Kriterienkatalog, Hörbehindert/Gehörlos; U 2, S. 189",
+  "setting": "electrically released entrance door of a building with dwellings",
+  "links": [
+   [
+    "DEAF",
+    "heading",
+    "Hörbehindert/Gehörlos",
+    null,
+    null
+   ],
+   [
+    "b230",
+    "heading",
+    "Hörbehindert/Gehörlos",
+    null,
+    null
+   ],
+   [
+    "A-NOSOUND",
+    "heading",
+    "Hörbehindert/Gehörlos",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1055,
+  "extraction_id": 1043,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "von außen entriegelbar",
+  "english": "can be unlocked from outside",
+  "subject": {
+   "canonical_en": "bathroom door that opens outward and unlocks from outside",
+   "definition": "A bathroom door that does not swing into the room and can be unlocked from outside, so that a person who has fallen can be reached."
+  },
+  "value": "von außen entriegelbar",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "committee_assertion",
+   "REF-01040"
+  ],
+  "where": "Kriterienkatalog, Hilfsmittelgruppe 1, gehend mit Hilfsmittel; W 7, S. 167",
+  "setting": "bathroom of a dwelling; hinged doors open outwards, a sliding door is possible; indispensable for group 3 (U 20, page 182)",
+  "links": [
+   [
+    "MOB",
+    "heading",
+    "gehend mit Hilfsmittel",
+    null,
+    null
+   ],
+   [
+    "d510",
+    "heading",
+    "gehend mit Hilfsmittel",
+    null,
+    null
+   ],
+   [
+    "A-SELFCARE",
+    "heading",
+    "gehend mit Hilfsmittel",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1056,
+  "extraction_id": 1044,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "Tastbarkeit der Schilder",
+  "english": "Plates that can be felt",
+  "subject": {
+   "canonical_en": "haptic affordance",
+   "definition": "Environmental feature conveying information or action possibility through touch"
+  },
+  "value": "Tastbarkeit der Schilder",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "untraced",
+   null
+  ],
+  "where": "Kriterienkatalog, Sehbehindert/Blind; N 6, S. 197",
+  "setting": "name plates at the bells of a building with dwellings",
+  "links": [
+   [
+    "BLIND",
+    "heading",
+    "Sehbehindert/Blind",
+    null,
+    null
+   ],
+   [
+    "b210",
+    "heading",
+    "Sehbehindert/Blind",
+    null,
+    null
+   ],
+   [
+    "A-NOSIGHT",
+    "heading",
+    "Sehbehindert/Blind",
+    null,
+    null
+   ],
+   [
+    "A-TACTILE",
+    "heading",
+    "Sehbehindert/Blind",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1057,
+  "extraction_id": 1040,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "Gegensprechanlage mit visueller Anzeige der Hörbereitschaft der Gegenseite, 2-Sinne Prinzip",
+  "english": "Intercom with a visible sign that the other side is ready to listen; 2-senses principle",
+  "subject": {
+   "canonical_en": "two-senses principle",
+   "definition": "Every item of information is given to at least two of hearing, sight and touch, so that a person without one of them still receives it."
+  },
+  "value": "visueller Anzeige der Hörbereitschaft der Gegenseite",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "untraced",
+   null
+  ],
+  "where": "Kriterienkatalog, Hörbehindert/Gehörlos; U 6, S. 190",
+  "setting": "intercom at the entrance of a building with dwellings",
+  "links": [
+   [
+    "DEAF",
+    "heading",
+    "Hörbehindert/Gehörlos",
+    null,
+    null
+   ],
+   [
+    "b230",
+    "heading",
+    "Hörbehindert/Gehörlos",
+    null,
+    null
+   ],
+   [
+    "A-NOSOUND",
+    "heading",
+    "Hörbehindert/Gehörlos",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1058,
+  "extraction_id": 1045,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "Tabelle 1 – Flächenbedarf verschiedener Nutzer mit und ohne Hilfsmittel/Hilfsperson, Wendekreis/Bewegungsfläche: mit 2 Unterarmstützen (Gehstöcken) 1200 x 1200",
+  "english": "Table 1 – Space needed by different users with and without aid or helper, turning circle/movement space: with 2 forearm crutches 1200 × 1200",
+  "subject": {
+   "canonical_en": "movement space",
+   "definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle."
+  },
+  "value": "1200",
+  "unit": "mm",
+  "comparator": "=",
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "committee_assertion",
+   "REF-01040"
+  ],
+  "where": "Kapitel 3.2.1, Tabelle 1, S. 17",
+  "setting": "room to turn or move with two forearm crutches; a square, side length; the table cites DIN 18040",
+  "links": [
+   [
+    "MOB",
+    "named_in_text",
+    "mit 2 Unterarmstützen",
+    null,
+    null
+   ],
+   [
+    "d450",
+    "named_in_text",
+    "mit 2 Unterarmstützen",
+    null,
+    null
+   ],
+   [
+    "A-REACH",
+    "named_in_text",
+    "mit 2 Unterarmstützen",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1059,
+  "extraction_id": 1046,
+  "new_row": true,
+  "ref_id": "REF-01126",
+  "german": "Tabelle 1 – Flächenbedarf verschiedener Nutzer mit und ohne Hilfsmittel/Hilfsperson, Wendekreis/Bewegungsfläche: mit 2 Unterarmstützen (Gehstöcken) 1300 x 1300",
+  "english": "Table 1 – Space needed by different users with and without aid or helper, turning circle/movement space: with 2 forearm crutches 1300 × 1300",
+  "subject": {
+   "canonical_en": "movement space",
+   "definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle."
+  },
+  "value": "1300",
+  "unit": "mm",
+  "comparator": "=",
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "untraced",
+   null
+  ],
+  "where": "Kapitel 3.2.1, Tabelle 1, S. 17",
+  "setting": "room to turn or move with two forearm crutches; a square, side length; the table cites Pressalit Care",
+  "links": [
+   [
+    "MOB",
+    "named_in_text",
+    "mit 2 Unterarmstützen",
+    null,
+    null
+   ],
+   [
+    "d450",
+    "named_in_text",
+    "mit 2 Unterarmstützen",
+    null,
+    null
+   ],
+   [
+    "A-REACH",
+    "named_in_text",
+    "mit 2 Unterarmstützen",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1063,
+  "extraction_id": 1050,
+  "new_row": true,
+  "ref_id": "REF-01128",
+  "german": "Um die Überwindung von Kanten beim Überqueren einer Fahrbahn unnötig zu machen und dennoch die Sicherheitsanforderungen sehgeschädigter Menschen zu berücksichtigen, sollten Überquerungsstellen mit differenzierten Bordhöhen errichtet werden. Diese weisen im Überquerungsbereich sowohl eine Nullabsenkung für gehbehinderte Menschen als auch einen Hochbord für sehbehinderte Nutzer aufweisen",
+  "english": "To make it unnecessary to get over edges when crossing a road, and still take account of the safety needs of people with a visual impairment, crossings with differentiated kerb heights should be built. In the crossing area these have both a part lowered to zero for people with a walking impairment and a raised kerb for users with a visual impairment",
+  "subject": {
+   "canonical_en": "crossing with a level part and a raised kerb side by side",
+   "definition": "A street crossing with one part flush with the road for people who walk or roll with difficulty, and one part with a kerb that a cane can find."
+  },
+  "value": "sollten Überquerungsstellen mit differenzierten Bordhöhen errichtet werden",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "untraced",
+   null
+  ],
+  "where": "3, S. 7",
+  "setting": "street crossing",
+  "links": [
+   [
+    "MOB",
+    "named_in_text",
+    "gehbehinderte Menschen",
+    null,
+    null
+   ],
+   [
+    "d450",
+    "named_in_text",
+    "gehbehinderte Menschen",
+    null,
+    null
+   ],
+   [
+    "d465",
+    "named_in_text",
+    "gehbehinderte Menschen",
+    null,
+    null
+   ],
+   [
+    "A-REACH",
+    "named_in_text",
+    "gehbehinderte Menschen",
+    null,
+    null
+   ],
+   [
+    "BLIND",
+    "named_in_text",
+    "sehbehinderte Nutzer",
+    null,
+    null
+   ],
+   [
+    "b210",
+    "named_in_text",
+    "sehbehinderte Nutzer",
+    null,
+    null
+   ],
+   [
+    "d460",
+    "named_in_text",
+    "sehbehinderte Nutzer",
+    null,
+    null
+   ],
+   [
+    "A-NOSIGHT",
+    "named_in_text",
+    "sehbehinderte Nutzer",
+    null,
+    null
+   ],
+   [
+    "A-TACTILE",
+    "named_in_text",
+    "sehbehinderte Nutzer",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1064,
+  "extraction_id": 807,
+  "new_row": false,
+  "ref_id": "REF-01128",
+  "german": "Die u. U. stark verringerte Gehgeschwindigkeit (Abbildung 5) sollte bei der Berechnung von Räumzeiten an signalisierten Überquerungsstellen mindestens auf Hauptrouten älterer Menschen – beispielsweise durch die Ermöglichung der Anforderung einer verlängerten Grün- bzw. Zwischenzeit – stärker berücksichtigt werden.",
+  "english": "The walking speed, which may be much reduced (figure 5), should be given more weight in calculating clearance times at crossings with signals, at least on the main routes of older people – for example by letting people request a longer green or intergreen time",
+  "subject": {
+   "canonical_en": "temporal accessibility and pacing",
+   "definition": "Time as an access dimension: dwell time, queueing, rest intervals and self-paced progression"
+  },
+  "value": "Die u. U. stark verringerte Gehgeschwindigkeit (Abbildung 5) sollte bei der Berechnung von Räumzeiten an signalisierten Überquerungsstellen mindestens auf Hauptrouten älterer Menschen – beispielsweise durch die Ermöglichung der Anforderung einer verlängerten Grün- bzw. Zwischenzeit – stärker berücksichtigt werden.",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "untraced",
+   null
+  ],
+  "where": "3, S. 8",
+  "setting": "street crossings with signals, on the main routes of older people; the authors give 1.0 m/s for wheelchair users and down to 0.6 m/s for others, figures that wait on a unit",
+  "links": [
+   [
+    "MOB",
+    "context",
+    "Rollstuhl- und insbesondere Rollatornutzer benötigen bei Überquerungen längere Räumzeiten",
+    "The figure the sentence points to says that wheelchair and above all rollator users need longer clearance times",
+    null
+   ],
+   [
+    "d450",
+    "context",
+    "Rollstuhl- und insbesondere Rollatornutzer benötigen bei Überquerungen längere Räumzeiten",
+    "The figure the sentence points to says that wheelchair and above all rollator users need longer clearance times",
+    null
+   ],
+   [
+    "d465",
+    "context",
+    "Rollstuhl- und insbesondere Rollatornutzer benötigen bei Überquerungen längere Räumzeiten",
+    "The figure the sentence points to says that wheelchair and above all rollator users need longer clearance times",
+    null
+   ],
+   [
+    "A-TIME",
+    "context",
+    "Rollstuhl- und insbesondere Rollatornutzer benötigen bei Überquerungen längere Räumzeiten",
+    "The figure the sentence points to says that wheelchair and above all rollator users need longer clearance times",
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1065,
+  "extraction_id": 872,
+  "new_row": false,
+  "ref_id": "REF-01128",
+  "german": "In beiden Fällen können sich blinde und sehbehinderte Menschen aufgrund fehlender Richtungsfelder nicht ausrichten, um die gegenüberliegende Fahrbahnseite gefahrlos zu erreichen.",
+  "english": "In both cases blind people and people with a visual impairment cannot line themselves up, because direction fields are missing, so as to reach the other side of the road without danger",
+  "subject": {
+   "canonical_en": "tactile walking surface indicator",
+   "definition": "Ground surface detectable by foot or cane for guidance/warning"
+  },
+  "value": "aufgrund fehlender Richtungsfelder nicht ausrichten",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 1,
+  "root": [
+   "untraced",
+   null
+  ],
+  "where": "3, S. 7",
+  "setting": "two newly rebuilt street crossings",
+  "links": [
+   [
+    "BLIND",
+    "named_in_text",
+    "blinde und sehbehinderte Menschen",
+    null,
+    null
+   ],
+   [
+    "b210",
+    "named_in_text",
+    "blinde und sehbehinderte Menschen",
+    null,
+    null
+   ],
+   [
+    "d460",
+    "named_in_text",
+    "blinde und sehbehinderte Menschen",
+    null,
+    null
+   ],
+   [
+    "A-NOSIGHT",
+    "named_in_text",
+    "blinde und sehbehinderte Menschen",
+    null,
+    null
+   ],
+   [
+    "A-TACTILE",
+    "named_in_text",
+    "blinde und sehbehinderte Menschen",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1066,
+  "extraction_id": 1051,
+  "new_row": true,
+  "ref_id": "REF-01128",
+  "german": "Wenn wir unter einer starken Sehbehinderung leiden, dann werden wir (niedrige) Hindernisse oder Höhenunterschiede schlecht erkennen können, wenn sie nicht kontrastreich markiert sind. Dadurch ergibt sich eine besondere Gefahr, zu stolpern und zu stürzen.",
+  "english": "If we have a severe visual impairment, we will be poorly able to make out (low) obstacles or level differences when they are not marked with strong contrast. This brings a particular danger of tripping and falling.",
+  "subject": {
+   "canonical_en": "LRV contrast",
+   "definition": "Light Reflectance Value difference between adjacent surfaces"
+  },
+  "value": "wenn sie nicht kontrastreich markiert sind",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 1,
+  "root": [
+   "untraced",
+   null
+  ],
+  "where": "3, S. 10",
+  "setting": "low obstacles and level differences in streets that are not marked with contrast; no contrast value is given",
+  "links": [
+   [
+    "BLIND",
+    "named_in_text",
+    "starken Sehbehinderung",
+    null,
+    null
+   ],
+   [
+    "b210",
+    "named_in_text",
+    "starken Sehbehinderung",
+    null,
+    null
+   ],
+   [
+    "A-NOSIGHT",
+    "named_in_text",
+    "starken Sehbehinderung",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1067,
+  "extraction_id": 1052,
+  "new_row": true,
+  "ref_id": "REF-01128",
+  "german": "Bei manchen Sehbehinderungen besteht auch eine starke Einschränkung des Gesichtsfelds, so dass nur ein geringer Teil der Informationen zugleich aufgenommen werden kann. Das ist z. B. beim Überqueren einer Straße relevant. Auch hier kann eine Überquerungshilfe die Sicherheit erhöhen",
+  "english": "With some visual impairments there is also a severe restriction of the visual field, so that only a small part of the information can be taken in at once. This matters, for example, when crossing a street. Here too a crossing aid can increase safety",
+  "subject": {
+   "canonical_en": "refuge island",
+   "definition": "A protected place in the middle of a road where a person can wait between two halves of a crossing."
+  },
+  "value": "kann eine Überquerungshilfe die Sicherheit erhöhen",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "untraced",
+   null
+  ],
+  "where": "3, S. 11",
+  "setting": "street crossings, for people whose visual field is severely restricted",
+  "links": [
+   [
+    "BLIND",
+    "named_in_text",
+    "manchen Sehbehinderungen",
+    null,
+    null
+   ],
+   [
+    "b210",
+    "named_in_text",
+    "manchen Sehbehinderungen",
+    null,
+    null
+   ],
+   [
+    "A-NOSIGHT",
+    "named_in_text",
+    "manchen Sehbehinderungen",
+    null,
+    null
+   ],
+   [
+    "A-LOWLOAD",
+    "named_in_text",
+    "manchen Sehbehinderungen",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1068,
+  "extraction_id": 1053,
+  "new_row": true,
+  "ref_id": "REF-01128",
+  "german": "die 3 cm sind gerade noch ertastbar und für viele Rollstuhlnutzer noch überfahrbar",
+  "english": "the 3 cm can only just be felt, and many wheelchair users can still roll over them",
+  "subject": {
+   "canonical_en": "kerb or raised edge height",
+   "definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find."
+  },
+  "value": "3",
+  "unit": "cm",
+  "comparator": "=",
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "untraced",
+   null
+  ],
+  "where": "3, S. 7, footnote 3",
+  "setting": "kerb at a street crossing, as rolled over by many wheelchair users",
+  "links": [
+   [
+    "MOB",
+    "named_in_text",
+    "viele Rollstuhlnutzer",
+    null,
+    null
+   ],
+   [
+    "d465",
+    "named_in_text",
+    "viele Rollstuhlnutzer",
+    null,
+    null
+   ],
+   [
+    "A-REACH",
+    "named_in_text",
+    "viele Rollstuhlnutzer",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1069,
+  "extraction_id": 1054,
+  "new_row": true,
+  "ref_id": "REF-01128",
+  "german": "gefordert sind beispielsweise kontrastierende Sicherheitstrennstreifen zwischen Geh- und Fahrwegen und zwischen niveaugleichen Geh- und Radwegen",
+  "english": "what is called for is, for example, contrasting safety strips between footways and carriageways and between footways and cycle paths at the same level",
+  "subject": {
+   "canonical_en": "LRV contrast",
+   "definition": "Light Reflectance Value difference between adjacent surfaces"
+  },
+  "value": "kontrastierende Sicherheitstrennstreifen",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "untraced",
+   null
+  ],
+  "where": "5, S. 18",
+  "setting": "strips between footway and carriageway, and between footway and cycle path at the same level; no contrast value is given",
+  "links": [
+   [
+    "BLIND",
+    "context",
+    "Sehbehinderung",
+    "Contrast is what the article says people with a visual impairment need in the street",
+    null
+   ],
+   [
+    "b210",
+    "context",
+    "Sehbehinderung",
+    "Contrast is what the article says people with a visual impairment need in the street",
+    null
+   ],
+   [
+    "A-NOSIGHT",
+    "context",
+    "Sehbehinderung",
+    "Contrast is what the article says people with a visual impairment need in the street",
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1070,
+  "extraction_id": 1055,
+  "new_row": true,
+  "ref_id": "REF-01127",
+  "german": "barrierefrei zugängig geplante Wohnungen, die technisch / konstruktiv nicht realisierbar sind (Modernisierung)",
+  "english": "dwellings planned with barrier-free access that cannot be built for technical or structural reasons (modernisation)",
+  "subject": {
+   "canonical_en": "accessible housing",
+   "definition": "Dwelling designed or adapted for full use by disabled occupants, not merely visitable"
+  },
+  "value": "technisch / konstruktiv nicht realisierbar",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 1,
+  "root": [
+   "untraced",
+   null
+  ],
+  "where": "3.2, S. 9",
+  "setting": "defects named in expert reports on barrier-free building, 2011 and 2012; modernisation",
+  "links": [
+   [
+    "MOB",
+    "context",
+    "Gehbehinderte und Rollstuhlbenutzer",
+    "Steps, thresholds, steep or narrow ramps, narrow doors, small spaces and stiff controls typically stop or tire people who use a wheelchair or rollator",
+    "REF-01126"
+   ],
+   [
+    "d465",
+    "context",
+    "Gehbehinderte und Rollstuhlbenutzer",
+    "Steps, thresholds, steep or narrow ramps, narrow doors, small spaces and stiff controls typically stop or tire people who use a wheelchair or rollator",
+    "REF-01126"
+   ],
+   [
+    "d450",
+    "context",
+    "Gehbehinderte und Rollstuhlbenutzer",
+    "Steps, thresholds, steep or narrow ramps, narrow doors, small spaces and stiff controls typically stop or tire people who use a wheelchair or rollator",
+    "REF-01126"
+   ],
+   [
+    "A-REACH",
+    "context",
+    "Gehbehinderte und Rollstuhlbenutzer",
+    "Steps, thresholds, steep or narrow ramps, narrow doors, small spaces and stiff controls typically stop or tire people who use a wheelchair or rollator",
+    "REF-01126"
+   ]
+  ]
+ },
+ {
+  "translation_id": 1071,
+  "extraction_id": 1056,
+  "new_row": true,
+  "ref_id": "REF-01134",
+  "german": "Besonders kritisch erweist sich die Situation wenn aufgrund von Toleranzen die Spaltbreite und Niveaudifferenzen im Bereich der maximal zulässigen Vorgaben bewegen oder diese sogar überschreiten.",
+  "english": "The situation proves especially critical when, because of tolerances, the gap width and height differences are in the range of the maximum permitted values or even exceed them.",
+  "subject": {
+   "canonical_en": "horizontal gap between platform and vehicle",
+   "definition": "Horizontal distance between the edge of a platform and the floor or step of a vehicle standing at it, which a wheel, foot or cane must cross."
+  },
+  "value": "Besonders kritisch",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "untraced",
+   null
+  ],
+  "where": "Stellungnahme Inclusion Handicap, S. 5/6",
+  "setting": "statement of Inclusion Handicap, the umbrella association of Swiss disabled people's organisations (its words, by Markus Koller, printed in red), 11 May 2016, on a planned station platform sloping 5 % along its whole length; gap and height difference between platform and vehicle",
+  "links": [
+   [
+    "MOB",
+    "context",
+    "Perrons in Längsneigung",
+    "The statement speaks of a wheelchair user boarding from the sloping platform",
+    null
+   ],
+   [
+    "d465",
+    "context",
+    "Perrons in Längsneigung",
+    "The statement speaks of a wheelchair user boarding from the sloping platform",
+    null
+   ],
+   [
+    "d470",
+    "context",
+    "Perrons in Längsneigung",
+    "The statement speaks of a wheelchair user boarding from the sloping platform",
+    null
+   ],
+   [
+    "A-EFFORT",
+    "context",
+    "Perrons in Längsneigung",
+    "The statement speaks of a wheelchair user boarding from the sloping platform",
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1073,
+  "extraction_id": 1058,
+  "new_row": true,
+  "ref_id": "REF-01134",
+  "german": "Es kann davon ausgegangen werden, dass für Personen sowohl im Hand- als auch im Elektrorollstuhl oder mit Rollator, die über gewisse Mindesterfahrungen im Bewältigen des niveaugleichen Einstiegs verfügen, weder das Ein-, noch das Aussteigen beim niveaugleichen Einstieg mit max. 75 mm Spaltbreite, max. 50 mm Niveaudifferenz und max. 6% Perronlängsneigung ein Problem darstellt.",
+  "english": "It can be assumed that for people in manual or electric wheelchairs or with a rollator who have a certain minimum of experience in managing level boarding, neither getting on nor getting off is a problem at level boarding with max. 75 mm gap width, max. 50 mm height difference and max. 6% longitudinal platform slope.",
+  "subject": {
+   "canonical_en": "horizontal gap between platform and vehicle",
+   "definition": "Horizontal distance between the edge of a platform and the floor or step of a vehicle standing at it, which a wheel, foot or cane must cross."
+  },
+  "value": "75",
+  "unit": "mm",
+  "comparator": "<=",
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "committee_assertion",
+   "REF-01134"
+  ],
+  "where": "Aktennotiz des BAV, S. 3/6, 6 (PDF page 8)",
+  "setting": "conclusion of the Swiss Federal Office of Transport from its trial of 29 June 2017 with two testers who were not practised wheelchair users; no rollator was tried",
+  "links": [
+   [
+    "MOB",
+    "named_in_text",
+    "im Hand- als auch im Elektrorollstuhl oder mit Rollator",
+    null,
+    null
+   ],
+   [
+    "d465",
+    "named_in_text",
+    "im Hand- als auch im Elektrorollstuhl oder mit Rollator",
+    null,
+    null
+   ],
+   [
+    "d460",
+    "named_in_text",
+    "im Hand- als auch im Elektrorollstuhl oder mit Rollator",
+    null,
+    null
+   ],
+   [
+    "d470",
+    "named_in_text",
+    "im Hand- als auch im Elektrorollstuhl oder mit Rollator",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1074,
+  "extraction_id": 1059,
+  "new_row": true,
+  "ref_id": "REF-01133",
+  "german": "Das Gesamtgewicht von max. 300 kg für Elektrorollstühle kann durch die Kraft von Hilfspersonen auf den zur Diskussion stehenden Perronlängsneigungen nicht bewegt oder gesichert werden.",
+  "english": "The total weight of max. 300 kg for electric wheelchairs cannot be moved or secured by the strength of helpers on the longitudinal platform slopes under discussion.",
+  "subject": {
+   "canonical_en": "path slope along its length",
+   "definition": "Slope of a path or other walking or wheeling surface in the direction of travel, where the path is not built as a ramp."
+  },
+  "value": "nicht bewegt oder gesichert werden",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "derived_calculation",
+   "REF-01133"
+  ],
+  "where": "16, S. 32",
+  "setting": "platforms sloping more than 6 and up to 18 % along their length",
+  "links": [
+   [
+    "MOB",
+    "named_in_text",
+    "Elektrorollstühle",
+    null,
+    null
+   ],
+   [
+    "d465",
+    "named_in_text",
+    "Elektrorollstühle",
+    null,
+    null
+   ],
+   [
+    "A-REACH",
+    "named_in_text",
+    "Elektrorollstühle",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1075,
+  "extraction_id": 1060,
+  "new_row": true,
+  "ref_id": "REF-01133",
+  "german": "Die Variante C hat eine geringe Sicherheit, die allenfalls durch am Rollstuhl rückseitig angehängtes Gepäck beansprucht oder gar überschritten werden kann.",
+  "english": "Variant C has a small margin of safety, which may be used up or even exceeded by luggage hung on the back of the wheelchair.",
+  "subject": {
+   "canonical_en": "path slope along its length",
+   "definition": "Slope of a path or other walking or wheeling surface in the direction of travel, where the path is not built as a ramp."
+  },
+  "value": "geringe Sicherheit",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "derived_calculation",
+   "REF-01133"
+  ],
+  "where": "10.1, S. 20",
+  "setting": "reference manual wheelchair standing on a slope of 18 %, facing uphill (variant C of the report's figure 3); a calculation",
+  "links": [
+   [
+    "MOB",
+    "named_in_text",
+    "Rollstuhl",
+    null,
+    null
+   ],
+   [
+    "d465",
+    "named_in_text",
+    "Rollstuhl",
+    null,
+    null
+   ],
+   [
+    "d415",
+    "named_in_text",
+    "Rollstuhl",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1076,
+  "extraction_id": 1061,
+  "new_row": true,
+  "ref_id": "REF-01133",
+  "german": "Neigungen quer zur Fahrtrichtung erfordern konstant Kompensation / Korrekturen via Antriebsräder, Handgriffe oder Rahmenteile",
+  "english": "Slopes across the direction of travel constantly require compensation / corrections by way of the drive wheels, push handles or frame parts",
+  "subject": {
+   "canonical_en": "cross slope",
+   "definition": "Slope of a walking or wheeling surface at right angles to the direction of travel."
+  },
+  "value": "konstant Kompensation / Korrekturen",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 0,
+  "root": [
+   "derived_calculation",
+   "REF-01133"
+  ],
+  "where": "10.4, S. 20 f.",
+  "setting": "steering a wheelchair across the slope of a platform",
+  "links": [
+   [
+    "MOB",
+    "context",
+    "Rollstuhlzugang bei Bahnperrons",
+    "The report is about access by wheelchair to platforms; the passage states a condition of that access",
+    null
+   ],
+   [
+    "d465",
+    "context",
+    "Rollstuhlzugang bei Bahnperrons",
+    "The report is about access by wheelchair to platforms; the passage states a condition of that access",
+    null
+   ],
+   [
+    "A-EFFORT",
+    "context",
+    "Rollstuhlzugang bei Bahnperrons",
+    "The report is about access by wheelchair to platforms; the passage states a condition of that access",
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1077,
+  "extraction_id": 1062,
+  "new_row": true,
+  "ref_id": "REF-01133",
+  "german": "Zur Überbrückung von Absätzen infolge Niveaudifferenzen und horizontalen Spalten sind Überbrückungselemente mit beidseitigen Randaufbordungen einzusetzen.",
+  "english": "To bridge steps caused by height differences and horizontal gaps, bridging elements with raised edges on both sides are to be used.",
+  "subject": {
+   "canonical_en": "edge protection height",
+   "definition": "Height of the kerb, rail or barrier along the open side of a ramp or landing that stops a wheel running off."
+  },
+  "value": "mit beidseitigen Randaufbordungen",
+  "unit": null,
+  "comparator": null,
+  "role": "claim",
+  "harm": 0,
+  "root": [
+   "committee_assertion",
+   "REF-01133"
+  ],
+  "where": "14, S. 30",
+  "setting": "loose bridge between platform and vehicle; no height is given",
+  "links": [
+   [
+    "MOB",
+    "context",
+    "Rollstuhlzugang bei Bahnperrons",
+    "The report is about access by wheelchair to platforms; the passage states a condition of that access",
+    null
+   ],
+   [
+    "d465",
+    "context",
+    "Rollstuhlzugang bei Bahnperrons",
+    "The report is about access by wheelchair to platforms; the passage states a condition of that access",
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1078,
+  "extraction_id": 796,
+  "new_row": false,
+  "ref_id": "REF-01128",
+  "german": "Denn insbesondere mit dem Rollator sind bereits niedrige Bordsteinkanten von 3 cm Höhe, die bisher als Kompromiss zwischen den Belangen von",
+  "english": "For with a rollator in particular, even low kerbs 3 cm high, which have so far counted as a compromise between the needs of [the sentence goes on overleaf: wheelchair users and people with a visual impairment, are hard to get over]",
+  "subject": {
+   "canonical_en": "kerb or raised edge height",
+   "definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find."
+  },
+  "value": "3",
+  "unit": "cm",
+  "comparator": "=",
+  "role": "finding",
+  "harm": 1,
+  "root": [
+   "untraced",
+   null
+  ],
+  "where": "3, S. 6 f.",
+  "setting": "kerb at a street crossing, for people who walk with a rollator; the sentence runs on over the page break: 'Rollstuhlnutzern und sehbehinderten Menschen gelten, nur schwer zu überwinden [9]' (of wheelchair users and people with a visual impairment, are hard to get over); its source [9] is a journal of the self-help federation BAG Selbsthilfe",
+  "links": [
+   [
+    "MOB",
+    "named_in_text",
+    "mit dem Rollator",
+    null,
+    null
+   ],
+   [
+    "d450",
+    "named_in_text",
+    "mit dem Rollator",
+    null,
+    null
+   ],
+   [
+    "A-REACH",
+    "named_in_text",
+    "mit dem Rollator",
+    null,
+    null
+   ],
+   [
+    "A-STABLE",
+    "named_in_text",
+    "mit dem Rollator",
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "translation_id": 1080,
+  "extraction_id": 1064,
+  "new_row": true,
+  "ref_id": "REF-01134",
+  "german": "Der autonome Zugang ist bei den durch die TSI PRM vorgegebenen Abweichungstoleranzen (Spaltbreite und Niveaudifferenz) nicht für alle Personen mit Behinderung möglich.",
+  "english": "With the tolerances set by the TSI PRM (gap width and height difference), autonomous access is not possible for all people with disabilities.",
+  "subject": {
+   "canonical_en": "horizontal gap between platform and vehicle",
+   "definition": "Horizontal distance between the edge of a platform and the floor or step of a vehicle standing at it, which a wheel, foot or cane must cross."
+  },
+  "value": "nicht für alle Personen mit Behinderung möglich",
+  "unit": null,
+  "comparator": null,
+  "role": "finding",
+  "harm": 1,
+  "root": [
+   "untraced",
+   null
+  ],
+  "where": "1.1, S. 2",
+  "setting": "objection of two organisations the source does not name, quoted by the report's author, who answers it; the European rule TSI PRM allows a gap of 75 mm and a height difference of 50 mm",
+  "links": [
+   [
+    "MOB",
+    "context",
+    "Perrons in Längsneigung",
+    "The passage weighs whether a wheelchair user can move on and board from a sloping platform",
+    null
+   ],
+   [
+    "d465",
+    "context",
+    "Perrons in Längsneigung",
+    "The passage weighs whether a wheelchair user can move on and board from a sloping platform",
+    null
+   ],
+   [
+    "d470",
+    "context",
+    "Perrons in Längsneigung",
+    "The passage weighs whether a wheelchair user can move on and board from a sloping platform",
+    null
+   ],
+   [
+    "A-REACH",
+    "context",
+    "Perrons in Längsneigung",
+    "The passage weighs whether a wheelchair user can move on and board from a sloping platform",
+    null
+   ]
+  ]
+ }
+]

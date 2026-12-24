@@ -1,0 +1,385 @@
+{
+ "checked_in_full": [
+  "Live extractions 536-545, 550-597 (546-549 are retired)",
+  "Live extractions 645-667 (644 is retired), 672, 673, 674, 940-943, 973",
+  "Each against the German text, its clause, translation, links and relations; every drawing figure against the page picture (PDF pages 10, 20, 22, 23, 27, 28, 29)",
+  "Observed terms 233-287, 326, 327 with their adjudications and aliases, against the term definitions",
+  "The list of clauses with no extraction",
+  "Findings 441, 444, 455, 457, 461, 476, 491"
+ ],
+ "sampled": [
+  "Rows 459-535 were read only to compare links and settings with my rows; not judged"
+ ],
+ "not_reached": [
+  "Aliases and rows of the other two payloads named in finding 441 and 461, beyond their current type or flag"
+ ],
+ "findings_adjudicated": [
+  {
+   "finding_id": 441,
+   "objection_right": true,
+   "disposition_right": false,
+   "repair_present": "partly",
+   "still_open": true,
+   "reason": "The forms listed were not names of their terms; eleven of the twelve are now BROADER, which is acceptable. Form 2494 was typed DEPRECATED, which the view of attested forms does not exclude, so 'glaring or contrasting colours' still counts as an attested name of 'calm colour scheme'."
+  },
+  {
+   "finding_id": 444,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "Renders of pages 8, 22 and 27 are now held, scan 168 records the late reading, and rows 672, 673 (30 cm) and 674 (0.85 m) carry the right figures. Row 674 lost a named group (fault above) and the 120 cm of the escape-route drawing on page 20 still has no row; both are new points, not this finding."
+  },
+  {
+   "finding_id": 455,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "A1.7 (13) states only a least width of 0.90 m. Parameter 9 now has no direction, and its rationale says that no source states one and marks the rest as inference."
+  },
+  {
+   "finding_id": 457,
+   "objection_right": "n/a (survived, no objection)",
+   "disposition_right": true,
+   "repair_present": "n/a",
+   "still_open": false,
+   "reason": "The rule reports no participants, measurements or cited study, so PROXY is right for each group. The groups with a match row are named in the text or fairly covered by it."
+  },
+  {
+   "finding_id": 461,
+   "objection_right": "n/a (survived, no objection)",
+   "disposition_right": true,
+   "repair_present": "n/a",
+   "still_open": false,
+   "reason": "The workplace rule contains only requirements and prohibitions; no failure or injury is reported, so no harm flag is owed on its rows. This judgment was not re-made for the other two payloads (see doubts on 681 and 682)."
+  },
+  {
+   "finding_id": 491,
+   "objection_right": "n/a (survived, no objection)",
+   "disposition_right": "partly",
+   "repair_present": "n/a",
+   "still_open": true,
+   "reason": "Quotes, values, units, comparators and drawings of rows 646-674 are right, each checked here again. The clean verdict was too wide: five rows quote a warrant that is not in their clause, 674 drops the hand and arm group, and the parameter's definition does not cover 649, 664, 665 and 667."
+  },
+  {
+   "finding_id": 476,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "Radabweiser (2564) is BROADER. Längsneigung (2541) was first set to BROADER and later moved to the new term 'path slope along its length', of which SYNONYM is right. Its note still says 'SYNONYM -> BROADER', which no longer describes the row. Form 2420 is BROADER as run 1 left it."
+  }
+ ],
+ "faults": [
+  {
+   "table": "extraction_lens_links",
+   "row": "674 (add links)",
+   "severity": "MEDIUM",
+   "what": "The emergency-open button at 0.85 m is linked to wheelchair users only. The clause names people who use a wheelchair AND whose hand and arm movement is restricted. The four sibling rows from the same clause (530, 531, 532, 533) all carry both groups, so the repair dropped a named group.",
+   "source_quote": "Für Beschäftigte, die einen Rollstuhl benutzen und deren Hand-/Arm-Motorik eingeschränkt ist, dürfen Bedienelemente einschließlich der Entriegelungseinrichtungen maximal eine Höhe von 0,85 m haben. … Dabei muss die Not-Auf-Taste in einer Höhe von 0,85 m … angebracht sein. (efd0b35345a96a8b-full-text.txt, Anhang A2.3 (7), PDF page 20)",
+   "fix": {
+    "action": "relink",
+    "detail": "Add three links to extraction 674, basis named_in_text, basis_text 'Hand-/Arm-Motorik': identity LMB; icf d440; icf d445 (the same three as on 530). Keep links 1617-1619."
+   }
+  },
+  {
+   "table": "extraction_lens_links",
+   "row": "581 (add links)",
+   "severity": "MEDIUM",
+   "what": "The rule that powered doors are to be provided when the force limit cannot be kept is linked only to people with upper-limb disabilities. The paragraph names people who use a walking aid or a wheelchair first. Row 490, the force limit of the same paragraph, carries them.",
+   "source_quote": "(10) Für Beschäftigte, die eine Gehhilfe oder einen Rollstuhl benutzen oder deren Hand-/Arm-Motorik eingeschränkt ist, darf der maximale Kraftaufwand … nicht mehr als 25 N betragen. … Können die [page break] Maximalwerte für Kraft oder Drehmoment nicht eingehalten werden, sind kraftbetätigte Türen und Tore vorzusehen. (efd0b35345a96a8b-full-text.txt, Anhang A1.7 (10), PDF pages 11-12)",
+   "fix": {
+    "action": "relink",
+    "detail": "Add to 581, basis named_in_text: identity MOB and icf d450 with basis_text 'Gehhilfe'; icf d465 with basis_text 'einen Rollstuhl benutzen'. The naming words stand in the first half of the paragraph (clause 90, page 11), the claim in the second (clause 91, page 12)."
+   }
+  },
+  {
+   "table": "extraction_lens_links",
+   "row": "587 (add links)",
+   "severity": "MEDIUM",
+   "what": "Handrails on both sides: the clause's only example is paralysis of one arm, but the row is linked only to people with mobility needs. The group the source names as its example is left out.",
+   "source_quote": "Für Beschäftigte, deren motorische Einschränkungen es erfordern (z. B einseitige Armlähmung), müssen Treppen beidseitig Handläufe haben, die nicht unterbrochen sind. (efd0b35345a96a8b-full-text.txt, Anhang A1.8 (24), PDF page 16)",
+   "fix": {
+    "action": "relink",
+    "detail": "Add to 587, basis named_in_text, basis_text 'einseitige Armlähmung': identity LMB; icf d445. Keep 1329-1331. The same omission stands on row 520 (handrail height 0.80 to 0.90 m, same clause), which is in the other reader's share."
+   }
+  },
+  {
+   "table": "term_aliases",
+   "row": "2494",
+   "severity": "MEDIUM",
+   "what": "The repair of finding 441 typed the German form 'greller oder kontrastierender Farben' (glaring or contrasting colours) DEPRECATED under the term 'calm colour scheme'. That phrase names what the scheme avoids. DEPRECATED does not take it out of use: the view v_attested_term_forms leaves out only NARROWER and BROADER, so the view still returns this form as an attested name of 'calm colour scheme'. add-alias itself says DEPRECATED marks a former canonical name.",
+   "source_quote": "eine ruhige Gestaltung mit Vermeidung bestimmter, zumeist starker, greller oder kontrastierender Farben (REF-01121, 4fe69f2d19d4a600-full-text.txt, S. 68, Barriere 10)",
+   "fix": {
+    "action": "other",
+    "detail": "Take the form out of the attested set. Smallest change within the vocabulary: alias_type 'DEPRECATED' -> 'BROADER', note 'names the colours the scheme avoids, not the scheme'. Cleaner: record the observation's own phrase for the concept, 'ruhige Gestaltung', and withdraw this form. Check: select * from v_attested_term_forms where term_id='TERM-155' returns no form 2494."
+   }
+  },
+  {
+   "table": "terms",
+   "row": "TERM-168 (movement space, parameter 48)",
+   "severity": "MEDIUM",
+   "what": "The definition is limited to transferring, operating or passing a door, and meeting another person. Four rows refiled here fit none of these: 649 (width of the space at adjoining workplaces), 664 (free space in every room of staff accommodation), 665 (the same for walking aids) and 667 (space for a rollator in a canteen). A reader of the parameter is told it holds something it does not.",
+   "source_quote": "eine freie Bewegungsfläche von mindestens 1,50 x 1,50 m vorhanden sein. … mindestens 1,20 x 1,20 m vorzusehen (efd0b35345a96a8b-full-text.txt, Anhang A4.4 (5), PDF page 25); Sind Trennwände nicht vorhanden, reicht eine Breite der Bewegungsfläche von 1,20 m aus (Anhang A1.2 (7), PDF page 5); Für Rollatoren und Gehhilfen ist eine Bewegungsfläche von mindestens 1,20 m x 1,20 m ausreichend (Anhang A4 (9), PDF page 27)",
+   "fix": {
+    "action": "set",
+    "detail": "definition = 'Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.' No row needs to move."
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "544, 545, 536, 537, 538, 551-559 (setting)",
+   "severity": "MEDIUM",
+   "what": "The source gives these figures as examples of how usability can be achieved ('Dies kann z. B. erreicht werden', 'ist gegeben, wenn z. B.'), not as flat requirements. The settings do not say so, while the run did write 'given as an example' on rows 476, 477, 495-497. As stored, each reads as a binding limit.",
+   "source_quote": "Dies kann z. B. erreicht werden, indem: … (Anhang A4.3 (2), PDF page 24, row 544); Dies kann z. B. durch nachfolgend aufgeführte Maßnahmen erreicht werden (A4.3 (3), page 24, row 545); Dies kann für Beschäftigte, die einen Rollstuhl benutzen, z. B. bei frontaler Anfahrt durch Unterfahrbarkeit der Nutzungsfläche und Berücksichtigung der Greifhöhe erreicht werden (siehe Abbildungen 3 und 4) (A4.2 (9), page 23, rows 536-538); Die Nutzbarkeit aller notwendigen Einrichtungen und Ausstattungen einer Kantine ist gegeben, wenn z. B.: (A4 (12), page 28, rows 551-559) (efd0b35345a96a8b-full-text.txt)",
+   "fix": {
+    "action": "set",
+    "detail": "Append to setting. 544: '; given as one example of how the needs of employees with disabilities can be met'. 545: '; given as one example of how reporting devices can be made reachable'. 536, 537, 538: '; the drawing illustrates one example of how this can be achieved'. 551-559: '; one of the listed examples of when a canteen is usable'. Values, comparators and claim_type stay. Rows 522 and 523 (Anhang A2.2 (3) and (4), other reader's share) have the same wording and the same omission."
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "650, 651, 653, 654 (setting)",
+   "severity": "LOW",
+   "what": "Two rows on the same dimension contradict each other in words. Row 650 quotes the 'width' rising from 120 to 150 cm where a wall faces the door. Row 653 calls that 120 cm the 'depth' and says the 'width' is at least 150 cm. Without a link a reader cannot see that 650 is the exception to 653, and 651 the exception to 654.",
+   "source_quote": "Wird die Bewegungsfläche, in die die Tür nicht aufschlägt, durch eine gegenüberliegende Wand begrenzt, muss die Breite der Bewegungsfläche von 120 cm auf 150 cm erhöht werden. (efd0b35345a96a8b-full-text.txt, Anhang A1.7 (3), PDF page 9; Abb. 1 on page 10 prints 120 at right angles to the door wall and 150 along it)",
+   "fix": {
+    "action": "set",
+    "detail": "650: append '; the text calls it the width, and it is the dimension the drawing gives as 120 cm, measured away from the door wall (row 653)'. 651: append '; the dimension the drawing gives as 120 cm, measured away from the door wall (row 654)'. 653 and 654: append '; 150 cm where a wall faces the door'."
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "550 (setting)",
+   "severity": "LOW",
+   "what": "1.20 m under 'turning circle' (space for a wheelchair's 360 degree rotation) can be read as enough room to turn. The drawing shows a 150 cm turning circle, of which 30 cm lies under the furniture. Row 463, the same rule for workplaces, says this in its setting and this row does not.",
+   "source_quote": "Abb. 2: Überlagerung von Stell- und Bewegungsflächen bei Unterfahrbarkeit von Ausstattungselementen: ≥30, ≥120, ≥150 (efd0b35345a96a8b.p0026.png, PDF page 27)",
+   "fix": {
+    "action": "set",
+    "detail": "setting = 'canteens: movement space where furniture can be rolled under; the shorter side, in front of the furniture (the drawing adds at least 30 cm rolled under, so the turning space stays 1.50 m); 1.50 m x 1.50 m where it cannot be rolled under'. Row 535 (break rooms) needs the same change; it is in the other reader's share."
+   }
+  },
+  {
+   "table": "extraction_lens_links",
+   "row": "1524-1535, 1584-1586 (rows 646, 647, 648, 649, 663)",
+   "severity": "LOW",
+   "what": "The repairs copied the basis text 'einen Rollstuhl benutzen' with basis named_in_text, but these words do not stand in the clauses cited. The group is right; the quoted warrant is not. Row 666 does it correctly ('Umsetzen vom Rollstuhl').",
+   "source_quote": "von einem Rollstuhl auf einen Arbeitsstuhl umsetzen (A1.2 (5), page 4); von einem Außen- auf einen Innenrollstuhl (A1.2 (4), page 4); Für nebeneinander angeordnete Arbeitsplätze gilt Absatz 6 (A1.2 (7), page 5); Für das Umsetzen vom Rollstuhl (A4.2 (6), page 22) (efd0b35345a96a8b-full-text.txt)",
+   "fix": {
+    "action": "relink",
+    "detail": "Replace the three links of each row, same codes. 646: named_in_text, 'von einem Rollstuhl auf einen Arbeitsstuhl umsetzen'. 647, 648: named_in_text, 'von einem Außen- auf einen Innenrollstuhl'. 663: named_in_text, 'Umsetzen vom Rollstuhl'. 649: basis context, basis_text 'gilt Absatz 6', basis_reason 'paragraph 7 varies paragraph 6, which is written for employees who use a wheelchair'."
+   }
+  },
+  {
+   "table": "extraction_lens_links",
+   "row": "1351-1356 (row 593)",
+   "severity": "LOW",
+   "what": "The remote-control clause names no group. It points to paragraphs 4 to 7. The links claim the words 'einen Rollstuhl benutzen' and 'Hand-/Arm-Motorik' stand in it. Those paragraphs also name people of short stature and blind and visually impaired people, who are left out.",
+   "source_quote": "Sofern die Maßnahmen nach den Absätzen 4 bis 7 nicht geeignet sind, die Bedienelemente von Fenstern und Oberlichtern zu benutzen, sollen Fernsteuerungen (z. B. Fernbedienungen) eingesetzt werden. (efd0b35345a96a8b-full-text.txt, Anhang A1.6 (8), PDF page 9)",
+   "fix": {
+    "action": "relink",
+    "detail": "Replace 1351-1356 with the same codes on basis context, basis_text 'die Maßnahmen nach den Absätzen 4 bis 7', basis_reason 'paragraphs 5 to 7 are written for wheelchair users and people with limited hand and arm movement'. Add on the same basis LPA with A-SIZE (paragraph 5) and BLIND with b210 (paragraph 4)."
+   }
+  },
+  {
+   "table": "extraction_lens_links",
+   "row": "1323, 1324 (row 586); 1295 (row 580); 1160 (544); 1187 (551); 1193 (552); 1205 (555); 1258 (570)",
+   "severity": "LOW",
+   "what": "The need is right for the row, but it is warranted by the words that name a different group. For example, 'without sight' rests on 'kleinwüchsigen (Unterlaufen)', and 'fit the range of bodies' rests on 'einen Rollstuhl benutzen'.",
+   "source_quote": "die Belange von kleinwüchsigen (Unterlaufen), blinden (Tastbereich des Langstockes) und gehbehinderten (Gehgeschwindigkeit) Beschäftigten (efd0b35345a96a8b-full-text.txt, Anhang A1.7 (8), PDF page 11)",
+   "fix": {
+    "action": "relink",
+    "detail": "Same need codes, corrected basis_text, basis named_in_text. 1323 A-NOSIGHT: 'blinden (Tastbereich des Langstockes)'. 1324 A-TIME: 'gehbehinderten (Gehgeschwindigkeit)'. 1295 A-NOSIGHT: 'blinde Beschäftigte'. 1160, 1187, 1193, 1205 A-SIZE: 'kleinwüchsige Beschäftigte'. 1258 A-SIZE: 'Kleinwüchsige'."
+   }
+  },
+  {
+   "table": "extraction_lens_links",
+   "row": "1260 (row 570), 1367 (row 596)",
+   "severity": "LOW",
+   "what": "ICF d445 is 'Hand and arm use'. Row 570 is about reading a sign from one's eye level and row 596 about sitting at a table with a footrest and climbing aid. Neither is hand and arm use.",
+   "source_quote": "Sicherheitszeichen müssen für Rollstuhlbenutzer und Kleinwüchsige aus ihrer Augenhöhe erkennbar sein (Anhang A1.3 (4), page 6); Anpassen der Sitzhöhe sowie Bereitstellen einer Fußstütze und Aufstiegshilfe (Anhang A4.2 (11), page 23) (efd0b35345a96a8b-full-text.txt)",
+   "fix": {
+    "action": "relink",
+    "detail": "570: retire link 1260; LPA and A-SIZE carry the row. 596: retire 1367 and add icf d410 'Changing basic body position', basis named_in_text, basis_text 'Anpassen der Sitzhöhe sowie Bereitstellen einer Fußstütze und Aufstiegshilfe'."
+   }
+  },
+  {
+   "table": "extraction_lens_links",
+   "row": "553, 554 (add links)",
+   "severity": "LOW",
+   "what": "Item 3 applies all the measures of item 2 to people of short stature. Rows 551, 552 and 555 carry that group. Row 553 says so in its setting but has no link, and row 554 says and links nothing.",
+   "source_quote": "3. für kleinwüchsige Beschäftigte die in Nummer 2 genannten Maße angewendet werden (efd0b35345a96a8b-full-text.txt, Anhang A4 (12), PDF page 28)",
+   "fix": {
+    "action": "relink",
+    "detail": "Add to 553 and 554: identity LPA and need A-SIZE, basis named_in_text, basis_text 'kleinwüchsige Beschäftigte'. 554: append to setting '; also applied to people of short stature (item 3)'."
+   }
+  },
+  {
+   "table": "extraction_lens_links",
+   "row": "661 (add links)",
+   "severity": "LOW",
+   "what": "The check on wall thickness is owed when a hand or arm limitation comes in addition to using a walking aid or wheelchair. The row links only the upper-limb group.",
+   "source_quote": "für Personen mit Behinderung, die eine Gehhilfe oder einen Rollstuhl benutzen … Bei einer zusätzlichen Einschränkung der Hand-/Arm-Motorik ist zu prüfen, ob bei Wandstärken größer als 0,26 m eine Betätigung des Türdrückers möglich ist. (efd0b35345a96a8b-full-text.txt, Anhang A2.3 (3), PDF page 19)",
+   "fix": {
+    "action": "relink",
+    "detail": "Add to 661, basis named_in_text: identity MOB and icf d450 with basis_text 'Gehhilfe'; icf d465 with basis_text 'einen Rollstuhl benutzen'. Append to setting: '; asked where a hand or arm limitation comes in addition to a walking aid or wheelchair'."
+   }
+  },
+  {
+   "table": "term_adjudications",
+   "row": "230 (observation 233); alias 2420",
+   "severity": "LOW",
+   "what": "The phrase 'Längsneigung' in Anhang A1.8 (3) is still adjudicated as naming 'ramp gradient', although its figures were refiled (940, 941) under 'path slope along its length' because the rule sets this slope apart from a ramp. The same word in other sources is a SYNONYM of TERM-199. The record gives two answers for one passage.",
+   "source_quote": "Schrägrampen (geneigte Verkehrswege nach ASR A1.8 Punkt 3.23) … dürfen eine Längsneigung von 6 % nicht überschreiten. … Eine Rampe gemäß DIN 18040-1 Nr. 4.3.8 ist eine spezielle bauliche Anlage, die nicht in dieser ASR behandelt wird. (efd0b35345a96a8b-full-text.txt, PDF pages 13-14)",
+   "fix": {
+    "action": "other",
+    "detail": "Re-adjudicate observation 233: NAMES-EXISTING TERM-199, rationale 'the clause is about an inclined traffic route, which the rule sets apart from a ramp; its figures are extractions 940 and 941'. Depends on open gap GAP-715: if the owner decides for ramp slope, leave it."
+   }
+  },
+  {
+   "table": "translations",
+   "row": "539 (row 589)",
+   "severity": "LOW",
+   "what": "'must have closed steps' is not how English says it and can be read as steps that are shut. The provision itself is named 'closed stair risers'.",
+   "source_quote": "müssen Treppen geschlossene Stufen haben (efd0b35345a96a8b-full-text.txt, Anhang A1.8 (23), PDF page 16)",
+   "fix": {
+    "action": "retranslate",
+    "detail": "For employees with a walking impairment, e.g. with foot drop, stairs must have closed risers."
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "664 (setting)",
+   "severity": "LOW",
+   "what": "'Windfang' is an indoor draught lobby between two doors, not a porch.",
+   "source_quote": "muss in jedem Raum, ausgenommenen dem Windfang, eine freie Bewegungsfläche … vorhanden sein (efd0b35345a96a8b-full-text.txt, Anhang A4.4 (5), PDF page 25)",
+   "fix": {
+    "action": "set",
+    "detail": "setting = 'staff accommodation: every room except the draught lobby at the entrance, for a wheelchair user; a square, side length'"
+   }
+  }
+ ],
+ "missing_rows": [
+  {
+   "ref_id": "REF-01120",
+   "page": "PDF page 20, Anhang A2.3, Abb. 1 (drawing)",
+   "quote": "Abb. 1: Freie Bewegungsfläche sowie seitliche Anfahrbarkeit vor Drehflügeltüren im Fluchtweg (Maße in cm): ≥120",
+   "parameter_or_term": "parameter 48 movement space",
+   "value": "120 cm, >=; depth on the side into which the door does not open (counterpart of row 653)",
+   "groups": "MOB, d450, d465, A-REACH (walking aid or wheelchair)",
+   "translation": "Fig. 1: Clear movement space and side approach in front of hinged doors on the escape route (dimensions in cm): ≥120"
+  },
+  {
+   "ref_id": "REF-01120",
+   "page": "PDF page 22, Anhang A4.2 (8), clause 171",
+   "quote": "muss die Bewegungsfläche bei Nichtunterfahrbarkeit von Ausstattungselementen mindestens 1,50 m x 1,50 m und bei Unterfahrbarkeit mindestens 1,50 m x 1,20 m betragen",
+   "parameter_or_term": "parameter 5 turning circle (as row 462)",
+   "value": "1.50 m, >=; break rooms, furniture that cannot be rolled under",
+   "groups": "MOB, d465, A-REACH",
+   "translation": "the movement space must be at least 1.50 m x 1.50 m where furnishings cannot be rolled under, and at least 1.50 m x 1.20 m where they can"
+  },
+  {
+   "ref_id": "REF-01120",
+   "page": "PDF page 27, Anhang A4 (11), clause 202",
+   "quote": "muss die Bewegungsfläche bei Nichtunterfahrbarkeit von Ausstattungselementen mindestens 1,50 m x 1,50 m und bei Unterfahrbarkeit mindestens 1,50 m x 1,20 m betragen",
+   "parameter_or_term": "parameter 5 turning circle (as row 462)",
+   "value": "1.50 m, >=; canteens, furniture that cannot be rolled under",
+   "groups": "MOB, d465, A-REACH",
+   "translation": "the movement space must be at least 1.50 m x 1.50 m where furnishings cannot be rolled under, and at least 1.50 m x 1.20 m where they can"
+  },
+  {
+   "ref_id": "REF-01120",
+   "page": "PDF page 24, Anhang A4.2 (13), clause 176",
+   "quote": "Pausenräume und Pausenbereiche sollen unabhängig von der Entfernung innerhalb von 5 Minuten erreichbar sein (zu Fuß, mit Hilfsmitteln oder mit betrieblich zur Verfügung gestellten Verkehrsmitteln).",
+   "parameter_or_term": "parameter 42 travel time to a break area (minted from this clause and has no row from this source; GAP-447 says the unit now exists)",
+   "value": "5 min, <=",
+   "groups": "no group named; context basis only",
+   "translation": "Break rooms and break areas should be reachable within 5 minutes whatever the distance (on foot, with aids or with transport provided by the company)."
+  },
+  {
+   "ref_id": "REF-01120",
+   "page": "PDF page 17, Anhang A1.8 (25) continued, clause 132",
+   "quote": "Am Treppenauge darf der Handlauf nicht um das Maß des Auftritts fortgeführt werden. Die Enden der Handläufe sollen abgerundet sein und nach unten oder zur Wandseite auslaufen. Halterungen für Handläufe sollen an der Unterseite angeordnet sein.",
+   "parameter_or_term": "TERM-134 handrail",
+   "value": "qualitative",
+   "groups": "BLIND, b210, A-NOSIGHT, A-TACTILE",
+   "translation": "At the stairwell the handrail must not be continued by the depth of the tread. The ends of the handrails should be rounded and run out downwards or towards the wall. Brackets for handrails should be placed on the underside."
+  },
+  {
+   "ref_id": "REF-01120",
+   "page": "PDF page 12, Anhang A1.7 (10), clause 91",
+   "quote": "Bei sensorisch gesteuerten Türen und Toren ist für sehbehinderte und blinde Beschäftigte sicherzustellen, dass keine Gefährdung durch das Öffnen des Flügels entsteht.",
+   "parameter_or_term": "TERM-130 power-operated door",
+   "value": "qualitative; examples given: opening in good time, or an acoustic signal where the leaf opens into a crossing route",
+   "groups": "BLIND, b210, A-NOSIGHT",
+   "translation": "For sensor-controlled doors and gates it must be ensured that visually impaired and blind employees are not endangered by the opening of the leaf."
+  },
+  {
+   "ref_id": "REF-01120",
+   "page": "PDF page 12, Anhang A1.7 (16), clause 97",
+   "quote": "Die Hauptschließkante von rahmenlosen Glas-Drehflügeltüren ist visuell kontrastierend zu gestalten.",
+   "parameter_or_term": "parameter 8 LRV contrast",
+   "value": "qualitative; no contrast value",
+   "groups": "BLIND, b210, A-NOSIGHT",
+   "translation": "The main closing edge of frameless glass hinged doors is to be designed in visual contrast."
+  },
+  {
+   "ref_id": "REF-01120",
+   "page": "PDF page 15, Anhang A1.8 (13), clause 118",
+   "quote": "Für Beschäftigte mit Sehbehinderung müssen Ausgleichsstufen auf Verkehrswegen visuell kontrastierend und für blinde Beschäftigte durch taktil erfassbare Bodenstrukturen gestaltet sein.",
+   "parameter_or_term": "parameter 8 LRV contrast, and TERM-010 tactile walking surface indicator (two rows)",
+   "value": "qualitative; single steps on a route",
+   "groups": "BLIND, b210, A-NOSIGHT, A-TACTILE",
+   "translation": "For employees with a visual impairment, steps that even out a level change on traffic routes must be in visual contrast, and for blind employees they must have tactilely detectable floor textures."
+  },
+  {
+   "ref_id": "REF-01120",
+   "page": "PDF page 15, Anhang A1.8 (12), clause 117",
+   "quote": "Für Beschäftigte, die einen Rollator oder einen Rollstuhl benutzen, sind zum Überwinden von nicht vermeidbaren Ausgleichsstufen alternative Maßnahmen zu treffen, z. B. Treppensteighilfen, Treppenlifte oder Plattformaufzüge.",
+   "parameter_or_term": "TERM-140 step-free alternative to stairs",
+   "value": "qualitative; single steps on a route (row 590 covers stairs only)",
+   "groups": "MOB, d465, A-REACH",
+   "translation": "For employees who use a rollator or a wheelchair, alternative measures are to be taken to overcome unavoidable steps at level changes, e.g. stair-climbing aids, stairlifts or platform lifts."
+  },
+  {
+   "ref_id": "REF-01120",
+   "page": "PDF page 17, Anhang A1.8 (31), clause 138",
+   "quote": "Für Beschäftigte mit Sehbehinderung muss der Übergang zwischen Stauraum und Fahrtreppe bzw. Fahrsteig visuell kontrastierend gestaltet sein",
+   "parameter_or_term": "parameter 8 LRV contrast",
+   "value": "qualitative; escalators and moving walks",
+   "groups": "BLIND, b210, A-NOSIGHT",
+   "translation": "For employees with a visual impairment, the transition between the waiting area and the escalator or moving walk must be designed in visual contrast"
+  },
+  {
+   "ref_id": "REF-01120",
+   "page": "PDF page 28, Anhang A4 (12) 1., clause 203",
+   "quote": "für Beschäftigte, die einen Rollstuhl benutzen und für kleinwüchsige Beschäftigte die Speisepläne oder Preisangaben aus ihrer Augenhöhe erkennbar sind",
+   "parameter_or_term": "TERM-141 legibility from seated or low eye level",
+   "value": "qualitative; canteens (the same is said of escape plans in A2.3 (5), page 20)",
+   "groups": "MOB, d465; LPA; A-SIZE",
+   "translation": "menus or price information can be recognised by employees who use a wheelchair and by employees of short stature from their eye level"
+  },
+  {
+   "ref_id": "REF-01120",
+   "page": "PDF page 29, Anhang A4 (16), clause 208",
+   "quote": "Sind Hoch- bzw. Stehtische vorhanden, müssen in deren räumlicher Nähe für kleinwüchsige Beschäftigte und für Beschäftigte, die einen Rollstuhl benutzen, für sie nutzbare Tische bereitgestellt werden, z. B. Stehtische mit zwei unterschiedlichen Ebenen.",
+   "parameter_or_term": "TERM-143 tables and seats usable by people of short stature (the clause also serves wheelchair users, whom the term leaves out)",
+   "value": "qualitative",
+   "groups": "LPA, A-SIZE; MOB, d465, A-REACH",
+   "translation": "Where there are high or standing tables, tables usable by employees of short stature and employees who use a wheelchair must be provided close to them, e.g. standing tables with two different levels."
+  }
+ ],
+ "doubts": [
+  "942: 'ab 10 m Länge' means a landing is owed from 10 m on, so the longest run without one is just under 10 m; '<=' 10 m is one step too generous. The setting says 'from which landings are required', so a reader is not misled.",
+  "GAP-715 (6 %, 3 %, 10 m under path slope or ramp slope): the filing under path slope follows the rule's own note and is defensible; the rule also names Schrägrampen as an alternative to stairs (A1.8 (19)). Left to the owner.",
+  "557: a turning space for rollator and walking-aid users stands under 'turning circle', defined as space for a wheelchair's rotation. The German word is Wendevorgang, so the filing is reasonable; the definition is narrow.",
+  "Aliases 2509 and 2514 (Bewegungsfläche = movement space, SYNONYM): the rule also uses the word for the turning space of A1.2 (6), A4.2 (8) and A4 (11), whose rows stand under turning circle. BROADER would be stricter.",
+  "Aliases 2424 (lichten Höhe = headroom clearance) and 2427 (taktil erfassbar = haptic affordance), both SYNONYM: the first is any clear height, the second a property and not a feature. The same test that made others BROADER would apply.",
+  "594, 595: genuine migraine and tinnitus are named in the clauses but have no identity code. They are visible only in the quote or setting; a map gap, not a wrong link.",
+  "573: a low-reflection floor for people with a visual impairment is linked to A-STIMULUS; the registry puts glare and low vision under A-NOSIGHT, so that need could be added.",
+  "569: the setting says 'floor markings', but the clause's second example is toe boards on fall guards (Fußleisten an Absturzsicherungen).",
+  "579: 'approach area' for Antrittsfläche; 'landing at the start of the stairs' is plainer (Abb. 2, page 17). Not misleading.",
+  "681, 682 (REF-01121, not my share): autistic respondents report light as too bright and changing light as a burden; harm_finding is 0. Whether that is reported harm is for the reader of that source."
+ ]
+}
