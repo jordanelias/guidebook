@@ -1,0 +1,8 @@
+"""The adjudicator's rows and English texts, read by a further instance (review_part_5_out.json: one correction, taken word for word). Resumable: read2_ids.json."""
+from lib import *
+import sqlite3
+r = Run("read2_ids"); q = lambda s, *a: sqlite3.connect(os.environ["GUIDEBOOK_DB_PATH"]).execute(s, a).fetchall()
+r("t3454", "record-translation", "--source-table", "source_value_extractions", "--source-column", "claim_text", "--source-row-id", 3454, "--supersedes", 2702, "--target-language", "EN", "--stage", "judgment", "--text", "where, in view of the structure of the building or the material of the floor and so on, setting them in is impossible or plainly difficult, they may be stuck on.", "--translator-kind", "model", "--translator-name", "claude-opus-5-6")
+for t, in q("select translation_id from translations where created_by_session=? and reviewed_at is null and superseded_by_translation_id is null", S): r(f"rv{t}", "review-translation", "--translation-id", t, "--verdict", "reviewed", "--reviewer-kind", "model", "--reviewer-name", "claude-opus-5-6 (second reading instance)", "--reason", "Compared with the Korean in full by an instance that had not written it; stands as that instance corrected it.")
+for x, in q("select extraction_id from source_value_extractions where extraction_id >= 3450 and parameter_id is not null and retired_at is null and extraction_status<>'verified'"): r(f"v{x}", "amend-extraction", "--extraction-id", x, "--field", "extraction_status", "--value", "verified", "--reason", "Checked against the source text by a second instance that had not written it.")
+r.end()

@@ -1,0 +1,551 @@
+{
+ "checked": [
+  107,
+  108,
+  207,
+  208,
+  210,
+  211,
+  223,
+  224,
+  225,
+  251,
+  389,
+  399,
+  400,
+  3102,
+  3103,
+  3104,
+  3105,
+  3106,
+  3107,
+  3108,
+  3109,
+  3110,
+  3111,
+  3112,
+  3113,
+  3114,
+  3115,
+  3116,
+  3117,
+  3118,
+  3119,
+  3120,
+  3121,
+  3122,
+  3123,
+  3124,
+  3125,
+  3126,
+  3127,
+  3128,
+  3129,
+  3130,
+  3131,
+  3132,
+  3133,
+  3134,
+  3135,
+  3136,
+  3137,
+  3138,
+  3139,
+  3140,
+  3141,
+  3142,
+  3143,
+  3144,
+  3145,
+  3146,
+  3147,
+  3148,
+  3149,
+  3150,
+  3151,
+  3152,
+  3153,
+  3154,
+  3155,
+  3156,
+  3157,
+  3158,
+  3159,
+  3160,
+  3161,
+  3162,
+  3163,
+  3164,
+  3165,
+  3166,
+  3167,
+  3168,
+  3169,
+  3170,
+  3171,
+  3172,
+  3173,
+  3174,
+  3175,
+  3176,
+  3177,
+  3178,
+  3179,
+  3180,
+  3181,
+  3182,
+  3183,
+  3184,
+  3185,
+  3186,
+  3187,
+  3188,
+  3189,
+  3190,
+  3191,
+  3192,
+  3193,
+  3194,
+  3195,
+  3196,
+  3197,
+  3198,
+  3199,
+  3200,
+  3201,
+  3202,
+  3203,
+  3204,
+  3205,
+  3206,
+  3207,
+  3208,
+  3209,
+  3210,
+  3211,
+  3212,
+  3213,
+  3214,
+  3215,
+  3216,
+  3217,
+  3218,
+  3219,
+  3220,
+  3221,
+  3222,
+  3223,
+  3224,
+  3225,
+  3226,
+  3227,
+  3228
+ ],
+ "corrections": [
+  {
+   "id": 3123,
+   "field": "subject",
+   "now": "dimensions of the designated parking bays",
+   "should_be": "parking bay width with its access zone (new subject: width of a parking bay for disabled people, the zone beside it included)",
+   "why": "The subject is defined 'without the zone beside it'. The figure on PDF p. 2 draws 3.3 m across the hatched 1.0 m zone and the 2.3 m bay together, so 3.3 m is the width WITH the zone; the bay alone is 2.3 m."
+  },
+  {
+   "id": 3123,
+   "field": "setting",
+   "now": "parking bay for disabled people, not parallel to the way; width",
+   "should_be": "parking bay for disabled people, not parallel to the way; width with the 1.0 m hatched zone beside the bay, as the figure draws it",
+   "why": "Same: figure on PDF p. 2."
+  },
+  {
+   "id": 3224,
+   "field": "role",
+   "now": "claim",
+   "should_be": "condition",
+   "why": "다만 ... 같게 할 수 있다: an exception from the 1.5 m width; its own setting calls it an exception."
+  },
+  {
+   "id": 3138,
+   "field": "role",
+   "now": "claim",
+   "should_be": "condition",
+   "why": "다만 ... 부득이한 경우: an exception from the ban on sills in the same item."
+  },
+  {
+   "id": 3121,
+   "field": "subject",
+   "now": "level threshold",
+   "should_be": "Changes in level",
+   "why": "'level threshold' is defined as a zero-step entry at a doorway; the clause is about the way from the parking area. 'Changes in level' is defined for steps on a way (part 2 has the same fault in 3232, 3286, 3326, 3363)."
+  },
+  {
+   "id": 3127,
+   "field": "subject",
+   "now": "level threshold",
+   "should_be": "Changes in level",
+   "why": "'level threshold' is defined as a zero-step entry at a doorway; the clause is about the floor of a parking bay. 'Changes in level' is defined for steps on a way (part 2 has the same fault in 3232, 3286, 3326, 3363)."
+  },
+  {
+   "id": 3148,
+   "field": "subject",
+   "now": "level threshold",
+   "should_be": "Changes in level",
+   "why": "'level threshold' is defined as a zero-step entry at a doorway; the clause is about the floor of a corridor. 'Changes in level' is defined for steps on a way (part 2 has the same fault in 3232, 3286, 3326, 3363)."
+  },
+  {
+   "id": 3116,
+   "field": "subject",
+   "now": "floor grating",
+   "should_be": "Changes in level",
+   "why": "The clause sets the cover level with the path; 'floor grating' is an open metal grid, and the cover need not have one."
+  },
+  {
+   "id": 3112,
+   "field": "subject",
+   "now": "contrast with their background",
+   "should_be": "contrast of a surface or edge with the floor beside it (new subject)",
+   "why": "The definition holds only letters and symbols of a sign, key or screen; the clause is about the colour and texture of a kerb."
+  },
+  {
+   "id": 3122,
+   "field": "subject",
+   "now": "contrast with their background",
+   "should_be": "contrast of a surface or edge with the floor beside it (new subject)",
+   "why": "The definition holds only letters and symbols of a sign, key or screen; the clause is about the colour and texture of a floor."
+  },
+  {
+   "id": 3179,
+   "field": "subject",
+   "now": "edge protection height",
+   "should_be": "height of an edge at the foot of a stair railing (new subject, or widen the definition of edge protection height to stairs)",
+   "why": "The definition holds the open side of a ramp or landing that stops a wheel; the clause is about the side of a stair."
+  },
+  {
+   "id": 3203,
+   "field": "subject",
+   "now": "spoken floor announcement in a lift",
+   "should_be": "spoken confirmation of the floor chosen in a lift (new subject, or widen the definition)",
+   "why": "The definition is a voice that says which floor the lift has reached; the clause is about the floor chosen."
+  },
+  {
+   "id": 3204,
+   "field": "subject",
+   "now": "spoken floor announcement in a lift",
+   "should_be": "spoken direction of the lift door that opens (new subject, or widen the definition)",
+   "why": "The definition is a voice that says which floor the lift has reached; the clause is about the direction of the entrance."
+  },
+  {
+   "id": 3151,
+   "field": "quote",
+   "now": "경우 가급적 충격이 적은 재료를 사용하여야 한다.",
+   "should_be": "넘어졌을 경우 가급적 충격이 적은 재료를 사용하여야 한다.",
+   "why": "The quote drops 넘어졌을 (when one has fallen), split over the page break, and begins in mid-clause."
+  },
+  {
+   "id": 3151,
+   "field": "english",
+   "now": "as far as possible a material that softens the blow [of a fall] shall be used.",
+   "should_be": "if someone falls, a material with as little impact as possible shall be used.",
+   "why": "Follows the whole quote; no bracket is needed."
+  },
+  {
+   "id": 3151,
+   "field": "section",
+   "now": "별표 1, 7.나.(2), PDF p. 5",
+   "should_be": "별표 1, 7.나.(2), PDF pp. 4-5",
+   "why": "The clause begins on p. 4 (넘) and ends on p. 5."
+  },
+  {
+   "id": 399,
+   "field": "quote",
+   "now": "0.6±0.1센티미터로 하여야 한다.",
+   "should_be": "돌출점의 높이는 0.6±0.1센티미터로 하여야 한다.",
+   "why": "The quote leaves out what is measured."
+  },
+  {
+   "id": 399,
+   "field": "english",
+   "now": "shall be 0.6 ± 0.1 centimetres.",
+   "should_be": "the height of the raised dots shall be 0.6 ± 0.1 centimetres.",
+   "why": "Follows the whole quote."
+  },
+  {
+   "id": 400,
+   "field": "quote",
+   "now": "0.5±0.1센티미터로 하여야 한다.",
+   "should_be": "돌출선의 높이는 0.5±0.1센티미터로 하여야 한다.",
+   "why": "The quote leaves out what is measured."
+  },
+  {
+   "id": 400,
+   "field": "english",
+   "now": "shall be 0.5 ± 0.1 centimetres.",
+   "should_be": "the height of the raised lines shall be 0.5 ± 0.1 centimetres.",
+   "why": "Follows the whole quote."
+  },
+  {
+   "id": 389,
+   "field": "quote",
+   "now": "출입문옆 벽\n면의 1.5미터 높이에는 방이름을 표기한 점자표지판을 부착하여야 한다.",
+   "should_be": "건축물안의 공중의 이용을 주목적으로 하는 사무실 등의 출입문옆 벽면의 1.5미터 높이에는 방이름을 표기한 점자표지판을 부착하여야 한다.",
+   "why": "The quote cuts off which doors the duty covers, and holds a line break inside 벽면."
+  },
+  {
+   "id": 389,
+   "field": "english",
+   "now": "A braille sign stating the room name shall be attached at a height of 1.5 metres on the wall beside the entrance door.",
+   "should_be": "On the wall beside the door of offices and the like in a building that are mainly for use by the public, a braille sign stating the room name shall be attached at a height of 1.5 metres.",
+   "why": "Follows the whole quote."
+  },
+  {
+   "id": 3118,
+   "field": "quote",
+   "now": "장애인전용주차구역은 장애인등의 출입이 가능한 건축물의 출입구 또는 장애인용 승강설비와 가장 가까운 장소에 설치하여야 한다.",
+   "should_be": "건축물의 부설주차장과 영 별표 1 제2호하목(1)의 주차장의 경우 장애인전용주차구역은 장애인등의 출입이 가능한 건축물의 출입구 또는 장애인용 승강설비와 가장 가까운 장소에 설치하여야 한다.",
+   "why": "The quote cuts off which car parks the duty covers."
+  },
+  {
+   "id": 3118,
+   "field": "english",
+   "now": "the parking area for disabled people shall be placed closest to the entrance of the building that disabled people can use or to the lift for disabled people.",
+   "should_be": "In a car park attached to a building and in a car park under item 2 하(1) of Annex 1 of the Decree, the parking area for disabled people shall be placed closest to the entrance of the building that disabled people and others can use or to the lift for disabled people.",
+   "why": "Follows the whole quote; 장애인등 is disabled people and others."
+  },
+  {
+   "id": 3118,
+   "field": "setting",
+   "now": "car park of a building",
+   "should_be": "car park attached to a building, and car park under item 2 하(1) of Annex 1 of the Decree",
+   "why": "The clause names two kinds of car park."
+  },
+  {
+   "id": 3152,
+   "field": "quote",
+   "now": "복도 양측면에는 손잡이를 연속하여 설치하여야 한다.",
+   "should_be": "「장애인복지법」 제58조에 따른 장애인복지시설, 「의료법」 제3조에 따른 의료기관 중 병원급 의료기관 및 「노인복지법」 제31조에 따른 노인복지시설의 복도 양측면에는 손잡이를 연속하여 설치하여야 한다.",
+   "why": "The quote cuts off the buildings, so it reads as a duty for every corridor."
+  },
+  {
+   "id": 3152,
+   "field": "english",
+   "now": "a handrail shall run without a break along both sides of the corridor.",
+   "should_be": "In welfare facilities for disabled people under Article 58 of the Act on Welfare of Persons with Disabilities, in medical institutions of hospital level under Article 3 of the Medical Service Act and in welfare facilities for older people under Article 31 of the Welfare of Older Persons Act, a handrail shall run without a break along both sides of the corridor.",
+   "why": "Follows the whole quote."
+  },
+  {
+   "id": 3152,
+   "field": "setting",
+   "now": "corridor of a welfare building for disabled or old people or of a hospital",
+   "should_be": "corridor of a welfare building for disabled or old people or of a hospital; it may be left out only over the part that a fire door or the like takes up",
+   "why": "The 다만 exception for fire doors is kept neither here nor in another row."
+  },
+  {
+   "id": 3173,
+   "field": "setting",
+   "now": "stair",
+   "should_be": "stair; it may be left out only over the part that a fire door or the like takes up",
+   "why": "The 다만 exception for fire doors is kept neither here nor in another row."
+  },
+  {
+   "id": 3192,
+   "field": "setting",
+   "now": "control panel for wheelchair users in a lift car",
+   "should_be": "control panel for wheelchair users in a lift car; the left side is allowed where the car has a floor of at least 1.4 m by 1.4 m",
+   "why": "The 다만 exception (진입방향 좌측면) is kept neither here nor in another row."
+  },
+  {
+   "id": 3163,
+   "field": "setting",
+   "now": "wall of a corridor; recommended, not required",
+   "should_be": "wall of a corridor, from 0.15 m to 0.35 m above the floor; recommended, not required",
+   "why": "The two heights of the clause stand in no value or setting."
+  },
+  {
+   "id": 3122,
+   "field": "setting",
+   "now": "place where the way on foot crosses the way of the cars in a car park",
+   "should_be": "place where the way on foot crosses the way of the cars in a car park; colour alone where another texture cannot be laid, or only with marked difficulty, in the underground car park of an existing building",
+   "why": "The 다만 exception is kept neither here nor in another row."
+  },
+  {
+   "id": 3213,
+   "field": "setting",
+   "now": "landing of a wheelchair lift, one at the top and one at the foot of the stair; side of the square",
+   "should_be": "landing of a wheelchair lift, one at the top and one at the foot of the stair",
+   "why": "The row is about equipment for unaided use, not a measure."
+  },
+  {
+   "id": 3105,
+   "field": "setting",
+   "now": "approach path that goes on sloping; recommended, not required",
+   "should_be": "approach path that goes on sloping; side of the square; recommended, not required",
+   "why": "The clause sets 1.5 m by 1.5 m; the row is a length only and the width stands nowhere, though other square spaces are marked so."
+  },
+  {
+   "id": 3223,
+   "field": "setting",
+   "now": "beginning, end, turns and landings of a ramp",
+   "should_be": "beginning, end, turns and landings of a ramp; side of the square",
+   "why": "The clause sets 1.5 m by 1.5 m; the row is a length only and the width stands nowhere, though other square spaces are marked so."
+  },
+  {
+   "id": 3222,
+   "field": "setting",
+   "now": "ramp where a building is extended, altered, rebuilt, moved, thoroughly repaired or put to another use and 1.2 m is hard to get; a relaxation",
+   "should_be": "ramp where a building is extended, reconstructed, rebuilt, moved, thoroughly repaired or put to another use and 1.2 m is hard to get; a relaxation",
+   "why": "개축 is taking down and building again, not altering."
+  },
+  {
+   "id": 3207,
+   "field": "value",
+   "now": "수평상태로 이용할 수 있게",
+   "should_be": "3매 이상 수평상태로 이용할 수 있게",
+   "why": "The value drops the measure: at least 3 steps."
+  },
+  {
+   "id": 3191,
+   "field": "english",
+   "now": "The control panel for wheelchair users inside the lift shall be fitted lengthwise on the right side as one enters, at a height of about 0.85 m above the floor, and so that it does not overlap the level handrail.",
+   "should_be": "The control panel for wheelchair users inside the lift shall be fitted as a horizontal panel on the right side as one enters, at a height of about 0.85 m above the floor, and so that it does not overlap the level handrail.",
+   "why": "가로형 is a horizontal panel; lengthwise can be read as either way."
+  },
+  {
+   "id": 3192,
+   "field": "english",
+   "now": "The control panel for wheelchair users inside the lift shall be fitted lengthwise on the right side as one enters, at a height of about 0.85 m above the floor, and so that it does not overlap the level handrail.",
+   "should_be": "The control panel for wheelchair users inside the lift shall be fitted as a horizontal panel on the right side as one enters, at a height of about 0.85 m above the floor, and so that it does not overlap the level handrail.",
+   "why": "가로형 is a horizontal panel; lengthwise can be read as either way."
+  },
+  {
+   "id": 3222,
+   "field": "english",
+   "now": "where a building is extended, altered, rebuilt, moved, thoroughly repaired or put to another use and it is difficult to obtain an effective width of at least 1.2 m, this may be relaxed to 0.9 m.",
+   "should_be": "where a building is extended, reconstructed, rebuilt, moved, thoroughly repaired or put to another use and it is difficult to obtain an effective width of at least 1.2 m, this may be relaxed to 0.9 m.",
+   "why": "개축 is taking down and building again, not altering."
+  },
+  {
+   "id": 207,
+   "field": "section",
+   "now": "Enforcement Rule of the Act on the Promotion of Convenience for Persons with Disabilities, Seniors and Pregnant Women, Annex 1, item 6(a)(1)",
+   "should_be": "Enforcement Rule of the Act on the Promotion of Convenience for Persons with Disabilities, Seniors and Pregnant Women, Annex 1, item 6(a)(1), PDF p. 3",
+   "why": "The PDF page is missing."
+  },
+  {
+   "id": 208,
+   "field": "section",
+   "now": "Enforcement Rule of the Act on the Promotion of Convenience for Persons with Disabilities, Seniors and Pregnant Women, Annex 1, item 7(a)",
+   "should_be": "Enforcement Rule of the Act on the Promotion of Convenience for Persons with Disabilities, Seniors and Pregnant Women, Annex 1, item 7(a), PDF p. 4",
+   "why": "The PDF page is missing."
+  },
+  {
+   "id": 210,
+   "field": "section",
+   "now": "Enforcement Rule of the Act on the Promotion of Convenience for Persons with Disabilities, Seniors and Pregnant Women, Annex 1, item 7(라)(3)",
+   "should_be": "Enforcement Rule of the Act on the Promotion of Convenience for Persons with Disabilities, Seniors and Pregnant Women, Annex 1, item 7(라)(3), PDF p. 5",
+   "why": "The PDF page is missing."
+  },
+  {
+   "id": 223,
+   "field": "section",
+   "now": "Enforcement Rule (Korea), Annex 1, item 1(마)(2)",
+   "should_be": "Enforcement Rule (Korea), Annex 1, item 1(마)(2), PDF p. 1",
+   "why": "The PDF page is missing."
+  },
+  {
+   "id": 224,
+   "field": "section",
+   "now": "Enforcement Rule (Korea), Annex 1, item 13(나)(1)(다)",
+   "should_be": "Enforcement Rule (Korea), Annex 1, item 13(나)(1)(다), PDF p. 11",
+   "why": "The PDF page is missing."
+  },
+  {
+   "id": 225,
+   "field": "section",
+   "now": "Enforcement Rule (Korea), Annex 1, item 12(가)(1)",
+   "should_be": "Enforcement Rule (Korea), Annex 1, item 12(가)(1), PDF p. 9",
+   "why": "The PDF page is missing."
+  },
+  {
+   "id": 251,
+   "field": "section",
+   "now": "Enforcement Rule, Annex 1 item 12 가(2)",
+   "should_be": "Enforcement Rule, Annex 1 item 12 가(2), PDF p. 9",
+   "why": "The PDF page is missing."
+  },
+  {
+   "id": 399,
+   "field": "section",
+   "now": "별표 1, 16.가.(4)",
+   "should_be": "별표 1, 16.가.(4), PDF p. 16",
+   "why": "The PDF page is missing."
+  },
+  {
+   "id": 400,
+   "field": "section",
+   "now": "별표 1, 16.가.(6)",
+   "should_be": "별표 1, 16.가.(6), PDF p. 16",
+   "why": "The PDF page is missing."
+  }
+ ],
+ "missed": [
+  {
+   "item": "4.나.(1), figure, PDF p. 2",
+   "quote": "1.0m / 2.3m / 3.3m (figure)",
+   "what": "The figure splits the 3.3 m width into a hatched zone 1.0 m wide and a bay 2.3 m wide; neither has a row."
+  },
+  {
+   "item": "4.가.(3), PDF p. 2",
+   "quote": "다만, 기존 건축물에 설치된 지하주차장의 경우 바닥재의 질감을 다르게 하기 불가능하거나 현저히 곤란한 경우에는 바닥재의 색상만을 다르게 할 수 있다.",
+   "what": "Exception: colour alone may differ in the underground car park of an existing building."
+  },
+  {
+   "item": "4.다.(1), PDF p. 2",
+   "quote": "장애인전용주차구역의 바닥면과 주차구역선에는 운전자가 식별하기 쉬운 색상으로 아래의 그림과 같이 장애인전용표시를 하여야 한다.",
+   "what": "The mark on the bay floor and line shall be in a colour that drivers recognise easily."
+  },
+  {
+   "item": "4.다.(2), PDF p. 2",
+   "quote": "장애인전용주차구역 안내표지는 주차장 안의 식별하기 쉬운 장소에 부착하거나 설치하되, 보행자의 통행을 방해하지 않아야 한다.",
+   "what": "The parking sign shall be where it is easily noticed and shall not hinder people on foot."
+  },
+  {
+   "item": "7.다.(1), PDF p. 5",
+   "quote": "다만, 방화문 등의 설치로 손잡이를 연속하여 설치할 수 없는 경우에는 방화문 등의 설치에 소요되는 부분에 한하여 손잡이를 설치하지 아니할 수 있다.",
+   "what": "Exception from the unbroken corridor handrail."
+  },
+  {
+   "item": "7.마.(1), PDF p. 6",
+   "quote": "복도의 벽면에는 바닥면으로부터 0.15미터에서 0.35미터까지 킥플레이트를 설치할 수 있다.",
+   "what": "The measure 0.15 m to 0.35 m of the kick plate; row 3163 holds words only."
+  },
+  {
+   "item": "8.라.(1), PDF p. 6",
+   "quote": "다만, 방화문 등의 설치로 손잡이를 연속하여 설치할 수 없는 경우에는 방화문 등의 설치에 소요되는 부분에 한하여 손잡이를 설치하지 아니할 수 있다.",
+   "what": "Exception from the unbroken stair handrail."
+  },
+  {
+   "item": "9.다.(2), PDF p. 7",
+   "quote": "다만, 승강기의 유효바닥면적이 1.4미터×1.4미터 이상인 경우에는 진입방향 좌측면에 설치할 수 있다.",
+   "what": "Exception: the wheelchair panel may be on the left in a car of at least 1.4 m by 1.4 m."
+  },
+  {
+   "item": "9.다.(3), PDF pp. 7-8",
+   "quote": "조작설비의 형태는 버튼식으로 하되, 시각장애인 등이 감지할 수 있도록 층수 등을 점자로 표시하여야 한다.",
+   "what": "Lift controls shall be buttons, with the floor and so on in braille. No row for this item."
+  },
+  {
+   "item": "9.라.(8), PDF p. 8",
+   "quote": "층수선택버튼이 토글방식인 경우에는 처음 눌렀을 때에는 점멸등이 켜지면서 선택한 층수에 대한 음성안내가, 두 번째 눌렀을 때에는 점멸등이 꺼지면서 취소라는 음성안내가 나오도록 하여야 한다.",
+   "what": "Toggle buttons: a second press puts the light out and a voice says it is cancelled."
+  },
+  {
+   "item": "10.나.(2), PDF p. 8",
+   "quote": "디딤판 시작과 끝부분의 바닥판은 얇게 할 수 있다.",
+   "what": "Recommended: a thin floor plate at the start and end of the escalator steps."
+  },
+  {
+   "item": "11.가.(2), PDF p. 9",
+   "quote": "작동설명서를 부착하여야 한다.",
+   "what": "Instructions for use shall be put up on the landing of a wheelchair lift; only inside the quote of row 3214."
+  }
+ ]
+}

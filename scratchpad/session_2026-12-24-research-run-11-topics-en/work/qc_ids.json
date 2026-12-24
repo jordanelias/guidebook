@@ -1,0 +1,1618 @@
+{
+"ret3427": {
+"extraction_id": 3427,
+"retired": true,
+"retired_at": "2026-12-24 21:07",
+"dry_run": false
+},
+"o.q.lbtn": {
+"extraction_id": 3450,
+"ref_id": "REF-01031",
+"parameter_id": null,
+"provision_term_id": "TERM-167",
+"lens": [
+{
+"link_id": 11348,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 11349,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 11350,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "버튼식으로 하되",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"o.q.lbtn.tr": {
+"translation_id": 2698,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o.q.lbrl": {
+"extraction_id": 3451,
+"ref_id": "REF-01031",
+"parameter_id": null,
+"provision_term_id": "TERM-221",
+"lens": [
+{
+"link_id": 11351,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 11352,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 11353,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "층수 등을 점자로 표시하여야 한다",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"o.q.lbrl.tr": {
+"translation_id": 2699,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g090": {
+"gap_id": "GAP-090",
+"appended": true,
+"status": "CLOSED-FIXED",
+"chars": 1957
+},
+"o.q.lamp": {
+"extraction_id": 3452,
+"ref_id": "REF-01031",
+"parameter_id": null,
+"provision_term_id": "TERM-013",
+"lens": [
+{
+"link_id": 11354,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 11355,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 11356,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "비상경보등을 함께 설치하고",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"o.q.lamp.tr": {
+"translation_id": 2700,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o.q.pkcolo": {
+"extraction_id": 3453,
+"ref_id": "REF-01031",
+"parameter_id": null,
+"provision_term_id": "TERM-450",
+"lens": [
+{
+"link_id": 11357,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 11358,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 11359,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "바닥재의 색상만을 다르게 할 수 있다",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"o.q.pkcolo.tr": {
+"translation_id": 2701,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o.q.tbstuck": {
+"extraction_id": 3454,
+"ref_id": "REF-01031",
+"parameter_id": null,
+"provision_term_id": "TERM-010",
+"lens": [
+{
+"link_id": 11360,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 11361,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 11362,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "부착식으로 설치할 수 있다",
+"figure_role": "condition",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"o.q.tbstuck.tr": {
+"translation_id": 2702,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"o.q.semove": {
+"extraction_id": 3455,
+"ref_id": "REF-01031",
+"parameter_id": null,
+"provision_term_id": "TERM-364",
+"lens": [
+{
+"link_id": 11363,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 11364,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 11365,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "이동식 좌석 또는 접이식 좌석을 사용",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"o.q.semove.tr": {
+"translation_id": 2703,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c o.q.pkcolo": {
+"relation_id": 492,
+"from_extraction_id": 3453,
+"relation": "condition_on",
+"dry_run": false
+},
+"c o.q.tbstuck": {
+"relation_id": 493,
+"from_extraction_id": 3454,
+"relation": "condition_on",
+"dry_run": false
+},
+"g916": {
+"gap_id": "GAP-916",
+"appended": true,
+"status": "OPEN",
+"chars": 2441
+},
+"s214": {
+"table": "source_scans",
+"scan_id": 214,
+"was": {
+"notes": "Read whole, 22 pages, on 2026-12-24; this ends the keyword readings (scans 12, 14, 17, 42, 116 to 118, 127, 128) and settles the figures they had only skimmed. The ministry's law service gives the same file, byte for byte, as Annex 1 of the rule in force since 2 July 2026 (Ordinance 1166 of 1 April 2026); the annex itself was last changed on 11 December 2023. The note at its end makes every item worded 'may' a recommendation; the rows say so. The drawings it refers to are not in the text. Scales the project has no unit for (angle, light, speed, girth, counts) are named in a gap."
+},
+"now": {
+"notes": "Read whole, 22 pages, on 2026-12-24; this ends the keyword readings (scans 12, 14, 17, 42, 116 to 118, 127, 128) and settles the figures they had only skimmed. The ministry's law service gives the same file, byte for byte, as Annex 1 of the rule in force since 2 July 2026 (Ordinance 1166 of 1 April 2026); the annex itself was last changed on 11 December 2023. The note at its end makes every item worded 'may' a recommendation; the rows say so. The drawings it refers to are not in the text; those of pages 2, 13, 14 and 16 were looked at as pictures, and the measures that only they give are named in GAP-916. Scales the project has no unit for (angle, light, speed, girth, counts) are named in a gap."
+},
+"dry_run": false
+},
+"std.obs": {
+"observation_id": 987,
+"created": true,
+"verbatim": "scoped"
+},
+"b.q.tool": {
+"extraction_id": 3456,
+"ref_id": "REF-01185",
+"parameter_id": null,
+"provision_term_id": "TERM-094",
+"lens": [
+{
+"link_id": 11366,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 11367,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 11368,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "a structured triage tool to support early identification of classrooms that present barriers to access",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"ret3114": {
+"extraction_id": 3114,
+"retired": true,
+"retired_at": "2026-12-24 21:07",
+"dry_run": false
+},
+"ret3115": {
+"extraction_id": 3115,
+"retired": true,
+"retired_at": "2026-12-24 21:07",
+"dry_run": false
+},
+"ret3116": {
+"extraction_id": 3116,
+"retired": true,
+"retired_at": "2026-12-24 21:07",
+"dry_run": false
+},
+"ret3139": {
+"extraction_id": 3139,
+"retired": true,
+"retired_at": "2026-12-24 21:07",
+"dry_run": false
+},
+"ret3140": {
+"extraction_id": 3140,
+"retired": true,
+"retired_at": "2026-12-24 21:07",
+"dry_run": false
+},
+"ret3141": {
+"extraction_id": 3141,
+"retired": true,
+"retired_at": "2026-12-24 21:07",
+"dry_run": false
+},
+"h.q2.legw": {
+"extraction_id": 3457,
+"ref_id": "REF-01186",
+"parameter_id": null,
+"provision_term_id": "TERM-190",
+"lens": [
+{
+"link_id": 11369,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 11370,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 11371,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "60 cm depth, 80 cm width, 72cm height",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+494
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"h.q2.legr": {
+"extraction_id": 3458,
+"ref_id": "REF-01186",
+"parameter_id": null,
+"provision_term_id": "TERM-190",
+"lens": [
+{
+"link_id": 11372,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 11373,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 11374,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "60 cm depth, 80 cm width, 72cm height",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+495
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"rl10142": {
+"link_id": 10142,
+"extraction_id": 3090,
+"retired": true,
+"dry_run": false
+},
+"rl10143": {
+"link_id": 10143,
+"extraction_id": 3090,
+"retired": true,
+"dry_run": false
+},
+"rl10145": {
+"link_id": 10145,
+"extraction_id": 3091,
+"retired": true,
+"dry_run": false
+},
+"rl10146": {
+"link_id": 10146,
+"extraction_id": 3091,
+"retired": true,
+"dry_run": false
+},
+"rl10148": {
+"link_id": 10148,
+"extraction_id": 3092,
+"retired": true,
+"dry_run": false
+},
+"rl10149": {
+"link_id": 10149,
+"extraction_id": 3092,
+"retired": true,
+"dry_run": false
+},
+"rl10151": {
+"link_id": 10151,
+"extraction_id": 3093,
+"retired": true,
+"dry_run": false
+},
+"rl10152": {
+"link_id": 10152,
+"extraction_id": 3093,
+"retired": true,
+"dry_run": false
+},
+"rl10157": {
+"link_id": 10157,
+"extraction_id": 3095,
+"retired": true,
+"dry_run": false
+},
+"rl10158": {
+"link_id": 10158,
+"extraction_id": 3095,
+"retired": true,
+"dry_run": false
+},
+"rl10160": {
+"link_id": 10160,
+"extraction_id": 3096,
+"retired": true,
+"dry_run": false
+},
+"rl10161": {
+"link_id": 10161,
+"extraction_id": 3096,
+"retired": true,
+"dry_run": false
+},
+"rl10163": {
+"link_id": 10163,
+"extraction_id": 3097,
+"retired": true,
+"dry_run": false
+},
+"rl10164": {
+"link_id": 10164,
+"extraction_id": 3097,
+"retired": true,
+"dry_run": false
+},
+"rl10166": {
+"link_id": 10166,
+"extraction_id": 3098,
+"retired": true,
+"dry_run": false
+},
+"rl10167": {
+"link_id": 10167,
+"extraction_id": 3098,
+"retired": true,
+"dry_run": false
+},
+"rl11366": {
+"link_id": 11366,
+"extraction_id": 3456,
+"retired": true,
+"dry_run": false
+},
+"rl11367": {
+"link_id": 11367,
+"extraction_id": 3456,
+"retired": true,
+"dry_run": false
+},
+"nl3090DEAF": {
+"link_id": 11375,
+"extraction_id": 3090,
+"lens": "identity_code",
+"code": "DEAF",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"nl3090b230": {
+"link_id": 11376,
+"extraction_id": 3090,
+"lens": "icf_code",
+"code": "b230",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"nl3091DEAF": {
+"link_id": 11377,
+"extraction_id": 3091,
+"lens": "identity_code",
+"code": "DEAF",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"nl3091b230": {
+"link_id": 11378,
+"extraction_id": 3091,
+"lens": "icf_code",
+"code": "b230",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"nl3092DEAF": {
+"link_id": 11379,
+"extraction_id": 3092,
+"lens": "identity_code",
+"code": "DEAF",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"nl3092b230": {
+"link_id": 11380,
+"extraction_id": 3092,
+"lens": "icf_code",
+"code": "b230",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"nl3093DEAF": {
+"link_id": 11381,
+"extraction_id": 3093,
+"lens": "identity_code",
+"code": "DEAF",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"nl3093b230": {
+"link_id": 11382,
+"extraction_id": 3093,
+"lens": "icf_code",
+"code": "b230",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"nl3095DEAF": {
+"link_id": 11383,
+"extraction_id": 3095,
+"lens": "identity_code",
+"code": "DEAF",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"nl3095b230": {
+"link_id": 11384,
+"extraction_id": 3095,
+"lens": "icf_code",
+"code": "b230",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"nl3096DEAF": {
+"link_id": 11385,
+"extraction_id": 3096,
+"lens": "identity_code",
+"code": "DEAF",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"nl3096b230": {
+"link_id": 11386,
+"extraction_id": 3096,
+"lens": "icf_code",
+"code": "b230",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"nl3097DEAF": {
+"link_id": 11387,
+"extraction_id": 3097,
+"lens": "identity_code",
+"code": "DEAF",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"nl3097b230": {
+"link_id": 11388,
+"extraction_id": 3097,
+"lens": "icf_code",
+"code": "b230",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"nl3098DEAF": {
+"link_id": 11389,
+"extraction_id": 3098,
+"lens": "identity_code",
+"code": "DEAF",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"nl3098b230": {
+"link_id": 11390,
+"extraction_id": 3098,
+"lens": "icf_code",
+"code": "b230",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"nl3456DEAF": {
+"link_id": 11391,
+"extraction_id": 3456,
+"lens": "identity_code",
+"code": "DEAF",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"nl3456b230": {
+"link_id": 11392,
+"extraction_id": 3456,
+"lens": "icf_code",
+"code": "b230",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"cd level": {
+"candidate_id": "668",
+"dry_run": false
+},
+"cd hse": {
+"candidate_id": "669",
+"dry_run": false
+},
+"cd rodger": {
+"candidate_id": "670",
+"dry_run": false
+},
+"cd bonehill": {
+"candidate_id": "671",
+"dry_run": false
+},
+"cd sarre": {
+"candidate_id": "672",
+"dry_run": false
+},
+"cd shops": {
+"candidate_id": "673",
+"dry_run": false
+},
+"cd sustrans": {
+"candidate_id": "674",
+"dry_run": false
+},
+"cd sci1": {
+"candidate_id": "675",
+"dry_run": false
+},
+"cd sci2": {
+"candidate_id": "676",
+"dry_run": false
+},
+"cd pmd": {
+"candidate_id": "677",
+"dry_run": false
+},
+"cd hma": {
+"candidate_id": "678",
+"dry_run": false
+},
+"cd tier2": {
+"candidate_id": "679",
+"dry_run": false
+},
+"e510": {
+"exec_id": 510,
+"appended": true,
+"chars": 661,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"e516": {
+"exec_id": 516,
+"appended": true,
+"chars": 523,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"e520": {
+"exec_id": 520,
+"appended": true,
+"chars": 1134,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"g918": {
+"gap_id": "GAP-918",
+"appended": true,
+"status": "OPEN",
+"chars": 747
+},
+"g919": {
+"gap_id": "GAP-919",
+"appended": true,
+"status": "OPEN",
+"chars": 614
+},
+"cn652": {
+"table": "search_candidates",
+"candidate_id": 652,
+"was": {
+"notes": "Not read. By the search tool's written answer (in the session's transcript, not in the saved list), it asks for handrails on both sides for people after a stroke and 32 to 50 mm of diameter."
+},
+"now": {
+"notes": "Not read. By the search tool's written answer (in transcripts/harness_c9d53366/main.jsonl, not in the saved list), it asks for handrails on both sides for people after a stroke and 32 to 50 mm of diameter."
+},
+"dry_run": false
+},
+"cn656": {
+"table": "search_candidates",
+"candidate_id": 656,
+"was": {
+"notes": "Not read; title and authors to be taken from the document. By the search tool's written answer (in the session's transcript, not in the saved list), 13 older and 14 younger adults, rails up to 107 cm."
+},
+"now": {
+"notes": "Not read; title and authors to be taken from the document. By the search tool's written answer (in transcripts/harness_c9d53366/main.jsonl, not in the saved list), 13 older and 14 younger adults, rails up to 107 cm."
+},
+"dry_run": false
+},
+"cn659": {
+"table": "search_candidates",
+"candidate_id": 659,
+"was": {
+"notes": "Not read. By the search tool's written answer (in the session's transcript, not in the saved list), users of electric wheelchairs were co-researchers in every phase: FIRST CANDIDATE for co-produced work on streets."
+},
+"now": {
+"notes": "Not read. By the search tool's written answer (in transcripts/harness_c9d53366/main.jsonl, not in the saved list), users of electric wheelchairs were co-researchers in every phase: FIRST CANDIDATE for co-produced work on streets."
+},
+"dry_run": false
+},
+"cn660": {
+"table": "search_candidates",
+"candidate_id": 660,
+"was": {
+"notes": "Not read. By the search tool's written answer (in the session's transcript, not in the saved list), a group of disabled activists designed the study with a disabled researcher."
+},
+"now": {
+"notes": "Not read. By the search tool's written answer (in transcripts/harness_c9d53366/main.jsonl, not in the saved list), a group of disabled activists designed the study with a disabled researcher."
+},
+"dry_run": false
+},
+"cn661": {
+"table": "search_candidates",
+"candidate_id": 661,
+"was": {
+"notes": "Not read; title to be taken from the document. By the search tool's written answer (in the session's transcript, not in the saved list), planks of 11, 16 and 27 mm and the shaking felt."
+},
+"now": {
+"notes": "Not read; title to be taken from the document. By the search tool's written answer (in transcripts/harness_c9d53366/main.jsonl, not in the saved list), planks of 11, 16 and 27 mm and the shaking felt."
+},
+"dry_run": false
+},
+"cn663": {
+"table": "search_candidates",
+"candidate_id": 663,
+"was": {
+"notes": "Not read. By the search tool's written answer (in the session's transcript, not in the saved list), a classroom's reverberation was cut from 1.11 s to 0.39 s and children's behaviour followed."
+},
+"now": {
+"notes": "Not read. By the search tool's written answer (in transcripts/harness_c9d53366/main.jsonl, not in the saved list), a classroom's reverberation was cut from 1.11 s to 0.39 s and children's behaviour followed."
+},
+"dry_run": false
+},
+"con47": {
+"table": "connections",
+"con_id": "CON-0047",
+"was": {
+"description": "Korea limits a ramp by slope and height together: 1:12 with a landing at every 0.75 m of height, which is every 9 m of length; an approach path 1:18, with a landing recommended every 30 m. The steeper 1:8 is allowed only up to 1 m of height and only with staff always at hand. No figure of slope may be shown without what goes with it."
+},
+"now": {
+"description": "Korea limits a ramp by slope and height together: 1:12, with a landing within every 0.75 m of height (at 1:12 at most 9 m of length; the project's own sum, not in the annex). An approach path is at most 1:18, relaxed to 1:12 where the terrain makes that difficult, with a landing recommended every 30 m. The steeper 1:8 is allowed only where three conditions are met together: the ramp is in an existing building and not a new one; it is at most 1 m high and the structure makes 1:12 difficult; and staff are always at hand. No figure of slope may be shown without what goes with it."
+},
+"dry_run": false
+},
+"h.q2.chr": {
+"extraction_id": 3459,
+"ref_id": "REF-01186",
+"parameter_id": 29,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 11393,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 11394,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 11395,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "all 12 design features caused accessibility problems",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+496
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"h.q2.bend": {
+"extraction_id": 3460,
+"ref_id": "REF-01186",
+"parameter_id": 29,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 11396,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 11397,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 11398,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Slightly bending to reach down to the work surface",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+497
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"lpa": {
+"table": "evidence_population_match",
+"match_id": "session_2026-12-24-resea-REF-01031-LPA",
+"was": {
+"mismatch_note": "Nobody was tested for this document."
+},
+"now": {
+"mismatch_note": "Nobody was tested for this document, and it does not name people of short stature. The project links them to one item only, the second, lower handrail (7.다.(2), extractions 3205 and 3206), on its own inference; the figure is thin for them until a source ties the two together."
+},
+"dry_run": false
+},
+"t185": {
+"ref_id": "REF-01185",
+"field": "evidence_type",
+"changed": true,
+"was_chars": 11,
+"now_chars": 11,
+"type_was": "standard_eb",
+"type_now": "national_fw",
+"scope_was": "national",
+"scope_now": "intrinsic",
+"tier_was": 2,
+"tier_now": 5,
+"nulled": [],
+"ledger_segment": "2026-12-24 evidence_type CORRECTED (Critic, pass 35, finding 757: a professional body's statement that cites no study. The tier system puts professional bodies' evidence-based standards at tier 2 and their design guides at tier 5. Until the owner answers OD-181 it takes the more cautious place; the choice can be undone.). Replaced text was: 'standard_eb'. scope 'national' -> 'intrinsic'; tier 2 -> 5, derived from (evidence_type, scope) by the ratified ladder in the same statement as the type."
+},
+"n185": {
+"ref_id": "REF-01185",
+"field": "notes",
+"changed": true,
+"was_chars": 427,
+"now_chars": 576
+},
+"sl1": {
+"ref_id": "REF-01185",
+"slug": "acoustics-speech-intelligibility-disability",
+"local_ref_id": "GB-80",
+"slug_status": "ACTIVE",
+"action": "backfilled",
+"relevance_note": "Noise, reverberation and speech above noise for rooms where deaf children are taught.",
+"dry_run": false
+},
+"sl2": {
+"ref_id": "REF-01186",
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "DK-80",
+"slug_status": "ACTIVE",
+"action": "backfilled",
+"relevance_note": "A threshold of 2.5 cm tried by users of wheelchairs and rollators and by people without an aid.",
+"dry_run": false
+},
+"std.term": {
+"term_id": "TERM-461",
+"canonical_en": "kitchen designed according to current housing standards",
+"adjudication_id": 1004,
+"from_surface_form": "kitchen designed according to current housing standards",
+"from_ref_id": "REF-01186",
+"form_id": 3135,
+"form": "kitchen designed according to current housing standards",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"std.decl": {
+"term_id": "TERM-461",
+"canonical_en": "kitchen designed according to current housing standards",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-11-topics-en",
+"dry_run": false
+},
+"h.q2.sumw": {
+"extraction_id": 3461,
+"ref_id": "REF-01186",
+"parameter_id": null,
+"provision_term_id": "TERM-461",
+"lens": [
+{
+"link_id": 11399,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 11400,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 11401,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "accessibility problems were found for at least five participants for each of the 12 design features",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+498
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"h.q2.sumr": {
+"extraction_id": 3462,
+"ref_id": "REF-01186",
+"parameter_id": null,
+"provision_term_id": "TERM-461",
+"lens": [
+{
+"link_id": 11402,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 11403,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 11404,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "all 12 design features caused accessibility problems",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+499
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"h.q2.sumn": {
+"extraction_id": 3463,
+"ref_id": "REF-01186",
+"parameter_id": null,
+"provision_term_id": "TERM-461",
+"lens": [
+{
+"link_id": 11405,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 11406,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 11407,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "the least frequent and least severe accessibility problems",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+500
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"h.q2.poor": {
+"extraction_id": 3464,
+"ref_id": "REF-01186",
+"parameter_id": null,
+"provision_term_id": "TERM-461",
+"lens": [
+{
+"link_id": 11408,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 11409,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 11410,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "the overall validity of the housing standards examined is poor",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+501
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"h.q2.poor.HN.d450": {
+"link_id": 11411,
+"extraction_id": 3464,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": "REF-01186",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"h.q2.poor.HN.A-STABLE": {
+"link_id": 11412,
+"extraction_id": 3464,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": "REF-01186",
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"h.q2.wide": {
+"extraction_id": 3465,
+"ref_id": "REF-01186",
+"parameter_id": null,
+"provision_term_id": "TERM-461",
+"lens": [
+{
+"link_id": 11413,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 11414,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 11415,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "we cannot take for granted the widespread reasoning that if environments are accessible to those using a wheelchair they will also be so to others",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"nl3090A-NOSOUND": {
+"link_id": 11416,
+"extraction_id": 3090,
+"lens": "needs_code",
+"code": "A-NOSOUND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 10144,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"nl3091A-NOSOUND": {
+"link_id": 11417,
+"extraction_id": 3091,
+"lens": "needs_code",
+"code": "A-NOSOUND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 10147,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"nl3092A-NOSOUND": {
+"link_id": 11418,
+"extraction_id": 3092,
+"lens": "needs_code",
+"code": "A-NOSOUND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 10150,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"nl3093A-NOSOUND": {
+"link_id": 11419,
+"extraction_id": 3093,
+"lens": "needs_code",
+"code": "A-NOSOUND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 10153,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"nl3095A-NOSOUND": {
+"link_id": 11420,
+"extraction_id": 3095,
+"lens": "needs_code",
+"code": "A-NOSOUND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 10159,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"nl3096A-NOSOUND": {
+"link_id": 11421,
+"extraction_id": 3096,
+"lens": "needs_code",
+"code": "A-NOSOUND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 10162,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"nl3097A-NOSOUND": {
+"link_id": 11422,
+"extraction_id": 3097,
+"lens": "needs_code",
+"code": "A-NOSOUND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 10165,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"nl3098A-NOSOUND": {
+"link_id": 11423,
+"extraction_id": 3098,
+"lens": "needs_code",
+"code": "A-NOSOUND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 10168,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"nl3456A-NOSOUND": {
+"link_id": 11424,
+"extraction_id": 3456,
+"lens": "needs_code",
+"code": "A-NOSOUND",
+"basis": "named_in_text",
+"connection_ref_id": null,
+"thin": false,
+"retired_carried_link_id": null,
+"retired_context_link_id": 11368,
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"dry_run": false
+},
+"c 3441": {
+"relation_id": 502,
+"from_extraction_id": 3441,
+"relation": "condition_on",
+"dry_run": false
+}
+}

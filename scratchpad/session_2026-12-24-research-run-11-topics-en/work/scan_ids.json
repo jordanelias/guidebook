@@ -1,0 +1,117 @@
+{
+"pm REF-01031 MOB": {
+"match_id": "session_2026-12-24-resea-REF-01031-MOB",
+"dry_run": false
+},
+"pm REF-01031 BLIND": {
+"match_id": "session_2026-12-24-resea-REF-01031-BLIND",
+"dry_run": false
+},
+"pm REF-01031 DEAF": {
+"match_id": "session_2026-12-24-resea-REF-01031-DEAF",
+"dry_run": false
+},
+"pm REF-01031 LMB": {
+"match_id": "session_2026-12-24-resea-REF-01031-LMB",
+"dry_run": false
+},
+"pm REF-01031 LPA": {
+"match_id": "session_2026-12-24-resea-REF-01031-LPA",
+"dry_run": false
+},
+"pm REF-01185 DEAF": {
+"match_id": "session_2026-12-24-resea-REF-01185-DEAF",
+"dry_run": false
+},
+"pm REF-01186 MOB": {
+"match_id": "session_2026-12-24-resea-REF-01186-MOB",
+"dry_run": false
+},
+"REF-01031.1": {
+"scan_id": 214,
+"ref_id": "REF-01031",
+"catalogue_version": 129,
+"file": "session_2026-10-01-research-batch-23/b71c64f1a9b3125f-text.txt",
+"pages_read": 22,
+"pages_total": 22,
+"text_scope": "full",
+"dry_run": false,
+"clause_ids": [
+1916,
+1917,
+1918,
+1919,
+1920,
+1921,
+1922,
+1923,
+1924,
+1925,
+1926,
+1927,
+1928,
+1929,
+1930,
+1931,
+1932,
+1933,
+1934,
+1935,
+1936
+]
+},
+"REF-01185.1": {
+"scan_id": 215,
+"ref_id": "REF-01185",
+"catalogue_version": 129,
+"file": "session_2026-12-24-research-run-11-topics-en/f8eefdfef9ed9d5c-full-text.txt",
+"pages_read": 3,
+"pages_total": 3,
+"text_scope": "full",
+"dry_run": false,
+"clause_ids": [
+1937,
+1938,
+1939
+]
+},
+"REF-01186.1": {
+"scan_id": 216,
+"ref_id": "REF-01186",
+"catalogue_version": 129,
+"file": "session_2026-12-24-research-run-11-topics-en/56452fb0e3a3e91e-full-text.txt",
+"pages_read": 29,
+"pages_total": 29,
+"text_scope": "full",
+"dry_run": false,
+"clause_ids": [
+1940,
+1941,
+1942,
+1943,
+1944,
+1945,
+1946,
+1947,
+1948,
+1949,
+1950,
+1951,
+1952,
+1953,
+1954,
+1955,
+1956,
+1957,
+1958,
+1959,
+1960,
+1961,
+1962,
+1963,
+1964,
+1965,
+1966
+]
+}
+}
