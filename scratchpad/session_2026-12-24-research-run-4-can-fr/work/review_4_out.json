@@ -1,0 +1,11 @@
+{
+ "read": 90,
+ "corrections": [
+  {
+   "translation_id": 1396,
+   "corrected_english": "Apply the requirements of standard CSA-B44, “Safety code for elevators and freight elevators”, Appendix E, “Requirements for elevators for persons with disabilities”, to all lifts.",
+   "reason": "French title includes \"monte-charge\" (freight elevators), which was dropped; \"personnes handicapées\" is not limited to physical disabilities, so \"physical\" is added."
+  }
+ ],
+ "setting_problems": []
+}
