@@ -1,0 +1,271 @@
+{
+"ti REF-01161": {
+"translation_id": 1888,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"ti REF-01162": {
+"translation_id": 1889,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"n0": {
+"candidate_id": "534",
+"dry_run": false
+},
+"n1": {
+"candidate_id": "535",
+"dry_run": false
+},
+"n2": {
+"candidate_id": "536",
+"dry_run": false
+},
+"n3": {
+"candidate_id": "537",
+"dry_run": false
+},
+"n4": {
+"candidate_id": "538",
+"dry_run": false
+},
+"n5": {
+"candidate_id": "539",
+"dry_run": false
+},
+"n6": {
+"candidate_id": "540",
+"dry_run": false
+},
+"n7": {
+"candidate_id": "541",
+"dry_run": false
+},
+"n8": {
+"candidate_id": "542",
+"dry_run": false
+},
+"n9": {
+"candidate_id": "543",
+"dry_run": false
+},
+"n10": {
+"candidate_id": "544",
+"dry_run": false
+},
+"n11": {
+"candidate_id": "545",
+"dry_run": false
+},
+"n12": {
+"candidate_id": "546",
+"dry_run": false
+},
+"n13": {
+"candidate_id": "547",
+"dry_run": false
+},
+"n14": {
+"candidate_id": "548",
+"dry_run": false
+},
+"n15": {
+"candidate_id": "549",
+"dry_run": false
+},
+"n16": {
+"candidate_id": "550",
+"dry_run": false
+},
+"n17": {
+"candidate_id": "551",
+"dry_run": false
+},
+"n18": {
+"candidate_id": "552",
+"dry_run": false
+},
+"l1": {
+"ref_id": "REF-01163",
+"dry_run": false
+},
+"l2": {
+"ref_id": "REF-01164",
+"dry_run": false
+},
+"l3": {
+"ref_id": "REF-01165",
+"dry_run": false
+},
+"l4": {
+"ref_id": "REF-01166",
+"dry_run": false
+},
+"l5": {
+"ref_id": "REF-01167",
+"dry_run": false
+},
+"l6": {
+"ref_id": "REF-01168",
+"dry_run": false
+},
+"l7": {
+"ref_id": "REF-01169",
+"dry_run": false
+},
+"l8": {
+"ref_id": "REF-01170",
+"dry_run": false
+},
+"l9": {
+"ref_id": "REF-01171",
+"dry_run": false
+},
+"cl1": {
+"lead_id": 119,
+"dry_run": false
+},
+"ls REF-01161 stair-ramp-threshold-biomechanics-accessibility": {
+"ref_id": "REF-01161",
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "NO-G14",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Users of manual wheelchairs and rollators on a 12 m ramp at 1:20 to 1:8.57, with what they felt and how fast they went.",
+"dry_run": false
+},
+"ls REF-01161 threshold-door-hardware": {
+"ref_id": "REF-01161",
+"slug": "threshold-door-hardware",
+"local_ref_id": "NO-G14",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "How much wall a wheelchair or rollator user needs beside a door, and how wide the corridor must be to close it behind one.",
+"dry_run": false
+},
+"ls REF-01161 residential-dar-provisions-priority-register": {
+"ref_id": "REF-01161",
+"slug": "residential-dar-provisions-priority-register",
+"local_ref_id": "NO-G14",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Tests made to set the turning space, door and corridor of dwellings.",
+"dry_run": false
+},
+"ls REF-01161 accessible-design-failures-poor-performance": {
+"ref_id": "REF-01161",
+"slug": "accessible-design-failures-poor-performance",
+"local_ref_id": "NO-G14",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Where narrow corridors, steep slopes and doors failed the people who tried them, and where the report's own least sizes failed some of them.",
+"dry_run": false
+},
+"ls REF-01162 deaf-acoustic-built-environment": {
+"ref_id": "REF-01162",
+"slug": "deaf-acoustic-built-environment",
+"local_ref_id": "NO-T23",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "What 307 hard-of-hearing people say of speech and noise at home, and of light and vibration signals.",
+"dry_run": false
+},
+"ls REF-01162 room-acoustic-performance": {
+"ref_id": "REF-01162",
+"slug": "room-acoustic-performance",
+"local_ref_id": "NO-T23",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Reverberation in homes: none is required in Norway, 0.7 to 0.8 s was measured in new flats, and the authors ask for a limit.",
+"dry_run": false
+},
+"ls REF-01162 residential-accessible-home-case-studies": {
+"ref_id": "REF-01162",
+"slug": "residential-accessible-home-case-studies",
+"local_ref_id": "NO-T23",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Homes as hard-of-hearing residents hear them, and what they changed: panels, carpets, curtains, doors.",
+"dry_run": false
+},
+"ls REF-01106 visual-impairment-built-environment": {
+"ref_id": "REF-01106",
+"slug": "visual-impairment-built-environment",
+"local_ref_id": "CN-Z23",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Twelve blind and partially sighted people on five routes of the hospital where they work: patterned floors, colour, planting, cars.",
+"dry_run": false
+},
+"ls REF-01106 wayfinding-cognitive-science-spatial-design": {
+"ref_id": "REF-01106",
+"slug": "wayfinding-cognitive-science-spatial-design",
+"local_ref_id": "CN-Z23",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "How people with a visual impairment hold a familiar building in mind: a regular sequence of rooms helps, decoration does not.",
+"dry_run": false
+},
+"con1": {
+"con_id": "CON-0031",
+"dry_run": false
+},
+"con2": {
+"con_id": "CON-0032",
+"dry_run": false
+},
+"con3": {
+"con_id": "CON-0033",
+"dry_run": false
+},
+"con4": {
+"con_id": "CON-0034",
+"dry_run": false
+},
+"mGb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mGf": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mTb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mTf": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"g1": {
+"gap_id": "GAP-844",
+"dry_run": false
+},
+"g2": {
+"gap_id": "GAP-845",
+"dry_run": false
+},
+"g3": {
+"gap_id": "GAP-846",
+"dry_run": false
+},
+"g4": {
+"gap_id": "GAP-847",
+"dry_run": false
+},
+"g5": {
+"gap_id": "GAP-848",
+"dry_run": false
+},
+"g6": {
+"gap_id": "GAP-849",
+"dry_run": false
+}
+}

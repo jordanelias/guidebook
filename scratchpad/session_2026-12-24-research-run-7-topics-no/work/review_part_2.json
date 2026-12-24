@@ -1,0 +1,359 @@
+[
+ {
+  "translation_id": 1839,
+  "original": "Manuell aktiv <90 110 100 100 104",
+  "english": "Manual, active <90 110 100 100 104",
+  "setting": "a half turn (180 degrees) in a straight corridor, in a home; 38 tests; active manual chair, 7 tested; the width of corridor at which the turn first became hard or impossible, 90th percentile; not a width that suffices",
+  "row": "1900"
+ },
+ {
+  "translation_id": 1840,
+  "original": "Manuell aktiv 60 80 70 70 74",
+  "english": "Manual, active 60 80 70 70 74",
+  "setting": "a half turn (180 degrees) in a straight corridor, in a home; 38 tests; active manual chair, 7 tested; the shortest length used to turn, 90th percentile; shorter lengths were not tried",
+  "row": "1901"
+ },
+ {
+  "translation_id": 1841,
+  "original": "Manuell allround 100 110 105 108 109",
+  "english": "Manual, all-round 100 110 105 108 109",
+  "setting": "a half turn (180 degrees) in a straight corridor, in a home; 38 tests; all-round manual chair, 2 tested; the width of corridor at which the turn first became hard or impossible, 90th percentile; not a width that suffices",
+  "row": "1902"
+ },
+ {
+  "translation_id": 1842,
+  "original": "Manuell allround 70 90 80 86 88",
+  "english": "Manual, all-round 70 90 80 86 88",
+  "setting": "a half turn (180 degrees) in a straight corridor, in a home; 38 tests; all-round manual chair, 2 tested; the shortest length used to turn, 90th percentile; shorter lengths were not tried",
+  "row": "1903"
+ },
+ {
+  "translation_id": 1843,
+  "original": "Ledsagerstyrt manuell allround 100 110 110 110 110",
+  "english": "Manual all-round steered by an attendant 100 110 110 110 110",
+  "setting": "a half turn (180 degrees) in a straight corridor, in a home; 38 tests; all-round manual chair pushed by an attendant, 5 tested; the width of corridor at which the turn first became hard or impossible, 90th percentile; not a width that suffices",
+  "row": "1904"
+ },
+ {
+  "translation_id": 1844,
+  "original": "Manuell allround m/ledsager 90 130 100 122 126",
+  "english": "Manual all-round with attendant 90 130 100 122 126",
+  "setting": "a half turn (180 degrees) in a straight corridor, in a home; 38 tests; all-round manual chair pushed by an attendant, 5 tested; the shortest length used to turn, 90th percentile; shorter lengths were not tried",
+  "row": "1905"
+ },
+ {
+  "translation_id": 1845,
+  "original": "Elektrisk rullestol for innebruk m/motorisert styring 110 110 110 110 110",
+  "english": "Powered wheelchair for indoor use with powered steering 110 110 110 110 110",
+  "setting": "a half turn (180 degrees) in a straight corridor, in a home; 38 tests; all-round manual chair with motor and powered steering, 3 tested; the width of corridor at which the turn first became hard or impossible, 90th percentile; not a width that suffices",
+  "row": "1906"
+ },
+ {
+  "translation_id": 1846,
+  "original": "Allround med hjelpemotor og motorisert styring 70 100 70 88 94",
+  "english": "All-round with auxiliary motor and powered steering 70 100 70 88 94",
+  "setting": "a half turn (180 degrees) in a straight corridor, in a home; 38 tests; all-round manual chair with motor and powered steering, 3 tested; the shortest length used to turn, 90th percentile; shorter lengths were not tried",
+  "row": "1907"
+ },
+ {
+  "translation_id": 1847,
+  "original": "Elektrisk rullestol for innebruk, m/midtstilt drivhjul 100 110 105 110 110",
+  "english": "Powered wheelchair for indoor use, driven wheels in the middle 100 110 105 110 110",
+  "setting": "a half turn (180 degrees) in a straight corridor, in a home; 38 tests; powered chair for indoor use, driven wheels in the middle, 4 tested; the width of corridor at which the turn first became hard or impossible, 90th percentile; not a width that suffices",
+  "row": "1908"
+ },
+ {
+  "translation_id": 1848,
+  "original": "Elektrisk rullestol for innebruk, m/midtstilt drivhjul 90 140 95 116 128",
+  "english": "Powered wheelchair for indoor use, driven wheels in the middle 90 140 95 116 128",
+  "setting": "a half turn (180 degrees) in a straight corridor, in a home; 38 tests; powered chair for indoor use, driven wheels in the middle, 4 tested; the shortest length used to turn, 90th percentile; shorter lengths were not tried",
+  "row": "1909"
+ },
+ {
+  "translation_id": 1849,
+  "original": "Elektrisk rullestol for begrenset utebruk, forhjulsdrift 100 130 110 120 125",
+  "english": "Powered wheelchair for limited outdoor use, front-wheel drive 100 130 110 120 125",
+  "setting": "a half turn (180 degrees) in a straight corridor, in a home; 38 tests; powered chair for limited outdoor use, front-wheel drive, 6 tested; the width of corridor at which the turn first became hard or impossible, 90th percentile; not a width that suffices",
+  "row": "1910"
+ },
+ {
+  "translation_id": 1850,
+  "original": "Elektrisk rullestol for begrenset utebruk, forhjulsdrift 100 180 125 180 180",
+  "english": "Powered wheelchair for limited outdoor use, front-wheel drive 100 180 125 180 180",
+  "setting": "a half turn (180 degrees) in a straight corridor, in a home; 38 tests; powered chair for limited outdoor use, front-wheel drive, 6 tested; the shortest length used to turn, 90th percentile; shorter lengths were not tried",
+  "row": "1911"
+ },
+ {
+  "translation_id": 1851,
+  "original": "Elektrisk rullestol for begrenset utebruk, bakhjulsdrift 120 130 125 128 129",
+  "english": "Powered wheelchair for limited outdoor use, rear-wheel drive 120 130 125 128 129",
+  "setting": "a half turn (180 degrees) in a straight corridor, in a home; 38 tests; powered chair for limited outdoor use, rear-wheel drive, 2 tested; the width of corridor at which the turn first became hard or impossible, 90th percentile; not a width that suffices",
+  "row": "1912"
+ },
+ {
+  "translation_id": 1852,
+  "original": "Elektrisk rullestol for begrenset utebruk, bakhjulsdrift 90 120 105 114 117",
+  "english": "Powered wheelchair for limited outdoor use, rear-wheel drive 90 120 105 114 117",
+  "setting": "a half turn (180 degrees) in a straight corridor, in a home; 38 tests; powered chair for limited outdoor use, rear-wheel drive, 2 tested; the shortest length used to turn, 90th percentile; shorter lengths were not tried",
+  "row": "1913"
+ },
+ {
+  "translation_id": 1853,
+  "original": "Ledsagerstyrt elektrisk rullestol for begrenset utebruk, forhjulsdrift 130 160 150 154 157",
+  "english": "Powered wheelchair for limited outdoor use steered by an attendant, front-wheel drive 130 160 150 154 157",
+  "setting": "a half turn (180 degrees) in a straight corridor, in a home; 38 tests; powered chair for limited outdoor use, front-wheel drive, steered by an attendant, 4 tested; the width of corridor at which the turn first became hard or impossible, 90th percentile; not a width that suffices",
+  "row": "1914"
+ },
+ {
+  "translation_id": 1854,
+  "original": "Elektrisk rullestol for begrenset utebruk, forhjulsdrift, m/ledsager 140 210 165 192 201",
+  "english": "Powered wheelchair for limited outdoor use, front-wheel drive, with attendant 140 210 165 192 201",
+  "setting": "a half turn (180 degrees) in a straight corridor, in a home; 38 tests; powered chair for limited outdoor use, front-wheel drive, steered by an attendant, 4 tested; the shortest length used to turn, 90th percentile; shorter lengths were not tried",
+  "row": "1915"
+ },
+ {
+  "translation_id": 1855,
+  "original": "Ledsagerstyrt elektrisk rullestol for begrenset utebruk, bakhjulsdrift 140 160 150 160 160",
+  "english": "Powered wheelchair for limited outdoor use steered by an attendant, rear-wheel drive 140 160 150 160 160",
+  "setting": "a half turn (180 degrees) in a straight corridor, in a home; 38 tests; powered chair for limited outdoor use, rear-wheel drive, steered by an attendant, 5 tested; the width of corridor at which the turn first became hard or impossible, 90th percentile; not a width that suffices",
+  "row": "1916"
+ },
+ {
+  "translation_id": 1856,
+  "original": "Elektrisk rullestol for begrenset utebruk, bakhjulsdrift, m/ledsager 100 160 130 152 156",
+  "english": "Powered wheelchair for limited outdoor use, rear-wheel drive, with attendant 100 160 130 152 156",
+  "setting": "a half turn (180 degrees) in a straight corridor, in a home; 38 tests; powered chair for limited outdoor use, rear-wheel drive, steered by an attendant, 5 tested; the shortest length used to turn, 90th percentile; shorter lengths were not tried",
+  "row": "1917"
+ },
+ {
+  "translation_id": 1857,
+  "original": "I underkant av 50 % oppgir at det «alltid/ofte» er vanskelig å forstå hva som blir sagt når det er bakgrunnsstøy fra kjøkkenvifte/oppvaskmaskin eller lignende i rommet de oppholder seg i",
+  "english": "Just under 50 % state that it is “always/often” difficult to understand what is said when there is background noise from a kitchen fan, dishwasher or the like in the room they are in",
+  "setting": "homes; survey of 307 members of the association of hard-of-hearing people, nearly all with hearing aids",
+  "row": "1918"
+ },
+ {
+  "translation_id": 1858,
+  "original": "Rundt 50 % oppgir at de «alltid/ofte/av og til» bevisst velger rom uten bakgrunnsstøy når de skal prate med andre i boligen",
+  "english": "About 50 % state that they “always/often/now and then” deliberately choose rooms without background noise when they are to talk with others in the home",
+  "setting": "homes; survey of 307 members of the association of hard-of-hearing people, nearly all with hearing aids",
+  "row": "1919"
+ },
+ {
+  "translation_id": 1859,
+  "original": "Nesten 80 % oppgir at de «alltid/ofte» blir slitne når de er på kafe/restaurant med venner eller familie, og skal prøve å få med seg hva som blir sagt",
+  "english": "Nearly 80 % state that they “always/often” become tired when they are at a café or restaurant with friends or family and have to try to catch what is said",
+  "setting": "cafés and restaurants; survey of 307 members of the association of hard-of-hearing people; no level was measured",
+  "row": "1920"
+ },
+ {
+  "translation_id": 1860,
+  "original": "Det er derfor viktig å velge tekniske installasjoner som støyer minst mulig.",
+  "english": "It is therefore important to choose technical installations that make as little noise as possible.",
+  "setting": "homes; what the authors conclude: fans, ventilation, dishwasher and refrigerator, whose sounds a hearing aid can make louder",
+  "row": "1921"
+ },
+ {
+  "translation_id": 1861,
+  "original": "Åpen kjøkkenløsning kan være mer problematisk for personer med hørselsproblemer da bakgrunnsstøy fra vifter, oppvaskmaskin mm kan gi ytterligere problemer i forhold til taleforståelse.",
+  "english": "An open-plan kitchen can be more of a problem for people with hearing problems, since background noise from fans, dishwasher and so on can add to the difficulty of understanding speech.",
+  "setting": "homes; survey of 307 members of the association of hard-of-hearing people, nearly all with hearing aids, 56 % of them with living room and kitchen in one; the authors' reasoning, not an answer of the respondents",
+  "row": "1922"
+ },
+ {
+  "translation_id": 1862,
+  "original": "Begge fremhever viktigheten av å ha rom med dører som kan lukkes.",
+  "english": "Both stress the importance of having rooms with doors that can be closed.",
+  "setting": "homes; interviews with two women with hearing aids",
+  "row": "1923"
+ },
+ {
+  "translation_id": 1863,
+  "original": "Krav til vindfang vil være med på å redusere støy, samt redusere kuldetapet i boligen.",
+  "english": "A requirement for an entrance lobby will help to reduce noise, and also reduce the loss of heat from the home.",
+  "setting": "homes; what the authors conclude",
+  "row": "1924"
+ },
+ {
+  "translation_id": 1864,
+  "original": "For rom i boliger vil etterklangstider på rundt 0,4-0,6 sekunder gjøre det enklere å oppfatte tale",
+  "english": "For rooms in homes, reverberation times of about 0.4-0.6 seconds will make it easier to follow speech",
+  "setting": "rooms of homes; taken from an audio engineer of the labour and welfare service, and not tested in this study",
+  "row": "1925"
+ },
+ {
+  "translation_id": 1865,
+  "original": "fant etterklangstider på 0,7-0,8 sekunder i stuen til leiligheter",
+  "english": "found reverberation times of 0.7-0.8 seconds in the living room of flats",
+  "setting": "living rooms of new flats with an open-plan kitchen, furnished with soft furniture, pictures and bookshelves; measured by a consulting firm",
+  "row": "1926"
+ },
+ {
+  "translation_id": 1866,
+  "original": "I barnehager er det krav om etterklangstid på under 0,4 sekunder, mens det i klasserom skal være mindre enn 0,5 sekunder etterklangstid",
+  "english": "In kindergartens a reverberation time of under 0.4 seconds is required, while in classrooms it is to be less than 0.5 seconds",
+  "setting": "kindergartens; the national standard on sound (NS 8175) as another author reports it",
+  "row": "1927"
+ },
+ {
+  "translation_id": 1867,
+  "original": "I barnehager er det krav om etterklangstid på under 0,4 sekunder, mens det i klasserom skal være mindre enn 0,5 sekunder etterklangstid",
+  "english": "In kindergartens a reverberation time of under 0.4 seconds is required, while in classrooms it is to be less than 0.5 seconds",
+  "setting": "classrooms; the national standard on sound (NS 8175) as another author reports it",
+  "row": "1928"
+ },
+ {
+  "translation_id": 1868,
+  "original": "det er foreløpig ingen krav knyttet til etterklangstid i boliger",
+  "english": "there are as yet no requirements attached to reverberation time in homes",
+  "setting": "homes in Norway in 2023; the national standard on sound (NS 8175:2019)",
+  "row": "1929"
+ },
+ {
+  "translation_id": 1869,
+  "original": "bør det blant annet vurderes å stille krav til etterklangstiden i boliger",
+  "english": "among other things it should be considered whether to set requirements for the reverberation time in homes",
+  "setting": "homes; what the authors conclude",
+  "row": "1930"
+ },
+ {
+  "translation_id": 1870,
+  "original": "Når det gjelder etterklangen oppgav 7 % at de opplevde denne som dårlig",
+  "english": "As for the reverberation, 7 % stated that they felt it to be poor",
+  "setting": "homes; survey of 307 members of the association of hard-of-hearing people, nearly all with hearing aids; the authors doubt that all knew what reverberation is",
+  "row": "1931"
+ },
+ {
+  "translation_id": 1871,
+  "original": "Særlig taleoppfattelsen hos personer med hørselstap påvirkes av økt etterklangstid",
+  "english": "The perception of speech by people with hearing loss in particular is affected by a longer reverberation time",
+  "setting": "any room; the finding of another study",
+  "row": "1932"
+ },
+ {
+  "translation_id": 1872,
+  "original": "I tillegg til dette har mange nye boliger store vindusflater, parkettgulv og yttervegger/tak i mur.",
+  "english": "In addition to this, many new homes have large areas of window, parquet floors and outer walls or ceilings of masonry.",
+  "setting": "new homes; the next sentence calls these unfavourable to reverberation time and so to the understanding of speech; the authors' reasoning, not measured",
+  "row": "1933"
+ },
+ {
+  "translation_id": 1873,
+  "original": "Det ble også nevnt at lydkvaliteten i nyere bygg i betong og glass ofte er problematisk",
+  "english": "It was also mentioned that the sound quality in newer buildings of concrete and glass is often problematic",
+  "setting": "homes; survey of 307 members of the association of hard-of-hearing people, nearly all with hearing aids; said by respondents, how many is not told",
+  "row": "1934"
+ },
+ {
+  "translation_id": 1874,
+  "original": "Avhengig av omfanget på problemet kan dette være lydabsorberende plater på tak/vegger/gulv, eller mindre kostbare tiltak som tepper, økt bruk av myke møbler, bokhyller eller tykke gardiner.",
+  "english": "Depending on the extent of the problem, this can be sound-absorbing panels on ceiling, walls or floor, or less costly measures such as carpets, more use of soft furniture, bookshelves or thick curtains.",
+  "setting": "homes; what the authors conclude; for homes with a long reverberation",
+  "row": "1935"
+ },
+ {
+  "translation_id": 1875,
+  "original": "Av de som hadde utført tiltak for å bedre lydkvaliteten i boligen, oppgav de fleste (over 90 %) at utbedringene hadde ført til bedringer av lydkvaliteten.",
+  "english": "Of those who had carried out measures to better the sound quality in the home, most (over 90 %) stated that the alterations had led to better sound quality.",
+  "setting": "homes; survey of 307 members of the association of hard-of-hearing people, nearly all with hearing aids; the 13 who had altered the building with panels in ceiling or walls, thick carpets or sound-insulating doors",
+  "row": "1936"
+ },
+ {
+  "translation_id": 1876,
+  "original": "Spesielt den ene deltakeren sier at disse tiltakene uten tvil har hjulpet på lyden.",
+  "english": "One participant in particular says that these measures have without doubt helped the sound.",
+  "setting": "homes; interviews with two women with hearing aids; textile art and shelves on the walls, curtains, wall-to-wall carpet",
+  "row": "1937"
+ },
+ {
+  "translation_id": 1877,
+  "original": "Bruk av tepper er enkelt å gjennomføre og kan bidra til bedre lydkvalitet.",
+  "english": "Using carpets is easy to do and can contribute to better sound quality.",
+  "setting": "homes; what the authors conclude; the next sentence adds that carpets gather dust, which can trouble people with allergies",
+  "row": "1938"
+ },
+ {
+  "translation_id": 1878,
+  "original": "Det er en fordel om en benytter materialer som i minst mulig grad avgir fibre eller opptrer som støvsamlere.",
+  "english": "It is an advantage to use materials that give off fibres or gather dust as little as possible.",
+  "setting": "homes; what the authors conclude; materials put in to absorb sound; the next sentence says that this matters most for people with allergies",
+  "row": "1939"
+ },
+ {
+  "translation_id": 1879,
+  "original": "Lydisolerende dører",
+  "english": "Sound-insulating doors",
+  "setting": "homes; survey of 307 members of the association of hard-of-hearing people, nearly all with hearing aids; one of the alterations made by the 13 who altered the building",
+  "row": "1940"
+ },
+ {
+  "translation_id": 1880,
+  "original": "omtrent de samme som for de som ikke er hørselshemmet.",
+  "english": "about the same as for those who do not have a hearing loss.",
+  "setting": "homes, mostly flats; survey of 2016, 113 of 702 with a hearing loss; the share troubled by noise in general and by speech and media coming through floor or wall from a neighbour",
+  "row": "1941"
+ },
+ {
+  "translation_id": 1881,
+  "original": "Rundt 40 % oppgir at de synes myndighetenes lydkrav til boliger er for slappe",
+  "english": "About 40 % state that they find the authorities' sound requirements for homes too lax",
+  "setting": "homes, mostly flats; survey of 2016, 113 of 702 with a hearing loss; people with and without a hearing loss answered alike",
+  "row": "1942"
+ },
+ {
+  "translation_id": 1882,
+  "original": "Rundt 18 % oppgir at de «alltid/ofte» er bekymret for at de ikke skulle høre brannalarmen hvis den skulle bli utløst.",
+  "english": "About 18 % state that they are “always/often” worried that they would not hear the fire alarm if it went off.",
+  "setting": "homes; survey of 307 members of the association of hard-of-hearing people, nearly all with hearing aids",
+  "row": "1943"
+ },
+ {
+  "translation_id": 1883,
+  "original": "Lys/vibrasjonsvarsel for brannalarm (10 %)",
+  "english": "Light or vibration signal for the fire alarm (10 %)",
+  "setting": "homes; survey of 307 members of the association of hard-of-hearing people, nearly all with hearing aids; aids fitted at home",
+  "row": "1944"
+ },
+ {
+  "translation_id": 1884,
+  "original": "Lys/vibrasjonsvarsel for dørklokke (10 %)",
+  "english": "Light or vibration signal for the doorbell (10 %)",
+  "setting": "homes; survey of 307 members of the association of hard-of-hearing people, nearly all with hearing aids; aids fitted at home",
+  "row": "1945"
+ },
+ {
+  "translation_id": 1885,
+  "original": "Teleslynge (7 %)",
+  "english": "Hearing loop (7 %)",
+  "setting": "homes; survey of 307 members of the association of hard-of-hearing people, nearly all with hearing aids; aids fitted at home",
+  "row": "1946"
+ },
+ {
+  "translation_id": 1886,
+  "original": "Nesten 40 % oppgir at de «alltid» eller «ofte» opplever det som vanskelig å høre hvor i rommet eller fra hvilket rom bestemte lyder kommer fra",
+  "english": "Nearly 40 % state that they “always” or “often” find it difficult to hear where in the room, or from which room, particular sounds come",
+  "setting": "homes; survey of 307 members of the association of hard-of-hearing people, nearly all with hearing aids",
+  "row": "1947"
+ },
+ {
+  "translation_id": 1887,
+  "original": "Flere personer med hørselsproblemer etterlyste mer informasjon om mulige løsninger",
+  "english": "Several people with hearing problems asked for more information about possible solutions",
+  "setting": "homes; survey of 307 members of the association of hard-of-hearing people, nearly all with hearing aids; some asked for someone who could come to the home and advise",
+  "row": "1948"
+ },
+ {
+  "translation_id": 1888,
+  "original": "Bruk av rullestol og rullator ved stigningsforhold utendørs, åpning og lukking av dør i bolig, plassbehov for å kunne snu en rullestol innendørs i bolig",
+  "english": "Use of wheelchair and rollator on slopes outdoors, opening and closing of doors in dwellings, space needed to be able to turn a wheelchair indoors in a dwelling",
+  "setting": "",
+  "row": "REF-01161"
+ },
+ {
+  "translation_id": 1889,
+  "original": "Lydkvalitet i bolig - Hvordan påvirker lydkvalitet i bolig personer med hørselsproblemer?",
+  "english": "Sound quality in the home - How does sound quality in the home affect people with hearing problems?",
+  "setting": "",
+  "row": "REF-01162"
+ }
+]

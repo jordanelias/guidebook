@@ -1,0 +1,10 @@
+{
+ "read": 53,
+ "corrections": [],
+ "setting_remarks": [
+  {
+   "translation_id": 1838,
+   "remark": "'dwellings with a bathroom' misreads the scope. The sentence itself ('boliger med bad') is ambiguous, but Table F-1, which it cites (PDF page 110), gives Finland as 1.5 m generally, 'inkl. bad/toalett i bolig' (including the bathroom/toilet in a dwelling), and 1.3 m in a dwelling outside the bathroom/toilet ('Bolig utenom bad/toalett: 1,3 m'). The 150 cm therefore belongs to the bathroom/toilet space of a dwelling, not to every room of a dwelling that has a bathroom. The English sentence is a faithful rendering; the setting should say this."
+  }
+ ]
+}

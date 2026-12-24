@@ -1,0 +1,5135 @@
+{
+"a.noiserange": {
+"extraction_id": 1836,
+"ref_id": "REF-01106",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5841,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5842,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 5843,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "range",
+"claimed_value": "57.7 to 63.2",
+"figure_role": "finding",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.noisemean": {
+"extraction_id": 1837,
+"ref_id": "REF-01106",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5844,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5845,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 5846,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "59.1",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.tiles": {
+"extraction_id": 1838,
+"ref_id": "REF-01106",
+"parameter_id": null,
+"provision_term_id": "TERM-153",
+"lens": [
+{
+"link_id": 5847,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5848,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5849,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BLIND",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "contrasting lattice floor tiles in the room negatively affect the visual comfort",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+251
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.colours": {
+"extraction_id": 1839,
+"ref_id": "REF-01106",
+"parameter_id": null,
+"provision_term_id": "TERM-155",
+"lens": [
+{
+"link_id": 5850,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5851,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5852,
+"lens": "needs_code",
+"code": "A-STIMULUS"
+}
+],
+"identities_proposed": [
+"AUT",
+"BLIND",
+"BRAIN",
+"MH",
+"NDV"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "rich colors",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+252
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.confusing": {
+"extraction_id": 1840,
+"ref_id": "REF-01106",
+"parameter_id": null,
+"provision_term_id": "TERM-153",
+"lens": [
+{
+"link_id": 5853,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5854,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5855,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "the decorative colors and floor tiles in the waiting room are confusing",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+253
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.sequence": {
+"extraction_id": 1841,
+"ref_id": "REF-01106",
+"parameter_id": null,
+"provision_term_id": "TERM-232",
+"lens": [
+{
+"link_id": 5856,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5857,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5858,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5859,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+},
+{
+"link_id": 5860,
+"lens": "needs_code",
+"code": "A-LOWLOAD"
+}
+],
+"identities_proposed": [
+"ADHD",
+"BLIND",
+"BRAIN",
+"COM",
+"DEM",
+"ID",
+"MOB",
+"NDV"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "the more regular sequence of a physical environment",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.dim": {
+"extraction_id": 1842,
+"ref_id": "REF-01106",
+"parameter_id": null,
+"provision_term_id": "TERM-213",
+"lens": [
+{
+"link_id": 5861,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5862,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5863,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "narrow and dimly lit",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+254
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.green": {
+"extraction_id": 1843,
+"ref_id": "REF-01106",
+"parameter_id": null,
+"provision_term_id": "TERM-331",
+"lens": [
+{
+"link_id": 5864,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5865,
+"lens": "icf_code",
+"code": "b152"
+},
+{
+"link_id": 5866,
+"lens": "needs_code",
+"code": "A-CALM"
+}
+],
+"identities_proposed": [
+"AUT",
+"MH",
+"NDV"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "The visually impaired can relax in a green landscape",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.cars": {
+"extraction_id": 1844,
+"ref_id": "REF-01106",
+"parameter_id": null,
+"provision_term_id": "TERM-332",
+"lens": [
+{
+"link_id": 5867,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5868,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5869,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5870,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+},
+{
+"link_id": 5871,
+"lens": "needs_code",
+"code": "A-CALM"
+}
+],
+"identities_proposed": [
+"AUT",
+"BLIND",
+"BRAIN",
+"DEM",
+"MH",
+"MOB",
+"NDV"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "The importance of pedestrian–vehicle segregation in enabling visually impaired people to walk freely",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"a.mixed": {
+"extraction_id": 1845,
+"ref_id": "REF-01106",
+"parameter_id": null,
+"provision_term_id": "TERM-332",
+"lens": [
+{
+"link_id": 5872,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5873,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5874,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5875,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "Mixed traffic of people and vehicles is dangerous for the visually impaired",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+255
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"a.edge": {
+"extraction_id": 1846,
+"ref_id": "REF-01106",
+"parameter_id": null,
+"provision_term_id": "TERM-217",
+"lens": [
+{
+"link_id": 5876,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 5877,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 5878,
+"lens": "icf_code",
+"code": "d460"
+},
+{
+"link_id": 5879,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND",
+"BRAIN",
+"DEM",
+"MOB"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "A certain width of boundary is friendly to people with LV",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g.max10": {
+"extraction_id": 1847,
+"ref_id": "REF-01161",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5880,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5881,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5882,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1:10",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g.max10.tr": {
+"translation_id": 1786,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.within": {
+"extraction_id": 1848,
+"ref_id": "REF-01161",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5883,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5884,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5885,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1:10",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"g.within.tr": {
+"translation_id": 1787,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.within12": {
+"extraction_id": 1849,
+"ref_id": "REF-01161",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5886,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5887,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5888,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "1:12",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"g.within12.tr": {
+"translation_id": 1788,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.rise100": {
+"extraction_id": 1850,
+"ref_id": "REF-01161",
+"parameter_id": 13,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5889,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5890,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5891,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "100",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g.rise100.tr": {
+"translation_id": 1789,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.equal": {
+"extraction_id": 1851,
+"ref_id": "REF-01161",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5892,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5893,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5894,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "mulig å sidestille stigningsforholdet 1:20 med 1:15",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"g.equal.tr": {
+"translation_id": 1790,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.run24": {
+"extraction_id": 1852,
+"ref_id": "REF-01161",
+"parameter_id": 12,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5895,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5896,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5897,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "24",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g.run24.tr": {
+"translation_id": 1791,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.run10": {
+"extraction_id": 1853,
+"ref_id": "REF-01161",
+"parameter_id": 12,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5898,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5899,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5900,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "10",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"g.run10.tr": {
+"translation_id": 1792,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.rise120": {
+"extraction_id": 1854,
+"ref_id": "REF-01161",
+"parameter_id": 13,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5901,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5902,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5903,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "120",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"g.rise120.tr": {
+"translation_id": 1793,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.rise160": {
+"extraction_id": 1855,
+"ref_id": "REF-01161",
+"parameter_id": 13,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5904,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5905,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5906,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "160",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"g.rise160.tr": {
+"translation_id": 1794,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.rise60": {
+"extraction_id": 1856,
+"ref_id": "REF-01161",
+"parameter_id": 13,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5907,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5908,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5909,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "60",
+"figure_role": "claim",
+"comparator": "<=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"g.rise60.tr": {
+"translation_id": 1795,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.rest": {
+"extraction_id": 1857,
+"ref_id": "REF-01161",
+"parameter_id": null,
+"provision_term_id": "TERM-092",
+"lens": [
+{
+"link_id": 5910,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5911,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5912,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Ved stigningsforholdene 1:12 og 1:10 bør hvilemuligheter finnes",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g.rest.tr": {
+"translation_id": 1796,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.against857": {
+"extraction_id": 1858,
+"ref_id": "REF-01161",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5913,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5914,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5915,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Stigningsforholdet 1:8,57 frarådes",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"g.against857.tr": {
+"translation_id": 1797,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.none15": {
+"extraction_id": 1859,
+"ref_id": "REF-01161",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5916,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5917,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5918,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Ved stigningsforholdet 1:15 har ingen registrert «Vesentlig» eller «For tung» tyngde",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"g.none15.tr": {
+"translation_id": 1798,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.first12": {
+"extraction_id": 1860,
+"ref_id": "REF-01161",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5919,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5920,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5921,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Første indikasjon på «Vesentlig» utfordring, er stigningsforholdet 1:12",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+256
+],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"g.first12.tr": {
+"translation_id": 1799,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.mark10": {
+"extraction_id": 1861,
+"ref_id": "REF-01161",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5922,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5923,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5924,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "først ved stigningsforholdet 1:10 endringen virkelig begynner å bli markert",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+257
+],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"g.mark10.tr": {
+"translation_id": 1800,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.stop75": {
+"extraction_id": 1862,
+"ref_id": "REF-01161",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5925,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5926,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5927,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "måtte avbryte etter 7,5 meter kjørt lengde",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+258
+],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"g.stop75.tr": {
+"translation_id": 1801,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.all10m": {
+"extraction_id": 1863,
+"ref_id": "REF-01161",
+"parameter_id": 12,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5928,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5929,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5930,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "10",
+"figure_role": "finding",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"g.all10m.tr": {
+"translation_id": 1802,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.norisk": {
+"extraction_id": 1864,
+"ref_id": "REF-01161",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5931,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5932,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5933,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Ingen opplevde risiko ved noen av stigningsforholdene",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"g.norisk.tr": {
+"translation_id": 1803,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.active60": {
+"extraction_id": 1865,
+"ref_id": "REF-01161",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5934,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5935,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5936,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "signifikante forskjeller mellom stigningsforholdene 1:20 og 1:15 etter kjørte 60 meter",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 10,
+"dry_run": false
+},
+"g.active60.tr": {
+"translation_id": 1804,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.cannot": {
+"extraction_id": 1866,
+"ref_id": "REF-01161",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5937,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5938,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5939,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "brukerne av allroundrullestoler ofte er så funksjonshemmet at de ikke mestrer å kjøre i stigning",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+259
+],
+"siblings_for_this_subject": 11,
+"dry_run": false
+},
+"g.cannot.tr": {
+"translation_id": 1805,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.rollslide": {
+"extraction_id": 1867,
+"ref_id": "REF-01161",
+"parameter_id": null,
+"provision_term_id": "TERM-263",
+"lens": [
+{
+"link_id": 5940,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5941,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 5942,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5943,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "en rullatorbruker som skled svært langt",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+260
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g.rollslide.tr": {
+"translation_id": 1806,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.sliderisk": {
+"extraction_id": 1868,
+"ref_id": "REF-01161",
+"parameter_id": null,
+"provision_term_id": "TERM-263",
+"lens": [
+{
+"link_id": 5944,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5945,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5946,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "man risikerer å skli, og at kjøremønster og rullestolmerker har betydning",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"g.sliderisk.tr": {
+"translation_id": 1807,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.latch30": {
+"extraction_id": 1869,
+"ref_id": "REF-01161",
+"parameter_id": 30,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5947,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5948,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5949,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5950,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "30",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g.latch30.tr": {
+"translation_id": 1808,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.latch50": {
+"extraction_id": 1870,
+"ref_id": "REF-01161",
+"parameter_id": 30,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5951,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5952,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5953,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5954,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "50",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"g.latch50.tr": {
+"translation_id": 1809,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.latchfail": {
+"extraction_id": 1871,
+"ref_id": "REF-01161",
+"parameter_id": 30,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5955,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5956,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5957,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5958,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Fra 140 cm snubredde og smalere kunne ikke testpersonen åpne døren",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+261
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"g.latchfail.tr": {
+"translation_id": 1810,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.latch25": {
+"extraction_id": 1872,
+"ref_id": "REF-01161",
+"parameter_id": 30,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5959,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5960,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5961,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5962,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "25",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [
+262
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"g.latch25.tr": {
+"translation_id": 1811,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.latcheasy": {
+"extraction_id": 1873,
+"ref_id": "REF-01161",
+"parameter_id": 30,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5963,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5964,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5965,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5966,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Jo lenger unna veggen dørhåndtaket er, jo lettere er det å nå det",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"g.latcheasy.tr": {
+"translation_id": 1812,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.door130": {
+"extraction_id": 1874,
+"ref_id": "REF-01161",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5967,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5968,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5969,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5970,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "130",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g.door130.tr": {
+"translation_id": 1813,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.door120": {
+"extraction_id": 1875,
+"ref_id": "REF-01161",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5971,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5972,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5973,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5974,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "120",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [
+263
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"g.door120.tr": {
+"translation_id": 1814,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.door90": {
+"extraction_id": 1876,
+"ref_id": "REF-01161",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5975,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5976,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5977,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5978,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "90",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [
+264
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"g.door90.tr": {
+"translation_id": 1815,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.frame": {
+"extraction_id": 1877,
+"ref_id": "REF-01161",
+"parameter_id": 9,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5979,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5980,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5981,
+"lens": "needs_code",
+"code": "A-SIZE"
+}
+],
+"identities_proposed": [
+"BAR",
+"LPA",
+"MOB",
+"SCI",
+"TALL"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "mange tilfeller der rullestolen sneiet dørkarmen",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+265
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g.frame.tr": {
+"translation_id": 1816,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.handle2": {
+"extraction_id": 1878,
+"ref_id": "REF-01161",
+"parameter_id": null,
+"provision_term_id": "TERM-131",
+"lens": [
+{
+"link_id": 5982,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5983,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5984,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5985,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "det ekstra dørhåndtaket på hengslesiden av døren var til stor hjelp, og for enkelte nødvendig",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g.handle2.tr": {
+"translation_id": 1817,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.rope": {
+"extraction_id": 1879,
+"ref_id": "REF-01161",
+"parameter_id": null,
+"provision_term_id": "TERM-252",
+"lens": [
+{
+"link_id": 5986,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5987,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5988,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5989,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "dra døren etter seg med tauet når man passerer døråpningen, og derved lett kunne lukke døren",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g.rope.tr": {
+"translation_id": 1818,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.autodoor": {
+"extraction_id": 1880,
+"ref_id": "REF-01161",
+"parameter_id": null,
+"provision_term_id": "TERM-130",
+"lens": [
+{
+"link_id": 5990,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5991,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 5992,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "personen egentlig er avhengig av automatiske døråpnere for selv å betjene dører",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g.autodoor.tr": {
+"translation_id": 1819,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.width130": {
+"extraction_id": 1881,
+"ref_id": "REF-01161",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5993,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5994,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5995,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "130",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"g.width130.tr": {
+"translation_id": 1820,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.length180": {
+"extraction_id": 1882,
+"ref_id": "REF-01161",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5996,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 5997,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 5998,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "180",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g.length180.tr": {
+"translation_id": 1821,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.width160": {
+"extraction_id": 1883,
+"ref_id": "REF-01161",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 5999,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6000,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6001,
+"lens": "needs_code",
+"code": "A-REACH"
+},
+{
+"link_id": 6002,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "160",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"g.width160.tr": {
+"translation_id": 1822,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.length200": {
+"extraction_id": 1884,
+"ref_id": "REF-01161",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6003,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6004,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6005,
+"lens": "needs_code",
+"code": "A-REACH"
+},
+{
+"link_id": 6006,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "200",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"g.length200.tr": {
+"translation_id": 1823,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.width140": {
+"extraction_id": 1885,
+"ref_id": "REF-01161",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6007,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6008,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6009,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "140",
+"figure_role": "finding",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"g.width140.tr": {
+"translation_id": 1824,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.fail130": {
+"extraction_id": 1886,
+"ref_id": "REF-01161",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6010,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6011,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6012,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "130",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [
+266
+],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"g.fail130.tr": {
+"translation_id": 1825,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.fail120": {
+"extraction_id": 1887,
+"ref_id": "REF-01161",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6013,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6014,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6015,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "120",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [
+267
+],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"g.fail120.tr": {
+"translation_id": 1826,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.fail160": {
+"extraction_id": 1888,
+"ref_id": "REF-01161",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6016,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6017,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6018,
+"lens": "needs_code",
+"code": "A-REACH"
+},
+{
+"link_id": 6019,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "1 1 4 4 4 4 4 4 4 4",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+268
+],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"g.fail160.tr": {
+"translation_id": 1827,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.tight130": {
+"extraction_id": 1889,
+"ref_id": "REF-01161",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6020,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6021,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6022,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Snubredde 130 cm betyr ikke høy grad av komfort. Mange vil oppleve at det er trangt",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+269
+],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"g.tight130.tr": {
+"translation_id": 1828,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.crush": {
+"extraction_id": 1890,
+"ref_id": "REF-01161",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6023,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6024,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6025,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "vi ble klemt mellom veggen og rullestolen",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+270
+],
+"siblings_for_this_subject": 10,
+"dry_run": false
+},
+"g.crush.tr": {
+"translation_id": 1829,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.rear": {
+"extraction_id": 1891,
+"ref_id": "REF-01161",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6026,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6027,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6028,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "en bakhjulsdrevet rullestol trenger bredere korridor for å snu enn en forhjulsdrevet rullestol",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 11,
+"dry_run": false
+},
+"g.rear.tr": {
+"translation_id": 1830,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.notcircle": {
+"extraction_id": 1892,
+"ref_id": "REF-01161",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6029,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6030,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6031,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Derfor er aldri en snuprosess en sirkel",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"g.notcircle.tr": {
+"translation_id": 1831,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.diagonal": {
+"extraction_id": 1893,
+"ref_id": "REF-01161",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6032,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6033,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6034,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Nødvendig snuareal har en klar sammenheng med rullestolens diagonale lengde",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"g.diagonal.tr": {
+"translation_id": 1832,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.calc144": {
+"extraction_id": 1894,
+"ref_id": "REF-01161",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6035,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6036,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6037,
+"lens": "needs_code",
+"code": "A-REACH"
+},
+{
+"link_id": 6038,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "144",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 12,
+"dry_run": false
+},
+"g.calc144.tr": {
+"translation_id": 1833,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.calc140": {
+"extraction_id": 1895,
+"ref_id": "REF-01161",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6039,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6040,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6041,
+"lens": "needs_code",
+"code": "A-REACH"
+},
+{
+"link_id": 6042,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "140",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 13,
+"dry_run": false
+},
+"g.calc140.tr": {
+"translation_id": 1834,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.bsl90": {
+"extraction_id": 1896,
+"ref_id": "REF-01161",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6043,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6044,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6045,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "223",
+"figure_role": "finding",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"g.bsl90.tr": {
+"translation_id": 1835,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.bsw90": {
+"extraction_id": 1897,
+"ref_id": "REF-01161",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6046,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6047,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6048,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "163",
+"figure_role": "finding",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 14,
+"dry_run": false
+},
+"g.bsw90.tr": {
+"translation_id": 1836,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.us90": {
+"extraction_id": 1898,
+"ref_id": "REF-01161",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6049,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6050,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6051,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "170",
+"figure_role": "finding",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 15,
+"dry_run": false
+},
+"g.us90.tr": {
+"translation_id": 1837,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.fin150": {
+"extraction_id": 1899,
+"ref_id": "REF-01161",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6052,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6053,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6054,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "150",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"g.fin150.tr": {
+"translation_id": 1838,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.w90act": {
+"extraction_id": 1900,
+"ref_id": "REF-01161",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6055,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6056,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6057,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "104",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 16,
+"dry_run": false
+},
+"g.w90act.tr": {
+"translation_id": 1839,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.l90act": {
+"extraction_id": 1901,
+"ref_id": "REF-01161",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6058,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6059,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6060,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "74",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"g.l90act.tr": {
+"translation_id": 1840,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.w90all": {
+"extraction_id": 1902,
+"ref_id": "REF-01161",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6061,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6062,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6063,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "109",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 17,
+"dry_run": false
+},
+"g.w90all.tr": {
+"translation_id": 1841,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.l90all": {
+"extraction_id": 1903,
+"ref_id": "REF-01161",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6064,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6065,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6066,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "88",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"g.l90all.tr": {
+"translation_id": 1842,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.w90alla": {
+"extraction_id": 1904,
+"ref_id": "REF-01161",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6067,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6068,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6069,
+"lens": "needs_code",
+"code": "A-REACH"
+},
+{
+"link_id": 6070,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "110",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 18,
+"dry_run": false
+},
+"g.w90alla.tr": {
+"translation_id": 1843,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.l90alla": {
+"extraction_id": 1905,
+"ref_id": "REF-01161",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6071,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6072,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6073,
+"lens": "needs_code",
+"code": "A-REACH"
+},
+{
+"link_id": 6074,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "126",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"g.l90alla.tr": {
+"translation_id": 1844,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.w90mot": {
+"extraction_id": 1906,
+"ref_id": "REF-01161",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6075,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6076,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6077,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "110",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 19,
+"dry_run": false
+},
+"g.w90mot.tr": {
+"translation_id": 1845,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.l90mot": {
+"extraction_id": 1907,
+"ref_id": "REF-01161",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6078,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6079,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6080,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "94",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"g.l90mot.tr": {
+"translation_id": 1846,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.w90mid": {
+"extraction_id": 1908,
+"ref_id": "REF-01161",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6081,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6082,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6083,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "110",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 20,
+"dry_run": false
+},
+"g.w90mid.tr": {
+"translation_id": 1847,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.l90mid": {
+"extraction_id": 1909,
+"ref_id": "REF-01161",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6084,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6085,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6086,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "128",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"g.l90mid.tr": {
+"translation_id": 1848,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.w90fr": {
+"extraction_id": 1910,
+"ref_id": "REF-01161",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6087,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6088,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6089,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "125",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 21,
+"dry_run": false
+},
+"g.w90fr.tr": {
+"translation_id": 1849,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.l90fr": {
+"extraction_id": 1911,
+"ref_id": "REF-01161",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6090,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6091,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6092,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "180",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"g.l90fr.tr": {
+"translation_id": 1850,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.w90re": {
+"extraction_id": 1912,
+"ref_id": "REF-01161",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6093,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6094,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6095,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "129",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 22,
+"dry_run": false
+},
+"g.w90re.tr": {
+"translation_id": 1851,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.l90re": {
+"extraction_id": 1913,
+"ref_id": "REF-01161",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6096,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6097,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6098,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "117",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 10,
+"dry_run": false
+},
+"g.l90re.tr": {
+"translation_id": 1852,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.w90fra": {
+"extraction_id": 1914,
+"ref_id": "REF-01161",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6099,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6100,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6101,
+"lens": "needs_code",
+"code": "A-REACH"
+},
+{
+"link_id": 6102,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "157",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 23,
+"dry_run": false
+},
+"g.w90fra.tr": {
+"translation_id": 1853,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.l90fra": {
+"extraction_id": 1915,
+"ref_id": "REF-01161",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6103,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6104,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6105,
+"lens": "needs_code",
+"code": "A-REACH"
+},
+{
+"link_id": 6106,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "201",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 11,
+"dry_run": false
+},
+"g.l90fra.tr": {
+"translation_id": 1854,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.w90rea": {
+"extraction_id": 1916,
+"ref_id": "REF-01161",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6107,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6108,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6109,
+"lens": "needs_code",
+"code": "A-REACH"
+},
+{
+"link_id": 6110,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "160",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 24,
+"dry_run": false
+},
+"g.w90rea.tr": {
+"translation_id": 1855,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.l90rea": {
+"extraction_id": 1917,
+"ref_id": "REF-01161",
+"parameter_id": 48,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6111,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6112,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6113,
+"lens": "needs_code",
+"code": "A-REACH"
+},
+{
+"link_id": 6114,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "156",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 12,
+"dry_run": false
+},
+"g.l90rea.tr": {
+"translation_id": 1856,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.fan": {
+"extraction_id": 1918,
+"ref_id": "REF-01162",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6115,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6116,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6117,
+"lens": "icf_code",
+"code": "d310"
+},
+{
+"link_id": 6118,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "I underkant av 50 % oppgir at det «alltid/ofte» er vanskelig å forstå hva som blir sagt når det er bakgrunnsstøy fra kjøkkenvifte/oppvaskmaskin",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+271
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"t.fan.tr": {
+"translation_id": 1857,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.quietroom": {
+"extraction_id": 1919,
+"ref_id": "REF-01162",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6119,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6120,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6121,
+"lens": "icf_code",
+"code": "d310"
+},
+{
+"link_id": 6122,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Rundt 50 % oppgir at de «alltid/ofte/av og til» bevisst velger rom uten bakgrunnsstøy",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"t.quietroom.tr": {
+"translation_id": 1858,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.tired": {
+"extraction_id": 1920,
+"ref_id": "REF-01162",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6123,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6124,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6125,
+"lens": "icf_code",
+"code": "d310"
+},
+{
+"link_id": 6126,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+},
+{
+"link_id": 6127,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"DEAF",
+"MS",
+"PAIN"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Nesten 80 % oppgir at de «alltid/ofte» blir slitne når de er på kafe/restaurant",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+272
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"t.tired.tr": {
+"translation_id": 1859,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.quietapp": {
+"extraction_id": 1921,
+"ref_id": "REF-01162",
+"parameter_id": null,
+"provision_term_id": "TERM-330",
+"lens": [
+{
+"link_id": 6128,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6129,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6130,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "velge tekniske installasjoner som støyer minst mulig",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"t.quietapp.tr": {
+"translation_id": 1860,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.open": {
+"extraction_id": 1922,
+"ref_id": "REF-01162",
+"parameter_id": null,
+"provision_term_id": "TERM-266",
+"lens": [
+{
+"link_id": 6131,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6132,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6133,
+"lens": "icf_code",
+"code": "d310"
+},
+{
+"link_id": 6134,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Åpen kjøkkenløsning kan være mer problematisk for personer med hørselsproblemer",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+273
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"t.open.tr": {
+"translation_id": 1861,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.close": {
+"extraction_id": 1923,
+"ref_id": "REF-01162",
+"parameter_id": null,
+"provision_term_id": "TERM-328",
+"lens": [
+{
+"link_id": 6135,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6136,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6137,
+"lens": "icf_code",
+"code": "d310"
+},
+{
+"link_id": 6138,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "viktigheten av å ha rom med dører som kan lukkes",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"t.close.tr": {
+"translation_id": 1862,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.lobby": {
+"extraction_id": 1924,
+"ref_id": "REF-01162",
+"parameter_id": null,
+"provision_term_id": "TERM-329",
+"lens": [
+{
+"link_id": 6139,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6140,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6141,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Krav til vindfang vil være med på å redusere støy",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"t.lobby.tr": {
+"translation_id": 1863,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.rt46": {
+"extraction_id": 1925,
+"ref_id": "REF-01162",
+"parameter_id": 7,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6142,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6143,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6144,
+"lens": "icf_code",
+"code": "d310"
+},
+{
+"link_id": 6145,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "range",
+"claimed_value": "0.4 to 0.6",
+"figure_role": "claim",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"t.rt46.tr": {
+"translation_id": 1864,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.rt78": {
+"extraction_id": 1926,
+"ref_id": "REF-01162",
+"parameter_id": 7,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6146,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6147,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6148,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "range",
+"claimed_value": "0.7 to 0.8",
+"figure_role": "finding",
+"comparator": "between",
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"t.rt78.tr": {
+"translation_id": 1865,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.rtkg": {
+"extraction_id": 1927,
+"ref_id": "REF-01162",
+"parameter_id": 7,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6149,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6150,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6151,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "numerical",
+"claimed_value": "0.4",
+"figure_role": "claim",
+"comparator": "<",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"t.rtkg.tr": {
+"translation_id": 1866,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.rtcl": {
+"extraction_id": 1928,
+"ref_id": "REF-01162",
+"parameter_id": 7,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6152,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6153,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6154,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "numerical",
+"claimed_value": "0.5",
+"figure_role": "claim",
+"comparator": "<",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"t.rtcl.tr": {
+"translation_id": 1867,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.rtnone": {
+"extraction_id": 1929,
+"ref_id": "REF-01162",
+"parameter_id": 7,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6155,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6156,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6157,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "det er foreløpig ingen krav knyttet til etterklangstid i boliger",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"t.rtnone.tr": {
+"translation_id": 1868,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.rtask": {
+"extraction_id": 1930,
+"ref_id": "REF-01162",
+"parameter_id": 7,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6158,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6159,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6160,
+"lens": "icf_code",
+"code": "d310"
+},
+{
+"link_id": 6161,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "å stille krav til etterklangstiden i boliger",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"t.rtask.tr": {
+"translation_id": 1869,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.rt7": {
+"extraction_id": 1931,
+"ref_id": "REF-01162",
+"parameter_id": 7,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6162,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6163,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6164,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "oppgav 7 % at de opplevde denne som dårlig",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+274
+],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"t.rt7.tr": {
+"translation_id": 1870,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.rtreinhart": {
+"extraction_id": 1932,
+"ref_id": "REF-01162",
+"parameter_id": 7,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6165,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6166,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6167,
+"lens": "icf_code",
+"code": "d310"
+},
+{
+"link_id": 6168,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Særlig taleoppfattelsen hos personer med hørselstap påvirkes av økt etterklangstid",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"t.rtreinhart.tr": {
+"translation_id": 1871,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.glass": {
+"extraction_id": 1933,
+"ref_id": "REF-01162",
+"parameter_id": null,
+"provision_term_id": "TERM-296",
+"lens": [
+{
+"link_id": 6169,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6170,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6171,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "store vindusflater",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"t.glass.tr": {
+"translation_id": 1872,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.newglass": {
+"extraction_id": 1934,
+"ref_id": "REF-01162",
+"parameter_id": null,
+"provision_term_id": "TERM-296",
+"lens": [
+{
+"link_id": 6172,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6173,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6174,
+"lens": "icf_code",
+"code": "d310"
+},
+{
+"link_id": 6175,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "lydkvaliteten i nyere bygg i betong og glass ofte er problematisk",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+275
+],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"t.newglass.tr": {
+"translation_id": 1873,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.plates": {
+"extraction_id": 1935,
+"ref_id": "REF-01162",
+"parameter_id": null,
+"provision_term_id": "TERM-049",
+"lens": [
+{
+"link_id": 6176,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6177,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6178,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "lydabsorberende plater på tak/vegger/gulv, eller mindre kostbare tiltak som tepper, økt bruk av myke møbler, bokhyller eller tykke gardiner",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"t.plates.tr": {
+"translation_id": 1874,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.helped": {
+"extraction_id": 1936,
+"ref_id": "REF-01162",
+"parameter_id": null,
+"provision_term_id": "TERM-049",
+"lens": [
+{
+"link_id": 6179,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6180,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6181,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "oppgav de fleste (over 90 %) at utbedringene hadde ført til bedringer av lydkvaliteten",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"t.helped.tr": {
+"translation_id": 1875,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.textile": {
+"extraction_id": 1937,
+"ref_id": "REF-01162",
+"parameter_id": null,
+"provision_term_id": "TERM-049",
+"lens": [
+{
+"link_id": 6182,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6183,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6184,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "disse tiltakene uten tvil har hjulpet på lyden",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"t.textile.tr": {
+"translation_id": 1876,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.carpet": {
+"extraction_id": 1938,
+"ref_id": "REF-01162",
+"parameter_id": null,
+"provision_term_id": "TERM-137",
+"lens": [
+{
+"link_id": 6185,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6186,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6187,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Bruk av tepper er enkelt å gjennomføre og kan bidra til bedre lydkvalitet",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"t.carpet.tr": {
+"translation_id": 1877,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.dust": {
+"extraction_id": 1939,
+"ref_id": "REF-01162",
+"parameter_id": null,
+"provision_term_id": "TERM-295",
+"lens": [
+{
+"link_id": 6188,
+"lens": "needs_code",
+"code": "A-TRIGGER"
+}
+],
+"identities_proposed": [
+"COM",
+"EPI"
+],
+"identities_written": [],
+"claim_type": "qualitative",
+"claimed_value": "materialer som i minst mulig grad avgir fibre eller opptrer som støvsamlere",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"t.dust.tr": {
+"translation_id": 1878,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.doors": {
+"extraction_id": 1940,
+"ref_id": "REF-01162",
+"parameter_id": 45,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6189,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6190,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6191,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Lydisolerende dører",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"t.doors.tr": {
+"translation_id": 1879,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.same": {
+"extraction_id": 1941,
+"ref_id": "REF-01162",
+"parameter_id": 45,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6192,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6193,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6194,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "omtrent de samme som for de som ikke er hørselshemmet",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"t.same.tr": {
+"translation_id": 1880,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.lax": {
+"extraction_id": 1942,
+"ref_id": "REF-01162",
+"parameter_id": 45,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6195,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6196,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6197,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Rundt 40 % oppgir at de synes myndighetenes lydkrav til boliger er for slappe",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+276
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"t.lax.tr": {
+"translation_id": 1881,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.firefear": {
+"extraction_id": 1943,
+"ref_id": "REF-01162",
+"parameter_id": null,
+"provision_term_id": "TERM-013",
+"lens": [
+{
+"link_id": 6198,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6199,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6200,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+},
+{
+"link_id": 6201,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"DEAF",
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "bekymret for at de ikke skulle høre brannalarmen hvis den skulle bli utløst",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+277
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"t.firefear.tr": {
+"translation_id": 1882,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.firelight": {
+"extraction_id": 1944,
+"ref_id": "REF-01162",
+"parameter_id": null,
+"provision_term_id": "TERM-013",
+"lens": [
+{
+"link_id": 6202,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6203,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6204,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+},
+{
+"link_id": 6205,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"DEAF",
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Lys/vibrasjonsvarsel for brannalarm (10 %)",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"t.firelight.tr": {
+"translation_id": 1883,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.doorlight": {
+"extraction_id": 1945,
+"ref_id": "REF-01162",
+"parameter_id": null,
+"provision_term_id": "TERM-169",
+"lens": [
+{
+"link_id": 6206,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6207,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6208,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+},
+{
+"link_id": 6209,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"DEAF",
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Lys/vibrasjonsvarsel for dørklokke (10 %)",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"t.doorlight.tr": {
+"translation_id": 1884,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.loop": {
+"extraction_id": 1946,
+"ref_id": "REF-01162",
+"parameter_id": null,
+"provision_term_id": "TERM-006",
+"lens": [
+{
+"link_id": 6210,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6211,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6212,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+},
+{
+"link_id": 6213,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Teleslynge (7 %)",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"t.loop.tr": {
+"translation_id": 1885,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.wherefrom": {
+"extraction_id": 1947,
+"ref_id": "REF-01162",
+"parameter_id": null,
+"provision_term_id": "TERM-272",
+"lens": [
+{
+"link_id": 6214,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6215,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6216,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "vanskelig å høre hvor i rommet eller fra hvilket rom bestemte lyder kommer fra",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+278
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"t.wherefrom.tr": {
+"translation_id": 1886,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.inform": {
+"extraction_id": 1948,
+"ref_id": "REF-01162",
+"parameter_id": null,
+"provision_term_id": "TERM-327",
+"lens": [
+{
+"link_id": 6217,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6218,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6219,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "etterlyste mer informasjon om mulige løsninger",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"t.inform.tr": {
+"translation_id": 1887,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"c within rise100": {
+"relation_id": 279,
+"from_extraction_id": 1848,
+"relation": "condition_on",
+"dry_run": false
+},
+"c within12 rise100": {
+"relation_id": 280,
+"from_extraction_id": 1849,
+"relation": "condition_on",
+"dry_run": false
+},
+"c equal run24": {
+"relation_id": 281,
+"from_extraction_id": 1851,
+"relation": "condition_on",
+"dry_run": false
+}
+}
