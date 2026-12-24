@@ -59,7 +59,8 @@ topic, not read.
 - No determination, no rendered page, no economics.
 - A parameter's direction is set only from a source that states it, never from an inference. If none does, leave it empty.
 - A commissioned report that no one outside its authors reviewed is `grey` unless a disability institute published it
-  (`governance/glossary.md`, **grey**).
+  (`governance/glossary.md`, **grey**). A disability institute's report is tier 2, filed as other
+  disability organisations' guidance is (`standard_eb`), with a note that it is a research report (OD-175).
 - Translations are reviewed by a second instance.
 - "Absent" with no tested value takes `raise-follow-up`; what is thin or missing takes `add-gap`; a lead takes `add-candidate`.
 - A question only the owner can answer: take the more cautious choice that can be undone, tag it, number it with the next OD-n.
