@@ -130,7 +130,10 @@ from schemas.evidence_state import (  # noqa: E402
     ConvergenceAssessment, EvidenceStateRecord, ProvisionalConfidenceFlag,
 )
 
-RULE_VERSION = "pilot-9"  # pilot-9 (T-117, OD-57, OD-59, OD-64; T-056 item 3a, OD-48): the marker is the tier-system
+RULE_VERSION = "pilot-10"  # pilot-10 (GAP-872): a finding that only repeats a rule's figure supplies no direction and
+#   confirms nothing (`_no_rule_repeat`); before, a tier 2 source quoting a building rule made that rule's own figure look
+#   backed by a finding. The sha payload is unchanged.
+#   pilot-9 (T-117, OD-57, OD-59, OD-64; T-056 item 3a, OD-48): the marker is the tier-system
 #   section 5 table applied to the sources that state the shown value (`own`), with no regulatory-only override; a cell
 #   whose shown value a non-VERIFIED source states, or whose stating sources' markers differ, is refused naming the open
 #   owner questions (OD-99, OD-100, OD-92); `design_scale` is read off the key (whom the cell is for), not the stratum.
@@ -455,6 +458,19 @@ def _publishable_clause(conn, alias):
             f"({','.join('?' * len(NOT_PUBLISHABLE_METHODS))})", NOT_PUBLISHABLE_METHODS)
 
 
+def _no_rule_repeat(conn, alias):
+    """`AND NOT (...)`: leaves out a finding that only repeats what a standard, code or rule lays down (`echo_of` names the
+    work, `root_type='committee_assertion'` says its figure is a committee's). Such a row examined nobody, so it says
+    nothing about which end of a range serves people (owner 2026-09-16: findings count because they examine impacts), and
+    counted beside the rule itself it is one source counted twice (owner 2026-09-13; OR-19; evidence-architecture 4.5:
+    evidence counts roots, and `committee_assertion` is none). NOT left out: a review's report of a study (`echo_of` with
+    any other root_type), which no ruling settles; nor a `claim`, which is the source's own demand even where it takes a
+    norm's figure over (owner 2026-12-07: a disability organisation's restatement of a norm is tier 2)."""
+    if not _has_column(conn, "source_value_extractions", "echo_of"):
+        return ""
+    return f"AND NOT ({alias}.echo_of IS NOT NULL AND {alias}.root_type IS 'committee_assertion')"
+
+
 #: Which figure_role values supply a value to a determination: `dbcore.VALUE_SUPPLYING_ROLES` (ONE HOME,
 #: migration 077; aliased here, so `assess_cell.VALUE_SUPPLYING_ROLES` stays valid). `gather_sources` filters on it,
 #: `gather_extraction_links` grades on it, and K01 recomputes the sha from the links this produces -- so the
@@ -506,7 +522,7 @@ def gather_findings(conn, parameter_id, lens):
     return _gather(
         conn, "",
         f"x.figure_role IN ({','.join('?' * len(DIRECTION_SUPPLYING_ROLES))}) "
-        f"AND x.claim_type <> 'absent' {skim} {lens_sql} {use_sql}",
+        f"AND x.claim_type <> 'absent' {_no_rule_repeat(conn, 'x')} {skim} {lens_sql} {use_sql}",
         (parameter_id, *DIRECTION_SUPPLYING_ROLES, *skim_params, *lens_vals, *use_vals))
 
 
@@ -527,7 +543,8 @@ def gather_confirmers(conn, parameter_id, lens):
         "JOIN extraction_relations r ON r.from_extraction_id = x.extraction_id "
         "AND r.relation = 'confirms' JOIN source_value_extractions t "
         f"ON t.extraction_id = r.to_extraction_id AND t.parameter_id = x.parameter_id {_live_figure(conn, 't')}",
-        f"x.figure_role IN ({','.join('?' * len(DIRECTION_SUPPLYING_ROLES))}) {skim} {lens_sql} {use_sql}",
+        f"x.figure_role IN ({','.join('?' * len(DIRECTION_SUPPLYING_ROLES))}) {_no_rule_repeat(conn, 'x')} "
+        f"{skim} {lens_sql} {use_sql}",
         (parameter_id, *DIRECTION_SUPPLYING_ROLES, *skim_params, *lens_vals, *use_vals))
 
 
@@ -559,8 +576,8 @@ def gather_extraction_links(conn, parameter_id, governing_refs, lens):
 
     Two facts ride along on each dict, beside the role, for the caller to report: `superseded`
     (the row's source has been replaced, so it is not gathered) and, on a `finding` row only,
-    `left_out`: "skimmed" or "absent" when the row supplies no direction (`gather_findings`) and
-    its source is still current. A skimmed one owes a dedicated reading.
+    `left_out`: "skimmed", "absent" or "repeated" (`_no_rule_repeat`) when the row supplies no direction
+    (`gather_findings`) and its source is still current. A skimmed one owes a dedicated reading.
 
     `governing_refs` is passed in rather than re-derived because the caller has already
     applied the tier/verification/supersession gates; re-deriving them here would be a
@@ -572,8 +589,11 @@ def gather_extraction_links(conn, parameter_id, governing_refs, lens):
     method_col = ("x.extraction_method"
                   if _has_column(conn, "source_value_extractions", "extraction_method")
                   else "NULL")
+    # The work a row only repeats a rule of, by the same predicate the direction set is gathered with.
+    echo_col = (f"CASE WHEN 1 {_no_rule_repeat(conn, 'x')} THEN NULL ELSE x.echo_of END"
+                if _no_rule_repeat(conn, "x") else "NULL")
     rows = conn.execute(
-        f"SELECT x.extraction_id, x.ref_id, x.figure_role, x.claim_type, {method_col}, "
+        f"SELECT x.extraction_id, x.ref_id, x.figure_role, x.claim_type, {method_col}, {echo_col}, "
         "e.superseded_by_ref_id IS NOT NULL FROM source_value_extractions x "
         "LEFT JOIN evidence_sources e ON e.ref_id = x.ref_id "
         f"WHERE x.parameter_id = ? {_live_figure(conn, 'x')} ORDER BY x.extraction_id", (parameter_id,)).fetchall()
@@ -585,7 +605,7 @@ def gather_extraction_links(conn, parameter_id, governing_refs, lens):
     cell = ", ".join(f"{c}={lens[c]}" for c in LENS_ORDER if lens.get(c))
     unusable = unusable_figures(conn, parameter_id)
     out = []
-    for eid, ref, frole, ctype, method, superseded in rows:
+    for eid, ref, frole, ctype, method, repeats, superseded in rows:
         left_out = None
         if eid not in in_lens:
             # BEFORE every other branch: a figure the cell's lens does not reach played no part in it.
@@ -632,6 +652,9 @@ def gather_extraction_links(conn, parameter_id, governing_refs, lens):
                     left_out = "absent"
                     why += ("; claim_type='absent', so it supplies no direction (it can still "
                             "confirm through a `confirms` edge)")
+                if repeats:
+                    left_out = left_out or "repeated"
+                    why += f"; it only repeats a rule ({repeats}), so it supplies no direction and confirms nothing"
         out.append({"extraction_id": eid, "ref_id": ref, "figure_role": frole,
                     "role": role, "exclusion_reason": why, "superseded": bool(superseded),
                     "left_out": left_out, "in_lens": eid in in_lens})
@@ -1353,8 +1376,8 @@ def _confirmed_bands(conn, parameter_id, links, confirmer_anchors, lens, bands):
             "SELECT r.to_extraction_id, e.ref_id FROM extraction_relations r "
             "JOIN source_value_extractions e ON e.extraction_id = r.from_extraction_id "
             "WHERE r.relation = 'confirms' AND e.parameter_id = ? "
-            "AND e.figure_role IN (%s) %s %s AND r.to_extraction_id IN (%s)"
-            % (",".join("?" * len(DIRECTION_SUPPLYING_ROLES)), skim, lens_sql, ",".join("?" * len(rows))),
+            "AND e.figure_role IN (%s) %s %s %s AND r.to_extraction_id IN (%s)"
+            % (",".join("?" * len(DIRECTION_SUPPLYING_ROLES)), _no_rule_repeat(conn, "e"), skim, lens_sql, ",".join("?" * len(rows))),
             (parameter_id, *DIRECTION_SUPPLYING_ROLES, *skim_params, *lens_vals, *rows)):
         if from_ref in confirmer_bands:
             confirmers.setdefault(to_id, {})[from_ref] = confirmer_bands[from_ref]

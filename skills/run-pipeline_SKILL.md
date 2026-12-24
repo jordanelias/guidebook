@@ -370,7 +370,7 @@ with its own warrant on another basis retires the context link in the same call;
   `measurement_paradigm`, `device_class`, `figure_role` and `comparator` of `source_value_extractions`; `relation`,
   `to_kind`, `stated` and `input_role` of `extraction_relations`. **The writer refuses:** a source not `VERIFIED`; a
   (source, parameter) no `source_scans` row covers (record the reading first); `--extraction-status verified` without a
-  full-scope covering reading (OR-11a; `amend-extraction` the same); a numerical or range row with no locator —
+  full-scope covering reading (OR-11a; `amend-extraction` the same); an exemption that does not name the page render it was read from, when several are held; a numerical or range row with no locator —
   `--source-section` suffices below tier 4, the locator hierarchy (`--loc-division` … `--loc-subclause`) is
   required from tier 4 — unless `[UNVERIFIED-QUANT]` is in `--notes` (R3); `--verbatim-exempt` when a decodable body is held for the source (a fetched `text/*` page, a derived text, or a PDF
   with a text layer) and no page render is persisted (`scripts/research/page_image.py`; the refusal names the files and the
@@ -392,6 +392,14 @@ with its own warrant on another basis retires the context link in the same call;
   exemption is accepted on a persisted page render, or on a source holding nothing decodable; the marker it writes
   names the renders, so the adversarial pass can check the locator against them; a
   byte-identical second row (a divergent reading is a contest, D-0168, and is written).
+- **A figure the source only reports is a `finding`, never its `claim`** (GAP-864). Ask of each figure: does the source ask for it
+  itself, or say what another work gives? "The standard requires 1200 mm", a table column headed with another body's name, a
+  study's result quoted in a review: reported. Write `--figure-role finding`, `--echo-of` the work as the source names it,
+  `--root-ref-id` too when that work is held here, and `--root-type committee_assertion` when the work is a standard, code or rule
+  (the engine then lets the row supply neither value nor direction, so a rule is never counted twice), otherwise the study's
+  own root type or `untraced`. A source that puts a norm's figure forward as its own guidance or criterion asks for it: that is a
+  `claim` (owner, 2026-12-07: a disability organisation's restatement of a norm is tier 2), and `--root-ref-id` or `--echo-of`
+  still names the norm. What the source demands beside what it reports has its own row.
 - `relate-extraction` for comparators (`--cross-source <reason>` makes a condition drawn from another document an
   explicit synthesis act; the quote verifies the from-source only), `derive-extraction` for computed figures (the comparator and the unit are its inputs'; a derived figure has no quote or locator of its own: its words and its place are its inputs', reached through its `derived_from` edges),
   `raise-follow-up` for doubtful rows — its `--reason` vocabulary is `extraction_follow_ups.reason` (`raise-follow-up
@@ -580,4 +588,6 @@ and tooling ship in separate PRs (rule 10).
 got round before. During the run, a problem no writer refused goes to `issues.jsonl` (a blocked retrieval does so by itself) and each cell changed by hand to
 `spot-repairs.jsonl`, in the session folder. At the end, `db.py load-issues --folder scratchpad/<session>` files both,
 with the refusals, under one row per problem; the count is computed. A label recorded wrongly (an alias type, a clause
-label, a search's slug, language or absence class, an edition or ISBN) needs no hand fix: `db.py correct-cell`.
+label, a search's slug, language or absence class, an edition or ISBN, the note on a candidate, reading, lens link, population match or connection, a phrase's locator)
+needs no hand fix: `db.py correct-cell`; nor does a figure's section or page, its root, `echo_of` or measurement paradigm:
+`db.py amend-extraction` (`--clear` empties a wrong root or `echo_of`).

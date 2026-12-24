@@ -1252,6 +1252,26 @@ def main():
            _d["rests_on_proxy_inference"] == 0 and _d["has_unverified_sources"] == 1,
            f"{_d['rests_on_proxy_inference']} {_d['has_unverified_sources']}")
 
+    # GAP-872: a finding that only repeats a rule's figure examined nobody. Beside the rule itself it is one source counted
+    # twice, so it supplies no direction and confirms nothing; a review's report of a study still counts, and so does a claim.
+    def _repeat(root_type, echo="the building rule", confirms=False):
+        c = _proxy_cell()[0] if confirms else synth_db(_t6 + _find)
+        c.executescript("ALTER TABLE source_value_extractions ADD COLUMN echo_of TEXT; "
+                        "ALTER TABLE source_value_extractions ADD COLUMN root_type TEXT;")
+        c.execute("UPDATE source_value_extractions SET echo_of=?, root_type=? WHERE figure_role='finding'", (echo, root_type))
+        return determine(c, 1, {"identity_code": "MOB"}, "syn-slug", "repeat")
+    _d = _repeat("committee_assertion")
+    _l = next(l for l in _d["links"] if l["ref_id"] == "REF-FIND-1")
+    expect("REPEAT: a finding that only repeats a rule supplies no direction: the cell rests on the rules alone, and the "
+           "junction says why", _d["rests_on_proxy_inference"] == 0 and _d["regulatory_stratum_only"] == 1
+           and _l["left_out"] == "repeated" and "the building rule" in _l["exclusion_reason"],
+           f"{_d['rests_on_proxy_inference']} {_l}")
+    _d = _repeat("committee_assertion", confirms=True)
+    expect("REPEAT: and it confirms no rule: the marker stays the rules' own", _d["marker"] == WEAK, str(_d["marker"]))
+    for _lbl, _a in (("a reported study", ("untraced", "Steinfeld 2010")), ("a rule-rooted finding that names no work",
+                                                                           ("committee_assertion", None))):
+        expect(f"REPEAT: {_lbl} still supplies direction", _repeat(*_a)["rests_on_proxy_inference"] == 1)
+
     # The junction says WHY a finding was left out, and which still owes a reading.
     _d = determine(synth_db(_t6 + [dict(_find[0], extraction_method=_SKIM),
                                    dict(_find[0], ref_id="REF-FIND-2", claim_type="absent"),

@@ -18,8 +18,7 @@
 # --check, a validator, reproducibility, an independent audit) — none by re-reading
 # prose. Run this first; narrative confidence is not a gate.
 #
-# Read-only: it runs validators, it does NOT regenerate. To fix a staleness
-# failure, run python3 scripts/generate/context_map.py.
+# Read-only: it runs validators, it does NOT regenerate.
 #
 # Needs pydantic + PyYAML (+ jsonschema for the attestation checks); install them
 # individually (never pip install -r requirements.txt). `batteries:` in
@@ -112,6 +111,5 @@ elif [ "$status" -eq 2 ]; then
   echo "PREFLIGHT: NOT RUN — run_checks.py refused the selection (exit 2); read its message above."
 else
   echo "PREFLIGHT: FAIL — fix the blocking failures above before pushing."
-  echo "  (stale context map? run: python3 scripts/generate/context_map.py)"
 fi
 exit "$status"

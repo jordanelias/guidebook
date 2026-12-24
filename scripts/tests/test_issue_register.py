@@ -216,6 +216,17 @@ record("IR-16", "an edition not in the text logged for the source is refused, on
        and "too short" in (refusal(db.correct_cell, "evidence_sources", "REF-01121", {"edition": "2"}, "r", S) or "")
        and refusal(db.correct_cell, "evidence_sources", "REF-01121", {"edition": "2. Auflage 05/2024"}, "r", S) is None)
 
+for table, pk, col, value in (("search_candidates", "candidate_id", "harm_finding", "1"), ("search_candidates", "candidate_id", "notes", "right"),
+                              ("source_scans", "scan_id", "notes", "right"), ("extraction_lens_links", "link_id", "basis_reason", "right"),
+                              ("observed_terms", "observation_id", "locator", "p. 9"), ("extraction_relations", "relation_id", "to_label", "right"),
+                              ("evidence_population_match", "match_id", "sample_size", "7"), ("connections", "con_id", "description", "right")):
+    was = "= 0" if col == "harm_finding" else "IS NOT NULL"
+    key, trail = q(f"SELECT {pk} FROM {table} WHERE {col} {was} LIMIT 1")[0][0], db._CORRECTABLE_CELLS[table][0]
+    db.correct_cell(table, key, {col: value}, "TASK-FIXTURE", S)
+    now, note = q(f"SELECT {col}, {trail} FROM {table} WHERE {pk}=?", key)[0]
+    record(f"IR-25 {table}.{col}", "a recorder's cell is corrected in place, the reason dated beside it",
+           str(now).startswith(value) and note.endswith("TASK-FIXTURE") and (col != trail or note.startswith("right || CORRECTED")), (now, note))
+
 # ---- the smaller writer repairs ---------------------------------------------------------------------------------------
 par, = q("SELECT parameter_id FROM base_parameters WHERE status='active' AND parameter_id NOT IN "
          "(SELECT parameter_id FROM gaps WHERE parameter_id IS NOT NULL) AND parameter_id NOT IN "
