@@ -1,0 +1,33 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-24-od-172-regrade",
+ "artifact": "sessions/session_2026-12-24-od-172-regrade.md",
+ "doctrine_sha": "f6d6e7b",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-24-od-172-regrade.md",
+   "reason": "The record names every source examined, the query that found it, the decision and why, what the engine would answer before and after, and one independent critic (adversarial pass 25) with its findings and their dispositions."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The first migration called the main author of REF-01133 independent; the held addendum calls him the commissioning office's outside adviser. The second migration replaced the wording."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The first account of what future determinations would do counted 40 changed cells and missed 115 held back by an unrecorded direction. The record was corrected after the critic; the rerun with a placeholder direction tried one direction only."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Sources typed as code were judged from title, type and publisher and their texts were not reopened; REF-00997 has no held text. Findings 468 and 507 of earlier passes stay open because no verb closes them. The repairs were not read by a second critic."
+  }
+ ],
+ "bias_direction": "The narrow reading, which looks only at the publisher, sends a survey answered by about 2,400 disabled residents to grey, and leaves codes and official guidance to answer where it was the only research.",
+ "independent_reviewer_counterclaim": "The strongest objection is that the exception was tested on the publisher alone: a report funded by a national institute on disability research, or built on disabled people's own answers, might be what the owner meant. It is put to the owner as OD-175.",
+ "verdict": "DEVIATION-LOGGED"
+}
