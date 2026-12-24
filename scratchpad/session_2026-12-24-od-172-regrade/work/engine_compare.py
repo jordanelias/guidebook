@@ -1,10 +1,11 @@
-"""What the engine answers for every single-lens cell where REF-01133 holds a figure, with main's rows (before) and this branch's (after),
-as stored and with a placeholder direction where none is recorded. Throwaway copies only. S = a temporary folder holding main.db."""
+"""What the engine answers for every single-lens cell where the sources in REFS (comma list) hold a figure, with the rows of BEFORE (a database file) and this branch's (after),
+as stored and with a placeholder direction where none is recorded. Throwaway copies only. S = a temporary folder."""
 import os,sqlite3,shutil,subprocess,concurrent.futures as cf
 S=os.environ['S']; F={'identity_code':'--identity','needs_code':'--needs','icf_code':'--icf'}; env={k:v for k,v in os.environ.items() if k!='GUIDEBOOK_DB_PATH'}
+REFS=os.environ.get('REFS','REF-01133').split(','); IN=','.join('?'*len(REFS))
 c=sqlite3.connect('file:data/guidebook.db?mode=ro',uri=True)
-cells=sorted({(p,k,l) for k in F for p,l in c.execute(f"select distinct x.parameter_id,l.{k} from source_value_extractions x join v_live_lens_links l on l.extraction_id=x.extraction_id where x.ref_id='REF-01133' and x.retired_at is null and x.parameter_id is not null and l.{k} is not null")})
-for f,src in(('b','%s/main.db'%S),('a','data/guidebook.db')):
+cells=sorted({(p,k,l) for k in F for p,l in c.execute(f"select distinct x.parameter_id,l.{k} from source_value_extractions x join v_live_lens_links l on l.extraction_id=x.extraction_id where x.ref_id in ({IN}) and x.retired_at is null and x.parameter_id is not null and l.{k} is not null",REFS)})
+for f,src in(('b',os.environ['BEFORE']),('a','data/guidebook.db')):
   for d in '01':
     shutil.copy(src,f'{S}/{f}{d}.db')
     if d=='1':

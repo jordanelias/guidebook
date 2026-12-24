@@ -1,4 +1,4 @@
-# Sources held: which commissioned reports are grey under OD-172
+# Sources held: which commissioned reports are grey under OD-172, and institutes at tier 2 under OD-175
 
 A research-data session: rows only. No code, schema or check was changed, and nothing new was searched for or admitted.
 
@@ -8,10 +8,10 @@ reading in `references/project-standards.md`, "Owner answers 2026-12-24": the pu
 
 ## Result
 
-**One source changes. REF-01133** goes from ordinary research (`clinical`, scope `lower_control`) to `grey`. Its tier is computed and stays 3.
+**Three sources change.** REF-00468 and REF-01060 go from grey to tier 2 on the owner's answer to OD-175, set out below. **REF-01133** goes from ordinary research (`clinical`, scope `lower_control`) to `grey`. Its tier is computed and stays 3.
 
 **REF-01126 is the owner's exception and stays tier 3 research, not grey**: "make it an exception, tier 3 research" (owner, 2026-12-24, recorded in pull request #294). This session had first regraded it, on
-the rule alone, before that answer reached it; the fourth migration restores it and its notes record the exception. The other three migrations are committed and cannot be edited, so its history shows the round trip.
+the rule alone, before that answer reached it; the fourth migration restores it and its notes record the exception. Committed migrations are never edited, so its history shows the round trip.
 
 What the texts show:
 
@@ -65,7 +65,7 @@ the others is a commissioned report, whatever its empty journal column says. One
 rendered value does. None was computed or stored in this session.
 
 **Future determinations would differ in 8 cells.** The engine was run on throwaway copies, with the rows of `main` and with this branch's, for each of the 21 single lens codes and parameters under which REF-01133 holds a
-figure (`engine_ref01133_only.py` and `.tsv` in the folder above). In all 8 the answer goes from provisional, with the warning triangle, to pending, so it would not be rendered (owner, 2026-12-15): the raised edge
+figure (`engine_compare.py` and `engine_ref01133_only.tsv` in the folder above). In all 8 the answer goes from provisional, with the warning triangle, to pending, so it would not be rendered (owner, 2026-12-15): the raised edge
 of a ramp or platform (parameter 36, three cells), the gap between platform and vehicle (parameter 49, four) and path slope for maintaining a position (d415; parameter 66, one, which loses its 12
 percent). The other 13 keep their answer. With a placeholder direction supplied where none is recorded, the same 8 differ and no others. Cells combining lenses were not tried.
 
@@ -73,30 +73,37 @@ percent). The other 13 keep their answer. With a placeholder direction supplied 
 
 These are what the engine would print, not determinations.
 
-## Not decided here: OD-175, for the merging session to register with the owner
+## OD-175: reports of disability institutes are tier 2
 
-The brief covered sources not already grey. **No source already grey was changed**, but "unless it's a disability institute" may lift some out. The next free number is used; the ledger was not
-edited, as instructed.
+The brief covered sources not already grey. The exception, "unless it's a disability institute", also bore on two already graded grey, so the owner was asked what makes a body a disability institute, and whether
+only the publisher counts. The owner answered in this session (2026-12-24):
 
-**OD-175: what makes a body a "disability institute", and does the exception look at the publisher only?** Its cases:
+> "those should be t2, actually. institutes are basically formalized funded overseen advocacy groups"
 
-- **REF-00468**, *Anthropometry of Wheeled Mobility Project* (2010), for the US Access Board, by the Center for Inclusive Design and Environmental Access at the University at Buffalo. It was first funded by the
-  **National Institute on Disability and Rehabilitation Research** (p. 2). The report is filed as not reviewed; it says that journal articles and conference papers from the same findings were peer
-  reviewed (pp. 119 and 120), which is not a review of the report.
+**Applied to the two named**, which go from grey, tier 3, to `standard_eb`, scope `national`, tier 2, by the fifth migration:
+
+- **REF-00468**, *Anthropometry of Wheeled Mobility Project* (2010), by the Center for Inclusive Design and Environmental Access at the University at Buffalo, for the US Access Board; first funded by the National
+  Institute on Disability and Rehabilitation Research (p. 2).
 - **REF-01060**, by the Accessibility Institute of Carleton University, funded by Accessibility Standards Canada.
 
-The owner's exception for REF-01126 followed "it surveyed 2400 residents!", but it was given for that report alone, so it does not settle these.
+The tier is computed from the type, and that type is the one the ladder gives to work of disability and professional organisations (RNIB and DBSV are filed so). Its name reads as "standard" and these are research reports; each
+source's notes say so.
 
-Statements, methods and letters of disability organisations, not commissioned studies, are also graded grey: REF-01022, REF-01025, REF-01029, REF-01052, and the statement of Inclusion Handicap annexed to
-REF-01134. The question asked in OD-172 does not reach them. The other grey sources (REF-01005, REF-01008, REF-01127, REF-01128) are not from disability bodies.
+`[ASSUMPTION: an institute whose subject is accessibility or inclusive design counts as a disability institute, and a new unreviewed report of one is tier 2 — the owner's answer gives both cases and a general reason]`
 
-Until it is answered, the narrower reading stands: only the publisher counts, and nothing already grey is lifted out.
+**Effect** (`engine_od175.tsv`): of the 6 single-lens cells where either source holds a figure, none gets another state, value or marker today.
+Once a direction is recorded for reverberation time (parameter 7), two would differ: for BLIND, provisional instead of stated on codes and guidance alone; for DEAF, another value at the same full circle.
+
+**Left as they are, for OD-176:** four works of disability organisations are still grey: REF-01022 and REF-01025 (letters answering consultations, by Ieder(in) and FUB), REF-01029 (a method, by CERMI Comunidad de Madrid) and REF-01052
+(a policy statement, by the RNID under its trading name). The owner's reason, that institutes are a kind of advocacy group, suggests tier 2 for these too, but they are not institute reports and the ruling names only the two.
+
+**The ledger was not edited**, as the brief instructs; the merging session has the words to enter.
 
 ## The independent critic
 
 One critic (adversarial pass 25) read the first commit. It confirmed that the rule reached both sources, before the owner's exception for REF-01126 was known, the candidate query and the engine table, and found faults in the account: 115 more affected cells than first said, the word "independent" for the author of
 REF-01133 (now gone from the stored reason), what was left out about REF-00468, and smaller points. All were accepted. Two could not be repaired by a row and are in the issue register: findings 468 and 507, which
-waited for the owner's answer to OD-172, cannot be closed by any verb; and an older retrieval log points two sources at other papers' files. These repairs, and the restoring of REF-01126, were not read by a second critic; the next batch's
+waited for the owner's answer to OD-172, cannot be closed by any verb; and an older retrieval log points two sources at other papers' files. These repairs, the restoring of REF-01126 and the change under OD-175 were not read by a second critic; the next batch's
 critic takes them.
 
 ## Checks
