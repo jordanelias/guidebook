@@ -62,10 +62,9 @@ Older rows that were closed with one shared sentence, or with a merge commit onl
 - **GAP-753:** the Saxon report lists contrast and lighting for deaf people and explains their answers by age. They stay out of those rows, as the critic asked; a source that asks deaf people themselves is owed.
 - **GAP-754:** two provisions of REF-01128 have no term yet. **GAP-712** and **GAP-450**, above.
 - **OD-176** (letters and statements of disability organisations: tier 2 or grey) is with the owner. REF-01022, REF-01025, REF-01029 and REF-01052 were left as they are.
-- The owner's answer that made reports of disability institutes tier 2 (OD-175) is not in `references/project-standards.md`; this session was told not to edit it.
 - The rows of the code faults stay open until the code branch is merged.
 
 ## Checks
 
-A batch that searches and admits nothing fails rules R1, R9a and R9b of the research gate by construction (OD-84), and no other. `sessions/LATEST-RESEARCH` is not moved. The adversarial-pass check, advisory, fails: this is itself the check of a pass, and a
+A batch that searches and admits nothing fails rules R1, R9a and R9b of the research gate by construction (OD-84), and no other. The checks that fail are advisory and fail on `main` as well, but for the next one. `sessions/LATEST-RESEARCH` is not moved. The adversarial-pass check, advisory, fails: this is itself the check of a pass, and a
 pass on a pass is not made (2026-08-19); the next run's critic takes this migration.
