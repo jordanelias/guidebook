@@ -1,0 +1,37 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-24-repair-run-4-to-8",
+ "artifact": "sessions/session_2026-12-24-repair-run-4-to-8.md",
+ "doctrine_sha": "5ac63f5",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-24-repair-run-4-to-8.md",
+   "reason": "The record covers one repair session: 78 claims judged against the held text and made reported findings, an engine change, wider verbs, one independent critic (adversarial pass 32) and an adjudication by an instance that wrote none of the work, with every decision recorded."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The first engine change also stopped a reported rule from confirming a figure, which no ruling settles; the adjudicator took that half out."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The first note on the change in determinations compared seven fields only; the full comparison is in the adjudicator's report."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "GAP-872 is answered in part: what grade a taken-over norm shows is an open owner question (OD-180), drafted and not yet in the ledger."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The adjudicator's repairs were not read by a second critic."
+  }
+ ],
+ "bias_direction": "The session looked for rows that claim too much, so a figure a source does ask for may have been filed as reported; the critic found one such row and the adjudicator put it back.",
+ "independent_reviewer_counterclaim": "The strongest objection is that a rule's figure still sets an answer at the grade of a source that takes it over, so closing the path through findings leaves the wider one open. It is true, and waits on the owner.",
+ "verdict": "DEVIATION-LOGGED"
+}
