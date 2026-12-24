@@ -1,0 +1,1808 @@
+[
+{
+"id": 3532,
+"key": "s.clearw",
+"measure_or_provision": "footway free of obstacles: A pavement beside a street on which one can walk without going round things or crowds.",
+"value": "free of any obstacles or protrusions",
+"role": "claim",
+"setting": "accessible route",
+"where": "4.2.3.1, PDF p. 33",
+"quote": "The minimum required clear width of an accessible route in accordance with Table 3 must be free of any obstacles or protrusions, such as handrails, fire extinguishers, plumbing and sanitary services, and freestanding objects.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3533,
+"key": "s.protr",
+"measure_or_provision": "protrusion of an object into a route: Distance by which an object fixed to a wall or post stands out into the space where people walk.",
+"value": "100",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "object on a wall beside an accessible route, its leading edge higher than 580 mm above the floor",
+"where": "4.2.3.2, PDF p. 33",
+"quote": "Protruding objects with their leading edges at any height above 580 mm from the floor level must not protrude more than 100 mm from the wall, as shown in Figure 18.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3534,
+"key": "s.prlow",
+"measure_or_provision": "height of the lowest edge of a protruding object: Height above the floor of the lowest edge or bar of an object that stands out into a route, low enough for a cane to meet it.",
+"value": "580",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "object that stands out more than 100 mm from the wall",
+"where": "4.2.3.3, PDF p. 33",
+"quote": "Protruding objects with their leading edges up to a maximum height of 580 mm from the floor level, may protrude more than 100 mm from the wall, as shown in Figure 18.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3536,
+"key": "s.prfree",
+"measure_or_provision": "protrusion of an object into a route: Distance by which an object fixed to a wall or post stands out into the space where people walk.",
+"value": "300",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "object on a post, between 580 and 2000 mm above the floor; overhang beyond the post",
+"where": "4.2.3.4, PDF p. 33",
+"quote": "Freestanding objects placed between the height of 580 mm and 2000 mm from the floor level must have an overhang of 300 mm or less, as shown in Figure 19.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3537,
+"key": "s.prfre2",
+"measure_or_provision": "height of the lowest edge of a protruding object: Height above the floor of the lowest edge or bar of an object that stands out into a route, low enough for a cane to meet it.",
+"value": "580",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "object on posts more than 300 mm apart",
+"where": "4.2.3.5, PDF p. 33",
+"quote": "Freestanding objects with a space exceeding 300 mm between supports must have their bottom edge no higher than 580 mm from the floor level, as shown in Figure 19.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3535,
+"key": "s.prwhy",
+"measure_or_provision": "object detectable with a white cane: Furniture, barriers and other objects in or beside a route can be found with a white cane before a person walks into them.",
+"value": "cannot be detected by a person with visual impairment using a white cane",
+"role": "claim",
+"setting": "object on a wall beside an accessible route",
+"where": "Figure 18, note, PDF p. 34",
+"quote": "Overhangs from protruding objects cannot be detected by a person with visual impairment using a white cane if the protrusion is more than 100 mm from the wall and its leading edge is 580 mm or more from the floor level.",
+"groups": [
+"BLIND (named_in_text): person with visual impairment"
+]
+},
+{
+"id": 3538,
+"key": "s.bolgap",
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "900",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "between bollards at the entrance to a walkway",
+"where": "4.2.3.6(a), PDF p. 35",
+"quote": "have a minimum clear distance of 900 mm between the bollards;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3539,
+"key": "s.bolch",
+"measure_or_provision": "footway free of obstacles: A pavement beside a street on which one can walk without going round things or crowds.",
+"value": "not be linked with a chain or rope",
+"role": "claim",
+"setting": "bollards at the entrance to a walkway",
+"where": "4.2.3.6(b), PDF p. 35",
+"quote": "not be linked with a chain or rope;",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3540,
+"key": "s.bolh",
+"measure_or_provision": "dimensions of a bollard: Height or width of a post that keeps vehicles off a footway.",
+"value": "800",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "bollards at the entrance to a walkway, height",
+"where": "4.2.3.6(c), PDF p. 35",
+"quote": "have a minimum height of 800 mm;",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3541,
+"key": "s.bolcol",
+"measure_or_provision": "contrast of furniture and fittings with what is behind them: Furniture, posts, buttons and other objects differ in colour or lightness from what is behind them, so that they are found by sight and not walked into.",
+"value": "a colour that contrasts with the background or be provided with a coloured or reflective band",
+"role": "claim",
+"setting": "bollards at the entrance to a walkway",
+"where": "4.2.3.6(d), PDF p. 35",
+"quote": "have a colour that contrasts with the background or be provided with a coloured or reflective band around the neck of the bollard to further aid visibility;",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3542,
+"key": "s.bollit",
+"measure_or_provision": "glare-free lighting: Lighting that is bright enough and does not dazzle, directly or by reflection.",
+"value": "positioned in such a manner that will not cause glare",
+"role": "claim",
+"setting": "bollards at the entrance to a walkway",
+"where": "4.2.3.6(f), PDF p. 35",
+"quote": "be well lit and the light fitting must be positioned in such a manner that will not cause glare.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3543,
+"key": "s.rest",
+"measure_or_provision": "rest point seating: Seating provided at intervals along a route to permit recovery without leaving the route",
+"value": "At least one resting area with seats",
+"role": "claim",
+"setting": "accessible route of 50 m or more",
+"where": "4.2.4.2, PDF p. 35",
+"quote": "At least one resting area with seats must be provided along accessible routes of 50 m or more.",
+"groups": [
+"MOB (context): Concerns people who can walk only a short way before they must rest"
+]
+},
+{
+"id": 3544,
+"key": "s.restint",
+"measure_or_provision": "interval between rest places: Length of a route after which a place to sit and rest is provided.",
+"value": "50",
+"unit": "m",
+"comparator": "<=",
+"role": "claim",
+"setting": "accessible routes around and within buildings; not the passages of transport stations",
+"where": "4.2.4.3, PDF p. 35",
+"quote": "The interval for the resting areas along accessible routes around and within buildings must not exceed 50 m.",
+"groups": [
+"MOB (context): Concerns people who can walk only a short way before they must rest"
+]
+},
+{
+"id": 3545,
+"key": "s.walkcov",
+"measure_or_provision": "roof over an outdoor way or waiting place: A cover against rain and sun over an outdoor way, a waiting place or a place to get in and out of a car, which disabled people can use too.",
+"value": "the accessible route must be provided with shelter",
+"role": "claim",
+"setting": "outdoor walkway",
+"where": "4.2.5.1, PDF p. 35",
+"quote": "Where shelter is provided over exterior walkways, the accessible route must be provided with shelter.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3546,
+"key": "s.walkarm",
+"measure_or_provision": "rest point seating: Seating provided at intervals along a route to permit recovery without leaving the route",
+"value": "should have armrests",
+"role": "claim",
+"setting": "seats along an outdoor walkway; recommended, not required",
+"where": "4.2.5.1, PDF p. 35",
+"quote": "Where seats are provided, they should have armrests to assist the elderly or persons with disabilities to get up from the seats.",
+"groups": [
+"MOB (named_in_text): elderly or persons with disabilities"
+]
+},
+{
+"id": 3547,
+"key": "s.walkh",
+"measure_or_provision": "dimensions of a seat: Height, depth or width of the seat of a bench, or depth or width of a seat in a shower or changing room. The height of a shower seat has its own entry.",
+"value": "430 to 470",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "seats along an outdoor walkway, height; recommended, not required",
+"where": "4.2.5.1, PDF p. 35",
+"quote": "The height of the seats should be between 430 mm and 470 mm.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3548,
+"key": "s.rail2m.1",
+"measure_or_provision": "height of the lowest edge of a protruding object: Height above the floor of the lowest edge or bar of an object that stands out into a route, low enough for a cane to meet it.",
+"value": "400 to 580",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "barrier around a place lower than 2000 mm beside an accessible route, its leading edge",
+"where": "4.3.2, PDF p. 36",
+"quote": "Where the headroom of an area adjacent to an accessible route is less than 2000 mm, a detectable guardrail or other barrier must be installed. The leading edge of this barrier must be positioned between 400 mm and 580 mm from the floor level.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3549,
+"key": "s.rail2m.2",
+"measure_or_provision": "object detectable with a white cane: Furniture, barriers and other objects in or beside a route can be found with a white cane before a person walks into them.",
+"value": "a detectable guardrail or other barrier must be installed",
+"role": "claim",
+"setting": "barrier around a place lower than 2000 mm beside an accessible route, its leading edge",
+"where": "4.3.2, PDF p. 36",
+"quote": "Where the headroom of an area adjacent to an accessible route is less than 2000 mm, a detectable guardrail or other barrier must be installed. The leading edge of this barrier must be positioned between 400 mm and 580 mm from the floor level.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3550,
+"key": "s.drlev",
+"measure_or_provision": "level threshold: Zero-step entry at doorway",
+"value": "must be level",
+"role": "claim",
+"setting": "doors along an accessible route",
+"where": "4.4.1.1, PDF p. 36",
+"quote": "Doorways and the required manoeuvring spaces must be level.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3551,
+"key": "s.dropen",
+"measure_or_provision": "automatic door opening time: Time allowed by the opening of a door that a drive opens.",
+"value": "5",
+"unit": "s",
+"comparator": ">=",
+"role": "claim",
+"setting": "power-operated door, after the control is let go",
+"where": "4.4.1.2(a), PDF p. 37",
+"quote": "remain open for at least 5 seconds after the release of the activating device, or longer where required to allow for safe passage;",
+"groups": [
+"MOB (context): Concerns people who move slowly through a door"
+]
+},
+{
+"id": 3552,
+"key": "s.drdet",
+"measure_or_provision": "door motion sensor: A detector that opens a door when it registers a person approaching.",
+"value": "detect the presence of a person within the door closing area",
+"role": "claim",
+"setting": "power-operated door",
+"where": "4.4.1.2(b), PDF p. 37",
+"quote": "be able to detect the presence of a person within the door closing area.",
+"groups": [
+"MOB (context): Concerns people who move slowly through a door",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3553,
+"key": "s.drrev",
+"measure_or_provision": "revolving door: A door of several leaves turning on a central axis.",
+"value": "must be provided adjacent to the revolving door",
+"role": "claim",
+"setting": "revolving door",
+"where": "4.4.1.3, PDF p. 37",
+"quote": "Where revolving doors are installed, a door in accordance with clauses 4.4.2 and 4.4.6 must be provided adjacent to the revolving door.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3554,
+"key": "s.drcol",
+"measure_or_provision": "contrast with the door frame: A door, or its handle, differs in colour from what is around it, so that it is found by sight.",
+"value": "must contrast with the door frame or the wall",
+"role": "claim",
+"setting": "doors along an accessible route",
+"where": "4.4.1.4, PDF p. 37",
+"quote": "The colour of the door must contrast with the door frame or the wall.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3555,
+"key": "s.drtwo",
+"measure_or_provision": "double-leaf door: A doorway closed by two leaves, one of which alone is to be wide enough to pass.",
+"value": "at least one active leaf must be in accordance with clauses 4.4.2 and 4.4.6",
+"role": "claim",
+"setting": "door with two leaves",
+"where": "4.4.3.1, PDF p. 37",
+"quote": "Where doorways have two independently operated door leaves, at least one active leaf must be in accordance with clauses 4.4.2 and 4.4.6.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3556,
+"key": "s.drauto",
+"measure_or_provision": "power-operated door: A door or gate opened or closed by a drive instead of by hand.",
+"value": "automatic doors should be installed at building entrances instead of manually operated doors",
+"role": "claim",
+"setting": "entrance of a building; recommended, not required",
+"where": "Advisory to 4.4.1, PDF p. 37",
+"quote": "Where feasible, automatic doors should be installed at building entrances instead of manually operated doors.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3557,
+"key": "s.drfail",
+"measure_or_provision": "power-operated door: A door or gate opened or closed by a drive instead of by hand.",
+"value": "failsafe mechanisms that activate during power failures or emergencies",
+"role": "claim",
+"setting": "automatic doors at building entrances; recommended, not required",
+"where": "Advisory to 4.4.1, PDF p. 37",
+"quote": "These doors should include failsafe mechanisms that activate during power failures or emergencies, such as defaulting to an open position.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3558,
+"key": "s.drsl",
+"measure_or_provision": "sliding door: A door that slides beside or into the wall and takes no floor space when open.",
+"value": "must be exposed and have a sufficient gripping surface area from both sides",
+"role": "claim",
+"setting": "sliding or folding door worked by hand",
+"where": "4.4.4.1, PDF p. 38",
+"quote": "Operating hardware for manually operated sliding doors must be exposed and have a sufficient gripping surface area from both sides when the sliding/folding doors are fully open.",
+"groups": [
+"LMB (context): Concerns people with limited use of their hands, who work a control with little force and no fine grip"
+]
+},
+{
+"id": 3559,
+"key": "s.glmark",
+"measure_or_provision": "contrasting mark on glass: A mark on a glass door or wall that stands out from what is around and behind it.",
+"value": "prominently marked or highlighted with motifs",
+"role": "claim",
+"setting": "glass doors and walls without a frame",
+"where": "4.4.5.1, PDF p. 38",
+"quote": "Unframed full-height glass doors and adjacent glass walls/screens must be prominently marked or highlighted with motifs to make them visible.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3560,
+"key": "s.glband",
+"measure_or_provision": "glazing marking strip width: Width of the strip that makes a transparent door leaf or wall visible.",
+"value": "100",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "bands on glass doors and walls; each of two bands",
+"where": "4.4.5.2, PDF p. 38",
+"quote": "The markings or motifs must consist of two horizontal bands, each at least 100 mm high and of contrasting colours to assist visibility.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3561,
+"key": "s.glh.1",
+"measure_or_provision": "glazing marking height: Height above the floor of the marking that makes a transparent door leaf or wall visible.",
+"value": "1400 to 1600",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "bands on glass doors and walls; upper band",
+"where": "4.4.5.3, PDF p. 38",
+"quote": "The upper band must be affixed at a height of between 1400 mm and 1600 mm and the lower band affixed at a height of between 850 mm and 1000 mm above the floor level.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3562,
+"key": "s.glh.2",
+"measure_or_provision": "glazing marking height: Height above the floor of the marking that makes a transparent door leaf or wall visible.",
+"value": "850 to 1000",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "bands on glass doors and walls; lower band",
+"where": "4.4.5.3, PDF p. 38",
+"quote": "The upper band must be affixed at a height of between 1400 mm and 1600 mm and the lower band affixed at a height of between 850 mm and 1000 mm above the floor level.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3563,
+"key": "s.drpull.1",
+"measure_or_provision": "handle-side door clearance: Clear distance beside a door, on its handle side, from the handle to the nearest wall or obstacle.",
+"value": "600",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "swing door worked by hand, side on which it is pulled",
+"where": "4.4.6.1(a), PDF p. 39",
+"quote": "on the pull side of a one-way swing door, a minimum clear space of 600 mm adjacent to the leading edge of the door and a minimum clear floor space of 1500 mm by 1500 mm;",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3564,
+"key": "s.drpull.2",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1500",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "swing door worked by hand, side on which it is pulled; length and width alike",
+"where": "4.4.6.1(a), PDF p. 39",
+"quote": "on the pull side of a one-way swing door, a minimum clear space of 600 mm adjacent to the leading edge of the door and a minimum clear floor space of 1500 mm by 1500 mm;",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3565,
+"key": "s.drpush.1",
+"measure_or_provision": "handle-side door clearance: Clear distance beside a door, on its handle side, from the handle to the nearest wall or obstacle.",
+"value": "300",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "swing door worked by hand, side on which it is pushed",
+"where": "4.4.6.1(b), PDF p. 39",
+"quote": "on the push side of a one-way swing door, a minimum clear space of 300 mm adjacent to the leading edge of the door and a minimum clear floor space of 1200 mm by 1200 mm;",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3566,
+"key": "s.drpush.2",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1200",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "swing door worked by hand, side on which it is pushed; length and width alike",
+"where": "4.4.6.1(b), PDF p. 39",
+"quote": "on the push side of a one-way swing door, a minimum clear space of 300 mm adjacent to the leading edge of the door and a minimum clear floor space of 1200 mm by 1200 mm;",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3567,
+"key": "s.drboth.1",
+"measure_or_provision": "handle-side door clearance: Clear distance beside a door, on its handle side, from the handle to the nearest wall or obstacle.",
+"value": "300",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "door that swings both ways, or sliding door, both sides",
+"where": "4.4.6.1(c), PDF p. 39",
+"quote": "on both sides of a two-way swing door or a sliding door, a minimum clear space of 300 mm adjacent to the leading edge of the door and a minimum clear floor space of 1200 mm by 1200 mm.",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3568,
+"key": "s.drboth.2",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1200",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "door that swings both ways, or sliding door, both sides; length and width alike",
+"where": "4.4.6.1(c), PDF p. 39",
+"quote": "on both sides of a two-way swing door or a sliding door, a minimum clear space of 300 mm adjacent to the leading edge of the door and a minimum clear floor space of 1200 mm by 1200 mm.",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3569,
+"key": "s.drdeep.1",
+"measure_or_provision": "door reveal depth: Depth of the wall opening in which a door is set back, measured from the wall face to the door.",
+"value": "250",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "door set back behind a wall or other obstruction; side on which it is pushed",
+"where": "4.4.6.2, PDF p. 39",
+"quote": "The leading edge of the door leaf as shown in Figure 25: (a) must not be set more than 250 mm away from the surface of any obstruction on the push side; and (b) must not be set more than 150 mm away from the surface of any obstruction on the pull side.",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3570,
+"key": "s.drdeep.2",
+"measure_or_provision": "door reveal depth: Depth of the wall opening in which a door is set back, measured from the wall face to the door.",
+"value": "150",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "door set back behind a wall or other obstruction; side on which it is pulled",
+"where": "4.4.6.2, PDF p. 39",
+"quote": "The leading edge of the door leaf as shown in Figure 25: (a) must not be set more than 250 mm away from the surface of any obstruction on the push side; and (b) must not be set more than 150 mm away from the surface of any obstruction on the pull side.",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3571,
+"key": "s.drser",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1200",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "between two swing doors one after the other, to which the width of a door that swings into the space is added",
+"where": "4.4.7.1, PDF p. 39",
+"quote": "The minimum space between two swing doors in a series must be 1200 mm plus the width of the door swinging into that space as shown in Figure 26.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3572,
+"key": "s.drhand",
+"measure_or_provision": "operable control: A handle, switch, button, card reader or other part by which a person operates a door, window or device.",
+"value": "not require fine finger control, tight grasping, pinching or twisting of the wrist",
+"role": "claim",
+"setting": "handles, pulls, latches and locks of doors",
+"where": "4.4.8.1, PDF p. 39",
+"quote": "be operable by one hand; (b) not require fine finger control, tight grasping, pinching or twisting of the wrist to operate;",
+"groups": [
+"LMB (context): Concerns people with limited use of their hands, who work a control with little force and no fine grip"
+]
+},
+{
+"id": 3573,
+"key": "s.drhh",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "900 to 1100",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "handles, pulls, latches and locks of doors",
+"where": "4.4.8.1(c), PDF p. 39",
+"quote": "be mounted at a height of 900 mm to 1100 mm from the floor level.",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3574,
+"key": "s.drlever",
+"measure_or_provision": "lever handle: Door handle operable without grip/twist motion",
+"value": "lever handles on latched doors",
+"role": "claim",
+"setting": "door handles",
+"where": "4.4.9.1, PDF p. 39",
+"quote": "push-pull mechanisms that do not require grasping; (b) lever handles on latched doors;",
+"groups": [
+"LMB (context): Concerns people with limited use of their hands, who work a control with little force and no fine grip"
+]
+},
+{
+"id": 3575,
+"key": "s.drhcol",
+"measure_or_provision": "contrast with the door frame: A door, or its handle, differs in colour from what is around it, so that it is found by sight.",
+"value": "contrast with the colour of the door",
+"role": "claim",
+"setting": "door handles",
+"where": "4.4.9.1(c), PDF p. 39",
+"quote": "contrast with the colour of the door.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3576,
+"key": "s.drslh.1",
+"measure_or_provision": "vertical bar handle: An upright bar as the handle of a sliding door.",
+"value": "be a vertical bar handle",
+"role": "claim",
+"setting": "handle of a sliding door",
+"where": "4.4.9.2, PDF p. 41",
+"quote": "be a vertical bar handle; (b) have a handle length of at least 140 mm; (c) be installed between 60 mm and 130 mm from the door jamb or doorstop when in open or closed positions.",
+"groups": [
+"LMB (context): Concerns people with limited use of their hands, who work a control with little force and no fine grip"
+]
+},
+{
+"id": 3577,
+"key": "s.drslh.2",
+"measure_or_provision": "handle length: Length of the handle or pull bar of a door.",
+"value": "140",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "handle of a sliding door",
+"where": "4.4.9.2, PDF p. 41",
+"quote": "be a vertical bar handle; (b) have a handle length of at least 140 mm; (c) be installed between 60 mm and 130 mm from the door jamb or doorstop when in open or closed positions.",
+"groups": [
+"LMB (context): Concerns people with limited use of their hands, who work a control with little force and no fine grip"
+]
+},
+{
+"id": 3578,
+"key": "s.drclos",
+"measure_or_provision": "closing speed: Time a door or gate takes to close by itself from an open position.",
+"value": "3",
+"unit": "s",
+"comparator": ">=",
+"role": "claim",
+"setting": "door with a door closer, from 90 degrees open to about 12 degrees; recommended, not required",
+"where": "Advisory to 4.4.10, PDF p. 42",
+"quote": "The sweep period of the door should be adjusted so that from an open position of 90o, the door will take 3 seconds or more to move into a semi-closed position of approximately 12o.",
+"groups": [
+"MOB (context): Concerns people who move slowly through a door"
+]
+},
+{
+"id": 3579,
+"key": "s.drten",
+"measure_or_provision": "door closer: A device that closes a door by itself.",
+"value": "door closers with adjustable tension should be used",
+"role": "claim",
+"setting": "door with a door closer; recommended, not required",
+"where": "Advisory to 4.4.10, PDF p. 42",
+"quote": "Where door closers are used, door closers with adjustable tension should be used so that the tension can be adjusted to be in accordance with clause 4.4.10.",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3580,
+"key": "s.vis.1",
+"measure_or_provision": "Vision Lights: Height above the floor of the lower edge of a panel in or beside a door through which one can see.",
+"value": "900",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "door that swings both ways or stands across a route; lower edge of the panel",
+"where": "4.4.11.1, PDF p. 42",
+"quote": "All two-way swing doors or doors across circulation routes must be provided with vision panels as shown in Figure 28, giving a minimum zone of visibility: (a) from a height of 900 mm to 1500 mm; and (b) a width of 100 mm.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3581,
+"key": "s.vis.2",
+"measure_or_provision": "glazed panel in a door: Translucent or transparent glazing in a door through which a person's approach can be seen.",
+"value": "must be provided with vision panels",
+"role": "claim",
+"setting": "door that swings both ways or stands across a route",
+"where": "4.4.11.1, PDF p. 42",
+"quote": "All two-way swing doors or doors across circulation routes must be provided with vision panels as shown in Figure 28, giving a minimum zone of visibility: (a) from a height of 900 mm to 1500 mm; and (b) a width of 100 mm.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3582,
+"key": "s.visaut",
+"measure_or_provision": "door motion sensor: A detector that opens a door when it registers a person approaching.",
+"value": "equipped with suitable detection devices",
+"role": "claim",
+"setting": "automatic swing door that opens towards the user; recommended, not required",
+"where": "Advisory to 4.4.11, PDF p. 43",
+"quote": "Automatic swing doors that open towards the user should be equipped with suitable detection devices to ensure that people approaching or leaving do not come into contact with the door during its opening or closing phases.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3583,
+"key": "s.lv15",
+"measure_or_provision": "ramp gradient: Slope of an accessible ramp expressed as ratio or percentage",
+"value": "1:2",
+"unit": "rise:run ratio",
+"comparator": "<=",
+"role": "condition",
+"setting": "change of level of up to 15 mm",
+"where": "4.5.1, Table 4, PDF p. 43",
+"quote": "Changes in vertical rise (mm) Gradient not steeper than 0 to 15 1:2 More than 15 to 50 1:5 More than 50 to 175 1:10 Exceeding 175 1:12",
+"groups": [
+"MOB (context): Concerns the effort of moving a wheelchair or of walking with difficulty over a slope or a soft floor"
+]
+},
+{
+"id": 3584,
+"key": "s.lv50",
+"measure_or_provision": "ramp gradient: Slope of an accessible ramp expressed as ratio or percentage",
+"value": "1:5",
+"unit": "rise:run ratio",
+"comparator": "<=",
+"role": "condition",
+"setting": "change of level of more than 15 and up to 50 mm",
+"where": "4.5.1, Table 4, PDF p. 43",
+"quote": "Changes in vertical rise (mm) Gradient not steeper than 0 to 15 1:2 More than 15 to 50 1:5 More than 50 to 175 1:10 Exceeding 175 1:12",
+"groups": [
+"MOB (context): Concerns the effort of moving a wheelchair or of walking with difficulty over a slope or a soft floor"
+]
+},
+{
+"id": 3585,
+"key": "s.lv175",
+"measure_or_provision": "ramp gradient: Slope of an accessible ramp expressed as ratio or percentage",
+"value": "1:10",
+"unit": "rise:run ratio",
+"comparator": "<=",
+"role": "condition",
+"setting": "change of level of more than 50 and up to 175 mm",
+"where": "4.5.1, Table 4, PDF p. 43",
+"quote": "Changes in vertical rise (mm) Gradient not steeper than 0 to 15 1:2 More than 15 to 50 1:5 More than 50 to 175 1:10 Exceeding 175 1:12",
+"groups": [
+"MOB (context): Concerns the effort of moving a wheelchair or of walking with difficulty over a slope or a soft floor"
+]
+},
+{
+"id": 3586,
+"key": "s.rband.1",
+"measure_or_provision": "width of a contrasting band on the floor: Width, in the direction of travel, of a band or line that differs in colour from the floor and marks an edge, a ramp or a zone of danger.",
+"value": "300",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "ramp with a rise of 15 mm or more and steeper than 1:25; the band is one of two ways",
+"where": "4.5.2, PDF p. 44",
+"quote": "the ramp must be in permanent contrasting colour against the landings; or (b) a band of at least 300 mm depth in permanent contrasting colour that contrasts against the surrounding flooring material must be provided at the top and bottom levels of the slope across the width of the slope or ramp, as shown in Figure 29.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3587,
+"key": "s.rband.2",
+"measure_or_provision": "contrast of a surface or edge with the floor beside it: A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "permanent contrasting colour against the landings",
+"role": "claim",
+"setting": "ramp with a rise of 15 mm or more and steeper than 1:25; the band is one of two ways",
+"where": "4.5.2, PDF p. 44",
+"quote": "the ramp must be in permanent contrasting colour against the landings; or (b) a band of at least 300 mm depth in permanent contrasting colour that contrasts against the surrounding flooring material must be provided at the top and bottom levels of the slope across the width of the slope or ramp, as shown in Figure 29.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3588,
+"key": "s.krise",
+"measure_or_provision": "rise: The vertical height a single ramp flight gains between successive landings, as a code's table or clause limits it.",
+"value": "175",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "kerb ramp",
+"where": "4.5.3.1, PDF p. 44",
+"quote": "Where the change in vertical rise is 175 mm or less, kerb ramps can be used to mitigate the level difference along an accessible route.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3589,
+"key": "s.krplace",
+"measure_or_provision": "footway free of obstacles: A pavement beside a street on which one can walk without going round things or crowds.",
+"value": "be free from any obstructions, such as signposts, bollards and the like",
+"role": "claim",
+"setting": "kerb ramp",
+"where": "4.5.3.2, PDF p. 44",
+"quote": "not project onto a vehicular access way; (b) be located or protected to prevent obstruction by parked vehicles; (c) be free from any obstructions, such as signposts, bollards and the like;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3590,
+"key": "s.krw",
+"measure_or_provision": "dropped kerb width: Width of the part of a kerb that is lowered so that a wheelchair can roll over it.",
+"value": "900",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "kerb ramp",
+"where": "4.5.3.2(d), PDF p. 44",
+"quote": "have a clear width of at least 900 mm;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3591,
+"key": "s.krg",
+"measure_or_provision": "ramp gradient: Slope of an accessible ramp expressed as ratio or percentage",
+"value": "1:10",
+"unit": "rise:run ratio",
+"comparator": "<=",
+"role": "claim",
+"setting": "kerb ramp and its flared sides, for a rise of up to 175 mm",
+"where": "4.5.3.2(e), PDF p. 44",
+"quote": "have a gradient not steeper than 1:10, including the flared sides;",
+"groups": [
+"MOB (context): Concerns the effort of moving a wheelchair or of walking with difficulty over a slope or a soft floor"
+]
+},
+{
+"id": 3592,
+"key": "s.krt.1",
+"measure_or_provision": "depth of a tactile strip at a crossing or lift: Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift or where guide strips meet.",
+"value": "600",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "kerb ramp at a pedestrian crossing",
+"where": "4.5.3.3, PDF p. 44",
+"quote": "Kerb ramps located along pedestrian crossings must be fitted with warning TGSI that: (a) spans the full width of the kerb ramp with a depth of 600 mm, starting 300 mm from the ramp’s lower edge; and (b) provides colour contrast with surrounding surfaces.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3593,
+"key": "s.krt.2",
+"measure_or_provision": "distance of a tactile field from a door, lift or machine: Distance between a door, lift button, toilet room, ticket machine or like place and the tactile field laid on the floor before it.",
+"value": "300",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "kerb ramp at a pedestrian crossing; from the lower edge of the kerb ramp",
+"where": "4.5.3.3, PDF p. 44",
+"quote": "Kerb ramps located along pedestrian crossings must be fitted with warning TGSI that: (a) spans the full width of the kerb ramp with a depth of 600 mm, starting 300 mm from the ramp’s lower edge; and (b) provides colour contrast with surrounding surfaces.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3594,
+"key": "s.krt.3",
+"measure_or_provision": "contrast of a surface or edge with the floor beside it: A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "provides colour contrast with surrounding surfaces",
+"role": "claim",
+"setting": "kerb ramp at a pedestrian crossing",
+"where": "4.5.3.3, PDF p. 44",
+"quote": "Kerb ramps located along pedestrian crossings must be fitted with warning TGSI that: (a) spans the full width of the kerb ramp with a depth of 600 mm, starting 300 mm from the ramp’s lower edge; and (b) provides colour contrast with surrounding surfaces.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3595,
+"key": "s.rdrain",
+"measure_or_provision": "ramp: An inclined walking or wheeling surface, built as a discrete element, that bridges a level difference on a route. Excludes the running slope of paths, walkways and trails.",
+"value": "must be properly drained to prevent water accumulation",
+"role": "claim",
+"setting": "ramp",
+"where": "4.6.1.1, PDF p. 46",
+"quote": "The top, bottom and landing of a ramp must be properly drained to prevent water accumulation.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3596,
+"key": "s.rcons",
+"measure_or_provision": "ramp: An inclined walking or wheeling surface, built as a discrete element, that bridges a level difference on a route. Excludes the running slope of paths, walkways and trails.",
+"value": "be consistent between landings",
+"role": "claim",
+"setting": "ramp, its gradient",
+"where": "4.6.2.1(b), PDF p. 46",
+"quote": "be consistent between landings.",
+"groups": [
+"MOB (context): Concerns the effort of moving a wheelchair or of walking with difficulty over a slope or a soft floor"
+]
+},
+{
+"id": 3597,
+"key": "s.rnarrow",
+"measure_or_provision": "corridor width: Clear width of accessible circulation route",
+"value": "1200",
+"unit": "mm",
+"comparator": ">=",
+"role": "condition",
+"setting": "ramp with a stepped way beside it, rising no more than 1200 mm in all",
+"where": "4.6.3.1, Note, PDF p. 46",
+"quote": "The clear width of the ramp may be reduced to 1200 mm if an alternative stepped approach is provided adjacent to the ramp and the total rise does not exceed 1200 mm as shown in Figure 31.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3598,
+"key": "s.rsurf",
+"measure_or_provision": "slip-resistant surface: A floor or paving that does not become slippery, wet or dry.",
+"value": "stable, firm and slip-resistant",
+"role": "claim",
+"setting": "ramps and their landings",
+"where": "4.6.4.1, PDF p. 46",
+"quote": "Ramps and landing surfaces must be stable, firm and slip-resistant.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3599,
+"key": "s.rland",
+"measure_or_provision": "intermediate landing: A level platform between successive ramp runs, sized to allow rest, turning or retreat.",
+"value": "a level landing at the top and bottom of each run and also where the run changes direction",
+"role": "claim",
+"setting": "ramp",
+"where": "4.6.5.1, PDF p. 46",
+"quote": "Ramps must have a level landing at the top and bottom of each run and also where the run changes direction, as shown in Figure 32.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3600,
+"key": "s.rlandl",
+"measure_or_provision": "landing length: Usable length of a level landing, measured in the direction of travel.",
+"value": "1500",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "landing of a ramp",
+"where": "4.6.5.2(a), PDF p. 47",
+"quote": "have a level platform with clear space of minimum 1500 mm depth and the width of the ramp;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3601,
+"key": "s.rsign",
+"measure_or_provision": "braille on signs and controls: Braille beside or under the printed characters of a sign or button.",
+"value": "tactile and Braille signs",
+"role": "claim",
+"setting": "ramp between storeys; not in homes, schools below college, factories and workers’ dormitories",
+"where": "4.6.5.3, PDF p. 48",
+"quote": "For ramps connecting different storeys, tactile and Braille signs complying with clause 8.5 must be installed on adjacent walls or handrail extensions to indicate the floor levels.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3602,
+"key": "s.rrail.1",
+"measure_or_provision": "handrail height: Vertical height of the top of a handrail above the stair nosing or walking surface.",
+"value": "800 to 900",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "ramp that rises more than 175 mm and is steeper than 1:25",
+"where": "4.6.6.1, PDF p. 48",
+"quote": "A ramp run with rise greater than 175 mm must have handrails that are: (a) on both sides; (b) in accordance with clause 9.3; (c) placed at a height of between 800 mm and 900 mm above the floor level; and (d) continuous along the entire length of the ramp.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3603,
+"key": "s.rrail.2",
+"measure_or_provision": "handrail: A rail along a stair, ramp or route, held for support and guidance.",
+"value": "continuous along the entire length of the ramp",
+"role": "claim",
+"setting": "ramp that rises more than 175 mm and is steeper than 1:25",
+"where": "4.6.6.1, PDF p. 48",
+"quote": "A ramp run with rise greater than 175 mm must have handrails that are: (a) on both sides; (b) in accordance with clause 9.3; (c) placed at a height of between 800 mm and 900 mm above the floor level; and (d) continuous along the entire length of the ramp.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3604,
+"key": "s.rrext.1",
+"measure_or_provision": "handrail extension: Horizontal length by which a handrail runs on beyond the first and last step or the ends of a ramp.",
+"value": "300",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "handrail of a ramp steeper than 1:25",
+"where": "4.6.6.2, PDF p. 48",
+"quote": "extend horizontally in the direction of the run for a distance of 300 mm or more beyond the top and bottom of the ramp; (b) not project into another path of travel; and (c) return to the wall, floor or post.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3605,
+"key": "s.rrext.2",
+"measure_or_provision": "handrail: A rail along a stair, ramp or route, held for support and guidance.",
+"value": "return to the wall, floor or post",
+"role": "claim",
+"setting": "handrail of a ramp steeper than 1:25",
+"where": "4.6.6.2, PDF p. 48",
+"quote": "extend horizontally in the direction of the run for a distance of 300 mm or more beyond the top and bottom of the ramp; (b) not project into another path of travel; and (c) return to the wall, floor or post.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3606,
+"key": "s.redge.1",
+"measure_or_provision": "edge protection height: Height of the kerb, rail or barrier along the open side of a ramp or landing that stops a wheel running off.",
+"value": "75",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "open side of a ramp or landing, one of three ways; kerb",
+"where": "4.6.7.1, PDF p. 48",
+"quote": "a kerb with a minimum height of 75 mm; (b) a raised barrier with its lower edge at 75 mm or less from the ramp or landing surface; or (c) a rail with the bottom edge at 75 mm or less from the ramp or landing surface.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3607,
+"key": "s.redge.2",
+"measure_or_provision": "opening in a guard: Clear width of the openings between the bars of a guard.",
+"value": "75",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "open side of a ramp or landing, one of three ways; from the ramp to the lower edge of a raised barrier",
+"where": "4.6.7.1, PDF p. 48",
+"quote": "a kerb with a minimum height of 75 mm; (b) a raised barrier with its lower edge at 75 mm or less from the ramp or landing surface; or (c) a rail with the bottom edge at 75 mm or less from the ramp or landing surface.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3608,
+"key": "s.redge.3",
+"measure_or_provision": "opening in a guard: Clear width of the openings between the bars of a guard.",
+"value": "75",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "open side of a ramp or landing, one of three ways; from the ramp to the lower edge of a rail",
+"where": "4.6.7.1, PDF p. 48",
+"quote": "a kerb with a minimum height of 75 mm; (b) a raised barrier with its lower edge at 75 mm or less from the ramp or landing surface; or (c) a rail with the bottom edge at 75 mm or less from the ramp or landing surface.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3609,
+"key": "s.rcurve",
+"measure_or_provision": "ramp gradient: Slope of an accessible ramp expressed as ratio or percentage",
+"value": "1:16",
+"unit": "rise:run ratio",
+"comparator": "<=",
+"role": "claim",
+"setting": "curved ramp",
+"where": "4.6.8.1(b), PDF p. 48",
+"quote": "have gradient equal to 1:16 or gentler;",
+"groups": [
+"MOB (context): Concerns the effort of moving a wheelchair or of walking with difficulty over a slope or a soft floor"
+]
+},
+{
+"id": 3610,
+"key": "s.snose",
+"measure_or_provision": "stair nosing undercut: Horizontal depth by which a stair tread overhangs, or a sloping riser runs back beneath, the edge of the step above.",
+"value": "25",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "stairs, slope of the riser backwards",
+"where": "4.7.2.1, PDF p. 50",
+"quote": "Stair nosing must not project beyond the face of the riser and the riser must be vertical or have a splay backwards up to a maximum of 25 mm.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3611,
+"key": "s.sstrip.1",
+"measure_or_provision": "step marking width: Width of the contrasting strip that marks the edge of a step, on the tread or on the riser.",
+"value": "50 to 75",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "stairs",
+"where": "4.7.2.2, PDF p. 50",
+"quote": "All steps must be fitted with slip-resistant nosing strips between 50 mm and 75 mm in width.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3612,
+"key": "s.sstrip.2",
+"measure_or_provision": "slip-resistant surface: A floor or paving that does not become slippery, wet or dry.",
+"value": "slip-resistant nosing strips",
+"role": "claim",
+"setting": "stairs",
+"where": "4.7.2.2, PDF p. 50",
+"quote": "All steps must be fitted with slip-resistant nosing strips between 50 mm and 75 mm in width.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3613,
+"key": "s.sncol",
+"measure_or_provision": "visual contrast on tread nosings: The edge of each step stands out from the tread by its lightness or colour.",
+"value": "a colour that contrasts with the steps",
+"role": "claim",
+"setting": "stairs",
+"where": "4.7.2.3, PDF p. 50",
+"quote": "Nosing strips must be of a colour that contrasts with the steps to make the drop edge of each step clearly visible.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3614,
+"key": "s.swall",
+"measure_or_provision": "contrast of a surface or edge with the floor beside it: A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "The treads and walls of the staircase must have contrasting colours",
+"role": "claim",
+"setting": "stairs, treads against walls",
+"where": "4.7.2.4, PDF p. 50",
+"quote": "The treads and walls of the staircase must have contrasting colours to alert persons with visual impairments to the presence of steps.",
+"groups": [
+"BLIND (named_in_text): persons with visual impairments"
+]
+},
+{
+"id": 3615,
+"key": "s.srail",
+"measure_or_provision": "handrail height: Vertical height of the top of a handrail above the stair nosing or walking surface.",
+"value": "800 to 1000",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "handrail of a stair, from the pitch line",
+"where": "4.7.3.1(b), PDF p. 50",
+"quote": "be positioned between 800 mm and 1000 mm measured from the pitch line vertically to the top of the handrails;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3616,
+"key": "s.sralc",
+"measure_or_provision": "handrail: A rail along a stair, ramp or route, held for support and guidance.",
+"value": "continuous throughout the entire length of stairs and enclosed intermediate landings",
+"role": "claim",
+"setting": "handrail of a stair",
+"where": "4.7.3.1(c), PDF p. 50",
+"quote": "be continuous throughout the entire length of stairs and enclosed intermediate landings where they do not lead to another path of travel;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3617,
+"key": "s.srext",
+"measure_or_provision": "handrail extension: Horizontal length by which a handrail runs on beyond the first and last step or the ends of a ramp.",
+"value": "300",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "handrail of a stair",
+"where": "4.7.3.1(d), PDF p. 50",
+"quote": "extend not less than 300 mm in the direction of the flight of stairs beyond the top and bottom steps;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3621,
+"key": "s.ssign",
+"measure_or_provision": "braille on signs and controls: Braille beside or under the printed characters of a sign or button.",
+"value": "tactile and Braille signs in accordance with clause 8.5",
+"role": "claim",
+"setting": "stairs between storeys; not in homes, schools below college, factories and workers’ dormitories",
+"where": "4.7.1.1(d), PDF p. 50",
+"quote": "where staircases connect one storey to another, tactile and Braille signs in accordance with clause 8.5 must be installed on adjacent walls or handrail extensions to indicate the floor level as shown in Figure 35.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3618,
+"key": "s.stgsi.1",
+"measure_or_provision": "depth of the tactile field at a stair: Depth, in the direction of travel, of the field that can be felt underfoot or by cane before the first and after the last step.",
+"value": "600",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "stairs",
+"where": "4.7.4.1(b), PDF p. 51",
+"quote": "extend the full width of the stairs for a depth of 600 mm commencing 300 mm back from the stairs;",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3619,
+"key": "s.stgsi.2",
+"measure_or_provision": "setback of a tactile field from the step edge: Distance between the edge of the first step down and the near edge of the field that warns of it.",
+"value": "300",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "stairs",
+"where": "4.7.4.1(b), PDF p. 51",
+"quote": "extend the full width of the stairs for a depth of 600 mm commencing 300 mm back from the stairs;",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3620,
+"key": "s.stgsc",
+"measure_or_provision": "contrast of a surface or edge with the floor beside it: A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "contrasting in colour with the surrounding flooring material",
+"role": "claim",
+"setting": "paving that warns at the head, foot and landings of stairs",
+"where": "4.7.4.1(c), PDF p. 52",
+"quote": "be contrasting in colour with the surrounding flooring material.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3622,
+"key": "s.lbell",
+"measure_or_provision": "alarm in a lift: The device in a lift car with which a person who is stuck calls for help.",
+"value": "connected to a blinking light in the lift car",
+"role": "claim",
+"setting": "lift",
+"where": "4.8.1.3, PDF p. 53",
+"quote": "The emergency bell in the lift must be connected to a blinking light in the lift car to signal to persons who are deaf or hard-of-hearing that the emergency bell has been activated.",
+"groups": [
+"DEAF (named_in_text): persons who are deaf or hard-of-hearing"
+]
+},
+{
+"id": 3623,
+"key": "s.larr",
+"measure_or_provision": "audible and visible signal of a lift's arrival: A light and a sound at a lift door that tell that it opens and which way the lift will go.",
+"value": "both visible, and audible signals or voice announcements",
+"role": "claim",
+"setting": "waiting place at a lift",
+"where": "4.8.1.4, PDF p. 53",
+"quote": "Lift lobby must have both visible, and audible signals or voice announcements to alert waiting passengers of the lift car’s arrival and guide them to the correct lift car.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 3624,
+"key": "s.lpos",
+"measure_or_provision": "spoken floor announcement in a lift: A voice in a lift that says which floor it has reached.",
+"value": "voice announcements of the floor level reached before the lift doors open",
+"role": "claim",
+"setting": "lift",
+"where": "4.8.1.5, PDF p. 53",
+"quote": "Lift car must have visible signals indicating its position and voice announcements of the floor level reached before the lift doors open.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that is to reach them clearly"
+]
+},
+{
+"id": 3625,
+"key": "s.lclos",
+"measure_or_provision": "closing of lift car doors: A sound that tells that the doors of a lift are about to close.",
+"value": "An audible signal must be provided to signal the closing of lift car doors",
+"role": "claim",
+"setting": "lift",
+"where": "4.8.1.6, PDF p. 53",
+"quote": "An audible signal must be provided to signal the closing of lift car doors.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3626,
+"key": "s.lbut.1",
+"measure_or_provision": "braille on signs and controls: Braille beside or under the printed characters of a sign or button.",
+"value": "provide tactile and Braille markings",
+"role": "claim",
+"setting": "buttons at and in a lift",
+"where": "4.8.2.2, PDF p. 53",
+"quote": "have an audible signal for each call registered; (b) have a colour that contrasts with the background of either the lift control panel or wall finish; and (c) provide tactile and Braille markings in accordance with clauses 4.8.2.4 and 4.8.2.5.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3627,
+"key": "s.lbut.2",
+"measure_or_provision": "audible signal for each call: A sound that tells that the press of a lift button has been taken.",
+"value": "an audible signal for each call registered",
+"role": "claim",
+"setting": "buttons at and in a lift",
+"where": "4.8.2.2, PDF p. 53",
+"quote": "have an audible signal for each call registered; (b) have a colour that contrasts with the background of either the lift control panel or wall finish; and (c) provide tactile and Braille markings in accordance with clauses 4.8.2.4 and 4.8.2.5.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3628,
+"key": "s.lbut.3",
+"measure_or_provision": "contrast with their background: Letters or symbols of a sign, key or screen are light on dark or dark on light.",
+"value": "a colour that contrasts with the background",
+"role": "claim",
+"setting": "buttons at and in a lift",
+"where": "4.8.2.2, PDF p. 53",
+"quote": "have an audible signal for each call registered; (b) have a colour that contrasts with the background of either the lift control panel or wall finish; and (c) provide tactile and Braille markings in accordance with clauses 4.8.2.4 and 4.8.2.5.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3629,
+"key": "s.lforce",
+"measure_or_provision": "operating force: Force required to operate hardware",
+"value": "2.5 to 5.0",
+"unit": "N",
+"comparator": "between",
+"role": "claim",
+"setting": "lift button that works by pressure, the force at which it answers",
+"where": "4.8.2.3(a), PDF p. 53",
+"quote": "force/pressure-activated must have a minimum activation force of 2.5 N to 5.0 N and have tactile and Braille markings provided on the buttons or to the left of the buttons, as shown in Figure 37;",
+"groups": [
+"LMB (context): Concerns people with limited use of their hands, who work a control with little force and no fine grip"
+]
+},
+{
+"id": 3630,
+"key": "s.ltouch",
+"measure_or_provision": "braille on signs and controls: Braille beside or under the printed characters of a sign or button.",
+"value": "must have tactile and Braille markings provided to the left of the buttons",
+"role": "claim",
+"setting": "lift buttons that answer to a touch or without one",
+"where": "4.8.2.3(b), PDF p. 53",
+"quote": "non-force/non-pressure-activated, such as touch-sensitive or touch-less buttons, must have tactile and Braille markings provided to the left of the buttons, as shown in Figure 37(c).",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3631,
+"key": "s.ltac.1",
+"measure_or_provision": "Character Height: Height of the uppercase letter I of raised (tactile) characters on a sign, measured from the baseline.",
+"value": "15 to 40",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "raised figures on or beside lift buttons",
+"where": "4.8.2.4, PDF p. 53",
+"quote": "have a dimension of between 15 mm and 40 mm high; (c) be raised at a minimum of 1 mm; and (d) be in high contrasting colour to the background.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3632,
+"key": "s.ltac.2",
+"measure_or_provision": "tactile character relief height: Height by which raised (tactile) characters and symbols stand above the sign surface behind them.",
+"value": "1",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "raised figures on or beside lift buttons",
+"where": "4.8.2.4, PDF p. 53",
+"quote": "have a dimension of between 15 mm and 40 mm high; (c) be raised at a minimum of 1 mm; and (d) be in high contrasting colour to the background.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3633,
+"key": "s.ltac.3",
+"measure_or_provision": "contrast with their background: Letters or symbols of a sign, key or screen are light on dark or dark on light.",
+"value": "high contrasting colour to the background",
+"role": "claim",
+"setting": "raised figures on or beside lift buttons",
+"where": "4.8.2.4, PDF p. 53",
+"quote": "have a dimension of between 15 mm and 40 mm high; (c) be raised at a minimum of 1 mm; and (d) be in high contrasting colour to the background.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3634,
+"key": "s.lorder",
+"measure_or_provision": "Lift car control buttons: The order in which the buttons for the floors stand in a lift, the same in every lift.",
+"value": "for a single horizontal row shall be from left to right",
+"role": "claim",
+"setting": "buttons for the floors in a lift",
+"where": "4.8.2.6, PDF p. 53",
+"quote": "Lift car control buttons for floor selection must be arranged in accordance with the following, as shown in Figure 38: (a) for a single horizontal row shall be from left to right;",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3635,
+"key": "s.ldest",
+"measure_or_provision": "voice that confirms a choice or a direction in a lift: A voice in a lift that says which floor has been chosen or cancelled, or on which side the door opens.",
+"value": "to activate visual and voice announcements for the selected floor and allocated lift",
+"role": "claim",
+"setting": "lift called by choosing the floor before boarding",
+"where": "4.8.2.7, PDF p. 55",
+"quote": "Where a destination control system is provided, an accessibility button marked with the Symbol of Access must be integrated into or placed next to the control device, to activate visual and voice announcements for the selected floor and allocated lift.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3636,
+"key": "s.lkey",
+"measure_or_provision": "entry keypad or remote control: A keypad with a code, or a remote control, that opens a gate or a door in place of a key.",
+"value": "have a single raised dot on the number ‘5’ key",
+"role": "claim",
+"setting": "keypad with which a floor is chosen",
+"where": "4.8.2.8, PDF p. 55",
+"quote": "have numbers on the push buttons engraved, without Braille; (d) have a single raised dot on the number ‘5’ key; and (e) have tactile “star” (main floor) and “minus” (basement/cancel) symbols.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 3637,
+"key": "s.lgrab.1",
+"measure_or_provision": "handrail height: Vertical height of the top of a handrail above the stair nosing or walking surface.",
+"value": "800 to 900",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "rail in a lift car, its top",
+"where": "4.8.3.1, PDF p. 55",
+"quote": "be placed at a height where the top of the grab bars is between 800 mm and 900 mm from the floor level; (b) be continuous on all sides of the lift car except where the lift doors are;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3638,
+"key": "s.lgrab.2",
+"measure_or_provision": "grab bar: Support rail for transfer and balance in bathrooms",
+"value": "continuous on all sides of the lift car except where the lift doors are",
+"role": "claim",
+"setting": "rail in a lift car, its top",
+"where": "4.8.3.1, PDF p. 55",
+"quote": "be placed at a height where the top of the grab bars is between 800 mm and 900 mm from the floor level; (b) be continuous on all sides of the lift car except where the lift doors are;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 3639,
+"key": "s.lone",
+"measure_or_provision": "accessible lift: Elevator meeting accessibility standards",
+"value": "at least one lift must be made accessible for wheelchair users",
+"role": "claim",
+"setting": "building with lifts",
+"where": "4.9.1.1, PDF p. 56",
+"quote": "Where passenger lifts are provided in a building, at least one lift must be made accessible for wheelchair users from the entrance level for vertical circulation.",
+"groups": [
+"MOB (named_in_text): wheelchair users"
+]
+},
+{
+"id": 3640,
+"key": "s.llob.1",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1500",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "in front of the door of a lift for wheelchair users; length and width alike, in a building whose main route may be 1500 mm wide",
+"where": "4.9.1.3, PDF p. 56",
+"quote": "The minimum clear floor space must be either at least 1500 mm by 1500 mm or 1800 mm by 1800 mm based on the building types and the required clear width as prescribed in Table 3.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3641,
+"key": "s.llob.2",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1800",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "in front of the door of a lift for wheelchair users; length and width alike, in a building whose main route is to be 1800 mm wide",
+"where": "4.9.1.3, PDF p. 56",
+"quote": "The minimum clear floor space must be either at least 1500 mm by 1500 mm or 1800 mm by 1800 mm based on the building types and the required clear width as prescribed in Table 3.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3642,
+"key": "s.lcar.1",
+"measure_or_provision": "dimensions of the lift cars: Clear width or depth of a lift car.",
+"value": "1200",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "car of a lift for wheelchair users; width",
+"where": "4.9.2.1, PDF p. 56",
+"quote": "The minimum internal lift car size must be 1200 mm wide by 1500 mm deep.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3643,
+"key": "s.lcar.2",
+"measure_or_provision": "dimensions of the lift cars: Clear width or depth of a lift car.",
+"value": "1500",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "car of a lift for wheelchair users; depth",
+"where": "4.9.2.1, PDF p. 56",
+"quote": "The minimum internal lift car size must be 1200 mm wide by 1500 mm deep.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3644,
+"key": "s.lmir.1",
+"measure_or_provision": "bottom edge of the reflecting surface: Height above the floor of the lower edge of a mirror.",
+"value": "500",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "wall of a lift car across from the door",
+"where": "4.9.2.2, PDF p. 56",
+"quote": "Safety glass mirror or mirror-like finish surfaces must be provided on the interior wall of the lift car opposite the lift door, and: (a) the bottom edge of the mirror must be at a maximum height of 500 mm from floor level; (b) the top edge of the mirror must be at least the height of the lift door; and (c) the mirror must be placed directly opposite and be at least the width of the lift door opening.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3645,
+"key": "s.lmir.2",
+"measure_or_provision": "mirror: A mirror inside a lift car.",
+"value": "must be provided on the interior wall of the lift car opposite the lift door",
+"role": "claim",
+"setting": "wall of a lift car across from the door",
+"where": "4.9.2.2, PDF p. 56",
+"quote": "Safety glass mirror or mirror-like finish surfaces must be provided on the interior wall of the lift car opposite the lift door, and: (a) the bottom edge of the mirror must be at a maximum height of 500 mm from floor level; (b) the top edge of the mirror must be at least the height of the lift door; and (c) the mirror must be placed directly opposite and be at least the width of the lift door opening.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3646,
+"key": "s.ldoor",
+"measure_or_provision": "door width: Clear opening width of accessible door",
+"value": "900",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "door of a lift for wheelchair users",
+"where": "4.9.3.1, PDF p. 56",
+"quote": "The lift car must have a clear door opening of at least 900 mm.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3647,
+"key": "s.ldwell",
+"measure_or_provision": "automatic door opening time: Time allowed by the opening of a door that a drive opens.",
+"value": "6",
+"unit": "s",
+"comparator": ">=",
+"role": "claim",
+"setting": "door of a lift for wheelchair users, before it closes; recommended, not required",
+"where": "Advisory to 4.9.3, PDF p. 56",
+"quote": "A door dwell time (lift door closing delay) of at least 6 seconds is recommended for lifts designated for wheelchair users.",
+"groups": [
+"MOB (named_in_text): wheelchair users"
+]
+},
+{
+"id": 3648,
+"key": "s.lcall.1",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "900 to 1200",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "button that calls a lift for wheelchair users",
+"where": "4.9.4.1, PDF p. 57",
+"quote": "placed at a height of between 900 mm and 1200 mm from the floor level; (b) located adjacent to a minimum clear floor space of 900 mm by 1200 mm; (c) located at least 350 mm away from a wall or obstruction;",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3649,
+"key": "s.lcall.2",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "900",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "button that calls a lift for wheelchair users; beside the button, width",
+"where": "4.9.4.1, PDF p. 57",
+"quote": "placed at a height of between 900 mm and 1200 mm from the floor level; (b) located adjacent to a minimum clear floor space of 900 mm by 1200 mm; (c) located at least 350 mm away from a wall or obstruction;",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3650,
+"key": "s.lcall.3",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1200",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "button that calls a lift for wheelchair users; beside the button, length",
+"where": "4.9.4.1, PDF p. 57",
+"quote": "placed at a height of between 900 mm and 1200 mm from the floor level; (b) located adjacent to a minimum clear floor space of 900 mm by 1200 mm; (c) located at least 350 mm away from a wall or obstruction;",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3651,
+"key": "s.lcall.4",
+"measure_or_provision": "distance of a control from an inside corner: The horizontal distance from a corner of a room to a control such as a door opener.",
+"value": "350",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "button that calls a lift for wheelchair users",
+"where": "4.9.4.1, PDF p. 57",
+"quote": "placed at a height of between 900 mm and 1200 mm from the floor level; (b) located adjacent to a minimum clear floor space of 900 mm by 1200 mm; (c) located at least 350 mm away from a wall or obstruction;",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3652,
+"key": "s.lctl.1",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "900 to 1200",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "buttons in a lift for wheelchair users",
+"where": "4.9.5.1, PDF p. 58",
+"quote": "be placed at a height of between 900 mm and 1200 mm from the floor level; and (c) be located at 350 mm or more from any internal corner of the lift car.",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3653,
+"key": "s.lctl.2",
+"measure_or_provision": "distance of a control from an inside corner: The horizontal distance from a corner of a room to a control such as a door opener.",
+"value": "350",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "buttons in a lift for wheelchair users",
+"where": "4.9.5.1, PDF p. 58",
+"quote": "be placed at a height of between 900 mm and 1200 mm from the floor level; and (c) be located at 350 mm or more from any internal corner of the lift car.",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 3654,
+"key": "s.lctla",
+"measure_or_provision": "reach height: Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "1100",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "buttons in a lift for wheelchair users; recommended, not required",
+"where": "Advisory to 4.9.5.1, PDF p. 58",
+"quote": "Lift car control buttons for wheelchair users are recommended to be placed at a height not exceeding 1100 mm from the floor level and on the right-hand wall when entering the lift.",
+"groups": [
+"MOB (named_in_text): wheelchair users"
+]
+},
+{
+"id": 3655,
+"key": "s.lpan",
+"measure_or_provision": "two control panels: A lift has one set of buttons low on the side wall and another at eye level.",
+"value": "one control panel at eye level serving persons with sensory impairment",
+"role": "claim",
+"setting": "lift with two panels of buttons",
+"where": "4.9.5.2, PDF p. 58",
+"quote": "Where there are two control panels inside the lift car, there must be one control panel serving wheelchair users in accordance with clause 4.9.5.1, and one control panel at eye level serving persons with sensory impairment.",
+"groups": [
+"MOB (named_in_text): wheelchair users",
+"BLIND (named_in_text): persons with sensory impairment"
+]
+},
+{
+"id": 3656,
+"key": "s.platf",
+"measure_or_provision": "Platform lifts: Whether a platform lift or stairlift may stand in place of a ramp or passenger lift, and where.",
+"value": "Platform lifts and wheelchair stairlifts are not equivalent alternatives",
+"role": "claim",
+"setting": "way from one storey to another",
+"where": "4.10.1.1, PDF p. 58",
+"quote": "A passenger lift is the most suitable form of access for people moving from one storey to another. Platform lifts and wheelchair stairlifts are not equivalent alternatives. Where it is impracticable to provide a ramp or passenger lift, a platform lift may be considered. Wheelchair stairlifts should only be considered for existing buildings in exceptional circumstances.",
+"groups": [
+"MOB (named_in_text): wheelchair"
+]
+},
+{
+"id": 3657,
+"key": "s.pldoor.1",
+"measure_or_provision": "door width: Clear opening width of accessible door",
+"value": "900",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "platform lift",
+"where": "4.10.2.1, PDF p. 58",
+"quote": "a platform lift, as shown in Figure 41, must have: (a) a minimum clear door opening of 900 mm; and (b) a minimum clear floor space of 1500 mm by 1500 mm.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 3658,
+"key": "s.pldoor.2",
+"measure_or_provision": "movement space: Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1500",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "platform lift; in front of the lift, length and width alike",
+"where": "4.10.2.1, PDF p. 58",
+"quote": "a platform lift, as shown in Figure 41, must have: (a) a minimum clear door opening of 900 mm; and (b) a minimum clear floor space of 1500 mm by 1500 mm.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+}
+]

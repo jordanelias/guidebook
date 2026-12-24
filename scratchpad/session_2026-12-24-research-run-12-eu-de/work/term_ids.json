@@ -1,0 +1,1917 @@
+{
+"al48": {
+"table": "term_aliases",
+"form_id": 48,
+"was": {
+"alias_type": "TRANSLATION"
+},
+"now": {
+"alias_type": "SYNONYM"
+},
+"dry_run": false
+},
+"ment.obs": {
+"observation_id": 988,
+"created": true,
+"verbatim": "scoped"
+},
+"ment.term": {
+"term_id": "TERM-462",
+"canonical_en": "main entrance",
+"adjudication_id": 1005,
+"from_surface_form": "main entrance",
+"from_ref_id": "REF-00139",
+"form_id": 3136,
+"form": "main entrance",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"ment.decl": {
+"term_id": "TERM-462",
+"canonical_en": "main entrance",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-12-eu-de",
+"dry_run": false
+},
+"diag.obs": {
+"observation_id": 989,
+"created": true,
+"verbatim": "scoped"
+},
+"diag.term": {
+"term_id": "TERM-463",
+"canonical_en": "permanent floor diagram",
+"adjudication_id": 1006,
+"from_surface_form": "permanent floor diagram",
+"from_ref_id": "REF-00139",
+"form_id": 3137,
+"form": "permanent floor diagram",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"diag.decl": {
+"term_id": "TERM-463",
+"canonical_en": "permanent floor diagram",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-12-eu-de",
+"dry_run": false
+},
+"roof.obs": {
+"observation_id": 990,
+"created": true,
+"verbatim": "scoped"
+},
+"roof.term": {
+"term_id": "TERM-464",
+"canonical_en": "roof over an outdoor way or waiting place",
+"adjudication_id": 1007,
+"from_surface_form": "wettergeschützten Bereich",
+"from_ref_id": "REF-01192",
+"form_id": 3138,
+"form": "wettergeschützten Bereich",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"roof.decl": {
+"term_id": "TERM-464",
+"canonical_en": "roof over an outdoor way or waiting place",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-12-eu-de",
+"dry_run": false
+},
+"drcon.obs": {
+"observation_id": 991,
+"created": true,
+"verbatim": "scoped"
+},
+"drcon.term": {
+"term_id": "TERM-465",
+"canonical_en": "contrast with the door frame",
+"adjudication_id": 1008,
+"from_surface_form": "contrast with the door frame or the wall",
+"from_ref_id": "REF-00139",
+"form_id": 3139,
+"form": "contrast with the door frame or the wall",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"drcon.decl": {
+"term_id": "TERM-465",
+"canonical_en": "contrast with the door frame",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-12-eu-de",
+"dry_run": false
+},
+"fcon.obs": {
+"observation_id": 992,
+"created": true,
+"verbatim": "scoped"
+},
+"fcon.term": {
+"term_id": "TERM-466",
+"canonical_en": "contrast of furniture and fittings with what is behind them",
+"adjudication_id": 1009,
+"from_surface_form": "Kontrast zu ihrem Hintergrund",
+"from_ref_id": "REF-01192",
+"form_id": 3140,
+"form": "Kontrast zu ihrem Hintergrund",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"fcon.decl": {
+"term_id": "TERM-466",
+"canonical_en": "contrast of furniture and fittings with what is behind them",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-12-eu-de",
+"dry_run": false
+},
+"rnd.obs": {
+"observation_id": 993,
+"created": true,
+"verbatim": "scoped"
+},
+"rnd.term": {
+"term_id": "TERM-467",
+"canonical_en": "rounded edges of furniture",
+"adjudication_id": 1010,
+"from_surface_form": "abgerundete Kanten",
+"from_ref_id": "REF-01192",
+"form_id": 3141,
+"form": "abgerundete Kanten",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"rnd.decl": {
+"term_id": "TERM-467",
+"canonical_en": "rounded edges of furniture",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-12-eu-de",
+"dry_run": false
+},
+"tvm.obs": {
+"observation_id": 994,
+"created": true,
+"verbatim": "scoped"
+},
+"tvm.term": {
+"term_id": "TERM-468",
+"canonical_en": "ticket machine within reach",
+"adjudication_id": 1011,
+"from_surface_form": "Fahrkartenverkaufsautomaten",
+"from_ref_id": "REF-01192",
+"form_id": 3142,
+"form": "Fahrkartenverkaufsautomaten",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"tvm.decl": {
+"term_id": "TERM-468",
+"canonical_en": "ticket machine within reach",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-12-eu-de",
+"dry_run": false
+},
+"lit.obs": {
+"observation_id": 995,
+"created": true,
+"verbatim": "scoped"
+},
+"lit.term": {
+"term_id": "TERM-469",
+"canonical_en": "lighting that brings out steps, doors and entrances",
+"adjudication_id": 1012,
+"from_surface_form": "beleuchtet",
+"from_ref_id": "REF-01192",
+"form_id": 3143,
+"form": "beleuchtet",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"lit.decl": {
+"term_id": "TERM-469",
+"canonical_en": "lighting that brings out steps, doors and entrances",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-12-eu-de",
+"dry_run": false
+},
+"xing.obs": {
+"observation_id": 996,
+"created": true,
+"verbatim": "scoped"
+},
+"xing.term": {
+"term_id": "TERM-470",
+"canonical_en": "help for blind people to cross railway tracks",
+"adjudication_id": 1013,
+"from_surface_form": "sichere Überqueren",
+"from_ref_id": "REF-01192",
+"form_id": 3144,
+"form": "sichere Überqueren",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"xing.decl": {
+"term_id": "TERM-470",
+"canonical_en": "help for blind people to cross railway tracks",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-12-eu-de",
+"dry_run": false
+},
+"hap.obs": {
+"observation_id": 997,
+"created": true,
+"verbatim": "scoped"
+},
+"hap.term": {
+"term_id": "TERM-471",
+"canonical_en": "controls that can be felt",
+"adjudication_id": 1014,
+"from_surface_form": "haptische Bedienelemente",
+"from_ref_id": "REF-01193",
+"form_id": 3145,
+"form": "haptische Bedienelemente",
+"form_language": "de",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"hap.decl": {
+"term_id": "TERM-471",
+"canonical_en": "controls that can be felt",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-12-eu-de",
+"dry_run": false
+},
+"slbar.obs": {
+"observation_id": 998,
+"created": true,
+"verbatim": "scoped"
+},
+"slbar.term": {
+"term_id": "TERM-472",
+"canonical_en": "vertical bar handle",
+"adjudication_id": 1015,
+"from_surface_form": "vertical bar handle",
+"from_ref_id": "REF-00139",
+"form_id": 3146,
+"form": "vertical bar handle",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"slbar.decl": {
+"term_id": "TERM-472",
+"canonical_en": "vertical bar handle",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-12-eu-de",
+"dry_run": false
+},
+"spray.obs": {
+"observation_id": 999,
+"created": true,
+"verbatim": "scoped"
+},
+"spray.term": {
+"term_id": "TERM-473",
+"canonical_en": "water spray head",
+"adjudication_id": 1016,
+"from_surface_form": "self-closing water spray head",
+"from_ref_id": "REF-00139",
+"form_id": 3147,
+"form": "self-closing water spray head",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"spray.decl": {
+"term_id": "TERM-473",
+"canonical_en": "water spray head",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-12-eu-de",
+"dry_run": false
+},
+"hoist.obs": {
+"observation_id": 1000,
+"created": true,
+"verbatim": "scoped"
+},
+"hoist.term": {
+"term_id": "TERM-474",
+"canonical_en": "hoist system",
+"adjudication_id": 1017,
+"from_surface_form": "hoist system",
+"from_ref_id": "REF-00139",
+"form_id": 3148,
+"form": "hoist system",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"hoist.decl": {
+"term_id": "TERM-474",
+"canonical_en": "hoist system",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-12-eu-de",
+"dry_run": false
+},
+"encl.obs": {
+"observation_id": 1001,
+"created": true,
+"verbatim": "scoped"
+},
+"encl.term": {
+"term_id": "TERM-475",
+"canonical_en": "Enclosures for bathtubs and showers",
+"adjudication_id": 1018,
+"from_surface_form": "Enclosures for bathtubs and showers",
+"from_ref_id": "REF-00139",
+"form_id": 3149,
+"form": "Enclosures for bathtubs and showers",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"encl.decl": {
+"term_id": "TERM-475",
+"canonical_en": "Enclosures for bathtubs and showers",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-12-eu-de",
+"dry_run": false
+},
+"retro.obs": {
+"observation_id": 1002,
+"created": true,
+"verbatim": "scoped"
+},
+"retro.term": {
+"term_id": "TERM-476",
+"canonical_en": "bathroom for future retrofitting",
+"adjudication_id": 1019,
+"from_surface_form": "bathroom for future retrofitting",
+"from_ref_id": "REF-00139",
+"form_id": 3150,
+"form": "bathroom for future retrofitting",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"retro.decl": {
+"term_id": "TERM-476",
+"canonical_en": "bathroom for future retrofitting",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-12-eu-de",
+"dry_run": false
+},
+"lcl.obs": {
+"observation_id": 1003,
+"created": true,
+"verbatim": "scoped"
+},
+"lcl.term": {
+"term_id": "TERM-477",
+"canonical_en": "closing of lift car doors",
+"adjudication_id": 1020,
+"from_surface_form": "closing of lift car doors",
+"from_ref_id": "REF-00139",
+"form_id": 3151,
+"form": "closing of lift car doors",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"lcl.decl": {
+"term_id": "TERM-477",
+"canonical_en": "closing of lift car doors",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-12-eu-de",
+"dry_run": false
+},
+"lbs.obs": {
+"observation_id": 1004,
+"created": true,
+"verbatim": "scoped"
+},
+"lbs.term": {
+"term_id": "TERM-478",
+"canonical_en": "audible signal for each call",
+"adjudication_id": 1021,
+"from_surface_form": "audible signal for each call registered",
+"from_ref_id": "REF-00139",
+"form_id": 3152,
+"form": "audible signal for each call registered",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"lbs.decl": {
+"term_id": "TERM-478",
+"canonical_en": "audible signal for each call",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-12-eu-de",
+"dry_run": false
+},
+"lord.obs": {
+"observation_id": 1005,
+"created": true,
+"verbatim": "scoped"
+},
+"lord.term": {
+"term_id": "TERM-479",
+"canonical_en": "Lift car control buttons",
+"adjudication_id": 1022,
+"from_surface_form": "Lift car control buttons for floor selection",
+"from_ref_id": "REF-00139",
+"form_id": 3153,
+"form": "Lift car control buttons for floor selection",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"lord.decl": {
+"term_id": "TERM-479",
+"canonical_en": "Lift car control buttons",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-12-eu-de",
+"dry_run": false
+},
+"lpn.obs": {
+"observation_id": 1006,
+"created": true,
+"verbatim": "scoped"
+},
+"lpn.term": {
+"term_id": "TERM-480",
+"canonical_en": "two control panels",
+"adjudication_id": 1023,
+"from_surface_form": "two control panels",
+"from_ref_id": "REF-00139",
+"form_id": 3154,
+"form": "two control panels",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"lpn.decl": {
+"term_id": "TERM-480",
+"canonical_en": "two control panels",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-12-eu-de",
+"dry_run": false
+},
+"plat.obs": {
+"observation_id": 1007,
+"created": true,
+"verbatim": "scoped"
+},
+"plat.term": {
+"term_id": "TERM-481",
+"canonical_en": "Platform lifts",
+"adjudication_id": 1024,
+"from_surface_form": "Platform lifts and wheelchair stairlifts",
+"from_ref_id": "REF-00139",
+"form_id": 3155,
+"form": "Platform lifts and wheelchair stairlifts",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"plat.decl": {
+"term_id": "TERM-481",
+"canonical_en": "Platform lifts",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-12-eu-de",
+"dry_run": false
+},
+"sight.obs": {
+"observation_id": 1008,
+"created": true,
+"verbatim": "scoped"
+},
+"sight.term": {
+"term_id": "TERM-482",
+"canonical_en": "sight lines",
+"adjudication_id": 1025,
+"from_surface_form": "sight lines",
+"from_ref_id": "REF-00139",
+"form_id": 3156,
+"form": "sight lines",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"sight.decl": {
+"term_id": "TERM-482",
+"canonical_en": "sight lines",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-12-eu-de",
+"dry_run": false
+},
+"band.obs": {
+"observation_id": 1009,
+"created": true,
+"verbatim": "scoped"
+},
+"band.term": {
+"term_id": "TERM-483",
+"canonical_en": "width of a contrasting band on the floor",
+"adjudication_id": 1026,
+"from_surface_form": "Warnlinie",
+"from_ref_id": "REF-01192",
+"form_id": 3157,
+"form": "Warnlinie",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"band.par": {
+"parameter_id": 130,
+"term_id": "TERM-483",
+"canonical_en": "width of a contrasting band on the floor",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 1026,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX:02014R1300-20230928",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "4.2.1.12 (7)",
+"quantity_kind_ref_id": "REF-01192",
+"quantity_kind_quote": "Die visuelle Markierung muss aus einer mindestens 10 cm breiten, mit dem Hintergrund in Kontrast stehenden rutschfesten Warnlinie bestehen.",
+"dry_run": false
+},
+"disp.obs": {
+"observation_id": 1010,
+"created": true,
+"verbatim": "scoped"
+},
+"disp.term": {
+"term_id": "TERM-484",
+"canonical_en": "time a message stays on a display",
+"adjudication_id": 1027,
+"from_surface_form": "zwei Sekunden lang sichtbar",
+"from_ref_id": "REF-01192",
+"form_id": 3158,
+"form": "zwei Sekunden lang sichtbar",
+"form_language": "de",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"hlen.obs": {
+"observation_id": 1011,
+"created": true,
+"verbatim": "scoped"
+},
+"hlen.term": {
+"term_id": "TERM-485",
+"canonical_en": "handle length",
+"adjudication_id": 1028,
+"from_surface_form": "handle length",
+"from_ref_id": "REF-00139",
+"form_id": 3159,
+"form": "handle length",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"hlen.par": {
+"parameter_id": 131,
+"term_id": "TERM-485",
+"canonical_en": "handle length",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 1028,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://file.go.gov.sg/bca-coa2025.pdf",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "4.4.9.2",
+"quantity_kind_ref_id": "REF-00139",
+"quantity_kind_quote": "be a vertical bar handle; (b) have a handle length of at least 140 mm; (c) be installed between 60 mm and 130 mm from the door jamb or doorstop when in open or closed positions.",
+"dry_run": false
+},
+"light.obs": {
+"observation_id": 1012,
+"created": true,
+"verbatim": "scoped"
+},
+"light.term": {
+"term_id": "TERM-486",
+"canonical_en": "illumination timers",
+"adjudication_id": 1029,
+"from_surface_form": "illumination timers",
+"from_ref_id": "REF-00139",
+"form_id": 3160,
+"form": "illumination timers",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"light.par": {
+"parameter_id": 132,
+"term_id": "TERM-486",
+"canonical_en": "illumination timers",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 1029,
+"outcome": "NAMES-NEW",
+"quantity_kind": "time",
+"quantity_kind_source_url": "https://file.go.gov.sg/bca-coa2025.pdf",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "5.8.7.1",
+"quantity_kind_ref_id": "REF-00139",
+"quantity_kind_quote": "switch controllers are equipped for fail-safe operation; (b) illumination timers are set for a minimum duration of 30 minutes; and (c) sensors must be appropriately located and easily activated by any occupant movement in the toilet.",
+"dry_run": false
+},
+"bench.obs": {
+"observation_id": 1013,
+"created": true,
+"verbatim": "scoped"
+},
+"bench.term": {
+"term_id": "TERM-487",
+"canonical_en": "height-adjustable bench or bed",
+"adjudication_id": 1030,
+"from_surface_form": "height-adjustable bench or bed",
+"from_ref_id": "REF-00139",
+"form_id": 3161,
+"form": "height-adjustable bench or bed",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"bench.par": {
+"parameter_id": 133,
+"term_id": "TERM-487",
+"canonical_en": "height-adjustable bench or bed",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 1030,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://file.go.gov.sg/bca-coa2025.pdf",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "5.3.2(b)",
+"quantity_kind_ref_id": "REF-00139",
+"quantity_kind_quote": "a height-adjustable bench or bed of a minimum size of 1800 mm long by 750 mm wide that is capable of supporting a safe working load of 200 kg;",
+"dry_run": false
+},
+"axis.obs": {
+"observation_id": 1014,
+"created": true,
+"verbatim": "scoped"
+},
+"axis.term": {
+"term_id": "TERM-488",
+"canonical_en": "centreline of the water closet",
+"adjudication_id": 1031,
+"from_surface_form": "centreline of the water closet",
+"from_ref_id": "REF-00139",
+"form_id": 3162,
+"form": "centreline of the water closet",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"axis.par": {
+"parameter_id": 134,
+"term_id": "TERM-488",
+"canonical_en": "centreline of the water closet",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 1031,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://file.go.gov.sg/bca-coa2025.pdf",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "5.4.1(b)",
+"quantity_kind_ref_id": "REF-00139",
+"quantity_kind_quote": "on both sides of the cubicle as shown in Figure 47; (ii) at a distance between 350 mm and 400 mm from the centreline of the water closet and be equidistant on both sides;",
+"dry_run": false
+},
+"brim.obs": {
+"observation_id": 1015,
+"created": true,
+"verbatim": "scoped"
+},
+"brim.term": {
+"term_id": "TERM-489",
+"canonical_en": "above the bathtub rim",
+"adjudication_id": 1032,
+"from_surface_form": "above the bathtub rim",
+"from_ref_id": "REF-00139",
+"form_id": 3163,
+"form": "above the bathtub rim",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"brim.par": {
+"parameter_id": 135,
+"term_id": "TERM-489",
+"canonical_en": "above the bathtub rim",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 1032,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://file.go.gov.sg/bca-coa2025.pdf",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "5.8.2.3(b)",
+"quantity_kind_ref_id": "REF-00139",
+"quantity_kind_quote": "located horizontally along the length of the bathtub and be: (i) at least 1200 mm long; and (ii) between 180 mm and 280 mm above the bathtub rim;",
+"dry_run": false
+},
+"urin.obs": {
+"observation_id": 1016,
+"created": true,
+"verbatim": "scoped"
+},
+"urin.term": {
+"term_id": "TERM-490",
+"canonical_en": "rim height",
+"adjudication_id": 1033,
+"from_surface_form": "rim height",
+"from_ref_id": "REF-00139",
+"form_id": 3164,
+"form": "rim height",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"urin.par": {
+"parameter_id": 136,
+"term_id": "TERM-490",
+"canonical_en": "rim height",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 1033,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://file.go.gov.sg/bca-coa2025.pdf",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "5.5.1(a)",
+"quantity_kind_ref_id": "REF-00139",
+"quantity_kind_quote": "be of the wall-hung type with a rim height of 500 mm or less from the floor level;",
+"dry_run": false
+},
+"ttw lichte Breite.obs": {
+"observation_id": 1017,
+"created": true,
+"verbatim": "scoped"
+},
+"ttw lichte Breite.adj": {
+"adjudication_id": 1034,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alt stufenfreier Weg.obs": {
+"observation_id": 1018,
+"created": true,
+"verbatim": "scoped"
+},
+"alt stufenfreier Weg.adj": {
+"adjudication_id": 1035,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alt stufenfreier Weg.alias": {
+"term_id": "TERM-140",
+"alias": "stufenfreier Weg",
+"language": "de",
+"route": "observation",
+"form_id": 3165,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"stt taktile Bodenindikatoren.obs": {
+"observation_id": 1019,
+"created": true,
+"verbatim": "scoped"
+},
+"stt taktile Bodenindikatoren.adj": {
+"adjudication_id": 1036,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"stt taktile Bodenindikatoren.alias": {
+"term_id": "TERM-010",
+"alias": "taktile Bodenindikatoren",
+"language": "de",
+"route": "observation",
+"form_id": 3166,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"rmp Rampen.obs": {
+"observation_id": 1020,
+"created": true,
+"verbatim": "scoped"
+},
+"rmp Rampen.adj": {
+"adjudication_id": 1037,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"rmp Rampen.alias": {
+"term_id": "TERM-089",
+"alias": "Rampen",
+"language": "de",
+"route": "observation",
+"form_id": 3167,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"hnd Handläufen.obs": {
+"observation_id": 1021,
+"created": true,
+"verbatim": "scoped"
+},
+"hnd Handläufen.adj": {
+"adjudication_id": 1038,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"hnd Handläufen.alias": {
+"term_id": "TERM-134",
+"alias": "Handläufen",
+"language": "de",
+"route": "observation",
+"form_id": 3168,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"lift Aufzüge.obs": {
+"observation_id": 1022,
+"created": true,
+"verbatim": "scoped"
+},
+"lift Aufzüge.adj": {
+"adjudication_id": 1039,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"lift Aufzüge.alias": {
+"term_id": "TERM-014",
+"alias": "Aufzüge",
+"language": "de",
+"route": "observation",
+"form_id": 3169,
+"alias_type": "BROADER",
+"jurisdiction": "EU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"nat natürlichen Elementen.obs": {
+"observation_id": 1023,
+"created": true,
+"verbatim": "scoped"
+},
+"nat natürlichen Elementen.adj": {
+"adjudication_id": 1040,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"nat natürlichen Elementen.alias": {
+"term_id": "TERM-217",
+"alias": "natürlichen Elementen",
+"language": "de",
+"route": "observation",
+"form_id": 3170,
+"alias_type": "BROADER",
+"jurisdiction": "EU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"brl Braille-Schrift.obs": {
+"observation_id": 1024,
+"created": true,
+"verbatim": "scoped"
+},
+"brl Braille-Schrift.adj": {
+"adjudication_id": 1041,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"brl Braille-Schrift.alias": {
+"term_id": "TERM-221",
+"alias": "Braille-Schrift",
+"language": "de",
+"route": "observation",
+"form_id": 3171,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"drw nutzbare lichte Breite.obs": {
+"observation_id": 1025,
+"created": true,
+"verbatim": "scoped"
+},
+"drw nutzbare lichte Breite.adj": {
+"adjudication_id": 1042,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"drw nutzbare lichte Breite.alias": {
+"term_id": "TERM-021",
+"alias": "nutzbare lichte Breite",
+"language": "de",
+"route": "observation",
+"form_id": 3172,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"slip rutschfest.obs": {
+"observation_id": 1026,
+"created": true,
+"verbatim": "scoped"
+},
+"slip rutschfest.adj": {
+"adjudication_id": 1043,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"slip rutschfest.alias": {
+"term_id": "TERM-263",
+"alias": "rutschfest",
+"language": "de",
+"route": "observation",
+"form_id": 3173,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"glas Transparente Hindernisse.obs": {
+"observation_id": 1027,
+"created": true,
+"verbatim": "scoped"
+},
+"glas Transparente Hindernisse.adj": {
+"adjudication_id": 1044,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"glas Transparente Hindernisse.alias": {
+"term_id": "TERM-253",
+"alias": "Transparente Hindernisse",
+"language": "de",
+"route": "observation",
+"form_id": 3174,
+"alias_type": "BROADER",
+"jurisdiction": "EU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"nap Wickeltische.obs": {
+"observation_id": 1028,
+"created": true,
+"verbatim": "scoped"
+},
+"nap Wickeltische.adj": {
+"adjudication_id": 1045,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"nap Wickeltische.alias": {
+"term_id": "TERM-457",
+"alias": "Wickeltische",
+"language": "de",
+"route": "observation",
+"form_id": 3175,
+"alias_type": "NARROWER",
+"jurisdiction": "EU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"cane mit einem langen Stock ertastet.obs": {
+"observation_id": 1029,
+"created": true,
+"verbatim": "scoped"
+},
+"cane mit einem langen Stock ertastet.adj": {
+"adjudication_id": 1046,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"cane mit einem langen Stock ertastet.alias": {
+"term_id": "TERM-246",
+"alias": "mit einem langen Stock ertastet",
+"language": "de",
+"route": "observation",
+"form_id": 3176,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"tick Induktionsschleife für Hörhilfen.obs": {
+"observation_id": 1030,
+"created": true,
+"verbatim": "scoped"
+},
+"tick Induktionsschleife für Hörhilfen.adj": {
+"adjudication_id": 1047,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"tick Induktionsschleife für Hörhilfen.alias": {
+"term_id": "TERM-006",
+"alias": "Induktionsschleife für Hörhilfen",
+"language": "de",
+"route": "observation",
+"form_id": 3177,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"turn Drehkreuze.obs": {
+"observation_id": 1031,
+"created": true,
+"verbatim": "scoped"
+},
+"turn Drehkreuze.adj": {
+"adjudication_id": 1048,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"turn Drehkreuze.alias": {
+"term_id": "TERM-136",
+"alias": "Drehkreuze",
+"language": "de",
+"route": "observation",
+"form_id": 3178,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"sgw Wegweiser.obs": {
+"observation_id": 1032,
+"created": true,
+"verbatim": "scoped"
+},
+"sgw Wegweiser.adj": {
+"adjudication_id": 1049,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"sgw Wegweiser.alias": {
+"term_id": "TERM-028",
+"alias": "Wegweiser",
+"language": "de",
+"route": "observation",
+"form_id": 3179,
+"alias_type": "NARROWER",
+"jurisdiction": "EU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"sgp Piktogramme.obs": {
+"observation_id": 1033,
+"created": true,
+"verbatim": "scoped"
+},
+"sgp Piktogramme.adj": {
+"adjudication_id": 1050,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"sgp Piktogramme.alias": {
+"term_id": "TERM-019",
+"alias": "Piktogramme",
+"language": "de",
+"route": "observation",
+"form_id": 3180,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"refl gering reflektierende Eigenschaften.obs": {
+"observation_id": 1034,
+"created": true,
+"verbatim": "scoped"
+},
+"refl gering reflektierende Eigenschaften.adj": {
+"adjudication_id": 1051,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"refl gering reflektierende Eigenschaften.alias": {
+"term_id": "TERM-139",
+"alias": "gering reflektierende Eigenschaften",
+"language": "de",
+"route": "observation",
+"form_id": 3181,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"dsh Zeichenhöhe.obs": {
+"observation_id": 1035,
+"created": true,
+"verbatim": "scoped"
+},
+"dsh Zeichenhöhe.adj": {
+"adjudication_id": 1052,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"dsh Zeichenhöhe.alias": {
+"term_id": "TERM-098",
+"alias": "Zeichenhöhe",
+"language": "de",
+"route": "observation",
+"form_id": 3182,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"sill Schwellen.obs": {
+"observation_id": 1036,
+"created": true,
+"verbatim": "scoped"
+},
+"sill Schwellen.adj": {
+"adjudication_id": 1053,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"sill Schwellen.alias": {
+"term_id": "TERM-107",
+"alias": "Schwellen",
+"language": "de",
+"route": "observation",
+"form_id": 3183,
+"alias_type": "BROADER",
+"jurisdiction": "EU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"sti STI-PA-Wert.obs": {
+"observation_id": 1037,
+"created": true,
+"verbatim": "scoped"
+},
+"sti STI-PA-Wert.adj": {
+"adjudication_id": 1054,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"sti STI-PA-Wert.alias": {
+"term_id": "TERM-050",
+"alias": "STI-PA-Wert",
+"language": "de",
+"route": "observation",
+"form_id": 3184,
+"alias_type": "NARROWER",
+"jurisdiction": "EU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"stw Mindestbreite.obs": {
+"observation_id": 1038,
+"created": true,
+"verbatim": "scoped"
+},
+"stw Mindestbreite.adj": {
+"adjudication_id": 1055,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"stw Mindestbreite.alias": {
+"term_id": "TERM-208",
+"alias": "Mindestbreite",
+"language": "de",
+"route": "observation",
+"form_id": 3185,
+"alias_type": "BROADER",
+"jurisdiction": "EU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"lvl Spalt.obs": {
+"observation_id": 1039,
+"created": true,
+"verbatim": "scoped"
+},
+"lvl Spalt.adj": {
+"adjudication_id": 1056,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"lvl Spalt.alias": {
+"term_id": "TERM-202",
+"alias": "Spalt",
+"language": "de",
+"route": "observation",
+"form_id": 3186,
+"alias_type": "BROADER",
+"jurisdiction": "EU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"even Unebenheiten.obs": {
+"observation_id": 1040,
+"created": true,
+"verbatim": "scoped"
+},
+"even Unebenheiten.adj": {
+"adjudication_id": 1057,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"even Unebenheiten.alias": {
+"term_id": "TERM-402",
+"alias": "Unebenheiten",
+"language": "de",
+"route": "observation",
+"form_id": 3187,
+"alias_type": "SYNONYM",
+"jurisdiction": "EU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"wc rollstuhlgerechte geschlechtsneutrale Toilettenkabine.obs": {
+"observation_id": 1041,
+"created": true,
+"verbatim": "scoped"
+},
+"wc rollstuhlgerechte geschlechtsneutrale Toilettenkabine.adj": {
+"adjudication_id": 1058,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"wc rollstuhlgerechte geschlechtsneutrale Toilettenkabine.alias": {
+"term_id": "TERM-009",
+"alias": "rollstuhlgerechte geschlechtsneutrale Toilettenkabine",
+"language": "de",
+"route": "observation",
+"form_id": 3188,
+"alias_type": "NARROWER",
+"jurisdiction": "EU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"glsp Sprechanlage.obs": {
+"observation_id": 1042,
+"created": true,
+"verbatim": "scoped"
+},
+"glsp Sprechanlage.adj": {
+"adjudication_id": 1059,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"glsp Sprechanlage.alias": {
+"term_id": "TERM-273",
+"alias": "Sprechanlage",
+"language": "de",
+"route": "observation",
+"form_id": 3189,
+"alias_type": "NARROWER",
+"jurisdiction": "EU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"plz Absperrung.obs": {
+"observation_id": 1043,
+"created": true,
+"verbatim": "scoped"
+},
+"plz Absperrung.adj": {
+"adjudication_id": 1060,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"plz Absperrung.alias": {
+"term_id": "TERM-411",
+"alias": "Absperrung",
+"language": "de",
+"route": "observation",
+"form_id": 3190,
+"alias_type": "BROADER",
+"jurisdiction": "EU",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"wch Wendekreis.obs": {
+"observation_id": 1044,
+"created": true,
+"verbatim": "scoped"
+},
+"wch Wendekreis.adj": {
+"adjudication_id": 1061,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"two Mehr-Sinne-Prinzip.obs": {
+"observation_id": 1045,
+"created": true,
+"verbatim": "scoped"
+},
+"two Mehr-Sinne-Prinzip.adj": {
+"adjudication_id": 1062,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"two Mehr-Sinne-Prinzip.alias": {
+"term_id": "TERM-128",
+"alias": "Mehr-Sinne-Prinzip",
+"language": "de",
+"route": "observation",
+"form_id": 3191,
+"alias_type": "SYNONYM",
+"jurisdiction": "INT",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"cnth hearing enhancement system.obs": {
+"observation_id": 1046,
+"created": true,
+"verbatim": "scoped"
+},
+"cnth hearing enhancement system.adj": {
+"adjudication_id": 1063,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"cnth hearing enhancement system.alias": {
+"term_id": "TERM-399",
+"alias": "hearing enhancement system",
+"language": "en",
+"route": "observation",
+"form_id": 3192,
+"alias_type": "SYNONYM",
+"jurisdiction": "SGP",
+"attestation": "instrument",
+"also_an_alias_of": [
+"TERM-006"
+],
+"seed_matches": [],
+"dry_run": false
+},
+"wcacr accessible changing room.obs": {
+"observation_id": 1047,
+"created": true,
+"verbatim": "scoped"
+},
+"wcacr accessible changing room.adj": {
+"adjudication_id": 1064,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"wcacr accessible changing room.alias": {
+"term_id": "TERM-058",
+"alias": "accessible changing room",
+"language": "en",
+"route": "observation",
+"form_id": 1390,
+"promoted": true,
+"alias_type_kept": "SYNONYM",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"xfall cross-fall gradient.obs": {
+"observation_id": 1048,
+"created": true,
+"verbatim": "scoped"
+},
+"xfall cross-fall gradient.adj": {
+"adjudication_id": 1065,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"xfall cross-fall gradient.alias": {
+"term_id": "TERM-117",
+"alias": "cross-fall gradient",
+"language": "en",
+"route": "observation",
+"form_id": 3193,
+"alias_type": "SYNONYM",
+"jurisdiction": "SGP",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"krw clear width.obs": {
+"observation_id": 1049,
+"created": true,
+"verbatim": "scoped"
+},
+"krw clear width.adj": {
+"adjudication_id": 1066,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"krw clear width.alias": {
+"term_id": "TERM-335",
+"alias": "clear width",
+"language": "en",
+"route": "observation",
+"form_id": 3194,
+"alias_type": "BROADER",
+"jurisdiction": "SGP",
+"attestation": "instrument",
+"also_an_alias_of": [
+"TERM-002"
+],
+"seed_matches": [
+{
+"term_id": "TERM-002",
+"form_id": 31
+}
+],
+"dry_run": false
+},
+"rest resting area with seats.obs": {
+"observation_id": 1050,
+"created": true,
+"verbatim": "scoped"
+},
+"rest resting area with seats.adj": {
+"adjudication_id": 1067,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"rest resting area with seats.alias": {
+"term_id": "TERM-052",
+"alias": "resting area with seats",
+"language": "en",
+"route": "observation",
+"form_id": 3195,
+"alias_type": "SYNONYM",
+"jurisdiction": "SGP",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"vis vision panels.obs": {
+"observation_id": 1051,
+"created": true,
+"verbatim": "scoped"
+},
+"vis vision panels.adj": {
+"adjudication_id": 1068,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"vis vision panels.alias": {
+"term_id": "TERM-149",
+"alias": "vision panels",
+"language": "en",
+"route": "observation",
+"form_id": 3196,
+"alias_type": "SYNONYM",
+"jurisdiction": "SGP",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"signd latch-side of the door.obs": {
+"observation_id": 1052,
+"created": true,
+"verbatim": "scoped"
+},
+"signd latch-side of the door.adj": {
+"adjudication_id": 1069,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"signd latch-side of the door.alias": {
+"term_id": "TERM-377",
+"alias": "latch-side of the door",
+"language": "en",
+"route": "observation",
+"form_id": 3197,
+"alias_type": "SYNONYM",
+"jurisdiction": "SGP",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"whook coat hooks.obs": {
+"observation_id": 1053,
+"created": true,
+"verbatim": "scoped"
+},
+"whook coat hooks.adj": {
+"adjudication_id": 1070,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"whook coat hooks.alias": {
+"term_id": "TERM-108",
+"alias": "coat hooks",
+"language": "en",
+"route": "observation",
+"form_id": 3198,
+"alias_type": "BROADER",
+"jurisdiction": "SGP",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"grflip flip-up grab bar.obs": {
+"observation_id": 1054,
+"created": true,
+"verbatim": "scoped"
+},
+"grflip flip-up grab bar.adj": {
+"adjudication_id": 1071,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"grflip flip-up grab bar.alias": {
+"term_id": "TERM-008",
+"alias": "flip-up grab bar",
+"language": "en",
+"route": "observation",
+"form_id": 3199,
+"alias_type": "NARROWER",
+"jurisdiction": "SGP",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"callb emergency assistance alarm system.obs": {
+"observation_id": 1055,
+"created": true,
+"verbatim": "scoped"
+},
+"callb emergency assistance alarm system.adj": {
+"adjudication_id": 1072,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"callb emergency assistance alarm system.alias": {
+"term_id": "TERM-417",
+"alias": "emergency assistance alarm system",
+"language": "en",
+"route": "observation",
+"form_id": 3200,
+"alias_type": "SYNONYM",
+"jurisdiction": "SGP",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"larr voice announcements.obs": {
+"observation_id": 1056,
+"created": true,
+"verbatim": "scoped"
+},
+"larr voice announcements.adj": {
+"adjudication_id": 1073,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"larr voice announcements.alias": {
+"term_id": "TERM-220",
+"alias": "voice announcements",
+"language": "en",
+"route": "observation",
+"form_id": 3201,
+"alias_type": "BROADER",
+"jurisdiction": "SGP",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"ldwell door dwell time.obs": {
+"observation_id": 1057,
+"created": true,
+"verbatim": "scoped"
+},
+"ldwell door dwell time.adj": {
+"adjudication_id": 1074,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"ldwell door dwell time.alias": {
+"term_id": "TERM-212",
+"alias": "door dwell time",
+"language": "en",
+"route": "observation",
+"form_id": 3202,
+"alias_type": "NARROWER",
+"jurisdiction": "SGP",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"aspace clear space.obs": {
+"observation_id": 1058,
+"created": true,
+"verbatim": "scoped"
+},
+"aspace clear space.adj": {
+"adjudication_id": 1075,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"aspace clear space.alias": {
+"term_id": "TERM-168",
+"alias": "clear space",
+"language": "en",
+"route": "observation",
+"form_id": 3203,
+"alias_type": "BROADER",
+"jurisdiction": "SGP",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"tempc Footpaths in the road reserve.obs": {
+"observation_id": 1059,
+"created": true,
+"verbatim": "scoped"
+},
+"tempc Footpaths in the road reserve.adj": {
+"adjudication_id": 1076,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"tempc Footpaths in the road reserve.alias": {
+"term_id": "TERM-420",
+"alias": "Footpaths in the road reserve",
+"language": "en",
+"route": "observation",
+"form_id": 3204,
+"alias_type": "BROADER",
+"jurisdiction": "SGP",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"seatc Seating spaces.obs": {
+"observation_id": 1060,
+"created": true,
+"verbatim": "scoped"
+},
+"seatc Seating spaces.adj": {
+"adjudication_id": 1077,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"seatc Seating spaces.alias": {
+"term_id": "TERM-364",
+"alias": "Seating spaces",
+"language": "en",
+"route": "observation",
+"form_id": 3205,
+"alias_type": "SYNONYM",
+"jurisdiction": "SGP",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"snose Stair nosing.obs": {
+"observation_id": 1061,
+"created": true,
+"verbatim": "scoped"
+},
+"snose Stair nosing.adj": {
+"adjudication_id": 1078,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"snose Stair nosing.alias": {
+"term_id": "TERM-116",
+"alias": "Stair nosing",
+"language": "en",
+"route": "observation",
+"form_id": 3206,
+"alias_type": "BROADER",
+"jurisdiction": "SGP",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"sstrip nosing strips.obs": {
+"observation_id": 1062,
+"created": true,
+"verbatim": "scoped"
+},
+"sstrip nosing strips.adj": {
+"adjudication_id": 1079,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"sstrip nosing strips.alias": {
+"term_id": "TERM-175",
+"alias": "nosing strips",
+"language": "en",
+"route": "observation",
+"form_id": 3207,
+"alias_type": "BROADER",
+"jurisdiction": "SGP",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"krt Kerb ramps.obs": {
+"observation_id": 1063,
+"created": true,
+"verbatim": "scoped"
+},
+"krt Kerb ramps.adj": {
+"adjudication_id": 1080,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"krt Kerb ramps.alias": {
+"term_id": "TERM-335",
+"alias": "Kerb ramps",
+"language": "en",
+"route": "observation",
+"form_id": 3208,
+"alias_type": "BROADER",
+"jurisdiction": "SGP",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"psize passing space.obs": {
+"observation_id": 1064,
+"created": true,
+"verbatim": "scoped"
+},
+"psize passing space.adj": {
+"adjudication_id": 1081,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"psize passing space.alias": {
+"term_id": "TERM-188",
+"alias": "passing space",
+"language": "en",
+"route": "observation",
+"form_id": 3209,
+"alias_type": "BROADER",
+"jurisdiction": "SGP",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"disp.decl": {
+"term_id": "TERM-484",
+"canonical_en": "time a message stays on a display",
+"declined": true,
+"reason": "A quantity, but the only source writes its value in words (zwei Sekunden), and add-parameter takes a warrant with a numeral only. To be made a parameter when a source gives the figure in numerals.",
+"created_by_session": "session_2026-12-24-research-run-12-eu-de",
+"dry_run": false
+}
+}

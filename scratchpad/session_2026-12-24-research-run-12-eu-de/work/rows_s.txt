@@ -1,0 +1,289 @@
+# REF-00139, Singapore. tag § clause § quote 'start|end' § setting § groups § targets § options (rec, role=, harm..)
+fsp § 1.3.3.1 § The required floor space to accommodate a single, stationary|1200 mm. § floor space of one wheelchair that stands still, with its user § W § 48>=750 mm@width; 48>=1200 mm@length
+mstr § 1.3.4.3 § The minimum clear floor space to accommodate a single manoeuvring wheelchair and occupant travelling|3(b). § wheelchair moving straight ahead § W § 48>=900 mm@width; 48>=1200 mm@length
+mside § 1.3.4.4 § The minimum clear floor space to accommodate a single wheelchair and occupant manoeuvring into a side|3(c). § wheelchair coming alongside a seat to transfer § TR § 48>=900 mm@width; 48>=1500 mm@length
+mconf § 1.3.4.5 § The minimum clear floor space to accommodate a single wheelchair and occupant manoeuvring into a confined|3(d). § wheelchair entering a confined space and working a control there § W § 48>=1200 mm@width; 48>=1500 mm@length
+passw § Figure 4 § (a) Wheelchair and a person facing|1500 800 § comfortable width of an accessible route § W § 4=1200 mm@wheelchair and a person who stands sideways (drawing a); 4=1500 mm@wheelchair and a person passing (drawing b); 4=1800 mm@two wheelchairs passing (drawing c) § fig
+passb § Figure 4 § (a) Wheelchair and a person facing|1500 800 § comfortable width of an accessible route § B § 4=1200 mm@person using a white cane (drawing d); 4=1200 mm@person with visual impairment and a sighted guide (drawing e); 4=1100 mm@person with visual impairment and a guide dog (drawing f) § fig
+passp § Figure 4 § (a) Wheelchair and a person facing|1500 800 § comfortable width of an accessible route § P § 4=1200 mm@person using crutches (drawing g); 4=800 mm@person using a walking aid (drawing h) § fig
+rchs § 1.3.5.1 § The range of side reaches|450 mm from the floor level. § reach to the side of a person in a wheelchair; the design basis of the code § R § 25<>450 to 1200 mm
+rchc § Figure 5 § 750 – 1100 Comfortable range § reach to the side of a person in a wheelchair, the part of it that is comfortable § R § 25<>750 to 1100 mm
+rchf § 1.3.5.3 § The forward reach for a person|wheelchair seat. § reach to the front of a person in a wheelchair, measured from the front of the seat § R § 26<=400 mm
+rchk § 1.3.5.4 § The maximum reach for a person in a wheelchair in an area|obstruction. § reach of a person in a wheelchair near an inside corner or obstruction § R § 89>=350 mm
+tempw § 2.4.4 § an alternative accessible footpath with|direct users. § footpath that takes the place of one closed by building works § W § 4>=1200 mm; T420:signage to direct users
+tempc § 2.4.3 § Footpaths in the road reserve abutting|construction work. § footpath beside a building site § W B § T420:kept barrier-free, unobstructed, and free of construction activities and equipment
+tempalt § 2.3.1 § During periods of pandemic|this alternative. § approach, entrance or route closed for a time in a pandemic or crisis § W P § T420:an alternative in accordance with the provisions of this Code must be provided
+ment § 3.1.1 § The main entrance of the building must be accessible. § main entrance of a building § W P § V:ment:The main entrance of the building must be accessible
+diag § 3.1.6 § A permanent floor diagram of|residential buildings. § every storey of a building that is not residential, and the shared rooms of a residential one § W P B § V:diag:permanent floor diagram of durable material indicating the accessible routes and facilities
+alshel § 3.2.1 § Where passenger alighting and boarding points are provided|movement of a wheelchair user. § place where people get in and out of cars, taxi shelters included § W P § V:roof:sheltered; T052:provided with seats that do not impede the movement of a wheelchair user
+alseat § Advisory to 3.2.1(c) § Seating areas should include designated spaces|whilst resting. § seats at a place where people get in and out of cars § P § T052:feature armrests and backrests to provide support for people whilst resting § rec
+altgsi § 3.2.3 § warning TGSI in accordance with clause 9.7 must be provided as shown in Figure 11|surrounding floor material. § place where people get in and out of cars, level with the road § B § 121=600 mm; 125=300 mm; T450:contrasting in colour with the surrounding floor material
+alaisle § 3.2.4(a) § provide an access aisle of at least|pull-up space; § strip beside a car at a place to get in and out, where there is a difference in level § PK § 97>=1200 mm@width; 97>=4500 mm@length
+alband § 3.2.4(b) § have a permanent contrasting colour band at the kerb; § kerb at a place where people get in and out of cars § B § T450:permanent contrasting colour band at the kerb
+alramp § 3.2.4(c) § have at least: (i) one kerb ramp|taxi shelter. § place where people get in and out of cars, where there is a difference in level § W § T140:one kerb ramp in accordance with clause 4.5.3
+pkbasis § 3.3.1.1 § Where vehicle parks are provided, the number|parking requirements. § car park § PK § T027:the number of accessible vehicle parking lots must be in accordance with Table 2
+pksurf § 3.3.2.1(a) § have a firm, level surface without aeration slabs; § parking bay for disabled people § PK § T194:firm, level surface without aeration slabs
+pksize § 3.3.2.1(b) § have the minimum dimensions of: (i) 4800|as shown in Figure 14. § parking bay for disabled people § PK § 96>=4800 mm@angled parking, length; 96>=3600 mm@angled parking, width; 96>=5400 mm@parallel parking, length; 96>=3600 mm@parallel parking, width; 96>=7200 mm@parallel parking where a car cannot reverse in or the ends are blocked, length
+pkmark § 3.3.2.1(c) § comprises a white stylised figure with|background; § symbol painted in the middle of a parking bay for disabled people § PK § 22<>1000 to 1500 mm
+pksign § 3.3.2.1(d) § be installed at a height of at least 1500|the sign; § upright sign beside a parking bay for disabled people, height of its centre § PK § 64>=1500 mm
+pkloc § 3.3.3.1 § Accessible vehicle parking lots that serve|lift lobby. § car park of a building § PK § T027:located close to an accessible entrance and/or lift lobby
+pkwalk § 3.3.3.2 § accessible vehicle parking lots must be linked|the driveway. § car park that serves no one building § PK B § T332:linked to an accessible walkway which must not be part of the driveway
+pkcross § 3.3.3.3 § the accessible path from the accessible vehicle|pedestrian crossing. § way from the parking bay to the entrance § PK B § T332:should not cross vehicular paths
+pkguide § 3.3.4.3 § Within the vehicle park, directional signs|parking lots. § car park § PK § T028:directional signs in accordance with clause 8.3 must be displayed at points where there is a change of direction
+flslip § 4.1.1(a) § be stable, firm, level and slip-resistant; § floors along accessible routes § P W § T263:stable, firm, level and slip-resistant
+fldrop § 4.1.1(b) § not have any drop or unexpected variations in levels; § floors along accessible routes § P W B § T194:not have any drop or unexpected variations in levels
+flwall § 4.1.1(c) § contrast with the walls in tone and colour|floor and wall; § floor against wall along accessible routes § B § T450:contrast with the walls in tone and colour
+carpet § 4.1.2 § Where carpets or carpet tiles are used|accordance with Table 4. § carpets along accessible routes § W P § T137:be securely fixed, have a firm cushion, pad or backing
+grflush § 4.1.3(a) § be set flush with the surrounding surface; § gratings on accessible routes § W P § T138:set flush with the surrounding surface
+grgap § 4.1.3(b) § have spaces/gaps/openings not greater than 12 mm wide; § gratings on accessible routes § W P § 39<=12 mm
+grdir § 4.1.3(c) § be placed so that the long dimension|direction of travel. § gratings on accessible routes § W P § T138:the long dimension is perpendicular to the dominant direction of travel
+xfall § 4.1.4 § Any cross-fall gradient provided|1:40. § floor surfaces that drain water § WE § 34<=1:40 rise:run ratio
+flgloss § Advisory to 4.1.1 § Highly polished or reflective surfaces|visual discomfort. § floors along accessible routes § B § T139:Highly polished or reflective surfaces should be avoided § rec
+flpile § Advisory to 4.1.1 § High-pile carpets should be avoided|manoeuvre. § floors along accessible routes § WE § T137:High-pile carpets should be avoided § rec
+psize § 4.2.1.2(a) § the passing space must have a minimum|1800 mm; § passing space on a route narrower than 1800 mm § W § 48>=1800 mm@length and width alike
+pint § 4.2.1.2(b) § additional passing spaces must be provided|25 m. § route narrower than 1800 mm § W § 65<=25 m
+dead § 4.2.1.3 § Where there is a dead-end corridor|opposite direction. § end of a corridor with no way out, where a wheelchair user turns back § W § 48>=2000 mm@in the direction of travel; 48>=1500 mm@width
+gate § 4.2.2.1 § at least one accessible gate or gantry|Figure 17. § gate beside turnstiles § W § 4>=900 mm; T136:at least one accessible gate or gantry
+till § 4.2.2.2 § Where checkout lanes are provided|Figure 17. § checkout lane of a shop § W § 4>=900 mm
+clearw § 4.2.3.1 § The minimum required clear width of an accessible route|freestanding objects. § accessible route § W B § T237:free of any obstacles or protrusions
+protr § 4.2.3.2 § Protruding objects with their leading edges at any height|Figure 18. § object on a wall beside an accessible route, its leading edge higher than 580 mm above the floor § B § 77<=100 mm
+prlow § 4.2.3.3 § Protruding objects with their leading edges up to|Figure 18. § object that stands out more than 100 mm from the wall § B § 78<=580 mm
+prwhy § Figure 18, note § Overhangs from protruding objects cannot|floor level. § object on a wall beside an accessible route § B § T246:cannot be detected by a person with visual impairment using a white cane
+prfree § 4.2.3.4 § Freestanding objects placed between|Figure 19. § object on a post, between 580 and 2000 mm above the floor § B § 77<=300 mm@overhang beyond the post
+prfre2 § 4.2.3.5 § Freestanding objects with a space exceeding|Figure 19. § object on posts more than 300 mm apart § B § 78<=580 mm
+bolgap § 4.2.3.6(a) § have a minimum clear distance of 900 mm between the bollards; § between bollards at the entrance to a walkway § W § 4>=900 mm
+bolch § 4.2.3.6(b) § not be linked with a chain or rope; § bollards at the entrance to a walkway § B § T237:not be linked with a chain or rope
+bolh § 4.2.3.6(c) § have a minimum height of 800 mm; § bollards at the entrance to a walkway, height § B § 123>=800 mm
+bolcol § 4.2.3.6(d) § have a colour that contrasts with the background|aid visibility; § bollards at the entrance to a walkway § B § V:fcon:a colour that contrasts with the background or be provided with a coloured or reflective band
+bollit § 4.2.3.6(f) § be well lit and the light fitting|cause glare. § bollards at the entrance to a walkway § B § T195:positioned in such a manner that will not cause glare
+rest § 4.2.4.2 § At least one resting area with seats|50 m or more. § accessible route of 50 m or more § RS § T052:At least one resting area with seats
+restint § 4.2.4.3 § The interval for the resting areas|50 m. § accessible routes around and within buildings; not the passages of transport stations § RS § 119<=50 m
+walkcov § 4.2.5.1 § Where shelter is provided over exterior walkways|with shelter. § outdoor walkway § W P § V:roof:the accessible route must be provided with shelter
+walkarm § 4.2.5.1 § Where seats are provided, they should have armrests|from the seats. § seats along an outdoor walkway § P § T052:should have armrests § rec
+walkh § 4.2.5.1 § The height of the seats should be between 430 mm and 470 mm. § seats along an outdoor walkway, height § P § 115<>430 to 470 mm § rec
+rail2m § 4.3.2 § Where the headroom of an area adjacent|floor level. § barrier around a place lower than 2000 mm beside an accessible route, its leading edge § B § 78<>400 to 580 mm; T246:a detectable guardrail or other barrier must be installed
+drlev § 4.4.1.1 § Doorways and the required manoeuvring spaces must be level. § doors along an accessible route § W P § T022:must be level
+dropen § 4.4.1.2(a) § remain open for at least 5 seconds|safe passage; § power-operated door, after the control is let go § RT § 76>=5 s
+drdet § 4.4.1.2(b) § be able to detect the presence|closing area. § power-operated door § RT B § T133:detect the presence of a person within the door closing area
+drrev § 4.4.1.3 § Where revolving doors are installed|the revolving door. § revolving door § W B § T129:must be provided adjacent to the revolving door
+drcol § 4.4.1.4 § The colour of the door must contrast with the door frame or the wall. § doors along an accessible route § B § V:drcon:must contrast with the door frame or the wall
+drtwo § 4.4.3.1 § Where doorways have two independently|4.4.6. § door with two leaves § W § T387:at least one active leaf must be in accordance with clauses 4.4.2 and 4.4.6
+drauto § Advisory to 4.4.1 § Where feasible, automatic doors should|operated doors. § entrance of a building § W R § T130:automatic doors should be installed at building entrances instead of manually operated doors § rec
+drfail § Advisory to 4.4.1 § These doors should include failsafe|open position. § automatic doors at building entrances § W R § T130:failsafe mechanisms that activate during power failures or emergencies § rec
+drsl § 4.4.4.1 § Operating hardware for manually operated|fully open. § sliding or folding door worked by hand § H § T250:must be exposed and have a sufficient gripping surface area from both sides
+glmark § 4.4.5.1 § Unframed full-height glass doors|make them visible. § glass doors and walls without a frame § B § T253:prominently marked or highlighted with motifs
+glband § 4.4.5.2 § The markings or motifs must consist|visibility. § bands on glass doors and walls § B § 37>=100 mm@each of two bands
+glh § 4.4.5.3 § The upper band must be affixed|floor level. § bands on glass doors and walls § B § 38<>1400 to 1600 mm@upper band; 38<>850 to 1000 mm@lower band
+drpull § 4.4.6.1(a) § on the pull side of a one-way|1500 mm by 1500 mm; § swing door worked by hand, side on which it is pulled § R § 30>=600 mm; 48>=1500 mm@length and width alike
+drpush § 4.4.6.1(b) § on the push side of a one-way|1200 mm by 1200 mm; § swing door worked by hand, side on which it is pushed § R § 30>=300 mm; 48>=1200 mm@length and width alike
+drboth § 4.4.6.1(c) § on both sides of a two-way|1200 mm by 1200 mm. § door that swings both ways, or sliding door, both sides § R § 30>=300 mm; 48>=1200 mm@length and width alike
+drdeep § 4.4.6.2 § The leading edge of the door leaf as shown|pull side. § door set back behind a wall or other obstruction § R § 44<=250 mm@side on which it is pushed; 44<=150 mm@side on which it is pulled
+drser § 4.4.7.1 § The minimum space between two swing doors|Figure 26. § between two swing doors one after the other, to which the width of a door that swings into the space is added § W § 48>=1200 mm
+drhand § 4.4.8.1 § be operable by one hand;|to operate; § handles, pulls, latches and locks of doors § H § T167:not require fine finger control, tight grasping, pinching or twisting of the wrist
+drhh § 4.4.8.1(c) § be mounted at a height of 900 mm to 1100 mm from the floor level. § handles, pulls, latches and locks of doors § R § 25<>900 to 1100 mm
+drlever § 4.4.9.1 § push-pull mechanisms that do not|latched doors; § door handles § H § T004:lever handles on latched doors
+drhcol § 4.4.9.1(c) § contrast with the colour of the door. § door handles § B § V:drcon:contrast with the colour of the door
+drslh § 4.4.9.2 § be a vertical bar handle; (b) have a handle|closed positions. § handle of a sliding door § H § V:slbar:be a vertical bar handle; N:hlen>=140 mm
+drclos § Advisory to 4.4.10 § The sweep period of the door|approximately 12o. § door with a door closer, from 90 degrees open to about 12 degrees § RT § 100>=3 s § rec
+drten § Advisory to 4.4.10 § Where door closers are used, door closers|clause 4.4.10. § door with a door closer § R § T132:door closers with adjustable tension should be used § rec
+vis § 4.4.11.1 § All two-way swing doors or doors across|100 mm. § door that swings both ways or stands across a route § W B § 114<=900 mm@lower edge of the panel; T149:must be provided with vision panels
+visaut § Advisory to 4.4.11 § Automatic swing doors that open towards|closing phases. § automatic swing door that opens towards the user § B W § T133:equipped with suitable detection devices § rec
+lv15 § 4.5.1, Table 4 § Changes in vertical rise (mm)|1:12 § change of level of up to 15 mm § WE § 3<=1:2 rise:run ratio § role=condition
+lv50 § 4.5.1, Table 4 § Changes in vertical rise (mm)|1:12 § change of level of more than 15 and up to 50 mm § WE § 3<=1:5 rise:run ratio § role=condition
+lv175 § 4.5.1, Table 4 § Changes in vertical rise (mm)|1:12 § change of level of more than 50 and up to 175 mm § WE § 3<=1:10 rise:run ratio § role=condition
+rband § 4.5.2 § the ramp must be in permanent contrasting|Figure 29. § ramp with a rise of 15 mm or more and steeper than 1:25; the band is one of two ways § B P § N:band>=300 mm; T450:permanent contrasting colour against the landings
+krise § 4.5.3.1 § Where the change in vertical rise is 175 mm or less|accessible route. § kerb ramp § W § 13<=175 mm
+krplace § 4.5.3.2 § not project onto a vehicular access way;|bollards and the like; § kerb ramp § W § T237:be free from any obstructions, such as signposts, bollards and the like
+krw § 4.5.3.2(d) § have a clear width of at least 900 mm; § kerb ramp § W § 90>=900 mm
+krg § 4.5.3.2(e) § have a gradient not steeper than 1:10|flared sides; § kerb ramp and its flared sides, for a rise of up to 175 mm § WE § 3<=1:10 rise:run ratio
+krt § 4.5.3.3 § Kerb ramps located along pedestrian|surrounding surfaces. § kerb ramp at a pedestrian crossing § B § 121=600 mm; 125=300 mm@from the lower edge of the kerb ramp; T450:provides colour contrast with surrounding surfaces
+rdrain § 4.6.1.1 § The top, bottom and landing of a ramp|accumulation. § ramp § P W § T089:must be properly drained to prevent water accumulation
+rcons § 4.6.2.1(b) § be consistent between landings. § ramp, its gradient § WE § T089:be consistent between landings
+rnarrow § 4.6.3.1, Note § The clear width of the ramp may be reduced|Figure 31. § ramp with a stepped way beside it, rising no more than 1200 mm in all § W § 4>=1200 mm § role=condition
+rsurf § 4.6.4.1 § Ramps and landing surfaces must be stable, firm and slip-resistant. § ramps and their landings § P W § T263:stable, firm and slip-resistant
+rland § 4.6.5.1 § Ramps must have a level landing|Figure 32. § ramp § W § T092:a level landing at the top and bottom of each run and also where the run changes direction
+rlandl § 4.6.5.2(a) § have a level platform with clear space|width of the ramp; § landing of a ramp § W § 35>=1500 mm
+rsign § 4.6.5.3 § For ramps connecting different storeys|floor levels. § ramp between storeys; not in homes, schools below college, factories and workers’ dormitories § B § T221:tactile and Braille signs
+rrail § 4.6.6.1 § A ramp run with rise greater than 175 mm|length of the ramp. § ramp that rises more than 175 mm and is steeper than 1:25 § P § 32<>800 to 900 mm; T134:continuous along the entire length of the ramp
+rrext § 4.6.6.2 § extend horizontally in the direction of the run|floor or post. § handrail of a ramp steeper than 1:25 § P B § 50>=300 mm; T134:return to the wall, floor or post
+redge § 4.6.7.1 § a kerb with a minimum height of 75 mm;|landing surface. § open side of a ramp or landing, one of three ways § W § 36>=75 mm@kerb; 118<=75 mm@from the ramp to the lower edge of a raised barrier; 118<=75 mm@from the ramp to the lower edge of a rail
+rcurve § 4.6.8.1(b) § have gradient equal to 1:16 or gentler; § curved ramp § WE § 3<=1:16 rise:run ratio
+snose § 4.7.2.1 § Stair nosing must not project|25 mm. § stairs, slope of the riser backwards § P § 33<=25 mm
+sstrip § 4.7.2.2 § All steps must be fitted with|in width. § stairs § P B § 52<>50 to 75 mm; T263:slip-resistant nosing strips
+sncol § 4.7.2.3 § Nosing strips must be of a colour|clearly visible. § stairs § B § T381:a colour that contrasts with the steps
+swall § 4.7.2.4 § The treads and walls of the staircase|presence of steps. § stairs, treads against walls § B § T450:The treads and walls of the staircase must have contrasting colours
+srail § 4.7.3.1(b) § be positioned between 800 mm and 1000 mm|the handrails; § handrail of a stair, from the pitch line § P § 32<>800 to 1000 mm
+sralc § 4.7.3.1(c) § be continuous throughout the entire length|path of travel; § handrail of a stair § P B § T134:continuous throughout the entire length of stairs and enclosed intermediate landings
+srext § 4.7.3.1(d) § extend not less than 300 mm|bottom steps; § handrail of a stair § P B § 50>=300 mm
+stgsi § 4.7.4.1(b) § extend the full width of the stairs for a depth|back from the stairs; § stairs § B § 53=600 mm; 73=300 mm
+stgsc § 4.7.4.1(c) § be contrasting in colour with the surrounding flooring material. § paving that warns at the head, foot and landings of stairs § B § T450:contrasting in colour with the surrounding flooring material
+ssign § 4.7.1.1(d) § where staircases connect one storey|Figure 35. § stairs between storeys; not in homes, schools below college, factories and workers’ dormitories § B § T221:tactile and Braille signs in accordance with clause 8.5
+lbell § 4.8.1.3 § The emergency bell in the lift must be connected|activated. § lift § D § T419:connected to a blinking light in the lift car
+larr § 4.8.1.4 § Lift lobby must have both visible, and audible|correct lift car. § waiting place at a lift § B D § T220:both visible, and audible signals or voice announcements
+lpos § 4.8.1.5 § Lift car must have visible signals|doors open. § lift § B D § T219:voice announcements of the floor level reached before the lift doors open
+lclos § 4.8.1.6 § An audible signal must be provided to signal the closing of lift car doors. § lift § B § V:lcl:An audible signal must be provided to signal the closing of lift car doors
+lbut § 4.8.2.2 § have an audible signal for each call|4.8.2.5. § buttons at and in a lift § B § T221:provide tactile and Braille markings; V:lbs:an audible signal for each call registered; T378:a colour that contrasts with the background
+lforce § 4.8.2.3(a) § force/pressure-activated must have|Figure 37; § lift button that works by pressure, the force at which it answers § H § 6<>2.5 to 5.0 N
+ltouch § 4.8.2.3(b) § non-force/non-pressure-activated|37(c). § lift buttons that answer to a touch or without one § B § T221:must have tactile and Braille markings provided to the left of the buttons
+ltac § 4.8.2.4 § have a dimension of between 15 mm and 40 mm|to the background. § raised figures on or beside lift buttons § B § 17<>15 to 40 mm; 23>=1 mm; T378:high contrasting colour to the background
+lorder § 4.8.2.6 § Lift car control buttons for floor selection|from left to right; § buttons for the floors in a lift § B § V:lord:for a single horizontal row shall be from left to right
+ldest § 4.8.2.7 § Where a destination control system|allocated lift. § lift called by choosing the floor before boarding § B § T453:to activate visual and voice announcements for the selected floor and allocated lift
+lkey § 4.8.2.8 § have numbers on the push buttons engraved|symbols. § keypad with which a floor is chosen § B § T260:have a single raised dot on the number ‘5’ key
+lgrab § 4.8.3.1 § be placed at a height where the top|lift doors are; § rail in a lift car, its top § P § 32<>800 to 900 mm; T008:continuous on all sides of the lift car except where the lift doors are
+lone § 4.9.1.1 § Where passenger lifts are provided in a building|vertical circulation. § building with lifts § W § T014:at least one lift must be made accessible for wheelchair users
+llob § 4.9.1.3 § The minimum clear floor space must be either|Table 3. § in front of the door of a lift for wheelchair users § W § 48>=1500 mm@length and width alike, in a building whose main route may be 1500 mm wide; 48>=1800 mm@length and width alike, in a building whose main route is to be 1800 mm wide
+lcar § 4.9.2.1 § The minimum internal lift car size|deep. § car of a lift for wheelchair users § W § 94>=1200 mm@width; 94>=1500 mm@depth
+lmir § 4.9.2.2 § Safety glass mirror or mirror-like|lift door opening. § wall of a lift car across from the door § W § 102<=500 mm; T361:must be provided on the interior wall of the lift car opposite the lift door
+ldoor § 4.9.3.1 § The lift car must have a clear door opening of at least 900 mm. § door of a lift for wheelchair users § W § 9>=900 mm
+ldwell § Advisory to 4.9.3 § A door dwell time (lift door|wheelchair users. § door of a lift for wheelchair users, before it closes § RT § 76>=6 s § rec
+lcall § 4.9.4.1 § placed at a height of between 900 mm|obstruction; § button that calls a lift for wheelchair users § R § 25<>900 to 1200 mm; 48>=900 mm@beside the button, width; 48>=1200 mm@beside the button, length; 89>=350 mm
+lctl § 4.9.5.1 § be placed at a height of between 900|the lift car. § buttons in a lift for wheelchair users § R § 25<>900 to 1200 mm; 89>=350 mm
+lctla § Advisory to 4.9.5.1 § Lift car control buttons for wheelchair users|entering the lift. § buttons in a lift for wheelchair users § R § 25<=1100 mm § rec
+lpan § 4.9.5.2 § Where there are two control panels|sensory impairment. § lift with two panels of buttons § R B § V:lpn:one control panel at eye level serving persons with sensory impairment
+platf § 4.10.1.1 § A passenger lift is the most suitable|exceptional circumstances. § way from one storey to another § W § V:plat:Platform lifts and wheelchair stairlifts are not equivalent alternatives
+pldoor § 4.10.2.1 § a platform lift, as shown in Figure 41, must have|1500 mm. § platform lift § W § 9>=900 mm; 48>=1500 mm@in front of the lift, length and width alike
+plsize § 4.10.2.2 § The minimum internal size of a platform lift|without turns. § platform lift § W § 95>=1100 mm@width; 95>=1400 mm@depth
+slsize § 4.10.3.2 § The minimum internal size of the platform must be|deep. § platform of a stairlift for wheelchairs, in an existing building § W § 95>=800 mm@width; 95>=1250 mm@depth
+slfloor § 4.10.3.3 § A minimum clear floor space of 1200 mm|Figure 42. § top and foot of a stairlift for wheelchairs § W § 48>=1200 mm@length and width alike
+slhelp § 4.10.3.4(b) § provide information or a means to contact|stairlift. § platform lift or stairlift for wheelchairs § W § T441:a means to contact the building management
+slpark § 4.10.3.4, Note § When in a parked position|handrails. § stairlift for wheelchairs when it is not in use § B P § T237:must not obstruct the required clear width of a stairway, pose a hazard for persons with visual impairment
+wcall § 5.1.1 § Where toilets are provided, at least one accessible|every toilet cluster. § building with toilets § W § T009:at least one accessible individual washroom
+wcsch § 5.1.4 § the accessible individual washroom is 50 m or less from each function area; § school § W RS § T009:50 m or less from each function area
+wcamb § 5.1.5 § Where water closet cubicles are provided|part thereof. § rooms with toilet cubicles; not children's toilets or workers' dormitories § P § T009:at least one water closet cubicle for persons with ambulant mobility impairment
+wcacr § 5.1.7 § At least one accessible changing room|the following buildings: § large shopping centres, sports halls and pools, theme parks, large stations, hospitals and clinics § T § T058:At least one accessible changing room
+wsize § 5.2.1 § Accessible individual washrooms and larger|larger accessible individual washrooms. § toilet room for disabled people that stands by itself § T § 91>=1750 mm@length and width alike; 91>=1800 mm@larger room, width; 91>=2100 mm@larger room, depth
+whook § 5.2.2(g) § be equipped with two coat hooks|from the wall; § coat hooks in a toilet room for disabled people § R § 25=1500 mm@upper hook, about; 25=1100 mm@lower hook, about; 77<=40 mm@hook
+wspray § 5.2.2(h) § be equipped with a self-closing water spray|water closet; § beside the toilet in a toilet room for disabled people § T § V:spray:self-closing water spray head connected by a flexible hose
+wroll § 5.2.2(i) § have a toilet roll dispenser that is reachable|grab bars. § toilet room for disabled people § T § T424:reachable and does not obstruct the use of grab bars
+csize § 5.3.1 § Accessible changing rooms must have clear|deep. § toilet room with a changing bed for adults § T § 91>=2600 mm@width; 91>=2300 mm@depth
+cbed § 5.3.2(b) § a height-adjustable bench or bed|200 kg; § toilet room with a changing bed for adults § T § N:bench>=1800 mm@length; N:bench>=750 mm@width; T289:height-adjustable bench or bed
+choist § Advisory to 5.3.2 § A hoist system should be provided|physical effort. § toilet room with a changing bed for adults § T § V:hoist:hoist system § rec
+awid § 5.4.1(a) § have internal dimensions of a minimum width of 900 mm; § toilet cubicle for people who walk with difficulty § P § 91>=900 mm@width
+arail § 5.4.1(b) § on both sides of the cubicle as shown|both sides; § rails in a toilet cubicle for people who walk with difficulty, from the middle line of the toilet § P § N:axis<>350 to 400 mm; T008:on both sides of the cubicle
+arail2 § 5.4.1(b)(iii) § be provided in a L-shaped configuration|water closet; § L-shaped rail in a toilet cubicle for people who walk with difficulty § P § 127>=450 mm@upright part; 127>=500 mm@level part; 58<>280 to 300 mm; 57>=200 mm
+adoor § 5.4.2 § Water closet cubicles for persons with ambulant mobility impairment must be equipped|800 mm. § toilet cubicle for people who walk with difficulty § P § 9>=800 mm
+aspace § 5.4.3(a) § swing outwards with a minimum clear space of 500 mm|closed door, § toilet cubicle for people who walk with difficulty, between the toilet and the closed door § P § 48>=500 mm
+asign § 5.4.3(b) § have an ambulant accessible sign|Figure 48. § door of a toilet cubicle for people who walk with difficulty § P § T019:an ambulant accessible sign, mounted on the outside of the door
+urim § 5.5.1(a) § be of the wall-hung type with|floor level; § urinal for people who walk with difficulty § P § N:urin<=500 mm; T446:wall-hung type
+uspace § 5.5.1(b) § have a minimum clear floor space of 750|the urinal; § in front of a urinal for people who walk with difficulty § P § 48>=750 mm@width; 48>=1200 mm@depth; T446:without steps in front of the urinal
+ubar § 5.5.2 § be positioned with the lower point|two grab bars. § upright rails on both sides of a urinal for people who walk with difficulty § P § 87<=800 mm@lower end; 87>=1400 mm@upper end; 105>=150 mm@from an inside corner or privacy screen; 105=120 mm@from the wall behind; 56<>500 to 650 mm
+uflush § 5.5.3 § be located at a height between 900|floor level. § flush control of a urinal for people who walk with difficulty § R § 25<>900 to 1200 mm
+qsize § 5.6.1(a) § have clear internal dimensions of at least 1500 mm by 1750 mm; § toilet cubicle for wheelchair users within a larger toilet room § T § 91>=1500 mm@one side; 91>=1750 mm@other side
+ssize § 5.7.1.1 § An accessible shower facility must have|Figure 51. § shower for wheelchair users § SH § 103>=1500 mm@length and width alike
+swsize § 5.7.1.2 § the minimum internal dimensions must be 2000 mm by 1750 mm, as shown in Figure 52. § toilet room for disabled people with a shower in it § SH § 91>=2000 mm@one side; 91>=1750 mm@other side
+sfloor § 5.7.1.3 § have a minimum clear floor space of 900 mm by 1500 mm for transfer; (b) have floor that is slip-resistant; § shower for wheelchair users § TR P § 48>=900 mm@width; 48>=1500 mm@length; T263:have floor that is slip-resistant
+sseat § 5.7.1.3(e) § has a rounded edge, is self-draining|the controls; § seat in a shower for wheelchair users § SH § T254:has a rounded edge, is self-draining and is anti-slip
+sseatd § 5.7.1.3(e) § has a minimum dimension of 500 mm wide;|minimum of 350 mm; § seat in a shower for wheelchair users § SH § 115>=500 mm@width; 115<>400 to 500 mm@depth, from the wall to the front edge; 115>=350 mm@depth of a seat that folds up
+sseath § 5.7.1.3(e)(vi) § has its top between 450 mm and 480 mm from the floor level; § seat in a shower for wheelchair users § SH § 88<>450 to 480 mm
+scall § 5.7.1.3(f) § be equipped with an emergency push-button or pull-cord in accordance with clause 5.8.4 that can be reached by a person near the shower seat. § shower for wheelchair users § SH § T417:can be reached by a person near the shower seat
+bfloor § 5.7.2.1 § There must be a clear floor space of at least 900 mm by 1500 mm in front of the bathtub. § in front of a bath for wheelchair users § TR § 48>=900 mm@width; 48>=1500 mm@length
+bseat § 5.7.2.2 § The bathtub must be provided with a seat|the controls. § seat of a bath for wheelchair users, one of two kinds § TR § 115>=250 mm@along the bath, width; 104<>450 to 480 mm@along the bath; 115>=400 mm@across the end of the bath, depth; T445:provided with a seat
+bslip § 5.7.2.3 § The base of the bathtub must be|provided. § bath for wheelchair users § P § T263:must be anti-slip
+bcall § 5.7.2.5 § The bathtub must be equipped with|in the bathtub. § bath for wheelchair users § SH § T417:can be reached by a person in the bathtub
+tdout § 5.8.1.1(a) § swing outwards in accordance with clause 5.8.1.2|4.4.4; § doors of toilet, changing and shower rooms for disabled people § W § T192:swing outwards
+tdw § 5.8.1.1(b) § have a minimum clear opening of 850 mm|4.4.2; § doors of toilet, changing and shower rooms for disabled people § W § 9>=850 mm
+tdlock § 5.8.1.1(c) § be capable of being locked from the inside|not require: § lock of toilet, changing and shower rooms for disabled people § H § 6<=22 N; T167:operable with one hand
+tdbar § 5.8.1.2(a) § be provided with a horizontal pull-bar|900 mm and 1100 mm. § swing door of a toilet, changing or shower room for disabled people, bar on the inside § R § 25<>900 to 1100 mm; N:hlen>=600 mm; T131:horizontal pull-bar
+tdpull § 5.8.1.2(b) § be provided with a vertical/horizontal|height of between 900 mm and 1100 mm. § swing door of a toilet, changing or shower room for disabled people, handle on the outside § R § 25<>900 to 1100 mm; N:hlen>=140 mm
+tdfall § Advisory to 5.8.1 § Accessible toilet doors should be designed|emergencies. § door of a toilet for disabled people § T § T192:allow entry if someone falls behind the door § rec
+tdvoice § Advisory to 5.8.1 § Control and operating devices for power-operated|or opening. § power-operated toilet door § B § T294:Voice announcements should be provided to inform users when the door is locked, closing, or opening § rec
+grh § 5.8.2.1(b) § be mounted at a height of between 280|water closet seat; § rails beside a toilet for wheelchair users § T § 58<>280 to 300 mm
+grlen § 5.8.2.1(c) § have one horizontal grab bar to be mounted on the side wall|in front of the water closet seat; § level rail on the wall beside a toilet for wheelchair users § T § 57>=450 mm
+grver § 5.8.2.1(d) § have one vertical grab bar|in length. § upright rail on the wall beside a toilet for wheelchair users § T § 57<>350 to 450 mm; 127>=450 mm
+grflip § 5.8.2.1(e) § have one flip-up grab bar to be mounted|to the water closet; § rail on the open side of a toilet for wheelchair users § T § T008:one flip-up grab bar
+grflip2 § 5.8.2.1(e) § extend not more than 100 mm from the front|of the water closet. § rail that folds up on the open side of a toilet for wheelchair users § T § 57<=100 mm; N:axis<>380 to 400 mm
+grback § 5.8.2.1(f) § have one horizontal grab bar of at least 700 mm|water closet. § rail on the wall behind a toilet for wheelchair users § T § 127>=700 mm
+shrail § 5.8.2.2 § comprise of an L-shaped bar or two bars|at least 750 mm; § rails in a shower for wheelchair users § SH § 127>=750 mm@L-shaped rail, upright part; 127>=800 mm@L-shaped rail, level part; 87<>700 to 800 mm@above the shower floor; 127>=750 mm@upright rail beside the seat
+barail § 5.8.2.3(b) § located horizontally along the length|above the bathtub rim; § rail along a bath for wheelchair users § SH § 127>=1200 mm; N:brim<>180 to 280 mm
+barail2 § 5.8.2.3(c) § located vertically at the control end|above the bathtub rim. § upright rail at the tap end of a bath for wheelchair users, its lower end § SH § 127>=1200 mm; N:brim<>180 to 280 mm
+mirr § 5.8.3.1(a) § a mirror, with the bottom edge|Figure 55; § mirror in a toilet room for disabled people § TW § 102<=1000 mm
+acch § 5.8.3.1(b) § be positioned such that the operable parts and controls are at a height|floor level. § towel, soap and hand-dryer units in a toilet room for disabled people § R § 25<>900 to 1200 mm
+accc § 5.8.3.1(b) § paper towel dispensers or hand dryers|wall surfaces; § towel, soap and hand-dryer units in a toilet room for disabled people § B § V:fcon:contrast in colour and tone with the surrounding wall surfaces
+accn § 5.8.3 § Accessories should be placed in close proximity|wet hands. § toilet room for disabled people § TW § T428:placed in close proximity to the accessible basin § rec
+callb § 5.8.4.1 § The emergency assistance alarm system must be activated|pull-cord. § toilet, changing and shower rooms for disabled people § T § T417:activated by a waterproof push- button or pull-cord
+callh § 5.8.4.2 § be located at a height of between 400|pull-cord. § button or cord for help in toilet, changing and shower rooms § T § 25<>400 to 600 mm; V:fcon:have a colour that contrasts with the background
+callo § 5.8.4.3 § Emergency assistance alarm indicators|management office. § toilet, changing and shower rooms for disabled people § T D § T417:in the form of audible and/or visible signals
+bside § 5.8.5.1(b) § be mounted such that the minimum distance|460 mm; § washbasin for disabled people, from its middle line to the wall § TW § 61>=460 mm
+bh § 5.8.5.1(c) § be mounted such that the top edge|floor level; § washbasin for disabled people § TW § 98<>800 to 840 mm
+bknee § 5.8.5.1(d) § have a knee space of at least 750|230 mm high; § under a washbasin for disabled people § K § 60>=750 mm@knees; 47>=200 mm@knees; 28>=700 mm@knees; 60>=750 mm@feet; 47>=230 mm@feet; 28>=230 mm@feet
+bfl § 5.8.5.1(e) § have a minimum clear floor space of 750|wash basin; § in front of a washbasin for disabled people § TW § 48>=750 mm@width; 48>=1200 mm@depth
+btap § 5.8.5.1(f) § have a dimension of between 300 mm and 400 mm|the tap. § washbasin for disabled people, from its front edge to the tap § TW § 26<>300 to 400 mm
+bhot § 5.8.5.2 § The hot water and drainpipes|insulated. § under a washbasin for disabled people § K § T376:must be properly insulated
+blev § 5.8.5.3 § Taps and other controls provided must have levers or be sensor-operated § washbasin for disabled people § H § T191:must have levers or be sensor-operated
+wax § 5.8.6.1(a) § be located between 460 mm and 480 mm|adjacent wall; § toilet for wheelchair users § T § 81<>460 to 480 mm
+wproj § 5.8.6.1(b) § have a minimum dimension of 750 mm|rear wall; § toilet for wheelchair users, from its front edge to the wall behind § T § 55>=750 mm
+wfl § 5.8.6.1(c) § have a minimum clear floor space of 900 mm by 1500 mm or more adjacent to the water closet; § beside a toilet for wheelchair users § TR § 48>=900 mm@width; 48>=1500 mm@length
+wseat § 5.8.6.1(d) § the top of the water closet seat|floor level; § toilet for wheelchair users § T § 54<>450 to 480 mm
+wspring § 5.8.6.1(e) § have no spring-activated seats; § toilet for wheelchair users § T § T432:have no spring-activated seats
+wflush § 5.8.6.1(f) § that is located at a height of between 800 mm|side of the water closet. § flush control of a toilet for wheelchair users § R § 25<>800 to 1100 mm; T405:must be located on the transfer side of the water closet
+sens § 5.8.7.1 § switch controllers are equipped|in the toilet. § motion-sensor lighting in toilet, changing and shower rooms for disabled people § T § N:light>=30 min; T269:easily activated by any occupant movement in the toilet
+tapc § 5.8.8.1 § have clearly visible colour contrast|water supply. § taps of showers and baths for disabled people § B SH § T023:a pressure-equalising valve or an automatic, thermostatically controlled valve; T221:clearly visible colour contrast and embossed signs indicating hot and cold-water supply
+shhead § 5.8.9.1 § be of the hand-held type;|fixed position. § shower head for disabled people § SH § T290:be of the hand-held type
+shbar § 5.8.9.2 § be installed with the lower end|the use of grab bars. § bar on which a shower head slides, its lower end § SH § 25<>900 to 1100 mm
+encl § 5.8.10.1 § Enclosures for bathtubs and showers must not|shower area. § screens of baths and showers for disabled people § TR § V:encl:interfere with a person transferring from a wheelchair
+signd § 5.8.11.1(b) § be mounted on the wall next to the latch-side|side of the sign; § signs to toilets, changing and shower rooms § B § T377:mounted on the wall next to the latch-side of the door
+signt § 5.8.11.2 § a tactile Symbol of Access in accordance with clause 8.2; (b) tactile characters in accordance with clause 8.5; and (c) corresponding Braille § signs to toilets, changing and shower rooms for disabled people § B § T221:tactile characters in accordance with clause 8.5; and (c) corresponding Braille
+fampk § 6.2.2 § A family car parking lot must be at least|Figure 60. § parking bay for families, those with a wheelchair, walker or pram included § PK § 96>=4800 mm@length; 96>=3600 mm@width
+famsep § 6.7.1, Note § To safeguard access for persons with disabilities|shower facilities. § toilet rooms for families § T § T308:family-friendly facilities should not be integrated with accessible individual washrooms
+famcom § 6.7.2 § The clear internal dimensions of this combined facility must be at least 2500 mm by 2300 mm. § family toilet joined with one for disabled people when an old building is altered § T § 91>=2500 mm@width; 91>=2300 mm@depth
+hroof § 7.1.1 § with direct sheltered access to every|wheelchair user. § place to get in and out of cars at a block of homes § W P § V:roof:with direct sheltered access to every block of the residential development
+hretro § 7.1.6 § At least one bathroom for future retrofitting|wheelchair users. § every home in a block § T § V:retro:must be provided in every residential unit
+hway § 7.1.7 § The clear width of the accessible route from the entrance|at doorways. § inside a home, from its entrance to the bathroom § W § 4>=1000 mm
+hdoor § 7.2.1 § The doorway of the entrance must be at least|850 mm. § entrance door of a home in a block § W § 9>=850 mm
+hdsp § 7.2.2 § within the unit, have a minimum space|leading edge of the door; § entrance door of a home in a block § R § 30>=450 mm@inside the home; 48>=1250 mm@inside the home, width; 48>=1500 mm@inside the home, depth; 30>=300 mm@side on which it is pushed
+hlev § 7.2.3 § The difference in levels between the floor|50 mm. § entrance of a home in a block § W P § 112<=50 mm
+hlev2 § 7.2.3 § Where the difference in level exceeds 25 mm|Figure 67. § entrance of a home in a block with a step of more than 25 mm § W § T071:non-structural elements that can be easily removed for ramp installation when required
+hbsame § 7.3.2 § The bathroom must be located at the same level as the entrance of the unit. § bathroom to be fitted later for a wheelchair user, in a home § T § T437:at the same level as the entrance of the unit
+hbfl § 7.3.3, Table 7 § Clear width of doorway (mm)|1200 x 1200 § in front of the bathroom door of a home, in the middle of the doorway § W § 48>=1000 mm@doorway of 900 mm or more, length and width alike; 48>=1100 mm@doorway of 850 mm, length and width alike; 48>=1200 mm@doorway of 800 mm, length and width alike
+hblev § 7.3.4(a) § have no change in level of more than 25 mm|bathroom; § doorway of the bathroom of a home § W P § 112<=25 mm
+hbway § 7.3.4(b) § have an unobstructed passageway|wash basin; § in the bathroom of a home, from the door to toilet and washbasin § W § 4>=1000 mm
+hbwc § 7.3.4(c) § have a clear floor space of at least 1000 mm|water closet; § in front of the toilet in the bathroom of a home § T § 48>=1000 mm@length and width alike
+hbax § 7.3.4(d) § provide at least 450 mm clear space|grab bars. § toilet in the bathroom of a home, on one side § T § 81>=450 mm
+hbwall § 7.3.5 § Provisions must be made in the bathroom walls|clause 9.4. § walls of the bathroom of a home § T § T270:so as to allow the installation and safe use of grab bars
+hsw § 7.4.1 § The switches and socket outlets must be provided|outlets. § switches and sockets in homes and in rooms for disabled guests, their middle § R § 25<>450 to 1200 mm
+gshare § 7.5.2 § at least one in every 100 guestrooms/serviced|7.5.5. § hotels and serviced flats § W § T455:at least one in every 100 guestrooms/serviced apartments or part thereof must be accessible
+gold § 7.5.3 § at least one in every 50 guestrooms|bathtub. § hotels § P § T008:elder-friendly features such as grab bars adjacent to the water closet and shower or bathtub
+gfl § 7.5.6 § An unobstructed clear floor space|serviced apartment. § room for a disabled guest § W § 48>=1500 mm@length and width alike
+gshow § Advisory to 7.5.5 § Where only one accessible room, guestroom|use a shower. § hotel with one room for disabled guests § SH § T189:it should include an accessible shower rather than a bath § rec
+gchoice § Advisory to 7.5.2 § Accessible rooms, guestrooms or serviced apartments should offer|adjoining room. § hotels and serviced flats § W § T455:should offer a choice of locations and types § rec
+isa § 8.1.2.2 § it must consist of two elements|background; § symbol of access § W § T019:a white symbolised figure in a wheelchair and a plain blue square background
+dirs § 8.3.1 § Directional signs incorporating the Symbol of Access with|and the like. § lobbies and ways in a building § W § T028:at points where there is a change of direction
+sgcon § 8.4.1 § be glare free; and (b) have colours|surrounding or substrate. § signs § B § T378:have colours and tones that contrast with the following background; T195:be glare free
+sgsimple § Advisory to 8.4 § The content of signs should be simple|throughout a building. § signs § C § T086:The content of signs should be simple, short and easy to understand § rec
+sgfont § Advisory to 8.4 § Letters and numbers on signs should|readability. § signs § B § T225:should use sans serif font § rec
+sgseat § Advisory to 8.4 § Consideration should also be given to the location|crowded situation. § signs § W § T141:clearly visible to people who may be walking, standing or seated § rec
+sgbr § 8.5.1.1(b) § be duplicated in Braille in accordance with clause 8.5.2. § signs to be read by touch § B § T221:be duplicated in Braille
+sgloc § 8.5.2.1 § Where Braille forms a part of a sign|Figure 72. § sign with braille § B § T221:a locator (e.g. semi-circular notch or tactile shape) must be located at the left-hand edge of the sign
+sgfloor § Advisory to 8.5 § To inform persons with visual impairment of signs|on the floor. § floor before a sign to be read by touch § B § 121=300 mm; 125=300 mm@from the wall § rec
+cnt § 8.6.1 § have part of the counter catered for wheelchair users|860 mm from the floor level; § service counter, the part for wheelchair users § K § 29<=800 mm@where people write on it; 29<=860 mm@where people do not write on it; T226:have part of the counter catered for wheelchair users
+cnth § 8.6.1(b) § have a hearing enhancement system provided in accordance with clause 9.6. § service counter § D § T399:have a hearing enhancement system
+cntfl § 8.6.2 § A clear floor space of at least 900 mm by 1200 mm|wheelchair users. § in front of a service counter for wheelchair users § W § 48>=900 mm@width; 48>=1200 mm@length
+cntk § 8.6.3 § Where a forward approach is used, a clear knee space|480 mm. § under a service counter that wheelchair users face § K § 60>=900 mm; 47>=480 mm; 28>=700 mm
+liuni § 9.1.1 § Lighting must be uniform with no extreme|brightness. § buildings § B § T170:uniform with no extreme difference in the level of brightness
+ligl § 9.1.2 § Lighting must not cause reflection|optical illusions. § buildings § B § T195:must not cause reflection, glare, or strong shadows
+ctl § 9.2.2 § located at 350 mm or more from the internal|22 N or less; § switches, controls and other devices § R § 89>=350 mm; 25<>450 to 1200 mm; 48>=900 mm@beside the control, width; 48>=1200 mm@beside the control, length; 6<=22 N
+ctlh § 9.2.2 § operable by one hand; and (f) of a type|the wrist. § switches, controls and other devices § H § T167:does not require tight grasping, pinching or twisting of the wrist
+ctld § 9.2.3 § be located at least 600 mm from the internal|swing of the arc of the door; § control of a power-operated swing door § R § 89>=600 mm; 31>=1000 mm@from the swing of the door
+ctlt § 9.2.3(d) § allow sufficient opening time|before it closes; § power-operated swing door § RT § T130:allow sufficient opening time for persons with mobility aids to pass through the door safely
+ctle § Advisory to 9.2 § All switches and controls should be easy to understand|knowledge. § switches and controls § C § T284:easy to understand without requiring specialist knowledge § rec
+ctlv § Advisory to 9.2 § For devices that wheelchair users need to view|floor level. § keypads, card readers and screens that wheelchair users look at and work § R § 25<>800 to 1000 mm § rec
+hrsec § 9.3.1 § have a circular section of 32 mm to 50 mm|Figure 77(a); § handrails § P § 51<>32 to 50 mm
+hrgap § 9.3.1(f) § have a clear space between the handrail|rough surface. § handrails § P § 69>=40 mm@smooth wall; 69>=60 mm@rough wall
+hrcont § 9.3.1 § have adequate resistance to hand slippage;|abrasive elements; § handrails § P § T134:have adequate resistance to hand slippage
+hrrun § 9.3.1(d) § have continuous gripping surfaces|hand hold; § handrails § P B § T134:have continuous gripping surfaces, without interruptions or obstructions
+gbdia § 9.4.1(d) § have a diameter of between 32 mm and 45 mm|gripping surface; § grab bars § P § 51<>32 to 45 mm
+gbgap § 9.4.1(e) § have a clear space between the grab bar|rough surface. § grab bars § P § 105>=40 mm@smooth wall; 105>=60 mm@rough wall
+seatc § 9.5.1.2 § Seating spaces must be connected|unobstructed. § places for wheelchairs among fixed seats § W § T364:access must be direct and unobstructed
+seatn § 9.5.2.1 § at least two seating spaces for wheelchair users must be provided for the first 200 seats. § cinemas, theatres, concert halls and stadiums § W § T364:at least two seating spaces for wheelchair users must be provided for the first 200 seats
+seatd § 9.5.2.2 § have a clear floor space of not less|deep. § place for a wheelchair among fixed seats § W § 48>=900 mm@width; 48>=1200 mm@depth
+seatp § Advisory to 9.5 § In addition, where two or more wheelchair|fixed seats. § places for wheelchairs among fixed seats § W § T364:at least two wheelchair spaces should be located side by side § rec
+seats § Advisory to 9.5 § There should be good sight lines|sports event. § halls, cinemas and stadiums § D W § V:sight:good sight lines from all seating positions § rec
+eat § 9.5.3.3 § The height of the table provided for wheelchair|deep. § table for wheelchair users in a food court or restaurant § K § 29<=800 mm; 28>=700 mm; 47>=480 mm
+eatw § 9.5.3.4 § A minimum clear space of 750 mm along|is located. § place for a wheelchair at a table in a food court or restaurant § W § 60>=750 mm
+eatr § 9.5.3.5 § An accessible route with a minimum clear width of 1800 mm|the stalls. § in front of the stalls of a food court § W § 4>=1800 mm
+eatr2 § 9.5.3.6 § An accessible route with a minimum clear width of 900 mm|wheelchair users. § from the main way to a table for wheelchair users in a food court § W § 4>=900 mm
+hear § 9.6.1 § in any space or room with a floor area|and the like. § rooms for meetings, lessons and shows above 75 square metres, and main counters; not in homes, schools below university, food courts and factories § D § T399:used for conferences, meetings, lectures, classes, presentations, performances or films
+hearc § 9.6.2 § where an induction loop is used, have an area|the room; § room with a hearing loop § D § T006:have an area of coverage not less than 75% of the floor area of the room
+hears § 9.6.3 § the International Symbol of Access for persons who are hard-of-hearing must be conspicuously displayed § place with a hearing system § D § T019:must be conspicuously displayed
+hearpa § Advisory to 9.6 § Public address systems should be clearly|important messages. § public address systems § D § T128:equipped with a hearing enhancement system and visual information display systems § rec
+tgslip § 9.7.1 § The warning TGSI must comprise of truncated|slip-resistant. § paving that warns through the feet § B § T010:must comprise of truncated domes
