@@ -1,0 +1,68 @@
+{
+ "read": 80,
+ "corrections": [
+  {
+   "translation_id": 1462,
+   "corrected_english": "the entrance door must be wide and easy to work, the entrance large enough to move or manoeuvre in",
+   "why": "obligation weakened: 'devra/devront' is a requirement, rendered 'must' like 'doit' elsewhere; 'should' reads as advice"
+  },
+  {
+   "translation_id": 1470,
+   "corrected_english": "To make access easier, they must be at the same level as the threshold of the doors and French windows of the house.",
+   "why": "obligation weakened: 'devra/devront' is a requirement, rendered 'must' like 'doit' elsewhere; 'should' reads as advice; 'seuil' of a door is its threshold, as in 1465"
+  },
+  {
+   "translation_id": 1472,
+   "corrected_english": "Slippery surfaces, such as tiles for example, must also be avoided, and paving that grips and drains water preferred.",
+   "why": "obligation weakened: 'il faut aussi éviter' is 'must', as 'il faut' is rendered elsewhere"
+  },
+  {
+   "translation_id": 1483,
+   "corrected_english": "The swing of the door must not hinder opening or closing it once one is in the room.",
+   "why": "obligation weakened: 'devra/devront' is a requirement, rendered 'must' like 'doit' elsewhere; 'should' reads as advice"
+  },
+  {
+   "translation_id": 1487,
+   "corrected_english": "Door handles must be easy to grasp and work whether standing or sitting, and by a person who has difficulty grasping and turning the wrist.",
+   "why": "obligation weakened: 'devra/devront' is a requirement, rendered 'must' like 'doit' elsewhere; 'should' reads as advice"
+  },
+  {
+   "translation_id": 1492,
+   "corrected_english": "The openings of windows must be easy to reach from a wheelchair. If necessary, there are electrically operated windows.",
+   "why": "obligation weakened: 'devra/devront' is a requirement, rendered 'must' like 'doit' elsewhere; 'should' reads as advice"
+  },
+  {
+   "translation_id": 1493,
+   "corrected_english": "The bedrooms, or at least one, must be large enough to enter and manoeuvre easily with a wheelchair: dimensions about 4.50 m x 3.50 m.",
+   "why": "obligation weakened: 'devra/devront' is a requirement, rendered 'must' like 'doit' elsewhere; 'should' reads as advice"
+  },
+  {
+   "translation_id": 1494,
+   "corrected_english": "The bedrooms, or at least one, must be large enough to enter and manoeuvre easily with a wheelchair: dimensions about 4.50 m x 3.50 m.",
+   "why": "obligation weakened: 'devra/devront' is a requirement, rendered 'must' like 'doit' elsewhere; 'should' reads as advice"
+  },
+  {
+   "translation_id": 1503,
+   "corrected_english": "to avoid bending down, there are raising units for socket outlets so that these are at a good height and accessible",
+   "why": "'rehausses' raise the outlet; 'extensions' would be read as extension leads"
+  }
+ ],
+ "setting_problems": [
+  {
+   "translation_id": 1466,
+   "problem": "'if possible' mistranslates the source's 'Eventuellement', which means 'possibly / where appropriate'; say 'suggested as an option'"
+  },
+  {
+   "translation_id": 1476,
+   "problem": "'parking space at a house' is not stated: the passage is under 'Puis-je atteindre facilement les lieux que je fréquente ?' and follows 'il faut que je puisse stationner facilement : Y a-t-il une place PMR à proximité ?'; say 'space for the car, when choosing where to build'"
+  },
+  {
+   "translation_id": 1584,
+   "problem": "'opened towards the person' is an inference: the French says only 'ouvrir une porte pour sortir' and does not state the direction of opening; not contradicted, but drop it or mark it as inferred"
+  },
+  {
+   "translation_id": 1585,
+   "problem": "'opened towards the person' is an inference: the French says only 'ouvrir une porte pour sortir' and does not state the direction of opening; not contradicted, but drop it or mark it as inferred"
+  }
+ ]
+}
