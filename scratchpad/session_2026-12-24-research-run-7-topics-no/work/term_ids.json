@@ -1,0 +1,832 @@
+{
+"snus": {
+"table": "term_aliases",
+"form_id": 728,
+"was": {
+"alias_type": "TRANSLATION"
+},
+"now": {
+"alias_type": "SYNONYM"
+},
+"dry_run": false
+},
+"isbn": {
+"table": "evidence_sources",
+"ref_id": "REF-01162",
+"was": {
+"isbn": null
+},
+"now": {
+"isbn": "978-82-480-2031-8"
+},
+"dry_run": false
+},
+"tiles.adj": {
+"adjudication_id": 670,
+"outcome": "NAMES-EXISTING",
+"contested": true
+},
+"noise.adj": {
+"adjudication_id": 671,
+"outcome": "NAMES-EXISTING",
+"contested": true
+},
+"grad.obs": {
+"observation_id": 656,
+"created": true,
+"verbatim": "scoped"
+},
+"grad.adj": {
+"adjudication_id": 672,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"grad.alias": {
+"term_id": "TERM-001",
+"alias": "stigningsforhold",
+"language": "no",
+"route": "observation",
+"form_id": 2818,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"rise.obs": {
+"observation_id": 657,
+"created": true,
+"verbatim": "scoped"
+},
+"rise.adj": {
+"adjudication_id": 673,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"rise.alias": {
+"term_id": "TERM-095",
+"alias": "høydeendring",
+"language": "no",
+"route": "observation",
+"form_id": 2819,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"rest.obs": {
+"observation_id": 658,
+"created": true,
+"verbatim": "scoped"
+},
+"rest.adj": {
+"adjudication_id": 674,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"rest.alias": {
+"term_id": "TERM-092",
+"alias": "hvileareal",
+"language": "no",
+"route": "observation",
+"form_id": 2820,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"run.obs": {
+"observation_id": 659,
+"created": true,
+"verbatim": "scoped"
+},
+"run.adj": {
+"adjudication_id": 675,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"run.alias": {
+"term_id": "TERM-091",
+"alias": "kjørelengde",
+"language": "no",
+"route": "observation",
+"form_id": 2821,
+"alias_type": "BROADER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"corr.obs": {
+"observation_id": 660,
+"created": true,
+"verbatim": "scoped"
+},
+"corr.adj": {
+"adjudication_id": 676,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"corr.alias": {
+"term_id": "TERM-002",
+"alias": "korridorbredde",
+"language": "no",
+"route": "observation",
+"form_id": 2822,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"turnw.obs": {
+"observation_id": 661,
+"created": true,
+"verbatim": "scoped"
+},
+"turnw.adj": {
+"adjudication_id": 677,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"turnw.alias": {
+"term_id": "TERM-002",
+"alias": "snubredder",
+"language": "no",
+"route": "observation",
+"form_id": 2823,
+"alias_type": "NARROWER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"turnl.obs": {
+"observation_id": 662,
+"created": true,
+"verbatim": "scoped"
+},
+"turnl.adj": {
+"adjudication_id": 678,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"turnl.alias": {
+"term_id": "TERM-168",
+"alias": "snulengder",
+"language": "no",
+"route": "observation",
+"form_id": 2824,
+"alias_type": "NARROWER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"turna.obs": {
+"observation_id": 663,
+"created": true,
+"verbatim": "scoped"
+},
+"turna.adj": {
+"adjudication_id": 679,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"turna.alias": {
+"term_id": "TERM-168",
+"alias": "snuareal",
+"language": "no",
+"route": "observation",
+"form_id": 2825,
+"alias_type": "NARROWER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"circle.obs": {
+"observation_id": 664,
+"created": true,
+"verbatim": "scoped"
+},
+"circle.adj": {
+"adjudication_id": 680,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"circle.alias": {
+"term_id": "TERM-003",
+"alias": "snusirkel",
+"language": "no",
+"route": "observation",
+"form_id": 728,
+"promoted": true,
+"alias_type_kept": "SYNONYM",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"latch.obs": {
+"observation_id": 665,
+"created": true,
+"verbatim": "scoped"
+},
+"latch.adj": {
+"adjudication_id": 681,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"latch.alias": {
+"term_id": "TERM-113",
+"alias": "avstanden mellom dørblad og vegg",
+"language": "no",
+"route": "observation",
+"form_id": 2826,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"extra.obs": {
+"observation_id": 666,
+"created": true,
+"verbatim": "scoped"
+},
+"extra.adj": {
+"adjudication_id": 682,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"extra.alias": {
+"term_id": "TERM-131",
+"alias": "ekstra dørhåndtaket",
+"language": "no",
+"route": "observation",
+"form_id": 2827,
+"alias_type": "NARROWER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"rope.obs": {
+"observation_id": 667,
+"created": true,
+"verbatim": "scoped"
+},
+"rope.adj": {
+"adjudication_id": 683,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"rope.alias": {
+"term_id": "TERM-252",
+"alias": "dra døren etter seg med tauet",
+"language": "no",
+"route": "observation",
+"form_id": 2828,
+"alias_type": "NARROWER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"auto.obs": {
+"observation_id": 668,
+"created": true,
+"verbatim": "scoped"
+},
+"auto.adj": {
+"adjudication_id": 684,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"auto.alias": {
+"term_id": "TERM-130",
+"alias": "automatiske døråpnere",
+"language": "no",
+"route": "observation",
+"form_id": 2829,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"clearw.obs": {
+"observation_id": 669,
+"created": true,
+"verbatim": "scoped"
+},
+"clearw.adj": {
+"adjudication_id": 685,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"clearw.alias": {
+"term_id": "TERM-021",
+"alias": "lysåpningen",
+"language": "no",
+"route": "observation",
+"form_id": 2830,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"slip.obs": {
+"observation_id": 670,
+"created": true,
+"verbatim": "scoped"
+},
+"slip.adj": {
+"adjudication_id": 686,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"speed.obs": {
+"observation_id": 671,
+"created": true,
+"verbatim": "scoped"
+},
+"speed.adj": {
+"adjudication_id": 687,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"rt.obs": {
+"observation_id": 672,
+"created": true,
+"verbatim": "scoped"
+},
+"rt.adj": {
+"adjudication_id": 688,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"rt.alias": {
+"term_id": "TERM-007",
+"alias": "etterklangstiden",
+"language": "no",
+"route": "observation",
+"form_id": 2831,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"bg.obs": {
+"observation_id": 673,
+"created": true,
+"verbatim": "scoped"
+},
+"bg.adj": {
+"adjudication_id": 689,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"bg.alias": {
+"term_id": "TERM-096",
+"alias": "bakgrunnsstøy",
+"language": "no",
+"route": "observation",
+"form_id": 2832,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [
+"TERM-029"
+],
+"seed_matches": [
+{
+"term_id": "TERM-029",
+"form_id": 769
+}
+],
+"dry_run": false
+},
+"open.obs": {
+"observation_id": 674,
+"created": true,
+"verbatim": "scoped"
+},
+"open.adj": {
+"adjudication_id": 690,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"open.alias": {
+"term_id": "TERM-266",
+"alias": "Åpen kjøkkenløsning",
+"language": "no",
+"route": "observation",
+"form_id": 2833,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"plates.obs": {
+"observation_id": 675,
+"created": true,
+"verbatim": "scoped"
+},
+"plates.adj": {
+"adjudication_id": 691,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"plates.alias": {
+"term_id": "TERM-049",
+"alias": "lydabsorberende plater",
+"language": "no",
+"route": "observation",
+"form_id": 2834,
+"alias_type": "NARROWER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"carpet.obs": {
+"observation_id": 676,
+"created": true,
+"verbatim": "scoped"
+},
+"carpet.adj": {
+"adjudication_id": 692,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"carpet.alias": {
+"term_id": "TERM-137",
+"alias": "tepper",
+"language": "no",
+"route": "observation",
+"form_id": 2835,
+"alias_type": "NARROWER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"glass.obs": {
+"observation_id": 677,
+"created": true,
+"verbatim": "scoped"
+},
+"glass.adj": {
+"adjudication_id": 693,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"glass.alias": {
+"term_id": "TERM-296",
+"alias": "store vindusflater",
+"language": "no",
+"route": "observation",
+"form_id": 2836,
+"alias_type": "NARROWER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"sdoor.obs": {
+"observation_id": 678,
+"created": true,
+"verbatim": "scoped"
+},
+"sdoor.adj": {
+"adjudication_id": 694,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"sdoor.alias": {
+"term_id": "TERM-145",
+"alias": "Lydisolerende dører",
+"language": "no",
+"route": "observation",
+"form_id": 2837,
+"alias_type": "NARROWER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"alarm.obs": {
+"observation_id": 679,
+"created": true,
+"verbatim": "scoped"
+},
+"alarm.adj": {
+"adjudication_id": 695,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"alarm.alias": {
+"term_id": "TERM-013",
+"alias": "Lys/vibrasjonsvarsel for brannalarm",
+"language": "no",
+"route": "observation",
+"form_id": 2838,
+"alias_type": "BROADER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"bell.obs": {
+"observation_id": 680,
+"created": true,
+"verbatim": "scoped"
+},
+"bell.adj": {
+"adjudication_id": 696,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"bell.alias": {
+"term_id": "TERM-169",
+"alias": "Lys/vibrasjonsvarsel for dørklokke",
+"language": "no",
+"route": "observation",
+"form_id": 2839,
+"alias_type": "BROADER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"loop.obs": {
+"observation_id": 681,
+"created": true,
+"verbatim": "scoped"
+},
+"loop.adj": {
+"adjudication_id": 697,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"loop.alias": {
+"term_id": "TERM-006",
+"alias": "Teleslynge",
+"language": "no",
+"route": "observation",
+"form_id": 2840,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"info.obs": {
+"observation_id": 682,
+"created": true,
+"verbatim": "scoped"
+},
+"info.adj": {
+"adjudication_id": 698,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"info.alias": {
+"term_id": "TERM-327",
+"alias": "informasjon om mulige løsninger",
+"language": "no",
+"route": "observation",
+"form_id": 2841,
+"alias_type": "NARROWER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"closed.obs": {
+"observation_id": 683,
+"created": true,
+"verbatim": "scoped"
+},
+"closed.term": {
+"term_id": "TERM-328",
+"canonical_en": "room that can be closed off with a door",
+"adjudication_id": 699,
+"from_surface_form": "rom med dører som kan lukkes",
+"from_ref_id": "REF-01162",
+"form_id": 2842,
+"form": "rom med dører som kan lukkes",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"closed.decl": {
+"term_id": "TERM-328",
+"canonical_en": "room that can be closed off with a door",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-7-topics-no",
+"dry_run": false
+},
+"lobby.obs": {
+"observation_id": 684,
+"created": true,
+"verbatim": "scoped"
+},
+"lobby.term": {
+"term_id": "TERM-329",
+"canonical_en": "entrance lobby inside a home",
+"adjudication_id": 700,
+"from_surface_form": "vindfang",
+"from_ref_id": "REF-01162",
+"form_id": 2843,
+"form": "vindfang",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"lobby.decl": {
+"term_id": "TERM-329",
+"canonical_en": "entrance lobby inside a home",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-7-topics-no",
+"dry_run": false
+},
+"noisyapp.obs": {
+"observation_id": 685,
+"created": true,
+"verbatim": "scoped"
+},
+"noisyapp.term": {
+"term_id": "TERM-330",
+"canonical_en": "quiet appliances and technical installations",
+"adjudication_id": 701,
+"from_surface_form": "tekniske installasjoner som støyer minst mulig",
+"from_ref_id": "REF-01162",
+"form_id": 2844,
+"form": "tekniske installasjoner som støyer minst mulig",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"noisyapp.decl": {
+"term_id": "TERM-330",
+"canonical_en": "quiet appliances and technical installations",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-7-topics-no",
+"dry_run": false
+},
+"where.obs": {
+"observation_id": 686,
+"created": true,
+"verbatim": "scoped"
+},
+"where.adj": {
+"adjudication_id": 702,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"rich.obs": {
+"observation_id": 687,
+"created": true,
+"verbatim": "scoped"
+},
+"rich.adj": {
+"adjudication_id": 703,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"seq.obs": {
+"observation_id": 688,
+"created": true,
+"verbatim": "scoped"
+},
+"seq.adj": {
+"adjudication_id": 704,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"seq.alias": {
+"term_id": "TERM-232",
+"alias": "regular sequence",
+"language": "en",
+"route": "observation",
+"form_id": 2845,
+"alias_type": "NARROWER",
+"jurisdiction": "CHN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"edge.obs": {
+"observation_id": 689,
+"created": true,
+"verbatim": "scoped"
+},
+"edge.adj": {
+"adjudication_id": 705,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"edge.alias": {
+"term_id": "TERM-217",
+"alias": "width of boundary",
+"language": "en",
+"route": "observation",
+"form_id": 2846,
+"alias_type": "NARROWER",
+"jurisdiction": "CHN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"green.obs": {
+"observation_id": 690,
+"created": true,
+"verbatim": "scoped"
+},
+"green.term": {
+"term_id": "TERM-331",
+"canonical_en": "landscape greenery",
+"adjudication_id": 706,
+"from_surface_form": "landscape greenery",
+"from_ref_id": "REF-01106",
+"form_id": 2847,
+"form": "landscape greenery",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"green.decl": {
+"term_id": "TERM-331",
+"canonical_en": "landscape greenery",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-7-topics-no",
+"dry_run": false
+},
+"sepveh.obs": {
+"observation_id": 691,
+"created": true,
+"verbatim": "scoped"
+},
+"sepveh.term": {
+"term_id": "TERM-332",
+"canonical_en": "pedestrian–vehicle segregation",
+"adjudication_id": 707,
+"from_surface_form": "pedestrian–vehicle segregation",
+"from_ref_id": "REF-01106",
+"form_id": 2848,
+"form": "pedestrian–vehicle segregation",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"sepveh.decl": {
+"term_id": "TERM-332",
+"canonical_en": "pedestrian–vehicle segregation",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-7-topics-no",
+"dry_run": false
+}
+}

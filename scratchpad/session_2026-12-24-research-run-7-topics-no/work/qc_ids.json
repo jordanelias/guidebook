@@ -1,0 +1,1845 @@
+{
+"tierG": {
+"ref_id": "REF-01161",
+"field": "evidence_type",
+"changed": true,
+"was_chars": 4,
+"now_chars": 11,
+"type_was": "grey",
+"type_now": "standard_eb",
+"scope_was": "intrinsic",
+"scope_now": "national",
+"tier_was": 3,
+"tier_now": 2,
+"nulled": [],
+"ledger_segment": "2026-12-24 evidence_type CORRECTED (Critic, pass 30, finding 627: the publisher is the Norwegian research laboratory for universal design; its own page (PDF p. 111) says that it takes on research and gives courses in universal design. By the reading recorded under OD-175 (owner, 2026-12-24: 'those should be t2, actually') a report of an institute whose subject is accessibility or inclusive design is tier 2. That a university college owns it tells it apart from nothing: REF-00468 is of a university's centre too). Replaced text was: 'grey'. scope 'intrinsic' -> 'national'; tier 3 -> 2, derived from (evidence_type, scope) by the ratified ladder in the same statement as the type."
+},
+"greyG": {
+"ref_id": "REF-01161",
+"field": "grey_flag",
+"changed": true,
+"was_chars": 1,
+"now_chars": 1
+},
+"noteG": {
+"ref_id": "REF-01161",
+"field": "notes",
+"changed": true,
+"was_chars": 0,
+"now_chars": 638
+},
+"greyT": {
+"ref_id": "REF-01162",
+"field": "grey_reason",
+"changed": true,
+"was_chars": 327,
+"now_chars": 574
+},
+"noteT": {
+"ref_id": "REF-01162",
+"field": "notes",
+"changed": true,
+"was_chars": 0,
+"now_chars": 795
+},
+"s477": {
+"exec_id": 477,
+"appended": true,
+"chars": 825,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"g.stop10": {
+"extraction_id": 1949,
+"ref_id": "REF-01161",
+"parameter_id": 12,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6220,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6221,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6222,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "en person som ga seg etter 10 kjørte meter",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+282
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"g.stop10.tr": {
+"translation_id": 1890,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.done14": {
+"extraction_id": 1950,
+"ref_id": "REF-01161",
+"parameter_id": 12,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6223,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6224,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6225,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "4 personer som gav seg etter 24 kjørte meter, 2 som gav seg etter 48 meter, og 14 personer som fullførte 60 meter kjørelengde uten hvile",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+283
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"g.done14.tr": {
+"translation_id": 1891,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.m20": {
+"extraction_id": 1951,
+"ref_id": "REF-01161",
+"parameter_id": 12,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6226,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6227,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6228,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "58.3",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"g.m20.tr": {
+"translation_id": 1892,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.m15": {
+"extraction_id": 1952,
+"ref_id": "REF-01161",
+"parameter_id": 12,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6229,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6230,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6231,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "54.6",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"g.m15.tr": {
+"translation_id": 1893,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.m12": {
+"extraction_id": 1953,
+"ref_id": "REF-01161",
+"parameter_id": 12,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6232,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6233,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6234,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "52.4",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"g.m12.tr": {
+"translation_id": 1894,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.m10": {
+"extraction_id": 1954,
+"ref_id": "REF-01161",
+"parameter_id": 12,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6235,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6236,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6237,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "49.6",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"g.m10.tr": {
+"translation_id": 1895,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.m857": {
+"extraction_id": 1955,
+"ref_id": "REF-01161",
+"parameter_id": 12,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6238,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6239,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6240,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "45.5",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"g.m857.tr": {
+"translation_id": 1896,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.spasm": {
+"extraction_id": 1956,
+"ref_id": "REF-01161",
+"parameter_id": 3,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6241,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6242,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6243,
+"lens": "icf_code",
+"code": "b280"
+},
+{
+"link_id": 6244,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "ga seg på grunn av risikoen for spasmesmerter",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+284
+],
+"siblings_for_this_subject": 12,
+"dry_run": false
+},
+"g.spasm.tr": {
+"translation_id": 1897,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.great": {
+"extraction_id": 1957,
+"ref_id": "REF-01161",
+"parameter_id": null,
+"provision_term_id": "TERM-263",
+"lens": [
+{
+"link_id": 6245,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6246,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6247,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "to personer som rapporterte «Stor» risiko",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+285
+],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"g.great.tr": {
+"translation_id": 1898,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.worry": {
+"extraction_id": 1958,
+"ref_id": "REF-01161",
+"parameter_id": null,
+"provision_term_id": "TERM-263",
+"lens": [
+{
+"link_id": 6248,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6249,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6250,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "var resultatet urovekkende",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+286
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"g.worry.tr": {
+"translation_id": 1899,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.pwslide": {
+"extraction_id": 1959,
+"ref_id": "REF-01161",
+"parameter_id": null,
+"provision_term_id": "TERM-263",
+"lens": [
+{
+"link_id": 6251,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6252,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6253,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "En elektrisk rullestol på mellom 100 og 200 kg, vil skli også på rettmark hvis det er glatt",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+287
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"g.pwslide.tr": {
+"translation_id": 1900,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"ret1868": {
+"extraction_id": 1868,
+"retired": true,
+"retired_at": "2026-12-24 14:04",
+"dry_run": false
+},
+"g.sliderisk2": {
+"extraction_id": 1960,
+"ref_id": "REF-01161",
+"parameter_id": null,
+"provision_term_id": "TERM-263",
+"lens": [
+{
+"link_id": 6254,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6255,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6256,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "man risikerer å skli, og at kjøremønster og rullestolmerker har betydning",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+288
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"g.sliderisk2.tr": {
+"translation_id": 1901,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g845": {
+"gap_id": "GAP-845",
+"appended": true,
+"status": "OPEN",
+"chars": 1252
+},
+"g.hurt": {
+"extraction_id": 1961,
+"ref_id": "REF-01161",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6257,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6258,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 6259,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6260,
+"lens": "icf_code",
+"code": "b280"
+},
+{
+"link_id": 6261,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "For enkelte funksjonshemninger kan dette være svært smertefullt",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+289
+],
+"siblings_for_this_subject": 25,
+"dry_run": false
+},
+"g.hurt.tr": {
+"translation_id": 1902,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.jam": {
+"extraction_id": 1962,
+"ref_id": "REF-01161",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6262,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6263,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 6264,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6265,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Rullestolen kan kile seg fast i korridoren",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+290
+],
+"siblings_for_this_subject": 26,
+"dry_run": false
+},
+"g.jam.tr": {
+"translation_id": 1903,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.balance": {
+"extraction_id": 1963,
+"ref_id": "REF-01161",
+"parameter_id": 30,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6266,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6267,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 6268,
+"lens": "icf_code",
+"code": "d450"
+},
+{
+"link_id": 6269,
+"lens": "needs_code",
+"code": "A-REACH"
+},
+{
+"link_id": 6270,
+"lens": "needs_code",
+"code": "A-STABLE"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"COM",
+"LMB",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "Med dårlig balanse kan dette være problematisk, og også risikabelt",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+291
+],
+"siblings_for_this_subject": 5,
+"dry_run": false
+},
+"g.balance.tr": {
+"translation_id": 1904,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.open5": {
+"extraction_id": 1964,
+"ref_id": "REF-01161",
+"parameter_id": 30,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6271,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6272,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 6273,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6274,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "5",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [
+292
+],
+"siblings_for_this_subject": 6,
+"dry_run": false
+},
+"g.open5.tr": {
+"translation_id": 1905,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.pushside": {
+"extraction_id": 1965,
+"ref_id": "REF-01161",
+"parameter_id": 30,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6275,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6276,
+"lens": "icf_code",
+"code": "d445"
+},
+{
+"link_id": 6277,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6278,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "har avstanden mellom dør og vegg svært liten betydning ved forsering av døren med slagåpningen",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"g.pushside.tr": {
+"translation_id": 1906,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.risk160": {
+"extraction_id": 1966,
+"ref_id": "REF-01161",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6279,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6280,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6281,
+"lens": "needs_code",
+"code": "A-REACH"
+},
+{
+"link_id": 6282,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "160",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [
+293
+],
+"siblings_for_this_subject": 27,
+"dry_run": false
+},
+"g.risk160.tr": {
+"translation_id": 1907,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.risk170": {
+"extraction_id": 1967,
+"ref_id": "REF-01161",
+"parameter_id": 4,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6283,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6284,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6285,
+"lens": "needs_code",
+"code": "A-REACH"
+},
+{
+"link_id": 6286,
+"lens": "needs_code",
+"code": "A-AT"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "170",
+"figure_role": "finding",
+"comparator": "=",
+"relation_ids": [
+294
+],
+"siblings_for_this_subject": 28,
+"dry_run": false
+},
+"g.risk170.tr": {
+"translation_id": 1908,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g844": {
+"gap_id": "GAP-844",
+"appended": true,
+"status": "OPEN",
+"chars": 1463
+},
+"g.circDK": {
+"extraction_id": 1968,
+"ref_id": "REF-01161",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6287,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6288,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6289,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "130",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"g.circDK.tr": {
+"translation_id": 1909,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g.circSE": {
+"extraction_id": 1969,
+"ref_id": "REF-01161",
+"parameter_id": 5,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6290,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 6291,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 6292,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "numerical",
+"claimed_value": "130",
+"figure_role": "claim",
+"comparator": ">=",
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"g.circSE.tr": {
+"translation_id": 1910,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"g846": {
+"gap_id": "GAP-846",
+"appended": true,
+"status": "OPEN",
+"chars": 1283
+},
+"sq.obs": {
+"observation_id": 692,
+"created": true,
+"verbatim": "scoped"
+},
+"sq.term": {
+"term_id": "TERM-333",
+"canonical_en": "sound quality of a home",
+"adjudication_id": 708,
+"from_surface_form": "lydkvaliteten i egen bolig",
+"from_ref_id": "REF-01162",
+"form_id": 2849,
+"form": "lydkvaliteten i egen bolig",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"sq.decl": {
+"term_id": "TERM-333",
+"canonical_en": "sound quality of a home",
+"declined": true,
+"reason": "A judgement or a service, not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-7-topics-no",
+"dry_run": false
+},
+"t.four": {
+"extraction_id": 1970,
+"ref_id": "REF-01162",
+"parameter_id": null,
+"provision_term_id": "TERM-333",
+"lens": [
+{
+"link_id": 6293,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6294,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6295,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Kun 4 % oppgav at lydkvaliteten var dårlig",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"t.four.tr": {
+"translation_id": 1911,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.fewlink": {
+"extraction_id": 1971,
+"ref_id": "REF-01162",
+"parameter_id": null,
+"provision_term_id": "TERM-333",
+"lens": [
+{
+"link_id": 6296,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6297,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6298,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "var det få som koblet dette til dårlig lydkvalitet i boligen",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 1,
+"dry_run": false
+},
+"t.fewlink.tr": {
+"translation_id": 1912,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.little": {
+"extraction_id": 1972,
+"ref_id": "REF-01162",
+"parameter_id": null,
+"provision_term_id": "TERM-333",
+"lens": [
+{
+"link_id": 6299,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6300,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6301,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "den bygningsmessige utformingen av boligen i liten grad ble oppfattet som et stort problem",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"t.little.tr": {
+"translation_id": 1913,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.calm": {
+"extraction_id": 1973,
+"ref_id": "REF-01162",
+"parameter_id": null,
+"provision_term_id": "TERM-013",
+"lens": [
+{
+"link_id": 6302,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6303,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6304,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+},
+{
+"link_id": 6305,
+"lens": "needs_code",
+"code": "A-TACTILE"
+}
+],
+"identities_proposed": [
+"DEAF",
+"DEAFBLIND"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "De fleste er «sjelden/aldri» bekymret eller utrygg på grunn av sin reduserte hørsel",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 2,
+"dry_run": false
+},
+"t.calm.tr": {
+"translation_id": 1914,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.home60": {
+"extraction_id": 1974,
+"ref_id": "REF-01162",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6306,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6307,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6308,
+"lens": "icf_code",
+"code": "d310"
+},
+{
+"link_id": 6309,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+},
+{
+"link_id": 6310,
+"lens": "needs_code",
+"code": "A-EFFORT"
+}
+],
+"identities_proposed": [
+"COM",
+"DEAF",
+"MS",
+"PAIN"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "Rundt 60 % oppgir at de «alltid/ofte» blir sliten når de har venner eller familie på besøk hjemme",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+295
+],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"t.home60.tr": {
+"translation_id": 1915,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.kitchen": {
+"extraction_id": 1975,
+"ref_id": "REF-01162",
+"parameter_id": 14,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6311,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6312,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6313,
+"lens": "icf_code",
+"code": "d310"
+},
+{
+"link_id": 6314,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "kjøkkenet ofte er det vanskeligste rommet",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+296
+],
+"siblings_for_this_subject": 4,
+"dry_run": false
+},
+"t.kitchen.tr": {
+"translation_id": 1916,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.lessmusic": {
+"extraction_id": 1976,
+"ref_id": "REF-01162",
+"parameter_id": 45,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6315,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6316,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6317,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "noe mindre av høy musikk med bass og trommer gjennom vegg/gulv/tak og trinnlyd fra naboer som bor over",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 3,
+"dry_run": false
+},
+"t.lessmusic.tr": {
+"translation_id": 1917,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.hlfrt": {
+"extraction_id": 1977,
+"ref_id": "REF-01162",
+"parameter_id": 7,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6318,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6319,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6320,
+"lens": "icf_code",
+"code": "d310"
+},
+{
+"link_id": 6321,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "etterklangstiden er så lang at indirekte lyd vanskeliggjør taleoppfattelse",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+297
+],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"t.hlfrt.tr": {
+"translation_id": 1918,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"t.mcask": {
+"extraction_id": 1978,
+"ref_id": "REF-01162",
+"parameter_id": 7,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 6322,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6323,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6324,
+"lens": "icf_code",
+"code": "d310"
+},
+{
+"link_id": 6325,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "boliger bør få samme krav til etterklangstid som offentlige bygninger",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 9,
+"dry_run": false
+},
+"t.mcask.tr": {
+"translation_id": 1919,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"adv.obs": {
+"observation_id": 693,
+"created": true,
+"verbatim": "scoped"
+},
+"adv.term": {
+"term_id": "TERM-334",
+"canonical_en": "advice on adapting the home",
+"adjudication_id": 709,
+"from_surface_form": "informasjon om aktuelle løsninger, og individuell hjelp",
+"from_ref_id": "REF-01162",
+"form_id": 2850,
+"form": "informasjon om aktuelle løsninger, og individuell hjelp",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"adv.decl": {
+"term_id": "TERM-334",
+"canonical_en": "advice on adapting the home",
+"declined": true,
+"reason": "A judgement or a service, not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-7-topics-no",
+"dry_run": false
+},
+"ret1948": {
+"extraction_id": 1948,
+"retired": true,
+"retired_at": "2026-12-24 14:04",
+"dry_run": false
+},
+"t.advise": {
+"extraction_id": 1979,
+"ref_id": "REF-01162",
+"parameter_id": null,
+"provision_term_id": "TERM-334",
+"lens": [
+{
+"link_id": 6326,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 6327,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 6328,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "etterlyste mer informasjon om mulige løsninger",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"t.advise.tr": {
+"translation_id": 1920,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"adj682": {
+"adjudication_id": 710,
+"outcome": "NAMES-EXISTING",
+"contested": true
+},
+"s473b": {
+"exec_id": 473,
+"appended": true,
+"chars": 795,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"s474b": {
+"exec_id": 474,
+"appended": true,
+"chars": 583,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"s477b": {
+"exec_id": 477,
+"appended": true,
+"chars": 1198,
+"harm_finding_raised": false,
+"target_evidence_type": null,
+"origin": null,
+"mined_ref_id": null,
+"origin_pass_id": null,
+"cleared_target": null,
+"result_artefacts_added": 0,
+"absence_class": null,
+"deferred_reason": null
+},
+"def328": {
+"term_id": "TERM-328",
+"field": "definition",
+"changed": true
+},
+"def329": {
+"term_id": "TERM-329",
+"field": "definition",
+"changed": true
+},
+"def330": {
+"term_id": "TERM-330",
+"field": "definition",
+"changed": true
+},
+"def331": {
+"term_id": "TERM-331",
+"field": "definition",
+"changed": true
+},
+"def332": {
+"term_id": "TERM-332",
+"field": "definition",
+"changed": true
+},
+"cmp1863": {
+"extraction_id": 1863,
+"field": "comparator",
+"old": ">=",
+"new": "=",
+"changed": true,
+"dry_run": false
+},
+"root1853": {
+"extraction_id": 1853,
+"field": "root_type",
+"old": "measurement_primary",
+"new": "derived_calculation",
+"changed": true,
+"dry_run": false
+},
+"root1898": {
+"extraction_id": 1898,
+"field": "root_type",
+"old": "untraced",
+"new": "measurement_primary",
+"changed": true,
+"dry_run": false
+},
+"rref1898": {
+"extraction_id": 1898,
+"field": "root_ref_id",
+"old": null,
+"new": "REF-00468",
+"changed": true,
+"dry_run": false
+},
+"jur1896": {
+"extraction_id": 1896,
+"field": "jurisdiction",
+"old": "NOR",
+"new": "GBR",
+"changed": true,
+"dry_run": false
+},
+"jur1897": {
+"extraction_id": 1897,
+"field": "jurisdiction",
+"old": "NOR",
+"new": "GBR",
+"changed": true,
+"dry_run": false
+},
+"jur1898": {
+"extraction_id": 1898,
+"field": "jurisdiction",
+"old": "NOR",
+"new": "USA",
+"changed": true,
+"dry_run": false
+},
+"root1921": {
+"extraction_id": 1921,
+"field": "root_type",
+"old": "participatory_finding",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"root1922": {
+"extraction_id": 1922,
+"field": "root_type",
+"old": "participatory_finding",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"root1924": {
+"extraction_id": 1924,
+"field": "root_type",
+"old": "participatory_finding",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"root1930": {
+"extraction_id": 1930,
+"field": "root_type",
+"old": "participatory_finding",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"root1933": {
+"extraction_id": 1933,
+"field": "root_type",
+"old": "participatory_finding",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"root1935": {
+"extraction_id": 1935,
+"field": "root_type",
+"old": "participatory_finding",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"root1938": {
+"extraction_id": 1938,
+"field": "root_type",
+"old": "participatory_finding",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"root1939": {
+"extraction_id": 1939,
+"field": "root_type",
+"old": "participatory_finding",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"root1840": {
+"extraction_id": 1840,
+"field": "root_type",
+"old": "measurement_primary",
+"new": "participatory_finding",
+"changed": true,
+"dry_run": false
+},
+"root1845": {
+"extraction_id": 1845,
+"field": "root_type",
+"old": "measurement_primary",
+"new": "participatory_finding",
+"changed": true,
+"dry_run": false
+},
+"root1842": {
+"extraction_id": 1842,
+"field": "root_type",
+"old": "measurement_primary",
+"new": "committee_assertion",
+"changed": true,
+"dry_run": false
+},
+"pmA": {
+"match_id": "session_2026-12-24-resea-REF-01106-BLIND",
+"changed": true,
+"match_grade": "PARTIAL"
+},
+"root1757": {
+"extraction_id": 1757,
+"field": "root_type",
+"old": "committee_assertion",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+}
+}

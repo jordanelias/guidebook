@@ -1,0 +1,49 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-24-research-run-7-topics-no",
+ "artifact": "sessions/session_2026-12-24-research-run-7-topics-no.md",
+ "doctrine_sha": "5ac63f5",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-24-research-run-7-topics-no.md",
+   "reason": "The record covers one research run on two topics in Norwegian: ten searches planned before they were fired, three sources read whole and judged, two of them newly admitted, translations reviewed by other instances, one independent critic (adversarial pass 30), and an adjudication by an instance that wrote none of the first rows, with every decision recorded."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The first migration filed the Gjøvik test report as grey although a recorded reading of an owner answer files a report of an institute for universal design as tier 2; regraded."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The first migration did not name the association of hard-of-hearing people as a partner in the report on sound at home; its source cells now do."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The first migration recorded what the test report accepts and not that people gave up at the slope it accepts; twelve rows were added."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Both reports were read from text extracted outside the retrieval log minutes before the logged text was written; the PDFs themselves had been logged first."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Leads staged earlier for the two topics were not settled before new searches were made."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Cells that no verb reaches were changed by hand on the scratch copy, one logged line per cell, and reached the database by migration."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The adjudicator did not read every page of the sources, and the repairs were not read by a second critic."
+  }
+ ],
+ "bias_direction": "Circulation in Norway rests on one laboratory's tests, made for the authority that wished to revise the rule, with few people of each kind and none who cannot live at home; the disabled people's organisations that objected are staged and not read. Sound rests on members of one association who mostly hear with aids; Deaf people who sign are not heard.",
+ "independent_reviewer_counterclaim": "The strongest objection is that the run took over what the test report concludes and left out what its tables show against it: people who gave up at the slope it accepts, and chairs that could not be turned in the width it accepts. The first is repaired; the second stood in a gap and one row from the start.",
+ "verdict": "DEVIATION-LOGGED"
+}
