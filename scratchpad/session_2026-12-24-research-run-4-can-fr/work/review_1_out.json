@@ -1,0 +1,26 @@
+{
+ "read": 94,
+ "corrections": [
+  {
+   "translation_id": 1090,
+   "corrected_english": "We just want a calm environment, non-smoking, no perfume, dimmed lights, not fluorescent lights everywhere",
+   "reason": "In everyday French, 'néons' means fluorescent tube lights, not neon lights; the report elsewhere names fluorescent lighting as the discomfort."
+  },
+  {
+   "translation_id": 1106,
+   "corrected_english": "Having a meeting place close by, within the home setting itself, lets people easily go back and forth between being alone and being with others",
+   "reason": "'à même le chez-soi' means within the home setting itself, not 'close to one's own home'; it was rendered 'in the home itself' in 1097."
+  },
+  {
+   "translation_id": 1152,
+   "corrected_english": "The door must have a glazed vision panel on the handle side",
+   "reason": "'regard vitré' is a vision panel (glazing to see through); 'glazed panel' loses that meaning."
+  }
+ ],
+ "setting_problems": [
+  {
+   "source_row_key": "1083",
+   "problem": "Setting limits the finding to shared areas of residential buildings and the neighbourhood; the French says 'à même leur lieu de résidence et dans le quartier' (the place of residence as a whole), and the shared areas appear only in an example about appliances."
+  }
+ ]
+}

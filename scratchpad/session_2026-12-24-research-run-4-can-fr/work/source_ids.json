@@ -1,0 +1,102 @@
+{
+"A": {
+"ref_id": "REF-01139",
+"linked_slug": "visual-impairment-built-environment",
+"local_ref_id": "7",
+"dry_run": false
+},
+"B": {
+"ref_id": "REF-01140",
+"linked_slug": "ndv-aut-built-environment-quantified-thresholds",
+"local_ref_id": "1",
+"dry_run": false
+},
+"C": {
+"ref_id": "REF-01141",
+"linked_slug": "ot-cpg-built-environment",
+"local_ref_id": "1",
+"dry_run": false
+},
+"Ac": {
+"ref_id": "REF-01139",
+"corrected": [
+{
+"field": "contributor",
+"was": null,
+"now": "Regroupement des aveugles et amblyopes du Montréal métropolitain"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Poulin, Serge"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Deschêsnes, Annie"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Évrard, Anne"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Fortin, Lucie"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Fortin, Madeleine"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Senécal, Marie-Josée"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Frenette, Benoît"
+}
+],
+"dry_run": false
+},
+"Bc": {
+"ref_id": "REF-01140",
+"corrected": [
+{
+"field": "contributor",
+"was": null,
+"now": "Giroux, Mathieu"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Guerrero, Lucilla"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Godbout, Roger"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Forgeot d’Arc, Baudouin"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "LaSalle, Virginie"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Courcy, Isabelle"
+}
+],
+"dry_run": false
+}
+}

@@ -1,0 +1,762 @@
+[
+{
+"translation_id": 1175,
+"source_table": "source_value_extractions",
+"source_row_key": "1159",
+"french": "Pour tout l’escalier, les volées de marches doivent être droites et les marches doivent être régulières (même largeur, même hauteur et même profondeur).",
+"english": "For the whole stair, the flights of steps must be straight and the steps must be regular (same width, same height and same depth).",
+"setting": "stair inside a building; for an existing irregular stair the source asks for a handrail that leads to its regular part; minimum criterion in new buildings"
+},
+{
+"translation_id": 1176,
+"source_table": "source_value_extractions",
+"source_row_key": "1160",
+"french": "Placer l'escalier non-cloisonné de façon perpendiculaire à la circulation. Éviter de le placer en diagonale ou directement dans la zone de circulation.",
+"english": "Place an open stair at right angles to the circulation. Avoid placing it diagonally or directly in the circulation area.",
+"setting": "open stair beside a route; minimum criterion in new buildings"
+},
+{
+"translation_id": 1177,
+"source_table": "source_value_extractions",
+"source_row_key": "1161",
+"french": "La profondeur des marches doit être d’au moins 280 mm et d’au plus 355 mm",
+"english": "The depth of the steps must be at least 280 mm and at most 355 mm",
+"setting": "stair inside a building; the source asks the same of outdoor stairs; minimum criterion in new buildings"
+},
+{
+"translation_id": 1178,
+"source_table": "source_value_extractions",
+"source_row_key": "1162",
+"french": "La hauteur des contremarches doit être d’au moins 125 mm et d’au plus 180 mm.",
+"english": "The height of the risers must be at least 125 mm and at most 180 mm.",
+"setting": "stair inside a building; the source asks the same of outdoor stairs; minimum criterion in new buildings"
+},
+{
+"translation_id": 1179,
+"source_table": "source_value_extractions",
+"source_row_key": "1163",
+"french": "Les contremarches doivent être pleines.",
+"english": "The risers must be closed.",
+"setting": "stair inside a building; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1180,
+"source_table": "source_value_extractions",
+"source_row_key": "1164",
+"french": "La saillie du nez de marche doit être d’au moins 8 mm et d’au plus 13 mm.",
+"english": "The projection of the step nosing must be at least 8 mm and at most 13 mm.",
+"setting": "stair inside a building; the nosing is rounded; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1181,
+"source_table": "source_value_extractions",
+"source_row_key": "1165",
+"french": "Signaler l'approche d’un escalier descendant en installant, sur le palier du haut, une surface avertissante tactile, antidérapante, munie de dômes tronqués conformes à l’Americans with Disabilities Act.",
+"english": "Signal the approach of a descending stair by installing, on the top landing, a tactile warning surface, non-slip, with truncated domes that conform to the Americans with Disabilities Act.",
+"setting": "top landing of an open stair that lies in the area of movement; recommended for every stair; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1182,
+"source_table": "source_value_extractions",
+"source_row_key": "1166",
+"french": "Elle doit être d’une largeur de 600 mm et d’une longueur égale à la largeur de l’escalier, débutant à 300 mm de la première marche",
+"english": "It is to be 600 mm wide and as long as the stair is wide, beginning 300 mm from the first step",
+"setting": "warning surface with truncated domes on the top landing of an open stair in the area of movement; recommended for every stair; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1183,
+"source_table": "source_value_extractions",
+"source_row_key": "1167",
+"french": "Elle doit être d’une largeur de 600 mm et d’une longueur égale à la largeur de l’escalier, débutant à 300 mm de la première marche",
+"english": "It is to be 600 mm wide and as long as the stair is wide, beginning 300 mm from the first step",
+"setting": "warning surface with truncated domes on the top landing of an open stair in the area of movement; recommended for every stair; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1184,
+"source_table": "source_value_extractions",
+"source_row_key": "1168",
+"french": "La surface doit être d’une couleur permettant un contraste d’au moins 70% avec la couleur du revêtement de sol adjacent ou doit être de couleur « jaune sécurité »",
+"english": "The surface must be of a colour that gives a contrast of at least 70% with the colour of the adjacent floor covering or must be \"safety yellow\"",
+"setting": "tactile warning surface against the floor beside it; contrast as the source defines it, (B1 - B2) x 100 / B1, not a difference of reflectance points; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1185,
+"source_table": "source_value_extractions",
+"source_row_key": "1169",
+"french": "mesurer 50 mm côté marche et 50 mm côté contremarche, sur toute la longueur de la marche",
+"english": "measure 50 mm on the tread side and 50 mm on the riser side, along the whole length of the step",
+"setting": "nosing of a new stair, and of an existing one where possible: this width on the tread and again on the riser; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1186,
+"source_table": "source_value_extractions",
+"source_row_key": "1170",
+"french": "avoir 50 mm de largeur, sur toute la longueur de la marche",
+"english": "be 50 mm wide, along the whole length of the step",
+"setting": "warning strip at the edge of the first and last step of a flight of an existing stair, preferably of every step; minimum criterion in existing buildings"
+},
+{
+"translation_id": 1187,
+"source_table": "source_value_extractions",
+"source_row_key": "1171",
+"french": "Pour une courte volée ou dans le cas de marches irrégulières, favoriser la couleur « jaune sécurité » sur le nez ou le bord de chaque marche.",
+"english": "For a short flight or in the case of irregular steps, favour the colour \"safety yellow\" on the nosing or edge of each step.",
+"setting": "short flights and irregular steps; on long flights the yellow is kept for the first and last step; recommended criterion, new buildings and renovation"
+},
+{
+"translation_id": 1188,
+"source_table": "source_value_extractions",
+"source_row_key": "1172",
+"french": "être à une hauteur d’au moins 865 mm et d’au plus 965 mm du sol",
+"english": "be at a height of at least 865 mm and at most 965 mm from the floor",
+"setting": "handrails of a stair; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1189,
+"source_table": "source_value_extractions",
+"source_row_key": "1173",
+"french": "être à une distance d’au moins 40 mm du mur et de 60 mm si la surface du mur est rugueuse",
+"english": "be at a distance of at least 40 mm from the wall, and of 60 mm if the wall surface is rough",
+"setting": "handrail of a stair, smooth wall; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1190,
+"source_table": "source_value_extractions",
+"source_row_key": "1174",
+"french": "être à une distance d’au moins 40 mm du mur et de 60 mm si la surface du mur est rugueuse",
+"english": "be at a distance of at least 40 mm from the wall, and of 60 mm if the wall surface is rough",
+"setting": "handrail of a stair, rough wall; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1191,
+"source_table": "source_value_extractions",
+"source_row_key": "1175",
+"french": "être rondes ou de forme arrondie et avoir un diamètre d’au moins 30 mm et d’au plus 50 mm",
+"english": "be round or rounded in shape and have a diameter of at least 30 mm and at most 50 mm",
+"setting": "handrail of a stair; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1192,
+"source_table": "source_value_extractions",
+"source_row_key": "1176",
+"french": "se prolonger horizontalement de 300 mm à chaque extrémité.",
+"english": "extend horizontally by 300 mm at each end.",
+"setting": "handrail of a stair, beyond each end; its ends turn back to the wall or to a post; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1193,
+"source_table": "source_value_extractions",
+"source_row_key": "1177",
+"french": "Un escalier doit avoir une main courante de chaque côté, à moins que la largeur entre ces deux mains courantes soit inférieure à 860 mm.",
+"english": "A stair must have a handrail on each side, unless the width between these two handrails is less than 860 mm.",
+"setting": "stair; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1194,
+"source_table": "source_value_extractions",
+"source_row_key": "1178",
+"french": "être d’une couleur contrastant avec la couleur du mur adjacent; - être continues sur chaque palier",
+"english": "be of a colour that contrasts with the colour of the adjacent wall; - be continuous on each landing",
+"setting": "handrails of a stair; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1195,
+"source_table": "source_value_extractions",
+"source_row_key": "1179",
+"french": "L’accès à tout l’espace ayant une hauteur libre inférieure à 1980 mm (C) doit être bloqué sur tous les côtés par des éléments fixes, détectables par la canne blanche",
+"english": "Access to any space with a headroom of less than 1980 mm (C) must be blocked on all sides by fixed elements that a white cane can detect",
+"setting": "open space under a stair: where headroom is lower, access is barred by fixed elements; minimum criterion, new buildings and renovation; the source marks it (C), taken from the Quebec Construction Code of 2000"
+},
+{
+"translation_id": 1196,
+"source_table": "source_value_extractions",
+"source_row_key": "1180",
+"french": "L’éclairage général de base doit être régulier et (Fiche 7 : Éclairage): - d’au moins 200 lux; - de préférence, 400 lux.",
+"english": "The basic general lighting must be even and (Sheet 7: Lighting): - of at least 200 lux; - preferably, 400 lux.",
+"setting": "general lighting of a stair; 400 lux is recommended; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1197,
+"source_table": "source_value_extractions",
+"source_row_key": "1181",
+"french": "L’éclairage dirigé sur la surface des marches doit être : - d’au moins 300 lux; - de préférence, 600 lux.",
+"english": "The lighting directed at the surface of the steps must be: - at least 300 lux; - preferably, 600 lux.",
+"setting": "directed lighting on the steps of a stair; 600 lux is recommended; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1198,
+"source_table": "source_value_extractions",
+"source_row_key": "1182",
+"french": "être marqués d’une bande contrastante de 13 mm de largeur, de couleur « jaune sécurité ».",
+"english": "be marked with a contrasting strip 13 mm wide, in \"safety yellow\".",
+"setting": "strip at the back and both sides of each step of an escalator; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1199,
+"source_table": "source_value_extractions",
+"source_row_key": "1183",
+"french": "Un parcours alternatif doit être prévu à proximité de l’escalier mécanique ou du tapis roulant : escalier régulier, ascenseur, etc.",
+"english": "An alternative route must be provided near the escalator or moving walk: ordinary stair, lift, etc.",
+"setting": "beside an escalator or moving walk; an ordinary stair counts here, so this is another way than the escalator and not always a step-free one; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1200,
+"source_table": "source_value_extractions",
+"source_row_key": "1184",
+"french": "S’assurer que l’emplacement de l’ascenseur, des escaliers, des corridors, etc., soit uniforme d’un étage à l’autre, afin que leur localisation soit prévisible.",
+"english": "Ensure that the position of the lift, the stairs, the corridors, etc. is the same from one floor to another, so that their location is predictable.",
+"setting": "building of several floors; minimum criterion in new buildings"
+},
+{
+"translation_id": 1201,
+"source_table": "source_value_extractions",
+"source_row_key": "1185",
+"french": "une aire libre d’au moins 2120 mm x 1800 mm devant l’ascenseur, centrée avec la porte",
+"english": "a clear area of at least 2120 mm x 1800 mm in front of the lift, centred on the door",
+"setting": "in front of a lift on each floor; the longer side; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1202,
+"source_table": "source_value_extractions",
+"source_row_key": "1186",
+"french": "une aire libre d’au moins 2120 mm x 1800 mm devant l’ascenseur, centrée avec la porte",
+"english": "a clear area of at least 2120 mm x 1800 mm in front of the lift, centred on the door",
+"setting": "in front of a lift on each floor; the shorter side; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1203,
+"source_table": "source_value_extractions",
+"source_row_key": "1187",
+"french": "être placés à une hauteur d’environ 1070 mm",
+"english": "be placed at a height of about 1070 mm",
+"setting": "call buttons of a lift; the source says about; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1204,
+"source_table": "source_value_extractions",
+"source_row_key": "1188",
+"french": "avoir un diamètre ou des dimensions d’au moins 19 mm",
+"english": "have a diameter or dimensions of at least 19 mm",
+"setting": "call buttons of a lift, on the landing; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1205,
+"source_table": "source_value_extractions",
+"source_row_key": "1189",
+"french": "ne pas être de type thermosensible; - être munis d’un voyant lumineux s’allumant dès que l’appel a été enregistré",
+"english": "not be of the heat-sensitive type; - be fitted with a light that comes on as soon as the call has been registered",
+"setting": "buttons of a lift, on the landing and in the car; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1206,
+"source_table": "source_value_extractions",
+"source_row_key": "1190",
+"french": "être centré sur chacun des jambages de la porte d’ascenseur (C), le centre à une hauteur de 1500 mm",
+"english": "be centred on each jamb of the lift door (C), the centre at a height of 1500 mm",
+"setting": "sign that names the floor, on both jambs of a lift door; height of its centre; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1207,
+"source_table": "source_value_extractions",
+"source_row_key": "1191",
+"french": "avoir un fini mat et être d’une couleur contrastant d’au moins 70% avec la couleur du jambage",
+"english": "have a matt finish and be of a colour that contrasts by at least 70% with the colour of the jamb",
+"setting": "sign that names the floor against the jamb of a lift door; contrast as the source defines it, (B1 - B2) x 100 / B1, not a difference of reflectance points; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1208,
+"source_table": "source_value_extractions",
+"source_row_key": "1192",
+"french": "avec des chiffres arabes ou des lettres majuscules, hauteur entre 50 mm et 65 mm, relief entre 1 mm et 1,5 mm",
+"english": "with Arabic numerals or capital letters, height between 50 mm and 65 mm, relief between 1 mm and 1.5 mm",
+"setting": "sign that names the floor at a lift door, read by sight and touch; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1209,
+"source_table": "source_value_extractions",
+"source_row_key": "1193",
+"french": "avec une signalisation en braille intégral placée directement sous les caractères visuels",
+"english": "with signage in uncontracted braille placed directly under the visual characters",
+"setting": "sign that names the floor at a lift door; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1210,
+"source_table": "source_value_extractions",
+"source_row_key": "1194",
+"french": "Les lanternes palières doivent émettre un signal visuel (témoin lumineux) et un signal sonore indiquant l’ouverture de la porte et le sens du déplacement de l’ascenseur.",
+"english": "The hall lanterns must give a visual signal (indicator light) and a sound signal showing that the door opens and which way the lift is going.",
+"setting": "at a lift door; one stroke for up and two for down; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1211,
+"source_table": "source_value_extractions",
+"source_row_key": "1195",
+"french": "être placées sur le jambage de la porte, à une hauteur de 1830 mm ou être centrées au-dessus de la porte, entre 2000 et 2400 mm de hauteur",
+"english": "be placed on the jamb of the door at a height of 1830 mm, or be centred above the door, between 2000 and 2400 mm high",
+"setting": "light signal of a lift's arrival, on the jamb of the door; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1212,
+"source_table": "source_value_extractions",
+"source_row_key": "1196",
+"french": "être placées sur le jambage de la porte, à une hauteur de 1830 mm ou être centrées au-dessus de la porte, entre 2000 et 2400 mm de hauteur",
+"english": "be placed on the jamb of the door at a height of 1830 mm, or be centred above the door, between 2000 and 2400 mm high",
+"setting": "light signal of a lift's arrival, centred above the door; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1213,
+"source_table": "source_value_extractions",
+"source_row_key": "1197",
+"french": "L’éclairage au palier, devant l’ascenseur, doit (Fiche 7 : Éclairage): - être d’au moins 200 lux; - de préférence, être de 400 lux",
+"english": "The lighting on the landing, in front of the lift, must (Sheet 7: Lighting): - be at least 200 lux; - preferably, be 400 lux",
+"setting": "landing in front of a lift; 400 lux is recommended; the same figures are given for the inside of the car (5.3); minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1214,
+"source_table": "source_value_extractions",
+"source_row_key": "1198",
+"french": "le contraste entre la couleur des murs et la couleur du plancher doit être d’au moins 70%",
+"english": "the contrast between the colour of the walls and the colour of the floor must be at least 70%",
+"setting": "walls against floor inside a lift car; contrast as the source defines it, (B1 - B2) x 100 / B1, not a difference of reflectance points; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1215,
+"source_table": "source_value_extractions",
+"source_row_key": "1199",
+"french": "être installée entre 800 et 920 mm de hauteur, à une distance d’au moins 40 mm de la paroi",
+"english": "be installed between 800 and 920 mm high, at a distance of at least 40 mm from the wall of the car",
+"setting": "handrail on the walls of a lift car that have no door; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1216,
+"source_table": "source_value_extractions",
+"source_row_key": "1200",
+"french": "être installée entre 800 et 920 mm de hauteur, à une distance d’au moins 40 mm de la paroi",
+"english": "be installed between 800 and 920 mm high, at a distance of at least 40 mm from the wall of the car",
+"setting": "handrail in a lift car; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1217,
+"source_table": "source_value_extractions",
+"source_row_key": "1201",
+"french": "Le panneau de commande doit avoir des boutons placés à une hauteur d’au moins 890 mm et d’au plus 1220 mm du sol.",
+"english": "The control panel must have buttons placed at a height of at least 890 mm and at most 1220 mm from the floor.",
+"setting": "buttons in a lift car; the upper limit is 1370 mm where there are more than 16 buttons; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1218,
+"source_table": "source_value_extractions",
+"source_row_key": "1202",
+"french": "Lorsque le panneau comporte plus de 16 boutons, la hauteur maximale est de 1370 mm",
+"english": "Where the panel has more than 16 buttons, the maximum height is 1370 mm",
+"setting": "buttons in a lift car with more than 16 buttons; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1219,
+"source_table": "source_value_extractions",
+"source_row_key": "1203",
+"french": "Les boutons du panneau de commande doivent: - avoir un diamètre ou des dimensions d’au moins 19 mm",
+"english": "The buttons of the control panel must: - have a diameter or dimensions of at least 19 mm",
+"setting": "buttons in a lift car; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1220,
+"source_table": "source_value_extractions",
+"source_row_key": "1204",
+"french": "hauteur 16 mm, largeur 9 mm et relief entre 1 mm et 1,5 mm",
+"english": "height 16 mm, width 9 mm and relief between 1 mm and 1.5 mm",
+"setting": "characters to the left of each button in a lift car, read by sight and touch; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1221,
+"source_table": "source_value_extractions",
+"source_row_key": "1205",
+"french": "annoncer l’étage par synthèse vocale, juste avant l’ouverture des portes (C)",
+"english": "announce the floor by synthesized voice, just before the doors open (C)",
+"setting": "lift car, together with a visual indicator; minimum criterion in new buildings, recommended in renovation; the source marks it (C), taken from the Quebec Construction Code of 2000"
+},
+{
+"translation_id": 1222,
+"source_table": "source_value_extractions",
+"source_row_key": "1206",
+"french": "tracer une ligne contrastante au sol pour indiquer le parcours à suivre",
+"english": "draw a contrasting line on the floor to show the route to follow",
+"setting": "routes inside a building; recommended criterion, new buildings and renovation"
+},
+{
+"translation_id": 1223,
+"source_table": "source_value_extractions",
+"source_row_key": "1207",
+"french": "La couleur des caractères ou des pictogrammes doit permettre un contraste d’au moins 70% avec la couleur du panneau. Le caractère blanc sur fond foncé permet en général une meilleure perception",
+"english": "The colour of the characters or pictograms must give a contrast of at least 70% with the colour of the panel. White characters on a dark ground generally allow better perception",
+"setting": "characters or pictograms against the panel of a sign; contrast as the source defines it, (B1 - B2) x 100 / B1, not a difference of reflectance points; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1224,
+"source_table": "source_value_extractions",
+"source_row_key": "1208",
+"french": "La couleur du panneau doit permettre un contraste d’au moins 70% avec la couleur du mur adjacent.",
+"english": "The colour of the panel must give a contrast of at least 70% with the colour of the adjacent wall.",
+"setting": "panel of a sign against the wall beside it; a coloured border may supply the contrast; contrast as the source defines it, (B1 - B2) x 100 / B1, not a difference of reflectance points; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1225,
+"source_table": "source_value_extractions",
+"source_row_key": "1209",
+"french": "Des polices de caractères simples et réguliers doivent être utilisées, par exemple : Helvetica, Univers 55, Avant garde, Arial, etc.",
+"english": "Simple and regular typefaces must be used, for example: Helvetica, Univers 55, Avant garde, Arial, etc.",
+"setting": "signs in a building; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1226,
+"source_table": "source_value_extractions",
+"source_row_key": "1210",
+"french": "un corridor: entre 50 et 100 mm",
+"english": "a corridor: between 50 and 100 mm",
+"setting": "signs in a corridor; the source gives the figure as an example and lets the reading distance decide; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1227,
+"source_table": "source_value_extractions",
+"source_row_key": "1211",
+"french": "un répertoire d’étage: entre 15 et 25 mm",
+"english": "a floor directory: between 15 and 25 mm",
+"setting": "directory of a floor; the source gives the figure as an example and lets the reading distance decide; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1228,
+"source_table": "source_value_extractions",
+"source_row_key": "1212",
+"french": "l’entrée principale du bâtiment: au moins 150 mm",
+"english": "the main entrance of the building: at least 150 mm",
+"setting": "main entrance of a building; the source gives the figure as an example and lets the reading distance decide; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1229,
+"source_table": "source_value_extractions",
+"source_row_key": "1213",
+"french": "9,00 m (30') 300 mm (12\")",
+"english": "9.00 m (30') 300 mm (12\")",
+"setting": "sign read from up to 9.00 m; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1230,
+"source_table": "source_value_extractions",
+"source_row_key": "1214",
+"french": "6,00 m (20') 200 mm (8\")",
+"english": "6.00 m (20') 200 mm (8\")",
+"setting": "sign read from up to 6.00 m; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1231,
+"source_table": "source_value_extractions",
+"source_row_key": "1215",
+"french": "4,60 m (15') 150 mm (6\")",
+"english": "4.60 m (15') 150 mm (6\")",
+"setting": "sign read from up to 4.60 m; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1232,
+"source_table": "source_value_extractions",
+"source_row_key": "1216",
+"french": "3,00 m (10') 100 mm (4\")",
+"english": "3.00 m (10') 100 mm (4\")",
+"setting": "sign read from up to 3.00 m; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1233,
+"source_table": "source_value_extractions",
+"source_row_key": "1217",
+"french": "2,30 m (7'6\") 75 mm (3\")",
+"english": "2.30 m (7'6\") 75 mm (3\")",
+"setting": "sign read from up to 2.30 m; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1234,
+"source_table": "source_value_extractions",
+"source_row_key": "1218",
+"french": "1,50 m (5') 50 mm (2\")",
+"english": "1.50 m (5') 50 mm (2\")",
+"setting": "sign read from up to 1.50 m; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1235,
+"source_table": "source_value_extractions",
+"source_row_key": "1219",
+"french": "0,76 m (30\") 25 mm (1\")",
+"english": "0.76 m (30\") 25 mm (1\")",
+"setting": "sign read from up to 0.76 m; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1236,
+"source_table": "source_value_extractions",
+"source_row_key": "1220",
+"french": "avoir une hauteur entre 15 mm et 50 mm",
+"english": "have a height between 15 mm and 50 mm",
+"setting": "sign read by sight and touch; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1237,
+"source_table": "source_value_extractions",
+"source_row_key": "1221",
+"french": "La signalisation visuelle identifiant un local (auditorium, toilettes, etc.) ou une installation (escalier, téléphone, etc.) doit également être perceptible par le toucher.",
+"english": "Visual signage that identifies a room (auditorium, toilets, etc.) or a facility (stair, telephone, etc.) must also be perceptible by touch.",
+"setting": "signs that name a room or a facility: read by sight and by touch; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1238,
+"source_table": "source_value_extractions",
+"source_row_key": "1222",
+"french": "Un plan du bâtiment accessible en mode tactile peut être présenté sous plusieurs formes : maquette, panneau incliné placé près de l’entrée principale, carte tactile disponible au comptoir d’accueil, etc.",
+"english": "A plan of the building accessible by touch can be presented in several forms: model, sloping panel placed near the main entrance, tactile map available at the reception counter, etc.",
+"setting": "near the main entrance of a building; recommended criterion, new buildings and renovation"
+},
+{
+"translation_id": 1239,
+"source_table": "source_value_extractions",
+"source_row_key": "1223",
+"french": "être à une hauteur d’au moins 860 mm et d’au plus 1120 mm",
+"english": "be at a height of at least 860 mm and at most 1120 mm",
+"setting": "plan of a building on a sloping panel that is read by touch; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1240,
+"source_table": "source_value_extractions",
+"source_row_key": "1224",
+"french": "avoir une base dégagée en façade sur une hauteur de 680 mm et une largeur d’au moins 760 mm",
+"english": "have a base that is clear at the front over a height of 680 mm and a width of at least 760 mm",
+"setting": "clear space under the sloping panel of a building's plan; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1241,
+"source_table": "source_value_extractions",
+"source_row_key": "1225",
+"french": "avoir une base dégagée en façade sur une hauteur de 680 mm et une largeur d’au moins 760 mm",
+"english": "have a base that is clear at the front over a height of 680 mm and a width of at least 760 mm",
+"setting": "clear space under the sloping panel of a building's plan; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1242,
+"source_table": "source_value_extractions",
+"source_row_key": "1226",
+"french": "affiché au mur, le centre à une hauteur de 1500 mm du sol",
+"english": "displayed on the wall, the centre at a height of 1500 mm from the floor",
+"setting": "direction sign on a wall; height of its centre; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1243,
+"source_table": "source_value_extractions",
+"source_row_key": "1227",
+"french": "en saillie : le bas à une hauteur d’au moins 1980 mm du sol",
+"english": "projecting: the lower edge at a height of at least 1980 mm from the floor",
+"setting": "direction sign that stands out from a wall; height of its lower edge; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1244,
+"source_table": "source_value_extractions",
+"source_row_key": "1228",
+"french": "suspendu au plafond : le bas à une hauteur d’au moins 1980 mm du sol",
+"english": "hung from the ceiling: the lower edge at a height of at least 1980 mm from the floor",
+"setting": "direction sign hung from the ceiling; height of its lower edge; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1245,
+"source_table": "source_value_extractions",
+"source_row_key": "1229",
+"french": "au mur côté poignée, à 150 mm du cadre de la porte, le centre du panneau à une hauteur de 1500 mm du sol",
+"english": "on the wall at the handle side, 150 mm from the door frame, the centre of the panel at a height of 1500 mm from the floor",
+"setting": "sign that names a room or floor, on the wall at the handle side of its door; height of its centre; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1246,
+"source_table": "source_value_extractions",
+"source_row_key": "1230",
+"french": "- Extérieur - chemins d’accès - escaliers et rampes - entrée principale - portes d'entrée 50 100 100 100 100 200 200 200",
+"english": "- Outdoors - access paths - stairs and ramps - main entrance - entrance doors 50 100 100 100 100 200 200 200",
+"setting": "outdoors, in lux. The first four figures are the IES standard for paths, stairs and ramps, main entrance and entrance doors, in that order; the last four are the amounts suggested for people with a visual impairment; recommended criterion, new buildings and renovation"
+},
+{
+"translation_id": 1247,
+"source_table": "source_value_extractions",
+"source_row_key": "1231",
+"french": "téléphone, distributrices). 100 200 200 400",
+"english": "telephone, vending machines). 100 200 200 400",
+"setting": "vestibule or entrance hall, in lux. The first two figures are the IES standard for general and for directed lighting (on intercom, information desk, signs, waiting area and equipment); the last two are the amounts suggested for people with a visual impairment; recommended criterion, new buildings and renovation"
+},
+{
+"translation_id": 1248,
+"source_table": "source_value_extractions",
+"source_row_key": "1232",
+"french": "sur les portes, la signalisation et les équipements. 100 150 200 300",
+"english": "on the doors, the signage and the equipment. 100 150 200 300",
+"setting": "corridors, in lux. The first two figures are the IES standard for general and for directed lighting (on doors, signs and equipment); the last two are the amounts suggested for people with a visual impairment; recommended criterion, new buildings and renovation"
+},
+{
+"translation_id": 1249,
+"source_table": "source_value_extractions",
+"source_row_key": "1233",
+"french": "sur la surface de travail. 300 500 600 1000",
+"english": "on the work surface. 300 500 600 1000",
+"setting": "office, in lux. The first two figures are the IES standard for general and for directed lighting (on the work surface); the last two are the amounts suggested for people with a visual impairment; recommended criterion, new buildings and renovation"
+},
+{
+"translation_id": 1250,
+"source_table": "source_value_extractions",
+"source_row_key": "1234",
+"french": "les variations d’éclairage entre une aire de travail et une zone de circulation ou entre deux zones de circulation, ne doivent pas excéder 300 lux",
+"english": "the variations in lighting between a work area and a circulation area, or between two circulation areas, must not exceed 300 lux",
+"setting": "between adjoining spaces in a building; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1251,
+"source_table": "source_value_extractions",
+"source_row_key": "1235",
+"french": "Prévoir une augmentation graduelle des niveaux d’intensité lumineuse de l’extérieur vers l’intérieur du bâtiment",
+"english": "Provide a gradual increase in the levels of light from the outside to the inside of the building",
+"setting": "entrance of a building; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1252,
+"source_table": "source_value_extractions",
+"source_row_key": "1236",
+"french": "Placer les luminaires de façon à faciliter l’orientation, en formant, par exemple une ligne directrice",
+"english": "Place the light fittings so as to make orientation easier, forming, for example, a guiding line",
+"setting": "rooms and routes of a building; the source asks the same of the path to the entrance; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1253,
+"source_table": "source_value_extractions",
+"source_row_key": "1237",
+"french": "Installer les appliques murales qui font saillie de plus de 100 mm à une hauteur d’au moins 1980 mm du sol",
+"english": "Install wall lights that project by more than 100 mm at a height of at least 1980 mm from the floor",
+"setting": "under wall lights that stand out more than 100 mm; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1254,
+"source_table": "source_value_extractions",
+"source_row_key": "1238",
+"french": "Utiliser des interrupteurs munis d’un gradateur afin d’ajuster le niveau d’éclairage selon les besoins.",
+"english": "Use switches fitted with a dimmer in order to adjust the level of lighting to needs.",
+"setting": "rooms of a building; recommended criterion, new buildings and renovation"
+},
+{
+"translation_id": 1255,
+"source_table": "source_value_extractions",
+"source_row_key": "1239",
+"french": "La lumière naturelle fournit un éclairage supérieur à tout autre type d’éclairage. Cependant, il faut contrôler les problèmes d’éblouissement et d’ombre qu’elle peut causer en ajoutant des écrans, des stores, etc.",
+"english": "Natural light provides lighting superior to any other type of lighting. However, the problems of glare and shadow that it can cause must be controlled by adding screens, blinds, etc.",
+"setting": "rooms of a building; glare and shadow must be controlled; the sheet marks this sentence neither minimum nor recommended"
+},
+{
+"translation_id": 1256,
+"source_table": "source_value_extractions",
+"source_row_key": "1240",
+"french": "L’éclairage fluorescent (néon) est recommandé pour l’éclairage général : - les types « daylight » et « cool white » sont suggérés; - l’éclairage fluorescent doit toujours être recouvert d’un diffuseur.",
+"english": "Fluorescent lighting (neon) is recommended for general lighting: - the \"daylight\" and \"cool white\" types are suggested; - fluorescent lighting must always be covered by a diffuser.",
+"setting": "general lighting of a building; that the lamp has a diffuser is a minimum; recommended criterion, new buildings and renovation"
+},
+{
+"translation_id": 1257,
+"source_table": "source_value_extractions",
+"source_row_key": "1241",
+"french": "Utiliser un revêtement de fini mat pour toutes les surfaces (sol, mur, plafond, comptoir, panneau d’affichage, etc.). Les finis lustrés causent de l’éblouissement.",
+"english": "Use a covering with a matt finish for all surfaces (floor, wall, ceiling, counter, notice board, etc.). Glossy finishes cause glare.",
+"setting": "surfaces inside a building; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1258,
+"source_table": "source_value_extractions",
+"source_row_key": "1242",
+"french": "Éviter les revêtements qui peuvent créer de la confusion tels les revêtements de sol et les papiers peints à gros motifs, les peintures surchargées de couleurs, etc.",
+"english": "Avoid coverings that can create confusion, such as floor coverings and wallpapers with large patterns, paintings overloaded with colours, etc.",
+"setting": "floors and walls inside a building; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1259,
+"source_table": "source_value_extractions",
+"source_row_key": "1243",
+"french": "Pour les murs, le sol et les portes, le contraste entre les couleurs de deux surfaces adjacentes, doit être d’au moins 70%.",
+"english": "For walls, floor and doors, the contrast between the colours of two adjacent surfaces must be at least 70%.",
+"setting": "walls, floor and doors inside a building; contrast as the source defines it, (B1 - B2) x 100 / B1, not a difference of reflectance points; minimum criterion in new buildings, recommended in renovation"
+},
+{
+"translation_id": 1260,
+"source_table": "source_value_extractions",
+"source_row_key": "1244",
+"french": "la différence entre l’indice de réflexion de la lumière de l’élément à repérer et l’indice de réflexion de la lumière de son environnement doit être d’au moins 70%.",
+"english": "the difference between the light reflectance index of the element to be located and the light reflectance index of its surroundings must be at least 70%.",
+"setting": "any element that must be found by sight. The words speak of a difference of two indices; the rule of calculation printed below them divides that difference by the higher index, and the glossary words it a third way. The calculation is what the source's own tables follow (white 85 against red 13 gives 84); minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1261,
+"source_table": "source_value_extractions",
+"source_row_key": "1245",
+"french": "être surélevés d’au moins 1,5 mm; - ne pas être de type thermosensible",
+"english": "be raised by at least 1.5 mm; - not be of the heat-sensitive type",
+"setting": "call buttons of a lift, on the landing; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1262,
+"source_table": "source_value_extractions",
+"source_row_key": "1246",
+"french": "avec des chiffres arabes ou des lettres majuscules, hauteur entre 50 mm et 65 mm, relief entre 1 mm et 1,5 mm",
+"english": "with Arabic numerals or capital letters, height between 50 mm and 65 mm, relief between 1 mm and 1.5 mm",
+"setting": "sign that names the floor at a lift door, read by sight and touch; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1263,
+"source_table": "source_value_extractions",
+"source_row_key": "1247",
+"french": "être surélevés d’au moins 1,5 mm; - ne pas être de type thermosensible",
+"english": "be raised by at least 1.5 mm; - not be of the heat-sensitive type",
+"setting": "buttons in a lift car; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1264,
+"source_table": "source_value_extractions",
+"source_row_key": "1248",
+"french": "hauteur 16 mm, largeur 9 mm et relief entre 1 mm et 1,5 mm",
+"english": "height 16 mm, width 9 mm and relief between 1 mm and 1.5 mm",
+"setting": "characters to the left of each button in a lift car, read by sight and touch; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1265,
+"source_table": "source_value_extractions",
+"source_row_key": "1249",
+"french": "avoir un relief de 1 mm à 1,5 mm",
+"english": "have a relief of 1 mm to 1.5 mm",
+"setting": "sign read by sight and touch; minimum criterion, new buildings and renovation"
+},
+{
+"translation_id": 1266,
+"source_table": "source_value_extractions",
+"source_row_key": "1250",
+"french": "Le logement est bien souvent mal insonorisé, mal isolé et souvent peu climatisé.",
+"english": "The home is very often poorly soundproofed, poorly insulated and often has little air conditioning.",
+"setting": "homes of the participants, above all rented ones; interviews with 42 autistic adults in Quebec"
+},
+{
+"translation_id": 1267,
+"source_table": "evidence_sources",
+"source_row_key": "REF-01139",
+"french": "Critères d'accessibilité répondant aux besoins des personnes ayant une déficience visuelle",
+"english": "Accessibility criteria that meet the needs of people with a visual impairment",
+"setting": null
+},
+{
+"translation_id": 1268,
+"source_table": "evidence_sources",
+"source_row_key": "REF-01140",
+"french": "Un milieu de vie adapté aux besoins spécifiques d’adultes autistes : Que propose la littérature et qu’en pensent les adultes autistes ?",
+"english": "A place to live adapted to the specific needs of autistic adults: What does the literature propose, and what do autistic adults think of it?",
+"setting": null
+},
+{
+"translation_id": 1269,
+"source_table": "evidence_sources",
+"source_row_key": "REF-01141",
+"french": "Document de pratique en ergothérapie : l’évaluation et la modification du domicile",
+"english": "Practice document in occupational therapy: assessing and modifying the home",
+"setting": null
+}
+]

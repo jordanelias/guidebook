@@ -1,0 +1,142 @@
+{
+"co1a": {
+"exec_id": 430,
+"slug": "mobility-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-4-can-fr/c34af8e5f8a3d642.json"
+},
+"co1b": {
+"exec_id": 431,
+"slug": "visual-impairment-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-4-can-fr/aae620264efb030f.json"
+},
+"co1c": {
+"exec_id": 432,
+"slug": "visual-impairment-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-4-can-fr/9fd5c3e756de287c.json"
+},
+"co1d": {
+"exec_id": 433,
+"slug": "deaf-acoustic-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-4-can-fr/9da2757b30f5a76c.json"
+},
+"co1e": {
+"exec_id": 434,
+"slug": "ndv-aut-built-environment-quantified-thresholds",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-4-can-fr/76ed67b647f305a6.json"
+},
+"co1f": {
+"exec_id": 435,
+"slug": "accessible-design-failures-poor-performance",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-4-can-fr/1bc87bdefac586bc.json"
+},
+"co2a": {
+"exec_id": 436,
+"slug": "ot-cpg-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-4-can-fr/4c52e3de0235d0b7.json"
+},
+"co2b": {
+"exec_id": 437,
+"slug": "ot-built-environment-interface",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-4-can-fr/04c4690bfb78e860.json"
+},
+"codea": {
+"exec_id": 438,
+"slug": "jurisdiction-matrix-accessibility-standards",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-4-can-fr/b954a46ff5ff5565.json"
+},
+"codeb": {
+"exec_id": 439,
+"slug": "jurisdiction-matrix-accessibility-standards",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-4-can-fr/4c7da1c105d16fbf.json"
+},
+"nfwa": {
+"exec_id": 440,
+"slug": "jurisdiction-matrix-accessibility-standards",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-4-can-fr/69c4a8f55a5427f7.json"
+},
+"nfwb": {
+"exec_id": 441,
+"slug": "jurisdiction-matrix-accessibility-standards",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-4-can-fr/773a7a634eecd103.json"
+},
+"co1g": {
+"exec_id": 442,
+"slug": "deaf-spatial-design",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-4-can-fr/d8e56c7c553e0029.json"
+},
+"co1h": {
+"exec_id": 443,
+"slug": "intellectual-disability-built-environment-design",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-4-can-fr/2393d3482f3a77c8.json"
+}
+}
