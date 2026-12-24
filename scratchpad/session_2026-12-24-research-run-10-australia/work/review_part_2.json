@@ -1,0 +1,992 @@
+[
+{
+"translation_id": 2263,
+"original": "permitiendo su accionamiento con el puño o con el codo y requerirá poco esfuerzo.",
+"english": "so that it can be worked with the fist or the elbow, and it shall need little effort.",
+"value": "requerirá poco esfuerzo",
+"setting": "tap of a drinking fountain",
+"extraction_id": 2922,
+"key": "e.tapf"
+},
+{
+"translation_id": 2264,
+"original": "Contará con un espacio de utilización en el que pueda inscribirse un círculo de 1,50 m de diámetro mínimo libre de obstáculos,",
+"english": "It shall have a space for use in which a circle of at least 1.50 m in diameter, free of obstacles, can be inscribed,",
+"value": "1.50",
+"setting": "in front of a drinking fountain",
+"extraction_id": 2923,
+"key": "e.tapt"
+},
+{
+"translation_id": 2265,
+"original": "En las papeleras y los contenedores enterrados la altura de la parte inferior de la boca estará situada entre 70 y 90 cm desde el itinerario peatonal accesible.",
+"english": "In litter bins and buried containers the height of the lower part of the opening shall be between 70 and 90 cm from the accessible pedestrian route.",
+"value": "70 to 90",
+"setting": "lower edge of the opening of a litter bin or buried waste container",
+"extraction_id": 2924,
+"key": "e.bin1"
+},
+{
+"translation_id": 2266,
+"original": "En los contenedores semienterrados la altura de la parte inferior de la boca estará situada entre 0,70 y 1,10 m desde el itinerario peatonal accesible.",
+"english": "In half-buried containers the height of the lower part of the opening shall be between 0.70 and 1.10 m from the accessible pedestrian route.",
+"value": "0.70 to 1.10",
+"setting": "lower edge of the opening of a half-buried waste container",
+"extraction_id": 2925,
+"key": "e.bin2"
+},
+{
+"translation_id": 2267,
+"original": "En los contenedores no enterrados la altura de la parte inferior de la boca estará situada entre 0,70 y 1,20 m desde el itinerario peatonal accesible,",
+"english": "In containers that are not buried the height of the lower part of the opening shall be between 0.70 and 1.20 m from the accessible pedestrian route,",
+"value": "0.70 to 1.20",
+"setting": "lower edge of the opening of a waste container above ground",
+"extraction_id": 2926,
+"key": "e.bin3"
+},
+{
+"translation_id": 2268,
+"original": "Cuando el sistema de apertura además incorpore pedal éste no exigirá elevación a una altura superior a 20 cm desde el itinerario peatonal accesible.",
+"english": "When the opening system also has a pedal, it shall not require raising the foot higher than 20 cm from the accessible pedestrian route.",
+"value": "20",
+"setting": "pedal of a waste container; height to which a foot is raised",
+"extraction_id": 2927,
+"key": "e.pedal"
+},
+{
+"translation_id": 2269,
+"original": "tendrán una altura situada entre 0,75 y 1,00 m, un ancho o diámetro mínimo de 10 cm y un diseño redondeado y sin aristas.",
+"english": "shall have a height of between 0.75 and 1.00 m, a minimum width or diameter of 10 cm and a rounded design without sharp edges.",
+"value": "0.75 to 1.00",
+"setting": "bollard in a pedestrian area; height",
+"extraction_id": 2928,
+"key": "e.bollh"
+},
+{
+"translation_id": 2270,
+"original": "tendrán una altura situada entre 0,75 y 1,00 m, un ancho o diámetro mínimo de 10 cm y un diseño redondeado y sin aristas.",
+"english": "shall have a height of between 0.75 and 1.00 m, a minimum width or diameter of 10 cm and a rounded design without sharp edges.",
+"value": "10",
+"setting": "bollard in a pedestrian area; width or diameter",
+"extraction_id": 2929,
+"key": "e.bollw"
+},
+{
+"translation_id": 2271,
+"original": "Su color contrastará con el pavimento en toda la pieza o, como mínimo, en su tramo superior, asegurando su visibilidad en horas nocturnas.",
+"english": "Its colour shall contrast with the paving over the whole piece or, at least, in its upper part, ensuring that it can be seen at night.",
+"value": "Su color contrastará con el pavimento en toda la pieza o, como mínimo, en su tramo superior",
+"setting": "bollard in a pedestrian area",
+"extraction_id": 2930,
+"key": "e.bollc"
+},
+{
+"translation_id": 2272,
+"original": "Tendrán una altura mínima de 90 cm, cuando la diferencia de cota que protejan sea menor de 6,00 m, y de 1,10 m en los demás casos.",
+"english": "They shall have a minimum height of 90 cm when the difference in level they protect is less than 6.00 m, and of 1.10 m in other cases.",
+"value": "90",
+"setting": "guard at a drop of more than 55 cm and less than 6.00 m",
+"extraction_id": 2931,
+"key": "e.g90"
+},
+{
+"translation_id": 2273,
+"original": "Tendrán una altura mínima de 90 cm, cuando la diferencia de cota que protejan sea menor de 6,00 m, y de 1,10 m en los demás casos.",
+"english": "They shall have a minimum height of 90 cm when the difference in level they protect is less than 6.00 m, and of 1.10 m in other cases.",
+"value": "1.10",
+"setting": "guard at a drop of 6.00 m or more",
+"extraction_id": 2932,
+"key": "e.g110"
+},
+{
+"translation_id": 2274,
+"original": "Las aberturas y los espacios libres entre elementos verticales no superarán los 10 cm.",
+"english": "Openings and gaps between vertical elements shall not exceed 10 cm.",
+"value": "10",
+"setting": "guard at a drop",
+"extraction_id": 2933,
+"key": "e.ggap"
+},
+{
+"translation_id": 2275,
+"original": "Tendrán una sección de diseño ergonómico con un ancho de agarre de entre 3 y 4,5 cm de diámetro o funcionalmente equivalente.",
+"english": "They shall have a section of ergonomic design with a grip width of between 3 and 4.5 cm in diameter or functionally equivalent.",
+"value": "3 to 4.5",
+"setting": "handrail of an outdoor ramp or stair",
+"extraction_id": 2934,
+"key": "e.hdia"
+},
+{
+"translation_id": 2276,
+"original": "Estarán separados del paramento vertical al menos 4 cm,",
+"english": "They shall be at least 4 cm away from the wall,",
+"value": "4",
+"setting": "handrail of an outdoor ramp or stair",
+"extraction_id": 2935,
+"key": "e.hclr"
+},
+{
+"translation_id": 2277,
+"original": "Se instalarán pasamanos dobles cuya altura de colocación estará comprendida, en el pasamanos superior entre 0,90 y 1,10 m, y en el inferior entre 0,70 y 0,75 m.",
+"english": "Double handrails shall be installed, whose height shall be, for the upper handrail, between 0.90 and 1.10 m and, for the lower, between 0.70 and 0.75 m.",
+"value": "0.90 to 1.10",
+"setting": "upper handrail of an outdoor ramp or stair",
+"extraction_id": 2936,
+"key": "e.hup"
+},
+{
+"translation_id": 2278,
+"original": "Se instalarán pasamanos dobles cuya altura de colocación estará comprendida, en el pasamanos superior entre 0,90 y 1,10 m, y en el inferior entre 0,70 y 0,75 m.",
+"english": "Double handrails shall be installed, whose height shall be, for the upper handrail, between 0.90 and 1.10 m and, for the lower, between 0.70 and 0.75 m.",
+"value": "0.70 to 0.75",
+"setting": "lower handrail of an outdoor ramp or stair",
+"extraction_id": 2937,
+"key": "e.hlow"
+},
+{
+"translation_id": 2279,
+"original": "Cuando una rampa o escalera fija tenga un ancho superior a 4,00 m dispondrá de un pasamanos doble central.",
+"english": "When a ramp or fixed stair is wider than 4.00 m it shall have a double handrail in the middle.",
+"value": "Cuando una rampa o escalera fija tenga un ancho superior a 4,00 m dispondrá de un pasamanos doble central",
+"setting": "outdoor ramp or stair wider than 4.00 m",
+"extraction_id": 2938,
+"key": "e.hmid"
+},
+{
+"translation_id": 2280,
+"original": "Serán continuos en todo su recorrido y se prolongarán 30 cm más allá del final de la rampa o escalera, siempre que no supongan un riesgo.",
+"english": "They shall be continuous along their whole length and shall run on 30 cm beyond the end of the ramp or stair, provided they are not a risk.",
+"value": "30",
+"setting": "handrail of an outdoor ramp or stair",
+"extraction_id": 2939,
+"key": "e.hext"
+},
+{
+"translation_id": 2281,
+"original": "se colocarán zócalos laterales de 10 cm de altura mínima.",
+"english": "side kick boards of at least 10 cm in height shall be placed.",
+"value": "10",
+"setting": "free edge of an outdoor ramp",
+"extraction_id": 2940,
+"key": "e.zoc"
+},
+{
+"translation_id": 2282,
+"original": "quedando el borde inferior a una altura mínima de 2,20 m.",
+"english": "the lower edge being at a minimum height of 2.20 m.",
+"value": "2.20",
+"setting": "under signs and lamps fixed to a façade",
+"extraction_id": 2941,
+"key": "e.signwall"
+},
+{
+"translation_id": 2283,
+"original": "Los dispositivos manipulables estarán a una altura comprendida entre 0,80 y 1,20 m.",
+"english": "Devices worked by hand shall be at a height of between 0.80 and 1.20 m.",
+"value": "0.80 to 1.20",
+"setting": "vending machine, cash machine, public telephone or other device worked by hand",
+"extraction_id": 2942,
+"key": "e.atm"
+},
+{
+"translation_id": 2284,
+"original": "Su ubicación permitirá el acceso desde el itinerario peatonal accesible y su diseño permitirá la aproximación de una persona usuaria de silla de ruedas.",
+"english": "Its location shall allow access from the accessible pedestrian route and its design shall allow a person who uses a wheelchair to come close.",
+"value": "su diseño permitirá la aproximación de una persona usuaria de silla de ruedas",
+"setting": "vending machine, cash machine, public telephone or other device worked by hand",
+"extraction_id": 2943,
+"key": "e.atmap"
+},
+{
+"translation_id": 2285,
+"original": "elementos que dispongan de teclado numérico deberá señalizarse de manera táctil la tecla número 5",
+"english": "on elements that have a number pad the key for number 5 shall be marked so that it can be felt",
+"value": "deberá señalizarse de manera táctil la tecla número 5",
+"setting": "device with number keys",
+"extraction_id": 2944,
+"key": "e.atm5"
+},
+{
+"translation_id": 2286,
+"original": "Los toldos, sombrillas y elementos voladizos similares estarán a una altura mínima de 2,20 m",
+"english": "Awnings, sunshades and similar overhanging elements shall be at a minimum height of 2.20 m",
+"value": "2.20",
+"setting": "under awnings, sunshades and the like of terraces and shops",
+"extraction_id": 2945,
+"key": "e.awn"
+},
+{
+"translation_id": 2287,
+"original": "dispondrán de un espacio mínimo de 80 cm de ancho situado a una altura máxima de 85 cm",
+"english": "shall have a space at least 80 cm wide placed at a maximum height of 85 cm",
+"value": "85",
+"setting": "counter of a kiosk or stall, over a width of at least 80 cm",
+"extraction_id": 2946,
+"key": "e.kio"
+},
+{
+"translation_id": 2288,
+"original": "con un espacio libre mínimo inferior de 70 x 80 x 50 cm (altura x anchura x profundidad) que permita la aproximación de una persona en silla de ruedas.",
+"english": "with a minimum free space underneath of 70 x 80 x 50 cm (height x width x depth) that lets a person in a wheelchair come close.",
+"value": "70",
+"setting": "under the counter of a kiosk or stall",
+"extraction_id": 2947,
+"key": "e.kiokh"
+},
+{
+"translation_id": 2289,
+"original": "con un espacio libre mínimo inferior de 70 x 80 x 50 cm (altura x anchura x profundidad) que permita la aproximación de una persona en silla de ruedas.",
+"english": "with a minimum free space underneath of 70 x 80 x 50 cm (height x width x depth) that lets a person in a wheelchair come close.",
+"value": "80",
+"setting": "under the counter of a kiosk or stall",
+"extraction_id": 2948,
+"key": "e.kiokw"
+},
+{
+"translation_id": 2290,
+"original": "con un espacio libre mínimo inferior de 70 x 80 x 50 cm (altura x anchura x profundidad) que permita la aproximación de una persona en silla de ruedas.",
+"english": "with a minimum free space underneath of 70 x 80 x 50 cm (height x width x depth) that lets a person in a wheelchair come close.",
+"value": "50",
+"setting": "under the counter of a kiosk or stall",
+"extraction_id": 2949,
+"key": "e.kiokd"
+},
+{
+"translation_id": 2291,
+"original": "éstas deberán disponerse a una altura comprendida entre 0,90 y 1,20 m.",
+"english": "these shall be placed at a height of between 0.90 and 1.20 m.",
+"value": "0.90 to 1.20",
+"setting": "ledge or window of a kiosk for quick transactions",
+"extraction_id": 2950,
+"key": "e.kiowin"
+},
+{
+"translation_id": 2292,
+"original": "dispondrán de un sistema visual y, sonoro o háptico que permita saber, desde fuera, si la cabina está ocupada o libre.",
+"english": "shall have a visual system and one of sound or touch that lets one know from outside whether the cabin is occupied or free.",
+"value": "un sistema visual y, sonoro o háptico que permita saber, desde fuera, si la cabina está ocupada o libre",
+"setting": "public toilet cabin outdoors",
+"extraction_id": 2951,
+"key": "e.wcocc"
+},
+{
+"translation_id": 2293,
+"original": "El acceso estará nivelado con el itinerario peatonal accesible y no dispondrá de resaltes o escalones.",
+"english": "The entrance shall be level with the accessible pedestrian route and shall have no ridges or steps.",
+"value": "no dispondrá de resaltes o escalones",
+"setting": "entrance of a public toilet cabin",
+"extraction_id": 2952,
+"key": "e.wclev"
+},
+{
+"translation_id": 2294,
+"original": "La puerta de acceso será abatible hacia el exterior o corredera, tendrá una anchura libre de paso mínima de 80 cm y su mecanismo de cierre será de fácil manejo, posibilitando su apertura desde fuera en caso de emergencia.",
+"english": "The door shall open outwards or slide, shall have a minimum clear passage width of 80 cm and its lock shall be easy to work and allow it to be opened from outside in an emergency.",
+"value": "La puerta de acceso será abatible hacia el exterior o corredera",
+"setting": "door of a public toilet cabin",
+"extraction_id": 2953,
+"key": "e.wcdoor"
+},
+{
+"translation_id": 2295,
+"original": "Dispondrán de un lavabo con un espacio libre inferior de 70 x 80 x 50 cm (altura x anchura x fondo) que permita la aproximación frontal de una persona en silla de ruedas",
+"english": "They shall have a washbasin with a free space underneath of 70 x 80 x 50 cm (height x width x depth) that lets a person in a wheelchair approach from the front",
+"value": "70",
+"setting": "under the washbasin of a public toilet cabin",
+"extraction_id": 2954,
+"key": "e.wckh"
+},
+{
+"translation_id": 2296,
+"original": "Dispondrán de un lavabo con un espacio libre inferior de 70 x 80 x 50 cm (altura x anchura x fondo) que permita la aproximación frontal de una persona en silla de ruedas",
+"english": "They shall have a washbasin with a free space underneath of 70 x 80 x 50 cm (height x width x depth) that lets a person in a wheelchair approach from the front",
+"value": "80",
+"setting": "under the washbasin of a public toilet cabin",
+"extraction_id": 2955,
+"key": "e.wckw"
+},
+{
+"translation_id": 2297,
+"original": "Dispondrán de un lavabo con un espacio libre inferior de 70 x 80 x 50 cm (altura x anchura x fondo) que permita la aproximación frontal de una persona en silla de ruedas",
+"english": "They shall have a washbasin with a free space underneath of 70 x 80 x 50 cm (height x width x depth) that lets a person in a wheelchair approach from the front",
+"value": "50",
+"setting": "under the washbasin of a public toilet cabin",
+"extraction_id": 2956,
+"key": "e.wckd"
+},
+{
+"translation_id": 2298,
+"original": "su cara superior estará a una altura máxima de 85 cm.",
+"english": "its upper face shall be at a maximum height of 85 cm.",
+"value": "85",
+"setting": "public toilet cabin",
+"extraction_id": 2957,
+"key": "e.wcb"
+},
+{
+"translation_id": 2299,
+"original": "Dispondrán de un inodoro que tendrá el asiento a una altura entre 45 y 50 cm, y cuyo diseño permitirá el apoyo de la espalda.",
+"english": "They shall have a toilet whose seat shall be at a height of between 45 and 50 cm and whose design shall let the back be supported.",
+"value": "45 to 50",
+"setting": "public toilet cabin",
+"extraction_id": 2958,
+"key": "e.wcs"
+},
+{
+"translation_id": 2300,
+"original": "Dispondrán de un inodoro que tendrá el asiento a una altura entre 45 y 50 cm, y cuyo diseño permitirá el apoyo de la espalda.",
+"english": "They shall have a toilet whose seat shall be at a height of between 45 and 50 cm and whose design shall let the back be supported.",
+"value": "cuyo diseño permitirá el apoyo de la espalda",
+"setting": "public toilet cabin",
+"extraction_id": 2959,
+"key": "e.wcback"
+},
+{
+"translation_id": 2301,
+"original": "El espacio lateral de transferencia tendrá unas medidas mínimas de 80 cm de anchura y 120 cm de fondo, respetando un mínimo de 65 cm de ese fondo, hasta el borde frontal del inodoro.",
+"english": "The side transfer space shall measure at least 80 cm in width and 120 cm in depth, keeping at least 65 cm of that depth up to the front edge of the toilet.",
+"value": "80",
+"setting": "beside the toilet of a public toilet cabin, to move over from a wheelchair; width",
+"extraction_id": 2960,
+"key": "e.wctw"
+},
+{
+"translation_id": 2302,
+"original": "El espacio lateral de transferencia tendrá unas medidas mínimas de 80 cm de anchura y 120 cm de fondo, respetando un mínimo de 65 cm de ese fondo, hasta el borde frontal del inodoro.",
+"english": "The side transfer space shall measure at least 80 cm in width and 120 cm in depth, keeping at least 65 cm of that depth up to the front edge of the toilet.",
+"value": "120",
+"setting": "beside the toilet of a public toilet cabin, to move over from a wheelchair; depth",
+"extraction_id": 2961,
+"key": "e.wctd"
+},
+{
+"translation_id": 2303,
+"original": "El espacio lateral de transferencia tendrá unas medidas mínimas de 80 cm de anchura y 120 cm de fondo, respetando un mínimo de 65 cm de ese fondo, hasta el borde frontal del inodoro.",
+"english": "The side transfer space shall measure at least 80 cm in width and 120 cm in depth, keeping at least 65 cm of that depth up to the front edge of the toilet.",
+"value": "65",
+"setting": "beside the toilet of a public toilet cabin; the part of the depth that lies behind the front edge of the toilet",
+"extraction_id": 2962,
+"key": "e.wctf"
+},
+{
+"translation_id": 2304,
+"original": "Se instalará una barra de apoyo fija en el lateral del inodoro, junto a la pared y una barra de apoyo abatible junto al espacio lateral de transferencia.",
+"english": "A fixed grab bar shall be installed at the side of the toilet, next to the wall, and a folding grab bar next to the side transfer space.",
+"value": "una barra de apoyo fija en el lateral del inodoro, junto a la pared y una barra de apoyo abatible junto al espacio lateral de transferencia",
+"setting": "public toilet cabin",
+"extraction_id": 2963,
+"key": "e.wcbars"
+},
+{
+"translation_id": 2305,
+"original": "se situarán a una altura entre 70 y 75 cm, estarán separadas entre sí 65-70 cm y tendrán una longitud mínima de 70 cm.",
+"english": "shall be at a height of between 70 and 75 cm, shall be 65-70 cm apart and shall be at least 70 cm long.",
+"value": "70 to 75",
+"setting": "grab bars beside the toilet of a public toilet cabin",
+"extraction_id": 2964,
+"key": "e.wcbarh"
+},
+{
+"translation_id": 2306,
+"original": "se situarán a una altura entre 70 y 75 cm, estarán separadas entre sí 65-70 cm y tendrán una longitud mínima de 70 cm.",
+"english": "shall be at a height of between 70 and 75 cm, shall be 65-70 cm apart and shall be at least 70 cm long.",
+"value": "65 to 70",
+"setting": "public toilet cabin",
+"extraction_id": 2965,
+"key": "e.wcbars2"
+},
+{
+"translation_id": 2307,
+"original": "se situarán a una altura entre 70 y 75 cm, estarán separadas entre sí 65-70 cm y tendrán una longitud mínima de 70 cm.",
+"english": "shall be at a height of between 70 and 75 cm, shall be 65-70 cm apart and shall be at least 70 cm long.",
+"value": "tendrán una longitud mínima de 70 cm",
+"setting": "grab bars beside the toilet of a public toilet cabin",
+"extraction_id": 2966,
+"key": "e.wcbarl"
+},
+{
+"translation_id": 2308,
+"original": "Cuando las cabinas dispongan de ducha, su área de utilización deberá estar nivelada con el pavimento circundante.",
+"english": "When the cabins have a shower, the area for its use shall be level with the surrounding floor.",
+"value": "su área de utilización deberá estar nivelada con el pavimento circundante",
+"setting": "shower in a public cabin",
+"extraction_id": 2967,
+"key": "e.shlev"
+},
+{
+"translation_id": 2309,
+"original": "Dispondrá de un asiento con respaldo, de entre 40 y 45 cm de profundidad y 40 cm de anchura mínima, ubicado a una altura entre 45 y 50 cm.",
+"english": "It shall have a seat with a backrest, between 40 and 45 cm deep and at least 40 cm wide, at a height of between 45 and 50 cm.",
+"value": "40 to 45",
+"setting": "shower seat in a public cabin; depth",
+"extraction_id": 2968,
+"key": "e.shd"
+},
+{
+"translation_id": 2310,
+"original": "Dispondrá de un asiento con respaldo, de entre 40 y 45 cm de profundidad y 40 cm de anchura mínima, ubicado a una altura entre 45 y 50 cm.",
+"english": "It shall have a seat with a backrest, between 40 and 45 cm deep and at least 40 cm wide, at a height of between 45 and 50 cm.",
+"value": "40",
+"setting": "shower seat in a public cabin; width",
+"extraction_id": 2969,
+"key": "e.shw"
+},
+{
+"translation_id": 2311,
+"original": "Dispondrá de un asiento con respaldo, de entre 40 y 45 cm de profundidad y 40 cm de anchura mínima, ubicado a una altura entre 45 y 50 cm.",
+"english": "It shall have a seat with a backrest, between 40 and 45 cm deep and at least 40 cm wide, at a height of between 45 and 50 cm.",
+"value": "45 to 50",
+"setting": "shower in a public cabin",
+"extraction_id": 2970,
+"key": "e.shh"
+},
+{
+"translation_id": 2312,
+"original": "tendrá un espacio lateral de 0,80 m de anchura y 1,20 m de fondo para la transferencia desde una silla de ruedas.",
+"english": "shall have a side space 0.80 m wide and 1.20 m deep for moving over from a wheelchair.",
+"value": "0.80",
+"setting": "beside a shower seat in a corner, to move over from a wheelchair; width",
+"extraction_id": 2971,
+"key": "e.shtw"
+},
+{
+"translation_id": 2313,
+"original": "tendrá un espacio lateral de 0,80 m de anchura y 1,20 m de fondo para la transferencia desde una silla de ruedas.",
+"english": "shall have a side space 0.80 m wide and 1.20 m deep for moving over from a wheelchair.",
+"value": "1.20",
+"setting": "beside a shower seat in a corner, to move over from a wheelchair; depth",
+"extraction_id": 2972,
+"key": "e.shtd"
+},
+{
+"translation_id": 2314,
+"original": "una barra vertical en la pared a 60 cm de la esquina o del respaldo del asiento, que nacerá a la altura de la horizontal.",
+"english": "a vertical bar on the wall 60 cm from the corner or from the backrest of the seat, which shall start at the height of the horizontal one.",
+"value": "una barra vertical en la pared a 60 cm de la esquina o del respaldo del asiento",
+"setting": "shower in a public cabin, beside horizontal bars along the walls at the seat",
+"extraction_id": 2973,
+"key": "e.shbar"
+},
+{
+"translation_id": 2315,
+"original": "serán pulsadores de gran superficie accionables con el puño o con el codo, o palancas de fácil manejo y requerirán poco esfuerzo.",
+"english": "shall be buttons with a large surface that can be worked with the fist or the elbow, or levers that are easy to handle, and shall need little effort.",
+"value": "pulsadores de gran superficie accionables con el puño o con el codo, o palancas de fácil manejo",
+"setting": "controls of washbasin, shower and flush in a public cabin",
+"extraction_id": 2974,
+"key": "e.wcctl"
+},
+{
+"translation_id": 2316,
+"original": "Tanto los grifos como los demás mecanismos y elementos manipulables de la cabina de aseo estarán ubicados a una altura comprendida entre 0,70 y 1,20 m y el alcance horizontal desde el asiento no será superior a 60 cm.",
+"english": "Both the taps and the other mechanisms and elements worked by hand in the toilet cabin shall be at a height of between 0.70 and 1.20 m, and the horizontal reach from the seat shall not be more than 60 cm.",
+"value": "0.70 to 1.20",
+"setting": "taps and other controls in a public toilet cabin",
+"extraction_id": 2975,
+"key": "e.wcch"
+},
+{
+"translation_id": 2317,
+"original": "Tanto los grifos como los demás mecanismos y elementos manipulables de la cabina de aseo estarán ubicados a una altura comprendida entre 0,70 y 1,20 m y el alcance horizontal desde el asiento no será superior a 60 cm.",
+"english": "Both the taps and the other mechanisms and elements worked by hand in the toilet cabin shall be at a height of between 0.70 and 1.20 m, and the horizontal reach from the seat shall not be more than 60 cm.",
+"value": "60",
+"setting": "from the seat to taps and other controls in a public toilet cabin",
+"extraction_id": 2976,
+"key": "e.wccr"
+},
+{
+"translation_id": 2318,
+"original": "El borde inferior del espejo se situará a una altura máxima de 90 cm.",
+"english": "The lower edge of the mirror shall be at a maximum height of 90 cm.",
+"value": "90",
+"setting": "public toilet cabin",
+"extraction_id": 2977,
+"key": "e.wcmir"
+},
+{
+"translation_id": 2319,
+"original": "Poseerán un sistema de llamada de auxilio que pueda ser accionado con facilidad desde cualquier punto del interior del aseo.",
+"english": "They shall have a system to call for help that can easily be worked from any point inside the toilet.",
+"value": "pueda ser accionado con facilidad desde cualquier punto del interior del aseo",
+"setting": "public toilet cabin",
+"extraction_id": 2978,
+"key": "e.wchelp"
+},
+{
+"translation_id": 2320,
+"original": "Dispondrán de un banco, con respaldo y, con el plano de asiento de 40 cm de anchura mínima, de entre 40 y 45 cm de profundidad y una altura comprendida entre 45 y 50 cm.",
+"english": "They shall have a bench with a backrest, with a seat at least 40 cm wide, between 40 and 45 cm deep and between 45 and 50 cm high.",
+"value": "40",
+"setting": "bench in a changing room on a beach; width",
+"extraction_id": 2979,
+"key": "e.chw"
+},
+{
+"translation_id": 2321,
+"original": "Dispondrán de un banco, con respaldo y, con el plano de asiento de 40 cm de anchura mínima, de entre 40 y 45 cm de profundidad y una altura comprendida entre 45 y 50 cm.",
+"english": "They shall have a bench with a backrest, with a seat at least 40 cm wide, between 40 and 45 cm deep and between 45 and 50 cm high.",
+"value": "40 to 45",
+"setting": "bench in a changing room on a beach; depth",
+"extraction_id": 2980,
+"key": "e.chd"
+},
+{
+"translation_id": 2322,
+"original": "Dispondrán de un banco, con respaldo y, con el plano de asiento de 40 cm de anchura mínima, de entre 40 y 45 cm de profundidad y una altura comprendida entre 45 y 50 cm.",
+"english": "They shall have a bench with a backrest, with a seat at least 40 cm wide, between 40 and 45 cm deep and between 45 and 50 cm high.",
+"value": "45 to 50",
+"setting": "bench in a changing room on a beach",
+"extraction_id": 2981,
+"key": "e.chh"
+},
+{
+"translation_id": 2323,
+"original": "disponer de un área de utilización nivelada con el pavimento circundante, con una pendiente de evacuación máxima de 2%.",
+"english": "have an area of use level with the surrounding paving, with a maximum fall for drainage of 2%.",
+"value": "2",
+"setting": "shower outdoors on a beach; fall for the water",
+"extraction_id": 2982,
+"key": "e.oshs"
+},
+{
+"translation_id": 2324,
+"original": "cuya anchura mínima libre de paso del plano del vado desde el que se accede a calzada sea de 1,20 m",
+"english": "whose minimum clear passage width, on the slope from which the carriageway is reached, is 1.20 m",
+"value": "1.20",
+"setting": "dropped kerb at a parking place for disabled people",
+"extraction_id": 2983,
+"key": "e.pkkerb"
+},
+{
+"translation_id": 2325,
+"original": "Las plazas dispuestas en perpendicular o en diagonal a la acera, deberán tener una dimensión mínima de 5,00 m de longitud × 2,20 m de ancho",
+"english": "Places at right angles or diagonal to the pavement shall measure at least 5.00 m in length × 2.20 m in width",
+"value": "5.00",
+"setting": "parking place at right angles or diagonal to the pavement; length",
+"extraction_id": 2984,
+"key": "e.pkl"
+},
+{
+"translation_id": 2326,
+"original": "Las plazas dispuestas en perpendicular o en diagonal a la acera, deberán tener una dimensión mínima de 5,00 m de longitud × 2,20 m de ancho",
+"english": "Places at right angles or diagonal to the pavement shall measure at least 5.00 m in length × 2.20 m in width",
+"value": "2.20",
+"setting": "parking place at right angles or diagonal to the pavement, beside a transfer zone; width",
+"extraction_id": 2985,
+"key": "e.pkw"
+},
+{
+"translation_id": 2327,
+"original": "dispondrán de una zona de aproximación y transferencia lateral de una longitud igual a la de la plaza y un ancho mínimo de 1,50 m.",
+"english": "shall have a zone at the side for approach and transfer as long as the place and at least 1.50 m wide.",
+"value": "1.50",
+"setting": "beside a parking place at right angles or diagonal to the pavement; two places may share it",
+"extraction_id": 2986,
+"key": "e.pkz"
+},
+{
+"translation_id": 2328,
+"original": "Sobre la acera posterior también existirá una zona sin obstáculos, de igual ancho que la plaza y una profundidad de 3,00 m.",
+"english": "On the pavement behind there shall also be a zone without obstacles, as wide as the place and 3.00 m deep.",
+"value": "3.00",
+"setting": "on the pavement behind a parking place at right angles or diagonal to it; depth",
+"extraction_id": 2987,
+"key": "e.pkback"
+},
+{
+"translation_id": 2329,
+"original": "Las plazas dispuestas en línea tendrán una dimensión mínima de 5,00 m de longitud × 2,20 m de ancho",
+"english": "Places in line shall measure at least 5.00 m in length × 2.20 m in width",
+"value": "5.00",
+"setting": "parking place in line with the pavement; length",
+"extraction_id": 2988,
+"key": "e.pkll"
+},
+{
+"translation_id": 2330,
+"original": "Las plazas dispuestas en línea tendrán una dimensión mínima de 5,00 m de longitud × 2,20 m de ancho",
+"english": "Places in line shall measure at least 5.00 m in length × 2.20 m in width",
+"value": "2.20",
+"setting": "parking place in line with the pavement; width",
+"extraction_id": 2989,
+"key": "e.pklw"
+},
+{
+"translation_id": 2331,
+"original": "cuya anchura será igual a la de la plaza y su longitud de, al menos, 3,00 m.",
+"english": "whose width shall equal that of the place and whose length shall be at least 3.00 m.",
+"value": "3.00",
+"setting": "behind a parking place in line with the pavement; length",
+"extraction_id": 2990,
+"key": "e.pklz"
+},
+{
+"translation_id": 2332,
+"original": "Sobre la acera lateral también existirá una zona sin obstáculos de igual longitud que la plaza con su zona de aproximación y transferencia y un ancho de 1,50 m.",
+"english": "On the pavement at the side there shall also be a zone without obstacles as long as the place with its approach and transfer zone, and 1.50 m wide.",
+"value": "1.50",
+"setting": "on the pavement beside a parking place in line with it; width",
+"extraction_id": 2991,
+"key": "e.pkls"
+},
+{
+"translation_id": 2333,
+"original": "Cuando las obras no permitan mantener las condiciones del itinerario peatonal accesible habitual se dispondrá de un itinerario peatonal accesible alternativo, debidamente señalizado,",
+"english": "When the works do not allow the conditions of the usual accessible pedestrian route to be kept, another accessible pedestrian route shall be provided, duly signposted,",
+"value": "itinerario peatonal accesible alternativo, debidamente señalizado",
+"setting": "works that block an accessible route",
+"extraction_id": 2992,
+"key": "e.wk"
+},
+{
+"translation_id": 2334,
+"original": "éste dispondrá de pasamanos continuo, instalado a 90 cm de altura, y una guía o elemento inferior,",
+"english": "it shall have a continuous handrail, installed at a height of 90 cm, and a guide or lower element,",
+"value": "90",
+"setting": "route outside a scaffold",
+"extraction_id": 2993,
+"key": "e.wkrail"
+},
+{
+"translation_id": 2335,
+"original": "Las vallas tendrán una altura mínima de 90 cm y sus bases de apoyo en ningún caso podrán invadir el itinerario peatonal accesible.",
+"english": "The fences shall have a minimum height of 90 cm and their feet may in no case take from the accessible pedestrian route.",
+"value": "90",
+"setting": "fence round building works",
+"extraction_id": 2994,
+"key": "e.wkfence"
+},
+{
+"translation_id": 2336,
+"original": "Su color deberá contrastar con el entorno y facilitar su identificación.",
+"english": "Their colour shall contrast with the surroundings and make them easy to identify.",
+"value": "Su color deberá contrastar con el entorno y facilitar su identificación",
+"setting": "fence round building works",
+"extraction_id": 2995,
+"key": "e.wkcol"
+},
+{
+"translation_id": 2337,
+"original": "Dispondrán de una señalización luminosa o de advertencia al inicio y al final del vallado y cada 50 m o fracción.",
+"english": "They shall have a light signal or a warning at the start and end of the fencing and every 50 m or part of it.",
+"value": "una señalización luminosa o de advertencia al inicio y al final del vallado y cada 50 m o fracción",
+"setting": "fence round building works",
+"extraction_id": 2996,
+"key": "e.wklight"
+},
+{
+"translation_id": 2338,
+"original": "La información seguirá pautas de lectura fácil, siendo concisa y sencilla, y acompañando, cuando sea necesario, los textos con pictogramas u otros recursos gráficos.",
+"english": "The information shall follow easy-read guidelines, being concise and simple, and, when necessary, the texts shall be accompanied by pictograms or other graphics.",
+"value": "La información seguirá pautas de lectura fácil, siendo concisa y sencilla",
+"setting": "sign or information panel outdoors",
+"extraction_id": 2997,
+"key": "e.easy"
+},
+{
+"translation_id": 2339,
+"original": "Deberán ser visibles en el entorno en que se sitúen, colocándose en lugares bien iluminados a cualquier hora, evitando sombras, reflejos y deslumbramientos.",
+"english": "They shall be visible in the surroundings where they stand, being placed in spots well lit at any hour, avoiding shadows, reflections and glare.",
+"value": "colocándose en lugares bien iluminados a cualquier hora, evitando sombras, reflejos y deslumbramientos",
+"setting": "sign or information panel outdoors",
+"extraction_id": 2998,
+"key": "e.glare"
+},
+{
+"translation_id": 2340,
+"original": "se situarán a una altura entre 0,90 y 1,20 m y dispondrán de un espacio en su parte inferior de 70 x 80 x 50 cm (altura x anchura x fondo), que permita el acercamiento frontal de personas usuarias de silla de ruedas.",
+"english": "shall be at a height of between 0.90 and 1.20 m and shall have a space underneath of 70 x 80 x 50 cm (height x width x depth) that lets wheelchair users approach from the front.",
+"value": "0.90 to 1.20",
+"setting": "sloping information panel",
+"extraction_id": 2999,
+"key": "e.sgh"
+},
+{
+"translation_id": 2341,
+"original": "se situarán a una altura entre 0,90 y 1,20 m y dispondrán de un espacio en su parte inferior de 70 x 80 x 50 cm (altura x anchura x fondo), que permita el acercamiento frontal de personas usuarias de silla de ruedas.",
+"english": "shall be at a height of between 0.90 and 1.20 m and shall have a space underneath of 70 x 80 x 50 cm (height x width x depth) that lets wheelchair users approach from the front.",
+"value": "70",
+"setting": "under a sloping information panel",
+"extraction_id": 3000,
+"key": "e.sgkh"
+},
+{
+"translation_id": 2342,
+"original": "se situarán a una altura entre 0,90 y 1,20 m y dispondrán de un espacio en su parte inferior de 70 x 80 x 50 cm (altura x anchura x fondo), que permita el acercamiento frontal de personas usuarias de silla de ruedas.",
+"english": "shall be at a height of between 0.90 and 1.20 m and shall have a space underneath of 70 x 80 x 50 cm (height x width x depth) that lets wheelchair users approach from the front.",
+"value": "80",
+"setting": "under a sloping information panel",
+"extraction_id": 3001,
+"key": "e.sgkw"
+},
+{
+"translation_id": 2343,
+"original": "se situarán a una altura entre 0,90 y 1,20 m y dispondrán de un espacio en su parte inferior de 70 x 80 x 50 cm (altura x anchura x fondo), que permita el acercamiento frontal de personas usuarias de silla de ruedas.",
+"english": "shall be at a height of between 0.90 and 1.20 m and shall have a space underneath of 70 x 80 x 50 cm (height x width x depth) that lets wheelchair users approach from the front.",
+"value": "50",
+"setting": "under a sloping information panel",
+"extraction_id": 3002,
+"key": "e.sgkd"
+},
+{
+"translation_id": 2344,
+"original": "El rótulo contrastará con el paramento sobre el que esté ubicado. Los caracteres o pictogramas utilizados deberán contrastar con el fondo. El color de base será liso.",
+"english": "The sign shall contrast with the wall on which it stands. The characters or pictograms used shall contrast with the background. The base colour shall be plain.",
+"value": "Los caracteres o pictogramas utilizados deberán contrastar con el fondo",
+"setting": "sign or information panel outdoors",
+"extraction_id": 3003,
+"key": "e.sgc"
+},
+{
+"translation_id": 2345,
+"original": "Se utilizarán fuentes tipo palo seco u otras que hayan sido testadas comprobándose su legibilidad.",
+"english": "Sans-serif typefaces shall be used, or others that have been tested and found legible.",
+"value": "Se utilizarán fuentes tipo palo seco",
+"setting": "sign or information panel outdoors",
+"extraction_id": 3004,
+"key": "e.font"
+},
+{
+"translation_id": 2346,
+"original": "Distancia (m) Tamaño mínimo (altura en cm) ≥ 5,0 7,0 4,0 5,6 3,0 4,2 2,0 2,8 1,0 1,4 0,5 0,7",
+"english": "Distance (m) Minimum size (height in cm) ≥ 5.0 7.0 4.0 5.6 3.0 4.2 2.0 2.8 1.0 1.4 0.5 0.7",
+"value": "7.0",
+"setting": "sign read from 5.0 m or more",
+"extraction_id": 3005,
+"key": "e.let0"
+},
+{
+"translation_id": 2347,
+"original": "Distancia (m) Tamaño mínimo (altura en cm) ≥ 5,0 7,0 4,0 5,6 3,0 4,2 2,0 2,8 1,0 1,4 0,5 0,7",
+"english": "Distance (m) Minimum size (height in cm) ≥ 5.0 7.0 4.0 5.6 3.0 4.2 2.0 2.8 1.0 1.4 0.5 0.7",
+"value": "5.6",
+"setting": "sign read from 4.0 m",
+"extraction_id": 3006,
+"key": "e.let1"
+},
+{
+"translation_id": 2348,
+"original": "Distancia (m) Tamaño mínimo (altura en cm) ≥ 5,0 7,0 4,0 5,6 3,0 4,2 2,0 2,8 1,0 1,4 0,5 0,7",
+"english": "Distance (m) Minimum size (height in cm) ≥ 5.0 7.0 4.0 5.6 3.0 4.2 2.0 2.8 1.0 1.4 0.5 0.7",
+"value": "4.2",
+"setting": "sign read from 3.0 m",
+"extraction_id": 3007,
+"key": "e.let2"
+},
+{
+"translation_id": 2349,
+"original": "Distancia (m) Tamaño mínimo (altura en cm) ≥ 5,0 7,0 4,0 5,6 3,0 4,2 2,0 2,8 1,0 1,4 0,5 0,7",
+"english": "Distance (m) Minimum size (height in cm) ≥ 5.0 7.0 4.0 5.6 3.0 4.2 2.0 2.8 1.0 1.4 0.5 0.7",
+"value": "2.8",
+"setting": "sign read from 2.0 m",
+"extraction_id": 3008,
+"key": "e.let3"
+},
+{
+"translation_id": 2350,
+"original": "Distancia (m) Tamaño mínimo (altura en cm) ≥ 5,0 7,0 4,0 5,6 3,0 4,2 2,0 2,8 1,0 1,4 0,5 0,7",
+"english": "Distance (m) Minimum size (height in cm) ≥ 5.0 7.0 4.0 5.6 3.0 4.2 2.0 2.8 1.0 1.4 0.5 0.7",
+"value": "1.4",
+"setting": "sign read from 1.0 m",
+"extraction_id": 3009,
+"key": "e.let4"
+},
+{
+"translation_id": 2351,
+"original": "Distancia (m) Tamaño mínimo (altura en cm) ≥ 5,0 7,0 4,0 5,6 3,0 4,2 2,0 2,8 1,0 1,4 0,5 0,7",
+"english": "Distance (m) Minimum size (height in cm) ≥ 5.0 7.0 4.0 5.6 3.0 4.2 2.0 2.8 1.0 1.4 0.5 0.7",
+"value": "0.7",
+"setting": "sign read from 0.5 m",
+"extraction_id": 3010,
+"key": "e.let5"
+},
+{
+"translation_id": 2352,
+"original": "Las bandas tendrán una anchura de entre 5 y 10 cm y estarán colocadas de modo que la primera quede situada a una altura comprendida entre 0,85 y 1,10 m, y la segunda entre 1,50 y 1,70 m,",
+"english": "The bands shall be between 5 and 10 cm wide and shall be placed so that the first is at a height of between 0.85 and 1.10 m and the second between 1.50 and 1.70 m,",
+"value": "5 to 10",
+"setting": "glazed or transparent surface on a way",
+"extraction_id": 3011,
+"key": "e.glw"
+},
+{
+"translation_id": 2353,
+"original": "Las bandas tendrán una anchura de entre 5 y 10 cm y estarán colocadas de modo que la primera quede situada a una altura comprendida entre 0,85 y 1,10 m, y la segunda entre 1,50 y 1,70 m,",
+"english": "The bands shall be between 5 and 10 cm wide and shall be placed so that the first is at a height of between 0.85 and 1.10 m and the second between 1.50 and 1.70 m,",
+"value": "0.85 to 1.10",
+"setting": "glazed or transparent surface on a way; lower band",
+"extraction_id": 3012,
+"key": "e.gl1"
+},
+{
+"translation_id": 2354,
+"original": "Las bandas tendrán una anchura de entre 5 y 10 cm y estarán colocadas de modo que la primera quede situada a una altura comprendida entre 0,85 y 1,10 m, y la segunda entre 1,50 y 1,70 m,",
+"english": "The bands shall be between 5 and 10 cm wide and shall be placed so that the first is at a height of between 0.85 and 1.10 m and the second between 1.50 and 1.70 m,",
+"value": "1.50 to 1.70",
+"setting": "glazed or transparent surface on a way; upper band",
+"extraction_id": 3013,
+"key": "e.gl2"
+},
+{
+"translation_id": 2355,
+"original": "Han de estar señalizadas con dos bandas horizontales opacas, de color vivo y contrastado con el fondo propio del espacio ubicado detrás del vidrio y abarcando toda la anchura de la superficie vidriada.",
+"english": "They must be marked with two opaque horizontal bands, of a vivid colour that contrasts with the background of the space behind the glass, over the whole width of the glazed surface.",
+"value": "de color vivo y contrastado con el fondo propio del espacio ubicado detrás del vidrio",
+"setting": "glazed or transparent surface on a way",
+"extraction_id": 3014,
+"key": "e.glc"
+},
+{
+"translation_id": 2356,
+"original": "La información ofrecida de forma sonora en zonas de concurrencia de público, estará disponible también de forma escrita por medio de paneles u otros sistemas visuales,",
+"english": "Information given by sound in places where the public gathers shall also be available in writing by means of panels or other visual systems,",
+"value": "La información ofrecida de forma sonora en zonas de concurrencia de público, estará disponible también de forma escrita",
+"setting": "public space where people gather",
+"extraction_id": 3015,
+"key": "e.both"
+},
+{
+"translation_id": 2357,
+"original": "Se reiterará la señalización en las encrucijadas o lugares de toma de decisión y como recordatorio en largos recorridos lineales, evitando el exceso de señales en un mismo punto.",
+"english": "Signs shall be repeated at junctions or places where a decision is made and as a reminder along long straight routes, avoiding too many signs at one point.",
+"value": "Se reiterará la señalización en las encrucijadas o lugares de toma de decisión y como recordatorio en largos recorridos lineales",
+"setting": "signs along a route",
+"extraction_id": 3016,
+"key": "e.repeat"
+},
+{
+"translation_id": 2358,
+"original": "Siempre que un rótulo, panel o cartel esté ubicado en la zona ergonómica de interacción del brazo (en paramentos verticales, entre 1,20 y 1,60 m, y en planos horizontales, entre 0,90 y 1,25 m), se utilizará el braille y la señalización en alto relieve",
+"english": "Whenever a sign, panel or poster is in the zone the arm can reach (on vertical surfaces between 1.20 and 1.60 m, and on horizontal ones between 0.90 and 1.25 m), braille and raised signs shall be used",
+"value": "1.20 to 1.60",
+"setting": "sign on a wall within reach of the arm, which is to have braille and relief",
+"extraction_id": 3017,
+"key": "e.tzv"
+},
+{
+"translation_id": 2359,
+"original": "Siempre que un rótulo, panel o cartel esté ubicado en la zona ergonómica de interacción del brazo (en paramentos verticales, entre 1,20 y 1,60 m, y en planos horizontales, entre 0,90 y 1,25 m), se utilizará el braille y la señalización en alto relieve",
+"english": "Whenever a sign, panel or poster is in the zone the arm can reach (on vertical surfaces between 1.20 and 1.60 m, and on horizontal ones between 0.90 and 1.25 m), braille and raised signs shall be used",
+"value": "0.90 to 1.25",
+"setting": "sign on a horizontal surface within reach of the arm, which is to have braille and relief",
+"extraction_id": 3018,
+"key": "e.tzh"
+},
+{
+"translation_id": 2360,
+"original": "Se ubicarán los caracteres en braille en la parte inferior izquierda, a una distancia mínima de 1 cm y máxima de 3 cm del margen izquierdo e inferior del rótulo.",
+"english": "The braille characters shall be placed at the lower left, at least 1 cm and at most 3 cm from the left and lower margin of the sign.",
+"value": "en la parte inferior izquierda, a una distancia mínima de 1 cm y máxima de 3 cm del margen izquierdo e inferior del rótulo",
+"setting": "braille on a sign",
+"extraction_id": 3019,
+"key": "e.brpos"
+},
+{
+"translation_id": 2361,
+"original": "La representación gráfica se hará mediante relieve y contraste de texturas y colores.",
+"english": "The drawing shall be made with relief and with contrast of textures and colours.",
+"value": "La representación gráfica se hará mediante relieve y contraste de texturas y colores",
+"setting": "tactile map, plan or model outdoors",
+"extraction_id": 3020,
+"key": "e.map"
+},
+{
+"translation_id": 2362,
+"original": "Contrastará, tanto cromáticamente como en textura, de modo suficiente con el suelo circundante",
+"english": "It shall contrast sufficiently, in both colour and texture, with the surrounding ground",
+"value": "Contrastará, tanto cromáticamente como en textura, de modo suficiente con el suelo circundante",
+"setting": "tactile paving outdoors",
+"extraction_id": 3021,
+"key": "e.tcon"
+},
+{
+"translation_id": 2363,
+"original": "su desarrollo deberá señalizarse mediante una franja-guía longitudinal de pavimento táctil indicador direccional de 40 cm de anchura comprendida en el itinerario peatonal accesible.",
+"english": "its course shall be marked by a longitudinal guide strip of directional tactile paving 40 cm wide, within the accessible pedestrian route.",
+"value": "40",
+"setting": "accessible route in an open area with no façade to follow",
+"extraction_id": 3022,
+"key": "e.guide"
+},
+{
+"translation_id": 2364,
+"original": "El ancho de dichas franjas coincidirá con el de la rampa o escalera y su fondo será de entre 80 y 120 cm.",
+"english": "The width of these strips shall match that of the ramp or stair and their depth shall be between 80 and 120 cm.",
+"value": "80 to 120",
+"setting": "before a ramp or stair outdoors, at both ends",
+"extraction_id": 3023,
+"key": "e.tst"
+},
+{
+"translation_id": 2365,
+"original": "En el extremo superior de la escalera la franja se ubicará a 30 cm de la primera contrahuella.",
+"english": "At the upper end of the stair the strip shall be placed 30 cm from the first riser.",
+"value": "30",
+"setting": "head of a stair outdoors",
+"extraction_id": 3024,
+"key": "e.tset"
+},
+{
+"translation_id": 2366,
+"original": "El ancho de las franjas coincidirá con el de la puerta de acceso y su fondo será de entre 80 y 120 cm.",
+"english": "The width of the strips shall match that of the door and their depth shall be between 80 and 120 cm.",
+"value": "80 to 120",
+"setting": "in front of a lift door",
+"extraction_id": 3025,
+"key": "e.tlift"
+},
+{
+"translation_id": 2367,
+"original": "una franja de entre 60 y 120 cm de fondo de pavimento táctil indicador de advertencia a lo largo de la línea de encuentro entre el vado y la calzada.",
+"english": "a strip between 60 and 120 cm deep of warning tactile paving along the line where the dropped kerb meets the carriageway.",
+"value": "60 to 120",
+"setting": "dropped kerb, along the edge of the carriageway",
+"extraction_id": 3026,
+"key": "e.tkerb"
+},
+{
+"translation_id": 2368,
+"original": "se dispondrá una franja-guía de pavimento táctil indicador direccional, de una anchura comprendida entre 80 y 120 cm entre la línea de fachada",
+"english": "a guide strip of directional tactile paving shall be laid, between 80 and 120 cm wide, between the façade line",
+"value": "80 to 120",
+"setting": "strip across the pavement from the façade to a street crossing",
+"extraction_id": 3027,
+"key": "e.tfind"
+},
+{
+"translation_id": 2369,
+"original": "se señalizarán mediante franjas-guía de pavimento táctil indicador de entre 20 y 40 cm de ancho,",
+"english": "they shall be marked by guide strips of tactile paving between 20 and 40 cm wide,",
+"value": "20 to 40",
+"setting": "crossing that is not at right angles to the pavement and is longer than 8.00 m",
+"extraction_id": 3028,
+"key": "e.tcross"
+},
+{
+"translation_id": 2370,
+"original": "conformará una franja-guía longitudinal de 40 cm de ancho.",
+"english": "shall form a longitudinal guide strip 40 cm wide.",
+"value": "40",
+"setting": "temporary route round building works",
+"extraction_id": 3029,
+"key": "e.twork"
+},
+{
+"translation_id": 2371,
+"original": "Piezas de pavimento táctil indicador de advertencia que conformen un paralelogramo de entre 80 y 120 cm de lado,",
+"english": "Pieces of warning tactile paving that form a parallelogram with sides of between 80 and 120 cm,",
+"value": "80 to 120",
+"setting": "where guide strips meet or turn by 45 degrees or more; side",
+"extraction_id": 3030,
+"key": "e.tnode"
+},
+{
+"translation_id": 2372,
+"original": "deberán contar con braille, macro-caracteres, conversión de texto a voz, subtitulado, audiodescripción, ampliación de caracteres,",
+"english": "shall have braille, large characters, text-to-speech, captions, audio description, enlargement of characters,",
+"value": "deberán contar con braille, macro-caracteres, conversión de texto a voz, subtitulado, audiodescripción",
+"setting": "machine with a screen or keys used by the public",
+"extraction_id": 3031,
+"key": "e.inter"
+}
+]

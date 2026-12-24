@@ -1,0 +1,21 @@
+{
+ "read": 110,
+ "corrections": {
+  "e.g90": {
+   "s": "guard at a drop of less than 6.00 m that is more than 55 cm or carries a risk of falling",
+   "why": "Art. 30.2 also requires guards where there is a risk of falls ('o que presenten riesgo de caídas'), whatever the drop; the setting left that out."
+  },
+  "e.tzv": {
+   "s": "sign on a wall within reach of the arm, which is to have braille and relief or another system that people with a visual disability can understand",
+   "why": "Art. 44.1 goes on 'u otro sistema para garantizar su comprensión': braille and relief are not the only way allowed, so 'is to have braille and relief' overstates the clause."
+  },
+  "e.tzh": {
+   "s": "sign on a horizontal surface within reach of the arm, which is to have braille and relief or another system that people with a visual disability can understand",
+   "why": "Art. 44.1 goes on 'u otro sistema para garantizar su comprensión': braille and relief are not the only way allowed, so 'is to have braille and relief' overstates the clause."
+  },
+  "e.inter": {
+   "s": "machine or other device worked by hand that interacts with the public by computer",
+   "why": "Art. 47.3 covers machines and devices 'que dispongan de medios informáticos de interacción con el público'; it does not mention a screen or keys. (The quoted list is cut short: it ends 'u otras adaptaciones', or other adaptations.)"
+  }
+ }
+}

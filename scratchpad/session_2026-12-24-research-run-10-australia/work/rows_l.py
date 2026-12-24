@@ -1,0 +1,66 @@
+"""Judged rows of REF-01178, the Livable Housing Design Standard 2022 v1.3 (Australia): (tag, target, value, unit, comparator, quote, clause, setting, groups, English (none), extra)."""
+F2A = "150 mm side of bath 600 mm Section Section 1600 mm Centre line of bath 300 mm 300 mm 175 mm 150 mm Top of bath"
+F2B = "Centre line of bath 450 mm 450 mm CL To internal corner Width of bath 225 mm min. 900 mm Top of bath 600 mm Side of bath"
+F2C = "150 mm 800 to 810 mm 800 to 810 mm 600 mm 600 mm 300 mm 300 mm Reinforcement Reinforcement"
+F2D = "1850 mm 900 mm 600 mm 1850 mm 900 mm"
+F2E = "1000 mm min. 1500 mm min. 900 mm min. 600 mm 600 mm min. Minimum extent of structural sheeting clear of any door frame, window frame or wall opening"
+F2F = "1000 mm 500 mm 500 mm 800 to 810 mm Structural sheet WC pan CL CL 150 mm"
+F2G = "1000 mm 500 mm 500 mm 1200 mm Structural sheet CL WC pan"
+RE, TH = "N:reinf", "TERM-022"
+SC = "its provisions may not accommodate the needs and abilities of all home occupants"
+X = [
+ ("scope", "TERM-068", SC, None, None, SC, "Introduction, Scope", "homes built to this standard, which its makers call a set of minimum necessary provisions", "W P", None, dict(role="finding", harm="the provisions of the Livable Housing Design Standard 2022", kind="standard")),
+ ("path", "TERM-048", "A continuous path to a dwelling entrance door must be provided", None, None, "A continuous path to a dwelling entrance door must be provided from—", "1.1(1)", "from the street, a garage, a carport or a parking space to one entrance of a house", "W P", None, {}),
+ ("nostep", "TERM-140", "has no steps", None, None, "has no steps; and", "1.1(2)(a)(i)", "path to the entrance of a house", "W P", None, {}),
+ ("grad", 66, "1:14", "rise:run ratio", "<=", "has a maximum gradient of 1:14 in the direction of travel; and", "1.1(2)(a)(ii)", "path to the entrance of a house", "WE", None, {}),
+ ("cross", 34, "1:40", "rise:run ratio", "<=", "if crossfall is provided, has a crossfall not more than 1:40; and", "1.1(2)(a)(iii)", "path to the entrance of a house", "WE", None, {}),
+ ("pw", 4, "1000", "mm", ">=", "has a minimum width of 1000 mm; and", "1.1(2)(a)(iv)", "path to the entrance of a house", "W", None, {}),
+ ("gate", 9, "820", "mm", ">=", "Any gates along the access path must have a minimum clear opening width of 820 mm, measured as if the gate", "1.1(3)(a)", "gate on the path to the entrance of a house", "W", None, {}),
+ ("a14", 3, "1:14", "rise:run ratio", "<=", "9 m for a 1:14 gradient; or", "1.1(4)(a)(i)", "ramps on the path to a house, together not more than 9 m long without the landings", "WE", None, {}),
+ ("a14l", 12, "9", "m", "<=", "9 m for a 1:14 gradient; or", "1.1(4)(a)(i)", "all ramps at 1:14 on the path to a house taken together, landings left out", "WE", None, {}),
+ ("a20", 3, "1:20", "rise:run ratio", "<=", "15 m for a 1:20 gradient; or", "1.1(4)(a)(ii)", "ramps on the path to a house, together not more than 15 m long without the landings", "WE", None, {}),
+ ("a20l", 12, "15", "m", "<=", "15 m for a 1:20 gradient; or", "1.1(4)(a)(ii)", "all ramps at 1:20 on the path to a house taken together, landings left out", "WE", None, {}),
+ ("rw", 4, "1000", "mm", ">=", "The minimum width of the ramp must be maintained at 1000 mm between any handrails and/or kerbs (if provided)", "1.1(4)(b)", "ramp to a house, between handrails or kerbs", "W", None, {}),
+ ("rl", 35, "1200", "mm", ">=", "not less than 1200 mm long; and", "1.1(4)(c)(i)", "landing at each end of a ramp to a house", "W", None, {}),
+ ("rlg", 111, "1:40", "rise:run ratio", "<=", "level, or has a gradient not more than 1:40 if a gradient is necessary for drainage.", "1.1(4)(c)(iii)", "landing at each end of a ramp to a house, where the water must run off", "W", None, {}),
+ ("srh", 13, "190", "mm", "<=", "height of not more than 190 mm; and", "1.1(5)(a)", "one short ramp in place of a step, on the path to a house", "WE", None, {}),
+ ("srg", 3, "1:10", "rise:run ratio", "<=", "gradient not more than 1:10; and", "1.1(5)(b)", "one short ramp in place of a step, on the path to a house, not more than 190 mm high and 1900 mm long", "WE", None, {}),
+ ("srw", 4, "1000", "mm", ">=", "width of at least 1000 mm or equivalent to that of the access path, whichever is the greater; and", "1.1(5)(c)", "one short ramp in place of a step, on the path to a house", "W", None, {}),
+ ("srl", 12, "1900", "mm", "<=", "maximum length of 1900 mm.", "1.1(5)(d)", "one short ramp in place of a step, on the path to a house", "WE", None, {}),
+ ("pkw", 96, "3200", "mm", ">=", "a minimum unobstructed car parking space of 3200 mm wide x 5400 mm long; and", "1.2(1)(a)", "parking space of a house that is part of the path to its entrance; width", "PK", None, {}),
+ ("pkl", 96, "5400", "mm", ">=", "a minimum unobstructed car parking space of 3200 mm wide x 5400 mm long; and", "1.2(1)(a)", "parking space of a house that is part of the path to its entrance; length", "PK", None, {}),
+ ("pk33", 111, "1:33", "rise:run ratio", "<=", "a gradient not more than 1:33 for bitumen, or 1:40 for any other surface material.", "1.2(1)(b)", "parking space of a house, bitumen surface", "PK", None, {}),
+ ("pk40", 111, "1:40", "rise:run ratio", "<=", "a gradient not more than 1:33 for bitumen, or 1:40 for any other surface material.", "1.2(1)(b)", "parking space of a house, any surface but bitumen", "PK", None, {}),
+ ("door", 9, "820", "mm", ">=", "At least one entrance door to the dwelling must have a minimum clear opening width of 820 mm.", "2.1(1)", "one entrance door of a home; clear of leaf and frame, the handle not counted", "W", None, {}),
+ ("tlev", TH, "be level", None, None, "be level; or", "2.2(a)", "entrance door of a home; first of the ways allowed", "W P", None, {}),
+ ("t5", 24, "5", "mm", "<=", "have a sill height not more than 5 mm if the lip is rounded or bevelled; or", "2.2(b)", "entrance door of a home, rounded or bevelled lip", "W P", None, {}),
+ ("t8", 3, "1:8", "rise:run ratio", "<=", "has a gradient not steeper than 1:8; and", "2.2(c)(ii)", "ramped threshold of an entrance door of a home, no deeper than the door jamb", "WE", None, {}),
+ ("t15", 24, "15", "mm", "<=", "have no lip or upstand greater than 15 mm within the sill profile; and", "2.2(d)(i)", "outside entrance door of a home with a raised sill, only where the other ways would let water in", "W P", None, {}),
+ ("t5b", 112, "5", "mm", "<=", "have no more than 5 mm height difference between the edge of the top surface of the sill and the adjoining", "2.2(d)(ii)", "between the raised sill of an outside entrance door and the floor beside it", "W P", None, {}),
+ ("lan", 48, "1200", "mm", ">=", "must have a space of at least 1200 mm x 1200 mm on the external (arrival)", "2.3", "outside the entrance door of a house, clear of all but a gate or screen door; width and depth", "W", None, {}),
+ ("lang", 111, "1:40", "rise:run ratio", "<=", "level, or has a gradient not more than 1:40 if a gradient is necessary to allow for drainage.", "2.3(b)", "space outside the entrance door of a house, where the water must run off", "W", None, {}),
+ ("drain", 39, "8", "mm", "<=", "8 mm: or", "2.4(b)(i)", "gaps between the boards of a deck at a step-free entrance; more may be allowed where bushfires are a danger", "W", None, {}),
+ ("roof", "TERM-259", "A roof covering an area no smaller than 1200 mm by 1200 mm", None, None, "A roof covering an area no smaller than 1200 mm by 1200 mm, where the area is provided with a fall away from the", "2.4(c)", "outside a step-free entrance of a home; one of three ways to keep water out", "W", None, {}),
+ ("idoor", 9, "820", "mm", ">=", "Internal doorways must provide a minimum clear opening width of 820 mm, measured in accordance with Figure 2.1.", "3.1", "doorways inside a home on the way to living rooms, laundry, the one toilet and the one shower", "W", None, {}),
+ ("it5", 24, "5", "mm", "<=", "have a height not more than 5 mm if the lip is rounded or bevelled; or", "3.2(b)", "doorway inside a home, rounded or bevelled lip", "W P", None, {}),
+ ("corr", 4, "1000", "mm", ">=", "minimum clear width of 1000 mm, measured between the finished surfaces of opposing walls.", "3.3", "corridor inside a home; skirting, door hardware and sockets not counted", "W", None, {}),
+ ("wcloc", "TERM-352", "There must be at least one sanitary compartment located on the ground or entry level of a dwelling", None, None, "There must be at least one sanitary compartment located on the ground or entry level of a dwelling.", "4.1", "home of more than one floor", "T", None, {}),
+ ("wcw", 91, "900", "mm", ">=", "there must be a clear width of not less than 900 mm", "4.2(a)", "separate toilet room of a home, between the walls either side of the pan", "T", None, {}),
+ ("wcc", 81, "450", "mm", ">=", "450 mm from the centreline of the toilet pan normal to the front face of the cistern.", "4.2(b)", "from the middle of the toilet to a basin, vanity unit or other fixed thing", "T", None, {}),
+ ("wcl", 48, "1200", "mm", ">=", "A clear minimum circulation space of 1200 mm by 900 mm must be provided from the front edge of the toilet pan.", "4.2(c)", "in front of a toilet in a home, clear of the door swing; length", "T", None, {}),
+ ("wcb", 48, "900", "mm", ">=", "A clear minimum circulation space of 1200 mm by 900 mm must be provided from the front edge of the toilet pan.", "4.2(c)", "in front of a toilet in a home, clear of the door swing; width", "T", None, {}),
+ ("sh", "TERM-189", "At least one shower must have a hobless and step-free entry", None, None, "At least one shower must have a hobless and step-free entry.", "5.2(1)", "one shower of a home, on any floor", "SH", None, {}),
+ ("sh5", 24, "5", "mm", "<=", "A lip not more than 5 mm in height may be provided for water retention purposes.", "5.2(2)", "entry of the step-free shower of a home", "SH", None, {}),
+ ("re", "TERM-270", "walls adjacent to toilet pans, showers and baths provide a fixing surface able to support the future installation of grabrails", None, None, "The intent of this Part is to ensure that walls adjacent to toilet pans, showers and baths provide a fixing surface able to support the future installation of grabrails, if needed.", "Part 6, Information", "toilet, shower and bath of a home; no grab rail is asked for when it is built", "T SH", None, {}),
+ ("remat", "TERM-270", "A minimum of 12 mm thick structural grade plywood, or similar", None, None, "A minimum of 12 mm thick structural grade plywood, or similar.", "6.2(3)(a)", "sheet behind the walls of a bathroom; timber noggings of 25 mm or metal are the other ways", "T", None, {}),
+ ("reb1", RE, "1600", "mm", "=", F2A, "Figure 6.2a", "upright nogging at the side of a bath; its top above the floor, its foot at 600 mm", "SH", None, {}),
+ ("reb2", RE, "175", "mm", "=", F2A, "Figure 6.2a", "level nogging along a bath, 600 mm long; its middle above the rim of the bath", "SH", None, {}),
+ ("reb3", RE, "600", "mm", "=", F2B, "Figure 6.2b", "sheet along the side of a bath, 900 mm long; height above the rim of the bath", "SH", None, {}),
+ ("res1", RE, "800 to 810", "mm", "between", F2C, "Figure 6.2c", "level nogging in both walls of a shower, 600 mm long; its middle above the floor", "SH", None, {}),
+ ("res2", RE, "1850", "mm", "=", F2D, "Figure 6.2d", "sheet in both walls of a shower, 900 mm wide, from 600 mm above the floor; its top above the floor", "SH", None, {}),
+ ("ret1", RE, "1500", "mm", ">=", F2E, "Figure 6.2e", "sheet in the wall beside a toilet, over the 600 mm in front of the pan; its top above the floor, its foot at 600 mm", "T", None, {}),
+ ("ret2", RE, "1000", "mm", ">=", F2E, "Figure 6.2e", "sheet in the wall beside a toilet, from the wall behind it to the front of the pan; its top above the floor, its foot at 600 mm", "T", None, {}),
+ ("ret3", RE, "600", "mm", ">=", F2E, "Figure 6.2e", "sheet in the wall beside a toilet; how far its higher part runs on in front of the pan", "T", None, {}),
+ ("reh1", RE, "800 to 810", "mm", "between", F2F, "Figure 6.2f", "level nogging in the wall behind a toilet, 1000 mm long; its middle above the floor", "T", None, {}),
+ ("reh2", RE, "1200", "mm", "=", F2G, "Figure 6.2g", "sheet in the wall behind a toilet, 1000 mm wide, from the floor; its top above the floor", "T", None, {}),
+]
