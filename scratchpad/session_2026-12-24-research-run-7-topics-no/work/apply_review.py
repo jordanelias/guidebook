@@ -3,7 +3,7 @@ import sqlite3
 from lib import *
 pass
 r = Run("review_ids"); fix = {}
-for i in (1, 2):
+for i in (1, 2, 3):
     for x in json.load(open(f"{W}/review_{i}_out.json"))["corrections"]: fix[x["translation_id"]] = x
 row = dict(sqlite3.connect(f"file:{os.environ['GUIDEBOOK_DB_PATH']}?mode=ro", uri=True).execute("select translation_id, source_row_key from translations where created_by_session = ?", (S,)).fetchall())
 MOD = ["--translator-kind", "model", "--translator-name", "claude-opus-5-6"]

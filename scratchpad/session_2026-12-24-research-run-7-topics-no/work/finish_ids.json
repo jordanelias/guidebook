@@ -1,0 +1,157 @@
+{
+"close850": {
+"closed": "GAP-850",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 14:08",
+"resolved_by_session": "session_2026-12-24-research-run-7-topics-no",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal. The file was named and the text derived.",
+"dry_run": false
+},
+"close851": {
+"closed": "GAP-851",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 14:08",
+"resolved_by_session": "session_2026-12-24-research-run-7-topics-no",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal. The author's call left out the value; the corrected call succeeded.",
+"dry_run": false
+},
+"close853": {
+"closed": "GAP-853",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 14:08",
+"resolved_by_session": "session_2026-12-24-research-run-7-topics-no",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal. The call used a kind that does not exist; the row was written with one that does.",
+"dry_run": false
+},
+"close854": {
+"closed": "GAP-854",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-24 14:08",
+"resolved_by_session": "session_2026-12-24-research-run-7-topics-no",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal. The call used a wrong flag name; the corrected calls succeeded.",
+"dry_run": false
+},
+"d627": {
+"finding_id": 627,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224140752_2026-12-24-research-run-7-topics-no.sql",
+"disposed_by_session": "session_2026-12-24-research-run-7-topics-no",
+"disposed_at": "2026-12-24 14:08"
+},
+"d628": {
+"finding_id": 628,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224140752_2026-12-24-research-run-7-topics-no.sql",
+"disposed_by_session": "session_2026-12-24-research-run-7-topics-no",
+"disposed_at": "2026-12-24 14:08"
+},
+"d629": {
+"finding_id": 629,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224140752_2026-12-24-research-run-7-topics-no.sql",
+"disposed_by_session": "session_2026-12-24-research-run-7-topics-no",
+"disposed_at": "2026-12-24 14:08"
+},
+"d631": {
+"finding_id": 631,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224140752_2026-12-24-research-run-7-topics-no.sql",
+"disposed_by_session": "session_2026-12-24-research-run-7-topics-no",
+"disposed_at": "2026-12-24 14:08"
+},
+"d632": {
+"finding_id": 632,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224140752_2026-12-24-research-run-7-topics-no.sql",
+"disposed_by_session": "session_2026-12-24-research-run-7-topics-no",
+"disposed_at": "2026-12-24 14:08"
+},
+"d633": {
+"finding_id": 633,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224140752_2026-12-24-research-run-7-topics-no.sql",
+"disposed_by_session": "session_2026-12-24-research-run-7-topics-no",
+"disposed_at": "2026-12-24 14:08"
+},
+"d634": {
+"finding_id": 634,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224140752_2026-12-24-research-run-7-topics-no.sql",
+"disposed_by_session": "session_2026-12-24-research-run-7-topics-no",
+"disposed_at": "2026-12-24 14:08"
+},
+"d635": {
+"finding_id": 635,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224140752_2026-12-24-research-run-7-topics-no.sql",
+"disposed_by_session": "session_2026-12-24-research-run-7-topics-no",
+"disposed_at": "2026-12-24 14:08"
+},
+"d636": {
+"finding_id": 636,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224140752_2026-12-24-research-run-7-topics-no.sql",
+"disposed_by_session": "session_2026-12-24-research-run-7-topics-no",
+"disposed_at": "2026-12-24 14:08"
+},
+"d637": {
+"finding_id": 637,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224140752_2026-12-24-research-run-7-topics-no.sql",
+"disposed_by_session": "session_2026-12-24-research-run-7-topics-no",
+"disposed_at": "2026-12-24 14:08"
+},
+"d640": {
+"finding_id": 640,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224140752_2026-12-24-research-run-7-topics-no.sql",
+"disposed_by_session": "session_2026-12-24-research-run-7-topics-no",
+"disposed_at": "2026-12-24 14:08"
+},
+"d642": {
+"finding_id": 642,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224140752_2026-12-24-research-run-7-topics-no.sql",
+"disposed_by_session": "session_2026-12-24-research-run-7-topics-no",
+"disposed_at": "2026-12-24 14:08"
+},
+"d643": {
+"finding_id": 643,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224140752_2026-12-24-research-run-7-topics-no.sql",
+"disposed_by_session": "session_2026-12-24-research-run-7-topics-no",
+"disposed_at": "2026-12-24 14:08"
+},
+"d646": {
+"finding_id": 646,
+"disposition": "REJECTED",
+"disposition_ref": "The order is as the critic says, but no cell of the record says otherwise and nothing follows from it for the rows. The PDFs were logged before they were read; the readable copies in /tmp are other extractions of the same two files, and every quote stands in the logged texts. The transcript of the second reader shows that all 51 texts were printed and compared with the source before the verdict file was written; only the check of numbers came after. The quality control read all 104 English texts against the Norwegian once more and found none wrong.",
+"disposed_by_session": "session_2026-12-24-research-run-7-topics-no",
+"disposed_at": "2026-12-24 14:08"
+},
+"d647": {
+"finding_id": 647,
+"disposition": "REJECTED",
+"disposition_ref": "The three edges stand on rows that were withdrawn, and an edge is part of what a withdrawn row was: every withdrawn row with an edge keeps it, and no program uses the kind 'exceeds' to weigh a figure. Deleting them would remove the trace of the mistake. The rows written in their place have no such edge, which is what finding 613 asked. That their settings name the building rule by row number is right as it stands: no kind of edge means only 'compare with'.",
+"disposed_by_session": "session_2026-12-24-research-run-7-topics-no",
+"disposed_at": "2026-12-24 14:08"
+},
+"d649": {
+"finding_id": 649,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224140752_2026-12-24-research-run-7-topics-no.sql",
+"disposed_by_session": "session_2026-12-24-research-run-7-topics-no",
+"disposed_at": "2026-12-24 14:08"
+},
+"close": {
+"pass_id": 30,
+"closed_at": "2026-12-24 14:08",
+"findings": 23,
+"unresolved": {},
+"database_only": {}
+}
+}
