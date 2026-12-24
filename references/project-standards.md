@@ -10553,3 +10553,9 @@ DATE: 2026-12-24 — owner answer (typed words, quoted above).
 - **OD-176: do these follow the institutes to tier 2?** REF-01022, REF-01025, REF-01029 and REF-01052 are still graded grey. The tier rules put disabled people's organisations' guidance at tier 2 but do not name letters or policy statements. Recorder's recommendation: yes, tier 2, on the ground the owner gave for OD-175.
 
 OD-176 STATUS: REFERRED BACK TO THE OWNER
+
+## Registration 2026-12-24 — OD-177: is a commissioned report with two autistic people on its team of eight co-produced evidence?
+
+- **OD-177: what grade does REF-01140 take?** A study of the homes of autistic adults (interviews with 42), paid for by a government office, no outside review stated, with two autistic people among the eight on its team. Co-produced evidence is tier 1; a commissioned report without outside review is grey, tier 3, unless a disability institute published it (OD-172, OD-175). The rulings require co-production to be named and proven, which it is, and do not say that this is enough. Held as grey meanwhile. Recorder's recommendation: keep it grey, since two members of eight shows participation and not that autistic people led the work.
+
+OD-177 STATUS: REFERRED BACK TO THE OWNER
