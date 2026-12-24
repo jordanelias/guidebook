@@ -66,6 +66,24 @@ saturation:
   # `stopped_at_cap`, never `saturated`.
   cap_factor: 2
 
+# The coverage queue's configuration, read by `db.py next-run` (workplan/2026-12-23-research-routine/PLAN.md §2.1; owner
+# 2026-12-23, "cover everything once first"). What is done is derived from the search log and never listed here. Each value
+# is a delegated choice.
+coverage:
+  # A jurisdiction's own instruments are searched under this slug (research run 1 did so). That is what tells a
+  # jurisdiction item from a topic's or a parameter's search that merely names the jurisdiction.
+  jurisdiction_slug: jurisdiction-matrix-accessibility-standards
+  # A jurisdiction item is done when each group has one search that ran: disabled people's organisations, occupational
+  # therapy bodies, standards and codes.
+  jurisdiction_strata: [[co1], [co2], [code, national_fw]]
+  # A topic in a language is done when R1's strata_order and these have each been searched once.
+  topic_also_strata: [clinical]
+  # Economics is out for now (owner, 2026-12-23, second statement). The slug is about grants, filed under another directory.
+  excluded_directories: [economics]
+  excluded_slugs: [jurisdiction-grant-programmes-comprehensive]
+  # One run's limits; why these numbers: .claude/commands/research-run.md.
+  run_size: {jurisdictions: 1, topics: 2, parameter_units: 1, sources: 3, backlog_sources: 1, searches: 25}
+
 # Phases order the hook payload. They are presentational: the contract is the set
 # of rules, and a rule may bear on more than one phase (R7 does).
 phases:

@@ -1210,6 +1210,29 @@ try:
                and before["metadata_integrity_detail"] is None,
                f"msg={msg!r} out={out} seg={seg!r}")
 
+        # GAP-622, GAP-703: two runs corrected the flag and its reason by hand, and once wrongly.
+        def _grey(ref):
+            c = sqlite3.connect(DB); c.row_factory = sqlite3.Row
+            return c.execute("SELECT grey_flag, grey_reason, metadata_integrity_detail FROM evidence_sources WHERE ref_id=?",
+                             (ref,)).fetchone()
+        no0, m0 = attempt(db.amend_source, EA, "grey_flag", "0", WHY, session=S)
+        no1, m1 = attempt(db.amend_source, EA, "grey_flag", "1", WHY, session=S)
+        attempt(db.amend_source, EA, "grey_reason", "a report nobody reviewed", WHY, session=S)
+        on, _ = attempt(db.amend_source, EA, "grey_flag", "1", WHY, session=S)
+        g = dict(_grey(EA))
+        record("E01b", "grey_flag: 0 is refused on a grey type, 1 is refused without a reason and accepted with one",
+               not no0 and "evidence_type" in (m0 or "") and not no1 and "grey_reason" in (m1 or "")
+               and on and g["grey_flag"] == 1, f"{m0!r} {m1!r} {on}")
+        db_q = sqlite3.connect(DB); db_q.execute("UPDATE evidence_sources SET evidence_type='clinical' WHERE ref_id=?", (EA,))
+        db_q.commit(); db_q.close()
+        attempt(db.amend_source, EA, "grey_flag", "0", WHY, session=S)
+        g = dict(_grey(EA))
+        record("E01c", "grey_flag 0 clears the reason with it and keeps the cleared words in the ledger",
+               g["grey_flag"] == 0 and g["grey_reason"] is None
+               and "a report nobody reviewed" in g["metadata_integrity_detail"], str(g["metadata_integrity_detail"])[-300:])
+        db_q = sqlite3.connect(DB); db_q.execute("UPDATE evidence_sources SET evidence_type='grey' WHERE ref_id=?", (EA,))
+        db_q.commit(); db_q.close()
+
         # getattr, so the pre-change module (no constant) reports red here rather than
         # crashing the run and hiding every later case.
         WARRANT = getattr(db, "CO1_WARRANT_REQUIRED", None)
@@ -3813,7 +3836,8 @@ try:
         db.log_search(slug=None, parameter_id=PA, language="EN", query_text="TASK-FIXTURE T079: a slug-less search",
                       engine="manual", depth_method="scoping", session=S, deferred_reason="TASK-FIXTURE T079: held",
                       prior_expectation="fixture prior, written before the call")
-        slugless = vq("SELECT kind, parameter_id, reason FROM v_deferred_acts WHERE kind='search' AND parameter_id=?", PA)
+        slugless = vq("SELECT kind, parameter_id, reason FROM v_deferred_acts WHERE kind='search' AND parameter_id=? "
+                      "AND created_by_session=?", PA, S)      # the parameter may hold deferred searches of real runs
         record("T079-19", "a deferred search naming no slug lists, with its parameter",
                slugless == [("search", PA, "TASK-FIXTURE T079: held")], f"{slugless}")
 

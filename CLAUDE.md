@@ -62,7 +62,8 @@ nothing, tells you nothing about your diff.
 `.claude/agents/`: `repo-sweep` for rule-4 caller sweeps and derived counts, `db-census` for row
 counts and the UNWRITABLE set, `antagonist` for the adversarial pass on a data diff. Commands in
 `.claude/commands/`: `/orient` to start, `/session-open` to open a batch, `/adversarial` after
-substantive work, `/batch-done` as the only definition of "finished". Before invoking a skill in
+substantive work, `/batch-done` as the only definition of "finished", `/research-run` for one whole research run
+(what a scheduled task runs). Before invoking a skill in
 `.claude/skills/`, check that it does not presuppose the deleted item layer (see §7). Load a skill with the Skill tool, which reads it whole; a `sed` of its first lines is not a read.
 
 **A fresh container has no `pydantic`, and without it the whole governance battery fails on
