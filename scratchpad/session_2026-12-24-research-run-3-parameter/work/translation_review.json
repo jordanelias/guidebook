@@ -1,0 +1,326 @@
+[
+ {
+  "translation_id": 896,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Matches the source table: total force and force at each of two hands, uphill then downhill."
+ },
+ {
+  "translation_id": 897,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Matches the source table: total force and force at each of two hands, uphill then downhill."
+ },
+ {
+  "translation_id": 898,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 899,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 900,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 901,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 902,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 903,
+  "verdict": "correct",
+  "corrected_english": "Platforms sloping along their length with a maximum fall-line slope of > 180‰ are not usable for wheelchairs.",
+  "reason": "'in Längsneigung' (along the length) was dropped; the sentence distinguishes longitudinal slope from fall-line slope."
+ },
+ {
+  "translation_id": 904,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 905,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 906,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 907,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "'müssten' kept as 'would have to'; the bracketed [ramps] is the antecedent in the preceding sentence of the source."
+ },
+ {
+  "translation_id": 908,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 909,
+  "verdict": "correct",
+  "corrected_english": "18%: 199 N in all uphill, 2 × 100 N by hand; 149 N in all downhill, 2 × 75 N by hand.",
+  "reason": "Figures are right, but '2 ∙ 100 149' runs two columns together and reads as one number; set out like the 6 % and 12 % rows of the same table."
+ },
+ {
+  "translation_id": 910,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 911,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 912,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 913,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 914,
+  "verdict": "correct",
+  "corrected_english": "Even at a standstill, a wheelchair placed across the longitudinal slope must without fail be secured, otherwise it drifts off sideways.",
+  "reason": "'zwingend' (imperatively) was dropped, which softens the requirement."
+ },
+ {
+  "translation_id": 915,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 916,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 917,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 918,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 919,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 920,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 921,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 922,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 923,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 924,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 925,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 926,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 927,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 928,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 929,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 930,
+  "verdict": "correct",
+  "corrected_english": "on the platform sloping along its length, a sign and a marking are to be provided at the boarding point by the vehicle door for wheelchair boarding, in accordance with Art. 7 VAböV.",
+  "reason": "'in Längsneigung' (along the length) was dropped."
+ },
+ {
+  "translation_id": 931,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 932,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 933,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 934,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 935,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 936,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 937,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 938,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 939,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 940,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 941,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 942,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 943,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 944,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 945,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 946,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 947,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 948,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ },
+ {
+  "translation_id": 949,
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Accurate and complete; figures, signs and modal force kept where present."
+ }
+]
