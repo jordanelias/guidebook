@@ -14506,16 +14506,6 @@ def amend_extraction(extraction_id: int, field: str, value: str, reason: str,
         if field == "extraction_status" and value == "verified":
             _require_full_scan_for_verified(conn, row["ref_id"], row["parameter_id"],
                                             "amend-extraction")
-        if field == "extraction_method" and old in dbcore.NOT_PUBLISHABLE_METHODS \
-                and value not in dbcore.NOT_PUBLISHABLE_METHODS:
-            # A skimmed value is not publishable (owner D1, 2026-10-09), and only a reading changes that: without this the
-            # word alone made a figure from an abstract publishable (rehearsal, 2026-12-24).
-            scan = _covering_scan(conn, row["ref_id"], row["parameter_id"])
-            if scan is None or scan["text_scope"] != "full" or scan["method"] != "full-read":
-                raise Refusal(f"amend-extraction: extraction {extraction_id} was only skimmed, and no full reading of "
-                              f"{row['ref_id']} that covers its subject is recorded. Read the whole text, record it (db.py "
-                              f"record-scan --text-scope full --method full-read), then amend the method. Nothing was "
-                              f"written.")
         if field == "figure_role":
             if row["claim_type"] == "absent" and value != "finding":
                 raise Refusal(
@@ -14615,6 +14605,16 @@ def amend_extraction(extraction_id: int, field: str, value: str, reason: str,
                     f"change what that answer rests on without re-deciding it. Retire the "
                     f"specification first (db.py retire-specification), amend, then "
                     f"re-determine. Nothing was written.")
+        if field == "extraction_method" and old in dbcore.NOT_PUBLISHABLE_METHODS \
+                and value not in dbcore.NOT_PUBLISHABLE_METHODS:
+            # A skimmed value is not publishable (owner D1, 2026-10-09), and only a reading changes that: without this the
+            # word alone made a figure from an abstract publishable (rehearsal, 2026-12-24).
+            scan = _covering_scan(conn, row["ref_id"], row["parameter_id"])
+            if scan is None or scan["text_scope"] != "full" or scan["method"] != "full-read":
+                raise Refusal(f"amend-extraction: extraction {extraction_id} was only skimmed, and no full reading of "
+                              f"{row['ref_id']} that covers its subject is recorded. Read the whole text, record it (db.py "
+                              f"record-scan --text-scope full --method full-read), then amend the method. Nothing was "
+                              f"written.")
 
         stamp = dbcore.now()
         old_disp = "NULL" if old is None else old

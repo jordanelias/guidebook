@@ -158,7 +158,7 @@ The catalogue every source is read against: `base_parameters` + `terms`/`term_al
   (repeatable) links a persisted payload whose URL carries the query's host and identifying value; the path is the
   manifest's own pointer shape, resolved against the repository's `retrieval-log/` whatever `GUIDEBOOK_RETRIEVAL_LOG`
   says. A WebSearch's result list is saved by the harness hook, and its line in `scratchpad/<STEM>/commands.jsonl` names the file
-  (`result_artefact`; the logged query must be the one fired). A search connector (PubMed, Consensus, Scholar Gateway) has no payload, and
+  (result_artefact; the logged query must be the one fired). A search connector (PubMed, Consensus, Scholar Gateway) has no payload, and
   `scripts/audit/search_log_completeness.py --session <STEM>` reads the harness ledger for it. Keep empties. R14's class (query-shape / wrong index / genuine absence) is a column,
   REQUIRED by `log-search` when `--results-found` is 0 (a request that returned no result list was not run: log it with
   `--deferred-reason` instead, T-080): `--absence-class`, where `genuine_absence` needs an attested fired form (both verbs refuse it otherwise) (or, for a row already written, `amend-search --exec-id N --append-note … --set-absence-class`; `--append-note` is

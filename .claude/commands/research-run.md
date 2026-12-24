@@ -20,27 +20,27 @@ call (`CLAUDE.md` section 4). Read `db.py issues --open`, so that a problem met 
 
 **2. Take the work.** `python3 scripts/db.py next-run`. It is derived from the search log; nobody keeps a list. In this order:
 
-- `clear_first`: phrases never adjudicated are adjudicated (`db.py adjudicate-term`). Then the one source named is retrieved whole and
+- clear_first: phrases never adjudicated are adjudicated (`db.py adjudicate-term`). Then the one source named is retrieved whole and
   read against every parameter (`/run-pipeline from-evidence <ref_id>`): figures `only skimmed` are checked against the full text and their method amended,
   an open follow-up is resolved. A text that cannot be had takes `amend-source --field processing_blocked_reason`, and leaves the list.
-- `items`: the run's own work. `unread_leads` are candidates already found for a topic; settle those before searching for more.
-  An item that no engine will serve is logged as deferred with the reason, and the first of `if_blocked` is taken in its place.
+- `items`: the run's own work. unread_leads are candidates already found for a topic; settle those before searching for more.
+  An item that no engine will serve is logged as deferred with the reason, and the first of if_blocked is taken in its place.
 
 **3. Search** (`run-pipeline` section 2; `multilingual-research`), in the item's language, disabled people's own work first.
 
 - **A jurisdiction:** its disabled people's organisations (`co1`) and occupational therapy bodies (`co2`), each search under the topic it
   serves; then its standards and codes (`code`, `national_fw`) **under the slug `jurisdiction-matrix-accessibility-standards`**. All name the
   jurisdiction, and all are logged in this session: that is how the queue knows the jurisdiction was covered.
-- **A topic:** one search at least of each kind in `strata_owed`, under the topic's slug.
+- **A topic:** one search at least of each kind in strata_owed, under the topic's slug.
 - **A parameter unit:** offered only when everything has been covered once; `db.py worklist` gives its next search.
 - A search that finds nothing counts here only when it is a true absence (R14). A query badly put, or put to the wrong index, is put again in other words.
 - **Use the WebSearch tool for the web.** The harness saves its result list, and the search's line in `scratchpad/<session>/commands.jsonl` names the file
-  (`result_artefact`): pass that to `log-search --result-artefact`, with the query exactly as fired. Web engines fetched from the command line
+  (result_artefact): pass that to `log-search --result-artefact`, with the query exactly as fired. Web engines fetched from the command line
   refuse or answer with unrelated pages.
 - Plan (`log-search --dry-run`), search, and log in separate commands, one search at a time, before anything is admitted from it.
 
-**4. Size.** The limits are `run_size` in what `next-run` prints: one jurisdiction in one language, or two topics; at most 25 searches; at most **three
-sources read whole, the one from `clear_first` included**. The three runs by hand (2026-12-23 and 24) each admitted three sources with 20 to 25 searches
+**4. Size.** The limits are run_size in what `next-run` prints: one jurisdiction in one language, or two topics; at most 25 searches; at most **three
+sources read whole, the one from clear_first included**. The three runs by hand (2026-12-23 and 24) each admitted three sources with 20 to 25 searches
 and took 55 to 70 minutes, most of it judging: three sources gave between 81 and 225 recorded statements, each needing a translation and a second
 reader. At that size every run finished; none had room for more. Stop searching at either limit. Leads beyond it are staged as candidates with their
 topic, not read.
@@ -51,7 +51,7 @@ topic, not read.
 - A parameter's direction is set only from a source that states it, never from an inference. If none does, leave it empty.
 - Translations are reviewed by a second instance.
 - "Absent" with no tested value takes `raise-follow-up`; what is thin or missing takes `add-gap`; a lead takes `add-candidate`.
-- A question only the owner can answer: take the more cautious choice that can be undone, tag it, number it with the next `OD-n`.
+- A question only the owner can answer: take the more cautious choice that can be undone, tag it, number it with the next OD-n.
 
 **6. When a tool fails.** Write the problem to `scratchpad/<session>/issues.jsonl` at once (`db.py load-issues --help` gives the shape). No code is changed
 in a research run. A fix by hand is made only within `workplan/2026-12-23-research-routine/PLAN.md` section 4: the content is right and no verb can write it; on the
@@ -74,9 +74,9 @@ Run it before this run's own pass is recorded. Repair what the critic sustains i
 owner may want to look at, the critic's findings, what was not done and why, returns to an earlier stage. Commit transcripts and logs with the work. Run `scripts/preflight.sh`.
 Run `db.py next-run` once more on the migrated database: the item just done must be gone from it, or the record says what it still owes.
 
-**9. One pull request,** titled `research run: <item>`, ready for review, opened last. Unsubscribe from it at once (`unsubscribe_pr_activity`) and do not
+**9. One pull request,** titled `research run: <item>`, ready for review, opened last. Unsubscribe from it at once (unsubscribe_pr_activity) and do not
 watch it. It holds rows and records only. The owner, or the session the owner names, merges it. In its text give what was admitted, the coverage reads `/batch-done`
-prints, open questions by `OD-n`, and what `next-run` names next.
+prints, open questions by OD-n, and what `next-run` names next.
 
 **The repository is public.** Everything committed can be read by anyone, transcripts and command logs included. Never type the owner's e-mail address into a
 command, a query or a file, nor give one to a service that asks for contact details. Do not commit a large PDF or page: the retrieval log says where it came from.

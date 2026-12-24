@@ -589,11 +589,13 @@ else:
                   session=S, dry_run=True)
     record("V06", "amend-extraction accepts verified over a full-scope covering reading",
            res is not None, err)
-    held = scalar("SELECT extraction_method FROM source_value_extractions WHERE extraction_id=?", full_row)
-    hand("UPDATE source_value_extractions SET extraction_method='skim' WHERE extraction_id=?", full_row)
-    res, err = ok(db.amend_extraction, full_row, "extraction_method", "full-read", "probe", session=S, dry_run=True)
-    record("V06b", "and accepts it over a full reading", res is not None, err)
-    hand("UPDATE source_value_extractions SET extraction_method=? WHERE extraction_id=?", held, full_row)
+any_row = scalar("SELECT extraction_id FROM source_value_extractions WHERE ref_id=? AND parameter_id<=? AND "
+                 "retired_at IS NULL LIMIT 1", FULL_REF, FULL_CV)
+held = scalar("SELECT extraction_method FROM source_value_extractions WHERE extraction_id=?", any_row)
+hand("UPDATE source_value_extractions SET extraction_method='skim' WHERE extraction_id=?", any_row)
+res, err = ok(db.amend_extraction, any_row, "extraction_method", "full-read", "probe", session=S, dry_run=True)
+record("V06b", "amend-extraction calls a skimmed figure read once a full reading covers it", res is not None, err)
+hand("UPDATE source_value_extractions SET extraction_method=? WHERE extraction_id=?", held, any_row)
 
 print("Section A3: --verbatim-exempt only where no decodable body is held")
 r = refusal(db.insert_extraction, extraction(FULL_REF, P_FULL, claim_text="fabricated clause",
