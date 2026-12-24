@@ -1,0 +1,25 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-24-research-run-norway",
+ "artifact": "sessions/session_2026-12-24-research-run-norway.md",
+ "doctrine_sha": "5ac63f5",
+ "rules_in_scope": ["adherence-logging-and-attestation"],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-24-research-run-norway.md",
+   "reason": "The record covers one research run on Norway in Norwegian: twelve searches planned before they were fired, three sources read whole and judged, two of them newly admitted, translations reviewed by other instances, one independent critic (adversarial pass 29), and an adjudication by an instance that wrote none of the first rows, with every decision recorded."
+  }
+ },
+ "deviations": [
+  {"rule": "adherence-logging-and-attestation", "reason": "The first migration credited measures of the national standard and a building institute's sheet to the association that repeats them, although a document in hand said so; repaired."},
+  {"rule": "adherence-logging-and-attestation", "reason": "The first migration tied the Norwegian booklet to a search that had not led to it; the admission was moved to the search that did."},
+  {"rule": "adherence-logging-and-attestation", "reason": "Lead documents were read from copies fetched outside the retrieval log and logged minutes later; the bytes were compared and are the same. A web page of the association of the deaf was read and is not in the log; the note says so."},
+  {"rule": "adherence-logging-and-attestation", "reason": "One search was logged after four later ones, and the admitted sources were staged as candidates after they had been admitted, as in runs 4 and 5."},
+  {"rule": "adherence-logging-and-attestation", "reason": "Cells that no verb reaches were changed by hand on the scratch copy, one logged line per cell, and reached the database by migration."},
+  {"rule": "adherence-logging-and-attestation", "reason": "The adjudicator read REF-01105 but for part of two pages of background and method and the reference list. The repairs were not read by a second critic."}
+ ],
+ "bias_direction": "Norway is represented by one booklet for wheelchair users on toilets and bathrooms and one short checklist of the association of the deaf; blind people, people with cognitive disabilities and occupational therapists of Norway have no source yet. Only the web was searched, not an index of studies.",
+ "independent_reviewer_counterclaim": "The strongest objection is that an association's booklet was first counted as a voice of its own for figures that a national standard and a building institute's sheet also give, the same fault that run 5 had been corrected for. Those rows now name what they repeat, but the standard and the sheet are not held, and further echoes may stand unseen.",
+ "verdict": "DEVIATION-LOGGED"
+}

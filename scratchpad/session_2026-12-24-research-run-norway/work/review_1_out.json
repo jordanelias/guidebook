@@ -1,0 +1,30 @@
+{
+ "corrections": [
+  {
+   "translation_id": 1656,
+   "corrected_english": "Placement in the room should give the best possible visual overview.",
+   "reason": "'Plasseringen i rommet' does not say whose placement; 'One's place' settles an ambiguity the source leaves open (the interpreter's placement is named two bullets earlier)."
+  },
+  {
+   "translation_id": 1708,
+   "corrected_english": "Fragrance-free soap.",
+   "reason": "'Parfymefri' means without added perfume; 'unscented' products can contain masking fragrance, which changes the requirement for people with asthma or allergy."
+  },
+  {
+   "translation_id": 1710,
+   "corrected_english": "NHF holds that as many toilets as possible must be of universal design, because many people benefit from large toilets.",
+   "reason": "The Norwegian has 'skal', not 'bør'; 'should' weakens the modal."
+  }
+ ],
+ "setting_problems": [
+  {
+   "translation_id": 1668,
+   "problem": "The source lists the under-pillow alarm clock under 'Tekniske hjelpemidler' and names neither a bedroom nor a hotel there; 'for example in a hotel' is an inference."
+  },
+  {
+   "translation_id": 1674,
+   "problem": "'folding rails' is not in the page 3 passage quoted; folding up is stated only for the page 5 example (and its absence as a fault on page 7). Say 'support rails on both sides of the toilet'."
+  }
+ ],
+ "read": 110
+}

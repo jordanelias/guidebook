@@ -1,0 +1,1997 @@
+{
+"snu.obs": {
+"observation_id": 568,
+"created": true,
+"verbatim": "scoped"
+},
+"snu.adj": {
+"adjudication_id": 579,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"snu.alias": {
+"term_id": "TERM-003",
+"alias": "Snusirkel",
+"language": "no",
+"route": "observation",
+"form_id": 2738,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"forkant.obs": {
+"observation_id": 569,
+"created": true,
+"verbatim": "scoped"
+},
+"forkant.adj": {
+"adjudication_id": 580,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"forkant.alias": {
+"term_id": "TERM-178",
+"alias": "Avstand fra vegg til forkant toalett",
+"language": "no",
+"route": "observation",
+"form_id": 2739,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"sitte.obs": {
+"observation_id": 570,
+"created": true,
+"verbatim": "scoped"
+},
+"sitte.adj": {
+"adjudication_id": 581,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"sitte.alias": {
+"term_id": "TERM-177",
+"alias": "Sittehøyde",
+"language": "no",
+"route": "observation",
+"form_id": 2740,
+"alias_type": "BROADER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"arm.obs": {
+"observation_id": 571,
+"created": true,
+"verbatim": "scoped"
+},
+"arm.adj": {
+"adjudication_id": 582,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"arm.alias": {
+"term_id": "TERM-008",
+"alias": "Armstøtter",
+"language": "no",
+"route": "observation",
+"form_id": 2741,
+"alias_type": "NARROWER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"stotte.obs": {
+"observation_id": 572,
+"created": true,
+"verbatim": "scoped"
+},
+"stotte.adj": {
+"adjudication_id": 583,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"betj.obs": {
+"observation_id": 573,
+"created": true,
+"verbatim": "scoped"
+},
+"betj.adj": {
+"adjudication_id": 584,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"betj.alias": {
+"term_id": "TERM-108",
+"alias": "Betjeningshøyde",
+"language": "no",
+"route": "observation",
+"form_id": 2742,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"under.obs": {
+"observation_id": 574,
+"created": true,
+"verbatim": "scoped"
+},
+"under.adj": {
+"adjudication_id": 585,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"under.alias": {
+"term_id": "TERM-111",
+"alias": "Fri høyde under servant",
+"language": "no",
+"route": "observation",
+"form_id": 2743,
+"alias_type": "NARROWER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"plassv.obs": {
+"observation_id": 575,
+"created": true,
+"verbatim": "scoped"
+},
+"plassv.adj": {
+"adjudication_id": 586,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"plassv.alias": {
+"term_id": "TERM-190",
+"alias": "fri plass under vasken",
+"language": "no",
+"route": "observation",
+"form_id": 2744,
+"alias_type": "NARROWER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"ettgrep.obs": {
+"observation_id": 576,
+"created": true,
+"verbatim": "scoped"
+},
+"ettgrep.adj": {
+"adjudication_id": 587,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"ettgrep.alias": {
+"term_id": "TERM-191",
+"alias": "Ettgreps armatur",
+"language": "no",
+"route": "observation",
+"form_id": 2745,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"lukke.obs": {
+"observation_id": 577,
+"created": true,
+"verbatim": "scoped"
+},
+"lukke.adj": {
+"adjudication_id": 588,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"lukke.alias": {
+"term_id": "TERM-131",
+"alias": "Lukkebøyle",
+"language": "no",
+"route": "observation",
+"form_id": 2746,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"utad.obs": {
+"observation_id": 578,
+"created": true,
+"verbatim": "scoped"
+},
+"utad.adj": {
+"adjudication_id": 589,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"utad.alias": {
+"term_id": "TERM-192",
+"alias": "Utadslående dør",
+"language": "no",
+"route": "observation",
+"form_id": 2747,
+"alias_type": "BROADER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"parfyme.obs": {
+"observation_id": 579,
+"created": true,
+"verbatim": "scoped"
+},
+"parfyme.adj": {
+"adjudication_id": 590,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"parfyme.alias": {
+"term_id": "TERM-085",
+"alias": "Parfymefri såpe",
+"language": "no",
+"route": "observation",
+"form_id": 2748,
+"alias_type": "NARROWER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"terskel.obs": {
+"observation_id": 580,
+"created": true,
+"verbatim": "scoped"
+},
+"terskel.adj": {
+"adjudication_id": 591,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"terskel.alias": {
+"term_id": "TERM-022",
+"alias": "terskelfritt",
+"language": "no",
+"route": "observation",
+"form_id": 2749,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"trinnfri.obs": {
+"observation_id": 581,
+"created": true,
+"verbatim": "scoped"
+},
+"trinnfri.adj": {
+"adjudication_id": 592,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"trinnfri.alias": {
+"term_id": "TERM-189",
+"alias": "Trinnfri dusjsone",
+"language": "no",
+"route": "observation",
+"form_id": 2750,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"skli.obs": {
+"observation_id": 582,
+"created": true,
+"verbatim": "scoped"
+},
+"skli.adj": {
+"adjudication_id": 593,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"skli.alias": {
+"term_id": "TERM-263",
+"alias": "Sklisikkert gulv",
+"language": "no",
+"route": "observation",
+"form_id": 2751,
+"alias_type": "NARROWER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"side.obs": {
+"observation_id": 583,
+"created": true,
+"verbatim": "scoped"
+},
+"side.adj": {
+"adjudication_id": 594,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"side.alias": {
+"term_id": "TERM-168",
+"alias": "fri sideplass",
+"language": "no",
+"route": "observation",
+"form_id": 2752,
+"alias_type": "NARROWER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"spyle.obs": {
+"observation_id": 584,
+"created": true,
+"verbatim": "scoped"
+},
+"spyle.adj": {
+"adjudication_id": 595,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"spyle.alias": {
+"term_id": "TERM-167",
+"alias": "Spyleknapp",
+"language": "no",
+"route": "observation",
+"form_id": 2753,
+"alias_type": "NARROWER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"assist.obs": {
+"observation_id": 585,
+"created": true,
+"verbatim": "scoped"
+},
+"assist.adj": {
+"adjudication_id": 596,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"assist.alias": {
+"term_id": "TERM-142",
+"alias": "plass til assistent",
+"language": "no",
+"route": "observation",
+"form_id": 2754,
+"alias_type": "NARROWER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"bakvegg.obs": {
+"observation_id": 586,
+"created": true,
+"verbatim": "scoped"
+},
+"bakvegg.adj": {
+"adjudication_id": 597,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"bakvegg.alias": {
+"term_id": "TERM-270",
+"alias": "forsterket bakvegg",
+"language": "no",
+"route": "observation",
+"form_id": 2755,
+"alias_type": "NARROWER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"klapp.obs": {
+"observation_id": 587,
+"created": true,
+"verbatim": "scoped"
+},
+"klapp.adj": {
+"adjudication_id": 598,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"klapp.alias": {
+"term_id": "TERM-254",
+"alias": "Klappsete",
+"language": "no",
+"route": "observation",
+"form_id": 2756,
+"alias_type": "BROADER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"symbol.obs": {
+"observation_id": 588,
+"created": true,
+"verbatim": "scoped"
+},
+"symbol.adj": {
+"adjudication_id": 599,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"symbol.alias": {
+"term_id": "TERM-019",
+"alias": "Tilgjengelighetssymbol",
+"language": "no",
+"route": "observation",
+"form_id": 2757,
+"alias_type": "NARROWER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"blend.obs": {
+"observation_id": 589,
+"created": true,
+"verbatim": "scoped"
+},
+"blend.adj": {
+"adjudication_id": 600,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"blend.alias": {
+"term_id": "TERM-195",
+"alias": "belysning uten blending",
+"language": "no",
+"route": "observation",
+"form_id": 2758,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"feil.obs": {
+"observation_id": 590,
+"created": true,
+"verbatim": "scoped"
+},
+"feil.adj": {
+"adjudication_id": 601,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"armh.obs": {
+"observation_id": 591,
+"created": true,
+"verbatim": "scoped"
+},
+"armh.term": {
+"term_id": "TERM-286",
+"canonical_en": "toilet support rail height above the floor",
+"adjudication_id": 602,
+"from_surface_form": "Armstøtter på begge sider, montert i bakvegg",
+"from_ref_id": "REF-01156",
+"form_id": 2759,
+"form": "Armstøtter på begge sider, montert i bakvegg",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"armh.param": {
+"parameter_id": 87,
+"term_id": "TERM-286",
+"canonical_en": "toilet support rail height above the floor",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 602,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://nhf.no/_service/537469/download/id/1969899/name/Toalett-og-bad-pdf.pdf",
+"quantity_kind_source_page": "3",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01156",
+"quantity_kind_quote": "Armstøtter på begge sider, montert i bakvegg i 0,8 m høyde.",
+"dry_run": false
+},
+"seteh.obs": {
+"observation_id": 592,
+"created": true,
+"verbatim": "scoped"
+},
+"seteh.term": {
+"term_id": "TERM-287",
+"canonical_en": "shower seat height",
+"adjudication_id": 603,
+"from_surface_form": "dusjsete",
+"from_ref_id": "REF-01156",
+"form_id": 2760,
+"form": "dusjsete",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"seteh.param": {
+"parameter_id": 88,
+"term_id": "TERM-287",
+"canonical_en": "shower seat height",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 603,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://nhf.no/_service/537469/download/id/1969899/name/Toalett-og-bad-pdf.pdf",
+"quantity_kind_source_page": "3",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01156",
+"quantity_kind_quote": "Veggmontert dusjsete i høyde 0,5 m.",
+"dry_run": false
+},
+"hjorne.obs": {
+"observation_id": 593,
+"created": true,
+"verbatim": "scoped"
+},
+"hjorne.term": {
+"term_id": "TERM-288",
+"canonical_en": "distance of a control from an inside corner",
+"adjudication_id": 604,
+"from_surface_form": "avstand fra hjørnet",
+"from_ref_id": "REF-01156",
+"form_id": 2761,
+"form": "avstand fra hjørnet",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"hjorne.param": {
+"parameter_id": 89,
+"term_id": "TERM-288",
+"canonical_en": "distance of a control from an inside corner",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 604,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://nhf.no/_service/537469/download/id/1969899/name/Toalett-og-bad-pdf.pdf",
+"quantity_kind_source_page": "3",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01156",
+"quantity_kind_quote": "Døråpner plassert utenfor dørens slagradius ved automatisk dør og med god avstand fra hjørnet (minst 0,5 m).",
+"dry_run": false
+},
+"stelle.obs": {
+"observation_id": 594,
+"created": true,
+"verbatim": "scoped"
+},
+"stelle.term": {
+"term_id": "TERM-289",
+"canonical_en": "changing bench for adults",
+"adjudication_id": 605,
+"from_surface_form": "stellebenk for voksne personer",
+"from_ref_id": "REF-01156",
+"form_id": 2762,
+"form": "stellebenk for voksne personer",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"stelle.decl": {
+"term_id": "TERM-289",
+"canonical_en": "changing bench for adults",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"hode.obs": {
+"observation_id": 595,
+"created": true,
+"verbatim": "scoped"
+},
+"hode.term": {
+"term_id": "TERM-290",
+"canonical_en": "adjustable shower head",
+"adjudication_id": 606,
+"from_surface_form": "Dusjhode",
+"from_ref_id": "REF-01156",
+"form_id": 2763,
+"form": "Dusjhode",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"hode.decl": {
+"term_id": "TERM-290",
+"canonical_en": "adjustable shower head",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"forheng.obs": {
+"observation_id": 596,
+"created": true,
+"verbatim": "scoped"
+},
+"forheng.term": {
+"term_id": "TERM-291",
+"canonical_en": "shower curtain",
+"adjudication_id": 607,
+"from_surface_form": "Dusjforheng",
+"from_ref_id": "REF-01156",
+"form_id": 2764,
+"form": "Dusjforheng",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"forheng.decl": {
+"term_id": "TERM-291",
+"canonical_en": "shower curtain",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"gulvm.obs": {
+"observation_id": 597,
+"created": true,
+"verbatim": "scoped"
+},
+"gulvm.term": {
+"term_id": "TERM-292",
+"canonical_en": "floor-mounted toilet",
+"adjudication_id": 608,
+"from_surface_form": "Gulvmontert toalett",
+"from_ref_id": "REF-01156",
+"form_id": 2765,
+"form": "Gulvmontert toalett",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"gulvm.decl": {
+"term_id": "TERM-292",
+"canonical_en": "floor-mounted toilet",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"rygg.obs": {
+"observation_id": 598,
+"created": true,
+"verbatim": "scoped"
+},
+"rygg.term": {
+"term_id": "TERM-293",
+"canonical_en": "toilet backrest",
+"adjudication_id": 609,
+"from_surface_form": "Ryggstøtte",
+"from_ref_id": "REF-01156",
+"form_id": 2766,
+"form": "Ryggstøtte",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"rygg.decl": {
+"term_id": "TERM-293",
+"canonical_en": "toilet backrest",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"lager.obs": {
+"observation_id": 599,
+"created": true,
+"verbatim": "scoped"
+},
+"papir.obs": {
+"observation_id": 600,
+"created": true,
+"verbatim": "scoped"
+},
+"laast.obs": {
+"observation_id": 601,
+"created": true,
+"verbatim": "scoped"
+},
+"laast.term": {
+"term_id": "TERM-294",
+"canonical_en": "clear sign that a door is locked",
+"adjudication_id": 610,
+"from_surface_form": "Låst posisjon",
+"from_ref_id": "REF-01156",
+"form_id": 2767,
+"form": "Låst posisjon",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"laast.decl": {
+"term_id": "TERM-294",
+"canonical_en": "clear sign that a door is locked",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"helse.obs": {
+"observation_id": 602,
+"created": true,
+"verbatim": "scoped"
+},
+"helse.term": {
+"term_id": "TERM-295",
+"canonical_en": "materials and cleaning products that do not harm health",
+"adjudication_id": 611,
+"from_surface_form": "Helsevennlige materialer",
+"from_ref_id": "REF-01156",
+"form_id": 2768,
+"form": "Helsevennlige materialer",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"helse.decl": {
+"term_id": "TERM-295",
+"canonical_en": "materials and cleaning products that do not harm health",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"glass.obs": {
+"observation_id": 603,
+"created": true,
+"verbatim": "scoped"
+},
+"glass.term": {
+"term_id": "TERM-296",
+"canonical_en": "extent of glass walls and windows",
+"adjudication_id": 612,
+"from_surface_form": "glassvegger/vinduer",
+"from_ref_id": "REF-01155",
+"form_id": 2769,
+"form": "glassvegger/vinduer",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"glass.decl": {
+"term_id": "TERM-296",
+"canonical_en": "extent of glass walls and windows",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"panel.obs": {
+"observation_id": 604,
+"created": true,
+"verbatim": "scoped"
+},
+"panel.term": {
+"term_id": "TERM-297",
+"canonical_en": "panel curtain or rigid panel as a screen",
+"adjudication_id": 613,
+"from_surface_form": "Panelgardin",
+"from_ref_id": "REF-01155",
+"form_id": 2770,
+"form": "Panelgardin",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"panel.decl": {
+"term_id": "TERM-297",
+"canonical_en": "panel curtain or rigid panel as a screen",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"damp.obs": {
+"observation_id": 605,
+"created": true,
+"verbatim": "scoped"
+},
+"damp.adj": {
+"adjudication_id": 614,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"damp.alias": {
+"term_id": "TERM-049",
+"alias": "lyddempende material",
+"language": "no",
+"route": "observation",
+"form_id": 2771,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"etterk.obs": {
+"observation_id": 606,
+"created": true,
+"verbatim": "scoped"
+},
+"etterk.adj": {
+"adjudication_id": 615,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"etterk.alias": {
+"term_id": "TERM-007",
+"alias": "etterklangen",
+"language": "no",
+"route": "observation",
+"form_id": 2772,
+"alias_type": "BROADER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"bakgr.obs": {
+"observation_id": 607,
+"created": true,
+"verbatim": "scoped"
+},
+"bakgr.term": {
+"term_id": "TERM-298",
+"canonical_en": "plain background for signing",
+"adjudication_id": 616,
+"from_surface_form": "bakgrunn",
+"from_ref_id": "REF-01155",
+"form_id": 2773,
+"form": "bakgrunn",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"bakgr.decl": {
+"term_id": "TERM-298",
+"canonical_en": "plain background for signing",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"monster.obs": {
+"observation_id": 608,
+"created": true,
+"verbatim": "scoped"
+},
+"monster.adj": {
+"adjudication_id": 617,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"monster.alias": {
+"term_id": "TERM-153",
+"alias": "mønster",
+"language": "no",
+"route": "observation",
+"form_id": 2774,
+"alias_type": "SYNONYM",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"kontrast.obs": {
+"observation_id": 609,
+"created": true,
+"verbatim": "scoped"
+},
+"kontrast.adj": {
+"adjudication_id": 618,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"stol.obs": {
+"observation_id": 610,
+"created": true,
+"verbatim": "scoped"
+},
+"stol.term": {
+"term_id": "TERM-299",
+"canonical_en": "chair with upright legs",
+"adjudication_id": 619,
+"from_surface_form": "Stoler",
+"from_ref_id": "REF-01155",
+"form_id": 2775,
+"form": "Stoler",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"stol.decl": {
+"term_id": "TERM-299",
+"canonical_en": "chair with upright legs",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"knott.obs": {
+"observation_id": 611,
+"created": true,
+"verbatim": "scoped"
+},
+"knott.term": {
+"term_id": "TERM-300",
+"canonical_en": "caps on chair legs against noise",
+"adjudication_id": 620,
+"from_surface_form": "gummiknotter/tennisballer på stolben",
+"from_ref_id": "REF-01155",
+"form_id": 2776,
+"form": "gummiknotter/tennisballer på stolben",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"knott.decl": {
+"term_id": "TERM-300",
+"canonical_en": "caps on chair legs against noise",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"oversikt.obs": {
+"observation_id": 612,
+"created": true,
+"verbatim": "scoped"
+},
+"oversikt.term": {
+"term_id": "TERM-301",
+"canonical_en": "visual overview of a room",
+"adjudication_id": 621,
+"from_surface_form": "oversikt visuelt",
+"from_ref_id": "REF-01155",
+"form_id": 2777,
+"form": "oversikt visuelt",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"oversikt.decl": {
+"term_id": "TERM-301",
+"canonical_en": "visual overview of a room",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"ansikt.obs": {
+"observation_id": 613,
+"created": true,
+"verbatim": "scoped"
+},
+"ansikt.term": {
+"term_id": "TERM-302",
+"canonical_en": "light on the face of the speaker",
+"adjudication_id": 622,
+"from_surface_form": "ansiktet skal være godt belyst",
+"from_ref_id": "REF-01155",
+"form_id": 2778,
+"form": "ansiktet skal være godt belyst",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"ansikt.decl": {
+"term_id": "TERM-302",
+"canonical_en": "light on the face of the speaker",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"hestesko.obs": {
+"observation_id": 614,
+"created": true,
+"verbatim": "scoped"
+},
+"hestesko.term": {
+"term_id": "TERM-303",
+"canonical_en": "seating in a horseshoe",
+"adjudication_id": 623,
+"from_surface_form": "hestesko form",
+"from_ref_id": "REF-01155",
+"form_id": 2779,
+"form": "hestesko form",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"hestesko.decl": {
+"term_id": "TERM-303",
+"canonical_en": "seating in a horseshoe",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"scene.obs": {
+"observation_id": 615,
+"created": true,
+"verbatim": "scoped"
+},
+"scene.term": {
+"term_id": "TERM-304",
+"canonical_en": "raised stage for speakers",
+"adjudication_id": 624,
+"from_surface_form": "scene",
+"from_ref_id": "REF-01155",
+"form_id": 2780,
+"form": "scene",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"scene.decl": {
+"term_id": "TERM-304",
+"canonical_en": "raised stage for speakers",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"tolk.obs": {
+"observation_id": 616,
+"created": true,
+"verbatim": "scoped"
+},
+"tolk.term": {
+"term_id": "TERM-305",
+"canonical_en": "place for the sign language interpreter",
+"adjudication_id": 625,
+"from_surface_form": "plassering av tolker",
+"from_ref_id": "REF-01155",
+"form_id": 2781,
+"form": "plassering av tolker",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"tolk.decl": {
+"term_id": "TERM-305",
+"canonical_en": "place for the sign language interpreter",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"runde.obs": {
+"observation_id": 617,
+"created": true,
+"verbatim": "scoped"
+},
+"runde.term": {
+"term_id": "TERM-306",
+"canonical_en": "round table",
+"adjudication_id": 626,
+"from_surface_form": "runde bord",
+"from_ref_id": "REF-01155",
+"form_id": 2782,
+"form": "runde bord",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"runde.decl": {
+"term_id": "TERM-306",
+"canonical_en": "round table",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"dimmes.obs": {
+"observation_id": 618,
+"created": true,
+"verbatim": "scoped"
+},
+"dimmes.adj": {
+"adjudication_id": 627,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"dimmes.alias": {
+"term_id": "TERM-159",
+"alias": "dimmes",
+"language": "no",
+"route": "observation",
+"form_id": 2783,
+"alias_type": "BROADER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"varsl.obs": {
+"observation_id": 619,
+"created": true,
+"verbatim": "scoped"
+},
+"varsl.adj": {
+"adjudication_id": 628,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"varsl.alias": {
+"term_id": "TERM-013",
+"alias": "Visuell og vibrering varsling",
+"language": "no",
+"route": "observation",
+"form_id": 2784,
+"alias_type": "BROADER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"slynge.obs": {
+"observation_id": 620,
+"created": true,
+"verbatim": "scoped"
+},
+"slynge.adj": {
+"adjudication_id": 629,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"vekke.obs": {
+"observation_id": 621,
+"created": true,
+"verbatim": "scoped"
+},
+"vekke.adj": {
+"adjudication_id": 630,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"vekke.alias": {
+"term_id": "TERM-026",
+"alias": "Vekkerklokke til å ha under puten",
+"language": "no",
+"route": "observation",
+"form_id": 2785,
+"alias_type": "NARROWER",
+"jurisdiction": "NOR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"heavy.obs": {
+"observation_id": 622,
+"created": true,
+"verbatim": "scoped"
+},
+"digital.obs": {
+"observation_id": 623,
+"created": true,
+"verbatim": "scoped"
+},
+"meter.obs": {
+"observation_id": 624,
+"created": true,
+"verbatim": "scoped"
+},
+"levelacc.obs": {
+"observation_id": 625,
+"created": true,
+"verbatim": "scoped"
+},
+"levelacc.adj": {
+"adjudication_id": 631,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"simple.obs": {
+"observation_id": 626,
+"created": true,
+"verbatim": "scoped"
+},
+"simple.adj": {
+"adjudication_id": 632,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"simple.alias": {
+"term_id": "TERM-232",
+"alias": "simple layouts",
+"language": "en",
+"route": "observation",
+"form_id": 2786,
+"alias_type": "NARROWER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"space.obs": {
+"observation_id": 627,
+"created": true,
+"verbatim": "scoped"
+},
+"space.adj": {
+"adjudication_id": 633,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"space.alias": {
+"term_id": "TERM-142",
+"alias": "extra space",
+"language": "en",
+"route": "observation",
+"form_id": 2787,
+"alias_type": "BROADER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"sockets.obs": {
+"observation_id": 628,
+"created": true,
+"verbatim": "scoped"
+},
+"sockets.adj": {
+"adjudication_id": 634,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"sockets.alias": {
+"term_id": "TERM-108",
+"alias": "socket and switch heights",
+"language": "en",
+"route": "observation",
+"form_id": 2788,
+"alias_type": "NARROWER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"carport.obs": {
+"observation_id": 629,
+"created": true,
+"verbatim": "scoped"
+},
+"garden.obs": {
+"observation_id": 630,
+"created": true,
+"verbatim": "scoped"
+},
+"guest.obs": {
+"observation_id": 631,
+"created": true,
+"verbatim": "scoped"
+},
+"guest.adj": {
+"adjudication_id": 635,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"guest.alias": {
+"term_id": "TERM-234",
+"alias": "extra bedroom",
+"language": "en",
+"route": "observation",
+"form_id": 2789,
+"alias_type": "NARROWER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"ensuite.obs": {
+"observation_id": 632,
+"created": true,
+"verbatim": "scoped"
+},
+"vent.obs": {
+"observation_id": 633,
+"created": true,
+"verbatim": "scoped"
+},
+"worktop.obs": {
+"observation_id": 634,
+"created": true,
+"verbatim": "scoped"
+},
+"worktop.adj": {
+"adjudication_id": 636,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"worktop.alias": {
+"term_id": "TERM-265",
+"alias": "kitchen worktops were adjustable",
+"language": "en",
+"route": "observation",
+"form_id": 2790,
+"alias_type": "NARROWER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"lowwin.obs": {
+"observation_id": 635,
+"created": true,
+"verbatim": "scoped"
+},
+"rails.obs": {
+"observation_id": 636,
+"created": true,
+"verbatim": "scoped"
+},
+"rails.adj": {
+"adjudication_id": 637,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"glare.obs": {
+"observation_id": 637,
+"created": true,
+"verbatim": "scoped"
+},
+"glare.adj": {
+"adjudication_id": 638,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"autolight.obs": {
+"observation_id": 638,
+"created": true,
+"verbatim": "scoped"
+},
+"autolight.adj": {
+"adjudication_id": 639,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"autolight.alias": {
+"term_id": "TERM-269",
+"alias": "automatic lights",
+"language": "en",
+"route": "observation",
+"form_id": 2791,
+"alias_type": "SYNONYM",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"bulbs.obs": {
+"observation_id": 639,
+"created": true,
+"verbatim": "scoped"
+},
+"cord.obs": {
+"observation_id": 640,
+"created": true,
+"verbatim": "scoped"
+},
+"ufh.obs": {
+"observation_id": 641,
+"created": true,
+"verbatim": "scoped"
+},
+"storage.obs": {
+"observation_id": 642,
+"created": true,
+"verbatim": "scoped"
+},
+"storage.adj": {
+"adjudication_id": 641,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"storage.alias": {
+"term_id": "TERM-158",
+"alias": "adequate storage",
+"language": "en",
+"route": "observation",
+"form_id": 2792,
+"alias_type": "BROADER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"sticker.obs": {
+"observation_id": 643,
+"created": true,
+"verbatim": "scoped"
+},
+"winhandle.obs": {
+"observation_id": 644,
+"created": true,
+"verbatim": "scoped"
+},
+"smoke.obs": {
+"observation_id": 645,
+"created": true,
+"verbatim": "scoped"
+},
+"rearramp.obs": {
+"observation_id": 646,
+"created": true,
+"verbatim": "scoped"
+},
+"rearramp.adj": {
+"adjudication_id": 643,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"rearramp.alias": {
+"term_id": "TERM-089",
+"alias": "access ramp",
+"language": "en",
+"route": "observation",
+"form_id": 2793,
+"alias_type": "SYNONYM",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"clutter.obs": {
+"observation_id": 647,
+"created": true,
+"verbatim": "scoped"
+},
+"clutter.adj": {
+"adjudication_id": 644,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"consult.obs": {
+"observation_id": 648,
+"created": true,
+"verbatim": "scoped"
+},
+"viewout.obs": {
+"observation_id": 649,
+"created": true,
+"verbatim": "scoped"
+},
+"viewout.adj": {
+"adjudication_id": 645,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"viewout.alias": {
+"term_id": "TERM-229",
+"alias": "views from residences",
+"language": "en",
+"route": "observation",
+"form_id": 2794,
+"alias_type": "BROADER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"vegg.obs": {
+"observation_id": 650,
+"created": true,
+"verbatim": "scoped"
+},
+"vegg.term": {
+"term_id": "TERM-307",
+"canonical_en": "wall-hung toilet",
+"adjudication_id": 646,
+"from_surface_form": "Vegghengt toalett",
+"from_ref_id": "REF-01156",
+"form_id": 2795,
+"form": "Vegghengt toalett",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"vegg.decl": {
+"term_id": "TERM-307",
+"canonical_en": "wall-hung toilet",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"lager.term": {
+"term_id": "TERM-308",
+"canonical_en": "large toilet room kept free of storage",
+"adjudication_id": 647,
+"from_surface_form": "Stortoalett som lagerrom",
+"from_ref_id": "REF-01156",
+"form_id": 2796,
+"form": "Stortoalett som lagerrom",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"lager.decl": {
+"term_id": "TERM-308",
+"canonical_en": "large toilet room kept free of storage",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"papir.term": {
+"term_id": "TERM-309",
+"canonical_en": "toilet paper on the support rails",
+"adjudication_id": 648,
+"from_surface_form": "Toalettpapir på støttene",
+"from_ref_id": "REF-01156",
+"form_id": 2797,
+"form": "Toalettpapir på støttene",
+"form_language": "no",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"papir.decl": {
+"term_id": "TERM-309",
+"canonical_en": "toilet paper on the support rails",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"heavy.term": {
+"term_id": "TERM-310",
+"canonical_en": "internal fire doors",
+"adjudication_id": 649,
+"from_surface_form": "wide internal fire doors",
+"from_ref_id": "REF-01105",
+"form_id": 2798,
+"form": "wide internal fire doors",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"heavy.decl": {
+"term_id": "TERM-310",
+"canonical_en": "internal fire doors",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"digital.term": {
+"term_id": "TERM-311",
+"canonical_en": "digital display",
+"adjudication_id": 650,
+"from_surface_form": "digital display",
+"from_ref_id": "REF-01105",
+"form_id": 2799,
+"form": "digital display",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"digital.decl": {
+"term_id": "TERM-311",
+"canonical_en": "digital display",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"levelacc.alias": {
+"term_id": "TERM-140",
+"alias": "level access and no steps",
+"language": "en",
+"route": "observation",
+"form_id": 2800,
+"alias_type": "BROADER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"carport.term": {
+"term_id": "TERM-312",
+"canonical_en": "car port",
+"adjudication_id": 651,
+"from_surface_form": "car port",
+"from_ref_id": "REF-01105",
+"form_id": 2801,
+"form": "car port",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"carport.decl": {
+"term_id": "TERM-312",
+"canonical_en": "car port",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"garden.term": {
+"term_id": "TERM-313",
+"canonical_en": "direct access to the rear garden",
+"adjudication_id": 652,
+"from_surface_form": "direct access to the rear garden",
+"from_ref_id": "REF-01105",
+"form_id": 2802,
+"form": "direct access to the rear garden",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"garden.decl": {
+"term_id": "TERM-313",
+"canonical_en": "direct access to the rear garden",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"ensuite.term": {
+"term_id": "TERM-314",
+"canonical_en": "en-suite bathroom",
+"adjudication_id": 653,
+"from_surface_form": "en-suite bathroom",
+"from_ref_id": "REF-01105",
+"form_id": 2803,
+"form": "en-suite bathroom",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"ensuite.decl": {
+"term_id": "TERM-314",
+"canonical_en": "en-suite bathroom",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"vent.term": {
+"term_id": "TERM-315",
+"canonical_en": "ventilation",
+"adjudication_id": 654,
+"from_surface_form": "ventilation",
+"from_ref_id": "REF-01105",
+"form_id": 2804,
+"form": "ventilation",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"vent.decl": {
+"term_id": "TERM-315",
+"canonical_en": "ventilation",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"lowwin.term": {
+"term_id": "TERM-316",
+"canonical_en": "lower windows",
+"adjudication_id": 655,
+"from_surface_form": "lower windows",
+"from_ref_id": "REF-01105",
+"form_id": 2805,
+"form": "lower windows",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"lowwin.decl": {
+"term_id": "TERM-316",
+"canonical_en": "lower windows",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"rails.alias": {
+"term_id": "TERM-008",
+"alias": "standard rails",
+"language": "en",
+"route": "observation",
+"form_id": 2806,
+"alias_type": "BROADER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"bulbs.term": {
+"term_id": "TERM-317",
+"canonical_en": "energy efficient light bulbs",
+"adjudication_id": 656,
+"from_surface_form": "energy efﬁcient light bulbs",
+"from_ref_id": "REF-01105",
+"form_id": 2807,
+"form": "energy efﬁcient light bulbs",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"bulbs.decl": {
+"term_id": "TERM-317",
+"canonical_en": "energy efficient light bulbs",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"cord.term": {
+"term_id": "TERM-318",
+"canonical_en": "pull cord care-line systems",
+"adjudication_id": 657,
+"from_surface_form": "pull cord care-line systems",
+"from_ref_id": "REF-01105",
+"form_id": 2808,
+"form": "pull cord care-line systems",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"cord.decl": {
+"term_id": "TERM-318",
+"canonical_en": "pull cord care-line systems",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"ufh.term": {
+"term_id": "TERM-319",
+"canonical_en": "under floor heating",
+"adjudication_id": 658,
+"from_surface_form": "under ﬂoor heating",
+"from_ref_id": "REF-01105",
+"form_id": 2809,
+"form": "under ﬂoor heating",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"ufh.decl": {
+"term_id": "TERM-319",
+"canonical_en": "under floor heating",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"sticker.term": {
+"term_id": "TERM-320",
+"canonical_en": "tactile stickers",
+"adjudication_id": 659,
+"from_surface_form": "tactile stickers",
+"from_ref_id": "REF-01105",
+"form_id": 2810,
+"form": "tactile stickers",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"sticker.decl": {
+"term_id": "TERM-320",
+"canonical_en": "tactile stickers",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"winhandle.adj": {
+"adjudication_id": 660,
+"outcome": "NOT-OURS",
+"contested": true
+},
+"smoke.term": {
+"term_id": "TERM-321",
+"canonical_en": "lower level smoke alarms",
+"adjudication_id": 661,
+"from_surface_form": "lower level smoke alarms",
+"from_ref_id": "REF-01105",
+"form_id": 2811,
+"form": "lower level smoke alarms",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"smoke.decl": {
+"term_id": "TERM-321",
+"canonical_en": "lower level smoke alarms",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"consult.term": {
+"term_id": "TERM-322",
+"canonical_en": "consult with designers",
+"adjudication_id": 662,
+"from_surface_form": "consult with designers",
+"from_ref_id": "REF-01105",
+"form_id": 2812,
+"form": "consult with designers",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"consult.decl": {
+"term_id": "TERM-322",
+"canonical_en": "consult with designers",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"meter.adj": {
+"adjudication_id": 663,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"meterp.obs": {
+"observation_id": 651,
+"created": true,
+"verbatim": "scoped"
+},
+"meterp.term": {
+"term_id": "TERM-323",
+"canonical_en": "positioning of meters",
+"adjudication_id": 664,
+"from_surface_form": "positioning of meters",
+"from_ref_id": "REF-01105",
+"form_id": 2813,
+"form": "positioning of meters",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"meterp.decl": {
+"term_id": "TERM-323",
+"canonical_en": "positioning of meters",
+"declined": true,
+"reason": "A provision or element, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-norway",
+"dry_run": false
+},
+"stotte.alias": {
+"term_id": "TERM-008",
+"alias": "støttehåndtak",
+"language": "no",
+"route": "observation",
+"form_id": 738,
+"promoted": true,
+"alias_type_kept": "SYNONYM",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"slynge.alias": {
+"term_id": "TERM-006",
+"alias": "teleslynge",
+"language": "no",
+"route": "observation",
+"form_id": 734,
+"promoted": true,
+"alias_type_kept": "SYNONYM",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+}
+}

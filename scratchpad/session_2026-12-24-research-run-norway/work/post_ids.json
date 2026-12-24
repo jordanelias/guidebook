@@ -1,0 +1,310 @@
+{
+"cA": {
+"candidate_id": "505",
+"dry_run": false
+},
+"cA.r": {
+"candidate_id": 505,
+"was": "ADMITTED",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01156",
+"suggested_slug": "accessible-bathroom-and-grab-bar"
+},
+"cA.l": {
+"exec_id": 462,
+"ref_id": "REF-01156",
+"changed": true,
+"edge_added": true,
+"candidates": [
+505
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"cB": {
+"candidate_id": "506",
+"dry_run": false
+},
+"cB.r": {
+"candidate_id": 506,
+"was": "ADMITTED",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01155",
+"suggested_slug": "deaf-spatial-design"
+},
+"cB.l": {
+"exec_id": 463,
+"ref_id": "REF-01155",
+"changed": true,
+"edge_added": true,
+"candidates": [
+506
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"n0": {
+"candidate_id": "507",
+"dry_run": false
+},
+"n1": {
+"candidate_id": "508",
+"dry_run": false
+},
+"n2": {
+"candidate_id": "509",
+"dry_run": false
+},
+"n3": {
+"candidate_id": "510",
+"dry_run": false
+},
+"n4": {
+"candidate_id": "511",
+"dry_run": false
+},
+"n5": {
+"candidate_id": "512",
+"dry_run": false
+},
+"n6": {
+"candidate_id": "513",
+"dry_run": false
+},
+"n7": {
+"candidate_id": "514",
+"dry_run": false
+},
+"n8": {
+"candidate_id": "515",
+"dry_run": false
+},
+"n9": {
+"candidate_id": "516",
+"dry_run": false
+},
+"n10": {
+"candidate_id": "517",
+"dry_run": false
+},
+"n11": {
+"candidate_id": "518",
+"dry_run": false
+},
+"n12": {
+"candidate_id": "519",
+"dry_run": false
+},
+"n13": {
+"candidate_id": "520",
+"dry_run": false
+},
+"n14": {
+"candidate_id": "521",
+"dry_run": false
+},
+"n16": {
+"candidate_id": "522",
+"dry_run": false
+},
+"n17": {
+"candidate_id": "523",
+"dry_run": false
+},
+"n18": {
+"candidate_id": "524",
+"dry_run": false
+},
+"n19": {
+"candidate_id": "525",
+"dry_run": false
+},
+"n20": {
+"candidate_id": "526",
+"dry_run": false
+},
+"n21": {
+"candidate_id": "527",
+"dry_run": false
+},
+"n22": {
+"candidate_id": "528",
+"dry_run": false
+},
+"n23": {
+"candidate_id": "529",
+"dry_run": false
+},
+"n24": {
+"candidate_id": "530",
+"dry_run": false
+},
+"l1": {
+"ref_id": "REF-01157",
+"dry_run": false
+},
+"l2": {
+"ref_id": "REF-01158",
+"dry_run": false
+},
+"l3": {
+"ref_id": "REF-01159",
+"dry_run": false
+},
+"l4": {
+"ref_id": "REF-01160",
+"dry_run": false
+},
+"ls REF-01156 accessible-design-failures-poor-performance": {
+"ref_id": "REF-01156",
+"slug": "accessible-design-failures-poor-performance",
+"local_ref_id": "7",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "A page of common mistakes: wall-hung toilets that are too short, support rails that do not fold up, washbasins built in or set back, hotel bathrooms.",
+"dry_run": false
+},
+"ls REF-01156 fold-down-grab-bar-specification": {
+"ref_id": "REF-01156",
+"slug": "fold-down-grab-bar-specification",
+"local_ref_id": "1",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Rails fixed to a reinforced wall on both sides of the toilet, 0.8 m high, that fold up to the wall.",
+"dry_run": false
+},
+"ls REF-01155 deaf-acoustic-built-environment": {
+"ref_id": "REF-01155",
+"slug": "deaf-acoustic-built-environment",
+"local_ref_id": "2",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Sound-absorbing material, lessened reverberation, quiet chair legs, hearing loops and visual alarms, as deaf people's association asks for them.",
+"dry_run": false
+},
+"ls REF-01155 visual-fire-alarm-seizure-safety": {
+"ref_id": "REF-01155",
+"slug": "visual-fire-alarm-seizure-safety",
+"local_ref_id": "1",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Asks for visual and vibrating warning, such as flashing lights, in fire; it says nothing on the rate of flashing.",
+"dry_run": false
+},
+"ls REF-01105 visual-impairment-built-environment": {
+"ref_id": "REF-01105",
+"slug": "visual-impairment-built-environment",
+"local_ref_id": "8",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Six people with a visual impairment on homes built to the Lifetime Homes standards: light, controls, doors, switches, storage and layout.",
+"dry_run": false
+},
+"ls REF-01105 accessible-design-failures-poor-performance": {
+"ref_id": "REF-01105",
+"slug": "accessible-design-failures-poor-performance",
+"local_ref_id": "8",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "What did not work in homes built to an accessibility standard: heavy wide fire doors, digital displays, meters in corners, small shower rooms, ramps at the minimum.",
+"dry_run": false
+},
+"ls REF-01105 post-occupancy-evaluation-global": {
+"ref_id": "REF-01105",
+"slug": "post-occupancy-evaluation-global",
+"local_ref_id": "1",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Residents' own accounts of homes built to a standard, at home, after they had lived there.",
+"dry_run": false
+},
+"ti REF-01156": {
+"translation_id": 1753,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"ti REF-01155": {
+"translation_id": 1754,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"ret": {
+"extraction_id": 1807,
+"retired": true,
+"retired_at": "2026-12-24 12:04",
+"dry_run": false
+},
+"con1": {
+"con_id": "CON-0027",
+"dry_run": false
+},
+"con2": {
+"con_id": "CON-0028",
+"dry_run": false
+},
+"mBb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mBf": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mCb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mCf": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"g1": {
+"gap_id": "GAP-826",
+"dry_run": false
+},
+"g3": {
+"gap_id": "GAP-827",
+"dry_run": false
+},
+"g4": {
+"gap_id": "GAP-828",
+"dry_run": false
+},
+"g5": {
+"gap_id": "GAP-829",
+"dry_run": false
+},
+"g6": {
+"gap_id": "GAP-830",
+"dry_run": false
+},
+"n15": {
+"candidate_id": "531",
+"dry_run": false
+},
+"ls REF-01156 accessible-circulation-geometry": {
+"ref_id": "REF-01156",
+"slug": "accessible-circulation-geometry",
+"local_ref_id": "NO-01",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "A turning circle of 1.6 m, where the building rules had 1.5 m, asked for by wheelchair users' association from its members' experience with manual and powered chairs.",
+"dry_run": false
+},
+"g2": {
+"gap_id": "GAP-831",
+"dry_run": false
+}
+}
