@@ -62,5 +62,13 @@
  "665": {
   "disposition": "PROVISIONAL-DISPUTED",
   "reason": "True: 52 log lines, not 49. A closed record of another run; the figure is corrected in this run's quality-control report and no row depends on it."
+ },
+ "666": {
+  "disposition": "REJECTED",
+  "reason": "No grade changed. The recorded reading of the owner's answer to OD-175 counts an institute whose subject is accessibility or inclusive design as a disability institute, and REF-00468, of a university's centre, was graded by it. The reading is the recorder's and unratified; if the owner narrows it, REF-01161, REF-00468 and REF-01060 move together."
+ },
+ "667": {
+  "disposition": "PROVISIONAL-DISPUTED",
+  "reason": "No grade changed. Tier 2 under the recorded reading of OD-176; whether a disabled people's organisation's own work can be tier 1 is what OD-178 asks, unanswered. The report does not say which of its makers is visually impaired. The answer to OD-178 settles this source with REF-01147."
  }
 }
