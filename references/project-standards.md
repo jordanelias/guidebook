@@ -10516,3 +10516,19 @@ Readings, each the recorder's and unratified:
 CONDITION: any research run, and the orchestrating session.
 ACTION: A run opens its pull request and reports; the orchestrating session checks, merges, and starts the next.
 DATE: 2026-12-24 — owner statement (typed words, quoted above).
+
+## Owner answer 2026-12-24 (fourth) — the Saxon housing survey (REF-01126) is an exception to the grey rule: tier 3 research (OD-172)
+
+Given in session `session_2026-12-23-research-run-2-topics-de` (https://claude.ai/code/session_01Ub36iKxse4mb5kLPnRqsH1), after the answer above. Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim, the first on its tier, the second when asked whether it is an exception to "grey unless it's a disability institute" or tier 3 grey:
+
+> "it surveyed 2400 residents! pit it in tier 3"
+> "make it an exception, tier 3 research"
+
+This excepts one source from the OD-172 rule above; the rule stands for every other commissioned report, REF-01127 included.
+
+Readings, each the recorder's and unratified:
+- [ASSUMPTION: the ground is that the report surveyed about 2,400 disabled residents. The owner excepted this report, not every report with a survey; a like case is put to the owner.]
+
+CONDITION: any session grading REF-01126 or regrading held reports under OD-172.
+ACTION: Keep REF-01126 at tier 3, `evidence_type` `clinical`, not grey. No row changes: it is stored so.
+DATE: 2026-12-24 — owner answer (typed words, quoted above).
