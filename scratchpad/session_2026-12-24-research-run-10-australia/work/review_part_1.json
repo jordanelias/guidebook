@@ -1,0 +1,992 @@
+[
+{
+"translation_id": 337,
+"original": "botones sin aristas vivas, de forma troncocónica, cúpula truncada o funcionalmente equivalente cuya altura será de 4 mm.",
+"english": "buttons without sharp edges, of truncated-cone, truncated-dome or functionally equivalent shape, whose height shall be 4 mm.",
+"value": "4",
+"setting": "Pavimento táctil indicador de advertencia en espacios públicos urbanizados",
+"extraction_id": 395,
+"key": null
+},
+{
+"translation_id": 338,
+"original": "con un acabado superficial de acanaladuras rectas y paralelas, cuya altura será de 4 mm.",
+"english": "with a surface finish of straight, parallel grooves, whose height shall be 4 mm.",
+"value": "4",
+"setting": "Pavimento táctil indicador direccional en espacios públicos urbanizados",
+"extraction_id": 396,
+"key": null
+},
+{
+"translation_id": 2155,
+"original": "Discurrirá de manera colindante a la línea de fachada o referencia edificada a nivel del suelo.",
+"english": "It shall run alongside the façade line or built reference at ground level.",
+"value": "de manera colindante a la línea de fachada",
+"setting": "accessible pedestrian route",
+"extraction_id": 2814,
+"key": "e.ipside"
+},
+{
+"translation_id": 2156,
+"original": "cuando éste carezca de dicha línea de fachada o referencia edificada, se facilitará la orientación y el encaminamiento mediante una franja",
+"english": "when it lacks that façade line or built reference, orientation and guidance shall be provided by means of a strip",
+"value": "se facilitará la orientación y el encaminamiento mediante una franja",
+"setting": "accessible pedestrian route with no façade beside it",
+"extraction_id": 2815,
+"key": "e.ipguide"
+},
+{
+"translation_id": 2157,
+"original": "d) No presentará escalones aislados.",
+"english": "d) It shall have no isolated steps.",
+"value": "No presentará escalones aislados",
+"setting": "accessible pedestrian route",
+"extraction_id": 2816,
+"key": "e.ipstep"
+},
+{
+"translation_id": 2158,
+"original": "f) La pendiente transversal máxima será del 2%.",
+"english": "f) The maximum cross slope shall be 2%.",
+"value": "2",
+"setting": "accessible pedestrian route",
+"extraction_id": 2817,
+"key": "e.ipcross"
+},
+{
+"translation_id": 2159,
+"original": "g) La pendiente longitudinal máxima será del 6%.",
+"english": "g) The maximum slope along its length shall be 6%.",
+"value": "6",
+"setting": "accessible pedestrian route",
+"extraction_id": 2818,
+"key": "e.iplong"
+},
+{
+"translation_id": 2160,
+"original": "5. Se preverán áreas de descanso a lo largo del itinerario peatonal accesible en función de sus características físicas, la tipología de la población usuaria habitual y la frecuencia de uso que presente.",
+"english": "5. Rest areas shall be provided along the accessible pedestrian route according to its physical characteristics, the kind of people who usually use it and how often it is used.",
+"value": "Se preverán áreas de descanso a lo largo del itinerario peatonal accesible",
+"setting": "accessible pedestrian route",
+"extraction_id": 2819,
+"key": "e.iprest"
+},
+{
+"translation_id": 2161,
+"original": "a) En todo su desarrollo poseerán una altura libre de paso no inferior a 2,20 m.",
+"english": "a) Throughout they shall have a clear headroom of not less than 2.20 m.",
+"value": "2.20",
+"setting": "rest area",
+"extraction_id": 2820,
+"key": "e.resth"
+},
+{
+"translation_id": 2162,
+"original": "Estas plazas o espacios tendrán una dimensión mínima de 1,50 m de longitud y 1,00 m de ancho",
+"english": "These places or spaces shall have a minimum size of 1.50 m in length and 1.00 m in width",
+"value": "1.50",
+"setting": "place for a wheelchair user or a user of a mobility aid among spectators; length",
+"extraction_id": 2821,
+"key": "e.specl"
+},
+{
+"translation_id": 2163,
+"original": "Estas plazas o espacios tendrán una dimensión mínima de 1,50 m de longitud y 1,00 m de ancho",
+"english": "These places or spaces shall have a minimum size of 1.50 m in length and 1.00 m in width",
+"value": "1.00",
+"setting": "place for a wheelchair user or a user of a mobility aid among spectators; width",
+"extraction_id": 2822,
+"key": "e.specw"
+},
+{
+"translation_id": 2164,
+"original": "estarán localizados junto al itinerario peatonal accesible y a otros asientos donde puedan ubicarse las personas que lo precisen y su acompañante, no pudiendo situarse en espacios residuales, aislados",
+"english": "they shall be next to the accessible pedestrian route and to other seats where the people who need them and their companion can sit, and may not be in leftover or isolated spaces",
+"value": "junto al itinerario peatonal accesible y a otros asientos donde puedan ubicarse las personas que lo precisen y su acompañante",
+"setting": "area for spectators outdoors",
+"extraction_id": 2823,
+"key": "e.spec"
+},
+{
+"translation_id": 2165,
+"original": "deberán preverse áreas de descanso a lo largo del mismo en intervalos no superiores a 50 m.",
+"english": "rest areas shall be provided along it at intervals of not more than 50 m.",
+"value": "50",
+"setting": "accessible pedestrian route in a square, park or garden",
+"extraction_id": 2824,
+"key": "e.rest50"
+},
+{
+"translation_id": 2166,
+"original": "Al menos, uno de cada cinco elementos de cada sector de juegos infantiles y de ejercicios, contará con criterios de accesibilidad universal",
+"english": "At least one in five items of each area for children's play and for exercise shall meet criteria of universal accessibility",
+"value": "Al menos, uno de cada cinco elementos de cada sector de juegos infantiles y de ejercicios, contará con criterios de accesibilidad universal",
+"setting": "playground or outdoor exercise area",
+"extraction_id": 2825,
+"key": "e.play"
+},
+{
+"translation_id": 2167,
+"original": "Se introducirán contrastes cromáticos y de texturas entre los elementos de juego y de ejercicio, y el entorno, para favorecer la orientación espacial y la percepción de las personas usuarias.",
+"english": "Contrasts of colour and texture shall be introduced between the play and exercise items and their surroundings, to help users find their way and perceive them.",
+"value": "contrastes cromáticos y de texturas entre los elementos de juego y de ejercicio, y el entorno",
+"setting": "playground or outdoor exercise area",
+"extraction_id": 2826,
+"key": "e.playc"
+},
+{
+"translation_id": 2168,
+"original": "se preverán espacios libres de obstáculos donde pueda inscribirse un círculo de 1,50 m de diámetro mínimo.",
+"english": "spaces free of obstacles shall be provided in which a circle of at least 1.50 m in diameter can be inscribed.",
+"value": "1.50",
+"setting": "beside play or exercise equipment",
+"extraction_id": 2827,
+"key": "e.playt"
+},
+{
+"translation_id": 2169,
+"original": "mediante un itinerario peatonal que se prolongará hacia la orilla todo lo que sea posible según la legislación estatal en materia de costas",
+"english": "by a pedestrian route that shall run on towards the water's edge as far as is possible under state law on coasts",
+"value": "un itinerario peatonal que se prolongará hacia la orilla todo lo que sea posible",
+"setting": "urban stretch of beach",
+"extraction_id": 2828,
+"key": "e.beach"
+},
+{
+"translation_id": 2170,
+"original": "pasarelas realizadas con materiales que posean un coeficiente de transmisión térmica y condiciones de continuidad adecuados para caminar descalzo",
+"english": "walkways made of materials with a heat transfer coefficient and an evenness suited to walking barefoot",
+"value": "pasarelas realizadas con materiales que posean un coeficiente de transmisión térmica y condiciones de continuidad adecuados para caminar descalzo",
+"setting": "path over sand or other loose or uneven ground on a beach",
+"extraction_id": 2829,
+"key": "e.beachw"
+},
+{
+"translation_id": 2171,
+"original": "deberá existir una superficie horizontal, preferiblemente en sombra, de dimensiones mínimas de 3,40 m de longitud y 1,80 m de ancho",
+"english": "there shall be a level surface, preferably in the shade, of at least 3.40 m in length and 1.80 m in width",
+"value": "3.40",
+"setting": "level place on a beach where a wheelchair user stays and moves over to a bathing aid; length",
+"extraction_id": 2830,
+"key": "e.beachl"
+},
+{
+"translation_id": 2172,
+"original": "deberá existir una superficie horizontal, preferiblemente en sombra, de dimensiones mínimas de 3,40 m de longitud y 1,80 m de ancho",
+"english": "there shall be a level surface, preferably in the shade, of at least 3.40 m in length and 1.80 m in width",
+"value": "1.80",
+"setting": "level place on a beach where a wheelchair user stays and moves over to a bathing aid; width",
+"extraction_id": 2831,
+"key": "e.beachb"
+},
+{
+"translation_id": 2173,
+"original": "El pavimento del itinerario peatonal accesible será duro, estable y cumplirá con la exigencia de resbaladicidad para los suelos en zonas exteriores",
+"english": "The paving of the accessible pedestrian route shall be hard and stable and shall meet the slip requirement for floors in outdoor areas",
+"value": "será duro, estable",
+"setting": "accessible pedestrian route",
+"extraction_id": 2832,
+"key": "e.pav"
+},
+{
+"translation_id": 2174,
+"original": "El pavimento del itinerario peatonal accesible será duro, estable y cumplirá con la exigencia de resbaladicidad para los suelos en zonas exteriores",
+"english": "The paving of the accessible pedestrian route shall be hard and stable and shall meet the slip requirement for floors in outdoor areas",
+"value": "cumplirá con la exigencia de resbaladicidad para los suelos en zonas exteriores",
+"setting": "accessible pedestrian route; the requirement stands in the building code, part SUA",
+"extraction_id": 2833,
+"key": "e.pavslip"
+},
+{
+"translation_id": 2175,
+"original": "Su colocación asegurará su continuidad y la inexistencia de resaltes de altura superior a 4 mm,",
+"english": "It shall be laid so that it is continuous and has no ridges higher than 4 mm,",
+"value": "4",
+"setting": "ridge in the paving of an accessible pedestrian route",
+"extraction_id": 2834,
+"key": "e.lip4"
+},
+{
+"translation_id": 2176,
+"original": "En los itinerarios peatonales accesibles también se admitirá la utilización de pavimentos blandos con una compactación superior al 90%",
+"english": "On accessible pedestrian routes soft paving with a compaction above 90% shall also be allowed",
+"value": "pavimentos blandos con una compactación superior al 90%",
+"setting": "accessible pedestrian route with a soft surface; compaction by the modified Proctor test, UNE 103501:1994",
+"extraction_id": 2835,
+"key": "e.soft"
+},
+{
+"translation_id": 2177,
+"original": "sus aberturas tendrán una dimensión que permita la inscripción de un círculo de 1,6 cm de diámetro como máximo,",
+"english": "their openings shall be of a size that lets a circle of at most 1.6 cm in diameter be inscribed,",
+"value": "1.6",
+"setting": "grating or cover in a pedestrian area; diameter of a circle that fits the opening",
+"extraction_id": 2836,
+"key": "e.grate"
+},
+{
+"translation_id": 2178,
+"original": "colocándose en el caso de las rejillas de modo que el lado mayor de sus huecos quede orientado en dirección transversal al sentido de la marcha.",
+"english": "gratings being laid so that the longer side of their openings lies across the direction of walking.",
+"value": "el lado mayor de sus huecos quede orientado en dirección transversal al sentido de la marcha",
+"setting": "grating in a pedestrian area",
+"extraction_id": 2837,
+"key": "e.gratedir"
+},
+{
+"translation_id": 2179,
+"original": "deberán ser fácilmente detectables, con una altura mínima sobre dicho plano de 15 cm,",
+"english": "they shall be easy to detect, with a minimum height of 15 cm above that surface,",
+"value": "15",
+"setting": "raised edge round a tree pit",
+"extraction_id": 2838,
+"key": "e.tree"
+},
+{
+"translation_id": 2180,
+"original": "La pendiente longitudinal máxima será del 10% para tramos de hasta 3,00 m de longitud, y del 8% para tramos de hasta 9,00 m de longitud, medidos en proyección horizontal.",
+"english": "The maximum slope along its length shall be 10% for flights up to 3.00 m long and 8% for flights up to 9.00 m long, measured in horizontal projection.",
+"value": "10",
+"setting": "ramp flight up to 3.00 m long, on an accessible pedestrian route",
+"extraction_id": 2839,
+"key": "e.r10"
+},
+{
+"translation_id": 2181,
+"original": "La pendiente longitudinal máxima será del 10% para tramos de hasta 3,00 m de longitud, y del 8% para tramos de hasta 9,00 m de longitud, medidos en proyección horizontal.",
+"english": "The maximum slope along its length shall be 10% for flights up to 3.00 m long and 8% for flights up to 9.00 m long, measured in horizontal projection.",
+"value": "3.00",
+"setting": "ramp flight sloping 10%, on an accessible pedestrian route",
+"extraction_id": 2840,
+"key": "e.r10l"
+},
+{
+"translation_id": 2182,
+"original": "d) La pendiente transversal máxima será del 2%.",
+"english": "d) The maximum cross slope shall be 2%.",
+"value": "2",
+"setting": "ramp flight",
+"extraction_id": 2841,
+"key": "e.rcross"
+},
+{
+"translation_id": 2183,
+"original": "Los rellanos situados entre tramos de una rampa sin cambio de dirección tendrán el mismo ancho que ésta y una profundidad mínima de 1,50 m.",
+"english": "Landings between flights of a ramp with no change of direction shall have the same width as the ramp and a minimum depth of 1.50 m.",
+"value": "1.50",
+"setting": "landing between flights of a straight ramp",
+"extraction_id": 2842,
+"key": "e.rland"
+},
+{
+"translation_id": 2184,
+"original": "el diseño del rellano deberá asegurar el adecuado uso de la rampa, respetando como mínimo un ancho libre de paso, a lo largo del mismo, de 1,80 m.",
+"english": "the design of the landing shall ensure that the ramp can be used properly, keeping at least a clear passage width of 1.80 m along it.",
+"value": "1.80",
+"setting": "landing where a ramp changes direction",
+"extraction_id": 2843,
+"key": "e.rturn"
+},
+{
+"translation_id": 2185,
+"original": "Se colocarán pasamanos a ambos lados de la rampa.",
+"english": "Handrails shall be placed on both sides of the ramp.",
+"value": "Se colocarán pasamanos a ambos lados de la rampa",
+"setting": "ramp",
+"extraction_id": 2844,
+"key": "e.rhand"
+},
+{
+"translation_id": 2186,
+"original": "En caso de existir desniveles laterales a uno o ambos lados de la rampa se colocarán barandillas de protección y zócalos.",
+"english": "Where there are drops on one or both sides of the ramp, guards and kick boards shall be placed.",
+"value": "se colocarán barandillas de protección y zócalos",
+"setting": "ramp with a drop beside it",
+"extraction_id": 2845,
+"key": "e.rguard"
+},
+{
+"translation_id": 2187,
+"original": "Al inicio y al final de la rampa deberá existir un espacio de su misma anchura y una profundidad mínima de 1,50 m, libre de obstáculos.",
+"english": "At the start and end of the ramp there shall be a space as wide as the ramp and at least 1.50 m deep, free of obstacles.",
+"value": "1.50",
+"setting": "free space at the foot and head of a ramp",
+"extraction_id": 2846,
+"key": "e.rfoot"
+},
+{
+"translation_id": 2188,
+"original": "Previo al inicio de la rampa, y para advertir de su comienzo, se colocará en ambos extremos una franja de pavimento táctil indicador direccional, en sentido transversal a la marcha,",
+"english": "Before the start of the ramp, to warn that it begins, a strip of directional tactile paving shall be placed at both ends, across the direction of walking,",
+"value": "una franja de pavimento táctil indicador direccional, en sentido transversal a la marcha",
+"setting": "foot and head of a ramp",
+"extraction_id": 2847,
+"key": "e.rtact"
+},
+{
+"translation_id": 2189,
+"original": "En todo su desarrollo poseerá una altura libre de paso no inferior a 2,20 m y los espacios abiertos bajo la rampa",
+"english": "Throughout it shall have a clear headroom of not less than 2.20 m, and the open spaces under the ramp",
+"value": "2.20",
+"setting": "over a ramp",
+"extraction_id": 2848,
+"key": "e.rhead"
+},
+{
+"translation_id": 2190,
+"original": "se protegerán disponiendo elementos fijos que restrinjan el acceso hasta ellos y que permitan su detección por los bastones de personas con discapacidad visual.",
+"english": "shall be protected by fixed elements that restrict access to them and that can be detected by the canes of people with visual disabilities.",
+"value": "elementos fijos que restrinjan el acceso hasta ellos y que permitan su detección por los bastones de personas con discapacidad visual",
+"setting": "open space under a ramp less than 2.20 m high",
+"extraction_id": 2849,
+"key": "e.runder"
+},
+{
+"translation_id": 2191,
+"original": "Colindante o próxima a la rampa deberá ubicarse, siempre que sea posible, una escalera que cumpla las condiciones especificadas en el artículo siguiente.",
+"english": "Next to or near the ramp there shall be, wherever possible, a stair that meets the conditions of the following article.",
+"value": "deberá ubicarse, siempre que sea posible, una escalera",
+"setting": "beside a ramp",
+"extraction_id": 2850,
+"key": "e.rstair"
+},
+{
+"translation_id": 2192,
+"original": "La anchura mínima libre de paso será de 1,20 m, que se medirá entre paredes o elementos de protección,",
+"english": "The minimum clear passage width shall be 1.20 m, measured between walls or guards,",
+"value": "1.20",
+"setting": "stair outdoors beside an accessible route",
+"extraction_id": 2851,
+"key": "e.sw"
+},
+{
+"translation_id": 2193,
+"original": "Los tramos de las escaleras serán de directriz recta y tendrán 3 escalones como mínimo y 12 como máximo.",
+"english": "The flights of stairs shall be straight and have at least 3 and at most 12 steps.",
+"value": "tendrán 3 escalones como mínimo y 12 como máximo",
+"setting": "flight of a stair outdoors",
+"extraction_id": 2852,
+"key": "e.sflight"
+},
+{
+"translation_id": 2194,
+"original": "La huella medirá 28 cm como mínimo y la contrahuella 13 cm como mínimo y 17,5 cm como máximo.",
+"english": "The tread shall measure at least 28 cm and the riser at least 13 cm and at most 17.5 cm.",
+"value": "28",
+"setting": "stair outdoors",
+"extraction_id": 2853,
+"key": "e.tread"
+},
+{
+"translation_id": 2195,
+"original": "La huella medirá 28 cm como mínimo y la contrahuella 13 cm como mínimo y 17,5 cm como máximo.",
+"english": "The tread shall measure at least 28 cm and the riser at least 13 cm and at most 17.5 cm.",
+"value": "13 to 17.5",
+"setting": "stair outdoors",
+"extraction_id": 2854,
+"key": "e.riser"
+},
+{
+"translation_id": 2196,
+"original": "No se admitirán escalones con discontinuidades en la huella o sin pieza de tabica, la cual no tendrá resaltes de ningún tipo.",
+"english": "Steps with breaks in the tread or without a riser board shall not be allowed, and the riser shall have no projections of any kind.",
+"value": "No se admitirán escalones con discontinuidades en la huella o sin pieza de tabica",
+"setting": "stair outdoors",
+"extraction_id": 2855,
+"key": "e.tabica"
+},
+{
+"translation_id": 2197,
+"original": "Las contrahuellas de cada tramo tendrán la misma altura y las huellas tendrán la misma dimensión. Entre dos tramos consecutivos la contrahuella no variará más de 1 cm.",
+"english": "The risers of each flight shall have the same height and the treads the same depth. Between two consecutive flights the riser shall not vary by more than 1 cm.",
+"value": "Las contrahuellas de cada tramo tendrán la misma altura y las huellas tendrán la misma dimensión",
+"setting": "stair outdoors",
+"extraction_id": 2856,
+"key": "e.same"
+},
+{
+"translation_id": 2198,
+"original": "e) No se admitirá bocel.",
+"english": "e) No projecting nosing shall be allowed.",
+"value": "No se admitirá bocel",
+"setting": "stair outdoors",
+"extraction_id": 2857,
+"key": "e.bocel"
+},
+{
+"translation_id": 2199,
+"original": "Cada escalón se señalizará en toda su longitud con una banda de 5 cm de anchura enrasada en la huella y situada a 3 cm del borde, que contrastará en textura y color con el pavimento del escalón.",
+"english": "Each step shall be marked along its whole length with a strip 5 cm wide, flush with the tread and 3 cm from the edge, which shall contrast in texture and colour with the paving of the step.",
+"value": "5",
+"setting": "strip on the tread of an outdoor step, 3 cm from its edge",
+"extraction_id": 2858,
+"key": "e.mark"
+},
+{
+"translation_id": 2200,
+"original": "Cada escalón se señalizará en toda su longitud con una banda de 5 cm de anchura enrasada en la huella y situada a 3 cm del borde, que contrastará en textura y color con el pavimento del escalón.",
+"english": "Each step shall be marked along its whole length with a strip 5 cm wide, flush with the tread and 3 cm from the edge, which shall contrast in texture and colour with the paving of the step.",
+"value": "contrastará en textura y color con el pavimento del escalón",
+"setting": "strip on the tread of an outdoor step",
+"extraction_id": 2859,
+"key": "e.markc"
+},
+{
+"translation_id": 2201,
+"original": "Los rellanos situados entre tramos de una escalera sin cambio de dirección tendrán el mismo ancho que ésta y una profundidad mínima de 1,20 m.",
+"english": "Landings between flights of a stair with no change of direction shall have the same width as the stair and a minimum depth of 1.20 m.",
+"value": "1.20",
+"setting": "landing between flights of a straight stair",
+"extraction_id": 2860,
+"key": "e.sland"
+},
+{
+"translation_id": 2202,
+"original": "Se colocarán pasamanos a ambos lados de la escalera.",
+"english": "Handrails shall be placed on both sides of the stair.",
+"value": "Se colocarán pasamanos a ambos lados de la escalera",
+"setting": "stair outdoors",
+"extraction_id": 2861,
+"key": "e.shand"
+},
+{
+"translation_id": 2203,
+"original": "Al inicio y al final de la escalera deberá existir un espacio de su misma anchura y una profundidad mínima de 1,20 m, libre de obstáculos.",
+"english": "At the start and end of the stair there shall be a space as wide as the stair and at least 1.20 m deep, free of obstacles.",
+"value": "1.20",
+"setting": "free space at the foot and head of a stair",
+"extraction_id": 2862,
+"key": "e.sfoot"
+},
+{
+"translation_id": 2204,
+"original": "Previo al inicio de la escalera, y para advertir de su comienzo, se colocará en ambos extremos una franja de pavimento táctil indicador direccional, en sentido transversal a la marcha,",
+"english": "Before the start of the stair, to warn that it begins, a strip of directional tactile paving shall be placed at both ends, across the direction of walking,",
+"value": "una franja de pavimento táctil indicador direccional, en sentido transversal a la marcha",
+"setting": "foot and head of a stair",
+"extraction_id": 2863,
+"key": "e.stact"
+},
+{
+"translation_id": 2205,
+"original": "serán parcialmente transparentes, permitiendo el contacto visual con el exterior,",
+"english": "they shall be partly transparent, allowing visual contact with the outside,",
+"value": "serán parcialmente transparentes, permitiendo el contacto visual con el exterior",
+"setting": "lift in public space",
+"extraction_id": 2864,
+"key": "e.lview"
+},
+{
+"translation_id": 2206,
+"original": "a) Cabinas de una puerta: 1,10 × 1,40 m (ancho x profundidad).",
+"english": "a) Cars with one door: 1.10 × 1.40 m (width × depth).",
+"value": "1.10",
+"setting": "lift car with one door; width",
+"extraction_id": 2865,
+"key": "e.lw1"
+},
+{
+"translation_id": 2207,
+"original": "a) Cabinas de una puerta: 1,10 × 1,40 m (ancho x profundidad).",
+"english": "a) Cars with one door: 1.10 × 1.40 m (width × depth).",
+"value": "1.40",
+"setting": "lift car with one door; depth",
+"extraction_id": 2866,
+"key": "e.ld1"
+},
+{
+"translation_id": 2208,
+"original": "b) Cabinas de dos puertas enfrentadas: 1,10 × 1,40 m (ancho x profundidad).",
+"english": "b) Cars with two facing doors: 1.10 × 1.40 m (width × depth).",
+"value": "1.10",
+"setting": "lift car with two doors facing each other; width",
+"extraction_id": 2867,
+"key": "e.lw2"
+},
+{
+"translation_id": 2209,
+"original": "b) Cabinas de dos puertas enfrentadas: 1,10 × 1,40 m (ancho x profundidad).",
+"english": "b) Cars with two facing doors: 1.10 × 1.40 m (width × depth).",
+"value": "1.40",
+"setting": "lift car with two doors facing each other; depth",
+"extraction_id": 2868,
+"key": "e.ld2"
+},
+{
+"translation_id": 2210,
+"original": "c) Cabinas de dos puertas en ángulo: 1,60 × 1,40 m.",
+"english": "c) Cars with two doors at an angle: 1.60 × 1.40 m.",
+"value": "1.60",
+"setting": "lift car with two doors at an angle; first measure given",
+"extraction_id": 2869,
+"key": "e.lw3"
+},
+{
+"translation_id": 2211,
+"original": "c) Cabinas de dos puertas en ángulo: 1,60 × 1,40 m.",
+"english": "c) Cars with two doors at an angle: 1.60 × 1.40 m.",
+"value": "1.40",
+"setting": "lift car with two doors at an angle; second measure given",
+"extraction_id": 2870,
+"key": "e.ld3"
+},
+{
+"translation_id": 2212,
+"original": "Las puertas dejarán un ancho de paso libre mínimo de 90 cm y contarán con un sensor de cierre en toda la altura del lateral.",
+"english": "The doors shall leave a minimum clear passage width of 90 cm and shall have a closing sensor over the full height of the side.",
+"value": "contarán con un sensor de cierre en toda la altura del lateral",
+"setting": "lift doors in public space",
+"extraction_id": 2871,
+"key": "e.lsens"
+},
+{
+"translation_id": 2213,
+"original": "El ascensor dispondrá de un espejo o dispositivo funcionalmente equivalente, que facilite la visión en el desembarque.",
+"english": "The lift shall have a mirror or a device that does the same, which helps one see when leaving it.",
+"value": "un espejo o dispositivo funcionalmente equivalente, que facilite la visión en el desembarque",
+"setting": "lift car in public space",
+"extraction_id": 2872,
+"key": "e.lmir"
+},
+{
+"translation_id": 2214,
+"original": "Se colocarán pasamanos de sección ergonómica adecuada para el agarre en las paredes de la cabina donde no existan puertas.",
+"english": "Handrails of an ergonomic section that can be gripped shall be placed on the walls of the car that have no doors.",
+"value": "pasamanos de sección ergonómica adecuada para el agarre en las paredes de la cabina donde no existan puertas",
+"setting": "lift car",
+"extraction_id": 2873,
+"key": "e.lrail"
+},
+{
+"translation_id": 2215,
+"original": "Los símbolos de las botoneras contrastarán cromáticamente con el fondo y contarán con indicación en alto relieve y braille.",
+"english": "The symbols of the button panels shall contrast in colour with the background and shall be marked in raised relief and braille.",
+"value": "contrastarán cromáticamente con el fondo y contarán con indicación en alto relieve y braille",
+"setting": "buttons of a lift",
+"extraction_id": 2874,
+"key": "e.lbut"
+},
+{
+"translation_id": 2216,
+"original": "Se colocará el número de la planta en alto relieve y con contraste cromático respecto al fondo, preferentemente en la jamba derecha exterior, en sentido salida de la cabina.",
+"english": "The floor number shall be placed in raised relief and in colour contrast with the background, preferably on the outer right jamb, in the direction of leaving the car.",
+"value": "Se colocará el número de la planta en alto relieve y con contraste cromático",
+"setting": "beside a lift door, preferably on the right on leaving",
+"extraction_id": 2875,
+"key": "e.lfloor"
+},
+{
+"translation_id": 2217,
+"original": "La cabina dispondrá de un sistema de alarma que pueda ser utilizado por todas las personas.",
+"english": "The car shall have an alarm system that can be used by everyone.",
+"value": "un sistema de alarma que pueda ser utilizado por todas las personas",
+"setting": "lift car",
+"extraction_id": 2876,
+"key": "e.lalarm"
+},
+{
+"translation_id": 2218,
+"original": "Así mismo contará con un bucle de inducción magnética convenientemente señalizado.",
+"english": "It shall also have a magnetic induction loop, suitably signposted.",
+"value": "un bucle de inducción magnética convenientemente señalizado",
+"setting": "lift car",
+"extraction_id": 2877,
+"key": "e.lloop"
+},
+{
+"translation_id": 2219,
+"original": "colindante a las puertas deberá existir un espacio libre de obstáculos donde pueda inscribirse un círculo de 1,50 m de diámetro mínimo.",
+"english": "next to the doors there shall be a space free of obstacles in which a circle of at least 1.50 m in diameter can be inscribed.",
+"value": "1.50",
+"setting": "in front of a lift, outside the car",
+"extraction_id": 2878,
+"key": "e.lturn"
+},
+{
+"translation_id": 2220,
+"original": "se dispondrán franjas de pavimento táctil indicador direccional colocadas en sentido transversal a la dirección de acceso,",
+"english": "strips of directional tactile paving shall be laid across the direction of approach,",
+"value": "se dispondrán franjas de pavimento táctil indicador direccional colocadas en sentido transversal a la dirección de acceso",
+"setting": "in front of a lift door at every stop",
+"extraction_id": 2879,
+"key": "e.ltact"
+},
+{
+"translation_id": 2221,
+"original": "Los andenes móviles y las escaleras mecánicas no forman parte de los itinerarios peatonales accesibles, pero se consideran elementos complementarios a ellos.",
+"english": "Moving walkways and escalators are not part of accessible pedestrian routes, but are considered to complement them.",
+"value": "no forman parte de los itinerarios peatonales accesibles",
+"setting": "public space",
+"extraction_id": 2880,
+"key": "e.esc"
+},
+{
+"translation_id": 2222,
+"original": "La superficie móvil deberá discurrir en horizontal durante un mínimo de 80 cm antes de generar los peldaños y antes de suprimirlos, en una escalera mecánica, o antes de generar la superficie inclinada, en un andén móvil,",
+"english": "The moving surface shall run level for at least 80 cm before it forms the steps and before it removes them, on an escalator, or before it forms the sloping surface, on a moving walkway,",
+"value": "La superficie móvil deberá discurrir en horizontal durante un mínimo de 80 cm",
+"setting": "both ends of an escalator or moving walkway",
+"extraction_id": 2881,
+"key": "e.escflat"
+},
+{
+"translation_id": 2223,
+"original": "los bordes de los escalones estarán señalizados con una banda de contraste.",
+"english": "the edges of the steps shall be marked with a contrasting strip.",
+"value": "los bordes de los escalones estarán señalizados con una banda de contraste",
+"setting": "escalator",
+"extraction_id": 2882,
+"key": "e.escmark"
+},
+{
+"translation_id": 2224,
+"original": "Los pasamanos móviles contrastarán cromáticamente con el entorno y deberán proyectarse horizontalmente al menos 80 cm antes y después de las superficies móviles.",
+"english": "The moving handrails shall contrast in colour with their surroundings and shall extend horizontally at least 80 cm before and after the moving surfaces.",
+"value": "80",
+"setting": "moving handrail of an escalator or moving walkway",
+"extraction_id": 2883,
+"key": "e.escrail"
+},
+{
+"translation_id": 2225,
+"original": "Los árboles, arbustos, plantas ornamentales o elementos vegetales no obstaculizarán el ámbito de paso peatonal del itinerario peatonal accesible, ni el campo visual de las personas en relación con las señales de tránsito,",
+"english": "Trees, shrubs, ornamental plants or other greenery shall not obstruct the passage of the accessible pedestrian route, nor people's view of traffic signs,",
+"value": "no obstaculizarán el ámbito de paso peatonal del itinerario peatonal accesible, ni el campo visual de las personas",
+"setting": "planting beside an accessible route",
+"extraction_id": 2884,
+"key": "e.green"
+},
+{
+"translation_id": 2226,
+"original": "La anchura mínima libre de paso del plano principal del vado, desde el que se accede a la calzada, será de 1,80 m.",
+"english": "The minimum clear passage width of the main slope of the dropped kerb, from which the carriageway is reached, shall be 1.80 m.",
+"value": "1.80",
+"setting": "dropped kerb at a street crossing",
+"extraction_id": 2885,
+"key": "e.kw"
+},
+{
+"translation_id": 2227,
+"original": "El encuentro entre el plano principal del vado y la calzada deberá estar enrasado o con un resalte inferior a 4 mm.",
+"english": "The junction between the main slope of the dropped kerb and the carriageway shall be flush or have a ridge of less than 4 mm.",
+"value": "4",
+"setting": "where a dropped kerb meets the carriageway",
+"extraction_id": 2886,
+"key": "e.klip"
+},
+{
+"translation_id": 2228,
+"original": "Las pendientes longitudinales máximas de los planos inclinados serán del 10% para tramos de hasta 2,00 m y del 8% para tramos de hasta 3,00 m.",
+"english": "The maximum slopes along the length of the inclined planes shall be 10% for stretches up to 2.00 m and 8% for stretches up to 3.00 m.",
+"value": "10",
+"setting": "sloped part of a dropped kerb up to 2.00 m long",
+"extraction_id": 2887,
+"key": "e.k10"
+},
+{
+"translation_id": 2229,
+"original": "Las pendientes longitudinales máximas de los planos inclinados serán del 10% para tramos de hasta 2,00 m y del 8% para tramos de hasta 3,00 m.",
+"english": "The maximum slopes along the length of the inclined planes shall be 10% for stretches up to 2.00 m and 8% for stretches up to 3.00 m.",
+"value": "2.00",
+"setting": "sloped part of a dropped kerb at 10%",
+"extraction_id": 2888,
+"key": "e.k10l"
+},
+{
+"translation_id": 2230,
+"original": "Las pendientes longitudinales máximas de los planos inclinados serán del 10% para tramos de hasta 2,00 m y del 8% para tramos de hasta 3,00 m.",
+"english": "The maximum slopes along the length of the inclined planes shall be 10% for stretches up to 2.00 m and 8% for stretches up to 3.00 m.",
+"value": "8",
+"setting": "sloped part of a dropped kerb up to 3.00 m long",
+"extraction_id": 2889,
+"key": "e.k8"
+},
+{
+"translation_id": 2231,
+"original": "Las pendientes longitudinales máximas de los planos inclinados serán del 10% para tramos de hasta 2,00 m y del 8% para tramos de hasta 3,00 m.",
+"english": "The maximum slopes along the length of the inclined planes shall be 10% for stretches up to 2.00 m and 8% for stretches up to 3.00 m.",
+"value": "3.00",
+"setting": "sloped part of a dropped kerb at 8%",
+"extraction_id": 2890,
+"key": "e.k8l"
+},
+{
+"translation_id": 2232,
+"original": "La pendiente transversal máxima será en todos los casos del 2%.",
+"english": "The maximum cross slope shall in all cases be 2%.",
+"value": "2",
+"setting": "dropped kerb",
+"extraction_id": 2891,
+"key": "e.kcross"
+},
+{
+"translation_id": 2233,
+"original": "La calzada en la zona de encuentro con el vado tendrá una contrapendiente máxima del 2%.",
+"english": "The carriageway in the area where it meets the dropped kerb shall have a maximum counter slope of 2%.",
+"value": "2",
+"setting": "carriageway where it meets a dropped kerb; slope the opposite way",
+"extraction_id": 2892,
+"key": "e.kcount"
+},
+{
+"translation_id": 2234,
+"original": "deberán protegerse tales desniveles mediante la colocación de un elemento en cada lateral del plano inclinado.",
+"english": "such drops shall be protected by placing an element on each side of the inclined plane.",
+"value": "deberán protegerse tales desniveles mediante la colocación de un elemento en cada lateral del plano inclinado",
+"setting": "dropped kerb with a drop at its sides",
+"extraction_id": 2893,
+"key": "e.kprot"
+},
+{
+"translation_id": 2235,
+"original": "su trazado será, siempre que sea posible, perpendicular a la acera, salvo cuando el recorrido natural de los peatones aconseje adoptar otra solución, priorizando siempre la seguridad.",
+"english": "its line shall, wherever possible, be at right angles to the pavement, except where the natural path of pedestrians advises another solution, safety always coming first.",
+"value": "su trazado será, siempre que sea posible, perpendicular a la acera",
+"setting": "pedestrian crossing",
+"extraction_id": 2894,
+"key": "e.xperp"
+},
+{
+"translation_id": 2236,
+"original": "En todo caso la longitud mínima de la isleta en el sentido de la marcha será de 1,80 m.",
+"english": "In any case the minimum length of the island in the direction of walking shall be 1.80 m.",
+"value": "1.80",
+"setting": "refuge island",
+"extraction_id": 2895,
+"key": "e.isl"
+},
+{
+"translation_id": 2237,
+"original": "un espacio intermedio entre ellos de una longitud mínima en el sentido de la marcha de 1,50 m.",
+"english": "a space between them of a minimum length in the direction of walking of 1.50 m.",
+"value": "1.50",
+"setting": "level part between the two dropped kerbs of a refuge island",
+"extraction_id": 2896,
+"key": "e.islmid"
+},
+{
+"translation_id": 2238,
+"original": "Será preciso instalar una isleta de refugio intermedia, en todo caso, cuando el itinerario peatonal del punto de cruce supere la distancia de 14,00 m.",
+"english": "A refuge island in the middle must be installed in any case when the pedestrian route of the crossing is longer than 14.00 m.",
+"value": "cuando el itinerario peatonal del punto de cruce supere la distancia de 14,00 m",
+"setting": "street crossing longer than 14.00 m",
+"extraction_id": 2897,
+"key": "e.islneed"
+},
+{
+"translation_id": 2239,
+"original": "Los pulsadores serán fácilmente localizables y utilizables, dispondrán de un sistema de vibración integrado y se ubicarán a una distancia no superior a 1,50 m del límite externo del paso de peatones,",
+"english": "The push buttons shall be easy to find and use, shall have a built-in vibration system and shall be placed not more than 1.50 m from the outer edge of the pedestrian crossing,",
+"value": "dispondrán de un sistema de vibración integrado",
+"setting": "push button of a pedestrian signal, not more than 1.50 m from the edge of the crossing",
+"extraction_id": 2898,
+"key": "e.sigbut"
+},
+{
+"translation_id": 2240,
+"original": "Se situarán a una altura comprendida entre 0,80 y 1,20 m.",
+"english": "They shall be placed at a height of between 0.80 and 1.20 m.",
+"value": "0.80 to 1.20",
+"setting": "push button of a pedestrian signal",
+"extraction_id": 2899,
+"key": "e.sigh"
+},
+{
+"translation_id": 2241,
+"original": "El botón o activador tendrá una superficie mínima de 12 cm2, y podrá ser accionado con el puño o con el codo.",
+"english": "The button or activator shall have a minimum surface of 12 cm2 and it shall be possible to work it with the fist or the elbow.",
+"value": "podrá ser accionado con el puño o con el codo",
+"setting": "push button of a pedestrian signal",
+"extraction_id": 2900,
+"key": "e.sigfist"
+},
+{
+"translation_id": 2242,
+"original": "Dispondrá de información gráfica o en lectura fácil para facilitar su reconocimiento y uso.",
+"english": "It shall have information in pictures or in easy-read text to make it easier to recognise and use.",
+"value": "información gráfica o en lectura fácil para facilitar su reconocimiento y uso",
+"setting": "push button of a pedestrian signal",
+"extraction_id": 2901,
+"key": "e.sigeasy"
+},
+{
+"translation_id": 2243,
+"original": "se dispondrá de una flecha en sobre relieve y con contraste de color, de 4 cm de longitud mínima, que permita a todas las personas identificar la ubicación correcta del paso de peatones,",
+"english": "there shall be an arrow in raised relief and contrasting colour, at least 4 cm long, that lets everyone identify the correct place of the pedestrian crossing,",
+"value": "una flecha en sobre relieve y con contraste de color, de 4 cm de longitud mínima",
+"setting": "beside or on the push button of a pedestrian signal",
+"extraction_id": 2902,
+"key": "e.arrow"
+},
+{
+"translation_id": 2244,
+"original": "Dentro de esta fase se incluirá una señal sonora diferenciada para avisar del fin de la fase de paso para peatones,",
+"english": "Within this phase a distinct sound signal shall be included to warn that the phase for pedestrians is ending,",
+"value": "una señal sonora diferenciada para avisar del fin de la fase de paso para peatones",
+"setting": "pedestrian signal with sound",
+"extraction_id": 2903,
+"key": "e.sigsound"
+},
+{
+"translation_id": 2245,
+"original": "su volumen estará permanentemente regulado según la intensidad del ruido ambiental.",
+"english": "its volume shall be constantly adjusted to the level of the surrounding noise.",
+"value": "su volumen estará permanentemente regulado según la intensidad del ruido ambiental",
+"setting": "pedestrian signal with sound",
+"extraction_id": 2904,
+"key": "e.sigvol"
+},
+{
+"translation_id": 2246,
+"original": "tendrá una duración que, como mínimo, permita a una persona situada en el centro de la calzada en el momento de su inicio alcanzar una acera o isleta de refugio antes de su final.",
+"english": "shall last at least long enough to let a person who is in the middle of the carriageway when it starts reach a pavement or refuge island before it ends.",
+"value": "permita a una persona situada en el centro de la calzada en el momento de su inicio alcanzar una acera o isleta de refugio antes de su final",
+"setting": "flashing green of a pedestrian signal",
+"extraction_id": 2905,
+"key": "e.sigflash"
+},
+{
+"translation_id": 2247,
+"original": "se realizarán desde el supuesto de una velocidad máxima de paso peatonal de 0,50 m/s.",
+"english": "shall be made on the assumption of a maximum walking speed of 0.50 m/s.",
+"value": "una velocidad máxima de paso peatonal de 0,50 m/s",
+"setting": "least time of the phase for pedestrians, by the speed assumed",
+"extraction_id": 2906,
+"key": "e.sigspeed"
+},
+{
+"translation_id": 2248,
+"original": "careciendo entre 0,40 y 2,20 m de altura, de salientes que vuelen más de 15 cm y que presenten riesgo de impacto.",
+"english": "with no projections, between 0.40 and 2.20 m in height, that stand out more than 15 cm and carry a risk of impact.",
+"value": "15",
+"setting": "street furniture, between 0.40 and 2.20 m above the ground",
+"extraction_id": 2907,
+"key": "e.protr"
+},
+{
+"translation_id": 2249,
+"original": "deberá asegurar su localización y delimitación a una altura máxima de 40 cm medidos desde el nivel del suelo,",
+"english": "shall ensure that it can be located and its outline found at a maximum height of 40 cm measured from ground level,",
+"value": "40",
+"setting": "street furniture other than tables and fountains",
+"extraction_id": 2908,
+"key": "e.low"
+},
+{
+"translation_id": 2250,
+"original": "el plano de asiento de una profundidad entre 40 y 45 cm, y una altura entre 40 y 45 cm.",
+"english": "the seat surface with a depth of between 40 and 45 cm and a height of between 40 and 45 cm.",
+"value": "40 to 45",
+"setting": "bench outdoors; depth of the seat",
+"extraction_id": 2909,
+"key": "e.bseatd"
+},
+{
+"translation_id": 2251,
+"original": "el plano de asiento de una profundidad entre 40 y 45 cm, y una altura entre 40 y 45 cm.",
+"english": "the seat surface with a depth of between 40 and 45 cm and a height of between 40 and 45 cm.",
+"value": "40 to 45",
+"setting": "bench outdoors; height of the seat",
+"extraction_id": 2910,
+"key": "e.bseath"
+},
+{
+"translation_id": 2252,
+"original": "Tendrán reposabrazos y un respaldo con altura mínima de 45 cm formando un ángulo máximo de 105° con el plano del asiento.",
+"english": "They shall have armrests and a backrest at least 45 cm high at an angle of at most 105° to the seat.",
+"value": "45",
+"setting": "bench outdoors",
+"extraction_id": 2911,
+"key": "e.bback"
+},
+{
+"translation_id": 2253,
+"original": "Tendrán reposabrazos y un respaldo con altura mínima de 45 cm formando un ángulo máximo de 105° con el plano del asiento.",
+"english": "They shall have armrests and a backrest at least 45 cm high at an angle of at most 105° to the seat.",
+"value": "Tendrán reposabrazos y un respaldo",
+"setting": "bench outdoors",
+"extraction_id": 2912,
+"key": "e.barm"
+},
+{
+"translation_id": 2254,
+"original": "se dispondrá de una franja libre de obstáculos de 60 cm de ancho, que no invadirá el itinerario peatonal accesible.",
+"english": "there shall be a strip free of obstacles 60 cm wide, which shall not take from the accessible pedestrian route.",
+"value": "60",
+"setting": "strip along the front of a bench",
+"extraction_id": 2913,
+"key": "e.bfront"
+},
+{
+"translation_id": 2255,
+"original": "Como mínimo uno de los laterales dispondrá de un espacio libre de obstáculos donde pueda inscribirse un círculo de 1,50 m de diámetro mínimo,",
+"english": "At least one of the sides shall have a space free of obstacles in which a circle of at least 1.50 m in diameter can be inscribed,",
+"value": "1.50",
+"setting": "beside a bench",
+"extraction_id": 2914,
+"key": "e.bside"
+},
+{
+"translation_id": 2256,
+"original": "b) Estarán a una altura de 85 cm como máximo.",
+"english": "b) They shall be at a height of at most 85 cm.",
+"value": "85",
+"setting": "table outdoors",
+"extraction_id": 2915,
+"key": "e.tabh"
+},
+{
+"translation_id": 2257,
+"original": "de un espacio libre inferior de 70 × 80 × 50 cm (altura × anchura × fondo) así como de un espacio libre de obstáculos",
+"english": "a free space underneath of 70 × 80 × 50 cm (height × width × depth) and a space free of obstacles",
+"value": "70",
+"setting": "under a table outdoors",
+"extraction_id": 2916,
+"key": "e.tabkh"
+},
+{
+"translation_id": 2258,
+"original": "de un espacio libre inferior de 70 × 80 × 50 cm (altura × anchura × fondo) así como de un espacio libre de obstáculos",
+"english": "a free space underneath of 70 × 80 × 50 cm (height × width × depth) and a space free of obstacles",
+"value": "80",
+"setting": "under a table outdoors",
+"extraction_id": 2917,
+"key": "e.tabkw"
+},
+{
+"translation_id": 2259,
+"original": "de un espacio libre inferior de 70 × 80 × 50 cm (altura × anchura × fondo) así como de un espacio libre de obstáculos",
+"english": "a free space underneath of 70 × 80 × 50 cm (height × width × depth) and a space free of obstacles",
+"value": "50",
+"setting": "under a table outdoors",
+"extraction_id": 2918,
+"key": "e.tabkd"
+},
+{
+"translation_id": 2260,
+"original": "zona de aproximación donde pueda inscribirse un círculo de 1,50 m de diámetro mínimo,",
+"english": "approach area in which a circle of at least 1.50 m in diameter can be inscribed,",
+"value": "1.50",
+"setting": "beside a table outdoors",
+"extraction_id": 2919,
+"key": "e.tabt"
+},
+{
+"translation_id": 2261,
+"original": "Dispondrá de, al menos, un grifo situado a una altura comprendida entre 80 y 90 cm y con espacio inferior de 70 cm de altura libre de obstáculos.",
+"english": "It shall have at least one tap at a height of between 80 and 90 cm and with a space underneath 70 cm high free of obstacles.",
+"value": "80 to 90",
+"setting": "tap of a drinking fountain",
+"extraction_id": 2920,
+"key": "e.tap"
+},
+{
+"translation_id": 2262,
+"original": "Dispondrá de, al menos, un grifo situado a una altura comprendida entre 80 y 90 cm y con espacio inferior de 70 cm de altura libre de obstáculos.",
+"english": "It shall have at least one tap at a height of between 80 and 90 cm and with a space underneath 70 cm high free of obstacles.",
+"value": "70",
+"setting": "under a drinking fountain",
+"extraction_id": 2921,
+"key": "e.tapk"
+}
+]

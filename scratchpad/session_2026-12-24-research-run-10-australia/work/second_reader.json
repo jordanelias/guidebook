@@ -1,0 +1,70 @@
+{
+"e.playc": {
+"e": "Contrasts of colour and texture shall be introduced between the play and exercise items and their surroundings, to aid users' spatial orientation and perception.",
+"why": "'la percepción de las personas usuarias' is the users' perception in general; 'perceive them' adds an object the Spanish does not state."
+},
+"e.beachw": {
+"e": "walkways made of materials with a heat transfer coefficient and conditions of continuity suited to walking barefoot",
+"why": "'continuidad' is continuity (translated 'continuous' in e.lip4), not evenness."
+},
+"e.playt": {
+"s": "beside play or exercise equipment that must meet universal accessibility criteria",
+"why": "Article 8.4 applies only to the items that must meet those criteria (at least one in five), not to all equipment."
+},
+"e.bseatd": {
+"s": "bench outdoors; depth of the seat; at least one bench in each group and one in every five",
+"why": "Article 26.1 sets these criteria for at least one bench per group and one per five or fraction, not for every bench."
+},
+"e.bseath": {
+"s": "bench outdoors; height of the seat; at least one bench in each group and one in every five",
+"why": "Article 26.1 sets these criteria for at least one bench per group and one per five or fraction, not for every bench."
+},
+"e.bback": {
+"s": "bench outdoors; at least one bench in each group and one in every five",
+"why": "Article 26.1 sets these criteria for at least one bench per group and one per five or fraction, not for every bench."
+},
+"e.barm": {
+"s": "bench outdoors; at least one bench in each group and one in every five",
+"why": "Article 26.1 sets these criteria for at least one bench per group and one per five or fraction, not for every bench."
+},
+"e.bfront": {
+"s": "strip along the front of a bench; at least one bench in each group and one in every five",
+"why": "Article 26.1 sets these criteria for at least one bench per group and one per five or fraction, not for every bench."
+},
+"e.bside": {
+"s": "beside a bench; at least one bench in each group and one in every five",
+"why": "Article 26.1 sets these criteria for at least one bench per group and one per five or fraction, not for every bench."
+},
+"e.tabkh": {
+"s": "under a table outdoors, on at least one side; at least one table in each group and one in every five",
+"why": "Article 26.2.c requires this on at least one side of at least one table per group and one per five or fraction, not at every table."
+},
+"e.tabkw": {
+"s": "under a table outdoors, on at least one side; at least one table in each group and one in every five",
+"why": "Article 26.2.c requires this on at least one side of at least one table per group and one per five or fraction, not at every table."
+},
+"e.tabkd": {
+"s": "under a table outdoors, on at least one side; at least one table in each group and one in every five",
+"why": "Article 26.2.c requires this on at least one side of at least one table per group and one per five or fraction, not at every table."
+},
+"e.tabt": {
+"s": "beside a table outdoors, on at least one side; at least one table in each group and one in every five",
+"why": "Article 26.2.c requires this on at least one side of at least one table per group and one per five or fraction, not at every table."
+},
+"e.g90": {
+"s": "guard at a drop of less than 6.00 m that is more than 55 cm or carries a risk of falling",
+"why": "Art. 30.2 also requires guards where there is a risk of falls ('o que presenten riesgo de caídas'), whatever the drop; the setting left that out."
+},
+"e.tzv": {
+"s": "sign on a wall within reach of the arm, which is to have braille and relief or another system that people with a visual disability can understand",
+"why": "Art. 44.1 goes on 'u otro sistema para garantizar su comprensión': braille and relief are not the only way allowed, so 'is to have braille and relief' overstates the clause."
+},
+"e.tzh": {
+"s": "sign on a horizontal surface within reach of the arm, which is to have braille and relief or another system that people with a visual disability can understand",
+"why": "Art. 44.1 goes on 'u otro sistema para garantizar su comprensión': braille and relief are not the only way allowed, so 'is to have braille and relief' overstates the clause."
+},
+"e.inter": {
+"s": "machine or other device worked by hand that interacts with the public by computer",
+"why": "Art. 47.3 covers machines and devices 'que dispongan de medios informáticos de interacción con el público'; it does not mention a screen or keys. (The quoted list is cut short: it ends 'u otras adaptaciones', or other adaptations.)"
+}
+}

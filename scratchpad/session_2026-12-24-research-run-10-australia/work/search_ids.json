@@ -1,0 +1,92 @@
+{
+"s1": {
+"exec_id": 501,
+"slug": "accessible-bathroom-and-grab-bar",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-10-australia/63f8e8f5ce7e2171.json"
+},
+"s2": {
+"exec_id": 502,
+"slug": "ot-cpg-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-10-australia/ed6d323d5910494a.json"
+},
+"s3": {
+"exec_id": 503,
+"slug": "visual-impairment-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-10-australia/684b3cc674a668ed.json"
+},
+"s4": {
+"exec_id": 504,
+"slug": "visual-impairment-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-10-australia/bac501f32e5ee471.json"
+},
+"s5": {
+"exec_id": 505,
+"slug": "jurisdiction-matrix-accessibility-standards",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-10-australia/11bc0da93d808267.json"
+},
+"s6": {
+"exec_id": 506,
+"slug": "jurisdiction-matrix-accessibility-standards",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-10-australia/ef6eb2b2bacd0988.json"
+},
+"s7": {
+"exec_id": 507,
+"slug": "neurodivergent-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-10-australia/acb0346a2c37b115.json"
+},
+"s8": {
+"exec_id": 508,
+"slug": "jurisdiction-matrix-accessibility-standards",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-10-australia/9bbffff02efac5ed.json"
+},
+"fwd": {
+"exec_id": 509,
+"slug": null,
+"forms": 0,
+"in_research_scope": false,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-24-research-run-10-australia/e410883d9063cff4.json"
+}
+}

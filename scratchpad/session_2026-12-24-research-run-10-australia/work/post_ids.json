@@ -1,0 +1,1226 @@
+{
+"am100extraction_status": {
+"extraction_id": 100,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"ln100d465": {
+"link_id": 9928,
+"extraction_id": 100,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln100A-EFFORT": {
+"link_id": 9929,
+"extraction_id": 100,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"am142extraction_status": {
+"extraction_id": 142,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"ln142d465": {
+"link_id": 9930,
+"extraction_id": 142,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln142A-EFFORT": {
+"link_id": 9931,
+"extraction_id": 142,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"am198extraction_method": {
+"extraction_id": 198,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am198extraction_status": {
+"extraction_id": 198,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"ln198MOB": {
+"link_id": 9932,
+"extraction_id": 198,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln198d465": {
+"link_id": 9933,
+"extraction_id": 198,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln198A-REACH": {
+"link_id": 9934,
+"extraction_id": 198,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"am199extraction_method": {
+"extraction_id": 199,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am199extraction_status": {
+"extraction_id": 199,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"ln199BLIND": {
+"link_id": 9935,
+"extraction_id": 199,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ALL",
+"BLIND"
+],
+"dry_run": false
+},
+"ln199b210": {
+"link_id": 9936,
+"extraction_id": 199,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"ALL",
+"BLIND"
+],
+"dry_run": false
+},
+"ln199A-NOSIGHT": {
+"link_id": 9937,
+"extraction_id": 199,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"ALL",
+"BLIND"
+],
+"dry_run": false
+},
+"am200extraction_method": {
+"extraction_id": 200,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am200extraction_status": {
+"extraction_id": 200,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"ln200MOB": {
+"link_id": 9938,
+"extraction_id": 200,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln200d465": {
+"link_id": 9939,
+"extraction_id": 200,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln200A-REACH": {
+"link_id": 9940,
+"extraction_id": 200,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"am201extraction_method": {
+"extraction_id": 201,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am201extraction_status": {
+"extraction_id": 201,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"ln201MOB": {
+"link_id": 9941,
+"extraction_id": 201,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln201d530": {
+"link_id": 9942,
+"extraction_id": 201,
+"lens": "icf_code",
+"code": "d530",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln201A-SELFCARE": {
+"link_id": 9943,
+"extraction_id": 201,
+"lens": "needs_code",
+"code": "A-SELFCARE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"am202extraction_method": {
+"extraction_id": 202,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am202extraction_status": {
+"extraction_id": 202,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"ln202BLIND": {
+"link_id": 9944,
+"extraction_id": 202,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ALL",
+"BLIND"
+],
+"dry_run": false
+},
+"ln202b210": {
+"link_id": 9945,
+"extraction_id": 202,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"ALL",
+"BLIND"
+],
+"dry_run": false
+},
+"ln202A-NOSIGHT": {
+"link_id": 9946,
+"extraction_id": 202,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"ALL",
+"BLIND"
+],
+"dry_run": false
+},
+"am203extraction_method": {
+"extraction_id": 203,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am203extraction_status": {
+"extraction_id": 203,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"ln203MOB": {
+"link_id": 9947,
+"extraction_id": 203,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln203d465": {
+"link_id": 9948,
+"extraction_id": 203,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln203A-REACH": {
+"link_id": 9949,
+"extraction_id": 203,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"am204extraction_method": {
+"extraction_id": 204,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am204extraction_status": {
+"extraction_id": 204,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"ln204LMB": {
+"link_id": 9950,
+"extraction_id": 204,
+"lens": "identity_code",
+"code": "LMB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ALL",
+"LMB"
+],
+"dry_run": false
+},
+"ln204d440": {
+"link_id": 9951,
+"extraction_id": 204,
+"lens": "icf_code",
+"code": "d440",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"ALL",
+"LMB"
+],
+"dry_run": false
+},
+"ln204A-PRECISION": {
+"link_id": 9952,
+"extraction_id": 204,
+"lens": "needs_code",
+"code": "A-PRECISION",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"ALL",
+"LMB"
+],
+"dry_run": false
+},
+"am205extraction_method": {
+"extraction_id": 205,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am205extraction_status": {
+"extraction_id": 205,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "absent-confirmed",
+"changed": true,
+"dry_run": false
+},
+"ln205LMB": {
+"link_id": 9953,
+"extraction_id": 205,
+"lens": "identity_code",
+"code": "LMB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ALL",
+"LMB"
+],
+"dry_run": false
+},
+"ln205d440": {
+"link_id": 9954,
+"extraction_id": 205,
+"lens": "icf_code",
+"code": "d440",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"ALL",
+"LMB"
+],
+"dry_run": false
+},
+"ln205A-PRECISION": {
+"link_id": 9955,
+"extraction_id": 205,
+"lens": "needs_code",
+"code": "A-PRECISION",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"ALL",
+"LMB"
+],
+"dry_run": false
+},
+"am206extraction_method": {
+"extraction_id": 206,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am206extraction_status": {
+"extraction_id": 206,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "absent-confirmed",
+"changed": true,
+"dry_run": false
+},
+"ln206BLIND": {
+"link_id": 9956,
+"extraction_id": 206,
+"lens": "identity_code",
+"code": "BLIND",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ALL",
+"BLIND"
+],
+"dry_run": false
+},
+"ln206b210": {
+"link_id": 9957,
+"extraction_id": 206,
+"lens": "icf_code",
+"code": "b210",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"ALL",
+"BLIND"
+],
+"dry_run": false
+},
+"ln206A-NOSIGHT": {
+"link_id": 9958,
+"extraction_id": 206,
+"lens": "needs_code",
+"code": "A-NOSIGHT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"ALL",
+"BLIND"
+],
+"dry_run": false
+},
+"am221extraction_method": {
+"extraction_id": 221,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am221extraction_status": {
+"extraction_id": 221,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"ln221MOB": {
+"link_id": 9959,
+"extraction_id": 221,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln221d465": {
+"link_id": 9960,
+"extraction_id": 221,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln221A-REACH": {
+"link_id": 9961,
+"extraction_id": 221,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"am222extraction_method": {
+"extraction_id": 222,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am222extraction_status": {
+"extraction_id": 222,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"ln222MOB": {
+"link_id": 9962,
+"extraction_id": 222,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln222d465": {
+"link_id": 9963,
+"extraction_id": 222,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln222A-REACH": {
+"link_id": 9964,
+"extraction_id": 222,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"am395extraction_method": {
+"extraction_id": 395,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am395extraction_status": {
+"extraction_id": 395,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"am396extraction_method": {
+"extraction_id": 396,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am396extraction_status": {
+"extraction_id": 396,
+"field": "extraction_status",
+"old": "preliminary",
+"new": "verified",
+"changed": true,
+"dry_run": false
+},
+"rl183": {
+"link_id": 183,
+"extraction_id": 198,
+"retired": true,
+"dry_run": false
+},
+"rl184": {
+"link_id": 184,
+"extraction_id": 199,
+"retired": true,
+"dry_run": false
+},
+"rl185": {
+"link_id": 185,
+"extraction_id": 200,
+"retired": true,
+"dry_run": false
+},
+"rl186": {
+"link_id": 186,
+"extraction_id": 201,
+"retired": true,
+"dry_run": false
+},
+"rl187": {
+"link_id": 187,
+"extraction_id": 202,
+"retired": true,
+"dry_run": false
+},
+"rl188": {
+"link_id": 188,
+"extraction_id": 203,
+"retired": true,
+"dry_run": false
+},
+"rl189": {
+"link_id": 189,
+"extraction_id": 204,
+"retired": true,
+"dry_run": false
+},
+"rl190": {
+"link_id": 190,
+"extraction_id": 205,
+"retired": true,
+"dry_run": false
+},
+"rl191": {
+"link_id": 191,
+"extraction_id": 206,
+"retired": true,
+"dry_run": false
+},
+"rl206": {
+"link_id": 206,
+"extraction_id": 221,
+"retired": true,
+"dry_run": false
+},
+"rl207": {
+"link_id": 207,
+"extraction_id": 222,
+"retired": true,
+"dry_run": false
+},
+"v100": {
+"extraction_id": 100,
+"field": "claimed_value",
+"old": "8%",
+"new": "8",
+"changed": true,
+"dry_run": false
+},
+"tr202": {
+"translation_id": 2373,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"fu205": {
+"follow_up_id": 1,
+"extraction_id": 205,
+"reason": "absence-needs-tested-value",
+"dry_run": false
+},
+"fu206": {
+"follow_up_id": 2,
+"extraction_id": 206,
+"reason": "absence-needs-tested-value",
+"dry_run": false
+},
+"rv337": {
+"translation_id": 337,
+"status": "reviewed",
+"dry_run": false
+},
+"rv338": {
+"translation_id": 338,
+"status": "reviewed",
+"dry_run": false
+},
+"l1": {
+"ref_id": "REF-01180",
+"dry_run": false
+},
+"l2": {
+"ref_id": "REF-01181",
+"dry_run": false
+},
+"l3": {
+"ref_id": "REF-01182",
+"dry_run": false
+},
+"l5": {
+"ref_id": "REF-01183",
+"dry_run": false
+},
+"l6": {
+"ref_id": "REF-01184",
+"dry_run": false
+},
+"n1": {
+"candidate_id": "627",
+"dry_run": false
+},
+"n2": {
+"candidate_id": "628",
+"dry_run": false
+},
+"n3": {
+"candidate_id": "629",
+"dry_run": false
+},
+"n4": {
+"candidate_id": "630",
+"dry_run": false
+},
+"cl1": {
+"lead_id": 124,
+"dry_run": false
+},
+"ls REF-01028 threshold-and-level-access": {
+"ref_id": "REF-01028",
+"slug": "threshold-and-level-access",
+"local_ref_id": "ES-01",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Dropped kerbs, ridges and level entrances.",
+"dry_run": false
+},
+"ls REF-01028 visual-impairment-built-environment": {
+"ref_id": "REF-01028",
+"slug": "visual-impairment-built-environment",
+"local_ref_id": "ES-28",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Tactile paving, contrast, objects that stand into a way, signals with sound (arts. 23, 25, 41, 44 to 46).",
+"dry_run": false
+},
+"ls REF-01028 accessible-bathroom-and-grab-bar": {
+"ref_id": "REF-01028",
+"slug": "accessible-bathroom-and-grab-bar",
+"local_ref_id": "ES-28",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Public toilet cabins, showers and changing rooms outdoors (art. 34).",
+"dry_run": false
+},
+"ls REF-01028 reach-range-and-accessible-controls": {
+"ref_id": "REF-01028",
+"slug": "reach-range-and-accessible-controls",
+"local_ref_id": "ES-28",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Heights and working of buttons, taps, bins and machines (arts. 23, 27, 28, 32, 34).",
+"dry_run": false
+},
+"ls REF-01028 wayfinding-cognitive-science-spatial-design": {
+"ref_id": "REF-01028",
+"slug": "wayfinding-cognitive-science-spatial-design",
+"local_ref_id": "ES-28",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Signs, easy reading, letter size by distance, tactile maps (arts. 40 to 44).",
+"dry_run": false
+},
+"ls REF-01028 stair-ramp-threshold-biomechanics-accessibility": {
+"ref_id": "REF-01028",
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "ES-28",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Ramps, stairs and handrails (arts. 14, 15, 30).",
+"dry_run": false
+},
+"ls REF-01028 jurisdiction-matrix-accessibility-standards": {
+"ref_id": "REF-01028",
+"slug": "jurisdiction-matrix-accessibility-standards",
+"local_ref_id": "ES-28",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "The Spanish order on accessible public space, read whole.",
+"dry_run": false
+},
+"ls REF-01178 visitability-residential-accessibility-minimum-standards": {
+"ref_id": "REF-01178",
+"slug": "visitability-residential-accessibility-minimum-standards",
+"local_ref_id": "AU-78",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "The least a new Australian home must have.",
+"dry_run": false
+},
+"ls REF-01178 residential-entry-and-threshold": {
+"ref_id": "REF-01178",
+"slug": "residential-entry-and-threshold",
+"local_ref_id": "AU-78",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Path, short ramp, entrance door, sill and landing (parts 1 and 2).",
+"dry_run": false
+},
+"ls REF-01178 accessible-bathroom-and-grab-bar": {
+"ref_id": "REF-01178",
+"slug": "accessible-bathroom-and-grab-bar",
+"local_ref_id": "AU-78",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Toilet, step-free shower and walls made ready for grab rails (parts 4 to 6).",
+"dry_run": false
+},
+"ls REF-01178 accessible-circulation-geometry": {
+"ref_id": "REF-01178",
+"slug": "accessible-circulation-geometry",
+"local_ref_id": "AU-78",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Path, corridor and door widths, ramps.",
+"dry_run": false
+},
+"ls REF-01179 post-occupancy-evaluation-global": {
+"ref_id": "REF-01179",
+"slug": "post-occupancy-evaluation-global",
+"local_ref_id": "AU-79",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "What users say of toilets built to the standard.",
+"dry_run": false
+},
+"con1": {
+"con_id": "CON-0044",
+"dry_run": false
+},
+"con2": {
+"con_id": "CON-0045",
+"dry_run": false
+},
+"con3": {
+"con_id": "CON-0046",
+"dry_run": false
+},
+"conf1": {
+"conflict_id": "CONF-0006",
+"dry_run": false
+},
+"mKb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mKf": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"g1": {
+"gap_id": "GAP-897",
+"dry_run": false
+},
+"g2": {
+"gap_id": "GAP-898",
+"dry_run": false
+},
+"g3": {
+"gap_id": "GAP-899",
+"dry_run": false
+},
+"g4": {
+"gap_id": "GAP-900",
+"dry_run": false
+},
+"g5": {
+"gap_id": "GAP-901",
+"dry_run": false
+}
+}

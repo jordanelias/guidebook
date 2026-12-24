@@ -1,0 +1,11 @@
+"""The problems the quality control met whose cells were changed by hand, one line each in issues.jsonl; run once."""
+import json, subprocess, sys, os
+W = os.path.dirname(os.path.abspath(__file__)); p = W + "/../issues.jsonl"; have = {json.loads(l)["issue_key"] for l in open(p)}
+for k, t, m, c, h in (
+ ("setting-takes-a-reformat-only", "scripts/db.py amend-extraction --field setting", "A setting already filled cannot be completed with a condition or exception that its clause states", "amend-extraction --extraction-id 2710 --field setting", "nothing: one setting completed by hand"),
+ ("quantity-kind-warrant-not-amendable", "scripts/db.py set-parameter-kind", "A parameter's kind is written once, so a right kind whose warrant (quote, clause, page) is wrong cannot be given the right one", "set-parameter-kind --parameter-id 124", "nothing: the clause of parameter 124 corrected by hand"),
+ ("slug-link-reason-not-amendable", "scripts/db.py link-source-slug", "The reason for filing a source under a topic is written once: link-source-slug refuses a link that has one, and no other verb rewords it", "link-source-slug --ref-id REF-01178 --slug visitability-residential-accessibility-minimum-standards", "nothing: one reason reworded by hand"),
+ ("pub-year-note-has-no-writer", "scripts/db.py amend-source, correct-source", "No verb writes evidence_sources.pub_year_note, so what a year stands for (a scan, an online date, an edition) can be said only in the general notes", "amend-source --field pub_year_note", "nothing: three notes written by hand"),
+ ("study-population-not-correctable", "scripts/db.py correct-cell --table evidence_population_match", "correct-cell reaches the size and the note of a population grade but not the words that describe who was studied", "correct-cell --table evidence_population_match --set study_population=...", "nothing: one cell corrected by hand"),
+ ("candidate-locator-not-correctable", "scripts/db.py correct-cell --table search_candidates", "The address of a staged candidate cannot be replaced by the one that works; correct-cell reaches its notes and status only", "correct-cell --table search_candidates --set locator=...", "nothing: one address corrected by hand")):
+    if k not in have: subprocess.run([sys.executable, W + "/issue.py", k, t, m, c, h], check=True)

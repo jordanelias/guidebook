@@ -1,0 +1,45 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-24-research-run-10-australia",
+ "artifact": "sessions/session_2026-12-24-research-run-10-australia.md",
+ "doctrine_sha": "5ac63f5",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-24-research-run-10-australia.md",
+   "reason": "The record covers one research run on Australia in English: nine searches, each planned before it was fired, three sources read whole and judged, two of them newly admitted, translations reviewed by another instance, one independent critic (adversarial pass 34), and an adjudication by an instance that wrote none of the first rows, with every decision recorded."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Rows were marked verified in the first migration though no second instance had read them, the fault the previous run's critic had already named; the adjudicator then read all of them."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Eight of the citing works of REF-01179 that bear on its subject were first set aside under a wrong description; they are candidates now."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Harms that the toilet study states had been left out of the first migration; fourteen were added."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Cells that no verb reaches were changed by hand on the scratch copy, one logged line per cell, and reached the database by migration."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "A private telephone number and address that a subagent printed were masked in the committed copy of its transcript."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The repairs were read by a second instance but not by a second critic."
+  }
+ ],
+ "bias_direction": "Most rows of the run are figures of one Spanish order, centred on wheelchair users and blind people. The Australian code speaks of homes and calls itself a minimum. The one voice of disabled people is that of twelve wheelchair users; no blind, deaf or autistic Australian is heard yet, and no occupational therapist.",
+ "independent_reviewer_counterclaim": "The strongest objection is that the same shortcut as in run 9, marking rows verified when they are written, was repeated. The rows have been read since and none was wrong in its figure; the loader that does it is copied from run to run.",
+ "verdict": "DEVIATION-LOGGED"
+}
