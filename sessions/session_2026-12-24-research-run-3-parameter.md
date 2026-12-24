@@ -12,7 +12,7 @@ holds figures.
 
 ## What it took
 
-- **Time:** from 01:01 UTC on 2026-12-24 to the pull request, a little under an hour; under ten minutes of it was searching and
+- **Time:** from 01:01 UTC on 2026-12-24 to the pull request, just under an hour; under ten minutes of it was searching and
   retrieving, thirteen the critic, and the rest judging, writing and repairing.
 - **Searches:** 25 logged. 17 were answered; 8 were refused by web engines or answered with unrelated pages. Ten of the 17 count towards the
   stopping rule, the critic's among them. Of the other seven, three left no list that can be saved, three found nothing in an index or with a

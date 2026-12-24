@@ -1143,11 +1143,13 @@ writers:
     - data_20261223232423_2026-12-23-repair-1-register.sql
     - data_20261224003914_2026-12-23-research-run-2-topics-de.sql
     - data_20261224014311_2026-12-24-research-run-3-parameter.sql
+    - data_20261224014616_2026-12-24-research-run-3-parameter.sql
     gap_occurrences:
     - data_20261223232423_2026-12-23-repair-1-register.sql
     - data_20261224003914_2026-12-23-research-run-2-topics-de.sql
     - data_20261224003959_2026-12-23-research-run-2-topics-de.sql
     - data_20261224014311_2026-12-24-research-run-3-parameter.sql
+    - data_20261224014616_2026-12-24-research-run-3-parameter.sql
     gaps:
     - 081_icf_registry.sql
     - data_20260819175735_2026-08-19-research-batch-01-room-acoustic-performance.sql
@@ -1233,6 +1235,7 @@ writers:
     - data_20261224012301_2026-12-24-research-run-3-parameter.sql
     - data_20261224014147_2026-12-24-research-run-3-parameter.sql
     - data_20261224014311_2026-12-24-research-run-3-parameter.sql
+    - data_20261224014616_2026-12-24-research-run-3-parameter.sql
     identity_need_icf:
     - data_20261121020811_2026-11-21-identity-need-icf-triples.sql
     - data_20261121022451_2026-11-21-identity-need-icf-triples.sql
@@ -1288,6 +1291,7 @@ writers:
     - data_20261224001118_2026-12-23-research-run-2-topics-de.sql
     - data_20261224003914_2026-12-23-research-run-2-topics-de.sql
     - data_20261224012301_2026-12-24-research-run-3-parameter.sql
+    - data_20261224014616_2026-12-24-research-run-3-parameter.sql
     parameter_declinations:
     - data_20261002023004_2026-10-01-research-batch-23.sql
     - data_20261207034057_2026-12-06-acoustics-research.sql
@@ -1357,6 +1361,7 @@ writers:
     - data_20261224001118_2026-12-23-research-run-2-topics-de.sql
     - data_20261224004320_2026-12-23-research-run-2-topics-de.sql
     - data_20261224012301_2026-12-24-research-run-3-parameter.sql
+    - data_20261224014616_2026-12-24-research-run-3-parameter.sql
     search_candidates:
     - data_20260819134359_2026-08-19-research-batch-01-room-acoustic-performance.sql
     - data_20260821185244_2026-08-21-reasoning-doc-digestion.sql
@@ -1695,6 +1700,7 @@ writers:
     - data_20261224003914_2026-12-23-research-run-2-topics-de.sql
     - data_20261224012301_2026-12-24-research-run-3-parameter.sql
     - data_20261224014147_2026-12-24-research-run-3-parameter.sql
+    - data_20261224014616_2026-12-24-research-run-3-parameter.sql
     term_aliases:
     - 057_baseline_2026-08-12.sql
     - data_20261128023343_2026-11-28-research-lang-jur-first-run.sql
