@@ -63,7 +63,7 @@ nothing, tells you nothing about your diff.
 counts and the UNWRITABLE set, `antagonist` for the adversarial pass on a data diff. Commands in
 `.claude/commands/`: `/orient` to start, `/session-open` to open a batch, `/adversarial` after
 substantive work, `/batch-done` as the only definition of "finished", `/research-run` for one whole research run
-(what a scheduled task runs). Before invoking a skill in
+(what each research session runs). Before invoking a skill in
 `.claude/skills/`, check that it does not presuppose the deleted item layer (see §7). Load a skill with the Skill tool, which reads it whole; a `sed` of its first lines is not a read.
 
 **A fresh container has no `pydantic`, and without it the whole governance battery fails on
@@ -205,8 +205,7 @@ figure (`grep -n -E '[0-9]+ (today|on disk)|prints EXAMINED [0-9]+' governance/c
 **9. Do not watch PRs. Open the PR last** (owner instruction, 2026-09-23). Do not call
 `subscribe_pr_activity` (either server's) and do not schedule `send_later` or `create_trigger`
 check-ins: this is the owner saying the PR is not to be watched, which the harness's default-subscribe
-instruction defers to. **A research run is the one exception to leaving CI to the owner:** it waits on its own tests and
-merges its own pull request (owner, 2026-12-24, OD-174; `.claude/commands/research-run.md` step 9). **Creating a PR subscribes the session by itself** (observed on #158: a
+instruction defers to. **Creating a PR subscribes the session by itself** (observed on #158: a
 `subscription.created` event arrived with no subscribe call), so call `unsubscribe_pr_activity` for
 it immediately after `create_pull_request`, before anything else. Open the PR once, when the diff-scoped gate (§1) is clean and the work is
 finished, and push nothing afterwards except a deliberate change. A commit that only carries the

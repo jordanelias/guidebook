@@ -181,8 +181,10 @@ research pull request is open at a time.
   `[ASSUMPTION: the owner merges each run's pull request before the next starts — the question of who merges was not answered]`
 - **OD-171** (owner, 2026-12-23): cover everything once first.
 - **OD-173** (owner, 2026-12-24): one run an hour.
-- **OD-174** (owner, 2026-12-24): each run merges its own pull request once its tests pass, after an Opus adjudication and
-  quality-control pass whose fixes are filed under their register rows. This replaces the assumption under OD-161 above.
+- **OD-174** (owner, 2026-12-24): a run's pull request is merged once its tests pass, after an Opus adjudication and
+  quality-control pass whose fixes are filed under their register rows.
+- **Orchestration** (owner, 2026-12-24, after OD-174): the orchestrating session starts the runs and does all merging. No
+  scheduled task is needed; this replaces step 6 of section 6 and the assumption under OD-161 above.
 
 The three runs by hand start before steps 1 to 4 are built. What they meet is kept in the session files that the
 register will be loaded from, so nothing is lost by the order.

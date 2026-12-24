@@ -10500,3 +10500,19 @@ OD-174 STATUS: ANSWERED BY THE OWNER
 CONDITION: any research run, and the work merged since 2026-12-23.
 ACTION: An Opus instance that wrote none of the rows adjudicates and checks before the merge; every correction is filed under its register row; then the run merges its own pull request if its tests pass.
 DATE: 2026-12-24 — owner answer (typed words, quoted above).
+
+## Owner statement 2026-12-24 (third) — one session orchestrates and does all merging
+
+Given in session `session_2026-12-23-research-routine-plan` (https://claude.ai/code/session_01Ub36iPZwcXHwLF5MxvSCQS), after the OD-174 answer above. Recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim:
+
+> "This session to orchestrate and handle all merging"
+
+This replaces one part of the OD-174 answer: a run no longer merges its own pull request. The rest of that answer stands (tests must pass; the Opus adjudication and quality-control check; hand fixes filed to the register).
+
+Readings, each the recorder's and unratified:
+- [ASSUMPTION: "this session" starts the runs as well as merging them, one after another, each when the one before is merged; no scheduled task is created.]
+- [ASSUMPTION: "all merging" covers every pull request of the research routine, repairs included.]
+
+CONDITION: any research run, and the orchestrating session.
+ACTION: A run opens its pull request and reports; the orchestrating session checks, merges, and starts the next.
+DATE: 2026-12-24 — owner statement (typed words, quoted above).

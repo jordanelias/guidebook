@@ -1,12 +1,12 @@
 ---
-description: One research run, start to finish — what a scheduled task runs. Takes its work from the queue, judges what it admits, opens one pull request
+description: One research run, start to finish — what each research session runs. Takes its work from the queue, judges what it admits, opens one pull request
 ---
 
 Run this whole, without asking whether to continue. It says what a run does and in what order; how each step is done is in
 the skill or command it names, read there. Use an Opus-class model throughout. The contract the harness prints at the start holds on every row.
 
-**0. May this run start?** Two research runs at once would give two sources one number. Runs are scheduled hourly (owner,
-2026-12-24) and can take longer than that, so look for both an unmerged run and one still working:
+**0. May this run start?** Two research runs at once would give two sources one number. The owner wants a run
+about once an hour (2026-12-24) and a run can take longer than that, so look for both an unmerged run and one still working:
 
 ```
 git fetch -q origin main && for n in $(gh api 'repos/jordanelias/guidebook/pulls?state=open&per_page=100' -q '.[].number'); do
@@ -93,24 +93,12 @@ what the solution is, and `load-issues` files both, so that `db.py issues` shows
 owner may want to look at, the critic's findings, what was not done and why, returns to an earlier stage. Commit transcripts and logs with the work. Run `scripts/preflight.sh`.
 Run `db.py next-run` once more on the migrated database: the item just done must be gone from it, or the record says what it still owes.
 
-**9. One pull request, merged by the run** (owner, 2026-12-24: "let each run merge its own once tests pass"). Titled
-`research run: <item>`, ready for review, opened last. Unsubscribe from it at once (unsubscribe_pr_activity) and schedule no
-check-in. It holds rows and records only. In its text give what was admitted, the coverage reads `/batch-done` prints, the
-adjudication's outcome, open questions by OD-n, and what `next-run` names next. Then wait for its tests, in calls of under
-ten minutes each, and merge:
-
-```
-h=$(git rev-parse HEAD)
-until [ "$(gh api "repos/jordanelias/guidebook/actions/runs?head_sha=$h" -q '[.workflow_runs[].status]|unique|join(",")')" = completed ]; do sleep 30; done
-gh api "repos/jordanelias/guidebook/actions/runs?head_sha=$h" -q '.workflow_runs[].conclusion'
-git fetch -q origin main && git diff --name-only "$(git merge-base HEAD origin/main)" origin/main -- 'scripts/migrations/data_*'
-gh api -X PUT "repos/jordanelias/guidebook/pulls/<number>/merge" -f merge_method=merge -f sha="$h"
-```
-
-Merge only if every conclusion is `success`, the `git diff` line prints nothing and step 7b is done. If a test is red, repair
-the run's own rows by a further migration and wait again; never skip or weaken a test. If it cannot be made green, or `main`
-has gained data rows meanwhile, leave the pull request open, say why in it, and stop: no later run starts until it is dealt
-with.
+**9. One pull request, merged by the session that started the run** (owner, 2026-12-24: "This session to orchestrate and
+handle all merging"). Titled `research run: <item>`, ready for review, opened last. Unsubscribe from it at once
+(unsubscribe_pr_activity) and schedule no check-in. It holds rows and records only. **Do not merge it.** In its text give
+what was admitted, the coverage reads `/batch-done` prints, the adjudication's outcome, open questions by OD-n, and what
+`next-run` names next. Then `send_message` to the session your brief names with the pull request number and those points,
+and end. That session checks the tests and merges.
 
 **The repository is public.** Everything committed can be read by anyone, transcripts and command logs included. Never type the owner's e-mail address into a
 command, a query or a file, nor give one to a service that asks for contact details. Do not commit a large PDF or page: the retrieval log says where it came from.
