@@ -10590,3 +10590,9 @@ DATE: 2026-12-24 — recorded on contact per `CLAUDE.md` rule 0.
 - **OD-178: what grade does REF-01147 take?** A local group of APF France handicap wrote its own guide to building a house (2023). Some figures repeat the French rules and others go further, and the guide does not say who the group's members are. Co-produced evidence is tier 1 and needs co-production named and proven (D-0178, OD-51); an organisation's guidance is tier 2. Held as tier 2 meanwhile. Recorder's recommendation: tier 2 until there is proof that disabled members wrote it.
 
 OD-178 STATUS: REFERRED BACK TO THE OWNER
+
+## Registration 2026-12-24 — OD-179: does a review by a colleague inside the publishing institute keep a report from being grey?
+
+- **OD-179: what grade does REF-01162 take?** A report by the Institute of Transport Economics (2023) on sound at home and hearing loss, from a project made with the association of hard-of-hearing people, reviewed by a named colleague inside the institute. A commissioned report that nothing outside its authors reviewed is grey unless a disability institute published it (OD-172, OD-175); the colleague is not an author but is inside the publisher. Held as grey meanwhile. Recorder's recommendation: keep it grey, since a review inside the publishing house is not an outside review.
+
+OD-179 STATUS: REFERRED BACK TO THE OWNER
