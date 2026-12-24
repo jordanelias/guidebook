@@ -1,0 +1,74 @@
+{
+ "716": {
+  "disposition": "REPAIRED",
+  "reason": "Right on the day: nobody but the writer had read them. All rows of REF-01178 and REF-01179 and all rows of REF-01028 have now been read against the texts and the drawings by a second instance: value, unit, comparator, subject, clause, setting and groups. No figure was wrong. Six comparators said 'at least' where the article gives only a size (2923 to 2925, 2961 to 2963), three settings were too wide (2766, 2767, 2768, withdrawn and written again as 3081 to 3083), and one height had been passed over (3050); what else was wrong is under 718 to 721 and 728. The rows the quality control added are not marked verified, since nobody else has read them. The loader itself is not changed: no code is changed in a run."
+ },
+ "717": {
+  "disposition": "REPAIRED",
+  "reason": "Right. Eight of the works are candidates now, the seven the finding names and an index for rating public toilets. The mining note and search 509 name the nine left out one by one and say that the earlier description was wrong."
+ },
+ "718": {
+  "disposition": "REPAIRED",
+  "reason": "Right in the main. Rows added for the 12% slope and 4 cm of a raised island, the 12% and 1.00 m of moving walkways, the transfer spaces of 34.4 and 34.5, 1.70 m of 28 a), the stair landing of 15.4, the headroom of 7.1, 9.4 and 15.8, the strip of 46.4 b) and the 12 cm of handrails; the screen height of 47.4 is held in words (3039 to 3058). The height of a container's opening mechanism (28 b) was missed by run and critic alike and has a row. Not accepted: the 40 cm from the kerb under parameter 43, which is the room for a person beside a vehicle; it stays in the gap. GAP-897 corrected."
+ },
+ "719": {
+  "disposition": "REPAIRED",
+  "reason": "Right. The unit of row 100 is '%', and its condition stands in the setting."
+ },
+ "720": {
+  "disposition": "REPAIRED",
+  "reason": "Right. 3038 withdrawn and written again whole as 3059, with sign language, video interpreting and easy read, and linked to people with intellectual disability too. Rows 2814 and 2815 are linked to the wheelchair users who said it."
+ },
+ "721": {
+  "disposition": "REPAIRED",
+  "reason": "Right. Every harm the finding lists has a row, and so have old hand dryers, soap sensors, heavy fire-rated doors, dirty and wet floors and a washbasin far from the toilet. 2818 was withdrawn and written again as a harm (3060). 2793 stays without the mark: it says how close the face comes, and the harm that follows has its own row (3071). 2808 was withdrawn: its words state a preference, so preference and harm have a row each (3061, 3062)."
+ },
+ "722": {
+  "disposition": "REPAIRED",
+  "reason": "Right. Grades added for the Spanish order: DEAFBLIND, ID, LMB and LPA, all by proxy; and for the toilet study LMB, partial, since some of the twelve speak of limited arms or hands and none was chosen for it. Row 2944 is linked to people who walk with difficulty as well; the link to little people stays as a reading, and its grade says that the order gives no reason for the lower rail."
+ },
+ "723": {
+  "disposition": "REPAIRED",
+  "reason": "Right that they are differences and stood untied. 2727, 2728, 2635 and 2682 are now tied as so much more than the figure they are added to, down to the 6 to 9 dB of adults. Not accepted: that 2727 may not be linked to DEAF. The report uses it as the first step of the sum for children with hearing loss."
+ },
+ "724": {
+  "disposition": "REPAIRED",
+  "reason": "Right. REF-01178 now says that its currency is not checked and why, with the draft of the later edition, the staggered dates and the limit to houses of 1.1 and 2.3; the reason for its topic link no longer says that every home must have it; the year is explained. Whether each state took up the rules of 2022 is said to be unchecked. The standard's number is left as it is: it is how the document names itself."
+ },
+ "725": {
+  "disposition": "REPAIRED",
+  "reason": "Right. Candidate 625, lead 124 and searches 506, 507 and 508 now say that these figures and dates stand only in the search tool's written answer, and where that is kept."
+ },
+ "726": {
+  "disposition": "REPAIRED",
+  "reason": "Right. The note, the size (12) and the words on recruitment are corrected, in the grade and in the statement of co-production."
+ },
+ "727": {
+  "disposition": "REPAIRED",
+  "reason": "Right on the candidate: 615 has the address the document was retrieved from. Not accepted: the README. It names the session record that the run writes when it closes."
+ },
+ "728": {
+  "disposition": "REPAIRED",
+  "reason": "Right in the main. Written again under subjects that hold them: 2900 as 3078, 2901 as 3079 and 2769 as 3080 (two new provisions), 2790 as 3077; 2766 as 3081 with its limits. Rows added for the fall of 1:40, the 900 and 225 mm of Figure 6.2b, the wall within 460 mm, and the inner thresholds of 3.2 (3084 to 3089). The clause of parameter 124 and the second condition of 2710 corrected. Not accepted: moving 2771. The room between a toilet's centre line and a basin is the same quantity as that to a wall, so the definition of the parameter was widened instead."
+ },
+ "729": {
+  "disposition": "REPAIRED",
+  "reason": "Right on the eleven rows: each now says that the words on 'Lens ALL' no longer hold, and 205 and 206 that the text was read whole. Not accepted: 'pending' under data capture, a cell whose writer was retired on purpose; and changing run 9's report, a closed record: its two outdated sentences are named in this run's report."
+ },
+ "730": {
+  "disposition": "REPAIRED",
+  "reason": "Right that the year alone misleads. REF-01176 now says beside the year that it is the date of a scan and the sheet is years older, and REF-01179 gives its online and printed dates."
+ },
+ "731": {
+  "disposition": "REPAIRED",
+  "reason": "Right. The two texts the second reader wrote are recorded as theirs (2397, 2398) and were read by another instance; 2373 is reviewed. The reviewer's name on the other texts lacks the version; that is left, as the transcripts show it."
+ },
+ "732": {
+  "disposition": "REPAIRED",
+  "reason": "Right. Search 506 and GAP-898 say that the premises standards were not searched for by a query of their own and that this is owed; the two works passed over in search 502 are candidates."
+ },
+ "733": {
+  "disposition": "REPAIRED",
+  "reason": "Right. CON-0045 is reworded without the sum, with the shared zone and the places in line."
+ }
+}
