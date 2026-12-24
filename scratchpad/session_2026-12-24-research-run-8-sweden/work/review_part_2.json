@@ -1,0 +1,370 @@
+[
+{
+"translation_id": 1967,
+"swedish": "Men det blir en rak kökslängd på 520 cm vilket blir mycket svårarbetat för en person i rullstol för vilken förflyttningarna blir mycket arbetsamma.",
+"english": "But it becomes a straight kitchen run of 520 cm, which is very hard to work in for a person in a wheelchair, for whom moving along it becomes very laborious.",
+"setting": "a straight kitchen run, got by adding tall cupboards, in a drawn flat that the federation examined",
+"claimed_value": "mycket svårarbetat för en person i rullstol för vilken förflyttningarna blir mycket arbetsamma",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1968,
+"swedish": "Friytan längs bordets ena långsida ska vara minst 800 mm och längs",
+"english": "The free floor along one long side of the table shall be at least 800 mm and along",
+"setting": "one long side of a dining table in a dwelling",
+"claimed_value": "800",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1969,
+"swedish": "bordets andra långsidan 1200 mm. Dessa mått gäller för alla bostäder oberoende av bostadens storlek.",
+"english": "the other long side of the table 1200 mm. These measures hold for all dwellings, whatever the size of the dwelling.",
+"setting": "the other long side of a dining table in a dwelling",
+"claimed_value": "1200",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1970,
+"swedish": "Enligt gällande bostadsstandard är det minsta hygienrum som är tillgängligt för rörliga rullstolsburna utan behov av hjälp 1900 x 1700 mm.",
+"english": "According to the housing standard in force, the smallest bathroom that is accessible to mobile wheelchair users without need of help is 1900 x 1700 mm.",
+"setting": "one side of the smallest bathroom of a dwelling for a wheelchair user who needs no help",
+"claimed_value": "1900",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1971,
+"swedish": "Enligt gällande bostadsstandard är det minsta hygienrum som är tillgängligt för rörliga rullstolsburna utan behov av hjälp 1900 x 1700 mm.",
+"english": "According to the housing standard in force, the smallest bathroom that is accessible to mobile wheelchair users without need of help is 1900 x 1700 mm.",
+"setting": "the other side of the smallest bathroom of a dwelling for a wheelchair user who needs no help",
+"claimed_value": "1700",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1972,
+"swedish": "Det ska finnas en vänddiameter på 130 cm.",
+"english": "There shall be a turning diameter of 130 cm.",
+"setting": "bathroom of a dwelling",
+"claimed_value": "130",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1973,
+"swedish": "För att kunna komma in sidlänges bredvid toalettstolen och tillräckligt långt bak behöver toalettstolens framkant finnas ca 70 cm från bakväggen.",
+"english": "To be able to come in sideways beside the toilet and far enough back, the front edge of the toilet needs to be about 70 cm from the back wall.",
+"setting": "bathroom of a dwelling, for moving over sideways from a wheelchair",
+"claimed_value": "70",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1974,
+"swedish": "Om en kombimaskin ska få plats krävs ett utrymme på 1700 x 3000 mm om kombimaskinen placeras på vägg vinkelrät mot handfatets placering.",
+"english": "If a combined washing and drying machine is to fit, a space of 1700 x 3000 mm is required if the machine is placed on a wall at right angles to that of the washbasin.",
+"setting": "one side of a bathroom of a dwelling with a washing machine; leaves room for a wheelchair on either side of the toilet, and for a helper",
+"claimed_value": "3000",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1975,
+"swedish": "Om en kombimaskin ska få plats krävs ett utrymme på 1700 x 3000 mm om kombimaskinen placeras på vägg vinkelrät mot handfatets placering.",
+"english": "If a combined washing and drying machine is to fit, a space of 1700 x 3000 mm is required if the machine is placed on a wall at right angles to that of the washbasin.",
+"setting": "the other side of a bathroom of a dwelling with a washing machine; leaves room for a wheelchair on either side of the toilet, and for a helper",
+"claimed_value": "1700",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1976,
+"swedish": "Andra måttkombinationer som ofta används är 1700 x 2350 mm där man placerar toalettstol och handfat mitt emot varandra. I detta utrymme finns ingen plats för hjälpare.",
+"english": "Other combinations of measures often used are 1700 x 2350 mm, where toilet and washbasin are placed opposite each other. In this space there is no room for a helper.",
+"setting": "bathroom of a dwelling of 1700 by 2350 mm, toilet and washbasin opposite each other",
+"claimed_value": "I detta utrymme finns ingen plats för hjälpare",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1977,
+"swedish": "Det är inte antal kvadratmeter som avgör om ett utrymme blir fungerande eller inte. Det är de avgörande minimimåtten för de ingående funktionerna som avgör om utrymmet blir användbart.",
+"english": "It is not the number of square metres that decides whether a space works or not. It is the decisive least measures for the functions it holds that decide whether the space becomes usable.",
+"setting": "bathroom of a dwelling",
+"claimed_value": "Det är inte antal kvadratmeter som avgör om ett utrymme blir fungerande eller inte",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1978,
+"swedish": "toalettstolens hela längd 85 är cm - tar 15 cm längre plats ut från bakväggen i hygienutrymmet än den ordinarie toalettstolen med sina totalt 70 cm.",
+"english": "the whole length of the toilet, 85 cm, takes 15 cm more room out from the back wall of the bathroom than the ordinary toilet with its total of 70 cm.",
+"setting": "a toilet with a seat that turns, as its maker describes it",
+"claimed_value": "85",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1979,
+"swedish": "toalettstolens hela längd 85 är cm - tar 15 cm längre plats ut från bakväggen i hygienutrymmet än den ordinarie toalettstolen med sina totalt 70 cm.",
+"english": "the whole length of the toilet, 85 cm, takes 15 cm more room out from the back wall of the bathroom than the ordinary toilet with its total of 70 cm.",
+"setting": "an ordinary toilet",
+"claimed_value": "70",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1980,
+"swedish": "Brukarna blir mer beroende av personal för förflyttningar in i och ut ur hygienrummen.",
+"english": "The users become more dependent on staff for moving into and out of the bathrooms.",
+"setting": "bathrooms of care homes in which a toilet with a turning seat, 15 cm longer than an ordinary one, was fitted; the federation's reading of the maker's drawings",
+"claimed_value": "Brukarna blir mer beroende av personal för förflyttningar in i och ut ur hygienrummen",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1981,
+"swedish": "Produkten kan vara användbar i olika sammanhang t ex i gamla bostadshus, där det vid ombyggnad inte finns möjlighet att öka ytor som",
+"english": "The product can be usable in various settings, for instance in old blocks of flats, where in a conversion there is no possibility of enlarging areas that",
+"setting": "old blocks of flats whose bathrooms cannot be made larger",
+"claimed_value": "Produkten kan vara användbar i olika sammanhang t ex i gamla bostadshus",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1982,
+"swedish": "Det innebär också att handtaget att öppna skåpdörren med kommer ca 70 cm från hörn vilket är behovet för att man sidlänges ska kunna komma intill dörren och öppna den.",
+"english": "It also means that the handle with which to open the cupboard door comes about 70 cm from the corner, which is what is needed for one to be able to come up to the door sideways and open it.",
+"setting": "handle of a cupboard beside a corner in a dwelling; a filler of 200 mm lets the door open to about 120 degrees",
+"claimed_value": "70",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1983,
+"swedish": "Om friytan framför skåpen/förvaringen är 120 cm",
+"english": "If the free floor in front of the cupboards/storage is 120 cm",
+"setting": "in front of a wardrobe or cupboard in a dwelling; holds only with 90 cm of free floor beside it",
+"claimed_value": "120",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1984,
+"swedish": "ska det enligt SS 91 42 21 finns en friyta bredvid om 90 cm för att kunna stå med rullstolen utanför garderobens slagradie när man ska öppna dörren.",
+"english": "there shall according to SS 91 42 21 be a free floor beside of 90 cm, so as to be able to stand with the wheelchair outside the swing of the wardrobe door when one is to open it.",
+"setting": "beside a wardrobe in a dwelling, where the free floor in front is 120 cm; to stand with the wheelchair outside the swing of the door",
+"claimed_value": "90",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1985,
+"swedish": "Det räcker alltså inte med att ha ett ”rörelseutrymme” på 120 cm framför förvaringsutrymmena för att de ska vara användbara.",
+"english": "It is thus not enough to have a “movement space” of 120 cm in front of the storage for it to be usable.",
+"setting": "in front of wardrobes and cupboards in a dwelling",
+"claimed_value": "Det räcker alltså inte med att ha ett ”rörelseutrymme” på 120 cm framför förvaringsutrymmena",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1986,
+"swedish": "Granskar man de redovisade planlösningarna så är långt ifrån all förvaring tillgänglig när de nödvändiga kraven är uppfyllda.",
+"english": "If one examines the floor plans shown, far from all storage is accessible when the necessary requirements are met.",
+"setting": "storage in eight drawn flats that the federation examined",
+"claimed_value": "långt ifrån all förvaring tillgänglig när de nödvändiga kraven är uppfyllda",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1987,
+"swedish": "Vem kan sova under en trappa när andra hela tiden går upp och ner i den?",
+"english": "Who can sleep under a staircase when others are going up and down it all the time?",
+"setting": "a home on two floors, sleeping place for the person who cannot climb the stair, set under the stair, at most behind a curtain",
+"claimed_value": "Vem kan sova under en trappa när andra hela tiden går upp och ner i den",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1988,
+"swedish": "sovplats i ett utrymme minst 7 kvm stort, avskiljbart med vägar och innehålla fönster",
+"english": "a sleeping place in a space of at least 7 square metres, that can be closed off with walls and contains a window",
+"setting": "entrance floor of a home on two floors; the aim of the Swedish building law of 1978, as the federation tells it",
+"claimed_value": "minst 7 kvm stort, avskiljbart med vägar och innehålla fönster",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1989,
+"swedish": "Resultatet av utredarnas förslag är att inga bostäder i två plan kommer att kunna bebos av familjer där någon har en rörelsenedsättning.",
+"english": "The result of the inquiry's proposal is that no homes on two floors will be able to be lived in by families in which someone has a mobility impairment.",
+"setting": "a home on two floors with an entrance floor of 16 m2, home of a proposal of 2019 that the federation opposes; the federation's judgement of what would follow",
+"claimed_value": "inga bostäder i två plan kommer att kunna bebos av familjer där någon har en rörelsenedsättning",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1990,
+"swedish": "Det finns inte plats för ett bord. Man skulle alltså bli tvungen att sitta och äta vid köksbänken skild från sin familj.",
+"english": "There is no room for a table. One would thus be forced to sit and eat at the kitchen counter, apart from one's family.",
+"setting": "a home on two floors with an entrance floor of 16 m2, home of a proposal of 2019 that the federation opposes",
+"claimed_value": "Man skulle alltså bli tvungen att sitta och äta vid köksbänken skild från sin familj",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1991,
+"swedish": "Beträffande mathållningen så kräver detta att köksinredningen i alla funktioner görs elektriskt höj-och sänkbar med nåbara förvaringsutrymmen för att kunna brukas av alla de boende.",
+"english": "As to the cooking, this demands that the kitchen fittings in all their functions be made electrically adjustable in height, with reachable storage, so that they can be used by all the residents.",
+"setting": "a kitchen shared by the residents of student housing",
+"claimed_value": "köksinredningen i alla funktioner görs elektriskt höj-och sänkbar med nåbara förvaringsutrymmen",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1992,
+"swedish": "För personer med synnedsättningar /blinda personer fungerar inte bostäder som ska delas med andra från början okända medboenden.",
+"english": "For people with visual impairments/blind people, homes that are to be shared with others, unknown to them from the start, do not work.",
+"setting": "student housing with shared bathrooms and kitchens",
+"claimed_value": "fungerar inte bostäder som ska delas med andra från början okända medboenden",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1993,
+"swedish": "Man är totalt beroende av att kunna veta att ens saker står på de platser man behöver ha dem för att hitta dem vid nästa användningstillfälle.",
+"english": "One is wholly dependent on being able to know that one's things stand in the places where one needs to have them, so as to find them the next time they are used.",
+"setting": "bathroom and kitchen of a home; people who are blind or have a visual impairment",
+"claimed_value": "veta att ens saker står på de platser man behöver ha dem för att hitta dem",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1994,
+"swedish": "Man behöver ha kontroll över sin bostad så att ingen stökar till det praktiskt i ens tillvaro.",
+"english": "One needs to have control over one's home, so that nobody upsets the practical side of one's life.",
+"setting": "student housing with shared bathrooms and kitchens; people with cognitive impairments, whom the sentence before names",
+"claimed_value": "ha kontroll över sin bostad så att ingen stökar till det praktiskt i ens tillvaro",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1995,
+"swedish": "FÖR avråder på det bestämdaste att sakkunniga i tillgänglighet avskaffas.",
+"english": "FÖR advises most firmly against abolishing accessibility experts.",
+"setting": "building projects in Sweden",
+"claimed_value": "FÖR avråder på det bestämdaste att sakkunniga i tillgänglighet avskaffas",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1996,
+"swedish": "I en första granskning framkommer ca 35 dokumenterade anmärkningar på t ex parkeringsplats, entré, hissar, hissdörrar, placering av telefon, typ av telefon, utformning av toaletter, färgsättning/kontrastmarkeringar, utformning av reception, trösklar till branddörrar, placering av hyllor, dörrbredder, passagemått och tillgänglighet till föreläsningssal och omklädningsrum.",
+"english": "In a first examination some 35 documented remarks emerge, on for instance parking space, entrance, lifts, lift doors, placing of the telephone, type of telephone, design of toilets, colouring/contrast marking, design of the reception, thresholds of fire doors, placing of shelves, door widths, passage widths and access to lecture hall and changing rooms.",
+"setting": "drawings of the extension of the public library in Lund, examined by an accessibility adviser; four remarks were left some three months later",
+"claimed_value": "ca 35 dokumenterade anmärkningar",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1997,
+"swedish": "Att pressa ytorna till under minimumbehoven, vilket också innebär att det inte finns möjligheter till bostadsanpassningar i efterhand",
+"english": "To squeeze the areas below the least needs, which also means that there are no possibilities of adapting the home afterwards",
+"setting": "new dwellings",
+"claimed_value": "inte finns möjligheter till bostadsanpassningar i efterhand",
+"ref": "REF-01173"
+},
+{
+"translation_id": 1998,
+"swedish": "I till exempel Klarälvdalen hade inget av de 18 inventerade övergångsställena en nedfasad ramp",
+"english": "In Klarälvdalen, for example, none of the 18 crossings surveyed had a lowered ramp",
+"setting": "318 street crossings in at least 24 municipalities in the southern half of Sweden, autumn 2014, looked at by local groups of the association; not a representative choice; about three fifths of all had a lowered edge, whose width was not recorded",
+"claimed_value": "inget av de 18 inventerade övergångsställena en nedfasad ramp",
+"ref": "REF-01172"
+},
+{
+"translation_id": 1999,
+"swedish": "Bostadens entrédörr och minst en dörr till varje balkong, terrass och uteplats ska ha ett passagemått om minst 0,8 meter. Övriga dörrar i en bostad ska ha ett passagemått om minst 0,76 meter.",
+"english": "The entrance door of the dwelling and at least one door to each balcony, terrace and patio shall have a passage of at least 0.8 metres. Other doors in a dwelling shall have a passage of at least 0.76 metres.",
+"setting": "entrance door and one door to each balcony or patio, home of a proposal of 2019 that the federation opposes; it does not say that the passage is clear, nor that the door stands at 90 degrees",
+"claimed_value": "0.8",
+"ref": "REF-01173"
+},
+{
+"translation_id": 2000,
+"swedish": "Bostadens entrédörr och minst en dörr till varje balkong, terrass och uteplats ska ha ett passagemått om minst 0,8 meter. Övriga dörrar i en bostad ska ha ett passagemått om minst 0,76 meter.",
+"english": "The entrance door of the dwelling and at least one door to each balcony, terrace and patio shall have a passage of at least 0.8 metres. Other doors in a dwelling shall have a passage of at least 0.76 metres.",
+"setting": "other doors, home of a proposal of 2019 that the federation opposes; it does not say that the passage is clear, nor that the door stands at 90 degrees",
+"claimed_value": "0.76",
+"ref": "REF-01173"
+},
+{
+"translation_id": 2001,
+"swedish": "Författningsförslaget innehåller ökade mått för hjälpare på sängens andra långsida från 600/700 mm till 0,8 meter vilket är bra eftersom detta är det minimiutrymme som krävs för en acceptabel arbetsmiljö för hjälpare",
+"english": "The draft rules contain increased measures for a helper on the other long side of the bed, from 600/700 mm to 0.8 metres, which is good, since this is the least space required for an acceptable working environment for a helper",
+"setting": "the far side of a bed in a dwelling, where a helper stands; the one measure of the proposal that the federation welcomes",
+"claimed_value": "0.8",
+"ref": "REF-01173"
+},
+{
+"translation_id": 2002,
+"swedish": "Men det föreslås fortfarande att det accepteras 1,2 meter på sängens ena sida när ett minimivändmått för en person i rullstol är 1,3 meter.",
+"english": "But it is still proposed to accept 1.2 metres on one side of the bed, when the least turning measure for a person in a wheelchair is 1.3 metres.",
+"setting": "beside a bed in a dwelling",
+"claimed_value": "1.3",
+"ref": "REF-01173"
+},
+{
+"translation_id": 2003,
+"swedish": "Men det föreslås fortfarande att det accepteras 1,2 meter på sängens ena sida när ett minimivändmått för en person i rullstol är 1,3 meter.",
+"english": "But it is still proposed to accept 1.2 metres on one side of the bed, when the least turning measure for a person in a wheelchair is 1.3 metres.",
+"setting": "beside a bed in a dwelling; the footrests cannot be counted on to pass under the bed, and the person may have to sit with their back to it",
+"claimed_value": "1,2 meter på sängens ena sida",
+"ref": "REF-01173"
+},
+{
+"translation_id": 2004,
+"swedish": "behöver arbetsytan mellan spis och diskho vara minst 0,8 meter för att en person i rullstol ska kunna sitta in under och kunna manövrerar in och ut när de små länkhjulen fram på rullstolen ställer sig på tvären.",
+"english": "the worktop between cooker and sink needs to be at least 0.8 metres for a person in a wheelchair to be able to sit in under it and manoeuvre in and out when the small castors at the front of the wheelchair turn crosswise.",
+"setting": "kitchen of a dwelling, worktop with free space beneath",
+"claimed_value": "0.8",
+"ref": "REF-01173"
+},
+{
+"translation_id": 2005,
+"swedish": "För bostäder större än 35 kvadratmeter ska platsen för inredningslängden vara minst 3,4 meter.",
+"english": "For dwellings larger than 35 square metres the space for the length of fittings shall be at least 3.4 metres.",
+"setting": "kitchen of a dwelling larger than 35 m2, home of a proposal of 2019 that the federation opposes",
+"claimed_value": "3.4",
+"ref": "REF-01173"
+},
+{
+"translation_id": 2006,
+"swedish": "För bostäder om högst 35 kvadratmeter ska platsen för inredningslängden vara minst 1,8 meter.",
+"english": "For dwellings of at most 35 square metres the space for the length of fittings shall be at least 1.8 metres.",
+"setting": "kitchen of a dwelling of at most 35 m2, home of a proposal of 2019 that the federation opposes",
+"claimed_value": "1.8",
+"ref": "REF-01173"
+},
+{
+"translation_id": 2007,
+"swedish": "På andra sidan toalettstolen finns ytan 600 mm mellan stol och vägg vilket är för liten plats för en hjälpare.",
+"english": "On the other side of the toilet there is an area of 600 mm between toilet and wall, which is too little room for a helper.",
+"setting": "the smallest bathroom of the housing standard, 1900 by 1700 mm, the side of the toilet away from the wheelchair",
+"claimed_value": "ytan 600 mm mellan stol och vägg vilket är för liten plats för en hjälpare",
+"ref": "REF-01173"
+},
+{
+"translation_id": 2008,
+"swedish": "Även om man inte behöver hjälpare så måste man dela hygienrum med två andra personer som man inte har nära relationer till.",
+"english": "Even if one does not need a helper, one must share a bathroom with two other people to whom one is not close.",
+"setting": "student housing with shared bathrooms, one to at most three residents, as Swedish rules allowed in 2020",
+"claimed_value": "måste man dela hygienrum med två andra personer som man inte har nära relationer till",
+"ref": "REF-01173"
+},
+{
+"translation_id": 2009,
+"swedish": "Man kan också ofta behöva befinna sig i hygienrummet under en längre tid för att kunna sköta sina tarmar.",
+"english": "One can also often need to be in the bathroom for a longer time to be able to see to one's bowels.",
+"setting": "student housing with shared bathrooms",
+"claimed_value": "behöva befinna sig i hygienrummet under en längre tid för att kunna sköta sina tarmar",
+"ref": "REF-01173"
+},
+{
+"translation_id": 2010,
+"swedish": "Dessa förändringar/försämringar innebär att inga studenter med behov av hjälpare kan få möjlighet att flytta till gemenskapen i en studentbostad.",
+"english": "These changes/deteriorations mean that no students in need of a helper can have the possibility of moving into the fellowship of student housing.",
+"setting": "student housing of at most 35 m2 without room for a helper on the far side of the bed, as Swedish rules allowed in 2020",
+"claimed_value": "inga studenter med behov av hjälpare kan få möjlighet att flytta till gemenskapen i en studentbostad",
+"ref": "REF-01173"
+},
+{
+"translation_id": 2011,
+"swedish": "Inventering av övergångsställen Rapport om SRF:s undersökning av 318 övergångsställen 2014",
+"english": "Survey of street crossings Report on SRF's examination of 318 street crossings 2014",
+"setting": null,
+"claimed_value": null,
+"ref": null
+},
+{
+"translation_id": 2012,
+"swedish": "REMISSVAR gällande ”Modernare byggregler – förutsägbart, flexibelt och förenklat, SOU2019:68",
+"english": "CONSULTATION RESPONSE concerning “More modern building rules – predictable, flexible and simplified, SOU2019:68”",
+"setting": null,
+"claimed_value": null,
+"ref": null
+}
+]

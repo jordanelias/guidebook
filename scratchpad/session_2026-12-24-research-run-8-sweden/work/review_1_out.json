@@ -1,0 +1,148 @@
+{
+ "corrections": [
+  {
+   "translation_id": 1921,
+   "corrected_english": "All crossings shall have a kerb that is 6 - 8 cm high and be provided with a bevelled edge of 90 cm for wheelchairs on one side of the post/bollard.",
+   "why": "'nedfasad' means bevelled, sloped down; 'lowered' drops the slope and can be read as a level drop. Minor. The 90 cm is a width (report p. 9: 'den 90 cm breda ramp')."
+  },
+  {
+   "translation_id": 1922,
+   "corrected_english": "All crossings shall have a kerb that is 6 - 8 cm high and be provided with a bevelled edge of 90 cm for wheelchairs on one side of the post/bollard.",
+   "why": "'nedfasad' means bevelled, sloped down; 'lowered' drops the slope and can be read as a level drop. Minor. The 90 cm is a width (report p. 9: 'den 90 cm breda ramp')."
+  },
+  {
+   "translation_id": 1923,
+   "corrected_english": "All crossings shall have a kerb that is 6 - 8 cm high and be provided with a bevelled edge of 90 cm for wheelchairs on one side of the post/bollard.",
+   "why": "'nedfasad' means bevelled, sloped down; 'lowered' drops the slope and can be read as a level drop. Minor. The 90 cm is a width (report p. 9: 'den 90 cm breda ramp')."
+  },
+  {
+   "translation_id": 1998,
+   "corrected_english": "In Klarälvdalen, for example, none of the 18 crossings surveyed had a bevelled ramp",
+   "why": "'nedfasad ramp' is a ramp sloped down from the kerb; 'a lowered ramp' reads as a ramp that has been set lower."
+  },
+  {
+   "translation_id": 1930,
+   "corrected_english": "At crossings controlled by sound and light signals the ticking boxes shall be provided with vibration, whatever the volume of traffic.",
+   "why": "'trafikintensitet' is the volume (flow) of traffic; density is 'trafiktäthet', the word of the next sentence (1931). One English word for both hides that the source uses two. Minor."
+  },
+  {
+   "translation_id": 1948,
+   "corrected_english": "care has been taken to point out that the clear passage width in the doorway is meant with the door open at 90 degrees.",
+   "why": "'passagemåttet' is a measure, the width; it is rendered 'passage widths' in 1996. Minor."
+  },
+  {
+   "translation_id": 1999,
+   "corrected_english": "The entrance door of the dwelling and at least one door to each balcony, terrace and patio shall have a passage width of at least 0.8 metres. Other doors in a dwelling shall have a passage width of at least 0.76 metres.",
+   "why": "'passagemått' is a measure, the width; 'a passage of' leaves out what is measured, and 1996 has 'passage widths'. Minor."
+  },
+  {
+   "translation_id": 2000,
+   "corrected_english": "The entrance door of the dwelling and at least one door to each balcony, terrace and patio shall have a passage width of at least 0.8 metres. Other doors in a dwelling shall have a passage width of at least 0.76 metres.",
+   "why": "'passagemått' is a measure, the width; 'a passage of' leaves out what is measured, and 1996 has 'passage widths'. Minor."
+  },
+  {
+   "translation_id": 1981,
+   "corrected_english": "The product can be usable in various settings, for instance in old residential buildings, where in a conversion there is no possibility of enlarging areas that",
+   "why": "'bostadshus' is any residential building, not only blocks of flats; the English is narrower than the Swedish."
+  }
+ ],
+ "settings": [
+  {
+   "translation_id": 1921,
+   "problem": "The report nowhere says that a cane or foot finds the 6 to 8 cm kerb; that purpose is added by us (the only near statement, 'syn- och kännbar', is the road authority's, about its own rules).",
+   "proposed_setting": "a street crossing; a requirement of the association; a kerb with a bevelled part 90 cm wide beside it"
+  },
+  {
+   "translation_id": 1922,
+   "problem": "Does not say what the 90 cm measures; the report (p. 9) says it is the width.",
+   "proposed_setting": "a street crossing; a requirement of the association; the width of the bevelled part for wheelchairs, on one side of the post or bollard, beside a kerb of 6 to 8 cm"
+  },
+  {
+   "translation_id": 1929,
+   "problem": "The report says only 'I Ronneby', and speaks of its places as municipalities; 'the town of' is not in the source.",
+   "proposed_setting": "street crossings in Ronneby, autumn 2014, as a local survey report has it; how many is not said"
+  },
+  {
+   "translation_id": 1932,
+   "problem": "The quote is cut before 'eller annan horisontell yta' (or another horizontal surface). As it stands it reads as if the arrow must be on both the box and the bollard; the source gives alternatives.",
+   "proposed_setting": "a street crossing; a requirement of the association; the arrow on the ticking box, on the bollard or on another horizontal surface"
+  },
+  {
+   "translation_id": 1942,
+   "problem": "Misses the report's own hedge: the body text (p. 10) says it is hard to establish how many, and that it is 'troligen' (probably) considerably fewer than half, perhaps as few as a third.",
+   "proposed_setting": "318 street crossings in at least 24 municipalities in the southern half of Sweden, autumn 2014, looked at by local groups of the association; not a representative choice; often only the colour or only the texture differed; the body of the report says only that this is probably so, perhaps as few as a third"
+  },
+  {
+   "translation_id": 1998,
+   "problem": "The quote is about the 18 crossings in Klarälvdalen, not the 318.",
+   "proposed_setting": "18 street crossings in Klarälvdalen, autumn 2014, looked at by a local group of the association; not a representative choice; in the whole survey about three fifths of 318 crossings had a bevelled edge, and whether it was 90 cm or the whole width is unclear"
+  },
+  {
+   "translation_id": 1951,
+   "problem": "The sentence belongs to the federation's account of the rules in force ('Enligt BBR 3:22, allmänt råd där det hänvisas till SS 91 42 21'); the setting does not say so, and the figure reads as the federation's own. The federation itself holds 1.2 m to be too little for a wheelchair user, who needs at least 1.3 m (p. 17).",
+   "proposed_setting": "one side of a bed in a dwelling, at the one sleeping place with room for a helper; as the housing standard SS 91 42 21 has it, to which the building rules then in force referred; the federation holds that a wheelchair user needs at least 1300 mm"
+  },
+  {
+   "translation_id": 1952,
+   "problem": "The sentence belongs to the federation's account of the rules in force ('Enligt BBR 3:22, allmänt råd där det hänvisas till SS 91 42 21'); the setting does not say so, and the figure reads as the federation's own. The federation itself holds 0.8 m to be the least a helper needs (p. 17).",
+   "proposed_setting": "the other side of a single bed in a dwelling, where a helper stands; as the housing standard SS 91 42 21 has it, to which the building rules then in force referred; the federation holds that a helper needs at least 0.8 m"
+  },
+  {
+   "translation_id": 1953,
+   "problem": "The sentence belongs to the federation's account of the rules in force ('Enligt BBR 3:22, allmänt råd där det hänvisas till SS 91 42 21'); the setting does not say so, and the figure reads as the federation's own. The federation itself holds 0.8 m to be the least a helper needs (p. 17).",
+   "proposed_setting": "the other side of a double bed in a dwelling, where a helper stands; as the housing standard SS 91 42 21 has it, to which the building rules then in force referred; the federation holds that a helper needs at least 0.8 m"
+  },
+  {
+   "translation_id": 1954,
+   "problem": "Too strong: the source says that manoeuvring round the bed means one may have ('kan ha') one's back to it, not that one must.",
+   "proposed_setting": "beside a bed in a dwelling, for a person in a wheelchair who, in manoeuvring round it, may have their back to the bed"
+  },
+  {
+   "translation_id": 1968,
+   "problem": "The sentence belongs to the federation's account of the rules in force ('Enligt BBR 3:22, allmänt råd där det hänvisas till SS 91 42 21'); the setting does not say so, and the figure reads as the federation's own.",
+   "proposed_setting": "one long side of a dining table in a dwelling; as the housing standard SS 91 42 21 has it, to which the building rules then in force referred"
+  },
+  {
+   "translation_id": 1969,
+   "problem": "The sentence belongs to the federation's account of the rules in force ('Enligt BBR 3:22, allmänt råd där det hänvisas till SS 91 42 21'); the setting does not say so, and the figure reads as the federation's own.",
+   "proposed_setting": "the other long side of a dining table in a dwelling; as the housing standard SS 91 42 21 has it, to which the building rules then in force referred"
+  },
+  {
+   "translation_id": 1982,
+   "problem": "The sentence belongs to the federation's account of the rules in force ('Enligt BBR 3:22, allmänt råd där det hänvisas till SS 91 42 21'); the setting does not say so, and the figure reads as the federation's own.",
+   "proposed_setting": "handle of a cupboard beside a corner in a dwelling; a filler of 200 mm lets the door open to about 120 degrees; as the housing standard SS 91 42 21 has it, to which the building rules then in force referred"
+  },
+  {
+   "translation_id": 2004,
+   "problem": "The sentence belongs to the federation's account of the rules in force ('Enligt BBR 3:22, allmänt råd där det hänvisas till SS 91 42 21'); the setting does not say so, and the figure reads as the federation's own.",
+   "proposed_setting": "kitchen of a dwelling, worktop with free space beneath; as the housing standard SS 91 42 21 has it, to which the building rules then in force referred"
+  },
+  {
+   "translation_id": 1981,
+   "problem": "Does not say what the product is, and the quote is cut before the source's hedge: it might perhaps ease the usability somewhat ('kanske kunna underlätta något').",
+   "proposed_setting": "a toilet with a seat that turns, in old residential buildings whose bathrooms cannot be made larger; the source goes on that it might perhaps make them somewhat easier to use"
+  },
+  {
+   "translation_id": 1986,
+   "problem": "The number is wrong: the response goes through nine floor plans (56, 66, 58.5, four of 64, 16 and 35 m2), and this sentence gives no number.",
+   "proposed_setting": "storage in the drawn floor plans of the inquiry that the federation examined, nine in all"
+  },
+  {
+   "translation_id": 1988,
+   "problem": "Leaves out for whom: the source says the sleeping place was to be there for a person in a wheelchair.",
+   "proposed_setting": "entrance floor of a home on two floors, for a person in a wheelchair; the aim of the Swedish building law of 1978, as the federation tells it"
+  },
+  {
+   "translation_id": 1996,
+   "problem": "'four remarks were left' reads as four of the 35 remaining; the source says that in a follow-up review the adviser gave four comments. The works were alteration and extension ('om- och tillbyggnad'), and the audit is of 1999.",
+   "proposed_setting": "drawings of the alteration and extension of the public library in Lund, examined by an accessibility adviser, as a municipal audit report of 1999 tells it; in a follow-up review about three months later the adviser made four comments"
+  }
+ ],
+ "values": [
+  {
+   "translation_id": 1965,
+   "problem": "The value is only the tail clause, 'which is what these minimal kitchen runs lead to', and does not state what they lead to. It should carry the finding: 'inget användbart – nåbart- förvaringsutrymme' (no usable, reachable storage)."
+  }
+ ],
+ "read": 92
+}
