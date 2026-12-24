@@ -1,0 +1,983 @@
+{
+"new1090": {
+"translation_id": 1270,
+"status": "translated",
+"supersedes": 1090,
+"dry_run": false
+},
+"new1106": {
+"translation_id": 1271,
+"status": "translated",
+"supersedes": 1106,
+"dry_run": false
+},
+"new1152": {
+"translation_id": 1272,
+"status": "translated",
+"supersedes": 1152,
+"dry_run": false
+},
+"new1258": {
+"translation_id": 1273,
+"status": "translated",
+"supersedes": 1258,
+"dry_run": false
+},
+"new1256": {
+"translation_id": 1274,
+"status": "translated",
+"supersedes": 1256,
+"dry_run": false
+},
+"ret cue": {
+"extraction_id": 1083,
+"retired": true,
+"retired_at": "2026-12-24 07:39",
+"dry_run": false
+},
+"rv1081": {
+"translation_id": 1081,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1082": {
+"translation_id": 1082,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1083": {
+"translation_id": 1083,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1084": {
+"translation_id": 1084,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1085": {
+"translation_id": 1085,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1086": {
+"translation_id": 1086,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1087": {
+"translation_id": 1087,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1088": {
+"translation_id": 1088,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1089": {
+"translation_id": 1089,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1091": {
+"translation_id": 1091,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1092": {
+"translation_id": 1092,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1093": {
+"translation_id": 1093,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1094": {
+"translation_id": 1094,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1095": {
+"translation_id": 1095,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1096": {
+"translation_id": 1096,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1097": {
+"translation_id": 1097,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1098": {
+"translation_id": 1098,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1100": {
+"translation_id": 1100,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1101": {
+"translation_id": 1101,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1102": {
+"translation_id": 1102,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1103": {
+"translation_id": 1103,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1104": {
+"translation_id": 1104,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1105": {
+"translation_id": 1105,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1107": {
+"translation_id": 1107,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1108": {
+"translation_id": 1108,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1109": {
+"translation_id": 1109,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1110": {
+"translation_id": 1110,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1111": {
+"translation_id": 1111,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1112": {
+"translation_id": 1112,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1113": {
+"translation_id": 1113,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1114": {
+"translation_id": 1114,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1115": {
+"translation_id": 1115,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1116": {
+"translation_id": 1116,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1117": {
+"translation_id": 1117,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1118": {
+"translation_id": 1118,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1119": {
+"translation_id": 1119,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1120": {
+"translation_id": 1120,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1121": {
+"translation_id": 1121,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1122": {
+"translation_id": 1122,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1123": {
+"translation_id": 1123,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1124": {
+"translation_id": 1124,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1125": {
+"translation_id": 1125,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1126": {
+"translation_id": 1126,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1127": {
+"translation_id": 1127,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1128": {
+"translation_id": 1128,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1129": {
+"translation_id": 1129,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1130": {
+"translation_id": 1130,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1131": {
+"translation_id": 1131,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1132": {
+"translation_id": 1132,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1133": {
+"translation_id": 1133,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1134": {
+"translation_id": 1134,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1135": {
+"translation_id": 1135,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1136": {
+"translation_id": 1136,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1137": {
+"translation_id": 1137,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1138": {
+"translation_id": 1138,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1139": {
+"translation_id": 1139,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1140": {
+"translation_id": 1140,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1141": {
+"translation_id": 1141,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1142": {
+"translation_id": 1142,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1143": {
+"translation_id": 1143,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1144": {
+"translation_id": 1144,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1145": {
+"translation_id": 1145,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1146": {
+"translation_id": 1146,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1147": {
+"translation_id": 1147,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1148": {
+"translation_id": 1148,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1149": {
+"translation_id": 1149,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1150": {
+"translation_id": 1150,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1151": {
+"translation_id": 1151,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1153": {
+"translation_id": 1153,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1154": {
+"translation_id": 1154,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1155": {
+"translation_id": 1155,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1156": {
+"translation_id": 1156,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1157": {
+"translation_id": 1157,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1158": {
+"translation_id": 1158,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1159": {
+"translation_id": 1159,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1160": {
+"translation_id": 1160,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1161": {
+"translation_id": 1161,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1162": {
+"translation_id": 1162,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1163": {
+"translation_id": 1163,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1164": {
+"translation_id": 1164,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1165": {
+"translation_id": 1165,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1166": {
+"translation_id": 1166,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1167": {
+"translation_id": 1167,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1168": {
+"translation_id": 1168,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1169": {
+"translation_id": 1169,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1170": {
+"translation_id": 1170,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1171": {
+"translation_id": 1171,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1172": {
+"translation_id": 1172,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1173": {
+"translation_id": 1173,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1174": {
+"translation_id": 1174,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1175": {
+"translation_id": 1175,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1176": {
+"translation_id": 1176,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1177": {
+"translation_id": 1177,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1178": {
+"translation_id": 1178,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1179": {
+"translation_id": 1179,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1180": {
+"translation_id": 1180,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1181": {
+"translation_id": 1181,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1182": {
+"translation_id": 1182,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1183": {
+"translation_id": 1183,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1184": {
+"translation_id": 1184,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1185": {
+"translation_id": 1185,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1186": {
+"translation_id": 1186,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1187": {
+"translation_id": 1187,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1188": {
+"translation_id": 1188,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1189": {
+"translation_id": 1189,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1190": {
+"translation_id": 1190,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1191": {
+"translation_id": 1191,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1192": {
+"translation_id": 1192,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1193": {
+"translation_id": 1193,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1194": {
+"translation_id": 1194,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1195": {
+"translation_id": 1195,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1196": {
+"translation_id": 1196,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1197": {
+"translation_id": 1197,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1198": {
+"translation_id": 1198,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1199": {
+"translation_id": 1199,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1200": {
+"translation_id": 1200,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1201": {
+"translation_id": 1201,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1202": {
+"translation_id": 1202,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1203": {
+"translation_id": 1203,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1204": {
+"translation_id": 1204,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1205": {
+"translation_id": 1205,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1206": {
+"translation_id": 1206,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1207": {
+"translation_id": 1207,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1208": {
+"translation_id": 1208,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1209": {
+"translation_id": 1209,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1210": {
+"translation_id": 1210,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1211": {
+"translation_id": 1211,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1212": {
+"translation_id": 1212,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1213": {
+"translation_id": 1213,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1214": {
+"translation_id": 1214,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1215": {
+"translation_id": 1215,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1216": {
+"translation_id": 1216,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1217": {
+"translation_id": 1217,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1218": {
+"translation_id": 1218,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1219": {
+"translation_id": 1219,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1220": {
+"translation_id": 1220,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1221": {
+"translation_id": 1221,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1222": {
+"translation_id": 1222,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1223": {
+"translation_id": 1223,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1224": {
+"translation_id": 1224,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1225": {
+"translation_id": 1225,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1226": {
+"translation_id": 1226,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1227": {
+"translation_id": 1227,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1228": {
+"translation_id": 1228,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1229": {
+"translation_id": 1229,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1230": {
+"translation_id": 1230,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1231": {
+"translation_id": 1231,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1232": {
+"translation_id": 1232,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1233": {
+"translation_id": 1233,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1234": {
+"translation_id": 1234,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1235": {
+"translation_id": 1235,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1236": {
+"translation_id": 1236,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1237": {
+"translation_id": 1237,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1238": {
+"translation_id": 1238,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1239": {
+"translation_id": 1239,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1240": {
+"translation_id": 1240,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1241": {
+"translation_id": 1241,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1242": {
+"translation_id": 1242,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1243": {
+"translation_id": 1243,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1244": {
+"translation_id": 1244,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1245": {
+"translation_id": 1245,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1246": {
+"translation_id": 1246,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1247": {
+"translation_id": 1247,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1248": {
+"translation_id": 1248,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1249": {
+"translation_id": 1249,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1250": {
+"translation_id": 1250,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1251": {
+"translation_id": 1251,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1252": {
+"translation_id": 1252,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1253": {
+"translation_id": 1253,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1254": {
+"translation_id": 1254,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1255": {
+"translation_id": 1255,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1257": {
+"translation_id": 1257,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1259": {
+"translation_id": 1259,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1260": {
+"translation_id": 1260,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1261": {
+"translation_id": 1261,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1262": {
+"translation_id": 1262,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1263": {
+"translation_id": 1263,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1264": {
+"translation_id": 1264,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1265": {
+"translation_id": 1265,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1266": {
+"translation_id": 1266,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1267": {
+"translation_id": 1267,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1268": {
+"translation_id": 1268,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1269": {
+"translation_id": 1269,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1270": {
+"translation_id": 1270,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1271": {
+"translation_id": 1271,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1272": {
+"translation_id": 1272,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1273": {
+"translation_id": 1273,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1274": {
+"translation_id": 1274,
+"status": "reviewed",
+"dry_run": false
+},
+"rv1275": {
+"translation_id": 1275,
+"status": "reviewed",
+"dry_run": false
+}
+}

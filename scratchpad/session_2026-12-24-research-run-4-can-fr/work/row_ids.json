@@ -9280,5 +9280,59 @@
 "status": "translated",
 "supersedes": null,
 "dry_run": false
+},
+"b.cue2": {
+"extraction_id": 1251,
+"ref_id": "REF-01140",
+"parameter_id": null,
+"provision_term_id": "TERM-233",
+"lens": [
+{
+"link_id": 3903,
+"lens": "identity_code",
+"code": "AUT"
+},
+{
+"link_id": 3904,
+"lens": "icf_code",
+"code": "d230"
+},
+{
+"link_id": 3905,
+"lens": "needs_code",
+"code": "A-PLAIN"
+},
+{
+"link_id": 3906,
+"lens": "needs_code",
+"code": "A-LOWLOAD"
+}
+],
+"identities_proposed": [
+"ADHD",
+"AUT",
+"BRAIN",
+"COM",
+"DEM",
+"ID",
+"MH",
+"NDV"
+],
+"identities_written": [
+"AUT"
+],
+"claim_type": "qualitative",
+"claimed_value": "est jugée aidante par plusieurs",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"b.cue2.tr": {
+"translation_id": 1275,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
 }
 }
