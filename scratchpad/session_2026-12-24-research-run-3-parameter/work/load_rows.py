@@ -1,5 +1,7 @@
 """Write rows.py through db.py: the figure or provision, further groups, relations, the English rendering. Resumable: row_ids.json. Arguments: first and last row."""
 from lib import *
+import rows
+if len(sys.argv) > 1 and sys.argv[1] == "repair": import repair_rows; rows.X = repair_rows.X; rows.WHO = repair_rows.WHO; sys.argv.pop(1)
 from rows import X, WHO, R3, OLD
 terms = json.load(open(W + "/term_ids.json")); r = Run("row_ids")
 lo, hi = (int(x) for x in sys.argv[1:3]) if len(sys.argv) > 2 else (0, len(X))

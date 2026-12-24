@@ -1,0 +1,135 @@
+{
+"495": {
+"finding_id": 495,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224014147_2026-12-24-research-run-3-parameter.sql",
+"disposed_by_session": "session_2026-12-24-research-run-3-parameter",
+"disposed_at": "2026-12-24 01:42"
+},
+"496": {
+"finding_id": 496,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224014147_2026-12-24-research-run-3-parameter.sql",
+"disposed_by_session": "session_2026-12-24-research-run-3-parameter",
+"disposed_at": "2026-12-24 01:42"
+},
+"497": {
+"finding_id": 497,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224014147_2026-12-24-research-run-3-parameter.sql",
+"disposed_by_session": "session_2026-12-24-research-run-3-parameter",
+"disposed_at": "2026-12-24 01:42"
+},
+"498": {
+"finding_id": 498,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224014147_2026-12-24-research-run-3-parameter.sql",
+"disposed_by_session": "session_2026-12-24-research-run-3-parameter",
+"disposed_at": "2026-12-24 01:42"
+},
+"499": {
+"finding_id": 499,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224014147_2026-12-24-research-run-3-parameter.sql",
+"disposed_by_session": "session_2026-12-24-research-run-3-parameter",
+"disposed_at": "2026-12-24 01:42"
+},
+"500": {
+"finding_id": 500,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224014147_2026-12-24-research-run-3-parameter.sql",
+"disposed_by_session": "session_2026-12-24-research-run-3-parameter",
+"disposed_at": "2026-12-24 01:42"
+},
+"501": {
+"finding_id": 501,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224014147_2026-12-24-research-run-3-parameter.sql",
+"disposed_by_session": "session_2026-12-24-research-run-3-parameter",
+"disposed_at": "2026-12-24 01:42"
+},
+"504": {
+"finding_id": 504,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224014147_2026-12-24-research-run-3-parameter.sql",
+"disposed_by_session": "session_2026-12-24-research-run-3-parameter",
+"disposed_at": "2026-12-24 01:42"
+},
+"505": {
+"finding_id": 505,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224014147_2026-12-24-research-run-3-parameter.sql",
+"disposed_by_session": "session_2026-12-24-research-run-3-parameter",
+"disposed_at": "2026-12-24 01:42"
+},
+"508": {
+"finding_id": 508,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224014147_2026-12-24-research-run-3-parameter.sql",
+"disposed_by_session": "session_2026-12-24-research-run-3-parameter",
+"disposed_at": "2026-12-24 01:42"
+},
+"509": {
+"finding_id": 509,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224014147_2026-12-24-research-run-3-parameter.sql",
+"disposed_by_session": "session_2026-12-24-research-run-3-parameter",
+"disposed_at": "2026-12-24 01:42"
+},
+"512": {
+"finding_id": 512,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224014147_2026-12-24-research-run-3-parameter.sql",
+"disposed_by_session": "session_2026-12-24-research-run-3-parameter",
+"disposed_at": "2026-12-24 01:42"
+},
+"513": {
+"finding_id": 513,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224014147_2026-12-24-research-run-3-parameter.sql",
+"disposed_by_session": "session_2026-12-24-research-run-3-parameter",
+"disposed_at": "2026-12-24 01:42"
+},
+"515": {
+"finding_id": 515,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224014147_2026-12-24-research-run-3-parameter.sql",
+"disposed_by_session": "session_2026-12-24-research-run-3-parameter",
+"disposed_at": "2026-12-24 01:42"
+},
+"519": {
+"finding_id": 519,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261224014147_2026-12-24-research-run-3-parameter.sql",
+"disposed_by_session": "session_2026-12-24-research-run-3-parameter",
+"disposed_at": "2026-12-24 01:42"
+},
+"493": {
+"finding_id": 493,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "The facts are sustained and corrected where a row can hold them: each setting names the speaker, Inclusion Handicap is credited as a contributor, GAP-712 gives the authors and drops the wrong test. That the annexed statement be admitted as a source of its own, and judged for Co-1 there, is left to a later run: this one was told to admit at most three.",
+"disposed_by_session": "session_2026-12-24-research-run-3-parameter",
+"disposed_at": "2026-12-24 01:42"
+},
+"494": {
+"finding_id": 494,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "The German carries both readings, and the critic of run 2 with this run's instructions had asked for the refiling. It stands until the curation of the two parameters; the objection is set out in a gap of its own.",
+"disposed_by_session": "session_2026-12-24-research-run-3-parameter",
+"disposed_at": "2026-12-24 01:42"
+},
+"506": {
+"finding_id": 506,
+"disposition": "PROVISIONAL-DISPUTED",
+"disposition_ref": "The paper is peer-reviewed and tested nothing with people; no held evidence type describes that, and what makes a source grey is with the owner. The type stands, and the source's notes say what the paper is.",
+"disposed_by_session": "session_2026-12-24-research-run-3-parameter",
+"disposed_at": "2026-12-24 01:42"
+},
+"close": {
+"pass_id": 24,
+"closed_at": "2026-12-24 01:42",
+"findings": 27,
+"unresolved": {},
+"database_only": {}
+}
+}

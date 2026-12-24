@@ -1,0 +1,68 @@
+[
+ {
+  "tag": "nbig",
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Complete; 5% and 'especially for wheelchair users' kept."
+ },
+ {
+  "tag": "nmech",
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Complete; 'muss' is 'must'. The dropped 'einerseits' (on the one hand) loses no content."
+ },
+ {
+  "tag": "nedge",
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Complete; importance and whole-length scope kept."
+ },
+ {
+  "tag": "nfwd",
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "'darf' is 'may'; ≤ 12 % and the open condition 'if:' kept."
+ },
+ {
+  "tag": "nback",
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "'sind ... zu befahren' is 'is to be moved', with 'always'; range and signs kept; the source's grammar slip is sensibly resolved."
+ },
+ {
+  "tag": "nramp",
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Complete; both purposes and the 50 mm maximum on the height difference kept."
+ },
+ {
+  "tag": "nend",
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "'soll' is 'should'; sequence kept."
+ },
+ {
+  "tag": "nmap",
+  "verdict": "accept",
+  "corrected_english": null,
+  "reason": "Figures and decimal comma kept as printed; the context supplies the column meanings."
+ },
+ {
+  "tag": "nmu",
+  "verdict": "correct",
+  "corrected_english": "It must be assumed, however, that where the required static friction values are greater than 0,5 there is a danger of sliding beginning.",
+  "reason": "'Gleitbeginn' is only the onset of sliding; 'the wheelchair' is not in the German and was added."
+ },
+ {
+  "tag": "nover6",
+  "verdict": "correct",
+  "corrected_english": "Suitable are, for example, a platform lift or an electric wheelchair, if necessary an assisting person.",
+  "reason": "The German has no 'or' before 'ggf.'; the added 'or' makes the assisting person strictly an alternative, where the German leaves open that the person is additional."
+ },
+ {
+  "tag": "force18",
+  "verdict": "correct",
+  "corrected_english": "18%: 199 N in all uphill, 2 × 100 N at the hands (100 N at each).",
+  "reason": "'by hand' reads as 'manually'; the column gives the force at each of the two hands. Figures unchanged."
+ }
+]
