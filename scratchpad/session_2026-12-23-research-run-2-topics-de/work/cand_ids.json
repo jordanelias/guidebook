@@ -1,0 +1,47 @@
+{
+"d255": {
+"candidate_id": 255,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01126",
+"suggested_slug": "visitability-residential-accessibility-minimum-standards"
+},
+"c248": {
+"candidate_id": 248,
+"was": "PENDING-VERIFICATION",
+"now": "PENDING-VERIFICATION",
+"admitted_ref_id": null,
+"suggested_slug": "intellectual-disability-built-environment-design"
+},
+"m1": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"m2": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"m3": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"l1": {
+"ref_id": "REF-01129",
+"dry_run": false
+},
+"l2": {
+"ref_id": "REF-01130",
+"dry_run": false
+},
+"l3": {
+"ref_id": "REF-01131",
+"dry_run": false
+},
+"l4": {
+"ref_id": "REF-01132",
+"dry_run": false
+}
+}
