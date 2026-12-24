@@ -4,7 +4,7 @@ from quotes import *
 terms = json.load(open(W + "/term_ids.json")); r = Run("row_ids")
 eid = lambda tag: (r.d.get(tag) or {}).get("extraction_id")
 WH = r"[Ww]heelchair users?|person in a wheelchair|[Ww]heelchairs?\b|Rollstuhlfahrer\w*|rollstuhlgerecht\w*|Rollstuhl\w*"
-BL = r"persons? with visual impairments?|persons with sensory impairment|sehbehinderte\w*|blinden? oder sehbehinderten? \w+|blinde oder sehbehinderte Personen|Sehbehinderung, Blindheit"
+BL = r"[Pp]ersons? with visual impairments?|persons with sensory impairment|sehbehinderte\w*|blinden? oder sehbehinderten? \w+|blinde oder sehbehinderte Personen|Sehbehinderung, Blindheit"
 G = { # identity, ICF, needs, words that name the group, reason when the clause does not name it
  "W": ("MOB", ["d465"], ["A-REACH"], WH, "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"),
  "WE": ("MOB", ["d465"], ["A-EFFORT"], r"$^", "Concerns the effort of moving a wheelchair or of walking with difficulty over a slope or a soft floor"),
@@ -22,6 +22,14 @@ G = { # identity, ICF, needs, words that name the group, reason when the clause 
  "TR": ("MOB", ["d420"], ["A-REACH"], WH, "Concerns people who move over from a wheelchair to a bath, bed or seat"),
  "PK": ("MOB", ["d470"], ["A-REACH"], r"$^", "Typically concerns people who get out of a car into a wheelchair"),
  "HL": ("LPA", ["d445"], ["A-SIZE"], r"kleinwüchsige\w* Menschen", "Concerns people of short stature, who reach and see less high"),
+ "SR": ("MOB", ["d465"], ["A-REACH"], WH, "Concerns people who use a wheelchair or walk with difficulty, who are slow in the open and cannot well hold an umbrella"),
+ "VW": ("MOB", ["d465"], ["A-REACH"], r"$^", "Concerns people in a wheelchair, who see and are seen through a panel only if it starts low"),
+ "VD": ("DEAF", ["b230"], ["A-NOSOUND"], r"$^", "Concerns people who do not hear somebody coming from behind a door and see them through the panel"),
+ "TB": ("MOB", ["d420"], ["A-SELFCARE"], r"$^", "Concerns people who move over, or are lifted, from a wheelchair to a bed on which they are changed"),
+ "CB": ("ID", [], ["A-SELFCARE"], r"$^", "Concerns adults with severe intellectual and other disabilities, who are changed lying down"),
+ "FS": ("MOB", ["d420"], ["A-STABLE"], r"$^", "Concerns people who stand unsteadily or move over from a wheelchair and may slip on a wet surface"),
+ "HT": ("MOB", ["d510"], ["A-SELFCARE"], r"$^", "Concerns people who do not feel heat or cannot move away quickly from hot water"),
+ "CD": ("DEM", ["b164"], ["A-PLAIN"], r"$^", "Concerns people living with dementia, who follow short, simple and constant signs more easily"),
  "C": ("ID", ["b164"], ["A-PLAIN"], r"kognitive Einschränkungen", "Concerns people for whom much or changing information at once is hard to take in"),
 }
 SECOND = json.load(open(W + "/second_reader.json")) if os.path.exists(W + "/second_reader.json") else {}
@@ -59,13 +67,13 @@ def write(ref, pre, x):
                 if not any(c in ([G[h][0]] + G[h][1] + G[h][2]) for h in gs[:gs.index(g)]):
                     r(f"{key}.{g}.{c}", "add-lens-link", "--extraction-id", eid(key), f, c, "--basis", b, "--basis-text", bt, *(["--basis-reason", br] if br else []))
         if en: r(key + ".tr", "record-translation", "--source-table", "source_value_extractions", "--source-column", "claim_text", "--source-row-id", eid(key), "--target-language", "EN", "--stage", "judgment", "--text", SECOND.get(f"{pre}.{tag}", {}).get("e", en), "--translator-kind", "model", "--translator-name", "claude-opus-5-6")
-COND = [("s.lv15", 119), ("s.lv50", 119), ("s.lv175", 119), ("s.rnarrow", 149), ("t.rmpw", "t.ttw"), ("t.gat2", "t.gate"), ("t.ple", "t.plw.1"), ("t.xch", "t.xw.1")]
+COND = [("s.lv15", 119), ("s.lv50", 119), ("s.lv175", 119), ("s.rnarrow", 149), ("t.rmpw", "t.ttw"), ("t.gat2", "t.gate"), ("t.ple", "t.plw.1"), ("t.xch", "t.xw.1"), ("t.nat", "t.trk"), ("t.trk1", "t.trk"), ("s.wcsch", "s.wcall"), ("s.famcom.1", "s.wsize.1"), ("s.famcom.2", "s.wsize.1")]
 def main():
     Q = {}
     for name, ref, pre in (("rows_s", SG, "s"), ("rows_t", EU, "t"), ("rows_h", HG, "h")):
         for x in rows(name): write(ref, pre, x); Q[f"{pre}.{x[0]}"] = find(ref, x[2])[0]
     for f, t in COND:
         t2 = t if isinstance(t, int) else eid(t)
-        if eid(f) and t2: r(f"c {f}", "relate-extraction", "--from", eid(f), "--to-extraction", t2, "--relation", "condition_on", "--stated", "named", "--quote", Q[f])
+        if eid(f) and t2: r(f"c {f}", "relate-extraction", "--from", eid(f), "--to-extraction", t2, "--relation", "condition_on", "--stated", "named", "--quote", Q[re.sub(r"\.\d+$", "", f)])
     r.end()
 if __name__ == "__main__": main()

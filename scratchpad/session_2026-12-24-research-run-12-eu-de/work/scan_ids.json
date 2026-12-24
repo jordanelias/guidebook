@@ -54,7 +54,7 @@
 "REF-00139.1": {
 "scan_id": 217,
 "ref_id": "REF-00139",
-"catalogue_version": 136,
+"catalogue_version": 143,
 "file": "session_2026-10-30-ramp-spec-pages-rebuild/846c3044c1745df7-full-text.txt",
 "pages_read": 116,
 "pages_total": 116,
@@ -179,13 +179,13 @@
 2082
 ]
 },
-"REF-01193.1": {
+"REF-01192.1": {
 "scan_id": 218,
-"ref_id": "REF-01193",
-"catalogue_version": 136,
-"file": "session_2026-12-24-research-run-12-eu-de/4c717b94ef9de69b-full-text.txt",
-"pages_read": 5,
-"pages_total": 5,
+"ref_id": "REF-01192",
+"catalogue_version": 143,
+"file": "session_2026-12-24-research-run-12-eu-de/a4b8d4839e003479-full-text.txt",
+"pages_read": 87,
+"pages_total": 87,
 "text_scope": "full",
 "dry_run": false,
 "clause_ids": [
@@ -193,19 +193,7 @@
 2084,
 2085,
 2086,
-2087
-]
-},
-"REF-01192.1": {
-"scan_id": 219,
-"ref_id": "REF-01192",
-"catalogue_version": 136,
-"file": "session_2026-12-24-research-run-12-eu-de/a4b8d4839e003479-full-text.txt",
-"pages_read": 87,
-"pages_total": 87,
-"text_scope": "full",
-"dry_run": false,
-"clause_ids": [
+2087,
 2088,
 2089,
 2090,
@@ -286,7 +274,19 @@
 2165,
 2166,
 2167,
-2168,
+2168
+]
+},
+"REF-01193.1": {
+"scan_id": 219,
+"ref_id": "REF-01193",
+"catalogue_version": 143,
+"file": "session_2026-12-24-research-run-12-eu-de/4c717b94ef9de69b-full-text.txt",
+"pages_read": 5,
+"pages_total": 5,
+"text_scope": "full",
+"dry_run": false,
+"clause_ids": [
 2169,
 2170,
 2171,

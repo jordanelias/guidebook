@@ -1,0 +1,597 @@
+{
+ "checked": 90,
+ "faults": [
+  {
+   "id": 3924,
+   "key": "t.sgr",
+   "field": "measure",
+   "problem": "The German says readable FROM a height of 160 cm (\"von einer Höhe von 160 cm aus lesbar\"). 160 cm is a standing eye height, not that of a seated or short person; the measure \"legibility from seated or low eye level\" turns the clause into a provision it does not contain.",
+   "correct": "Do not file under \"legibility from seated or low eye level\". File as height from which departure information is readable, 160 cm. The wording is odd; compare the English or French text of the same clause before relying on it (it may mean a maximum mounting height)."
+  },
+  {
+   "id": 3924,
+   "key": "t.sgr",
+   "field": "groups",
+   "problem": "Both reasons rest on low reach or low eye level (LPA \"see less high\"; MOB \"lets a wheelchair pass, stand, turn\"); the German text gives 160 cm as the reading height, which does not serve either group.",
+   "correct": "Remove MOB and LPA unless another language version shows that 160 cm is a maximum mounting height; BLIND (legible departure information) is the plausible group."
+  },
+  {
+   "id": 3925,
+   "key": "t.sgf",
+   "field": "measure",
+   "problem": "\"plain letterform: letters without serifs and of even stroke\" is not in the clause, which asks only for a typeface that is easy to read.",
+   "correct": "A measure for \"easily readable typeface\", or keep the term and note that the clause says nothing of serifs or stroke."
+  },
+  {
+   "id": 3926,
+   "key": "t.sgt",
+   "field": "measure",
+   "problem": "The clause asks for \"taktile Zeichen\", defined in 2.3 (p. 13) as raised pictograms, raised characters OR braille. The measure \"braille on signs and controls\" makes it a braille requirement.",
+   "correct": "A measure for tactile signs in general (raised pictograms, raised characters or braille), or note the 2.3 definition in the row."
+  },
+  {
+   "id": 3913,
+   "key": "t.glsp.1",
+   "field": "measure",
+   "problem": "The clause concerns an intercom through a glass partition at a counter, not a \"microphone and loudspeakers that carry a speaker's voice to a whole room\".",
+   "correct": "A measure for speech passing through a glass partition at a counter (intercom or removable partition)."
+  },
+  {
+   "id": 3923,
+   "key": "t.sgw.2",
+   "field": "measure",
+   "problem": "The clause asks for uniform use of signs, symbols and pictograms along a way; \"predictable and legible layout: rooms and streets laid out in an order\" is about the plan of the space.",
+   "correct": "File under wayfinding (as t.sgw.1) or a measure for uniform signs along a route."
+  },
+  {
+   "id": 3915,
+   "key": "t.pric",
+   "field": "measure",
+   "problem": "The clause only says that the price shown to the seller must also be visible to the buyer. The two-senses principle is an inference; the clause does not mention a second sense.",
+   "correct": "A measure for a price display visible to the customer, or keep the term and record that the link to two senses is the reader's inference."
+  },
+  {
+   "id": 3896,
+   "key": "t.nat",
+   "field": "role",
+   "problem": "The clause is a relaxation: tactile floor indicators MAY be dispensed with only if the way is clearly designed or has natural elements to follow. It does not require natural guiding elements.",
+   "correct": "condition"
+  },
+  {
+   "id": 3963,
+   "key": "t.wch",
+   "field": "comparator",
+   "problem": "M.1 and M.2 state the figures as upper limits (\"obere Grenzwerte\", \"Folgende Werte gelten als Grenzwerte\"): a wheelchair's turning circle may be up to 1500 mm.",
+   "correct": "<="
+  },
+  {
+   "id": 3963,
+   "key": "t.wch",
+   "field": "setting",
+   "problem": "Annex M gives limits of the wheelchair, used to design and assess vehicles and their parts (M.1); it reaches platform ramps and lifts only through 5.3.1.2 (2) and 5.3.1.3 (2). The setting names boarding aids alone and does not say that this is a property of the wheelchair, not a floor space required in a station.",
+   "correct": "upper limit for the turning circle of a wheelchair that can be carried by train, the wheelchair for which vehicles, platform ramps and platform lifts are designed; not a space required in a station"
+  },
+  {
+   "id": 3960,
+   "key": "t.pls.2",
+   "field": "comparator",
+   "problem": "\"eine lichte Breite von mindestens 800 mm und eine Länge von 1 200 mm\": \"mindestens\" stands with the width only; the length is a set size, to which 50 mm for the feet is added.",
+   "correct": "="
+  },
+  {
+   "id": 3880,
+   "key": "t.lvl.1",
+   "field": "setting",
+   "problem": "Section 2.3 is a definition of \"niveaugleicher Einstieg\", not a rule that every platform keep to 75 mm; the setting does not say so.",
+   "correct": "definition of level boarding between a station platform and a train door"
+  },
+  {
+   "id": 3881,
+   "key": "t.lvl.2",
+   "field": "setting",
+   "problem": "As t.lvl.1: a definition, not a requirement on every platform.",
+   "correct": "definition of level boarding between a station platform and a train door; between platform and door sill, vertical"
+  },
+  {
+   "id": 3880,
+   "key": "t.lvl.1",
+   "field": "quote",
+   "problem": "Cut at \"und\": the second condition of the definition (no step between door sill and vestibule) is lost.",
+   "correct": "Extend the quote to \"… und — zwischen Türschwelle und Fahrzeugvorraum ist keine Stufe vorhanden.\" and add to the English: \"— there is no step between the door sill and the vestibule of the vehicle.\""
+  },
+  {
+   "id": 3881,
+   "key": "t.lvl.2",
+   "field": "quote",
+   "problem": "Same cut as t.lvl.1.",
+   "correct": "Same correction as t.lvl.1"
+  },
+  {
+   "id": 3883,
+   "key": "t.ttw",
+   "field": "setting",
+   "problem": "The four exceptions of the clause are left out.",
+   "correct": "barrier-free ways, footbridges and underpasses of a railway station; ramps beside stairs, doors, platforms and level crossings excepted"
+  },
+  {
+   "id": 3889,
+   "key": "t.stc",
+   "field": "setting",
+   "problem": "The band is required at least on the first and the last step, not on every step; neither words nor setting say so.",
+   "correct": "at least the first and the last step of stairs of a railway station, a single step included"
+  },
+  {
+   "id": 3899,
+   "key": "t.drw",
+   "field": "setting",
+   "problem": "4.2.1.3 (1) excepts doors to toilets not meant for people with disabilities or reduced mobility.",
+   "correct": "doors and entrances on barrier-free ways of a railway station; doors to toilets not meant for people with disabilities or reduced mobility excepted"
+  },
+  {
+   "id": 3900,
+   "key": "t.drh",
+   "field": "setting",
+   "problem": "Same exception (4.2.1.3 (1)) left out.",
+   "correct": "door controls on barrier-free ways of a railway station; doors to toilets not meant for people with disabilities or reduced mobility excepted"
+  },
+  {
+   "id": 3903,
+   "key": "t.glas",
+   "field": "setting",
+   "problem": "The exception in the last sentence of the clause (no marking needed where other objects, such as handrails or continuous benches, protect passengers from impact) is in neither quote nor setting.",
+   "correct": "glass doors and transparent walls on or along ways of a railway station; not where other objects such as handrails or continuous benches protect from impact"
+  },
+  {
+   "id": 3905,
+   "key": "t.nap",
+   "field": "setting",
+   "problem": "Only at least one changing table must be accessible.",
+   "correct": "railway station with baby change tables; at least one table"
+  },
+  {
+   "id": 3911,
+   "key": "t.tick.1",
+   "field": "setting",
+   "problem": "Only at least one counter must be accessible.",
+   "correct": "staffed ticket, information and help counters of a railway station; at least one counter"
+  },
+  {
+   "id": 3912,
+   "key": "t.tick.2",
+   "field": "setting",
+   "problem": "Only at least one counter must have the loop.",
+   "correct": "staffed ticket, information and help counters of a railway station; at least one counter"
+  },
+  {
+   "id": 3916,
+   "key": "t.mach",
+   "field": "setting",
+   "problem": "Only the controls of at least one machine must be reachable (for each ticket seller that provides machines).",
+   "correct": "ticket machines of a railway station; at least one machine of each ticket seller"
+  },
+  {
+   "id": 3917,
+   "key": "t.gate",
+   "field": "setting",
+   "problem": "Only at least one ticket control device must have this passage.",
+   "correct": "way through ticket gates of a railway station; at least one gate"
+  },
+  {
+   "id": 3943,
+   "key": "t.plz.1",
+   "field": "setting",
+   "problem": "One of two permitted alternatives; the row reads as a requirement in every case.",
+   "correct": "end of a platform of a railway station that is not closed off by a barrier"
+  },
+  {
+   "id": 3944,
+   "key": "t.plz.2",
+   "field": "setting",
+   "problem": "One of two permitted alternatives; the row reads as a requirement in every case.",
+   "correct": "end of a platform of a railway station that is not marked by a visual marking and tactile floor indicators"
+  },
+  {
+   "id": 3952,
+   "key": "t.free",
+   "field": "setting",
+   "problem": "4.4.3 e) is an item that the agreements between station or infrastructure manager and railway undertaking must lay down, not a direct building rule.",
+   "correct": "platform of a railway station, between the edge of a boarding aid and the place where wheelchairs board or alight; to be laid down in the agreement between station operator and railway undertaking"
+  },
+  {
+   "id": 3961,
+   "key": "t.plb",
+   "field": "setting",
+   "problem": "The plate bridges the gap between the platform (Bahnsteig) and the floor of the vehicle, not between a platform lift and the train.",
+   "correct": "bridging plate of a platform lift, over the gap between the station platform and the floor of the train"
+  },
+  {
+   "id": 3964,
+   "key": "h.two",
+   "field": "setting",
+   "problem": "\"washing machines, cookers\" are not named in the paper; the examples it names are smartphones, television, coffee machine and PC keyboard.",
+   "correct": "household appliances"
+  },
+  {
+   "id": 3927,
+   "key": "t.sgw2",
+   "field": "quote",
+   "problem": "A list item without its lead-in: the requirement (these symbols must carry the wheelchair symbol of Annex N) is missing, as are the other two items (directions for wheelchair-accessible ways; boarding points for wheelchair users on train formation displays).",
+   "correct": "Quote from \"Die folgenden spezifischen grafischen Symbole und Piktogramme sind mit dem Rollstuhlsymbol gemäß Anlage N zu versehen: …\". English of the lead-in: \"The following specific graphic symbols and pictograms are to be provided with the wheelchair symbol under Appendix N:\""
+  },
+  {
+   "id": 3927,
+   "key": "t.sgw2",
+   "field": "words",
+   "problem": "The words name only what is marked, not what the clause requires.",
+   "correct": "mit dem Rollstuhlsymbol gemäß Anlage N zu versehen"
+  },
+  {
+   "id": 3908,
+   "key": "t.cane",
+   "field": "words",
+   "problem": "The words give only the second of two alternatives as if it were always required.",
+   "correct": "so zu positionieren, dass sie blinde oder sehbehinderte Personen nicht beeinträchtigen, oder sie müssen mit einem langen Stock ertastet werden können"
+  },
+  {
+   "id": 3913,
+   "key": "t.glsp.1",
+   "field": "words",
+   "problem": "The words give only the second of two alternatives.",
+   "correct": "entweder die Trennwand entfernt werden können oder es muss eine Sprechanlage installiert sein"
+  },
+  {
+   "id": 3951,
+   "key": "t.xsafe",
+   "field": "words",
+   "problem": "The clause first asks that the crossing be guarded; equipment is needed only otherwise, and/or safe operation serves. The words give equipment alone.",
+   "correct": "bewacht sein; andernfalls müssen unter Beachtung der nationalen Vorschriften Ausrüstungen vorhanden sein, die blinden oder sehbehinderten Menschen das sichere Überqueren ermöglichen, und/oder die niveaugleichen Überquerungen müssen so betrieben werden, dass sie von sehbehinderten Menschen sicher überquert werden können"
+  },
+  {
+   "id": 3911,
+   "key": "t.tick.1",
+   "field": "groups",
+   "problem": "DEAF is drawn from \"Hörhilfen\", which belongs to the loop, not to the counter accessible to wheelchair users and people of short stature.",
+   "correct": "Remove DEAF"
+  },
+  {
+   "id": 3912,
+   "key": "t.tick.2",
+   "field": "groups",
+   "problem": "MOB and LPA are drawn from the other half of the sentence; the loop serves hearing-aid users only.",
+   "correct": "Remove MOB and LPA"
+  },
+  {
+   "id": 3886,
+   "key": "t.sill.2",
+   "field": "groups",
+   "problem": "MOB reason (\"lets a wheelchair pass, stand, turn or come close\") is untrue of a colour contrast.",
+   "correct": "Remove MOB"
+  },
+  {
+   "id": 3958,
+   "key": "t.prl.2",
+   "field": "groups",
+   "problem": "MOB reason (\"lets a wheelchair pass, stand, turn or come close\") is untrue of a contrasting warning strip.",
+   "correct": "Remove MOB"
+  },
+  {
+   "id": 3957,
+   "key": "t.prl.1",
+   "field": "groups",
+   "problem": "BLIND reason (a contrast, a surface, a sound …) is untrue of the 20 mm height; it belongs to t.prl.2.",
+   "correct": "Remove BLIND"
+  },
+  {
+   "id": 3893,
+   "key": "t.hnd",
+   "field": "groups",
+   "problem": "Handrails at two heights: the lower rail serves people of short stature, who are missing.",
+   "correct": "Add LPA (context): the second, lower handrail can be reached by people of short stature"
+  },
+  {
+   "id": 3905,
+   "key": "t.nap",
+   "field": "english",
+   "problem": "\"nappy\" is British; Canadian English is \"change table\". \"at least one table\" does not say which table.",
+   "correct": "If baby change tables are provided in a station, at least one change table must be accessible to both female and male wheelchair users."
+  },
+  {
+   "id": 3966,
+   "key": "h.shared",
+   "field": "english",
+   "problem": "\"blocks of flats\" and \"holiday flats\" are British; \"to be used in common\" is a calque.",
+   "correct": "The problem also arises where equipment in multi-unit residential buildings is to be shared and where landlords choose appliances for private households or vacation apartments."
+  },
+  {
+   "id": 3968,
+   "key": "h.menu",
+   "field": "english",
+   "problem": "\"hard to survey\" is a calque of \"unübersichtlich\" and is not understood in plain English.",
+   "correct": "The menu navigation is often complex and confusing. Instructions for use are not accessible to everyone and are often hard to understand."
+  }
+ ],
+ "missing": [
+  {
+   "clause": "4.2.1.1 (1)",
+   "page": 19,
+   "quote": "sind genügend geeignete Stellplätze für Menschen mit Behinderungen und Menschen mit eingeschränkter Mobilität zu reservieren",
+   "what": "enough suitable parking spaces to be reserved (t.park holds only their position)"
+  },
+  {
+   "clause": "4.2.1.2 (1)",
+   "page": 19,
+   "quote": "Folgende öffentliche Bereiche der Infrastruktur müssen, soweit vorhanden, über hindernisfreie Wege miteinander verbunden sein",
+   "what": "ten kinds of public area that must be linked by barrier-free ways"
+  },
+  {
+   "clause": "4.2.1.2.2 (6)",
+   "page": 20,
+   "quote": "Fahrtreppen und Fahrsteige sind gemäß der in Anlage A Index 2 genannten Spezifikation zu gestalten.",
+   "what": "escalators and moving walks to EN 115-1"
+  },
+  {
+   "clause": "4.2.1.2.3 (1)",
+   "page": 20,
+   "quote": "Hindernisfreie Wege sind eindeutig durch visuelle Informationen gemäß Abschnitt 4.2.1.10 zu kennzeichnen.",
+   "what": "visual marking of barrier-free ways"
+  },
+  {
+   "clause": "4.2.1.2.3 (2a)",
+   "page": 20,
+   "quote": "Ist eine bestimmte Art eines öffentlichen Bereichs mehrmals vorhanden, so ist der Weg zu mindestens einem davon durch taktile und kontrastierende Bodenindikatoren zu kennzeichnen.",
+   "what": "limits the tactile guidance of t.trk to at least one of several areas of the same kind"
+  },
+  {
+   "clause": "4.2.1.2.3 (3)",
+   "page": 20,
+   "quote": "Zusätzlich oder als Alternative sind auch technische Lösungen zulässig, bei denen ferngesteuerte akustische Einrichtungen oder Telekommunikationsanwendungen eingesetzt werden.",
+   "what": "remote-controlled audible devices or telecommunication applications for guidance"
+  },
+  {
+   "clause": "4.2.1.5 (1)",
+   "page": 21,
+   "quote": "Eine Kennzeichnung ist nicht erforderlich, wenn die Reisenden durch andere Objekte vor einem Aufprall geschützt sind",
+   "what": "exception to marking glass"
+  },
+  {
+   "clause": "4.2.1.8 (5)",
+   "page": 22,
+   "quote": "die Durchfahrt eines besetzten Rollstuhls mit bis zu 1 250 mm Länge ermöglichen",
+   "what": "figure 1250 mm: length of occupied wheelchair that must pass the gate; in the quote of t.gate but without a row"
+  },
+  {
+   "clause": "4.2.1.9 (2)",
+   "page": 22,
+   "quote": "Die Beleuchtung entlang hindernisfreien Wegen muss der visuellen Erfordernis der Reisenden angepasst sein.",
+   "what": "lighting along barrier-free ways, with care for changes in level, ticket offices and machines, information desks and displays"
+  },
+  {
+   "clause": "4.2.1.9 (3)",
+   "page": 22,
+   "quote": "Die Beleuchtung der Bahnsteige muss den in Anlage A Index 3 und Index 4 genannten Spezifikationen entsprechen.",
+   "what": "platform lighting to EN 12464-2 and EN 12464-1"
+  },
+  {
+   "clause": "4.2.1.9 (4)",
+   "page": 22,
+   "quote": "Die Notbeleuchtung muss hinreichende Sichtverhältnisse schaffen",
+   "what": "emergency lighting for evacuation"
+  },
+  {
+   "clause": "4.2.1.10 (1)",
+   "page": 22,
+   "quote": "Folgende Informationen müssen vorhanden sein",
+   "what": "kinds of visual information a station must have"
+  },
+  {
+   "clause": "4.2.1.10 (6)",
+   "page": 23,
+   "quote": "Alle Sicherheits-, Warn-, Gebots- und Verbotszeichen müssen Piktogramme enthalten.",
+   "what": "pictograms on all safety, warning, mandatory and prohibition signs"
+  },
+  {
+   "clause": "4.2.1.10 (8)",
+   "page": 23,
+   "quote": "Für Uhrzeitangaben in Ziffern muss das 24-Stunden-System verwendet werden.",
+   "what": "24-hour clock"
+  },
+  {
+   "clause": "4.2.1.10 (9)",
+   "page": 23,
+   "quote": "Richtungsinformationen für rollstuhlgerechte Wege;",
+   "what": "wheelchair symbol on directions for accessible ways, and on boarding points shown on train formation displays"
+  },
+  {
+   "clause": "4.2.1.10 (11)",
+   "page": 23,
+   "quote": "Sind in rollstuhlgerechten Toiletten klappbare Haltestangen vorhanden, so ist ein grafisches Symbol anzubringen, das die Haltestange sowohl in ein- wie auch in ausgeklappter Position zeigt.",
+   "what": "symbol showing folding grab rails in both positions"
+  },
+  {
+   "clause": "4.2.1.10 (13)",
+   "page": 23,
+   "quote": "Anzeigen müssen so bemessen sein, dass einzelne Bahnhofsnamen (die abgekürzt werden dürfen) oder kurze Mitteilungen in einzelnen Wörtern angezeigt werden können.",
+   "what": "size of displays: a whole station name or short message"
+  },
+  {
+   "clause": "4.2.1.12 (4), Anmerkung 1",
+   "page": 24,
+   "quote": "Beträgt der Abstand zwischen zwei kleinen Hindernissen weniger als 2,4 m (parallel zur Bahnsteigkante gemessen), so gelten beide Hindernisse als ein großes Hindernis.",
+   "what": "figure 2.4 m: least spacing of small obstacles, which decides between the 80 cm and 120 cm of t.plo.1 and t.plo.2"
+  },
+  {
+   "clause": "4.2.1.12 (8)",
+   "page": 24,
+   "quote": "ein Leitstreifen zur Anzeige der Gehrichtung auf der sicheren Seite des Bahnsteigs",
+   "what": "two permitted kinds of tactile indicators: attention field at the danger zone, guide strip on the safe side"
+  },
+  {
+   "clause": "4.2.1.15 (2)",
+   "page": 25,
+   "quote": "eine moderate Neigung haben; starke Neigungen sind nur für Rampen über kurze Entfernungen zulässig;",
+   "what": "slope of a crossing over the tracks"
+  },
+  {
+   "clause": "4.4.1",
+   "page": 42,
+   "quote": "dass für alle Bahnhöfe Informationen zum Grad ihrer Zugänglichkeit verfügbar sind",
+   "what": "information on how accessible each station is"
+  },
+  {
+   "clause": "4.4.1",
+   "page": 43,
+   "quote": "Für sehbehinderte Reisende muss in diesen Fällen jederzeit eine alternative Möglichkeit zum Fahrkartenkauf bestehen",
+   "what": "another way to buy a ticket for visually impaired passengers at unstaffed stations with machines only"
+  },
+  {
+   "clause": "4.4.1",
+   "page": 43,
+   "quote": "Diese besonderen Durchgänge müssen für Rollstuhlfahrer geeignet sein; die Kontrolle kann durch Personal oder automatisch erfolgen.",
+   "what": "the way round a turnstile must suit wheelchair users (goes beyond t.turn)"
+  },
+  {
+   "clause": "4.4.1",
+   "page": 43,
+   "quote": "Die Beleuchtung darf auf Bahnsteigen in den Zeiten, in denen kein Zug erwartet wird, ausgeschaltet werden.",
+   "what": "platform lighting may be off when no train is expected"
+  },
+  {
+   "clause": "4.4.1",
+   "page": 43,
+   "quote": "Informationen zur Wegeleitung dürfen nicht mit Werbung kombiniert werden.",
+   "what": "no advertising combined with wayfinding information"
+  },
+  {
+   "clause": "4.4.1",
+   "page": 43,
+   "quote": "die Kohärenz zwischen wesentlichen visuellen und gesprochenen Informationen gewährleisten",
+   "what": "visual and spoken information must agree"
+  },
+  {
+   "clause": "4.4.1",
+   "page": 43,
+   "quote": "die ein alternatives Informationssystem vorsehen, über das sich Reisende die gleichen Informationen auf dem Bahnhof ansagen lassen können",
+   "what": "spoken information on demand where there is no loudspeaker system"
+  },
+  {
+   "clause": "4.4.1",
+   "page": 44,
+   "quote": "Außerdem müssen diese Regelungen gewährleisten, dass das Personal bei Bedarf diese Hilfe leistet.",
+   "what": "staff help with boarding and alighting"
+  },
+  {
+   "clause": "4.4.1",
+   "page": 44,
+   "quote": "dass das Personal an beaufsichtigten schienengleichen Bahnübergängen Menschen mit Behinderungen und Menschen mit eingeschränkter Mobilität angemessene Hilfe leistet",
+   "what": "staff help at supervised crossings over the tracks"
+  },
+  {
+   "clause": "4.4.3 f)",
+   "page": 48,
+   "quote": "die Bedingungen für die Durchführung alternativer Beförderungsdienste",
+   "what": "alternative transport where there is no barrier-free way to the platform or no help with a boarding aid"
+  },
+  {
+   "clause": "5.3.1.2 (4)",
+   "page": 49,
+   "quote": "Rampen, die über einen Antrieb verfügen, müssen bei einem Stromausfall manuell betrieben werden können.",
+   "what": "powered ramp workable by hand in a power failure"
+  },
+  {
+   "clause": "5.3.1.2 (8)",
+   "page": 50,
+   "quote": "Rampen müssen mit einer Arretierung ausgestattet sein",
+   "what": "ramp locked against shifting"
+  },
+  {
+   "clause": "5.3.1.2 (9)",
+   "page": 50,
+   "quote": "Rampen müssen über in sich selbst in Kontrast stehende Markierungen verfügen.",
+   "what": "contrasting markings on the ramp (the lifts have the same in 5.3.1.3 (16), p. 51)"
+  },
+  {
+   "clause": "5.3.1.3 (4)",
+   "page": 50,
+   "quote": "Die Oberfläche des Hublifts muss rutschfest sein.",
+   "what": "slip-resistant surface of the lift"
+  },
+  {
+   "clause": "5.3.1.3 (5)",
+   "page": 50,
+   "quote": "ab einer Höhe von 100 mm über dem Hubliftboden eine zuzügliche Länge von 50 mm für die Füße vorzusehen",
+   "what": "figures 50 mm extra length for the feet from 100 mm above the lift floor, on top of the 1200 mm of t.pls.2"
+  },
+  {
+   "clause": "5.3.1.3 (7)",
+   "page": 50,
+   "quote": "nur durch kontinuierlichen manuellen Druck durch den Bediener zu betätigen sein",
+   "what": "hold-to-run controls of the lift"
+  },
+  {
+   "clause": "5.3.1.3 (8)",
+   "page": 50,
+   "quote": "dass er auch bei einem Stromausfall in Betrieb genommen, in besetztem Zustand abgesenkt und in leerem Zustand hochgefahren und verstaut werden kann",
+   "what": "lift workable in a power failure"
+  },
+  {
+   "clause": "5.3.1.3 (11), (12), (14)",
+   "page": 50,
+   "quote": "Der Hublift muss mit Barrieren ausgestattet sein, damit die Räder eines Rollstuhls während des Betriebs nicht von der Plattform rollen können.",
+   "what": "barriers at the sides, vehicle edge and loading edge ((14) is on p. 51); t.plr holds only the 25 mm of (13)"
+  },
+  {
+   "clause": "5.3.1.3 (15)",
+   "page": 51,
+   "quote": "Der Hublift muss so ausgelegt sein, dass der Rollstuhl sowohl in Fahrzeugrichtung als auch in Bahnsteigrichtung stehen kann.",
+   "what": "wheelchair may face either way on the lift"
+  },
+  {
+   "clause": "position paper",
+   "page": 5,
+   "quote": "Anwendung von „Design for All“",
+   "what": "demand on politicians and manufacturers: Design for All, defined in footnote 1 as usable by everyone without adaptation (term \"universal design\" exists)"
+  },
+  {
+   "clause": "position paper",
+   "page": 5,
+   "quote": "Wahlfreiheit beim Kauf und verständliche Bedienungsanleitungen",
+   "what": "demand: freedom of choice when buying and understandable instructions"
+  },
+  {
+   "clause": "position paper",
+   "page": 5,
+   "quote": "Einbeziehung der Barrierefreiheit als Zielsetzung in den Entwicklungs- und Designprozess und als Kriterium in Warentests",
+   "what": "demand: accessibility as an aim of design and a criterion in product tests"
+  },
+  {
+   "clause": "position paper",
+   "page": 4,
+   "quote": "Fernseher und Kaffeemaschine mit Sprachausgabe",
+   "what": "examples of appliances that speak menu items and warnings"
+  },
+  {
+   "clause": "position paper",
+   "page": 4,
+   "quote": "Text kann mit mechanischen Tasten viel schneller und fehlerfreier eingegeben werden als auf einer Bildschirm-Tastatur.",
+   "what": "assertion that mechanical keys are faster and less error-prone than a screen keyboard"
+  },
+  {
+   "clause": "position paper",
+   "page": 3,
+   "quote": "Nachträgliche Anpassungen sind häufig nicht möglich oder erschließen nur einen sehr eingeschränkten Funktionsbereich.",
+   "what": "later adaptation often impossible or partial; its time and cost fall on the buyer"
+  },
+  {
+   "clause": "position paper",
+   "page": 3,
+   "quote": "Kaufoptionen reduzieren sich auf ein Minimum.",
+   "what": "hardly any choice of usable appliances; those there are often outdated, less energy-saving"
+  },
+  {
+   "clause": "position paper",
+   "page": 2,
+   "quote": "In der EU leben rund 80 Millionen Menschen mit unterschiedlichen Arten von Behinderungen. Das sind mehr als 15 % der gesamten europäischen Bevölkerung.",
+   "what": "population figures: 80 million, more than 15 %; also 20 % older than 65"
+  }
+ ]
+}

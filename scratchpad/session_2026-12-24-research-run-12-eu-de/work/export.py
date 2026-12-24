@@ -10,7 +10,8 @@ def out(ref, sess=None):
         tr = c.execute("select translated_text from translations where source_table='source_value_extractions' and source_row_key=? and superseded_by_translation_id is null", (str(x["extraction_id"]),)).fetchone()
         R_.append({k: v for k, v in dict(id=x["extraction_id"], key=key.get(x["extraction_id"]), measure_or_provision=x["subj"], value=x["claimed_value"], unit=x["claimed_unit"], comparator=x["comparator"], role=x["figure_role"], setting=x["setting"], where=x["source_section"], quote=x["claim_text"], english=tr and tr[0], groups=ln).items() if v is not None})
     return R_
-sg = out("REF-00139"); pg = lambda x: int((re.search(r"PDF p\. (\d+)", x["where"]) or [0, 0])[1])
-sg.sort(key=lambda x: (pg(x), x["id"]))
-cut = [0, 32, 59, 80, 200]; parts = [[x for x in sg if a <= pg(x) < b] for a, b in zip(cut, cut[1:])] + [out("REF-01192") + out("REF-01193")]
-for n, p in enumerate(parts, 1): json.dump(p, open(f"{W}/review_part_{n}.json", "w"), ensure_ascii=False, indent=0); print(n, len(p))
+if __name__ == "__main__":
+    sg = out("REF-00139"); pg = lambda x: int((re.search(r"PDF p\. (\d+)", x["where"]) or [0, 0])[1])
+    sg.sort(key=lambda x: (pg(x), x["id"]))
+    cut = [0, 32, 59, 80, 200]; parts = [[x for x in sg if a <= pg(x) < b] for a, b in zip(cut, cut[1:])] + [out("REF-01192") + out("REF-01193")]
+    for n, p in enumerate(parts, 1): json.dump(p, open(f"{W}/review_part_{n}.json", "w"), ensure_ascii=False, indent=0); print(n, len(p))

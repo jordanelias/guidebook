@@ -1,0 +1,483 @@
+{
+ "checked": 84,
+ "faults": [
+  {
+   "id": 3664,
+   "key": "s.slhelp",
+   "field": "words",
+   "problem": "The clause lets the sign give either information or a means of contact; the value keeps only the second and so makes it the sole way to comply.",
+   "correct": "provide information or a means to contact the building management, Town Council or the relevant authority"
+  },
+  {
+   "id": 3665,
+   "key": "s.slpark",
+   "field": "measure",
+   "problem": "The named provision is defined as a pavement beside a street. The Note is about the clear width of a stairway and its landings and the use of its handrails.",
+   "correct": "Use a provision about the stair being kept clear (stair width, or an obstacle on a stair); not 'footway free of obstacles'."
+  },
+  {
+   "id": 3665,
+   "key": "s.slpark",
+   "field": "words",
+   "problem": "The third thing the Note forbids is missing: interference with the use of handrails.",
+   "correct": "must not obstruct the required clear width of a stairway, pose a hazard for persons with visual impairment using the stairway or adjoining landings, or interfere with the use of handrails"
+  },
+  {
+   "id": 3666,
+   "key": "s.wcall",
+   "field": "words",
+   "problem": "The value drops how many: one at every toilet cluster, not one per building.",
+   "correct": "at least one accessible individual washroom must be provided at every toilet cluster"
+  },
+  {
+   "id": 3666,
+   "key": "s.wcall",
+   "field": "setting",
+   "problem": "The setting names every building with toilets. The Notes on p. 61 except factories, workshops, warehouses and industrial buildings (one at every level with toilets instead) and leave out homes, guest rooms, hospital wards, nursing and welfare homes and workers' living quarters; 5.1.2 and 5.1.4 also give relaxations.",
+   "correct": "each group of toilets in a building; factories, workshops and warehouses need one on every floor with toilets; not bathrooms in homes, guest rooms, hospital wards, nursing homes and workers' living quarters"
+  },
+  {
+   "id": 3667,
+   "key": "s.wcsch",
+   "field": "role",
+   "problem": "50 m is one of three conditions under which a school need not have an accessible washroom at every toilet cluster (5.1.4: 'need not be in accordance with clause 5.1.1 if the following conditions are met').",
+   "correct": "condition"
+  },
+  {
+   "id": 3667,
+   "key": "s.wcsch",
+   "field": "setting",
+   "problem": "The setting does not say that the distance belongs to a relaxation, nor name the hostels the clause covers.",
+   "correct": "school, with its hostels and halls of residence, that does not have a toilet room for disabled people at every group of toilets; the room must also serve every function area on that floor and be signposted from each"
+  },
+  {
+   "id": 3668,
+   "key": "s.wcamb",
+   "field": "words",
+   "problem": "The value drops the ratio: one for every four cubicles or part of four.",
+   "correct": "at least one water closet cubicle for persons with ambulant mobility impairment ... for every four numbers of water closet cubicles or part thereof"
+  },
+  {
+   "id": 3669,
+   "key": "s.wcacr",
+   "field": "setting",
+   "problem": "The list of buildings is incomplete (amusement centres, community clubs and country clubs are left out) and the size limit for shopping centres is lost.",
+   "correct": "shopping centres and multi-purpose complexes of 20,000 m2 or more, sports buildings and public pools, theme parks, amusement centres, community and country clubs, major transport terminals, hospitals, polyclinics, health-care centres and specialist clinics; it may take the place of the toilet room for disabled people"
+  },
+  {
+   "id": 3669,
+   "key": "s.wcacr",
+   "field": "measure",
+   "problem": "The provision's definition includes a hoist and space for two assistants. The code's changing room (5.3) requires neither; a hoist is only recommended in the Advisory to 5.3.2.",
+   "correct": "Use 'changing bench for adults' (the provision of row 3682), or say in the setting that a hoist is only recommended and space for two assistants is not asked for."
+  },
+  {
+   "id": 3680,
+   "key": "s.cbed.1",
+   "field": "groups",
+   "problem": "The reason is about moving over to the toilet or holding on beside it. The clause is about a bed on which an adult is changed.",
+   "correct": "MOB (context): Concerns people who move over, or are lifted, from a wheelchair to a bed. Consider ID as well: adults with severe intellectual and multiple disabilities are main users of changing beds for adults."
+  },
+  {
+   "id": 3681,
+   "key": "s.cbed.2",
+   "field": "groups",
+   "problem": "The reason is about moving over to the toilet or holding on beside it. The clause is about a bed on which an adult is changed.",
+   "correct": "MOB (context): Concerns people who move over, or are lifted, from a wheelchair to a bed. Consider ID as well: adults with severe intellectual and multiple disabilities are main users of changing beds for adults."
+  },
+  {
+   "id": 3682,
+   "key": "s.cbed.3",
+   "field": "groups",
+   "problem": "The reason is about moving over to the toilet or holding on beside it. The clause is about a bed on which an adult is changed.",
+   "correct": "MOB (context): Concerns people who move over, or are lifted, from a wheelchair to a bed. Consider ID as well: adults with severe intellectual and multiple disabilities are main users of changing beds for adults."
+  },
+  {
+   "id": 3683,
+   "key": "s.choist",
+   "field": "groups",
+   "problem": "The reason is about moving over to the toilet or holding on beside it. The clause is about a bed on which an adult is changed and a hoist with which a caregiver lifts the person.",
+   "correct": "MOB (context): Concerns people who move over, or are lifted, from a wheelchair to a bed. Consider ID as well: adults with severe intellectual and multiple disabilities are main users of changing beds for adults."
+  },
+  {
+   "id": 3675,
+   "key": "s.whook.3",
+   "field": "groups",
+   "problem": "The reason (people who reach, press or open) does not fit a limit on how far a hook stands out from the wall; that limit keeps people from striking the hook. The group most concerned is missing.",
+   "correct": "BLIND (context): Concerns people who are blind or see little and do not notice an object that stands out from a wall. Keep MOB only with a reason about not striking the hook when moving close to the wall."
+  },
+  {
+   "id": 3686,
+   "key": "s.arail.2",
+   "field": "setting",
+   "problem": "The setting is copied from the distance row: 'from the middle line of the toilet' has no meaning for 'on both sides of the cubicle'.",
+   "correct": "toilet cubicle for people who walk with difficulty"
+  },
+  {
+   "id": 3687,
+   "key": "s.arail2.1",
+   "field": "setting",
+   "problem": "5.4.1(b) reads '(iii) ... L-shaped configuration ...; or (iv) be provided with a flip-up grab bar'. The setting does not say that a folding rail is allowed instead (Figure 47(c) shows it on one side).",
+   "correct": "L-shaped rail in a toilet cubicle for people who walk with difficulty; upright part; a folding rail may be used instead"
+  },
+  {
+   "id": 3688,
+   "key": "s.arail2.2",
+   "field": "setting",
+   "problem": "5.4.1(b) reads '(iii) ... L-shaped configuration ...; or (iv) be provided with a flip-up grab bar'. The setting does not say that a folding rail is allowed instead (Figure 47(c) shows it on one side).",
+   "correct": "L-shaped rail in a toilet cubicle for people who walk with difficulty; level part; a folding rail may be used instead"
+  },
+  {
+   "id": 3689,
+   "key": "s.arail2.3",
+   "field": "setting",
+   "problem": "5.4.1(b) reads '(iii) ... L-shaped configuration ...; or (iv) be provided with a flip-up grab bar'. The setting does not say that a folding rail is allowed instead (Figure 47(c) shows it on one side).",
+   "correct": "L-shaped rail in a toilet cubicle for people who walk with difficulty; a folding rail may be used instead"
+  },
+  {
+   "id": 3690,
+   "key": "s.arail2.4",
+   "field": "setting",
+   "problem": "5.4.1(b) reads '(iii) ... L-shaped configuration ...; or (iv) be provided with a flip-up grab bar'. The setting does not say that a folding rail is allowed instead (Figure 47(c) shows it on one side).",
+   "correct": "L-shaped rail in a toilet cubicle for people who walk with difficulty; a folding rail may be used instead"
+  },
+  {
+   "id": 3692,
+   "key": "s.aspace",
+   "field": "setting",
+   "problem": "This space is asked for only where the door opens outwards; an inward door has its own rule (5.4.3(a)(iii)), and a sliding or folding door has none here.",
+   "correct": "toilet cubicle for people who walk with difficulty, with a door that opens outwards; between the toilet and the closed door"
+  },
+  {
+   "id": 3701,
+   "key": "s.ubar.3",
+   "field": "measure",
+   "problem": "The measure is defined as the distance between a rail and the wall it is fixed to. The 150 mm is the space to the side, from an inside corner or a privacy shield.",
+   "correct": "Use a measure for the distance of a rail from an inside corner or an obstruction beside it; not 'space between the wall and the grab bar'."
+  },
+  {
+   "id": 3702,
+   "key": "s.ubar.4",
+   "field": "setting",
+   "problem": "The text gives 120 mm as a set size, but Figure 49 (PDF p. 72) marks the same distance '120 min'. The source disagrees with itself and the row does not say so.",
+   "correct": "upright rails on both sides of a urinal for people who walk with difficulty; from the wall behind; the drawing (Figure 49) says at least 120 mm. Keep '=' for the clause text."
+  },
+  {
+   "id": 3703,
+   "key": "s.ubar.5",
+   "field": "measure",
+   "problem": "The measure is defined as the distance between two folding rails on either side of a toilet. These are two fixed upright rails beside a urinal.",
+   "correct": "Use a measure whose definition covers the distance between the two rails beside a urinal, or widen this definition."
+  },
+  {
+   "id": 3704,
+   "key": "s.uflush",
+   "field": "groups",
+   "problem": "The reason speaks of reaching from a wheelchair; the clause is about urinals for people who walk with difficulty.",
+   "correct": "MOB (context): Typically concerns people who walk with difficulty or with an aid and hold on with one hand while they work the flush"
+  },
+  {
+   "id": 3712,
+   "key": "s.sfloor.3",
+   "field": "groups",
+   "problem": "The reason is taken from the transfer space in (a). A floor that is not slippery is about not falling.",
+   "correct": "MOB (context): Concerns people who walk with difficulty, stand unsteadily or move over from a wheelchair, and may slip on a wet floor"
+  },
+  {
+   "id": 3719,
+   "key": "s.bfloor.1",
+   "field": "setting",
+   "problem": "The next sentence of 5.7.2.1 allows a washbasin to take up part of this space; Figure 53 shows it along the 900 mm side. The setting does not say so.",
+   "correct": "in front of a bath for wheelchair users; width; a washbasin may take up to 300 mm of it if knees and feet fit under it"
+  },
+  {
+   "id": 3719,
+   "key": "s.bfloor.1",
+   "field": "quote",
+   "problem": "The quote stops before the exception that limits the figure.",
+   "correct": "There must be a clear floor space of at least 900 mm by 1500 mm in front of the bathtub. The wash basin may encroach up to a maximum of 300 mm into this space, provided there is a clear knee and toe space under the wash basin."
+  },
+  {
+   "id": 3720,
+   "key": "s.bfloor.2",
+   "field": "quote",
+   "problem": "Same cut as 3719: the exception for the washbasin is left out.",
+   "correct": "There must be a clear floor space of at least 900 mm by 1500 mm in front of the bathtub. The wash basin may encroach up to a maximum of 300 mm into this space, provided there is a clear knee and toe space under the wash basin."
+  },
+  {
+   "id": 3725,
+   "key": "s.bslip",
+   "field": "groups",
+   "problem": "The reason is about people who walk and need an even step; the clause stands under 'Bathtub for Wheelchair Users'.",
+   "correct": "MOB (context): Concerns people who move over from a wheelchair to a bath, bed or seat"
+  },
+  {
+   "id": 3727,
+   "key": "s.tdout",
+   "field": "words",
+   "problem": "The clause gives a choice: outward swing, or a sliding or folding door. The value makes outward swing the only way.",
+   "correct": "swing outwards ..., or be designed as a sliding/folding door"
+  },
+  {
+   "id": 3730,
+   "key": "s.tdlock.2",
+   "field": "words",
+   "problem": "The value keeps one of the lock's requirements and drops the ones about grip.",
+   "correct": "operable with one hand ... and which does not require: (i) fine finger control; (ii) tight grasping; and (iii) pinching or twisting of the wrist"
+  },
+  {
+   "id": 3729,
+   "key": "s.tdlock.1",
+   "field": "quote",
+   "problem": "The quote ends at 'which does not require:'; the list that completes the sentence is cut off. Harmless for the 22 N figure, but the sentence is left open.",
+   "correct": "Add the rest of the sentence: '(i) fine finger control; (ii) tight grasping; and (iii) pinching or twisting of the wrist.'"
+  },
+  {
+   "id": 3730,
+   "key": "s.tdlock.2",
+   "field": "quote",
+   "problem": "The quote ends at 'which does not require:'; the list that completes the sentence is cut off.",
+   "correct": "Add the rest of the sentence: '(i) fine finger control; (ii) tight grasping; and (iii) pinching or twisting of the wrist.'"
+  },
+  {
+   "id": 3730,
+   "key": "s.tdlock.2",
+   "field": "where",
+   "problem": "The end of the clause stands on the next page.",
+   "correct": "5.8.1.1(c), PDF p. 78 to 79"
+  },
+  {
+   "id": 3738,
+   "key": "s.grh",
+   "field": "setting",
+   "problem": "The measure is defined to the top of the rail, but the Note at the end of 5.8.2 (PDF p. 80) says: 'All dimensions in clause 5.8.2 must be taken from the centreline of the bar.'",
+   "correct": "rails beside a toilet for wheelchair users; measured to the middle of the rail"
+  },
+  {
+   "id": 3739,
+   "key": "s.grlen",
+   "field": "setting",
+   "problem": "Same Note (PDF p. 80): distances in 5.8.2 are taken from the centreline of the bar.",
+   "correct": "level rail on the wall beside a toilet for wheelchair users; measured to the middle line of the rail"
+  },
+  {
+   "id": 3740,
+   "key": "s.grver.1",
+   "field": "setting",
+   "problem": "Same Note (PDF p. 80): distances in 5.8.2 are taken from the centreline of the bar. The figure is also the rail's place in front of the seat, not a reach.",
+   "correct": "upright rail on the wall beside a toilet for wheelchair users; from the front edge of the seat to the middle line of the rail"
+  }
+ ],
+ "missing": [
+  {
+   "clause": "4.10.2.3",
+   "page": 59,
+   "quote": "The platform lift must have an enclosure in accordance with the requirements of EN81-41",
+   "what": "Enclosure of a platform lift"
+  },
+  {
+   "clause": "4.10.2.4",
+   "page": 59,
+   "quote": "The door handle must be in accordance with clause 4.4.8.",
+   "what": "Door handle of a platform lift: rule applied by reference"
+  },
+  {
+   "clause": "4.10.2.5 and Figure 41",
+   "page": 59,
+   "quote": "Lift landing call buttons and lift control buttons must be in accordance with clauses 4.8.2, 4.9.4 and 4.9.5.",
+   "what": "Buttons of a platform lift; Figure 41 gives 900 to 1200 mm for the control panel"
+  },
+  {
+   "clause": "4.10.2.6 and Figure 41",
+   "page": 59,
+   "quote": "At least one grab bar in accordance with clause 9.4 must be placed on one side of the lift.",
+   "what": "Rail in a platform lift; Figure 41 shows it at a height of 800 to 900 mm"
+  },
+  {
+   "clause": "4.10.3.1",
+   "page": 60,
+   "quote": "Where it is impracticable to provide a passenger lift, a ramp or platform lift in an existing building, a wheelchair stairlift may be considered to overcome a difference in level between spaces of up to one storey.",
+   "what": "When a wheelchair stairlift is allowed, and its limit of one storey (a condition)"
+  },
+  {
+   "clause": "4.10.3.4",
+   "page": 60,
+   "quote": "Signage bearing the Symbol of Access must be used to identify the location of platform lifts and wheelchair stairlifts",
+   "what": "Sign with the Symbol of Access at platform lifts and stairlifts"
+  },
+  {
+   "clause": "5.1.2",
+   "page": 61,
+   "quote": "an accessible individual washroom may be replaced with an accessible water closet cubicle in the male and female toilets in accordance with clause 5.6, provided that there is at least one accessible individual washroom on the same level.",
+   "what": "Relaxation where a floor has two or more toilet clusters (a condition)"
+  },
+  {
+   "clause": "5.1.3",
+   "page": 61,
+   "quote": "at least one larger accessible individual washroom in accordance with clause 5.2 must be provided at every level in the following buildings:",
+   "what": "The larger toilet room on every floor of shopping centres, sports buildings, places of public resort and worship, markets, stations, universities, hospitals and clinics"
+  },
+  {
+   "clause": "5.1.4(a), (c)",
+   "page": "61-62",
+   "quote": "the accessible individual washroom provided serves every function area at that level; ... directional signs from each function area to the accessible individual washroom are provided.",
+   "what": "The other two conditions of the relaxation for schools"
+  },
+  {
+   "clause": "5.1.6",
+   "page": 62,
+   "quote": "Where urinals are provided, at least one urinal for persons with ambulant mobility impairment as described in clause 5.5 must be provided.",
+   "what": "Number of urinals for people who walk with difficulty; not children's toilets or purpose-built workers' dormitories"
+  },
+  {
+   "clause": "5.1.8",
+   "page": 62,
+   "quote": "Where shower facilities are provided, at least one accessible individual shower facility in accordance with clause 5.7 must be provided at every toilet cluster with shower facilities.",
+   "what": "Number of showers for disabled people"
+  },
+  {
+   "clause": "5.1.9",
+   "page": 62,
+   "quote": "the accessible individual shower facility may be replaced with an accessible shower cubicle within the male and female shower areas, provided there is at least one accessible individual shower facility on the same level.",
+   "what": "Relaxation where a floor has two or more shower clusters (a condition)"
+  },
+  {
+   "clause": "5.1.10",
+   "page": 62,
+   "quote": "Tactile and Braille signs at accessible individual washrooms, accessible changing rooms, accessible individual showers, and entrances to toilets containing accessible water closet cubicles and accessible shower cubicles must be in accordance with symbols as described in Chapter 8 and clause 5.8.11.",
+   "what": "Tactile and Braille signs at rooms for disabled people; group BLIND; exceptions in the Note"
+  },
+  {
+   "clause": "5.1.11",
+   "page": 62,
+   "quote": "tactile and Braille signs must be provided at entrances to male and female toilets in accordance with clause 5.8.11.",
+   "what": "Tactile and Braille signs at ordinary toilets too; group BLIND; exceptions in the Note"
+  },
+  {
+   "clause": "Figures 43, 44, 45, 50, 52",
+   "page": "64, 65, 67, 73, 76",
+   "quote": "No drop or slope at doorway",
+   "what": "Level doorway to a toilet room or cubicle for disabled people (stated in the figures only)"
+  },
+  {
+   "clause": "Figure 43",
+   "page": 64,
+   "quote": "1000 min",
+   "what": "Clear distance in front of the toilet to the facing wall, at least 1000 mm (figure only)"
+  },
+  {
+   "clause": "Figures 43 and 44",
+   "page": "64, 65",
+   "quote": "75 min",
+   "what": "Distance marked beside the corner end of the rails at the toilet, at least 75 mm (figure only)"
+  },
+  {
+   "clause": "5.3.2(c) and Figure 46",
+   "page": "66-67",
+   "quote": "the accompanying symbol shown in Figure 46 in accordance with clause 5.8.11.",
+   "what": "Symbol that marks a changing room for adults"
+  },
+  {
+   "clause": "Figure 45",
+   "page": 67,
+   "quote": "No drop or slope at doorway and not to be obstructed by an opened bench or bed",
+   "what": "The opened changing bed must not block the doorway (figure only)"
+  },
+  {
+   "clause": "5.4.3(a)(i)",
+   "page": 68,
+   "quote": "be a sliding/folding door in accordance with clause 4.4.4;",
+   "what": "Kinds of door allowed for a cubicle for people who walk with difficulty"
+  },
+  {
+   "clause": "5.4.3(a)(iii)",
+   "page": 68,
+   "quote": "swing inwards with a minimum clear space of 500 mm diameter centred and from the edge of the water closet and the door swing;",
+   "what": "Cubicle for people who walk with difficulty with an inward door: free circle at least 500 mm across between toilet and door swing"
+  },
+  {
+   "clause": "5.4.3(a)(ii) and Figure 47(a)",
+   "page": "68-69",
+   "quote": "and be in accordance with clauses 5.8.1.1(c) and 5.8.1.2;",
+   "what": "The rules for the lock (22 N, one hand) and the pull bars (900 to 1100 mm) also apply to outward doors of cubicles for people who walk with difficulty; rows 3729 to 3735 name only rooms for disabled people"
+  },
+  {
+   "clause": "5.5.1(d)",
+   "page": 71,
+   "quote": "where privacy shields are provided, do not extend beyond the edge of the urinal rim.",
+   "what": "Limit on privacy shields beside a urinal for people who walk with difficulty"
+  },
+  {
+   "clause": "5.6.2",
+   "page": 73,
+   "quote": "At least one wash basin and washroom accessories in accordance with clauses 5.2.2(c) and 5.2.2(e) must be provided in the toilet cluster with accessible water closet cubicles.",
+   "what": "Washbasin and accessories for wheelchair users outside the cubicle"
+  },
+  {
+   "clause": "Figure 50",
+   "page": 73,
+   "quote": "300 min",
+   "what": "Wall beside the door opening of the wheelchair cubicle, at least 300 mm (figure only)"
+  },
+  {
+   "clause": "Figure 50",
+   "page": 73,
+   "quote": "850",
+   "what": "Lower end of the upright rail beside the toilet, 850 mm above the floor (figure only)"
+  },
+  {
+   "clause": "5.7.1.3(e)(ii)",
+   "page": 74,
+   "quote": "is installed on the wall nearest to the controls;",
+   "what": "Shower seat near the controls; it is in the quote of row 3713 but in no row's value"
+  },
+  {
+   "clause": "Figures 51 and 52",
+   "page": "75, 76",
+   "quote": "Shower tap 300 min",
+   "what": "Shower tap at least 300 mm from the wall behind the seat (figure only)"
+  },
+  {
+   "clause": "Figures 51 and 52",
+   "page": "75, 76",
+   "quote": "550 - 580",
+   "what": "Bar for the shower head 550 to 580 mm from the wall behind the seat (figure only)"
+  },
+  {
+   "clause": "Figures 51 and 52",
+   "page": "75, 76",
+   "quote": "100 - 150",
+   "what": "Seat 100 to 150 mm from the side wall in the corner (figure only)"
+  },
+  {
+   "clause": "5.7.2.1",
+   "page": 76,
+   "quote": "The wash basin may encroach up to a maximum of 300 mm into this space, provided there is a clear knee and toe space under the wash basin.",
+   "what": "How far a washbasin may stand into the free space before a bath: at most 300 mm (a condition)"
+  },
+  {
+   "clause": "Figure 54",
+   "page": 78,
+   "quote": "450 - 480",
+   "what": "Height of the seat across the end of the bath, 450 to 480 mm; the text gives a height only for the seat along the bath (figure only)"
+  },
+  {
+   "clause": "Figure 54",
+   "page": 78,
+   "quote": "750 min",
+   "what": "Second upright rail at the tap end of the alternative bath, at least 750 mm long, with its lower end 100 mm above the level rail (figure only)"
+  },
+  {
+   "clause": "5.8.2.1(e)",
+   "page": 79,
+   "quote": "must be able to remain in a vertical position when not in use. When lowered, it must: (i) be at the same height as the grab bar mounted on the side wall closest to the water closet;",
+   "what": "Folding rail stays upright by itself and, lowered, is level with the wall rail; in the quote of row 3742 but in no row's value"
+  },
+  {
+   "clause": "Advisory to 5.8.1",
+   "page": 79,
+   "quote": "Control and operating devices for power-operated doors should feature tactile markings and Braille.",
+   "what": "Tactile markings and Braille on the controls of a power-operated toilet door; recommended, not required; group BLIND"
+  }
+ ]
+}

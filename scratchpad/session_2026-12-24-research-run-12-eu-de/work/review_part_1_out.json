@@ -1,0 +1,573 @@
+{
+ "checked": 98,
+ "faults": [
+  {
+   "id": 119,
+   "key": null,
+   "field": "setting",
+   "problem": "1:12 is the limit only where the change in level is more than 175 mm; Table 4 allows 1:2 (rise 0 to 15 mm), 1:5 (more than 15 to 50 mm) and 1:10 (more than 50 to 175 mm) for smaller rises. \"ramp\" alone hides this.",
+   "correct": "ramp or slope where the floor level changes by more than 175 mm"
+  },
+  {
+   "id": 120,
+   "key": null,
+   "field": "setting",
+   "problem": "The row is a condition, but the setting does not state the case it holds in: the gradient is tied in Table 5 to the longest run allowed.",
+   "correct": "ramp with a run of not more than 6000 mm between landings"
+  },
+  {
+   "id": 121,
+   "key": null,
+   "field": "setting",
+   "problem": "The row is a condition, but the setting does not state the case it holds in: the gradient is tied in Table 5 to the longest run allowed.",
+   "correct": "ramp with a run of more than 6000 mm and not more than 9000 mm between landings"
+  },
+  {
+   "id": 122,
+   "key": null,
+   "field": "setting",
+   "problem": "The row is a condition, but the setting does not state the case it holds in: the gradient is tied in Table 5 to the longest run allowed.",
+   "correct": "ramp with a run of more than 9000 mm and not more than 12000 mm between landings"
+  },
+  {
+   "id": 123,
+   "key": null,
+   "field": "setting",
+   "problem": "The row is a condition, but the setting does not state the case it holds in: the gradient is tied in Table 5 to the longest run allowed.",
+   "correct": "ramp with a run of more than 12000 mm and not more than 15000 mm between landings"
+  },
+  {
+   "id": 124,
+   "key": null,
+   "field": "setting",
+   "problem": "The row is a condition, but the setting does not state the case it holds in: the gradient is tied in Table 5 to the longest run allowed.",
+   "correct": "ramp with a run of more than 15000 mm and not more than 18000 mm between landings"
+  },
+  {
+   "id": 135,
+   "key": null,
+   "field": "setting",
+   "problem": "6000 mm is the longest run only for a ramp at 1:12. Without the gradient, the five run-length rows contradict each other.",
+   "correct": "ramp with a gradient of 1:12, run between level landings"
+  },
+  {
+   "id": 136,
+   "key": null,
+   "field": "setting",
+   "problem": "9000 mm is the longest run only for a ramp at 1:14. Without the gradient, the five run-length rows contradict each other.",
+   "correct": "ramp with a gradient of 1:14, run between level landings"
+  },
+  {
+   "id": 137,
+   "key": null,
+   "field": "setting",
+   "problem": "12000 mm is the longest run only for a ramp at 1:16. Without the gradient, the five run-length rows contradict each other.",
+   "correct": "ramp with a gradient of 1:16, run between level landings"
+  },
+  {
+   "id": 138,
+   "key": null,
+   "field": "setting",
+   "problem": "15000 mm is the longest run only for a ramp at 1:20. Without the gradient, the five run-length rows contradict each other.",
+   "correct": "ramp with a gradient of 1:20, run between level landings"
+  },
+  {
+   "id": 139,
+   "key": null,
+   "field": "setting",
+   "problem": "18000 mm is the longest run only for a ramp at 1:24. Without the gradient, the five run-length rows contradict each other.",
+   "correct": "ramp with a gradient of 1:24, run between level landings"
+  },
+  {
+   "id": 152,
+   "key": null,
+   "field": "setting",
+   "problem": "The Note to 4.4.10 limits the clause and is not recorded: \"Clause 4.4.10 does not apply to latch bolts or other devices that hold the door in a closed position.\"",
+   "correct": "swing door, force at its leading edge, closed (0 degrees); not counting latch bolts or other devices that hold the door closed"
+  },
+  {
+   "id": 153,
+   "key": null,
+   "field": "setting",
+   "problem": "Same Note to 4.4.10 not recorded.",
+   "correct": "swing door, force at its leading edge, open at 30 degrees; not counting latch bolts or other devices that hold the door closed"
+  },
+  {
+   "id": 155,
+   "key": null,
+   "field": "words",
+   "problem": "The row has no value at all, though the clause is a requirement (\"must contrast\"). The code states no light reflectance figure here, so nothing on the row says what is needed.",
+   "correct": "Give the value the words \"The colour of the door must contrast with the door frame or the wall\" (role claim, not finding), under a provision for contrast of a door with its surroundings; do not present it as a light reflectance figure."
+  },
+  {
+   "id": 3474,
+   "key": "s.passw.1",
+   "field": "setting",
+   "problem": "Clause 1.3.4.6, which calls up Figure 4, says \"Adequate space allowance should be provided\"; it is a \"should\", and the figure is titled \"Comfortable Access Widths\". The setting does not say it is not a requirement.",
+   "correct": "comfortable width of an accessible route; wheelchair and a person who stands sideways (drawing a); recommended, not required"
+  },
+  {
+   "id": 3475,
+   "key": "s.passw.2",
+   "field": "setting",
+   "problem": "Clause 1.3.4.6, which calls up Figure 4, says \"Adequate space allowance should be provided\"; it is a \"should\", and the figure is titled \"Comfortable Access Widths\". The setting does not say it is not a requirement.",
+   "correct": "comfortable width of an accessible route; wheelchair and a person passing (drawing b); recommended, not required"
+  },
+  {
+   "id": 3476,
+   "key": "s.passw.3",
+   "field": "setting",
+   "problem": "Clause 1.3.4.6, which calls up Figure 4, says \"Adequate space allowance should be provided\"; it is a \"should\", and the figure is titled \"Comfortable Access Widths\". The setting does not say it is not a requirement.",
+   "correct": "comfortable width of an accessible route; two wheelchairs passing (drawing c); recommended, not required"
+  },
+  {
+   "id": 3477,
+   "key": "s.passb.1",
+   "field": "setting",
+   "problem": "Clause 1.3.4.6, which calls up Figure 4, says \"Adequate space allowance should be provided\"; it is a \"should\", and the figure is titled \"Comfortable Access Widths\". The setting does not say it is not a requirement.",
+   "correct": "comfortable width of an accessible route; person using a white cane (drawing d); recommended, not required"
+  },
+  {
+   "id": 3478,
+   "key": "s.passb.2",
+   "field": "setting",
+   "problem": "Clause 1.3.4.6, which calls up Figure 4, says \"Adequate space allowance should be provided\"; it is a \"should\", and the figure is titled \"Comfortable Access Widths\". The setting does not say it is not a requirement.",
+   "correct": "comfortable width of an accessible route; person with visual impairment and a sighted guide (drawing e); recommended, not required"
+  },
+  {
+   "id": 3479,
+   "key": "s.passb.3",
+   "field": "setting",
+   "problem": "Clause 1.3.4.6, which calls up Figure 4, says \"Adequate space allowance should be provided\"; it is a \"should\", and the figure is titled \"Comfortable Access Widths\". The setting does not say it is not a requirement.",
+   "correct": "comfortable width of an accessible route; person with visual impairment and a guide dog (drawing f); recommended, not required"
+  },
+  {
+   "id": 3480,
+   "key": "s.passp.1",
+   "field": "setting",
+   "problem": "Clause 1.3.4.6, which calls up Figure 4, says \"Adequate space allowance should be provided\"; it is a \"should\", and the figure is titled \"Comfortable Access Widths\". The setting does not say it is not a requirement.",
+   "correct": "comfortable width of an accessible route; person using crutches (drawing g); recommended, not required"
+  },
+  {
+   "id": 3481,
+   "key": "s.passp.2",
+   "field": "setting",
+   "problem": "Clause 1.3.4.6, which calls up Figure 4, says \"Adequate space allowance should be provided\"; it is a \"should\", and the figure is titled \"Comfortable Access Widths\". The setting does not say it is not a requirement.",
+   "correct": "comfortable width of an accessible route; person using a walking aid (drawing h); recommended, not required"
+  },
+  {
+   "id": 3477,
+   "key": "s.passb.1",
+   "field": "groups",
+   "problem": "The drawing's caption names the group (\"Person with visual impairment\"), but the group is recorded as inferred from context, with a general reason.",
+   "correct": "BLIND (named_in_text): Person with visual impairment"
+  },
+  {
+   "id": 3478,
+   "key": "s.passb.2",
+   "field": "groups",
+   "problem": "The drawing's caption names the group (\"Person with visual impairment\"), but the group is recorded as inferred from context, with a general reason.",
+   "correct": "BLIND (named_in_text): Person with visual impairment"
+  },
+  {
+   "id": 3479,
+   "key": "s.passb.3",
+   "field": "groups",
+   "problem": "The drawing's caption names the group (\"Person with visual impairment\"), but the group is recorded as inferred from context, with a general reason.",
+   "correct": "BLIND (named_in_text): Person with visual impairment"
+  },
+  {
+   "id": 3481,
+   "key": "s.passp.2",
+   "field": "groups",
+   "problem": "The named words are those of drawing (g), crutches. This row is drawing (h).",
+   "correct": "MOB (named_in_text): Person using walking aid"
+  },
+  {
+   "id": 3489,
+   "key": "s.tempalt",
+   "field": "measure",
+   "problem": "The provision is defined as a way round building works; clause 2.3.1 is about parts closed, blocked or altered in a pandemic or crisis, with no building works.",
+   "correct": "Use a provision for an accessible alternative while a route, entrance or facility is closed for a time, or widen the definition of this one to cover closures that are not building works."
+  },
+  {
+   "id": 3489,
+   "key": "s.tempalt",
+   "field": "setting",
+   "problem": "The clause also covers features and facilities, and parts that are obstructed or altered, not only closed ways.",
+   "correct": "approach, entrance, route, feature or facility closed, blocked or altered for a time in a pandemic or crisis"
+  },
+  {
+   "id": 3489,
+   "key": "s.tempalt",
+   "field": "words",
+   "problem": "The second duty in the same clause is left out: \"In addition, signage must be provided to direct users to this alternative.\"",
+   "correct": "an alternative in accordance with the provisions of this Code must be provided. In addition, signage must be provided to direct users to this alternative"
+  },
+  {
+   "id": 3489,
+   "key": "s.tempalt",
+   "field": "groups",
+   "problem": "BLIND is missing: the clause serves all disabled people, and a changed route is an evident difficulty for blind people (row 3488, the like provision, has BLIND).",
+   "correct": "Add BLIND (context): a usual way that is closed or changed concerns people who are blind or see little and must find the other way"
+  },
+  {
+   "id": 3491,
+   "key": "s.diag",
+   "field": "groups",
+   "problem": "The reason given for BLIND is not true of this clause: a floor diagram of durable material is not required to be tactile, in Braille or in contrast.",
+   "correct": "Remove BLIND"
+  },
+  {
+   "id": 3492,
+   "key": "s.alshel.1",
+   "field": "setting",
+   "problem": "The duty is for \"at least one\" of the places provided, not every one.",
+   "correct": "at least one of the places where people get in and out of cars, taxi shelters included"
+  },
+  {
+   "id": 3493,
+   "key": "s.alshel.2",
+   "field": "setting",
+   "problem": "The duty is for \"at least one\" of the places provided, not every one.",
+   "correct": "at least one of the places where people get in and out of cars, taxi shelters included"
+  },
+  {
+   "id": 3496,
+   "key": "s.altgsi.2",
+   "field": "measure",
+   "problem": "The measure is the distance from a door, lift, toilet room or machine; here it is the set-back of the warning paving from the road.",
+   "correct": "Use a measure for the distance of a tactile strip from the edge of a road or kerb, or widen this definition to include the edge of a vehicle way."
+  },
+  {
+   "id": 3499,
+   "key": "s.alaisle.2",
+   "field": "measure",
+   "problem": "\"accessibility zone\" is defined as the WIDTH of the strip; 4500 mm is its length. Filed here it reads as a width of 4500 mm.",
+   "correct": "Use a measure for the length of the strip beside a car, or widen the definition to \"width or length\"."
+  },
+  {
+   "id": 3500,
+   "key": "s.alband",
+   "field": "setting",
+   "problem": "3.2.4 applies only \"Where there is a level difference\"; without one, 3.2.3 asks for warning paving instead.",
+   "correct": "kerb at a place where people get in and out of cars, where there is a difference in level"
+  },
+  {
+   "id": 3501,
+   "key": "s.alramp",
+   "field": "words",
+   "problem": "The value gives only one kerb ramp; the clause asks for two at a taxi shelter, and both numbers are minimums (\"at least\"). The setting covers all such places, so it is untrue for taxi shelters.",
+   "correct": "at least one kerb ramp in accordance with clause 4.5.3, or two kerb ramps where it is a taxi shelter"
+  },
+  {
+   "id": 3513,
+   "key": "s.pkcross",
+   "field": "where",
+   "problem": "The sentence is not in clause 3.3.3.3; it is the note printed inside Figure 13, under the drawing.",
+   "correct": "Note in Figure 13, PDF p. 27"
+  },
+  {
+   "id": 3513,
+   "key": "s.pkcross",
+   "field": "setting",
+   "problem": "The text says \"should\".",
+   "correct": "way from the parking bay for disabled people to the entrance; recommended, not required"
+  },
+  {
+   "id": 3513,
+   "key": "s.pkcross",
+   "field": "words",
+   "problem": "The exception is cut from the value.",
+   "correct": "should not cross vehicular paths, including driveways and spaces where vehicles may be backing out, unless clearly designated as a pedestrian crossing"
+  },
+  {
+   "id": 3516,
+   "key": "s.fldrop",
+   "field": "measure",
+   "problem": "The provision is defined for an OUTDOOR path; clause 4.1.1 is about floor surfaces around and within the building.",
+   "correct": "Use a provision for level, even floors, or widen the definition to indoor and outdoor surfaces."
+  },
+  {
+   "id": 3517,
+   "key": "s.flwall",
+   "field": "words",
+   "problem": "The value gives one of two permitted ways as if it were the only one.",
+   "correct": "contrast with the walls in tone and colour, or have skirtings providing a clear distinction between the floor and wall"
+  },
+  {
+   "id": 3518,
+   "key": "s.carpet",
+   "field": "words",
+   "problem": "The duty on exposed edges, the trip hazard, is left out.",
+   "correct": "be securely fixed, have a firm cushion, pad or backing and have any exposed edges fastened to the floor surfaces with trims in accordance with Table 4"
+  },
+  {
+   "id": 3520,
+   "key": "s.grgap",
+   "field": "groups",
+   "problem": "BLIND is missing: the width of openings also decides whether the tip of a white cane drops in.",
+   "correct": "Add BLIND (context): concerns people who use a white cane, whose tip can catch in a wide opening"
+  },
+  {
+   "id": 3529,
+   "key": "s.gate.1",
+   "field": "setting",
+   "problem": "The clause covers turnstiles OR gantries, and asks for at least one such gate.",
+   "correct": "at least one gate or gantry where turnstiles or gantries are provided"
+  },
+  {
+   "id": 3530,
+   "key": "s.gate.2",
+   "field": "setting",
+   "problem": "The clause covers turnstiles or gantries, not only turnstiles.",
+   "correct": "entrance where turnstiles or gantries are provided"
+  },
+  {
+   "id": 3531,
+   "key": "s.till",
+   "field": "setting",
+   "problem": "The duty is for at least one lane, not every lane.",
+   "correct": "at least one checkout lane where checkout lanes are provided"
+  },
+  {
+   "id": 152,
+   "key": null,
+   "field": "groups",
+   "problem": "LMB is missing: a limit on the force needed to move a door plainly concerns people with little use or strength of the arm or hand, not only those with a mobility impairment.",
+   "correct": "Add LMB (context): concerns people with little use or strength of an arm or hand who must push or pull the door"
+  },
+  {
+   "id": 153,
+   "key": null,
+   "field": "groups",
+   "problem": "LMB is missing: a limit on the force needed to move a door plainly concerns people with little use or strength of the arm or hand, not only those with a mobility impairment.",
+   "correct": "Add LMB (context): concerns people with little use or strength of an arm or hand who must push or pull the door"
+  },
+  {
+   "id": 154,
+   "key": null,
+   "field": "groups",
+   "problem": "LMB is missing: a limit on the force needed to move a door plainly concerns people with little use or strength of the arm or hand, not only those with a mobility impairment.",
+   "correct": "Add LMB (context): concerns people with little use or strength of an arm or hand who must push or pull the door"
+  }
+ ],
+ "missing": [
+  {
+   "clause": "1.2.1, \"accessible route\"",
+   "page": 9,
+   "quote": "This path must not incorporate any steps, stairways, turnstiles, revolving doors, escalators, or other impediments",
+   "what": "What an accessible route may not contain"
+  },
+  {
+   "clause": "1.3.1",
+   "page": 11,
+   "quote": "For larger wheelchairs and other mobility aids, additional space allowances will have to be considered according to the needs of the intended users.",
+   "what": "Limit on every wheelchair dimension in the code"
+  },
+  {
+   "clause": "1.3.3.2, Figure 1",
+   "page": 12,
+   "quote": "The required knee and toe spaces, and the seat height are as shown in Figure 1.",
+   "what": "Figures in the drawing: knee/lap height 700 mm; toe height 230 mm; toe depth 230 mm; seat height 480 mm; front of seat to toe 480 mm"
+  },
+  {
+   "clause": "Figure 4(d)",
+   "page": 14,
+   "quote": "Pace 900 - 1500",
+   "what": "Length of the pace of a person using a white cane, 900 to 1500 mm"
+  },
+  {
+   "clause": "Figure 5(a)",
+   "page": 15,
+   "quote": "250 min Stretch",
+   "what": "Lowest side reach of a person in a wheelchair when stretching, 250 mm"
+  },
+  {
+   "clause": "1.3.6.1, Figure 7",
+   "page": 16,
+   "quote": "The positions taken by a wheelchair user when negotiating a door in a passageway are illustrated in Figure 7.",
+   "what": "Figures in the drawing: pull side, at least 600 mm beside the door on the handle side and 1500 mm in front of it; push side, at least 300 mm beside and 1200 mm in front"
+  },
+  {
+   "clause": "2.1.1",
+   "page": 18,
+   "quote": "All areas or levels must be made accessible for persons with disabilities and other intended users, including employees, visitors and the public",
+   "what": "General duty; (a) limits it in workers' dormitories, (b) covers all car parking areas and their links; the Note excludes landed dwelling-houses"
+  },
+  {
+   "clause": "Table 1",
+   "page": 19,
+   "quote": "Provision of Key Facilities and Accessible Features",
+   "what": "Which facilities each building type needs (PDF pages 19 to 21): accessible washroom, shower, changing room, facilities for people who walk with difficulty, hearing enhancement, tactile and Braille signs, accessible guestrooms. Quick reference only, to be read with the clauses"
+  },
+  {
+   "clause": "2.4.1",
+   "page": 22,
+   "quote": "Accessibility must extend to all building interfaces, including connections between buildings and commuter facilities.",
+   "what": "Step-free links to neighbouring buildings and transport"
+  },
+  {
+   "clause": "2.4.2",
+   "page": 22,
+   "quote": "A plan showing the primary accessible route connecting the building or facility’s accessible elements and spaces must be provided for building plan approval.",
+   "what": "Plan of the main accessible route"
+  },
+  {
+   "clause": "2.4.3",
+   "page": 22,
+   "quote": "The footpath must be adequately protected from the debris of construction work.",
+   "what": "Second duty of the clause; in the quote of row 3488 but not in its value"
+  },
+  {
+   "clause": "3.1.2",
+   "page": 23,
+   "quote": "all such entrances and connections must be made accessible.",
+   "what": "Other entrances that link to adjacent buildings, commuter facilities, park connectors or covered linkways"
+  },
+  {
+   "clause": "3.1.3",
+   "page": 23,
+   "quote": "Directional signs bearing the Symbol of Access in accordance with clause 8.3 must be displayed at all other non-accessible entrances",
+   "what": "Signs from an entrance that is not accessible to the one that is"
+  },
+  {
+   "clause": "3.1.4",
+   "page": 23,
+   "quote": "at least one accessible route leading to an accessible entrance of the building must be provided.",
+   "what": "Accessible route from alighting points, taxi and bus shelters or accessible parking to an accessible entrance"
+  },
+  {
+   "clause": "3.1.5",
+   "page": 23,
+   "quote": "driveways, pavements, and footways must be flush, ramped, or blended to a common level",
+   "what": "Level change between vehicle and pedestrian surfaces"
+  },
+  {
+   "clause": "3.2.1(b)",
+   "page": 24,
+   "quote": "accessible in accordance with clauses 3.2.3 or 3.2.4 and connected to an accessible route",
+   "what": "At least one alighting point linked to an accessible route; in the quote of rows 3492 and 3493 but no row holds it"
+  },
+  {
+   "clause": "Advisory to 3.2.1(c)",
+   "page": 24,
+   "quote": "Seating areas should include designated spaces for wheelchairs.",
+   "what": "Wheelchair spaces among the seats; recommended"
+  },
+  {
+   "clause": "Advisory to 3.2.1(c)",
+   "page": 24,
+   "quote": "The colour of seats should contrast with their surroundings, avoid causing glare",
+   "what": "Contrast and glare of seats; recommended; BLIND"
+  },
+  {
+   "clause": "3.2.3(a)",
+   "page": 24,
+   "quote": "extend across the full length of the passenger alighting and boarding point",
+   "what": "Length of the warning paving"
+  },
+  {
+   "clause": "Table 2",
+   "page": 26,
+   "quote": "Every subsequent 200 lots or any part thereof",
+   "what": "Number of accessible bays. Hospitals: 1 for 1 to 10 bays, 2 for 11 to 50, 4 for 51 to 100; other buildings: 1, 1, 2; then 1 more for every further 200 or part (unitless; row 3502 only points to the table)"
+  },
+  {
+   "clause": "Note to 3.3.1.1",
+   "page": 26,
+   "quote": "Where 10 or fewer vehicle parking lots are provided, one lot must be designed and constructed in accordance with the requirements in this Code but without displaying the Symbol of Access.",
+   "what": "In small car parks the bay is built but not marked, for later conversion"
+  },
+  {
+   "clause": "3.3.2.1(b)(iii)",
+   "page": 26,
+   "quote": "7200 mm by 3600 mm for parallel parking where vehicles cannot be parked by reversing or where there are obstructions at the ends of the parking spaces",
+   "what": "The width, 3600 mm, for this third case; row 3508 holds only the length"
+  },
+  {
+   "clause": "3.3.2.1(c)",
+   "page": 26,
+   "quote": "have the Symbol of Access in accordance with clause 8.1, painted or marked on the accessible parking lot",
+   "what": "That the bay carries the symbol, white on blue, in its centre; row 3509 holds only its size"
+  },
+  {
+   "clause": "3.3.2.1(d)",
+   "page": 27,
+   "quote": "on a vertical sign immediately adjacent to the accessible parking lot where it would not be obstructed by a vehicle parked in the lot.",
+   "what": "Upright sign placed so that a parked car does not hide it"
+  },
+  {
+   "clause": "3.3.2.1(d)(i)",
+   "page": 27,
+   "quote": "have a minimum dimension of 450 mm by 450 mm",
+   "what": "Size of the upright sign, at least 450 by 450 mm"
+  },
+  {
+   "clause": "3.3.2.1(d)(iii)",
+   "page": 27,
+   "quote": "have the telephone number of the building management, Town Council or the relevant authority clearly printed on the sign",
+   "what": "Telephone number for reporting misuse"
+  },
+  {
+   "clause": "3.3.3.3",
+   "page": 27,
+   "quote": "An accessible route leading to the entrance of the building must be level or have kerb ramps in accordance with clause 4.5.3.",
+   "what": "The real content of clause 3.3.3.3; row 3513 cites this clause for another sentence"
+  },
+  {
+   "clause": "Figure 13",
+   "page": 27,
+   "quote": "1500 min / 1800 min",
+   "what": "Drawing only (not in the text file): width of the way beside the bay leading to the kerb ramp, at least 1500 or 1800 mm; kerb ramp at least 900 mm wide (900 mm also in Figure 12, PDF page 25)"
+  },
+  {
+   "clause": "3.3.4.1",
+   "page": 28,
+   "quote": "clear directional signs in accordance with clause 8.3 must be displayed at appropriate places to direct drivers with disabilities to the location of accessible vehicle parking lots.",
+   "what": "Signs before the car park entrance"
+  },
+  {
+   "clause": "3.3.4.2",
+   "page": 28,
+   "quote": "signage bearing the Symbol of Access in accordance with clause 8.2 must be displayed to indicate the provision of accessible vehicle parking lots within the parking facility.",
+   "what": "Sign at the car park entrance"
+  },
+  {
+   "clause": "Advisory to 3.3.4",
+   "page": 28,
+   "quote": "Information on the number and location of accessible vehicle parking lots should be provided at vehicle park entrances",
+   "what": "Recommended"
+  },
+  {
+   "clause": "4.1.1(d)",
+   "page": 29,
+   "quote": "where there is a change in level, have contrasting colour bands or warning TGSI to alert users in accordance with clause 4.5.",
+   "what": "Warning at a change in level; BLIND"
+  },
+  {
+   "clause": "4.2, Functional Intent",
+   "page": 30,
+   "quote": "Accessible routes must be sheltered where applicable, and incorporate rest areas. Warning and protection against obstacles and protrusions must be provided.",
+   "what": "Shelter, rest areas and protection from obstacles along accessible routes (statement of intent)"
+  },
+  {
+   "clause": "4.2.1.2",
+   "page": 31,
+   "quote": "Where the width of accessible routes is less than 1800 mm, at least one passing space must be provided",
+   "what": "That a passing space is required at all; rows 3525 and 3526 hold only its size and interval"
+  },
+  {
+   "clause": "4.2.1.4",
+   "page": 31,
+   "quote": "Manoeuvring space as described in clause 4.4.6 must be provided at doorways along accessible routes.",
+   "what": "Pointer to 4.4.6"
+  },
+  {
+   "clause": "4.2.2.3",
+   "page": 31,
+   "quote": "Entry and exit controls such as keypads, card readers and biometric identifiers must be in accordance with clause 9.2.",
+   "what": "Pointer to 9.2"
+  }
+ ]
+}

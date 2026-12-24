@@ -1,0 +1,624 @@
+{
+ "checked": 137,
+ "faults": [
+  {
+   "id": 3789,
+   "key": "s.encl",
+   "field": "words",
+   "problem": "The value drops \"must not\", so it states the opposite of the clause: that the screen interferes with a person who moves over.",
+   "correct": "must not: (a) obstruct controls; (b) interfere with a person transferring from a wheelchair"
+  },
+  {
+   "id": 3875,
+   "key": "s.hear",
+   "field": "words",
+   "problem": "The value names only what the room is used for and never says that a hearing system must be there; the quote lacks it too.",
+   "correct": "value: \"A hearing enhancement system must be provided\"; start the quote at \"A hearing enhancement system must be provided: (a) in any space or room with a floor area more than 75 m2 used for ...\""
+  },
+  {
+   "id": 3824,
+   "key": "s.sgcon.1",
+   "field": "words",
+   "problem": "Cut before the list it introduces: \"the following background\" says nothing by itself.",
+   "correct": "have colours and tones that contrast with the following background: (i) within the signs; and (ii) with the surrounding or substrate"
+  },
+  {
+   "id": 3782,
+   "key": "s.wflush.2",
+   "field": "words",
+   "problem": "The requirement holds only for a flush worked by hand; the value and setting leave that out.",
+   "correct": "value: \"where it is hand-operated, must be located on the transfer side of the water closet\""
+  },
+  {
+   "id": 3782,
+   "key": "s.wflush.2",
+   "field": "measure",
+   "problem": "The clause is about the side on which the flush control sits, so that it can be reached; the measure is about pipes and valves that a back leans on.",
+   "correct": "operable control (A handle, switch, button, card reader or other part by which a person operates a door, window or device), or a measure for the side on which the flush control sits"
+  },
+  {
+   "id": 3748,
+   "key": "s.shrail.3",
+   "field": "measure",
+   "problem": "The measure is for rails beside a toilet; clause 5.8.2.2 is for shower rails.",
+   "correct": "a measure for grab rail height above the floor in a shower"
+  },
+  {
+   "id": 3762,
+   "key": "s.bside",
+   "field": "measure",
+   "problem": "The measure runs from the side of the washbasin; the clause measures from its centreline, so the clear distance is much smaller than 460 mm.",
+   "correct": "a measure for the distance of the washbasin axis from the side wall (as already exists for the toilet axis)"
+  },
+  {
+   "id": 3780,
+   "key": "s.wspring",
+   "field": "measure",
+   "problem": "The measure is a seat fixed against sliding sideways; the clause forbids seats that a spring raises.",
+   "correct": "a measure for a toilet seat without a spring that raises it; value \"have no spring-activated seats\" stays"
+  },
+  {
+   "id": 3786,
+   "key": "s.tapc.2",
+   "field": "measure",
+   "problem": "The clause asks for colour contrast and embossed signs for hot and cold water; it does not ask for braille.",
+   "correct": "a measure for hot and cold marking of taps by contrast and raised signs, not \"braille on signs and controls\""
+  },
+  {
+   "id": 3794,
+   "key": "s.famsep",
+   "field": "measure",
+   "problem": "The Note is about not joining family facilities with toilets for disabled people, not about storing things in the room.",
+   "correct": "a measure for toilet rooms for disabled people kept separate from family or baby-changing facilities"
+  },
+  {
+   "id": 3825,
+   "key": "s.sgcon.2",
+   "field": "measure",
+   "problem": "The clause is about characters and symbols on signs free of glare, not about lighting.",
+   "correct": "a measure for a non-glare (matt) sign surface"
+  },
+  {
+   "id": 3853,
+   "key": "s.ctle",
+   "field": "measure",
+   "problem": "The measure is about a person setting the lights in a room; the advisory asks that all switches and controls be easy to understand.",
+   "correct": "operable control (A handle, switch, button, card reader or other part by which a person operates a door, window or device), or cognitive accessibility and easy read"
+  },
+  {
+   "id": 3831,
+   "key": "s.sgfloor.1",
+   "field": "measure",
+   "problem": "The definition covers only paving before a road, a lift door or where guide strips meet; this field lies before a wall sign.",
+   "correct": "a measure for depth of a tactile field before a sign, or widen the definition to include signs"
+  },
+  {
+   "id": 3795,
+   "key": "s.famcom.1",
+   "field": "role",
+   "problem": "Joining the two rooms is allowed only for alteration works to existing toilets with exceptional circumstances; the size is the condition of that relaxation.",
+   "correct": "condition; setting: \"family toilet joined with one for disabled people, allowed only when existing toilets are altered and in exceptional circumstances; width\"; quote to include \"For alteration works to existing toilets with exceptional circumstances, an individual family washroom may be combined with an individual accessible washroom.\""
+  },
+  {
+   "id": 3796,
+   "key": "s.famcom.2",
+   "field": "role",
+   "problem": "Joining the two rooms is allowed only for alteration works to existing toilets with exceptional circumstances; the size is the condition of that relaxation.",
+   "correct": "condition; setting: \"family toilet joined with one for disabled people, allowed only when existing toilets are altered and in exceptional circumstances; depth\"; quote to include \"For alteration works to existing toilets with exceptional circumstances, an individual family washroom may be combined with an individual accessible washroom.\""
+  },
+  {
+   "id": 3794,
+   "key": "s.famsep",
+   "field": "setting",
+   "problem": "The text says \"should not\", in a Note, so it is a recommendation; the setting does not say so.",
+   "correct": "toilet rooms for families; recommended, not required"
+  },
+  {
+   "id": 3752,
+   "key": "s.barail2.1",
+   "field": "setting",
+   "problem": "The 1200 mm is the length of the whole rail, not of its lower end.",
+   "correct": "upright rail at the tap end of a bath for wheelchair users"
+  },
+  {
+   "id": 3768,
+   "key": "s.bknee.5",
+   "field": "setting",
+   "problem": "The toe space is additional: Figure 56 shows the 230 mm lying behind at least 250 mm of depth from the front edge, while the measure is \"from the front edge\".",
+   "correct": "under a washbasin for disabled people; feet, further depth behind the knee space"
+  },
+  {
+   "id": 3771,
+   "key": "s.bfl.2",
+   "field": "setting",
+   "problem": "Up to 480 mm of the 1200 mm may lie under the washbasin, so it is not all in front.",
+   "correct": "at a washbasin for disabled people; depth, of which at most 480 mm may lie under the washbasin"
+  },
+  {
+   "id": 3838,
+   "key": "s.cntfl.2",
+   "field": "setting",
+   "problem": "Clause 8.6.3 lets the knee space overlap this floor space by up to 480 mm, so it is not all in front of the counter.",
+   "correct": "at a service counter for wheelchair users; length, of which at most 480 mm may lie under the counter where users face it"
+  },
+  {
+   "id": 3755,
+   "key": "s.acch",
+   "field": "setting",
+   "problem": "The clause also names litter bins and all other accessories.",
+   "correct": "towel, soap and hand-dryer units, litter bins and other accessories in a toilet room for disabled people"
+  },
+  {
+   "id": 3756,
+   "key": "s.accc",
+   "field": "setting",
+   "problem": "The clause also names litter bins and all other accessories.",
+   "correct": "towel, soap and hand-dryer units, litter bins and other accessories in a toilet room for disabled people"
+  },
+  {
+   "id": 3816,
+   "key": "s.hsw",
+   "field": "setting",
+   "problem": "The Note that limits clause 7.4 is missing.",
+   "correct": "switches and sockets in homes and in rooms for disabled guests, their middle; not dedicated ones that are not readily accessible, nor kitchen ones for appliances that stay connected"
+  },
+  {
+   "id": 3875,
+   "key": "s.hear",
+   "field": "setting",
+   "problem": "The exception is wrong and incomplete: the Note exempts classrooms in schools below university, not the schools (a school hall is not exempt), and also parks, open spaces, markets, offices and showrooms in warehouses, workshops, and workers' dormitories.",
+   "correct": "rooms above 75 square metres for meetings, lessons and shows, and main public counters; not in homes, parks and open spaces, markets, food courts and restaurants, classrooms below university, factories, workshops, industrial buildings, offices and showrooms in warehouses, and workers' dormitories"
+  },
+  {
+   "id": 3799,
+   "key": "s.hway",
+   "field": "setting",
+   "problem": "Clause 7.1.6 asks this of at least one bathroom for future retrofitting in each home, not of every bathroom; the setting does not say so.",
+   "correct": "inside a home, from its entrance to the one bathroom of each home that is laid out to be fitted later for a wheelchair user"
+  },
+  {
+   "id": 3808,
+   "key": "s.hbfl.1",
+   "field": "setting",
+   "problem": "Clause 7.1.6 asks this of at least one bathroom for future retrofitting in each home, not of every bathroom; the setting does not say so.",
+   "correct": "in front of the door of the one bathroom of each home that is laid out to be fitted later for a wheelchair user, in the middle of the doorway; doorway of 900 mm or more, length and width alike"
+  },
+  {
+   "id": 3809,
+   "key": "s.hbfl.2",
+   "field": "setting",
+   "problem": "Clause 7.1.6 asks this of at least one bathroom for future retrofitting in each home, not of every bathroom; the setting does not say so.",
+   "correct": "in front of the door of the one bathroom of each home that is laid out to be fitted later for a wheelchair user, in the middle of the doorway; doorway of 850 mm, length and width alike"
+  },
+  {
+   "id": 3810,
+   "key": "s.hbfl.3",
+   "field": "setting",
+   "problem": "Clause 7.1.6 asks this of at least one bathroom for future retrofitting in each home, not of every bathroom; the setting does not say so.",
+   "correct": "in front of the door of the one bathroom of each home that is laid out to be fitted later for a wheelchair user, in the middle of the doorway; doorway of 800 mm, length and width alike"
+  },
+  {
+   "id": 3811,
+   "key": "s.hblev",
+   "field": "setting",
+   "problem": "Clause 7.1.6 asks this of at least one bathroom for future retrofitting in each home, not of every bathroom; the setting does not say so.",
+   "correct": "doorway of the one bathroom of each home that is laid out to be fitted later for a wheelchair user"
+  },
+  {
+   "id": 3812,
+   "key": "s.hbway",
+   "field": "setting",
+   "problem": "Clause 7.1.6 asks this of at least one bathroom for future retrofitting in each home, not of every bathroom; the setting does not say so.",
+   "correct": "in the one bathroom of each home that is laid out to be fitted later for a wheelchair user, from the door to toilet and washbasin"
+  },
+  {
+   "id": 3813,
+   "key": "s.hbwc",
+   "field": "setting",
+   "problem": "Clause 7.1.6 asks this of at least one bathroom for future retrofitting in each home, not of every bathroom; the setting does not say so.",
+   "correct": "in front of the toilet in the one bathroom of each home that is laid out to be fitted later for a wheelchair user; length and width alike"
+  },
+  {
+   "id": 3814,
+   "key": "s.hbax",
+   "field": "setting",
+   "problem": "Clause 7.1.6 asks this of at least one bathroom for future retrofitting in each home, not of every bathroom; the setting does not say so.",
+   "correct": "toilet in the one bathroom of each home that is laid out to be fitted later for a wheelchair user, on one side"
+  },
+  {
+   "id": 3815,
+   "key": "s.hbwall",
+   "field": "setting",
+   "problem": "Clause 7.1.6 asks this of at least one bathroom for future retrofitting in each home, not of every bathroom; the setting does not say so.",
+   "correct": "walls of the one bathroom of each home that is laid out to be fitted later for a wheelchair user"
+  },
+  {
+   "id": 3785,
+   "key": "s.tapc.1",
+   "field": "groups",
+   "problem": "A valve that limits water temperature has nothing to do with sight; the BLIND reason (contrast, surface, sound) is untrue here.",
+   "correct": "remove BLIND; keep MOB with the reason: concerns people who cannot feel heat or move away quickly from hot water"
+  },
+  {
+   "id": 3786,
+   "key": "s.tapc.2",
+   "field": "groups",
+   "problem": "Contrast and embossed marks serve people who see little or not at all; the MOB reason (people who wash seated) does not fit.",
+   "correct": "remove MOB; keep BLIND"
+  },
+  {
+   "id": 3760,
+   "key": "s.callh.2",
+   "field": "groups",
+   "problem": "Colour contrast of the call button is for people who see little; only MOB is named.",
+   "correct": "add BLIND (context) with the usual contrast reason"
+  },
+  {
+   "id": 3761,
+   "key": "s.callo",
+   "field": "groups",
+   "problem": "The signals alert caregivers and office staff outside, not a deaf user inside, and \"and/or\" lets them be sound only; the DEAF reason is untrue.",
+   "correct": "remove DEAF; keep MOB"
+  },
+  {
+   "id": 3828,
+   "key": "s.sgseat",
+   "field": "groups",
+   "problem": "The measure itself names people of short stature, and the text speaks of a crowded situation; LPA is missing.",
+   "correct": "add LPA (context): concerns people of short stature, whose eyes are lower"
+  },
+  {
+   "id": 3848,
+   "key": "s.ctl.5",
+   "field": "groups",
+   "problem": "A force limit of 22 N serves people with little hand strength; LMB is missing.",
+   "correct": "add LMB (context) with the reason used for row 3849"
+  },
+  {
+   "id": 3845,
+   "key": "s.ctl.2",
+   "field": "groups",
+   "problem": "The upper reach limit of 1200 mm serves people of short stature as well (the clause is for \"persons with disabilities\"); LPA is missing.",
+   "correct": "add LPA (context): concerns people of short stature, who reach less high"
+  },
+  {
+   "id": 3826,
+   "key": "s.sgsimple",
+   "field": "groups",
+   "problem": "Short, simple, consistent signs plainly serve people with dementia as well as ID.",
+   "correct": "add DEM (context) with the same reason as ID"
+  }
+ ],
+ "missing": [
+  {
+   "clause": "5.8.2.2(b)(iii)",
+   "page": 80,
+   "quote": "mounted not more than 450 mm from the edge of shower seat.",
+   "what": "L-shaped shower rail: <= 450 mm from the edge of the shower seat"
+  },
+  {
+   "clause": "5.8.2.2(c)(ii)",
+   "page": 80,
+   "quote": "mounted between 100 mm and 150 mm from the shower seat.",
+   "what": "upright shower rail: 100 to 150 mm from the shower seat"
+  },
+  {
+   "clause": "5.8.2 Note",
+   "page": 80,
+   "quote": "All dimensions in clause 5.8.2 must be taken from the centreline of the bar.",
+   "what": "how all rail heights and distances in 5.8.2 are measured"
+  },
+  {
+   "clause": "Figure 55",
+   "page": 81,
+   "quote": "1100 Preferred max height",
+   "what": "washroom accessories: preferred greatest height 1100 mm"
+  },
+  {
+   "clause": "5.8.4.2(c)",
+   "page": 81,
+   "quote": "have a notice stating “Emergency Call” prominently affixed next to the push- button or pull-cord.",
+   "what": "notice beside the help button (in a quote, but no row holds it)"
+  },
+  {
+   "clause": "5.8.4.3(a), (b)",
+   "page": 81,
+   "quote": "installed outside the accessible individual washroom, accessible changing room, accessible shower and accessible rooms; and (b) connected to the management office, fire command centre or caregiver’s office.",
+   "what": "where the help-call signals are placed and connected"
+  },
+  {
+   "clause": "5.8.5.1(a)",
+   "page": 81,
+   "quote": "not interfere with the manoeuvring space of wheelchair users while transferring to the water closet;",
+   "what": "washbasin kept out of the space for moving over to the toilet"
+  },
+  {
+   "clause": "5.8.5.1(e)",
+   "page": 82,
+   "quote": "of which a maximum of 480 mm in depth may be under the wash basin;",
+   "what": "overlap of floor space under the washbasin: <= 480 mm"
+  },
+  {
+   "clause": "Figure 56(b)",
+   "page": 82,
+   "quote": "250 min",
+   "what": "depth at foot level under the washbasin in front of the toe space: >= 250 mm (toe space 230 mm further)"
+  },
+  {
+   "clause": "5.8.5.4",
+   "page": 82,
+   "quote": "Where vanity counters are provided, all dimensions relating to height, circulation, knee and toe spaces must be in accordance with clause 5.8.5.1 as specified for basins.",
+   "what": "vanity counters follow the washbasin figures"
+  },
+  {
+   "clause": "5.8.6.2",
+   "page": 83,
+   "quote": "this built-up wall must not extend beyond the sides and top of the water closet",
+   "what": "built-up wall behind the toilet"
+  },
+  {
+   "clause": "5.8.6.3",
+   "page": 83,
+   "quote": "be located between 150 mm and 300 mm from either the front or side edges of the water closet.",
+   "what": "help button or cord: 150 to 300 mm from the front or side edge of the toilet"
+  },
+  {
+   "clause": "5.8.7.1(a)",
+   "page": 84,
+   "quote": "switch controllers are equipped for fail-safe operation;",
+   "what": "motion-sensor lights: fail-safe (in a quote, but no row holds it)"
+  },
+  {
+   "clause": "5.8.8.1(b)",
+   "page": 84,
+   "quote": "be located at the control end of the bathtub between the centreline and the outer edge;",
+   "what": "place of bath taps"
+  },
+  {
+   "clause": "5.8.8.1(c)",
+   "page": 84,
+   "quote": "be 450 mm or less above the bathtub rim, as shown in Figure 53;",
+   "what": "bath taps: <= 450 mm above the bath rim"
+  },
+  {
+   "clause": "5.8.9.1(b)",
+   "page": 84,
+   "quote": "be provided with a hose of 1500 mm long or more;",
+   "what": "shower hose length: >= 1500 mm"
+  },
+  {
+   "clause": "5.8.9.1(c)",
+   "page": 84,
+   "quote": "allow for use in a fixed position.",
+   "what": "hand-held shower head can also be used fixed"
+  },
+  {
+   "clause": "5.8.9.2(a), (c)",
+   "page": 84,
+   "quote": "have a minimum length of 500 mm;",
+   "what": "shower head bar: length >= 500 mm; must not obstruct the grab bars"
+  },
+  {
+   "clause": "5.8.11.1(b)",
+   "page": 85,
+   "quote": "at a distance between 50 mm and 100 mm from the door jamb to the side of the sign;",
+   "what": "sign: 50 to 100 mm from the door jamb"
+  },
+  {
+   "clause": "5.8.11.1(c)",
+   "page": 85,
+   "quote": "where there is no wall space to the latch-side of the door including double-leaf doors, signs must be mounted on the nearest adjacent wall;",
+   "what": "place of the sign where there is no wall at the latch side"
+  },
+  {
+   "clause": "5.8.11.1(d)",
+   "page": 85,
+   "quote": "be mounted at a height between 1200 mm and 1500 mm from the floor level to the centreline of the sign.",
+   "what": "height of tactile toilet signs: 1200 to 1500 mm to the centreline"
+  },
+  {
+   "clause": "5.8.11.3",
+   "page": 85,
+   "quote": "Signs to male and female toilets must comprise: (a) a tactile pictogram or characters in accordance with clause 8.5; and (b) corresponding Braille",
+   "what": "tactile and braille signs at ordinary male and female toilets"
+  },
+  {
+   "clause": "6.2.1",
+   "page": 87,
+   "quote": "At least one designated family car parking lot must be provided near an accessible entrance or lift lobby.",
+   "what": "place of the family parking bay (intent names wheelchairs and walkers)"
+  },
+  {
+   "clause": "7.1.1(b)",
+   "page": 94,
+   "quote": "with seats that do not impede the movement of the wheelchair user.",
+   "what": "seats at the drop-off place of homes (in a quote, but no row holds it)"
+  },
+  {
+   "clause": "Advisory to 7.1.1(b)",
+   "page": 94,
+   "quote": "Seating areas should include designated spaces for wheelchairs. The colour of seats should contrast with their surroundings, avoid causing glare, and feature armrests and backrests",
+   "what": "recommended: wheelchair spaces, contrast, armrests and backrests at seats"
+  },
+  {
+   "clause": "7.1.3",
+   "page": 94,
+   "quote": "has a width of 150 mm or less and a depth of 50 mm or less; and (b) is located along one side of the corridor and adjacent to a wall.",
+   "what": "open drain allowed within the clear width of corridors to homes: width <= 150 mm, depth <= 50 mm (conditions)"
+  },
+  {
+   "clause": "7.2.4",
+   "page": 95,
+   "quote": "the ramp must not extend more than 250 mm from the face of the door and have a gradient in accordance with Table 4.",
+   "what": "ramp at a home entrance: <= 250 mm from the door face"
+  },
+  {
+   "clause": "7.3.3, Table 7",
+   "page": 97,
+   "quote": "The doorway of the bathroom and the minimum clear floor space in front of the doorway must be in accordance with the dimensions in Table 7.",
+   "what": "bathroom doorway of a home: clear width >= 800 mm (smallest in the table)"
+  },
+  {
+   "clause": "7.5.4",
+   "page": 99,
+   "quote": "Doorways to entrances of accessible rooms, guestrooms and serviced apartments must: (a) be level; and (b) have manoeuvring spaces in accordance with clauses 7.2.1 and 7.2.2.",
+   "what": "guest rooms: level entrance; door width 850 mm, 450 and 300 mm beside the door, 1250 x 1500 mm floor space also apply (Figure 69); rows 3800 to 3804 say homes only"
+  },
+  {
+   "clause": "Figure 69",
+   "page": 100,
+   "quote": "Wardrobe with knee recess and no plinth",
+   "what": "wardrobe in a guest room (example drawing)"
+  },
+  {
+   "clause": "7.6.2, 7.7.2",
+   "page": 101,
+   "quote": "at least one room must be accessible, and accessible sanitary and shower/bath facilities must be provided in accordance with clauses 5.2 and 5.7.",
+   "what": "accessible rooms in student hostels and workers’ dormitories, with switches at 7.4 heights"
+  },
+  {
+   "clause": "8.1.2.2(b), (c)",
+   "page": 102,
+   "quote": "be of a sufficient size for visibility, at least 60 mm along the shorter dimension; (c) the symbolised figure must face to the right.",
+   "what": "symbol of access: >= 60 mm; figure faces right"
+  },
+  {
+   "clause": "8.1.2.3, 8.2.1",
+   "page": 102,
+   "quote": "The Symbol of Access must be displayed: (a) outside the building to identify buildings with accessible facilities; and (b) at areas where facilities are provided for persons with disabilities.",
+   "what": "where the symbol of access is shown"
+  },
+  {
+   "clause": "8.3.2",
+   "page": 103,
+   "quote": "Where the location of the designated facility is not obvious or is distant from the approach viewpoints, directional signs incorporating the Symbol of Access, as shown in Figure 71, must be placed along the route",
+   "what": "signs along the route"
+  },
+  {
+   "clause": "8.4.2",
+   "page": 104,
+   "quote": "The size of graphical symbols on signage must be of a sufficient size for visibility, at least 60 mm along the shorter dimension.",
+   "what": "size of symbols on signs: >= 60 mm"
+  },
+  {
+   "clause": "8.5.1.1(a)(i)",
+   "page": 104,
+   "quote": "have a raised relief of at least 1 mm;",
+   "what": "relief of tactile characters: >= 1 mm"
+  },
+  {
+   "clause": "8.5.1.1(a)(ii)",
+   "page": 104,
+   "quote": "are between 16 mm and 50 mm high;",
+   "what": "height of tactile characters: 16 to 50 mm"
+  },
+  {
+   "clause": "8.5.2.2(a), (b)",
+   "page": 105,
+   "quote": "be located directly below the text and arranged with left alignment; (b) where an arrow is used in the sign, provide a small arrow for Braille readers;",
+   "what": "place of braille on a sign, and an arrow to be felt"
+  },
+  {
+   "clause": "Advisory to 8.5",
+   "page": 105,
+   "quote": "TGSI, measuring 600 mm wide by 300 mm deep",
+   "what": "tactile field before a sign: width 600 mm (recommended)"
+  },
+  {
+   "clause": "8.6.3",
+   "page": 106,
+   "quote": "which may overlap the clear floor space by a maximum of 480 mm.",
+   "what": "overlap of knee space and floor space at a counter: <= 480 mm"
+  },
+  {
+   "clause": "Figure 74(b)",
+   "page": 107,
+   "quote": "230 min / 230 min / 250 min / 200 min",
+   "what": "toe space under a counter: 230 mm high, 230 mm deep beyond 250 mm at foot level; 200 mm deep at knee level"
+  },
+  {
+   "clause": "9.2.3(e)",
+   "page": 108,
+   "quote": "contrast in colour with their background.",
+   "what": "control of a powered swing door contrasts with its background"
+  },
+  {
+   "clause": "Advisory to 9.2",
+   "page": 109,
+   "quote": "Operating controls and devices should be designed and installed consistently to facilitate identification and use by persons with disabilities.",
+   "what": "consistent controls (recommended)"
+  },
+  {
+   "clause": "Advisory to 9.2",
+   "page": 109,
+   "quote": "should not be located such that a person, having used the control, needs to move to avoid contact with the door as it opens.",
+   "what": "place of manual controls of powered doors (recommended)"
+  },
+  {
+   "clause": "Advisory to 9.2",
+   "page": 109,
+   "quote": "Controls for power-operated sliding doors should not be mounted on the sliding door. Where it is mounted on the sliding door, the height should be between 800 mm and 1000 mm from the floor level.",
+   "what": "control of a powered sliding door: not on the door; if it is, 800 to 1000 mm high (recommended)"
+  },
+  {
+   "clause": "Figure 75",
+   "page": 109,
+   "quote": "1100 preferred max height",
+   "what": "controls: preferred greatest height 1100 mm"
+  },
+  {
+   "clause": "9.3.1(b)",
+   "page": 110,
+   "quote": "be free of any sharp or abrasive elements;",
+   "what": "handrails without sharp or rough parts (in a quote, but no row holds it)"
+  },
+  {
+   "clause": "9.3.2",
+   "page": 110,
+   "quote": "A recess containing a handrail must extend at least 450 mm above the top of the handrail",
+   "what": "recess for a handrail: >= 450 mm above it"
+  },
+  {
+   "clause": "Figure 77(a)",
+   "page": 111,
+   "quote": "270o min gripping surface",
+   "what": "handrail: gripping surface >= 270 degrees; edge radius R15 min"
+  },
+  {
+   "clause": "9.4.1(a), (b)",
+   "page": 110,
+   "quote": "have adequate resistance to hand slippage; (b) be free of any sharp or abrasive elements;",
+   "what": "grab bars: non-slip, no sharp or rough parts"
+  },
+  {
+   "clause": "9.5.1.3, 9.5.2.2(a)",
+   "page": 111,
+   "quote": "Directional signs in accordance with clause 8.3 must be clearly displayed to direct persons with disabilities to the seating spaces.",
+   "what": "signs to wheelchair places; places \"be clearly identified\" (page 112)"
+  },
+  {
+   "clause": "9.5.3.2",
+   "page": 113,
+   "quote": "The Symbol of Access in accordance with Chapter 8 must be conspicuously displayed on the tables intended for wheelchair users.",
+   "what": "symbol on tables for wheelchair users"
+  },
+  {
+   "clause": "Figure 79",
+   "page": 113,
+   "quote": "1200 min",
+   "what": "wheelchair place at a table: 1200 mm deep, 480 mm of it under the table"
+  },
+  {
+   "clause": "Advisory to 9.6",
+   "page": 115,
+   "quote": "The system should be tested and commissioned in accordance with IEC 60118-4.",
+   "what": "testing of a hearing loop (recommended)"
+  },
+  {
+   "clause": "9.7.1(e)",
+   "page": 115,
+   "quote": "are slip-resistant.",
+   "what": "warning paving is slip-resistant (in the quote of row 3879, not in its value)"
+  }
+ ]
+}
