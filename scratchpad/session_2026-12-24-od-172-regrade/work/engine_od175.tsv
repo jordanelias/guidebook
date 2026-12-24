@@ -1,0 +1,7 @@
+parameter	lens	code	before	after	before, direction supplied	after, direction supplied	differs
+4	identity_code	MOB	('provisional', '◐', None, None, 'mm', 0)	('provisional', '◐', None, None, 'mm', 0)	('provisional', '◐', None, None, 'mm', 0)	('provisional', '◐', None, None, 'mm', 0)	no
+5	identity_code	MOB	('pending', None, None, None, 'mm', 0)	('pending', None, None, None, 'mm', 0)	('provisional', '◐', 2250.0, 2250.0, 'mm', 0)	('provisional', '◐', 2250.0, 2250.0, 'mm', 0)	no
+6	identity_code	MOB	('provisional', '◐', None, 30.0, 'N', 0)	('provisional', '◐', None, 30.0, 'N', 0)	('provisional', '◐', None, 30.0, 'N', 0)	('provisional', '◐', None, 30.0, 'N', 0)	no
+7	identity_code	BLIND	('pending', None, None, None, 's', 1)	('pending', None, None, None, 's', 0)	('stated', '⚠', None, 0.4, 's', 1)	('provisional', '⚠', None, 0.4, 's', 0)	today
+7	identity_code	DEAF	('pending', None, None, None, 's', 0)	('pending', None, None, None, 's', 0)	('stated', '●', 0.4, 0.4, 's', 0)	('stated', '●', 0.6, 0.6, 's', 0)	once a direction is recorded
+9	identity_code	MOB	('pending', None, None, None, 'mm', 0)	('pending', None, None, None, 'mm', 0)	('provisional', '◐', 900.0, 900.0, 'mm', 0)	('provisional', '◐', 900.0, 900.0, 'mm', 0)	no

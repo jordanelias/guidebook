@@ -1,0 +1,41 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-24-od-172-regrade",
+ "artifact": "sessions/session_2026-12-24-od-172-regrade.md",
+ "doctrine_sha": "f6d6e7b",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-24-od-172-regrade.md",
+   "reason": "The record names every source examined, the query that found it, the decision and why, what the engine would answer before and after, and one independent critic (adversarial pass 25) with its findings and their dispositions."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The first migration called the main author of REF-01133 independent; the held addendum calls him the commissioning office's outside adviser. The second migration replaced the wording."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The first account of what future determinations would do counted 40 changed cells and missed 115 held back by an unrecorded direction. The record was corrected after the critic; the rerun with a placeholder direction tried one direction only."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Sources typed as code were judged from title, type and publisher and their texts were not reopened; REF-00997 has no held text. Findings 468 and 507 of earlier passes stay open because no verb closes them. The repairs were not read by a second critic."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "REF-01126 was regraded to grey on the rule alone and the pull request opened before the owner's exception reached this session. A fourth migration restores it; the critic did not read that step."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The owner's answer to OD-175 was applied after the critic, by a fifth migration no critic read, and is not in the ledger from this branch because the brief forbids editing it; its words are in the session record and on both sources."
+  }
+ ],
+ "bias_direction": "The narrow reading looks only at the publisher. It takes a report on platform slopes out of the ordinary research, and leaves the cells it carried alone pending.",
+ "independent_reviewer_counterclaim": "The strongest objection was that the exception was tested on the publisher alone. The owner has since excepted REF-01126 and put the two institute reports at tier 2. What remains open is whether letters and statements of disability organisations follow (OD-176).",
+ "verdict": "DEVIATION-LOGGED"
+}
