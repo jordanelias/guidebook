@@ -1,0 +1,64 @@
+{
+"M": {
+"ref_id": "REF-01175",
+"linked_slug": "acoustics-speech-intelligibility-disability",
+"local_ref_id": "SE-09",
+"dry_run": false
+},
+"H": {
+"ref_id": "REF-01176",
+"linked_slug": "accessible-circulation-geometry",
+"local_ref_id": "SE-09",
+"dry_run": false
+},
+"H.c": {
+"candidate_id": "592",
+"dry_run": false
+},
+"H.r": {
+"candidate_id": 592,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01176",
+"suggested_slug": "accessible-circulation-geometry"
+},
+"H.l": {
+"exec_id": 493,
+"ref_id": "REF-01176",
+"changed": true,
+"edge_added": true,
+"candidates": [
+592
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"M.c": {
+"candidate_id": "593",
+"dry_run": false
+},
+"M.r": {
+"candidate_id": 593,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01175",
+"suggested_slug": "acoustics-speech-intelligibility-disability"
+},
+"M.l": {
+"exec_id": 497,
+"ref_id": "REF-01175",
+"changed": true,
+"edge_added": true,
+"candidates": [
+593
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+}
+}

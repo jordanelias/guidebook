@@ -1,0 +1,214 @@
+{
+ "corrections": {
+  "h.lift90": {
+   "s": "automatic sliding door of a lift",
+   "why": "'Passenger' is not in the source and 'automatic', which is, was left out."
+  },
+  "h.lift80": {
+   "s": "existing door of a lift; accepted",
+   "why": "'Passenger' is not in the source, which says only 'lift'."
+  },
+  "h.liftbbr": {
+   "s": "door of a lift; the building rules as the sheet gives them",
+   "why": "'Passenger' is not in the source, which says only 'lift'."
+  },
+  "h.liftstd": {
+   "s": "door of a lift; the lift standard as the sheet gives it",
+   "why": "'Passenger' is not in the source, which says only 'lift'."
+  },
+  "h.liftrec": {
+   "s": "door of a lift with a car of 1.1 by 1.4 m; recommendation of the lift standard as the sheet gives it",
+   "why": "'Passenger' is not in the source, which says only 'lift'."
+  },
+  "h.pairh": {
+   "s": "double door; the reason one leaf alone must give 80 cm",
+   "why": "The source says this of double doors as such; it does not say here that each leaf is too narrow."
+  },
+  "h.pairo": {
+   "s": "existing double door in which neither leaf alone gives a clear passage of 80 cm",
+   "why": "The requirement not met is that one leaf alone gives 80 cm; 'narrow leaves' blurs it."
+  },
+  "h.niche": {
+   "s": "door whose handle people with limited reach are to be able to reach",
+   "why": "The sentence stands in the caption about people with limited reach getting to the handle, not about opening from a wheelchair in general."
+  },
+  "h.b5a": {
+   "s": "hinged door opening towards the wheelchair; width beside the clear opening on the handle side, wheelchair along the wall, the free floor 1.3 m deep; for a wheelchair of 0.7 by 1.3 m clear of the door's swing; example",
+   "why": "The picture shows the door swinging towards the wheelchair, and the space beside the opening on the handle side; the setting omitted both. By the caption the measure beside the door runs to the clear opening. The space is for a wheelchair of 0.7 by 1.3 m."
+  },
+  "h.b5b": {
+   "s": "hinged door opening towards the wheelchair; depth of the free floor out from the wall, which reaches 1.2 m beside the clear opening on the handle side; for a wheelchair of 0.7 by 1.3 m clear of the door's swing; example",
+   "why": "The picture shows the door swinging towards the wheelchair, and the space beside the opening on the handle side; the setting omitted both. By the caption the measure beside the door runs to the clear opening. The space is for a wheelchair of 0.7 by 1.3 m."
+  },
+  "h.b5c": {
+   "s": "hinged door opening towards the wheelchair; width beside the clear opening on the handle side, wheelchair along the wall, the free floor 1.5 m deep; for a wheelchair of 0.7 by 1.3 m clear of the door's swing; example",
+   "why": "The picture shows the door swinging towards the wheelchair, and the space beside the opening on the handle side; the setting omitted both. By the caption the measure beside the door runs to the clear opening. The space is for a wheelchair of 0.7 by 1.3 m."
+  },
+  "h.b5d": {
+   "s": "hinged door opening towards the wheelchair; depth of the free floor out from the wall, which reaches 1.0 m beside the clear opening on the handle side; for a wheelchair of 0.7 by 1.3 m clear of the door's swing; example",
+   "why": "The picture shows the door swinging towards the wheelchair, and the space beside the opening on the handle side; the setting omitted both. By the caption the measure beside the door runs to the clear opening. The space is for a wheelchair of 0.7 by 1.3 m."
+  },
+  "h.b5e": {
+   "s": "hinged door opening towards the wheelchair; width beside the clear opening on the handle side, wheelchair at right angles to the wall, the free floor 1.7 m deep; for a wheelchair of 0.7 by 1.3 m clear of the door's swing; example",
+   "why": "The picture shows the door swinging towards the wheelchair, and the space beside the opening on the handle side; the setting omitted both. By the caption the measure beside the door runs to the clear opening. The space is for a wheelchair of 0.7 by 1.3 m."
+  },
+  "h.b5f": {
+   "s": "hinged door opening towards the wheelchair; depth of the free floor out from the wall, which reaches 0.7 m beside the clear opening on the handle side; for a wheelchair of 0.7 by 1.3 m clear of the door's swing; example",
+   "why": "The picture shows the door swinging towards the wheelchair, and the space beside the opening on the handle side; the setting omitted both. By the caption the measure beside the door runs to the clear opening. The space is for a wheelchair of 0.7 by 1.3 m."
+  },
+  "h.noback": {
+   "s": "in front of a locked door that has a door opener or closer; above all entrance doors and doors to toilets for people with impaired mobility",
+   "why": "The sentence belongs to the paragraph on doors with an opener or closer, and the toilets named are those for people with impaired mobility."
+  },
+  "h.depends": {
+   "e": "It is therefore not possible to say anything general about what area is needed.",
+   "s": "free area in front of, for example, an entrance door; it depends on the direction of approach, the kind of door, whether it opens automatically and where the opener's control then sits, and whether there are other controls by the door",
+   "why": "'Yta' here is the extent of free floor; 'what surface' can be read as a kind of flooring. The setting left out two of the source's factors."
+  },
+  "h.b8a": {
+   "s": "in front of an entrance door, hinged and opened automatically by a control on the wall beside it, swinging out over the area, reached from the side; width along the wall, the depth being 1.5 m; example, the size changes with where the control sits",
+   "why": "'Opens by itself' hides that the user works a control, whose position decides the size of the area ('öppnas automatiskt med manöverdon'); the door is hinged and in the picture swings out over the area."
+  },
+  "h.b8b": {
+   "s": "in front of an entrance door, hinged and opened automatically by a control on the wall beside it, swinging out over the area, reached from the side; depth, the width being about 2.4 m; example, the size changes with where the control sits",
+   "why": "'Opens by itself' hides that the user works a control, whose position decides the size of the area ('öppnas automatiskt med manöverdon'); the door is hinged and in the picture swings out over the area."
+  },
+  "h.b8c": {
+   "s": "in front of an entrance door, hinged and opened automatically by a control at the side of the area, 1.0 m from the door's swing, the door swinging out over the area, reached from the front; width and depth, each; example, the size changes with where the control sits",
+   "why": "'Opens by itself' hides that the user works a control, whose position decides the size of the area ('öppnas automatiskt med manöverdon'); the door is hinged and in the picture swings out over the area."
+  },
+  "m.s6": {
+   "s": "adults with normal hearing: what they need; annex 2 adds that it is to have the energy to listen for a longer time with good understanding, and to memorise wholly or partly unknown speech",
+   "why": "Annex 2 says 'helt eller delvis okänt' (wholly or partly unknown), and names good intelligibility and memorising."
+  },
+  "m.loopk": {
+   "e": "The advantages of loops of this type, compared with ordinary loops, are first that the magnetic crosstalk between the rooms becomes low and second that the loop field is not so sensitive to direction.",
+   "s": "hearing loops of the uncorrelated type, in several rooms of the clinic",
+   "why": "The source says only 'okorrelerad typ'; 'two uncorrelated fields' is added. 'Dels ... dels' lists two advantages, it does not mean 'to a part'."
+  },
+  "m.long": {
+   "s": "the clinic's large conference room and the rooms meant for group activities for children of preschool age, found soon after moving in to the renovated premises",
+   "why": "The sentence also covers the large conference room."
+  },
+  "m.pot1": {
+   "s": "wooden pot with plastic and wooden utensils, by the picture caption with a piece of camping mat in the bottom, measured 50 cm away; what was done with it is not said; dB(A)",
+   "why": "The caption of picture 6 gives the wooden pot a camping mat in the bottom, which is part of what was changed. The pot was measured with what the table calls 'plastic and wood'."
+  },
+  "m.pot0": {
+   "s": "ceramic pot with metal cutlery, measured 50 cm away; what was done with it is not said; dB(A)",
+   "why": "As with the chair (m.cha0), the source does not say how the noise was made."
+  },
+  "m.cup0": {
+   "s": "kitchen cupboard door without damping strip, measured 50 cm away; what was done with the door is not said; dB(A)",
+   "why": "As with the chair (m.cha0), the source does not say how the noise was made."
+  },
+  "m.cup1": {
+   "s": "kitchen cupboard door with damping strip, measured 50 cm away; what was done with the door is not said; dB(A)",
+   "why": "As with the chair (m.cha1), the source does not say how the noise was made."
+  },
+  "m.floor": {
+   "e": "This means that from the point of view of noise one should have as much soft \"damping matting\" as possible.",
+   "s": "floor; above all where children play with hard materials; for noise only",
+   "why": "'Så mycket ... som möjligt' is amount, not number. The advice is for floors in general, 'speciellt' where children play with hard materials."
+  },
+  "m.floor2": {
+   "s": "floor; rubber and foam-backed coverings beside a soft mat, for damping; no measurement is given",
+   "why": "'By judgment and not by measurement' is the recorder's inference; the source simply gives no measurement."
+  },
+  "m.cheap": {
+   "s": "sound environment in general; stated as a hope of the authors, not as a result",
+   "why": "The source hopes to show this; it is not a result. The value alone drops 'vi hoppas'."
+  },
+  "m.notopt": {
+   "s": "room built to sound class C or better, class C being the least that meets the building rules; the standard as the report quotes it",
+   "why": "The quote says 'class C or better', so the statement is not confined to class C."
+  },
+  "m.m125": {
+   "s": "large children's room of the clinic; the table the report cites for the too long reverberation at low frequencies that the curtains and wall absorbers were bought to remedy; date of measuring not stated; octave band 125 Hz, T20",
+   "why": "The report does tie this table to the untreated rooms: section 2 finds the reverberation 'far too long in the lower frequencies, see annex 2' soon after moving in and then buys the curtains and absorbers to remedy it, and annex 2 introduces the table with the same finding. Only the date is unstated."
+  },
+  "m.m250": {
+   "s": "large children's room of the clinic; the table the report cites for the too long reverberation at low frequencies that the curtains and wall absorbers were bought to remedy; date of measuring not stated; octave band 250 Hz, T20",
+   "why": "The report does tie this table to the untreated rooms: section 2 finds the reverberation 'far too long in the lower frequencies, see annex 2' soon after moving in and then buys the curtains and absorbers to remedy it, and annex 2 introduces the table with the same finding. Only the date is unstated."
+  },
+  "m.m500": {
+   "s": "large children's room of the clinic; the table the report cites for the too long reverberation at low frequencies that the curtains and wall absorbers were bought to remedy; date of measuring not stated; octave band 500 Hz, T20",
+   "why": "The report does tie this table to the untreated rooms: section 2 finds the reverberation 'far too long in the lower frequencies, see annex 2' soon after moving in and then buys the curtains and absorbers to remedy it, and annex 2 introduces the table with the same finding. Only the date is unstated."
+  },
+  "m.m1000": {
+   "s": "large children's room of the clinic; the table the report cites for the too long reverberation at low frequencies that the curtains and wall absorbers were bought to remedy; date of measuring not stated; octave band 1000 Hz, T20",
+   "why": "The report does tie this table to the untreated rooms: section 2 finds the reverberation 'far too long in the lower frequencies, see annex 2' soon after moving in and then buys the curtains and absorbers to remedy it, and annex 2 introduces the table with the same finding. Only the date is unstated."
+  },
+  "m.m2000": {
+   "s": "large children's room of the clinic; the table the report cites for the too long reverberation at low frequencies that the curtains and wall absorbers were bought to remedy; date of measuring not stated; octave band 2000 Hz, T20",
+   "why": "The report does tie this table to the untreated rooms: section 2 finds the reverberation 'far too long in the lower frequencies, see annex 2' soon after moving in and then buys the curtains and absorbers to remedy it, and annex 2 introduces the table with the same finding. Only the date is unstated."
+  },
+  "m.m4000": {
+   "s": "large children's room of the clinic; the table the report cites for the too long reverberation at low frequencies that the curtains and wall absorbers were bought to remedy; date of measuring not stated; octave band 4000 Hz, T20",
+   "why": "The report does tie this table to the untreated rooms: section 2 finds the reverberation 'far too long in the lower frequencies, see annex 2' soon after moving in and then buys the curtains and absorbers to remedy it, and annex 2 introduces the table with the same finding. Only the date is unstated."
+  },
+  "m.vent": {
+   "s": "teaching rooms for up to 50 people, sound class B, noise from ventilation, dB(A); the standard as the report gives it",
+   "why": "The passage is about ventilation noise ('Bullret från ventilationen'); 'installations' is wider than the source here."
+  },
+  "m.ventc": {
+   "s": "teaching rooms for up to 50 people, sound class B, noise from ventilation, dB(C); the standard as the report gives it",
+   "why": "The passage is about ventilation noise ('Bullret från ventilationen'); 'installations' is wider than the source here."
+  },
+  "m.field": {
+   "s": "strength of the interfering magnetic field in a room where a hearing loop or other hearing equipment is to be used; the standard as the report gives it",
+   "why": "The setting never said what is limited: the stray magnetic field that disturbs the loop. Without it the figure reads as the strength of the loop itself."
+  },
+  "m.half": {
+   "s": "gain in signal-to-noise ratio when the speaker goes nearer to the child with hearing loss; the report then says that going from 8 m to 1 m would in theory gain 18 dB",
+   "why": "'Theoretically' is said of the 18 dB from 8 m to 1 m, not of this 6 dB."
+  }
+ },
+ "role_or_comparator": {
+  "m.s30": "Comparator '<=' reverses the meaning: 30 dB is a need that can rise to 30, not a ceiling on the ratio. A room with 35 dB satisfies it. Record as the top of the need ('up to'), or as text; not as an upper limit.",
+  "m.s15": "Same fault as m.s30: 'upp till 15 dB bättre' is the size of a need at its highest, not a limit the ratio must stay under.",
+  "m.all": "Role: the authors state that the measures are also good for people with normal hearing; they ask for nothing. It is a (reassuring, unsupported) finding, as m.sreq is.",
+  "m.cheap": "Role: a hope or statement, not something asked for.",
+  "m.s6": "The attribution to Gustafsson is an inference: the citation stands at the end of the sentence before; neither this sentence nor annex 2 cites a work for 6-9 dB.",
+  "m.mic": "Section is 2 Bakgrund, not 3 Genomförande (heading 3 comes later on p. 4).",
+  "m.long": "Section is 2 Bakgrund, not 3 Genomförande.",
+  "m.two": "Section is 2 Bakgrund, not 3 Genomförande.",
+  "m.diff": "Section is 2 Bakgrund, not 3 Genomförande.",
+  "m.curt": "Section is 2 Bakgrund, not 3 Genomförande.",
+  "m.face": "Holds a figure with no unit or comparator: 500 lux, >= ('minst').",
+  "m.lux": "Holds two figures in one value with no unit or comparator: 300 lux >= general lighting; 500 lux >= writing surface.",
+  "m.blind": "Holds a figure with no unit: 600 lux, =.",
+  "m.field": "Holds a figure with no unit or comparator: -47 dB(A) relative to 1 A/m, <=.",
+  "m.half": "Holds a figure with no unit: 6 dB, =.",
+  "h.b6": "Values right by the page image. The free length of 1.3 m along the corridor before the door, in the same picture, is not recorded.",
+  "h.o70": "Swedish quote carries an OCR error: the page image reads 'manöverdon', not 'manöverdan'. Same in h.o100 and h.tog."
+ },
+ "missing": [
+  "REF-01176 p. 6: 'Dörren måste kunna öppnas minst 90 grader.' — a figure of the source's own (>= 90 degrees), held only in the setting of h.open90.",
+  "REF-01176 p. 4: 'Vid dörrar med dörröppnare/dörrstängare behövs inget utrymme runt dörren för att personer som använder rullstol ska kunna nå dörrhandtaget eller vända för att stänga dörren. Ett utrymme för att vända kan ändå behövas.' — reassuring finding with its limit: an opener removes the need for space to reach the handle or turn to close, though turning space can still be needed.",
+  "REF-01176 p. 3: 'En rullstol med måttet 0,7 x 1,3 meter måste alltså få plats utanför dörrens svepyta. (Kan vara problem i små avgränsade utrymmen, till exempel förrum till toalett, vilplan och framför hiss med slagdörr.)' — the wheelchair size behind all of figure 5, and the places where the barrier arises.",
+  "REF-01176 p. 3: 'Dörrens handtag ska kunna nås från en rullstol.' — the requirement that h.opener is the fallback for.",
+  "REF-01176 p. 4: 'Om ytan framför dörren är liten (...) kan det kompenseras genom att dörröppningen görs bredare.' — the trade between floor area and door width, also for furnished rooms; h.wider covers narrow corridors only.",
+  "REF-01176 p. 2: 'Där ska också finnas plats för manöverdon, placerade så att de kan nås från rullstolen.' — controls are to be reachable from the wheelchair, on the level surface.",
+  "REF-01176 p. 5, picture 7: control on the wall beside the door 'min 0,7 helst 1,0' from the door opening (and from the corner) — a figure beside the 1 m of h.set1; the text's 'även om de sitter 70 centimeter från dörrens framkant' (h.guide) rests on it.",
+  "REF-01176 p. 4, picture 6: 1,3 m free length along the corridor before the door — third measure of the picture, unrecorded.",
+  "REF-01176 p. 6, picture 8: 0,1 m beyond the open door leaf; lower picture min 0,7 m beside the opening and 1,0 m from the control to the door's swing — measures in the quote with no item.",
+  "REF-01176 p. 6: 'Om det finns en neråtgående trappa kan ytan behöva utökas cirka 40-50 centimeter framför trappan.' — softer wording ('may need', 'about') than h.zone on p. 2.",
+  "REF-01175 p. 3: 'Det har också visat sig att barn har svårare än vuxna att höra i dålig akustisk miljö.' (p. 13: 'Vuxna kan höra mycket bättre än barn i buller.') — harm to children as such.",
+  "REF-01175 p. 3: 'Har det hörselskadade barnet/ungdomen annat hemspråk skall man lägga till 5 dB, alltså upp till 20 dB S/N (Gustafsson 2009).' — the added need of children with hearing loss who speak another language at home; the 30 dB sum depends on it.",
+  "REF-01175 p. 13: 'barn bör ha upp till 5 dB bättre SNR jämfört med vuxna (...) Ytterligare 10 dB skall läggas till om barnet har en hörselnedsättning' — splits the 15 dB into 5 for being a child and 10 for hearing loss.",
+  "REF-01175 p. 13: 'Ju lägre SNR ju svårare blir det att uppfatta tal.' — harm in direct form.",
+  "REF-01175 p. 12: 'Bullret från ventilationen i rummen är lågt. (...) Det är lägre (= bättre) i alla våra rum.' — reassuring finding: the clinic's ventilation met the class B limits.",
+  "REF-01175 p. 12: 'Vid mätningar i stora barnrummet var efterklangstiden för lång vid de lägre frekvenserna' — though the mean of the tabled 250-4000 Hz values is under the 0.5 s of class B; a mean hides the low-frequency fault.",
+  "REF-01175 p. 12: 'För optimering krävs att riktlinjer enligt 5.5 uppfylls, att ljudnivå från installationer och trafik, speciellt maximalnivån, uppfyller klass B eller bättre' — m.short records only the reverberation part of the condition for people with hearing loss.",
+  "REF-01175 p. 3: 'Så långt som möjligt skall den nya akustiknormen Svensk standard SS 25268:2007 följas' — the report's own recommendation of the standard.",
+  "REF-01175 p. 3: 'Teknik är nödvändigt - men inte tillräckligt!' (Heiling 1999) — hearing equipment does not replace a good room and aware staff.",
+  "REF-01175 p. 4: 'Vi vet att det är av extra vikt att ha en bra ljus- och ljudmiljö när man har en hörselnedsättning och använder hörhjälpmedel (Bergqvist 2001, Dravins 2005, Coniavitis 2006-2007).' — cited finding on light as well as sound.",
+  "REF-01175 p. 9: light on the table 760 lux with all lamps at full and no sun, 33 lux dimmed to the least, 6 lux with lamps off; at the window 25 600 lux in full sun, 2 100 with curtains — only the 600 lux is an item (two others sit in its setting); the 760 lux bears on the 300 and 500 lux asked for.",
+  "REF-01175 p. 13: 'Så teoretiskt skulle man från att stå 8 meter från barnet gå till 1 meter från barnet vinna 18 dB!' — second figure for distance, marked theoretical.",
+  "REF-01175 p. 7: 'Kökslådor med lösa redskap förseddes med en gummimatta i botten' and 'Det befintliga jalusiskåpet (...) gav för mycket buller och ersattes med ett skåp med vanliga luckor' — two further measures.",
+  "REF-01175 p. 5: 'Det andra försågs med bordsfilt och vaxduk.' — table felt and oilcloth, the cheaper way beside a new top; not measured.",
+  "REF-01175 p. 8-9: thick mat under the toys, metal cars replaced by plastic, noisy storage boxes discarded or lined, strips and pads on play furniture — further noise measures.",
+  "REF-01175 p. 10: 'det är en fördel att ha en liten grupp som fortlöpande arbetar just mot att ljudmiljön skall bli så bra som möjligt' — upkeep and purchasing (chairs that scrape, doors that slam, computers, projectors)."
+ ]
+}

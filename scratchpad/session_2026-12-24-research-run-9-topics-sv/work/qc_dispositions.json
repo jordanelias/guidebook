@@ -1,0 +1,54 @@
+{
+ "696": {
+  "disposition": "REPAIRED",
+  "reason": "Right. The clauses ask for any assistive listening system, a loop, radio, infrared or wire. New provision 'Assistive listening systems' (TERM-399); 2531, 2533 and 2640 withdrawn and written again there as 2687, 2688, 2689. Rows of earlier runs with the same fault are named in GAP-885."
+ },
+ "697": {
+  "disposition": "REPAIRED",
+  "reason": "Right on the day: nobody but the writer had read them. All 266 rows of the run and the 20 older ones have now been read against their clauses by a second instance. No value, unit, comparator or clause was wrong. Eight settings had lost a condition or exception and were completed (184, 2359, 2360, 2361, 2385, 2493, 2519, 2567), 234 had none and got one, and wrong subjects and links were corrected under 698, 701, 702 and 704."
+ },
+ "698": {
+  "disposition": "REPAIRED",
+  "reason": "Right. 2532 withdrawn and written again as 2690 under a new parameter, internally generated noise (110). The 10 dB above the surrounding noise has two rows (2691, 2692). Parameter 107 now rests on the report's sentence about speech and room noise."
+ },
+ "699": {
+  "disposition": "REPAIRED",
+  "reason": "Right in the main. Twenty-one rows added: 2700 to 2720 (785, 205, 840, 305, 1370 mm and others, and the 180 degree view), and the vision panel (2387) is a figure now, 2721, under a new parameter. GAP-882 corrected: it names what still lacks a parameter, urinals and the handrail gap among it. Not accepted: that every measure held in words must be a figure (the lengths of grab bars, the 610 mm platform strip, an eye height); the declination of TERM-149 stays, because the glass is the element and its height is now a parameter of its own. The lux figures wait on GAP-447."
+ },
+ "700": {
+  "disposition": "REPAIRED",
+  "reason": "Right. Harm rows 2722 (earpieces), 2723 (valves behind a toilet), 2724 (entrapment between handrails), 2726 (text telephone and wheelchair user), and claim 2725 (no reaching across burners). Conflict CONF-0005 records the telephone. The harm flags of candidates 594, 606 and 609 raised."
+ },
+ "701": {
+  "disposition": "REPAIRED",
+  "reason": "Right. GAP-884 corrected: 702.1 names no group and lowers the 120 dBA of NFPA 72. The links to deaf people on the three ceilings (2408, 2431, 2520) withdrawn, their reasons rewritten, and a link to people whom loud sound hurts added."
+ },
+ "702": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted in part. 2486: links to larger bodies withdrawn, reasons rewritten. 2566, 2594, 2448, 2449: reasons rewritten, two wrong links withdrawn. 2623: the guiding path is a context now, not a name. Not accepted: that words such as cane, Braille, wheelchair space or a loose grip are only objects; the instructions allow this basis where the clause names the users, the function or the need, and these do. One sentence of the door sheet as context for its other rows also stands: the sheet is about wheelchair users throughout."
+ },
+ "703": {
+  "disposition": "REPAIRED",
+  "reason": "Right. The report works out the 30 dB itself and calls it a requirement, on p. 3 and p. 13. 2637 is its claim now, at its grade, tied to the two figures it is summed from. The 15 and 20 dB stay findings. The 5 dB and 10 dB of annex 2 have rows (2727, 2728)."
+ },
+ "704": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted but for one point. New parameters: slope of a level floor area (2693, 2694), changes in level (2695 to 2697), vehicular pull-up space (2698, 2699). The clause of parameter 103 corrected. Not accepted for 2484: the thickness of a grab bar is the same quantity on the same scale as that of a handrail, so it stays and the definition of parameter 51 names both."
+ },
+ "705": {
+  "disposition": "REPAIRED",
+  "reason": "Right in the main. The heading of 2583 to 2594 corrected; the 90 degrees has a row and a term of its own (2732, for 2628); the misread word corrected from the page in 2729, 2730, 2731 (for 2618, 2619, 2620); the 1.3 m of Bild 6 added (2733). Not accepted: a row for the 0.7 by 1.3 m wheelchair, which is the size of a device and stands in the settings that depend on it."
+ },
+ "706": {
+  "disposition": "REPAIRED",
+  "reason": "Right. CON-0043 says 85 to 95 dB(A) from ordinary furniture and 50 to 80 from the quieter kind; the list has thirteen works; 2684 is stated and not measured."
+ },
+ "707": {
+  "disposition": "REPAIRED",
+  "reason": "Right. 2240 and 2241 credit nobody, as 2238 in the same paragraph; their origin is untraced again. The standard presumed stays named, and the notes say that it is presumed."
+ },
+ "708": {
+  "disposition": "REPAIRED",
+  "reason": "Right. Nothing held it open: every confirmed finding of pass 32 has a disposition, and the two others are one kept for the owner (679) and one not attacked (695), as in passes closed before. Closed with the verb."
+ }
+}

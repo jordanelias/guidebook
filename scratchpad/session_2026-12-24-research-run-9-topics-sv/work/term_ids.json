@@ -1,0 +1,1623 @@
+{
+"pile.obs": {
+"observation_id": 739,
+"created": true,
+"verbatim": "scoped"
+},
+"pile.term": {
+"term_id": "TERM-366",
+"canonical_en": "pile height",
+"adjudication_id": 756,
+"from_surface_form": "Pile height",
+"from_ref_id": "REF-00987",
+"form_id": 2894,
+"form": "Pile height",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"pile.par": {
+"parameter_id": 99,
+"term_id": "TERM-366",
+"canonical_en": "pile height",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 756,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "302.2",
+"quantity_kind_ref_id": "REF-00987",
+"quantity_kind_quote": "Pile height shall be ½ inch (13 mm) maximum.",
+"dry_run": false
+},
+"closing.obs": {
+"observation_id": 740,
+"created": true,
+"verbatim": "scoped"
+},
+"closing.term": {
+"term_id": "TERM-367",
+"canonical_en": "closing speed",
+"adjudication_id": 757,
+"from_surface_form": "closing speed",
+"from_ref_id": "REF-00987",
+"form_id": 2895,
+"form": "closing speed",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"closing.par": {
+"parameter_id": 100,
+"term_id": "TERM-367",
+"canonical_en": "closing speed",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 757,
+"outcome": "NAMES-NEW",
+"quantity_kind": "time",
+"quantity_kind_source_url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "404.2.8",
+"quantity_kind_ref_id": "REF-00987",
+"quantity_kind_quote": "the time required to move the door to a position of 12 degrees from the latch is 5 seconds minimum.",
+"dry_run": false
+},
+"hoist.obs": {
+"observation_id": 741,
+"created": true,
+"verbatim": "scoped"
+},
+"hoist.term": {
+"term_id": "TERM-368",
+"canonical_en": "Platform to Hoistway Clearance",
+"adjudication_id": 758,
+"from_surface_form": "Platform to Hoistway Clearance",
+"from_ref_id": "REF-00987",
+"form_id": 2896,
+"form": "Platform to Hoistway Clearance",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"hoist.par": {
+"parameter_id": 101,
+"term_id": "TERM-368",
+"canonical_en": "Platform to Hoistway Clearance",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 758,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "407.4.3",
+"quantity_kind_ref_id": "REF-00987",
+"quantity_kind_quote": "407.4.3 Platform to Hoistway Clearance. The clearance between the car platform sill and the edge of any hoistway landing shall be 1¼ inch (32 mm) maximum.",
+"dry_run": false
+},
+"mirror.obs": {
+"observation_id": 742,
+"created": true,
+"verbatim": "scoped"
+},
+"mirror.term": {
+"term_id": "TERM-369",
+"canonical_en": "bottom edge of the reflecting surface",
+"adjudication_id": 759,
+"from_surface_form": "bottom edge of the reflecting surface",
+"from_ref_id": "REF-00987",
+"form_id": 2897,
+"form": "bottom edge of the reflecting surface",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"mirror.par": {
+"parameter_id": 102,
+"term_id": "TERM-369",
+"canonical_en": "bottom edge of the reflecting surface",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 759,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "603.3",
+"quantity_kind_ref_id": "REF-00987",
+"quantity_kind_quote": "Mirrors located above lavatories or countertops shall be installed with the bottom edge of the reflecting surface 40 inches (1015 mm) maximum above the finish floor or ground.",
+"dry_run": false
+},
+"shower.obs": {
+"observation_id": 743,
+"created": true,
+"verbatim": "scoped"
+},
+"shower.term": {
+"term_id": "TERM-370",
+"canonical_en": "Shower Compartment Size",
+"adjudication_id": 760,
+"from_surface_form": "Shower Compartment Size",
+"from_ref_id": "REF-00987",
+"form_id": 2898,
+"form": "Shower Compartment Size",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"shower.par": {
+"parameter_id": 103,
+"term_id": "TERM-370",
+"canonical_en": "Shower Compartment Size",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 760,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "Figure 608.2.1",
+"quantity_kind_ref_id": "REF-00987",
+"quantity_kind_quote": "Transfer type shower compartments shall be 36 inches (915 mm) by 36 inches (915 mm) clear inside dimensions",
+"dry_run": false
+},
+"transfer.obs": {
+"observation_id": 744,
+"created": true,
+"verbatim": "scoped"
+},
+"transfer.term": {
+"term_id": "TERM-371",
+"canonical_en": "Transfer Height",
+"adjudication_id": 761,
+"from_surface_form": "Transfer Height",
+"from_ref_id": "REF-00987",
+"form_id": 2899,
+"form": "Transfer Height",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"transfer.par": {
+"parameter_id": 104,
+"term_id": "TERM-371",
+"canonical_en": "Transfer Height",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 761,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "1002.5.2",
+"quantity_kind_ref_id": "REF-00987",
+"quantity_kind_quote": "Transfer Height. The height of amusement ride seats designed for transfer shall be 14 inches (355 mm) minimum and 24 inches (610 mm) maximum",
+"dry_run": false
+},
+"barsp.obs": {
+"observation_id": 745,
+"created": true,
+"verbatim": "scoped"
+},
+"barsp.term": {
+"term_id": "TERM-372",
+"canonical_en": "space between the wall and the grab bar",
+"adjudication_id": 762,
+"from_surface_form": "space between the wall and the grab bar",
+"from_ref_id": "REF-00987",
+"form_id": 2900,
+"form": "space between the wall and the grab bar",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"barsp.par": {
+"parameter_id": 105,
+"term_id": "TERM-372",
+"canonical_en": "space between the wall and the grab bar",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 762,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "609.3",
+"quantity_kind_ref_id": "REF-00987",
+"quantity_kind_quote": "The space between the wall and the grab bar shall be 1½ inches (38 mm).",
+"dry_run": false
+},
+"signal.obs": {
+"observation_id": 746,
+"created": true,
+"verbatim": "scoped"
+},
+"signal.term": {
+"term_id": "TERM-373",
+"canonical_en": "Signal Level",
+"adjudication_id": 763,
+"from_surface_form": "Signal Level",
+"from_ref_id": "REF-00987",
+"form_id": 2901,
+"form": "Signal Level",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"signal.par": {
+"parameter_id": 106,
+"term_id": "TERM-373",
+"canonical_en": "Signal Level",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 763,
+"outcome": "NAMES-NEW",
+"quantity_kind": "sound_level",
+"quantity_kind_source_url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "407.4.8.2.2",
+"quantity_kind_ref_id": "REF-00987",
+"quantity_kind_quote": "407.4.8.2.2 Signal Level. The verbal annunciator shall be 10 dB minimum above ambient, but shall not exceed 80 dB, measured at the annunciator.",
+"dry_run": false
+},
+"snr.obs": {
+"observation_id": 747,
+"created": true,
+"verbatim": "scoped"
+},
+"snr.term": {
+"term_id": "TERM-374",
+"canonical_en": "signal-to-noise ratio",
+"adjudication_id": 764,
+"from_surface_form": "signal-to-noise ratio",
+"from_ref_id": "REF-00987",
+"form_id": 2902,
+"form": "signal-to-noise ratio",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [
+{
+"term_id": "TERM-050",
+"form_id": 1089
+}
+],
+"dry_run": false
+},
+"snr.par": {
+"parameter_id": 107,
+"term_id": "TERM-374",
+"canonical_en": "signal-to-noise ratio",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 764,
+"outcome": "NAMES-NEW",
+"quantity_kind": "sound_level",
+"quantity_kind_source_url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+"quantity_kind_source_page": null,
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": "706.5",
+"quantity_kind_ref_id": "REF-00987",
+"quantity_kind_quote": "The signal-to-noise ratio for internally generated noise in assistive listening systems shall be 18 dB minimum.",
+"dry_run": false
+},
+"kick.obs": {
+"observation_id": 748,
+"created": true,
+"verbatim": "scoped"
+},
+"kick.term": {
+"term_id": "TERM-375",
+"canonical_en": "smooth surface on the push side",
+"adjudication_id": 765,
+"from_surface_form": "smooth surface on the push side",
+"from_ref_id": "REF-00987",
+"form_id": 2903,
+"form": "smooth surface on the push side",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"kick.decl": {
+"term_id": "TERM-375",
+"canonical_en": "smooth surface on the push side",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-9-topics-sv",
+"dry_run": false
+},
+"pipes.obs": {
+"observation_id": 749,
+"created": true,
+"verbatim": "scoped"
+},
+"pipes.term": {
+"term_id": "TERM-376",
+"canonical_en": "Exposed Pipes and Surfaces",
+"adjudication_id": 766,
+"from_surface_form": "Exposed Pipes and Surfaces",
+"from_ref_id": "REF-00987",
+"form_id": 2904,
+"form": "Exposed Pipes and Surfaces",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"pipes.decl": {
+"term_id": "TERM-376",
+"canonical_en": "Exposed Pipes and Surfaces",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-9-topics-sv",
+"dry_run": false
+},
+"signside.obs": {
+"observation_id": 750,
+"created": true,
+"verbatim": "scoped"
+},
+"signside.term": {
+"term_id": "TERM-377",
+"canonical_en": "alongside the door at the latch side",
+"adjudication_id": 767,
+"from_surface_form": "alongside the door at the latch side",
+"from_ref_id": "REF-00987",
+"form_id": 2905,
+"form": "alongside the door at the latch side",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"signside.decl": {
+"term_id": "TERM-377",
+"canonical_en": "alongside the door at the latch side",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-9-topics-sv",
+"dry_run": false
+},
+"bgcontrast.obs": {
+"observation_id": 751,
+"created": true,
+"verbatim": "scoped"
+},
+"bgcontrast.term": {
+"term_id": "TERM-378",
+"canonical_en": "contrast with their background",
+"adjudication_id": 768,
+"from_surface_form": "contrast with their background",
+"from_ref_id": "REF-00987",
+"form_id": 2906,
+"form": "contrast with their background",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"bgcontrast.decl": {
+"term_id": "TERM-378",
+"canonical_en": "contrast with their background",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-9-topics-sv",
+"dry_run": false
+},
+"volume.obs": {
+"observation_id": 752,
+"created": true,
+"verbatim": "scoped"
+},
+"volume.term": {
+"term_id": "TERM-379",
+"canonical_en": "volume controls",
+"adjudication_id": 769,
+"from_surface_form": "volume controls",
+"from_ref_id": "REF-00987",
+"form_id": 2907,
+"form": "volume controls",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"volume.decl": {
+"term_id": "TERM-379",
+"canonical_en": "volume controls",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-9-topics-sv",
+"dry_run": false
+},
+"speech.obs": {
+"observation_id": 753,
+"created": true,
+"verbatim": "scoped"
+},
+"speech.term": {
+"term_id": "TERM-380",
+"canonical_en": "Speech Output",
+"adjudication_id": 770,
+"from_surface_form": "Speech Output",
+"from_ref_id": "REF-00987",
+"form_id": 2908,
+"form": "Speech Output",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"speech.decl": {
+"term_id": "TERM-380",
+"canonical_en": "Speech Output",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-9-topics-sv",
+"dry_run": false
+},
+"nosing.obs": {
+"observation_id": 754,
+"created": true,
+"verbatim": "scoped"
+},
+"nosing.term": {
+"term_id": "TERM-381",
+"canonical_en": "visual contrast on tread nosings",
+"adjudication_id": 771,
+"from_surface_form": "visual contrast on tread nosings",
+"from_ref_id": "REF-00987",
+"form_id": 2909,
+"form": "visual contrast on tread nosings",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"nosing.decl": {
+"term_id": "TERM-381",
+"canonical_en": "visual contrast on tread nosings",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-9-topics-sv",
+"dry_run": false
+},
+"reopen.obs": {
+"observation_id": 755,
+"created": true,
+"verbatim": "scoped"
+},
+"reopen.term": {
+"term_id": "TERM-382",
+"canonical_en": "reopening device",
+"adjudication_id": 772,
+"from_surface_form": "reopening device",
+"from_ref_id": "REF-00987",
+"form_id": 2910,
+"form": "reopening device",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"reopen.decl": {
+"term_id": "TERM-382",
+"canonical_en": "reopening device",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-9-topics-sv",
+"dry_run": false
+},
+"back.obs": {
+"observation_id": 756,
+"created": true,
+"verbatim": "scoped"
+},
+"back.term": {
+"term_id": "TERM-383",
+"canonical_en": "back support",
+"adjudication_id": 773,
+"from_surface_form": "back support",
+"from_ref_id": "REF-00987",
+"form_id": 2911,
+"form": "back support",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"back.decl": {
+"term_id": "TERM-383",
+"canonical_en": "back support",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-9-topics-sv",
+"dry_run": false
+},
+"pool.obs": {
+"observation_id": 757,
+"created": true,
+"verbatim": "scoped"
+},
+"pool.term": {
+"term_id": "TERM-384",
+"canonical_en": "accessible means of entry",
+"adjudication_id": 774,
+"from_surface_form": "accessible means of entry",
+"from_ref_id": "REF-00987",
+"form_id": 2912,
+"form": "accessible means of entry",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"pool.decl": {
+"term_id": "TERM-384",
+"canonical_en": "accessible means of entry",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-9-topics-sv",
+"dry_run": false
+},
+"companion.obs": {
+"observation_id": 758,
+"created": true,
+"verbatim": "scoped"
+},
+"companion.term": {
+"term_id": "TERM-385",
+"canonical_en": "companion seat",
+"adjudication_id": 775,
+"from_surface_form": "companion seat",
+"from_ref_id": "REF-00987",
+"form_id": 2913,
+"form": "companion seat",
+"form_language": "en",
+"form_attestation": "instrument",
+"seed_matches": [],
+"dry_run": false
+},
+"companion.decl": {
+"term_id": "TERM-385",
+"canonical_en": "companion seat",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-9-topics-sv",
+"dry_run": false
+},
+"eTurn.obs": {
+"observation_id": 759,
+"created": true,
+"verbatim": "scoped"
+},
+"eTurn.adj": {
+"adjudication_id": 776,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"eTurn.alias": {
+"term_id": "TERM-003",
+"alias": "Turning Space",
+"language": "en",
+"route": "observation",
+"form_id": 2914,
+"alias_type": "SYNONYM",
+"jurisdiction": "USA",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"eClear.obs": {
+"observation_id": 760,
+"created": true,
+"verbatim": "scoped"
+},
+"eClear.adj": {
+"adjudication_id": 777,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"eClear.alias": {
+"term_id": "TERM-168",
+"alias": "Clear Floor or Ground Space",
+"language": "en",
+"route": "observation",
+"form_id": 2915,
+"alias_type": "SYNONYM",
+"jurisdiction": "USA",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"eRun.obs": {
+"observation_id": 761,
+"created": true,
+"verbatim": "scoped"
+},
+"eRun.adj": {
+"adjudication_id": 778,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"eRun.alias": {
+"term_id": "TERM-199",
+"alias": "Running Slope",
+"language": "en",
+"route": "observation",
+"form_id": 2916,
+"alias_type": "BROADER",
+"jurisdiction": "USA",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"eProt.obs": {
+"observation_id": 762,
+"created": true,
+"verbatim": "scoped"
+},
+"eProt.adj": {
+"adjudication_id": 779,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"eProt.alias": {
+"term_id": "TERM-242",
+"alias": "Protrusion Limits",
+"language": "en",
+"route": "observation",
+"form_id": 2917,
+"alias_type": "SYNONYM",
+"jurisdiction": "USA",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"eVert.obs": {
+"observation_id": 763,
+"created": true,
+"verbatim": "scoped"
+},
+"eVert.adj": {
+"adjudication_id": 780,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"eVert.alias": {
+"term_id": "TERM-061",
+"alias": "Vertical Clearance",
+"language": "en",
+"route": "observation",
+"form_id": 2918,
+"alias_type": "SYNONYM",
+"jurisdiction": "USA",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"eForce.obs": {
+"observation_id": 764,
+"created": true,
+"verbatim": "scoped"
+},
+"eForce.adj": {
+"adjudication_id": 781,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"eForce.alias": {
+"term_id": "TERM-005",
+"alias": "Opening Force",
+"language": "en",
+"route": "observation",
+"form_id": 2919,
+"alias_type": "NARROWER",
+"jurisdiction": "USA",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"eThr.obs": {
+"observation_id": 765,
+"created": true,
+"verbatim": "scoped"
+},
+"eThr.adj": {
+"adjudication_id": 782,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"eThr.alias": {
+"term_id": "TERM-107",
+"alias": "Thresholds",
+"language": "en",
+"route": "observation",
+"form_id": 2920,
+"alias_type": "BROADER",
+"jurisdiction": "USA",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"ePass.obs": {
+"observation_id": 766,
+"created": true,
+"verbatim": "scoped"
+},
+"ePass.adj": {
+"adjudication_id": 783,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"ePass.alias": {
+"term_id": "TERM-188",
+"alias": "Passing Spaces",
+"language": "en",
+"route": "observation",
+"form_id": 2921,
+"alias_type": "BROADER",
+"jurisdiction": "USA",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"eAisle.obs": {
+"observation_id": 767,
+"created": true,
+"verbatim": "scoped"
+},
+"eAisle.adj": {
+"adjudication_id": 784,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"eAisle.alias": {
+"term_id": "TERM-359",
+"alias": "access aisle",
+"language": "en",
+"route": "observation",
+"form_id": 2922,
+"alias_type": "SYNONYM",
+"jurisdiction": "USA",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"eExt.obs": {
+"observation_id": 768,
+"created": true,
+"verbatim": "scoped"
+},
+"eExt.adj": {
+"adjudication_id": 785,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"eExt.alias": {
+"term_id": "TERM-173",
+"alias": "Handrail Extensions",
+"language": "en",
+"route": "observation",
+"form_id": 2923,
+"alias_type": "SYNONYM",
+"jurisdiction": "USA",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"eCar.obs": {
+"observation_id": 769,
+"created": true,
+"verbatim": "scoped"
+},
+"eCar.adj": {
+"adjudication_id": 786,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"eCar.alias": {
+"term_id": "TERM-356",
+"alias": "Car Dimensions",
+"language": "en",
+"route": "observation",
+"form_id": 2924,
+"alias_type": "SYNONYM",
+"jurisdiction": "USA",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"eALS.obs": {
+"observation_id": 770,
+"created": true,
+"verbatim": "scoped"
+},
+"eALS.adj": {
+"adjudication_id": 787,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"eALS.alias": {
+"term_id": "TERM-006",
+"alias": "Assistive Listening System",
+"language": "en",
+"route": "observation",
+"form_id": 2925,
+"alias_type": "BROADER",
+"jurisdiction": "USA",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"eVis.obs": {
+"observation_id": 771,
+"created": true,
+"verbatim": "scoped"
+},
+"eVis.adj": {
+"adjudication_id": 788,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"eVis.alias": {
+"term_id": "TERM-013",
+"alias": "visible alarms",
+"language": "en",
+"route": "observation",
+"form_id": 2926,
+"alias_type": "SYNONYM",
+"jurisdiction": "USA",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"eWork.obs": {
+"observation_id": 772,
+"created": true,
+"verbatim": "scoped"
+},
+"eWork.adj": {
+"adjudication_id": 789,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"eWork.alias": {
+"term_id": "TERM-112",
+"alias": "kitchen work surface",
+"language": "en",
+"route": "observation",
+"form_id": 2927,
+"alias_type": "BROADER",
+"jurisdiction": "USA",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"eRide.obs": {
+"observation_id": 773,
+"created": true,
+"verbatim": "scoped"
+},
+"eRide.adj": {
+"adjudication_id": 790,
+"outcome": "NOT-OURS",
+"contested": false
+},
+"hWidth.obs": {
+"observation_id": 774,
+"created": true,
+"verbatim": "scoped"
+},
+"hWidth.adj": {
+"adjudication_id": 791,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"hWidth.alias": {
+"term_id": "TERM-021",
+"alias": "fria passagemåttet",
+"language": "sv",
+"route": "observation",
+"form_id": 2928,
+"alias_type": "SYNONYM",
+"jurisdiction": "SWE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"hMan.obs": {
+"observation_id": 775,
+"created": true,
+"verbatim": "scoped"
+},
+"hMan.adj": {
+"adjudication_id": 792,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"hMan.alias": {
+"term_id": "TERM-168",
+"alias": "Manöverutrymme",
+"language": "sv",
+"route": "observation",
+"form_id": 2929,
+"alias_type": "SYNONYM",
+"jurisdiction": "SWE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [
+{
+"term_id": "TERM-003",
+"form_id": 773
+}
+],
+"dry_run": false
+},
+"hTurn.obs": {
+"observation_id": 776,
+"created": true,
+"verbatim": "scoped"
+},
+"hTurn.adj": {
+"adjudication_id": 793,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"hTurn.alias": {
+"term_id": "TERM-003",
+"alias": "Vändmåttet",
+"language": "sv",
+"route": "observation",
+"form_id": 2930,
+"alias_type": "SYNONYM",
+"jurisdiction": "SWE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"hOpen.obs": {
+"observation_id": 777,
+"created": true,
+"verbatim": "scoped"
+},
+"hOpen.adj": {
+"adjudication_id": 794,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"hOpen.alias": {
+"term_id": "TERM-130",
+"alias": "dörröppnare",
+"language": "sv",
+"route": "observation",
+"form_id": 2931,
+"alias_type": "BROADER",
+"jurisdiction": "SWE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"hCtrl.obs": {
+"observation_id": 778,
+"created": true,
+"verbatim": "scoped"
+},
+"hCtrl.adj": {
+"adjudication_id": 795,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"hCtrl.alias": {
+"term_id": "TERM-167",
+"alias": "Manöverdon",
+"language": "sv",
+"route": "observation",
+"form_id": 2932,
+"alias_type": "SYNONYM",
+"jurisdiction": "SWE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"hSlide.obs": {
+"observation_id": 779,
+"created": true,
+"verbatim": "scoped"
+},
+"hSlide.adj": {
+"adjudication_id": 796,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"hSlide.alias": {
+"term_id": "TERM-250",
+"alias": "skjutdörrar",
+"language": "sv",
+"route": "observation",
+"form_id": 2933,
+"alias_type": "SYNONYM",
+"jurisdiction": "SWE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"hGuide.obs": {
+"observation_id": 780,
+"created": true,
+"verbatim": "scoped"
+},
+"hGuide.adj": {
+"adjudication_id": 797,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"hGuide.alias": {
+"term_id": "TERM-010",
+"alias": "ledstråk",
+"language": "sv",
+"route": "observation",
+"form_id": 788,
+"promoted": true,
+"alias_type_kept": "BROADER",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"hZone.obs": {
+"observation_id": 781,
+"created": true,
+"verbatim": "scoped"
+},
+"hZone.term": {
+"term_id": "TERM-386",
+"canonical_en": "safety zone before a descending stair",
+"adjudication_id": 798,
+"from_surface_form": "säkerhetszon",
+"from_ref_id": "REF-01176",
+"form_id": 2934,
+"form": "säkerhetszon",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"hZone.par": {
+"parameter_id": 108,
+"term_id": "TERM-386",
+"canonical_en": "safety zone before a descending stair",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 798,
+"outcome": "NAMES-NEW",
+"quantity_kind": "length",
+"quantity_kind_source_url": "https://www.kristinehamn.se/contentassets/3d30cab0cc164cbc8c2153edb04f2d71/dorrbredd.pdf",
+"quantity_kind_source_page": "p. 2",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01176",
+"quantity_kind_quote": "Det behövs då en \"säkerhetszon\" med djupet 40-50 centimeter som sträcker sig längs hela trappbredden.",
+"dry_run": false
+},
+"hDouble.obs": {
+"observation_id": 782,
+"created": true,
+"verbatim": "scoped"
+},
+"hDouble.term": {
+"term_id": "TERM-387",
+"canonical_en": "double-leaf door",
+"adjudication_id": 799,
+"from_surface_form": "Pardörrar",
+"from_ref_id": "REF-01176",
+"form_id": 2935,
+"form": "Pardörrar",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"hDouble.decl": {
+"term_id": "TERM-387",
+"canonical_en": "double-leaf door",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-9-topics-sv",
+"dry_run": false
+},
+"hHinge.obs": {
+"observation_id": 783,
+"created": true,
+"verbatim": "scoped"
+},
+"hHinge.term": {
+"term_id": "TERM-388",
+"canonical_en": "hinge that carries the leaf out of the opening",
+"adjudication_id": 800,
+"from_surface_form": "särskilt utformade gångjärn",
+"from_ref_id": "REF-01176",
+"form_id": 2936,
+"form": "särskilt utformade gångjärn",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"hHinge.decl": {
+"term_id": "TERM-388",
+"canonical_en": "hinge that carries the leaf out of the opening",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-9-topics-sv",
+"dry_run": false
+},
+"hNiche.obs": {
+"observation_id": 784,
+"created": true,
+"verbatim": "scoped"
+},
+"hNiche.term": {
+"term_id": "TERM-389",
+"canonical_en": "door flush with the wall",
+"adjudication_id": 801,
+"from_surface_form": "nisch",
+"from_ref_id": "REF-01176",
+"form_id": 2937,
+"form": "nisch",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"hNiche.decl": {
+"term_id": "TERM-389",
+"canonical_en": "door flush with the wall",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-9-topics-sv",
+"dry_run": false
+},
+"hFall.obs": {
+"observation_id": 785,
+"created": true,
+"verbatim": "scoped"
+},
+"hFall.term": {
+"term_id": "TERM-390",
+"canonical_en": "barrier before a descending stair",
+"adjudication_id": 802,
+"from_surface_form": "fallskydd",
+"from_ref_id": "REF-01176",
+"form_id": 2938,
+"form": "fallskydd",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"hFall.decl": {
+"term_id": "TERM-390",
+"canonical_en": "barrier before a descending stair",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-9-topics-sv",
+"dry_run": false
+},
+"mRT.obs": {
+"observation_id": 786,
+"created": true,
+"verbatim": "scoped"
+},
+"mRT.adj": {
+"adjudication_id": 803,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"mRT.alias": {
+"term_id": "TERM-007",
+"alias": "efterklangstiden",
+"language": "sv",
+"route": "observation",
+"form_id": 2939,
+"alias_type": "SYNONYM",
+"jurisdiction": "SWE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"mSNR.obs": {
+"observation_id": 787,
+"created": true,
+"verbatim": "scoped"
+},
+"mSNR.adj": {
+"adjudication_id": 804,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"mSNR.alias": {
+"term_id": "TERM-374",
+"alias": "signal/brus-förhållande",
+"language": "sv",
+"route": "observation",
+"form_id": 2940,
+"alias_type": "SYNONYM",
+"jurisdiction": "SWE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"mLoop.obs": {
+"observation_id": 788,
+"created": true,
+"verbatim": "scoped"
+},
+"mLoop.adj": {
+"adjudication_id": 805,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"mLoop.alias": {
+"term_id": "TERM-006",
+"alias": "teleslinga",
+"language": "sv",
+"route": "observation",
+"form_id": 779,
+"promoted": true,
+"alias_type_kept": "SYNONYM",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"mAbs.obs": {
+"observation_id": 789,
+"created": true,
+"verbatim": "scoped"
+},
+"mAbs.adj": {
+"adjudication_id": 806,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"mAbs.alias": {
+"term_id": "TERM-049",
+"alias": "väggabsorbenter",
+"language": "sv",
+"route": "observation",
+"form_id": 2941,
+"alias_type": "NARROWER",
+"jurisdiction": "SWE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"mCaps.obs": {
+"observation_id": 790,
+"created": true,
+"verbatim": "scoped"
+},
+"mCaps.adj": {
+"adjudication_id": 807,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"mCaps.alias": {
+"term_id": "TERM-300",
+"alias": "tennisbollar som stolstass",
+"language": "sv",
+"route": "observation",
+"form_id": 2942,
+"alias_type": "SYNONYM",
+"jurisdiction": "SWE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"mMat.obs": {
+"observation_id": 791,
+"created": true,
+"verbatim": "scoped"
+},
+"mMat.adj": {
+"adjudication_id": 808,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"mMat.alias": {
+"term_id": "TERM-137",
+"alias": "mjuk matta",
+"language": "sv",
+"route": "observation",
+"form_id": 2943,
+"alias_type": "NARROWER",
+"jurisdiction": "SWE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"mFace.obs": {
+"observation_id": 792,
+"created": true,
+"verbatim": "scoped"
+},
+"mFace.adj": {
+"adjudication_id": 809,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"mFace.alias": {
+"term_id": "TERM-302",
+"alias": "personalens ansikten",
+"language": "sv",
+"route": "observation",
+"form_id": 2944,
+"alias_type": "NARROWER",
+"jurisdiction": "SWE",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"mNoise.obs": {
+"observation_id": 793,
+"created": true,
+"verbatim": "scoped"
+},
+"mNoise.term": {
+"term_id": "TERM-391",
+"canonical_en": "noise made by furniture and objects in use",
+"adjudication_id": 810,
+"from_surface_form": "Bullret som uppstod",
+"from_ref_id": "REF-01175",
+"form_id": 2945,
+"form": "Bullret som uppstod",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"mNoise.par": {
+"parameter_id": 109,
+"term_id": "TERM-391",
+"canonical_en": "noise made by furniture and objects in use",
+"status": "active",
+"provenance": "adjudicated",
+"adjudicated_by": 810,
+"outcome": "NAMES-NEW",
+"quantity_kind": "sound_level",
+"quantity_kind_source_url": "https://spsm.se/globalassets/funktionsnedsattning/dov-eller-nedsatt-horsel/ljudmiljo/minska-bullret.pdf",
+"quantity_kind_source_page": "PDF p. 6",
+"quantity_kind_source_line": null,
+"quantity_kind_source_clause": null,
+"quantity_kind_ref_id": "REF-01175",
+"quantity_kind_quote": "Utan stolstassar Med tennisbollar VINST 90 dB(A) 50 dB(A) 40 dB",
+"dry_run": false
+},
+"mTable.obs": {
+"observation_id": 794,
+"created": true,
+"verbatim": "scoped"
+},
+"mTable.term": {
+"term_id": "TERM-392",
+"canonical_en": "table with a sound-damping top",
+"adjudication_id": 811,
+"from_surface_form": "akustikbord med akustikyta",
+"from_ref_id": "REF-01175",
+"form_id": 2946,
+"form": "akustikbord med akustikyta",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"mTable.decl": {
+"term_id": "TERM-392",
+"canonical_en": "table with a sound-damping top",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-9-topics-sv",
+"dry_run": false
+},
+"mStrip.obs": {
+"observation_id": 795,
+"created": true,
+"verbatim": "scoped"
+},
+"mStrip.term": {
+"term_id": "TERM-393",
+"canonical_en": "damping strips on doors and drawers",
+"adjudication_id": 812,
+"from_surface_form": "dämplister",
+"from_ref_id": "REF-01175",
+"form_id": 2947,
+"form": "dämplister",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"mStrip.decl": {
+"term_id": "TERM-393",
+"canonical_en": "damping strips on doors and drawers",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-9-topics-sv",
+"dry_run": false
+},
+"mEar.obs": {
+"observation_id": 796,
+"created": true,
+"verbatim": "scoped"
+},
+"mEar.term": {
+"term_id": "TERM-394",
+"canonical_en": "display that shows when the noise is too high",
+"adjudication_id": 813,
+"from_surface_form": "Bulleröra",
+"from_ref_id": "REF-01175",
+"form_id": 2948,
+"form": "Bulleröra",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"mEar.decl": {
+"term_id": "TERM-394",
+"canonical_en": "display that shows when the noise is too high",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-9-topics-sv",
+"dry_run": false
+},
+"mSoft.obs": {
+"observation_id": 797,
+"created": true,
+"verbatim": "scoped"
+},
+"mSoft.term": {
+"term_id": "TERM-395",
+"canonical_en": "toys and utensils of soft material",
+"adjudication_id": 814,
+"from_surface_form": "klossar av mjukt material",
+"from_ref_id": "REF-01175",
+"form_id": 2949,
+"form": "klossar av mjukt material",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"mSoft.decl": {
+"term_id": "TERM-395",
+"canonical_en": "toys and utensils of soft material",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-9-topics-sv",
+"dry_run": false
+},
+"mDist.obs": {
+"observation_id": 798,
+"created": true,
+"verbatim": "scoped"
+},
+"mDist.term": {
+"term_id": "TERM-396",
+"canonical_en": "distance between speaker and listener",
+"adjudication_id": 815,
+"from_surface_form": "avståndet",
+"from_ref_id": "REF-01175",
+"form_id": 2950,
+"form": "avståndet",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"mDist.decl": {
+"term_id": "TERM-396",
+"canonical_en": "distance between speaker and listener",
+"declined": true,
+"reason": "The source gives the gain in level by halving it, not a distance to keep; a source that states one would call for a parameter.",
+"created_by_session": "session_2026-12-24-research-run-9-topics-sv",
+"dry_run": false
+},
+"mDiff.obs": {
+"observation_id": 799,
+"created": true,
+"verbatim": "scoped"
+},
+"mDiff.term": {
+"term_id": "TERM-397",
+"canonical_en": "sound diffuser on a wall",
+"adjudication_id": 816,
+"from_surface_form": "diffusorer (träribbor på vägg)",
+"from_ref_id": "REF-01175",
+"form_id": 2951,
+"form": "diffusorer (träribbor på vägg)",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"mDiff.decl": {
+"term_id": "TERM-397",
+"canonical_en": "sound diffuser on a wall",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-9-topics-sv",
+"dry_run": false
+},
+"mField.obs": {
+"observation_id": 800,
+"created": true,
+"verbatim": "scoped"
+},
+"mField.term": {
+"term_id": "TERM-398",
+"canonical_en": "magnetic interference with hearing aids",
+"adjudication_id": 817,
+"from_surface_form": "induktiva störfält",
+"from_ref_id": "REF-01175",
+"form_id": 2952,
+"form": "induktiva störfält",
+"form_language": "sv",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"mField.decl": {
+"term_id": "TERM-398",
+"canonical_en": "magnetic interference with hearing aids",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-24-research-run-9-topics-sv",
+"dry_run": false
+}
+}

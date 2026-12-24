@@ -1,0 +1,45 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-24-research-run-9-topics-sv",
+ "artifact": "sessions/session_2026-12-24-research-run-9-topics-sv.md",
+ "doctrine_sha": "5ac63f5",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-24-research-run-9-topics-sv.md",
+   "reason": "The record covers one research run on two topics in Swedish: nine searches, eight planned before they were fired, three sources read whole and judged, two of them newly admitted, translations reviewed by another instance, one independent critic (adversarial pass 33), and an adjudication by an instance that wrote none of the first rows, with every decision recorded."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The first migration filed requirements for any assistive listening system under the hearing loop; they have a provision of their own now."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The rows of the 2010 ADA Standards were marked verified in the first migration though no second instance had read them; the adjudicator then read all of them."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "One search, for the year of REF-01176, was fired without a plan, so the check of the search log fails on it."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "One withheld finding of the critic has no disposition: it waits on OD-177 to OD-180."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Cells that no verb reaches were changed by hand on the scratch copy, one logged line per cell, and reached the database by migration."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The drawings of the 2010 ADA Standards were not looked at, and the repairs were not read by a second critic."
+  }
+ ],
+ "bias_direction": "Most rows of the run are figures of one American code, a government's and centred on wheelchair users. The Swedish sources are a clinic and a state agency; no organisation of disabled people and no occupational therapist is heard, and what deaf and hard of hearing children need is told by clinicians.",
+ "independent_reviewer_counterclaim": "The strongest objection is that a whole code was stored as verified on its writer's word alone, with harms from its advice notes passed over. Both are repaired; the repairs themselves have had no second critic.",
+ "verdict": "DEVIATION-LOGGED"
+}
