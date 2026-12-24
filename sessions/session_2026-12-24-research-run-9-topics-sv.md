@@ -52,7 +52,7 @@ Every English text was read by an instance that had not written it: 40 were corr
 
 ## Problems with the machinery
 
-In the register (`python3 scripts/db.py issues --open`). New: a setting already filled cannot be completed with a condition; the section heading of a row, the note on a mined reference list and the warrant of a parameter's kind cannot be corrected.
+In the register (`python3 scripts/db.py issues --open`). New: a setting already filled cannot be completed with a condition; the section heading of a row, the note on a mined reference list and the warrant of a parameter's kind cannot be corrected. Three assertions of the pipeline's refusal test (T067, advisory) are red because of this run's rows and are wrong: the test counts withdrawn figures as held, and all the ADA figures under one parameter were withdrawn and moved.
 
 ## Returns to an earlier stage
 
