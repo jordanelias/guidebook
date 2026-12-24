@@ -20,7 +20,7 @@
   },
   {
    "rule": "adherence-logging-and-attestation",
-   "reason": "The rows were written a second time on a newer main after the critic had read the first writing; no second critic read the result."
+   "reason": "The rows were written a second time on a newer main after the critic had read the first writing. The same critic read the result; its last points were accepted and not read again."
   },
   {
    "rule": "adherence-logging-and-attestation",

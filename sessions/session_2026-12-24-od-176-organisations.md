@@ -30,8 +30,8 @@ tier 3. The OD-175 answer supersedes that for REF-00468. The session before did 
 
 **Nothing stored or shown changes.** No determination is live (`SELECT count(*) FROM specifications WHERE retired_at IS NULL`), and none was computed.
 
-**No future answer changes either.** The engine was run on throwaway copies for each single lens code under which one of the four holds a figure (`scratchpad/session_2026-12-24-od-176-organisations/work/engine_od176.tsv`). There is one such cell,
-ramp slope for wheelchair users (MOB): at most 5 percent, full circle, before and after.
+**No future answer changes its state, marker or value.** The engine was run on throwaway copies for each single lens code under which one of the four holds a figure (`scratchpad/session_2026-12-24-od-176-organisations/work/engine_od176.tsv`). There is one such cell,
+ramp slope for wheelchair users (MOB): at most 5 percent, full circle, before and after. One figure stood behind it before, three do now.
 
 Two of the three tier 2 figures that now stand behind that answer cannot be read by the engine: the Swedish letter's 1:20 and the Madrid method's 8 percent, because of how value and unit are stored. With both made readable on a copy, the answer
 is still 5 percent. GAP-821 says how, and what to weigh first: the Swedish figure is a request, not a measurement, and the Madrid figure repeats a Spanish order since repealed.
@@ -39,13 +39,15 @@ is still 5 percent. GAP-821 says how, and what to weigh first: the Swedish figur
 ## The rows were written twice
 
 They were first written on the main branch as it stood before research run 5, and the critic read that version. Run 5 was merged first, so the two provisional migrations were dropped, never having reached the main branch, and the rows were written again on
-the new one, with the critic's repairs. On the old main the same cell went from 6 percent to a full circle with no value; the source run 5 brought in (REF-01147, 5 percent) removed that. The critic's report describes the old state and calls the
+the new one, with the critic's repairs. On the old main the same cell went from 6 percent to a full circle with no value; the source run 5 brought in (REF-01147, 5 percent) removed that. The critic's first report describes the old state and calls the
 gap GAP-802.
 
 ## The independent critic
 
-One critic (adversarial pass 28) confirmed the four rows, that nothing was lost, and that no other cell is touched. It found nine faults, all accepted. Most are repaired above. What stays: extractions 447 and 448 still say their
-source is "filed T3 grey", which no verb can change (filed in the register), and the ledger entry for OD-176 is written by another session. The repairs, and the second writing, were not read by a second critic.
+One critic (adversarial pass 28) read the work twice: the first writing, and then the rows as they now stand. The pass is recorded from the second reading. It confirmed the four rows, the notes, the engine's answer and every statement of GAP-821 it
+tried, and that nothing else moved. The faults of the first reading are repaired above. Six points stood at the second, none against a grade, and all are accepted: extractions 447 and 448 still say their source is "filed T3 grey", which
+no verb can change (GAP-825); the reason logged for completing REF-01060's note speaks of an earlier ruling that only REF-00468 had; the ledger, which another session writes, did not yet show that OD-175 replaces the 2026-11-06
+ruling for REF-00468; and three smaller ones, in the pass's own rows.
 
 ## A correction to the record of the session before
 
