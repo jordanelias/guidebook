@@ -1253,7 +1253,7 @@ def main():
            f"{_d['rests_on_proxy_inference']} {_d['has_unverified_sources']}")
 
     # GAP-872: a finding that only repeats a rule's figure examined nobody. Beside the rule itself it is one source counted
-    # twice, so it supplies no direction and confirms nothing; a review's report of a study still counts, and so does a claim.
+    # twice, so it supplies no direction; a review's report of a study still counts, and so does a recorded confirmation.
     def _repeat(root_type, echo="the building rule", confirms=False):
         c = _proxy_cell()[0] if confirms else synth_db(_t6 + _find)
         c.executescript("ALTER TABLE source_value_extractions ADD COLUMN echo_of TEXT; "
@@ -1267,7 +1267,7 @@ def main():
            and _l["left_out"] == "repeated" and "the building rule" in _l["exclusion_reason"],
            f"{_d['rests_on_proxy_inference']} {_l}")
     _d = _repeat("committee_assertion", confirms=True)
-    expect("REPEAT: and it confirms no rule: the marker stays the rules' own", _d["marker"] == WEAK, str(_d["marker"]))
+    expect("REPEAT: a study that confirms the rule it names still confirms it (owner 2026-09-13)", _d["marker"] != WEAK, str(_d["marker"]))
     for _lbl, _a in (("a reported study", ("untraced", "Steinfeld 2010")), ("a rule-rooted finding that names no work",
                                                                            ("committee_assertion", None))):
         expect(f"REPEAT: {_lbl} still supplies direction", _repeat(*_a)["rests_on_proxy_inference"] == 1)

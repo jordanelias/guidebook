@@ -3071,10 +3071,11 @@ with scratch() as c:
     res, err = ok(db.insert_extraction, extraction(ref2, P_FULL, claim_text=Q["space"], claimed_value="1200",
                   source_section="section T8b", loc_section="T8b", value_as_written="1 200"), S, dry_run=False, relations=[])
     got = [tuple(x) for x in c.execute("SELECT value_as_written FROM source_value_extractions WHERE ref_id=? AND loc_section='T8b'", (ref2,))]
-    record("T008-50", "add-extraction writes the row and leaves out a wording the figure does not need (GAP-477)",
+    record("T008-71", "add-extraction writes the row and leaves out a wording the figure does not need (GAP-477)",
            err is None and got == [(None,)], err or got)
-    for n, text, cv, good in (("51", "un espace de 1m30 de longueur", "1.30", True), ("52", "largeur 1 M 05 au moins", "1.05", True),
-                              ("53", "2 m 10 mm", "2.10", False), ("54", "un espace de 1m30 de longueur", "13", False)):
+    for n, text, cv, good in (("72", "un espace de 1m30 de longueur", "1.30", True), ("73", "largeur 1 M 05 au moins", "1.05", True),
+                              ("74", "2 m 10 mm", "2.10", False), ("75", "un espace de 1m30 de longueur", "13", False),
+                              ("76", "3 m 10 places", "3.10", False), ("77", "une rampe de 6 m 12 % de pente", "6.12", False)):
         r = refusal(db._require_stated_numbers, text, cv, "numerical", None, "--claim-text", "T008")
         record(f"T008-{n}", f"{cv} under {text!r} is {'stated (metres and centimetres written the French way)' if good else 'not stated'}",
                (r is None) == good, r)
@@ -3922,13 +3923,16 @@ with scratch() as c:
             _, err = ok(amend, plain, f, v)
             record(f"T061-18-{f}", f"{f} is amended in place, {'emptied, ' if v is None else ''}the old value and the reason in the notes "
                    "(GAP-820, GAP-840, GAP-855)", err is None and row(plain)[f] == v and f"{f} SET " in row(plain)["notes"], err)
-        r = [refusal(amend, plain, f, None) for f in ("source_section", "figure_role")]
-        record("T061-19", "only a pointer at a figure's origin may be emptied", all(x and "may be emptied" in x for x in r), r)
+        r = [refusal(amend, plain, f, v) for f, v in (("source_section", None), ("figure_role", None), ("echo_of", ""))]
+        record("T061-23", "only a pointer at a figure's origin may be emptied, and only by --clear, never by a blank value",
+               all(x and "may be emptied" in x for x in r), r)
         head = c.execute("SELECT x.extraction_id FROM source_value_extractions x JOIN v_live_lens_links l USING (extraction_id) "
                          "WHERE l.basis='heading' AND x.clause_id IS NULL AND x.retired_at IS NULL LIMIT 1").fetchone()
         if head:
             r = refusal(amend, head[0], "source_section", "p. 99")
-            record("T061-20", "an address that drops the heading words a group link rests on is refused", r and "retire that link first" in r, r)
+            record("T061-24", "an address that drops the heading words a group link rests on is refused", r and "retire that link first" in r, r)
+        else:
+            skip("T061-24", "no live figure outside a clause has a group link on its heading")
         hand("ALTER TABLE source_value_extractions ADD COLUMN zz_t061_probe TEXT")
         record("T061-17", "a column added to the table is amendable until someone names why it must not be (the default is derived, not listed)",
                "zz_t061_probe" in db._amendable_sve_fields(c), None)

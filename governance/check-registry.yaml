@@ -179,9 +179,6 @@ batteries:
     - pypdf
     - pymupdf
     description: Research definition-of-done and its enforcers.
-  render:
-    deps: []
-    description: Derived-output freshness and rendered-document integrity.
 checks:
 - id: check_utf8_md
   cmd:

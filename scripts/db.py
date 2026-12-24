@@ -487,12 +487,13 @@ _CORRECTABLE_CELLS = {
 
 def correct_cell(table: str, row_key: str, sets: dict, reason: str, session: str, dry_run: bool = False) -> dict:
     """Correct a recorded label, class or recorder's note in place, keeping the value it replaces in the row's own dated
-    notes (a note that is itself rewritten keeps the reason; its old text stands in the migration that wrote it).
+    notes (of a note that is itself rewritten only the reason is kept; its old text stands in the migration that wrote it).
 
     `sets` is {column: new value, or None to empty it}; several cells of one row move in one statement, since a clause's
     place is unique as a whole. The vocabulary is the column's own CHECK and foreign key. REFUSES: a table or column
     outside `_CORRECTABLE_CELLS`; an unknown row; no reason; a value already held; an alias type add-alias refuses; a
-    search's slug or language while candidates or fired forms rest on the old one; an absence class on a search that was
+    search's slug or language while candidates or fired forms rest on the old one; taking a candidate's harm flag away (R7:
+    this verb raises it only); an absence class on a search that was
     not run, or `genuine_absence` with no attested form fired; an edition or ISBN not in the text logged for the source,
     or one a DOI payload states (correct-source)."""
     ctx = f"correct-cell {table} {row_key}"
@@ -532,6 +533,9 @@ def correct_cell(table: str, row_key: str, sets: dict, reason: str, session: str
                     raise Refusal(f"{ctx}: extraction {ext} is stated in a group on the words {words!r} of this clause's "
                                   f"heading, which the new labels drop. Retire that link first (retire-lens-link). "
                                   f"Nothing was written.")
+        if sets.get("harm_finding") == "0":
+            raise Refusal(f"{ctx}: a candidate's harm flag is raised here, never taken away (R7). Write what was misread in "
+                          f"its notes. Nothing was written.")
         if sets.get("absence_class", "") is None:
             raise Refusal(f"{ctx}: a search that found nothing states why (R14): give the class that is true of it. "
                           f"Nothing was written.")
@@ -563,10 +567,9 @@ def correct_cell(table: str, row_key: str, sets: dict, reason: str, session: str
                                   f"found there for certain (copy it as printed: '2. Auflage', not '2'). A bibliographic field "
                                   f"is copied from the bytes, never from memory (CLAUDE.md 5(c)). Nothing was written.")
         stamp = dbcore.now()
-        line = "; ".join(f"{c} {row[c]!r} -> {v!r}" for c, v in sets.items()) + f": {reason}"
         # A note that is itself rewritten keeps the reason, not the wrong text beside the right one; the migration holds that.
-        kept, line = (sets[trail], f"rewritten: {reason}") if trail in sets else (row[trail], line)
-        new = {**sets, trail: dbcore.append_dated_note(kept, "CORRECTED", session, line, stamp),
+        line = "; ".join("rewritten" if c == trail else f"{c} {row[c]!r} -> {v!r}" for c, v in sets.items()) + f": {reason}"
+        new = {**sets, trail: dbcore.append_dated_note(sets.get(trail, row[trail]), "CORRECTED", session, line, stamp),
                **_updated(conn, table, session, stamp)}
         try:
             conn.execute(f'UPDATE "{table}" SET ' + ", ".join(f'"{c}" = ?' for c in new) + f' WHERE "{pk}" = ?',
@@ -12579,9 +12582,10 @@ def _require_stated_numbers(text, claimed_value, claim_type, value_as_written, f
                 f"thousands group. Enter the unambiguous form (1200 or 1.2), and if the source "
                 f"writes it the ambiguous way give that in --value-as-written. Nothing was written.")
     quote = [t for t in rl.number_tokens(_cjk_to_arabic(text), quote_side=True) if len(t[1]) == 1]
-    # A length written the French way, `1m30`, `1 M 05`: the metres and the centimetres are one number (GAP-815).
+    # A length written the French way, `1m30`, `1 M 05`: the metres and the centimetres are one number (GAP-815). A spaced
+    # small `m` is not read so: `3 m 10 places` states two numbers.
     quote += [("num", frozenset({rl.Decimal(f"{a}.{b}")}), False)
-              for a, b in re.findall(r"(?<![\d.,])(\d+)\s?[mM]\s?(\d{2})(?!\d|[.,]\d|\s?mm)", text)]
+              for a, b in re.findall(r"(?<![\d.,])(\d+)(?:[mM]|\sM\s)(\d{2})(?!\d|[.,]\d|\s?(?:mm|%))", text)]
 
     def stated(kind, reading):
         if kind == "num":
@@ -14534,8 +14538,8 @@ def amend_extraction(extraction_id: int, field: str, value: str, reason: str,
             raise Refusal(
                 "amend-extraction: --reason is required. An amendment that cannot say "
                 "why cannot be contested.")
-        value = (value or "").strip() or None
-        if value is None and field not in _CLEARABLE_SVE:
+        value = None if value is None else value.strip()
+        if not value and (value == "" or field not in _CLEARABLE_SVE):
             raise Refusal(f"amend-extraction: --value is required and must not be blank. Only {list(_CLEARABLE_SVE)} "
                           f"may be emptied (--clear).")
         # SELECT * rather than a hand-listed column set. The list here was

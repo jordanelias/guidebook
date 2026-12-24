@@ -396,10 +396,11 @@ with its own warrant on another basis retires the context link in the same call;
   itself, or say what another work gives? "The standard requires 1200 mm", a table column headed with another body's name, a
   study's result quoted in a review: reported. Write `--figure-role finding`, `--echo-of` the work as the source names it,
   `--root-ref-id` too when that work is held here, and `--root-type committee_assertion` when the work is a standard, code or rule
-  (the engine then lets the row supply neither value nor direction, so a rule is never counted twice), otherwise the study's
-  own root type or `untraced`. A source that puts a norm's figure forward as its own guidance or criterion asks for it: that is a
-  `claim` (owner, 2026-12-07: a disability organisation's restatement of a norm is tier 2), and `--root-ref-id` or `--echo-of`
-  still names the norm. What the source demands beside what it reports has its own row.
+  (the engine then lets the row supply neither value nor direction), otherwise the study's own root type, or `untraced`, as for
+  another guide's or a maker's figure. Look for the source's own figure in its conclusions or recommendations: it is a second
+  row, a `claim`. A source that puts a norm's figure forward as its own guidance or criterion, in a catalogue it draws up
+  itself for instance, asks for it: a `claim` too, whose `--root-ref-id` (or `--echo-of`, when the norm is not held) names the
+  norm. The engine weighs it at the source's own tier; whether it should is an open owner question (OD-180).
 - `relate-extraction` for comparators (`--cross-source <reason>` makes a condition drawn from another document an
   explicit synthesis act; the quote verifies the from-source only), `derive-extraction` for computed figures (the comparator and the unit are its inputs'; a derived figure has no quote or locator of its own: its words and its place are its inputs', reached through its `derived_from` edges),
   `raise-follow-up` for doubtful rows — its `--reason` vocabulary is `extraction_follow_ups.reason` (`raise-follow-up
@@ -588,6 +589,6 @@ and tooling ship in separate PRs (rule 10).
 got round before. During the run, a problem no writer refused goes to `issues.jsonl` (a blocked retrieval does so by itself) and each cell changed by hand to
 `spot-repairs.jsonl`, in the session folder. At the end, `db.py load-issues --folder scratchpad/<session>` files both,
 with the refusals, under one row per problem; the count is computed. A label recorded wrongly (an alias type, a clause
-label, a search's slug, language or absence class, an edition or ISBN, the note on a candidate, reading, lens link, population match or connection, a phrase's locator)
+label, a search's slug, language or absence class, an edition or ISBN, the note on a candidate, reading, lens link, population match or connection, a phrase's locator, a harm flag missed on a candidate)
 needs no hand fix: `db.py correct-cell`; nor does a figure's section or page, its root, `echo_of` or measurement paradigm:
 `db.py amend-extraction` (`--clear` empties a wrong root or `echo_of`).
