@@ -8,7 +8,12 @@ reading in `references/project-standards.md`, "Owner answers 2026-12-24": the pu
 
 ## Result
 
-Two sources change, from ordinary research (`clinical`, scope `lower_control`) to `grey`. Their tier is computed and stays 3.
+**One source changes. REF-01133** goes from ordinary research (`clinical`, scope `lower_control`) to `grey`. Its tier is computed and stays 3.
+
+**REF-01126 is the owner's exception and stays tier 3 research, not grey**: "make it an exception, tier 3 research" (owner, 2026-12-24, recorded in pull request #294). This session had first regraded it, on
+the rule alone, before that answer reached it; the fourth migration restores it and its notes record the exception. The other three migrations are committed and cannot be edited, so its history shows the round trip.
+
+What the texts show:
 
 - **REF-01126**, *Bedarfsgerecht barrierefreier Wohnraum in Sachsen* (2017). Commissioned by the Saxon Ministry of the Interior (pp. 1, 3 and 10), which carries it on the state's
   site with its minister's foreword (p. 2); the text has no imprint. Written by a wood-technology institute (IHD) with a labour-research firm (ATB), both described on p. 201. IHD says it has
@@ -37,7 +42,8 @@ the others is a commissioned report, whatever its empty journal column says. One
 
 | Source | Decision | Why |
 |---|---|---|
-| REF-01126, REF-01133 | **grey** | Above |
+| REF-01133 | **grey** | Above |
+| REF-01126 | Stays tier 3 research | The rule would reach it; the owner excepted it, above |
 | REF-01135 | Stays | A conference paper, not a commissioned report; its first page is marked "reviewed paper" |
 | REF-01002 | Stays | A journal article (Journal of Architectural and Planning Research 26(2)) whose journal column is empty |
 | REF-01033 | Stays | A book chapter in an IOS Press series indexed by PubMed, not a commissioned report. Its review is not stated in what is held |
@@ -58,19 +64,12 @@ the others is a commissioned report, whatever its empty journal column says. One
 **Nothing stored changes.** No determination is live (`SELECT count(*) FROM specifications WHERE retired_at IS NULL`), so none rests on either source, and no
 rendered value does. None was computed or stored in this session.
 
-**Future determinations would differ.** To say how, the engine was run on throwaway copies for each single lens code under which either source holds a
-figure, before and after the regrade; the copies were discarded, and `engine_before_after.tsv` in the folder above holds each answer. **The regrade reaches 155 of the 175 cells.** Cells combining two or three lenses were not tried.
+**Future determinations would differ in 8 cells.** The engine was run on throwaway copies, with the rows of `main` and with this branch's, for each of the 21 single lens codes and parameters under which REF-01133 holds a
+figure (`engine_ref01133_only.py` and `.tsv` in the folder above). In all 8 the answer goes from provisional, with the warning triangle, to pending, so it would not be rendered (owner, 2026-12-15): the raised edge
+of a ramp or platform (parameter 36, three cells), the gap between platform and vehicle (parameter 49, four) and path slope for maintaining a position (d415; parameter 66, one, which loses its 12
+percent). The other 13 keep their answer. With a placeholder direction supplied where none is recorded, the same 8 differ and no others. Cells combining lenses were not tried.
 
-- **Forty would get another state, value or marker, or move into or out of a refusal, today.** Twenty go from provisional to pending, so they would not be rendered (owner, 2026-12-15):
-  ramp slope under reaching limits (A-REACH) loses its 6 percent. Fifteen become stated on codes and official guidance alone, with the empty circle: path width for wheelchair users (MOB) goes
-  from an unresolved interval to 1800 mm. Five concern refusals, below.
-- **A further 115 look unchanged only because something else holds them back.** They are pending both before and after because no one has recorded which way is better for their parameter. With a
-  placeholder direction supplied on throwaway copies, 84 of them go from provisional to pending and 31 from provisional to stated on codes and guidance alone. So once directions
-  are recorded, the regrade will show there too.
-- **Ramp slope for MOB**, answered before (6 percent), is now refused, naming OD-92, OD-99 and OD-100.
-- **Path slope for MOB and three related cells** were refused under OD-92 (the marker when several sources state one value). They would now be answered: at most 3 percent, provisional, with
-  the warning triangle. That needs care: both sources that state 3 percent, REF-01126 and REF-01135, take it from the German standard DIN 18040, so one standard would show through two research
-  sources. Compare "Owner ruling 2026-09-13" on grey literature that states a code's value.
+`engine_before_after.tsv` and `engine_with_direction_supplied.py` are the earlier comparison, with both sources grey, which the critic read. It reached 155 of 175 cells, nearly all through REF-01126. **It no longer describes this branch.**
 
 These are what the engine would print, not determinations.
 
@@ -85,7 +84,8 @@ edited, as instructed.
   **National Institute on Disability and Rehabilitation Research** (p. 2). The report is filed as not reviewed; it says that journal articles and conference papers from the same findings were peer
   reviewed (pp. 119 and 120), which is not a review of the report.
 - **REF-01060**, by the Accessibility Institute of Carleton University, funded by Accessibility Standards Canada.
-- **REF-01126**, regraded here, stands on the answers of about 2,400 disabled residents. If the owner's words look to whose experience a report carries, it would be different.
+
+The owner's exception for REF-01126 followed "it surveyed 2400 residents!", but it was given for that report alone, so it does not settle these.
 
 Statements, methods and letters of disability organisations, not commissioned studies, are also graded grey: REF-01022, REF-01025, REF-01029, REF-01052, and the statement of Inclusion Handicap annexed to
 REF-01134. The question asked in OD-172 does not reach them. The other grey sources (REF-01005, REF-01008, REF-01127, REF-01128) are not from disability bodies.
@@ -94,9 +94,9 @@ Until it is answered, the narrower reading stands: only the publisher counts, an
 
 ## The independent critic
 
-One critic (adversarial pass 25) read the first commit. It confirmed both regrades, the candidate query and the engine table, and found faults in the account: the 115 cells above, the word "independent" for the author of
+One critic (adversarial pass 25) read the first commit. It confirmed that the rule reached both sources, before the owner's exception for REF-01126 was known, the candidate query and the engine table, and found faults in the account: 115 more affected cells than first said, the word "independent" for the author of
 REF-01133 (now gone from the stored reason), what was left out about REF-00468, and smaller points. All were accepted. Two could not be repaired by a row and are in the issue register: findings 468 and 507, which
-waited for the owner's answer to OD-172, cannot be closed by any verb; and an older retrieval log points two sources at other papers' files. These repairs were not read by a second critic; the next batch's
+waited for the owner's answer to OD-172, cannot be closed by any verb; and an older retrieval log points two sources at other papers' files. These repairs, and the restoring of REF-01126, were not read by a second critic; the next batch's
 critic takes them.
 
 ## Checks
