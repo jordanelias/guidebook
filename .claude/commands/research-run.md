@@ -5,18 +5,24 @@ description: One research run, start to finish — what a scheduled task runs. T
 Run this whole, without asking whether to continue. It says what a run does and in what order; how each step is done is in
 the skill or command it names, read there. Use an Opus-class model throughout. The contract the harness prints at the start holds on every row.
 
-**0. May this run start?** Two research pull requests at once would give two sources one number. For each open pull request:
+**0. May this run start?** Two research runs at once would give two sources one number. Runs are scheduled hourly (owner,
+2026-12-24) and can take longer than that, so look for both an unmerged run and one still working:
 
 ```
 git fetch -q origin main && for n in $(gh api 'repos/jordanelias/guidebook/pulls?state=open&per_page=100' -q '.[].number'); do
   git fetch -q origin "pull/$n/head" && git diff --name-only origin/main...FETCH_HEAD -- 'scripts/migrations/data_*' | sed "s/^/PR $n: /"; done
+git fetch -q --prune origin && for b in $(git for-each-ref --format='%(refname:short)' 'refs/remotes/origin/claude/research-run-*'); do
+  git merge-base --is-ancestor "$b" origin/main || [ $(( $(date +%s) - $(git log -1 --format=%ct "$b") )) -gt 10800 ] || echo "RUNNING: $b"; done
 ```
 
-If it prints any line, or cannot be read, stop: say which pull request waits to be merged, and write nothing. Otherwise bring
-the branch up to `origin/main` and run `bash .claude/hooks/ensure-deps.sh`.
+If either prints any line, or cannot be read, stop: say which pull request waits to be merged or which branch is at work,
+and write nothing. Otherwise take your own branch, whatever branch the session was given (this file is the permission):
+`git switch -c claude/research-run-$(date -u +%Y%m%d-%H%M) origin/main`, and run `bash .claude/hooks/ensure-deps.sh`.
 
 **1. Open.** `/session-open research-run-<what it takes>`. Copy the database to a scratch file and give `GUIDEBOOK_DB_PATH` on every
-call (`CLAUDE.md` section 4). Read `db.py issues --open`, so that a problem met before is not met as new.
+call (`CLAUDE.md` section 4). **Claim the run before anything else:** commit the new session folder and `git push -u origin HEAD`;
+this is what step 0 of the next run sees. Push each later checkpoint too, so the claim stays fresh: one untouched for three
+hours is taken for abandoned. Read `db.py issues --open`, so that a problem met before is not met as new.
 
 **2. Take the work.** `python3 scripts/db.py next-run`. It is derived from the search log; nobody keeps a list. In this order:
 
@@ -52,6 +58,8 @@ topic, not read.
 
 - No determination, no rendered page, no economics.
 - A parameter's direction is set only from a source that states it, never from an inference. If none does, leave it empty.
+- A commissioned report that no one outside its authors reviewed is `grey` unless a disability institute published it
+  (`governance/glossary.md`, **grey**).
 - Translations are reviewed by a second instance.
 - "Absent" with no tested value takes `raise-follow-up`; what is thin or missing takes `add-gap`; a lead takes `add-candidate`.
 - A question only the owner can answer: take the more cautious choice that can be undone, tag it, number it with the next OD-n.
