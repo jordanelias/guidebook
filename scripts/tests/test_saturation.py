@@ -699,7 +699,9 @@ owed_strata = next(i for i in db.next_run()["items"] if (i["jurisdiction"], i["l
 ran("mobility-built-environment", "co2", L, J, "session_2026-01-02-jur", deferred_reason="the engine refused")
 ran("mobility-built-environment", "co2", other, J, "session_2026-01-02-jur")
 record("Q03", "a refused search, and one in another language, leave the jurisdiction owed", owed() == ALL_OWED)
-ran("mobility-built-environment", "co2", L, J, "session_2026-01-03-resumed")
+ran("mobility-built-environment", "co2", L, J, "session_2026-01-02-topic")
+record("Q03a", "a later topic's search that names the country does not finish the country", owed() == ALL_OWED)
+ran(JSLUG, "co2", L, J, "session_2026-01-03-resumed")
 record("Q03b", "a jurisdiction begun in one session is finished by another that runs only what was still owed",
        owed_strata == ["co2"] and owed() == ALL_OWED - 1, owed_strata)
 q1 = db.next_run()
