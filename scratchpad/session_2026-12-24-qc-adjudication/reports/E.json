@@ -1,0 +1,360 @@
+{
+ "checked_in_full": [
+  "Extractions 684-781: all live rows (92 live; 684, 685, 686, 694, 721, 751 retired and checked against their replacements 866, 867, 868, 853, 852, 854), read against the catalogues on PDF pages 159-200, pages 14-19, 52-53, 87-97, 120-121, 143, 145; every claim_text also located by script on the page its locator names (all contiguous except the nine Table 1 rows, which are a picture)",
+  "Table 1 rows 736-744 (and 891, 892), against page 17 rendered at 170 dpi from the PDF re-retrieved from the manifest's URL into /tmp; its sha256 equals the manifest's (df8c04fb...bd8)",
+  "Every 'the same line stands in the catalogues for ...' statement in the settings, against each catalogue it names: all true",
+  "All REF-01040 roots in the share, against the text of DIN 18040-1/-2; and the untraced rows, for whether DIN states them",
+  "All 53 observed terms of REF-01126 with adjudications and aliases; all 56 term_aliases created by session_2026-12-23-research-run-2-topics-de, and the 5 older ones it amended or re-attested, against the term definitions"
+ ],
+ "sampled": [
+  "The aliases quoted from REF-01127 and REF-01128 were judged on their stored context quote and term definition only; those two sources were not opened"
+ ],
+ "not_reached": [
+  "Rows 811 and up of REF-01126 (the other reader's) except where a finding in this share names one",
+  "Clauses with no extraction were used only as pointers to possible missing rows"
+ ],
+ "findings_adjudicated": [
+  {
+   "finding_id": 465,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "U 2 (p. 159) speaks of the Gehweg ('Längsneigung maximal 3 %'), and DIN gives paths and ramps separate rules (4.2.1 against 4.3.7.2). 684-686 are retired and replaced by 866, 867 (path slope, <= 3 % and <= 6 %) and 868 (length between landings, <= 10 m), all correct; 798 is replaced by 869; alias 2541 now stands under TERM-199. A side effect of the repair, alias 2570, is a new fault below."
+  },
+  {
+   "finding_id": 466,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "The Saxon survey says nothing about crossings, refuge islands or clearance times. The pointer is gone from every REF-01128 link; it remains on 706-712 and on REF-01127 rows about thresholds, ramps, doors, room and showers, where the survey does report residents with walking aids or wheelchairs impaired by exactly these."
+  },
+  {
+   "finding_id": 473,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": true,
+   "reason": "All five named rows are repaired and right: 756 is untraced (DIN's 20 cm is the toilet's, 5.5.3), 703 and 732 are rooted, 721 became 852 with echo_of 344, 694 became 853 with the 25 N / 30 N note. The same defect was left on rows it did not name: 763, 770, 773, 775 and 777 are still 'untraced' though DIN states them (faults below)."
+  },
+  {
+   "finding_id": 475,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": true,
+   "reason": "All named aliases carry a type that fits (2541 is rightly SYNONYM again, because it moved to TERM-199 'path slope along its length'). The finding said about twenty; the same defect remains on 2516, 2527, 2528, 2559 and 6, and 2570 was added with it (faults below)."
+  },
+  {
+   "finding_id": 482,
+   "objection_right": "partly",
+   "disposition_right": true,
+   "repair_present": "partly",
+   "still_open": true,
+   "reason": "Right on the directions (5, 48, 63 now carry no direction and no pointer), on 846 (now 855 under accessible housing), on the one-sided rectangles (both sides now in the settings) and on the translations. Not right on ramp width under 'clear width of circulation route', on DB (the report's own list, p. 152, gives 'Durchgangsbreite') or on 840. The repaired translation of 705 (895) still says 'can be detected', a statement, which was the critic's point: that part is not repaired."
+  },
+  {
+   "finding_id": 484,
+   "objection_right": false,
+   "disposition_right": true,
+   "repair_present": "n/a",
+   "still_open": false,
+   "reason": "Confirmed independently: every live catalogue row in 684-777 stands at the criterion number, group and page given, with value and unit as printed."
+  },
+  {
+   "finding_id": 517,
+   "objection_right": false,
+   "disposition_right": true,
+   "repair_present": "n/a",
+   "still_open": false,
+   "reason": "The points were rightly left as far as this source reaches: TERM-002 is the width of any circulation route, DB is spelt out on p. 152, and TERM-195 is defined as lighting 'bright enough' as well as without dazzle. Lead 116 and row 627 belong to other sources and were not re-read."
+  }
+ ],
+ "faults": [
+  {
+   "table": "source_value_extractions",
+   "row": "774",
+   "severity": "MEDIUM",
+   "what": "Filed under 'tactile walking surface indicator' (a ground surface felt by foot or cane). The criterion is about borders along the path that one can feel one's way by, not paving. A reader would count it as evidence for tactile paving. The observation's own rationale says the phrase is broader than the term.",
+   "source_quote": "'Man kann den Hauseingang gut finden, weil es am Weg Begrenzungen gibt, an denen man entlang tasten kann. / tastbare Leitelemente von der Verkehrsfläche zum Eingang' (df8c04fbf53ffc69-full-text.txt, PDF p. 196, U 14; W 2 p. 198). DIN 18040-2, 4.2.3 names the two apart: 'baulichen Elementen wie z. B. Sockel und Absätze als Wegbegrenzungen ... Die taktile Auffindbarkeit kann auch durch Bodenindikatoren erreicht werden' (761f03d4bf36ec49-full-text.txt, PDF p. 41)",
+   "fix": {
+    "action": "retire+replace",
+    "detail": "New row with provision_term_id=TERM-069 (haptic affordance; its scope note says it is broader than TERM-010), same claim_type, claimed_value, claim_text, source_section, translation and links (BLIND, b210, d460, A-NOSIGHT, A-TACTILE; heading; 'Sehbehindert/Blind'). setting: 'path from the street to the entrance of a building with dwellings; borders or other elements along the path that can be followed by touch; the report does not say paving'."
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "763",
+   "severity": "MEDIUM",
+   "what": "Root 'untraced', but the figure is DIN's: Table 1, row 5, signs belonging to doors, 120 to 140 cm. The report says its dimensions come from DIN 18040-2 or other literature.",
+   "source_quote": "'Beschilderung Höhe 120 cm - 140 cm' (df8c04fbf53ffc69-full-text.txt, PDF p. 197, N 3); DIN 18040-2:2011-09, 4.3.3.2, Tabelle 1: 'zugeordnete Beschilderung / Höhe über OFF / 120 bis 140' (761f03d4bf36ec49-full-text.txt, PDF p. 43)",
+   "fix": {
+    "action": "set",
+    "detail": "Set root_type='committee_assertion', root_ref_id='REF-01040'. Leave every other column."
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "770",
+   "severity": "LOW",
+   "what": "Root 'untraced', but the sentence is DIN's.",
+   "source_quote": "'visuell kontrastierend zum Hintergrund' (df8c04fbf53ffc69-full-text.txt, PDF p. 195, U 11); DIN 18040-2, 4.3.6.4: 'Handläufe müssen sich visuell kontrastierend vom Hintergrund abheben.' (761f03d4bf36ec49-full-text.txt, PDF p. 47)",
+   "fix": {
+    "action": "set",
+    "detail": "Set root_type='committee_assertion', root_ref_id='REF-01040'. Leave every other column."
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "773",
+   "severity": "LOW",
+   "what": "Root 'untraced', but the sentence is DIN's almost word for word, 'sollten' included.",
+   "source_quote": "'Ausstattungselemente sollten sich kontrastierend von ihrer Umgebung abheben' (df8c04fbf53ffc69-full-text.txt, PDF p. 199, W 7); DIN 18040-2, 5.5.1: 'Die Ausstattungselemente sollten sich visuell kontrastierend von ihrer Umgebung abheben' (761f03d4bf36ec49-full-text.txt, PDF p. 58)",
+   "fix": {
+    "action": "set",
+    "detail": "Set root_type='committee_assertion', root_ref_id='REF-01040'. Leave every other column."
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "775",
+   "severity": "LOW",
+   "what": "Root 'untraced', but the wording is that of DIN 18040-1.",
+   "source_quote": "'z.B. taktile Informationen, zum Stockwerk und zu Wegebeziehungen' (df8c04fbf53ffc69-full-text.txt, PDF p. 198, N 9); DIN 18040-1, 4.3.6.4: 'Handläufe sollten taktile Informationen zur Orientierung, wie Stockwerk und Wegebeziehungen, erhalten.' (761f03d4bf36ec49-full-text.txt, line 709)",
+   "fix": {
+    "action": "set",
+    "detail": "Set root_type='committee_assertion', root_ref_id='REF-01040'. Leave every other column."
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "777",
+   "severity": "LOW",
+   "what": "Root 'untraced', but the sentence is DIN's, on the same subject (floor coverings).",
+   "source_quote": "'Vermeidung von Spiegelungen und Blendungen' (df8c04fbf53ffc69-full-text.txt, PDF p. 200, W 11); DIN 18040-2, 4.3.4 Bodenbeläge: 'Spiegelungen und Blendungen sind zu vermeiden.' (761f03d4bf36ec49-full-text.txt, PDF p. 46)",
+   "fix": {
+    "action": "set",
+    "detail": "Set root_type='committee_assertion', root_ref_id='REF-01040'. Leave every other column."
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "772",
+   "severity": "LOW",
+   "what": "Root 'untraced', but the recorded value (a visually contrasting entrance area) and the sufficient lighting beside it are DIN's; only the 250 lx is not in the text held.",
+   "source_quote": "'visuell kontrastierend gestalteter Eingangsbereich, Kontrast K > 0,4 / ausreichend beleuchtet, 250 lx' (df8c04fbf53ffc69-full-text.txt, PDF p. 193, U 1); DIN 18040-2, 4.2.3: 'durch eine visuell kontrastierende Gestaltung des Eingangsbereiches ... und eine ausreichende Beleuchtung' and 4.4.2: 'Leuchtdichtekontraste K ≥ 0,4 zum Orientieren' (761f03d4bf36ec49-full-text.txt, PDF pp. 41, 52)",
+   "fix": {
+    "action": "set",
+    "detail": "Set root_type='committee_assertion', root_ref_id='REF-01040'. Leave every other column. Add to notes: 'DIN 18040-2 as held gives K >= 0.4 and no illuminance; the 250 lx is untraced.'"
+   }
+  },
+  {
+   "table": "translations",
+   "row": "895 (claim_text of extraction 705)",
+   "severity": "LOW",
+   "what": "A requirement is turned into a statement: 'Erfassbarkeit' is a noun of requirement in a list of criteria. As it reads, low places can already be detected. This was the critic's point in finding 482; the replacement kept it.",
+   "source_quote": "'Lichte Höhe mindestens 220 cm / taktile oder akustische Erfassbarkeit niedrigerer nicht begehbarer Bereiche' (df8c04fbf53ffc69-full-text.txt, PDF p. 196, U 15)",
+   "fix": {
+    "action": "retranslate",
+    "detail": "Clear height at least 220 cm; lower areas, which cannot be walked through, to be detectable by touch or hearing."
+   }
+  },
+  {
+   "table": "extraction_lens_links",
+   "row": "extraction 780",
+   "severity": "LOW",
+   "what": "DEAF is linked, but only the seeing function and the need for operation without sight; the hearing function and need of the other half of the group are left out.",
+   "source_quote": "'Menschen mit sensorischen Behinderungen leben heute zu 58,3 % in Wohnungen, ...' (df8c04fbf53ffc69-full-text.txt, PDF p. 145); the sensory questionnaire went to people registered 'Gl, Bl, G (sehschwach) und schwerhörige Personen' (PDF p. 21)",
+   "fix": {
+    "action": "add",
+    "detail": "Two links: icf_code b230 and needs_code A-NOSOUND, basis named_in_text, basis_text 'Menschen mit sensorischen Behinderungen'."
+   }
+  },
+  {
+   "table": "term_aliases",
+   "row": "2570",
+   "severity": "MEDIUM",
+   "what": "'Zwischenpodesten' (intermediate landings) is typed SYNONYM of 'length of a sloped path section between landings'. It names the landing, not the length; the same word is already held, rightly, as SYNONYM of TERM-092 'intermediate landing' (2543). A search on TERM-200 would fire a word for another thing. Same defect as finding 475.",
+   "source_quote": "'Teile mit maximal 6 % mit Zwischenpodesten nach maximal 10 m Länge' (df8c04fbf53ffc69-full-text.txt, PDF p. 91)",
+   "fix": {
+    "action": "set",
+    "detail": "alias_type='BROADER' (the type the session used for every form that names the element and not its measure), note: 'names the landings, not the length between them'."
+   }
+  },
+  {
+   "table": "term_aliases",
+   "row": "2516",
+   "severity": "LOW",
+   "what": "SYNONYM of 'handrail extension' (a length), but the words say only that a rail continues horizontally.",
+   "source_quote": "'mindestens 30 cm über Anfang und Ende waagerecht weiterführend' (df8c04fbf53ffc69-full-text.txt, PDF p. 159)",
+   "fix": {
+    "action": "set",
+    "detail": "alias_type='BROADER'"
+   }
+  },
+  {
+   "table": "term_aliases",
+   "row": "2527",
+   "severity": "LOW",
+   "what": "SYNONYM of 'washbasin side clearance', but the phrase is any lateral distance to a wall; DIN uses the same for the toilet and for controls.",
+   "source_quote": "'seitlicher Abstand zur Wand ≥ 20 cm oder zu anderen Ausstattungselementen' (df8c04fbf53ffc69-full-text.txt, PDF p. 163); DIN 18040-2, 5.5.3: 'ein seitlicher Mindestabstand von 20 cm zur Wand' for the toilet",
+   "fix": {
+    "action": "set",
+    "detail": "alias_type='BROADER'"
+   }
+  },
+  {
+   "table": "term_aliases",
+   "row": "2528",
+   "severity": "LOW",
+   "what": "SYNONYM of 'mirror height', but 'hoher Spiegel' means a tall mirror: the thing, not its measure.",
+   "source_quote": "'mindestens 100 cm hoher Spiegel ab Oberkante des Waschbeckens beginnend' (df8c04fbf53ffc69-full-text.txt, PDF p. 166)",
+   "fix": {
+    "action": "set",
+    "detail": "alias_type='BROADER'"
+   }
+  },
+  {
+   "table": "term_aliases",
+   "row": "2559",
+   "severity": "LOW",
+   "what": "SYNONYM of 'visual signal of a visitor or call', but 'Lichtsignal' is any light signal.",
+   "source_quote": "'Es gibt ein Lichtsignal, wenn jemand an der Tür klingelt' (df8c04fbf53ffc69-full-text.txt, PDF p. 190)",
+   "fix": {
+    "action": "set",
+    "detail": "alias_type='BROADER'"
+   }
+  },
+  {
+   "table": "term_aliases",
+   "row": "6",
+   "severity": "LOW",
+   "what": "'Gefälle' is SYNONYM of 'ramp gradient' while the same database types it BROADER for path slope (2572) and types 'Längsneigung' BROADER for ramp gradient (2420) because it is said of any surface. Run 2 re-attested it and left the type.",
+   "source_quote": "DIN 18040-2, 4.2.1 uses it of paths: 'Ist aus topografischen Gründen oder zur Abführung von Oberflächenwasser ein Gefälle erforderlich' (761f03d4bf36ec49-full-text.txt, PDF p. 40)",
+   "fix": {
+    "action": "set",
+    "detail": "alias_type='BROADER'"
+   }
+  },
+  {
+   "table": "observed_terms",
+   "row": "410",
+   "severity": "LOW",
+   "what": "Wrong criterion number in the locator: U 2 of group 3 is the space in the dwelling; the path slope stands under U 4.",
+   "source_quote": "'U 4 / nahes Wohnumfeld / ... Längsneigung maximal 3 %' (df8c04fbf53ffc69-full-text.txt, PDF p. 179)",
+   "fix": {
+    "action": "set",
+    "detail": "locator='Kriterienkatalog HMG 3, U 4, S. 179'; the same words in the notes of alias 2584."
+   }
+  },
+  {
+   "table": "observed_terms",
+   "row": "393",
+   "severity": "LOW",
+   "what": "Wrong chapter in the locator: chapter 6.1 ends on p. 90; p. 91 belongs to 6.2.1.",
+   "source_quote": "'6.2.1. Beispiel A — Kriterienkatalog HMG 1, gehend mit Hilfsmittel' (df8c04fbf53ffc69-full-text.txt, PDF p. 90, continued p. 91)",
+   "fix": {
+    "action": "set",
+    "detail": "locator='Kapitel 6.2.1, S. 91'; the same words in the notes of alias 2570."
+   }
+  }
+ ],
+ "missing_rows": [
+  {
+   "ref_id": "REF-01126",
+   "page": "S. 170, Hilfsmittelgruppe 2, U 8",
+   "quote": "Breite mindestens 120 cm",
+   "parameter_or_term": "corridor width (4), setting: width of a kitchen for users of a manual wheelchair (row 723 holds the like for group 3)",
+   "value": ">= 120 cm",
+   "groups": "MOB, d465, A-REACH; heading 'mechanischer Rollstuhl'",
+   "translation": "Width at least 120 cm."
+  },
+  {
+   "ref_id": "REF-01126",
+   "page": "S. 171 f., Hilfsmittelgruppe 2, U 17",
+   "quote": "Rangierfläche von 150 cm x 150 cm vor Objekten aller Art",
+   "parameter_or_term": "turning circle (5), as rows 852 and 722; the question asks for room 'um mit dem Rollstuhl oder einem anderen Hilfsmittel zu wenden'; setting: outside near the dwelling, in front of objects of any kind; a square, side length",
+   "value": "= 150 cm",
+   "groups": "MOB, d465, A-REACH; heading 'mechanischer Rollstuhl'",
+   "translation": "Manoeuvring space of 150 cm × 150 cm in front of objects of any kind."
+  },
+  {
+   "ref_id": "REF-01126",
+   "page": "S. 181, Hilfsmittelgruppe 3, U 15",
+   "quote": "Rangierfläche von > 1,85 m × 1,85 m vor Objekten aller Art",
+   "parameter_or_term": "turning circle (5), same setting as above; root derived_calculation, REF-01126",
+   "value": "> 1.85 m",
+   "groups": "MOB, d465, A-REACH, A-SIZE; heading 'Elektro-Rollstuhl, Hilfsperson'",
+   "translation": "Manoeuvring space of > 1.85 m × 1.85 m in front of objects of any kind."
+  },
+  {
+   "ref_id": "REF-01126",
+   "page": "S. 17, Tabelle 1 (picture)",
+   "quote": "Tabelle 1 – Flächenbedarf verschiedener Nutzer mit und ohne Hilfsmittel/Hilfsperson, Wendekreis/Bewegungsfläche: mit 2 Unterarmstützen (Gehstöcken) 1200 x 1200 [DIN 18040] / 1300 x 1300 [Pressalit Care]",
+   "parameter_or_term": "movement space (48); setting: room to turn or move with two forearm crutches; a square, side length; two rows, one for each cited source (the first rooted in REF-01040)",
+   "value": "= 1200 mm; = 1300 mm",
+   "groups": "MOB, d450, A-REACH; named_in_text 'mit 2 Unterarmstützen'; device_class crutches",
+   "translation": "Table 1 – Space needed by different users with and without aid or helper, turning circle/movement space: with 2 forearm crutches 1200 × 1200 / 1300 × 1300."
+  },
+  {
+   "ref_id": "REF-01126",
+   "page": "S. 190, Hörbehindert/Gehörlos, U 6 (row 837 holds only the survey question, not what the criterion asks for)",
+   "quote": "Gegensprechanlage mit visueller Anzeige der Hörbereitschaft der Gegenseite, 2-Sinne Prinzip",
+   "parameter_or_term": "provision TERM-128 two-senses principle",
+   "value": "visueller Anzeige der Hörbereitschaft der Gegenseite",
+   "groups": "DEAF, b230, A-NOSOUND; heading 'Hörbehindert/Gehörlos'",
+   "translation": "Intercom with a visible sign that the other side is ready to listen; two-senses principle."
+  },
+  {
+   "ref_id": "REF-01126",
+   "page": "S. 190, Hörbehindert/Gehörlos, U 8 (row 838 holds only the survey question, which names light alone)",
+   "quote": "Optisches oder Vibrationssignal beim Klingeln",
+   "parameter_or_term": "provision TERM-169 visual signal of a visitor or call",
+   "value": "Optisches oder Vibrationssignal beim Klingeln",
+   "groups": "DEAF, b230, A-NOSOUND; heading 'Hörbehindert/Gehörlos'",
+   "translation": "A visible or vibrating signal when the bell is rung."
+  },
+  {
+   "ref_id": "REF-01126",
+   "page": "S. 189, Hörbehindert/Gehörlos, U 2 (row 836 holds only the survey question)",
+   "quote": "optische oder fühlbare Anzeige der Türfreigabe",
+   "parameter_or_term": "provision TERM-193 visible or tactile sign that a door is released",
+   "value": "optische oder fühlbare Anzeige der Türfreigabe",
+   "groups": "DEAF, b230, A-NOSOUND; heading 'Hörbehindert/Gehörlos'",
+   "translation": "A visible or tactile sign that the door has been released."
+  },
+  {
+   "ref_id": "REF-01126",
+   "page": "S. 167, Hilfsmittelgruppe 1, W 7; also S. 182, group 3, U 20 (indispensable there) (row 829 holds only the survey question)",
+   "quote": "von außen entriegelbar Drehflügeltüren nach außen schlagen, Schiebetür möglich",
+   "parameter_or_term": "provision TERM-192 bathroom door that opens outward and unlocks from outside; root REF-01040 (DIN 18040-2, 5.5.1)",
+   "value": "von außen entriegelbar",
+   "groups": "MOB, A-SELFCARE; heading 'gehend mit Hilfsmittel'",
+   "translation": "Can be unlocked from outside; hinged doors open outwards, a sliding door is possible."
+  },
+  {
+   "ref_id": "REF-01126",
+   "page": "S. 197, Sehbehindert/Blind, N 6",
+   "quote": "Die Klingelschilder sind auch durch Abtasten lesbar. Tastbarkeit der Schilder",
+   "parameter_or_term": "provision TERM-069 haptic affordance; setting: bell plates at the entrance",
+   "value": "Tastbarkeit der Schilder",
+   "groups": "BLIND, b210, A-NOSIGHT, A-TACTILE; heading 'Sehbehindert/Blind'",
+   "translation": "The bell plates can also be read by touch: plates that can be felt."
+  }
+ ],
+ "doubts": [
+  "DEAF was retired from 700, 702, 703, 704, 767, 769, 770, 771, 773 and 776 on the ground that the report puts deaf respondents' answers on such points down to ageing (p. 81). That sentence is hedged ('vermutlich') and stands in the paragraph on the lift questions (Table 14). The report itself still lists these very lines as unabdingbar or notwendig in its own catalogue headed 'Hörbehindert/Gehörlos' (pp. 189-192), drawn from what deaf and hard-of-hearing residents said impairs them. By the heading rule (OD-31) the group is named, and a search by the DEAF lens now finds none of them; only the settings say so. I lean to restoring DEAF by basis heading, basis_text 'Hörbehindert/Gehörlos', without a hearing code, with the report's age remark in the note. It reverses a critic's finding outside my share, so it needs a decision.",
+  "The same square is filed under two parameters. 706-708, 714-716 and 719 (1.20 / 1.50 / 1.85 m squares) are under movement space, 722, 740-744 and 852 under turning circle. DIN 5.4, the root of 714 and 715, asks for that space 'zum Drehen und Wenden'. The definition of movement space (transfer, door, meeting) names neither turning, nor room before furniture, nor a helper's standing room, all of which are filed there. Widening the definition of TERM-168 may be better than moving rows; until then a comparison under parameter 5 misses 1.20 and part of the 1.85 m figures.",
+  "739 (rollator, 1400 x 1500 mm) is under turning circle, defined as space for a WHEELCHAIR to turn. Movement space would fit the device better, subject to the previous doubt.",
+  "704: '≥60–90 cm tief' is stored as between 60 and 90. The note says so honestly, but the upper end then reads as a limit, which neither the sign nor DIN ('mindestens 60 cm tief') supports. '>=' 60 cm with the printed form in value_as_written would be safer.",
+  "712: the quote starts at 'beträgt', without its subject ('Der Durchmesser des Wendekreises bei Nutzung eines mechanischen Standardrollstuhls'); the setting supplies it, so nothing is false, but quote and translation cannot be read alone.",
+  "724-726 (space before the dining table): 90 cm and 1.50 m equal DIN 5.4 'vor sonstigen Möbeln' and 717 (90 cm wide before furniture) has the same number, but DIN gives them as depths and names no table. Untraced is defensible.",
+  "742 names four of the table's figures for a manual wheelchair but not the Swiss office's 1700 x 1400 mm; 740 names it for the electric one.",
+  "709: device_class manual_attendant, though group 3 also covers electric wheelchairs with a helper ('mixed' in 708).",
+  "717's setting notes the misprint 'mindestens 90 cmx 1,20 cm tief' for group 1 (p. 162, repeated p. 93); leaving it without a row is right, since the unit is a guess.",
+  "Footnotes 6-15 of Table 1 are not printed anywhere in the published PDF (checked on the page render); what footnotes 13-15 qualify (1400 x 1500, 2000 x 1590, 2250 x 2250) cannot be known from this source. The rows do not say that these three figures carry a footnote that is missing.",
+  "Aliases: 34 'Durchgangsbreite' (corridor width) is also the report's word for doors; 2538 'blendfreie, flächige Beleuchtung' is narrower than glare-free lighting ('flächig' = spread over an area); 2567 'Stufen der Treppen' names the steps, not the stair; 2566 'beide Elemente alternativ' is not a name of anything and BROADER does not make it one; 49 'Bewegungsfläche' (older, SYNONYM of turning circle) contradicts 2545. Alias 2541's note still ends 'SYNONYM -> BROADER' while its type is SYNONYM (right since it moved to TERM-199).",
+  "764 (name plates 130 cm) lies within DIN's 120-140 and 765 (bell plates 85-105) equals DIN's range for controls, but DIN states neither for these plates; untraced is right."
+ ]
+}

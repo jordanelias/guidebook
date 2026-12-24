@@ -1,0 +1,435 @@
+{
+ "checked_in_full": [
+  "REF-01119: all 20 live extractions (598, 599, 601-608, 668-671, 675-680), their quotes, pages, comparators against the page pictures p0007 and p0017, translations, links; retired 600, 612-614; its observed terms, adjudications, aliases; population match; source, author, scans, title translation",
+  "REF-01121: all 34 live extractions (610, 611, 615-643, 681-683), retired 609; the autistic, teachers' and literature parts of Barriere 1-25 read in German where they bear on a building; observed terms, adjudications, aliases; population match; authors and contributors; co1_provenance; title translation",
+  "Authorship in REF-01121: rows 615-643 and 681-683 each stand, verbatim, on the page side headed 'Vorschläge von Autist:innen' (compared mechanically with the left/right half of every double page). None takes a teacher's or the literature's words. 610 and 611 are from the literature part and say so in the setting",
+  "Run 1's own rows: gaps GAP-446 to GAP-461, conflicts CONF-0001 and 0002, connections CON-0001 to 0005 with targets, relations 89-94, searches 363-384, candidates 244-255, code leads 109-116 and the updates to 24, 27, 54, 74, 101, locators REF-01122 to 01125, citation mining, declinations, against the logged payloads",
+  "Migrations data_20261223063309 and data_20261223063324: their updates and the rows they made for the two sources",
+  "Findings 438, 439, 443, 445-454, 458-460, 462-464, 488-490, 492"
+ ],
+ "sampled": [
+  "Unused clauses of REF-01121: every clause headed 'Vorschläge von Autist:innen' (more than 25, one or more in each of the 25 barriers) read whole against the rows, plus every 'Theoretische Grundlage' clause of Barriere 1-10 and 13, 15-25; page and barrier labels of all 213 clauses compared with the PDF text",
+  "Figures and drawings of ASR V3a.2 only as far as run 1's gaps and connections quote them (pages 13, 27, 29)"
+ ],
+ "not_reached": [
+  "Rows of REF-01120 (another reader's share), including the ASR side of GAP-447, GAP-449 and GAP-460, checked only for the sentences quoted",
+  "Web search result pages have no logged payload; result counts of searches 363-378, 381 and 382 were not recounted from the transcript",
+  "Chapter 10, the links and most of the reference list of REF-01121 were not read; chapters 7-9 were read except 8.1 and the last page of 9 and carry no figure and no concrete provision beyond the barrier chapter (general need of more space, cited from Stroemberg 2022, is a staged lead, REF-01123)"
+ ],
+ "findings_adjudicated": [
+  {
+   "finding_id": 438,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "The German gives 60 dB as an example warning level for an app, from which hearing impairment is detectable 'auch bei neurotypischen Personen'; it is literature, not an autistic statement. Row 609 is retired and no autistic noise figure remains. (The critic's side remark that Reichel 2018 is not in the reference list is wrong: it is there, text line 4939.)"
+  },
+  {
+   "finding_id": 439,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "Barriere 10 is about coloured text, highlighting and worksheets. CONF-0001 is RETIRED, GAP-446 CLOSED-INVALID, TERM-155 is now defined for texts, board work and teaching material, the opposite-meaning alias 2494 is DEPRECATED, and row 627's setting says it is not stated for building surfaces."
+  },
+  {
+   "finding_id": 443,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "The guide gives the figures as DIN 4109's recommendations and DIN 18041's equation. 612-614 and 600 are retired, 668-671 replace them, and since run 2 their root is untraced with no root_ref_id. The same defect was missed in the schAUT rows 610 and 611 (see faults)."
+  },
+  {
+   "finding_id": 445,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "The findings of pass 22 are now in the table with dispositions, and the attestation text is true of the present database."
+  },
+  {
+   "finding_id": 446,
+   "objection_right": "n/a",
+   "disposition_right": true,
+   "repair_present": "n/a",
+   "still_open": false,
+   "reason": "SURVIVED is right: in the main transcript each batch of planning calls precedes its searches (05:35:14 before 05:35:17, 05:35:46 before 05:35:50, 05:36:20, 05:53:46 before 05:53:47)."
+  },
+  {
+   "finding_id": 447,
+   "objection_right": "partly",
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "Right that the bare word German made the zero (payload 916c2e35 searched it in all fields) and that 379 is a query-shape failure in English. Wrong in its method line: the critic's own command output shows 0 for the same query with german[la]; the 1 record (PMID 15714840) came from a query without 'review'."
+  },
+  {
+   "finding_id": 448,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "Search 372 is about DIN 18040 wheelchair movement areas; its slug is now manoeuvring-footprint-vs-turning-radius-methodology, with the correction noted."
+  },
+  {
+   "finding_id": 449,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "Rows 675-680 now carry open shelves, carpet, flash light, seat nearest the window, room away from noise and no connecting doors, all verbatim; 670 and 671 are marked contested and GAP-458 states the 0.35 s against 0.30 s correctly (0.8 x (0.32 lg 50 - 0.17) = 0.299). One provision still has no row (meeting-room ceiling, see missing_rows)."
+  },
+  {
+   "finding_id": 450,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "Rows 681, 682 and 683 are verbatim from the autistic section of Barriere 24 and GAP-459 describes the disagreement truly; only the term chosen for 683 is wrong (see faults)."
+  },
+  {
+   "finding_id": 451,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "All clause labels of scan 163 were compared with the page and barrier they stand on, and doubtful ones with the page geometry of the PDF: page and barrier labels are now right. The clauses that join two sections are named in GAP-461 and no row points at them."
+  },
+  {
+   "finding_id": 452,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "Sachsen instead of Hessen, 'Stand Mai 2025' (logged page e175162f434e9991.html), editions '3. Auflage' and '2. Auflage' and the ISBN as printed are all in the database; the session record now names the three handbook numbers."
+  },
+  {
+   "finding_id": 453,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "Lead 116 holds the noise rule under its true name with the misprint 'ASR 3.7' quoted in the note; the mining note is now true, since DIN 18041:2016 is lead 27 and DIN 18040-1 lead 24."
+  },
+  {
+   "finding_id": 454,
+   "objection_right": "n/a",
+   "disposition_right": true,
+   "repair_present": "n/a",
+   "still_open": false,
+   "reason": "SURVIVED is right: REF-01122 to REF-01125 match the handbook's reference list in authors, title, year, DOI and URL, and leads 24, 54, 101 and 109-111 match the logged DIN Media pages."
+  },
+  {
+   "finding_id": 458,
+   "objection_right": "n/a",
+   "disposition_right": true,
+   "repair_present": "n/a",
+   "still_open": false,
+   "reason": "SURVIVED is right: PDF page 13 gives about 700 and more than 3000 for the questionnaire only; no number or age of the qualitative survey's respondents is printed."
+  },
+  {
+   "finding_id": 459,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": true,
+   "reason": "The objection was right and the pages were fetched, but the restated absence is false: the statements page itself lists 'Stellungnahme 2012/01 Funkrauchmelder mit Licht- oder Vibrationssignalen in den Hilfsmittelkatalog'. GAP-450 and search 383 must be corrected (see faults)."
+  },
+  {
+   "finding_id": 460,
+   "objection_right": "n/a",
+   "disposition_right": true,
+   "repair_present": "n/a",
+   "still_open": false,
+   "reason": "SURVIVED is right: the manifest records the failed snapshot download (0 bytes) and the 404s; candidate 251 says so and asks for another try."
+  },
+  {
+   "finding_id": 462,
+   "objection_right": "n/a",
+   "disposition_right": true,
+   "repair_present": "n/a",
+   "still_open": false,
+   "reason": "SURVIVED is right: the first migration holds 11 UPDATE statements, on aliases 49, 285, 367, parameters 4, 6, 9 and leads 24, 27, 54, 74, 101, and no DELETE."
+  },
+  {
+   "finding_id": 463,
+   "objection_right": "n/a",
+   "disposition_right": true,
+   "repair_present": "n/a",
+   "still_open": false,
+   "reason": "SURVIVED is right on what it claims (a second instance reviewed what is stored). It is not proof of quality: of these two sources, translations 548, 578 and 584 were rejected later and replaced by 606, 609 and 610, which are right."
+  },
+  {
+   "finding_id": 464,
+   "objection_right": "n/a",
+   "disposition_right": true,
+   "repair_present": "n/a",
+   "still_open": false,
+   "reason": "SURVIVED is right: Ruhe, the 8 authors in order (Fuhrmann and Benecke among them) and the 10 contributors match the title, author and imprint pages."
+  },
+  {
+   "finding_id": 488,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "598 and 668-671 now read untraced with root_ref_id empty. Relations 89-91 stay 'confirms' but hang on retired rows only, so no reader counts them."
+  },
+  {
+   "finding_id": 489,
+   "objection_right": "partly",
+   "disposition_right": true,
+   "repair_present": "partly",
+   "still_open": true,
+   "reason": "Right that 'PubMed holds no German-language review' overstated and that 384 is an English query (now EN). Its main ground, the critic's 1 record against the rerun's 0, rests on the misreport explained at 447: like for like both gave 0. The 379 note now repeats that misreport and should be corrected."
+  },
+  {
+   "finding_id": 490,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "Parameter 9 now has no direction and says none is stated; lead 116 quotes the printed form; the notes of scans 167 and 169 no longer speak of another source; 627 is unchanged but its setting and TERM-155's definition say the colour statement is not about building surfaces."
+  },
+  {
+   "finding_id": 492,
+   "objection_right": "n/a",
+   "disposition_right": false,
+   "repair_present": false,
+   "still_open": true,
+   "reason": "The verdict SURVIVED is wrong. The critic checked only that the pages were fetched; their content contradicts the restated absence (smoke detectors with light or vibration signals, 2012/01; radio smoke alarm, 2007/02; warning systems, 05/2021), and the catalogue page prints only its introduction and one chapter and offers the rest as a PDF nobody opened."
+  }
+ ],
+ "faults": [
+  {
+   "table": "gaps",
+   "row": "GAP-450",
+   "severity": "HIGH",
+   "what": "States that the Deaf association's two pages were opened 'and neither names a building, lighting, alarm or door provision'. The logged statements page names a visual/vibrating smoke alarm, so the recorded absence of Deaf people's own German material is false. The page of the catalogue of demands carries only the introduction and the chapter on work and offers the whole catalogue as a PDF, which was not opened either.",
+   "source_quote": "'Stellungnahme 2012/01 Funkrauchmelder mit Licht- oder Vibrationssignalen in den Hilfsmittelkatalog'; 'Stellungnahme 2007/02 zur Aufnahme des Funk-Rauchwächters in den Hilfsmittelkatalog nach § 128 SGB V'; 'Stellungnahme 05/2021: „Katastrophenschutz und Warnsysteme für gehörlose Menschen müssen sofort reformiert werden!“' (3e536a4d4055959c.html); 'Die digitale Version steht als PDF-Datei zum Download zur Verfügung' (064246d3a198ec84.html)",
+   "fix": {
+    "action": "set",
+    "detail": "description: keep the first two sentences and replace everything from '|| CORRECTED 2026-12-23' on with: '|| CORRECTED 2026-12-24: A search on the association's own site (search 383) returned two pages. The page of statements lists material on alarms: statement 2012/01 on wireless smoke detectors with light or vibration signals, statement 2007/02 on the wireless smoke alarm, statement 05/2021 on disaster protection and warning systems, and statement 2012/05, with the hard-of-hearing association, on accessible emergency calls. None of these PDFs was opened. The page of the catalogue of demands prints only its introduction and the chapter on work; the full catalogue is a PDF that was not opened. The German Deaf association's own words on visual alarms therefore exist and are owed a reading; on sight lines, lighting and doorbells nothing has been found yet.' Stage statement 2012/01 (and 2007/02, 05/2021) as candidates of search 383."
+   }
+  },
+  {
+   "table": "search_executions",
+   "row": "383",
+   "severity": "MEDIUM",
+   "what": "The findings note says that both pages were searched for building, lighting, alarm, sight-line and door provisions: 'none'. The statements page names a visual/vibrating smoke alarm.",
+   "source_quote": "'Stellungnahme 2012/01 Funkrauchmelder mit Licht- oder Vibrationssignalen in den Hilfsmittelkatalog' (3e536a4d4055959c.html)",
+   "fix": {
+    "action": "set",
+    "detail": "findings_note: 'The association's own site search. The page of statements lists, among many on other subjects, statements on wireless smoke detectors with light or vibration signals (2012/01), the wireless smoke alarm (2007/02), disaster protection and warning systems (05/2021) and accessible emergency calls (2012/05). The page of the catalogue of demands prints only the introduction and the chapter on work. None of the PDFs was opened. || CORRECTED 2026-12-24: the first note said that no alarm provision was named; that was wrong.' results_found and results_screened stay 2."
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "610",
+   "severity": "MEDIUM",
+   "what": "The root is given as a participatory finding of the schAUT survey (root_ref_id REF-01121). The sentence stands in the literature part and is credited there to the 2008 text of an autistic self-help group, not to the survey; when that text (staged as REF-01122) is admitted, one statement will count as two independent autistic roots. Same defect as findings 443 and 488.",
+   "source_quote": "'Haptische Signale, zum Beispiel Leitstreifen, sind davon explizit ausgenommen, … (Enthinderungsselbsthilfe, 2008).' (4fe69f2d19d4a600-full-text.txt, PDF page 50, S. 99, under 'Theoretische Grundlage')",
+   "fix": {
+    "action": "set",
+    "detail": "root_type 'untraced'; root_ref_id NULL; echo_of 'Enthinderungsselbsthilfe 2008 (staged as REF-01122)'. Quote, setting, links and translation are right and stay."
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "611",
+   "severity": "LOW",
+   "what": "root_type is 'untraced' while root_ref_id names REF-01121; the two cells contradict each other (cleared on 598 and 668-671, not here).",
+   "source_quote": "'Ein Flackern der Lampen ist zudem zu vermeiden.' (4fe69f2d19d4a600-full-text.txt, PDF page 56, S. 111, 'Theoretische Grundlage')",
+   "fix": {
+    "action": "set",
+    "detail": "root_ref_id NULL. Everything else is right; the setting already says it comes from the literature part."
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "683",
+   "severity": "MEDIUM",
+   "what": "Filed under TERM-161 daylight ('Natural light in a room'). The sentence closes a section on artificial and natural light together and speaks of light in general; under daylight it reads as if autistic people objected to diffuse daylight.",
+   "source_quote": "'Schließlich gibt es auch manche Befragte, die sich sowohl gegen zu helles als auch gegen diffuses Licht wenden.' (4fe69f2d19d4a600-full-text.txt, PDF page 63, S. 124)",
+   "fix": {
+    "action": "retire+replace",
+    "detail": "Same row on provision_term_id TERM-195 (glare-free lighting: 'Lighting that is bright enough and does not dazzle, directly or by reflection'); claimed_value, claim_text, source_section, root, links AUT, b156, A-STIMULUS (heading, 'Vorschläge von Autist:innen') and the translation unchanged; setting 'schools; said by some respondents of light in general, natural and artificial, so that indirect or diffuse light does not suit every respondent'."
+   }
+  },
+  {
+   "table": "connections",
+   "row": "CON-0003",
+   "severity": "MEDIUM",
+   "what": "Its targets are ramp gradient (3), ramp run length (12) and landing length (35). The ASR half concerns the slope of traffic routes; those rows were moved on 2026-12-24 to path slope (66) and length of a sloped path section (67) as rows 941-943, so the connection no longer reaches the ASR figures and presents a route rule as a ramp rule.",
+   "source_quote": "'Bei einer Längsneigung von mehr als 3 % sind ab 10 m Länge Podeste mit einer nutzbaren Länge von mindestens 1,50 m vorzusehen.' (efd0b35345a96a8b-full-text.txt, page 13, on Verkehrswege)",
+   "fix": {
+    "action": "retire+replace",
+    "detail": "Same description, with the first sentence reading 'On traffic routes that are not ramps, ASR V3a.2 Anhang A1.8 (3) makes landings depend on slope and length together: …'; targets parameters 66, 67, 35 (ASR) and 3, 12 (DIN 18040-1)."
+   }
+  },
+  {
+   "table": "search_executions",
+   "row": "379",
+   "severity": "LOW",
+   "what": "The note's last correction repeats the critic's misreport. The critic's 1 record came from a query without 'review'; the same query with german[la] gave the critic 0, like the rerun.",
+   "source_quote": "critic's command output, transcripts/harness_01cc04cc/subagents/2026-12-23T06-06-42_other_ae6fe6bb.jsonl: '0 []' for '…AND+review+AND+german[la]', then \"1 ['15714840']\" for '…AND+german[la]'; payload 8ea4e639a9e8227c.json count 0",
+   "fix": {
+    "action": "set",
+    "detail": "Append to findings_note: '|| CORRECTED 2026-12-24: like for like the critic and the rerun agree: with the word review and the filter german[la] there is no record. The one record the critic counted (PMID 15714840) came from the query without review. English search words were used throughout, so this is still no proof that no German-language review exists.'"
+   }
+  },
+  {
+   "table": "search_executions",
+   "row": "384",
+   "severity": "LOW",
+   "what": "prior_expectation and findings_note carry the same misreport ('counted one record').",
+   "source_quote": "as for 379",
+   "fix": {
+    "action": "set",
+    "detail": "Append to findings_note: '|| CORRECTED 2026-12-24: the one record the critic counted came from the query without the word review; with it the critic also got none.'"
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "608",
+   "severity": "LOW",
+   "what": "The quote starts after the word that says what kind of system is meant, so the row does not carry 'inductive' or 'should'; the English is a broken fragment.",
+   "source_quote": "'Darüber hinaus sollte an dem bevorzugten Sitzplatz der oder des Schwerhörenden (möglichst an einem runden oder ovalen Tisch, mit dem Rücken zum Fenster) auch eine IndukTive Höranlage kleinerer Bauart installiert oder eine FM-Anlage verfügbar sein.' (fe522f4c73909344-full-text.txt, PDF page 16)",
+   "fix": {
+    "action": "retire+replace",
+    "detail": "claim_text = the whole sentence quoted; claimed_value 'eine IndukTive Höranlage kleinerer Bauart installiert oder eine FM-Anlage verfügbar'; setting 'meeting room of an office'; clause 15, links and root unchanged. Translation: 'In addition, at the preferred seat of the hard-of-hearing person (if possible at a round or oval table, with the back to the window), a smaller inductive hearing system should be installed or an FM system be available.'"
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "607",
+   "severity": "LOW",
+   "what": "The setting narrows the statement to people with severe hearing loss; the text says 'especially' for them, in a guide for all hard-of-hearing employees.",
+   "source_quote": "'Um Schreckreaktionen zu vermeiden ist es darüber hinaus ─ insbesondere bei hochgradig schwerhörigen Personen ─ sinnvoll, den Büroarbeitsplatz so anzuordnen, dass die Tür … im Blickfeld liegt.' (fe522f4c73909344-full-text.txt, PDF page 14)",
+   "fix": {
+    "action": "set",
+    "detail": "setting: 'desk of a hard-of-hearing employee, above all of a person with severe hearing loss, to avoid being startled; the guide adds that the face of the person entering is then generally well lit for lipreading'"
+   }
+  },
+  {
+   "table": "observed_terms",
+   "row": "307",
+   "severity": "LOW",
+   "what": "Wrong printed page: the passage is on the right-hand page.",
+   "source_quote": "'Alternativ kann die Lautstärke auch über entsprechende kostenlose Apps gemessen' (PDF page 20, right half, S. 39)",
+   "fix": {
+    "action": "set",
+    "detail": "locator 'S. 39 (Barriere 3)'"
+   }
+  },
+  {
+   "table": "observed_terms",
+   "row": "329",
+   "severity": "LOW",
+   "what": "Wrong printed page: the passage is on the left-hand page.",
+   "source_quote": "'den starken Wechsel unterschiedlicher Lichtverhältnisse als belastend' (PDF page 63, left half, S. 124)",
+   "fix": {
+    "action": "set",
+    "detail": "locator 'S. 124 (Barriere 24)'"
+   }
+  },
+  {
+   "table": "observed_terms",
+   "row": "331",
+   "severity": "LOW",
+   "what": "Wrong printed page: S. 69 is the teachers' side of the double page; the autistic proposals are on S. 68.",
+   "source_quote": "'eine ruhige Gestaltung mit Vermeidung bestimmter, zumeist starker, greller oder kontrastierender Farben' (PDF page 35, left half, S. 68)",
+   "fix": {
+    "action": "set",
+    "detail": "locator 'S. 68 (Barriere 10)'"
+   }
+  },
+  {
+   "table": "source_scans",
+   "row": "163",
+   "severity": "LOW",
+   "what": "The note says the 82 double pages are printed 1 to 161; the last one is printed 162-163.",
+   "source_quote": "'162 163 Vero, G. (2014)…' (4fe69f2d19d4a600-full-text.txt, PDF page 82)",
+   "fix": {
+    "action": "set",
+    "detail": "notes: '… (82 double pages, printed 1 to 163) …'"
+   }
+  }
+ ],
+ "missing_rows": [
+  {
+   "ref_id": "REF-01121",
+   "page": "PDF page 56, S. 111, Barriere 21, Theoretische Grundlage (clause 371)",
+   "quote": "Es sind also Lichtquellen zu bevorzugen die eine gleichmäßige Beleuchtung im warmweißen Spektrum (< 3300 Kelvin) erzeugen (Bartenbach, Danler & Groß, 2022).",
+   "parameter_or_term": "parameter 10 colour temperature",
+   "value": "3300, unit kelvin, comparator <, numerical, claim; root untraced, root_ref_id NULL, echo_of 'Bartenbach, Danler & Groß 2022 (staged as REF-01124)'; setting: 'school lighting; from the handbook's literature part, taken from a work on lighting office workplaces; not proposed by autistic respondents'. GAP-447 itself says since migration 180 that this figure can be extracted; that sentence is to be updated when it is.",
+   "groups": "AUT, b156, A-STIMULUS, basis named_in_text 'Autist:innen' (as row 611)",
+   "translation": "Light sources that give even lighting in the warm-white spectrum (< 3300 kelvin) are therefore to be preferred (Bartenbach, Danler & Groß, 2022)."
+  },
+  {
+   "ref_id": "REF-01121",
+   "page": "PDF page 63, S. 124, Barriere 24, Vorschläge von Autist:innen (clause 392)",
+   "quote": "Andere Strategien zielen darauf ab, zu helles Licht zu vermeiden. Dies bezieht sich einerseits auf künstliche Lichtquellen und hier insbesondere auf Neonröhren bzw. auf allgemein als kalt empfundene Lichtquellen.",
+   "parameter_or_term": "parameter 10 colour temperature",
+   "value": "qualitative: 'auf allgemein als kalt empfundene Lichtquellen'; participatory_finding, root REF-01121. The respondents' own statement on cold light, for which only the literature's figure exists otherwise.",
+   "groups": "AUT, b156, A-STIMULUS, basis heading 'Vorschläge von Autist:innen'",
+   "translation": "Other strategies aim to avoid light that is too bright. This refers on the one hand to artificial light sources, and here particularly to fluorescent tubes or to light sources generally felt to be cold."
+  },
+  {
+   "ref_id": "REF-01121",
+   "page": "PDF page 65, S. 128, Barriere 25, Vorschläge von Autist:innen (clause 399)",
+   "quote": "Spiegel sollten generell vermieden werden.",
+   "parameter_or_term": "TERM-139 low-reflection surface",
+   "value": "qualitative: 'Spiegel sollten generell vermieden werden'; participatory_finding, root REF-01121; setting 'schools'",
+   "groups": "AUT, b156, A-STIMULUS, basis heading 'Vorschläge von Autist:innen'",
+   "translation": "Mirrors should generally be avoided."
+  },
+  {
+   "ref_id": "REF-01121",
+   "page": "PDF page 32, S. 63 (clause 289), Barriere 9, Vorschläge von Autist:innen",
+   "quote": "Ein zentraler Wunsch ist Unregelmäßigkeiten und Asymmetrien zu vermeiden. Dies gilt insbesondere für das Schreiben auf kariertem oder liniertem Untergrund (Tafel, Hefte, Arbeitsblätter etc.), für weitere Unregelmäßigkeiten wie Tafeln, die nur teilweise ein Untergrundmuster haben, aber auch für die unsymmetrische Anordnung von Dingen im Raum etc.",
+   "parameter_or_term": "TERM-153 surface pattern",
+   "value": "qualitative: 'Unregelmäßigkeiten und Asymmetrien zu vermeiden'; participatory_finding, root REF-01121. The source calls it the central wish of this barrier; only floor pattern (625) and sparse furnishing (626) have rows.",
+   "groups": "AUT, b156, A-STIMULUS, basis heading 'Vorschläge von Autist:innen'",
+   "translation": "A central wish is to avoid irregularities and asymmetries. This applies particularly to writing on squared or ruled backgrounds (board, exercise books, worksheets, etc.), to further irregularities such as boards that have a background pattern on only part of them, but also to the asymmetrical arrangement of things in the room, etc."
+  },
+  {
+   "ref_id": "REF-01121",
+   "page": "PDF page 51, S. 100, Barriere 18, Vorschläge von Autist:innen (clause 352)",
+   "quote": "Teilweise sind Böden auch durch ihre Geräuschverursachung beim Begehen eine Belastung oder aber durch Geruchsausströmung. Bodenmaterialien sollten entsprechend ausgewählt werden.",
+   "parameter_or_term": "TERM-137 floor covering",
+   "value": "qualitative: 'Bodenmaterialien sollten entsprechend ausgewählt werden'; participatory_finding, root REF-01121; setting 'school floors: noise when walked on, and smell'",
+   "groups": "AUT, b156, A-STIMULUS, basis heading 'Vorschläge von Autist:innen'",
+   "translation": "In part floors are also a strain through the noise they cause when walked on, or through the smell they give off. Floor materials should be chosen accordingly."
+  },
+  {
+   "ref_id": "REF-01121",
+   "page": "PDF page 51, S. 100, Barriere 18, Vorschläge von Autist:innen (clause 352)",
+   "quote": "Schließlich wird darauf verwiesen, dass Böden nicht rutschig sein sollten.",
+   "parameter_or_term": "TERM-137 floor covering",
+   "value": "qualitative: 'dass Böden nicht rutschig sein sollten'; participatory_finding, root REF-01121; now only a half-sentence in the setting of row 633, which is about uniform floors",
+   "groups": "AUT, b156, A-STABLE, basis heading 'Vorschläge von Autist:innen'",
+   "translation": "Finally it is pointed out that floors should not be slippery."
+  },
+  {
+   "ref_id": "REF-01119",
+   "page": "PDF pages 15-16, S. 15 f. (clauses 14 and 15)",
+   "quote": "Zumindest eine hochgradig schallabsorbierende Decke sollte vorhanden sein, nach Möglichkeit ergänzt durch schallabsorbierende Wandbekleidungen an zwei senkrecht zueinander stehenden Wänden.",
+   "parameter_or_term": "TERM-049 acoustic absorption",
+   "value": "qualitative: 'Zumindest eine hochgradig schallabsorbierende Decke'; committee_assertion, root REF-01119; setting 'meeting room in which a hard-of-hearing employee takes part in larger discussions'. Observation 292 records the phrase, but the only absorption rows (602, 675) are about the single office. The sentence crosses two pages; if one clause must hold it, quote page 15 up to 'nach Möglichkeit ergänzt durch'.",
+   "groups": "DEAF, b230, A-NOSOUND, basis named_in_text 'Schwerhörende'",
+   "translation": "At least a highly sound-absorbing ceiling should be present, supplemented where possible by sound-absorbing wall linings on two walls at right angles to each other."
+  }
+ ],
+ "doubts": [
+  "598 and 671: the summary table (S. 18) names no source for Lp <= 35 dB(A) or for Tm <= 0.8 (0.32 lg V - 0.17) s. That they are DIN's is a likely inference; the factor 0.8 may be the author's own tightening of DIN's formula. 671's echo_of 'DIN 18041' therefore says more than the page does. GAP-458 already asks for the standard.",
+  "599, 601-604, 668-671, 675, 676, 679, 680: need A-NOSOUND ('never carry meaning in sound alone') is a poor fit for quiet and short reverberation, which serve people who use their hearing; the registry has no better need. A registry question, not a row fault.",
+  "627 and TERM-155: true to the source, but about worksheets, boards and texts, not about a building; it should not feed a determination on surfaces.",
+  "630 is filed under corridor width although the sentence says 'in Räumen und Fluren'; the space between tables stands only in its setting. True as far as it goes.",
+  "384: 'wrong_index' is defensible (a correct language filter returned nothing), but one query in English words is thin ground for it.",
+  "REF-01119 is guidance of a self-help association by one engineer; the text does not say whether he or any hard-of-hearing person co-wrote it, so T2 and not Co-1 is right on what is held.",
+  "REF-01122, the autistic self-help text behind many literature passages of the handbook, was retrieved and never read; much of what the handbook reports as literature is in fact autistic people's own writing."
+ ]
+}

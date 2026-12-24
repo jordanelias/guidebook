@@ -1,0 +1,16 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-24-qc-adjudication",
+ "artifact": "sessions/session_2026-12-24-qc-adjudication.md",
+ "doctrine_sha": "10b33f7",
+ "rules_in_scope": ["adherence-logging-and-attestation"],
+ "per_rule_status": {"adherence-logging-and-attestation": {"status": "FIRED", "evidence_path": "sessions/session_2026-12-24-qc-adjudication.md", "reason": "The record says what was read in full, what by sample and what not at all, decides every finding of passes 22 to 25, and ties each correction to its problem in the register."}},
+ "deviations": [
+  {"rule": "adherence-logging-and-attestation", "reason": "The readers and the adjudicating instance are of the same model class as the author of the runs. A different instance is not a different model."},
+  {"rule": "adherence-logging-and-attestation", "reason": "The rows written here were read by one further instance, and its four corrections were not read again. No adversarial pass is recorded for this session; the next run's critic is to take its migration."},
+  {"rule": "adherence-logging-and-attestation", "reason": "Findings 468, 507 and 536 were disposed with a verb that exists only on the code branch of this session, so the rows reach main from a tool that main does not hold until that branch is merged."}
+ ],
+ "bias_direction": "The readers were told to look hardest at repairs, so faults in repairs are better covered than faults in the runs' first rows; leads and web searches are the least covered.",
+ "independent_reviewer_counterclaim": "Adding rows that were owed goes beyond checking. They are statements the held sources make on held subjects, each quoted and read again by a second instance, and without them the survey made contrast look more pressing than it shows.",
+ "verdict": "DEVIATION-LOGGED"
+}

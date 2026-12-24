@@ -1,0 +1,459 @@
+{
+ "checked_in_full": [
+  "REF-01133: every live extraction (898-909, 944-948, 967-970) with links and translations, against the text and, for pp. 1, 5, 19, 21 and 33, the page itself; observed terms 394-403, adjudications, aliases; authors, population match, scan, slug links",
+  "REF-01134: every live extraction (910, 915, 917-926, 929, 949-959, 963-966, 971) with links, relations and translations; pictures p0008-p0010 read whole with their colours; observed terms 404-408; authors, contributor, two population matches, scan, slug links",
+  "REF-01135: every live extraction (935, 936, 960-962, 972), relations, translations, observed term 409, authors, population match, scan, slug links",
+  "Gaps GAP-711 to GAP-715 (and GAP-676, GAP-681 as amended); GAP-716 is SW and was read in passing; CONF-0004; CON-0012 to CON-0015 with targets; declinations; the three mining rows; locators REF-01136 to REF-01138; terms 201-203; parameters 66, 67, 68 and their directions",
+  "Searches 405-429: result counts against the saved JSON, XML and HTML lists, refusals and order against the manifest"
+ ],
+ "sampled": [
+  "Candidates: random sample of 36 of the run's 175 (Python random.seed(7), random.sample over the rows ordered by candidate_id) read whole, plus 262, 274, 275, 293, 315, 320, 327, 395, 403, 414, 422, 423, 424, 428 and all twenty of search 429 (429-448) because findings name them.",
+  "Beyond the sample, all 169 candidates of searches with a saved list were matched by title: every one is in its list (418 only cut short). The six of the web searches 415, 423 and 424 have no saved list; Markdorf (424) and Nuremberg (425) were seen in the transcript's result."
+ ],
+ "not_reached": [
+  "REF-01120 rows 940-943 and 973 and the question of GAP-715 (path or ramp): not in this share; only the gap's wording was read.",
+  "The files behind candidates (Campus für ALLE?, the Berlin thesis and others) are not kept in the repository, so their notes could not be checked against them.",
+  "The command ledger behind finding 518 was not re-read; only the manifest was."
+ ],
+ "findings_adjudicated": [
+  {
+   "finding_id": 493,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": true,
+   "reason": "Picture page 9 prints three authors (Dimitri Kink, Markus Koller, Beni Rüdisüli) and says the railway wanted the plan judged 'durch die Interessensvertretung der Behinderten'; one grey source by Scheidegger hides that. The partial repair is real (speaker in each setting, Inclusion Handicap as contributor id 459, GAP-712). KEEP IT OPEN, pointed at GAP-712. A later run owes: seek the note of 11 May 2016 itself; if it cannot be had, decide on the picture; admit it under its own authors (Kink is the railway's man and wrote the black text; red is Inclusion Handicap, blue the centre); judge Co-1 by whether the record names co-production (D-0178, OD-51), with OD-172's exception for bodies whose own subject is disability in view of the grey mark; only then move rows 949-959, 964-966 and 971 to it. Admit nothing now."
+  },
+  {
+   "finding_id": 496,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": true,
+   "reason": "The colour key and each quote agree with the settings now stored (949-953 and 971 blue; 954-959 and 964-966 red), and 910 speaks of 'two organisations'. One caller was missed: the note of candidate 423 still says 'objections of disabled people's organisations' (see faults)."
+  },
+  {
+   "finding_id": 497,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "The recesses are the railway's idea in black type; no wheelchair user asks for them. CONF-0004 is RETIRED with that reason, which is right."
+  },
+  {
+   "finding_id": 498,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "Memorandum section 3 corrects a calculated 50 N to 'lediglich um die 21 N'; no instrument is named. Row 963 says derived_calculation / stated_unmeasured and its setting tells calculation from observation; 916 is retired."
+  },
+  {
+   "finding_id": 499,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "Table 12 is about platforms, not ramps, and its 6 % row lies outside the report's '> 6 %'. Rows 944-948 now stand under parameter 66 and 893-897 are retired; the values match Table 12."
+  },
+  {
+   "finding_id": 500,
+   "objection_right": true,
+   "disposition_right": "partly",
+   "repair_present": true,
+   "still_open": true,
+   "reason": "Ten rows were added (964-972 and others) and are true to the source. But the reason given for leaving out the 70 per mille of tram platforms ('no parameter held') is wrong: parameter 66 holds it. The height differences and 'Besonders kritisch...' are also still missing, as is a statement the critic did not see (the objection to the TSI PRM tolerances themselves, section 1.1). See missing_rows."
+  },
+  {
+   "finding_id": 501,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "Row 895 is retired; its successor 946 has translation 952, whose wording stands in translation_review_2.json with a reason, and which is accurate."
+  },
+  {
+   "finding_id": 502,
+   "objection_right": "n/a - the critic's test found no fault, and I agree",
+   "disposition_right": true,
+   "repair_present": "n/a",
+   "still_open": false,
+   "reason": "I compared all quotes read from the pictures again: wording and pages are as printed. What the critic did not test is meaning: 951 is quoted rightly but filed wrongly (see faults)."
+  },
+  {
+   "finding_id": 503,
+   "objection_right": "partly",
+   "disposition_right": false,
+   "repair_present": false,
+   "still_open": true,
+   "reason": "The finding is that both directions SURVIVED. For 66 that is right. For 68 it is wrong: 'Spaltbreiten sollen möglichst nahe Null sein' answers the railway's question about the two kinds of platform surfacing ('bei diesen beiden Belagsarten'), so it speaks of joints in the surface, not of the gap to the train. The direction itself holds on other words of the same source; the rationale must be changed."
+  },
+  {
+   "finding_id": 504,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "Candidate 315 with interviews of disabled students was left while two Swiss papers were admitted. GAP-711 now says that the limit came from the run's instructions, names 'Campus für ALLE?' as first to read, and the counter-search ran as 429. One error came in with the repair: 'Kiel's buses' are Kassel's (see faults)."
+  },
+  {
+   "finding_id": 505,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "408 and 420 are now wrong_index and GAP-716 holds the one-word query problem. The note added to 409 miscounts (see faults, LOW)."
+  },
+  {
+   "finding_id": 506,
+   "objection_right": "partly",
+   "disposition_right": false,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "The paper tested nobody, so 'clinical' reads oddly; but page 1 prints 'reviewed paper', and OD-172 (answered since) makes unreviewed commissioned reports grey, which this is not. tier-system.md section 2 (DR-2026-07-21) puts a peer-reviewed conceptual or framework paper at T3, where it stands. CLOSE IT with no change of type or tier, naming those two grounds; the present reason ('what makes a source grey is with the owner') is out of date, and so is the last sentence of the source's notes."
+  },
+  {
+   "finding_id": 508,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "The added note corrects 'without experience' and says whose the 2 is. The first sentence of the note still says it, corrected only further on; one row still covers trial and statement, which ends only with finding 493."
+  },
+  {
+   "finding_id": 509,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": "partly",
+   "still_open": true,
+   "reason": "root_type of 907 is now 'untraced', but root_ref_id still names REF-01133 (every other untraced row of this share is NULL), and the repair's own row 970 again gives 50 mm the root REF-01133. No independent count is changed by it."
+  },
+  {
+   "finding_id": 510,
+   "objection_right": "n/a - the critic's test found no fault, and I agree",
+   "disposition_right": true,
+   "repair_present": "n/a",
+   "still_open": false,
+   "reason": "917 and 919 echo 264 and 265 and carry root REF-00078; the French and German say the same (6 % at most, up to 12 % conditionally)."
+  },
+  {
+   "finding_id": 511,
+   "objection_right": "n/a - the critic's test found no fault, and I agree",
+   "disposition_right": true,
+   "repair_present": "n/a",
+   "still_open": false,
+   "reason": "Four authors, year 2017, pages 251-259 and book title agree with PDF pages 1 and 9."
+  },
+  {
+   "finding_id": 512,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "The title now carries '> 6% bis ≤ 18%' as printed. That Muser wrote only the annex and that the office commissioned the report stand in grey_reason, which is enough."
+  },
+  {
+   "finding_id": 513,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "958, 959, 960-962 and 964 carry the mark with an 'insufficient' edge. 901 is a rule of the office and may stay unmarked. The candidates the critic also named (315, 424) are still 0: see faults, LOW."
+  },
+  {
+   "finding_id": 514,
+   "objection_right": "n/a - the critic's test found no fault, and I agree",
+   "disposition_right": true,
+   "repair_present": "n/a",
+   "still_open": false,
+   "reason": "Annex page 36: one test person of 78.1 kg, one measuring cell; the Bochum paper tested nobody. The notes say so."
+  },
+  {
+   "finding_id": 518,
+   "objection_right": "n/a - the critic's test found no fault, and I agree",
+   "disposition_right": true,
+   "repair_present": "n/a",
+   "still_open": false,
+   "reason": "The manifest agrees where it can: search 416 ran at 01:07:37, the Bochum PDF came at 01:07:44. Search 415 was a web search and leaves no manifest time. The planning order rests on the command ledger, which I did not re-read."
+  },
+  {
+   "finding_id": 519,
+   "objection_right": true,
+   "disposition_right": true,
+   "repair_present": true,
+   "still_open": false,
+   "reason": "PDF fetched 01:07:44, search 421 first ran 01:08:25. The admission edge is retired, results_admitted is 0 and candidate 395 is EXHAUSTED. The findings_note of 421 still ends 'This search returned the paper; it was retrieved, read whole and admitted' (LOW, see faults)."
+  }
+ ],
+ "faults": [
+  {
+   "table": "source_value_extractions",
+   "row": "951 (with links 2707-2710, translation 957)",
+   "severity": "HIGH",
+   "what": "Filed under parameter 68 (gap between platform and vehicle). The passage answers a question about the platform's surfacing, prefabricated GRP or reinforced-concrete elements, and the next sentence is about holes and slots in the material: the 'Spaltbreiten' are joints in the platform surface. The setting does not say so, and the row carries the direction of parameter 68.",
+   "source_quote": "Question: 'ob Inclusion Handicap ... eine Aussage zur Eignung der geplanten GFK- respektive Stahlbeton-Elementen machen können. Gibt es aus eurer Sicht relevante Punkte die bei diesen beiden Belagsarten beachtet werden müssen?' (b00b847dba17bba0.p0009.png (PDF page 10)). Answer: 'Ja, die SIA500 Anhang B. Spaltbreiten sollen möglichst nahe Null sein. Keine Materiale mit Lochungen oder Schlitzen, dies verschlechtert die Taktilität zu Sicherheitslinie ...' (b00b847dba17bba0.p0010.png (PDF page 11))",
+   "fix": {
+    "action": "retire+replace",
+    "detail": "Retire 951: 'speaks of joints in the platform surface, not of the gap to the vehicle'. Write again under parameter 39 (the parameter of the neighbouring row 952): claim_type qualitative; claimed_value 'Spaltbreiten sollen möglichst nahe Null sein'; claim_text 'Spaltbreiten sollen möglichst nahe Null sein.'; source_section 'Stellungnahme Inclusion Handicap, S. 6/6'; no unit, no comparator; figure_role claim; root_type untraced; harm 0; setting = the present setting plus '; joints in the surface of the platform, which was to be laid in prefabricated GRP or reinforced-concrete elements'. Links by context, basis_text 'dies verschlechtert die Taktilität zu Sicherheitslinie': BLIND, d460, d450, A-NOSIGHT, reason 'said with the holes and slots that make the safety line harder to feel'; MOB and d465 by context 'Perrons in Längsneigung' may be kept. Translation: 'Gap widths should be as near to zero as possible.' (unchanged). If parameter 39 (openings of a grating) is judged too narrow for joints, record a gap instead; do not leave it under 68."
+   }
+  },
+  {
+   "table": "base_parameters",
+   "row": "68",
+   "severity": "HIGH",
+   "what": "direction_rationale rests only on the sentence of row 951, which is not about this gap. The direction lower_is_better is still right on other words of the same source.",
+   "source_quote": "'Besonders kritisch erweist sich die Situation wenn aufgrund von Toleranzen die Spaltbreite und Niveaudifferenzen im Bereich der maximal zulässigen Vorgaben bewegen oder diese sogar überschreiten.' (b00b847dba17bba0.p0009.png (PDF page 10), red)",
+   "fix": {
+    "action": "set",
+    "detail": "accessibility_direction stays lower_is_better, direction_ref_id stays REF-01134. direction_rationale: \"The source states it: getting on is 'besonders kritisch' (especially critical) where the gap and the height difference come near the largest permitted values or exceed them, Inclusion Handicap in its statement of 11 May 2016 (REF-01134, statement p. 5/6); a wheelchair user already spends strength on getting over the gap.\" GAP-730 says no verb corrects a rationale: it needs the tool gap closed or a logged spot repair. quantity_kind_source_page '2' should be '3' (the 75 mm stand on PDF page 3)."
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "902",
+   "severity": "MEDIUM",
+   "what": "The sentence stands in the ELECTRIC wheelchair column of the table on p. 5 (the manual column gives the helper the care of stability). Neither setting nor device_class says so; the reader takes it for all wheelchairs, or for one steered by a helper. The text derivation loses the columns, the page shows them.",
+   "source_quote": "Column head 'Elektrorollstuhl': 'Für das sichere Fahren ist primär die Person im Rollstuhl oder deren allfällige Begleitperson zuständig.' / 'Bei allfälligen Vorwärtsfahrten abwärts in Perronbereichen mit Längsneigung zwischen 12 % ≤ 18 % sind abrupte Richtungswechsel von 90° infolge Kippgefahr* zu vermeiden.' (21b00e9c47232047.pdf, page 5)",
+   "fix": {
+    "action": "set",
+    "detail": "device_class = power_chair; setting = 'railway platform sloping along its length, electric wheelchairs, driven by the user: the range in which a sharp turn while going downhill forwards may tip the wheelchair; a condition, not a recommended slope'. If device_class cannot be amended, retire and write again with every other cell, the links (MOB, d465, A-REACH) and the translation unchanged."
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "953",
+   "severity": "MEDIUM",
+   "what": "Filed under provision TERM-092 'intermediate landing' ('A level platform between successive ramp runs, sized to allow rest, turning or retreat'). The passage asks for a level area in front of ticket machines, so that controls stay in reach and the wheelchair does not tip; it is not a landing between ramp runs.",
+   "source_quote": "'Vor den Automaten muss eine waagrechte Fläche siehe Norm SIA 500 Kap. 7.4.1 und 7.4.2 haben, die Bedienhöhen können sonst nicht eingehalten werden und das Handling ist sehr erschwert mit Steigung (u.a. erhöhte Kippgefahr!)' (b00b847dba17bba0.p0010.png (PDF page 11))",
+   "fix": {
+    "action": "retire+replace",
+    "detail": "Observe 'waagrechte Fläche' (DE, statement p. 6/6), adjudicate NAMES-NEW: canonical_en 'level floor area in front of a machine or control', definition 'A level floor area in front of a machine or control, on which a person in a wheelchair can stand still and reach it.', domain circulation. Write 953 again on that provision term with every cell, link and the translation unchanged. Until a term is minted, retire it and record a gap."
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "907, 926, 950, 970 (and 908); aliases 2575 and 2579",
+   "severity": "MEDIUM",
+   "what": "The height difference between platform and vehicle is filed as 'kerb or raised edge height' (49), 'Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find', whose direction is 'contested' because a cane must find a kerb. No source in this share says a cane needs the step into a train, and the horizontal half of the same boarding place got its own parameter (68). A determination of kerb height would so read a 50 mm limit for trains beside 30 mm kerbs.",
+   "source_quote": "'Höhendifferenz maximal (≤) 50 mm' (b00b847dba17bba0-full-text.txt, PDF page 3); 'Die Nieveaudifferenzen Perron-Fahrzeug sollten daher möglichst gering sein und bestenfalls null sein.' (b00b847dba17bba0.p0009.png (PDF page 10))",
+   "fix": {
+    "action": "other",
+    "detail": "Curation: mint a parameter beside 68, 'vertical step between platform and vehicle', definition 'Difference in height between the edge of a platform and the floor or step of a vehicle standing at it, which a wheel, foot or cane must cross.', quantity_kind length, direction lower_is_better on row 950's words; move 907, 926, 950 and 970 to it (retire and write again, content unchanged) and 908 with them; re-adjudicate observations 399 and 405. Rows 923 and 957 stay under 49. If the owner of the parameter list prefers one parameter, amend TERM-172's definition to name the vehicle entrance."
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "910, 920, 921, 922, 923, 924, 925, 926 (and observed_terms 404, 405, 406)",
+   "severity": "MEDIUM",
+   "what": "The page in the locator is one too low. The addendum prints no page numbers, and the run's own clause inventory (939-941) calls these PDF pages 2, 3 and 4. A reader who opens 'S. 1' finds the title page.",
+   "source_quote": "'Ein Längsgefälle von mehr als 3% ...' is on PDF page 2; 'Ziff. 6.1 Längsneigung von Wegen' and 'Spaltbreite maximal (≤) 75 mm' on PDF page 3; 'Spaltbreite von rund 20 mm' on PDF page 4 (b00b847dba17bba0-full-text.txt)",
+   "fix": {
+    "action": "set",
+    "detail": "source_section: 910 -> '1.2, S. 2'; 920, 921, 922, 923 -> '1.2, S. 3'; 924, 926 -> '2, S. 3'; 925 -> '2, S. 4'. Locators of observations: 404, 405 -> '2, S. 3'; 406 -> '1.2, S. 2'. The memorandum and statement locators ('S. 2/6' and so on) are printed page numbers and are right."
+   }
+  },
+  {
+   "table": "gaps; search_executions; search_candidates",
+   "row": "GAP-711; 429; candidate 429",
+   "severity": "MEDIUM",
+   "what": "The STUVA report is said to be on wheelchairs in KIEL's buses. The saved result list labels the host 'KVG Kassel' (kvg.de); the word Kiel does not occur in it. The gap tells the next run what to read, under a wrong city.",
+   "source_quote": "'KVG Kassel ... kvg.de › fileadmin › kvg › Dokumente › Service › Stuva-Gutachten_Rollimitnahme_KVG.pdf' (6f332806fd71bfe8.html)",
+   "fix": {
+    "action": "set",
+    "detail": "GAP-711: 'STUVA's report on wheelchairs in Kassel's buses (KVG)'. Search 429 findings_note: 'a report on wheelchairs in Kassel's buses'. Candidate 429 notes: 'STUVA's report on carrying wheelchairs in the buses of Kassel (KVG). Not read.' By append or correction as the verbs allow. The same slip stands in sessions/session_2026-12-24-research-run-3-parameter.md, section Next."
+   }
+  },
+  {
+   "table": "source_value_extractions",
+   "row": "907",
+   "severity": "LOW",
+   "what": "root_type 'untraced' beside root_ref_id REF-01133, so the row still names the report as the origin of a figure that the addendum gives to TSI PRM.",
+   "source_quote": "'Maximal zulässige Abweichungstoleranzen nach TSI PRM ... Höhendifferenz maximal (≤) 50 mm' (b00b847dba17bba0-full-text.txt, PDF page 3)",
+   "fix": {
+    "action": "set",
+    "detail": "root_ref_id = NULL. For 970, whose 50 mm are the office's terms of reference, add to the setting: '; the same 50 mm as the European rule TSI PRM'."
+   }
+  },
+  {
+   "table": "term_aliases",
+   "row": "2583",
+   "severity": "LOW",
+   "what": "'Steigungen' is stored as SYNONYM of 'path slope along its length'. It is the general word for slopes, ramps included; the like word 'Gefälle' (2572) is rightly BROADER.",
+   "source_quote": "'Gerade Steigungen sind insbesondere für ältere und mobilitätseingeschränkte Menschen sowie Rollstuhlfahrer eine enorme Erschwernis' (c6ffae20082bb104-full-text.txt, PDF page 1)",
+   "fix": {
+    "action": "set",
+    "detail": "alias_type = BROADER; add to adjudication 407: 'the phrase is broader in sense than the term'."
+   }
+  },
+  {
+   "table": "search_candidates",
+   "row": "423",
+   "severity": "LOW",
+   "what": "The note calls the authors of the objections 'disabled people's organisations'; the source leaves them unnamed. Finding 496 had this corrected everywhere else.",
+   "source_quote": "'Die beiden stellungnehmenden Organisationen konkretisieren die Art der Schwierigkeiten in keiner Art und Weise.' (b00b847dba17bba0-full-text.txt, PDF page 2)",
+   "fix": {
+    "action": "set",
+    "detail": "notes: '... Scheidegger 2023: answers to objections of two organisations it does not name, with a federal memorandum on a trial of 2017 and the statement of Inclusion Handicap of 2016. Read whole.'"
+   }
+  },
+  {
+   "table": "search_candidates",
+   "row": "320, 403, 414 (copies of 315)",
+   "severity": "LOW",
+   "what": "They still place the 13 percent ramp in 'chapter 2.7, object 12'; the correction on 315 puts it in chapter 2.6.2 (object 10). Same work, two contradictory places. (I could not check which is right: the file was not kept.)",
+   "source_quote": "Not a source fault; compare the notes of 315 and 403",
+   "fix": {
+    "action": "set",
+    "detail": "Append to 320, 403 and 414 the sentence added to 315: 'The ramp of 13 percent, 'viel zu steil', stands in chapter 2.6.2 (object 10); the path without level places to rest in chapter 2.7.1 (object 12).'"
+   }
+  },
+  {
+   "table": "search_candidates",
+   "row": "315, 320, 403, 414, 424",
+   "severity": "LOW",
+   "what": "A reported failure without the harm mark, although search 424 carries it for the same report and critic's finding 513 named 315 and 424.",
+   "source_quote": "'viel zu steil' (as noted on 315); for Markdorf the search page: 'Der Behindertenbeauftragte sagte, die Rampe sei nicht einmal für ihn schaffbar' (transcripts/harness_0118a09d/main.jsonl)",
+   "fix": {
+    "action": "set",
+    "detail": "harm_finding = 1 on each."
+   }
+  },
+  {
+   "table": "search_executions",
+   "row": "409, 421",
+   "severity": "LOW",
+   "what": "409: the correction says three of the six refused queries were asked once only; the manifest shows four (412, 413, 414, 422; only 409 and 411 were asked twice). The refusal text 'each time it was asked' stands on those four without the correction. 421: the note still says 'This search returned the paper; it was retrieved, read whole and admitted' and 'RESULTS_ADMITTED RAISED ... 0 -> 1' beside results_admitted 0 and a retired admission.",
+   "source_quote": "manifest.jsonl: 429 answers at 01:04:14, 01:04:18, 01:04:22, 01:04:26, 01:04:30, 01:05:46, 01:07:01, 01:08:26; PDF of REF-01135 at 01:07:44, search 421 at 01:08:25",
+   "fix": {
+    "action": "set",
+    "detail": "409: append 'four of the six queries (412, 413, 414, 422) were asked once only'. 421: append 'CORRECTED: the paper had been found by search 416 and fetched before this search ran; the admission is withdrawn and results_admitted is 0.'"
+   }
+  },
+  {
+   "table": "evidence_source_authors",
+   "row": "REF-01134",
+   "severity": "LOW",
+   "what": "Inclusion Handicap is credited, but six live rows (949-953, 971) carry the words of the centre for barrier-free building, which is credited nowhere but in settings.",
+   "source_quote": "'Blau: Ergänzungen / Antworten Fachstelle für Hindernisfreies Bauen (Beni Rüdisüli)' (b00b847dba17bba0.p0008.png); the text layer has 'Schweizer Fachstelle Hindernisfreie Architektur (früherer Name Schweiz. Fachstelle für hindernisfreies Bauen)' (PDF page 6)",
+   "fix": {
+    "action": "add",
+    "detail": "Contributor, corporate: 'Schweizer Fachstelle Hindernisfreie Architektur' (its former name occurs in the logged text too). The single names stand only in the picture; leave them to the later admission of the statement."
+   }
+  },
+  {
+   "table": "evidence_sources",
+   "row": "REF-01135",
+   "severity": "LOW",
+   "what": "The notes say 'what makes a source grey is with the owner'; OD-172 has been answered since.",
+   "source_quote": "'reviewed paper' (c6ffae20082bb104-full-text.txt, PDF page 1)",
+   "fix": {
+    "action": "set",
+    "detail": "Replace the last sentence of notes with: 'It is marked as a reviewed paper, so it is not grey under OD-172 (2026-12-24); a peer-reviewed framework paper stands at tier 3 (tier-system.md section 2).'"
+   }
+  }
+ ],
+ "missing_rows": [
+  {
+   "ref_id": "REF-01134",
+   "page": "PDF page 2, 1.1",
+   "quote": "Der autonome Zugang ist bei den durch die TSI PRM vorgegebenen Abweichungstoleranzen (Spaltbreite und Niveaudifferenz) nicht für alle Personen mit Behinderung möglich.",
+   "parameter_or_term": "68 (and the platform-vehicle height difference, now 49): finding, harm_finding 1, qualitative, contested 1, with an 'insufficient' edge to 'TSI PRM: gap 75 mm, height difference 50 mm' (standard)",
+   "value": "nicht für alle Personen mit Behinderung möglich",
+   "groups": "MOB by context ('Perrons in Längsneigung'), d465, d470, A-REACH; said by two unnamed organisations, quoted by the author who answers them",
+   "translation": "With the tolerances set by the TSI PRM (gap width and height difference), autonomous access is not possible for all people with disabilities."
+  },
+  {
+   "ref_id": "REF-01134",
+   "page": "PDF page 10, statement p. 5/6, red (Inclusion Handicap)",
+   "quote": "Besonders kritisch erweist sich die Situation wenn aufgrund von Toleranzen die Spaltbreite und Niveaudifferenzen im Bereich der maximal zulässigen Vorgaben bewegen oder diese sogar überschreiten.",
+   "parameter_or_term": "68 (and the height difference, now 49): finding, qualitative; it carries the direction of 68",
+   "value": "Besonders kritisch",
+   "groups": "MOB (named just before: 'Der Rollstuhlfahrer'), d465, d470, A-EFFORT",
+   "translation": "The situation proves especially critical when, because of tolerances, the gap width and height differences are in the range of the maximum permitted values or even exceed them."
+  },
+  {
+   "ref_id": "REF-01134",
+   "page": "PDF page 8, memorandum p. 3/6, 6",
+   "quote": "Es kann davon ausgegangen werden, dass für Personen sowohl im Hand- als auch im Elektrorollstuhl oder mit Rollator, die über gewisse Mindesterfahrungen im Bewältigen des niveaugleichen Einstiegs verfügen, weder das Ein-, noch das Aussteigen beim niveaugleichen Einstieg mit max. 75 mm Spaltbreite, max. 50 mm Niveaudifferenz und max. 6% Perronlängsneigung ein Problem darstellt.",
+   "parameter_or_term": "68: finding, numerical, <=, contested 1 (and 50 mm on the height difference). Setting: two testers not practised in wheelchairs; no rollator was tried",
+   "value": "75 mm",
+   "groups": "MOB named_in_text ('im Hand- als auch im Elektrorollstuhl oder mit Rollator'), d465, d460, d470",
+   "translation": "It can be assumed that for people in manual or electric wheelchairs or with a rollator who have a certain minimum of experience in managing level boarding, neither getting on nor getting off is a problem at level boarding with max. 75 mm gap width, max. 50 mm height difference and max. 6% longitudinal platform slope."
+  },
+  {
+   "ref_id": "REF-01134",
+   "page": "PDF page 4, 2",
+   "quote": "Die Höhendifferenz zwischen Schiebetrittvorderkante und Perronkante beträgt beim jeweiligen Richtlinien-Referenzfahrzeug für die Meterspur von + 17mm bis zu - 24 mm ... Bei der Normalspur geht diese Höhendifferenz von - 24 mm bis - 49 mm",
+   "parameter_or_term": "height difference platform-vehicle (now 49): finding, range, calculated for the guideline's reference vehicle",
+   "value": "-24 to 17 mm (metre gauge); -49 to -24 mm (standard gauge)",
+   "groups": "MOB by context, d465, d470, A-REACH",
+   "translation": "The height difference between the front edge of the sliding step and the platform edge is, for the guideline's reference vehicle, from + 17 mm to - 24 mm on metre gauge ... On standard gauge this height difference goes from - 24 mm to - 49 mm"
+  },
+  {
+   "ref_id": "REF-01134",
+   "page": "PDF page 4, 3",
+   "quote": "Im Trambereich können Perronlängsneigungen bis ca. 70‰ (± max. Gefälle für Adhäsionsbetrieb) auftreten.",
+   "parameter_or_term": "66: finding, 7 %, <=, value_as_written 'ca. 70‰' (what is built, not a recommendation)",
+   "value": "7 %",
+   "groups": "MOB by context, d465, A-REACH",
+   "translation": "On trams, longitudinal platform slopes of up to about 70‰ (± the greatest slope for adhesion operation) can occur."
+  },
+  {
+   "ref_id": "REF-01133",
+   "page": "p. 32, 16",
+   "quote": "Das Gesamtgewicht von max. 300 kg für Elektrorollstühle kann durch die Kraft von Hilfspersonen auf den zur Diskussion stehenden Perronlängsneigungen nicht bewegt oder gesichert werden.",
+   "parameter_or_term": "66: finding, qualitative, device_class power_chair; setting: platforms sloping more than 6 and up to 18 %",
+   "value": "nicht bewegt oder gesichert",
+   "groups": "MOB named_in_text ('Elektrorollstühle'), d465",
+   "translation": "The total weight of max. 300 kg for electric wheelchairs cannot be moved or secured by the strength of helpers on the longitudinal platform slopes under discussion."
+  },
+  {
+   "ref_id": "REF-01133",
+   "page": "p. 20, 10.1",
+   "quote": "Die Variante C hat eine geringe Sicherheit, die allenfalls durch am Rollstuhl rückseitig angehängtes Gepäck beansprucht oder gar überschritten werden kann.",
+   "parameter_or_term": "66: finding, qualitative, derived_calculation, manual_attendant; setting: reference manual wheelchair standing on 18 %, facing uphill (variant C of figure 3)",
+   "value": "geringe Sicherheit",
+   "groups": "MOB named_in_text ('Rollstuhl'), d465, d415",
+   "translation": "Variant C has a small margin of safety, which may be used up or even exceeded by luggage hung on the back of the wheelchair."
+  },
+  {
+   "ref_id": "REF-01133",
+   "page": "pp. 20-21, 10.4",
+   "quote": "Neigungen quer zur Fahrtrichtung erfordern konstant Kompensation / Korrekturen via Antriebsräder, Handgriffe oder Rahmenteile",
+   "parameter_or_term": "34 cross slope: finding, qualitative (Table 13, p. 28, gives the forces when crossing: at 6,1 % +8 N and -34 N at the two hands, at 18 % +47 N and -73 N)",
+   "value": "konstant Kompensation / Korrekturen",
+   "groups": "MOB by context ('Lenkung Rollstühle'), d465, A-EFFORT",
+   "translation": "Slopes across the direction of travel constantly require compensation / corrections by way of the drive wheels, push handles or frame parts"
+  },
+  {
+   "ref_id": "REF-01133",
+   "page": "p. 30, 14",
+   "quote": "Zur Überbrückung von Absätzen infolge Niveaudifferenzen und horizontalen Spalten sind Überbrückungselemente mit beidseitigen Randaufbordungen einzusetzen.",
+   "parameter_or_term": "36 edge protection height: claim, qualitative; setting: loose bridge between platform and vehicle, no height given",
+   "value": "mit beidseitigen Randaufbordungen",
+   "groups": "MOB by context ('Rollstuhlzugang bei Bahnperrons'), d465",
+   "translation": "To bridge steps caused by height differences and horizontal gaps, bridging elements with raised edges on both sides are to be used."
+  },
+  {
+   "ref_id": "REF-01133",
+   "page": "p. 3, 1 (Pflichtenheft 2.2)",
+   "quote": "Für Rollstuhlfahrende ist bei Perrons in Längsneigung, bei denen die maximale Neigung der Falllininie > 60‰ bis 120‰ beträgt, beim Ein- und Ausstieg Hilfestellung durch eine Person des Unternehmens zu gewährleisten",
+   "parameter_or_term": "66: finding, range 6 to 12 %, between (as 899 and 900); the next sentence asks for two people above 120 and up to 180 per mille",
+   "value": "6 to 12 %",
+   "groups": "MOB named_in_text ('Rollstuhlfahrende'), d465, d470, A-REACH",
+   "translation": "For wheelchair users on platforms sloping along their length where the greatest slope of the fall line is > 60‰ to 120‰, help by one person of the company is to be ensured when getting on and off"
+  }
+ ],
+ "doubts": [
+  "935 (3 %, <=, claim) turns 'Bereits Steigungsveränderungen von über 3 % machen eine Route nur eingeschränkt oder gar nicht mehr nutzbar (DIN 18040-3)' into a ceiling, while 910, a sentence of the same shape, is a finding with > and the harm mark. Defensible, since the authors cite a norm; but then it and 936 (6 %) are the norm's figures inside a tier 3 paper and should not count as agreement with REF-01126, which takes its 3 % from DIN too. No root for DIN 18040-3 is registered.",
+  "936: the German gives only '(6 %)' as a class limit; <= is read in from the norm, which was not read.",
+  "902, 956 and 967 all speak of danger ('Kippgefahr', 'gefährlichen Situationen', 'Gefahr von Gleitbeginn'), and only 956 has the harm mark. Whether a calculated danger is a reported failure is for whoever curates the flag.",
+  "The settings call Inclusion Handicap 'the umbrella association of Swiss disabled people's organisations'. I believe that is so, but the pages here say only 'Interessensvertretung der Behinderten'; it should be fetched when the statement is admitted.",
+  "956: the centre asks in blue whether the 2 m are without the safety allowance ('Ist die Breite von 2m ohne den Sicherheitszuschlag, heisst Aussenkante Sicherheitslinie.'), so which width the 2 m are is open; the setting could say so.",
+  "The title page of REF-01133 and REF-01134 carries the letterhead of Ruedi Berchtold, architect, who has no stated role; the report names only Scheidegger as main author. author_count_is_complete is 0, which leaves it open.",
+  "English translations and settings keep the decimal comma ('0,46', '0,5', '19,6 %'); an English reader may stumble. The reviewer kept it on purpose.",
+  "972: Table 2 does not say whether the classes count the mean or the greatest slope of a section; 'mean' in the setting follows from the method (PDF pages 5 and 6).",
+  "Search 424 screened 16 results and staged two; among the rest is a recommendation of Berlin's advisory board on school building that looks relevant to Germany. The search says nothing about it.",
+  "Rows read and found right, to be plain: 898-901, 903-906, 909, 944-948, 967-969, 915, 917-919, 929, 949, 952, 954, 955, 957-959, 963-966, 971, 960-962 and 972; the locator is the only fault of 910 and 920-925. Translations of all live rows are accurate."
+ ]
+}

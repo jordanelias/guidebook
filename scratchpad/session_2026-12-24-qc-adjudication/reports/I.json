@@ -1,0 +1,430 @@
+{
+ "unregistered": [
+  {
+   "session": "session_2026-12-23-research-routine-plan",
+   "what": "scripts/fix_stop_hook_loop.sh was refused by the auto mode check (reason [User Deny Rules]) at 2026-12-23T22:08:43Z",
+   "evidence": "transcripts/harness_e6189494/main.jsonl; the folder holds no issues.jsonl",
+   "register_as": "an occurrence of GAP-642"
+  },
+  {
+   "session": "session_2026-12-23-research-run-2-topics-de",
+   "what": "blocking check test_db_integrity [S01] failed at 00:43:05Z (54/55, preflight FAIL): a candidate and its admission named different searches. Repaired by the migration of 00:43:20 (exec 365 linked to the admission).",
+   "evidence": "transcripts/harness_b8a48410/main.jsonl 00:43:05",
+   "register_as": "a failing check, own row; related to GAP-735 (same check, other cause) but there the pointer outlived a disposition"
+  },
+  {
+   "session": "session_2026-12-24-research-run-3-parameter",
+   "what": "Startpage answered a search with HTTP 200 and the page 'Access Denied' (564ef0dac2146524.html). The session record and the search row say so; issues.jsonl names Bing only.",
+   "evidence": "retrieval-log/session_2026-12-24-research-run-3-parameter/manifest.jsonl line 26; sessions/session_2026-12-24-research-run-3-parameter.md, 'What stopped it' 3",
+   "register_as": "an occurrence of GAP-728 (a refusal delivered as status 200 is not marked as failed)"
+  },
+  {
+   "session": "session_2026-12-24-research-run-3-parameter",
+   "what": "two assess_cell refusals at 01:56:00Z (--stamp not in the stored form) and 01:56:06Z (parameter 66, MOB, OD-92). Not captured because the calls passed '--session x' and '--session session_2026-12-24-x'; dbcore.record_refusal keeps only the running session's own.",
+   "evidence": "transcripts/harness_0118a09d/main.jsonl 01:55:58 to 01:56:06",
+   "register_as": "low value; the second is another occurrence of the engine refusal (GAP-505). The capture rule is by design."
+  },
+  {
+   "session": "session_2026-12-23-research-run-1-deu",
+   "what": "test_scan_contract failed at 06:39:09Z beside test_assess_cell_pilot; only the second became an issue line (GAP-661). #284 repaired it (n_moved now leaves out retired figures).",
+   "evidence": "transcripts/harness_01cc04cc/main.jsonl 06:39:09; git show 1ea60de -m --first-parent -- scripts/tests/test_scan_contract.py",
+   "register_as": "a row closed as fixed by #284, for the count"
+  },
+  {
+   "session": "session_2026-12-23-research-run-1-deu",
+   "what": "three failed retrievals in the manifest with no issue line: HTTP 404 for the DSB refeRATgeber 6, and curl exit 3 twice for eutils esearch (unencoded address). The run predates the automatic capture.",
+   "evidence": "retrieval-log/session_2026-12-23-research-run-1-deu/manifest.jsonl, rows with status 404 or exit 3",
+   "register_as": "occurrences of GAP-645 and GAP-698"
+  },
+  {
+   "session": "session_2026-12-24-research-run-3-parameter",
+   "what": "'The office commissioned it; Muser wrote the annexed measurements. The columns held cannot say either': no column for a commissioning body or for the author of an annex. Told in the session record only.",
+   "evidence": "sessions/session_2026-12-24-research-run-3-parameter.md, 'What was admitted'; no SW gap has it",
+   "register_as": "a new problem"
+  },
+  {
+   "session": "runs 1, 2, 3 and the regrade",
+   "what": "advisory check code_value_identity_audit is red in every run (extraction 269, a proposal nobody judged) and is named in no gap; skill_vocabulary_audit likewise. The other standing advisory reds are covered in general by GAP-095.",
+   "evidence": "transcripts 01cc04cc 06:39:09, b8a48410 00:44:59, 7c58fff3 03:08:54, 5670b7ff 05:14:35; select from gaps where description like '%code_value_identity%' returns nothing",
+   "register_as": "an addition to GAP-095, or its own row"
+  }
+ ],
+ "duplicates": [
+  {
+   "duplicate": "GAP-709",
+   "original": "GAP-708",
+   "why": "Same call: dispose-adversarial-finding has no --disposition-ref (the flag is --ref). Split only because the reason text stands inside the argument and so in the message."
+  },
+  {
+   "duplicate": "GAP-710",
+   "original": "GAP-708",
+   "why": "As GAP-709."
+  },
+  {
+   "duplicate": "GAP-699",
+   "original": "GAP-684",
+   "why": "Same three refusals of 23:55 to 23:56 (clauses 190 and 191 of REF-01126). GAP-684 is earlier in number and holds the refusals; GAP-699 holds the cause (normalise_quote drops the text between '<' and '>'), which should be carried into GAP-684's description. Reproduced: normalise_quote('Steigung < 6 % und Breite > 90 cm ist gut') gives 'steigung90cmistgut'."
+  },
+  {
+   "duplicate": "GAP-702",
+   "original": "GAP-642",
+   "why": "Same script, same denial. GAP-642 is earlier. GAP-702 was not even tried, because of it."
+  },
+  {
+   "duplicate": "GAP-730",
+   "original": "GAP-640",
+   "why": "A parameter's direction or its rationale cannot be corrected or cleared. GAP-640 is earlier and already holds 4 hand fixes; GAP-730 brings 13."
+  },
+  {
+   "duplicate": "GAP-689",
+   "original": "GAP-640",
+   "why": "The same want met through correct-cell (base_parameters is not one of its tables)."
+  },
+  {
+   "duplicate": "GAP-737",
+   "original": "GAP-736",
+   "why": "One event: emit_batch_sql orders UPDATEs by primary key, and migrate_db then breaks ux_term_aliases_occurrence. GAP-736 is earlier; its text should name emit_batch_sql.py as the cause, as GAP-737 does."
+  },
+  {
+   "duplicate": "GAP-733",
+   "original": "GAP-668",
+   "why": "No verb replaces the relevance note of a source-to-slug link. GAP-668 is earlier and holds 6 hand fixes."
+  },
+  {
+   "duplicate": "GAP-682",
+   "original": "GAP-496",
+   "why": "A bibliographic cell of a source without a DOI cannot be corrected though the saved file prints it. GAP-496 is earlier and holds hand fixes; correct-cell has since covered only edition and isbn."
+  },
+  {
+   "duplicate": "GAP-732",
+   "original": "GAP-496",
+   "why": "The same for pub_title (REF-01133 has no DOI)."
+  },
+  {
+   "duplicate": "GAP-683",
+   "original": "GAP-594",
+   "why": "add-alias on a held form of legacy type TRANSLATION. GAP-594 is the original, closed by #284: the refusal now names the call that solves it (correct-cell), and run 2 used it on form 145."
+  },
+  {
+   "duplicate": "GAP-686",
+   "original": "GAP-473",
+   "why": "add-gap's one-gap-per-subject refusal. GAP-473 is the original, closed by #284 (--distinct-from), as the 2026-12-23 load already did for 10 sister rows."
+  },
+  {
+   "duplicate": "GAP-687",
+   "original": "GAP-473",
+   "why": "As GAP-686. Note for the original: the refusal names one open gap at a time (--distinct-from GAP-321 is then refused for GAP-714), so several calls are needed."
+  },
+  {
+   "duplicate": "GAP-622",
+   "original": "GAP-493",
+   "why": "amend-source 'is not an amendable judgement field'; split only because the list of fields in the message had grown. GAP-493 is earlier. See lumped_rows: its two grey_flag occurrences belong to GAP-703."
+  },
+  {
+   "duplicate": "GAP-616",
+   "original": "GAP-751",
+   "why": "dispose-adversarial-finding refuses a WITHHELD-FOR-OWNER finding. GAP-616 (2026-12-16) is earlier but was closed as no fault; GAP-751 is open and says what is wrong. If the earlier row must be the original, reopen GAP-616 instead."
+  },
+  {
+   "duplicate": "GAP-748",
+   "original": "GAP-505",
+   "why": "assess_cell refuses a cell on an open owner question (OD-92, OD-99, OD-100). GAP-505 is earlier; the register split it by lens code only."
+  },
+  {
+   "duplicate": "GAP-749",
+   "original": "GAP-505",
+   "why": "As GAP-748."
+  },
+  {
+   "duplicate": "GAP-750",
+   "original": "GAP-505",
+   "why": "As GAP-748."
+  },
+  {
+   "duplicate": "GAP-694",
+   "original": "GAP-655",
+   "why": "Connection failed with no HTTP response at all (curl 56 and 35, through the session's proxy). The exit number is the only difference; GAP-694 and one occurrence of GAP-695 are the same document (BASt V 242) by two addresses. GAP-655 is earliest."
+  },
+  {
+   "duplicate": "GAP-695",
+   "original": "GAP-655",
+   "why": "As GAP-694: pedocs.de, hses.bsz-bw.de and two Wayback snapshots, the same failure as GAP-655's snapshot."
+  },
+  {
+   "duplicate": "GAP-697",
+   "original": "GAP-644",
+   "why": "HTTP 403: the site refuses an automated client. GAP-644 (baua.de) is earlier."
+  },
+  {
+   "duplicate": "GAP-696",
+   "original": "GAP-645",
+   "why": "HTTP 404: the address is dead. GAP-645 is earlier."
+  },
+  {
+   "duplicate": "GAP-717",
+   "original": "GAP-498",
+   "why": "--artefact given in the form the script does not take (with the session folder in front). GAP-498 is earlier, with 7 occurrences, 4 of them this form. full_text.py and page_image.py; medium confidence, since the two scripts differ."
+  }
+ ],
+ "judged_separate": [
+  "GAP-690 and GAP-721: 690 is a real want (root_ref_id cannot be emptied, 16 hand fixes); 721 is a wrong flag (--replacement for --value)",
+  "GAP-703: closed as fixed, its own problem (grey_flag); not a duplicate of GAP-493",
+  "GAP-643 (curl to the Wayback CDX is refused by the egress policy), GAP-701 (the web-fetch tool refuses archive.org), GAP-723 (429, Brave), GAP-724 (503, server down), GAP-728 (status 200 with a decoy page): five different causes",
+  "GAP-698: an address with unencoded [ ] given to fetch; its message 'no HTTP response reached' hides that. The same query with %5Bla%5D was sent seven seconds later",
+  "GAP-731 and GAP-482: 482 is the general refusal of amend-extraction; 731 is the one want in it with hand fixes (measurement_paradigm, 13)",
+  "GAP-704 and GAP-648: 648 (whole-log search for every quote) is fixed; 704 is the remaining case of a quote that stands only in a picture",
+  "GAP-734 and GAP-659, GAP-735, GAP-705, GAP-706, GAP-725, GAP-726, GAP-727: distinct"
+ ],
+ "lumped_rows": [
+  {
+   "gap": "GAP-685",
+   "what": "four occurrences of run 2 are a correct refusal (the rendering of extractions 710 and 711 left out the year 2015); occurrence 944 (run 3, '100149') is the number-joining fault, which stands again as GAP-725, so that one event is counted twice",
+   "fix": "move occurrence 944 to GAP-725 and close GAP-685 as no fault"
+  },
+  {
+   "gap": "GAP-654",
+   "what": "occurrence 730 (a PubMed connector search leaves no ledger line) and occurrence 737 (the check compared an escaped address on one side only) are two problems in one row"
+  },
+  {
+   "gap": "GAP-622",
+   "what": "occurrences 845 and 963 are grey_flag, the problem GAP-703 names and #289 fixed; the first occurrence is pub_year_note, still not amendable"
+  },
+  {
+   "gap": "GAP-482",
+   "what": "several different fields (notes, source_section, harm_finding, echo_of) and probes with invented names (zzz, bogus) under one key"
+  },
+  {
+   "gap": "GAP-013",
+   "what": "four proposals in one row; GAP-633 and GAP-653 point at its item 3 only"
+  }
+ ],
+ "false_occurrences": [
+  {
+   "gap": "GAP-478",
+   "occurrence_id": 913,
+   "what": "run 2 reports the dry-run refusal ('20 plans') 32 minutes after the row was closed as fixed, but never met it: every plan() call passed --deferred-reason, copied from run 1, and the transcript holds no such refusal. #284 was already in its branch. The fix holds: log-search --dry-run without the flag succeeds."
+  }
+ ],
+ "wrong_status": [
+  {
+   "gap": "GAP-707",
+   "should_be": "CLOSED-INVALID",
+   "evidence": "The claim is false: db.py update-conflict has --evidence and --status RETIRED. 'update-conflict --conflict-id CONF-0003 --evidence \"probe text\" --dry-run' answers {\"updated\": \"CONF-0003\"}. Hand fix 296 was not needed."
+  },
+  {
+   "gap": "GAP-616",
+   "should_be": "CLOSED-DUPLICATE of GAP-751 (or reopened)",
+   "evidence": "A real fault closed as no fault: dispose-adversarial-finding --finding-id 468 --disposition OWNER-RULED answers \"verdict is 'WITHHELD-FOR-OWNER', not SUSTAINED ... nothing to dispose here\", so findings 468 and 507, which the owner has answered, cannot be closed"
+  },
+  {
+   "gap": "GAP-663",
+   "should_be": "OPEN, description corrected",
+   "evidence": "'writes nothing at an unchanged grade' was already false when the row was loaded: commit 18e7bc4 (2026-12-16) appends the reason as a NOTE. Still true: study_population and the wording of the note cannot be corrected."
+  },
+  {
+   "gap": "GAP-622",
+   "should_be": "CLOSED-DUPLICATE of GAP-493",
+   "evidence": "grey_flag is now accepted (amend-source --field grey_flag answers with its own rule about grey_reason or evidence_type)"
+  },
+  {
+   "gap": "GAP-708",
+   "should_be": "CLOSED-INVALID",
+   "evidence": "The flag is --ref; 20 calls in one loop used a flag that does not exist. All 20 findings carry their disposition now."
+  },
+  {
+   "gap": "GAP-688",
+   "should_be": "CLOSED-INVALID",
+   "evidence": "A dry-run probe (value 'x'); the refusal is right"
+  },
+  {
+   "gap": "GAP-722",
+   "should_be": "CLOSED-INVALID",
+   "evidence": "A probe (column 'zzz'); the refusal is right"
+  },
+  {
+   "gap": "GAP-691",
+   "should_be": "CLOSED-INVALID",
+   "evidence": "Right refusal (a form another term holds); answered with --distinct-from"
+  },
+  {
+   "gap": "GAP-692",
+   "should_be": "CLOSED-INVALID",
+   "evidence": "The loader passed 'None' because an earlier call had failed"
+  },
+  {
+   "gap": "GAP-693",
+   "should_be": "CLOSED-INVALID",
+   "evidence": "33 calls of one loop; the refusal names --supersedes, which the run then used"
+  },
+  {
+   "gap": "GAP-717",
+   "should_be": "CLOSED-INVALID or duplicate of GAP-498",
+   "evidence": "The session folder was given twice in the path"
+  },
+  {
+   "gap": "GAP-718",
+   "should_be": "CLOSED-INVALID",
+   "evidence": "The row existed already (extraction 644)"
+  },
+  {
+   "gap": "GAP-719",
+   "should_be": "CLOSED-INVALID",
+   "evidence": "The row was already retired"
+  },
+  {
+   "gap": "GAP-720",
+   "should_be": "CLOSED-INVALID",
+   "evidence": "--filed-in takes a topic slug; a table name was given"
+  },
+  {
+   "gap": "GAP-721",
+   "should_be": "CLOSED-INVALID",
+   "evidence": "amend-extraction takes --value; --replacement (amend-source's flag) was given. The two verbs naming the same thing differently invites it."
+  },
+  {
+   "gap": "GAP-685",
+   "should_be": "CLOSED-INVALID after occurrence 944 moves to GAP-725",
+   "evidence": "The rendering did leave out '2015'"
+  },
+  {
+   "gap": "GAP-683",
+   "should_be": "CLOSED-DUPLICATE of GAP-594",
+   "evidence": "form 145 is SYNONYM and attested now; the message names the call that does it"
+  },
+  {
+   "gap": "GAP-686",
+   "should_be": "CLOSED-DUPLICATE of GAP-473",
+   "evidence": "--distinct-from is accepted"
+  },
+  {
+   "gap": "GAP-687",
+   "should_be": "CLOSED-DUPLICATE of GAP-473",
+   "evidence": "as GAP-686"
+  },
+  {
+   "gap": "GAP-645",
+   "should_be": "CLOSED-INVALID (with GAP-696)",
+   "evidence": "A dead address is not a fault of the tools; the document belongs in a research gap or candidate"
+  },
+  {
+   "gap": "GAP-726",
+   "should_be": "CLOSED-INVALID",
+   "evidence": "The check was right: searches were entered after the admissions. .claude/commands/research-run.md line 49 now orders it. Medium confidence."
+  },
+  {
+   "gap": "GAP-727",
+   "should_be": "CLOSED-INVALID",
+   "evidence": "The check was right: plan and search shared a command. The same line 49 now forbids it. Medium confidence."
+  }
+ ],
+ "resolution_ref_faults": [
+  {
+   "gaps": "GAP-448,473,478,523,594,627,628,631,632,648,654,658,659,660,661",
+   "what": "all 15 give the merge commit of #284 (1ea60de, 38 files) as the resolution; none says which verb or option solved it",
+   "fix": "close such rows with a sentence naming the change, as GAP-539 does"
+  },
+  {
+   "gaps": "GAP-703,729,738,739,744",
+   "what": "the same with the merge commit of #289 (ec9fb46, 21 files)"
+  },
+  {
+   "gaps": "103 rows closed CLOSED-INVALID on 2026-12-23",
+   "what": "one sentence for all ('the call was corrected or dropped ... counted here if it recurs'), which does not say which call was right. Recurrences since: GAP-526 53, GAP-565 14, GAP-581 13, GAP-629 4, GAP-544 4, GAP-577 3, GAP-595 3, GAP-505, GAP-506 and GAP-564 1 each. GAP-526 is one loop fired twice; GAP-581 has 17 in four sessions, so the instruction for --stated named is worth a look (PLAN section 3: a refusal that keeps recurring shows an instruction that invites the mistake)."
+  },
+  {
+   "gaps": "GAP-653",
+   "what": "a duplicate of GAP-633, itself a duplicate of GAP-013: point it at the original"
+  }
+ ],
+ "handfix_faults": [
+  {
+   "handfix_id": [
+    72,
+    73,
+    74
+   ],
+   "what": "Under GAP-659 (retyping an alias), but they take an attestation back from form 49 (attestation, observation_id, notes). GAP-659 is closed as fixed, and correct-cell reaches alias_type only, so the want looks solved and is not.",
+   "fix": "file them under GAP-734 (no verb retires or moves an attestation)"
+  },
+  {
+   "handfix_id": 296,
+   "what": "Under GAP-707, which is not a fault: update-conflict --evidence writes this cell. PLAN section 4 case 1 (the call was wrong) applied.",
+   "fix": "close GAP-707 as invalid and say so; the value is right"
+  },
+  {
+   "handfix_id": [
+    333,
+    334
+   ],
+   "what": "The alias moved to TERM-199 and its type went from BROADER to SYNONYM, but the row's own notes still end \"alias_type 'SYNONYM' -> 'BROADER'\" and say nothing of the move, so form 2541 contradicts itself.",
+   "fix": "append a dated line to the notes of form 2541"
+  },
+  {
+   "handfix_id": 329,
+   "what": "The statement as logged cannot run: WHERE ref_id=REF-01133 has no quotes. The value itself is right.",
+   "fix": "quote the key; log the statement as run"
+  },
+  {
+   "handfix_id": "212 to 335 (124 rows)",
+   "what": "Every statement of runs 2 and 3 but four (212 to 215) holds '?' in place of the value, and row_key is a bare value ('REF-01128', 'REF-01134|slug') where all earlier rows write column=value, so one cell has two spellings and a repeat fix of it is not found by row_key.",
+   "fix": "one form of row_key, refused otherwise by load-issues"
+  },
+  {
+   "handfix_id": [
+    214,
+    215
+   ],
+   "what": "Wrong fixes, reversed by 294 and 295 after the critic: see limits_broken.",
+   "fix": "none owed; the chain is logged and the cells are right now"
+  },
+  {
+   "handfix_id": "31 to 71, 332",
+   "what": "The reason gives the ground only, not what was done: 31 to 71 say what the German word means and never that the type went from SYNONYM to BROADER, NARROWER or DEPRECATED (the cells before and after show it); 332 is 'Follows the pointer'.",
+   "fix": "state the solution, for example 'retyped BROADER, because ...'"
+  },
+  {
+   "handfix_id": "216 to 293, 297 to 300, 303 to 316, 317 to 328",
+   "what": "The reason says why the old value was wrong; that the cell was emptied or reworded must be read from value_after. Milder case of the same.",
+   "fix": "as above"
+  }
+ ],
+ "unlogged_hand_changes": [
+  {
+   "what": "Run 3 edited the emitted SQL of its last migration by hand twice (swapped two UPDATEs of term_aliases, forms 2541 and 2584), told in issues.jsonl under GAP-737 but not in spot-repairs.jsonl. No value differs from what the scratch copy held.",
+   "evidence": "transcripts/harness_0118a09d/main.jsonl 01:46:16 and 01:49:43"
+  },
+  {
+   "what": "No changed cell of the database without a log line was found.",
+   "evidence": "see clean"
+  }
+ ],
+ "limits_broken": [
+  {
+   "handfix_id": 65,
+   "what": "alias_type of form 2494 set to DEPRECATED by hand. add-alias and correct-cell both refuse that type ('one no writer gives a form'; it was rename-term's record of a former label). The form was never a label of TERM-155; it was a wrong attestation. This gets past a rule that is correctly enforced.",
+   "fix": "take the attestation away instead, once a verb does it (GAP-734); until then say in the row's notes that it is a withdrawn form"
+  },
+  {
+   "handfix_id": [
+    214,
+    215
+   ],
+   "what": "run 2 cleared grey_flag and grey_reason of REF-01128 so that research_batch_dod R5 passed, together with an evidence type moved from grey to clinical. The run's own record: 'an article moved from grey to research to satisfy a gate'. This was getting past a rule by changing the source's standing.",
+   "fix": "already reversed in the same run (294, 295)"
+  },
+  {
+   "handfix_id": null,
+   "what": "run 3 removed a committed migration (data_20261224014616, commit 7665ce4) and committed another in its place (data_20261224014943, commit b0fa7da). It could not apply, was not pushed, and the session record says so. The letter of 'never by hand: a committed migration' is broken; the harm is nil.",
+   "fix": "none; run migrate_db.py before committing a migration"
+  }
+ ],
+ "clean": [
+  "Completeness of the files: every refusal line (3 repair 1, 106 run 1, 170 run 2, 5 regrade, 5 repair 2, 25 run 3 = 314) is an occurrence, matched by refusal_id. Of 78 issue lines, 74 are occurrences by issue_key and time; 3 were folded into the refusal they repeat with their held_back kept there (run 1 setting-not-amendable and doi-less-source-uncorrectable; run 2 journal-name-no-verb), and run 2 root-ref-not-clearable likewise into GAP-690. No occurrence of these sessions lacks a file line. load-issues --dry-run on a scratch copy adds 0 for every folder and reports no problems.",
+  "Hand fixes: spot-repairs.jsonl 108, 91 and 33 lines equal 108, 91 and 33 rows, matched on table, key, column, before, after and statement; no row without a line. All 335 rows of the register were compared with the database: 325 distinct cells, 0 whose last value_after differs from the cell now; the 10 cells changed twice chain exactly (before of the second = after of the first).",
+  "UPDATE statements of the 19 data migrations of 2026-12-23 and 24 were parsed and compared with gap_handfixes: every hand-fixed cell of runs 1 to 3 is in an UPDATE, but 212 and 213, whose source row was inserted in the same migration. The other UPDATEs have the column sets that verbs write; the 25 changes of alias type, search language, absence class and evidence type outside the log all carry the dated CORRECTED line a verb leaves. Raw SQL writes in commands.jsonl and the work folders all lead to logged lines.",
+  "Limits: tiers, verdicts and dispositions were not touched by hand. The bibliographic values were found in the saved text: REF-01128 'Aus Straßenverkehrstechnik 08/2011' (line 2), REF-01121 ISBN and '2. Auflage 05/2024' (lines 51 and 52), REF-01119 '3. Auflage 2018' (line 112), REF-01133 title page (the text layer prints '£' for '≤'). measurement_paradigm 'stated_unmeasured' is a value of the column.",
+  "Still open and rightly so, tried on a scratch copy: GAP-690, 731, 733/668, 640/730, 689, 751, 493 (verification_method), 541 (--article-number), 684/699, 725 (translation_number_gaps joins '100 149'); read in the code: GAP-735 (resolve-candidate keeps resolved_ref_id by COALESCE), GAP-736 (order of UPDATEs), GAP-621.",
+  "Closed and rightly so, tried: GAP-703 (grey_flag), 744 (skim to full-read refused without a full reading), 478 (dry run needs no cause), 473 (--distinct-from), 631 (base_units holds min and kelvin). Tests run from the current tree: test_run_pipeline_refusals 633, test_assess_cell_pilot, test_issue_register 24, test_db_amend_writers 410, test_saturation 66, test_scan_contract 238, all passing, which cover GAP-661, 738, 739.",
+  "Not tried one by one: GAP-523, 627, 628, 632, 648, 654, 704, 706, 745, 746. The content of the hand fixes (whether each German word is broader, each clause label right) was not judged here."
+ ]
+}
