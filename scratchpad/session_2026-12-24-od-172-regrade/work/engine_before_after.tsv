@@ -1,176 +1,176 @@
-parameter	lens	code	before (state marker min max unit)	after	changed
-3	icf_code	d450	provisional ◐ None 6.0 %	pending None None None None	answer
-3	icf_code	d465	provisional ◐ None 6.0 %	pending None None None None	answer
-3	identity_code	MOB	provisional ◐ None 6.0 %	refused: REFUSING: parameter 3 (MOB): the cell is refused, naming every open question that blocks it. OD-99 (referred to the owner, Question 1) and OD-100: REF-00994 states the shown value and is not VERIFIED; whether such a valu	answer
-3	needs_code	A-REACH	provisional ◐ None 6.0 %	pending None None None None	answer
-4	icf_code	d450	provisional ◐ 1300.0 1300.0 mm	stated ○ 1500.0 None mm	answer
-4	icf_code	d465	provisional ◐ None None mm	stated ○ 1800.0 None mm	answer
-4	identity_code	MOB	provisional ◐ None None mm	stated ○ 1800.0 None mm	answer
-4	needs_code	A-REACH	provisional ◐ None None mm	stated ○ 1800.0 None mm	answer
-5	icf_code	d450	pending None None None mm	pending None None None mm	text only
-5	icf_code	d465	pending None None None mm	pending None None None mm	text only
-5	identity_code	MOB	pending None None None mm	pending None None None mm	text only
-5	needs_code	A-REACH	pending None None None mm	pending None None None mm	text only
-5	needs_code	A-SIZE	pending None None None mm	pending None None None None	text only
-6	icf_code	d445	provisional ◐ None 30.0 N	stated ○ None 5.0 N	answer
-6	icf_code	d465	provisional ◐ None 30.0 N	stated ○ None 25.0 N	answer
-6	identity_code	MOB	provisional ◐ None 30.0 N	stated ○ None 20.0 N	answer
-6	needs_code	A-PRECISION	provisional ◐ None 30.0 N	stated ○ None 5.0 N	answer
-6	needs_code	A-REACH	provisional ◐ None 30.0 N	pending None None None None	answer
-6	needs_code	A-TIME	pending None None None None	pending None None None None	none
-8	icf_code	b210	pending None None None %	pending None None None %	none
-8	icf_code	d450	provisional ◐ None None None	pending None None None None	answer
-8	identity_code	BLIND	pending None None None %	pending None None None %	none
-8	needs_code	A-NOSIGHT	provisional ◐ None None None	stated ○ None None None	answer
-8	needs_code	A-STABLE	provisional ◐ None None None	pending None None None None	answer
-9	icf_code	d465	pending None None None mm	pending None None None mm	text only
-9	identity_code	MOB	pending None None None mm	pending None None None mm	text only
-9	needs_code	A-REACH	pending None None None mm	pending None None None mm	text only
-11	icf_code	b210	pending None None None mm	pending None None None mm	text only
-11	identity_code	BLIND	pending None None None mm	pending None None None mm	text only
-11	needs_code	A-NOSIGHT	pending None None None mm	pending None None None mm	text only
-11	needs_code	A-SIZE	pending None None None mm	pending None None None None	text only
-14	icf_code	b230	pending None None None dB	pending None None None dB	none
-14	identity_code	DEAF	stated ● None None None	stated ● None None None	none
-14	needs_code	A-NOSOUND	pending None None None dB	pending None None None dB	none
-14	needs_code	A-STIMULUS	stated ● None None None	stated ● None None None	none
-24	icf_code	b210	pending None None None None	pending None None None None	none
-24	icf_code	d450	stated ○ None 4.0 mm	stated ○ None 4.0 mm	none
-24	icf_code	d465	stated ○ None 4.0 mm	stated ○ None 4.0 mm	none
-24	identity_code	BLIND	pending None None None None	pending None None None None	none
-24	identity_code	MOB	stated ○ None 4.0 mm	stated ○ None 4.0 mm	none
-24	needs_code	A-NOSIGHT	pending None None None None	pending None None None None	none
-24	needs_code	A-REACH	stated ○ None 4.0 mm	stated ○ None 4.0 mm	none
-24	needs_code	A-STABLE	stated ○ None 4.0 mm	stated ○ None 4.0 mm	none
-25	icf_code	d445	pending None None None mm	pending None None None mm	text only
-25	icf_code	d465	pending None None None mm	pending None None None mm	none
-25	icf_code	d630	pending None None None mm	pending None None None None	text only
-25	identity_code	MOB	pending None None None mm	pending None None None mm	text only
-25	needs_code	A-REACH	pending None None None mm	pending None None None mm	text only
-26	icf_code	d445	pending None None None mm	pending None None None mm	text only
-26	icf_code	d510	pending None None None None	pending None None None None	none
-26	identity_code	MOB	pending None None None mm	pending None None None mm	text only
-26	needs_code	A-REACH	pending None None None mm	pending None None None mm	text only
-26	needs_code	A-SELFCARE	pending None None None mm	pending None None None None	text only
-29	icf_code	d510	pending None None None mm	pending None None None None	text only
-29	identity_code	MOB	pending None None None mm	pending None None None mm	text only
-29	needs_code	A-REACH	pending None None None mm	pending None None None mm	text only
-29	needs_code	A-SELFCARE	pending None None None mm	pending None None None None	text only
-32	icf_code	d450	pending None None None mm	pending None None None None	text only
-32	identity_code	MOB	pending None None None mm	pending None None None mm	text only
-32	needs_code	A-STABLE	pending None None None mm	pending None None None mm	text only
-34	icf_code	d450	pending None None None %	pending None None None None	text only
-34	icf_code	d465	pending None None None %	pending None None None %	text only
-34	identity_code	MOB	pending None None None %	pending None None None %	text only
-34	needs_code	A-REACH	pending None None None %	pending None None None %	text only
-36	icf_code	d465	provisional ⚠ None None None	pending None None None mm	answer
-36	identity_code	MOB	provisional ⚠ None None None	pending None None None mm	answer
-36	needs_code	A-REACH	provisional ⚠ None None None	pending None None None None	answer
-44	icf_code	d445	pending None None None mm	stated ○ None None None	answer
-44	identity_code	MOB	pending None None None mm	pending None None None None	text only
-44	needs_code	A-REACH	pending None None None mm	stated ○ None None None	answer
-47	icf_code	d465	pending None None None mm	pending None None None mm	text only
-47	icf_code	d510	pending None None None mm	pending None None None None	text only
-47	identity_code	MOB	pending None None None mm	pending None None None mm	text only
-47	needs_code	A-REACH	pending None None None mm	pending None None None mm	text only
-47	needs_code	A-SELFCARE	pending None None None mm	pending None None None None	text only
-48	icf_code	d420	pending None None None mm	pending None None None mm	text only
-48	icf_code	d450	pending None None None mm	pending None None None mm	text only
-48	icf_code	d465	pending None None None mm	pending None None None mm	text only
-48	icf_code	d510	pending None None None None	pending None None None None	none
-48	icf_code	d530	pending None None None mm	pending None None None None	text only
-48	icf_code	d630	pending None None None None	pending None None None None	none
-48	identity_code	MOB	pending None None None mm	pending None None None mm	text only
-48	needs_code	A-REACH	pending None None None mm	pending None None None mm	text only
-48	needs_code	A-SELFCARE	pending None None None mm	pending None None None None	text only
-48	needs_code	A-SIZE	pending None None None mm	pending None None None None	text only
-49	icf_code	b210	provisional ◐ None None mm	pending None None None None	answer
-49	icf_code	d460	provisional ◐ None None mm	pending None None None None	answer
-49	icf_code	d465	provisional ⚠ None None mm	pending None None None None	answer
-49	icf_code	d470	provisional ⚠ None None mm	pending None None None None	answer
-49	identity_code	BLIND	provisional ◐ None None mm	pending None None None None	answer
-49	identity_code	MOB	provisional ⚠ None None mm	pending None None None None	answer
-49	needs_code	A-NOSIGHT	provisional ◐ None None mm	pending None None None None	answer
-49	needs_code	A-REACH	provisional ⚠ None None mm	pending None None None None	answer
-49	needs_code	A-TACTILE	provisional ◐ None None mm	pending None None None None	answer
-50	icf_code	d450	pending None None None mm	pending None None None None	text only
-50	identity_code	BLIND	pending None None None mm	pending None None None None	text only
-50	identity_code	MOB	pending None None None mm	pending None None None None	text only
-50	needs_code	A-STABLE	pending None None None mm	pending None None None None	text only
-51	icf_code	d445	pending None None None mm	pending None None None None	text only
-51	icf_code	d450	pending None None None mm	pending None None None None	text only
-51	identity_code	MOB	pending None None None mm	pending None None None None	text only
-51	needs_code	A-STABLE	pending None None None mm	pending None None None None	text only
-52	icf_code	b210	pending None None None mm	pending None None None None	text only
-52	icf_code	d450	pending None None None mm	pending None None None None	text only
-52	identity_code	BLIND	pending None None None mm	pending None None None None	text only
-52	needs_code	A-NOSIGHT	pending None None None mm	pending None None None None	text only
-52	needs_code	A-STABLE	pending None None None mm	pending None None None None	text only
-53	icf_code	b210	pending None None None mm	pending None None None None	text only
-53	icf_code	d450	pending None None None mm	pending None None None None	text only
-53	identity_code	BLIND	pending None None None mm	pending None None None None	text only
-53	needs_code	A-NOSIGHT	pending None None None mm	pending None None None None	text only
-53	needs_code	A-TACTILE	pending None None None mm	pending None None None None	text only
-54	icf_code	d410	pending None None None mm	pending None None None None	text only
-54	icf_code	d530	pending None None None mm	pending None None None None	text only
-54	identity_code	MOB	pending None None None mm	pending None None None None	text only
-54	needs_code	A-SELFCARE	pending None None None mm	pending None None None None	text only
-55	icf_code	d420	pending None None None mm	pending None None None None	text only
-55	icf_code	d530	pending None None None mm	pending None None None None	text only
-55	identity_code	MOB	pending None None None mm	pending None None None None	text only
-55	needs_code	A-SELFCARE	pending None None None mm	pending None None None None	text only
-56	icf_code	d420	pending None None None mm	pending None None None None	text only
-56	icf_code	d530	pending None None None mm	pending None None None None	text only
-56	identity_code	MOB	pending None None None mm	pending None None None None	text only
-56	needs_code	A-SELFCARE	pending None None None mm	pending None None None None	text only
-56	needs_code	A-STABLE	pending None None None mm	pending None None None None	text only
-57	icf_code	d420	pending None None None mm	pending None None None None	text only
-57	icf_code	d530	pending None None None mm	pending None None None None	text only
-57	identity_code	MOB	pending None None None mm	pending None None None None	text only
-57	needs_code	A-SELFCARE	pending None None None mm	pending None None None None	text only
-57	needs_code	A-STABLE	pending None None None mm	pending None None None None	text only
-58	icf_code	b210	pending None None None mm	pending None None None None	text only
-58	icf_code	d420	pending None None None mm	pending None None None None	text only
-58	icf_code	d510	pending None None None mm	pending None None None None	text only
-58	icf_code	d530	pending None None None mm	pending None None None None	text only
-58	identity_code	BLIND	pending None None None mm	pending None None None None	text only
-58	identity_code	MOB	pending None None None mm	pending None None None None	text only
-58	needs_code	A-SELFCARE	pending None None None mm	pending None None None None	text only
-58	needs_code	A-STABLE	pending None None None mm	pending None None None None	text only
-59	icf_code	d410	pending None None None mm	pending None None None None	text only
-59	icf_code	d530	pending None None None mm	pending None None None None	text only
-59	identity_code	MOB	pending None None None mm	pending None None None None	text only
-59	needs_code	A-SELFCARE	pending None None None mm	pending None None None None	text only
-59	needs_code	A-STABLE	pending None None None mm	pending None None None None	text only
-60	icf_code	d465	pending None None None mm	pending None None None None	text only
-60	icf_code	d510	pending None None None mm	pending None None None None	text only
-60	identity_code	MOB	pending None None None mm	pending None None None None	text only
-60	needs_code	A-REACH	pending None None None mm	pending None None None None	text only
-60	needs_code	A-SELFCARE	pending None None None mm	pending None None None None	text only
-61	icf_code	d510	pending None None None mm	pending None None None None	text only
-61	identity_code	MOB	pending None None None mm	pending None None None None	text only
-61	needs_code	A-SELFCARE	pending None None None mm	pending None None None None	text only
-62	icf_code	d510	pending None None None mm	pending None None None None	text only
-62	identity_code	MOB	pending None None None mm	pending None None None None	text only
-62	needs_code	A-SELFCARE	pending None None None mm	pending None None None None	text only
-62	needs_code	A-SIZE	pending None None None mm	pending None None None None	text only
-63	icf_code	d410	pending None None None mm	pending None None None None	text only
-63	identity_code	MOB	pending None None None mm	pending None None None None	text only
-63	needs_code	A-SIZE	pending None None None mm	pending None None None None	text only
-64	icf_code	b210	pending None None None mm	pending None None None None	text only
-64	identity_code	BLIND	pending None None None mm	pending None None None None	text only
-64	needs_code	A-NOSIGHT	pending None None None mm	pending None None None None	text only
-65	icf_code	d465	pending None None None mm	pending None None None None	text only
-65	identity_code	MOB	pending None None None mm	pending None None None None	text only
-65	needs_code	A-REACH	pending None None None mm	pending None None None None	text only
-66	icf_code	d415	provisional ⚠ None 12.0 %	pending None None None None	answer
-66	icf_code	d450	refused: REFUSING: parameter 66 (d450): the cell is refused, naming every open question that blocks it. OD-92 (referred to the owner): several sources state the shown value and their markers differ (REF-01126: ◐, REF-01135: ⚠); w	provisional ⚠ None 3.0 %	answer
-66	icf_code	d465	refused: REFUSING: parameter 66 (d465): the cell is refused, naming every open question that blocks it. OD-92 (referred to the owner): several sources state the shown value and their markers differ (REF-01126: ◐, REF-01135: ⚠); w	provisional ⚠ None 3.0 %	answer
-66	identity_code	MOB	refused: REFUSING: parameter 66 (MOB): the cell is refused, naming every open question that blocks it. OD-92 (referred to the owner): several sources state the shown value and their markers differ (REF-01126: ◐, REF-01135: ⚠); wh	provisional ⚠ None 3.0 %	answer
-66	needs_code	A-EFFORT	provisional ⚠ None 3.0 %	provisional ⚠ None 3.0 %	none
-66	needs_code	A-REACH	refused: REFUSING: parameter 66 (A-REACH): the cell is refused, naming every open question that blocks it. OD-92 (referred to the owner): several sources state the shown value and their markers differ (REF-01126: ◐, REF-01135: ⚠)	provisional ⚠ None 3.0 %	answer
-67	icf_code	d450	provisional ◐ None None None	pending None None None None	answer
-67	icf_code	d465	provisional ◐ None None None	stated ○ None None None	answer
-67	identity_code	MOB	provisional ◐ None None None	stated ○ None None None	answer
-67	needs_code	A-EFFORT	provisional ◐ None None None	stated ○ None None None	answer
-67	needs_code	A-REACH	provisional ◐ None None None	stated ○ None None None	answer
+parameter	lens	code	before (state marker min max unit)	after	regulatory stratum only, before>after	no direction recorded	answer changed
+3	icf_code	d450	provisional ◐ None 6.0 %	pending None None None None	0>0	no	yes
+3	icf_code	d465	provisional ◐ None 6.0 %	pending None None None None	0>0	no	yes
+3	identity_code	MOB	provisional ◐ None 6.0 %	refused: REFUSING: parameter 3 (MOB): the cell is refused, naming every open question that blocks it. OD-99 (referred to the owner, Question 1) and OD-100: REF-00994 states the shown value and is not VERIFIED; whether such a value carries the warning marker or its tier's circle, and whether a source that could not be retrieved may govern	0>-	no	yes
+3	needs_code	A-REACH	provisional ◐ None 6.0 %	pending None None None None	0>0	no	yes
+4	icf_code	d450	provisional ◐ 1300.0 1300.0 mm	stated ○ 1500.0 None mm	0>1	no	yes
+4	icf_code	d465	provisional ◐ None None mm	stated ○ 1800.0 None mm	0>1	no	yes
+4	identity_code	MOB	provisional ◐ None None mm	stated ○ 1800.0 None mm	0>1	no	yes
+4	needs_code	A-REACH	provisional ◐ None None mm	stated ○ 1800.0 None mm	0>1	no	yes
+5	icf_code	d450	pending None None None mm	pending None None None mm	0>1	yes	no
+5	icf_code	d465	pending None None None mm	pending None None None mm	0>1	yes	no
+5	identity_code	MOB	pending None None None mm	pending None None None mm	0>1	yes	no
+5	needs_code	A-REACH	pending None None None mm	pending None None None mm	0>1	yes	no
+5	needs_code	A-SIZE	pending None None None mm	pending None None None None	0>0	yes	no
+6	icf_code	d445	provisional ◐ None 30.0 N	stated ○ None 5.0 N	0>1	no	yes
+6	icf_code	d465	provisional ◐ None 30.0 N	stated ○ None 25.0 N	0>1	no	yes
+6	identity_code	MOB	provisional ◐ None 30.0 N	stated ○ None 20.0 N	0>1	no	yes
+6	needs_code	A-PRECISION	provisional ◐ None 30.0 N	stated ○ None 5.0 N	0>1	no	yes
+6	needs_code	A-REACH	provisional ◐ None 30.0 N	pending None None None None	0>0	no	yes
+6	needs_code	A-TIME	pending None None None None	pending None None None None	0>0	no	no
+8	icf_code	b210	pending None None None %	pending None None None %	0>0	yes	no
+8	icf_code	d450	provisional ◐ None None None	pending None None None None	0>0	no	yes
+8	identity_code	BLIND	pending None None None %	pending None None None %	0>0	yes	no
+8	needs_code	A-NOSIGHT	provisional ◐ None None None	stated ○ None None None	0>1	no	yes
+8	needs_code	A-STABLE	provisional ◐ None None None	pending None None None None	0>0	no	yes
+9	icf_code	d465	pending None None None mm	pending None None None mm	0>1	yes	no
+9	identity_code	MOB	pending None None None mm	pending None None None mm	0>1	yes	no
+9	needs_code	A-REACH	pending None None None mm	pending None None None mm	0>1	yes	no
+11	icf_code	b210	pending None None None mm	pending None None None mm	0>1	yes	no
+11	identity_code	BLIND	pending None None None mm	pending None None None mm	0>1	yes	no
+11	needs_code	A-NOSIGHT	pending None None None mm	pending None None None mm	0>1	yes	no
+11	needs_code	A-SIZE	pending None None None mm	pending None None None None	0>0	yes	no
+14	icf_code	b230	pending None None None dB	pending None None None dB	0>0	yes	no
+14	identity_code	DEAF	stated ● None None None	stated ● None None None	0>0	no	no
+14	needs_code	A-NOSOUND	pending None None None dB	pending None None None dB	0>0	yes	no
+14	needs_code	A-STIMULUS	stated ● None None None	stated ● None None None	0>0	no	no
+24	icf_code	b210	pending None None None None	pending None None None None	0>0	no	no
+24	icf_code	d450	stated ○ None 4.0 mm	stated ○ None 4.0 mm	1>1	no	no
+24	icf_code	d465	stated ○ None 4.0 mm	stated ○ None 4.0 mm	1>1	no	no
+24	identity_code	BLIND	pending None None None None	pending None None None None	0>0	no	no
+24	identity_code	MOB	stated ○ None 4.0 mm	stated ○ None 4.0 mm	1>1	no	no
+24	needs_code	A-NOSIGHT	pending None None None None	pending None None None None	0>0	no	no
+24	needs_code	A-REACH	stated ○ None 4.0 mm	stated ○ None 4.0 mm	1>1	no	no
+24	needs_code	A-STABLE	stated ○ None 4.0 mm	stated ○ None 4.0 mm	1>1	no	no
+25	icf_code	d445	pending None None None mm	pending None None None mm	0>1	yes	no
+25	icf_code	d465	pending None None None mm	pending None None None mm	1>1	yes	no
+25	icf_code	d630	pending None None None mm	pending None None None None	0>0	yes	no
+25	identity_code	MOB	pending None None None mm	pending None None None mm	0>1	yes	no
+25	needs_code	A-REACH	pending None None None mm	pending None None None mm	0>1	yes	no
+26	icf_code	d445	pending None None None mm	pending None None None mm	0>1	yes	no
+26	icf_code	d510	pending None None None None	pending None None None None	0>0	no	no
+26	identity_code	MOB	pending None None None mm	pending None None None mm	0>1	yes	no
+26	needs_code	A-REACH	pending None None None mm	pending None None None mm	0>1	yes	no
+26	needs_code	A-SELFCARE	pending None None None mm	pending None None None None	0>0	yes	no
+29	icf_code	d510	pending None None None mm	pending None None None None	0>0	yes	no
+29	identity_code	MOB	pending None None None mm	pending None None None mm	0>1	yes	no
+29	needs_code	A-REACH	pending None None None mm	pending None None None mm	0>1	yes	no
+29	needs_code	A-SELFCARE	pending None None None mm	pending None None None None	0>0	yes	no
+32	icf_code	d450	pending None None None mm	pending None None None None	0>0	yes	no
+32	identity_code	MOB	pending None None None mm	pending None None None mm	0>1	yes	no
+32	needs_code	A-STABLE	pending None None None mm	pending None None None mm	0>1	yes	no
+34	icf_code	d450	pending None None None %	pending None None None None	0>0	yes	no
+34	icf_code	d465	pending None None None %	pending None None None %	0>1	yes	no
+34	identity_code	MOB	pending None None None %	pending None None None %	0>1	yes	no
+34	needs_code	A-REACH	pending None None None %	pending None None None %	0>1	yes	no
+36	icf_code	d465	provisional ⚠ None None None	pending None None None mm	0>1	no	yes
+36	identity_code	MOB	provisional ⚠ None None None	pending None None None mm	0>1	no	yes
+36	needs_code	A-REACH	provisional ⚠ None None None	pending None None None None	0>0	no	yes
+44	icf_code	d445	pending None None None mm	stated ○ None None None	0>1	yes	yes
+44	identity_code	MOB	pending None None None mm	pending None None None None	0>0	yes	no
+44	needs_code	A-REACH	pending None None None mm	stated ○ None None None	0>1	yes	yes
+47	icf_code	d465	pending None None None mm	pending None None None mm	0>1	yes	no
+47	icf_code	d510	pending None None None mm	pending None None None None	0>0	yes	no
+47	identity_code	MOB	pending None None None mm	pending None None None mm	0>1	yes	no
+47	needs_code	A-REACH	pending None None None mm	pending None None None mm	0>1	yes	no
+47	needs_code	A-SELFCARE	pending None None None mm	pending None None None None	0>0	yes	no
+48	icf_code	d420	pending None None None mm	pending None None None mm	0>1	yes	no
+48	icf_code	d450	pending None None None mm	pending None None None mm	0>1	yes	no
+48	icf_code	d465	pending None None None mm	pending None None None mm	0>1	yes	no
+48	icf_code	d510	pending None None None None	pending None None None None	0>0	no	no
+48	icf_code	d530	pending None None None mm	pending None None None None	0>0	yes	no
+48	icf_code	d630	pending None None None None	pending None None None None	0>0	no	no
+48	identity_code	MOB	pending None None None mm	pending None None None mm	0>1	yes	no
+48	needs_code	A-REACH	pending None None None mm	pending None None None mm	0>1	yes	no
+48	needs_code	A-SELFCARE	pending None None None mm	pending None None None None	0>0	yes	no
+48	needs_code	A-SIZE	pending None None None mm	pending None None None None	0>0	yes	no
+49	icf_code	b210	provisional ◐ None None mm	pending None None None None	0>0	no	yes
+49	icf_code	d460	provisional ◐ None None mm	pending None None None None	0>0	no	yes
+49	icf_code	d465	provisional ⚠ None None mm	pending None None None None	0>0	no	yes
+49	icf_code	d470	provisional ⚠ None None mm	pending None None None None	0>0	no	yes
+49	identity_code	BLIND	provisional ◐ None None mm	pending None None None None	0>0	no	yes
+49	identity_code	MOB	provisional ⚠ None None mm	pending None None None None	0>0	no	yes
+49	needs_code	A-NOSIGHT	provisional ◐ None None mm	pending None None None None	0>0	no	yes
+49	needs_code	A-REACH	provisional ⚠ None None mm	pending None None None None	0>0	no	yes
+49	needs_code	A-TACTILE	provisional ◐ None None mm	pending None None None None	0>0	no	yes
+50	icf_code	d450	pending None None None mm	pending None None None None	0>0	yes	no
+50	identity_code	BLIND	pending None None None mm	pending None None None None	0>0	yes	no
+50	identity_code	MOB	pending None None None mm	pending None None None None	0>0	yes	no
+50	needs_code	A-STABLE	pending None None None mm	pending None None None None	0>0	yes	no
+51	icf_code	d445	pending None None None mm	pending None None None None	0>0	yes	no
+51	icf_code	d450	pending None None None mm	pending None None None None	0>0	yes	no
+51	identity_code	MOB	pending None None None mm	pending None None None None	0>0	yes	no
+51	needs_code	A-STABLE	pending None None None mm	pending None None None None	0>0	yes	no
+52	icf_code	b210	pending None None None mm	pending None None None None	0>0	yes	no
+52	icf_code	d450	pending None None None mm	pending None None None None	0>0	yes	no
+52	identity_code	BLIND	pending None None None mm	pending None None None None	0>0	yes	no
+52	needs_code	A-NOSIGHT	pending None None None mm	pending None None None None	0>0	yes	no
+52	needs_code	A-STABLE	pending None None None mm	pending None None None None	0>0	yes	no
+53	icf_code	b210	pending None None None mm	pending None None None None	0>0	yes	no
+53	icf_code	d450	pending None None None mm	pending None None None None	0>0	yes	no
+53	identity_code	BLIND	pending None None None mm	pending None None None None	0>0	yes	no
+53	needs_code	A-NOSIGHT	pending None None None mm	pending None None None None	0>0	yes	no
+53	needs_code	A-TACTILE	pending None None None mm	pending None None None None	0>0	yes	no
+54	icf_code	d410	pending None None None mm	pending None None None None	0>0	yes	no
+54	icf_code	d530	pending None None None mm	pending None None None None	0>0	yes	no
+54	identity_code	MOB	pending None None None mm	pending None None None None	0>0	yes	no
+54	needs_code	A-SELFCARE	pending None None None mm	pending None None None None	0>0	yes	no
+55	icf_code	d420	pending None None None mm	pending None None None None	0>0	yes	no
+55	icf_code	d530	pending None None None mm	pending None None None None	0>0	yes	no
+55	identity_code	MOB	pending None None None mm	pending None None None None	0>0	yes	no
+55	needs_code	A-SELFCARE	pending None None None mm	pending None None None None	0>0	yes	no
+56	icf_code	d420	pending None None None mm	pending None None None None	0>0	yes	no
+56	icf_code	d530	pending None None None mm	pending None None None None	0>0	yes	no
+56	identity_code	MOB	pending None None None mm	pending None None None None	0>0	yes	no
+56	needs_code	A-SELFCARE	pending None None None mm	pending None None None None	0>0	yes	no
+56	needs_code	A-STABLE	pending None None None mm	pending None None None None	0>0	yes	no
+57	icf_code	d420	pending None None None mm	pending None None None None	0>0	yes	no
+57	icf_code	d530	pending None None None mm	pending None None None None	0>0	yes	no
+57	identity_code	MOB	pending None None None mm	pending None None None None	0>0	yes	no
+57	needs_code	A-SELFCARE	pending None None None mm	pending None None None None	0>0	yes	no
+57	needs_code	A-STABLE	pending None None None mm	pending None None None None	0>0	yes	no
+58	icf_code	b210	pending None None None mm	pending None None None None	0>0	yes	no
+58	icf_code	d420	pending None None None mm	pending None None None None	0>0	yes	no
+58	icf_code	d510	pending None None None mm	pending None None None None	0>0	yes	no
+58	icf_code	d530	pending None None None mm	pending None None None None	0>0	yes	no
+58	identity_code	BLIND	pending None None None mm	pending None None None None	0>0	yes	no
+58	identity_code	MOB	pending None None None mm	pending None None None None	0>0	yes	no
+58	needs_code	A-SELFCARE	pending None None None mm	pending None None None None	0>0	yes	no
+58	needs_code	A-STABLE	pending None None None mm	pending None None None None	0>0	yes	no
+59	icf_code	d410	pending None None None mm	pending None None None None	0>0	yes	no
+59	icf_code	d530	pending None None None mm	pending None None None None	0>0	yes	no
+59	identity_code	MOB	pending None None None mm	pending None None None None	0>0	yes	no
+59	needs_code	A-SELFCARE	pending None None None mm	pending None None None None	0>0	yes	no
+59	needs_code	A-STABLE	pending None None None mm	pending None None None None	0>0	yes	no
+60	icf_code	d465	pending None None None mm	pending None None None None	0>0	yes	no
+60	icf_code	d510	pending None None None mm	pending None None None None	0>0	yes	no
+60	identity_code	MOB	pending None None None mm	pending None None None None	0>0	yes	no
+60	needs_code	A-REACH	pending None None None mm	pending None None None None	0>0	yes	no
+60	needs_code	A-SELFCARE	pending None None None mm	pending None None None None	0>0	yes	no
+61	icf_code	d510	pending None None None mm	pending None None None None	0>0	yes	no
+61	identity_code	MOB	pending None None None mm	pending None None None None	0>0	yes	no
+61	needs_code	A-SELFCARE	pending None None None mm	pending None None None None	0>0	yes	no
+62	icf_code	d510	pending None None None mm	pending None None None None	0>0	yes	no
+62	identity_code	MOB	pending None None None mm	pending None None None None	0>0	yes	no
+62	needs_code	A-SELFCARE	pending None None None mm	pending None None None None	0>0	yes	no
+62	needs_code	A-SIZE	pending None None None mm	pending None None None None	0>0	yes	no
+63	icf_code	d410	pending None None None mm	pending None None None None	0>0	yes	no
+63	identity_code	MOB	pending None None None mm	pending None None None None	0>0	yes	no
+63	needs_code	A-SIZE	pending None None None mm	pending None None None None	0>0	yes	no
+64	icf_code	b210	pending None None None mm	pending None None None None	0>0	yes	no
+64	identity_code	BLIND	pending None None None mm	pending None None None None	0>0	yes	no
+64	needs_code	A-NOSIGHT	pending None None None mm	pending None None None None	0>0	yes	no
+65	icf_code	d465	pending None None None mm	pending None None None None	0>0	yes	no
+65	identity_code	MOB	pending None None None mm	pending None None None None	0>0	yes	no
+65	needs_code	A-REACH	pending None None None mm	pending None None None None	0>0	yes	no
+66	icf_code	d415	provisional ⚠ None 12.0 %	pending None None None None	0>0	no	yes
+66	icf_code	d450	refused: REFUSING: parameter 66 (d450): the cell is refused, naming every open question that blocks it. OD-92 (referred to the owner): several sources state the shown value and their markers differ (REF-01126: ◐, REF-01135: ⚠); which marker the value carries is the owner's to say. Nothing written.	provisional ⚠ None 3.0 %	->0	no	yes
+66	icf_code	d465	refused: REFUSING: parameter 66 (d465): the cell is refused, naming every open question that blocks it. OD-92 (referred to the owner): several sources state the shown value and their markers differ (REF-01126: ◐, REF-01135: ⚠); which marker the value carries is the owner's to say. Nothing written.	provisional ⚠ None 3.0 %	->0	no	yes
+66	identity_code	MOB	refused: REFUSING: parameter 66 (MOB): the cell is refused, naming every open question that blocks it. OD-92 (referred to the owner): several sources state the shown value and their markers differ (REF-01126: ◐, REF-01135: ⚠); which marker the value carries is the owner's to say. Nothing written.	provisional ⚠ None 3.0 %	->0	no	yes
+66	needs_code	A-EFFORT	provisional ⚠ None 3.0 %	provisional ⚠ None 3.0 %	0>0	no	no
+66	needs_code	A-REACH	refused: REFUSING: parameter 66 (A-REACH): the cell is refused, naming every open question that blocks it. OD-92 (referred to the owner): several sources state the shown value and their markers differ (REF-01126: ◐, REF-01135: ⚠); which marker the value carries is the owner's to say. Nothing written.	provisional ⚠ None 3.0 %	->0	no	yes
+67	icf_code	d450	provisional ◐ None None None	pending None None None None	0>0	no	yes
+67	icf_code	d465	provisional ◐ None None None	stated ○ None None None	0>1	no	yes
+67	identity_code	MOB	provisional ◐ None None None	stated ○ None None None	0>1	no	yes
+67	needs_code	A-EFFORT	provisional ◐ None None None	stated ○ None None None	0>1	no	yes
+67	needs_code	A-REACH	provisional ◐ None None None	stated ○ None None None	0>1	no	yes
