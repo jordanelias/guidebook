@@ -10450,3 +10450,15 @@ Readings, each the recorder's and unratified:
 CONDITION: the session carrying out this sequence.
 ACTION: Repair, merge, then start the next research session; one database-changing session at a time.
 DATE: 2026-12-23 — owner instruction (typed words, quoted above).
+
+## Registration 2026-12-24 — OD-172 and OD-173: two questions the trial research runs leave to the owner
+
+Recorded by the session that merged the trial runs (`session_2026-12-23-research-routine-plan`). **Not the owner's words.**
+
+- **OD-172: is a commissioned report that nothing outside its authors has reviewed "grey" literature, or ordinary research?** Raised by run 2 (`sessions/session_2026-12-23-research-run-2-topics-de.md`): REF-01126 is filed as research and REF-01127, published in a like way, as grey; run 3 adds REF-01133. It turns on glossary section 7 item 15. A value from a grey source shows the warning triangle, and a cell whose sources are all grey is not rendered ("grey only answers means that the specification isn't rendered", 2026-12-15). Recorder's recommendation: grey.
+
+OD-172 STATUS: REFERRED BACK TO THE OWNER
+
+- **OD-173: what pace for covering everything once?** `python3 scripts/db.py next-run` prints what is left. At its run size (one jurisdiction or two topics) a daily schedule takes nearly two years; the jurisdiction items alternate with topic items and are done within about two months. Choices: keep one run a day; run more often, which needs each pull request merged before the next run starts; or cover fewer topics or languages in the first pass. Until answered, the size stands. Recorder's recommendation: one a day for two weeks, then decide on measured run times.
+
+OD-173 STATUS: REFERRED BACK TO THE OWNER
