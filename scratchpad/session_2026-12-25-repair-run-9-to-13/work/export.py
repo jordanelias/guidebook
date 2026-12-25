@@ -4,7 +4,8 @@ sys.path.insert(0, "scripts/research"); import retrieval_log as rl
 W = "scratchpad/session_2026-12-25-repair-run-9-to-13/work/"
 c = sqlite3.connect("file:data/guidebook.db?mode=ro", uri=True); c.row_factory = sqlite3.Row
 u = json.load(open(W + "unread.json"))
-parts = {"A": u["4-can-fr"], "B": u["norway"] + u["5-topics-fr"] + u["7-topics-no"], "C": u["8-sweden"] + u["9-topics-sv"], "D": u["before the routine"]}
+parts = {"A": u["4-can-fr"], "B": u["norway"] + u["5-topics-fr"] + u["7-topics-no"], "C": u["8-sweden"] + u["9-topics-sv"], "D": u["before the routine"], "E": u["E"], "F": u["F"]}
+parts = {k: v for k, v in parts.items() if k in "EF"}  # A to D were written before the first migration
 for p, ids in parts.items():
     rows = []
     for i in ids:

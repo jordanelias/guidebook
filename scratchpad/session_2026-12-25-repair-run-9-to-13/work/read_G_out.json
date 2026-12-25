@@ -1,0 +1,259 @@
+{
+ "rows": [
+  {
+   "id": 17,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF p. 131-132"
+  },
+  {
+   "id": 18,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF p. 132"
+  },
+  {
+   "id": 25,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-10-30-rest-landing-parameter/0e5d4dee25b341f4-full-text.txt, PDF p. 21, Table 1 and its note"
+  },
+  {
+   "id": 26,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-10-30-rest-landing-parameter/0e5d4dee25b341f4-full-text.txt, PDF p. 21, Table 1 and its note"
+  },
+  {
+   "id": 454,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-15-data-repairs-after-premise-check/b4e65ce7d75b028f-full-text.txt, line 47"
+  },
+  {
+   "id": 455,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-15-data-repairs-after-premise-check/b4e65ce7d75b028f-full-text.txt, line 48"
+  },
+  {
+   "id": 458,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-02-ramp-render-pilot/7badab959ec26264-full-text.txt, lines 68-71"
+  },
+  {
+   "id": 1265,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 19"
+  },
+  {
+   "id": 1269,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-3-parameter/21b00e9c47232047-full-text.txt, PDF p. 5"
+  },
+  {
+   "id": 1270,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-3-parameter/21b00e9c47232047-full-text.txt, PDF p. 32"
+  },
+  {
+   "id": 1365,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/ecf9d5598a07a766-full-text.txt, PDF p. 26"
+  },
+  {
+   "id": 1415,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-4-can-fr/28320bc5294a8658-full-text.txt, PDF p. 35"
+  },
+  {
+   "id": 1609,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-5-topics-fr/0c1239350d1e01db-full-text.txt, PDF p. 30-31"
+  },
+  {
+   "id": 1622,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-5-topics-fr/0c1239350d1e01db-full-text.txt, PDF p. 49"
+  },
+  {
+   "id": 1797,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-norway/00950201a9d5d0aa-full-text.txt, PDF p. 2"
+  },
+  {
+   "id": 1798,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-norway/00950201a9d5d0aa-full-text.txt, PDF p. 2"
+  },
+  {
+   "id": 1799,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-norway/00950201a9d5d0aa-full-text.txt, PDF p. 2"
+  },
+  {
+   "id": 1800,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-norway/00950201a9d5d0aa-full-text.txt, PDF p. 2"
+  },
+  {
+   "id": 1801,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-norway/00950201a9d5d0aa-full-text.txt, PDF p. 2"
+  },
+  {
+   "id": 1802,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-norway/00950201a9d5d0aa-full-text.txt, PDF p. 2"
+  },
+  {
+   "id": 1803,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-norway/00950201a9d5d0aa-full-text.txt, PDF p. 2"
+  },
+  {
+   "id": 1804,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-norway/00950201a9d5d0aa-full-text.txt, PDF p. 2"
+  },
+  {
+   "id": 1826,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-norway/00950201a9d5d0aa-full-text.txt, PDF p. 2"
+  },
+  {
+   "id": 1828,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-norway/00950201a9d5d0aa-full-text.txt, PDF p. 2"
+  },
+  {
+   "id": 1830,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-norway/00950201a9d5d0aa-full-text.txt, PDF p. 3 and 5"
+  },
+  {
+   "id": 1835,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-16-research-run-3-lrv-contrast/857495d89c2c4c1a-full-text.txt, lines 638-652 and 790-802"
+  },
+  {
+   "id": 1955,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-7-topics-no/a3da4a3d308e380c-full-text.txt, PDF p. 7 and 25"
+  },
+  {
+   "id": 1956,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-7-topics-no/a3da4a3d308e380c-full-text.txt, PDF p. 32"
+  },
+  {
+   "id": 1961,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-7-topics-no/a3da4a3d308e380c-full-text.txt, PDF p. 42"
+  },
+  {
+   "id": 1962,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-7-topics-no/a3da4a3d308e380c-full-text.txt, PDF p. 42"
+  },
+  {
+   "id": 1963,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-7-topics-no/a3da4a3d308e380c-full-text.txt, PDF p. 42"
+  },
+  {
+   "id": 1964,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-7-topics-no/a3da4a3d308e380c-full-text.txt, PDF p. 68"
+  },
+  {
+   "id": 1965,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-7-topics-no/a3da4a3d308e380c-full-text.txt, PDF p. 69"
+  },
+  {
+   "id": 1966,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-7-topics-no/a3da4a3d308e380c-full-text.txt, PDF p. 58 and 102 (two of the five attendant-steered chairs, rear-wheel drive: great risk at 160 cm)"
+  },
+  {
+   "id": 1976,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-7-topics-no/62d860caf9d9d014-full-text.txt, PDF p. 24"
+  },
+  {
+   "id": 2124,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-10-30-ramp-spec-pages-rebuild/0e5d4dee25b341f4.pdf, PDF p. 46, rendered"
+  },
+  {
+   "id": 2267,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-10-30-ramp-spec-pages-rebuild/0e5d4dee25b341f4.pdf, PDF p. 44, rendered"
+  },
+  {
+   "id": 2271,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-10-30-ramp-spec-pages-rebuild/0e5d4dee25b341f4.pdf, PDF p. 46, rendered"
+  },
+  {
+   "id": 2368,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF p. 124"
+  },
+  {
+   "id": 2371,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF p. 124"
+  },
+  {
+   "id": 2373,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF p. 124"
+  },
+  {
+   "id": 2376,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF p. 124"
+  },
+  {
+   "id": 2378,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF p. 124"
+  },
+  {
+   "id": 2691,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF p. 139"
+  },
+  {
+   "id": 2700,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF p. 175"
+  },
+  {
+   "id": 2703,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF p. 124"
+  },
+  {
+   "id": 2707,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF p. 124 and 127"
+  },
+  {
+   "id": 2708,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF p. 123"
+  },
+  {
+   "id": 2718,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-06-visual-aids-wayfinding/7925d75c58cde555-full-text.txt, PDF p. 194"
+  },
+  {
+   "id": 2727,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-9-topics-sv/e4cf2c2b4bcb825e-full-text.txt, PDF p. 13. \"=\" stays: \"upp till\" says how much more is needed at the most, which the setting says; \"<=\" would read as a level not to be passed"
+  },
+  {
+   "id": 2729,
+   "ok": true,
+   "seen": "retrieval-log/session_2026-12-24-research-run-9-topics-sv/3fd7bef476415ceb.p0004.png"
+  }
+ ]
+}

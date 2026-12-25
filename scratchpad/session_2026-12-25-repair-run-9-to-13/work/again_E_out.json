@@ -1,0 +1,218 @@
+{
+ "rows": [
+  {
+   "id": 2750,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt 1.1(5), p. 7"
+  },
+  {
+   "id": 2752,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt 1.2, p. 8"
+  },
+  {
+   "id": 2753,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt 1.2, p. 8"
+  },
+  {
+   "id": 2754,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt 1.2, p. 8"
+  },
+  {
+   "id": 2755,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt 1.2, p. 8"
+  },
+  {
+   "id": 2761,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt 2.2(d)(ii), p. 10"
+  },
+  {
+   "id": 2762,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt 2.3 and its Applications, p. 10"
+  },
+  {
+   "id": 2763,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt 2.3(b) and its Applications, p. 10"
+  },
+  {
+   "id": 2764,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt 2.4(b), pp. 10-11",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that the deck with a drainage surface below it is one of three ways to keep water out (2.4: \"one or a combination of the following\"); rows 2765 and 3086, from the same clause, say so.",
+     "correct": "gaps between the boards of a deck at a step-free entrance; one of three ways to keep water out; in a designated bushfire prone area the gap is what AS 3959 permits instead"
+    }
+   ]
+  },
+  {
+   "id": 2770,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt 4.1 and 4.2(a), p. 13"
+  },
+  {
+   "id": 2771,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt 4.1 and 4.2(b), p. 13"
+  },
+  {
+   "id": 2772,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt 4.1, 4.2(c) and its Applications, p. 13"
+  },
+  {
+   "id": 2773,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt 4.1, 4.2(c) and its Applications, p. 13"
+  },
+  {
+   "id": 2778,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt labels of Figure 6.2a, p. 17; clauses 6.1 and 6.2 on pp. 16-17. The drawing is not held: which line the label measures rests on the run 10 critic, who compared rows 2778 to 2787 with the rendered pages.",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out 6.2(2): the strengthening need only cover the available width of the wall where the wall is narrower than the area shown or ends at a lower window sill.",
+     "correct": "upright nogging at the side of a bath; its top above the floor, its foot at 600 mm; less where the wall is narrower than this area or ends at a lower window sill; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+    }
+   ]
+  },
+  {
+   "id": 2779,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt labels of Figure 6.2a, p. 17; clauses 6.1 and 6.2 on pp. 16-17. The drawing is not held: which line the label measures rests on the run 10 critic, who compared rows 2778 to 2787 with the rendered pages.",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out 6.2(2): the strengthening need only cover the available width of the wall where the wall is narrower than the area shown or ends at a lower window sill.",
+     "correct": "level nogging along a bath, 600 mm long; its middle above the rim of the bath; less where the wall is narrower than this area or ends at a lower window sill; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+    }
+   ]
+  },
+  {
+   "id": 2780,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt labels of Figure 6.2b, p. 17; clauses 6.1 and 6.2 on pp. 16-17. The drawing is not held: which line the label measures rests on the run 10 critic, who compared rows 2778 to 2787 with the rendered pages.",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out 6.2(2): the strengthening need only cover the available width of the wall where the wall is narrower than the area shown or ends at a lower window sill.",
+     "correct": "sheet along the side of a bath, 900 mm long; height above the rim of the bath; less where the wall is narrower than this area or ends at a lower window sill; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+    }
+   ]
+  },
+  {
+   "id": 2781,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt labels of Figure 6.2c, p. 18; clauses 6.1 and 6.2 on pp. 16-17. The drawing is not held: which line the label measures rests on the run 10 critic, who compared rows 2778 to 2787 with the rendered pages.",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that only the one shower subject to Part 5 needs it (6.1(1)(b)(i), 5.1: one step-free shower, on any floor); \"a shower\" reads as every shower. It also leaves out 6.2(2): the strengthening need only cover the available width of the wall where the wall is narrower than the area shown or ends at a lower window sill.",
+     "correct": "level nogging in both walls of the one step-free shower a home must have, on any floor, 600 mm long; its middle above the floor; less where the wall is narrower than this area or ends at a lower window sill; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+    }
+   ]
+  },
+  {
+   "id": 2782,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt labels of Figure 6.2d, p. 18; clauses 6.1 and 6.2 on pp. 16-17. The drawing is not held: which line the label measures rests on the run 10 critic, who compared rows 2778 to 2787 with the rendered pages.",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that only the one shower subject to Part 5 needs it (6.1(1)(b)(i), 5.1: one step-free shower, on any floor); \"a shower\" reads as every shower. It also leaves out 6.2(2): the strengthening need only cover the available width of the wall where the wall is narrower than the area shown or ends at a lower window sill.",
+     "correct": "sheet in both walls of the one step-free shower a home must have, on any floor, 900 mm wide, from 600 mm above the floor; its top above the floor; less where the wall is narrower than this area or ends at a lower window sill; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+    }
+   ]
+  },
+  {
+   "id": 2783,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt labels of Figure 6.2e, p. 19; clauses 6.1 and 6.2 on pp. 16-17. The drawing is not held: which line the label measures rests on the run 10 critic, who compared rows 2778 to 2787 with the rendered pages.",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that only the one toilet room subject to Part 4 needs it (6.1(1)(a), 4.1: one, on the ground or entry level); \"a toilet\" reads as every toilet. Rows 2770 to 2773 now say so.",
+     "correct": "sheet in a wall beside the toilet in one toilet room of a home, on the ground or entry level, within 460 mm of its centre line, over the 600 mm in front of the pan; its top above the floor, its foot at 600 mm; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+    }
+   ]
+  },
+  {
+   "id": 2784,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt labels of Figure 6.2e, p. 19; clauses 6.1 and 6.2 on pp. 16-17. The drawing is not held: which line the label measures rests on the run 10 critic, who compared rows 2778 to 2787 with the rendered pages.",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that only the one toilet room subject to Part 4 needs it (6.1(1)(a), 4.1: one, on the ground or entry level); \"a toilet\" reads as every toilet. Rows 2770 to 2773 now say so.",
+     "correct": "sheet in a wall beside the toilet in one toilet room of a home, on the ground or entry level, within 460 mm of its centre line, from the wall behind it to the front of the pan; its top above the floor, its foot at 600 mm; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+    }
+   ]
+  },
+  {
+   "id": 2785,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt labels of Figure 6.2e, p. 19; clauses 6.1 and 6.2 on pp. 16-17. The drawing is not held: which line the label measures rests on the run 10 critic, who compared rows 2778 to 2787 with the rendered pages.",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that only the one toilet room subject to Part 4 needs it (6.1(1)(a), 4.1: one, on the ground or entry level); \"a toilet\" reads as every toilet. Rows 2770 to 2773 now say so.",
+     "correct": "sheet in a wall beside the toilet in one toilet room of a home, on the ground or entry level, within 460 mm of its centre line; how far its higher part runs on in front of the pan; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+    }
+   ]
+  },
+  {
+   "id": 2786,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt labels of Figure 6.2f, p. 20; clauses 6.1 and 6.2 on pp. 16-17. The drawing is not held: which line the label measures rests on the run 10 critic, who compared rows 2778 to 2787 with the rendered pages.",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that only the one toilet room subject to Part 4 needs it (6.1(1)(a), 4.1: one, on the ground or entry level); \"a toilet\" reads as every toilet. Rows 2770 to 2773 now say so.",
+     "correct": "level nogging in the wall behind the toilet in one toilet room of a home, on the ground or entry level, 1000 mm long; its middle above the floor; only where no side wall is within 460 mm of the centre line of the pan, or a window sill or door takes up part of the area, or the toilet is not in a corner; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+    }
+   ]
+  },
+  {
+   "id": 2787,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt labels of Figure 6.2g, p. 20; clauses 6.1 and 6.2 on pp. 16-17. The drawing is not held: which line the label measures rests on the run 10 critic, who compared rows 2778 to 2787 with the rendered pages.",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that only the one toilet room subject to Part 4 needs it (6.1(1)(a), 4.1: one, on the ground or entry level); \"a toilet\" reads as every toilet. Rows 2770 to 2773 now say so.",
+     "correct": "sheet in the wall behind the toilet in one toilet room of a home, on the ground or entry level, 1000 mm wide, from the floor; its top above the floor; only where no side wall is within 460 mm of the centre line of the pan, or a window sill or door takes up part of the area, or the toilet is not in a corner; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+    }
+   ]
+  },
+  {
+   "id": 3032,
+   "ok": true,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 1281-1284 (p. 23)"
+  },
+  {
+   "id": 3970,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-12-eu-de/a4b8d4839e003479-full-text.txt lines 1559-1587 (PDF p. 25)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the proviso in the same sentence, that wheelchair users must be able to manoeuvre unhindered, and that this is an exception to the minimum of 120 cm (160 cm from 10 m length) for a crossing that is part of a step-free route.",
+     "correct": "crossing over the tracks in a railway station that is part of a step-free route, with staggered barriers before it that stop unintended crossing; on the crossing and in the barrier; an exception to the usual 120 cm (160 cm from 10 m length), and only if wheelchair users can manoeuvre unhindered"
+    }
+   ]
+  },
+  {
+   "id": 4229,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-13-topics-de/e5979ec7edce6ec5-full-text.txt lines 27-46 (PDF p. 2)"
+  }
+ ]
+}

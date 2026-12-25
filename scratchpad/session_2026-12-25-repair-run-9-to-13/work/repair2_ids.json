@@ -1,0 +1,1200 @@
+{
+"set1038": {
+"table": "source_value_extractions",
+"extraction_id": 1038,
+"was": {
+"setting": "outdoors, immediate surroundings of the dwelling, in front of objects of any kind; a square for turning, side length"
+},
+"now": {
+"setting": "outdoors, immediate surroundings of the dwelling, in front of objects of any kind, for users of a manual wheelchair; a square for turning, side length"
+},
+"dry_run": false
+},
+"set1039": {
+"table": "source_value_extractions",
+"extraction_id": 1039,
+"was": {
+"setting": "outdoors, immediate surroundings of the dwelling, in front of objects of any kind; a square for turning, side length"
+},
+"now": {
+"setting": "outdoors, immediate surroundings of the dwelling, in front of objects of any kind, for users of an electric wheelchair or with a helper; a square for turning, side length"
+},
+"dry_run": false
+},
+"set1060": {
+"table": "source_value_extractions",
+"extraction_id": 1060,
+"was": {
+"setting": "conclusion of the Swiss Federal Office of Transport from its trial of 29 June 2017 with two testers who were not practised wheelchair users; no rollator was tried"
+},
+"now": {
+"setting": "level boarding, with a height difference of at most 50 mm and a platform slope of at most 6 % along its length, for people with some experience of such boarding; conclusion of the Swiss Federal Office of Transport from its trial of 29 June 2017 with two testers who were not practised wheelchair users; no rollator was tried"
+},
+"dry_run": false
+},
+"set1064": {
+"table": "source_value_extractions",
+"extraction_id": 1064,
+"was": {
+"setting": "loose bridge between platform and vehicle; no height is given"
+},
+"now": {
+"setting": "element that bridges the gap and height difference between vehicle and platform, where the platform slopes more than 6 and up to 18 % along its length; no height is given"
+},
+"dry_run": false
+},
+"set3039": {
+"table": "source_value_extractions",
+"extraction_id": 3039,
+"was": {
+"setting": "sloped part between the carriageway and a refuge island raised up to 4 cm above it"
+},
+"now": {
+"setting": "sloped part between the carriageway and a refuge island raised up to 4 cm above it, provided at least 1.50 m remains between the sloped parts in the direction of walking"
+},
+"dry_run": false
+},
+"set3040": {
+"table": "source_value_extractions",
+"extraction_id": 3040,
+"was": {
+"setting": "refuge island raised above the carriageway and joined to it by a sloped part"
+},
+"now": {
+"setting": "refuge island raised above the carriageway and joined to it by sloped parts, provided at least 1.50 m remains between them in the direction of walking"
+},
+"dry_run": false
+},
+"set3044": {
+"table": "source_value_extractions",
+"extraction_id": 3044,
+"was": {
+"setting": "beside the bench of a changing room on a beach, to move over from a wheelchair; width"
+},
+"now": {
+"setting": "beside the bench of a changing room on an urban stretch of beach, at least one in every ten or part of ten in each group, to move over from a wheelchair; width"
+},
+"dry_run": false
+},
+"set3045": {
+"table": "source_value_extractions",
+"extraction_id": 3045,
+"was": {
+"setting": "beside the seat of an outdoor shower on a beach, to move over from a wheelchair; width"
+},
+"now": {
+"setting": "beside the seat of an outdoor shower on an urban stretch of beach, at least one in every ten or part of ten in each group, to move over from a wheelchair; width"
+},
+"dry_run": false
+},
+"set3046": {
+"table": "source_value_extractions",
+"extraction_id": 3046,
+"was": {
+"setting": "beside the bench of a changing room on a beach, to move over from a wheelchair; depth"
+},
+"now": {
+"setting": "beside the bench of a changing room on an urban stretch of beach, at least one in every ten or part of ten in each group, to move over from a wheelchair; depth"
+},
+"dry_run": false
+},
+"set3047": {
+"table": "source_value_extractions",
+"extraction_id": 3047,
+"was": {
+"setting": "beside the seat of an outdoor shower on a beach, to move over from a wheelchair; depth"
+},
+"now": {
+"setting": "beside the seat of an outdoor shower on an urban stretch of beach, at least one in every ten or part of ten in each group, to move over from a wheelchair; depth"
+},
+"dry_run": false
+},
+"set3051": {
+"table": "source_value_extractions",
+"extraction_id": 3051,
+"was": {
+"setting": "landing where a stair changes direction"
+},
+"now": {
+"setting": "stair outdoors that is the way beside a ramp or lift of an accessible route: landing where the stair changes direction"
+},
+"dry_run": false
+},
+"set3058": {
+"table": "source_value_extractions",
+"extraction_id": 3058,
+"was": {
+"setting": "handrail of a stair, on each side, if the clear width of 1.20 m is to be measured from wall to wall"
+},
+"now": {
+"setting": "handrail of a stair outdoors that is the way beside a ramp or lift of an accessible route, on each side, if the clear width of 1.20 m is to be measured from wall to wall"
+},
+"dry_run": false
+},
+"set3081": {
+"table": "source_value_extractions",
+"extraction_id": 3081,
+"was": {
+"setting": "doorway inside a home on the way to a living room, bedroom or laundry on the ground or entry level, to the garage or carport of the step-free path, to the one toilet on that level or to the one shower, on whatever floor"
+},
+"now": {
+"setting": "doorway inside a home that leads to, or is on the way to, any habitable room or the laundry on the ground or entry level, to the garage or carport of the step-free path, to the one toilet on that level or to the one shower, on whatever floor"
+},
+"dry_run": false
+},
+"set3082": {
+"table": "source_value_extractions",
+"extraction_id": 3082,
+"was": {
+"setting": "doorway inside a home, rounded or bevelled lip; on the way to a living room, bedroom or laundry on the ground or entry level, to the garage or carport of the step-free path, to the one toilet on that level or to the one shower, on whatever floor"
+},
+"now": {
+"setting": "doorway inside a home, rounded or bevelled lip; leading to, or on the way to, any habitable room or the laundry on the ground or entry level, to the garage or carport of the step-free path, to the one toilet on that level or to the one shower, on whatever floor"
+},
+"dry_run": false
+},
+"set3083": {
+"table": "source_value_extractions",
+"extraction_id": 3083,
+"was": {
+"setting": "corridor inside a home that is connected to a doorway on the way to a living room, bedroom or laundry on the ground or entry level, to the garage or carport of the step-free path, to the one toilet on that level or to the one shower, on whatever floor; skirting, door hardware and sockets not counted"
+},
+"now": {
+"setting": "corridor inside a home that is connected to a doorway leading to, or on the way to, any habitable room or the laundry on the ground or entry level, to the garage or carport of the step-free path, to the one toilet on that level or to the one shower, on whatever floor; not a stairway on the way to a shower on another level; skirting, door hardware and sockets not counted"
+},
+"dry_run": false
+},
+"set3085": {
+"table": "source_value_extractions",
+"extraction_id": 3085,
+"was": {
+"setting": "ramped threshold of a doorway inside a home, no deeper than the door jamb"
+},
+"now": {
+"setting": "ramped threshold of a doorway inside a home, no deeper than the door jamb; doorway leading to, or on the way to, any habitable room or the laundry on the ground or entry level, to the garage or carport of the step-free path, to the one toilet on that level or to the one shower, on whatever floor"
+},
+"dry_run": false
+},
+"set2750": {
+"table": "source_value_extractions",
+"extraction_id": 2750,
+"was": {
+"setting": "one short ramp in place of a step, on the path to a house"
+},
+"now": {
+"setting": "one short ramp in place of a step, on the path to a house; as wide as the path where the path is wider"
+},
+"dry_run": false
+},
+"set2752": {
+"table": "source_value_extractions",
+"extraction_id": 2752,
+"was": {
+"setting": "parking space of a house that is part of the path to its entrance; width"
+},
+"now": {
+"setting": "at least one parking space of a house that joins or is part of the path to its entrance; width"
+},
+"dry_run": false
+},
+"set2753": {
+"table": "source_value_extractions",
+"extraction_id": 2753,
+"was": {
+"setting": "parking space of a house that is part of the path to its entrance; length"
+},
+"now": {
+"setting": "at least one parking space of a house that joins or is part of the path to its entrance; length"
+},
+"dry_run": false
+},
+"set2754": {
+"table": "source_value_extractions",
+"extraction_id": 2754,
+"was": {
+"setting": "parking space of a house, bitumen surface"
+},
+"now": {
+"setting": "at least one parking space of a house that joins or is part of the path to its entrance; bitumen surface"
+},
+"dry_run": false
+},
+"set2755": {
+"table": "source_value_extractions",
+"extraction_id": 2755,
+"was": {
+"setting": "parking space of a house, any surface but bitumen"
+},
+"now": {
+"setting": "at least one parking space of a house that joins or is part of the path to its entrance; any surface but bitumen"
+},
+"dry_run": false
+},
+"set2761": {
+"table": "source_value_extractions",
+"extraction_id": 2761,
+"was": {
+"setting": "between the raised sill of an outside entrance door and the floor beside it"
+},
+"now": {
+"setting": "between the raised sill of an outside entrance door of a home and the finished surface beside it, only where the other ways would let water in"
+},
+"dry_run": false
+},
+"set2762": {
+"table": "source_value_extractions",
+"extraction_id": 2762,
+"was": {
+"setting": "outside the entrance door of a house, clear of all but a gate or screen door; width and depth"
+},
+"now": {
+"setting": "outside the entrance door of a house, clear of all but a gate or screen door; not a door from an attached garage or carport, nor a house exempt from the step-free path; width and depth"
+},
+"dry_run": false
+},
+"set2763": {
+"table": "source_value_extractions",
+"extraction_id": 2763,
+"was": {
+"setting": "space outside the entrance door of a house, where the water must run off"
+},
+"now": {
+"setting": "space outside the entrance door of a house, where the water must run off; not a door from an attached garage or carport, nor a house exempt from the step-free path"
+},
+"dry_run": false
+},
+"set2764": {
+"table": "source_value_extractions",
+"extraction_id": 2764,
+"was": {
+"setting": "gaps between the boards of a deck at a step-free entrance; more may be allowed where bushfires are a danger"
+},
+"now": {
+"setting": "gaps between the boards of a deck at a step-free entrance; in a designated bushfire prone area the gap is what AS 3959 permits instead"
+},
+"dry_run": false
+},
+"set2770": {
+"table": "source_value_extractions",
+"extraction_id": 2770,
+"was": {
+"setting": "separate toilet room of a home, between the walls either side of the pan"
+},
+"now": {
+"setting": "one toilet room of a home, on the ground or entry level, where the toilet has a room of its own; between the walls either side of the pan"
+},
+"dry_run": false
+},
+"set2771": {
+"table": "source_value_extractions",
+"extraction_id": 2771,
+"was": {
+"setting": "from the middle of the toilet to a basin, vanity unit or other fixed thing"
+},
+"now": {
+"setting": "one toilet room of a home, on the ground or entry level; from the middle of the toilet to a basin, vanity unit or other fixed thing"
+},
+"dry_run": false
+},
+"set2772": {
+"table": "source_value_extractions",
+"extraction_id": 2772,
+"was": {
+"setting": "in front of a toilet in a home, clear of the door swing; length"
+},
+"now": {
+"setting": "in front of the toilet in one toilet room of a home, on the ground or entry level, clear of the door swing; length"
+},
+"dry_run": false
+},
+"set2773": {
+"table": "source_value_extractions",
+"extraction_id": 2773,
+"was": {
+"setting": "in front of a toilet in a home, clear of the door swing; width"
+},
+"now": {
+"setting": "in front of the toilet in one toilet room of a home, on the ground or entry level, clear of the door swing; width"
+},
+"dry_run": false
+},
+"set2778": {
+"table": "source_value_extractions",
+"extraction_id": 2778,
+"was": {
+"setting": "upright nogging at the side of a bath; its top above the floor, its foot at 600 mm"
+},
+"now": {
+"setting": "upright nogging at the side of a bath; its top above the floor, its foot at 600 mm; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+},
+"dry_run": false
+},
+"set2779": {
+"table": "source_value_extractions",
+"extraction_id": 2779,
+"was": {
+"setting": "level nogging along a bath, 600 mm long; its middle above the rim of the bath"
+},
+"now": {
+"setting": "level nogging along a bath, 600 mm long; its middle above the rim of the bath; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+},
+"dry_run": false
+},
+"set2780": {
+"table": "source_value_extractions",
+"extraction_id": 2780,
+"was": {
+"setting": "sheet along the side of a bath, 900 mm long; height above the rim of the bath"
+},
+"now": {
+"setting": "sheet along the side of a bath, 900 mm long; height above the rim of the bath; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+},
+"dry_run": false
+},
+"set2781": {
+"table": "source_value_extractions",
+"extraction_id": 2781,
+"was": {
+"setting": "level nogging in both walls of a shower, 600 mm long; its middle above the floor"
+},
+"now": {
+"setting": "level nogging in both walls of a shower, 600 mm long; its middle above the floor; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+},
+"dry_run": false
+},
+"set2782": {
+"table": "source_value_extractions",
+"extraction_id": 2782,
+"was": {
+"setting": "sheet in both walls of a shower, 900 mm wide, from 600 mm above the floor; its top above the floor"
+},
+"now": {
+"setting": "sheet in both walls of a shower, 900 mm wide, from 600 mm above the floor; its top above the floor; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+},
+"dry_run": false
+},
+"set2783": {
+"table": "source_value_extractions",
+"extraction_id": 2783,
+"was": {
+"setting": "sheet in the wall beside a toilet, over the 600 mm in front of the pan; its top above the floor, its foot at 600 mm"
+},
+"now": {
+"setting": "sheet in a wall beside a toilet, within 460 mm of its centre line, over the 600 mm in front of the pan; its top above the floor, its foot at 600 mm; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+},
+"dry_run": false
+},
+"set2784": {
+"table": "source_value_extractions",
+"extraction_id": 2784,
+"was": {
+"setting": "sheet in the wall beside a toilet, from the wall behind it to the front of the pan; its top above the floor, its foot at 600 mm"
+},
+"now": {
+"setting": "sheet in a wall beside a toilet, within 460 mm of its centre line, from the wall behind it to the front of the pan; its top above the floor, its foot at 600 mm; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+},
+"dry_run": false
+},
+"set2785": {
+"table": "source_value_extractions",
+"extraction_id": 2785,
+"was": {
+"setting": "sheet in the wall beside a toilet; how far its higher part runs on in front of the pan"
+},
+"now": {
+"setting": "sheet in a wall beside a toilet, within 460 mm of its centre line; how far its higher part runs on in front of the pan; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+},
+"dry_run": false
+},
+"set2786": {
+"table": "source_value_extractions",
+"extraction_id": 2786,
+"was": {
+"setting": "level nogging in the wall behind a toilet, 1000 mm long; its middle above the floor"
+},
+"now": {
+"setting": "level nogging in the wall behind a toilet, 1000 mm long; its middle above the floor; only where no side wall is within 460 mm of the centre line of the pan, or a window sill or door takes up part of the area, or the toilet is not in a corner; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+},
+"dry_run": false
+},
+"set2787": {
+"table": "source_value_extractions",
+"extraction_id": 2787,
+"was": {
+"setting": "sheet in the wall behind a toilet, 1000 mm wide, from the floor; its top above the floor"
+},
+"now": {
+"setting": "sheet in the wall behind a toilet, 1000 mm wide, from the floor; its top above the floor; only where no side wall is within 460 mm of the centre line of the pan, or a window sill or door takes up part of the area, or the toilet is not in a corner; not where the walls are of concrete, masonry or other material that holds a grab rail without extra strengthening"
+},
+"dry_run": false
+},
+"set3032": {
+"table": "source_value_extractions",
+"extraction_id": 3032,
+"was": {
+"setting": "in front of a lift door"
+},
+"now": {
+"setting": "in front of the door of a lift that belongs to an accessible pedestrian route, on every level"
+},
+"dry_run": false
+},
+"set3970": {
+"table": "source_value_extractions",
+"extraction_id": 3970,
+"was": {
+"setting": "staggered barriers before a crossing over the tracks in a railway station"
+},
+"now": {
+"setting": "crossing over the tracks in a railway station with staggered barriers before it; on the crossing and in the barrier"
+},
+"dry_run": false
+},
+"set3084": {
+"table": "source_value_extractions",
+"extraction_id": 3084,
+"was": {
+"setting": "doorway inside a home, first of the ways allowed; on the way to a living room, bedroom or laundry on the ground or entry level, to the garage or carport of the step-free path, to the one toilet on that level or to the one shower, on whatever floor"
+},
+"now": {
+"setting": "doorway inside a home, first of the ways allowed; on the way to a any habitable room or laundry on the ground or entry level, to the garage or carport of the step-free path, to the one toilet on that level or to the one shower, on whatever floor"
+},
+"dry_run": false
+},
+"edge3057": {
+"relation_id": 558,
+"from_extraction_id": 222,
+"relation": "condition_on",
+"dry_run": false
+},
+"role3057": {
+"extraction_id": 3057,
+"field": "figure_role",
+"old": "claim",
+"new": "condition",
+"changed": true,
+"dry_run": false
+},
+"edge3058": {
+"relation_id": 559,
+"from_extraction_id": 2858,
+"relation": "condition_on",
+"dry_run": false
+},
+"role3058": {
+"extraction_id": 3058,
+"field": "figure_role",
+"old": "claim",
+"new": "condition",
+"changed": true,
+"dry_run": false
+},
+"role3970": {
+"extraction_id": 3970,
+"field": "figure_role",
+"old": "condition",
+"new": "claim",
+"changed": true,
+"dry_run": false
+},
+"short4229": {
+"relation_id": 560,
+"from_extraction_id": 4229,
+"relation": "insufficient",
+"dry_run": false
+},
+"harm4229": {
+"table": "source_value_extractions",
+"extraction_id": 4229,
+"was": {
+"harm_finding": 0
+},
+"now": {
+"harm_finding": "1"
+},
+"dry_run": false
+},
+"st2742": {
+"extraction_id": 2742,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"st2744": {
+"extraction_id": 2744,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"st3088": {
+"extraction_id": 3088,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"st3089": {
+"extraction_id": 3089,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"st4229": {
+"extraction_id": 4229,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+},
+"gap": {
+"gap_id": "GAP-968",
+"appended": true,
+"status": "OPEN",
+"chars": 1384
+},
+"ok977": {
+"extraction_id": 977,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok979": {
+"extraction_id": 979,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok980": {
+"extraction_id": 980,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok981": {
+"extraction_id": 981,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok982": {
+"extraction_id": 982,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok983": {
+"extraction_id": 983,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok984": {
+"extraction_id": 984,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok985": {
+"extraction_id": 985,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok986": {
+"extraction_id": 986,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok987": {
+"extraction_id": 987,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok988": {
+"extraction_id": 988,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok989": {
+"extraction_id": 989,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok990": {
+"extraction_id": 990,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok993": {
+"extraction_id": 993,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok994": {
+"extraction_id": 994,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok997": {
+"extraction_id": 997,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok1002": {
+"extraction_id": 1002,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok1003": {
+"extraction_id": 1003,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok1011": {
+"extraction_id": 1011,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok1012": {
+"extraction_id": 1012,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok1014": {
+"extraction_id": 1014,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok1016": {
+"extraction_id": 1016,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok1017": {
+"extraction_id": 1017,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok1028": {
+"extraction_id": 1028,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok1030": {
+"extraction_id": 1030,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok1031": {
+"extraction_id": 1031,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok1032": {
+"extraction_id": 1032,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok1033": {
+"extraction_id": 1033,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok1034": {
+"extraction_id": 1034,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok1037": {
+"extraction_id": 1037,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok1045": {
+"extraction_id": 1045,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok1046": {
+"extraction_id": 1046,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok1047": {
+"extraction_id": 1047,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok1051": {
+"extraction_id": 1051,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok1053": {
+"extraction_id": 1053,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok1054": {
+"extraction_id": 1054,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok1056": {
+"extraction_id": 1056,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok1057": {
+"extraction_id": 1057,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok1059": {
+"extraction_id": 1059,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok1063": {
+"extraction_id": 1063,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok3041": {
+"extraction_id": 3041,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok3042": {
+"extraction_id": 3042,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok3048": {
+"extraction_id": 3048,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok3049": {
+"extraction_id": 3049,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok3050": {
+"extraction_id": 3050,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok3052": {
+"extraction_id": 3052,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok3053": {
+"extraction_id": 3053,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok3054": {
+"extraction_id": 3054,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok3056": {
+"extraction_id": 3056,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok3067": {
+"extraction_id": 3067,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok3086": {
+"extraction_id": 3086,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok2737": {
+"extraction_id": 2737,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok2738": {
+"extraction_id": 2738,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok2739": {
+"extraction_id": 2739,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok2740": {
+"extraction_id": 2740,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok2741": {
+"extraction_id": 2741,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok2743": {
+"extraction_id": 2743,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok2745": {
+"extraction_id": 2745,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok2746": {
+"extraction_id": 2746,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok2747": {
+"extraction_id": 2747,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok2748": {
+"extraction_id": 2748,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok2749": {
+"extraction_id": 2749,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok2751": {
+"extraction_id": 2751,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok2756": {
+"extraction_id": 2756,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok2758": {
+"extraction_id": 2758,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok2759": {
+"extraction_id": 2759,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok2760": {
+"extraction_id": 2760,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok2775": {
+"extraction_id": 2775,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok2804": {
+"extraction_id": 2804,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok2810": {
+"extraction_id": 2810,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok3033": {
+"extraction_id": 3033,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok3034": {
+"extraction_id": 3034,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok3035": {
+"extraction_id": 3035,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok3036": {
+"extraction_id": 3036,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok3037": {
+"extraction_id": 3037,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok3402": {
+"extraction_id": 3402,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok3405": {
+"extraction_id": 3405,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok3406": {
+"extraction_id": 3406,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok3407": {
+"extraction_id": 3407,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok3408": {
+"extraction_id": 3408,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok3409": {
+"extraction_id": 3409,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok3410": {
+"extraction_id": 3410,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok3411": {
+"extraction_id": 3411,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok3413": {
+"extraction_id": 3413,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok3416": {
+"extraction_id": 3416,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok3417": {
+"extraction_id": 3417,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok3418": {
+"extraction_id": 3418,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok3973": {
+"extraction_id": 3973,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok3978": {
+"extraction_id": 3978,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok4230": {
+"extraction_id": 4230,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+},
+"ok4231": {
+"extraction_id": 4231,
+"field": "extraction_status",
+"changed": false,
+"reason": "already this value; the reason is recorded on notes",
+"dry_run": false
+}
+}

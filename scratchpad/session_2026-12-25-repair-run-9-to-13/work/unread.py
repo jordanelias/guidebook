@@ -1,7 +1,8 @@
 """Which live figures marked verified have no second reading on record, and writes them out for readers.
 A reading counts when an instance that had not written the row read it against the source: the adjudicator of runs 4 to 9
 read every row the run's own loader wrote (qc-report.md of each), so what is left there is what the adjudicator wrote;
-runs 10 to 13 had readers for all (checked here by id); runs 1 to 3 were read whole by session_2026-12-24-qc-adjudication;
+of runs 10 to 13 the figures no reader's file names are printed, and went to readers E and F (critic, finding 5); runs 1 to 3 were
+read whole by session_2026-12-24-qc-adjudication, whose own rows this script does not look at: E and F have them too (finding 6);
 of the rows older than the routine, those whose method a routine run amended after its full reading were read by that run."""
 import json, sqlite3, glob, sys
 R = "scratchpad/session_2026-12-24-research-run-"

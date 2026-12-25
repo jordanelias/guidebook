@@ -1,0 +1,480 @@
+{
+ "rows": [
+  {
+   "id": 977,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-1-deu/efd0b35345a96a8b-full-text.txt lines 683-684 (p. 13)"
+  },
+  {
+   "id": 979,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-1-deu/efd0b35345a96a8b-full-text.txt lines 249-257 (p. 5), drawing p0004.png"
+  },
+  {
+   "id": 980,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-1-deu/efd0b35345a96a8b-full-text.txt lines 1144-1146 (p. 22)"
+  },
+  {
+   "id": 981,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-1-deu/efd0b35345a96a8b-full-text.txt lines 1386-1389 (p. 27)"
+  },
+  {
+   "id": 982,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-1-deu/efd0b35345a96a8b.p0004.png (p. 5)"
+  },
+  {
+   "id": 983,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-1-deu/efd0b35345a96a8b.p0021.png (p. 22)"
+  },
+  {
+   "id": 984,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-1-deu/efd0b35345a96a8b.p0026.png (p. 27)"
+  },
+  {
+   "id": 985,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-1-deu/efd0b35345a96a8b-full-text.txt lines 1144-1146 (p. 22)"
+  },
+  {
+   "id": 986,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-1-deu/efd0b35345a96a8b-full-text.txt lines 1386-1389 (p. 27)"
+  },
+  {
+   "id": 987,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-1-deu/efd0b35345a96a8b.p0019.png (p. 20), with para. 3 on p. 19"
+  },
+  {
+   "id": 988,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-1-deu/efd0b35345a96a8b.p0019.png (p. 20), with para. 2-3 on p. 19"
+  },
+  {
+   "id": 989,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-1-deu/efd0b35345a96a8b-full-text.txt lines 372-376 (note under para. 4)"
+  },
+  {
+   "id": 990,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-1-deu/efd0b35345a96a8b-full-text.txt lines 1182-1185 (p. 24)"
+  },
+  {
+   "id": 993,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-1-deu/efd0b35345a96a8b-full-text.txt lines 634-636"
+  },
+  {
+   "id": 994,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-1-deu/efd0b35345a96a8b-full-text.txt lines 777-779"
+  },
+  {
+   "id": 997,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-1-deu/efd0b35345a96a8b-full-text.txt lines 887-889"
+  },
+  {
+   "id": 1002,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-1-deu/4fe69f2d19d4a600-full-text.txt lines 3232-3234 (PDF p. 56), work named at lines 4738-4740"
+  },
+  {
+   "id": 1003,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-1-deu/4fe69f2d19d4a600-full-text.txt lines 3550-3559 (PDF p. 63)"
+  },
+  {
+   "id": 1011,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-2-topics-de/df8c04fbf53ffc69.p0070.png (p. 71); base of the percentages at text lines 2017-2020"
+  },
+  {
+   "id": 1012,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-2-topics-de/df8c04fbf53ffc69.p0070.png (p. 71); base of the percentages at text lines 2017-2020"
+  },
+  {
+   "id": 1014,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-2-topics-de/df8c04fbf53ffc69.p0070.png (p. 71); base of the percentages at text lines 2017-2020"
+  },
+  {
+   "id": 1016,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-2-topics-de/df8c04fbf53ffc69.p0071.png (p. 72); base of the percentages at text lines 2017-2020"
+  },
+  {
+   "id": 1017,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-2-topics-de/df8c04fbf53ffc69.p0071.png (p. 72); base of the percentages at text lines 2017-2020"
+  },
+  {
+   "id": 1028,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-2-topics-de/df8c04fbf53ffc69.p0083.png (p. 84); base of the percentages at text lines 2346-2348"
+  },
+  {
+   "id": 1030,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-2-topics-de/df8c04fbf53ffc69.p0083.png (p. 84); base of the percentages at text lines 2346-2348"
+  },
+  {
+   "id": 1031,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-2-topics-de/df8c04fbf53ffc69.p0083.png (p. 84); base of the percentages at text lines 2346-2348"
+  },
+  {
+   "id": 1032,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-2-topics-de/df8c04fbf53ffc69.p0083.png (p. 84); base of the percentages at text lines 2346-2348"
+  },
+  {
+   "id": 1033,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-2-topics-de/df8c04fbf53ffc69.p0083.png (p. 84); base of the percentages at text lines 2346-2348"
+  },
+  {
+   "id": 1034,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-2-topics-de/df8c04fbf53ffc69.p0083.png (p. 84); base of the percentages at text lines 2346-2348"
+  },
+  {
+   "id": 1037,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-2-topics-de/df8c04fbf53ffc69-full-text.txt lines 5444-5449 (p. 170)"
+  },
+  {
+   "id": 1038,
+   "ok": false,
+   "seen": "session_2026-12-23-research-run-2-topics-de/df8c04fbf53ffc69-full-text.txt lines 5528-5540 (pp. 171-172), list headed at line 5363",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that this figure is for users of a manual wheelchair only (list for aid group 2). Row 1039 has the same setting word for word and another figure, 1.85 m, for electric wheelchairs; nothing in the settings tells them apart.",
+     "correct": "outdoors, immediate surroundings of the dwelling, in front of objects of any kind, for users of a manual wheelchair; a square for turning, side length"
+    }
+   ]
+  },
+  {
+   "id": 1039,
+   "ok": false,
+   "seen": "session_2026-12-23-research-run-2-topics-de/df8c04fbf53ffc69-full-text.txt lines 6062-6070 (p. 181), list headed at line 5911",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that this figure is for users of an electric wheelchair or with a helper only (list for aid group 3). Row 1038 has the same setting word for word and another figure, 150 cm, for manual wheelchairs.",
+     "correct": "outdoors, immediate surroundings of the dwelling, in front of objects of any kind, for users of an electric wheelchair or with a helper; a square for turning, side length"
+    }
+   ]
+  },
+  {
+   "id": 1045,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-2-topics-de/df8c04fbf53ffc69.p0016.png (p. 17)"
+  },
+  {
+   "id": 1046,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-2-topics-de/df8c04fbf53ffc69.p0016.png (p. 17)"
+  },
+  {
+   "id": 1047,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-2-topics-de/c606ea552e72cbfc-full-text.txt lines 411-466 (printed p. 13)"
+  },
+  {
+   "id": 1051,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-2-topics-de/bd0a50393d7878ac-full-text.txt lines 408-411 (p. 10)"
+  },
+  {
+   "id": 1053,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-2-topics-de/bd0a50393d7878ac-full-text.txt lines 311-312 (p. 7, footnote 3)"
+  },
+  {
+   "id": 1054,
+   "ok": true,
+   "seen": "session_2026-12-23-research-run-2-topics-de/bd0a50393d7878ac-full-text.txt lines 717-721 (p. 18)"
+  },
+  {
+   "id": 1056,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-3-parameter/b00b847dba17bba0.p0010.png (page 11, blue text), colours explained on p0008.png"
+  },
+  {
+   "id": 1057,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-3-parameter/b00b847dba17bba0.p0009.png (page 10, red text)"
+  },
+  {
+   "id": 1059,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-3-parameter/b00b847dba17bba0-full-text.txt lines 60-64, 95, 130-134"
+  },
+  {
+   "id": 1060,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-3-parameter/b00b847dba17bba0-full-text.txt lines 305-376 (PDF pp. 7-8)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the limits the conclusion itself sets: height difference at most 50 mm, platform slope at most 6 %, and only for people with some experience of level boarding.",
+     "correct": "level boarding, with a height difference of at most 50 mm and a platform slope of at most 6 % along its length, for people with some experience of such boarding; conclusion of the Swiss Federal Office of Transport from its trial of 29 June 2017 with two testers who were not practised wheelchair users; no rollator was tried"
+    }
+   ]
+  },
+  {
+   "id": 1063,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-3-parameter/21b00e9c47232047-full-text.txt lines 1076-1093 (pp. 20-21)"
+  },
+  {
+   "id": 1064,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-3-parameter/21b00e9c47232047-full-text.txt lines 1961-1989 (p. 30)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that the report, and so its demand, covers platforms sloping more than 6 and up to 18 % along their length; \"loose\" is not in the source, which says only \"Überbrückungselemente\".",
+     "correct": "element that bridges the gap and height difference between vehicle and platform, where the platform slopes more than 6 and up to 18 % along its length; no height is given"
+    }
+   ]
+  },
+  {
+   "id": 3039,
+   "ok": false,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 705-710 (p. 13)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition in the same sentence (\"siempre y cuando, en estos casos, se asegure...\"): it is allowed only if at least 1.50 m remains between the sloped parts in the direction of walking.",
+     "correct": "sloped part between the carriageway and a refuge island raised up to 4 cm above it, provided at least 1.50 m remains between the sloped parts in the direction of walking"
+    }
+   ]
+  },
+  {
+   "id": 3040,
+   "ok": false,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 704-710 (p. 13)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition in the same sentence (\"siempre y cuando, en estos casos, se asegure...\"): it is allowed only if at least 1.50 m remains between the sloped parts in the direction of walking.",
+     "correct": "refuge island raised above the carriageway and joined to it by sloped parts, provided at least 1.50 m remains between them in the direction of walking"
+    }
+   ]
+  },
+  {
+   "id": 3041,
+   "ok": true,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 596 (p. 11)"
+  },
+  {
+   "id": 3042,
+   "ok": true,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 590-595 (p. 11)"
+  },
+  {
+   "id": 3044,
+   "ok": false,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 1003-1013 (p. 18)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that the clause binds only at least one in every ten (or part of ten) of those installed in each group, on urban stretches of beach; the setting reads as if it held for every one.",
+     "correct": "beside the bench of a changing room on an urban stretch of beach, at least one in every ten or part of ten in each group, to move over from a wheelchair; width"
+    }
+   ]
+  },
+  {
+   "id": 3045,
+   "ok": false,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 1014-1028 (pp. 18-19)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that the clause binds only at least one in every ten (or part of ten) of those installed in each group, on urban stretches of beach; the setting reads as if it held for every one.",
+     "correct": "beside the seat of an outdoor shower on an urban stretch of beach, at least one in every ten or part of ten in each group, to move over from a wheelchair; width"
+    }
+   ]
+  },
+  {
+   "id": 3046,
+   "ok": false,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 1003-1013 (p. 18)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that the clause binds only at least one in every ten (or part of ten) of those installed in each group, on urban stretches of beach; the setting reads as if it held for every one.",
+     "correct": "beside the bench of a changing room on an urban stretch of beach, at least one in every ten or part of ten in each group, to move over from a wheelchair; depth"
+    }
+   ]
+  },
+  {
+   "id": 3047,
+   "ok": false,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 1014-1028 (pp. 18-19)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that the clause binds only at least one in every ten (or part of ten) of those installed in each group, on urban stretches of beach; the setting reads as if it held for every one.",
+     "correct": "beside the seat of an outdoor shower on an urban stretch of beach, at least one in every ten or part of ten in each group, to move over from a wheelchair; depth"
+    }
+   ]
+  },
+  {
+   "id": 3048,
+   "ok": true,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 839-842 (p. 15)"
+  },
+  {
+   "id": 3049,
+   "ok": true,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 839-842 (p. 15)"
+  },
+  {
+   "id": 3050,
+   "ok": true,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 843-845 (p. 15)"
+  },
+  {
+   "id": 3051,
+   "ok": false,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 492-496, 522-525 (pp. 9-10)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out which stairs the article covers: outdoors, and by art. 15.1 those that are another way beside a ramp or lift of an accessible route (row 3054, same article, says so).",
+     "correct": "stair outdoors that is the way beside a ramp or lift of an accessible route: landing where the stair changes direction"
+    }
+   ]
+  },
+  {
+   "id": 3052,
+   "ok": true,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 324-326 (p. 6)"
+  },
+  {
+   "id": 3053,
+   "ok": true,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 382-387 (p. 7)"
+  },
+  {
+   "id": 3054,
+   "ok": true,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 492-496, 537-538 (pp. 9-10)"
+  },
+  {
+   "id": 3056,
+   "ok": true,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 1307-1312 (p. 24)"
+  },
+  {
+   "id": 3057,
+   "ok": false,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 461-463 (p. 9)",
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The source does not ask for 12 cm itself: \"siempre que\" makes it only the condition under which the 1.80 m width may be measured without deducting the handrails.",
+     "correct": "condition"
+    }
+   ]
+  },
+  {
+   "id": 3058,
+   "ok": false,
+   "seen": "session_2026-12-06-visual-aids-wayfinding/6c3b1865d0b18bd1-full-text.txt lines 492-501 (p. 9)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out which stairs the article covers: outdoors, and by art. 15.1 those that are another way beside a ramp or lift of an accessible route (row 3054, same article, says so).",
+     "correct": "handrail of a stair outdoors that is the way beside a ramp or lift of an accessible route, on each side, if the clear width of 1.20 m is to be measured from wall to wall"
+    },
+    {
+     "field": "role",
+     "problem": "The source does not ask for 12 cm itself: \"siempre que\" makes it only the condition under which the 1.20 m width may be measured without deducting the handrails.",
+     "correct": "condition"
+    }
+   ]
+  },
+  {
+   "id": 3067,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/a6c0daf8c1fdb9c7-full-text.txt lines 848-851 (PDF p. 18)"
+  },
+  {
+   "id": 3081,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 521-532 (p. 12)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"Habitable room\" in the source is narrowed to \"living room, bedroom\". The term is wider in the Australian building code (kitchen, dining room, study and others); that definition is not in the saved file, so the source's own term should stand.",
+     "correct": "doorway inside a home that leads to, or is on the way to, any habitable room or the laundry on the ground or entry level, to the garage or carport of the step-free path, to the one toilet on that level or to the one shower, on whatever floor"
+    }
+   ]
+  },
+  {
+   "id": 3082,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 539-545 (p. 12)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"Habitable room\" in the source is narrowed to \"living room, bedroom\". The term is wider in the Australian building code (kitchen, dining room, study and others); that definition is not in the saved file, so the source's own term should stand.",
+     "correct": "doorway inside a home, rounded or bevelled lip; leading to, or on the way to, any habitable room or the laundry on the ground or entry level, to the garage or carport of the step-free path, to the one toilet on that level or to the one shower, on whatever floor"
+    }
+   ]
+  },
+  {
+   "id": 3083,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 554-566 (p. 12)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "\"Habitable room\" in the source is narrowed to \"living room, bedroom\". The term is wider in the Australian building code (kitchen, dining room, study and others); that definition is not in the saved file, so the source's own term should stand. It also leaves out the exception for a stairway on the way to a shower on another level.",
+     "correct": "corridor inside a home that is connected to a doorway leading to, or on the way to, any habitable room or the laundry on the ground or entry level, to the garage or carport of the step-free path, to the one toilet on that level or to the one shower, on whatever floor; not a stairway on the way to a shower on another level; skirting, door hardware and sockets not counted"
+    }
+   ]
+  },
+  {
+   "id": 3085,
+   "ok": false,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 539-551 (p. 12)",
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Reads as if it held for every inside doorway; clause 3.2 covers only doorways subject to 3.1 (rows 3081 and 3082 name them).",
+     "correct": "ramped threshold of a doorway inside a home, no deeper than the door jamb; doorway leading to, or on the way to, any habitable room or the laundry on the ground or entry level, to the garage or carport of the step-free path, to the one toilet on that level or to the one shower, on whatever floor"
+    }
+   ]
+  },
+  {
+   "id": 3086,
+   "ok": true,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 481-502 (pp. 10-11)"
+  },
+  {
+   "id": 3088,
+   "ok": null,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 763-772 (p. 17), labels only",
+   "why": "The figure stands only in the drawing Figure 6.2b. No PDF or page picture is held; the text file gives the labels in a row (\"225 mm min. / 900 mm / Top of bath / 600 mm / Side of bath\") and does not show which length each one marks."
+  },
+  {
+   "id": 3089,
+   "ok": null,
+   "seen": "session_2026-12-24-research-run-10-australia/444af218b645aead-full-text.txt lines 763-772 (p. 17), labels only",
+   "why": "The figure stands only in the drawing Figure 6.2b. No PDF or page picture is held; the text file gives the labels in a row (\"225 mm min. / 900 mm / Top of bath / 600 mm / Side of bath\") and does not show which length each one marks."
+  }
+ ]
+}
