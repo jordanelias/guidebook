@@ -10608,3 +10608,9 @@ OD-180 STATUS: REFERRED BACK TO THE OWNER
 - **OD-181: what grade does such a statement take?** The case is REF-01185, the February 2026 statement of the British Association of Teachers of Deaf Children and Young People on classroom acoustics (empty-room noise at most 35 dB(A), reverberation at most 0.4 s, speech 20 dB above noise). It rests on a consultation and professional judgement, follows a 2025 survey whose results it does not give, and is not an organisation of deaf people. The tier rules name "professional-body standards" at tier 2, whose stream is "named-organisation evidence-based standards", and professional-body design guides at tier 5. Options: (a) tier 2; (b) tier 5; (c) tier 2 where the document names its studies or gives its results, tier 5 where it does not. It also decides the statements of two American associations held as candidates 654 and 655. Recommendation of the adjudicator and the recorder: (c). Held at tier 5 meanwhile. Publications of disability organisations are not touched. Full draft: `scratchpad/session_2026-12-24-research-run-11-topics-en/qc-report.md`.
 
 OD-181 STATUS: REFERRED BACK TO THE OWNER
+
+## Registration 2026-12-25 — OD-182: what grade does a conference paper take when nothing says it was reviewed?
+
+- **OD-182: what grade does such a paper take?** The case is REF-01194, a 2017 German conference paper (Weißgerber and others) on echo and cochlear implants. Nothing in it or in what was retrieved says that it was reviewed. Recommendation of the adjudicator and the recorder: grey, tier 3, and it is held so meanwhile. Full account: the session record and quality-control report of research run 13.
+
+OD-182 STATUS: REFERRED BACK TO THE OWNER
