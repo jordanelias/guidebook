@@ -47,15 +47,21 @@ on:
   workflow_dispatch:
 
 # A newer push to the same PR cancels the run still in flight for the older head:
-# only the latest head's result is ever read. Pushes to main are never cancelled.
+# only the latest head's result is ever read. A push to main gets a group of its own
+# (its commit), so none is ever cancelled: in a shared group GitHub replaces a QUEUED
+# run with a newer one whatever cancel-in-progress says, and three merges to main went
+# unchecked that way between 2026-12-15 and 2026-12-24.
 # This saves runner time; it does NOT stop PR-activity wake-ups, since a cancelled
 # run still completes a check suite. That is CLAUDE.md rule 9's job.
 concurrency:
-  group: ci-${{ github.event.pull_request.number || github.ref }}
+  group: ci-${{ github.event.pull_request.number || github.sha }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 env:
   GUIDEBOOK_DB_PATH: data/guidebook.db
+  # One Python for every job, the one the cloud sessions run. A lower one here let a test
+  # file that parsed in every session fail to parse in CI for a month, as an advisory.
+  PYTHON_VERSION: "3.13"
 
 jobs:
 
@@ -71,7 +77,7 @@ jobs:
           fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
+          python-version: ${{ env.PYTHON_VERSION }}
       - name: Install PyYAML
         run: pip install PyYAML --quiet
 
@@ -129,7 +135,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with: {python-version: "3.11"}
+        with: {python-version: "${{ env.PYTHON_VERSION }}"}
       - run: pip install PyYAML --quiet
       - run: python3 scripts/run_checks.py --battery syntax --kinds "${{ needs.classify.outputs.kinds }}" --github
 
@@ -141,7 +147,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with: {python-version: "3.11"}
+        with: {python-version: "${{ env.PYTHON_VERSION }}"}
       - run: pip install PyYAML --quiet
       - run: python3 scripts/run_checks.py --battery structure --kinds "${{ needs.classify.outputs.kinds }}" --github
 
@@ -153,7 +159,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with: {python-version: "3.12"}
+        with: {python-version: "${{ env.PYTHON_VERSION }}"}
       - run: pip install PyYAML --quiet
       - run: python3 scripts/run_checks.py --battery data --kinds "${{ needs.classify.outputs.kinds }}" --github
 
@@ -165,7 +171,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with: {python-version: "3.12"}
+        with: {python-version: "${{ env.PYTHON_VERSION }}"}
       - run: pip install PyYAML --quiet
       - run: python3 scripts/run_checks.py --battery db_integrity --kinds "${{ needs.classify.outputs.kinds }}" --github
 
@@ -177,8 +183,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with: {python-version: "3.11"}
-      - run: pip install -r requirements.txt --quiet
+        with: {python-version: "${{ env.PYTHON_VERSION }}"}
+      # The dependency list is read from the registry's `batteries:` blocks, never typed here.
+      - run: pip install PyYAML --quiet && bash .claude/hooks/ensure-deps.sh
       - run: python3 scripts/run_checks.py --battery tests --kinds "${{ needs.classify.outputs.kinds }}" --github
 
   schema:
@@ -189,8 +196,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with: {python-version: "3.11"}
-      - run: pip install -r requirements.txt --quiet
+        with: {python-version: "${{ env.PYTHON_VERSION }}"}
+      # The dependency list is read from the registry's `batteries:` blocks, never typed here.
+      - run: pip install PyYAML --quiet && bash .claude/hooks/ensure-deps.sh
       - run: python3 scripts/run_checks.py --battery schema --kinds "${{ needs.classify.outputs.kinds }}" --github
 
   governance:
@@ -207,8 +215,9 @@ jobs:
       - uses: actions/checkout@v4
         with: {fetch-depth: 0}
       - uses: actions/setup-python@v5
-        with: {python-version: "3.11"}
-      - run: pip install -r requirements.txt --quiet
+        with: {python-version: "${{ env.PYTHON_VERSION }}"}
+      # The dependency list is read from the registry's `batteries:` blocks, never typed here.
+      - run: pip install PyYAML --quiet && bash .claude/hooks/ensure-deps.sh
       - run: python3 scripts/run_checks.py --battery governance --kinds "${{ needs.classify.outputs.kinds }}" --github
 
   attestation:
@@ -227,8 +236,9 @@ jobs:
       - uses: actions/checkout@v4
         with: {fetch-depth: 0}
       - uses: actions/setup-python@v5
-        with: {python-version: "3.11"}
-      - run: pip install PyYAML jsonschema --quiet
+        with: {python-version: "${{ env.PYTHON_VERSION }}"}
+      # The dependency list is read from the registry's `batteries:` blocks, never typed here.
+      - run: pip install PyYAML --quiet && bash .claude/hooks/ensure-deps.sh
       - run: python3 scripts/run_checks.py --battery attestation --kinds "${{ needs.classify.outputs.kinds }}" --github
 
   research:
@@ -239,8 +249,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with: {python-version: "3.12"}
-      - run: pip install -r requirements.txt jsonschema --quiet
+        with: {python-version: "${{ env.PYTHON_VERSION }}"}
+      # The dependency list is read from the registry's `batteries:` blocks, never typed here.
+      - run: pip install PyYAML --quiet && bash .claude/hooks/ensure-deps.sh
       - run: python3 scripts/run_checks.py --battery research --kinds "${{ needs.classify.outputs.kinds }}" --github
 
   commit-msg:
@@ -253,7 +264,7 @@ jobs:
       - uses: actions/checkout@v4
         with: {fetch-depth: 2}
       - uses: actions/setup-python@v5
-        with: {python-version: "3.11"}
+        with: {python-version: "${{ env.PYTHON_VERSION }}"}
 
       - name: Commit message format
         run: python3 scripts/ci_helpers/check_commit_msg.py
