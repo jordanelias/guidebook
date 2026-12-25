@@ -1,0 +1,255 @@
+{
+ "rows": [
+  {
+   "id": 407,
+   "ok": true
+  },
+  {
+   "id": 408,
+   "ok": true
+  },
+  {
+   "id": 409,
+   "ok": true
+  },
+  {
+   "id": 410,
+   "ok": true
+  },
+  {
+   "id": 5099,
+   "ok": true
+  },
+  {
+   "id": 5100,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The quote itself names the group; the row says it is only inferred from context (rows such as 5102 and 5117 with the same words say named_in_text).",
+     "correct": "BLIND (named_in_text): vision impaired people"
+    }
+   ]
+  },
+  {
+   "id": 5101,
+   "ok": true
+  },
+  {
+   "id": 5102,
+   "ok": true
+  },
+  {
+   "id": 5103,
+   "ok": true
+  },
+  {
+   "id": 5104,
+   "ok": true
+  },
+  {
+   "id": 5105,
+   "ok": true
+  },
+  {
+   "id": 5106,
+   "ok": true
+  },
+  {
+   "id": 5107,
+   "ok": true
+  },
+  {
+   "id": 5108,
+   "ok": true
+  },
+  {
+   "id": 5109,
+   "ok": true
+  },
+  {
+   "id": 5110,
+   "ok": true
+  },
+  {
+   "id": 5111,
+   "ok": true
+  },
+  {
+   "id": 5112,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source says 'all vehicle crossovers' (2.5.4 names filling stations, shopping parades, supermarkets and car parks as well as homes). 'To reach a home or yard' narrows it. 'Instead' is not in the source: the 25 mm is asked for at all crossovers, and busy ones are further to be treated as uncontrolled crossings.",
+     "correct": "between the road and any place where vehicles cross the footway to reach a property, such as a home, filling station, shop or car park; those with much traffic should be treated as uncontrolled crossings at a side street"
+    }
+   ]
+  },
+  {
+   "id": 5113,
+   "ok": true
+  },
+  {
+   "id": 5114,
+   "ok": true
+  },
+  {
+   "id": 5115,
+   "ok": true
+  },
+  {
+   "id": 5116,
+   "ok": true
+  },
+  {
+   "id": 5117,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out 'where possible', and that the duty is on local authorities to encourage utility companies, not a flat requirement on the covers.",
+     "correct": "covers over pipes and cables within the blister surface; where possible; local authorities should encourage utility companies to do so"
+    }
+   ]
+  },
+  {
+   "id": 5118,
+   "ok": true
+  },
+  {
+   "id": 5119,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The value reads 'any situation' and the setting gives examples only. The condition that bounds it is left out: where vision impaired people need to be warned of a hazard and advised to proceed with caution.",
+     "correct": "corduroy surface, where blind people and people who see badly need to be warned of a hazard and told to go on with care: for example at the top and bottom of steps, at the foot of a ramp to an on-street tram platform and of no other ramp, at a railway level crossing, where people could walk onto a railway platform unawares, where a footway passes into a route shared with cyclists"
+    }
+   ]
+  },
+  {
+   "id": 5120,
+   "ok": true
+  },
+  {
+   "id": 5121,
+   "ok": true
+  },
+  {
+   "id": 5122,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception in the same list (3.4.1, last point on p. 46): on landings between flights with a continuous handrail the surface is not needed, unless people can come to the steps by way of a landing.",
+     "correct": "corduroy surface at a flight of steps; not needed on landings between flights where a continuous handrail runs on, unless people can come to the steps by way of a landing"
+    }
+   ]
+  },
+  {
+   "id": 5123,
+   "ok": true
+  },
+  {
+   "id": 5124,
+   "ok": true
+  },
+  {
+   "id": 5125,
+   "ok": true
+  },
+  {
+   "id": 5126,
+   "ok": true
+  },
+  {
+   "id": 5127,
+   "ok": true
+  },
+  {
+   "id": 5128,
+   "ok": true
+  },
+  {
+   "id": 5129,
+   "ok": true
+  },
+  {
+   "id": 5130,
+   "ok": true
+  },
+  {
+   "id": 5131,
+   "ok": true
+  },
+  {
+   "id": 5132,
+   "ok": true
+  },
+  {
+   "id": 5133,
+   "ok": true
+  },
+  {
+   "id": 5134,
+   "ok": true
+  },
+  {
+   "id": 5135,
+   "ok": true
+  },
+  {
+   "id": 5136,
+   "ok": true
+  },
+  {
+   "id": 5137,
+   "ok": true
+  },
+  {
+   "id": 5138,
+   "ok": true
+  },
+  {
+   "id": 5139,
+   "ok": true
+  },
+  {
+   "id": 5140,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "2.5.5",
+   "page": 39,
+   "quote": "Where the carriageway has been raised to the level of the footway, the blister surface should be installed on the footway.",
+   "what": "Blister surface wherever a road is raised to footway level; 5115 holds only the limit to main crossing points on long raised stretches."
+  },
+  {
+   "clause": "3.2",
+   "page": 44,
+   "quote": "It is normally buff coloured, but can be any colour, other than red, that achieves good visual contrast with the surrounding area.",
+   "what": "Colour and contrast of the corduroy surface; held for the blister (5067) and guidance path (5158) only."
+  },
+  {
+   "clause": "4.2",
+   "page": 52,
+   "quote": "It is normally buff coloured, but can be any colour, other than red, that achieves good tonal and colour contrast with the surrounding area.",
+   "what": "Colour and contrast of the lozenge surface at on-street platforms."
+  },
+  {
+   "clause": "4.3",
+   "page": 53,
+   "quote": "This surface should be used on all on-street tram or other LRT platform edges. It should not be used on off-street platforms, where a different surface is required (see Section 7).",
+   "what": "Duty to lay the lozenge surface at every on-street platform edge, and never off-street; rows hold only its measures."
+  },
+  {
+   "clause": "7.2",
+   "page": 76,
+   "quote": "It can be any colour other than red but should provide good tonal contrast with the materials used for the platform and platform edge.",
+   "what": "Colour and contrast of the off-street platform warning surface."
+  }
+ ]
+}

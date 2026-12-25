@@ -1,0 +1,638 @@
+{
+"e5278": {
+"extraction_id": 5278,
+"field": "echo_of",
+"old": "Kanakri 2014; Kanakri and others 2017",
+"new": "Kanakri 2014; Kanakri and others 2017 (REF-01221); Black and others 2022 (REF-00589)",
+"changed": true,
+"dry_run": false
+},
+"e5279": {
+"extraction_id": 5279,
+"field": "echo_of",
+"old": "Kanakri 2014; Kanakri and others 2017",
+"new": "Kanakri 2014; Kanakri and others 2017 (REF-01221); Black and others 2022 (REF-00589)",
+"changed": true,
+"dry_run": false
+},
+"e5282": {
+"extraction_id": 5282,
+"field": "echo_of",
+"old": "Kanakri 2014; Kanakri and others 2017",
+"new": "Kanakri 2014; Kanakri and others 2017 (REF-01221); Black and others 2022 (REF-00589)",
+"changed": true,
+"dry_run": false
+},
+"t5278": {
+"extraction_id": 5278,
+"field": "root_type",
+"old": "measurement_primary",
+"new": "untraced",
+"changed": true,
+"dry_run": false
+},
+"s5278": {
+"table": "source_value_extractions",
+"extraction_id": 5278,
+"was": {
+"setting": "schools for autistic children"
+},
+"now": {
+"setting": "schools: a level suggested by a study of noise and autistic children, as this paper reports it"
+},
+"dry_run": false
+},
+"s5279": {
+"table": "source_value_extractions",
+"extraction_id": 5279,
+"was": {
+"setting": "schools for autistic children: levels above this were found to go with aggressive behaviour"
+},
+"now": {
+"setting": "schools: in a study of autistic children, as this paper reports it, levels above this went together with aggressive behaviour"
+},
+"dry_run": false
+},
+"e5280": {
+"extraction_id": 5280,
+"field": "echo_of",
+"old": "Kanakri and others 2017",
+"new": "Kanakri and others 2017 (REF-01221)",
+"changed": true,
+"dry_run": false
+},
+"e5281": {
+"extraction_id": 5281,
+"field": "echo_of",
+"old": "Kanakri and others 2017",
+"new": "Kanakri and others 2017 (REF-01221)",
+"changed": true,
+"dry_run": false
+},
+"e5263": {
+"extraction_id": 5263,
+"field": "echo_of",
+"old": "Chidiac and Reda 2025, \"True\" Accessibility Barriers of Heritage Buildings",
+"new": "Chidiac and Reda 2025, \"True\" Accessibility Barriers of Heritage Buildings (REF-01220)",
+"changed": true,
+"dry_run": false
+},
+"e5053": {
+"extraction_id": 5053,
+"field": "echo_of",
+"old": "Arrêté du 15 janvier 2007",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"m1070": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"out5205": {
+"extraction_id": 5205,
+"retired": true,
+"retired_at": "2026-12-25 04:30",
+"dry_run": false
+},
+"qc.ridge": {
+"extraction_id": 5329,
+"ref_id": "REF-01215",
+"parameter_id": 112,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 18457,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 18458,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 18459,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "The ridge between the hallway and the elevator floor was just too high",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+676
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"qc.ridge.P.d450": {
+"link_id": 18460,
+"extraction_id": 5329,
+"lens": "icf_code",
+"code": "d450",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"qc.ridge.P.A-STABLE": {
+"link_id": 18461,
+"extraction_id": 5329,
+"lens": "needs_code",
+"code": "A-STABLE",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"COM",
+"MOB",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"out5202": {
+"extraction_id": 5202,
+"retired": true,
+"retired_at": "2026-12-25 04:30",
+"dry_run": false
+},
+"qc.narrow": {
+"extraction_id": 5330,
+"ref_id": "REF-01215",
+"parameter_id": null,
+"provision_term_id": "TERM-387",
+"lens": [
+{
+"link_id": 18462,
+"lens": "identity_code",
+"code": "MOB"
+},
+{
+"link_id": 18463,
+"lens": "icf_code",
+"code": "d465"
+},
+{
+"link_id": 18464,
+"lens": "needs_code",
+"code": "A-REACH"
+}
+],
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"claim_type": "qualitative",
+"claimed_value": "very narrow and only half open",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+677
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"qc.narrow.C.ID": {
+"link_id": 18465,
+"extraction_id": 5330,
+"lens": "identity_code",
+"code": "ID",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"ID"
+],
+"dry_run": false
+},
+"qc.narrow.C.b164": {
+"link_id": 18466,
+"extraction_id": 5330,
+"lens": "icf_code",
+"code": "b164",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"ID"
+],
+"dry_run": false
+},
+"qc.narrow.C.A-PLAIN": {
+"link_id": 18467,
+"extraction_id": 5330,
+"lens": "needs_code",
+"code": "A-PLAIN",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID",
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB",
+"ID"
+],
+"dry_run": false
+},
+"out5248": {
+"extraction_id": 5248,
+"retired": true,
+"retired_at": "2026-12-25 04:30",
+"dry_run": false
+},
+"qc.app": {
+"extraction_id": 5331,
+"ref_id": "REF-01215",
+"parameter_id": null,
+"provision_term_id": "TERM-501",
+"lens": [
+{
+"link_id": 18468,
+"lens": "identity_code",
+"code": "ID"
+},
+{
+"link_id": 18469,
+"lens": "icf_code",
+"code": "b164"
+},
+{
+"link_id": 18470,
+"lens": "needs_code",
+"code": "A-PLAIN"
+}
+],
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID"
+],
+"claim_type": "qualitative",
+"claimed_value": "that can only be used if you have a smartphone and if you know how to use an app",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+678
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"out5317": {
+"extraction_id": 5317,
+"retired": true,
+"retired_at": "2026-12-25 04:30",
+"dry_run": false
+},
+"qc.payb": {
+"extraction_id": 5332,
+"ref_id": "REF-01215",
+"parameter_id": null,
+"provision_term_id": "TERM-380",
+"lens": [
+{
+"link_id": 18471,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 18472,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 18473,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "not accessible (no braille or voice description)",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+679
+],
+"siblings_for_this_subject": 0,
+"dry_run": false
+},
+"qc.ladd": {
+"extraction_id": 5333,
+"ref_id": "REF-01070",
+"parameter_id": 121,
+"provision_term_id": null,
+"lens": [
+{
+"link_id": 18474,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 18475,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 18476,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "numerical",
+"claimed_value": "2400",
+"figure_role": "claim",
+"comparator": "=",
+"relation_ids": [],
+"siblings_for_this_subject": 26,
+"dry_run": false
+},
+"qc.lock": {
+"extraction_id": 5334,
+"ref_id": "REF-01214",
+"parameter_id": null,
+"provision_term_id": "TERM-128",
+"lens": [
+{
+"link_id": 18477,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 18478,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 18479,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "there was no information at all",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+680
+],
+"siblings_for_this_subject": 7,
+"dry_run": false
+},
+"qc.police": {
+"extraction_id": 5335,
+"ref_id": "REF-01214",
+"parameter_id": null,
+"provision_term_id": "TERM-128",
+"lens": [
+{
+"link_id": 18480,
+"lens": "identity_code",
+"code": "DEAF"
+},
+{
+"link_id": 18481,
+"lens": "icf_code",
+"code": "b230"
+},
+{
+"link_id": 18482,
+"lens": "needs_code",
+"code": "A-NOSOUND"
+}
+],
+"identities_proposed": [
+"DEAF"
+],
+"identities_written": [
+"DEAF"
+],
+"claim_type": "qualitative",
+"claimed_value": "The police made verbal announcements of what to do but they didn’t hear it",
+"figure_role": "finding",
+"comparator": null,
+"relation_ids": [
+681
+],
+"siblings_for_this_subject": 8,
+"dry_run": false
+},
+"g1006": {
+"table": "gaps",
+"gap_id": "GAP-1006",
+"was": {
+"description": "Measures of the British guidance on tactile paving (REF-01070), read whole on 2026-12-25, that no parameter holds: the width of bars and the space between them (corduroy 20 mm wide, 50 mm from middle to middle; divided cycle path 30 and 70 mm apart; guidance path 35 and 45 mm apart), the size of a lozenge (150 by 83 mm, 50 mm apart), the width of a stud (about 25 mm at the foot, figure 2), the straight length of kerb beyond a corner by which people line themselves up (900 to 1000 mm, 2.3.2), the length of the stem (5 m is enough in most cases), how far the field runs beyond a stair at each side (400 mm), its width at a level crossing without a footway (1200 mm), and the gap between bars and stem (at least 400 mm). The last four stand in words."
+},
+"now": {
+"description": "Measures of the British guidance on tactile paving (REF-01070), read whole on 2026-12-25, that no parameter holds: the width of bars and the space between them (corduroy 20 mm wide, 50 mm from middle to middle; divided cycle path 30 and 70 mm apart; guidance path 35 and 45 mm apart), the size of a lozenge (150 by 83 mm, 50 mm apart), the width of a stud (about 25 mm at the foot, figure 2), the distance of the outer row of studs from the edge of the slab (33 mm, figure 2), the least thickness of a slab (50 mm, figure 2), the straight length of kerb beyond a corner by which people line themselves up (900 to 1000 mm, 2.3.2), the length of the stem (5 m is enough in most cases), how far the field runs beyond a stair at each side (400 mm), its width at a level crossing without a footway (1200 mm), and the gap between bars and stem (at least 400 mm). The last four stand in words."
+},
+"dry_run": false
+},
+"l5175": {
+"link_id": 17888,
+"extraction_id": 5175,
+"retired": true,
+"dry_run": false
+},
+"l5176": {
+"link_id": 17893,
+"extraction_id": 5176,
+"retired": true,
+"dry_run": false
+},
+"l5177": {
+"link_id": 17898,
+"extraction_id": 5177,
+"retired": true,
+"dry_run": false
+},
+"l5179": {
+"link_id": 17908,
+"extraction_id": 5179,
+"retired": true,
+"dry_run": false
+},
+"l5180": {
+"link_id": 17913,
+"extraction_id": 5180,
+"retired": true,
+"dry_run": false
+},
+"l5182": {
+"link_id": 17927,
+"extraction_id": 5182,
+"retired": true,
+"dry_run": false
+},
+"l5186": {
+"link_id": 17943,
+"extraction_id": 5186,
+"retired": true,
+"dry_run": false
+},
+"l5187": {
+"link_id": 17948,
+"extraction_id": 5187,
+"retired": true,
+"dry_run": false
+},
+"l5188": {
+"link_id": 17953,
+"extraction_id": 5188,
+"retired": true,
+"dry_run": false
+},
+"l5189": {
+"link_id": 17958,
+"extraction_id": 5189,
+"retired": true,
+"dry_run": false
+},
+"l5190": {
+"link_id": 17963,
+"extraction_id": 5190,
+"retired": true,
+"dry_run": false
+},
+"l5327": {
+"link_id": 18451,
+"extraction_id": 5327,
+"retired": true,
+"dry_run": false
+},
+"l5328": {
+"link_id": 18456,
+"extraction_id": 5328,
+"retired": true,
+"dry_run": false
+},
+"g1011": {
+"table": "gaps",
+"gap_id": "GAP-1011",
+"was": {
+"description": "Deafblind people in Canada, in English: one search on 2026-12-25 listed nothing by or about them. In REF-01214 about a tenth of the people interviewed are deafblind, and what they said is seldom told apart. One search, judged from titles: thin, not absent."
+},
+"now": {
+"description": "Deafblind people in Canada, in English: one search on 2026-12-25 listed nothing by or about them. In REF-01214 about a tenth of the people interviewed are deafblind, and what they said is seldom told apart. The report tells that some of them were interviewed by tactile sign language, yet what it asks of buildings is seen: light alarms, visual announcements, text messages. An alarm or a message that can be felt is not named; what deafblind people who rely on touch need in an emergency is to be sought elsewhere. One search, judged from titles: thin, not absent."
+},
+"dry_run": false
+},
+"e5287": {
+"extraction_id": 5287,
+"field": "echo_of",
+"old": null,
+"new": "guidelines for autism-friendly buildings",
+"changed": true,
+"dry_run": false
+},
+"e5288": {
+"extraction_id": 5288,
+"field": "echo_of",
+"old": null,
+"new": "guidelines for autism-friendly buildings",
+"changed": true,
+"dry_run": false
+},
+"e5289": {
+"extraction_id": 5289,
+"field": "echo_of",
+"old": null,
+"new": "guidelines for autism-friendly buildings",
+"changed": true,
+"dry_run": false
+},
+"con69": {
+"table": "connections",
+"con_id": "CON-0069",
+"was": {
+"description": "A tactile field warns in time only if its depth and its distance from the danger are taken together. The British guidance gives 400 mm before the first step with 800 mm of field, 400 mm before the barrier of a level crossing with 400 or 800 mm of field, and at least 500 mm before a platform edge with 400 mm of field; each time the reason given is time to slow down or stop."
+},
+"now": {
+"description": "A tactile field warns in time only if its depth and its distance from the danger are taken together. The British guidance gives 400 mm before the first step with 800 mm of field, or 400 mm of field where people must turn to meet the steps, 400 mm before the barrier of a level crossing with 400 or 800 mm of field, and at least 500 mm before a platform edge with 400 mm of field; each time the reason given is time to slow down or stop."
+},
+"dry_run": false
+},
+"c9": {
+"updated": "CONF-0009"
+},
+"p5282": {
+"extraction_id": 5282,
+"field": "extraction_status",
+"old": "verified",
+"new": "preliminary",
+"changed": true,
+"dry_run": false
+}
+}

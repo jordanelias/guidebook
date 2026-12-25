@@ -1,0 +1,41 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-25-research-run-16-can-en",
+ "artifact": "sessions/session_2026-12-25-research-run-16-can-en.md",
+ "doctrine_sha": "963d3ee",
+ "rules_in_scope": [
+  "adherence-logging-and-attestation"
+ ],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-25-research-run-16-can-en.md",
+   "reason": "The record covers one research run on Canada in English: fourteen web searches and one look in a citation index, each planned before it was fired, three sources read whole and judged, two of them newly admitted, every row read by another instance, one independent critic (adversarial pass 41), and an adjudication by an instance that wrote none of the first rows, with every decision recorded."
+  }
+ },
+ "deviations": [
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The national standard and the national code of the jurisdiction were searched for and not read: one site refuses this environment, the other text did not come up."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "All web searches used one general engine and were judged from titles, one search for most kinds owed."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "Two cells of a lead were changed by hand, because no verb corrects them; both are logged."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "A request with a dummy number was sent once to a citation index without a plan; it looked for nothing and is not logged as a search."
+  },
+  {
+   "rule": "adherence-logging-and-attestation",
+   "reason": "The repairs were read by another instance but not by a second critic."
+  }
+ ],
+ "bias_direction": "Most rows come from one British guidance on paving for blind people, so the run says more of streets and platforms than of the inside of buildings, and more of Britain than of Canada. The Canadian rows are what deaf signers and five people with developmental disabilities said; wheelchair users and blind people in Canada are not heard.",
+ "independent_reviewer_counterclaim": "The strongest objection is that figures on noise which the paper only reports were typed as measurements, one of them being advice, and that light alarms were linked to deafblind people's need for touch, which the report never does.",
+ "verdict": "DEVIATION-LOGGED"
+}

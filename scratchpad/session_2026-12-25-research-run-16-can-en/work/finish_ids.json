@@ -1,0 +1,72 @@
+{
+"d862": {
+"finding_id": 862,
+"disposition": "REJECTED",
+"disposition_ref": "The files are left out of the repository on purpose (the owner, 2026-11-06: the retrieval log says where a source came from); the log has the address, time, size and checksum of the order. Two instances of run 15 opened it and agree on what it says of stairs. Two new attempts to fetch it today failed as the critic's did, so it was not read a third time. The rows stay preliminary. Row 5053 is dealt with under finding 877.",
+"disposed_by_session": "session_2026-12-25-research-run-16-can-en",
+"disposed_at": "2026-12-25 04:32"
+},
+"d863": {
+"finding_id": 863,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261225043219_2026-12-25-research-run-16-can-en.sql",
+"disposed_by_session": "session_2026-12-25-research-run-16-can-en",
+"disposed_at": "2026-12-25 04:32"
+},
+"d864": {
+"finding_id": 864,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261225043219_2026-12-25-research-run-16-can-en.sql",
+"disposed_by_session": "session_2026-12-25-research-run-16-can-en",
+"disposed_at": "2026-12-25 04:32"
+},
+"d865": {
+"finding_id": 865,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261225043219_2026-12-25-research-run-16-can-en.sql",
+"disposed_by_session": "session_2026-12-25-research-run-16-can-en",
+"disposed_at": "2026-12-25 04:32"
+},
+"d866": {
+"finding_id": 866,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261225043219_2026-12-25-research-run-16-can-en.sql",
+"disposed_by_session": "session_2026-12-25-research-run-16-can-en",
+"disposed_at": "2026-12-25 04:32"
+},
+"d868": {
+"finding_id": 868,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261225043219_2026-12-25-research-run-16-can-en.sql",
+"disposed_by_session": "session_2026-12-25-research-run-16-can-en",
+"disposed_at": "2026-12-25 04:32"
+},
+"d869": {
+"finding_id": 869,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261225043219_2026-12-25-research-run-16-can-en.sql",
+"disposed_by_session": "session_2026-12-25-research-run-16-can-en",
+"disposed_at": "2026-12-25 04:32"
+},
+"d877": {
+"finding_id": 877,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261225043219_2026-12-25-research-run-16-can-en.sql",
+"disposed_by_session": "session_2026-12-25-research-run-16-can-en",
+"disposed_at": "2026-12-25 04:32"
+},
+"d879": {
+"finding_id": 879,
+"disposition": "REPAIRED",
+"disposition_ref": "scripts/migrations/data_20261225043219_2026-12-25-research-run-16-can-en.sql",
+"disposed_by_session": "session_2026-12-25-research-run-16-can-en",
+"disposed_at": "2026-12-25 04:32"
+},
+"close": {
+"pass_id": 41,
+"closed_at": "2026-12-25 04:32",
+"findings": 18,
+"unresolved": {},
+"database_only": {}
+}
+}

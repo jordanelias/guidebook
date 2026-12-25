@@ -1,0 +1,38 @@
+{
+ "862": {
+  "disposition": "REJECTED",
+  "reason": "The files are left out of the repository on purpose (the owner, 2026-11-06: the retrieval log says where a source came from); the log has the address, time, size and checksum of the order. Two instances of run 15 opened it and agree on what it says of stairs. Two new attempts to fetch it today failed as the critic's did, so it was not read a third time. The rows stay preliminary. Row 5053 is dealt with under finding 877."
+ },
+ "863": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. REF-01070 names Inclusive Mobility twice and gives no year. The year is emptied and the note says so; no verb reaches this table, so both cells were changed by hand and logged."
+ },
+ "864": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted in part. The depth of 2400 mm at this crossing now has its row (5333). Row 5152 stands: its quote prints '2400m', its setting and GAP-1007 say so, and drawing 27 confirms 2400 mm. The cell for the source's wording was tried and refused: it is only for figures not written in numerals."
+ },
+ "865": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted in part. The 33 mm from stud to edge and the slab of at least 50 mm are now named in GAP-1006. The rest was already held in words, or named in GAP-1006 and GAP-1012, for want of a unit or a parameter. The 25 mm of figure 2 is the width of the stud at its foot, as the gap says, not at its top. The row on ventilation stays a finding: the authors ask that the figure be compared, not adopted."
+ },
+ "866": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. Row 5205 is withdrawn and written again as 5329 with 'Participant 3'."
+ },
+ "868": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. Rows 5278 and 5282 are both untraced and name the same three works, with the number of the lead REF-01221 and of the held review REF-00589. No root number can be given: the cell takes held sources only, and which of the three works gives the level is not said. Neither row counts as an independent root."
+ },
+ "869": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted for 5278: a level that is advised is not a measurement; it is untraced now and its setting says it is a suggestion. Disputed for 5279, 5280, 5281 and 5263: the project's rule is that a study's result told at second hand is a finding with the study's own root type, and these are results of studies. They name the leads REF-01221 and REF-01220 now, and count as no root."
+ },
+ "877": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The sheet names no rule for this line, and the clause of the order with the same word is about slopes. The order is taken out of the cell; the note keeps the account."
+ },
+ "879": {
+  "disposition": "REPAIRED",
+  "reason": "Accepted. The bibliography of REF-01070 was read whole (10 entries) and its mining is recorded. The status cell for data capture has no such verb and is left alone."
+ }
+}

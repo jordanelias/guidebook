@@ -1,0 +1,436 @@
+{
+ "rows": [
+  {
+   "id": 5192,
+   "ok": true
+  },
+  {
+   "id": 5193,
+   "ok": true
+  },
+  {
+   "id": 5194,
+   "ok": true
+  },
+  {
+   "id": 5195,
+   "ok": true
+  },
+  {
+   "id": 5196,
+   "ok": true
+  },
+  {
+   "id": 5197,
+   "ok": true
+  },
+  {
+   "id": 5198,
+   "ok": true
+  },
+  {
+   "id": 5199,
+   "ok": true
+  },
+  {
+   "id": 5200,
+   "ok": true
+  },
+  {
+   "id": 5201,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The quote names the people: \"those with motor issues that accompany a cognitive disability\". The row gives MOB from context only and leaves out ID.",
+     "correct": [
+      "MOB (named_in_text): those with motor issues that accompany a cognitive disability",
+      "ID (named_in_text): those with motor issues that accompany a cognitive disability"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5202,
+   "ok": true
+  },
+  {
+   "id": 5203,
+   "ok": true
+  },
+  {
+   "id": 5204,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "A lip on the floor is a tripping and rolling hazard. The LMB ground (people who work a door or a flush) belongs to the door buttons of the same quote (5203), not to the lip. The source speaks of tripping, so people who walk with difficulty are meant at least as much as wheelchair users.",
+     "correct": [
+      "MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even way, a firm hold or a seat they can rise from"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5205,
+   "ok": true
+  },
+  {
+   "id": 5206,
+   "ok": true
+  },
+  {
+   "id": 5207,
+   "ok": true
+  },
+  {
+   "id": 5208,
+   "ok": true
+  },
+  {
+   "id": 5209,
+   "ok": true
+  },
+  {
+   "id": 5210,
+   "ok": true
+  },
+  {
+   "id": 5211,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The row is about working the flush by hand. The subject is defined as valves and pipes behind a toilet against which the back of a person can come to rest, which the source does not speak of.",
+     "correct": "operable control"
+    },
+    {
+     "field": "groups",
+     "problem": "LPA (reach) belongs to the paper towel dispenser of the same quote (5212). The source says nothing of the height of the flush.",
+     "correct": [
+      "LMB (context): Concerns people with limited strength or use of their hands, who work a door or a flush"
+     ]
+    },
+    {
+     "field": "setting",
+     "problem": "\"no height is given\" belongs to the dispenser, not to the flush.",
+     "correct": "washroom of one public building"
+    }
+   ]
+  },
+  {
+   "id": 5212,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "LMB (hand strength: door or flush) belongs to the flush of the same quote (5211). The fault told of the dispenser is its height, that is reach.",
+     "correct": [
+      "LPA (context): Concerns people of short stature, who reach less high"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5213,
+   "ok": true
+  },
+  {
+   "id": 5214,
+   "ok": true
+  },
+  {
+   "id": 5215,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Only the second-floor washroom doors are called heavy; the third-floor doors are named only as lacking buttons.",
+     "correct": "second-floor washroom doors of one public building; no force is given"
+    }
+   ]
+  },
+  {
+   "id": 5216,
+   "ok": true
+  },
+  {
+   "id": 5217,
+   "ok": true
+  },
+  {
+   "id": 5218,
+   "ok": true
+  },
+  {
+   "id": 5219,
+   "ok": true
+  },
+  {
+   "id": 5220,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source does not call the building older; it says only that fire doors were added.",
+     "correct": "hallways of one public building to which fire doors were added"
+    },
+    {
+     "field": "subject",
+     "problem": "The subject is defined as a door inside a dwelling; the source speaks of hallways of a public building made to seem crowded by obstructions.",
+     "correct": "footway free of obstacles"
+    }
+   ]
+  },
+  {
+   "id": 5221,
+   "ok": true
+  },
+  {
+   "id": 5222,
+   "ok": true
+  },
+  {
+   "id": 5223,
+   "ok": true
+  },
+  {
+   "id": 5224,
+   "ok": true
+  },
+  {
+   "id": 5225,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The value is dirt, small size and low visibility of outdoor signs. Nothing is said of the light on the way or on the sign (indoor signs that are too dark are 5226).",
+     "correct": "wayfinding"
+    }
+   ]
+  },
+  {
+   "id": 5226,
+   "ok": true
+  },
+  {
+   "id": 5227,
+   "ok": true
+  },
+  {
+   "id": 5228,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The words of the value are asked for all signage (\"Make sure that all signage is in a larger font\"), not for the lobby plaques only.",
+     "correct": "all signs of one public building, asked for after plaques in small writing were seen in its front lobby; no size is given"
+    }
+   ]
+  },
+  {
+   "id": 5229,
+   "ok": true
+  },
+  {
+   "id": 5230,
+   "ok": true
+  },
+  {
+   "id": 5231,
+   "ok": true
+  },
+  {
+   "id": 5232,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "Lack of braille does not bear on whether a person with an intellectual disability understands the sign; the participant tells of it for people who read braille (compare 5233, which rightly has BLIND only).",
+     "correct": [
+      "BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5233,
+   "ok": true
+  },
+  {
+   "id": 5234,
+   "ok": true
+  },
+  {
+   "id": 5235,
+   "ok": true
+  },
+  {
+   "id": 5236,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The quote names \"those who may have issues with low vision\", so BLIND is named in the text, not inferred.",
+     "correct": [
+      "ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles",
+      "BLIND (named_in_text): those who may have issues with low vision"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5237,
+   "ok": true
+  },
+  {
+   "id": 5238,
+   "ok": true
+  },
+  {
+   "id": 5239,
+   "ok": true
+  },
+  {
+   "id": 5240,
+   "ok": true
+  },
+  {
+   "id": 5241,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source does not say here that another part was found too dim; it says only \"throughout the rest of the building\", without naming the part set apart.",
+     "correct": "one public building, apart from a part that the quote does not name; no light level is given"
+    }
+   ]
+  },
+  {
+   "id": 5242,
+   "ok": true
+  },
+  {
+   "id": 5243,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source says only \"the house\"; nowhere does it call it historic.",
+     "correct": "way from the parking area to one house open to the public"
+    }
+   ]
+  },
+  {
+   "id": 5244,
+   "ok": true
+  },
+  {
+   "id": 5245,
+   "ok": true
+  },
+  {
+   "id": 5246,
+   "ok": true
+  },
+  {
+   "id": 5247,
+   "ok": true
+  },
+  {
+   "id": 5248,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source does not say that app and machine are the only ways to pay. It says that the only parking available was paid and that there is an app one can use.",
+     "correct": "paid parking, the only parking available, for which there is an app"
+    }
+   ]
+  },
+  {
+   "id": 5249,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The subject is a sign read by touch on the handle side of the door. The source asks for a sign that people see before they walk in, on the walls beside the entrance; it names neither touch nor a side.",
+     "correct": "visual cue to the use of a space"
+    }
+   ]
+  },
+  {
+   "id": 5250,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source does not call the building large here; it says \"The building is a maze\".",
+     "correct": "list of the rooms in use, about 15 printed pages, near the entrance of one public building that the participant calls a maze"
+    }
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Table 1, 9.4",
+   "page": 8,
+   "quote": "There were several accessible street parking spots, but they were all claimed. More parking closer to the building with more accessible spots is needed.",
+   "what": "too few accessible parking spaces near the building"
+  },
+  {
+   "clause": "Table 1, 8.2",
+   "page": 8,
+   "quote": "There were several steps . . ., and we didn’t see a ramp. This gives the impression that people with disabilities do not have access to this space... It would be easy to replace the step with a slope.",
+   "what": "steps without a ramp"
+  },
+  {
+   "clause": "Table 2, Signage",
+   "page": 9,
+   "quote": "The parking signs were challenging to read because of the small font and weather conditions. . . You can hardly see the “reserved” signs.",
+   "what": "parking signs in small print"
+  },
+  {
+   "clause": "Table 2, Illumination",
+   "page": 10,
+   "quote": "The hallways were too dark, so it was tough to read the frames and signs. There was a lot of interesting information that I couldn’t access because the font was just too small, and it was too dark to read.",
+   "what": "dark hallways and small print keep information out of reach"
+  },
+  {
+   "clause": "Table 2, Illumination",
+   "page": 10,
+   "quote": "The lights in the washrooms are quite dim, potentially creating an unwelcoming or scary environment.",
+   "what": "dim washrooms"
+  },
+  {
+   "clause": "Table 2, Acoustics and sounds",
+   "page": 10,
+   "quote": "In the elevator room, there is a persistent noise that could potentially increase the possibility of overwhelm and overstimulation.",
+   "what": "steady noise at the lift"
+  },
+  {
+   "clause": "Table 3, Information kiosks or payment machines",
+   "page": 11,
+   "quote": "The pay stations are not accessible (no braille or voice description).",
+   "what": "payment machine without braille or speech"
+  },
+  {
+   "clause": "Table 3, Wayfinding",
+   "page": 11,
+   "quote": "The high contrast poles and crossings are placed such that from between cars in the parking lot, they are impossible to see, which may make reaching a destination more confusing and stressful",
+   "what": "crossing not to be seen from between parked cars"
+  },
+  {
+   "clause": "Table 3, Wayfinding",
+   "page": 11,
+   "quote": "The map of the house is located inside the back door, not in the entrance used by the public. It may be helpful if the map were located where it is directly accessible to the public, and was better lit.",
+   "what": "place and light of the building map"
+  },
+  {
+   "clause": "Table 3, Wayfinding",
+   "page": 11,
+   "quote": "There was an elevator available for the concert hall, but no sign telling us where the elevator would go.",
+   "what": "lift without a sign of where it goes"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+[
+  {
+    "started": "2026-12-25T04:00:30",
+    "role": "other",
+    "bytes": 692206,
+    "agent_id_prefix": "a0dd9dbf",
+    "file": "2026-12-25T04-00-30_other_a0dd9dbf.jsonl"
+  },
+  {
+    "started": "2026-12-25T04:00:30",
+    "role": "other",
+    "bytes": 1289984,
+    "agent_id_prefix": "a179eeeb",
+    "file": "2026-12-25T04-00-30_other_a179eeeb.jsonl"
+  },
+  {
+    "started": "2026-12-25T04:00:30",
+    "role": "other",
+    "bytes": 779780,
+    "agent_id_prefix": "a1bf723b",
+    "file": "2026-12-25T04-00-30_other_a1bf723b.jsonl"
+  },
+  {
+    "started": "2026-12-25T04:00:30",
+    "role": "other",
+    "bytes": 1070595,
+    "agent_id_prefix": "a28ab7ea",
+    "file": "2026-12-25T04-00-30_other_a28ab7ea.jsonl"
+  },
+  {
+    "started": "2026-12-25T04:00:30",
+    "role": "other",
+    "bytes": 599170,
+    "agent_id_prefix": "a401cea0",
+    "file": "2026-12-25T04-00-30_other_a401cea0.jsonl"
+  },
+  {
+    "started": "2026-12-25T04:00:30",
+    "role": "other",
+    "bytes": 703004,
+    "agent_id_prefix": "a5abe9ed",
+    "file": "2026-12-25T04-00-30_other_a5abe9ed.jsonl"
+  },
+  {
+    "started": "2026-12-25T04:00:30",
+    "role": "other",
+    "bytes": 1407246,
+    "agent_id_prefix": "a606dbde",
+    "file": "2026-12-25T04-00-30_other_a606dbde.jsonl"
+  },
+  {
+    "started": "2026-12-25T04:00:30",
+    "role": "other",
+    "bytes": 1863398,
+    "agent_id_prefix": "aa43b136",
+    "file": "2026-12-25T04-00-30_other_aa43b136.jsonl"
+  },
+  {
+    "started": "2026-12-25T04:00:30",
+    "role": "adversarial",
+    "bytes": 1598779,
+    "agent_id_prefix": "aa48a8e0",
+    "file": "2026-12-25T04-00-30_adversarial_aa48a8e0.jsonl"
+  },
+  {
+    "started": "2026-12-25T04:00:30",
+    "role": "other",
+    "bytes": 722010,
+    "agent_id_prefix": "ad61f049",
+    "file": "2026-12-25T04-00-30_other_ad61f049.jsonl"
+  },
+  {
+    "started": "2026-12-25T04:00:30",
+    "role": "other",
+    "bytes": 1118994,
+    "agent_id_prefix": "af441f6d",
+    "file": "2026-12-25T04-00-30_other_af441f6d.jsonl"
+  }
+]

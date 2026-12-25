@@ -1,0 +1,639 @@
+[
+{
+"id": 5058,
+"ref": "REF-01070",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "minimising the amount of tactile paving used, subject to ensuring that it performs its vital functions",
+"role": "claim",
+"setting": "tactile paving in streets and stations as a whole",
+"where": "1.2, PDF p. 7",
+"quote": "This, in turn, highlighted the general desirability of minimising the amount of tactile paving used, subject to ensuring that it performs its vital functions for vision impaired people.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, turn, come close or go in",
+"BLIND (named_in_text): vision impaired people"
+]
+},
+{
+"id": 5059,
+"ref": "REF-01070",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "negative effects of tactile paving on the experience of wheelchair users and people with walking difficulties",
+"role": "finding",
+"harm": 1,
+"setting": "research behind the guidance of 1998, with people with a wide range of impairments; tactile paving as a whole, no single surface or measure; how many took part is not said",
+"where": "1.2, PDF p. 7",
+"quote": "The research behind the original guidance involved people with a wide range of other impairments. This identified the negative effects of tactile paving on the experience of wheelchair users and people with walking difficulties.",
+"groups": [
+"MOB (named_in_text): wheelchair users"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "tactile paving"
+}
+]
+},
+{
+"id": 5060,
+"ref": "REF-01070",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "can have reduced sensitivity in their feet",
+"role": "finding",
+"setting": "the ability to feel a texture underfoot differs from person to person; the guidance names no measurement",
+"where": "1.2, PDF p. 8",
+"quote": "older vision impaired people, and people who have lost their sight through certain medical conditions, such as diabetes, can have reduced sensitivity in their feet.",
+"groups": [
+"BLIND (named_in_text): vision impaired people"
+]
+},
+{
+"id": 5061,
+"ref": "REF-01070",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "avoid constituting a trip hazard or causing undue discomfort to people with painful conditions such as arthritis, or to wheelchair and mobility scooter users",
+"role": "claim",
+"setting": "the surface textures of tactile paving",
+"where": "1.2, PDF p. 8",
+"quote": "However, they are also designed to avoid constituting a trip hazard or causing undue discomfort to people with painful conditions such as arthritis, or to wheelchair and mobility scooter users.",
+"groups": [
+"PAIN (named_in_text): people with painful conditions such as arthritis",
+"MOB (named_in_text): wheelchair and mobility scooter users"
+]
+},
+{
+"id": 5062,
+"ref": "REF-01070",
+"subject": "dropped kerb width",
+"definition": "Width of the part of a kerb that is lowered so that a wheelchair can roll over it.",
+"value": "the crossing point on the other side of the street must also be upgraded in the same way",
+"role": "claim",
+"setting": "crossing point made fully accessible during works on one side of a street",
+"where": "1.5.1, PDF p. 10",
+"quote": "if the footway on one side of a street is being renewed, and this involves upgrading a crossing point to make it fully accessible, the crossing point on the other side of the street must also be upgraded in the same way.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, turn, come close or go in",
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5063,
+"ref": "REF-01070",
+"subject": "glare-free lighting",
+"definition": "Lighting that is bright enough and does not dazzle, directly or by reflection.",
+"value": "even, adequate and minimise glare",
+"role": "claim",
+"setting": "street lighting where tactile paving is laid; no light level is given",
+"where": "1.5.1, PDF p. 10",
+"quote": "Good street lighting levels should be even, adequate and minimise glare. This will enable effective use to be made of residual vision, especially to detect contrasts in colour and tone.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5064,
+"ref": "REF-01070",
+"subject": "predictable and legible layout",
+"definition": "Rooms and streets laid out in an order that can be understood and foreseen, each space with a clear use.",
+"value": "the layout of pedestrian areas should be simple, logical and consistent",
+"role": "claim",
+"setting": "streets, squares and other areas for people on foot",
+"where": "1.5.2, PDF p. 10",
+"quote": "For the benefit of all users, the layout of pedestrian areas should be simple, logical and consistent. Amongst other things, these qualities enable people to memorise environments that they use regularly and predict and interpret environments that they are encountering for the first time.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger",
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+]
+},
+{
+"id": 5065,
+"ref": "REF-01070",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "the blister surface should be red",
+"role": "claim",
+"setting": "blister surface at controlled crossings: those where vehicles must stop at a red light or give way",
+"where": "1.5.4, PDF p. 12",
+"quote": "At controlled crossings the blister surface should be red (the colour that has been established for this application since 1981) to indicate to partially sighted people that the crossing is controlled. Red blister paving should not be used in any other circumstances.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5066,
+"ref": "REF-01070",
+"subject": "width of a contrasting band on the floor",
+"definition": "Width, in the direction of travel, of a band or line that differs in colour from the floor and marks an edge, a ramp or a zone of danger.",
+"value": "150",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "border in a contrasting colour and tone round the red blister surface of a controlled crossing, only where other red material nearby cannot be avoided",
+"where": "1.5.4, PDF p. 12",
+"quote": "It is best to avoid using any other red material in the vicinity of a controlled crossing. Where this is unavoidable it will be necessary to provide a border around the blister surface that contrasts in colour and tone. A border 150mm wide should provide sufficient contrast.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5067,
+"ref": "REF-01070",
+"subject": "contrast of a surface or edge with the floor beside it",
+"definition": "A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "any colour (other than red) can be used so long as it achieves effective colour or tone contrast with the surroundings",
+"role": "claim",
+"setting": "blister surface at uncontrolled crossings; some relaxation may be accepted in conservation areas and near listed buildings, never to red",
+"where": "1.5.4, PDF p. 12",
+"quote": "At uncontrolled crossings, the blister surface is usually buff, but any colour (other than red) can be used so long as it achieves effective colour or tone contrast with the surroundings",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5068,
+"ref": "REF-01070",
+"subject": "contrast of a surface or edge with the floor beside it",
+"definition": "A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "can be affected markedly by environmental factors such as light levels and weather conditions",
+"role": "claim",
+"setting": "tactile paving and the footway or road beside it",
+"where": "1.5.4, PDF p. 13",
+"quote": "The choice of materials should reflect the fact that the extent of tonal contrast between the tactile paving surface and the adjacent footway or carriageway can be affected markedly by environmental factors such as light levels and weather conditions (e.g. whether the paving is dry or wet).",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5069,
+"ref": "REF-01070",
+"subject": "consult local groups",
+"definition": "Local groups of disabled people are asked before a crossing or tactile paving is laid, and say where it is wanted.",
+"value": "local organisations are consulted prior to the installation of the guidance path surface",
+"role": "claim",
+"setting": "before a guidance path is laid",
+"where": "1.6, PDF p. 13",
+"quote": "It is especially important that local organisations are consulted prior to the installation of the guidance path surface, to ensure it is installed where it will be of real benefit.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5070,
+"ref": "REF-01070",
+"subject": "maintenance of tactile paving surfaces",
+"definition": "Tactile paving is looked after when laid: worn studs and bars are replaced, and what is taken up for street works is put back.",
+"value": "Good maintenance of tactile paving surfaces is crucial to their effectiveness",
+"role": "claim",
+"setting": "tactile paving after it is laid",
+"where": "1.7.1, PDF p. 14",
+"quote": "Good maintenance of tactile paving surfaces is crucial to their effectiveness. In addition, durability should be a key consideration in the choice of materials used",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5071,
+"ref": "REF-01070",
+"subject": "tactile dome height",
+"definition": "Height of the raised truncated domes, buttons or dots of a warning tactile surface indicator above its base surface.",
+"value": "4.5",
+"unit": "mm",
+"comparator": ">=",
+"role": "finding",
+"setting": "blister surface at crossings, worn or as made: it still works at this height, and much less well below it; the guidance names no measurement",
+"where": "1.7.1, PDF p. 14",
+"quote": "At 4.5mm (the lower tolerance) the blister surface will still be effective, but if the blisters fall below that height, the effectiveness of the surface will be significantly reduced: below 3mm, blisters are likely to be virtually undetectable.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5072,
+"ref": "REF-01070",
+"subject": "tactile dome height",
+"definition": "Height of the raised truncated domes, buttons or dots of a warning tactile surface indicator above its base surface.",
+"value": "3",
+"unit": "mm",
+"comparator": "<",
+"role": "finding",
+"harm": 1,
+"setting": "blister surface at crossings, worn down: below this height the blisters are likely to be virtually undetectable; the guidance names no measurement",
+"where": "1.7.1, PDF p. 14",
+"quote": "At 4.5mm (the lower tolerance) the blister surface will still be effective, but if the blisters fall below that height, the effectiveness of the surface will be significantly reduced: below 3mm, blisters are likely to be virtually undetectable.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "blisters worn below 3 mm"
+}
+]
+},
+{
+"id": 5073,
+"ref": "REF-01070",
+"subject": "maintenance of tactile paving surfaces",
+"definition": "Tactile paving is looked after when laid: worn studs and bars are replaced, and what is taken up for street works is put back.",
+"value": "must be replaced in their original locations before opening the highway to traffic and pedestrians",
+"role": "finding",
+"echo_of": "Specification for the Reinstatement of Openings in Highways, S11.2.1",
+"setting": "after works in the street; statutory guidance in England, which this guidance reports",
+"where": "1.7.2, PDF p. 15",
+"quote": "features such as tactile paving that have been removed to facilitate street works must be replaced in their original locations before opening the highway to traffic and pedestrians",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5074,
+"ref": "REF-01070",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "for use only at designated pedestrian crossing points",
+"role": "claim",
+"setting": "blister surface",
+"where": "2.1, PDF p. 16",
+"quote": "The blister surface is for use only at designated pedestrian crossing points",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5075,
+"ref": "REF-01070",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"value": "25",
+"unit": "mm",
+"comparator": ">",
+"role": "claim",
+"setting": "crossing points: with no kerb upstand greater than this, people who see badly may find it hard to tell where the footway ends, and the blister surface is to warn them",
+"where": "2.1, PDF p. 16",
+"quote": "Its general purpose is to provide a warning to vision impaired people who, in the absence of a kerb upstand greater than 25mm high, may otherwise find it difficult to differentiate between where the footway ends and the carriageway begins.",
+"groups": [
+"BLIND (named_in_text): vision impaired people"
+]
+},
+{
+"id": 5076,
+"ref": "REF-01070",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"value": "essential for wheelchair users, some users of walking aids (e.g. rollators), and some people with buggies or trolleys, it is potentially hazardous for vision impaired people",
+"role": "claim",
+"setting": "pedestrian crossing points",
+"where": "2.1, PDF p. 16",
+"quote": "While the absence of a kerb upstand at crossings is essential for wheelchair users, some users of walking aids (e.g. rollators), and some people with buggies or trolleys, it is potentially hazardous for vision impaired people who generally rely on a kerb upstand as a warning that they have reached the edge of the footway.",
+"groups": [
+"MOB (named_in_text): wheelchair users",
+"BLIND (named_in_text): vision impaired people"
+]
+},
+{
+"id": 5077,
+"ref": "REF-01070",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"value": "6",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "dropped kerb at a crossing: flush with the road is preferred; this upstand at the most, and only with a rounded bullnose",
+"where": "2.1, PDF p. 16",
+"quote": "the base of the dropped kerb should preferably be flush with the carriageway, but can have a maximum upstand of 6mm provided that a rounded bullnose is provided at the interface with the carriageway.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, turn, come close or go in"
+]
+},
+{
+"id": 5078,
+"ref": "REF-01070",
+"subject": "ramp gradient",
+"definition": "Slope of an accessible ramp expressed as ratio or percentage",
+"value": "1:12",
+"unit": "rise:run ratio",
+"comparator": "<=",
+"role": "claim",
+"setting": "dropped kerb at a crossing, slope in the line of travel; the steepest",
+"where": "2.1, PDF p. 17",
+"quote": "travel should not exceed 1:12, and where space allows, a gradient of 1:20 should be achieved.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, turn, come close or go in"
+]
+},
+{
+"id": 5079,
+"ref": "REF-01070",
+"subject": "ramp gradient",
+"definition": "Slope of an accessible ramp expressed as ratio or percentage",
+"value": "1:20",
+"unit": "rise:run ratio",
+"comparator": "=",
+"role": "claim",
+"setting": "dropped kerb at a crossing, slope in the line of travel; where space allows",
+"where": "2.1, PDF p. 17",
+"quote": "travel should not exceed 1:12, and where space allows, a gradient of 1:20 should be achieved.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, turn, come close or go in"
+]
+},
+{
+"id": 5080,
+"ref": "REF-01070",
+"subject": "gradient of the lateral taper",
+"definition": "Slope, along the kerb, of the kerbs on either side of the flush part of a dropped kerb.",
+"value": "1:11",
+"unit": "rise:run ratio",
+"comparator": "<=",
+"role": "claim",
+"setting": "sloping kerbs on either side of the flush part of a dropped kerb",
+"where": "2.1, PDF p. 17",
+"quote": "The gradient of the lateral taper (or dropper) kerbs on either side of the flush section should not exceed 1:11.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, turn, come close or go in"
+]
+},
+{
+"id": 5081,
+"ref": "REF-01070",
+"subject": "dropped kerb width",
+"definition": "Width of the part of a kerb that is lowered so that a wheelchair can roll over it.",
+"value": "1200",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "flush part of a dropped kerb at a crossing; the absolute least",
+"where": "2.1, PDF p. 17",
+"quote": "The flush section of the dropped kerb should have an absolute minimum width of 1200mm, but the minimum width should be 3000mm where there are heavy pedestrian flows.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, turn, come close or go in"
+]
+},
+{
+"id": 5082,
+"ref": "REF-01070",
+"subject": "dropped kerb width",
+"definition": "Width of the part of a kerb that is lowered so that a wheelchair can roll over it.",
+"value": "3000",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "flush part of a dropped kerb at a crossing; where many people walk",
+"where": "2.1, PDF p. 17",
+"quote": "The flush section of the dropped kerb should have an absolute minimum width of 1200mm, but the minimum width should be 3000mm where there are heavy pedestrian flows.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, turn, come close or go in"
+]
+},
+{
+"id": 5083,
+"ref": "REF-01070",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "900",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "level footway behind a dropped kerb, for people who pass by without crossing; preferred; recommended",
+"where": "2.1, PDF p. 17",
+"quote": "There should preferably be a level space of at least 900mm to the rear of a dropped kerb to allow easy passage for wheelchair users and others who are not crossing the road.",
+"groups": [
+"MOB (named_in_text): wheelchair users"
+]
+},
+{
+"id": 5084,
+"ref": "REF-01070",
+"subject": "slip-resistant surface",
+"definition": "A floor or paving that does not become slippery, wet or dry.",
+"value": "slip resistance appropriate for footway use",
+"role": "claim",
+"setting": "blister surface; the guidance says the same of its other surfaces; no value of slip resistance is given",
+"where": "2.2, PDF p. 19",
+"quote": "The blister surface can be made of any material suitable for and with slip resistance appropriate for footway use.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even way, a firm hold or a seat they can rise from"
+]
+},
+{
+"id": 5085,
+"ref": "REF-01070",
+"subject": "Dome Spacing",
+"definition": "Centre-to-centre distance between adjacent truncated domes of a detectable warning surface.",
+"value": "66.8",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "blister surface at crossings, from the middle of one blister to the middle of the next; slab of 400 by 400 mm",
+"where": "2.2, Figure 2, PDF p. 19",
+"quote": "Dimensions for alternative module sizes: 400mm sq. 6 x 6 66.8mm 33mm; 450mm sq. 7 x 7 64mm 33mm; 200mm x 133mm 3 x 2 67mm 33mm",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5086,
+"ref": "REF-01070",
+"subject": "Dome Spacing",
+"definition": "Centre-to-centre distance between adjacent truncated domes of a detectable warning surface.",
+"value": "64",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "blister surface at crossings, from the middle of one blister to the middle of the next; slab of 450 by 450 mm",
+"where": "2.2, Figure 2, PDF p. 19",
+"quote": "Dimensions for alternative module sizes: 400mm sq. 6 x 6 66.8mm 33mm; 450mm sq. 7 x 7 64mm 33mm; 200mm x 133mm 3 x 2 67mm 33mm",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5087,
+"ref": "REF-01070",
+"subject": "Dome Spacing",
+"definition": "Centre-to-centre distance between adjacent truncated domes of a detectable warning surface.",
+"value": "67",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "blister surface at crossings, from the middle of one blister to the middle of the next; block of 200 by 133 mm",
+"where": "2.2, Figure 2, PDF p. 19",
+"quote": "Dimensions for alternative module sizes: 400mm sq. 6 x 6 66.8mm 33mm; 450mm sq. 7 x 7 64mm 33mm; 200mm x 133mm 3 x 2 67mm 33mm",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5088,
+"ref": "REF-01070",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "wherever a crossing is decommissioned or relocated the blister surface is removed",
+"role": "claim",
+"setting": "blister surface at a crossing that is closed or moved",
+"where": "2.2, PDF p. 20",
+"quote": "It is important that wherever a crossing is decommissioned or relocated the blister surface is removed.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5089,
+"ref": "REF-01070",
+"subject": "crossing set back from the junction",
+"definition": "A street crossing placed a little way from the junction and starting from a straight kerb.",
+"value": "avoid having flush crossing points on the radius kerb",
+"role": "claim",
+"setting": "crossings at junctions; crossings should also lie as far as possible in line with the natural direction of walking",
+"where": "2.3.2, PDF p. 22",
+"quote": "it is important to avoid having flush crossing points on the radius kerb because a raised radius kerb gives positive guidance for drivers turning through the junction, minimising the risk of vehicles over-running the footway.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5090,
+"ref": "REF-01070",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "800",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "controlled crossing where the way across is not at right angles to the kerb, so that the depth of the blister surface varies: the least depth at any point; not a leave to put crossings on the radius kerb",
+"where": "2.3.2, PDF p. 22",
+"quote": "At controlled crossings, where the back edge of the blister surface is not parallel to the kerb, the depth of the blister surface should be no less than 800mm at any point",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5091,
+"ref": "REF-01070",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "1200",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "blister surface at controlled crossings; where the dropped kerb lies in the direct line of travel, for example at junctions",
+"where": "2.4.1, PDF p. 22",
+"quote": "Where the dropped kerb at a controlled crossing is in the direct line of travel for people walking, e.g. at crossing points on junctions, the tactile surface should be laid to a depth of 1200mm. At all other controlled crossings, a depth of 800mm",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5092,
+"ref": "REF-01070",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "800",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "blister surface at controlled crossings; at all other controlled crossings",
+"where": "2.4.1, PDF p. 22",
+"quote": "Where the dropped kerb at a controlled crossing is in the direct line of travel for people walking, e.g. at crossing points on junctions, the tactile surface should be laid to a depth of 1200mm. At all other controlled crossings, a depth of 800mm",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5093,
+"ref": "REF-01070",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "should be at right angles to the direction of crossing",
+"role": "claim",
+"setting": "blister surface at crossings, controlled and uncontrolled",
+"where": "2.4.1, PDF p. 23",
+"quote": "The back edge of the section of tactile surface that extends across the dropped kerb should be at right angles to the direction of crossing (and therefore will sometimes not be parallel to the kerb). This is because some vision impaired people use the back edge of the tactile surface to align themselves correctly in the direction of crossing.",
+"groups": [
+"BLIND (named_in_text): vision impaired people"
+]
+},
+{
+"id": 5094,
+"ref": "REF-01070",
+"subject": "tactile guide strip width",
+"definition": "Width of a strip of ribbed paving that a blind person follows with cane or foot.",
+"value": "1200",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "stem of blister surface across the footway that leads to a controlled crossing; it runs back to the back of the footway, preferably to the building line or property boundary; blisters, not ribs",
+"where": "2.4.1, PDF p. 23",
+"quote": "At controlled crossings only, a stem of the surface 1200mm wide, should extend from the flush dropped kerb to the back of the footway, and preferably back to the building line or property boundary, where possible.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5095,
+"ref": "REF-01070",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "a 5 metre long stem should be sufficient",
+"role": "claim",
+"setting": "stem of blister surface that leads to a controlled crossing, where a very long one is thought undesirable; local people are to be asked first",
+"where": "2.4.1, PDF p. 23",
+"quote": "In most cases a 5 metre long stem should be sufficient.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5096,
+"ref": "REF-01070",
+"subject": "street crossing with sound and light signals",
+"definition": "A street crossing where a light and a sound tell people on foot when to cross.",
+"value": "followed to the push button box on a post adjacent to the right-hand side of the crossing point",
+"role": "claim",
+"setting": "stem of blister surface at a signalled crossing",
+"where": "2.4.1, PDF p. 23",
+"quote": "It will be encountered by vision impaired people walking along the footway and followed to the push button box on a post adjacent to the right-hand side of the crossing point.",
+"groups": [
+"BLIND (named_in_text): vision impaired people"
+]
+},
+{
+"id": 5097,
+"ref": "REF-01070",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "400",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "blister surface at an uncontrolled crossing set back into a side street, not in the direct line of travel; people meet it at an acute angle",
+"where": "2.4.2, PDF p. 27",
+"quote": "where the crossing is inset into the side street (i.e. beyond the radius kerb), and is not in the direct line of travel for people walking, the tactile surface should be installed to a depth of just 400mm, as people will encounter it at an acute angle.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5098,
+"ref": "REF-01070",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "1200",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "blister surface at an uncontrolled crossing in the direct line of travel",
+"where": "2.4.2, PDF p. 27",
+"quote": "where the crossing is in the direct line of travel for people walking, the tactile surface should be installed to a depth of 1200mm.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+}
+]

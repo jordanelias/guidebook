@@ -1,0 +1,3 @@
+# REF-01214: statements the second readers named missing
+airp § Airports/Airplanes and Transportation Hubs § While most airports have made adaptations|emergency instructions. § airports; the report says that none was found, and does not say how many were looked at § D DB § T128:there are none found that provide sign language interpreters or visual airport announcements § harm=airports_without_visual_announcements
+prov § Responses from interviews, Physical Buildings § Several individuals reported that they noticed|building has them. § public buildings in Canada § D DB § T013:not every provincial government building has them § harm=provincial_government_buildings_without_visual_alarms
