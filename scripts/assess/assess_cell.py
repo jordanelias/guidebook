@@ -1855,22 +1855,24 @@ def determine(conn, parameter_id, lens, slug, note):
             unverified = [g for g, m in marks.items() if m is None]
             if unverified:
                 blocked.append(
-                    f"OD-99 (referred to the owner, Question 1) and OD-100: {', '.join(unverified)} "
+                    f"OD-99 (Question 1) and OD-100: {', '.join(unverified)} "
                     f"state{'s' if len(unverified) == 1 else ''} the shown value and "
                     f"{'is' if len(unverified) == 1 else 'are'} not VERIFIED; whether such a value "
                     f"carries the warning marker or its tier's circle, and whether a source that "
-                    f"could not be retrieved may govern at all, are the owner's to say.")
+                    f"could not be retrieved may govern at all, the owner answered on 2026-12-06; "
+                    f"this engine does not apply those answers yet.")
             if len(basis) > 1 and any(
                     len({m or alt(g) for g, m in marks.items()}) > 1
                     for alt in (lambda g: EvidenceMarker.WARNING, lambda g: confirmed[g])):
                 blocked.append(
-                    "OD-92 (referred to the owner): several sources state the shown value and their "
+                    "OD-92: several sources state the shown value and their "
                     "markers differ (" + ", ".join(
                         f"{g}: {m.value if m else EvidenceMarker.WARNING.value + ' or ' + confirmed[g].value}"
-                        for g, m in marks.items()) + "); which marker the value carries is the owner's to say.")
+                        for g, m in marks.items()) + "); the owner answered which marker it takes on 2026-12-06 and "
+                    "this engine does not apply that answer yet.")
             if blocked:
                 raise OpenQuestion(
-                    f"parameter {parameter_id} ({lens_key(lens)}): the cell is refused, naming every open "
+                    f"parameter {parameter_id} ({lens_key(lens)}): the cell is refused, naming every "
                     f"question that blocks it. " + " ".join(blocked) + " Nothing written.", links)
             mark = next(iter(marks.values()))
         else:
@@ -2204,8 +2206,9 @@ class Refusal(ValueError):
 
 
 class OpenQuestion(Refusal):
-    """A refusal that names an open owner question (OD-92, OD-99, OD-100): the cell is not answered
-    until the owner answers. Apart from a lens refusal so `stale_determinations` can say which."""
+    """A refusal that names an owner question (OD-92, OD-99, OD-100): the cell is not answered until
+    this engine applies the answer (given 2026-12-06). Apart from a lens refusal so `stale_determinations`
+    can say which."""
 
     def __init__(self, message, links=()):
         super().__init__(message)

@@ -14,6 +14,25 @@ cat scratchpad/CURRENT                     # the session running NOW
 python3 scripts/run_checks.py --list       # registry + quarantine
 ```
 
+Then list work that is stranded: commits pushed to a branch after its pull request merged. A pull
+request never shows them, and owner answers were lost that way. Report every line it prints; do not
+merge one without reading it against the later entries of the ledger, which may overrule it.
+
+```
+open=$(gh api 'repos/{owner}/{repo}/pulls?state=open&per_page=100' --jq '.[].head.ref')
+gh api 'repos/{owner}/{repo}/pulls?state=closed&sort=updated&direction=desc&per_page=100' \
+  --jq '.[]|select(.merged_at)|"\(.head.ref) \(.number) \(.head.sha)"' |
+  sort -k1,1 -k2,2nr | awk '!seen[$1]++' |
+while read -r b n sha; do
+  printf '%s\n' "$open" | grep -qxF "$b" && continue
+  tip=$(gh api "repos/{owner}/{repo}/git/ref/heads/$b" --jq .object.sha 2>/dev/null) || continue
+  [ "$tip" = "$sha" ] && continue
+  c=$(gh api "repos/{owner}/{repo}/compare/main...$b" \
+    --jq 'select([.files[].filename|select(test("^(transcripts|scratchpad)/")|not)]|length>0)|.ahead_by')
+  [ "${c:-0}" -gt 0 ] && echo "STRANDED $b: $c commit(s) not on main, after PR #$n merged"
+done
+```
+
 Then establish live state with `db-census` (Haiku — do not spend Opus on counts):
 
 - row counts per table, and which tables are EMPTY

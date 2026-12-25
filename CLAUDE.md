@@ -68,10 +68,8 @@ substantive work, `/batch-done` as the only definition of "finished", `/research
 
 **A fresh container has no `pydantic`, and without it the whole governance battery fails on
 untouched `main`.** `ensure-deps.sh` exits 0 on failure by design, so check before you believe any
-red result. **Never `pip install -r requirements.txt`** — it pins `PyYAML==6.0.3` against the
-Debian-managed 6.0.1, pip refuses to uninstall it, and nothing lands. Install packages
-individually. `governance/check-registry.yaml`'s `batteries:` is the one home of the dependency
-list.
+red result. `governance/check-registry.yaml`'s `batteries:` is the one home of the dependency
+list; `ensure-deps.sh` installs it, here and in CI. PyYAML is already in the container.
 
 **A bare `run_checks.py --changed-from` does not run `--selftest`, and the selftest is where a rename
 fails.** The registry encodes stage-qualified `basis: <stage>/<criterion>` refs; CI and
