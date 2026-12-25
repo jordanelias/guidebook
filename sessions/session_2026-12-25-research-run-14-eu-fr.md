@@ -57,7 +57,7 @@ The author, the adjudicator and the readers are the same class of model; the cri
 
 ## Problems with the machinery
 
-In the register (`python3 scripts/db.py issues --open`). New: the reason for declining a parameter and the origin of a lead cannot be corrected by a verb; the gap in the rule for marking figures described above. Every cell changed by hand is in `spot-repairs.jsonl` and in `gap_handfixes`.
+In the register (`python3 scripts/db.py issues --open`). New: an older candidate can be admitted to a source without the search that listed it being linked, which the gate found at the end (GAP-991); the reason for declining a parameter and the origin of a lead cannot be corrected by a verb; the gap in the rule for marking figures described above. Every cell changed by hand is in `spot-repairs.jsonl` and in `gap_handfixes`.
 
 **A slip of this session:** one search command held a fragment of the owner's e-mail address, although the brief forbids it. It was masked in the log and the transcript before either was committed or pushed.
 
