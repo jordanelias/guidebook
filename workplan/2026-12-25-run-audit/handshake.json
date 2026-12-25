@@ -61,12 +61,11 @@
     "B-12"
    ],
    "plan": [
-    "P-8",
     "P-14",
     "P-1"
    ],
    "settled": "Same cause. Top-down's first remedy (critic before the first migration) is not taken: retire-and-rewrite is available after the first migration as before it, and hand fixes fell to 5 in run 14 once the list was widened (counted in gap_handfixes). The list stays a list, because which cells are a recorder's own words is a judgment and a missing entry fails safe; the cells hand-fixed in the window that no writer verifies are added. A wrong quote or qualitative value (A-7) is retired and rewritten, by instruction. Direction and kind warrant (A-16): no change.",
-   "revised_2026-12-25": "Cut back after the adversarial check: correct-cell gains only the note on an alias. Titles and publisher (a fragment of the file passed the guard and a corrected title orphaned its reviewed English), an alias's term (three unguarded dependents), a study's participants and a declination's reason are dropped and stay logged hand fixes or use existing verbs. A wrong sole group link is retired and re-added once P-14 lifts the last-link refusal, so add-lens-link --replaces is dropped."
+   "revised_2026-12-25": "Cut back after the adversarial check: correct-cell gains only the note on an alias. Titles and publisher (a fragment of the file passed the guard and a corrected title orphaned its reviewed English), an alias's term (three unguarded dependents), a study's participants and a declination's reason are dropped and stay logged hand fixes or use existing verbs. A wrong sole group link is retired and re-added once P-14 lifts the last-link refusal, so add-lens-link --replaces is dropped. Third version: the note on an alias is dropped too (for 338 aliases the provenance is read from words in that note), so P-8 is gone; correct-cell is unchanged."
   },
   {
    "id": "RC-4",
@@ -146,7 +145,7 @@
     "P-1"
    ],
    "settled": "Top-down named the class and four examples; bottom-up found the instances. Top-down's 'derive the page of a quote' and 'count the result list' are not built (the page is now correctable by a verb). A-4, A-14, A-15 and the kind-warrant half are real and rare: no change, named in PLAN.md.",
-   "revised_2026-12-25": "Cut back: P-10 dropped (it turned 12 reviewed translations into failures); the automatic admission edge, the pointer drop and the re-attribution change of P-6 dropped; alias retyping and derived labels of P-7 dropped (labels named the wrong country); the reason strings of P-9 left alone. P-11 fixes plain page breaks only: F-495 has a running head between the halves and GAP-760 stays open, narrowed."
+   "revised_2026-12-25": "Cut back: P-10 dropped (it turned 12 reviewed translations into failures); the automatic admission edge, the pointer drop and the re-attribution change of P-6 dropped; alias retyping and derived labels of P-7 dropped (labels named the wrong country); the reason strings of P-9 left alone. P-11 fixes plain page breaks only: F-495 has a running head between the halves and GAP-760 stays open, narrowed. Third version: P-6's slug test applies only to a candidate that has a search."
   },
   {
    "id": "RC-7",

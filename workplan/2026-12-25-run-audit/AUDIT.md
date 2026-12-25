@@ -62,9 +62,9 @@ written since the last run began.
 
 **7. Corrections by hand.** 744 cells were changed by hand in these three days, all logged as you asked. Most
 were cells no tool could correct. Repair sessions added tools as they went; the count per run went from 108 in
-the first to 5 in the last, unevenly (runs 4 and 10 had 7 and 8, with 33 to 40 in the runs after them). Change:
-one more cell, the note on an alias. Titles, publishers and the term an alias sits under stay logged hand fixes:
-the critics showed that a tool for them would accept a wrong title and silently lose its reviewed translation.
+the first to 5 in the last, unevenly (runs 4 and 10 had 7 and 8, with 33 to 40 in the runs after them). No
+change: titles, publishers and an alias's term or note stay logged hand fixes. The critics showed that a tool
+for them would accept a wrong title, lose its reviewed translation, or lose an alias's record of where it came from.
 
 **8. The problem register misleads.** It ranks by occurrences, so a script repeating one mistake 145 times in
 eight seconds outranks a problem met in fifteen sessions, and it hides 29 problems closed as "the tool was right"
@@ -112,9 +112,10 @@ choice is taken meanwhile):
 
 ## What was not verified
 
-- No change was made or tried by this step. The critics applied parts of the first plan to a copy and ran five
-  test files; the revised parts have not been run by anyone.
-- One test file has two failures on untouched code (about the "everyone" marker); they are not from this plan.
+- The critics applied the code changes to a copy twice and ran the tests; the last corrections and the
+  rewritten tests have been run by no one.
+- One test file has two failures on untouched code, not from this plan.
 - Whether a correction was in fact undone by a stale copy was not searched for.
 - Whether your answers of 6 December on markers (OD-92, OD-99, OD-100) are applied in the engine was not checked.
-- Research run 15 was at work throughout and is not covered.
+- Research run 15 merged afterwards. It was read for new problems (none needs a change now; `PLAN.md` lists
+  them) but not audited, and the counts above were taken before it.

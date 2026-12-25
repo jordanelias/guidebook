@@ -1,18 +1,22 @@
 # Plan of changes from the audit of the research runs of 23 to 25 December 2026
 
-Second version, 2026-12-25, after the two adversarial checks in `CRITIC.md`. Written against commit 3ea6452a
-(`scripts/` there equals b36eac50). Line numbers are of that commit; **locate by symbol, not by line**.
+Third and last version, 2026-12-25, after both rounds of the adversarial check in `CRITIC.md`. Written against
+commit 61f34f8f, which holds research run 15. **Every count quoted below was taken before run 15 merged and may
+have moved: re-run the command beside it, never trust the figure.** Line numbers are of that commit; **locate by symbol, not by line**.
 Read `AUDIT.md` for what was found and `handshake.json` for which finding each part answers.
 
 ## What changed from the first version
 
 - **Added: P-14**, the owner's answer of 2026-12-06 on GAP-388 ("Yes, accept a figure with no lens"), which the
   first version wrongly put to him again.
-- **Dropped whole: P-10** (the translation number check) and **P-13** (the wider population gate).
+- **Dropped whole: P-10** (the translation number check), **P-13** (the wider population gate) and **P-8**
+  (`correct-cell` on an alias's note: for 338 aliases the provenance is read from words inside that note, so
+  rewriting it can lose or forge it; critic 1, second round, ran it).
 - **Dropped in part:** the refusal of "closed as fixed" in P-4; the candidate's edge, pointer and re-attribution
-  changes in P-6; the alias retyping, `--replaces` and derived labels in P-7; titles, publisher, an alias's term,
-  the study's participants and a declination's reason in P-8; the reason strings in P-9; the stale-copy refusal in
+  changes in P-6; the alias retyping, `--replaces` and derived labels in P-7; the reason strings in P-9; the stale-copy refusal in
   P-12; the Internet Archive sentences and the rule on the session record in P-1 to P-3.
+- **Third version:** P-8 dropped; P-11 moved to implementer 2 so that no file is shared; the second round's eight
+  and seven points fixed in place; a section on research run 15 added.
 - The settling of each critic finding is in "The critics' findings, settled" near the end.
 
 ## How to read this plan
@@ -39,9 +43,12 @@ Read `AUDIT.md` for what was found and `handshake.json` for which finding each p
 
 | Implementer | Parts, in this order | Files |
 |---|---|---|
-| 1 (instructions) | P-1, P-2, P-3 | `.claude/commands/research-run.md`, `.claude/agents/second-reader.md` (new), `.claude/agents/antagonist.md`, `skills/run-pipeline_SKILL.md` |
-| 2 (`scripts/db.py`, one person, one after another) | P-14, P-4, P-5, P-6, P-7, P-8, P-9 | `scripts/db.py`, `scripts/tests/test_db_amend_writers.py`, `scripts/tests/test_db_integrity.py`, `scripts/tests/test_issue_register.py`, `scripts/tests/test_run_pipeline_refusals.py` |
-| 3 (other scripts) | P-11, P-12 | `scripts/research/retrieval_log.py`, `scripts/tests/test_scan_contract.py`, `scripts/research/emit_batch_sql.py`, `scripts/migrate_db.py` |
+| 1 (instructions) | P-1, P-2, P-3 | `.claude/commands/research-run.md`, `.claude/agents/second-reader.md` (new), `.claude/agents/antagonist.md`, `skills/run-pipeline_SKILL.md`, `governance/owner-browser.yaml` (one sentence, P-3 item 7) |
+| 2 (`scripts/db.py` and the quote check, one person, one after another) | P-11, P-14, P-4, P-5, P-6, P-7, P-9 | `scripts/research/retrieval_log.py`, `scripts/tests/test_scan_contract.py`, `scripts/db.py`, `scripts/tests/test_db_amend_writers.py`, `scripts/tests/test_db_integrity.py`, `scripts/tests/test_issue_register.py`, `scripts/tests/test_run_pipeline_refusals.py` |
+| 3 (other scripts) | P-12 | `scripts/research/emit_batch_sql.py`, `scripts/migrate_db.py` |
+
+Implementer 2 does **P-11 first**: until its fixture is rewritten, `test_scan_contract.py` stops early and P-7's new
+cases in that file would never run.
 
 No file is shared between implementers. Implementer 1 writes the prose that names what 2 changes (P-2 states the
 report P-5 reads; P-1 and P-3 state P-14's rule): **one tooling pull request holds all three**, merged by the
@@ -74,7 +81,7 @@ word. Those 43 cells were misjudged one by one; P-3 item 3 and P-9 item 3 answer
    Look a table's columns up before the first SELECT on it:
    `python3 -c "import sqlite3,sys;print([r[1] for r in sqlite3.connect('file:data/guidebook.db?mode=ro',uri=True).execute('select * from pragma_table_info(?)',(sys.argv[1],))])" <table>`."
    (No file is written: the first version's `schema.txt` needed a folder `/session-open` does not make.)
-2. Step 3, add three bullets:
+2. Step 3, add these four bullets (the fourth is a sentence moved from the end of the file):
    - "A note on a search, a candidate or a gap says only what the saved result list or a fetched page shows. What
      the search tool's written answer adds (a figure, a date, a description) is saved nowhere and is not written
      down until the page is fetched."
@@ -97,10 +104,11 @@ word. Those 43 cells were misjudged one by one; P-3 item 3 and P-9 item 3 answer
      on a row because its reader judged the row to be such a value."
    - "**A figure whose passage and context settle no group is written with no lens flag** (owner, 2026-12-06:
      'Yes, accept a figure with no lens'); a group is never added to get a row past a tool. Judgment adds the
-     groups: before the second reading, go through the run's figures that have none
-     (`db.py cell-status --parameter-id N` lists them under judgment, `groups_unrecorded`) and add each group the
-     passage or its context warrants (`add-lens-link`). Those still without one are counted in the pull request
-     text by this command, not by hand: `python3 -c "import sqlite3;print(sqlite3.connect('file:data/guidebook.db?mode=ro',uri=True).execute('select count(*) from source_value_extractions x where retired_at is null and not exists (select 1 from v_live_lens_links k where k.extraction_id=x.extraction_id)').fetchone()[0])"`."
+     groups: before the second reading, list the figures and statements that have none
+     (`python3 -c "import sqlite3;print([r[0] for r in sqlite3.connect('file:data/guidebook.db?mode=ro',uri=True).execute('select extraction_id from source_value_extractions x where retired_at is null and not exists (select 1 from v_live_lens_links k where k.extraction_id=x.extraction_id) order by 1')])"`,
+     with `GUIDEBOOK_DB_PATH`'s file in place of `data/guidebook.db` while on the scratch copy) and add each group
+     the passage or its context warrants (`add-lens-link`). The pull request text gives that list's length as left
+     at the end, by the same command, not by hand."
    - "A loading script passes cells through and calls the verbs unchanged. It never replaces, wraps or imports
      around a function under `scripts/`. Where a verb refuses, the script stops; the call is corrected or the
      problem filed (step 6)."
@@ -131,8 +139,9 @@ word. Those 43 cells were misjudged one by one; P-3 item 3 and P-9 item 3 answer
    against the source by the `second-reader` agent (`.claude/agents/second-reader.md`), whose brief is passed
    unchanged with the packet's path and the list of files to read. Its packet and its answer have the shape that
    file gives, both saved under `scratchpad/<session>/` and named by repository-relative path. Every entry under
-   `missing` becomes a row or a line of a named gap, and every fault is applied or answered in the pull request
-   text, before the critic. Mark verified the figures found right, giving the answer's path in `--reason`
+   `missing` becomes a row or a line of a named gap, and every fault is applied, or answered in
+   `scratchpad/<session>/reader-faults.md` (one line per fault not applied, with the reason), which the critic's
+   brief names, before the critic. Mark verified the figures found right, giving the answer's path in `--reason`
    (`amend-extraction` compares the packet with the row as it stands). A corrected figure is read again as it
    stands, by someone who did not write the correction's words, before it is marked."
 5. Step 5, the bullet "A question only the owner can answer: ...", replace by: "A question only the owner can
@@ -167,15 +176,14 @@ above. `skills/run-pipeline_SKILL.md`: P-3.
 
 **Rules.** Rule 7a: figures quoted in the new text carry their gap or translation number. CLAUDE.md is not edited.
 
-**Shows it works.** Run the step 7 command on the database: on 3ea6452a it prints the three later migrations of
-run 14 (`...021904`, `...021907`, `...022637`); the old command printed one. On a copy where a repair session's
-migration is applied after them it prints that too (the old one could not: `repair-1-register`,
-`repair-2-queue` and `qc-adjudication` recorded no pass). Run the step 1 command with `gaps`. No test goes red
+**Shows it works.** Run the step 7 command on the database: it prints every data migration applied after the
+first one of the last research run that has a recorded critic's pass (on 61f34f8f that run is run 15 and five
+migrations are printed; the old command printed at most the one a `REPAIRED` finding names). Run the step 1 command with `gaps`. No test goes red
 (prose only). Then the measure, over the next five runs, with `db.py issues`: occurrences per session of GAP-581,
 GAP-526, GAP-783, GAP-476 and GAP-481, and findings whose claim is a constant applied to all rows.
 
 **Honest limit (critic 2, finding 7).** This asks the author who wrote the constants to stop. What reads the
-result: the second reader, for the cells P-2 now names (role, origin, measurement, groups, harm); the critic's
+result: the second reader, for the cells P-2 now names (role, `echo_of`, measurement, groups, harm); the critic's
 sample, for an alias's type and a relation's `--stated`. If the measure does not fall, a committed loading
 script is the next step ("Not done").
 
@@ -197,9 +205,11 @@ every run from 2 to 12; F-720, 743, 770, 809). Packets and answers change shape 
 `scratchpad/session_2026-12-25-research-run-14-eu-fr/work/reader_brief.md` made general (no source list, no session
 name: the caller appends the packet path and the saved files of each source), with these changes:
 
-- Check 5 becomes: "role and origin: claim = the source asks for it itself; finding = it reports it or says
-  something falls short; `echo_of`, `root_type` and `root_ref_id` name the work the source takes the figure from,
-  and are empty when it states the figure as its own. Report a wrong one as a fault with field `role` or `origin`."
+- Check 5 becomes: "role: claim = the source asks for it itself; finding = it reports it or says something falls
+  short. `echo_of` names the standard or work the source takes the figure from, and is empty when the source
+  states the figure as its own. Report a wrong role as a fault with field `role`, a wrong or missing `echo_of`
+  with field `echo_of`. **Do not fault `root_type` or `root_ref_id`**: a figure a source states as its own rightly
+  carries the source's own number as `root_ref_id` and a kind as `root_type`."
 - Add check 8: "harm: a sentence saying a thing hurts, endangers, fails or shuts people out is a finding with the
   harm mark, and the favourable figure beside it is a row too. Report a missing mark as a fault with field `harm`."
 - Add check 9: "measurement: `measurement_paradigm` and `device_class` say how the source measured; report one the
@@ -218,7 +228,7 @@ name: the caller appends the packet path and the saved files of each source), wi
   {"id": N, "ok": false, "faults": [{"field": "...", "problem": "...", "correct": "..."}]}, {"id": N, "ok": null,
   "why": "..."}], "missing": [{"clause": "...", "page": N, "quote": "...", "what": "..."}]}`. `packet` is the
   repository-relative path, never an absolute one. Every row of the packet appears once. `field` is one of quote,
-  value, unit, comparator, subject, setting, where, role, origin, measured, harm, english, groups.
+  value, unit, comparator, subject, setting, where, role, echo_of, measured, harm, english, groups.
 
 In `antagonist.md`, after the paragraph "**Read-only, always.**", add: "Look a table's columns up with
 `PRAGMA table_info` before a SELECT on it."
@@ -263,11 +273,13 @@ choose a type.
    D-0182)." New: "`add-extraction` per stated figure: parameter, and each group the passage or its context
    warrants (`--identity`, `--icf` code and name, `--needs`). A figure that settles no group is written with no
    lens flag (owner, 2026-12-06, GAP-388) and judgment adds the groups with `add-lens-link`; `cell-status` lists
-   those still without one (`groups_unrecorded`)." In the next sentence, "with a lens as for a figure" stays.
+   under judgment those of a parameter still without one." In the next sentence, "with a lens as for a figure" stays.
 6. In the last paragraph ("**The issue register**"), old: "lists the known problems of a tool with how often each
    occurred" (runs over lines 589 to 590). New: "lists the known problems of a tool, those met in the most
-   sessions first, with those closed and met again since". In the same paragraph's list of cells that "needs no
-   hand fix: `db.py correct-cell`", after "an alias type" add ", the note on an alias".
+   sessions first, with those closed and met again since".
+7. `governance/owner-browser.yaml`, the description of `extraction_lens_links`: replace "A link can be retired,
+   never the last one." by "A link can be retired." (P-14). Then `grep -rn "never the last one" governance skills .claude scripts --include=*.md --include=*.yaml --include=*.py`
+   must print nothing.
 
 Not edited: the three mentions of Wayback (lines 183, 202, 582) and "Open once"'s sentence that the emitter "does
 NOT see a value `main` has since corrected" (it stays true: P-12).
@@ -278,9 +290,9 @@ rule 10's clause on hand SQL disguised in a migration does not conflict and is n
 **Shows it works.** `grep -c "Never write the row by hand" skills/run-pipeline_SKILL.md` prints 0 (1 today);
 `grep -c "is stated in at least one lens" skills/run-pipeline_SKILL.md` prints 0 (1 today);
 `python3 scripts/run_checks.py --changed-from origin/main --explain` (the skill is read by checks that resolve the
-verbs and flags it names: `groups_unrecorded` is not a flag; if `skill_vocabulary_audit` objects to a word, report
-it, do not reword the rule). No test goes red.
-**Risk.** Wording only. **Answers.** C-6, T-8; prose caller of P-4, P-8 and P-14 (rule 4; rule 7a, third shape).
+verbs and flags it names). `skill_vocabulary_audit` is red on untouched code (42 words when critic 2 ran it): the
+new prose must not raise that count; if it does, report the word, do not reword the rule. No test goes red.
+**Risk.** Wording only. **Answers.** C-6, T-8; prose caller of P-4 and P-14 (rule 4; rule 7a, third shape).
 
 ---
 
@@ -307,7 +319,8 @@ script supplies a group for every figure: 8,735 of the live links have basis `co
 | `db.py derive_extraction` | passes its lens through `insert_extraction` | follows; no edit |
 | `db.py retire_lens_link` | refuses a figure's last live link, citing the overruled sentence | **changed** (2) |
 | `db.py add_lens_link` | the figure exists and is live | none; it is how judgment adds a group |
-| `db.py _warn_identity_omitted`, `_print_identity_proposals` | read the live links | none: with no link they print nothing |
+| `db.py _warn_identity_omitted`, `_print_identity_proposals` | read the live links | none: the first prints nothing; the second prints its header and a "(none ...)" line |
+| `governance/owner-browser.yaml`, description of `extraction_lens_links` | "never the last one" | P-3 item 7 |
 | `db.py cell_status` | a lens filter selects figures by link | **changed** (3): lists the figures with none |
 | view `v_live_lens_links` | lists links | none; a figure with none has no row |
 | `scripts/assess/assess_cell.py` `_lens_clause`, `gather_extraction_links` | a figure reaches a cell only through a link | none: a figure with no link is linked `excluded` in every cell of its parameter with the reason "not stated in this cell's lens ... no live lens link", and hashed `:out`; adding a link later moves the hash, so `derivation_handshake_integrity` (K01) calls the determination stale |
@@ -315,7 +328,7 @@ script supplies a group for every figure: 8,735 of the live links have basis `co
 | `scripts/audit/code_value_identity_audit.py` | its subject is figures **with** a link | none; its lists do not cover these figures: `cell-status` and P-1's command do |
 | `scripts/audit/research_batch_dod.py` | no test of a figure's links (only its selftest seeds one) | none |
 | `scripts/tests/test_db_integrity.py` T018-05 | every live figure has a live link | **assertion removed** (4) |
-| `scripts/tests/test_db_amend_writers.py` T018-02, T018-09, T018-16, T126-07, T078-27 | the two refusals | **rewritten** (5) |
+| `scripts/tests/test_db_amend_writers.py` T018-02, T018-09, T018-16, T126-07, T078-27, T078-22 | the two refusals; the line `[✓] T018-05` | **rewritten** (5) |
 | `specifications` CHECK, `validate_evidence_state.py`, `validate_verification_consistency.py`, `test_evidence_cell_state_2_3.py`, `test_assess_cell_pilot.py` | the cell's lens | none |
 | render | reads determinations | none |
 | `skills/run-pipeline_SKILL.md` lines 354 to 356; `research-run.md` step 5; `second-reader.md` check 10 | prose | P-3 item 5; P-1; P-2 |
@@ -334,8 +347,10 @@ script supplies a group for every figure: 8,735 of the live links have basis `co
    ```
    Further down, under `# THE LENS WARRANT`, put the three calls (`_require_lens_warrant`, `_require_connection_ref`,
    `_refuse_all_by_context`) inside `if any(lens.values()):`. After the INSERT, when `links` is empty, print to
-   stderr: `NOTE: extraction {extraction_id} states no group; judgment adds them (db.py add-lens-link), and
-   cell-status lists it under groups_unrecorded.` In the docstring replace the bullet "NO LENS AT ALL ..." (down
+   stderr `NOTE: extraction {extraction_id} states no group; judgment adds them (db.py add-lens-link).` and, only
+   when `pid is not None`, the further words ` cell-status --parameter-id {pid} lists it under groups_unrecorded.`
+   (a statement about a provision has no parameter and is in no `cell-status` list: the run instruction's command
+   lists it). In the docstring replace the bullet "NO LENS AT ALL ..." (down
    to "land in one transaction.") by: "NO LENS IS ACCEPTED (owner 2026-12-06, GAP-388): a figure that settles no
    group is written with no link and judgment adds them. A warrant given with no group is refused. Since
    migration 131 (OR-1c) the lens is a set of LINKS ..." keeping the rest of that bullet from "Since migration 131".
@@ -361,7 +376,9 @@ script supplies a group for every figure: 8,735 of the live links have basis `co
      `r09.returncode != 0 and "links nothing" in out_of(r09)` and no figure or link written. Add **T018-09b**: the
      same call without `*BASIS` → `returncode == 0`, `n_figures() == nf + 1`, `n_links_now() == nl`, and
      `db.cell_status(<its parameter>)["stages"]["judgment"]["owed"]["groups_unrecorded"]` holds the new
-     extraction id; then `add-lens-link` on it → the id is gone from that list.
+     extraction id; then `add-lens-link` on it → the id is gone from that list. **Directly after T018-09b, read the
+     baseline again: `nf, nl = n_figures(), n_links_now()`**, because T018-10 to T018-15 compare with it and
+     T018-09b wrote one figure and one link.
    - **T126-07**: it passes `*CTX(...)` and no code. Assert `"links nothing" in out_of(r07_)`, nothing written;
      description "a code row with a warrant and no group is refused and writes nothing".
    - **T018-02**: now `r02.returncode == 0`; the figure has 0 live links; the count of rows in
@@ -372,12 +389,16 @@ script supplies a group for every figure: 8,735 of the live links have basis `co
      description without "and the last LIVE link".
    - **T078-27**: second half `r27b is None` and the figure then has 0 live rows in `extraction_lens_links`;
      description "add-lens-link refuses a retired figure; retire-lens-link retires its last link".
+   - **T078-22** (near the string `"[✓] T018-05" in integ`): it requires the line change 4 deletes. Delete the
+     `record("T078-22", ...)` call (two lines) and, in the comment above the fixture (`# R15 K02 and T018-05, read by
+     test_db_integrity ...`), delete the words " and T018-05". T078-21 stays as it is.
    Any other case of this file that goes red: stop and report (T126-29 and T126-34 were red before).
 
 **What makes sure judgment still adds the groups.** (a) The run instruction: groups are judged per row before
 the second reading, and the count still without one goes in the pull request text by command (P-1). (b) The
 second reader checks every figure's groups and reports a missing one as a fault (P-2, check 10). (c)
-`cell-status` lists them under judgment as owed. (d) The engine never uses such a figure silently: every cell of
+`cell-status` lists a parameter's figures under judgment as owed; a statement about a provision is listed only
+by the run instruction's command (P-1), which prints ids. (d) The engine never uses such a figure silently: every cell of
 its parameter records it as excluded with the reason, and a group added later makes the determination stale.
 **What does not:** nothing on main goes red for a figure left without a group. That is the ruling; a gate at
 merge would bring back the pressure to tag a group to get through. No column says "judgment has looked at this
@@ -520,7 +541,8 @@ disposition other than ADMITTED writes a pointer to a source the candidate did n
    (check that the INSERT below reads `data`; if a row dict was already built from it, set it there too);
    (b) not given otherwise and not `slugless` → the existing "found_under_slug is required ..." refusal;
    (c) given and `slugless` → the existing refusal; (d) given and not in `slugs` → the existing refusal
-   (**before** the next test); (e) given and `!= search_slug` → refuse: "found_under_slug {given!r} differs from
+   (**before** the next test; a slug given with **no `--exec-id` at all** passes (d) and is accepted, as today:
+   40 live candidates have no search); (e) given, **`search_slug is not None`** and `!= search_slug` → refuse: "found_under_slug {given!r} differs from
    the slug of exec {exec_id} ({search_slug!r}). A candidate is found under the slug its search had; where it
    belongs is --suggested-slug. Nothing was written."
 2. `resolve_candidate`:
@@ -547,7 +569,8 @@ search-slug refusal reads `found_under_slug IS NOT ?`: still true. Prose:
 `r_no = ls_cand(ex_slug)` now succeeds. Rewrite: `r_no.returncode == 0`, the new row's `found_under_slug` equals
 the slug of `ex_slug`, the count is `c_before + 1`; `r_bad` (`NOT-A-SLUG`) is still refused with "is not in
 `slugs`" and writes nothing more; `r_slug_on_bare` unchanged. Add: a real slug other than the search's → refused
-with "differs from the slug". No test passes `admitted_ref_id` beside another disposition
+with "differs from the slug"; **a real slug with no `--exec-id` → accepted** (the helper `ls_cand` always passes
+`--exec-id`: call `run_cli("add-candidate", ...)` with the same other flags and without it). No test passes `admitted_ref_id` beside another disposition
 (`grep -n "admitted_ref_id=\|--admitted-ref-id" scripts/tests/*.py`: lines 241 and 311 of this file and one in
 `test_run_pipeline_refusals.py`, all ADMITTED). Add: resolve EXHAUSTED → the new note line lacks "re-described
 from the source"; EXHAUSTED with `admitted_ref_id` → refused; resolve ADMITTED on a candidate with a search and
@@ -572,28 +595,9 @@ stays typed (GAP-013 open). Each is an instruction in P-1.
 
 **Tests.** Expected red: none known; check `grep -n "no source_scans row covers" scripts/tests/*.py` and, for a
 case whose source has a catalogue scan older than its parameter, assert the new words instead. Add one such case
-to `test_scan_contract.py` beside the existing scan-refusal cases, and one with no scan at all (old words).
+to `test_scan_contract.py` (yours since P-11; do P-11 first) beside the existing scan-refusal cases, and one with
+no scan at all (old words).
 **Risk.** None seen (a message). **Answers.** A-2 (message half).
-
-## P-8 correct-cell reaches the note on an alias
-
-**Without it.** A hand fix in five sessions: an alias's note, the recorder's own words, has no verb.
-
-**File.** `scripts/db.py`, `_CORRECTABLE_CELLS`: `"term_aliases": ("notes", ("alias_type", "notes")),`. Add to the
-comment above the dict "the note on an alias (5 sessions of 23 to 25 December)". `correct_cell` already handles a
-table whose trail column is itself corrected (the dated lines must be kept; only the reason is appended).
-
-**Dropped** (critic 1, findings 3, 4, 7; each stays a logged hand fix or has a route): `pub_title` and `publisher`
-(the guard accepts any four-character fragment of the file, and a corrected title silently orphans its reviewed
-English: both touch what is never to be got wrong); `term_id` (a label pick can be left resting on another term's
-form, a seed can be duplicated, and NOT-OURS has no target); `study_population` (two runs); a declination's
-reason (`revoke-declination`, then `decline-parameter` again, exists). `alias_provenance_audit.py` is not edited.
-
-**Tests.** Expected red: none. Add to `test_db_amend_writers.py` beside the `correct-cell` cases: `--table
-term_aliases --set notes=...` on a fixture alias → written, the dated line appended; a new text that drops an
-existing dated line → refused. Run `python3 scripts/audit/derived_not_curated_audit.py` before and after: same
-verdict on `_CORRECTABLE_CELLS`.
-**Risk.** Low. **Answers.** A-8 (alias note); A-5, A-6 and B-11 stay hand fixes, with the reason above.
 
 ## P-9 Help text and three parser slips
 
@@ -618,8 +622,10 @@ sentence typed in `--locator-status` is refused only by the writer (12 in run 1)
 string also covers `file_anchor` and `clause_id`, which `correct-cell` does not reach, and `_sve_locator_fields`
 selects the group by that string. The dict is not touched.
 
-**Tests.** Expected red: none. `db.py amend-extraction --help | grep -c "Not amendable"` prints 1; assert in
-`test_db_amend_writers.py` that `add-gap ... --distinct-from GAP-a --distinct-from GAP-b --dry-run` keeps both;
+**Tests.** Expected red: none. `db.py amend-extraction --help | grep -c "Not amendable"` prints 1; in `test_issue_register.py`, beside P-4's twin case: with **two open gaps on one typed subject** (the fixture
+P-4's case builds), file a third on that subject naming each twin with its own flag (`--distinct-from <a> --distinct-from <b>`,
+through the CLI, not the function) and assert exit 0 and one more row. On today's code only the last flag is kept
+and the call is refused, so the case is red before the edit;
 `python3 scripts/audit/derived_not_curated_audit.py` stays CLEAN (critic 1 ran it with `choices=[0, 1]`).
 **Risk.** None seen. **Answers.** A-3, A-20, B-8, C-6 (help half).
 
@@ -636,7 +642,8 @@ GAP-760, GAP-962.
 three-line running head stand between the halves (lines 684 to 690). That sentence still cannot be quoted whole;
 it stays two rows or a gap. **GAP-760 is not closed by this part**; its description is narrowed in the data work.
 
-**File and functions.** `scripts/research/retrieval_log.py`: `_Artefact.body`, `check_artefact_link`.
+**File and functions.** `scripts/research/retrieval_log.py`: `_Artefact.body`, `check_artefact_link`. **Implementer 2,
+before any other part.**
 
 **Changes.**
 1. `_Artefact.body`: `self._body = normalise_quote(PAGE_MARKER.sub("", text)) if text is not None else None`
@@ -650,11 +657,13 @@ is stored (`select count(*) from source_value_extractions where claim_text like 
 reads the file with `PAGE_MARKER.finditer`, not `body()`. `grep -rn "fetched before 2026-09-13" scripts/tests`.
 **Tests.** **Expected red: `scripts/tests/test_scan_contract.py`** (critic 2 measured 238 passing falling to 108
 of 112 and a TypeError): the fixtures at `E_FULL, E_SKIM, E_ONLY_SKIM = (claim(REF_A, "3", "full-read", "[PDF page 2 of 3]"), claim(REF_A, "2", "skim", "[PDF page 2 of 3]"), ...`
-use the page mark itself as the quote, so E01, E02, E03 and XX fail and what follows never runs. Rewrite: find
-where the fixture text of `REF_A` is written (`grep -n "PDF page" scripts/tests/test_scan_contract.py` and the
-helper that logs the file), and replace both quotes by four or more words that the fixture text holds on page 2
-(add a sentence to the fixture text if page 2 holds none). The suite must return to its full count
-(`python3 scripts/tests/test_scan_contract.py | tail -3` before and after: same total, 0 failed).
+use the page mark itself as the quote, so E01, E02, E03 and XX fail and what follows never runs. The mark was
+chosen because it holds the digits 2 and 3, the two claimed values, and the writer needs the claimed number in
+the quote. Rewrite exactly so (critic 2 ran it: 238 of 238): in the list `PAGES`, the second string becomes
+`"Fixture page two: the clear width of a corridor route is measured here. Fixture limits: 2 mm and 3 mm."`; in
+both `claim(REF_A, ...)` calls replace `"[PDF page 2 of 3]"` by `"Fixture limits: 2 mm and 3 mm"`. Nothing else of
+the fixture changes. The suite must then pass whole: its old total, 0 failed
+(`python3 scripts/tests/test_scan_contract.py | tail -3`); after the new cases below, the old total plus those.
 Add to the same file, with its own logged fixture text `"... the sign is also to be given in\n\n[PDF page 2 of 3]\nbraille at the door ..."`:
 the quote "the sign is also to be given in braille at the door" is `scoped` (today `missing`); the same text with
 a running head line between the halves stays `missing` (the limit above, pinned); a quote not in the text stays
@@ -716,8 +725,47 @@ reads `migrate_db`'s first line; re-run it). `python3 scripts/research/emit_batc
 | C2-15 the 847 | **Taken** in `AUDIT.md`: 744 in the window. |
 | C2-16 smaller | `schema.txt` dropped; no Write tool said; repository-relative said; the restored answers read (list (c)). |
 
+**Second round** (both critics re-checked the second version; all taken): P-6's test (e) now applies only to a
+candidate with a search; T078-22 named; the baseline re-read after T018-09b; P-8 dropped (the smaller choice);
+statements about provisions listed by a command that prints ids, and the NOTE no longer says otherwise;
+`test_scan_contract.py` and P-11 moved to implementer 2; the owner-browser sentence added; P-9's test specified;
+P-2's check 5 corrected (a source's own figure rightly carries its own number as root: only `echo_of` is judged);
+P-11's fixture given exactly; faults answered in a file of the session folder, since the pull request does not
+exist yet; P-1's proof stated without run numbers; the word `groups_unrecorded` kept out of the prose.
+
 Nothing of either critic was rejected outright. Two were taken only in part: C2-7 (above) and C1-9's request that
 L03 keep a fixture reaching `link-admission`, which is met by leaving L03 alone.
+
+## Research run 15, read for new problems (not audited)
+
+Run 15 merged after the audit. It is not in `derived/` or `handshake.json`. Read here: its 22 register problems
+(`select gap_id, count(*) from gap_occurrences where occurred_in_session like 'session_2026-12-25-research-run-15%' group by 1`),
+findings 843 to 853, and two sections of `sessions/session_2026-12-25-research-run-15-topics-fr.md`.
+
+| Item | What | Answered by |
+|---|---|---|
+| GAP-1001, GAP-947; the session's slip of a migration applied to the scratch copy | `migrate_db.py` does not say which database it opened | **P-12** (`Database:` line) |
+| GAP-1002 | The ground of a link to a group cannot be corrected, and a last link cannot be retired | **P-14**, by route: any link, the last included, is retired and the right one added. The ground itself stays outside `correct-cell`, on purpose: a ground is checked against words when a link is written, and a corrected one would skip that check |
+| GAP-811 (5 times) | `add-gap` names one twin at a time | **P-4** |
+| GAP-998 | A form held as a legacy `TRANSLATION` | P-1 (the refusal's own `correct-cell` call first) |
+| GAP-789 (3), GAP-620 (4) | A label already used on a topic; a source mined under a topic it is not linked to | Right refusals; nothing |
+| GAP-501, 599, 631, 718, 722 | Right refusals met once | Nothing |
+| GAP-644, GAP-645 | Publisher blocks | Outside the repository |
+| GAP-964, GAP-496 | A title of a source without a DOI | Not done (see "Not done": titles) |
+| **GAP-1003** (new) | Slopes in per mille cannot be written as a value | Not done: a unit enters by a schema change; OD-185 |
+| **GAP-1004** (new) | A wrong word in a search's note can only be followed by a dated remark | Not done: one occurrence; whether an audit reads words inside `findings_note`, as one does an alias's note, was not checked, so it is not safe to open |
+| **GAP-1005** (new) | `correct-cell` refused a new gap description that dropped a dated line | **No data was lost**: the call was refused and nothing written (GAP-992 holds both the line and the later line correcting it; read its description). The refusal is the design: a dated line is history. Close as a right refusal in the data work |
+| GAP-999 (4), GAP-832 (1) | An exemption must name the page image read; `add-source` has no `--isbn` | Not done: one run each; `correct-cell` sets an ISBN |
+| Findings 843, 846 | Whose demand a figure is (`echo_of`) | P-1 (judged per row), P-2 check 5 |
+| Findings 849, 850 | A row under the wrong parameter; figures of a source in no row | P-2 (the reader's faults and `missing` list are applied) |
+| Finding 851 | A search note naming the wrong guide | P-1 (notes rest on the saved list) |
+| Findings 844, 845, 847 | A tier, a gap's wording, bibliographic fields against the payload | Reader's judgment; repaired in the run |
+| Findings 848, 853 rejected; 852 undisposed | | Nothing |
+| "Every row stood on the wrong source number" when the run was replayed on a fresh copy | Source numbers are given in order, so a replay renumbers | Seen from a refusal before anything was emitted. Not done: belongs with the stale-copy design (P-12, "Dropped") |
+| The adjudicator's two searches logged after the fact | | The instruction already says plan, search, log; nothing |
+
+**No new problem of run 15 needs a change now.** None is both small and clearly safe beyond what P-4, P-12 and
+P-14 already do.
 
 ## Not done, and why
 
@@ -734,7 +782,7 @@ L03 keep a fixture reaching `link-admission`, which is met by leaving L03 alone.
 | First version P-10 | `1m30` in the translation check | Breaks reviewed translations; an instruction covers it. |
 | First version P-13 | A grade for every linked group at the batch gate | The engine already down-weights an ungraded group; five sessions of the window would have gone red on a rule no instruction then stated. |
 | A-4 | `amend-source` cannot set a verification method | Not met by any of the 14 runs. |
-| A-5, A-6, B-11 | Titles, an alias's term, a study's participants by `correct-cell` | P-8, "Dropped". |
+| A-5, A-6, A-8, B-11 | Titles, an alias's term or note, a study's participants, a declination's reason by `correct-cell` | Titles: the guard accepts any fragment of the file and a corrected title orphans its reviewed English. An alias's term: a label pick, a seed and NOT-OURS are unguarded. An alias's note: it carries the provenance marker of 338 aliases. Participants: two runs. A declination: `revoke-declination`, then `decline-parameter`. All stay logged hand fixes. |
 | A-7 | A verb to change a quote or a qualitative value | Another quote is another row (D-0168): retire and rewrite (P-1). |
 | A-14 | Exemption flag on `relate-extraction` | Two occurrences; it loosens the rule that a quote be in the bytes. |
 | A-15 | `REPAIRED` accepting a commit | No research run changes code. |
