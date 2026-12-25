@@ -10614,3 +10614,54 @@ OD-181 STATUS: REFERRED BACK TO THE OWNER
 - **OD-182: what grade does such a paper take?** The case is REF-01194, a 2017 German conference paper (Weißgerber and others) on echo and cochlear implants. Nothing in it or in what was retrieved says that it was reviewed. Recommendation of the adjudicator and the recorder: grey, tier 3, and it is held so meanwhile. Full account: the session record and quality-control report of research run 13.
 
 OD-182 STATUS: REFERRED BACK TO THE OWNER
+
+## Restored 2026-12-25 — owner answers of 2026-12-05 and 2026-12-06 that never reached main
+
+The three entries below are copied word for word from branch `claude/awesome-carson-357pna` (tip `01170338`), where they were recorded on contact after PR #258 had already merged. They are restored as the record of what the owner answered. Nothing they list as an action has been carried out by this entry: the files, skills, plan and audit they name are as they were on main. Where a later owner statement differs, the later one governs. Entries above that still read OD-92, OD-99, OD-100 or OD-107 as referred back were written without these answers on main.
+
+## Owner answers 2026-12-05 — repository cleanup decisions
+Eleven closed questions put to the owner after the repository audit; each answer is the option the proposer recommended. The owner's selections, verbatim from the prompt's option labels:
+1. Scratchpad folder naming: "Session stem". `scratchpad/<session_YYYY-MM-DD-slug>` identical to `CURRENT`; the `pr-<n>-<slug>` convention and "open the PR first" are superseded (rule 9 stands).
+2. Session records: "No, derive it". A `sessions/<stem>.md` is no longer required for every session; the session a gate examines is derived from the changeset's data migrations (rule 8), and `sessions/LATEST-RESEARCH` is retired.
+3. Live plan: "Yes, with the DR's rules". `workplan/2026-11-12-bidirectional-pipeline/REMEDIATION-PLAN.md` sets the order of work and `decisions/DR-2026-08-19-research-restart-operative-instrument.md` keeps governing the rules; its "no successor plan" clause is superseded as to that plan.
+4. Prior-version `references/` corpus: "Delete after the sweep". Delete each file with no live caller (toc.md, connections/, prior-version methodology files, duplicates); the three verified-sources JSON files the `terms.catalogue` CHECK names, and anything code reads, stay.
+5. The 17 codes in `lang_jur_map` that `base_jurisdictions` lacks (AR AT CL CO CR CY EC ET GH GT MA MX PE PH TH TZ UY): "Delete the map rows".
+6. CODEOWNERS: "Add both" (`/.claude/` and `/skills/`).
+7. The claude.ai chat surface: "Yes, retired". `scripts/bootstrap.sh` and the project-instructions paragraph that fetches it are removed, and the architecture file's surface description is rewritten or removed.
+8. Citation-mining depth (research contract R2): "Depth 1 per pass". R2's "depth 2-3" is superseded; deeper levels are separate passes.
+9. Old workplans and ACTIVE-labelled architecture files: "Delete those with no caller".
+10. Jurisdiction names in `base_jurisdictions.name_en`: "Right as they are".
+11. Repository weight (transcripts, retrieval-log): "Nothing now".
+SUPERSEDES: `scratchpad/README.md`'s `pr-<n>-<slug>` directive of 2026-09-02, as to naming and PR timing; the "UN"/"depth 2-3" wording of research contract R2; the DR-2026-08-19 "no successor" clause as to REMEDIATION-PLAN.
+DATE: 2026-12-05 — owner answers, relayed in session and recorded on contact per CLAUDE.md rule 0.
+
+## Owner answers 2026-12-06 — leftover cleanup decisions
+Seven closed questions put to the owner after the Opus resolver's report; each answer is the option the proposer or the resolver recommended, except the first, where the owner took the resolver's recommendation over the proposer's lean.
+1. The `multilingual-research` and `functional-deficit-researcher` skills: "Retire both". Callers repointed to `run-pipeline` and the `db.py` verbs.
+2. `references/fdr/`: "Delete with the skill". `governance/evidence-architecture.md:135` becomes a past-tense pointer (`git show 313169f:references/fdr/`).
+3. `references/standards-supersession-tracker.md`: "Amend and delete". `governance/legal-regulatory.md:95` names `references/standards-registry.md` as the home of currency; the tracker is deleted.
+4. `references/standards-registry.md`: "Delete them". The blocks for scoped-out jurisdictions and the duplicate blocks go; SUPERSEDED-standard blocks stay.
+5. `skills/session-consolidator_SKILL.md`: "Strip the stale steps". The `sessions/LATEST` GET/PUT and the GitHub-API session-close write are removed; the rest stays.
+6. The `description:` lines for `adversarial-research`, `integrity-protocol` and `voice-style`: "Apply as drafted" (the three lines in the Opus resolver's `skill-descriptions.patch`).
+7. `decisions.decision_artifacts` pointers to files deleted on 2026-12-05: "No, they are records". They are not live callers; each file is recoverable with `git show 313169f:<path>`.
+SUPERSEDES: `skills/multilingual-research_SKILL.md` and `skills/functional-deficit-researcher_SKILL.md` as the research stage's named skills in `skills/run-pipeline_SKILL.md`; `governance/legal-regulatory.md:95` (the tracker as currency home); `governance/evidence-architecture.md:135` (`references/fdr/` as the live corpus).
+DATE: 2026-12-06 — owner answers, relayed in session and recorded on contact per CLAUDE.md rule 0.
+
+## Owner answers 2026-12-06 (second set) — the Fable audit's open decisions, and the frame
+The owner's frame, said the same day: "this is a simple project where we are simply setting up all these tools and protocols and skills to fill in a database so that we have a genuine academically valid record of all research we have performed. That's it. All this machinery is just to establish provenance and thoroughness in research so that we can ground our project correctly." "Our pipeline, then, is fully walkable in all directions so that we can properly establish and justify every item that gets rendered in the final phase because we can trace it all the way back to our research." "Our base is just used to set up our research phase."
+Eleven closed questions put after the Fable audit (`workplan/2026-12-06-fable-audit.md`); each answer is the option the auditor recommended.
+1. OD-92 (marker when sources differ): "Strongest verified, non-grey". The value carries the best marker held among its verified, non-grey sources.
+2. OD-99 (an unverified source's value): "⚠ for UNVERIFIED, and yes". A retrieved but UNVERIFIED source's value carries ⚠; "could not be retrieved" means no logged retrieval or the method `corroborated-not-retrieved`.
+3. OD-100: "No: shown and listed, does not govern". A source that could not be retrieved and has no route does not govern a value.
+4. GAP-388: "Yes, accept a figure with no lens". `db.py add-extraction` stops refusing a figure that names no lens; judgment adds the groups later.
+5. CORRECTED source rows: "Yes, accept". A correction backed by a logged retrieved payload counts as reviewed without a separate owner review.
+6. `skills/session-consolidator_SKILL.md`: "Yes, retire". Supersedes the 2026-12-06 answer 5 (strip its stale steps), as to keeping the skill.
+7. `doctrine_recheck`: "Demote now, then delete". The check goes advisory, then the check, its skill and `governance/doctrine-recheck.md` are deleted after the sweep (OD-107).
+8. Order of work: "Adopt FABLE-PLAN". `workplan/2026-12-06-fable-plan.md` is the order of work; `workplan/2026-11-12-bidirectional-pipeline/REMEDIATION-PLAN.md`'s open tasks are a backlog opened only when a research batch meets their gap.
+9. The owner browser (`scripts/generate/owner_browser_build.py`, `governance/owner-browser.yaml`): "No, delete it", with its test assertions.
+10. PR #258: "Yes, merge under the waiver". Rule 10 (research and tooling ship apart) is waived for that one PR, which carries the repository cleanup, the committed data migrations of 2026-12-02 to 2026-12-05 and the tooling that wrote them; later tooling goes in tooling-only PRs before data.
+11. The snapshot tag: the owner pointed out that a tag already exists on the remote: `2026-12-04`, commit `fa2ab70e` (`main` after #257), which precedes every deletion of PR #258 and holds `313169f` as an ancestor. No `snapshot/` tag is made. Recover any deleted file with `git show 2026-12-04:<path>` (or `git show 313169f:<path>`, the merge of #256, an ancestor of that tag).
+Reading 6 of the 2026-12-04 pilot (is choosing one reading per cell "computing"?) is deferred until a renderer exists.
+SUPERSEDES: the 2026-12-05 answer 3 ("Yes, with the DR's rules": REMEDIATION-PLAN sets the order of work), as to the order only; the 2026-12-06 answer 5 as to keeping `session-consolidator`; the definition of `base` in CLAUDE.md section 3 as "the vocabularies and registries every other stage points into", narrowed by "Our base is just used to set up our research phase" (the sentence is amended in the next tooling change).
+ACTION (pending): T1 and T2 of the plan, in tooling-only PRs from `main` after #258 merges; the three `mcp__claude-code-remote__` deny entries in `.claude/settings.json` are the owner's.
+DATE: 2026-12-06 — owner answers, relayed in session and recorded on contact per CLAUDE.md rule 0.
