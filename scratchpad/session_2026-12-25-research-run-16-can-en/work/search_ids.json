@@ -1,0 +1,142 @@
+{
+"s1": {
+"exec_id": 574,
+"slug": "visual-impairment-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-25-research-run-16-can-en/6a811dc1a58aad15.json"
+},
+"s2": {
+"exec_id": 575,
+"slug": "deaf-acoustic-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-25-research-run-16-can-en/63e785c3f80701eb.json"
+},
+"s3": {
+"exec_id": 576,
+"slug": "mobility-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-25-research-run-16-can-en/aea09a3a25548dd8.json"
+},
+"s4": {
+"exec_id": 577,
+"slug": "neurodivergent-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-25-research-run-16-can-en/3b10a950fa617285.json"
+},
+"s5": {
+"exec_id": 578,
+"slug": "accessible-design-failures-poor-performance",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-25-research-run-16-can-en/842cff35c631b673.json"
+},
+"s6": {
+"exec_id": 579,
+"slug": "intellectual-disability-built-environment-design",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-25-research-run-16-can-en/1b9ec08cf99a1e98.json"
+},
+"s7": {
+"exec_id": 580,
+"slug": "ot-cpg-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-25-research-run-16-can-en/9b1cef5371284ab4.json"
+},
+"s8": {
+"exec_id": 581,
+"slug": "jurisdiction-matrix-accessibility-standards",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-25-research-run-16-can-en/71ca030635a01363.json"
+},
+"s9": {
+"exec_id": 582,
+"slug": "jurisdiction-matrix-accessibility-standards",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-25-research-run-16-can-en/6ca4eae46cc4b5fd.json"
+},
+"s10": {
+"exec_id": 583,
+"slug": "jurisdiction-matrix-accessibility-standards",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-25-research-run-16-can-en/ae9fb61477edfadf.json"
+},
+"s11": {
+"exec_id": 584,
+"slug": "deafblind-built-environment-design",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-25-research-run-16-can-en/e76a3fb983f5790b.json"
+},
+"s12": {
+"exec_id": 585,
+"slug": "neurodivergent-built-environment",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-25-research-run-16-can-en/51a2bf01ad045397.json"
+},
+"s13": {
+"exec_id": 586,
+"slug": "ot-built-environment-interface",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-25-research-run-16-can-en/adde3ca45e5b7609.json"
+},
+"s14": {
+"exec_id": 587,
+"slug": "manoeuvring-footprint-vs-turning-radius-methodology",
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false,
+"art": "retrieval-log/session_2026-12-25-research-run-16-can-en/35e03f4d297d8b54.json"
+}
+}

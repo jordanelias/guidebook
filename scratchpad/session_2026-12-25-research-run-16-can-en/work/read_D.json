@@ -1,0 +1,1314 @@
+[
+{
+"id": 5192,
+"ref": "REF-01215",
+"subject": "accessible parking",
+"definition": "Designated parking for disabled drivers/passengers",
+"value": "challenging to find a parking spot near the entrance",
+"role": "finding",
+"harm": 1,
+"setting": "one public building",
+"where": "Table 1, PDF p. 8",
+"quote": "“Only street parking was available, which made it challenging to find a parking spot near the entrance. We had to walk about a block to get to the entrance.”—Participant 3",
+"groups": [
+"MOB (context): Concerns people who can walk or stand only a short while before they must rest"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "parking a block from the entrance"
+}
+]
+},
+{
+"id": 5193,
+"ref": "REF-01215",
+"subject": "firm and even path surface",
+"definition": "The surface of an outdoor path is solid and level enough to walk and roll over without jolts.",
+"value": "The sidewalk was in a very bad state of disrepair",
+"role": "finding",
+"harm": 1,
+"setting": "way to one public building",
+"where": "Table 1, PDF p. 8",
+"quote": "“The sidewalk was in a very bad state of disrepair. It is also obstructed because of bushes and foliage.”—Participant 1",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even way, a firm hold or a seat they can rise from"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "footway in disrepair and overgrown"
+}
+]
+},
+{
+"id": 5194,
+"ref": "REF-01215",
+"subject": "footway free of obstacles",
+"definition": "A way for people on foot, beside a street or on a route to or in a building, on which one can move without going round things or crowds.",
+"value": "obstructed because of bushes and foliage",
+"role": "finding",
+"harm": 1,
+"setting": "way to one public building",
+"where": "Table 1, PDF p. 8",
+"quote": "“The sidewalk was in a very bad state of disrepair. It is also obstructed because of bushes and foliage.”—Participant 1",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even way, a firm hold or a seat they can rise from"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "footway in disrepair and overgrown"
+}
+]
+},
+{
+"id": 5195,
+"ref": "REF-01215",
+"subject": "step-free alternative to stairs",
+"definition": "A ramp, lift, platform lift, stairlift or stair-climbing aid provided beside a stair or step.",
+"value": "There could be ramp access on both sides of the building instead of just one",
+"role": "finding",
+"harm": 1,
+"setting": "one public building with many stairs",
+"where": "Table 1, PDF p. 8",
+"quote": "“There weren’t ramps at all entrances. There were a lot of stairs in the building, and that could make it hard for people to access the building. There could be ramp access on both sides of the building instead of just one.”—Participant 1",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, turn, come close or go in"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "ramp on one side of the building only"
+}
+]
+},
+{
+"id": 5196,
+"ref": "REF-01215",
+"subject": "slip-resistant surface",
+"definition": "A floor or paving that does not become slippery, wet or dry.",
+"value": "the sidewalk and ramp were slippery",
+"role": "finding",
+"harm": 1,
+"setting": "footway and ramp of one public building in snow",
+"where": "Table 1, PDF p. 8",
+"quote": "“We visited the building on a very snowy day, and the sidewalk and ramp were slippery.”—Participant 3",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even way, a firm hold or a seat they can rise from"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "footway and ramp in snow"
+}
+]
+},
+{
+"id": 5197,
+"ref": "REF-01215",
+"subject": "ramp",
+"definition": "An inclined walking or wheeling surface, built as a discrete element, that bridges a level difference on a route. Excludes the running slope of paths, walkways and trails.",
+"value": "The ramp was really long",
+"role": "finding",
+"harm": 1,
+"setting": "ramp of one public building; its length is not given",
+"where": "Table 1, PDF p. 8",
+"quote": "“The ramp was really long, and the railing was covered in snow.”—Participant 3",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even way, a firm hold or a seat they can rise from"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "long ramp with a snow-covered rail"
+}
+]
+},
+{
+"id": 5198,
+"ref": "REF-01215",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"value": "the railing was covered in snow",
+"role": "finding",
+"harm": 1,
+"setting": "ramp of one public building; its length is not given",
+"where": "Table 1, PDF p. 8",
+"quote": "“The ramp was really long, and the railing was covered in snow.”—Participant 3",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even way, a firm hold or a seat they can rise from"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "long ramp with a snow-covered rail"
+}
+]
+},
+{
+"id": 5199,
+"ref": "REF-01215",
+"subject": "stair",
+"definition": "A flight of steps by which a level difference is climbed on foot.",
+"value": "several closely spaced steps that felt dangerous",
+"role": "finding",
+"harm": 1,
+"setting": "entrance of one public building",
+"where": "Table 1, PDF p. 8",
+"quote": "“The entrance had several closely spaced steps that felt dangerous.”—Participant 3",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even way, a firm hold or a seat they can rise from"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "closely spaced entrance steps"
+}
+]
+},
+{
+"id": 5200,
+"ref": "REF-01215",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"value": "Low handrails or inconsistencies in the height of handrails may make using the stairs uncomfortable",
+"role": "finding",
+"harm": 1,
+"setting": "stairs of the buildings visited; no height is given",
+"where": "Table 1, PDF p. 8",
+"quote": "“Low handrails or inconsistencies in the height of handrails may make using the stairs uncomfortable. In addition, the stairs often were uneven or unlevel, which may create issues for those with motor issues that accompany a cognitive disability.”—Participant 3",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even way, a firm hold or a seat they can rise from"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "low or uneven handrails and uneven stairs"
+}
+]
+},
+{
+"id": 5201,
+"ref": "REF-01215",
+"subject": "stair",
+"definition": "A flight of steps by which a level difference is climbed on foot.",
+"value": "the stairs often were uneven or unlevel",
+"role": "finding",
+"harm": 1,
+"setting": "stairs of the buildings visited; no height is given",
+"where": "Table 1, PDF p. 8",
+"quote": "“Low handrails or inconsistencies in the height of handrails may make using the stairs uncomfortable. In addition, the stairs often were uneven or unlevel, which may create issues for those with motor issues that accompany a cognitive disability.”—Participant 3",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even way, a firm hold or a seat they can rise from"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "low or uneven handrails and uneven stairs"
+}
+]
+},
+{
+"id": 5202,
+"ref": "REF-01215",
+"subject": "double-leaf door",
+"definition": "A doorway closed by two leaves, one of which alone is to be wide enough to pass.",
+"value": "very narrow and only half open",
+"role": "finding",
+"harm": 1,
+"setting": "office door of one public building; no width is given",
+"where": "Table 1, PDF p. 8",
+"quote": "“The door to the offices was very narrow and only half open. The other side was barred... We were not sure if it was locked or not, or if it could be pulled or pushed. It’s also possible that the elevator was narrow. . . Don’t limit access.”—Participant",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, turn, come close or go in",
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "double door with one leaf barred"
+}
+]
+},
+{
+"id": 5203,
+"ref": "REF-01215",
+"subject": "power-operated door",
+"definition": "A door or gate opened or closed by a drive instead of by hand.",
+"value": "There were no accessible buttons to open any of the doors on any floor",
+"role": "finding",
+"harm": 1,
+"setting": "doors, and the sill between a hallway and a washroom, of one public building",
+"where": "Table 1, PDF p. 8",
+"quote": "“There were no accessible buttons to open any of the doors on any floor. There was a lip on the floor in the transition between the hallway and the washroom, which made it a tripping hazard. The transition areas should be as smooth as possible.”—Participant 3",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, turn, come close or go in",
+"LMB (context): Concerns people with limited strength or use of their hands, who work a door or a flush"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "doors without buttons and a raised sill"
+}
+]
+},
+{
+"id": 5204,
+"ref": "REF-01215",
+"subject": "level threshold",
+"definition": "Zero-step entry at doorway",
+"value": "There was a lip on the floor in the transition between the hallway and the washroom, which made it a tripping hazard",
+"role": "finding",
+"harm": 1,
+"setting": "doors, and the sill between a hallway and a washroom, of one public building",
+"where": "Table 1, PDF p. 8",
+"quote": "“There were no accessible buttons to open any of the doors on any floor. There was a lip on the floor in the transition between the hallway and the washroom, which made it a tripping hazard. The transition areas should be as smooth as possible.”—Participant 3",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, turn, come close or go in",
+"LMB (context): Concerns people with limited strength or use of their hands, who work a door or a flush"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "doors without buttons and a raised sill"
+}
+]
+},
+{
+"id": 5205,
+"ref": "REF-01215",
+"subject": "Changes in level",
+"definition": "Height of a small step or ridge between two floor surfaces that a wheel or foot crosses on a way, a lift car and its landing included.",
+"value": "The ridge between the hallway and the elevator floor was just too high",
+"role": "finding",
+"harm": 1,
+"setting": "lift of one public building; no height is given",
+"where": "Table 1, PDF p. 8",
+"quote": "“The uneven surface from the elevator to the hallways made entering and leaving the elevator uncomfortable. The ridge between the hallway and the elevator floor was just too high. It could also pose challenges for wheelchair users.”",
+"groups": [
+"MOB (named_in_text): wheelchair users"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "ridge between hallway and lift"
+}
+]
+},
+{
+"id": 5206,
+"ref": "REF-01215",
+"subject": "rest point seating",
+"definition": "Seating provided at intervals along a route to permit recovery without leaving the route",
+"value": "you couldn’t sit down or take a rest when walking up the ramp",
+"role": "finding",
+"harm": 1,
+"setting": "benches along the ramp of one public building in winter",
+"where": "Table 1, PDF p. 8",
+"quote": "“Some of the outdoor benches were completely covered in snow, which meant that you couldn’t sit down or take a rest when walking up the ramp, if needed. After a snowfall, they should promptly shovel the walkway area, including outdoor benches.”—Participant 3",
+"groups": [
+"MOB (context): Concerns people who can walk or stand only a short while before they must rest"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "benches covered in snow"
+}
+]
+},
+{
+"id": 5207,
+"ref": "REF-01215",
+"subject": "rest point seating",
+"definition": "Seating provided at intervals along a route to permit recovery without leaving the route",
+"value": "low to the ground and uncomfortable. It was hard to get up out of",
+"role": "finding",
+"harm": 1,
+"setting": "shared rooms of one public building; no height is given",
+"where": "Table 1, PDF p. 8",
+"quote": "“Seating in common areas was low to the ground and uncomfortable. It was hard to get up out of. There should be a variety of chairs for people with different accommodation needs.”—Participant 3",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even way, a firm hold or a seat they can rise from"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "low seating"
+}
+]
+},
+{
+"id": 5208,
+"ref": "REF-01215",
+"subject": "rest point seating",
+"definition": "Seating provided at intervals along a route to permit recovery without leaving the route",
+"value": "folding chairs, which were not comfortable or easy to use",
+"role": "finding",
+"harm": 1,
+"setting": "one public building",
+"where": "Table 1, PDF p. 8",
+"quote": "“The second floor had folding chairs, which were not comfortable or easy to use. Have more accessible/comfortable seating options.”—Participant 3",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even way, a firm hold or a seat they can rise from"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "folding chairs"
+}
+]
+},
+{
+"id": 5209,
+"ref": "REF-01215",
+"subject": "rest point seating",
+"definition": "Seating provided at intervals along a route to permit recovery without leaving the route",
+"value": "There wasn’t any place to sit and rest",
+"role": "finding",
+"harm": 1,
+"setting": "one large public building",
+"where": "Table 1, PDF p. 8",
+"quote": "“The building is big with long hallways. There wasn’t any place to sit and rest, which made it difficult to access the whole building. Install benches in long hallways so that people can take a break if needed and then continue.”—Participant 3",
+"groups": [
+"MOB (context): Concerns people who can walk or stand only a short while before they must rest"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "long hallways without seats"
+}
+]
+},
+{
+"id": 5210,
+"ref": "REF-01215",
+"subject": "accessible bathroom",
+"definition": "Bathroom designed for wheelchair users and people with disabilities",
+"value": "There weren’t bathrooms on every floor",
+"role": "finding",
+"harm": 1,
+"setting": "one public building",
+"where": "Table 1, PDF p. 8",
+"quote": "“There weren’t bathrooms on every floor.”—Participant 3",
+"groups": [
+"MOB (context): Concerns people who can walk or stand only a short while before they must rest"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "no bathroom on some floors"
+}
+]
+},
+{
+"id": 5211,
+"ref": "REF-01215",
+"subject": "flush valves and related plumbing",
+"definition": "Valves and pipes behind a toilet, against which the back of a person who leans back can come to rest.",
+"value": "manually flush the toilet, which could be hard for some people",
+"role": "finding",
+"harm": 1,
+"setting": "washroom of one public building; no height is given",
+"where": "Table 1, PDF p. 8",
+"quote": "“You had to manually flush the toilet, which could be hard for some people. Also, the paper towel dispenser was too high and could be hard for some people to reach. Install motion sensor flushers and have the option of a lower paper towel dispenser.”—Participant 3",
+"groups": [
+"LMB (context): Concerns people with limited strength or use of their hands, who work a door or a flush",
+"LPA (context): Concerns people of short stature, who reach less high"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "manual flush and high paper towel dispenser"
+}
+]
+},
+{
+"id": 5212,
+"ref": "REF-01215",
+"subject": "air driers",
+"definition": "Paper towels or a dryer placed and made so that a person can dry both hands from a wheelchair.",
+"value": "the paper towel dispenser was too high",
+"role": "finding",
+"harm": 1,
+"setting": "washroom of one public building; no height is given",
+"where": "Table 1, PDF p. 8",
+"quote": "“You had to manually flush the toilet, which could be hard for some people. Also, the paper towel dispenser was too high and could be hard for some people to reach. Install motion sensor flushers and have the option of a lower paper towel dispenser.”—Participant 3",
+"groups": [
+"LMB (context): Concerns people with limited strength or use of their hands, who work a door or a flush",
+"LPA (context): Concerns people of short stature, who reach less high"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "manual flush and high paper towel dispenser"
+}
+]
+},
+{
+"id": 5213,
+"ref": "REF-01215",
+"subject": "urinal",
+"definition": "A urinal, by whether it stands on the floor or hangs, and what it has beside it.",
+"value": "propped up on a higher step and didn’t have any handrails",
+"role": "finding",
+"harm": 1,
+"setting": "men's washroom of one public building",
+"where": "Table 1, PDF p. 8",
+"quote": "“The urinals in the men’s room were propped up on a higher step and didn’t have any handrails, so they wouldn’t be usable for some people.”—Participant 3",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even way, a firm hold or a seat they can rise from"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "urinals on a step without rails"
+}
+]
+},
+{
+"id": 5214,
+"ref": "REF-01215",
+"subject": "power-operated door",
+"definition": "A door or gate opened or closed by a drive instead of by hand.",
+"value": "did not have accessible buttons to open the doors",
+"role": "finding",
+"harm": 1,
+"setting": "washroom doors of one public building; no force is given",
+"where": "Table 1, PDF p. 8",
+"quote": "“The second-floor and third-floor washrooms did not have accessible buttons to open the doors. You had to push them open yourself. The second-floor washroom doors were also extremely heavy and hard to pull open.”—Participant 3",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, turn, come close or go in",
+"LMB (context): Concerns people with limited strength or use of their hands, who work a door or a flush"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "heavy washroom doors without buttons"
+}
+]
+},
+{
+"id": 5215,
+"ref": "REF-01215",
+"subject": "operating force",
+"definition": "Force required to operate hardware",
+"value": "extremely heavy and hard to pull open",
+"role": "finding",
+"harm": 1,
+"setting": "washroom doors of one public building; no force is given",
+"where": "Table 1, PDF p. 8",
+"quote": "“The second-floor and third-floor washrooms did not have accessible buttons to open the doors. You had to push them open yourself. The second-floor washroom doors were also extremely heavy and hard to pull open.”—Participant 3",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, turn, come close or go in",
+"LMB (context): Concerns people with limited strength or use of their hands, who work a door or a flush"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "heavy washroom doors without buttons"
+}
+]
+},
+{
+"id": 5216,
+"ref": "REF-01215",
+"subject": "dimensions of a bathroom or toilet room",
+"definition": "Length or width of a bathroom or toilet room between its walls.",
+"value": "The washroom stalls are small",
+"role": "finding",
+"harm": 1,
+"setting": "one public building; no size is given",
+"where": "Table 1, PDF p. 8",
+"quote": "“The washroom stalls are small.”—Participant 4",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, turn, come close or go in"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "small washroom stalls"
+}
+]
+},
+{
+"id": 5217,
+"ref": "REF-01215",
+"subject": "contrasting markings on a ramp",
+"definition": "A ramp or lifting platform carries light and dark marks, so that it is seen whatever the floor beside it.",
+"value": "some kind of visual indication of where the ramp is",
+"role": "finding",
+"harm": 1,
+"setting": "ramp of one public building",
+"where": "Table 2, PDF p. 9",
+"quote": "“The ramp could be less obstructed. They could have the ground painted a different colour or have some kind of visual indication of where the ramp is.”—Participant 1",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "ramp that does not stand out"
+}
+]
+},
+{
+"id": 5218,
+"ref": "REF-01215",
+"subject": "footway free of obstacles",
+"definition": "A way for people on foot, beside a street or on a route to or in a building, on which one can move without going round things or crowds.",
+"value": "benches, trees, etc., on pathways can be overwhelming",
+"role": "finding",
+"harm": 1,
+"setting": "paths to one public building",
+"where": "Table 2, PDF p. 9",
+"quote": "“Visual interruptions and obstructions in the form of benches, trees, etc., on pathways can be overwhelming.”—Participant 4",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "benches and trees on pathways"
+}
+]
+},
+{
+"id": 5219,
+"ref": "REF-01215",
+"subject": "visual contrast on stair risers",
+"definition": "The upright face of a step stands out from the tread by its lightness or colour.",
+"value": "no difference in colour between the treads and risers",
+"role": "finding",
+"harm": 1,
+"setting": "outdoor stairs of one public building",
+"where": "Table 2, PDF p. 9",
+"quote": "“The exterior stairs have no difference in colour between the treads and risers.”—Participant 4",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found",
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "stairs of one colour"
+}
+]
+},
+{
+"id": 5220,
+"ref": "REF-01215",
+"subject": "internal fire doors",
+"definition": "A door inside a dwelling that holds back fire.",
+"value": "make the hallway seem crowded, which may lead to overwhelm",
+"role": "finding",
+"harm": 1,
+"setting": "hallways of one older public building",
+"where": "Table 2, PDF p. 9",
+"quote": "“Visual and physical obstructions from the addition of fire doors in the hallways make the hallway seem crowded, which may lead to overwhelm.”—Participant 4",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "fire doors added in hallways"
+}
+]
+},
+{
+"id": 5221,
+"ref": "REF-01215",
+"subject": "ceiling height",
+"definition": "How high the ceiling of a room or hallway is, and how it changes from one part of a building to another.",
+"value": "seem low in comparison to the ceiling height in the original building",
+"role": "finding",
+"harm": 1,
+"setting": "newer part of one public building beside its older part; no height is given",
+"where": "Table 2, PDF p. 9",
+"quote": "“The ceilings in the more modern addition seem low in comparison to the ceiling height in the original building, creating visual disturbances that may be unsettling.”—Participant 4",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "low ceilings beside high ones"
+}
+]
+},
+{
+"id": 5222,
+"ref": "REF-01215",
+"subject": "contrast with the door frame",
+"definition": "A door, or its handle, differs in colour from what is around it, so that it is found by sight.",
+"value": "the same colour being used for the elevator doors and the wall surrounding the door",
+"role": "finding",
+"harm": 1,
+"setting": "main lift of one public building",
+"where": "Table 2, PDF p. 9",
+"quote": "“The main elevator is hard to identify due to the same colour being used for the elevator doors and the wall surrounding the door. To a passerby, the elevator door looks like a divot in the wall.”—Participant 4",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found",
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "lift door in the colour of the wall"
+}
+]
+},
+{
+"id": 5223,
+"ref": "REF-01215",
+"subject": "surface pattern",
+"definition": "A repeated visible figure on a floor, wall, grille, board or fabric.",
+"value": "Many announcement boards have staples, which may cause stressful situations",
+"role": "finding",
+"harm": 1,
+"setting": "notice boards of one public building",
+"where": "Table 2, PDF p. 9",
+"quote": "“Many announcement boards have staples, which may cause stressful situations for some individuals.”—Participant 5",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "notice boards full of staples"
+}
+]
+},
+{
+"id": 5224,
+"ref": "REF-01215",
+"subject": "accessible parking",
+"definition": "Designated parking for disabled drivers/passengers",
+"value": "signage for the parking would be obstructed if someone were parked in the spot",
+"role": "finding",
+"harm": 1,
+"setting": "accessible parking of one public building",
+"where": "Table 2, PDF p. 9",
+"quote": "“Parking for wheelchairs is not very accessible and is hard to find. . . A lot of the signage for the parking would be obstructed if someone were parked in the spot, so someone may not know that the spot is accessible. It makes it easier to wait for a spot if you know what it’s for.”—Participant 1",
+"groups": [
+"MOB (named_in_text): wheelchair",
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "parking signs hidden by parked cars"
+}
+]
+},
+{
+"id": 5225,
+"ref": "REF-01215",
+"subject": "lighting suited to what people need to see",
+"definition": "The light along a way is matched to what people must see there: steps, counters, machines and signs.",
+"value": "dirty, too small and had low visibility",
+"role": "finding",
+"harm": 1,
+"setting": "outdoor signs of one public building; no size is given",
+"where": "Table 2, PDF p. 9",
+"quote": "“The signage outside was poor. It was dirty, too small and had low visibility. Brighter, bigger and more concise signage—preferably larger and placed in easier-to-view areas.”—Participant 1",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "small dirty outdoor signs"
+}
+]
+},
+{
+"id": 5226,
+"ref": "REF-01215",
+"subject": "lighting suited to what people need to see",
+"definition": "The light along a way is matched to what people must see there: steps, counters, machines and signs.",
+"value": "too dark and hard to see",
+"role": "finding",
+"harm": 1,
+"setting": "indoor signs of one public building",
+"where": "Table 2, PDF p. 9",
+"quote": "“Signage that does exist in the interior of the building is too dark and hard to see. The signs need better lighting and more contrast. They could have gallery lighting over the signs.”—Participant 1",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "dark indoor signs"
+}
+]
+},
+{
+"id": 5227,
+"ref": "REF-01215",
+"subject": "contrast with their background",
+"definition": "Letters or symbols of a sign, key or screen are light on dark or dark on light.",
+"value": "need better lighting and more contrast",
+"role": "finding",
+"harm": 1,
+"setting": "indoor signs of one public building",
+"where": "Table 2, PDF p. 9",
+"quote": "“Signage that does exist in the interior of the building is too dark and hard to see. The signs need better lighting and more contrast. They could have gallery lighting over the signs.”—Participant 1",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "dark indoor signs"
+}
+]
+},
+{
+"id": 5228,
+"ref": "REF-01215",
+"subject": "visual character height",
+"definition": "Height of the uppercase letter I of the visual (printed, non-tactile) characters on a sign, measured from the baseline.",
+"value": "signage is in a larger font to make it easier to read",
+"role": "finding",
+"harm": 1,
+"setting": "plaques in the lobby of one public building; no size is given",
+"where": "Table 2, PDF p. 9",
+"quote": "“I liked seeing the plaques hanging in the front lobby. The plaques did have small writing and some wear and tear. Make sure that all signage is in a larger font to make it easier to read.”—Participant 2",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "plaques in small writing"
+}
+]
+},
+{
+"id": 5229,
+"ref": "REF-01215",
+"subject": "contrast with their background",
+"definition": "Letters or symbols of a sign, key or screen are light on dark or dark on light.",
+"value": "almost the same colour as the exterior walls, and I almost missed it",
+"role": "finding",
+"harm": 1,
+"setting": "outdoor name sign of one public building",
+"where": "Table 2, PDF p. 9",
+"quote": "“They did not have good signage listing the name of the building. This sign was almost the same colour as the exterior walls, and I almost missed it. The exterior signs need more contrast so that they stand out.”—Participant 2",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "name sign in the colour of the wall"
+}
+]
+},
+{
+"id": 5230,
+"ref": "REF-01215",
+"subject": "visual character height",
+"definition": "Height of the uppercase letter I of the visual (printed, non-tactile) characters on a sign, measured from the baseline.",
+"value": "The font was far too small to read",
+"role": "finding",
+"harm": 1,
+"setting": "list of rooms near the entrance of one public building",
+"where": "Table 2, PDF p. 9",
+"quote": "“There is a board near the entrance to help people find the space they are looking for. There were several concerns with this: The font was far too small to read, the board was behind a glass display case, and there was a strong glare, which made it even harder to read, and there were no braille options.”—Participant 3",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found",
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "list of rooms behind glass in small print"
+}
+]
+},
+{
+"id": 5231,
+"ref": "REF-01215",
+"subject": "low-reflection surface",
+"definition": "A floor, wall, furniture or glass surface that does not mirror images or throw back glare.",
+"value": "a strong glare, which made it even harder to read",
+"role": "finding",
+"harm": 1,
+"setting": "list of rooms near the entrance of one public building",
+"where": "Table 2, PDF p. 9",
+"quote": "“There is a board near the entrance to help people find the space they are looking for. There were several concerns with this: The font was far too small to read, the board was behind a glass display case, and there was a strong glare, which made it even harder to read, and there were no braille options.”—Participant 3",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found",
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "list of rooms behind glass in small print"
+}
+]
+},
+{
+"id": 5232,
+"ref": "REF-01215",
+"subject": "braille on signs and controls",
+"definition": "Braille beside or under the printed characters of a sign or button.",
+"value": "no braille options",
+"role": "finding",
+"harm": 1,
+"setting": "list of rooms near the entrance of one public building",
+"where": "Table 2, PDF p. 9",
+"quote": "“There is a board near the entrance to help people find the space they are looking for. There were several concerns with this: The font was far too small to read, the board was behind a glass display case, and there was a strong glare, which made it even harder to read, and there were no braille options.”—Participant 3",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found",
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "list of rooms behind glass in small print"
+}
+]
+},
+{
+"id": 5233,
+"ref": "REF-01215",
+"subject": "braille on signs and controls",
+"definition": "Braille beside or under the printed characters of a sign or button.",
+"value": "no braille on most signs, including maps, directories, and the elevator buttons",
+"role": "finding",
+"harm": 1,
+"setting": "signs, maps, directories and lift buttons of one public building; said of people who see badly by a participant of whom no sight loss is reported",
+"where": "Table 2, PDF p. 9",
+"quote": "“There was no braille on most signs, including maps, directories, and the elevator buttons. This could make it difficult for people who are visually impaired to navigate. Include braille or voice descriptions in all signage.”—Participant 3",
+"groups": [
+"BLIND (named_in_text): people who are visually impaired"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "signs without braille"
+}
+]
+},
+{
+"id": 5234,
+"ref": "REF-01215",
+"subject": "sign mounting height",
+"definition": "Height above the floor or ground at which a sign, name plate or bell plate is fixed.",
+"value": "below eye level, making it hard to see or notice",
+"role": "finding",
+"harm": 1,
+"setting": "one public building; no height is given",
+"where": "Table 2, PDF p. 9",
+"quote": "“Some of the signage that does exist is below eye level, making it hard to see or notice.”—Participant 5",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "signs below eye level"
+}
+]
+},
+{
+"id": 5235,
+"ref": "REF-01215",
+"subject": "illuminance",
+"definition": "Amount of light that falls on a surface, stated in lux.",
+"value": "quite dim. That was not enjoyable",
+"role": "finding",
+"harm": 1,
+"setting": "lobby of one public building; no light level is given",
+"where": "Table 2, PDF p. 10",
+"quote": "“The lighting when entering the building in the initial lobby was quite dim. That was not enjoyable. The lighting could be improved to be brighter. Also, they could have more lights.”—Participant 1",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "dim lobby"
+}
+]
+},
+{
+"id": 5236,
+"ref": "REF-01215",
+"subject": "illuminance",
+"definition": "Amount of light that falls on a surface, stated in lux.",
+"value": "Brighter, better lighting so everything is lit up evenly",
+"role": "finding",
+"harm": 1,
+"setting": "one public building, seen by a participant who is sensitive to light",
+"where": "Table 2, PDF p. 10",
+"quote": "“The lighting was very dim. As someone who is light sensitive, I found that it was hard for me to know where to focus my vision, and it made everything appear in a very low contrast way. Brighter, better lighting so everything is lit up evenly as to not cause eye stress for those who may have issues with low vision.”—Participant 1",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles",
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "dim and uneven light"
+}
+]
+},
+{
+"id": 5237,
+"ref": "REF-01215",
+"subject": "change between lighting conditions",
+"definition": "Difference in brightness or kind of light met in passing from one place or moment to another.",
+"value": "Make the lighting more consistent throughout the interior of the building",
+"role": "finding",
+"harm": 1,
+"setting": "one public building with a bus waiting area",
+"where": "Table 2, PDF p. 10",
+"quote": "“It was much darker towards the bus waiting area... Make the lighting more consistent throughout the interior of the building, as it can be drastically different depending on what part of the building you are in.”—Participant 1",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "light that differs from part to part"
+}
+]
+},
+{
+"id": 5238,
+"ref": "REF-01215",
+"subject": "acoustic absorption",
+"definition": "Conversion of incident sound energy within a material rather than reflection back into the room",
+"value": "scary because there were a big echo and poor lighting",
+"role": "finding",
+"harm": 1,
+"setting": "main hallway of one public building",
+"where": "Table 2, PDF p. 10",
+"quote": "“When we went in, the second-floor main hallway was scary because there were a big echo and poor lighting. It was very dim.”—Participant 3",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "hallway with echo and poor light"
+}
+]
+},
+{
+"id": 5239,
+"ref": "REF-01215",
+"subject": "lighting suited to what people need to see",
+"definition": "The light along a way is matched to what people must see there: steps, counters, machines and signs.",
+"value": "poorly lit, which made it more difficult to read signs, and it felt a little scary",
+"role": "finding",
+"harm": 1,
+"setting": "hallway of one public building",
+"where": "Table 2, PDF p. 10",
+"quote": "“The third-floor hallway was also poorly lit, which made it more difficult to read signs, and it felt a little scary. Add more lighting throughout the hallway, especially where there is signage.”—Participant 3",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "poorly lit hallway"
+}
+]
+},
+{
+"id": 5240,
+"ref": "REF-01215",
+"subject": "lighting suited to what people need to see",
+"definition": "The light along a way is matched to what people must see there: steps, counters, machines and signs.",
+"value": "quite dim, and the light switches are not visibly marked",
+"role": "finding",
+"harm": 1,
+"setting": "escape stair of one public building",
+"where": "Table 2, PDF p. 10",
+"quote": "“The emergency exit stairwell at the back of the building is quite dim, and the light switches are not visibly marked, creating a potentially stressful environment.”—Participant 4",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "dim escape stair"
+}
+]
+},
+{
+"id": 5241,
+"ref": "REF-01215",
+"subject": "illuminance",
+"definition": "Amount of light that falls on a surface, stated in lux.",
+"value": "incredibly bright and could be considered overwhelming",
+"role": "finding",
+"harm": 1,
+"setting": "one public building; another part of it was found too dim",
+"where": "Table 2, PDF p. 10",
+"quote": "“The lighting throughout the rest of the building is incredibly bright and could be considered overwhelming to those with cognitive disabilities.”—Participant 4",
+"groups": [
+"ID (named_in_text): those with cognitive disabilities"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "very bright light"
+}
+]
+},
+{
+"id": 5242,
+"ref": "REF-01215",
+"subject": "change between lighting conditions",
+"definition": "Difference in brightness or kind of light met in passing from one place or moment to another.",
+"value": "inconsistent in both colour and brightness",
+"role": "finding",
+"harm": 1,
+"setting": "lift of one public building",
+"where": "Table 2, PDF p. 10",
+"quote": "“The lighting in the elevator was inconsistent in both colour and brightness, increasing potential for overwhelm.”—Participant 4",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "uneven light in the lift"
+}
+]
+},
+{
+"id": 5243,
+"ref": "REF-01215",
+"subject": "lighting suited to what people need to see",
+"definition": "The light along a way is matched to what people must see there: steps, counters, machines and signs.",
+"value": "Lack of lighting in the parking area and along the pathway to the house",
+"role": "finding",
+"harm": 1,
+"setting": "way from the parking area to one historic house open to the public",
+"where": "Table 2, PDF p. 10",
+"quote": "“Lack of lighting in the parking area and along the pathway to the house may seem unsettling or even potentially frightening.”—Participant 4",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "unlit parking area and pathway"
+}
+]
+},
+{
+"id": 5244,
+"ref": "REF-01215",
+"subject": "ventilation",
+"definition": "Fresh air led into a room and damp air led out of it, by a window or a fan.",
+"value": "kept uncomfortably warm and had poor ventilation",
+"role": "finding",
+"harm": 1,
+"setting": "women's washrooms of one public building; no temperature is given",
+"where": "Table 2, PDF p. 10",
+"quote": "“There are numerous aspects of the women’s washrooms that can cause unnecessary overwhelm or distress. . . the washrooms were kept uncomfortably warm and had poor ventilation.”—Participant 4",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "warm washrooms with poor ventilation"
+}
+]
+},
+{
+"id": 5245,
+"ref": "REF-01215",
+"subject": "quiet appliances and technical installations",
+"definition": "Fans, dishwashers, refrigerators, ventilation and other equipment of a building that make little noise.",
+"value": "quite noisy, increasing potential for overwhelm and overstimulation",
+"role": "finding",
+"harm": 1,
+"setting": "basement of one public building; no sound level is given",
+"where": "Table 2, PDF p. 10",
+"quote": "“Mechanical equipment in the basement is quite noisy, increasing potential for overwhelm and overstimulation.”—Participant 4",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "noisy mechanical equipment"
+}
+]
+},
+{
+"id": 5246,
+"ref": "REF-01215",
+"subject": "quiet appliances and technical installations",
+"definition": "Fans, dishwashers, refrigerators, ventilation and other equipment of a building that make little noise.",
+"value": "very loud vents, making the environment very noisy and unpleasant",
+"role": "finding",
+"harm": 1,
+"setting": "one public building; no sound level is given",
+"where": "Table 2, PDF p. 10",
+"quote": "“Multiple areas in the building have very loud vents, making the environment very noisy and unpleasant.”—Participant 5",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "loud vents"
+}
+]
+},
+{
+"id": 5247,
+"ref": "REF-01215",
+"subject": "ticket vending machines",
+"definition": "A ticket machine that people with any disability can use, by touch, by ear and by sight, and not only reach.",
+"value": "The instructions weren’t very clear",
+"role": "finding",
+"harm": 1,
+"setting": "machine at which parking is paid",
+"where": "Table 3, PDF p. 11",
+"quote": "“I would need assistance to use the machine to pay for parking. The instructions weren’t very clear. We saw a line of people having difficulty.”—Participant 2",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "payment machine with unclear instructions"
+}
+]
+},
+{
+"id": 5248,
+"ref": "REF-01215",
+"subject": "ticket sale without a machine",
+"definition": "A person who cannot see or work a ticket machine can buy a ticket in another way.",
+"value": "that can only be used if you have a smartphone and if you know how to use an app",
+"role": "finding",
+"harm": 1,
+"setting": "parking that can be paid only by app or machine",
+"where": "Table 3, PDF p. 11",
+"quote": "There is an app you can use to pay for parking, but that can only be used if you have a smartphone and if you know how to use an app.”—Participant",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "payment by smartphone app"
+}
+]
+},
+{
+"id": 5249,
+"ref": "REF-01215",
+"subject": "alongside the door at the latch side",
+"definition": "A sign to be read by touch stands on the wall beside the door, on the side of the handle, where it is looked for and the door does not strike the reader.",
+"value": "Put additional signage on the walls beside the washroom entrances",
+"role": "finding",
+"harm": 1,
+"setting": "washrooms of one public building",
+"where": "Table 3, PDF p. 11",
+"quote": "“The sign for the men’s washroom was problematic, as I saw a woman walk into the men’s washroom. The sign saying it was a ‘Men’s Room’ was only located on the door, which was open. . . Put additional signage on the walls beside the washroom entrances. This way, people will be able to see what the washroom is before walking into it, even if the door is open.”—Participant 1",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "washroom sign on an open door"
+}
+]
+},
+{
+"id": 5250,
+"ref": "REF-01215",
+"subject": "cognitive accessibility and easy read",
+"definition": "Making information and environments usable without high literacy or processing demand",
+"value": "not at all in plain language",
+"role": "finding",
+"harm": 1,
+"setting": "list of the rooms in use, about 15 printed pages, near the entrance of one large public building",
+"where": "Table 3, PDF p. 11",
+"quote": "“There is a board near the entrance to help people find the space they are looking for. There were several concerns with this: The way it was displayed on the board made it very confusing to find the room you were looking for. There were approximately 15 pages on the board with a list of all the rooms in use for the day. . . Also, these lists were confusing to look through and not at all in plain language. The building is a maze, so finding any room was challenging, and the board did not help much. The building should have a digital alternative instead of printed paper. Have a digital board that can be updated, like the arrivals board at the airport. It could have a bigger font and formatting with white space to make it easier to read. Not everyone will have the literacy needed to search the board and its lists for information. There should be a voice description feature as well for people who cannot read.”—Participant 3",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "printed list of rooms"
+}
+]
+}
+]

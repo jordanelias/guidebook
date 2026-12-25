@@ -1,0 +1,342 @@
+{
+"am407": {
+"extraction_id": 407,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"set407": {
+"table": "source_value_extractions",
+"extraction_id": 407,
+"was": {
+"setting": "Blister surface; the guidance gives a tolerance of plus or minus 0.5 mm and says below 4.5 mm effectiveness falls and below 3 mm blisters are likely to be virtually undetectable"
+},
+"now": {
+"setting": "blister surface at pedestrian crossing points: rows of flat-topped studs in straight lines; 0.5 mm more or less is allowed"
+},
+"dry_run": false
+},
+"am408": {
+"extraction_id": 408,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"set408": {
+"table": "source_value_extractions",
+"extraction_id": 408,
+"was": {
+"setting": "Guidance path surface (directional), flat-topped bars in the direction of travel; tolerance plus or minus 0.5 mm; bars 35 mm wide, spaced 45 mm apart"
+},
+"now": {
+"setting": "bars of the guidance path surface, flat-topped, in the direction of walking; 0.5 mm more or less is allowed; bars 35 mm wide, 45 mm apart; drawing 30 of the same guidance shows 5 mm"
+},
+"dry_run": false
+},
+"am409": {
+"extraction_id": 409,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"set409": {
+"table": "source_value_extractions",
+"extraction_id": 409,
+"was": {
+"setting": "Platform edge (off-street) warning surface, flat-topped domes in offset rows; the guidance says this surface is different to the blister surface used at crossings; tolerance plus or minus 0.5 mm on height"
+},
+"now": {
+"setting": "studs of the warning surface at the edge of off-street railway, underground and tram platforms, flat-topped, in offset rows; 0.5 mm more or less is allowed; not the blister surface of crossings"
+},
+"dry_run": false
+},
+"am410": {
+"extraction_id": 410,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"set410": {
+"table": "source_value_extractions",
+"extraction_id": 410,
+"was": {
+"setting": "Platform edge (off-street) warning surface, flat-topped domes in offset rows; the guidance says this surface is different to the blister surface used at crossings; tolerance plus or minus 0.5 mm on height"
+},
+"now": {
+"setting": "studs of the warning surface at the edge of off-street railway, underground and tram platforms, in offset rows, from the middle of one to the middle of the next"
+},
+"dry_run": false
+},
+"out411": {
+"extraction_id": 411,
+"retired": true,
+"retired_at": "2026-12-25 04:09",
+"dry_run": false
+},
+"ls REF-01070 visual-impairment-built-environment": {
+"ref_id": "REF-01070",
+"slug": "visual-impairment-built-environment",
+"local_ref_id": "GB-103",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "What blind people are given to feel at crossings, steps, platforms and along paths; colour and contrast of the paving.",
+"dry_run": false
+},
+"ls REF-01070 accessible-circulation-geometry": {
+"ref_id": "REF-01070",
+"slug": "accessible-circulation-geometry",
+"local_ref_id": "GB-103",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Dropped kerbs: width, slope, level space behind them, height of the edge left.",
+"dry_run": false
+},
+"ls REF-01070 stair-ramp-threshold-biomechanics-accessibility": {
+"ref_id": "REF-01070",
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "GB-103",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Tactile field before stairs: depth and distance from the first step.",
+"dry_run": false
+},
+"ls REF-01070 jurisdiction-matrix-accessibility-standards": {
+"ref_id": "REF-01070",
+"slug": "jurisdiction-matrix-accessibility-standards",
+"local_ref_id": "GB-103",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "The British transport department's guidance on tactile paving, read whole.",
+"dry_run": false
+},
+"ls REF-01214 visual-fire-alarm-seizure-safety": {
+"ref_id": "REF-01214",
+"slug": "visual-fire-alarm-seizure-safety",
+"local_ref_id": "CA-101",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Where light alarms are missing and where deaf people want them.",
+"dry_run": false
+},
+"ls REF-01214 deaf-spatial-design": {
+"ref_id": "REF-01214",
+"slug": "deaf-spatial-design",
+"local_ref_id": "CA-101",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Counters too high to sign over; signing in public places.",
+"dry_run": false
+},
+"ls REF-01214 deafblind-built-environment-design": {
+"ref_id": "REF-01214",
+"slug": "deafblind-built-environment-design",
+"local_ref_id": "CA-101",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Deafblind people are among those interviewed; what they said is seldom told apart.",
+"dry_run": false
+},
+"ls REF-01214 accessible-design-failures-poor-performance": {
+"ref_id": "REF-01214",
+"slug": "accessible-design-failures-poor-performance",
+"local_ref_id": "CA-101",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Entry phones, alarms and announcements that shut deaf people out.",
+"dry_run": false
+},
+"ls REF-01214 jurisdiction-matrix-accessibility-standards": {
+"ref_id": "REF-01214",
+"slug": "jurisdiction-matrix-accessibility-standards",
+"local_ref_id": "CA-101",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "The Canadian Association of the Deaf on the building codes.",
+"dry_run": false
+},
+"ls REF-01215 neurodivergent-built-environment": {
+"ref_id": "REF-01215",
+"slug": "neurodivergent-built-environment",
+"local_ref_id": "CA-102",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Light, noise and clutter that overwhelm; guidelines for autistic people carried over to others.",
+"dry_run": false
+},
+"ls REF-01215 accessible-design-failures-poor-performance": {
+"ref_id": "REF-01215",
+"slug": "accessible-design-failures-poor-performance",
+"local_ref_id": "CA-102",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Buildings altered to meet the standards in force, and what five people still met there.",
+"dry_run": false
+},
+"ls REF-01215 cognitive-wayfinding-design": {
+"ref_id": "REF-01215",
+"slug": "cognitive-wayfinding-design",
+"local_ref_id": "CA-102",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Signs, maps and lifts that could not be found or understood.",
+"dry_run": false
+},
+"ls REF-01215 jurisdiction-matrix-accessibility-standards": {
+"ref_id": "REF-01215",
+"slug": "jurisdiction-matrix-accessibility-standards",
+"local_ref_id": "CA-102",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "What the Canadian standard CSA/ASC B651:23 says and leaves out on senses and understanding, as the authors read it.",
+"dry_run": false
+},
+"lm REF-01070": {
+"ref_id": "REF-01070",
+"slug": "protactile-tactile-wayfinding",
+"local_ref_id": "2",
+"slug_status": "STUB",
+"action": "backfilled",
+"relevance_note": "Six kinds of tactile paving: heights of studs and bars, depth, width and where each is laid.",
+"dry_run": false
+},
+"lm REF-01214": {
+"ref_id": "REF-01214",
+"slug": "deaf-acoustic-built-environment",
+"local_ref_id": "CA-101",
+"slug_status": "ACTIVE",
+"action": "backfilled",
+"relevance_note": "Alarms, announcements and entry phones as deaf people meet them.",
+"dry_run": false
+},
+"lm REF-01215": {
+"ref_id": "REF-01215",
+"slug": "intellectual-disability-built-environment-design",
+"local_ref_id": "CA-102",
+"slug_status": "ACTIVE",
+"action": "backfilled",
+"relevance_note": "Five people with developmental disabilities in ten public buildings.",
+"dry_run": false
+},
+"l1": {
+"ref_id": "REF-01216",
+"dry_run": false
+},
+"l2": {
+"ref_id": "REF-01217",
+"dry_run": false
+},
+"l3": {
+"ref_id": "REF-01218",
+"dry_run": false
+},
+"l4": {
+"ref_id": "REF-01219",
+"dry_run": false
+},
+"l5": {
+"ref_id": "REF-01220",
+"dry_run": false
+},
+"l6": {
+"ref_id": "REF-01221",
+"dry_run": false
+},
+"l7": {
+"ref_id": "REF-01222",
+"dry_run": false
+},
+"fwd": {
+"exec_id": 588,
+"slug": null,
+"forms": 0,
+"in_research_scope": true,
+"admitted": 0,
+"linked_artefacts": 1,
+"dry_run": false
+},
+"fwdc": {
+"candidate_id": "777",
+"dry_run": false
+},
+"mDb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mDf": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mQb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mQf": {
+"logged": true,
+"status_set": "deferred",
+"dry_run": false
+},
+"con1": {
+"con_id": "CON-0069",
+"dry_run": false
+},
+"con2": {
+"con_id": "CON-0070",
+"dry_run": false
+},
+"con3": {
+"con_id": "CON-0071",
+"dry_run": false
+},
+"c3": {
+"updated": "CONF-0003"
+},
+"c9": {
+"conflict_id": "CONF-0009",
+"dry_run": false
+},
+"g420": {
+"gap_id": "GAP-420",
+"appended": true,
+"status": "OPEN",
+"chars": 1180
+},
+"g1": {
+"gap_id": "GAP-1006",
+"dry_run": false
+},
+"g2": {
+"gap_id": "GAP-1007",
+"dry_run": false
+},
+"g3": {
+"gap_id": "GAP-1008",
+"dry_run": false
+},
+"g4": {
+"gap_id": "GAP-1009",
+"dry_run": false
+},
+"g5": {
+"gap_id": "GAP-1010",
+"dry_run": false
+},
+"g6": {
+"gap_id": "GAP-1011",
+"dry_run": false
+},
+"g7": {
+"gap_id": "GAP-1012",
+"dry_run": false
+}
+}

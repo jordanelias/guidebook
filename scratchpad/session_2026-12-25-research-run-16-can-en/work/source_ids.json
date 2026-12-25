@@ -1,0 +1,253 @@
+{
+"Q": {
+"ref_id": "REF-01214",
+"linked_slug": "deaf-acoustic-built-environment",
+"local_ref_id": "CA-101",
+"dry_run": false
+},
+"B": {
+"ref_id": "REF-01215",
+"linked_slug": "intellectual-disability-built-environment-design",
+"local_ref_id": "CA-102",
+"dry_run": false
+},
+"Qc": {
+"ref_id": "REF-01214",
+"corrected": [
+{
+"field": "contributor",
+"was": null,
+"now": "Wren, Anna"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Belzile, Richard"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Antle, Joseph"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Koval, Pavel"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Simser, Scott"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Lamy-Therrien, Stéphanie"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Anderson, Lisa"
+},
+{
+"field": "contributor",
+"was": null,
+"now": "Beatty, Jeffrey"
+}
+],
+"dry_run": false
+},
+"Bc": {
+"ref_id": "REF-01215",
+"corrected": [
+{
+"field": "journal_name",
+"was": null,
+"now": "Buildings"
+},
+{
+"field": "volume",
+"was": null,
+"now": "16"
+},
+{
+"field": "issue",
+"was": null,
+"now": "3"
+},
+{
+"field": "publisher",
+"was": null,
+"now": "MDPI AG"
+}
+],
+"dry_run": false
+},
+"Qn": {
+"ref_id": "REF-01214",
+"field": "notes",
+"changed": true,
+"was_chars": 0,
+"now_chars": 425
+},
+"Bn": {
+"ref_id": "REF-01215",
+"field": "notes",
+"changed": true,
+"was_chars": 0,
+"now_chars": 662
+},
+"Q.c": {
+"candidate_id": "752",
+"dry_run": false
+},
+"Q.r": {
+"candidate_id": 752,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01214",
+"suggested_slug": "deaf-acoustic-built-environment"
+},
+"Q.l": {
+"exec_id": 575,
+"ref_id": "REF-01214",
+"changed": true,
+"edge_added": true,
+"candidates": [
+752
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"B.c": {
+"candidate_id": "753",
+"dry_run": false
+},
+"B.r": {
+"candidate_id": 753,
+"was": "PENDING-VERIFICATION",
+"now": "ADMITTED",
+"admitted_ref_id": "REF-01215",
+"suggested_slug": "intellectual-disability-built-environment-design"
+},
+"B.l": {
+"exec_id": 579,
+"ref_id": "REF-01215",
+"changed": true,
+"edge_added": true,
+"candidates": [
+753
+],
+"results_admitted": {
+"was": 0,
+"now": 1
+},
+"other_admitting_execs": []
+},
+"ont25.c": {
+"candidate_id": "754",
+"dry_run": false
+},
+"nsc.c": {
+"candidate_id": "755",
+"dry_run": false
+},
+"b651.c": {
+"candidate_id": "756",
+"dry_run": false
+},
+"b651p.c": {
+"candidate_id": "757",
+"dry_run": false
+},
+"asc28.c": {
+"candidate_id": "758",
+"dry_run": false
+},
+"asc24.c": {
+"candidate_id": "759",
+"dry_run": false
+},
+"asc23.c": {
+"candidate_id": "760",
+"dry_run": false
+},
+"cadu.c": {
+"candidate_id": "761",
+"dry_run": false
+},
+"cada.c": {
+"candidate_id": "762",
+"dry_run": false
+},
+"chsa.c": {
+"candidate_id": "763",
+"dry_run": false
+},
+"cnib.c": {
+"candidate_id": "764",
+"dry_run": false
+},
+"neuro.c": {
+"candidate_id": "765",
+"dry_run": false
+},
+"balk.c": {
+"candidate_id": "766",
+"dry_run": false
+},
+"aoda.c": {
+"candidate_id": "767",
+"dry_run": false
+},
+"dimes.c": {
+"candidate_id": "768",
+"dry_run": false
+},
+"ccbfc.c": {
+"candidate_id": "769",
+"dry_run": false
+},
+"swan.c": {
+"candidate_id": "770",
+"dry_run": false
+},
+"mobq.c": {
+"candidate_id": "771",
+"dry_run": false
+},
+"hous24.c": {
+"candidate_id": "772",
+"dry_run": false
+},
+"caot02.c": {
+"candidate_id": "773",
+"dry_run": false
+},
+"ohrc.c": {
+"candidate_id": "774",
+"dry_run": false
+},
+"man10.c": {
+"candidate_id": "775",
+"dry_run": false
+},
+"man11.c": {
+"candidate_id": "776",
+"dry_run": false
+},
+"n639": {
+"table": "search_candidates",
+"candidate_id": 639,
+"was": {
+"notes": "Not read. Paper of a professional body of occupational therapists; if it is a guideline it is graded as such."
+},
+"now": {
+"notes": "Retrieved and read whole on 2026-12-25, 2 pages. The English version of the paper that is held in French (REF-01141): names changes to a home and gives no measure. Nothing more to be had from it."
+},
+"dry_run": false
+}
+}
