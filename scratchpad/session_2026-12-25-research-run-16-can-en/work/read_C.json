@@ -1,0 +1,480 @@
+[
+{
+"id": 5141,
+"ref": "REF-01070",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "400",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "lozenge surface along the whole on-street tram or light rail platform and down its ramps",
+"where": "4.4, PDF p. 54",
+"quote": "The surface should be installed to a depth of 400mm along the entire length of the platform and should extend down any ramps.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5142,
+"ref": "REF-01070",
+"subject": "pedestrian–vehicle segregation",
+"definition": "A way for people on foot that vehicles do not enter or cross.",
+"value": "should be designed to be perceived as wholly separate facilities",
+"role": "claim",
+"setting": "cycle tracks and footways; where they cannot be fully separate and lie side by side, the tactile surface of this section is used",
+"where": "5, PDF p. 55",
+"quote": "Cycle tracks and footways should be designed to be perceived as wholly separate facilities.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5143,
+"ref": "REF-01070",
+"subject": "pedestrian–vehicle segregation",
+"definition": "A way for people on foot that vehicles do not enter or cross.",
+"value": "it is difficult to maintain and may be disregarded by pedestrians",
+"role": "finding",
+"harm": 1,
+"echo_of": "Local Transport Note 1/20",
+"setting": "raised strip between the walking and the cycling side of a shared path",
+"where": "5.1, PDF p. 55",
+"quote": "as noted in LTN 1/20, it is difficult to maintain and may be disregarded by pedestrians.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "central delineator strip"
+}
+]
+},
+{
+"id": 5144,
+"ref": "REF-01070",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"value": "50",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "between the walking and the cycling side of a shared path; the other way is a strip of light-coloured material that a cane can find; said to be likely to work better than the raised strip",
+"where": "5.1, PDF p. 55",
+"quote": "A kerb at least 50mm high or a strip of light-coloured material that can be detected with a cane is likely to be more effective at helping visually impaired people to detect and negotiate the track.",
+"groups": [
+"BLIND (named_in_text): visually impaired people"
+]
+},
+{
+"id": 5145,
+"ref": "REF-01070",
+"subject": "tactile rib height",
+"definition": "Height of the raised ribs or bars of a directional tactile surface indicator above its base surface.",
+"value": "5",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "flat-topped bars at the ends of a path divided between walking and cycling: across the way on the walking side, along it on the cycling side; 0.5 mm more or less is allowed; bars 30 mm wide, 70 mm apart",
+"where": "5.2, PDF p. 56",
+"quote": "The profile of the segregated shared cycle track/footway tactile paving surface comprises a series of raised, flat-topped bars, each 5mm (±0.5mm) high, 30mm wide, and spaced 70mm apart.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5146,
+"ref": "REF-01070",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"value": "12 to 20",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"echo_of": "Traffic Signs Regulations and General Directions 2016, diagram 1049.1",
+"setting": "raised strip with sloping sides between the walking and the cycling side of a shared path; its form is prescribed by the traffic signs regulations of 2016, diagram 1049.1; 20 mm preferred",
+"where": "5.2, PDF p. 56",
+"quote": "The central delineator strip is 12-20mm high (preferably 20mm), 150mm wide with sloping sides and a flat top of 50mm.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5147,
+"ref": "REF-01070",
+"subject": "width of a tactile dividing strip",
+"definition": "Width of the strip to be felt that divides a way for people on foot from a cycle track or road where there is no raised kerb.",
+"value": "150",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"echo_of": "Traffic Signs Regulations and General Directions 2016, diagram 1049.1",
+"setting": "raised strip with sloping sides between the walking and the cycling side of a shared path; its form is prescribed by the traffic signs regulations of 2016, diagram 1049.1; its width, with a flat top of 50 mm",
+"where": "5.2, PDF p. 56",
+"quote": "The central delineator strip is 12-20mm high (preferably 20mm), 150mm wide with sloping sides and a flat top of 50mm.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5148,
+"ref": "REF-01070",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "2400",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "bars at a path divided between walking and cycling, across the whole width of both sides; at the beginning and end and at junctions",
+"where": "5.4, PDF p. 58",
+"quote": "The surface should extend across the full width of the footway (ladder) and cycle track (tramline) and should extend to a depth of 2400mm. For any repeater strips, however, only 800mm depth of surface is required.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5149,
+"ref": "REF-01070",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "800",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "bars at a path divided between walking and cycling, across the whole width of both sides; strips repeated along the way",
+"where": "5.4, PDF p. 58",
+"quote": "The surface should extend across the full width of the footway (ladder) and cycle track (tramline) and should extend to a depth of 2400mm. For any repeater strips, however, only 800mm depth of surface is required.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5150,
+"ref": "REF-01070",
+"subject": "pedestrian–vehicle segregation",
+"definition": "A way for people on foot that vehicles do not enter or cross.",
+"value": "not adequate for this purpose as it will not be detected by vision impaired people",
+"role": "finding",
+"harm": 1,
+"setting": "line between the walking and the cycling side of a shared path",
+"where": "5.4, PDF p. 58",
+"quote": "Simply using a white line road marking to TSRGD 2016 diagram 1049B is not adequate for this purpose as it will not be detected by vision impaired people, while the thermoplastic raised white line to 1049.1 may also be disregarded by pedestrians and is difficult to maintain",
+"groups": [
+"BLIND (named_in_text): vision impaired people"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "white line road marking to TSRGD 2016 diagram 1049B"
+}
+]
+},
+{
+"id": 5151,
+"ref": "REF-01070",
+"subject": "contrast of a surface or edge with the floor beside it",
+"definition": "A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "can provide a useful additional cue for vision impaired people and others",
+"role": "claim",
+"setting": "footway and cycle track of a shared path",
+"where": "5.4, PDF p. 58",
+"quote": "Using different coloured surfaces and/or different materials for the footway and cycle track can provide a useful additional cue for vision impaired people and others, including cyclists.",
+"groups": [
+"BLIND (named_in_text): vision impaired people"
+]
+},
+{
+"id": 5152,
+"ref": "REF-01070",
+"subject": "distance of a tactile field from a door, lift or machine",
+"definition": "Distance between a door, lift button, toilet room, ticket machine or like place, or the edge of a road or foot of a kerb ramp, and the tactile field laid on the floor before it.",
+"value": "2400",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "path divided between walking and cycling, where it meets a road at an uncontrolled crossing: distance of the bars from the flush dropped kerb. The text prints '2400m'; drawing 27 shows 1200 mm of blister surface and 1200 mm between it and the bars",
+"where": "5.5.4, PDF p. 62",
+"quote": "where a carriageway, such as a side street, crosses the shared route, the ladder/tramline surface should be provided to a depth of 2400mm, to indicate the start/end of the route. This arrangement should be set back 2400m from the flush dropped kerb",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5153,
+"ref": "REF-01070",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "A gap of at least 400mm should be provided between the ladder/tramline surface and the back end of the blister surface stem",
+"role": "claim",
+"setting": "path divided between walking and cycling, where it meets a road at a controlled crossing",
+"where": "5.5.5, PDF p. 66",
+"quote": "A gap of at least 400mm should be provided between the ladder/tramline surface and the back end of the blister surface stem.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5154,
+"ref": "REF-01070",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "2400",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "controlled crossing along a path divided between walking and cycling, on either side of it",
+"where": "5.5.6, PDF p. 66",
+"quote": "The ladder/tramline surface should also be installed to a depth of 2400mm at the break of the shared route on either side of the crossing. These arrangements should be set back 1200mm from the crossing point.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5155,
+"ref": "REF-01070",
+"subject": "distance of a tactile field from a door, lift or machine",
+"definition": "Distance between a door, lift button, toilet room, ticket machine or like place, or the edge of a road or foot of a kerb ramp, and the tactile field laid on the floor before it.",
+"value": "1200",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "controlled crossing along a path divided between walking and cycling, on either side of it; from the crossing point",
+"where": "5.5.6, PDF p. 66",
+"quote": "The ladder/tramline surface should also be installed to a depth of 2400mm at the break of the shared route on either side of the crossing. These arrangements should be set back 1200mm from the crossing point.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5156,
+"ref": "REF-01070",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "guide vision impaired people along a route when the traditional cues, such as a property line or kerb edge, are not available",
+"role": "claim",
+"setting": "guidance path surface",
+"where": "6.1, PDF p. 70",
+"quote": "The purpose of the guidance path surface is to guide vision impaired people along a route when the traditional cues, such as a property line or kerb edge, are not available. It can also be used to guide people around obstacles, for example street furniture in a pedestrianised area.",
+"groups": [
+"BLIND (named_in_text): vision impaired people"
+]
+},
+{
+"id": 5157,
+"ref": "REF-01070",
+"subject": "tactile rib height",
+"definition": "Height of the raised ribs or bars of a directional tactile surface indicator above its base surface.",
+"value": "5",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "bars of the guidance path surface, as drawing 30 shows them; the text beside it gives 5.5 mm, so the guidance disagrees with itself",
+"where": "6.2, Figure 30, PDF p. 71",
+"quote": "22.5 45 35 5±0.5 All dimensions in mm",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5158,
+"ref": "REF-01070",
+"subject": "contrast of a surface or edge with the floor beside it",
+"definition": "A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "any colour, other than red, that achieves good tonal contrast",
+"role": "claim",
+"setting": "guidance path surface",
+"where": "6.2, PDF p. 71",
+"quote": "It can be any colour, other than red, that achieves good tonal contrast",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5159,
+"ref": "REF-01070",
+"subject": "consult local groups",
+"definition": "Local groups of disabled people are asked before a crossing or tactile paving is laid, and say where it is wanted.",
+"value": "consult local groups representing vision impaired people and other disabled people",
+"role": "claim",
+"setting": "before a guidance path is laid; recommended",
+"where": "6.3, PDF p. 72",
+"quote": "Before installing a guidance path, it is recommended that local authorities or other responsible agencies consult local groups representing vision impaired people and other disabled people concerning the route(s) in question and with regard to the route they would like the path to follow, so that the surface is used to best effect.",
+"groups": [
+"BLIND (named_in_text): vision impaired people"
+]
+},
+{
+"id": 5160,
+"ref": "REF-01070",
+"subject": "tactile guide strip width",
+"definition": "Width of a strip of ribbed paving that a blind person follows with cane or foot.",
+"value": "800",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "guidance path surface; if narrower, people may find it hard to keep contact with it",
+"where": "6.4, PDF p. 72",
+"quote": "the guidance path should be 800mm wide. If the path is narrower, people may find it difficult to maintain contact with it",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5161,
+"ref": "REF-01070",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "should be kept as straight as possible",
+"role": "claim",
+"setting": "guidance path surface",
+"where": "6.4, PDF p. 72",
+"quote": "the guidance path should be kept as straight as possible, since people are more likely to lose contact with the surface at bends or junctions",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5162,
+"ref": "REF-01070",
+"subject": "free space beside a tactile guide strip",
+"definition": "Distance on one side of a tactile guide strip within which no furniture, sign or other object stands.",
+"value": "800",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "guidance path surface: on either side of it, clear of obstacles; room for a guide dog, and a clear way for anyone who finds the surface uncomfortable",
+"where": "6.4, PDF p. 72",
+"quote": "the path should take people along a safe and unobstructed route, and there should be an unobstructed space of at least 800mm on either side of the path. This is to avoid people walking into obstacles, should they stray off the path, to allow space for a guide dog, and to provide a clear pathway for anyone who finds the surface uncomfortable",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger",
+"PAIN (named_in_text): finds the surface uncomfortable"
+]
+},
+{
+"id": 5163,
+"ref": "REF-01070",
+"subject": "free space beside a tactile guide strip",
+"definition": "Distance on one side of a tactile guide strip within which no furniture, sign or other object stands.",
+"value": "2000",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "guidance path in a busy shopping centre: between the path and the property line, so that people and shop displays do not block it",
+"where": "6.4, PDF p. 72",
+"quote": "in busy shopping centres, a minimum width of 2000mm unobstructed space should be provided between the path and the property line.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5164,
+"ref": "REF-01070",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "1200",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "guidance path at a right-angled turn: bars laid across the way before the turn, in both directions; where there is no room for it, as long as possible",
+"where": "6.5.1, PDF p. 73",
+"quote": "Where a right angle turn in the guidance path is necessary, the surface should be installed so that the bars run transversely across the direction of pedestrian travel for 1200mm (or as long as possible up to a maximum of 1200mm) before the turn, in both directions. This will provide pedestrians walking towards the turn with advance warning that they are approaching a change in direction.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5165,
+"ref": "REF-01070",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "1200",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "guidance path where the way divides: bars laid across the way before the intersection; where there is no room for it, as long as possible",
+"where": "6.5.3, PDF p. 73",
+"quote": "Where a junction is necessary to give the pedestrian a choice of routes, the guidance path surface should be installed with the bars running transversely for 1200mm (or as long as possible up to a maximum of 1200mm) before the intersection.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5166,
+"ref": "REF-01070",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "Sharp bends should be avoided",
+"role": "claim",
+"setting": "guidance path surface",
+"where": "6.5.2, PDF p. 73",
+"quote": "Sharp bends should be avoided as they make it difficult to maintain contact with the path.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5167,
+"ref": "REF-01070",
+"subject": "back from the platform edge",
+"definition": "Distance between the edge of a railway, underground or tram platform and the tactile field that warns of it.",
+"value": "600 to 700",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "warning surface of off-street railway, underground and tram platforms, laid right behind the coping stone; in most cases",
+"where": "7.4, PDF p. 78",
+"quote": "In most cases this will be between 600mm and 700mm back from the platform edge, but in some circumstances may be as little as 500mm. It should never be less than this because people may not have enough time to stop walking once they have detected the tactile surface.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5168,
+"ref": "REF-01070",
+"subject": "back from the platform edge",
+"definition": "Distance between the edge of a railway, underground or tram platform and the tactile field that warns of it.",
+"value": "500",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "warning surface of off-street railway, underground and tram platforms, laid right behind the coping stone; never less, as people may not have time to stop",
+"where": "7.4, PDF p. 78",
+"quote": "In most cases this will be between 600mm and 700mm back from the platform edge, but in some circumstances may be as little as 500mm. It should never be less than this because people may not have enough time to stop walking once they have detected the tactile surface.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5169,
+"ref": "REF-01070",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "400",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "warning surface along the whole off-street railway platform; found to be enough in stations, by a study the guidance does not name",
+"where": "7.4, PDF p. 78",
+"quote": "The surface should be installed to a depth of 400mm along the entire length of the platform, as this depth has been found to be sufficient in station environments.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5170,
+"ref": "REF-01070",
+"subject": "guard along a drop",
+"definition": "A railing beside a ramp, stair or path where the ground falls away.",
+"value": "either be fitted with a barrier that prevents public access or shall have a visual marking and tactile walking surface indicators",
+"role": "claim",
+"setting": "end of an off-street railway platform; the warning surface itself is never laid at right angles to the edge there",
+"where": "7.4, PDF p. 78",
+"quote": "The end of the platform shall either be fitted with a barrier that prevents public access or shall have a visual marking and tactile walking surface indicators with an attention pattern indicating a hazard.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+}
+]

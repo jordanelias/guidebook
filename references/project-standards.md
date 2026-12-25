@@ -10665,3 +10665,41 @@ Reading 6 of the 2026-12-04 pilot (is choosing one reading per cell "computing"?
 SUPERSEDES: the 2026-12-05 answer 3 ("Yes, with the DR's rules": REMEDIATION-PLAN sets the order of work), as to the order only; the 2026-12-06 answer 5 as to keeping `session-consolidator`; the definition of `base` in CLAUDE.md section 3 as "the vocabularies and registries every other stage points into", narrowed by "Our base is just used to set up our research phase" (the sentence is amended in the next tooling change).
 ACTION (pending): T1 and T2 of the plan, in tooling-only PRs from `main` after #258 merges; the three `mcp__claude-code-remote__` deny entries in `.claude/settings.json` are the owner's.
 DATE: 2026-12-06 — owner answers, relayed in session and recorded on contact per CLAUDE.md rule 0.
+
+## Restored 2026-12-25 — the owner statement of 2026-12-14 that never reached main
+
+The entry below is copied word for word from branch `claude/awesome-maxwell-5fgbe2` (tip `6e1c458a`), where it was recorded in a commit that PR #263 did not include. The five quoted items match the owner's own turn of 2026-12-14 03:12 UTC in `transcripts/harness_73f85d33/main.jsonl` on that branch. Nothing its ACTION lists has been carried out by this entry. It is later than the restored answers of 2026-12-06 and was given without sight of them, so where the two differ about a skill, read OD-183. The delegated resolutions that branch numbers OD-136 to OD-139 are not restored: main uses those numbers for other questions.
+
+## Owner statement 2026-12-14 — the scratchpad is exempt from retired_vocabulary; the six prior-workflow skills are adjudicated; the glossary is distilled
+
+Given in the harness session `73f85d33` (the review of PR 262's glossary and its follow-up; it has no `session_YYYY-MM-DD-<slug>` stem), in reply to a list of five items put to the owner after the advisory checks were worked, recorded on contact per `CLAUDE.md` rule 0. Quoted verbatim, by item:
+
+1. "Scratchpad is exempt. It is a surface to be used for auditing as required for provenance"
+2. "Adjudicate whether these have been superseded. If no, then rewrite or fold into a more relevant skill."
+3. "Yes, we will fix." (the retired terms in `governance/project-instructions-v10_14.md`, by a v10_15)
+4. "Correct them." (the retired status `VERIFIED-WITH-CORRECTION` in `references/*-verified-sources.json`)
+5. "Another session has touched Claude.md, I believe, so mark down your proposed changes to it. As for glossary, distil and refine it as much as possible so that it is lightweight, concise and definitive."
+
+Readings, each the recorder's and unratified:
+1. **`scratchpad/**` is exempt from `retired_vocabulary`**, as `governance/retired-vocabulary.yaml`'s `exempt_paths` now has it. This ratifies the widening from `scratchpad/**/commands.jsonl` and `scratchpad/**/baseline/**`, which had been made by the session without a ruling; the owner's reason is provenance: a committed scratchpad is a record of what was run and found, and editing it to go green would falsify it.
+2. **The six skills** are `citation-verifier`, `functional-deficit-researcher`, `gap-driven-mining`, `integrity-protocol`, `multilingual-research` and `session-consolidator`. For each: if a current mechanism supersedes it, it is retired; if not, it is rewritten against the live schema or folded into the skill that carries its method.
+3. **The glossary** keeps `Status: DRAFT, not ratified.` The instruction is about form (lightweight, concise, definitive); it ratifies no sense.
+4. **`CLAUDE.md` is not edited by this session**; the proposed changes are written down for the owner.
+CONDITION: any session reading `retired_vocabulary` output, a skill that names a retired workflow, or the glossary's size.
+ACTION: (1) Do not rewrite a scratchpad file to satisfy `retired_vocabulary`. (2) A skill that describes a workflow the pipeline has retired is retired or rewritten, not left red. (3) Treat every reading above as unratified.
+DATE: 2026-12-14 — owner statement, in session.
+
+## Registration 2026-12-25 — OD-183: do the two research skills stay or go?
+
+- **OD-183: does `multilingual-research` stay or go?** It is the skill research runs are told to search with. On 2026-12-06, asked about it and `functional-deficit-researcher`, you answered "Retire both", callers to be pointed at `run-pipeline` and the `db.py` commands. On 2026-12-14 you were asked "Rewrite or retire them?" about six skills, these two among them, and answered: "Adjudicate whether these have been superseded. If no, then rewrite or fold into a more relevant skill." That question did not mention your answer of the 6th, which had not reached main. The session of the 14th judged `multilingual-research` not superseded and rewrote it, folded the other's method into it, and retired `session-consolidator`; so only `multilingual-research` now differs between your two answers. None of that work, and none of the 6th's, is on main. Options: (a) retire it, as on the 6th, moving what research runs need into `run-pipeline`; (b) keep the rewritten one, as the session of the 14th concluded. Recorder's recommendation: (b), because it is your later instruction and it asked for the judgment to be made.
+
+OD-183 STATUS: REFERRED BACK TO THE OWNER
+
+## Status 2026-12-25 — OD-92, OD-99, OD-100 and OD-107 were answered on 2026-12-06
+
+The owner's words are in the restored entry "Owner answers 2026-12-06 (second set)", items 1, 2, 3 and 7. These lines record the status; none of the four answers is built yet. OD-107 was registered as whether to restore one of the recheck's triggers; the question the owner answered named OD-107 and asked whether to delete the whole recheck (`workplan/2026-12-06-fable-audit.md` on `claude/awesome-carson-357pna`), which leaves no trigger to restore.
+
+OD-92 STATUS: ANSWERED BY THE OWNER
+OD-99 STATUS: ANSWERED BY THE OWNER
+OD-100 STATUS: ANSWERED BY THE OWNER
+OD-107 STATUS: ANSWERED BY THE OWNER

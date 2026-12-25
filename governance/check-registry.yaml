@@ -39,7 +39,6 @@ kinds:
     - scripts/**
     - .github/**
     - .claude/**
-    - requirements.txt
     - workplan/pipeline-state-graph/build_graph.py
     - workplan/pipeline-state-graph/verify_atoms.py
 # THE ONE HOME OF THE no_floor VOCABULARY. Every `no_floor:` reason must OPEN with one of
@@ -856,7 +855,8 @@ checks:
     (DR-2026-09-26-recurring-defect-shapes-remediation.md RC4): mechanises a requirement that
     already existed three times over (the 2026-08-19 RULE, DR-2026-09-11 clause 2, this same
     criterion) and had no enforcer. `CURRENT`, not `LATEST-RESEARCH` — the latter names the
-    PREVIOUS session for the whole life of this one (CLAUDE.md section 7). Advisory for now:
+    PREVIOUS session for the whole life of this one (CLAUDE.md section 7). Where the file is
+    absent, as in CI, run_checks derives it (`latest_writing_session`). Advisory for now:
     the level is a rollout decision, not an owner question (DR-2026-09-26 section 1.4) — it
     promotes to blocking once the first research batch closes a recorded, closed, disposed
     pass with EXAMINED above zero.'
@@ -894,6 +894,17 @@ checks:
   no_floor: selftest — subject is its own fixtures (a temp copy of the DB written through db.py
     log-search, a temp retrieval-log root, hand-written ledgers); a floor would count the wrong
     thing
+- id: test_stranded_branches
+  cmd:
+  - python3
+  - scripts/tests/test_stranded_branches.py
+  battery: tests
+  kinds:
+  - tooling
+  level: advisory
+  basis: hygiene
+  min_items: 1
+  cost: fast
 - id: test_saturation
   cmd:
   - python3

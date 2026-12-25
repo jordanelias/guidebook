@@ -1,0 +1,707 @@
+[
+{
+"id": 407,
+"ref": "REF-01070",
+"subject": "tactile dome height",
+"definition": "Height of the raised truncated domes, buttons or dots of a warning tactile surface indicator above its base surface.",
+"value": "5",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "blister surface at pedestrian crossing points: rows of flat-topped studs in straight lines; 0.5 mm more or less is allowed",
+"where": "2.2 Definition",
+"quote": "flat-topped 'blisters', 5mm (±0.5mm) high",
+"groups": [
+"BLIND (named_in_text): vision impaired people"
+]
+},
+{
+"id": 408,
+"ref": "REF-01070",
+"subject": "tactile rib height",
+"definition": "Height of the raised ribs or bars of a directional tactile surface indicator above its base surface.",
+"value": "5.5",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "bars of the guidance path surface, flat-topped, in the direction of walking; 0.5 mm more or less is allowed; bars 35 mm wide, 45 mm apart; drawing 30 of the same guidance shows 5 mm",
+"where": "6.2 Definition",
+"quote": "The bars are 5.5mm (±0.5mm) high, 35mm wide and are spaced 45mm apart.",
+"groups": [
+"BLIND (named_in_text): vision impaired people"
+]
+},
+{
+"id": 409,
+"ref": "REF-01070",
+"subject": "tactile dome height",
+"definition": "Height of the raised truncated domes, buttons or dots of a warning tactile surface indicator above its base surface.",
+"value": "5",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "studs of the warning surface at the edge of off-street railway, underground and tram platforms, flat-topped, in offset rows; 0.5 mm more or less is allowed; not the blister surface of crossings",
+"where": "7.2 Definition",
+"quote": "offset rows of flat-topped domes 5mm (±0.5mm) high",
+"groups": [
+"BLIND (named_in_text): vision impaired people"
+]
+},
+{
+"id": 410,
+"ref": "REF-01070",
+"subject": "Dome Spacing",
+"definition": "Centre-to-centre distance between adjacent truncated domes of a detectable warning surface.",
+"value": "66.5",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "studs of the warning surface at the edge of off-street railway, underground and tram platforms, in offset rows, from the middle of one to the middle of the next",
+"where": "7.2 Definition",
+"quote": "spaced 66.5mm apart from the centre of one dome to the centre of the next",
+"groups": [
+"BLIND (named_in_text): vision impaired people"
+]
+},
+{
+"id": 5099,
+"ref": "REF-01070",
+"subject": "crossing at right angles to the pavement",
+"definition": "A street crossing that runs straight across from one pavement to the other, so that the direction can be kept without seeing the far side.",
+"value": "dropped kerbs on either side of a road should be directly opposite each other to minimise the crossing distance",
+"role": "claim",
+"setting": "uncontrolled crossings at acute-angled junctions",
+"where": "2.5.2, PDF p. 32",
+"quote": "The basic rule is that dropped kerbs on either side of a road should be directly opposite each other to minimise the crossing distance",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger",
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, turn, come close or go in"
+]
+},
+{
+"id": 5100,
+"ref": "REF-01070",
+"subject": "place to cross without a marked crossing",
+"definition": "A place to cross a road where neither signals nor a marked crossing make vehicles stop, and people on foot give way.",
+"value": "Vision impaired people will not generally use a crossing away from a junction and would prefer, where possible, to use a controlled crossing",
+"role": "finding",
+"setting": "crossings away from a junction; the guidance names no study",
+"where": "2.5.2, PDF p. 32",
+"quote": "Vision impaired people will not generally use a crossing away from a junction and would prefer, where possible, to use a controlled crossing.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5101,
+"ref": "REF-01070",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "800",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "uncontrolled crossing away from a junction, with a flush dropped kerb",
+"where": "2.5.2, PDF p. 32",
+"quote": "Where crossings are provided away from junctions, for example, where the distance between junctions is considerable, a flush dropped kerb should be provided and the blister surface should be installed to a depth of 800mm",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5102,
+"ref": "REF-01070",
+"subject": "consult local groups",
+"definition": "Local groups of disabled people are asked before a crossing or tactile paving is laid, and say where it is wanted.",
+"value": "should only be undertaken after consultation",
+"role": "claim",
+"setting": "uncontrolled crossing away from a junction",
+"where": "2.5.2, PDF p. 32",
+"quote": "Any decision to install an uncontrolled crossing point of this nature, away from a junction, should only be undertaken after consultation as described in Section 1.6 on engagement (including with local vision impaired people, wheelchair users, and other people with mobility impairment), to determine whether such a crossing is desirable and, if so, what the most suitable location is.",
+"groups": [
+"BLIND (named_in_text): vision impaired people",
+"MOB (named_in_text): wheelchair users"
+]
+},
+{
+"id": 5103,
+"ref": "REF-01070",
+"subject": "refuge island",
+"definition": "A protected place in the middle of a road where a person can wait between two halves of a crossing.",
+"value": "it is important that the blister surface is not installed",
+"role": "claim",
+"setting": "refuges in the middle of a road where people on foot are not meant to stop",
+"where": "2.5.3, PDF p. 35",
+"quote": "On refuges, or splitter islands, where it is intended that pedestrians should not usually stop, it is important that the blister surface is not installed.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5104,
+"ref": "REF-01070",
+"subject": "distance of a tactile field from a door, lift or machine",
+"definition": "Distance between a door, lift button, toilet room, ticket machine or like place, or the edge of a road or foot of a kerb ramp, and the tactile field laid on the floor before it.",
+"value": "150",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "blister surface on a refuge less than 2 m deep: across the full width, set back on both sides behind the kerb or, where the refuge is level with the road, by this distance from its edge",
+"where": "2.5.3, PDF p. 35",
+"quote": "Where the refuge is less than 2m depth, the blister surface should be laid across the full width, set back behind the kerb or 150mm from the edge of the carriageway (where the refuge is at carriageway level) on both sides",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5105,
+"ref": "REF-01070",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "800",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "blister surface on a refuge 2 m deep or more; each of the two rows",
+"where": "2.5.3, PDF p. 35",
+"quote": "Where the refuge is two metres or more in depth, two rows of the blister surface 800mm deep should be provided. Each row should be set back behind the kerb or 150mm from the edge of the carriageway (where the refuge is at carriageway level) on both sides",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5106,
+"ref": "REF-01070",
+"subject": "distance of a tactile field from a door, lift or machine",
+"definition": "Distance between a door, lift button, toilet room, ticket machine or like place, or the edge of a road or foot of a kerb ramp, and the tactile field laid on the floor before it.",
+"value": "150",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "blister surface on a refuge 2 m deep or more; each row from the edge of the road, where the refuge is level with it; otherwise behind the kerb",
+"where": "2.5.3, PDF p. 35",
+"quote": "Where the refuge is two metres or more in depth, two rows of the blister surface 800mm deep should be provided. Each row should be set back behind the kerb or 150mm from the edge of the carriageway (where the refuge is at carriageway level) on both sides",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5107,
+"ref": "REF-01070",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "800",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "blister surface on a staggered refuge, on both sides",
+"where": "2.5.3, PDF p. 35",
+"quote": "The blister surface should be laid to a depth of 800mm behind the kerb, or set back 150mm from the edge of the carriageway, on both sides",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5108,
+"ref": "REF-01070",
+"subject": "distance of a tactile field from a door, lift or machine",
+"definition": "Distance between a door, lift button, toilet room, ticket machine or like place, or the edge of a road or foot of a kerb ramp, and the tactile field laid on the floor before it.",
+"value": "150",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "blister surface on a staggered refuge, on both sides; from the edge of the road; otherwise the surface starts behind the kerb",
+"where": "2.5.3, PDF p. 35",
+"quote": "The blister surface should be laid to a depth of 800mm behind the kerb, or set back 150mm from the edge of the carriageway, on both sides",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5109,
+"ref": "REF-01070",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "800",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "triangular refuge between lanes: blister surface at each dropped kerb, on all sides; where the island is level with the road, a raised kerb all round keeps people from the corners",
+"where": "2.5.3, PDF p. 35",
+"quote": "The blister surface should be installed across the full width of each dropped kerb to a depth of 800mm, set back behind the kerb, or 150mm from the carriageway on all sides (Figure 12). If the triangular island is itself flush with the carriageway, there should be a kerb upstand all around to keep people away from the corners.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5110,
+"ref": "REF-01070",
+"subject": "distance of a tactile field from a door, lift or machine",
+"definition": "Distance between a door, lift button, toilet room, ticket machine or like place, or the edge of a road or foot of a kerb ramp, and the tactile field laid on the floor before it.",
+"value": "150",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "triangular refuge between lanes: blister surface at each dropped kerb, on all sides; where the island is level with the road, a raised kerb all round keeps people from the corners; from the edge of the road; otherwise the surface starts behind the kerb",
+"where": "2.5.3, PDF p. 35",
+"quote": "The blister surface should be installed across the full width of each dropped kerb to a depth of 800mm, set back behind the kerb, or 150mm from the carriageway on all sides (Figure 12). If the triangular island is itself flush with the carriageway, there should be a kerb upstand all around to keep people away from the corners.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5111,
+"ref": "REF-01070",
+"subject": "footway free of obstacles",
+"definition": "A way for people on foot, beside a street or on a route to or in a building, on which one can move without going round things or crowds.",
+"value": "The posts should be positioned such that they do not create an obstacle for pedestrians",
+"role": "claim",
+"setting": "staggered refuge with signals: posts on both sides of each crossing point",
+"where": "2.5.3, PDF p. 35",
+"quote": "Push button boxes should be installed on posts on both sides of each island crossing point. The posts should be positioned such that they do not create an obstacle for pedestrians.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger",
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, turn, come close or go in"
+]
+},
+{
+"id": 5112,
+"ref": "REF-01070",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"value": "25",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "between the road and a place where vehicles cross the footway to reach a home or yard; busy ones are treated as uncontrolled crossings instead",
+"where": "2.5.4, PDF p. 39",
+"quote": "At all vehicle crossovers, a minimum 25mm upstand should be provided between the carriageway and the vehicle crossover. This upstand should help ensure that vision impaired people do not inadvertently venture into the carriageway.",
+"groups": [
+"BLIND (named_in_text): vision impaired people"
+]
+},
+{
+"id": 5113,
+"ref": "REF-01070",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "The blister surface should be installed",
+"role": "claim",
+"setting": "places where many vehicles cross the footway, such as filling stations, shops and car parks; not generally at homes; how many is left to local judgment with local users",
+"where": "2.5.4, PDF p. 39",
+"quote": "Where the traffic flow is sufficiently high, a vehicle crossover or vehicle access should be treated as an uncontrolled crossing at a side street. The blister surface should be installed in accordance with Section 2.4.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5114,
+"ref": "REF-01070",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"value": "25",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "road raised to the level of the footway: the edge between them outside the crossing points; a physical barrier is the other way",
+"where": "2.5.5, PDF p. 40",
+"quote": "Where the remaining interface between the footway and the raised carriageway is flush, or has an upstand of less than 25mm, it is vital to ensure that vision impaired people are not able to stray inadvertently onto the carriageway. This could be achieved by creating a level difference between the footway and carriageway of at least 25mm (so that the transition is not actually flush), or by using an appropriate form of physical barrier.",
+"groups": [
+"BLIND (named_in_text): vision impaired people"
+]
+},
+{
+"id": 5115,
+"ref": "REF-01070",
+"subject": "crossing raised to the footway",
+"definition": "A street crossing on a part of the road raised to the height of the footway, so that nobody goes down a kerb.",
+"value": "the blister surface should only be applied to the main crossing points",
+"role": "claim",
+"setting": "road raised to the level of the footway over a long stretch",
+"where": "2.5.5, PDF p. 40",
+"quote": "those circumstances, the blister surface should only be applied to the main crossing points",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5116,
+"ref": "REF-01070",
+"subject": "pedestrian–vehicle segregation",
+"definition": "A way for people on foot that vehicles do not enter or cross.",
+"value": "it is essential that vision impaired people are kept away from the radius by an appropriate physical barrier, such as planters or guard-railings",
+"role": "claim",
+"setting": "whole junction raised to the level of the footway",
+"where": "2.5.5, PDF p. 40",
+"quote": "Where the carriageway has been raised to the level of the footway around an entire junction, it is essential that vision impaired people are kept away from the radius by an appropriate physical barrier, such as planters or guard-railings",
+"groups": [
+"BLIND (named_in_text): vision impaired people"
+]
+},
+{
+"id": 5117,
+"ref": "REF-01070",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "provide covers that can be converted to take a blister surface inlay",
+"role": "claim",
+"setting": "covers over pipes and cables within the blister surface",
+"where": "2.5.6, PDF p. 40",
+"quote": "The layout of blister surfaces can be disrupted by inspection covers, creating layouts that are confusing for vision impaired people, as well as unsightly for other people. Local authorities should therefore encourage utility companies, where possible, to provide covers that can be converted to take a blister surface inlay.",
+"groups": [
+"BLIND (named_in_text): vision impaired people"
+]
+},
+{
+"id": 5118,
+"ref": "REF-01070",
+"subject": "tactile rib height",
+"definition": "Height of the raised ribs or bars of a directional tactile surface indicator above its base surface.",
+"value": "6",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "corduroy surface: rounded bars across the direction of walking that warn of a hazard; 0.5 mm more or less is allowed; bars 20 mm wide, 50 mm from middle to middle",
+"where": "3.2, PDF p. 44",
+"quote": "The profile of the corduroy surface comprises rounded bars running transversely across the direction in which people will be walking. The bars are 6mm (± 0.5mm) high, 20mm wide and spaced 50mm from the centre of one bar to the centre of the next",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5119,
+"ref": "REF-01070",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "can be used in any situation (except at pedestrian crossings",
+"role": "claim",
+"setting": "corduroy surface: for example at the top and bottom of steps, at the foot of a ramp to an on-street tram platform and of no other ramp, at a railway level crossing, where people could walk onto a railway platform unawares",
+"where": "3.3, PDF p. 45",
+"quote": "The corduroy surface can be used in any situation (except at pedestrian crossings – see Section 2.1) where vision impaired people need to be warned of a hazard and advised to proceed with caution.",
+"groups": [
+"BLIND (named_in_text): vision impaired people"
+]
+},
+{
+"id": 5120,
+"ref": "REF-01070",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "not intended to warn of the presence of obstacles in the footway",
+"role": "claim",
+"setting": "corduroy surface, near things that stand in the footway",
+"where": "3.3, PDF p. 46",
+"quote": "The corduroy surface is not intended to warn of the presence of obstacles in the footway, such as cycle stands or other street furniture, where people should be advised not to proceed.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5121,
+"ref": "REF-01070",
+"subject": "object detectable with a white cane",
+"definition": "Furniture, barriers and other objects in or beside a route can be found with a white cane before a person walks into them.",
+"value": "designs should include features such as tapping rails to reduce hazards",
+"role": "claim",
+"setting": "things that stand in the footway and cannot be placed elsewhere",
+"where": "3.3, PDF p. 46",
+"quote": "However, where this is not possible, designs should include features such as tapping rails to reduce hazards.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5122,
+"ref": "REF-01070",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "should extend across the full width of the steps at both the top and bottom of the flight",
+"role": "claim",
+"setting": "flight of steps",
+"where": "3.4.1, PDF p. 46",
+"quote": "the corduroy surface should extend across the full width of the steps at both the top and bottom of the flight",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5123,
+"ref": "REF-01070",
+"subject": "setback of a tactile field from the step edge",
+"definition": "Distance between the edge of the first step down and the near edge of the field that warns of it.",
+"value": "400",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "corduroy surface at the top and bottom of steps, where possible",
+"where": "3.4.1, PDF p. 46",
+"quote": "where possible, the surface should start 400mm from the first nosing, to give people time to adjust their walking speed",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5124,
+"ref": "REF-01070",
+"subject": "depth of the tactile field at a stair",
+"definition": "Depth, in the direction of travel, of the field that can be felt underfoot or by cane before the first and after the last step.",
+"value": "800",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "corduroy surface at the top and bottom of steps; where the steps lie in the direct line of travel",
+"where": "3.4.1, PDF p. 46",
+"quote": "if the steps are in the direct line of walking travel, the surface should be laid to a depth of 800mm • ff people would have to make a deliberate turn to encounter the steps, then it is acceptable to lay the surface to a depth of 400mm",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5125,
+"ref": "REF-01070",
+"subject": "depth of the tactile field at a stair",
+"definition": "Depth, in the direction of travel, of the field that can be felt underfoot or by cane before the first and after the last step.",
+"value": "400",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "corduroy surface at the top and bottom of steps; acceptable where people must turn on purpose to meet the steps",
+"where": "3.4.1, PDF p. 46",
+"quote": "if the steps are in the direct line of walking travel, the surface should be laid to a depth of 800mm • ff people would have to make a deliberate turn to encounter the steps, then it is acceptable to lay the surface to a depth of 400mm",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5126,
+"ref": "REF-01070",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "should extend at least 400mm beyond the width of the steps on either side",
+"role": "claim",
+"setting": "corduroy surface at steps, on either side; not across a ramp or lift beside them",
+"where": "3.4.1, PDF p. 46",
+"quote": "the surface should extend at least 400mm beyond the width of the steps on either side, to allow for people approaching the steps at an angle. However, the surface should not extend across any adjacent facilities, for example, a ramp or lift",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5127,
+"ref": "REF-01070",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"value": "a continuous handrail, acting as a guide across intermediate landings, will inform the user that the series of steps continues",
+"role": "claim",
+"setting": "steps in several flights: no corduroy surface on the landings between them, unless people can come to the steps by way of a landing",
+"where": "3.4.1, PDF p. 46",
+"quote": "a continuous handrail, acting as a guide across intermediate landings, will inform the user that the series of steps continues, obviating the need for the surface to be installed and avoiding its excessive use. However, the surface should be installed if the steps can be accessed via a landing",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5128,
+"ref": "REF-01070",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "access for wheelchair and other mobility aid users is unimpeded",
+"role": "claim",
+"setting": "corduroy surface at steps with a ramp right beside them",
+"where": "3.4.1, PDF p. 47",
+"quote": "where ramped access is provided immediately adjacent to steps then care should be taken to ensure that the access for wheelchair and other mobility aid users is unimpeded",
+"groups": [
+"MOB (named_in_text): wheelchair and other mobility aid users"
+]
+},
+{
+"id": 5129,
+"ref": "REF-01070",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "800",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "foot of a ramp to an on-street tram or light rail platform; at the bottom only, across the full width of the ramp",
+"where": "3.4.2, PDF p. 48",
+"quote": "the corduroy surface should be laid to a depth of 800mm and set back 400mm back from the bottom of the ramp, to give people time to adjust their walking speed",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5130,
+"ref": "REF-01070",
+"subject": "distance of a tactile field from a door, lift or machine",
+"definition": "Distance between a door, lift button, toilet room, ticket machine or like place, or the edge of a road or foot of a kerb ramp, and the tactile field laid on the floor before it.",
+"value": "400",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "foot of a ramp to an on-street tram or light rail platform; at the bottom only, across the full width of the ramp; from the bottom of the ramp",
+"where": "3.4.2, PDF p. 48",
+"quote": "the corduroy surface should be laid to a depth of 800mm and set back 400mm back from the bottom of the ramp, to give people time to adjust their walking speed",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5131,
+"ref": "REF-01070",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "for 1200mm if there is no footway",
+"role": "claim",
+"setting": "railway level crossing; across the whole footway where there is one",
+"where": "3.4.3, PDF p. 49",
+"quote": "the corduroy surface should extend across the full width of the footway, or for 1200mm if there is no footway",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5132,
+"ref": "REF-01070",
+"subject": "distance of a tactile field from a door, lift or machine",
+"definition": "Distance between a door, lift button, toilet room, ticket machine or like place, or the edge of a road or foot of a kerb ramp, and the tactile field laid on the floor before it.",
+"value": "400",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "railway level crossing: from the barrier, or from its projected line on the open side",
+"where": "3.4.3, PDF p. 49",
+"quote": "the corduroy surface should start 400mm from the barrier, or from the projected line of the barrier on the open side. If the corduroy surface is installed closer, people may not have enough time to adjust their walking speed",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5133,
+"ref": "REF-01070",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "400",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "corduroy surface at a railway level crossing; barriers on both sides",
+"where": "3.4.3, PDF p. 49",
+"quote": "with barriers on both sides, the corduroy surface should be laid to a depth of 400mm • with barriers on one side only, the corduroy surface should be installed to a depth of 400mm, on the side with the barrier, and 800mm on the side without a barrier • with no barriers, the surface should be installed to a depth of 800mm on both sides",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5134,
+"ref": "REF-01070",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "400",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "corduroy surface at a railway level crossing; barrier on one side only: the side with the barrier",
+"where": "3.4.3, PDF p. 49",
+"quote": "with barriers on both sides, the corduroy surface should be laid to a depth of 400mm • with barriers on one side only, the corduroy surface should be installed to a depth of 400mm, on the side with the barrier, and 800mm on the side without a barrier • with no barriers, the surface should be installed to a depth of 800mm on both sides",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5135,
+"ref": "REF-01070",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "800",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "corduroy surface at a railway level crossing; barrier on one side only: the side without one",
+"where": "3.4.3, PDF p. 49",
+"quote": "with barriers on both sides, the corduroy surface should be laid to a depth of 400mm • with barriers on one side only, the corduroy surface should be installed to a depth of 400mm, on the side with the barrier, and 800mm on the side without a barrier • with no barriers, the surface should be installed to a depth of 800mm on both sides",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5136,
+"ref": "REF-01070",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "800",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "corduroy surface at a railway level crossing; no barriers, on both sides",
+"where": "3.4.3, PDF p. 49",
+"quote": "with barriers on both sides, the corduroy surface should be laid to a depth of 400mm • with barriers on one side only, the corduroy surface should be installed to a depth of 400mm, on the side with the barrier, and 800mm on the side without a barrier • with no barriers, the surface should be installed to a depth of 800mm on both sides",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5137,
+"ref": "REF-01070",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "800",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "entrance to a railway station from which a person can walk onto a platform from the street unawares; across the full width",
+"where": "3.5.1, PDF p. 51",
+"quote": "In such circumstances, the corduroy surface should be laid to a depth of 800mm across the full width of the unprotected pedestrian entrance.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5138,
+"ref": "REF-01070",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "800",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "corduroy surface where a footway or footpath joins the cycle side of a divided path, or passes into an area shared with cyclists",
+"where": "3.5.2, PDF p. 51",
+"quote": "in these situations, the corduroy surface should be laid to a depth of 800mm.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5139,
+"ref": "REF-01070",
+"subject": "tactile dome height",
+"definition": "Height of the raised truncated domes, buttons or dots of a warning tactile surface indicator above its base surface.",
+"value": "6",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "raised lozenges of the warning surface at the edge of an on-street tram or light rail platform; 0.5 mm more or less is allowed; edges rounded so that nobody trips; each lozenge 150 by 83 mm",
+"where": "4.2, PDF p. 52",
+"quote": "The lozenge shapes are 6mm (± 0.5mm) high and have rounded edges in order not to be a trip hazard. Each lozenge is 150mm by 83mm",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5140,
+"ref": "REF-01070",
+"subject": "back from the platform edge",
+"definition": "Distance between the edge of a railway, underground or tram platform and the tactile field that warns of it.",
+"value": "500",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "warning surface of an on-street tram or light rail platform, laid right behind the coping stone: the least distance from the edge, so that people have time to stop; figure 21 shows 500 to 700 mm",
+"where": "4.4, PDF p. 53",
+"quote": "The lozenge surface should be laid immediately behind the platform coping stone (Figure 21) and set back at least 500mm from the platform edge, to give people enough time to stop walking once they have detected the surface.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+}
+]

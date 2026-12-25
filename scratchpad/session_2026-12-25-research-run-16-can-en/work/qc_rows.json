@@ -1,0 +1,325 @@
+[
+ {
+  "id": 5278,
+  "ref": "REF-01215",
+  "subject": "indoor ambient noise level",
+  "value": "50",
+  "unit": "dB",
+  "comparator": "<",
+  "role": "finding",
+  "echo_of": "Kanakri 2014; Kanakri and others 2017 (REF-01221); Black and others 2022 (REF-00589)",
+  "setting": "schools: a level suggested by a study of noise and autistic children, as this paper reports it",
+  "where": "5.2, PDF p. 15",
+  "quote": "A study investigated the effect of noise on children with autism has suggested maintaining the sound level below 50 dB in schools, with levels above 69 dB found to be correlated with aggressive behaviour [26,33,34].",
+  "groups": [
+   "AUT (named_in_text): children with autism"
+  ]
+ },
+ {
+  "id": 5279,
+  "ref": "REF-01215",
+  "subject": "indoor ambient noise level",
+  "value": "69",
+  "unit": "dB",
+  "comparator": ">",
+  "role": "finding",
+  "harm": 1,
+  "echo_of": "Kanakri 2014; Kanakri and others 2017 (REF-01221); Black and others 2022 (REF-00589)",
+  "setting": "schools: in a study of autistic children, as this paper reports it, levels above this went together with aggressive behaviour",
+  "where": "5.2, PDF p. 15",
+  "quote": "A study investigated the effect of noise on children with autism has suggested maintaining the sound level below 50 dB in schools, with levels above 69 dB found to be correlated with aggressive behaviour [26,33,34].",
+  "groups": [
+   "AUT (named_in_text): children with autism"
+  ],
+  "relations": [
+   {
+    "relation": "insufficient",
+    "to_extraction_id": null,
+    "to_label": "noise above 69 dB"
+   }
+  ]
+ },
+ {
+  "id": 5280,
+  "ref": "REF-01215",
+  "subject": "sensory overload",
+  "definition": "Overwhelming sensory input causing distress/shutdown",
+  "value": "96% of the teachers reported children covering their ears",
+  "role": "finding",
+  "echo_of": "Kanakri and others 2017 (REF-01221)",
+  "setting": "survey of teachers of autistic children in three schools in Houston, Texas",
+  "where": "3.2, PDF p. 5",
+  "quote": "Seventy-four teachers in three schools for children with ASD completed a survey that addressed several architectural elements that might impact the behaviour of children with ASD in Houston, Texas. The findings highlighted that various fear responses resulted from noise. For instance, 96% of the teachers reported children covering their ears. Seventy-nine percent of the teachers emphasized the need for noise control, suggesting carpets (20%), wood furniture (18%), transitional spaces (12%), and thick walls (4%).",
+  "groups": [
+   "AUT (named_in_text): children with ASD"
+  ]
+ },
+ {
+  "id": 5281,
+  "ref": "REF-01215",
+  "subject": "acoustic absorption",
+  "definition": "Conversion of incident sound energy within a material rather than reflection back into the room",
+  "value": "Seventy-nine percent of the teachers emphasized the need for noise control, suggesting carpets (20%), wood furniture (18%), transitional spaces (12%), and thick walls (4%)",
+  "role": "finding",
+  "echo_of": "Kanakri and others 2017 (REF-01221)",
+  "setting": "survey of teachers of autistic children in three schools in Houston, Texas",
+  "where": "3.2, PDF p. 5",
+  "quote": "Seventy-four teachers in three schools for children with ASD completed a survey that addressed several architectural elements that might impact the behaviour of children with ASD in Houston, Texas. The findings highlighted that various fear responses resulted from noise. For instance, 96% of the teachers reported children covering their ears. Seventy-nine percent of the teachers emphasized the need for noise control, suggesting carpets (20%), wood furniture (18%), transitional spaces (12%), and thick walls (4%).",
+  "groups": [
+   "AUT (named_in_text): children with ASD"
+  ]
+ },
+ {
+  "id": 5282,
+  "ref": "REF-01215",
+  "subject": "indoor ambient noise level",
+  "value": "50",
+  "unit": "dB",
+  "comparator": "<=",
+  "role": "claim",
+  "echo_of": "Kanakri 2014; Kanakri and others 2017 (REF-01221); Black and others 2022 (REF-00589)",
+  "setting": "buildings under the Canadian standard: put to its committee; the 50 dB was suggested for schools, from work on autistic children; its effect on people with other disabilities is still to be studied, the authors say",
+  "where": "6, PDF p. 17",
+  "quote": "For acoustics, the recommendation is to adopt a limit of 50 dB for sound level and to study the impact of 50 dB on people with other disabilities.",
+  "groups": [
+   "ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles",
+   "AUT (context): Taken by the authors from guidelines and studies on autistic people"
+  ]
+ },
+ {
+  "id": 5263,
+  "ref": "REF-01215",
+  "subject": "accessibility audit",
+  "definition": "A structured on-site assessment of a building or facility against an accessibility checklist or standard.",
+  "value": "43% of the barriers identified by people with cognitive/intellectual disabilities were attributed to the lack of clarity/specificity in the accessibility standard and 48% to compliance with current standard requirements",
+  "role": "finding",
+  "harm": 1,
+  "echo_of": "Chidiac and Reda 2025, \"True\" Accessibility Barriers of Heritage Buildings (REF-01220)",
+  "setting": "barriers named by people with cognitive or intellectual disabilities in heritage buildings; from another paper of the same authors",
+  "where": "5, PDF p. 13",
+  "quote": "A parallel study, conducted by the authors, has revealed that 43% of the barriers identified by people with cognitive/intellectual disabilities were attributed to the lack of clarity/specificity in the accessibility standard and 48% to compliance with current standard requirements [14].",
+  "groups": [
+   "ID (named_in_text): people with cognitive/intellectual disabilities"
+  ],
+  "relations": [
+   {
+    "relation": "insufficient",
+    "to_extraction_id": null,
+    "to_label": "current accessibility standard"
+   }
+  ]
+ },
+ {
+  "id": 5053,
+  "ref": "REF-01206",
+  "subject": "stair",
+  "definition": "A flight of steps by which a level difference is climbed on foot.",
+  "value": "Les pas d’âne quant à eux sont interdits",
+  "role": "claim",
+  "setting": "stairs in public ways and at buildings; long shallow steps; listed among the confederation's demands in the words 'are forbidden', with no rule named",
+  "where": "VIII. Besoin d’harmoniser les escaliers, PDF p. 5",
+  "quote": "Les pas d’âne quant à eux sont interdits.",
+  "english": "Long shallow steps, for their part, are forbidden.",
+  "groups": [
+   "BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+   "MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+  ]
+ },
+ {
+  "id": 5287,
+  "ref": "REF-01215",
+  "subject": "predictable and legible layout",
+  "definition": "Rooms and streets laid out in an order that can be understood and foreseen, each space with a clear use.",
+  "value": "designed in logical, safe, simple, and predictable order",
+  "role": "claim",
+  "echo_of": "guidelines for autism-friendly buildings",
+  "setting": "layout of buildings, from guidelines for autistic people; hard to turn into measures, the authors say",
+  "where": "5.3, PDF p. 16",
+  "quote": "To mention some of these guidelines, spaces should be designed in logical, safe, simple, and predictable order, with the user’s routine taken into consideration (spatial sequencing).",
+  "groups": [
+   "ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found",
+   "AUT (context): Taken by the authors from guidelines and studies on autistic people"
+  ]
+ },
+ {
+  "id": 5288,
+  "ref": "REF-01215",
+  "subject": "splayed corner in a corridor",
+  "definition": "A corner of a corridor cut at an angle, so that a wheelchair can turn through it.",
+  "value": "curved, curvilinear, and bevelled wall corners should be considered",
+  "role": "claim",
+  "echo_of": "guidelines for autism-friendly buildings",
+  "setting": "corridors and other ways through a building, from guidelines for autistic people",
+  "where": "5.3, PDF p. 16",
+  "quote": "Blind corners, sudden corners, and rapid transitions should be avoided in circulation spaces. Also, curved, curvilinear, and bevelled wall corners should be considered, as sharp corners can conceal unexpected situations and dangers, leading to a sense of anxiety.",
+  "groups": [
+   "ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles",
+   "AUT (context): Taken by the authors from guidelines and studies on autistic people"
+  ]
+ },
+ {
+  "id": 5289,
+  "ref": "REF-01215",
+  "subject": "ceiling height",
+  "definition": "How high the ceiling of a room or hallway is, and how it changes from one part of a building to another.",
+  "value": "high ceilings should be avoided, except for high-energy areas",
+  "role": "claim",
+  "echo_of": "guidelines for autism-friendly buildings",
+  "setting": "rooms of buildings, from guidelines for autistic people; one participant found low ceilings beside high ones unsettling",
+  "where": "5.3, PDF p. 16",
+  "quote": "Furthermore, high ceilings should be avoided, except for high-energy areas. Different ceiling heights can be adopted to separate spaces and increase the sense of safety.",
+  "groups": [
+   "ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles",
+   "AUT (context): Taken by the authors from guidelines and studies on autistic people"
+  ]
+ },
+ {
+  "id": 5329,
+  "ref": "REF-01215",
+  "subject": "Changes in level",
+  "definition": "Height of a small step or ridge between two floor surfaces that a wheel or foot crosses on a way, a lift car and its landing included.",
+  "value": "The ridge between the hallway and the elevator floor was just too high",
+  "role": "finding",
+  "harm": 1,
+  "setting": "lift of one public building; no height is given",
+  "where": "Table 1, PDF p. 8",
+  "quote": "“The uneven surface from the elevator to the hallways made entering and leaving the elevator uncomfortable. The ridge between the hallway and the elevator floor was just too high. It could also pose challenges for wheelchair users.”—Participant 3",
+  "groups": [
+   "MOB (named_in_text): wheelchair users"
+  ],
+  "relations": [
+   {
+    "relation": "insufficient",
+    "to_extraction_id": null,
+    "to_label": "ridge between hallway and lift"
+   }
+  ]
+ },
+ {
+  "id": 5330,
+  "ref": "REF-01215",
+  "subject": "double-leaf door",
+  "definition": "A doorway closed by two leaves, one of which alone is to be wide enough to pass.",
+  "value": "very narrow and only half open",
+  "role": "finding",
+  "harm": 1,
+  "setting": "office door of one public building; no width is given",
+  "where": "Table 1, PDF p. 8",
+  "quote": "“The door to the offices was very narrow and only half open. The other side was barred... We were not sure if it was locked or not, or if it could be pulled or pushed. It’s also possible that the elevator was narrow. . . Don’t limit access.”—Participant 1",
+  "groups": [
+   "MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, turn, come close or go in",
+   "ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+  ],
+  "relations": [
+   {
+    "relation": "insufficient",
+    "to_extraction_id": null,
+    "to_label": "double door with one leaf barred"
+   }
+  ]
+ },
+ {
+  "id": 5331,
+  "ref": "REF-01215",
+  "subject": "ticket sale without a machine",
+  "definition": "A person who cannot see or work a ticket machine can buy a ticket in another way.",
+  "value": "that can only be used if you have a smartphone and if you know how to use an app",
+  "role": "finding",
+  "harm": 1,
+  "setting": "paid parking, the only parking available, for which there is an app",
+  "where": "Table 3, PDF p. 11",
+  "quote": "There is an app you can use to pay for parking, but that can only be used if you have a smartphone and if you know how to use an app.”—Participant 3",
+  "groups": [
+   "ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+  ],
+  "relations": [
+   {
+    "relation": "insufficient",
+    "to_extraction_id": null,
+    "to_label": "payment by smartphone app"
+   }
+  ]
+ },
+ {
+  "id": 5332,
+  "ref": "REF-01215",
+  "subject": "Speech Output",
+  "definition": "A cash or ticket machine that says aloud what its screen shows.",
+  "value": "not accessible (no braille or voice description)",
+  "role": "finding",
+  "harm": 1,
+  "setting": "machines at which parking is paid",
+  "where": "Table 3, PDF p. 11",
+  "quote": "“The pay stations are not accessible (no braille or voice description).”—Participant 3",
+  "groups": [
+   "BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+  ],
+  "relations": [
+   {
+    "relation": "insufficient",
+    "to_extraction_id": null,
+    "to_label": "pay stations without braille or voice"
+   }
+  ]
+ },
+ {
+  "id": 5333,
+  "ref": "REF-01070",
+  "subject": "depth of tactile paving",
+  "definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+  "value": "2400",
+  "unit": "mm",
+  "comparator": "=",
+  "role": "claim",
+  "setting": "bars at a path divided between walking and cycling, where it meets a road at an uncontrolled crossing: depth of the bars along the way, on both sides of the path",
+  "where": "5.5.4, PDF p. 62",
+  "quote": "where a carriageway, such as a side street, crosses the shared route, the ladder/tramline surface should be provided to a depth of 2400mm, to indicate the start/end of the route.",
+  "groups": [
+   "BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+  ]
+ },
+ {
+  "id": 5334,
+  "ref": "REF-01214",
+  "subject": "two-senses principle",
+  "definition": "Every item of information is given to at least two of hearing, sight and touch, so that a person without one of them still receives it.",
+  "value": "there was no information at all",
+  "role": "finding",
+  "harm": 1,
+  "setting": "one person, in a lockdown after a shooting at the House of Commons",
+  "where": "Emergency Services, PDF p. 29",
+  "quote": "One individual experienced a lockdown due to a shooting at the House of Commons and there was no information at all.",
+  "groups": [
+   "DEAF (context): The report is on deaf and hard of hearing people, of whom this is said"
+  ],
+  "relations": [
+   {
+    "relation": "insufficient",
+    "to_extraction_id": null,
+    "to_label": "lockdown without information for a deaf person"
+   }
+  ]
+ },
+ {
+  "id": 5335,
+  "ref": "REF-01214",
+  "subject": "two-senses principle",
+  "definition": "Every item of information is given to at least two of hearing, sight and touch, so that a person without one of them still receives it.",
+  "value": "The police made verbal announcements of what to do but they didn’t hear it",
+  "role": "finding",
+  "harm": 1,
+  "setting": "one person at a shooting in a public place; other people passed on by gestures what to do",
+  "where": "Emergency Services, PDF p. 29",
+  "quote": "A third individual was involved in a public shooting. The police made verbal announcements of what to do but they didn’t hear it.",
+  "groups": [
+   "DEAF (context): The report is on deaf and hard of hearing people, of whom this is said"
+  ],
+  "relations": [
+   {
+    "relation": "insufficient",
+    "to_extraction_id": null,
+    "to_label": "orders given by voice alone"
+   }
+  ]
+ }
+]

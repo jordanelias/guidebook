@@ -21,7 +21,7 @@
 # Read-only: it runs validators, it does NOT regenerate.
 #
 # Needs pydantic + PyYAML (+ jsonschema for the attestation checks); install them
-# individually (never pip install -r requirements.txt). `batteries:` in
+# individually, or run .claude/hooks/ensure-deps.sh. `batteries:` in
 # governance/check-registry.yaml is the one list of dependencies.
 #
 # Honours GUIDEBOOK_DB_PATH. Prints [PASS]/[FAIL]/[SKIP] per check, runs them ALL

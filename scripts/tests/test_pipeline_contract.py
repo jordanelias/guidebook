@@ -4,7 +4,7 @@ test_pipeline_contract.py — battery wrapper for the pipeline-contract audit.
 
 Runs the contract audit's mutation harness (--selftest) and asserts a plain run
 over governance/pipeline-contract.yaml exits 0 (contract valid, no BROKEN check).
-Requires pydantic (pinned in requirements.txt). Matches the repo's standalone-script
+Requires pydantic. Matches the repo's standalone-script
 test convention.
 
 Usage:

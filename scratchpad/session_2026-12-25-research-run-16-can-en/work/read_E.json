@@ -1,0 +1,1125 @@
+[
+{
+"id": 5251,
+"ref": "REF-01215",
+"subject": "wayfinding",
+"definition": "System enabling navigation through built environment",
+"value": "very confusing to find the room you were looking for",
+"role": "finding",
+"harm": 1,
+"setting": "list of the rooms in use, about 15 printed pages, near the entrance of one large public building",
+"where": "Table 3, PDF p. 11",
+"quote": "“There is a board near the entrance to help people find the space they are looking for. There were several concerns with this: The way it was displayed on the board made it very confusing to find the room you were looking for. There were approximately 15 pages on the board with a list of all the rooms in use for the day. . . Also, these lists were confusing to look through and not at all in plain language. The building is a maze, so finding any room was challenging, and the board did not help much. The building should have a digital alternative instead of printed paper. Have a digital board that can be updated, like the arrivals board at the airport. It could have a bigger font and formatting with white space to make it easier to read. Not everyone will have the literacy needed to search the board and its lists for information. There should be a voice description feature as well for people who cannot read.”—Participant 3",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "printed list of rooms"
+}
+]
+},
+{
+"id": 5252,
+"ref": "REF-01215",
+"subject": "predictable and legible layout",
+"definition": "Rooms and streets laid out in an order that can be understood and foreseen, each space with a clear use.",
+"value": "the building was still very confusing",
+"role": "finding",
+"harm": 1,
+"setting": "one public building whose two floors are split into levels",
+"where": "Table 3, PDF p. 11",
+"quote": "“There were directional signs all over the building, but the building was still very confusing... It was easy to get lost. . . Better maps that explain the split-level nature of the 2 floors and then more staff to provide assistance.”—Participant 3",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "split-level building with many signs"
+}
+]
+},
+{
+"id": 5253,
+"ref": "REF-01215",
+"subject": "permanent floor diagram",
+"definition": "A plan fixed to a wall of a building that shows the ways and facilities disabled people can use.",
+"value": "Better maps that explain the split-level nature of the 2 floors",
+"role": "finding",
+"harm": 1,
+"setting": "one public building whose two floors are split into levels",
+"where": "Table 3, PDF p. 11",
+"quote": "“There were directional signs all over the building, but the building was still very confusing... It was easy to get lost. . . Better maps that explain the split-level nature of the 2 floors and then more staff to provide assistance.”—Participant 3",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "split-level building with many signs"
+}
+]
+},
+{
+"id": 5254,
+"ref": "REF-01215",
+"subject": "step-free alternative to stairs",
+"definition": "A ramp, lift, platform lift, stairlift or stair-climbing aid provided beside a stair or step.",
+"value": "no clear signage letting us know that we could use an elevator instead",
+"role": "finding",
+"harm": 1,
+"setting": "main hall of one public building, whose lift stands elsewhere",
+"where": "Table 3, PDF p. 11",
+"quote": "“There were long and daunting steps in the main area of the building, and there was no clear signage letting us know that we could use an elevator instead. The elevator was located in a different area, and we didn’t see it as an alternative. Better and clearer signs for accessibility so that people know they have options to use the elevator instead of the stairs.”—Participant 3",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even way, a firm hold or a seat they can rise from"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "lift without a sign at the stairs"
+}
+]
+},
+{
+"id": 5255,
+"ref": "REF-01215",
+"subject": "permanent floor diagram",
+"definition": "A plan fixed to a wall of a building that shows the ways and facilities disabled people can use.",
+"value": "there exists no map of the building",
+"role": "finding",
+"harm": 1,
+"setting": "one public building",
+"where": "Table 3, PDF p. 11",
+"quote": "“At the building entrances, there exists no map of the building, which would make the building far easier to navigate for someone with no prior knowledge of the building.”—Participant 4",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "entrances without a map"
+}
+]
+},
+{
+"id": 5256,
+"ref": "REF-01215",
+"subject": "Lift car control buttons",
+"definition": "How the buttons or the keypad for the floors in a lift are ordered and marked, so that a person who does not see finds the floor.",
+"value": "no indication of what is on each floor, creating a sense of confusion or distress",
+"role": "finding",
+"harm": 1,
+"setting": "lift of one public building",
+"where": "Table 3, PDF p. 11",
+"quote": "“In the elevator, there is no indication of what is on each floor, creating a sense of confusion or distress if unfamiliar with the building.”—Participant 4",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "lift that does not say what is on each floor"
+}
+]
+},
+{
+"id": 5257,
+"ref": "REF-01215",
+"subject": "same position of stairs, lifts and signs on every floor",
+"definition": "Stairs, lifts, corridors, signs and buttons lie at the same place on each floor.",
+"value": "inconsistent from floor to floor",
+"role": "finding",
+"harm": 1,
+"setting": "one public building",
+"where": "Table 3, PDF p. 11",
+"quote": "“Signage throughout the building, marking room doors and usages, is inconsistent from floor to floor.”—Participant 4",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "signs that differ from floor to floor"
+}
+]
+},
+{
+"id": 5258,
+"ref": "REF-01215",
+"subject": "permanent floor diagram",
+"definition": "A plan fixed to a wall of a building that shows the ways and facilities disabled people can use.",
+"value": "Have a map in the lobby and at the different entry points",
+"role": "finding",
+"setting": "one public building",
+"where": "Table 3, PDF p. 12",
+"quote": "“I was confused at first about how the building was laid out, but when I understood it, I liked how it was all put together. Have a map in the lobby and at the different entry points so that people understand the layout of the building.”—Participant 2",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+]
+},
+{
+"id": 5259,
+"ref": "REF-01215",
+"subject": "predictable and legible layout",
+"definition": "Rooms and streets laid out in an order that can be understood and foreseen, each space with a clear use.",
+"value": "through an additional door, instead of being accessible through the hallway",
+"role": "finding",
+"harm": 1,
+"setting": "one public building",
+"where": "Table 3, PDF p. 12",
+"quote": "“The women’s washroom on the second floor is through an additional door, instead of being accessible through the hallway like the men’s washroom.”—Participant 4",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "washroom behind a second door"
+}
+]
+},
+{
+"id": 5260,
+"ref": "REF-01215",
+"subject": "reception counter",
+"definition": "The counter near an entrance where a visitor is received.",
+"value": "a clear area or desk to go to and ask for assistance",
+"role": "finding",
+"setting": "public buildings; what the participant asks for",
+"where": "Table 3, PDF p. 12",
+"quote": "“There should be a clear area or desk to go to and ask for assistance. The person should be friendly and happy to help.”—Participant 3",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+]
+},
+{
+"id": 5261,
+"ref": "REF-01215",
+"subject": "visual cue to the use of a space",
+"definition": "A picture, notice or label that shows what a space or device is for and how it is used.",
+"value": "There wasn’t a sign letting us know that we needed an appointment to enter",
+"role": "finding",
+"harm": 1,
+"setting": "one public building that is entered by appointment only",
+"where": "Table 3, PDF p. 12",
+"quote": "There wasn’t a sign letting us know that we needed an appointment to enter, and this is important information. The sign outside the reception just said to ring the buzzer. We also tried to call ahead to discuss visiting the building, but we were not able to get through to any person by phone.”—Participant 2",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "entrance by appointment without a sign"
+}
+]
+},
+{
+"id": 5262,
+"ref": "REF-01215",
+"subject": "cognitive accessibility and easy read",
+"definition": "Making information and environments usable without high literacy or processing demand",
+"value": "descriptive requirements to reduce the barriers without providing any specifics",
+"role": "finding",
+"harm": 1,
+"setting": "the Canadian standard CSA/ASC B651:23 on barriers of understanding, as the authors read it",
+"where": "5, PDF p. 12",
+"quote": "Sub-clause 4.7.1 includes 6 items that provide descriptive requirements to reduce the barriers without providing any specifics.",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "CSA/ASC B651:23, clause 4.7.1"
+}
+]
+},
+{
+"id": 5263,
+"ref": "REF-01215",
+"subject": "accessibility audit",
+"definition": "A structured on-site assessment of a building or facility against an accessibility checklist or standard.",
+"value": "43% of the barriers identified by people with cognitive/intellectual disabilities were attributed to the lack of clarity/specificity in the accessibility standard and 48% to compliance with current standard requirements",
+"role": "finding",
+"harm": 1,
+"echo_of": "Chidiac and Reda 2025, \"True\" Accessibility Barriers of Heritage Buildings",
+"setting": "barriers named by people with cognitive or intellectual disabilities in heritage buildings; from another paper of the same authors",
+"where": "5, PDF p. 13",
+"quote": "A parallel study, conducted by the authors, has revealed that 43% of the barriers identified by people with cognitive/intellectual disabilities were attributed to the lack of clarity/specificity in the accessibility standard and 48% to compliance with current standard requirements [14].",
+"groups": [
+"ID (named_in_text): people with cognitive/intellectual disabilities"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "current accessibility standard"
+}
+]
+},
+{
+"id": 5264,
+"ref": "REF-01215",
+"subject": "sensory overload",
+"definition": "Overwhelming sensory input causing distress/shutdown",
+"value": "lacks specificity and direction in the design and construction requirements",
+"role": "finding",
+"harm": 1,
+"setting": "the Canadian standard CSA/ASC B651:23, as the authors read it",
+"where": "6, PDF p. 17",
+"quote": "Concerning the sensory barriers, CSA/ASC B651:23 standard lacks specificity and direction in the design and construction requirements pertaining to the needs of people with developmental disabilities.",
+"groups": [
+"ID (named_in_text): people with developmental disabilities"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "CSA/ASC B651:23"
+}
+]
+},
+{
+"id": 5265,
+"ref": "REF-01215",
+"subject": "calm colour scheme",
+"definition": "Use of few and muted colours, without glaring or strongly contrasting ones, on the surfaces and furniture of a room or in its texts, board work and teaching material.",
+"value": "use soft, calming, and neutral colours, such as pastel cool shades for ceilings, walls, and floors",
+"role": "claim",
+"setting": "ceilings, walls and floors of public buildings; taken by the authors from guidelines for autistic people, not tested here",
+"where": "5.2, PDF p. 14",
+"quote": "Drawing from autism-friendly environment guidelines, it is recommended to use soft, calming, and neutral colours, such as pastel cool shades for ceilings, walls, and floors. Shiny, bright, or reflective colours should be avoided.",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles",
+"AUT (named_in_text): autism-friendly environment"
+]
+},
+{
+"id": 5266,
+"ref": "REF-01215",
+"subject": "low-reflection surface",
+"definition": "A floor, wall, furniture or glass surface that does not mirror images or throw back glare.",
+"value": "Shiny, bright, or reflective colours should be avoided",
+"role": "claim",
+"setting": "ceilings, walls and floors of public buildings; taken by the authors from guidelines for autistic people, not tested here",
+"where": "5.2, PDF p. 14",
+"quote": "Drawing from autism-friendly environment guidelines, it is recommended to use soft, calming, and neutral colours, such as pastel cool shades for ceilings, walls, and floors. Shiny, bright, or reflective colours should be avoided.",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles",
+"AUT (named_in_text): autism-friendly environment"
+]
+},
+{
+"id": 5267,
+"ref": "REF-01215",
+"subject": "dimmable lighting",
+"definition": "Artificial lighting whose brightness the users of a room can adjust.",
+"value": "mandate the provision of adjustable lighting or dimmer switches to allow for preferred light levels",
+"role": "claim",
+"setting": "lighting of public buildings; what the authors ask of the Canadian standard",
+"where": "5.2, PDF p. 14",
+"quote": "In terms of rapid light changes, it would be beneficial to mandate the provision of adjustable lighting or dimmer switches to allow for preferred light levels and less visual stimulation.",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles",
+"AUT (context): Taken by the authors from guidelines and studies on autistic people"
+]
+},
+{
+"id": 5268,
+"ref": "REF-01215",
+"subject": "typeface that is easy to read",
+"definition": "The letters of a sign or display are of a kind that is easy to read; the kind is not named.",
+"value": "using readable typefaces, appropriate fonts and sizes",
+"role": "claim",
+"echo_of": "Castell 2012",
+"setting": "signs for people with intellectual disabilities, after the paper of Castell (2012)",
+"where": "5.2, PDF p. 14",
+"quote": "“Clear” signage involves using readable typefaces, appropriate fonts and sizes, and high colour contrasts. Colour combinations like grey on silver or red on pink should be avoided.",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+]
+},
+{
+"id": 5269,
+"ref": "REF-01215",
+"subject": "contrast with their background",
+"definition": "Letters or symbols of a sign, key or screen are light on dark or dark on light.",
+"value": "high colour contrasts. Colour combinations like grey on silver or red on pink should be avoided",
+"role": "claim",
+"echo_of": "Castell 2012",
+"setting": "signs for people with intellectual disabilities, after the paper of Castell (2012)",
+"where": "5.2, PDF p. 14",
+"quote": "“Clear” signage involves using readable typefaces, appropriate fonts and sizes, and high colour contrasts. Colour combinations like grey on silver or red on pink should be avoided.",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+]
+},
+{
+"id": 5270,
+"ref": "REF-01215",
+"subject": "pictogram signage",
+"definition": "Simplified graphic symbols for wayfinding",
+"value": "incorporating visual support such as pictures, symbols, and images on signs",
+"role": "claim",
+"echo_of": "Castell 2012; Tola and others 2021",
+"setting": "signs, above all at stairs, windows and doors",
+"where": "5.2, PDF p. 14",
+"quote": "Moreover, incorporating visual support such as pictures, symbols, and images on signs can assist people with intellectual/developmental disabilities, especially those who have difficulty relating words to mental images or at potentially critical points, e.g., stairs, power outlets, windows, doors [5,27].",
+"groups": [
+"ID (named_in_text): people with intellectual/developmental disabilities"
+]
+},
+{
+"id": 5271,
+"ref": "REF-01215",
+"subject": "same position of stairs, lifts and signs on every floor",
+"definition": "Stairs, lifts, corridors, signs and buttons lie at the same place on each floor.",
+"value": "maintaining consistent colour schemes and predictable standard locations",
+"role": "claim",
+"echo_of": "Castell 2012",
+"setting": "signs that show the way",
+"where": "5.2, PDF p. 14",
+"quote": "Lastly, “consistent” signage refers to maintaining consistent colour schemes and predictable standard locations, particularly for directional signage.",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+]
+},
+{
+"id": 5272,
+"ref": "REF-01215",
+"subject": "fluorescent lighting",
+"definition": "Light from fluorescent tubes.",
+"value": "LED lights are favoured over fluorescent artificial lights",
+"role": "finding",
+"echo_of": "guidelines for autism-friendly buildings",
+"setting": "lighting for autistic people, from the guidelines the authors reviewed",
+"where": "5.2, PDF p. 15",
+"quote": "Additionally, indirect sunlight and LED lights are favoured over fluorescent artificial lights, and pelmet lighting over traditional overhead lighting.",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles",
+"AUT (context): Taken by the authors from guidelines and studies on autistic people"
+]
+},
+{
+"id": 5273,
+"ref": "REF-01215",
+"subject": "indirect lighting",
+"definition": "Lighting whose source is not seen directly.",
+"value": "pelmet lighting over traditional overhead lighting",
+"role": "finding",
+"echo_of": "guidelines for autism-friendly buildings",
+"setting": "lighting for autistic people, from the guidelines the authors reviewed",
+"where": "5.2, PDF p. 15",
+"quote": "Additionally, indirect sunlight and LED lights are favoured over fluorescent artificial lights, and pelmet lighting over traditional overhead lighting.",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles",
+"AUT (context): Taken by the authors from guidelines and studies on autistic people"
+]
+},
+{
+"id": 5274,
+"ref": "REF-01215",
+"subject": "lamp flicker",
+"definition": "Rapid variation in the brightness of a lamp.",
+"value": "may lead to visual and auditory disturbance",
+"role": "finding",
+"harm": 1,
+"echo_of": "guidelines for autism-friendly buildings",
+"setting": "fluorescent lamps, from the guidelines the authors reviewed",
+"where": "5.2, PDF p. 15",
+"quote": "The flickering and buzzing in fluorescent lights may lead to visual and auditory disturbance, adversely affecting users’ behaviours.",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles",
+"AUT (context): Taken by the authors from guidelines and studies on autistic people"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "fluorescent lights"
+}
+]
+},
+{
+"id": 5275,
+"ref": "REF-01215",
+"subject": "illuminance",
+"definition": "Amount of light that falls on a surface, stated in lux.",
+"value": "high-intensity lighting may lead to anxiety and discomfort for those with hypersensitivity to light, while low-intensity lighting may disrupt those with hyposensitivity to light",
+"role": "finding",
+"echo_of": "reviews on autism",
+"setting": "light for autistic people, some of whom are over- and some under-sensitive",
+"where": "5.2, PDF p. 15",
+"quote": "As people with autism vary in their sensory needs, high-intensity lighting may lead to anxiety and discomfort for those with hypersensitivity to light, while low-intensity lighting may disrupt those with hyposensitivity to light.",
+"groups": [
+"AUT (named_in_text): people with autism"
+]
+},
+{
+"id": 5276,
+"ref": "REF-01215",
+"subject": "ventilation",
+"definition": "Fresh air led into a room and damp air led out of it, by a window or a fan.",
+"value": "such as 40 cubic feet per minute of ventilation air to each occupant (CFM/occupant) or MERV 13 and activated carbon filters",
+"role": "finding",
+"echo_of": "guidelines for autism-friendly buildings",
+"setting": "ventilation; put forward for comparison with the national building code, not as a demand",
+"where": "5.2, PDF p. 15",
+"quote": "As a start, the standard should examine the recommendations offered by autism-friendly guidelines to ensure sufficient ventilation, such as 40 cubic feet per minute of ventilation air to each occupant (CFM/occupant) or MERV 13 and activated carbon filters to eliminate particulate matter [8,26,30].",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles",
+"AUT (context): Taken by the authors from guidelines and studies on autistic people"
+]
+},
+{
+"id": 5277,
+"ref": "REF-01215",
+"subject": "indoor ambient noise level",
+"value": "35",
+"unit": "dB",
+"comparator": "<",
+"role": "finding",
+"echo_of": "World Health Organization, Guidelines for community noise (1999)",
+"setting": "classrooms during lessons, background noise as LAeq; outdoor playgrounds are given 55 dB LAeq",
+"where": "5.2, PDF p. 15",
+"quote": "Therefore, in educational settings, it is suggested to maintain background noise below 35 dB LAeq to comprehend spoken messages during classroom lessons, and 55 dB LAeq in outdoor playgrounds [56].",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles",
+"DEAF (context): The report is on deaf and hard of hearing people, of whom this is said"
+]
+},
+{
+"id": 5278,
+"ref": "REF-01215",
+"subject": "indoor ambient noise level",
+"value": "50",
+"unit": "dB",
+"comparator": "<",
+"role": "finding",
+"echo_of": "Kanakri 2014; Kanakri and others 2017",
+"setting": "schools for autistic children",
+"where": "5.2, PDF p. 15",
+"quote": "A study investigated the effect of noise on children with autism has suggested maintaining the sound level below 50 dB in schools, with levels above 69 dB found to be correlated with aggressive behaviour [26,33,34].",
+"groups": [
+"AUT (named_in_text): children with autism"
+]
+},
+{
+"id": 5279,
+"ref": "REF-01215",
+"subject": "indoor ambient noise level",
+"value": "69",
+"unit": "dB",
+"comparator": ">",
+"role": "finding",
+"harm": 1,
+"echo_of": "Kanakri 2014; Kanakri and others 2017",
+"setting": "schools for autistic children: levels above this were found to go with aggressive behaviour",
+"where": "5.2, PDF p. 15",
+"quote": "A study investigated the effect of noise on children with autism has suggested maintaining the sound level below 50 dB in schools, with levels above 69 dB found to be correlated with aggressive behaviour [26,33,34].",
+"groups": [
+"AUT (named_in_text): children with autism"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "noise above 69 dB"
+}
+]
+},
+{
+"id": 5280,
+"ref": "REF-01215",
+"subject": "sensory overload",
+"definition": "Overwhelming sensory input causing distress/shutdown",
+"value": "96% of the teachers reported children covering their ears",
+"role": "finding",
+"echo_of": "Kanakri and others 2017",
+"setting": "survey of teachers of autistic children in three schools in Houston, Texas",
+"where": "3.2, PDF p. 5",
+"quote": "Seventy-four teachers in three schools for children with ASD completed a survey that addressed several architectural elements that might impact the behaviour of children with ASD in Houston, Texas. The findings highlighted that various fear responses resulted from noise. For instance, 96% of the teachers reported children covering their ears. Seventy-nine percent of the teachers emphasized the need for noise control, suggesting carpets (20%), wood furniture (18%), transitional spaces (12%), and thick walls (4%).",
+"groups": [
+"AUT (named_in_text): children with ASD"
+]
+},
+{
+"id": 5281,
+"ref": "REF-01215",
+"subject": "acoustic absorption",
+"definition": "Conversion of incident sound energy within a material rather than reflection back into the room",
+"value": "Seventy-nine percent of the teachers emphasized the need for noise control, suggesting carpets (20%), wood furniture (18%), transitional spaces (12%), and thick walls (4%)",
+"role": "finding",
+"echo_of": "Kanakri and others 2017",
+"setting": "survey of teachers of autistic children in three schools in Houston, Texas",
+"where": "3.2, PDF p. 5",
+"quote": "Seventy-four teachers in three schools for children with ASD completed a survey that addressed several architectural elements that might impact the behaviour of children with ASD in Houston, Texas. The findings highlighted that various fear responses resulted from noise. For instance, 96% of the teachers reported children covering their ears. Seventy-nine percent of the teachers emphasized the need for noise control, suggesting carpets (20%), wood furniture (18%), transitional spaces (12%), and thick walls (4%).",
+"groups": [
+"AUT (named_in_text): children with ASD"
+]
+},
+{
+"id": 5282,
+"ref": "REF-01215",
+"subject": "indoor ambient noise level",
+"value": "50",
+"unit": "dB",
+"comparator": "<=",
+"role": "claim",
+"setting": "public buildings: put to the committee of the Canadian standard; its effect on people with other disabilities is still to be studied, the authors say",
+"where": "6, PDF p. 17",
+"quote": "For acoustics, the recommendation is to adopt a limit of 50 dB for sound level and to study the impact of 50 dB on people with other disabilities.",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles",
+"AUT (context): Taken by the authors from guidelines and studies on autistic people"
+]
+},
+{
+"id": 5283,
+"ref": "REF-01215",
+"subject": "airborne sound insulation",
+"definition": "How far a wall, door or window reduces airborne sound passing between two spaces, as a weighted sound reduction index.",
+"value": "installing double-paned or triple-glazed windows along with window coverings, like curtains and draperies",
+"role": "claim",
+"setting": "windows that let in noise from outside",
+"where": "5.2, PDF p. 15",
+"quote": "Additionally, installing double-paned or triple-glazed windows along with window coverings, like curtains and draperies, helps minimize noise from external sources [8,26,27].",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles",
+"AUT (context): Taken by the authors from guidelines and studies on autistic people"
+]
+},
+{
+"id": 5284,
+"ref": "REF-01215",
+"subject": "wayfinding",
+"definition": "System enabling navigation through built environment",
+"value": "allocate a specific section within CSA/ASC B651 that addresses wayfinding strategies and alternative communication systems",
+"role": "claim",
+"setting": "the Canadian standard CSA/ASC B651",
+"where": "5.3, PDF p. 15",
+"quote": "It is highly recommended to allocate a specific section within CSA/ASC B651 that addresses wayfinding strategies and alternative communication systems.",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+]
+},
+{
+"id": 5285,
+"ref": "REF-01215",
+"subject": "permanent floor diagram",
+"definition": "A plan fixed to a wall of a building that shows the ways and facilities disabled people can use.",
+"value": "avoid presenting excessive information in the maps and directories",
+"role": "claim",
+"setting": "maps and directories in public buildings",
+"where": "5.3, PDF p. 16",
+"quote": "It is recommended to avoid presenting excessive information in the maps and directories. Instead, they should be used to indicate the current location with a “you are here!” marker, highlight a specific location on the same floor, or point out major facilities like washrooms, stairs, and elevators.",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+]
+},
+{
+"id": 5286,
+"ref": "REF-01215",
+"subject": "visual cue to the use of a space",
+"definition": "A picture, notice or label that shows what a space or device is for and how it is used.",
+"value": "indicate the current location with a “you are here!” marker",
+"role": "claim",
+"setting": "maps and directories in public buildings",
+"where": "5.3, PDF p. 16",
+"quote": "It is recommended to avoid presenting excessive information in the maps and directories. Instead, they should be used to indicate the current location with a “you are here!” marker, highlight a specific location on the same floor, or point out major facilities like washrooms, stairs, and elevators.",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+]
+},
+{
+"id": 5287,
+"ref": "REF-01215",
+"subject": "predictable and legible layout",
+"definition": "Rooms and streets laid out in an order that can be understood and foreseen, each space with a clear use.",
+"value": "designed in logical, safe, simple, and predictable order",
+"role": "claim",
+"setting": "layout of buildings, from guidelines for autistic people; hard to turn into measures, the authors say",
+"where": "5.3, PDF p. 16",
+"quote": "To mention some of these guidelines, spaces should be designed in logical, safe, simple, and predictable order, with the user’s routine taken into consideration (spatial sequencing).",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found",
+"AUT (context): Taken by the authors from guidelines and studies on autistic people"
+]
+},
+{
+"id": 5288,
+"ref": "REF-01215",
+"subject": "splayed corner in a corridor",
+"definition": "A corner of a corridor cut at an angle, so that a wheelchair can turn through it.",
+"value": "curved, curvilinear, and bevelled wall corners should be considered",
+"role": "claim",
+"setting": "corridors and other ways through a building, from guidelines for autistic people",
+"where": "5.3, PDF p. 16",
+"quote": "Blind corners, sudden corners, and rapid transitions should be avoided in circulation spaces. Also, curved, curvilinear, and bevelled wall corners should be considered, as sharp corners can conceal unexpected situations and dangers, leading to a sense of anxiety.",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles",
+"AUT (context): Taken by the authors from guidelines and studies on autistic people"
+]
+},
+{
+"id": 5289,
+"ref": "REF-01215",
+"subject": "ceiling height",
+"definition": "How high the ceiling of a room or hallway is, and how it changes from one part of a building to another.",
+"value": "high ceilings should be avoided, except for high-energy areas",
+"role": "claim",
+"setting": "rooms of buildings, from guidelines for autistic people; one participant found low ceilings beside high ones unsettling",
+"where": "5.3, PDF p. 16",
+"quote": "Furthermore, high ceilings should be avoided, except for high-energy areas. Different ceiling heights can be adopted to separate spaces and increase the sense of safety.",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles",
+"AUT (context): Taken by the authors from guidelines and studies on autistic people"
+]
+},
+{
+"id": 5290,
+"ref": "REF-01215",
+"subject": "reception counter",
+"definition": "The counter near an entrance where a visitor is received.",
+"value": "place a reception desk in an obvious and expected area, such as the building entrance, but not in the middle of open space",
+"role": "claim",
+"echo_of": "Castell 2012",
+"setting": "public buildings with no reception, after the paper of Castell (2012)",
+"where": "5.3, PDF p. 16",
+"quote": "It is recommended, where a reception area is not available, to place a reception desk in an obvious and expected area, such as the building entrance, but not in the middle of open space, which could be discouraging, noisy, and brightly lit.",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+]
+},
+{
+"id": 5171,
+"ref": "REF-01214",
+"subject": "door entry systems",
+"definition": "The device at a locked entrance by which a visitor asks to be let in.",
+"value": "makes it difficult for DDBHHD+ individuals to explain the nature of their visits",
+"role": "finding",
+"harm": 1,
+"setting": "entrances of businesses and condominiums in Canada, as told by deaf, deafblind and hard of hearing people",
+"where": "Responses from interviews, Physical Buildings, PDF p. 25",
+"quote": "Entry systems present challenges for DDBHHD+ individuals. Businesses and condominiums often have a buzzer or phone-based system to control access to their buildings, which makes it difficult for DDBHHD+ individuals to explain the nature of their visits.",
+"groups": [
+"DEAF (named_in_text): DDBHHD+ individuals",
+"DEAFBLIND (named_in_text): DDBHHD+ individuals"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "buzzer or phone-based entry system"
+}
+]
+},
+{
+"id": 5172,
+"ref": "REF-01214",
+"subject": "door entry systems",
+"definition": "The device at a locked entrance by which a visitor asks to be let in.",
+"value": "can alleviate this issue to some extent but still presents challenges due to communication barriers",
+"role": "finding",
+"setting": "entrances of buildings in Canada",
+"where": "Responses from interviews, Physical Buildings, PDF p. 25",
+"quote": "Some buildings have a physical security guard at the door, which can alleviate this issue to some extent but still presents challenges due to communication barriers between the individual and security personnel.",
+"groups": [
+"DEAF (context): The report is on deaf and hard of hearing people, of whom this is said",
+"DEAFBLIND (context): The report's people include deafblind people (its key terms), of whom 11.4 % of those interviewed are"
+]
+},
+{
+"id": 5173,
+"ref": "REF-01214",
+"subject": "visual fire alarm",
+"definition": "Strobe/flashing light fire alarm for deaf/HoH users",
+"value": "Alarm systems and emergency alerts are often audio-based",
+"role": "finding",
+"harm": 1,
+"setting": "buildings in Canada",
+"where": "Responses from interviews, Physical Buildings, PDF p. 25",
+"quote": "Alarm systems and emergency alerts are often audio-based.",
+"groups": [
+"DEAF (context): The report is on deaf and hard of hearing people, of whom this is said",
+"DEAFBLIND (context): The report's people include deafblind people (its key terms), of whom 11.4 % of those interviewed are"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "alarms by sound alone"
+}
+]
+},
+{
+"id": 5174,
+"ref": "REF-01214",
+"subject": "visual fire alarm",
+"definition": "Strobe/flashing light fire alarm for deaf/HoH users",
+"value": "require audio and visual alarms",
+"role": "finding",
+"echo_of": "Ontario Building Code",
+"setting": "public buildings and buildings with several homes in Ontario, since 2015, as the report puts it",
+"where": "Responses from interviews, Physical Buildings, PDF p. 25",
+"quote": "Ontario was the first province to change its Building Code to remove audio smoke alarms and require audio and visual alarms in 2015 for public and multi-residential buildings.",
+"groups": [
+"DEAF (context): The report is on deaf and hard of hearing people, of whom this is said"
+]
+},
+{
+"id": 5175,
+"ref": "REF-01214",
+"subject": "visual fire alarm",
+"definition": "Strobe/flashing light fire alarm for deaf/HoH users",
+"value": "visual smoke and CO2 in place in all public and residential buildings",
+"role": "claim",
+"setting": "building codes of all Canadian provinces and territories; alarms for smoke and carbon monoxide",
+"where": "Responses from interviews, Physical Buildings, PDF p. 25",
+"quote": "there still needs to be timely and significant changes to building codes that see visual smoke and CO2 in place in all public and residential buildings adapt to include visual alarms in all Provinces and Territories.",
+"groups": [
+"DEAF (context): The report is on deaf and hard of hearing people, of whom this is said",
+"DEAFBLIND (context): The report's people include deafblind people (its key terms), of whom 11.4 % of those interviewed are"
+]
+},
+{
+"id": 5176,
+"ref": "REF-01214",
+"subject": "visual fire alarm",
+"definition": "Strobe/flashing light fire alarm for deaf/HoH users",
+"value": "places like bedrooms and bathrooms lack these safety features",
+"role": "finding",
+"harm": 1,
+"setting": "buildings in Canada that have light alarms in part",
+"where": "Responses from interviews, Physical Buildings, PDF p. 25",
+"quote": "Currently, some buildings have visual alarms in select areas like hallways and kitchens, but places like bedrooms and bathrooms lack these safety features.",
+"groups": [
+"DEAF (context): The report is on deaf and hard of hearing people, of whom this is said",
+"DEAFBLIND (context): The report's people include deafblind people (its key terms), of whom 11.4 % of those interviewed are"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "visual alarms only in hallways and kitchens"
+}
+]
+},
+{
+"id": 5177,
+"ref": "REF-01214",
+"subject": "visual fire alarm",
+"definition": "Strobe/flashing light fire alarm for deaf/HoH users",
+"value": "the flashing light can be too small and difficult to notice in brightly lit areas",
+"role": "finding",
+"harm": 1,
+"setting": "light alarms in buildings in Canada; said by some of those interviewed; no size or brightness is given",
+"where": "Responses from interviews, Physical Buildings, PDF p. 25",
+"quote": "In addition, some individuals have noted that the flashing light can be too small and difficult to notice in brightly lit areas.",
+"groups": [
+"DEAF (context): The report is on deaf and hard of hearing people, of whom this is said",
+"DEAFBLIND (context): The report's people include deafblind people (its key terms), of whom 11.4 % of those interviewed are"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "visual alarms as installed"
+}
+]
+},
+{
+"id": 5178,
+"ref": "REF-01214",
+"subject": "two-senses principle",
+"definition": "Every item of information is given to at least two of hearing, sight and touch, so that a person without one of them still receives it.",
+"value": "create an obvious significant barrier for DDBHHD+ individuals who cannot rely on verbal cues",
+"role": "finding",
+"harm": 1,
+"setting": "public places: transport, fast food restaurants and medical clinics are named",
+"where": "Responses from interviews, Physical Buildings, PDF p. 25",
+"quote": "Verbal announcement systems in public spaces create an obvious significant barrier for DDBHHD+ individuals who cannot rely on verbal cues to understand what is happening.",
+"groups": [
+"DEAF (named_in_text): DDBHHD+ individuals",
+"DEAFBLIND (named_in_text): DDBHHD+ individuals"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "verbal announcement systems"
+}
+]
+},
+{
+"id": 5179,
+"ref": "REF-01214",
+"subject": "two-senses principle",
+"definition": "Every item of information is given to at least two of hearing, sight and touch, so that a person without one of them still receives it.",
+"value": "they are pre-recorded and not adequate to use in an emergency",
+"role": "finding",
+"harm": 1,
+"setting": "public places that show recorded announcements on a screen",
+"where": "Responses from interviews, Physical Buildings, PDF p. 25",
+"quote": "Some places do offer video-based announcements, but they are pre-recorded and not adequate to use in an emergency.",
+"groups": [
+"DEAF (context): The report is on deaf and hard of hearing people, of whom this is said",
+"DEAFBLIND (context): The report's people include deafblind people (its key terms), of whom 11.4 % of those interviewed are"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "pre-recorded video announcements"
+}
+]
+},
+{
+"id": 5180,
+"ref": "REF-01214",
+"subject": "steady WIFI connection",
+"definition": "A public place has a wireless network good enough for the apps by which a deaf person reads what is said.",
+"value": "public spaces do not have a reliable or steady WIFI connection",
+"role": "finding",
+"harm": 1,
+"setting": "public places where deaf people use an app that turns speech into text",
+"where": "Responses from interviews, Physical Buildings, PDF p. 25",
+"quote": "This presents challenges when public spaces do not have a reliable or steady WIFI connection.",
+"groups": [
+"DEAF (context): The report is on deaf and hard of hearing people, of whom this is said",
+"DEAFBLIND (context): The report's people include deafblind people (its key terms), of whom 11.4 % of those interviewed are"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "public spaces without a steady WIFI connection"
+}
+]
+},
+{
+"id": 5181,
+"ref": "REF-01214",
+"subject": "reception counter",
+"definition": "The counter near an entrance where a visitor is received.",
+"value": "tables that are high which creates poor sightlines",
+"role": "finding",
+"harm": 1,
+"setting": "high counters of public offices and banks, over which people sign; harder still for people who are short or use a wheelchair",
+"where": "Responses from interviews, Physical Buildings, PDF p. 25",
+"quote": "Sightlines over tables presents challenges for DDBHHD+. Some agencies such as Passport Canada and banks uses tables that are high which creates poor sightlines. This is further exacerbated when these individuals are short, wheelchair users, or cannot otherwise see over the table for visual communication.",
+"groups": [
+"DEAF (named_in_text): DDBHHD+",
+"LPA (named_in_text): individuals are short",
+"MOB (named_in_text): wheelchair users"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "high tables at public offices and banks"
+}
+]
+},
+{
+"id": 5182,
+"ref": "REF-01214",
+"subject": "using sign language in public spaces",
+"definition": "Whether a person can sign at a counter or in a room without being overlooked by others who know the language.",
+"value": "if the client is signing, anyone who is in the vicinity and knows sign language will understand",
+"role": "finding",
+"harm": 1,
+"setting": "signing at the counters of public offices and banks",
+"where": "Responses from interviews, Physical Buildings, PDF p. 26",
+"quote": "In addition, there are privacy concerns while using sign language in public spaces such as Passport Canada and banks. If the client and personnel speak in a lower tone about the nature of the business, it is difficult for others to overhear. However, if the client is signing, anyone who is in the vicinity and knows sign language will understand.",
+"groups": [
+"DEAF (context): The report is on deaf and hard of hearing people, of whom this is said",
+"DEAFBLIND (context): The report's people include deafblind people (its key terms), of whom 11.4 % of those interviewed are"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "open counters of public offices and banks"
+}
+]
+},
+{
+"id": 5183,
+"ref": "REF-01214",
+"subject": "kiosks",
+"definition": "A free-standing screen in a public place that gives information, by whether disabled people can use it.",
+"value": "they have no sign language options",
+"role": "finding",
+"harm": 1,
+"setting": "kiosks at airports",
+"where": "Communication Technologies, PDF p. 27",
+"quote": "Technology devices such as kiosks available at the airport often offer written language options in multiple languages other than English and French, yet they have no sign language options.",
+"groups": [
+"DEAF (context): The report is on deaf and hard of hearing people, of whom this is said"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "kiosks with written languages only"
+}
+]
+},
+{
+"id": 5184,
+"ref": "REF-01214",
+"subject": "two-senses principle",
+"definition": "Every item of information is given to at least two of hearing, sight and touch, so that a person without one of them still receives it.",
+"value": "didn’t know because nobody in the hotel informed them",
+"role": "finding",
+"harm": 1,
+"setting": "one deaf guest who had told the hotel that they were deaf and asked to be told of an emergency",
+"where": "Emergency Services, PDF p. 29",
+"quote": "The hotel lost power and the firemen showed up. The person was supposed to evacuate but didn’t know because nobody in the hotel informed them.",
+"groups": [
+"DEAF (context): The report is on deaf and hard of hearing people, of whom this is said"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "hotel that relies on staff to tell a deaf guest"
+}
+]
+},
+{
+"id": 5185,
+"ref": "REF-01214",
+"subject": "visual signal of a visitor or call",
+"definition": "A light that shows a person that someone is entering, at the door or calling.",
+"value": "more likely to not realize the police service is at the door",
+"role": "finding",
+"harm": 1,
+"setting": "homes, when the police go from door to door in an emergency",
+"where": "Emergency Services, PDF p. 29",
+"quote": "During local emergencies, sometimes the police go knocking on door to door in an emergency, but individuals who are DDBHHD+ are more likely to not realize the police service is at the door",
+"groups": [
+"DEAF (named_in_text): DDBHHD+",
+"DEAFBLIND (named_in_text): DDBHHD+"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "knocking at the door"
+}
+]
+},
+{
+"id": 5186,
+"ref": "REF-01214",
+"subject": "two-senses principle",
+"definition": "Every item of information is given to at least two of hearing, sight and touch, so that a person without one of them still receives it.",
+"value": "Announcements are not provided by visual means in any transportation hubs, including train stations and bus terminals",
+"role": "finding",
+"harm": 1,
+"setting": "stations and terminals in Canada; stated of all, with no count given",
+"where": "Airports/Airplanes and Transportation Hubs, PDF p. 30",
+"quote": "Announcements are not provided by visual means in any transportation hubs, including train stations and bus terminals.",
+"groups": [
+"DEAF (context): The report is on deaf and hard of hearing people, of whom this is said",
+"DEAFBLIND (context): The report's people include deafblind people (its key terms), of whom 11.4 % of those interviewed are"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "spoken announcements in transportation hubs"
+}
+]
+},
+{
+"id": 5187,
+"ref": "REF-01214",
+"subject": "two-senses principle",
+"definition": "Every item of information is given to at least two of hearing, sight and touch, so that a person without one of them still receives it.",
+"value": "Use of visual announcements whenever verbal announcements occur",
+"role": "claim",
+"setting": "public buildings and homes; schools, libraries, courthouses, police stations, airports and train stations are named",
+"where": "Recommendations for Physical Buildings, PDF p. 32",
+"quote": "Implementation of digital communication that is exercised consistently across the board. Use of visual announcements whenever verbal announcements occur, including schools, libraries, courthouses, police stations, airports, train stations and other public buildings and residences.",
+"groups": [
+"DEAF (context): The report is on deaf and hard of hearing people, of whom this is said",
+"DEAFBLIND (context): The report's people include deafblind people (its key terms), of whom 11.4 % of those interviewed are"
+]
+},
+{
+"id": 5188,
+"ref": "REF-01214",
+"subject": "visual fire alarm",
+"definition": "Strobe/flashing light fire alarm for deaf/HoH users",
+"value": "Install visual fire alarms in all areas",
+"role": "claim",
+"setting": "public buildings and housing, by federal and provincial building codes",
+"where": "Recommendations for Physical Buildings, PDF p. 32",
+"quote": "Install visual fire alarms in all areas and harmonize all federal and provincial building codes to include visual alarms in public buildings and housing. This includes any room that a person could be alone in.",
+"groups": [
+"DEAF (context): The report is on deaf and hard of hearing people, of whom this is said",
+"DEAFBLIND (context): The report's people include deafblind people (its key terms), of whom 11.4 % of those interviewed are"
+]
+},
+{
+"id": 5189,
+"ref": "REF-01214",
+"subject": "visual fire alarm",
+"definition": "Strobe/flashing light fire alarm for deaf/HoH users",
+"value": "any room that a person could be alone in",
+"role": "claim",
+"setting": "public buildings and housing, by federal and provincial building codes",
+"where": "Recommendations for Physical Buildings, PDF p. 32",
+"quote": "Install visual fire alarms in all areas and harmonize all federal and provincial building codes to include visual alarms in public buildings and housing. This includes any room that a person could be alone in.",
+"groups": [
+"DEAF (context): The report is on deaf and hard of hearing people, of whom this is said",
+"DEAFBLIND (context): The report's people include deafblind people (its key terms), of whom 11.4 % of those interviewed are"
+]
+},
+{
+"id": 5190,
+"ref": "REF-01214",
+"subject": "two-senses principle",
+"definition": "Every item of information is given to at least two of hearing, sight and touch, so that a person without one of them still receives it.",
+"value": "Implementation of text messaging notifications in all public settings",
+"role": "claim",
+"setting": "public places where announcements or alerts are made by voice, emergencies or not",
+"where": "Recommendations for Communication Technologies, PDF p. 32",
+"quote": "Implementation of text messaging notifications in all public settings, including but not limited to, office buildings, medical centres, airports, judicial, police and educational settings where announcements and/or alerts are made over voice broadcast systems. This would include both emergent and non-emergent messaging.",
+"groups": [
+"DEAF (context): The report is on deaf and hard of hearing people, of whom this is said",
+"DEAFBLIND (context): The report's people include deafblind people (its key terms), of whom 11.4 % of those interviewed are"
+]
+},
+{
+"id": 5191,
+"ref": "REF-01214",
+"subject": "accessibility audit",
+"definition": "A structured on-site assessment of a building or facility against an accessibility checklist or standard.",
+"value": "Involve Deaf individuals in accessibility assessments and emergency planning",
+"role": "claim",
+"setting": "audits of accessibility and plans for emergencies",
+"where": "Recommendations for Emergency Services, PDF p. 33",
+"quote": "Involve Deaf individuals in accessibility assessments and emergency planning to ensure the plans consider the needs of Deaf people.",
+"groups": [
+"DEAF (named_in_text): Deaf individuals"
+]
+}
+]

@@ -1,0 +1,230 @@
+{
+ "rows": [
+  {
+   "id": 5291,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the limit that follows at once (PDF p. 39-40): where an extensive area of the road is raised, the blister surface is not to run along its full length but only at the main crossing points.",
+     "correct": "road raised to the level of the footway to slow traffic; the layout is that of a controlled or an uncontrolled crossing, as the case may be; where a long stretch is raised, only at the main crossing points and not along its full length"
+    }
+   ]
+  },
+  {
+   "id": 5292,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception in 1.5.4 (PDF p. 12-13), a section headed for all tactile paving surfaces: in conservation areas or near a listed building the tactile surface may be in a colour in keeping with the surrounding material, so the contrast asked for here need not hold. The section speaks of 'the tactile surface' and does not name this one.",
+     "correct": "corduroy surface; some relaxation may be accepted in conservation areas and near listed buildings, after talks with local groups of vision impaired people, never to red"
+    }
+   ]
+  },
+  {
+   "id": 5293,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception in 1.5.4 (PDF p. 12-13), a section headed for all tactile paving surfaces: in conservation areas or near a listed building the tactile surface may be in a colour in keeping with the surrounding material, so the contrast asked for here need not hold. The section speaks of 'the tactile surface' and does not name this one.",
+     "correct": "lozenge surface at the edge of on-street tram and light rail platforms; some relaxation may be accepted in conservation areas and near listed buildings, after talks with local groups of vision impaired people, never to red"
+    }
+   ]
+  },
+  {
+   "id": 5294,
+   "ok": true
+  },
+  {
+   "id": 5295,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception in 1.5.4 (PDF p. 12-13), a section headed for all tactile paving surfaces: in conservation areas or near a listed building the tactile surface may be in a colour in keeping with the surrounding material, so the contrast asked for here need not hold. The section speaks of 'the tactile surface' and does not name this one.",
+     "correct": "bars at a path divided between walking and cycling; some relaxation may be accepted in conservation areas and near listed buildings, after talks with local groups of vision impaired people, never to red"
+    }
+   ]
+  },
+  {
+   "id": 5296,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception in 1.5.4 (PDF p. 12-13), a section headed for all tactile paving surfaces: in conservation areas or near a listed building the tactile surface may be in a colour in keeping with the surrounding material, so the contrast asked for here need not hold. The section speaks of 'the tactile surface' and does not name this one.",
+     "correct": "warning surface at the edge of off-street railway, underground and tram platforms; some relaxation may be accepted in conservation areas and near listed buildings, after talks with local groups of vision impaired people, never to red"
+    }
+   ]
+  },
+  {
+   "id": 5297,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception in the next sentence: where it cannot be avoided, shared use may be appropriate if well designed and implemented and where pedestrian numbers are very low.",
+     "correct": "paths shared by people on foot and cyclists; where it cannot be avoided, shared use may be right if well designed and where very few people walk"
+    }
+   ]
+  },
+  {
+   "id": 5298,
+   "ok": true
+  },
+  {
+   "id": 5299,
+   "ok": true
+  },
+  {
+   "id": 5300,
+   "ok": true
+  },
+  {
+   "id": 5301,
+   "ok": true
+  },
+  {
+   "id": 5302,
+   "ok": true
+  },
+  {
+   "id": 5303,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source says 'wherever possible', and gives what to do where it is not possible; the setting and the value state the duty without condition.",
+     "correct": "guidance path surface; wherever possible, and where not, the surface is laid into the cover"
+    }
+   ]
+  },
+  {
+   "id": 5304,
+   "ok": true
+  },
+  {
+   "id": 5305,
+   "ok": true
+  },
+  {
+   "id": 5306,
+   "ok": true
+  },
+  {
+   "id": 5307,
+   "ok": true
+  },
+  {
+   "id": 5308,
+   "ok": true
+  },
+  {
+   "id": 5309,
+   "ok": true
+  },
+  {
+   "id": 5310,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'the sentence runs on from the page before' is untrue: the sentence begins 'Hazards should be' on PDF p. 10 itself; only the sentence before it runs on from p. 9.",
+     "correct": "footway around the place where tactile paving is laid"
+    },
+    {
+     "field": "quote",
+     "problem": "Starts in the middle of the sentence and drops the words that make it a duty.",
+     "correct": "Hazards should be removed by, for example, the repair of uneven pavements and platforms and the removal or repositioning of obstacles, such as inappropriately sited street furniture."
+    }
+   ]
+  },
+  {
+   "id": 5311,
+   "ok": true
+  },
+  {
+   "id": 5312,
+   "ok": true
+  },
+  {
+   "id": 5313,
+   "ok": true
+  },
+  {
+   "id": 5314,
+   "ok": true
+  },
+  {
+   "id": 5315,
+   "ok": true
+  },
+  {
+   "id": 5316,
+   "ok": true
+  },
+  {
+   "id": 5317,
+   "ok": true
+  },
+  {
+   "id": 5318,
+   "ok": true
+  },
+  {
+   "id": 5319,
+   "ok": true
+  },
+  {
+   "id": 5320,
+   "ok": true
+  },
+  {
+   "id": 5321,
+   "ok": true
+  },
+  {
+   "id": 5322,
+   "ok": true
+  },
+  {
+   "id": 5323,
+   "ok": true
+  },
+  {
+   "id": 5324,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The sentence is on the number of entrances and exits as a means against noise and socio-sensory barriers. 'main entrance' means that the entrance most people use is the one a disabled person can use, which the sentence does not speak of.",
+     "correct": "several entrances and exits, to lower noise and crowding (no subject seen in the terms table holds this)"
+    },
+    {
+     "field": "setting",
+     "problem": "'in general' claims more than the source: the sentence rests on reference 26, a review of design for autistic people, and stands in the paragraph on sound.",
+     "correct": "buildings, for less noise; from a review of design for autistic people, not tested here"
+    }
+   ]
+  },
+  {
+   "id": 5325,
+   "ok": true
+  },
+  {
+   "id": 5326,
+   "ok": true
+  },
+  {
+   "id": 5327,
+   "ok": true
+  },
+  {
+   "id": 5328,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

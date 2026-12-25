@@ -2871,23 +2871,30 @@ try:
            "than ALL, and is above 0 (the stored carried links)",
            m28 and int(m28.group(1)) == want28 and want28 > 0, f"line {q27!r} want {want28}")
 
+    def scope_only_figure():
+        """(extraction_id, claim_text) of a code figure whose one live link is the carried scope marker. Research has since
+        judged every such figure in the canonical rows, so the case is made here, on the copy, and not looked for."""
+        fig, text = q("SELECT x.extraction_id, x.claim_text FROM source_value_extractions x JOIN evidence_sources e ON "
+                      "e.ref_id = x.ref_id JOIN v_live_lens_links k ON k.extraction_id = x.extraction_id WHERE e.tier >= ? "
+                      "AND TRIM(COALESCE(x.claim_text,'')) <> '' AND x.claim_text NOT LIKE 'TASK-FIXTURE%' AND "
+                      "x.extraction_id NOT IN (SELECT extraction_id FROM extraction_lens_links WHERE retirement_reason = "
+                      "'fixture') ORDER BY x.extraction_id DESC LIMIT 1", dbcore.REGULATORY_FROM_TIER)[0]
+        w("UPDATE extraction_lens_links SET retired_at='2026-01-01', retired_by_session=?, retirement_reason='fixture' "
+          "WHERE extraction_id=? AND retired_at IS NULL", S, fig)
+        w("INSERT INTO extraction_lens_links (extraction_id, identity_code, basis, created_at, created_by_session, "
+          "updated_at, updated_by_session) VALUES (?, ?, 'carried', '2026-01-01', ?, '2026-01-01', ?)",
+          fig, dbcore.SCOPE_MARKER_IDENTITY, S, S)
+        return fig, text
+
     # ── T126, second repair ──────────────────────────────────────────────────────────────────────────────────────────
     # T126-29: the scope marker is no group to the writer either: adding an ICF code the maps reach to a stored code figure
     # whose only live link is a carried ALL warns (the critic's walk; the figure is derived by query), and so does
     # adding ALL to T126-27's ICF-only figure.
-    probe29 = q("SELECT x.extraction_id, x.claim_text FROM source_value_extractions x JOIN evidence_sources e ON e.ref_id = "
-                "x.ref_id JOIN v_live_lens_links k ON k.extraction_id = x.extraction_id WHERE e.tier >= ? AND "
-                "TRIM(COALESCE(x.claim_text,'')) <> '' GROUP BY x.extraction_id HAVING COUNT(*) = 1 AND "
-                "MAX(k.identity_code) = ? AND MAX(k.basis) = 'carried' ORDER BY x.extraction_id LIMIT 1",
-                dbcore.REGULATORY_FROM_TIER, dbcore.SCOPE_MARKER_IDENTITY)
-    if probe29:
-        fig29, ct29 = probe29[0]
-        word29 = max(re.findall(r"[^\W\d_]+", ct29), key=len)
-        r29 = run_cli("add-lens-link", "--extraction-id", str(fig29), "--icf", clear126, "--basis", "context",
-                      "--basis-text", word29, "--basis-reason", T126_REASON, "--session", S)
-        ok29, d29 = (r29.returncode == 0 and "WARNING: maps propose" in r29.stderr), out_of(r29)[-250:]
-    else:
-        ok29, d29 = False, "no stored code figure whose only live link is a carried scope marker"
+    fig29, ct29 = scope_only_figure()
+    word29 = max(re.findall(r"[^\W\d_]+", ct29), key=len)
+    r29 = run_cli("add-lens-link", "--extraction-id", str(fig29), "--icf", clear126, "--basis", "context",
+                  "--basis-text", word29, "--basis-reason", T126_REASON, "--session", S)
+    ok29, d29 = (r29.returncode == 0 and "WARNING: maps propose" in r29.stderr), out_of(r29)[-250:]
     record("T126-29", "a code figure carrying only the scope marker, given an ICF code the maps reach, is warned (the scope "
            "marker is no group), as is adding the marker to an ICF-only figure",
            ok29 and "WARNING: maps propose" in r27b.stderr, f"{d29!r} | {r27b.stderr[-200:]!r}")
@@ -2966,6 +2973,7 @@ try:
 
     # T126-34: list (iv) names, by their own query, the figures with no ICF or need link that carry no identity but the
     # scope marker (they reach no group cell) and those reached only through carried identity links.
+    scope_only_figure()                                     # T126-29 judged its own figure, so list (iv) needs one
     rows34 = q("SELECT k.extraction_id, SUM(k.icf_code IS NOT NULL OR k.needs_code IS NOT NULL), "
                "SUM(COALESCE(k.identity_code <> ?, 0)), SUM(k.basis <> 'carried') FROM v_live_lens_links k JOIN "
                "source_value_extractions x ON x.extraction_id = k.extraction_id JOIN evidence_sources e ON e.ref_id = "

@@ -1,0 +1,92 @@
+{
+ "rows": [
+  {
+   "id": 5158,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'never to red (section 1.5.4)' says more than the source. Section 1.5.4 (PDF p. 13) says: 'This relaxation does not extend to the use of red at uncontrolled crossing points.' It does not say this of the surface of this row. The relaxation itself is rightly named.",
+     "correct": "guidance path surface; some relaxation may be accepted in conservation areas and near listed buildings, after talks with local groups of vision impaired people (section 1.5.4, which bars red from this relaxation by name only at uncontrolled crossings)"
+    }
+   ]
+  },
+  {
+   "id": 5169,
+   "ok": true
+  },
+  {
+   "id": 5265,
+   "ok": true
+  },
+  {
+   "id": 5266,
+   "ok": true
+  },
+  {
+   "id": 5291,
+   "ok": true
+  },
+  {
+   "id": 5292,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'never to red (section 1.5.4)' says more than the source. Section 1.5.4 (PDF p. 13) says: 'This relaxation does not extend to the use of red at uncontrolled crossing points.' It does not say this of the surface of this row. The relaxation itself is rightly named.",
+     "correct": "corduroy surface; some relaxation may be accepted in conservation areas and near listed buildings, after talks with local groups of vision impaired people (section 1.5.4, which bars red from this relaxation by name only at uncontrolled crossings)"
+    }
+   ]
+  },
+  {
+   "id": 5293,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'never to red (section 1.5.4)' says more than the source. Section 1.5.4 (PDF p. 13) says: 'This relaxation does not extend to the use of red at uncontrolled crossing points.' It does not say this of the surface of this row. The relaxation itself is rightly named.",
+     "correct": "lozenge surface at the edge of on-street tram and light rail platforms; some relaxation may be accepted in conservation areas and near listed buildings, after talks with local groups of vision impaired people (section 1.5.4, which bars red from this relaxation by name only at uncontrolled crossings)"
+    }
+   ]
+  },
+  {
+   "id": 5295,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'never to red (section 1.5.4)' says more than the source. Section 1.5.4 (PDF p. 13) says: 'This relaxation does not extend to the use of red at uncontrolled crossing points.' It does not say this of the surface of this row. The relaxation itself is rightly named.",
+     "correct": "bars at a path divided between walking and cycling; some relaxation may be accepted in conservation areas and near listed buildings, after talks with local groups of vision impaired people (section 1.5.4, which bars red from this relaxation by name only at uncontrolled crossings)"
+    }
+   ]
+  },
+  {
+   "id": 5296,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'never to red (section 1.5.4)' says more than the source. Section 1.5.4 (PDF p. 13) says: 'This relaxation does not extend to the use of red at uncontrolled crossing points.' It does not say this of the surface of this row. The relaxation itself is rightly named.",
+     "correct": "warning surface at the edge of off-street railway, underground and tram platforms; some relaxation may be accepted in conservation areas and near listed buildings, after talks with local groups of vision impaired people (section 1.5.4, which bars red from this relaxation by name only at uncontrolled crossings)"
+    }
+   ]
+  },
+  {
+   "id": 5297,
+   "ok": true
+  },
+  {
+   "id": 5303,
+   "ok": true
+  },
+  {
+   "id": 5310,
+   "ok": true
+  },
+  {
+   "id": 5324,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

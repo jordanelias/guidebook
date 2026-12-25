@@ -1,0 +1,261 @@
+{
+ "rows": [
+  {
+   "id": 5058,
+   "ok": true
+  },
+  {
+   "id": 5059,
+   "ok": true
+  },
+  {
+   "id": 5060,
+   "ok": true
+  },
+  {
+   "id": 5061,
+   "ok": true
+  },
+  {
+   "id": 5062,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The row holds no width. Its words ask that the crossing point on the far side be upgraded together with the near one; 'dropped kerb width' is defined as the width of the lowered part of the kerb.",
+     "correct": "crossing points on both sides of a street upgraded together (a new name: none of the names held in the terms table fits)"
+    }
+   ]
+  },
+  {
+   "id": 5063,
+   "ok": true
+  },
+  {
+   "id": 5064,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The reason given for the group ID ('The study is on people with intellectual or developmental disabilities') is false of this source, which is guidance on tactile paving. The next sentence of 1.5.2 names the groups: 'This is especially important for vision impaired people and also helps people with other mobility impairments, and non-visible impairments.' MOB is left out.",
+     "correct": "BLIND (named_in_text): vision impaired people; MOB (named_in_text): people with other mobility impairments; ID (context): inferred from 'non-visible impairments' and from being able to 'predict and interpret environments'"
+    }
+   ]
+  },
+  {
+   "id": 5065,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception that follows in 1.5.4 (PDF p. 12-13): some relaxation of the colour requirements may be acceptable in conservation areas or near a listed building, in a colour in keeping with the surrounding material. Only red at uncontrolled crossings is kept out of that relaxation, so it reaches the red of controlled crossings too.",
+     "correct": "blister surface at controlled crossings: those where vehicles must stop at a red light or give way; some relaxation may be accepted in conservation areas and near listed buildings, after talks with local groups of vision impaired people; red is for no other use"
+    }
+   ]
+  },
+  {
+   "id": 5066,
+   "ok": true
+  },
+  {
+   "id": 5067,
+   "ok": true
+  },
+  {
+   "id": 5068,
+   "ok": true
+  },
+  {
+   "id": 5069,
+   "ok": true
+  },
+  {
+   "id": 5070,
+   "ok": true
+  },
+  {
+   "id": 5071,
+   "ok": true
+  },
+  {
+   "id": 5072,
+   "ok": true
+  },
+  {
+   "id": 5073,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'in England' is not in the source. It says only 'statutory guidance published under Section 71 of the New Roads and Street Works Act 1991'.",
+     "correct": "after works in the street; statutory guidance under Section 71 of the New Roads and Street Works Act 1991, which this guidance reports"
+    }
+   ]
+  },
+  {
+   "id": 5074,
+   "ok": true
+  },
+  {
+   "id": 5075,
+   "ok": true
+  },
+  {
+   "id": 5076,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The value drops its grammatical subject, 'the absence of a kerb upstand'. Under the subject 'kerb or raised edge height' it reads as if a kerb were essential for wheelchair users and hazardous for vision impaired people: the reverse of the source. The setting does not mend it.",
+     "correct": "the absence of a kerb upstand at crossings is essential for wheelchair users, some users of walking aids (e.g. rollators), and some people with buggies or trolleys, it is potentially hazardous for vision impaired people"
+    }
+   ]
+  },
+  {
+   "id": 5077,
+   "ok": true
+  },
+  {
+   "id": 5078,
+   "ok": true
+  },
+  {
+   "id": 5079,
+   "ok": true
+  },
+  {
+   "id": 5080,
+   "ok": true
+  },
+  {
+   "id": 5081,
+   "ok": true
+  },
+  {
+   "id": 5082,
+   "ok": true
+  },
+  {
+   "id": 5083,
+   "ok": true
+  },
+  {
+   "id": 5084,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'the guidance says the same of its other surfaces' is not so for all: the warning surface of off-street platforms is to have slip resistance 'appropriate for its location' (section 7.2, PDF p. 76), not 'for footway use'.",
+     "correct": "blister surface; the guidance says the same of its other surfaces, save that of off-street platforms, where it is to be appropriate for its location; no value of slip resistance is given"
+    }
+   ]
+  },
+  {
+   "id": 5085,
+   "ok": true
+  },
+  {
+   "id": 5086,
+   "ok": true
+  },
+  {
+   "id": 5087,
+   "ok": true
+  },
+  {
+   "id": 5088,
+   "ok": true
+  },
+  {
+   "id": 5089,
+   "ok": true
+  },
+  {
+   "id": 5090,
+   "ok": true
+  },
+  {
+   "id": 5091,
+   "ok": true
+  },
+  {
+   "id": 5092,
+   "ok": true
+  },
+  {
+   "id": 5093,
+   "ok": true
+  },
+  {
+   "id": 5094,
+   "ok": true
+  },
+  {
+   "id": 5095,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The limit 'In most cases' is left out of the value and of the setting.",
+     "correct": "In most cases a 5 metre long stem should be sufficient"
+    }
+   ]
+  },
+  {
+   "id": 5096,
+   "ok": true
+  },
+  {
+   "id": 5097,
+   "ok": true
+  },
+  {
+   "id": 5098,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "2.4.1",
+   "page": 23,
+   "quote": "In one-way streets, and on staggered crossings, where the traffic is approaching from the left, the stem should lead to a push button on the right hand side. A second push button should also be provided on the left hand side.",
+   "what": "Second push button on the left at one-way streets and staggered crossings."
+  },
+  {
+   "clause": "2.4.1",
+   "page": 23,
+   "quote": "the stem should be installed so that it is in line with the direction of travel across the road",
+   "what": "The stem's direction, by which some vision impaired people line themselves up; row 5093 holds only the back edge."
+  },
+  {
+   "clause": "2.4.2",
+   "page": 27,
+   "quote": "At uncontrolled crossings the blister surface should be installed across the full width of the flush dropped kerb",
+   "what": "How wide the blister surface is laid at an uncontrolled crossing; the rows hold its depth only."
+  },
+  {
+   "clause": "2.3.1",
+   "page": 20,
+   "quote": "The blister surface should be installed at designated controlled and uncontrolled crossing points: • where the footway has been dropped flush with the carriageway • where the carriageway has been raised to the level of the footway",
+   "what": "The duty to lay the blister surface; row 5074 holds only where it may not be used."
+  },
+  {
+   "clause": "1.7.2",
+   "page": 15,
+   "quote": "all tactile paving removed during the course of works should be replaced immediately following the completion of works (NG11.2)",
+   "what": "Second rule of the same statutory guidance; row 5073 holds the first only."
+  },
+  {
+   "clause": "1.5.4",
+   "page": 12,
+   "quote": "Visual contrasts should therefore be used to accentuate the presence of certain key features including the presence of tactile paving.",
+   "what": "The general duty of visual contrast, for people with residual vision."
+  },
+  {
+   "clause": "1.5.1",
+   "page": 10,
+   "quote": "Hazards should be removed by, for example, the repair of uneven pavements and platforms and the removal or repositioning of obstacles, such as inappropriately sited street furniture.",
+   "what": "Duty to put right the footway around tactile paving when it is laid."
+  }
+ ]
+}
