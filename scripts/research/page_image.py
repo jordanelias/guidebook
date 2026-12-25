@@ -105,8 +105,7 @@ def main():
     except ImportError:
         print("pymupdf is not installed. It is declared in "
               "governance/check-registry.yaml's `batteries:` and installed by "
-              ".claude/hooks/ensure-deps.sh — run that first. Never "
-              "`pip install -r requirements.txt` (CLAUDE.md §1).", file=sys.stderr)
+              ".claude/hooks/ensure-deps.sh — run that first.", file=sys.stderr)
         return 2
 
     # _session_stem, because `--session foo.md` would otherwise put the image in

@@ -124,8 +124,14 @@ def page(query, session=S):
 def term(word, jur="FRA"):
     """A fresh term with one attested FR form `word` (base route); returns (term_id, form_id)."""
     _n[0] += 1
-    out = db.insert_term(None, "saturation fixture concept " + "".join(chr(97 + int(d)) for d in str(_n[0])) + "q",
-                         "fixture", S,
+    label = "saturation fixture concept " + "".join(chr(97 + int(d)) for d in str(_n[0])) + "q"
+    # The copy holds the live vocabulary, which may name something near this form; the fixture means a concept of its
+    # own, so it says so, as an operator would.
+    con = raw()
+    distinct = [t for t, _ in db._near_terms(con, word, "FR")] + [
+        c["term_id"] for c in db._name_holder(con, word, "FR")["clashes"] if c["kind"] == "form"]
+    con.close()
+    out = db.insert_term(None, label, "fixture", S, distinct_from=distinct,
                          first_form=word, form_language="FR", form_jurisdiction=jur, attestation="other_source",
                          source_url="https://example.org/fixture", source_page="1", judge=S)
     tid = out["term_id"] if isinstance(out, dict) else out

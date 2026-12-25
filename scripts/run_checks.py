@@ -54,8 +54,10 @@ enforced by scripts/audit/db_path_env_audit.py.
 import argparse
 import os
 import re
+import sqlite3
 import subprocess
 import sys
+import tempfile
 import time
 
 try:
@@ -184,13 +186,39 @@ def changed_paths(base):
     return [p for p in (result.stdout + untracked).splitlines() if p.strip()]
 
 
+def latest_writing_session(db=None):
+    """The session of the newest data migration the database records, or ''. Stands in for
+    scratchpad/CURRENT where that file does not exist: it is untracked, so CI never had it and
+    both checks that name it were skipped on every pull request.
+
+    DERIVED from the migration's id, `data_<timestamp>_<slug>` (owner, 2026-12-05: the session a
+    gate examines comes from the changeset's data migrations). Not from `applied_by_session`,
+    which is empty on most rows. The newest migration is a research pull request's own unless
+    main was merged into it afterwards; a pull request that writes none re-examines the last
+    session that did."""
+    db = db or os.environ.get("GUIDEBOOK_DB_PATH") or "data/guidebook.db"
+    try:
+        con = sqlite3.connect(f"file:{os.path.join(REPO_ROOT, db)}?mode=ro", uri=True)
+        try:
+            ids = con.execute("SELECT migration_id FROM data_migrations WHERE migration_id GLOB 'data_[0-9]*' "
+                              "ORDER BY migration_id DESC LIMIT 1").fetchone()
+        finally:
+            con.close()
+    except sqlite3.Error:
+        return ""
+    named = re.fullmatch(r"data_\d{14}_(.+)", ids[0]) if ids else None
+    return f"session_{named.group(1)}" if named else ""
+
+
 def read_pointer(name=DEFAULT_SESSION_POINTER):
-    """Session named by one of the pointers, or '' when it is absent."""
+    """Session named by one of the pointers, or '' when it is absent. CURRENT, absent, is derived."""
     try:
         with open(SESSION_POINTERS[name], encoding="utf-8") as fh:
             return fh.read().strip()
-    except (OSError, KeyError):
+    except KeyError:
         return ""
+    except OSError:
+        return latest_writing_session() if name == "CURRENT" else ""
 
 
 def select(reg, kinds, batteries=None, levels=None, run_all=False):
@@ -778,7 +806,7 @@ def selftest(reg):
         ("index.html", "render"),
         ("scripts/db.py", "tooling"),
         (".github/workflows/ci.yml", "tooling"),
-        ("requirements.txt", "tooling"),
+        (".claude/hooks/ensure-deps.sh", "tooling"),
     ]
     for path, expected in cases:
         kinds, _ = classify([path], reg)
@@ -1016,6 +1044,23 @@ def selftest(reg):
     check("C10 every session_pointer is a key of SESSION_POINTERS", not bad_pointer,
           str(bad_pointer))
 
+    # An untracked CURRENT is absent in CI. It must be derived from the database, or both
+    # checks that name it are skipped on every pull request with a green run.
+    with tempfile.TemporaryDirectory() as tmp:
+        db = os.path.join(tmp, "ledger.db")
+        con = sqlite3.connect(db)
+        con.execute("CREATE TABLE data_migrations (migration_id, applied_by_session)")
+        con.executemany("INSERT INTO data_migrations VALUES (?,?)",
+                        [("data_20260201000000_2026-02-01-b", None),       # newest, and no session recorded
+                         ("data_20260101000000_2026-01-01-a", "session_2026-01-01-a"),
+                         ("verified_backfill_2026-05-12", "session_2026-05-12-z")])
+        con.commit()
+        con.close()
+        got = latest_writing_session(db)
+    check("C10 an absent CURRENT is derived from the newest data migration",
+          got == "session_2026-02-01-b" and latest_writing_session("/nonexistent.db") == "",
+          repr(got))
+
     # --- C11: what a check compares, reported never failed -------------------
     # RC1 (DR-2026-09-26-recurring-defect-shapes-remediation.md section 2.2(g)). S01
     # (test_db_integrity) compared two typed pointers and stayed green while the true
@@ -1151,7 +1196,6 @@ def selftest(reg):
 
     # T075-04..08 drive the real command line over a throwaway registry: two checks, one printing
     # a count and one not, each echoing the base it was handed.
-    import tempfile
     import yaml as _y
     bat = next(iter(reg["batteries"]))
     with tempfile.TemporaryDirectory() as td:

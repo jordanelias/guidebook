@@ -14,6 +14,14 @@ cat scratchpad/CURRENT                     # the session running NOW
 python3 scripts/run_checks.py --list       # registry + quarantine
 ```
 
+Then list work that is stranded: commits on a branch that its merged pull request did not include.
+A pull request never shows them, and owner answers were lost that way. Report every line it prints; do
+not merge one without reading it against the later entries of the ledger, which may overrule it.
+
+```
+python3 scripts/stranded_branches.py
+```
+
 Then establish live state with `db-census` (Haiku — do not spend Opus on counts):
 
 - row counts per table, and which tables are EMPTY
