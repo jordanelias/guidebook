@@ -23,6 +23,13 @@
   {
     "started": "2026-12-25T04:00:30",
     "role": "other",
+    "bytes": 1070595,
+    "agent_id_prefix": "a28ab7ea",
+    "file": "2026-12-25T04-00-30_other_a28ab7ea.jsonl"
+  },
+  {
+    "started": "2026-12-25T04:00:30",
+    "role": "other",
     "bytes": 599170,
     "agent_id_prefix": "a401cea0",
     "file": "2026-12-25T04-00-30_other_a401cea0.jsonl"
