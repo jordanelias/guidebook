@@ -10740,3 +10740,28 @@ CONDITION: a stop hook asking for a commit when only transcripts or command logs
 ACTION: Do not commit for it; do not patch the harness hook.
 DATE: 2026-12-25 — delegated decision, recorded on contact.
 
+## Owner request 2026-12-25 — a research coverage dashboard, as an artifact kept current with the repository
+
+Said in one session, the last two quotations while the work was under way:
+
+> "Have Opus design a research coverage dashboard that will allow me to see at a glance what research has been performed with slugs/topics/searches referenced against jurisdictions and languages."
+
+> "I want to be able to see a comprehensive table/matrix where I can see research coverage at a glance. Please ensure that you distinguish between a search that has yet to be performed from a search that yielded no results. Please include counts of sources retrieved in each cell as appropriate."
+
+> "I also want there to be a sortable dashboard that collates tables belonging to evidence logging, judgment, syntheses, and specification phases such that I can review the extent of content/work performed by pipeline andstage"
+
+> "This may work as an artifact, and we need to ensure that it is automatically updated as things changed and that it retrieves data current to repository"
+
+> "We also need to be able to have high level overviews in addition to complements, and we need to ensure that we don't just publish all the tables but that we understand the intent of each pipeline stage and build an apparatus that allows us to clearly evaluate the state of each pipeline stage as a whole"
+
+**What this does.** It asks for a dashboard for the owner's own reading: a matrix of research coverage and sortable views of each stage's tables. It is not a book surface (`render`, owner 2026-08-27), and no generated file is committed.
+
+**Readings, each the recorder's and unratified.** (1) "sources retrieved" in a cell is the number of distinct sources admitted through the searches of that cell; results found and screened are shown when the cell is opened. (2) "automatically updated" cannot be met by the artifact alone: its page may not fetch from GitHub. It is met as far as it can be by sessions that rebuild the data from `main` and republish it (`/refresh-dashboard`: a line in `CLAUDE.md` section 1 has any session run it once its change is on `main`, and `/research-run` has a step for it), so the page can be behind `main` until such a session, and it shows the commit its data is from. (3) "complements" is read as the detailed matrix and tables that accompany the overviews. (4) A stage is evaluated by measures of what it received, did, still owes, holds in doubt and passes on, each counted out of a stated whole, with no scores; what no column records is listed as unmeasurable rather than estimated.
+
+DATE: 2026-12-25 — owner request, relayed in session and recorded on contact per CLAUDE.md rule 0.
+
+## Registration 2026-12-25 — OD-184: how should the coverage dashboard be kept current?
+
+- **OD-184: is a dashboard that sessions refresh enough, or should it update without them?** You asked that it be "automatically updated as things changed". The artifact's page cannot read GitHub, so it changes only when a session rebuilds it from `main`. No research runs are scheduled (Owner instruction 2026-12-25, second), so any session that gets a change into `main` is now told to rebuild it; a change you merge yourself on GitHub does not reach it until a session does. Options: (a) keep that: private, and behind `main` until the next such session; (b) GitHub rebuilds it on every change to `main` and serves it with GitHub Pages: always current, but a public web page (the repository is already public), and you would turn Pages on in the repository's settings; (c) a daily scheduled Claude task, made by you in the app, that runs `/refresh-dashboard`: private, at most about a day behind, and it spends usage each day. Recorder's recommendation: (a) until you find it lagging: it adds no machinery, and with no research runs the record changes only through a session.
+
+OD-184 STATUS: REFERRED BACK TO THE OWNER

@@ -26,6 +26,8 @@ hours is taken for abandoned. Read `db.py issues --open --match <verb>` for the 
 `add-alias`, `add-candidate`, `log-search`, `relate-extraction`, `record-translation`), not the whole list. Look a table's columns up before
 the first SELECT on it:
 `python3 -c "import sqlite3,sys;print([r[1] for r in sqlite3.connect('file:data/guidebook.db?mode=ro',uri=True).execute('select * from pragma_table_info(?)',(sys.argv[1],))])" <table>`.
+Then run
+`/refresh-dashboard`, so that the owner's page shows everything merged before this run.
 
 **2. Take the work.** `python3 scripts/db.py next-run`. It is derived from the search log; nobody keeps a list. In this order:
 
@@ -160,7 +162,7 @@ handle all merging"). Titled `research run: <item>`, ready for review, opened la
 (unsubscribe_pr_activity) and schedule no check-in. It holds rows and records only. **Do not merge it.** In its text give
 what was admitted, the coverage reads `/batch-done` prints, the adjudication's outcome, open questions by OD-n, and what
 `next-run` names next. Then send a message (send_message) to the session your brief names with the pull request number and those points,
-and end. That session checks the tests and merges.
+and end. That session checks the tests, merges, and then runs `/refresh-dashboard`.
 
 **The repository is public.** Everything committed can be read by anyone, transcripts and command logs included.
 Do not commit a large PDF or page: the retrieval log says where it came from.

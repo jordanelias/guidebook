@@ -71,6 +71,9 @@ untouched `main`.** `ensure-deps.sh` exits 0 on failure by design, so check befo
 red result. `governance/check-registry.yaml`'s `batteries:` is the one home of the dependency
 list; `ensure-deps.sh` installs it, here and in CI. PyYAML is already in the container.
 
+**Once your change is on `main`, run `/refresh-dashboard`** (owner, 2026-12-25: the dashboard is to be
+"automatically updated as things changed"). Nothing else updates it.
+
 **A bare `run_checks.py --changed-from` does not run `--selftest`, and the selftest is where a rename
 fails.** The registry encodes stage-qualified `basis: <stage>/<criterion>` refs; CI and
 `scripts/preflight.sh` run the selftest first.
