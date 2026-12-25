@@ -10668,7 +10668,7 @@ DATE: 2026-12-06 — owner answers, relayed in session and recorded on contact p
 
 ## Restored 2026-12-25 — the owner statement of 2026-12-14 that never reached main
 
-The entry below is copied word for word from branch `claude/awesome-maxwell-5fgbe2` (tip `6e1c458a`), where it was recorded after PR #263 had merged. The five quoted items match the owner's own turn of 2026-12-14 03:12 UTC in `transcripts/harness_73f85d33/main.jsonl` on that branch. Nothing its ACTION lists has been carried out by this entry. It is later than the restored answers of 2026-12-06 and was given without sight of them, so where the two differ about a skill, read OD-183. The delegated resolutions that branch numbers OD-136 to OD-139 are not restored: main uses those numbers for other questions.
+The entry below is copied word for word from branch `claude/awesome-maxwell-5fgbe2` (tip `6e1c458a`), where it was recorded in a commit that PR #263 did not include. The five quoted items match the owner's own turn of 2026-12-14 03:12 UTC in `transcripts/harness_73f85d33/main.jsonl` on that branch. Nothing its ACTION lists has been carried out by this entry. It is later than the restored answers of 2026-12-06 and was given without sight of them, so where the two differ about a skill, read OD-183. The delegated resolutions that branch numbers OD-136 to OD-139 are not restored: main uses those numbers for other questions.
 
 ## Owner statement 2026-12-14 — the scratchpad is exempt from retired_vocabulary; the six prior-workflow skills are adjudicated; the glossary is distilled
 
@@ -10691,13 +10691,13 @@ DATE: 2026-12-14 — owner statement, in session.
 
 ## Registration 2026-12-25 — OD-183: do the two research skills stay or go?
 
-- **OD-183: which statement governs `multilingual-research` and `functional-deficit-researcher`?** On 2026-12-06 you answered "Retire both". On 2026-12-14, of six skills that included these two: "Adjudicate whether these have been superseded. If no, then rewrite or fold into a more relevant skill." Neither session could see the other's record. The session of the 14th rewrote `multilingual-research` as the research stage's search method and folded `functional-deficit-researcher`'s method into it; that work never reached main, and research runs are still told to use the unrewritten skill. Options: (a) retire both, as on the 6th; (b) keep one rewritten `multilingual-research`, as the session of the 14th concluded. Recorder's recommendation: (b), because it is your later statement and research runs name that skill.
+- **OD-183: does `multilingual-research` stay or go?** It is the skill research runs are told to search with. On 2026-12-06, asked about it and `functional-deficit-researcher`, you answered "Retire both", callers to be pointed at `run-pipeline` and the `db.py` commands. On 2026-12-14 you were asked "Rewrite or retire them?" about six skills, these two among them, and answered: "Adjudicate whether these have been superseded. If no, then rewrite or fold into a more relevant skill." That question did not mention your answer of the 6th, which had not reached main. The session of the 14th judged `multilingual-research` not superseded and rewrote it, folded the other's method into it, and retired `session-consolidator`; so only `multilingual-research` now differs between your two answers. None of that work, and none of the 6th's, is on main. Options: (a) retire it, as on the 6th, moving what research runs need into `run-pipeline`; (b) keep the rewritten one, as the session of the 14th concluded. Recorder's recommendation: (b), because it is your later instruction and it asked for the judgment to be made.
 
 OD-183 STATUS: REFERRED BACK TO THE OWNER
 
 ## Status 2026-12-25 — OD-92, OD-99, OD-100 and OD-107 were answered on 2026-12-06
 
-The owner's words are in the restored entry "Owner answers 2026-12-06 (second set)", items 1, 2, 3 and 7. These lines record the status; none of the four answers is built yet.
+The owner's words are in the restored entry "Owner answers 2026-12-06 (second set)", items 1, 2, 3 and 7. These lines record the status; none of the four answers is built yet. OD-107 was registered as whether to restore one of the recheck's triggers; the question the owner answered named OD-107 and asked whether to delete the whole recheck (`workplan/2026-12-06-fable-audit.md` on `claude/awesome-carson-357pna`), which leaves no trigger to restore.
 
 OD-92 STATUS: ANSWERED BY THE OWNER
 OD-99 STATUS: ANSWERED BY THE OWNER

@@ -553,7 +553,7 @@ def run_checks(db_path):
     # resting on a source whose standing is contested is exactly the case worth
     # surfacing. (The old note here counted 2 DISPUTED among 59; D-0157
     # retired that status and no governing ref has ever been one.)
-    # OD-99 MEANWHILE (referred to the owner 2026-11-27; its last bullet is this check's text): a
+    # OD-99 MEANWHILE (put to the owner 2026-11-27, answered 2026-12-06 and not yet built; its last bullet is this check's text): a
     # published cell fails when (i) a governing source fails the interim test for "could not be
     # retrieved" (OD-99 Question 2 (b): not VERIFIED, and no logged retrieval of it or a
     # verification_method saying it was not retrieved) and has no route shown, or (ii) every

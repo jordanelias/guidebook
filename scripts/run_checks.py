@@ -189,23 +189,25 @@ def changed_paths(base):
 def latest_writing_session(db=None):
     """The session of the newest data migration the database records, or ''. Stands in for
     scratchpad/CURRENT where that file does not exist: it is untracked, so CI never had it and
-    both checks that name it were skipped on every pull request. DERIVED, not typed (owner,
-    2026-12-05: the session a gate examines comes from the changeset's data migrations). In a
-    pull request that writes rows the newest migration is its own; one that writes none
-    re-examines the last session that did."""
+    both checks that name it were skipped on every pull request.
+
+    DERIVED from the migration's id, `data_<timestamp>_<slug>` (owner, 2026-12-05: the session a
+    gate examines comes from the changeset's data migrations). Not from `applied_by_session`,
+    which is empty on most rows. The newest migration is a research pull request's own unless
+    main was merged into it afterwards; a pull request that writes none re-examines the last
+    session that did."""
     db = db or os.environ.get("GUIDEBOOK_DB_PATH") or "data/guidebook.db"
     try:
         con = sqlite3.connect(f"file:{os.path.join(REPO_ROOT, db)}?mode=ro", uri=True)
         try:
-            row = con.execute(
-                "SELECT applied_by_session FROM data_migrations WHERE migration_id LIKE 'data%' "
-                "AND applied_by_session LIKE 'session%' ORDER BY applied_at DESC, rowid DESC LIMIT 1"
-            ).fetchone()
+            ids = con.execute("SELECT migration_id FROM data_migrations WHERE migration_id GLOB 'data_[0-9]*' "
+                              "ORDER BY migration_id DESC LIMIT 1").fetchone()
         finally:
             con.close()
     except sqlite3.Error:
         return ""
-    return row[0].removesuffix(".md") if row else ""
+    named = re.fullmatch(r"data_\d{14}_(.+)", ids[0]) if ids else None
+    return f"session_{named.group(1)}" if named else ""
 
 
 def read_pointer(name=DEFAULT_SESSION_POINTER):
@@ -1047,10 +1049,11 @@ def selftest(reg):
     with tempfile.TemporaryDirectory() as tmp:
         db = os.path.join(tmp, "ledger.db")
         con = sqlite3.connect(db)
-        con.execute("CREATE TABLE data_migrations (migration_id, applied_at, applied_by_session)")
-        con.executemany("INSERT INTO data_migrations VALUES (?,?,?)",
-                        [("data_2_b", "2026-02-01", "session_2026-02-01-b"),
-                         ("data_1_a", "2026-01-01", "session_2026-01-01-a")])
+        con.execute("CREATE TABLE data_migrations (migration_id, applied_by_session)")
+        con.executemany("INSERT INTO data_migrations VALUES (?,?)",
+                        [("data_20260201000000_2026-02-01-b", None),       # newest, and no session recorded
+                         ("data_20260101000000_2026-01-01-a", "session_2026-01-01-a"),
+                         ("verified_backfill_2026-05-12", "session_2026-05-12-z")])
         con.commit()
         con.close()
         got = latest_writing_session(db)

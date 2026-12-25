@@ -1310,7 +1310,7 @@ def own(rec, confirmed_band=None):
     """One source's mark under the tier-system section 5 table, for a source that states the shown
     value (OD-59, "its own"): the warning marker for a grey basis, whatever the tier (OD-64, "triangle
     for all"); None for a source that is not VERIFIED, because which mark its value carries is OD-99
-    Question 1 (and, if it could not be retrieved, OD-100), both the owner's, so the caller refuses;
+    Question 1 (and, if it could not be retrieved, OD-100), answered by the owner and not yet built, so the caller refuses;
     otherwise its band under confirmation by study (R39, `_confirmed_bands`) or its own circle."""
     if rec["evidence_type"] == EvidenceType.GREY.value:
         return EvidenceMarker.WARNING
