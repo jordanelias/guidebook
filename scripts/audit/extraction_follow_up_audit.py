@@ -27,11 +27,7 @@ listed, as db.py cell-status and the owner browser's queue do not list it; raise
     produce one, so this is the backstop for rows written by another route. K02 holds the
     same for a row re-marked skim after its determination was stamped.
 
-VACUOUS TODAY, AND SAYS SO. No live determination exists and no follow-up has been raised
-(both are counted below on every run), so it examines nothing until research raises the
-first follow-up or the engine writes the first live determination. Registered with a
-no_floor reason that asserts the subject is empty, so the run that finds a subject flags
-that reason as stale -- the registry's own signal to ratchet the floor to min_items: 1.
+Until a live determination exists, the second half examines nothing, and the run says so.
 
 Usage:
     python3 scripts/audit/extraction_follow_up_audit.py

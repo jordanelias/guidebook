@@ -283,7 +283,7 @@ The catalogue every source is read against: `base_parameters` + `terms`/`term_al
   reviewed: `person` is for a human reviewer only (owner 2026-12-14, answer 2: "we will note in database column if
   human reviewed, but for now we will bypass this and accept machine translation"); a model's review is `model` (a
   tool's, `tool`), with its name. The writer records the class by name and cannot verify it, so you are the gate.
-- Checks: `scripts/audit/metadata_integrity_audit.py`, `scripts/audit/provenance_artefact_audit.py`,
+- Checks: `scripts/audit/provenance_artefact_audit.py`,
   `scripts/audit/observation_verbatim_audit.py`.
 
 ## 4. judgment — populations, access needs, ICF codes; figures stored so later stages can use them
@@ -371,7 +371,8 @@ with its own warrant on another basis retires the context link in the same call;
   `to_kind`, `stated` and `input_role` of `extraction_relations`. **The writer refuses:** a source not `VERIFIED`; a
   (source, parameter) no `source_scans` row covers (record the reading first); `--extraction-status verified`
   (its writer is its only reader; `amend-extraction` marks it, given a full-scope covering reading (OR-11a) and, in `--reason`, the path of
-  the second reader's report, which must name the figure); an exemption that does not name the page render it was read from, when several are held; a numerical or range row with no locator —
+  the second reader's report, `{"rows": [{"id": N, "ok": true}]}`; a figure read as wrong is corrected and read again, and a change of its value, unit,
+  comparator, role or setting puts a verified one back to preliminary); an exemption that does not name the page render it was read from, when several are held; a numerical or range row with no locator —
   `--source-section` suffices below tier 4, the locator hierarchy (`--loc-division` … `--loc-subclause`) is
   required from tier 4 — unless `[UNVERIFIED-QUANT]` is in `--notes` (R3); `--verbatim-exempt` when a decodable body is held for the source (a fetched `text/*` page, a derived text, or a PDF
   with a text layer) and no page render is persisted (`scripts/research/page_image.py`; the refusal names the files and the

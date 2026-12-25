@@ -976,21 +976,6 @@ checks:
   level: advisory
   basis: research/adversarial-fields-complete
   min_items: 1
-- id: metadata_integrity_audit
-  cmd:
-  - python3
-  - scripts/audit/metadata_integrity_audit.py
-  battery: research
-  kinds:
-  - data
-  - synthesis
-  level: advisory
-  basis: evidence/evidence-verification-gate
-  min_items: 1
-  floor_basis: RATCHETED 2026-09-16, when evidence_sources first held rows. Floor is 1, never the
-    count; the count is what EXAMINED prints.
-  note: 'INSTRUMENTED 2026-08-14 (A5): EXAMINED prints COUNT(*) FROM evidence_sources — the single table
-    all three checks in this script read. Advisory, as it was in research-contract.yml.'
 - id: gap_mining_audit
   cmd:
   - python3

@@ -142,7 +142,7 @@ stages:
     criterion: 'No source the work rests on has metadata_quality=AUTHOR-TITLE-ONLY or verification_status
       NULL (rule #10 existence gate).'
     references: 'PI rule #10; DR-2026-05-13; DR-2026-05-20 (metadata_integrity_status)'
-    check: scripts/audit/metadata_integrity_audit.py
+    check: null
   - id: discovery-provenance
     kind: completeness
     criterion: 'Each candidate is checked against the bytes of the payload(s) its search

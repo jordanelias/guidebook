@@ -482,8 +482,9 @@ _CORRECTABLE_CELLS = {
     "extraction_relations": ("notes", ("to_kind", "to_label")),
     "evidence_population_match": ("mismatch_note", ("sample_size", "mismatch_note")),
     "connections": ("description", ("description",)),
-    # A figure's setting is the recorder's description of its clause, not the source's words. By 2026-12-24 it was the cell
-    # most often completed by hand; the owner's words of 2026-12-07 have such repairs logged "for future tool correction".
+    # A figure's setting is the recorder's description of its clause, not the source's words. OR-3 opened an empty one; for
+    # recorder's words that misstate the source the owner's answer is "Yes, you can correct in place" (2026-11-20, GAP-368), and by
+    # 2026-12-24 this was the cell most often completed by hand. A verified figure so changed is to be read again (_unread).
     "source_value_extractions": ("notes", ("notes", "setting", "harm_finding", "locator_scheme", "loc_*")),
     "base_parameters": ("notes", ("direction_rationale",)),
     "source_slug_links": ("relevance_note", ("relevance_note",)),
@@ -588,10 +589,17 @@ def correct_cell(table: str, row_key: str, sets: dict, reason: str, session: str
                     raise Refusal(f"{ctx}: {col} {value!r} is not in the text logged for this source, or is too short to be "
                                   f"found there for certain (copy it as printed: '2. Auflage', not '2'). A bibliographic field "
                                   f"is copied from the bytes, never from memory (CLAUDE.md 5(c)). Nothing was written.")
+        # A dated line is the row's history (OR-3: the old text is kept in the notes): only the note before it is rewritten.
+        gone = [x for x in (row[trail] or "").split("|| ") if re.match(r"(?:[A-Z]+ )?20\d\d-\d\d-\d\d\b", x)
+                and x.strip() not in (sets[trail] or "")] if trail in sets else []
+        if gone:
+            raise Refusal(f"{ctx}: the new {trail} drops the dated line {gone[0].strip()[:160]!r}. Give the whole text, its dated "
+                          f"lines as they stand. Nothing was written.")
         stamp = dbcore.now()
         # A note that is itself rewritten keeps the reason, not the wrong text beside the right one; the migration holds that.
         line = "; ".join("rewritten" if c == trail else f"{c} {row[c]!r} -> {v!r}" for c, v in sets.items()) + f": {reason}"
-        new = {**sets, trail: dbcore.append_dated_note(sets.get(trail, row[trail]), "CORRECTED", session, line, stamp),
+        status, said = _unread(row, sets) if table == "source_value_extractions" else ({}, "")
+        new = {**sets, **status, trail: dbcore.append_dated_note(sets.get(trail, row[trail]), "CORRECTED", session, line + said, stamp),
                **_updated(conn, table, session, stamp)}
         try:
             conn.execute(f'UPDATE "{table}" SET ' + ", ".join(f'"{c}" = ?' for c in new) + f" WHERE {where}",
@@ -2952,7 +2960,7 @@ def main():
                                                "a candidate, reading, lens link, match or connection), keeping "
                                                "the replaced value in the row's dated notes")
     p_cc.add_argument("--table", required=True, choices=sorted(_CORRECTABLE_CELLS))
-    p_cc.add_argument("--row", required=True, help="the row's primary key")
+    p_cc.add_argument("--row", required=True, help="the row's primary key; KEY/KEY where it has two")
     p_cc.add_argument("--set", action="append", default=[], metavar="COLUMN=VALUE", help="repeatable")
     p_cc.add_argument("--clear", action="append", default=[], metavar="COLUMN", help="repeatable")
     p_cc.add_argument("--reason", required=True)
@@ -8397,8 +8405,7 @@ def amend_source(ref_id: str, field: str, replacement: str, reason: str,
         # paths never wrote it, and this writer put `reason` into BOTH the table and the
         # ledger below -- so the warrant had two homes and the unread one was the
         # structured copy. 095's header records what a reader would have to be for the
-        # register to be worth re-creating. Until then the warrant lives here, in the
-        # column `metadata_integrity_audit.py` actually reads.
+        # register to be worth re-creating. Until then the warrant lives here.
         ledger = (row["metadata_integrity_detail"] or "").rstrip()
         # A currency statement is not a metadata correction (the status below stays as it was), so the ledger says RECORDED.
         _verb = "RECORDED" if field in ("code_currency_status", "code_currency_notes") else "CORRECTED"
@@ -14540,6 +14547,28 @@ def _refuse_copy_after_amend(conn, row, field, value):
                       f"code with add-lens-link on one of them, and retire the other. Nothing was written.")
 
 
+#: The cells a second reader holds against the source: a change to one makes a verified figure unread again.
+_READ_CELLS = {"claimed_value", "claimed_unit", "value_as_written", "comparator", "figure_role", "setting"}
+
+
+def _unread(row, fields):
+    """What a change to `fields` adds to a figure's UPDATE and to its dated line: a verified one is to be read again."""
+    if row["extraction_status"] == "verified" and _READ_CELLS & set(fields):
+        return {"extraction_status": "preliminary"}, "; extraction_status verified -> preliminary, to be read again"
+    return {}, ""
+
+
+def _read_as_right(reason, extraction_id):
+    """Does `reason` name a reader's report under scratchpad/ whose row for this figure says "ok": true?"""
+    for f in re.findall(r"scratchpad/[\w./-]+\.json\b", reason):
+        if ".." not in f and (dbcore.REPO_ROOT / f).is_file():
+            said = json.loads((dbcore.REPO_ROOT / f).read_text(encoding="utf-8"))
+            if any(r.get("id") == extraction_id and r.get("ok") is True
+                   for r in (said.get("rows") if isinstance(said, dict) else None) or [] if isinstance(r, dict)):
+                return True
+    return False
+
+
 def amend_extraction(extraction_id: int, field: str, value: str, reason: str,
                      session: str, dry_run: bool = False):
     """Change an amendable column (`_amendable_sve_fields`) of an EXISTING row -- and ONLY those.
@@ -14618,12 +14647,11 @@ def amend_extraction(extraction_id: int, field: str, value: str, reason: str,
         if field == "extraction_status" and value == "verified":
             _require_full_scan_for_verified(conn, row["ref_id"], row["parameter_id"],
                                             "amend-extraction")
-            if not any((dbcore.REPO_ROOT / f).is_file() and re.search(rf"(?<!\d){extraction_id}(?!\d)", (
-                    dbcore.REPO_ROOT / f).read_text(encoding="utf-8"))
-                       for f in re.findall(r"scratchpad/[\w./-]+\.(?:json|md)\b", reason)):
-                raise Refusal(f"amend-extraction: --reason must name the second reader's report (scratchpad/<session>/... "
-                              f".json or .md), and that file must name extraction {extraction_id}: a figure is verified when "
-                              f"someone who did not write it has read it against the source. Nothing was written.")
+            if not _read_as_right(reason, extraction_id):
+                raise Refusal(f"amend-extraction: --reason must name the second reader's report (scratchpad/<session>/....json), "
+                              f'whose "rows" hold {{"id": {extraction_id}, "ok": true}}: a figure is verified when someone who did '
+                              f"not write it has read it against the source as it stands and found it right. One read as wrong is "
+                              f"corrected and read again. Nothing was written.")
         if field == "figure_role":
             if row["claim_type"] == "absent" and value != "finding":
                 raise Refusal(
@@ -14737,11 +14765,11 @@ def amend_extraction(extraction_id: int, field: str, value: str, reason: str,
         stamp = dbcore.now()
         old_disp = "NULL" if old is None else old
         marker = f" || {stamp[:10]} {field} SET {old_disp} -> {'NULL' if value is None else value} ({reason})"
-        merged = (row["notes"] or "").rstrip() + marker
-        conn.execute(
-            f"UPDATE source_value_extractions SET {field}=?, notes=?, "
-            f"updated_at=?, updated_by_session=? WHERE extraction_id=?",
-            (value, merged, stamp, session, extraction_id))
+        status, said = _unread(row, [field])
+        new = {field: value, **status, "notes": (row["notes"] or "").rstrip() + marker + said, "updated_at": stamp,
+               "updated_by_session": session}
+        conn.execute("UPDATE source_value_extractions SET " + ", ".join(f"{c}=?" for c in new) + " WHERE extraction_id=?",
+                     [*new.values(), extraction_id])
         if field == "figure_role" and value == "derived":
             # Checked on the UPDATED row, so the view sees it: a base edge alone is accepted above (the delta
             # may come next), and relate-extraction runs this same check when the delta edge arrives.
