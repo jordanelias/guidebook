@@ -81,3 +81,20 @@ Its logs are on `claude/sweet-pasteur-hcwmnz` at `0e25e80b` (part of #325):
   no written plan; one adjudicated row of run 15 was corrected and not read again, and stands preliminary; several
   sessions typed part of the owner's address while checking for it; the stop hook asks every turn for a commit the
   project rules refuse.
+
+## Where things stand after the merges (2026-12-25, about 07:00 UTC)
+
+**Done.** #325, #326, #327 and #328 are merged into `main` (head `a04d5038`). Research run 16, the pull-request audit
+and the former coordinating session are renamed "(CLOSED) ..." and archived. No research run is scheduled.
+`scripts/fix_stop_hook_loop.sh` is removed (owner's delegation; ledger).
+
+**Not merged.** #329 (coverage dashboard), opened by a session the owner started after the merge instruction. It
+conflicts with `main`. Merging it waits for the owner or that session.
+
+**Next, not started.** `UNIFIED.md` section 6 lists every outstanding item. The larger ones: owner answers of
+5, 6 and 14 December that were never carried out (section 5, with the files they would delete), the answers to
+OD-92, 99 and 100 not built into the engine, and the data repairs in `PLAN.md` list (a).
+
+**Open for the owner.** OD-177 to OD-182 (grading); OD-183 (does `multilingual-research` stay); whether to remove the
+owner's e-mail address from files and history already on `main`; required status checks on `main` (a repository
+setting); the five proposals in `PLAN.md` (b), not yet registered.
