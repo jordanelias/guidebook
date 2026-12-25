@@ -1,0 +1,439 @@
+{
+ "rows": [
+  {
+   "id": 5251,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source does not say that the building is large; it says only that it is 'a maze'.",
+     "correct": "list of the rooms in use, about 15 printed pages, near the entrance of one public building"
+    }
+   ]
+  },
+  {
+   "id": 5252,
+   "ok": true
+  },
+  {
+   "id": 5253,
+   "ok": true
+  },
+  {
+   "id": 5254,
+   "ok": true
+  },
+  {
+   "id": 5255,
+   "ok": true
+  },
+  {
+   "id": 5256,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The participant says nothing of the lift's buttons or of a person who does not see; what is missing is information in the lift on what lies on each floor.",
+     "correct": "wayfinding"
+    }
+   ]
+  },
+  {
+   "id": 5257,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The words are about the signs that mark room doors and what rooms are used for, and they say 'inconsistent', not that the position differs. The subject (same position on every floor) reads as though position were meant.",
+     "correct": "signs that mark the doors and uses of rooms in one public building; what differs (place, form or words) is not said"
+    }
+   ]
+  },
+  {
+   "id": 5258,
+   "ok": true
+  },
+  {
+   "id": 5259,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Neither value nor setting says what lies behind the additional door, nor that the men's washroom is reached from the hallway.",
+     "correct": "women's washroom on the second floor of one public building; the men's washroom is reached from the hallway"
+    }
+   ]
+  },
+  {
+   "id": 5260,
+   "ok": true
+  },
+  {
+   "id": 5261,
+   "ok": true
+  },
+  {
+   "id": 5262,
+   "ok": true
+  },
+  {
+   "id": 5263,
+   "ok": true
+  },
+  {
+   "id": 5264,
+   "ok": true
+  },
+  {
+   "id": 5265,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception in the next sentence (p. 14): 'Colours like reds or oranges can be used to raise awareness in emergency fire exits, while yellow lines were found to be popular as directional signage.'",
+     "correct": "ceilings, walls and floors of public buildings; taken by the authors from guidelines for autistic people, not tested here; reds or oranges can be used at emergency fire exits, and yellow lines were found popular as signs that show the way"
+    }
+   ]
+  },
+  {
+   "id": 5266,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception in the next sentence (p. 14) for bright colours: reds or oranges at emergency fire exits, yellow lines as directional signage.",
+     "correct": "ceilings, walls and floors of public buildings; taken by the authors from guidelines for autistic people, not tested here; reds or oranges can be used at emergency fire exits, and yellow lines were found popular as signs that show the way"
+    }
+   ]
+  },
+  {
+   "id": 5267,
+   "ok": true
+  },
+  {
+   "id": 5268,
+   "ok": true
+  },
+  {
+   "id": 5269,
+   "ok": true
+  },
+  {
+   "id": 5270,
+   "ok": true
+  },
+  {
+   "id": 5271,
+   "ok": true
+  },
+  {
+   "id": 5272,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The authors ask for it themselves: 'For lighting, it is recommended to mandate dimmable/adjustable intensity lighting, indirect sunlight, LED lights, and pelmet lighting' (6, PDF p. 17). echo_of can stay.",
+     "correct": "claim"
+    },
+    {
+     "field": "setting",
+     "problem": "Hides that the authors ask the standard to mandate it.",
+     "correct": "lighting; the authors recommend to the committee of the Canadian standard that it be mandated (6, PDF p. 17); taken from guidelines for autistic people"
+    }
+   ]
+  },
+  {
+   "id": 5273,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The authors ask for it themselves: 'it is recommended to mandate ... indirect sunlight, LED lights, and pelmet lighting' (6, PDF p. 17). echo_of can stay.",
+     "correct": "claim"
+    },
+    {
+     "field": "setting",
+     "problem": "Hides that the authors ask the standard to mandate it.",
+     "correct": "lighting; the authors recommend to the committee of the Canadian standard that it be mandated (6, PDF p. 17); taken from guidelines for autistic people"
+    }
+   ]
+  },
+  {
+   "id": 5274,
+   "ok": true
+  },
+  {
+   "id": 5275,
+   "ok": true
+  },
+  {
+   "id": 5276,
+   "ok": true
+  },
+  {
+   "id": 5277,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The DEAF group stands on 'The report is on deaf and hard of hearing people'. That is REF-01214; this paper is not about deaf people, and the sentence names none.",
+     "correct": "ID (context) only; remove DEAF"
+    }
+   ]
+  },
+  {
+   "id": 5278,
+   "ok": true
+  },
+  {
+   "id": 5279,
+   "ok": true
+  },
+  {
+   "id": 5280,
+   "ok": true
+  },
+  {
+   "id": 5281,
+   "ok": true
+  },
+  {
+   "id": 5282,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "The 50 dB comes from the studies of noise and autistic children that the paper cites on p. 15 (row 5278: Kanakri 2014; Kanakri and others 2017); the cell is missing.",
+     "correct": "Kanakri 2014; Kanakri and others 2017"
+    },
+    {
+     "field": "setting",
+     "problem": "Leaves out that the limit was suggested for schools, from work on autistic children.",
+     "correct": "buildings under the Canadian standard: put to its committee; the 50 dB was suggested for schools, from work on autistic children; its effect on people with other disabilities is still to be studied, the authors say"
+    }
+   ]
+  },
+  {
+   "id": 5283,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The sentence tells an effect with its sources ('helps minimize noise from external sources [8,26,27]'); it asks for nothing, and the recommendations (6, p. 17) do not name windows.",
+     "correct": "finding"
+    },
+    {
+     "field": "echo_of",
+     "problem": "The sentence takes it from guidelines and reviews on autism [8,26,27]; the cell is missing.",
+     "correct": "guidelines for autism-friendly buildings"
+    }
+   ]
+  },
+  {
+   "id": 5284,
+   "ok": true
+  },
+  {
+   "id": 5285,
+   "ok": true
+  },
+  {
+   "id": 5286,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "A 'you are here' marker shows a person's place on a map; it does not show what a space or device is for. It is content of the map, as in row 5285.",
+     "correct": "permanent floor diagram"
+    }
+   ]
+  },
+  {
+   "id": 5287,
+   "ok": true
+  },
+  {
+   "id": 5288,
+   "ok": true
+  },
+  {
+   "id": 5289,
+   "ok": true
+  },
+  {
+   "id": 5290,
+   "ok": true
+  },
+  {
+   "id": 5171,
+   "ok": true
+  },
+  {
+   "id": 5172,
+   "ok": true
+  },
+  {
+   "id": 5173,
+   "ok": true
+  },
+  {
+   "id": 5174,
+   "ok": true
+  },
+  {
+   "id": 5175,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source writes 'CO2', not carbon monoxide; the row gives the reader's correction as the source's words.",
+     "correct": "building codes of all Canadian provinces and territories; alarms for smoke and for what the source writes as 'CO2' (carbon monoxide is probably meant)"
+    }
+   ]
+  },
+  {
+   "id": 5176,
+   "ok": true
+  },
+  {
+   "id": 5177,
+   "ok": true
+  },
+  {
+   "id": 5178,
+   "ok": true
+  },
+  {
+   "id": 5179,
+   "ok": true
+  },
+  {
+   "id": 5180,
+   "ok": true
+  },
+  {
+   "id": 5181,
+   "ok": true
+  },
+  {
+   "id": 5182,
+   "ok": true
+  },
+  {
+   "id": 5183,
+   "ok": true
+  },
+  {
+   "id": 5184,
+   "ok": true
+  },
+  {
+   "id": 5185,
+   "ok": true
+  },
+  {
+   "id": 5186,
+   "ok": true
+  },
+  {
+   "id": 5187,
+   "ok": true
+  },
+  {
+   "id": 5188,
+   "ok": true
+  },
+  {
+   "id": 5189,
+   "ok": true
+  },
+  {
+   "id": 5190,
+   "ok": true
+  },
+  {
+   "id": 5191,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "REF-01214, Airports/Airplanes and Transportation Hubs",
+   "page": 30,
+   "quote": "there are none found that provide sign language interpreters or visual airport announcements, in-flight announcements, or in-flight communications, in particular emergency instructions.",
+   "what": "Airports: no visual announcements or interpreters found, emergency instructions included"
+  },
+  {
+   "clause": "REF-01214, Recommendations for Physical Buildings, 3",
+   "page": 32,
+   "quote": "All federal government locations must have VRI provided on-demand, especially in airports, Service Canada offices, and emergency services.",
+   "what": "Claim: sign language interpreting by video on demand in all federal places"
+  },
+  {
+   "clause": "REF-01214, Physical Buildings",
+   "page": 25,
+   "quote": "Several individuals reported that they noticed the visual alarms in Federal buildings such as Passport Canada, but not every provincial government building has them.",
+   "what": "Light alarms lacking in some provincial government buildings"
+  },
+  {
+   "clause": "REF-01215, Table 3, Wayfinding",
+   "page": 11,
+   "quote": "The map of the house is located inside the back door, not in the entrance used by the public. It may be helpful if the map were located where it is directly accessible to the public, and was better lit.",
+   "what": "Place and lighting of a building map"
+  },
+  {
+   "clause": "REF-01215, Table 3, Wayfinding",
+   "page": 11,
+   "quote": "There was an elevator available for the concert hall, but no sign telling us where the elevator would go.",
+   "what": "Lift without a sign saying where it goes"
+  },
+  {
+   "clause": "REF-01215, Table 3, Wayfinding",
+   "page": 11,
+   "quote": "The high contrast poles and crossings are placed such that from between cars in the parking lot, they are impossible to see",
+   "what": "Crossings hidden from between parked cars"
+  },
+  {
+   "clause": "REF-01215, Table 3, Assistance",
+   "page": 12,
+   "quote": "Add a sign that clearly points out the “Accessibility Desk” as part of the reception desk, so that people know it’s there.",
+   "what": "Sign for the accessibility desk"
+  },
+  {
+   "clause": "REF-01215, 5.2 Signage",
+   "page": 14,
+   "quote": "“Concise” signage entails conveying essential information with minimal text and visuals. The use of lengthy words or a combination of photos can lead to confusion.",
+   "what": "Little text and few pictures on a sign"
+  },
+  {
+   "clause": "REF-01215, 5.2 Signage",
+   "page": 14,
+   "quote": "The standard will further benefit from mandating the use of “plain language”",
+   "what": "Claim: plain language to be made mandatory"
+  },
+  {
+   "clause": "REF-01215, 5.2 Acoustics and sounds",
+   "page": 15,
+   "quote": "Providing multiple entrances and exits assists in mitigating noise levels and socio-sensory barriers [26].",
+   "what": "Several entrances and exits against noise and crowding"
+  },
+  {
+   "clause": "REF-01215, 5.3 Wayfinding",
+   "page": 16,
+   "quote": "Implementing colour-coding techniques and utilizing distinct neutral colours and colour contrasts helps distinguish spaces and aid navigation.",
+   "what": "Colour-coding of spaces, maps and directories (also recommended in 6, p. 17)"
+  },
+  {
+   "clause": "REF-01215, 5.3 Building layout",
+   "page": 16,
+   "quote": "There should be a seamless flow through one-way and easily legible circulation routes in a sequential style that reflects the user’s routine, utilizing transition zones, to enhance predictability and wayfinding.",
+   "what": "Claim: one-way, legible ways through a building, with transition zones; radial layouts are recommended"
+  },
+  {
+   "clause": "REF-01215, 5.3 Assistance",
+   "page": 16,
+   "quote": "human assistive staff should be trained to understand how to help people with different types of disabilities who might seek help.",
+   "what": "Claim: trained staff at reception"
+  }
+ ]
+}

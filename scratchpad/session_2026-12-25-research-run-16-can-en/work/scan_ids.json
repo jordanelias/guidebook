@@ -55,10 +55,6 @@
 "match_id": "session_2026-12-25-resea-REF-01215-LPA",
 "dry_run": false
 },
-"pm REF-01215 DEAF": {
-"match_id": "session_2026-12-25-resea-REF-01215-DEAF",
-"dry_run": false
-},
 "REF-01070.1": {
 "scan_id": 230,
 "ref_id": "REF-01070",

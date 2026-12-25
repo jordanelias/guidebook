@@ -1,0 +1,208 @@
+{
+ "rows": [
+  {
+   "id": 5141,
+   "ok": true
+  },
+  {
+   "id": 5142,
+   "ok": true
+  },
+  {
+   "id": 5143,
+   "ok": true
+  },
+  {
+   "id": 5144,
+   "ok": true
+  },
+  {
+   "id": 5145,
+   "ok": true
+  },
+  {
+   "id": 5146,
+   "ok": true
+  },
+  {
+   "id": 5147,
+   "ok": true
+  },
+  {
+   "id": 5148,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out two limits. 5.3 keeps the surface for divided routes where the walking side is not physically separated from the cycling side, for example by a difference in level; and 5.5.2 excepts from 'at junctions' the junction where a cycle track joins on the cycling side, where the surface is not necessary.",
+     "correct": "bars at a path divided between walking and cycling whose two sides are not physically separated, for example by a difference in level; across the whole width of both sides; at the beginning and end and at junctions, but not needed where a cycle track joins on the cycling side"
+    }
+   ]
+  },
+  {
+   "id": 5149,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the limit in 5.3: the surface is for divided routes where the walking side is not physically separated from the cycling side, for example by a difference in level.",
+     "correct": "bars at a path divided between walking and cycling whose two sides are not physically separated, for example by a difference in level; across the whole width of both sides; strips repeated at regular intervals along the way"
+    }
+   ]
+  },
+  {
+   "id": 5150,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "The sentence ends with its source, '(LTN 1/20 paragraph 6.2.8)', which the quote cuts off; row 5143 names the same note, this row names none.",
+     "correct": "Local Transport Note 1/20"
+    }
+   ]
+  },
+  {
+   "id": 5151,
+   "ok": true
+  },
+  {
+   "id": 5152,
+   "ok": true
+  },
+  {
+   "id": 5153,
+   "ok": true
+  },
+  {
+   "id": 5154,
+   "ok": true
+  },
+  {
+   "id": 5155,
+   "ok": true
+  },
+  {
+   "id": 5156,
+   "ok": true
+  },
+  {
+   "id": 5157,
+   "ok": true
+  },
+  {
+   "id": 5158,
+   "ok": true
+  },
+  {
+   "id": 5159,
+   "ok": true
+  },
+  {
+   "id": 5160,
+   "ok": true
+  },
+  {
+   "id": 5161,
+   "ok": true
+  },
+  {
+   "id": 5162,
+   "ok": true
+  },
+  {
+   "id": 5163,
+   "ok": true
+  },
+  {
+   "id": 5164,
+   "ok": true
+  },
+  {
+   "id": 5165,
+   "ok": true
+  },
+  {
+   "id": 5166,
+   "ok": true
+  },
+  {
+   "id": 5167,
+   "ok": true
+  },
+  {
+   "id": 5168,
+   "ok": true
+  },
+  {
+   "id": 5169,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'by a study the guidance does not name' says more than the source, which says only that the depth 'has been found to be sufficient' and mentions no study. It also leaves out the assumption stated in the next sentence: people take a step back when they detect the surface.",
+     "correct": "warning surface along the whole off-street railway platform; found to be enough in stations, the guidance does not say how; it assumes that people take a step back when they feel the surface"
+    }
+   ]
+  },
+  {
+   "id": 5170,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "5",
+   "page": 55,
+   "quote": "shared use routes in streets with high pedestrian or cyclist flows should not be used. Where it cannot be avoided, shared use may be appropriate if well-designed and implemented and where pedestrian numbers are very low.",
+   "what": "When a path shared by walking and cycling is to be avoided at all (taken from LTN 1/20); row 5142 holds only the separation."
+  },
+  {
+   "clause": "5.2",
+   "page": 56,
+   "quote": "It is normally buff coloured, but can be any colour, other than red, that achieves good tonal and colour contrast with the surrounding area.",
+   "what": "Colour and contrast of the bars on the divided path; held for the guidance path (5158) only."
+  },
+  {
+   "clause": "5.4",
+   "page": 58,
+   "quote": "The central delineator strip should run the entire length of the route, creating a ‘kerb’ between the designated footway side and the designated cycle track side.",
+   "what": "Where the raised strip runs; 5.5.1 to 5.5.3 and 5.5.6 say at which junctions and crossings it goes on or stops, to keep blind people on the walking side."
+  },
+  {
+   "clause": "5.5.4",
+   "page": 62,
+   "quote": "at the flush dropped kerb itself, the blister surface should be laid to a depth of 1200mm across the full width of the crossing point",
+   "what": "Depth of blister surface where a divided path crosses a road at an uncontrolled crossing."
+  },
+  {
+   "clause": "5.5.5",
+   "page": 66,
+   "quote": "the depth of the blister surface at the crossing point need only be 800mm (Figure 28).",
+   "what": "Depth of blister surface where a divided path crosses a road at a controlled crossing: an exception to the 1200 mm of 2.4.1 (row 5091)."
+  },
+  {
+   "clause": "5.5.5",
+   "page": 66,
+   "quote": "Where this is on the left side of the crossing, as opposed to the usual right side, push button boxes should be provided on both sides. At Toucan crossings, two pedestrian push button boxes will always be required.",
+   "what": "Push button boxes on both sides of the crossing."
+  },
+  {
+   "clause": "5.5.6",
+   "page": 66,
+   "quote": "the blister surface should be laid to a depth of 800mm across the full width of the crossing point.",
+   "what": "Depth of blister surface at a controlled crossing along a divided path."
+  },
+  {
+   "clause": "6.4",
+   "page": 72,
+   "quote": "wherever possible, the route should avoid inspection covers, as they would interrupt the path. Where this is not possible, the guidance path surface should be inlaid within the inspection cover (see Section 2.5.6)",
+   "what": "Guidance path kept unbroken at covers; row 5117 holds the blister surface only."
+  },
+  {
+   "clause": "7.2",
+   "page": 76,
+   "quote": "It can be any colour other than red but should provide good tonal contrast with the materials used for the platform and platform edge.",
+   "what": "Colour and contrast of the warning surface at off-street platforms."
+  }
+ ]
+}

@@ -1,0 +1,646 @@
+[
+{
+"id": 5291,
+"ref": "REF-01070",
+"subject": "crossing raised to the footway",
+"definition": "A street crossing on a part of the road raised to the height of the footway, so that nobody goes down a kerb.",
+"value": "the blister surface should be installed on the footway",
+"role": "claim",
+"setting": "road raised to the level of the footway to slow traffic; the layout is that of a controlled or an uncontrolled crossing, as the case may be",
+"where": "2.5.5, PDF p. 39",
+"quote": "Where the carriageway has been raised to the level of the footway, the blister surface should be installed on the footway.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5292,
+"ref": "REF-01070",
+"subject": "contrast of a surface or edge with the floor beside it",
+"definition": "A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "any colour, other than red, that achieves good visual contrast with the surrounding area",
+"role": "claim",
+"setting": "corduroy surface",
+"where": "3.2, PDF p. 44",
+"quote": "It is normally buff coloured, but can be any colour, other than red, that achieves good visual contrast with the surrounding area.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5293,
+"ref": "REF-01070",
+"subject": "contrast of a surface or edge with the floor beside it",
+"definition": "A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "any colour, other than red, that achieves good tonal and colour contrast with the surrounding area",
+"role": "claim",
+"setting": "lozenge surface at the edge of on-street tram and light rail platforms",
+"where": "4.2, PDF p. 52",
+"quote": "It is normally buff coloured, but can be any colour, other than red, that achieves good tonal and colour contrast with the surrounding area.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5294,
+"ref": "REF-01070",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "should be used on all on-street tram or other LRT platform edges",
+"role": "claim",
+"setting": "lozenge surface",
+"where": "4.3, PDF p. 53",
+"quote": "This surface should be used on all on-street tram or other LRT platform edges. It should not be used on off-street platforms, where a different surface is required",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5295,
+"ref": "REF-01070",
+"subject": "contrast of a surface or edge with the floor beside it",
+"definition": "A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "any colour, other than red, that achieves good tonal and colour contrast with the surrounding area",
+"role": "claim",
+"setting": "bars at a path divided between walking and cycling",
+"where": "5.2, PDF p. 56",
+"quote": "It is normally buff coloured, but can be any colour, other than red, that achieves good tonal and colour contrast with the surrounding area.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5296,
+"ref": "REF-01070",
+"subject": "contrast of a surface or edge with the floor beside it",
+"definition": "A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "any colour other than red but should provide good tonal contrast with the materials used for the platform and platform edge",
+"role": "claim",
+"setting": "warning surface at the edge of off-street railway, underground and tram platforms",
+"where": "7.2, PDF p. 76",
+"quote": "It can be any colour other than red but should provide good tonal contrast with the materials used for the platform and platform edge.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5297,
+"ref": "REF-01070",
+"subject": "pedestrian–vehicle segregation",
+"definition": "A way for people on foot that vehicles do not enter or cross.",
+"value": "shared use routes in streets with high pedestrian or cyclist flows should not be used",
+"role": "claim",
+"echo_of": "Local Transport Note 1/20",
+"setting": "paths shared by people on foot and cyclists",
+"where": "5, PDF p. 55",
+"quote": "shared use routes in streets with high pedestrian or cyclist flows should not be used. Where it cannot be avoided, shared use may be appropriate if well- designed and implemented and where pedestrian numbers are very low.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5298,
+"ref": "REF-01070",
+"subject": "pedestrian–vehicle segregation",
+"definition": "A way for people on foot that vehicles do not enter or cross.",
+"value": "The central delineator strip should run the entire length of the route",
+"role": "claim",
+"setting": "raised strip between the walking and the cycling side of a divided path; it goes on across a junction where a footway joins on the walking side or a cycle track on the cycling side, and stops at other junctions and at some crossings (sections 5.5.1 to 5.5.6)",
+"where": "5.4, PDF p. 58",
+"quote": "The central delineator strip should run the entire length of the route, creating a ‘kerb’ between the designated footway side and the designated cycle track side.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5299,
+"ref": "REF-01070",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "1200",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "blister surface where a path divided between walking and cycling crosses a road without signals or priority; across the full width of the crossing point",
+"where": "5.5.4, PDF p. 62",
+"quote": "at the flush dropped kerb itself, the blister surface should be laid to a depth of 1200mm across the full width of the crossing point",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5300,
+"ref": "REF-01070",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "800",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "blister surface where a path divided between walking and cycling meets a controlled crossing of a road; less than the 1200 mm asked for at other controlled crossings in the direct line of travel",
+"where": "5.5.5, PDF p. 66",
+"quote": "This arrangement should be in accordance with the general guidance set out in Section 2.4.1, although the depth of the blister surface at the crossing point need only be 800mm",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5301,
+"ref": "REF-01070",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "800",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "blister surface at a controlled crossing that lies along a path divided between walking and cycling; across the full width of the crossing point",
+"where": "5.5.6, PDF p. 66",
+"quote": "the blister surface should be laid to a depth of 800mm across the full width of the crossing point.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5302,
+"ref": "REF-01070",
+"subject": "street crossing with sound and light signals",
+"definition": "A street crossing where a light and a sound tell people on foot when to cross.",
+"value": "push button boxes should be provided on both sides",
+"role": "claim",
+"setting": "controlled crossing at the end of a path divided between walking and cycling: where the stem of blister surface leads to the left side; at crossings for people on foot and cyclists together always",
+"where": "5.5.5, PDF p. 66",
+"quote": "Where this is on the left side of the crossing, as opposed to the usual right side, push button boxes should be provided on both sides. At Toucan crossings, two pedestrian push button boxes will always be required.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5303,
+"ref": "REF-01070",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "the route should avoid inspection covers, as they would interrupt the path",
+"role": "claim",
+"setting": "guidance path surface",
+"where": "6.4, PDF p. 72",
+"quote": "wherever possible, the route should avoid inspection covers, as they would interrupt the path. Where this is not possible, the guidance path surface should be inlaid within the inspection cover",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5304,
+"ref": "REF-01070",
+"subject": "street crossing with sound and light signals",
+"definition": "A street crossing where a light and a sound tell people on foot when to cross.",
+"value": "A second push button should also be provided on the left hand side",
+"role": "claim",
+"setting": "signalled crossings on one-way streets and staggered crossings, where the traffic comes from the left",
+"where": "2.4.1, PDF p. 23",
+"quote": "In one-way streets, and on staggered crossings, where the traffic is approaching from the left, the stem should lead to a push button on the right hand side. A second push button should also be provided on the left hand side.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5305,
+"ref": "REF-01070",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "the stem should be installed so that it is in line with the direction of travel across the road",
+"role": "claim",
+"setting": "stem of blister surface that leads to a controlled crossing; some blind people line themselves up by it",
+"where": "2.4.1, PDF p. 23",
+"quote": "Because the orientation of the stem may be used by some vision impaired people to align themselves correctly before crossing the road, the stem should be installed so that it is in line with the direction of travel across the road.",
+"groups": [
+"BLIND (named_in_text): vision impaired people"
+]
+},
+{
+"id": 5306,
+"ref": "REF-01070",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "should be installed across the full width of the flush dropped kerb",
+"role": "claim",
+"setting": "blister surface at uncontrolled crossings",
+"where": "2.4.2, PDF p. 27",
+"quote": "At uncontrolled crossings the blister surface should be installed across the full width of the flush dropped kerb",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5307,
+"ref": "REF-01070",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "should be installed at designated controlled and uncontrolled crossing points",
+"role": "claim",
+"setting": "crossing points for people on foot where the footway goes down to the road or the road is raised to the footway",
+"where": "2.3.1, PDF p. 20",
+"quote": "The blister surface should be installed at designated controlled and uncontrolled crossing points: • where the footway has been dropped flush with the carriageway • where the carriageway has been raised to the level of the footway",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5308,
+"ref": "REF-01070",
+"subject": "maintenance of tactile paving surfaces",
+"definition": "Tactile paving is looked after when laid: worn studs and bars are replaced, and what is taken up for street works is put back.",
+"value": "should be replaced immediately following the completion of works",
+"role": "finding",
+"echo_of": "Specification for the Reinstatement of Openings in Highways, NG11.2",
+"setting": "after works in the street; statutory guidance under Section 71 of the New Roads and Street Works Act 1991, which this guidance reports",
+"where": "1.7.2, PDF p. 15",
+"quote": "all tactile paving removed during the course of works should be replaced immediately following the completion of works (NG11.2)",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5309,
+"ref": "REF-01070",
+"subject": "contrast of a surface or edge with the floor beside it",
+"definition": "A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "Visual contrasts should therefore be used to accentuate the presence of certain key features including the presence of tactile paving",
+"role": "claim",
+"setting": "streets and stations; for people who see a little; no value of contrast is given",
+"where": "1.5.4, PDF p. 12",
+"quote": "Visual contrasts should therefore be used to accentuate the presence of certain key features including the presence of tactile paving.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5310,
+"ref": "REF-01070",
+"subject": "footway free of obstacles",
+"definition": "A way for people on foot, beside a street or on a route to or in a building, on which one can move without going round things or crowds.",
+"value": "the removal or repositioning of obstacles, such as inappropriately sited street furniture",
+"role": "claim",
+"setting": "footway around the place where tactile paving is laid; the sentence runs on from the page before",
+"where": "1.5.1, PDF p. 10",
+"quote": "removed by, for example, the repair of uneven pavements and platforms and the removal or repositioning of obstacles, such as inappropriately sited street furniture.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even way, a firm hold or a seat they can rise from"
+]
+},
+{
+"id": 5311,
+"ref": "REF-01215",
+"subject": "accessible parking",
+"definition": "Designated parking for disabled drivers/passengers",
+"value": "several accessible street parking spots, but they were all claimed",
+"role": "finding",
+"harm": 1,
+"setting": "street parking near one public building",
+"where": "Table 1, PDF p. 8",
+"quote": "“There were several accessible street parking spots, but they were all claimed. More parking closer to the building with more accessible spots is needed.”—Participant 3",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, turn, come close or go in"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "too few accessible parking spots"
+}
+]
+},
+{
+"id": 5312,
+"ref": "REF-01215",
+"subject": "step-free alternative to stairs",
+"definition": "A ramp, lift, platform lift, stairlift or stair-climbing aid provided beside a stair or step.",
+"value": "There were several steps . . ., and we didn’t see a ramp",
+"role": "finding",
+"harm": 1,
+"setting": "one public building",
+"where": "Table 1, PDF p. 8",
+"quote": "“There were several steps . . ., and we didn’t see a ramp. This gives the impression that people with disabilities do not have access to this space... It would be easy to replace the step with a slope. Perception is reality.”—Participant 3",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, turn, come close or go in"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "steps without a ramp"
+}
+]
+},
+{
+"id": 5313,
+"ref": "REF-01215",
+"subject": "visual character height",
+"definition": "Height of the uppercase letter I of the visual (printed, non-tactile) characters on a sign, measured from the baseline.",
+"value": "challenging to read because of the small font and weather conditions",
+"role": "finding",
+"harm": 1,
+"setting": "signs of reserved parking at one public building; no size is given",
+"where": "Table 2, PDF p. 9",
+"quote": "“The parking signs were challenging to read because of the small font and weather conditions. . . You can hardly see the “reserved” signs.”—Participant 3",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "parking signs in small print"
+}
+]
+},
+{
+"id": 5314,
+"ref": "REF-01215",
+"subject": "lighting suited to what people need to see",
+"definition": "The light along a way is matched to what people must see there: steps, counters, machines and signs.",
+"value": "too dark, so it was tough to read the frames and signs",
+"role": "finding",
+"harm": 1,
+"setting": "hallways of one public building, with frames and signs on the walls",
+"where": "Table 2, PDF p. 10",
+"quote": "“The hallways were too dark, so it was tough to read the frames and signs. There was a lot of interesting information that I couldn’t access because the font was just too small, and it was too dark to read.”—Participant 3",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "dark hallways"
+}
+]
+},
+{
+"id": 5315,
+"ref": "REF-01215",
+"subject": "illuminance",
+"definition": "Amount of light that falls on a surface, stated in lux.",
+"value": "The lights in the washrooms are quite dim",
+"role": "finding",
+"harm": 1,
+"setting": "washrooms of one public building; no light level is given",
+"where": "Table 2, PDF p. 10",
+"quote": "“The lights in the washrooms are quite dim, potentially creating an unwelcoming or scary environment.”—Participant 4",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "dim washrooms"
+}
+]
+},
+{
+"id": 5316,
+"ref": "REF-01215",
+"subject": "quiet appliances and technical installations",
+"definition": "Fans, dishwashers, refrigerators, ventilation and other equipment of a building that make little noise.",
+"value": "there is a persistent noise that could potentially increase the possibility of overwhelm and overstimulation",
+"role": "finding",
+"harm": 1,
+"setting": "room of the lift in one public building; no sound level is given",
+"where": "Table 2, PDF p. 10",
+"quote": "“In the elevator room, there is a persistent noise that could potentially increase the possibility of overwhelm and overstimulation.”—Participant 4",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "persistent noise at the lift"
+}
+]
+},
+{
+"id": 5317,
+"ref": "REF-01215",
+"subject": "Speech Output",
+"definition": "A cash or ticket machine that says aloud what its screen shows.",
+"value": "not accessible (no braille or voice description)",
+"role": "finding",
+"harm": 1,
+"setting": "machines at which parking is paid",
+"where": "Table 3, PDF p. 11",
+"quote": "“The pay stations are not accessible (no braille or voice description).”—Participant",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "pay stations without braille or voice"
+}
+]
+},
+{
+"id": 5318,
+"ref": "REF-01215",
+"subject": "post or bollard that marks a crossing",
+"definition": "A post or bollard that stands at a street crossing and shows where it is.",
+"value": "from between cars in the parking lot, they are impossible to see",
+"role": "finding",
+"harm": 1,
+"setting": "parking lot of one public building",
+"where": "Table 3, PDF p. 11",
+"quote": "“The high contrast poles and crossings are placed such that from between cars in the parking lot, they are impossible to see, which may make reaching a destination more confusing and stressful, especially without previous knowledge of the location.”—Participant 4",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "crossings hidden between parked cars"
+}
+]
+},
+{
+"id": 5319,
+"ref": "REF-01215",
+"subject": "permanent floor diagram",
+"definition": "A plan fixed to a wall of a building that shows the ways and facilities disabled people can use.",
+"value": "located inside the back door, not in the entrance used by the public",
+"role": "finding",
+"harm": 1,
+"setting": "one house open to the public",
+"where": "Table 3, PDF p. 11",
+"quote": "“The map of the house is located inside the back door, not in the entrance used by the public. It may be helpful if the map were located where it is directly accessible to the public, and was better lit.”—Participant 4",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "map at the back door"
+}
+]
+},
+{
+"id": 5320,
+"ref": "REF-01215",
+"subject": "wayfinding",
+"definition": "System enabling navigation through built environment",
+"value": "no sign telling us where the elevator would go",
+"role": "finding",
+"harm": 1,
+"setting": "lift to a concert hall",
+"where": "Table 3, PDF p. 11",
+"quote": "“There was an elevator available for the concert hall, but no sign telling us where the elevator would go.”—Participant 2",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "lift without a sign of where it goes"
+}
+]
+},
+{
+"id": 5321,
+"ref": "REF-01215",
+"subject": "reception counter",
+"definition": "The counter near an entrance where a visitor is received.",
+"value": "Add a sign that clearly points out the “Accessibility Desk” as part of the reception desk",
+"role": "finding",
+"setting": "reception desk of one station or public building, a part of which serves disabled people",
+"where": "Table 3, PDF p. 12",
+"quote": "Add a sign that clearly points out the “Accessibility Desk” as part of the reception desk, so that people know it’s there.”—Participant 1",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+]
+},
+{
+"id": 5322,
+"ref": "REF-01215",
+"subject": "cognitive accessibility and easy read",
+"definition": "Making information and environments usable without high literacy or processing demand",
+"value": "conveying essential information with minimal text and visuals",
+"role": "claim",
+"echo_of": "Castell 2012",
+"setting": "signs for people with intellectual disabilities, after the paper of Castell (2012)",
+"where": "5.2, PDF p. 14",
+"quote": "“Concise” signage entails conveying essential information with minimal text and visuals. The use of lengthy words or a combination of photos can lead to confusion.",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+]
+},
+{
+"id": 5323,
+"ref": "REF-01215",
+"subject": "cognitive accessibility and easy read",
+"definition": "Making information and environments usable without high literacy or processing demand",
+"value": "mandating the use of “plain language”",
+"role": "claim",
+"setting": "signs, by the Canadian standard CSA/ASC B651",
+"where": "5.2, PDF p. 14",
+"quote": "The standard will further benefit from mandating the use of “plain language” and adopting a clear definition from the “International Plain Language Federation” or “ISO 24495-1:2023 Plain language—Part 1: Governing principles and guidelines” [50,51].",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+]
+},
+{
+"id": 5324,
+"ref": "REF-01215",
+"subject": "main entrance",
+"definition": "That the entrance most people use is the one a disabled person can use.",
+"value": "Providing multiple entrances and exits assists in mitigating noise levels and socio-sensory barriers",
+"role": "finding",
+"echo_of": "Black and others 2022",
+"setting": "buildings in general",
+"where": "5.2, PDF p. 15",
+"quote": "Providing multiple entrances and exits assists in mitigating noise levels and socio-sensory barriers [26].",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles",
+"AUT (context): Taken by the authors from guidelines and studies on autistic people"
+]
+},
+{
+"id": 5325,
+"ref": "REF-01215",
+"subject": "wayfinding",
+"definition": "System enabling navigation through built environment",
+"value": "Implementing colour-coding techniques and utilizing distinct neutral colours and colour contrasts helps distinguish spaces and aid navigation",
+"role": "claim",
+"setting": "spaces, maps and directories in public buildings",
+"where": "5.3, PDF p. 16",
+"quote": "Implementing colour-coding techniques and utilizing distinct neutral colours and colour contrasts helps distinguish spaces and aid navigation.",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found"
+]
+},
+{
+"id": 5326,
+"ref": "REF-01215",
+"subject": "predictable and legible layout",
+"definition": "Rooms and streets laid out in an order that can be understood and foreseen, each space with a clear use.",
+"value": "seamless flow through one-way and easily legible circulation routes",
+"role": "claim",
+"echo_of": "guidelines for autism-friendly buildings",
+"setting": "ways through a building, from guidelines for autistic people; hard to turn into measures, the authors say",
+"where": "5.3, PDF p. 16",
+"quote": "There should be a seamless flow through one-way and easily legible circulation routes in a sequential style that reflects the user’s routine, utilizing transition zones, to enhance predictability and wayfinding. Radial layouts are recommended for this purpose.",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: whether a place, sign or device can be understood and found",
+"AUT (context): Taken by the authors from guidelines and studies on autistic people"
+]
+},
+{
+"id": 5327,
+"ref": "REF-01214",
+"subject": "two-senses principle",
+"definition": "Every item of information is given to at least two of hearing, sight and touch, so that a person without one of them still receives it.",
+"value": "there are none found that provide sign language interpreters or visual airport announcements",
+"role": "finding",
+"harm": 1,
+"setting": "airports; the report says that none was found, and does not say how many were looked at",
+"where": "Airports/Airplanes and Transportation Hubs, PDF p. 30",
+"quote": "While most airports have made adaptations to services and environments for many disabled travellers, there are none found that provide sign language interpreters or visual airport announcements, in-flight announcements, or in-flight communications, in particular emergency instructions.",
+"groups": [
+"DEAF (context): The report is on deaf and hard of hearing people, of whom this is said",
+"DEAFBLIND (context): The report's people include deafblind people (its key terms), of whom 11.4 % of those interviewed are"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "airports without visual announcements"
+}
+]
+},
+{
+"id": 5328,
+"ref": "REF-01214",
+"subject": "visual fire alarm",
+"definition": "Strobe/flashing light fire alarm for deaf/HoH users",
+"value": "not every provincial government building has them",
+"role": "finding",
+"harm": 1,
+"setting": "public buildings in Canada",
+"where": "Responses from interviews, Physical Buildings, PDF p. 25",
+"quote": "Several individuals reported that they noticed the visual alarms in Federal buildings such as Passport Canada, but not every provincial government building has them.",
+"groups": [
+"DEAF (context): The report is on deaf and hard of hearing people, of whom this is said",
+"DEAFBLIND (context): The report's people include deafblind people (its key terms), of whom 11.4 % of those interviewed are"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": null,
+"to_label": "provincial government buildings without visual alarms"
+}
+]
+}
+]

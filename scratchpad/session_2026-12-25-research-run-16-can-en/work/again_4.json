@@ -1,0 +1,72 @@
+[
+{
+"id": 5158,
+"ref": "REF-01070",
+"subject": "contrast of a surface or edge with the floor beside it",
+"definition": "A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "any colour, other than red, that achieves good tonal contrast",
+"role": "claim",
+"setting": "guidance path surface; some relaxation may be accepted in conservation areas and near listed buildings, after talks with local groups of vision impaired people (section 1.5.4)",
+"where": "6.2, PDF p. 71",
+"quote": "It can be any colour, other than red, that achieves good tonal contrast",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5292,
+"ref": "REF-01070",
+"subject": "contrast of a surface or edge with the floor beside it",
+"definition": "A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "any colour, other than red, that achieves good visual contrast with the surrounding area",
+"role": "claim",
+"setting": "corduroy surface; some relaxation may be accepted in conservation areas and near listed buildings, after talks with local groups of vision impaired people (section 1.5.4)",
+"where": "3.2, PDF p. 44",
+"quote": "It is normally buff coloured, but can be any colour, other than red, that achieves good visual contrast with the surrounding area.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5293,
+"ref": "REF-01070",
+"subject": "contrast of a surface or edge with the floor beside it",
+"definition": "A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "any colour, other than red, that achieves good tonal and colour contrast with the surrounding area",
+"role": "claim",
+"setting": "lozenge surface at the edge of on-street tram and light rail platforms; some relaxation may be accepted in conservation areas and near listed buildings, after talks with local groups of vision impaired people (section 1.5.4)",
+"where": "4.2, PDF p. 52",
+"quote": "It is normally buff coloured, but can be any colour, other than red, that achieves good tonal and colour contrast with the surrounding area.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5295,
+"ref": "REF-01070",
+"subject": "contrast of a surface or edge with the floor beside it",
+"definition": "A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "any colour, other than red, that achieves good tonal and colour contrast with the surrounding area",
+"role": "claim",
+"setting": "bars at a path divided between walking and cycling; some relaxation may be accepted in conservation areas and near listed buildings, after talks with local groups of vision impaired people (section 1.5.4)",
+"where": "5.2, PDF p. 56",
+"quote": "It is normally buff coloured, but can be any colour, other than red, that achieves good tonal and colour contrast with the surrounding area.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5296,
+"ref": "REF-01070",
+"subject": "contrast of a surface or edge with the floor beside it",
+"definition": "A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "any colour other than red but should provide good tonal contrast with the materials used for the platform and platform edge",
+"role": "claim",
+"setting": "warning surface at the edge of off-street railway, underground and tram platforms; some relaxation may be accepted in conservation areas and near listed buildings, after talks with local groups of vision impaired people (section 1.5.4)",
+"where": "7.2, PDF p. 76",
+"quote": "It can be any colour other than red but should provide good tonal contrast with the materials used for the platform and platform edge.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+}
+]

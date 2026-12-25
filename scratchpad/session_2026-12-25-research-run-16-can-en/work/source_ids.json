@@ -79,6 +79,16 @@
 "field": "publisher",
 "was": null,
 "now": "MDPI AG"
+},
+{
+"field": "pages",
+"was": null,
+"now": "489"
+},
+{
+"field": "issn",
+"was": null,
+"now": "2075-5309"
 }
 ],
 "dry_run": false

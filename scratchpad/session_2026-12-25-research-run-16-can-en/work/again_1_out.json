@@ -1,0 +1,206 @@
+{
+ "rows": [
+  {
+   "id": 5062,
+   "ok": true
+  },
+  {
+   "id": 5064,
+   "ok": true
+  },
+  {
+   "id": 5065,
+   "ok": true
+  },
+  {
+   "id": 5073,
+   "ok": true
+  },
+  {
+   "id": 5076,
+   "ok": true
+  },
+  {
+   "id": 5084,
+   "ok": true
+  },
+  {
+   "id": 5095,
+   "ok": true
+  },
+  {
+   "id": 5100,
+   "ok": true
+  },
+  {
+   "id": 5112,
+   "ok": true
+  },
+  {
+   "id": 5117,
+   "ok": true
+  },
+  {
+   "id": 5119,
+   "ok": true
+  },
+  {
+   "id": 5122,
+   "ok": true
+  },
+  {
+   "id": 5148,
+   "ok": true
+  },
+  {
+   "id": 5149,
+   "ok": true
+  },
+  {
+   "id": 5150,
+   "ok": true
+  },
+  {
+   "id": 5169,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'Railway platform' leaves out a kind of platform. The section's opening (7.1, PDF p. 76) says the surface is for 'all off-street rail platforms, including heavy rail platforms, underground platforms and off-street tram or other LRT platforms'.",
+     "correct": "warning surface along the whole off-street railway, underground or tram platform; found to be enough in stations, the guidance does not say how; it assumes that people take a step back when they feel the surface"
+    }
+   ]
+  },
+  {
+   "id": 5175,
+   "ok": true
+  },
+  {
+   "id": 5200,
+   "ok": true
+  },
+  {
+   "id": 5201,
+   "ok": true
+  },
+  {
+   "id": 5204,
+   "ok": true
+  },
+  {
+   "id": 5211,
+   "ok": true
+  },
+  {
+   "id": 5212,
+   "ok": true
+  },
+  {
+   "id": 5215,
+   "ok": true
+  },
+  {
+   "id": 5220,
+   "ok": true
+  },
+  {
+   "id": 5225,
+   "ok": true
+  },
+  {
+   "id": 5228,
+   "ok": true
+  },
+  {
+   "id": 5232,
+   "ok": true
+  },
+  {
+   "id": 5236,
+   "ok": true
+  },
+  {
+   "id": 5241,
+   "ok": true
+  },
+  {
+   "id": 5243,
+   "ok": true
+  },
+  {
+   "id": 5248,
+   "ok": true
+  },
+  {
+   "id": 5249,
+   "ok": true
+  },
+  {
+   "id": 5250,
+   "ok": true
+  },
+  {
+   "id": 5251,
+   "ok": true
+  },
+  {
+   "id": 5256,
+   "ok": true
+  },
+  {
+   "id": 5257,
+   "ok": true
+  },
+  {
+   "id": 5259,
+   "ok": true
+  },
+  {
+   "id": 5265,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "The quoted sentence names its source itself ('Drawing from autism-friendly environment guidelines') and the setting says the same, but the cell is empty; rows 5272, 5273 and 5283 of the same section hold it. The role stays claim.",
+     "correct": "guidelines for autism-friendly buildings"
+    }
+   ]
+  },
+  {
+   "id": 5266,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "The quoted sentence names its source itself ('Drawing from autism-friendly environment guidelines') and the setting says the same, but the cell is empty; rows 5272, 5273 and 5283 of the same section hold it. The role stays claim.",
+     "correct": "guidelines for autism-friendly buildings"
+    }
+   ]
+  },
+  {
+   "id": 5272,
+   "ok": true
+  },
+  {
+   "id": 5273,
+   "ok": true
+  },
+  {
+   "id": 5277,
+   "ok": true
+  },
+  {
+   "id": 5282,
+   "ok": true
+  },
+  {
+   "id": 5283,
+   "ok": true
+  },
+  {
+   "id": 5286,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

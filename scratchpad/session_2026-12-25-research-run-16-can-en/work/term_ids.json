@@ -230,65 +230,71 @@
 "created_by_session": "session_2026-12-25-research-run-16-can-en",
 "dry_run": false
 },
-"t.red blister surface.obs": {
+"both.obs": {
 "observation_id": 1292,
 "created": true,
 "verbatim": "scoped"
 },
-"t.red blister surface.adj": {
+"both.term": {
+"term_id": "TERM-545",
+"canonical_en": "crossing point on the other side of the street",
 "adjudication_id": 1312,
+"from_surface_form": "crossing point on the other side of the street",
+"from_ref_id": "REF-01070",
+"form_id": 3440,
+"form": "crossing point on the other side of the street",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"both.decl": {
+"term_id": "TERM-545",
+"canonical_en": "crossing point on the other side of the street",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-25-research-run-16-can-en",
+"dry_run": false
+},
+"ents.obs": {
+"observation_id": 1293,
+"created": true,
+"verbatim": "scoped"
+},
+"ents.term": {
+"term_id": "TERM-546",
+"canonical_en": "multiple entrances and exits",
+"adjudication_id": 1313,
+"from_surface_form": "multiple entrances and exits",
+"from_ref_id": "REF-01215",
+"form_id": 3441,
+"form": "multiple entrances and exits",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"ents.decl": {
+"term_id": "TERM-546",
+"canonical_en": "multiple entrances and exits",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-25-research-run-16-can-en",
+"dry_run": false
+},
+"t.red blister surface.obs": {
+"observation_id": 1294,
+"created": true,
+"verbatim": "scoped"
+},
+"t.red blister surface.adj": {
+"adjudication_id": 1314,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
 "t.red blister surface.alias": {
 "term_id": "TERM-010",
 "alias": "blister surface",
-"language": "en",
-"route": "observation",
-"form_id": 3440,
-"alias_type": "NARROWER",
-"jurisdiction": "GBR",
-"attestation": "other_source",
-"also_an_alias_of": [],
-"seed_matches": [],
-"dry_run": false
-},
-"t.cord corduroy surface.obs": {
-"observation_id": 1293,
-"created": true,
-"verbatim": "scoped"
-},
-"t.cord corduroy surface.adj": {
-"adjudication_id": 1313,
-"outcome": "NAMES-EXISTING",
-"contested": false
-},
-"t.cord corduroy surface.alias": {
-"term_id": "TERM-010",
-"alias": "corduroy surface",
-"language": "en",
-"route": "observation",
-"form_id": 3441,
-"alias_type": "NARROWER",
-"jurisdiction": "GBR",
-"attestation": "other_source",
-"also_an_alias_of": [],
-"seed_matches": [],
-"dry_run": false
-},
-"t.lozset lozenge surface.obs": {
-"observation_id": 1294,
-"created": true,
-"verbatim": "scoped"
-},
-"t.lozset lozenge surface.adj": {
-"adjudication_id": 1314,
-"outcome": "NAMES-EXISTING",
-"contested": false
-},
-"t.lozset lozenge surface.alias": {
-"term_id": "TERM-010",
-"alias": "lozenge surface",
 "language": "en",
 "route": "observation",
 "form_id": 3442,
@@ -299,19 +305,19 @@
 "seed_matches": [],
 "dry_run": false
 },
-"t.gpwhy guidance path surface.obs": {
+"t.cord corduroy surface.obs": {
 "observation_id": 1295,
 "created": true,
 "verbatim": "scoped"
 },
-"t.gpwhy guidance path surface.adj": {
+"t.cord corduroy surface.adj": {
 "adjudication_id": 1315,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"t.gpwhy guidance path surface.alias": {
+"t.cord corduroy surface.alias": {
 "term_id": "TERM-010",
-"alias": "guidance path surface",
+"alias": "corduroy surface",
 "language": "en",
 "route": "observation",
 "form_id": 3443,
@@ -322,65 +328,65 @@
 "seed_matches": [],
 "dry_run": false
 },
-"t.refno refuges.obs": {
+"t.lozset lozenge surface.obs": {
 "observation_id": 1296,
 "created": true,
 "verbatim": "scoped"
 },
-"t.refno refuges.adj": {
+"t.lozset lozenge surface.adj": {
 "adjudication_id": 1316,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"t.lozset lozenge surface.alias": {
+"term_id": "TERM-010",
+"alias": "lozenge surface",
+"language": "en",
+"route": "observation",
+"form_id": 3444,
+"alias_type": "NARROWER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"t.gpwhy guidance path surface.obs": {
+"observation_id": 1297,
+"created": true,
+"verbatim": "scoped"
+},
+"t.gpwhy guidance path surface.adj": {
+"adjudication_id": 1317,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"t.gpwhy guidance path surface.alias": {
+"term_id": "TERM-010",
+"alias": "guidance path surface",
+"language": "en",
+"route": "observation",
+"form_id": 3445,
+"alias_type": "NARROWER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"t.refno refuges.obs": {
+"observation_id": 1298,
+"created": true,
+"verbatim": "scoped"
+},
+"t.refno refuges.adj": {
+"adjudication_id": 1318,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
 "t.refno refuges.alias": {
 "term_id": "TERM-197",
 "alias": "refuges",
-"language": "en",
-"route": "observation",
-"form_id": 3444,
-"alias_type": "SYNONYM",
-"jurisdiction": "GBR",
-"attestation": "other_source",
-"also_an_alias_of": [],
-"seed_matches": [],
-"dry_run": false
-},
-"t.up6 dropped kerb.obs": {
-"observation_id": 1297,
-"created": true,
-"verbatim": "scoped"
-},
-"t.up6 dropped kerb.adj": {
-"adjudication_id": 1317,
-"outcome": "NAMES-EXISTING",
-"contested": false
-},
-"t.up6 dropped kerb.alias": {
-"term_id": "TERM-335",
-"alias": "dropped kerb",
-"language": "en",
-"route": "observation",
-"form_id": 3445,
-"alias_type": "BROADER",
-"jurisdiction": "GBR",
-"attestation": "other_source",
-"also_an_alias_of": [],
-"seed_matches": [],
-"dry_run": false
-},
-"t.flush kerb upstand.obs": {
-"observation_id": 1298,
-"created": true,
-"verbatim": "scoped"
-},
-"t.flush kerb upstand.adj": {
-"adjudication_id": 1318,
-"outcome": "NAMES-EXISTING",
-"contested": false
-},
-"t.flush kerb upstand.alias": {
-"term_id": "TERM-172",
-"alias": "kerb upstand",
 "language": "en",
 "route": "observation",
 "form_id": 3446,
@@ -391,13 +397,59 @@
 "seed_matches": [],
 "dry_run": false
 },
-"t.xov upstand.obs": {
+"t.up6 dropped kerb.obs": {
 "observation_id": 1299,
 "created": true,
 "verbatim": "scoped"
 },
-"t.xov upstand.adj": {
+"t.up6 dropped kerb.adj": {
 "adjudication_id": 1319,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"t.up6 dropped kerb.alias": {
+"term_id": "TERM-335",
+"alias": "dropped kerb",
+"language": "en",
+"route": "observation",
+"form_id": 3447,
+"alias_type": "BROADER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"t.flush kerb upstand.obs": {
+"observation_id": 1300,
+"created": true,
+"verbatim": "scoped"
+},
+"t.flush kerb upstand.adj": {
+"adjudication_id": 1320,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"t.flush kerb upstand.alias": {
+"term_id": "TERM-172",
+"alias": "kerb upstand",
+"language": "en",
+"route": "observation",
+"form_id": 3448,
+"alias_type": "SYNONYM",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"t.xov upstand.obs": {
+"observation_id": 1301,
+"created": true,
+"verbatim": "scoped"
+},
+"t.xov upstand.adj": {
+"adjudication_id": 1321,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
@@ -406,7 +458,7 @@
 "alias": "upstand",
 "language": "en",
 "route": "observation",
-"form_id": 3447,
+"form_id": 3449,
 "alias_type": "SYNONYM",
 "jurisdiction": "GBR",
 "attestation": "other_source",
@@ -415,64 +467,18 @@
 "dry_run": false
 },
 "t.push crossing point.obs": {
-"observation_id": 1300,
+"observation_id": 1302,
 "created": true,
 "verbatim": "scoped"
 },
 "t.push crossing point.adj": {
-"adjudication_id": 1320,
+"adjudication_id": 1322,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
 "t.push crossing point.alias": {
 "term_id": "TERM-336",
 "alias": "crossing point",
-"language": "en",
-"route": "observation",
-"form_id": 3448,
-"alias_type": "BROADER",
-"jurisdiction": "GBR",
-"attestation": "other_source",
-"also_an_alias_of": [],
-"seed_matches": [],
-"dry_run": false
-},
-"t.away8 crossings are provided away from junctions.obs": {
-"observation_id": 1301,
-"created": true,
-"verbatim": "scoped"
-},
-"t.away8 crossings are provided away from junctions.adj": {
-"adjudication_id": 1321,
-"outcome": "NAMES-EXISTING",
-"contested": false
-},
-"t.away8 crossings are provided away from junctions.alias": {
-"term_id": "TERM-533",
-"alias": "crossings are provided away from junctions",
-"language": "en",
-"route": "observation",
-"form_id": 3449,
-"alias_type": "NARROWER",
-"jurisdiction": "GBR",
-"attestation": "other_source",
-"also_an_alias_of": [],
-"seed_matches": [],
-"dry_run": false
-},
-"t.dctl depth.obs": {
-"observation_id": 1302,
-"created": true,
-"verbatim": "scoped"
-},
-"t.dctl depth.adj": {
-"adjudication_id": 1322,
-"outcome": "NAMES-EXISTING",
-"contested": false
-},
-"t.dctl depth.alias": {
-"term_id": "TERM-414",
-"alias": "depth",
 "language": "en",
 "route": "observation",
 "form_id": 3450,
@@ -483,19 +489,19 @@
 "seed_matches": [],
 "dry_run": false
 },
-"t.tap tapping rails.obs": {
+"t.away8 crossings are provided away from junctions.obs": {
 "observation_id": 1303,
 "created": true,
 "verbatim": "scoped"
 },
-"t.tap tapping rails.adj": {
+"t.away8 crossings are provided away from junctions.adj": {
 "adjudication_id": 1323,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"t.tap tapping rails.alias": {
-"term_id": "TERM-246",
-"alias": "tapping rails",
+"t.away8 crossings are provided away from junctions.alias": {
+"term_id": "TERM-533",
+"alias": "crossings are provided away from junctions",
 "language": "en",
 "route": "observation",
 "form_id": 3451,
@@ -506,13 +512,59 @@
 "seed_matches": [],
 "dry_run": false
 },
-"t.sthr intermediate landings.obs": {
+"t.dctl depth.obs": {
 "observation_id": 1304,
 "created": true,
 "verbatim": "scoped"
 },
-"t.sthr intermediate landings.adj": {
+"t.dctl depth.adj": {
 "adjudication_id": 1324,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"t.dctl depth.alias": {
+"term_id": "TERM-414",
+"alias": "depth",
+"language": "en",
+"route": "observation",
+"form_id": 3452,
+"alias_type": "BROADER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"t.tap tapping rails.obs": {
+"observation_id": 1305,
+"created": true,
+"verbatim": "scoped"
+},
+"t.tap tapping rails.adj": {
+"adjudication_id": 1325,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"t.tap tapping rails.alias": {
+"term_id": "TERM-246",
+"alias": "tapping rails",
+"language": "en",
+"route": "observation",
+"form_id": 3453,
+"alias_type": "NARROWER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"t.sthr intermediate landings.obs": {
+"observation_id": 1306,
+"created": true,
+"verbatim": "scoped"
+},
+"t.sthr intermediate landings.adj": {
+"adjudication_id": 1326,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
@@ -521,7 +573,7 @@
 "alias": "intermediate landings",
 "language": "en",
 "route": "observation",
-"form_id": 3452,
+"form_id": 3454,
 "alias_type": "SYNONYM",
 "jurisdiction": "GBR",
 "attestation": "other_source",
@@ -530,64 +582,18 @@
 "dry_run": false
 },
 "t.stw steps.obs": {
-"observation_id": 1305,
+"observation_id": 1307,
 "created": true,
 "verbatim": "scoped"
 },
 "t.stw steps.adj": {
-"adjudication_id": 1325,
+"adjudication_id": 1327,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
 "t.stw steps.alias": {
 "term_id": "TERM-198",
 "alias": "steps",
-"language": "en",
-"route": "observation",
-"form_id": 3453,
-"alias_type": "SYNONYM",
-"jurisdiction": "GBR",
-"attestation": "other_source",
-"also_an_alias_of": [],
-"seed_matches": [],
-"dry_run": false
-},
-"t.dels central delineator strip.obs": {
-"observation_id": 1306,
-"created": true,
-"verbatim": "scoped"
-},
-"t.dels central delineator strip.adj": {
-"adjudication_id": 1326,
-"outcome": "NAMES-EXISTING",
-"contested": false
-},
-"t.dels central delineator strip.alias": {
-"term_id": "TERM-527",
-"alias": "central delineator strip",
-"language": "en",
-"route": "observation",
-"form_id": 3454,
-"alias_type": "NARROWER",
-"jurisdiction": "GBR",
-"attestation": "other_source",
-"also_an_alias_of": [],
-"seed_matches": [],
-"dry_run": false
-},
-"t.slip slip resistance.obs": {
-"observation_id": 1307,
-"created": true,
-"verbatim": "scoped"
-},
-"t.slip slip resistance.adj": {
-"adjudication_id": 1327,
-"outcome": "NAMES-EXISTING",
-"contested": false
-},
-"t.slip slip resistance.alias": {
-"term_id": "TERM-263",
-"alias": "slip resistance",
 "language": "en",
 "route": "observation",
 "form_id": 3455,
@@ -598,65 +604,65 @@
 "seed_matches": [],
 "dry_run": false
 },
-"q.buzz Entry systems.obs": {
+"t.dels central delineator strip.obs": {
 "observation_id": 1308,
 "created": true,
 "verbatim": "scoped"
 },
-"q.buzz Entry systems.adj": {
+"t.dels central delineator strip.adj": {
 "adjudication_id": 1328,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"t.dels central delineator strip.alias": {
+"term_id": "TERM-527",
+"alias": "central delineator strip",
+"language": "en",
+"route": "observation",
+"form_id": 3456,
+"alias_type": "NARROWER",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"t.slip slip resistance.obs": {
+"observation_id": 1309,
+"created": true,
+"verbatim": "scoped"
+},
+"t.slip slip resistance.adj": {
+"adjudication_id": 1329,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"t.slip slip resistance.alias": {
+"term_id": "TERM-263",
+"alias": "slip resistance",
+"language": "en",
+"route": "observation",
+"form_id": 3457,
+"alias_type": "SYNONYM",
+"jurisdiction": "GBR",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"q.buzz Entry systems.obs": {
+"observation_id": 1310,
+"created": true,
+"verbatim": "scoped"
+},
+"q.buzz Entry systems.adj": {
+"adjudication_id": 1330,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
 "q.buzz Entry systems.alias": {
 "term_id": "TERM-360",
 "alias": "Entry systems",
-"language": "en",
-"route": "observation",
-"form_id": 3456,
-"alias_type": "SYNONYM",
-"jurisdiction": "CAN",
-"attestation": "other_source",
-"also_an_alias_of": [],
-"seed_matches": [],
-"dry_run": false
-},
-"q.beds visual alarms.obs": {
-"observation_id": 1309,
-"created": true,
-"verbatim": "scoped"
-},
-"q.beds visual alarms.adj": {
-"adjudication_id": 1329,
-"outcome": "NAMES-EXISTING",
-"contested": false
-},
-"q.beds visual alarms.alias": {
-"term_id": "TERM-013",
-"alias": "visual alarms",
-"language": "en",
-"route": "observation",
-"form_id": 3457,
-"alias_type": "SYNONYM",
-"jurisdiction": "CAN",
-"attestation": "other_source",
-"also_an_alias_of": [],
-"seed_matches": [],
-"dry_run": false
-},
-"q.table Sightlines.obs": {
-"observation_id": 1310,
-"created": true,
-"verbatim": "scoped"
-},
-"q.table Sightlines.adj": {
-"adjudication_id": 1330,
-"outcome": "NAMES-EXISTING",
-"contested": false
-},
-"q.table Sightlines.alias": {
-"term_id": "TERM-482",
-"alias": "Sightlines",
 "language": "en",
 "route": "observation",
 "form_id": 3458,
@@ -667,42 +673,42 @@
 "seed_matches": [],
 "dry_run": false
 },
-"q.rvis visual announcements.obs": {
+"q.beds visual alarms.obs": {
 "observation_id": 1311,
 "created": true,
 "verbatim": "scoped"
 },
-"q.rvis visual announcements.adj": {
+"q.beds visual alarms.adj": {
 "adjudication_id": 1331,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"q.rvis visual announcements.alias": {
-"term_id": "TERM-128",
-"alias": "visual announcements",
+"q.beds visual alarms.alias": {
+"term_id": "TERM-013",
+"alias": "visual alarms",
 "language": "en",
 "route": "observation",
 "form_id": 3459,
-"alias_type": "NARROWER",
+"alias_type": "SYNONYM",
 "jurisdiction": "CAN",
 "attestation": "other_source",
 "also_an_alias_of": [],
 "seed_matches": [],
 "dry_run": false
 },
-"q.raud accessibility assessments.obs": {
+"q.table Sightlines.obs": {
 "observation_id": 1312,
 "created": true,
 "verbatim": "scoped"
 },
-"q.raud accessibility assessments.adj": {
+"q.table Sightlines.adj": {
 "adjudication_id": 1332,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"q.raud accessibility assessments.alias": {
-"term_id": "TERM-094",
-"alias": "accessibility assessments",
+"q.table Sightlines.alias": {
+"term_id": "TERM-482",
+"alias": "Sightlines",
 "language": "en",
 "route": "observation",
 "form_id": 3460,
@@ -713,19 +719,19 @@
 "seed_matches": [],
 "dry_run": false
 },
-"p.btn accessible buttons.obs": {
+"q.rvis visual announcements.obs": {
 "observation_id": 1313,
 "created": true,
 "verbatim": "scoped"
 },
-"p.btn accessible buttons.adj": {
+"q.rvis visual announcements.adj": {
 "adjudication_id": 1333,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"p.btn accessible buttons.alias": {
-"term_id": "TERM-130",
-"alias": "accessible buttons",
+"q.rvis visual announcements.alias": {
+"term_id": "TERM-128",
+"alias": "visual announcements",
 "language": "en",
 "route": "observation",
 "form_id": 3461,
@@ -736,22 +742,45 @@
 "seed_matches": [],
 "dry_run": false
 },
-"p.flush motion sensor flushers.obs": {
+"q.raud accessibility assessments.obs": {
 "observation_id": 1314,
 "created": true,
 "verbatim": "scoped"
 },
-"p.flush motion sensor flushers.adj": {
+"q.raud accessibility assessments.adj": {
 "adjudication_id": 1334,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"p.flush motion sensor flushers.alias": {
-"term_id": "TERM-405",
-"alias": "motion sensor flushers",
+"q.raud accessibility assessments.alias": {
+"term_id": "TERM-094",
+"alias": "accessibility assessments",
 "language": "en",
 "route": "observation",
 "form_id": 3462,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"p.btn accessible buttons.obs": {
+"observation_id": 1315,
+"created": true,
+"verbatim": "scoped"
+},
+"p.btn accessible buttons.adj": {
+"adjudication_id": 1335,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"p.btn accessible buttons.alias": {
+"term_id": "TERM-130",
+"alias": "accessible buttons",
+"language": "en",
+"route": "observation",
+"form_id": 3463,
 "alias_type": "NARROWER",
 "jurisdiction": "CAN",
 "attestation": "other_source",
@@ -760,12 +789,12 @@
 "dry_run": false
 },
 "p.brl braille.obs": {
-"observation_id": 1315,
+"observation_id": 1316,
 "created": true,
 "verbatim": "scoped"
 },
 "p.brl braille.adj": {
-"adjudication_id": 1335,
+"adjudication_id": 1336,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
@@ -774,7 +803,7 @@
 "alias": "braille",
 "language": "en",
 "route": "observation",
-"form_id": 3463,
+"form_id": 3464,
 "alias_type": "SYNONYM",
 "jurisdiction": "CAN",
 "attestation": "other_source",
@@ -783,41 +812,18 @@
 "dry_run": false
 },
 "p.dimr dimmer switches.obs": {
-"observation_id": 1316,
+"observation_id": 1317,
 "created": true,
 "verbatim": "scoped"
 },
 "p.dimr dimmer switches.adj": {
-"adjudication_id": 1336,
+"adjudication_id": 1337,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
 "p.dimr dimmer switches.alias": {
 "term_id": "TERM-159",
 "alias": "dimmer switches",
-"language": "en",
-"route": "observation",
-"form_id": 3464,
-"alias_type": "NARROWER",
-"jurisdiction": "CAN",
-"attestation": "other_source",
-"also_an_alias_of": [],
-"seed_matches": [],
-"dry_run": false
-},
-"p.led pelmet lighting.obs": {
-"observation_id": 1317,
-"created": true,
-"verbatim": "scoped"
-},
-"p.led pelmet lighting.adj": {
-"adjudication_id": 1337,
-"outcome": "NAMES-EXISTING",
-"contested": false
-},
-"p.led pelmet lighting.alias": {
-"term_id": "TERM-280",
-"alias": "pelmet lighting",
 "language": "en",
 "route": "observation",
 "form_id": 3465,
@@ -828,42 +834,42 @@
 "seed_matches": [],
 "dry_run": false
 },
-"p.led fluorescent artificial lights.obs": {
+"p.led pelmet lighting.obs": {
 "observation_id": 1318,
 "created": true,
 "verbatim": "scoped"
 },
-"p.led fluorescent artificial lights.adj": {
+"p.led pelmet lighting.adj": {
 "adjudication_id": 1338,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"p.led fluorescent artificial lights.alias": {
-"term_id": "TERM-228",
-"alias": "fluorescent artificial lights",
+"p.led pelmet lighting.alias": {
+"term_id": "TERM-280",
+"alias": "pelmet lighting",
 "language": "en",
 "route": "observation",
 "form_id": 3466,
-"alias_type": "SYNONYM",
+"alias_type": "NARROWER",
 "jurisdiction": "CAN",
 "attestation": "other_source",
 "also_an_alias_of": [],
 "seed_matches": [],
 "dry_run": false
 },
-"p.flick flickering.obs": {
+"p.led fluorescent artificial lights.obs": {
 "observation_id": 1319,
 "created": true,
 "verbatim": "scoped"
 },
-"p.flick flickering.adj": {
+"p.led fluorescent artificial lights.adj": {
 "adjudication_id": 1339,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"p.flick flickering.alias": {
-"term_id": "TERM-162",
-"alias": "flickering",
+"p.led fluorescent artificial lights.alias": {
+"term_id": "TERM-228",
+"alias": "fluorescent artificial lights",
 "language": "en",
 "route": "observation",
 "form_id": 3467,
@@ -874,19 +880,19 @@
 "seed_matches": [],
 "dry_run": false
 },
-"p.wsec wayfinding.obs": {
+"p.flick flickering.obs": {
 "observation_id": 1320,
 "created": true,
 "verbatim": "scoped"
 },
-"p.wsec wayfinding.adj": {
+"p.flick flickering.adj": {
 "adjudication_id": 1340,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
-"p.wsec wayfinding.alias": {
-"term_id": "TERM-028",
-"alias": "wayfinding",
+"p.flick flickering.alias": {
+"term_id": "TERM-162",
+"alias": "flickering",
 "language": "en",
 "route": "observation",
 "form_id": 3468,
@@ -897,13 +903,36 @@
 "seed_matches": [],
 "dry_run": false
 },
-"p.map maps and directories.obs": {
+"p.wsec wayfinding.obs": {
 "observation_id": 1321,
 "created": true,
 "verbatim": "scoped"
 },
-"p.map maps and directories.adj": {
+"p.wsec wayfinding.adj": {
 "adjudication_id": 1341,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"p.wsec wayfinding.alias": {
+"term_id": "TERM-028",
+"alias": "wayfinding",
+"language": "en",
+"route": "observation",
+"form_id": 3469,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"p.map maps and directories.obs": {
+"observation_id": 1322,
+"created": true,
+"verbatim": "scoped"
+},
+"p.map maps and directories.adj": {
+"adjudication_id": 1342,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
@@ -912,7 +941,7 @@
 "alias": "maps and directories",
 "language": "en",
 "route": "observation",
-"form_id": 3469,
+"form_id": 3470,
 "alias_type": "BROADER",
 "jurisdiction": "CAN",
 "attestation": "other_source",
@@ -921,12 +950,12 @@
 "dry_run": false
 },
 "p.corn bevelled wall corners.obs": {
-"observation_id": 1322,
+"observation_id": 1323,
 "created": true,
 "verbatim": "scoped"
 },
 "p.corn bevelled wall corners.adj": {
-"adjudication_id": 1342,
+"adjudication_id": 1343,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
@@ -935,7 +964,7 @@
 "alias": "bevelled wall corners",
 "language": "en",
 "route": "observation",
-"form_id": 3470,
+"form_id": 3471,
 "alias_type": "NARROWER",
 "jurisdiction": "CAN",
 "attestation": "other_source",
@@ -944,41 +973,18 @@
 "dry_run": false
 },
 "p.rec reception desk.obs": {
-"observation_id": 1323,
+"observation_id": 1324,
 "created": true,
 "verbatim": "scoped"
 },
 "p.rec reception desk.adj": {
-"adjudication_id": 1343,
+"adjudication_id": 1344,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
 "p.rec reception desk.alias": {
 "term_id": "TERM-226",
 "alias": "reception desk",
-"language": "en",
-"route": "observation",
-"form_id": 3471,
-"alias_type": "SYNONYM",
-"jurisdiction": "CAN",
-"attestation": "other_source",
-"also_an_alias_of": [],
-"seed_matches": [],
-"dry_run": false
-},
-"p.vent ventilation.obs": {
-"observation_id": 1324,
-"created": true,
-"verbatim": "scoped"
-},
-"p.vent ventilation.adj": {
-"adjudication_id": 1344,
-"outcome": "NAMES-EXISTING",
-"contested": false
-},
-"p.vent ventilation.alias": {
-"term_id": "TERM-315",
-"alias": "ventilation",
 "language": "en",
 "route": "observation",
 "form_id": 3472,
@@ -989,13 +995,36 @@
 "seed_matches": [],
 "dry_run": false
 },
-"p.fifty sound level.obs": {
+"p.vent ventilation.obs": {
 "observation_id": 1325,
 "created": true,
 "verbatim": "scoped"
 },
-"p.fifty sound level.adj": {
+"p.vent ventilation.adj": {
 "adjudication_id": 1345,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"p.vent ventilation.alias": {
+"term_id": "TERM-315",
+"alias": "ventilation",
+"language": "en",
+"route": "observation",
+"form_id": 3473,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"p.fifty sound level.obs": {
+"observation_id": 1326,
+"created": true,
+"verbatim": "scoped"
+},
+"p.fifty sound level.adj": {
+"adjudication_id": 1346,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
@@ -1004,7 +1033,7 @@
 "alias": "sound level",
 "language": "en",
 "route": "observation",
-"form_id": 3473,
+"form_id": 3474,
 "alias_type": "BROADER",
 "jurisdiction": "CAN",
 "attestation": "other_source",
@@ -1013,21 +1042,21 @@
 "dry_run": false
 },
 "p.wcs signage on the walls beside the washroom entrances.obs": {
-"observation_id": 1326,
+"observation_id": 1327,
 "created": true,
 "verbatim": "scoped"
 },
 "p.wcs signage on the walls beside the washroom entrances.adj": {
-"adjudication_id": 1346,
+"adjudication_id": 1347,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
 "p.wcs signage on the walls beside the washroom entrances.alias": {
-"term_id": "TERM-377",
+"term_id": "TERM-233",
 "alias": "signage on the walls beside the washroom entrances",
 "language": "en",
 "route": "observation",
-"form_id": 3474,
+"form_id": 3475,
 "alias_type": "NARROWER",
 "jurisdiction": "CAN",
 "attestation": "other_source",
@@ -1036,41 +1065,18 @@
 "dry_run": false
 },
 "p.sgn readable typefaces.obs": {
-"observation_id": 1327,
+"observation_id": 1328,
 "created": true,
 "verbatim": "scoped"
 },
 "p.sgn readable typefaces.adj": {
-"adjudication_id": 1347,
+"adjudication_id": 1348,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
 "p.sgn readable typefaces.alias": {
 "term_id": "TERM-500",
 "alias": "readable typefaces",
-"language": "en",
-"route": "observation",
-"form_id": 3475,
-"alias_type": "SYNONYM",
-"jurisdiction": "CAN",
-"attestation": "other_source",
-"also_an_alias_of": [],
-"seed_matches": [],
-"dry_run": false
-},
-"p.urin urinals.obs": {
-"observation_id": 1328,
-"created": true,
-"verbatim": "scoped"
-},
-"p.urin urinals.adj": {
-"adjudication_id": 1348,
-"outcome": "NAMES-EXISTING",
-"contested": false
-},
-"p.urin urinals.alias": {
-"term_id": "TERM-446",
-"alias": "urinals",
 "language": "en",
 "route": "observation",
 "form_id": 3476,
@@ -1081,13 +1087,36 @@
 "seed_matches": [],
 "dry_run": false
 },
-"p.hall place to sit and rest.obs": {
+"p.urin urinals.obs": {
 "observation_id": 1329,
 "created": true,
 "verbatim": "scoped"
 },
-"p.hall place to sit and rest.adj": {
+"p.urin urinals.adj": {
 "adjudication_id": 1349,
+"outcome": "NAMES-EXISTING",
+"contested": false
+},
+"p.urin urinals.alias": {
+"term_id": "TERM-446",
+"alias": "urinals",
+"language": "en",
+"route": "observation",
+"form_id": 3477,
+"alias_type": "SYNONYM",
+"jurisdiction": "CAN",
+"attestation": "other_source",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"p.hall place to sit and rest.obs": {
+"observation_id": 1330,
+"created": true,
+"verbatim": "scoped"
+},
+"p.hall place to sit and rest.adj": {
+"adjudication_id": 1350,
 "outcome": "NAMES-EXISTING",
 "contested": false
 },
@@ -1096,7 +1125,7 @@
 "alias": "place to sit and rest",
 "language": "en",
 "route": "observation",
-"form_id": 3477,
+"form_id": 3478,
 "alias_type": "SYNONYM",
 "jurisdiction": "CAN",
 "attestation": "other_source",

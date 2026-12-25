@@ -1,0 +1,194 @@
+[
+{
+"id": 5158,
+"ref": "REF-01070",
+"subject": "contrast of a surface or edge with the floor beside it",
+"definition": "A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "any colour, other than red, that achieves good tonal contrast",
+"role": "claim",
+"setting": "guidance path surface; some relaxation may be accepted in conservation areas and near listed buildings, after talks with local groups of vision impaired people, never to red (section 1.5.4)",
+"where": "6.2, PDF p. 71",
+"quote": "It can be any colour, other than red, that achieves good tonal contrast",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5169,
+"ref": "REF-01070",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "400",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "warning surface along the whole off-street railway, underground or tram platform; found to be enough in stations, the guidance does not say how; it assumes that people take a step back when they feel the surface",
+"where": "7.4, PDF p. 78",
+"quote": "The surface should be installed to a depth of 400mm along the entire length of the platform, as this depth has been found to be sufficient in station environments.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5265,
+"ref": "REF-01215",
+"subject": "calm colour scheme",
+"definition": "Use of few and muted colours, without glaring or strongly contrasting ones, on the surfaces and furniture of a room or in its texts, board work and teaching material.",
+"value": "use soft, calming, and neutral colours, such as pastel cool shades for ceilings, walls, and floors",
+"role": "claim",
+"echo_of": "guidelines for autism-friendly buildings",
+"setting": "ceilings, walls and floors of public buildings; taken by the authors from guidelines for autistic people, not tested here; reds or oranges can be used at emergency fire exits, and yellow lines were found popular as signs that show the way",
+"where": "5.2, PDF p. 14",
+"quote": "Drawing from autism-friendly environment guidelines, it is recommended to use soft, calming, and neutral colours, such as pastel cool shades for ceilings, walls, and floors. Shiny, bright, or reflective colours should be avoided.",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles",
+"AUT (named_in_text): autism-friendly environment"
+]
+},
+{
+"id": 5266,
+"ref": "REF-01215",
+"subject": "low-reflection surface",
+"definition": "A floor, wall, furniture or glass surface that does not mirror images or throw back glare.",
+"value": "Shiny, bright, or reflective colours should be avoided",
+"role": "claim",
+"echo_of": "guidelines for autism-friendly buildings",
+"setting": "ceilings, walls and floors of public buildings; taken by the authors from guidelines for autistic people, not tested here; reds or oranges can be used at emergency fire exits, and yellow lines were found popular as signs that show the way",
+"where": "5.2, PDF p. 14",
+"quote": "Drawing from autism-friendly environment guidelines, it is recommended to use soft, calming, and neutral colours, such as pastel cool shades for ceilings, walls, and floors. Shiny, bright, or reflective colours should be avoided.",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles",
+"AUT (named_in_text): autism-friendly environment"
+]
+},
+{
+"id": 5291,
+"ref": "REF-01070",
+"subject": "crossing raised to the footway",
+"definition": "A street crossing on a part of the road raised to the height of the footway, so that nobody goes down a kerb.",
+"value": "the blister surface should be installed on the footway",
+"role": "claim",
+"setting": "road raised to the level of the footway to slow traffic; the layout is that of a controlled or an uncontrolled crossing, as the case may be; where a long stretch is raised, only at the main crossing points and not along its full length",
+"where": "2.5.5, PDF p. 39",
+"quote": "Where the carriageway has been raised to the level of the footway, the blister surface should be installed on the footway.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5292,
+"ref": "REF-01070",
+"subject": "contrast of a surface or edge with the floor beside it",
+"definition": "A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "any colour, other than red, that achieves good visual contrast with the surrounding area",
+"role": "claim",
+"setting": "corduroy surface; some relaxation may be accepted in conservation areas and near listed buildings, after talks with local groups of vision impaired people, never to red (section 1.5.4)",
+"where": "3.2, PDF p. 44",
+"quote": "It is normally buff coloured, but can be any colour, other than red, that achieves good visual contrast with the surrounding area.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5293,
+"ref": "REF-01070",
+"subject": "contrast of a surface or edge with the floor beside it",
+"definition": "A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "any colour, other than red, that achieves good tonal and colour contrast with the surrounding area",
+"role": "claim",
+"setting": "lozenge surface at the edge of on-street tram and light rail platforms; some relaxation may be accepted in conservation areas and near listed buildings, after talks with local groups of vision impaired people, never to red (section 1.5.4)",
+"where": "4.2, PDF p. 52",
+"quote": "It is normally buff coloured, but can be any colour, other than red, that achieves good tonal and colour contrast with the surrounding area.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5295,
+"ref": "REF-01070",
+"subject": "contrast of a surface or edge with the floor beside it",
+"definition": "A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "any colour, other than red, that achieves good tonal and colour contrast with the surrounding area",
+"role": "claim",
+"setting": "bars at a path divided between walking and cycling; some relaxation may be accepted in conservation areas and near listed buildings, after talks with local groups of vision impaired people, never to red (section 1.5.4)",
+"where": "5.2, PDF p. 56",
+"quote": "It is normally buff coloured, but can be any colour, other than red, that achieves good tonal and colour contrast with the surrounding area.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5296,
+"ref": "REF-01070",
+"subject": "contrast of a surface or edge with the floor beside it",
+"definition": "A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "any colour other than red but should provide good tonal contrast with the materials used for the platform and platform edge",
+"role": "claim",
+"setting": "warning surface at the edge of off-street railway, underground and tram platforms; some relaxation may be accepted in conservation areas and near listed buildings, after talks with local groups of vision impaired people, never to red (section 1.5.4)",
+"where": "7.2, PDF p. 76",
+"quote": "It can be any colour other than red but should provide good tonal contrast with the materials used for the platform and platform edge.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5297,
+"ref": "REF-01070",
+"subject": "pedestrian–vehicle segregation",
+"definition": "A way for people on foot that vehicles do not enter or cross.",
+"value": "shared use routes in streets with high pedestrian or cyclist flows should not be used",
+"role": "claim",
+"echo_of": "Local Transport Note 1/20",
+"setting": "paths shared by people on foot and cyclists; where it cannot be avoided, shared use may be right if well designed and where very few people walk",
+"where": "5, PDF p. 55",
+"quote": "shared use routes in streets with high pedestrian or cyclist flows should not be used. Where it cannot be avoided, shared use may be appropriate if well- designed and implemented and where pedestrian numbers are very low.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5303,
+"ref": "REF-01070",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "the route should avoid inspection covers, as they would interrupt the path",
+"role": "claim",
+"setting": "guidance path surface; wherever possible, and where not, the surface is laid into the cover",
+"where": "6.4, PDF p. 72",
+"quote": "wherever possible, the route should avoid inspection covers, as they would interrupt the path. Where this is not possible, the guidance path surface should be inlaid within the inspection cover",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger"
+]
+},
+{
+"id": 5310,
+"ref": "REF-01070",
+"subject": "footway free of obstacles",
+"definition": "A way for people on foot, beside a street or on a route to or in a building, on which one can move without going round things or crowds.",
+"value": "the removal or repositioning of obstacles, such as inappropriately sited street furniture",
+"role": "claim",
+"setting": "footway around the place where tactile paving is laid",
+"where": "1.5.1, PDF p. 10",
+"quote": "Hazards should be removed by, for example, the repair of uneven pavements and platforms and the removal or repositioning of obstacles, such as inappropriately sited street furniture.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see badly: a surface to be felt, a kerb, a contrast, light or braille by which they find the way and keep out of danger",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even way, a firm hold or a seat they can rise from"
+]
+},
+{
+"id": 5324,
+"ref": "REF-01215",
+"subject": "multiple entrances and exits",
+"definition": "A building has several ways in and out, so that people need not crowd at one.",
+"value": "Providing multiple entrances and exits assists in mitigating noise levels and socio-sensory barriers",
+"role": "finding",
+"echo_of": "Black and others 2022",
+"setting": "buildings, for less noise; from a review of design for autistic people, not tested here",
+"where": "5.2, PDF p. 15",
+"quote": "Providing multiple entrances and exits assists in mitigating noise levels and socio-sensory barriers [26].",
+"groups": [
+"ID (context): The study is on people with intellectual or developmental disabilities: light, sound, air or clutter that overwhelms or unsettles",
+"AUT (context): Taken by the authors from guidelines and studies on autistic people"
+]
+}
+]

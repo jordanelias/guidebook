@@ -2,7 +2,7 @@ from quotes import *; import sys
 sys.path[:0] = [R + "/scripts/research", R + "/scripts"]; import retrieval_log as rl
 nq = rl.normalise_quote; bad = n = 0
 num = lambda s: sorted(re.findall(r"\d+", s))
-for name, ref in (("rows_t", TP), ("rows_q", QW), ("rows_p", DD)):
+for name, ref in (("rows_t", TP), ("rows_q", QW), ("rows_p", DD), ("rows_u", TP), ("rows_v", DD), ("rows_w", QW)):
     raw = nq(open(f"{R}/retrieval-log/{F[ref]}", encoding="utf8").read()); seen = set()
     for x in rows(name):
         tag, cl, q = x[:3]

@@ -18,8 +18,7 @@ PM = [(TP, p, "No study population: guidance of the British transport department
  (DD, "BLIND", "The five participants had no disability that calls for an aid.", "MISMATCH", "What they say of braille and contrast is said partly on behalf of others."),
  (DD, "AUT", "No autistic people as such: guidelines and studies on autistic people, reviewed by the authors.", "PROXY", "The paper carries guidelines for autistic people over to people with other developmental disabilities and does not test them."),
  (DD, "LMB", "The five participants had no disability that calls for an aid.", "MISMATCH", "Remarks on heavy doors and a flush worked by hand are made on behalf of others."),
- (DD, "LPA", "The five participants had no disability that calls for an aid.", "MISMATCH", "One remark on a towel dispenser set too high, made on behalf of others."),
- (DD, "DEAF", "No deaf people took part.", "MISMATCH", "One figure on background noise for understanding speech in class, from the World Health Organization.")]
+ (DD, "LPA", "The five participants had no disability that calls for an aid.", "MISMATCH", "One remark on a towel dispenser set too high, made on behalf of others.")]
 if __name__ == "__main__":
     r = Run("scan_ids"); h = lambda f: hashlib.sha256(open(f, "rb").read()).hexdigest()
     for ref, pop, st, g, m in PM: r(f"pm {ref} {pop}", "add-population-match", "--ref-id", ref, "--target-population", pop, "--study-population", st, "--match-grade", g, "--mismatch-note", m)
