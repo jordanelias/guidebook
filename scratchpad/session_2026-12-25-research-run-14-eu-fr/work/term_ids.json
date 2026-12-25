@@ -2086,5 +2086,31 @@
 "reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
 "created_by_session": "session_2026-12-25-research-run-14-eu-fr",
 "dry_run": false
+},
+"prox.obs": {
+"observation_id": 1212,
+"created": true,
+"verbatim": "scoped"
+},
+"prox.term": {
+"term_id": "TERM-524",
+"canonical_en": "proximity to display systems",
+"adjudication_id": 1232,
+"from_surface_form": "proximity to display systems",
+"from_ref_id": "REF-01203",
+"form_id": 3361,
+"form": "proximity to display systems",
+"form_language": "en",
+"form_attestation": "other_source",
+"seed_matches": [],
+"dry_run": false
+},
+"prox.decl": {
+"term_id": "TERM-524",
+"canonical_en": "proximity to display systems",
+"declined": true,
+"reason": "A provision, present or absent or described by how it is made; it is not one quantity.",
+"created_by_session": "session_2026-12-25-research-run-14-eu-fr",
+"dry_run": false
 }
 }

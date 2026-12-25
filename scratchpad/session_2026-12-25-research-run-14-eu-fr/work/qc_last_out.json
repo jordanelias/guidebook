@@ -1,0 +1,36 @@
+{
+ "rows": [
+  {
+   "id": 33,
+   "ok": true
+  },
+  {
+   "id": 4308,
+   "ok": true
+  },
+  {
+   "id": 4695,
+   "ok": true
+  },
+  {
+   "id": 4696,
+   "ok": true
+  },
+  {
+   "id": 4697,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The words ask that nothing stand between a person and the display, so that they can come close to it. They say nothing of the height at which it can be read, nor of a person standing up, which is what 'information readable at standing eye level' means. No term now held says this (TERM-444 is floor space for a wheelchair, TERM-237 a way free of obstacles).",
+     "correct": "display that a person can come close to"
+    }
+   ]
+  },
+  {
+   "id": 4698,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

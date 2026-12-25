@@ -27818,5 +27818,41 @@
 "relation_ids": [],
 "siblings_for_this_subject": 5,
 "dry_run": false
+},
+"e.prox": {
+"extraction_id": 4699,
+"ref_id": "REF-01203",
+"parameter_id": null,
+"provision_term_id": "TERM-524",
+"lens": [
+{
+"link_id": 15947,
+"lens": "identity_code",
+"code": "BLIND"
+},
+{
+"link_id": 15948,
+"lens": "icf_code",
+"code": "b210"
+},
+{
+"link_id": 15949,
+"lens": "needs_code",
+"code": "A-NOSIGHT"
+}
+],
+"identities_proposed": [
+"BLIND"
+],
+"identities_written": [
+"BLIND"
+],
+"claim_type": "qualitative",
+"claimed_value": "unobstructed proximity to display systems",
+"figure_role": "claim",
+"comparator": null,
+"relation_ids": [],
+"siblings_for_this_subject": 0,
+"dry_run": false
 }
 }

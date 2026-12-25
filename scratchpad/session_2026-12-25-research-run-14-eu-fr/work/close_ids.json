@@ -1,0 +1,47 @@
+{
+"c981": {
+"closed": "GAP-981",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-25 02:18",
+"resolved_by_session": "session_2026-12-25-research-run-14-eu-fr",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal. The edge was held already; the loader no longer asks for it.",
+"dry_run": false
+},
+"c983": {
+"closed": "GAP-983",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-25 02:18",
+"resolved_by_session": "session_2026-12-25-research-run-14-eu-fr",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal. The gap was filed with --distinct-from.",
+"dry_run": false
+},
+"c984": {
+"closed": "GAP-984",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-25 02:18",
+"resolved_by_session": "session_2026-12-25-research-run-14-eu-fr",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal. The gap was filed with --distinct-from.",
+"dry_run": false
+},
+"c985": {
+"closed": "GAP-985",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-25 02:18",
+"resolved_by_session": "session_2026-12-25-research-run-14-eu-fr",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal. The call was made again with its arguments, by the loader.",
+"dry_run": false
+},
+"c986": {
+"closed": "GAP-986",
+"status": "CLOSED-FIXED",
+"resolved_at": "2026-12-25 02:18",
+"resolved_by_session": "session_2026-12-25-research-run-14-eu-fr",
+"resolution_kind": "reason",
+"resolution_ref": "A right refusal. The row stays preliminary: its source is not read whole.",
+"dry_run": false
+}
+}

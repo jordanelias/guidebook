@@ -1,0 +1,24 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-25-research-run-14-eu-fr",
+ "artifact": "sessions/session_2026-12-25-research-run-14-eu-fr.md",
+ "doctrine_sha": "963d3ee",
+ "rules_in_scope": ["adherence-logging-and-attestation"],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-25-research-run-14-eu-fr.md",
+   "reason": "The record covers one research run on the European Union in French: seventeen web searches, each planned before it was fired, three sources read whole and judged, two of them newly admitted, every row read by another instance, one independent critic (adversarial pass 39), and an adjudication by an instance that wrote none of the first rows, with every decision recorded."
+  }
+ },
+ "deviations": [
+  {"rule": "adherence-logging-and-attestation", "reason": "A search command of this session held a fragment of the owner's e-mail address, although the brief forbids it; it was masked in the log and the transcript before either was committed or pushed."},
+  {"rule": "adherence-logging-and-attestation", "reason": "One of the two admitted sources is in English, although the run was on the European Union in French; a French search listed it and it is the work of disabled people's organisations."},
+  {"rule": "adherence-logging-and-attestation", "reason": "Five cells that no verb reaches were changed by hand on the scratch copy, one logged line per cell, and reached the database by migration."},
+  {"rule": "adherence-logging-and-attestation", "reason": "All searches used one general web engine and were judged from titles; two publishers' sites refused this environment."},
+  {"rule": "adherence-logging-and-attestation", "reason": "The repairs were read by another instance but not by a second critic, and thirty of the forty-five settings of the earlier repair were read by nobody new."}
+ ],
+ "bias_direction": "Most rows come from one national decree that speaks above all of people in wheelchairs and people with impaired sight; little in it concerns people who are deaf, and nothing people with intellectual disability. The forum's paper widens this, and concerns railway stations only.",
+ "independent_reviewer_counterclaim": "The strongest objection is that figures the sources state were held only in words, under a reason that said there was no figure, and that a connection gave the width of a platform where the sources give the width of the free way beside its danger zone.",
+ "verdict": "DEVIATION-LOGGED"
+}

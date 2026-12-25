@@ -1,0 +1,91 @@
+[
+ {
+  "id": 33,
+  "ref": "REF-00997",
+  "subject": "ramp gradient",
+  "definition": "Slope of an accessible ramp expressed as ratio or percentage",
+  "value": "Assess the client’s/carer’s ability to propel the wheelchair over this gradient as some clients may require a less steep gradient",
+  "role": "claim",
+  "setting": "home environment (domiciliary equipment prescription)",
+  "where": "Ramp gradient",
+  "quote": "Assess the client’s/carer’s ability to propel the wheelchair over this gradient as some clients may require a less steep gradient.",
+  "groups": [
+   "MOB (carried): None"
+  ]
+ },
+ {
+  "id": 4308,
+  "ref": "REF-01032",
+  "subject": "step-free alternative to stairs",
+  "definition": "A ramp, lift, platform lift, stairlift or stair-climbing aid provided beside a stair or step.",
+  "value": "complementadas por rampas, ascensores ou plataformas elevatórias",
+  "role": "claim",
+  "setting": "buildings and, by 1.3.1 and 1.7.3, streets and bridges or underpasses for pedestrians, where a change of level cannot be avoided; a block of homes of fewer than five storeys and of not more than 11.5 m between floors in use may do without lifts or the like (3.2.1); stairs inside a home may stand without a ramp or lift (3.3.5), and so may those of an existing school where neither can be built, if one room of each kind can be reached without stairs (3.5.3)",
+  "where": "Anexo, 2.4.11, PDF p. 9",
+  "quote": "É recomendável que não existam escadas, mas quando uma mudança de nível for inevitável, podem existir escadas se forem complementadas por rampas, ascensores ou plataformas elevatórias.",
+  "english": "It is recommended that there be no stairs, but when a change of level is unavoidable, there may be stairs if they are complemented by ramps, lifts or lifting platforms.",
+  "groups": [
+   "MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+  ]
+ },
+ {
+  "id": 4695,
+  "ref": "REF-01203",
+  "subject": "tactile walking surface indicator",
+  "definition": "Ground surface detectable by foot or cane for guidance/warning",
+  "value": "remove this exception",
+  "role": "claim",
+  "setting": "ways without obstacles to and from the car parks of a railway station; today the regulation asks for no tactile guidance there",
+  "where": "Part 2, Route identification, PDF p. 15",
+  "quote": "it also says that this requirement does not apply to obstacle free routes to and from car parks. • EDF proposal: remove this exception.",
+  "groups": [
+   "BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+  ]
+ },
+ {
+  "id": 4696,
+  "ref": "REF-01203",
+  "subject": "low-reflection surface",
+  "definition": "A floor, wall, furniture or glass surface that does not mirror images or throw back glare.",
+  "value": "light is not reflected on their surface",
+  "role": "claim",
+  "setting": "displays of a railway station; to be explored; recommended, not required",
+  "where": "Part 2, Visual information in infrastructure, PDF p. 18",
+  "quote": "Explore requirements to ensure unobstructed proximity to display systems and that light is not reflected on their surface",
+  "groups": [
+   "BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+  ]
+ },
+ {
+  "id": 4697,
+  "ref": "REF-01203",
+  "subject": "information readable at standing eye level",
+  "definition": "Written information hangs or stands so that a person standing up can read it.",
+  "value": "unobstructed proximity to display systems",
+  "role": "claim",
+  "setting": "displays of a railway station; to be explored; recommended, not required",
+  "where": "Part 2, Visual information in infrastructure, PDF p. 18",
+  "quote": "Explore requirements to ensure unobstructed proximity to display systems and that light is not reflected on their surface",
+  "groups": [
+   "BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+  ]
+ },
+ {
+  "id": 4698,
+  "ref": "REF-01204",
+  "subject": "interval between repeated signs",
+  "definition": "Length of a route after which the sign that shows the way is repeated.",
+  "value": "100",
+  "unit": "m",
+  "comparator": "<=",
+  "role": "claim",
+  "setting": "signs along a long way to one part of a railway station; about this distance; recommended, not required",
+  "where": "2.4.11, PDF p. 19",
+  "quote": "Lorsqu’un cheminement conduisant à une zone spécifique est long, il est recommandé de répéter la signalétique à intervalles réguliers (environ tous les 100 m maximum) de manière à conforter les voyageurs.",
+  "english": "When a route leading to a specific area is long, it is recommended to repeat the signs at regular intervals (about every 100 m at most) so as to reassure passengers.",
+  "groups": [
+   "BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+   "ID (context): Concerns people for whom much, fast or changing information at once is hard to take in"
+  ]
+ }
+]
