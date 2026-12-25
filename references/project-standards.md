@@ -10668,7 +10668,7 @@ DATE: 2026-12-06 — owner answers, relayed in session and recorded on contact p
 
 ## Owner request 2026-12-25 — a research coverage dashboard, as an artifact kept current with the repository
 
-Said in one session, the second sentence while the work was under way:
+Said in one session, the last two quotations while the work was under way:
 
 > "Have Opus design a research coverage dashboard that will allow me to see at a glance what research has been performed with slugs/topics/searches referenced against jurisdictions and languages."
 
@@ -10678,8 +10678,10 @@ Said in one session, the second sentence while the work was under way:
 
 > "This may work as an artifact, and we need to ensure that it is automatically updated as things changed and that it retrieves data current to repository"
 
+> "We also need to be able to have high level overviews in addition to complements, and we need to ensure that we don't just publish all the tables but that we understand the intent of each pipeline stage and build an apparatus that allows us to clearly evaluate the state of each pipeline stage as a whole"
+
 **What this does.** It asks for a dashboard for the owner's own reading: a matrix of research coverage and sortable views of each stage's tables. It is not a book surface (`render`, owner 2026-08-27), and no generated file is committed.
 
-**Readings, each the recorder's and unratified.** (1) "sources retrieved" in a cell is the number of distinct sources admitted through the searches of that cell; results found and screened are shown when the cell is opened. (2) "automatically updated" cannot be met by the artifact alone: its page may not fetch from GitHub. It is met as far as it can be by sessions that rebuild the data from `main` and republish it (`/refresh-dashboard`, and a step of `/research-run`), so the page can be behind `main` until the next such session, and it shows the commit its data is from.
+**Readings, each the recorder's and unratified.** (1) "sources retrieved" in a cell is the number of distinct sources admitted through the searches of that cell; results found and screened are shown when the cell is opened. (2) "automatically updated" cannot be met by the artifact alone: its page may not fetch from GitHub. It is met as far as it can be by sessions that rebuild the data from `main` and republish it (`/refresh-dashboard`, and a step of `/research-run`), so the page can be behind `main` until the next such session, and it shows the commit its data is from. (3) "complements" is read as the detailed matrix and tables that accompany the overviews. (4) A stage is evaluated by measures of what it received, did, still owes, holds in doubt and passes on, each counted out of a stated whole, with no scores; what no column records is listed as unmeasurable rather than estimated.
 
 DATE: 2026-12-25 — owner request, relayed in session and recorded on contact per CLAUDE.md rule 0.

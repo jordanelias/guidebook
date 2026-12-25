@@ -209,13 +209,13 @@ const view = {rows: "topics", cols: "pair", stage: null};
 
 const STATES = {                               // state -> [mark, short name, what it means]
   admitted: [null, "Sources admitted", "Searched, and sources were admitted. The number counts them; a stronger shade means more."],
-  found: ["0", "Results, none admitted", "Searched. The search returned results and no source was admitted."],
+  found: ["0", "Results, no source linked", "Searched. Results came back and no admitted source is linked to these searches. Where a search logged an admission without saying which source, opening the cell shows it."],
   none: ["∅", "No results", "Searched. The search returned nothing."],
   followup: ["↳", "Not searched directly", "No search of its own. A source came from a list or a reference list, was met by the way, or was found by a search for something else."],
   failed: ["!", "Query did not work", "Tried only with a malformed query or in the wrong index. This says nothing about what exists."],
   notrun: ["×", "Did not run", "Attempted, but the search never ran."],
-  todo: ["·", "Not yet searched", "In the research scope, and no search has been logged."],
-  out: ["", "Not in scope, not searched", "Not a combination the research scope asks for now, and no search has been logged."],
+  todo: ["·", "Not yet searched", "In the research scope, and no search naming this jurisdiction and language has been logged. A search that names no jurisdiction has its own column."],
+  out: ["", "Not in scope, not searched", "Not a combination the research scope asks for now, and no search naming it has been logged."],
 };
 const mark = (st, n) => st === "admitted" ? num(n) : st === "followup" && n ? "↳" + num(n) : STATES[st][0];
 const shade = (st, n) => st === "admitted" ? (n < 2 ? "n1" : n < 5 ? "n2" : "n3") : "";
@@ -338,6 +338,8 @@ async function openCell(i, j) {
   const title = `${rowName(r)}: ${colName(c)}`;
   let html = `<p><b>${STATES[s][1]}${n ? `: ${num(n)}` : ""}.</b> ${STATES[s][2]}</p>`;
   if (of > 1) html += `<p>${num(done)} of ${num(of)} combinations of ${view.rows === "topics" ? "slug" : "parameter"}, jurisdiction and language searched.</p>`;
+  const unplaced = c.jur && c.lang ? r.cells.pair["|" + c.lang] : null;
+  if (s === "todo" && unplaced) html += `<p>${count(unplaced[3].length, "search", "searches")} in ${esc(language(c.lang))} for this row named no jurisdiction. They are in the column for searches that name none.</p>`;
   if (!ids.length) return show(title, html);
   show(title, html + "<p>Loading…</p>");
   let searches;
@@ -345,13 +347,14 @@ async function openCell(i, j) {
   catch (e) { return show(title, html + `<p>The searches could not be loaded (${esc(e.message)}). Check the connection and try again.</p>`); }
   const by = new Map(searches.map(x => [x.exec_id, x])), mine = ids.map(x => by.get(x)).reverse();
   if (r.units === 1 && c.pairs > 1) {
-    const own = x => view.rows === "topics" || String(x.parameter_id) === r.key;
+    const own = x => view.rows === "topics" || x.params.includes(r.key);
     const hit = new Set(mine.filter(x => x.kind === "searched" && own(x)).map(x => x.jur + "|" + x.lang));
     const left = C.scope.filter(([a, b]) => (c.group === "all" || (c.jur ? a === c.jur : b === c.lang)) && !hit.has(a + "|" + b));
     if (left.length) html += `<details><summary>Not yet searched: ${num(left.length)}</summary><p class="soft">${esc(left.map(([a, b]) => `${jurName(a)}, ${language(b)}`).join("; "))}</p></details>`;
   }
   const refs = [...new Set(mine.flatMap(x => x.refs))];
-  if (refs.length > n) html += `<p class="soft">These searches admitted ${num(refs.length)} sources in all; ${num(n)} of them reach this parameter.</p>`;
+  if (view.rows === "parameters" && r.units === 1) html += `<p class="soft">This cell counts sources admitted by a search for this parameter, and sources from other searches that have an extraction for it.</p>`;
+  if (refs.length > n) html += `<p class="soft">These searches admitted ${num(refs.length)} sources in all; ${num(n)} of them are counted in this cell.</p>`;
   else if (refs.length) html += `<details ${refs.length < 9 ? "open" : ""}><summary>${count(refs.length, "source")} admitted</summary>${refs.map(x => `<p>${sourceHTML(x)}</p>`).join("")}</details>`;
   let upto = 20;
   const draw = () => {

@@ -10,7 +10,8 @@ _COUNTED_ORIGINS, dbcore.NOT_SHOWN), all AS COMMITTED AT --ref, through `git arc
 working copy or a session branch cannot reach the page. The output is a pure function of that commit and the page source.
 
 HOW A SEARCH COUNTS (kind_of). `searched`: it ran (_SEARCH_RAN), was meant for its subject (_COUNTED_ORIGINS) and does not
-mine a source, the reading db.py next-run and unit-state take. `followup`: it ran, but only took a document from a list, met it
+mine a source (db.py's two definitions; its research queue asks more of a search before counting it, so the queue's
+measures and the matrix can differ). `followup`: it ran, but only took a document from a list, met it
 by the way, or followed a source's references; the pair was not searched by it. `failed`: malformed or in the wrong index.
 `notrun`: deferred. A cell takes the first of these it holds.
 
@@ -215,7 +216,9 @@ CHAINS = [
     ("Sources", "evidence_sources", [("Held", SOURCES), ("Verified", SOURCES + " AND verification_status = 'VERIFIED'"), ("Read in full", f"{SOURCES} AND {FULL}"),
                  ("With an extraction", SOURCES + " AND ref_id IN (SELECT ref_id FROM source_value_extractions WHERE retired_at IS NULL)"),
                  ("Covered: read, extracted, verified", f"{SOURCES} AND {COVERED}"), ("Supporting a specification in force", "SELECT ref_id FROM v_source_reach_all WHERE reaches = 1")]),
-    ("Parameters", "base_parameters", [("In use", PARAMETERS), ("Named by a search that ran", PARAMETERS + " AND parameter_id IN (SELECT parameter_id FROM search_executions se WHERE {ran})"),
+    ("Parameters", "base_parameters", [("In use", PARAMETERS), ("Searched for by a search that ran", PARAMETERS + " AND parameter_id IN (SELECT parameter_id FROM search_executions se WHERE {ran} "
+                        "UNION SELECT p.parameter_id FROM search_executions se JOIN search_execution_forms f USING (exec_id) JOIN term_aliases a USING (form_id) "
+                        "JOIN base_parameters p ON p.term_id = a.term_id WHERE {ran})"),
                     ("With an extraction", f"{PARAMETERS} AND {EXTRACTED}"), ("In a connection", f"{PARAMETERS} AND {CONNECTED}"),
                     ("Agreement of sources concluded", f"{PARAMETERS} AND " + ASSESSED.format(" WHERE c.status <> 'pending_assessment'")),
                     ("With a specification in force", f"{PARAMETERS} AND parameter_id IN (SELECT parameter_id FROM specifications WHERE retired_at IS NULL)"),
@@ -321,15 +324,16 @@ def topic_rows(searches, slugs, parameters, scope_pairs, set_aside):
 
 
 def parameter_rows(searches, parameters, reached, scope_pairs):
-    """A search belongs to the parameter it names, and, as a follow-up, to each parameter a source it admitted has a
-    live extraction for (reached: ref_id -> parameter ids)."""
+    """A search belongs to each parameter it was for (s["params"]: the one it names, and any whose recorded name it
+    used), and, as a follow-up, to each other parameter a source it admitted has a live extraction for (reached:
+    ref_id -> parameter ids)."""
     by_leaf = defaultdict(list)
     for s in searches:
-        named = s["parameter_id"] and str(s["parameter_id"])
+        named = set(s["params"])
         hit = {p for r in s["refs"] for p in reached.get(r, ())}
-        if named:
-            by_leaf[named].append((s, s["kind"], s["returned"], s["refs"], named))
-        for p in hit - {named}:
+        for p in s["params"]:
+            by_leaf[p].append((s, s["kind"], s["returned"], s["refs"], p))
+        for p in sorted(hit - named):
             by_leaf[p].append((s, "followup", True, [r for r in s["refs"] if p in reached.get(r, ())], None))
         if not named and not hit:
             by_leaf["none"].append((s, s["kind"], s["returned"], s["refs"], None))
@@ -483,6 +487,10 @@ def load_searches(conn, ran_sql, counted_origins, slug_of, param_of):
     refs, withdrawn = defaultdict(list), defaultdict(list)
     for a in rows_of(conn, "SELECT exec_id, ref_id, retired_at FROM search_admissions ORDER BY 1, 2"):
         (withdrawn if a["retired_at"] else refs)[a["exec_id"]].append(a["ref_id"])
+    fired = defaultdict(list)
+    for f in rows_of(conn, "SELECT x.exec_id, p.parameter_id FROM search_execution_forms x JOIN term_aliases a USING "
+                           "(form_id) JOIN base_parameters p USING (term_id) ORDER BY 1, 2"):
+        fired[f["exec_id"]].append(f["parameter_id"])
     out = rows_of(conn, f"SELECT se.*, {ran_sql} AS ran, COALESCE(b.parent_code, se.jurisdiction, '{NO_JUR}') AS jur, "
                         "UPPER(se.language) AS lang FROM search_executions se LEFT JOIN base_jurisdictions b "
                         "ON b.jurisdiction_code = se.jurisdiction ORDER BY se.exec_id")
@@ -490,6 +498,7 @@ def load_searches(conn, ran_sql, counted_origins, slug_of, param_of):
         s.update(refs=refs[s["exec_id"]], withdrawn=withdrawn[s["exec_id"]], slug=slug_of(s["slug"]), logged_slug=s["slug"],
                  parameter_id=param_of(s["parameter_id"]), kind=kind_of(s, counted_origins),
                  returned=s["results_found"] > 0 or s["results_admitted"] > 0)
+        s["params"] = sorted({str(param_of(p)) for p in (s["parameter_id"], *fired[s["exec_id"]]) if p})
     return out
 
 
@@ -525,21 +534,28 @@ def evaluate(conn, db, stage_ids, stage_map, coverage, scope):
         "Out of every slug in every jurisdiction and language in scope, not counting slugs set aside for now. Opens the coverage table.",
         whole["cells"]["pair"]["*"][2], whole["units"] * len(scope), True, go="coverage")
     left = db.next_run()["left"]        # "24 of 32": still to do, of all
-    for what, label in (("jurisdictions", "Jurisdictions finished in a main language"), ("topics", "Slugs finished in a language")):
+    for what, label, how in (
+            ("jurisdictions", "Pairs of jurisdiction and main language finished", "when each required kind of source has been searched for once in the "
+             "jurisdiction's own instruments. A jurisdiction with two main languages counts twice."),
+            ("topics", "Slugs finished in a language", "when each required kind of source has been searched for once for the slug in that language, "
+             "whatever country the search named or if it named none.")):
         todo, of = map(int, left[what].split(" of "))
-        add("research", DONE, label, "By the rule the research queue follows: finished when each required kind of source has been searched for once"
-            + (" in the jurisdiction's own instruments." if what == "jurisdictions" else ", counted for each slug in each language in scope."), of - todo, of, False)
-    units = db.worklist(limit=10 ** 9)
-    states = defaultdict(lambda: defaultdict(int))
-    for u in units["offered"]:
-        states[u["parameter_id"]][u["state"]] += 1
-    tally, every = defaultdict(int, units["state_counts"]), sum(units["state_counts"].values())
+        add("research", DONE, label, "By the rule the research queue follows: finished " + how, of - todo, of, False)
+    units = db._research_units(conn, db.research_config())     # every unit, finished and capped ones too
+    tally, states = defaultdict(int), defaultdict(lambda: [0, 0])      # parameter -> [with a name, without]
+    for u in units:
+        tally[u["state"]] += 1
+        states[u["parameter_id"]][not u["attested_forms_required"]] += 1
+    every, named = len(units), sum(with_name for with_name, _ in states.values())
     add("base", ON, "Combinations of parameter, jurisdiction and language with a name to search by",
-        "A written form of the parameter's name, found in a source in that language. Without one there is nothing sound to search with, and research cannot start.",
-        every - tally["no_vocabulary"], every, True, list={"heads": ["Parameter", "With a name", "Without"], "rows": [
-            [coverage["parameters"][str(p)], sum(s.values()) - s["no_vocabulary"], s["no_vocabulary"]] for p, s in states.items()]})
+        "A written form of the parameter's name, in that language, found in a source from that jurisdiction or tied to none. Without one the research "
+        "queue can only try a proposed wording or the topic's English label: what such a search finds counts, an empty result does not.",
+        named, every, True, list={"heads": ["Parameter", "With a name", "Without"], "rows": [
+            [coverage["parameters"][str(p)], *s] for p, s in states.items()]})
     add("research", ON, "Combinations of parameter, jurisdiction and language where searches stopped finding anything new",
-        "Your test for when research is done. " f"{tally['stopped_at_cap']:,} more were stopped at the limit on attempts.", tally["saturated"], every, False)
+        "Your test for when research is done. The queue counts only searches that used a name recorded from a source and saved their results, so the "
+        f"coverage table shows searches this measure does not count. {tally['stopped_at_cap']:,} more were stopped at the limit on attempts.",
+        tally["saturated"], every, False)
     pairs = rows_of(conn, "SELECT l.ref_id, count(*) AS n, sum(l.status = 'BLOCKED') AS blocked, sum(o.ref_id IS NOT NULL) AS owed "
                           "FROM v_scan_ledger l LEFT JOIN v_reading_owed o USING (ref_id, parameter_id) GROUP BY 1")
     add("evidence", OWED, "Pairs of source and parameter still to be read",
@@ -556,7 +572,7 @@ def evaluate(conn, db, stage_ids, stage_map, coverage, scope):
         counted(*m)
     counted("across", DOUBT, "Reviewers' objections still standing, every stage", "adversarial_findings",
             STANDING.format(" AND COALESCE(disposition, 'PROVISIONAL-DISPUTED') = 'PROVISIONAL-DISPUTED'", "1"), STANDING.format("", "1"),
-            STANDING_MEANS + " Some name no table, and so no stage.", True)
+            STANDING_MEANS + " Some name no table, or one that belongs to no single stage.", True)
     chains = [{"name": name, "table": table, "steps": [[label, len(ids(sql))] for label, sql in steps]} for name, table, steps in CHAINS]
     for (name, _, steps) in CHAINS:
         for label, sql in steps:
@@ -616,7 +632,7 @@ def build(conn, root, db, dbcore, commit):
         for r in rows_of(conn, "SELECT jurisdiction, language FROM lang_jur_map"))
 
     extent = [table_extent(t, st, T[t], retired_row) for t, st in shown.items()]
-    keep = ("exec_id", "jur", "logged_slug", "parameter_id", "jurisdiction", "lang", "query_text", "engine", "origin", "kind", "absence_class",
+    keep = ("exec_id", "jur", "logged_slug", "parameter_id", "params", "jurisdiction", "lang", "query_text", "engine", "origin", "kind", "absence_class",
             "deferred_reason", "results_found", "results_screened", "results_admitted", "refs", "withdrawn", "findings_note", "mined_ref_id")
     files = {
         "data/coverage.json": {
