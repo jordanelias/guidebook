@@ -1,0 +1,371 @@
+{
+ "rows": [
+  {
+   "id": 413,
+   "ok": true
+  },
+  {
+   "id": 414,
+   "ok": true
+  },
+  {
+   "id": 415,
+   "ok": true
+  },
+  {
+   "id": 416,
+   "ok": true
+  },
+  {
+   "id": 417,
+   "ok": true
+  },
+  {
+   "id": 418,
+   "ok": true
+  },
+  {
+   "id": 4700,
+   "ok": true
+  },
+  {
+   "id": 4701,
+   "ok": true
+  },
+  {
+   "id": 4702,
+   "ok": true
+  },
+  {
+   "id": 4703,
+   "ok": true
+  },
+  {
+   "id": 4704,
+   "ok": true
+  },
+  {
+   "id": 4705,
+   "ok": false,
+   "faults": [
+    {
+     "field": "where",
+     "problem": "The setting speaks also of people whose walking, arms or hands are impaired, and the group LMB rests on them; that is said only in 2.3.2 (PDF p. 14), where the same words stand again, not in 2.3.1.",
+     "correct": "2.3.1, PDF p. 12; 2.3.2, PDF p. 14"
+    }
+   ]
+  },
+  {
+   "id": 4706,
+   "ok": true
+  },
+  {
+   "id": 4707,
+   "ok": true
+  },
+  {
+   "id": 4708,
+   "ok": true
+  },
+  {
+   "id": 4709,
+   "ok": true
+  },
+  {
+   "id": 4710,
+   "ok": true
+  },
+  {
+   "id": 4711,
+   "ok": true
+  },
+  {
+   "id": 4712,
+   "ok": true
+  },
+  {
+   "id": 4713,
+   "ok": true
+  },
+  {
+   "id": 4714,
+   "ok": true
+  },
+  {
+   "id": 4715,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The condition is left out: special guide lines are laid only where there are no natural ones or these cannot be used; the squares, streets and terminals are examples of where that may be needed.",
+     "correct": "where there are no natural guide lines, or these cannot be used to find the way, for example because they do not lead to the main goals of the place; this may be so on large open squares, in pedestrian streets and in transport terminals; on platforms always"
+    }
+   ]
+  },
+  {
+   "id": 4716,
+   "ok": true
+  },
+  {
+   "id": 4717,
+   "ok": true
+  },
+  {
+   "id": 4718,
+   "ok": true
+  },
+  {
+   "id": 4719,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "The bracket '(ISO 21542)' closes the sentence on passing places of 1.8 x 2.0 m every 25 m; the source does not say that the width of 1.3 m comes from ISO 21542. Right for row 4720, not shown for this one.",
+     "correct": ""
+    },
+    {
+     "field": "setting",
+     "problem": "The exception of the same table is left out: at single points 1.0 m is the narrowest.",
+     "correct": "narrowest walking zone recommended, where few people walk; with passing places of 1.8 by 2.0 m every 25 m; at single points, for example beside a sign or an entrance step, 1.0 m is the least"
+    }
+   ]
+  },
+  {
+   "id": 4720,
+   "ok": true
+  },
+  {
+   "id": 4721,
+   "ok": true
+  },
+  {
+   "id": 4722,
+   "ok": true
+  },
+  {
+   "id": 4723,
+   "ok": true
+  },
+  {
+   "id": 4724,
+   "ok": true
+  },
+  {
+   "id": 4725,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The source asks for other routes to be considered and signed only where the slope is very great ('Ved meget store stigninger'), not wherever 1:25 cannot be reached.",
+     "correct": "ordinary footways and walking zones; in hilly places that exist already it cannot be reached everywhere, and where the slope is very great, other routes that keep to it should be considered and signed; built ramps have rules of their own"
+    }
+   ]
+  },
+  {
+   "id": 4726,
+   "ok": true
+  },
+  {
+   "id": 4727,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The words are about too great a slope across the footway, not about how firm or even the surface is; the parameter of row 4726 fits.",
+     "correct": "cross slope"
+    }
+   ]
+  },
+  {
+   "id": 4728,
+   "ok": true
+  },
+  {
+   "id": 4729,
+   "ok": true
+  },
+  {
+   "id": 4730,
+   "ok": true
+  },
+  {
+   "id": 4731,
+   "ok": true
+  },
+  {
+   "id": 4732,
+   "ok": true
+  },
+  {
+   "id": 4733,
+   "ok": true
+  },
+  {
+   "id": 4734,
+   "ok": true
+  },
+  {
+   "id": 4735,
+   "ok": true
+  },
+  {
+   "id": 4736,
+   "ok": true
+  },
+  {
+   "id": 4737,
+   "ok": true
+  },
+  {
+   "id": 4738,
+   "ok": true
+  },
+  {
+   "id": 4739,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'drawn from the road directorate's guide of 2013' is not said: the handbook only mentions that the guide also covers experience with disabled people, and makes this statement in a paragraph of its own without naming a source.",
+     "correct": "shared space: streets where people on foot, those who stay there and drivers share one level with no right of way"
+    }
+   ]
+  },
+  {
+   "id": 4740,
+   "ok": true
+  },
+  {
+   "id": 4741,
+   "ok": true
+  },
+  {
+   "id": 4742,
+   "ok": true
+  },
+  {
+   "id": 4743,
+   "ok": true
+  },
+  {
+   "id": 4744,
+   "ok": true
+  },
+  {
+   "id": 4745,
+   "ok": true
+  },
+  {
+   "id": 4746,
+   "ok": true
+  },
+  {
+   "id": 4747,
+   "ok": false,
+   "faults": [
+    {
+     "field": "english",
+     "problem": "'forskellige' is dropped (row 4748 renders the same sentence with it).",
+     "correct": "However, the method is not very well suited to measuring contrast between different surfaces that lie at the low end of the scale, as outdoor pavings typically do."
+    }
+   ]
+  },
+  {
+   "id": 4748,
+   "ok": true
+  },
+  {
+   "id": 4749,
+   "ok": true
+  },
+  {
+   "id": 4750,
+   "ok": true
+  },
+  {
+   "id": 4751,
+   "ok": true
+  },
+  {
+   "id": 4752,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Left out that three ribs, and so 20 cm, will not do in places with a high risk of injury such as railway platforms, where four ribs should always be used.",
+     "correct": "special guide line, measured to the outer side of the ribs; of three ribs; not in places with a high risk of injury to persons, such as railway platforms, where four ribs (26 cm) should always be used"
+    }
+   ]
+  },
+  {
+   "id": 4755,
+   "ok": true
+  },
+  {
+   "id": 4756,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "2.3.6",
+   "page": 14,
+   "quote": "Tydelig ikke-visuel adskillelse mellem fodgængere og kørende trafik",
+   "what": "blind people need a clear separation, not by sight, of people on foot and moving traffic; row 4710 holds only the need of people with impaired orientation"
+  },
+  {
+   "clause": "2.3.6",
+   "page": 14,
+   "quote": "Tydelig farvekontrast mellem forskellige trafikarealer • Tilstrækkelig belysning",
+   "what": "people with some sight left need clear colour contrast between the different traffic areas, and enough light"
+  },
+  {
+   "clause": "2.3.3",
+   "page": 14,
+   "quote": "Overskuelig og let forståelig indretning af vej- og byrum",
+   "what": "the same need as in row 4709, stated for people who hear badly; that row names only impaired orientation"
+  },
+  {
+   "clause": "2.3.1",
+   "page": 12,
+   "quote": "Rampe i bussen + kantsten ved busstoppested for lettere indstigning",
+   "what": "ramp in the bus and a kerb at the stop, for easier boarding"
+  },
+  {
+   "clause": "3.1.5",
+   "page": 23,
+   "quote": "idet der altid skal være mindst 1 sammenhængende chausséstensbånd",
+   "what": "wide Copenhagen footways with two or more rows of slabs side by side must always keep at least one unbroken band of setts, the guide line of blind people"
+  },
+  {
+   "clause": "3.2, below figure 3.9",
+   "page": 28,
+   "quote": "Naturlige ledelinjer anbefales heller ikke på stationer og togperroner.",
+   "what": "natural guide lines are not recommended at stations and on platforms"
+  },
+  {
+   "clause": "3.2.1",
+   "page": 28,
+   "quote": "Hvis husmure anvendes som ledelinje, skal det sikres, at der ikke parkeres cykler op ad dem.",
+   "what": "house walls used as a guide line must be kept free of parked cycles"
+  },
+  {
+   "clause": "3.2.1",
+   "page": 28,
+   "quote": "1-2 rækker chaussésten alene kan ikke udgøre en naturlig ledelinje",
+   "what": "one or two rows of setts alone cannot be a natural guide line, only together with wide slabs"
+  },
+  {
+   "clause": "3.1.7",
+   "page": 26,
+   "quote": "er det vigtigt at skabe en \"kørebane\", som også er en del af gangarealet, mens \"fortovet\" eller ”safe space” er en del af gaderummet, hvor fodgængere kan føle sig sikre på ikke at møde kørende trafik.",
+   "what": "shared space: a part where people on foot can be sure of meeting no moving traffic"
+  },
+  {
+   "clause": "8.2 (not a page of these rows; bears on 4718, 4719 and 4721)",
+   "page": 84,
+   "quote": "Gangbanen bør min. være 1,5 m på kritiske steder dog punktvis 1,0 m.",
+   "what": "the checklist asks for at least 1.5 m, 1.0 m at single critical points, where 3.1.1 allows 1.3 m with little traffic: the handbook disagrees with itself; GAP g2 of post.py does not name it"
+  }
+ ]
+}

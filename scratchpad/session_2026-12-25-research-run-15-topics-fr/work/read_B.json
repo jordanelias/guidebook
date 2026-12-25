@@ -1,0 +1,609 @@
+[
+{
+"id": 4753,
+"ref": "REF-01072",
+"subject": "width of unbroken even paving",
+"definition": "Width of the band of a way that is paved evenly and without a break, on which wheels run, whatever the free width of the way.",
+"value": "80",
+"unit": "cm",
+"comparator": ">=",
+"role": "claim",
+"setting": "beside a special guide line in the middle of a walking zone, so that a blind person is not misled by other paving and wheelchair users can pass along the line; on one side of the line",
+"where": "3.2.4, PDF p. 31",
+"quote": "Der bør være jævn belægning på mindst 80 cm på den ene side og 50 cm på den anden side af ledelinjen",
+"english": "There should be even paving of at least 80 cm on one side and 50 cm on the other side of the guide line",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4754,
+"ref": "REF-01072",
+"subject": "width of unbroken even paving",
+"definition": "Width of the band of a way that is paved evenly and without a break, on which wheels run, whatever the free width of the way.",
+"value": "50",
+"unit": "cm",
+"comparator": ">=",
+"role": "claim",
+"setting": "beside a special guide line in the middle of a walking zone, so that a blind person is not misled by other paving and wheelchair users can pass along the line; on the other side of the line",
+"where": "3.2.4, PDF p. 31",
+"quote": "Der bør være jævn belægning på mindst 80 cm på den ene side og 50 cm på den anden side af ledelinjen",
+"english": "There should be even paving of at least 80 cm on one side and 50 cm on the other side of the guide line",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4759,
+"ref": "REF-01072",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "90",
+"unit": "cm",
+"comparator": "=",
+"role": "claim",
+"setting": "warning field, in the direction of walking: about one step, so that nobody passes over it without noticing; the usual depth",
+"where": "3.2.5, PDF p. 32",
+"quote": "Efter dansk praksis svarer dette normalt til 90 cm. I praksis kan felter ned til 80 cm i gangretningen etableres.",
+"english": "By Danish practice this normally corresponds to 90 cm. In practice, fields down to 80 cm in the direction of walking can be laid.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4760,
+"ref": "REF-01072",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "80",
+"unit": "cm",
+"comparator": ">=",
+"role": "claim",
+"setting": "warning field, in the direction of walking: about one step, so that nobody passes over it without noticing; the least that may be laid",
+"where": "3.2.5, PDF p. 32",
+"quote": "Efter dansk praksis svarer dette normalt til 90 cm. I praksis kan felter ned til 80 cm i gangretningen etableres.",
+"english": "By Danish practice this normally corresponds to 90 cm. In practice, fields down to 80 cm in the direction of walking can be laid.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4761,
+"ref": "REF-01072",
+"subject": "depth of the tactile field at a stair",
+"definition": "Depth, in the direction of travel, of the field that can be felt underfoot or by cane before the first and after the last step.",
+"value": "90",
+"unit": "cm",
+"comparator": "=",
+"role": "claim",
+"setting": "warning field before the topmost step of a stair, across its whole width; on very wide stairs with a guide line, 90 cm wide in the middle of the line (3.5.2); recommended",
+"where": "3.2.5, PDF p. 32",
+"quote": "Foran øverste trin af trappe 90 cm X trappens bredde 80 cm X trappens bredde",
+"english": "Before the topmost step of a stair 90 cm X the width of the stair 80 cm X the width of the stair",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4762,
+"ref": "REF-01072",
+"subject": "depth of the tactile field at a stair",
+"definition": "Depth, in the direction of travel, of the field that can be felt underfoot or by cane before the first and after the last step.",
+"value": "80",
+"unit": "cm",
+"comparator": ">=",
+"role": "claim",
+"setting": "warning field before the topmost step of a stair, across its whole width; on very wide stairs with a guide line, 90 cm wide in the middle of the line (3.5.2); the least",
+"where": "3.2.5, PDF p. 32",
+"quote": "Foran øverste trin af trappe 90 cm X trappens bredde 80 cm X trappens bredde",
+"english": "Before the topmost step of a stair 90 cm X the width of the stair 80 cm X the width of the stair",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4763,
+"ref": "REF-01072",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "90",
+"unit": "cm",
+"comparator": "=",
+"role": "claim",
+"setting": "barriers at opening bridges and level crossings: warning field across the whole walking zone; recommended",
+"where": "3.2.7, PDF p. 34",
+"quote": "Ved klapbroer og jernbaneoverskæringer bør der placeres et 90 (80) cm dybt opmærksomhedsfelt i gangbanens fulde bredde og placeret så man kan standse før bommen.",
+"english": "At opening bridges and level crossings a 90 (80) cm deep warning field should be placed across the full width of the walking zone and so placed that one can stop before the barrier.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4764,
+"ref": "REF-01072",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "80",
+"unit": "cm",
+"comparator": ">=",
+"role": "claim",
+"setting": "barriers at opening bridges and level crossings: warning field across the whole walking zone; the least",
+"where": "3.2.7, PDF p. 34",
+"quote": "Ved klapbroer og jernbaneoverskæringer bør der placeres et 90 (80) cm dybt opmærksomhedsfelt i gangbanens fulde bredde og placeret så man kan standse før bommen.",
+"english": "At opening bridges and level crossings a 90 (80) cm deep warning field should be placed across the full width of the walking zone and so placed that one can stop before the barrier.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4765,
+"ref": "REF-01072",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "Et diagonalt mønster er at foretrække",
+"role": "claim",
+"setting": "domes of a warning field; provided that they are large enough and not too far apart",
+"where": "3.2.5, PDF p. 33",
+"quote": "Et diagonalt mønster er at foretrække, da det mindsker personer der er blindes og svagsynedes risiko for at passere feltet uden af opdage det. Men det forudsætter, at knoppernes diameter er tilstrækkelig stor, og deres indbyrdes afstand ikke er for stor.",
+"english": "A diagonal pattern is to be preferred, since it lessens the risk that people who are blind and partially sighted pass over the field without noticing it. But this requires that the diameter of the domes is large enough and that they do not stand too far apart.",
+"groups": [
+"BLIND (named_in_text): personer der er blinde"
+]
+},
+{
+"id": 4766,
+"ref": "REF-01072",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "80 to 90",
+"unit": "cm",
+"comparator": "between",
+"role": "claim",
+"setting": "direction field: ribs side by side that show the way to a crossing or bus stop; the length depends on the place",
+"where": "3.2.6, PDF p. 34",
+"quote": "Ribberne i et retningsfelt udformes principielt på samme måde som beskrevet for særlige ledelinjeelementer i afsnit 3.2.3, idet flere elementer lægges parallelt, sådan at den samlede bredde bliver 80-90 cm, mens længden afhænger af forholdene på stedet.",
+"english": "The ribs of a direction field are made in principle in the same way as described for special guide line elements in section 3.2.3, in that several elements are laid side by side so that the total width becomes 80-90 cm, while the length depends on the conditions of the place.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4767,
+"ref": "REF-01072",
+"subject": "crossing with a level part and a raised kerb side by side",
+"definition": "A street crossing with one part flush with the road for people who walk or roll with difficulty, and one part with a kerb that a cane can find.",
+"value": "kompromis mellem modstridende gruppers behov",
+"role": "finding",
+"setting": "kerbs and crossings at signalled junctions",
+"where": "3.3.1, PDF p. 36",
+"quote": "Anbefalingerne for udformning af kantsten og fodgængerfelter i signalregulerede kryds er udtryk for et kompromis mellem modstridende gruppers behov, i dette tilfælde kørestols- og rollatorbrugere overfor personer der er blinde eller stærkt svagsynede.",
+"english": "The recommendations for the design of kerbs and crossings at signalled junctions express a compromise between the needs of conflicting groups, in this case wheelchair and rollator users as against people who are blind or have very low vision.",
+"groups": [
+"MOB (named_in_text): kørestols- og rollatorbrugere",
+"BLIND (named_in_text): personer der er blinde eller stærkt svagsynede"
+]
+},
+{
+"id": 4768,
+"ref": "REF-01072",
+"subject": "dropped kerb width",
+"definition": "Width of the part of a kerb that is lowered so that a wheelchair can roll over it.",
+"value": "1.5",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "part of the kerb level with the road at a signalled crossing, for wheelchair and rollator users; recommended",
+"where": "3.3.1, Figur 3.19, PDF p. 35",
+"quote": "0-kantsten i anbefalet bredde 1,5 m/minimum bredde 1,0 m ud for fodgængerfeltet.",
+"english": "Level kerb (0 kerb) in the recommended width 1.5 m/minimum width 1.0 m at the crossing.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4769,
+"ref": "REF-01072",
+"subject": "dropped kerb width",
+"definition": "Width of the part of a kerb that is lowered so that a wheelchair can roll over it.",
+"value": "1.0",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "part of the kerb level with the road at a signalled crossing, for wheelchair and rollator users; the least",
+"where": "3.3.1, Figur 3.19, PDF p. 35",
+"quote": "0-kantsten i anbefalet bredde 1,5 m/minimum bredde 1,0 m ud for fodgængerfeltet.",
+"english": "Level kerb (0 kerb) in the recommended width 1.5 m/minimum width 1.0 m at the crossing.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4770,
+"ref": "REF-01072",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"value": "6",
+"unit": "cm",
+"comparator": ">=",
+"role": "claim",
+"setting": "part of the kerb at a signalled crossing where the direction field meets it, beside the part level with the road",
+"where": "3.3.1, Figur 3.19, PDF p. 35",
+"quote": "Kantsten min. 6 cm ud for retningsfeltet. Anbefalet mindste højde for kantsten, der skal kunne registreres af mennesker, der er blinde eller stærkt svagsynede.",
+"english": "Kerb at least 6 cm at the direction field. Least height recommended for a kerb that people who are blind or have very low vision are to be able to notice.",
+"groups": [
+"BLIND (named_in_text): mennesker, der er blinde eller stærkt svagsynede"
+]
+},
+{
+"id": 4771,
+"ref": "REF-01072",
+"subject": "dropped kerb width",
+"definition": "Width of the part of a kerb that is lowered so that a wheelchair can roll over it.",
+"value": "1.0",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "signalled crossing 3.0 m wide in place of 3.5 m",
+"where": "3.3.1, PDF p. 36",
+"quote": "Ved smallere fodgængerfelter (3,0 m) kan længden af 0-kantstenen nedsættes til 1,0 m.",
+"english": "At narrower crossings (3.0 m) the length of the level kerb (0 kerb) can be reduced to 1.0 m.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4772,
+"ref": "REF-01072",
+"subject": "footway free of obstacles",
+"definition": "A way for people on foot, beside a street or on a route to or in a building, on which one can move without going round things or crowds.",
+"value": "så det undgås at rampen går ind i gangbanen",
+"role": "claim",
+"setting": "kerb ramp at a crossing beside a narrow footway: built out into the road and not into the walking zone",
+"where": "3.3.1, PDF p. 36",
+"quote": "En udvendig rampe er mest hensigtsmæssigt ved et smalt fortov, så det undgås at rampen går ind i gangbanen og medfører et uhensigtsmæssigt stort tværfald.",
+"english": "An outward ramp is most suitable beside a narrow footway, so that the ramp does not run into the walking zone and bring about an unsuitably large cross slope.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4773,
+"ref": "REF-01072",
+"subject": "operable control",
+"definition": "A handle, switch, button, card reader or other part by which a person operates a door, window or device.",
+"value": "Trykknap i begge sider af fodgængerfeltet",
+"role": "claim",
+"setting": "signalled crossing with one part of the kerb level with the road and one part high; an example from Aarhus",
+"where": "3.3.1, PDF p. 37",
+"quote": "Trykknap i begge sider af fodgængerfeltet, så kørestolsbrugere ikke behøver at placere sig ved den høje kantsten.",
+"english": "Push button on both sides of the crossing, so that wheelchair users need not place themselves by the high kerb.",
+"groups": [
+"MOB (named_in_text): kørestolsbrugere"
+]
+},
+{
+"id": 4774,
+"ref": "REF-01072",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"value": "6",
+"unit": "cm",
+"comparator": ">=",
+"role": "claim",
+"setting": "refuge island of a signalled crossing: a ramp joins the part level with the road to the part with the raised kerb; at the direction field",
+"where": "3.3.2, PDF p. 37",
+"quote": "Det kan dog her være muligt at etablere 0-kantstensdelen i niveau med kørebanen, således at der er en rampe mellem område med 0-kantsten og område med retningsfelt og 6 cm eller højere kantsten.",
+"english": "Here, however, it may be possible to lay the part with the level kerb (0 kerb) at the height of the road, so that there is a ramp between the area with the 0 kerb and the area with direction field and a kerb of 6 cm or higher.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4775,
+"ref": "REF-01072",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "80 to 90",
+"unit": "cm",
+"comparator": "between",
+"role": "claim",
+"setting": "refuge island of a signalled crossing, on both sides of it",
+"where": "3.3.2, PDF p. 37",
+"quote": "Også i midterheller etableres 80-90 cm opmærksomhedsfelt fra begge sider.",
+"english": "On refuge islands too a warning field of 80-90 cm is laid from both sides.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4776,
+"ref": "REF-01072",
+"subject": "crossing that includes the cycle path",
+"definition": "A street crossing carried on across the cycle path beside the road.",
+"value": "Der bør altid være et ikke-reguleret fodgængerfelt",
+"role": "claim",
+"setting": "signalled crossing of the road where the cycle path beside it has no signal; an island stands between them",
+"where": "3.3.4, PDF p. 38",
+"quote": "Der bør altid være et ikke-reguleret fodgængerfelt, hvis der ikke er fodgængerfelt, kan personer der er blinde eller svagtseende blive narret af lydsignalet til at krydse cykelstien.",
+"english": "There should always be a crossing without signals; if there is no crossing, people who are blind or partially sighted can be fooled by the sound signal into crossing the cycle path.",
+"groups": [
+"BLIND (named_in_text): personer der er blinde"
+]
+},
+{
+"id": 4777,
+"ref": "REF-01072",
+"subject": "street crossing with sound and light signals",
+"definition": "A street crossing where a light and a sound tell people on foot when to cross.",
+"value": "bør altid etableres",
+"role": "claim",
+"setting": "signalled junction; not where next to nobody is expected to use them",
+"where": "3.3.5, PDF p. 39",
+"quote": "Lydsignaler er en central del af tilgængeligheden i et signalreguleret kryds og bør altid etableres, med mindre antallet af brugere forventes at være helt ubetydeligt.",
+"english": "Sound signals are a central part of accessibility at a signalled junction and should always be provided, unless the number of users is expected to be quite negligible.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4778,
+"ref": "REF-01072",
+"subject": "tactile arrow showing the direction of a crossing",
+"definition": "An arrow that can be felt, at a street crossing, showing which way to walk.",
+"value": "retningspile, der hjælper personer der er blinde og svagsynede med at placere sig i den rigtige vinkel",
+"role": "claim",
+"setting": "posts with sound signals at signalled junctions, above all skewed ones",
+"where": "3.3.5, PDF p. 39",
+"quote": "På samme master som lydsignalet etableres retningspile, der hjælper personer der er blinde og svagsynede med at placere sig i den rigtige vinkel, især i skæve kryds. Retningspilen fortæller endvidere, om der er heller undervejs.",
+"english": "On the same posts as the sound signal there are direction arrows, which help people who are blind and partially sighted to place themselves at the right angle, above all at skewed junctions. The arrow also tells whether there are islands on the way.",
+"groups": [
+"BLIND (named_in_text): personer der er blinde og svagsynede"
+]
+},
+{
+"id": 4779,
+"ref": "REF-01072",
+"subject": "street crossing with sound and light signals",
+"definition": "A street crossing where a light and a sound tell people on foot when to cross.",
+"value": "fjernaktivering til glæde for brugere, der ikke har tilstrækkelig håndfunktion",
+"role": "finding",
+"echo_of": "Vejregelhåndbog for projektering af trafiksignaler",
+"setting": "signalled crossing; the handbook reports what the draft handbook on traffic signals allows",
+"where": "3.3.5, PDF p. 39",
+"quote": "Vejregelhåndbog for projektering af trafiksignaler åbner også mulighed for, at trykknappen kan suppleres med et system for fjernaktivering til glæde for brugere, der ikke har tilstrækkelig håndfunktion til at betjene trykknappen.",
+"english": "The road-rule handbook on the design of traffic signals also opens the way for the push button to be supplemented by a system for remote activation, to the benefit of users who do not have enough hand function to work the push button.",
+"groups": [
+"LMB (named_in_text): brugere, der ikke har tilstrækkelig håndfunktion"
+]
+},
+{
+"id": 4780,
+"ref": "REF-01072",
+"subject": "footway carried on across a side road",
+"definition": "At a junction the footway runs on at its own level across the side road, and vehicles from there give way.",
+"value": "Overkørsler er en god løsning på tilgængelighedsforholdene i vigepligtskryds",
+"role": "claim",
+"setting": "junction where the side road gives way: the footway is carried on across it",
+"where": "3.3.6, PDF p. 41",
+"quote": "Overkørsler er en god løsning på tilgængelighedsforholdene i vigepligtskryds, da bl.a. kørestolsbrugere i primærretningen ikke skal passere niveauspring ned og op.",
+"english": "Continued footways are a good solution for accessibility at give-way junctions, since wheelchair users, among others, who go along the main road need not pass steps down and up.",
+"groups": [
+"MOB (named_in_text): kørestolsbrugere"
+]
+},
+{
+"id": 4781,
+"ref": "REF-01072",
+"subject": "footway carried on across a side road",
+"definition": "At a junction the footway runs on at its own level across the side road, and vehicles from there give way.",
+"value": "samme bredde som på de tilstødende stykker fortov",
+"role": "claim",
+"setting": "footway carried on across a side road; natural or special guide lines run on through it",
+"where": "3.3.6, PDF p. 41",
+"quote": "I begge tilfælde bør gangbanen over overkørslen have samme bredde som på de tilstødende stykker fortov, og naturlige eller særlige ledelinjer trækkes igennem overkørslen.",
+"english": "In both cases the walking zone over the continued footway should have the same width as on the adjoining stretches of footway, and natural or special guide lines are drawn through the continued footway.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4782,
+"ref": "REF-01072",
+"subject": "footway carried on across a side road",
+"definition": "At a junction the footway runs on at its own level across the side road, and vehicles from there give way.",
+"value": "bør derfor undgås ved nyanlæg",
+"role": "claim",
+"setting": "side road that gives way, with kerbs and no crossing, a common type of junction",
+"where": "3.3.7, PDF p. 42",
+"quote": "Det er imidlertid svært at etablere en god tilgængelighed for specielt mennesker der er blinde eller stærkt svagsynede. Typen bør derfor undgås ved nyanlæg, og eksisterende kryds bør ombygges til overkørsler, eller der bør etableres fodgængerfelt.",
+"english": "It is, however, difficult to provide good accessibility, especially for people who are blind or have very low vision. The type should therefore be avoided in new works, and existing junctions should be rebuilt with continued footways, or a crossing should be laid out.",
+"groups": [
+"BLIND (named_in_text): mennesker der er blinde eller stærkt svagsynede"
+]
+},
+{
+"id": 4783,
+"ref": "REF-01072",
+"subject": "ramp gradient",
+"definition": "Slope of an accessible ramp expressed as ratio or percentage",
+"value": "1:10",
+"unit": "rise:run ratio",
+"comparator": "<=",
+"role": "claim",
+"setting": "ramp between footway and road where a crossing ends on a path divided between walking and cycling",
+"where": "3.3.8, PDF p. 43",
+"quote": "Rampens længdefald bør højst være 100 ‰ / 1:10, men der skal også tages hensyn til cyklisternes komfort",
+"english": "The slope of the ramp should be at most 100 ‰ / 1:10, but the comfort of cyclists must be taken into account too",
+"groups": [
+"MOB (context): Concerns the effort of moving a wheelchair or of walking with difficulty over a slope"
+]
+},
+{
+"id": 4784,
+"ref": "REF-01072",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "Her placeres opmærksomhedsfeltet i fodgængerfeltets fulde bredde",
+"role": "claim",
+"setting": "crossing that ends on a path divided between walking and cycling, where the kerb cannot rise at the direction field",
+"where": "3.3.8, PDF p. 43",
+"quote": "Hvis et fodgængerfelt lander på en delt sti, er det ikke muligt at etablere kantstensopspring ud for retningsfeltet. Her placeres opmærksomhedsfeltet i fodgængerfeltets fulde bredde, og retningsfeltet bag dette.",
+"english": "If a crossing ends on a divided path, it is not possible to have a raised kerb at the direction field. Here the warning field is placed across the full width of the crossing, and the direction field behind it.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4785,
+"ref": "REF-01072",
+"subject": "step-free alternative to stairs",
+"definition": "A ramp, lift, platform lift, stairlift or stair-climbing aid provided beside a stair or step.",
+"value": "undgår 2 ramper ved krydsning af vejen",
+"role": "claim",
+"setting": "crossing on a raised part of the road",
+"where": "3.3.9, PDF p. 44",
+"quote": "Fodgængerfelter placeret på hævet flade er en god løsning for bl.a. kørestolsbrugere, der undgår 2 ramper ved krydsning af vejen.",
+"english": "Crossings placed on a raised surface are a good solution for, among others, wheelchair users, who avoid 2 ramps when crossing the road.",
+"groups": [
+"MOB (named_in_text): kørestolsbrugere"
+]
+},
+{
+"id": 4786,
+"ref": "REF-01072",
+"subject": "width of a tactile dividing strip",
+"definition": "Width of the strip to be felt that divides a way for people on foot from a cycle track or road where there is no raised kerb.",
+"value": "30",
+"unit": "cm",
+"comparator": ">=",
+"role": "claim",
+"setting": "along the raised part of a road, in place of or beside the kerb; for example three rows of setts",
+"where": "3.3.9, PDF p. 44",
+"quote": "Kantstenen bør forbi den hævede flade erstattes eller suppleres med en taktil kant på mindst 30 cm, f.eks. 3 rækker chaussésten.",
+"english": "Along the raised surface the kerb should be replaced or supplemented by an edge to be felt of at least 30 cm, for example 3 rows of setts.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4787,
+"ref": "REF-01072",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "80 to 90",
+"unit": "cm",
+"comparator": "between",
+"role": "claim",
+"setting": "bypass for cyclists who turn right at a signalled junction",
+"where": "3.3.10, PDF p. 45",
+"quote": "80-90 cm brede retningsfelter, placeret vinkelret på gangretningen på fortovet og parallelt med fodgængerfelterne på øen.",
+"english": "80-90 cm wide direction fields, placed at right angles to the direction of walking on the footway and parallel with the crossings on the island.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4788,
+"ref": "REF-01072",
+"subject": "dropped kerb width",
+"definition": "Width of the part of a kerb that is lowered so that a wheelchair can roll over it.",
+"value": "1.5",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "bypass for cyclists who turn right at a signalled junction; a warning field of 80-90 cm lies there",
+"where": "3.3.10, PDF p. 45",
+"quote": "1,5 m (1,0 ved smalle forhold) nedsænket kantsten til niveau med cykelsti ved 80-90 cm bredt opmærksomhedsfelt.",
+"english": "1.5 m (1.0 where room is narrow) of kerb lowered to the level of the cycle path at a warning field 80-90 cm wide.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4789,
+"ref": "REF-01072",
+"subject": "dropped kerb width",
+"definition": "Width of the part of a kerb that is lowered so that a wheelchair can roll over it.",
+"value": "1.0",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "bypass for cyclists who turn right at a signalled junction; a warning field of 80-90 cm lies there; where room is narrow",
+"where": "3.3.10, PDF p. 45",
+"quote": "1,5 m (1,0 ved smalle forhold) nedsænket kantsten til niveau med cykelsti ved 80-90 cm bredt opmærksomhedsfelt.",
+"english": "1.5 m (1.0 where room is narrow) of kerb lowered to the level of the cycle path at a warning field 80-90 cm wide.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4790,
+"ref": "REF-01072",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"value": "6",
+"unit": "cm",
+"comparator": ">=",
+"role": "claim",
+"setting": "bypass for cyclists who turn right at a signalled junction",
+"where": "3.3.10, PDF p. 45",
+"quote": "6 cm eller mere kantstenskant ved retningsfelt",
+"english": "6 cm or more of kerb edge at the direction field",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4791,
+"ref": "REF-01072",
+"subject": "length of a refuge island",
+"definition": "Length of a refuge island in the direction in which people cross, or of the level part of it.",
+"value": "3",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "island between the bypass for cyclists and the road, at a signalled junction",
+"where": "3.3.10, PDF p. 45",
+"quote": "Min. 3 m bred helle",
+"english": "Island at least 3 m wide",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4792,
+"ref": "REF-01072",
+"subject": "crossing with a level part and a raised kerb side by side",
+"definition": "A street crossing with one part flush with the road for people who walk or roll with difficulty, and one part with a kerb that a cane can find.",
+"value": "bør kun anvendes som supplement til krydsninger med fodgængerfelt",
+"role": "claim",
+"setting": "place to cross where people on foot must give way; beside crossings, never instead of them",
+"where": "3.3.11, PDF p. 46",
+"quote": "Denne løsning bør kun anvendes som supplement til krydsninger med fodgængerfelt, da den ikke anbefales anvendt af personer der er blinde og svagsynede, som har svært ved at orientere sig om de kørende, som de skal holde tilbage for.",
+"english": "This solution should be used only as a supplement to crossings with a marked crossing, since it is not recommended for use by people who are blind and partially sighted, who have trouble keeping track of the drivers they must give way to.",
+"groups": [
+"BLIND (named_in_text): personer der er blinde og svagsynede"
+]
+},
+{
+"id": 4798,
+"ref": "REF-01072",
+"subject": "dropped kerb width",
+"definition": "Width of the part of a kerb that is lowered so that a wheelchair can roll over it.",
+"value": "1.5",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "bus stop beside a cycle path with no island, at the middle door of the first bus; it eases getting on and off for wheelchair and pram users",
+"where": "3.4.1, Figur 3.37, PDF p. 47",
+"quote": "1,5 m bred nedsænket kantsten med opmærksomhedsfelt ud for første bus’ midterdør.",
+"english": "1.5 m wide lowered kerb with a warning field at the middle door of the first bus.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+}
+]

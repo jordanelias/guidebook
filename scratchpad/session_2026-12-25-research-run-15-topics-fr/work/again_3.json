@@ -1,0 +1,387 @@
+[
+{
+"id": 4719,
+"ref": "REF-01072",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "1.3",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "narrowest walking zone recommended, where few people walk; with passing places of 1.8 by 2.0 m every 25 m; at single points, for example beside a sign or an entrance step, 1.0 m is the least; the walking part of a path shared with a cycle track may also be 1.0 m",
+"where": "3.1.1, PDF p. 20",
+"quote": "1,3 m Smalleste anbefalede gangbane ved lav trafik. Der bør indlægges mødepladser på 1,8 X 2,0 m pr. 25 m (ISO 21542)",
+"english": "1.3 m Narrowest walking zone recommended where traffic is low. Passing places of 1.8 X 2.0 m should be put in every 25 m (ISO 21542)",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4814,
+"ref": "REF-01072",
+"subject": "setback of a tactile field from the step edge",
+"definition": "Distance between the edge of the first step down and the near edge of the field that warns of it.",
+"value": "30",
+"unit": "cm",
+"comparator": "=",
+"role": "claim",
+"setting": "checklist for detailed projects: stairs outdoors on public ways; field that warns of the topmost step; the drawing 3.41 gives it as at least 300 mm",
+"where": "8.3, PDF p. 88",
+"quote": "Trapper bør mindst være 1,5 m brede, og markeret med opmærksomhedsfelter 30 cm før øverste trin",
+"english": "Stairs should be at least 1.5 m wide, and marked with warning fields 30 cm before the topmost step",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4827,
+"ref": "REF-01072",
+"subject": "dimensions of the designated parking bays",
+"definition": "Width or length of a parking bay for disabled people, without the zone beside it.",
+"value": "3.5",
+"unit": "m",
+"comparator": ">=",
+"role": "finding",
+"echo_of": "Bekendtgørelse om anvendelse af vejafmærkning",
+"setting": "bays for disabled people; the order on road markings, section 193, which the handbook quotes; for a bay kept for one given vehicle the road authority may allow less; width; may be up to 1 m less where an area of that size beside it can be used for getting out",
+"where": "3.6.2, PDF p. 53",
+"quote": "Bredden af parkeringsbåse for handicappede skal være mindst 3,5 m, Bredden kan dog reduceres med op til 1 m, såfremt der findes tilstødende område af samme størrelse, der er anvendeligt for udstigning.",
+"english": "The width of parking bays for disabled people must be at least 3.5 m, The width can however be reduced by up to 1 m if there is an adjoining area of the same size that can be used for getting out.",
+"groups": [
+"MOB (context): Concerns people who get out of a car into a wheelchair or with a cane: the section opens with the room that people with mobility impairments need for getting in and out"
+]
+},
+{
+"id": 4828,
+"ref": "REF-01072",
+"subject": "dimensions of the designated parking bays",
+"definition": "Width or length of a parking bay for disabled people, without the zone beside it.",
+"value": "4.5",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "bay for a disabled person's van in a parking area, not along a kerb, with room for a lift at the side or the back; where the bay borders on an area that can be used for getting in and out it may by exception be 2.5 m wide; narrower if kept for one person who does not need the extra width; width",
+"where": "3.6.2, PDF p. 53",
+"quote": "Pladser til kassevogn udformes med et brugsareal på 4,5 m x 8,0 m. Det ekstra areal anvendes til manøvrering omkring lift, som kan være monteret på siden eller bagpå bilen.",
+"english": "Bays for vans are laid out with an area for use of 4.5 m x 8.0 m. The extra area is used for manoeuvring around a lift, which may be fitted at the side or at the back of the car.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair or with a cane"
+]
+},
+{
+"id": 4854,
+"ref": "REF-01072",
+"subject": "headroom clearance",
+"definition": "Unobstructed vertical dimension above a route or usable floor area",
+"value": "2.5",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "plants over the walking area; along stretches; at single objects, for example under tree crowns and branches, at least 2.2 m",
+"where": "3.7.3, PDF p. 57",
+"quote": "På strækninger friholdes en frihøjde på 2,5 m, og ved enkelte genstande f.eks. under trækroner, grene m.m. friholdes en højde på mindst 2,2 m over gangarealet.",
+"english": "Along stretches a free height of 2.5 m is kept clear, and at single objects, e.g. under tree crowns, branches etc., a height of at least 2.2 m above the walking area is kept clear.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4868,
+"ref": "REF-01072",
+"subject": "headroom clearance",
+"definition": "Unobstructed vertical dimension above a route or usable floor area",
+"value": "2.2",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "scaffolding that takes up part of the walking zone; an even way past it is laid; how accessible the way past is may be fitted to the size and length of the works",
+"where": "3.8, PDF p. 59",
+"quote": "Ved stilladsarbejde, der optager en del af gangbanen, omlægges en jævn erstatningsgangbane forbi stilladsarbejdet. Der sikres en frihøjde på 2,2 m og stilladset forsynes med kontrastfarve.",
+"english": "At scaffolding that takes up part of the walking zone, an even replacement walking zone is laid past the scaffolding. A free height of 2.2 m is made sure of, and the scaffold is given a contrasting colour.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4933,
+"ref": "REF-01207",
+"subject": "wayfinding",
+"definition": "System enabling navigation through built environment",
+"value": "préserver des références visuelles avec l’extérieur",
+"role": "claim",
+"setting": "corridors and lounges of homes for old people; a patio or garden seen from one side of the building only can serve as a landmark; recommended, not required",
+"where": "Relation de l’intérieur vers l’extérieur, PDF p. 44",
+"quote": "Les couloirs et les salons devraient préserver des références visuelles avec l’extérieur. Un patio ou un jardin visible depuis un seul côté du bâtiment, peut ainsi servir de point de repère lorsqu’on se déplace à l’intérieur",
+"english": "Corridors and lounges should keep visual references to the outside. A patio or garden visible from one side of the building only can thus serve as a landmark when moving about inside",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEM (context): Concerns old people whose orientation or understanding of what they see is impaired, of whom the guide speaks beside people who see badly"
+]
+},
+{
+"id": 4964,
+"ref": "REF-01207",
+"subject": "two-senses principle",
+"definition": "Every item of information is given to at least two of hearing, sight and touch, so that a person without one of them still receives it.",
+"value": "disposer de dispositifs tactile et/ou sonores",
+"role": "claim",
+"setting": "homes for old people; recommended, not required",
+"where": "Informations multisensorielles, PDF p. 57",
+"quote": "Pour accéder aux informations visuelles, les personnes ayant une déficience sensorielle devraient disposer de dispositifs tactile et/ou sonores.",
+"english": "To reach visual information, people with a sensory impairment should have tactile and/or sound devices.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 5001,
+"ref": "REF-01072",
+"subject": "place to cross without a marked crossing",
+"definition": "A place to cross a road where neither signals nor a marked crossing make vehicles stop, and people on foot give way.",
+"value": "hele krydsningen i kørebaneniveau",
+"role": "claim",
+"setting": "place to cross with no marked crossing, where people on foot must give way; a form it may take where it is aimed at wheelchair and rollator users; only beside marked crossings",
+"where": "3.3.11, PDF p. 46",
+"quote": "Løsningen kan imidlertid målrettes kørestols- og rollatorbrugere og udføres med hele krydsningen i kørebaneniveau. I siden etableres rampe og opmærksomhedsfelt men intet retningsfelt.",
+"english": "The solution can however be aimed at wheelchair and rollator users and be made with the whole crossing at the level of the road. At the side a ramp and a warning field are laid but no direction field.",
+"groups": [
+"MOB (named_in_text): kørestols- og rollatorbrugere"
+]
+},
+{
+"id": 5013,
+"ref": "REF-01072",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "1.5",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "checklist for sketch projects; except at single critical points, where 1.0 m; section 3.1.1 allows 1.3 m where few people walk, with passing places of 1.8 x 2.0 m every 25 m",
+"where": "8.2, PDF p. 84",
+"quote": "Gangbanen bør min. være 1,5 m på kritiske steder dog punktvis 1,0 m.",
+"english": "The walking zone should be at least 1.5 m, but at single critical points 1.0 m.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 5015,
+"ref": "REF-01072",
+"subject": "headroom clearance",
+"definition": "Unobstructed vertical dimension above a route or usable floor area",
+"value": "2.5",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "checklist for sketch projects: above areas for people on foot; except under fixed objects of limited extent, where 2.2 m",
+"where": "8.2, PDF p. 84",
+"quote": "Der bør være en frihøjde over fodgængerområder på min. 2,5 m. Ved faste genstande af begrænset udstrækning bør frihøjden være 2,2 m.",
+"english": "There should be a free height over pedestrian areas of at least 2.5 m. At fixed objects of limited extent the free height should be 2.2 m.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 5024,
+"ref": "REF-01072",
+"subject": "street crossing with sound and light signals",
+"definition": "A street crossing where a light and a sound tell people on foot when to cross.",
+"value": "højt placeret lydgiver kombineret med en lavt placeret pilottone",
+"role": "claim",
+"echo_of": "Vejregelhåndbog for projektering af trafiksignaler",
+"setting": "the best of several arrangements of a sound signal shown for signalled junctions",
+"where": "3.3.5, PDF p. 39",
+"quote": "I denne løsning er en højt placeret lydgiver kombineret med en lavt placeret pilottone/orienteringslyd og ”trykknap for blinde”. Herved er kun pilottonen aktiv hele tiden, mens de kraftigere grøn/rød toner aktiveres af brugerne.",
+"english": "In this solution a sounder placed high is combined with a locating tone/orientation sound placed low and a \"push button for the blind\". Thus only the locating tone is active all the time, while the stronger green/red tones are activated by the users.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 5028,
+"ref": "REF-01072",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "en langsgående ledelinje på busperronen",
+"role": "claim",
+"setting": "stops of bus rapid transit whose walking zone is at least 1.60 m wide; recommended, not required",
+"where": "3.4.2, PDF p. 49",
+"quote": "Udover hvad der anbefales ved almindelige stoppesteder, anbefales en taktil markering af sikkerhedszonen nærmest kantstenen samt en langsgående ledelinje på busperronen, hvis gangzonen er minimum 1,60 m bred, således at der kan etableres et 80 cm bredt jævnt areal på den ene side af den og 50 cm på den anden",
+"english": "Beyond what is recommended at ordinary stops, a marking to be felt of the safety zone nearest the kerb is recommended, and a guide line along the bus platform, if the walking zone is at least 1.60 m wide, so that an even area 80 cm wide can be laid on one side of it and 50 cm on the other",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 5029,
+"ref": "REF-01072",
+"subject": "dimensions of the designated parking bays",
+"definition": "Width or length of a parking bay for disabled people, without the zone beside it.",
+"value": "2.5",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "bays for disabled people, as an exception where the physical conditions make it suitable: 2.5 m plus 1 m, with direct access to an adjoining area for people on foot at least 1 m wide, at the same level and free of fixed objects; width of the bay",
+"where": "3.6.2, PDF p. 54",
+"quote": "Hvor de fysiske forhold gør det hensigtsmæssigt, kan der etableres handicapparkeringspladser med en bredde på 2,5 m plus 1 m, hvis disse placeres med direkte adgang til et tilstødende fodgængerareal på mindst 1 m. det er en forudsætning, at det tilstødende areal friholdes for alle faste genstande og ligger i samme plan som handicapparkeringspladsen uden lysning.",
+"english": "Where the physical conditions make it suitable, bays for disabled people can be laid out with a width of 2.5 m plus 1 m, if these are placed with direct access to an adjoining area for people on foot of at least 1 m. it is a condition that the adjoining area is kept free of all fixed objects and lies in the same plane as the bay without a kerb upstand.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair or with a cane"
+]
+},
+{
+"id": 5033,
+"ref": "REF-01072",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "før og efter ramper og trapper",
+"role": "claim",
+"setting": "checklist for pedestrian areas; the text of section 3.5.2 asks for a field at the top of stairs only, though its Figur 3.41 draws one at the foot too",
+"where": "8.7, PDF p. 97",
+"quote": "Opmærksomhedsfelter anlægges før og efter ramper og trapper",
+"english": "Warning fields are laid before and after ramps and stairs",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 5035,
+"ref": "REF-01072",
+"subject": "landscape greenery",
+"definition": "Trees, beds and other plants in the outdoor space of a site.",
+"value": "lavt pollental, ingen kogler, nødder, torne",
+"role": "claim",
+"setting": "checklist for detailed projects: planting by pedestrian areas",
+"where": "8.3, PDF p. 90",
+"quote": "Har beplantning ved fodgængerområder lavt pollental, ingen kogler, nødder, torne etc.?",
+"english": "Does planting by pedestrian areas have a low pollen count, no cones, nuts, thorns etc.?",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 5036,
+"ref": "REF-01072",
+"subject": "object detectable with a white cane",
+"definition": "Furniture, barriers and other objects in or beside a route can be found with a white cane before a person walks into them.",
+"value": "belysningsstandere benyttes som markering af retningsændringer",
+"role": "claim",
+"setting": "lamp posts at pedestrian crossings and path crossings, where they may be used so; otherwise they stand outside the walking zone",
+"where": "3.7.4, PDF p. 58",
+"quote": "Ved fodgængerfelter og stikrydsninger kan belysningsstandere benyttes som markering af retningsændringer for personer der er blinde og personer med nedsat syn",
+"english": "At pedestrian crossings and path crossings lamp posts can be used as a marking of changes of direction for people who are blind and people with impaired sight",
+"groups": [
+"BLIND (named_in_text): personer der er blinde"
+]
+},
+{
+"id": 5042,
+"ref": "REF-01207",
+"subject": "wayfinding",
+"definition": "System enabling navigation through built environment",
+"value": "une série de repères successifs",
+"role": "finding",
+"setting": "buildings in general; also for people who do not know the place",
+"where": "Des repères précis, PDF p. 48",
+"quote": "Les personnes avec une déficience visuelle, une déficience cognitive ou peu familières des lieux trouvent plus facilement leur chemin si elles peuvent utiliser une série de repères successifs.",
+"english": "People with a visual impairment, a cognitive impairment or little familiar with the place find their way more easily if they can use a series of successive landmarks.",
+"groups": [
+"BLIND (named_in_text): personnes avec une déficience visuelle",
+"DEM (context): Concerns old people whose orientation or understanding of what they see is impaired, of whom the guide speaks beside people who see badly"
+]
+},
+{
+"id": 5046,
+"ref": "REF-01207",
+"subject": "pictogram signage",
+"definition": "Simplified graphic symbols for wayfinding",
+"value": "un second pictogramme répondant aux exigences doit être mis en place",
+"role": "claim",
+"setting": "signs in buildings: where a pictogram is very large, for example a life-size silhouette on a toilet door",
+"where": "Pictogrammes, PDF p. 58",
+"quote": "Si un pictogramme est très grand, par exemple une silhouette grandeur nature sur une porte de WC, un second pictogramme répondant aux exigences doit être mis en place.",
+"english": "If a pictogram is very large, for example a life-size silhouette on a toilet door, a second pictogram that meets the requirements must be put up.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEM (context): Concerns old people whose orientation or understanding of what they see is impaired, of whom the guide speaks beside people who see badly"
+]
+},
+{
+"id": 5048,
+"ref": "REF-01207",
+"subject": "contrast with their background",
+"definition": "Letters or symbols of a sign, key or screen are light on dark or dark on light.",
+"value": "Le marquage sur ou derrière une paroi transparente doit être évité",
+"role": "claim",
+"setting": "signs in buildings; the caption on the same page finds high-contrast writing behind non-reflecting panes easy to read",
+"where": "Améliorer la visibilité des panneaux, PDF p. 60",
+"quote": "Les surfaces doivent être mates pour éviter les reflets dans la zone de marquage. Le marquage sur ou derrière une paroi transparente doit être évité.",
+"english": "The surfaces must be matt to avoid reflections in the area of the marking. Marking on or behind a transparent wall must be avoided.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 5051,
+"ref": "REF-01206",
+"subject": "visual contrast on stair risers",
+"definition": "The upright face of a step stands out from the tread by its lightness or colour.",
+"value": "traiter visuellement les première et dernière contremarches d'une volée d'escalier de 3 marches et plus",
+"role": "claim",
+"setting": "stairs of three steps or more in public ways: first and last riser of a flight; the order of 2007 does not ask for it, the rules for buildings open to the public do; recommended, not required",
+"where": "VII. Contremarches, PDF p. 3",
+"quote": "L’arrêté ne fait pas mention de contraste pour les contremarches contrairement aux escaliers des établissements recevant du public. Il est toutefois vivement recommandé de traiter visuellement les première et dernière contremarches d'une volée d'escalier de 3 marches et plus, diminuant ainsi le risque de chute des personnes malvoyantes.",
+"english": "The order does not mention contrast for the risers, unlike for stairs in buildings open to the public. It is nevertheless strongly recommended to treat visually the first and last risers of a flight of stairs of 3 steps and more, thus lessening the risk of falls of people who see badly.",
+"groups": [
+"BLIND (named_in_text): personnes malvoyantes"
+]
+},
+{
+"id": 5052,
+"ref": "REF-01206",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"value": "au moins une double main courante intermédiaire",
+"role": "finding",
+"echo_of": "Arrêté du 15 janvier 2007",
+"setting": "stairs of 3 steps or more and wider than 4.20 m in public ways, in France; what the order of 15 January 2007 asks for",
+"where": "V. Mains courantes, PDF p. 2",
+"quote": "Pour les escaliers de plus de 4,20 m de largeur, prévoir, au moins une double main courante intermédiaire.",
+"english": "For stairs more than 4.20 m wide, provide at least one double intermediate handrail.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 5055,
+"ref": "REF-01072",
+"subject": "footway carried on across a side road",
+"definition": "At a junction the footway runs on at its own level across the side road, and vehicles from there give way.",
+"value": "bør tilgængeligheden for kørestolsbrugere sikres ved at etablere ramper mellem fortovs- og kørebane/cykelstiniveau",
+"role": "claim",
+"setting": "side road that gives way, where the footway cannot be carried on across it; the ramp slopes at most 100 per mille, which is 1:10 (in words, since the table of units has no per mille)",
+"where": "3.3.7, PDF p. 42",
+"quote": "Hvis det ikke er muligt at etablere overkørsel, bør tilgængeligheden for kørestolsbrugere sikres ved at etablere ramper mellem fortovs- og kørebane/cykelstiniveau. Rampens længdefald bør højst være 100 ‰ og den kan etableres indvendigt, udvendigt eller som kombination.",
+"english": "If it is not possible to lay a continued footway, accessibility for wheelchair users should be secured by laying ramps between the level of the footway and that of the road/cycle path. The slope of the ramp should be at most 100 ‰, and it can be laid inward, outward or as a combination.",
+"groups": [
+"MOB (context): Concerns the effort of moving a wheelchair or of walking with difficulty over a slope"
+]
+},
+{
+"id": 5056,
+"ref": "REF-01207",
+"subject": "low-reflection surface",
+"definition": "A floor, wall, furniture or glass surface that does not mirror images or throw back glare.",
+"value": "La combinaison d’une forte proportion de sources de lumière directes et de surfaces réfléchissantes en verre ou en revêtement brillant doit être évitée",
+"role": "claim",
+"setting": "homes for old people",
+"where": "Brillance, PDF p. 33",
+"quote": "La combinaison d’une forte proportion de sources de lumière directes et de surfaces réfléchissantes en verre ou en revêtement brillant doit être évitée.",
+"english": "The combination of a large share of direct light sources and reflecting surfaces of glass or glossy covering must be avoided.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+}
+]

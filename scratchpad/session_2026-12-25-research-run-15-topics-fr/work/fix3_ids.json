@@ -1,0 +1,19 @@
+{
+"s5029": {
+"table": "source_value_extractions",
+"extraction_id": 5029,
+"was": {
+"setting": "bays for disabled people, as an exception where the physical conditions make it suitable: 2.5 m plus 1 m, with direct access to an adjoining area for people on foot at least 1 m wide, at the same level and free of fixed objects; width of the bay"
+},
+"now": {
+"setting": "bays for disabled people in a parking area, not along a kerb, as an exception where the physical conditions make it suitable: 2.5 m plus 1 m, with direct access to an adjoining area for people on foot at least 1 m wide, at the same level and free of fixed objects; width of the bay"
+},
+"dry_run": false
+},
+"out": {
+"extraction_id": 5036,
+"retired": true,
+"retired_at": "2026-12-25 03:13",
+"dry_run": false
+}
+}

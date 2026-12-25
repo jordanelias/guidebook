@@ -1,0 +1,24 @@
+{
+ "schema_version": "1.0",
+ "session": "session_2026-12-25-research-run-15-topics-fr",
+ "artifact": "sessions/session_2026-12-25-research-run-15-topics-fr.md",
+ "doctrine_sha": "963d3ee",
+ "rules_in_scope": ["adherence-logging-and-attestation"],
+ "per_rule_status": {
+  "adherence-logging-and-attestation": {
+   "status": "FIRED",
+   "evidence_path": "sessions/session_2026-12-25-research-run-15-topics-fr.md",
+   "reason": "The record covers one research run on two topics in French: nine web searches, each planned before it was fired, three sources read whole and judged, two of them newly admitted, every row read by another instance, one independent critic (adversarial pass 40), and an adjudication by an instance that wrote none of the first rows, with every decision recorded."
+  }
+ },
+ "deviations": [
+  {"rule": "adherence-logging-and-attestation", "reason": "The adjudicator ran two web searches with no plan before them; they are logged as reconstructions."},
+  {"rule": "adherence-logging-and-attestation", "reason": "One pushed commit held a migration without the database it changes, because the migration had been tried on the scratch copy; the next commit applied it."},
+  {"rule": "adherence-logging-and-attestation", "reason": "REF-01207 stands at tier 2 by our reading of the owner's answers on institutes and disability organisations; its publisher works for blind people and is not shown to be run by them."},
+  {"rule": "adherence-logging-and-attestation", "reason": "All searches used one general web engine and were judged from titles, one search for each kind owed."},
+  {"rule": "adherence-logging-and-attestation", "reason": "The repairs were read by another instance but not by a second critic."}
+ ],
+ "bias_direction": "Most rows come from one national handbook on streets that speaks above all of people on wheels and people who are blind; little in it concerns people who are deaf or have an intellectual disability. The French-language guide is about old people who see badly in homes, not younger people or people who are blind.",
+ "independent_reviewer_counterclaim": "The strongest objection is that rows of the French sheet named an order as the origin of demands which the sheet does not tie to it, and that a guide by an organisation for blind people was graded as if the owner had settled its tier.",
+ "verdict": "DEVIATION-LOGGED"
+}

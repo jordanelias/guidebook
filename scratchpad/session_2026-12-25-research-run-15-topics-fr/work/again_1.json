@@ -1,0 +1,1104 @@
+[
+{
+"id": 4705,
+"ref": "REF-01072",
+"subject": "operable control",
+"definition": "A handle, switch, button, card reader or other part by which a person operates a door, window or device.",
+"value": "Greb og kontakter placeres inden for rækkevidde",
+"role": "claim",
+"setting": "streets and squares, for people who use aids on wheels and for people whose walking, arms or hands are impaired; no height is given",
+"where": "2.3.1, PDF p. 12; 2.3.2, PDF p. 14",
+"quote": "Greb og kontakter placeres inden for rækkevidde",
+"english": "Handles and switches are placed within reach",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close",
+"LMB (context): Concerns people with limited use of their hands, who work a control or grip a rail with little force"
+]
+},
+{
+"id": 4715,
+"ref": "REF-01072",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "etableres særlige ledelinjer i form af taktile elementer",
+"role": "claim",
+"setting": "where there are no natural guide lines, or these cannot be used to find the way, for example because they do not lead to the main goals of the place; this may be so on large open squares, in pedestrian streets and in transport terminals; on platforms always",
+"where": "2.3.6, PDF p. 18",
+"quote": "Hvor der ikke forekommer naturlige ledelinjer, eller hvor de naturlige ledelinjer på stedet ikke kan benyttes til orientering (f.eks. fordi de ikke fører hen til de væsentlige mål på stedet) etableres særlige ledelinjer i form af taktile elementer. Dette kan f.eks. være nødvendigt på store åbne pladser, i gågader og i trafikterminaler. På perroner anbefales altid særlige ledelinjer.",
+"english": "Where there are no natural guide lines, or where the natural guide lines of the place cannot be used for orientation (for example because they do not lead to the main goals of the place), special guide lines are laid in the form of tactile elements. This may be needed, for example, on large open squares, in pedestrian streets and in transport terminals. On platforms special guide lines are always recommended.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4719,
+"ref": "REF-01072",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "1.3",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "narrowest walking zone recommended, where few people walk; with passing places of 1.8 by 2.0 m every 25 m; at single points, for example beside a sign or an entrance step, 1.0 m is the least",
+"where": "3.1.1, PDF p. 20",
+"quote": "1,3 m Smalleste anbefalede gangbane ved lav trafik. Der bør indlægges mødepladser på 1,8 X 2,0 m pr. 25 m (ISO 21542)",
+"english": "1.3 m Narrowest walking zone recommended where traffic is low. Passing places of 1.8 X 2.0 m should be put in every 25 m (ISO 21542)",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4725,
+"ref": "REF-01072",
+"subject": "path slope along its length",
+"definition": "Slope of a path or other walking or wheeling surface in the direction of travel, where the path is not built as a ramp.",
+"value": "1:25",
+"unit": "rise:run ratio",
+"comparator": "<=",
+"role": "claim",
+"setting": "ordinary footways and walking zones; in hilly places that exist already it cannot be reached everywhere, and where the slope is very great, other routes that keep to it should be considered and signed; built ramps have rules of their own",
+"where": "3.1.2, PDF p. 22",
+"quote": "Anbefalet maksimal længdehældning på almindelige fortove og gangbaner: 40‰ / 1:25.",
+"english": "Greatest slope recommended along ordinary footways and walking zones: 40‰ / 1:25.",
+"groups": [
+"MOB (context): Concerns the effort of moving a wheelchair or of walking with difficulty over a slope"
+]
+},
+{
+"id": 4739,
+"ref": "REF-01072",
+"subject": "pedestrian–vehicle segregation",
+"definition": "A way for people on foot that vehicles do not enter or cross.",
+"value": "problemer for personer som er blinde eller stærkt svagsynede",
+"role": "finding",
+"setting": "shared space: streets where people on foot, those who stay there and drivers share one level with no right of way",
+"where": "3.1.7, PDF p. 25",
+"quote": "Personer med bevægehandicap kan opleve forbedret tilgængelighed og profiterer af shared spacebyrummenes sammenhængende og niveaufrie overflader, mens de samme byrum kan give problemer for personer som er blinde eller stærkt svagsynede samt for personer med nedsat orienterings- og reaktionsevne.",
+"english": "People with mobility impairments may find access improved and gain from the unbroken surfaces without steps of shared space, while the same places may give trouble to people who are blind or have very low vision and to people with impaired orientation and reaction.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close",
+"BLIND (named_in_text): personer som er blinde eller stærkt svagsynede",
+"ID (named_in_text): personer med nedsat orienterings- og reaktionsevne"
+]
+},
+{
+"id": 4747,
+"ref": "REF-01072",
+"subject": "contrast of a surface or edge with the floor beside it",
+"definition": "A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "metoden ikke særlig egnet",
+"role": "finding",
+"setting": "contrast reckoned as the difference of two light reflectance values, on dark outdoor paving",
+"where": "3.2.2, PDF p. 29",
+"quote": "Imidlertid er metoden ikke særlig egnet til at måle kontrast mellem forskellige flader, der ligger i den lave ende af skalaen, som udendørs belægninger typisk gør.",
+"english": "However, the method is not very well suited to measuring contrast between different surfaces that lie at the low end of the scale, as outdoor pavings typically do.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4752,
+"ref": "REF-01072",
+"subject": "tactile guide strip width",
+"definition": "Width of a strip of ribbed paving that a blind person follows with cane or foot.",
+"value": "20",
+"unit": "cm",
+"comparator": ">=",
+"role": "claim",
+"setting": "special guide line, measured to the outer side of the ribs; of three ribs; not in places with a high risk of injury to persons, such as railway platforms, where four ribs (26 cm) should always be used",
+"where": "3.2.4, PDF p. 30",
+"quote": "Mindste bredde til yderside af ribberne 26 cm ved 4 ribber og 20 cm ved 3 ribber.",
+"english": "Least width to the outer side of the ribs 26 cm with 4 ribs and 20 cm with 3 ribs.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4766,
+"ref": "REF-01072",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "80 to 90",
+"unit": "cm",
+"comparator": "between",
+"role": "claim",
+"setting": "direction field: ribs side by side that show the way to a crossing or bus stop; the total width across the ribs, which a person walking along the footway crosses; the length depends on the place",
+"where": "3.2.6, PDF p. 34",
+"quote": "Ribberne i et retningsfelt udformes principielt på samme måde som beskrevet for særlige ledelinjeelementer i afsnit 3.2.3, idet flere elementer lægges parallelt, sådan at den samlede bredde bliver 80-90 cm, mens længden afhænger af forholdene på stedet.",
+"english": "The ribs of a direction field are made in principle in the same way as described for special guide line elements in section 3.2.3, in that several elements are laid side by side so that the total width becomes 80-90 cm, while the length depends on the conditions of the place.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4769,
+"ref": "REF-01072",
+"subject": "dropped kerb width",
+"definition": "Width of the part of a kerb that is lowered so that a wheelchair can roll over it.",
+"value": "1.0",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "part of the kerb level with the road at a signalled crossing, for wheelchair and rollator users; the least, which the text allows at crossings 3.0 m wide in place of the recommended 3.5 m",
+"where": "3.3.1, Figur 3.19, PDF p. 35",
+"quote": "0-kantsten i anbefalet bredde 1,5 m/minimum bredde 1,0 m ud for fodgængerfeltet.",
+"english": "Level kerb (0 kerb) in the recommended width 1.5 m/minimum width 1.0 m at the crossing.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4773,
+"ref": "REF-01072",
+"subject": "operable control",
+"definition": "A handle, switch, button, card reader or other part by which a person operates a door, window or device.",
+"value": "Trykknap i begge sider af fodgængerfeltet",
+"role": "finding",
+"setting": "signalled crossing with one part of the kerb level with the road and one part high; an example from Aarhus",
+"where": "3.3.1, PDF p. 37",
+"quote": "Trykknap i begge sider af fodgængerfeltet, så kørestolsbrugere ikke behøver at placere sig ved den høje kantsten.",
+"english": "Push button on both sides of the crossing, so that wheelchair users need not place themselves by the high kerb.",
+"groups": [
+"MOB (named_in_text): kørestolsbrugere"
+]
+},
+{
+"id": 4775,
+"ref": "REF-01072",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "80 to 90",
+"unit": "cm",
+"comparator": "between",
+"role": "claim",
+"setting": "warning field on the refuge island of a signalled crossing, on both sides of it; 90 cm recommended, 80 cm the least (figure 3.15)",
+"where": "3.3.2, PDF p. 37",
+"quote": "Også i midterheller etableres 80-90 cm opmærksomhedsfelt fra begge sider.",
+"english": "On refuge islands too a warning field of 80-90 cm is laid from both sides.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4787,
+"ref": "REF-01072",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "80 to 90",
+"unit": "cm",
+"comparator": "between",
+"role": "claim",
+"setting": "direction fields at a bypass for cyclists who turn right at a signalled junction: width of the field, which lies at right angles to the direction of walking on the footway and parallel with the crossings on the island",
+"where": "3.3.10, PDF p. 45",
+"quote": "80-90 cm brede retningsfelter, placeret vinkelret på gangretningen på fortovet og parallelt med fodgængerfelterne på øen.",
+"english": "80-90 cm wide direction fields, placed at right angles to the direction of walking on the footway and parallel with the crossings on the island.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4790,
+"ref": "REF-01072",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"value": "6",
+"unit": "cm",
+"comparator": ">=",
+"role": "claim",
+"setting": "bypass for cyclists who turn right at a signalled junction; at the direction field, beside the part of the kerb lowered to the level of the cycle path",
+"where": "3.3.10, PDF p. 45",
+"quote": "6 cm eller mere kantstenskant ved retningsfelt",
+"english": "6 cm or more of kerb edge at the direction field",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4793,
+"ref": "REF-01072",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"value": "17",
+"unit": "cm",
+"comparator": "=",
+"role": "claim",
+"setting": "kerb at a bus stop, for the best comfort in getting on and off; the road-rule handbook for bus traffic and BRT recommends it only at places where buses can drive straight in to the stop, so that the body does not swing over the kerb, and where the stop is in a bus lane or at a terminal, or on a road planned for at most 40 km/h",
+"where": "3.4.1, PDF p. 48",
+"quote": "Kantsten med et opspring på 17 cm giver optimal mulig ind- og udstigningskomfort. I Vejregelhåndbog for Kollektiv bustrafik og BRT anbefales det imidlertid, at 17 cm høje kantsten kun anvendes på steder",
+"english": "A kerb with an upstand of 17 cm gives the best possible comfort for getting on and off. In the road-rule handbook for bus traffic and BRT it is however recommended that the 17 cm high kerb is used only in places",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4794,
+"ref": "REF-01072",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"value": "8",
+"unit": "cm",
+"comparator": "=",
+"role": "claim",
+"echo_of": "Vejregelhåndbog for Kollektiv bustrafik og BRT",
+"setting": "kerb at any other bus stop, for the sake of the bus that swings in over it; the handbook says that this height is not a specially accessible solution",
+"where": "3.4.1, PDF p. 48",
+"quote": "I alle øvrige situationer anbefales et kantstensopspring på 8 cm af hensyn til bussens indsving over kantsten. Denne kanstenshøjde er således ikke udtryk for en specielt tilgængelig løsning.",
+"english": "In all other situations an upstand of 8 cm is recommended because of the bus swinging in over the kerb. This kerb height is thus not the expression of a specially accessible solution.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4797,
+"ref": "REF-01072",
+"subject": "contrasting mark on glass",
+"definition": "A mark on a glass door or wall that stands out from what is around and behind it.",
+"value": "vandrette farvede bånd",
+"role": "claim",
+"setting": "glass of a shelter at a bus stop; other solutions that keep partially sighted people from walking into the shelter will do as well",
+"where": "3.4.1, PDF p. 48",
+"quote": "Glaspartier markeres med vandrette farvede bånd eller andre løsninger, der sikrer at svagsynede ikke går ind i læskærmen.",
+"english": "Glazed parts are marked with horizontal coloured bands or other solutions that make sure that partially sighted people do not walk into the shelter.",
+"groups": [
+"BLIND (named_in_text): svagsynede"
+]
+},
+{
+"id": 4801,
+"ref": "REF-01072",
+"subject": "ramp gradient",
+"definition": "Slope of an accessible ramp expressed as ratio or percentage",
+"value": "1:20",
+"unit": "rise:run ratio",
+"comparator": "<=",
+"role": "claim",
+"setting": "ramps outdoors on public ways; the greatest slope for a ramp proper, for shorter ramps by section 2.3.1; above 1:25 handrails and a landing for each rise of 50 cm are recommended; kerb ramps and ramps from a parking area may be 1:10",
+"where": "3.5.1, PDF p. 50",
+"quote": "Anbefalet længdehældning 40‰ / 1:25 • Maksimal længdehældning 50‰ / 1:20",
+"english": "Recommended slope along the ramp 40‰ / 1:25 • Greatest slope along the ramp 50‰ / 1:20",
+"groups": [
+"MOB (context): Concerns the effort of moving a wheelchair or of walking with difficulty over a slope"
+]
+},
+{
+"id": 4804,
+"ref": "REF-01072",
+"subject": "guard along a drop",
+"definition": "A railing beside a ramp, stair or path where the ground falls away.",
+"value": "Værn anbefales desuden",
+"role": "claim",
+"setting": "ramps outdoors on public ways steeper than 1:25, where the ground falls away to the side more steeply than 1:5; the drawing 3.40 shows a guard where the drop is over 60 cm, and where it is under 60 cm a wheel guard if the side slope is steeper than 1:3; recommended, not required",
+"where": "3.5.1, PDF p. 50",
+"quote": "Værn anbefales desuden, hvis terrænfaldet til siden er stejlere end 1:5.",
+"english": "A guard is recommended as well if the ground falls away to the side more steeply than 1:5.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4808,
+"ref": "REF-01072",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "en taktil (følbar) belægning i kontrastfarve ved rampens begyndelse og afslutning",
+"role": "claim",
+"setting": "checklist for detailed projects: ramps longer than 10 m in all",
+"where": "8.3, PDF p. 88",
+"quote": "Ramper, hvis samlede længde overstiger 10 m, bør forsynes med reposer af mindst 1,5 m´s dybde, samt en taktil (følbar) belægning i kontrastfarve ved rampens begyndelse og afslutning",
+"english": "Ramps whose total length is over 10 m should have landings at least 1.5 m deep, and paving to be felt in a contrasting colour at the beginning and end of the ramp",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4809,
+"ref": "REF-01072",
+"subject": "stair flight width",
+"definition": "Clear width of a flight of steps, between walls or between handrails.",
+"value": "1.5",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "stairs outdoors on public ways, between the handrails; otherwise by how many people pass; recommended, not required",
+"where": "3.5.2, PDF p. 50",
+"quote": "efter følgende anbefalinger: • Anbefalet indvendig bredde (målt mellem håndlister): 1,5 m, i øvrigt afhængig af trafikmængden på stedet. • Max trinhøjde 15 cm",
+"english": "by the following recommendations: • Recommended inner width (measured between handrails): 1.5 m, otherwise depending on the amount of traffic at the place. • Greatest step height 15 cm",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4810,
+"ref": "REF-01072",
+"subject": "stair riser height",
+"definition": "Height of one step, from tread to tread.",
+"value": "15",
+"unit": "cm",
+"comparator": "<=",
+"role": "claim",
+"setting": "stairs outdoors on public ways; the drawing 3.41 gives at most 180 mm and not 15 cm; recommended, not required",
+"where": "3.5.2, PDF p. 50",
+"quote": "efter følgende anbefalinger: • Anbefalet indvendig bredde (målt mellem håndlister): 1,5 m, i øvrigt afhængig af trafikmængden på stedet. • Max trinhøjde 15 cm",
+"english": "by the following recommendations: • Recommended inner width (measured between handrails): 1.5 m, otherwise depending on the amount of traffic at the place. • Greatest step height 15 cm",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4813,
+"ref": "REF-01072",
+"subject": "stair flight width",
+"definition": "Clear width of a flight of steps, between walls or between handrails.",
+"value": "1.5",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "checklist for detailed projects: stairs outdoors on public ways; section 3.5.2 measures the 1.5 m between the handrails and lets it depend otherwise on how many people use the stair",
+"where": "8.3, PDF p. 88",
+"quote": "Trapper bør mindst være 1,5 m brede, og markeret med opmærksomhedsfelter 30 cm før øverste trin",
+"english": "Stairs should be at least 1.5 m wide, and marked with warning fields 30 cm before the topmost step",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4814,
+"ref": "REF-01072",
+"subject": "setback of a tactile field from the step edge",
+"definition": "Distance between the edge of the first step down and the near edge of the field that warns of it.",
+"value": "30",
+"unit": "cm",
+"comparator": "=",
+"role": "claim",
+"setting": "checklist for detailed projects: stairs outdoors on public ways; field that warns of the topmost step",
+"where": "8.3, PDF p. 88",
+"quote": "Trapper bør mindst være 1,5 m brede, og markeret med opmærksomhedsfelter 30 cm før øverste trin",
+"english": "Stairs should be at least 1.5 m wide, and marked with warning fields 30 cm before the topmost step",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4817,
+"ref": "REF-01072",
+"subject": "handrail height",
+"definition": "Vertical height of the top of a handrail above the stair nosing or walking surface.",
+"value": "80 to 90",
+"unit": "cm",
+"comparator": "between",
+"role": "claim",
+"setting": "two handrails, one above the other, on ramps and stairs outdoors; the upper rail; recommended, not required",
+"where": "3.5.3, PDF p. 51",
+"quote": "Det anbefales, at der etableres 2 håndlister, hhv 80-90 og 60-70 cm over terræn.",
+"english": "It is recommended to provide 2 handrails, 80-90 and 60-70 cm above ground respectively.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4825,
+"ref": "REF-01072",
+"subject": "distance of a parking bay from its destination",
+"definition": "Distance between a parking bay for disabled people and the entrance or place it serves.",
+"value": "30",
+"unit": "m",
+"comparator": "<=",
+"role": "claim",
+"setting": "bays for disabled people, as near as possible to the place people go to; at most 30 m if possible, to the entrance door or goal",
+"where": "3.6.1, PDF p. 52",
+"quote": "Handicappladserne placeres så tæt på rejsemålet som muligt, om muligt max. 30 m til indgangsdør/mål.",
+"english": "The bays for disabled people are placed as close to the destination as possible, if possible at most 30 m from the entrance door/goal.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair or with a cane"
+]
+},
+{
+"id": 4826,
+"ref": "REF-01072",
+"subject": "accessible parking",
+"definition": "Designated parking for disabled drivers/passengers",
+"value": "jævnt fordelt langs gaden",
+"role": "claim",
+"setting": "bays for disabled people's vans, in streets with parking along the kerb, such as shopping streets; a suitable number for each 20 bays, no figure given; recommended, not required",
+"where": "3.6.1, PDF p. 52",
+"quote": "Det anbefales også her, at der etableres et passende antal handicapparkeringspladser til kassevogn pr. 20 P-pladser, og at pladserne søges placeret jævnt fordelt langs gaden.",
+"english": "Here too it is recommended that a suitable number of bays for disabled people with vans is provided per 20 bays, and that the bays are spread evenly along the street.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair or with a cane"
+]
+},
+{
+"id": 4827,
+"ref": "REF-01072",
+"subject": "dimensions of the designated parking bays",
+"definition": "Width or length of a parking bay for disabled people, without the zone beside it.",
+"value": "3.5",
+"unit": "m",
+"comparator": ">=",
+"role": "finding",
+"echo_of": "Bekendtgørelse om anvendelse af vejafmærkning",
+"setting": "bays for disabled people; the order on road markings, section 193, which the handbook quotes; for a bay kept for one given vehicle the road authority may allow less; width; may be up to 1 m less where an area of that size beside it can be used for getting out",
+"where": "3.6.2, PDF p. 53",
+"quote": "Bredden af parkeringsbåse for handicappede skal være mindst 3,5 m, Bredden kan dog reduceres med op til 1 m, såfremt der findes tilstødende område af samme størrelse, der er anvendeligt for udstigning.",
+"english": "The width of parking bays for disabled people must be at least 3.5 m, The width can however be reduced by up to 1 m if there is an adjoining area of the same size that can be used for getting out.",
+"groups": [
+"MOB (named_in_text): handicappede"
+]
+},
+{
+"id": 4828,
+"ref": "REF-01072",
+"subject": "dimensions of the designated parking bays",
+"definition": "Width or length of a parking bay for disabled people, without the zone beside it.",
+"value": "4.5",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "bay for a disabled person's van in a parking area, not along a kerb, with room for a lift at the side or the back; where the bay borders on an area that can be used for getting in and out it may by exception be 2.5 m wide; width",
+"where": "3.6.2, PDF p. 53",
+"quote": "Pladser til kassevogn udformes med et brugsareal på 4,5 m x 8,0 m. Det ekstra areal anvendes til manøvrering omkring lift, som kan være monteret på siden eller bagpå bilen.",
+"english": "Bays for vans are laid out with an area for use of 4.5 m x 8.0 m. The extra area is used for manoeuvring around a lift, which may be fitted at the side or at the back of the car.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair or with a cane"
+]
+},
+{
+"id": 4829,
+"ref": "REF-01072",
+"subject": "dimensions of the designated parking bays",
+"definition": "Width or length of a parking bay for disabled people, without the zone beside it.",
+"value": "8.0",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "bay for a disabled person's van in a parking area, with room for a lift at the side or the back; length",
+"where": "3.6.2, PDF p. 53",
+"quote": "Pladser til kassevogn udformes med et brugsareal på 4,5 m x 8,0 m. Det ekstra areal anvendes til manøvrering omkring lift, som kan være monteret på siden eller bagpå bilen.",
+"english": "Bays for vans are laid out with an area for use of 4.5 m x 8.0 m. The extra area is used for manoeuvring around a lift, which may be fitted at the side or at the back of the car.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair or with a cane"
+]
+},
+{
+"id": 4831,
+"ref": "REF-01072",
+"subject": "dimensions of the designated parking bays",
+"definition": "Width or length of a parking bay for disabled people, without the zone beside it.",
+"value": "3.5",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "bay for a disabled person's ordinary car in a parking area, not along a kerb; the width holds an extra 1 m to move over into a wheelchair or use a cane; narrower if kept for one person who does not need it; where the bay borders on an area that can be used for getting in and out it may by exception be 2.5 m wide; width",
+"where": "3.6.2, PDF p. 53",
+"quote": "Pladser til almindelig bil udformes med et brugsareal på 3,5 m x 5,0 m. Den ekstra bredde på 1 m gør det muligt at flytte over i en kørestol eller bruge stokken ved siden af bilen.",
+"english": "Bays for ordinary cars are laid out with an area for use of 3.5 m x 5.0 m. The extra width of 1 m makes it possible to move over into a wheelchair or use the cane beside the car.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair or with a cane"
+]
+},
+{
+"id": 4832,
+"ref": "REF-01072",
+"subject": "dimensions of the designated parking bays",
+"definition": "Width or length of a parking bay for disabled people, without the zone beside it.",
+"value": "5.0",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "bay for a disabled person's ordinary car in a parking area; length",
+"where": "3.6.2, PDF p. 53",
+"quote": "Pladser til almindelig bil udformes med et brugsareal på 3,5 m x 5,0 m. Den ekstra bredde på 1 m gør det muligt at flytte over i en kørestol eller bruge stokken ved siden af bilen.",
+"english": "Bays for ordinary cars are laid out with an area for use of 3.5 m x 5.0 m. The extra width of 1 m makes it possible to move over into a wheelchair or use the cane beside the car.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair or with a cane"
+]
+},
+{
+"id": 4838,
+"ref": "REF-01072",
+"subject": "slope of a level floor area",
+"definition": "Slope, in any direction, of a floor area that is to be level, on which a wheelchair stands, turns or works a door.",
+"value": "1:40",
+"unit": "rise:run ratio",
+"comparator": "<=",
+"role": "claim",
+"setting": "bays for disabled people",
+"where": "3.6.2, PDF p. 54",
+"quote": "Maks. hældning på parkeringspladser på 25 ‰ / 1:40",
+"english": "Greatest slope on parking bays 25 ‰ / 1:40",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair or with a cane"
+]
+},
+{
+"id": 4840,
+"ref": "REF-01072",
+"subject": "dimensions of the designated parking bays",
+"definition": "Width or length of a parking bay for disabled people, without the zone beside it.",
+"value": "2.5",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"echo_of": "Bekendtgørelse om anvendelse af vejafmærkning",
+"setting": "bay for a disabled person's van along a kerb, by the order on road markings, section 193(2); only if the footway is wide enough for a lift at the side, at least 2 m, and the kerb is lowered over 1.5 m at the rear part of the bay; nobody should have to get out onto a cycle track; width",
+"where": "3.6.2, PDF p. 54",
+"quote": "En plads på 2,5 m x 8,0 m langs et fortov kan i hht Bekendtgørelse om anvendelse af Vejafmærkning §193 stk. 2 benyttes, hvis • Fortovet er tilstrækkelig bredt til en lift i siden, mindst 2 m. Der bør ikke være udstigning på cykelsti. • Fortovskanten sænkes i en længde af 1,5 m ud for den bagerste del af pladsen.",
+"english": "A bay of 2.5 m x 8.0 m along a footway can, according to the Order on the use of Road Markings §193 subsection 2, be used if • The footway is wide enough for a lift at the side, at least 2 m. There should be no getting out onto a cycle track. • The edge of the footway is lowered over a length of 1.5 m at the rearmost part of the bay.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair or with a cane"
+]
+},
+{
+"id": 4841,
+"ref": "REF-01072",
+"subject": "dimensions of the designated parking bays",
+"definition": "Width or length of a parking bay for disabled people, without the zone beside it.",
+"value": "8.0",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "bay for a disabled person's van along a kerb, by the order on road markings, section 193(2); only if the footway is wide enough for a lift at the side, at least 2 m, and the kerb is lowered over 1.5 m at the rear part of the bay; nobody should have to get out onto a cycle track; length",
+"where": "3.6.2, PDF p. 54",
+"quote": "En plads på 2,5 m x 8,0 m langs et fortov kan i hht Bekendtgørelse om anvendelse af Vejafmærkning §193 stk. 2 benyttes, hvis • Fortovet er tilstrækkelig bredt til en lift i siden, mindst 2 m. Der bør ikke være udstigning på cykelsti. • Fortovskanten sænkes i en længde af 1,5 m ud for den bagerste del af pladsen.",
+"english": "A bay of 2.5 m x 8.0 m along a footway can, according to the Order on the use of Road Markings §193 subsection 2, be used if • The footway is wide enough for a lift at the side, at least 2 m. There should be no getting out onto a cycle track. • The edge of the footway is lowered over a length of 1.5 m at the rearmost part of the bay.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair or with a cane"
+]
+},
+{
+"id": 4854,
+"ref": "REF-01072",
+"subject": "headroom clearance",
+"definition": "Unobstructed vertical dimension above a route or usable floor area",
+"value": "2.5",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "plants over the walking area; along stretches",
+"where": "3.7.3, PDF p. 57",
+"quote": "På strækninger friholdes en frihøjde på 2,5 m, og ved enkelte genstande f.eks. under trækroner, grene m.m. friholdes en højde på mindst 2,2 m over gangarealet.",
+"english": "Along stretches a free height of 2.5 m is kept clear, and at single objects, e.g. under tree crowns, branches etc., a height of at least 2.2 m above the walking area is kept clear.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4860,
+"ref": "REF-01072",
+"subject": "landscape greenery",
+"definition": "Trees, beds and other plants in the outdoor space of a site.",
+"value": "vælge planter med insektbestøvning frem for vindbestøvning",
+"role": "claim",
+"echo_of": "Astma og Allergiforbundet",
+"setting": "trees and other plants in streets; not kinds with strongly smelling flowers, such as the ash Fraxinus ornus, which can trouble people with asthma or sensitive airways; the handbook gives the Danish asthma and allergy association as its source",
+"where": "3.7.3, PDF p. 57",
+"quote": "Generelt er det en god ide at vælge planter med insektbestøvning frem for vindbestøvning.",
+"english": "In general it is a good idea to choose plants pollinated by insects rather than by wind."
+},
+{
+"id": 4868,
+"ref": "REF-01072",
+"subject": "headroom clearance",
+"definition": "Unobstructed vertical dimension above a route or usable floor area",
+"value": "2.2",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "scaffolding that takes up part of the walking zone; an even way past it is laid; how accessible the way past is may be fitted to the size and length of the works",
+"where": "3.8, PDF p. 59",
+"quote": "Ved stilladsarbejde, der optager en del af gangbanen, omlægges en jævn erstatningsgangbane forbi stilladsarbejdet. Der sikres en frihøjde på 2,2 m og stilladset forsynes med kontrastfarve.",
+"english": "At scaffolding that takes up part of the walking zone, an even replacement walking zone is laid past the scaffolding. A free height of 2.2 m is made sure of, and the scaffold is given a contrasting colour.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4883,
+"ref": "REF-01072",
+"subject": "two-senses principle",
+"definition": "Every item of information is given to at least two of hearing, sight and touch, so that a person without one of them still receives it.",
+"value": "suppleres med lydinformationer",
+"role": "claim",
+"setting": "checklist for detailed projects; as far as possible",
+"where": "8.3, PDF p. 89",
+"quote": "Informationstavler og –skærme bør så vidt muligt suppleres med lydinformationer",
+"english": "Information boards and screens should as far as possible be supplemented with sound information",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4885,
+"ref": "REF-01072",
+"subject": "hearing loop",
+"definition": "Audio frequency induction loop system for hearing aid users",
+"value": "suppleres så vidt muligt med lydinformationer samt teleslynge",
+"role": "claim",
+"setting": "checklist for transport terminals",
+"where": "8.9, PDF p. 101",
+"quote": "Informationstavler og –skærme suppleres så vidt muligt med lydinformationer samt teleslynge",
+"english": "Information boards and screens are supplemented as far as possible with sound information and a hearing loop",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that reaches them clearly"
+]
+},
+{
+"id": 4886,
+"ref": "REF-01072",
+"subject": "legibility from seated or low eye level",
+"definition": "A sign, plan, marking or menu can be read from the eye height of a wheelchair user or a person of short stature.",
+"value": "informationer i kørestolshøjde",
+"role": "claim",
+"setting": "checklist for transport terminals",
+"where": "8.9, PDF p. 101",
+"quote": "Informationstavler bør være godt og jævnt belyst, suppleret med informationer i kørestolshøjde og evt. med reliefskrift (ved større terminaler kan egentlig reliefkort være en hjælp for synshandicappede).",
+"english": "Information boards should be well and evenly lit, supplemented with information at wheelchair height and possibly with raised writing (at larger terminals an actual relief map can be a help for people with visual impairment).",
+"groups": [
+"MOB (named_in_text): kørestolshøjde"
+]
+},
+{
+"id": 4887,
+"ref": "REF-01072",
+"subject": "tactile plan or model of a building",
+"definition": "A plan in relief or a model from which the layout of a building can be read by touch.",
+"value": "egentlig reliefkort være en hjælp for synshandicappede",
+"role": "claim",
+"setting": "checklist for transport terminals; larger terminals only; named as something that can help, not asked for",
+"where": "8.9, PDF p. 101",
+"quote": "Informationstavler bør være godt og jævnt belyst, suppleret med informationer i kørestolshøjde og evt. med reliefskrift (ved større terminaler kan egentlig reliefkort være en hjælp for synshandicappede).",
+"english": "Information boards should be well and evenly lit, supplemented with information at wheelchair height and possibly with raised writing (at larger terminals an actual relief map can be a help for people with visual impairment).",
+"groups": [
+"BLIND (named_in_text): synshandicappede"
+]
+},
+{
+"id": 4892,
+"ref": "REF-01207",
+"subject": "daylight",
+"definition": "Natural light in a room.",
+"value": "lumière du jour reste relativement homogène tout au long de la journée",
+"role": "finding",
+"setting": "common rooms and bedrooms that face mainly north, in homes for people who see badly; such rooms are then not to be too deep, with the longest side along the façade, and the windows are to be large and close to the ceiling",
+"where": "Orientation et forme des espaces communs et des chambres, PDF p. 22",
+"quote": "Dans les pièces orientées principalement au nord, la lumière lumière du jour reste relativement homogène tout au long de la journée, puisque la lumière directe du soleil ne pénètre directement dans la pièce. Pour que la luminosité de la pièce soit suffisante tout au long de la journée, les pièces orientées au nord ne doivent pas être trop profondes et le côté le plus long parallèle à la façade.",
+"english": "In rooms that face mainly north, daylight stays relatively even throughout the day, since direct sunlight does not enter the room directly. So that the brightness of the room is sufficient throughout the day, rooms facing north must not be too deep, and the longest side parallel to the façade.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4896,
+"ref": "REF-01207",
+"subject": "illuminance",
+"definition": "Amount of light that falls on a surface, stated in lux.",
+"value": "doit rester allumé même les jours ensoleillés",
+"role": "claim",
+"setting": "corridors, and in general inside homes for old people; sensors may lower the artificial light when daylight in the room is enough (PDF p. 30)",
+"where": "Emplacement et taille des fenêtres, PDF p. 23",
+"quote": "En général, l’éclairage artificiel doit rester allumé même les jours ensoleillés",
+"english": "In general, artificial lighting must stay on even on sunny days",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4898,
+"ref": "REF-01207",
+"subject": "glare-free lighting",
+"definition": "Lighting that is bright enough and does not dazzle, directly or by reflection.",
+"value": "mieux protégées contre l’éblouissement",
+"role": "claim",
+"setting": "old people; no light level is given",
+"where": "Lumière et âge, PDF p. 25",
+"quote": "Les personnes âgées ont besoin de deux à trois fois plus de lumière que les jeunes pour réaliser les mêmes performances visuelles. Mais elles doivent en même temps être mieux protégées contre l’éblouissement.",
+"english": "Old people need two to three times more light than the young to reach the same visual performance. But at the same time they must be better protected against dazzle.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4899,
+"ref": "REF-01207",
+"subject": "daylight",
+"definition": "Natural light in a room.",
+"value": "bénéficier de la lumière du jour depuis un lieu sécurisé",
+"role": "claim",
+"setting": "people who do not leave the home they live in; recommended, not required; at least thirty minutes of daylight at the start of each day are said to be needed",
+"where": "Rythme sommeil-éveil, PDF p. 26",
+"quote": "La conception architecturale devrait permettre aux personnes qui ne quittent pas l’enceinte de l’institution de bénéficier de la lumière du jour depuis un lieu sécurisé comme un patio, un jardin d’hiver ou une véranda.",
+"english": "The architectural design should let people who do not leave the grounds of the institution have daylight from a safe place such as a patio, a winter garden or a veranda.",
+"groups": [
+"DEM (context): Concerns old people whose orientation or understanding of what they see is impaired, of whom the guide speaks beside people who see badly",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4901,
+"ref": "REF-01207",
+"subject": "colour temperature",
+"definition": "Warmth/coolness of light measured in Kelvin",
+"value": "4000",
+"unit": "kelvin",
+"comparator": "=",
+"role": "claim",
+"setting": "standard light, and light to work by, in homes for old people; about this value",
+"where": "Température de couleur, PDF p. 28",
+"quote": "Blanc standard ≈ 4000 K Objectif lumière pour le travail Lumière standard",
+"english": "Standard white ≈ 4000 K Objective, light for work Standard light",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEM (context): Concerns old people whose orientation or understanding of what they see is impaired, of whom the guide speaks beside people who see badly"
+]
+},
+{
+"id": 4903,
+"ref": "REF-01207",
+"subject": "glare-free lighting",
+"definition": "Lighting that is bright enough and does not dazzle, directly or by reflection.",
+"value": "luminaires de grande superficie avec diffuseur",
+"role": "claim",
+"setting": "high light levels, in homes for old people; because the blue part of white light can harm the eye if one looks long at an unshielded point source; the guide adds that the CIE in 2019 ruled out risks in normal use of LED lighting",
+"where": "Défis de la lumière bleue, PDF p. 28",
+"quote": "Pour cette raison, les niveaux d’éclairement élevés doivent être générés par des luminaires de grande superficie avec diffuseur.",
+"english": "For this reason, high light levels must be produced by large luminaires with a diffuser.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4910,
+"ref": "REF-01207",
+"subject": "illuminance",
+"definition": "Amount of light that falls on a surface, stated in lux.",
+"value": "maintenus tout au long de la journée et par tous les temps",
+"role": "claim",
+"setting": "rooms open to residents of homes for old people; the levels are those of the Swiss directive SLG 104 or, where it gives none, the high requirements (Ēm,u) of the standard SN EN 12464-1; the guide gives no table of them",
+"where": "Contrôle des niveaux d’éclairement et économies d’énergie, PDF p. 30",
+"quote": "Les niveaux d’éclairement minimaux doivent être maintenus tout au long de la journée et par tous les temps.",
+"english": "The least light levels must be kept throughout the day and in all weathers.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4919,
+"ref": "REF-01207",
+"subject": "low-reflection surface",
+"definition": "A floor, wall, furniture or glass surface that does not mirror images or throw back glare.",
+"value": "ne devrait pas dépasser une valeur de 15 GU",
+"role": "claim",
+"setting": "floors, walls, signs and furniture in places where old people and people who see badly live; gloss is given in gloss units (GU); recommended, not required",
+"where": "Brillance, PDF p. 33",
+"quote": "Les surfaces des sols, des murs, des éléments de signalisation et du mobilier doivent donc être mates ou mates ternes. La brillance se mesure en unités de brillance (gloss units, GU) et ne devrait pas dépasser une valeur de 15 GU.",
+"english": "The surfaces of floors, walls, signs and furniture must therefore be matt or dull matt. Gloss is measured in gloss units (GU) and should not exceed a value of 15 GU.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4921,
+"ref": "REF-01207",
+"subject": "trial by a representative group of users",
+"definition": "A solution or rule is tried or approved by a group of disabled people with different disabilities before it is used.",
+"value": "avec la participation de personnes malvoyantes, sensibles à l’éblouissement",
+"role": "claim",
+"setting": "lights tried in the place itself before they are chosen, in homes for old people; recommended, not required",
+"where": "Essais de luminaires, PDF p. 35",
+"quote": "Ce test devrait être conduit avec la participation de personnes malvoyantes, sensibles à l’éblouissement, et des décideurs portant des lunettes de simulation.",
+"english": "This test should be conducted with the participation of people who see badly, who are sensitive to dazzle, and of decision-makers wearing simulation glasses.",
+"groups": [
+"BLIND (named_in_text): personnes malvoyantes"
+]
+},
+{
+"id": 4922,
+"ref": "REF-01207",
+"subject": "dimmable lighting",
+"definition": "Artificial lighting whose brightness the users of a room can adjust.",
+"value": "régler le niveau d’éclairement selon les occupations du résident",
+"role": "claim",
+"setting": "private rooms of people who see badly; they must be able to try lamps of different strength and colour first",
+"where": "Essais de luminaires, PDF p. 35",
+"quote": "L’installation de variateurs permettra de régler le niveau d’éclairement selon les occupations du résident.",
+"english": "Fitting dimmers will make it possible to set the light level according to what the resident is doing.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4924,
+"ref": "REF-01207",
+"subject": "indirect lighting",
+"definition": "Lighting whose source is not seen directly.",
+"value": "Privilégier l’éclairage indirect",
+"role": "claim",
+"setting": "homes for old people; or large luminaires instead; recommended, not required",
+"where": "Contrôler l’éblouissement et l’homogénéité, PDF p. 35",
+"quote": "Privilégier l’éclairage indirect ou des luminaires de grande superficie",
+"english": "Prefer indirect lighting or large luminaires",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4926,
+"ref": "REF-01207",
+"subject": "glare-free lighting",
+"definition": "Lighting that is bright enough and does not dazzle, directly or by reflection.",
+"value": "protéger de l’éblouissement les personnes alitées",
+"role": "claim",
+"setting": "people lying in bed, in therapeutic baths or physiotherapy, or in an armchair that tips back, if the light sources are in the line of their gaze",
+"where": "Contrôler l’éblouissement et l’homogénéité, PDF p. 35",
+"quote": "Veiller à protéger de l’éblouissement les personnes alitées (par exemple dans leur chambre ou lors de bains thérapeutiques ou de traitements de physiothérapie ou en fauteuil relax) si les sources lumineuses se situent dans l’axe de leur regard.",
+"english": "Take care to protect from dazzle people who are lying down (for example in their room or during therapeutic baths or physiotherapy or in a reclining chair) if the light sources are in the line of their gaze.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4928,
+"ref": "REF-01207",
+"subject": "contrast with their background",
+"definition": "Letters or symbols of a sign, key or screen are light on dark or dark on light.",
+"value": "VRL de la couleur claire ≥ 6 fois VRL de la couleur foncée",
+"role": "claim",
+"setting": "lettering, written information, warnings of danger and marks on steps; light reflectance value of the light colour against the dark one; the lighter colour has a value of at least 60; the guide says that the Swiss standard SIA 500 and directive SLG 104 ask for a least contrast",
+"where": "Déterminer les contrastes nécessaires, PDF p. 39",
+"quote": "Inscriptions et avertissements de danger VRL de la couleur claire ≥ 6 fois VRL de la couleur foncée Couleur claire : VRL ≥ 60 (0.6) Inscriptions, informations écrites, signalement des marches",
+"english": "Lettering and warnings of danger LRV of the light colour ≥ 6 times LRV of the dark colour Light colour: LRV ≥ 60 (0.6) Lettering, written information, marking of steps",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4929,
+"ref": "REF-01207",
+"subject": "light reflectance value of a surface",
+"definition": "Share of the light falling on one surface that it reflects.",
+"value": "60",
+"unit": "points",
+"comparator": ">=",
+"role": "claim",
+"setting": "the lighter of the two colours, wherever the guide asks for contrast: lettering, warnings of danger and marks on steps; small objects or markings seen from a distance; surfaces against each other, such as wall and floor; the guide says that the Swiss standard SIA 500 and directive SLG 104 ask for a least contrast",
+"where": "Déterminer les contrastes nécessaires, PDF p. 39",
+"quote": "Inscriptions et avertissements de danger VRL de la couleur claire ≥ 6 fois VRL de la couleur foncée Couleur claire : VRL ≥ 60 (0.6) Inscriptions, informations écrites, signalement des marches",
+"english": "Lettering and warnings of danger LRV of the light colour ≥ 6 times LRV of the dark colour Light colour: LRV ≥ 60 (0.6) Lettering, written information, marking of steps",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4930,
+"ref": "REF-01207",
+"subject": "contrast of furniture and fittings with what is behind them",
+"definition": "Furniture, posts, buttons and other objects differ in colour or lightness from what is behind them, so that they are found by sight and not walked into.",
+"value": "VRL de la couleur claire ≥ 4 fois VRL de la couleur foncée",
+"role": "claim",
+"setting": "small objects or markings seen from a distance, such as door handles, door frames, switches, push buttons, handrails, the main entrance and guiding marks at the end of a corridor; for long objects the smallest dimension counts, such as the diameter of a handle; the lighter colour has a value of at least 60",
+"where": "Déterminer les contrastes nécessaires, PDF p. 39",
+"quote": "Petits objets* ou marquages observés à distance VRL de la couleur claire ≥ 4 fois VRL de la couleur foncée Couleur claire : VRL ≥ 60 (0.6) Poignée de porte, embrasure de porte, interrupteur, bouton-poussoir, main courante, entrée principale d’un bâtiment, éléments de guidage au bout d’un couloir",
+"english": "Small objects* or markings seen from a distance LRV of the light colour ≥ 4 times LRV of the dark colour Light colour: LRV ≥ 60 (0.6) Door handle, door frame, switch, push button, handrail, main entrance of a building, guiding elements at the end of a corridor",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4933,
+"ref": "REF-01207",
+"subject": "wayfinding",
+"definition": "System enabling navigation through built environment",
+"value": "préserver des références visuelles avec l’extérieur",
+"role": "claim",
+"setting": "corridors and lounges of homes for old people; a patio or garden seen from one side of the building only can serve as a landmark",
+"where": "Relation de l’intérieur vers l’extérieur, PDF p. 44",
+"quote": "Les couloirs et les salons devraient préserver des références visuelles avec l’extérieur. Un patio ou un jardin visible depuis un seul côté du bâtiment, peut ainsi servir de point de repère lorsqu’on se déplace à l’intérieur",
+"english": "Corridors and lounges should keep visual references to the outside. A patio or garden visible from one side of the building only can thus serve as a landmark when moving about inside",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEM (context): Concerns old people whose orientation or understanding of what they see is impaired, of whom the guide speaks beside people who see badly"
+]
+},
+{
+"id": 4942,
+"ref": "REF-01207",
+"subject": "surface pattern",
+"definition": "A repeated visible figure on a floor, wall, grille, board or fabric.",
+"value": "Les surfaces monochromes avec arêtes des marches contrastées",
+"role": "claim",
+"setting": "stairs",
+"where": "Augmenter la sécurité, PDF p. 46",
+"quote": "Les surfaces monochromes avec arêtes des marches contrastées facilitent la reconnaissance des escaliers et leur utilisation.",
+"english": "Surfaces of one colour with contrasted step edges make stairs easier to recognise and to use.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4943,
+"ref": "REF-01207",
+"subject": "handrail extension",
+"definition": "Horizontal length by which a handrail runs on beyond the first and last step or the ends of a ramp.",
+"value": "30",
+"unit": "cm",
+"comparator": ">=",
+"role": "claim",
+"setting": "stairs; the start of the handrail, before the steps; caption of a photograph of an outdoor stair",
+"where": "Augmenter la sécurité, PDF p. 46",
+"quote": "Les mains courantes commencent au moins à 30 cm avant les marches ; leur diamètre leur forme et leur installation permettent une bonne préhension.",
+"english": "The handrails begin at least 30 cm before the steps; their diameter, their shape and their fitting allow a good grip.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4949,
+"ref": "REF-01207",
+"subject": "surface pattern",
+"definition": "A repeated visible figure on a floor, wall, grille, board or fabric.",
+"value": "peuvent être perçus comme des trous",
+"role": "finding",
+"setting": "dark carpets and large patterns on floors in homes for old people",
+"where": "Éviter les pièges et les distracteurs visuels, PDF p. 50",
+"quote": "Les tapis sombres et les grands motifs au sol peuvent être perçus comme des trous, les lignes en zigzag comme des objets en mouvement, et les sols à carreaux ou à rayures comme des marches ou des changements de niveau.",
+"english": "Dark carpets and large patterns on the floor can be perceived as holes, zigzag lines as moving objects, and checked or striped floors as steps or changes of level.",
+"groups": [
+"DEM (context): Concerns old people whose orientation or understanding of what they see is impaired, of whom the guide speaks beside people who see badly",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4964,
+"ref": "REF-01207",
+"subject": "two-senses principle",
+"definition": "Every item of information is given to at least two of hearing, sight and touch, so that a person without one of them still receives it.",
+"value": "disposer de dispositifs tactile et/ou sonores",
+"role": "claim",
+"setting": "homes for old people",
+"where": "Informations multisensorielles, PDF p. 57",
+"quote": "Pour accéder aux informations visuelles, les personnes ayant une déficience sensorielle devraient disposer de dispositifs tactile et/ou sonores.",
+"english": "To reach visual information, people with a sensory impairment should have tactile and/or sound devices.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4978,
+"ref": "REF-01206",
+"subject": "slip-resistant surface",
+"definition": "A floor or paving that does not become slippery, wet or dry.",
+"value": "Etre non glissants",
+"role": "finding",
+"echo_of": "Arrêté du 15 janvier 2007",
+"setting": "nosings of stairs in public ways, in France; what the order of 15 January 2007 asks for",
+"where": "IV. Traitements des nez de marches, PDF p. 2",
+"quote": "Les nez de marches doivent répondre aux exigences suivantes : - Etre non glissants, - Ne pas présenter de débord par rapport à la contremarche.",
+"english": "The nosings must meet the following requirements: - Be non-slip, - Not project beyond the riser.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4981,
+"ref": "REF-01206",
+"subject": "slip-resistant surface",
+"definition": "A floor or paving that does not become slippery, wet or dry.",
+"value": "non glissants",
+"role": "claim",
+"setting": "all nosings of stairs in public ways and in buildings open to the public; the confederation's own demand",
+"where": "IV. Traitements des nez de marches, PDF p. 2",
+"quote": "Tous les nez de marche doivent être contrastés et non glissants, peu importe que l’escalier soit en voirie ou dans un E.R.P.",
+"english": "All nosings must be contrasted and non-slip, no matter whether the stair is in a public way or in a building open to the public.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4982,
+"ref": "REF-01206",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"value": "une main courante de chaque côté de l'escalier ou une main courante intermédiaire",
+"role": "finding",
+"echo_of": "Arrêté du 15 janvier 2007",
+"setting": "stairs of three steps or more in public ways, in France; above 4.20 m of width, at least one double intermediate handrail; what the order of 15 January 2007 asks for",
+"where": "V. Mains courantes, PDF p. 2",
+"quote": "Obligatoires à prévoir à partir de 3 marches et disposées comme suit : une main courante de chaque côté de l'escalier ou une main courante intermédiaire avec appui possible de part et d'autre.",
+"english": "Compulsory, to be provided from 3 steps on and placed as follows: a handrail on each side of the stair or an intermediate handrail that can be leant on from either side.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4983,
+"ref": "REF-01206",
+"subject": "stair flight width",
+"definition": "Clear width of a flight of steps, between walls or between handrails.",
+"value": "1.20",
+"unit": "m",
+"comparator": ">=",
+"role": "finding",
+"echo_of": "Arrêté du 15 janvier 2007",
+"setting": "stairs in public ways, in France, free passage between two handrails; what the order of 15 January 2007 asks for",
+"where": "V. Mains courantes, PDF p. 2",
+"quote": "Pour les escaliers de plus de 4,20 m de largeur, prévoir, au moins une double main courante intermédiaire. • Laisser 1,20 m de passage libre minimum entre 2 mains courantes",
+"english": "For stairs more than 4.20 m wide, provide at least one double intermediate handrail. • Leave at least 1.20 m of free passage between 2 handrails",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4986,
+"ref": "REF-01206",
+"subject": "handrail height",
+"definition": "Vertical height of the top of a handrail above the stair nosing or walking surface.",
+"value": "0.80 to 1",
+"unit": "m",
+"comparator": "between",
+"role": "claim",
+"setting": "handrails of stairs in public ways, measured upright above the nosings; at the least height required of a guard where the rail is one; the confederation's own demand",
+"where": "V. Mains courantes, PDF p. 2",
+"quote": "À positionner entre 0,80 m et 1 m de hauteur, mesurée à la verticale des nez de marches",
+"english": "To be placed between 0.80 m and 1 m in height, measured upright above the nosings",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4987,
+"ref": "REF-01206",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"value": "Ne doivent jamais être souples et/ou mobiles (cordes, chaînes...)",
+"role": "claim",
+"setting": "handrails of stairs in public ways, and barriers; contrast is called an advantage, not a duty",
+"where": "V. Mains courantes, PDF p. 3",
+"quote": "Doivent être contrastées par rapport à l’environnement serait un plus. • Ne doivent jamais être souples et/ou mobiles (cordes, chaînes...), idem pour les barrières de protection.",
+"english": "Must be contrasted against their surroundings would be an advantage. • Must never be flexible and/or movable (ropes, chains...), likewise for protective barriers.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4988,
+"ref": "REF-01206",
+"subject": "contrast of furniture and fittings with what is behind them",
+"definition": "Furniture, posts, buttons and other objects differ in colour or lightness from what is behind them, so that they are found by sight and not walked into.",
+"value": "contrastées par rapport à l’environnement serait un plus",
+"role": "claim",
+"setting": "handrails of stairs in public ways; contrast is called an advantage, not a duty",
+"where": "V. Mains courantes, PDF p. 3",
+"quote": "Doivent être contrastées par rapport à l’environnement serait un plus. • Ne doivent jamais être souples et/ou mobiles (cordes, chaînes...), idem pour les barrières de protection.",
+"english": "Must be contrasted against their surroundings would be an advantage. • Must never be flexible and/or movable (ropes, chains...), likewise for protective barriers.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+}
+]

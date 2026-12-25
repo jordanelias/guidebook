@@ -1,0 +1,873 @@
+[
+{
+"id": 4757,
+"ref": "REF-01072",
+"subject": "free space beside a tactile guide strip",
+"definition": "Distance on one side of a tactile guide strip within which no furniture, sign or other object stands.",
+"value": "0.5",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "checklist for detailed projects: the middle of the walking zone, where the guide line lies; on each side",
+"where": "8.3, PDF p. 87",
+"quote": "Midten af gangbanen er god orientering for personer der er blinde og personer med nedsat syn og friholdt for genstande i en afstand af mindst 0,5 m til hver side",
+"english": "The middle of the walking zone is good orientation for people who are blind and people with impaired sight, and kept free of objects for a distance of at least 0.5 m on each side",
+"groups": [
+"BLIND (named_in_text): personer der er blinde"
+]
+},
+{
+"id": 4758,
+"ref": "REF-01072",
+"subject": "free space beside a tactile guide strip",
+"definition": "Distance on one side of a tactile guide strip within which no furniture, sign or other object stands.",
+"value": "150",
+"unit": "cm",
+"comparator": ">=",
+"role": "claim",
+"setting": "checklist for pedestrian areas; more than the 80 and 50 cm asked for in the handbook's own section on guide lines; on each side",
+"where": "8.7, PDF p. 97",
+"quote": "Særlige ledelinjer bør friholdes for faste genstande inden for 150 cm på hver side",
+"english": "Special guide lines should be kept free of fixed objects within 150 cm on each side",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4807,
+"ref": "REF-01072",
+"subject": "landing length",
+"definition": "Usable length of a level landing, measured in the direction of travel.",
+"value": "1.5",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "checklist for detailed projects: ramps longer than 10 m in all",
+"where": "8.3, PDF p. 88",
+"quote": "Ramper, hvis samlede længde overstiger 10 m, bør forsynes med reposer af mindst 1,5 m´s dybde, samt en taktil (følbar) belægning i kontrastfarve ved rampens begyndelse og afslutning",
+"english": "Ramps whose total length is over 10 m should have landings at least 1.5 m deep, and paving to be felt in a contrasting colour at the beginning and end of the ramp",
+"groups": [
+"MOB (context): Concerns people who can stand or walk only a short while before they must rest",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4808,
+"ref": "REF-01072",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "en taktil (følbar) belægning i kontrastfarve ved rampens begyndelse og afslutning",
+"role": "claim",
+"setting": "checklist for detailed projects: ramps longer than 10 m in all",
+"where": "8.3, PDF p. 88",
+"quote": "Ramper, hvis samlede længde overstiger 10 m, bør forsynes med reposer af mindst 1,5 m´s dybde, samt en taktil (følbar) belægning i kontrastfarve ved rampens begyndelse og afslutning",
+"english": "Ramps whose total length is over 10 m should have landings at least 1.5 m deep, and paving to be felt in a contrasting colour at the beginning and end of the ramp",
+"groups": [
+"MOB (context): Concerns people who can stand or walk only a short while before they must rest",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4813,
+"ref": "REF-01072",
+"subject": "stair flight width",
+"definition": "Clear width of a flight of steps, between walls or between handrails.",
+"value": "1.5",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "checklist for detailed projects: stairs outdoors on public ways",
+"where": "8.3, PDF p. 88",
+"quote": "Trapper bør mindst være 1,5 m brede, og markeret med opmærksomhedsfelter 30 cm før øverste trin",
+"english": "Stairs should be at least 1.5 m wide, and marked with warning fields 30 cm before the topmost step",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4814,
+"ref": "REF-01072",
+"subject": "setback of a tactile field from the step edge",
+"definition": "Distance between the edge of the first step down and the near edge of the field that warns of it.",
+"value": "30",
+"unit": "cm",
+"comparator": "=",
+"role": "claim",
+"setting": "checklist for detailed projects: stairs outdoors on public ways; field that warns of the topmost step",
+"where": "8.3, PDF p. 88",
+"quote": "Trapper bør mindst være 1,5 m brede, og markeret med opmærksomhedsfelter 30 cm før øverste trin",
+"english": "Stairs should be at least 1.5 m wide, and marked with warning fields 30 cm before the topmost step",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4815,
+"ref": "REF-01072",
+"subject": "visual contrast on tread nosings",
+"definition": "The edge of each step stands out from the tread by its lightness or colour.",
+"value": "Forkanten af hvert trin bør markeres tydeligt",
+"role": "claim",
+"setting": "checklist for detailed projects: stairs outdoors on public ways",
+"where": "8.3, PDF p. 88",
+"quote": "Forkanten af hvert trin bør markeres tydeligt med afvigende farve, horisontalt og vertikalt",
+"english": "The front edge of each step should be clearly marked in a differing colour, horizontally and vertically",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4816,
+"ref": "REF-01072",
+"subject": "stair",
+"definition": "A flight of steps by which a level difference is climbed on foot.",
+"value": "lige forløb",
+"role": "claim",
+"setting": "checklist for detailed projects: stairs outdoors on public ways, as far as possible",
+"where": "8.3, PDF p. 88",
+"quote": "Trapper bør så vidt muligt udformes med lige forløb",
+"english": "Stairs should as far as possible be made with straight flights",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4845,
+"ref": "REF-01072",
+"subject": "parking place for three-wheeled cycles and scooters",
+"definition": "A place without racks, wide enough, kept for three-wheeled cycles or for the electric scooters of disabled people.",
+"value": "pladser reserveret til trehjulede cykler",
+"role": "claim",
+"setting": "larger cycle parks",
+"where": "3.6.3, PDF p. 55",
+"quote": "Ved større cykelparkeringsanlæg bør der sikres pladser reserveret til trehjulede cykler. Disse markeres med skiltning. Der opstilles ikke stativer. Pladserne er vejledende dobbelt bredde af en almindelig cykelparkering.",
+"english": "At larger cycle parks, places reserved for three-wheeled cycles should be provided. These are marked with signs. No racks are put up. As a guide the places are twice the width of an ordinary cycle parking place.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4846,
+"ref": "REF-01072",
+"subject": "parking place for three-wheeled cycles and scooters",
+"definition": "A place without racks, wide enough, kept for three-wheeled cycles or for the electric scooters of disabled people.",
+"value": "parkeringspladser for trehjulede cykler, elscootere",
+"role": "claim",
+"setting": "checklist for transport terminals",
+"where": "8.9, PDF p. 102",
+"quote": "Der bør være praktisk anvendelige parkeringspladser for trehjulede cykler, elscootere o. lign.",
+"english": "There should be parking places of practical use for three-wheeled cycles, electric scooters and the like",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4847,
+"ref": "REF-01072",
+"subject": "interval between rest places",
+"definition": "Length of a route after which a place to sit and rest is provided.",
+"value": "100",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "busier walking streets; seats are recommended too at squares, playgrounds and green areas; recommended, not required",
+"where": "3.7.1, PDF p. 55",
+"quote": "Der anbefales etableret siddemuligheder for hver 100 m på mere befærdede fodgængerstrøg.",
+"english": "It is recommended that places to sit are provided every 100 m in busier walking streets.",
+"groups": [
+"MOB (context): Concerns people who can stand or walk only a short while before they must rest"
+]
+},
+{
+"id": 4848,
+"ref": "REF-01072",
+"subject": "dimensions of a seat",
+"definition": "Height, depth or width of the seat of a bench, or depth or width of a seat in a shower or changing room. The height of a shower seat has its own entry.",
+"value": "40 to 45",
+"unit": "cm",
+"comparator": "between",
+"role": "claim",
+"setting": "benches outdoors; it is not said from where the 75-79 cm of the backrest are measured; height of the seat; recommended, not required",
+"where": "3.7.1, PDF p. 55",
+"quote": "Bænke anbefales udført med • Siddehøjde 40-45 cm • Armlæn 22-30 cm over sæde • Ryglæn 75-79 cm højt og med en hældning 105-1100",
+"english": "Benches are recommended to be made with • Seat height 40-45 cm • Armrest 22-30 cm above seat • Backrest 75-79 cm high and with a slope of 105-1100 (the last nought stands for the degree sign)",
+"groups": [
+"MOB (context): Concerns people who can stand or walk only a short while before they must rest"
+]
+},
+{
+"id": 4849,
+"ref": "REF-01072",
+"subject": "bench backrest height",
+"definition": "Height of the backrest of a bench or seat above the seat.",
+"value": "75 to 79",
+"unit": "cm",
+"comparator": "between",
+"role": "claim",
+"setting": "benches outdoors; it is not said from where the 75-79 cm of the backrest are measured; probably above the ground and not above the seat; recommended, not required",
+"where": "3.7.1, PDF p. 55",
+"quote": "Bænke anbefales udført med • Siddehøjde 40-45 cm • Armlæn 22-30 cm over sæde • Ryglæn 75-79 cm højt og med en hældning 105-1100",
+"english": "Benches are recommended to be made with • Seat height 40-45 cm • Armrest 22-30 cm above seat • Backrest 75-79 cm high and with a slope of 105-1100 (the last nought stands for the degree sign)",
+"groups": [
+"MOB (context): Concerns people who can stand or walk only a short while before they must rest"
+]
+},
+{
+"id": 4850,
+"ref": "REF-01072",
+"subject": "additional space for aids and assistance",
+"definition": "Floor space beyond the usual allowance for a wheelchair, rollator, personal assistant, assistance dog or medical device.",
+"value": "plads ved siden af bænken til kørestol eller barnevogn",
+"role": "claim",
+"setting": "benches outdoors",
+"where": "3.7.1, PDF p. 56",
+"quote": "Der bør være plads ved siden af bænken til kørestol eller barnevogn, så en gående og en kørestolsbruger kan sidde ned og holde hvil samtidig.",
+"english": "There should be room beside the bench for a wheelchair or pram, so that a person who walks and a wheelchair user can sit down and rest at the same time.",
+"groups": [
+"MOB (named_in_text): kørestol"
+]
+},
+{
+"id": 4851,
+"ref": "REF-01072",
+"subject": "back support",
+"definition": "A bench has a rest for the back or stands fixed against a wall.",
+"value": "mindst en tredjedel af siddemulighederne i et område udføres med ryg- og armlæn",
+"role": "claim",
+"setting": "benches of one area outdoors; recommended, not required",
+"where": "3.7.1, PDF p. 56",
+"quote": "Det anbefales, at mindst en tredjedel af siddemulighederne i et område udføres med ryg- og armlæn.",
+"english": "It is recommended that at least a third of the places to sit in an area are made with backrests and armrests.",
+"groups": [
+"MOB (context): Concerns people who can stand or walk only a short while before they must rest"
+]
+},
+{
+"id": 4852,
+"ref": "REF-01072",
+"subject": "circulation route",
+"definition": "Continuous route through a building used for horizontal movement between spaces",
+"value": "en kørestolsbruger uden problemer kan passere bommene",
+"role": "claim",
+"setting": "barriers across a path against cyclists",
+"where": "3.7.2, PDF p. 56",
+"quote": "Stibomme bør placeres, så en kørestolsbruger uden problemer kan passere bommene, mens man ikke bør kunne cykle igennem.",
+"english": "Path barriers should be placed so that a wheelchair user can pass the bars without trouble, while it should not be possible to cycle through.",
+"groups": [
+"MOB (named_in_text): kørestolsbruger"
+]
+},
+{
+"id": 4853,
+"ref": "REF-01072",
+"subject": "light reflectance value of a surface",
+"definition": "Share of the light falling on one surface that it reflects.",
+"value": "15 to 20",
+"unit": "cm",
+"comparator": "between",
+"role": "claim",
+"setting": "barriers across a path; the low bar",
+"where": "3.7.2, PDF p. 56",
+"quote": "Stibomme bør udføres med en vandret markering i 15-20 cms højde.",
+"english": "Path barriers should be made with a horizontal marking at a height of 15-20 cm.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4854,
+"ref": "REF-01072",
+"subject": "headroom clearance",
+"definition": "Unobstructed vertical dimension above a route or usable floor area",
+"value": "2.5",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "plants over the walking area; along stretches",
+"where": "3.7.3, PDF p. 57",
+"quote": "På strækninger friholdes en frihøjde på 2,5 m, og ved enkelte genstande f.eks. under trækroner, grene m.m. friholdes en højde på mindst 2,2 m over gangarealet.",
+"english": "Along stretches a free height of 2.5 m is kept clear, and at single objects, e.g. under tree crowns, branches etc., a height of at least 2.2 m above the walking area is kept clear.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4855,
+"ref": "REF-01072",
+"subject": "headroom clearance",
+"definition": "Unobstructed vertical dimension above a route or usable floor area",
+"value": "2.2",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "plants over the walking area; under single objects such as tree crowns and branches",
+"where": "3.7.3, PDF p. 57",
+"quote": "På strækninger friholdes en frihøjde på 2,5 m, og ved enkelte genstande f.eks. under trækroner, grene m.m. friholdes en højde på mindst 2,2 m over gangarealet.",
+"english": "Along stretches a free height of 2.5 m is kept clear, and at single objects, e.g. under tree crowns, branches etc., a height of at least 2.2 m above the walking area is kept clear.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4856,
+"ref": "REF-01072",
+"subject": "continuous edge that can be followed",
+"definition": "A wall, border, floor edge or other continuous element that a person can follow with a cane or a foot along a route.",
+"value": "Hække er mindre egnede",
+"role": "claim",
+"setting": "edges used as a natural guide line; a grass verge against even paving can serve",
+"where": "3.7.3, PDF p. 57",
+"quote": "Hække er mindre egnede pga. risikoen for grene i øjenhøjde, beskadigelse af øjnene og at blindestokke sidder fast",
+"english": "Hedges are less suitable because of the risk of branches at eye height, injury to the eyes and that white canes get stuck",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4857,
+"ref": "REF-01072",
+"subject": "sound cue for orientation",
+"definition": "A sound or an echo from which a person who does not see tells where they are and where a door, a wall or a counter is.",
+"value": "Raslende løv kan fungere som lydgiver",
+"role": "claim",
+"setting": "plants along ways",
+"where": "3.7.3, PDF p. 57",
+"quote": "Raslende løv kan fungere som lydgiver og hjælpe personer der er blinde og personer med nedsat syn med at orienterer sig",
+"english": "Rustling leaves can act as a source of sound and help people who are blind and people with impaired sight to find their way",
+"groups": [
+"BLIND (named_in_text): personer der er blinde"
+]
+},
+{
+"id": 4858,
+"ref": "REF-01072",
+"subject": "landscape greenery",
+"definition": "Trees, beds and other plants in the outdoor space of a site.",
+"value": "En egnet højde er 0,6 m",
+"role": "claim",
+"setting": "raised beds",
+"where": "3.7.3, PDF p. 57",
+"quote": "Planter i højbede er lettere at komme tæt på for gangbesværede og personer i kørestol. En egnet højde er 0,6 m.",
+"english": "Plants in raised beds are easier to come close to for people with walking difficulties and people in wheelchairs. A suitable height is 0.6 m.",
+"groups": [
+"MOB (named_in_text): kørestol"
+]
+},
+{
+"id": 4859,
+"ref": "REF-01072",
+"subject": "smells that enter or linger in a place",
+"definition": "Smells of smoke, cooking, perfume or traffic met in a home or place.",
+"value": "være til gene for personer med allergi",
+"role": "finding",
+"setting": "plants along ways",
+"where": "3.7.3, PDF p. 57",
+"quote": "Dufte fra planter og blomster kan være med til at understøtte orientering for personer der er blinde og personer med nedsat syn, men være til gene for personer med allergi",
+"english": "Scents from plants and flowers can help to support orientation for people who are blind and people with impaired sight, but be a nuisance to people with allergy",
+"groups": [
+"BLIND (named_in_text): personer der er blinde"
+]
+},
+{
+"id": 4860,
+"ref": "REF-01072",
+"subject": "landscape greenery",
+"definition": "Trees, beds and other plants in the outdoor space of a site.",
+"value": "vælge planter med insektbestøvning frem for vindbestøvning",
+"role": "claim",
+"echo_of": "Astma og Allergiforbundet",
+"setting": "trees and other plants in streets; the handbook gives the Danish asthma and allergy association as its source",
+"where": "3.7.3, PDF p. 57",
+"quote": "Generelt er det en god ide at vælge planter med insektbestøvning frem for vindbestøvning.",
+"english": "In general it is a good idea to choose plants pollinated by insects rather than by wind."
+},
+{
+"id": 4861,
+"ref": "REF-01072",
+"subject": "lighting that brings out steps, doors and entrances",
+"definition": "Light outdoors by which a change of level, a door or an entrance stands out.",
+"value": "Stikrydsninger, trapper og ramper belyses stærkest",
+"role": "claim",
+"setting": "lighting of areas for people on foot",
+"where": "3.7.4, PDF p. 58",
+"quote": "Stikrydsninger, trapper og ramper belyses stærkest, hvilket øger trygheden for alle. Særligt for personer med nedsat syn er det en stor hjælp at gangbaner, trapper og ramper er tilstrækkelig belyst.",
+"english": "Path crossings, stairs and ramps are lit most strongly, which increases the sense of safety for all. Especially for people with impaired sight it is a great help that walking zones, stairs and ramps are sufficiently lit.",
+"groups": [
+"BLIND (named_in_text): personer med nedsat syn",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4862,
+"ref": "REF-01072",
+"subject": "lights placed in a line as a guide",
+"definition": "Lights set in a line along a route so that the row shows the way.",
+"value": "i samme side af stien",
+"role": "claim",
+"setting": "lights along paths",
+"where": "3.7.4, PDF p. 58",
+"quote": "Lygter og udendørs lamper kan anbringes i samme side af stien, og placeret udenfor gangarealet, således at belysningen virker retningsorienterende. Belysningsarmaturer opstilles med en relativ lille afstand, f.eks. 10 m eller mindre.",
+"english": "Lanterns and outdoor lamps can be placed on the same side of the path, and outside the walking area, so that the lighting shows the direction. Light fittings are put up at a relatively short distance, e.g. 10 m or less.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4863,
+"ref": "REF-01072",
+"subject": "glare-free lighting",
+"definition": "Lighting that is bright enough and does not dazzle, directly or by reflection.",
+"value": "Belysningen må ikke være blændende",
+"role": "claim",
+"setting": "lighting of areas for people on foot",
+"where": "3.7.4, PDF p. 58",
+"quote": "Belysningen må ikke være blændende. Afskærmede lyskilder er med til at sikre, at lyset ikke blænder. Belysningen bør desuden tilrettelægges, så overgangen fra stærkt lys til mørke undgås.",
+"english": "The lighting must not dazzle. Shielded light sources help to make sure that the light does not dazzle. The lighting should also be arranged so that the change from strong light to darkness is avoided.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4864,
+"ref": "REF-01072",
+"subject": "change between lighting conditions",
+"definition": "Difference in brightness or kind of light met in passing from one place or moment to another.",
+"value": "overgangen fra stærkt lys til mørke undgås",
+"role": "claim",
+"setting": "lighting of areas for people on foot",
+"where": "3.7.4, PDF p. 58",
+"quote": "Belysningen må ikke være blændende. Afskærmede lyskilder er med til at sikre, at lyset ikke blænder. Belysningen bør desuden tilrettelægges, så overgangen fra stærkt lys til mørke undgås.",
+"english": "The lighting must not dazzle. Shielded light sources help to make sure that the light does not dazzle. The lighting should also be arranged so that the change from strong light to darkness is avoided.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4865,
+"ref": "REF-01072",
+"subject": "floor grating",
+"definition": "An open metal grid used as a walking surface.",
+"value": "Optimalt etableres en rist over vandrenden",
+"role": "claim",
+"setting": "channels for water across a footway",
+"where": "3.7.5, PDF p. 58",
+"quote": "Vandrender på tværs af et fortov kan udgøre en betydelig gene for kørestols- og rollatorbrugere. Optimalt etableres en rist over vandrenden. Hvis dette ikke er muligt, bør vandrenden være så flad og afrundet som muligt.",
+"english": "Water channels across a footway can be a considerable nuisance to wheelchair and rollator users. The best is to lay a grating over the channel. If this is not possible, the channel should be as flat and rounded as possible.",
+"groups": [
+"MOB (named_in_text): kørestols- og rollatorbrugere"
+]
+},
+{
+"id": 4866,
+"ref": "REF-01072",
+"subject": "light reflectance value of a surface",
+"definition": "Share of the light falling on one surface that it reflects.",
+"value": "10 to 20",
+"unit": "cm",
+"comparator": "between",
+"role": "claim",
+"setting": "barriers at road works, at least 1 m from the pit; two bars with stripes in contrasting colours, the upper at 70-80 cm; the lower bar",
+"where": "3.8, PDF p. 59",
+"quote": "Afspærringen udformes med vandrette bomme, forsynet med tværstriber i kontrastfarver, henholdsvis 10-20 cm og 70-80 cm over terræn. Diagonale afspærringer og afspærringer ved hjælp af snore og bånd anvendes ikke.",
+"english": "The barrier is made with horizontal bars, with cross stripes in contrasting colours, 10-20 cm and 70-80 cm above ground respectively. Diagonal barriers and barriers made of cord and tape are not used.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4867,
+"ref": "REF-01072",
+"subject": "accessible way round building works",
+"definition": "A way that disabled people can use while works block the usual one, with barriers that can be seen and found by cane.",
+"value": "vandrette bomme, forsynet med tværstriber i kontrastfarver",
+"role": "claim",
+"setting": "barriers at road works, at least 1 m from the pit; two bars with stripes in contrasting colours, the upper at 70-80 cm",
+"where": "3.8, PDF p. 59",
+"quote": "Afspærringen udformes med vandrette bomme, forsynet med tværstriber i kontrastfarver, henholdsvis 10-20 cm og 70-80 cm over terræn. Diagonale afspærringer og afspærringer ved hjælp af snore og bånd anvendes ikke.",
+"english": "The barrier is made with horizontal bars, with cross stripes in contrasting colours, 10-20 cm and 70-80 cm above ground respectively. Diagonal barriers and barriers made of cord and tape are not used.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4868,
+"ref": "REF-01072",
+"subject": "headroom clearance",
+"definition": "Unobstructed vertical dimension above a route or usable floor area",
+"value": "2.2",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "scaffolding that takes up part of the walking zone; an even way past it is laid",
+"where": "3.8, PDF p. 59",
+"quote": "Ved stilladsarbejde, der optager en del af gangbanen, omlægges en jævn erstatningsgangbane forbi stilladsarbejdet. Der sikres en frihøjde på 2,2 m og stilladset forsynes med kontrastfarve.",
+"english": "At scaffolding that takes up part of the walking zone, an even replacement walking zone is laid past the scaffolding. A free height of 2.2 m is made sure of, and the scaffold is given a contrasting colour.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4869,
+"ref": "REF-01072",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "1.0",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "checklist: ways for people on foot while works go on",
+"where": "8.4, PDF p. 91",
+"quote": "Gangruter under anlæggets udførelse bør tillade passage (min. 1,0 m), være uden niveauspring og have maks. hældning på 1:10",
+"english": "Walking routes during the works should allow passage (at least 1.0 m), be without steps and have a slope of at most 1:10",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4870,
+"ref": "REF-01072",
+"subject": "ramp gradient",
+"definition": "Slope of an accessible ramp expressed as ratio or percentage",
+"value": "1:10",
+"unit": "rise:run ratio",
+"comparator": "<=",
+"role": "claim",
+"setting": "checklist: ways for people on foot while works go on",
+"where": "8.4, PDF p. 91",
+"quote": "Gangruter under anlæggets udførelse bør tillade passage (min. 1,0 m), være uden niveauspring og have maks. hældning på 1:10",
+"english": "Walking routes during the works should allow passage (at least 1.0 m), be without steps and have a slope of at most 1:10",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4871,
+"ref": "REF-01072",
+"subject": "accessibility audit",
+"definition": "A structured on-site assessment of a building or facility against an accessibility checklist or standard.",
+"value": "tidligt i et projekt, og flere gange i løbet af projektforløbet",
+"role": "claim",
+"setting": "projects for roads and streets; recommended, not required",
+"where": "4.1, PDF p. 60",
+"quote": "Det anbefales altid at udføre tilgængelighedsrevision tidligt i et projekt, og flere gange i løbet af projektforløbet.",
+"english": "It is always recommended to carry out an accessibility audit early in a project, and several times in the course of the project.",
+"groups": [
+"MOB (context): Concerns disabled people as a whole: plans and works are to be checked for them or by them; people with mobility needs are among them",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that reaches them clearly",
+"ID (context): Concerns people for whom a place or sign that is hard to take in, or meeting fast traffic, is a barrier; the handbook speaks of impaired orientation and reaction, cognitive impairment and intellectual disability"
+]
+},
+{
+"id": 4872,
+"ref": "REF-01072",
+"subject": "accessibility expert who checks the plans",
+"definition": "A person certified in accessibility who examines the drawings of a building before it is permitted.",
+"value": "uafhængig i forhold til projektet",
+"role": "claim",
+"setting": "accessibility audits of road projects; the auditor is trained and has passed an examination",
+"where": "4.1.3, PDF p. 61",
+"quote": "Revisoren skal være uafhængig i forhold til projektet og uvildig i forhold til projekterende.",
+"english": "The auditor must be independent of the project and impartial towards the designers.",
+"groups": [
+"MOB (context): Concerns disabled people as a whole: plans and works are to be checked for them or by them; people with mobility needs are among them",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that reaches them clearly",
+"ID (context): Concerns people for whom a place or sign that is hard to take in, or meeting fast traffic, is a barrier; the handbook speaks of impaired orientation and reaction, cognitive impairment and intellectual disability"
+]
+},
+{
+"id": 4873,
+"ref": "REF-01072",
+"subject": "consult with designers",
+"definition": "That the people who will live in a home and its designer plan it together.",
+"value": "medvirke til at afdække lokale brugergruppers behov",
+"role": "claim",
+"setting": "before a road project is drawn up: local councils of disabled and of old people and the umbrella organisation of disabled people's organisations",
+"where": "4.2.1, PDF p. 65",
+"quote": "Inden projektet udarbejdes bør brugerorganisationer og -råd, f.eks. lokale handicapråd og lokale ældreråd samt den lokale afdeling af Danske Handicaporganisationer, medvirke til at afdække lokale brugergruppers behov gennem en brugerbehovsanalyse.",
+"english": "Before the project is drawn up, user organisations and councils, e.g. local disability councils and local councils of older people and the local branch of Disabled People's Organisations Denmark, should help to bring out the needs of local user groups through an analysis of user needs.",
+"groups": [
+"MOB (context): Concerns disabled people as a whole: plans and works are to be checked for them or by them; people with mobility needs are among them",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that reaches them clearly",
+"ID (context): Concerns people for whom a place or sign that is hard to take in, or meeting fast traffic, is a barrier; the handbook speaks of impaired orientation and reaction, cognitive impairment and intellectual disability"
+]
+},
+{
+"id": 4874,
+"ref": "REF-01072",
+"subject": "consult with designers",
+"definition": "That the people who will live in a home and its designer plan it together.",
+"value": "Hverken ved selve tilgængelighedsrevisionen eller ved projekteringen skal lokale brugerorganisationer tage stilling til den konkrete, fysiske udformning",
+"role": "claim",
+"setting": "accessibility audits and the design of road projects",
+"where": "4.2.1, PDF p. 65",
+"quote": "Hverken ved selve tilgængelighedsrevisionen eller ved projekteringen skal lokale brugerorganisationer tage stilling til den konkrete, fysiske udformning. Det skyldes, at lokale tillidsfolk og brugergrupper ikke altid har den fornødne uddannelse eller baggrundsviden til at varetage alle brugergruppers behov.",
+"english": "Neither at the accessibility audit itself nor in the design are local user organisations to take a position on the actual physical layout. This is because local representatives and user groups do not always have the training or background knowledge needed to look after the needs of all user groups.",
+"groups": [
+"MOB (context): Concerns disabled people as a whole: plans and works are to be checked for them or by them; people with mobility needs are among them",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that reaches them clearly",
+"ID (context): Concerns people for whom a place or sign that is hard to take in, or meeting fast traffic, is a barrier; the handbook speaks of impaired orientation and reaction, cognitive impairment and intellectual disability"
+]
+},
+{
+"id": 4875,
+"ref": "REF-01072",
+"subject": "trial by a representative group of users",
+"definition": "A solution or rule is tried or approved by a group of disabled people with different disabilities before it is used.",
+"value": "gennemprøves af relevante brugergrupper",
+"role": "claim",
+"setting": "checklist for the opening of road projects",
+"where": "8.4, PDF p. 92",
+"quote": "Projektet bør gennemprøves af relevante brugergrupper",
+"english": "The project should be tried out by the relevant user groups",
+"groups": [
+"MOB (context): Concerns disabled people as a whole: plans and works are to be checked for them or by them; people with mobility needs are among them",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that reaches them clearly",
+"ID (context): Concerns people for whom a place or sign that is hard to take in, or meeting fast traffic, is a barrier; the handbook speaks of impaired orientation and reaction, cognitive impairment and intellectual disability"
+]
+},
+{
+"id": 4876,
+"ref": "REF-01072",
+"subject": "footway free of obstacles",
+"definition": "A way for people on foot, beside a street or on a route to or in a building, on which one can move without going round things or crowds.",
+"value": "friholdes for forhindringer",
+"role": "claim",
+"setting": "checklist for sketch projects: street furniture, cycles, signs, lights and goods on show",
+"where": "8.2, PDF p. 84",
+"quote": "Alle gangbaner bør friholdes for forhindringer",
+"english": "All walking zones should be kept free of obstacles",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4877,
+"ref": "REF-01072",
+"subject": "room position away from noise",
+"definition": "Where a room lies and which rooms it opens to, chosen so that less noise reaches it.",
+"value": "støjgener så vidt muligt minimeres",
+"role": "claim",
+"setting": "checklist for sketch projects: places to stay outdoors",
+"where": "8.2, PDF p. 86",
+"quote": "Opholdsarealer bør udformes, så støjgener så vidt muligt minimeres",
+"english": "Areas for staying should be designed so that nuisance from noise is as far as possible kept to a minimum",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that reaches them clearly",
+"NDV (context): Concerns people whom noise overwhelms"
+]
+},
+{
+"id": 4878,
+"ref": "REF-01072",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"value": "5 to 9",
+"unit": "cm",
+"comparator": "between",
+"role": "claim",
+"setting": "checklist for detailed projects: kerb along a footway away from crossings; towards a cycle track",
+"where": "8.3, PDF p. 87",
+"quote": "På strækninger uden for overgangsstederne bør der være klar afgrænsning ved hjælp af kantstenslysning på hhv. 5-9 cm mod cykelsti og 7-12 cm mod kørebane",
+"english": "On stretches outside the crossing places there should be a clear boundary by means of a kerb upstand of 5-9 cm towards a cycle track and 7-12 cm towards the road respectively",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4879,
+"ref": "REF-01072",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"value": "7 to 12",
+"unit": "cm",
+"comparator": "between",
+"role": "claim",
+"setting": "checklist for detailed projects: kerb along a footway away from crossings; towards the road",
+"where": "8.3, PDF p. 87",
+"quote": "På strækninger uden for overgangsstederne bør der være klar afgrænsning ved hjælp af kantstenslysning på hhv. 5-9 cm mod cykelsti og 7-12 cm mod kørebane",
+"english": "On stretches outside the crossing places there should be a clear boundary by means of a kerb upstand of 5-9 cm towards a cycle track and 7-12 cm towards the road respectively",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4880,
+"ref": "REF-01072",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "føles med en stok og gennem skosålerne",
+"role": "claim",
+"setting": "checklist for detailed projects",
+"where": "8.3, PDF p. 87",
+"quote": "Taktile ledelinjer bør kunne føles med en stok og gennem skosålerne",
+"english": "Tactile guide lines should be able to be felt with a cane and through the soles of the shoes",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4881,
+"ref": "REF-01072",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "opmærksomhedsfelter ved alle retningsskift, krydsninger mellem stier, fodgængerfelter og indgange",
+"role": "claim",
+"setting": "checklist for sketch projects; not where a road or path is crossed without any right of way for people on foot",
+"where": "8.2, PDF p. 85",
+"quote": "Der bør være opmærksomhedsfelter ved alle retningsskift, krydsninger mellem stier, fodgængerfelter og indgange samt andre vigtige steder",
+"english": "There should be warning fields at all changes of direction, crossings between paths, pedestrian crossings and entrances and other important places",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4882,
+"ref": "REF-01072",
+"subject": "tactile sign",
+"definition": "A sign to be read by touch, in raised pictograms, raised letters or braille.",
+"value": "Informationstavler bør være taktile",
+"role": "claim",
+"setting": "checklist for detailed projects; the right height is not given",
+"where": "8.3, PDF p. 89",
+"quote": "Informationstavler bør placeres i korrekt højde og være tilstrækkeligt belyst Informationstavler bør være taktile og evt. suppleret med punktskrift",
+"english": "Information boards should be placed at the right height and be sufficiently lit Information boards should be tactile and possibly supplemented with braille",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4883,
+"ref": "REF-01072",
+"subject": "two-senses principle",
+"definition": "Every item of information is given to at least two of hearing, sight and touch, so that a person without one of them still receives it.",
+"value": "suppleres med lydinformationer",
+"role": "claim",
+"setting": "checklist for detailed projects",
+"where": "8.3, PDF p. 89",
+"quote": "Informationstavler og –skærme bør så vidt muligt suppleres med lydinformationer",
+"english": "Information boards and screens should as far as possible be supplemented with sound information",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4884,
+"ref": "REF-01072",
+"subject": "two-senses principle",
+"definition": "Every item of information is given to at least two of hearing, sight and touch, so that a person without one of them still receives it.",
+"value": "akustiske faresignaler suppleret med visuelle signaler",
+"role": "claim",
+"setting": "checklist for detailed projects: danger signals in the street and at terminals",
+"where": "8.3, PDF p. 89",
+"quote": "Er akustiske faresignaler suppleret med visuelle signaler, og omvendt?",
+"english": "Are acoustic danger signals supplemented with visual signals, and the other way round?",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that reaches them clearly",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4885,
+"ref": "REF-01072",
+"subject": "hearing loop",
+"definition": "Audio frequency induction loop system for hearing aid users",
+"value": "suppleres så vidt muligt med lydinformationer samt teleslynge",
+"role": "claim",
+"setting": "checklist for transport terminals",
+"where": "8.9, PDF p. 101",
+"quote": "Informationstavler og –skærme suppleres så vidt muligt med lydinformationer samt teleslynge",
+"english": "Information boards and screens are supplemented as far as possible with sound information and a hearing loop",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a sound that reaches them clearly",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4886,
+"ref": "REF-01072",
+"subject": "legibility from seated or low eye level",
+"definition": "A sign, plan, marking or menu can be read from the eye height of a wheelchair user or a person of short stature.",
+"value": "informationer i kørestolshøjde",
+"role": "claim",
+"setting": "checklist for transport terminals",
+"where": "8.9, PDF p. 101",
+"quote": "Informationstavler bør være godt og jævnt belyst, suppleret med informationer i kørestolshøjde og evt. med reliefskrift (ved større terminaler kan egentlig reliefkort være en hjælp for synshandicappede).",
+"english": "Information boards should be well and evenly lit, supplemented with information at wheelchair height and possibly with raised writing (at larger terminals an actual relief map can be a help for people with visual impairment).",
+"groups": [
+"MOB (named_in_text): kørestolshøjde",
+"BLIND (named_in_text): synshandicappede"
+]
+},
+{
+"id": 4887,
+"ref": "REF-01072",
+"subject": "tactile plan or model of a building",
+"definition": "A plan in relief or a model from which the layout of a building can be read by touch.",
+"value": "egentlig reliefkort være en hjælp for synshandicappede",
+"role": "claim",
+"setting": "checklist for transport terminals",
+"where": "8.9, PDF p. 101",
+"quote": "Informationstavler bør være godt og jævnt belyst, suppleret med informationer i kørestolshøjde og evt. med reliefskrift (ved større terminaler kan egentlig reliefkort være en hjælp for synshandicappede).",
+"english": "Information boards should be well and evenly lit, supplemented with information at wheelchair height and possibly with raised writing (at larger terminals an actual relief map can be a help for people with visual impairment).",
+"groups": [
+"MOB (named_in_text): kørestolshøjde",
+"BLIND (named_in_text): synshandicappede"
+]
+},
+{
+"id": 4888,
+"ref": "REF-01072",
+"subject": "step-free alternative to stairs",
+"definition": "A ramp, lift, platform lift, stairlift or stair-climbing aid provided beside a stair or step.",
+"value": "Trapper og store stigninger bør så vidt muligt undgås",
+"role": "claim",
+"setting": "checklist for sketch projects; ramps or lifts where the rise is great",
+"where": "8.2, PDF p. 85",
+"quote": "Trapper og store stigninger bør så vidt muligt undgås",
+"english": "Stairs and great slopes should as far as possible be avoided",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4889,
+"ref": "REF-01072",
+"subject": "firm and even path surface",
+"definition": "The surface of an outdoor path is solid and level enough to walk and roll over without jolts.",
+"value": "Kløvede brosten og chaussésten bør ikke benyttes i gangbaner",
+"role": "claim",
+"setting": "checklist for pedestrian areas",
+"where": "8.7, PDF p. 97",
+"quote": "Kløvede brosten og chaussésten bør ikke benyttes i gangbaner",
+"english": "Split cobbles and setts should not be used in walking zones",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4890,
+"ref": "REF-01072",
+"subject": "accessible way round building works",
+"definition": "A way that disabled people can use while works block the usual one, with barriers that can be seen and found by cane.",
+"value": "så det ikke er til gene for mennesker som er blinde eller stærkt svagsynede",
+"role": "claim",
+"setting": "checklist for detailed projects: road works",
+"where": "8.3, PDF p. 89",
+"quote": "Midlertidig afspærring og afmærkning i anlægsperioden bør placeres, så det ikke er til gene for mennesker som er blinde eller stærkt svagsynede",
+"english": "Temporary barriers and markings during the works should be placed so that they are no nuisance to people who are blind or have very low vision",
+"groups": [
+"BLIND (named_in_text): svagsynede"
+]
+}
+]

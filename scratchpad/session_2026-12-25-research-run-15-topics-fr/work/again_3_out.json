@@ -1,0 +1,115 @@
+{
+ "rows": [
+  {
+   "id": 4719,
+   "ok": true
+  },
+  {
+   "id": 4814,
+   "ok": true
+  },
+  {
+   "id": 4827,
+   "ok": true
+  },
+  {
+   "id": 4828,
+   "ok": true
+  },
+  {
+   "id": 4854,
+   "ok": true
+  },
+  {
+   "id": 4868,
+   "ok": true
+  },
+  {
+   "id": 4933,
+   "ok": true
+  },
+  {
+   "id": 4964,
+   "ok": true
+  },
+  {
+   "id": 5001,
+   "ok": true
+  },
+  {
+   "id": 5013,
+   "ok": true
+  },
+  {
+   "id": 5015,
+   "ok": true
+  },
+  {
+   "id": 5024,
+   "ok": true
+  },
+  {
+   "id": 5028,
+   "ok": true
+  },
+  {
+   "id": 5029,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out where the exception applies. The clause stands under 'På parkeringspladser' (p. 53-54); a bay along a kerb has its own heading ('Parkering langs kantsten', p. 54) and other conditions (footway at least 2 m wide, kerb lowered over 1.5 m). The rows for the other bays of this list say 'in a parking area, not along a kerb'.",
+     "correct": "bays for disabled people in a parking area, not along a kerb, as an exception where the physical conditions make it suitable: 2.5 m plus 1 m, with direct access to an adjoining area for people on foot at least 1 m wide, at the same level and free of fixed objects; width of the bay"
+    }
+   ]
+  },
+  {
+   "id": 5033,
+   "ok": true
+  },
+  {
+   "id": 5035,
+   "ok": true
+  },
+  {
+   "id": 5036,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The clause is about lamp posts used as a mark that shows blind people where the direction changes. It says nothing of finding an object with a cane before walking into it, which is what the subject means.",
+     "correct": "wayfinding"
+    }
+   ]
+  },
+  {
+   "id": 5042,
+   "ok": true
+  },
+  {
+   "id": 5046,
+   "ok": true
+  },
+  {
+   "id": 5048,
+   "ok": true
+  },
+  {
+   "id": 5051,
+   "ok": true
+  },
+  {
+   "id": 5052,
+   "ok": true
+  },
+  {
+   "id": 5055,
+   "ok": true
+  },
+  {
+   "id": 5056,
+   "ok": true
+  }
+ ],
+ "missing": []
+}

@@ -1,0 +1,349 @@
+{
+ "rows": [
+  {
+   "id": 4997,
+   "ok": true
+  },
+  {
+   "id": 4998,
+   "ok": true
+  },
+  {
+   "id": 4999,
+   "ok": true
+  },
+  {
+   "id": 5000,
+   "ok": true
+  },
+  {
+   "id": 5001,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that this form is an option for a crossing aimed at wheelchair and rollator users ('kan imidlertid målrettes ... og udføres'), not the rule for every crossing without regulation.",
+     "correct": "place to cross with no marked crossing, where people on foot must give way; a form it may take where it is aimed at wheelchair and rollator users; only beside marked crossings"
+    }
+   ]
+  },
+  {
+   "id": 5002,
+   "ok": true
+  },
+  {
+   "id": 5003,
+   "ok": true
+  },
+  {
+   "id": 5004,
+   "ok": true
+  },
+  {
+   "id": 5005,
+   "ok": true
+  },
+  {
+   "id": 5006,
+   "ok": true
+  },
+  {
+   "id": 5007,
+   "ok": true
+  },
+  {
+   "id": 5008,
+   "ok": true
+  },
+  {
+   "id": 5009,
+   "ok": true
+  },
+  {
+   "id": 5010,
+   "ok": true
+  },
+  {
+   "id": 5011,
+   "ok": true
+  },
+  {
+   "id": 5012,
+   "ok": true
+  },
+  {
+   "id": 5013,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception in the same sentence (1.0 m at single critical points), and the passing places on which section 3.1.1 makes 1.3 m depend.",
+     "correct": "checklist for sketch projects; except at single critical points, where 1.0 m; section 3.1.1 allows 1.3 m where few people walk, with passing places of 1.8 x 2.0 m every 25 m"
+    }
+   ]
+  },
+  {
+   "id": 5014,
+   "ok": true
+  },
+  {
+   "id": 5015,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'above all areas' is contradicted by the next sentence of the source: under fixed objects of limited extent the height is 2.2 m. 'All' does not stand in the source.",
+     "correct": "checklist for sketch projects: above areas for people on foot; except under fixed objects of limited extent, where 2.2 m"
+    }
+   ]
+  },
+  {
+   "id": 5016,
+   "ok": true
+  },
+  {
+   "id": 5017,
+   "ok": true
+  },
+  {
+   "id": 5018,
+   "ok": true
+  },
+  {
+   "id": 5019,
+   "ok": true
+  },
+  {
+   "id": 5020,
+   "ok": true
+  },
+  {
+   "id": 5021,
+   "ok": true
+  },
+  {
+   "id": 5022,
+   "ok": true
+  },
+  {
+   "id": 5023,
+   "ok": true
+  },
+  {
+   "id": 5024,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "The source takes the arrangements and their ranking from the coming edition of the road-rule handbook on traffic signals: the bullets are said to be quoted from its hearing edition (p. 39) and Figur 3.26 is captioned as its figure (p. 40). The row names no origin.",
+     "correct": "Vejregelhåndbog for projektering af trafiksignaler"
+    }
+   ]
+  },
+  {
+   "id": 5025,
+   "ok": true
+  },
+  {
+   "id": 5026,
+   "ok": true
+  },
+  {
+   "id": 5027,
+   "ok": true
+  },
+  {
+   "id": 5028,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "MOB is not named by or inferred from the words for this row, which is the guide line itself. The line serves people who are blind; section 3.2.4 speaks of wheelchair users only as needing even paving beside it so as not to be troubled by it (rows 5026, 5027).",
+     "correct": "BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+    }
+   ]
+  },
+  {
+   "id": 5029,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that the adjoining area must be at least 1 m wide and that this is only where physical conditions make it suitable; without that metre the 2.5 m does not hold.",
+     "correct": "bays for disabled people, as an exception where the physical conditions make it suitable: 2.5 m plus 1 m, with direct access to an adjoining area for people on foot at least 1 m wide, at the same level and free of fixed objects; width of the bay"
+    }
+   ]
+  },
+  {
+   "id": 5030,
+   "ok": true
+  },
+  {
+   "id": 5031,
+   "ok": true
+  },
+  {
+   "id": 5032,
+   "ok": true
+  },
+  {
+   "id": 5033,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'the sections on stairs ask for a field at the top only' is not wholly so: Figur 3.41 in section 3.5.2 draws a warning field at the foot of the stair too.",
+     "correct": "checklist for pedestrian areas; the text of section 3.5.2 asks for a field at the top of stairs only, though its Figur 3.41 draws one at the foot too"
+    }
+   ]
+  },
+  {
+   "id": 5034,
+   "ok": true
+  },
+  {
+   "id": 5035,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out where the planting stands: 'ved fodgængerområder' (by pedestrian areas).",
+     "correct": "checklist for detailed projects: planting by pedestrian areas"
+    }
+   ]
+  },
+  {
+   "id": 5036,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the place ('Ved fodgængerfelter og stikrydsninger') and that it is a possibility ('kan'), which the value also drops.",
+     "correct": "lamp posts at pedestrian crossings and path crossings, where they may be used so; otherwise they stand outside the walking zone"
+    }
+   ]
+  },
+  {
+   "id": 5037,
+   "ok": true
+  },
+  {
+   "id": 5038,
+   "ok": true
+  },
+  {
+   "id": 5039,
+   "ok": true
+  },
+  {
+   "id": 5040,
+   "ok": true
+  },
+  {
+   "id": 5041,
+   "ok": true
+  },
+  {
+   "id": 5042,
+   "ok": false,
+   "faults": [
+    {
+     "field": "role",
+     "problem": "The sentence reports an observation (people find their way more easily if they can use landmarks); it asks for nothing. Rows 5043 and 5044, of the same form, are findings.",
+     "correct": "finding"
+    }
+   ]
+  },
+  {
+   "id": 5043,
+   "ok": true
+  },
+  {
+   "id": 5044,
+   "ok": true
+  },
+  {
+   "id": 5045,
+   "ok": true
+  },
+  {
+   "id": 5046,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Neither value nor setting holds the condition: a second pictogram is asked for only where the first is very large.",
+     "correct": "signs in buildings: where a pictogram is very large, for example a life-size silhouette on a toilet door"
+    }
+   ]
+  },
+  {
+   "id": 5047,
+   "ok": true
+  },
+  {
+   "id": 5048,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exception on the same page: the picture caption calls high-contrast writing 'derrière des vitres non réfléchissantes' easy to read, and p. 56 allows room signs behind anti-reflective glass.",
+     "correct": "signs in buildings; the caption on the same page finds high-contrast writing behind non-reflecting panes easy to read"
+    }
+   ]
+  },
+  {
+   "id": 5049,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The words cut out change the sense: what must be avoided is the combination of a large share of direct light sources with reflecting surfaces, not reflecting surfaces as such. The setting does not mend it.",
+     "correct": "La combinaison d’une forte proportion de sources de lumière directes et de surfaces réfléchissantes en verre ou en revêtement brillant doit être évitée"
+    }
+   ]
+  },
+  {
+   "id": 5050,
+   "ok": true
+  },
+  {
+   "id": 5051,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The words name only people who see badly, and a contrast on the risers does not give 'an even step, a firm floor and a hold'; MOB is not fairly inferred.",
+     "correct": "BLIND (named_in_text): personnes malvoyantes"
+    }
+   ]
+  },
+  {
+   "id": 5052,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition that opens the section: handrails are required from 3 steps.",
+     "correct": "stairs of 3 steps or more and wider than 4.20 m in public ways, in France; what the order of 15 January 2007 asks for"
+    }
+   ]
+  },
+  {
+   "id": 5053,
+   "ok": true
+  },
+  {
+   "id": 5054,
+   "ok": false,
+   "faults": [
+    {
+     "field": "value",
+     "problem": "The value holds only the condition ('if it is not possible to lay a continued footway') and not what is asked for, so the row states no duty.",
+     "correct": "bør tilgængeligheden for kørestolsbrugere sikres ved at etablere ramper mellem fortovs- og kørebane/cykelstiniveau"
+    }
+   ]
+  }
+ ],
+ "missing": []
+}

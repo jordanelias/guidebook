@@ -1,0 +1,764 @@
+[
+{
+"id": 4793,
+"ref": "REF-01072",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"value": "17",
+"unit": "cm",
+"comparator": "=",
+"role": "claim",
+"setting": "kerb at a bus stop where buses can drive straight in, in bus lanes, at terminals or on roads planned for at most 40 km/h",
+"where": "3.4.1, PDF p. 48",
+"quote": "Kantsten med et opspring på 17 cm giver optimal mulig ind- og udstigningskomfort. I Vejregelhåndbog for Kollektiv bustrafik og BRT anbefales det imidlertid, at 17 cm høje kantsten kun anvendes på steder",
+"english": "A kerb with an upstand of 17 cm gives the best possible comfort for getting on and off. In the road-rule handbook for bus traffic and BRT it is however recommended that the 17 cm high kerb is used only in places",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4794,
+"ref": "REF-01072",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"value": "8",
+"unit": "cm",
+"comparator": "=",
+"role": "finding",
+"echo_of": "Vejregelhåndbog for Kollektiv bustrafik og BRT",
+"setting": "kerb at any other bus stop, for the sake of the bus that swings in over it; the handbook says that this height is not a specially accessible solution",
+"where": "3.4.1, PDF p. 48",
+"quote": "I alle øvrige situationer anbefales et kantstensopspring på 8 cm af hensyn til bussens indsving over kantsten. Denne kanstenshøjde er således ikke udtryk for en specielt tilgængelig løsning.",
+"english": "In all other situations an upstand of 8 cm is recommended because of the bus swinging in over the kerb. This kerb height is thus not the expression of a specially accessible solution.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4795,
+"ref": "REF-01072",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "1.0",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "behind the post of a bus stop; where room is very narrow the post can stand at the back of the footway",
+"where": "3.4.1, PDF p. 48",
+"quote": "Der bør mindst være 1,0 m passagebredde bag standeren.",
+"english": "There should be at least 1.0 m of width to pass behind the post.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4796,
+"ref": "REF-01072",
+"subject": "movement space",
+"definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1.5",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "shelter at a bus stop: free area for a wheelchair or pram, each side of the square",
+"where": "3.4.1, PDF p. 48",
+"quote": "Friholdt areal på mindst 1,5 X 1,5 m, hvor en kørestol eller barnevogn kan stå i læ",
+"english": "Area kept free of at least 1.5 X 1.5 m, where a wheelchair or pram can stand sheltered",
+"groups": [
+"MOB (named_in_text): kørestol"
+]
+},
+{
+"id": 4797,
+"ref": "REF-01072",
+"subject": "contrasting mark on glass",
+"definition": "A mark on a glass door or wall that stands out from what is around and behind it.",
+"value": "vandrette farvede bånd",
+"role": "claim",
+"setting": "glass of a shelter at a bus stop",
+"where": "3.4.1, PDF p. 48",
+"quote": "Glaspartier markeres med vandrette farvede bånd eller andre løsninger, der sikrer at svagsynede ikke går ind i læskærmen.",
+"english": "Glazed parts are marked with horizontal coloured bands or other solutions that make sure that partially sighted people do not walk into the shelter.",
+"groups": [
+"BLIND (named_in_text): svagsynede"
+]
+},
+{
+"id": 4799,
+"ref": "REF-01072",
+"subject": "depth of tactile paving",
+"definition": "Depth, in the direction of travel, of the paving to be felt before a road, at the door of a lift, before a sign to be read by touch or where guide strips meet.",
+"value": "56",
+"unit": "cm",
+"comparator": ">=",
+"role": "claim",
+"setting": "light rail stop: warning field along the kerb where people get on and off; recommended, not required",
+"where": "3.4.3, PDF p. 49",
+"quote": "Udover hvad der anbefales ved almindelige stoppesteder, anbefales et langsgående opmærksomhedsfelt mod ind- og udstigningszonen (kantstenen) i en bredde på minimum 56 cm.",
+"english": "Beyond what is recommended at ordinary stops, a warning field along the zone for getting on and off (the kerb) is recommended, at least 56 cm wide.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4800,
+"ref": "REF-01072",
+"subject": "ramp gradient",
+"definition": "Slope of an accessible ramp expressed as ratio or percentage",
+"value": "1:25",
+"unit": "rise:run ratio",
+"comparator": "<=",
+"role": "claim",
+"setting": "ramps outdoors on public ways; recommended",
+"where": "3.5.1, PDF p. 50",
+"quote": "Anbefalet længdehældning 40‰ / 1:25 • Maksimal længdehældning 50‰ / 1:20",
+"english": "Recommended slope along the ramp 40‰ / 1:25 • Greatest slope along the ramp 50‰ / 1:20",
+"groups": [
+"MOB (context): Concerns the effort of moving a wheelchair or of walking with difficulty over a slope"
+]
+},
+{
+"id": 4801,
+"ref": "REF-01072",
+"subject": "ramp gradient",
+"definition": "Slope of an accessible ramp expressed as ratio or percentage",
+"value": "1:20",
+"unit": "rise:run ratio",
+"comparator": "<=",
+"role": "claim",
+"setting": "ramps outdoors on public ways; the steepest allowed by the handbook",
+"where": "3.5.1, PDF p. 50",
+"quote": "Anbefalet længdehældning 40‰ / 1:25 • Maksimal længdehældning 50‰ / 1:20",
+"english": "Recommended slope along the ramp 40‰ / 1:25 • Greatest slope along the ramp 50‰ / 1:20",
+"groups": [
+"MOB (context): Concerns the effort of moving a wheelchair or of walking with difficulty over a slope"
+]
+},
+{
+"id": 4802,
+"ref": "REF-01072",
+"subject": "landing length",
+"definition": "Usable length of a level landing, measured in the direction of travel.",
+"value": "1.5",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "ramps outdoors on public ways steeper than 1:25; handrails are recommended there too; one for each rise of 50 cm; recommended, not required",
+"where": "3.5.1, PDF p. 50",
+"quote": "Ved længdehældning over 40‰ / 1:25 anbefales håndlister og 1,5 m lange repos’er for hver stigning på 50 cm.",
+"english": "On slopes over 40‰ / 1:25, handrails and landings 1.5 m long for each rise of 50 cm are recommended.",
+"groups": [
+"MOB (context): Concerns people who can stand or walk only a short while before they must rest"
+]
+},
+{
+"id": 4803,
+"ref": "REF-01072",
+"subject": "rise",
+"definition": "The vertical height a single ramp flight gains between successive landings, as a code's table or clause limits it.",
+"value": "50",
+"unit": "cm",
+"comparator": "<=",
+"role": "claim",
+"setting": "ramps outdoors on public ways steeper than 1:25; handrails are recommended there too; between two landings 1.5 m long; recommended, not required",
+"where": "3.5.1, PDF p. 50",
+"quote": "Ved længdehældning over 40‰ / 1:25 anbefales håndlister og 1,5 m lange repos’er for hver stigning på 50 cm.",
+"english": "On slopes over 40‰ / 1:25, handrails and landings 1.5 m long for each rise of 50 cm are recommended.",
+"groups": [
+"MOB (context): Concerns people who can stand or walk only a short while before they must rest"
+]
+},
+{
+"id": 4804,
+"ref": "REF-01072",
+"subject": "guard along a drop",
+"definition": "A railing beside a ramp, stair or path where the ground falls away.",
+"value": "Værn anbefales desuden",
+"role": "claim",
+"setting": "ramps outdoors on public ways steeper than 1:25; the drawing 3.40 gives 1:3 and not 1:5; recommended, not required",
+"where": "3.5.1, PDF p. 50",
+"quote": "Værn anbefales desuden, hvis terrænfaldet til siden er stejlere end 1:5.",
+"english": "A guard is recommended as well if the ground falls away to the side more steeply than 1:5.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4805,
+"ref": "REF-01072",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "1.5",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "ramps outdoors on public ways, between the handrails; otherwise by how many people pass; recommended, not required",
+"where": "3.5.1, PDF p. 50",
+"quote": "Anbefalet indvendig bredde (målt mellem håndlister): 1,5 m, i øvrigt afhængig af trafikmængden på stedet.",
+"english": "Recommended inner width (measured between handrails): 1.5 m, otherwise depending on the amount of traffic at the place.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4806,
+"ref": "REF-01072",
+"subject": "step-free alternative to stairs",
+"definition": "A ramp, lift, platform lift, stairlift or stair-climbing aid provided beside a stair or step.",
+"value": "Der bør altid være rampe",
+"role": "claim",
+"setting": "larger differences of level on public ways; a lift may be considered in special situations",
+"where": "3.5, PDF p. 50",
+"quote": "Der bør altid være rampe, mens trapper kan være et tilbud.",
+"english": "There should always be a ramp, while stairs can be an offer.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4809,
+"ref": "REF-01072",
+"subject": "stair flight width",
+"definition": "Clear width of a flight of steps, between walls or between handrails.",
+"value": "1.5",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "stairs outdoors on public ways; the width between the handrails; for the riser the drawing 3.41 gives 180 mm and not 15 cm; recommended",
+"where": "3.5.2, PDF p. 50",
+"quote": "efter følgende anbefalinger: • Anbefalet indvendig bredde (målt mellem håndlister): 1,5 m, i øvrigt afhængig af trafikmængden på stedet. • Max trinhøjde 15 cm",
+"english": "by the following recommendations: • Recommended inner width (measured between handrails): 1.5 m, otherwise depending on the amount of traffic at the place. • Greatest step height 15 cm",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4810,
+"ref": "REF-01072",
+"subject": "stair riser height",
+"definition": "Height of one step, from tread to tread.",
+"value": "15",
+"unit": "cm",
+"comparator": "<=",
+"role": "claim",
+"setting": "stairs outdoors on public ways; the width between the handrails; for the riser the drawing 3.41 gives 180 mm and not 15 cm",
+"where": "3.5.2, PDF p. 50",
+"quote": "efter følgende anbefalinger: • Anbefalet indvendig bredde (målt mellem håndlister): 1,5 m, i øvrigt afhængig af trafikmængden på stedet. • Max trinhøjde 15 cm",
+"english": "by the following recommendations: • Recommended inner width (measured between handrails): 1.5 m, otherwise depending on the amount of traffic at the place. • Greatest step height 15 cm",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4811,
+"ref": "REF-01072",
+"subject": "stair tread depth",
+"definition": "Depth of a step in the direction of travel, on which the foot is placed.",
+"value": "30",
+"unit": "cm",
+"comparator": ">=",
+"role": "claim",
+"setting": "stairs outdoors on public ways; riser and tread should also keep the rule of proportion between them",
+"where": "3.5.2, PDF p. 50",
+"quote": "Min grund 30 cm. Trappen bør i øvrigt overholde ”trappereglen” for at sikre god komfort",
+"english": "Least tread 30 cm. The stair should otherwise keep the \"stair rule\" to make sure of good comfort",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4812,
+"ref": "REF-01072",
+"subject": "height climbed by a stair between landings",
+"definition": "Height that a stair gains between one level landing and the next.",
+"value": "2",
+"unit": "m",
+"comparator": "<=",
+"role": "claim",
+"setting": "stairs outdoors on public ways",
+"where": "3.5.2, PDF p. 50",
+"quote": "Max. højde pr. løb 2 m. Ved trapper over 2 m indsættes reposer.",
+"english": "Greatest height per flight 2 m. In stairs over 2 m, landings are put in.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4817,
+"ref": "REF-01072",
+"subject": "handrail height",
+"definition": "Vertical height of the top of a handrail above the stair nosing or walking surface.",
+"value": "80 to 90",
+"unit": "cm",
+"comparator": "between",
+"role": "claim",
+"setting": "two handrails, one above the other, on ramps and stairs outdoors; the upper rail; recommended, not required",
+"where": "3.5.3, PDF p. 51",
+"quote": "Det anbefales, at der etableres 2 håndlister, hhv 80-90 og 60-70 cm over terræn.",
+"english": "It is recommended to provide 2 handrails, 80-90 and 60-70 cm above ground respectively.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"LPA (context): Concerns people of short stature, who reach less high"
+]
+},
+{
+"id": 4818,
+"ref": "REF-01072",
+"subject": "handrail height",
+"definition": "Vertical height of the top of a handrail above the stair nosing or walking surface.",
+"value": "60 to 70",
+"unit": "cm",
+"comparator": "between",
+"role": "claim",
+"setting": "two handrails, one above the other, on ramps and stairs outdoors; the lower rail; recommended, not required",
+"where": "3.5.3, PDF p. 51",
+"quote": "Det anbefales, at der etableres 2 håndlister, hhv 80-90 og 60-70 cm over terræn.",
+"english": "It is recommended to provide 2 handrails, 80-90 and 60-70 cm above ground respectively.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"LPA (context): Concerns people of short stature, who reach less high"
+]
+},
+{
+"id": 4819,
+"ref": "REF-01072",
+"subject": "handrail extension",
+"definition": "Horizontal length by which a handrail runs on beyond the first and last step or the ends of a ramp.",
+"value": "30 to 40",
+"unit": "cm",
+"comparator": "between",
+"role": "claim",
+"setting": "ramps and stairs outdoors",
+"where": "3.5.3, PDF p. 51",
+"quote": "Håndlister afsluttes før og efter en rampe/trappe med et vandret stykke på 30-40 cm.",
+"english": "Handrails end before and after a ramp/stair with a level piece of 30-40 cm.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4820,
+"ref": "REF-01072",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"value": "føres vandret over reposer",
+"role": "claim",
+"setting": "landings of ramps and stairs outdoors",
+"where": "3.5.3, PDF p. 51",
+"quote": "Håndlister føres vandret over reposer.",
+"english": "Handrails run level across landings.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4821,
+"ref": "REF-01072",
+"subject": "handrail diameter",
+"definition": "Outside diameter of a handrail or grab bar where the hand grips it.",
+"value": "40 to 50",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"echo_of": "DS 105:2012",
+"setting": "round handrails of ramps and stairs outdoors",
+"where": "3.5.3, PDF p. 51",
+"quote": "Håndlister udføres med et cirkulært tværsnit på 40-50 mm (DS 105:2012)",
+"english": "Handrails are made with a circular cross-section of 40-50 mm (DS 105:2012)",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"LMB (context): Concerns people with limited use of their hands, who work a control or grip a rail with little force"
+]
+},
+{
+"id": 4822,
+"ref": "REF-01072",
+"subject": "guard height",
+"definition": "Height of the top of a guard or fence, which keeps people from falling or from entering, above the floor or the line of the steps.",
+"value": "120",
+"unit": "cm",
+"comparator": "=",
+"role": "claim",
+"setting": "guard where one could fall more than 60 cm; mostly left out on quays, where a wheel guard is recommended instead; recommended, not required",
+"where": "3.5.3, PDF p. 51",
+"quote": "Værn etableres, når der er risiko for at fald over 60 cm ned (DS 105:2012) Værn anbefales udført 120 cm højt.",
+"english": "A guard is provided when there is a risk of a fall of more than 60 cm (DS 105:2012) It is recommended that the guard is made 120 cm high.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4823,
+"ref": "REF-01072",
+"subject": "edge protection height",
+"definition": "Height of the kerb, rail or barrier along the open side of a ramp or landing that stops a wheel running off.",
+"value": "15 to 20",
+"unit": "cm",
+"comparator": "between",
+"role": "claim",
+"setting": "raised edge that stops wheels, where the drop is less than 60 cm or on quays and the like; recommended, not required",
+"where": "3.5.3, PDF p. 51",
+"quote": "Hjulværn kan anvendes, når der er mindre end 60 cm ned eller ved havnekajer og lignende. Anbefalet højde 15-20 cm.",
+"english": "A wheel guard can be used when the drop is less than 60 cm or on quays and the like. Recommended height 15-20 cm.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4824,
+"ref": "REF-01072",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "Ledelinjer bør føre frem til håndlisten",
+"role": "claim",
+"setting": "stairs outdoors; unless the handrail stands in the middle",
+"where": "3.5.3, PDF p. 51",
+"quote": "Ledelinjer bør føre frem til håndlisten, ikke ramme midt på trappen",
+"english": "Guide lines should lead up to the handrail, not meet the middle of the stair",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, light, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4825,
+"ref": "REF-01072",
+"subject": "distance of a parking bay from its destination",
+"definition": "Distance between a parking bay for disabled people and the entrance or place it serves.",
+"value": "30",
+"unit": "m",
+"comparator": "<=",
+"role": "claim",
+"setting": "bays for disabled people, as near as possible to the place people go to",
+"where": "3.6.1, PDF p. 52",
+"quote": "Handicappladserne placeres så tæt på rejsemålet som muligt, om muligt max. 30 m til indgangsdør/mål.",
+"english": "The bays for disabled people are placed as close to the destination as possible, if possible at most 30 m from the entrance door/goal.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair or with a cane"
+]
+},
+{
+"id": 4826,
+"ref": "REF-01072",
+"subject": "accessible parking",
+"definition": "Designated parking for disabled drivers/passengers",
+"value": "jævnt fordelt langs gaden",
+"role": "claim",
+"setting": "streets with parking along the kerb, such as shopping streets; no number is given for them; recommended, not required",
+"where": "3.6.1, PDF p. 52",
+"quote": "Det anbefales også her, at der etableres et passende antal handicapparkeringspladser til kassevogn pr. 20 P-pladser, og at pladserne søges placeret jævnt fordelt langs gaden.",
+"english": "Here too it is recommended that a suitable number of bays for disabled people with vans is provided per 20 bays, and that the bays are spread evenly along the street.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair or with a cane"
+]
+},
+{
+"id": 4827,
+"ref": "REF-01072",
+"subject": "dimensions of the designated parking bays",
+"definition": "Width or length of a parking bay for disabled people, without the zone beside it.",
+"value": "3.5",
+"unit": "m",
+"comparator": ">=",
+"role": "finding",
+"echo_of": "Bekendtgørelse om anvendelse af vejafmærkning",
+"setting": "bays for disabled people; the order on road markings, section 193, which the handbook quotes; for a bay kept for one given vehicle the road authority may allow less; width; may be up to 1 m less where an area of that size beside it can be used for getting out",
+"where": "3.6.2, PDF p. 53",
+"quote": "Bredden af parkeringsbåse for handicappede skal være mindst 3,5 m, Bredden kan dog reduceres med op til 1 m, såfremt der findes tilstødende område af samme størrelse, der er anvendeligt for udstigning.",
+"english": "The width of parking bays for disabled people must be at least 3.5 m, The width can however be reduced by up to 1 m if there is an adjoining area of the same size that can be used for getting out.",
+"groups": [
+"MOB (named_in_text): handicappede"
+]
+},
+{
+"id": 4828,
+"ref": "REF-01072",
+"subject": "dimensions of the designated parking bays",
+"definition": "Width or length of a parking bay for disabled people, without the zone beside it.",
+"value": "4.5",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "bay for a disabled person's van, with room for a lift at the side or the back; width",
+"where": "3.6.2, PDF p. 53",
+"quote": "Pladser til kassevogn udformes med et brugsareal på 4,5 m x 8,0 m. Det ekstra areal anvendes til manøvrering omkring lift, som kan være monteret på siden eller bagpå bilen.",
+"english": "Bays for vans are laid out with an area for use of 4.5 m x 8.0 m. The extra area is used for manoeuvring around a lift, which may be fitted at the side or at the back of the car.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair or with a cane"
+]
+},
+{
+"id": 4829,
+"ref": "REF-01072",
+"subject": "dimensions of the designated parking bays",
+"definition": "Width or length of a parking bay for disabled people, without the zone beside it.",
+"value": "8.0",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "bay for a disabled person's van, with room for a lift at the side or the back; length",
+"where": "3.6.2, PDF p. 53",
+"quote": "Pladser til kassevogn udformes med et brugsareal på 4,5 m x 8,0 m. Det ekstra areal anvendes til manøvrering omkring lift, som kan være monteret på siden eller bagpå bilen.",
+"english": "Bays for vans are laid out with an area for use of 4.5 m x 8.0 m. The extra area is used for manoeuvring around a lift, which may be fitted at the side or at the back of the car.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair or with a cane"
+]
+},
+{
+"id": 4830,
+"ref": "REF-01072",
+"subject": "dimensions of the designated parking bays",
+"definition": "Width or length of a parking bay for disabled people, without the zone beside it.",
+"value": "9.0",
+"unit": "m",
+"comparator": "=",
+"role": "finding",
+"echo_of": "a coming ISO standard (not named)",
+"setting": "bay for a disabled person's van; the handbook of 2017 reports what an ISO standard then to come would ask for; length",
+"where": "3.6.2, PDF p. 53",
+"quote": "I kommende ISO-standard øges denne længde til 9,0 m.",
+"english": "In the coming ISO standard this length is increased to 9.0 m.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair or with a cane"
+]
+},
+{
+"id": 4831,
+"ref": "REF-01072",
+"subject": "dimensions of the designated parking bays",
+"definition": "Width or length of a parking bay for disabled people, without the zone beside it.",
+"value": "3.5",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "bay for a disabled person's ordinary car; the width holds an extra 1 m to move over into a wheelchair or use a cane; narrower if kept for one person who does not need it; width",
+"where": "3.6.2, PDF p. 53",
+"quote": "Pladser til almindelig bil udformes med et brugsareal på 3,5 m x 5,0 m. Den ekstra bredde på 1 m gør det muligt at flytte over i en kørestol eller bruge stokken ved siden af bilen.",
+"english": "Bays for ordinary cars are laid out with an area for use of 3.5 m x 5.0 m. The extra width of 1 m makes it possible to move over into a wheelchair or use the cane beside the car.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair or with a cane"
+]
+},
+{
+"id": 4832,
+"ref": "REF-01072",
+"subject": "dimensions of the designated parking bays",
+"definition": "Width or length of a parking bay for disabled people, without the zone beside it.",
+"value": "5.0",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "bay for a disabled person's ordinary car; the width holds an extra 1 m to move over into a wheelchair or use a cane; narrower if kept for one person who does not need it; length",
+"where": "3.6.2, PDF p. 53",
+"quote": "Pladser til almindelig bil udformes med et brugsareal på 3,5 m x 5,0 m. Den ekstra bredde på 1 m gør det muligt at flytte over i en kørestol eller bruge stokken ved siden af bilen.",
+"english": "Bays for ordinary cars are laid out with an area for use of 3.5 m x 5.0 m. The extra width of 1 m makes it possible to move over into a wheelchair or use the cane beside the car.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair or with a cane"
+]
+},
+{
+"id": 4833,
+"ref": "REF-01072",
+"subject": "firm and even path surface",
+"definition": "The surface of an outdoor path is solid and level enough to walk and roll over without jolts.",
+"value": "Jævn fast belægning på parkeringspladsen",
+"role": "claim",
+"setting": "bays for disabled people",
+"where": "3.6.2, PDF p. 53",
+"quote": "Jævn fast belægning på parkeringspladsen, så det er muligt at køre med kørestol og rollator",
+"english": "Even firm paving on the parking bay, so that it is possible to drive with a wheelchair and rollator",
+"groups": [
+"MOB (named_in_text): kørestol"
+]
+},
+{
+"id": 4834,
+"ref": "REF-01072",
+"subject": "headroom clearance",
+"definition": "Unobstructed vertical dimension above a route or usable floor area",
+"value": "2.6",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "bays for disabled people and the ways that lead to them; car parks underground mostly cannot keep it, and then bays large enough are to be provided and signed outside",
+"where": "3.6.2, PDF p. 53",
+"quote": "En frihøjde på 2,6 m på handicapparkeringspladser samt tilkørsler. I P-kældre kan dette typisk ikke overholdes. Det bør her sikres, at der er tilstrækkeligt dimensionerede pladser uden for P- huset og tydelig skiltning til disse",
+"english": "A free height of 2.6 m on bays for disabled people and the ways to them. In underground car parks this can typically not be kept. It should then be made sure that there are bays of sufficient size outside the parking house and clear signs to them",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair or with a cane"
+]
+},
+{
+"id": 4835,
+"ref": "REF-01072",
+"subject": "ramp gradient",
+"definition": "Slope of an accessible ramp expressed as ratio or percentage",
+"value": "1:10",
+"unit": "rise:run ratio",
+"comparator": "<=",
+"role": "claim",
+"setting": "ramp between a parking area and another area",
+"where": "3.6.2, PDF p. 54",
+"quote": "Hvis der er niveauspring i adgangen fra parkeringsareal til andet areal, anlægges en rampe med en hældning på max 100 ‰ / 1:10 og med en bredde på 1,5 m (min. 1,0 m), så den kan passeres af personer i kørestol",
+"english": "If there is a step in the way from a parking area to another area, a ramp is laid with a slope of at most 100 ‰ / 1:10 and with a width of 1.5 m (min. 1.0 m), so that it can be passed by people in wheelchairs",
+"groups": [
+"MOB (named_in_text): personer i kørestol"
+]
+},
+{
+"id": 4836,
+"ref": "REF-01072",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "1.5",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "ramp between a parking area and another area; width of the ramp, recommended",
+"where": "3.6.2, PDF p. 54",
+"quote": "Hvis der er niveauspring i adgangen fra parkeringsareal til andet areal, anlægges en rampe med en hældning på max 100 ‰ / 1:10 og med en bredde på 1,5 m (min. 1,0 m), så den kan passeres af personer i kørestol",
+"english": "If there is a step in the way from a parking area to another area, a ramp is laid with a slope of at most 100 ‰ / 1:10 and with a width of 1.5 m (min. 1.0 m), so that it can be passed by people in wheelchairs",
+"groups": [
+"MOB (named_in_text): personer i kørestol"
+]
+},
+{
+"id": 4837,
+"ref": "REF-01072",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "1.0",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "ramp between a parking area and another area; width of the ramp, the least",
+"where": "3.6.2, PDF p. 54",
+"quote": "Hvis der er niveauspring i adgangen fra parkeringsareal til andet areal, anlægges en rampe med en hældning på max 100 ‰ / 1:10 og med en bredde på 1,5 m (min. 1,0 m), så den kan passeres af personer i kørestol",
+"english": "If there is a step in the way from a parking area to another area, a ramp is laid with a slope of at most 100 ‰ / 1:10 and with a width of 1.5 m (min. 1.0 m), so that it can be passed by people in wheelchairs",
+"groups": [
+"MOB (named_in_text): personer i kørestol"
+]
+},
+{
+"id": 4838,
+"ref": "REF-01072",
+"subject": "slope of a level floor area",
+"definition": "Slope, in any direction, of a floor area that is to be level, on which a wheelchair stands, turns or works a door.",
+"value": "1:40",
+"unit": "rise:run ratio",
+"comparator": "<=",
+"role": "claim",
+"setting": "bays for disabled people, in any direction",
+"where": "3.6.2, PDF p. 54",
+"quote": "Maks. hældning på parkeringspladser på 25 ‰ / 1:40",
+"english": "Greatest slope on parking bays 25 ‰ / 1:40",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair or with a cane"
+]
+},
+{
+"id": 4839,
+"ref": "REF-01072",
+"subject": "dimensions of the designated parking bays",
+"definition": "Width or length of a parking bay for disabled people, without the zone beside it.",
+"value": "2.5",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "bays for disabled people, as an exception, where the bay borders on an area that can be used for getting in and out; width",
+"where": "3.6.2, PDF p. 54",
+"quote": "Undtagelsesvis kan handicapparkeringspladser udformes med en bredde på 2,5 m i tilfælde hvor: o Båse placeres så de grænser op til arealer, der kan benyttes ved ind- og udstigning (fodgænger- og opholdsarealer eller ganske svagt trafikerede kørearealer)",
+"english": "As an exception, bays for disabled people can be laid out with a width of 2.5 m in cases where: o Bays are placed so that they border on areas that can be used for getting in and out (areas for walking and staying or driving areas with very little traffic)",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair or with a cane"
+]
+},
+{
+"id": 4840,
+"ref": "REF-01072",
+"subject": "dimensions of the designated parking bays",
+"definition": "Width or length of a parking bay for disabled people, without the zone beside it.",
+"value": "2.5",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "bay for a disabled person's van along a kerb, by the order on road markings, section 193(2); nobody should have to get out onto a cycle track; width",
+"where": "3.6.2, PDF p. 54",
+"quote": "En plads på 2,5 m x 8,0 m langs et fortov kan i hht Bekendtgørelse om anvendelse af Vejafmærkning §193 stk. 2 benyttes, hvis • Fortovet er tilstrækkelig bredt til en lift i siden, mindst 2 m. Der bør ikke være udstigning på cykelsti. • Fortovskanten sænkes i en længde af 1,5 m ud for den bagerste del af pladsen.",
+"english": "A bay of 2.5 m x 8.0 m along a footway can, according to the Order on the use of Road Markings §193 subsection 2, be used if • The footway is wide enough for a lift at the side, at least 2 m. There should be no getting out onto a cycle track. • The edge of the footway is lowered over a length of 1.5 m at the rearmost part of the bay.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair or with a cane"
+]
+},
+{
+"id": 4841,
+"ref": "REF-01072",
+"subject": "dimensions of the designated parking bays",
+"definition": "Width or length of a parking bay for disabled people, without the zone beside it.",
+"value": "8.0",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "bay for a disabled person's van along a kerb, by the order on road markings, section 193(2); nobody should have to get out onto a cycle track; length",
+"where": "3.6.2, PDF p. 54",
+"quote": "En plads på 2,5 m x 8,0 m langs et fortov kan i hht Bekendtgørelse om anvendelse af Vejafmærkning §193 stk. 2 benyttes, hvis • Fortovet er tilstrækkelig bredt til en lift i siden, mindst 2 m. Der bør ikke være udstigning på cykelsti. • Fortovskanten sænkes i en længde af 1,5 m ud for den bagerste del af pladsen.",
+"english": "A bay of 2.5 m x 8.0 m along a footway can, according to the Order on the use of Road Markings §193 subsection 2, be used if • The footway is wide enough for a lift at the side, at least 2 m. There should be no getting out onto a cycle track. • The edge of the footway is lowered over a length of 1.5 m at the rearmost part of the bay.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair or with a cane"
+]
+},
+{
+"id": 4842,
+"ref": "REF-01072",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "2",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "bay for a disabled person's van along a kerb, by the order on road markings, section 193(2); nobody should have to get out onto a cycle track; footway beside the bay, for a lift at the side of the van",
+"where": "3.6.2, PDF p. 54",
+"quote": "En plads på 2,5 m x 8,0 m langs et fortov kan i hht Bekendtgørelse om anvendelse af Vejafmærkning §193 stk. 2 benyttes, hvis • Fortovet er tilstrækkelig bredt til en lift i siden, mindst 2 m. Der bør ikke være udstigning på cykelsti. • Fortovskanten sænkes i en længde af 1,5 m ud for den bagerste del af pladsen.",
+"english": "A bay of 2.5 m x 8.0 m along a footway can, according to the Order on the use of Road Markings §193 subsection 2, be used if • The footway is wide enough for a lift at the side, at least 2 m. There should be no getting out onto a cycle track. • The edge of the footway is lowered over a length of 1.5 m at the rearmost part of the bay.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair or with a cane"
+]
+},
+{
+"id": 4843,
+"ref": "REF-01072",
+"subject": "dropped kerb width",
+"definition": "Width of the part of a kerb that is lowered so that a wheelchair can roll over it.",
+"value": "1.5",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "bay for a disabled person's van along a kerb, by the order on road markings, section 193(2); nobody should have to get out onto a cycle track; kerb lowered at the rear part of the bay",
+"where": "3.6.2, PDF p. 54",
+"quote": "En plads på 2,5 m x 8,0 m langs et fortov kan i hht Bekendtgørelse om anvendelse af Vejafmærkning §193 stk. 2 benyttes, hvis • Fortovet er tilstrækkelig bredt til en lift i siden, mindst 2 m. Der bør ikke være udstigning på cykelsti. • Fortovskanten sænkes i en længde af 1,5 m ud for den bagerste del af pladsen.",
+"english": "A bay of 2.5 m x 8.0 m along a footway can, according to the Order on the use of Road Markings §193 subsection 2, be used if • The footway is wide enough for a lift at the side, at least 2 m. There should be no getting out onto a cycle track. • The edge of the footway is lowered over a length of 1.5 m at the rearmost part of the bay.",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair or with a cane"
+]
+},
+{
+"id": 4844,
+"ref": "REF-01072",
+"subject": "reach height",
+"definition": "Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "80 to 110",
+"unit": "cm",
+"comparator": "between",
+"role": "claim",
+"echo_of": "ISO 21542",
+"setting": "controls of payment machines at car parks",
+"where": "3.6.2, PDF p. 54",
+"quote": "Ved parkeringsanlæg med betalingsparkering bør det sikres, at betalingsautomater ved indkørsel eller på pladsen er udformet tilgængeligt. Det vil sige, at betjeningselementer er placeret mellem 80 og 110 cm over terræn (DS/ISO 21542 pkt. 6.9).",
+"english": "At car parks with paid parking it should be made sure that payment machines at the entrance or on the site are accessibly designed. That is to say that controls are placed between 80 and 110 cm above ground (DS/ISO 21542 point 6.9).",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close",
+"LPA (context): Concerns people of short stature, who reach less high"
+]
+}
+]
