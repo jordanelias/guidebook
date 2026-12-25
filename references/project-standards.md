@@ -10703,3 +10703,11 @@ OD-92 STATUS: ANSWERED BY THE OWNER
 OD-99 STATUS: ANSWERED BY THE OWNER
 OD-100 STATUS: ANSWERED BY THE OWNER
 OD-107 STATUS: ANSWERED BY THE OWNER
+
+## Owner instruction 2026-12-25 — finished sessions are renamed "(CLOSED)" and archived
+
+Said to the orchestrating session, verbatim: "prepend session names with (CLOSED) and archive when done and merged".
+
+CONDITION: a session started for this work has finished and its work is merged.
+ACTION: the orchestrating session renames it "(CLOSED) <name>" and archives it.
+DATE: 2026-12-25 — owner instruction, in session.
