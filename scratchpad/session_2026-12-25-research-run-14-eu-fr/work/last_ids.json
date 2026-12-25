@@ -1,0 +1,19 @@
+{
+"out": {
+"extraction_id": 4697,
+"retired": true,
+"retired_at": "2026-12-25 02:18",
+"dry_run": false
+},
+"s33": {
+"table": "source_value_extractions",
+"extraction_id": 33,
+"was": {
+"setting": "home environment (domiciliary equipment prescription)"
+},
+"now": {
+"setting": "home environment (domiciliary equipment prescription); 'this gradient' is the one recommended just before it: 1:8 for a rise under 190 mm, 1:14 above"
+},
+"dry_run": false
+}
+}

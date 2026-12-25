@@ -1,0 +1,482 @@
+{
+ "rows": [
+  {
+   "id": 4474,
+   "ok": true
+  },
+  {
+   "id": 4475,
+   "ok": true
+  },
+  {
+   "id": 4476,
+   "ok": true
+  },
+  {
+   "id": 4477,
+   "ok": true
+  },
+  {
+   "id": 4478,
+   "ok": true,
+   "note": "Right as read. In the drawing the letters A and B stand the other way round from the table (A marks the lower height, B the upper), a slip in the source; only the row's interval makes sense."
+  },
+  {
+   "id": 4479,
+   "ok": true
+  },
+  {
+   "id": 4480,
+   "ok": true,
+   "note": "Right as read. In the drawing the letters A and B stand the other way round from the table (A marks the lower height, B the upper), a slip in the source; only the row's interval makes sense."
+  },
+  {
+   "id": 4481,
+   "ok": true,
+   "note": "Right as read. In the drawing the letters A and B stand the other way round from the table (A marks the lower height, B the upper), a slip in the source; only the row's interval makes sense."
+  },
+  {
+   "id": 4482,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the exceptions: 4.3.3 allows narrower stretches (0.80 m if not longer than 0.60 m, 0.90 m if not longer than 1.50 m) and 4.5.4 lets handrails and the like stand up to 0.1 m into the width.",
+     "correct": "pedestrian routes along their whole length, free of street furniture, trees, signs and the like; short stretches may be narrower (4.3.3), and handrails and the like may stand up to 0.1 m into it (4.5.4)"
+    }
+   ]
+  },
+  {
+   "id": 4483,
+   "ok": true
+  },
+  {
+   "id": 4484,
+   "ok": true
+  },
+  {
+   "id": 4485,
+   "ok": true
+  },
+  {
+   "id": 4486,
+   "ok": true
+  },
+  {
+   "id": 4487,
+   "ok": true
+  },
+  {
+   "id": 4488,
+   "ok": true
+  },
+  {
+   "id": 4489,
+   "ok": true
+  },
+  {
+   "id": 4490,
+   "ok": true
+  },
+  {
+   "id": 4491,
+   "ok": true
+  },
+  {
+   "id": 4492,
+   "ok": true
+  },
+  {
+   "id": 4493,
+   "ok": true
+  },
+  {
+   "id": 4494,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'further than that' points to nothing in the row; the condition (more than 0.1 m from the wall) is lost.",
+     "correct": "object fixed to a wall beside a route that stands out more than 0.1 m from the wall"
+    }
+   ]
+  },
+  {
+   "id": 4495,
+   "ok": true
+  },
+  {
+   "id": 4496,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "'further than that' points to nothing in the row; the condition (more than 0.3 m from the support) is lost.",
+     "correct": "object on a free-standing post or column beside a route that stands out more than 0.3 m from its support"
+    }
+   ]
+  },
+  {
+   "id": 4497,
+   "ok": true
+  },
+  {
+   "id": 4498,
+   "ok": true
+  },
+  {
+   "id": 4499,
+   "ok": true
+  },
+  {
+   "id": 4500,
+   "ok": true
+  },
+  {
+   "id": 4501,
+   "ok": true
+  },
+  {
+   "id": 4502,
+   "ok": true
+  },
+  {
+   "id": 4503,
+   "ok": true
+  },
+  {
+   "id": 4504,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception for ramps stands only in 4.7.5 1), the slope along the route; 4.7.5 2) on the cross slope excepts nothing. The 5 % rule of 4.7.6 likewise belongs to the slope along the route, not to this figure.",
+     "correct": "floors of accessible routes, across the direction of the route"
+    }
+   ]
+  },
+  {
+   "id": 4505,
+   "ok": true
+  },
+  {
+   "id": 4506,
+   "ok": true
+  },
+  {
+   "id": 4507,
+   "ok": true
+  },
+  {
+   "id": 4508,
+   "ok": true
+  },
+  {
+   "id": 4509,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out 4.9.3: an opening whose jambs or adjacent walls are more than 0.6 m deep must be as wide as 4.3.1 asks (1.2 m), so 0.77 m does not hold there.",
+     "correct": "doors on accessible routes and in homes, from the face of the open leaf to the stop opposite, a hinged leaf open at 90°; entrance doors of buildings are wider (2.2.3); openings more than 0.6 m deep need 1.2 m (4.9.3)"
+    }
+   ]
+  },
+  {
+   "id": 4510,
+   "ok": true
+  },
+  {
+   "id": 4511,
+   "ok": true
+  },
+  {
+   "id": 4512,
+   "ok": true
+  },
+  {
+   "id": 4513,
+   "ok": true
+  },
+  {
+   "id": 4514,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Drawing: the letter measures from the edge of the opening (end of A) to the edge of the free floor, while the subject's definition measures from the handle, which sits at least 0.05 m inside the leaf edge (4.9.10); the setting does not say so. Also: The exception of 4.9.7 covers alteration AND conservation (upkeep) works ('obras de alteração ou conservação'); the setting names alteration only.",
+     "correct": "hinged door; in a building under alteration or conservation works this floor may be missing if the door is made wider (4.9.7); side to which the leaf opens; measured from the edge of the door opening, not from the handle"
+    }
+   ]
+  },
+  {
+   "id": 4515,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Drawing: the letter measures from the edge of the opening (end of A) to the edge of the free floor, while the subject's definition measures from the handle, which sits at least 0.05 m inside the leaf edge (4.9.10); the setting does not say so. Also: The exception of 4.9.7 covers alteration AND conservation (upkeep) works ('obras de alteração ou conservação'); the setting names alteration only.",
+     "correct": "hinged door; in a building under alteration or conservation works this floor may be missing if the door is made wider (4.9.7); side away from which the leaf opens; measured from the edge of the door opening, not from the handle"
+    }
+   ]
+  },
+  {
+   "id": 4516,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception of 4.9.7 covers alteration AND conservation (upkeep) works ('obras de alteração ou conservação'); the setting names alteration only.",
+     "correct": "hinged door; in a building under alteration or conservation works this floor may be missing if the door is made wider (4.9.7); depth of floor on the side to which the leaf opens"
+    }
+   ]
+  },
+  {
+   "id": 4517,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception of 4.9.7 covers alteration AND conservation (upkeep) works ('obras de alteração ou conservação'); the setting names alteration only.",
+     "correct": "hinged door; in a building under alteration or conservation works this floor may be missing if the door is made wider (4.9.7); depth of floor on the other side"
+    }
+   ]
+  },
+  {
+   "id": 4518,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Drawing: the letter measures from the edge of the opening (end of A) to the edge of the free floor, while the subject's definition measures from the handle, which sits at least 0.05 m inside the leaf edge (4.9.10); the setting does not say so. Also: The exception of 4.9.7 covers alteration AND conservation (upkeep) works ('obras de alteração ou conservação'); the setting names alteration only.",
+     "correct": "sliding door, both sides; in a building under alteration or conservation works this floor may be missing if the door is made wider (4.9.7); measured from the edge of the door opening, not from the handle"
+    }
+   ]
+  },
+  {
+   "id": 4519,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The exception of 4.9.7 covers alteration AND conservation (upkeep) works ('obras de alteração ou conservação'); the setting names alteration only.",
+     "correct": "sliding door, both sides; in a building under alteration or conservation works this floor may be missing if the door is made wider (4.9.7); depth of floor"
+    }
+   ]
+  },
+  {
+   "id": 4520,
+   "ok": true
+  },
+  {
+   "id": 4521,
+   "ok": true
+  },
+  {
+   "id": 4522,
+   "ok": true
+  },
+  {
+   "id": 4523,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause does not say what the bar is for ('to pull it' is added), and what it asks for is provision for fitting the bar, not the bar.",
+     "correct": "hinged door; provision must be made for fitting a fixed horizontal bar 0.8 to 1.1 m above the floor"
+    }
+   ]
+  },
+  {
+   "id": 4524,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "The clause does not say what the bar is for ('to pull it' is added), and what it asks for is provision for fitting the bar, not the bar.",
+     "correct": "hinged door; provision must be made for fitting a fixed horizontal bar 0.8 to 1.1 m above the floor"
+    }
+   ]
+  },
+  {
+   "id": 4525,
+   "ok": true
+  },
+  {
+   "id": 4526,
+   "ok": true
+  },
+  {
+   "id": 4527,
+   "ok": true
+  },
+  {
+   "id": 4528,
+   "ok": true
+  },
+  {
+   "id": 4529,
+   "ok": true
+  },
+  {
+   "id": 4530,
+   "ok": true
+  },
+  {
+   "id": 4531,
+   "ok": true
+  },
+  {
+   "id": 4532,
+   "ok": true
+  },
+  {
+   "id": 4533,
+   "ok": true
+  },
+  {
+   "id": 4534,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "4.12.4 has two exceptions; the setting leaves out the first (the characteristics of the equipment so require).",
+     "correct": "buttons, keys and similar controls; excepted where the nature of the equipment makes it necessary or where electrical, communication or other systems are not for the users (4.12.4)"
+    }
+   ]
+  },
+  {
+   "id": 4535,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "4.12.4 has two exceptions; the setting leaves out the first (the characteristics of the equipment so require).",
+     "correct": "buttons, keys and similar controls; excepted where the nature of the equipment makes it necessary or where electrical, communication or other systems are not for the users (4.12.4)"
+    }
+   ]
+  },
+  {
+   "id": 4536,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "4.12.4 excepts controls from the whole section 4.12, so also from this clause; the setting names no exception.",
+     "correct": "bell buttons, light switches and buttons of lifts and lifting platforms; excepted where the nature of the equipment makes it necessary or where electrical, communication or other systems are not for the users (4.12.4)"
+    }
+   ]
+  },
+  {
+   "id": 4537,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "4.12.4 excepts controls from the whole section 4.12, so also from this clause; the setting names no exception.",
+     "correct": "controls of lifts and lifting platforms; excepted where the nature of the equipment makes it necessary or where electrical, communication or other systems are not for the users (4.12.4)"
+    }
+   ]
+  },
+  {
+   "id": 4538,
+   "ok": true
+  },
+  {
+   "id": 4539,
+   "ok": true
+  },
+  {
+   "id": 4540,
+   "ok": true
+  },
+  {
+   "id": 4541,
+   "ok": true
+  },
+  {
+   "id": 4542,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "Contrast of characters with their background is given as concerning wheelchair users (MOB) and people of short stature (LPA). Those groups belong to point 1) of the clause (seen by a user standing or seated), not to point 3).",
+     "correct": "BLIND (context) only; remove MOB and LPA"
+    }
+   ]
+  },
+  {
+   "id": 4543,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition 'que prejudiquem as condições de acessibilidade definidas'; and 'obras' is works of any kind, not building works only.",
+     "correct": "works on an accessible route that impair the conditions of accessibility laid down"
+    }
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "clause": "4.4.2",
+   "page": 18,
+   "quote": "Mudança de direcção de 180° A ≥ 0,60 m B ≥ 0,90 m C ≥ 0,90 m D ≥ 2.00 m E ≥ 0,70 m",
+   "what": "Width of 0.90 m of each arm (C) and past the end of the wall (B) for a wheelchair turning back round a wall; g1 names only the lengths and the 2.00 m."
+  },
+  {
+   "clause": "4.4.2",
+   "page": 18,
+   "quote": "Mudança de direcção de 180° em \"T\" A ≥ 0,60 m B ≥ 0,90 m C ≥ 0,90 m D ≥ 0,60 m",
+   "what": "The T-shaped turn: arms 0.90 m wide, 0.60 m of length in each arm. 2.3.3 allows it in place of the 1.50 m circle in corridors, so it matters; no row holds it."
+  },
+  {
+   "clause": "4.7.1 1), 3)",
+   "page": 18,
+   "quote": "Estável — não se desloca quando sujeita às acções mecânicas decorrentes do uso normal; [...] 3) Firme — não é deformável quando sujeito às acções mecânicas decorrentes do uso normal;",
+   "what": "Floors must be stable and firm. The words stand in the quote of 4497, but its value holds only 'continuous'."
+  },
+  {
+   "clause": "4.9.6",
+   "page": 19,
+   "quote": "As portas devem possuir zonas de manobra desobstruídas e de nível com dimensões que satisfaçam o definido em seguida: Porta de batente A ≥ 0,80 m",
+   "what": "The free floor at a door must be clear and level; its width is A + D + E = 1.20 m on the opening side and A + D + F = 1.05 m on the other (hinged), A + D + E = 1.00 m (sliding), sums from the drawings. No row holds the level duty or the widths."
+  },
+  {
+   "clause": "4.14.5 2)",
+   "page": 20,
+   "quote": "Ter uma superfície anti-reflexo;",
+   "what": "Signs must have an anti-glare surface; it stands in the quotes of 4541 and 4542 but no row has it as its value."
+  },
+  {
+   "clause": "4.12.2",
+   "page": 20,
+   "quote": "devem ser indicados por dispositivo luminoso de presença",
+   "what": "Bell buttons, light switches and lift buttons must be shown by a light; row 4536 holds only the tactile part."
+  },
+  {
+   "clause": "4.1.2",
+   "page": 17,
+   "quote": "A zona livre deve ter um lado totalmente desobstruído contíguo ou sobreposto a um percurso acessível.",
+   "what": "The wheelchair's free zone must have one side fully open onto an accessible route."
+  },
+  {
+   "clause": "4.11.3",
+   "page": 20,
+   "quote": "o espaço livre acima do topo superior do corrimão não deve ser inferior a 0,3 m.",
+   "what": "Free height above a handrail or support rail set in a recess, at least 0.3 m; g1 names only the depth of the recess (0.08 m)."
+  },
+  {
+   "clause": "4.11.4",
+   "page": 20,
+   "quote": "Os corrimãos, as barras de apoio e as paredes adjacentes não devem possuir superfícies abrasivas, extremidades projectadas perigosas ou arestas vivas.",
+   "what": "No rough surfaces, dangerous projecting ends or sharp edges on rails and the walls beside them."
+  },
+  {
+   "clause": "4.13.3 and 4.13.4",
+   "page": 20,
+   "quote": "Os elementos da vegetação (exemplos: ramos pendentes de árvores, galhos projectados de arbustos) e suas protecções (exemplos: muretes, orlas, grades) não devem interferir com os percursos acessíveis,",
+   "what": "Plants and their guards must not intrude on accessible routes; no thorny, toxic or slippery-litter plants beside them (4.13.3)."
+  }
+ ]
+}

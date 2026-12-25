@@ -1,0 +1,1040 @@
+[
+{
+"id": 4544,
+"ref": "REF-01203",
+"subject": "horizontal gap between platform and vehicle",
+"definition": "Horizontal distance between the edge of a platform and the floor or step of a vehicle standing at it, which a wheel, foot or cane must cross.",
+"value": "75",
+"unit": "mm",
+"role": "finding",
+"harm": 1,
+"setting": "gap between a station platform and a train door that the European rail regulation counts as level",
+"where": "Part 1, Level access and boarding aids, PDF p. 8",
+"quote": "While point 2.3 of the TSI-PRM already proposes a definition of level access (75 mm horizontally and 50 mm vertically), this is a gap that most wheelchairs’ wheels cannot overcome.",
+"groups": [
+"MOB (named_in_text): wheelchairs"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": 3904
+}
+]
+},
+{
+"id": 4545,
+"ref": "REF-01203",
+"subject": "Changes in level",
+"definition": "Height of a small step or ridge between two floor surfaces that a wheel or foot crosses on a way, a lift car and its landing included.",
+"value": "50",
+"unit": "mm",
+"role": "finding",
+"harm": 1,
+"setting": "gap between a station platform and a train door that the European rail regulation counts as level; between platform and door sill",
+"where": "Part 1, Level access and boarding aids, PDF p. 8",
+"quote": "While point 2.3 of the TSI-PRM already proposes a definition of level access (75 mm horizontally and 50 mm vertically), this is a gap that most wheelchairs’ wheels cannot overcome.",
+"groups": [
+"MOB (named_in_text): wheelchairs"
+],
+"relations": [
+{
+"relation": "insufficient",
+"to_extraction_id": 3905
+}
+]
+},
+{
+"id": 4546,
+"ref": "REF-01203",
+"subject": "horizontal gap between platform and vehicle",
+"definition": "Horizontal distance between the edge of a platform and the floor or step of a vehicle standing at it, which a wheel, foot or cane must cross.",
+"value": "0",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "gap between a station platform and a train door; target",
+"where": "Part 1, Level access and boarding aids, PDF p. 8",
+"quote": "The target value for level access should be 0 mm horizontally and 0 mm vertically, with some deviation tolerances up to 50 mm horizontally and 25 mm vertically",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4547,
+"ref": "REF-01203",
+"subject": "Changes in level",
+"definition": "Height of a small step or ridge between two floor surfaces that a wheel or foot crosses on a way, a lift car and its landing included.",
+"value": "0",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "gap between a station platform and a train door; target, between platform and door sill",
+"where": "Part 1, Level access and boarding aids, PDF p. 8",
+"quote": "The target value for level access should be 0 mm horizontally and 0 mm vertically, with some deviation tolerances up to 50 mm horizontally and 25 mm vertically",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4548,
+"ref": "REF-01203",
+"subject": "horizontal gap between platform and vehicle",
+"definition": "Horizontal distance between the edge of a platform and the floor or step of a vehicle standing at it, which a wheel, foot or cane must cross.",
+"value": "50",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "gap between a station platform and a train door; tolerance around the target",
+"where": "Part 1, Level access and boarding aids, PDF p. 8",
+"quote": "The target value for level access should be 0 mm horizontally and 0 mm vertically, with some deviation tolerances up to 50 mm horizontally and 25 mm vertically",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4549,
+"ref": "REF-01203",
+"subject": "Changes in level",
+"definition": "Height of a small step or ridge between two floor surfaces that a wheel or foot crosses on a way, a lift car and its landing included.",
+"value": "25",
+"unit": "mm",
+"comparator": "<=",
+"role": "claim",
+"setting": "gap between a station platform and a train door; tolerance around the target, between platform and door sill",
+"where": "Part 1, Level access and boarding aids, PDF p. 8",
+"quote": "The target value for level access should be 0 mm horizontally and 0 mm vertically, with some deviation tolerances up to 50 mm horizontally and 25 mm vertically",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4550,
+"ref": "REF-01203",
+"subject": "step-free alternative to stairs",
+"definition": "A ramp, lift, platform lift, stairlift or stair-climbing aid provided beside a stair or step.",
+"value": "the use of boarding aids (excluding bridging plates) can only be a temporal solution",
+"role": "claim",
+"setting": "ramps and lifts by which people in wheelchairs board a train from a platform",
+"where": "Part 1, Level access and boarding aids, PDF p. 9",
+"quote": "the use of boarding aids (excluding bridging plates) can only be a temporal solution",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4551,
+"ref": "REF-01203",
+"subject": "operable control",
+"definition": "A handle, switch, button, card reader or other part by which a person operates a door, window or device.",
+"value": "operated by one person with minimum effort",
+"role": "claim",
+"setting": "ramps and lifts by which people in wheelchairs board a train from a platform",
+"where": "Part 1, Level access and boarding aids, PDF p. 10",
+"quote": "boarding aids should be designed in a way so they can be operated by one person with minimum effort.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4552,
+"ref": "REF-01203",
+"subject": "ramp gradient",
+"definition": "Slope of an accessible ramp expressed as ratio or percentage",
+"value": "8",
+"unit": "%",
+"comparator": "<=",
+"role": "claim",
+"setting": "movable ramp from a station platform into a train; asked for until boarding is level",
+"where": "Part 1, Level access and boarding aids, PDF p. 10",
+"quote": "for platform ramps, the maximum gradient allowed should be 8% and a minimum clear width of 800 mm (now it is 18% gradient and a minimum clear width of 760 mm)",
+"groups": [
+"MOB (context): Concerns the effort of moving a wheelchair or of walking with difficulty over a slope"
+]
+},
+{
+"id": 4553,
+"ref": "REF-01203",
+"subject": "clear dimensions of the platform",
+"definition": "Clear width or depth of the platform of a lifting platform or a platform stairlift, or width of the plate over which a wheelchair rolls off it.",
+"value": "800",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "movable ramp from a station platform into a train; asked for until boarding is level; width of the ramp",
+"where": "Part 1, Level access and boarding aids, PDF p. 10",
+"quote": "for platform ramps, the maximum gradient allowed should be 8% and a minimum clear width of 800 mm (now it is 18% gradient and a minimum clear width of 760 mm)",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4554,
+"ref": "REF-01203",
+"subject": "clear dimensions of the platform",
+"definition": "Clear width or depth of the platform of a lifting platform or a platform stairlift, or width of the plate over which a wheelchair rolls off it.",
+"value": "900",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "lift that raises a wheelchair from a station platform into a train; asked for until boarding is level; 1500 mm length preferred; width",
+"where": "Part 1, Level access and boarding aids, PDF p. 10",
+"quote": "the platform lift shall have at a surface level, a minimum clear width of 900mm (now it is 800 mm) and a minimum clear length of 1400mm (now it is 1200 mm), preferably 1500mm, and a withstand a weight of minimum 350 kg.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4555,
+"ref": "REF-01203",
+"subject": "clear dimensions of the platform",
+"definition": "Clear width or depth of the platform of a lifting platform or a platform stairlift, or width of the plate over which a wheelchair rolls off it.",
+"value": "1400",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "lift that raises a wheelchair from a station platform into a train; asked for until boarding is level; 1500 mm length preferred; length",
+"where": "Part 1, Level access and boarding aids, PDF p. 10",
+"quote": "the platform lift shall have at a surface level, a minimum clear width of 900mm (now it is 800 mm) and a minimum clear length of 1400mm (now it is 1200 mm), preferably 1500mm, and a withstand a weight of minimum 350 kg.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4556,
+"ref": "REF-01203",
+"subject": "clear dimensions of the platform",
+"definition": "Clear width or depth of the platform of a lifting platform or a platform stairlift, or width of the plate over which a wheelchair rolls off it.",
+"value": "800",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "lift that raises a wheelchair from a station platform into a train, plate over the gap to the carriage; width of the plate",
+"where": "Part 1, Level access and boarding aids, PDF p. 10",
+"quote": "The bridging plate overriding the gap between the lift platform and the carriage floor should also have a minimum width of 800 (now it is 760 mm).",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4557,
+"ref": "REF-01203",
+"subject": "glazing marking height",
+"definition": "Height above the floor of the marking that makes a transparent door leaf or wall visible.",
+"value": "900 to 1000",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"setting": "glass doors and walls on the ways of a station and in trains, lower of two strips",
+"where": "Part 1, Transparent objects, PDF p. 10",
+"quote": "the lower one between 900 mm and 1000 mm.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4558,
+"ref": "REF-01203",
+"subject": "glazing marking height",
+"definition": "Height above the floor of the marking that makes a transparent door leaf or wall visible.",
+"value": "1500 to 1600",
+"unit": "mm",
+"comparator": "between",
+"as_written": "1.500 mm and 1.600 mm",
+"role": "claim",
+"setting": "glass doors and walls on the ways of a station and in trains, upper of two strips",
+"where": "Part 1, Transparent objects, PDF p. 10",
+"quote": "The upper marking placed at a height between 1.500 mm and 1.600 mm",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4559,
+"ref": "REF-01203",
+"subject": "contrasting mark on glass",
+"definition": "A mark on a glass door or wall that stands out from what is around and behind it.",
+"value": "contrast with the background",
+"role": "claim",
+"setting": "glass doors and walls on the ways of a station and in trains",
+"where": "Part 1, Transparent objects, PDF p. 10",
+"quote": "Both marking strips shall contrast with the background,",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4560,
+"ref": "REF-01203",
+"subject": "reach height",
+"definition": "Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "800 to 1000",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"echo_of": "CEN/TR 17621:2021",
+"setting": "controls of doors in stations and trains",
+"where": "Part 1, Door operating devices, PDF p. 11",
+"quote": "require door operating devices to be at a height between 800 mm and 1000 mm and a horizontal distance of 700 mm from corners or other vertical obstacles",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 4561,
+"ref": "REF-01203",
+"subject": "distance of a control from an inside corner",
+"definition": "The horizontal distance from a corner of a room to a control such as a door opener.",
+"value": "700",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"echo_of": "CEN/TR 17621:2021",
+"setting": "controls of doors in stations and trains; corner or other upright obstacle",
+"where": "Part 1, Door operating devices, PDF p. 11",
+"quote": "require door operating devices to be at a height between 800 mm and 1000 mm and a horizontal distance of 700 mm from corners or other vertical obstacles",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 4562,
+"ref": "REF-01203",
+"subject": "tactile sign",
+"definition": "A sign to be read by touch, in raised pictograms, raised letters or braille.",
+"value": "always include both braille and raised lettering",
+"role": "claim",
+"setting": "signs to be read by touch in stations and trains; the paper says that not every blind person reads braille or raised letters",
+"where": "Part 1, Tactile information, PDF p. 11",
+"quote": "Tactile signs should always include both braille and raised lettering",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4563,
+"ref": "REF-01203",
+"subject": "controls that can be felt",
+"definition": "Knobs, keys and switches of an appliance or fitting that are found, told apart and worked by touch, and that answer when they are used.",
+"value": "ticket machines, service devices and emergency buttons / devices",
+"role": "claim",
+"setting": "stations and trains",
+"where": "Part 1, Tactile information, PDF p. 12",
+"quote": "extend requirements of tactile information signage to ticket machines, service devices and emergency buttons / devices.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4564,
+"ref": "REF-01203",
+"subject": "cognitive accessibility and easy read",
+"definition": "Making information and environments usable without high literacy or processing demand",
+"value": "in pictures, sign language and easy to read formats",
+"role": "claim",
+"setting": "stations and trains, safety information included",
+"where": "Part 1, Visual information, PDF p. 12",
+"quote": "introduce requirements to provide relevant information in pictures, sign language and easy to read formats.",
+"groups": [
+"ID (context): Concerns people for whom much, fast or changing information at once is hard to take in",
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a voice that is to reach them clearly"
+]
+},
+{
+"id": 4565,
+"ref": "REF-01203",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "at the bottom of the stairs as well",
+"role": "claim",
+"setting": "stairs of a railway station; today the regulation asks for tactile warning only at the top",
+"where": "Part 2, Vertical circulation, PDF p. 13",
+"quote": "this requirement should be extended at the bottom of the stairs as well (before the first ascending step)",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4566,
+"ref": "REF-01203",
+"subject": "setback of a tactile field from the step edge",
+"definition": "Distance between the edge of the first step down and the near edge of the field that warns of it.",
+"value": "300 to 500",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"echo_of": "CEN/TR 17621:2021",
+"setting": "stairs of a railway station, tactile warning before the first step; given as an example; recommended, not required",
+"where": "Part 2, Vertical circulation, PDF p. 13",
+"quote": "Clarify the distance between the markings and the first step. For instance, between 300 to 500 mm before the front edge of the step",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4567,
+"ref": "REF-01203",
+"subject": "visual contrast on tread nosings",
+"definition": "The edge of each step stands out from the tread by its lightness or colour.",
+"value": "contrasting band in all steps",
+"role": "claim",
+"setting": "stairs of a railway station",
+"where": "Part 2, Vertical circulation, PDF p. 13",
+"quote": "Provide contrasting band in all steps (not only the first and last one).",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4568,
+"ref": "REF-01203",
+"subject": "ramp",
+"definition": "An inclined walking or wheeling surface, built as a discrete element, that bridges a level difference on a route. Excludes the running slope of paths, walkways and trails.",
+"value": "straight flights (without curves)",
+"role": "claim",
+"setting": "ramps of a railway station",
+"where": "Part 2, Vertical circulation, PDF p. 14",
+"quote": "specify that ramps should have straight flights (without curves)",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4569,
+"ref": "REF-01203",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "160",
+"unit": "cm",
+"comparator": ">=",
+"role": "claim",
+"setting": "ramp of a railway station, measured between the handrails; more in busy stations",
+"where": "Part 2, Vertical circulation, PDF p. 14",
+"quote": "the width of the ramp should always be measured between rails and require a minimum width of 160 cm. This requirement should be higher in busy stations.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4570,
+"ref": "REF-01203",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"value": "horizontal extension of the handrail beyond the first and last steps of a stair or at the beginning or end of a ramp",
+"role": "claim",
+"echo_of": "CEN/TR 17621:2021",
+"setting": "stairs and ramps of a railway station",
+"where": "Part 2, Vertical circulation, PDF p. 14",
+"quote": "request the horizontal extension of the handrail beyond the first and last steps of a stair or at the beginning or end of a ramp",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4571,
+"ref": "REF-01203",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "installation of TWSI at the top and bottom of escalators and moving walks",
+"role": "claim",
+"setting": "escalators and moving walks of a railway station",
+"where": "Part 2, Vertical circulation, PDF p. 14",
+"quote": "in case this is not included in the referred standard, a new requirement should mandate the installation of TWSI at the top and bottom of escalators and moving walks.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4572,
+"ref": "REF-01203",
+"subject": "threshold height",
+"definition": "Vertical height of a raised threshold or lower door stop above the floor it crosses.",
+"value": "1.5",
+"unit": "cm",
+"comparator": "<=",
+"role": "claim",
+"setting": "sill on a barrier-free way of a railway station; bevelled when higher than 0.5 cm",
+"where": "Part 2, Horizontal circulation, PDF p. 14",
+"quote": "This requirement should be reduced to a maximum of 1,5 cm (and bevelled when higher than 0,5 cm",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4573,
+"ref": "REF-01203",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"value": "continue uninterrupted at stairwells and intermediate landings",
+"role": "claim",
+"setting": "stairs of a railway station",
+"where": "Part 2, Handrails in stations, PDF p. 15",
+"quote": "specify that handrails shall continue uninterrupted at stairwells and intermediate landings.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4574,
+"ref": "REF-01203",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"value": "handrails should be provided even on stairs with less than three steps",
+"role": "claim",
+"setting": "stairs of a railway station of fewer than three steps",
+"where": "Part 2, Handrails in stations, PDF p. 15",
+"quote": "handrails should be provided even on stairs with less than three steps.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4575,
+"ref": "REF-01203",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "does not make it trackable",
+"role": "finding",
+"setting": "tactile guidance on the ways of a railway station",
+"where": "Part 2, Route identification, PDF p. 15",
+"quote": "The mere fact that a pavement marker is different in shape and contrast does not make it trackable.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4576,
+"ref": "REF-01203",
+"subject": "spoken guide to a place",
+"definition": "A device that tells by voice where a room or facility is or how a building is laid out.",
+"value": "only used as an addition, not alternative",
+"role": "claim",
+"setting": "sound beacons and telephone applications that guide people in a railway station, beside tactile paving",
+"where": "Part 2, Route identification, PDF p. 15",
+"quote": "This point should be amended so it is only used as an addition, not alternative.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4577,
+"ref": "REF-01203",
+"subject": "braille on signs and controls",
+"definition": "Braille beside or under the printed characters of a sign or button.",
+"value": "both in braille and raised characters",
+"role": "claim",
+"setting": "information to be read by touch on handrails and walls of a railway station",
+"where": "Part 2, Route identification, PDF p. 15",
+"quote": "The point should be amended so information is provided both in braille and raised characters (prismatic letters or numbers).",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4578,
+"ref": "REF-01203",
+"subject": "contrast with the door frame",
+"definition": "A door, or its handle, differs in colour from what is around it, so that it is found by sight.",
+"value": "tactile and visual contrast elements",
+"role": "claim",
+"setting": "doors on the barrier-free ways of a railway station",
+"where": "Part 2, Door operating devices, PDF p. 16",
+"quote": "operating devices on doors and entrances in obstacle free route should include tactile and visual contrast elements.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4579,
+"ref": "REF-01203",
+"subject": "Changes in level",
+"definition": "Height of a small step or ridge between two floor surfaces that a wheel or foot crosses on a way, a lift car and its landing included.",
+"value": "0.5",
+"unit": "cm",
+"comparator": "<=",
+"role": "claim",
+"setting": "floors of a railway station; to be studied; recommended, not required",
+"where": "Part 2, Floor surface, PDF p. 16",
+"quote": "only allow tactile walking surface indicators to go beyond the 0,5 cm limit (remove exceptions for thresholds and drainage channels).",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4580,
+"ref": "REF-01203",
+"subject": "dimensions of a seat",
+"definition": "Height, depth or width of the seat of a bench, or depth or width of a seat in a shower or changing room. The height of a shower seat has its own entry.",
+"value": "380",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"echo_of": "CEN/TR 17621:2021",
+"setting": "seats in stations where there is more than one; at least one of each height; height",
+"where": "Part 2, Accessibility of platform seats, PDF p. 16",
+"quote": "Where more than one seat is to be installed in a pedestrian area, a variety of seat heights should be provided, with at least one each with a seat height of 380 mm, 480 mm and 580",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"LPA (context): Concerns people of short stature, who reach and see less high"
+]
+},
+{
+"id": 4581,
+"ref": "REF-01203",
+"subject": "dimensions of a seat",
+"definition": "Height, depth or width of the seat of a bench, or depth or width of a seat in a shower or changing room. The height of a shower seat has its own entry.",
+"value": "480",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"echo_of": "CEN/TR 17621:2021",
+"setting": "seats in stations where there is more than one; at least one of each height; height",
+"where": "Part 2, Accessibility of platform seats, PDF p. 16",
+"quote": "Where more than one seat is to be installed in a pedestrian area, a variety of seat heights should be provided, with at least one each with a seat height of 380 mm, 480 mm and 580",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"LPA (context): Concerns people of short stature, who reach and see less high"
+]
+},
+{
+"id": 4582,
+"ref": "REF-01203",
+"subject": "dimensions of a seat",
+"definition": "Height, depth or width of the seat of a bench, or depth or width of a seat in a shower or changing room. The height of a shower seat has its own entry.",
+"value": "580",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"echo_of": "CEN/TR 17621:2021",
+"setting": "seats in stations where there is more than one; at least one of each height; height",
+"where": "Part 2, Accessibility of platform seats, PDF p. 16",
+"quote": "Where more than one seat is to be installed in a pedestrian area, a variety of seat heights should be provided, with at least one each with a seat height of 380 mm, 480 mm and 580",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"LPA (context): Concerns people of short stature, who reach and see less high"
+]
+},
+{
+"id": 4583,
+"ref": "REF-01203",
+"subject": "dimensions of a seat",
+"definition": "Height, depth or width of the seat of a bench, or depth or width of a seat in a shower or changing room. The height of a shower seat has its own entry.",
+"value": "450 to 480",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"echo_of": "CEN/TR 17621:2021",
+"setting": "seat in a station where there is only one; height",
+"where": "Part 2, Accessibility of platform seats, PDF p. 17",
+"quote": "the seat height should be between 450 mm and 480 mm, and the seat should have both back support and arm rests",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4584,
+"ref": "REF-01203",
+"subject": "back support",
+"definition": "A bench has a rest for the back or stands fixed against a wall.",
+"value": "both back support and arm rests",
+"role": "claim",
+"echo_of": "CEN/TR 17621:2021",
+"setting": "seat in a station where there is only one",
+"where": "Part 2, Accessibility of platform seats, PDF p. 17",
+"quote": "the seat height should be between 450 mm and 480 mm, and the seat should have both back support and arm rests",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4585,
+"ref": "REF-01203",
+"subject": "rest point seating",
+"definition": "Seating provided at intervals along a route to permit recovery without leaving the route",
+"value": "Ischiatic support bench should be included",
+"role": "claim",
+"setting": "platforms and waiting places of a railway station",
+"where": "Part 2, Accessibility of platform seats, PDF p. 17",
+"quote": "a requirement on Ischiatic support bench should be included.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4586,
+"ref": "REF-01203",
+"subject": "reception counter",
+"definition": "The counter near an entrance where a visitor is received.",
+"value": "sign language interpretation (either in person or remotely via videoconferencing with a remote interpreter)",
+"role": "claim",
+"setting": "ticket, information and help counters of a railway station",
+"where": "Part 2, Ticketing, PDF p. 17",
+"quote": "Provision of a sign language interpretation (either in person or remotely via videoconferencing with a remote interpreter).",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a voice that is to reach them clearly"
+]
+},
+{
+"id": 4587,
+"ref": "REF-01203",
+"subject": "visual access to speech",
+"definition": "That a person who lip-reads or watches signing can see the face and hands of the person who speaks or signs.",
+"value": "transparent non- reflecting, without interfering elements such as stickers or advertisements",
+"role": "claim",
+"setting": "ticket counter of a railway station with a pane of glass",
+"where": "Part 2, Ticketing, PDF p. 17",
+"quote": "if there is a glass barrier between the passenger and salesperson at the ticket counter, it should be ensured that it is transparent non- reflecting, without interfering elements such as stickers or advertisements.",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a voice that is to reach them clearly"
+]
+},
+{
+"id": 4588,
+"ref": "REF-01203",
+"subject": "ticket machine within reach",
+"definition": "The controls of a ticket machine can be reached from a wheelchair and by a person of short stature.",
+"value": "accessible to all persons with disabilities, not only wheelchair users or people of small stature",
+"role": "claim",
+"setting": "ticket machines of a railway station",
+"where": "Part 2, Ticketing, PDF p. 17",
+"quote": "ticket vending machines are accessible to all persons with disabilities, not only wheelchair users or people of small stature. Additional features could include use simple use, keyboards with tactile indicator, audio and visual use.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a voice that is to reach them clearly",
+"LMB (context): Concerns people with limited use of their hands, who work a control with little force and no fine grip"
+]
+},
+{
+"id": 4589,
+"ref": "REF-01203",
+"subject": "two-senses principle",
+"definition": "Every item of information is given to at least two of hearing, sight and touch, so that a person without one of them still receives it.",
+"value": "easy to find and designed in the two-senses principle",
+"role": "claim",
+"setting": "written and spoken information in a railway station",
+"where": "Part 2, Visual information in infrastructure, PDF p. 18",
+"quote": "should specify that the information to be provided should be easy to find and designed in the two-senses principle.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a voice that is to reach them clearly",
+"ID (context): Concerns people for whom much, fast or changing information at once is hard to take in"
+]
+},
+{
+"id": 4590,
+"ref": "REF-01203",
+"subject": "time a message stays on a display",
+"definition": "Least time for which a word or a short message can be read on a display that changes.",
+"value": "decreased from the current 6 to 4 characters per second",
+"role": "claim",
+"setting": "running display of a railway station",
+"where": "Part 2, Visual information in infrastructure, PDF p. 18",
+"quote": "the horizontal scrolling speed for the information is decreased from the current 6 to 4 characters per second",
+"groups": [
+"ID (context): Concerns people for whom much, fast or changing information at once is hard to take in",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4591,
+"ref": "REF-01203",
+"subject": "typeface that is easy to read",
+"definition": "The letters of a sign or display are of a kind that is easy to read; the kind is not named.",
+"value": "reading distance in mm / 50 = character height",
+"role": "claim",
+"setting": "display of a railway station; both in mm",
+"where": "Part 2, Visual information in infrastructure, PDF p. 18",
+"quote": "The new formula should be reading distance in mm / 50 = character height",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4592,
+"ref": "REF-01203",
+"subject": "marked waiting and boarding place for wheelchair users on a platform",
+"definition": "A place on a railway platform, marked on the ground and by a sign, where a wheelchair user waits for staff or for the door they are to board by.",
+"value": "Mark the wheelchair boarding location on the platform with the international wheelchair symbol",
+"role": "claim",
+"setting": "platform of a railway station",
+"where": "Part 2, Visual information in infrastructure, PDF p. 18",
+"quote": "Mark the wheelchair boarding location on the platform with the international wheelchair symbol on the platform. The meeting point should also be marked with tactile paving for blind and partially sighted passengers.",
+"groups": [
+"MOB (named_in_text): wheelchair",
+"BLIND (named_in_text): blind and partially sighted passengers"
+]
+},
+{
+"id": 4593,
+"ref": "REF-01203",
+"subject": "individual control of sound",
+"definition": "That each person can lower, stop or avoid the sounds of a place.",
+"value": "allows for quietness when there are no trains or other noise sources around but increases the levels when they are present",
+"role": "claim",
+"setting": "loudspeaker announcements of a railway station, for people overwhelmed by sound and people who hear badly; to be explored; recommended, not required",
+"where": "Part 2, Spoken information, PDF p. 19",
+"quote": "explore the introduction of a PA dynamic level, as it allows for quietness when there are no trains or other noise sources around but increases the levels when they are present",
+"groups": [
+"NDV (context): Concerns people whom noise and crowds in a large station overwhelm",
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a voice that is to reach them clearly"
+]
+},
+{
+"id": 4594,
+"ref": "REF-01203",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "always include an attention pattern",
+"role": "claim",
+"setting": "platform of a railway station; a warning field at the edge of the danger zone and a guiding strip on the safe side, both",
+"where": "Part 2, Platform width and edge of platform, PDF p. 19",
+"quote": "Tactile walking surface indicators should always include an attention pattern",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4595,
+"ref": "REF-01203",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "180",
+"unit": "cm",
+"comparator": ">=",
+"role": "claim",
+"setting": "platform of a railway station, beside the zone of danger at the edge, the ends of the platform included; two ways side by side in opposite directions",
+"where": "Part 2, Platform width and edge of platform, PDF p. 20",
+"quote": "This point should be changed so the minimum width is two opposing freeways of 90 cm (180 cm) + danger area and maintained at platform endings.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4596,
+"ref": "REF-01203",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "90",
+"unit": "cm",
+"comparator": ">=",
+"role": "claim",
+"setting": "platform of a railway station, beside the zone of danger at the edge, the ends of the platform included; each of the two ways",
+"where": "Part 2, Platform width and edge of platform, PDF p. 20",
+"quote": "This point should be changed so the minimum width is two opposing freeways of 90 cm (180 cm) + danger area and maintained at platform endings.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4597,
+"ref": "REF-01203",
+"subject": "guard height",
+"definition": "Height of the top of a guard or fence, which keeps people from falling or from entering, above the floor or the line of the steps.",
+"value": "1000",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "end of a platform of a railway station",
+"where": "Part 2, End of platform, PDF p. 20",
+"quote": "the end of the platform should always be a secured by a fixed barrier and a tactile walking surface indicator indicating attention patter. The barrier should be installed outside the clearance diagram in the form of a railing which shall have a height of no less than 1000 mm. The railing shall have a 100 mm wide tactile bar, the lower edge of which starts at 150 mm above the floor surface.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4598,
+"ref": "REF-01203",
+"subject": "height of the lowest edge of a protruding object",
+"definition": "Height above the floor of the lowest edge or bar of an object that stands out into a route, low enough for a cane to meet it.",
+"value": "150",
+"unit": "mm",
+"comparator": "=",
+"role": "claim",
+"setting": "end of a platform of a railway station; bar, 100 mm wide, for the cane",
+"where": "Part 2, End of platform, PDF p. 20",
+"quote": "the end of the platform should always be a secured by a fixed barrier and a tactile walking surface indicator indicating attention patter. The barrier should be installed outside the clearance diagram in the form of a railing which shall have a height of no less than 1000 mm. The railing shall have a 100 mm wide tactile bar, the lower edge of which starts at 150 mm above the floor surface.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4599,
+"ref": "REF-01203",
+"subject": "help for blind people to cross railway tracks",
+"definition": "Staff, equipment or a way of running trains by which a blind person crosses the tracks of a station safely.",
+"value": "some sort of audio signal should be provided",
+"role": "claim",
+"setting": "crossing over the tracks in a railway station; recommended, not required",
+"where": "Part 2, Track Crossings, PDF p. 20",
+"quote": "if crossing lights are provided, some sort of audio signal should be provided.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4600,
+"ref": "REF-01203",
+"subject": "turnstile",
+"definition": "A rotating barrier that lets one person through at a time.",
+"value": "fully automated (and not require staff operation",
+"role": "claim",
+"setting": "way round the turnstiles of a railway station, also for those who leave after staff hours",
+"where": "Part 2, Turnstiles, PDF p. 21",
+"quote": "the availability of a non-turnstile access point should be fully automated (and not require staff operation, as the wording currently accepts).",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4601,
+"ref": "REF-01203",
+"subject": "tactile rib height",
+"definition": "Height of the raised ribs or bars of a directional tactile surface indicator above its base surface.",
+"value": "4 to 5",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"echo_of": "CEN/TR 17621:2021",
+"setting": "tactile paving in a railway station, height of the profile above its base; the base itself at most 3 mm above the floor; ribs; recommended, not required",
+"where": "Part 2, Tactile walking surface indicators, PDF p. 22",
+"quote": "A proposed technical requirement for the TWSI could be a profile height between 4 and 5 mm",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4602,
+"ref": "REF-01203",
+"subject": "tactile dome height",
+"definition": "Height of the raised truncated domes, buttons or dots of a warning tactile surface indicator above its base surface.",
+"value": "4 to 5",
+"unit": "mm",
+"comparator": "between",
+"role": "claim",
+"echo_of": "CEN/TR 17621:2021",
+"setting": "tactile paving in a railway station, height of the profile above its base; the base itself at most 3 mm above the floor; domes; recommended, not required",
+"where": "Part 2, Tactile walking surface indicators, PDF p. 22",
+"quote": "A proposed technical requirement for the TWSI could be a profile height between 4 and 5 mm",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4603,
+"ref": "REF-01203",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "some are not high enough to be detected by the white cane or be felt under the shoes soles",
+"role": "finding",
+"setting": "tactile paving in the railway stations of the European Union",
+"where": "Part 2, Tactile walking surface indicators, PDF p. 22",
+"quote": "some are not high enough to be detected by the white cane or be felt under the shoes soles. They also differ throughout the EU.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4604,
+"ref": "REF-01203",
+"subject": "temporarily closed",
+"definition": "What takes the place of an accessible entrance, way or facility while it is closed, blocked or changed for a time, and the signs that lead to it.",
+"value": "persons with visual disability might not be able to perceive such information, putting them at risk",
+"role": "finding",
+"setting": "parts of a railway station that are closed, such as platforms not in use or lifts and escalators under repair",
+"where": "Part 2, Prevent access in specific areas, PDF p. 23",
+"quote": "While this is often visually indicated, persons with visual disability might not be able to perceive such information, putting them at risk.",
+"groups": [
+"BLIND (named_in_text): persons with visual disability"
+]
+},
+{
+"id": 4605,
+"ref": "REF-01203",
+"subject": "spoken floor announcement in a lift",
+"definition": "A voice in a lift that says which floor it has reached.",
+"value": "announce when they open on both sides",
+"role": "claim",
+"setting": "lifts to the platforms of a railway station",
+"where": "Part 2, Audible information in lifts, PDF p. 23",
+"quote": "Lifts should also announce when they open on both sides.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4606,
+"ref": "REF-01203",
+"subject": "relief areas",
+"definition": "A place outdoors, near a station or other building, where an assistance dog can relieve itself.",
+"value": "relief areas are available for assistance dogs",
+"role": "claim",
+"setting": "railway station",
+"where": "Part 2, Relief areas for assistance dogs, PDF p. 23",
+"quote": "A new requirement should be added to ensure that relief areas are available for assistance dogs at train stations.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4607,
+"ref": "REF-01203",
+"subject": "contrasting line on the floor as a guide",
+"definition": "A line on the floor in a contrasting colour that leads to a place.",
+"value": "lines on the floor to help find platforms, amenities or pick-up points",
+"role": "claim",
+"setting": "railway stations; for people with cognitive or neurodevelopmental disabilities; recommended, not required",
+"where": "Other considerations, PDF p. 40",
+"quote": "This could include clear and intuitive wayfinding systems such as lines on the floor to help find platforms, amenities or pick-up points as well as the provision on easy-to-read formats.",
+"groups": [
+"ID (context): Concerns people for whom much, fast or changing information at once is hard to take in"
+]
+},
+{
+"id": 4608,
+"ref": "REF-01203",
+"subject": "withdrawal space and exit legibility",
+"definition": "Somewhere to withdraw to that is not necessarily a room, plus a legible visible route out of it",
+"value": "the availability of quiet rooms in big train stations",
+"role": "claim",
+"setting": "large railway stations; recommended, not required",
+"where": "Other considerations, PDF p. 40",
+"quote": "the TSI-PRM should consider the availability of quiet rooms in big train stations.",
+"groups": [
+"NDV (context): Concerns people whom noise and crowds in a large station overwhelm"
+]
+},
+{
+"id": 4609,
+"ref": "REF-01203",
+"subject": "ticket machine within reach",
+"definition": "The controls of a ticket machine can be reached from a wheelchair and by a person of short stature.",
+"value": "Products may be difficult to reach, tactile and audible information is often lack",
+"role": "finding",
+"setting": "vending machines in railway stations and trains",
+"where": "Other considerations, PDF p. 40",
+"quote": "Products may be difficult to reach, tactile and audible information is often lack and payment systems may be inaccessible.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"LMB (context): Concerns people with limited use of their hands, who work a control with little force and no fine grip"
+]
+},
+{
+"id": 4610,
+"ref": "REF-01203",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"value": "lack essential features (like a support rail) for other passengers who might also require assistance such as passengers using walkers or rollators",
+"role": "finding",
+"setting": "ramps and lifts by which people board a train from a platform",
+"where": "Other considerations, PDF p. 40",
+"quote": "some boarding aids are designed exclusively for wheelchair users and lack essential features (like a support rail) for other passengers who might also require assistance such as passengers using walkers or rollators.",
+"groups": [
+"MOB (named_in_text): walkers or rollators"
+]
+}
+]

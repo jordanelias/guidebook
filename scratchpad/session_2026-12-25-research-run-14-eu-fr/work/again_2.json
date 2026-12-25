@@ -1,0 +1,957 @@
+[
+{
+"id": 4631,
+"ref": "REF-01032",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"value": "Ter corrimãos de ambos os lados ou um duplo corrimão central, se a largura da rampa for superior a 3 m; 2) Ter corrimãos de ambos os lados e um duplo corrimão central, se a largura da rampa for superior a 6 m",
+"role": "claim",
+"setting": "ramp in the street that climbs more than 0.4 m",
+"where": "Anexo, 1.5.1, PDF p. 7",
+"quote": "as que vencerem desníveis superiores a 0,4 m devem ainda: 1) Ter corrimãos de ambos os lados ou um duplo corrimão central, se a largura da rampa for superior a 3 m; 2) Ter corrimãos de ambos os lados e um duplo corrimão central, se a largura da rampa for superior a 6 m.",
+"english": "those that climb differences in level of more than 0.4 m must also: 1) have handrails on both sides or a double central handrail, if the ramp is wider than 3 m; 2) have handrails on both sides and a double central handrail, if the ramp is wider than 6 m.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4632,
+"ref": "REF-01032",
+"subject": "ramp gradient",
+"definition": "Slope of an accessible ramp expressed as ratio or percentage",
+"value": "8",
+"unit": "%",
+"comparator": "<=",
+"role": "claim",
+"setting": "footway sloping down to a street crossing; towards the crossing",
+"where": "Anexo, 1.6.2, PDF p. 7",
+"quote": "O pavimento do passeio na zona imediatamente adjacente à passagem de peões deve ser rampeado, com uma inclinação não superior a 8% na direcção da passagem de peões e não superior a 10% na",
+"english": "The floor of the footway in the zone immediately next to the pedestrian crossing must be ramped, with a slope of not more than 8% towards the pedestrian crossing and not more than 10% in the",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4633,
+"ref": "REF-01032",
+"subject": "ramp gradient",
+"definition": "Slope of an accessible ramp expressed as ratio or percentage",
+"value": "10",
+"unit": "%",
+"comparator": "<=",
+"role": "claim",
+"setting": "footway sloping down to a street crossing; along the kerb, where the kerb runs another way than the crossing",
+"where": "Anexo, 1.6.2, PDF p. 7",
+"quote": "O pavimento do passeio na zona imediatamente adjacente à passagem de peões deve ser rampeado, com uma inclinação não superior a 8% na direcção da passagem de peões e não superior a 10% na",
+"english": "The floor of the footway in the zone immediately next to the pedestrian crossing must be ramped, with a slope of not more than 8% towards the pedestrian crossing and not more than 10% in the",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4634,
+"ref": "REF-01032",
+"subject": "step-free alternative to stairs",
+"definition": "A ramp, lift, platform lift, stairlift or stair-climbing aid provided beside a stair or step.",
+"value": "dispositivos mecânicos de elevação (exemplos: ascensores, plataformas elevatórias)",
+"role": "claim",
+"setting": "bridge or underpass for pedestrians where ramps that meet section 1.5 are not feasible",
+"where": "Anexo, 1.7.2, PDF p. 8",
+"quote": "Caso não seja viável a construção de rampas nas passagens de peões desniveladas que cumpram o disposto na secção 1.5, os desníveis devem ser vencidos por dispositivos mecânicos de elevação (exemplos: ascensores, plataformas elevatórias).",
+"english": "If it is not feasible to build ramps at grade-separated pedestrian crossings that meet section 1.5, the differences in level must be overcome by mechanical lifting devices (examples: lifts, lifting platforms).",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4635,
+"ref": "REF-01032",
+"subject": "contrast of a surface or edge with the floor beside it",
+"definition": "A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "uma faixa de aproximação nos patamares superior e inferior das escadas com um material de revestimento de textura diferente e cor contrastante com o restante piso",
+"role": "claim",
+"setting": "stairs of a bridge or underpass for pedestrians, landings at the top and foot",
+"where": "Anexo, 1.7.3 4), PDF p. 8",
+"quote": "Ter uma faixa de aproximação nos patamares superior e inferior das escadas com um material de revestimento de textura diferente e cor contrastante com o restante piso;",
+"english": "Have an approach strip on the upper and lower landings of the stairs with a surfacing material of different texture and of a colour that contrasts with the rest of the floor;",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4636,
+"ref": "REF-01032",
+"subject": "turning circle",
+"definition": "Space for wheelchair 360° rotation",
+"value": "deve ser possível inscrever uma zona de manobra para rotação de 360°",
+"role": "claim",
+"setting": "inner entrance halls of buildings and establishments; the turning space is defined in 4.4.1",
+"where": "Anexo, 2.2.2, PDF p. 9",
+"quote": "Nos átrios interiores deve ser possível inscrever uma zona de manobra para rotação de 360°.",
+"english": "In the inner entrance halls it must be possible to inscribe a manoeuvring zone for a 360° rotation.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4637,
+"ref": "REF-01032",
+"subject": "stair",
+"definition": "A flight of steps by which a level difference is climbed on foot.",
+"value": "não devem apresentar arestas vivas ou extremidades projectadas perigosas",
+"role": "claim",
+"setting": "stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians",
+"where": "Anexo, 2.4.7, PDF p. 9",
+"quote": "Os elementos que constituem as escadas não devem apresentar arestas vivas ou extremidades projectadas perigosas.",
+"english": "The elements that make up the stairs must not have sharp edges or dangerous projecting ends.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4638,
+"ref": "REF-01032",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"value": "Ser paralelos ao piso da rampa",
+"role": "claim",
+"setting": "handrail of a ramp",
+"where": "Anexo, 2.5.8 3), PDF p. 10",
+"quote": "Ser paralelos ao piso da rampa.",
+"english": "Be parallel to the floor of the ramp.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4639,
+"ref": "REF-01032",
+"subject": "guard along a drop",
+"definition": "A railing beside a ramp, stair or path where the ground falls away.",
+"value": "paredes ou muretes sem interrupções com extensão superior a 0,3 m",
+"role": "claim",
+"setting": "open sides of ramps and rest platforms that stand more than 0.1 m above the floor beside them and climb more than 0.3 m; other ways to protect the edge, five in all with the kerb and the raised barrier",
+"where": "Anexo, 2.5.11, PDF p. 10",
+"quote": "paredes ou muretes sem interrupções com extensão superior a 0,3 m, guardas com um espaçamento entre elementos verticais não superior a 0,3 m, extensão lateral do pavimento da rampa com uma dimensão não inferior a 0,3 m do lado exterior ao plano do corrimão,",
+"english": "walls or low walls with no breaks longer than 0.3 m, guards with a spacing between vertical elements of not more than 0.3 m, a sideways extension of the floor of the ramp of not less than 0.3 m beyond the plane of the handrail,",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4640,
+"ref": "REF-01032",
+"subject": "level floor area in front of a machine or control",
+"definition": "A level floor area in front of a machine or control, on which a person in a wheelchair can stand still and reach it.",
+"value": "desobstruídos de degraus ou outros obstáculos que possam impedir ou dificultar a manobra de uma pessoa em cadeira de rodas",
+"role": "claim",
+"setting": "floor before the doors of a lift",
+"where": "Anexo, 2.6.1 3), PDF p. 10",
+"quote": "Estar desobstruídos de degraus ou outros obstáculos que possam impedir ou dificultar a manobra de uma pessoa em cadeira de rodas.",
+"english": "Be clear of steps or other obstacles that may prevent or hinder the manoeuvring of a person in a wheelchair.",
+"groups": [
+"MOB (named_in_text): pessoa em cadeira de rodas"
+]
+},
+{
+"id": 4641,
+"ref": "REF-01032",
+"subject": "visible signal that a lift call has been taken",
+"definition": "A light or like sign at a lift button that shows that the press has been taken.",
+"value": "sinais visuais para indicam quando o comando foi registado",
+"role": "claim",
+"setting": "buttons of a lift",
+"where": "Anexo, 2.6.5 2), PDF p. 10",
+"quote": "Ter sinais visuais para indicam quando o comando foi registado;",
+"english": "Have visual signals to show when the command has been registered;",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a voice that is to reach them clearly"
+]
+},
+{
+"id": 4642,
+"ref": "REF-01032",
+"subject": "Platform lifts",
+"definition": "Whether a platform lift or stairlift may stand in place of a ramp or passenger lift, and where.",
+"value": "devem ser rebatíveis de modo a permitir o uso de toda a largura da escada",
+"role": "claim",
+"setting": "lifting platform over a stair",
+"where": "Anexo, 2.7.6, PDF p. 10",
+"quote": "Caso as plataformas elevatórias sejam instaladas sobre escadas, devem ser rebatíveis de modo a permitir o uso de toda a largura da escada quando a plataforma não está em uso.",
+"english": "If the lifting platforms are installed over stairs, they must fold away so as to allow the use of the whole width of the stair when the platform is not in use.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4643,
+"ref": "REF-01032",
+"subject": "operable control",
+"definition": "A handle, switch, button, card reader or other part by which a person operates a door, window or device.",
+"value": "visível e poder ser utilizado por um utente sentado na plataforma e sem a assistência de terceiros",
+"role": "claim",
+"setting": "control of a lifting platform",
+"where": "Anexo, 2.7.7, PDF p. 10",
+"quote": "O controlo do movimento da plataforma elevatória deve estar colocado de modo a ser visível e poder ser utilizado por um utente sentado na plataforma e sem a assistência de terceiros.",
+"english": "The control of the movement of the lifting platform must be placed so that it is visible and can be used by a user seated on the platform and without the help of others.",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 4644,
+"ref": "REF-01032",
+"subject": "accessible parking",
+"definition": "Designated parking for disabled drivers/passengers",
+"value": "demarcados por linhas pintadas no piso em cor contrastante com a da restante superfície",
+"role": "claim",
+"setting": "reserved parking place",
+"where": "Anexo, 2.8.2 6), PDF p. 11",
+"quote": "Ter os seus limites demarcados por linhas pintadas no piso em cor contrastante com a da restante superfície;",
+"english": "Have their limits marked by lines painted on the floor in a colour that contrasts with that of the rest of the surface;",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair"
+]
+},
+{
+"id": 4645,
+"ref": "REF-01032",
+"subject": "accessible parking",
+"definition": "Designated parking for disabled drivers/passengers",
+"value": "dispersos e localizados perto dos referidos locais",
+"role": "claim",
+"setting": "reserved parking places of a car park with more than one entrance or exit for people",
+"where": "Anexo, 2.8.2 5), PDF p. 11",
+"quote": "Se existir mais de um local de entrada/saída no espaço de estacionamento, estar dispersos e localizados perto dos referidos locais;",
+"english": "If there is more than one entrance/exit in the car park, be spread out and placed near those places;",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair"
+]
+},
+{
+"id": 4646,
+"ref": "REF-01032",
+"subject": "accessible bathroom",
+"definition": "Bathroom designed for wheelchair users and people with disabilities",
+"value": "pode servir para o sexo masculino e para o sexo feminino e deve estar integrada ou próxima das restantes instalações sanitárias",
+"role": "claim",
+"setting": "separate toilet facility for people with reduced mobility",
+"where": "Anexo, 2.9.2, PDF p. 11",
+"quote": "esta pode servir para o sexo masculino e para o sexo feminino e deve estar integrada ou próxima das restantes instalações sanitárias.",
+"english": "it may serve for the male sex and for the female sex and must be part of, or near, the other toilet facilities.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4647,
+"ref": "REF-01032",
+"subject": "accessible bathroom",
+"definition": "Bathroom designed for wheelchair users and people with disabilities",
+"value": "um lavatório acessível que não interfira com a área de transferência para a sanita",
+"role": "claim",
+"setting": "cubicle with an accessible toilet that people with reduced mobility are expected to use often; in another cubicle with an accessible toilet it is recommended (2.9.5)",
+"where": "Anexo, 2.9.6 2), PDF p. 12",
+"quote": "Deve ser instalado um lavatório acessível que não interfira com a área de transferência para a sanita;",
+"english": "An accessible washbasin must be installed that does not interfere with the transfer area for the toilet;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 4648,
+"ref": "REF-01032",
+"subject": "bath seat to move over to",
+"definition": "A seat at the end or side of a bath, level with its rim, onto which a person moves over from a wheelchair.",
+"value": "em uso deve ser fixado seguramente de modo a não deslizar",
+"role": "claim",
+"setting": "seat inside an accessible bath",
+"where": "Anexo, 2.9.7 4), PDF p. 12",
+"quote": "Se o assento estiver localizado no interior da banheira pode ser móvel, mas em uso deve ser fixado seguramente de modo a não deslizar; 5) O assento deve ter uma superfície impermeável e antiderrapante mas não excessivamente abrasiva;",
+"english": "If the seat is inside the bath it may be movable, but in use it must be fixed securely so as not to slide; 5) The seat must have a waterproof and slip-resistant surface, but not excessively abrasive;",
+"groups": [
+"MOB (context): Concerns people who move over from a wheelchair to a bath, shower or bench"
+]
+},
+{
+"id": 4649,
+"ref": "REF-01032",
+"subject": "length of a grab rail",
+"definition": "Length of a grab rail, or how far it reaches out from the wall it is fixed to.",
+"value": "0.60",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "rails at an accessible bath with the seat inside it; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16); rail on one end wall",
+"where": "Anexo, 2.9.7 6), 1.º quadro, PDF p. 12",
+"quote": "A≥ B≥ C≥ D≤ E≤ ≤F≤ ≤G≤ 0,60 0,60 0,30 0,30 0,60 0,20-0,25 0,85-0,90",
+"english": "A≥ B≥ C≥ D≤ E≤ ≤F≤ ≤G≤ 0.60 0.60 0.30 0.30 0.60 0.20-0.25 0.85-0.90",
+"groups": [
+"MOB (context): Concerns people who move over from a wheelchair to a bath, shower or bench"
+]
+},
+{
+"id": 4650,
+"ref": "REF-01032",
+"subject": "length of a grab rail",
+"definition": "Length of a grab rail, or how far it reaches out from the wall it is fixed to.",
+"value": "0.30",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "rails at an accessible bath with the seat inside it; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16); rail on the other end wall",
+"where": "Anexo, 2.9.7 6), 1.º quadro, PDF p. 12",
+"quote": "A≥ B≥ C≥ D≤ E≤ ≤F≤ ≤G≤ 0,60 0,60 0,30 0,30 0,60 0,20-0,25 0,85-0,90",
+"english": "A≥ B≥ C≥ D≤ E≤ ≤F≤ ≤G≤ 0.60 0.60 0.30 0.30 0.60 0.20-0.25 0.85-0.90",
+"groups": [
+"MOB (context): Concerns people who move over from a wheelchair to a bath, shower or bench"
+]
+},
+{
+"id": 4651,
+"ref": "REF-01032",
+"subject": "length of a grab rail",
+"definition": "Length of a grab rail, or how far it reaches out from the wall it is fixed to.",
+"value": "0.60",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "rails at an accessible bath with the seat on a platform at its end; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16); rail on one end wall",
+"where": "Anexo, 2.9.7 6), 2.º quadro, PDF p. 12",
+"quote": "A≥ B≥ C≥ D≤ E≤ ≤F≤ ≤G≤ 0,60 1,20 0,30 0,30 0,45 0,20-0,25 0,85-0,95",
+"english": "A≥ B≥ C≥ D≤ E≤ ≤F≤ ≤G≤ 0.60 1.20 0.30 0.30 0.45 0.20-0.25 0.85-0.95",
+"groups": [
+"MOB (context): Concerns people who move over from a wheelchair to a bath, shower or bench"
+]
+},
+{
+"id": 4652,
+"ref": "REF-01032",
+"subject": "length of a grab rail",
+"definition": "Length of a grab rail, or how far it reaches out from the wall it is fixed to.",
+"value": "0.30",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "rails at an accessible bath with the seat on a platform at its end; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16); rail on the other end wall",
+"where": "Anexo, 2.9.7 6), 2.º quadro, PDF p. 12",
+"quote": "A≥ B≥ C≥ D≤ E≤ ≤F≤ ≤G≤ 0,60 1,20 0,30 0,30 0,45 0,20-0,25 0,85-0,95",
+"english": "A≥ B≥ C≥ D≤ E≤ ≤F≤ ≤G≤ 0.60 1.20 0.30 0.30 0.45 0.20-0.25 0.85-0.95",
+"groups": [
+"MOB (context): Concerns people who move over from a wheelchair to a bath, shower or bench"
+]
+},
+{
+"id": 4653,
+"ref": "REF-01032",
+"subject": "room to come close in a wheelchair",
+"definition": "That there is floor space before a bath, counter or machine, or inside a room, in which a wheelchair user comes close or turns; no size is given.",
+"value": "uma zona livre, que satisfaça ao especificado no n.o 4.1.1, localizada ao lado da base de duche",
+"role": "claim",
+"setting": "beside a shower entered by moving over to a seat, set back 0.3 m from the seat",
+"where": "Anexo, 2.9.9 1), PDF p. 12",
+"quote": "Deve existir uma zona livre, que satisfaça ao especificado no n.o 4.1.1, localizada ao lado da base de duche e com um recuo de 0,3 m relativamente ao assento, de modo a permitir a transferência de uma pessoa em cadeira de rodas;",
+"english": "There must be a free zone, meeting no. 4.1.1, beside the shower tray and set back 0.3 m from the seat, so as to allow the transfer of a person in a wheelchair;",
+"groups": [
+"MOB (named_in_text): pessoa em cadeira de rodas"
+]
+},
+{
+"id": 4654,
+"ref": "REF-01032",
+"subject": "help call in a toilet room",
+"definition": "A button or cord in a toilet or changing room with which a person who has fallen or cannot get out calls for help.",
+"value": "ligado ao sistema de alerta para o exterior",
+"role": "claim",
+"setting": "alarm of an accessible toilet facility",
+"where": "Anexo, 2.9.15 1), PDF p. 13",
+"quote": "Deve estar ligado ao sistema de alerta para o exterior;",
+"english": "It must be connected to the system that alerts outside;",
+"groups": [
+"MOB (context): Concerns people who cannot leave a lift that has stopped, or get up from the floor, without help"
+]
+},
+{
+"id": 4655,
+"ref": "REF-01032",
+"subject": "Enclosures for bathtubs and showers",
+"definition": "Screens or doors around a bath or shower, and whether they stand in the way of a person who moves over from a wheelchair.",
+"value": "Não devem ter calhas no piso ou nas zonas de transferências das pessoas em cadeira de rodas",
+"role": "claim",
+"setting": "screens of an accessible bath or shower, if there are any",
+"where": "Anexo, 2.9.18 2), PDF p. 14",
+"quote": "Não devem ter calhas no piso ou nas zonas de transferências das pessoas em cadeira de rodas;",
+"english": "They must not have tracks on the floor or in the transfer zones of people in wheelchairs;",
+"groups": [
+"MOB (named_in_text): pessoas em cadeira de rodas"
+]
+},
+{
+"id": 4656,
+"ref": "REF-01032",
+"subject": "turning circle",
+"definition": "Space for wheelchair 360° rotation",
+"value": "uma zona de manobra, não afectada pelo movimento de abertura da porta de acesso, que permita rotação de 360o",
+"role": "claim",
+"setting": "room with accessible sanitary fixtures, after they are in, at least one bathroom of each home included (3.3.4); size as in 4.4.1; toilets, bidets and washbasins with room beneath may stand over the zone a little",
+"where": "Anexo, 2.9.19 1), PDF p. 14",
+"quote": "Deve ser possível inscrever uma zona de manobra, não afectada pelo movimento de abertura da porta de acesso, que permita rotação de 360o;",
+"english": "It must be possible to inscribe a manoeuvring zone, not affected by the movement of the entrance door as it opens, that allows a 360° rotation;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4657,
+"ref": "REF-01032",
+"subject": "room to come close in a wheelchair",
+"definition": "That there is floor space before a bath, counter or machine, or inside a room, in which a wheelchair user comes close or turns; no size is given.",
+"value": "uma zona de manobra para rotação de 180o e que não se sobreponha ao movimento da porta",
+"role": "claim",
+"setting": "changing room or fitting room with a hinged or sliding door, at least one in each set; size as in 4.4.1",
+"where": "Anexo, 2.10.2, PDF p. 14",
+"quote": "o espaço interior deve ter dimensões que permitam inscrever uma zona de manobra para rotação de 180o e que não se sobreponha ao movimento da porta.",
+"english": "the inner space must have dimensions that allow a manoeuvring zone for a 180° rotation that does not overlap the movement of the door.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4658,
+"ref": "REF-01032",
+"subject": "controls that can be felt",
+"definition": "Knobs, keys and switches of an appliance or fitting that are found, told apart and worked by touch, and that answer when they are used.",
+"value": "a tecla do n.o 1 no canto superior esquerdo e a tecla do n.o 5 no meio",
+"role": "claim",
+"setting": "keys of a self-service machine; at least one machine for each kind of service",
+"where": "Anexo, 2.11.1 6), PDF p. 14",
+"quote": "As teclas numéricas devem seguir o mesmo arranjo do teclado, com a tecla do n.o 1 no canto superior esquerdo e a tecla do n.o 5 no meio;",
+"english": "The number keys must follow the same layout as the keypad, with key no. 1 in the upper left corner and key no. 5 in the middle;",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4659,
+"ref": "REF-01032",
+"subject": "controls that can be felt",
+"definition": "Knobs, keys and switches of an appliance or fitting that are found, told apart and worked by touch, and that answer when they are used.",
+"value": "números do teclado com referência táctil",
+"role": "claim",
+"setting": "keypad of a public telephone; at least one telephone",
+"where": "Anexo, 2.13.1 5), PDF p. 15",
+"quote": "Utilizar números do teclado com referência táctil (exemplos: em alto-relevo ou braille).",
+"english": "Use keypad numbers with a tactile reference (examples: in high relief or braille).",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4660,
+"ref": "REF-01032",
+"subject": "accessible lift",
+"definition": "Elevator meeting accessibility standards",
+"value": "todos os pisos dos espaços de estacionamento e das arrecadações devem ser servidos pelo ascensor",
+"role": "claim",
+"setting": "block of homes that has a lift and parking or storage in the basement for its residents",
+"where": "Anexo, 3.2.4, PDF p. 15",
+"quote": "todos os pisos dos espaços de estacionamento e das arrecadações devem ser servidos pelo ascensor.",
+"english": "all the floors of the parking and storage spaces must be served by the lift.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4661,
+"ref": "REF-01032",
+"subject": "accessible individual shower facility",
+"definition": "That a building with showers has one that disabled people can use, in a room of its own.",
+"value": "pelo menos uma das cabinas de duche para cada sexo",
+"role": "claim",
+"setting": "changing facilities of sports buildings and grounds",
+"where": "Anexo, 3.4.1, PDF p. 16",
+"quote": "Nos balneários, pelo menos uma das cabinas de duche para cada sexo deve satisfazer o especificado nos n.os 2.9.7, 2.9.8, 2.9.9, 2.9.10, 2.9.11, 2.9.16 e 2.9.17.",
+"english": "In the changing facilities, at least one of the shower cubicles for each sex must meet nos. 2.9.7, 2.9.8, 2.9.9, 2.9.10, 2.9.11, 2.9.16 and 2.9.17.",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 4662,
+"ref": "REF-01032",
+"subject": "companion seat",
+"definition": "A seat beside a wheelchair space in an audience, for the person who comes along.",
+"value": "de modo que a pessoa em cadeira de rodas e os seus eventuais acompanhantes fiquem lado a lado",
+"role": "claim",
+"setting": "wheelchair place in a hall, one side wholly open to an accessible route",
+"where": "Anexo, 3.6.2 6), PDF p. 16",
+"quote": "Estar recuados 0,3 m em relação ao lugar ao lado, de modo que a pessoa em cadeira de rodas e os seus eventuais acompanhantes fiquem lado a lado; 7) Ter um lado totalmente desobstruído contíguo a um percurso acessível.",
+"english": "Be set back 0.3 m in relation to the seat beside, so that the person in a wheelchair and any companions sit side by side; 7) Have one side wholly unobstructed next to an accessible route.",
+"groups": [
+"MOB (named_in_text): pessoa em cadeira de rodas"
+]
+},
+{
+"id": 4663,
+"ref": "REF-01032",
+"subject": "room to come close in a wheelchair",
+"definition": "That there is floor space before a bath, counter or machine, or inside a room, in which a wheelchair user comes close or turns; no size is given.",
+"value": "um lado totalmente desobstruído contíguo ou sobreposto a um percurso acessível",
+"role": "claim",
+"setting": "free zone for a person in a wheelchair to come close and stay",
+"where": "Anexo, 4.1.2, PDF p. 17",
+"quote": "A zona livre deve ter um lado totalmente desobstruído contíguo ou sobreposto a um percurso acessível.",
+"english": "The free zone must have one side wholly unobstructed, next to or overlapping an accessible route.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4664,
+"ref": "REF-01032",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "0.90",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "person in a wheelchair turning back round the end of a wall, before, past and behind it",
+"where": "Anexo, 4.4.2, PDF p. 18",
+"quote": "Mudança de direcção de 180° A ≥ 0,60 m B ≥ 0,90 m C ≥ 0,90 m D ≥ 2.00 m E ≥ 0,70 m",
+"english": "Change of direction of 180° A ≥ 0.60 m B ≥ 0.90 m C ≥ 0.90 m D ≥ 2.00 m E ≥ 0.70 m",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4665,
+"ref": "REF-01032",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "0.90",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "person in a wheelchair turning back in a T, by rolling into a side way and out again; allowed in place of a full turn in corridors (2.3.3); both ways",
+"where": "Anexo, 4.4.2, PDF p. 18",
+"quote": "Mudança de direcção de 180° em \"T\" A ≥ 0,60 m B ≥ 0,90 m C ≥ 0,90 m D ≥ 0,60 m",
+"english": "Change of direction of 180° in a \"T\" A ≥ 0.60 m B ≥ 0.90 m C ≥ 0.90 m D ≥ 0.60 m",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4666,
+"ref": "REF-01032",
+"subject": "movement space",
+"definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "0.60",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "person in a wheelchair turning back in a T, by rolling into a side way and out again; allowed in place of a full turn in corridors (2.3.3); length of the way on each side of the side way",
+"where": "Anexo, 4.4.2, PDF p. 18",
+"quote": "Mudança de direcção de 180° em \"T\" A ≥ 0,60 m B ≥ 0,90 m C ≥ 0,90 m D ≥ 0,60 m",
+"english": "Change of direction of 180° in a \"T\" A ≥ 0.60 m B ≥ 0.90 m C ≥ 0.90 m D ≥ 0.60 m",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4667,
+"ref": "REF-01032",
+"subject": "floor covering",
+"definition": "The finished surface of a floor, considered for how it is walked on, rolled over, seen and heard.",
+"value": "Estável — não se desloca quando sujeita às acções mecânicas decorrentes do uso normal",
+"role": "claim",
+"setting": "floors of accessible routes",
+"where": "Anexo, 4.7.1, PDF p. 18",
+"quote": "Estável — não se desloca quando sujeita às acções mecânicas decorrentes do uso normal; 2) Durável — não é desgastável pela acção da chuva ou de lavagens frequentes; 3) Firme — não é deformável quando sujeito às acções mecânicas decorrentes do uso normal; 4)",
+"english": "Stable — does not move under the mechanical actions of normal use; 2) Durable — is not worn away by rain or frequent washing; 3) Firm — does not deform under the mechanical actions of normal use; 4)",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4668,
+"ref": "REF-01032",
+"subject": "level floor area in front of a machine or control",
+"definition": "A level floor area in front of a machine or control, on which a person in a wheelchair can stand still and reach it.",
+"value": "zonas de manobra desobstruídas e de nível",
+"role": "claim",
+"setting": "both sides of doors on accessible routes and in homes",
+"where": "Anexo, 4.9.6, PDF p. 19",
+"quote": "As portas devem possuir zonas de manobra desobstruídas e de nível com dimensões que satisfaçam o definido em seguida:",
+"english": "The doors must have unobstructed and level manoeuvring zones with dimensions that meet the following:",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4669,
+"ref": "REF-01032",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"value": "o espaço livre acima do topo superior do corrimão não deve ser inferior a 0,3 m",
+"role": "claim",
+"setting": "handrail or support rail set in a recess of a wall, room above it",
+"where": "Anexo, 4.11.3, PDF p. 20",
+"quote": "o espaço livre acima do topo superior do corrimão não deve ser inferior a 0,3 m.",
+"english": "the free space above the top of the handrail must not be less than 0.3 m.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4670,
+"ref": "REF-01032",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"value": "não devem possuir superfícies abrasivas, extremidades projectadas perigosas ou arestas vivas",
+"role": "claim",
+"setting": "handrails, support rails and the walls beside them",
+"where": "Anexo, 4.11.4, PDF p. 20",
+"quote": "Os corrimãos, as barras de apoio e as paredes adjacentes não devem possuir superfícies abrasivas, extremidades projectadas perigosas ou arestas vivas.",
+"english": "Handrails, support rails and the adjacent walls must not have abrasive surfaces, dangerous projecting ends or sharp edges.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4671,
+"ref": "REF-01032",
+"subject": "operable control",
+"definition": "A handle, switch, button, card reader or other part by which a person operates a door, window or device.",
+"value": "indicados por dispositivo luminoso de presença",
+"role": "claim",
+"setting": "bell buttons, light switches and buttons of lifts and lifting platforms; excepted where the nature of the equipment makes it necessary or where electrical, communication or other systems are not for the users (4.12.4)",
+"where": "Anexo, 4.12.2, PDF p. 20",
+"quote": "Os botões de campainha, os comutadores de luz e os botões do sistema de comando dos ascensores e plataformas elevatórias devem ser indicados por dispositivo luminoso de presença e possuir identificação táctil (exemplos: em alto-relevo ou em braille).",
+"english": "Bell buttons, light switches and the buttons of the control system of lifts and lifting platforms must be shown by a light that marks their presence and have tactile identification (examples: in high relief or in braille).",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a voice that is to reach them clearly"
+]
+},
+{
+"id": 4672,
+"ref": "REF-01032",
+"subject": "footway free of obstacles",
+"definition": "A way for people on foot, beside a street or on a route to or in a building, on which one can move without going round things or crowds.",
+"value": "não devem interferir com os percursos acessíveis",
+"role": "claim",
+"setting": "plants and their guards beside an accessible route",
+"where": "Anexo, 4.13.4, PDF p. 20",
+"quote": "Os elementos da vegetação (exemplos: ramos pendentes de árvores, galhos projectados de arbustos) e suas protecções (exemplos: muretes, orlas, grades) não devem interferir com os percursos acessíveis,",
+"english": "The elements of vegetation (examples: hanging tree branches, projecting shrub branches) and their protections (examples: low walls, borders, railings) must not interfere with the accessible routes,",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4673,
+"ref": "REF-01032",
+"subject": "low-reflection surface",
+"definition": "A floor, wall, furniture or glass surface that does not mirror images or throw back glare.",
+"value": "uma superfície anti-reflexo",
+"role": "claim",
+"setting": "signs",
+"where": "Anexo, 4.14.5 2), PDF p. 20",
+"quote": "2) Ter uma superfície anti-reflexo;",
+"english": "2) Have an anti-glare surface;",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4674,
+"ref": "REF-01203",
+"subject": "contrasting mark on glass",
+"definition": "A mark on a glass door or wall that stands out from what is around and behind it.",
+"value": "be visible from both sides and run across the entire width of the door or object",
+"role": "claim",
+"setting": "glass doors and walls on the ways of a station and in trains; a glass door in a glass wall is marked differently from the wall",
+"where": "Part 1, Transparent objects, PDF p. 11",
+"quote": "be visible from both sides and run across the entire width of the door or object. Where both the wall and the door are made of glass, there should be different markings to indicate where the entrance is located.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4675,
+"ref": "REF-01203",
+"subject": "Platform lifts",
+"definition": "Whether a platform lift or stairlift may stand in place of a ramp or passenger lift, and where.",
+"value": "able to lift heavy electric wheelchairs (up to 350 kg with occupants included) and include a back-up system in case of failure",
+"role": "claim",
+"setting": "ramps and lifts by which people in wheelchairs board a train; as long as boarding is not level",
+"where": "Part 1, Level access and boarding aids, PDF p. 9",
+"quote": "Such devices should be able to lift heavy electric wheelchairs (up to 350 kg with occupants included) and include a back-up system in case of failure (such as a second boarding aids at another set of doors).",
+"groups": [
+"MOB (named_in_text): wheelchairs"
+]
+},
+{
+"id": 4676,
+"ref": "REF-01203",
+"subject": "tactile sign",
+"definition": "A sign to be read by touch, in raised pictograms, raised letters or braille.",
+"value": "Raised pictograms on signs should only be used in conjunction with tactile text",
+"role": "claim",
+"setting": "signs in stations and trains",
+"where": "Part 1, Tactile information, PDF p. 11",
+"quote": "Raised pictograms on signs should only be used in conjunction with tactile text.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4677,
+"ref": "REF-01203",
+"subject": "step-free alternative to stairs",
+"definition": "A ramp, lift, platform lift, stairlift or stair-climbing aid provided beside a stair or step.",
+"value": "countries choose different heights between them",
+"role": "finding",
+"setting": "platforms of the railway stations of the European Union, 550 mm or 760 mm above the rail by the regulation, others besides",
+"where": "Part 2, Platform heights, PDF p. 13",
+"quote": "countries choose different heights between them (and even within their own country).",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4678,
+"ref": "REF-01203",
+"subject": "step-free alternative to stairs",
+"definition": "A ramp, lift, platform lift, stairlift or stair-climbing aid provided beside a stair or step.",
+"value": "one single nominal value for platform heights",
+"role": "claim",
+"setting": "platforms of the railway stations of the European Union, so that boarding can be level",
+"where": "Part 2, Platform heights, PDF p. 13",
+"quote": "one single nominal value for platform heights (specific numbers can be discussed).",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4679,
+"ref": "REF-01203",
+"subject": "braille on signs and controls",
+"definition": "Braille beside or under the printed characters of a sign or button.",
+"value": "placed on the upper side of the handrail",
+"role": "claim",
+"setting": "information in braille and raised characters on a handrail in a railway station",
+"where": "Part 2, Route identification, PDF p. 16",
+"quote": "placed on the upper side of the handrail and ensure comfortable access by the reading hand.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4680,
+"ref": "REF-01203",
+"subject": "grating opening width",
+"definition": "Clear width of the openings of a floor grating, measured in one direction.",
+"value": "1",
+"unit": "cm",
+"comparator": "<=",
+"role": "claim",
+"setting": "drainage channels in the floor of a railway station; to be studied; recommended, not required",
+"where": "Part 2, Floor surface, PDF p. 16",
+"quote": "For drainage channels, the maximum allowed shall be 1cm in horizontal.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4681,
+"ref": "REF-01203",
+"subject": "guard along a drop",
+"definition": "A railing beside a ramp, stair or path where the ground falls away.",
+"value": "always be a secured by a fixed barrier and a tactile walking surface indicator",
+"role": "claim",
+"setting": "end of a platform of a railway station; both, where the regulation lets one or the other do",
+"where": "Part 2, End of platform, PDF p. 20",
+"quote": "the end of the platform should always be a secured by a fixed barrier and a tactile walking surface indicator indicating attention patter",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4682,
+"ref": "REF-01203",
+"subject": "spoken floor announcement in a lift",
+"definition": "A voice in a lift that says which floor it has reached.",
+"value": "information on the specific track they provide access to",
+"role": "claim",
+"setting": "lifts to the platforms of a railway station",
+"where": "Part 2, Audible information in lifts, PDF p. 23",
+"quote": "lifts providing access to the platform provide information on the specific track they provide access to.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4683,
+"ref": "REF-01203",
+"subject": "horizontal scrolling speed",
+"definition": "How many characters a second pass over a running display.",
+"value": "decreased from the current 6 to 4 characters per second",
+"role": "claim",
+"setting": "running display of a railway station",
+"where": "Part 2, Visual information in infrastructure, PDF p. 18",
+"quote": "the horizontal scrolling speed for the information is decreased from the current 6 to 4 characters per second",
+"groups": [
+"ID (context): Concerns people for whom much, fast or changing information at once is hard to take in",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4684,
+"ref": "REF-01203",
+"subject": "visual character height",
+"definition": "Height of the uppercase letter I of the visual (printed, non-tactile) characters on a sign, measured from the baseline.",
+"value": "reading distance in mm / 50 = character height",
+"role": "claim",
+"setting": "display of a railway station; both in mm",
+"where": "Part 2, Visual information in infrastructure, PDF p. 18",
+"quote": "The new formula should be reading distance in mm / 50 = character height",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4685,
+"ref": "REF-01203",
+"subject": "Signal Level",
+"definition": "Sound level of an alarm, a signal tone or a spoken announcement where people hear it.",
+"value": "allows for quietness when there are no trains or other noise sources around but increases the levels when they are present",
+"role": "claim",
+"setting": "loudspeaker announcements of a railway station, for people overwhelmed by sound and people who hear badly; to be explored; recommended, not required",
+"where": "Part 2, Spoken information, PDF p. 19",
+"quote": "explore the introduction of a PA dynamic level, as it allows for quietness when there are no trains or other noise sources around but increases the levels when they are present",
+"groups": [
+"NDV (context): Concerns people whom noise and crowds in a large station overwhelm",
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a voice that is to reach them clearly"
+]
+},
+{
+"id": 4686,
+"ref": "REF-01203",
+"subject": "vending machines",
+"definition": "Whether a machine that sells goods can be reached, understood and paid at by disabled people.",
+"value": "often inaccessible to persons with disabilities due to their poor design",
+"role": "finding",
+"setting": "vending machines for goods in railway stations and trains",
+"where": "Other considerations, PDF p. 40",
+"quote": "vending machines are widely available in stations and on rolling stock, but are often inaccessible to persons with disabilities due to their poor design. Products may be difficult to reach, tactile and audible information is often lack and payment systems may be inaccessible.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"LMB (context): Concerns people with limited use of their hands, who work a control with little force and no fine grip"
+]
+},
+{
+"id": 4687,
+"ref": "REF-01203",
+"subject": "ticket vending machines",
+"definition": "A ticket machine that people with any disability can use, by touch, by ear and by sight, and not only reach.",
+"value": "accessible to all persons with disabilities, not only wheelchair users or people of small stature",
+"role": "claim",
+"setting": "ticket machines of a railway station",
+"where": "Part 2, Ticketing, PDF p. 17",
+"quote": "ticket vending machines are accessible to all persons with disabilities, not only wheelchair users or people of small stature. Additional features could include use simple use, keyboards with tactile indicator, audio and visual use.",
+"groups": [
+"MOB (named_in_text): wheelchair users",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a voice that is to reach them clearly",
+"LMB (context): Concerns people with limited use of their hands, who work a control with little force and no fine grip",
+"LPA (named_in_text): people of small stature"
+]
+},
+{
+"id": 4688,
+"ref": "REF-01204",
+"subject": "contrasting mark on glass",
+"definition": "A mark on a glass door or wall that stands out from what is around and behind it.",
+"value": "Aucune exigence n’est imposée",
+"role": "claim",
+"setting": "glass walls and balustrades of a railway station lower than 950 mm",
+"where": "2.4.6, PDF p. 15",
+"quote": "Aucune exigence n’est imposée aux obstacles transparents inférieurs à 950 mm.",
+"english": "No requirement is imposed on transparent obstacles lower than 950 mm.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4689,
+"ref": "REF-01204",
+"subject": "marked waiting and boarding place for wheelchair users on a platform",
+"definition": "A place on a railway platform, marked on the ground and by a sign, where a wheelchair user waits for staff or for the door they are to board by.",
+"value": "pas nécessaire de marquer la surface du quai",
+"role": "claim",
+"setting": "platform of a railway station; the boarding place for people in wheelchairs is shown only where the make-up of trains is shown",
+"where": "2.4.11, PDF p. 20",
+"quote": "Il n’est pas nécessaire de marquer la surface du quai.",
+"english": "It is not necessary to mark the surface of the platform.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4690,
+"ref": "REF-01204",
+"subject": "trial by a representative group of users",
+"definition": "A solution or rule is tried or approved by a group of disabled people with different disabilities before it is used.",
+"value": "validées par un groupe représentatif d’utilisateurs",
+"role": "claim",
+"setting": "a company's own rules for railway stations, where the regulation has words only; one of two ways, the other being that the rules are derived from the standards the guide lists or an equivalent one",
+"where": "2.3.1, PDF p. 8",
+"quote": "Les règles d’entreprise peuvent être utilisées quand elles sont dérivées des normes susmentionnées ou quand elles ont été validées par un groupe représentatif d’utilisateurs.",
+"english": "Company rules may be used when they are derived from the standards mentioned above or when they have been validated by a representative group of users.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a voice that is to reach them clearly"
+]
+},
+{
+"id": 4691,
+"ref": "REF-01204",
+"subject": "trial by a representative group of users",
+"definition": "A solution or rule is tried or approved by a group of disabled people with different disabilities before it is used.",
+"value": "doivent impliquer des groupes représentatifs de PMR présentant différents degrés de mobilité réduite",
+"role": "claim",
+"setting": "solution for a railway station that follows no standard and no validated company rule; one of two ways to show that it is equivalent, the other being the procedure for innovative solutions of article 7 of the regulation",
+"where": "3.1, PDF p. 36",
+"quote": "les essais doivent impliquer des groupes représentatifs de PMR présentant différents degrés de mobilité réduite.",
+"english": "the trials must involve representative groups of persons with reduced mobility with different degrees of reduced mobility.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a voice that is to reach them clearly"
+]
+},
+{
+"id": 4692,
+"ref": "REF-01204",
+"subject": "wayfinding",
+"definition": "System enabling navigation through built environment",
+"value": "dirigées vers cet endroit au moyen d’un système de guidage approprié",
+"role": "claim",
+"setting": "place in a railway station where departures can be read from close by; the kind of guidance is not said; recommended, not required",
+"where": "2.4.11, PDF p. 19",
+"quote": "Les personnes malvoyantes devraient être dirigées vers cet endroit au moyen d’un système de guidage approprié.",
+"english": "Visually impaired people should be directed to this place by means of a suitable guidance system.",
+"groups": [
+"BLIND (named_in_text): personnes malvoyantes"
+]
+}
+]

@@ -1,0 +1,1327 @@
+[
+{
+"id": 109,
+"ref": "REF-01032",
+"subject": "ramp gradient",
+"definition": "Slope of an accessible ramp expressed as ratio or percentage",
+"value": "6",
+"unit": "%",
+"comparator": "<=",
+"role": "claim",
+"setting": "ramp between level landings, not longer than 10 m and climbing not more than 0.6 m; values between the two cases of the clause may be interpolated",
+"where": "Anexo, 2.5.1 1)",
+"quote": "1) Ter uma inclinação não superior a 6 %, vencer um desnível não superior a 0,6 m e ter uma projecção horizontal não superior a 10 m;",
+"english": "1) Have a slope not exceeding 6%, overcome a level difference not exceeding 0.6 m and have a horizontal projection not exceeding 10 m;",
+"groups": [
+"MOB (carried): None"
+]
+},
+{
+"id": 110,
+"ref": "REF-01032",
+"subject": "ramp gradient",
+"definition": "Slope of an accessible ramp expressed as ratio or percentage",
+"value": "8",
+"unit": "%",
+"comparator": "<=",
+"role": "claim",
+"setting": "ramp between level landings, not longer than 5 m and climbing not more than 0.4 m; values between the two cases of the clause may be interpolated",
+"where": "Anexo, 2.5.1 2)",
+"quote": "2) Ter uma inclinação não superior a 8 %, vencer um desnível não superior a 0,4 m e ter uma projecção horizontal não superior a 5 m.",
+"english": "2) Have a slope not exceeding 8%, overcome a level difference not exceeding 0.4 m and have a horizontal projection not exceeding 5 m.",
+"groups": [
+"MOB (carried): None"
+]
+},
+{
+"id": 111,
+"ref": "REF-01032",
+"subject": "ramp gradient",
+"definition": "Slope of an accessible ramp expressed as ratio or percentage",
+"value": "12",
+"unit": "%",
+"comparator": "<=",
+"role": "condition",
+"setting": "building that is altered or repaired, where want of room rules out a slope of 8 %; ramp not longer than 0.83 m and climbing not more than 0.1 m",
+"where": "Anexo, 2.5.2",
+"quote": "No caso de edifícios sujeitos a obras de alteração ou conservação, se as limitações de espaço impedirem a utilização de rampas com uma inclinação não superior a 8%, as rampas podem ter inclinações superiores se satisfizerem uma das seguintes situações ou valores interpolados dos indicados: 1) Ter uma inclinação não superior a 10%, vencer um desnível não superior a 0,2 m e ter uma projecção horizontal não superior a 2 m; 2) Ter uma inclinação não superior a 12%, vencer um desnível não superior a 0,1 m e ter uma projecção horizontal não superior a 0,83 m.",
+"english": "In the case of buildings undergoing alteration or conservation works, if space limitations prevent the use of ramps with a slope not exceeding 8%, the ramps may have steeper slopes if they satisfy one of the following situations, or values interpolated from those indicated: 1) Have a slope not exceeding 10%, overcome a level difference not exceeding 0.2 m and have a horizontal projection not exceeding 2 m; 2) Have a slope not exceeding 12%, overcome a level difference not exceeding 0.1 m and have a horizontal projection not exceeding 0.83 m.",
+"groups": [
+"MOB (carried): None"
+],
+"relations": [
+{
+"relation": "condition_on",
+"to_extraction_id": 110
+}
+]
+},
+{
+"id": 143,
+"ref": "REF-01032",
+"subject": "ramp run length",
+"definition": "The horizontal length of a single ramp flight between landings (the UK 'going of a flight').",
+"value": "10",
+"unit": "m",
+"comparator": "<=",
+"role": "claim",
+"setting": "ramp of a slope of not more than 6 % that climbs not more than 0.6 m; values between the two cases of the clause may be interpolated",
+"where": "Decreto-Lei 163/2006, Anexo, secção 2.5, ponto 2.5.1",
+"quote": "Ter uma inclinação não superior a 6 %, vencer um desnível não superior a 0,6 m e ter uma projecção horizontal não superior a 10 m",
+"english": "Have a slope not exceeding 6%, overcome a level difference not exceeding 0.6 m and have a horizontal projection not exceeding 10 m",
+"groups": [
+"MOB (carried): None"
+],
+"relations": [
+{
+"relation": "condition_on",
+"to_extraction_id": 109
+}
+]
+},
+{
+"id": 144,
+"ref": "REF-01032",
+"subject": "ramp run length",
+"definition": "The horizontal length of a single ramp flight between landings (the UK 'going of a flight').",
+"value": "5",
+"unit": "m",
+"comparator": "<=",
+"role": "claim",
+"setting": "ramp of a slope of not more than 8 % that climbs not more than 0.4 m; values between the two cases of the clause may be interpolated",
+"where": "Decreto-Lei 163/2006, Anexo, secção 2.5, ponto 2.5.1",
+"quote": "Ter uma inclinação não superior a 8 %, vencer um desnível não superior a 0,4 m e ter uma projecção horizontal não superior a 5 m",
+"english": "Have a slope not exceeding 8%, overcome a level difference not exceeding 0.4 m and have a horizontal projection not exceeding 5 m",
+"groups": [
+"MOB (carried): None"
+],
+"relations": [
+{
+"relation": "condition_on",
+"to_extraction_id": 110
+}
+]
+},
+{
+"id": 212,
+"ref": "REF-01032",
+"subject": "door width",
+"definition": "Clear opening width of accessible door",
+"value": "0.87",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "entrance and exit doors of buildings and establishments, from the face of the open leaf to the stop opposite, a hinged leaf open at 90°; other doors at least 0.77 m (4.9.1)",
+"where": "Decreto-Lei 163/2006, Annex, item 2.2.3",
+"quote": "As portas de entrada/saída dos edifícios e estabelecimentos devem ter um largura útil não inferior a 0,87 m",
+"english": "The entrance/exit doors of buildings and establishments shall have a clear width of not less than 0.87 m",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the room a wheelchair needs to pass"
+]
+},
+{
+"id": 213,
+"ref": "REF-01032",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "1.2",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "landings, galleries and corridors of buildings and establishments in general; short parts may be narrower (2.3.2), corridors of schools are wider (3.5.2), those inside homes may be narrower (3.3.2)",
+"where": "Decreto-Lei 163/2006, Annex, item 2.3.1",
+"quote": "Os patamares, galerias e corredores devem possuir uma largura não inferior a 1,2 m.",
+"english": "Landings, galleries and corridors shall have a width of not less than 1.2 m.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the room a wheelchair needs to pass"
+]
+},
+{
+"id": 214,
+"ref": "REF-01032",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "0.9",
+"unit": "m",
+"comparator": ">=",
+"role": "condition",
+"setting": "short parts of landings, galleries or corridors of buildings and establishments in general, less than 1.5 m long and giving no access to side doors of accessible spaces",
+"where": "Decreto-Lei 163/2006, Annex, item 2.3.2",
+"quote": "Podem existir troços dos patamares, galerias ou corredores com uma largura não inferior a 0,9 m, se o seu comprimento for inferior a 1,5 m e se não derem acesso a portas laterais de espaços acessíveis.",
+"english": "There may be stretches of landings, galleries or corridors with a width of not less than 0.9 m, if their length is less than 1.5 m and if they do not give access to side doors of accessible spaces.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the room a wheelchair needs to pass"
+],
+"relations": [
+{
+"relation": "condition_on",
+"to_extraction_id": 213
+}
+]
+},
+{
+"id": 226,
+"ref": "REF-01032",
+"subject": "operating force",
+"definition": "Force required to operate hardware",
+"value": "22",
+"unit": "N",
+"comparator": "<=",
+"role": "claim",
+"setting": "buttons, keys and similar controls; those not meant for the users of a building excepted (4.12.4)",
+"where": "Decreto-Lei 163/2006, Annex, item 4.12.1(4)",
+"quote": "Poder ser operados sem ser requerida uma força superior a 22 N;",
+"english": "Be operable without requiring a force greater than 22 N;",
+"groups": [
+"MOB (carried): None",
+"LMB (context): Concerns people with limited use or strength of their hands"
+]
+},
+{
+"id": 227,
+"ref": "REF-01032",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "1.2",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "ramp; 0.9 m is enough if it is not longer than 5 m or if there are two ramps on the same route",
+"where": "Decreto-Lei 163/2006, Annex, item 2.5.4",
+"quote": "As rampas devem possuir uma largura não inferior a 1,2 m, excepto nas seguintes situações:",
+"english": "Ramps shall have a width of not less than 1.2 m, except in the following situations:",
+"groups": [
+"MOB (carried): None"
+]
+},
+{
+"id": 432,
+"ref": "REF-01032",
+"subject": "Character Height",
+"definition": "Height of the uppercase letter I of raised (tactile) characters on a sign, measured from the baseline.",
+"value": "0.06",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "Characters of the floor-number sign in buildings (Arabic numeral); bold; contrasting with their background; decimal comma in the source",
+"where": "Anexo, 4.14.6",
+"quote": "3) Utilizar caracteres com uma altura não inferior a 0,06 m",
+"english": "3) Use characters with a height of not less than 0.06 m",
+"groups": [
+"BLIND (context): Characters that stand out from their support on a floor-number sign typically concern blind people reading by touch"
+]
+},
+{
+"id": 433,
+"ref": "REF-01032",
+"subject": "tactile character relief height",
+"definition": "Height by which raised (tactile) characters and symbols stand above the sign surface behind them.",
+"value": "0.005",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "Floor-number sign characters, projection from the support; lower end of the stated range 0.005 to 0.007 m; decimal comma in the source",
+"where": "Anexo, 4.14.6",
+"quote": "salientes do suporte entre 0,005 m e 0,007 m",
+"english": "projecting from the support by between 0.005 m and 0.007 m",
+"groups": [
+"BLIND (context): Characters that stand out from their support on a floor-number sign typically concern blind people reading by touch"
+]
+},
+{
+"id": 434,
+"ref": "REF-01032",
+"subject": "tactile character relief height",
+"definition": "Height by which raised (tactile) characters and symbols stand above the sign surface behind them.",
+"value": "0.007",
+"unit": "m",
+"comparator": "<=",
+"role": "claim",
+"setting": "Floor-number sign characters, projection from the support; upper end of the stated range 0.005 to 0.007 m; decimal comma in the source",
+"where": "Anexo, 4.14.6",
+"quote": "salientes do suporte entre 0,005 m e 0,007 m",
+"english": "projecting from the support by between 0.005 m and 0.007 m",
+"groups": [
+"BLIND (context): Characters that stand out from their support on a floor-number sign typically concern blind people reading by touch"
+]
+},
+{
+"id": 435,
+"ref": "REF-01032",
+"subject": "Height Above Finish Floor or Ground",
+"definition": "Vertical position above the finish floor or ground of the tactile characters on a sign.",
+"value": "1.5",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "Floor-number sign, centred at this height above the floor, on a wall of the stair landing or beside the door to the stairs on the handle side, at most 0.3 m from the jamb; measured to the centre of the sign; decimal comma in the source",
+"where": "Anexo, 4.14.6",
+"quote": "Estar colocada centrada a uma altura do piso de 1,5 m",
+"english": "Be placed centred at a height from the floor of 1.5 m",
+"groups": [
+"BLIND (context): Characters that stand out from their support on a floor-number sign typically concern blind people reading by touch"
+]
+},
+{
+"id": 4257,
+"ref": "REF-01032",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "1.5",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "footways beside main and distributor roads",
+"where": "Anexo, 1.2.1, PDF p. 7",
+"quote": "Os passeios adjacentes a vias principais e vias distribuidoras devem ter uma largura livre não inferior a 1,5 m.",
+"english": "Footways beside main roads and distributor roads must have a clear width of not less than 1.5 m.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4258,
+"ref": "REF-01032",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "0.9",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "short paths inside planted areas, of a total length of not more than 7 m",
+"where": "Anexo, 1.2.2, PDF p. 7",
+"quote": "Os pequenos acessos pedonais no interior de áreas plantadas, cujo comprimento total não seja superior a 7 m, podem ter uma largura livre não inferior a 0,9 m.",
+"english": "Small pedestrian accesses inside planted areas, whose total length is not more than 7 m, may have a clear width of not less than 0.9 m.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4259,
+"ref": "REF-01032",
+"subject": "circulation route",
+"definition": "Continuous route through a building used for horizontal movement between spaces",
+"value": "rede de percursos pedonais, designados de acessíveis",
+"role": "claim",
+"setting": "built-up areas",
+"where": "Anexo, 1.1.1, PDF p. 7",
+"quote": "As áreas urbanizadas devem ser servidas por uma rede de percursos pedonais, designados de acessíveis, que proporcionem o acesso seguro e confortável das pessoas com mobilidade condicionada a todos os pontos relevantes da sua estrutura activa,",
+"english": "Built-up areas must be served by a network of pedestrian routes, called accessible, that give people with reduced mobility safe and comfortable access to all the relevant points of their active structure,",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4260,
+"ref": "REF-01032",
+"subject": "circulation route",
+"definition": "Continuous route through a building used for horizontal movement between spaces",
+"value": "pelo menos um percurso acessível que o satisfaça",
+"role": "claim",
+"setting": "built-up area where not every pedestrian route can meet the rules",
+"where": "Anexo, 1.1.5, PDF p. 7",
+"quote": "deve existir pelo menos um percurso acessível que o satisfaça, assegurando os critérios definidos no n.o 1.1.1 e distâncias de percurso, medidas segundo o trajecto real no terreno, não superiores ao dobro da distância percorrida pelo trajecto mais directo.",
+"english": "there must be at least one accessible route that meets it, keeping the criteria defined in no. 1.1.1 and with distances, measured along the real way on the ground, of not more than twice the distance by the most direct way.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4261,
+"ref": "REF-01032",
+"subject": "contrast of a surface or edge with the floor beside it",
+"definition": "A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "uma faixa de aproximação constituída por um material de revestimento de textura diferente e cor contrastante com o restante piso",
+"role": "claim",
+"setting": "stairs in the street, landings at the top and foot",
+"where": "Anexo, 1.3.1 1), PDF p. 7",
+"quote": "Devem possuir patamares superior e inferior com uma faixa de aproximação constituída por um material de revestimento de textura diferente e cor contrastante com o restante piso;",
+"english": "They must have upper and lower landings with an approach strip made of a surfacing material of different texture and of a colour that contrasts with the rest of the floor;",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4262,
+"ref": "REF-01032",
+"subject": "stair tread depth",
+"definition": "Depth of a step in the direction of travel, on which the foot is placed.",
+"value": "0.40 to 0.45",
+"unit": "m",
+"comparator": "between",
+"role": "claim",
+"setting": "stairs in the street; one of four pairs of riser and tread; with a riser of 0.10 m",
+"where": "Anexo, 1.3.1 2), PDF p. 7",
+"quote": "(Valores em metros) Altura (espelho) Comprimento (cobertor) 0,10 0,40 a 0,45 0,125 0,35 a 0,40 0,125 a 0,15 0,75 0,15 0,30 a 0,35",
+"english": "(Values in metres) Height (riser) Length (tread) 0.10: 0.40 to 0.45; 0.125: 0.35 to 0.40; 0.125 to 0.15: 0.75; 0.15: 0.30 to 0.35",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4263,
+"ref": "REF-01032",
+"subject": "stair tread depth",
+"definition": "Depth of a step in the direction of travel, on which the foot is placed.",
+"value": "0.35 to 0.40",
+"unit": "m",
+"comparator": "between",
+"role": "claim",
+"setting": "stairs in the street; one of four pairs of riser and tread; with a riser of 0.125 m",
+"where": "Anexo, 1.3.1 2), PDF p. 7",
+"quote": "(Valores em metros) Altura (espelho) Comprimento (cobertor) 0,10 0,40 a 0,45 0,125 0,35 a 0,40 0,125 a 0,15 0,75 0,15 0,30 a 0,35",
+"english": "(Values in metres) Height (riser) Length (tread) 0.10: 0.40 to 0.45; 0.125: 0.35 to 0.40; 0.125 to 0.15: 0.75; 0.15: 0.30 to 0.35",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4264,
+"ref": "REF-01032",
+"subject": "stair tread depth",
+"definition": "Depth of a step in the direction of travel, on which the foot is placed.",
+"value": "0.75",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "stairs in the street; one of four pairs of riser and tread; with a riser of 0.125 to 0.15 m",
+"where": "Anexo, 1.3.1 2), PDF p. 7",
+"quote": "(Valores em metros) Altura (espelho) Comprimento (cobertor) 0,10 0,40 a 0,45 0,125 0,35 a 0,40 0,125 a 0,15 0,75 0,15 0,30 a 0,35",
+"english": "(Values in metres) Height (riser) Length (tread) 0.10: 0.40 to 0.45; 0.125: 0.35 to 0.40; 0.125 to 0.15: 0.75; 0.15: 0.30 to 0.35",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4265,
+"ref": "REF-01032",
+"subject": "stair tread depth",
+"definition": "Depth of a step in the direction of travel, on which the foot is placed.",
+"value": "0.30 to 0.35",
+"unit": "m",
+"comparator": "between",
+"role": "claim",
+"setting": "stairs in the street; one of four pairs of riser and tread; with a riser of 0.15 m",
+"where": "Anexo, 1.3.1 2), PDF p. 7",
+"quote": "(Valores em metros) Altura (espelho) Comprimento (cobertor) 0,10 0,40 a 0,45 0,125 0,35 a 0,40 0,125 a 0,15 0,75 0,15 0,30 a 0,35",
+"english": "(Values in metres) Height (riser) Length (tread) 0.10: 0.40 to 0.45; 0.125: 0.35 to 0.40; 0.125 to 0.15: 0.75; 0.15: 0.30 to 0.35",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4266,
+"ref": "REF-01032",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"value": "devem ter corrimãos de ambos os lados ou um duplo corrimão central, se a largura da escadaria for superior a 3 m, ter corrimãos de ambos os lados e um duplo corrimão central, se a largura da escadaria for superior a 6 m",
+"role": "claim",
+"setting": "stairs in the street that climb more than 0.4 m",
+"where": "Anexo, 1.3.1 3), PDF p. 7",
+"quote": "Se vencerem desníveis superiores a 0,4 m devem ter corrimãos de ambos os lados ou um duplo corrimão central, se a largura da escadaria for superior a 3 m, ter corrimãos de ambos os lados e um duplo corrimão central, se a largura da escadaria for superior a 6 m.",
+"english": "If they climb differences in level of more than 0.4 m they must have handrails on both sides or a double central handrail, if the stairs are wider than 3 m, and handrails on both sides and a double central handrail, if the stairs are wider than 6 m.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4267,
+"ref": "REF-01032",
+"subject": "path slope along its length",
+"definition": "Slope of a path or other walking or wheeling surface in the direction of travel, where the path is not built as a ramp.",
+"value": "6",
+"unit": "%",
+"comparator": "<=",
+"role": "claim",
+"setting": "stepped ramp in the street, sloped parts between the steps",
+"where": "Anexo, 1.4.1 1), PDF p. 7",
+"quote": "Os troços em rampa devem ter uma inclinação nominal não superior a 6% e um desenvolvimento, medido entre o focinho de um degrau e a base do degrau seguinte, não inferior a 0,75 m ou múltiplos inteiros deste valor;",
+"english": "The sloped sections must have a nominal slope of not more than 6% and a length, measured between the nosing of one step and the foot of the next, of not less than 0.75 m or whole multiples of this value;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4268,
+"ref": "REF-01032",
+"subject": "length of a sloped path section between landings",
+"definition": "Length of a sloped section of a path between two level landings, where the path is not built as a ramp.",
+"value": "0.75",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "stepped ramp in the street, sloped parts between the steps; from the edge of one step to the foot of the next, or whole multiples of this",
+"where": "Anexo, 1.4.1 1), PDF p. 7",
+"quote": "Os troços em rampa devem ter uma inclinação nominal não superior a 6% e um desenvolvimento, medido entre o focinho de um degrau e a base do degrau seguinte, não inferior a 0,75 m ou múltiplos inteiros deste valor;",
+"english": "The sloped sections must have a nominal slope of not more than 6% and a length, measured between the nosing of one step and the foot of the next, of not less than 0.75 m or whole multiples of this value;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+],
+"relations": [
+{
+"relation": "condition_on",
+"to_extraction_id": 4267
+}
+]
+},
+{
+"id": 4269,
+"ref": "REF-01032",
+"subject": "length of a sloped path section between landings",
+"definition": "Length of a sloped section of a path between two level landings, where the path is not built as a ramp.",
+"value": "20",
+"unit": "m",
+"comparator": "<=",
+"role": "claim",
+"setting": "stepped ramp in the street, horizontal length between landings or level parts",
+"where": "Anexo, 1.4.1 2), PDF p. 7",
+"quote": "A projecção horizontal dos troços em rampa entre patins ou entre troços de nível não deve ser superior a 20 m.",
+"english": "The horizontal projection of the sloped sections between landings or between level sections must not be more than 20 m.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+],
+"relations": [
+{
+"relation": "condition_on",
+"to_extraction_id": 4267
+}
+]
+},
+{
+"id": 4270,
+"ref": "REF-01032",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"value": "Ter corrimãos de ambos os lados ou um duplo corrimão central, se a largura da rampa for superior a 3 m",
+"role": "claim",
+"setting": "ramp in the street that climbs more than 0.4 m",
+"where": "Anexo, 1.5.1, PDF p. 7",
+"quote": "as que vencerem desníveis superiores a 0,4 m devem ainda: 1) Ter corrimãos de ambos os lados ou um duplo corrimão central, se a largura da rampa for superior a 3 m; 2) Ter corrimãos de ambos os lados e um duplo corrimão central, se a largura da rampa for superior a 6 m.",
+"english": "those that climb differences in level of more than 0.4 m must also: 1) have handrails on both sides or a double central handrail, if the ramp is wider than 3 m; 2) have handrails on both sides and a double central handrail, if the ramp is wider than 6 m.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4271,
+"ref": "REF-01032",
+"subject": "kerb or raised edge height",
+"definition": "Height of a kerb or raised edge on or beside a route, which a wheel or foot must cross or a cane must find.",
+"value": "0.02",
+"unit": "m",
+"comparator": "<=",
+"role": "claim",
+"setting": "street crossing on the level, kerb over the whole width of the crossing",
+"where": "Anexo, 1.6.1, PDF p. 7",
+"quote": "A altura do lancil em toda a largura das passagens de peões não deve ser superior a 0,02 m.",
+"english": "The height of the kerb over the whole width of the pedestrian crossings must not be more than 0.02 m.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4272,
+"ref": "REF-01032",
+"subject": "length of a refuge island",
+"definition": "Length of a refuge island in the direction in which people cross, or of the level part of it.",
+"value": "1.2",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "street crossing, middle island over the whole width of the crossing, in the direction in which people cross",
+"where": "Anexo, 1.6.3, PDF p. 8",
+"quote": "A zona de intercepção das passagens de peões com os separadores centrais das rodovias deve ter, em toda a largura das passagens de peões, uma dimensão não inferior a 1,2 m e uma inclinação do piso e dos seus revestimentos não superior a 2%, medidas na direcção do atravessamento dos peões.",
+"english": "The zone where pedestrian crossings meet the central reservations of roads must have, over the whole width of the crossing, a dimension of not less than 1.2 m and a slope of the floor and its surfacing of not more than 2%, measured in the direction in which pedestrians cross.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4273,
+"ref": "REF-01032",
+"subject": "path slope along its length",
+"definition": "Slope of a path or other walking or wheeling surface in the direction of travel, where the path is not built as a ramp.",
+"value": "2",
+"unit": "%",
+"comparator": "<=",
+"role": "claim",
+"setting": "street crossing, middle island over the whole width of the crossing, in the direction in which people cross",
+"where": "Anexo, 1.6.3, PDF p. 8",
+"quote": "A zona de intercepção das passagens de peões com os separadores centrais das rodovias deve ter, em toda a largura das passagens de peões, uma dimensão não inferior a 1,2 m e uma inclinação do piso e dos seus revestimentos não superior a 2%, medidas na direcção do atravessamento dos peões.",
+"english": "The zone where pedestrian crossings meet the central reservations of roads must have, over the whole width of the crossing, a dimension of not less than 1.2 m and a slope of the floor and its surfacing of not more than 2%, measured in the direction in which pedestrians cross.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4274,
+"ref": "REF-01032",
+"subject": "reach height",
+"definition": "Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "0.8 to 1.2",
+"unit": "m",
+"comparator": "between",
+"role": "claim",
+"setting": "hand-operated push button of a pedestrian signal at a street crossing",
+"where": "Anexo, 1.6.4 1), PDF p. 8",
+"quote": "Nos semáforos que sinalizam a travessia de peões de accionamento manual, o dispositivo de accionamento deve estar localizado a uma altura do piso compreendida entre 0,8 m e 1,2 m;",
+"english": "On signals for pedestrian crossing that are worked by hand, the operating device must be at a height above the floor of between 0.8 m and 1.2 m;",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 4275,
+"ref": "REF-01032",
+"subject": "time given to cross a street",
+"definition": "How long a signal lets people on foot cross a street.",
+"value": "aberto o tempo suficiente para permitir a travessia, a uma velocidade de 0,4 m/s",
+"role": "claim",
+"setting": "street crossing with signals, the whole width of the road or as far as the middle island",
+"where": "Anexo, 1.6.4 2), PDF p. 8",
+"quote": "O sinal verde de travessia de peões deve estar aberto o tempo suficiente para permitir a travessia, a uma velocidade de 0,4 m/s, de toda a largura da via ou até ao separador central, quando ele exista;",
+"english": "The green signal for pedestrians must be on for long enough to allow crossing, at a speed of 0.4 m/s, of the whole width of the road or as far as the central reservation, where there is one;",
+"groups": [
+"MOB (context): Concerns people who move slowly through a door or over a road"
+]
+},
+{
+"id": 4276,
+"ref": "REF-01032",
+"subject": "street crossing with sound and light signals",
+"definition": "A street crossing where a light and a sound tell people on foot when to cross.",
+"value": "mecanismos complementares que emitam um sinal sonoro quando o sinal estiver verde para os peões",
+"role": "claim",
+"setting": "pedestrian signals on roads with much traffic or used by many people with impaired sight",
+"where": "Anexo, 1.6.4 3), PDF p. 8",
+"quote": "Os semáforos que sinalizam a travessia de peões instalados em vias com grande volume de tráfego de veículos ou intensidade de uso por pessoas com deficiência visual devem ser equipados com mecanismos complementares que emitam um sinal sonoro quando o sinal estiver verde para os peões.",
+"english": "The signals for pedestrian crossing installed on roads with a large volume of vehicle traffic or much used by people with impaired sight must be fitted with additional mechanisms that give a sound signal when the signal is green for pedestrians.",
+"groups": [
+"BLIND (named_in_text): pessoas com deficiência visual"
+]
+},
+{
+"id": 4277,
+"ref": "REF-01032",
+"subject": "contrast of a surface or edge with the floor beside it",
+"definition": "A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "por alteração da textura ou pintura com cor contrastante",
+"role": "claim",
+"setting": "street crossing that is built, rebuilt or altered, its edges",
+"where": "Anexo, 1.6.5 1), PDF p. 8",
+"quote": "Ter os limites assinalados no piso por alteração da textura ou pintura com cor contrastante;",
+"english": "Have the limits marked on the floor by a change of texture or by paint in a contrasting colour;",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4278,
+"ref": "REF-01032",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "assinalados no piso dos passeios por sinalização táctil",
+"role": "claim",
+"setting": "street crossing that is built, rebuilt or altered, on the footway at both ends",
+"where": "Anexo, 1.6.5 2), PDF p. 8",
+"quote": "Ter o início e o fim assinalados no piso dos passeios por sinalização táctil;",
+"english": "Have the beginning and the end marked on the floor of the footways by tactile marking;",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4279,
+"ref": "REF-01032",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "1.5",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "ramp of a bridge or underpass for pedestrians",
+"where": "Anexo, 1.7.1 1), PDF p. 8",
+"quote": "1) Ter uma largura não inferior a 1,5 m;",
+"english": "1) Have a width of not less than 1.5 m;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4280,
+"ref": "REF-01032",
+"subject": "handrail height",
+"definition": "Vertical height of the top of a handrail above the stair nosing or walking surface.",
+"value": "0.75",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "ramp of a bridge or underpass for pedestrians, double handrail; lower rail",
+"where": "Anexo, 1.7.1 2), PDF p. 8",
+"quote": "Ter corrimãos duplos situados, respectivamente, a alturas da superfície da rampa de 0,75 m e de 0,9 m.",
+"english": "Have double handrails at heights above the surface of the ramp of 0.75 m and 0.9 m respectively.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"LPA (context): Concerns people of short stature, who reach and see less high"
+]
+},
+{
+"id": 4281,
+"ref": "REF-01032",
+"subject": "handrail height",
+"definition": "Vertical height of the top of a handrail above the stair nosing or walking surface.",
+"value": "0.9",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "ramp of a bridge or underpass for pedestrians, double handrail; upper rail",
+"where": "Anexo, 1.7.1 2), PDF p. 8",
+"quote": "Ter corrimãos duplos situados, respectivamente, a alturas da superfície da rampa de 0,75 m e de 0,9 m.",
+"english": "Have double handrails at heights above the surface of the ramp of 0.75 m and 0.9 m respectively.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"LPA (context): Concerns people of short stature, who reach and see less high"
+]
+},
+{
+"id": 4282,
+"ref": "REF-01032",
+"subject": "stair flight width",
+"definition": "Clear width of a flight of steps, between walls or between handrails.",
+"value": "1.5",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "stairs of a bridge or underpass for pedestrians",
+"where": "Anexo, 1.7.3 1), PDF p. 8",
+"quote": "Ter lanços, patins e patamares com largura não inferior a 1,5 m;",
+"english": "Have flights, intermediate landings and landings with a width of not less than 1.5 m;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4283,
+"ref": "REF-01032",
+"subject": "stair riser height",
+"definition": "Height of one step, from tread to tread.",
+"value": "0.16",
+"unit": "m",
+"comparator": "<=",
+"role": "claim",
+"setting": "stairs of a bridge or underpass for pedestrians",
+"where": "Anexo, 1.7.3 2), PDF p. 8",
+"quote": "Ter degraus com altura (espelho) não superior a 0,16 m;",
+"english": "Have steps with a height (riser) of not more than 0.16 m;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4284,
+"ref": "REF-01032",
+"subject": "height climbed by a stair between landings",
+"definition": "Height that a stair gains between one level landing and the next.",
+"value": "1.5",
+"unit": "m",
+"comparator": "<=",
+"role": "claim",
+"setting": "stairs of a bridge or underpass for pedestrians, a level landing beyond this height",
+"where": "Anexo, 1.7.3 3), PDF p. 8",
+"quote": "Ter patins intermédios sempre que o desnível a vencer for superior a 1,5 m;",
+"english": "Have intermediate landings whenever the difference in level to be climbed is more than 1.5 m;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4285,
+"ref": "REF-01032",
+"subject": "step-free alternative to stairs",
+"definition": "A ramp, lift, platform lift, stairlift or stair-climbing aid provided beside a stair or step.",
+"value": "Ter rampas alternativas",
+"role": "claim",
+"setting": "stairs of a bridge or underpass for pedestrians",
+"where": "Anexo, 1.7.3 5), PDF p. 8",
+"quote": "5) Ter rampas alternativas.",
+"english": "5) Have alternative ramps.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4286,
+"ref": "REF-01032",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "elementos e texturas de pavimento que forneçam, nomeadamente às pessoas com deficiência da visão, a indicação dos principais percursos de atravessamento",
+"role": "claim",
+"setting": "places for walking and staying in the street of 100 square metres or more",
+"where": "Anexo, 1.8.2 2), PDF p. 8",
+"quote": "Deve proporcionar-se a legibilidade do espaço, através da adopção de elementos e texturas de pavimento que forneçam, nomeadamente às pessoas com deficiência da visão, a indicação dos principais percursos de atravessamento.",
+"english": "The space must be made legible, by using elements and textures of paving that show, to people with impaired sight in particular, the main routes across it.",
+"groups": [
+"BLIND (named_in_text): pessoas com deficiência da visão"
+]
+},
+{
+"id": 4287,
+"ref": "REF-01032",
+"subject": "circulation route",
+"definition": "Continuous route through a building used for horizontal movement between spaces",
+"value": "pelo menos um percurso, designado de acessível",
+"role": "claim",
+"setting": "buildings and establishments in general, homes and spaces listed in 2.1.2 (service rooms, spaces with an equal accessible alternative and others) excepted",
+"where": "Anexo, 2.1.1, PDF p. 8",
+"quote": "Os edifícios e estabelecimentos devem ser dotados de pelo menos um percurso, designado de acessível, que proporcione o acesso seguro e confortável das pessoas com mobilidade condicionada entre a via pública, o local de entrada/saída principal e todos os espaços interiores e exteriores que os constituem.",
+"english": "Buildings and establishments must have at least one route, called accessible, that gives people with reduced mobility safe and comfortable access between the street, the main entrance/exit and all the indoor and outdoor spaces that make them up.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4288,
+"ref": "REF-01032",
+"subject": "main entrance",
+"definition": "That the entrance most people use is the one a disabled person can use.",
+"value": "o percurso acessível deve coincidir com o percurso dos restantes utilizadores",
+"role": "claim",
+"setting": "building that is built or rebuilt; in an extension or alteration the accessible route may differ, for instance by another entrance (2.1.4)",
+"where": "Anexo, 2.1.3, PDF p. 8",
+"quote": "No caso de edifícios sujeitos a obras de construção ou reconstrução, o percurso acessível deve coincidir com o percurso dos restantes utilizadores.",
+"english": "In buildings that are being built or rebuilt, the accessible route must be the same as the route of the other users.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4289,
+"ref": "REF-01032",
+"subject": "turning circle",
+"definition": "Space for wheelchair 360° rotation",
+"value": "deve ser possível inscrever uma zona de manobra para rotação de 360°",
+"role": "claim",
+"setting": "outside the entrance doors of buildings and establishments; the turning space is defined in 4.4.1",
+"where": "Anexo, 2.2.1, PDF p. 9",
+"quote": "Do lado exterior das portas de acesso aos edifícios e estabelecimentos deve ser possível inscrever uma zona de manobra para rotação de 360°.",
+"english": "On the outer side of the entrance doors of buildings and establishments it must be possible to inscribe a manoeuvring zone for a 360° rotation.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4290,
+"ref": "REF-01032",
+"subject": "turning circle",
+"definition": "Space for wheelchair 360° rotation",
+"value": "de modo a não existirem troços do percurso com uma extensão superior a 10 m",
+"role": "claim",
+"setting": "landing, gallery or corridor of a building narrower than 1.5 m, distance between places to turn right round (circle or T)",
+"where": "Anexo, 2.3.3, PDF p. 9",
+"quote": "Se a largura dos patamares, galerias ou corredores for inferior a 1,5 m, devem ser localizadas zonas de manobra que permitam a rotação de 360° ou a mudança de direcção de 180° em T, conforme especificado nos n.os 4.4.1 e 4.4.2, de modo a não existirem troços do percurso com uma extensão superior a 10 m.",
+"english": "If the width of the landings, galleries or corridors is less than 1.5 m, manoeuvring zones must be placed that allow a 360° rotation or a 180° change of direction in a T, as specified in nos. 4.4.1 and 4.4.2, so that there are no sections of the route longer than 10 m.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4291,
+"ref": "REF-01032",
+"subject": "handrail height",
+"definition": "Vertical height of the top of a handrail above the stair nosing or walking surface.",
+"value": "0.9",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "handrail in a landing, gallery or corridor of a building, if there is one",
+"where": "Anexo, 2.3.4, PDF p. 9",
+"quote": "Se existirem corrimãos nos patamares, galerias ou corredores, para além de satisfazerem o especificado na secção 4.11, devem ser instalados a uma altura do piso de 0,9 m e quando interrompidos ser curvados na direcção do plano do suporte.",
+"english": "If there are handrails in the landings, galleries or corridors, besides meeting section 4.11, they must be installed at a height above the floor of 0.9 m and, where interrupted, be curved towards the plane of the support.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4292,
+"ref": "REF-01032",
+"subject": "stair flight width",
+"definition": "Clear width of a flight of steps, between walls or between handrails.",
+"value": "1.2",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "stairs of buildings and establishments in general",
+"where": "Anexo, 2.4.1, PDF p. 9",
+"quote": "A largura dos lanços, patins e patamares das escadas não deve ser inferior a 1,2 m.",
+"english": "The width of the flights, intermediate landings and landings of stairs must not be less than 1.2 m.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4293,
+"ref": "REF-01032",
+"subject": "landing length",
+"definition": "Usable length of a level landing, measured in the direction of travel.",
+"value": "1.2",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "stairs of buildings, landing at the top and foot, in the direction of movement",
+"where": "Anexo, 2.4.2 1), PDF p. 9",
+"quote": "Patamares superiores e inferiores com uma profundidade, medida no sentido do movimento, não inferior a 1,2 m;",
+"english": "Upper and lower landings with a depth, measured in the direction of movement, of not less than 1.2 m;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4294,
+"ref": "REF-01032",
+"subject": "landing length",
+"definition": "Usable length of a level landing, measured in the direction of travel.",
+"value": "0.7",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "stairs of buildings, landing between flights; in the direction of movement",
+"where": "Anexo, 2.4.2 2), PDF p. 9",
+"quote": "Patins intermédios com uma profundidade, medida no sentido do movimento, não inferior a 0,7 m, se os desníveis a vencer, medidos na vertical entre o pavimento imediatamente anterior ao primeiro degrau e o cobertor do degrau superior, forem superiores a 2,4 m.",
+"english": "Intermediate landings with a depth, measured in the direction of movement, of not less than 0.7 m, if the differences in level to be climbed, measured vertically between the floor just before the first step and the tread of the top step, are more than 2.4 m.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4295,
+"ref": "REF-01032",
+"subject": "height climbed by a stair between landings",
+"definition": "Height that a stair gains between one level landing and the next.",
+"value": "2.4",
+"unit": "m",
+"comparator": "<=",
+"role": "claim",
+"setting": "stairs of buildings, landing between flights; a landing is asked for beyond this height",
+"where": "Anexo, 2.4.2 2), PDF p. 9",
+"quote": "Patins intermédios com uma profundidade, medida no sentido do movimento, não inferior a 0,7 m, se os desníveis a vencer, medidos na vertical entre o pavimento imediatamente anterior ao primeiro degrau e o cobertor do degrau superior, forem superiores a 2,4 m.",
+"english": "Intermediate landings with a depth, measured in the direction of movement, of not less than 0.7 m, if the differences in level to be climbed, measured vertically between the floor just before the first step and the tread of the top step, are more than 2.4 m.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4296,
+"ref": "REF-01032",
+"subject": "stair tread depth",
+"definition": "Depth of a step in the direction of travel, on which the foot is placed.",
+"value": "0.28",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "stairs of buildings and establishments in general; the first step may differ if twice the riser plus the tread stays the same",
+"where": "Anexo, 2.4.3 1), PDF p. 9",
+"quote": "Uma profundidade (cobertor) não inferior a 0,28 m;",
+"english": "A depth (tread) of not less than 0.28 m;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4297,
+"ref": "REF-01032",
+"subject": "stair riser height",
+"definition": "Height of one step, from tread to tread.",
+"value": "0.18",
+"unit": "m",
+"comparator": "<=",
+"role": "claim",
+"setting": "stairs of buildings and establishments in general; the first step may differ if twice the riser plus the tread stays the same",
+"where": "Anexo, 2.4.3 2), PDF p. 9",
+"quote": "Uma altura (espelho) não superior a 0,18 m;",
+"english": "A height (riser) of not more than 0.18 m;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4298,
+"ref": "REF-01032",
+"subject": "stair",
+"definition": "A flight of steps by which a level difference is climbed on foot.",
+"value": "constantes ao longo de cada lanço",
+"role": "claim",
+"setting": "stairs of buildings, the first step excepted on a condition",
+"where": "Anexo, 2.4.3 3), PDF p. 9",
+"quote": "As dimensões do cobertor e do espelho constantes ao longo de cada lanço;",
+"english": "The dimensions of the tread and riser constant along each flight;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4299,
+"ref": "REF-01032",
+"subject": "step marking width",
+"definition": "Width of the contrasting strip that marks the edge of a step, on the tread or on the riser.",
+"value": "0.04",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "stairs of buildings, strip against slipping let into each step at the nosing",
+"where": "Anexo, 2.4.3 5), PDF p. 9",
+"quote": "Faixas antiderrapantes e de sinalização visual com uma largura não inferior a 0,04 m e encastradas junto ao focinho dos degraus.",
+"english": "Anti-slip and visual marking strips with a width of not less than 0.04 m, set in beside the nosing of the steps.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4300,
+"ref": "REF-01032",
+"subject": "stair",
+"definition": "A flight of steps by which a level difference is climbed on foot.",
+"value": "uma profundidade do degrau não inferior ao especificado no n.o 2.4.3 em pelo menos dois terços da largura da escada",
+"role": "claim",
+"setting": "curved part of the stairs of a building, over at least two thirds of the width of the stairs",
+"where": "Anexo, 2.4.5, PDF p. 9",
+"quote": "se as escadas tiverem troços curvos, deve garantir-se uma profundidade do degrau não inferior ao especificado no n.o 2.4.3 em pelo menos dois terços da largura da escada.",
+"english": "if the stairs have curved parts, a step depth of not less than that specified in no. 2.4.3 must be ensured over at least two thirds of the width of the stairs.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4301,
+"ref": "REF-01032",
+"subject": "stair",
+"definition": "A flight of steps by which a level difference is climbed on foot.",
+"value": "não devem possuir elementos salientes nos planos de concordância entre o espelho e o cobertor",
+"role": "claim",
+"setting": "steps of the stairs of buildings",
+"where": "Anexo, 2.4.6, PDF p. 9",
+"quote": "Os degraus das escadas não devem possuir elementos salientes nos planos de concordância entre o espelho e o cobertor.",
+"english": "The steps of stairs must not have elements that stand out where the riser meets the tread.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4302,
+"ref": "REF-01032",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"value": "devem possuir corrimãos de ambos os lados",
+"role": "claim",
+"setting": "stairs of buildings that climb more than 0.4 m",
+"where": "Anexo, 2.4.8, PDF p. 9",
+"quote": "As escadas que vencerem desníveis superiores a 0,4 m devem possuir corrimãos de ambos os lados.",
+"english": "Stairs that climb differences in level of more than 0.4 m must have handrails on both sides.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4303,
+"ref": "REF-01032",
+"subject": "handrail height",
+"definition": "Vertical height of the top of a handrail above the stair nosing or walking surface.",
+"value": "0.85 to 0.9",
+"unit": "m",
+"comparator": "between",
+"role": "claim",
+"setting": "handrail of the stairs of buildings, from the nosing to the top of the rail",
+"where": "Anexo, 2.4.9 1), PDF p. 9",
+"quote": "A altura dos corrimãos, medida verticalmente entre o focinho dos degraus e o bordo superior do elemento preensível, deve estar compreendida entre 0,85 m e 0,9 m;",
+"english": "The height of the handrails, measured vertically between the nosing of the steps and the upper edge of the graspable element, must be between 0.85 m and 0.9 m;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4304,
+"ref": "REF-01032",
+"subject": "handrail extension",
+"definition": "Horizontal length by which a handrail runs on beyond the first and last step or the ends of a ramp.",
+"value": "0.3",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "handrail of the stairs of buildings, level, beyond the last step at the top",
+"where": "Anexo, 2.4.9 2), PDF p. 9",
+"quote": "No topo da escada os corrimãos devem prolongar-se pelo menos 0,3 m para além do último degrau do lanço, sendo esta extensão paralela ao piso;",
+"english": "At the top of the stairs the handrails must run on at least 0.3 m beyond the last step of the flight, this extension being parallel to the floor;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4305,
+"ref": "REF-01032",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"value": "prolongar-se para além do primeiro degrau do lanço numa extensão igual à dimensão do cobertor",
+"role": "claim",
+"setting": "handrail of the stairs of buildings, beyond the first step at the foot, sloping on",
+"where": "Anexo, 2.4.9 3), PDF p. 9",
+"quote": "Na base da escada os corrimãos devem prolongar-se para além do primeiro degrau do lanço numa extensão igual à dimensão do cobertor mantendo a inclinação da escada;",
+"english": "At the foot of the stairs the handrails must run on beyond the first step of the flight by a length equal to the tread, keeping the slope of the stairs;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4306,
+"ref": "REF-01032",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"value": "contínuos ao longo dos vários lanços da escada",
+"role": "claim",
+"setting": "handrail of the stairs of buildings",
+"where": "Anexo, 2.4.9 4), PDF p. 9",
+"quote": "Os corrimãos devem ser contínuos ao longo dos vários lanços da escada.",
+"english": "The handrails must be continuous along the several flights of the stairs.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4307,
+"ref": "REF-01032",
+"subject": "contrast of a surface or edge with the floor beside it",
+"definition": "A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "claramente assinalados com um material de revestimento de textura diferente e cor contrastante com o restante piso",
+"role": "claim",
+"setting": "buildings; single steps and stairs of fewer than three steps, where they cannot be avoided",
+"where": "Anexo, 2.4.10, PDF p. 9",
+"quote": "É recomendável que não existam degraus isolados nem escadas constituídas por menos de três degraus, contados pelo número de espelhos; quando isto não for possível, os degraus devem estar claramente assinalados com um material de revestimento de textura diferente e cor contrastante com o restante piso.",
+"english": "It is recommended that there be no single steps or stairs of fewer than three steps, counted by the number of risers; when this is not possible, the steps must be clearly marked with a surfacing material of different texture and of a colour that contrasts with the rest of the floor.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4308,
+"ref": "REF-01032",
+"subject": "step-free alternative to stairs",
+"definition": "A ramp, lift, platform lift, stairlift or stair-climbing aid provided beside a stair or step.",
+"value": "complementadas por rampas, ascensores ou plataformas elevatórias",
+"role": "claim",
+"setting": "buildings where a change of level cannot be avoided",
+"where": "Anexo, 2.4.11, PDF p. 9",
+"quote": "É recomendável que não existam escadas, mas quando uma mudança de nível for inevitável, podem existir escadas se forem complementadas por rampas, ascensores ou plataformas elevatórias.",
+"english": "It is recommended that there be no stairs, but when a change of level is unavoidable, there may be stairs if they are complemented by ramps, lifts or lifting platforms.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4309,
+"ref": "REF-01032",
+"subject": "ramp",
+"definition": "An inclined walking or wheeling surface, built as a discrete element, that bridges a level difference on a route. Excludes the running slope of paths, walkways and trails.",
+"value": "a menor inclinação possível",
+"role": "claim",
+"setting": "ramps of buildings and, by reference, of streets",
+"where": "Anexo, 2.5.1, PDF p. 9",
+"quote": "As rampas devem ter a menor inclinação possível",
+"english": "Ramps must have the least slope possible",
+"groups": [
+"MOB (context): Concerns the effort of moving a wheelchair or of walking with difficulty over a slope"
+]
+},
+{
+"id": 4310,
+"ref": "REF-01032",
+"subject": "rise",
+"definition": "The vertical height a single ramp flight gains between successive landings, as a code's table or clause limits it.",
+"value": "0.6",
+"unit": "m",
+"comparator": "<=",
+"role": "claim",
+"setting": "ramp of a slope of not more than 6 %, between level landings; values between the two cases of 2.5.1 may be interpolated",
+"where": "Anexo, 2.5.1 1), PDF p. 9",
+"quote": "Ter uma inclinação não superior a 6 %, vencer um desnível não superior a 0,6 m e ter uma projecção horizontal não superior a 10 m;",
+"english": "Have a slope of not more than 6%, climb a difference in level of not more than 0.6 m and have a horizontal projection of not more than 10 m;",
+"groups": [
+"MOB (context): Concerns the effort of moving a wheelchair or of walking with difficulty over a slope"
+],
+"relations": [
+{
+"relation": "condition_on",
+"to_extraction_id": 109
+}
+]
+},
+{
+"id": 4311,
+"ref": "REF-01032",
+"subject": "rise",
+"definition": "The vertical height a single ramp flight gains between successive landings, as a code's table or clause limits it.",
+"value": "0.4",
+"unit": "m",
+"comparator": "<=",
+"role": "claim",
+"setting": "ramp of a slope of not more than 8 %, between level landings; values between the two cases of 2.5.1 may be interpolated",
+"where": "Anexo, 2.5.1 2), PDF p. 9",
+"quote": "Ter uma inclinação não superior a 8 %, vencer um desnível não superior a 0,4 m e ter uma projecção horizontal não superior a 5 m.",
+"english": "Have a slope of not more than 8%, climb a difference in level of not more than 0.4 m and have a horizontal projection of not more than 5 m.",
+"groups": [
+"MOB (context): Concerns the effort of moving a wheelchair or of walking with difficulty over a slope"
+],
+"relations": [
+{
+"relation": "condition_on",
+"to_extraction_id": 110
+}
+]
+},
+{
+"id": 4312,
+"ref": "REF-01032",
+"subject": "ramp gradient",
+"definition": "Slope of an accessible ramp expressed as ratio or percentage",
+"value": "10",
+"unit": "%",
+"comparator": "<=",
+"role": "claim",
+"setting": "building that is altered or repaired, where want of room rules out a slope of 8 %; interpolation between the cases of 2.5.2 allowed",
+"where": "Anexo, 2.5.2 1), PDF p. 9",
+"quote": "Ter uma inclinação não superior a 10%, vencer um desnível não superior a 0,2 m e ter uma projecção horizontal não superior a 2 m;",
+"english": "Have a slope of not more than 10%, climb a difference in level of not more than 0.2 m and have a horizontal projection of not more than 2 m;",
+"groups": [
+"MOB (context): Concerns the effort of moving a wheelchair or of walking with difficulty over a slope"
+]
+},
+{
+"id": 4313,
+"ref": "REF-01032",
+"subject": "rise",
+"definition": "The vertical height a single ramp flight gains between successive landings, as a code's table or clause limits it.",
+"value": "0.2",
+"unit": "m",
+"comparator": "<=",
+"role": "claim",
+"setting": "building that is altered or repaired, where want of room rules out a slope of 8 %; interpolation between the cases of 2.5.2 allowed; at a slope of 10 %",
+"where": "Anexo, 2.5.2 1), PDF p. 9",
+"quote": "Ter uma inclinação não superior a 10%, vencer um desnível não superior a 0,2 m e ter uma projecção horizontal não superior a 2 m;",
+"english": "Have a slope of not more than 10%, climb a difference in level of not more than 0.2 m and have a horizontal projection of not more than 2 m;",
+"groups": [
+"MOB (context): Concerns the effort of moving a wheelchair or of walking with difficulty over a slope"
+],
+"relations": [
+{
+"relation": "condition_on",
+"to_extraction_id": 4312
+}
+]
+},
+{
+"id": 4314,
+"ref": "REF-01032",
+"subject": "ramp run length",
+"definition": "The horizontal length of a single ramp flight between landings (the UK 'going of a flight').",
+"value": "2",
+"unit": "m",
+"comparator": "<=",
+"role": "claim",
+"setting": "building that is altered or repaired, where want of room rules out a slope of 8 %; interpolation between the cases of 2.5.2 allowed; at a slope of 10 %",
+"where": "Anexo, 2.5.2 1), PDF p. 9",
+"quote": "Ter uma inclinação não superior a 10%, vencer um desnível não superior a 0,2 m e ter uma projecção horizontal não superior a 2 m;",
+"english": "Have a slope of not more than 10%, climb a difference in level of not more than 0.2 m and have a horizontal projection of not more than 2 m;",
+"groups": [
+"MOB (context): Concerns the effort of moving a wheelchair or of walking with difficulty over a slope"
+],
+"relations": [
+{
+"relation": "condition_on",
+"to_extraction_id": 4312
+}
+]
+},
+{
+"id": 4315,
+"ref": "REF-01032",
+"subject": "rise",
+"definition": "The vertical height a single ramp flight gains between successive landings, as a code's table or clause limits it.",
+"value": "0.1",
+"unit": "m",
+"comparator": "<=",
+"role": "claim",
+"setting": "ramp of a slope of 12 % in a building that is altered or repaired, where want of room rules out a slope of 8 %",
+"where": "Anexo, 2.5.2 2), PDF p. 9",
+"quote": "Ter uma inclinação não superior a 12%, vencer um desnível não superior a 0,1 m e ter uma projecção horizontal não superior a 0,83 m.",
+"english": "Have a slope of not more than 12%, climb a difference in level of not more than 0.1 m and have a horizontal projection of not more than 0.83 m.",
+"groups": [
+"MOB (context): Concerns the effort of moving a wheelchair or of walking with difficulty over a slope"
+],
+"relations": [
+{
+"relation": "condition_on",
+"to_extraction_id": 111
+}
+]
+},
+{
+"id": 4316,
+"ref": "REF-01032",
+"subject": "ramp run length",
+"definition": "The horizontal length of a single ramp flight between landings (the UK 'going of a flight').",
+"value": "0.83",
+"unit": "m",
+"comparator": "<=",
+"role": "claim",
+"setting": "ramp of a slope of 12 % in a building that is altered or repaired, where want of room rules out a slope of 8 %",
+"where": "Anexo, 2.5.2 2), PDF p. 9",
+"quote": "Ter uma inclinação não superior a 12%, vencer um desnível não superior a 0,1 m e ter uma projecção horizontal não superior a 0,83 m.",
+"english": "Have a slope of not more than 12%, climb a difference in level of not more than 0.1 m and have a horizontal projection of not more than 0.83 m.",
+"groups": [
+"MOB (context): Concerns the effort of moving a wheelchair or of walking with difficulty over a slope"
+],
+"relations": [
+{
+"relation": "condition_on",
+"to_extraction_id": 111
+}
+]
+},
+{
+"id": 4317,
+"ref": "REF-01032",
+"subject": "ramp gradient",
+"definition": "Slope of an accessible ramp expressed as ratio or percentage",
+"value": "8",
+"unit": "%",
+"comparator": "<=",
+"role": "claim",
+"setting": "curved ramp; the radius of its inner edge must be at least 3 m",
+"where": "Anexo, 2.5.3, PDF p. 9",
+"quote": "Se existirem rampas em curva, o raio de curvatura não deve ser inferior a 3 m, medido no perímetro interno da rampa, e a inclinação não deve ser superior a 8%.",
+"english": "If there are curved ramps, the radius of curvature must not be less than 3 m, measured on the inner edge of the ramp, and the slope must not be more than 8%.",
+"groups": [
+"MOB (context): Concerns the effort of moving a wheelchair or of walking with difficulty over a slope"
+]
+},
+{
+"id": 4318,
+"ref": "REF-01032",
+"subject": "ramp",
+"definition": "An inclined walking or wheeling surface, built as a discrete element, that bridges a level difference on a route. Excludes the running slope of paths, walkways and trails.",
+"value": "o raio de curvatura não deve ser inferior a 3 m, medido no perímetro interno da rampa",
+"role": "claim",
+"setting": "curved ramp; the radius of its inner edge must be at least 3 m",
+"where": "Anexo, 2.5.3, PDF p. 9",
+"quote": "Se existirem rampas em curva, o raio de curvatura não deve ser inferior a 3 m, medido no perímetro interno da rampa, e a inclinação não deve ser superior a 8%.",
+"english": "If there are curved ramps, the radius of curvature must not be less than 3 m, measured on the inner edge of the ramp, and the slope must not be more than 8%.",
+"groups": [
+"MOB (context): Concerns the effort of moving a wheelchair or of walking with difficulty over a slope"
+]
+}
+]

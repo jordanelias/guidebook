@@ -1,0 +1,1174 @@
+{
+"out p.orh": {
+"extraction_id": 4270,
+"retired": true,
+"retired_at": "2026-12-25 02:02",
+"dry_run": false
+},
+"out p.lbl": {
+"extraction_id": 4345,
+"retired": true,
+"retired_at": "2026-12-25 02:02",
+"dry_run": false
+},
+"out p.plct": {
+"extraction_id": 4353,
+"retired": true,
+"retired_at": "2026-12-25 02:02",
+"dry_run": false
+},
+"out d.tkm": {
+"extraction_id": 4588,
+"retired": true,
+"retired_at": "2026-12-25 02:02",
+"dry_run": false
+},
+"out d.scr": {
+"extraction_id": 4590,
+"retired": true,
+"retired_at": "2026-12-25 02:02",
+"dry_run": false
+},
+"out d.chr": {
+"extraction_id": 4591,
+"retired": true,
+"retired_at": "2026-12-25 02:02",
+"dry_run": false
+},
+"out d.pal": {
+"extraction_id": 4593,
+"retired": true,
+"retired_at": "2026-12-25 02:02",
+"dry_run": false
+},
+"out d.ven": {
+"extraction_id": 4609,
+"retired": true,
+"retired_at": "2026-12-25 02:02",
+"dry_run": false
+},
+"out g.test": {
+"extraction_id": 4612,
+"retired": true,
+"retired_at": "2026-12-25 02:02",
+"dry_run": false
+},
+"out g.prt": {
+"extraction_id": 4628,
+"retired": true,
+"retired_at": "2026-12-25 02:02",
+"dry_run": false
+},
+"out g.dpg": {
+"extraction_id": 4624,
+"retired": true,
+"retired_at": "2026-12-25 02:02",
+"dry_run": false
+},
+"out g.gln": {
+"extraction_id": 4615,
+"retired": true,
+"retired_at": "2026-12-25 02:02",
+"dry_run": false
+},
+"out g.plf": {
+"extraction_id": 4625,
+"retired": true,
+"retired_at": "2026-12-25 02:02",
+"dry_run": false
+},
+"s226": {
+"table": "source_value_extractions",
+"extraction_id": 226,
+"was": {
+"setting": "buttons, keys and similar controls; those not meant for the users of a building excepted (4.12.4)"
+},
+"now": {
+"setting": "buttons, keys and similar controls; excepted where the characteristics of the equipment so determine, and electrical, communication or other systems not meant for the users of a building (4.12.4)"
+},
+"dry_run": false
+},
+"s227": {
+"table": "source_value_extractions",
+"extraction_id": 227,
+"was": {
+"setting": "ramp; 0.9 m is enough if it is not longer than 5 m or if there are two ramps on the same route"
+},
+"now": {
+"setting": "ramp; 0.9 m is enough if it is not longer than 5 m or if there are two ramps on the same route, and inside homes (3.3.6); ramps of a bridge or underpass for pedestrians at least 1.5 m (1.7.1)"
+},
+"dry_run": false
+},
+"s4285": {
+"table": "source_value_extractions",
+"extraction_id": 4285,
+"was": {
+"setting": "stairs of a bridge or underpass for pedestrians"
+},
+"now": {
+"setting": "stairs of a bridge or underpass for pedestrians; where ramps that meet section 1.5 are not feasible, lifts or platform lifts instead (1.7.2)"
+},
+"dry_run": false
+},
+"s4288": {
+"table": "source_value_extractions",
+"extraction_id": 4288,
+"was": {
+"setting": "building that is built or rebuilt; in an extension or alteration the accessible route may differ, for instance by another entrance (2.1.4)"
+},
+"now": {
+"setting": "building that is built or rebuilt; in an extension, alteration or repair the accessible route may differ, for instance by another entrance (2.1.4)"
+},
+"dry_run": false
+},
+"s4292": {
+"table": "source_value_extractions",
+"extraction_id": 4292,
+"was": {
+"setting": "stairs of buildings and establishments in general"
+},
+"now": {
+"setting": "stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians; at least 1.5 m on a bridge or underpass (1.7.3); 1 m inside homes, for stairs to habitable rooms without a ramp or lift beside them (3.3.5)"
+},
+"dry_run": false
+},
+"s4293": {
+"table": "source_value_extractions",
+"extraction_id": 4293,
+"was": {
+"setting": "stairs of buildings, landing at the top and foot, in the direction of movement"
+},
+"now": {
+"setting": "stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians, landing at the top and foot, in the direction of movement"
+},
+"dry_run": false
+},
+"s4294": {
+"table": "source_value_extractions",
+"extraction_id": 4294,
+"was": {
+"setting": "stairs of buildings, landing between flights; in the direction of movement"
+},
+"now": {
+"setting": "stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians, landing between flights, in the direction of movement; asked for where the stairs climb more than 2.4 m (1.5 m on a bridge or underpass, 1.7.3)"
+},
+"dry_run": false
+},
+"s4295": {
+"table": "source_value_extractions",
+"extraction_id": 4295,
+"was": {
+"setting": "stairs of buildings, landing between flights; a landing is asked for beyond this height"
+},
+"now": {
+"setting": "stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians, landing between flights; a landing is asked for beyond this height; on a bridge or underpass beyond 1.5 m (1.7.3)"
+},
+"dry_run": false
+},
+"s4296": {
+"table": "source_value_extractions",
+"extraction_id": 4296,
+"was": {
+"setting": "stairs of buildings and establishments in general; the first step may differ if twice the riser plus the tread stays the same"
+},
+"now": {
+"setting": "stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians; the first step may differ if twice the riser plus the tread stays the same; in curved parts over at least two thirds of the width (2.4.5); stairs in the street also keep the pairs of 1.3.1 2)"
+},
+"dry_run": false
+},
+"s4297": {
+"table": "source_value_extractions",
+"extraction_id": 4297,
+"was": {
+"setting": "stairs of buildings and establishments in general; the first step may differ if twice the riser plus the tread stays the same"
+},
+"now": {
+"setting": "stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians; the first step may differ if twice the riser plus the tread stays the same; at most 0.16 m on a bridge or underpass (1.7.3); stairs in the street also keep the pairs of 1.3.1 2)"
+},
+"dry_run": false
+},
+"s4298": {
+"table": "source_value_extractions",
+"extraction_id": 4298,
+"was": {
+"setting": "stairs of buildings, the first step excepted on a condition"
+},
+"now": {
+"setting": "stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians, the first step excepted if twice the riser plus the tread stays the same (2.4.4)"
+},
+"dry_run": false
+},
+"s4299": {
+"table": "source_value_extractions",
+"extraction_id": 4299,
+"was": {
+"setting": "stairs of buildings, strip against slipping let into each step at the nosing"
+},
+"now": {
+"setting": "stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians, strip against slipping let into each step at the nosing"
+},
+"dry_run": false
+},
+"s4300": {
+"table": "source_value_extractions",
+"extraction_id": 4300,
+"was": {
+"setting": "curved part of the stairs of a building, over at least two thirds of the width of the stairs"
+},
+"now": {
+"setting": "curved part of the stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians, over at least two thirds of the width of the stairs"
+},
+"dry_run": false
+},
+"s4301": {
+"table": "source_value_extractions",
+"extraction_id": 4301,
+"was": {
+"setting": "steps of the stairs of buildings"
+},
+"now": {
+"setting": "steps of the stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians"
+},
+"dry_run": false
+},
+"s4302": {
+"table": "source_value_extractions",
+"extraction_id": 4302,
+"was": {
+"setting": "stairs of buildings that climb more than 0.4 m"
+},
+"now": {
+"setting": "stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians, that climb more than 0.4 m; more rails on wide stairs in the street (1.3.1 3))"
+},
+"dry_run": false
+},
+"s4303": {
+"table": "source_value_extractions",
+"extraction_id": 4303,
+"was": {
+"setting": "handrail of the stairs of buildings, from the nosing to the top of the rail"
+},
+"now": {
+"setting": "handrail of the stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians, from the nosing to the top of the rail"
+},
+"dry_run": false
+},
+"s4304": {
+"table": "source_value_extractions",
+"extraction_id": 4304,
+"was": {
+"setting": "handrail of the stairs of buildings, level, beyond the last step at the top"
+},
+"now": {
+"setting": "handrail of the stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians, level, beyond the last step at the top"
+},
+"dry_run": false
+},
+"s4305": {
+"table": "source_value_extractions",
+"extraction_id": 4305,
+"was": {
+"setting": "handrail of the stairs of buildings, beyond the first step at the foot, sloping on"
+},
+"now": {
+"setting": "handrail of the stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians, beyond the first step at the foot, sloping on"
+},
+"dry_run": false
+},
+"s4306": {
+"table": "source_value_extractions",
+"extraction_id": 4306,
+"was": {
+"setting": "handrail of the stairs of buildings"
+},
+"now": {
+"setting": "handrail of the stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians"
+},
+"dry_run": false
+},
+"s4307": {
+"table": "source_value_extractions",
+"extraction_id": 4307,
+"was": {
+"setting": "buildings; single steps and stairs of fewer than three steps, where they cannot be avoided"
+},
+"now": {
+"setting": "buildings and, by 1.3.1, streets; single steps and stairs of fewer than three steps, where they cannot be avoided"
+},
+"dry_run": false
+},
+"s4308": {
+"table": "source_value_extractions",
+"extraction_id": 4308,
+"was": {
+"setting": "buildings where a change of level cannot be avoided"
+},
+"now": {
+"setting": "buildings and, by 1.3.1, streets, where a change of level cannot be avoided"
+},
+"dry_run": false
+},
+"s4312": {
+"table": "source_value_extractions",
+"extraction_id": 4312,
+"was": {
+"setting": "building that is altered or repaired, where want of room rules out a slope of 8 %; interpolation between the cases of 2.5.2 allowed"
+},
+"now": {
+"setting": "building that is altered or repaired, where want of room rules out a slope of 8 %; ramp not longer than 2 m and climbing not more than 0.2 m; interpolation between the cases of 2.5.2 allowed"
+},
+"dry_run": false
+},
+"s4319": {
+"table": "source_value_extractions",
+"extraction_id": 4319,
+"was": {
+"setting": "ramp of a horizontal length of not more than 5 m"
+},
+"now": {
+"setting": "ramp of a horizontal length of not more than 5 m; not for ramps of a bridge or underpass for pedestrians, at least 1.5 m (1.7.1)"
+},
+"dry_run": false
+},
+"s4320": {
+"table": "source_value_extractions",
+"extraction_id": 4320,
+"was": {
+"setting": "two ramps on the same route"
+},
+"now": {
+"setting": "two ramps on the same route; not for ramps of a bridge or underpass for pedestrians, at least 1.5 m (1.7.1)"
+},
+"dry_run": false
+},
+"s4326": {
+"table": "source_value_extractions",
+"extraction_id": 4326,
+"was": {
+"setting": "handrail of a ramp, from the floor of the ramp to the top of the rail; slope of not more than 6 %, one rail at least"
+},
+"now": {
+"setting": "handrail of a ramp, from the floor of the ramp to the top of the rail; slope of not more than 6 %, one rail at least; ramps of a bridge or underpass for pedestrians (1.7.1) and ramps into a swimming pool (3.4.6) need double rails at 0.75 and 0.9 m"
+},
+"dry_run": false
+},
+"s4334": {
+"table": "source_value_extractions",
+"extraction_id": 4334,
+"was": {
+"setting": "lift car, between the panels of its structure; width"
+},
+"now": {
+"setting": "lift car, between the panels of its structure; linings up to 0.015 m thick may stand out from them (2.6.3); width"
+},
+"dry_run": false
+},
+"s4335": {
+"table": "source_value_extractions",
+"extraction_id": 4335,
+"was": {
+"setting": "lift car, between the panels of its structure; depth"
+},
+"now": {
+"setting": "lift car, between the panels of its structure; linings up to 0.015 m thick may stand out from them (2.6.3); depth"
+},
+"dry_run": false
+},
+"s4363": {
+"table": "source_value_extractions",
+"extraction_id": 4363,
+"was": {
+"setting": "accessible toilet for general use"
+},
+"now": {
+"setting": "accessible toilet for general use, where people with reduced mobility are not expected to use it often (else both sides, 2.9.4 4)); size as in 4.1.1"
+},
+"dry_run": false
+},
+"s4366": {
+"table": "source_value_extractions",
+"extraction_id": 4366,
+"was": {
+"setting": "rails at an accessible toilet, first of two layouts: a folding rail on each side"
+},
+"now": {
+"setting": "rails at an accessible toilet, first of two layouts: a folding rail on each side; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)"
+},
+"dry_run": false
+},
+"s4367": {
+"table": "source_value_extractions",
+"extraction_id": 4367,
+"was": {
+"setting": "rails at an accessible toilet, first of two layouts: a folding rail on each side"
+},
+"now": {
+"setting": "rails at an accessible toilet, first of two layouts: a folding rail on each side; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)"
+},
+"dry_run": false
+},
+"s4368": {
+"table": "source_value_extractions",
+"extraction_id": 4368,
+"was": {
+"setting": "rails at an accessible toilet, first of two layouts: a folding rail on each side"
+},
+"now": {
+"setting": "rails at an accessible toilet, first of two layouts: a folding rail on each side; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)"
+},
+"dry_run": false
+},
+"s4369": {
+"table": "source_value_extractions",
+"extraction_id": 4369,
+"was": {
+"setting": "rails at an accessible toilet, second of two layouts: one rail on the side wall, one on the wall behind; each of the two rails"
+},
+"now": {
+"setting": "rails at an accessible toilet, second of two layouts: one rail on the side wall, one on the wall behind; each of the two rails; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)"
+},
+"dry_run": false
+},
+"s4371": {
+"table": "source_value_extractions",
+"extraction_id": 4371,
+"was": {
+"setting": "rails at an accessible toilet, second of two layouts: one rail on the side wall, one on the wall behind"
+},
+"now": {
+"setting": "rails at an accessible toilet, second of two layouts: one rail on the side wall, one on the wall behind; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)"
+},
+"dry_run": false
+},
+"s4373": {
+"table": "source_value_extractions",
+"extraction_id": 4373,
+"was": {
+"setting": "cubicle with an accessible toilet; width, along the wall on which the toilet stands"
+},
+"now": {
+"setting": "cubicle with an accessible toilet; width, along the wall on which the toilet stands; where people with reduced mobility are expected to use it often, 2.2 by 2.2 m (2.9.6)"
+},
+"dry_run": false
+},
+"s4374": {
+"table": "source_value_extractions",
+"extraction_id": 4374,
+"was": {
+"setting": "cubicle with an accessible toilet; length"
+},
+"now": {
+"setting": "cubicle with an accessible toilet; length; where people with reduced mobility are expected to use it often, 2.2 by 2.2 m (2.9.6)"
+},
+"dry_run": false
+},
+"s4375": {
+"table": "source_value_extractions",
+"extraction_id": 4375,
+"was": {
+"setting": "cubicle with an accessible toilet, after the fixtures are in; size as in 4.4.1"
+},
+"now": {
+"setting": "cubicle with an accessible toilet, after the fixtures are in; size as in 4.4.1; where people with reduced mobility are expected to use it often, 360° (2.9.6)"
+},
+"dry_run": false
+},
+"s4381": {
+"table": "source_value_extractions",
+"extraction_id": 4381,
+"was": {
+"setting": "rails at an accessible bath with the seat inside it; rail on the long wall"
+},
+"now": {
+"setting": "rails at an accessible bath with the seat inside it; rail on the long wall; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)"
+},
+"dry_run": false
+},
+"s4382": {
+"table": "source_value_extractions",
+"extraction_id": 4382,
+"was": {
+"setting": "rails at an accessible bath with the seat inside it; lower rail"
+},
+"now": {
+"setting": "rails at an accessible bath with the seat inside it; lower rail; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)"
+},
+"dry_run": false
+},
+"s4383": {
+"table": "source_value_extractions",
+"extraction_id": 4383,
+"was": {
+"setting": "rails at an accessible bath with the seat inside it; upper rail"
+},
+"now": {
+"setting": "rails at an accessible bath with the seat inside it; upper rail; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)"
+},
+"dry_run": false
+},
+"s4384": {
+"table": "source_value_extractions",
+"extraction_id": 4384,
+"was": {
+"setting": "rails at an accessible bath with the seat on a platform at its end; rail on the long wall"
+},
+"now": {
+"setting": "rails at an accessible bath with the seat on a platform at its end; rail on the long wall; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)"
+},
+"dry_run": false
+},
+"s4385": {
+"table": "source_value_extractions",
+"extraction_id": 4385,
+"was": {
+"setting": "rails at an accessible bath with the seat on a platform at its end; lower rail"
+},
+"now": {
+"setting": "rails at an accessible bath with the seat on a platform at its end; lower rail; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)"
+},
+"dry_run": false
+},
+"s4386": {
+"table": "source_value_extractions",
+"extraction_id": 4386,
+"was": {
+"setting": "rails at an accessible bath with the seat on a platform at its end; upper rail"
+},
+"now": {
+"setting": "rails at an accessible bath with the seat on a platform at its end; upper rail; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)"
+},
+"dry_run": false
+},
+"s4387": {
+"table": "source_value_extractions",
+"extraction_id": 4387,
+"was": {
+"setting": "accessible shower"
+},
+"now": {
+"setting": "accessible shower; one of two ways of use, at least one of which must be possible, the other being to move over to a seat inside it"
+},
+"dry_run": false
+},
+"s4392": {
+"table": "source_value_extractions",
+"extraction_id": 4392,
+"was": {
+"setting": "rails in a shower entered by moving over to a seat; longer of the two rails"
+},
+"now": {
+"setting": "rails in a shower entered by moving over to a seat; longer of the two rails; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)"
+},
+"dry_run": false
+},
+"s4393": {
+"table": "source_value_extractions",
+"extraction_id": 4393,
+"was": {
+"setting": "rails in a shower entered by moving over to a seat; shorter of the two rails"
+},
+"now": {
+"setting": "rails in a shower entered by moving over to a seat; shorter of the two rails; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)"
+},
+"dry_run": false
+},
+"s4394": {
+"table": "source_value_extractions",
+"extraction_id": 4394,
+"was": {
+"setting": "rails in a shower entered by moving over to a seat"
+},
+"now": {
+"setting": "rails in a shower entered by moving over to a seat; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)"
+},
+"dry_run": false
+},
+"s4401": {
+"table": "source_value_extractions",
+"extraction_id": 4401,
+"was": {
+"setting": "rails in a shower that a wheelchair enters; shorter of the two rails"
+},
+"now": {
+"setting": "rails in a shower that a wheelchair enters; shorter of the two rails; another shape, size, fixing or place is allowed if the gripping surfaces lie where defined or it is proven to suit the users better (2.9.16)"
+},
+"dry_run": false
+},
+"s4402": {
+"table": "source_value_extractions",
+"extraction_id": 4402,
+"was": {
+"setting": "rails in a shower that a wheelchair enters; longer of the two rails"
+},
+"now": {
+"setting": "rails in a shower that a wheelchair enters; longer of the two rails; another shape, size, fixing or place is allowed if the gripping surfaces lie where defined or it is proven to suit the users better (2.9.16)"
+},
+"dry_run": false
+},
+"s4403": {
+"table": "source_value_extractions",
+"extraction_id": 4403,
+"was": {
+"setting": "rails in a shower that a wheelchair enters"
+},
+"now": {
+"setting": "rails in a shower that a wheelchair enters; another shape, size, fixing or place is allowed if the gripping surfaces lie where defined or it is proven to suit the users better (2.9.16)"
+},
+"dry_run": false
+},
+"s4411": {
+"table": "source_value_extractions",
+"extraction_id": 4411,
+"was": {
+"setting": "upright rails at an accessible urinal, 0.3 m from its middle line"
+},
+"now": {
+"setting": "upright rails at an accessible urinal, 0.3 m from its middle line; another shape, size, fixing or place is allowed if the gripping surfaces lie where defined or it is proven to suit the users better (2.9.16)"
+},
+"dry_run": false
+},
+"s4412": {
+"table": "source_value_extractions",
+"extraction_id": 4412,
+"was": {
+"setting": "upright rails at an accessible urinal, 0.3 m from its middle line"
+},
+"now": {
+"setting": "upright rails at an accessible urinal, 0.3 m from its middle line; another shape, size, fixing or place is allowed if the gripping surfaces lie where defined or it is proven to suit the users better (2.9.16)"
+},
+"dry_run": false
+},
+"s4423": {
+"table": "source_value_extractions",
+"extraction_id": 4423,
+"was": {
+"setting": "support rails beside accessible sanitary fixtures"
+},
+"now": {
+"setting": "support rails beside accessible sanitary fixtures, if their gripping surfaces are in the places defined or it is proven that they suit the needs of the users better"
+},
+"dry_run": false
+},
+"s4431": {
+"table": "source_value_extractions",
+"extraction_id": 4431,
+"was": {
+"setting": "changing room or fitting room closed by a curtain; opening closed by a curtain"
+},
+"now": {
+"setting": "changing room or fitting room closed by a curtain, at least one in each set; opening closed by a curtain"
+},
+"dry_run": false
+},
+"s4448": {
+"table": "source_value_extractions",
+"extraction_id": 4448,
+"was": {
+"setting": "block of homes of fewer than five storeys, one above the other, and of not more than 11.5 m between floors in use"
+},
+"now": {
+"setting": "block of homes of fewer than five storeys, one above the other, and of not more than 11.5 m between floors in use; floors for parking, storage and other common use are counted"
+},
+"dry_run": false
+},
+"s4453": {
+"table": "source_value_extractions",
+"extraction_id": 4453,
+"was": {
+"setting": "inside a home; corridors and other ways"
+},
+"now": {
+"setting": "inside a home; corridors and other ways; 0.9 m is enough on parts not longer than 1.5 m onto which no room door opens at the side"
+},
+"dry_run": false
+},
+"s4467": {
+"table": "source_value_extractions",
+"extraction_id": 4467,
+"was": {
+"setting": "school or training building of several floors; in an existing building where this cannot be done, at least one room of each kind must be reached on the level"
+},
+"now": {
+"setting": "school or training building of several floors; in an existing building where this cannot be done, at least one room of each kind must be reachable on the level, by lift or by ramp"
+},
+"dry_run": false
+},
+"s4469": {
+"table": "source_value_extractions",
+"extraction_id": 4469,
+"was": {
+"setting": "wheelchair places in a hall; in a building that is altered they may be grouped if it is not practicable to spread them"
+},
+"now": {
+"setting": "wheelchair places in a hall; in a building that is altered or repaired they may be grouped if it is not practicable to spread them"
+},
+"dry_run": false
+},
+"s4482": {
+"table": "source_value_extractions",
+"extraction_id": 4482,
+"was": {
+"setting": "pedestrian routes along their whole length, free of street furniture, trees, signs and the like"
+},
+"now": {
+"setting": "pedestrian routes along their whole length, free of street furniture, trees, signs and the like; short stretches may be narrower (4.3.3), and handrails and the like may stand up to 0.1 m into it (4.5.4)"
+},
+"dry_run": false
+},
+"s4494": {
+"table": "source_value_extractions",
+"extraction_id": 4494,
+"was": {
+"setting": "object fixed to a wall beside a route; object that stands out further than that"
+},
+"now": {
+"setting": "object fixed to a wall beside a route that stands out more than 0.1 m from the wall"
+},
+"dry_run": false
+},
+"s4496": {
+"table": "source_value_extractions",
+"extraction_id": 4496,
+"was": {
+"setting": "object on a free-standing post or column beside a route; object that stands out further than that"
+},
+"now": {
+"setting": "object on a free-standing post or column beside a route that stands out more than 0.3 m from its support"
+},
+"dry_run": false
+},
+"s4504": {
+"table": "source_value_extractions",
+"extraction_id": 4504,
+"was": {
+"setting": "floors of accessible routes, ramps excepted; from 5 % on it counts as a ramp (4.7.6)"
+},
+"now": {
+"setting": "floors of accessible routes, across the direction of the route"
+},
+"dry_run": false
+},
+"s4509": {
+"table": "source_value_extractions",
+"extraction_id": 4509,
+"was": {
+"setting": "doors on accessible routes and in homes, from the face of the open leaf to the stop opposite, a hinged leaf open at 90°; entrance doors of buildings are wider (2.2.3)"
+},
+"now": {
+"setting": "doors on accessible routes and in homes, from the face of the open leaf to the stop opposite, a hinged leaf open at 90°; entrance doors of buildings are wider (2.2.3); openings more than 0.6 m deep need 1.2 m (4.9.3)"
+},
+"dry_run": false
+},
+"s4514": {
+"table": "source_value_extractions",
+"extraction_id": 4514,
+"was": {
+"setting": "hinged door; in a building that is altered this floor may be missing if the door is made wider (4.9.7); side to which the leaf opens"
+},
+"now": {
+"setting": "hinged door; in a building under alteration or conservation works this floor may be missing if the door is made wider (4.9.7); side to which the leaf opens; measured from the edge of the door opening, not from the handle"
+},
+"dry_run": false
+},
+"s4515": {
+"table": "source_value_extractions",
+"extraction_id": 4515,
+"was": {
+"setting": "hinged door; in a building that is altered this floor may be missing if the door is made wider (4.9.7); side away from which the leaf opens"
+},
+"now": {
+"setting": "hinged door; in a building under alteration or conservation works this floor may be missing if the door is made wider (4.9.7); side away from which the leaf opens; measured from the edge of the door opening, not from the handle"
+},
+"dry_run": false
+},
+"s4516": {
+"table": "source_value_extractions",
+"extraction_id": 4516,
+"was": {
+"setting": "hinged door; in a building that is altered this floor may be missing if the door is made wider (4.9.7); depth of floor on the side to which the leaf opens"
+},
+"now": {
+"setting": "hinged door; in a building under alteration or conservation works this floor may be missing if the door is made wider (4.9.7); depth of floor on the side to which the leaf opens"
+},
+"dry_run": false
+},
+"s4517": {
+"table": "source_value_extractions",
+"extraction_id": 4517,
+"was": {
+"setting": "hinged door; in a building that is altered this floor may be missing if the door is made wider (4.9.7); depth of floor on the other side"
+},
+"now": {
+"setting": "hinged door; in a building under alteration or conservation works this floor may be missing if the door is made wider (4.9.7); depth of floor on the other side"
+},
+"dry_run": false
+},
+"s4518": {
+"table": "source_value_extractions",
+"extraction_id": 4518,
+"was": {
+"setting": "sliding door, both sides; in a building that is altered this floor may be missing if the door is made wider (4.9.7)"
+},
+"now": {
+"setting": "sliding door, both sides; in a building under alteration or conservation works this floor may be missing if the door is made wider (4.9.7); measured from the edge of the door opening, not from the handle"
+},
+"dry_run": false
+},
+"s4519": {
+"table": "source_value_extractions",
+"extraction_id": 4519,
+"was": {
+"setting": "sliding door, both sides; in a building that is altered this floor may be missing if the door is made wider (4.9.7); depth of floor"
+},
+"now": {
+"setting": "sliding door, both sides; in a building under alteration or conservation works this floor may be missing if the door is made wider (4.9.7); depth of floor"
+},
+"dry_run": false
+},
+"s4523": {
+"table": "source_value_extractions",
+"extraction_id": 4523,
+"was": {
+"setting": "hinged door, a level bar that can be fitted to pull it, 0.8 to 1.1 m above the floor"
+},
+"now": {
+"setting": "hinged door; provision must be made for fitting a fixed horizontal bar 0.8 to 1.1 m above the floor"
+},
+"dry_run": false
+},
+"s4524": {
+"table": "source_value_extractions",
+"extraction_id": 4524,
+"was": {
+"setting": "hinged door, a level bar that can be fitted to pull it, 0.8 to 1.1 m above the floor"
+},
+"now": {
+"setting": "hinged door; provision must be made for fitting a fixed horizontal bar 0.8 to 1.1 m above the floor"
+},
+"dry_run": false
+},
+"s4534": {
+"table": "source_value_extractions",
+"extraction_id": 4534,
+"was": {
+"setting": "buttons, keys and similar controls; those not meant for the users of a building excepted (4.12.4)"
+},
+"now": {
+"setting": "buttons, keys and similar controls; excepted where the nature of the equipment makes it necessary or where electrical, communication or other systems are not for the users (4.12.4)"
+},
+"dry_run": false
+},
+"s4535": {
+"table": "source_value_extractions",
+"extraction_id": 4535,
+"was": {
+"setting": "buttons, keys and similar controls; those not meant for the users of a building excepted (4.12.4)"
+},
+"now": {
+"setting": "buttons, keys and similar controls; excepted where the nature of the equipment makes it necessary or where electrical, communication or other systems are not for the users (4.12.4)"
+},
+"dry_run": false
+},
+"s4536": {
+"table": "source_value_extractions",
+"extraction_id": 4536,
+"was": {
+"setting": "bell buttons, light switches and buttons of lifts and lifting platforms"
+},
+"now": {
+"setting": "bell buttons, light switches and buttons of lifts and lifting platforms; excepted where the nature of the equipment makes it necessary or where electrical, communication or other systems are not for the users (4.12.4)"
+},
+"dry_run": false
+},
+"s4537": {
+"table": "source_value_extractions",
+"extraction_id": 4537,
+"was": {
+"setting": "controls of lifts and lifting platforms"
+},
+"now": {
+"setting": "controls of lifts and lifting platforms; excepted where the nature of the equipment makes it necessary or where electrical, communication or other systems are not for the users (4.12.4)"
+},
+"dry_run": false
+},
+"s4543": {
+"table": "source_value_extractions",
+"extraction_id": 4543,
+"was": {
+"setting": "building works on an accessible route"
+},
+"now": {
+"setting": "works on an accessible route that impair the conditions of accessibility laid down"
+},
+"dry_run": false
+},
+"s4556": {
+"table": "source_value_extractions",
+"extraction_id": 4556,
+"was": {
+"setting": "lift that raises a wheelchair from a station platform into a train, plate over the gap to the carriage; width of the plate"
+},
+"now": {
+"setting": "lift that raises a wheelchair from a station platform into a train, plate over the gap to the carriage; asked for until boarding is level; width of the plate"
+},
+"dry_run": false
+},
+"s4571": {
+"table": "source_value_extractions",
+"extraction_id": 4571,
+"was": {
+"setting": "escalators and moving walks of a railway station"
+},
+"now": {
+"setting": "escalators and moving walks of a railway station; asked for only if EN 115-1:2017, which the regulation refers to, does not already require it"
+},
+"dry_run": false
+},
+"s4579": {
+"table": "source_value_extractions",
+"extraction_id": 4579,
+"was": {
+"setting": "floors of a railway station; to be studied; recommended, not required"
+},
+"now": {
+"setting": "floors of a railway station, sills and drainage channels included; tactile walking surface indicators excepted; to be studied; recommended, not required"
+},
+"dry_run": false
+},
+"s4599": {
+"table": "source_value_extractions",
+"extraction_id": 4599,
+"was": {
+"setting": "crossing over the tracks in a railway station; recommended, not required"
+},
+"now": {
+"setting": "crossing over the tracks in a railway station, where crossing lights are provided; given as an example; recommended, not required"
+},
+"dry_run": false
+},
+"s4614": {
+"table": "source_value_extractions",
+"extraction_id": 4614,
+"was": {
+"setting": "barrier-free ways of a railway station, beside the tactile paving, not in its place"
+},
+"now": {
+"setting": "barrier-free ways of a railway station, beside the tactile paving, not in its place; allowed, not required"
+},
+"dry_run": false
+},
+"s4627": {
+"table": "source_value_extractions",
+"extraction_id": 4627,
+"was": {
+"setting": "signs with a white symbol on dark blue in a railway station"
+},
+"now": {
+"setting": "signs with a white symbol in a railway station, where the dark blue ground tends towards black"
+},
+"dry_run": false
+},
+"s4629": {
+"table": "source_value_extractions",
+"extraction_id": 4629,
+"was": {
+"setting": "floors of railway stations, classes of DIN 51130 that the guide accepts"
+},
+"now": {
+"setting": "indoor floors of railway stations, classes of DIN 51130 that the guide accepts; outdoors under cover, such as platforms, at least R10; outdoors in the open R11 or R10 / V4"
+},
+"dry_run": false
+},
+"rl14808": {
+"link_id": 14808,
+"extraction_id": 4420,
+"retired": true,
+"dry_run": false
+},
+"rl14809": {
+"link_id": 14809,
+"extraction_id": 4420,
+"retired": true,
+"dry_run": false
+},
+"rl14810": {
+"link_id": 14810,
+"extraction_id": 4420,
+"retired": true,
+"dry_run": false
+},
+"rl14811": {
+"link_id": 14811,
+"extraction_id": 4420,
+"retired": true,
+"dry_run": false
+},
+"rl14812": {
+"link_id": 14812,
+"extraction_id": 4420,
+"retired": true,
+"dry_run": false
+},
+"rl14813": {
+"link_id": 14813,
+"extraction_id": 4420,
+"retired": true,
+"dry_run": false
+},
+"rl15273": {
+"link_id": 15273,
+"extraction_id": 4542,
+"retired": true,
+"dry_run": false
+},
+"rl15274": {
+"link_id": 15274,
+"extraction_id": 4542,
+"retired": true,
+"dry_run": false
+},
+"rl15275": {
+"link_id": 15275,
+"extraction_id": 4542,
+"retired": true,
+"dry_run": false
+},
+"rl15276": {
+"link_id": 15276,
+"extraction_id": 4542,
+"retired": true,
+"dry_run": false
+},
+"rl15277": {
+"link_id": 15277,
+"extraction_id": 4542,
+"retired": true,
+"dry_run": false
+},
+"rl15278": {
+"link_id": 15278,
+"extraction_id": 4542,
+"retired": true,
+"dry_run": false
+},
+"rl14520": {
+"link_id": 14520,
+"extraction_id": 4346,
+"retired": true,
+"dry_run": false
+},
+"rl14521": {
+"link_id": 14521,
+"extraction_id": 4346,
+"retired": true,
+"dry_run": false
+},
+"lr14519": {
+"table": "extraction_lens_links",
+"link_id": 14519,
+"was": {
+"basis_reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+},
+"now": {
+"basis_reason": "Concerns people who cannot leave a lift that has stopped by any other way"
+},
+"dry_run": false
+},
+"lr14518": {
+"table": "extraction_lens_links",
+"link_id": 14518,
+"was": {
+"basis_reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+},
+"now": {
+"basis_reason": "Concerns people who cannot leave a lift that has stopped by any other way"
+},
+"dry_run": false
+},
+"lr14517": {
+"table": "extraction_lens_links",
+"link_id": 14517,
+"was": {
+"basis_reason": "Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+},
+"now": {
+"basis_reason": "Concerns people who cannot leave a lift that has stopped by any other way"
+},
+"dry_run": false
+},
+"cogNDV": {
+"link_id": 15924,
+"extraction_id": 4607,
+"lens": "identity_code",
+"code": "NDV",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"DEM",
+"ID"
+],
+"identities_written": [
+"ID",
+"NDV"
+],
+"dry_run": false
+},
+"cogA-STIMULUS": {
+"link_id": 15925,
+"extraction_id": 4607,
+"lens": "needs_code",
+"code": "A-STIMULUS",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"AUT",
+"BRAIN",
+"DEM",
+"ID",
+"MH",
+"NDV"
+],
+"identities_written": [
+"ID",
+"NDV"
+],
+"dry_run": false
+},
+"cmp": {
+"extraction_id": 4616,
+"field": "comparator",
+"old": "=",
+"new": ">=",
+"changed": true,
+"dry_run": false
+},
+"ech": {
+"extraction_id": 4565,
+"field": "echo_of",
+"old": null,
+"new": "CEN/TR 17621:2021",
+"changed": true,
+"dry_run": false
+},
+"echr": {
+"extraction_id": 4565,
+"field": "root_ref_id",
+"old": "REF-01203",
+"new": null,
+"changed": true,
+"dry_run": false
+},
+"en": {
+"translation_id": 3233,
+"status": "translated",
+"supersedes": 3087,
+"dry_run": false
+}
+}

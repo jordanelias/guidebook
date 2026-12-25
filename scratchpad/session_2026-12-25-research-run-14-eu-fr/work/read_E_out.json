@@ -1,0 +1,406 @@
+{
+ "rows": [
+  {
+   "id": 4544,
+   "ok": true
+  },
+  {
+   "id": 4545,
+   "ok": true
+  },
+  {
+   "id": 4546,
+   "ok": true
+  },
+  {
+   "id": 4547,
+   "ok": true
+  },
+  {
+   "id": 4548,
+   "ok": true
+  },
+  {
+   "id": 4549,
+   "ok": true
+  },
+  {
+   "id": 4550,
+   "ok": true
+  },
+  {
+   "id": 4551,
+   "ok": true
+  },
+  {
+   "id": 4552,
+   "ok": true
+  },
+  {
+   "id": 4553,
+   "ok": true
+  },
+  {
+   "id": 4554,
+   "ok": true
+  },
+  {
+   "id": 4555,
+   "ok": true
+  },
+  {
+   "id": 4556,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out that platform lifts are asked for only until boarding is level; the sibling rows from the same bullet (4554, 4555) say it.",
+     "correct": "lift that raises a wheelchair from a station platform into a train, plate over the gap to the carriage; asked for until boarding is level; width of the plate"
+    }
+   ]
+  },
+  {
+   "id": 4557,
+   "ok": true
+  },
+  {
+   "id": 4558,
+   "ok": true
+  },
+  {
+   "id": 4559,
+   "ok": true
+  },
+  {
+   "id": 4560,
+   "ok": true
+  },
+  {
+   "id": 4561,
+   "ok": true
+  },
+  {
+   "id": 4562,
+   "ok": true
+  },
+  {
+   "id": 4563,
+   "ok": true
+  },
+  {
+   "id": 4564,
+   "ok": true
+  },
+  {
+   "id": 4565,
+   "ok": false,
+   "faults": [
+    {
+     "field": "echo_of",
+     "problem": "Footnote 6, set on this very proposal, reads 'In line with TR 17621 – 2021'; the cell is empty.",
+     "correct": "CEN/TR 17621:2021"
+    }
+   ]
+  },
+  {
+   "id": 4566,
+   "ok": true
+  },
+  {
+   "id": 4567,
+   "ok": true
+  },
+  {
+   "id": 4568,
+   "ok": true
+  },
+  {
+   "id": 4569,
+   "ok": true
+  },
+  {
+   "id": 4570,
+   "ok": true
+  },
+  {
+   "id": 4571,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition 'in case this is not included in the referred standard' (EN 115-1:2017).",
+     "correct": "escalators and moving walks of a railway station; asked for only if EN 115-1:2017, which the regulation refers to, does not already require it"
+    }
+   ]
+  },
+  {
+   "id": 4572,
+   "ok": true,
+   "note": "Footnote 9 ('In line with TR 17621 – 2021') is set inside the bracket on bevelling above 0.5 cm, not on the 1.5 cm; an empty echo_of is right for the figure, but the bevelling kept in the setting comes from the report."
+  },
+  {
+   "id": 4573,
+   "ok": true
+  },
+  {
+   "id": 4574,
+   "ok": true
+  },
+  {
+   "id": 4575,
+   "ok": true
+  },
+  {
+   "id": 4576,
+   "ok": true
+  },
+  {
+   "id": 4577,
+   "ok": true
+  },
+  {
+   "id": 4578,
+   "ok": true
+  },
+  {
+   "id": 4579,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the one exception the demand keeps: tactile paving may be higher than 0.5 cm. Sills and drainage channels would no longer be excepted.",
+     "correct": "floors of a railway station, sills and drainage channels included; tactile walking surface indicators excepted; to be studied; recommended, not required"
+    }
+   ]
+  },
+  {
+   "id": 4580,
+   "ok": true
+  },
+  {
+   "id": 4581,
+   "ok": true
+  },
+  {
+   "id": 4582,
+   "ok": true
+  },
+  {
+   "id": 4583,
+   "ok": true
+  },
+  {
+   "id": 4584,
+   "ok": true
+  },
+  {
+   "id": 4585,
+   "ok": true
+  },
+  {
+   "id": 4586,
+   "ok": true
+  },
+  {
+   "id": 4587,
+   "ok": true
+  },
+  {
+   "id": 4588,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The demand is that the machine be usable by all disabled people, expressly not only by those for whom reach is the matter; the subject is defined as reach from a wheelchair and by short people.",
+     "correct": "ticket machine that people with any disability can use"
+    },
+    {
+     "field": "groups",
+     "problem": "Wheelchair users and people of small stature are named in the quoted words and are included in the demand, but have no link.",
+     "correct": "add MOB (named_in_text): wheelchair users; LPA (named_in_text): people of small stature"
+    }
+   ]
+  },
+  {
+   "id": 4589,
+   "ok": true
+  },
+  {
+   "id": 4590,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The figure is the speed of horizontal scrolling (characters per second), not the least time a word or message stays on a display.",
+     "correct": "horizontal scrolling speed of a message on a display"
+    }
+   ]
+  },
+  {
+   "id": 4591,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The formula gives the height of the characters from the reading distance; it says nothing about the kind of typeface (a separate bullet of the same list).",
+     "correct": "visual character height"
+    }
+   ]
+  },
+  {
+   "id": 4592,
+   "ok": true
+  },
+  {
+   "id": 4593,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The proposal is a loudspeaker level that follows the noise around it, not a control by which each person lowers, stops or avoids sound.",
+     "correct": "Signal Level"
+    }
+   ]
+  },
+  {
+   "id": 4594,
+   "ok": true
+  },
+  {
+   "id": 4595,
+   "ok": true
+  },
+  {
+   "id": 4596,
+   "ok": true
+  },
+  {
+   "id": 4597,
+   "ok": true
+  },
+  {
+   "id": 4598,
+   "ok": true
+  },
+  {
+   "id": 4599,
+   "ok": false,
+   "faults": [
+    {
+     "field": "setting",
+     "problem": "Leaves out the condition 'if crossing lights are provided', and that it is given as an example.",
+     "correct": "crossing over the tracks in a railway station, where crossing lights are provided; given as an example; recommended, not required"
+    }
+   ]
+  },
+  {
+   "id": 4600,
+   "ok": true
+  },
+  {
+   "id": 4601,
+   "ok": true
+  },
+  {
+   "id": 4602,
+   "ok": true
+  },
+  {
+   "id": 4603,
+   "ok": true
+  },
+  {
+   "id": 4604,
+   "ok": true
+  },
+  {
+   "id": 4605,
+   "ok": true,
+   "note": "Nearest existing subject; its definition speaks of the floor reached, the demand of the doors opening on both sides."
+  },
+  {
+   "id": 4606,
+   "ok": true
+  },
+  {
+   "id": 4607,
+   "ok": false,
+   "faults": [
+    {
+     "field": "groups",
+     "problem": "The bullet is headed 'Accessibility for persons with cognitive or neurodevelopmental disabilities', and the setting says so too; only ID is linked.",
+     "correct": "add NDV (named_in_text): neurodevelopmental disabilities; ID basis named_in_text: persons with cognitive disabilities"
+    }
+   ]
+  },
+  {
+   "id": 4608,
+   "ok": true
+  },
+  {
+   "id": 4609,
+   "ok": false,
+   "faults": [
+    {
+     "field": "subject",
+     "problem": "The bullet is on vending machines that sell products, in stations and on trains ('Products may be difficult to reach'), not on ticket machines, which the paper treats on p. 17.",
+     "correct": "vending machine for goods that disabled people can reach and use"
+    }
+   ]
+  },
+  {
+   "id": 4610,
+   "ok": true
+  }
+ ],
+ "missing": [
+  {
+   "clause": "Part 1, Transparent objects",
+   "page": 11,
+   "quote": "be visible from both sides and run across the entire width of the door or object. Where both the wall and the door are made of glass, there should be different markings to indicate where the entrance is located.",
+   "what": "The strips on glass run the whole width and are seen from both sides; a glass door in a glass wall is marked differently from the wall."
+  },
+  {
+   "clause": "Part 1, Level access and boarding aids",
+   "page": 10,
+   "quote": "and a withstand a weight of minimum 350 kg",
+   "what": "Least load of the platform lift, 350 kg; it stands in the quote of 4554 and 4555 but in no row. P. 9 gives the reason: heavy electric wheelchairs with their occupants."
+  },
+  {
+   "clause": "Part 1, Tactile information",
+   "page": 11,
+   "quote": "Raised pictograms on signs should only be used in conjunction with tactile text.",
+   "what": "Raised pictograms never alone on a sign."
+  },
+  {
+   "clause": "Part 2, Platform heights",
+   "page": 13,
+   "quote": "one single nominal value for platform heights (specific numbers can be discussed)",
+   "what": "One platform height throughout the European Union, the paper's first priority for level boarding."
+  },
+  {
+   "clause": "Part 2, Route identification",
+   "page": 16,
+   "quote": "placed on the upper side of the handrail and ensure comfortable access by the reading hand",
+   "what": "Where braille and raised characters go on a handrail (sentence begins on p. 15)."
+  },
+  {
+   "clause": "Part 2, Floor surface",
+   "page": 16,
+   "quote": "For drainage channels, the maximum allowed shall be 1cm in horizontal.",
+   "what": "Drainage channels in station floors: at most 1 cm horizontally."
+  },
+  {
+   "clause": "Part 2, End of platform",
+   "page": 20,
+   "quote": "the end of the platform should always be a secured by a fixed barrier and a tactile walking surface indicator indicating attention patter",
+   "what": "Both barrier and tactile warning at the platform end, where the regulation lets one or the other do; quoted in 4597 and 4598, but no row holds the duty."
+  },
+  {
+   "clause": "Part 2, Audible information in lifts",
+   "page": 23,
+   "quote": "lifts providing access to the platform provide information on the specific track they provide access to",
+   "what": "Lifts say which track they lead to."
+  }
+ ]
+}

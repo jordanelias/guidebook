@@ -1,0 +1,1447 @@
+[
+{
+"id": 226,
+"ref": "REF-01032",
+"subject": "operating force",
+"definition": "Force required to operate hardware",
+"value": "22",
+"unit": "N",
+"comparator": "<=",
+"role": "claim",
+"setting": "buttons, keys and similar controls; excepted where the characteristics of the equipment so determine, and electrical, communication or other systems not meant for the users of a building (4.12.4)",
+"where": "Decreto-Lei 163/2006, Annex, item 4.12.1(4)",
+"quote": "Poder ser operados sem ser requerida uma força superior a 22 N;",
+"english": "Be operable without requiring a force greater than 22 N;",
+"groups": [
+"MOB (carried): None",
+"LMB (context): Concerns people with limited use or strength of their hands"
+]
+},
+{
+"id": 227,
+"ref": "REF-01032",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "1.2",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "ramp; 0.9 m is enough if it is not longer than 5 m or if there are two ramps on the same route, and inside homes (3.3.6); ramps of a bridge or underpass for pedestrians at least 1.5 m (1.7.1)",
+"where": "Decreto-Lei 163/2006, Annex, item 2.5.4",
+"quote": "As rampas devem possuir uma largura não inferior a 1,2 m, excepto nas seguintes situações:",
+"english": "Ramps shall have a width of not less than 1.2 m, except in the following situations:",
+"groups": [
+"MOB (carried): None"
+]
+},
+{
+"id": 4285,
+"ref": "REF-01032",
+"subject": "step-free alternative to stairs",
+"definition": "A ramp, lift, platform lift, stairlift or stair-climbing aid provided beside a stair or step.",
+"value": "Ter rampas alternativas",
+"role": "claim",
+"setting": "stairs of a bridge or underpass for pedestrians; where ramps that meet section 1.5 are not feasible, lifts or platform lifts instead (1.7.2)",
+"where": "Anexo, 1.7.3 5), PDF p. 8",
+"quote": "5) Ter rampas alternativas.",
+"english": "5) Have alternative ramps.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4288,
+"ref": "REF-01032",
+"subject": "main entrance",
+"definition": "That the entrance most people use is the one a disabled person can use.",
+"value": "o percurso acessível deve coincidir com o percurso dos restantes utilizadores",
+"role": "claim",
+"setting": "building that is built or rebuilt; in an extension, alteration or repair the accessible route may differ, for instance by another entrance (2.1.4)",
+"where": "Anexo, 2.1.3, PDF p. 8",
+"quote": "No caso de edifícios sujeitos a obras de construção ou reconstrução, o percurso acessível deve coincidir com o percurso dos restantes utilizadores.",
+"english": "In buildings that are being built or rebuilt, the accessible route must be the same as the route of the other users.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4292,
+"ref": "REF-01032",
+"subject": "stair flight width",
+"definition": "Clear width of a flight of steps, between walls or between handrails.",
+"value": "1.2",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians; at least 1.5 m on a bridge or underpass (1.7.3); 1 m inside homes, for stairs to habitable rooms without a ramp or lift beside them (3.3.5)",
+"where": "Anexo, 2.4.1, PDF p. 9",
+"quote": "A largura dos lanços, patins e patamares das escadas não deve ser inferior a 1,2 m.",
+"english": "The width of the flights, intermediate landings and landings of stairs must not be less than 1.2 m.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4293,
+"ref": "REF-01032",
+"subject": "landing length",
+"definition": "Usable length of a level landing, measured in the direction of travel.",
+"value": "1.2",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians, landing at the top and foot, in the direction of movement",
+"where": "Anexo, 2.4.2 1), PDF p. 9",
+"quote": "Patamares superiores e inferiores com uma profundidade, medida no sentido do movimento, não inferior a 1,2 m;",
+"english": "Upper and lower landings with a depth, measured in the direction of movement, of not less than 1.2 m;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4294,
+"ref": "REF-01032",
+"subject": "landing length",
+"definition": "Usable length of a level landing, measured in the direction of travel.",
+"value": "0.7",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians, landing between flights, in the direction of movement; asked for where the stairs climb more than 2.4 m (1.5 m on a bridge or underpass, 1.7.3)",
+"where": "Anexo, 2.4.2 2), PDF p. 9",
+"quote": "Patins intermédios com uma profundidade, medida no sentido do movimento, não inferior a 0,7 m, se os desníveis a vencer, medidos na vertical entre o pavimento imediatamente anterior ao primeiro degrau e o cobertor do degrau superior, forem superiores a 2,4 m.",
+"english": "Intermediate landings with a depth, measured in the direction of movement, of not less than 0.7 m, if the differences in level to be climbed, measured vertically between the floor just before the first step and the tread of the top step, are more than 2.4 m.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4295,
+"ref": "REF-01032",
+"subject": "height climbed by a stair between landings",
+"definition": "Height that a stair gains between one level landing and the next.",
+"value": "2.4",
+"unit": "m",
+"comparator": "<=",
+"role": "claim",
+"setting": "stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians, landing between flights; a landing is asked for beyond this height; on a bridge or underpass beyond 1.5 m (1.7.3)",
+"where": "Anexo, 2.4.2 2), PDF p. 9",
+"quote": "Patins intermédios com uma profundidade, medida no sentido do movimento, não inferior a 0,7 m, se os desníveis a vencer, medidos na vertical entre o pavimento imediatamente anterior ao primeiro degrau e o cobertor do degrau superior, forem superiores a 2,4 m.",
+"english": "Intermediate landings with a depth, measured in the direction of movement, of not less than 0.7 m, if the differences in level to be climbed, measured vertically between the floor just before the first step and the tread of the top step, are more than 2.4 m.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4296,
+"ref": "REF-01032",
+"subject": "stair tread depth",
+"definition": "Depth of a step in the direction of travel, on which the foot is placed.",
+"value": "0.28",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians; the first step may differ if twice the riser plus the tread stays the same; in curved parts over at least two thirds of the width (2.4.5); stairs in the street also keep the pairs of 1.3.1 2)",
+"where": "Anexo, 2.4.3 1), PDF p. 9",
+"quote": "Uma profundidade (cobertor) não inferior a 0,28 m;",
+"english": "A depth (tread) of not less than 0.28 m;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4297,
+"ref": "REF-01032",
+"subject": "stair riser height",
+"definition": "Height of one step, from tread to tread.",
+"value": "0.18",
+"unit": "m",
+"comparator": "<=",
+"role": "claim",
+"setting": "stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians; the first step may differ if twice the riser plus the tread stays the same; at most 0.16 m on a bridge or underpass (1.7.3); stairs in the street also keep the pairs of 1.3.1 2)",
+"where": "Anexo, 2.4.3 2), PDF p. 9",
+"quote": "Uma altura (espelho) não superior a 0,18 m;",
+"english": "A height (riser) of not more than 0.18 m;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4298,
+"ref": "REF-01032",
+"subject": "stair",
+"definition": "A flight of steps by which a level difference is climbed on foot.",
+"value": "constantes ao longo de cada lanço",
+"role": "claim",
+"setting": "stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians, the first step excepted if twice the riser plus the tread stays the same (2.4.4)",
+"where": "Anexo, 2.4.3 3), PDF p. 9",
+"quote": "As dimensões do cobertor e do espelho constantes ao longo de cada lanço;",
+"english": "The dimensions of the tread and riser constant along each flight;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4299,
+"ref": "REF-01032",
+"subject": "step marking width",
+"definition": "Width of the contrasting strip that marks the edge of a step, on the tread or on the riser.",
+"value": "0.04",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians, strip against slipping let into each step at the nosing",
+"where": "Anexo, 2.4.3 5), PDF p. 9",
+"quote": "Faixas antiderrapantes e de sinalização visual com uma largura não inferior a 0,04 m e encastradas junto ao focinho dos degraus.",
+"english": "Anti-slip and visual marking strips with a width of not less than 0.04 m, set in beside the nosing of the steps.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4300,
+"ref": "REF-01032",
+"subject": "stair",
+"definition": "A flight of steps by which a level difference is climbed on foot.",
+"value": "uma profundidade do degrau não inferior ao especificado no n.o 2.4.3 em pelo menos dois terços da largura da escada",
+"role": "claim",
+"setting": "curved part of the stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians, over at least two thirds of the width of the stairs",
+"where": "Anexo, 2.4.5, PDF p. 9",
+"quote": "se as escadas tiverem troços curvos, deve garantir-se uma profundidade do degrau não inferior ao especificado no n.o 2.4.3 em pelo menos dois terços da largura da escada.",
+"english": "if the stairs have curved parts, a step depth of not less than that specified in no. 2.4.3 must be ensured over at least two thirds of the width of the stairs.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4301,
+"ref": "REF-01032",
+"subject": "stair",
+"definition": "A flight of steps by which a level difference is climbed on foot.",
+"value": "não devem possuir elementos salientes nos planos de concordância entre o espelho e o cobertor",
+"role": "claim",
+"setting": "steps of the stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians",
+"where": "Anexo, 2.4.6, PDF p. 9",
+"quote": "Os degraus das escadas não devem possuir elementos salientes nos planos de concordância entre o espelho e o cobertor.",
+"english": "The steps of stairs must not have elements that stand out where the riser meets the tread.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4302,
+"ref": "REF-01032",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"value": "devem possuir corrimãos de ambos os lados",
+"role": "claim",
+"setting": "stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians, that climb more than 0.4 m; more rails on wide stairs in the street (1.3.1 3))",
+"where": "Anexo, 2.4.8, PDF p. 9",
+"quote": "As escadas que vencerem desníveis superiores a 0,4 m devem possuir corrimãos de ambos os lados.",
+"english": "Stairs that climb differences in level of more than 0.4 m must have handrails on both sides.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4303,
+"ref": "REF-01032",
+"subject": "handrail height",
+"definition": "Vertical height of the top of a handrail above the stair nosing or walking surface.",
+"value": "0.85 to 0.9",
+"unit": "m",
+"comparator": "between",
+"role": "claim",
+"setting": "handrail of the stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians, from the nosing to the top of the rail",
+"where": "Anexo, 2.4.9 1), PDF p. 9",
+"quote": "A altura dos corrimãos, medida verticalmente entre o focinho dos degraus e o bordo superior do elemento preensível, deve estar compreendida entre 0,85 m e 0,9 m;",
+"english": "The height of the handrails, measured vertically between the nosing of the steps and the upper edge of the graspable element, must be between 0.85 m and 0.9 m;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4304,
+"ref": "REF-01032",
+"subject": "handrail extension",
+"definition": "Horizontal length by which a handrail runs on beyond the first and last step or the ends of a ramp.",
+"value": "0.3",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "handrail of the stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians, level, beyond the last step at the top",
+"where": "Anexo, 2.4.9 2), PDF p. 9",
+"quote": "No topo da escada os corrimãos devem prolongar-se pelo menos 0,3 m para além do último degrau do lanço, sendo esta extensão paralela ao piso;",
+"english": "At the top of the stairs the handrails must run on at least 0.3 m beyond the last step of the flight, this extension being parallel to the floor;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4305,
+"ref": "REF-01032",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"value": "prolongar-se para além do primeiro degrau do lanço numa extensão igual à dimensão do cobertor",
+"role": "claim",
+"setting": "handrail of the stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians, beyond the first step at the foot, sloping on",
+"where": "Anexo, 2.4.9 3), PDF p. 9",
+"quote": "Na base da escada os corrimãos devem prolongar-se para além do primeiro degrau do lanço numa extensão igual à dimensão do cobertor mantendo a inclinação da escada;",
+"english": "At the foot of the stairs the handrails must run on beyond the first step of the flight by a length equal to the tread, keeping the slope of the stairs;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4306,
+"ref": "REF-01032",
+"subject": "handrail",
+"definition": "A rail along a stair, ramp or route, held for support and guidance.",
+"value": "contínuos ao longo dos vários lanços da escada",
+"role": "claim",
+"setting": "handrail of the stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians",
+"where": "Anexo, 2.4.9 4), PDF p. 9",
+"quote": "Os corrimãos devem ser contínuos ao longo dos vários lanços da escada.",
+"english": "The handrails must be continuous along the several flights of the stairs.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4307,
+"ref": "REF-01032",
+"subject": "contrast of a surface or edge with the floor beside it",
+"definition": "A kerb, strip or patch of paving differs in colour or texture from the floor beside it, so that it is seen or felt.",
+"value": "claramente assinalados com um material de revestimento de textura diferente e cor contrastante com o restante piso",
+"role": "claim",
+"setting": "buildings and, by 1.3.1, streets; single steps and stairs of fewer than three steps, where they cannot be avoided",
+"where": "Anexo, 2.4.10, PDF p. 9",
+"quote": "É recomendável que não existam degraus isolados nem escadas constituídas por menos de três degraus, contados pelo número de espelhos; quando isto não for possível, os degraus devem estar claramente assinalados com um material de revestimento de textura diferente e cor contrastante com o restante piso.",
+"english": "It is recommended that there be no single steps or stairs of fewer than three steps, counted by the number of risers; when this is not possible, the steps must be clearly marked with a surfacing material of different texture and of a colour that contrasts with the rest of the floor.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4308,
+"ref": "REF-01032",
+"subject": "step-free alternative to stairs",
+"definition": "A ramp, lift, platform lift, stairlift or stair-climbing aid provided beside a stair or step.",
+"value": "complementadas por rampas, ascensores ou plataformas elevatórias",
+"role": "claim",
+"setting": "buildings and, by 1.3.1, streets, where a change of level cannot be avoided",
+"where": "Anexo, 2.4.11, PDF p. 9",
+"quote": "É recomendável que não existam escadas, mas quando uma mudança de nível for inevitável, podem existir escadas se forem complementadas por rampas, ascensores ou plataformas elevatórias.",
+"english": "It is recommended that there be no stairs, but when a change of level is unavoidable, there may be stairs if they are complemented by ramps, lifts or lifting platforms.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4312,
+"ref": "REF-01032",
+"subject": "ramp gradient",
+"definition": "Slope of an accessible ramp expressed as ratio or percentage",
+"value": "10",
+"unit": "%",
+"comparator": "<=",
+"role": "claim",
+"setting": "building that is altered or repaired, where want of room rules out a slope of 8 %; ramp not longer than 2 m and climbing not more than 0.2 m; interpolation between the cases of 2.5.2 allowed",
+"where": "Anexo, 2.5.2 1), PDF p. 9",
+"quote": "Ter uma inclinação não superior a 10%, vencer um desnível não superior a 0,2 m e ter uma projecção horizontal não superior a 2 m;",
+"english": "Have a slope of not more than 10%, climb a difference in level of not more than 0.2 m and have a horizontal projection of not more than 2 m;",
+"groups": [
+"MOB (context): Concerns the effort of moving a wheelchair or of walking with difficulty over a slope"
+]
+},
+{
+"id": 4319,
+"ref": "REF-01032",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "0.9",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "ramp of a horizontal length of not more than 5 m; not for ramps of a bridge or underpass for pedestrians, at least 1.5 m (1.7.1)",
+"where": "Anexo, 2.5.4, PDF p. 10",
+"quote": "Se as rampas tiverem uma projecção horizontal não superior a 5 m, podem ter uma largura não inferior a 0,9 m;",
+"english": "If the ramps have a horizontal projection of not more than 5 m, they may have a width of not less than 0.9 m;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4320,
+"ref": "REF-01032",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "0.9",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "two ramps on the same route; not for ramps of a bridge or underpass for pedestrians, at least 1.5 m (1.7.1)",
+"where": "Anexo, 2.5.4, PDF p. 10",
+"quote": "Se existirem duas rampas para o mesmo percurso, podem ter uma largura não inferior a 0,9 m.",
+"english": "If there are two ramps for the same route, they may have a width of not less than 0.9 m.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4326,
+"ref": "REF-01032",
+"subject": "handrail height",
+"definition": "Vertical height of the top of a handrail above the stair nosing or walking surface.",
+"value": "0.85 to 0.95",
+"unit": "m",
+"comparator": "between",
+"role": "claim",
+"setting": "handrail of a ramp, from the floor of the ramp to the top of the rail; slope of not more than 6 %, one rail at least; ramps of a bridge or underpass for pedestrians (1.7.1) and ramps into a swimming pool (3.4.6) need double rails at 0.75 and 0.9 m",
+"where": "Anexo, 2.5.9, PDF p. 10",
+"quote": "Em rampas com uma inclinação não superior a 6%, o corrimão deve ter pelo menos um elemento preênsil a uma altura compreendida entre 0,85 m e 0,95 m; em rampas com uma inclinação superior a 6%, o corrimão deve ser duplo, com um elemento preênsil a uma altura compreendida entre 0,7 m e 0,75 m e outro a uma altura compreendida entre 0,9 m e 0,95 m;",
+"english": "On ramps with a slope of not more than 6%, the handrail must have at least one graspable element at a height between 0.85 m and 0.95 m; on ramps with a slope of more than 6%, the handrail must be double, with one graspable element at a height between 0.7 m and 0.75 m and another at a height between 0.9 m and 0.95 m;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold",
+"LPA (context): Concerns people of short stature, who reach and see less high"
+],
+"relations": [
+{
+"relation": "condition_on",
+"to_extraction_id": 109
+}
+]
+},
+{
+"id": 4334,
+"ref": "REF-01032",
+"subject": "dimensions of the lift cars",
+"definition": "Clear width or depth of a lift car.",
+"value": "1.1",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "lift car, between the panels of its structure; linings up to 0.015 m thick may stand out from them (2.6.3); width",
+"where": "Anexo, 2.6.2 1), PDF p. 10",
+"quote": "Possuir cabinas com dimensões interiores, medidas entre os painéis da estrutura da cabina, não inferiores a 1,1 m de largura por 1,4 m de profundidade;",
+"english": "Have cars with inner dimensions, measured between the panels of the structure of the car, of not less than 1.1 m in width by 1.4 m in depth;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4335,
+"ref": "REF-01032",
+"subject": "dimensions of the lift cars",
+"definition": "Clear width or depth of a lift car.",
+"value": "1.4",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "lift car, between the panels of its structure; linings up to 0.015 m thick may stand out from them (2.6.3); depth",
+"where": "Anexo, 2.6.2 1), PDF p. 10",
+"quote": "Possuir cabinas com dimensões interiores, medidas entre os painéis da estrutura da cabina, não inferiores a 1,1 m de largura por 1,4 m de profundidade;",
+"english": "Have cars with inner dimensions, measured between the panels of the structure of the car, of not less than 1.1 m in width by 1.4 m in depth;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4346,
+"ref": "REF-01032",
+"subject": "alarm in a lift",
+"definition": "The device in a lift car with which a person who is stuck calls for help.",
+"value": "um botão de alarme e outro de paragem de emergência",
+"role": "claim",
+"setting": "inside a lift car",
+"where": "Anexo, 2.6.5 3), PDF p. 10",
+"quote": "Possuir um botão de alarme e outro de paragem de emergência localizados no interior das cabinas.",
+"english": "Have an alarm button and an emergency stop button inside the cars.",
+"groups": [
+"MOB (context): Concerns people who cannot leave a lift that has stopped by any other way || CORRECTED 2026-12-25 by session_2026-12-25-research-run-14-eu-fr: rewritten: The reason given did not fit an alarm (second reader)."
+]
+},
+{
+"id": 4363,
+"ref": "REF-01032",
+"subject": "room to come close in a wheelchair",
+"definition": "That there is floor space before a bath, counter or machine, or inside a room, in which a wheelchair user comes close or turns; no size is given.",
+"value": "de um dos lados e na parte frontal da sanita",
+"role": "claim",
+"setting": "accessible toilet for general use, where people with reduced mobility are not expected to use it often (else both sides, 2.9.4 4)); size as in 4.1.1",
+"where": "Anexo, 2.9.4 2), PDF p. 11",
+"quote": "Devem existir zonas livres, que satisfaçam ao especificado no n.o 4.1.1, de um dos lados e na parte frontal da sanita;",
+"english": "There must be free zones, meeting no. 4.1.1, on one of the sides and in front of the toilet;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 4366,
+"ref": "REF-01032",
+"subject": "length of a grab rail",
+"definition": "Length of a grab rail, or how far it reaches out from the wall it is fixed to.",
+"value": "0.80",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "rails at an accessible toilet, first of two layouts: a folding rail on each side; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)",
+"where": "Anexo, 2.9.4 5), 1.º quadro, PDF p. 11",
+"quote": "A≥ ≤B≤ ≤C≤ 0,80 0,35-0,40 0,70-0,75",
+"english": "A≥ ≤B≤ ≤C≤ 0.80 0.35-0.40 0.70-0.75",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 4367,
+"ref": "REF-01032",
+"subject": "centreline of the water closet",
+"definition": "Distance of a support rail from the middle line of the toilet.",
+"value": "0.35 to 0.40",
+"unit": "m",
+"comparator": "between",
+"role": "claim",
+"setting": "rails at an accessible toilet, first of two layouts: a folding rail on each side; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)",
+"where": "Anexo, 2.9.4 5), 1.º quadro, PDF p. 11",
+"quote": "A≥ ≤B≤ ≤C≤ 0,80 0,35-0,40 0,70-0,75",
+"english": "A≥ ≤B≤ ≤C≤ 0.80 0.35-0.40 0.70-0.75",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 4368,
+"ref": "REF-01032",
+"subject": "grab bar height",
+"definition": "The height above the floor at which a support rail beside a toilet or urinal, or in a shower or bath, is fixed. Of an upright rail it is the height of the lower end, unless the row says otherwise; how far up such a rail reaches is not filed here.",
+"value": "0.70 to 0.75",
+"unit": "m",
+"comparator": "between",
+"role": "claim",
+"setting": "rails at an accessible toilet, first of two layouts: a folding rail on each side; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)",
+"where": "Anexo, 2.9.4 5), 1.º quadro, PDF p. 11",
+"quote": "A≥ ≤B≤ ≤C≤ 0,80 0,35-0,40 0,70-0,75",
+"english": "A≥ ≤B≤ ≤C≤ 0.80 0.35-0.40 0.70-0.75",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 4369,
+"ref": "REF-01032",
+"subject": "length of a grab rail",
+"definition": "Length of a grab rail, or how far it reaches out from the wall it is fixed to.",
+"value": "0.80",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "rails at an accessible toilet, second of two layouts: one rail on the side wall, one on the wall behind; each of the two rails; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)",
+"where": "Anexo, 2.9.4 5), 2.º quadro, PDF p. 11",
+"quote": "A≥ B≥ C≥ D≤ ≤E≤ ≤F≤ 0,80 0,80 0,30 0,30 0,40-0,45 0,70-0,75",
+"english": "A≥ B≥ C≥ D≤ ≤E≤ ≤F≤ 0.80 0.80 0.30 0.30 0.40-0.45 0.70-0.75",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 4371,
+"ref": "REF-01032",
+"subject": "grab bar height",
+"definition": "The height above the floor at which a support rail beside a toilet or urinal, or in a shower or bath, is fixed. Of an upright rail it is the height of the lower end, unless the row says otherwise; how far up such a rail reaches is not filed here.",
+"value": "0.70 to 0.75",
+"unit": "m",
+"comparator": "between",
+"role": "claim",
+"setting": "rails at an accessible toilet, second of two layouts: one rail on the side wall, one on the wall behind; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)",
+"where": "Anexo, 2.9.4 5), 2.º quadro, PDF p. 11",
+"quote": "A≥ B≥ C≥ D≤ ≤E≤ ≤F≤ 0,80 0,80 0,30 0,30 0,40-0,45 0,70-0,75",
+"english": "A≥ B≥ C≥ D≤ ≤E≤ ≤F≤ 0.80 0.80 0.30 0.30 0.40-0.45 0.70-0.75",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 4373,
+"ref": "REF-01032",
+"subject": "dimensions of a bathroom or toilet room",
+"definition": "Length or width of a bathroom or toilet room between its walls.",
+"value": "1.6",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "cubicle with an accessible toilet; width, along the wall on which the toilet stands; where people with reduced mobility are expected to use it often, 2.2 by 2.2 m (2.9.6)",
+"where": "Anexo, 2.9.5 1), PDF p. 11",
+"quote": "O espaço interior deve ter dimensões não inferiores a 1,6 m de largura (parede em que está instalada a sanita) por 1,7 m de comprimento;",
+"english": "The inner space must have dimensions of not less than 1.6 m in width (wall on which the toilet is installed) by 1.7 m in length;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4374,
+"ref": "REF-01032",
+"subject": "dimensions of a bathroom or toilet room",
+"definition": "Length or width of a bathroom or toilet room between its walls.",
+"value": "1.7",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "cubicle with an accessible toilet; length; where people with reduced mobility are expected to use it often, 2.2 by 2.2 m (2.9.6)",
+"where": "Anexo, 2.9.5 1), PDF p. 11",
+"quote": "O espaço interior deve ter dimensões não inferiores a 1,6 m de largura (parede em que está instalada a sanita) por 1,7 m de comprimento;",
+"english": "The inner space must have dimensions of not less than 1.6 m in width (wall on which the toilet is installed) by 1.7 m in length;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4375,
+"ref": "REF-01032",
+"subject": "room to come close in a wheelchair",
+"definition": "That there is floor space before a bath, counter or machine, or inside a room, in which a wheelchair user comes close or turns; no size is given.",
+"value": "deve ser possível inscrever uma zona de manobra para rotação de 180°",
+"role": "claim",
+"setting": "cubicle with an accessible toilet, after the fixtures are in; size as in 4.4.1; where people with reduced mobility are expected to use it often, 360° (2.9.6)",
+"where": "Anexo, 2.9.5 3), PDF p. 11",
+"quote": "No espaço que permanece livre após a instalação dos aparelhos sanitários deve ser possível inscrever uma zona de manobra para rotação de 180°.",
+"english": "In the space that remains free after the sanitary fixtures are installed it must be possible to inscribe a manoeuvring zone for a 180° rotation.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4381,
+"ref": "REF-01032",
+"subject": "length of a grab rail",
+"definition": "Length of a grab rail, or how far it reaches out from the wall it is fixed to.",
+"value": "0.60",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "rails at an accessible bath with the seat inside it; rail on the long wall; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)",
+"where": "Anexo, 2.9.7 6), 1.º quadro, PDF p. 12",
+"quote": "A≥ B≥ C≥ D≤ E≤ ≤F≤ ≤G≤ 0,60 0,60 0,30 0,30 0,60 0,20-0,25 0,85-0,90",
+"english": "A≥ B≥ C≥ D≤ E≤ ≤F≤ ≤G≤ 0.60 0.60 0.30 0.30 0.60 0.20-0.25 0.85-0.90",
+"groups": [
+"MOB (context): Concerns people who move over from a wheelchair to a bath, shower or bench"
+]
+},
+{
+"id": 4382,
+"ref": "REF-01032",
+"subject": "above the bathtub rim",
+"definition": "Height of a grab rail, or of its lower end, above the rim of a bath.",
+"value": "0.20 to 0.25",
+"unit": "m",
+"comparator": "between",
+"role": "claim",
+"setting": "rails at an accessible bath with the seat inside it; lower rail; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)",
+"where": "Anexo, 2.9.7 6), 1.º quadro, PDF p. 12",
+"quote": "A≥ B≥ C≥ D≤ E≤ ≤F≤ ≤G≤ 0,60 0,60 0,30 0,30 0,60 0,20-0,25 0,85-0,90",
+"english": "A≥ B≥ C≥ D≤ E≤ ≤F≤ ≤G≤ 0.60 0.60 0.30 0.30 0.60 0.20-0.25 0.85-0.90",
+"groups": [
+"MOB (context): Concerns people who move over from a wheelchair to a bath, shower or bench"
+]
+},
+{
+"id": 4383,
+"ref": "REF-01032",
+"subject": "grab bar height",
+"definition": "The height above the floor at which a support rail beside a toilet or urinal, or in a shower or bath, is fixed. Of an upright rail it is the height of the lower end, unless the row says otherwise; how far up such a rail reaches is not filed here.",
+"value": "0.85 to 0.90",
+"unit": "m",
+"comparator": "between",
+"role": "claim",
+"setting": "rails at an accessible bath with the seat inside it; upper rail; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)",
+"where": "Anexo, 2.9.7 6), 1.º quadro, PDF p. 12",
+"quote": "A≥ B≥ C≥ D≤ E≤ ≤F≤ ≤G≤ 0,60 0,60 0,30 0,30 0,60 0,20-0,25 0,85-0,90",
+"english": "A≥ B≥ C≥ D≤ E≤ ≤F≤ ≤G≤ 0.60 0.60 0.30 0.30 0.60 0.20-0.25 0.85-0.90",
+"groups": [
+"MOB (context): Concerns people who move over from a wheelchair to a bath, shower or bench"
+]
+},
+{
+"id": 4384,
+"ref": "REF-01032",
+"subject": "length of a grab rail",
+"definition": "Length of a grab rail, or how far it reaches out from the wall it is fixed to.",
+"value": "1.20",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "rails at an accessible bath with the seat on a platform at its end; rail on the long wall; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)",
+"where": "Anexo, 2.9.7 6), 2.º quadro, PDF p. 12",
+"quote": "A≥ B≥ C≥ D≤ E≤ ≤F≤ ≤G≤ 0,60 1,20 0,30 0,30 0,45 0,20-0,25 0,85-0,95",
+"english": "A≥ B≥ C≥ D≤ E≤ ≤F≤ ≤G≤ 0.60 1.20 0.30 0.30 0.45 0.20-0.25 0.85-0.95",
+"groups": [
+"MOB (context): Concerns people who move over from a wheelchair to a bath, shower or bench"
+]
+},
+{
+"id": 4385,
+"ref": "REF-01032",
+"subject": "above the bathtub rim",
+"definition": "Height of a grab rail, or of its lower end, above the rim of a bath.",
+"value": "0.20 to 0.25",
+"unit": "m",
+"comparator": "between",
+"role": "claim",
+"setting": "rails at an accessible bath with the seat on a platform at its end; lower rail; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)",
+"where": "Anexo, 2.9.7 6), 2.º quadro, PDF p. 12",
+"quote": "A≥ B≥ C≥ D≤ E≤ ≤F≤ ≤G≤ 0,60 1,20 0,30 0,30 0,45 0,20-0,25 0,85-0,95",
+"english": "A≥ B≥ C≥ D≤ E≤ ≤F≤ ≤G≤ 0.60 1.20 0.30 0.30 0.45 0.20-0.25 0.85-0.95",
+"groups": [
+"MOB (context): Concerns people who move over from a wheelchair to a bath, shower or bench"
+]
+},
+{
+"id": 4386,
+"ref": "REF-01032",
+"subject": "grab bar height",
+"definition": "The height above the floor at which a support rail beside a toilet or urinal, or in a shower or bath, is fixed. Of an upright rail it is the height of the lower end, unless the row says otherwise; how far up such a rail reaches is not filed here.",
+"value": "0.85 to 0.95",
+"unit": "m",
+"comparator": "between",
+"role": "claim",
+"setting": "rails at an accessible bath with the seat on a platform at its end; upper rail; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)",
+"where": "Anexo, 2.9.7 6), 2.º quadro, PDF p. 12",
+"quote": "A≥ B≥ C≥ D≤ E≤ ≤F≤ ≤G≤ 0,60 1,20 0,30 0,30 0,45 0,20-0,25 0,85-0,95",
+"english": "A≥ B≥ C≥ D≤ E≤ ≤F≤ ≤G≤ 0.60 1.20 0.30 0.30 0.45 0.20-0.25 0.85-0.95",
+"groups": [
+"MOB (context): Concerns people who move over from a wheelchair to a bath, shower or bench"
+]
+},
+{
+"id": 4387,
+"ref": "REF-01032",
+"subject": "level-access shower",
+"definition": "A shower whose floor lies level with the bathroom floor, with no tray edge to step over.",
+"value": "A entrada para o interior da base de duche da pessoa na sua cadeira de rodas",
+"role": "claim",
+"setting": "accessible shower; one of two ways of use, at least one of which must be possible, the other being to move over to a seat inside it",
+"where": "Anexo, 2.9.8, PDF p. 12",
+"quote": "As bases de duche acessíveis devem permitir pelo menos uma das seguintes formas de utilização por uma pessoa em cadeira de rodas: 1) A entrada para o interior da base de duche da pessoa na sua cadeira de rodas; 2) A transferência da pessoa em cadeira de rodas para um assento existente no interior da base de duche.",
+"english": "Accessible shower trays must allow at least one of the following ways of use by a person in a wheelchair: 1) the person's entry into the shower tray in their wheelchair; 2) the transfer of the person in a wheelchair to a seat inside the shower tray.",
+"groups": [
+"MOB (named_in_text): pessoa em cadeira de rodas"
+]
+},
+{
+"id": 4392,
+"ref": "REF-01032",
+"subject": "length of a grab rail",
+"definition": "Length of a grab rail, or how far it reaches out from the wall it is fixed to.",
+"value": "0.70",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "rails in a shower entered by moving over to a seat; longer of the two rails; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)",
+"where": "Anexo, 2.9.9 5), PDF p. 12",
+"quote": "A≥ B≥ ≤C≤ 0,70 0,40 0,70-0,75",
+"english": "A≥ B≥ ≤C≤ 0.70 0.40 0.70-0.75",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 4393,
+"ref": "REF-01032",
+"subject": "length of a grab rail",
+"definition": "Length of a grab rail, or how far it reaches out from the wall it is fixed to.",
+"value": "0.40",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "rails in a shower entered by moving over to a seat; shorter of the two rails; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)",
+"where": "Anexo, 2.9.9 5), PDF p. 12",
+"quote": "A≥ B≥ ≤C≤ 0,70 0,40 0,70-0,75",
+"english": "A≥ B≥ ≤C≤ 0.70 0.40 0.70-0.75",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 4394,
+"ref": "REF-01032",
+"subject": "grab bar height",
+"definition": "The height above the floor at which a support rail beside a toilet or urinal, or in a shower or bath, is fixed. Of an upright rail it is the height of the lower end, unless the row says otherwise; how far up such a rail reaches is not filed here.",
+"value": "0.70 to 0.75",
+"unit": "m",
+"comparator": "between",
+"role": "claim",
+"setting": "rails in a shower entered by moving over to a seat; other shapes, sizes and places allowed if the gripping surfaces are where defined or if proven to suit the users better (2.9.16)",
+"where": "Anexo, 2.9.9 5), PDF p. 12",
+"quote": "A≥ B≥ ≤C≤ 0,70 0,40 0,70-0,75",
+"english": "A≥ B≥ ≤C≤ 0.70 0.40 0.70-0.75",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 4401,
+"ref": "REF-01032",
+"subject": "length of a grab rail",
+"definition": "Length of a grab rail, or how far it reaches out from the wall it is fixed to.",
+"value": "0.70",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "rails in a shower that a wheelchair enters; shorter of the two rails; another shape, size, fixing or place is allowed if the gripping surfaces lie where defined or it is proven to suit the users better (2.9.16)",
+"where": "Anexo, 2.9.10 6), PDF p. 13",
+"quote": "A≥ B≥ ≤C≤ 0,70 1,00 0,85-0,95",
+"english": "A≥ B≥ ≤C≤ 0.70 1.00 0.85-0.95",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 4402,
+"ref": "REF-01032",
+"subject": "length of a grab rail",
+"definition": "Length of a grab rail, or how far it reaches out from the wall it is fixed to.",
+"value": "1.00",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "rails in a shower that a wheelchair enters; longer of the two rails; another shape, size, fixing or place is allowed if the gripping surfaces lie where defined or it is proven to suit the users better (2.9.16)",
+"where": "Anexo, 2.9.10 6), PDF p. 13",
+"quote": "A≥ B≥ ≤C≤ 0,70 1,00 0,85-0,95",
+"english": "A≥ B≥ ≤C≤ 0.70 1.00 0.85-0.95",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 4403,
+"ref": "REF-01032",
+"subject": "grab bar height",
+"definition": "The height above the floor at which a support rail beside a toilet or urinal, or in a shower or bath, is fixed. Of an upright rail it is the height of the lower end, unless the row says otherwise; how far up such a rail reaches is not filed here.",
+"value": "0.85 to 0.95",
+"unit": "m",
+"comparator": "between",
+"role": "claim",
+"setting": "rails in a shower that a wheelchair enters; another shape, size, fixing or place is allowed if the gripping surfaces lie where defined or it is proven to suit the users better (2.9.16)",
+"where": "Anexo, 2.9.10 6), PDF p. 13",
+"quote": "A≥ B≥ ≤C≤ 0,70 1,00 0,85-0,95",
+"english": "A≥ B≥ ≤C≤ 0.70 1.00 0.85-0.95",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 4411,
+"ref": "REF-01032",
+"subject": "grab bar height",
+"definition": "The height above the floor at which a support rail beside a toilet or urinal, or in a shower or bath, is fixed. Of an upright rail it is the height of the lower end, unless the row says otherwise; how far up such a rail reaches is not filed here.",
+"value": "0.75",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "upright rails at an accessible urinal, 0.3 m from its middle line; another shape, size, fixing or place is allowed if the gripping surfaces lie where defined or it is proven to suit the users better (2.9.16)",
+"where": "Anexo, 2.9.12 4), PDF p. 13",
+"quote": "Devem existir barras verticais de apoio, fixadas com um afastamento de 0,3m do eixo do urinol, a uma altura do piso de 0,75 m e com um comprimento não inferior a 0,7m.",
+"english": "There must be vertical support rails, fixed 0.3 m away from the axis of the urinal, at a height above the floor of 0.75 m and with a length of not less than 0.7 m.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4412,
+"ref": "REF-01032",
+"subject": "length of a grab rail",
+"definition": "Length of a grab rail, or how far it reaches out from the wall it is fixed to.",
+"value": "0.7",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "upright rails at an accessible urinal, 0.3 m from its middle line; another shape, size, fixing or place is allowed if the gripping surfaces lie where defined or it is proven to suit the users better (2.9.16)",
+"where": "Anexo, 2.9.12 4), PDF p. 13",
+"quote": "Devem existir barras verticais de apoio, fixadas com um afastamento de 0,3m do eixo do urinol, a uma altura do piso de 0,75 m e com um comprimento não inferior a 0,7m.",
+"english": "There must be vertical support rails, fixed 0.3 m away from the axis of the urinal, at a height above the floor of 0.75 m and with a length of not less than 0.7 m.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4420,
+"ref": "REF-01032",
+"subject": "help call in a toilet room",
+"definition": "A button or cord in a toilet or changing room with which a person who has fallen or cannot get out calls for help.",
+"value": "um alerta luminoso e sonoro",
+"role": "claim",
+"setting": "alarm in an accessible toilet facility",
+"where": "Anexo, 2.9.15 2), PDF p. 13",
+"quote": "Deve disparar um alerta luminoso e sonoro;",
+"english": "It must set off a light and sound alert;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4423,
+"ref": "REF-01032",
+"subject": "grab bar",
+"definition": "Support rail for transfer and balance in bathrooms",
+"value": "Podem ter formas, dimensões, modos de fixação e localizações diferentes das definidas",
+"role": "claim",
+"setting": "support rails beside accessible sanitary fixtures, if their gripping surfaces are in the places defined or it is proven that they suit the needs of the users better",
+"where": "Anexo, 2.9.16 1), PDF p. 13",
+"quote": "Podem ter formas, dimensões, modos de fixação e localizações diferentes das definidas, se possuírem as superfícies de preensão nas localizações definidas ou ser for comprovado que melhor se adequam às necessidades dos utentes;",
+"english": "They may have shapes, dimensions, ways of fixing and places other than those defined, if their gripping surfaces are in the places defined or if it is proven that they suit the needs of the users better;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 4431,
+"ref": "REF-01032",
+"subject": "door width",
+"definition": "Clear opening width of accessible door",
+"value": "0.8",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "changing room or fitting room closed by a curtain, at least one in each set; opening closed by a curtain",
+"where": "Anexo, 2.10.3, PDF p. 14",
+"quote": "por um vão encerrado por uma cortina, o vão deve ter uma largura não inferior a 0,8 m e o espaço interior deve ter dimensões que permitam inscrever uma zona de manobra para rotação de 90o.",
+"english": "through an opening closed by a curtain, the opening must have a width of not less than 0.8 m and the inner space must have dimensions that allow a manoeuvring zone for a 90° rotation.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4448,
+"ref": "REF-01032",
+"subject": "accessible lift",
+"definition": "Elevator meeting accessibility standards",
+"value": "podem não ser instalados meios mecânicos de comunicação vertical alternativos às escadas",
+"role": "claim",
+"setting": "block of homes of fewer than five storeys, one above the other, and of not more than 11.5 m between floors in use; floors for parking, storage and other common use are counted",
+"where": "Anexo, 3.2.1, PDF p. 15",
+"quote": "Nos edifícios de habitação com um número de pisos sobrepostos inferior a cinco, e com uma diferença de cotas entre pisos utilizáveis não superior a 11,5 m, incluindo os pisos destinados a estacionamento, a arrecadações ou a outros espaços de uso comum (exemplo: sala de condóminos), podem não ser instalados meios mecânicos de comunicação vertical alternativos às escadas entre o piso do átrio principal de entrada/saída e os restantes pisos.",
+"english": "In residential buildings with fewer than five storeys one above the other, and with a difference in level between usable floors of not more than 11.5 m, including the floors for parking, storage or other spaces of common use (example: residents' meeting room), mechanical means of vertical movement as an alternative to the stairs between the floor of the main entrance hall and the other floors may be left out.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4453,
+"ref": "REF-01032",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "1.1",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "inside a home; corridors and other ways; 0.9 m is enough on parts not longer than 1.5 m onto which no room door opens at the side",
+"where": "Anexo, 3.3.2, PDF p. 15",
+"quote": "Os corredores e outros espaços de circulação horizontal das habitações devem ter uma largura não inferior a 1,1 m; podem existir troços dos corredores e de outros espaços de circulação horizontal das habitações com uma largura não inferior a 0,9 m, se tiverem uma extensão não superior a 1,5 m e se não derem acesso lateral a portas de compartimentos.",
+"english": "The corridors and other spaces for horizontal movement in homes must have a width of not less than 1.1 m; there may be sections of the corridors and of other spaces for horizontal movement in homes with a width of not less than 0.9 m, if they have a length of not more than 1.5 m and give no side access to doors of rooms.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4467,
+"ref": "REF-01032",
+"subject": "step-free alternative to stairs",
+"definition": "A ramp, lift, platform lift, stairlift or stair-climbing aid provided beside a stair or step.",
+"value": "acessos alternativos às escadas, por ascensores e ou rampas",
+"role": "claim",
+"setting": "school or training building of several floors; in an existing building where this cannot be done, at least one room of each kind must be reachable on the level, by lift or by ramp",
+"where": "Anexo, 3.5.3, PDF p. 16",
+"quote": "Nos edifícios com vários pisos destinados aos formandos devem existir acessos alternativos às escadas, por ascensores e ou rampas;",
+"english": "In buildings with several floors for students there must be means of access other than the stairs, by lifts and/or ramps;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4469,
+"ref": "REF-01032",
+"subject": "wheelchair spaces",
+"definition": "Places in the seating of a hall, cinema or stadium kept for people who stay in their wheelchair.",
+"value": "conforto, segurança, visibilidade e acústica pelo menos equivalentes às dos restantes espectadores",
+"role": "claim",
+"setting": "wheelchair places in a hall; in a building that is altered or repaired they may be grouped if it is not practicable to spread them",
+"where": "Anexo, 3.6.2, PDF p. 16",
+"quote": "Ser distribuídos por vários pontos da sala; 2) Estar localizados numa área de piso horizontal; 3) Proporcionar condições de conforto, segurança, visibilidade e acústica pelo menos equivalentes às dos restantes espectadores;",
+"english": "Be spread over several points of the hall; 2) Be on a level area of floor; 3) Offer conditions of comfort, safety, visibility and acoustics at least equivalent to those of the other spectators;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4482,
+"ref": "REF-01032",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "1.2",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "pedestrian routes along their whole length, free of street furniture, trees, signs and the like; short stretches may be narrower (4.3.3), and handrails and the like may stand up to 0.1 m into it (4.5.4)",
+"where": "Anexo, 4.3.1, PDF p. 17",
+"quote": "Os percursos pedonais devem ter em todo o seu desenvolvimento um canal de circulação contínuo e desimpedido de obstruções com uma largura não inferior a 1,2 m, medida ao nível do pavimento.",
+"english": "Pedestrian routes must have, along their whole length, a continuous channel for movement, clear of obstructions, with a width of not less than 1.2 m, measured at floor level.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4494,
+"ref": "REF-01032",
+"subject": "height of the lowest edge of a protruding object",
+"definition": "Height above the floor of the lowest edge or bar of an object that stands out into a route, low enough for a cane to meet it.",
+"value": "0.7",
+"unit": "m",
+"comparator": "<=",
+"role": "claim",
+"setting": "object fixed to a wall beside a route that stands out more than 0.1 m from the wall",
+"where": "Anexo, 4.6.1, PDF p. 18",
+"quote": "Não devem projectar-se mais de 0,1 m da parede, se o seu limite inferior estiver a uma altura do piso compreendida entre 0,7 m e 2 m; 2) Podem projectar-se a qualquer dimensão, se o seu limite inferior estiver a uma altura do piso não superior a 0,7 m.",
+"english": "They must not stand out more than 0.1 m from the wall, if their lower limit is at a height above the floor of between 0.7 m and 2 m; 2) They may stand out by any amount, if their lower limit is at a height above the floor of not more than 0.7 m.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4496,
+"ref": "REF-01032",
+"subject": "height of the lowest edge of a protruding object",
+"definition": "Height above the floor of the lowest edge or bar of an object that stands out into a route, low enough for a cane to meet it.",
+"value": "0.7",
+"unit": "m",
+"comparator": "<=",
+"role": "claim",
+"setting": "object on a free-standing post or column beside a route that stands out more than 0.3 m from its support",
+"where": "Anexo, 4.6.2, PDF p. 18",
+"quote": "Não devem projectar-se mais de 0,3 m dos suportes, se o seu limite inferior estiver a uma altura do piso compreendida entre 0,7 m e 2 m; 2) Podem projectar-se a qualquer dimensão, se o seu limite inferior estiver a uma altura do piso não superior a 0,7 m.",
+"english": "They must not stand out more than 0.3 m from the supports, if their lower limit is at a height above the floor of between 0.7 m and 2 m; 2) They may stand out by any amount, if their lower limit is at a height above the floor of not more than 0.7 m.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4504,
+"ref": "REF-01032",
+"subject": "cross slope",
+"definition": "Slope of a walking or wheeling surface at right angles to the direction of travel.",
+"value": "2",
+"unit": "%",
+"comparator": "<=",
+"role": "claim",
+"setting": "floors of accessible routes, across the direction of the route",
+"where": "Anexo, 4.7.5, PDF p. 19",
+"quote": "Inferior a 5% na direcção do percurso, com excepção das rampas; 2) Não superior a 2% na direcção transversal ao percurso.",
+"english": "Less than 5% in the direction of the route, except for ramps; 2) Not more than 2% in the direction across the route.",
+"groups": [
+"MOB (context): Concerns the effort of moving a wheelchair or of walking with difficulty over a slope"
+]
+},
+{
+"id": 4509,
+"ref": "REF-01032",
+"subject": "door width",
+"definition": "Clear opening width of accessible door",
+"value": "0.77",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "doors on accessible routes and in homes, from the face of the open leaf to the stop opposite, a hinged leaf open at 90°; entrance doors of buildings are wider (2.2.3); openings more than 0.6 m deep need 1.2 m (4.9.3)",
+"where": "Anexo, 4.9.1, PDF p. 19",
+"quote": "Os vãos de porta devem possuir uma largura útil não inferior a 0,77 m, medida entre a face da folha da porta quando aberta e o batente ou guarnição do lado oposto; se a porta for de batente ou pivotante, deve considerar-se a porta na posição aberta a 90°.",
+"english": "Door openings must have a clear width of not less than 0.77 m, measured between the face of the door leaf when open and the stop or frame on the opposite side; if the door is hinged or pivoted, the door is to be considered in the position open at 90°.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4514,
+"ref": "REF-01032",
+"subject": "handle-side door clearance",
+"definition": "Clear distance beside a door, on its handle side, from the handle to the nearest wall or obstacle.",
+"value": "0.30",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "hinged door; in a building under alteration or conservation works this floor may be missing if the door is made wider (4.9.7); side to which the leaf opens; measured from the edge of the door opening, not from the handle",
+"where": "Anexo, 4.9.6, PDF p. 19",
+"quote": "Porta de batente A ≥ 0,80 m B ≥ 1,10 m C ≥ 1,40 m D ≥ 0,10 m E ≥ 0,30 m F ≥ 0,15 m",
+"english": "Hinged door A ≥ 0.80 m B ≥ 1.10 m C ≥ 1.40 m D ≥ 0.10 m E ≥ 0.30 m F ≥ 0.15 m",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4515,
+"ref": "REF-01032",
+"subject": "handle-side door clearance",
+"definition": "Clear distance beside a door, on its handle side, from the handle to the nearest wall or obstacle.",
+"value": "0.15",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "hinged door; in a building under alteration or conservation works this floor may be missing if the door is made wider (4.9.7); side away from which the leaf opens; measured from the edge of the door opening, not from the handle",
+"where": "Anexo, 4.9.6, PDF p. 19",
+"quote": "Porta de batente A ≥ 0,80 m B ≥ 1,10 m C ≥ 1,40 m D ≥ 0,10 m E ≥ 0,30 m F ≥ 0,15 m",
+"english": "Hinged door A ≥ 0.80 m B ≥ 1.10 m C ≥ 1.40 m D ≥ 0.10 m E ≥ 0.30 m F ≥ 0.15 m",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4516,
+"ref": "REF-01032",
+"subject": "movement space",
+"definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1.40",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "hinged door; in a building under alteration or conservation works this floor may be missing if the door is made wider (4.9.7); depth of floor on the side to which the leaf opens",
+"where": "Anexo, 4.9.6, PDF p. 19",
+"quote": "Porta de batente A ≥ 0,80 m B ≥ 1,10 m C ≥ 1,40 m D ≥ 0,10 m E ≥ 0,30 m F ≥ 0,15 m",
+"english": "Hinged door A ≥ 0.80 m B ≥ 1.10 m C ≥ 1.40 m D ≥ 0.10 m E ≥ 0.30 m F ≥ 0.15 m",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4517,
+"ref": "REF-01032",
+"subject": "movement space",
+"definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1.10",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "hinged door; in a building under alteration or conservation works this floor may be missing if the door is made wider (4.9.7); depth of floor on the other side",
+"where": "Anexo, 4.9.6, PDF p. 19",
+"quote": "Porta de batente A ≥ 0,80 m B ≥ 1,10 m C ≥ 1,40 m D ≥ 0,10 m E ≥ 0,30 m F ≥ 0,15 m",
+"english": "Hinged door A ≥ 0.80 m B ≥ 1.10 m C ≥ 1.40 m D ≥ 0.10 m E ≥ 0.30 m F ≥ 0.15 m",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4518,
+"ref": "REF-01032",
+"subject": "handle-side door clearance",
+"definition": "Clear distance beside a door, on its handle side, from the handle to the nearest wall or obstacle.",
+"value": "0.10",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "sliding door, both sides; in a building under alteration or conservation works this floor may be missing if the door is made wider (4.9.7); measured from the edge of the door opening, not from the handle",
+"where": "Anexo, 4.9.6, PDF p. 19",
+"quote": "Porta de correr A ≥ 0,80 m B ≥ 1,10 m C ≥ 1,10 m D ≥ 0,10 m E ≥ 0,10 m",
+"english": "Sliding door A ≥ 0.80 m B ≥ 1.10 m C ≥ 1.10 m D ≥ 0.10 m E ≥ 0.10 m",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4519,
+"ref": "REF-01032",
+"subject": "movement space",
+"definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1.10",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "sliding door, both sides; in a building under alteration or conservation works this floor may be missing if the door is made wider (4.9.7); depth of floor",
+"where": "Anexo, 4.9.6, PDF p. 19",
+"quote": "Porta de correr A ≥ 0,80 m B ≥ 1,10 m C ≥ 1,10 m D ≥ 0,10 m E ≥ 0,10 m",
+"english": "Sliding door A ≥ 0.80 m B ≥ 1.10 m C ≥ 1.10 m D ≥ 0.10 m E ≥ 0.10 m",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4523,
+"ref": "REF-01032",
+"subject": "handle length",
+"definition": "Length of the handle or pull bar of a door.",
+"value": "0.25",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "hinged door; provision must be made for fitting a fixed horizontal bar 0.8 to 1.1 m above the floor",
+"where": "Anexo, 4.9.11, PDF p. 19",
+"quote": "Em portas de batente deve ser prevista a possibilidade de montar uma barra horizontal fixa a uma altura do piso compreendida entre 0,8 m e 1,1 m e com uma extensão não inferior a 0,25 m.",
+"english": "On hinged doors provision must be made for fitting a fixed horizontal bar at a height above the floor of between 0.8 m and 1.1 m and with a length of not less than 0.25 m.",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 4524,
+"ref": "REF-01032",
+"subject": "door pull bar",
+"definition": "A horizontal bar on a door leaf with which a wheelchair user pulls the door shut.",
+"value": "deve ser prevista a possibilidade de montar uma barra horizontal fixa",
+"role": "claim",
+"setting": "hinged door; provision must be made for fitting a fixed horizontal bar 0.8 to 1.1 m above the floor",
+"where": "Anexo, 4.9.11, PDF p. 19",
+"quote": "Em portas de batente deve ser prevista a possibilidade de montar uma barra horizontal fixa a uma altura do piso compreendida entre 0,8 m e 1,1 m e com uma extensão não inferior a 0,25 m.",
+"english": "On hinged doors provision must be made for fitting a fixed horizontal bar at a height above the floor of between 0.8 m and 1.1 m and with a length of not less than 0.25 m.",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 4534,
+"ref": "REF-01032",
+"subject": "control button size",
+"definition": "Smallest dimension or diameter of a button that a person presses.",
+"value": "0.02",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "buttons, keys and similar controls; excepted where the nature of the equipment makes it necessary or where electrical, communication or other systems are not for the users (4.12.4)",
+"where": "Anexo, 4.12.1 5), PDF p. 20",
+"quote": "Ter pelo menos uma das suas dimensões não inferior a 0,02 m.",
+"english": "Have at least one of their dimensions not less than 0.02 m.",
+"groups": [
+"LMB (context): Concerns people with limited use of their hands, who work a control with little force and no fine grip"
+]
+},
+{
+"id": 4535,
+"ref": "REF-01032",
+"subject": "operable control",
+"definition": "A handle, switch, button, card reader or other part by which a person operates a door, window or device.",
+"value": "uma forma fácil de agarrar com uma mão e que não requeira uma preensão firme ou rodar o pulso",
+"role": "claim",
+"setting": "buttons, keys and similar controls; excepted where the nature of the equipment makes it necessary or where electrical, communication or other systems are not for the users (4.12.4)",
+"where": "Anexo, 4.12.1 3), PDF p. 20",
+"quote": "Ter uma forma fácil de agarrar com uma mão e que não requeira uma preensão firme ou rodar o pulso;",
+"english": "Have a shape that is easy to grasp with one hand and does not require a firm grip or turning the wrist;",
+"groups": [
+"LMB (context): Concerns people with limited use of their hands, who work a control with little force and no fine grip"
+]
+},
+{
+"id": 4536,
+"ref": "REF-01032",
+"subject": "controls that can be felt",
+"definition": "Knobs, keys and switches of an appliance or fitting that are found, told apart and worked by touch, and that answer when they are used.",
+"value": "possuir identificação táctil",
+"role": "claim",
+"setting": "bell buttons, light switches and buttons of lifts and lifting platforms; excepted where the nature of the equipment makes it necessary or where electrical, communication or other systems are not for the users (4.12.4)",
+"where": "Anexo, 4.12.2, PDF p. 20",
+"quote": "Os botões de campainha, os comutadores de luz e os botões do sistema de comando dos ascensores e plataformas elevatórias devem ser indicados por dispositivo luminoso de presença e possuir identificação táctil (exemplos: em alto-relevo ou em braille).",
+"english": "Bell buttons, light switches and the buttons of the control system of lifts and lifting platforms must be shown by a light that marks their presence and have tactile identification (examples: in high relief or in braille).",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4537,
+"ref": "REF-01032",
+"subject": "accessible lift",
+"definition": "Elevator meeting accessibility standards",
+"value": "não devem estar trancados nem dependentes de qualquer tipo de chave ou cartão",
+"role": "claim",
+"setting": "controls of lifts and lifting platforms; excepted where the nature of the equipment makes it necessary or where electrical, communication or other systems are not for the users (4.12.4)",
+"where": "Anexo, 4.12.3, PDF p. 20",
+"quote": "Os sistemas de comando dos ascensores e das plataformas elevatórias não devem estar trancados nem dependentes de qualquer tipo de chave ou cartão.",
+"english": "The control systems of lifts and lifting platforms must not be locked or depend on any kind of key or card.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4542,
+"ref": "REF-01032",
+"subject": "contrast with their background",
+"definition": "Letters or symbols of a sign, key or screen are light on dark or dark on light.",
+"value": "com cores que contrastem com o fundo",
+"role": "claim",
+"setting": "signs",
+"where": "Anexo, 4.14.5, PDF p. 20",
+"quote": "Estar localizada de modo a ser facilmente vista, lida e entendida por um utente de pé ou sentado; 2) Ter uma superfície anti-reflexo; 3) Possuir caracteres e símbolos com cores que contrastem com o fundo;",
+"english": "Be placed so as to be easily seen, read and understood by a user standing or seated; 2) Have an anti-glare surface; 3) Have characters and symbols in colours that contrast with the background;",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4543,
+"ref": "REF-01032",
+"subject": "accessible way round building works",
+"definition": "A way that disabled people can use while works block the usual one, with barriers that can be seen and found by cane.",
+"value": "barreiras devidamente sinalizadas por avisos, cores contrastantes e iluminação nocturna",
+"role": "claim",
+"setting": "works on an accessible route that impair the conditions of accessibility laid down",
+"where": "Anexo, 4.14.4, PDF p. 20",
+"quote": "Se existirem obras nos percursos acessíveis que prejudiquem as condições de acessibilidade definidas, deve ser salvaguardada a integridade das pessoas pela colocação de barreiras devidamente sinalizadas por avisos, cores contrastantes e iluminação nocturna.",
+"english": "If there are works on the accessible routes that impair the conditions of accessibility defined, the safety of people must be protected by placing barriers duly marked by notices, contrasting colours and lighting at night.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4556,
+"ref": "REF-01203",
+"subject": "clear dimensions of the platform",
+"definition": "Clear width or depth of the platform of a lifting platform or a platform stairlift, or width of the plate over which a wheelchair rolls off it.",
+"value": "800",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "lift that raises a wheelchair from a station platform into a train, plate over the gap to the carriage; asked for until boarding is level; width of the plate",
+"where": "Part 1, Level access and boarding aids, PDF p. 10",
+"quote": "The bridging plate overriding the gap between the lift platform and the carriage floor should also have a minimum width of 800 (now it is 760 mm).",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4565,
+"ref": "REF-01203",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "at the bottom of the stairs as well",
+"role": "claim",
+"echo_of": "CEN/TR 17621:2021",
+"setting": "stairs of a railway station; today the regulation asks for tactile warning only at the top",
+"where": "Part 2, Vertical circulation, PDF p. 13",
+"quote": "this requirement should be extended at the bottom of the stairs as well (before the first ascending step)",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4571,
+"ref": "REF-01203",
+"subject": "tactile walking surface indicator",
+"definition": "Ground surface detectable by foot or cane for guidance/warning",
+"value": "installation of TWSI at the top and bottom of escalators and moving walks",
+"role": "claim",
+"setting": "escalators and moving walks of a railway station; asked for only if EN 115-1:2017, which the regulation refers to, does not already require it",
+"where": "Part 2, Vertical circulation, PDF p. 14",
+"quote": "in case this is not included in the referred standard, a new requirement should mandate the installation of TWSI at the top and bottom of escalators and moving walks.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4579,
+"ref": "REF-01203",
+"subject": "Changes in level",
+"definition": "Height of a small step or ridge between two floor surfaces that a wheel or foot crosses on a way, a lift car and its landing included.",
+"value": "0.5",
+"unit": "cm",
+"comparator": "<=",
+"role": "claim",
+"setting": "floors of a railway station, sills and drainage channels included; tactile walking surface indicators excepted; to be studied; recommended, not required",
+"where": "Part 2, Floor surface, PDF p. 16",
+"quote": "only allow tactile walking surface indicators to go beyond the 0,5 cm limit (remove exceptions for thresholds and drainage channels).",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4599,
+"ref": "REF-01203",
+"subject": "help for blind people to cross railway tracks",
+"definition": "Staff, equipment or a way of running trains by which a blind person crosses the tracks of a station safely.",
+"value": "some sort of audio signal should be provided",
+"role": "claim",
+"setting": "crossing over the tracks in a railway station, where crossing lights are provided; given as an example; recommended, not required",
+"where": "Part 2, Track Crossings, PDF p. 20",
+"quote": "if crossing lights are provided, some sort of audio signal should be provided.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4607,
+"ref": "REF-01203",
+"subject": "contrasting line on the floor as a guide",
+"definition": "A line on the floor in a contrasting colour that leads to a place.",
+"value": "lines on the floor to help find platforms, amenities or pick-up points",
+"role": "claim",
+"setting": "railway stations; for people with cognitive or neurodevelopmental disabilities; recommended, not required",
+"where": "Other considerations, PDF p. 40",
+"quote": "This could include clear and intuitive wayfinding systems such as lines on the floor to help find platforms, amenities or pick-up points as well as the provision on easy-to-read formats.",
+"groups": [
+"ID (context): Concerns people for whom much, fast or changing information at once is hard to take in",
+"NDV (context): The heading of the passage names people with cognitive or neurodevelopmental disabilities"
+]
+},
+{
+"id": 4614,
+"ref": "REF-01204",
+"subject": "spoken guide to a place",
+"definition": "A device that tells by voice where a room or facility is or how a building is laid out.",
+"value": "utilisés comme moyens supplémentaires pour fournir des informations",
+"role": "claim",
+"setting": "barrier-free ways of a railway station, beside the tactile paving, not in its place; allowed, not required",
+"where": "2.4.4, PDF p. 14",
+"quote": "Des dispositifs sonores et des inscriptions tactiles, des indications sonores ou des cartes Braille peuvent être utilisés comme moyens supplémentaires pour fournir des informations.",
+"english": "Sound devices and tactile inscriptions, sound indications or Braille maps can be used as additional means of giving information.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4616,
+"ref": "REF-01204",
+"subject": "glazing marking strip width",
+"definition": "Width of the strip that makes a transparent door leaf or wall visible.",
+"value": "100",
+"unit": "mm",
+"comparator": ">=",
+"role": "claim",
+"setting": "glass balustrade in a railway station, handrail or frame that may count as the marking; height of the handrail or frame, in contrast with what is around it",
+"where": "2.4.6, PDF p. 15",
+"quote": "La main courante et l’encadrement des balustrades vitrées peuvent être pris en compte pour répondre aux exigences relatives à ces marquages quand ils sont suffisamment larges (100 mm de hauteur, contraste avec l’environnement dans lequel ils se trouvent).",
+"english": "The handrail and the frame of glazed balustrades may be taken into account to meet the requirements for these markings when they are wide enough (100 mm high, contrast with the surroundings in which they are).",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4627,
+"ref": "REF-01204",
+"subject": "contrast with their background",
+"definition": "Letters or symbols of a sign, key or screen are light on dark or dark on light.",
+"value": "à condition que le contraste reste supérieur à 0,6",
+"role": "claim",
+"setting": "signs with a white symbol in a railway station, where the dark blue ground tends towards black",
+"where": "2.7, PDF p. 35",
+"quote": "Le contraste entre le bleu foncé et le blanc est de 0,6. Un bleu foncé tendant vers le noir est acceptable à condition que le contraste reste supérieur à 0,6.",
+"english": "The contrast between dark blue and white is 0.6. A dark blue tending towards black is acceptable provided that the contrast remains greater than 0.6.",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4629,
+"ref": "REF-01204",
+"subject": "slip-resistant surface",
+"definition": "A floor or paving that does not become slippery, wet or dry.",
+"value": "Une catégorie R9 et supérieure est acceptable, R10 et supérieure dans les toilettes",
+"role": "claim",
+"setting": "indoor floors of railway stations, classes of DIN 51130 that the guide accepts; outdoors under cover, such as platforms, at least R10; outdoors in the open R11 or R10 / V4",
+"where": "5, index G, PDF p. 42",
+"quote": "Une catégorie R9 et supérieure est acceptable, R10 et supérieure dans les toilettes, le cas échéant. Pour des zones protégées des intempéries en dehors d’un bâtiment (exemple: quais), la catégorie R10 s’applique au minimum. Pour des zones extérieures (exemple: quais) non protégées des intempéries, la catégorie R11 ou R10 / V4 s’applique.",
+"english": "A category R9 and above is acceptable, R10 and above in toilets, where applicable. For areas protected from the weather outside a building (example: platforms), category R10 applies as a minimum. For outdoor areas (example: platforms) not protected from the weather, category R11 or R10 / V4 applies.",
+"groups": [
+"MOB (context): Concerns people who stand unsteadily or move over from a wheelchair and may slip on a wet surface"
+]
+}
+]

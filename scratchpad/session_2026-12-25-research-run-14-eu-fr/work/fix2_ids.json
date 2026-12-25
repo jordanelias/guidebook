@@ -1,0 +1,120 @@
+{
+"out e.plh": {
+"extraction_id": 4677,
+"retired": true,
+"retired_at": "2026-12-25 02:04",
+"dry_run": false
+},
+"out e.plv": {
+"extraction_id": 4678,
+"retired": true,
+"retired_at": "2026-12-25 02:04",
+"dry_run": false
+},
+"s4302": {
+"table": "source_value_extractions",
+"extraction_id": 4302,
+"was": {
+"setting": "stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians, that climb more than 0.4 m; more rails on wide stairs in the street (1.3.1 3))"
+},
+"now": {
+"setting": "stairs of buildings and, by 1.3.1 and 1.7.3, of streets and of bridges or underpasses for pedestrians, that climb more than 0.4 m; in the street, stairs wider than 3 m may have one double rail in the middle instead, and stairs wider than 6 m need rails on both sides and a double rail in the middle (1.3.1 3))"
+},
+"dry_run": false
+},
+"s4307": {
+"table": "source_value_extractions",
+"extraction_id": 4307,
+"was": {
+"setting": "buildings and, by 1.3.1, streets; single steps and stairs of fewer than three steps, where they cannot be avoided"
+},
+"now": {
+"setting": "buildings and, by 1.3.1 and 1.7.3, streets and bridges or underpasses for pedestrians; single steps and stairs of fewer than three steps, where they cannot be avoided"
+},
+"dry_run": false
+},
+"s4308": {
+"table": "source_value_extractions",
+"extraction_id": 4308,
+"was": {
+"setting": "buildings and, by 1.3.1, streets, where a change of level cannot be avoided"
+},
+"now": {
+"setting": "buildings and, by 1.3.1 and 1.7.3, streets and bridges or underpasses for pedestrians, where a change of level cannot be avoided; a block of homes of fewer than five storeys and of not more than 11.5 m between floors in use may do without lifts or the like (3.2.1)"
+},
+"dry_run": false
+},
+"s4482": {
+"table": "source_value_extractions",
+"extraction_id": 4482,
+"was": {
+"setting": "pedestrian routes along their whole length, free of street furniture, trees, signs and the like; short stretches may be narrower (4.3.3), and handrails and the like may stand up to 0.1 m into it (4.5.4)"
+},
+"now": {
+"setting": "pedestrian routes along their whole length, free of street furniture, trees, signs and the like; short stretches may be narrower (4.3.3), and handrails and the like may stand up to 0.1 m into it (4.5.4); pavements beside main and distributor roads at least 1.5 m (1.2.1); small paths inside planted areas, not longer than 7 m in all, 0.9 m (1.2.2)"
+},
+"dry_run": false
+},
+"s4579": {
+"table": "source_value_extractions",
+"extraction_id": 4579,
+"was": {
+"setting": "floors of a railway station, sills and drainage channels included; tactile walking surface indicators excepted; to be studied; recommended, not required"
+},
+"now": {
+"setting": "floors of a railway station, sills and drainage channels included; tactile walking surface indicators excepted; to be studied; recommended, not required; the same paper elsewhere allows sills on barrier-free ways up to 1.5 cm, bevelled above 0.5 cm (PDF p. 14)"
+},
+"dry_run": false
+},
+"s4656": {
+"table": "source_value_extractions",
+"extraction_id": 4656,
+"was": {
+"setting": "room with accessible sanitary fixtures, after they are in, at least one bathroom of each home included (3.3.4); size as in 4.4.1; toilets, bidets and washbasins with room beneath may stand over the zone a little"
+},
+"now": {
+"setting": "room with accessible sanitary fixtures, after they are in, at least one bathroom of each home included (3.3.4); size as in 4.4.1; toilets, bidets and washbasins with room beneath may stand over the zone a little, and the zone may overlap a shower tray if the floors differ by no more than 0.02 m; in a cubicle with an accessible toilet not expected to be used often, 180° (2.9.5)"
+},
+"dry_run": false
+},
+"s4668": {
+"table": "source_value_extractions",
+"extraction_id": 4668,
+"was": {
+"setting": "both sides of doors on accessible routes and in homes"
+},
+"now": {
+"setting": "both sides of doors on accessible routes and in homes; in a building under alteration or conservation works this floor may be missing if the door is made wider (4.9.7)"
+},
+"dry_run": false
+},
+"s4680": {
+"table": "source_value_extractions",
+"extraction_id": 4680,
+"was": {
+"setting": "drainage channels in the floor of a railway station; to be studied; recommended, not required"
+},
+"now": {
+"setting": "drainage channels in the floor of a railway station"
+},
+"dry_run": false
+},
+"rl15815": {
+"link_id": 15815,
+"extraction_id": 4671,
+"retired": true,
+"dry_run": false
+},
+"rl15816": {
+"link_id": 15816,
+"extraction_id": 4671,
+"retired": true,
+"dry_run": false
+},
+"rl15817": {
+"link_id": 15817,
+"extraction_id": 4671,
+"retired": true,
+"dry_run": false
+}
+}

@@ -1,0 +1,1280 @@
+[
+{
+"id": 4396,
+"ref": "REF-01032",
+"subject": "slope of a level floor area",
+"definition": "Slope, in any direction, of a floor area that is to be level, on which a wheelchair stands, turns or works a door.",
+"value": "2",
+"unit": "%",
+"comparator": "<=",
+"role": "claim",
+"setting": "floor of a shower that a wheelchair enters, sloping towards the drain",
+"where": "Anexo, 2.9.10 3), PDF p. 13",
+"quote": "A inclinação do piso da base de duche não deve ser superior a 2%;",
+"english": "The slope of the floor of the shower tray must not be more than 2%;",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 4397,
+"ref": "REF-01032",
+"subject": "Shower Compartment Size",
+"definition": "Inside width or depth of a shower compartment, or the width of its entry.",
+"value": "0.8",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "entry of a shower that a wheelchair enters; width of the entry",
+"where": "Anexo, 2.9.10 4), PDF p. 13",
+"quote": "O acesso ao interior da base de duche não deve ter uma largura inferior a 0,8m;",
+"english": "The access to the inside of the shower tray must not have a width of less than 0.8 m;",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 4398,
+"ref": "REF-01032",
+"subject": "Shower Compartment Size",
+"definition": "Inside width or depth of a shower compartment, or the width of its entry.",
+"value": "0.80",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "shower that a wheelchair enters; depth, both layouts",
+"where": "Anexo, 2.9.10 5), PDF p. 13",
+"quote": "A≥ B≥ C≥ D≥ 0,80 1,50 0,80 1,20",
+"english": "A≥ B≥ C≥ D≥ 0.80 1.50 0.80 1.20",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 4399,
+"ref": "REF-01032",
+"subject": "Shower Compartment Size",
+"definition": "Inside width or depth of a shower compartment, or the width of its entry.",
+"value": "1.50",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "shower that a wheelchair enters; length, entered over its long side",
+"where": "Anexo, 2.9.10 5), PDF p. 13",
+"quote": "A≥ B≥ C≥ D≥ 0,80 1,50 0,80 1,20",
+"english": "A≥ B≥ C≥ D≥ 0.80 1.50 0.80 1.20",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 4400,
+"ref": "REF-01032",
+"subject": "Shower Compartment Size",
+"definition": "Inside width or depth of a shower compartment, or the width of its entry.",
+"value": "1.20",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "shower that a wheelchair enters; length, entered over its short side",
+"where": "Anexo, 2.9.10 5), PDF p. 13",
+"quote": "A≥ B≥ C≥ D≥ 0,80 1,50 0,80 1,20",
+"english": "A≥ B≥ C≥ D≥ 0.80 1.50 0.80 1.20",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 4401,
+"ref": "REF-01032",
+"subject": "length of a grab rail",
+"definition": "Length of a grab rail, or how far it reaches out from the wall it is fixed to.",
+"value": "0.70",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "rails in a shower that a wheelchair enters; shorter of the two rails",
+"where": "Anexo, 2.9.10 6), PDF p. 13",
+"quote": "A≥ B≥ ≤C≤ 0,70 1,00 0,85-0,95",
+"english": "A≥ B≥ ≤C≤ 0.70 1.00 0.85-0.95",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 4402,
+"ref": "REF-01032",
+"subject": "length of a grab rail",
+"definition": "Length of a grab rail, or how far it reaches out from the wall it is fixed to.",
+"value": "1.00",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "rails in a shower that a wheelchair enters; longer of the two rails",
+"where": "Anexo, 2.9.10 6), PDF p. 13",
+"quote": "A≥ B≥ ≤C≤ 0,70 1,00 0,85-0,95",
+"english": "A≥ B≥ ≤C≤ 0.70 1.00 0.85-0.95",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 4403,
+"ref": "REF-01032",
+"subject": "grab bar height",
+"definition": "The height above the floor at which a support rail beside a toilet or urinal, or in a shower or bath, is fixed. Of an upright rail it is the height of the lower end, unless the row says otherwise; how far up such a rail reaches is not filed here.",
+"value": "0.85 to 0.95",
+"unit": "m",
+"comparator": "between",
+"role": "claim",
+"setting": "rails in a shower that a wheelchair enters",
+"where": "Anexo, 2.9.10 6), PDF p. 13",
+"quote": "A≥ B≥ ≤C≤ 0,70 1,00 0,85-0,95",
+"english": "A≥ B≥ ≤C≤ 0.70 1.00 0.85-0.95",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 4404,
+"ref": "REF-01032",
+"subject": "dimensions of a seat",
+"definition": "Height, depth or width of the seat of a bench, or depth or width of a seat in a shower or changing room. The height of a shower seat has its own entry.",
+"value": "0.4",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "seat in an accessible shower; depth",
+"where": "Anexo, 2.9.11 1), PDF p. 13",
+"quote": "O assento deve possuir uma profundidade não inferior a 0,4m e um comprimento não inferior a 0,7m;",
+"english": "The seat must have a depth of not less than 0.4 m and a length of not less than 0.7 m;",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 4405,
+"ref": "REF-01032",
+"subject": "dimensions of a seat",
+"definition": "Height, depth or width of the seat of a bench, or depth or width of a seat in a shower or changing room. The height of a shower seat has its own entry.",
+"value": "0.7",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "seat in an accessible shower; length",
+"where": "Anexo, 2.9.11 1), PDF p. 13",
+"quote": "O assento deve possuir uma profundidade não inferior a 0,4m e um comprimento não inferior a 0,7m;",
+"english": "The seat must have a depth of not less than 0.4 m and a length of not less than 0.7 m;",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 4406,
+"ref": "REF-01032",
+"subject": "fold-down shower seat",
+"definition": "A seat fixed to the wall of a shower that folds up when not used.",
+"value": "O assento deve ser rebatível",
+"role": "claim",
+"setting": "seat in an accessible shower",
+"where": "Anexo, 2.9.11 3), PDF p. 13",
+"quote": "O assento deve ser rebatível, sendo recomendável que seja articulado com o movimento para cima;",
+"english": "The seat must fold away, and it is recommended that it be hinged to move upwards;",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 4407,
+"ref": "REF-01032",
+"subject": "fold-down shower seat",
+"definition": "A seat fixed to the wall of a shower that folds up when not used.",
+"value": "impermeável e antiderrapante, mas não excessivamente abrasiva",
+"role": "claim",
+"setting": "seat in an accessible shower",
+"where": "Anexo, 2.9.11 5), PDF p. 13",
+"quote": "A superfície do assento deve ser impermeável e antiderrapante, mas não excessivamente abrasiva;",
+"english": "The surface of the seat must be waterproof and slip-resistant, but not excessively abrasive;",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 4408,
+"ref": "REF-01032",
+"subject": "shower seat height",
+"definition": "The height of the top of a shower seat above the floor.",
+"value": "0.45",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "seat in an accessible shower, in use; 0.01 m more or less is allowed",
+"where": "Anexo, 2.9.11 6), PDF p. 13",
+"quote": "Quando o assento estiver em uso, a altura do piso ao seu bordo superior deve ser de 0,45 m, admitindo-se uma tolerância de ±0,01 m.",
+"english": "When the seat is in use, the height from the floor to its upper edge must be 0.45 m, a tolerance of ±0.01 m being allowed.",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 4409,
+"ref": "REF-01032",
+"subject": "urinal rim",
+"definition": "Height of the rim of a urinal above the floor.",
+"value": "0.6 to 0.65",
+"unit": "m",
+"comparator": "between",
+"role": "claim",
+"setting": "accessible urinal that hangs on the wall; one that stands on the floor is allowed too",
+"where": "Anexo, 2.9.12 1), PDF p. 13",
+"quote": "Devem estar assentes no piso ou fixos nas paredes com uma altura do piso ao seu bordo inferior compreendida entre 0,6 m e 0,65 m;",
+"english": "They must stand on the floor or be fixed to the walls with a height from the floor to their lower edge of between 0.6 m and 0.65 m;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4410,
+"ref": "REF-01032",
+"subject": "reach height",
+"definition": "Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "1",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "flush button of an accessible urinal, middle of the button; 0.02 m more or less is allowed",
+"where": "Anexo, 2.9.12 3), PDF p. 13",
+"quote": "Se existir comando de accionamento da descarga, o eixo do botão deve estar a uma altura do piso de 1m, admitindo-se uma tolerância de ±0,02 m;",
+"english": "If there is a flush control, the axis of the button must be at a height above the floor of 1 m, a tolerance of ±0.02 m being allowed;",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 4411,
+"ref": "REF-01032",
+"subject": "grab bar height",
+"definition": "The height above the floor at which a support rail beside a toilet or urinal, or in a shower or bath, is fixed. Of an upright rail it is the height of the lower end, unless the row says otherwise; how far up such a rail reaches is not filed here.",
+"value": "0.75",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "upright rails at an accessible urinal, 0.3 m from its middle line",
+"where": "Anexo, 2.9.12 4), PDF p. 13",
+"quote": "Devem existir barras verticais de apoio, fixadas com um afastamento de 0,3m do eixo do urinol, a uma altura do piso de 0,75 m e com um comprimento não inferior a 0,7m.",
+"english": "There must be vertical support rails, fixed 0.3 m away from the axis of the urinal, at a height above the floor of 0.75 m and with a length of not less than 0.7 m.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4412,
+"ref": "REF-01032",
+"subject": "length of a grab rail",
+"definition": "Length of a grab rail, or how far it reaches out from the wall it is fixed to.",
+"value": "0.7",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "upright rails at an accessible urinal, 0.3 m from its middle line",
+"where": "Anexo, 2.9.12 4), PDF p. 13",
+"quote": "Devem existir barras verticais de apoio, fixadas com um afastamento de 0,3m do eixo do urinol, a uma altura do piso de 0,75 m e com um comprimento não inferior a 0,7m.",
+"english": "There must be vertical support rails, fixed 0.3 m away from the axis of the urinal, at a height above the floor of 0.75 m and with a length of not less than 0.7 m.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4413,
+"ref": "REF-01032",
+"subject": "washbasin rim height",
+"definition": "Height of the rim of a washbasin above the floor.",
+"value": "0.8",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "accessible washbasin; 0.02 m more or less is allowed",
+"where": "Anexo, 2.9.13 2), PDF p. 13",
+"quote": "A altura do piso ao bordo superior do lavatório deve ser de 0,8 m, admitindo-se uma tolerância de ±0,02 m;",
+"english": "The height from the floor to the upper edge of the washbasin must be 0.8 m, a tolerance of ±0.02 m being allowed;",
+"groups": [
+"MOB (context): Typically concerns people who wash and look into a mirror from a wheelchair"
+]
+},
+{
+"id": 4414,
+"ref": "REF-01032",
+"subject": "knee and toe clearance width",
+"definition": "Width of the clear space beneath a surface or fitting that lets a wheelchair user's legs pass under it.",
+"value": "0.7",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "clear space under an accessible washbasin",
+"where": "Anexo, 2.9.13 3), PDF p. 13",
+"quote": "Sob o lavatório deve existir uma zona livre com uma largura não inferior a 0,7 m, uma altura não inferior a 0,65 m e uma profundidade medida a partir do bordo frontal não inferior a 0,5 m;",
+"english": "Under the washbasin there must be a free zone with a width of not less than 0.7 m, a height of not less than 0.65 m and a depth, measured from the front edge, of not less than 0.5 m;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users, whose knees and feet go under a surface and who use it seated"
+]
+},
+{
+"id": 4415,
+"ref": "REF-01032",
+"subject": "knee and toe clearance height",
+"definition": "Clear height beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+"value": "0.65",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "clear space under an accessible washbasin",
+"where": "Anexo, 2.9.13 3), PDF p. 13",
+"quote": "Sob o lavatório deve existir uma zona livre com uma largura não inferior a 0,7 m, uma altura não inferior a 0,65 m e uma profundidade medida a partir do bordo frontal não inferior a 0,5 m;",
+"english": "Under the washbasin there must be a free zone with a width of not less than 0.7 m, a height of not less than 0.65 m and a depth, measured from the front edge, of not less than 0.5 m;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users, whose knees and feet go under a surface and who use it seated"
+]
+},
+{
+"id": 4416,
+"ref": "REF-01032",
+"subject": "knee and toe clearance depth",
+"definition": "Depth, measured from the front edge, of the clear space beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+"value": "0.5",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "clear space under an accessible washbasin; from the front edge",
+"where": "Anexo, 2.9.13 3), PDF p. 13",
+"quote": "Sob o lavatório deve existir uma zona livre com uma largura não inferior a 0,7 m, uma altura não inferior a 0,65 m e uma profundidade medida a partir do bordo frontal não inferior a 0,5 m;",
+"english": "Under the washbasin there must be a free zone with a width of not less than 0.7 m, a height of not less than 0.65 m and a depth, measured from the front edge, of not less than 0.5 m;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users, whose knees and feet go under a surface and who use it seated"
+]
+},
+{
+"id": 4417,
+"ref": "REF-01032",
+"subject": "Exposed Pipes and Surfaces",
+"definition": "Pipes and edges beneath a washbasin or sink are covered, so that legs that do not feel heat are not burned or cut.",
+"value": "não devem existir elementos ou superfícies cortantes ou abrasivas",
+"role": "claim",
+"setting": "accessible washbasin",
+"where": "Anexo, 2.9.13 4), PDF p. 13",
+"quote": "Sob o lavatório não devem existir elementos ou superfícies cortantes ou abrasivas.",
+"english": "Under the washbasin there must be no sharp or abrasive elements or surfaces.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users, whose knees and feet go under a surface and who use it seated",
+"SCI (context): Concerns people whose legs do not feel an edge beneath a washbasin"
+]
+},
+{
+"id": 4418,
+"ref": "REF-01032",
+"subject": "bottom edge of the reflecting surface",
+"definition": "Height above the floor of the lower edge of a mirror.",
+"value": "0.9",
+"unit": "m",
+"comparator": "<=",
+"role": "claim",
+"setting": "mirror fixed upright above an accessible washbasin",
+"where": "Anexo, 2.9.14 1), PDF p. 13",
+"quote": "Se forem fixos na posição vertical, devem estar colocados com a base inferior da superfície reflectora a uma altura do piso não superior a 0,9 m;",
+"english": "If they are fixed in a vertical position, they must be placed with the lower edge of the reflecting surface at a height above the floor of not more than 0.9 m;",
+"groups": [
+"MOB (context): Typically concerns people who wash and look into a mirror from a wheelchair"
+]
+},
+{
+"id": 4419,
+"ref": "REF-01032",
+"subject": "bottom edge of the reflecting surface",
+"definition": "Height above the floor of the lower edge of a mirror.",
+"value": "1.1",
+"unit": "m",
+"comparator": "<=",
+"role": "claim",
+"setting": "mirror above an accessible washbasin whose tilt can be set",
+"where": "Anexo, 2.9.14 2), PDF p. 13",
+"quote": "Se tiverem inclinação regulável, devem estar colocados com a base inferior da superfície reflectora a uma altura do piso não superior a 1,1 m;",
+"english": "If their tilt is adjustable, they must be placed with the lower edge of the reflecting surface at a height above the floor of not more than 1.1 m;",
+"groups": [
+"MOB (context): Typically concerns people who wash and look into a mirror from a wheelchair"
+]
+},
+{
+"id": 4420,
+"ref": "REF-01032",
+"subject": "help call in a toilet room",
+"definition": "A button or cord in a toilet or changing room with which a person who has fallen or cannot get out calls for help.",
+"value": "um alerta luminoso e sonoro",
+"role": "claim",
+"setting": "alarm in an accessible toilet facility",
+"where": "Anexo, 2.9.15 2), PDF p. 13",
+"quote": "Deve disparar um alerta luminoso e sonoro;",
+"english": "It must set off a light and sound alert;",
+"groups": [
+"DEAF (context): Concerns people who hear badly or not at all: something to be seen, or a voice that is to reach them clearly",
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle",
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4421,
+"ref": "REF-01032",
+"subject": "help call in a toilet room",
+"definition": "A button or cord in a toilet or changing room with which a person who has fallen or cannot get out calls for help.",
+"value": "indicados para utilização com luz e auto-iluminados para serem vistos no escuro",
+"role": "claim",
+"setting": "alarm in an accessible toilet facility",
+"where": "Anexo, 2.9.15 3), PDF p. 13",
+"quote": "Os terminais do equipamento de alarme devem estar indicados para utilização com luz e auto-iluminados para serem vistos no escuro;",
+"english": "The terminals of the alarm equipment must be marked for use with light and self-lit so as to be seen in the dark;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4422,
+"ref": "REF-01032",
+"subject": "reach height",
+"definition": "Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "0.4 to 0.6",
+"unit": "m",
+"comparator": "between",
+"role": "claim",
+"setting": "button or cord that calls for help in an accessible toilet facility, for a person lying on the floor after a fall or in a wheelchair",
+"where": "Anexo, 2.9.15 5), PDF p. 13",
+"quote": "Os terminais do sistema de aviso devem estar colocados a uma altura do piso compreendida entre 0,4 m e 0,6 m, e de modo a que possam ser alcançados por uma pessoa na posição deitada no chão após uma queda ou por uma pessoa em cadeira de rodas.",
+"english": "The terminals of the warning system must be placed at a height above the floor of between 0.4 m and 0.6 m, and so that they can be reached by a person lying on the floor after a fall or by a person in a wheelchair.",
+"groups": [
+"MOB (named_in_text): pessoa em cadeira de rodas"
+]
+},
+{
+"id": 4423,
+"ref": "REF-01032",
+"subject": "grab bar",
+"definition": "Support rail for transfer and balance in bathrooms",
+"value": "Podem ter formas, dimensões, modos de fixação e localizações diferentes das definidas",
+"role": "claim",
+"setting": "support rails beside accessible sanitary fixtures",
+"where": "Anexo, 2.9.16 1), PDF p. 13",
+"quote": "Podem ter formas, dimensões, modos de fixação e localizações diferentes das definidas, se possuírem as superfícies de preensão nas localizações definidas ou ser for comprovado que melhor se adequam às necessidades dos utentes;",
+"english": "They may have shapes, dimensions, ways of fixing and places other than those defined, if their gripping surfaces are in the places defined or if it is proven that they suit the needs of the users better;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 4424,
+"ref": "REF-01032",
+"subject": "grab bar",
+"definition": "Support rail for transfer and balance in bathrooms",
+"value": "suportar uma carga não inferior a 1,5 kN",
+"role": "claim",
+"setting": "support rails beside accessible sanitary fixtures",
+"where": "Anexo, 2.9.16 2), PDF p. 13",
+"quote": "Devem ter capacidade de suportar uma carga não inferior a 1,5 kN, aplicada em qualquer sentido.",
+"english": "They must be able to bear a load of not less than 1.5 kN, applied in any direction.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 4425,
+"ref": "REF-01032",
+"subject": "operating force",
+"definition": "Force required to operate hardware",
+"value": "22",
+"unit": "N",
+"comparator": "<=",
+"role": "claim",
+"setting": "taps, drains, flush valves and accessories of accessible sanitary fixtures",
+"where": "Anexo, 2.9.17 3), PDF p. 14",
+"quote": "Não deve ser necessária uma força superior a 22 N para os operar;",
+"english": "It must not take a force of more than 22 N to operate them;",
+"groups": [
+"LMB (context): Concerns people with limited use of their hands, who work a control with little force and no fine grip"
+]
+},
+{
+"id": 4426,
+"ref": "REF-01032",
+"subject": "operable control",
+"definition": "A handle, switch, button, card reader or other part by which a person operates a door, window or device.",
+"value": "operados por uma mão fechada, oferecer uma resistência mínima e não requerer uma preensão firme nem rodar o pulso",
+"role": "claim",
+"setting": "taps, drains, flush valves and accessories of accessible sanitary fixtures",
+"where": "Anexo, 2.9.17 2), PDF p. 14",
+"quote": "Devem poder ser operados por uma mão fechada, oferecer uma resistência mínima e não requerer uma preensão firme nem rodar o pulso;",
+"english": "It must be possible to operate them with a closed hand; they must offer minimal resistance and not require a firm grip or turning the wrist;",
+"groups": [
+"LMB (context): Concerns people with limited use of their hands, who work a control with little force and no fine grip"
+]
+},
+{
+"id": 4427,
+"ref": "REF-01032",
+"subject": "adjustable shower head",
+"definition": "A shower head whose height can be set by a person sitting or standing.",
+"value": "utilizado como chuveiro de cabeça fixo e como chuveiro de mão livre",
+"role": "claim",
+"setting": "shower head of an accessible bath or shower, on a hose of at least 1.5 m",
+"where": "Anexo, 2.9.17 4), PDF p. 14",
+"quote": "O chuveiro deve ser do tipo telefone, deve ter um tubo com um comprimento não inferior a 1,5 m, e deve poder ser utilizado como chuveiro de cabeça fixo e como chuveiro de mão livre;",
+"english": "The shower must be of the telephone type, must have a hose with a length of not less than 1.5 m, and it must be possible to use it as a fixed head shower and as a free hand shower;",
+"groups": [
+"MOB (context): Typically concerns people who wash seated, most often wheelchair users"
+]
+},
+{
+"id": 4428,
+"ref": "REF-01032",
+"subject": "single-lever tap",
+"definition": "A tap worked with one lever and one hand.",
+"value": "do tipo monocomando e accionadas por alavanca",
+"role": "claim",
+"setting": "taps of accessible sanitary fixtures",
+"where": "Anexo, 2.9.17 5), PDF p. 14",
+"quote": "As torneiras devem ser do tipo monocomando e accionadas por alavanca;",
+"english": "The taps must be of the single-control type and worked by a lever;",
+"groups": [
+"LMB (context): Concerns people with limited use of their hands, who work a control with little force and no fine grip"
+]
+},
+{
+"id": 4429,
+"ref": "REF-01032",
+"subject": "Enclosures for bathtubs and showers",
+"definition": "Screens or doors around a bath or shower, and whether they stand in the way of a person who moves over from a wheelchair.",
+"value": "Não devem obstruir os controlos ou a zona de transferência das pessoas em cadeira de rodas",
+"role": "claim",
+"setting": "screens of an accessible bath or shower, if there are any",
+"where": "Anexo, 2.9.18, PDF p. 14",
+"quote": "Não devem obstruir os controlos ou a zona de transferência das pessoas em cadeira de rodas;",
+"english": "They must not obstruct the controls or the transfer zone of people in wheelchairs;",
+"groups": [
+"MOB (named_in_text): pessoas em cadeira de rodas"
+]
+},
+{
+"id": 4430,
+"ref": "REF-01032",
+"subject": "bathroom door that opens outward and unlocks from outside",
+"definition": "A bathroom door that does not swing into the room and can be unlocked from outside, so that a person who has fallen can be reached.",
+"value": "deve ser de correr ou de batente abrindo para fora",
+"role": "claim",
+"setting": "door of an accessible toilet facility or cubicle",
+"where": "Anexo, 2.9.20, PDF p. 14",
+"quote": "A porta de acesso a instalações sanitárias ou a cabinas onde sejam instalados aparelhos sanitários acessíveis deve ser de correr ou de batente abrindo para fora.",
+"english": "The door that gives access to toilet facilities or cubicles where accessible sanitary fixtures are installed must be a sliding door or a hinged door opening outwards.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4431,
+"ref": "REF-01032",
+"subject": "door width",
+"definition": "Clear opening width of accessible door",
+"value": "0.8",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "changing room or fitting room closed by a curtain; opening closed by a curtain",
+"where": "Anexo, 2.10.3, PDF p. 14",
+"quote": "por um vão encerrado por uma cortina, o vão deve ter uma largura não inferior a 0,8 m e o espaço interior deve ter dimensões que permitam inscrever uma zona de manobra para rotação de 90o.",
+"english": "through an opening closed by a curtain, the opening must have a width of not less than 0.8 m and the inner space must have dimensions that allow a manoeuvring zone for a 90° rotation.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4432,
+"ref": "REF-01032",
+"subject": "dimensions of a seat",
+"definition": "Height, depth or width of the seat of a bench, or depth or width of a seat in a shower or changing room. The height of a shower seat has its own entry.",
+"value": "0.4",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "bench fixed to the wall in an accessible changing or fitting room; 0.02 m more or less in height is allowed; one side",
+"where": "Anexo, 2.10.4, PDF p. 14",
+"quote": "Deve ter uma dimensão de 0,4 m por 0,8 m; 3) O bordo superior do banco deve estar a uma altura do piso de 0,45 m, admitindo-se uma tolerância de ±0,02 m;",
+"english": "It must have a dimension of 0.4 m by 0.8 m; 3) The upper edge of the bench must be at a height above the floor of 0.45 m, a tolerance of ±0.02 m being allowed;",
+"groups": [
+"MOB (context): Concerns people who move over from a wheelchair to a bath, shower or bench"
+]
+},
+{
+"id": 4433,
+"ref": "REF-01032",
+"subject": "dimensions of a seat",
+"definition": "Height, depth or width of the seat of a bench, or depth or width of a seat in a shower or changing room. The height of a shower seat has its own entry.",
+"value": "0.8",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "bench fixed to the wall in an accessible changing or fitting room; 0.02 m more or less in height is allowed; the other side",
+"where": "Anexo, 2.10.4, PDF p. 14",
+"quote": "Deve ter uma dimensão de 0,4 m por 0,8 m; 3) O bordo superior do banco deve estar a uma altura do piso de 0,45 m, admitindo-se uma tolerância de ±0,02 m;",
+"english": "It must have a dimension of 0.4 m by 0.8 m; 3) The upper edge of the bench must be at a height above the floor of 0.45 m, a tolerance of ±0.02 m being allowed;",
+"groups": [
+"MOB (context): Concerns people who move over from a wheelchair to a bath, shower or bench"
+]
+},
+{
+"id": 4434,
+"ref": "REF-01032",
+"subject": "Transfer Height",
+"definition": "Height above the floor of a seat, bench, wall or platform onto which a person moves over from a wheelchair.",
+"value": "0.45",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "bench fixed to the wall in an accessible changing or fitting room; 0.02 m more or less in height is allowed",
+"where": "Anexo, 2.10.4, PDF p. 14",
+"quote": "Deve ter uma dimensão de 0,4 m por 0,8 m; 3) O bordo superior do banco deve estar a uma altura do piso de 0,45 m, admitindo-se uma tolerância de ±0,02 m;",
+"english": "It must have a dimension of 0.4 m by 0.8 m; 3) The upper edge of the bench must be at a height above the floor of 0.45 m, a tolerance of ±0.02 m being allowed;",
+"groups": [
+"MOB (context): Concerns people who move over from a wheelchair to a bath, shower or bench"
+]
+},
+{
+"id": 4435,
+"ref": "REF-01032",
+"subject": "mirror height",
+"definition": "Vertical size of a mirror, from its lower to its upper edge.",
+"value": "1.3",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "mirror in an accessible changing or fitting room, where the ordinary ones have mirrors, at least 0.45 m wide",
+"where": "Anexo, 2.10.5, PDF p. 14",
+"quote": "Se existirem espelhos nos vestiários e cabinas de prova para as pessoas sem limitações de mobilidade, então nos vestiários e cabinas de prova acessíveis deve existir um espelho com uma largura não inferior a 0,45 m e uma altura não inferior a 1,3 m, montado de forma a permitir o uso por uma pessoa sentada no banco e por uma pessoa de pé.",
+"english": "If there are mirrors in the changing rooms and fitting rooms for people without reduced mobility, then in the accessible changing rooms and fitting rooms there must be a mirror with a width of not less than 0.45 m and a height of not less than 1.3 m, mounted so as to allow use by a person seated on the bench and by a person standing.",
+"groups": [
+"MOB (context): Typically concerns people who wash and look into a mirror from a wheelchair"
+]
+},
+{
+"id": 4436,
+"ref": "REF-01032",
+"subject": "knee and toe clearance height",
+"definition": "Clear height beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+"value": "0.7",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "self-service machine approached from the front; at least one machine for each kind of service",
+"where": "Anexo, 2.11.1 3), PDF p. 14",
+"quote": "Se a aproximação ao equipamento de auto-atendimento for frontal, deve existir um espaço livre com uma altura do piso não inferior a 0,7 m e uma profundidade não inferior a 0,3 m;",
+"english": "If the approach to the self-service equipment is from the front, there must be a free space with a height above the floor of not less than 0.7 m and a depth of not less than 0.3 m;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users, whose knees and feet go under a surface and who use it seated"
+]
+},
+{
+"id": 4437,
+"ref": "REF-01032",
+"subject": "knee and toe clearance depth",
+"definition": "Depth, measured from the front edge, of the clear space beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+"value": "0.3",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "self-service machine approached from the front; at least one machine for each kind of service",
+"where": "Anexo, 2.11.1 3), PDF p. 14",
+"quote": "Se a aproximação ao equipamento de auto-atendimento for frontal, deve existir um espaço livre com uma altura do piso não inferior a 0,7 m e uma profundidade não inferior a 0,3 m;",
+"english": "If the approach to the self-service equipment is from the front, there must be a free space with a height above the floor of not less than 0.7 m and a depth of not less than 0.3 m;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users, whose knees and feet go under a surface and who use it seated"
+]
+},
+{
+"id": 4438,
+"ref": "REF-01032",
+"subject": "reach height",
+"definition": "Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "0.8 to 1.2",
+"unit": "m",
+"comparator": "between",
+"role": "claim",
+"setting": "controls of a self-service machine; at least one machine for each kind of service",
+"where": "Anexo, 2.11.1 4), PDF p. 14",
+"quote": "Os comandos e controlos devem estar localizados a uma altura do piso compreendida entre 0,8 m e 1,2 m, e a uma distância da face frontal externa do equipamento não superior a 0,3 m;",
+"english": "The commands and controls must be placed at a height above the floor of between 0.8 m and 1.2 m, and at a distance of not more than 0.3 m from the outer front face of the equipment;",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength",
+"LPA (context): Concerns people of short stature, who reach and see less high"
+]
+},
+{
+"id": 4439,
+"ref": "REF-01032",
+"subject": "reach depth",
+"definition": "Horizontal distance over a surface or into a fitting across which a person must reach.",
+"value": "0.3",
+"unit": "m",
+"comparator": "<=",
+"role": "claim",
+"setting": "controls of a self-service machine; at least one machine for each kind of service; from the front face of the machine",
+"where": "Anexo, 2.11.1 4), PDF p. 14",
+"quote": "Os comandos e controlos devem estar localizados a uma altura do piso compreendida entre 0,8 m e 1,2 m, e a uma distância da face frontal externa do equipamento não superior a 0,3 m;",
+"english": "The commands and controls must be placed at a height above the floor of between 0.8 m and 1.2 m, and at a distance of not more than 0.3 m from the outer front face of the equipment;",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength",
+"LPA (context): Concerns people of short stature, who reach and see less high"
+]
+},
+{
+"id": 4440,
+"ref": "REF-01032",
+"subject": "reach height",
+"definition": "Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "0.4 to 1.2",
+"unit": "m",
+"comparator": "between",
+"role": "claim",
+"setting": "slots of a self-service machine where things are put in and taken out; at least one machine for each kind of service",
+"where": "Anexo, 2.11.1 5), PDF p. 14",
+"quote": "Os dispositivos para inserção e retirada de produtos devem estar localizados a uma altura do piso compreendida entre 0,4 m e 1,2 m e a uma distância da face frontal externa do equipamento não superior a 0,3 m;",
+"english": "The devices for putting in and taking out products must be placed at a height above the floor of between 0.4 m and 1.2 m and at a distance of not more than 0.3 m from the outer front face of the equipment;",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength",
+"LPA (context): Concerns people of short stature, who reach and see less high"
+]
+},
+{
+"id": 4441,
+"ref": "REF-01032",
+"subject": "reach depth",
+"definition": "Horizontal distance over a surface or into a fitting across which a person must reach.",
+"value": "0.3",
+"unit": "m",
+"comparator": "<=",
+"role": "claim",
+"setting": "slots of a self-service machine where things are put in and taken out; at least one machine for each kind of service; from the front face of the machine",
+"where": "Anexo, 2.11.1 5), PDF p. 14",
+"quote": "Os dispositivos para inserção e retirada de produtos devem estar localizados a uma altura do piso compreendida entre 0,4 m e 1,2 m e a uma distância da face frontal externa do equipamento não superior a 0,3 m;",
+"english": "The devices for putting in and taking out products must be placed at a height above the floor of between 0.4 m and 1.2 m and at a distance of not more than 0.3 m from the outer front face of the equipment;",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength",
+"LPA (context): Concerns people of short stature, who reach and see less high"
+]
+},
+{
+"id": 4442,
+"ref": "REF-01032",
+"subject": "controls that can be felt",
+"definition": "Knobs, keys and switches of an appliance or fitting that are found, told apart and worked by touch, and that answer when they are used.",
+"value": "identificadas com referência táctil",
+"role": "claim",
+"setting": "keys of a self-service machine; at least one machine for each kind of service",
+"where": "Anexo, 2.11.1 7), PDF p. 14",
+"quote": "As teclas devem ser identificadas com referência táctil (exemplos: em alto-relevo ou braille).",
+"english": "The keys must be identified by a tactile reference (examples: in high relief or braille).",
+"groups": [
+"BLIND (context): Concerns people who are blind or see little: a contrast, a surface, a sound or a clear way by which they find a place or do not strike an obstacle"
+]
+},
+{
+"id": 4443,
+"ref": "REF-01032",
+"subject": "work surface height",
+"definition": "Height of the top of a table, counter or work surface above the floor.",
+"value": "0.75 to 0.85",
+"unit": "m",
+"comparator": "between",
+"role": "claim",
+"setting": "service counter, at least one of them, over a length of at least 0.8 m",
+"where": "Anexo, 2.12.1 3), PDF p. 14",
+"quote": "Deve ter uma zona aberta ao público servindo para o atendimento com uma extensão não inferior a 0,8 m e uma altura ao piso compreendida entre 0,75 m e 0,85 m.",
+"english": "It must have an area open to the public that serves for attendance with a length of not less than 0.8 m and a height above the floor of between 0.75 m and 0.85 m.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users, whose knees and feet go under a surface and who use it seated",
+"LPA (context): Concerns people of short stature, who reach and see less high"
+]
+},
+{
+"id": 4444,
+"ref": "REF-01032",
+"subject": "reach height",
+"definition": "Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "1 to 1.3",
+"unit": "m",
+"comparator": "between",
+"role": "claim",
+"setting": "public telephone, slot and dialling panel; at least one telephone",
+"where": "Anexo, 2.13.1 3), PDF p. 15",
+"quote": "Ter a ranhura para as moedas ou para o cartão, bem como o painel de marcação de números, a uma altura do piso compreendida entre 1 m e 1,3 m;",
+"english": "Have the slot for coins or for the card, as well as the dialling panel, at a height above the floor of between 1 m and 1.3 m;",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 4445,
+"ref": "REF-01032",
+"subject": "knee and toe clearance width",
+"definition": "Width of the clear space beneath a surface or fitting that lets a wheelchair user's legs pass under it.",
+"value": "0.7",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "below a public telephone; at least one telephone",
+"where": "Anexo, 2.13.1 4), PDF p. 15",
+"quote": "Estar suspenso, de modo a possuir uma zona livre com uma largura não inferior a 0,7 m e uma altura ao piso não inferior a 0,65 m;",
+"english": "Be hung so as to have a free zone with a width of not less than 0.7 m and a height above the floor of not less than 0.65 m;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users, whose knees and feet go under a surface and who use it seated"
+]
+},
+{
+"id": 4446,
+"ref": "REF-01032",
+"subject": "knee and toe clearance height",
+"definition": "Clear height beneath a surface or fitting that lets a wheelchair user's feet or knees pass under it.",
+"value": "0.65",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "below a public telephone; at least one telephone",
+"where": "Anexo, 2.13.1 4), PDF p. 15",
+"quote": "Estar suspenso, de modo a possuir uma zona livre com uma largura não inferior a 0,7 m e uma altura ao piso não inferior a 0,65 m;",
+"english": "Be hung so as to have a free zone with a width of not less than 0.7 m and a height above the floor of not less than 0.65 m;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users, whose knees and feet go under a surface and who use it seated"
+]
+},
+{
+"id": 4447,
+"ref": "REF-01032",
+"subject": "reach height",
+"definition": "Height above the floor of a control, fitting or object that a person operates or takes hold of.",
+"value": "0.6 to 1.4",
+"unit": "m",
+"comparator": "between",
+"role": "claim",
+"setting": "letter boxes of a building",
+"where": "Anexo, 2.14.1 3), PDF p. 15",
+"quote": "Os receptáculos postais devem estar colocados a uma altura do piso não inferior a 0,6 m e não superior a 1,4 m.",
+"english": "The letter boxes must be placed at a height above the floor of not less than 0.6 m and not more than 1.4 m.",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+},
+{
+"id": 4448,
+"ref": "REF-01032",
+"subject": "accessible lift",
+"definition": "Elevator meeting accessibility standards",
+"value": "podem não ser instalados meios mecânicos de comunicação vertical alternativos às escadas",
+"role": "claim",
+"setting": "block of homes of fewer than five storeys, one above the other, and of not more than 11.5 m between floors in use",
+"where": "Anexo, 3.2.1, PDF p. 15",
+"quote": "Nos edifícios de habitação com um número de pisos sobrepostos inferior a cinco, e com uma diferença de cotas entre pisos utilizáveis não superior a 11,5 m, incluindo os pisos destinados a estacionamento, a arrecadações ou a outros espaços de uso comum (exemplo: sala de condóminos), podem não ser instalados meios mecânicos de comunicação vertical alternativos às escadas entre o piso do átrio principal de entrada/saída e os restantes pisos.",
+"english": "In residential buildings with fewer than five storeys one above the other, and with a difference in level between usable floors of not more than 11.5 m, including the floors for parking, storage or other spaces of common use (example: residents' meeting room), mechanical means of vertical movement as an alternative to the stairs between the floor of the main entrance hall and the other floors may be left out.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4449,
+"ref": "REF-01032",
+"subject": "Design for Adaptable Readiness (DAR)",
+"definition": "Designing so later accessibility adaptation is achievable without structural rework",
+"value": "deve ser prevista no projecto a possibilidade de todos os pisos serem servidos por meios mecânicos de comunicação vertical instalados a posteriori",
+"role": "claim",
+"setting": "block of homes built without a lift",
+"where": "Anexo, 3.2.2, PDF p. 15",
+"quote": "Nos edifícios de habitação em que não sejam instalados durante a construção meios mecânicos de comunicação vertical alternativos às escadas, deve ser prevista no projecto a possibilidade de todos os pisos serem servidos por meios mecânicos de comunicação vertical instalados a posteriori,",
+"english": "In residential buildings in which no mechanical means of vertical movement as an alternative to the stairs are installed during construction, the design must provide for the possibility of all floors being served by mechanical means of vertical movement installed afterwards,",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4450,
+"ref": "REF-01032",
+"subject": "accessible parking",
+"definition": "Designated parking for disabled drivers/passengers",
+"value": "um lugar em espaços de estacionamento com uma lotação inferior a 50 lugares",
+"role": "claim",
+"setting": "car park kept for homes; none needed below 13 places",
+"where": "Anexo, 3.2.6 1), PDF p. 15",
+"quote": "um lugar em espaços de estacionamento com uma lotação inferior a 50 lugares; dois lugares em espaços de estacionamento com uma lotação compreendida entre 51 e 200 lugares; um lugar por cada 100 lugares em espaços de estacionamento com uma lotação superior a 200 lugares;",
+"english": "one place in car parks with a capacity of fewer than 50 places; two places in car parks with a capacity of between 51 and 200 places; one place for every 100 places in car parks with a capacity of more than 200 places;",
+"groups": [
+"MOB (context): Typically concerns people who get out of a car into a wheelchair"
+]
+},
+{
+"id": 4451,
+"ref": "REF-01032",
+"subject": "room to come close in a wheelchair",
+"definition": "That there is floor space before a bath, counter or machine, or inside a room, in which a wheelchair user comes close or turns; no size is given.",
+"value": "inscrever uma zona de manobra para rotação de 180o",
+"role": "claim",
+"setting": "landing before the doors of homes in a block; size as in 4.4.1",
+"where": "Anexo, 3.2.7, PDF p. 15",
+"quote": "Os patamares que dão acesso às portas dos fogos devem permitir inscrever uma zona de manobra para rotação de 180o.",
+"english": "The landings that give access to the doors of the homes must allow a manoeuvring zone for a 180° rotation.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4452,
+"ref": "REF-01032",
+"subject": "turning circle",
+"definition": "Space for wheelchair 360° rotation",
+"value": "deve ser possível inscrever uma zona de manobra para rotação de 360o",
+"role": "claim",
+"setting": "entrance space inside a home; size as in 4.4.1",
+"where": "Anexo, 3.3.1, PDF p. 15",
+"quote": "Nos espaços de entrada das habitações deve ser possível inscrever uma zona de manobra para rotação de 360o.",
+"english": "In the entrance spaces of homes it must be possible to inscribe a manoeuvring zone for a 360° rotation.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4453,
+"ref": "REF-01032",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "1.1",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "inside a home; corridors and other ways",
+"where": "Anexo, 3.3.2, PDF p. 15",
+"quote": "Os corredores e outros espaços de circulação horizontal das habitações devem ter uma largura não inferior a 1,1 m; podem existir troços dos corredores e de outros espaços de circulação horizontal das habitações com uma largura não inferior a 0,9 m, se tiverem uma extensão não superior a 1,5 m e se não derem acesso lateral a portas de compartimentos.",
+"english": "The corridors and other spaces for horizontal movement in homes must have a width of not less than 1.1 m; there may be sections of the corridors and of other spaces for horizontal movement in homes with a width of not less than 0.9 m, if they have a length of not more than 1.5 m and give no side access to doors of rooms.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4454,
+"ref": "REF-01032",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "0.9",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "inside a home; parts not longer than 1.5 m onto which no room door opens at the side",
+"where": "Anexo, 3.3.2, PDF p. 15",
+"quote": "Os corredores e outros espaços de circulação horizontal das habitações devem ter uma largura não inferior a 1,1 m; podem existir troços dos corredores e de outros espaços de circulação horizontal das habitações com uma largura não inferior a 0,9 m, se tiverem uma extensão não superior a 1,5 m e se não derem acesso lateral a portas de compartimentos.",
+"english": "The corridors and other spaces for horizontal movement in homes must have a width of not less than 1.1 m; there may be sections of the corridors and of other spaces for horizontal movement in homes with a width of not less than 0.9 m, if they have a length of not more than 1.5 m and give no side access to doors of rooms.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4455,
+"ref": "REF-01032",
+"subject": "turning circle",
+"definition": "Space for wheelchair 360° rotation",
+"value": "um espaço livre que permita inscrever uma zona de manobra para a rotação de 360o",
+"role": "claim",
+"setting": "kitchen of a home, after the worktops are in; size as in 4.4.1; a worktop on a plinth at least 0.3 m high may stand over the zone by 0.1 m on each side",
+"where": "Anexo, 3.3.3 1), PDF p. 15",
+"quote": "Após a instalação das bancadas deve existir um espaço livre que permita inscrever uma zona de manobra para a rotação de 360o;",
+"english": "After the worktops are installed there must be a free space that allows a manoeuvring zone for a 360° rotation;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4456,
+"ref": "REF-01032",
+"subject": "movement space",
+"definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1.2",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "kitchen of a home, between worktops or between worktop and wall",
+"where": "Anexo, 3.3.3 3), PDF p. 15",
+"quote": "A distância entre bancadas ou entre as bancadas e as paredes não deve ser inferior a 1,2 m.",
+"english": "The distance between worktops or between the worktops and the walls must not be less than 1.2 m.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4457,
+"ref": "REF-01032",
+"subject": "accessible bathroom",
+"definition": "Bathroom designed for wheelchair users and people with disabilities",
+"value": "pelo menos, um lavatório, uma sanita, um bidé e uma banheira",
+"role": "claim",
+"setting": "at least one bathroom of each home; a shower tray of 0.8 by 0.8 m may take the place of the bath if there is room to put a bath in later",
+"where": "Anexo, 3.3.4 1), PDF p. 15",
+"quote": "Deve ser equipada com, pelo menos, um lavatório, uma sanita, um bidé e uma banheira;",
+"english": "It must be equipped with, at least, a washbasin, a toilet, a bidet and a bath;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4458,
+"ref": "REF-01032",
+"subject": "reinforced wall for later fittings",
+"definition": "A wall or ceiling strengthened when it is built, so that rails, furniture or a hoist can be fixed to it later.",
+"value": "permitir a colocação de barras de apoio caso os moradores o pretendam",
+"role": "claim",
+"setting": "at least one bathroom of each home",
+"where": "Anexo, 3.3.4 3), PDF p. 15",
+"quote": "A disposição dos aparelhos sanitários e as características das paredes devem permitir a colocação de barras de apoio caso os moradores o pretendam",
+"english": "The layout of the sanitary fixtures and the characteristics of the walls must allow support rails to be fitted if the residents want them",
+"groups": [
+"MOB (context): Typically concerns wheelchair users and others who move over to the toilet or hold on beside it"
+]
+},
+{
+"id": 4459,
+"ref": "REF-01032",
+"subject": "stair flight width",
+"definition": "Clear width of a flight of steps, between walls or between handrails.",
+"value": "1",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "stairs inside a home that lead to rooms lived in, where there is no ramp or lifting device beside them",
+"where": "Anexo, 3.3.5 1), PDF p. 15",
+"quote": "A largura dos lanços, patamares e patins não deve ser inferior a 1 m;",
+"english": "The width of the flights, landings and intermediate landings must not be less than 1 m;",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4460,
+"ref": "REF-01032",
+"subject": "landing length",
+"definition": "Usable length of a level landing, measured in the direction of travel.",
+"value": "1.2",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "stairs inside a home that lead to rooms lived in, where there is no ramp or lifting device beside them; landing at the top and foot",
+"where": "Anexo, 3.3.5 2), PDF p. 16",
+"quote": "Os patamares superior e inferior devem ter uma profundidade, medida no sentido do movimento, não inferior a 1,2 m.",
+"english": "The upper and lower landings must have a depth, measured in the direction of movement, of not less than 1.2 m.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4461,
+"ref": "REF-01032",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "0.9",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "ramp inside a home on the way to rooms lived in",
+"where": "Anexo, 3.3.6, PDF p. 16",
+"quote": "Se existirem rampas que façam parte do percurso de acesso a compartimentos habitáveis, devem satisfazer o especificado na secção 2.5, com excepção da largura que pode ser não inferior a 0,9 m.",
+"english": "If there are ramps that are part of the way to rooms lived in, they must meet section 2.5, except for the width, which may be not less than 0.9 m.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4462,
+"ref": "REF-01032",
+"subject": "accessible means of entry",
+"definition": "A lift, slope, wall or steps by which a disabled person gets into a swimming pool.",
+"value": "pelo menos um acesso à água por rampa ou por meios mecânicos",
+"role": "claim",
+"setting": "swimming pool",
+"where": "Anexo, 3.4.3, PDF p. 16",
+"quote": "Nas piscinas deve existir pelo menos um acesso à água por rampa ou por meios mecânicos; os meios mecânicos podem estar instalados ou ser amovíveis.",
+"english": "In swimming pools there must be at least one access to the water by ramp or by mechanical means; the mechanical means may be installed or be removable.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4463,
+"ref": "REF-01032",
+"subject": "handrail height",
+"definition": "Vertical height of the top of a handrail above the stair nosing or walking surface.",
+"value": "0.75",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "stairs and ramps into a swimming pool, double handrails on both sides; lower rail",
+"where": "Anexo, 3.4.6, PDF p. 16",
+"quote": "As escadas e rampas de acesso aos tanques das piscinas devem ter corrimãos duplos de ambos os lados, situados a uma altura do piso de 0,75 m e 0,9 m.",
+"english": "The stairs and ramps that give access to the pool tanks must have double handrails on both sides, at a height above the floor of 0.75 m and 0.9 m.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4464,
+"ref": "REF-01032",
+"subject": "handrail height",
+"definition": "Vertical height of the top of a handrail above the stair nosing or walking surface.",
+"value": "0.9",
+"unit": "m",
+"comparator": "=",
+"role": "claim",
+"setting": "stairs and ramps into a swimming pool, double handrails on both sides; upper rail",
+"where": "Anexo, 3.4.6, PDF p. 16",
+"quote": "As escadas e rampas de acesso aos tanques das piscinas devem ter corrimãos duplos de ambos os lados, situados a uma altura do piso de 0,75 m e 0,9 m.",
+"english": "The stairs and ramps that give access to the pool tanks must have double handrails on both sides, at a height above the floor of 0.75 m and 0.9 m.",
+"groups": [
+"MOB (context): Typically concerns people who walk with difficulty or with an aid and need an even step, a firm floor and a hold"
+]
+},
+{
+"id": 4465,
+"ref": "REF-01032",
+"subject": "slip-resistant surface",
+"definition": "A floor or paving that does not become slippery, wet or dry.",
+"value": "revestimento antiderrapante",
+"role": "claim",
+"setting": "floor beside a swimming pool, and the stairs and ramps into it",
+"where": "Anexo, 3.4.4, PDF p. 16",
+"quote": "As zonas pavimentadas adjacentes ao tanque da piscina, bem como as escadas e rampas de acesso, devem ter revestimento antiderrapante.",
+"english": "The paved areas next to the pool tank, as well as the stairs and ramps that give access, must have a slip-resistant surfacing.",
+"groups": [
+"MOB (context): Concerns people who stand unsteadily or move over from a wheelchair and may slip on a wet surface"
+]
+},
+{
+"id": 4466,
+"ref": "REF-01032",
+"subject": "corridor width",
+"definition": "Clear width of accessible circulation route",
+"value": "1.8",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "corridors of schools and training buildings",
+"where": "Anexo, 3.5.2, PDF p. 16",
+"quote": "A largura dos corredores não deve ser inferior a 1,8 m.",
+"english": "The width of the corridors must not be less than 1.8 m.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4467,
+"ref": "REF-01032",
+"subject": "step-free alternative to stairs",
+"definition": "A ramp, lift, platform lift, stairlift or stair-climbing aid provided beside a stair or step.",
+"value": "acessos alternativos às escadas, por ascensores e ou rampas",
+"role": "claim",
+"setting": "school or training building of several floors; in an existing building where this cannot be done, at least one room of each kind must be reached on the level",
+"where": "Anexo, 3.5.3, PDF p. 16",
+"quote": "Nos edifícios com vários pisos destinados aos formandos devem existir acessos alternativos às escadas, por ascensores e ou rampas;",
+"english": "In buildings with several floors for students there must be alternative accesses to the stairs, by lifts and/or ramps;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4468,
+"ref": "REF-01032",
+"subject": "wheelchair spaces",
+"definition": "Places in the seating of a hall, cinema or stadium kept for people who stay in their wheelchair.",
+"value": "Um lugar, no caso de salas ou recintos com uma capacidade até 25 lugares",
+"role": "claim",
+"setting": "halls and other places with seats for an audience, least number of wheelchair places by capacity",
+"where": "Anexo, 3.6.1, PDF p. 16",
+"quote": "Um lugar, no caso de salas ou recintos com uma capacidade até 25 lugares; 2) Dois lugares, no caso de salas ou recintos com uma capacidade entre 26 e 50 lugares; 3) Três lugares, no caso de salas ou recintos com uma capacidade entre 51 e 100 lugares; 4) Quatro lugares, no caso de salas ou recintos com uma capacidade entre 101 e 200 lugares; 5) 2% do número total de lugares, no caso de salas ou recintos com capacidade entre 201 e 500 lugares; 6) 10 lugares mais 1% do que exceder 500 lugares, no caso de salas ou recintos com capacidade entre 501 e 1000 lugares; 7) 15 lugares mais 0,1% do que exceder 1000, no caso de salas ou recintos com capacidade superior a 1000 lugares.",
+"english": "One place, in halls or venues with a capacity of up to 25 seats; 2) Two places, in halls or venues with a capacity between 26 and 50 seats; 3) Three places, in halls or venues with a capacity between 51 and 100 seats; 4) Four places, in halls or venues with a capacity between 101 and 200 seats; 5) 2% of the total number of seats, in halls or venues with a capacity between 201 and 500 seats; 6) 10 places plus 1% of what exceeds 500 seats, in halls or venues with a capacity between 501 and 1000 seats; 7) 15 places plus 0.1% of what exceeds 1000, in halls or venues with a capacity of more than 1000 seats.",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4469,
+"ref": "REF-01032",
+"subject": "wheelchair spaces",
+"definition": "Places in the seating of a hall, cinema or stadium kept for people who stay in their wheelchair.",
+"value": "conforto, segurança, visibilidade e acústica pelo menos equivalentes às dos restantes espectadores",
+"role": "claim",
+"setting": "wheelchair places in a hall; in a building that is altered they may be grouped if it is not practicable to spread them",
+"where": "Anexo, 3.6.2, PDF p. 16",
+"quote": "Ser distribuídos por vários pontos da sala; 2) Estar localizados numa área de piso horizontal; 3) Proporcionar condições de conforto, segurança, visibilidade e acústica pelo menos equivalentes às dos restantes espectadores;",
+"english": "Be spread over several points of the hall; 2) Be on a level area of floor; 3) Offer conditions of comfort, safety, visibility and acoustics at least equivalent to those of the other spectators;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4470,
+"ref": "REF-01032",
+"subject": "movement space",
+"definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "0.8",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "wheelchair place in a hall, with a free margin of 0.3 m before and behind it; width",
+"where": "Anexo, 3.6.2 4), PDF p. 16",
+"quote": "Ter uma zona livre para a permanência com uma dimensão não inferior a 0,8 m por 1,2 m;",
+"english": "Have a free zone to stay in with a size of not less than 0.8 m by 1.2 m;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4471,
+"ref": "REF-01032",
+"subject": "movement space",
+"definition": "Clear floor space in which a person, with the mobility aid they use, moves or works in a room, transfers to a seat, operates or passes a door, or meets another person, as its length or its width. The space for a full turn on the spot is the turning circle.",
+"value": "1.2",
+"unit": "m",
+"comparator": ">=",
+"role": "claim",
+"setting": "wheelchair place in a hall, with a free margin of 0.3 m before and behind it; length",
+"where": "Anexo, 3.6.2 4), PDF p. 16",
+"quote": "Ter uma zona livre para a permanência com uma dimensão não inferior a 0,8 m por 1,2 m;",
+"english": "Have a free zone to stay in with a size of not less than 0.8 m by 1.2 m;",
+"groups": [
+"MOB (context): Typically concerns wheelchair users: the measure or provision lets a wheelchair pass, stand, turn or come close"
+]
+},
+{
+"id": 4472,
+"ref": "REF-01032",
+"subject": "companion seat",
+"definition": "A seat beside a wheelchair space in an audience, for the person who comes along.",
+"value": "junto de pelo menos um lugar para acompanhante sem limitações de mobilidade",
+"role": "claim",
+"setting": "wheelchair place in a hall",
+"where": "Anexo, 3.6.3, PDF p. 16",
+"quote": "Cada lugar especialmente destinado a pessoas em cadeiras de rodas deve estar junto de pelo menos um lugar para acompanhante sem limitações de mobilidade.",
+"english": "Each place specially meant for people in wheelchairs must be next to at least one seat for a companion without reduced mobility.",
+"groups": [
+"MOB (named_in_text): pessoas em cadeiras de rodas"
+]
+},
+{
+"id": 4473,
+"ref": "REF-01032",
+"subject": "operable control",
+"definition": "A handle, switch, button, card reader or other part by which a person operates a door, window or device.",
+"value": "pelo menos uma bomba acessível, ou um serviço que providencie o abastecimento do veículo",
+"role": "claim",
+"setting": "filling station",
+"where": "Anexo, 3.7.1, PDF p. 16",
+"quote": "Em cada posto de abastecimento de combustível deve existir pelo menos uma bomba acessível, ou um serviço que providencie o abastecimento do veículo caso uma pessoa com mobilidade condicionada o solicite.",
+"english": "In each filling station there must be at least one accessible pump, or a service that provides for fuelling the vehicle if a person with reduced mobility asks for it.",
+"groups": [
+"MOB (context): Typically concerns people who reach, press or open from a wheelchair or with little strength"
+]
+}
+]

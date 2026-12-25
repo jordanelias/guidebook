@@ -1,0 +1,951 @@
+{
+"rampas": {
+"term_id": "TERM-089",
+"alias": "rampas",
+"language": "pt",
+"route": "observation",
+"form_id": 3354,
+"alias_type": "SYNONYM",
+"jurisdiction": "PRT",
+"attestation": "instrument",
+"also_an_alias_of": [],
+"seed_matches": [],
+"dry_run": false
+},
+"am212": {
+"extraction_id": 212,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am213": {
+"extraction_id": 213,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am214": {
+"extraction_id": 214,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am226": {
+"extraction_id": 226,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am227": {
+"extraction_id": 227,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am432": {
+"extraction_id": 432,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am433": {
+"extraction_id": 433,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am434": {
+"extraction_id": 434,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"am435": {
+"extraction_id": 435,
+"field": "extraction_method",
+"old": "skim",
+"new": "full-read",
+"changed": true,
+"dry_run": false
+},
+"set109": {
+"table": "source_value_extractions",
+"extraction_id": 109,
+"was": {
+"setting": null
+},
+"now": {
+"setting": "ramp between level landings, not longer than 10 m and climbing not more than 0.6 m; values between the two cases of the clause may be interpolated"
+},
+"dry_run": false
+},
+"set110": {
+"table": "source_value_extractions",
+"extraction_id": 110,
+"was": {
+"setting": null
+},
+"now": {
+"setting": "ramp between level landings, not longer than 5 m and climbing not more than 0.4 m; values between the two cases of the clause may be interpolated"
+},
+"dry_run": false
+},
+"set111": {
+"table": "source_value_extractions",
+"extraction_id": 111,
+"was": {
+"setting": null
+},
+"now": {
+"setting": "building that is altered or repaired, where want of room rules out a slope of 8 %; ramp not longer than 0.83 m and climbing not more than 0.1 m"
+},
+"dry_run": false
+},
+"set143": {
+"table": "source_value_extractions",
+"extraction_id": 143,
+"was": {
+"setting": "ramp"
+},
+"now": {
+"setting": "ramp of a slope of not more than 6 % that climbs not more than 0.6 m; values between the two cases of the clause may be interpolated"
+},
+"dry_run": false
+},
+"set144": {
+"table": "source_value_extractions",
+"extraction_id": 144,
+"was": {
+"setting": "ramp"
+},
+"now": {
+"setting": "ramp of a slope of not more than 8 % that climbs not more than 0.4 m; values between the two cases of the clause may be interpolated"
+},
+"dry_run": false
+},
+"set212": {
+"table": "source_value_extractions",
+"extraction_id": 212,
+"was": {
+"setting": "entrance and exit doors of buildings and establishments"
+},
+"now": {
+"setting": "entrance and exit doors of buildings and establishments, from the face of the open leaf to the stop opposite, a hinged leaf open at 90°; other doors at least 0.77 m (4.9.1)"
+},
+"dry_run": false
+},
+"set213": {
+"table": "source_value_extractions",
+"extraction_id": 213,
+"was": {
+"setting": "landings, galleries and corridors"
+},
+"now": {
+"setting": "landings, galleries and corridors of buildings and establishments in general; short parts may be narrower (2.3.2), corridors of schools are wider (3.5.2), those inside homes may be narrower (3.3.2)"
+},
+"dry_run": false
+},
+"set214": {
+"table": "source_value_extractions",
+"extraction_id": 214,
+"was": {
+"setting": "short segments of landings, galleries or corridors, under 1.5 m long and giving no access to side doors"
+},
+"now": {
+"setting": "short parts of landings, galleries or corridors of buildings and establishments in general, less than 1.5 m long and giving no access to side doors of accessible spaces"
+},
+"dry_run": false
+},
+"set226": {
+"table": "source_value_extractions",
+"extraction_id": 226,
+"was": {
+"setting": "controls and operable elements (buttons, keys and similar)"
+},
+"now": {
+"setting": "buttons, keys and similar controls; those not meant for the users of a building excepted (4.12.4)"
+},
+"dry_run": false
+},
+"set227": {
+"table": "source_value_extractions",
+"extraction_id": 227,
+"was": {
+"setting": "ramp"
+},
+"now": {
+"setting": "ramp; 0.9 m is enough if it is not longer than 5 m or if there are two ramps on the same route"
+},
+"dry_run": false
+},
+"ln109d465": {
+"link_id": 15621,
+"extraction_id": 109,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln109A-EFFORT": {
+"link_id": 15622,
+"extraction_id": 109,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln110d465": {
+"link_id": 15623,
+"extraction_id": 110,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln110A-EFFORT": {
+"link_id": 15624,
+"extraction_id": 110,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln111d465": {
+"link_id": 15625,
+"extraction_id": 111,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln111A-EFFORT": {
+"link_id": 15626,
+"extraction_id": 111,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln143d465": {
+"link_id": 15627,
+"extraction_id": 143,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln143A-EFFORT": {
+"link_id": 15628,
+"extraction_id": 143,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln144d465": {
+"link_id": 15629,
+"extraction_id": 144,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln144A-EFFORT": {
+"link_id": 15630,
+"extraction_id": 144,
+"lens": "needs_code",
+"code": "A-EFFORT",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"COM",
+"MOB",
+"MS",
+"PAIN",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln212MOB": {
+"link_id": 15631,
+"extraction_id": 212,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln212d465": {
+"link_id": 15632,
+"extraction_id": 212,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln212A-REACH": {
+"link_id": 15633,
+"extraction_id": 212,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln213MOB": {
+"link_id": 15634,
+"extraction_id": 213,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln213d465": {
+"link_id": 15635,
+"extraction_id": 213,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln213A-REACH": {
+"link_id": 15636,
+"extraction_id": 213,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln214MOB": {
+"link_id": 15637,
+"extraction_id": 214,
+"lens": "identity_code",
+"code": "MOB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln214d465": {
+"link_id": 15638,
+"extraction_id": 214,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln214A-REACH": {
+"link_id": 15639,
+"extraction_id": 214,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"ALL",
+"MOB"
+],
+"dry_run": false
+},
+"ln227d465": {
+"link_id": 15640,
+"extraction_id": 227,
+"lens": "icf_code",
+"code": "d465",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln227A-REACH": {
+"link_id": 15641,
+"extraction_id": 227,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"MOB",
+"SCI"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln226d445": {
+"link_id": 15642,
+"extraction_id": 226,
+"lens": "icf_code",
+"code": "d445",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln226A-REACH": {
+"link_id": 15643,
+"extraction_id": 226,
+"lens": "needs_code",
+"code": "A-REACH",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB"
+],
+"dry_run": false
+},
+"ln226LMB": {
+"link_id": 15644,
+"extraction_id": 226,
+"lens": "identity_code",
+"code": "LMB",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"LMB"
+],
+"identities_written": [
+"MOB",
+"LMB"
+],
+"dry_run": false
+},
+"ln226d440": {
+"link_id": 15645,
+"extraction_id": 226,
+"lens": "icf_code",
+"code": "d440",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB",
+"LMB"
+],
+"dry_run": false
+},
+"ln226A-PRECISION": {
+"link_id": 15646,
+"extraction_id": 226,
+"lens": "needs_code",
+"code": "A-PRECISION",
+"basis": "context",
+"connection_ref_id": null,
+"thin": true,
+"retired_carried_link_id": null,
+"retired_context_link_id": null,
+"identities_proposed": [
+"BRAIN",
+"LMB"
+],
+"identities_written": [
+"MOB",
+"LMB"
+],
+"dry_run": false
+},
+"rl197": {
+"link_id": 197,
+"extraction_id": 212,
+"retired": true,
+"dry_run": false
+},
+"rl198": {
+"link_id": 198,
+"extraction_id": 213,
+"retired": true,
+"dry_run": false
+},
+"rl199": {
+"link_id": 199,
+"extraction_id": 214,
+"retired": true,
+"dry_run": false
+},
+"dir112": {
+"parameter_id": 112,
+"canonical_en": "Changes in level",
+"accessibility_direction": "lower_is_better",
+"direction_rationale": "The decree says so itself (Anexo, 4.8.1, PDF p. 19): 'As mudanças de nível abruptas devem ser evitadas' (abrupt changes of level must be avoided), sills, steps and changes of surfacing among them; what cannot be avoided is limited to 0.005 m upright and 0.02 m with a rounded or bevelled edge.",
+"direction_ref_id": "REF-01032",
+"dry_run": false
+},
+"tiG": {
+"translation_id": 3184,
+"status": "translated",
+"supersedes": null,
+"dry_run": false
+},
+"ls REF-01032 jurisdiction-matrix-accessibility-standards": {
+"ref_id": "REF-01032",
+"slug": "jurisdiction-matrix-accessibility-standards",
+"local_ref_id": "PT-02",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "The technical rules on accessibility of Portugal, read whole.",
+"dry_run": false
+},
+"ls REF-01032 accessible-bathroom-and-grab-bar": {
+"ref_id": "REF-01032",
+"slug": "accessible-bathroom-and-grab-bar",
+"local_ref_id": "PT-02",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Toilets, baths, showers, urinals, washbasins, mirrors, rails and calls for help (section 2.9).",
+"dry_run": false
+},
+"ls REF-01032 reach-range-and-accessible-controls": {
+"ref_id": "REF-01032",
+"slug": "reach-range-and-accessible-controls",
+"local_ref_id": "PT-02",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Reach from a wheelchair to the front and side, also over an obstacle, and controls (sections 4.2, 4.12).",
+"dry_run": false
+},
+"ls REF-01032 stair-ramp-threshold-biomechanics-accessibility": {
+"ref_id": "REF-01032",
+"slug": "stair-ramp-threshold-biomechanics-accessibility",
+"local_ref_id": "PT-02",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Stairs, ramps and handrails indoors and in the street (sections 1.3 to 1.5, 2.4, 2.5, 4.11).",
+"dry_run": false
+},
+"ls REF-01032 threshold-and-level-access": {
+"ref_id": "REF-01032",
+"slug": "threshold-and-level-access",
+"local_ref_id": "PT-02",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Small steps and sills (sections 4.8, 4.9.8).",
+"dry_run": false
+},
+"ls REF-01032 visual-impairment-built-environment": {
+"ref_id": "REF-01032",
+"slug": "visual-impairment-built-environment",
+"local_ref_id": "PT-02",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Objects that stand out, free height, marks on glass, floor numbers to be felt (sections 4.5, 4.6, 4.9.14, 4.14).",
+"dry_run": false
+},
+"ls REF-01032 visitability-residential-accessibility-minimum-standards": {
+"ref_id": "REF-01032",
+"slug": "visitability-residential-accessibility-minimum-standards",
+"local_ref_id": "PT-02",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "What every new home must have: turning space, corridor, kitchen, bathroom ready for rails (section 3.3).",
+"dry_run": false
+},
+"ls REF-01032 residential-entry-and-threshold": {
+"ref_id": "REF-01032",
+"slug": "residential-entry-and-threshold",
+"local_ref_id": "PT-02",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Landing and entrance space of homes (3.2.7, 3.3.1).",
+"dry_run": false
+},
+"ls REF-01203 jurisdiction-matrix-accessibility-standards": {
+"ref_id": "REF-01203",
+"slug": "jurisdiction-matrix-accessibility-standards",
+"local_ref_id": "EU-82",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "What the umbrella organisation of disabled people asks to be changed in the European rail regulation.",
+"dry_run": false
+},
+"ls REF-01203 visual-impairment-built-environment": {
+"ref_id": "REF-01203",
+"slug": "visual-impairment-built-environment",
+"local_ref_id": "EU-82",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Tactile warning, guidance, contrast, braille together with raised letters, sound at crossings.",
+"dry_run": false
+},
+"ls REF-01203 threshold-and-level-access": {
+"ref_id": "REF-01203",
+"slug": "threshold-and-level-access",
+"local_ref_id": "EU-82",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "The gap and step at the train door that the rule calls level and most wheelchairs cannot cross; sills of at most 1.5 cm.",
+"dry_run": false
+},
+"ls REF-01203 acoustics-speech-intelligibility-disability": {
+"ref_id": "REF-01203",
+"slug": "acoustics-speech-intelligibility-disability",
+"local_ref_id": "EU-82",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Loudspeakers that follow the noise around them; what is said is also shown.",
+"dry_run": false
+},
+"ls REF-01203 reach-range-and-accessible-controls": {
+"ref_id": "REF-01203",
+"slug": "reach-range-and-accessible-controls",
+"local_ref_id": "EU-82",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Handles between 800 and 1000 mm, 700 mm from a corner.",
+"dry_run": false
+},
+"ls REF-01203 energy-conservation-rest-points-seating": {
+"ref_id": "REF-01203",
+"slug": "energy-conservation-rest-points-seating",
+"local_ref_id": "EU-82",
+"slug_status": "STUB",
+"action": "inserted",
+"relevance_note": "Seats of three heights on platforms, and a rest to lean on.",
+"dry_run": false
+},
+"ls REF-01204 visual-impairment-built-environment": {
+"ref_id": "REF-01204",
+"slug": "visual-impairment-built-environment",
+"local_ref_id": "EU-83",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "Marks on glass, objects that jut out, information read from close by, signs repeated on long ways.",
+"dry_run": false
+},
+"ls REF-01204 accessible-circulation-geometry": {
+"ref_id": "REF-01204",
+"slug": "accessible-circulation-geometry",
+"local_ref_id": "EU-83",
+"slug_status": "ACTIVE",
+"action": "inserted",
+"relevance_note": "What the rail regulation leaves open on purpose: slopes, parking, toilets.",
+"dry_run": false
+},
+"tr": {
+"ref_id": "REF-01205",
+"dry_run": false
+},
+"mDb": {
+"logged": true,
+"status_set": "mined",
+"dry_run": false
+},
+"mDf": {
+"logged": true,
+"status_set": "deferred",
+"dry_run": false
+},
+"con1": {
+"con_id": "CON-0061",
+"dry_run": false
+},
+"con2": {
+"con_id": "CON-0062",
+"dry_run": false
+},
+"con3": {
+"con_id": "CON-0063",
+"dry_run": false
+},
+"con4": {
+"con_id": "CON-0064",
+"dry_run": false
+},
+"conf1": {
+"conflict_id": "CONF-0008",
+"dry_run": false
+},
+"g1": {
+"gap_id": "GAP-974",
+"dry_run": false
+},
+"g2": {
+"gap_id": "GAP-975",
+"dry_run": false
+},
+"g3": {
+"gap_id": "GAP-976",
+"dry_run": false
+},
+"g4": {
+"gap_id": "GAP-977",
+"dry_run": false
+},
+"g5": {
+"gap_id": "GAP-978",
+"dry_run": false
+},
+"g6": {
+"gap_id": "GAP-979",
+"dry_run": false
+},
+"g933": {
+"table": "gaps",
+"gap_id": "GAP-933",
+"was": {
+"description": "The European Union sets no slope for a ramp in a station and no size for a parking bay, a turning space or an accessible toilet: the rail regulation asks for a 'moderate' slope and leaves the rest to 'functional' requirements (Table 3 of REF-01192). What moderate means is said, if anywhere, in the agency's guide (candidate, retrieved) or in EN 17210 and CEN/TR 17621, which are sold."
+},
+"now": {
+"description": "The European Union sets no slope for a ramp in a station and no size for a parking bay, a turning space or an accessible toilet: the rail regulation asks for a 'moderate' slope and leaves the rest to 'functional' requirements (Table 3 of REF-01192). What moderate means is said, if anywhere, in the agency's guide (candidate, retrieved) or in EN 17210 and CEN/TR 17621, which are sold. || ANSWERED IN PART 2026-12-25: the agency's guide (REF-01204, read whole in French) says that the slope of ramps and the make of parking places were left open on purpose, so that a standard or a national rule may fill them, and names ISO 21542:2011, tables 2 and 3, for slope and length, 6.2 and 6.3 for parking and 26.4 and 26.6 to 26.9 for toilets. It gives none of those figures itself. The European Disability Forum asks for at most 8 % for the movable ramp from platform to train and for ramps of 160 cm between the rails (REF-01203)."
+},
+"dry_run": false
+}
+}
